@@ -1,0 +1,10 @@
+# Paths Wrangler should not upload to Cloudflare Pages.
+# Everything else in the repository root is served as-is.
+.git
+.github
+tools
+docs
+docs/REPOSITORY_GUIDE.md
+README.md
+.assetsignore
+.gitignore
