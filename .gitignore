@@ -44,3 +44,6 @@ public/build/
 .vercel/
 .wrangler/
 
+
+__pycache__/
+*.pyc
