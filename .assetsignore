@@ -4,6 +4,7 @@
 .github
 tools
 docs
+app
 docs/REPOSITORY_GUIDE.md
 README.md
 .assetsignore
