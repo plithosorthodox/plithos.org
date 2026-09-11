@@ -438,6 +438,10 @@ loads no same-origin script at all, so it can only expire or be cleared by hand.
   commemorations and the glossary - and count the competing forms rather than
   choosing by ear. Write the decision into `docs/<LANGUAGE>.md` so it is made
   once, and carry on. Deletion is the exception: ask about that.
+- **A permission prompt is a stopped worker.** `local permissions` allows
+  everything the work needs, denies what cannot be undone, and asks only about
+  deletion. If something legitimate is still prompting, add it to the allow
+  list rather than waiting to be approved.
 
 ## Known issues
 
