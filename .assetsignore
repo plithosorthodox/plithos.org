@@ -5,7 +5,7 @@
 tools
 docs
 app
-docs/REPOSITORY_GUIDE.md
+AGENTS.md
 README.md
 .assetsignore
 .gitignore

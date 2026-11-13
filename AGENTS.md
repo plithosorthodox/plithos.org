@@ -1,6 +1,6 @@
-# docs/REPOSITORY_GUIDE.md
+# AGENTS.md
 
-Guidance for working in this repository.
+Guidance for anyone working in this repository.
 
 ## What this is
 
@@ -297,7 +297,7 @@ stand in that place. The Fathers, the prayers, the saints' lives and the site's
 own copy may be rendered here where no published translation is available.
 
 Working notes belong in `docs/` and in commit messages, which are not
-deployed. `.assetsignore` keeps `tools/`, `docs/` and `docs/REPOSITORY_GUIDE.md` out of the
+deployed. `.assetsignore` keeps `tools/`, `docs/` and `AGENTS.md` out of the
 upload; nothing in those files reaches a reader.
 
 State what a thing *is*, not how it was made. "Definitions are given in
@@ -438,11 +438,6 @@ loads no same-origin script at all, so it can only expire or be cleared by hand.
   commemorations and the glossary - and count the competing forms rather than
   choosing by ear. Write the decision into `docs/<LANGUAGE>.md` so it is made
   once, and carry on. Deletion is the exception: ask about that.
-- **A permission prompt is a stopped worker.** `local permissions` allows
-  everything the work needs, denies what cannot be undone, and asks only about
-  deletion. If something legitimate is still prompting, add it to the allow
-  list rather than waiting to be approved.
-
 ## Known issues
 
 See `docs/BASELINE.md` for the current state audit and the open defect list.
