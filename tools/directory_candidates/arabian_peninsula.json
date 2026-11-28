@@ -1,0 +1,157 @@
+{
+  "v": 1,
+  "countries": [
+    "AE",
+    "BH",
+    "KW",
+    "OM",
+    "SA",
+    "YE"
+  ],
+  "checked": "2026-11-28",
+  "method": "Current official patriarchal, synodal, diocesan, parish, and church-community sources controlled publication. Search and map results were used only to discover leads. Shared buildings were not counted twice as buildings, but separately constituted canonical parishes and church communities were retained under their own competent parent. Historical activity, proposed buildings, unclear communities, and Oriental Orthodox bodies were not converted into Byzantine Eastern Orthodox rows.",
+  "published_summary": {
+    "by_country": {
+      "AE": 8,
+      "BH": 2,
+      "KW": 1,
+      "OM": 1
+    },
+    "by_parent": {
+      "antioch": 7,
+      "an-baghdad": 2,
+      "bg-western-central-europe": 1,
+      "romania": 1,
+      "serbia": 1
+    },
+    "total": 12,
+    "contact_bodies": 8,
+    "email_bodies": 4,
+    "phone_bodies": 7,
+    "public_email_values": 4,
+    "public_phone_values": 11,
+    "body_owned_sites": 2,
+    "address_bodies": 11
+  },
+  "candidates": [
+    {
+      "candidate_id": "ae-an-abu-dhabi-prophet-elijah-cathedral-current-status",
+      "country": "AE",
+      "name": "Cathedral of the Prophet Elijah in Mussafah, Abu Dhabi",
+      "status": "hold - current independent listing unresolved",
+      "reason": "The Patriarchate of Antioch consecrated the cathedral in 2018 and records a patriarchal visit there in 2021. The current patriarchal vicariate roster instead names Saint Nicholas Church as its Abu Dhabi body and does not separately list the cathedral. The cathedral remains held until a current competent roster or current parish source establishes whether it is still a separately operating body rather than another name or site of the same Abu Dhabi parish.",
+      "sources": [
+        "https://antiochpatriarchate.org/en/patriarchate-news-en/patriarch-john-x-receives-a-delegation-from-the-department-of-community-development-in-abu-dhabi-abu-dhabi-november-29-2021/",
+        "https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf"
+      ]
+    },
+    {
+      "candidate_id": "om-an-muscat-constantine-helen-former-name",
+      "country": "OM",
+      "name": "Saints Constantine and Helen parish name in Muscat",
+      "status": "hold as a former or stale dedication, not a second body",
+      "reason": "The current diocesan landing page retains an older Saints Constantine and Helen label beside the Muscat schedule. The same diocesan site records the 2022 consecration of the Saint Arethas ibn Kaab of Najran church and repeatedly names it as the current Muscat parish through 2024. Only the current Saint Arethas body is published.",
+      "sources": [
+        "https://gocarch.info/oman/",
+        "https://gocarch.info/news/%D8%B9%D9%8F%D9%85%D8%A7%D9%86-%D8%AA%D9%83%D8%B1%D9%8A%D8%B3-%D9%83%D9%86%D9%8A%D8%B3%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3-%D8%A7%D9%84%D8%AD%D8%A7%D8%B1%D8%AB-%D8%A8%D9%86-%D9%83%D8%B9%D8%A8/",
+        "https://gocarch.info/news/%D8%B9%D9%8F%D9%85%D8%A7%D9%86-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%B8%D9%87%D9%88%D8%B1-%D8%A7%D9%84%D8%A5%D9%84%D9%87%D9%8A/"
+      ]
+    },
+    {
+      "candidate_id": "ae-ro-dubai-future-dedicated-church",
+      "country": "AE",
+      "name": "Proposed dedicated Romanian Orthodox church in Dubai",
+      "status": "hold - future building, existing parish already published",
+      "reason": "The Romanian parish is current and is published once at its present Jebel Ali worship site. Current 2026 reporting says the parish is still seeking a site for its own church, so the proposed future building is not a second worship body.",
+      "sources": [
+        "https://basilica.ro/delegatie-din-emiratele-arabe-unite-la-palatul-patriarhiei/",
+        "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/reprezentante-si-comunitati-externe/"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "countries": [
+        "AE",
+        "BH",
+        "KW",
+        "OM",
+        "SA",
+        "YE"
+      ],
+      "name": "Oriental Orthodox and other non-Byzantine bodies",
+      "status": "excluded from this Eastern Orthodox directory",
+      "reason": "Coptic, Armenian Apostolic, Syriac Orthodox, Malankara Orthodox Syrian, Ethiopian Tewahedo, and other Oriental Orthodox bodies are distinct Churches outside the Byzantine Eastern Orthodox communion represented by this directory. Their substantial presence in the Gulf is not converted into Eastern Orthodox rows.",
+      "sources": [
+        "https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf",
+        "https://antiochpatriarchate.org/en/page/637/"
+      ]
+    },
+    {
+      "countries": [
+        "SA",
+        "YE"
+      ],
+      "name": "Saudi Arabia and Yemen exact-body audit",
+      "status": "audited - no current separately named canonical worship body found",
+      "reason": "Both countries remain within the official territory of the Antiochian Archdiocese of Baghdad, Kuwait and Dependencies. The current patriarchal guide and the current diocesan site identify no exact parish, mission, monastery, chapel, or recurring public worship body in either country. Territorial responsibility alone is not converted into a body row.",
+      "sources": [
+        "https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf",
+        "https://gocarch.info/",
+        "https://antiochpatriarchate.org/en/page/637/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Patriarchate of Antioch",
+      "result": "The current patriarchal and diocesan sources establish the United Arab Emirates and Bahrain as direct patriarchal vicariates, the Kuwait and Oman parishes under Baghdad and Kuwait, and the current exact churches and parishes published beneath them. The formally established Russian-language bodies in Sharjah and Abu Dhabi remain under Antiochian jurisdiction and are published there.",
+      "sources": [
+        "https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf",
+        "https://antiochpatriarchate.org/en/page/637/",
+        "https://gocarch.info/"
+      ]
+    },
+    {
+      "jurisdiction": "Romanian Orthodox Church",
+      "result": "The Romanian Patriarchate's current external-community roster and a current 2026 episcopal report establish the Romanian Orthodox parish in Dubai. It worships at the Antiochian Annunciation church while remaining a separately constituted Romanian parish, so the body is published once under the Church of Romania.",
+      "sources": [
+        "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/reprezentante-si-comunitati-externe/",
+        "https://basilica.ro/prima-sfanta-liturghie-arhiereasca-la-parohia-din-dubai/"
+      ]
+    },
+    {
+      "jurisdiction": "Bulgarian Orthodox Church",
+      "result": "Official synodal reporting establishes the Saint John of Rila Bulgarian Orthodox Church Community in the United Arab Emirates under the Western and Central European Metropolis and records its continuing worship at the Antiochian Annunciation church. It is published as a church community, not as a duplicate church building.",
+      "sources": [
+        "https://bg-patriarshia.bg/news/istorichesko-bogosluzhenie-na-dvama-balgarski-mitropoliti-za",
+        "https://bg-patriarshia.bg/news/sreshta-na-mitropolit-antoniy-s-predstaviteli-na-bptso-sveti"
+      ]
+    },
+    {
+      "jurisdiction": "Serbian Orthodox Church",
+      "result": "Official Serbian sources identify the Serbian Orthodox community in the Emirates, recurring worship in the Antiochian Annunciation church, and the Patriarch's current 2026 assignment of a priest to serve the faithful in Dubai by agreement with Antioch. It is published as a worship community, not as a duplicate church building.",
+      "sources": [
+        "https://spc.rs/sr/news/patrijarh/17851.patrijarh-porfirije-na-malu-gospojinu-sluzio-svetu-liturgiju-u-sabornoj-crkvi-u-beogradu.html",
+        "https://spc.rs/sr/news/iz-zivota-crkve/10526.praznik-rozdestva-gospodnjeg-u-dubaiju.html"
+      ]
+    },
+    {
+      "jurisdiction": "Patriarchate of Jerusalem in Qatar",
+      "result": "Qatar remains covered by its separately published Jerusalem Patriarchate worship sites and its Antiochian patriarchal vicariate. This audit corrects the Antiochian vicariate's parent from Baghdad and Kuwait to the Patriarchate of Antioch in accordance with the current Antiochian structure, without duplicating the existing Qatari bodies.",
+      "sources": [
+        "https://en.jerusalem-patriarchate.info/administrative-structure/patriarchal-management-committees/",
+        "https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf",
+        "https://antiochpatriarchate.org/en/page/637/"
+      ]
+    },
+    {
+      "jurisdiction": "Other canonical Local Churches and diaspora structures",
+      "result": "Current official structures and targeted discovery searches for Greek, Cypriot, Georgian, Ukrainian, Albanian, Polish, Czech and Slovak, and Orthodox Church in America bodies did not establish another separately constituted current worship body in the audited countries. National communities using an already published Antiochian church are not inferred as separate bodies without a competent Church act or current roster.",
+      "sources": [
+        "https://antiochpatriarchate.org/en/page/637/",
+        "https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf"
+      ]
+    }
+  ]
+}

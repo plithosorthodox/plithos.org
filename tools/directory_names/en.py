@@ -3355,3 +3355,26 @@ SEATS.update(_UNITED_STATES_SOUTH_CAROLINA_SEATS)
 del _UNITED_STATES_SOUTH_CAROLINA_SEATS
 SEATS.update(_UNITED_STATES_VIRGINIA_SEATS)
 del _UNITED_STATES_VIRGINIA_SEATS
+
+NAMES.update({
+    "ae-an-vicariate": u"Patriarchal Vicariate of the United Arab Emirates",
+    "ae-an-dubai-annunciation": u"Greek Orthodox Church of the Annunciation in Dubai",
+    "ae-an-abu-dhabi-saint-nicholas": u"Saint Nicholas Greek Orthodox Church in Abu Dhabi",
+    "ae-an-sharjah-apostle-philip": u"Church of the Holy Apostle Philip in Sharjah",
+    "ae-an-abu-dhabi-kazan-icon": u"Kazan Icon of the Mother of God Russian Orthodox Parish in Abu Dhabi",
+    "bh-an-vicariate": u"Patriarchal Vicariate of the Kingdom of Bahrain",
+    "bh-an-abu-sayba-saint-george": u"Saint George Greek Orthodox Church in Bahrain",
+    "kw-an-salwa-annunciation": u"Annunciation Greek Orthodox Parish in Kuwait",
+    "om-an-muscat-saint-arethas": u"Saint Arethas ibn Kaab of Najran Greek Orthodox Church in Muscat",
+    "ae-bg-dubai-saint-john-rila-community": u"Saint John of Rila Bulgarian Orthodox Church Community in the United Arab Emirates",
+    "ae-ro-dubai-community": u"Romanian Orthodox Parish in Dubai",
+    "ae-sr-dubai-community": u"Serbian Orthodox Community in the United Arab Emirates",
+})
+SEATS.update({
+    "Abu Dhabi": u"Abu Dhabi",
+    "Dubai": u"Dubai",
+    "Sharjah": u"Sharjah",
+    "Abu Sayba": u"Abu Sayba",
+    "Salwa": u"Salwa",
+    "Muscat": u"Muscat",
+})

@@ -3,8 +3,7 @@
 
 The Jerusalem Patriarchate currently names three worship sites under its
 Patriarchal Representation in Qatar. The Antiochian Patriarchate separately
-names a Vicariate of the State of Qatar, whose representative is based at the
-Archdiocese of Baghdad, Kuwait and Dependencies.
+names a direct Patriarchal Vicariate of the State of Qatar.
 
     python tools/directory_qatar.py --check
     python tools/directory_qatar.py --write
@@ -18,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "directory"
-CHECKED = "2026-11-15"
+CHECKED = "2026-11-28"
 
 JE_ADMIN = (
     "https://en.jerusalem-patriarchate.info/administrative-structure/"
@@ -33,14 +32,11 @@ JE_CALENDAR = (
     "https://ar.jerusalem-patriarchate.info/wp-content/uploads/2025/03/"
     "ARABIC_CALENDAR_OF_PATRIARCHATE-2025_R.pdf"
 )
-AN_VICARIATES = (
-    "https://www.antiochpatriarchate.org/en/category/"
-    "antiochian-vicariates-and-representatives-of-his-beatitude/108/"
-)
 AN_DIRECTORY = (
-    "https://www.antiochpatriarchate.org/images/pages/"
-    "dalil-20242023-12-19-07-53-37.pdf"
+    "https://antiochpatriarchate.org/wp-content/uploads/2026/10/"
+    "Dalil-2025.pdf"
 )
+AN_STRUCTURE = "https://antiochpatriarchate.org/en/page/637/"
 
 ENGLISH_NAMES = {
     "qa-je-doha-saints-isaac-george-makarios": (
@@ -107,26 +103,21 @@ ROWS = {
             sources=[JE_ADMIN, JE_ARABIC, JE_CALENDAR],
         ),
     ],
-    "an-baghdad": [
+    "antioch": [
         dict(
             id="qa-an-vicariate",
-            parent="an-baghdad",
+            parent="antioch",
             kind="diocese",
             rank="Vicariate",
             name=ENGLISH_NAMES["qa-an-vicariate"],
             local="معتمدية دولة قطر",
             country="QA",
-            address=[
-                "Greek Orthodox Archdiocese of Baghdad, Kuwait and Dependencies",
-                "P.O. Box 8173, Al-Salmiya 22052, Kuwait",
-            ],
-            site=AN_VICARIATES,
-            sources=[AN_VICARIATES, AN_DIRECTORY],
+            sources=[AN_DIRECTORY, AN_STRUCTURE],
         ),
     ],
 }
 
-EXPECTED_COUNTS = {"je-qatar": 3, "an-baghdad": 1}
+EXPECTED_COUNTS = {"je-qatar": 3, "antioch": 1}
 
 
 def clean(source):
