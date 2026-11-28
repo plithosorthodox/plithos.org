@@ -1,0 +1,242 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "VA",
+  "checked": "2026-11-28",
+  "scope": "Current canonical Eastern Orthodox parishes, missions, monasteries, chapels, and other independently identified worship bodies in Virginia",
+  "publication_rule": "A current competent jurisdiction roster controls publication. The Assembly directory and map or search results are secondary discovery and comparison sources only.",
+  "published_summary": {
+    "oca-south": 7,
+    "oca-washington": 4,
+    "oca-romanian": 2,
+    "oca-bulgarian": 1,
+    "ep-new-jersey": 14,
+    "antiochian-na": 4,
+    "ru-eastern-america-rocor": 9,
+    "acrod": 1,
+    "uoc-usa": 1,
+    "romanian-americas": 2,
+    "bulgarian-usa": 1,
+    "worship_bodies": 46
+  },
+  "assembly_comparison": {
+    "dated_listings": 39,
+    "current_matches": 36,
+    "held_stale_or_unconfirmed": 3,
+    "current_bodies_omitted": 10
+  },
+  "assembly_source": "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=52",
+  "assembly_result": "The Assembly page returned thirty-nine Virginia listings. Thirty-six agree with current competent rosters. Three are held because the current competent roster omits them or shows that the body moved out of Virginia. Current competent rosters establish ten additional Virginia bodies the Assembly page omits.",
+  "candidates": [
+    {
+      "candidate_id": "us-va-assembly-oca-charlottesville-saint-herman",
+      "name": "St. Herman of Alaska Mission",
+      "jurisdiction": "Orthodox Church in America",
+      "location": "Charlottesville, Virginia",
+      "status": "held",
+      "exact_exclusion_reason": "The Assembly directory lists this mission, but it is absent from the current OCA Virginia roster. No current competent roster entry establishes it for publication.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=52",
+        "https://www.oca.org/parishes/state/VA"
+      ]
+    },
+    {
+      "candidate_id": "us-va-assembly-bulgarian-palmyra-saint-maximos",
+      "name": "Saint Maximos the Confessor Skete",
+      "jurisdiction": "Bulgarian Eastern Orthodox Diocese of the USA, Canada and Australia",
+      "location": "Palmyra, Virginia",
+      "status": "held",
+      "exact_exclusion_reason": "The Assembly directory lists the skete, while the current Bulgarian diocesan roster does not. Older secondary ROCOR material also assigns the skete differently, so its current competent parent and status remain unverified.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=52",
+        "https://www.bulgariandiocese.org/parishdirectory",
+        "https://www.kazanchurch.org/dotnetnuke/UsefulResources/ROCORUSAParishDirectory/tabid/202/language/en-US/Default.aspx?mobile-app=true&theme=false"
+      ]
+    },
+    {
+      "candidate_id": "us-va-assembly-rocor-bristol-saint-tikhon",
+      "name": "St. Tikhon the New-Martyr Church",
+      "jurisdiction": "Russian Orthodox Church Outside of Russia",
+      "location": "Bristol, Virginia",
+      "status": "moved",
+      "exact_exclusion_reason": "The Assembly page retains the former Bristol address. The current ROCOR directory places this body at 221 Franklin Drive in Blountville, Tennessee, outside this state module.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=52",
+        "https://eadiocese.org/virginia.html",
+        "https://directory.synod.com/listing/521/st-tikhon-the-new-martyr-church/"
+      ]
+    },
+    {
+      "candidate_id": "us-va-acrod-farmville-proposed-mission",
+      "name": "Proposed Farmville mission",
+      "jurisdiction": "American Carpatho-Russian Orthodox Diocese of North America",
+      "location": "Farmville, Virginia",
+      "status": "unconfirmed",
+      "exact_exclusion_reason": "An official diocesan news item described a proposed mission, but the current ACROD Virginia roster contains only Nativity of Our Lord Church in Manassas. The proposal is not published as a current body.",
+      "sources": [
+        "https://www.acrod.org/diocesan-life/news/releases/mc-farmville",
+        "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=VA&deanery=&searchType=parish"
+      ]
+    },
+    {
+      "candidate_id": "us-va-old-rocor-clear-brook-akathist-chapel",
+      "name": "Akathist Chapel",
+      "jurisdiction": "Russian Orthodox Church Outside of Russia",
+      "location": "Clear Brook, Virginia",
+      "status": "stale",
+      "exact_exclusion_reason": "An older secondary ROCOR directory names the chapel, but it is absent from the current Eastern American Diocese Virginia roster and the current central ROCOR directory evidence inspected for Virginia.",
+      "sources": [
+        "https://www.kazanchurch.org/dotnetnuke/UsefulResources/ROCORUSAParishDirectory/tabid/202/language/en-US/Default.aspx?mobile-app=true&theme=false",
+        "https://eadiocese.org/virginia.html",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "candidate_id": "us-va-old-rocor-middlebrook-all-saints",
+      "name": "All Saints of North America Mission",
+      "jurisdiction": "Russian Orthodox Church Outside of Russia",
+      "location": "Middlebrook, Virginia",
+      "status": "stale",
+      "exact_exclusion_reason": "An older secondary ROCOR directory names the mission, but it is absent from the current Eastern American Diocese Virginia roster and the current central ROCOR directory evidence inspected for Virginia.",
+      "sources": [
+        "https://www.kazanchurch.org/dotnetnuke/UsefulResources/ROCORUSAParishDirectory/tabid/202/language/en-US/Default.aspx?mobile-app=true&theme=false",
+        "https://eadiocese.org/virginia.html",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "candidate_id": "us-va-old-rocor-virginia-beach-saint-ignatius",
+      "name": "St. Ignatius of Antioch Orthodox Church",
+      "jurisdiction": "Russian Orthodox Church Outside of Russia",
+      "location": "Virginia Beach, Virginia",
+      "status": "stale",
+      "exact_exclusion_reason": "An older secondary ROCOR directory names this church, but it is absent from the current Eastern American Diocese Virginia roster and the current central ROCOR directory evidence inspected for Virginia.",
+      "sources": [
+        "https://www.kazanchurch.org/dotnetnuke/UsefulResources/ROCORUSAParishDirectory/tabid/202/language/en-US/Default.aspx?mobile-app=true&theme=false",
+        "https://eadiocese.org/virginia.html",
+        "https://directory.synod.com/listings/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-south",
+      "current_count": 7,
+      "result": "Current Diocese of the South bodies published from the OCA Virginia roster.",
+      "sources": ["https://www.oca.org/parishes/state/VA"]
+    },
+    {
+      "parent": "oca-washington",
+      "current_count": 4,
+      "result": "Current Archdiocese of Washington bodies published from the OCA Virginia roster.",
+      "sources": ["https://www.oca.org/parishes/state/VA"]
+    },
+    {
+      "parent": "oca-romanian",
+      "current_count": 2,
+      "result": "Current Romanian Episcopate bodies published from the OCA Virginia roster.",
+      "sources": ["https://www.oca.org/parishes/state/VA"]
+    },
+    {
+      "parent": "oca-bulgarian",
+      "current_count": 1,
+      "result": "Current OCA Bulgarian Diocese body published from the OCA Virginia roster.",
+      "sources": ["https://www.oca.org/parishes/state/VA"]
+    },
+    {
+      "parent": "oca-albanian",
+      "current_count": 0,
+      "result": "The current OCA Virginia roster names no Albanian Archdiocese body in Virginia.",
+      "sources": ["https://www.oca.org/parishes/state/VA"]
+    },
+    {
+      "parent": "ep-new-jersey",
+      "current_count": 14,
+      "result": "All fourteen current GOA Virginia bodies published. St. Demetrios in Williamsburg is absent from the Assembly comparison.",
+      "sources": ["https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=52"]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 4,
+      "result": "All four current Antiochian Virginia bodies published from the live Archdiocese directory.",
+      "sources": ["https://www.antiochian.us/parishes"]
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "current_count": 9,
+      "result": "Nine current Virginia bodies published. The former Bristol body is held because the current ROCOR directory places it in Tennessee.",
+      "sources": ["https://eadiocese.org/virginia.html", "https://directory.synod.com/listings/"]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 1,
+      "result": "The current ACROD Virginia roster names one body, which is published. A proposed Farmville mission is held separately.",
+      "sources": ["https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=VA&deanery=&searchType=parish"]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 1,
+      "result": "The current UOCUSA roster names one Virginia body, which is published.",
+      "sources": ["https://uocofusa.org/directories_parishes"]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 2,
+      "result": "Both current Romanian Patriarchate missions in Virginia are published.",
+      "sources": ["https://www.mitropolia.us/index.php/en/structure/parish-directory"]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 1,
+      "result": "The current Bulgarian Patriarchate diocesan roster names one Virginia body, which is published. The Palmyra skete remains held.",
+      "sources": ["https://www.bulgariandiocese.org/parishdirectory"]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 0,
+      "result": "The current Serbian parish directory names no Virginia body.",
+      "sources": ["https://www.serborth.org/parishes?sortby=state", "https://easterndiocese.org/parishlistings"]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 0,
+      "result": "The current Moscow Patriarchal Parishes in the USA directory names no Virginia body.",
+      "sources": ["https://mospatusa.com/parishdirectory.html"]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 0,
+      "result": "The current Macedonian American and Canadian diocesan list names no Virginia body.",
+      "sources": ["https://www.m-p-c.org/?page_id=164"]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "result": "The current Georgian North American parish list names no Virginia body.",
+      "sources": ["https://www.eklesia.us/georgian-orthodox-churches/"]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 0,
+      "result": "The GOA state roster and Assembly Virginia directory name no separate Virginia body of the Palestinian and Jordanian Vicariate.",
+      "sources": [
+        "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities",
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=52"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "scope": "Official roster precedence",
+      "result": "Current jurisdiction addresses replace stale Assembly addresses for St. Raphael in Centreville, St. Patrick in Bealeton, Holy Myrrhbearers in Mount Crawford, St. Joseph of Optina in Norfolk, St. Ambrose in Salem, and Holy Trinity Antiochian in Lynchburg."
+    },
+    {
+      "scope": "Body-owned sites",
+      "result": "The site field is used only for a body-owned site that answered over HTTPS during this audit. Official roster pages remain sources, not substitutes for a body-owned site."
+    },
+    {
+      "scope": "Public contacts",
+      "result": "Public roster and body contacts are retained, including clergy-linked telephone numbers and email addresses. Current personnel names are not stored."
+    }
+  ]
+}
