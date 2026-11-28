@@ -170,6 +170,7 @@ import directory_uganda
 import directory_uzbekistan
 import directory_vietnam
 import directory_zambia
+import directory_zakynthos_country
 import directory_zimbabwe
 import directory_zihna_country
 import directory_sudan
@@ -350,6 +351,7 @@ SOURCE_MODULES = (
     directory_uzbekistan,
     directory_vietnam,
     directory_zambia,
+    directory_zakynthos_country,
     directory_zimbabwe,
     directory_zihna_country,
     directory_sudan,
@@ -516,9 +518,9 @@ def build():
         else:
             payload["countries"] = scope
     row_count = sum(len(p["rows"]) for p in payloads.values())
-    if len(payloads) != 456 or row_count != 36301:
+    if len(payloads) != 457 or row_count != 36366:
         raise ValueError(
-            "combined country branches must publish 456 parents and 36301 "
+            "combined country branches must publish 457 parents and 36366 "
             "rows, got %d parents and %d rows" %
             (len(payloads), row_count))
     return dict(sorted(payloads.items()))
@@ -587,7 +589,7 @@ def main():
         for error in errors:
             print(error, file=sys.stderr)
         return 1
-    print("Combined country branches: 456 parents, 36301 subordinate bodies")
+    print("Combined country branches: 457 parents, 36366 subordinate bodies")
     return 0
 
 
