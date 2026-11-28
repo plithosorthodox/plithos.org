@@ -1,0 +1,111 @@
+{
+  "v": 1,
+  "parent": "gr-nikaia",
+  "country": "GR",
+  "checked": "2026-11-28",
+  "published_summary": {
+    "gr-nikaia": 42,
+    "total": 42,
+    "parishes": 40,
+    "monasteries": 2,
+    "metropolitan_cathedrals": 1,
+    "phone_bodies": 3,
+    "phone_values": 3,
+    "email_bodies": 1,
+    "body_owned_sites": 1,
+    "address_bodies": 17,
+    "founded_bodies": 17
+  },
+  "authority_audit": [
+    {
+      "source": "https://ecclesiagreece.gr/greek/press/ekklisia/2019_avgoustos_septembrios.pdf",
+      "finding": "The Holy Synod regulation establishes exactly 40 parishes and gives their distribution as Nikaia 11, Keratsini 5, Perama 6, Aigaleo 6, Chaidari 6, Agia Varvara 2, and Korydallos 4."
+    },
+    {
+      "source": "https://ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/nikaias",
+      "finding": "The current Church of Greece page names one male monastery at Perama and one female monastery at Skaramangas. Its two monastery telephone numbers are unambiguous. Nine other numbers are printed under an elder-homes heading and are held rather than attributed to parishes."
+    },
+    {
+      "source": "https://www.patt.gov.gr/wp-content/uploads/2015/09/%CE%91%CF%80%CE%BF%CF%86.-267-%CE%A6%CE%95%CE%9A.pdf",
+      "finding": "The official gazette records the street address and founding evidence of 17 parishes that predate Law 590/1977."
+    },
+    {
+      "source": "https://linktr.ee/osiaxeni",
+      "finding": "The parish's current first-party page supplies its public telephone, email, and body-owned web presence."
+    },
+    {
+      "source": "https://ecclesiagreece.gr/greek/press/efimerios/efimerios_2008_ioulios.pdf",
+      "finding": "The Church of Greece publication names Saint Nicholas of Nikaia as the Metropolitan Cathedral."
+    }
+  ],
+  "held_non_parish_scope": {
+    "source": "https://onlinegr.wixsite.com/xartis",
+    "source_description": "An unofficial map citing the Metropolis's 2015 annual booklet",
+    "counts": {
+      "metropolitan_chapels": 13,
+      "hospital_churches": 5,
+      "prison_churches": 4,
+      "cemetery_churches": 2,
+      "institutional_churches": 1,
+      "military_churches": 2
+    },
+    "decision": "Held. The surviving map exposes category counts but not an inspectable current official roster of the 27 individual bodies. No names, ranks, or parent relationships were inferred from the counts."
+  },
+  "candidates": [
+    {
+      "candidate_id": "gr-nikaia-nikaia-life-giving-spring",
+      "name": "Life-Giving Spring Church, Nikaia",
+      "status": "held",
+      "reason": "A municipal document names the church, but it is absent from the 40-parish Synod regulation and its current rank and relationship to a listed parish are not established.",
+      "sources": [
+        "https://nikaia-rentis.gov.gr/wp-content/uploads/2022/01/%CE%91%CE%A0%CE%9F%CE%A6%CE%91%CE%A3%CE%97-%CE%94.-%CE%A3.-2021_79-signed.Ver_1_1-1.pdf"
+      ]
+    },
+    {
+      "candidate_id": "gr-nikaia-nikaia-saints-philip-elizabeth",
+      "name": "Saints Philip and Elizabeth Church, Nikaia",
+      "status": "held",
+      "reason": "A municipal document names the church, but it is absent from the 40-parish Synod regulation and its current rank and parent relationship are not established.",
+      "sources": [
+        "https://nikaia-rentis.gov.gr/wp-content/uploads/2022/01/%CE%91%CE%A0%CE%9F%CE%A6%CE%91%CE%A3%CE%97-%CE%94.-%CE%A3.-2021_79-signed.Ver_1_1-1.pdf"
+      ]
+    },
+    {
+      "candidate_id": "gr-nikaia-third-cemetery-resurrection",
+      "name": "Resurrection Church at the Third Cemetery of Athens",
+      "status": "held",
+      "reason": "The municipal document names the cemetery church but does not establish that the Metropolis of Nikaia administers it.",
+      "sources": [
+        "https://nikaia-rentis.gov.gr/wp-content/uploads/2022/01/%CE%91%CE%A0%CE%9F%CE%A6%CE%91%CE%A3%CE%97-%CE%94.-%CE%A3.-2021_79-signed.Ver_1_1-1.pdf"
+      ]
+    },
+    {
+      "candidate_id": "gr-nikaia-third-cemetery-archangels",
+      "name": "Holy Archangels Church at the Third Cemetery of Athens",
+      "status": "held",
+      "reason": "The municipal document names the cemetery church but does not establish that the Metropolis of Nikaia administers it.",
+      "sources": [
+        "https://nikaia-rentis.gov.gr/wp-content/uploads/2022/01/%CE%91%CE%A0%CE%BF%CE%A6%CE%91%CE%A3%CE%97-%CE%94.-%CE%A3.-2021_79-signed.Ver_1_1-1.pdf"
+      ]
+    },
+    {
+      "candidate_id": "gr-nikaia-agia-varvara-historic-church",
+      "name": "Historic Saint Barbara Church, Agia Varvara",
+      "status": "excluded_from_parent",
+      "reason": "The 2015 booklet-based map says that the historic church lies geographically in the metropolis but is administered by the Archdiocese of Athens. It must not be published under Nikaia without the competent parent's own record.",
+      "sources": [
+        "https://onlinegr.wixsite.com/xartis"
+      ]
+    },
+    {
+      "candidate_id": "gr-nikaia-perama-holy-fathers-expanded-title",
+      "name": "Holy Fathers of the First and Seventh Ecumenical Councils Monastery",
+      "status": "title_held",
+      "reason": "A secondary account expands the dedication, while the current Church of Greece page publishes the shorter title Holy Fathers. The current official title is used without expansion.",
+      "sources": [
+        "https://ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/nikaias",
+        "https://www.hellenicaworld.com/Greece/Religion/gr/IeraMitropolisNikaias.html"
+      ]
+    }
+  ]
+}
