@@ -1166,3 +1166,7 @@ del _ARGENTINA_ROWS
 from directory_united_states_florida import parent_rows as _FLORIDA_PARENT_ROWS
 ROWS.extend(_FLORIDA_PARENT_ROWS())
 del _FLORIDA_PARENT_ROWS
+
+from directory_united_states_mountain_west import parent_rows as _MOUNTAIN_WEST_PARENT_ROWS
+ROWS.extend(_MOUNTAIN_WEST_PARENT_ROWS())
+del _MOUNTAIN_WEST_PARENT_ROWS

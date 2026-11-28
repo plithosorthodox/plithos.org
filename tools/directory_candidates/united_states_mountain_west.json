@@ -1,0 +1,429 @@
+{
+  "v": 1,
+  "country": "US",
+  "states": ["CO", "UT", "WY"],
+  "checked": "2026-11-28",
+  "scope": "Current canonical Orthodox worship bodies in Colorado, Utah, and Wyoming",
+  "published_summary": {
+    "oca-west": 12,
+    "oca-romanian": 3,
+    "ep-denver": 18,
+    "antiochian-na": 12,
+    "ru-western-america-rocor": 3,
+    "serbian-western": 2,
+    "ep-palestinian-jordanian-vicariate": 1,
+    "worship_bodies": 51
+  },
+  "state_summary": {
+    "CO": 34,
+    "UT": 11,
+    "WY": 6
+  },
+  "type_summary": {
+    "Church": 33,
+    "Mission": 9,
+    "Cathedral": 3,
+    "Monastery": 2,
+    "Parish": 2,
+    "Chapel": 1,
+    "Community": 1
+  },
+  "contact_summary": {
+    "with_body_site": 43,
+    "with_email": 42,
+    "with_phone": 50,
+    "with_any_contact": 50
+  },
+  "held_summary": {
+    "held_bodies": 5,
+    "scope_exclusions": 3
+  },
+  "assembly_comparison": {
+    "secondary_listings": 40,
+    "current_matches": 38,
+    "held_stale_or_unconfirmed": 2,
+    "current_bodies_omitted": 13,
+    "sources": [
+      "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=8",
+      "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=51",
+      "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=58"
+    ]
+  },
+  "integration_prerequisites": [
+    {
+      "id": "ep-palestinian-jordanian-vicariate",
+      "parent": "constantinople",
+      "rank": "Archiepiscopal Vicariate",
+      "name": "Vicariate for the Palestinian-Jordanian Orthodox Christian Communities in America",
+      "reason": "The current public hierarchy lacks this competent GOARCH vicariate parent. Current GOARCH sources place its communities directly under the Archbishop of America through the Archiepiscopal Vicar. The repository models the parallel GOARCH Slavic Vicariate as a child of Constantinople, so this parent follows the same hierarchy and keeps the Arvada mission out of the Metropolis of Denver.",
+      "sources": [
+        "https://www.goarch.org/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities",
+        "https://www.goarch.org/orthodox-jurisdictions-in-america",
+        "https://www.goarch.org/-/decisions-on-some-palestinian-and-jordanian-communities-in-the-usa"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-west",
+      "current_count": 12,
+      "published_count": 12,
+      "result": "Twelve current Diocese of the West bodies across the three states.",
+      "sources": ["https://www.oca.org/parishes/state/CO", "https://www.oca.org/parishes/state/UT", "https://www.oca.org/parishes/state/WY"]
+    },
+    {
+      "parent": "oca-romanian",
+      "current_count": 3,
+      "published_count": 3,
+      "result": "Three current Romanian Episcopate bodies across Colorado and Utah.",
+      "sources": ["https://www.oca.org/parishes/state/CO", "https://www.oca.org/parishes/state/UT", "https://www.oca.org/parishes/state/WY"]
+    },
+    {
+      "parent": "ep-denver",
+      "current_count": 18,
+      "published_count": 18,
+      "result": "Eighteen current Metropolis of Denver worship bodies across the three states.",
+      "sources": ["https://www.denver.goarch.org/about/parishes"]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 12,
+      "published_count": 12,
+      "result": "Ten current parish or mission bodies, one current canonical monastery, and one current military worship community.",
+      "sources": ["https://www.antiochian.us/parishes", "https://www.orthodoxwest.com/locate-a-church", "https://www.oca.org/directories/military-chaplains"]
+    },
+    {
+      "parent": "ru-western-america-rocor",
+      "current_count": 3,
+      "published_count": 3,
+      "result": "Three current Western American Diocese bodies.",
+      "sources": ["https://www.wadiocese.org/churches"]
+    },
+    {
+      "parent": "serbian-western",
+      "current_count": 2,
+      "published_count": 2,
+      "result": "Two current Western American Diocese parishes.",
+      "sources": ["https://www.serborth.org/parishes?sortby=jurisdiction"]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 1,
+      "published_count": 1,
+      "result": "One current Palestinian-Jordanian Vicariate mission in Colorado.",
+      "sources": ["https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities"]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No body in the three states on the current diocesan roster.",
+      "sources": ["https://www.acrod.org/directories/search/parishes"]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No body in the three states in the Eastern American Diocese.",
+      "sources": ["https://www.easterndiocese.org/parishlistings"]
+    },
+    {
+      "parent": "serbian-midwestern",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No body in the three states in the New Gracanica and Midwestern American Diocese.",
+      "sources": ["https://newgracanica.org/parishes/"]
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No body in the three states in the Eastern American Diocese.",
+      "sources": ["https://eadiocese.org/churches"]
+    },
+    {
+      "parent": "ru-mid-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No body in the three states in the Mid-American Diocese.",
+      "sources": ["https://chicagodiocese.org/directory.html"]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No body in the three states on the current Patriarchal Parishes roster.",
+      "sources": ["https://mospatusa.com/parishdirectory.html"]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No body in the three states on the current Romanian Metropolia roster.",
+      "sources": ["https://www.mitropolia.us/index.php/en/structure/parish-directory"]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No body in the three states on the current Bulgarian Diocese roster.",
+      "sources": ["https://www.bulgariandiocese.org/parishdirectory"]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No body in the three states on the current Macedonian Diocese roster.",
+      "sources": ["https://www.m-p-c.org/?page_id=164"]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No body in the three states on the current Georgian Diocese roster.",
+      "sources": ["https://www.eklesia.us/georgian-orthodox-churches/"]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No body in the three states on the current Ukrainian Orthodox Church of the USA roster.",
+      "sources": ["https://www.uocofusa.org/directories_parishes"]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No body in the three states on the current Orthodox Church of Ukraine Vicariate roster.",
+      "sources": ["https://www.ocuusa.com/parishes"]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No body in the three states on the current Albanian Archdiocese roster.",
+      "sources": ["https://albanianarchdiocese.org/parishes"]
+    },
+    {
+      "parent": "ep-slavic-vicariate",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No body in the three states on the current Slavic Vicariate roster.",
+      "sources": ["https://www.goarch.org/-/vicariate-slavic-tradition"]
+    },
+    {
+      "parent": "ep-mon-st-irene",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No dependency in the three states on the current monastery roster.",
+      "sources": ["https://www.stirene.org/dependencies---iotaepsilonrho940-muepsilontau972chiiotaalpha.html"]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "ut-orem-antiochian-holy-apostles-station",
+      "name": "Holy Apostles Mission Station",
+      "seat": "Orem",
+      "status": "hold",
+      "reason": "The Assembly directory retains this mission station, but it is absent from the current Antiochian Archdiocese roster and no current first-party body source confirms continuing organized worship.",
+      "sources": ["https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=51", "https://www.antiochian.us/parishes"]
+    },
+    {
+      "candidate_id": "wy-worland-goarch-george-chapel",
+      "name": "Saint George Chapel",
+      "seat": "Worland",
+      "status": "hold",
+      "reason": "A legacy Metropolis page and the secondary Assembly directory retain this chapel, but the current Metropolis directory omits it.",
+      "sources": ["https://www.denver.goarch.org/parish-directory", "https://www.denver.goarch.org/about/parishes", "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=58"]
+    },
+    {
+      "candidate_id": "co-colorado-springs-serbian-annunciation",
+      "name": "Annunciation to the Mother of God Serbian Orthodox Mission",
+      "seat": "Colorado Springs",
+      "status": "hold",
+      "reason": "Official diocesan history confirms the former satellite mission, but the current Serbian roster does not list it as a separate active body.",
+      "sources": ["https://westsrbdio.org/his-grace-bishop-maxim-visits-denver-and-colorado-springs-parishes/", "https://www.serborth.org/parishes?sortby=jurisdiction"]
+    },
+    {
+      "candidate_id": "co-colorado-springs-antiochian-western-rite",
+      "name": "Possible Antiochian Western Rite mission",
+      "seat": "Colorado Springs",
+      "status": "hold",
+      "reason": "Earlier planning material described a possible mission, but neither the current Archdiocese roster nor the current Western Rite directory lists a body in Colorado Springs.",
+      "sources": ["https://www.antiochian.us/parishes", "https://www.orthodoxwest.com/locate-a-church"]
+    },
+    {
+      "candidate_id": "wy-fe-warren-orthodox-community",
+      "name": "F.E. Warren Air Force Base Orthodox community",
+      "seat": "F.E. Warren Air Force Base",
+      "status": "hold",
+      "reason": "A current canonical Orthodox military chaplain is assigned to the base, but the current base worship schedule does not publish a recurring Orthodox service or a separately organized community.",
+      "sources": ["https://www.oca.org/directories/military-chaplains", "https://www.warren.af.mil/About-Us/Fact-Sheets/Display/Article/635359/90th-missile-wing-chaplain-corps/"]
+    },
+    {
+      "candidate_id": "ut-beryl-rocia-vasili-seminary",
+      "name": "Saint Vasili the Blessed Orthodox Missionary Seminary",
+      "seat": "Beryl",
+      "status": "exclude-noncanonical",
+      "reason": "The self-described jurisdiction is not a member body of the Assembly of Canonical Orthodox Bishops and has no current tie to a canonical Eastern Orthodox authority.",
+      "sources": ["https://russianorthodoxchurchinamerica.org/parishes-missions", "https://www.assemblyofbishops.org/directories/jurisdictions"]
+    },
+    {
+      "candidate_id": "co-denver-christ-king-elm",
+      "name": "Christ the King Church",
+      "seat": "Denver",
+      "status": "exclude-scope",
+      "reason": "The body at 830 Elm Street is a Roman Catholic parish, not a canonical Eastern Orthodox worship body.",
+      "sources": ["https://www.parochia.org/site/christ-the-king-denver"]
+    },
+    {
+      "candidate_id": "co-centennial-mark-coptic",
+      "name": "Saint Mark Coptic Orthodox Church of Colorado",
+      "seat": "Centennial",
+      "status": "exclude-scope",
+      "reason": "This Coptic Orthodox body belongs to the Oriental Orthodox communion and is outside the Byzantine Eastern Orthodox directory scope.",
+      "sources": ["https://www.stmarkdenver.org/about-us"]
+    }
+  ],
+  "reconciliations": [
+    {
+      "row_id": "us-co-goarch-colorado-springs-archangel-michael",
+      "decision": "Use the current Metropolis address on Horizon Drive rather than the older Paseo Road address retained in secondary listings.",
+      "sources": ["https://www.denver.goarch.org/about/parishes", "https://www.denver.goarch.org/colorado-parishes"]
+    },
+    {
+      "row_id": "us-co-goarch-pueblo-john-baptist",
+      "decision": "Use the current Metropolis address and telephone rather than the older postal code and telephone retained by legacy directories.",
+      "sources": ["https://www.denver.goarch.org/about/parishes", "https://www.denver.goarch.org/colorado-parishes"]
+    },
+    {
+      "row_id": "us-co-antiochian-lakewood-john-chrysostom",
+      "decision": "Use the current body address and contact channels rather than older Golden and clergy-linked values retained in secondary and national records.",
+      "sources": ["https://www.antiochian.us/parishes", "https://stjohngoldenco.org/"]
+    },
+    {
+      "row_id": "us-ut-antiochian-st-george-george",
+      "decision": "Use the current body site and current priest contact channels rather than the older site and contacts retained in the national roster.",
+      "sources": ["https://www.antiochian.us/parishes", "https://www.stgorthodox.org/"]
+    },
+    {
+      "row_id": "us-wy-rocor-encampment-eustace",
+      "decision": "Use the current physical address published after the February 2026 move, together with the stable mailing address.",
+      "sources": ["https://www.wadiocese.org/parishes?id=67&type=details", "https://st-eustace-orthodox.net/"]
+    },
+    {
+      "row_id": "us-co-serbian-lakewood-john-baptist",
+      "decision": "Publish both the current physical church address and the separate official mailing address.",
+      "sources": ["https://serborth.org/parishes?id=388&type=details", "https://www.stjohncolorado.org/"]
+    },
+    {
+      "row_id": "us-co-antiochian-usafa-orthodox-community",
+      "decision": "Publish the Academy's recurring Orthodox worship body under the Antiochian Archdiocese because the current military chaplain directory identifies the assigned priest as Antiochian.",
+      "sources": ["https://www.usafa.edu/facilities/cadet-chapel/", "https://www.oca.org/directories/military-chaplains"]
+    },
+    {
+      "row_id": "us-co-antiochian-canon-city-lady-laurence-monastery",
+      "decision": "Publish the current canonical monastery from the Western Rite and body sources even though the state parish result omits it.",
+      "sources": ["https://www.orthodoxwest.com/locate-a-church", "https://www.ladyminster.com/"]
+    },
+    {
+      "row_id": "us-co-goarch-vicariate-arvada-athanasius",
+      "decision": "Publish the current mission under its competent GOARCH vicariate rather than the geographically overlapping Metropolis of Denver.",
+      "sources": ["https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities"]
+    }
+  ],
+  "contact_exclusions": [
+    {
+      "row_id": "us-co-goarch-pueblo-john-baptist",
+      "value": "719-544-8554",
+      "reason": "The legacy Metropolis page retains this older telephone; the current Metropolis directory publishes a different number.",
+      "sources": ["https://www.denver.goarch.org/colorado-parishes", "https://www.denver.goarch.org/about/parishes"]
+    },
+    {
+      "row_id": "us-co-goarch-craig-john-baptist",
+      "value": "970-824-6664",
+      "reason": "The legacy Metropolis page retains this older telephone; the current body publishes a different number.",
+      "sources": ["https://www.denver.goarch.org/colorado-parishes", "https://saintjohnscraig.org/"]
+    },
+    {
+      "row_id": "us-co-antiochian-denver-augustine",
+      "value": "303-698-2433",
+      "reason": "The national and Western Rite listings retain this older telephone; the current body publishes a different number.",
+      "sources": ["https://www.antiochian.us/parishes", "https://www.staugustinedenver.com/"]
+    },
+    {
+      "row_id": "us-co-antiochian-denver-augustine",
+      "value": "molslabbot@gmail.com",
+      "reason": "The national roster retains this monastery-linked address; the current parish publishes a different priest contact.",
+      "sources": ["https://www.antiochian.us/parishes", "https://www.staugustinedenver.com/"]
+    },
+    {
+      "row_id": "us-co-antiochian-lakewood-john-chrysostom",
+      "value": "720-938-1302",
+      "reason": "The national roster retains this older telephone; the current body publishes a different number.",
+      "sources": ["https://www.antiochian.us/parishes", "https://stjohngoldenco.org/"]
+    },
+    {
+      "row_id": "us-co-antiochian-lakewood-john-chrysostom",
+      "value": "vrevsg@comcast.net",
+      "reason": "The national roster retains this older clergy-linked address; the current body publishes different contact channels.",
+      "sources": ["https://www.antiochian.us/parishes", "https://stjohngoldenco.org/"]
+    },
+    {
+      "row_id": "us-co-antiochian-lafayette-columba",
+      "value": "303-673-9193",
+      "reason": "The secondary directory retains this older telephone; the current Archdiocese roster publishes a different number.",
+      "sources": ["https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=8", "https://www.antiochian.us/parishes"]
+    },
+    {
+      "row_id": "us-ut-goarch-sandy-anna",
+      "value": "385-313-9358",
+      "reason": "The secondary directory retains this older telephone; the current Metropolis and body sources publish different current numbers.",
+      "sources": ["https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=51", "https://www.denver.goarch.org/about/parishes", "https://www.stannautah.org/"]
+    },
+    {
+      "row_id": "us-ut-antiochian-salt-lake-peter-paul",
+      "value": "801-532-5456",
+      "reason": "The secondary directory retains this older telephone; the current body publishes a different number.",
+      "sources": ["https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=51", "https://sppoc.org/"]
+    },
+    {
+      "row_id": "us-ut-antiochian-st-george-george",
+      "value": "951-322-5523",
+      "reason": "The national roster retains this older telephone; the current body publishes a different priest telephone.",
+      "sources": ["https://www.antiochian.us/parishes", "https://www.stgorthodox.org/"]
+    },
+    {
+      "row_id": "us-ut-antiochian-st-george-george",
+      "value": "FrThomasII@protonmail.com",
+      "reason": "The national roster retains this older clergy-linked address; the current body publishes a different priest contact.",
+      "sources": ["https://www.antiochian.us/parishes", "https://www.stgorthodox.org/"]
+    }
+  ],
+  "site_exclusions": [
+    {
+      "row_id": "us-ut-antiochian-st-george-george",
+      "url": "https://orthodoxsaintgeorgeut.org/",
+      "reason": "The national roster retains this former site; the body now publishes through stgorthodox.org.",
+      "sources": ["https://www.antiochian.us/parishes", "https://www.stgorthodox.org/"]
+    },
+    {
+      "row_id": "us-co-goarch-loveland-spyridon",
+      "url": "https://www.stspyridon.co.goarch.org/",
+      "reason": "The older hosted address has been replaced by the parish's current first-party domain.",
+      "sources": ["https://www.denver.goarch.org/colorado-parishes", "https://www.saintspyridon.church/"]
+    },
+    {
+      "row_id": "us-co-serbian-lakewood-john-baptist",
+      "url": "https://www.stjohndenver.org/",
+      "reason": "The older domain has been replaced by the current body site at stjohncolorado.org.",
+      "sources": ["https://serborth.org/parishes?id=388&type=details", "https://www.stjohncolorado.org/"]
+    },
+    {
+      "row_id": "us-co-oca-delta-andrew-apostle",
+      "url": "https://www.saintandrewsdelta.org/",
+      "reason": "The older domain has been replaced by the current body site at saint-andrew.org.",
+      "sources": ["https://www.oca.org/parishes/oca-we-delsaa", "https://www.saint-andrew.org/"]
+    }
+  ]
+}
