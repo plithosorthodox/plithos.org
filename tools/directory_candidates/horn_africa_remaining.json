@@ -1,0 +1,142 @@
+{
+  "v": 1,
+  "countries": [
+    "DJ",
+    "ER",
+    "SO"
+  ],
+  "checked": "2026-11-28",
+  "method": "Current official patriarchal and diocesan profiles controlled publication. Direct current institutional reporting established exact worship bodies. Search engines and maps were used only to discover leads. Oriental Orthodox bodies, territorial scope, older bodies without current renewal, and unnamed worship were not converted into Eastern Orthodox rows.",
+  "local_name_basis": "The direct current reports publish the two Eritrean church names in English. Those exact published forms are retained in local rather than inventing Greek, Tigrinya, or Arabic renderings.",
+  "published_summary": {
+    "by_country": {
+      "ER": 2
+    },
+    "by_parent": {
+      "ax-aksum": 2
+    },
+    "by_rank": {
+      "Church": 1,
+      "Community Church": 1
+    },
+    "total": 2,
+    "contact_bodies": 2,
+    "email_bodies": 2,
+    "phone_bodies": 2,
+    "public_email_values": 2,
+    "public_phone_values": 4,
+    "body_owned_sites": 0,
+    "address_bodies": 2
+  },
+  "candidates": [
+    {
+      "candidate_id": "dj-ax-djibouti-constantine-helen",
+      "country": "DJ",
+      "name": "Church of Saints Constantine and Helen in Djibouti",
+      "status": "hold - exact 2023 body without current jurisdictional renewal",
+      "reason": "A 2023 announcement of the Metropolis of Aksum directly names the church and the Greek Community of Djibouti. The current archdiocesan profile, updated in 2025, defines the see as Ethiopia and Eritrea and no longer names Djibouti. The body is retained for verification rather than silently assigned to a current parent.",
+      "sources": [
+        "https://orthodoxtimes.com/the-president-of-the-greek-community-of-djibouti-fell-asleep-in-the-lord/",
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-aksum/?lang=en"
+      ]
+    },
+    {
+      "candidate_id": "er-map-asmara-saint-george",
+      "country": "ER",
+      "name": "Saint George Greek Orthodox Church in Asmara",
+      "status": "hold - map identity conflicts with the direct church report",
+      "reason": "Independent map directories label an Asmara building as Saint George. The direct 2023 Aksum report instead identifies the community church as Evangelistria Virgin Mary. The map label is not published as a second body without a competent Church source reconciling the identities.",
+      "sources": [
+        "https://orthodox-world.org/en/c/66/eritrea",
+        "https://orthodoxtimes.com/the-greek-orthodox-church-of-eritrea-rose-from-the-ashes/"
+      ]
+    },
+    {
+      "candidate_id": "so-ru-territorial-scope",
+      "country": "SO",
+      "name": "Somalia within the Russian North African diocesan territory",
+      "status": "audited - no exact current separately named worship body",
+      "reason": "The current diocesan profile includes Somalia in territorial responsibility but its active-country and parish sections name no Somali parish, chapel, monastery, mission, or organized community. Territorial responsibility alone is not a body row.",
+      "sources": [
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
+      ]
+    },
+    {
+      "candidate_id": "so-somaliland-no-public-body",
+      "country": "SO",
+      "name": "Somaliland Eastern Orthodox audit",
+      "status": "audited - no exact current canonical body",
+      "reason": "Current competent Eastern Orthodox rosters and direct institutional reports name no parish, chapel, monastery, mission, or organized worship community in Somaliland. General Christian-presence material and foreign military worship are not treated as local Church bodies.",
+      "sources": [
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-aksum/?lang=en"
+      ]
+    },
+    {
+      "candidate_id": "dj-ru-territorial-scope",
+      "country": "DJ",
+      "name": "Djibouti within the Russian North African diocesan territory",
+      "status": "audited - no exact current separately named worship body",
+      "reason": "The current diocesan profile includes Djibouti in territorial responsibility but does not include it among the countries with active parishes and names no exact body there.",
+      "sources": [
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
+      ]
+    },
+    {
+      "candidate_id": "er-ru-territorial-scope",
+      "country": "ER",
+      "name": "Eritrea within the Russian North African diocesan territory",
+      "status": "audited - no additional exact current body",
+      "reason": "The current diocesan profile includes Eritrea in territorial responsibility but does not include it among the countries with active parishes and names no exact body there. The two exact Alexandrian churches are preserved under their competent parent without duplication.",
+      "sources": [
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-aksum/?lang=en"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Patriarchate of Alexandria, Holy Archdiocese of Aksum",
+      "result": "The current profile confirms Eritrea within the archdiocese. Direct Aksum reporting identifies the Annunciation community church in Asmara and the Holy Forerunner and John the Baptist church in Keren, and both are published. The exact Djibouti church remains held because the current profile no longer includes Djibouti.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-aksum/?lang=en",
+        "https://orthodoxtimes.com/the-greek-orthodox-church-of-eritrea-rose-from-the-ashes/",
+        "https://orthodoxtimes.com/divine-liturgy-after-40-years-in-keren-eritrea/"
+      ]
+    },
+    {
+      "jurisdiction": "Moscow Patriarchate, Diocese of Northern Africa",
+      "result": "The current roster places Djibouti, Eritrea, and Somalia within territorial responsibility but names no active parish in any of them. No body is inferred from scope alone.",
+      "sources": [
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
+      ]
+    },
+    {
+      "jurisdiction": "Ethiopia existing package reconciliation",
+      "result": "The existing Ethiopia package already publishes Saint Frumentius Cathedral in Addis Ababa and retains the Dire Dawa and Russian House leads for verification. This package adds no Ethiopian row and creates no duplicate.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-aksum/?lang=en",
+        "https://www.patriarchateofalexandria.com/istoriki-enthronisi-toy-neoy-mitropolitoy-axomis/"
+      ]
+    },
+    {
+      "jurisdiction": "Other canonical Local Church and diaspora rosters",
+      "result": "Current canonical regional directories were checked without establishing another exact current Eastern Orthodox body in Djibouti, Eritrea, Somalia, or Somaliland. This is a bounded directory result rather than a general absence claim.",
+      "sources": [
+        "https://directory.synod.com/listings/",
+        "https://www.antiochian.org.au/",
+        "https://www.orthodoxafrica.org/"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "scope": "Eritrean and Ethiopian Orthodox Tewahedo churches",
+      "result": "These bodies belong to the Oriental Orthodox communion and are not merged into this Eastern Orthodox directory. Their much larger local presence does not establish an Eastern Orthodox body.",
+      "sources": [
+        "https://www.oikoumene.org/church-families/orthodox-churches-oriental",
+        "https://portal.eotc.et/en/home"
+      ]
+    }
+  ]
+}
