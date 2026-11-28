@@ -1,0 +1,2913 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "AK",
+  "checked": "2026-11-28",
+  "rows_by_parent": {
+    "oca-alaska": [
+      {
+        "id": "us-ak-oca-adak-saint-innocent",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Innocent Church",
+        "local": "St. Innocent Church",
+        "dedication": "St. Innocent",
+        "seat": "Adak",
+        "address": [
+          "Adak, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-adasic"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frjandrew@gmail.com"
+        ],
+        "phones": [
+          "907-830-0114"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-adasic"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-akhiok-protection-of-the-theotokos",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Protection of the Theotokos Church",
+        "local": "Protection of the Theotokos Church",
+        "dedication": "Protection of the Theotokos",
+        "seat": "Akhiok",
+        "address": [
+          "Akhiok, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-akhptc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frjohndunlop@gmail.com"
+        ],
+        "phones": [
+          "907-654-7344"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-akhptc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-akiachak-saint-john-the-forerunner",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. John the Forerunner Mission",
+        "local": "St. John the Forerunner Mission",
+        "dedication": "St. John the Forerunner",
+        "seat": "Akiachak",
+        "address": [
+          "PO Box 51128 Akiachak, AK 99551"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-akisjf"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "nicholailarson@gmail.com"
+        ],
+        "phones": [
+          "907-545-6411"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-akisjf"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-akutan-saint-alexander-nevsky",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Alexander Nevsky Church",
+        "local": "St. Alexander Nevsky Church",
+        "dedication": "St. Alexander Nevsky",
+        "seat": "Akutan",
+        "address": [
+          "Akutan, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-akusan"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr.daniel.charles@gmail.com"
+        ],
+        "phones": [
+          "907-759-3424"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-akusan"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-aleknagik-holy-resurrection",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Resurrection Church",
+        "local": "Holy Resurrection Church",
+        "dedication": "Holy Resurrection",
+        "seat": "Aleknagik",
+        "address": [
+          "Aleknagik, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-alehrc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "igumlickpuk@gmail.com"
+        ],
+        "phones": [
+          "907-596-8424"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-alehrc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-anchorage-protecting-veil-of-the-theotokos",
+        "parent": "oca-alaska",
+        "kind": "monastery",
+        "rank": "Monastic Community",
+        "name": "Protecting Veil of the Theotokos Orthodox Community",
+        "local": "Protecting Veil of the Theotokos Orthodox Community",
+        "dedication": "Protecting Veil of the Theotokos",
+        "seat": "Anchorage",
+        "address": [
+          "PO Box 211271 Anchorage, AK 99521-1271"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-ancpvt",
+          "https://www.oca.org/directories/monastic-communities"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "907-274-8001"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-ancpvt"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-anchorage-saint-innocent",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. Innocent Cathedral",
+        "local": "St. Innocent Cathedral",
+        "dedication": "St. Innocent",
+        "seat": "Anchorage",
+        "address": [
+          "401 Turpin St Anchorage, AK 99521-5407"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-ancsik",
+          "https://www.stinnocentcathedral.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stinnocentcathedral.org/",
+        "emails": [
+          "accounting@stinnocentcathedral.org",
+          "bookstore@stinnocentcathedral.org",
+          "dean@stinnocentcathedral.org",
+          "secretary@odosa.org"
+        ],
+        "phones": [
+          "907-310-3232",
+          "907-333-9723",
+          "907-351-6075"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-ancsik",
+          "https://www.stinnocentcathedral.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-anchorage-saint-tikhon-of-moscow",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Tikhon of Moscow Church",
+        "local": "St. Tikhon of Moscow Church",
+        "dedication": "St. Tikhon of Moscow",
+        "seat": "Anchorage",
+        "address": [
+          "15396 Old Seward Hwy Anchorage, AK 99516"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-ancstm",
+          "https://sainttikhon.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://sainttikhon.org/",
+        "emails": [
+          "akhokh@hotmail.com",
+          "andrei.tepper@gmail.com",
+          "joann@sainttikhon.org",
+          "nelfarm@mtaonline.net",
+          "rector@sainttikhon.org"
+        ],
+        "phones": [
+          "907-240-1888",
+          "907-373-3350",
+          "907-632-1864",
+          "907-841-7409"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-ancstm",
+          "https://sainttikhon.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-angoon-saint-john-the-baptist",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Baptist Church",
+        "local": "St. John the Baptist Church",
+        "dedication": "St. John the Baptist",
+        "seat": "Angoon",
+        "address": [
+          "Angoon, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-angsjb"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "priesthermanbelt@stmichaelcathedral.org"
+        ],
+        "phones": [
+          "907-586-1179",
+          "907-747-8120"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-angsjb"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-aniak-protection-of-the-theotokos",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Protection of the Theotokos Church",
+        "local": "Protection of the Theotokos Church",
+        "dedication": "Protection of the Theotokos",
+        "seat": "Aniak",
+        "address": [
+          "PO Box 201 Aniak, AK 99557-0201"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-aniptc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "ftstephan_heckman@yahoo.com"
+        ],
+        "phones": [
+          "907-549-3827"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-aniptc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-atka-saint-nicholas",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Atka",
+        "address": [
+          "Atka, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-atksnc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr.daniel.charles@gmail.com"
+        ],
+        "phones": [
+          "907-759-3424",
+          "907-839-2237"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-atksnc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-atmautluak-saint-herman-of-alaska",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Herman of Alaska Church",
+        "local": "St. Herman of Alaska Church",
+        "dedication": "St. Herman of Alaska",
+        "seat": "Atmautluak",
+        "address": [
+          "Atmautluak, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-atmsha"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr_jkeene@yahoo.com"
+        ],
+        "phones": [
+          "907-553-5526",
+          "907-757-2032"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-atmsha"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-bethel-saint-sophia",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Sophia Church",
+        "local": "St. Sophia Church",
+        "dedication": "St. Sophia",
+        "seat": "Bethel",
+        "address": [
+          "600 Manignaq St Bethel, AK 99559"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-betssc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "edtrefon@gmail.com"
+        ],
+        "phones": [
+          "907-545-7828"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-betssc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-chenega-bay-nativity-of-the-theotokos",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Nativity of the Theotokos Church",
+        "local": "Nativity of the Theotokos Church",
+        "dedication": "Nativity of the Theotokos",
+        "seat": "Chenega Bay",
+        "address": [
+          "Chenega Bay, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-chentc"
+        ],
+        "checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-chignik-lake-saint-nicholas",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Chignik Lake",
+        "address": [
+          "PO Box 48002 Chignik Lake, AK 99548"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-chlsnc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "igumlickpuk@gmail.com"
+        ],
+        "phones": [
+          "907-596-8424"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-chlsnc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-chignik-lagoon-chignik-lagoon",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Chignik Lagoon Mission",
+        "local": "Chignik Lagoon Mission",
+        "dedication": "Chignik Lagoon",
+        "seat": "Chignik Lagoon",
+        "address": [
+          "Chignik Lagoon, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-chvclm"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "igumlickpuk@gmail.com"
+        ],
+        "phones": [
+          "907-596-8424",
+          "907-845-2222"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-chvclm"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-clarks-point-saint-innocent-enlightener-of-alaska",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Innocent Enlightener of Alaska Mission",
+        "local": "St. Innocent Enlightener of Alaska Mission",
+        "dedication": "St. Innocent Enlightener of Alaska",
+        "seat": "Clarks Point",
+        "address": [
+          "Clarks Point, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-clpocx"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "igumlickpuk@gmail.com"
+        ],
+        "phones": [
+          "907-596-8424"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-clpocx"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-cordova-saint-michael-the-archangel",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Michael the Archangel Church",
+        "local": "St. Michael the Archangel Church",
+        "dedication": "St. Michael the Archangel",
+        "seat": "Cordova",
+        "address": [
+          "Cordova, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-corsma"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr_vasily_fisher@yahoo.com"
+        ],
+        "phones": [
+          "907-424-3690",
+          "907-737-2217"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-corsma"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-crooked-creek-saint-nicholas",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Crooked Creek",
+        "address": [
+          "Crooked Creek, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-crcsnc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr.michael.fredericks@gmail.com"
+        ],
+        "phones": [
+          "907-764-5826"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-crcsnc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-dillingham-saint-seraphim-of-sarov",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Seraphim of Sarov Church",
+        "local": "St. Seraphim of Sarov Church",
+        "dedication": "St. Seraphim of Sarov",
+        "seat": "Dillingham",
+        "address": [
+          "PO Box 533 Dillingham, AK 99576"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-dilsss"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "dcnjamesgust@yahoo.com"
+        ],
+        "phones": [
+          "907-693-6448"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-dilsss"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-eek-saint-michael-the-archangel",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Michael the Archangel Church",
+        "local": "St. Michael the Archangel Church",
+        "dedication": "St. Michael the Archangel",
+        "seat": "Eek",
+        "address": [
+          "Eek, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-eeksma"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr.alexander.larson@yahoo.com"
+        ],
+        "phones": [
+          "907-737-2026"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-eeksma"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-nanwalek-ss-sergius-herman-of-valaam",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "SS. Sergius/Herman of Valaam Church",
+        "local": "SS. Sergius/Herman of Valaam Church",
+        "dedication": "SS. Sergius/Herman of Valaam",
+        "seat": "Nanwalek",
+        "address": [
+          "Nanwalek, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-egcssh"
+        ],
+        "checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-egegik-transfiguration-of-our-lord",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Transfiguration of Our Lord Church",
+        "local": "Transfiguration of Our Lord Church",
+        "dedication": "Transfiguration of Our Lord",
+        "seat": "Egegik",
+        "address": [
+          "Egegik, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-egetol"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "igumlickpuk@gmail.com"
+        ],
+        "phones": [
+          "907-596-8424"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-egetol"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-eklutna-saint-nicholas",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Eklutna",
+        "address": [
+          "Eklutna, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-eklsnc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "vice.chancellor@odosa.org"
+        ],
+        "phones": [
+          "719-761-8214",
+          "907-688-6026"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-eklsnc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-ekuk-saint-nicholas",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "St. Nicholas Chapel",
+        "local": "St. Nicholas Chapel",
+        "dedication": "St. Nicholas",
+        "seat": "Ekuk",
+        "address": [
+          "General Delivery Ekuk, AK 99576"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-ekusnc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "igumlickpuk@gmail.com"
+        ],
+        "phones": [
+          "907-596-8424"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-ekusnc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-ekwok-saint-john",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John Church",
+        "local": "St. John Church",
+        "dedication": "St. John",
+        "seat": "Ekwok",
+        "address": [
+          "General Delivery Ekwok, AK 99580"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-ekwsjc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "igumlickpuk@gmail.com"
+        ],
+        "phones": [
+          "907-596-8424"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-ekwsjc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-fairbanks-saint-herman",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Herman Church",
+        "local": "St. Herman Church",
+        "dedication": "St. Herman",
+        "seat": "Fairbanks",
+        "address": [
+          "2180 Goldstream Rd Fairbanks, AK 99709"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-fabshc",
+          "https://www.sthermanchurch.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.sthermanchurch.org/",
+        "emails": [
+          "frandrew@sthermanchurch.org",
+          "priestandr3w@gmail.com"
+        ],
+        "phones": [
+          "907-378-6818",
+          "907-458-0525",
+          "907-712-7907"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-fabshc",
+          "https://www.sthermanchurch.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-false-pass-saint-nicholas",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "False Pass",
+        "address": [
+          "False Pass, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-flpsnc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "andrei.tepper@gmail.com"
+        ],
+        "phones": [
+          "907-240-7008"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-flpsnc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-hoonah-saint-nicholas",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Hoonah",
+        "address": [
+          "159 Front Street Hoonah, AK 99829"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-honsnc",
+          "https://www.facebook.com/StNicholasHoonah"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.facebook.com/StNicholasHoonah",
+        "emails": [
+          "priesthermanbelt@stmichaelcathedral.org"
+        ],
+        "phones": [
+          "907-747-8120"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-honsnc",
+          "https://www.facebook.com/StNicholasHoonah"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-igiugig-saint-nicholas",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Igiugig",
+        "address": [
+          "General Delivery Igiugig, AK 99613"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-igisnc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "vrevdavid@gmail.com"
+        ],
+        "phones": [
+          "907-533-3208",
+          "907-571-7011"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-igisnc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-juneau-saint-nicholas",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Juneau",
+        "address": [
+          "326 5th St Juneau, AK 99801"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-junsnc",
+          "https://stnicholasjuneau.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://stnicholasjuneau.org/",
+        "emails": [
+          "frmaxim@stnicholasjuneau.org",
+          "juneau@stnicholasjuneau.org"
+        ],
+        "phones": [
+          "907-586-1023",
+          "940-395-3858"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-junsnc",
+          "https://stnicholasjuneau.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-kokhanok-ss-peter-and-paul",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "SS. Peter and Paul Church",
+        "local": "SS. Peter and Paul Church",
+        "dedication": "SS. Peter and Paul",
+        "seat": "Kokhanok",
+        "address": [
+          "Kokhanok, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-kakspp"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "vrevdavid@gmail.com"
+        ],
+        "phones": [
+          "907-571-7011"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-kakspp"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-karluk-ascension-of-our-lord",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Ascension of Our Lord Church",
+        "local": "Ascension of Our Lord Church",
+        "dedication": "Ascension of Our Lord",
+        "seat": "Karluk",
+        "address": [
+          "Karluk, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-karaol"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "907-486-3854"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-karaol"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-kasigluk-holy-trinity",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "dedication": "Holy Trinity",
+        "seat": "Kasigluk",
+        "address": [
+          "Kasigluk, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-kashtc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "noahandrewsr51@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-kashtc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-kenai-holy-assumption-of-the-virgin-mary",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Assumption of the Virgin Mary Church",
+        "local": "Holy Assumption of the Virgin Mary Church",
+        "dedication": "Holy Assumption of the Virgin Mary",
+        "seat": "Kenai",
+        "address": [
+          "1105 Mission Ave Kenai, AK 99611"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-kendvm",
+          "https://www.holyassumptionkenai.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.holyassumptionkenai.org/",
+        "emails": [
+          "fr_vasily_fisher@yahoo.com",
+          "rector@holyassumptionkenai.org"
+        ],
+        "phones": [
+          "907-283-4122",
+          "907-737-2217"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-kendvm",
+          "https://www.holyassumptionkenai.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-king-cove-saint-herman",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Herman Church",
+        "local": "St. Herman Church",
+        "dedication": "St. Herman",
+        "seat": "King Cove",
+        "address": [
+          "PO Box 169 King Cove, AK 99612"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-kgcshc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "igumlickpuk@gmail.com"
+        ],
+        "phones": [
+          "907-596-8424"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-kgcshc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-kipnuk-ss-cyril-and-methodius",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "SS. Cyril and Methodius Mission",
+        "local": "SS. Cyril and Methodius Mission",
+        "dedication": "SS. Cyril and Methodius",
+        "seat": "Kipnuk",
+        "address": [
+          "Kipnuk, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-kipcmc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "noahandrewsr51@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-kipcmc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-kodiak-holy-resurrection",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Holy Resurrection Cathedral",
+        "local": "Holy Resurrection Cathedral",
+        "dedication": "Holy Resurrection",
+        "seat": "Kodiak",
+        "address": [
+          "PO Box 55 Kodiak, AK 99615"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-kodhrc",
+          "https://holy-resurrection-cathedr-678584.square.site/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://holy-resurrection-cathedr-678584.square.site/",
+        "phones": [
+          "907-486-3854",
+          "907-486-5532"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-kodhrc",
+          "https://holy-resurrection-cathedr-678584.square.site/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-kodiak-all-saints-of-alaska",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "All Saints of Alaska Chapel",
+        "local": "All Saints of Alaska Chapel",
+        "dedication": "All Saints of Alaska",
+        "seat": "Kodiak",
+        "address": [
+          "414 Mission Rd Kodiak, AK 99615"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-kodshs"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frjohndunlop@gmail.com"
+        ],
+        "phones": [
+          "907-486-3524",
+          "907-654-7344"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-kodshs"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-koliganek-saint-michael-the-archangel",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Michael the Archangel Church",
+        "local": "St. Michael the Archangel Church",
+        "dedication": "St. Michael the Archangel",
+        "seat": "Koliganek",
+        "address": [
+          "PO Box 5037 Koliganek, AK 99576"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-kolsma"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "igumlickpuk@gmail.com"
+        ],
+        "phones": [
+          "907-596-8424"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-kolsma"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-kongiganak-saint-gabriel",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Gabriel Church",
+        "local": "St. Gabriel Church",
+        "dedication": "St. Gabriel",
+        "seat": "Kongiganak",
+        "address": [
+          "Kongiganak, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-konsgc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "noahandrewdr51@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-konsgc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-lower-kalskag-saint-seraphim",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Seraphim Church",
+        "local": "St. Seraphim Church",
+        "dedication": "St. Seraphim",
+        "seat": "Lower Kalskag",
+        "address": [
+          "Lower Kalskag, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-kusssc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "ftstephan_heckman@yahoo.com"
+        ],
+        "phones": [
+          "907-549-3827"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-kusssc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-kwethluk-saint-nicholas",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Kwethluk",
+        "address": [
+          "Box 92 Kwethluk, AK 99621"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-kwesnc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "nicholailarson@gmail.com"
+        ],
+        "phones": [
+          "907-545-6411"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-kwesnc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-kwigillingok-saint-michael",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Michael Church",
+        "local": "St. Michael Church",
+        "dedication": "St. Michael",
+        "seat": "Kwigillingok",
+        "address": [
+          "Kwigillingok, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-kwismc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "noahandrewsr51@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-kwismc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-larsen-bay-saint-herman",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Herman Church",
+        "local": "St. Herman Church",
+        "dedication": "St. Herman",
+        "seat": "Larsen Bay",
+        "address": [
+          "Larsen Bay, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-labshc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frjohndunlop@gmail.com"
+        ],
+        "phones": [
+          "907-486-5800",
+          "907-654-7344"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-labshc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-levelock-protection-of-the-virgin-mary",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Protection of the Virgin Mary Church",
+        "local": "Protection of the Virgin Mary Church",
+        "dedication": "Protection of the Virgin Mary",
+        "seat": "Levelock",
+        "address": [
+          "Levelock, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-levpvm"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "igumlickpuk@gmail.com"
+        ],
+        "phones": [
+          "907-596-8424"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-levpvm"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-lime-village-ss-constantine-and-helen",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "SS. Constantine and Helen Church",
+        "local": "SS. Constantine and Helen Church",
+        "dedication": "SS. Constantine and Helen",
+        "seat": "Lime Village",
+        "address": [
+          "Lime Village, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-lmvsch"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frsimeon@stjuvenalywasilla.org"
+        ],
+        "phones": [
+          "719-761-8214"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-lmvsch"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-chuathbaluk-saint-sergius",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Sergius Church",
+        "local": "St. Sergius Church",
+        "dedication": "St. Sergius",
+        "seat": "Chuathbaluk",
+        "address": [
+          "Chuathbaluk via Aniak Chuathbaluk, AK 99557"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-lrmssc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr.michael.fredericks@gmail.com"
+        ],
+        "phones": [
+          "907-310-7574"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-lrmssc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-marshall-protection-of-the-theotokos",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Protection of the Theotokos Church",
+        "local": "Protection of the Theotokos Church",
+        "dedication": "Protection of the Theotokos",
+        "seat": "Marshall",
+        "address": [
+          "Marshall, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-marsmc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frmaxisaac@yahoo.com"
+        ],
+        "phones": [
+          "907-549-3827",
+          "907-679-2002"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-marsmc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-mountain-village-saint-peter-the-aleut",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Peter the Aleut Church",
+        "local": "St. Peter the Aleut Church",
+        "dedication": "St. Peter the Aleut",
+        "seat": "Mountain Village",
+        "address": [
+          "PO Box 139 Mountain Village, AK 99632"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-mtvspa"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frvictor_ak@hotmail.com"
+        ],
+        "phones": [
+          "907-545-3223"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-mtvspa"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-naknek-saint-anna-the-mother-of-the-theotokos",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Anna the Mother of the Theotokos Church",
+        "local": "St. Anna the Mother of the Theotokos Church",
+        "dedication": "St. Anna the Mother of the Theotokos",
+        "seat": "Naknek",
+        "address": [
+          "Naknek, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-naksjb"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "igumlickpuk@gmail.com"
+        ],
+        "phones": [
+          "907-596-8424"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-naksjb"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-napaskiak-saint-jacob-the-apostle",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Jacob the Apostle Church",
+        "local": "St. Jacob the Apostle Church",
+        "dedication": "St. Jacob the Apostle",
+        "seat": "Napaskiak",
+        "address": [
+          "Napaskiak, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-napsjc"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "907-737-2026"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-napsjc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-newhalen-transfiguration-of-our-lord",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Transfiguration of Our Lord Church",
+        "local": "Transfiguration of Our Lord Church",
+        "dedication": "Transfiguration of Our Lord",
+        "seat": "Newhalen",
+        "address": [
+          "PO Box 225 Newhalen, AK 99606"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-nehtol"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "vrevdavid@gmail.com"
+        ],
+        "phones": [
+          "907-571-7011"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-nehtol"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-nikolski-saint-nicholas",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Nikolski",
+        "address": [
+          "c/o Julia and Arseny Dushkin General Delivery Nikolski, AK 99638"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-niksnc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr.daniel.charles@gmail.com"
+        ],
+        "phones": [
+          "907-576-2206",
+          "907-576-2210",
+          "907-759-3424"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-niksnc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-ninilchik-transfiguration-of-our-lord",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Transfiguration of Our Lord Church",
+        "local": "Transfiguration of Our Lord Church",
+        "dedication": "Transfiguration of Our Lord",
+        "seat": "Ninilchik",
+        "address": [
+          "Ninilchik, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-nintol"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr_vasily_fisher@yahoo.com"
+        ],
+        "phones": [
+          "907-737-2217"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-nintol"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-nikolai-saint-peter-the-apostle",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Peter the Apostle Church",
+        "local": "St. Peter the Apostle Church",
+        "dedication": "St. Peter the Apostle",
+        "seat": "Nikolai",
+        "address": [
+          "PO Box 9130 Nikolai, AK 99691-0030"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-nkosnc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frjandrew@gmail.com"
+        ],
+        "phones": [
+          "907-830-0114"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-nkosnc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-nondalton-saint-nicholas",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Nondalton",
+        "address": [
+          "Nondalton, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-nonsnc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "vrevdavid@gmail.com"
+        ],
+        "phones": [
+          "907-571-7011"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-nonsnc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-napakiak-saint-innocent",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Innocent Mission",
+        "local": "St. Innocent Mission",
+        "dedication": "St. Innocent",
+        "seat": "Napakiak",
+        "address": [
+          "Napakiak, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-npksic"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "qulicaq99@yahoo.com"
+        ],
+        "phones": [
+          "907-738-8929"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-npksic"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-new-stuyahok-saint-sergius",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Sergius Church",
+        "local": "St. Sergius Church",
+        "dedication": "St. Sergius",
+        "seat": "New Stuyahok",
+        "address": [
+          "New Stuyahok, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-nstssc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr.alexieaskoak@gmail.com"
+        ],
+        "phones": [
+          "907-693-6023"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-nstssc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-nunapitchuk-presentation-of-the-theotokos",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Presentation of the Theotokos Church",
+        "local": "Presentation of the Theotokos Church",
+        "dedication": "Presentation of the Theotokos",
+        "seat": "Nunapitchuk",
+        "address": [
+          "Nunapitchuk, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-nunptc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr_jkeene@yahoo.com"
+        ],
+        "phones": [
+          "907-757-2032"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-nunptc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-old-harbor-three-saints",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Three Saints Church",
+        "local": "Three Saints Church",
+        "dedication": "Three Saints",
+        "seat": "Old Harbor",
+        "address": [
+          "PO Box 3 Old Harbor, AK 99643"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-olhtsc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "joebilly2850@icloud.com"
+        ],
+        "phones": [
+          "907-286-2294",
+          "907-843-3644"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-olhtsc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-oscarville-saint-matthew",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Matthew Mission",
+        "local": "St. Matthew Mission",
+        "dedication": "St. Matthew",
+        "seat": "Oscarville",
+        "address": [
+          "Oscarville, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-oscsmc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "qulicaq99@yahoo.com"
+        ],
+        "phones": [
+          "907-738-8929"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-oscsmc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-ouzinkie-nativity-of-our-lord",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Nativity of Our Lord Church",
+        "local": "Nativity of Our Lord Church",
+        "dedication": "Nativity of Our Lord",
+        "seat": "Ouzinkie",
+        "address": [
+          "Box 62 Ouzinkie, AK 99644"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-ouznol"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frjohndunlop@gmail.com"
+        ],
+        "phones": [
+          "907-654-7344"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-ouznol"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-perryville-saint-john-the-theologian",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Theologian Church",
+        "local": "St. John the Theologian Church",
+        "dedication": "St. John the Theologian",
+        "seat": "Perryville",
+        "address": [
+          "PO Box 98 Perryville, AK 99648"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-persjt"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "igumlickpuk@gmail.com"
+        ],
+        "phones": [
+          "907-596-8424"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-persjt"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-pitkas-point-ss-peter-and-paul",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "SS. Peter and Paul Church",
+        "local": "SS. Peter and Paul Church",
+        "dedication": "SS. Peter and Paul",
+        "seat": "Pitkas Point",
+        "address": [
+          "Pitkas Point, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-pipspp"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frvictor_ak@hotmail.com"
+        ],
+        "phones": [
+          "907-545-3223"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-pipspp"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-pilot-station-transfiguration-of-our-lord",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Transfiguration of Our Lord Church",
+        "local": "Transfiguration of Our Lord Church",
+        "dedication": "Transfiguration of Our Lord",
+        "seat": "Pilot Station",
+        "address": [
+          "PO Box 5010 Pilot Station, AK 99650"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-pistol"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "ftstephan_heckman@yahoo.com"
+        ],
+        "phones": [
+          "907-549-3827"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-pistol"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-pilot-point-saint-nicholas",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Pilot Point",
+        "address": [
+          "PO Box 476 Pilot Point, AK 99649"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-plpsnc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "igumlickpuk@gmail.com"
+        ],
+        "phones": [
+          "907-596-8424"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-plpsnc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-portage-creek-saint-basil",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Basil Church",
+        "local": "St. Basil Church",
+        "dedication": "St. Basil",
+        "seat": "Portage Creek",
+        "address": [
+          "Portage Creek, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-ptcsbc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "igumlickpuk@gmail.com"
+        ],
+        "phones": [
+          "907-596-8424"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-ptcsbc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-port-graham-saint-herman-of-alaska",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Herman of Alaska Church",
+        "local": "St. Herman of Alaska Church",
+        "dedication": "St. Herman of Alaska",
+        "seat": "Port Graham",
+        "address": [
+          "Port Graham, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-ptgsha"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr_vasily_fisher@yahoo.com"
+        ],
+        "phones": [
+          "907-235-8088",
+          "907-737-2217"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-ptgsha"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-port-heiden-saint-matrona",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Matrona Church",
+        "local": "St. Matrona Church",
+        "dedication": "St. Matrona",
+        "seat": "Port Heiden",
+        "address": [
+          "Port Heiden, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-pthsmc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "igumlickpuk@gmail.com"
+        ],
+        "phones": [
+          "907-596-8424"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-pthsmc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-port-lions-nativity-of-the-theotokos",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Nativity of the Theotokos Church",
+        "local": "Nativity of the Theotokos Church",
+        "dedication": "Nativity of the Theotokos",
+        "seat": "Port Lions",
+        "address": [
+          "Port Lions, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-ptlntc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frjohndunlop@gmail.com"
+        ],
+        "phones": [
+          "907-654-7344"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-ptlntc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-quinhagak-saint-juvenaly",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Juvenaly Mission",
+        "local": "St. Juvenaly Mission",
+        "dedication": "St. Juvenaly",
+        "seat": "Quinhagak",
+        "address": [
+          "Quinhagak, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-quisjc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr.alexander.larson@yahoo.com"
+        ],
+        "phones": [
+          "907-737-2026"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-quisjc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-russian-mission-elevation-of-the-holy-cross",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Elevation of the Holy Cross Church",
+        "local": "Elevation of the Holy Cross Church",
+        "dedication": "Elevation of the Holy Cross",
+        "seat": "Russian Mission",
+        "address": [
+          "Russian Mission, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-rumehc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "ftstephan_heckman@yahoo.com"
+        ],
+        "phones": [
+          "907-549-3827",
+          "907-584-2117"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-rumehc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-sand-point-saint-nicholas",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Sand Point",
+        "address": [
+          "PO Box 149 Sand Point, AK 99661"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-sdpsnc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "igumlickpuk@gmail.com"
+        ],
+        "phones": [
+          "907-596-8424"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-sdpsnc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-seldovia-saint-nicholas",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Seldovia",
+        "address": [
+          "Seldovia, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-selsnc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr_vasily_fisher@yahoo.com"
+        ],
+        "phones": [
+          "907-737-2217"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-selsnc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-sitka-annunciation-of-the-theotokos",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Annunciation of the Theotokos Chapel",
+        "local": "Annunciation of the Theotokos Chapel",
+        "dedication": "Annunciation of the Theotokos",
+        "seat": "Sitka",
+        "address": [
+          "PO Box 697 Sitka, AK 99835-0697"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-sitatc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "priesthermanbelt@stmichaelcathedral.org"
+        ],
+        "phones": [
+          "907-747-8120"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-sitatc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-sitka-saint-michael-the-archangel",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. Michael the Archangel Cathedral",
+        "local": "St. Michael the Archangel Cathedral",
+        "dedication": "St. Michael the Archangel",
+        "seat": "Sitka",
+        "address": [
+          "240 Lincoln St Sitka, AK 99835-0697"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-sitsmk",
+          "https://stmichaelcathedral.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://stmichaelcathedral.org/",
+        "emails": [
+          "priesthermanbelt@stmichaelcathedral.org"
+        ],
+        "phones": [
+          "907-747-8120"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-sitsmk",
+          "https://stmichaelcathedral.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-sleetmute-ss-peter-and-paul",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "SS. Peter and Paul Church",
+        "local": "SS. Peter and Paul Church",
+        "dedication": "SS. Peter and Paul",
+        "seat": "Sleetmute",
+        "address": [
+          "Sleetmute, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-slespp"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr.michael.fredericks@gmail.com"
+        ],
+        "phones": [
+          "907-764-5826"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-slespp"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-south-naknek-elevation-of-the-holy-cross",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Elevation of the Holy Cross Church",
+        "local": "Elevation of the Holy Cross Church",
+        "dedication": "Elevation of the Holy Cross",
+        "seat": "South Naknek",
+        "address": [
+          "PO Box 70105 South Naknek, AK 99670"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-sonehc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "igumlickpuk@gmail.com"
+        ],
+        "phones": [
+          "907-596-8424"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-sonehc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-spruce-island-ss-sergius-herman-of-valaam",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "SS. Sergius/Herman of Valaam Church",
+        "local": "SS. Sergius/Herman of Valaam Church",
+        "dedication": "SS. Sergius/Herman of Valaam",
+        "seat": "Spruce Island",
+        "address": [
+          "Spruce Island, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-spinvm"
+        ],
+        "checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-saint-george-island-saint-george",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "seat": "Saint George Island",
+        "address": [
+          "Saint George Island, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-stgsgc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "aclekanof@gmail.com",
+          "fr.daniel.charles@gmail.com",
+          "oceanmists61@yahoo.com"
+        ],
+        "phones": [
+          "907-759-3424",
+          "907-859-2250"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-stgsgc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-saint-michael-orthodox-community",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Orthodox Community",
+        "name": "Orthodox Community",
+        "local": "Orthodox Community",
+        "dedication": "Orthodox Community",
+        "seat": "Saint Michael",
+        "address": [
+          "Saint Michael, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-stmocx"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "ftstephan_heckman@yahoo.com"
+        ],
+        "phones": [
+          "907-549-3827"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-stmocx"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-saint-paul-island-ss-peter-and-paul",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "SS. Peter and Paul Church",
+        "local": "SS. Peter and Paul Church",
+        "dedication": "SS. Peter and Paul",
+        "seat": "Saint Paul Island",
+        "address": [
+          "Saint Paul Island, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-stpspp"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr.daniel.charles@gmail.com"
+        ],
+        "phones": [
+          "907-759-3424"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-stpspp"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-stony-river-saint-herman",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Herman Church",
+        "local": "St. Herman Church",
+        "dedication": "St. Herman",
+        "seat": "Stony River",
+        "address": [
+          "Stony River, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-strshc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr.michael.fredericks@gmail.com"
+        ],
+        "phones": [
+          "907-764-5826"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-strshc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-tatitlek-saint-nicholas",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Tatitlek",
+        "address": [
+          "Tatitlek, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-tatsnc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr_vasily_fisher@yahoo.com"
+        ],
+        "phones": [
+          "907-737-2217"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-tatsnc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-telida-saint-basil",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Basil Church",
+        "local": "St. Basil Church",
+        "dedication": "St. Basil",
+        "seat": "Telida",
+        "address": [
+          "Telida, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-telsbc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frjandrew@gmail.com"
+        ],
+        "phones": [
+          "907-830-0114"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-telsbc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-tuluksak-saint-prince-rastislav",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Prince Rastislav Mission",
+        "local": "St. Prince Rastislav Mission",
+        "dedication": "St. Prince Rastislav",
+        "seat": "Tuluksak",
+        "address": [
+          "Tuluksak, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-tulspr"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "nicholailarson@gmail.com"
+        ],
+        "phones": [
+          "907-545-6411"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-tulspr"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-tuntutuliak-saint-agaphia",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Agaphia Church",
+        "local": "St. Agaphia Church",
+        "dedication": "St. Agaphia",
+        "seat": "Tuntutuliak",
+        "address": [
+          "Tuntutuliak, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-tunsac"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "nicholailarson@gmail.com"
+        ],
+        "phones": [
+          "907-545-6411"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-tunsac"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-tyonek-saint-nicholas",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Tyonek",
+        "address": [
+          "Tyonek, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-tyosnc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frjandrew@gmail.com"
+        ],
+        "phones": [
+          "907-830-0114"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-tyosnc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-unalaska-holy-ascension-of-our-lord",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Holy Ascension of Our Lord Cathedral",
+        "local": "Holy Ascension of Our Lord Cathedral",
+        "dedication": "Holy Ascension of Our Lord",
+        "seat": "Unalaska",
+        "address": [
+          "Unalaska, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-unahak"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr.daniel.charles@gmail.com"
+        ],
+        "phones": [
+          "907-581-6404",
+          "907-759-3424"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-unahak"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-valdez-saint-nicholas",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Orthodox Community",
+        "name": "St. Nicholas Orthodox Community",
+        "local": "St. Nicholas Orthodox Community",
+        "dedication": "St. Nicholas",
+        "seat": "Valdez",
+        "address": [
+          "Valdez, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-valsnc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr_vasily_fisher@yahoo.com"
+        ],
+        "phones": [
+          "907-333-9723",
+          "907-737-2217",
+          "907-835-3697",
+          "907-835-4529",
+          "907-835-6963"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-valsnc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-wasilla-saint-juvenaly-and-his-companion",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Juvenaly and His Companion Mission",
+        "local": "St. Juvenaly and His Companion Mission",
+        "dedication": "St. Juvenaly and His Companion",
+        "seat": "Wasilla",
+        "address": [
+          "962 S. Hyer Rd. Wasilla, AK 99567"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-wassjc",
+          "https://stjuvenalywasilla.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://stjuvenalywasilla.org/",
+        "emails": [
+          "frsimeon@stjuvenalywasilla.org",
+          "info@stjuvenalywasilla.org"
+        ],
+        "phones": [
+          "719-761-8214",
+          "907-671-3626"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ak-wassjc",
+          "https://stjuvenalywasilla.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-oca-ohagamiut-saint-vladimir",
+        "parent": "oca-alaska",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Vladimir Church",
+        "local": "St. Vladimir Church",
+        "dedication": "St. Vladimir",
+        "seat": "Ohagamiut",
+        "address": [
+          "Ohagamiut, AK"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/AK",
+          "https://www.oca.org/parishes/oca-ak-yuksvc"
+        ],
+        "checked": "2026-11-28"
+      }
+    ],
+    "ep-san-francisco": [
+      {
+        "id": "us-ak-goa-anchorage-holy-transfiguration",
+        "parent": "ep-san-francisco",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Transfiguration Greek Orthodox Church",
+        "local": "Holy Transfiguration Greek Orthodox Church",
+        "dedication": "Holy Transfiguration",
+        "seat": "Anchorage",
+        "address": [
+          "2800 O'Malley Road, Anchorage, AK 99507-4256"
+        ],
+        "country": "US",
+        "site": "https://transfiguration.ak.goarch.org/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=1",
+          "https://sanfran.goarch.org/parishes/holy-transfiguration-greek-orthodox-church-anchorage",
+          "https://transfiguration.ak.goarch.org/contact-us/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "holytransfigurationanc@mail.goarch.org"
+        ],
+        "phones": [
+          "907-344-0190",
+          "907-344-9909"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=1",
+          "https://transfiguration.ak.goarch.org/contact-us/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "antiochian-na": [
+      {
+        "id": "us-ak-antiochian-eagle-river-saint-john",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. John Orthodox Cathedral",
+        "local": "St. John Orthodox Cathedral",
+        "dedication": "St. John",
+        "seat": "Eagle River",
+        "address": [
+          "18936 Monastery Drive, Eagle River, AK 99577-9271",
+          "PO Box 771108, Eagle River, AK 99577-1108"
+        ],
+        "country": "US",
+        "site": "https://www.stjohnalaska.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stjohnalaska.org/",
+          "https://www.stjohnalaska.org/about-us/contact/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "cathedral@stjohnalaska.org",
+          "maris@stjohnalaska.org",
+          "parishcouncil@stjohnalaska.org"
+        ],
+        "phones": [
+          "907-696-2002",
+          "907-696-2972",
+          "907-696-3920",
+          "907-696-5555"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stjohnalaska.org/about-us/contact/",
+          "https://www.stjohnalaska.org/static/5fbda1a3a7ab0eca363d60e18894b021/Sunday%20Bulletin%2011.15.2026.pdf"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-antiochian-wasilla-saint-herman",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Herman Orthodox Church",
+        "local": "St. Herman Orthodox Church",
+        "dedication": "St. Herman of Alaska",
+        "seat": "Wasilla",
+        "address": [
+          "6988 N En Dove Road, Wasilla, AK 99654"
+        ],
+        "country": "US",
+        "site": "https://sainthermanwasilla.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://sainthermanwasilla.org/",
+          "https://sainthermanwasilla.org/contact/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frmatthewhowell@gmail.com"
+        ],
+        "phones": [
+          "907-214-0435",
+          "907-373-5254"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://sainthermanwasilla.org/contact/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-antiochian-homer-all-saints-america",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "All Saints of America Orthodox Church",
+        "local": "All Saints of America Orthodox Church",
+        "dedication": "All Saints of America",
+        "seat": "Homer",
+        "address": [
+          "40788 America Road, Homer, AK 99603",
+          "PO Box 30, Homer, AK 99603"
+        ],
+        "country": "US",
+        "site": "https://www.homerorthodoxy.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.homerorthodoxy.org/",
+          "https://www.homerorthodoxy.org/contact"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "homerorthodoxy@gmail.com",
+          "priest@homerorthodoxy.org"
+        ],
+        "phones": [
+          "907-235-8871"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.homerorthodoxy.org/contact"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "serbian-western": [
+      {
+        "id": "us-ak-serbian-ouzinkie-archangel-michael-skete",
+        "parent": "serbian-western",
+        "kind": "monastery",
+        "rank": "Skete",
+        "name": "St. Archangel Michael Serbian Orthodox Skete",
+        "local": "ST ARCHANGEL MICHAEL SERBIAN ORTHODOX SKETE",
+        "dedication": "Archangel Michael",
+        "seat": "Ouzinkie",
+        "address": [
+          "PO Box 90, Ouzinkie, AK 99644"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/map",
+          "https://www.serborth.org/parishes?id=402&type=details"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "alaskamonk@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?id=402&type=details"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ak-serbian-ouzinkie-saint-nilus-skete",
+        "parent": "serbian-western",
+        "kind": "monastery",
+        "rank": "Skete",
+        "name": "St. Nilus Serbian Orthodox Skete",
+        "local": "ST. NILUS SERBIAN ORTHODOX SKETE",
+        "dedication": "St. Nilus",
+        "seat": "Ouzinkie",
+        "address": [
+          "PO Box 18, Ouzinkie, AK 99644"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/map",
+          "https://www.serborth.org/parishes?id=401&type=details"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "mothernina@yahoo.com"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?id=401&type=details"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ]
+  }
+}
