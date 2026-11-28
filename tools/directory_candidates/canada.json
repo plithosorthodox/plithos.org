@@ -2,7 +2,7 @@
   "v": 1,
   "country": "CA",
   "checked": "2026-11-28",
-  "method": "Current first-party parish directories are reconciled body by body. Search engines, maps, historical projects, and general directories are discovery sources only. Four complete current rosters are published while every other canonical Canadian jurisdiction remains explicitly queued for its own official-source pass.",
+  "method": "Current first-party parish directories are reconciled body by body. Search engines, maps, historical projects, and general directories are discovery sources only. Five complete current rosters are published while every other canonical Canadian jurisdiction remains explicitly queued for its own official-source pass.",
   "published_summary": {
     "greek_archdiocese": 75,
     "uocc_eparchies": 3,
@@ -10,19 +10,19 @@
     "uocc_parishes": 241,
     "oca_romanian_parishes": 30,
     "oca_canada_bodies": 85,
-    "total": 474,
-    "canonical_jurisdictions_represented": 4
+    "antiochian_ottawa_canadian_bodies": 13,
+    "total": 487,
+    "canonical_jurisdictions_represented": 5
   },
   "candidates": [
     {
-      "candidate_id": "ca-antioch-current-roster",
+      "candidate_id": "ca-antioch-west-midwest-current-rosters",
       "country": "CA",
-      "name": "Antiochian Diocese of Ottawa, Eastern Canada and Upstate New York",
-      "status": "queued for exact current first-party body reconciliation",
-      "reason": "The official Canadian episcopal conference and the official North American jurisdiction directory establish this canonical structure. Its Canadian parish roster must be separated from its United States bodies.",
+      "name": "Antiochian Canadian bodies outside the Diocese of Ottawa, Eastern Canada and Upstate New York",
+      "status": "queued as two official diocesan roster partitions",
+      "reason": "The current official North American roster lists seven Canadian bodies under the Diocese of Los Angeles and the West and one under the Diocese of Toledo and the Midwest. They remain queued for separate exact reconciliation and contact review.",
       "sources": [
-        "https://goarchdiocese.ca/canadian-conference-of-orthodox-bishops/",
-        "https://www.oca.org/directories/na-churches"
+        "https://www.antiochian.org/parishes"
       ]
     },
     {
@@ -114,6 +114,13 @@
         "https://www.archdiocese.ca/communities",
         "https://www.archdiocese.ca/clergy"
       ]
+    },
+    {
+      "issue": "Antiochian Ottawa diocesan country boundary and contacts",
+      "result": "The current official roster yields nineteen bodies in the Diocese of Ottawa, Eastern Canada and Upstate New York. Thirteen Canadian bodies are published and six New York bodies are held outside this country module. Every published body carries a public email and phone, and twelve carry a body-owned site. The Laval listing's social-media link is not relabeled as a body-owned website.",
+      "sources": [
+        "https://www.antiochian.org/parishes"
+      ]
     }
   ],
   "official_jurisdiction_audit": [
@@ -149,6 +156,13 @@
       ]
     },
     {
+      "jurisdiction": "Antiochian Diocese of Ottawa, Eastern Canada and Upstate New York",
+      "result": "The complete current official roster yields nineteen bodies: thirteen in Canada and six in New York. The thirteen Canadian churches, cathedral, and missions are published with eighteen public emails, eighteen public phones, and twelve body-owned sites.",
+      "sources": [
+        "https://www.antiochian.org/parishes"
+      ]
+    },
+    {
       "jurisdiction": "Remaining Canadian canonical jurisdictions",
       "result": "The official Canadian conference and North American jurisdiction directories establish the remaining authorities. They are retained as named queues rather than inferred from maps, ethnicity, or historical affiliation.",
       "sources": [
@@ -160,7 +174,7 @@
   "limitations": [
     {
       "scope": "Current publication boundary",
-      "result": "This is a large safe tranche, not a claim that Canada is complete. Four fully reconciled official rosters are published in this module. Every remaining jurisdiction is still queued above.",
+      "result": "This is a large safe tranche, not a claim that Canada is complete. Five fully reconciled official rosters are published in this module. Every remaining jurisdiction is still queued above.",
       "sources": [
         "https://goarchdiocese.ca/parishes/",
         "https://www.uocc.ca/about/parishes/",
@@ -186,6 +200,14 @@
     }
   ],
   "held_entries": [
+    {
+      "name": "Six United States bodies in the Antiochian Diocese of Ottawa, Eastern Canada and Upstate New York",
+      "status": "held outside country",
+      "reason": "The official roster assigns Saint George Church in Albany, Saint Michael Church in Geneva, Saint George Church in New Hartford, Saint George Church in Niagara Falls, Saint George Church in South Glens Falls, and Saint Elias Church in Syracuse to this transnational diocese. All six remain outside the Canada module.",
+      "sources": [
+        "https://www.antiochian.org/parishes"
+      ]
+    },
     {
       "name": "Holy Ascension Cemetery, Rhein / Mikado, SK",
       "status": "held cemetery-only",
