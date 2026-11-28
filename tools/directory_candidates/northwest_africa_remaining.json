@@ -1,0 +1,150 @@
+{
+  "v": 1,
+  "countries": [
+    "DZ",
+    "EH",
+    "MA",
+    "MR"
+  ],
+  "checked": "2026-11-28",
+  "method": "Current official patriarchal, exarchal, community, and diocesan records controlled publication. Search engines and maps were used only to discover competent first-party sources. An exact current organized worship body was retained. Territorial scope, visiting services, historical churches, cemetery chapels, and unnamed communities were not converted into rows.",
+  "published_summary": {
+    "by_country": {
+      "MA": 3
+    },
+    "by_parent": {
+      "ax-carthage": 1,
+      "ru-north-africa": 2
+    },
+    "by_rank": {
+      "Church": 3
+    },
+    "total": 3,
+    "contact_bodies": 3,
+    "email_bodies": 3,
+    "phone_bodies": 3,
+    "public_email_values": 4,
+    "public_phone_values": 3,
+    "body_owned_sites": 3,
+    "address_bodies": 3
+  },
+  "candidates": [
+    {
+      "candidate_id": "ma-ru-agadir-marrakesh-services",
+      "country": "MA",
+      "name": "Russian Orthodox services in Agadir and Marrakesh",
+      "status": "hold - current visiting worship without a separately organized body",
+      "reason": "The current community schedule marks occasional services in Agadir and Marrakesh, while the same site describes two churches and one living community. A service location is not assigned an invented parish or mission identity.",
+      "sources": [
+        "https://orthodox.ma/raspisanie/",
+        "https://orthodox.ma/"
+      ]
+    },
+    {
+      "candidate_id": "ma-ru-historical-bodies",
+      "country": "MA",
+      "name": "Historical Russian Orthodox bodies in Khouribga, Marrakesh, Kenitra, Tangier, Fez, and Meknes",
+      "status": "hold - historical bodies without current exact renewal",
+      "reason": "A current official history names the Holy Trinity Church in Khouribga, Saint Sergius Chapel in Marrakesh, house churches in Kenitra and Tangier, and services in Fez and Meknes as historical parts of the community. Current rosters and the body site do not identify them as additional organized worship bodies today.",
+      "sources": [
+        "https://exarchate-africa.ru/en/news/the-rector-and-parishioners-of-russian-orthodox-church-communities-in-morocco-took-part-in-the-20th-national-conference-of-compatriots/",
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
+        "https://orthodox.ma/"
+      ]
+    },
+    {
+      "candidate_id": "ma-rabat-cemetery-chapel",
+      "country": "MA",
+      "name": "Russian cemetery chapel in Rabat",
+      "status": "hold - cemetery chapel rather than a separate worship body",
+      "reason": "A current official report confirms restoration and use for a burial. It does not establish a separately organized parish, mission, monastery, or recurring public worship body, so it remains attached to the existing Rabat community rather than duplicated.",
+      "sources": [
+        "https://mospat.ru/en/news/94563/",
+        "https://orthodox.ma/"
+      ]
+    },
+    {
+      "candidate_id": "dz-ru-historical-parish",
+      "country": "DZ",
+      "name": "Historical Russian Orthodox parish in Algeria",
+      "status": "hold - historical presence absent from the current roster",
+      "reason": "The official exarchate history records a parish established in Algeria in 1922. The current country archive is empty and the current diocesan roster does not list Algeria among the countries with active parishes or name an exact body there.",
+      "sources": [
+        "https://exarchate-africa.ru/en/history/",
+        "https://exarchate-africa.ru/en/dioceses_cat/algeria/",
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
+      ]
+    },
+    {
+      "candidate_id": "dz-ax-territorial-scope",
+      "country": "DZ",
+      "name": "Algeria within the Holy Archdiocese of Carthage",
+      "status": "audited - no exact current separately named worship body",
+      "reason": "The current patriarchal profile includes Algeria in the archdiocese but names no parish, church, chapel, monastery, or organized community there. Territorial responsibility alone is not a body row.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-carthage/?lang=en"
+      ]
+    },
+    {
+      "candidate_id": "mr-ax-embassy-worship",
+      "country": "MR",
+      "name": "Orthodox worship at the Russian Embassy in Nouakchott",
+      "status": "hold - historical visiting worship without an exact organized body",
+      "reason": "A 2017 official report records a pastoral visit and Divine Liturgy in a temporarily adapted embassy space. It discusses a possible future chapel. The current archdiocesan profile and Moscow roster name no exact current Mauritania body.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/resurrection-of-orthodoxy-in-the-islamic-republic-of-mauritania/?lang=en",
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-carthage/?lang=en",
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
+      ]
+    },
+    {
+      "candidate_id": "eh-current-jurisdiction-audit",
+      "country": "EH",
+      "name": "Western Sahara canonical directory audit",
+      "status": "audited - no exact current separately named worship body",
+      "reason": "Current regional canonical rosters and exact-body directories do not name a parish, mission, chapel, monastery, or organized worship community in Western Sahara. No body is inferred from Morocco's administration or a broad continental claim.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/?lang=en",
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
+        "https://directory.synod.com/listings/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Patriarchate of Alexandria, Holy Archdiocese of Carthage",
+      "result": "The current profile establishes territorial responsibility for Morocco, Algeria, and Mauritania. The current Morocco community site identifies the Annunciation church in Casablanca with its address and phone, so that exact body is published. Algeria and Mauritania remain territorial scope or visiting worship without a current exact body.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-carthage/?lang=en",
+        "https://orthodox.ma/",
+        "https://www.patriarchateofalexandria.com/resurrection-of-orthodoxy-in-the-islamic-republic-of-mauritania/?lang=en"
+      ]
+    },
+    {
+      "jurisdiction": "Moscow Patriarchate, Patriarchal Exarchate of Africa",
+      "result": "The current roster and body site establish the Resurrection church in Rabat and Dormition church in Casablanca with current addresses, contacts, and worship. Algeria and Mauritania are within diocesan scope but absent from the current active-country and exact-body roster.",
+      "sources": [
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
+        "https://orthodox.ma/",
+        "https://exarchate-africa.ru/en/news/the-rector-and-parishioners-of-russian-orthodox-church-communities-in-morocco-took-part-in-the-20th-national-conference-of-compatriots/"
+      ]
+    },
+    {
+      "jurisdiction": "ROCOR Diocese of Western Europe",
+      "result": "The current ROCOR directory confirms the same Dormition church in Casablanca with a public email and phone. It is one physical worship body already published under the current North African Diocese roster and is not duplicated as another church.",
+      "sources": [
+        "https://directory.synod.com/listing/224/holy-dormition-church/",
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
+      ]
+    },
+    {
+      "jurisdiction": "Other canonical Local Church and diaspora rosters",
+      "result": "Current Constantinople, Antioch, Jerusalem, Romanian, Serbian, Bulgarian, Georgian, and OCA directories were checked without establishing another exact current body in the four-country scope. This is a bounded result rather than a general absence claim.",
+      "sources": [
+        "https://ec-patr.org/en/ecumenical-patriarchate/directory/",
+        "https://www.antiochpatriarchate.org/en/category/dioceses/6/",
+        "https://www.oca.org/directories/parishes"
+      ]
+    }
+  ]
+}

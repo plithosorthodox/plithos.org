@@ -1,0 +1,387 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "OK",
+  "checked": "2026-11-28",
+  "scope": "Current canonical Orthodox worship bodies in Oklahoma",
+  "published_summary": {
+    "oca-south": 3,
+    "ep-denver": 2,
+    "antiochian-na": 4,
+    "ru-mid-america-rocor": 2,
+    "uoc-usa": 1,
+    "ukraine-ocu": 1,
+    "worship_bodies": 13
+  },
+  "type_summary": {
+    "Church": 12,
+    "Mission": 1
+  },
+  "contact_summary": {
+    "with_body_site": 10,
+    "with_email": 11,
+    "with_phone": 12,
+    "with_any_contact": 12
+  },
+  "held_summary": {
+    "held_bodies": 2,
+    "scope_exclusions": 2
+  },
+  "assembly_comparison": {
+    "dated_listings": 9,
+    "current_matches": 9,
+    "held_stale_or_unconfirmed": 0,
+    "current_bodies_omitted": 4,
+    "sources": [
+      "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=42"
+    ]
+  },
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-south",
+      "current_count": 3,
+      "published_count": 3,
+      "result": "Three current OCA Diocese of the South bodies.",
+      "sources": ["https://www.oca.org/parishes/state/OK"]
+    },
+    {
+      "parent": "ep-denver",
+      "current_count": 2,
+      "published_count": 2,
+      "result": "Two current Metropolis of Denver bodies.",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=42"
+      ]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 4,
+      "published_count": 4,
+      "result": "Four current Antiochian Archdiocese bodies.",
+      "sources": ["https://www.antiochian.us/parishes"]
+    },
+    {
+      "parent": "ru-mid-america-rocor",
+      "current_count": 2,
+      "published_count": 2,
+      "result": "Two current Diocese of Chicago and Mid-America bodies.",
+      "sources": ["https://chicagodiocese.org/directory.html"]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 1,
+      "published_count": 1,
+      "result": "One current Ukrainian Orthodox Church of the USA body.",
+      "sources": ["https://www.uocofusa.org/directories_parishes"]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 1,
+      "published_count": 1,
+      "result": "One current Orthodox Church of Ukraine Vicariate body.",
+      "sources": ["https://www.ocuusa.com/parishes"]
+    },
+    {
+      "parent": "oca-romanian",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oklahoma Romanian Episcopate body on the current OCA state roster.",
+      "sources": ["https://www.oca.org/parishes/state/OK"]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oklahoma body on the current diocesan roster.",
+      "sources": ["https://www.acrod.org/directories/search/parishes"]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oklahoma body in the Eastern American Diocese.",
+      "sources": ["https://www.easterndiocese.org/parishlistings"]
+    },
+    {
+      "parent": "serbian-western",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oklahoma body in the Western American Diocese.",
+      "sources": ["https://www.serborth.org/parishes?sortby=jurisdiction"]
+    },
+    {
+      "parent": "serbian-midwestern",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oklahoma body in the New Gracanica and Midwestern American Diocese.",
+      "sources": ["https://newgracanica.org/parishes/"]
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oklahoma body in the Eastern American Diocese.",
+      "sources": ["https://eadiocese.org/churches?ds_state=OK"]
+    },
+    {
+      "parent": "ru-western-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oklahoma body in the Western American Diocese.",
+      "sources": ["https://directory.synod.com/churches"]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oklahoma body on the current Patriarchal Parishes roster.",
+      "sources": ["https://mospatusa.com/parishdirectory.html"]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oklahoma body on the current Romanian Metropolia roster.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory"
+      ]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oklahoma body on the current Bulgarian Diocese roster.",
+      "sources": ["https://www.bulgariandiocese.org/parishdirectory"]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oklahoma body on the current Macedonian Diocese roster.",
+      "sources": ["https://www.m-p-c.org/?page_id=164"]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oklahoma body on the current Georgian Diocese roster.",
+      "sources": ["https://www.eklesia.us/georgian-orthodox-churches/"]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oklahoma body on the current Albanian Archdiocese roster.",
+      "sources": ["https://albanianarchdiocese.org/parishes"]
+    },
+    {
+      "parent": "ep-slavic-vicariate",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oklahoma body on the current Slavic Vicariate roster.",
+      "sources": ["https://www.goarch.org/-/vicariate-slavic-tradition"]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oklahoma body on the current Palestinian-Jordanian Vicariate roster.",
+      "sources": [
+        "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities"
+      ]
+    },
+    {
+      "parent": "ep-mon-st-irene",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oklahoma dependency on the current monastery roster.",
+      "sources": [
+        "https://www.stirene.org/dependencies---iotaepsilonrho940-muepsilontau972chiiotaalpha.html"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "ok-piedmont-saint-iakovos-new-studion",
+      "name": "St. Iakovos New Studion",
+      "seat": "Piedmont",
+      "status": "exclude-noncanonical",
+      "reason": "The Holy Eparchial Synod states that this body lies outside canonical order. It is not published in the canonical directory.",
+      "sources": [
+        "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/communiqu%C3%A9-of-the-holy-eparchial-synod-september-14-2025",
+        "https://www.stiakovosnewstudion.org/"
+      ]
+    },
+    {
+      "candidate_id": "ok-claremore-saint-thomas-apostle",
+      "name": "St. Thomas the Apostle Russian Orthodox Church",
+      "seat": "Claremore",
+      "status": "hold",
+      "reason": "A 2016 diocesan schedule identifies this body, but it is absent from the current diocesan roster and no current first-party source confirms an active separate congregation.",
+      "sources": [
+        "https://chicagodiocese.org/files/Kursk-Icon-Schedule-2016/KURSK-Icon-Schedule-2016-dcma.pdf",
+        "https://chicagodiocese.org/directory.html"
+      ]
+    },
+    {
+      "candidate_id": "ok-loyal-forty-churches-monastery",
+      "name": "Forty Churches Monastery",
+      "seat": "Loyal",
+      "status": "hold",
+      "reason": "A third-party 2020 list claims Georgian affiliation, but the current Georgian diocesan roster does not list this monastery and no current first-party body source was found.",
+      "sources": [
+        "https://www.pentapostagma.gr/ekklisia/pneymatika-ofelima/6970370_ieres-mones-stis-opoies-einai-isobios-gerontas-o-arhimandritis",
+        "https://www.eklesia.us/georgian-orthodox-churches/"
+      ]
+    },
+    {
+      "candidate_id": "ok-bixby-saints-peter-paul-coptic",
+      "name": "Saints Peter and Paul Coptic Orthodox Church",
+      "seat": "Bixby",
+      "status": "exclude-scope",
+      "reason": "This Coptic Orthodox body belongs to the Oriental Orthodox communion and is outside the Byzantine Eastern Orthodox directory scope.",
+      "sources": ["https://www.peterpaulcoc.org/"]
+    }
+  ],
+  "reconciliations": [
+    {
+      "row_id": "us-ok-rocor-enid-nino",
+      "decision": "Use the current Enid address and body contact channels rather than the dated Assembly and stale diocesan detail-page location in Stillwater.",
+      "sources": [
+        "https://chicagodiocese.org/directory.html",
+        "https://enidorthodox.org/contact-us/",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=42"
+      ]
+    },
+    {
+      "row_id": "us-ok-rocor-oklahoma-city-benedict",
+      "decision": "Use both current first-party telephone numbers and omit the older telephone retained by the dated Assembly directory.",
+      "sources": [
+        "https://www.orthodox.org/",
+        "https://chicagodiocese.org/clergy",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=42"
+      ]
+    },
+    {
+      "row_id": "us-ok-uoc-jones-mary-dormition",
+      "decision": "Use the current roster telephone and general parish address, and omit personnel addresses tied to clergy no longer named by the current roster.",
+      "sources": [
+        "https://www.uocofusa.org/directories_parishes",
+        "https://www.uocofusa.org/jones"
+      ]
+    },
+    {
+      "row_id": "us-ok-antiochian-tulsa-antony",
+      "decision": "Use the current parish telephone and omit the national-roster email tied to the priest whom the current body site identifies as retired in 2024.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.stantonytulsa.com/clergy-and-staff"
+      ]
+    },
+    {
+      "row_id": "us-ok-ocu-claremore-brigit",
+      "decision": "Use the current OCU Vicariate affiliation and address. Omit the dead former site and conflicting older secondary-directory telephone numbers.",
+      "sources": [
+        "https://www.ocuusa.com/parishes",
+        "https://orthodox-world.org/en/i/24261/united-states/oklahoma/claremore/mission/saint-brigit-of-ireland",
+        "https://www.yellowpages.com/claremore-ok/churches-places-of-worship"
+      ]
+    }
+  ],
+  "contact_exclusions": [
+    {
+      "row_id": "us-ok-rocor-oklahoma-city-benedict",
+      "value": "405-672-1441",
+      "reason": "The dated Assembly directory retains this older telephone, while current body and diocesan sources publish different current telephones.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=42",
+        "https://www.orthodox.org/",
+        "https://chicagodiocese.org/clergy"
+      ]
+    },
+    {
+      "row_id": "us-ok-rocor-enid-nino",
+      "value": "405-698-1993",
+      "reason": "The dated Assembly directory and stale diocesan detail retain this older telephone, while current body and diocesan sources publish different current telephones.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=42",
+        "https://enidorthodox.org/contact-us/",
+        "https://chicagodiocese.org/clergy"
+      ]
+    },
+    {
+      "row_id": "us-ok-rocor-enid-nino",
+      "value": "StillwaterOrthodox@gmail.com",
+      "reason": "The stale diocesan detail retains this former Stillwater address, while the current Enid body publishes a different address.",
+      "sources": [
+        "https://mail.chicagodiocese.org/parishes?id=405&type=details",
+        "https://enidorthodox.org/contact-us/"
+      ]
+    },
+    {
+      "row_id": "us-ok-antiochian-tulsa-antony",
+      "value": "v.rev.george.eber@gmail.com",
+      "reason": "The national roster retains this clergy-linked address, but the current body site identifies its owner as retired and names a different current parish priest.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.stantonytulsa.com/clergy-and-staff"
+      ]
+    },
+    {
+      "row_id": "us-ok-uoc-jones-mary-dormition",
+      "value": "archimandrite1942@gmail.com",
+      "reason": "The parish detail page retains this older clergy-linked address, while the current roster names a different current pastor.",
+      "sources": [
+        "https://www.uocofusa.org/directories_parishes",
+        "https://www.uocofusa.org/jones"
+      ]
+    },
+    {
+      "row_id": "us-ok-uoc-jones-mary-dormition",
+      "value": "Okladem1@aol.com",
+      "reason": "The parish detail page retains this personnel-linked address without confirmation in the current roster, so it is not published as a current parish contact.",
+      "sources": [
+        "https://www.uocofusa.org/directories_parishes",
+        "https://www.uocofusa.org/jones"
+      ]
+    },
+    {
+      "row_id": "us-ok-ocu-claremore-brigit",
+      "value": "918-685-0385",
+      "reason": "A secondary directory ties this telephone to the body's former ROCOR identity. The current OCU roster publishes no telephone, so it is held rather than presented as current.",
+      "sources": [
+        "https://www.ocuusa.com/parishes",
+        "https://orthodox-world.org/en/i/24261/united-states/oklahoma/claremore/mission/saint-brigit-of-ireland"
+      ]
+    },
+    {
+      "row_id": "us-ok-ocu-claremore-brigit",
+      "value": "918-360-4378",
+      "reason": "A commercial directory ties this telephone to an older address. The current OCU roster publishes no telephone, so it is held rather than presented as current.",
+      "sources": [
+        "https://www.ocuusa.com/parishes",
+        "https://www.yellowpages.com/claremore-ok/churches-places-of-worship"
+      ]
+    }
+  ],
+  "site_exclusions": [
+    {
+      "row_id": "us-ok-rocor-enid-nino",
+      "url": "http://stillwaterorthodox.org/",
+      "reason": "This former Stillwater site is stale. The congregation now publishes through enidorthodox.org.",
+      "sources": [
+        "https://mail.chicagodiocese.org/parishes?id=405&type=details",
+        "https://enidorthodox.org/"
+      ]
+    },
+    {
+      "row_id": "us-ok-ocu-claremore-brigit",
+      "url": "https://www.saintbrigit.org/",
+      "reason": "This former site no longer resolves and belongs to the body's older ROCOR identity. The current OCU roster publishes no body site.",
+      "sources": [
+        "https://www.ocuusa.com/parishes",
+        "https://orthodox-world.org/en/i/24261/united-states/oklahoma/claremore/mission/saint-brigit-of-ireland"
+      ]
+    }
+  ]
+}

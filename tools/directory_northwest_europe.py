@@ -165,6 +165,8 @@ import directory_southeast_asia_remaining
 import directory_southern_africa_remaining
 import directory_southern_indian_ocean
 import directory_central_africa_remaining
+import directory_horn_africa_remaining
+import directory_northwest_africa_remaining
 import directory_guinea_archdiocese_territory
 import directory_west_africa_accra_benin
 import directory_slovenia
@@ -212,6 +214,7 @@ import directory_united_states_louisiana
 import directory_united_states_maryland
 import directory_united_states_mississippi
 import directory_united_states_missouri
+import directory_united_states_oklahoma
 import directory_united_states_north_carolina
 import directory_united_states_ohio
 import directory_united_states_pennsylvania
@@ -374,6 +377,8 @@ SOURCE_MODULES = (
     directory_southern_africa_remaining,
     directory_southern_indian_ocean,
     directory_central_africa_remaining,
+    directory_horn_africa_remaining,
+    directory_northwest_africa_remaining,
     directory_guinea_archdiocese_territory,
     directory_west_africa_accra_benin,
     directory_slovenia,
@@ -420,6 +425,7 @@ SOURCE_MODULES = (
     directory_united_states_maryland,
     directory_united_states_mississippi,
     directory_united_states_missouri,
+    directory_united_states_oklahoma,
     directory_united_states_north_carolina,
     directory_united_states_ohio,
     directory_united_states_pennsylvania,
@@ -580,9 +586,9 @@ def build():
         else:
             payload["countries"] = scope
     row_count = sum(len(p["rows"]) for p in payloads.values())
-    if len(payloads) != 464 or row_count != 37016:
+    if len(payloads) != 464 or row_count != 37034:
         raise ValueError(
-            "combined country branches must publish 464 parents and 37016 "
+            "combined country branches must publish 464 parents and 37034 "
             "rows, got %d parents and %d rows" %
             (len(payloads), row_count))
     return dict(sorted(payloads.items()))
@@ -651,7 +657,7 @@ def main():
         for error in errors:
             print(error, file=sys.stderr)
         return 1
-    print("Combined country branches: 464 parents, 37016 subordinate bodies")
+    print("Combined country branches: 464 parents, 37034 subordinate bodies")
     return 0
 
 
