@@ -1,0 +1,135 @@
+{
+  "v": 1,
+  "country": "UY",
+  "checked": "2026-11-28",
+  "method": "Current competent patriarchal, diocesan, parish, and public local records were reconciled across canonical jurisdictions with a possible Uruguayan remit. Search and map results were used only for discovery. A body is published only when a current competent Church source establishes its exact identity and jurisdiction. Administrative territory, pastoral travel, one-time services, historical references, cultural associations, proposed bodies, and unverified communities are not converted into worship-body rows.",
+  "published_summary": {
+    "ep-buenos-aires": 1,
+    "ru-south-america-rocor": 2,
+    "worship_bodies": 3,
+    "contact_bodies": 3,
+    "email_bodies": 2,
+    "phone_bodies": 3,
+    "public_email_values": 2,
+    "public_phone_values": 5,
+    "body_owned_sites": 1,
+    "address_bodies": 3
+  },
+  "candidates": [
+    {
+      "candidate_id": "uy-ro-montevideo-pastoral-visit",
+      "parent": "romanian-americas",
+      "country": "UY",
+      "name": "Romanian pastoral visit to Montevideo",
+      "status": "hold as historical pastoral activity unless a current competent roster constitutes a Romanian worship body",
+      "reason": "The Romanian Metropolia records a 2018 visit to the small Romanian community and worship at Romanian diplomatic premises. It calls this the first visit of a Romanian Orthodox priest to Uruguay and does not constitute a parish, mission, chapel, or monastery. The current parish directory does not identify a Uruguayan body.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/ro/621-prima-vizita-a-unui-preot-ortodox-roman-in-bucurestiul-americii-latine-montevideo-uruguay",
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory/399-parish-directory"
+      ]
+    },
+    {
+      "candidate_id": "uy-ru-montevideo-gorky-club-service",
+      "parent": "ru-argentina-and-south-america",
+      "country": "UY",
+      "name": "Moscow diocesan service at the Maxim Gorky Russian Club in Montevideo",
+      "status": "hold as one-time service activity unless a current competent roster establishes a separate worship body",
+      "reason": "A 2026 diocesan report records a Divine Liturgy at the Russian club. The current diocesan roster does not identify a church, parish, mission, chapel, or monastery in Uruguay, so the event is not converted into a separate row.",
+      "sources": [
+        "https://southamerica.cerkov.ru/2026/09/16/v-den-otdaniya-prazdnika-uspeniya-presvyatoj-bogorodicy-v-montevideo-vostochnaya-respublika-urugvaj-sovershena-bozhestvennaya-liturgiya/",
+        "https://southamerica.cerkov.ru/xramy-eparxii/"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "scope": "Armenian Apostolic bodies in Uruguay",
+      "result": "Armenian Apostolic churches belong to the Oriental Orthodox family and are outside this Eastern Orthodox directory. They are not converted into Byzantine Eastern Orthodox rows.",
+      "sources": [
+        "https://www.armenianchurch.org/"
+      ]
+    },
+    {
+      "scope": "Cemetery-only, historical, proposed, closed, and independent bodies",
+      "result": "No lead in these categories is published without a current competent canonical synodal, diocesan, or parish source that establishes an operating Eastern Orthodox worship body and exact parent. This is an evidence threshold and does not infer the status of every independently named group.",
+      "sources": [
+        "https://ec-patr.org/en/ecumenical-patriarchate/directory/",
+        "https://directory.synod.com/listings/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Greek Orthodox Metropolis of Buenos Aires",
+      "result": "The current patriarchal roster publishes Saint Nicholas Church in Montevideo with its address, telephone, and clergy-linked email. A current Uruguayan civil-society register supplies two additional public telephone numbers and identifies the local Greek community site. The one church is published once under the metropolis.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-mpoyenos-aires/",
+        "https://www.mapeosociedadcivil.uy/organizaciones/iglesia-ortodoxa-griega-san-nicolas-colectividad-helenica-en-el-uruguay/",
+        "https://coleheleuruguay.blogspot.com/"
+      ]
+    },
+    {
+      "jurisdiction": "Russian Orthodox Church Outside Russia, Diocese of South America",
+      "result": "The current official directory publishes two Montevideo bodies, the Resurrection church and the House Church of the Epiphany of the Lord. It supplies both addresses, the Resurrection telephone, and the assigned priest's public telephone and email for the house church. Both are published under the ROCOR diocese.",
+      "sources": [
+        "https://directory.synod.com/listing/570/iglesia-ortodoxa-rusa-de-la-resurreccion/",
+        "https://directory.synod.com/listing/602/house-church-of-the-epiphany-of-the-lord/",
+        "https://directory.synod.com/contact/74/archpriest-alexey-demidov/"
+      ]
+    },
+    {
+      "jurisdiction": "Moscow Patriarchate, Diocese of Argentina and South America",
+      "result": "The current diocesan roster does not identify a Uruguayan worship body. A 2026 service at a Russian cultural club is retained as one-time activity and is not converted into a parish or mission.",
+      "sources": [
+        "https://southamerica.cerkov.ru/xramy-eparxii/",
+        "https://southamerica.cerkov.ru/2026/09/16/v-den-otdaniya-prazdnika-uspeniya-presvyatoj-bogorodicy-v-montevideo-vostochnaya-respublika-urugvaj-sovershena-bozhestvennaya-liturgiya/"
+      ]
+    },
+    {
+      "jurisdiction": "Romanian Orthodox Metropolia of the Americas",
+      "result": "The current parish directory does not identify a Uruguayan body. The official account of a first pastoral visit in 2018 is retained as historical activity and is not converted into a worship-body row.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory/399-parish-directory",
+        "https://www.mitropolia.us/index.php/ro/621-prima-vizita-a-unui-preot-ortodox-roman-in-bucurestiul-americii-latine-montevideo-uruguay"
+      ]
+    },
+    {
+      "jurisdiction": "Patriarchate of Antioch, Archdiocese of Buenos Aires and All Argentina",
+      "result": "The archdiocese historically describes a remit that included Uruguay, but its current official parish roster publishes fourteen parishes, all in Argentina, and no Uruguayan worship body. Administrative history is not converted into a current parish row.",
+      "sources": [
+        "https://iglesiaortodoxa.ar/arquidiocesis/historia",
+        "https://iglesiaortodoxa.ar/parroquias"
+      ]
+    },
+    {
+      "jurisdiction": "Serbian Orthodox Eparchy of Buenos Aires, South and Central America",
+      "result": "The current official diocesan scope and directory reviewed do not identify a Uruguayan worship body. No row is inferred from regional responsibility or South Slavic presence.",
+      "sources": [
+        "https://www.iglesiaortodoxaserbiasca.org/diocesis",
+        "https://www.iglesiaortodoxaserbiasca.org/_files/ugd/e8757a_bcd3fd85dc81441196589a1b3065f8bd.pdf"
+      ]
+    },
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Ukrainian Orthodox Eparchy of South America",
+      "result": "The current official patriarchal roster reviewed does not identify a Uruguayan worship body. No parish is inferred from diaspora presence or regional responsibility.",
+      "sources": [
+        "https://ec-patr.org/entities/orthodoksoi-oykranoi-stis-ipa/"
+      ]
+    },
+    {
+      "jurisdiction": "Orthodox Church in America",
+      "result": "The current official parish directory reviewed does not identify a Uruguayan body. This is a bounded roster result and makes no universal historical absence claim.",
+      "sources": [
+        "https://www.oca.org/parishes"
+      ]
+    },
+    {
+      "jurisdiction": "Other canonical Local Churches and diaspora structures",
+      "result": "Current official structures reviewed for the Bulgarian, Georgian, Macedonian, Ukrainian, Alexandrian, Jerusalem, Albanian, Polish, Czech and Slovak, Cypriot, Greek, Finnish, Japanese, Sinaitic, and Estonian Churches did not establish an additional Uruguayan worship body. No row is published without an exact current competent first-party citation.",
+      "sources": [
+        "https://ec-patr.org/en/ecumenical-patriarchate/directory/",
+        "https://directory.synod.com/listings/"
+      ]
+    }
+  ]
+}

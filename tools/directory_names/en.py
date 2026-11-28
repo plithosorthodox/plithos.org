@@ -1371,6 +1371,13 @@ from directory_ecuador import (
 NAMES.update(_ECUADOR_NAMES)
 del _ECUADOR_NAMES
 
+from directory_uruguay import (
+    ENGLISH_NAMES as _URUGUAY_NAMES,
+    ENGLISH_SEATS as _URUGUAY_SEATS,
+)
+NAMES.update(_URUGUAY_NAMES)
+del _URUGUAY_NAMES
+
 from directory_peru import (
     ENGLISH_NAMES as _PERU_NAMES,
     ENGLISH_SEATS as _PERU_SEATS,
@@ -3021,6 +3028,8 @@ SEATS.update(_BOLIVIA_SEATS)
 del _BOLIVIA_SEATS
 SEATS.update(_ECUADOR_SEATS)
 del _ECUADOR_SEATS
+SEATS.update(_URUGUAY_SEATS)
+del _URUGUAY_SEATS
 SEATS.update(_PERU_SEATS)
 del _PERU_SEATS
 SEATS.update(_ZAKYNTHOS_COUNTRY_SEATS)
