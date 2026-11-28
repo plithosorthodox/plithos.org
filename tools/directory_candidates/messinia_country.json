@@ -1,0 +1,170 @@
+{
+  "v": 1,
+  "countries": [
+    "GR"
+  ],
+  "checked": "2026-11-28",
+  "method": "Publish every individually enumerated parish row in the 2018 official regulation and every current monastery individually named by the Church of Greece profile. Reconcile the parish rows against the 213-body 2015 recognition list. Retain only contacts that an official body source associates with that exact parish or monastery. Hold bodies whose present operation, separate identity, or current canonical status cannot be established from an available current official source.",
+  "published_summary": {
+    "gr-messinia": 233,
+    "total": 233,
+    "recognized_parishes_2015": 213,
+    "additional_enumerated_parishes_2018": 11,
+    "current_parishes": 224,
+    "printed_parish_total_2018": 223,
+    "current_monasteries": 9,
+    "contact_bodies": 9,
+    "phone_bodies": 9,
+    "public_phone_values": 9,
+    "email_bodies": 1,
+    "public_email_values": 1,
+    "body_owned_sites": 1,
+    "address_bodies": 2
+  },
+  "held_summary": {
+    "candidate_records": 5,
+    "exact_named_held_bodies": 10,
+    "unbounded_candidate_groups": 3
+  },
+  "candidates": [
+    {
+      "candidate_id": "gr-messinia-amplivis-current-status",
+      "parent": "gr-messinia",
+      "country": "GR",
+      "category": "recognized-but-not-currently-enumerated",
+      "status": "held",
+      "held_count": 1,
+      "names": [
+        "Dormition of the Theotokos Monastery at Amplivis"
+      ],
+      "reason": "The 2015 official recognition list names this monastery, but the current Church of Greece Messinia profile does not include it among the one men's and eight women's monasteries. It remains held until a current competent source confirms its separate active status.",
+      "sources": [
+        "https://ecclesiagreece.gr/greek/press/ekklisia/2015_ioulios.pdf",
+        "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/messenias"
+      ]
+    },
+    {
+      "candidate_id": "gr-messinia-dissolved-historic-monasteries",
+      "parent": "gr-messinia",
+      "country": "GR",
+      "category": "historical-dissolved",
+      "status": "held",
+      "held_count": 9,
+      "names": [
+        "Holy Trinity Monastery in Kalamata",
+        "Dormition of the Theotokos Monastery at Mardaki in Alagonia",
+        "Dormition of the Theotokos Monastery at Sideroporta in Alagonia",
+        "Saint John the Forerunner or Mele Monastery at Artemisia",
+        "Panagia Epanokhostaritissa or Voulkano Katholikon",
+        "Transfiguration Monastery at Andromonastiro",
+        "Saint Mary of Egypt Monastery at Samarina",
+        "Panagia Kritsani Monastery at Chomatero",
+        "Holy Archangels Monastery at Polichni"
+      ],
+      "reason": "The official 1978 historical study identifies these as dissolved foundations. None is independently named as a current monastery in the current Church of Greece profile. Historic churches, katholika, monuments, and pilgrimage destinations are not converted into current communities.",
+      "sources": [
+        "https://ecclesiagreece.gr/greek/press/theologia/material/1978_2_3_Themelis.pdf",
+        "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/messenias"
+      ]
+    },
+    {
+      "candidate_id": "gr-messinia-current-shrine-roster",
+      "parent": "gr-messinia",
+      "country": "GR",
+      "category": "current-official-roster-unavailable",
+      "status": "held",
+      "unbounded": true,
+      "reason": "Discovery material indicates that the Metropolis administers pilgrimage shrines, but the current diocesan site is unreachable and the Church of Greece profile does not individually enumerate them. No shrine is published without a current official name and separate current body status.",
+      "sources": [
+        "https://mmess.gr/",
+        "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/messenias"
+      ]
+    },
+    {
+      "candidate_id": "gr-messinia-subordinate-chapels-and-metochia",
+      "parent": "gr-messinia",
+      "country": "GR",
+      "category": "unbounded-subordinate-bodies",
+      "status": "held",
+      "unbounded": true,
+      "reason": "The official parish and monastery sources do not enumerate every subordinate chapel, cemetery church, metochion, katholikon, or country church as a separate current body. No residual rows are invented from narrative references or arithmetic.",
+      "sources": [
+        "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2018/20180204752.pdf",
+        "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/messenias"
+      ]
+    },
+    {
+      "candidate_id": "gr-messinia-search-map-and-event-leads",
+      "parent": "gr-messinia",
+      "country": "GR",
+      "category": "discovery-only",
+      "status": "held",
+      "unbounded": true,
+      "reason": "Map listings, search snippets, social profiles, tourist pages, and event notices remain unpublished unless a current competent source establishes the exact body, its canonical parent, and its separate current operation.",
+      "sources": [
+        "https://mmess.gr/",
+        "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/messenias"
+      ]
+    }
+  ],
+  "source_reconciliations": [
+    {
+      "subject": "Current parish regulation arithmetic",
+      "decision": "The 2018 official table individually enumerates 224 parish rows. Its printed total says 223 parishes, but the table's 250 priest positions recompute exactly from all 224 named rows. Every named row is retained. The printed parish total is recorded separately rather than forcing the data to match it by deleting an otherwise current named parish.",
+      "sources": [
+        "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2018/20180204752.pdf"
+      ]
+    },
+    {
+      "subject": "2015 and 2018 parish rosters",
+      "decision": "The 213 exact long-form names in the 2015 recognition decision are used where they reconcile to the current regulation. Eleven additional current enumerated rows are retained from the 2018 regulation. The current regulation governs where settlement names or roster coverage differ.",
+      "sources": [
+        "https://ecclesiagreece.gr/greek/press/ekklisia/2015_ioulios.pdf",
+        "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2018/20180204752.pdf"
+      ]
+    },
+    {
+      "subject": "Current monastery roster",
+      "decision": "The current Church of Greece profile names one men's and eight women's monasteries. All nine are published. The 2015 Amplivis recognition and the dissolved historic foundations are held where the current profile does not independently enumerate them.",
+      "sources": [
+        "https://ecclesiagreece.gr/greek/press/ekklisia/2015_ioulios.pdf",
+        "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/messenias",
+        "https://ecclesiagreece.gr/greek/press/theologia/material/1978_2_3_Themelis.pdf"
+      ]
+    },
+    {
+      "subject": "Contacts and websites",
+      "decision": "The Holy Archangels parish's own current site supplies its body-owned website, email, phone, and address. The Church of Greece profile supplies eight monastery phones and the Kalograion convent address. No Metropolis office contact is copied to a subordinate body, and the shared telephone printed for the Prophet Elijah and Prophet Joel monasteries is retained on both because the official source expressly associates it with both bodies.",
+      "sources": [
+        "https://taxiarxeskalamata.gr/",
+        "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/messenias"
+      ]
+    }
+  ],
+  "official_parent_audit": [
+    {
+      "parent": "gr-messinia",
+      "status": "current-canonical",
+      "decision": "The current Church of Greece profile establishes the Holy Metropolis of Messinia as the canonical parent for every published body.",
+      "sources": [
+        "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/messenias"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "category": "parent-office-contacts",
+      "reason": "Metropolis office and general administrative contacts are not propagated to parish or monastery rows. A contact appears only where an official source ties it to that exact body.",
+      "sources": [
+        "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/messenias"
+      ]
+    },
+    {
+      "category": "historical-tourist-and-nonfunctioning-sites",
+      "reason": "Historic monasteries, ruins, monuments, tourist attractions, former katholika, and sites without current official community status are not published as current worship bodies.",
+      "sources": [
+        "https://ecclesiagreece.gr/greek/press/theologia/material/1978_2_3_Themelis.pdf"
+      ]
+    }
+  ]
+}
