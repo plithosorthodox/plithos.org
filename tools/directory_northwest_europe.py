@@ -128,6 +128,7 @@ import directory_north_atlantic
 import directory_north_macedonia
 import directory_norway
 import directory_palestine
+import directory_paronaxia_country
 import directory_paramythia_country
 import directory_patrai_country
 import directory_peristerion_country
@@ -292,6 +293,7 @@ SOURCE_MODULES = (
     directory_north_macedonia,
     directory_norway,
     directory_palestine,
+    directory_paronaxia_country,
     directory_paramythia_country,
     directory_patrai_country,
     directory_peristerion_country,
@@ -478,9 +480,9 @@ def build():
         else:
             payload["countries"] = scope
     row_count = sum(len(p["rows"]) for p in payloads.values())
-    if len(payloads) != 443 or row_count != 34662:
+    if len(payloads) != 444 or row_count != 34717:
         raise ValueError(
-            "combined country branches must publish 443 parents and 34662 "
+            "combined country branches must publish 444 parents and 34717 "
             "rows, got %d parents and %d rows" %
             (len(payloads), row_count))
     return dict(sorted(payloads.items()))
@@ -549,7 +551,7 @@ def main():
         for error in errors:
             print(error, file=sys.stderr)
         return 1
-    print("Combined country branches: 443 parents, 34662 subordinate bodies")
+    print("Combined country branches: 444 parents, 34717 subordinate bodies")
     return 0
 
 
