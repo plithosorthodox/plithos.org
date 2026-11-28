@@ -1,0 +1,169 @@
+{
+  "v": 1,
+  "parent": "gr-thessaliotis",
+  "country": "GR",
+  "checked": "2026-11-28",
+  "published_summary": {
+    "gr-thessaliotis": 260,
+    "total": 260,
+    "official_roster_rows": 247,
+    "published_roster_bodies": 247,
+    "merged_cross_source_aliases": 1,
+    "parish_churches": 231,
+    "monastic_bodies": 14,
+    "contact_bodies": 180,
+    "phone_bodies": 180,
+    "phone_values": 182,
+    "email_bodies": 2,
+    "email_values": 2,
+    "body_owned_sites": 1,
+    "address_bodies": 260,
+    "kind_counts": {
+      "monastery": 14,
+      "parish": 246
+    },
+    "rank_counts": {
+      "Cemetery Church": 4,
+      "Institutional Church": 1,
+      "Metropolitan Cathedral": 1,
+      "Metropolitan Chapel": 3,
+      "Monastery": 13,
+      "Monastery Dependency": 1,
+      "Parish Chapel": 4,
+      "Parish Church": 230,
+      "Shrine": 3
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "gr-thessaliotis-holy-trinity-morfovouni-historical",
+      "parent": "gr-thessaliotis",
+      "country": "GR",
+      "status": "held",
+      "name": "Holy Trinity Morfovouni former monastery",
+      "reason": "The diocesan detail says that only the katholikon survives after the monastery was burned in 1943. It identifies no current monastic community, and the Church of Greece current monastery list omits it.",
+      "sources": [
+        "https://www.imthf.gr/index.php/features/ieres-mones/708-im-ag-triados",
+        "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/thessaliotidos-kai-phanariophersalon"
+      ]
+    },
+    {
+      "candidate_id": "gr-thessaliotis-forerunner-paliouri-historical",
+      "parent": "gr-thessaliotis",
+      "country": "GR",
+      "status": "held",
+      "name": "Saint John the Forerunner Paliouri former monastery",
+      "reason": "The diocesan detail describes a small church that local tradition regards as a former monastery and reports monks only in the past. It identifies no current community, and the Church of Greece current monastery list omits it.",
+      "sources": [
+        "https://www.imthf.gr/index.php/features/ieres-mones/704-im-ag-ioannou",
+        "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/thessaliotidos-kai-phanariophersalon"
+      ]
+    },
+    {
+      "candidate_id": "gr-thessaliotis-unnamed-chapel-remainder",
+      "parent": "gr-thessaliotis",
+      "country": "GR",
+      "status": "held",
+      "name": "Twelve unnamed Thessaliotis chapels",
+      "reason": "The official 2017 statistics count 20 chapels, while the current bounded roster individually names eight metropolitan and parish chapels. The remaining twelve have no complete current official name list and were not inferred.",
+      "sources": [
+        "https://www.imthf.gr/index.php/features/dioikisi",
+        "https://www.imthf.gr/index.php/features/enoriakoi-ieroi-naoi"
+      ]
+    },
+    {
+      "candidate_id": "gr-thessaliotis-unnamed-country-churches",
+      "parent": "gr-thessaliotis",
+      "country": "GR",
+      "status": "held",
+      "name": "Two hundred fifty unnamed Thessaliotis country churches",
+      "reason": "The official 2017 statistics provide only an aggregate count of 250 outlying churches. No exhaustive current official list identifies them individually, so none were inferred from isolated news or map references.",
+      "sources": [
+        "https://www.imthf.gr/index.php/features/dioikisi"
+      ]
+    },
+    {
+      "candidate_id": "gr-thessaliotis-unnamed-cemetery-church-remainder",
+      "parent": "gr-thessaliotis",
+      "country": "GR",
+      "status": "held",
+      "name": "One hundred forty-six unnamed Thessaliotis cemetery churches",
+      "reason": "The official 2017 statistics count 150 cemetery churches, while the current bounded roster individually names four. The remaining 146 have no complete current official name list and were not inferred.",
+      "sources": [
+        "https://www.imthf.gr/index.php/features/dioikisi",
+        "https://www.imthf.gr/index.php/features/enoriakoi-ieroi-naoi"
+      ]
+    },
+    {
+      "candidate_id": "gr-thessaliotis-unnamed-private-churches",
+      "parent": "gr-thessaliotis",
+      "country": "GR",
+      "status": "held",
+      "name": "Five unnamed Thessaliotis private churches",
+      "reason": "The official 2017 statistics provide only an aggregate count of five private churches. No exhaustive current official list identifies them individually, so no private body was inferred.",
+      "sources": [
+        "https://www.imthf.gr/index.php/features/dioikisi"
+      ]
+    },
+    {
+      "candidate_id": "gr-thessaliotis-ampeliko-stale-malformed-phone",
+      "parent": "gr-thessaliotis",
+      "country": "GR",
+      "status": "excluded",
+      "name": "Saint Achillius Parish Church, Ampeliko incomplete telephone value",
+      "reason": "A stale form of the diocesan roster printed only the digit 6 in the telephone column. The current authoritative roster leaves the field blank, and no complete official public number could be verified, so the malformed value is excluded.",
+      "sources": [
+        "https://www.imthf.gr/index.php/features/dioikisi",
+        "https://www.imthf.gr/index.php/features/enoriakoi-ieroi-naoi"
+      ]
+    }
+  ],
+  "source_reconciliations": [
+    {
+      "source": "https://www.imthf.gr/index.php/features/enoriakoi-ieroi-naoi",
+      "finding": "The current roster contains exactly 247 named rows in fixed order across 15 archieratic regions and five separately labelled categories. It comprises 231 parish churches, three shrines, four metropolitan chapels, four parish chapels, one institutional church, and four cemetery churches. Every row is published, and every current complete public telephone value is preserved."
+    },
+    {
+      "source": "https://www.e-nomothesia.gr/kat-ekklesia-thriskeia/kanonismoi-ieras-sunodou/kanonismos-ieras-sunodou-ekklesias-783-565-2019.html",
+      "finding": "The 2019 Holy Synod organization regulation supplies the legal administrative frame for the parishes and shrines. Its bounded parish count agrees with the 231 entries on the current diocesan roster."
+    },
+    {
+      "source": "https://www.imthf.gr/index.php/features/dioikisi",
+      "finding": "The official 2017 statistics independently record 231 parish churches and aggregate counts of 20 chapels, 250 outlying churches, 150 cemetery churches, and five private churches. Only bodies individually named by a current bounded source are published."
+    },
+    {
+      "source": "https://www.imthf.gr/index.php/features/ieres-mones",
+      "finding": "The diocesan monastery index names 14 sites. Twelve are published as current monasteries or the Saika dependency. Morfovouni and Paliouri are held because their official details establish only historical monastic use and no current community."
+    },
+    {
+      "source": "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/thessaliotidos-kai-phanariophersalon",
+      "finding": "The Church of Greece page identifies eleven current monasteries and their published institutional telephones. Its Kokkini Ekklisia monastery is the same site that the diocesan roster lists as a metropolitan chapel, so the two official records are merged into one body with both current numbers."
+    },
+    {
+      "source": "https://www.imthf.gr/index.php/2015-06-04-09-50-52/nea/6566-%CE%B7-%CE%B5%CE%BF%CF%81%CF%84%CE%AE-%CF%84%CE%BF%CF%85-%CE%B1%CE%B3%CE%AF%CE%BF%CF%85-%CF%83%CF%84%CF%85%CE%BB%CE%B9%CE%B1%CE%BD%CE%BF%CF%8D-%CF%83%CF%84%CE%B7%CE%BD-%CE%B9%CE%B5%CF%81%CE%AC-%CE%BC%CE%BF%CE%BD%CE%AE-%CE%B1%CE%B3%CE%AF%CE%B1%CF%82-%CF%84%CF%81%CE%B9%CE%AC%CE%B4%CE%BF%CF%82-%CF%83%CE%AC%CE%B9%CE%BA%CE%B1%CF%82",
+      "finding": "A current 2026 diocesan report explicitly identifies Holy Trinity Saika as a dependency of Koronis and records its established annual Divine Liturgy. It is published as a monastery dependency, not as an independent monastery."
+    },
+    {
+      "source": "https://api.et.gr/apiLAW/2/2026/54/pdf",
+      "finding": "Presidential Decree 54/2026 formally establishes the male coenobitic Saint Irene Chrysovalantou Monastery at Katochori, Farsala. A current diocesan report confirms the installed brotherhood, so this new monastery is published although older lists do not yet include it."
+    }
+  ],
+  "exclusions": [
+    {
+      "scope": "Historical monastic sites without current communities",
+      "reason": "A surviving katholikon, local tradition, or a historical monk count does not establish a current monastery community."
+    },
+    {
+      "scope": "Aggregate-only subordinate worship sites",
+      "reason": "Official totals were not converted into invented names, duplicate parish bodies, or unverified map points."
+    },
+    {
+      "scope": "Malformed or stale contact values",
+      "reason": "Only complete current telephone values shown by an official public source are published."
+    },
+    {
+      "scope": "Third-party directories and map listings",
+      "reason": "They were not used to establish canonical status, current operation, body ownership of a website, or a complete jurisdiction roster."
+    }
+  ]
+}
