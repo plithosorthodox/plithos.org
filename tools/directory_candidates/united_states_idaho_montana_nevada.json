@@ -1,0 +1,342 @@
+{
+  "v": 1,
+  "country": "US",
+  "states": ["ID", "MT", "NV"],
+  "checked": "2026-11-28",
+  "published_summary": {
+    "oca-west": 6,
+    "oca-romanian": 1,
+    "ep-denver": 5,
+    "ep-san-francisco": 2,
+    "antiochian-na": 5,
+    "ru-western-america-rocor": 6,
+    "serbian-western": 9,
+    "romanian-americas": 1,
+    "worship_bodies": 35
+  },
+  "state_summary": {"ID": 10, "MT": 12, "NV": 13},
+  "type_summary": {"Church": 23, "Mission": 9, "Community": 2, "Monastery": 1},
+  "contact_summary": {"with_body_site": 30, "with_email": 26, "with_phone": 33, "with_any_contact": 35},
+  "held_summary": {"held_bodies": 3},
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-west",
+      "current_count": 6,
+      "published_count": 6,
+      "sources": ["https://www.oca.org/parishes/state/ID", "https://www.oca.org/parishes/state/MT", "https://www.oca.org/parishes/state/NV"]
+    },
+    {
+      "parent": "oca-romanian",
+      "current_count": 1,
+      "published_count": 1,
+      "sources": ["https://www.oca.org/parishes/state/NV"]
+    },
+    {
+      "parent": "ep-denver",
+      "current_count": 5,
+      "published_count": 5,
+      "sources": ["https://www.denver.goarch.org/idaho-parishes", "https://www.denver.goarch.org/montana-parishes", "https://greekorthodoxbillings.mt.goarch.org/"]
+    },
+    {
+      "parent": "ep-san-francisco",
+      "current_count": 2,
+      "published_count": 2,
+      "sources": ["https://sanfran.goarch.org/parishes"]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 5,
+      "published_count": 5,
+      "sources": ["https://www.antiochian.us/parishes", "https://www.antiochianladiocese.org/parishes"]
+    },
+    {
+      "parent": "ru-western-america-rocor",
+      "current_count": 6,
+      "published_count": 6,
+      "sources": ["https://www.wadiocese.org/churches", "https://www.rocor-wr.org/parishes"]
+    },
+    {
+      "parent": "serbian-western",
+      "current_count": 9,
+      "published_count": 9,
+      "sources": ["https://www.serborth.org/parishes", "https://westsrbdio.org/diocesan-news/"]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 1,
+      "published_count": 1,
+      "sources": ["https://www.mitropolia.us/index.php/en/structure/parish-directory"]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.acrod.org/directories/search/parishes"]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.easterndiocese.org/parishlistings"]
+    },
+    {
+      "parent": "serbian-midwestern",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://newgracanica.org/parishes/"]
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://eadiocese.org/churches"]
+    },
+    {
+      "parent": "ru-mid-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://chicagodiocese.org/directory.html"]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://mospatusa.com/parishdirectory.html"]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.bulgariandiocese.org/parishdirectory"]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.m-p-c.org/?page_id=164"]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.eklesia.us/georgian-orthodox-churches/"]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.uocofusa.org/directories_parishes"]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.ocuusa.com/parishes"]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://albanianarchdiocese.org/parishes"]
+    },
+    {
+      "parent": "ep-slavic-vicariate",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.goarch.org/-/vicariate-slavic-tradition"]
+    },
+    {
+      "parent": "ep-mon-st-irene",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.stirene.org/dependencies---iotaepsilonrho940-muepsilontau972chiiotaalpha.html"]
+    },
+    {
+      "parent": "ep-mon-alabama",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.goarch.org/parishes"]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities"]
+    }
+  ],
+  "military_installation_audit": [
+    {
+      "installation": "Mountain Home Air Force Base",
+      "state": "ID",
+      "result": "No current recurring Eastern Orthodox worship body listed",
+      "sources": ["https://www.mountainhome.af.mil/Base-Resources-Helping-Agencies/Chapel/"]
+    },
+    {
+      "installation": "Malmstrom Air Force Base",
+      "state": "MT",
+      "result": "Official chapel page refers Orthodox readers to the published Great Falls parish",
+      "sources": ["https://www.malmstrom.af.mil/Units/341st-Missile-Wing/Chapel/"]
+    },
+    {
+      "installation": "Nellis Air Force Base",
+      "state": "NV",
+      "result": "No current recurring Eastern Orthodox worship body listed",
+      "sources": ["https://www.nellis.af.mil/Nellis-Resources/Religious-Services/"]
+    },
+    {
+      "installation": "Naval Air Station Fallon",
+      "state": "NV",
+      "result": "No current recurring Eastern Orthodox worship body listed",
+      "sources": ["https://cnrsw.cnic.navy.mil/Installations/NAS-Fallon/About/Religious-Programs/"]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "us-mt-hold-dillon-mission-community",
+      "name": "Dillon Orthodox Christian Mission Community",
+      "state": "MT",
+      "status": "hold-stale",
+      "reason": "Official diocesan evidence is from 2017 and no current first-party roster or recurring schedule was found",
+      "sources": ["https://westsrbdio.org/abbot-damascene-visits-montana-mission-communities/", "https://www.thefigtree.org/connections/congregations/CathTradOrthodox2021-22.pdf"]
+    },
+    {
+      "candidate_id": "us-mt-hold-anaconda-mission-community",
+      "name": "Anaconda Orthodox Mission Community",
+      "state": "MT",
+      "status": "hold-stale",
+      "reason": "Official diocesan evidence is from 2017 and no current first-party roster or recurring schedule was found",
+      "sources": ["https://westsrbdio.org/abbot-damascene-visits-montana-mission-communities/"]
+    },
+    {
+      "candidate_id": "us-nv-hold-las-vegas-st-parascheva",
+      "name": "Saint Parascheva Orthodox Mission",
+      "state": "NV",
+      "status": "hold-unverified",
+      "reason": "A current third-party listing claims OCA affiliation, but the mission is absent from the current competent OCA state roster and no current first-party source was found",
+      "sources": ["https://orthodox-world.org/en/i/29249/united-states/nevada/las-vegas/mission/saint-parascheva-orthodox-mission-", "https://www.oca.org/parishes/state/NV"]
+    }
+  ],
+  "reconciliations": [
+    {
+      "row_id": "us-id-goarch-pocatello-assumption",
+      "decision": "Body-owned current address controls over the legacy metropolitan street number",
+      "sources": ["https://www.denver.goarch.org/idaho-parishes", "https://www.assumptionpocatello.net/visit-us"]
+    },
+    {
+      "row_id": "us-id-antiochian-twin-falls-st-ignatius",
+      "decision": "Body-owned current Morrison Street address controls over an older secondary listing",
+      "sources": ["https://orthodoxtwinfalls.org/contact", "https://www.antiochian.us/parishes"]
+    },
+    {
+      "row_id": "us-mt-oca-bozeman-st-anthony",
+      "decision": "Body-owned current ZIP code controls over the competent roster ZIP code",
+      "sources": ["https://www.oca.org/parishes/oca-we-bozomc", "https://www.orthodoxbozeman.org/contact"]
+    },
+    {
+      "row_id": "us-mt-oca-helena-st-moses",
+      "decision": "Body-owned current mailing address controls over the older competent-roster mailing address",
+      "sources": ["https://www.oca.org/parishes/oca-we-helocx", "https://www.helenaorthodox.org/contacts"]
+    },
+    {
+      "row_id": "us-mt-goarch-billings-community",
+      "decision": "Current official GOARCH-hosted body page and recurring schedule support publication despite omission from the metropolitan summary roster",
+      "sources": ["https://greekorthodoxbillings.mt.goarch.org/", "https://greekorthodoxbillings.mt.goarch.org/contact/"]
+    },
+    {
+      "row_id": "us-mt-serbian-harrison-st-peter-monastery",
+      "decision": "Current Serbian diocesan evidence controls after the monastery's former OCA affiliation ended",
+      "sources": ["https://westsrbdio.org/bishop-maxim-visits-st-herman-of-alaska-parish-in-kalispell-montana-2/", "https://www.stpetersmonastery.com/"]
+    },
+    {
+      "row_id": "us-nv-rocor-fernley-st-columba",
+      "decision": "The current official ROCOR Western Rite roster supports publication despite omission from the general diocesan roster",
+      "sources": ["https://www.rocor-wr.org/parishes", "https://www.netministries.org/seee/churches/ch05703"]
+    },
+    {
+      "row_id": "us-nv-serbian-carson-city-st-sebastian",
+      "decision": "Current first-party schedule and diocesan archive support publication despite omission from the national Serbian roster",
+      "sources": ["https://westsrbdio.org/diocesan-news/", "https://st-sebastian-serbian-orthodox-mission-parish.mailchimpsites.com/"]
+    },
+    {
+      "row_id": "us-nv-romanian-las-vegas-st-george-dimitrie",
+      "decision": "Current metropolitan and body-owned sources control over stale secondary addresses and domains",
+      "sources": ["https://www.mitropolia.us/index.php/en/structure/parish-directory/314-saint-george-and-saint-dimitrie-the-new-romanian-orthodox-church-las-vegas-nv", "https://www.romanianorthodoxchurchlv.com/"]
+    }
+  ],
+  "contact_exclusions": [
+    {
+      "row_id": "us-id-goarch-boise-constantine-helen",
+      "value": "user@domain.com",
+      "reason": "Template placeholder",
+      "sources": ["https://boisegreekorthodoxchurch.org/contact-us/"]
+    },
+    {
+      "row_id": "us-id-antiochian-post-falls-st-john",
+      "value": "208-777-1128",
+      "reason": "Older roster value superseded by the current body-owned number",
+      "sources": ["https://stjohnorthodox.org/about-us/our-location/"]
+    },
+    {
+      "row_id": "us-id-rocor-boise-st-seraphim",
+      "value": "208-859-9698",
+      "reason": "Older Boise clergy-linked value now published for the separate Nampa mission",
+      "sources": ["https://www.wadiocese.org/parishes?id=29&type=details", "https://www.wadiocese.org/parishes?id=64&type=details"]
+    },
+    {
+      "row_id": "us-id-serbian-sandpoint-holy-apostles",
+      "value": "info@holyapostlessandpoint.org",
+      "reason": "Generated article placeholder rather than a verified body contact",
+      "sources": ["https://westsrbdio.org/new-orthodox-parish-established-in-sandpoint-idaho/", "https://sandpoint.church/"]
+    },
+    {
+      "row_id": "us-nv-oca-las-vegas-st-paul",
+      "value": "860-983-1083",
+      "reason": "Incidental page text not displayed as a current parish contact",
+      "sources": ["https://lasvegasorthodox.com/contact-us/"]
+    },
+    {
+      "row_id": "us-nv-goarch-las-vegas-st-john-baptist",
+      "value": "702-521-6516",
+      "reason": "Unrelated school volunteer contact, not a church contact",
+      "sources": ["https://www.vegasgreekorthodox.com/contact/"]
+    },
+    {
+      "row_id": "us-nv-rocor-las-vegas-all-saints",
+      "value": "888-605-0050",
+      "reason": "Website service provider number, not a church contact",
+      "sources": ["https://russianorthodoxlasvegas.org/contact-us/"]
+    },
+    {
+      "row_id": "us-nv-rocor-las-vegas-all-saints",
+      "value": "frdk@russianorrthodoxlasvegas.org",
+      "reason": "Superseded misspelled address",
+      "sources": ["https://www.wadiocese.org/parishes?id=44&type=details", "https://russianorthodoxlasvegas.org/contact-us/"]
+    },
+    {
+      "row_id": "us-nv-rocor-fernley-st-columba",
+      "value": "775-315-3944",
+      "reason": "Program-specific homeschooling contact, not a general body contact",
+      "sources": ["https://www.netministries.org/seee/churches/ch05703"]
+    }
+  ],
+  "site_exclusions": [
+    {
+      "row_id": "us-nv-rocor-sparks-royal-martyrs",
+      "url": "https://www.russianrenorthodox.com/",
+      "reason": "Infinite redirect loop at check time",
+      "sources": ["https://www.wadiocese.org/parishes?id=11&type=details"]
+    },
+    {
+      "row_id": "us-nv-serbian-reno-st-john",
+      "url": "https://www.theorthodoxmissionreno.com/",
+      "reason": "Dead DNS at check time",
+      "sources": ["https://serborth.org/parishes?id=394&type=details"]
+    },
+    {
+      "row_id": "us-nv-serbian-carson-city-st-sebastian",
+      "url": "https://stsebastianmission.org/",
+      "reason": "Unresponsive at check time; current body-owned hosted site retained instead",
+      "sources": ["https://st-sebastian-serbian-orthodox-mission-parish.mailchimpsites.com/"]
+    }
+  ]
+}
