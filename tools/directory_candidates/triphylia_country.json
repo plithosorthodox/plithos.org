@@ -1,0 +1,158 @@
+{
+  "v": 1,
+  "parent": "gr-triphylia",
+  "country": "GR",
+  "checked": "2026-11-28",
+  "published_summary": {
+    "gr-triphylia": 170,
+    "total": 170,
+    "official_regulation_rows": 160,
+    "official_parishes": 159,
+    "official_shrines": 1,
+    "current_monastic_bodies": 10,
+    "contact_bodies": 10,
+    "phone_bodies": 10,
+    "phone_values": 10,
+    "email_bodies": 0,
+    "email_values": 0,
+    "body_owned_sites": 0,
+    "address_bodies": 170,
+    "kind_counts": {
+      "monastery": 10,
+      "parish": 160
+    },
+    "rank_counts": {
+      "Hesychasterion": 4,
+      "Metropolitan Cathedral": 1,
+      "Monastery": 6,
+      "Parish Church": 158,
+      "Shrine": 1
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "gr-triphylia-unnamed-chapels",
+      "parent": "gr-triphylia",
+      "country": "GR",
+      "status": "held",
+      "name": "One hundred twenty-four unnamed Triphylia and Olympia chapels",
+      "reason": "A secondary historical profile supplies only an aggregate count of 124 chapels. No current official bounded roster identifies these sites individually, so no chapel was inferred or duplicated from a parish.",
+      "sources": [
+        "https://www.hellenicaworld.com/Greece/Religion/gr/IeraMitropolisTrifyliasKaiOlympias.html"
+      ]
+    },
+    {
+      "candidate_id": "gr-triphylia-unnamed-country-churches",
+      "parent": "gr-triphylia",
+      "country": "GR",
+      "status": "held",
+      "name": "Four hundred twenty-nine unnamed Triphylia and Olympia outlying churches",
+      "reason": "A secondary historical profile supplies only an aggregate count of 429 outlying churches. No current official bounded roster identifies these sites individually, so none was inferred from isolated reports or map labels.",
+      "sources": [
+        "https://www.hellenicaworld.com/Greece/Religion/gr/IeraMitropolisTrifyliasKaiOlympias.html"
+      ]
+    },
+    {
+      "candidate_id": "gr-triphylia-unnamed-cemetery-churches",
+      "parent": "gr-triphylia",
+      "country": "GR",
+      "status": "held",
+      "name": "One hundred thirty unnamed Triphylia and Olympia cemetery churches",
+      "reason": "A secondary historical profile supplies only an aggregate count of 130 cemetery churches. No current official bounded roster identifies them individually or establishes each as a current worship body.",
+      "sources": [
+        "https://www.hellenicaworld.com/Greece/Religion/gr/IeraMitropolisTrifyliasKaiOlympias.html"
+      ]
+    },
+    {
+      "candidate_id": "gr-triphylia-unnamed-private-churches",
+      "parent": "gr-triphylia",
+      "country": "GR",
+      "status": "held",
+      "name": "Thirty-two unnamed Triphylia and Olympia private churches",
+      "reason": "A secondary historical profile supplies only an aggregate count of 32 private churches. No current official bounded roster identifies these sites or their present worship status.",
+      "sources": [
+        "https://www.hellenicaworld.com/Greece/Religion/gr/IeraMitropolisTrifyliasKaiOlympias.html"
+      ]
+    },
+    {
+      "candidate_id": "gr-triphylia-unnamed-monastery-churches",
+      "parent": "gr-triphylia",
+      "country": "GR",
+      "status": "held",
+      "name": "Thirteen aggregate monastery churches",
+      "reason": "A secondary historical profile counts 13 monastery churches, while the current Church of Greece page identifies ten monastic institutions. A church count is not an institution count, and it does not justify inventing three additional monasteries or duplicating katholika as separate bodies.",
+      "sources": [
+        "https://www.hellenicaworld.com/Greece/Religion/gr/IeraMitropolisTrifyliasKaiOlympias.html",
+        "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/triphylias-kai-olympias"
+      ]
+    },
+    {
+      "candidate_id": "gr-triphylia-historical-dissolved-monasteries",
+      "parent": "gr-triphylia",
+      "country": "GR",
+      "status": "held",
+      "name": "Historical dissolved or merged Triphylia and Olympia monasteries",
+      "reason": "Official historical studies name Zoutza, Loutsiada, the Forerunner monastery of Kyparissia, Saint George at Agia, Mpunasi, Spilaio, and Taxiarches as dissolved, ruined, or merged sites. The sources do not establish current monastic communities, and these names are absent from the current Church of Greece monastic roster.",
+      "sources": [
+        "https://www.ecclesiagreece.gr/greek/press/theologia/material/2015_3_13_GLIATAS.pdf",
+        "https://www.ecclesiagreece.gr/greek/press/ekklisia/material/1928_09_35_36.pdf",
+        "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/triphylias-kai-olympias"
+      ]
+    },
+    {
+      "candidate_id": "gr-triphylia-third-party-parish-phones",
+      "parent": "gr-triphylia",
+      "country": "GR",
+      "status": "held",
+      "name": "Third-party parish telephone leads",
+      "reason": "Commercial directories publish parish telephone values for Filiatra, Chalazonio, Exochiko, Gargalianoi, Krestena, Chrysochori, and Kakovatos. No current official body or diocesan source was found that confirms these values, so the leads are retained for future verification and are not published as current contacts.",
+      "sources": [
+        "https://www.vrisko.gr/dir/ekklisies-mones/messinias/?page=1",
+        "https://www.vrisko.gr/dir/ekklisies-mones/filiatra/",
+        "https://www.vrisko.gr/dir/ekklisies-mones/ileias?page=1%2F",
+        "https://www.xo.gr/profile/profile-911050120/el/",
+        "https://www.xo.gr/profile/profile-911020879/el/"
+      ]
+    }
+  ],
+  "source_reconciliations": [
+    {
+      "source": "https://ecclesiagreece.gr/greek/press/ekklisia/2019_avgoustos_septembrios.pdf",
+      "finding": "The Holy Synod regulation states exactly 159 parishes and one shrine, and its table contains 160 logical worship rows. Every legal row is preserved. Rows 87 and 158 independently enumerate the same printed name, Dormition of the Theotokos at Stasimon, under different establishment acts and census populations. The exact official entries remain separate and are guarded by one explicit source-collision exception rather than silently merged or corrected."
+    },
+    {
+      "source": "https://ecclesiagreece.gr/greek/press/ekklisia/2015_avgoustos_septembrios.pdf",
+      "finding": "The official recognition record accounts for 158 parishes established before 1977. The Saint Athanasius Christianoupoleos parish established and designated Cathedral in 1996 supplies the later parish, reconciling the 2019 total of 159."
+    },
+    {
+      "source": "https://www.ecclesiagreece.gr/greek/press/ekklisia/material/1996_05_8.pdf",
+      "finding": "The 1996 official act establishes Saint Athanasius Christianoupoleos at Kyparissia and designates it the Cathedral. That later designation governs the current rank rather than the older metropolitan designation of the Annunciation parish."
+    },
+    {
+      "source": "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/triphylias-kai-olympias",
+      "finding": "The current Church of Greece page identifies six monasteries and four hesychasteria. All ten are published, and all ten current public institutional telephone values are preserved. The page identifies no body-owned websites or body email addresses."
+    },
+    {
+      "source": "https://www.hellenicaworld.com/Greece/Religion/gr/IeraMitropolisTrifyliasKaiOlympias.html",
+      "finding": "A secondary historical profile provides only aggregate auxiliary-site totals. Those totals are recorded as held candidates and are not converted into named current bodies without an official bounded roster."
+    }
+  ],
+  "exclusions": [
+    {
+      "scope": "Aggregate-only subordinate worship sites",
+      "reason": "Aggregate chapel, outlying church, cemetery church, private church, and monastery church totals were not converted into invented names or duplicate parish bodies."
+    },
+    {
+      "scope": "Historical, dissolved, ruined, or merged bodies",
+      "reason": "Historical mentions do not establish a current worship community or present institutional identity."
+    },
+    {
+      "scope": "Third-party directories, maps, and social profiles",
+      "reason": "They were not used to establish canonical status, current operation, body ownership of a website, or current contact values without official confirmation."
+    },
+    {
+      "scope": "Diocesan office contacts",
+      "reason": "Central office telephone and email values were not copied to individual parishes or monasteries."
+    }
+  ]
+}
