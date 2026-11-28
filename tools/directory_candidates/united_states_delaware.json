@@ -1,0 +1,225 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "DE",
+  "checked": "2026-11-28",
+  "published_summary": {
+    "oca-eastern-pa": 1,
+    "ep-new-jersey": 1,
+    "antiochian-na": 1,
+    "uoc-usa": 2,
+    "worship_bodies": 5
+  },
+  "type_summary": {
+    "Church": 1,
+    "Cathedral": 1,
+    "Mission": 1,
+    "Parish": 2
+  },
+  "assembly_comparison": {
+    "dated_listings": 3,
+    "current_matches": 3,
+    "held_stale_or_unconfirmed": 0,
+    "current_bodies_omitted": 2
+  },
+  "assembly_by_jurisdiction": [
+    {
+      "jurisdiction": "Orthodox Church in America",
+      "dated_listings": 1,
+      "current_matches": 1,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 0
+    },
+    {
+      "jurisdiction": "Greek Orthodox Archdiocese of America",
+      "dated_listings": 0,
+      "current_matches": 0,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 1
+    },
+    {
+      "jurisdiction": "Antiochian Orthodox Christian Archdiocese",
+      "dated_listings": 1,
+      "current_matches": 1,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 0
+    },
+    {
+      "jurisdiction": "Ukrainian Orthodox Church of the USA",
+      "dated_listings": 1,
+      "current_matches": 1,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 1
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-eastern-pa",
+      "current_count": 1,
+      "result": "The current OCA Delaware roster names one body under the Diocese of Eastern Pennsylvania, which is published.",
+      "sources": [
+        "https://www.oca.org/parishes/state/DE"
+      ]
+    },
+    {
+      "parent": "oca",
+      "current_count": 0,
+      "result": "The current OCA Delaware roster names no other OCA body in Delaware.",
+      "sources": [
+        "https://www.oca.org/parishes/state/DE"
+      ]
+    },
+    {
+      "parent": "ep-new-jersey",
+      "current_count": 1,
+      "result": "The current GOARCH Delaware roster names one body, which is published.",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=11"
+      ]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 1,
+      "result": "The current Antiochian directory names one Delaware body, which is published.",
+      "sources": [
+        "https://www.antiochian.us/parishes"
+      ]
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "current_count": 0,
+      "result": "The current Eastern American Diocese roster names no Delaware body.",
+      "sources": [
+        "https://eadiocese.org/churches"
+      ]
+    },
+    {
+      "parent": "ru-mid-america-rocor",
+      "current_count": 0,
+      "result": "The current Mid-American Diocese roster names no Delaware body; Delaware is within the Eastern American Diocese search area.",
+      "sources": [
+        "https://chicagodiocese.org/parishes",
+        "https://eadiocese.org/churches"
+      ]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 2,
+      "result": "The current UOCUSA roster names two Delaware bodies, both of which are published.",
+      "sources": [
+        "https://uocofusa.org/directories_parishes"
+      ]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 0,
+      "result": "The current ACROD Delaware search returns no body.",
+      "sources": [
+        "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=DE&deanery=&searchType=parish"
+      ]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 0,
+      "result": "The current Serbian parish directory names no Delaware body.",
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=state"
+      ]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 0,
+      "result": "The current Moscow Patriarchal Parishes directory names no Delaware body.",
+      "sources": [
+        "https://mospatusa.com/parishdirectory.html"
+      ]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 0,
+      "result": "The current Romanian Patriarchate Metropolia directory names no Delaware body.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory"
+      ]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 0,
+      "result": "The current Bulgarian Patriarchate diocesan directory names no Delaware body.",
+      "sources": [
+        "https://www.bulgariandiocese.org/parishdirectory"
+      ]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "result": "The current Georgian North American parish list names no Delaware body.",
+      "sources": [
+        "https://www.eklesia.us/georgian-orthodox-churches/"
+      ]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 0,
+      "result": "The current Macedonian American and Canadian diocesan list names no Delaware body.",
+      "sources": [
+        "https://www.m-p-c.org/?page_id=164"
+      ]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 0,
+      "result": "The current OCU diaspora parish list names no Delaware body.",
+      "sources": [
+        "https://uockp.net/parishes"
+      ]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "result": "The current Albanian Archdiocese parish list names no Delaware body.",
+      "sources": [
+        "https://albanianarchdiocese.org/parishes"
+      ]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 0,
+      "result": "The GOARCH Delaware roster and the Assembly comparison name no separate Delaware body of the Palestinian and Jordanian Vicariate.",
+      "sources": [
+        "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=11"
+      ]
+    }
+  ],
+  "candidates": [],
+  "decisions": [
+    {
+      "row_id": "us-de-oca-wilmington-saint-michael",
+      "decision": "Publish the current worship address at 2300 W Huntington Drive and keep the distinct mailing address out of the directory address field.",
+      "reason": "The OCA detail and current body site distinguish the church location from its nearby mailing address.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-ep-wilsmc",
+        "https://www.stmichaelsdelaware.org/contact"
+      ]
+    },
+    {
+      "row_id": "us-de-goa-wilmington-holy-trinity",
+      "decision": "Publish Cathedral as the current body rank.",
+      "reason": "The current body-owned site identifies Holy Trinity as the Greek Orthodox Cathedral of Wilmington, while the jurisdiction roster uses the generic Church label.",
+      "sources": [
+        "https://holytrinitywilmington.org/",
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=11"
+      ]
+    },
+    {
+      "row_id": "us-de-uoc-dover-saint-nicholas",
+      "decision": "Publish the current body-owned Forest Avenue worship address and ZIP 19904.",
+      "reason": "The current body contact page explicitly calls this its new location and provides the complete address.",
+      "sources": [
+        "https://www.snicholasuoc.org/contact.html",
+        "https://uocofusa.org/directories_parishes"
+      ]
+    }
+  ]
+}
