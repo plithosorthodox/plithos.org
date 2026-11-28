@@ -1,0 +1,87 @@
+{
+  "v": 1,
+  "countries": [
+    "GR"
+  ],
+  "checked": "2026-11-27",
+  "method": "The four current named district lists supply the parish church roster and public contact numbers. Continuation rows retain the preceding locality. The administration page lists monasteries and metochia. Moura is included as a current monastery from the November 2026 reopening announcement. Aggregate chapel and cemetery counts do not create unnamed bodies.",
+  "published_summary": {
+    "gr-mantineia": 182,
+    "total": 182,
+    "parish_churches": 157,
+    "monasteries": 14,
+    "metochia": 11,
+    "phone_bodies": 105,
+    "public_phone_values": 110,
+    "fax_bodies": 2,
+    "public_fax_values": 2,
+    "email_bodies": 0,
+    "public_email_values": 0,
+    "body_owned_sites": 0,
+    "contact_bodies": 105,
+    "address_bodies": 13
+  },
+  "candidates": [
+    {
+      "candidate_id": "gr-mantineia-malevi-email-lead",
+      "parent": "gr-mantineia",
+      "country": "GR",
+      "category": "unverified-contact",
+      "status": "held",
+      "reason": "A third-party directory prints impmalevis@gmail.com for Malevi Monastery. No current body-owned or metropolis source was found confirming the address, so it is not published as a contact.",
+      "sources": [
+        "https://www.immk.org/dioikisi/",
+        "https://www.monastiria.gr/iera-moni-panagias-malevi-arkadias/"
+      ]
+    },
+    {
+      "candidate_id": "gr-mantineia-parish-count",
+      "parent": "gr-mantineia",
+      "country": "GR",
+      "category": "aggregate-roster-discrepancy",
+      "status": "reconciled",
+      "reason": "The district roster contains 157 named church entries, counted by district as 95, 21, 19 and 22. Its continuation entries include the second church at Kandila, two additional churches at Levidi, one at Astros and four at Leonidio; the ten Tripoli churches are separately presented with their own contacts. The Greek Ministry of Education's 2024 report independently records 157 parishes and 13 monasteries, agreeing with the named church count. The ministry's 2016 report also records 157, so this is not evidence of five recent additions. The metropolis administration page reports 152 parish churches without identifying the five or explaining the difference. No source establishes why the two counts differ, and no named entry is removed to force agreement.",
+      "sources": [
+        "https://www.immk.org/arhieratikesperifereies/",
+        "https://www.immk.org/dioikisi/",
+        "https://www.minedu.gov.gr/publications/docs2025/ggth/2025-11-25_%CE%88%CE%BA%CE%B8%CE%B5%CF%83%CE%B7_2024.pdf"
+      ]
+    },
+    {
+      "candidate_id": "gr-mantineia-2016-count",
+      "parent": "gr-mantineia",
+      "country": "GR",
+      "category": "historical-aggregate",
+      "status": "reconciled",
+      "reason": "The Greek Ministry of Education's 2016 report already lists 157 parishes and 13 monasteries for the metropolis. It supports the district roster's count and rules out an explanation that 157 first arose through five recent additions, without identifying the source of the administration page's lower figure.",
+      "sources": [
+        "https://www.minedu.gov.gr/publications/docs2018/%CE%95%CE%9A%CE%98%CE%95%CE%A3%CE%97_2016.pdf"
+      ]
+    },
+    {
+      "candidate_id": "gr-mantineia-moura-reopening",
+      "parent": "gr-mantineia",
+      "country": "GR",
+      "category": "current-monastery",
+      "status": "reconciled",
+      "reason": "The administration roster omits Moura, but the November 2026 metropolis announcement confirms its reopening with a resident monastic.",
+      "sources": [
+        "https://www.immk.org/dioikisi/",
+        "https://www.immk.org/i-eorti-ton-pammegiston-taxiarchon-kai-i-epanaleitourgia-tis-istorikis-ieras-monis-mouras-palaiochoriou/"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "candidate_id": "gr-mantineia-unnamed-aggregates",
+      "parent": "gr-mantineia",
+      "country": "GR",
+      "category": "aggregate-only",
+      "status": "excluded",
+      "reason": "The administration page gives counts of chapels, country chapels, cemetery churches and other churches without a named roster. These totals do not establish individual bodies.",
+      "sources": [
+        "https://www.immk.org/dioikisi/"
+      ]
+    }
+  ]
+}

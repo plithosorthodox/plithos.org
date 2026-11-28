@@ -1,0 +1,77 @@
+{
+  "v": 1,
+  "countries": [
+    "GR"
+  ],
+  "checked": "2026-11-27",
+  "published_summary": {
+    "gr-mani": 120,
+    "total": 120,
+    "parish_churches": 114,
+    "monasteries": 4,
+    "monastic_metochia": 2,
+    "phone_bodies": 41,
+    "public_phone_values": 47,
+    "email_bodies": 0,
+    "body_owned_sites": 0,
+    "address_bodies": 4
+  },
+  "source_reconciliations": [
+    {
+      "subject": "Abbreviated parish localities",
+      "finding": "The current regional tables abbreviate Mikri Mantineia and Neo Oitylo. The Church of Greece's recognition of the Prophet Elijah parish and the metropolis's programme for Saint John give the full names.",
+      "sources": [
+        "https://ecclesiagreece.gr/greek/press/ekklisia/2016_november.pdf",
+        "https://im-manis.gr/index.php/el/o-mitropolitis/programma-mitropolitou/programma-sev-mitropolitou-manis-k-xrysostomou-g-2019/programma-sev-mitropolitou-manis-k-xrysostomou-g-gia-ton-mina-aygousto-2019"
+      ]
+    },
+    {
+      "subject": "Six regional tables",
+      "finding": "The current tables contain 23, 26, 32, 15, 8 and 10 parish churches, totaling 114. The 2019 regulation also gives 114 parishes. This is a count comparison, not a row by row legal reconciliation.",
+      "sources": [
+        "https://www.im-manis.gr/index.php/el/iera-mitropoli/ieroi-naoi",
+        "https://ecclesiagreece.gr/greek/press/ekklisia/2019_noembrios.pdf"
+      ]
+    },
+    {
+      "subject": "All Saints Gythio",
+      "finding": "The dedicated page says it remains a dependency of Giatrissa. A general article calls it independent from 1947, without addressing the later dissolution described on the dedicated page.",
+      "sources": [
+        "https://www.im-manis.gr/index.php/el/iera-mitropoli/gynaikeiai-ierai-monai/iera-moni-agion-panton-gytheiou",
+        "https://www.im-manis.gr/index.php/el/o-mitropolitis/arthra/er-s-mon-s-st-n-mani"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "subject": "Panagia Spilaiotissa, Saint George at Konakia, and Saint George near Proasteio",
+      "finding": "The metropolis describes these as dependencies of the Holy Sepulchre. Their parent hierarchy must be established from the Patriarchate of Jerusalem before adding them under Mani.",
+      "sources": [
+        "https://www.im-manis.gr/index.php/el/o-mitropolitis/arthra/er-s-mon-s-st-n-mani"
+      ]
+    },
+    {
+      "subject": "Transfiguration at Kalyves Lefktrou",
+      "finding": "The metropolis describes this as a dependency of Great Cave Monastery in another metropolis. Its current hierarchy requires confirmation.",
+      "sources": [
+        "https://www.im-manis.gr/index.php/el/o-mitropolitis/arthra/er-s-mon-s-st-n-mani"
+      ]
+    },
+    {
+      "subject": "Other historical and aggregate monastic references",
+      "finding": "A current individual identity and status has not yet been reconciled. No aggregate monastery row has been created.",
+      "sources": [
+        "https://www.im-manis.gr/index.php/el/iera-mitropoli/gynaikeiai-ierai-monai"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "subject": "Regional archpriestly offices",
+      "finding": "Regional grouping and its clergy contacts do not establish an additional worshipping body.",
+      "sources": [
+        "https://www.im-manis.gr/index.php/el/iera-mitropoli/ieroi-naoi"
+      ]
+    }
+  ]
+}
