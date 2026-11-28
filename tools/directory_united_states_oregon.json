@@ -1,0 +1,605 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "OR",
+  "checked": "2026-11-28",
+  "rows_by_parent": {
+    "oca-west": [
+      {
+        "id": "us-or-oca-newport-patrick",
+        "parent": "oca-west",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Patrick Mission",
+        "local": "St. Patrick Orthodox Mission",
+        "dedication": "St. Patrick",
+        "seat": "Newport",
+        "address": ["358 NE 12th St, Newport, OR 97365"],
+        "country": "US",
+        "sources": ["https://www.oca.org/parishes/oca-we-nwppat"],
+        "checked": "2026-11-28",
+        "emails": ["frsoot@gmail.com"],
+        "phones": ["541-272-0803", "541-928-9240", "541-745-6982"],
+        "contact_sources": ["https://www.oca.org/parishes/oca-we-nwppat"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-or-oca-astoria-brendan",
+        "parent": "oca-west",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Brendan the Navigator Mission",
+        "local": "St. Brendan the Navigator Orthodox Mission",
+        "dedication": "St. Brendan the Navigator",
+        "seat": "Astoria",
+        "address": [
+          "820 Alameda Ave, Astoria, OR 97103",
+          "Mailing: PO Box 393, Astoria, OR 97103-0393"
+        ],
+        "country": "US",
+        "site": "https://www.orthodoxastoria.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-we-astsbn",
+          "https://www.orthodoxastoria.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frkejelien@gmail.com", "SergeyKakorin@gmail.com"],
+        "phones": ["503-467-8360", "360-904-7794"],
+        "contact_sources": ["https://www.oca.org/parishes/oca-we-astsbn"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-or-oca-portland-nicholas",
+        "parent": "oca-west",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Orthodox Church",
+        "dedication": "St. Nicholas",
+        "seat": "Portland",
+        "address": ["2210 SW Dolph Court, Portland, OR 97219"],
+        "country": "US",
+        "site": "https://stnicholasportland.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-we-pdxsnc",
+          "https://stnicholasportland.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frjohn@stnicholasportland.org", "ivbeskor@gmail.com"],
+        "phones": ["503-245-2403", "503-764-8491"],
+        "contact_sources": ["https://www.oca.org/parishes/oca-we-pdxsnc"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-or-oca-milwaukie-annunciation",
+        "parent": "oca-west",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Annunciation",
+        "local": "Annunciation Orthodox Church",
+        "dedication": "Annunciation",
+        "seat": "Milwaukie",
+        "address": [
+          "13515 SE Rusk Rd, Milwaukie, OR 97222",
+          "Mailing: PO Box 22048, Milwaukie, OR 97269-2048"
+        ],
+        "country": "US",
+        "site": "https://www.annunciationorthodoxchurch.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-we-mkeann",
+          "https://www.annunciationorthodoxchurch.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "cjensen@pcc.edu",
+          "djlattier@gmail.com",
+          "fmtate@comcast.net",
+          "frjohnmancan@hotmail.com",
+          "marobob.downs@gmail.com",
+          "olsoneanna@gmail.com"
+        ],
+        "phones": [
+          "503-659-3646",
+          "503-235-5664",
+          "503-236-7565",
+          "503-381-3588",
+          "425-443-7136",
+          "406-690-7864"
+        ],
+        "contact_sources": ["https://www.oca.org/parishes/oca-we-mkeann"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-or-oca-phoenix-gabriel",
+        "parent": "oca-west",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Archangel Gabriel Mission",
+        "local": "Archangel Gabriel Orthodox Church",
+        "dedication": "Archangel Gabriel",
+        "seat": "Phoenix",
+        "address": [
+          "205 Fern Valley Road, Suite Z, Phoenix, OR 97535",
+          "Mailing: PO Box 823, Ashland, OR 97520"
+        ],
+        "country": "US",
+        "site": "https://gabriel.church/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-we-ashorm",
+          "https://gabriel.church/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frpeterrunyon@gmail.com"],
+        "phones": ["209-536-8998"],
+        "contact_sources": ["https://www.oca.org/parishes/oca-we-ashorm"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-or-oca-corvallis-anne",
+        "parent": "oca-west",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Anne Church",
+        "local": "St. Anne Orthodox Church",
+        "dedication": "St. Anne",
+        "seat": "Corvallis",
+        "address": [
+          "6000 NE Elliot Cir, Corvallis, OR 97330-9254",
+          "Mailing: PO Box 1366, Albany, OR 97321-0545"
+        ],
+        "country": "US",
+        "site": "https://www.staoc.com/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-we-albocx",
+          "https://www.staoc.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frsoot@gmail.com", "sevenfromheaven@comcast.net"],
+        "phones": ["541-745-6982", "541-928-9240"],
+        "contact_sources": ["https://www.oca.org/parishes/oca-we-albocx"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-or-oca-bend-jacob-alaska",
+        "parent": "oca-west",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Jacob of Alaska Church",
+        "local": "St. Jacob of Alaska Orthodox Church",
+        "dedication": "St. Jacob of Alaska",
+        "seat": "Bend",
+        "address": ["62855 Powell Butte Hwy, Bend, OR 97701"],
+        "country": "US",
+        "site": "https://orthodoxbend.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-we-benocx",
+          "https://orthodoxbend.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["fr.mark.solomon@gmail.com"],
+        "phones": ["907-560-5277"],
+        "contact_sources": ["https://www.oca.org/parishes/oca-we-benocx"],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "oca-romanian": [
+      {
+        "id": "us-or-oca-portland-dormition",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Falling Asleep of the Ever-Virgin Mary Church",
+        "local": "Biserica Ortodoxa Romana Sfanta Maria",
+        "dedication": "Dormition of the Theotokos",
+        "seat": "Portland",
+        "address": [
+          "13505 SE Stark St, Portland, OR 97233",
+          "Mailing: PO Box 33734, Portland, OR 97292-3734"
+        ],
+        "country": "US",
+        "site": "https://www.sfantamaria.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-ro-poroms",
+          "https://www.sfantamaria.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["agoston73@yahoo.com"],
+        "phones": ["503-258-8492", "330-423-3337"],
+        "contact_sources": ["https://www.oca.org/parishes/oca-ro-poroms"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-or-oca-oregon-city-holy-spirit",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Descent of the Holy Spirit Church",
+        "local": "Descent of the Holy Spirit Orthodox Church",
+        "dedication": "Descent of the Holy Spirit",
+        "seat": "Oregon City",
+        "address": ["20607 S Highway 213, Oregon City, OR 97045-9170"],
+        "country": "US",
+        "sources": ["https://www.oca.org/parishes/oca-ro-oredsh"],
+        "checked": "2026-11-28",
+        "emails": ["agoston73@yahoo.com", "revmuntean@yahoo.com"],
+        "phones": ["503-244-0132", "503-244-0148", "503-258-8592"],
+        "contact_sources": ["https://www.oca.org/parishes/oca-ro-oredsh"],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ep-san-francisco": [
+      {
+        "id": "us-or-goarch-beaverton-john-baptist",
+        "parent": "ep-san-francisco",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saint John the Baptist Greek Orthodox Church",
+        "local": "St. John the Baptist Greek Orthodox Church",
+        "dedication": "St. John the Baptist",
+        "seat": "Beaverton",
+        "address": ["14485 SW Walker Rd, Beaverton, OR 97006-6041"],
+        "country": "US",
+        "site": "https://stjohngoc.org/",
+        "sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://stjohngoc.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "churchoffice@stjohngoc.org",
+          "frmatthew@stjohngoc.org",
+          "youthdirector@stjohngoc.org",
+          "pdxdps@gmail.com"
+        ],
+        "phones": ["503-644-7444"],
+        "contact_sources": [
+          "https://stjohngoc.org/contact-us/",
+          "https://stjohngoc.org/our-parish/our-staff/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-or-goarch-bend-sophia",
+        "parent": "ep-san-francisco",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Sophia Greek Orthodox Mission of Central Oregon",
+        "local": "St. Sophia Orthodox Christian Mission",
+        "dedication": "St. Sophia",
+        "seat": "Bend",
+        "address": ["19879 8th St, Bend, OR 97703-9042"],
+        "country": "US",
+        "site": "https://bendorthodox.church/",
+        "sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://bendorthodox.church/"
+        ],
+        "checked": "2026-11-28",
+        "phones": ["541-241-6832"],
+        "contact_sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://bendorthodox.church/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-or-goarch-eugene-george",
+        "parent": "ep-san-francisco",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saint George Greek Orthodox Church",
+        "local": "Saint George Orthodox Church",
+        "dedication": "St. George",
+        "seat": "Eugene",
+        "address": ["202 Hillview #1, Eugene, OR 97408-5018"],
+        "country": "US",
+        "site": "https://www.stgeorgeor.org/",
+        "sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://www.stgeorgeor.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": ["541-683-3519"],
+        "contact_sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://stgeorgeor.org/contact/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-or-goarch-portland-holy-trinity",
+        "parent": "ep-san-francisco",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Holy Trinity Greek Orthodox Cathedral",
+        "local": "Holy Trinity Greek Orthodox Cathedral",
+        "dedication": "Holy Trinity",
+        "seat": "Portland",
+        "address": ["3131 NE Glisan St, Portland, OR 97232-2501"],
+        "country": "US",
+        "site": "https://www.goholytrinity.org/",
+        "sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://www.goholytrinity.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "gail@goholytrinity.org",
+          "frpaul@goholytrinity.org",
+          "frchristos@goholytrinity.org",
+          "TirantameEdwards@me.com"
+        ],
+        "phones": ["503-234-0468"],
+        "contact_sources": [
+          "https://www.goholytrinity.org/contact",
+          "https://www.goholytrinity.org/about/staff"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-or-goarch-roseburg-holy-cross",
+        "parent": "ep-san-francisco",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Holy Cross Greek Orthodox Mission Church",
+        "local": "Holy Cross Orthodox Church",
+        "dedication": "Holy Cross",
+        "seat": "Roseburg",
+        "address": [
+          "1024 SE Cass Ave, Roseburg, OR 97470-4912",
+          "Mailing: PO Box 1805, Roseburg, OR 97470"
+        ],
+        "country": "US",
+        "site": "https://www.roseburgorthodoxchurch.org/",
+        "sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://www.roseburgorthodoxchurch.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["office@roseburgorthodoxchurch.org"],
+        "phones": ["541-673-1930"],
+        "contact_sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://www.roseburgorthodoxchurch.org/contact.html"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-or-goarch-salem-holy-resurrection",
+        "parent": "ep-san-francisco",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Holy Resurrection Greek Orthodox Mission Church",
+        "local": "Holy Resurrection Greek Orthodox Church",
+        "dedication": "Holy Resurrection",
+        "seat": "Salem",
+        "address": [
+          "4373 Market St NE, Salem, OR 97301-2029",
+          "Mailing: PO Box 3623, Salem, OR 97302"
+        ],
+        "country": "US",
+        "site": "https://www.salemorthodoxchurch.org/",
+        "sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://www.salemorthodoxchurch.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": ["503-877-3037"],
+        "contact_sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://www.salemorthodoxchurch.org/contact.html"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "antiochian-na": [
+      {
+        "id": "us-or-antiochian-portland-george",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Antiochian Orthodox Church",
+        "local": "St. George Antiochian Orthodox Church",
+        "dedication": "St. George",
+        "seat": "Portland",
+        "address": [
+          "2101 NE 162nd Ave, Portland, OR 97230-5501",
+          "Mailing: PO Box 20695, Portland, OR 97294-0695"
+        ],
+        "country": "US",
+        "site": "https://www.stgeorgepdx.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stgeorgepdx.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "nebrassaada66@gmail.com",
+          "fr.ed@stgeorgepdx.org",
+          "dn.steve@stgeorgepdx.org",
+          "dn.dionysius@stgeorgepdx.org",
+          "dn.nicholas@stgeorgepdx.org",
+          "stgeorgeorthodoxpdx@gmail.com",
+          "bookstore@stgeorgepdx.org",
+          "webdesigner@stgeorgepdx.org"
+        ],
+        "phones": [
+          "503-255-6055",
+          "971-335-1703",
+          "503-506-8247",
+          "971-754-8279",
+          "503-929-5121",
+          "805-539-7068",
+          "971-601-4545",
+          "503-254-1230"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stgeorgepdx.org/contacts.html"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ru-western-america-rocor": [
+      {
+        "id": "us-or-rocor-rogue-river-innocent-irkutsk",
+        "parent": "ru-western-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of St. Innocent of Irkutsk",
+        "local": "Church of St. Innocent of Irkutsk",
+        "dedication": "St. Innocent of Irkutsk",
+        "seat": "Rogue River",
+        "address": ["Mailing: PO Box 1141, Rogue River, OR 97537-1141"],
+        "country": "US",
+        "sources": ["https://www.wadiocese.org/parishes?id=27&type=details"],
+        "checked": "2026-11-28",
+        "emails": ["jcardoza1@earthlink.net", "joshua20cardoza@gmail.com"],
+        "phones": ["541-582-2128", "801-673-9877"],
+        "contact_sources": [
+          "https://www.wadiocese.org/parishes?id=27&type=details",
+          "https://directory.synod.com/clergy"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-or-rocor-mulino-new-martyrs",
+        "parent": "ru-western-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "New Russian Martyrs Church",
+        "local": "New Russian Martyrs Orthodox Church",
+        "dedication": "New Martyrs and Confessors of Russia",
+        "seat": "Mulino",
+        "address": ["13820 South Union Hall Rd, Mulino, OR 97042"],
+        "country": "US",
+        "site": "https://www.russianchurchoregon.org/",
+        "sources": [
+          "https://www.wadiocese.org/parishes?id=25&type=details",
+          "https://www.russianchurchoregon.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["church@russianchurchoregon.org"],
+        "phones": ["503-785-9034", "360-609-0616", "503-659-0085"],
+        "contact_sources": ["https://www.wadiocese.org/parishes?id=25&type=details"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-or-rocor-harbor-brendan-navigator",
+        "parent": "ru-western-america-rocor",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Brendan the Navigator Mission",
+        "local": "St. Brendan the Navigator Mission",
+        "dedication": "St. Brendan the Navigator",
+        "seat": "Harbor",
+        "address": ["97992 Hall Way, Harbor, OR 97415"],
+        "country": "US",
+        "site": "https://saintbasilbooks.org/",
+        "sources": [
+          "https://www.wadiocese.org/parishes?id=59&type=details",
+          "https://saintbasilbooks.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["martinbecktell@gmail.com"],
+        "phones": ["541-698-6832"],
+        "contact_sources": ["https://www.wadiocese.org/parishes?id=59&type=details"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-or-rocor-corvallis-martin-merciful",
+        "parent": "ru-western-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Martin the Merciful Church",
+        "local": "St. Martin the Merciful Orthodox Church",
+        "dedication": "St. Martin the Merciful",
+        "seat": "Corvallis",
+        "address": ["925 NW Camellia Dr, Corvallis, OR 97339-0157"],
+        "country": "US",
+        "sources": ["https://www.wadiocese.org/parishes?id=26&type=details"],
+        "checked": "2026-11-28",
+        "emails": ["stmartinorthodoxchurch@gmail.com", "jbaglien@gmail.com"],
+        "phones": ["541-738-0600", "541-753-4812"],
+        "contact_sources": [
+          "https://www.wadiocese.org/parishes?id=26&type=details",
+          "https://directory.synod.com/clergy"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "serbian-western": [
+      {
+        "id": "us-or-serbian-eugene-john-wonderworker",
+        "parent": "serbian-western",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Wonderworker Serbian Orthodox Church",
+        "local": "St. John the Wonderworker Serbian Orthodox Church",
+        "dedication": "St. John the Wonderworker",
+        "seat": "Eugene",
+        "address": ["304 Blair Blvd, Eugene, OR 97402"],
+        "country": "US",
+        "site": "https://stjohnthewonderworker.org/",
+        "sources": [
+          "https://www.serborth.org/parishes?id=396&type=details",
+          "https://stjohnthewonderworker.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["fatherseraphim@gmail.com"],
+        "phones": ["509-212-6356"],
+        "contact_sources": ["https://www.serborth.org/parishes?id=396&type=details"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-or-serbian-milwaukie-stephen-archdeacon",
+        "parent": "serbian-western",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Stephen Archdeacon and Protomartyr Serbian Orthodox Church",
+        "local": "St. Stephen Serbian Orthodox Church",
+        "dedication": "St. Stephen the Protomartyr",
+        "seat": "Milwaukie",
+        "address": ["11447 SE 27 Ave, Milwaukie, OR 97222"],
+        "country": "US",
+        "sources": ["https://www.serborth.org/parishes?id=395&type=details"],
+        "checked": "2026-11-28",
+        "emails": ["vidoslav.vujasin@gmail.com"],
+        "phones": ["503-292-7170"],
+        "contact_sources": ["https://www.serborth.org/parishes?id=395&type=details"],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "uoc-usa": [
+      {
+        "id": "us-or-uoc-portland-john-baptist",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Baptist Ukrainian Orthodox Church",
+        "local": "Parish of St. John the Baptist Ukrainian Orthodox Church",
+        "dedication": "St. John the Baptist",
+        "seat": "Portland",
+        "address": ["8014 SE 16th Ave, Portland, OR 97202"],
+        "country": "US",
+        "site": "https://uoc.weebly.com/",
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes",
+          "https://uoc.weebly.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "StJohnsUOC@gmail.com",
+          "volodymeri@gmail.com",
+          "volodymeri@mail.com"
+        ],
+        "phones": ["971-212-5086", "630-768-5434"],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes",
+          "https://uoc.weebly.com/contact-us-nbspnbsp-10501086108510901072108210901080.html"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ]
+  }
+}

@@ -1,0 +1,381 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "OR",
+  "checked": "2026-11-28",
+  "scope": "Current canonical Orthodox worship bodies in Oregon",
+  "published_summary": {
+    "oca-west": 7,
+    "oca-romanian": 2,
+    "ep-san-francisco": 6,
+    "antiochian-na": 1,
+    "ru-western-america-rocor": 4,
+    "serbian-western": 2,
+    "uoc-usa": 1,
+    "worship_bodies": 23
+  },
+  "type_summary": {
+    "Church": 15,
+    "Mission": 7,
+    "Cathedral": 1
+  },
+  "contact_summary": {
+    "with_body_site": 18,
+    "with_email": 20,
+    "with_phone": 23,
+    "with_any_contact": 23
+  },
+  "contact_value_summary": {
+    "public_emails": 46,
+    "public_phones": 48
+  },
+  "held_summary": {
+    "held_bodies": 2,
+    "scope_exclusions": 1
+  },
+  "assembly_comparison": {
+    "dated_listings": 17,
+    "current_matches": 16,
+    "held_stale_or_unconfirmed": 1,
+    "current_bodies_omitted": 7,
+    "sources": [
+      "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish"
+    ]
+  },
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-west",
+      "current_count": 7,
+      "published_count": 7,
+      "result": "Seven current Diocese of the West bodies on the OCA Oregon roster.",
+      "sources": ["https://www.oca.org/parishes/state/OR"]
+    },
+    {
+      "parent": "oca-romanian",
+      "current_count": 2,
+      "published_count": 2,
+      "result": "Two current Romanian Episcopate bodies on the OCA Oregon roster.",
+      "sources": ["https://www.oca.org/parishes/state/OR"]
+    },
+    {
+      "parent": "ep-san-francisco",
+      "current_count": 6,
+      "published_count": 6,
+      "result": "Six current Metropolis of San Francisco churches and missions in Oregon.",
+      "sources": ["https://sanfran.goarch.org/parishes/"]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 1,
+      "published_count": 1,
+      "result": "One current Antiochian Archdiocese body in Oregon.",
+      "sources": ["https://www.antiochian.us/parishes"]
+    },
+    {
+      "parent": "ru-western-america-rocor",
+      "current_count": 4,
+      "published_count": 4,
+      "result": "Four current Western American Diocese roster bodies. A separate official Synod notice confirms a newly received Old Rite flock in Woodburn but does not identify a distinct worship body, so that lead remains held.",
+      "sources": [
+        "https://www.wadiocese.org/churches",
+        "https://www.synod.com/synod/eng2025/20250205_enerie.html"
+      ]
+    },
+    {
+      "parent": "serbian-western",
+      "current_count": 2,
+      "published_count": 2,
+      "result": "Two current Western American Diocese bodies on the Serbian central roster.",
+      "sources": ["https://www.serborth.org/parishes?sortby=jurisdiction"]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 1,
+      "published_count": 1,
+      "result": "One current Ukrainian Orthodox Church of the USA body in Oregon.",
+      "sources": ["https://www.uocofusa.org/directories_parishes"]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oregon body on the current diocesan roster.",
+      "sources": ["https://www.acrod.org/directories/search/parishes"]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oregon body in the Eastern American Diocese.",
+      "sources": ["https://www.easterndiocese.org/parishlistings"]
+    },
+    {
+      "parent": "serbian-midwestern",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oregon body in the New Gracanica and Midwestern American Diocese.",
+      "sources": ["https://newgracanica.org/parishes/"]
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oregon body in the Eastern American Diocese.",
+      "sources": ["https://eadiocese.org/churches?ds_state=OR"]
+    },
+    {
+      "parent": "ru-mid-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oregon body in the Diocese of Chicago and Mid-America.",
+      "sources": ["https://chicagodiocese.org/directory.html"]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oregon body on the current Patriarchal Parishes roster.",
+      "sources": ["https://mospatusa.com/parishdirectory.html"]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oregon body on the current Romanian Metropolia roster.",
+      "sources": ["https://www.mitropolia.us/index.php/en/structure/parish-directory"]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oregon body on the current Bulgarian Diocese roster.",
+      "sources": ["https://www.bulgariandiocese.org/parishdirectory"]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oregon body on the current Macedonian Diocese roster.",
+      "sources": ["https://www.m-p-c.org/?page_id=164"]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oregon body on the current Georgian Eparchy roster.",
+      "sources": ["https://orthodox-europe.org/english/eparchies-and-representations/georgian-orthodox-church/diocese-of-north-america/"]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oregon body on the current Albanian Archdiocese roster.",
+      "sources": ["https://www.albanianarchdiocese.org/parish-directory"]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oregon body on the current Orthodox Church of Ukraine Vicariate roster.",
+      "sources": ["https://www.ocuusa.com/parishes"]
+    },
+    {
+      "parent": "ep-slavic-vicariate",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oregon body on the current Slavic Orthodox Vicariate roster.",
+      "sources": ["https://www.slavonic.org/en/parishes"]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oregon body on the current Palestinian-Jordanian Vicariate roster.",
+      "sources": ["https://www.goarch.org/-/palestinian-jordanian-vicariate"]
+    },
+    {
+      "parent": "ep-mon-st-irene",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Oregon body on the current Stavropegial Monastery of St. Irene roster.",
+      "sources": ["https://www.stirene.org/parishes"]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "or-rocor-woodburn-old-rite-flock",
+      "name": "ROCOR Old Rite flock in Woodburn",
+      "seat": "Woodburn",
+      "status": "hold-body-identity",
+      "reason": "An official ROCOR Synod notice confirms the reception and canonical ordination of the Oregon flock's priest in 2025, but neither the notice nor the current Western American Diocese roster identifies a distinct parish name, address, or body-owned site. Hold until the competent roster identifies the worship body exactly.",
+      "sources": [
+        "https://www.synod.com/synod/eng2025/20250205_enerie.html",
+        "https://www.wadiocese.org/churches"
+      ]
+    },
+    {
+      "candidate_id": "or-serbian-the-dalles-dormition",
+      "name": "Dormition of the Theotokos Serbian Mission",
+      "seat": "The Dalles",
+      "status": "hold-stale-or-closed",
+      "reason": "The dated Assembly listing remains visible, but the current Serbian central roster no longer lists this mission and its former HTTPS site does not answer successfully. Hold rather than publish until the competent diocese confirms current operation.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish",
+        "https://www.serborth.org/parishes?sortby=jurisdiction",
+        "https://www.dormitionorthodoxchurch.org/"
+      ]
+    },
+    {
+      "candidate_id": "or-portland-holy-nativity-genuine-orthodox",
+      "name": "Holy Nativity of the Theotokos Orthodox Cathedral",
+      "seat": "Portland",
+      "status": "exclude-noncanonical",
+      "reason": "The body identifies itself with the Genuine Orthodox Christian Church of Greece rather than a canonical Assembly jurisdiction in communion with the Ecumenical Patriarchate or Moscow Patriarchate.",
+      "sources": [
+        "https://www.hnotoc.com/",
+        "https://www.dep.church/parishesandmissions.html"
+      ]
+    }
+  ],
+  "reconciliations": [
+    {
+      "row_id": "us-or-oca-bend-jacob-alaska",
+      "result": "The current OCA roster designates the former mission as a church and gives its current Powell Butte Highway address; the older Assembly listing is retained only for identity comparison.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-we-benocx",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish"
+      ]
+    },
+    {
+      "row_id": "us-or-goarch-bend-sophia",
+      "result": "The Metropolis roster uses Greek Orthodox Mission of Central Oregon while the current body site identifies the community as St. Sophia Orthodox Christian Mission; the published name preserves both identities.",
+      "sources": [
+        "https://sanfran.goarch.org/parishes/",
+        "https://bendorthodox.church/"
+      ]
+    },
+    {
+      "row_id": "us-or-antiochian-portland-george",
+      "result": "The current Archdiocese roster and body site replace the older Assembly site and phone while preserving the same parish identity and address.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.stgeorgepdx.org/contacts.html",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish"
+      ]
+    },
+    {
+      "row_id": "us-or-rocor-harbor-brendan-navigator",
+      "result": "The current Western American Diocese roster controls the name St. Brendan the Navigator Mission; the broader Synod directory's St. Brigid label at the same address is not substituted for the competent diocesan name.",
+      "sources": [
+        "https://www.wadiocese.org/parishes?id=59&type=details",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "row_id": "us-or-serbian-eugene-john-wonderworker",
+      "result": "The current Serbian roster replaces the older Assembly phone with its present public clergy phone and email.",
+      "sources": [
+        "https://www.serborth.org/parishes?id=396&type=details",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish"
+      ]
+    },
+    {
+      "row_id": "us-or-serbian-milwaukie-stephen-archdeacon",
+      "result": "The Serbian roster prints Milwaukee, Oregon while the address and local municipality are Milwaukie; the published seat normalizes the municipal spelling without changing the street address.",
+      "sources": [
+        "https://www.serborth.org/parishes?id=395&type=details",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish"
+      ]
+    },
+    {
+      "row_id": "us-or-uoc-portland-john-baptist",
+      "result": "The current UOC-USA roster and parish page replace the older Assembly contact values while preserving the same parish identity and address.",
+      "sources": [
+        "https://www.uocofusa.org/directories_parishes",
+        "https://uoc.weebly.com/contact-us-nbspnbsp-10501086108510901072108210901080.html",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish"
+      ]
+    },
+    {
+      "row_id": "us-or-oca-astoria-brendan",
+      "result": "This current OCA mission and the ROCOR Western Rite mission in Harbor share a dedication but have different addresses, jurisdictions, and body identities.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-we-astsbn",
+        "https://www.wadiocese.org/parishes?id=59&type=details"
+      ]
+    },
+    {
+      "row_id": "us-or-oca-newport-patrick",
+      "result": "The current OCA roster confirms a Newport mission omitted from the dated Assembly list.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-we-nwppat",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish"
+      ]
+    },
+    {
+      "row_id": "us-or-goarch-salem-holy-resurrection",
+      "result": "The current Metropolis roster and current body contact page use the current 503-877-3037 message number; an older calendar page's former message number is not published.",
+      "sources": [
+        "https://sanfran.goarch.org/parishes/",
+        "https://www.salemorthodoxchurch.org/contact.html"
+      ]
+    }
+  ],
+  "contact_exclusions": [
+    {
+      "row_id": "us-or-antiochian-portland-george",
+      "value": "503-284-2760",
+      "reason": "An older Assembly number is absent from both the current Archdiocese roster and current body contact page.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.stgeorgepdx.org/contacts.html",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish"
+      ]
+    },
+    {
+      "row_id": "us-or-goarch-salem-holy-resurrection",
+      "value": "503-391-6707",
+      "reason": "An older body page retains this former message number, but the current Metropolis roster and current body contact page agree on 503-877-3037.",
+      "sources": [
+        "https://sanfran.goarch.org/parishes/",
+        "https://www.salemorthodoxchurch.org/contact.html",
+        "https://www.salemorthodoxchurch.org/calendar.html"
+      ]
+    },
+    {
+      "row_id": "us-or-goarch-beaverton-john-baptist",
+      "value": "503-296-2507",
+      "reason": "The number is publicly labeled as a fax rather than a phone contact.",
+      "sources": ["https://stjohngoc.org/contact-us/"]
+    },
+    {
+      "row_id": "us-or-goarch-portland-holy-trinity",
+      "value": "503-236-8379",
+      "reason": "The number is publicly labeled as a fax rather than a phone contact.",
+      "sources": ["https://www.goholytrinity.org/contact"]
+    }
+  ],
+  "site_exclusions": [
+    {
+      "row_id": "us-or-oca-oregon-city-holy-spirit",
+      "url": "https://www.descentoftheholyspirit.com/",
+      "reason": "The older Assembly site no longer resolves and the current OCA roster does not publish a body site.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-ro-oredsh",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish"
+      ]
+    },
+    {
+      "row_id": "us-or-rocor-corvallis-martin-merciful",
+      "url": "https://www.stmartinorthodoxchurch.org/",
+      "reason": "The current diocesan roster links an HTTP site whose HTTPS endpoint does not establish a valid connection, so no insecure body site is published.",
+      "sources": ["https://www.wadiocese.org/parishes?id=26&type=details"]
+    },
+    {
+      "row_id": "us-or-serbian-milwaukie-stephen-archdeacon",
+      "url": "https://www.svetistefanportland.org/",
+      "reason": "A historical diocesan directory named this site, but the current central roster no longer publishes it and the current HTTPS endpoint is not established as the body site.",
+      "sources": ["https://www.serborth.org/parishes?id=395&type=details"]
+    }
+  ]
+}
