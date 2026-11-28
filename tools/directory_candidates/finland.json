@@ -1,6 +1,9 @@
 {
   "v": 1,
-  "country": "FI",
+  "countries": [
+    "AX",
+    "FI"
+  ],
   "checked": "2026-11-14",
   "method": "Official patriarchal, diocesan, parish, monastery, and governmental sources were checked. Search and map results were used only to discover candidates and were not accepted as proof of canonical parentage.",
   "published_summary": {
