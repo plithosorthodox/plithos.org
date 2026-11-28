@@ -121,6 +121,7 @@ import directory_nea_ionia_country
 import directory_nea_smyrni_country
 import directory_neapolis_stavroupolis_country
 import directory_netherlands
+import directory_nikaia_country
 import directory_nikopolis_country
 import directory_nigeria
 import directory_north_atlantic
@@ -283,6 +284,7 @@ SOURCE_MODULES = (
     directory_nea_smyrni_country,
     directory_neapolis_stavroupolis_country,
     directory_netherlands,
+    directory_nikaia_country,
     directory_nikopolis_country,
     directory_nigeria,
     directory_north_atlantic,
@@ -474,9 +476,9 @@ def build():
         else:
             payload["countries"] = scope
     row_count = sum(len(p["rows"]) for p in payloads.values())
-    if len(payloads) != 438 or row_count != 34404:
+    if len(payloads) != 439 or row_count != 34446:
         raise ValueError(
-            "combined country branches must publish 438 parents and 34404 "
+            "combined country branches must publish 439 parents and 34446 "
             "rows, got %d parents and %d rows" %
             (len(payloads), row_count))
     return dict(sorted(payloads.items()))
@@ -545,7 +547,7 @@ def main():
         for error in errors:
             print(error, file=sys.stderr)
         return 1
-    print("Combined country branches: 438 parents, 34404 subordinate bodies")
+    print("Combined country branches: 439 parents, 34446 subordinate bodies")
     return 0
 
 
