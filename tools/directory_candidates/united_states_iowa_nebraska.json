@@ -1,0 +1,320 @@
+{
+  "v": 1,
+  "country": "US",
+  "states": ["IA", "NE"],
+  "checked": "2026-11-28",
+  "published_summary": {
+    "oca-bulgarian": 1,
+    "oca-midwest": 3,
+    "ep-chicago": 6,
+    "ep-denver": 4,
+    "antiochian-na": 6,
+    "ru-mid-america-rocor": 4,
+    "serbian-midwestern": 2,
+    "worship_bodies": 26
+  },
+  "state_summary": {"IA": 15, "NE": 11},
+  "type_summary": {"Church": 22, "Mission": 3, "Chapel": 1},
+  "contact_summary": {
+    "with_body_site": 23,
+    "with_email": 21,
+    "with_phone": 26,
+    "with_any_contact": 26
+  },
+  "contact_value_summary": {
+    "public_emails": 29,
+    "public_phones": 32
+  },
+  "held_summary": {"held_bodies": 2},
+  "assembly_comparison": {
+    "dated_listings": 26,
+    "current_matches": 24,
+    "held_stale_closed_or_duplicate": 2,
+    "current_bodies_omitted": 2,
+    "sources": [
+      "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=17",
+      "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=36"
+    ]
+  },
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-bulgarian",
+      "current_count": 1,
+      "published_count": 1,
+      "sources": ["https://www.oca.org/parishes/state/IA"]
+    },
+    {
+      "parent": "oca-midwest",
+      "current_count": 3,
+      "published_count": 3,
+      "sources": [
+        "https://www.oca.org/parishes/state/IA",
+        "https://www.oca.org/parishes/state/NE"
+      ]
+    },
+    {
+      "parent": "ep-chicago",
+      "current_count": 6,
+      "published_count": 6,
+      "sources": ["https://chicago.goarch.org/parishes/"]
+    },
+    {
+      "parent": "ep-denver",
+      "current_count": 4,
+      "published_count": 4,
+      "sources": ["https://www.denver.goarch.org/about/parishes"]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 6,
+      "published_count": 6,
+      "sources": ["https://www.antiochian.us/parishes"]
+    },
+    {
+      "parent": "ru-mid-america-rocor",
+      "current_count": 4,
+      "published_count": 4,
+      "sources": ["https://directory.synod.com/listings/"]
+    },
+    {
+      "parent": "serbian-midwestern",
+      "current_count": 2,
+      "published_count": 2,
+      "sources": ["https://newgracanica.org/parishes/"]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.acrod.org/directories/search/parishes"]
+    },
+    {
+      "parent": "oca-romanian",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://roea.org/parish-directory/"]
+    },
+    {
+      "parent": "oca-west",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": [
+        "https://www.oca.org/parishes/state/IA",
+        "https://www.oca.org/parishes/state/NE"
+      ]
+    },
+    {
+      "parent": "ep-san-francisco",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://sanfran.goarch.org/parishes/"]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.easterndiocese.org/parishlistings"]
+    },
+    {
+      "parent": "serbian-western",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://westsrbdio.org/diocesan-news/"]
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://eadiocese.org/churches"]
+    },
+    {
+      "parent": "ru-western-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.wadiocese.org/churches"]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://mospatusa.com/parishdirectory.html"]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.mitropolia.us/index.php/en/structure/parish-directory/399-parish-directory"]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.bulgariandiocese.org/parishdirectory"]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.m-p-c.org/?page_id=164"]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.eklesia.us/georgian-orthodox-churches/"]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.uocofusa.org/directories_parishes"]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.ocuusa.com/parishes"]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://albanianarchdiocese.org/parishes"]
+    },
+    {
+      "parent": "ep-slavic-vicariate",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.goarch.org/-/vicariate-slavic-tradition"]
+    },
+    {
+      "parent": "ep-mon-st-irene",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.stirene.org/dependencies---iotaepsilonrho940-muepsilontau972chiiotaalpha.html"]
+    },
+    {
+      "parent": "ep-mon-alabama",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.goarch.org/parishes"]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities"]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "us-ia-antiochian-sioux-city-st-thomas",
+      "parent": "antiochian-na",
+      "status": "hold-superseded-duplicate",
+      "reason": "The current Antiochian directory retains St Thomas in Sioux City, but the current body site identifies the community with ROCOR and the current ROCOR directory lists the same body and contact. It is published once under ROCOR.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://directory.synod.com/listing/363/holy-annunciation-mission/",
+        "https://siouxcityorthodox.com/"
+      ]
+    },
+    {
+      "candidate_id": "us-ne-goarch-grand-island-holy-trinity",
+      "parent": "ep-denver",
+      "status": "hold-closed",
+      "reason": "The dated Assembly listing retains Holy Trinity in Grand Island, but the current Metropolis of Denver directory marks the parish closed and does not include it among the current Nebraska parish cards.",
+      "sources": [
+        "https://www.denver.goarch.org/nebraska-parishes",
+        "https://www.denver.goarch.org/about/parishes",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=36"
+      ]
+    }
+  ],
+  "reconciliations": [
+    {
+      "row_id": "us-ia-antiochian-davenport-st-nicholas",
+      "note": "The current body site gives the Pine Street worship address and current telephone; the Antiochian directory retains the former Brady Street address and telephone.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.stnicholasqc.org/"
+      ]
+    },
+    {
+      "row_id": "us-ia-rocor-sioux-city-st-thomas",
+      "note": "The current body uses St Thomas Orthodox Church while the current ROCOR directory uses Holy Annunciation Mission. The body is published once under its current ROCOR authority with the body-facing name and both current source descriptions preserved.",
+      "sources": [
+        "https://directory.synod.com/listing/363/holy-annunciation-mission/",
+        "https://siouxcityorthodox.com/"
+      ]
+    },
+    {
+      "row_id": "us-ne-oca-omaha-st-tikhon",
+      "note": "The chapel was founded in 2025 and appears in the current OCA directory and body site although the dated Assembly Nebraska result does not include it.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-mw-omastx",
+        "https://sttikhonomaha.com/"
+      ]
+    },
+    {
+      "row_id": "us-ne-goarch-elkhorn-all-holy-spirit",
+      "note": "The current Metropolis parish cards give the Elkhorn worship address; an older Metropolis list retains the former Omaha address.",
+      "sources": [
+        "https://www.denver.goarch.org/about/parishes",
+        "https://www.denver.goarch.org/nebraska-parishes"
+      ]
+    },
+    {
+      "row_id": "us-ne-goarch-bayard-assumption",
+      "note": "The current Metropolis parish cards and body site give 810 1st Avenue; an older Metropolis list retains 818 1st Avenue.",
+      "sources": [
+        "https://www.denver.goarch.org/about/parishes",
+        "https://www.assumption.ne.goarch.org/"
+      ]
+    },
+    {
+      "row_id": "us-ne-rocor-ralston-holy-cross",
+      "note": "The current ROCOR listing title remains Holy Cross Western-Rite Orthodox Church while its comments mention a later Ss Peter and Paul name. The published row follows the controlling listing title and does not invent a street address absent from that source.",
+      "sources": ["https://directory.synod.com/listing/428/holy-cross-western-rite-orthodox-church/"]
+    }
+  ],
+  "contact_exclusions": [
+    {
+      "row_id": "us-ia-oca-ames-holy-transfiguration",
+      "value": "515-337-1626",
+      "reason": "The OCA detail retains an older telephone; the current body contact page gives 515-620-2117.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-bu-amehxc",
+        "https://amesorthodox.org/contact/"
+      ]
+    },
+    {
+      "row_id": "us-ia-antiochian-davenport-st-nicholas",
+      "value": "563-726-3682",
+      "reason": "The Antiochian directory retains an older telephone; the current body site gives 563-306-0810.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.stnicholasqc.org/"
+      ]
+    }
+  ],
+  "site_exclusions": [
+    {
+      "row_id": "us-ia-serbian-des-moines-st-demetrius",
+      "url": "http://www.orthodoxdsmia.com",
+      "reason": "The diocesan roster lists this address, but it did not resolve as a current body site and is not published as the body-owned website.",
+      "sources": ["https://newgracanica.org/parishes/"]
+    },
+    {
+      "row_id": "us-ne-serbian-omaha-st-nicholas",
+      "url": "mailto:saintnicholaschurch@msn.com",
+      "reason": "The central Serbian directory website field is an email address, not a body-owned website.",
+      "sources": ["https://newgracanica.org/parishes/"]
+    },
+    {
+      "row_id": "us-ne-rocor-ralston-holy-cross",
+      "url": "http://rocor-wr.org",
+      "reason": "The listing's website is a generic Western Rite domain rather than a current body-owned page and is not published as the body's site.",
+      "sources": ["https://directory.synod.com/listing/428/holy-cross-western-rite-orthodox-church/"]
+    }
+  ]
+}
