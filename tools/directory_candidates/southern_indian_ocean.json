@@ -1,0 +1,135 @@
+{
+  "v": 1,
+  "countries": [
+    "KM",
+    "LS",
+    "MU",
+    "NA",
+    "RE",
+    "SC",
+    "SZ",
+    "YT"
+  ],
+  "checked": "2026-11-28",
+  "method": "Current official patriarchal and exarchal rosters controlled publication. Search engines were used only to discover competent first-party sources. An exact current organized worship body was retained. Territorial scope, visiting services, associations still being registered, aggregate parish counts, and older bodies without current renewal remain unpublished.",
+  "published_summary": {
+    "by_country": {
+      "MU": 1
+    },
+    "by_parent": {
+      "ru-south-africa": 1
+    },
+    "total": 1,
+    "contact_bodies": 1,
+    "email_bodies": 1,
+    "phone_bodies": 1,
+    "public_email_values": 2,
+    "public_phone_values": 1,
+    "body_owned_sites": 0,
+    "address_bodies": 1
+  },
+  "candidates": [
+    {
+      "candidate_id": "mu-ru-unnamed-second-parish",
+      "country": "MU",
+      "name": "Second Russian Orthodox parish reported in Mauritius",
+      "status": "hold - current aggregate count without exact identity",
+      "reason": "The current diocesan roster reports two Mauritius parishes but names only the Transfiguration parish in Port Louis. The unnamed remainder is not assigned an invented identity.",
+      "sources": [
+        "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/"
+      ]
+    },
+    {
+      "candidate_id": "sc-ru-victoria-forming-association",
+      "country": "SC",
+      "name": "Russian Orthodox worship in Victoria",
+      "status": "hold - current worship while an organization is being formed",
+      "reason": "A priest began a long-term assignment and celebrates the Divine Liturgy in Victoria. The November 2026 official report says the founding documents for an association were still being prepared and names no parish, chapel, or separately organized community.",
+      "sources": [
+        "https://exarchate-africa.ru/en/news/a-priest-from-the-kursk-diocese-is-sent-to-seychelles-to-organize-church-life/",
+        "https://exarchate-africa.ru/en/news/series-of-meetings-held-in-the-republic-of-the-seychelles-to-coordinate-church-life/"
+      ]
+    },
+    {
+      "candidate_id": "na-ax-walvis-bay-john-baptist",
+      "country": "NA",
+      "name": "Church of Saint John the Baptist in Walvis Bay",
+      "status": "hold - exact historical body without current renewal",
+      "reason": "A 2018 patriarchal report identifies the church and construction work. The current archdiocesan profile names Namibia only within territorial scope and provides no current body roster or direct renewal for the church.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/first-pastoral-meeting-of-the-alexandrian-primate-in-namibia/?lang=en",
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-the-cape-of-good-hope/?lang=en"
+      ]
+    },
+    {
+      "candidate_id": "sz-ax-mbabane-george",
+      "country": "SZ",
+      "name": "Church of Saint George in Mbabane",
+      "status": "hold - exact historical body without current renewal",
+      "reason": "A 2016 patriarchal report identifies and inaugurates the first Orthodox church in the country. The current archdiocesan profile names Eswatini only within territorial scope and provides no current body roster or direct renewal for the church.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/the-patriarch-of-alexandria-visits-the-kingdom-of-swaziland/?lang=en",
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-the-cape-of-good-hope/?lang=en"
+      ]
+    },
+    {
+      "candidate_id": "ls-ax-territorial-scope",
+      "country": "LS",
+      "name": "Lesotho within the Archdiocese of the Cape of Good Hope",
+      "status": "audited - no exact current separately named worship body",
+      "reason": "The current patriarchal profile places Lesotho within the archdiocese but names no parish, monastery, chapel, or organized worship community. Territorial responsibility alone is not a body row.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-the-cape-of-good-hope/?lang=en"
+      ]
+    },
+    {
+      "candidate_id": "km-re-yt-ax-territorial-scope",
+      "country": "KM",
+      "name": "Comoros, Reunion, and Mayotte within the Madagascar archdiocesan territory",
+      "status": "audited - no exact current separately named worship body",
+      "reason": "The current patriarchal profile includes these islands within its territory but names no exact subordinate worship body on any of them. Territorial responsibility alone is not published.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-antananarivo-and-north-madagascar/?lang=en"
+      ]
+    },
+    {
+      "candidate_id": "mu-ax-territorial-scope",
+      "country": "MU",
+      "name": "Mauritius within the Madagascar archdiocesan territory",
+      "status": "audited - no additional exact current body",
+      "reason": "The current patriarchal profile includes Mauritius within its territory but names no exact subordinate body there. The exact current Russian Orthodox Transfiguration parish is preserved under its own competent parent without being relabeled or duplicated.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-antananarivo-and-north-madagascar/?lang=en",
+        "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Moscow Patriarchate, Diocese of Southern Africa",
+      "result": "The current roster and a September 2026 service report establish the Transfiguration parish in Port Louis. The roster reports a second Mauritius parish without naming it. Seychelles has current ministry and worship while founding documents are still being prepared, so no organization is invented.",
+      "sources": [
+        "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
+        "https://exarchate-africa.ru/en/news/on-the-16th-sunday-after-pentecost-the-patriarchal-exarch-of-africa-celebrated-the-liturgy-at-the-church-of-the-transfiguration-in-the-capital-of-mauritius/",
+        "https://exarchate-africa.ru/en/news/series-of-meetings-held-in-the-republic-of-the-seychelles-to-coordinate-church-life/"
+      ]
+    },
+    {
+      "jurisdiction": "Patriarchate of Alexandria",
+      "result": "Current competent profiles establish the territorial scopes for Lesotho, Eswatini, Namibia, Mauritius, Comoros, Reunion, and Mayotte. They provide no current subordinate-body roster for those places. Older exact churches in Namibia and Eswatini remain held until a current competent source renews them.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-the-cape-of-good-hope/?lang=en",
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-antananarivo-and-north-madagascar/?lang=en"
+      ]
+    },
+    {
+      "jurisdiction": "Other canonical Local Church and diaspora rosters",
+      "result": "Current regional canonical directories were checked without establishing an additional exact current body in the audited countries and territories. This is a bounded directory result rather than a general absence claim.",
+      "sources": [
+        "https://directory.synod.com/listings/",
+        "https://www.antiochian.org.au/",
+        "https://roeanz.com.au/eparhia/noua-zeelanda"
+      ]
+    }
+  ]
+}
