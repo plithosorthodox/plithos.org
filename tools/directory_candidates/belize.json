@@ -1,0 +1,131 @@
+{
+  "v": 1,
+  "country": "BZ",
+  "checked": "2026-11-28",
+  "method": "Every canonical jurisdiction with a documented or plausible Belize remit was checked against current first-party Church rosters. Search and map results were used only to discover possible leads. No Belize body currently meets the publication standard.",
+  "published_summary": {
+    "worship_bodies": 0,
+    "contact_bodies": 0,
+    "email_bodies": 0,
+    "phone_bodies": 0,
+    "public_email_values": 0,
+    "public_phone_values": 0,
+    "body_owned_sites": 0,
+    "address_bodies": 0
+  },
+  "candidates": [
+    {
+      "candidate_id": "bz-ep-ontario-village-demetrios",
+      "country": "BZ",
+      "name": "Saint Demetrios Greek Orthodox Church in Ontario Village",
+      "status": "hold until the Holy Metropolis of Mexico confirms current canonical oversight",
+      "reason": "A 2024 report documents weekly liturgy and says Father Emmanuel Bardalez was supported by the former Metropolitan Athenagoras of Mexico. The current first-party Metropolis directory does not list the church or priest, and no current competent Church source was found that establishes its exact present oversight.",
+      "sources": [
+        "https://neoskosmos.com/en/2024/06/15/features/father-emmanuel-bardalez-and-a-taste-of-greece-in-belize/",
+        "https://arzobispado.org/church-directory/"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "scope": "Orthodox Church of Belize and Saint Michael the Archangel Monastery in Santa Elena",
+      "result": "The body describes itself as an autocephalous community answerable only to Christ rather than to a canonical Local Church. It also states that it has no priest on site and cannot offer liturgical services. It is not published.",
+      "sources": [
+        "https://orthodoxchurch.bz/About-us.php",
+        "https://www.orthodoxchurch.bz/"
+      ]
+    },
+    {
+      "scope": "Search, map, historical, closed, proposed, unnamed, and cemetery-only leads",
+      "result": "No row is published without a current competent Church source establishing the exact operating worship body and canonical parent.",
+      "sources": [
+        "https://arzobispado.org/church-directory/",
+        "https://directory.synod.com/listings/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Holy Metropolis of Mexico",
+      "result": "No Belize body appears in the current official regional directory. The active Saint Demetrios secondary lead remains held for direct current confirmation.",
+      "sources": [
+        "https://arzobispado.org/church-directory/",
+        "https://arzobispado.org/church-directory/church-directory-central-america/",
+        "https://neoskosmos.com/en/2024/06/15/features/father-emmanuel-bardalez-and-a-taste-of-greece-in-belize/"
+      ]
+    },
+    {
+      "jurisdiction": "Patriarchate of Antioch, Archdiocese of Mexico, Venezuela, Central America and the Caribbean",
+      "result": "The current official parish roster names no Belize worship body.",
+      "sources": [
+        "https://iglesiaortodoxa.org.mx/informacion/arquidiocesis/parroquias/"
+      ]
+    },
+    {
+      "jurisdiction": "Serbian Orthodox Eparchy of Buenos Aires, South and Central America",
+      "result": "The current official diocesan directory names no Belize worship body.",
+      "sources": [
+        "https://www.iglesiaortodoxaserbiasca.org/diocesis",
+        "https://www.iglesiaortodoxaserbiasca.org/_files/ugd/e8757a_bcd3fd85dc81441196589a1b3065f8bd.pdf"
+      ]
+    },
+    {
+      "jurisdiction": "Moscow Patriarchate and Russian Orthodox Church Outside Russia",
+      "result": "No current Belize worship body was found in the competent current rosters.",
+      "sources": [
+        "https://southamerica.cerkov.ru/xramy-eparxii/",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "jurisdiction": "Romanian Orthodox Metropolia of the Americas and Orthodox Church in America",
+      "result": "Their current official parish directories name no Belize worship body.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory",
+        "https://www.oca.org/parishes"
+      ]
+    },
+    {
+      "jurisdiction": "Orthodox Church of Ukraine and Ukrainian Orthodox diaspora structures",
+      "result": "No current official roster reviewed establishes a Belize worship body.",
+      "sources": [
+        "https://www.pomisna.info/en/",
+        "https://www.uocofusa.org/directories_parishes"
+      ]
+    },
+    {
+      "jurisdiction": "Bulgarian, Georgian, and Macedonian Orthodox Churches",
+      "result": "Their current official diocesan structures reviewed name no Belize worship body.",
+      "sources": [
+        "https://bg-patriarshia.bg/dioceses",
+        "https://patriarchate.ge/",
+        "https://mpc.org.mk/"
+      ]
+    },
+    {
+      "jurisdiction": "Patriarchates of Alexandria and Jerusalem",
+      "result": "Their current official structures reviewed do not establish a Belize worship body.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/?lang=en",
+        "https://en.jerusalem-patriarchate.info/"
+      ]
+    },
+    {
+      "jurisdiction": "Churches of Albania, Cyprus, and Greece",
+      "result": "Their current official territorial structures reviewed do not establish a direct Belize worship body.",
+      "sources": [
+        "https://orthodoxalbania.org/2020/en/",
+        "https://churchofcyprus.org.cy/stoixia_epikoin_ierarxon",
+        "https://www.ecclesia.gr/greek/dioceses/dioceses.asp"
+      ]
+    },
+    {
+      "jurisdiction": "Churches of Poland and the Czech Lands and Slovakia",
+      "result": "Their current official territorial structures reviewed do not establish a direct Belize worship body.",
+      "sources": [
+        "https://www.orthodox.pl/administracja/",
+        "https://www.pravoslavnacirkev.cz/"
+      ]
+    }
+  ]
+}

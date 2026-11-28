@@ -1,0 +1,289 @@
+{
+  "v": 1,
+  "countries": [
+    "AG",
+    "BS",
+    "CU",
+    "DM",
+    "DO",
+    "GD",
+    "GP",
+    "HT",
+    "JM",
+    "MQ",
+    "PR",
+    "TT"
+  ],
+  "checked": "2026-11-28",
+  "method": "Current official patriarchal, archdiocesan, diocesan, parish, and mission rosters controlled publication. Search and map results were used only to discover leads. A current body was published only where a competent canonical Church source identified it and its parentage.",
+  "published_summary": {
+    "by_country": {
+      "AG": 1,
+      "BS": 1,
+      "CU": 8,
+      "DM": 1,
+      "DO": 2,
+      "GD": 1,
+      "GP": 1,
+      "HT": 9,
+      "JM": 2,
+      "MQ": 1,
+      "PR": 2,
+      "TT": 1
+    },
+    "by_parent": {
+      "an-mexico": 3,
+      "ep-mexico": 9,
+      "goarch": 1,
+      "ru-eastern-america-rocor": 16,
+      "russia": 1
+    },
+    "total": 30,
+    "contact_bodies": 28,
+    "email_bodies": 28,
+    "phone_bodies": 26,
+    "body_owned_sites": 8
+  },
+  "existing_record_corrections": [
+    {
+      "country": "GP",
+      "name": "Paroisse Saint-Georges in Le Gosier",
+      "result": "The existing Romanian Orthodox parish record was corrected from France to Guadeloupe and enriched with the two chapel addresses and current public email printed by its metropolitan source.",
+      "site_status": "The source still prints orthodoxie-gp.com, but the domain did not resolve on 2026-11-28 and is therefore not published as a current body-owned site.",
+      "sources": [
+        "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-dom-tom.htm"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "ky-ep-cayman-community-under-establishment",
+      "country": "KY",
+      "name": "Orthodox community in the Cayman Islands",
+      "status": "hold - under establishment",
+      "reason": "The current Metropolis of Mexico roster identifies the community only as under establishment, so it is not yet a publishable current worship body.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-meksikoy/"
+      ]
+    },
+    {
+      "candidate_id": "jm-ep-jamaica-community-under-establishment",
+      "country": "JM",
+      "name": "Ecumenical Patriarchate Orthodox community in Jamaica",
+      "status": "hold - under establishment",
+      "reason": "The current Metropolis of Mexico roster identifies this community only as under establishment. The two current ROCOR churches in Jamaica are separately published.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-meksikoy/",
+        "https://eadiocese.org/churches?ds_deanery=Caribbean+Mission"
+      ]
+    },
+    {
+      "candidate_id": "lc-an-current-mission-body-unresolved",
+      "country": "LC",
+      "name": "Antiochian mission activity in Saint Lucia",
+      "status": "hold - exact body unresolved",
+      "reason": "Current Antiochian 2025 and 2026 pastoral reports identify Saint Lucia among the archdiocese's parishes and missions, but the current roster gives no dedication, address, public contact, or separately named body.",
+      "sources": [
+        "https://iglesiaortodoxa.org.mx/informacion/category/novedades/page/2/",
+        "https://iglesiaortodoxa.org.mx/informacion/category/novedades/page/5/"
+      ]
+    },
+    {
+      "candidate_id": "vc-an-current-mission-body-unresolved",
+      "country": "VC",
+      "name": "Antiochian mission activity in Saint Vincent and the Grenadines",
+      "status": "hold - exact body unresolved",
+      "reason": "Current Antiochian 2025 and 2026 pastoral reports identify Saint Vincent among the archdiocese's parishes and missions, but the current roster gives no dedication, address, public contact, or separately named body.",
+      "sources": [
+        "https://iglesiaortodoxa.org.mx/informacion/category/novedades/page/2/",
+        "https://iglesiaortodoxa.org.mx/informacion/category/novedades/page/5/"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "country": "CU",
+      "name": "Resurrection of Christ Cemetery Chapel in Havana",
+      "status": "excluded - cemetery-only chapel",
+      "reason": "The current Metropolis roster identifies this as a cemetery chapel rather than a separately functioning parish, monastery, mission, or recurring public worship body.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-meksikoy/"
+      ]
+    },
+    {
+      "country": "GP",
+      "name": "Antiochian community of Guadeloupe and Martinique",
+      "status": "reconciled - published once at its listed Guadeloupe address",
+      "reason": "The current Antiochian roster gives one combined community and one address in Pointe-a-Pitre. It is one row in Guadeloupe, not duplicated as a second Martinique body.",
+      "sources": [
+        "https://iglesiaortodoxa.org.mx/informacion/arquidiocesis/parroquias/el-caribe/"
+      ]
+    },
+    {
+      "country": "HT",
+      "name": "orthodoxhaiti.org website",
+      "status": "site field withheld",
+      "reason": "The current ROCOR directory links the site through HTTP. The eight current Haitian bodies and their direct contacts remain published from the official roster, but the unverified HTTP-only site is not represented as a body-owned HTTPS site.",
+      "sources": [
+        "https://eadiocese.org/churches?ds_deanery=Caribbean+Mission"
+      ]
+    },
+    {
+      "country": "DO",
+      "name": "Pastoral visits and worship references outside the current roster",
+      "status": "excluded as proof of an additional permanent body",
+      "reason": "Pastoral travel and isolated service reports do not establish another permanent current parish or mission. The two bodies in the current diocesan roster are published.",
+      "sources": [
+        "https://eadiocese.org/churches?ds_country=Dominican+Republic",
+        "https://iglesiaortodoxa.org.mx/informacion/category/novedades/page/5/"
+      ]
+    },
+    {
+      "countries": [
+        "AI",
+        "AW",
+        "BB",
+        "BM",
+        "BQ",
+        "BL",
+        "VG",
+        "CW",
+        "MS",
+        "KN",
+        "MF",
+        "SX",
+        "TC",
+        "VI"
+      ],
+      "name": "Outlying Caribbean territory audit",
+      "status": "audited - no current canonical Eastern Orthodox body found",
+      "reason": "Competent canonical jurisdiction directories and broader discovery searches yielded no publishable current body. Coptic, other Oriental Orthodox, noncanonical, and merely descriptive uses of orthodox were excluded.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-meksikoy/",
+        "https://iglesiaortodoxa.org.mx/informacion/arquidiocesis/parroquias/el-caribe/",
+        "https://www.sourozh.org/parishes-eng/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Metropolis of Mexico",
+      "result": "Seven current Cuban bodies, Saint John the Baptist in Haiti, and Holy Trinity in Martinique are published. The Cayman Islands and Jamaica communities remain held because the current roster says they are under establishment. The Havana cemetery chapel is excluded from the worship-body count.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-meksikoy/"
+      ]
+    },
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Greek Orthodox Archdiocese of America",
+      "result": "The current official parish roster and parish contact page support Annunciation Greek Orthodox Church in Nassau. No additional current Caribbean body was found in the archdiocesan roster.",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=213&parish=&searchType=parish&state=-1",
+        "https://www.annunciationbahamas.goarch.org/contact"
+      ]
+    },
+    {
+      "jurisdiction": "Patriarchate of Antioch, Archdiocese of Mexico, Venezuela, Central America and the Caribbean",
+      "result": "The current roster supports Saint George in Puerto Rico, the Antigua community, and one combined Guadeloupe and Martinique community located in Guadeloupe. Pastoral visits elsewhere were not treated as permanent bodies.",
+      "sources": [
+        "https://iglesiaortodoxa.org.mx/informacion/arquidiocesis/parroquias/el-caribe/",
+        "https://iglesiaortodoxa.org.mx/informacion/arquidiocesis/el-clero/",
+        "https://iglesiaortodoxa.org.mx/informacion/category/novedades/page/5/"
+      ]
+    },
+    {
+      "jurisdiction": "Russian Orthodox Church Outside Russia, Eastern American Diocese",
+      "result": "The current Caribbean Mission and Puerto Rico rosters support sixteen bodies across Dominica, the Dominican Republic, Grenada, Haiti, Jamaica, Puerto Rico, and Trinidad and Tobago. Current direct contacts and body sites are preserved where printed.",
+      "sources": [
+        "https://eadiocese.org/churches?ds_deanery=Caribbean+Mission",
+        "https://www.eadiocese.org/churches?ds_state=PR"
+      ]
+    },
+    {
+      "jurisdiction": "Russian Orthodox Church, direct Moscow structures",
+      "result": "Current official 2026 and parish-anniversary reports support the Kazan Icon of the Mother of God Church in Havana as a current Russian Orthodox parish. No other direct Moscow Caribbean parish was established by the official material reviewed.",
+      "sources": [
+        "https://eparchia.patriarchia.ru/article/123436",
+        "https://mospat.ru/en/news/90986/"
+      ]
+    },
+    {
+      "jurisdiction": "Orthodox Church in America",
+      "result": "The current parish and Mexico Exarchate directories were checked. No additional current Caribbean body outside the separately researched Central American files was found.",
+      "sources": [
+        "https://www.oca.org/parishes/search",
+        "https://www.ocamexico.org/parroquias"
+      ]
+    },
+    {
+      "jurisdiction": "Serbian Orthodox Church",
+      "result": "The current Eastern American and Buenos Aires diocesan rosters were checked. No additional current Caribbean worship body was established.",
+      "sources": [
+        "https://www.easterndiocese.org/parishlistings",
+        "https://www.iglesiaortodoxaserbiasca.org/"
+      ]
+    },
+    {
+      "jurisdiction": "Romanian Orthodox Metropolia of the Americas",
+      "result": "The current parish directory was checked and yielded no additional current Caribbean body.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory"
+      ]
+    },
+    {
+      "jurisdiction": "Romanian Orthodox Metropolis of Western and Southern Europe",
+      "result": "The current France and DOM-TOM roster supports Paroisse Saint-Georges in Le Gosier, Guadeloupe. Its existing record was corrected to Guadeloupe and enriched from that source.",
+      "sources": [
+        "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-dom-tom.htm"
+      ]
+    },
+    {
+      "jurisdiction": "Bulgarian Eastern Orthodox Diocese of the USA, Canada and Australia",
+      "result": "The current parish directory was checked and yielded no additional current Caribbean body.",
+      "sources": [
+        "https://www.bulgariandiocese.org/parishdirectory"
+      ]
+    },
+    {
+      "jurisdiction": "Ukrainian Orthodox Church of the USA",
+      "result": "The current parish directory was checked and yielded no additional current Caribbean body.",
+      "sources": [
+        "https://uocofusa.org/directories_parishes"
+      ]
+    },
+    {
+      "jurisdiction": "Orthodox Church of Ukraine diaspora vicariate",
+      "result": "The current parish material was checked and yielded no additional current Caribbean body.",
+      "sources": [
+        "https://uockp.net/parishes"
+      ]
+    },
+    {
+      "jurisdiction": "American Carpatho-Russian Orthodox Diocese",
+      "result": "The current parish directory was checked and yielded no additional current Caribbean body.",
+      "sources": [
+        "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=&deanery=&searchType=parish"
+      ]
+    },
+    {
+      "jurisdiction": "Georgian Orthodox Church in North America",
+      "result": "The current official directory was checked and yielded no additional current Caribbean body.",
+      "sources": [
+        "https://www.eklesia.us/georgian-orthodox-churches/"
+      ]
+    },
+    {
+      "jurisdiction": "Albanian Orthodox Diocese of the Americas",
+      "result": "The current parish directory was checked and yielded no additional current Caribbean body.",
+      "sources": [
+        "https://albanianarchdiocese.org/parishes"
+      ]
+    },
+    {
+      "jurisdiction": "Macedonian Orthodox Church, American and Canadian Diocese",
+      "result": "The current parish material was checked and yielded no additional current Caribbean body.",
+      "sources": [
+        "https://www.m-p-c.org/?page_id=164"
+      ]
+    }
+  ]
+}

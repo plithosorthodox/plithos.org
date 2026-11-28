@@ -1,0 +1,180 @@
+{
+  "v": 1,
+  "country": "PA",
+  "checked": "2026-11-28",
+  "method": "Current competent patriarchal, diocesan, parish, and clergy rosters were reconciled across every canonical jurisdiction found with a documented or plausible Panama remit. Search and map results were used only for discovery. A body is published only when a current competent Church source establishes its exact identity, parentage, and current operation. Administrative territory, cultural presence, pastoral travel, historical references, proposed bodies, cemetery-only sites, and unverified map leads are not converted into worship-body rows.",
+  "published_summary": {
+    "ep-mexico": 2,
+    "ru-argentina-and-south-america": 1,
+    "serbia": 1,
+    "worship_bodies": 4,
+    "contact_bodies": 4,
+    "email_bodies": 4,
+    "phone_bodies": 4,
+    "public_email_values": 7,
+    "public_phone_values": 8,
+    "body_owned_sites": 1,
+    "address_bodies": 3
+  },
+  "candidates": [
+    {
+      "candidate_id": "pa-ru-el-valle-vladimir-olga-chapel-crypt",
+      "parent": "ru-argentina-and-south-america",
+      "country": "PA",
+      "name": "Chapel-crypt of Saints Vladimir and Olga in El Valle de Antón",
+      "status": "hold until the diocese confirms a separately operating worship body and public identity",
+      "reason": "A current diocesan report records a memorial service in the chapel-crypt, but the current diocesan roster does not list it separately from the Panama City parish. A cemetery or memorial chapel is not converted into a second public worship-body row without a current competent roster entry.",
+      "sources": [
+        "https://southamerica.cerkov.ru/2025/08/",
+        "https://southamerica.cerkov.ru/xramy-eparxii/"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "scope": "Older reports about the condition or use of Saint Anthony Church in Colón",
+      "result": "The current Ecumenical Patriarchate roster expressly lists the historic church, assigns a responsible bishop and local contact, and supplies its address and contacts. The current competent roster controls publication, while older status reports do not create a second row or remove the current one.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-meksikoy/"
+      ]
+    },
+    {
+      "scope": "Independent groups and bodies using Orthodox terminology without a current canonical parent",
+      "result": "No independently named body is published unless a current competent canonical Church roster establishes its parentage and operation. Similar names, self-description, or civil registration alone do not establish a row.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-meksikoy/",
+        "https://directory.synod.com/listings/",
+        "https://www.oca.org/parishes"
+      ]
+    },
+    {
+      "scope": "Oriental Orthodox and Eastern Catholic bodies",
+      "result": "These bodies are outside this canonical Eastern Orthodox directory and are not converted into rows because they use related Christian terminology or rites.",
+      "sources": [
+        "https://ec-patr.org/en/ecumenical-patriarchate/directory/"
+      ]
+    },
+    {
+      "scope": "Map-only, search-only, historical, closed, unnamed, cemetery-only, and occasional-service leads",
+      "result": "No row is published without a current competent Church source establishing an exact operating worship body and parent. Discovery listings are retained for later verification and never serve as sole canonical evidence.",
+      "sources": [
+        "https://directory.synod.com/listings/",
+        "https://southamerica.cerkov.ru/xramy-eparxii/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Greek Orthodox Metropolis of Mexico",
+      "result": "2 current Panama bodies published: the Annunciation of the Theotokos cathedral in Panama City and the historic Saint Anthony church in Colón. The current patriarchal roster supplies their addresses and all seven public contact values used here.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-meksikoy/"
+      ]
+    },
+    {
+      "jurisdiction": "Moscow Patriarchate, Diocese of Argentina and South America",
+      "result": "1 current Panama body published: the Protection of the Most Holy Theotokos church in Panama City. The current roster and clergy page supply its address, two public emails, telephone, assigned priest, and body-owned HTTPS site.",
+      "sources": [
+        "https://southamerica.cerkov.ru/xramy-eparxii/",
+        "https://southamerica.cerkov.ru/eparxiya/duxovenstvo/",
+        "https://project1016459.tilda.ws/page11770108.html"
+      ]
+    },
+    {
+      "jurisdiction": "Serbian Orthodox Eparchy of Buenos Aires, South and Central America",
+      "result": "1 current Panama body published: the Holy Apostles Peter and Paul mission parish in Panama City. The current roster supplies its two assigned priests, two public emails, and three public telephone numbers.",
+      "sources": [
+        "https://www.iglesiaortodoxaserbiasca.org/_files/ugd/e8757a_bcd3fd85dc81441196589a1b3065f8bd.pdf",
+        "https://www.iglesiaortodoxaserbiasca.org/diocesis"
+      ]
+    },
+    {
+      "jurisdiction": "Russian Orthodox Church Outside Russia",
+      "result": "The current official parish and clergy directory reviewed names no separate Panama worship body. No row is inferred from regional travel or Russian residence.",
+      "sources": [
+        "https://directory.synod.com/listings/",
+        "https://directory.synod.com/clergy"
+      ]
+    },
+    {
+      "jurisdiction": "Orthodox Church in America",
+      "result": "The current official parish directory reviewed names no Panama worship body.",
+      "sources": [
+        "https://www.oca.org/parishes"
+      ]
+    },
+    {
+      "jurisdiction": "Patriarchate of Antioch, Archdiocese of Mexico, Venezuela, Central America and the Caribbean",
+      "result": "The current official parish roster names no Panama worship body. No row is inferred from regional responsibility.",
+      "sources": [
+        "https://iglesiaortodoxa.org.mx/informacion/arquidiocesis/parroquias/"
+      ]
+    },
+    {
+      "jurisdiction": "Romanian Orthodox Metropolia of the Americas",
+      "result": "The current official parish directory names no Panama worship body.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory/399-parish-directory"
+      ]
+    },
+    {
+      "jurisdiction": "Orthodox Church of Ukraine, Ukrainian Orthodox Church, and Ecumenical Patriarchate Ukrainian diaspora structures",
+      "result": "The current official structures reviewed name no separate Panama worship body. No body is inferred from Ukrainian residence or regional diaspora activity.",
+      "sources": [
+        "https://www.pomisna.info/en/",
+        "https://church.ua/",
+        "https://ec-patr.org/entities/orthodoksoi-oykranoi-stis-ipa/"
+      ]
+    },
+    {
+      "jurisdiction": "Bulgarian, Georgian, and Macedonian Orthodox Churches",
+      "result": "The current official diocesan structures reviewed name no Panama worship body.",
+      "sources": [
+        "https://bg-patriarshia.bg/dioceses",
+        "https://patriarchate.ge/",
+        "https://www.m-p-c.org/?page_id=17"
+      ]
+    },
+    {
+      "jurisdiction": "Patriarchates of Alexandria and Jerusalem",
+      "result": "Their current official structures reviewed do not establish a Panama worship body.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/?lang=en",
+        "https://en.jerusalem-patriarchate.info/"
+      ]
+    },
+    {
+      "jurisdiction": "Churches of Albania, Cyprus, and Greece",
+      "result": "Their current official territorial structures reviewed do not establish a direct Panama worship body.",
+      "sources": [
+        "https://orthodoxalbania.org/2020/en/",
+        "https://churchofcyprus.org.cy/stoixia_epikoin_ierarxon",
+        "https://www.ecclesia.gr/greek/dioceses/dioceses.asp"
+      ]
+    },
+    {
+      "jurisdiction": "Churches of Poland and the Czech Lands and Slovakia",
+      "result": "Their current official structures reviewed do not establish a direct Panama worship body.",
+      "sources": [
+        "https://www.orthodox.pl/administracja/",
+        "https://www.pravoslavnacirkev.cz/"
+      ]
+    },
+    {
+      "jurisdiction": "Autonomous Churches of Finland, Japan, and Estonia",
+      "result": "Their current official structures reviewed do not establish a Panama worship body.",
+      "sources": [
+        "https://ort.fi/en/",
+        "https://www.orthodoxjapan.jp/",
+        "https://www.eoc.ee/"
+      ]
+    },
+    {
+      "jurisdiction": "Church of Sinai",
+      "result": "The current official structure reviewed does not establish a Panama worship body.",
+      "sources": [
+        "https://www.sinaimonastery.com/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "v": 1,
+  "country": "SV",
+  "checked": "2026-11-28",
+  "method": "Current competent Church rosters were reconciled across every canonical jurisdiction with a documented or plausible El Salvador remit. One exact current Serbian mission is published. Repeated pastoral visits, secondary-only mission claims, and unlisted communities remain held.",
+  "published_summary": {
+    "sr-buenos-aires": 1,
+    "worship_bodies": 1,
+    "contact_bodies": 1,
+    "email_bodies": 1,
+    "phone_bodies": 1,
+    "public_email_values": 1,
+    "public_phone_values": 1,
+    "body_owned_sites": 0,
+    "address_bodies": 0
+  },
+  "candidates": [
+    {
+      "candidate_id": "sv-ru-san-salvador-community",
+      "country": "SV",
+      "name": "Moscow Patriarchate Orthodox community in San Salvador",
+      "status": "hold until the diocese gives the community a stable current roster identity",
+      "reason": "The Moscow Patriarchate diocese documents pastoral visits in 2023, a sermon for the community in 2024, and a Divine Liturgy for community members in September 2025. It does not provide a parish name, address, local contact, or current roster entry. The visits are not converted into a second published body and may overlap the city's existing Serbian mission.",
+      "sources": [
+        "https://southamerica.cerkov.ru/2023/11/25/xxxii-mezhdunarodnye-rozhdestvenskie-obrazovatelnye-chteniya/",
+        "https://southamerica.cerkov.ru/files/2024/11/%D0%9F%D0%A0%D0%9E%D0%93%D0%A0%D0%90%D0%9C%D0%9C%D0%90-%D0%BC%D0%B5%D1%80%D0%BE%D0%BF%D1%80%D0%B8%D1%8F%D1%82%D0%B8%D0%B9-%D0%BF%D0%BE-%D0%B5%D0%BF%D0%B0%D1%80%D1%85%D0%B8%D0%B8-2024.pdf",
+        "https://southamerica.cerkov.ru/2025/09/13/blagochinnyj-prixodov-centralnoamerikanskogo-okruga-ieromonax-antonij-zhukov-posetil-g-san-salvador/"
+      ]
+    },
+    {
+      "candidate_id": "sv-ep-san-salvador-david-euboea",
+      "country": "SV",
+      "name": "Saint David of Euboea Orthodox Mission in San Salvador",
+      "status": "hold until the Holy Metropolis of Mexico publishes the mission in a current first-party roster",
+      "reason": "A current mission-news aggregator reports an Ecumenical Patriarchate mission founded in 2024, but the Holy Metropolis current regional directory does not name it. The secondary claim is retained for direct verification and is not published.",
+      "sources": [
+        "https://telemetr.io/en/channels/1631584127-orthmission/posts",
+        "https://arzobispado.org/church-directory/",
+        "https://arzobispado.org/church-directory/church-directory-central-america/"
+      ]
+    },
+    {
+      "candidate_id": "sv-sr-san-salvador-raphael-community",
+      "country": "SV",
+      "name": "Saint Raphael the Archangel Community in San Salvador",
+      "status": "hold until the Serbian eparchy confirms it as a separate current body",
+      "reason": "A secondary directory assigns this community to the Serbian Church, but the current official Serbian directory names only Saint James the Just Mission Parish in El Salvador. No separate first-party current identity or contact was found.",
+      "sources": [
+        "https://orthodox-world.org/en/i/26799/el-salvador/san-salvador/san-salvador/chapel/st.-raphael-the-archangel-community",
+        "https://www.iglesiaortodoxaserbiasca.org/_files/ugd/e8757a_bcd3fd85dc81441196589a1b3065f8bd.pdf"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "scope": "Pastoral visits, visiting delegations, and occasional services",
+      "result": "A visit or service does not create an additional parish identity. Current roster evidence controls, and possible overlap with the published Serbian mission is not duplicated.",
+      "sources": [
+        "https://southamerica.cerkov.ru/2025/09/13/blagochinnyj-prixodov-centralnoamerikanskogo-okruga-ieromonax-antonij-zhukov-posetil-g-san-salvador/",
+        "https://www.iglesiaortodoxaserbiasca.org/_files/ugd/e8757a_bcd3fd85dc81441196589a1b3065f8bd.pdf"
+      ]
+    },
+    {
+      "scope": "Search, map, historical, closed, proposed, unnamed, and cemetery-only leads",
+      "result": "No row is published without a current competent Church source establishing the exact operating worship body and canonical parent.",
+      "sources": [
+        "https://arzobispado.org/church-directory/",
+        "https://directory.synod.com/listings/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Serbian Orthodox Eparchy of Buenos Aires, South and Central America",
+      "result": "1 current El Salvador body published, Saint James the Just Mission Parish in San Salvador; a secondary Saint Raphael community lead remains held",
+      "sources": [
+        "https://www.iglesiaortodoxaserbiasca.org/diocesis",
+        "https://www.iglesiaortodoxaserbiasca.org/_files/ugd/e8757a_bcd3fd85dc81441196589a1b3065f8bd.pdf",
+        "https://orthodox-world.org/en/i/26799/el-salvador/san-salvador/san-salvador/chapel/st.-raphael-the-archangel-community"
+      ]
+    },
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Holy Metropolis of Mexico",
+      "result": "No El Salvador body appears in the current official regional directory. The secondary Saint David of Euboea mission claim remains held.",
+      "sources": [
+        "https://arzobispado.org/church-directory/",
+        "https://arzobispado.org/church-directory/church-directory-central-america/",
+        "https://telemetr.io/en/channels/1631584127-orthmission/posts"
+      ]
+    },
+    {
+      "jurisdiction": "Patriarchate of Antioch, Archdiocese of Mexico, Venezuela, Central America and the Caribbean",
+      "result": "The current official parish roster names no El Salvador worship body. Participation in a Guatemala cathedral event is not a local parish.",
+      "sources": [
+        "https://iglesiaortodoxa.org.mx/informacion/arquidiocesis/parroquias/",
+        "https://iglesiaortodoxa.org.mx/informacion/2025/11/consagracion-de-la-catedral-ortodoxa-antioquena-de-san-demetrio-en-la-ciudad-de-guatemala/"
+      ]
+    },
+    {
+      "jurisdiction": "Moscow Patriarchate, Diocese of Argentina and South America",
+      "result": "A repeatedly visited San Salvador community is documented but lacks an exact stable current roster identity, so it remains held rather than published as a second body.",
+      "sources": [
+        "https://southamerica.cerkov.ru/xramy-eparxii/",
+        "https://southamerica.cerkov.ru/2025/09/13/blagochinnyj-prixodov-centralnoamerikanskogo-okruga-ieromonax-antonij-zhukov-posetil-g-san-salvador/"
+      ]
+    },
+    {
+      "jurisdiction": "Russian Orthodox Church Outside Russia",
+      "result": "The current official directory names no El Salvador worship body.",
+      "sources": [
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "jurisdiction": "Romanian Orthodox Metropolia of the Americas and Orthodox Church in America",
+      "result": "Their current official parish directories name no El Salvador worship body.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory",
+        "https://www.oca.org/parishes"
+      ]
+    },
+    {
+      "jurisdiction": "Orthodox Church of Ukraine and Ukrainian Orthodox diaspora structures",
+      "result": "No current official roster reviewed establishes an El Salvador worship body.",
+      "sources": [
+        "https://www.pomisna.info/en/",
+        "https://www.uocofusa.org/directories_parishes"
+      ]
+    },
+    {
+      "jurisdiction": "Bulgarian, Georgian, and Macedonian Orthodox Churches",
+      "result": "Their current official diocesan structures reviewed name no El Salvador worship body.",
+      "sources": [
+        "https://bg-patriarshia.bg/dioceses",
+        "https://patriarchate.ge/",
+        "https://mpc.org.mk/"
+      ]
+    },
+    {
+      "jurisdiction": "Patriarchates of Alexandria and Jerusalem",
+      "result": "Their current official structures reviewed do not establish an El Salvador worship body.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/?lang=en",
+        "https://en.jerusalem-patriarchate.info/"
+      ]
+    },
+    {
+      "jurisdiction": "Churches of Albania, Cyprus, Greece, Poland, and the Czech Lands and Slovakia",
+      "result": "Their current official territorial structures reviewed do not establish a direct El Salvador worship body.",
+      "sources": [
+        "https://orthodoxalbania.org/2020/en/",
+        "https://www.orthodox.pl/administracja/",
+        "https://www.pravoslavnacirkev.cz/"
+      ]
+    }
+  ]
+}
