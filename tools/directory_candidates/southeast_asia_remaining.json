@@ -1,0 +1,95 @@
+{
+  "v": 1,
+  "countries": [
+    "BN",
+    "MM",
+    "PG",
+    "TL"
+  ],
+  "checked": "2026-11-28",
+  "method": "Current official patriarchal, exarchal, metropolitan, and diocesan rosters controlled publication. Search results and maps were used to discover first-party sources. A named current parish or organized worship community was retained. Territorial responsibility, visiting services, interested faithful, and unnamed parishes were not converted into additional body rows.",
+  "published_summary": {
+    "by_country": {
+      "MM": 1,
+      "TL": 1
+    },
+    "by_parent": {
+      "ep-singapore": 1,
+      "ru-thailand": 1
+    },
+    "total": 2,
+    "contact_bodies": 2,
+    "email_bodies": 1,
+    "phone_bodies": 2,
+    "public_email_values": 1,
+    "public_phone_values": 2,
+    "body_owned_sites": 0,
+    "address_bodies": 2
+  },
+  "candidates": [
+    {
+      "candidate_id": "pg-ru-port-moresby-faithful",
+      "country": "PG",
+      "name": "Orthodox faithful in Port Moresby and nearby communities",
+      "status": "hold - current pastoral activity without an exact named body",
+      "reason": "The Diocese of Singapore has pastoral responsibility for Papua New Guinea. A current Church report records local Orthodox Christians, interested residents, joint prayer in Port Moresby, and a village visit. The current exarchal parish map names no Papua New Guinea parish, chapel, monastery, mission station, or organized community. The faithful are not assigned an invented organization name.",
+      "sources": [
+        "https://mospat.ru/en/news/93394/",
+        "https://exarchate.asia/en/patriarshij-ekzarhat/eparhii/",
+        "https://exarchate.asia/en/karta-prihodov/"
+      ]
+    },
+    {
+      "candidate_id": "tl-ru-unnamed-parishes",
+      "country": "TL",
+      "name": "Russian Orthodox parishes reported in Timor-Leste",
+      "status": "hold - current jurisdictional report without exact body identity",
+      "reason": "A current 2026 Church report says the Diocese of Singapore unites parishes in Timor-Leste, but the current parish map does not name a Timor-Leste body. The exact current Apostle Andrew community documented by the Ecumenical Patriarchate is published under that competent parent and is not relabeled or duplicated as an unnamed Russian body.",
+      "sources": [
+        "https://new.mospat.ru/en/news/94445/",
+        "https://exarchate.asia/en/karta-prihodov/",
+        "https://omsgsa.org/parishes-indonesia"
+      ]
+    },
+    {
+      "candidate_id": "bn-ep-territorial-scope",
+      "country": "BN",
+      "name": "Brunei under the Orthodox Metropolitanate of Singapore",
+      "status": "audited - no exact current separately named worship body",
+      "reason": "The Metropolitanate includes Brunei in its official territory. Its current parish roster does not identify a parish, mission, chapel, monastery, or organized recurring worship community there. Territorial responsibility alone is not a body row.",
+      "sources": [
+        "https://omsgsa.org/about-us",
+        "https://omsgsa.org/parishes"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Moscow Patriarchate, Patriarchal Exarchate of South-East Asia",
+      "result": "The current parish map and 2026 worship reports establish the Transfiguration parish in Yangon as a current body. Papua New Guinea has current pastoral activity but no exact named body on the competent roster. Current Church reporting refers generally to parishes in Timor-Leste, but does not provide an exact identity that can be published without conflation.",
+      "sources": [
+        "https://exarchate.asia/en/karta-prihodov/",
+        "https://exarchate.asia/en/patriarshij-ekzarhat/eparhii/",
+        "https://new.mospat.ru/en/news/94445/"
+      ]
+    },
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Orthodox Metropolitanate of Singapore and South Asia",
+      "result": "The current roster establishes the Apostle Andrew Orthodox Community in Dili. Brunei is official territorial scope without an exact current body in the roster.",
+      "sources": [
+        "https://omsgsa.org/parishes-indonesia",
+        "https://omsgsa.org/about-us",
+        "https://omsgsa.org/parishes"
+      ]
+    },
+    {
+      "jurisdiction": "Other canonical Local Church and diaspora rosters",
+      "result": "Current regional canonical directories were checked for additional exact bodies in Brunei, Myanmar, Papua New Guinea, and Timor-Leste. No additional current named body was established by a competent official source.",
+      "sources": [
+        "https://directory.synod.com/listings/",
+        "https://www.antiochian.org.au/",
+        "https://roeanz.com.au/eparhia/noua-zeelanda"
+      ]
+    }
+  ]
+}
