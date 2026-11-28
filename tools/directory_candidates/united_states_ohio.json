@@ -1,0 +1,267 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "OH",
+  "checked": "2026-11-28",
+  "method": "Ohio was audited against current official national, diocesan, state, and parish rosters. Search engines and maps were used only to discover first-party sources or to supply an address for a body already established by its competent authority. The Assembly directory was preserved as a dated comparison and did not control publication.",
+  "published_summary": {
+    "acrod": 5,
+    "ep-pittsburgh": 23,
+    "antiochian-na": 10,
+    "oca-albanian": 1,
+    "oca-bulgarian": 5,
+    "oca-midwest": 21,
+    "oca-romanian": 6,
+    "oca-western-pa": 3,
+    "ru-mid-america-rocor": 5,
+    "serbian-eastern": 14,
+    "serbian-midwestern": 1,
+    "romanian-americas": 1,
+    "uoc-usa": 5,
+    "bulgarian-usa": 2,
+    "mp-parishes-usa": 1,
+    "mk-america-canada": 4,
+    "worship_bodies": 107
+  },
+  "assembly_comparison": {
+    "dated_listings": 82,
+    "current_matches": 79,
+    "held_stale_or_unconfirmed": 3,
+    "current_bodies_omitted": 28
+  },
+  "candidates": [
+    {
+      "candidate_id": "us-oh-goa-cleveland-saint-mary-egypt",
+      "parent": "ep-pittsburgh",
+      "country": "US",
+      "state": "OH",
+      "name": "St. Mary of Egypt Orthodox Mission & Chapel",
+      "address": "P.O. Box 5757, Cleveland, OH 44101",
+      "phones": [
+        "(440)473-3885"
+      ],
+      "candidate_site": "http://saintmaryofegypt.org",
+      "status": "hold until the competent archdiocese confirms a current canonical worship body",
+      "reason": "The dated Assembly directory lists this body under the Greek Orthodox Archdiocese of America, but the current GOA Ohio state query does not list it among the twenty-three current Ohio bodies. No row is inferred until the competent archdiocese confirms it.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=-1",
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41"
+      ]
+    },
+    {
+      "candidate_id": "us-oh-oca-rossford-saint-george-cathedral",
+      "parent": "oca-midwest",
+      "country": "US",
+      "state": "OH",
+      "name": "St. George Cathedral",
+      "address": "738 Glenwood Rd, Rossford, OH 43460",
+      "phones": [
+        "419-662-3922"
+      ],
+      "candidate_site": "http://www.stgeorgerossford.org",
+      "status": "hold until the competent Church confirms a current canonical worship body",
+      "reason": "The dated Assembly directory lists this body under the Orthodox Church in America, but it is absent from the current OCA Ohio state roster. No row is inferred from the older Assembly listing.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=-1",
+        "https://www.oca.org/parishes/state/OH"
+      ]
+    },
+    {
+      "candidate_id": "us-oh-rocor-sandusky-saint-tikhon",
+      "parent": "ru-mid-america-rocor",
+      "country": "US",
+      "state": "OH",
+      "name": "St. Tikhon Orthodox Community",
+      "address": "4612 Kingsley Circle East, Sandusky, OH 44870-6037",
+      "phones": [
+        "+1 (419) 626-2486"
+      ],
+      "candidate_site": "http://www.sttikhonsandusky.org",
+      "status": "hold until the competent diocese confirms a current canonical worship body",
+      "reason": "The dated Assembly directory lists this body under ROCOR, but the current Diocese of Chicago and Mid-America roster does not list it among the five current Ohio bodies. No row is inferred until the diocese confirms it.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=-1",
+        "https://chicagodiocese.org/directory.html"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "scope": "Assembly of Bishops all-parish comparison",
+      "result": "The downloaded all-parish page returned eighty-two Ohio listings. Seventy-nine agree with current competent rosters and three are held as stale or unconfirmed. The current rosters establish twenty-eight bodies the Assembly page omits: four GOA, nine OCA, five Serbian, one ROCOR, one ACROD, three UOCUSA, one Moscow Patriarchal, and four Macedonian bodies. The Assembly page is therefore retained only as a dated comparison.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=-1"
+      ]
+    },
+    {
+      "scope": "Serbian central and diocesan roster reconciliation",
+      "result": "The current Serbian central directory establishes fifteen Ohio bodies: fourteen classified under Eastern America and St. Mark Monastery under New Gracanica-Midwestern America. The Eastern roster omits Sts. Peter and Paul in Norton even though its current central detail record was updated August 21, 2025. The central directory controls the publication count and parent classification. St. Sava in Broadview Heights remains under Eastern America while its temporary Midwestern administration is recorded here.",
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=state",
+        "https://easterndiocese.org/parishlistings",
+        "https://www.serborth.org/parishes?id=333&type=details"
+      ]
+    },
+    {
+      "scope": "Richfield Serbian monastery names",
+      "result": "The central directory's Synaxis of St. Archangel Gabriel Serbian Orthodox Monastery and the Eastern roster's New Marcha Serbian Orthodox Monastery are the same body at 5095 Broadview Road. It is published once under the current central-directory name, not duplicated.",
+      "sources": [
+        "https://www.serborth.org/parishes?id=338&type=details",
+        "https://easterndiocese.org/parishlistings"
+      ]
+    },
+    {
+      "scope": "Annunciation Romanian Orthodox Cathedral",
+      "result": "The current Romanian Metropolia detail page places the cathedral at 7140 Fitch Road in Olmsted Falls. The current first-party address replaces the dated Assembly listing in Rocky River.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory/335-annunciation-romanian-orthodox-cathedral-olmsted-township-oh",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=-1"
+      ]
+    },
+    {
+      "scope": "Macedonian address sourcing",
+      "result": "The Macedonian Church's current diocesan list establishes four Ohio bodies but prints only their cities. Current body-owned sites supply Green and Reynoldsburg. Public map records supply the Avon and Cincinnati street addresses and phone numbers, while the official diocesan list remains the jurisdictional source for both rows.",
+      "sources": [
+        "https://www.m-p-c.org/?page_id=164",
+        "https://www.saintnikolachurch.com/",
+        "https://www.macedoniancathedral.org/about"
+      ]
+    },
+    {
+      "scope": "Body-owned websites omitted after live verification",
+      "result": "Five roster-linked body sites did not answer as readable pages during verification and are omitted from the rows: St. Stephen of Dechani returned HTTP 403; Antiochian St. James in Loveland and St. Matthew in North Royalton returned HTTP 403; OCA SS. Peter and Paul in Lorain and Falling Asleep of the Ever-Virgin Mary Cathedral in Cleveland returned HTTP 406. Their current competent roster or detail pages remain the publication sources for the bodies and their contact details.",
+      "sources": [
+        "https://www.serborth.org/parishes?id=335&type=details",
+        "https://www.antiochian.us/parishes",
+        "https://www.oca.org/parishes/state/OH"
+      ]
+    },
+    {
+      "scope": "Map-only and independently named bodies",
+      "result": "No map or search listing was converted into a row without a current competent canonical roster or current body-owned source establishing the body and its jurisdiction. General sources supplied only address facts for already established bodies.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/jurisdictions",
+        "https://www.oca.org/directories/na-churches"
+      ]
+    },
+    {
+      "scope": "Oriental Orthodox and Eastern Catholic bodies",
+      "result": "Coptic, Armenian Apostolic, Syriac Orthodox, and Eastern Catholic bodies discovered in state searches are outside this Eastern Orthodox directory and were not converted into rows. This is only a scope boundary.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/jurisdictions",
+        "https://www.oca.org/directories/na-churches"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Greek Orthodox Archdiocese of America, Metropolis of Pittsburgh",
+      "result": "The current GOA state query returns exactly twenty-three Ohio bodies. All twenty-three are published. The Assembly's St. Mary of Egypt listing remains held because the current competent roster omits it.",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41"
+      ]
+    },
+    {
+      "jurisdiction": "Orthodox Church in America",
+      "result": "The current Ohio state roster returns exactly thirty-six bodies: twenty-one in the Diocese of the Midwest, six in the Romanian Episcopate, five in the Bulgarian Diocese, three in the Archdiocese of Western Pennsylvania, and one in the Albanian Archdiocese. All thirty-six are published. The Assembly's Rossford listing remains held because the current competent roster omits it.",
+      "sources": [
+        "https://www.oca.org/parishes/state/OH"
+      ]
+    },
+    {
+      "jurisdiction": "Antiochian Orthodox Christian Archdiocese of North America",
+      "result": "The current national parish directory returns ten Ohio bodies. All ten are published with current address, email, and phone fields from the directory.",
+      "sources": [
+        "https://www.antiochian.us/parishes"
+      ]
+    },
+    {
+      "jurisdiction": "American Carpatho-Russian Orthodox Diocese of North America",
+      "result": "The current Ohio state query returns exactly five bodies. All five are published from their current detail records.",
+      "sources": [
+        "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=OH&deanery=&searchType=parish"
+      ]
+    },
+    {
+      "jurisdiction": "Serbian Orthodox Church in North, Central and South America",
+      "result": "The current Serbian central directory establishes fifteen Ohio bodies: fourteen Eastern America and one New Gracanica-Midwestern monastery. All fifteen are published after reconciling the central and diocesan rosters.",
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=state",
+        "https://easterndiocese.org/parishlistings"
+      ]
+    },
+    {
+      "jurisdiction": "Russian Orthodox Church Outside of Russia, Diocese of Chicago and Mid-America",
+      "result": "The current diocesan roster names five Ohio bodies in Loveland, Parma, Columbus, Hiram, and Urbana. All five are published. The older Sandusky listing remains held because the current diocese omits it.",
+      "sources": [
+        "https://chicagodiocese.org/directory.html"
+      ]
+    },
+    {
+      "jurisdiction": "Ukrainian Orthodox Church of the USA",
+      "result": "The current official parish directory names five Ohio bodies in Lakewood, Lorain, Parma, Strongsville, and Youngstown. All five are published.",
+      "sources": [
+        "https://uocofusa.org/directories_parishes"
+      ]
+    },
+    {
+      "jurisdiction": "Bulgarian Eastern Orthodox Diocese of the USA, Canada and Australia",
+      "result": "The current official diocesan directory names two Ohio bodies in Hudson and Fairlawn. Both are published with current answering body-owned sites.",
+      "sources": [
+        "https://www.bulgariandiocese.org/parishdirectory"
+      ]
+    },
+    {
+      "jurisdiction": "Romanian Orthodox Metropolia of the Americas",
+      "result": "The current official parish directory names one Ohio body, Annunciation Romanian Orthodox Cathedral in Olmsted Falls. It is published from its current detail page.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory/335-annunciation-romanian-orthodox-cathedral-olmsted-township-oh"
+      ]
+    },
+    {
+      "jurisdiction": "The Moscow Patriarchal Parishes in the USA",
+      "result": "The current official directory names one Ohio body, Nativity of Christ Church in Youngstown. It is published with its current detail-page contacts, languages, and service times.",
+      "sources": [
+        "https://mospatusa.com/parishdirectory.html?id=35&type=details"
+      ]
+    },
+    {
+      "jurisdiction": "Macedonian Orthodox Diocese of America and Canada",
+      "result": "The current official diocesan list names four Ohio bodies in Avon, Green, Cincinnati, and Reynoldsburg. All four are published. The Macedonian audit is separate from the Assembly comparison because the current Assembly jurisdiction page does not list this restored canonical structure.",
+      "sources": [
+        "https://www.m-p-c.org/?page_id=164",
+        "https://www.assemblyofbishops.org/directories/jurisdictions"
+      ]
+    },
+    {
+      "jurisdiction": "Albanian Orthodox Diocese of the Americas under the Ecumenical Patriarchate",
+      "result": "The current official parish roster names bodies in South Boston and Chicago only and does not name an Ohio body. This structure is audited separately from the OCA Albanian Archdiocese, whose Ohio body appears in the OCA state roster.",
+      "sources": [
+        "https://albaniandiocese-ep.org/who-we-are/parishes",
+        "https://www.oca.org/parishes/state/OH"
+      ]
+    },
+    {
+      "jurisdiction": "Georgian Apostolic Orthodox Church in North America",
+      "result": "The current Georgian parish directory does not name an Ohio body. No row is inferred from bodies in other states.",
+      "sources": [
+        "https://www.eklesia.us/georgian-orthodox-churches/"
+      ]
+    },
+    {
+      "jurisdiction": "Vicariate of the Orthodox Church of Ukraine in the USA, Canada, Australia and Japan",
+      "result": "The current official parish roster does not name an Ohio body. It is audited separately from the Ukrainian Orthodox Church of the USA so that neither structure is silently treated as the other.",
+      "sources": [
+        "https://ocuusa.com/parishes"
+      ]
+    },
+    {
+      "jurisdiction": "Other canonical Local Churches and diaspora structures",
+      "result": "No additional Ohio row is published without an exact current first-party jurisdictional citation. This records a bounded state audit and does not make a general claim that every historical or informal community is absent.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/jurisdictions",
+        "https://www.oca.org/directories/na-churches"
+      ]
+    }
+  ]
+}

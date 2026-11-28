@@ -1,0 +1,199 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "WV",
+  "checked": "2026-11-28",
+  "method": "West Virginia was audited against current official national, diocesan, state, and parish rosters. Search engines and maps were used only to discover first-party sources. A body was published only when its current competent canonical authority or its own current site established the body and its jurisdiction. The Assembly directory was preserved as a dated comparison and did not control publication.",
+  "published_summary": {
+    "acrod": 2,
+    "ep-pittsburgh": 6,
+    "antiochian-na": 3,
+    "oca-western-pa": 1,
+    "ru-eastern-america-rocor": 5,
+    "serbian-eastern": 1,
+    "worship_bodies": 18
+  },
+  "candidates": [
+    {
+      "candidate_id": "us-wv-rocor-keystone-saint-leonard",
+      "parent": "ru-eastern-america-rocor",
+      "country": "US",
+      "state": "WV",
+      "name": "St. Leonard Orthodox Church",
+      "address": "32254 Coal Heritage Rd, Keystone, WV 24868",
+      "phones": [
+        "+1 (681) 238-1658"
+      ],
+      "candidate_site": "http://mcdowellorthodox.org",
+      "status": "hold until the competent diocese confirms a current canonical worship body",
+      "reason": "The dated Assembly directory lists this body under ROCOR, but it is absent from the Eastern American Diocese's current West Virginia roster and current all-church roster. Its listed site was not used as publication evidence. No row is inferred until the current diocese confirms that the body remains active under its authority.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=-1",
+        "https://eadiocese.org/wvirginia.html",
+        "https://eadiocese.org/churches"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "scope": "Assembly of Bishops all-parish comparison",
+      "result": "The downloaded all-parish page returned eleven West Virginia listings. Ten agree with current competent rosters and one is the held St. Leonard listing. The page omits eight current bodies established by their competent rosters: ACROD Nativity in Morgantown, GOA St. Spyridon in Clarksburg, GOA St. John the Divine in Wheeling, Antiochian St. George Cathedral in Charleston, Antiochian Holy Spirit in Huntington, ROCOR St. Cuthbert in Hedgesville, ROCOR St. John of Damascus Chapel in Wayne, and Serbian Holy Trinity Mission in Fairmont. It is therefore retained only as a dated comparison.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=-1"
+      ]
+    },
+    {
+      "scope": "St. Mary's Orthodox Church in Morgantown and Westover",
+      "result": "Search and map results can make St. Mary's appear to be an additional body. Its own site identifies it as the ACROD parish that the competent roster names Nativity of the Blessed Virgin Mary Church at the same West Park Avenue address. It is published once under the roster name with the parish's own styled name, not duplicated.",
+      "sources": [
+        "https://www.acrod.org/directories/parishview?parish=0059",
+        "https://www.stmarysorthodoxwv.org/"
+      ]
+    },
+    {
+      "scope": "Saints Peter and Paul Church in Moundsville",
+      "result": "The OCA records this former West Virginia parish as closed effective June 1, 2021. It is absent from the current state roster and is not published as a current worship body.",
+      "sources": [
+        "https://www.oca.org/parishes/state/WV",
+        "https://www.oca.org/files/PDF/NEWS/2022/STAT660-jul2022.pdf"
+      ]
+    },
+    {
+      "scope": "Map-only and independently named bodies",
+      "result": "No map or search listing was converted into a row without a current competent canonical roster or a current body-owned site that established its jurisdiction. This is an evidence threshold and is not a judgment about every independently named community.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/jurisdictions",
+        "https://www.oca.org/directories/na-churches"
+      ]
+    },
+    {
+      "scope": "Oriental Orthodox and Eastern Catholic bodies",
+      "result": "Coptic, Armenian Apostolic, Syriac Orthodox, and Eastern Catholic bodies discovered in state searches are outside this Eastern Orthodox directory and were not converted into rows. This is only a scope boundary.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/jurisdictions",
+        "https://www.oca.org/directories/na-churches"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Greek Orthodox Archdiocese of America, Metropolis of Pittsburgh",
+      "result": "The current metropolis roster names six West Virginia bodies in Charleston, Clarksburg, Huntington, Morgantown, Weirton, and Wheeling. All six are published with current parish-owned sites and supported contact details.",
+      "sources": [
+        "https://www.pittsburgh.goarch.org/communities",
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=215&parish=&searchType=parish&state=-1"
+      ]
+    },
+    {
+      "jurisdiction": "American Carpatho-Russian Orthodox Diocese of North America",
+      "result": "The current state query returns exactly two West Virginia bodies: Dormition of the Mother of God in Bluefield and Nativity of the Blessed Virgin Mary in Morgantown. Both are published. The latter is also styled St. Mary's Orthodox Church on its own site.",
+      "sources": [
+        "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=WV&deanery=&searchType=parish",
+        "https://www.acrod.org/directories/parishview?parish=0058",
+        "https://www.acrod.org/directories/parishview?parish=0059"
+      ]
+    },
+    {
+      "jurisdiction": "Antiochian Orthodox Christian Archdiocese of North America",
+      "result": "The current national parish directory names three West Virginia bodies: St. Nicholas in Beckley, St. George Cathedral in Charleston, and Holy Spirit in Huntington. All three are published and each body-owned site confirms its Antiochian placement.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.orthodoxbeckley.org/",
+        "https://stgeorgecharleston.org/"
+      ]
+    },
+    {
+      "jurisdiction": "Russian Orthodox Church Outside of Russia, Eastern American Diocese",
+      "result": "The current diocesan West Virginia roster names five bodies: Christ the Savior Church, St. John of Damascus Chapel, the Convent of the Nativity of the Virgin Mary, Holy Cross Monastery, and St. Cuthbert Western Rite Church. All five are published. The chapel is attached to Christ the Savior and is placed beneath it in the directory. St. Leonard remains held because the current diocese omits it.",
+      "sources": [
+        "https://eadiocese.org/wvirginia.html",
+        "https://eadiocese.org/churches",
+        "https://eadiocese.org/news_201218_1"
+      ]
+    },
+    {
+      "jurisdiction": "Serbian Orthodox Diocese of Eastern America",
+      "result": "The current diocesan roster names one West Virginia body, Holy Trinity Serbian Orthodox Mission in Fairmont. It is published from the current diocesan listing and its answering body-owned site.",
+      "sources": [
+        "https://easterndiocese.org/parishlistings",
+        "https://holytrinityserborthwv.org/"
+      ]
+    },
+    {
+      "jurisdiction": "Orthodox Church in America",
+      "result": "The current state roster names one body, St. Nicholas Church in Weirton under the Archdiocese of Western Pennsylvania. It is published. The roster does not name an additional West Virginia body in the OCA's Romanian, Albanian, or Bulgarian dioceses.",
+      "sources": [
+        "https://www.oca.org/parishes/state/WV",
+        "https://www.oca.org/parishes/oca-wp-weisnc"
+      ]
+    },
+    {
+      "jurisdiction": "Ukrainian Orthodox Church of the USA",
+      "result": "The current official state-by-state parish directory has no West Virginia section or current West Virginia body. No row is inferred from nearby Pennsylvania or Ohio parishes.",
+      "sources": [
+        "https://www.uocofusa.org/directories_parishes"
+      ]
+    },
+    {
+      "jurisdiction": "Albanian Orthodox Archdiocese in America",
+      "result": "The current official parish roster was checked and does not name a West Virginia body. The OCA state roster independently returns only St. Nicholas in Weirton.",
+      "sources": [
+        "https://albanianarchdiocese.org/parishes",
+        "https://www.oca.org/parishes/state/WV"
+      ]
+    },
+    {
+      "jurisdiction": "Representation of the Moscow Patriarchate in the USA",
+      "result": "The current official regional parish pages were checked and do not name a West Virginia body. ROCOR bodies are kept under their own current diocese and are not duplicated here.",
+      "sources": [
+        "https://ruschurchusa.org/en/vostochnye-shtaty/",
+        "https://ruschurchusa.org/en/%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D1%8B/"
+      ]
+    },
+    {
+      "jurisdiction": "Romanian Orthodox Metropolia of the Americas",
+      "result": "The current official parish directory does not name a West Virginia body. The OCA state roster also does not name a West Virginia body in its Romanian Episcopate.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory",
+        "https://www.oca.org/parishes/state/WV"
+      ]
+    },
+    {
+      "jurisdiction": "Bulgarian Eastern Orthodox Diocese of the USA, Canada, and Australia",
+      "result": "The current official diocesan directory does not name a West Virginia body. The OCA state roster also does not name a West Virginia body in its Bulgarian Diocese.",
+      "sources": [
+        "https://www.bulgariandiocese.org/parishdirectory",
+        "https://www.oca.org/parishes/state/WV"
+      ]
+    },
+    {
+      "jurisdiction": "Georgian Orthodox Diocese of North America",
+      "result": "The current Georgian parish directory discovered in the audit does not name a West Virginia body. No row is inferred from parishes in other states.",
+      "sources": [
+        "https://www.eklesia.us/georgian-orthodox-churches/"
+      ]
+    },
+    {
+      "jurisdiction": "Macedonian Orthodox Diocese of America and Canada",
+      "result": "The current official diocesan listing was checked after the Macedonian Church's restoration to communion and does not name a West Virginia body.",
+      "sources": [
+        "https://www.m-p-c.org/?page_id=164"
+      ]
+    },
+    {
+      "jurisdiction": "Vicariate of the Orthodox Church of Ukraine in the USA, Canada, Australia and Japan",
+      "result": "The current official parish roster does not name a West Virginia body. It is audited separately from the Ukrainian Orthodox Church of the USA so that neither structure is silently treated as the other.",
+      "sources": [
+        "https://ocuusa.com/parishes"
+      ]
+    },
+    {
+      "jurisdiction": "Other canonical Local Churches and diaspora structures",
+      "result": "No additional West Virginia row is published without an exact current first-party jurisdictional citation. This records a bounded evidence result for the state and does not make a general claim that every historical or informal community is absent.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/jurisdictions",
+        "https://www.oca.org/directories/na-churches"
+      ]
+    }
+  ]
+}
