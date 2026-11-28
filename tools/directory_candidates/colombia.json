@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "country": "CO",
+  "checked": "2026-11-28",
+  "method": "Current competent Church rosters were reconciled across every canonical jurisdiction found with a documented Colombian remit. Search and map leads were retained only when a current competent Church source established the body.",
+  "published_summary": {
+    "ep-mexico": 12,
+    "sr-buenos-aires": 2,
+    "romanian-americas": 3,
+    "ru-argentina-and-south-america": 1,
+    "ru-australia-and-new-zealand-rocor": 1,
+    "worship_bodies": 19
+  },
+  "candidates": [
+    {
+      "candidate_id": "co-ru-cali-joseph-nazareth",
+      "country": "CO",
+      "name": "Saint Joseph of Nazareth body in Cali",
+      "status": "hold",
+      "reason": "An older diocesan account described a second Colombian body, but the current diocesan roster names only Saint Seraphim of Sarov Parish in Bogota.",
+      "sources": [
+        "https://southamerica.cerkov.ru/xramy-eparxii/"
+      ]
+    },
+    {
+      "candidate_id": "co-ro-cali-mission",
+      "country": "CO",
+      "name": "Romanian Orthodox mission in Santiago de Cali",
+      "status": "hold",
+      "reason": "A 2025 antimension authorized the beginning of a mission, but current 2026 Romanian sources do not yet identify an operating Cali worship body.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/1919-the-historic-visit-of-his-eminence-metropolitan-nicolae-to-latin-america-the-second-spiritual-pilgrimage",
+        "https://www.mitropolia.us/index.php/en/2098-message-from-his-eminence-metropolitan-nicolae-following-the-earthquake-in-colombia"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "name": "Antiochian bodies in Colombia",
+      "reason": "The current Antiochian Archdiocese of Mexico scope and directory do not publish a Colombian body.",
+      "sources": [
+        "https://iglesiaortodoxa.org.mx/"
+      ]
+    },
+    {
+      "name": "Orthodox Church in America bodies in Colombia",
+      "reason": "The current OCA parish directory does not publish a Colombian body.",
+      "sources": [
+        "https://www.oca.org/parishes"
+      ]
+    },
+    {
+      "name": "Oriental Orthodox and Eastern Catholic bodies",
+      "reason": "These bodies are outside the Eastern Orthodox directory scope.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-meksikoy/"
+      ]
+    },
+    {
+      "name": "Independent bodies using Orthodox language",
+      "reason": "No body without a current competent canonical source was published.",
+      "sources": [
+        "https://www.iglesiaortodoxaserbiasca.org/diocesis"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Metropolis of Mexico",
+      "result": "12 current bodies published",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-meksikoy/"
+      ]
+    },
+    {
+      "jurisdiction": "Serbian Orthodox Eparchy of Buenos Aires, South and Central America",
+      "result": "2 current bodies published",
+      "sources": [
+        "https://www.iglesiaortodoxaserbiasca.org/diocesis",
+        "https://www.iglesiaortodoxaserbiasca.org/_files/ugd/e8757a_bcd3fd85dc81441196589a1b3065f8bd.pdf"
+      ]
+    },
+    {
+      "jurisdiction": "Romanian Orthodox Metropolia of the Americas",
+      "result": "3 current bodies published and 1 proposed Cali mission held",
+      "sources": [
+        "https://iglesiaortodoxarumana.org/colombia/",
+        "https://mitropolia.us/index.php/en/2068-romanian-orthodoxy-takes-root-in-latin-america-50-new-faithful-received-into-the-church-between-pascha-and-pentecost"
+      ]
+    },
+    {
+      "jurisdiction": "Moscow Patriarchate, Diocese of Argentina and South America",
+      "result": "1 current body published and 1 older Cali lead held",
+      "sources": [
+        "https://southamerica.cerkov.ru/xramy-eparxii/",
+        "https://decanatoamericacentral.blogspot.com/p/parroquias.html"
+      ]
+    },
+    {
+      "jurisdiction": "Russian Orthodox Church Outside Russia",
+      "result": "1 current mission published",
+      "sources": [
+        "https://directory.synod.com/listing/601/mision-de-las-santas-mirroforas/"
+      ]
+    },
+    {
+      "jurisdiction": "Ukrainian, Bulgarian, Georgian, and other canonical structures",
+      "result": "No current Colombian worship body found in the competent directories reviewed",
+      "sources": [
+        "https://www.uocofusa.org/directories.html",
+        "https://bg-patriarshia.bg/"
+      ]
+    }
+  ]
+}

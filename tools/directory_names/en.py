@@ -1350,6 +1350,13 @@ from directory_chile import (
 NAMES.update(_CHILE_NAMES)
 del _CHILE_NAMES
 
+from directory_colombia import (
+    ENGLISH_NAMES as _COLOMBIA_NAMES,
+    ENGLISH_SEATS as _COLOMBIA_SEATS,
+)
+NAMES.update(_COLOMBIA_NAMES)
+del _COLOMBIA_NAMES
+
 from directory_south_sudan import (
     ENGLISH_NAMES as _SOUTH_SUDAN_NAMES,
     ENGLISH_SEATS as _SOUTH_SUDAN_SEATS,
@@ -2973,6 +2980,8 @@ SEATS.update(_SUDAN_SEATS)
 del _SUDAN_SEATS
 SEATS.update(_CHILE_SEATS)
 del _CHILE_SEATS
+SEATS.update(_COLOMBIA_SEATS)
+del _COLOMBIA_SEATS
 SEATS.update(_SOUTH_SUDAN_SEATS)
 del _SOUTH_SUDAN_SEATS
 SEATS.update(_CONGO_BRAZZAVILLE_SEATS)
