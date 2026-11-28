@@ -1,0 +1,514 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "LA",
+  "checked": "2026-11-28",
+  "rows_by_parent": {
+    "oca-romanian": [
+      {
+        "id": "us-la-oca-romanian-baton-rouge-three-hierarchs",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Three Hierarchs Mission",
+        "local": "Three Hierarchs Mission",
+        "dedication": "Three Holy Hierarchs",
+        "seat": "Baton Rouge",
+        "address": ["8833 Goodwood Blvd, Baton Rouge, LA 70806"],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/LA",
+          "https://www.oca.org/parishes/oca-ro-btrthm",
+          "https://roea.org/parish-directory/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "danielghica2002@yahoo.com",
+          "chancery@roea.org",
+          "fstoleru@yahoo.com"
+        ],
+        "phones": ["772-217-0051", "517-522-4800"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-btrthm",
+          "https://roea.org/parish-directory/",
+          "https://roea.org/clergy/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "oca-south": [
+      {
+        "id": "us-la-oca-baton-rouge-saint-matthew",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Matthew the Apostle Mission",
+        "local": "St. Matthew the Apostle Mission",
+        "dedication": "St. Matthew the Apostle",
+        "seat": "Baton Rouge",
+        "address": ["411 Colonial Drive, Baton Rouge, LA 70806"],
+        "country": "US",
+        "site": "https://stmattheworthodox.com/",
+        "services": [
+          "Saturday 5:00 PM: Great Vespers followed by Confessions.",
+          "Sunday 9:45 AM: Third Hour.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.oca.org/parishes/state/LA",
+          "https://www.oca.org/parishes/oca-so-btrsma",
+          "https://stmattheworthodox.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "priest@stmattheworthodox.com",
+          "johnkelbertmcfarland@gmail.com"
+        ],
+        "phones": ["225-244-6027", "918-814-2460"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-btrsma",
+          "https://stmattheworthodox.com/contact",
+          "https://www.oca.org/clergy/John-McFarland/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-la-oca-houma-saint-barnabas",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Mission Station",
+        "name": "St. Barnabas Mission Station",
+        "local": "St. Barnabas Mission Station",
+        "dedication": "St. Barnabas the Apostle",
+        "seat": "Houma",
+        "address": ["2349 Coteau Rd, Houma, LA 70364"],
+        "country": "US",
+        "site": "https://stbarnabashouma.org/",
+        "services": [
+          "Weekly Reader's Vespers, or full Vespers when a priest visits; see the current mission calendar for the time."
+        ],
+        "sources": [
+          "https://www.oca.org/parishes/state/LA",
+          "https://www.oca.org/parishes/oca-so-hmasbm",
+          "https://stbarnabashouma.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "info@stbarnabashouma.org",
+          "Mississippi.river.dean@dosoca.org"
+        ],
+        "phones": ["985-257-2852", "318-455-4219"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-hmasbm",
+          "https://stbarnabashouma.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-la-oca-shreveport-nativity-lord",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Nativity of the Lord Church",
+        "local": "Nativity of the Lord Church",
+        "dedication": "Nativity of the Lord",
+        "seat": "Shreveport",
+        "address": ["2155 Southern Loop Rd, Shreveport, LA 71106-8319"],
+        "country": "US",
+        "site": "https://holynativityshreveport.com/",
+        "services": [
+          "Wednesday 5:30 PM: Vespers.",
+          "Saturday 5:00 PM: Great Vespers.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.oca.org/parishes/state/LA",
+          "https://www.oca.org/parishes/oca-so-bosocx",
+          "https://holynativityshreveport.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frjasonfoster@gmail.com",
+          "fatherjohn@holynativityshreveport.com",
+          "djcory04@gmail.com"
+        ],
+        "phones": ["318-455-4219", "417-274-8552", "318-272-1612"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-bosocx",
+          "https://orthodoxchristians.org/contact",
+          "https://www.oca.org/clergy/James-Cory/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ep-atlanta": [
+      {
+        "id": "us-la-goarch-new-orleans-holy-trinity-cathedral",
+        "parent": "ep-atlanta",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Holy Trinity Cathedral",
+        "local": "Holy Trinity Greek Orthodox Cathedral",
+        "dedication": "Holy Trinity",
+        "seat": "New Orleans",
+        "address": ["1200 Allen Toussaint Boulevard, New Orleans, LA 70122-1337"],
+        "country": "US",
+        "site": "https://holytrinitycathedral.org/",
+        "services": [
+          "Saturday 5:00 PM: Great Vespers.",
+          "Sunday 8:15 AM: Matins.",
+          "Sunday 9:45 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=23",
+          "https://holytrinitycathedral.org/",
+          "https://holytrinitycathedral.org/services.html"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "priest@holytrinitycathedral.org",
+          "secretary@holytrinitycathedral.org",
+          "festival@holytrinitycathedral.org"
+        ],
+        "phones": ["504-282-0259"],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=23",
+          "https://holytrinitycathedral.org/contact.html"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-la-goarch-baton-rouge-holy-trinity",
+        "parent": "ep-atlanta",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Greek Orthodox Church",
+        "dedication": "Holy Trinity",
+        "seat": "Baton Rouge",
+        "address": ["2510 N. Stevendale Road, Baton Rouge, LA 70819"],
+        "country": "US",
+        "site": "https://www.holytrinitygreekorthodoxchurchbatonrouge.org/",
+        "services": ["Sunday 10:00 AM: Divine Liturgy."],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=23",
+          "https://www.holytrinitygreekorthodoxchurchbatonrouge.org/",
+          "https://www.holytrinitygreekorthodoxchurchbatonrouge.org/schedule.html"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["fr.anthonymonteleone@yahoo.com"],
+        "phones": ["225-384-0571"],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=23",
+          "https://www.holytrinitygreekorthodoxchurchbatonrouge.org/",
+          "https://goa-yearbook.s3.amazonaws.com/2023-directory.pdf"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-la-goarch-monroe-saints-constantine-helen",
+        "parent": "ep-atlanta",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Sts. Constantine and Helen Church",
+        "local": "Saints Constantin and Helen Greek Orthodox Church",
+        "dedication": "Sts. Constantine and Helen",
+        "seat": "Monroe",
+        "address": ["2011 Forsythe Avenue, Monroe, LA 71201-3608"],
+        "country": "US",
+        "site": "https://www.constantine-helen.org/",
+        "services": [
+          "Tuesday through Saturday 5:45 PM: Vespers unless otherwise announced.",
+          "Sunday 9:15 AM: Orthros.",
+          "Sunday 10:30 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=23",
+          "https://www.constantine-helen.org/",
+          "https://www.constantine-helen.org/?page_id=26"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["freudokimos@aol.com", "bogdan.strimbu@gmail.com"],
+        "phones": ["318-331-5571", "318-325-1764"],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=23",
+          "https://www.constantine-helen.org/?page_id=156",
+          "https://www.constantine-helen.org/?page_id=26"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ep-denver": [
+      {
+        "id": "us-la-goarch-shreveport-saint-george",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Greek Orthodox Church",
+        "dedication": "St. George",
+        "seat": "Shreveport",
+        "address": ["1719 Creswell Avenue, Shreveport, LA 71101-4725"],
+        "country": "US",
+        "site": "https://www.gosaintgeorge.org/",
+        "services": [
+          "Sunday 9:00 AM: Matins.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=23",
+          "https://www.denver.goarch.org/louisiana-parish",
+          "https://www.gosaintgeorge.org/about-us/worship"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["father.ioannis@gmail.com"],
+        "phones": ["318-222-5225"],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=23",
+          "https://www.gosaintgeorge.org/contact"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-la-goarch-ruston-holy-trinity",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Holy Trinity Chapel",
+        "local": "Holy Trinity Greek Orthodox Chapel of Ruston",
+        "dedication": "Holy Trinity",
+        "seat": "Ruston",
+        "address": ["2508 Kavanaugh Road, Ruston, LA 71270"],
+        "country": "US",
+        "site": "https://holytrinityruston.org/",
+        "sources": [
+          "https://www.denver.goarch.org/louisiana-parish",
+          "https://holytrinityruston.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": ["318-251-2549"],
+        "contact_sources": [
+          "https://www.denver.goarch.org/louisiana-parish",
+          "https://holytrinityruston.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "antiochian-na": [
+      {
+        "id": "us-la-antiochian-lafayette-archangel-gabriel",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Archangel Gabriel Antiochian Orthodox Church",
+        "local": "Archangel Gabriel Antiochian Orthodox Church",
+        "dedication": "Archangel Gabriel",
+        "seat": "Lafayette",
+        "address": ["1237 Eraste Landry Road, Lafayette, LA 70506-3045"],
+        "country": "US",
+        "site": "https://stgabriellafayette.org/",
+        "services": ["Sunday 10:00 AM: Divine Liturgy."],
+        "sources": [
+          "https://domse.org/domse-parishes/",
+          "https://www.antiochian.us/parishes",
+          "https://stgabriellafayette.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "archangelgabrielorthodoxchurch@gmail.com",
+          "arthurwhite1453@gmail.com"
+        ],
+        "phones": ["337-232-9808"],
+        "contact_sources": [
+          "https://domse.org/domse-parishes/",
+          "https://www.antiochian.us/parishes",
+          "https://stgabriellafayette.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-la-antiochian-metairie-saint-basil",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Basil Antiochian Orthodox Church",
+        "local": "St. Basil Antiochian Orthodox Church",
+        "dedication": "St. Basil the Great",
+        "seat": "Metairie",
+        "address": ["3916 Hudson St, Metairie, LA 70006-2808"],
+        "country": "US",
+        "site": "https://stbasilneworleans.org/",
+        "services": [
+          "Saturday 5:00 PM: Vespers.",
+          "Sunday 8:30 AM: Orthros.",
+          "Sunday 9:30 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://domse.org/domse-parishes/",
+          "https://www.antiochian.us/parishes",
+          "https://stbasilneworleans.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["sbno@att.net"],
+        "phones": ["504-888-8114"],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stbasilneworleans.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-la-antiochian-mandeville-northshore",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Mission Station",
+        "name": "St. Basil Northshore Mission",
+        "local": "St. Basil Northshore Mission",
+        "dedication": "St. Basil the Great",
+        "seat": "Mandeville",
+        "address": ["4499 Sharp Rd, Mandeville, LA 70471"],
+        "country": "US",
+        "services": ["Divine Liturgy on announced Saturdays at 10:00 AM."],
+        "sources": [
+          "https://stbasilneworleans.org/northshore.html",
+          "https://stbasilneworleans.org/",
+          "https://domse.org/domse-parishes/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["sbno@att.net"],
+        "phones": ["504-888-8114"],
+        "contact_sources": [
+          "https://stbasilneworleans.org/northshore.html",
+          "https://stbasilneworleans.org/",
+          "https://www.antiochian.us/parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-la-antiochian-westlake-saint-john-divine",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Divine Orthodox Christian Church",
+        "local": "St. John the Divine Orthodox Christian Church",
+        "dedication": "St. John the Divine",
+        "seat": "Westlake",
+        "address": ["2414 Westwood Rd, Westlake, LA 70669"],
+        "country": "US",
+        "site": "https://stjohnlakecharles.com/",
+        "services": [
+          "Sunday 9:00 AM: Orthros.",
+          "Sunday 10:00 AM: Typika.",
+          "Wednesday 6:00 PM: Vespers.",
+          "Divine Liturgy on announced Saturdays when a priest visits."
+        ],
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stjohnlakecharles.com/",
+          "https://stmichaeltx.org/clergy-staff/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "stjohnthedivineoc@gmail.com",
+          "fathermichael@prodigy.net"
+        ],
+        "phones": ["337-474-2004", "337-517-2270"],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stjohnlakecharles.com/",
+          "https://stmichaeltx.org/clergy-staff/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-la-antiochian-shreveport-saint-nicholas",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Orthodox Church",
+        "local": "St. Nicholas Orthodox Church",
+        "dedication": "St. Nicholas",
+        "seat": "Shreveport",
+        "address": ["9100 Youree Drive, Shreveport, LA 71115-3607"],
+        "country": "US",
+        "site": "https://www.stnicholasorthodox.org/",
+        "services": [
+          "Saturday 5:00 PM: Ninth Hour and Great Vespers.",
+          "Sunday 8:45 AM: Orthros.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stnicholasorthodox.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frdanielb@gmail.com"],
+        "phones": ["318-797-2226"],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stnicholasorthodox.org/contact"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ru-mid-america-rocor": [
+      {
+        "id": "us-la-rocor-new-roads-saint-john-theologian",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. John the Theologian Orthodox Mission",
+        "local": "St. John the Theologian Orthodox Mission",
+        "dedication": "St. John the Theologian",
+        "seat": "New Roads",
+        "address": ["155 E. Main Street, New Roads, LA 70760"],
+        "country": "US",
+        "site": "https://saintjohnmission.com/",
+        "services": [
+          "Saturday 5:00 PM: Great Vespers.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://directory.synod.com/listing/384/st-john-the-theologian-orthodox-mission/",
+          "https://www.chicagodiocese.org/parishes?sortby=state",
+          "https://saintjohnmission.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["sjomchurch@gmail.com", "stephenmz@yahoo.com"],
+        "phones": ["719-338-3837", "225-721-2323"],
+        "contact_sources": [
+          "https://saintjohnmission.com/contact",
+          "https://saintjohnmission.com/administration",
+          "https://directory.synod.com/listing/384/st-john-the-theologian-orthodox-mission/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ru-eastern-america-rocor": [
+      {
+        "id": "us-la-rocor-bush-our-lady-saint-john-monastery",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Monastery of Our Lady and Holy Forerunner and Baptist John",
+        "local": "Monastery of Our Lady and Holy Forerunner and Baptist John",
+        "dedication": "Our Lady and St. John the Forerunner and Baptist",
+        "seat": "Bush",
+        "address": ["77370 Pete Richardson Rd, Bush, LA 70431"],
+        "country": "US",
+        "sources": [
+          "https://www.rocor-wr.org/parishes",
+          "https://directory.synod.com/clergy"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frjohnv2000@yahoo.com"],
+        "phones": ["985-886-5512", "985-290-1860"],
+        "contact_sources": [
+          "https://www.rocor-wr.org/parishes",
+          "https://directory.synod.com/clergy"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ]
+  }
+}

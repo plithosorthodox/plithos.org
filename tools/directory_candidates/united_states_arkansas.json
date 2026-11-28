@@ -1,0 +1,316 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "AR",
+  "checked": "2026-11-28",
+  "scope": "Current canonical Orthodox worship bodies in Arkansas",
+  "published_summary": {
+    "oca-south": 2,
+    "ep-detroit": 1,
+    "antiochian-na": 2,
+    "ru-mid-america-rocor": 2,
+    "uoc-usa": 1,
+    "serbian-midwestern": 2,
+    "worship_bodies": 10
+  },
+  "type_summary": {
+    "Church": 8,
+    "Mission": 2
+  },
+  "contact_summary": {
+    "with_body_site": 7,
+    "with_email": 10,
+    "with_phone": 10,
+    "with_any_contact": 10
+  },
+  "held_summary": {
+    "held_bodies": 3,
+    "stale_or_closed": 2,
+    "jurisdiction_transition": 1
+  },
+  "assembly_comparison": {
+    "dated_listings": 7,
+    "current_matches": 5,
+    "held_stale_or_unconfirmed": 2,
+    "current_bodies_omitted": 5,
+    "sources": [
+      "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=4"
+    ]
+  },
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-south",
+      "current_count": 2,
+      "published_count": 2,
+      "result": "Two current OCA Diocese of the South bodies.",
+      "sources": ["https://www.oca.org/parishes/state/AR"]
+    },
+    {
+      "parent": "ep-detroit",
+      "current_count": 1,
+      "published_count": 1,
+      "result": "One current Metropolis of Detroit body. A second central-directory entry in Hot Springs is held because the competent metropolis roster omits it and the church building has been sold.",
+      "sources": [
+        "https://www.detroit.goarch.org/about/parishes",
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=4",
+        "https://encyclopediaofarkansas.net/entries/eastern-orthodoxy-20259/"
+      ]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 2,
+      "published_count": 2,
+      "result": "Two current Diocese of Miami and the Southeast bodies. The dated Assembly entry for SS. Peter and Paul is absent from the current official roster.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://encyclopediaofarkansas.net/entries/eastern-orthodoxy-20259/"
+      ]
+    },
+    {
+      "parent": "ru-mid-america-rocor",
+      "current_count": 3,
+      "published_count": 2,
+      "result": "The current diocesan roster names three Arkansas bodies. Two remain current for publication; All Saints of America is held during its documented closure and jurisdiction-transfer process.",
+      "sources": [
+        "https://chicagodiocese.org/directory.html",
+        "https://allsaintsofamerica.com/newsletter",
+        "https://newgracanica.org/parishes/"
+      ]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 1,
+      "published_count": 1,
+      "result": "One current Ukrainian Orthodox Church of the USA mission.",
+      "sources": ["https://www.uocofusa.org/directories_parishes"]
+    },
+    {
+      "parent": "serbian-midwestern",
+      "current_count": 2,
+      "published_count": 2,
+      "result": "Two current New Gracanica and Midwestern America bodies.",
+      "sources": [
+        "https://newgracanica.org/parishes/",
+        "https://newgracanica.org/news/his-grace-bishop-serafim-vicar-to-his-eminence-metropolitan-longin-visit-to-texas-deanery-august-15-august-30-2026/"
+      ]
+    },
+    {
+      "parent": "oca-romanian",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arkansas Romanian Episcopate body on the current OCA state roster.",
+      "sources": ["https://www.oca.org/parishes/state/AR"]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arkansas body on the current diocesan roster.",
+      "sources": ["https://www.acrod.org/directories/search/parishes"]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arkansas body in the Eastern American Diocese.",
+      "sources": ["https://www.easterndiocese.org/parishlistings"]
+    },
+    {
+      "parent": "serbian-western",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arkansas body in the Western American Diocese.",
+      "sources": ["https://serborth.org/parishes?sortby=jurisdiction"]
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arkansas body in the Eastern American Diocese. Current Arkansas ROCOR bodies belong to the Diocese of Chicago and Mid-America.",
+      "sources": ["https://eadiocese.org/churches?ds_state=AR"]
+    },
+    {
+      "parent": "ru-western-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arkansas body in the Western American Diocese. Current Arkansas ROCOR bodies belong to the Diocese of Chicago and Mid-America.",
+      "sources": ["https://directory.synod.com/churches"]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arkansas body on the current Patriarchal Parishes roster.",
+      "sources": ["https://mospatusa.com/parishdirectory.html"]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arkansas body on the current Romanian Metropolia roster.",
+      "sources": ["https://www.mitropolia.us/index.php/en/structure/parish-directory"]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arkansas body on the current Bulgarian Diocese roster.",
+      "sources": ["https://www.bulgariandiocese.org/parishdirectory"]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arkansas body on the current Macedonian Diocese roster.",
+      "sources": ["https://www.m-p-c.org/?page_id=164"]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arkansas body on the current Georgian Diocese roster.",
+      "sources": ["https://www.eklesia.us/georgian-orthodox-churches/"]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arkansas body on the current OCU roster.",
+      "sources": ["https://uockp.net/parishes"]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arkansas body on the current Albanian Archdiocese roster.",
+      "sources": ["https://albanianarchdiocese.org/parishes"]
+    },
+    {
+      "parent": "ep-slavic-vicariate",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arkansas body on the current Slavic Vicariate roster.",
+      "sources": ["https://www.goarch.org/-/vicariate-slavic-tradition"]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arkansas body on the current Palestinian-Jordanian Vicariate roster.",
+      "sources": ["https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities"]
+    },
+    {
+      "parent": "ep-mon-st-irene",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arkansas dependency on the current monastery roster.",
+      "sources": ["https://www.stirene.org/dependencies---iotaepsilonrho940-muepsilontau972chiiotaalpha.html"]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "ar-de-queen-all-saints-transition",
+      "name": "All Saints of America Orthodox Church",
+      "seat": "De Queen",
+      "status": "hold",
+      "reason": "The current ROCOR roster still names the parish, but its March 2026 parish newsletter says the parish is coming to a close, services are reduced, and transfer of the property to a Serbian women's monastery is pending. No completed transfer or current Serbian roster entry was found.",
+      "sources": [
+        "https://chicagodiocese.org/directory.html",
+        "https://allsaintsofamerica.com/newsletter",
+        "https://newgracanica.org/parishes/"
+      ]
+    },
+    {
+      "candidate_id": "ar-hot-springs-saints-peter-paul",
+      "name": "SS. Peter and Paul Mission",
+      "seat": "Hot Springs",
+      "status": "hold",
+      "reason": "The dated Assembly directory names this mission, but it is absent from the current Antiochian roster. A current state history identifies Holy Trinity and St. Nicholas as Arkansas's two Antiochian parishes.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=4",
+        "https://www.antiochian.us/parishes",
+        "https://encyclopediaofarkansas.net/entries/eastern-orthodoxy-20259/"
+      ]
+    },
+    {
+      "candidate_id": "ar-hot-springs-zoodochos-peghe",
+      "name": "Zoodochos Peghe Church",
+      "seat": "Hot Springs",
+      "status": "hold",
+      "reason": "The central GOARCH state query still lists this body, but the current Metropolis of Detroit roster omits it and the church building has been sold and is no longer used as an Orthodox church.",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=4",
+        "https://www.detroit.goarch.org/about/parishes",
+        "https://encyclopediaofarkansas.net/entries/eastern-orthodoxy-20259/"
+      ]
+    }
+  ],
+  "reconciliations": [
+    {
+      "row_id": "us-ar-oca-fort-smith-saints-george-alexandra",
+      "decision": "Use the current OCA rank of Church rather than the dated Assembly rank of Mission.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-so-fsmsga",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=4"
+      ]
+    },
+    {
+      "row_id": "us-ar-rocor-north-little-rock-seeker-lost",
+      "decision": "Use the current diocesan and body-site location at 3 E. 56th Pl. rather than the dated Assembly address on John F. Kennedy Boulevard.",
+      "sources": [
+        "https://chicagodiocese.org/directory.html",
+        "https://www.seekerofthelost.org/contact",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=4"
+      ]
+    },
+    {
+      "row_id": "us-ar-antiochian-springdale-saint-nicholas",
+      "decision": "Use the current body-site contact details and current pastor-facing addresses rather than older official API and dated Assembly contacts.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.stnicholasar.org/contact-information/",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=4"
+      ]
+    }
+  ],
+  "contact_exclusions": [
+    {
+      "row_id": "us-ar-antiochian-springdale-saint-nicholas",
+      "value": "FatherJohn@StNicholasAR.org",
+      "reason": "The official API retains this older clergy-linked address, while the current body site names a different pastor and publishes current general contacts.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.stnicholasar.org/contact-information/"
+      ]
+    },
+    {
+      "row_id": "us-ar-antiochian-springdale-saint-nicholas",
+      "value": "479-871-0559",
+      "reason": "The official API retains this older clergy-linked phone, while the current body site publishes 479-379-6220.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.stnicholasar.org/"
+      ]
+    },
+    {
+      "row_id": "us-ar-antiochian-springdale-saint-nicholas",
+      "value": "479-751-1830",
+      "reason": "The dated Assembly phone is not asserted by the current body site.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=4",
+        "https://www.stnicholasar.org/"
+      ]
+    }
+  ],
+  "site_exclusions": [
+    {
+      "candidate_id": "ar-de-queen-all-saints-transition",
+      "url": "https://www.allsaintsofamerica.com/",
+      "reason": "The current diocesan roster names this former body site, but DNS did not produce a live page on 2026-11-28 and the body remains held during its closure and jurisdiction-transfer process.",
+      "sources": [
+        "https://chicagodiocese.org/directory.html",
+        "https://allsaintsofamerica.com/newsletter"
+      ]
+    }
+  ]
+}

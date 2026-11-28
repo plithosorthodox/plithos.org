@@ -1,0 +1,328 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "LA",
+  "checked": "2026-11-28",
+  "scope": "Current canonical Orthodox worship bodies in Louisiana",
+  "published_summary": {
+    "oca-romanian": 1,
+    "oca-south": 3,
+    "ep-atlanta": 3,
+    "ep-denver": 2,
+    "antiochian-na": 5,
+    "ru-mid-america-rocor": 1,
+    "ru-eastern-america-rocor": 1,
+    "worship_bodies": 16
+  },
+  "type_summary": {
+    "Mission": 3,
+    "Mission Station": 2,
+    "Church": 8,
+    "Cathedral": 1,
+    "Chapel": 1,
+    "Monastery": 1
+  },
+  "contact_summary": {
+    "with_body_site": 13,
+    "with_email": 15,
+    "with_phone": 16,
+    "with_any_contact": 16
+  },
+  "held_summary": {
+    "held_bodies": 1,
+    "inactive_or_closed": 1,
+    "excluded_noncanonical": 1
+  },
+  "assembly_comparison": {
+    "dated_listings": 8,
+    "current_matches": 8,
+    "held_stale_or_unconfirmed": 0,
+    "current_bodies_omitted": 8,
+    "sources": [
+      "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=23"
+    ]
+  },
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-romanian",
+      "current_count": 1,
+      "result": "One active Romanian Episcopate mission on the current OCA and Episcopate rosters.",
+      "sources": [
+        "https://www.oca.org/parishes/state/LA",
+        "https://roea.org/parish-directory/"
+      ]
+    },
+    {
+      "parent": "oca-south",
+      "current_count": 3,
+      "result": "Three active Diocese of the South bodies. The same state roster also carries one mission explicitly marked inactive, which is held below.",
+      "sources": ["https://www.oca.org/parishes/state/LA"]
+    },
+    {
+      "parent": "ep-atlanta",
+      "current_count": 3,
+      "result": "Three current Metropolis of Atlanta bodies.",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=23"
+      ]
+    },
+    {
+      "parent": "ep-denver",
+      "current_count": 2,
+      "result": "One current church and its current dependent chapel on the Metropolis of Denver roster.",
+      "sources": ["https://www.denver.goarch.org/louisiana-parish"]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 5,
+      "result": "Four current archdiocesan parishes and one current dependent mission station. Two parishes belong to the Diocese of Wichita and Mid-America and are therefore absent from the regional DOMSE list.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://domse.org/domse-parishes/",
+        "https://stbasilneworleans.org/northshore.html"
+      ]
+    },
+    {
+      "parent": "ru-mid-america-rocor",
+      "current_count": 1,
+      "result": "One current Diocese of Mid-America mission.",
+      "sources": [
+        "https://www.chicagodiocese.org/parishes?sortby=state",
+        "https://directory.synod.com/listing/384/st-john-the-theologian-orthodox-mission/"
+      ]
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "current_count": 1,
+      "result": "One current Western Rite monastery assigned to the Eastern American Diocese.",
+      "sources": [
+        "https://www.rocor-wr.org/parishes",
+        "https://directory.synod.com/clergy"
+      ]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 0,
+      "result": "No Louisiana body on the current diocesan roster.",
+      "sources": ["https://www.acrod.org/directories/search/parishes"]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 0,
+      "result": "No Louisiana body on the current Eastern American Diocese roster.",
+      "sources": ["https://www.easterndiocese.org/parishlistings"]
+    },
+    {
+      "parent": "serbian-midwestern",
+      "current_count": 0,
+      "result": "No Louisiana body on the current Midwestern Diocese roster.",
+      "sources": ["https://newgracanica.org/parishes/"]
+    },
+    {
+      "parent": "serbian-western",
+      "current_count": 0,
+      "result": "No Louisiana body on the current Western American Diocese roster.",
+      "sources": ["https://serborth.org/parishes?sortby=jurisdiction"]
+    },
+    {
+      "parent": "ru-western-america-rocor",
+      "current_count": 0,
+      "result": "No Louisiana body in the Western American Diocese. Current Louisiana ROCOR bodies belong to the Eastern American and Mid-America dioceses.",
+      "sources": ["https://directory.synod.com/churches"]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 0,
+      "result": "No Louisiana body on the current UOC of the USA roster.",
+      "sources": ["https://uocofusa.org/directories_parishes"]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 0,
+      "result": "No Louisiana body on the current Patriarchal Parishes roster.",
+      "sources": ["https://mospatusa.com/parishdirectory.html"]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 0,
+      "result": "No Louisiana body on the current Romanian Metropolia roster. The Baton Rouge mission belongs to the OCA Romanian Episcopate instead.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory",
+        "https://roea.org/parish-directory/"
+      ]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 0,
+      "result": "No Louisiana body on the current Bulgarian Diocese roster.",
+      "sources": ["https://www.bulgariandiocese.org/parishdirectory"]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 0,
+      "result": "No Louisiana body on the current Macedonian Diocese roster.",
+      "sources": ["https://www.m-p-c.org/?page_id=164"]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "result": "No Louisiana body on the current Georgian Diocese roster.",
+      "sources": ["https://www.eklesia.us/georgian-orthodox-churches/"]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 0,
+      "result": "No Louisiana body on the current OCU roster.",
+      "sources": ["https://uockp.net/parishes"]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "result": "No Louisiana body on the current Albanian Archdiocese roster.",
+      "sources": ["https://albanianarchdiocese.org/parishes"]
+    },
+    {
+      "parent": "ep-slavic-vicariate",
+      "current_count": 0,
+      "result": "No Louisiana body on the current Slavic Vicariate roster.",
+      "sources": ["https://www.goarch.org/-/vicariate-slavic-tradition"]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 0,
+      "result": "No Louisiana body on the current Palestinian-Jordanian Vicariate roster.",
+      "sources": [
+        "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities"
+      ]
+    },
+    {
+      "parent": "ep-mon-st-irene",
+      "current_count": 0,
+      "result": "No Louisiana dependency on the current monastery roster.",
+      "sources": [
+        "https://www.stirene.org/dependencies---iotaepsilonrho940-muepsilontau972chiiotaalpha.html"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "la-new-orleans-saint-andrew-crete",
+      "name": "St. Andrew of Crete Mission",
+      "seat": "New Orleans",
+      "status": "hold",
+      "reason": "The current OCA state roster still displays the mission, but its detail page explicitly marks it inactive and says services are suspended. It is not a current worship body.",
+      "sources": [
+        "https://www.oca.org/parishes/state/LA",
+        "https://www.oca.org/parishes/oca-so-neosac"
+      ]
+    },
+    {
+      "candidate_id": "la-covington-saint-peter-aleut",
+      "name": "St. Peter the Aleut Orthodox Church",
+      "seat": "Covington",
+      "status": "exclude",
+      "reason": "The body belongs to the Holy Orthodox Church in North America, which is absent from the Assembly's list of canonical United States jurisdictions. It is outside this directory's canonical scope.",
+      "sources": [
+        "https://hotca.org/directory",
+        "https://www.assemblyofbishops.org/directories/jurisdictions"
+      ]
+    }
+  ],
+  "reconciliations": [
+    {
+      "row_id": "us-la-oca-romanian-baton-rouge-three-hierarchs",
+      "decision": "Publish the current OCA service location at 8833 Goodwood Boulevard. The Episcopate's PO box remains a mailing address, not a second worship site.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-ro-btrthm",
+        "https://roea.org/parish-directory/"
+      ]
+    },
+    {
+      "row_id": "us-la-oca-baton-rouge-saint-matthew",
+      "decision": "Use the current OCA and body-site Colonial Drive address rather than the dated Assembly Coursey Boulevard address.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-so-btrsma",
+        "https://stmattheworthodox.com/",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=23"
+      ]
+    },
+    {
+      "row_id": "us-la-oca-shreveport-nativity-lord",
+      "decision": "Use the current OCA parish title and Shreveport address. The mission was elevated to parish status in December 2023; the dated Assembly title and Bossier City label are historical.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-so-bosocx",
+        "https://www.oca.org/files/PDF/NEWS/2024/STAT677-December-2023.pdf",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=23"
+      ]
+    },
+    {
+      "row_id": "us-la-goarch-new-orleans-holy-trinity-cathedral",
+      "decision": "Use Allen Toussaint Boulevard from the current archdiocesan roster. Older sources use the street's former Robert E. Lee Boulevard name.",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=23",
+        "https://holytrinitycathedral.org/contact.html"
+      ]
+    },
+    {
+      "row_id": "us-la-antiochian-metairie-saint-basil",
+      "decision": "Use 3916 Hudson Street from the current body site, national archdiocesan roster, and dated Assembly list. The regional DOMSE roster omits the leading 3 and prints 916 Hudson Street.",
+      "sources": [
+        "https://stbasilneworleans.org/",
+        "https://www.antiochian.us/parishes",
+        "https://domse.org/domse-parishes/"
+      ]
+    },
+    {
+      "row_id": "us-la-antiochian-westlake-saint-john-divine",
+      "decision": "Use the new Westlake worship address published by the current body site. The national archdiocesan and dated Assembly records retain earlier Lake Charles addresses.",
+      "sources": [
+        "https://stjohnlakecharles.com/",
+        "https://www.antiochian.us/parishes",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=23"
+      ]
+    },
+    {
+      "row_id": "us-la-rocor-new-roads-saint-john-theologian",
+      "decision": "Use the current New Roads storefront as the worship address. St. Francisville remains the mission's mailing city and older worship location, not a second mission.",
+      "sources": [
+        "https://directory.synod.com/listing/384/st-john-the-theologian-orthodox-mission/",
+        "https://saintjohnmission.com/contact"
+      ]
+    },
+    {
+      "row_id": "us-la-rocor-bush-our-lady-saint-john-monastery",
+      "decision": "Publish the current Western Rite monastery name. The dated Assembly name St. Nicholas of Myra refers to the same address and phone. The roster's parenthetical reference to the Convent of St. Mary Magdalene does not create a second Louisiana body; the current convent roster places that convent in Mississippi.",
+      "sources": [
+        "https://www.rocor-wr.org/parishes",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=23",
+        "https://directory.synod.com/clergy"
+      ]
+    }
+  ],
+  "contact_exclusions": [
+    {
+      "row_id": "us-la-oca-baton-rouge-saint-matthew",
+      "value": "318-465-2734",
+      "reason": "The number is wrapped in a DO NOT PUBLISH comment on the current OCA parish page and is therefore not republished.",
+      "sources": ["https://www.oca.org/parishes/oca-so-btrsma"]
+    },
+    {
+      "row_id": "us-la-goarch-new-orleans-holy-trinity-cathedral",
+      "value": "httaskforce@gmail.com",
+      "reason": "Embedded Google Calendar owner identifier, not a reader-facing cathedral contact.",
+      "sources": ["https://holytrinitycathedral.org/"]
+    },
+    {
+      "row_id": "us-la-goarch-baton-rouge-holy-trinity",
+      "value": "information@holytriniygreekorthodoxchurchbatonrouge.org",
+      "reason": "The current page publishes this address with a misspelled, nonexistent domain. It is not silently corrected or republished.",
+      "sources": ["https://www.holytrinitygreekorthodoxchurchbatonrouge.org/"]
+    },
+    {
+      "row_id": "us-la-goarch-ruston-holy-trinity",
+      "value": "impallari@gmail.com",
+      "reason": "Font copyright contact embedded in page CSS, not a chapel contact.",
+      "sources": ["https://holytrinityruston.org/"]
+    }
+  ]
+}

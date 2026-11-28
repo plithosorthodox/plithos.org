@@ -1,0 +1,337 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "AR",
+  "checked": "2026-11-28",
+  "rows_by_parent": {
+    "oca-south": [
+      {
+        "id": "us-ar-oca-fort-smith-saints-george-alexandra",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "SS. George and Alexandra Church",
+        "local": "SS. George and Alexandra Church",
+        "dedication": "SS. George and Alexandra",
+        "seat": "Fort Smith",
+        "address": ["7500 Mahogany Ave, Fort Smith, AR 72916"],
+        "country": "US",
+        "site": "https://fortsmithorthodox.org/",
+        "services": [
+          "Saturday 6:00 PM: Vespers.",
+          "Sunday 9:00 AM: Hours.",
+          "Sunday 9:30 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.oca.org/parishes/state/AR",
+          "https://www.oca.org/parishes/oca-so-fsmsga",
+          "https://fortsmithorthodox.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "arizonitisa@gmail.com",
+          "christopher.pinkston@yahoo.com",
+          "priest@fortsmithorthodox.org",
+          "parishcouncil@fortsmithorthodox.org"
+        ],
+        "phones": ["479-755-3534", "601-310-2256", "479-274-8055"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-fsmsga",
+          "https://fortsmithorthodox.org/contact"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ar-oca-rogers-saint-john-chicago",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John of Chicago Church",
+        "local": "St. John of Chicago Church",
+        "dedication": "St. John of Chicago",
+        "seat": "Rogers",
+        "address": ["1740 S 9th St, Rogers, AR 72756"],
+        "country": "US",
+        "site": "https://www.ocanwa.org/",
+        "services": [
+          "Tuesday 6:00 AM: Matins.",
+          "Wednesday 6:00 PM: Vespers.",
+          "Thursday 8:00 AM: Divine Liturgy.",
+          "Saturday 6:00 PM: Vespers.",
+          "Saturday 7:00 PM: Confessions.",
+          "Sunday 9:30 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.oca.org/parishes/state/AR",
+          "https://www.oca.org/parishes/oca-so-rogsjk",
+          "https://www.ocanwa.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frjohnw@me.com"],
+        "phones": ["479-721-8443"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-rogsjk",
+          "https://www.ocanwa.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ep-detroit": [
+      {
+        "id": "us-ar-goarch-little-rock-annunciation",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Annunciation Church",
+        "local": "Annunciation Greek Orthodox Church",
+        "dedication": "Annunciation of the Theotokos",
+        "seat": "Little Rock",
+        "address": ["1100 Napa Valley Drive, Little Rock, AR 72211-2312"],
+        "country": "US",
+        "site": "https://orthodoxchurch.com/",
+        "services": ["Sunday 9:45 AM: Divine Liturgy."],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=4",
+          "https://www.detroit.goarch.org/about/parishes",
+          "https://orthodoxchurch.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["churchadmin@orthodoxchurch.com"],
+        "phones": ["501-221-5300"],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=4",
+          "https://orthodoxchurch.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "antiochian-na": [
+      {
+        "id": "us-ar-antiochian-little-rock-holy-trinity",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Orthodox Church",
+        "dedication": "Holy Trinity",
+        "seat": "Little Rock",
+        "address": ["1812 Watt St, Little Rock, AR 72227-4004"],
+        "country": "US",
+        "site": "https://www.orthodoxarkansas.com/",
+        "services": [
+          "Saturday 6:00 PM: Great Vespers.",
+          "Sunday 9:00 AM: Orthros.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.orthodoxarkansas.com/",
+          "https://www.orthodoxarkansas.com/about-us/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["trinityorthodox@sbcglobal.net", "josephseraphim@sbcglobal.net"],
+        "phones": ["501-224-3330"],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.orthodoxarkansas.com/contact/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ar-antiochian-springdale-saint-nicholas",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Orthodox Church",
+        "dedication": "St. Nicholas",
+        "seat": "Springdale",
+        "address": ["3171 S 48th Street, Springdale, AR 72762"],
+        "country": "US",
+        "site": "https://www.stnicholasar.org/",
+        "services": [
+          "Wednesday 6:00 PM: Vespers.",
+          "Saturday 5:00 PM: Great Vespers.",
+          "Sunday 9:00 AM: Orthros.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stnicholasar.org/",
+          "https://www.stnicholasar.org/visitor-information/visitors-guide-orthodox/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "info@stnicholasar.org",
+          "saintnicholasar@gmail.com"
+        ],
+        "phones": ["479-379-6220"],
+        "contact_sources": [
+          "https://www.stnicholasar.org/contact-information/",
+          "https://www.stnicholasar.org/visitor-information/visitors-guide-non-orthodox/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ru-mid-america-rocor": [
+      {
+        "id": "us-ar-rocor-north-little-rock-seeker-lost",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Icon \"Seeker of the Lost\" Orthodox Mission",
+        "local": "Icon \"Seeker of the Lost\" Orthodox Mission",
+        "dedication": "Icon of the Theotokos \"Seeker of the Lost\"",
+        "seat": "North Little Rock",
+        "address": ["3 E. 56th Pl., North Little Rock, AR 72116"],
+        "country": "US",
+        "site": "https://www.seekerofthelost.org/",
+        "services": [
+          "Saturday 5:00 PM: Evening Services.",
+          "Sunday 9:00 AM: Confession.",
+          "Sunday 9:15 AM: Pre-Communion Prayers.",
+          "Sunday 9:40 AM: Hours.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://chicagodiocese.org/directory.html",
+          "https://www.seekerofthelost.org/",
+          "https://www.seekerofthelost.org/schedule"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frdavidcarder@gmail.com", "info@seekerofthelost.org"],
+        "phones": ["501-313-0549", "501-590-9564"],
+        "contact_sources": [
+          "https://www.seekerofthelost.org/contact",
+          "https://www.seekerofthelost.org/calendar/month_print.php",
+          "https://directory.synod.com/clergy"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ar-rocor-mountain-home-holy-transfiguration",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Transfiguration Orthodox Church",
+        "local": "Holy Transfiguration Orthodox Church",
+        "dedication": "Transfiguration of the Lord",
+        "seat": "Mountain Home",
+        "address": ["292 Co Road 390, Mountain Home, AR 72653"],
+        "country": "US",
+        "site": "https://www.ozarksorthodox.com/",
+        "services": [
+          "Monday 7:00 AM: Matins.",
+          "Monday 6:00 PM: Vespers.",
+          "Tuesday 7:00 AM: Matins.",
+          "Tuesday 6:00 PM: Vespers.",
+          "Wednesday 6:30 AM: Divine Liturgy.",
+          "Wednesday 5:30 PM: Vespers.",
+          "Thursday 7:00 AM: Matins.",
+          "Thursday 6:00 PM: Vespers.",
+          "Friday 7:00 AM: Matins.",
+          "Friday 6:00 PM: Vespers.",
+          "Saturday 7:00 AM: Matins.",
+          "Saturday 6:00 PM: Vespers.",
+          "Sunday 9:00 AM: Matins.",
+          "Sunday 10:00 AM: Divine Liturgy.",
+          "Sunday 6:00 PM: Vespers."
+        ],
+        "sources": [
+          "https://chicagodiocese.org/directory.html",
+          "https://www.ozarksorthodox.com/",
+          "https://www.ozarksorthodox.com/service_times.php"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "ozarksorthodox@gmail.com",
+          "marc.byrd@gmail.com",
+          "jamescasper@gmail.com",
+          "fr.markowe@gmail.com",
+          "fr.markrowe@gmail.com",
+          "adam.warrenfells@gmail.com"
+        ],
+        "phones": ["901-734-6948", "815-258-3668", "941-914-2890"],
+        "contact_sources": [
+          "https://chicagodiocese.org/clergy",
+          "https://www.ozarksorthodox.com/",
+          "https://directory.synod.com/clergy"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "uoc-usa": [
+      {
+        "id": "us-ar-uoc-mountain-home-holy-apostle-thomas",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Holy Apostle Thomas Mission",
+        "local": "Holy Apostle Thomas Mission",
+        "dedication": "Holy Apostle Thomas",
+        "seat": "Mountain Home",
+        "address": ["96 County Road 420, Mountain Home, AR 72654"],
+        "country": "US",
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes",
+          "https://ftp.uocofusa.org/directories_clergy",
+          "https://ftp.uocofusa.org/news/3086/UOC%2Bof%2Bthe%2BUSA%2BEstablishes%2BNew%2BMission%3A%2BSt.%2BThomas%2Bthe%2BApostle%2BCommunity%2Bin%2BMountain%2BHome%2C%2BArkansas"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["samseamans@hotmail.com"],
+        "phones": ["870-421-2986"],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes",
+          "https://ftp.uocofusa.org/news/3086/UOC%2Bof%2Bthe%2BUSA%2BEstablishes%2BNew%2BMission%3A%2BSt.%2BThomas%2Bthe%2BApostle%2BCommunity%2Bin%2BMountain%2BHome%2C%2BArkansas"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "serbian-midwestern": [
+      {
+        "id": "us-ar-serbian-hot-springs-archangel-michael",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Archangel Michael Serbian Orthodox Church",
+        "local": "St. Archangel Michael Serbian Orthodox Church",
+        "dedication": "St. Archangel Michael",
+        "seat": "Hot Springs",
+        "address": ["384 Mt. Reinter Street, Hot Springs, AR 71913-1804"],
+        "country": "US",
+        "sources": [
+          "https://newgracanica.org/parishes/",
+          "https://serborth.org/parishes?id=221&type=details",
+          "https://newgracanica.org/news/his-grace-bishop-serafim-vicar-to-his-eminence-metropolitan-longin-visit-to-texas-deanery-august-15-august-30-2026/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["tomislavsavic97@gmail.com"],
+        "phones": ["501-525-5022", "501-525-0506", "708-369-2827"],
+        "contact_sources": ["https://newgracanica.org/parishes/"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ar-serbian-hot-springs-saint-george",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Serbian Orthodox Church",
+        "local": "St. George Serbian Orthodox Church",
+        "dedication": "St. George",
+        "seat": "Hot Springs",
+        "address": ["108 Donnie Ct., Hot Springs, AR 71913"],
+        "country": "US",
+        "sources": [
+          "https://newgracanica.org/parishes/",
+          "https://serborth.org/parishes?sortby=jurisdiction",
+          "https://newgracanica.org/news/his-grace-bishop-serafim-vicar-to-his-eminence-metropolitan-longin-visit-to-texas-deanery-august-15-august-30-2026/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["tomislavsavic97@gmail.com"],
+        "phones": ["314-962-2412", "708-369-2827"],
+        "contact_sources": ["https://newgracanica.org/parishes/"],
+        "contact_checked": "2026-11-28"
+      }
+    ]
+  }
+}
