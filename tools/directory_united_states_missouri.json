@@ -1,0 +1,765 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "MO",
+  "checked": "2026-11-28",
+  "rows_by_parent": {
+    "oca-midwest": [
+      {
+        "id": "us-mo-oca-ash-grove-unexpected-joy",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Theotokos \"Unexpected Joy\" Church",
+        "local": "Theotokos \"Unexpected Joy\" Church",
+        "dedication": "Theotokos, Unexpected Joy",
+        "seat": "Ash Grove",
+        "address": ["810 W Woodbine Rd, Ash Grove, MO 65604"],
+        "country": "US",
+        "site": "https://unexpectedjoychurch.org/",
+        "services": [
+          "Saturday 5:00 PM: Vigil and Confessions.",
+          "Sunday 9:00 AM: Hours.",
+          "Sunday 9:30 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.oca.org/parishes/state/MO",
+          "https://www.oca.org/parishes/oca-mw-asgtuj",
+          "https://unexpectedjoychurch.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["fr.ephraim.tauck@protonmail.com"],
+        "phones": ["417-942-0186"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-asgtuj",
+          "https://unexpectedjoychurch.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mo-oca-joplin-joy-all-who-sorrow",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Joy of All Who Sorrow Mission",
+        "local": "Joy of All Who Sorrow Mission",
+        "dedication": "Theotokos, Joy of All Who Sorrow",
+        "seat": "Joplin",
+        "address": ["1218 E 32nd St, Joplin, MO 64804"],
+        "country": "US",
+        "site": "https://joyofallwhosorrowjoplin.org/",
+        "services": [
+          "Wednesday 6:00 PM: Vespers.",
+          "Saturday 6:00 PM: Great Vespers.",
+          "Sunday 9:00 AM: Hours.",
+          "Sunday 9:30 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.oca.org/parishes/state/MO",
+          "https://www.oca.org/parishes/oca-mw-jopjas",
+          "https://joyofallwhosorrowjoplin.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "parish@joyofallwhosorrowjoplin.org",
+          "tsawchak33@gmail.com"
+        ],
+        "phones": ["417-434-0185", "636-484-3715"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-jopjas",
+          "https://joyofallwhosorrowjoplin.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mo-oca-kansas-city-saint-maria-paris",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Chapel of St. Maria of Paris",
+        "local": "Chapel of St. Maria of Paris",
+        "dedication": "St. Maria of Paris",
+        "seat": "Kansas City",
+        "address": ["3101 Troost Avenue, 5th Floor, Kansas City, MO 64109-1845"],
+        "country": "US",
+        "site": "https://www.rs3101.org/chapel",
+        "services": ["Wednesday 9:00 AM: Divine Liturgy unless otherwise noted."],
+        "sources": [
+          "https://www.oca.org/parishes/state/MO",
+          "https://www.oca.org/parishes/oca-mw-kscsmp",
+          "https://www.rs3101.org/chapel"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frjustin@rs3101.org"],
+        "phones": ["816-931-4751", "816-716-8919"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-kscsmp",
+          "https://www.rs3101.org/chapel"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mo-oca-niangua-holy-resurrection-monastery",
+        "parent": "oca-midwest",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Holy Resurrection Monastery",
+        "local": "Holy Resurrection Monastery",
+        "dedication": "Holy Resurrection",
+        "seat": "Niangua",
+        "address": ["224 Hospitality Rd, Niangua, MO 65713-7478"],
+        "country": "US",
+        "site": "https://holyresurrectionmonastery.org/",
+        "sources": [
+          "https://www.oca.org/parishes/state/MO",
+          "https://www.oca.org/parishes/oca-mw-nnghrm",
+          "https://holyresurrectionmonastery.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "nuns@holyresurrectionmonastery.org",
+          "motheralexandra@gmail.com"
+        ],
+        "phones": ["417-943-2070"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-nnghrm",
+          "https://holyresurrectionmonastery.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mo-oca-saint-james-annunciation",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Annunciation of the Virgin Mary Church",
+        "local": "Annunciation of the Virgin Mary Church",
+        "dedication": "Annunciation of the Virgin Mary",
+        "seat": "Saint James",
+        "address": ["14092 Annunciation Hill, Saint James, MO 65559"],
+        "country": "US",
+        "site": "https://annunciationoca.org/",
+        "services": [
+          "Saturday 5:30 PM: Great Vespers.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.oca.org/parishes/state/MO",
+          "https://www.oca.org/parishes/oca-mw-rolavm",
+          "https://annunciationoca.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["hello@annunciationoca.org", "fr.joel@annunciationoca.org"],
+        "phones": ["573-458-9431", "573-458-9138"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-rolavm",
+          "https://annunciationoca.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mo-oca-saint-louis-saint-michael",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Michael the Archangel Church",
+        "local": "St. Michael the Archangel Church",
+        "dedication": "St. Michael the Archangel",
+        "seat": "Saint Louis",
+        "address": ["1901 Ann Ave, Saint Louis, MO 63104-2703"],
+        "country": "US",
+        "site": "https://orthodoxstl.com/",
+        "services": [
+          "Saturday 5:00 PM: Vespers.",
+          "Sunday 9:35 AM: Hours.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.oca.org/parishes/state/MO",
+          "https://www.oca.org/parishes/OCA-MW-STLSMA",
+          "https://orthodoxstl.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["stmichaelstlouis@gmail.com", "fr.matt.mcdonald@gmail.com"],
+        "phones": ["314-884-0394", "417-827-6701"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/OCA-MW-STLSMA",
+          "https://orthodoxstl.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mo-oca-springfield-saint-thomas",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Thomas the Apostle Church",
+        "local": "St. Thomas the Apostle Church",
+        "dedication": "St. Thomas the Apostle",
+        "seat": "Springfield",
+        "address": ["4200 S Holiday Ave, Springfield, MO 65810-1285"],
+        "country": "US",
+        "site": "https://springfieldorthodox.org/",
+        "services": [
+          "Wednesday 6:30 PM: Small Compline.",
+          "Saturday 5:30 PM: Great Vespers.",
+          "Sunday 8:40 AM: Hours.",
+          "Sunday 9:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.oca.org/parishes/state/MO",
+          "https://www.oca.org/parishes/oca-mw-sgfsta",
+          "https://springfieldorthodox.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["office@orthodoxsgf.org"],
+        "phones": ["417-352-2162"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-sgfsta",
+          "https://springfieldorthodox.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "oca-romanian": [
+      {
+        "id": "us-mo-oca-romanian-saint-louis-saint-thomas",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Thomas the Apostle Church",
+        "local": "St. Thomas the Apostle Church",
+        "dedication": "St. Thomas the Apostle",
+        "seat": "Saint Louis",
+        "address": ["6501 Nottingham Ave, Saint Louis, MO 63109-2659"],
+        "country": "US",
+        "site": "https://www.stthomasstl.org/",
+        "services": [
+          "Saturday 5:00 PM: Vespers.",
+          "Sunday 8:45 AM: Matins.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.oca.org/parishes/state/MO",
+          "https://www.oca.org/parishes/oca-ro-stlsta",
+          "https://www.stthomasstl.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "office@stthomasstl.org",
+          "parishpriest@stthomasstl.org",
+          "support@stthomasstl.org",
+          "fr.topris@gmail.com"
+        ],
+        "phones": ["314-226-9331", "914-525-0758"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-stlsta",
+          "https://www.stthomasstl.org/",
+          "https://roea.org/parish-directory/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ep-denver": [
+      {
+        "id": "us-mo-goarch-kansas-city-annunciation",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Annunciation Greek Orthodox Church",
+        "local": "Annunciation Greek Orthodox Church",
+        "dedication": "Annunciation",
+        "seat": "Kansas City",
+        "address": ["12001 Wornall Rd, Kansas City, MO 64145-1100"],
+        "country": "US",
+        "site": "https://www.annunciationkc.org/",
+        "services": [
+          "Sunday 8:15 AM: Matins.",
+          "Sunday 9:30 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=30",
+          "https://www.denver.goarch.org/missouri-parish",
+          "https://www.annunciationkc.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["info@annunciationkc.org", "revpgb@gmail.com"],
+        "phones": ["816-942-9100"],
+        "contact_sources": [
+          "https://www.denver.goarch.org/missouri-parish",
+          "https://www.annunciationkc.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ep-chicago": [
+      {
+        "id": "us-mo-goarch-columbia-saint-luke",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Luke the Evangelist Greek Orthodox Church",
+        "local": "St. Luke the Evangelist Greek Orthodox Church",
+        "dedication": "St. Luke the Evangelist",
+        "seat": "Columbia",
+        "address": ["1510 Audubon Drive, Columbia, MO 65201"],
+        "country": "US",
+        "site": "https://saintlukecolumbia.org/",
+        "services": [
+          "Saturday 5:00 PM: Great Vespers.",
+          "Sunday 9:00 AM: Orthros, followed by Divine Liturgy."
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=30",
+          "https://chicago.goarch.org/parish-directory/",
+          "https://saintlukecolumbia.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["info@saintlukecolumbia.org", "mmonos@newrome.org"],
+        "phones": ["573-817-0050"],
+        "contact_sources": [
+          "https://chicago.goarch.org/parish-directory/",
+          "https://saintlukecolumbia.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mo-goarch-saint-louis-saint-nicholas",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Greek Orthodox Church",
+        "local": "St. Nicholas Greek Orthodox Church",
+        "dedication": "St. Nicholas",
+        "seat": "Saint Louis",
+        "address": ["4967 Forest Park Avenue, Saint Louis, MO 63108-1401"],
+        "country": "US",
+        "site": "https://www.sngoc.org/",
+        "services": [
+          "Sunday 8:15 AM: Orthros.",
+          "Sunday 9:30 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=30",
+          "https://chicago.goarch.org/parish-directory/",
+          "https://www.sngoc.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "dpapulis@sngoc.org",
+          "frmarbanas@sngoc.org",
+          "ldanko@sngoc.org",
+          "financialsecretary@sngoc.org"
+        ],
+        "phones": ["314-361-6924"],
+        "contact_sources": [
+          "https://chicago.goarch.org/parish-directory/",
+          "https://www.sngoc.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mo-goarch-town-country-assumption",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Assumption Greek Orthodox Church",
+        "local": "Assumption Greek Orthodox Church",
+        "dedication": "Dormition of the Theotokos",
+        "seat": "Town and Country",
+        "address": ["1755 Des Peres Road, Town and Country, MO 63131"],
+        "country": "US",
+        "site": "https://www.assumptiongoc.org/",
+        "services": [
+          "Sunday 8:15 AM: Orthros.",
+          "Sunday 9:20 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=30",
+          "https://chicago.goarch.org/parishes/",
+          "https://www.assumptiongoc.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["office@assumptiongoc.org", "father@assumptiongoc.org"],
+        "phones": ["314-966-2255"],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.assumptiongoc.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "antiochian-na": [
+      {
+        "id": "us-mo-antiochian-maryland-heights-all-saints",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "All Saints of North America Church",
+        "local": "All Saints of North America Church",
+        "dedication": "All Saints of North America",
+        "seat": "Maryland Heights",
+        "address": ["2550 Schuetz Rd, Maryland Heights, MO 63043-3317"],
+        "country": "US",
+        "site": "https://www.allsaints-stl.org/",
+        "services": [
+          "Wednesday 7:00 PM: Vespers.",
+          "Saturday 5:00 PM: Great Vespers.",
+          "Sunday 8:20 AM: Orthros.",
+          "Sunday 9:30 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.allsaints-stl.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["salaris@charter.net"],
+        "phones": ["314-994-0220"],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.allsaints-stl.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mo-antiochian-hillsboro-christ-good-shepherd",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Christ the Good Shepherd Mission",
+        "local": "Christ the Good Shepherd Mission",
+        "dedication": "Christ the Good Shepherd",
+        "seat": "Hillsboro",
+        "address": ["9774 Woodland Rd, Hillsboro, MO 63050-3921"],
+        "country": "US",
+        "site": "https://www.goodshepherdstlouis.org/",
+        "services": [
+          "Saturday 5:00 PM: Vespers.",
+          "Sunday 8:50 AM: Orthros.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.goodshepherdstlouis.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "christgoodshepherd@gmail.com",
+          "info@goodshepherdstlouis.com"
+        ],
+        "phones": ["314-402-6870"],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.goodshepherdstlouis.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mo-antiochian-saint-peters-saints-peter-paul",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Sts. Peter and Paul Orthodox Christian Mission",
+        "local": "Sts. Peter and Paul Orthodox Christian Mission",
+        "dedication": "Sts. Peter and Paul",
+        "seat": "Saint Peters",
+        "address": ["7827 Mexico Road, Saint Peters, MO 63376"],
+        "country": "US",
+        "site": "https://orthodoxscc.org/",
+        "sources": [
+          "https://antiochianprodsa.blob.core.windows.net/websiteattachments/2025%20Diocesan%20Reports.pdf",
+          "https://orthodoxscc.org/",
+          "https://orthodoxscc.org/who-we-are/"
+        ],
+        "checked": "2026-11-28",
+        "phones": ["636-222-7675"],
+        "contact_sources": [
+          "https://orthodoxscc.org/contact/",
+          "https://orthodoxscc.org/who-we-are/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mo-antiochian-jackson-saint-john-theologian",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. John the Theologian Mission",
+        "local": "St. John the Theologian Mission",
+        "dedication": "St. John the Theologian",
+        "seat": "Jackson",
+        "address": ["304 Daisy Ave, Jackson, MO 63755"],
+        "country": "US",
+        "site": "https://orthodox-cape.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://orthodox-cape.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "daniel.morton678@gmail.com",
+          "dcn.michael.ziegler@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://orthodox-cape.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "serbian-midwestern": [
+      {
+        "id": "us-mo-serbian-kansas-city-saint-mary-egypt",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Mary of Egypt Serbian Orthodox Church",
+        "local": "St. Mary of Egypt Serbian Orthodox Church",
+        "dedication": "St. Mary of Egypt",
+        "seat": "Kansas City",
+        "address": ["3745 Chestnut Avenue, Kansas City, MO 64128"],
+        "country": "US",
+        "site": "https://stmaryofegypt.net/",
+        "services": ["Sunday 9:30 AM: Divine Liturgy."],
+        "sources": [
+          "https://newgracanica.org/parishes/",
+          "https://stmaryofegypt.net/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frturbo@stmaryofegypt.net"],
+        "phones": ["816-514-4962", "816-931-4751", "714-350-8189"],
+        "contact_sources": [
+          "https://newgracanica.org/parishes/",
+          "https://stmaryofegypt.net/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mo-serbian-kansas-city-seeker-lost-convent",
+        "parent": "serbian-midwestern",
+        "kind": "monastery",
+        "rank": "Convent",
+        "name": "Convent of the Mother of God, Seeker of the Lost",
+        "local": "Convent of the Mother of God, Seeker of the Lost",
+        "dedication": "Mother of God, Seeker of the Lost",
+        "seat": "Kansas City",
+        "address": ["3745 Chestnut Avenue, Kansas City, MO 64128"],
+        "country": "US",
+        "site": "https://ourladyofthelost.org/",
+        "sources": [
+          "https://newgracanica.org/parishes/",
+          "https://ourladyofthelost.org/",
+          "https://stmaryofegypt.net/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["abbess@ourladyofthelost.org"],
+        "contact_sources": [
+          "https://newgracanica.org/parishes/",
+          "https://ourladyofthelost.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mo-serbian-saint-louis-holy-trinity",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Serbian Orthodox Church",
+        "local": "Holy Trinity Serbian Orthodox Church",
+        "dedication": "Holy Trinity",
+        "seat": "Saint Louis",
+        "address": ["1910 Serbian Drive, Saint Louis, MO 63104"],
+        "country": "US",
+        "site": "https://stlserbianchurch.org/",
+        "services": ["Sunday 10:00 AM: Divine Liturgy."],
+        "sources": [
+          "https://newgracanica.org/parishes/",
+          "https://stlserbianchurch.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["htseoc.stl@gmail.com", "vladimir.terzic81@gmail.com"],
+        "phones": ["314-776-3262", "815-543-6170"],
+        "contact_sources": [
+          "https://newgracanica.org/parishes/",
+          "https://stlserbianchurch.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mo-serbian-weatherby-holy-archangel-michael-skete",
+        "parent": "serbian-midwestern",
+        "kind": "monastery",
+        "rank": "Skete",
+        "name": "Holy Archangel Michael and All Angels Skete",
+        "local": "Holy Archangel Michael and All Angels Skete",
+        "dedication": "Holy Archangel Michael and All Angels",
+        "seat": "Weatherby",
+        "address": ["28650 105th St, Weatherby, MO 64497"],
+        "country": "US",
+        "sources": ["https://newgracanica.org/monasteries/"],
+        "checked": "2026-11-28",
+        "emails": ["pateralexii@gmail.com", "frdcntheo@gmail.com"],
+        "phones": ["660-749-5325", "816-621-5071"],
+        "contact_sources": ["https://newgracanica.org/monasteries/"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mo-serbian-weatherby-saint-xenia-sisterhood",
+        "parent": "serbian-midwestern",
+        "kind": "monastery",
+        "rank": "Sisterhood",
+        "name": "St. Xenia Sisterhood",
+        "local": "St. Xenia Sisterhood",
+        "dedication": "St. Xenia of Petersburg",
+        "seat": "Weatherby",
+        "address": ["28650 105th St, Weatherby, MO 64497"],
+        "country": "US",
+        "sources": [
+          "https://newgracanica.org/monasteries/",
+          "https://www.serborth.org/parishes?id=271&type=details",
+          "https://www.saintnicholasburton.org/files/Sept-2025.pdf"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["motherbrigid@gmail.com"],
+        "phones": ["660-749-5325"],
+        "contact_sources": [
+          "https://newgracanica.org/monasteries/",
+          "https://www.serborth.org/parishes?id=271&type=details"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mo-serbian-weatherby-protection-mother-god",
+        "parent": "serbian-midwestern",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Protection of the Mother of God Monastery",
+        "local": "Protection of the Mother of God Monastery",
+        "dedication": "Protection of the Mother of God",
+        "seat": "Weatherby",
+        "address": ["28550 105th Street, Weatherby, MO 64497"],
+        "country": "US",
+        "sources": ["https://newgracanica.org/monasteries/"],
+        "checked": "2026-11-28",
+        "phones": ["816-724-0152"],
+        "contact_sources": ["https://newgracanica.org/monasteries/"],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ru-mid-america-rocor": [
+      {
+        "id": "us-mo-rocor-des-peres-saint-basil",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Basil the Great Orthodox Church",
+        "local": "St. Basil the Great Orthodox Church",
+        "dedication": "St. Basil the Great",
+        "seat": "Des Peres",
+        "address": ["205 Highland Avenue, Des Peres, MO 63122"],
+        "country": "US",
+        "site": "https://stbasilthegreat.org/",
+        "services": [
+          "Saturday 5:00 PM: Vigil.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.chicagodiocese.org/parishes",
+          "https://www.chicagodiocese.org/directory.html",
+          "https://stbasilthegreat.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "stlouisprotopop@gmail.com",
+          "senechka71@mail.ru",
+          "thomasnicols91@gmail.com",
+          "ephrempalma@gmail.com"
+        ],
+        "phones": [
+          "724-557-2088",
+          "314-605-1905",
+          "830-637-9971",
+          "314-412-6550"
+        ],
+        "contact_sources": [
+          "https://www.chicagodiocese.org/clergy",
+          "https://www.chicagodiocese.org/directory.html",
+          "https://stbasilthegreat.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mo-rocor-house-springs-saint-john-holy-archangels",
+        "parent": "ru-mid-america-rocor",
+        "kind": "monastery",
+        "rank": "Church and Monastery",
+        "name": "St. John Chrysostom Church and Holy Archangels Monastery",
+        "local": "St. John Chrysostom Church and Holy Archangels Monastery",
+        "dedication": "St. John Chrysostom and the Holy Archangels",
+        "seat": "House Springs",
+        "address": ["3774 Gravois Rd, House Springs, MO 63051-1355"],
+        "country": "US",
+        "site": "https://www.russianorthodox-stl.org/",
+        "sources": [
+          "https://www.chicagodiocese.org/parishes?id=361&type=details",
+          "https://www.chicagodiocese.org/directory.html",
+          "https://www.russianorthodox-stl.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["chrysostomchurch@gmail.com", "thomasnichols91@gmail.com"],
+        "phones": ["314-341-3260", "830-637-9971"],
+        "contact_sources": [
+          "https://www.chicagodiocese.org/parishes?id=361&type=details",
+          "https://www.russianorthodox-stl.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mo-rocor-columbia-saint-mary-egypt",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Mission Church",
+        "name": "St. Mary of Egypt Mission Church",
+        "local": "St. Mary of Egypt Mission Church",
+        "dedication": "St. Mary of Egypt",
+        "seat": "Columbia",
+        "address": ["2709 Bayonne Ct, Columbia, MO 65203"],
+        "country": "US",
+        "sources": [
+          "https://www.chicagodiocese.org/parishes",
+          "https://www.chicagodiocese.org/directory.html"
+        ],
+        "checked": "2026-11-28",
+        "phones": ["573-882-9454"],
+        "contact_sources": ["https://www.chicagodiocese.org/parishes"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mo-rocor-saint-charles-saint-genevieve",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saint Genevieve of Paris Orthodox Church",
+        "local": "Saint Genevieve of Paris Orthodox Church",
+        "dedication": "Saint Genevieve of Paris",
+        "seat": "Saint Charles",
+        "address": ["1148 S Benton Ave, Saint Charles, MO 63301"],
+        "country": "US",
+        "site": "https://www.netministries.org/churches/stgen33",
+        "sources": [
+          "https://www.chicagodiocese.org/directory.html",
+          "https://www.chicagodiocese.org/clergy",
+          "https://www.netministries.org/churches/stgen33"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["mschoernschemeyer@gmail.com"],
+        "phones": ["636-459-0324"],
+        "contact_sources": [
+          "https://www.chicagodiocese.org/clergy",
+          "https://www.netministries.org/churches/stgen33"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ]
+  }
+}

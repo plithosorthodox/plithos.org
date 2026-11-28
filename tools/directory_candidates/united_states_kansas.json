@@ -1,0 +1,395 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "KS",
+  "checked": "2026-11-28",
+  "scope": "Current canonical Orthodox worship bodies in Kansas",
+  "published_summary": {
+    "oca-midwest": 2,
+    "ep-denver": 2,
+    "antiochian-na": 10,
+    "ru-mid-america-rocor": 1,
+    "serbian-midwestern": 2,
+    "worship_bodies": 17
+  },
+  "type_summary": {
+    "Church": 12,
+    "Mission": 3,
+    "Cathedral": 1,
+    "Chapel": 1
+  },
+  "contact_summary": {
+    "with_body_site": 15,
+    "with_email": 15,
+    "with_phone": 17,
+    "with_any_contact": 17
+  },
+  "held_summary": {
+    "held_bodies": 1,
+    "scope_exclusions": 3
+  },
+  "assembly_comparison": {
+    "dated_listings": 13,
+    "current_matches": 13,
+    "held_stale_or_unconfirmed": 0,
+    "current_bodies_omitted": 4,
+    "sources": [
+      "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=21"
+    ]
+  },
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-midwest",
+      "current_count": 2,
+      "published_count": 2,
+      "result": "Two current OCA Diocese of the Midwest bodies.",
+      "sources": ["https://www.oca.org/parishes/state/KS"]
+    },
+    {
+      "parent": "ep-denver",
+      "current_count": 2,
+      "published_count": 2,
+      "result": "Two current Metropolis of Denver bodies.",
+      "sources": [
+        "https://www.denver.goarch.org/about/parishes",
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=21"
+      ]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 10,
+      "published_count": 10,
+      "result": "Nine bodies appear on the current national roster. West Wichita Orthodox Mission is also current through its publishing host parish, bringing the verified current total to ten.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://stmarywichita.org/looking-ahead-at-st-mary-november-22-30/",
+        "https://stmarywichita.org/looking-ahead-at-st-mary-november-8-16/"
+      ]
+    },
+    {
+      "parent": "ru-mid-america-rocor",
+      "current_count": 1,
+      "published_count": 1,
+      "result": "One current Diocese of Chicago and Mid-America body.",
+      "sources": ["https://chicagodiocese.org/directory.html"]
+    },
+    {
+      "parent": "serbian-midwestern",
+      "current_count": 2,
+      "published_count": 2,
+      "result": "Two current New Gracanica and Midwestern America bodies.",
+      "sources": [
+        "https://newgracanica.org/parishes/",
+        "https://www.serborth.org/parishes?sortby=state"
+      ]
+    },
+    {
+      "parent": "oca-romanian",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Kansas Romanian Episcopate body on the current OCA state roster.",
+      "sources": ["https://www.oca.org/parishes/state/KS"]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Kansas body on the current diocesan roster.",
+      "sources": ["https://www.acrod.org/directories/search/parishes"]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Kansas body in the Eastern American Diocese.",
+      "sources": ["https://www.easterndiocese.org/parishlistings"]
+    },
+    {
+      "parent": "serbian-western",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Kansas body in the Western American Diocese.",
+      "sources": ["https://www.serborth.org/parishes?sortby=jurisdiction"]
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Kansas body in the Eastern American Diocese. The current Kansas ROCOR body belongs to the Diocese of Chicago and Mid-America.",
+      "sources": ["https://eadiocese.org/churches?ds_state=KS"]
+    },
+    {
+      "parent": "ru-western-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Kansas body in the Western American Diocese. The current Kansas ROCOR body belongs to the Diocese of Chicago and Mid-America.",
+      "sources": ["https://directory.synod.com/churches"]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Kansas body on the current Ukrainian Orthodox Church of the USA roster.",
+      "sources": ["https://www.uocofusa.org/directories_parishes"]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Kansas body on the current Patriarchal Parishes roster.",
+      "sources": ["https://mospatusa.com/parishdirectory.html"]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Kansas body on the current Romanian Metropolia roster.",
+      "sources": ["https://www.mitropolia.us/index.php/en/structure/parish-directory"]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Kansas body on the current Bulgarian Diocese roster.",
+      "sources": ["https://www.bulgariandiocese.org/parishdirectory"]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Kansas body on the current Macedonian Diocese roster.",
+      "sources": ["https://www.m-p-c.org/?page_id=164"]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Kansas body on the current Georgian Diocese roster.",
+      "sources": ["https://www.eklesia.us/georgian-orthodox-churches/"]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Kansas body on the current OCU roster.",
+      "sources": ["https://uockp.net/parishes"]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Kansas body on the current Albanian Archdiocese roster.",
+      "sources": ["https://albanianarchdiocese.org/parishes"]
+    },
+    {
+      "parent": "ep-slavic-vicariate",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Kansas body on the current Slavic Vicariate roster.",
+      "sources": ["https://www.goarch.org/-/vicariate-slavic-tradition"]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Kansas body on the current Palestinian-Jordanian Vicariate roster.",
+      "sources": ["https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities"]
+    },
+    {
+      "parent": "ep-mon-st-irene",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Kansas dependency on the current monastery roster.",
+      "sources": ["https://www.stirene.org/dependencies---iotaepsilonrho940-muepsilontau972chiiotaalpha.html"]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "ks-wichita-saint-silouan-chapel",
+      "name": "St. Silouan the Athonite Chapel at Monastery House",
+      "seat": "Wichita",
+      "status": "hold",
+      "reason": "A 2022 official deanery roster and an older Western Rite publication identify this chapel, but no competent current roster or 2024-2026 first-party publication confirms a continuing public worship body.",
+      "sources": [
+        "https://antiochianprodsa.blob.core.windows.net/websiteattachments/DOWAMACBDeaneries%202022.pdf",
+        "https://westernorthodox.com/wp-content/uploads/2020/12/20201108_RemembranceSunday.pdf"
+      ]
+    },
+    {
+      "candidate_id": "ks-wichita-holy-unmercenaries-chapel",
+      "name": "Holy Unmercenaries Chapel",
+      "seat": "Wichita",
+      "status": "exclude-attached",
+      "reason": "This is an internal chapel attached to St. George Cathedral rather than a separate public worship body.",
+      "sources": [
+        "https://antiochianprodsa.blob.core.windows.net/websiteattachments/DOWAMACBDeaneries%202022.pdf",
+        "https://www.stgeorgecathedral.net/copy-of-right-reverend-bishop-basil-1"
+      ]
+    },
+    {
+      "candidate_id": "ks-wichita-saints-raphael-chancery-chapel",
+      "name": "Ss. Raphael Chapel at the Chancery",
+      "seat": "Wichita",
+      "status": "exclude-institutional",
+      "reason": "This is an institutional chancery chapel with no verified separate public congregation or independent service schedule.",
+      "sources": [
+        "https://antiochianprodsa.blob.core.windows.net/websiteattachments/DOWAMACBDeaneries%202022.pdf",
+        "https://www.stgeorgecathedral.net/copy-of-right-reverend-bishop-basil-2"
+      ]
+    },
+    {
+      "candidate_id": "ks-merriam-saint-mark-coptic",
+      "name": "St. Mark Coptic Orthodox Church",
+      "seat": "Merriam",
+      "status": "exclude-scope",
+      "reason": "This Coptic Orthodox body belongs to the Oriental Orthodox communion and is outside the Byzantine Eastern Orthodox directory scope.",
+      "sources": ["https://orthodoxkansas.org/"]
+    }
+  ],
+  "reconciliations": [
+    {
+      "row_id": "us-ks-antiochian-topeka-saints-peter-paul",
+      "decision": "Use the congregation's current 2026 worship address at 3737 NW 35th and current telephone rather than the older national-roster address and contacts.",
+      "sources": [
+        "https://www.peterandpaul.net/",
+        "https://www.antiochian.us/parishes"
+      ]
+    },
+    {
+      "row_id": "us-ks-antiochian-manhattan-saint-mary-magdalene",
+      "decision": "Use the current chapel name and worship location at Trinity Presbyterian Church effective September 1, 2026, rather than the older headquarters address and mission rank.",
+      "sources": [
+        "https://orthodoxkansas.org/StMaryMagdalene_new.html",
+        "https://www.antiochian.us/parishes",
+        "https://antiochianprodsa.blob.core.windows.net/websiteattachments/DOWAMACBDeaneries%202022.pdf"
+      ]
+    },
+    {
+      "row_id": "us-ks-antiochian-park-city-saint-michael",
+      "decision": "Use the current body site, Park City address, and current body telephone rather than the older Wichita Assembly location and national-roster telephone.",
+      "sources": [
+        "https://www.saintmichaelorthodoxchurch.com/",
+        "https://www.antiochian.us/parishes",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=21"
+      ]
+    },
+    {
+      "row_id": "us-ks-antiochian-wichita-west-wichita-mission",
+      "decision": "Include this current mission from its host parish's 2026 first-party service notices although the national and Assembly rosters omit it.",
+      "sources": [
+        "https://stmarywichita.org/looking-ahead-at-st-mary-november-22-30/",
+        "https://stmarywichita.org/looking-ahead-at-st-mary-november-8-16/"
+      ]
+    },
+    {
+      "row_id": "us-ks-antiochian-hillsboro-holy-transfiguration",
+      "decision": "Use the current .com body site and its current public contacts rather than the inactive .org site and stale national-roster contacts.",
+      "sources": [
+        "https://www.holytransfigurationhillsboro.com/",
+        "https://www.antiochian.us/parishes"
+      ]
+    },
+    {
+      "row_id": "us-ks-antiochian-salina-all-saints",
+      "decision": "Use the current congregation site and its current public contacts rather than the obsolete directory page and stale national-roster contacts.",
+      "sources": [
+        "https://salinaorthodox.com/",
+        "https://www.antiochian.us/parishes"
+      ]
+    }
+  ],
+  "contact_exclusions": [
+    {
+      "row_id": "us-ks-antiochian-topeka-saints-peter-paul",
+      "value": "jlongofono@cox.net",
+      "reason": "The national roster retains this older contact, while the current body site identifies different current leadership and contact channels.",
+      "sources": ["https://www.antiochian.us/parishes", "https://www.peterandpaul.net/"]
+    },
+    {
+      "row_id": "us-ks-antiochian-topeka-saints-peter-paul",
+      "value": "785-354-7718",
+      "reason": "The national roster retains this older telephone, while the current body site publishes a different current telephone.",
+      "sources": ["https://www.antiochian.us/parishes", "https://www.peterandpaul.net/"]
+    },
+    {
+      "row_id": "us-ks-antiochian-hillsboro-holy-transfiguration",
+      "value": "iefarha@hotmail.com",
+      "reason": "The national roster retains this older clergy-linked address, while the current body site publishes a current general address.",
+      "sources": ["https://www.antiochian.us/parishes", "https://www.holytransfigurationhillsboro.com/"]
+    },
+    {
+      "row_id": "us-ks-antiochian-hillsboro-holy-transfiguration",
+      "value": "620-947-3000",
+      "reason": "The national roster retains this older telephone, while the current body site publishes a different current telephone.",
+      "sources": ["https://www.antiochian.us/parishes", "https://www.holytransfigurationhillsboro.com/"]
+    },
+    {
+      "row_id": "us-ks-antiochian-park-city-saint-michael",
+      "value": "316-734-6248",
+      "reason": "The national and dated Assembly rosters retain this older telephone, while the current body site publishes a different current telephone.",
+      "sources": ["https://www.antiochian.us/parishes", "https://www.saintmichaelorthodoxchurch.com/"]
+    },
+    {
+      "row_id": "us-ks-antiochian-salina-all-saints",
+      "value": "Allsaints95@sbcglobal.net",
+      "reason": "The national roster retains this older address, while the current body site publishes current general and clergy-linked addresses.",
+      "sources": ["https://www.antiochian.us/parishes", "https://salinaorthodox.com/"]
+    },
+    {
+      "row_id": "us-ks-antiochian-salina-all-saints",
+      "value": "785-823-3735",
+      "reason": "The national roster retains this older telephone, while the current body site publishes different current telephones.",
+      "sources": ["https://www.antiochian.us/parishes", "https://salinaorthodox.com/"]
+    },
+    {
+      "row_id": "us-ks-antiochian-wichita-saint-mary",
+      "value": "stmarywichita@cox.net",
+      "reason": "The national roster retains this older address, while the current body site publishes current general and clergy-linked addresses.",
+      "sources": ["https://www.antiochian.us/parishes", "https://stmarywichita.org/contact/"]
+    },
+    {
+      "row_id": "us-ks-antiochian-garden-city-three-hierarchs",
+      "value": "jlongofono@gmail.com",
+      "reason": "The national roster retains this older clergy-linked address, but the current body page does not publish it and current clergy responsibility has changed.",
+      "sources": ["https://www.antiochian.us/parishes", "https://www.orthodoxkansas.org/ThreeHierarchs.html"]
+    },
+    {
+      "row_id": "us-ks-antiochian-garden-city-three-hierarchs",
+      "value": "785-221-1563",
+      "reason": "The national roster retains this older telephone, while the current body page publishes different local telephones.",
+      "sources": ["https://www.antiochian.us/parishes", "https://www.orthodoxkansas.org/ThreeHierarchs.html"]
+    },
+    {
+      "row_id": "us-ks-antiochian-garden-city-three-hierarchs",
+      "value": "620-271-0811",
+      "reason": "The dated Assembly directory retains this older telephone, while the current body page publishes different local telephones.",
+      "sources": ["https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=21", "https://www.orthodoxkansas.org/ThreeHierarchs.html"]
+    },
+    {
+      "row_id": "us-ks-oca-lawrence-saint-nicholas-myra",
+      "value": "785-218-7663",
+      "reason": "The dated Assembly directory retains this older telephone, while current OCA and body sources publish a different current telephone.",
+      "sources": ["https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=21", "https://www.oca.org/parishes/oca-mw-lawssc"]
+    },
+    {
+      "row_id": "us-ks-rocor-merriam-saints-peter-fevronia",
+      "value": "913-383-8000",
+      "reason": "The dated Assembly directory retains this older telephone, while current diocesan and body sources publish different current telephones.",
+      "sources": ["https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=21", "https://www.stspeterandfevronia.org/contacts.html"]
+    }
+  ],
+  "site_exclusions": [
+    {
+      "row_id": "us-ks-antiochian-hillsboro-holy-transfiguration",
+      "url": "https://www.holytransfigurationhillsboro.org/",
+      "reason": "This older official-roster site no longer resolves. The congregation now publishes through its current .com site.",
+      "sources": ["https://www.antiochian.us/parishes", "https://www.holytransfigurationhillsboro.com/"]
+    },
+    {
+      "row_id": "us-ks-antiochian-salina-all-saints",
+      "url": "https://orthodoxkansas.org/AllSaints.html",
+      "reason": "This older directory page is no longer the congregation's current site. The congregation now publishes through salinaorthodox.com.",
+      "sources": ["https://www.antiochian.us/parishes", "https://salinaorthodox.com/"]
+    }
+  ]
+}
