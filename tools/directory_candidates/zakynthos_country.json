@@ -1,0 +1,177 @@
+{
+  "v": 1,
+  "countries": [
+    "GR"
+  ],
+  "checked": "2026-11-28",
+  "method": "Publish every individually enumerated parish in the 2020 official regulation and the five monastic bodies individually named by the current Church of Greece profile. Reconcile parish identities against the 2015 recognition decision and its correction. Retain only contacts that an official body source associates with that exact parish, monastery, or hermitage. Hold current worship sites without established separate body status, conflicting monastic status, an unnamed count discrepancy, subordinate chapels, and historical or tourist leads.",
+  "published_summary": {
+    "gr-zakynthos": 65,
+    "total": 65,
+    "recognized_parishes_2015": 60,
+    "regulated_parishes_2020": 60,
+    "recognized_monasteries_2015": 4,
+    "current_male_monasteries": 4,
+    "current_female_hermitages": 1,
+    "current_monastic_bodies": 5,
+    "contact_bodies": 6,
+    "phone_bodies": 5,
+    "public_phone_values": 13,
+    "email_bodies": 1,
+    "public_email_values": 1,
+    "body_owned_sites": 1,
+    "address_bodies": 0
+  },
+  "held_summary": {
+    "candidate_records": 5,
+    "exact_named_held_bodies": 2,
+    "unbounded_candidate_groups": 3
+  },
+  "candidates": [
+    {
+      "candidate_id": "gr-zakynthos-anaphonitria-separate-monastery-status",
+      "parent": "gr-zakynthos",
+      "country": "GR",
+      "category": "conflicting-current-status",
+      "status": "held",
+      "held_count": 1,
+      "names": [
+        "Panagia Anaphonitria Monastery at Plemonarion"
+      ],
+      "reason": "A 2020 official act recognizes the historic monastery, but the current diocesan page expressly says that it now functions as the parish church of the neighboring village. The parish already appears in the current 2020 parish regulation. No second monastic row is published without a current competent source establishing a separately operating monastic community.",
+      "sources": [
+        "https://ecclesiagreece.gr/greek/press/ekklisia/2020_noembrios.pdf",
+        "https://www.imzante.gr/?page_id=557",
+        "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2020/20200201308.pdf"
+      ]
+    },
+    {
+      "candidate_id": "gr-zakynthos-saint-nicholas-of-the-mole",
+      "parent": "gr-zakynthos",
+      "country": "GR",
+      "category": "current-worship-site-separate-body-unverified",
+      "status": "held",
+      "held_count": 1,
+      "names": [
+        "Saint Nicholas of the Mole Church in Zakynthos"
+      ],
+      "reason": "The official diocesan Holy Week page establishes current liturgical use of this church, but neither the 2020 parish regulation nor an available current jurisdiction directory establishes it as a separate parish, pilgrimage body, or other independently administered community. It remains held rather than being inferred as a separate directory body.",
+      "sources": [
+        "https://www.imzante.gr/?page_id=434",
+        "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2020/20200201308.pdf"
+      ]
+    },
+    {
+      "candidate_id": "gr-zakynthos-unnamed-sixty-first-parish",
+      "parent": "gr-zakynthos",
+      "country": "GR",
+      "category": "official-count-discrepancy",
+      "status": "held",
+      "unbounded": true,
+      "reason": "A general Church of Greece comparative table reports 61 parishes, while the later exact 2020 governing regulation individually enumerates and totals 60. The comparative table supplies no name for an additional body. No unnamed sixty-first parish is invented, and any later foundation remains held until an exact competent source is found.",
+      "sources": [
+        "https://www.ecclesiagreece.gr/greek/holysynod/commitees/relations/thesmiko_plaisio_paideias.pdf",
+        "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2020/20200201308.pdf"
+      ]
+    },
+    {
+      "candidate_id": "gr-zakynthos-subordinate-chapels-shrines-and-metochia",
+      "parent": "gr-zakynthos",
+      "country": "GR",
+      "category": "unbounded-subordinate-bodies",
+      "status": "held",
+      "unbounded": true,
+      "reason": "The official parish and monastic sources do not enumerate every subordinate chapel, cemetery church, monastery dependency, historic katholikon, shrine, or country church as a separate current body. Narrative worship references are not converted into rows without an exact current jurisdiction roster or body-level administrative identity.",
+      "sources": [
+        "https://www.imzante.gr/",
+        "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2020/20200201308.pdf",
+        "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/zakynthou-kai-strophadon"
+      ]
+    },
+    {
+      "candidate_id": "gr-zakynthos-search-map-historical-and-tourist-leads",
+      "parent": "gr-zakynthos",
+      "country": "GR",
+      "category": "discovery-only",
+      "status": "held",
+      "unbounded": true,
+      "reason": "Map listings, search snippets, tourist pages, historic monastery names, ruins, museums, and event notices remain unpublished unless a current competent source establishes the exact body, its canonical parent, and its separate current operation.",
+      "sources": [
+        "https://www.imzante.gr/",
+        "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/zakynthou-kai-strophadon"
+      ]
+    }
+  ],
+  "source_reconciliations": [
+    {
+      "subject": "2015 recognition decision and correction",
+      "decision": "The 2015 decision provides the full identities of 60 parishes and four monasteries. Its heading incorrectly named the Metropolis of Arta. The separately published correction expressly replaces that parent with the Metropolis of Zakynthos, so the correction is retained as part of the legal source chain.",
+      "sources": [
+        "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2015/20150202336.pdf",
+        "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2015/20150202508.pdf"
+      ]
+    },
+    {
+      "subject": "Current parish roster",
+      "decision": "The 2020 governing regulation individually enumerates and totals 60 parishes and 62 priest positions. All 60 named rows are published. The fuller 2015 names are retained where the 2020 table only abbreviates a dedication. Where the current table substantively differs, it governs: Gaitani is published as the Transfiguration of the Savior, and Machairado as Saints Timothy and Maura.",
+      "sources": [
+        "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2015/20150202336.pdf",
+        "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2020/20200201308.pdf"
+      ]
+    },
+    {
+      "subject": "Current monastic roster",
+      "decision": "The current Church of Greece profile individually names four men's monasteries and one women's hermitage. All five are published. The four monasteries reconcile to the 2015 recognition decision. The separately recognized Anaphonitria foundation remains represented only by its current parish row because the diocesan source expressly describes it as a parish church today.",
+      "sources": [
+        "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2015/20150202336.pdf",
+        "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/zakynthou-kai-strophadon",
+        "https://www.imzante.gr/?page_id=557"
+      ]
+    },
+    {
+      "subject": "Contacts and websites",
+      "decision": "The Church of Greece profile and the diocesan body pages supply the monastic telephone values. The two official sources publish different additional numbers for the Strofades and Saint Dionysios monastery, so all nine distinct voice telephone values expressly tied to that monastery are retained. The published fax is not stored as a voice telephone. The official diocesan site links the Banato parish publication, which identifies itself as belonging to the parish and publishes its priest-owner's email; that public clergy-linked email and body site are retained. No Metropolis office contact is copied to a subordinate body.",
+      "sources": [
+        "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/zakynthou-kai-strophadon",
+        "https://www.imzante.gr/?page_id=497",
+        "https://www.nyxthimeron.com/"
+      ]
+    },
+    {
+      "subject": "Strofades island site and Zakynthos city seat",
+      "decision": "The official diocesan source explains that the seat of the Strofades monastery moved to Zakynthos city and remains there. The island complex and the city monastery are therefore not duplicated as separate communities; one legal monastery row carries the current Zakynthos seat.",
+      "sources": [
+        "https://www.imzante.gr/?page_id=486",
+        "https://www.imzante.gr/?page_id=497",
+        "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2015/20150202336.pdf"
+      ]
+    }
+  ],
+  "official_parent_audit": [
+    {
+      "parent": "gr-zakynthos",
+      "status": "current-canonical",
+      "decision": "The current Church of Greece profile establishes the Holy Metropolis of Zakynthos and Strofades as the canonical parent for every published body.",
+      "sources": [
+        "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/zakynthou-kai-strophadon"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "category": "parent-office-contacts",
+      "reason": "Metropolis office and episcopal contacts are not propagated to parish, monastery, or hermitage rows. A contact appears only where an official source ties it to that exact body.",
+      "sources": [
+        "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/zakynthou-kai-strophadon",
+        "https://www.imzante.gr/?page_id=129"
+      ]
+    },
+    {
+      "category": "historical-tourist-and-nonfunctioning-sites",
+      "reason": "Historic foundations, ruins, museums, monuments, tourist attractions, former katholika, and sites without current official community status are not published as current worship bodies.",
+      "sources": [
+        "https://www.imzante.gr/"
+      ]
+    }
+  ]
+}
