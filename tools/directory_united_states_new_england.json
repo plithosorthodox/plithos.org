@@ -1,0 +1,4969 @@
+{
+  "v": 1,
+  "country": "US",
+  "states": [
+    "CT",
+    "MA",
+    "ME",
+    "NH",
+    "RI",
+    "VT"
+  ],
+  "checked": "2026-11-28",
+  "rows_by_parent": {
+    "acrod": [
+      {
+        "id": "us-ct-acrod-bridgeport-st-john-the-baptist-church",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Baptist Church",
+        "local": "St. John the Baptist Church",
+        "dedication": "St. John the Baptist",
+        "seat": "Bridgeport",
+        "address": [
+          "384 Mill Hill Ave, Bridgeport, CT 06610"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?state=CT&searchType=parish"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://stjohnsmillhill.com",
+        "phones": [
+          "203-385-1020"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/search/parishes?state=CT&searchType=parish",
+          "https://stjohnsmillhill.com/about-us/patron_saint",
+          "https://stjohnsmillhill.com"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "pauldcochran@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ct-acrod-danbury-holy-trinity-church",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "dedication": "Holy Trinity",
+        "seat": "Danbury",
+        "address": [
+          "74 Joes Hill Road, Danbury, CT 06810"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?state=CT&searchType=parish"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.holytrinitydanbury.org",
+        "phones": [
+          "203-748-0671"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/search/parishes?state=CT&searchType=parish"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ct-acrod-stratford-st-john-the-baptist-church",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Baptist Church",
+        "local": "St. John the Baptist Church",
+        "dedication": "St. John the Baptist",
+        "seat": "Stratford",
+        "address": [
+          "1240 Broadbridge Avenue, Stratford, CT 06615"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?state=CT&searchType=parish"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.sjoc.org",
+        "phones": [
+          "203-375-2564"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/search/parishes?state=CT&searchType=parish"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "albanian-americas": [
+      {
+        "id": "us-ma-albanianamericas-south-boston-holy-trinity-albanian-orthodox-church",
+        "parent": "albanian-americas",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Albanian Orthodox Church",
+        "local": "Holy Trinity Albanian Orthodox Church",
+        "dedication": "Holy Trinity",
+        "seat": "South Boston",
+        "address": [
+          "245 D Street, South Boston, MA 02127"
+        ],
+        "country": "US",
+        "sources": [
+          "https://albaniandiocese-ep.org/who-we-are/parishes"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.holytrinityalbanianorthodoxchurch.org/",
+        "emails": [
+          "fatherpaul@holytrinityalbanianorthodoxchurch.org"
+        ],
+        "contact_sources": [
+          "https://www.holytrinityalbanianorthodoxchurch.org/parish-office/contact",
+          "https://www.holytrinityalbanianorthodoxchurch.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "antiochian-na": [
+      {
+        "id": "us-ct-antiochianna-bridgeport-st-nicholas-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Bridgeport",
+        "address": [
+          "5458 Park Ave., Bridgeport, CT 06604-1021"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stnicholasbridgeport.org",
+        "emails": [
+          "frromanos@gmail.com",
+          "office@stnicholasbridgeport.org",
+          "stnicksbpt@antiochian.org"
+        ],
+        "phones": [
+          "203-372-9767"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stnicholasbridgeport.org/contact",
+          "https://www.stnicholasbridgeport.org"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ct-antiochianna-danbury-st-george-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "seat": "Danbury",
+        "address": [
+          "125 Kohanza St., Danbury, CT 06811-4409"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stgeorgedanbury.org",
+        "emails": [
+          "st-george@sbcglobal.net"
+        ],
+        "phones": [
+          "203-798-1771"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stgeorgedanbury.org/about-us/patron_saint",
+          "https://www.stgeorgedanbury.org"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-antiochianna-brookfield-emmanuel-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Emmanuel Church",
+        "local": "Emmanuel Church",
+        "dedication": "Emmanuel",
+        "seat": "Brookfield",
+        "address": [
+          "11 Lincoln Street, Brookfield, MA"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://eorthodox.org/",
+        "emails": [
+          "frchris@emmanuelorthodoxchurch.org"
+        ],
+        "phones": [
+          "774-622-7491"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://eorthodox.org/contact",
+          "https://eorthodox.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-antiochianna-cambridge-st-mary-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Mary Church",
+        "local": "St. Mary Church",
+        "dedication": "St. Mary",
+        "seat": "Cambridge",
+        "address": [
+          "8 Inman St, Cambridge, MA 02139-2407"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stmaryorthodoxchurch.org",
+        "emails": [
+          "pastor@stmaryorthodoxchurch.org"
+        ],
+        "phones": [
+          "617-547-1234"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stmaryorthodoxchurch.org/contact/",
+          "https://www.stmaryorthodoxchurch.org"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-antiochianna-cotuit-st-michael-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Michael Church",
+        "local": "St. Michael Church",
+        "dedication": "St. Michael",
+        "seat": "Cotuit",
+        "address": [
+          "62 Main St., Cotuit, MA 02635-2518"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stmichaelcapecod.org",
+        "phones": [
+          "508-420-1113"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stmichaelcapecod.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "stmichael@stmichaelcapecod.org"
+        ]
+      },
+      {
+        "id": "us-ma-antiochianna-dedham-st-john-of-damascus-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John of Damascus Church",
+        "local": "St. John of Damascus Church",
+        "dedication": "St. John of Damascus",
+        "seat": "Dedham",
+        "address": [
+          "300 West St., Dedham, MA 02026-5518"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stjohnd.org",
+        "emails": [
+          "churchoffice@stjohnd.org"
+        ],
+        "phones": [
+          "781-326-3046"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stjohnd.org"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-antiochianna-lawrence-st-george-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "seat": "Lawrence",
+        "address": [
+          "8 Lowell St., Lawrence, MA 01840-1416"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stgeorgelawrence.org",
+        "emails": [
+          "fredwardh@aol.com"
+        ],
+        "phones": [
+          "978-685-4052"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stgeorgelawrence.org/our-community/about-us",
+          "https://www.stgeorgelawrence.org"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-antiochianna-lowell-st-george-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "seat": "Lowell",
+        "address": [
+          "61 Bowers St., Lowell, MA 01854-3417"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.saintgeorgelowell.org",
+        "emails": [
+          "fatherfaris@comcast.net"
+        ],
+        "phones": [
+          "978-452-4816"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.saintgeorgelowell.org/contact.html",
+          "https://www.saintgeorgelowell.org"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-antiochianna-norwood-st-george-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "seat": "Norwood",
+        "address": [
+          "6 Atwood Ave., Norwood, MA 02062-4102"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.StGeorgeNorwood.org",
+        "emails": [
+          "geonorwood@aol.com"
+        ],
+        "phones": [
+          "781-762-4396"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.StGeorgeNorwood.org/contact/join-our-mailing-list",
+          "https://www.StGeorgeNorwood.org"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-antiochianna-springfield-st-stephen-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Stephen Church",
+        "local": "St. Stephen Church",
+        "dedication": "St. Stephen",
+        "seat": "Springfield",
+        "address": [
+          "400 Wilbraham Rd., Springfield, MA 01109-2723"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stsoc.org",
+        "emails": [
+          "info@stsoc.org",
+          "orthodoxspringfield@gmail.com"
+        ],
+        "phones": [
+          "413-241-6672"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stsoc.org"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-antiochianna-west-roxbury-st-george-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "seat": "West Roxbury",
+        "address": [
+          "55 Emmonsdale Rd. PO Box 320164, West Roxbury, MA 02132-0002"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stgeorgeofboston.org",
+        "emails": [
+          "fatherghassan@live.com",
+          "stgeorgeofboston@verizon.net",
+          "stgeorgepastoralassistant@gmail.com"
+        ],
+        "phones": [
+          "617-323-0323"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stgeorgeofboston.org/contact/",
+          "https://www.stgeorgeofboston.org"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-antiochianna-worcester-st-george-cathedral",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. George Cathedral",
+        "local": "St. George Cathedral",
+        "dedication": "St. George",
+        "seat": "Worcester",
+        "address": [
+          "30 Anna St., Worcester, MA 01604-1130"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.StGeorgeWorcester.org",
+        "emails": [
+          "stgeorgeworc@gmail.com"
+        ],
+        "phones": [
+          "508-752-9150"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.StGeorgeWorcester.org/about/contact/",
+          "https://www.StGeorgeWorcester.org"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ri-antiochianna-pawtucket-st-mary-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Mary Church",
+        "local": "St. Mary Church",
+        "dedication": "St. Mary",
+        "seat": "Pawtucket",
+        "address": [
+          "249 High St., Pawtucket, RI 02860-2115"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stmarypawtucket.org",
+        "emails": [
+          "office@stmarypawtucket.org"
+        ],
+        "phones": [
+          "401-726-1202"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stmarypawtucket.org"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "bulgarian-usa": [
+      {
+        "id": "us-ma-bulgarianusa-allston-holy-resurrection-bulgarian-eastern-orthodox-church",
+        "parent": "bulgarian-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Resurrection Bulgarian Eastern Orthodox Church",
+        "local": "Holy Resurrection Bulgarian Eastern Orthodox Church",
+        "dedication": "Holy Resurrection",
+        "seat": "Allston",
+        "address": [
+          "62 Harvard Ave., Allston, MA 02134"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.bulgariandiocese.org/parishdirectory"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://hrocboston.org/",
+        "phones": [
+          "617-787-7625"
+        ],
+        "contact_sources": [
+          "https://www.bulgariandiocese.org/parishdirectory",
+          "https://hrocboston.org/ourchurch/contact.html",
+          "https://hrocboston.org/"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "frpatrick@hrocboston.org",
+          "president@hrocboston.org",
+          "rector@hrocboston.org"
+        ]
+      },
+      {
+        "id": "us-ma-bulgarianusa-brookline-st-petka-bulgarian-eastern-orthodox-church",
+        "parent": "bulgarian-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Petka Bulgarian Eastern Orthodox Church",
+        "local": "St. Petka Bulgarian Eastern Orthodox Church",
+        "dedication": "St. Petka",
+        "seat": "Brookline",
+        "address": [
+          "(Greek Orthodox Chapel) Goddard Ave., Brookline, MA 02146"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.bulgariandiocese.org/parishdirectory"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "781-933-7636"
+        ],
+        "contact_sources": [
+          "https://www.bulgariandiocese.org/parishdirectory"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-bulgarianusa-warwick-st-john-the-baptist-orthodox-monastery",
+        "parent": "bulgarian-usa",
+        "kind": "parish",
+        "rank": "Monastery",
+        "name": "St. John the Baptist Orthodox Monastery",
+        "local": "St. John the Baptist Orthodox Monastery",
+        "dedication": "St. John the Baptist",
+        "seat": "Warwick",
+        "address": [
+          "Warwick, MA"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.bulgariandiocese.org/parishdirectory"
+        ],
+        "checked": "2026-11-28"
+      }
+    ],
+    "ep-boston": [
+      {
+        "id": "us-ct-epboston-bridgeport-holy-trinity-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "dedication": "Holy Trinity",
+        "seat": "Bridgeport",
+        "address": [
+          "4070 Park Avenue, Bridgeport, CT 06604-1047"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://holytrinitybridgeport.org",
+        "phones": [
+          "203-374-5561"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9",
+          "https://holytrinitybridgeport.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "jenr@holytrinitybridgeport.org"
+        ]
+      },
+      {
+        "id": "us-ct-epboston-bristol-st-demetrios-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Demetrios Church",
+        "local": "St. Demetrios Church",
+        "dedication": "St. Demetrios",
+        "seat": "Bristol",
+        "address": [
+          "31 Brightwood Road, Bristol, CT 06010-4936"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.saintdemetriosbristol.org",
+        "phones": [
+          "860-583-3476"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9",
+          "https://www.saintdemetriosbristol.org/contact",
+          "https://www.saintdemetriosbristol.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "bristolphiloptochos@gmail.com",
+          "daugusta1@comcast.net",
+          "stdemetriosbristol@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ct-epboston-danbury-assumption-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Assumption Church",
+        "local": "Assumption Church",
+        "dedication": "Assumption",
+        "seat": "Danbury",
+        "address": [
+          "30 Clapboard Ridge Road, Danbury, CT 06811-4542"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.agoc.us",
+        "phones": [
+          "203-748-2992"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9",
+          "https://www.agoc.us/contact/",
+          "https://www.agoc.us"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "frnikolas@agoc.us",
+          "frpeter@agoc.us",
+          "office@agoc.us"
+        ]
+      },
+      {
+        "id": "us-ct-epboston-danielson-holy-trinity-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "dedication": "Holy Trinity",
+        "seat": "Danielson",
+        "address": [
+          "Post Office Box 236, Danielson, CT 06239-0236"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.holytrinitydanielson.com",
+        "phones": [
+          "860-774-6245"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9",
+          "https://www.holytrinitydanielson.com"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "holytrinity6245@att.net"
+        ]
+      },
+      {
+        "id": "us-ct-epboston-enfield-st-nicholas-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Enfield",
+        "address": [
+          "343 N. Maple St., Enfield, CT 06082-2125"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.saintnicholasorthodox.com",
+        "phones": [
+          "413-388-3529"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ct-epboston-hartford-st-george-cathedral",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. George Cathedral",
+        "local": "St. George Cathedral",
+        "dedication": "St. George",
+        "seat": "Hartford",
+        "address": [
+          "433 Fairfield Avenue, Hartford, CT 06114-2718"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://stgeorgecathedral.org/",
+        "phones": [
+          "860-956-7586"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9",
+          "https://stgeorgecathedral.org/"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "elaine@stgeorgecathedral.org"
+        ]
+      },
+      {
+        "id": "us-ct-epboston-new-britain-st-george-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "seat": "New Britain",
+        "address": [
+          "301 West Main Street, New Britain, CT 06052"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://stgeorgenb.com/",
+        "phones": [
+          "860-229-0055"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9",
+          "https://stgeorgenb.com/"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "info@stgeorgenb.com",
+          "nbstgeorge@aol.com"
+        ]
+      },
+      {
+        "id": "us-ct-epboston-new-haven-saint-basil-the-great-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saint Basil the Great Church",
+        "local": "Saint Basil the Great Church",
+        "dedication": "Saint Basil the Great",
+        "seat": "New Haven",
+        "address": [
+          "1 Tower Lane, New Haven, CT 06519"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stbasil.ct.goarch.org",
+        "phones": [
+          "203-777-8294"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ct-epboston-new-london-saint-sophia-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saint Sophia Church",
+        "local": "Saint Sophia Church",
+        "dedication": "Saint Sophia",
+        "seat": "New London",
+        "address": [
+          "200 Hempstead Street, New London, CT 06320-6205"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.saintsophianl.org",
+        "phones": [
+          "860-442-2377"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9",
+          "https://www.saintsophianl.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "office@saintsophianl.org",
+          "pkostakis@saintsophianl.org"
+        ]
+      },
+      {
+        "id": "us-ct-epboston-norwalk-st-george-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "seat": "Norwalk",
+        "address": [
+          "238 West Rocks Road, Norwalk, CT 06851-1133"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stgeorgect.org",
+        "phones": [
+          "203-849-0611"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9",
+          "https://www.stgeorgect.org/parish/contact",
+          "https://www.stgeorgect.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "fr.nick@stgeorgect.org",
+          "greekfestival@stgeorgect.org",
+          "hboyian@aol.com",
+          "office@stgeorgect.org",
+          "pcpresident@stgeorgect.org",
+          "philoptochos@stgeorgect.org",
+          "treasurer@stgeorgect.org"
+        ]
+      },
+      {
+        "id": "us-ct-epboston-norwich-holy-trinity-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "dedication": "Holy Trinity",
+        "seat": "Norwich",
+        "address": [
+          "247 Washington Street, Norwich, CT 06360-3517"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.holytrinitynorwich.org",
+        "phones": [
+          "860-887-1458"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9",
+          "https://www.holytrinitynorwich.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "info@holytrinitynorwich.org"
+        ]
+      },
+      {
+        "id": "us-ct-epboston-orange-st-barbara-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Barbara Church",
+        "local": "St. Barbara Church",
+        "dedication": "St. Barbara",
+        "seat": "Orange",
+        "address": [
+          "480 Racebrook Road, Orange, CT 06477-2514"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.saintbarbara.org",
+        "phones": [
+          "203-795-1347"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9",
+          "https://www.saintbarbara.org/our_parish/contact",
+          "https://www.saintbarbara.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "church@saintbarbara.org"
+        ]
+      },
+      {
+        "id": "us-ct-epboston-stamford-annunciation-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Annunciation Church",
+        "local": "Annunciation Church",
+        "dedication": "Annunciation",
+        "seat": "Stamford",
+        "address": [
+          "1230 Newfield Avenue, Stamford, CT 06905-1495"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.annunciationofstamford.org",
+        "phones": [
+          "203-322-2093"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ct-epboston-stamford-archangels-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Archangels Church",
+        "local": "Archangels Church",
+        "dedication": "Archangels",
+        "seat": "Stamford",
+        "address": [
+          "1527 Bedford Street, Stamford, CT 06905-4713"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.archangelsgoc.org",
+        "phones": [
+          "203-595-5902"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ct-epboston-storrs-three-hierarchs-chapel",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Three Hierarchs Chapel",
+        "local": "Three Hierarchs Chapel",
+        "dedication": "Three Hierarchs",
+        "seat": "Storrs",
+        "address": [
+          "Hellenic Studies Campus, UC-28 Dog Ln/PO.B 818, Storrs, CT 06268-0818"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "860-429-8518"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ct-epboston-waterbury-holy-trinity-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "dedication": "Holy Trinity",
+        "seat": "Waterbury",
+        "address": [
+          "937 Chase Parkway, Waterbury, CT 06708-2903"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.holytrinitywaterbury.org",
+        "phones": [
+          "203-754-5189"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9",
+          "https://www.holytrinitywaterbury.org/contact-us",
+          "https://www.holytrinitywaterbury.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "office@holytrinitywaterbury.org"
+        ]
+      },
+      {
+        "id": "us-ma-epboston-andover-sts-constantine-and-helen-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Sts. Constantine & Helen Church",
+        "local": "Sts. Constantine & Helen Church",
+        "dedication": "Sts. Constantine & Helen",
+        "seat": "Andover",
+        "address": [
+          "71 Chandler Road, Andover, MA 01810-1232"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://andoverorthodox.org",
+        "phones": [
+          "978-470-0919"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24",
+          "https://andoverorthodox.org/contact/",
+          "https://andoverorthodox.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "office@andoverorthodox.org"
+        ]
+      },
+      {
+        "id": "us-ma-epboston-arlington-st-athanasius-the-great-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Athanasius the Great Church",
+        "local": "St. Athanasius the Great Church",
+        "dedication": "St. Athanasius the Great",
+        "seat": "Arlington",
+        "address": [
+          "4 Appleton Street, Arlington, MA 02476-5966"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.saintathanasius.org",
+        "phones": [
+          "781-646-0705"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24",
+          "https://www.saintathanasius.org/about-us/clergy",
+          "https://www.saintathanasius.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "frarchon@saintathanasius.org"
+        ]
+      },
+      {
+        "id": "us-ma-epboston-boston-annunciation-cathedral",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Annunciation Cathedral",
+        "local": "Annunciation Cathedral",
+        "dedication": "Annunciation",
+        "seat": "Boston",
+        "address": [
+          "514 Parker Street, Boston, MA 02120"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://bostoncathedral.org",
+        "phones": [
+          "617-731-6633"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-epboston-boston-st-john-the-baptist-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John The Baptist Church",
+        "local": "St. John The Baptist Church",
+        "dedication": "St. John The Baptist",
+        "seat": "Boston",
+        "address": [
+          "15 Union Park Street, Boston, MA 02118-2129"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.saintjohnthebaptist.org",
+        "phones": [
+          "617-536-5692"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-epboston-braintree-st-catherine-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Catherine Church",
+        "local": "St. Catherine Church",
+        "dedication": "St. Catherine",
+        "seat": "Braintree",
+        "address": [
+          "119 Common Street, Braintree, MA 02184-1767"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stcatherinebraintree.org",
+        "phones": [
+          "781-843-0047"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24",
+          "https://www.stcatherinebraintree.org/#about-us-section",
+          "https://www.stcatherinebraintree.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "frtedt@gmail.com",
+          "office@stcatherinebraintree.org"
+        ]
+      },
+      {
+        "id": "us-ma-epboston-brockton-annunciation-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Annunciation Church",
+        "local": "Annunciation Church",
+        "dedication": "Annunciation",
+        "seat": "Brockton",
+        "address": [
+          "457 Oak Street, Brockton, MA 02301-1340"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.annunciationbrockton.org",
+        "phones": [
+          "508-559-0910"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24",
+          "https://www.annunciationbrockton.org/about-us/our-history",
+          "https://www.annunciationbrockton.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "helpdesk@annunciationbrockton.org",
+          "office@annunciationbrockton.org"
+        ]
+      },
+      {
+        "id": "us-ma-epboston-cambridge-sts-constantine-and-helen-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Sts. Constantine & Helen Church",
+        "local": "Sts. Constantine & Helen Church",
+        "dedication": "Sts. Constantine & Helen",
+        "seat": "Cambridge",
+        "address": [
+          "14 Magazine Street, Cambridge, MA 02139-3965"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stsconstantineandhelen-cambridge.org",
+        "phones": [
+          "617-876-3601"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24",
+          "https://www.stsconstantineandhelen-cambridge.org/contact/",
+          "https://www.stsconstantineandhelen-cambridge.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "saintconstantinecambridge@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ma-epboston-centerville-st-george-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "seat": "Centerville",
+        "address": [
+          "1130 Falmouth Road, Centerville, MA 02632-3022"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stgeorge-capecod.org",
+        "phones": [
+          "508-775-3045"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24",
+          "https://www.stgeorge-capecod.org/contact-us/",
+          "https://www.stgeorge-capecod.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "frtimothy@stgeorge-capecod.org",
+          "office@stgeorge-capecod.org",
+          "parishcouncil@stgeorge-capecod.org",
+          "webmaster@stgeorge-capecod.org"
+        ]
+      },
+      {
+        "id": "us-ma-epboston-chicopee-sts-constantine-and-helen-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Sts. Constantine & Helen Church",
+        "local": "Sts. Constantine & Helen Church",
+        "dedication": "Sts. Constantine & Helen",
+        "seat": "Chicopee",
+        "address": [
+          "PO Box 112, Chicopee, MA 01020"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stsconstantinehelen.ma.goarch.org",
+        "phones": [
+          "413-592-3401"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24",
+          "https://www.stsconstantinehelen.ma.goarch.org/contact",
+          "https://www.stsconstantinehelen.ma.goarch.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "dnephp@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ma-epboston-clinton-st-nicholas-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Clinton",
+        "address": [
+          "132 School Street, Clinton, MA 01510"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stnicholas.ma.goarch.org",
+        "phones": [
+          "978-365-9089"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-epboston-cohasset-nativity-assumption-of-the-virgin-mary-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Nativity-Assumption of the Virgin Mary Church",
+        "local": "Nativity-Assumption of the Virgin Mary Church",
+        "dedication": "Nativity-Assumption of the Virgin Mary",
+        "seat": "Cohasset",
+        "address": [
+          "811 Jerusalem Road, Cohasset, MA 02025-1046"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.panagiacohasset.org",
+        "phones": [
+          "781-383-4380"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24",
+          "https://www.panagiacohasset.org/contact",
+          "https://www.panagiacohasset.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "panagiaparish.com@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ma-epboston-dracut-assumption-of-the-virgin-mary-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Assumption of the Virgin Mary Church",
+        "local": "Assumption of the Virgin Mary Church",
+        "dedication": "Assumption of the Virgin Mary",
+        "seat": "Dracut",
+        "address": [
+          "1160 Mammoth Rd, Dracut, MA 01826-3147"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.assumptionchurchdracut.org",
+        "phones": [
+          "978-957-6051"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-epboston-east-longmeadow-greek-orthodox-church-of-st-luke",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Greek Orthodox Church of St. Luke",
+        "local": "Greek Orthodox Church of St. Luke",
+        "dedication": "Greek Orthodox Church of St. Luke",
+        "seat": "East Longmeadow",
+        "address": [
+          "400 Prospect Street, East Longmeadow, MA 01028"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stlukego.org",
+        "phones": [
+          "413-525-4551"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24",
+          "https://www.stlukego.org/about-us/parish-history",
+          "https://www.stlukego.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "frpklostri@gmail.com",
+          "saintlukego@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ma-epboston-fall-river-st-demetrios-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Demetrios Church",
+        "local": "St. Demetrios Church",
+        "dedication": "St. Demetrios",
+        "seat": "Fall River",
+        "address": [
+          "289 North Main Street, Fall River, MA 02720-2320"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.facebook.com/st.demetriosgreekorthodoxchurchfallriver",
+        "phones": [
+          "508-672-2121"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-epboston-fitchburg-holy-trinity-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "dedication": "Holy Trinity",
+        "seat": "Fitchburg",
+        "address": [
+          "1319 Main Street, Fitchburg, MA 01420-3033"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.holytrinity.ma.goarch.org",
+        "phones": [
+          "978-342-1216"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-epboston-haverhill-holy-apostles-sts-peter-and-paul-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Apostles Sts. Peter & Paul Church",
+        "local": "Holy Apostles Sts. Peter & Paul Church",
+        "dedication": "Holy Apostles Sts. Peter & Paul",
+        "seat": "Haverhill",
+        "address": [
+          "154-156 Winter St, Haverhill, MA 01830-5690"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.holyapostleshaverhill.org",
+        "phones": [
+          "978-373-3311"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24",
+          "https://www.holyapostleshaverhill.org/contact",
+          "https://www.holyapostleshaverhill.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "info@holyapostleshaverhill.org"
+        ]
+      },
+      {
+        "id": "us-ma-epboston-holyoke-holy-trinity-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "dedication": "Holy Trinity",
+        "seat": "Holyoke",
+        "address": [
+          "410 Main Street, Holyoke, MA 01040-5610"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.holytrinityholyoke.ma.goarch.org",
+        "phones": [
+          "413-533-9880"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24",
+          "https://www.holytrinityholyoke.ma.goarch.org/contact_us",
+          "https://www.holytrinityholyoke.ma.goarch.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "frcmoody@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ma-epboston-ipswich-assumption-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Assumption Church",
+        "local": "Assumption Church",
+        "dedication": "Assumption",
+        "seat": "Ipswich",
+        "address": [
+          "Post Office Box 6, Ipswich, MA 01938-0006"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://greekorthodoxchurchipswich.org",
+        "phones": [
+          "978-356-9730"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-epboston-lexington-st-nicholas-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Lexington",
+        "address": [
+          "17 Meriam Street, Lexington, MA 02420-5308"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://stnicholaslex.org",
+        "phones": [
+          "781-862-0315"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24",
+          "https://stnicholaslex.org/contact/",
+          "https://stnicholaslex.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "c_78ba3eb073100d92d817e6c9bab0d1a6361a1d0d007fa9c60dc393a4b86e490e@group.calendar.google.com",
+          "gparsenios@hchc.edu",
+          "office@stnicholaslex.org"
+        ]
+      },
+      {
+        "id": "us-ma-epboston-lowell-holy-trinity-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "dedication": "Holy Trinity",
+        "seat": "Lowell",
+        "address": [
+          "62 Lewis Street, Lowell, MA 01854-4213"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://holytrinitylowell.com",
+        "phones": [
+          "978-458-8092"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24",
+          "https://holytrinitylowell.com/information/contact/",
+          "https://holytrinitylowell.com"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "holytrinity.lowell@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ma-epboston-lowell-st-george-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "seat": "Lowell",
+        "address": [
+          "44 Princeton Boulevard, Lowell, MA 01851-2405"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "978-459-9147"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-epboston-lowell-transfiguration-of-our-saviour-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Transfiguration of Our Saviour Church",
+        "local": "Transfiguration of Our Saviour Church",
+        "dedication": "Transfiguration of Our Saviour",
+        "seat": "Lowell",
+        "address": [
+          "25 Father John Sarantos Way, Lowell, MA 01854-3583"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.transchurch.org",
+        "phones": [
+          "978-458-4321"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-epboston-lynn-st-george-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "seat": "Lynn",
+        "address": [
+          "54 South Common Street, Lynn, MA 01902-4495"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://stgeorgelynn.org",
+        "phones": [
+          "781-593-6162"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24",
+          "https://stgeorgelynn.org/contact/",
+          "https://stgeorgelynn.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "fralexorphanos@gmail.com",
+          "stgeorgely@aol.com"
+        ]
+      },
+      {
+        "id": "us-ma-epboston-mansfield-st-gregory-the-theologian-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Gregory The Theologian Church",
+        "local": "St. Gregory The Theologian Church",
+        "dedication": "St. Gregory The Theologian",
+        "seat": "Mansfield",
+        "address": [
+          "1007 West Street, Mansfield, MA 02048"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.saintgregorythetheologian.org",
+        "phones": [
+          "508-337-9986"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24",
+          "https://www.saintgregorythetheologian.org/contact_us.html",
+          "https://www.saintgregorythetheologian.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "festival@saintgregorythetheologian.org",
+          "fralex@saintgregorythetheologian.org",
+          "goya@stgregorythetheologian.org",
+          "office@saintgregorythetheologian.org",
+          "pc@saintgregorythetheologian.org",
+          "philoptochos@saintgregorythetheologian.org",
+          "stewardship@saintgregorythetheologian.org",
+          "sundayschool@saintgregorythetheologian.org"
+        ]
+      },
+      {
+        "id": "us-ma-epboston-marlborough-sts-anargyroi-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Sts. Anargyroi Church",
+        "local": "Sts. Anargyroi Church",
+        "dedication": "Sts. Anargyroi",
+        "seat": "Marlborough",
+        "address": [
+          "Post Office Box 381, Marlborough, MA 01752-0381"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stsanargyroi.org",
+        "phones": [
+          "508-485-2575"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24",
+          "https://www.stsanargyroi.org/about-us/patron-saints",
+          "https://www.stsanargyroi.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "webmaster@stsanargyroi.org"
+        ]
+      },
+      {
+        "id": "us-ma-epboston-newburyport-annunciation-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Annunciation Church",
+        "local": "Annunciation Church",
+        "dedication": "Annunciation",
+        "seat": "Newburyport",
+        "address": [
+          "7 Harris Street, Newburyport, MA 01950-2645"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://annunciation.ma.goarch.org",
+        "phones": [
+          "978-465-5757"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24",
+          "https://annunciation.ma.goarch.org/contact-us",
+          "https://annunciation.ma.goarch.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "agocport@gmail.com",
+          "agocportweb@gmail.com",
+          "arnie24@comcast.net",
+          "betterway77@gmail.com",
+          "dvhansen@verizon.net",
+          "elias0721@gmail.com",
+          "fr.costin@gmail.com",
+          "glas.agoc@gmail.com",
+          "jdussi1984@gmail.com",
+          "jotsiantas@gmail.com",
+          "junecate52@yahoo.com",
+          "mariaconnor@comcast.net",
+          "marianna.toumbourou@gmail.com",
+          "melrosepat1954@gmail.com",
+          "melrosepot1954@gmail.com",
+          "mensclubnbpt.agoc@gmail.com",
+          "nicholsonhall@gmail.com",
+          "zlemnios@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ma-epboston-north-dartmouth-st-george-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "seat": "North Dartmouth",
+        "address": [
+          "186 Cross Road, North Dartmouth, MA 02747"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.gosaintgeorge.com",
+        "phones": [
+          "918-356-9798"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24",
+          "https://www.gosaintgeorge.com/contact/",
+          "https://www.gosaintgeorge.com"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "fatherpeter186@gmail.com",
+          "gosaintgeorge@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ma-epboston-peabody-st-vasilios-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Vasilios Church",
+        "local": "St. Vasilios Church",
+        "dedication": "St. Vasilios",
+        "seat": "Peabody",
+        "address": [
+          "5-7 Paleologos St., Peabody, MA 01960-4452"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stvasilios.org",
+        "phones": [
+          "978-531-0777"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24",
+          "https://www.stvasilios.org/parish-contacts/",
+          "https://www.stvasilios.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "94031448504@zoomcrc.com"
+        ]
+      },
+      {
+        "id": "us-ma-epboston-pittsfield-st-george-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "seat": "Pittsfield",
+        "address": [
+          "73 Bradford Street, Pittsfield, MA 01201-4523"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stgeorgepittsfield.com",
+        "phones": [
+          "413-442-8113"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-epboston-roslindale-st-nectarios-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nectarios Church",
+        "local": "St. Nectarios Church",
+        "dedication": "St. Nectarios",
+        "seat": "Roslindale",
+        "address": [
+          "39 Belgrade Avenue, Roslindale, MA 02131-3025"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stnectariosma.org",
+        "phones": [
+          "617-327-1983"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24",
+          "https://www.stnectariosma.org/contact/parish-office",
+          "https://www.stnectariosma.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "info@stnectariosma.org"
+        ]
+      },
+      {
+        "id": "us-ma-epboston-somerville-dormition-of-the-virgin-mary-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Dormition of the Virgin Mary Church",
+        "local": "Dormition of the Virgin Mary Church",
+        "dedication": "Dormition of the Virgin Mary",
+        "seat": "Somerville",
+        "address": [
+          "29 Central Street, Somerville, MA 02143-2841"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.dormitionchurch.org",
+        "phones": [
+          "617-625-2222"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24",
+          "https://www.dormitionchurch.org/about-us",
+          "https://www.dormitionchurch.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "officeadmin@dormitionchurch.org"
+        ]
+      },
+      {
+        "id": "us-ma-epboston-southbridge-st-george-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "seat": "Southbridge",
+        "address": [
+          "Post Office Box 25, Southbridge, MA 01550-0025"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://stgeorge.ma.goarch.org",
+        "phones": [
+          "508-764-3398"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-epboston-springfield-st-george-cathedral",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. George Cathedral",
+        "local": "St. George Cathedral",
+        "dedication": "St. George",
+        "seat": "Springfield",
+        "address": [
+          "22 Saint George Road, Springfield, MA 01104-3332"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stgeorgecath.org",
+        "phones": [
+          "413-737-1496"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-epboston-watertown-taxiarchae-archangels-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Taxiarchae Archangels Church",
+        "local": "Taxiarchae Archangels Church",
+        "dedication": "Taxiarchae Archangels",
+        "seat": "Watertown",
+        "address": [
+          "25 Bigelow Avenue, Watertown, MA 02472-2041"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.goarchangels.org",
+        "phones": [
+          "617-924-8182"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24",
+          "https://www.goarchangels.org/contact-us",
+          "https://www.goarchangels.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "office@goarchangels.com"
+        ]
+      },
+      {
+        "id": "us-ma-epboston-webster-sts-constantine-and-helen-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Sts. Constantine & Helen Church",
+        "local": "Sts. Constantine & Helen Church",
+        "dedication": "Sts. Constantine & Helen",
+        "seat": "Webster",
+        "address": [
+          "73 Lake Parkway, P.O. Box 713, Webster, MA 01570-0713"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.schwebster.org",
+        "phones": [
+          "508-943-8361"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-epboston-weston-st-demetrios-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Demetrios Church",
+        "local": "St. Demetrios Church",
+        "dedication": "St. Demetrios",
+        "seat": "Weston",
+        "address": [
+          "57 Brown Street, Weston, MA 02493-2601"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stdemetriosweston.org",
+        "phones": [
+          "781-237-5561"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-epboston-woburn-annunciation-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Annunciation Church",
+        "local": "Annunciation Church",
+        "dedication": "Annunciation",
+        "seat": "Woburn",
+        "address": [
+          "70 Montvale Avenue, Woburn, MA 01801-4254"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.annunciationwoburn.org",
+        "phones": [
+          "781-935-2424"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24",
+          "https://www.annunciationwoburn.org/contact",
+          "https://www.annunciationwoburn.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "frchristos@annunciationwoburn.org",
+          "office@annunciationwoburn.net",
+          "office@annunciationwoburn.org"
+        ]
+      },
+      {
+        "id": "us-ma-epboston-worcester-st-spyridon-cathedral",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. Spyridon Cathedral",
+        "local": "St. Spyridon Cathedral",
+        "dedication": "St. Spyridon",
+        "seat": "Worcester",
+        "address": [
+          "102 Russell Street, Worcester, MA 01609-1908"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.spyridoncathedral.org",
+        "phones": [
+          "508-791-7326"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24",
+          "https://www.spyridoncathedral.org/about/contact/",
+          "https://www.spyridoncathedral.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "office@spyridoncathedral.org"
+        ]
+      },
+      {
+        "id": "us-me-epboston-bangor-st-george-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "seat": "Bangor",
+        "address": [
+          "90 Sanford Street, Bangor, ME 04401-6132"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=26"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stgeorge.me.goarch.org",
+        "phones": [
+          "207-945-9588"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=26",
+          "https://www.stgeorge.me.goarch.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "church@mestgeorge.net"
+        ]
+      },
+      {
+        "id": "us-me-epboston-lewiston-holy-trinity-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "dedication": "Holy Trinity",
+        "seat": "Lewiston",
+        "address": [
+          "155 Hogan Road, Lewiston, ME 04240"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=26"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://holytrinity.me.goarch.org",
+        "phones": [
+          "207-783-6795"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=26"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-me-epboston-portland-holy-trinity-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "dedication": "Holy Trinity",
+        "seat": "Portland",
+        "address": [
+          "133 Pleasant Street, Portland, ME 04101-3808"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=26"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://htrinityportland.org",
+        "phones": [
+          "207-774-0281"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=26",
+          "https://htrinityportland.org/about-us/",
+          "https://htrinityportland.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "frcsaran@gmail.com",
+          "htrinityportland@gmail.com"
+        ]
+      },
+      {
+        "id": "us-me-epboston-saco-st-demetrios-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Demetrios Church",
+        "local": "St. Demetrios Church",
+        "dedication": "St. Demetrios",
+        "seat": "Saco",
+        "address": [
+          "186 Bradley Street, Saco, ME 04072-3103"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=26"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stdemetriosofmaine.com",
+        "phones": [
+          "207-284-5651"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=26"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-nh-epboston-concord-holy-trinity-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "dedication": "Holy Trinity",
+        "seat": "Concord",
+        "address": [
+          "68 North State Street, Concord, NH 03301-4330"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=37"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.holytrinitynh.org",
+        "phones": [
+          "603-225-2961"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=37"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-nh-epboston-dover-annunciation-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Annunciation Church",
+        "local": "Annunciation Church",
+        "dedication": "Annunciation",
+        "seat": "Dover",
+        "address": [
+          "93 Locust Street, Dover, NH 03820-3753"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=37"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.annunciation.nh.goarch.org",
+        "phones": [
+          "603-742-7667"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=37",
+          "https://www.annunciation.nh.goarch.org/about/contact-us",
+          "https://www.annunciation.nh.goarch.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "annunciationdover@gmail.com",
+          "franthony@annunciationdover.org"
+        ]
+      },
+      {
+        "id": "us-nh-epboston-keene-st-george-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "seat": "Keene",
+        "address": [
+          "Post Office Box 392, Keene, NH 03431-0392"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=37"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stgeorgekeene.nh.goarch.org",
+        "phones": [
+          "603-352-6424"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=37",
+          "https://www.stgeorgekeene.nh.goarch.org/contact/",
+          "https://www.stgeorgekeene.nh.goarch.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "dnephp@gmail.com",
+          "stgeorge.keene@gmail.com"
+        ]
+      },
+      {
+        "id": "us-nh-epboston-laconia-taxiarchai-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Taxiarchai Church",
+        "local": "Taxiarchai Church",
+        "dedication": "Taxiarchai",
+        "seat": "Laconia",
+        "address": [
+          "P.O. Box 86, Laconia, NH 03247-0086"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=37"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://taxiarchainh.org",
+        "phones": [
+          "603-524-9415"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=37",
+          "https://taxiarchainh.org/contact",
+          "https://taxiarchainh.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "info@taxiarchainh.org",
+          "revframwilson@yahoo.com"
+        ]
+      },
+      {
+        "id": "us-nh-epboston-manchester-assumption-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Assumption Church",
+        "local": "Assumption Church",
+        "dedication": "Assumption",
+        "seat": "Manchester",
+        "address": [
+          "111 Island Pond Road, Manchester, NH 03109-4807"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=37"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.assumptionnh.org",
+        "phones": [
+          "603-623-2045"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=37",
+          "https://www.assumptionnh.org/contact_us",
+          "https://www.assumptionnh.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "fr.andrew.otto@gmail.com",
+          "info@assumptionnh.org"
+        ]
+      },
+      {
+        "id": "us-nh-epboston-manchester-st-george-cathedral",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. George Cathedral",
+        "local": "St. George Cathedral",
+        "dedication": "St. George",
+        "seat": "Manchester",
+        "address": [
+          "650 Hanover Street, Manchester, NH 03104-5306"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=37"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stgeorgenh.org",
+        "phones": [
+          "603-622-9113"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=37",
+          "https://www.stgeorgenh.org/the-parish-st-george-manchester/contact-us/",
+          "https://www.stgeorgenh.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "office@stgeorgenh.org"
+        ]
+      },
+      {
+        "id": "us-nh-epboston-manchester-st-nicholas-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Manchester",
+        "address": [
+          "1160 Bridge Street, Manchester, NH 03104-5741"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=37"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stnicholasgreekchurch.com",
+        "phones": [
+          "603-625-6115"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=37",
+          "https://www.stnicholasgreekchurch.com/about-us/worship",
+          "https://www.stnicholasgreekchurch.com"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "st.nicksgochurch@gmail.com"
+        ]
+      },
+      {
+        "id": "us-nh-epboston-nashua-st-philip-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Philip Church",
+        "local": "St. Philip Church",
+        "dedication": "St. Philip",
+        "seat": "Nashua",
+        "address": [
+          "500 West Hollis Street, Nashua, NH 03062-1314"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=37"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stphilipnashua.com",
+        "phones": [
+          "603-889-4000"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=37",
+          "https://www.stphilipnashua.com/our-church/about-us",
+          "https://www.stphilipnashua.com"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "office@stphilipnashua.com"
+        ]
+      },
+      {
+        "id": "us-nh-epboston-newport-st-vasilios-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Vasilios Church",
+        "local": "St. Vasilios Church",
+        "dedication": "St. Vasilios",
+        "seat": "Newport",
+        "address": [
+          "Post Office Box 428, Newport, NH 03773-0428"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=37"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://stvasilios.nh.goarch.org",
+        "phones": [
+          "603-863-8376"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=37",
+          "https://stvasilios.nh.goarch.org/contact/",
+          "https://stvasilios.nh.goarch.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "barbara@georgitsis.org",
+          "lmosconas@gmail.com"
+        ]
+      },
+      {
+        "id": "us-nh-epboston-portsmouth-st-nicholas-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Portsmouth",
+        "address": [
+          "40 Andrew Jarvis Drive, Portsmouth, NH 03801-5448"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=37"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stnicholasportsmouthnh.org",
+        "phones": [
+          "603-436-2733"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=37",
+          "https://www.stnicholasportsmouthnh.org/contact",
+          "https://www.stnicholasportsmouthnh.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "stnickport@gmail.com"
+        ]
+      },
+      {
+        "id": "us-nh-epboston-somersworth-assumption-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Assumption Church",
+        "local": "Assumption Church",
+        "dedication": "Assumption",
+        "seat": "Somersworth",
+        "address": [
+          "Post Office Box 110, Somersworth, NH 03878-0110"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=37"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "617-605-9846"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=37"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ri-epboston-cranston-annunciation-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Annunciation Church",
+        "local": "Annunciation Church",
+        "dedication": "Annunciation",
+        "seat": "Cranston",
+        "address": [
+          "175 Oaklawn Avenue, Cranston, RI 02920-9320"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=46"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://annunciationri.org",
+        "phones": [
+          "401-942-4188"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=46",
+          "https://annunciationri.org/about/contact/",
+          "https://annunciationri.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "fr.andrew@annunciationri.org",
+          "fr.nick@annunciationri.org",
+          "office@annunciationri.org",
+          "parishcouncil@annunciationri.org"
+        ]
+      },
+      {
+        "id": "us-ri-epboston-newport-st-spyridon-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Spyridon Church",
+        "local": "St. Spyridon Church",
+        "dedication": "St. Spyridon",
+        "seat": "Newport",
+        "address": [
+          "390 Thames Street, Newport, RI 02840"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=46"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stspyridonchurch.org",
+        "phones": [
+          "401-846-0555"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=46"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ri-epboston-pawtucket-assumption-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Assumption Church",
+        "local": "Assumption Church",
+        "dedication": "Assumption",
+        "seat": "Pawtucket",
+        "address": [
+          "97 Walcott Street, Pawtucket, RI 02860-3205"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=46"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.assumptionri.org",
+        "phones": [
+          "401-725-3127"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=46",
+          "https://www.assumptionri.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "secretary@assumptionri.org"
+        ]
+      },
+      {
+        "id": "us-vt-epboston-burlington-dormition-of-the-mother-of-god-church",
+        "parent": "ep-boston",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Dormition of The Mother Of God Church",
+        "local": "Dormition of The Mother Of God Church",
+        "dedication": "Dormition of The Mother Of God",
+        "seat": "Burlington",
+        "address": [
+          "600 South Willard Street, Burlington, VT 05401"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=54"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.gocvt.org",
+        "phones": [
+          "802-862-2155"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=54"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "mp-parishes-usa": [
+      {
+        "id": "us-ma-mpparishesusa-framingham-st-demetrios-monastery",
+        "parent": "mp-parishes-usa",
+        "kind": "parish",
+        "rank": "Monastery",
+        "name": "St. Demetrios Monastery",
+        "local": "St. Demetrios Monastery",
+        "dedication": "St. Demetrios",
+        "seat": "Framingham",
+        "address": [
+          "162 Edgell Rd, Framingham, MA 01701"
+        ],
+        "country": "US",
+        "sources": [
+          "https://mospatusa.com/parishdirectory.html"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "717-471-5825"
+        ],
+        "contact_sources": [
+          "https://mospatusa.com/parishdirectory.html"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-nh-mpparishesusa-manchester-sts-peter-and-paul-church",
+        "parent": "mp-parishes-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Sts. Peter and Paul Church",
+        "local": "Sts. Peter and Paul Church",
+        "dedication": "Sts. Peter and Paul",
+        "seat": "Manchester",
+        "address": [
+          "306 Beech Street, Manchester, NH 03103"
+        ],
+        "country": "US",
+        "sources": [
+          "https://mospatusa.com/parishdirectory.html"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "603-623-1700"
+        ],
+        "contact_sources": [
+          "https://mospatusa.com/parishdirectory.html"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "oca-albanian": [
+      {
+        "id": "us-ct-oca-al-trmsgc",
+        "parent": "oca-albanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "seat": "Trumbull",
+        "address": [
+          "5490 Main St, Trumbull, CT 06611-2932"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/CT",
+          "https://www.oca.org/parishes/oca-al-trmsgc"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stgeorgetrumbull.org",
+        "emails": [
+          "info@stgeorgetrumbull.org",
+          "lkolton@focusna.org"
+        ],
+        "phones": [
+          "203-268-1968",
+          "203-446-7195",
+          "203-878-6437",
+          "617-268-1275"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-al-trmsgc",
+          "https://www.stgeorgetrumbull.org/contact.html",
+          "https://www.stgeorgetrumbull.org"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-oca-al-bossgk",
+        "parent": "oca-albanian",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. George Cathedral",
+        "local": "St. George Cathedral",
+        "dedication": "St. George",
+        "seat": "South Boston",
+        "address": [
+          "523 E Broadway, South Boston, MA 02127-4415"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/MA",
+          "https://www.oca.org/parishes/oca-al-bossgk"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.saintgeorgecathedral.com",
+        "emails": [
+          "saintgeorgecathedral.adm@gmail.com"
+        ],
+        "phones": [
+          "508-829-6141",
+          "530-844-1152",
+          "617-268-1275"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-al-bossgk",
+          "https://www.saintgeorgecathedral.com/contactkontakt.html",
+          "https://www.saintgeorgecathedral.com"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-oca-al-natavm",
+        "parent": "oca-albanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Annunciation",
+        "local": "Church of the Annunciation",
+        "dedication": "Church of the Annunciation",
+        "seat": "Natick",
+        "address": [
+          "37 Washington St, Natick, MA 01760"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/MA",
+          "https://www.oca.org/parishes/oca-al-natavm"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.aocnatick.org",
+        "phones": [
+          "508-397-1322",
+          "508-655-7927",
+          "617-268-1275",
+          "617-654-4909",
+          "718-380-5684"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-al-natavm"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-oca-al-sousnc",
+        "parent": "oca-albanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Southbridge",
+        "address": [
+          "126 Morris St, Southbridge, MA 01550"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/MA",
+          "https://www.oca.org/parishes/oca-al-sousnc"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stnicholasma.org",
+        "phones": [
+          "508-450-1517",
+          "508-764-6226"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-al-sousnc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-oca-al-woravm",
+        "parent": "oca-albanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Assumption of the Virgin Mary Church",
+        "local": "Assumption of the Virgin Mary Church",
+        "dedication": "Assumption of the Virgin Mary",
+        "seat": "Worcester",
+        "address": [
+          "535 Salisbury St, Worcester, MA 01609-1307"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/MA",
+          "https://www.oca.org/parishes/oca-al-woravm"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stmarysalbanianchurch.org",
+        "phones": [
+          "508-415-4863",
+          "508-756-1241",
+          "617-268-1275",
+          "774-239-3509",
+          "774-276-1263"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-al-woravm",
+          "https://www.stmarysalbanianchurch.org/contact.html",
+          "https://www.stmarysalbanianchurch.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "smc.worc@gmail.com"
+        ]
+      }
+    ],
+    "oca-new-england": [
+      {
+        "id": "us-ct-oca-ne-anstsc",
+        "parent": "oca-new-england",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Three Saints Church",
+        "local": "Three Saints Church",
+        "dedication": "Three Saints",
+        "seat": "Ansonia",
+        "address": [
+          "26 Howard Ave, Ansonia, CT 06401-2208"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/CT",
+          "https://www.oca.org/parishes/oca-ne-anstsc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "threesaintschurch@gmail.com"
+        ],
+        "phones": [
+          "203-734-3988",
+          "203-735-0117",
+          "203-924-0936"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ne-anstsc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ct-oca-ne-bdrhgc",
+        "parent": "oca-new-england",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Ghost Church",
+        "local": "Holy Ghost Church",
+        "dedication": "Holy Ghost",
+        "seat": "Bridgeport",
+        "address": [
+          "1510 E Main St, Bridgeport, CT 06608"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/CT",
+          "https://www.oca.org/parishes/oca-ne-bdrhgc"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://holyghostbpt.com/",
+        "emails": [
+          "holyghostbpt1894@gmail.com"
+        ],
+        "phones": [
+          "203-334-5700",
+          "203-387-3882",
+          "203-521-3456",
+          "312-961-6097"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ne-bdrhgc",
+          "https://holyghostbpt.com/contact.html",
+          "https://holyghostbpt.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ct-oca-ne-bhlspp",
+        "parent": "oca-new-england",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "SS. Peter and Paul Mission",
+        "local": "SS. Peter and Paul Mission",
+        "dedication": "SS. Peter and Paul",
+        "seat": "Bethel",
+        "address": [
+          "93 Dodgingtown Rd, Bethel, CT 06801"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/CT",
+          "https://www.oca.org/parishes/oca-ne-bhlspp"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://peterpaulbethel.com",
+        "phones": [
+          "203-270-8209",
+          "203-426-4698",
+          "203-791-9994",
+          "845-356-3028"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ne-bhlspp"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ct-oca-ne-clisam",
+        "parent": "oca-new-england",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Alexis of Wilkes-Barre Church",
+        "local": "St. Alexis of Wilkes-Barre Church",
+        "dedication": "St. Alexis of Wilkes-Barre",
+        "seat": "Clinton",
+        "address": [
+          "108 E Main St, Clinton, CT 06413-0134"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/CT",
+          "https://www.oca.org/parishes/oca-ne-clisam"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stalexischurch.org",
+        "phones": [
+          "808-341-1813",
+          "860-322-2906",
+          "860-664-9434"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ne-clisam",
+          "https://www.stalexischurch.org/contact",
+          "https://www.stalexischurch.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "hichurchcloud@gmail.com",
+          "priest@stalexischurch.net"
+        ]
+      },
+      {
+        "id": "us-ct-oca-ne-harasc",
+        "parent": "oca-new-england",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "All Saints Church",
+        "local": "All Saints Church",
+        "dedication": "All Saints",
+        "seat": "Hartford",
+        "address": [
+          "205 Scarborough St, Hartford, CT 06105"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/CT",
+          "https://www.oca.org/parishes/oca-ne-harasc"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://allsaintshartford.org",
+        "emails": [
+          "info@allsaintshartford.org"
+        ],
+        "phones": [
+          "860-278-6387",
+          "860-647-7221"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ne-harasc",
+          "https://allsaintshartford.org"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ct-oca-ne-merspp",
+        "parent": "oca-new-england",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "SS. Peter and Paul Church",
+        "local": "SS. Peter and Paul Church",
+        "dedication": "SS. Peter and Paul",
+        "seat": "Meriden",
+        "address": [
+          "54 Park Ave, Meriden, CT 06450"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/CT",
+          "https://www.oca.org/parishes/oca-ne-merspp"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.sspeterpaul.org",
+        "phones": [
+          "203-237-4539",
+          "203-630-3283",
+          "860-250-9028"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ne-merspp",
+          "https://www.sspeterpaul.org/contact.html",
+          "https://www.sspeterpaul.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "chancellor@ocadne.org",
+          "ctdean@ocadne.org",
+          "president@sspeterpaul.org",
+          "priest@sspeterpaul.org"
+        ]
+      },
+      {
+        "id": "us-ct-oca-ne-nbrhtc",
+        "parent": "oca-new-england",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "dedication": "Holy Trinity",
+        "seat": "New Britain",
+        "address": [
+          "305 Washington St, New Britain, CT 06051"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/CT",
+          "https://www.oca.org/parishes/oca-ne-nbrhtc"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.htocnb.org",
+        "phones": [
+          "860-223-1976",
+          "860-794-3346"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ne-nbrhtc",
+          "https://www.htocnb.org/contact.html",
+          "https://www.htocnb.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "rector@htocnb.org"
+        ]
+      },
+      {
+        "id": "us-ct-oca-ne-nehhxc",
+        "parent": "oca-new-england",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Transfiguration Church",
+        "local": "Holy Transfiguration Church",
+        "dedication": "Holy Transfiguration",
+        "seat": "New Haven",
+        "address": [
+          "285 Alden Ave, New Haven, CT 06515-2113"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/CT",
+          "https://www.oca.org/parishes/oca-ne-nehhxc"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.holytransfigurationnh.org",
+        "phones": [
+          "203-387-3882"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ne-nehhxc",
+          "https://www.holytransfigurationnh.org/contact.html",
+          "https://www.holytransfigurationnh.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "info@holytransfigurationnh.org"
+        ]
+      },
+      {
+        "id": "us-ct-oca-ne-nwcsnc",
+        "parent": "oca-new-england",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Norwich",
+        "address": [
+          "33 Convent Ave, Norwich, CT 06360"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/CT",
+          "https://www.oca.org/parishes/oca-ne-nwcsnc"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://stnicholasnorwich.org/",
+        "phones": [
+          "203-387-3882",
+          "860-245-0647",
+          "860-887-6763"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ne-nwcsnc",
+          "https://stnicholasnorwich.org/contact.html",
+          "https://stnicholasnorwich.org/"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "dezegarac72@gmail.com",
+          "voyts90@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ct-oca-ne-shaasm",
+        "parent": "oca-new-england",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "All Saints of North America Church",
+        "local": "All Saints of North America Church",
+        "dedication": "All Saints of North America",
+        "seat": "Salisbury",
+        "address": [
+          "313 Twin Lakes Rd, Salisbury, CT 06068"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/CT",
+          "https://www.oca.org/parishes/oca-ne-shaasm"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.allsaintsofamerica.us",
+        "phones": [
+          "508-963-9709",
+          "860-824-1340"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ne-shaasm",
+          "https://www.allsaintsofamerica.us/contact_information.html",
+          "https://www.allsaintsofamerica.us"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "allsaintsofamericact@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ct-oca-ne-sobcsm",
+        "parent": "oca-new-england",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Christ the Savior Church",
+        "local": "Christ the Savior Church",
+        "dedication": "Christ the Savior",
+        "seat": "Southbury",
+        "address": [
+          "1070 Roxbury Rd, Southbury, CT 06488"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/CT",
+          "https://www.oca.org/parishes/oca-ne-sobcsm"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.christsaviorchurch.org",
+        "phones": [
+          "203-267-1330",
+          "603-832-6791"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ne-sobcsm",
+          "https://www.christsaviorchurch.org/contact.html",
+          "https://www.christsaviorchurch.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "frmoseslocke@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ct-oca-ne-stahac",
+        "parent": "oca-new-england",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Assumption Church",
+        "local": "Holy Assumption Church",
+        "dedication": "Holy Assumption",
+        "seat": "Stamford",
+        "address": [
+          "141 Den Rd, Stamford, CT 06903"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/CT",
+          "https://www.oca.org/parishes/oca-ne-stahac"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://stmaryofstamford.org",
+        "phones": [
+          "203-329-9933"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ne-stahac",
+          "https://stmaryofstamford.org/contact.html",
+          "https://stmaryofstamford.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "admin@stmaryofstamford.org"
+        ]
+      },
+      {
+        "id": "us-ct-oca-ne-terscm",
+        "parent": "oca-new-england",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "SS. Cyril and Methodius Church",
+        "local": "SS. Cyril and Methodius Church",
+        "dedication": "SS. Cyril and Methodius",
+        "seat": "Terryville",
+        "address": [
+          "34 Fairview Ave, Terryville, CT 06786-6329"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/CT",
+          "https://www.oca.org/parishes/oca-ne-terscm"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.terryvilleorthodoxchurch.org",
+        "emails": [
+          "terryvilleorthodoxchurch@gmail.com"
+        ],
+        "phones": [
+          "860-489-3220",
+          "860-582-3631"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ne-terscm",
+          "https://www.terryvilleorthodoxchurch.org/contact.html",
+          "https://www.terryvilleorthodoxchurch.org"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ct-oca-ne-wilhtc",
+        "parent": "oca-new-england",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "dedication": "Holy Trinity",
+        "seat": "Willimantic",
+        "address": [
+          "414 Valley St, Willimantic, CT 06226-2008"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/CT",
+          "https://www.oca.org/parishes/oca-ne-wilhtc"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.orthodoxct.org",
+        "phones": [
+          "860-983-2012"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ne-wilhtc",
+          "https://www.orthodoxct.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "fathermarc@orthodoxct.org",
+          "treasurer@orthodoxct.org"
+        ]
+      },
+      {
+        "id": "us-ma-oca-ne-boshtk",
+        "parent": "oca-new-england",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Holy Trinity Cathedral",
+        "local": "Holy Trinity Cathedral",
+        "dedication": "Holy Trinity",
+        "seat": "Boston",
+        "address": [
+          "165 Park Dr, Boston, MA 02215"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/MA",
+          "https://www.oca.org/parishes/oca-ne-boshtk"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.holytrinityorthodox.org/",
+        "emails": [
+          "dntheodore@holytrinityorthodox.org",
+          "webmaster1@holytrinityorthodox.org",
+          "webmaster@holytrinityorthodox.org"
+        ],
+        "phones": [
+          "252-325-4505",
+          "401-658-3336",
+          "617-262-9490"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ne-boshtk",
+          "https://www.holytrinityorthodox.org/contact",
+          "https://www.holytrinityorthodox.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-oca-ne-mayhac",
+        "parent": "oca-new-england",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Annunciation Church",
+        "local": "Holy Annunciation Church",
+        "dedication": "Holy Annunciation",
+        "seat": "Maynard",
+        "address": [
+          "15 Prospect St, Maynard, MA 01754"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/MA",
+          "https://www.oca.org/parishes/oca-ne-mayhac"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://holyannunciationchurch.org/",
+        "emails": [
+          "haocmaynard1914@gmail.com"
+        ],
+        "phones": [
+          "978-740-0367",
+          "978-897-4364",
+          "978-897-7695"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ne-mayhac",
+          "https://holyannunciationchurch.org/contactus/",
+          "https://holyannunciationchurch.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-oca-ne-plysme",
+        "parent": "oca-new-england",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Mark of Ephesus Church",
+        "local": "St. Mark of Ephesus Church",
+        "dedication": "St. Mark of Ephesus",
+        "seat": "Kingston",
+        "address": [
+          "261 Main St, Kingston, MA 02364"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/MA",
+          "https://www.oca.org/parishes/oca-ne-plysme"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://stmarkofephesusma.org",
+        "phones": [
+          "401-658-3336",
+          "508-697-3928",
+          "508-927-6220",
+          "781-585-8907"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ne-plysme",
+          "https://stmarkofephesusma.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "stmarkofephesuskingstonma@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ma-oca-ne-ptfsnc",
+        "parent": "oca-new-england",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Pittsfield",
+        "address": [
+          "1304 North St, Pittsfield, MA 01201-1541"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/MA",
+          "https://www.oca.org/parishes/oca-ne-ptfsnc"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stnicholaspittsfield.org",
+        "phones": [
+          "413-442-2669",
+          "508-963-9709"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ne-ptfsnc",
+          "https://www.stnicholaspittsfield.org/contact.html",
+          "https://www.stnicholaspittsfield.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "fjkreta@snet.net"
+        ]
+      },
+      {
+        "id": "us-ma-oca-ne-salsnc",
+        "parent": "oca-new-england",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Salem",
+        "address": [
+          "64 Forrester St, Salem, MA 01970-4038"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/MA",
+          "https://www.oca.org/parishes/oca-ne-salsnc"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://orthodoxsalem.com/",
+        "phones": [
+          "330-409-5789",
+          "617-774-8406",
+          "978-744-5869",
+          "978-854-2466"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ne-salsnc",
+          "https://orthodoxsalem.com/about-us/#new-visitors",
+          "https://orthodoxsalem.com/"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "frlawrencesoper@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ma-oca-ne-spispp",
+        "parent": "oca-new-england",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "SS. Peter and Paul Church",
+        "local": "SS. Peter and Paul Church",
+        "dedication": "SS. Peter and Paul",
+        "seat": "Springfield",
+        "address": [
+          "118 Carew St, Springfield, MA 01104"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/MA",
+          "https://www.oca.org/parishes/oca-ne-spispp"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "203-387-3882",
+          "413-250-8257",
+          "413-427-8944",
+          "413-540-6354"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ne-spispp"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-me-oca-ne-dimcsm",
+        "parent": "oca-new-england",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Christ the Savior Mission",
+        "local": "Christ the Savior Mission",
+        "dedication": "Christ the Savior",
+        "seat": "Brewer",
+        "address": [
+          "425 S Main St, Brewer, ME 04412"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/ME",
+          "https://www.oca.org/parishes/oca-ne-dimcsm"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://orthodoxmaine.org",
+        "phones": [
+          "207-478-3088"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ne-dimcsm",
+          "https://orthodoxmaine.org/contactus.html",
+          "https://orthodoxmaine.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "contact@orthodoxmaine.org",
+          "pastor@orthodoxmaine.org"
+        ]
+      },
+      {
+        "id": "us-nh-oca-ne-berhrc",
+        "parent": "oca-new-england",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Resurrection Church",
+        "local": "Holy Resurrection Church",
+        "dedication": "Holy Resurrection",
+        "seat": "Berlin",
+        "address": [
+          "20 Petrograd St, Berlin, NH 03570-1216"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/NH",
+          "https://www.oca.org/parishes/oca-ne-berhrc"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://hrocberlin.org/",
+        "phones": [
+          "603-586-7050",
+          "603-752-2254",
+          "630-788-4682",
+          "802-485-4719",
+          "802-673-4042"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ne-berhrc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-nh-oca-ne-clahrc",
+        "parent": "oca-new-england",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Resurrection Church",
+        "local": "Holy Resurrection Church",
+        "dedication": "Holy Resurrection",
+        "seat": "Claremont",
+        "address": [
+          "99 Sullivan St, Claremont, NH 03743"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/NH",
+          "https://www.oca.org/parishes/oca-ne-clahrc"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.hroc.org",
+        "phones": [
+          "603-542-6273",
+          "802-457-1002"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ne-clahrc"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ri-oca-ne-cumdht",
+        "parent": "oca-new-england",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Dormition of the Virgin Mary Church",
+        "local": "Dormition of the Virgin Mary Church",
+        "dedication": "Dormition of the Virgin Mary",
+        "seat": "Cumberland",
+        "address": [
+          "71 Manville Hill Rd, Cumberland, RI 02864"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/RI",
+          "https://www.oca.org/parishes/oca-ne-cumdht"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.holydormition.com",
+        "phones": [
+          "401-658-0038",
+          "401-658-3336"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ne-cumdht"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-vt-oca-ne-mplsja",
+        "parent": "oca-new-england",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Jacob of Alaska Mission",
+        "local": "St. Jacob of Alaska Mission",
+        "dedication": "St. Jacob of Alaska",
+        "seat": "Northfield Falls",
+        "address": [
+          "376 Vt Rt 12 North, Northfield Falls, VT 05664"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/VT",
+          "https://www.oca.org/parishes/oca-ne-mplsja"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stjacobofalaska.org",
+        "phones": [
+          "802-372-4361",
+          "802-485-3000",
+          "802-673-4042"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ne-mplsja",
+          "https://www.stjacobofalaska.org/contact.html",
+          "https://www.stjacobofalaska.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "sjachurchvt@gmail.com"
+        ]
+      },
+      {
+        "id": "us-vt-oca-ne-sjbsom",
+        "parent": "oca-new-england",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Olga Mission",
+        "local": "St. Olga Mission",
+        "dedication": "St. Olga",
+        "seat": "St. Johnsbury",
+        "address": [
+          "1265 Main Street, St. Johnsbury, VT 05819"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/VT",
+          "https://www.oca.org/parishes/oca-ne-sjbsom"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://stolga.org",
+        "phones": [
+          "603-243-0383",
+          "802-356-2472"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ne-sjbsom",
+          "https://stolga.org/#contact",
+          "https://stolga.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "chair@stolga.org",
+          "priest@stolga.org",
+          "secretary@stolga.org"
+        ]
+      },
+      {
+        "id": "us-vt-oca-ne-svthtc",
+        "parent": "oca-new-england",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "dedication": "Holy Trinity",
+        "seat": "Springfield",
+        "address": [
+          "90 Park St, Springfield, VT 05156"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/VT",
+          "https://www.oca.org/parishes/oca-ne-svthtc"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.htocvt.org",
+        "phones": [
+          "603-391-2372",
+          "802-885-2615",
+          "802-885-8126"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ne-svthtc",
+          "https://www.htocvt.org/contacts.html",
+          "https://www.htocvt.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "dclcustom1@gmail.com",
+          "frmirceageana@gmail.com",
+          "htocvt@gmail.com"
+        ]
+      }
+    ],
+    "oca-romanian": [
+      {
+        "id": "us-ct-oca-ro-bdrsdc",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Dimitrie Church",
+        "local": "St. Dimitrie Church",
+        "dedication": "St. Dimitrie",
+        "seat": "Easton",
+        "address": [
+          "504 Sport Hill Rd, Easton, CT 06612"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/CT",
+          "https://www.oca.org/parishes/oca-ro-bdrsdc"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://stdimitrieeaston.org",
+        "phones": [
+          "203-261-3490",
+          "203-268-8237",
+          "646-578-2844"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-bdrsdc",
+          "https://stdimitrieeaston.org/contact.html",
+          "https://stdimitrieeaston.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "lkolton@focusna.org",
+          "stdrocsecty@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ct-oca-ro-harhxm",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Transfiguration Church",
+        "local": "Holy Transfiguration Church",
+        "dedication": "Holy Transfiguration",
+        "seat": "Manchester",
+        "address": [
+          "2 Winter St, Manchester, CT 06040"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/CT",
+          "https://www.oca.org/parishes/oca-ro-harhxm"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.holytransfigurationct.org",
+        "phones": [
+          "860-529-7747"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-harhxm",
+          "https://www.holytransfigurationct.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "holytransfigurationct@gmail.com",
+          "mold_dany@sbcglobal.net"
+        ]
+      },
+      {
+        "id": "us-ma-oca-ro-camnvm",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Nativity of the Ever Virgin Mary Church",
+        "local": "Nativity of the Ever Virgin Mary Church",
+        "dedication": "Nativity of the Ever Virgin Mary",
+        "seat": "Chelsea",
+        "address": [
+          "8 Addison St, Chelsea, MA"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/MA",
+          "https://www.oca.org/parishes/oca-ro-camnvm"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.sfantamariaboston.org/",
+        "phones": [
+          "714-522-5705",
+          "857-207-2200"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-camnvm"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-nh-oca-ro-mhtsjs",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John of Suceava Church",
+        "local": "St. John of Suceava Church",
+        "dedication": "St. John of Suceava",
+        "seat": "Manchester",
+        "address": [
+          "2013 Elm St, Manchester, NH"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/NH",
+          "https://www.oca.org/parishes/oca-ro-mhtsjs"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "603-247-1553"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-mhtsjs"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ri-oca-ro-womsjb",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Baptist Church",
+        "local": "St. John the Baptist Church",
+        "dedication": "St. John the Baptist",
+        "seat": "Woonsocket",
+        "address": [
+          "501 E School St, Woonsocket, RI 02895-1375"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/RI",
+          "https://www.oca.org/parishes/oca-ro-womsjb"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stjohnroc.org",
+        "phones": [
+          "401-766-3343",
+          "919-218-8277"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-womsjb",
+          "https://www.stjohnroc.org/contact.html",
+          "https://www.stjohnroc.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "danielflorean@gmail.com"
+        ]
+      }
+    ],
+    "romanian-americas": [
+      {
+        "id": "us-ct-romanianamericas-shelton-holy-brancoveanu-martyrs-romanian-orthodox-mission",
+        "parent": "romanian-americas",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Holy Brancoveanu Martyrs Romanian Orthodox Mission",
+        "local": "Holy Brancoveanu Martyrs Romanian Orthodox Mission",
+        "dedication": "Holy Brancoveanu Martyrs",
+        "seat": "Shelton",
+        "address": [
+          "183 Howe Avenue, Shelton, CT 06484"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory",
+          "https://www.mitropolia.us/index.php/ro/structura/director-parohii/270-misiunea-sf-martiri-brancoveni-fairfield-ct"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://stbrancoveanu.org/",
+        "emails": [
+          "cececata@yahoo.com",
+          "ileanamarina63@gmail.com",
+          "mihai.faur@ymail.com",
+          "stbrancoveni@gmail.com"
+        ],
+        "phones": [
+          "203-209-0983",
+          "665-596-4935",
+          "917-208-9573",
+          "952-457-6560"
+        ],
+        "contact_sources": [
+          "https://www.mitropolia.us/index.php/ro/structura/director-parohii/270-misiunea-sf-martiri-brancoveni-fairfield-ct",
+          "https://stbrancoveanu.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-romanianamericas-andover-saint-parascheva-romanian-orthodox-church",
+        "parent": "romanian-americas",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saint Parascheva Romanian Orthodox Church",
+        "local": "Saint Parascheva Romanian Orthodox Church",
+        "dedication": "Saint Parascheva",
+        "seat": "Andover",
+        "address": [
+          "264-266 Lowell St, Andover, MA 01810"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory",
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/319-st-parascheva-romanian-orthodox-church-wakefield-ma"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.saintparascheva.org/",
+        "emails": [
+          "danaflorea@gmail.com",
+          "gsorescu@gmail.com",
+          "priest@saintparascheva.org",
+          "stparascheva@comcast.net",
+          "teodora_padure@yahoo.com"
+        ],
+        "phones": [
+          "617-957-2318",
+          "781-224-4158",
+          "781-246-8677",
+          "781-534-1111",
+          "857-249-6512",
+          "978-458-5852"
+        ],
+        "contact_sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/319-st-parascheva-romanian-orthodox-church-wakefield-ma",
+          "https://www.saintparascheva.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-romanianamericas-shrewsbury-saint-nicholas-romanian-orthodox-church",
+        "parent": "romanian-americas",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saint Nicholas Romanian Orthodox Church",
+        "local": "Saint Nicholas Romanian Orthodox Church",
+        "dedication": "Saint Nicholas",
+        "seat": "Shrewsbury",
+        "address": [
+          "34 Gold St, Shrewsbury, MA 01545"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory",
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/311-st-nicholas-romanian-orthodox-church-shrewsbury-ma"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stnicholaschurch.org/",
+        "emails": [
+          "concusergiu22usa@yahoo.com",
+          "gdemake@charter.net",
+          "r.vasileaileni@gmail.com"
+        ],
+        "phones": [
+          "508-320-0645",
+          "508-845-0088",
+          "508-845-8850",
+          "774-239-7804",
+          "781-492-1588"
+        ],
+        "contact_sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/311-st-nicholas-romanian-orthodox-church-shrewsbury-ma",
+          "https://www.stnicholaschurch.org/contact/",
+          "https://www.stnicholaschurch.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-romanianamericas-southbridge-saint-michael-s-romanian-orthodox-church",
+        "parent": "romanian-americas",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saint Michael's Romanian Orthodox Church",
+        "local": "Saint Michael's Romanian Orthodox Church",
+        "dedication": "Saint Michael's",
+        "seat": "Southbridge",
+        "address": [
+          "16 Romanian Ave, Southbridge, MA 01550"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory",
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/312-st-michael-romanian-orthodox-church-southbridge-ma"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stmichaelorthodox.com/",
+        "emails": [
+          "fr.john_downie71@yahoo.com",
+          "jenbo31@aol.com",
+          "joshua@seigler.net",
+          "spirothomo@gmail.com",
+          "stmichaelromanianorthodox@gmail.com"
+        ],
+        "phones": [
+          "351-213-0533",
+          "434-465-5674",
+          "508-765-5276",
+          "508-801-3030",
+          "774-200-8043"
+        ],
+        "contact_sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/312-st-michael-romanian-orthodox-church-southbridge-ma",
+          "https://www.stmichaelorthodox.com/about-us",
+          "https://www.stmichaelorthodox.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ru-eastern-america-rocor": [
+      {
+        "id": "us-ct-rueasternamericarocor-enfield-st-nicholas-orthodox-church",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Orthodox Church",
+        "local": "St. Nicholas Orthodox Church",
+        "dedication": "St. Nicholas",
+        "seat": "Enfield",
+        "address": [
+          "343 North Maple St., Enfield, CT 06082"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listings/",
+          "https://directory.synod.com/listing/332/st-nicholas-orthodox-church/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stnicholasorthodox.org",
+        "emails": [
+          "fbcrowley@gmail.com",
+          "frdanielb@gmail.com"
+        ],
+        "phones": [
+          "413-598-0118"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/332/st-nicholas-orthodox-church/",
+          "https://www.stnicholasorthodox.org/contact.html",
+          "https://www.stnicholasorthodox.org"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ct-rueasternamericarocor-hartford-st-panteleimon-church",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Panteleimon Church",
+        "local": "St. Panteleimon Church",
+        "dedication": "St. Panteleimon",
+        "seat": "Hartford",
+        "address": [
+          "19 Becket St., Hartford, CT 06114-2402"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listings/",
+          "https://directory.synod.com/listing/331/st-panteleimon-church/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://sprocor.org/",
+        "emails": [
+          "mail@russianchurchct.org"
+        ],
+        "phones": [
+          "860-956-8899"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/331/st-panteleimon-church/",
+          "https://sprocor.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ct-rueasternamericarocor-norwich-the-orthodox-church-of-the-holy-new-martyrs-and-confessors-of-ru",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "The Orthodox Church of the Holy New Martyrs and Confessors of Russia",
+        "local": "The Orthodox Church of the Holy New Martyrs and Confessors of Russia",
+        "dedication": "The Orthodox Church of the Holy New Martyrs and Confessors of Russia",
+        "seat": "Norwich",
+        "address": [
+          "364 Canterbury Turnpike, Norwich, CT 06360"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listings/",
+          "https://directory.synod.com/listing/329/the-orthodox-church-of-the-holy-new-martyrs-and/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.holynewmartyrs.org/",
+        "emails": [
+          "admin@holynewmartyrs.org",
+          "deacon@holynewmartyrs.org",
+          "frstephen@holynewmartyrs.org"
+        ],
+        "phones": [
+          "860-822-6688"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/329/the-orthodox-church-of-the-holy-new-martyrs-and/",
+          "https://www.holynewmartyrs.org/contacts.html",
+          "https://www.holynewmartyrs.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ct-rueasternamericarocor-southbury-st-sergius-russian-orthodox-chapel",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "St. Sergius Russian Orthodox Chapel",
+        "local": "St. Sergius Russian Orthodox Chapel",
+        "dedication": "St. Sergius Russian",
+        "seat": "Southbury",
+        "address": [
+          "Russian Village Rd., Southbury, CT 06488"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listings/",
+          "https://directory.synod.com/listing/334/st-sergius-russian-orthodox-chapel/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "constantine.semyanko@hs.utc.com"
+        ],
+        "phones": [
+          "860-668-4336"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/334/st-sergius-russian-orthodox-chapel/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ct-rueasternamericarocor-stratford-church-of-the-presentation-of-christ-in-the-temple",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Presentation of Christ in the Temple",
+        "local": "Church of the Presentation of Christ in the Temple",
+        "dedication": "Church of the Presentation of Christ in the Temple",
+        "seat": "Stratford",
+        "address": [
+          "5 Wheeler Terrace, Stratford, CT 06497"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listings/",
+          "https://directory.synod.com/listing/333/church-of-the-presentation-of-christ-in-the-temple/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.presentationofchrist.org",
+        "emails": [
+          "semyankoc@gmail.com",
+          "semyankoc@yahoo.com"
+        ],
+        "phones": [
+          "203-375-8342"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/333/church-of-the-presentation-of-christ-in-the-temple/",
+          "https://www.presentationofchrist.org/contact",
+          "https://www.presentationofchrist.org"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ct-rueasternamericarocor-stratford-st-nicholas-orthodox-church",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Orthodox Church",
+        "local": "St. Nicholas Orthodox Church",
+        "dedication": "St. Nicholas",
+        "seat": "Stratford",
+        "address": [
+          "1 Honeyspot Rd., Stratford, CT 06497"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listings/",
+          "https://directory.synod.com/listing/330/st-nicholas-orthodox-church/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stnicholasstratford.org/",
+        "emails": [
+          "frdimitri@gmail.com",
+          "frdimitrij@gmail.com",
+          "johnnykendallsr@gmail.com",
+          "rector@stnicholasstratford.org",
+          "stnicholasparishnews-join@stnicholasstratford.org"
+        ],
+        "phones": [
+          "203-386-9516"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/330/st-nicholas-orthodox-church/",
+          "https://www.stnicholasstratford.org/contact.html",
+          "https://www.stnicholasstratford.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-rueasternamericarocor-hingham-protection-of-the-most-holy-theotokos-western-rite-study-society",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Protection of the Most Holy Theotokos Western Rite Study Society",
+        "local": "Protection of the Most Holy Theotokos Western Rite Study Society",
+        "dedication": "Protection of the Most Holy Theotokos Western Rite Study Society",
+        "seat": "Hingham",
+        "address": [
+          "188 South Street, Unit B, Hingham, MA 02043"
+        ],
+        "country": "US",
+        "sources": [
+          "https://eadiocese.org/massachusetts.html",
+          "https://eadiocese.org/parishes.html?type=details&id=171"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "webmaster@eadiocese.org"
+        ],
+        "phones": [
+          "178-173-2248",
+          "178-173-2249",
+          "178-585-0177",
+          "179-148-5383",
+          "179-373-7419",
+          "179-380-0526",
+          "179-442-0594",
+          "179-510-8025",
+          "179-587-8035",
+          "201-940-7340",
+          "339-228-8490",
+          "815-411-5524"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes.html?type=details&id=171"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-rueasternamericarocor-ipswich-orthodox-church-of-st-john-the-russian",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Orthodox Church of St. John the Russian",
+        "local": "Orthodox Church of St. John the Russian",
+        "dedication": "Orthodox Church of St. John the Russian",
+        "seat": "Ipswich",
+        "address": [
+          "16 Mt. Pleasant Avenue, Ipswich, MA 01938"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listings/",
+          "https://directory.synod.com/listing/385/orthodox-church-of-st-john-the-russian/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stjohntherussian.com",
+        "phones": [
+          "978-380-6499"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/385/orthodox-church-of-st-john-the-russian/",
+          "https://www.stjohntherussian.com"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "frspyridon44@gmail.com",
+          "info@stjohnrussian.org"
+        ]
+      },
+      {
+        "id": "us-ma-rueasternamericarocor-methuen-st-xenia-orthodox-church",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Xenia Orthodox Church",
+        "local": "St. Xenia Orthodox Church",
+        "dedication": "St. Xenia",
+        "seat": "Methuen",
+        "address": [
+          "PO Box 147, Methuen, MA 01844"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listings/",
+          "https://directory.synod.com/listing/387/st-xenia-orthodox-church/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stxenia.org/",
+        "emails": [
+          "bp.michael@stxenia.org",
+          "frmichael@stxenia.org",
+          "warden@stxenia.org"
+        ],
+        "phones": [
+          "978-204-0428"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/387/st-xenia-orthodox-church/",
+          "https://www.stxenia.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-rueasternamericarocor-millbury-holy-protection-orthodox-mission",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Holy Protection Orthodox Mission",
+        "local": "Holy Protection Orthodox Mission",
+        "dedication": "Holy Protection",
+        "seat": "Millbury",
+        "address": [
+          "7 Mayfair Dr., Millbury, MA 01527"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listings/",
+          "https://directory.synod.com/listing/390/holy-protection-orthodox-mission/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frmaximosmcintyre@gmail.com"
+        ],
+        "phones": [
+          "508-641-5672"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/390/holy-protection-orthodox-mission/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-rueasternamericarocor-roslindale-russian-orthodox-church-of-the-epiphany",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Russian Orthodox Church of the Epiphany",
+        "local": "Russian Orthodox Church of the Epiphany",
+        "dedication": "Russian Orthodox Church of the Epiphany",
+        "seat": "Roslindale",
+        "address": [
+          "963 South St., Roslindale, MA 02131"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listings/",
+          "https://directory.synod.com/listing/386/russian-orthodox-church-of-the-epiphany/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.bostonrussianchurch.org/",
+        "phones": [
+          "617-327-3663"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/386/russian-orthodox-church-of-the-epiphany/",
+          "https://www.bostonrussianchurch.org/contact.html",
+          "https://www.bostonrussianchurch.org/"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "frthos@hotmail.com",
+          "frvictor@comcast.net",
+          "webmaster@bostonrussianchurch.org"
+        ]
+      },
+      {
+        "id": "us-me-rueasternamericarocor-caribou-holy-archangels-mission",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Holy Archangels Mission",
+        "local": "Holy Archangels Mission",
+        "dedication": "Holy Archangels",
+        "seat": "Caribou",
+        "address": [
+          "PO Box 301, Caribou, ME 04736"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listings/",
+          "https://directory.synod.com/listing/400/holy-archangels-mission/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://caribouorthodox.com/",
+        "emails": [
+          "frandrewmerritt@protonmail.com"
+        ],
+        "phones": [
+          "207-999-9397"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/400/holy-archangels-mission/",
+          "https://caribouorthodox.com/about-us/",
+          "https://caribouorthodox.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-me-rueasternamericarocor-drew-plantation-surety-of-sinners-orthodox-mission",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Surety of Sinners Orthodox Mission",
+        "local": "Surety of Sinners Orthodox Mission",
+        "dedication": "Surety of Sinners",
+        "seat": "Drew Plantation",
+        "address": [
+          "53 Andrews Road, Drew Plantation, ME 04497"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listings/",
+          "https://directory.synod.com/listing/395/surety-of-sinners-orthodox-mission/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frinnocentns@gmail.com"
+        ],
+        "phones": [
+          "207-456-7575",
+          "902-467-0174"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/395/surety-of-sinners-orthodox-mission/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-me-rueasternamericarocor-richmond-st-alexander-nevsky-orthodox-church",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Alexander Nevsky Orthodox Church",
+        "local": "St. Alexander Nevsky Orthodox Church",
+        "dedication": "St. Alexander Nevsky",
+        "seat": "Richmond",
+        "address": [
+          "15 Church Street, Richmond, ME 04357-1307"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listings/",
+          "https://directory.synod.com/listing/394/st-alexander-nevsky-orthodox-church/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.saintalexandernevskychurch.org/",
+        "emails": [
+          "frchad7@gmail.com",
+          "rector@saintalexandernevskychurch.org"
+        ],
+        "phones": [
+          "207-582-8656",
+          "207-588-2048"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/394/st-alexander-nevsky-orthodox-church/",
+          "https://www.saintalexandernevskychurch.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-me-rueasternamericarocor-surry-st-innocent-of-alaska-mission",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Innocent of Alaska Mission",
+        "local": "St. Innocent of Alaska Mission",
+        "dedication": "St. Innocent of Alaska",
+        "seat": "Surry",
+        "address": [
+          "46 Heron Cove Ln, Surry, ME 04684"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listings/",
+          "https://directory.synod.com/listing/615/st-innocent-of-alaska-mission/"
+        ],
+        "checked": "2026-11-28"
+      },
+      {
+        "id": "us-me-rueasternamericarocor-waterville-holy-archangels-orthodox-church",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Archangels Orthodox Church",
+        "local": "Holy Archangels Orthodox Church",
+        "dedication": "Holy Archangels",
+        "seat": "Waterville",
+        "address": [
+          "54 North St., Waterville, ME 04901"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listings/",
+          "https://directory.synod.com/listing/397/holy-archangels-orthodox-church/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.holyarchangelsmaine.org/",
+        "emails": [
+          "abrahamfortier@yahoo.com"
+        ],
+        "phones": [
+          "207-737-4378"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/397/holy-archangels-orthodox-church/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-vt-rueasternamericarocor-winooski-saint-michael-the-archangel-orthodox-mission",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Saint Michael the Archangel Orthodox Mission",
+        "local": "Saint Michael the Archangel Orthodox Mission",
+        "dedication": "Saint Michael the Archangel",
+        "seat": "Winooski",
+        "address": [
+          "276 East Allen Street, Winooski, VT 05404"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listings/",
+          "https://directory.synod.com/listing/552/saint-michael-the-archangel-orthodox-mission/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://archangelmichaelmission.com/",
+        "emails": [
+          "orthodoxvermont@gmail.com"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/552/saint-michael-the-archangel-orthodox-mission/",
+          "https://archangelmichaelmission.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "serbian-eastern": [
+      {
+        "id": "us-ma-serbianeastern-cambridge-st-sava-serbian-orthodox-church",
+        "parent": "serbian-eastern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "ST SAVA SERBIAN ORTHODOX CHURCH",
+        "local": "ST SAVA SERBIAN ORTHODOX CHURCH",
+        "dedication": "ST SAVA",
+        "seat": "Cambridge",
+        "address": [
+          "41 Alewife Brook Parkway, Cambridge, MA 02140"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=state"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stsavaboston.org",
+        "emails": [
+          "fatheraco@comcast.net",
+          "parishoffice@stsavaboston.org",
+          "president@stsavaboston.org",
+          "stsavachurchboston@gmail.com"
+        ],
+        "phones": [
+          "617-674-4035"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=state",
+          "https://www.stsavaboston.org/contact.html",
+          "https://www.stsavaboston.org"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-me-serbianeastern-biddeford-synaxis-of-serbian-saints-serbian-orthodox-parish",
+        "parent": "serbian-eastern",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "SYNAXIS OF SERBIAN SAINTS SERBIAN ORTHODOX PARISH",
+        "local": "SYNAXIS OF SERBIAN SAINTS SERBIAN ORTHODOX PARISH",
+        "dedication": "SYNAXIS OF SERBIAN SAINTS",
+        "seat": "Biddeford",
+        "address": [
+          "Adams Street #35, Biddeford, ME 04005"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=state"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fatherivan@maine.rr.com"
+        ],
+        "phones": [
+          "207-571-9611"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=state"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "uoc-usa": [
+      {
+        "id": "us-ct-uocusa-bridgeport-st-mary-protectress-parish",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "St. Mary Protectress Parish",
+        "local": "St. Mary Protectress Parish",
+        "dedication": "St. Mary Protectress",
+        "seat": "Bridgeport",
+        "address": [
+          "10 Oakwood St, Bridgeport, CT 06606"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://stmarysprotection.org",
+        "phones": [
+          "203-374-8812"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes",
+          "https://stmarysprotection.org/contact.html",
+          "https://stmarysprotection.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "alexandermasliuk@sbcglobal.net"
+        ]
+      },
+      {
+        "id": "us-ct-uocusa-new-britain-st-mary-parish",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "St. Mary Parish",
+        "local": "St. Mary Parish",
+        "dedication": "St. Mary",
+        "seat": "New Britain",
+        "address": [
+          "54 Winter St, New Britain, CT 06051"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "860-229-3833"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ct-uocusa-new-haven-st-mary-protectress-parish",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "St. Mary Protectress Parish",
+        "local": "St. Mary Protectress Parish",
+        "dedication": "St. Mary Protectress",
+        "seat": "New Haven",
+        "address": [
+          "50 Fowler St, New Haven, CT 06515"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "203-619-3925"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ma-uocusa-boston-st-andrew-parish",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "St. Andrew Parish",
+        "local": "St. Andrew Parish",
+        "dedication": "St. Andrew",
+        "seat": "Boston",
+        "address": [
+          "24 Orchardhill Rd, Boston, MA 02130"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://ukrainianorthodox.org",
+        "phones": [
+          "617-522-3323"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes",
+          "https://ukrainianorthodox.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "hello@ukraineforward.org",
+          "yna@comcast.net"
+        ]
+      },
+      {
+        "id": "us-ri-uocusa-woonsocket-st-michael-parish",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "St. Michael Parish",
+        "local": "St. Michael Parish",
+        "dedication": "St. Michael",
+        "seat": "Woonsocket",
+        "address": [
+          "74 Harris Ave, Woonsocket, RI 02895"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://stmichaeluoc.org",
+        "phones": [
+          "401-762-3939"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes",
+          "https://stmichaeluoc.org/about-us/",
+          "https://stmichaeluoc.org"
+        ],
+        "contact_checked": "2026-11-28",
+        "emails": [
+          "borislavkroner@gmail.com"
+        ]
+      }
+    ]
+  }
+}

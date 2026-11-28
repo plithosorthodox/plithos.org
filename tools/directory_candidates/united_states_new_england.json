@@ -1,0 +1,180 @@
+{
+  "v": 1,
+  "country": "US",
+  "states": ["CT", "MA", "ME", "NH", "RI", "VT"],
+  "checked": "2026-11-28",
+  "published_summary": {
+    "acrod": 3,
+    "albanian-americas": 1,
+    "antiochian-na": 13,
+    "bulgarian-usa": 3,
+    "ep-boston": 73,
+    "mp-parishes-usa": 2,
+    "oca-albanian": 5,
+    "oca-new-england": 27,
+    "oca-romanian": 5,
+    "romanian-americas": 4,
+    "ru-eastern-america-rocor": 17,
+    "serbian-eastern": 2,
+    "uoc-usa": 5,
+    "worship_bodies": 160
+  },
+  "state_summary": {"CT": 48, "MA": 74, "ME": 11, "NH": 15, "RI": 7, "VT": 5},
+  "type_summary": {"Cathedral": 8, "Chapel": 2, "Church": 132, "Mission": 10, "Monastery": 2, "Parish": 6},
+  "contact_summary": {
+    "with_body_site": 142,
+    "with_email": 117,
+    "with_phone": 156,
+    "with_any_contact": 158
+  },
+  "contact_value_summary": {"public_emails": 228, "public_phones": 247},
+  "held_summary": {"held_bodies": 9},
+  "assembly_comparison": {
+    "dated_listings": 161,
+    "current_matches": 152,
+    "held_stale_closed_or_duplicate": 9,
+    "current_bodies_omitted": 8,
+    "sources": ["https://www.assemblyofbishops.org/directories/parishes"],
+    "state_results": [
+      {"state": "CT", "dated_listings": 50, "current_matches": 47, "held": 3, "omitted": 1, "sources": ["https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=9"]},
+      {"state": "MA", "dated_listings": 73, "current_matches": 70, "held": 3, "omitted": 4, "sources": ["https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=24"]},
+      {"state": "ME", "dated_listings": 10, "current_matches": 10, "held": 0, "omitted": 1, "sources": ["https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=26"]},
+      {"state": "NH", "dated_listings": 16, "current_matches": 15, "held": 1, "omitted": 0, "sources": ["https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=37"]},
+      {"state": "RI", "dated_listings": 8, "current_matches": 7, "held": 1, "omitted": 0, "sources": ["https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=46"]},
+      {"state": "VT", "dated_listings": 4, "current_matches": 3, "held": 1, "omitted": 2, "sources": ["https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=54"]}
+    ]
+  },
+  "official_jurisdiction_audit": [
+    {"parent": "acrod", "current_count": 3, "published_count": 3, "sources": ["https://www.acrod.org/directories/search/parishes?state=CT&searchType=parish"]},
+    {"parent": "albanian-americas", "current_count": 1, "published_count": 1, "sources": ["https://albaniandiocese-ep.org/who-we-are/parishes"]},
+    {"parent": "antiochian-na", "current_count": 13, "published_count": 13, "sources": ["https://www.antiochian.us/parishes"]},
+    {"parent": "bulgarian-usa", "current_count": 3, "published_count": 3, "sources": ["https://www.bulgariandiocese.org/parishdirectory"]},
+    {"parent": "ep-boston", "current_count": 73, "published_count": 73, "sources": ["https://parishdirectory.goarch.org/"]},
+    {"parent": "mp-parishes-usa", "current_count": 2, "published_count": 2, "sources": ["https://mospatusa.com/parishdirectory.html"]},
+    {"parent": "oca-albanian", "current_count": 5, "published_count": 5, "sources": ["https://www.oca.org/parishes/state/CT", "https://www.oca.org/parishes/state/MA"]},
+    {"parent": "oca-new-england", "current_count": 27, "published_count": 27, "sources": ["https://www.oca.org/parishes/state/CT", "https://www.oca.org/parishes/state/MA", "https://www.oca.org/parishes/state/VT"]},
+    {"parent": "oca-romanian", "current_count": 5, "published_count": 5, "sources": ["https://www.oca.org/parishes/state/CT", "https://www.oca.org/parishes/state/MA", "https://www.oca.org/parishes/state/NH"]},
+    {"parent": "romanian-americas", "current_count": 4, "published_count": 4, "sources": ["https://www.mitropolia.us/index.php/en/structure/parish-directory"]},
+    {"parent": "ru-eastern-america-rocor", "current_count": 17, "published_count": 17, "sources": ["https://directory.synod.com/listings/", "https://eadiocese.org/churches"]},
+    {"parent": "serbian-eastern", "current_count": 2, "published_count": 2, "sources": ["https://www.serborth.org/parishes?sortby=state"]},
+    {"parent": "uoc-usa", "current_count": 5, "published_count": 5, "sources": ["https://www.uocofusa.org/directories_parishes"]},
+    {"parent": "oca-bulgarian", "current_count": 0, "published_count": 0, "sources": ["https://www.oca.org/parishes/state/CT", "https://www.oca.org/parishes/state/MA"]},
+    {"parent": "oca-west", "current_count": 0, "published_count": 0, "sources": ["https://www.oca.org/parishes/state/CT", "https://www.oca.org/parishes/state/MA"]},
+    {"parent": "ep-denver", "current_count": 0, "published_count": 0, "sources": ["https://www.denver.goarch.org/about/parishes"]},
+    {"parent": "ep-san-francisco", "current_count": 0, "published_count": 0, "sources": ["https://sanfran.goarch.org/parishes/"]},
+    {"parent": "serbian-midwestern", "current_count": 0, "published_count": 0, "sources": ["https://newgracanica.org/parishes/"]},
+    {"parent": "serbian-western", "current_count": 0, "published_count": 0, "sources": ["https://westsrbdio.org/diocesan-news/"]},
+    {"parent": "ru-mid-america-rocor", "current_count": 0, "published_count": 0, "sources": ["https://directory.synod.com/listings/"]},
+    {"parent": "ru-western-america-rocor", "current_count": 0, "published_count": 0, "sources": ["https://www.wadiocese.org/churches"]},
+    {"parent": "mk-america-canada", "current_count": 0, "published_count": 0, "sources": ["https://www.m-p-c.org/?page_id=164"]},
+    {"parent": "ge-north-america", "current_count": 0, "published_count": 0, "sources": ["https://www.eklesia.us/georgian-orthodox-churches/"]},
+    {"parent": "ukraine-ocu", "current_count": 0, "published_count": 0, "sources": ["https://www.ocuusa.com/parishes"]},
+    {"parent": "ep-slavic-vicariate", "current_count": 0, "published_count": 0, "sources": ["https://www.goarch.org/-/vicariate-slavic-tradition"]},
+    {"parent": "ep-mon-st-irene", "current_count": 0, "published_count": 0, "sources": ["https://www.stirene.org/dependencies---iotaepsilonrho940-muepsilontau972chiiotaalpha.html"]},
+    {"parent": "ep-mon-alabama", "current_count": 0, "published_count": 0, "sources": ["https://www.goarch.org/parishes"]},
+    {"parent": "ep-palestinian-jordanian-vicariate", "current_count": 0, "published_count": 0, "sources": ["https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities"]}
+  ],
+  "candidates": [
+    {
+      "candidate_id": "us-ct-goarch-ansonia-holy-trinity",
+      "parent": "ep-boston",
+      "status": "hold-merged",
+      "reason": "The dated Assembly listing identifies Holy Trinity in Ansonia as merged with St. Barbara in Orange, and the current GOARCH Connecticut roster no longer carries Ansonia as a separate worship body.",
+      "sources": ["https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=9", "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9"]
+    },
+    {
+      "candidate_id": "us-ct-oca-waterbury-nativity-holy-virgin-mary",
+      "parent": "oca-new-england",
+      "status": "hold-absent-current-roster",
+      "reason": "The dated Assembly listing remains, but the current OCA Connecticut roster does not carry a Waterbury body.",
+      "sources": ["https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=9", "https://www.oca.org/parishes/state/CT"]
+    },
+    {
+      "candidate_id": "us-ct-acrod-stratford-st-john-silver-lane",
+      "parent": "acrod",
+      "status": "hold-superseded-duplicate",
+      "reason": "The dated Assembly listing at 600 Silver Lane is a superseded duplicate of the current ACROD St. John the Baptist body at 1240 Broadbridge Avenue.",
+      "sources": ["https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=9", "https://www.acrod.org/directories/search/parishes?state=CT&searchType=parish"]
+    },
+    {
+      "candidate_id": "us-ma-oca-west-hyannisport-our-lady-kazan",
+      "parent": "oca-new-england",
+      "status": "hold-absent-current-roster",
+      "reason": "The dated Assembly listing remains, but the current OCA Massachusetts roster does not carry the chapel.",
+      "sources": ["https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=24", "https://www.oca.org/parishes/state/MA"]
+    },
+    {
+      "candidate_id": "us-ma-rocor-worcester-christ-the-savior-mission",
+      "parent": "ru-eastern-america-rocor",
+      "status": "hold-absent-current-roster",
+      "reason": "The dated Assembly listing remains, but the current ROCOR Synodal directory does not carry the Worcester mission.",
+      "sources": ["https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=24", "https://directory.synod.com/listings/"]
+    },
+    {
+      "candidate_id": "us-ma-rocor-framingham-st-john-shanghai-san-francisco",
+      "parent": "ru-eastern-america-rocor",
+      "status": "hold-absent-current-roster",
+      "reason": "The dated Assembly listing remains, but the current ROCOR Synodal directory no longer carries a Framingham body under this name.",
+      "sources": ["https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=24", "https://directory.synod.com/listings/"]
+    },
+    {
+      "candidate_id": "us-nh-goarch-franklin-transfiguration",
+      "parent": "ep-boston",
+      "status": "hold-absent-current-roster",
+      "reason": "The dated Assembly listing remains, but the current GOARCH New Hampshire roster does not carry the Franklin body.",
+      "sources": ["https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=37", "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=37"]
+    },
+    {
+      "candidate_id": "us-ri-rocor-pawtucket-st-cuthbert",
+      "parent": "ru-eastern-america-rocor",
+      "status": "hold-moved",
+      "reason": "The dated Assembly listing places St. Cuthbert in Pawtucket, but the current ROCOR Synodal directory places the body in Hedgesville, West Virginia.",
+      "sources": ["https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=46", "https://directory.synod.com/listing/518/st-cuthbert-western-rite-orthodox-church/"]
+    },
+    {
+      "candidate_id": "us-vt-goarch-rutland-st-nicholas",
+      "parent": "ep-boston",
+      "status": "hold-absent-current-roster",
+      "reason": "The dated Assembly listing remains, but the current GOARCH Vermont roster does not carry the Rutland body.",
+      "sources": ["https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=54", "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=54"]
+    }
+  ],
+  "reconciliations": [
+    {"row_id": "us-vt-oca-ne-sjbsom", "note": "The mission was founded in 2026 and appears in the current OCA roster although the dated Assembly Vermont result does not include it.", "sources": ["https://www.oca.org/parishes/oca-ne-sjbsom", "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=54"]},
+    {"row_id": "us-ma-rueasternamericarocor-millbury-holy-protection-orthodox-mission", "note": "The current Synodal directory carries the Millbury mission although the dated Assembly Massachusetts result does not include it.", "sources": ["https://directory.synod.com/listing/390/holy-protection-orthodox-mission/", "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=24"]},
+    {"row_id": "us-ma-rueasternamericarocor-hingham-protection-of-the-most-holy-theotokos-western-rite-study-society", "note": "The current Eastern American Diocese roster carries the Hingham study society although the dated Assembly Massachusetts result does not include it.", "sources": ["https://eadiocese.org/parishes.html?type=details&id=171", "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=24"]},
+    {"row_id": "us-me-rueasternamericarocor-drew-plantation-surety-of-sinners-orthodox-mission", "note": "The current Synodal directory carries the Drew Plantation mission although the dated Assembly Maine result does not include it.", "sources": ["https://directory.synod.com/listing/395/surety-of-sinners-orthodox-mission/", "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=26"]},
+    {"row_id": "us-vt-rueasternamericarocor-winooski-saint-michael-the-archangel-orthodox-mission", "note": "The current Synodal directory carries the Winooski mission although the dated Assembly Vermont result does not include it.", "sources": ["https://directory.synod.com/listing/552/saint-michael-the-archangel-orthodox-mission/", "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=54"]},
+    {"row_id": "us-ma-bulgarianusa-warwick-st-john-the-baptist-orthodox-monastery", "note": "The current Bulgarian Diocese roster carries the Warwick monastery although the dated Assembly Massachusetts result does not include it.", "sources": ["https://www.bulgariandiocese.org/parishdirectory", "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=24"]},
+    {"row_id": "us-ma-mpparishesusa-framingham-st-demetrios-monastery", "note": "The current Moscow Patriarchal Parishes roster carries the Framingham monastery although the dated Assembly Massachusetts result does not include it.", "sources": ["https://mospatusa.com/parishdirectory.html", "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=24"]},
+    {"row_id": "us-ct-romanianamericas-shelton-holy-brancoveanu-martyrs-romanian-orthodox-mission", "note": "The current Romanian-language Metropolia entry and body site place the mission in Shelton, while the English roster page retains Fairfield and the dated Assembly result omits it.", "sources": ["https://www.mitropolia.us/index.php/ro/structura/director-parohii/270-misiunea-sf-martiri-brancoveni-fairfield-ct", "https://stbrancoveanu.org/", "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=9"]},
+    {"row_id": "us-ct-epboston-enfield-st-nicholas-church", "note": "The dated Assembly result labels the Enfield body closed, but the current GOARCH Connecticut roster carries it at 343 North Maple Street, so the current competent roster controls publication.", "sources": ["https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9", "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=9"]},
+    {"row_id": "us-me-rueasternamericarocor-surry-st-innocent-of-alaska-mission", "note": "The current Synodal directory places the mission in Surry; the dated Assembly result retains Bucksport.", "sources": ["https://directory.synod.com/listing/615/st-innocent-of-alaska-mission/", "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=26"]},
+    {"row_id": "us-me-rueasternamericarocor-caribou-holy-archangels-mission", "note": "The current Synodal directory uses the Caribou mailing location; the dated Assembly result retains Limestone.", "sources": ["https://directory.synod.com/listing/400/holy-archangels-mission/", "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=26"]},
+    {"row_id": "us-ma-antiochianna-brookfield-emmanuel-church", "note": "The current body site records the completed move to 11 Lincoln Street in Brookfield; the current Antiochian roster and dated Assembly result still retain Warren.", "sources": ["https://www.antiochian.us/parishes", "https://eorthodox.org/contact"]}
+  ],
+  "contact_exclusions": [
+    {"row_id": "us-ma-bulgarianusa-warwick-st-john-the-baptist-orthodox-monastery", "reason": "The current official roster supplies only Warwick, Massachusetts and no public body contact.", "sources": ["https://www.bulgariandiocese.org/parishdirectory"]},
+    {"row_id": "us-me-rueasternamericarocor-surry-st-innocent-of-alaska-mission", "reason": "The current official listing supplies a location but no public body contact.", "sources": ["https://directory.synod.com/listing/615/st-innocent-of-alaska-mission/"]}
+  ],
+  "site_exclusions": [
+    {"row_id": "us-ma-bulgarianusa-brookline-st-petka-bulgarian-eastern-orthodox-church", "reason": "No current body-owned site was found in the official roster or public contact review.", "sources": ["https://www.bulgariandiocese.org/parishdirectory"]},
+    {"row_id": "us-ma-bulgarianusa-warwick-st-john-the-baptist-orthodox-monastery", "reason": "No current body-owned site was found in the official roster or public contact review.", "sources": ["https://www.bulgariandiocese.org/parishdirectory"]},
+    {"row_id": "us-ct-epboston-storrs-three-hierarchs-chapel", "reason": "No current body-owned site was found in the official roster or public contact review.", "sources": ["https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=9"]},
+    {"row_id": "us-ma-epboston-lowell-st-george-church", "reason": "No current body-owned site was found in the official roster or public contact review.", "sources": ["https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=24"]},
+    {"row_id": "us-nh-epboston-somersworth-assumption-church", "reason": "No current body-owned site was found in the official roster or public contact review.", "sources": ["https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=37"]},
+    {"row_id": "us-ma-mpparishesusa-framingham-st-demetrios-monastery", "reason": "No current body-owned site was found in the official roster or public contact review.", "sources": ["https://mospatusa.com/parishdirectory.html"]},
+    {"row_id": "us-ct-oca-ne-anstsc", "reason": "No current body-owned site was found in the official roster or public contact review.", "sources": ["https://www.oca.org/parishes/oca-ne-anstsc"]},
+    {"row_id": "us-ma-oca-ne-spispp", "reason": "No current body-owned site was found in the official roster or public contact review.", "sources": ["https://www.oca.org/parishes/oca-ne-spispp"]},
+    {"row_id": "us-nh-oca-ro-mhtsjs", "reason": "No current body-owned site was found in the official roster or public contact review.", "sources": ["https://www.oca.org/parishes/oca-ro-mhtsjs"]},
+    {"row_id": "us-ct-rueasternamericarocor-southbury-st-sergius-russian-orthodox-chapel", "reason": "No current body-owned site was found in the official roster or public contact review.", "sources": ["https://directory.synod.com/listing/334/st-sergius-russian-orthodox-chapel/"]},
+    {"row_id": "us-ma-rueasternamericarocor-millbury-holy-protection-orthodox-mission", "reason": "The official roster's former Blogspot address returns not found, and no current body-owned site was found.", "sources": ["https://directory.synod.com/listing/390/holy-protection-orthodox-mission/"]},
+    {"row_id": "us-ma-rueasternamericarocor-hingham-protection-of-the-most-holy-theotokos-western-rite-study-society", "reason": "No current body-owned site was found in the official roster or public contact review.", "sources": ["https://eadiocese.org/parishes.html?type=details&id=171"]},
+    {"row_id": "us-me-rueasternamericarocor-drew-plantation-surety-of-sinners-orthodox-mission", "reason": "No current body-owned site was found in the official roster or public contact review.", "sources": ["https://directory.synod.com/listing/395/surety-of-sinners-orthodox-mission/"]},
+    {"row_id": "us-me-rueasternamericarocor-surry-st-innocent-of-alaska-mission", "reason": "No current body-owned site was found in the official roster or public contact review.", "sources": ["https://directory.synod.com/listing/615/st-innocent-of-alaska-mission/"]},
+    {"row_id": "us-me-serbianeastern-biddeford-synaxis-of-serbian-saints-serbian-orthodox-parish", "reason": "No current body-owned site was found in the official roster or public contact review.", "sources": ["https://www.serborth.org/parishes?sortby=state"]},
+    {"row_id": "us-nh-mpparishesusa-manchester-sts-peter-and-paul-church", "reason": "The listed body site does not provide a valid TLS certificate, and no usable current body-owned HTTPS site was found.", "sources": ["https://mospatusa.com/parishdirectory.html"]},
+    {"row_id": "us-ct-uocusa-new-britain-st-mary-parish", "reason": "No current body-owned site was found in the official roster or public contact review.", "sources": ["https://www.uocofusa.org/directories_parishes"]},
+    {"row_id": "us-ct-uocusa-new-haven-st-mary-protectress-parish", "reason": "No current body-owned site was found in the official roster or public contact review.", "sources": ["https://www.uocofusa.org/directories_parishes"]}
+  ]
+}
