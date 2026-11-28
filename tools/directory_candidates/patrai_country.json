@@ -1,0 +1,1035 @@
+{
+  "checked": "2026-11-28",
+  "official_church_links": 238,
+  "published_linked_churches": 236,
+  "published_regional_only": 2,
+  "official_monastery_links": 12,
+  "published_monasteries": 10,
+  "published_total": 248,
+  "regional_table_body_rows": 187,
+  "candidates": [
+    {
+      "note": "Malformed phone for Ι.Ν. Αγίου Νικολάου Πατρών: 2612-75022",
+      "sources": [
+        "https://www.i-m-patron.gr/?section=4333&language=el_GR&itemid4337=4685&detail4337=1"
+      ]
+    },
+    {
+      "note": "Malformed phone for Ι.Ν. Αγίου Δημητρίου Πορτών: 261092310",
+      "sources": [
+        "https://www.i-m-patron.gr/?section=4333&language=el_GR&itemid4337=4835&detail4337=1"
+      ]
+    },
+    {
+      "note": "Body site could not be verified at capture: https://agiosioannispatron.blogspot.com/",
+      "sources": [
+        "https://www.i-m-patron.gr/?section=4333&language=el_GR&itemid4337=4678&detail4337=1",
+        "https://agiosioannispatron.blogspot.com/"
+      ]
+    },
+    {
+      "note": "Body site could not be verified at capture: https://agiosbasiliospatras.wordpress.com",
+      "sources": [
+        "https://www.i-m-patron.gr/?section=4333&language=el_GR&itemid4337=4666&detail4337=1",
+        "https://agiosbasiliospatras.wordpress.com"
+      ]
+    },
+    {
+      "note": "Patras directory link 5420 is Saint Alexios, a metochion of Agia Lavra, already gr-kalavryta-202. It is not duplicated under Patras.",
+      "sources": [
+        "https://www.i-m-patron.gr/?section=4333&language=el_GR&itemid4337=5420&detail4337=1"
+      ]
+    },
+    {
+      "note": "Saint Athanasios 4819 is named for Platanovrysi while the same profile selects Pournarokastro. Hold until an official source resolves locality.",
+      "sources": [
+        "https://www.i-m-patron.gr/?section=4333&language=el_GR&itemid4337=4819&detail4337=1"
+      ]
+    },
+    {
+      "note": "The structured Saint Nicholas Patras telephone field has nine digits and is held. The complete number printed in the contact text is treated separately below.",
+      "sources": [
+        "https://www.i-m-patron.gr/?section=4333&language=el_GR&itemid4337=4685&detail4337=1"
+      ]
+    },
+    {
+      "note": "The Saint Nicholas detail gives a complete ten-digit telephone in its contact text even though its structured field omits a digit. The complete number is published from that same page.",
+      "sources": ["https://www.i-m-patron.gr/?section=4333&language=el_GR&itemid4337=4685&detail4337=1"]
+    },
+    {
+      "note": "The official monastery filter classifies Babioti as historic and inactive, although the detail describes it as an Omblou metochion. The Taxiarches monastery is explicitly abandoned. Both are held pending active status.",
+      "sources": [
+        "https://www.i-m-patron.gr/ieres-mones",
+        "https://www.i-m-patron.gr/?section=4438&language=el_GR&itemid4441=5469&detail4441=1",
+        "https://www.i-m-patron.gr/?section=4438&language=el_GR&itemid4441=5300&detail4441=1"
+      ]
+    },
+    {
+      "note": "The Patras regional table names Saint Demetrius of Zakynthos, while the linked church profile calls it Saint Dionysios of Zakynthos. The profile identity is used once; the inconsistent regional name is held.",
+      "sources": [
+        "https://www.i-m-patron.gr/arxieratikes-perifereies",
+        "https://www.i-m-patron.gr/?section=4333&language=el_GR&itemid4337=4674&detail4337=1"
+      ]
+    }
+  ],
+  "regional_mapping": [
+  {
+    "place": "Πάτρα",
+    "name": "Ευαγγελίστρια (Μητροπολιτικός)",
+    "id": "gr-patrai-4658"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Άγιος Ανδρέας",
+    "id": "gr-patrai-4659"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Άγιος Ανδρέας Εγλυκάδος",
+    "id": "gr-patrai-4660"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Ανάληψις του Κυρίου Ψαροφαΐου",
+    "id": "gr-patrai-4661"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Άγιος Αιμιλιανού Ταραμπούρα",
+    "id": "gr-patrai-4662"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Άγιοι Απόστολοι",
+    "id": "gr-patrai-4663"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Άγιοι Αποστόλοι Μπεγουλακίου",
+    "id": "gr-patrai-4664"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Άγια Βαρβάρα",
+    "id": "gr-patrai-4665"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Άγ. Βασιλείος Γλαύκου",
+    "id": "gr-patrai-4666"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Άγιος Γεράσιμος",
+    "id": "gr-patrai-4667"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Αγ. Γεώργιος Ιτεών",
+    "id": "gr-patrai-4668"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Άγιος Γεώργιος Λάγγουρα",
+    "id": "gr-patrai-4669"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Άγιος Δημήτριος",
+    "id": "gr-patrai-4670"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Αγ. Δημήτριος Σκιόσσας",
+    "id": "gr-patrai-4671"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Αγ. Δημήτριος Προαστείου",
+    "id": "gr-patrai-4672"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Άγιος Δημήτριος Ρωμανού",
+    "id": "gr-patrai-4673"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Άγιος Δημήτριος έν Ζακύνθω",
+    "id": "gr-patrai-4674"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Άγιος Διονύσιος Αρεοπαγίτης",
+    "id": "gr-patrai-4675"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Άγιος Ελευθέριος Νέου Δρόμου",
+    "id": "gr-patrai-4465"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Αγία Ειρήνη Ρηγανοκάμπου",
+    "id": "gr-patrai-4676"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Άγιος Ιωακείμ Νοτενών",
+    "id": "gr-patrai-4677"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Άγιος Ιωάννης Πρόδρομος &Ρώσος",
+    "id": "gr-patrai-4678"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Αγ. Ιωάννης Πρόδρομος & Απόστολοι Ζαβλανίου",
+    "id": "gr-patrai-4679"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Άγιος Κωνσταντίνος & Ελένη Αγυιάς",
+    "id": "gr-patrai-4680"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Αγ. Κωνσταντίνος & Ελένη Αρόης",
+    "id": "gr-patrai-4681"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Αγ. Κωνσταντίνος & Ελένη Βελβιτσίου",
+    "id": "gr-patrai-4682"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Αγία Μαρίνα Μακρυγιάννη",
+    "id": "gr-patrai-4683"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Άγιος Νεκτάριος",
+    "id": "gr-patrai-4684"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Άγιος Νικόλαος",
+    "id": "gr-patrai-4685"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Άγιος Νικόλαος Συχαινών",
+    "id": "gr-patrai-4686"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Αγία Παρασκευή",
+    "id": "gr-patrai-4687"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Άγιος Παντελεήμων Προαστείου",
+    "id": "gr-patrai-4688"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Αγ. Πάντες Περιβόλας",
+    "id": "gr-patrai-4689"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Άγιος Παύλος",
+    "id": "gr-patrai-4690"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Αγία Σοφία",
+    "id": "gr-patrai-4691"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Άγιος Σπυρίδων Λεύκας",
+    "id": "gr-patrai-4692"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Αγία Τριάς",
+    "id": "gr-patrai-4693"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Αγίας Τριάς Γλαύκου",
+    "id": "gr-patrai-4694"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Αγία Τριάς Καρυάς",
+    "id": "gr-patrai-4695"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Άγιος Φανούριος",
+    "id": "gr-patrai-4696"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Αγία Φωτεινή",
+    "id": "gr-patrai-4697"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Άγιος Χαράλαμπος και Άγιος Αντώνιος Ιτεών",
+    "id": "gr-patrai-4698"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Ζωοδόχος Πηγή Περιβόλας",
+    "id": "gr-patrai-4699"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Ζωοδόχος Πηγή Προαστείου",
+    "id": "gr-patrai-4700"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Κοίμησις Θεοτόκου Ελεκύστρας",
+    "id": "gr-patrai-4701"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Κοίμ. Θεοτόκου Μοίρας",
+    "id": "gr-patrai-4702"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Κοιμ. Θεοτόκου Σουλίου",
+    "id": "gr-patrai-4703"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Μεταμόρφωσης Σωτήρος Γλαύκου",
+    "id": "gr-patrai-4704"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Παναγιά Αλεξιώτισσα",
+    "id": "gr-patrai-panagia-alexiotissa"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Παντάνασσα",
+    "id": "gr-patrai-4706"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Παντοκράτωρ",
+    "id": "gr-patrai-4707"
+  },
+  {
+    "place": "Πάτρα",
+    "name": "Προφ. Ηλίας Ανθουπόλεως",
+    "id": "gr-patrai-4708"
+  },
+  {
+    "place": "Βραχνέικα",
+    "name": "Άγιος Βασίλειος",
+    "id": "gr-patrai-4709"
+  },
+  {
+    "place": "Θεριανού",
+    "name": "Προφήτης Ηλίας",
+    "id": "gr-patrai-4710"
+  },
+  {
+    "place": "Καμίνια",
+    "name": "Άγιος Σπυρίδων",
+    "id": "gr-patrai-4711"
+  },
+  {
+    "place": "Μιντιλόγλιον",
+    "name": "Άγιος Γεώργιος",
+    "id": "gr-patrai-4712"
+  },
+  {
+    "place": "Μοιρέϊκα",
+    "name": "Αγία Παρασκευή",
+    "id": "gr-patrai-4713"
+  },
+  {
+    "place": "Παραλία",
+    "name": "Κοίμησις της Θεοτόκου",
+    "id": "gr-patrai-4714"
+  },
+  {
+    "place": "Παραλία",
+    "name": "Γενέσιον του Προδρόμου",
+    "id": "gr-patrai-4715"
+  },
+  {
+    "place": "Ρογίτικα",
+    "name": "Αγ. Κων/νος & Ελένη",
+    "id": "gr-patrai-4716"
+  },
+  {
+    "place": "Σταυρός Δρεσθενών",
+    "name": "Άγιος Αθανάσιος",
+    "id": "gr-patrai-4717"
+  },
+  {
+    "place": "Τσουκαλέϊκα",
+    "name": "Άγιος Χαράλαμπος",
+    "id": "gr-patrai-4718"
+  },
+  {
+    "place": "Αγιοβλασίτικα",
+    "name": "Μεταμόρφωσης Σωτήρος",
+    "id": "gr-patrai-4719"
+  },
+  {
+    "place": "Αλισσός Άνω",
+    "name": "Αγία Τριάς",
+    "id": "gr-patrai-4720"
+  },
+  {
+    "place": "Αλισσός Κάτω",
+    "name": "Άγιος Ιωάννης",
+    "id": "gr-patrai-4721"
+  },
+  {
+    "place": "Αχαΐα Άνω",
+    "name": "Κοίμησις Θεοτόκου",
+    "id": "gr-patrai-4722"
+  },
+  {
+    "place": "Αχαΐα Κάτω",
+    "name": "Αγ. Ιωάννης Πρόδρομος",
+    "id": "gr-patrai-4723"
+  },
+  {
+    "place": "Ελαιοχώριον",
+    "name": "Άγιοι Θεόδωροι",
+    "id": "gr-patrai-4724"
+  },
+  {
+    "place": "Καμενίτσα",
+    "name": "Ευαγγελιστής Λουκάς",
+    "id": "gr-patrai-4725"
+  },
+  {
+    "place": "Καρυά",
+    "name": "Αγία Παρασκευή",
+    "id": "gr-patrai-4726"
+  },
+  {
+    "place": "Νιφορέϊκα",
+    "name": "Άγιος Νικόλαος",
+    "id": "gr-patrai-4727"
+  },
+  {
+    "place": "Πετροχώριον",
+    "name": "Άγιος Γεώργιος",
+    "id": "gr-patrai-4728"
+  },
+  {
+    "place": "Άλσος",
+    "name": "Άγ. Γεώργιος",
+    "id": "gr-patrai-4657"
+  },
+  {
+    "place": "Αρραβωνίτσα",
+    "name": "Αγία Άννα",
+    "id": "gr-patrai-4729"
+  },
+  {
+    "place": "Βερίνον",
+    "name": "Γενέσιον Θεοτόκου",
+    "id": "gr-patrai-4730"
+  },
+  {
+    "place": "Δαμακίνιον",
+    "name": "Γενέσιον Θεοτόκου",
+    "id": "gr-patrai-4731"
+  },
+  {
+    "place": "Δουκανέϊκα",
+    "name": "Αγ. Κων/νος & Ελένη",
+    "id": "gr-patrai-4732"
+  },
+  {
+    "place": "Ερινεός Νέος",
+    "name": "Άγιος Χαράλαμπος",
+    "id": "gr-patrai-4733"
+  },
+  {
+    "place": "Ζήρια",
+    "name": "Άγιος Νικόλαος",
+    "id": "gr-patrai-4734"
+  },
+  {
+    "place": "Καμάραι",
+    "name": "Υπαπαντή Κυρίου",
+    "id": "gr-patrai-4735"
+  },
+  {
+    "place": "Λάκκα",
+    "name": "Αγ. Αθανάσιος",
+    "id": "gr-patrai-4736"
+  },
+  {
+    "place": "Λαμπίρι",
+    "name": "Κοίμησις Θεοτόκου",
+    "id": "gr-patrai-4487"
+  },
+  {
+    "place": "Μάγειρα",
+    "name": "Αγ. Πάντες",
+    "id": "gr-patrai-4737"
+  },
+  {
+    "place": "Μυρόβρυσις",
+    "name": "Αγ. Ιωάννης Πρόδρομος",
+    "id": "gr-patrai-4738"
+  },
+  {
+    "place": "Σαλμενίκο Άνω",
+    "name": "Αγία Παρασκευή",
+    "id": "gr-patrai-4739"
+  },
+  {
+    "place": "Σαλμενίκο Κάτω",
+    "name": "Άγιος Νικόλαος",
+    "id": "gr-patrai-4740"
+  },
+  {
+    "place": "Απιδεών",
+    "name": "Άγιος Γεώργιος",
+    "id": "gr-patrai-4741"
+  },
+  {
+    "place": "Άραξος",
+    "name": "Αγ Κων/νος & Ελένης",
+    "id": "gr-patrai-4742"
+  },
+  {
+    "place": "Βελιτσές",
+    "name": "Αγ. Ιωάννης Θεολόγος",
+    "id": "gr-patrai-4743"
+  },
+  {
+    "place": "Κάνδαλος",
+    "name": "Αγιος Νικόλαος",
+    "id": "gr-patrai-4744"
+  },
+  {
+    "place": "Λακκόπετρα",
+    "name": "Αγία Παρασκευή",
+    "id": "gr-patrai-regional-lakkopetra-paraskevi"
+  },
+  {
+    "place": "Μιχόϊον",
+    "name": "Αγία Παρασκευή",
+    "id": "gr-patrai-4746"
+  },
+  {
+    "place": "Πέττα",
+    "name": "Άγιος Δημήτριος",
+    "id": "gr-patrai-4747"
+  },
+  {
+    "place": "Ριόλος",
+    "name": "Αγ. Ιωάννης Πρόδρομος",
+    "id": "gr-patrai-4748"
+  },
+  {
+    "place": "Δεμένικα",
+    "name": "Άγιοι Θεόδωροι",
+    "id": "gr-patrai-4749"
+  },
+  {
+    "place": "Θέα",
+    "name": "Ζωοδόχος Πηγή",
+    "id": "gr-patrai-4750"
+  },
+  {
+    "place": "Καλλιθέα",
+    "name": "Άγιος Ιωάννης Χρυσόστομος",
+    "id": "gr-patrai-4751"
+  },
+  {
+    "place": "Καλλιθεόκαμπος",
+    "name": "Αγίας Τριάς",
+    "id": "gr-patrai-4752"
+  },
+  {
+    "place": "Κρήνη",
+    "name": "Άγιος Αθανάσιος",
+    "id": "gr-patrai-4753"
+  },
+  {
+    "place": "Κρυσταλλόβρυσις",
+    "name": "Κοίμησις της Θεοτόκου",
+    "id": "gr-patrai-4754"
+  },
+  {
+    "place": "Μαυρομανδήλα",
+    "name": "Άγιος Αθανάσιος",
+    "id": "gr-patrai-4755"
+  },
+  {
+    "place": "Οβρυιά",
+    "name": "Κοίμησις της Θεοτόκου",
+    "id": "gr-patrai-4756"
+  },
+  {
+    "place": "Οβρυιά",
+    "name": "Προφήτης Ηλίας",
+    "id": "gr-patrai-4757"
+  },
+  {
+    "place": "Πετρωτόν",
+    "name": "Άγιος Γεώργιος",
+    "id": "gr-patrai-regional-petroto-george"
+  },
+  {
+    "place": "Σαραβάλιον",
+    "name": "Κοίμησις της Θεοτόκου",
+    "id": "gr-patrai-4759"
+  },
+  {
+    "place": "Αποστόλου",
+    "name": "Κοίμησις της Θεοτόκου",
+    "id": "gr-patrai-4760"
+  },
+  {
+    "place": "Γομοστόν",
+    "name": "Άγιος Ιωάννης ο Πρόδρομος",
+    "id": "gr-patrai-4761"
+  },
+  {
+    "place": "Καλαμάκιον",
+    "name": "Αγ. Κων/νος & Ελένη",
+    "id": "gr-patrai-4762"
+  },
+  {
+    "place": "Καραμεσηνέϊκα",
+    "name": "Ματαμόρφωσις Σωτήρως",
+    "id": "gr-patrai-4763"
+  },
+  {
+    "place": "Καρέϊκα",
+    "name": "Προφήτης Ηλίας",
+    "id": "gr-patrai-4764"
+  },
+  {
+    "place": "Κρίνος",
+    "name": "Κοίμησις της Θεοτόκου",
+    "id": "gr-patrai-4765"
+  },
+  {
+    "place": "Λιμνοχώριον",
+    "name": "Άγιος Γεώργιος",
+    "id": "gr-patrai-4766"
+  },
+  {
+    "place": "Λιμνοχώριον Κάτω",
+    "name": "Αγία Βαρβάρα",
+    "id": "gr-patrai-4767"
+  },
+  {
+    "place": "Μύρτος",
+    "name": "Αγ. Κων/νος & Ελένη",
+    "id": "gr-patrai-4768"
+  },
+  {
+    "place": "Σαγέϊκα",
+    "name": "Ζωοδόχος Πηγή",
+    "id": "gr-patrai-4769"
+  },
+  {
+    "place": "Φράγκα",
+    "name": "Άγιος Γεώργιος",
+    "id": "gr-patrai-4770"
+  },
+  {
+    "place": "Άγιος Βασίλειος",
+    "name": "Άγιος Βασίλειος",
+    "id": "gr-patrai-4771"
+  },
+  {
+    "place": "Άκταιον",
+    "name": "Αγία Βαρβάρα",
+    "id": "gr-patrai-4772"
+  },
+  {
+    "place": "Αραχωβίτικα",
+    "name": "Άγιος Ανδρέας",
+    "id": "gr-patrai-4773"
+  },
+  {
+    "place": "Αργυρά",
+    "name": "Άγιος Ανδρέας",
+    "id": "gr-patrai-4774"
+  },
+  {
+    "place": "Δρέπανον",
+    "name": "Κοίμησις Θεοτόκου",
+    "id": "gr-patrai-4775"
+  },
+  {
+    "place": "Καστελλόκαμπος",
+    "name": "Κοίμησις Θεοτόκου",
+    "id": "gr-patrai-4776"
+  },
+  {
+    "place": "Καστρίτσιον Άνω",
+    "name": "Άγιοι Τεσσαράκοντα",
+    "id": "gr-patrai-4777"
+  },
+  {
+    "place": "Καστρίτσιον Κάτω",
+    "name": "Υπαπαντή Κυρίου",
+    "id": "gr-patrai-4778"
+  },
+  {
+    "place": "Πιτίτσα",
+    "name": "Ταξιάρχαι",
+    "id": "gr-patrai-4779"
+  },
+  {
+    "place": "Πλατάνιον",
+    "name": "Άγιος Νικόλαος",
+    "id": "gr-patrai-4780"
+  },
+  {
+    "place": "Ρίον",
+    "name": "Άγιος Γεώργιος",
+    "id": "gr-patrai-4781"
+  },
+  {
+    "place": "Ροδινή",
+    "name": "Άγιοι Πάντες",
+    "id": "gr-patrai-4656"
+  },
+  {
+    "place": "Ψαθόπυργος",
+    "name": "Άγιος Σπυρίδων",
+    "id": "gr-patrai-4783"
+  },
+  {
+    "place": "Αγία Μαρίνα",
+    "name": "Άγιος Κων/νος & Ελένη",
+    "id": "gr-patrai-4784"
+  },
+  {
+    "place": "Άγιος Δημήτριος",
+    "name": "Άγιος Δημήτριος",
+    "id": "gr-patrai-4785"
+  },
+  {
+    "place": "Αλεποχώριον",
+    "name": "Πμμ. Ταξιάρχαι",
+    "id": "gr-patrai-4786"
+  },
+  {
+    "place": "Γάλαρος",
+    "name": "Άγιος Γεώργος",
+    "id": "gr-patrai-4787"
+  },
+  {
+    "place": "Δροσιά",
+    "name": "Γενέσιον Θεοτόκου",
+    "id": "gr-patrai-4788"
+  },
+  {
+    "place": "Ερυμάνθεια",
+    "name": "Κοίμησις Θεοτόκου",
+    "id": "gr-patrai-4789"
+  },
+  {
+    "place": "Καλεντζέϊκα",
+    "name": "Άγιος Γεώργιος",
+    "id": "gr-patrai-4790"
+  },
+  {
+    "place": "Καλέτζιον",
+    "name": "Άγιος Ιωάννης ο Πρόδρομος",
+    "id": "gr-patrai-4791"
+  },
+  {
+    "place": "Κάλφα",
+    "name": "'Αγ. Γέωργιος",
+    "id": "gr-patrai-4792"
+  },
+  {
+    "place": "Καρπέτα",
+    "name": "Αγ. Ιωάννης Ρώσσος",
+    "id": "gr-patrai-4793"
+  },
+  {
+    "place": "Κούμπερι",
+    "name": "Ταξιάρχαι",
+    "id": "gr-patrai-4794"
+  },
+  {
+    "place": "Κυπαρίσσιον",
+    "name": "Ζωοδόχος Πηγή",
+    "id": "gr-patrai-4795"
+  },
+  {
+    "place": "Μάνεσι",
+    "name": "Άγιος Γεώργιος",
+    "id": "gr-patrai-4796"
+  },
+  {
+    "place": "Ρουπακιά",
+    "name": "Άγιος Ανδρέας",
+    "id": "gr-patrai-4797"
+  },
+  {
+    "place": "Σκιαδάς",
+    "name": "Άγ. Ιωάννης Θεολόγος",
+    "id": "gr-patrai-4798"
+  },
+  {
+    "place": "Σκούρα",
+    "name": "Άγιος Δημήτριος",
+    "id": "gr-patrai-4799"
+  },
+  {
+    "place": "Σπαρτιά",
+    "name": "Αγ.Κων/νος & Ελένη",
+    "id": "gr-patrai-4800"
+  },
+  {
+    "place": "Σταυροδρόμιον",
+    "name": "Άγιοι Θεόδωροι",
+    "id": "gr-patrai-4801"
+  },
+  {
+    "place": "Χιόνα",
+    "name": "Άγιος Αθανάσιος",
+    "id": "gr-patrai-4802"
+  },
+  {
+    "place": "Αγριλιά",
+    "name": "Άγιος Νικόλαος",
+    "id": "gr-patrai-4803"
+  },
+  {
+    "place": "Αστέριον",
+    "name": "Αγία Φωτεινή",
+    "id": "gr-patrai-4804"
+  },
+  {
+    "place": "Βαλμαντούρα",
+    "name": "Ζωοδόχος Πηγή",
+    "id": "gr-patrai-4805"
+  },
+  {
+    "place": "Βασιλικόν",
+    "name": "Άγιος Γεώργιος",
+    "id": "gr-patrai-4806"
+  },
+  {
+    "place": "Δεμέστιχα",
+    "name": "Προφήτης Ηλίας",
+    "id": "gr-patrai-4807"
+  },
+  {
+    "place": "Ελληνικόν",
+    "name": "Κοίμησις Θεοτόκου",
+    "id": "gr-patrai-4808"
+  },
+  {
+    "place": "Ίσωμα",
+    "name": "Άγιος Δημήτριος",
+    "id": "gr-patrai-4809"
+  },
+  {
+    "place": "Καλάνιστρα",
+    "name": "Άγιος Χαράλαμπος",
+    "id": "gr-patrai-4810"
+  },
+  {
+    "place": "Κάλανος",
+    "name": "Άγιος Αθανάσιος",
+    "id": "gr-patrai-4811"
+  },
+  {
+    "place": "Καλούσιον",
+    "name": "Άγιος Γεώργιος",
+    "id": "gr-patrai-4812"
+  },
+  {
+    "place": "Καταρράκτης",
+    "name": "Άγιος Νικόλοας",
+    "id": "gr-patrai-4813"
+  },
+  {
+    "place": "Κομπηγάδι",
+    "name": "Αγ. Κων/νος & Ελένη",
+    "id": "gr-patrai-4814"
+  },
+  {
+    "place": "Κυδωνιές",
+    "name": "Κοίμησις Θεοτόκου",
+    "id": "gr-patrai-4815"
+  },
+  {
+    "place": "Λακκώματα",
+    "name": "Παμμ. Ταξιάρχαι",
+    "id": "gr-patrai-4816"
+  },
+  {
+    "place": "Λεόντιον",
+    "name": "Προφήτης Ηλίας",
+    "id": "gr-patrai-4817"
+  },
+  {
+    "place": "Μοιράλιον",
+    "name": "Άγιος Νικόλαος",
+    "id": "gr-patrai-4818"
+  },
+  {
+    "place": "Πλατανόβρυσης",
+    "name": "Άγιος Αθανάσιος",
+    "id": "gr-patrai-4819"
+  },
+  {
+    "place": "Πλάτανος",
+    "name": "Παμμ. Ταξιάρχαι",
+    "id": "gr-patrai-4820"
+  },
+  {
+    "place": "Ροδιά",
+    "name": "Άγ. Δημήτριος",
+    "id": "gr-patrai-4821"
+  },
+  {
+    "place": "Σταραχώριον",
+    "name": "Άγιος Δημήτριος",
+    "id": "gr-patrai-4822"
+  },
+  {
+    "place": "Φαρραί",
+    "name": "Εισόδια Θεοτόκου",
+    "id": "gr-patrai-4823"
+  },
+  {
+    "place": "Χαλανδρίτσα",
+    "name": "Άγιος Αθανάσιος",
+    "id": "gr-patrai-4824"
+  },
+  {
+    "place": "Χαλανδρίτσα",
+    "name": "Κοίμησις της Θεοτόκου",
+    "id": "gr-patrai-4825"
+  },
+  {
+    "place": "Χρυσοπηγή",
+    "name": "Παμμ. Ταξιάρχαι",
+    "id": "gr-patrai-4826"
+  },
+  {
+    "place": "Άρλα",
+    "name": "Άγιος Δημήτριος",
+    "id": "gr-patrai-4827"
+  },
+  {
+    "place": "Αχαϊκόν",
+    "name": "Άγιος Αθανάσιος",
+    "id": "gr-patrai-4828"
+  },
+  {
+    "place": "Κράλιον",
+    "name": "Άγιος Νικόλαος",
+    "id": "gr-patrai-4829"
+  },
+  {
+    "place": "Λουσικά",
+    "name": "Άγ. Γρηγόριος Θεολόγος",
+    "id": "gr-patrai-4830"
+  },
+  {
+    "place": "Μαζαράκιον",
+    "name": "Άγιος Βασίλειος",
+    "id": "gr-patrai-4831"
+  },
+  {
+    "place": "Μιτόπολις",
+    "name": "Άγιος Νικόλαος",
+    "id": "gr-patrai-4832"
+  },
+  {
+    "place": "Περιστέρα",
+    "name": "Άγιος Νικόλαος",
+    "id": "gr-patrai-4833"
+  },
+  {
+    "place": "Πηγάδια (Τζάιλον)",
+    "name": "Ζωοδόχος Πηγή",
+    "id": "gr-patrai-4834"
+  },
+  {
+    "place": "Πόρτες",
+    "name": "Άγιος Δημήτριος",
+    "id": "gr-patrai-4835"
+  },
+  {
+    "place": "Σαντομέριον",
+    "name": "Ταξιάρχαι",
+    "id": "gr-patrai-4836"
+  },
+  {
+    "place": "Άνω Σουδενέικα",
+    "name": "Άγιος Νικόλαος",
+    "id": "gr-patrai-4837"
+  },
+  {
+    "place": "Φλώκα",
+    "name": "Άγ. Ιωάννης Πρόδρομος",
+    "id": "gr-patrai-4838"
+  },
+  {
+    "place": "Φώσταινα",
+    "name": "Άγιοι Θεόδωροι",
+    "id": "gr-patrai-4839"
+  },
+  {
+    "place": "Χαϊκάλι",
+    "name": "Άγιος Δημήτριος",
+    "id": "gr-patrai-4840"
+  },
+  {
+    "place": "Χαραυγή",
+    "name": "Άγιος Νικόλαος",
+    "id": "gr-patrai-4841"
+  }
+],
+  "reconciliation": [
+    {
+      "note": "The directory contains 236 numbered links and two clean-path links. Saint Alexios is assigned to Kalavryta and Athanasios Platanovrysi is held over a locality conflict. All 187 regional rows are mapped above: 184 to linked bodies, one to the held Platanovrysi record and two to table-only churches in Lakkopetra and Petroto. One mapped Zakynthos dedication differs between the two sources.",
+      "sources": [
+        "https://www.i-m-patron.gr/ieroi-naoi",
+        "https://www.i-m-patron.gr/arxieratikes-perifereies"
+      ]
+    },
+    {
+      "note": "The monastery category filters return three male, five female and two historic entries. Two additional unclassified directory entries are expressly active male monasteries in their detail profiles.",
+      "sources": [
+        "https://www.i-m-patron.gr/ieres-mones",
+        "https://www.i-m-patron.gr/?section=4438&language=el_GR&itemid4441=4881&detail4441=1",
+        "https://www.i-m-patron.gr/iera-moni-koimisews-theotokou-notenwn"
+      ]
+    },
+    {
+      "note": "Nine churches have the official category describing occasional services. They use the general Church rank without implying a regular service schedule. Six more profiles do not specify a category.",
+      "sources": [
+        "https://www.i-m-patron.gr/ieroi-naoi"
+      ]
+    }
+  ]
+}
