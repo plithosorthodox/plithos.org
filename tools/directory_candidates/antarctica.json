@@ -1,0 +1,122 @@
+{
+  "v": 1,
+  "country": "AQ",
+  "countries": ["AQ"],
+  "checked": "2026-11-28",
+  "method": "Current official national Antarctic program records and competent Church sources controlled publication. Broader web and map results were used only to discover leads. A physical chapel or church was published only where current authoritative evidence established an Eastern Orthodox identity and present existence. Interfaith, non-Orthodox, historical, proposed, and ambiguous sites were not converted into Eastern Orthodox rows.",
+  "published_summary": {
+    "by_country": {"AQ": 4},
+    "by_parent": {"bulgaria": 2, "russia": 1, "ukraine-ocu": 1},
+    "by_rank": {"Chapel": 3, "Church": 1},
+    "total": 4,
+    "contact_bodies": 4,
+    "email_bodies": 4,
+    "phone_bodies": 2,
+    "public_email_values": 4,
+    "public_phone_values": 2,
+    "body_owned_sites": 0,
+    "address_bodies": 4
+  },
+  "published_bodies": [
+    {
+      "body_id": "aq-ru-bellingshausen-holy-trinity",
+      "parent": "russia",
+      "name": "Holy Trinity Church at Bellingshausen Station",
+      "status": "published from current Russian program and Church sources",
+      "sources": [
+        "https://antarctica.aari.ru/map/",
+        "https://mospat.ru/ru/news/49724/",
+        "https://www.aari.ru/ekspeditsii/rossiyskaya-antarkticheskaya-ekspeditsiya-%28rae%29/bellinsgauzen"
+      ]
+    },
+    {
+      "body_id": "aq-bg-st-kliment-old-saint-john-rila",
+      "parent": "bulgaria",
+      "name": "Old Saint John of Rila Chapel at St. Kliment Ohridski Base",
+      "status": "published as one of two current Bulgarian chapel buildings",
+      "sources": [
+        "https://bgantarcticbase.com/en/base/equipment-and-facilities/",
+        "https://bgantarcticbase.com/en/the-bulgarian-antarctic-base/",
+        "https://www.bta.bg/en/news/culture/1064738-icon-painter-ganka-pavlova-brings-new-icons-inspired-by-boyana-church-to-bulgari"
+      ]
+    },
+    {
+      "body_id": "aq-bg-st-kliment-new-saint-john-rila",
+      "parent": "bulgaria",
+      "name": "New Saint John of Rila Chapel at St. Kliment Ohridski Base",
+      "status": "published as one of two current Bulgarian chapel buildings",
+      "sources": [
+        "https://bgantarcticbase.com/en/base/equipment-and-facilities/",
+        "https://bgantarcticbase.com/en/the-bulgarian-antarctic-base/",
+        "https://www.bta.bg/en/news/culture/1064738-icon-painter-ganka-pavlova-brings-new-icons-inspired-by-boyana-church-to-bulgari"
+      ]
+    },
+    {
+      "body_id": "aq-ocu-vernadsky-saint-volodymyr",
+      "parent": "ukraine-ocu",
+      "name": "Saint Volodymyr Chapel at Akademik Vernadsky Station",
+      "status": "published from current Ukrainian program records naming its OCU ownership",
+      "sources": [
+        "https://uac.gov.ua/vernadskomu-30/",
+        "https://uac.gov.ua/vernadsky-station/infrastructure/",
+        "https://uac.gov.ua/en/vernadsky-station-en/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Russian Orthodox Church",
+      "result": "The current Russian Antarctic program states that Holy Trinity has operated at Bellingshausen since 2004. The Moscow Patriarchate identifies it as a Russian Orthodox Patriarchal metochion with rotating clergy. It is published once under the direct Russia parent.",
+      "sources": [
+        "https://antarctica.aari.ru/map/",
+        "https://mospat.ru/ru/news/49724/"
+      ]
+    },
+    {
+      "jurisdiction": "Bulgarian Orthodox Church",
+      "result": "The current Bulgarian base record distinguishes an original chapel consecrated in 2003 and a newer chapel built in 2011-2012. Current Bulgarian reporting confirms that both chapel buildings remain at the base. They are published separately under the Church of Bulgaria.",
+      "sources": [
+        "https://bgantarcticbase.com/en/base/equipment-and-facilities/",
+        "https://www.bta.bg/en/news/culture/1064738-icon-painter-ganka-pavlova-brings-new-icons-inspired-by-boyana-church-to-bulgari"
+      ]
+    },
+    {
+      "jurisdiction": "Orthodox Church of Ukraine",
+      "result": "The current Ukrainian Antarctic program lists Saint Volodymyr Chapel as station infrastructure and states that it has belonged to the Orthodox Church of Ukraine since 2019. It is published once under the OCU parent.",
+      "sources": [
+        "https://uac.gov.ua/vernadskomu-30/",
+        "https://uac.gov.ua/kopiyu-tomosu-povezut-v-antarktidu/",
+        "https://uac.gov.ua/vernadsky-station/infrastructure/"
+      ]
+    },
+    {
+      "jurisdiction": "Other canonical Eastern Orthodox Churches",
+      "result": "Targeted current official-source review did not establish another separately constituted canonical Eastern Orthodox worship body in Antarctica. Visiting clergy and services at shared or temporary locations were not inferred as separate permanent bodies.",
+      "sources": [
+        "https://ec-patr.org/en/entities/",
+        "https://www.oca.org/directories/world-churches",
+        "https://antiochpatriarchate.org/en/home/"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "name": "Chapel of the Snows at McMurdo Station",
+      "status": "excluded as an interfaith facility rather than a separately constituted Eastern Orthodox body",
+      "reason": "The shared station chapel accommodates several traditions. No current competent Eastern Orthodox Church source establishes it as a distinct canonical Eastern Orthodox parish, mission, or chapel belonging to one of the Churches.",
+      "sources": [
+        "https://www.usap.gov/videoclipsandmaps/mcmwebcam.cfm",
+        "https://www.nsf.gov/geo/opp/support/mcmurdo.jsp"
+      ]
+    },
+    {
+      "name": "Catholic, Protestant, interfaith, memorial, and proposed Antarctic worship sites",
+      "status": "excluded from this Eastern Orthodox directory",
+      "reason": "Sites outside the canonical Eastern Orthodox communion, temporary worship arrangements, memorial structures, and proposals without a current physical canonical body are outside the publication scope.",
+      "sources": [
+        "https://www.ats.aq/",
+        "https://www.comnap.aq/"
+      ]
+    }
+  ]
+}

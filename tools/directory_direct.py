@@ -16,6 +16,7 @@ from pathlib import Path
 
 import directory_australia
 import directory_arabian_peninsula
+import directory_antarctica
 import directory_belgium
 import directory_botswana
 import directory_bulgaria
@@ -135,6 +136,7 @@ ROWS = {
 # a country also has a locally governed Church. Country modules export these
 # exceptional rows so this multi-country branch owns the single payload.
 ROWS["russia"].extend(directory_denmark.DIRECT_RUSSIA_ROWS)
+ROWS["russia"].extend(directory_antarctica.build()["russia"]["rows"])
 ROWS["russia"].extend(directory_bulgaria.DIRECT_RUSSIA_ROWS)
 ROWS["russia"].extend(directory_estonia.DIRECT_RUSSIA_ROWS)
 ROWS["russia"].extend(directory_finland.DIRECT_RUSSIA_ROWS)
@@ -244,8 +246,8 @@ def build():
             "countries": sorted(countries),
             "rows": rows,
         }
-    if len(payloads["russia"]["rows"]) != 105:
-        raise ValueError("the direct Russia branch must have 105 rows")
+    if len(payloads["russia"]["rows"]) != 106:
+        raise ValueError("the direct Russia branch must have 106 rows")
     if len(payloads["romania"]["rows"]) != 16:
         raise ValueError("the direct Romania branch must have 16 rows")
     if len(payloads["serbia"]["rows"]) != 7:
