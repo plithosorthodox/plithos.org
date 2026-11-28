@@ -1,0 +1,130 @@
+{
+  "v": 1,
+  "countries": [
+    "CV",
+    "GM",
+    "GN",
+    "GW",
+    "LR",
+    "SL",
+    "SN"
+  ],
+  "checked": "2026-11-28",
+  "method": "Current official patriarchal, exarchal, mission, and diaspora records were checked for exact current Eastern Orthodox bodies throughout the seven-country territory of the Holy Archdiocese of Guinea. Search engines and maps were used only to discover competent first-party or direct mission sources. A named current church or recurring worship site was retained. Territorial responsibility, visiting services, historical churches without current confirmation, aggregate counts, and unnamed missions were not converted into rows.",
+  "published_summary": {
+    "by_country": {
+      "SL": 3
+    },
+    "by_parent": {
+      "ax-guinea": 3
+    },
+    "total": 3,
+    "contact_bodies": 3,
+    "email_bodies": 3,
+    "phone_bodies": 3,
+    "public_email_values": 6,
+    "public_phone_values": 6,
+    "body_owned_sites": 0,
+    "address_bodies": 3
+  },
+  "candidates": [
+    {
+      "candidate_id": "sl-ax-fourth-current-church",
+      "parent": "ax-guinea",
+      "country": "SL",
+      "name": "Fourth current church of Reverend Themi's Sierra Leone mission",
+      "status": "hold until a current competent source gives its exact identity",
+      "reason": "The current mission support site states that four churches anchor the Sierra Leone mission. The current first-person report by the local bishop exactly names Saint Eleftherios Cathedral, Saints Constantine and Helen Church, and the daily worship site at the Annunciation school. The fourth current church is not assigned a historical name by inference.",
+      "sources": [
+        "https://www.paradise4kids.org/about-us",
+        "https://orthodoxmission.org.gr/2024/04/our-mission-in-sierra-leone/"
+      ]
+    },
+    {
+      "candidate_id": "sl-ax-waterloo-resurrection-saint-moses",
+      "parent": "ax-guinea",
+      "country": "SL",
+      "name": "Church of the Resurrection of the Lord and Saint Moses the Ethiopian in Waterloo",
+      "status": "hold as an exact historical body not independently confirmed by current body-level reporting",
+      "reason": "The Patriarchate named the Waterloo church while it was under construction in 2012. Current mission reporting confirms an active Waterloo compound and four current churches, but it does not identify the Waterloo body by this dedication. The historical identity is not silently equated with the unnamed fourth current church.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/his-beatitude-visits-the-charity-institutions-of-the-holy-diocese-of-sierra-leone/?lang=en",
+        "https://www.paradise4kids.org/about-us",
+        "https://orthodoxmission.org.gr/2024/04/our-mission-in-sierra-leone/"
+      ]
+    },
+    {
+      "candidate_id": "gn-ru-conakry-visiting-services",
+      "parent": "ru-north-africa",
+      "country": "GN",
+      "name": "Visiting Russian Orthodox services in Conakry",
+      "status": "hold until the competent diocese establishes a current parish or recurring worship body",
+      "reason": "Official Moscow records establish visiting services at the Russian Embassy in 2025 and 2026. The 2025 report expressly says that Guinea had no Orthodox church and had never had one. Later reporting describes continued pastoral visits and discussion of future pastoral care, not a named parish or permanent worship body.",
+      "sources": [
+        "https://exarchate-africa.ru/en/news/orthodox-divine-services-are-celebrated-in-guinea-on-easter-for-the-first-time/",
+        "https://exarchate-africa.ru/en/news/faithful-in-the-capital-of-the-republic-of-guinea-celebrated-the-feast-of-the-resurrection-of-christ/"
+      ]
+    },
+    {
+      "candidate_id": "sn-ru-dakar-embassy-liturgy",
+      "parent": "ru-north-africa",
+      "country": "SN",
+      "name": "Russian Orthodox embassy Liturgy in Dakar",
+      "status": "hold as a first visiting service without a named recurring body",
+      "reason": "The Patriarchal Exarch celebrated the Divine Liturgy on the grounds of the Russian Embassy in Dakar in April 2026. The official report calls it his first visit and first Liturgy in Senegal and records discussion of a future Church presence. It does not establish a parish, chapel, mission station, or recurring worship site.",
+      "sources": [
+        "https://exarchate-africa.ru/en/news/on-the-second-sunday-of-easter-metropolitan-constantine-celebrates-the-divine-liturgy-in-senegal-for-the-first-time/",
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
+      ]
+    },
+    {
+      "candidate_id": "ax-guinea-scope-only-countries",
+      "parent": "ax-guinea",
+      "country": "GN",
+      "name": "Scope-only countries of the Holy Archdiocese of Guinea",
+      "status": "audited without additional exact current named bodies",
+      "reason": "The current patriarchal register places Cape Verde, Gambia, Guinea, Guinea-Bissau, Liberia, Senegal, and Sierra Leone under the Holy Archdiocese of Guinea. Current direct mission evidence establishes three exact Sierra Leone bodies. No exact current body-level identity was established in the other six countries, and territorial scope is not a body row.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-guinea/?lang=en",
+        "https://orthodoxmission.org.gr/2024/04/our-mission-in-sierra-leone/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Patriarchate of Alexandria",
+      "result": "The current patriarchal register establishes the seven-country Holy Archdiocese of Guinea. Current direct reporting by the Sierra Leone mission's bishop exactly establishes the three published bodies. The other countries remain scope without an exact body-level roster.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-guinea/?lang=en",
+        "https://orthodoxmission.org.gr/2024/04/our-mission-in-sierra-leone/",
+        "https://www.paradise4kids.org/about-us"
+      ]
+    },
+    {
+      "jurisdiction": "Moscow Patriarchate, Patriarchal Exarchate of Africa",
+      "result": "The current North African Diocese roster reports 63 parishes in ten named countries, none within this seven-country cluster. Current official reports document visiting services in Conakry and Dakar but do not establish a named permanent or recurring worship body.",
+      "sources": [
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
+        "https://exarchate-africa.ru/en/news/orthodox-divine-services-are-celebrated-in-guinea-on-easter-for-the-first-time/",
+        "https://exarchate-africa.ru/en/news/on-the-second-sunday-of-easter-metropolitan-constantine-celebrates-the-divine-liturgy-in-senegal-for-the-first-time/"
+      ]
+    },
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Antiochian Patriarchate, Jerusalem Patriarchate, Romanian Patriarchate, Serbian Patriarchate, Georgian Patriarchate, OCA, and ROCOR",
+      "result": "Their current official jurisdictional or diaspora directories were checked and did not name an additional body in Cape Verde, Gambia, Guinea, Guinea-Bissau, Liberia, Senegal, or Sierra Leone. This is a bounded directory result, not a general country-level absence claim.",
+      "sources": [
+        "https://ec-patr.org/en/ecumenical-patriarchate/directory/",
+        "https://www.antiochpatriarchate.org/en/category/dioceses/6/",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "jurisdiction": "Other canonical Local Churches and diaspora structures",
+      "result": "No additional row is published without an exact current first-party jurisdictional citation. This records incomplete verification for any structure not individually listed and makes no general absence claim.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/?lang=en",
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
+      ]
+    }
+  ]
+}

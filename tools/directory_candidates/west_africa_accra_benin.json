@@ -1,0 +1,194 @@
+{
+  "v": 1,
+  "countries": [
+    "BF",
+    "CI",
+    "ML",
+    "TG"
+  ],
+  "checked": "2026-11-28",
+  "method": "Current official patriarchal, diocesan, exarchal, and direct episcopal records controlled publication. Search engines and maps were used only to discover competent sources. Territorial responsibility, aggregate parish counts, visiting services, unnamed communities, and planned construction were not converted into body rows. Overlapping canonical jurisdictions are preserved without adjudication.",
+  "local_name_basis": "The competent Ivorian episcopal account and the current Russian diocesan roster publish these exact body names in English but do not publish French or Russian local strings for them. Their local fields therefore preserve the source's exact English wording rather than supplying an unsupported translation. The Togo diocesan names and the Resurrection Cathedral name preserve the exact French wording their sources publish.",
+  "published_summary": {
+    "by_country": {
+      "BF": 1,
+      "CI": 14,
+      "TG": 5
+    },
+    "by_parent": {
+      "ax-accra": 13,
+      "ax-benin": 4,
+      "ru-north-africa": 3
+    },
+    "by_rank": {
+      "Cathedral": 1,
+      "Parish": 8,
+      "Parish or Chapel": 11
+    },
+    "total": 20,
+    "contact_bodies": 20,
+    "email_bodies": 20,
+    "phone_bodies": 17,
+    "public_email_values": 20,
+    "public_phone_values": 30,
+    "body_owned_sites": 0,
+    "address_bodies": 20
+  },
+  "zero_body_countries": [
+    "ML"
+  ],
+  "candidates": [
+    {
+      "candidate_id": "bf-ax-current-faithful-without-exact-body",
+      "country": "BF",
+      "parent": "ax-benin",
+      "name": "Alexandrian Orthodox faithful in Burkina Faso",
+      "status": "hold - current jurisdictional scope without an exact named body",
+      "reason": "The Diocese of Benin, Togo and Burkina Faso has competent territorial responsibility. Its current body-level account names five Benin parishes and four Togo parishes but no Burkina Faso parish, chapel, mission, or organized community. Earlier direct reporting documents believers served from Ivory Coast without naming a body.",
+      "sources": [
+        "https://www.orthodoxie-benin-togo-burkina.com/a-propos",
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-mpenin-togko-kai-mpoyrkina-faso/?lang=en",
+        "https://orthodoxmission.org.gr/2022/04/mission-plans-in-ghana/"
+      ]
+    },
+    {
+      "candidate_id": "ci-ax-agboville-nektarios",
+      "country": "CI",
+      "parent": "ax-accra",
+      "name": "Church of Saint Nektarios in Agboville",
+      "status": "hold - exact body last directly documented in 2022 without a current refresh",
+      "reason": "A direct 2022 report from the competent Metropolitan documents the church and its continuing construction. Current 2024 and 2025 reporting establishes extensive Ivorian parish activity but does not name this body. It remains held rather than presumed closed or current.",
+      "sources": [
+        "https://orthodoxmission.org.gr/2022/04/mission-plans-in-ghana/",
+        "https://orthodoxmission.org.gr/2025/06/the-miracle-of-the-holy-spirit-in-cote-divoire/"
+      ]
+    },
+    {
+      "candidate_id": "ci-ax-akoure-unnamed",
+      "country": "CI",
+      "parent": "ax-accra",
+      "name": "Previously reported Orthodox parish at Akouré",
+      "status": "hold - no published dedication and no current exact-body refresh",
+      "reason": "A 2022 account reports a parish at Akouré but gives no dedication. Current competent reporting does not identify it among the exact named bodies. No name is invented from the locality or assigned priest.",
+      "sources": [
+        "https://viateurs.ca/wp-content/uploads/2022/06/fasoviat-avril-mai-2022.pdf",
+        "https://orthodoxmission.org.gr/2025/06/the-miracle-of-the-holy-spirit-in-cote-divoire/"
+      ]
+    },
+    {
+      "candidate_id": "ci-ax-two-unnamed-2025-receptions",
+      "country": "CI",
+      "parent": "ax-accra",
+      "name": "Two unnamed members of the fourteen Ivorian parishes and chapels received in 2025",
+      "status": "hold - current aggregate without exact body identity",
+      "reason": "The direct episcopal account reports fourteen new parishes and chapels but provides only twelve exact dedications and localities. The twelve exact bodies are published and the two unnamed remainder bodies are not guessed.",
+      "sources": [
+        "https://orthodoxmission.org.gr/2025/06/the-miracle-of-the-holy-spirit-in-cote-divoire/"
+      ]
+    },
+    {
+      "candidate_id": "ci-ax-three-planned-parishes",
+      "country": "CI",
+      "parent": "ax-accra",
+      "name": "Three Ivorian parishes whose foundation stones were laid in 2025",
+      "status": "hold - planned construction without exact names",
+      "reason": "The competent account says foundation stones were laid for three parishes scheduled to be erected, but provides neither exact identities nor evidence that separately organized worship bodies now exist.",
+      "sources": [
+        "https://orthodoxmission.org.gr/2025/06/the-miracle-of-the-holy-spirit-in-cote-divoire/"
+      ]
+    },
+    {
+      "candidate_id": "ci-ax-lebanese-community-planned-church",
+      "country": "CI",
+      "parent": "ax-accra",
+      "name": "Planned Ivorian church for the Lebanese Orthodox community",
+      "status": "hold - construction project without a current exact body name",
+      "reason": "A current direct report says the Lebanese Orthodox community undertook construction of a new church and would receive a priest from Lebanon. It gives no dedication, locality beyond the country, or evidence of a separately organized current worship body.",
+      "sources": [
+        "https://orthodoxmission.org.gr/2025/06/from-the-mission-in-ivory-coast/"
+      ]
+    },
+    {
+      "candidate_id": "ci-ru-four-unnamed-parishes",
+      "country": "CI",
+      "parent": "ru-north-africa",
+      "name": "Four unnamed Russian Orthodox parishes in Ivory Coast",
+      "status": "hold - current aggregate without exact body identity",
+      "reason": "The current North African Diocese roster reports five Ivorian parishes but names only the Saint Seraphim of Sarov parish in Abidjan. The named parish is published and the four count-only remainder bodies remain held.",
+      "sources": [
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
+        "https://exarchate-africa.ru/en/news/metropolitan-konstantin-celebrated-the-divine-liturgy-in-the-capital-of-cote-divoire-concelebrated-by-clergy-from-four-west-african-countries/"
+      ]
+    },
+    {
+      "candidate_id": "ml-ru-visiting-services",
+      "country": "ML",
+      "parent": "ru-north-africa",
+      "name": "Russian Orthodox visiting services in Mali",
+      "status": "audited - pastoral visits do not establish a separately organized body",
+      "reason": "Current 2026 Paschal services were celebrated at the Russian Embassy and private services were performed during a visiting priest's stay. The current diocesan roster does not list Mali among its ten countries with parishes. The embassy gathering is not converted into a parish or mission row.",
+      "sources": [
+        "https://exarchate-africa.ru/en/news/divine-services-held-in-mali-and-libya-on-the-eve-of-and-on-the-feast-of-holy-easter/",
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
+      ]
+    },
+    {
+      "candidate_id": "ml-ax-territorial-scope",
+      "country": "ML",
+      "parent": "ax-accra",
+      "name": "Mali under the Holy Archdiocese of Accra",
+      "status": "audited - territorial scope without an exact current named body",
+      "reason": "The current official archdiocesan profile includes Mali in the Metropolis of Accra. Current direct reporting speaks of mission life in Ghana, Ivory Coast, and Mali but does not name a Malian parish, chapel, monastery, mission station, or recurring organized community.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-accra/?lang=en",
+        "https://orthodoxmission.org.gr/2024/12/%CF%8C%CE%BB%CE%B1-%CE%B3%CE%B9%CE%B1-%CF%84%CE%B7-%CE%B4%CF%8C%CE%BE%CE%B1-%CF%84%CE%BF%CF%85-%CF%87%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%8D/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Patriarchate of Alexandria, Diocese of Benin, Togo and Burkina Faso",
+      "result": "The current competent diocesan account names four Togo parishes, all published with the diocesan contact. Burkina Faso is within the current diocese but no exact body is named.",
+      "sources": [
+        "https://www.orthodoxie-benin-togo-burkina.com/a-propos",
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-mpenin-togko-kai-mpoyrkina-faso/?lang=en",
+        "https://www.orthodoxie-benin-togo-burkina.com/contact"
+      ]
+    },
+    {
+      "jurisdiction": "Patriarchate of Alexandria, Holy Archdiocese of Accra",
+      "result": "Current direct episcopal reporting names twelve Ivorian bodies received in 2025, while current 2024 reporting confirms the Resurrection Cathedral in Abidjan. Those thirteen exact bodies are published. Two unnamed received bodies, earlier or unnamed communities, and planned bodies remain held. Mali is competent territorial scope without an exact named body.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-accra/?lang=en",
+        "https://orthodoxmission.org.gr/2025/06/the-miracle-of-the-holy-spirit-in-cote-divoire/",
+        "https://ampelonas-trygetes.blogspot.com/2024/11/blog-post_11.html?m=0"
+      ]
+    },
+    {
+      "jurisdiction": "Moscow Patriarchate, Patriarchal Exarchate of Africa",
+      "result": "The current North African Diocese roster names one parish each in Burkina Faso, Ivory Coast, and Togo; all three are published with their public clergy-linked emails. Four additional count-only Ivorian parishes remain held. Mali has current visiting services but no parish in the competent roster.",
+      "sources": [
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
+        "https://exarchate-africa.ru/en/news/metropolitan-konstantin-of-zaraisk-celebrates-at-the-parish-of-st-ephraim-in-togo/",
+        "https://exarchate-africa.ru/en/news/metropolitan-konstantin-celebrated-the-divine-liturgy-in-the-capital-of-cote-divoire-concelebrated-by-clergy-from-four-west-african-countries/"
+      ]
+    },
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Antiochian Patriarchate, Jerusalem Patriarchate, Romanian Patriarchate, Serbian Patriarchate, Georgian Patriarchate, OCA, and ROCOR",
+      "result": "Current official jurisdictional and diaspora directories were checked and did not name an additional exact body in Togo, Burkina Faso, Ivory Coast, or Mali. This is a bounded directory result, not a general country-level absence claim.",
+      "sources": [
+        "https://ec-patr.org/en/ecumenical-patriarchate/directory/",
+        "https://www.antiochpatriarchate.org/en/category/dioceses/6/",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "jurisdiction": "Other canonical Local Churches and diaspora structures",
+      "result": "No additional row is published without an exact current body identity from a competent official source. This records incomplete verification for structures not individually listed and makes no general absence claim.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/?lang=en",
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
+      ]
+    }
+  ]
+}
