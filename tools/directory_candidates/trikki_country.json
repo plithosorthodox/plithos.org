@@ -1,0 +1,166 @@
+{
+  "v": 1,
+  "parent": "gr-trikki",
+  "country": "GR",
+  "checked": "2026-11-28",
+  "published_summary": {
+    "gr-trikki": 146,
+    "total": 146,
+    "official_regulation_rows": 131,
+    "official_parishes": 128,
+    "official_shrines": 3,
+    "current_monastic_bodies": 15,
+    "contact_bodies": 12,
+    "phone_bodies": 12,
+    "phone_values": 12,
+    "email_bodies": 0,
+    "email_values": 0,
+    "body_owned_sites": 1,
+    "address_bodies": 146,
+    "kind_counts": {
+      "monastery": 15,
+      "parish": 131
+    },
+    "rank_counts": {
+      "Hesychasterion": 1,
+      "Metropolitan Cathedral": 1,
+      "Monastery": 14,
+      "Parish Church": 127,
+      "Shrine": 3
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "gr-trikki-kormpovo-malformed-phone",
+      "parent": "gr-trikki",
+      "country": "GR",
+      "status": "held",
+      "name": "Dormition of the Theotokos Kormpovo Monastery telephone lead",
+      "reason": "The current Church of Greece page prints 24310-777778, which contains eleven digits after normalization and does not fit a current Greek fixed-line number. The monastery is published, but the malformed value is preserved here exactly and is not silently corrected.",
+      "sources": [
+        "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/trikkes-gardikiou-kai-pyles",
+        "https://imtks.gr/images/stories/pdf/2020/17112020.pdf"
+      ]
+    },
+    {
+      "candidate_id": "gr-trikki-baras-stale-phone",
+      "parent": "gr-trikki",
+      "country": "GR",
+      "status": "excluded",
+      "name": "Saint Athanasius of Bara stale telephone value",
+      "reason": "The live 2020 diocesan page prints 24310-63075. The later official 2021 diocesan bulletin prints 24310-26549 for the same parish and address. The later official value is published, and the superseded value is retained only as a documented conflict.",
+      "sources": [
+        "https://imtks.gr/index.php/el/mitropoli/aaaa",
+        "https://www.imtks.gr/images/stories/pdf/2021/07122021.pdf"
+      ]
+    },
+    {
+      "candidate_id": "gr-trikki-ardani-tour-operator-phone",
+      "parent": "gr-trikki",
+      "country": "GR",
+      "status": "excluded",
+      "name": "Saint Nicholas Ardani tour operator telephone value",
+      "reason": "The official parish feast notice identifies 24310-36588 as the telephone of Lipas Travel for bus information. It is not a parish-owned or clergy-linked contact and is not published as the church telephone.",
+      "sources": [
+        "https://imtks.gr/index.php/el/panigyreis-ieron-naon/panigyris-ieroy-naoy-agiou-nikolaou-ardaniou-trikalon-2025a"
+      ]
+    },
+    {
+      "candidate_id": "gr-trikki-flamouli-book-sale-phone",
+      "parent": "gr-trikki",
+      "country": "GR",
+      "status": "held",
+      "name": "Saint Paraskevi Flamouli book-sale telephone value",
+      "reason": "A 2018 official article gives 6973298555 for purchasing a parish fundraising book. Later official pages use the same number for the diocesan Byzantine music school. The source does not establish it as the parish's current institutional or clergy contact.",
+      "sources": [
+        "https://www.imtks.gr/index.php/el/orthodoksos-logos/arthra/vivlioparousiasi-tou-vivliou-i-diapaidagogisi-ton-paidion-mas",
+        "https://imtks.gr/index.php/el/nea/enarksi-eggrafon-sti-sxoli-vyzantinis-mousikis-tis-ieras-mas-mitropoleos-gia-to-didaktiko-etos-2025-2026"
+      ]
+    },
+    {
+      "candidate_id": "gr-trikki-pyrra-monastery-identity",
+      "parent": "gr-trikki",
+      "country": "GR",
+      "status": "held",
+      "name": "Pyrra camp monastery identity",
+      "reason": "Official sources variously call the camp site the Monastery of Saint Modestos, the Monastery of Prophet Elias, and the Monastery of Prophet Elias and Saint Modestos. The sources do not bound whether this is one current independent monastery, a historical monastery church within the camp, or more than one body, so no identity was inferred.",
+      "sources": [
+        "https://imtks.gr/images/stories/pdf/2025/01012025.pdf",
+        "https://imtks.gr/index.php/el/nea/programma-sevasmiotatou-mitropolitou-trikkis-gardikiou-kai-pylis-k-xrysostomou-apo-14-eos-20-iouliou-2023",
+        "https://imtks.gr/index.php/el/mitropolitis/pm/kinisi-ieras-mitropoleos-trikkis-kai-stagon-apo-7-13-8-2017"
+      ]
+    },
+    {
+      "candidate_id": "gr-trikki-unbounded-subordinate-chapels",
+      "parent": "gr-trikki",
+      "country": "GR",
+      "status": "held",
+      "name": "Unbounded current subordinate chapels and metochia",
+      "reason": "Current diocesan feast notices identify individual parish chapels, monastery chapels, and metochia, including the Transfiguration chapel at Kormpovo, the Saint Paisios chapel at the Forerunner monastery, and the Saint Anna metochion of Dousiko. No current official bounded roster establishes every subordinate site, its independent status, or a stable complete count, so these leads are not converted into separate bodies.",
+      "sources": [
+        "https://imtks.gr/index.php/el/panigyreis-ieron-naon/panigyris-parekklisiou-metamorfoseos-tou-sotiros-ieras-monis-kormpovou-2026",
+        "https://imtks.gr/index.php/el/panigyreis-ieron-naon/panigyris-ieroy-parekklisiou-agiou-paisiou-ieras-monis-timiou-prodromou-xoriou-prodromos-trikalon-2026",
+        "https://imtks.gr/index.php/el/mitropolitis/pm/programma-sevasmiotatou-mitropolitou-trikkis-gardikiou-kai-pylis-k-xrysostomou-apo-24-eos-28-iouliou-2024"
+      ]
+    },
+    {
+      "candidate_id": "gr-trikki-charitable-association-phone",
+      "parent": "gr-trikki",
+      "country": "GR",
+      "status": "excluded",
+      "name": "Love and Service Association telephone value",
+      "reason": "The official contact bulletin prints 24310-27282 for the separate diocesan Love and Service Association. It is not copied to Panagia Episkepsis merely because the association shares the parish square and also prints the parish's telephone.",
+      "sources": [
+        "https://www.imtks.gr/images/stories/pdf/2021/07122021.pdf"
+      ]
+    }
+  ],
+  "source_reconciliations": [
+    {
+      "source": "https://ecclesiagreece.gr/greek/press/ekklisia/2020_martios.pdf",
+      "finding": "The official regulation states exactly 128 parishes and three shrines. Its table contains 131 logical worship rows, and every row is preserved in source order. The readable Government Gazette copy was used only to reconcile the scanned table against the official issue."
+    },
+    {
+      "source": "https://ecclesiagreece.gr/greek/press/ekklisia/2021_decembrios.pdf",
+      "finding": "The 2021 Holy Synod act changes the jurisdiction's title from Trikki and Stagoi to Trikki, Gardiki, and Pyli. It does not alter the 131-body regulation roster."
+    },
+    {
+      "source": "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/trikkes-gardikiou-kai-pyles",
+      "finding": "The current Church of Greece page identifies four monasteries and one hesychasterion. Three valid monastery telephone values are published. Its eleven-digit Langadia value is retained as a held candidate rather than corrected by inference. The official 2020 diocesan bulletin identifies Langadia as the locality formerly called Kormpovo, reconciling that roster entry with the current Kormpovo feast notices."
+    },
+    {
+      "source": "https://imtks.gr/index.php/el/panigyreis-ieron-naon/panigyris-ieras-monis-agias-kyriakis-neraidas-2026",
+      "finding": "The diocese's 2026 monastery feast notices identify nine additional current monasteries beyond the national page, and a 2026 diocesan feast summary identifies Holy Trinity Monastery at Desi. Together with the five bodies on the Church of Greece page, the current official sources reconcile to 15 monastic worship bodies."
+    },
+    {
+      "source": "https://www.imtks.gr/images/stories/pdf/2021/07122021.pdf",
+      "finding": "The official diocesan bulletin provides current body-level addresses and telephone values for seven parishes. The Church of Greece page adds Saint Nicholas of Metsovo, and the 2026 Saint Nectarios notice adds that parish's current telephone, producing nine parish contact bodies."
+    },
+    {
+      "source": "https://www.panagiaepiskepsi.gr/",
+      "finding": "The Panagia Episkepsis parish's own current site establishes one body-owned website. No other body-owned website or public body email was verified from the current official sources."
+    }
+  ],
+  "exclusions": [
+    {
+      "scope": "Diocesan office and diocesan institution contacts",
+      "reason": "Central office, charitable association, school, and transport-provider contacts were not copied to individual worship bodies."
+    },
+    {
+      "scope": "Malformed, superseded, or purpose-limited contact values",
+      "reason": "A malformed monastery number, a superseded parish number, and event-specific sales or transport numbers remain documented in candidates but are not presented as current body contacts."
+    },
+    {
+      "scope": "Unbounded subordinate worship sites",
+      "reason": "Current news mentions do not provide a complete official roster or prove that every chapel and metochion is an independent directory body."
+    },
+    {
+      "scope": "Historical or uncertain monastery identities",
+      "reason": "A historical monastery name or a service at a camp chapel does not establish a distinct current institution when official sources conflict on the name and structure."
+    },
+    {
+      "scope": "Third-party directories, maps, and social profiles",
+      "reason": "They were not used to establish canonical status, current operation, body ownership of a website, or a current contact value without official confirmation."
+    }
+  ]
+}
