@@ -1,0 +1,288 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "HI",
+  "checked": "2026-11-28",
+  "rows_by_parent": {
+    "oca-west": [
+      {
+        "id": "us-hi-oca-honomu-holy-ascension",
+        "parent": "oca-west",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Holy Ascension Mission",
+        "local": "Holy Ascension Mission",
+        "dedication": "Holy Ascension",
+        "seat": "Honomu",
+        "address": [
+          "28-1678 Old Mamalahoa Hwy, Honomu, HI 96728"
+        ],
+        "country": "US",
+        "site": "https://holyascensionhilo.com/",
+        "sources": [
+          "https://www.oca.org/parishes/state/HI",
+          "https://www.oca.org/parishes/oca-we-hilham",
+          "https://holyascensionhilo.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frbenjamin.huggins@gmail.com",
+          "info@HolyAscensionHilo.org"
+        ],
+        "phones": [
+          "808-238-8024",
+          "808-430-0845"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-we-hilham",
+          "https://www.schgoc.hi.goarch.org/about_us/orthodoxy-in-hawaii"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-hi-oca-kailua-kona-saint-juvenaly",
+        "parent": "oca-west",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Juvenaly Mission",
+        "local": "St. Juvenaly Mission",
+        "dedication": "St. Juvenaly",
+        "seat": "Kailua-Kona",
+        "address": [
+          "77-165 Lako St, Kailua-Kona, HI 96740-2266"
+        ],
+        "country": "US",
+        "site": "https://stjuvenaly.org/",
+        "sources": [
+          "https://www.oca.org/parishes/state/HI",
+          "https://www.oca.org/parishes/oca-we-konocx",
+          "https://stjuvenaly.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr.george@stjuvenaly.org",
+          "info@stjuvenaly.org"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-we-konocx",
+          "https://stjuvenaly.org/contact/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ep-san-francisco": [
+      {
+        "id": "us-hi-goarch-honolulu-saints-constantine-helen",
+        "parent": "ep-san-francisco",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Saints Constantine and Helen Greek Orthodox Cathedral of the Pacific",
+        "local": "Saints Constantine and Helen Greek Orthodox Cathedral of the Pacific",
+        "dedication": "Saints Constantine and Helen",
+        "seat": "Honolulu",
+        "address": [
+          "930 Lunalilo St, Honolulu, HI 96822"
+        ],
+        "country": "US",
+        "site": "https://www.schgoc.hi.goarch.org/",
+        "sources": [
+          "https://sanfran.goarch.org/parishes",
+          "https://www.schgoc.hi.goarch.org/",
+          "https://www.schgoc.hi.goarch.org/contact_us/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fralexanderleong@yahoo.com",
+          "office@greekorthodoxhawaii.org",
+          "pc@greekorthodoxhawaii.org",
+          "jlicina@hawaiiantel.net"
+        ],
+        "phones": [
+          "808-521-7220"
+        ],
+        "contact_sources": [
+          "https://www.schgoc.hi.goarch.org/contact_us/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-hi-goarch-kihei-maui-mission",
+        "parent": "ep-san-francisco",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Maui Greek Orthodox Christian Mission",
+        "local": "Maui Greek Orthodox Christian Mission",
+        "dedication": "Maui Greek Orthodox Christian Mission",
+        "seat": "Kihei",
+        "address": [
+          "220 Moi Place, Kihei, HI 96753"
+        ],
+        "country": "US",
+        "site": "https://www.mauimission.org/",
+        "sources": [
+          "https://sanfran.goarch.org/parishes",
+          "https://www.mauimission.org/",
+          "https://www.schgoc.hi.goarch.org/about_us/orthodoxy-in-hawaii"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "jeff.yepez@mauimission.org",
+          "fralexanderleong@yahoo.com"
+        ],
+        "phones": [
+          "617-838-7904"
+        ],
+        "contact_sources": [
+          "https://www.mauimission.org/",
+          "https://www.schgoc.hi.goarch.org/about_us/orthodoxy-in-hawaii"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ru-western-america-rocor": [
+      {
+        "id": "us-hi-rocor-kailua-holy-theotokos-iveron",
+        "parent": "ru-western-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Theotokos of Iveron Russian Orthodox Church",
+        "local": "Holy Theotokos of Iveron Russian Orthodox Church",
+        "dedication": "Holy Theotokos of Iveron",
+        "seat": "Kailua",
+        "address": [
+          "201 N. Kainalu Drive, Kailua, HI 96734"
+        ],
+        "country": "US",
+        "site": "https://orthodoxhawaii.org/",
+        "sources": [
+          "https://directory.synod.com/listing/359/holy-theotokos-of-iveron-russian-orthodox-church/",
+          "https://wadiocese.org/parishes?id=22&type=details",
+          "https://orthodoxhawaii.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "contact@orthodoxhawaii.org",
+          "rector@orthodoxhawaii.org",
+          "lyovin@hawaii.edu",
+          "froctavian@gmail.com",
+          "cmsorell@yahoo.com",
+          "stojance91@yahoo.com"
+        ],
+        "phones": [
+          "808-589-2484",
+          "808-533-2818",
+          "773-800-0077",
+          "510-692-7785",
+          "808-947-9093",
+          "808-347-0459",
+          "313-985-7917"
+        ],
+        "contact_sources": [
+          "https://wadiocese.org/parishes?id=22&type=details",
+          "https://directory.synod.com/listing/359/holy-theotokos-of-iveron-russian-orthodox-church/",
+          "https://directory.synod.com/clergy/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-hi-rocor-kapaau-surety-of-sinners-hermitage",
+        "parent": "ru-western-america-rocor",
+        "kind": "monastery",
+        "rank": "Hermitage",
+        "name": "Hermitage of the Surety of Sinners Icon of the Mother of God",
+        "local": "Hermitage of the Surety of Sinners Icon of the Mother of God",
+        "dedication": "Surety of Sinners Icon of the Mother of God",
+        "seat": "Kapaau",
+        "address": [
+          "54-519 Kapaau Rd, Kapaau, HI 96755"
+        ],
+        "country": "US",
+        "site": "https://sos-hermitage.org/",
+        "sources": [
+          "https://directory.synod.com/listing/360/our-lady-of-the-angels-hermitage/",
+          "https://wadiocese.org/napualiihermitage",
+          "https://ola-hermitage.org/meditations.html"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frcolumba@sosih.org",
+          "NPLH@pualii.org"
+        ],
+        "phones": [
+          "808-339-1955",
+          "808-339-1020"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/360/our-lady-of-the-angels-hermitage/",
+          "https://ola-hermitage.org/meditations.html",
+          "https://unfading-flower.org/ministry.html"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-hi-rocor-koloa-life-giving-spring",
+        "parent": "ru-western-america-rocor",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Life-Giving Spring Orthodox Church of Kauai",
+        "local": "Life-Giving Spring Orthodox Church of Kauai",
+        "dedication": "Life-Giving Spring of the Mother of God",
+        "seat": "Koloa",
+        "address": [
+          "PO Box 482, Koloa, HI 96756-9998"
+        ],
+        "country": "US",
+        "site": "https://orthodoxkauai.org/",
+        "sources": [
+          "https://www.wadiocese.org/clergy",
+          "https://orthodoxhawaii.org/",
+          "https://orthodoxkauai.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "orthodoxkauai@gmail.com"
+        ],
+        "phones": [
+          "843-900-0027",
+          "808-639-8803"
+        ],
+        "contact_sources": [
+          "https://www.wadiocese.org/clergy",
+          "https://orthodoxkauai.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "serbian-western": [
+      {
+        "id": "us-hi-serbian-honolulu-saint-lazar",
+        "parent": "serbian-western",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Lazar Serbian Orthodox Church",
+        "local": "St. Lazar Serbian Orthodox Church",
+        "dedication": "St. Lazar",
+        "seat": "Honolulu",
+        "address": [
+          "PO Box 23173, Honolulu, HI 96823"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/map",
+          "https://www.serborth.org/parishes?id=389&type=details"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "serbianorthodoxhawaii@hotmail.com"
+        ],
+        "phones": [
+          "808-393-7995"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?id=389&type=details"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ]
+  }
+}

@@ -1,0 +1,389 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "HI",
+  "checked": "2026-11-28",
+  "scope": "Current canonical Orthodox worship bodies in Hawaii",
+  "published_summary": {
+    "oca-west": 2,
+    "ep-san-francisco": 2,
+    "ru-western-america-rocor": 3,
+    "serbian-western": 1,
+    "worship_bodies": 8
+  },
+  "type_summary": {
+    "Mission": 4,
+    "Cathedral": 1,
+    "Church": 2,
+    "Hermitage": 1
+  },
+  "contact_summary": {
+    "with_body_site": 7,
+    "with_email": 8,
+    "with_phone": 7,
+    "with_any_contact": 8,
+    "email_values": 20,
+    "phone_values": 16
+  },
+  "held_summary": {
+    "held_bodies": 2,
+    "closed_or_historical": 1,
+    "noncanonical": 1
+  },
+  "assembly_comparison": {
+    "dated_listings": 5,
+    "current_matches": 5,
+    "held_stale_or_unconfirmed": 0,
+    "current_bodies_omitted": 3,
+    "detail": {
+      "oca_listed_and_current": 2,
+      "goarch_listed_and_current": 1,
+      "goarch_current_omitted": 1,
+      "rocor_listed_and_current": 1,
+      "rocor_current_omitted": 2,
+      "serbian_listed_and_current": 1
+    },
+    "sources": [
+      "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=16"
+    ]
+  },
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-west",
+      "current_count": 2,
+      "result": "Two current Diocese of the West missions on the OCA Hawaii roster.",
+      "sources": [
+        "https://www.oca.org/parishes/state/HI"
+      ]
+    },
+    {
+      "parent": "ep-san-francisco",
+      "current_count": 2,
+      "result": "Two current Metropolis of San Francisco bodies in Hawaii.",
+      "sources": [
+        "https://sanfran.goarch.org/parishes",
+        "https://www.schgoc.hi.goarch.org/about_us/orthodoxy-in-hawaii",
+        "https://www.mauimission.org/"
+      ]
+    },
+    {
+      "parent": "ru-western-america-rocor",
+      "current_count": 3,
+      "result": "Three current Western American Diocese bodies: the Kailua parish, the Kapaau hermitage, and the Kauai mission.",
+      "sources": [
+        "https://directory.synod.com/listings/",
+        "https://www.wadiocese.org/clergy",
+        "https://wadiocese.org/napualiihermitage"
+      ]
+    },
+    {
+      "parent": "serbian-western",
+      "current_count": 1,
+      "result": "One current Serbian Western Diocese church on the unified roster.",
+      "sources": [
+        "https://www.serborth.org/map",
+        "https://www.serborth.org/parishes?id=389&type=details"
+      ]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 0,
+      "result": "No current Hawaii body on the Antiochian roster. The former St. Paul mission is held as closed.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://stjuvenaly.org/timeline/"
+      ]
+    },
+    {
+      "parent": "oca-albanian",
+      "current_count": 0,
+      "result": "No separate Albanian Archdiocese body on the current OCA Hawaii roster.",
+      "sources": [
+        "https://www.oca.org/parishes/state/HI"
+      ]
+    },
+    {
+      "parent": "oca-bulgarian",
+      "current_count": 0,
+      "result": "No separate Bulgarian Diocese body on the current OCA Hawaii roster.",
+      "sources": [
+        "https://www.oca.org/parishes/state/HI"
+      ]
+    },
+    {
+      "parent": "oca-romanian",
+      "current_count": 0,
+      "result": "No separate Romanian Episcopate body on the current OCA Hawaii roster.",
+      "sources": [
+        "https://www.oca.org/parishes/state/HI"
+      ]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 0,
+      "result": "No Hawaii body on the current diocesan roster.",
+      "sources": [
+        "https://www.acrod.org/directories/search/parishes"
+      ]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 0,
+      "result": "No Hawaii body in the Eastern Diocese on the current Serbian unified roster.",
+      "sources": [
+        "https://www.serborth.org/map"
+      ]
+    },
+    {
+      "parent": "serbian-midwestern",
+      "current_count": 0,
+      "result": "No Hawaii body in the New Gracanica and Midwestern Diocese on the current Serbian unified roster.",
+      "sources": [
+        "https://www.serborth.org/map"
+      ]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 0,
+      "result": "No Hawaii body on the current UOC of the USA roster.",
+      "sources": [
+        "https://www.uocofusa.org/parishes"
+      ]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 0,
+      "result": "No Hawaii body on the current Romanian Metropolia roster.",
+      "sources": [
+        "https://mitropolia.us/index.php/en/structure/parishes"
+      ]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 0,
+      "result": "No Hawaii body on the current Bulgarian Diocese roster.",
+      "sources": [
+        "https://www.bulgariandiocese.org/parishes"
+      ]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 0,
+      "result": "No Hawaii body on the current Patriarchal Parishes roster.",
+      "sources": [
+        "https://mospatusa.com/parishdirectory.html"
+      ]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 0,
+      "result": "No Hawaii body on the current Macedonian diocesan roster.",
+      "sources": [
+        "https://www.mpc-usa.org/"
+      ]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "result": "No Hawaii body on the current Georgian North American diocesan roster.",
+      "sources": [
+        "https://namerica.eparchy.ge/"
+      ]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 0,
+      "result": "No Hawaii body found under the Orthodox Church of Ukraine's current official structure.",
+      "sources": [
+        "https://www.pomisna.info/"
+      ]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "result": "No Hawaii body on the current Albanian Archdiocese roster.",
+      "sources": [
+        "https://albanianarchdiocese.org/parishes"
+      ]
+    },
+    {
+      "parent": "ep-slavic-vicariate",
+      "current_count": 0,
+      "result": "No Hawaii body on the current Slavic Orthodox Vicariate roster.",
+      "sources": [
+        "https://www.slavonic.org/en/parishes"
+      ]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 0,
+      "result": "No Hawaii body on the current Palestinian-Jordanian Vicariate roster.",
+      "sources": [
+        "https://www.pjvic.org/"
+      ]
+    },
+    {
+      "parent": "ep-mon-st-irene",
+      "current_count": 0,
+      "result": "No Hawaii body on the current St. Irene Chrysovalantou dependency roster.",
+      "sources": [
+        "https://www.stirenevicariate.org/"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "us-hi-antiochian-honolulu-saint-paul-apostle",
+      "status": "hold",
+      "category": "closed_or_historical",
+      "name": "St. Paul the Apostle Antiochian Orthodox Mission",
+      "location": "Fort Shafter, Honolulu, HI",
+      "reason": "The local historical timeline says the mission was later dissolved, and it is absent from the current Antiochian roster.",
+      "sources": [
+        "https://stjuvenaly.org/timeline/",
+        "https://www.antiochian.us/parishes"
+      ]
+    },
+    {
+      "candidate_id": "us-hi-coptic-honolulu-saint-mark",
+      "status": "hold",
+      "category": "noncanonical",
+      "name": "St. Mark Coptic Orthodox Church",
+      "location": "Honolulu, HI",
+      "reason": "The body belongs to the Oriental Orthodox Coptic Church and is not in Eastern Orthodox communion.",
+      "sources": [
+        "https://copticorthodox.church/en/dioceses/los-angeles/",
+        "https://www.schgoc.hi.goarch.org/about_us/orthodoxy-in-hawaii"
+      ]
+    }
+  ],
+  "reconciliations": [
+    {
+      "row_id": "hawaii-assembly-current-scope",
+      "result": "The Assembly directory returns five current matches but omits the Maui GOARCH mission, the Kapaau ROCOR hermitage, and the Kauai ROCOR mission.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=16",
+        "https://sanfran.goarch.org/parishes",
+        "https://www.wadiocese.org/clergy"
+      ]
+    },
+    {
+      "row_id": "us-hi-oca-honomu-holy-ascension",
+      "result": "The Assembly phone is stale. Current OCA and local canonical sources provide the published contacts.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=16",
+        "https://www.oca.org/parishes/oca-we-hilham",
+        "https://www.schgoc.hi.goarch.org/about_us/orthodoxy-in-hawaii"
+      ]
+    },
+    {
+      "row_id": "us-hi-oca-kailua-kona-saint-juvenaly",
+      "result": "The Assembly address is stale. The current OCA detail page supplies the Lako Street worship address.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=16",
+        "https://www.oca.org/parishes/oca-we-konocx"
+      ]
+    },
+    {
+      "row_id": "us-hi-rocor-kailua-holy-theotokos-iveron",
+      "result": "The Assembly phone is stale. The current ROCOR and diocesan records supply the published contacts.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=16",
+        "https://directory.synod.com/listing/359/holy-theotokos-of-iveron-russian-orthodox-church/",
+        "https://wadiocese.org/parishes?id=22&type=details"
+      ]
+    },
+    {
+      "row_id": "us-hi-goarch-kihei-maui-mission",
+      "result": "The Metropolis roster carries the former Lipoa Street address. The live mission schedule places current services at 220 Moi Place.",
+      "sources": [
+        "https://sanfran.goarch.org/parishes",
+        "https://www.mauimission.org/"
+      ]
+    },
+    {
+      "row_id": "us-hi-rocor-kapaau-surety-of-sinners-hermitage",
+      "result": "Current ROCOR records retain former names. The body announced its current name and website while remaining the same Kapaau hermitage.",
+      "sources": [
+        "https://directory.synod.com/listing/360/our-lady-of-the-angels-hermitage/",
+        "https://wadiocese.org/napualiihermitage",
+        "https://ola-hermitage.org/meditations.html"
+      ]
+    },
+    {
+      "row_id": "us-hi-rocor-koloa-life-giving-spring",
+      "result": "The mission is omitted from the Assembly and diocesan church lists, but the current diocesan clergy roster, parent parish, and body site explicitly establish its current canonical affiliation and regular services.",
+      "sources": [
+        "https://www.wadiocese.org/clergy",
+        "https://orthodoxhawaii.org/",
+        "https://orthodoxkauai.org/"
+      ]
+    },
+    {
+      "row_id": "us-hi-serbian-honolulu-saint-lazar",
+      "result": "A local historical timeline calls the Serbian mission inactive, but the Serbian Church's current unified roster lists it and controls publication.",
+      "sources": [
+        "https://stjuvenaly.org/timeline/",
+        "https://www.serborth.org/parishes?id=389&type=details"
+      ]
+    },
+    {
+      "row_id": "us-hi-rocor-kailua-holy-theotokos-iveron-predecessor",
+      "result": "St. Mark of Ephesus Russian Orthodox Mission became Holy Theotokos of Iveron and is not a separate current body.",
+      "sources": [
+        "https://stjuvenaly.org/timeline/",
+        "https://directory.synod.com/listing/359/holy-theotokos-of-iveron-russian-orthodox-church/"
+      ]
+    }
+  ],
+  "contact_exclusions": [
+    {
+      "row_id": "us-hi-oca-honomu-holy-ascension",
+      "result": "Excluded the body site's web developer email and the OCA page's commented former contact values.",
+      "sources": [
+        "https://holyascensionhilo.com/",
+        "https://www.oca.org/parishes/oca-we-hilham"
+      ]
+    },
+    {
+      "row_id": "us-hi-oca-kailua-kona-saint-juvenaly",
+      "result": "Excluded two phone values that remain only inside HTML comments on the current body contact page.",
+      "sources": [
+        "https://stjuvenaly.org/contact/"
+      ]
+    },
+    {
+      "row_id": "us-hi-rocor-kailua-holy-theotokos-iveron",
+      "result": "Excluded the body site's web developer email and the older Assembly phone.",
+      "sources": [
+        "https://orthodoxhawaii.org/contact",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=16"
+      ]
+    },
+    {
+      "row_id": "us-hi-rocor-kapaau-surety-of-sinners-hermitage",
+      "result": "Excluded the former priest email after the body announced its replacement contact address.",
+      "sources": [
+        "https://wadiocese.org/napualiihermitage",
+        "https://ola-hermitage.org/meditations.html"
+      ]
+    },
+    {
+      "row_id": "us-hi-rocor-koloa-life-giving-spring",
+      "result": "Excluded the web vendor email embedded in the body site's source.",
+      "sources": [
+        "https://orthodoxkauai.org/"
+      ]
+    }
+  ],
+  "site_exclusions": [
+    {
+      "row_id": "us-hi-serbian-honolulu-saint-lazar",
+      "result": "No current body-owned site was found. The higher-level Serbian roster remains the controlling source.",
+      "sources": [
+        "https://www.serborth.org/map",
+        "https://www.serborth.org/parishes?id=389&type=details"
+      ]
+    }
+  ]
+}

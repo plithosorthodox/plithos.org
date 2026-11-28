@@ -1,0 +1,286 @@
+{
+  "v": 1,
+  "country": "US",
+  "states": ["ND", "SD"],
+  "checked": "2026-11-28",
+  "published_summary": {
+    "oca-midwest": 5,
+    "antiochian-na": 2,
+    "ru-mid-america-rocor": 2,
+    "ep-denver": 1,
+    "serbian-midwestern": 1,
+    "worship_bodies": 11
+  },
+  "state_summary": {"ND": 5, "SD": 6},
+  "type_summary": {"Church": 5, "Mission": 3, "Chapel": 3},
+  "contact_summary": {
+    "with_body_site": 8,
+    "with_email": 7,
+    "with_phone": 10,
+    "with_any_contact": 11
+  },
+  "held_summary": {"held_bodies": 4},
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-midwest",
+      "current_count": 5,
+      "published_count": 5,
+      "sources": [
+        "https://www.oca.org/parishes/state/ND",
+        "https://www.oca.org/parishes/state/SD",
+        "https://www.oca.org/parishes/deanery/oca-mw-mnd"
+      ]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 2,
+      "published_count": 2,
+      "sources": ["https://www.antiochian.us/parishes"]
+    },
+    {
+      "parent": "ru-mid-america-rocor",
+      "current_count": 2,
+      "published_count": 2,
+      "sources": ["https://chicagodiocese.org/directory.html"]
+    },
+    {
+      "parent": "ep-denver",
+      "current_count": 1,
+      "published_count": 1,
+      "sources": [
+        "https://www.denver.goarch.org/north-dakota",
+        "https://www.denver.goarch.org/south-dakota-parishes"
+      ]
+    },
+    {
+      "parent": "serbian-midwestern",
+      "current_count": 1,
+      "published_count": 1,
+      "sources": ["https://newgracanica.org/parishes/"]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.acrod.org/directories/search/parishes"]
+    },
+    {
+      "parent": "oca-romanian",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": [
+        "https://www.oca.org/parishes/state/ND",
+        "https://www.oca.org/parishes/state/SD"
+      ]
+    },
+    {
+      "parent": "oca-west",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": [
+        "https://www.oca.org/parishes/state/ND",
+        "https://www.oca.org/parishes/state/SD"
+      ]
+    },
+    {
+      "parent": "ep-san-francisco",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://sanfran.goarch.org/parishes"]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.easterndiocese.org/parishlistings"]
+    },
+    {
+      "parent": "serbian-western",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://westsrbdio.org/diocesan-news/"]
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://eadiocese.org/churches"]
+    },
+    {
+      "parent": "ru-western-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.wadiocese.org/churches"]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://mospatusa.com/parishdirectory.html"]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.bulgariandiocese.org/parishdirectory"]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.m-p-c.org/?page_id=164"]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.eklesia.us/georgian-orthodox-churches/"]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.uocofusa.org/directories_parishes"]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.ocuusa.com/parishes"]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://albanianarchdiocese.org/parishes"]
+    },
+    {
+      "parent": "ep-slavic-vicariate",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.goarch.org/-/vicariate-slavic-tradition"]
+    },
+    {
+      "parent": "ep-mon-st-irene",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.stirene.org/dependencies---iotaepsilonrho940-muepsilontau972chiiotaalpha.html"]
+    },
+    {
+      "parent": "ep-mon-alabama",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.goarch.org/parishes"]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities"]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "us-sd-oca-lake-traverse-mission",
+      "parent": "oca-midwest",
+      "status": "hold-location-unverified",
+      "reason": "The current Fargo parish site names Lake Traverse Mission as a daughter church, but no exact worship address or independent current OCA directory entry is published.",
+      "sources": ["https://www.orthodoxfargo.org/"]
+    },
+    {
+      "candidate_id": "us-nd-oca-bismarck-mission",
+      "parent": "oca-midwest",
+      "status": "hold-superseded",
+      "reason": "The Minot parish background retains an older reference to its Bismarck Mission, but the current OCA state roster omits it and the current Bismarck body is Antiochian St Basil the Great Mission.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-mw-minspa",
+        "https://www.oca.org/parishes/state/ND",
+        "https://www.antiochian.us/parishes"
+      ]
+    },
+    {
+      "candidate_id": "us-nd-uoc-wilton-holy-trinity",
+      "parent": "uoc-usa",
+      "status": "hold-historic",
+      "reason": "The Assembly listing and a 2015 UOC calendar preserve the Wilton mission, but the current UOC parish directory has no North Dakota bodies and a current Bismarck parish source labels it historic.",
+      "sources": [
+        "https://www.uocofusa.org/directories_parishes",
+        "https://www.sntbasil.org/keysites",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=35"
+      ]
+    },
+    {
+      "candidate_id": "us-nd-uoc-belfield-sts-peter-paul",
+      "parent": "uoc-usa",
+      "status": "hold-stale",
+      "reason": "A UOC source records a centennial Liturgy in 2017, but the body is absent from the current UOC parish directory and no current recurring schedule was found.",
+      "sources": [
+        "https://www.uocofusa.org/directories_parishes",
+        "https://uocofusa.org/files/publications/UOW/2017/07-2017-UOW.pdf"
+      ]
+    }
+  ],
+  "reconciliations": [
+    {
+      "row_id": "us-nd-oca-grand-forks-st-lazarus",
+      "note": "Current OCA daughter chapel omitted from the OCA North Dakota state roster and Assembly state result.",
+      "sources": [
+        "https://stlazarusgf.org/",
+        "https://www.orthodoxfargo.org/"
+      ]
+    },
+    {
+      "row_id": "us-nd-antiochian-bismarck-st-basil-great",
+      "note": "Current Antiochian and Assembly sources establish the body; the Assembly supplies the newer worship address while the body supplies the mailing address and general contact.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.sntbasil.org/connect",
+        "https://www.assemblyofbishops.org/directories/parishes/?radius=500&searchType=proximity&search_address=bismarck&search_coordinates=%2846.81%2C+-100.78%29&search_error=OK"
+      ]
+    },
+    {
+      "row_id": "us-sd-oca-rosholt-forty-holy-martyrs",
+      "note": "The chapel was founded in 2026 and appears in the current OCA deanery roster and detail page although the OCA South Dakota state page has not yet added it.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-mw-rosfhm",
+        "https://www.oca.org/parishes/deanery/oca-mw-mnd"
+      ]
+    },
+    {
+      "row_id": "us-sd-rocor-sioux-falls-st-olga",
+      "note": "Current ROCOR diocesan sources establish a body omitted from the dated Assembly state result.",
+      "sources": [
+        "https://chicagodiocese.org/directory.html",
+        "https://chicagodiocese.org/clergy"
+      ]
+    },
+    {
+      "row_id": "us-sd-serbian-valley-springs-all-saints",
+      "note": "The current diocesan roster gives the Valley Springs worship address; the older Assembly and central Serbian entries retain the former Lennox address.",
+      "sources": [
+        "https://newgracanica.org/parishes/",
+        "https://www.serborth.org/parishes?id=258&type=details",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=48"
+      ]
+    }
+  ],
+  "contact_exclusions": [
+    {
+      "row_id": "us-sd-serbian-valley-springs-all-saints",
+      "value": "svdimitrijedmi@gmail.com",
+      "reason": "The central Serbian entry retains a predecessor contact; the current diocesan roster names a different administrator and email.",
+      "sources": [
+        "https://newgracanica.org/parishes/",
+        "https://www.serborth.org/parishes?id=258&type=details"
+      ]
+    }
+  ],
+  "discovery_exclusions": [
+    {
+      "candidate_id": "us-nd-bismarck-st-ahudemeh",
+      "status": "exclude-oriental-orthodox",
+      "reason": "The Bismarck Syriac Orthodox body belongs to an Oriental Orthodox Church and is outside this Eastern Orthodox directory scope.",
+      "sources": ["https://www.assemblyofbishops.org/directories/jurisdictions"]
+    }
+  ]
+}
