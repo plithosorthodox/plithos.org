@@ -1,0 +1,187 @@
+{
+  "v": 1,
+  "countries": [
+    "CF",
+    "CM",
+    "GQ",
+    "ST",
+    "TD"
+  ],
+  "checked": "2026-11-28",
+  "method": "Current official patriarchal, diocesan, and exact body records controlled publication. Search engines and maps were discovery aids only. Cameroon was reconciled against its already published standalone module and was not duplicated. Territorial scope, aggregate counts, unnamed communities, catechumens, institutional chapels without a stable body identity, old reports without current renewal, and proposed bodies were retained as evidence rather than converted into rows.",
+  "published_summary": {
+    "by_country": {
+      "CF": 1,
+      "GQ": 2
+    },
+    "by_parent": {
+      "ru-north-africa": 1,
+      "ru-south-africa": 2
+    },
+    "by_rank": {
+      "Community": 1,
+      "Parish": 2
+    },
+    "total": 3,
+    "contact_bodies": 3,
+    "email_bodies": 3,
+    "phone_bodies": 2,
+    "public_email_values": 7,
+    "public_phone_values": 2,
+    "body_owned_sites": 0,
+    "address_bodies": 3
+  },
+  "zero_exact_body_countries": [
+    "ST",
+    "TD"
+  ],
+  "candidates": [
+    {
+      "candidate_id": "cf-ru-four-parish-remainder",
+      "country": "CF",
+      "name": "Four additional Central African Republic parishes in the current aggregate",
+      "status": "hold until the current diocese publishes exact identities",
+      "reason": "The current diocesan roster reports five parishes in the country but names only the Parish of the Apostle Andrew in Bimbo. That exact body is published. The remaining count is not expanded into four guessed rows.",
+      "sources": [
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
+        "https://exarchate-africa.ru/novosti/na-prihode-apostola-andreya-v-czar-sostoyalos-tainstvo-kreshheniya/"
+      ]
+    },
+    {
+      "candidate_id": "td-ru-guen-community",
+      "country": "TD",
+      "name": "Orthodox community in Guen",
+      "status": "hold until a dedication or stable official body name is published",
+      "reason": "A July 2026 official report records Baptism and Chrismation among residents of Guen during a visit to communities in Chad, but it gives no dedication or exact organized body name. The current country roster remains empty.",
+      "sources": [
+        "https://exarchate-africa.ru/en/news/180-residents-of-cameroon-and-chad-received-the-sacrament-of-baptism/",
+        "https://exarchate-africa.ru/en/dioceses_cat/chad-en/"
+      ]
+    },
+    {
+      "candidate_id": "td-ru-unnamed-second-community",
+      "country": "TD",
+      "name": "Second unnamed Orthodox community in Chad",
+      "status": "hold until its place and dedication are published",
+      "reason": "The same current report records another Chad community where 65 people were baptized, but does not identify its location or dedication. It cannot be turned into a stable directory row without inventing an identity.",
+      "sources": [
+        "https://exarchate-africa.ru/en/news/180-residents-of-cameroon-and-chad-received-the-sacrament-of-baptism/",
+        "https://exarchate-africa.ru/en/dioceses_cat/chad-en/"
+      ]
+    },
+    {
+      "candidate_id": "td-ax-saar-eustratios",
+      "country": "TD",
+      "name": "Saint Eustratios Church in Saar",
+      "status": "hold until a current competent source renews the body",
+      "reason": "The Patriarchate of Alexandria recorded this church in southern Chad in 2009. Its current archdiocesan parent and territorial scope remain published, but no current exact source found in this audit renews the church as an operating body in 2026.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/details-regarding-the-orthodox-mission-in-the-cameroon/?lang=en&print=print",
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-cameroon/?lang=en"
+      ]
+    },
+    {
+      "candidate_id": "gq-ru-malabo-house-chapel",
+      "country": "GQ",
+      "name": "House chapel at the Russian Cultural Center in Malabo",
+      "status": "hold until a dedication and stable worship-body identity are published",
+      "reason": "A July 2026 official report establishes that the premises and house chapel were blessed and used for prayer, but gives no dedication and does not establish a separately organized congregation. The chapel is retained without an invented identity.",
+      "sources": [
+        "https://exarchate-africa.ru/fotoalbomy/ierej-georgij-maksimov-sovershil-poezdku-v-ekvatorialnuyu-gvineyu-2/"
+      ]
+    },
+    {
+      "candidate_id": "gq-ru-bata-third-group",
+      "country": "GQ",
+      "name": "Additional group in Bata seeking reception",
+      "status": "hold while catechesis and reception remain pending",
+      "reason": "The July 2026 report distinguishes this group from the newly affiliated Saint Sergius community and says only that further catechesis was arranged. It is not yet a current canonical body.",
+      "sources": [
+        "https://exarchate-africa.ru/fotoalbomy/ierej-georgij-maksimov-sovershil-poezdku-v-ekvatorialnuyu-gvineyu-2/"
+      ]
+    },
+    {
+      "candidate_id": "st-ax-ru-territorial-scope",
+      "country": "ST",
+      "name": "Sao Tome and Principe territorial scope",
+      "status": "hold until a competent current source publishes an exact body",
+      "reason": "Both the Alexandrian Archdiocese of Cameroon and the Moscow South African Diocese include the country in their territorial scope. Neither current roster identifies an exact parish, community, chapel, clergy contact, or recurring worship body there.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-cameroon/?lang=en",
+        "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/"
+      ]
+    },
+    {
+      "candidate_id": "cf-gq-st-ax-unrostered-subordinates",
+      "country": "CF",
+      "name": "Unrostered Alexandrian subordinate bodies in the wider Cameroon territory",
+      "status": "hold until current exact body records are published",
+      "reason": "The current patriarchal profile confirms the Cameroon archdiocese and its scope across Cameroon, Chad, the Central African Republic, Equatorial Guinea, and Sao Tome and Principe, but it publishes no current subordinate roster for the four countries outside Cameroon. Scope alone is not converted into parish rows.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-cameroon/?lang=en"
+      ]
+    }
+  ],
+  "reconciliation": [
+    {
+      "issue": "Equatorial Guinea current diocesan aggregate and later exact bodies",
+      "result": "The public South African Diocese profile does not yet include Equatorial Guinea among the sixteen countries in its aggregate parish count. A direct July 2026 official report later establishes the Protection parish in Malabo and a second received community in Bata under Saint Sergius of Radonezh. Those two exact current bodies are published from the later evidence without changing the older aggregate.",
+      "sources": [
+        "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
+        "https://exarchate-africa.ru/fotoalbomy/ierej-georgij-maksimov-sovershil-poezdku-v-ekvatorialnuyu-gvineyu-2/"
+      ]
+    },
+    {
+      "issue": "Cameroon was already complete in its standalone package",
+      "result": "The existing Cameroon module publishes 24 exact current Moscow bodies and retains Alexandria and count-only remainders in its own ledger. This audit checked that work and adds no duplicate Cameroon row.",
+      "sources": [
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-cameroon/?lang=en"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Existing Cameroon package",
+      "result": "Cameroon already has 24 exact current subordinate bodies under the Moscow North African Diocese. The existing package and candidate ledger remain authoritative, so this package does not duplicate them.",
+      "sources": [
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
+        "https://exarchate-africa.ru/en/news/russian-orthodox-church-receives-official-status-in-cameroon/"
+      ]
+    },
+    {
+      "jurisdiction": "Patriarchate of Alexandria, Holy Archdiocese of Cameroon",
+      "result": "The current patriarchal profile confirms the archdiocese and its five-country territory. No current exact subordinate roster was found outside Cameroon. The historical Saint Eustratios church in Chad is retained as a lead rather than silently treated as current.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-cameroon/?lang=en",
+        "https://www.patriarchateofalexandria.com/details-regarding-the-orthodox-mission-in-the-cameroon/?lang=en&print=print"
+      ]
+    },
+    {
+      "jurisdiction": "Moscow Patriarchate, North African Diocese",
+      "result": "The current roster and 2025-2026 body reports establish one exact current body in the Central African Republic. Chad has active Orthodox communities and current sacramental life, but the roster remains empty and the reports do not publish stable exact body names.",
+      "sources": [
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
+        "https://exarchate-africa.ru/novosti/na-prihode-apostola-andreya-v-czar-sostoyalos-tainstvo-kreshheniya/",
+        "https://exarchate-africa.ru/en/news/180-residents-of-cameroon-and-chad-received-the-sacrament-of-baptism/"
+      ]
+    },
+    {
+      "jurisdiction": "Moscow Patriarchate, South African Diocese",
+      "result": "The current diocesan scope and a direct July 2026 report establish two exact congregations in Equatorial Guinea. No exact current body is published for Sao Tome and Principe.",
+      "sources": [
+        "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
+        "https://exarchate-africa.ru/fotoalbomy/ierej-georgij-maksimov-sovershil-poezdku-v-ekvatorialnuyu-gvineyu-2/"
+      ]
+    },
+    {
+      "jurisdiction": "Other canonical Local Churches and diaspora structures",
+      "result": "Current official jurisdictional and diaspora directories were checked for additional exact bodies in the five-country territory. No additional current named body was established by a competent official source. This is a bounded directory result, not a general absence claim.",
+      "sources": [
+        "https://ec-patr.org/en/entities/",
+        "https://www.antiochpatriarchate.org/en/category/dioceses/6/",
+        "https://directory.synod.com/listings/"
+      ]
+    }
+  ]
+}
