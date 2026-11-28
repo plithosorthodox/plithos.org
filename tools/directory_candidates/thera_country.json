@@ -1,0 +1,69 @@
+{
+  "v": 1,
+  "parent": "gr-thera",
+  "country": "GR",
+  "checked": "2026-11-28",
+  "published_summary": {
+    "gr-thera": 39,
+    "total": 39,
+    "parishes": 33,
+    "shrines": 2,
+    "monasteries": 3,
+    "monastic_metochia": 1,
+    "phone_bodies": 0,
+    "phone_values": 0,
+    "email_bodies": 1,
+    "body_owned_sites": 1,
+    "address_bodies": 0,
+    "rank_counts": {
+      "Metropolitan Cathedral": 1,
+      "Monastery": 3,
+      "Monastery Metochion": 1,
+      "Parish Church": 32,
+      "Shrine": 2
+    }
+  },
+  "sources": [
+    "https://ecclesiagreece.gr/greek/press/ekklisia/2019_iounios.pdf",
+    "https://ecclesiagreece.gr/greek/press/ekklisia/2015_avgoustos_septembrios.pdf",
+    "https://imthiras.gr/",
+    "https://imthiras.gr/category/%CE%BC%CE%BF%CE%BD%CE%AD%CF%82/"
+  ],
+  "scope_notes": [
+    "The 2019 Synod regulation explicitly totals 33 parishes and two shrines. All are published.",
+    "The 2015 Synod recognition names 32 pre-existing parishes and three monasteries. Kamari is the additional parish in the 2019 total.",
+    "The current diocesan site confirms the three monasteries and identifies Panagia Kalamiotissa on Anafi as a metochion of Prophet Elijah Monastery.",
+    "Contacts are attached only where a body-owned public source exposed them. The diocesan office contact was not copied onto individual bodies."
+  ],
+  "candidates": [
+    {
+      "candidate_id": "gr-thera-unenumerated-chapels",
+      "status": "hold",
+      "reason": "The islands contain numerous chapels, but the current diocesan site and Synod rosters do not provide an exhaustive, body-level chapel inventory. Tourism pages and map pins are insufficient to establish current ecclesiastical status.",
+      "source": "https://imthiras.gr/"
+    },
+    {
+      "candidate_id": "gr-thera-kamari-roster-difference",
+      "status": "reconciled",
+      "published_id": "gr-thera-kamari-myrtidiotissa",
+      "reason": "The 2015 recognition lists 32 older parishes. The 2019 Synod regulation explicitly adds Kamari and totals 33 parishes."
+    },
+    {
+      "candidate_id": "gr-thera-panagia-kalamiotissa",
+      "status": "reconciled",
+      "published_id": "gr-thera-panagia-kalamiotissa-metochion",
+      "reason": "A current diocesan report explicitly identifies the body as a metochion of Prophet Elijah Monastery, not as a fourth independent monastery.",
+      "source": "https://imthiras.gr/%CE%B7-%CE%B1%CE%BD%CE%AC%CF%86%CE%B7-%CF%84%CE%AF%CE%BC%CE%B7%CF%83%CE%B5-%CF%84%CE%B7%CE%BD-%CF%80%CE%B1%CE%BD%CE%B1%CE%B3%CE%AF%CE%B1-%CF%84%CE%B7%CE%BD-%CE%BA%CE%B1%CE%BB%CE%B1%CE%BC%CE%B9%CF%8E/"
+    },
+    {
+      "candidate_id": "gr-thera-third-party-contact-pages",
+      "status": "hold",
+      "reason": "Tourism, municipal, map, and social pages expose additional phone values, but they were not published because current body ownership could not be established from an official church source."
+    },
+    {
+      "candidate_id": "gr-thera-body-websites",
+      "status": "hold",
+      "reason": "No body-owned site was established for the remaining parishes, monasteries, shrines, or the metochion. Higher-level diocesan and municipal pages remain provenance only."
+    }
+  ]
+}
