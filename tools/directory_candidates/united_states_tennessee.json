@@ -1,0 +1,312 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "TN",
+  "checked": "2026-11-28",
+  "scope": "Current canonical Eastern Orthodox worship bodies in Tennessee",
+  "published_summary": {
+    "oca-south": 5,
+    "oca-romanian": 1,
+    "ep-detroit": 4,
+    "ep-atlanta": 2,
+    "antiochian-na": 7,
+    "ru-eastern-america-rocor": 6,
+    "serbian-midwestern": 1,
+    "worship_bodies": 26
+  },
+  "type_summary": {
+    "Church": 16,
+    "Mission": 8,
+    "Skete": 2
+  },
+  "contact_summary": {
+    "with_body_site": 24,
+    "with_email": 26,
+    "with_phone": 23,
+    "with_any_contact": 26
+  },
+  "held_summary": {
+    "held_bodies": 2,
+    "held_duplicate_listings": 1
+  },
+  "assembly_comparison": {
+    "dated_listings": 23,
+    "current_matches": 20,
+    "held_stale_or_unconfirmed": 3,
+    "current_bodies_omitted": 6
+  },
+  "assembly_by_jurisdiction": [
+    {
+      "parent": "oca",
+      "dated_listings": 6,
+      "current_matches": 6,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 0
+    },
+    {
+      "parent": "goarch",
+      "dated_listings": 6,
+      "current_matches": 6,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 0
+    },
+    {
+      "parent": "antiochian-na",
+      "dated_listings": 4,
+      "current_matches": 4,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 3
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "dated_listings": 6,
+      "current_matches": 3,
+      "held_stale_or_unconfirmed": 3,
+      "current_bodies_omitted": 3
+    },
+    {
+      "parent": "serbian-midwestern",
+      "dated_listings": 1,
+      "current_matches": 1,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 0
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-south",
+      "current_count": 5,
+      "result": "The current OCA Tennessee roster names five Diocese of the South bodies, all published.",
+      "sources": [
+        "https://www.oca.org/parishes/state/TN"
+      ]
+    },
+    {
+      "parent": "oca-romanian",
+      "current_count": 1,
+      "result": "The current OCA Tennessee roster names St. John Chrysostom Church in the Romanian Episcopate, which is published.",
+      "sources": [
+        "https://www.oca.org/parishes/state/TN",
+        "https://www.oca.org/parishes/oca-ro-nshsjc"
+      ]
+    },
+    {
+      "parent": "ep-detroit",
+      "current_count": 4,
+      "result": "The current Metropolis of Detroit roster names four Tennessee bodies, all published at their current addresses.",
+      "sources": [
+        "https://www.detroit.goarch.org/about/parishes"
+      ]
+    },
+    {
+      "parent": "ep-atlanta",
+      "current_count": 2,
+      "result": "The current Metropolis of Atlanta roster names Christ the Savior and St. George, both published.",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes-atlanta.php?city=&clergy=&metropolis=218&parish=&searchType=parish&state=-1"
+      ]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 7,
+      "result": "The current DOMSE roster names six Tennessee churches and missions. The current Archdiocese directory also names St. Paul Skete, giving seven published bodies.",
+      "sources": [
+        "https://domse.org/domse-parishes/",
+        "https://www.antiochian.us/parishes"
+      ]
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "current_count": 6,
+      "result": "The current Eastern American Diocese roster names six Tennessee bodies, all published. Three dated Assembly identities are held separately as stale or duplicate.",
+      "sources": [
+        "https://eadiocese.org/churches?ds_state=TN"
+      ]
+    },
+    {
+      "parent": "serbian-midwestern",
+      "current_count": 1,
+      "result": "The current Serbian central directory names St. Petka Church under the New Gracanica and Midwestern American Diocese, which is published.",
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=state",
+        "https://www.serborth.org/parishes?id=259&type=details"
+      ]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 0,
+      "result": "The current Serbian central directory names no Eastern American Diocese body in Tennessee.",
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=state"
+      ]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 0,
+      "result": "The current ACROD parish search names no body in Tennessee.",
+      "sources": [
+        "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=TN&deanery=&searchType=parish"
+      ]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 0,
+      "result": "The current UOCUSA directory names no body in Tennessee.",
+      "sources": [
+        "https://uocofusa.org/directories_parishes"
+      ]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 0,
+      "result": "The current Romanian Orthodox Metropolia directory names no body in Tennessee. The current Romanian parish in the state belongs to the OCA Romanian Episcopate and is counted there.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory",
+        "https://www.oca.org/parishes/state/TN"
+      ]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 0,
+      "result": "The current Bulgarian diocesan directory names no body in Tennessee.",
+      "sources": [
+        "https://www.bulgariandiocese.org/parishdirectory"
+      ]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 0,
+      "result": "The current Moscow Patriarchal Parishes roster names no body in Tennessee.",
+      "sources": [
+        "https://mospatusa.com/parishdirectory.html"
+      ]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 0,
+      "result": "The current Macedonian American and Canadian diocesan list names no body in Tennessee.",
+      "sources": [
+        "https://www.m-p-c.org/?page_id=164"
+      ]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "result": "The current Georgian North American parish list names no body in Tennessee.",
+      "sources": [
+        "https://www.eklesia.us/georgian-orthodox-churches/"
+      ]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 0,
+      "result": "The current Orthodox Church of Ukraine diaspora list names no body in Tennessee.",
+      "sources": [
+        "https://uockp.net/parishes"
+      ]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "result": "The current Albanian Orthodox Diocese directory names no body in Tennessee.",
+      "sources": [
+        "https://albanianarchdiocese.org/parishes"
+      ]
+    },
+    {
+      "parent": "ep-slavic-vicariate",
+      "current_count": 0,
+      "result": "The current GOARCH Slavic Vicariate list names no body in Tennessee.",
+      "sources": [
+        "https://www.goarch.org/-/vicariate-slavic-tradition"
+      ]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 0,
+      "result": "The current GOARCH rosters and Palestinian and Jordanian Vicariate description name no separate body in Tennessee.",
+      "sources": [
+        "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities",
+        "https://www.detroit.goarch.org/about/parishes",
+        "https://parishdirectory.goarch.org/displayparishes-atlanta.php?city=&clergy=&metropolis=218&parish=&searchType=parish&state=-1"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "us-tn-rocor-nashville-saint-innocent",
+      "name": "St. Innocent Mission",
+      "location": "Nashville, TN",
+      "status": "held stale or unconfirmed",
+      "exact_exclusion_reason": "The dated Assembly comparison names this mission, but the current competent Eastern American Diocese roster does not. It is retained for future verification and not published as current.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=49",
+        "https://eadiocese.org/churches?ds_state=TN"
+      ]
+    },
+    {
+      "candidate_id": "us-tn-rocor-chattanooga-christ-savior",
+      "name": "Christ the Savior Mission",
+      "location": "Chattanooga, TN",
+      "status": "held stale or unconfirmed",
+      "exact_exclusion_reason": "The dated Assembly comparison names this mission, but the current competent Eastern American Diocese roster does not. It is retained for future verification and not published as current.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=49",
+        "https://eadiocese.org/churches?ds_state=TN"
+      ]
+    },
+    {
+      "candidate_id": "us-tn-rocor-dayton-saint-mary-virgin-duplicate",
+      "name": "St. Mary the Virgin Orthodox Church",
+      "location": "Dayton, TN",
+      "status": "held duplicate listing",
+      "exact_exclusion_reason": "The dated Assembly comparison carries two identities at the same Dayton location. The current competent Eastern American Diocese roster carries one body there, Our Lady of Walsingham Western Rite Skete, which is published once.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=49",
+        "https://eadiocese.org/parishes?id=163&type=details"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "scope": "Competent current roster precedence",
+      "result": "Current jurisdiction rosters control publication. Six current bodies omitted by the dated Assembly comparison are published, while three dated stale or duplicate identities remain held.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=49",
+        "https://domse.org/domse-parishes/",
+        "https://eadiocese.org/churches?ds_state=TN"
+      ]
+    },
+    {
+      "scope": "St. John Chrysostom Nashville",
+      "result": "The current Metropolis of Detroit roster and body site place the mission at 6705 Charlotte Pike. All current first-party public phone values are retained because the roster and body site publish different numbers.",
+      "sources": [
+        "https://www.detroit.goarch.org/about/parishes",
+        "https://www.stjohnnashville.com/contact-us/"
+      ]
+    },
+    {
+      "scope": "St. Peter of Krutitsy address",
+      "result": "The current diocesan detail page publishes 81 Bellwood Road as the primary mailing address and a second mailing address in Liberty. The primary listing is used for the directory row and the second remains documented by the source.",
+      "sources": [
+        "https://eadiocese.org/parishes?id=153&type=details"
+      ]
+    },
+    {
+      "scope": "St. Peter the Aleut alternate postal code",
+      "result": "The current diocesan detail page gives 1715 Main Street in White Pine as the primary address and prints a different ZIP code on an additional post office box. The primary address is published without silently correcting or merging the alternate line.",
+      "sources": [
+        "https://eadiocese.org/parishes?id=177&type=details"
+      ]
+    },
+    {
+      "scope": "Body-owned sites and public contacts",
+      "result": "Only current body-owned HTTPS sites are published, apart from the current diocesan Facebook site for Our Lady of Walsingham. Current public body and roster contacts are retained, including clergy-linked and fax numbers, without storing current personnel names.",
+      "sources": [
+        "https://www.oca.org/parishes/state/TN",
+        "https://domse.org/domse-parishes/",
+        "https://eadiocese.org/churches?ds_state=TN"
+      ]
+    }
+  ]
+}

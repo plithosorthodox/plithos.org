@@ -1,0 +1,363 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "MS",
+  "checked": "2026-11-28",
+  "rows_by_parent": {
+    "oca-south": [
+      {
+        "id": "us-ms-oca-clinton-holy-resurrection",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Resurrection Church",
+        "local": "Holy Resurrection Church",
+        "dedication": "Holy Resurrection",
+        "seat": "Clinton",
+        "address": ["414 East College St, Clinton, MS 39056-4710"],
+        "country": "US",
+        "site": "https://www.holyres.net/",
+        "services": [
+          "Saturday 5:30 PM: Vespers.",
+          "Sunday 9:15 AM: Hours.",
+          "Sunday 9:30 AM: Divine Liturgy.",
+          "Wednesday 6:00 PM: Vespers."
+        ],
+        "sources": [
+          "https://www.oca.org/parishes/state/MS",
+          "https://www.oca.org/parishes/oca-so-clihrc",
+          "https://www.holyres.net/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "ocamail@holyres.net",
+          "business@holyres.net",
+          "choir@holyres.net",
+          "churchschool@holyres.net",
+          "bookstore@holyres.net",
+          "fathermichael@holyres.net"
+        ],
+        "phones": ["601-924-2441", "504-722-7608", "601-594-5610"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-clihrc",
+          "https://www.holyres.net/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ms-oca-columbus-saint-catherine",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Mission Station",
+        "name": "St. Catherine the Great Martyr Mission Station",
+        "local": "St. Catherine the Great Martyr Mission Station",
+        "dedication": "St. Catherine the Great Martyr",
+        "seat": "Columbus",
+        "address": ["725 4th Ave N, Columbus, MS 39701-4629"],
+        "country": "US",
+        "site": "https://www.stcatherineorthodox.com/",
+        "sources": [
+          "https://www.oca.org/parishes/state/MS",
+          "https://www.oca.org/parishes/oca-so-colcgm",
+          "https://www.stcatherineorthodox.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frherman@stcatherineorthodox.com",
+          "frjasonfoster@gmail.com",
+          "arizonitisa@gmail.com"
+        ],
+        "phones": ["662-368-8485"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-colcgm",
+          "https://www.stcatherineorthodox.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ms-oca-hattiesburg-holy-cross",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Mission Station",
+        "name": "Holy Cross Mission Station",
+        "local": "Holy Cross Mission Station",
+        "dedication": "Holy Cross",
+        "seat": "Hattiesburg",
+        "address": ["10 Lee Ave, Hattiesburg, MS 39401-8974"],
+        "country": "US",
+        "site": "https://www.holycrosshattiesburg.org/",
+        "sources": [
+          "https://www.oca.org/parishes/state/MS",
+          "https://www.oca.org/parishes/oca-so-htbhcr",
+          "https://www.holycrosshattiesburg.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frjasonfoster@gmail.com",
+          "arizonitisa@gmail.com",
+          "holycrosshattiesburg@gmail.com",
+          "holycrossmissionwebsite@gmail.com"
+        ],
+        "phones": ["601-641-9640", "601-408-4349", "318-455-4219"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-htbhcr",
+          "https://www.holycrosshattiesburg.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ms-oca-mccomb-christ-saviour",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Christ the Saviour Mission",
+        "local": "Christ the Saviour Mission",
+        "dedication": "Christ the Saviour",
+        "seat": "McComb",
+        "address": [
+          "500 Maryland Ave, McComb, MS 39648",
+          "Mail: PO Box 1481, McComb, MS 39649"
+        ],
+        "country": "US",
+        "site": "https://www.christ-the-saviour.org/",
+        "services": [
+          "Saturday 6:00 PM: Great Vespers.",
+          "Sunday 10:00 AM: Divine Liturgy.",
+          "Wednesday 6:00 PM: Vespers."
+        ],
+        "sources": [
+          "https://www.oca.org/parishes/state/MS",
+          "https://www.oca.org/parishes/oca-so-mcmcsm",
+          "https://www.christ-the-saviour.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frjasonfoster@gmail.com",
+          "arizonitisa@gmail.com",
+          "christ.the.saviour.mccomb@gmail.com",
+          "christthesaviourwebsite@gmail.com"
+        ],
+        "phones": [
+          "601-249-4488",
+          "318-455-4219",
+          "601-310-2256",
+          "601-684-8743",
+          "601-870-9619"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-mcmcsm",
+          "https://www.christ-the-saviour.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ep-atlanta": [
+      {
+        "id": "us-ms-goarch-jackson-holy-trinity-saint-john",
+        "parent": "ep-atlanta",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity & St. John the Theologian Church",
+        "local": "Holy Trinity & St. John the Theologian Church",
+        "dedication": "Holy Trinity and St. John the Theologian",
+        "seat": "Jackson",
+        "address": ["5725 Pear Orchard Road, Jackson, MS 39211-3309"],
+        "country": "US",
+        "site": "https://holytrinityjackson.org/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=32",
+          "https://holytrinityjackson.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frflorin@holytrinityjackson.org",
+          "frmike@holytrinityjackson.org",
+          "koufopoulos@bellsouth.net"
+        ],
+        "phones": ["601-355-6325", "601-957-6774"],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=32",
+          "https://holytrinityjackson.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ms-goarch-biloxi-holy-trinity",
+        "parent": "ep-atlanta",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "dedication": "Holy Trinity",
+        "seat": "Biloxi",
+        "address": ["255 Beauvoir Road, Biloxi, MS 39531"],
+        "country": "US",
+        "site": "https://www.holytrinitybiloxi.org/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=32",
+          "https://www.holytrinitybiloxi.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["paisiusmcgrath@gmail.com", "clanderson@co.harrison.ms.us"],
+        "phones": ["228-860-3376", "228-546-4541", "256-393-9032", "228-388-6138"],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=32",
+          "https://www.holytrinitybiloxi.org/contact/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "antiochian-na": [
+      {
+        "id": "us-ms-antiochian-vicksburg-saint-george",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Antiochian Orthodox Church",
+        "local": "St. George Antiochian Orthodox Church",
+        "dedication": "St. George",
+        "seat": "Vicksburg",
+        "address": ["2709 Washington Street, Vicksburg, MS 39180"],
+        "country": "US",
+        "site": "https://stgeorgevicksburg.org/",
+        "sources": [
+          "https://domse.org/domse-parishes/",
+          "https://stgeorgevicksburg.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": ["601-636-2483"],
+        "contact_sources": [
+          "https://domse.org/domse-parishes/",
+          "https://stgeorgevicksburg.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ms-antiochian-madison-saint-peter",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Peter Antiochian Orthodox Church",
+        "local": "St. Peter Antiochian Orthodox Church",
+        "dedication": "St. Peter",
+        "seat": "Madison",
+        "address": ["180 St Augustine Drive, Madison, MS 39110"],
+        "country": "US",
+        "site": "https://stpeterorthodox.org/",
+        "sources": [
+          "https://domse.org/domse-parishes/",
+          "https://stpeterorthodox.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["stpeterorthodox@gmail.com"],
+        "phones": ["601-856-3894"],
+        "contact_sources": [
+          "https://domse.org/domse-parishes/",
+          "https://stpeterorthodox.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ms-antiochian-tupelo-saint-paul",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Paul Antiochian Orthodox Mission",
+        "local": "St. Paul Antiochian Orthodox Mission",
+        "dedication": "St. Paul",
+        "seat": "Tupelo",
+        "address": ["5157 Endville Rd, Tupelo, MS 38826"],
+        "country": "US",
+        "site": "https://www.stpaultupelo.com/",
+        "sources": [
+          "https://domse.org/domse-parishes/",
+          "https://www.stpaultupelo.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frdavid@stpaultupelo.com"],
+        "phones": ["859-321-5044"],
+        "contact_sources": [
+          "https://domse.org/domse-parishes/",
+          "https://www.stpaultupelo.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ms-antiochian-oxford-mission",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Orthodox Mission of Oxford",
+        "local": "Orthodox Mission of Oxford",
+        "dedication": "Orthodox Mission of Oxford",
+        "seat": "Oxford",
+        "address": ["161 County Road 401, Oxford, MS"],
+        "country": "US",
+        "site": "https://www.orthodoxoxford.org/",
+        "sources": [
+          "https://domse.org/domse-parishes/",
+          "https://www.orthodoxoxford.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frdavid@stpaultupelo.com"],
+        "phones": ["859-321-5044"],
+        "contact_sources": [
+          "https://domse.org/domse-parishes/",
+          "https://www.orthodoxoxford.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ru-eastern-america-rocor": [
+      {
+        "id": "us-ms-rocor-bay-saint-louis-saint-john-wonderworker",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. John the Wonderworker Mission",
+        "local": "St. John the Wonderworker Mission",
+        "dedication": "St. John the Wonderworker",
+        "seat": "Bay St. Louis",
+        "address": ["12077 MS-603, Bay St. Louis, MS 39520"],
+        "country": "US",
+        "services": ["Sunday 11:00 AM: Services."],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=MS",
+          "https://eadiocese.org/parishes?id=137&type=details"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frjohnv2000@yahoo.com"],
+        "phones": ["985-290-1860"],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=137&type=details"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ms-rocor-pass-christian-saint-mary-magdalene",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "monastery",
+        "rank": "Convent",
+        "name": "Convent of St. Mary Magdalene",
+        "local": "Convent of St. Mary Magdalene",
+        "dedication": "St. Mary Magdalene",
+        "seat": "Pass Christian",
+        "address": ["642 E. Second St, Pass Christian, MS 39571"],
+        "country": "US",
+        "site": "https://www.convent-stmarym.org/",
+        "sources": [
+          "https://www.rocor-wr.org/parishes",
+          "https://www.convent-stmarym.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["stmarym@yahoo.com"],
+        "phones": ["228-222-8763"],
+        "contact_sources": [
+          "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=32",
+          "https://www.convent-stmarym.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ]
+  }
+}

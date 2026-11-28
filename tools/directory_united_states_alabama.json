@@ -1,0 +1,487 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "AL",
+  "checked": "2026-11-28",
+  "rows_by_parent": {
+    "oca-south": [
+      {
+        "id": "us-al-oca-anniston-saint-luke",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Luke Mission",
+        "local": "St. Luke Mission",
+        "dedication": "St. Luke",
+        "seat": "Anniston",
+        "address": ["1415 Woodstock Ave, Anniston, AL 36207"],
+        "country": "US",
+        "site": "https://www.stlukeanniston.org/",
+        "services": [
+          "Saturday 4:00 PM: Great Vespers.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.oca.org/parishes/state/AL",
+          "https://www.oca.org/parishes/oca-so-annslm",
+          "https://www.stlukeanniston.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["basilncana@yahoo.com", "info@stlukeanniston.org"],
+        "phones": ["256-235-3893", "256-343-1141"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-annslm",
+          "https://www.stlukeanniston.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-al-oca-birmingham-saint-symeon",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Symeon the New Theologian Church",
+        "local": "St. Symeon the New Theologian Church",
+        "dedication": "St. Symeon the New Theologian",
+        "seat": "Birmingham",
+        "address": ["3101 Clairmont Ave S, Birmingham, AL 35205"],
+        "country": "US",
+        "site": "https://www.stsymeon.com/",
+        "services": [
+          "Saturday 5:00 PM: Great Vespers.",
+          "Sunday 8:30 AM: Matins.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.oca.org/parishes/state/AL",
+          "https://www.oca.org/parishes/oca-so-bhmssn",
+          "https://www.stsymeon.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fecanin@yahoo.com",
+          "father.alexander@stsymeon.com",
+          "father.phillip@stsymeon.com",
+          "info@stsymeon.com"
+        ],
+        "phones": ["205-930-9681", "205-907-9447"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-bhmssn",
+          "https://www.stsymeon.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-al-oca-camp-hill-saint-joseph-arimathea",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Mission Station",
+        "name": "St. Joseph of Arimathea Mission Station",
+        "local": "St. Joseph of Arimathea Mission Station",
+        "dedication": "St. Joseph of Arimathea",
+        "seat": "Camp Hill",
+        "address": ["24404 Veterans Memorial Pkwy, Camp Hill, AL 36850"],
+        "country": "US",
+        "site": "https://auburnorthodox.org/",
+        "sources": [
+          "https://www.oca.org/parishes/state/AL",
+          "https://www.oca.org/parishes/oca-so-ausja",
+          "https://auburnorthodox.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frseraphimjoa@gmail.com", "info@auburnorthodox.org"],
+        "phones": ["334-246-1818", "516-721-5082"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-ausja",
+          "https://auburnorthodox.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-al-oca-northport-saint-herman",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Herman Mission",
+        "local": "St. Herman Mission",
+        "dedication": "St. Herman of Alaska",
+        "seat": "Northport",
+        "address": ["3076 McFarland Blvd, Suite 9, Northport, AL 35476-3194"],
+        "country": "US",
+        "site": "https://www.sthermantuscaloosa.com/",
+        "sources": [
+          "https://www.oca.org/parishes/state/AL",
+          "https://www.oca.org/parishes/oca-so-tscher",
+          "https://www.sthermantuscaloosa.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "southeastern.dean@dosoca.org",
+          "robertsheacole@gmail.com",
+          "orthodoxtuscaloosa@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-tscher",
+          "https://www.sthermantuscaloosa.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ep-atlanta": [
+      {
+        "id": "us-al-goarch-birmingham-holy-trinity-holy-cross",
+        "parent": "ep-atlanta",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Holy Trinity & Holy Cross Cathedral",
+        "local": "Holy Trinity & Holy Cross Cathedral",
+        "dedication": "Holy Trinity and Holy Cross",
+        "seat": "Birmingham",
+        "address": ["307 19th Street South, Birmingham, AL 35233-1919"],
+        "country": "US",
+        "site": "https://holytrinity-holycross.church/",
+        "services": [
+          "Sunday 8:15 AM: Orthros.",
+          "Sunday 9:30 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=2",
+          "https://holytrinity-holycross.church/"
+        ],
+        "checked": "2026-11-28",
+        "phones": ["205-716-3080"],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=2",
+          "https://holytrinity-holycross.church/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-al-goarch-huntsville-holy-cross-constantine-helen",
+        "parent": "ep-atlanta",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Cross/SS. Constantine & Helen Church",
+        "local": "Holy Cross/SS. Constantine & Helen Church",
+        "dedication": "Holy Cross and SS. Constantine and Helen",
+        "seat": "Huntsville",
+        "address": ["3021 University Drive Northwest, Huntsville, AL 35816-3133"],
+        "country": "US",
+        "site": "https://www.orthodoxyhsv.org/",
+        "services": ["Sunday 10:00 AM: Divine Liturgy."],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=2",
+          "https://www.orthodoxyhsv.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["admin@hsvgoc.com"],
+        "phones": ["256-534-4221"],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=2",
+          "https://www.orthodoxyhsv.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-al-goarch-montgomery-annunciation",
+        "parent": "ep-atlanta",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Annunciation Church",
+        "local": "Annunciation Church",
+        "dedication": "Annunciation of the Theotokos",
+        "seat": "Montgomery",
+        "address": ["1721 Mount Meigs Road, Montgomery, AL 36107-2207"],
+        "country": "US",
+        "site": "https://www.mgmoc.com/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=2",
+          "https://www.mgmoc.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["annunciationmgm@gmail.com", "frernesto@holytrinity-holycross.org"],
+        "phones": ["334-263-1366", "334-245-3470"],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=2",
+          "https://www.mgmoc.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-al-goarch-gulf-shores-saint-athanasios",
+        "parent": "ep-atlanta",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Athanasios Greek Orthodox Church",
+        "local": "St. Athanasios Greek Orthodox Church",
+        "dedication": "St. Athanasios",
+        "seat": "Gulf Shores",
+        "address": ["220 East 20th Avenue, Gulf Shores, AL 36542"],
+        "country": "US",
+        "site": "https://www.stathanasios.al.goarch.org/",
+        "services": [
+          "Sunday 9:00 AM: Orthros.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=2",
+          "https://www.stathanasios.al.goarch.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frsasa@stathanasios.al.goarch.org"],
+        "phones": ["251-967-2020", "251-233-3128", "251-540-6849"],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=2",
+          "https://www.stathanasios.al.goarch.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-al-goarch-mobile-annunciation",
+        "parent": "ep-atlanta",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Annunciation Church",
+        "local": "Annunciation Church",
+        "dedication": "Annunciation of the Theotokos",
+        "seat": "Mobile",
+        "address": ["50 South Ann Street, Mobile, AL 36604-2131"],
+        "country": "US",
+        "site": "https://annunciation.al.goarch.org/",
+        "services": [
+          "Sunday 9:00 AM: Orthros.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=2",
+          "https://annunciation.al.goarch.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frmatthew@annunciation.al.goarch.org",
+          "office@annunciation.al.goarch.org"
+        ],
+        "phones": ["251-438-9888"],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=2",
+          "https://annunciation.al.goarch.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "antiochian-na": [
+      {
+        "id": "us-al-antiochian-dothan-saint-michael",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Michael Antiochian Orthodox Church",
+        "local": "St. Michael Antiochian Orthodox Church",
+        "dedication": "St. Michael the Archangel",
+        "seat": "Dothan",
+        "address": ["1535 Montgomery Hwy, Dothan, AL 36303"],
+        "country": "US",
+        "site": "https://www.stmichaelchurchdothan.com/",
+        "sources": [
+          "https://domse.org/domse-parishes/",
+          "https://www.stmichaelchurchdothan.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frjeffrey@stmichaelchurchdothan.com",
+          "stmichaeldothan@gmail.com"
+        ],
+        "phones": ["678-878-0308", "430-558-0056"],
+        "contact_sources": [
+          "https://domse.org/domse-parishes/",
+          "https://www.stmichaelchurchdothan.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ru-eastern-america-rocor": [
+      {
+        "id": "us-al-rocor-midland-city-holy-trinity",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Western Rite Church",
+        "local": "Holy Trinity Western Rite Church",
+        "dedication": "Holy Trinity",
+        "seat": "Midland City",
+        "address": ["605 Midland Michigan Avenue, Midland City, AL 36350"],
+        "country": "US",
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=AL",
+          "https://eadiocese.org/parishes?id=165&type=details",
+          "https://www.rocor-wr.org/parishes"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["ari.adams@gmail.com"],
+        "phones": ["850-517-8281"],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=165&type=details",
+          "https://www.rocor-wr.org/parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-al-rocor-cullman-saint-elizabeth",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Elizabeth the New Martyr Mission",
+        "local": "St. Elizabeth the New Martyr Mission",
+        "dedication": "St. Elizabeth the New Martyr",
+        "seat": "Cullman",
+        "address": ["1029 County Road 813, Cullman, AL 35057"],
+        "country": "US",
+        "site": "https://cullmanorthodox.org/",
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=AL",
+          "https://eadiocese.org/parishes?id=155&type=details",
+          "https://cullmanorthodox.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr.theodore@cullmanorthodox.org",
+          "fr.theodore@cullmanorthodox.com",
+          "info@cullmanorthodox.com"
+        ],
+        "phones": ["404-574-0612", "205-565-8630"],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=155&type=details",
+          "https://cullmanorthodox.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-al-rocor-bessemer-saint-john-cassian",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "St. John Cassian Chapel",
+        "local": "St. John Cassian Chapel",
+        "dedication": "St. John Cassian",
+        "seat": "Bessemer",
+        "address": ["1731 13th Street N, Bessemer, AL 35020"],
+        "country": "US",
+        "site": "https://stjohncassian.org/",
+        "services": [
+          "Wednesday 6:00 PM: Vespers.",
+          "Saturday 6:00 PM: Great Vespers.",
+          "Sunday 9:00 AM: Matins.",
+          "Sunday 10:15 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=AL",
+          "https://eadiocese.org/parishes?id=13&type=details",
+          "https://stjohncassian.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["stjohncassian@gmail.com"],
+        "phones": ["205-434-3991"],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=13&type=details",
+          "https://stjohncassian.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-al-rocor-montgomery-saint-martin",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Martin of Tours Church",
+        "local": "St. Martin of Tours Church",
+        "dedication": "St. Martin of Tours",
+        "seat": "Montgomery",
+        "address": ["2426 Spruce Street, Montgomery, AL 36107"],
+        "country": "US",
+        "site": "https://orthodoxmontgomery.org/",
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=AL",
+          "https://eadiocese.org/parishes?id=112&type=details",
+          "https://orthodoxmontgomery.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "orthodoxmontgomery@gmail.com",
+          "stmartinoftourswarden@gmail.com"
+        ],
+        "phones": ["334-207-5889"],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=112&type=details",
+          "https://orthodoxmontgomery.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "mp-parishes-usa": [
+      {
+        "id": "us-al-moscow-brookside-saint-nicholas",
+        "parent": "mp-parishes-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Russian Orthodox Church",
+        "local": "St. Nicholas Russian Orthodox Church",
+        "dedication": "St. Nicholas",
+        "seat": "Brookside",
+        "address": ["105 Park Ave, Brookside, AL 35036"],
+        "country": "US",
+        "site": "https://www.stnicholasbrookside.org/",
+        "services": [
+          "Saturday 5:30 PM: Confessions.",
+          "Saturday 6:00 PM: Vespers.",
+          "Sunday 8:30 AM: Confessions.",
+          "Sunday 9:30 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://mospatusa.com/parishdirectory.html",
+          "https://www.stnicholasbrookside.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "machbid@aol.com",
+          "fpaul9813@gmail.com",
+          "frdunstan@gmail.com"
+        ],
+        "phones": ["205-285-9648", "205-936-5225", "662-769-1153"],
+        "contact_sources": [
+          "https://mospatusa.com/parishdirectory.html",
+          "https://www.stnicholasbrookside.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "serbian-midwestern": [
+      {
+        "id": "us-al-serbian-huntsville-saint-archangel-michael",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Archangel Michael Serbian Orthodox Church",
+        "local": "St. Archangel Michael Serbian Orthodox Church",
+        "dedication": "St. Archangel Michael",
+        "seat": "Huntsville",
+        "address": ["4319 Spartacus Dr, Huntsville, AL 35805"],
+        "country": "US",
+        "site": "https://www.stmichaelshsv.org/",
+        "sources": [
+          "https://newgracanica.org/parishes/",
+          "https://serborth.org/parishes?id=219&type=details",
+          "https://www.stmichaelshsv.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["info@stmichaelshsv.org", "frgregory1@gmail.com"],
+        "phones": ["256-881-2449", "608-334-1073"],
+        "contact_sources": [
+          "https://newgracanica.org/parishes/",
+          "https://serborth.org/parishes?id=219&type=details",
+          "https://www.stmichaelshsv.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ]
+  }
+}
