@@ -58,7 +58,7 @@ GOA_ROSTER = (
     "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&"
     "metropolis=-1&parish=&searchType=parish&state=34"
 )
-ANTIOCHIAN_ROSTER = "https://www.antiochian.us/parishes"
+ANTIOCHIAN_ROSTER = "https://domse.org/domse-parishes/"
 ROCOR_ROSTER = "https://eadiocese.org/ncarolina.html"
 ACROD_ROSTER = (
     "https://www.acrod.org/directories/search/parishes?parish=&clergy=&"
@@ -315,12 +315,10 @@ ROWS = [
     # Antiochian Orthodox Christian Archdiocese
     make_row(
         "us-nc-antiochian-boone-peter-paul", "antiochian-na", "Church",
-        "Ss. Peter and Paul Church", "Ss. Peter and Paul", "Boone",
-        "707 NC Highway 105 Bypass, Unit 4, Boone, NC 28607-8908",
-        [ANTIOCHIAN_ROSTER,
-         "https://www.saintspeterandpaulboone.com/"],
-        "https://www.saintspeterandpaulboone.com/",
-        ["info@saintspeterandpaulboone.com"], ["(828) 297-7082"]),
+        "Sts. Peter & Paul Antiochian Orthodox Church",
+        "Sts. Peter & Paul", "Jefferson",
+        "326 E. Main Street, Jefferson, NC 28640",
+        [ANTIOCHIAN_ROSTER], phones=["(336) 844-0534"]),
     make_row(
         "us-nc-antiochian-concord-good-shepherd", "antiochian-na", "Mission",
         "Christ the Good Shepherd Orthodox Mission", "Christ the Good Shepherd",
@@ -474,8 +472,8 @@ LIVE_EXPECTATIONS = {
                  "Nativity of the Holy Theotokos Church"],
     GOA_ROSTER: ["Number of returned parishes: 13/13",
                  "Holy Cross - Holy Apostles Greek Orthodox Church"],
-    ANTIOCHIAN_ROSTER: [
-        "Antiochian Orthodox Christian Archdiocese of North America"],
+    ANTIOCHIAN_ROSTER: ["DOMSE Parishes & Missions",
+                        "Sts. Peter & Paul Antiochian Orthodox Church"],
     ROCOR_ROSTER: ["Holy Wisdom Western Rite Church",
                    "St. Thomas the Apostle Church"],
     ACROD_ROSTER: ["Number of returned parishes: 3/3", "St George Chapel"],

@@ -1,0 +1,114 @@
+{
+  "v": 1,
+  "countries": [
+    "GR"
+  ],
+  "parent": "gr-thebes",
+  "checked": "2026-11-28",
+  "scope": "Current parishes, shrines, churches, monasteries, convents, and hesychasteria of the Metropolis of Thebes, Livadeia, and Aulis. The Church of Greece regulation fixes the legal parish and shrine baseline; the current diocesan directories control current names, phone contacts, the additional church, and the active monastic roster.",
+  "sources": [
+    {
+      "label": "Church of Greece 2019 parish regulation",
+      "sources": [
+        "https://ecclesiagreece.gr/greek/press/ekklisia/2020_january.pdf"
+      ],
+      "result": "112 parishes and 2 shrines"
+    },
+    {
+      "label": "Current diocesan church telephone directory",
+      "sources": [
+        "https://www.imtl.gr/?page_id=3660"
+      ],
+      "result": "current names, one additional church, and public church phones"
+    },
+    {
+      "label": "Current diocesan monastic telephone directory",
+      "sources": [
+        "https://www.imtl.gr/?page_id=3907"
+      ],
+      "result": "10 monasteries, 15 convents, and 3 hesychasteria"
+    }
+  ],
+  "published_summary": {
+    "gr-thebes": 143,
+    "total": 143,
+    "regulated_parishes": 112,
+    "current_additional_churches": 1,
+    "shrines": 2,
+    "monasteries": 10,
+    "convents": 15,
+    "hesychasteria": 3,
+    "parish_kind_rows": 115,
+    "monastery_kind_rows": 28,
+    "contact_bodies": 108,
+    "phone_bodies": 108,
+    "public_phone_values": 113,
+    "email_bodies": 0,
+    "body_owned_sites": 0,
+    "address_bodies": 143
+  },
+  "held_summary": {
+    "candidate_records": 3,
+    "exact_named_held_bodies": 3,
+    "unbounded_groups": 0
+  },
+  "candidates": [
+    {
+      "name": "Holy Archangels Monastery at Chostia",
+      "status": "held-current-status-unverified",
+      "reason": "The 2016 Church of Greece recognition act names it, but it is absent from the current diocesan monastic directory.",
+      "sources": [
+        "https://ecclesiagreece.gr/greek/press/ekklisia/2016_avgoustos_septembrios.pdf",
+        "https://www.imtl.gr/?page_id=3907"
+      ]
+    },
+    {
+      "name": "Panagia Zygotis Monastery at Delphi",
+      "status": "held-current-status-unverified",
+      "reason": "The 2016 Church of Greece recognition act names it, but it is absent from the current diocesan monastic directory.",
+      "sources": [
+        "https://ecclesiagreece.gr/greek/press/ekklisia/2016_avgoustos_septembrios.pdf",
+        "https://www.imtl.gr/?page_id=3907"
+      ]
+    },
+    {
+      "name": "Saint Marina Monastery at Platanaki",
+      "status": "held-current-status-unverified",
+      "reason": "The 2016 Church of Greece recognition act names it, but it is absent from the current diocesan monastic directory.",
+      "sources": [
+        "https://ecclesiagreece.gr/greek/press/ekklisia/2016_avgoustos_septembrios.pdf",
+        "https://www.imtl.gr/?page_id=3907"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "decision": "Publish the 112 regulated parishes and 2 regulated shrines, then reconcile them against the current diocesan phone directory.",
+      "sources": [
+        "https://ecclesiagreece.gr/greek/press/ekklisia/2020_january.pdf",
+        "https://www.imtl.gr/?page_id=3660"
+      ]
+    },
+    {
+      "decision": "Publish the Saints Constantine and Helen church at Agia Paraskevi as a current church, not as a regulated parish, because it appears in the current diocesan directory but not in the 2019 parish regulation.",
+      "sources": [
+        "https://ecclesiagreece.gr/greek/press/ekklisia/2020_january.pdf",
+        "https://www.imtl.gr/?page_id=3660"
+      ]
+    },
+    {
+      "decision": "Use the current diocesan names for the Saint John church at Neo Kokkino and the Dormition church at Skourta, while retaining the 2019 regulation as provenance for their parish identities.",
+      "sources": [
+        "https://ecclesiagreece.gr/greek/press/ekklisia/2020_january.pdf",
+        "https://www.imtl.gr/?page_id=3660"
+      ]
+    },
+    {
+      "decision": "Publish only the 28 monastic bodies on the current diocesan directory and hold three older legally recognized bodies whose present status is not confirmed there.",
+      "sources": [
+        "https://ecclesiagreece.gr/greek/press/ekklisia/2016_avgoustos_septembrios.pdf",
+        "https://www.imtl.gr/?page_id=3907"
+      ]
+    }
+  ]
+}

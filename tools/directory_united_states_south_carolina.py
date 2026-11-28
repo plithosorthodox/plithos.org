@@ -51,7 +51,7 @@ GOA_ROSTER = (
     "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&"
     "metropolis=-1&parish=&searchType=parish&state=47"
 )
-ANTIOCHIAN_ROSTER = "https://www.antiochian.us/parishes"
+ANTIOCHIAN_ROSTER = "https://domse.org/domse-parishes/"
 ROCOR_ROSTER = "https://eadiocese.org/churches?ds_state=SC"
 ACROD_ROSTER = (
     "https://www.acrod.org/directories/search/parishes?parish=&clergy=&"
@@ -229,9 +229,10 @@ ROWS = [
         ["(803) 641-0695", "(803) 439-1909"]),
     make_row(
         "us-sc-antiochian-anderson-christ-saviour", "antiochian-na", "Church",
-        "Christ the Saviour Church", "Christ the Saviour", "Anderson",
-        "603 N Fant St, Anderson, SC 29621-5703",
-        [ANTIOCHIAN_ROSTER], phones=["(864) 224-7478"]),
+        "Christ the Savior Antiochian Orthodox Church", "Christ the Savior",
+        "Anderson", "603 N Fant Street, Anderson, SC 29621",
+        [ANTIOCHIAN_ROSTER, "https://orthodoxanderson.org/"],
+        "https://orthodoxanderson.org/", phones=["(864) 824-9689"]),
     make_row(
         "us-sc-antiochian-lexington-saint-barnabas", "antiochian-na",
         "Church", "St. Barnabas Church", "St. Barnabas", "Lexington",
@@ -315,8 +316,8 @@ LIVE_EXPECTATIONS = {
                  "Holy Resurrection Mission"],
     GOA_ROSTER: ["Number of returned parishes: 7/7",
                  "Holy Resurrection Church"],
-    ANTIOCHIAN_ROSTER: [
-        "Antiochian Orthodox Christian Archdiocese of North America"],
+    ANTIOCHIAN_ROSTER: ["DOMSE Parishes & Missions",
+                        "Christ the Savior Antiochian Orthodox Church"],
     ROCOR_ROSTER: ["St. Elizabeth the New Martyr Church",
                    "Sts. Cyril & Methodius Church"],
     ACROD_ROSTER: ["Parishes", "South Carolina"],
