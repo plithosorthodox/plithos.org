@@ -1,0 +1,322 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "MD",
+  "checked": "2026-11-28",
+  "published_summary": {
+    "oca-washington": 6,
+    "oca-romanian": 1,
+    "ep-new-jersey": 10,
+    "antiochian-na": 7,
+    "serbian-eastern": 1,
+    "ru-eastern-america-rocor": 3,
+    "uoc-usa": 4,
+    "acrod": 2,
+    "mp-parishes-usa": 2,
+    "worship_bodies": 36
+  },
+  "type_summary": {
+    "Church": 28,
+    "Parish": 2,
+    "Cathedral": 2,
+    "Mission": 3,
+    "Chapel": 1
+  },
+  "assembly_comparison": {
+    "dated_listings": 35,
+    "current_matches": 34,
+    "held_stale_or_unconfirmed": 1,
+    "current_bodies_omitted": 2
+  },
+  "assembly_by_jurisdiction": [
+    {
+      "jurisdiction": "Orthodox Church in America",
+      "dated_listings": 7,
+      "current_matches": 7,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 0
+    },
+    {
+      "jurisdiction": "Greek Orthodox Archdiocese of America",
+      "dated_listings": 9,
+      "current_matches": 9,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 1
+    },
+    {
+      "jurisdiction": "Antiochian Orthodox Christian Archdiocese",
+      "dated_listings": 7,
+      "current_matches": 7,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 0
+    },
+    {
+      "jurisdiction": "Russian Orthodox Church Outside of Russia",
+      "dated_listings": 3,
+      "current_matches": 3,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 0
+    },
+    {
+      "jurisdiction": "Serbian Orthodox Church",
+      "dated_listings": 1,
+      "current_matches": 1,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 0
+    },
+    {
+      "jurisdiction": "Ukrainian Orthodox Church of the USA",
+      "dated_listings": 4,
+      "current_matches": 4,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 0
+    },
+    {
+      "jurisdiction": "American Carpatho-Russian Orthodox Diocese",
+      "dated_listings": 2,
+      "current_matches": 2,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 0
+    },
+    {
+      "jurisdiction": "Moscow Patriarchal Parishes in the USA",
+      "dated_listings": 1,
+      "current_matches": 1,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 1
+    },
+    {
+      "jurisdiction": "Georgian Apostolic Orthodox Church",
+      "dated_listings": 1,
+      "current_matches": 0,
+      "held_stale_or_unconfirmed": 1,
+      "current_bodies_omitted": 0
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-washington",
+      "current_count": 6,
+      "result": "Current Maryland roster published.",
+      "sources": ["https://www.oca.org/parishes/state/MD"]
+    },
+    {
+      "parent": "oca-romanian",
+      "current_count": 1,
+      "result": "Current Maryland roster published.",
+      "sources": [
+        "https://www.oca.org/parishes/state/MD",
+        "https://roea.org/parish-directory/"
+      ]
+    },
+    {
+      "parent": "oca",
+      "current_count": 0,
+      "result": "The current OCA state roster lists no Maryland stavropegial body or body under another OCA diocese.",
+      "sources": ["https://www.oca.org/parishes/state/MD"]
+    },
+    {
+      "parent": "ep-new-jersey",
+      "current_count": 10,
+      "result": "Current Maryland roster published.",
+      "sources": ["https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25"]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 7,
+      "result": "Current Maryland roster published.",
+      "sources": ["https://www.antiochian.org/parishes"]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 1,
+      "result": "Current Maryland roster published.",
+      "sources": ["https://www.serborth.org/parishes?sortby=state"]
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "current_count": 3,
+      "result": "Current Maryland roster published.",
+      "sources": ["https://eadiocese.org/maryland.html"]
+    },
+    {
+      "parent": "ru-mid-america-rocor",
+      "current_count": 0,
+      "result": "No Maryland body listed; the current Eastern American Diocese roster controls for Maryland.",
+      "sources": [
+        "https://chicagodiocese.org/parishes",
+        "https://eadiocese.org/maryland.html"
+      ]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 4,
+      "result": "Current Maryland roster published.",
+      "sources": ["https://www.uocofusa.org/directories_parishes"]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 2,
+      "result": "Current Maryland roster published.",
+      "sources": ["https://www.acrod.org/directories/search/parishes?state=MD&searchType=parish"]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 2,
+      "result": "The current roster church and its separately established recurring cemetery chapel are published.",
+      "sources": [
+        "https://mospatusa.com/parishdirectory.html",
+        "https://www.holytrinityorthodox.com/htc/about/cemetery/"
+      ]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 0,
+      "result": "No Maryland body listed.",
+      "sources": ["https://www.mitropolia.us/index.php/en/structure/parish-directory"]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 0,
+      "result": "No Maryland body listed.",
+      "sources": ["https://www.bulgariandiocese.org/parishdirectory"]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "result": "No current Maryland body listed; the former Maryland parish is now in Washington, D.C.",
+      "sources": [
+        "https://www.eklesia.us/georgian-orthodox-churches/",
+        "https://www.sttamardc.org/"
+      ]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 0,
+      "result": "No Maryland body listed.",
+      "sources": ["https://www.m-p-c.org/?page_id=164"]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 0,
+      "result": "No Maryland body listed.",
+      "sources": ["https://uockp.net/parishes"]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "result": "No Maryland body listed.",
+      "sources": ["https://albanianarchdiocese.org/parishes"]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "us-md-assembly-georgian-rockville-saint-tamar",
+      "name": "St. Tamar Georgian Orthodox Church",
+      "location": "12221 Parklawn Dr, Suite 212, Rockville, MD 20852",
+      "status": "held stale",
+      "exact_exclusion_reason": "The dated Assembly listing retains a Maryland address, while the current parish and Georgian jurisdiction sources place the body in Washington, D.C.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?jur=geo&searchType=jurisdiction",
+        "https://www.sttamardc.org/",
+        "https://www.eklesia.us/georgian-orthodox-churches/"
+      ]
+    },
+    {
+      "candidate_id": "us-md-georgian-union-bridge-saint-sidonia",
+      "name": "Sacred Monastery of Saint Sidonia",
+      "former_name": "Sacred Monastery of Saint Nina",
+      "location": "13830 Saint Benedict Way, Union Bridge, MD 21791",
+      "status": "held outside canonical approval",
+      "exact_exclusion_reason": "The current monastery site identifies an active body and service schedule, but the Assembly of Bishops states that the former Saint Nina monastery operates outside canonical approval.",
+      "sources": [
+        "https://www.saintsidonia-monastery.org/contact.html",
+        "https://www.saintsidonia-monastery.org/service-schedule.html",
+        "https://www.assemblyofbishops.org/news/2025/aob-xiv-press-release"
+      ]
+    },
+    {
+      "candidate_id": "us-md-georgian-holy-spirit-monastery",
+      "name": "Monastery of the Holy Spirit",
+      "location": "Maryland location unconfirmed",
+      "older_location": "10920 Bangor Pl, Kensington, MD 20895-1107",
+      "status": "held outside canonical approval and location unconfirmed",
+      "exact_exclusion_reason": "The Assembly of Bishops states that the former Georgian monastery operates outside canonical approval and identifies it with Union Bridge, while older material places it in Kensington.",
+      "sources": ["https://www.assemblyofbishops.org/news/2025/aob-xiv-press-release"]
+    },
+    {
+      "candidate_id": "us-md-uoc-baltimore-saint-michael-site",
+      "row_id": "us-md-uoc-baltimore-st-michael",
+      "name": "St. Michael Parish",
+      "status": "stale site excluded",
+      "exact_exclusion_reason": "The older body domain does not resolve. The current UOC of USA roster and public phone are retained on the published row.",
+      "url": "http://www.stmichael-blagovist.org",
+      "sources": ["https://www.uocofusa.org/directories_parishes"]
+    }
+  ],
+  "decisions": [
+    {
+      "row_id": "us-md-acrod-0056",
+      "decision": "Publish the body-owned street address with ZIP 20601.",
+      "reason": "The current body site publishes 4419 Leonardtown Road as ZIP 20601; the jurisdiction and dated Assembly sources print conflicting postal details.",
+      "sources": [
+        "https://www.apostlethomas.org/contact",
+        "https://www.acrod.org/directories/parishview?parish=0056"
+      ]
+    },
+    {
+      "row_id": "us-md-uoc-whaleyville-holy-trinity",
+      "decision": "Publish the municipality spelling Whaleyville and retain the current body site with a transport-security warning in this ledger.",
+      "reason": "The body-owned site uses Whaleyville; the jurisdiction roster prints Whalleyville. The site presents the current mission but its certificate chain failed verification during this audit.",
+      "sources": [
+        "https://holytrinityuoc.com/",
+        "https://www.uocofusa.org/directories_parishes"
+      ]
+    },
+    {
+      "row_id": "us-md-rocor-126",
+      "decision": "Publish the current Wheaton address.",
+      "reason": "The current diocesan record and body site supersede the older Kensington address in the dated Assembly directory.",
+      "sources": [
+        "https://eadiocese.org/parishes.html?type=details&id=126",
+        "https://st-thecla.org/"
+      ]
+    },
+    {
+      "row_id": "us-md-oca-ro-potsam",
+      "decision": "Publish the full body-owned Potomac address with ZIP 20854.",
+      "reason": "The competent OCA detail omits the postal code; the current body site supplies it.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-ro-potsam",
+        "https://sfantulandrei.org/contact-2/?lang=en"
+      ]
+    },
+    {
+      "row_id": "us-md-mp-saints-peter-paul-chapel",
+      "decision": "Publish the recurring cemetery chapel as a separate worship body.",
+      "reason": "The parish maintains a dedicated chapel page, current contacts, and recurring Divine Liturgies at its distinct Elkridge address.",
+      "sources": ["https://www.holytrinityorthodox.com/htc/about/cemetery/"]
+    }
+  ],
+  "omitted_own_sites": [
+    {
+      "row_id": "us-md-rocor-41",
+      "url": "http://www.holy-transfiguration.org/",
+      "reason": "The current body site is HTTP only and its HTTPS endpoint presents a certificate for another name. The current diocesan source is retained on the row.",
+      "official_source": "https://eadiocese.org/parishes.html?type=details&id=41"
+    },
+    {
+      "row_id": "us-md-uoc-baltimore-st-michael",
+      "url": "http://www.stmichael-blagovist.org",
+      "reason": "The older body domain does not resolve. The current jurisdiction source is retained on the row.",
+      "official_source": "https://www.uocofusa.org/directories_parishes"
+    }
+  ],
+  "site_audit_warnings": [
+    {
+      "row_id": "us-md-uoc-whaleyville-holy-trinity",
+      "url": "https://holytrinityuoc.com/",
+      "warning": "The current body site was reachable only when certificate verification was bypassed because the presented chain was not trusted by the audit host."
+    }
+  ]
+}
