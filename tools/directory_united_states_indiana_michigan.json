@@ -1,0 +1,4183 @@
+{
+  "v": 1,
+  "country": "US",
+  "states": [
+    "IN",
+    "MI"
+  ],
+  "checked": "2026-11-28",
+  "rows_by_parent": {
+    "acrod": [
+      {
+        "id": "us-in-acrod-battle-ground-st-alexis-orthodox-church",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Alexis Orthodox Church",
+        "local": "St. Alexis Orthodox Church",
+        "dedication": "St. Alexis",
+        "seat": "Battle Ground",
+        "address": [
+          "2115 State Route 225 E, Battle Ground, IN 47920"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=IN&deanery=-1&searchType=parish",
+          "https://saintalexis.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frgregory@gmail.com"
+        ],
+        "phones": [
+          "765-320-0069"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=IN&deanery=-1&searchType=parish"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://saintalexis.org/"
+      },
+      {
+        "id": "us-in-acrod-crawfordsville-holy-transfiguration-mission",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Holy Transfiguration Mission",
+        "local": "Holy Transfiguration Mission",
+        "dedication": "Holy Transfiguration",
+        "seat": "Crawfordsville",
+        "address": [
+          "4636 Fall Creek Road, Crawfordsville, IN 47933"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=IN&deanery=-1&searchType=parish"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fatheralexmiller@gmail.com"
+        ],
+        "phones": [
+          "765-307-0515"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=IN&deanery=-1&searchType=parish"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-in-acrod-schererville-descent-of-the-holy-spirit-church",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Descent of the Holy Spirit Church",
+        "local": "Descent of the Holy Spirit Church",
+        "dedication": "Descent of the Holy Spirit",
+        "seat": "Schererville",
+        "address": [
+          "545 East 77th Avenue, Schererville, IN 46375-2538"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=IN&deanery=-1&searchType=parish",
+          "https://www.holyspiritschererville.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "l-s.holowaty@att.net",
+          "nmadvek@gmail.com",
+          "holyspiritschererville@gmail.com"
+        ],
+        "phones": [
+          "219-864-4342"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=IN&deanery=-1&searchType=parish",
+          "https://www.holyspiritschererville.com/",
+          "https://www.holyspiritschererville.com/contact-us"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.holyspiritschererville.com/"
+      }
+    ],
+    "antiochian-na": [
+      {
+        "id": "us-in-antiochian-na-bloomington-all-saints-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "All Saints Church",
+        "local": "All Saints Church",
+        "dedication": "All Saints",
+        "seat": "Bloomington",
+        "address": [
+          "6004 S Fairfax Rd, Bloomington, IN 47401-9387"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.allsaintsbloomington.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "alsntssec@bluemarble.net"
+        ],
+        "phones": [
+          "812-824-3600"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.allsaintsbloomington.org/"
+      },
+      {
+        "id": "us-in-antiochian-na-evansville-st-ananias-mission",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Ananias Mission",
+        "local": "St. Ananias Mission",
+        "dedication": "St. Ananias",
+        "seat": "Evansville",
+        "address": [
+          "3407 Bellemeade Ave., Evansville, IN 47714-0805"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stananiasorthodox.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "stananiasorthodox@live.com"
+        ],
+        "phones": [
+          "812-575-0211"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.stananiasorthodox.org/"
+      },
+      {
+        "id": "us-in-antiochian-na-fishers-st-george-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "seat": "Fishers",
+        "address": [
+          "10748 E. 116th Street, Fishers, IN 46037-9714"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stgindy.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "church@stgindy.org"
+        ],
+        "phones": [
+          "317-845-7755"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.stgindy.org/"
+      },
+      {
+        "id": "us-in-antiochian-na-fort-wayne-st-john-chrysostom-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John Chrysostom Church",
+        "local": "St. John Chrysostom Church",
+        "dedication": "St. John Chrysostom",
+        "seat": "Fort Wayne",
+        "address": [
+          "402 Badiac Road, Fort Wayne, IN 46845-1108"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stjohnfortwayne.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "webmaster@stjohnfortwayne.org"
+        ],
+        "phones": [
+          "260-637-2572"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.stjohnfortwayne.org/"
+      },
+      {
+        "id": "us-in-antiochian-na-goshen-st-mary-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Mary Church",
+        "local": "St. Mary Church",
+        "dedication": "St. Mary",
+        "seat": "Goshen",
+        "address": [
+          "65159 County Road 33, Goshen, IN 46528-9282"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stmarysorthodox.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "wadehome7@yahoo.com",
+          "news@stmarysorthodox.org"
+        ],
+        "phones": [
+          "574-642-3312"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stmarysorthodox.org/",
+          "https://www.stmarysorthodox.org/about"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.stmarysorthodox.org/"
+      },
+      {
+        "id": "us-in-antiochian-na-greenwood-st-mary-of-egypt-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Mary of Egypt Church",
+        "local": "St. Mary of Egypt Church",
+        "dedication": "St. Mary of Egypt",
+        "seat": "Greenwood",
+        "address": [
+          "102 E. Broadway St., Greenwood, IN 46143-1446"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stmaryegypt.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fra4493@gmail.com",
+          "info@stmaryegypt.org",
+          "give@stmaryegypt.org"
+        ],
+        "phones": [
+          "317-883-9151"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stmaryegypt.org/",
+          "https://www.stmaryegypt.org/about-us"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.stmaryegypt.org/"
+      },
+      {
+        "id": "us-in-antiochian-na-terre-haute-st-george-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "seat": "Terre Haute",
+        "address": [
+          "1900 S 4th St., Terre Haute, IN 47802-1928"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stgeorgeterrehaute.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "stgeorgeocth@gmail.com"
+        ],
+        "phones": [
+          "812-232-5244"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://stgeorgeterrehaute.com/"
+      },
+      {
+        "id": "us-mi-antiochian-na-berkley-st-mary-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Mary Church",
+        "local": "St. Mary Church",
+        "dedication": "St. Mary",
+        "seat": "Berkley",
+        "address": [
+          "3212 W Twelve Mile Road, Berkley, MI 48072-1357"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "nahhfino@yahoo.com"
+        ],
+        "phones": [
+          "248-546-0880"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mi-antiochian-na-flint-st-george-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "seat": "Flint",
+        "address": [
+          "5191 Lennon Rd., Flint, MI 48507-1050"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.saintgeorgeflint.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "saintgeorgeflint@gmail.com"
+        ],
+        "phones": [
+          "810-732-0720"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.saintgeorgeflint.org/"
+      },
+      {
+        "id": "us-mi-antiochian-na-grand-rapids-holy-cross-antiochian-orthodox-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Cross Antiochian Orthodox Church",
+        "local": "Holy Cross Antiochian Orthodox Church",
+        "dedication": "Holy Cross Antiochian",
+        "seat": "Grand Rapids",
+        "address": [
+          "2828 Richmond St. NW, Grand Rapids, MI 49504"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://holycross-aoc.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "stoic1348@gmail.com",
+          "holycrossaoc@gmail.com"
+        ],
+        "phones": [
+          "616-681-0341"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://holycross-aoc.org/"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://holycross-aoc.org/"
+      },
+      {
+        "id": "us-mi-antiochian-na-grand-rapids-st-george-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "seat": "Grand Rapids",
+        "address": [
+          "334 La Grave Ave SE, Grand Rapids, MI 49503-4534"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "father.stgeorge@gmail.com"
+        ],
+        "phones": [
+          "616-454-7558"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mi-antiochian-na-grand-rapids-st-nicholas-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Grand Rapids",
+        "address": [
+          "2250 East Paris Ave SE, Grand Rapids, MI 49546-6129"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stnicholasgr.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "info@stnicholasgr.com"
+        ],
+        "phones": [
+          "616-954-2700"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.stnicholasgr.com/"
+      },
+      {
+        "id": "us-mi-antiochian-na-holland-st-willibrord-mission-station",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Willibrord Mission Station",
+        "local": "St. Willibrord Mission Station",
+        "dedication": "St. Willibrord",
+        "seat": "Holland",
+        "address": [
+          "512 S Waverly Rd., Ste. 260, Holland, MI 49423-9156"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stwillibrord.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr.stevevanbronkhorst@gmail.com"
+        ],
+        "phones": [
+          "616-828-7934"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stwillibrord.org/",
+          "https://www.stwillibrord.org/contact-pastor"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.stwillibrord.org/"
+      },
+      {
+        "id": "us-mi-antiochian-na-iron-mountain-st-mary-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Mary Church",
+        "local": "St. Mary Church",
+        "dedication": "St. Mary",
+        "seat": "Iron Mountain",
+        "address": [
+          "311 West D St., Iron Mountain, MI 49801-3311"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.northodox.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frmark@northodox.org",
+          "smocoffice@gmail.com"
+        ],
+        "phones": [
+          "906-774-3772"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.northodox.org/",
+          "https://www.northodox.org/contact"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.northodox.org/"
+      },
+      {
+        "id": "us-mi-antiochian-na-ironwood-st-simon-orthodox-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Simon Orthodox Church",
+        "local": "St. Simon Orthodox Church",
+        "dedication": "St. Simon",
+        "seat": "Ironwood",
+        "address": [
+          "226 East Harding Avenue, Ironwood, MI 49938-1338"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.northodox.org/ironwood"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frmark@northodox.org",
+          "smocoffice@gmail.com"
+        ],
+        "phones": [
+          "906-774-3772"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.northodox.org/ironwood",
+          "https://www.northodox.org/contact"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.northodox.org/ironwood"
+      },
+      {
+        "id": "us-mi-antiochian-na-livonia-basilica-of-st-mary",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Basilica of St. Mary",
+        "local": "Basilica of St. Mary",
+        "dedication": "St. Mary",
+        "seat": "Livonia",
+        "address": [
+          "18100 Merriman Rd., Livonia, MI 48152-4310"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "thebasilica@tbosm.com"
+        ],
+        "phones": [
+          "734-422-0010"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mi-antiochian-na-troy-st-george-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "seat": "Troy",
+        "address": [
+          "2160 E Maple Road, Troy, MI 48083-4400"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stgeorgeoftroy.churchcenter.com/home"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "office@stgeorgeoftroy.com",
+          "app@stgeorgeoftroy.com",
+          "sundayschool@stgeorgeoftroy.com"
+        ],
+        "phones": [
+          "248-589-0480"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stgeorgeoftroy.churchcenter.com/home"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://stgeorgeoftroy.churchcenter.com/home"
+      },
+      {
+        "id": "us-mi-antiochian-na-williamston-st-james-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. James Church",
+        "local": "St. James Church",
+        "dedication": "St. James",
+        "seat": "Williamston",
+        "address": [
+          "310 S Putnam St., Williamston, MI 48895-1312"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "rijapeters@earthlink.net"
+        ],
+        "phones": [
+          "517-655-4788"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "bulgarian-usa": [
+      {
+        "id": "us-in-bulgarian-usa-indianapolis-joy-of-all-who-sorrow-bulgarian-eastern-orthodox",
+        "parent": "bulgarian-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Joy of All Who Sorrow Bulgarian Eastern Orthodox",
+        "local": "Joy of All Who Sorrow Bulgarian Eastern Orthodox",
+        "dedication": "Joy of All Who Sorrow",
+        "seat": "Indianapolis",
+        "address": [
+          "1516 N. Delaware St., Indianapolis, IN 46202"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.bulgariandiocese.org/parishdirectory",
+          "https://joyofallwhosorrow-indy.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "joyofallwhosorrow@gmail.com",
+          "fatherjohnmiller@gmail.com"
+        ],
+        "phones": [
+          "317-637-1897"
+        ],
+        "contact_sources": [
+          "https://www.bulgariandiocese.org/parishdirectory",
+          "https://joyofallwhosorrow-indy.org/",
+          "https://joyofallwhosorrow-indy.org/about_orthodoxy"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://joyofallwhosorrow-indy.org/"
+      },
+      {
+        "id": "us-in-bulgarian-usa-indianapolis-st-stephen-bulgarian-eastern-orthodox-church",
+        "parent": "bulgarian-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Stephen Bulgarian Eastern Orthodox Church",
+        "local": "St. Stephen Bulgarian Eastern Orthodox Church",
+        "dedication": "St. Stephen",
+        "seat": "Indianapolis",
+        "address": [
+          "1435 North Medford Ave., Indianapolis, IN 46222"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.bulgariandiocese.org/parishdirectory"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "317-632-9955"
+        ],
+        "contact_sources": [
+          "https://www.bulgariandiocese.org/parishdirectory"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mi-bulgarian-usa-baroda-st-joseph-the-betrothed-bulgarian-orthodox-mission",
+        "parent": "bulgarian-usa",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Joseph (The Betrothed) Bulgarian Orthodox Mission",
+        "local": "St. Joseph (The Betrothed) Bulgarian Orthodox Mission",
+        "dedication": "St. Joseph (The Betrothed)",
+        "seat": "Baroda",
+        "address": [
+          "2121 W. Shawnee Rd, Baroda, MI 49101"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.bulgariandiocese.org/parishdirectory",
+          "https://stjosephorthodox.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frgregoryo@gmail.com"
+        ],
+        "phones": [
+          "269-921-0589"
+        ],
+        "contact_sources": [
+          "https://www.bulgariandiocese.org/parishdirectory"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://stjosephorthodox.org/"
+      },
+      {
+        "id": "us-mi-bulgarian-usa-dearborn-st-clement-ohridski-macedono-bulgarian-eastern-orthodox-church",
+        "parent": "bulgarian-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Clement Ohridski Macedono-Bulgarian Eastern Orthodox Church",
+        "local": "St. Clement Ohridski Macedono-Bulgarian Eastern Orthodox Church",
+        "dedication": "St. Clement Ohridski Macedono",
+        "seat": "Dearborn",
+        "address": [
+          "19600 Ford Road, Dearborn, MI 48128"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.bulgariandiocese.org/parishdirectory",
+          "https://www.stclementchurch.net/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "office@stclementchurch.net",
+          "antonievevcanski@gmail.com"
+        ],
+        "phones": [
+          "313-271-3110",
+          "313-271-3111",
+          "586-453-2898"
+        ],
+        "contact_sources": [
+          "https://www.bulgariandiocese.org/parishdirectory",
+          "https://www.stclementchurch.net/",
+          "https://www.stclementchurch.net/about.htm"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.stclementchurch.net/"
+      },
+      {
+        "id": "us-mi-bulgarian-usa-sterling-heights-holy-ghost-bulgarian-eastern-orthodox-church",
+        "parent": "bulgarian-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Ghost Bulgarian Eastern Orthodox Church",
+        "local": "Holy Ghost Bulgarian Eastern Orthodox Church",
+        "dedication": "Holy Ghost",
+        "seat": "Sterling Heights",
+        "address": [
+          "38500 Ryan Road, Sterling Heights, MI 48310"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.bulgariandiocese.org/parishdirectory",
+          "https://www.holyghostorthodoxchurch.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "svducha@att.net"
+        ],
+        "phones": [
+          "586-939-3490"
+        ],
+        "contact_sources": [
+          "https://www.bulgariandiocese.org/parishdirectory"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.holyghostorthodoxchurch.com/"
+      }
+    ],
+    "ep-chicago": [
+      {
+        "id": "us-in-ep-chicago-hammond-greek-orthodox-church-of-st-demetrios",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Greek Orthodox Church of St. Demetrios",
+        "local": "Greek Orthodox Church of St. Demetrios",
+        "dedication": "St. Demetrios",
+        "seat": "Hammond",
+        "address": [
+          "7021 Hohman Ave. # 33, Hammond, IN 46324-1813"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=20",
+          "https://www.stdemetrioshammond.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "219-932-7347"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=20",
+          "https://www.stdemetrioshammond.org/",
+          "https://www.stdemetrioshammond.org/contact-us"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.stdemetrioshammond.org/",
+        "emails": [
+          "stdemhammond@sbcglobal.net"
+        ]
+      },
+      {
+        "id": "us-in-ep-chicago-merrillville-sts-constantine-and-helen-cathedral",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Sts. Constantine & Helen Cathedral",
+        "local": "Sts. Constantine & Helen Cathedral",
+        "dedication": "Sts. Constantine & Helen",
+        "seat": "Merrillville",
+        "address": [
+          "8000 Madison Street, Merrillville, IN 46410-5404"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=20",
+          "https://www.ssconstantineandhelen.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "219-769-2481"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=20",
+          "https://www.ssconstantineandhelen.org/",
+          "https://www.ssconstantineandhelen.org/ourchurch/clergy"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.ssconstantineandhelen.org/",
+        "emails": [
+          "frdimitri@ssconstantineandhelen.org"
+        ]
+      },
+      {
+        "id": "us-in-ep-chicago-schererville-st-george-church",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "seat": "Schererville",
+        "address": [
+          "528 West 77th Avenue, Schererville, IN 46375-2352"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=20",
+          "https://www.stgeorgenwi.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "219-322-6165"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=20",
+          "https://www.stgeorgenwi.org/",
+          "https://www.stgeorgenwi.org/about-our-parish"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.stgeorgenwi.org/",
+        "emails": [
+          "officemanagerstgeorgehoc@gmail.com"
+        ]
+      },
+      {
+        "id": "us-in-ep-chicago-valparaiso-st-iakovos-church",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Iakovos Church",
+        "local": "St. Iakovos Church",
+        "dedication": "St. Iakovos",
+        "seat": "Valparaiso",
+        "address": [
+          "36 West 700 North, Valparaiso, IN 46385-8503"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=20",
+          "https://www.saintiakovos.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "219-462-4052"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=20",
+          "https://www.saintiakovos.org/",
+          "https://www.saintiakovos.org/about-us/clergy"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.saintiakovos.org/",
+        "emails": [
+          "frjimgocubs@comcast.net"
+        ]
+      }
+    ],
+    "ep-detroit": [
+      {
+        "id": "us-in-ep-detroit-carmel-holy-trinity-cathedral",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Holy Trinity Cathedral",
+        "local": "Holy Trinity Cathedral",
+        "dedication": "Holy Trinity",
+        "seat": "Carmel",
+        "address": [
+          "3500 West 106th Street, Carmel, IN 46032-5513"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=20",
+          "https://htcindy.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "317-733-3033"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=20",
+          "https://htcindy.org/",
+          "https://htcindy.org/about"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://htcindy.org/",
+        "emails": [
+          "office@htcindy.org"
+        ]
+      },
+      {
+        "id": "us-in-ep-detroit-fort-wayne-holy-trinity-church",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "dedication": "Holy Trinity",
+        "seat": "Fort Wayne",
+        "address": [
+          "110 East Wallen Road, Fort Wayne, IN 46825-2729"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=20",
+          "https://www.holytrinityfortwayne.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "260-489-0774"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=20",
+          "https://www.holytrinityfortwayne.org/",
+          "https://www.holytrinityfortwayne.org/contactus"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.holytrinityfortwayne.org/",
+        "emails": [
+          "holytrinitygreekorthodox@gmail.com"
+        ]
+      },
+      {
+        "id": "us-in-ep-detroit-indianapolis-holy-apostles-church",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Apostles Church",
+        "local": "Holy Apostles Church",
+        "dedication": "Holy Apostles",
+        "seat": "Indianapolis",
+        "address": [
+          "4550 Central Avenue, Indianapolis, IN 46205-1825"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=20",
+          "https://www.holyapostlesindy.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "317-908-8511"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=20",
+          "https://www.holyapostlesindy.org/",
+          "https://www.holyapostlesindy.org/about-us/clergy"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.holyapostlesindy.org/",
+        "emails": [
+          "info@holyapostlesindy.org",
+          "frjohnkoen@hotmail.com"
+        ]
+      },
+      {
+        "id": "us-in-ep-detroit-south-bend-st-andrew-church",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Andrew Church",
+        "local": "St. Andrew Church",
+        "dedication": "St. Andrew",
+        "seat": "South Bend",
+        "address": [
+          "52455 Ironwood Road, South Bend, IN 46635-1124"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=20",
+          "https://saintandrewgoc.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "574-277-4688"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=20",
+          "https://saintandrewgoc.org/",
+          "https://saintandrewgoc.org/contact-us"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://saintandrewgoc.org/",
+        "emails": [
+          "office@saintandrewgoc.org"
+        ]
+      },
+      {
+        "id": "us-mi-ep-detroit-ann-arbor-st-nicholas-church",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Ann Arbor",
+        "address": [
+          "3109 Scio Church Road, Ann Arbor, MI 48103-9634"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.stnickaa.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "734-332-8200",
+          "734-604-3214"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.stnickaa.org/",
+          "https://www.stnickaa.org/contact.html"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.stnickaa.org/"
+      },
+      {
+        "id": "us-mi-ep-detroit-battle-creek-sts-constantine-and-helen-chapel",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Sts. Constantine & Helen Chapel",
+        "local": "Sts. Constantine & Helen Chapel",
+        "dedication": "Sts. Constantine & Helen",
+        "seat": "Battle Creek",
+        "address": [
+          "PO Box 189, Battle Creek, MI 49016-0189"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "616-963-3493"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mi-ep-detroit-bloomfield-hills-st-george-church",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "seat": "Bloomfield Hills",
+        "address": [
+          "43816 Woodward Avenue, Bloomfield Hills, MI 48302-5019"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "248-335-8869"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mi-ep-detroit-detroit-annunciation-cathedral",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Annunciation Cathedral",
+        "local": "Annunciation Cathedral",
+        "dedication": "Annunciation",
+        "seat": "Detroit",
+        "address": [
+          "707 East Lafayette Boulevard, Detroit, MI 48226-2990"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.annunciationcathedral.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "313-965-2988"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.annunciationcathedral.org/",
+          "https://www.annunciationcathedral.org/contact-us.html"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.annunciationcathedral.org/",
+        "emails": [
+          "annunciation@prodigy.net"
+        ]
+      },
+      {
+        "id": "us-mi-ep-detroit-farmington-hills-holy-cross-church",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Cross Church",
+        "local": "Holy Cross Church",
+        "dedication": "Holy Cross",
+        "seat": "Farmington Hills",
+        "address": [
+          "25225 Middlebelt Road, Farmington Hills, MI 48336-1381"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.holycrossgo.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "248-477-1677"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.holycrossgo.org/",
+          "https://www.holycrossgo.org/about#wm-mega=/about-menu-dropdown"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.holycrossgo.org/",
+        "emails": [
+          "office@holycrossgo.org"
+        ]
+      },
+      {
+        "id": "us-mi-ep-detroit-grand-blanc-assumption-church",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Assumption Church",
+        "local": "Assumption Church",
+        "dedication": "Assumption",
+        "seat": "Grand Blanc",
+        "address": [
+          "2245 East Baldwin Road, Grand Blanc, MI 48439-8311"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://assumptiongrandblanc.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "810-771-4611"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://assumptiongrandblanc.org/"
+      },
+      {
+        "id": "us-mi-ep-detroit-grand-rapids-holy-trinity-church",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "dedication": "Holy Trinity",
+        "seat": "Grand Rapids",
+        "address": [
+          "330 Lakeside Drive Northeast, Grand Rapids, MI 49503-3815"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.holytrinitygoc.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "616-454-6563"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.holytrinitygoc.org/",
+          "https://www.holytrinitygoc.org/about-us/clergy"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.holytrinitygoc.org/",
+        "emails": [
+          "frjoshua@holytrinitygoc.org"
+        ]
+      },
+      {
+        "id": "us-mi-ep-detroit-kalamazoo-annunciation-church",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Annunciation Church",
+        "local": "Annunciation Church",
+        "dedication": "Annunciation",
+        "seat": "Kalamazoo",
+        "address": [
+          "507 South Westnedge Avenue, Kalamazoo, MI 49007-5053"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.agockzoo.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "269-345-5389",
+          "269-348-0937"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.agockzoo.org/",
+          "https://www.agockzoo.org/about"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.agockzoo.org/",
+        "emails": [
+          "fr.bryce@outlook.com",
+          "office@agockzoo.org"
+        ]
+      },
+      {
+        "id": "us-mi-ep-detroit-lansing-holy-trinity-church",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "dedication": "Holy Trinity",
+        "seat": "Lansing",
+        "address": [
+          "1701 East Saginaw Street, Lansing, MI 48912-2316"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.holytrinity-lansing.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "517-482-7341"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.holytrinity-lansing.org/",
+          "https://www.holytrinity-lansing.org/contact"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.holytrinity-lansing.org/",
+        "emails": [
+          "churchoffice@holytrinity-lansing.org",
+          "office@holytrinity-lansing.org"
+        ]
+      },
+      {
+        "id": "us-mi-ep-detroit-lexington-st-panteleimon-chapel",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "St. Panteleimon Chapel",
+        "local": "St. Panteleimon Chapel",
+        "dedication": "St. Panteleimon",
+        "seat": "Lexington",
+        "address": [
+          "7143 Cedar Road, Lexington, MI 48450-8913"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "586-977-6080"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mi-ep-detroit-marquette-assumption-church",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Assumption Church",
+        "local": "Assumption Church",
+        "dedication": "Assumption",
+        "seat": "Marquette",
+        "address": [
+          "235 West Ridge Street, Marquette, MI 49855-4339"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "906-226-6792"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mi-ep-detroit-muskegon-annunciation-church",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Annunciation Church",
+        "local": "Annunciation Church",
+        "dedication": "Annunciation",
+        "seat": "Muskegon",
+        "address": [
+          "185 East Pontaluna Road, Muskegon, MI 49444"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.orthodoxmuskegon.church/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "231-799-0185"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.orthodoxmuskegon.church/"
+      },
+      {
+        "id": "us-mi-ep-detroit-new-buffalo-annunciation-and-agia-paraskevi-church",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Annunciation & Agia Paraskevi Church",
+        "local": "Annunciation & Agia Paraskevi Church",
+        "dedication": "Annunciation & Agia Paraskevi",
+        "seat": "New Buffalo",
+        "address": [
+          "18000 Behner Road, New Buffalo, MI 49117"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.aapgoc.mi.goarch.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "269-469-0081"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.aapgoc.mi.goarch.org/"
+      },
+      {
+        "id": "us-mi-ep-detroit-plymouth-nativity-of-the-virgin-mary-church",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Nativity of the Virgin Mary Church",
+        "local": "Nativity of the Virgin Mary Church",
+        "dedication": "Nativity of the Virgin Mary",
+        "seat": "Plymouth",
+        "address": [
+          "39851 Five Mile Road, Plymouth, MI 48170-2708"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.nativitygochurch.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "734-420-0131"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.nativitygochurch.org/",
+          "https://www.nativitygochurch.org/aboutnativity"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.nativitygochurch.org/",
+        "emails": [
+          "secretary@nativitygochurch.org"
+        ]
+      },
+      {
+        "id": "us-mi-ep-detroit-saginaw-st-demetrios-church",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Demetrios Church",
+        "local": "St. Demetrios Church",
+        "dedication": "St. Demetrios",
+        "seat": "Saginaw",
+        "address": [
+          "4970 MacKinaw Road, Saginaw, MI 48603-7249"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.stdemetriosmi.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "989-793-8822"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.stdemetriosmi.org/",
+          "https://www.stdemetriosmi.org/about-us/clergy"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.stdemetriosmi.org/",
+        "emails": [
+          "frtimothycook@gmail.com"
+        ]
+      },
+      {
+        "id": "us-mi-ep-detroit-saint-clair-shores-assumption-church",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Assumption Church",
+        "local": "Assumption Church",
+        "dedication": "Assumption",
+        "seat": "Saint Clair Shores",
+        "address": [
+          "21800 Marter Road, Saint Clair Shores, MI 48080-2464"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.goassumption.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "586-779-6111"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.goassumption.org/",
+          "https://www.goassumption.org/meetourpriest"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.goassumption.org/"
+      },
+      {
+        "id": "us-mi-ep-detroit-sault-sainte-marie-st-george-church",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "seat": "Sault Sainte Marie",
+        "address": [
+          "Post Office Box 842, Sault Sainte Marie, MI 49783-0842"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.stgeorgessm.mi.goarch.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "906-632-6351"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.stgeorgessm.mi.goarch.org/"
+      },
+      {
+        "id": "us-mi-ep-detroit-smiths-creek-holy-trinity-monastery",
+        "parent": "ep-detroit",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Holy Trinity Monastery",
+        "local": "Holy Trinity Monastery",
+        "dedication": "Holy Trinity",
+        "seat": "Smiths Creek",
+        "address": [
+          "125 Sturdevant Rd, Smiths Creek, MI 48074"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.detroit.goarch.org/about/parishes",
+          "https://www.goarch.org/-/holy-monastery-of-holy-trinity"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "810-367-8134"
+        ],
+        "contact_sources": [
+          "https://www.detroit.goarch.org/about/parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mi-ep-detroit-southgate-st-george-church",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "seat": "Southgate",
+        "address": [
+          "16300 Dix Toledo Road, Southgate, MI 48195-2970"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.stgeorgesouthgate.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "734-283-8820"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.stgeorgesouthgate.org/"
+      },
+      {
+        "id": "us-mi-ep-detroit-sterling-hts-st-john-church",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John Church",
+        "local": "St. John Church",
+        "dedication": "St. John",
+        "seat": "Sterling Hts",
+        "address": [
+          "11455 Metro Parkway, Sterling Hts, MI 48312-2937"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.stjohngoc.net/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "586-977-6080"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.stjohngoc.net/",
+          "https://www.stjohngoc.net/clergy"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.stjohngoc.net/",
+        "emails": [
+          "parish@stjohngoc.net"
+        ]
+      },
+      {
+        "id": "us-mi-ep-detroit-troy-st-nicholas-church",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Troy",
+        "address": [
+          "760 West Wattles Road, Troy, MI 48098-4500"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.stnicholastroy.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "248-362-9575"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.stnicholastroy.org/",
+          "https://www.stnicholastroy.org/our_st_nicholas_parish/about.php"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.stnicholastroy.org/"
+      },
+      {
+        "id": "us-mi-ep-detroit-troy-st-spyridon-chapel",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "St. Spyridon Chapel",
+        "local": "St. Spyridon Chapel",
+        "dedication": "St. Spyridon",
+        "seat": "Troy",
+        "address": [
+          "2560 Crooks Road, Troy, MI 48084-4703"
+        ],
+        "country": "US",
+        "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+        "https://www.detroit.goarch.org/about/parishes"
+        ],
+      "checked": "2026-11-28",
+      "phones": [
+        "248-823-2400"
+      ],
+      "contact_sources": [
+        "https://www.detroit.goarch.org/about/parishes"
+      ],
+      "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mi-ep-detroit-westland-sts-constantine-and-helen-church",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Sts. Constantine & Helen Church",
+        "local": "Sts. Constantine & Helen Church",
+        "dedication": "Sts. Constantine & Helen",
+        "seat": "Westland",
+        "address": [
+          "36375 Joy Road, Westland, MI 48185-1105"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.stcons.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "734-525-6789"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://www.stcons.org/",
+          "https://www.stcons.org/about-us"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.stcons.org/",
+        "emails": [
+          "stcons2@gmail.com"
+        ]
+      },
+      {
+        "id": "us-mi-ep-detroit-williamsburg-archangel-gabriel-orthodox-church",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Archangel Gabriel Orthodox Church",
+        "local": "Archangel Gabriel Orthodox Church",
+        "dedication": "Archangel Gabriel",
+        "seat": "Williamsburg",
+        "address": [
+          "7111 U.S. 31 N., Williamsburg, MI 49690"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://tcorthodoxchurch.com/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "231-492-0493"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+          "https://tcorthodoxchurch.com/",
+          "https://tcorthodoxchurch.com/about-us-3/"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://tcorthodoxchurch.com/",
+        "emails": [
+          "office@tcorthodoxchurch.com",
+          "dlpartlo@sbcglobal.net",
+          "fatherciprian@gmail.com"
+        ]
+      }
+    ],
+    "mk-america-canada": [
+      {
+        "id": "us-in-mk-america-canada-crown-point-saints-peter-and-paul-macedonian-orthodox-cathedral",
+        "parent": "mk-america-canada",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Saints Peter and Paul Macedonian Orthodox Cathedral",
+        "local": "Saints Peter and Paul Macedonian Orthodox Cathedral",
+        "dedication": "Saints Peter and Paul",
+        "seat": "Crown Point",
+        "address": [
+          "9660 Broadway, Crown Point, IN 46307"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.m-p-c.org/?page_id=164",
+          "https://stspeterandpaulmoc.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "webmaster@svpetaripavle.org"
+        ],
+        "phones": [
+          "219-662-9114"
+        ],
+        "contact_sources": [
+          "https://www.m-p-c.org/?page_id=164"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://stspeterandpaulmoc.org/"
+      },
+      {
+        "id": "us-mi-mk-america-canada-farmington-hills-st-george-of-kratovo-macedonian-orthodox-church",
+        "parent": "mk-america-canada",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George of Kratovo Macedonian Orthodox Church",
+        "local": "St. George of Kratovo Macedonian Orthodox Church",
+        "dedication": "St. George of Kratovo",
+        "seat": "Farmington Hills",
+        "address": [
+          "29141 W 12 Mile Rd, Farmington Hills, MI 48334"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.m-p-c.org/?page_id=164",
+          "https://www.stgeorgeofkratovo.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "stgeorge@m-p-c.org",
+          "stgoergekratovomoc@gmail.com",
+          "stgeorgeofkratovomoc@gmail.com"
+        ],
+        "phones": [
+          "248-477-4612"
+        ],
+        "contact_sources": [
+          "https://www.m-p-c.org/?page_id=164",
+          "https://www.stgeorgeofkratovo.org/",
+          "https://www.stgeorgeofkratovo.org/contact"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.stgeorgeofkratovo.org/"
+      },
+      {
+        "id": "us-mi-mk-america-canada-sterling-heights-nativity-of-the-virgin-mary-macedonian-orthodox-cathedral",
+        "parent": "mk-america-canada",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Nativity of the Virgin Mary Macedonian Orthodox Cathedral",
+        "local": "Nativity of the Virgin Mary Macedonian Orthodox Cathedral",
+        "dedication": "Nativity of the Virgin Mary",
+        "seat": "Sterling Heights",
+        "address": [
+          "43123 Ryan Rd, Sterling Heights, MI 48314"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.m-p-c.org/?page_id=164",
+          "https://stmarysterlingheights.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "nativityofthevirginmarymoc@gmail.com"
+        ],
+        "phones": [
+          "586-323-4190"
+        ],
+        "contact_sources": [
+          "https://www.m-p-c.org/?page_id=164"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://stmarysterlingheights.com/"
+      }
+    ],
+    "mp-parishes-usa": [
+      {
+        "id": "us-mi-mp-parishes-usa-battle-creek-st-elias-church",
+        "parent": "mp-parishes-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Elias Church",
+        "local": "St. Elias Church",
+        "dedication": "St. Elias",
+        "seat": "Battle Creek",
+        "address": [
+          "5066 B Drive South, Battle Creek, Michigan 49015"
+        ],
+        "country": "US",
+        "sources": [
+          "https://mospatusa.com/parishdirectory.html",
+          "https://steliasblog.wordpress.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "church1@steliasorthodoxchurch.org"
+        ],
+        "phones": [
+          "269-979-2146"
+        ],
+        "contact_sources": [
+          "https://mospatusa.com/parishdirectory.html"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://steliasblog.wordpress.com/"
+      },
+      {
+        "id": "us-mi-mp-parishes-usa-detroit-st-michael-church",
+        "parent": "mp-parishes-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Michael Church",
+        "local": "St. Michael Church",
+        "dedication": "St. Michael",
+        "seat": "Detroit",
+        "address": [
+          "26355 West Chicago Road, Detroit, Michigan 48239"
+        ],
+        "country": "US",
+        "sources": [
+          "https://mospatusa.com/parishdirectory.html",
+          "https://www.saintmichaelredford.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "ftim@twmi.rr.com",
+          "frtim25@aol.com"
+        ],
+        "phones": [
+          "313-937-2120"
+        ],
+        "contact_sources": [
+          "https://mospatusa.com/parishdirectory.html",
+          "https://www.saintmichaelredford.org/",
+          "https://www.saintmichaelredford.org/about_orthodoxy"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.saintmichaelredford.org/"
+      },
+      {
+        "id": "us-mi-mp-parishes-usa-east-lansing-st-andrew-church",
+        "parent": "mp-parishes-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Andrew Church",
+        "local": "St. Andrew Church",
+        "dedication": "St. Andrew",
+        "seat": "East Lansing",
+        "address": [
+          "1216 Greencrest Ave., East Lansing, Michigan 48823"
+        ],
+        "country": "US",
+        "sources": [
+          "https://mospatusa.com/parishdirectory.html",
+          "https://www.standreworthodoxchurch.us/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "st.andrew@sbcglobal.net",
+          "standreworthodoxchurch@gmail.com"
+        ],
+        "phones": [
+          "517-351-4627"
+        ],
+        "contact_sources": [
+          "https://mospatusa.com/parishdirectory.html",
+          "https://www.standreworthodoxchurch.us/",
+          "https://www.standreworthodoxchurch.us/ourclergy"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.standreworthodoxchurch.us/"
+      },
+      {
+        "id": "us-mi-mp-parishes-usa-grand-rapids-st-john-chrysostom-church",
+        "parent": "mp-parishes-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John Chrysostom Church",
+        "local": "St. John Chrysostom Church",
+        "dedication": "St. John Chrysostom",
+        "seat": "Grand Rapids",
+        "address": [
+          "40 National NW, Grand Rapids, Michigan 49501"
+        ],
+        "country": "US",
+        "sources": [
+          "https://mospatusa.com/parishdirectory.html",
+          "https://stjohnroc.com/~stjohnr2/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "priest@stjohnroc.com"
+        ],
+        "phones": [
+          "616-454-1166"
+        ],
+        "contact_sources": [
+          "https://mospatusa.com/parishdirectory.html"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://stjohnroc.com/~stjohnr2/"
+      },
+      {
+        "id": "us-mi-mp-parishes-usa-redford-st-innocent-church",
+        "parent": "mp-parishes-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Innocent Church",
+        "local": "St. Innocent Church",
+        "dedication": "St. Innocent",
+        "seat": "Redford",
+        "address": [
+          "23300 West Chicago Road, Redford, Michigan 48239"
+        ],
+        "country": "US",
+        "sources": [
+          "https://mospatusa.com/parishdirectory.html",
+          "https://www.stinnocentchurch.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "joshua.genig@gmail.com",
+          "fr.joshua.genig@gmail.com"
+        ],
+        "phones": [
+          "313-538-1142",
+          "734-743-1542"
+        ],
+        "contact_sources": [
+          "https://mospatusa.com/parishdirectory.html",
+          "https://www.stinnocentchurch.com/"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.stinnocentchurch.com/"
+      }
+    ],
+    "oca-albanian": [
+      {
+        "id": "us-mi-oca-albanian-oca-al-fahstc",
+        "parent": "oca-albanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Thomas Church",
+        "local": "St. Thomas Church",
+        "dedication": "St. Thomas",
+        "seat": "Farmington Hills",
+        "address": [
+          "29150 Ten Mile Rd, Farmington Hills, MI 48336-2814"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-al-fahstc",
+          "https://stthomasalbanianorthodoxchurch.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frjuxhin@gmail.com",
+          "fr.niko@stnicholasalbanian.org",
+          "stthomasalbchurch@gmail.com"
+        ],
+        "phones": [
+          "351-209-8587",
+          "617-268-1275",
+          "718-380-5684"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-al-fahstc",
+          "https://stthomasalbanianorthodoxchurch.org/",
+          "https://stthomasalbanianorthodoxchurch.org/clergy"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://stthomasalbanianorthodoxchurch.org/"
+      }
+    ],
+    "oca-bulgarian": [
+      {
+        "id": "us-in-oca-bulgarian-oca-bu-fwasnc",
+        "parent": "oca-bulgarian",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. Nicholas Cathedral",
+        "local": "St. Nicholas Cathedral",
+        "dedication": "St. Nicholas",
+        "seat": "Fort Wayne",
+        "address": [
+          "3535 Crescent Ave, Fort Wayne, IN 46805"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-bu-fwasnc",
+          "https://www.stnicholasonline.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "alexander@bdoca.org",
+          "joshua.coolman@gmail.com",
+          "fr.michael.d.myers@outlook.com"
+        ],
+        "phones": [
+          "419-303-1952",
+          "260-704-8525",
+          "260-625-4335"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-bu-fwasnc"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.stnicholasonline.org/"
+      },
+      {
+        "id": "us-mi-oca-bulgarian-oca-bu-brtsnc",
+        "parent": "oca-bulgarian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Burton",
+        "address": [
+          "2143 S Center Rd, Burton, MI 48519"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-bu-brtsnc",
+          "https://www.saintnicholasburton.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "mpbutrie@bdoca.org",
+          "robertjroyer@gmail.com",
+          "stnicholasburtonmi@gmail.com"
+        ],
+        "phones": [
+          "810-695-2023",
+          "810-919-9485",
+          "313-565-9863",
+          "810-694-9001",
+          "586-756-8494",
+          "810-744-0070"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-bu-brtsnc",
+          "https://www.saintnicholasburton.org/",
+          "https://www.saintnicholasburton.org/contact"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.saintnicholasburton.org/"
+      },
+      {
+        "id": "us-mi-oca-bulgarian-oca-bu-fensmm",
+        "parent": "oca-bulgarian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Mary Magdalene Church",
+        "local": "St. Mary Magdalene Church",
+        "dedication": "St. Mary Magdalene",
+        "seat": "Fenton",
+        "address": [
+          "2439 S Long Lake Rd, Fenton, MI 48430"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-bu-fensmm",
+          "https://www.st-marymagdalene.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frgabrielsmm@gmail.com",
+          "smmocafenton@gmail.com"
+        ],
+        "phones": [
+          "330-285-1740",
+          "517-548-7995"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-bu-fensmm",
+          "https://www.st-marymagdalene.org/",
+          "https://www.st-marymagdalene.org/st-mary-magdalene"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.st-marymagdalene.org/"
+      },
+      {
+        "id": "us-mi-oca-bulgarian-oca-bu-wilsrm",
+        "parent": "oca-bulgarian",
+        "kind": "monastery",
+        "rank": "Hermitage",
+        "name": "St. Romanos Hermitage",
+        "local": "St. Romanos Hermitage",
+        "dedication": "St. Romanos",
+        "seat": "Williamston",
+        "address": [
+          "804 S Putnam St, Williamston, MI 48895-1624"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-bu-wilsrm"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frcosmas@stromanos.org"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-bu-wilsrm"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "oca-midwest": [
+      {
+        "id": "us-in-oca-midwest-oca-mw-cheenm",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Elizabeth the New Martyr Church",
+        "local": "St. Elizabeth the New Martyr Church",
+        "dedication": "St. Elizabeth the New Martyr",
+        "seat": "Chesterton",
+        "address": [
+          "545 W Indiana Ave (corner of 6th St. and Indiana Av.), Chesterton, IN 46304-2325"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-mw-cheenm",
+          "https://www.saint-elizabeth-oca.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "priestanthonysaunders@gmail.com",
+          "holyresurrectionpalatine@gmail.com",
+          "saintelizabethinchesterton@gmail.com"
+        ],
+        "phones": [
+          "231-690-9156",
+          "847-358-7321",
+          "847-516-6025",
+          "773-401-6919"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-cheenm"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.saint-elizabeth-oca.com/"
+      },
+      {
+        "id": "us-in-oca-midwest-oca-mw-crassc",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Stephen Church",
+        "local": "St. Stephen Church",
+        "dedication": "St. Stephen",
+        "seat": "Crawfordsville",
+        "address": [
+          "802 Whitlock Ave, Crawfordsville, IN 47933"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-mw-crassc",
+          "https://www.sstfm.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "weir.joel@gmail.com",
+          "frjoel@sstfm.org"
+        ],
+        "phones": [
+          "765-366-8931"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-crassc",
+          "https://www.sstfm.org/",
+          "https://www.sstfm.org/about-us"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.sstfm.org/"
+      },
+      {
+        "id": "us-in-oca-midwest-oca-mw-indsjf",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Forerunner Church",
+        "local": "St. John the Forerunner Church",
+        "dedication": "St. John the Forerunner",
+        "seat": "Indianapolis",
+        "address": [
+          "1421 S Blaine Ave, Indianapolis, IN 46221"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-mw-indsjf",
+          "https://stjohn-indy.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr.paul.mcdonald@stjohn-indy.org",
+          "choir@stjohn-indy.org",
+          "metropolitan@oca.org",
+          "bishopdaniel@domoca.org",
+          "darrell.rentsch@stjohn-indy.org",
+          "parishcouncil@stjohn-indy.org",
+          "d.trent@sbcglobal.net",
+          "nate@stjohn-indy.org",
+          "youth@stjohn-indy.org"
+        ],
+        "phones": [
+          "317-236-8057"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-indsjf",
+          "https://stjohn-indy.org/",
+          "https://stjohn-indy.org/contact/"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://stjohn-indy.org/"
+      },
+      {
+        "id": "us-in-oca-midwest-oca-mw-kokstm",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Thomas the Apostle Church",
+        "local": "St. Thomas the Apostle Church",
+        "dedication": "St. Thomas the Apostle",
+        "seat": "Kokomo",
+        "address": [
+          "914 W Taylor St, Kokomo, IN 46901"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-mw-kokstm",
+          "https://orthodoxkokomo.wordpress.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "pvlashbrook@gmail.com",
+          "gefadil@frontier.com",
+          "orthodoxkokomo@gmail.com"
+        ],
+        "phones": [
+          "317-408-7803",
+          "260-563-9024",
+          "765-457-5045"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-kokstm",
+          "https://orthodoxkokomo.wordpress.com/",
+          "https://orthodoxkokomo.wordpress.com/contact-us/"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://orthodoxkokomo.wordpress.com/"
+      },
+      {
+        "id": "us-in-oca-midwest-oca-mw-garsmc",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Protection of the Virgin Mary Church",
+        "local": "Protection of the Virgin Mary Church",
+        "dedication": "Protection of the Virgin Mary",
+        "seat": "Merrillville",
+        "address": [
+          "8600 Grand Blvd, Merrillville, IN 46410-7421"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-mw-garsmc",
+          "https://www.ptvm.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frjacobvansickle@gmail.com",
+          "ptvmchurch@gmail.com",
+          "ptvmcalendar@gmail.com"
+        ],
+        "phones": [
+          "219-384-6826",
+          "219-775-2899",
+          "219-696-3953",
+          "219-947-4748"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-garsmc",
+          "https://www.ptvm.com/",
+          "https://www.ptvm.com/about-our-parish/"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.ptvm.com/"
+      },
+      {
+        "id": "us-mi-oca-midwest-oca-mw-malbhac",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Ascension Church",
+        "local": "Holy Ascension Church",
+        "dedication": "Holy Ascension",
+        "seat": "Albion",
+        "address": [
+          "810 Austin Ave, Albion, MI 49224"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-mw-malbhac",
+          "https://OrthodoxChurchAlbion.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "priest@orthodoxchurchalbion.org"
+        ],
+        "phones": [
+          "269-248-1780"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-malbhac"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://OrthodoxChurchAlbion.org/"
+      },
+      {
+        "id": "us-mi-oca-midwest-oca-mw-dethtc",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "dedication": "Holy Trinity",
+        "seat": "Detroit",
+        "address": [
+          "20500 Anglin St, Detroit, MI 48234"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-mw-dethtc",
+          "https://holytrinitydetroit.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frjohnyork@gmail.com"
+        ],
+        "phones": [
+          "704-677-4896"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-dethtc"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://holytrinitydetroit.org/"
+      },
+      {
+        "id": "us-mi-oca-midwest-oca-mw-detspp",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "SS. Peter and Paul Cathedral",
+        "local": "SS. Peter and Paul Cathedral",
+        "dedication": "SS. Peter and Paul",
+        "seat": "Detroit",
+        "address": [
+          "3810 Gilbert St, Detroit, MI 48210"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-mw-detspp",
+          "https://www.ssppdetroit.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frphillipdage@gmail.com"
+        ],
+        "phones": [
+          "313-820-5104"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-detspp"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.ssppdetroit.org/"
+      },
+      {
+        "id": "us-mi-oca-midwest-oca-mw-hilsoa",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Olga of Alaska Mission",
+        "local": "St. Olga of Alaska Mission",
+        "dedication": "St. Olga of Alaska",
+        "seat": "Hillsdale",
+        "address": [
+          "3 N Broad St, Hillsdale, MI 49242-1601"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-mw-hilsoa",
+          "https://saint-olga.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "priest@orthodoxchurchalbion.org"
+        ],
+        "phones": [
+          "269-248-1780"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-hilsoa"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://saint-olga.org/"
+      },
+      {
+        "id": "us-mi-oca-midwest-oca-mw-jacsdc",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Demetrius Church",
+        "local": "St. Demetrius Church",
+        "dedication": "St. Demetrius",
+        "seat": "Jackson",
+        "address": [
+          "3043 Seymour Rd, Jackson, MI 49204"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-mw-jacsdc",
+          "https://stdemetrius.com/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "517-783-5494",
+          "517-783-4681",
+          "517-787-1986",
+          "517-531-4495"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-jacsdc"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://stdemetrius.com/"
+      },
+      {
+        "id": "us-mi-oca-midwest-oca-mw-livhxc",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Transfiguration Church",
+        "local": "Holy Transfiguration Church",
+        "dedication": "Holy Transfiguration",
+        "seat": "Livonia",
+        "address": [
+          "36075 W Seven Mile Rd, Livonia, MI 48152-3239"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-mw-livhxc",
+          "https://orthodoxlivonia.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "517-783-5494",
+          "734-635-0216"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-livhxc",
+          "https://orthodoxlivonia.org/",
+          "https://orthodoxlivonia.org/parish_clergy"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://orthodoxlivonia.org/",
+        "emails": [
+          "priest@orthodoxlivonia.org"
+        ]
+      },
+      {
+        "id": "us-mi-oca-midwest-oca-mw-rmismm",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Mark Church",
+        "local": "St. Mark Church",
+        "dedication": "St. Mark",
+        "seat": "Rochester Hills",
+        "address": [
+          "400 W Hamlin Rd, Rochester Hills, MI 48307-3834"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-mw-rmismm",
+          "https://stmarkrochester.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fjbaker317@gmail.com"
+        ],
+        "phones": [
+          "312-241-3301",
+          "248-656-1630"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-rmismm",
+          "https://stmarkrochester.org/",
+          "https://stmarkrochester.org/contact/"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://stmarkrochester.org/"
+      }
+    ],
+    "oca-romanian": [
+      {
+        "id": "us-in-oca-romanian-oca-ro-indsch",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "SS. Constantine and Helen Church",
+        "local": "SS. Constantine and Helen Church",
+        "dedication": "SS. Constantine and Helen",
+        "seat": "Indianapolis",
+        "address": [
+          "3237 W 16th St, Indianapolis, IN 46222-2704"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-ro-indsch",
+          "https://www.saintsconstantineandelena.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "weytobe@aol.com"
+        ],
+        "phones": [
+          "317-484-1288",
+          "317-638-4162"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-indsch",
+          "https://www.saintsconstantineandelena.org/",
+          "https://www.saintsconstantineandelena.org/about-us/"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.saintsconstantineandelena.org/"
+      },
+      {
+        "id": "us-in-oca-romanian-oca-ro-merdhg",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Descent of the Holy Spirit Church",
+        "local": "Descent of the Holy Spirit Church",
+        "dedication": "Descent of the Holy Spirit",
+        "seat": "Merrillville",
+        "address": [
+          "750 W 61st Ave, Merrillville, IN 46410-2522"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-ro-merdhg",
+          "https://www.descentoftheholyghost.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr.danielradu@yahoo.com",
+          "dohgorthodox@gmail.com",
+          "webmaster@descentoftheholyghost.org"
+        ],
+        "phones": [
+          "248-747-1335",
+          "219-980-0374"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-merdhg",
+          "https://www.descentoftheholyghost.org/",
+          "https://www.descentoftheholyghost.org/about"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.descentoftheholyghost.org/"
+      },
+      {
+        "id": "us-mi-oca-romanian-oca-ro-deaspp",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "SS. Peter and Paul Church",
+        "local": "SS. Peter and Paul Church",
+        "dedication": "SS. Peter and Paul",
+        "seat": "Dearborn Heights",
+        "address": [
+          "750 N Beech Daly Rd, Dearborn Heights, MI 48127-3459"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-ro-deaspp",
+          "https://spproc.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "horatiubalanean@yahoo.com",
+          "frrrosco@hotmail.com",
+          "info@spproc.org",
+          "info@spphall.com"
+        ],
+        "phones": [
+          "313-454-7975",
+          "313-562-1521"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-deaspp",
+          "https://spproc.org/",
+          "https://spproc.org/contact/"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://spproc.org/"
+      },
+      {
+        "id": "us-mi-oca-romanian-oca-ro-jacnvm",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Chapel of the Nativity of the Ever Virgin Mary",
+        "local": "Chapel of the Nativity of the Ever Virgin Mary",
+        "dedication": "of the Nativity of the Ever Virgin Mary",
+        "seat": "Grass Lake",
+        "address": [
+          "2522 Grey Tower Rd, Grass Lake, MI 49201-9120"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-ro-jacnvm"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "prdan@roea.org"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-jacnvm"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mi-oca-romanian-oca-ro-rvjmod",
+        "parent": "oca-romanian",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Dormition of the Mother of God Monastery",
+        "local": "Dormition of the Mother of God Monastery",
+        "dedication": "Dormition of the Mother of God",
+        "seat": "Rives Junction",
+        "address": [
+          "3389 Rives Eaton Road, Rives Junction, MI 49277"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-ro-rvjmod",
+          "https://www.dormitionmonastery.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "517-962-9294"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-rvjmod",
+          "https://www.dormitionmonastery.org/",
+          "https://www.dormitionmonastery.org/about_orthodoxy"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.dormitionmonastery.org/",
+        "emails": [
+          "dormitionmonastery@dormitionmonastery.org"
+        ]
+      },
+      {
+        "id": "us-mi-oca-romanian-oca-ro-utcsts",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Theodora of Sihla Church",
+        "local": "St. Theodora of Sihla Church",
+        "dedication": "St. Theodora of Sihla",
+        "seat": "Royal Oak",
+        "address": [
+          "236 E 13 Mile Rd, Royal Oak, MI 48073"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-ro-utcsts"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "vladstefan@yahoo.com"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-utcsts"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mi-oca-romanian-oca-ro-sousgk",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. George Cathedral",
+        "local": "St. George Cathedral",
+        "dedication": "St. George",
+        "seat": "Southfield",
+        "address": [
+          "18405 W 9 Mile Rd, Southfield, MI 48075-4033"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-ro-sousgk"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "giano18_85@yahoo.com"
+        ],
+        "phones": [
+          "949-200-0515"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-sousgk"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mi-oca-romanian-oca-ro-detsnc",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Troy",
+        "address": [
+          "5353 Livernois Rd, Troy, MI 48098-3202"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-ro-detsnc",
+          "https://stnicholas-ro.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "rgrama@aol.com",
+          "fr.raduciui@gmail.com",
+          "arfora.org@gmail.com",
+          "st.nicholas.troy@gmail.com"
+        ],
+        "phones": [
+          "216-941-5882",
+          "248-659-2910"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-detsnc",
+          "https://stnicholas-ro.org/",
+          "https://stnicholas-ro.org/#contact"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://stnicholas-ro.org/"
+      },
+      {
+        "id": "us-mi-oca-romanian-oca-ro-grrsch",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Annunciation Church",
+        "local": "Annunciation Church",
+        "dedication": "Annunciation",
+        "seat": "Walker",
+        "address": [
+          "2573 Hillside Dr NW, Walker, MI 49554-1929"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-ro-grrsch"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "chancery@roea.org",
+          "rgrama@aol.com"
+        ],
+        "phones": [
+          "517-522-4800",
+          "216-941-5882",
+          "616-261-5942"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-grrsch"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mi-oca-romanian-oca-ro-wardhg",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Descent of the Holy Spirit Church",
+        "local": "Descent of the Holy Spirit Church",
+        "dedication": "Descent of the Holy Spirit",
+        "seat": "Warren",
+        "address": [
+          "31500 Ryan Rd, Warren, MI 48092-3763"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-ro-wardhg"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "vladstefan@yahoo.com"
+        ],
+        "phones": [
+          "586-565-0119"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-wardhg"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "romanian-americas": [
+      {
+        "id": "us-in-romanian-americas-merrillville-new-saint-george-romanian-orthodox-parish",
+        "parent": "romanian-americas",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "New Saint George Romanian Orthodox Parish",
+        "local": "New Saint George Romanian Orthodox Parish",
+        "dedication": "New Saint George",
+        "seat": "Merrillville",
+        "address": [
+          "750 W 61st Ave, Merrillville, IN 46410"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/313-st-george-the-new-romanian-orthodox-parish-schereville-in",
+          "https://mitropolia.us/index.php/en/structure/parish-directory"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "decmichael@sbcglobal.net",
+          "tintari@gmail.com"
+        ],
+        "phones": [
+          "708-870-6098",
+          "219-923-9727"
+        ],
+        "contact_sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/313-st-george-the-new-romanian-orthodox-parish-schereville-in"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mi-romanian-americas-allegan-protection-of-the-mother-of-god-romanian-orthodox-monastery",
+        "parent": "romanian-americas",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Protection of the Mother of God Romanian Orthodox Monastery",
+        "local": "Protection of the Mother of God Romanian Orthodox Monastery",
+        "dedication": "Protection of the Mother of God",
+        "seat": "Allegan",
+        "address": [
+          "4160 102nd Ave, Allegan, MI 49010"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/324-protection-of-the-mother-of-god-monastery-allegan-mi",
+          "https://mitropolia.us/index.php/en/structure/parish-directory",
+          "https://www.sfantulacoperamant.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "holyprotectionmonastery@gmail.com"
+        ],
+        "phones": [
+          "269-521-3110"
+        ],
+        "contact_sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/324-protection-of-the-mother-of-god-monastery-allegan-mi"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.sfantulacoperamant.org/"
+      },
+      {
+        "id": "us-mi-romanian-americas-sterling-heights-entrance-of-the-theotokos-into-the-temple-mission",
+        "parent": "romanian-americas",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Entrance of the Theotokos into the Temple Mission",
+        "local": "Entrance of the Theotokos into the Temple Mission",
+        "dedication": "Entrance of the Theotokos into the Temple",
+        "seat": "Sterling Heights",
+        "address": [
+          "Holy Ghost Orthodox Church, 38500 Ryan Road, Sterling Heights, MI 48310"
+        ],
+        "country": "US",
+        "sources": [
+          "https://mitropolia.us/index.php/ro/1649-misiunea-intrarea-in-biserica-a-maicii-domnului-troy-mi",
+          "https://mitropolia.us/index.php/en/structure/parish-directory"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "dorcaluser@yahoo.com",
+          "george.sonu@gmail.com",
+          "oanacmarina@gmail.com",
+          "robert.vaidian@yahoo.com",
+          "sghilezan@yahoo.com"
+        ],
+        "phones": [
+          "248-635-1331",
+          "586-533-6091",
+          "248-835-7182",
+          "586-995-1965",
+          "586-767-9469"
+        ],
+        "contact_sources": [
+          "https://mitropolia.us/index.php/ro/1649-misiunea-intrarea-in-biserica-a-maicii-domnului-troy-mi"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mi-romanian-americas-troy-holy-trinity-romanian-orthodox-church",
+        "parent": "romanian-americas",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Romanian Orthodox Church",
+        "local": "Holy Trinity Romanian Orthodox Church",
+        "dedication": "Holy Trinity",
+        "seat": "Troy",
+        "address": [
+          "1850 E Square Lake Rd, Troy, MI 48085"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/318-holy-trinity-romanian-orthodox-church-troy-mi",
+          "https://mitropolia.us/index.php/en/structure/parish-directory"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "dafinae@att.net",
+          "dpuiu01@gmail.com",
+          "jommiklea@comcast.net",
+          "mirela_manga@yahoo.com",
+          "priest@sfantatreime.com"
+        ],
+        "phones": [
+          "248-879-2667",
+          "248-227-9477",
+          "586-260-8297",
+          "586-739-2295",
+          "248-761-9477",
+          "248-854-7077"
+        ],
+        "contact_sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/318-holy-trinity-romanian-orthodox-church-troy-mi"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mi-romanian-americas-westland-saint-simeon-romanian-orthodox-church",
+        "parent": "romanian-americas",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saint Simeon Romanian Orthodox Church",
+        "local": "Saint Simeon Romanian Orthodox Church",
+        "dedication": "Saint Simeon",
+        "seat": "Westland",
+        "address": [
+          "821 N Newburgh Rd, Westland, MI 48185"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/309-st-simion-romanian-orthodox-mission-westland-mi",
+          "https://mitropolia.us/index.php/en/structure/parish-directory"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "bisericasfsimeonmi@gmail.com",
+          "maryjude1955@gmail.com",
+          "sjcatau@yahoo.com"
+        ],
+        "phones": [
+          "734-558-2885",
+          "586-295-1718",
+          "313-377-5786"
+        ],
+        "contact_sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/309-st-simion-romanian-orthodox-mission-westland-mi"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ru-mid-america-rocor": [
+      {
+        "id": "us-in-ru-mid-america-rocor-fort-wayne-st-paisius-mission-parish",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Paisius Mission Parish",
+        "local": "St. Paisius Mission Parish",
+        "dedication": "St. Paisius",
+        "seat": "Fort Wayne",
+        "address": [
+          "2902 Evans Street Fort Wayne, IN 46806"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listing/378/st-paisius-mission-parish/",
+          "https://orthodoxfw.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "orthodoxfw@gmail.com"
+        ],
+        "phones": [
+          "260-267-0026",
+          "260-452-4597"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/378/st-paisius-mission-parish/"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://orthodoxfw.com/"
+      },
+      {
+        "id": "us-in-ru-mid-america-rocor-goshen-holy-virgin-protection-orthodox-church",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Virgin Protection Orthodox Church",
+        "local": "Holy Virgin Protection Orthodox Church",
+        "dedication": "Holy Virgin Protection",
+        "seat": "Goshen",
+        "address": [
+          "61355 CR 21 Goshen, IN 46528"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listing/374/holy-virgin-protection-orthodox-church/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frjohnkom@gmail.com"
+        ],
+        "phones": [
+          "269-816-4925"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/374/holy-virgin-protection-orthodox-church/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-in-ru-mid-america-rocor-indianapolis-holy-resurrection-orthodox-church",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Resurrection Orthodox Church",
+        "local": "Holy Resurrection Orthodox Church",
+        "dedication": "Holy Resurrection",
+        "seat": "Indianapolis",
+        "address": [
+          "800 E 110th St Indianapolis , IN 46280"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listing/380/holy-resurrection-orthodox-church/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "russianchurchindy@gmail.com"
+        ],
+        "phones": [
+          "317-721-2131"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/380/holy-resurrection-orthodox-church/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-in-ru-mid-america-rocor-la-porte-st-joseph-of-arimathea-western-rite-orthodox-church",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Joseph of Arimathea Western-Rite Orthodox Church",
+        "local": "St. Joseph of Arimathea Western-Rite Orthodox Church",
+        "dedication": "St. Joseph of Arimathea",
+        "seat": "La Porte",
+        "address": [
+          "402 Niesen Street La Porte, IN 46350"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listing/377/st-joseph-of-arimathea-western-rite-stavropegial-orthodox-church/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "arimathea@priest.com"
+        ],
+        "phones": [
+          "219-324-8364",
+          "219-393-8613"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/377/st-joseph-of-arimathea-western-rite-stavropegial-orthodox-church/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-in-ru-mid-america-rocor-michigan-city-st-george-orthodox-church",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Orthodox Church",
+        "local": "St. George Orthodox Church",
+        "dedication": "St. George",
+        "seat": "Michigan City",
+        "address": [
+          "303 Grace Street Michigan City, IN 46360-4923"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listing/375/st-george-orthodox-church/",
+          "https://stgeorgemichigancity.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "pravoslavney@yahoo.com",
+          "fre@sharethefaith.net"
+        ],
+        "phones": [
+          "219-872-0210"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/375/st-george-orthodox-church/",
+          "https://stgeorgemichigancity.org/",
+          "https://stgeorgemichigancity.org/about_orthodoxy"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://stgeorgemichigancity.org/"
+      },
+      {
+        "id": "us-in-ru-mid-america-rocor-newburgh-st-anthony-the-great-orthodox-church",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Anthony the Great Orthodox Church",
+        "local": "St. Anthony the Great Orthodox Church",
+        "dedication": "St. Anthony the Great",
+        "seat": "Newburgh",
+        "address": [
+          "Heritage Woods of Newburgh 4211 Grimm Rd Newburgh, IN 47630"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listing/379/st-anthony-the-great/",
+          "https://orthodoxevansville.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr.richard.rocor@gmail.com",
+          "fr.richard@orthodoxevansville.org",
+          "fr.richard@stanthonyevansville.org"
+        ],
+        "phones": [
+          "502-229-1044"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/379/st-anthony-the-great/",
+          "https://orthodoxevansville.org/"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://orthodoxevansville.org/"
+      },
+      {
+        "id": "us-in-ru-mid-america-rocor-south-bend-st-nectarios-western-rite-orthodox-church",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nectarios Western-Rite Orthodox Church",
+        "local": "St. Nectarios Western-Rite Orthodox Church",
+        "dedication": "St. Nectarios",
+        "seat": "South Bend",
+        "address": [
+          "410 Chamberlin Drive South Bend, IN 46615"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listing/376/st-nectarios-western-rite-stavropegial-orthodox-church/",
+          "https://www.stnectarios.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frrobert@stnectarios.org"
+        ],
+        "phones": [
+          "574-850-7982"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/376/st-nectarios-western-rite-stavropegial-orthodox-church/"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.stnectarios.org/"
+      },
+      {
+        "id": "us-mi-ru-mid-america-rocor-acme-st-sebastian-orthodox-mission",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Sebastian Orthodox Mission",
+        "local": "St. Sebastian Orthodox Mission",
+        "dedication": "St. Sebastian",
+        "seat": "Acme",
+        "address": [
+          "1396 Douglas Dr., Suite 22C, Traverse City, MI Traverse City, MI 49696"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listing/409/st-sebastian-mission/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "chisholm.micah@gmail.com"
+        ],
+        "phones": [
+          "989-324-8773"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/409/st-sebastian-mission/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mi-ru-mid-america-rocor-atlantic-mine-sts-sergius-and-herman-of-valaam-monastery",
+        "parent": "ru-mid-america-rocor",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Sts. Sergius and Herman of Valaam Monastery",
+        "local": "Sts. Sergius and Herman of Valaam Monastery",
+        "dedication": "Sts. Sergius and Herman of Valaam",
+        "seat": "Atlantic Mine",
+        "address": [
+          "17745 Erickson Drive Atlantic Mine, MI 49905"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listing/405/sts-sergius-and-herman-of-valaam-monastery/",
+          "https://www.chicagodiocese.org/parishes",
+          "https://www.sshvm.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "monkalexei@icloud.com"
+        ],
+        "phones": [
+          "906-487-7013"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/405/sts-sergius-and-herman-of-valaam-monastery/"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.sshvm.org/"
+      },
+      {
+        "id": "us-mi-ru-mid-america-rocor-cadillac-joy-of-all-who-sorrow-mission",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "\"Joy of All Who Sorrow\" Mission",
+        "local": "\"Joy of All Who Sorrow\" Mission",
+        "dedication": "Joy of All Who Sorrow",
+        "seat": "Cadillac",
+        "address": [
+          "1023 First Ave. Cadillac, MI 49601"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listing/408/joy-of-all-who-sorrow-mission/"
+        ],
+      "checked": "2026-11-28",
+      "phones": [
+        "734-429-9024",
+        "734-649-5746"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/contact/379/archpriest-gregory-joyce/"
+      ],
+      "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mi-ru-mid-america-rocor-dexter-st-vladimir-orthodox-church",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Vladimir Orthodox Church",
+        "local": "St. Vladimir Orthodox Church",
+        "dedication": "St. Vladimir",
+        "seat": "Dexter",
+        "address": [
+          "9900 Jackson Road Dexter, MI 48130"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listing/402/st-vladimir-orthodox-church/",
+          "https://www.chicagodiocese.org/parishes"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "einfo@stvladimiraami.org"
+        ],
+        "phones": [
+          "734-475-4590",
+          "734-649-5746"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/402/st-vladimir-orthodox-church/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mi-ru-mid-america-rocor-ferndale-assumption-of-the-virgin-mary-russian-orthodox-cathedral",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Assumption of the Virgin Mary Russian Orthodox Cathedral",
+        "local": "Assumption of the Virgin Mary Russian Orthodox Cathedral",
+        "dedication": "Assumption of the Virgin Mary",
+        "seat": "Ferndale",
+        "address": [
+          "2101 Livernois Street Ferndale, MI 48220-2719"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listing/403/assumption-of-the-virgin-mary-russian-orthodox-cathedral/",
+          "https://www.chicagodiocese.org/parishes",
+          "https://www.ourrussianchurch.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "info@ourrussianchurch.org"
+        ],
+        "phones": [
+          "248-547-5240",
+          "248-478-0270"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/403/assumption-of-the-virgin-mary-russian-orthodox-cathedral/"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.ourrussianchurch.org/"
+      },
+      {
+        "id": "us-mi-ru-mid-america-rocor-harper-woods-st-sabbas-russian-orthodox-stavropegial-monastery",
+        "parent": "ru-mid-america-rocor",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "St. Sabbas Russian Orthodox Stavropegial Monastery",
+        "local": "St. Sabbas Russian Orthodox Stavropegial Monastery",
+        "dedication": "St. Sabbas",
+        "seat": "Harper Woods",
+        "address": [
+          "18745 Old Homestead Dr. Harper Woods, MI 48225"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listing/407/st-sabbas-russian-orthodox-stavropegial-monastery/",
+          "https://www.stsabbas.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "stsabbasorthodoxmonastery@gmail.com"
+        ],
+        "phones": [
+          "313-521-5256"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/407/st-sabbas-russian-orthodox-stavropegial-monastery/"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.stsabbas.org/"
+      },
+      {
+        "id": "us-mi-ru-mid-america-rocor-ishpeming-st-jacob-of-alaska-mission",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Jacob of Alaska Mission",
+        "local": "St. Jacob of Alaska Mission",
+        "dedication": "St. Jacob of Alaska",
+        "seat": "Ishpeming",
+        "address": [
+          "700 E. North Street, Ishpeming, MI 49849 Ishpeming, MI 49489"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listing/410/st-jacob-of-alaska-mission/",
+          "https://www.chicagodiocese.org/parishes",
+          "https://www.marquetteorthodox.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "ogrisha@stvladimiraami.org",
+          "fr.jesse@marquetteorthodox.org"
+        ],
+        "phones": [
+          "734-649-5746"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/410/st-jacob-of-alaska-mission/",
+          "https://www.marquetteorthodox.org/"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.marquetteorthodox.org/"
+      },
+      {
+        "id": "us-mi-ru-mid-america-rocor-lake-odessa-st-herman-of-alaska-orthodox-church",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Herman of Alaska Orthodox Church",
+        "local": "St. Herman of Alaska Orthodox Church",
+        "dedication": "St. Herman of Alaska",
+        "seat": "Lake Odessa",
+        "address": [
+          "216 Maple St. Lake Odessa/Woodbury, MI 48849"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listing/401/st-herman-of-alaska-orthodox-church/",
+          "https://www.chicagodiocese.org/parishes",
+          "https://www.stherman.net/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "villagepriest@gmail.com"
+        ],
+        "phones": [
+          "616-374-8596"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/401/st-herman-of-alaska-orthodox-church/"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.stherman.net/"
+      },
+      {
+        "id": "us-mi-ru-mid-america-rocor-lansing-st-seraphim-of-sarov-mission",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Seraphim of Sarov Mission",
+        "local": "St. Seraphim of Sarov Mission",
+        "dedication": "St. Seraphim of Sarov",
+        "seat": "Lansing",
+        "address": [
+          "2627 N.East St. Lansing, MI 48906"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listing/404/st-seraphim-of-sarov-mission/",
+          "https://www.chicagodiocese.org/parishes",
+          "https://www.stseraphimmichigan.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "stseraphim@stseraphimmichigan.org"
+        ],
+        "phones": [
+          "517-351-4391"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/404/st-seraphim-of-sarov-mission/"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.stseraphimmichigan.org/"
+      },
+      {
+        "id": "us-mi-ru-mid-america-rocor-livonia-christ-the-saviour-western-rite-orthodox-church",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Christ the Saviour Western-Rite Orthodox Church",
+        "local": "Christ the Saviour Western-Rite Orthodox Church",
+        "dedication": "Christ the Saviour",
+        "seat": "Livonia",
+        "address": [
+          "29125 Six Mile Rd. Livonia, MI 48152"
+        ],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listing/406/christ-the-saviour-western-rite-stavropegial-orthodox-church/",
+          "https://www.chicagodiocese.org/parishes",
+          "https://www.westernriteorthodox.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr.patrickjames@gmail.com"
+        ],
+        "phones": [
+          "313-515-4000"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/406/christ-the-saviour-western-rite-stavropegial-orthodox-church/"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.westernriteorthodox.org/"
+      },
+      {
+        "id": "us-mi-ru-mid-america-rocor-st-ignace-st-ambrose-mission",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St Ambrose Mission",
+        "local": "St Ambrose Mission",
+        "dedication": "St Ambrose",
+        "seat": "St Ignace",
+        "address": [
+          "615 US-2, St Ignace, MI 49781"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.chicagodiocese.org/parishes"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "info@stambroseorthodox.org"
+        ],
+        "phones": [
+          "906-298-2806"
+        ],
+        "contact_sources": [
+          "https://www.chicagodiocese.org/parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "serbian-midwestern": [
+      {
+        "id": "us-in-serbian-midwestern-east-chicago-st-george-serbian-orthodox-church",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St George Serbian Orthodox Church",
+        "local": "St George Serbian Orthodox Church",
+        "dedication": "St George",
+        "seat": "East Chicago",
+        "address": [
+          "4021 Elm Street, East Chicago, IN 46312"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fraleksandar@sbcglobal.net"
+        ],
+        "phones": [
+          "219-397-0240"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-in-serbian-midwestern-indianapolis-st-nicholas-serbian-orthodox-church",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St Nicholas Serbian Orthodox Church",
+        "local": "St Nicholas Serbian Orthodox Church",
+        "dedication": "St Nicholas",
+        "seat": "Indianapolis",
+        "address": [
+          "7855 Marsh Road, Indianapolis, IN 46278"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr.dragan@st-nicholas-indy.org"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-in-serbian-midwestern-merrillville-st-elijah-serbian-orthodox-cathedral",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St Elijah Serbian Orthodox Cathedral",
+        "local": "St Elijah Serbian Orthodox Cathedral",
+        "dedication": "St Elijah",
+        "seat": "Merrillville",
+        "address": [
+          "8700 Taft Street, Merrillville, IN 46410"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "aconovakovic@yahoo.com"
+        ],
+        "phones": [
+          "219-736-7727"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-in-serbian-midwestern-merrillville-st-sava-serbian-orthodox-church",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St Sava Serbian Orthodox Church",
+        "local": "St Sava Serbian Orthodox Church",
+        "dedication": "St Sava",
+        "seat": "Merrillville",
+        "address": [
+          "9191 Mississippi Street, Merrillville, IN 46410"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "otacmarko@aol.com"
+        ],
+        "phones": [
+          "219-736-9191"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-in-serbian-midwestern-new-carlisle-the-nativity-of-the-mother-of-god-serbian-orthodox-monastery",
+        "parent": "serbian-midwestern",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "The Nativity Of The Mother Of God Serbian Orthodox Monastery",
+        "local": "The Nativity Of The Mother Of God Serbian Orthodox Monastery",
+        "dedication": "The Nativity Of The Mother Of God",
+        "seat": "New Carlisle",
+        "address": [
+          "32787 Early Road, New Carlisle, IN 46552"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "574-654-7994"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-in-serbian-midwestern-schererville-st-george-serbian-orthodox-church",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St George Serbian Orthodox Church",
+        "local": "St George Serbian Orthodox Church",
+        "dedication": "St George",
+        "seat": "Schererville",
+        "address": [
+          "905 East Joliet Street, Schererville, IN 46375"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://stgeorgesoc.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frradovan@gmail.com"
+        ],
+        "phones": [
+          "219-322-3355"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://stgeorgesoc.org/"
+      },
+      {
+        "id": "us-in-serbian-midwestern-south-bend-sts-peter-and-paul-serbian-orthodox-church",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Sts Peter And Paul Serbian Orthodox Church",
+        "local": "Sts Peter And Paul Serbian Orthodox Church",
+        "dedication": "Sts Peter And Paul",
+        "seat": "South Bend",
+        "address": [
+          "59250 Keria Trail, South Bend, IN 46614"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr.vladimir33@gmail.com"
+        ],
+        "phones": [
+          "574-291-9314"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mi-serbian-midwestern-charlevoix-st-sebastian-of-jackson",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Sebastian of Jackson",
+        "local": "St. Sebastian of Jackson",
+        "dedication": "St. Sebastian of Jackson",
+        "seat": "Charlevoix",
+        "address": [
+          "Charlevoix, MI"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "symeonnt@yahoo.com"
+        ],
+        "phones": [
+          "231-622-2339"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mi-serbian-midwestern-china-st-prokopije",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Prokopije",
+        "local": "St. Prokopije",
+        "dedication": "St. Prokopije",
+        "seat": "China",
+        "address": [
+          "6905 Springborn Ave, China, MI 48054"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "r.ninkovic@aol.com"
+        ],
+        "phones": [
+          "586-588-1111"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mi-serbian-midwestern-detroit-st-lazarus-serbian-orthodox-cathedral-ravanica",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "ST LAZARUS SERBIAN ORTHODOX CATHEDRAL \"Ravanica\"",
+        "local": "ST LAZARUS SERBIAN ORTHODOX CATHEDRAL \"Ravanica\"",
+        "dedication": "ST LAZARUS \"Ravanica",
+        "seat": "Detroit",
+        "address": [
+          "4575 Easter Outer Drive, Detroit, MI 48234"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.ravanica.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frzivan@ravanica.com",
+          "info@ravanica.org"
+        ],
+        "phones": [
+          "313-893-6025"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.ravanica.org/",
+          "https://www.ravanica.org/about-us/the-churchs-history"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.ravanica.org/"
+      },
+      {
+        "id": "us-mi-serbian-midwestern-ecorse-holy-ascension-serbian-orthodox-church",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Ascension Serbian Orthodox Church",
+        "local": "Holy Ascension Serbian Orthodox Church",
+        "dedication": "Holy Ascension",
+        "seat": "Ecorse",
+        "address": [
+          "4337 W Jefferson Avenue, Ecorse, MI 48229"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "313-388-0386"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mi-serbian-midwestern-monroe-st-george-serbian-orthodox-church",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St George Serbian Orthodox Church",
+        "local": "St George Serbian Orthodox Church",
+        "dedication": "St George",
+        "seat": "Monroe",
+        "address": [
+          "2330 North Monroe Street, Monroe, MI 48161"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frrade@stgeorgemonroe.org"
+        ],
+        "phones": [
+          "734-242-3992"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mi-serbian-midwestern-troy-st-petka-serbian-orthodox-church",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St Petka Serbian Orthodox Church",
+        "local": "St Petka Serbian Orthodox Church",
+        "dedication": "St Petka",
+        "seat": "Troy",
+        "address": [
+          "1755 E Wattles Rd, Troy, MI 48085"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.saintpetka.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "248-528-9971"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.saintpetka.org/"
+      },
+      {
+        "id": "us-mi-serbian-midwestern-warren-st-stefan-of-decani-serbian-orthodox-church",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St Stefan Of Decani Serbian Orthodox Church",
+        "local": "St Stefan Of Decani Serbian Orthodox Church",
+        "dedication": "St Stefan Of Decani",
+        "seat": "Warren",
+        "address": [
+          "14235 E 11 Mile Rd, Warren, MI 48088"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "586-773-1940"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ukraine-ocu": [
+      {
+        "id": "us-mi-ukraine-ocu-detroit-st-andrew-ukrainian-orthodox-cathedral",
+        "parent": "ukraine-ocu",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. Andrew Ukrainian Orthodox Cathedral",
+        "local": "St. Andrew Ukrainian Orthodox Cathedral",
+        "dedication": "St. Andrew",
+        "seat": "Detroit",
+        "address": [
+          "5130 Prescott Avenue, Detroit, MI 48212"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.ocuusa.com/parishes"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "248-293-0702"
+        ],
+        "contact_sources": [
+          "https://www.ocuusa.com/parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mi-ukraine-ocu-detroit-ukrainian-orthodox-church-of-the-holy-myrrh-bearers",
+        "parent": "ukraine-ocu",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Ukrainian Orthodox Church of the Holy Myrrh-Bearers",
+        "local": "Ukrainian Orthodox Church of the Holy Myrrh-Bearers",
+        "dedication": "of the Holy Myrrh-Bearers",
+        "seat": "Detroit",
+        "address": [
+          "Detroit, MI"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.ocuusa.com/parishes"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "248-990-4075",
+          "313-414-5204"
+        ],
+        "contact_sources": [
+          "https://www.ocuusa.com/parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "uoc-usa": [
+      {
+        "id": "us-in-uoc-usa-goshen-holy-trinity-parish",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Parish",
+        "local": "Holy Trinity Parish",
+        "dedication": "Holy Trinity",
+        "seat": "Goshen",
+        "address": [
+          "61314 Country Rd 21, Goshen, IN 46528"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes",
+          "https://holytrinity.unmercenary.com/"
+        ],
+        "checked": "2026-11-28",
+      "emails": [
+        "drstickel@comcast.net"
+      ],
+      "contact_sources": [
+        "https://holytrinity.unmercenary.com/clergy.html"
+      ],
+      "contact_checked": "2026-11-28",
+        "site": "https://holytrinity.unmercenary.com/"
+      },
+      {
+        "id": "us-in-uoc-usa-hammond-st-michael-pro-cathedral",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. Michael Pro Cathedral",
+        "local": "St. Michael Pro Cathedral",
+        "dedication": "St. Michael",
+        "seat": "Hammond",
+        "address": [
+          "7047 Columbia Ave, Hammond, IN 46324"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "219-554-0989"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-in-uoc-usa-michigan-city-holy-trinity-parish",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Parish",
+        "local": "Holy Trinity Parish",
+        "dedication": "Holy Trinity",
+        "seat": "Michigan City",
+        "address": [
+          "7396 W. Johnson Rd, Michigan City, IN 46360"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "219-879-7575"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-mi-uoc-usa-southfield-st-mary-protectress-parish",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Mary Protectress Parish",
+        "local": "St. Mary Protectress Parish",
+        "dedication": "St. Mary Protectress",
+        "seat": "Southfield",
+        "address": [
+          "21931 Evergreen Rd, Southfield, MI 48075"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes",
+          "https://www.protectress.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "248-471-1755"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes",
+          "https://www.protectress.org/",
+          "https://www.protectress.org/about_us.html"
+        ],
+        "contact_checked": "2026-11-28",
+        "site": "https://www.protectress.org/",
+        "emails": [
+          "protectress.southfield@gmail.com"
+        ]
+      }
+    ]
+  }
+}

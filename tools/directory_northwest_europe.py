@@ -226,6 +226,7 @@ import directory_united_states_kansas
 import directory_united_states_california
 import directory_united_states_kentucky
 import directory_united_states_illinois
+import directory_united_states_indiana_michigan
 import directory_united_states_louisiana
 import directory_united_states_maryland
 import directory_united_states_mississippi
@@ -460,6 +461,7 @@ SOURCE_MODULES = (
     directory_united_states_california,
     directory_united_states_kentucky,
     directory_united_states_illinois,
+    directory_united_states_indiana_michigan,
     directory_united_states_louisiana,
     directory_united_states_maryland,
     directory_united_states_mississippi,
@@ -642,9 +644,9 @@ def build():
         else:
             payload["countries"] = scope
     row_count = sum(len(p["rows"]) for p in payloads.values())
-    if len(payloads) != 473 or row_count != 38090:
+    if len(payloads) != 473 or row_count != 38221:
         raise ValueError(
-            "combined country branches must publish 473 parents and 38090 "
+            "combined country branches must publish 473 parents and 38221 "
             "rows, got %d parents and %d rows" %
             (len(payloads), row_count))
     return dict(sorted(payloads.items()))
