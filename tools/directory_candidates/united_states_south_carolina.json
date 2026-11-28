@@ -1,0 +1,232 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "SC",
+  "checked": "2026-11-28",
+  "scope": "Current canonical Orthodox worship bodies in South Carolina",
+  "published_summary": {
+    "oca-south": 7,
+    "ep-atlanta": 7,
+    "antiochian-na": 4,
+    "ru-eastern-america-rocor": 2,
+    "romanian-americas": 2,
+    "worship_bodies": 22
+  },
+  "type_summary": {
+    "Church": 16,
+    "Mission": 4,
+    "Cathedral": 1,
+    "Monastery": 1
+  },
+  "contact_summary": {
+    "with_body_site": 20,
+    "with_email": 18,
+    "with_phone": 21,
+    "with_any_contact": 22
+  },
+  "assembly_comparison": {
+    "dated_listings": 17,
+    "current_matches": 17,
+    "held_stale_or_unconfirmed": 0,
+    "current_bodies_omitted": 5
+  },
+  "assembly_by_jurisdiction": [
+    {
+      "parent": "oca-south",
+      "dated_listings": 7,
+      "current_matches": 7,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 0
+    },
+    {
+      "parent": "ep-atlanta",
+      "dated_listings": 5,
+      "current_matches": 5,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 2
+    },
+    {
+      "parent": "antiochian-na",
+      "dated_listings": 3,
+      "current_matches": 3,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 1
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "dated_listings": 2,
+      "current_matches": 2,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 0
+    },
+    {
+      "parent": "romanian-americas",
+      "dated_listings": 0,
+      "current_matches": 0,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 2
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-south",
+      "current_count": 7,
+      "result": "The current OCA South Carolina roster names seven bodies, all of which are published under the Diocese of the South.",
+      "sources": [
+        "https://www.oca.org/parishes/state/SC"
+      ]
+    },
+    {
+      "parent": "ep-atlanta",
+      "current_count": 7,
+      "result": "The current GOARCH South Carolina roster names seven bodies in the Metropolis of Atlanta, all of which are published.",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=47"
+      ]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 4,
+      "result": "The current Antiochian directory names four South Carolina churches, all of which are published.",
+      "sources": [
+        "https://www.antiochian.us/parishes"
+      ]
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "current_count": 2,
+      "result": "The current ROCOR Eastern American Diocese directory names two South Carolina churches, both of which are published.",
+      "sources": [
+        "https://eadiocese.org/churches?ds_state=SC"
+      ]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 2,
+      "result": "The current Romanian Orthodox Metropolia of the Americas directory names one church in Columbia and one mission in Easley, both of which are published.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory",
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory/1729-saint-luke-the-evangelist-romanian-orthodox-church",
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory/892-st-gregory-the-theologian-mission-greenville-sc"
+      ]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 0,
+      "result": "The current ACROD South Carolina search returns no body.",
+      "sources": [
+        "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=SC&deanery=&searchType=parish"
+      ]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 0,
+      "result": "The current Serbian parish directory names no body in South Carolina.",
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=state"
+      ]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 0,
+      "result": "The current UOCUSA directory names no body in South Carolina.",
+      "sources": [
+        "https://uocofusa.org/directories_parishes"
+      ]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 0,
+      "result": "The current Moscow Patriarchal Parishes roster names no body in South Carolina.",
+      "sources": [
+        "https://mospatusa.com/parishdirectory.html"
+      ]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 0,
+      "result": "The current Bulgarian Patriarchate diocesan roster names no body in South Carolina.",
+      "sources": [
+        "https://www.bulgariandiocese.org/parishdirectory"
+      ]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 0,
+      "result": "The current Macedonian American and Canadian diocesan list names no body in South Carolina.",
+      "sources": [
+        "https://www.m-p-c.org/?page_id=164"
+      ]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "result": "The current Georgian North American parish list names no body in South Carolina.",
+      "sources": [
+        "https://www.eklesia.us/georgian-orthodox-churches/"
+      ]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 0,
+      "result": "The current Orthodox Church of Ukraine diaspora parish list names no body in South Carolina.",
+      "sources": [
+        "https://uockp.net/parishes"
+      ]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "result": "The current Albanian Orthodox Diocese of the Americas directory names no body in South Carolina.",
+      "sources": [
+        "https://albanianarchdiocese.org/parishes"
+      ]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 0,
+      "result": "The current GOARCH South Carolina roster and Vicariate description name no separate Palestinian or Jordanian Vicariate body in South Carolina.",
+      "sources": [
+        "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities",
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=47"
+      ]
+    }
+  ],
+  "candidates": [],
+  "decisions": [
+    {
+      "scope": "St. James current address",
+      "result": "The current OCA roster places St. James Mission at 9 Tekoa Lane. The dated Assembly listing at 1014 Charles Street is retained only as historical discovery evidence and does not control publication.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-so-beasjm",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=47"
+      ]
+    },
+    {
+      "scope": "Christ the Saviour site",
+      "result": "The current Antiochian directory confirms Christ the Saviour Church. Its older body domain does not answer over HTTPS, so the church is published without a body-site URL and with its current roster phone.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=47"
+      ]
+    },
+    {
+      "scope": "ROCOR Summerville site",
+      "result": "The current ROCOR roster confirms Sts. Cyril and Methodius Church. The former dot-com body URL now resolves only through the current dot-org site, so the answering HTTPS dot-org address is published.",
+      "sources": [
+        "https://eadiocese.org/churches?ds_state=SC",
+        "https://eadiocese.org/parishes.html?type=details&id=58",
+        "https://orthodoxsummerville.org/"
+      ]
+    },
+    {
+      "scope": "Body-owned sites and public contacts",
+      "result": "Only body-owned sites that answered over HTTPS are published. Public body and roster contacts are retained, including clergy-linked contacts, without storing current personnel names.",
+      "sources": [
+        "https://www.oca.org/parishes/state/SC",
+        "https://eadiocese.org/churches?ds_state=SC",
+        "https://www.antiochian.us/parishes"
+      ]
+    }
+  ]
+}
