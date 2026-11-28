@@ -1,0 +1,440 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "MO",
+  "checked": "2026-11-28",
+  "scope": "Current canonical Orthodox worship bodies in Missouri",
+  "published_summary": {
+    "oca-midwest": 7,
+    "oca-romanian": 1,
+    "ep-denver": 1,
+    "ep-chicago": 3,
+    "antiochian-na": 4,
+    "serbian-midwestern": 6,
+    "ru-mid-america-rocor": 4,
+    "worship_bodies": 26
+  },
+  "type_summary": {
+    "Church": 14,
+    "Mission": 4,
+    "Chapel": 1,
+    "Monastery": 2,
+    "Convent": 1,
+    "Skete": 1,
+    "Sisterhood": 1,
+    "Church and Monastery": 1,
+    "Mission Church": 1
+  },
+  "contact_summary": {
+    "with_body_site": 22,
+    "with_email": 23,
+    "with_phone": 24,
+    "with_any_contact": 26
+  },
+  "held_summary": {
+    "held_bodies": 3,
+    "inactive_or_closed": 2,
+    "excluded_noncanonical": 0
+  },
+  "assembly_comparison": {
+    "dated_listings": 15,
+    "current_matches": 15,
+    "held_stale_or_unconfirmed": 0,
+    "current_bodies_omitted": 11,
+    "sources": [
+      "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=30"
+    ]
+  },
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-midwest",
+      "current_count": 7,
+      "published_count": 7,
+      "result": "Seven current Diocese of the Midwest bodies on the current OCA Missouri roster.",
+      "sources": ["https://www.oca.org/parishes/state/MO"]
+    },
+    {
+      "parent": "oca-romanian",
+      "current_count": 1,
+      "published_count": 1,
+      "result": "One current Romanian Episcopate parish on the current OCA and Episcopate rosters.",
+      "sources": [
+        "https://www.oca.org/parishes/state/MO",
+        "https://roea.org/parish-directory/"
+      ]
+    },
+    {
+      "parent": "ep-denver",
+      "current_count": 1,
+      "published_count": 1,
+      "result": "One current Metropolis of Denver parish in Missouri.",
+      "sources": ["https://www.denver.goarch.org/missouri-parish"]
+    },
+    {
+      "parent": "ep-chicago",
+      "current_count": 3,
+      "published_count": 3,
+      "result": "Three current Metropolis of Chicago parishes in Missouri.",
+      "sources": ["https://chicago.goarch.org/parish-directory/"]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 4,
+      "published_count": 4,
+      "result": "Four current Antiochian bodies. The current archdiocesan roster confirms three, and the diocesan missions report plus current body site confirm Sts. Peter and Paul.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://antiochianprodsa.blob.core.windows.net/websiteattachments/2025%20Diocesan%20Reports.pdf",
+        "https://orthodoxscc.org/"
+      ]
+    },
+    {
+      "parent": "serbian-midwestern",
+      "current_count": 6,
+      "published_count": 6,
+      "result": "Two current parishes, one convent connected to the Kansas City parish, and three distinct current Weatherby monastic bodies.",
+      "sources": [
+        "https://newgracanica.org/parishes/",
+        "https://newgracanica.org/monasteries/"
+      ]
+    },
+    {
+      "parent": "ru-mid-america-rocor",
+      "current_count": 4,
+      "published_count": 4,
+      "result": "Four current diocesan bodies after reconciling the new parish table, the all-parish directory, and the current clergy roster.",
+      "sources": [
+        "https://www.chicagodiocese.org/parishes",
+        "https://www.chicagodiocese.org/directory.html",
+        "https://www.chicagodiocese.org/clergy"
+      ]
+    },
+    {
+      "parent": "oca-south",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Missouri body assigned to the Diocese of the South on the current OCA state roster.",
+      "sources": ["https://www.oca.org/parishes/state/MO"]
+    },
+    {
+      "parent": "ep-atlanta",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Missouri body assigned to the Metropolis of Atlanta on the current national Greek roster.",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=30"
+      ]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Missouri body on the current diocesan roster.",
+      "sources": ["https://www.acrod.org/directories/search/parishes"]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Missouri body on the current Eastern American Diocese roster.",
+      "sources": ["https://www.easterndiocese.org/parishlistings"]
+    },
+    {
+      "parent": "serbian-western",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Missouri body on the current Western American Diocese roster.",
+      "sources": ["https://serborth.org/parishes?sortby=jurisdiction"]
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Missouri body assigned to the Eastern American Diocese on its current roster.",
+      "sources": ["https://eadiocese.org/churches?ds_state=MO"]
+    },
+    {
+      "parent": "ru-western-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Missouri body assigned to the Western American Diocese on its current roster.",
+      "sources": ["https://directory.synod.com/churches"]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Missouri body on the current UOC of the USA roster.",
+      "sources": ["https://uocofusa.org/directories_parishes"]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Missouri body on the current Patriarchal Parishes roster.",
+      "sources": ["https://mospatusa.com/parishdirectory.html"]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Missouri body on the current Romanian Metropolia roster. The Saint Louis Romanian parish belongs to the OCA Romanian Episcopate.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory",
+        "https://roea.org/parish-directory/"
+      ]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Missouri body on the current Bulgarian Diocese roster.",
+      "sources": ["https://www.bulgariandiocese.org/parishdirectory"]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Missouri body on the current Macedonian Diocese roster.",
+      "sources": ["https://www.m-p-c.org/?page_id=164"]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Missouri body on the current Georgian Diocese roster.",
+      "sources": ["https://www.eklesia.us/georgian-orthodox-churches/"]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Missouri body on the current OCU roster.",
+      "sources": ["https://uockp.net/parishes"]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Missouri body on the current Albanian Archdiocese roster.",
+      "sources": ["https://albanianarchdiocese.org/parishes"]
+    },
+    {
+      "parent": "ep-slavic-vicariate",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Missouri body on the current Slavic Vicariate roster.",
+      "sources": ["https://www.goarch.org/-/vicariate-slavic-tradition"]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Missouri body on the current Palestinian-Jordanian Vicariate roster.",
+      "sources": [
+        "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities"
+      ]
+    },
+    {
+      "parent": "ep-mon-st-irene",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Missouri dependency on the current monastery roster.",
+      "sources": [
+        "https://www.stirene.org/dependencies---iotaepsilonrho940-muepsilontau972chiiotaalpha.html"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "mo-poplar-bluff-antiochian-outreach",
+      "name": "Poplar Bluff Orthodox outreach chapel",
+      "seat": "Poplar Bluff",
+      "status": "hold",
+      "reason": "The current Antiochian diocesan report and parent parish confirm an active daughter outreach with a dedicated chapel and weekly Reader services. No current first-party source publishes the chapel address. A third-party map result supplies an address, but it is held until the parent parish or diocese confirms it.",
+      "sources": [
+        "https://antiochianprodsa.blob.core.windows.net/websiteattachments/2025%20Diocesan%20Reports.pdf",
+        "https://www.orthodox-cape.org/lay-leadership/pages/readers-service--65"
+      ]
+    },
+    {
+      "candidate_id": "mo-greenfield-saint-pachomius-monastery",
+      "name": "St. Pachomius Serbian Orthodox Monastery",
+      "seat": "Greenfield",
+      "status": "hold",
+      "reason": "Historical and commercial directory results identify this monastery, but it is absent from the current diocesan monastery roster and no current competent first-party source confirms an active worship body.",
+      "sources": [
+        "https://newgracanica.org/monasteries/",
+        "https://www.faithstreet.com/church/st-pachomious-serbian-orthodox-monastery-greenfield-mo"
+      ]
+    },
+    {
+      "candidate_id": "mo-saint-louis-serbian-saint-john-theologian",
+      "name": "St. John the Theologian Serbian Orthodox Church",
+      "seat": "Saint Louis",
+      "status": "hold",
+      "reason": "Historical directory results identify this former Saint Louis parish, but the current diocesan parish roster lists only Holy Trinity in Saint Louis and no current competent first-party source confirms an active body.",
+      "sources": [
+        "https://newgracanica.org/parishes/",
+        "https://www.unitedstateschurches.com/missouri/saint-john-the-theologian-serbian-orthodox-church-st-louis/243807/amp"
+      ]
+    }
+  ],
+  "reconciliations": [
+    {
+      "row_id": "us-mo-oca-joplin-joy-all-who-sorrow",
+      "decision": "Publish the current body address at 1218 E 32nd Street. The dated Assembly listing carries the former Saginaw Road address.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-mw-jopjas",
+        "https://joyofallwhosorrowjoplin.org/"
+      ]
+    },
+    {
+      "row_id": "us-mo-oca-kansas-city-saint-maria-paris",
+      "decision": "Publish the chapel as a distinct worship body inside Reconciliation Services at the current fifth-floor address.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-mw-kscsmp",
+        "https://www.rs3101.org/chapel"
+      ]
+    },
+    {
+      "row_id": "us-mo-oca-niangua-holy-resurrection-monastery",
+      "decision": "Publish the current Niangua monastery and omit a service schedule because the monastery says no Divine Liturgy is presently scheduled and asks visitors to contact it before coming.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-mw-nnghrm",
+        "https://holyresurrectionmonastery.org/"
+      ]
+    },
+    {
+      "row_id": "us-mo-oca-saint-james-annunciation",
+      "decision": "Publish the current parish name and current Saint James church address following its formal 2025 establishment under that name.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-mw-rolavm",
+        "https://www.oca.org/files/PDF/NEWS/2026/STAT700-November2025.pdf"
+      ]
+    },
+    {
+      "row_id": "us-mo-antiochian-hillsboro-christ-good-shepherd",
+      "decision": "Publish the current Hillsboro address and current HTTPS body site. The dated Assembly directory carries the former Saint Louis address.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.goodshepherdstlouis.org/"
+      ]
+    },
+    {
+      "row_id": "us-mo-antiochian-saint-peters-saints-peter-paul",
+      "decision": "Publish the mission at 7827 Mexico Road from the newest competent diocesan report. Its current body site remains active and publishes a 2026 calendar, but its older contact page still carries 221 Spencer Road.",
+      "sources": [
+        "https://antiochianprodsa.blob.core.windows.net/websiteattachments/2025%20Diocesan%20Reports.pdf",
+        "https://orthodoxscc.org/contact/",
+        "https://orthodoxscc.org/wp-content/uploads/2025/12/2026-fasting-calendar.pdf"
+      ]
+    },
+    {
+      "row_id": "us-mo-antiochian-jackson-saint-john-theologian",
+      "decision": "Publish the current Jackson church as one body. Its active Poplar Bluff daughter outreach is held separately until a current first-party address is available.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://antiochianprodsa.blob.core.windows.net/websiteattachments/2025%20Diocesan%20Reports.pdf",
+        "https://orthodox-cape.org/"
+      ]
+    },
+    {
+      "row_id": "us-mo-serbian-kansas-city-saint-mary-egypt",
+      "decision": "Publish the current body address at 3745 Chestnut Avenue. The dated Assembly listing and diocesan office phone preserve its former Troost Avenue association.",
+      "sources": [
+        "https://newgracanica.org/parishes/",
+        "https://stmaryofegypt.net/"
+      ]
+    },
+    {
+      "row_id": "us-mo-serbian-weatherby-holy-archangel-michael-skete",
+      "decision": "Publish Holy Archangel Michael and All Angels Skete, St. Xenia Sisterhood, and Protection of the Mother of God Monastery as three distinct current monastic bodies at the two adjacent Weatherby addresses.",
+      "sources": [
+        "https://newgracanica.org/monasteries/",
+        "https://www.saintnicholasburton.org/files/Sept-2025.pdf"
+      ]
+    },
+    {
+      "row_id": "us-mo-serbian-weatherby-saint-xenia-sisterhood",
+      "decision": "Publish the current Weatherby physical address from the diocesan roster. The central Serbian listing supplies a Greenfield mailing address and current email, not a separate worship body.",
+      "sources": [
+        "https://newgracanica.org/monasteries/",
+        "https://www.serborth.org/parishes?id=271&type=details",
+        "https://www.saintnicholasburton.org/files/Sept-2025.pdf"
+      ]
+    },
+    {
+      "row_id": "us-mo-rocor-house-springs-saint-john-holy-archangels",
+      "decision": "Publish the combined current diocesan identity, St. John Chrysostom Church and Holy Archangels Monastery, as one body. The older all-parish directory shortens the name and describes a cemetery and funeral chapel at the same address.",
+      "sources": [
+        "https://www.chicagodiocese.org/parishes?id=361&type=details",
+        "https://www.chicagodiocese.org/directory.html"
+      ]
+    },
+    {
+      "row_id": "us-mo-rocor-columbia-saint-mary-egypt",
+      "decision": "Publish the current diocesan mission address and current mission-warden phone. The dated Assembly listing supplies an older telephone number.",
+      "sources": [
+        "https://www.chicagodiocese.org/parishes",
+        "https://www.chicagodiocese.org/directory.html"
+      ]
+    },
+    {
+      "row_id": "us-mo-rocor-saint-charles-saint-genevieve",
+      "decision": "Publish the Saint Charles church because the current diocesan all-parish directory and current clergy roster both confirm it, even though the newer parish table omits it.",
+      "sources": [
+        "https://www.chicagodiocese.org/directory.html",
+        "https://www.chicagodiocese.org/clergy",
+        "https://www.netministries.org/churches/stgen33"
+      ]
+    }
+  ],
+  "contact_exclusions": [
+    {
+      "row_id": "us-mo-oca-niangua-holy-resurrection-monastery",
+      "value": "732-458-9032",
+      "reason": "This former New Jersey telephone remains only in commented page markup. The current monastery and OCA pages agree on the Missouri number.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-mw-nnghrm",
+        "https://holyresurrectionmonastery.org/"
+      ]
+    },
+    {
+      "row_id": "us-mo-oca-romanian-saint-louis-saint-thomas",
+      "values": ["773-736-1153", "cipurs@yahoo.com"],
+      "reason": "The telephone belongs to a Chicago parish shown through a clergy relationship, and the encoded Yahoo address is obsolete. Neither is a current Saint Louis body contact; current body, OCA, and Episcopate contacts control.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-ro-stlsta",
+        "https://www.stthomasstl.org/",
+        "https://roea.org/parish-directory/"
+      ]
+    },
+    {
+      "row_id": "us-mo-serbian-weatherby-saint-xenia-sisterhood",
+      "value": "816-561-497",
+      "reason": "The central roster telephone contains only nine digits. The current diocesan monastery roster supplies the complete shared Weatherby office number.",
+      "sources": [
+        "https://www.serborth.org/parishes?id=271&type=details",
+        "https://newgracanica.org/monasteries/"
+      ]
+    }
+  ],
+  "site_exclusions": [
+    {
+      "row_id": "us-mo-oca-kansas-city-saint-maria-paris",
+      "value": "https://www.rs3101.org/mothermaria",
+      "reason": "The OCA state roster link redirects to a host with an invalid certificate. The current chapel page supplies the reader-facing HTTPS body site.",
+      "sources": [
+        "https://www.oca.org/parishes/state/MO",
+        "https://www.rs3101.org/chapel"
+      ]
+    },
+    {
+      "row_id": "us-mo-serbian-weatherby-holy-archangel-michael-skete",
+      "value": "http://www.archangelmichael.org",
+      "reason": "The current diocesan roster links only an HTTP body site. The directory publishes the competent diocesan source but does not place an insecure URL in the HTTPS-only body-site field.",
+      "sources": ["https://newgracanica.org/monasteries/"]
+    }
+  ]
+}

@@ -1,0 +1,520 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "KS",
+  "checked": "2026-11-28",
+  "rows_by_parent": {
+    "oca-midwest": [
+      {
+        "id": "us-ks-oca-lawrence-saint-nicholas-myra",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Nicholas of Myra Mission",
+        "local": "Saint Nicholas Orthodox Church",
+        "dedication": "St. Nicholas of Myra",
+        "seat": "Lawrence",
+        "address": ["1235 Iowa St, Lawrence, KS 66044"],
+        "country": "US",
+        "site": "https://www.saintnicholaschurch.net/",
+        "services": [
+          "Wednesday 6:00 PM: Akathist.",
+          "Saturday 5:00 PM: Great Vespers and Confessions.",
+          "Sunday 9:10 AM: Hours.",
+          "Sunday 9:30 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.oca.org/parishes/state/KS",
+          "https://www.oca.org/parishes/oca-mw-lawssc",
+          "https://www.saintnicholaschurch.net/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["saintnicholas.lawrence@gmail.com", "michaelmedis@gmail.com"],
+        "phones": ["913-825-2544"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-lawssc",
+          "https://www.saintnicholaschurch.net/contact"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ks-oca-overland-park-holy-trinity",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Orthodox Church",
+        "dedication": "Holy Trinity",
+        "seat": "Overland Park",
+        "address": ["11901 Pflumm Rd, Overland Park, KS 66213"],
+        "country": "US",
+        "site": "https://holy-trinity-church.org/",
+        "services": [
+          "Saturday 5:00 PM: Great Vespers and Confessions.",
+          "Sunday 8:30 AM: Matins.",
+          "Sunday 9:30 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.oca.org/parishes/state/KS",
+          "https://www.oca.org/parishes/OCA-MW-KKCSTL",
+          "https://holy-trinity-church.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "tsawchak33@gmail.com",
+          "sawchakj@gmail.com",
+          "frcgrowe@gmail.com",
+          "frjustin@rs3101.org",
+          "frdank@msn.com",
+          "josefklarr@gmail.com"
+        ],
+        "phones": [
+          "913-681-6948",
+          "913-209-2197",
+          "913-209-2594",
+          "913-231-9731",
+          "816-716-8919",
+          "402-560-5352",
+          "314-665-5053",
+          "636-484-3715"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/OCA-MW-KKCSTL",
+          "https://www.oca.org/clergy/state/KS",
+          "https://holy-trinity-church.org/contact/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ep-denver": [
+      {
+        "id": "us-ks-goarch-overland-park-saint-dionysios",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Dionysios Church",
+        "local": "St. Dionysios Greek Orthodox Christian Church",
+        "dedication": "St. Dionysios of Zakynthos",
+        "seat": "Overland Park",
+        "address": ["8100 W 95th St, Overland Park, KS 66212"],
+        "country": "US",
+        "site": "https://stdionysios.org/",
+        "services": [
+          "Wednesday 6:00 PM: Paraklesis.",
+          "Saturday 5:00 PM: Great Vespers.",
+          "Sunday 8:15 AM: Orthros.",
+          "Sunday 9:30 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=21",
+          "https://www.denver.goarch.org/about/parishes",
+          "https://stdionysios.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "office@stdionysios.org",
+          "father@stdionysios.org",
+          "frphilotheos.op@icloud.com"
+        ],
+        "phones": ["913-341-7373"],
+        "contact_sources": [
+          "https://stdionysios.org/contact-us",
+          "https://stdionysios.org/clergy"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ks-goarch-wichita-holy-trinity",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Greek Orthodox Church",
+        "dedication": "Holy Trinity",
+        "seat": "Wichita",
+        "address": ["805 N Dellrose St, Wichita, KS 67208"],
+        "country": "US",
+        "site": "https://holytrinity.ks.goarch.org/",
+        "services": [
+          "Saturday 5:30 PM: Vespers.",
+          "Sunday 9:00 AM: Orthros.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=21",
+          "https://www.denver.goarch.org/about/parishes",
+          "https://holytrinity.ks.goarch.org/about_us/worship"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["holytrinitywichita@gmail.com", "frmarkcurtright@gmail.com"],
+        "phones": ["316-681-1165", "402-770-7520"],
+        "contact_sources": [
+          "https://holytrinity.ks.goarch.org/about_us/contact_us",
+          "https://holytrinity.ks.goarch.org/about_us/clergy"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "antiochian-na": [
+      {
+        "id": "us-ks-antiochian-kansas-city-saint-basil",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Basil Church",
+        "local": "St. Basil Antiochian Orthodox Church",
+        "dedication": "St. Basil the Great",
+        "seat": "Kansas City",
+        "address": ["9302 Riverview Ave, Kansas City, KS 66112"],
+        "country": "US",
+        "site": "https://stbasilkc.org/",
+        "services": [
+          "Wednesday 6:00 PM: Divine Liturgy.",
+          "Saturday 5:45 PM: Ninth Hour and Great Vespers.",
+          "Sunday 8:45 AM: Orthros.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stbasilkc.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["fr.elias@stbasilkc.org"],
+        "phones": ["913-663-2200"],
+        "contact_sources": ["https://stbasilkc.org/contact-us/"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ks-antiochian-topeka-saints-peter-paul",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "SS. Peter and Paul Church",
+        "local": "Saints Peter and Paul Antiochian Orthodox Christian Church",
+        "dedication": "SS. Peter and Paul",
+        "seat": "Topeka",
+        "address": ["3737 NW 35th St, Topeka, KS 66618"],
+        "country": "US",
+        "site": "https://www.peterandpaul.net/",
+        "services": [
+          "Sunday 9:00 AM: Orthros.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.peterandpaul.net/",
+          "https://www.peterandpaul.net/schedule.html"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frnmeyers@gmail.com"],
+        "phones": ["785-217-5457"],
+        "contact_sources": [
+          "https://www.peterandpaul.net/contact-us.html",
+          "https://orthodoxkansas.org/StMaryMagdalene_new.html"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ks-antiochian-manhattan-saint-mary-magdalene",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "St. Mary Magdalene Chapel",
+        "local": "St. Mary Magdalene Orthodox Christian Chapel",
+        "dedication": "St. Mary Magdalene",
+        "seat": "Manhattan",
+        "address": ["Trinity Presbyterian Church, Room 4, 1110 College Ave, Manhattan, KS 66502"],
+        "country": "US",
+        "site": "https://orthodoxkansas.org/StMaryMagdalene_new.html",
+        "services": [
+          "Saturday 5:00 PM: Reader's Great Vespers when scheduled.",
+          "Saturday 10:00 AM: Divine Liturgy on alternating weeks.",
+          "Sunday 9:00 AM: Orthros and Typica."
+        ],
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://orthodoxkansas.org/StMaryMagdalene_new.html",
+          "https://antiochianprodsa.blob.core.windows.net/websiteattachments/DOWAMACBDeaneries%202022.pdf"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frnmeyers@gmail.com"],
+        "phones": ["785-539-3440"],
+        "contact_sources": ["https://orthodoxkansas.org/StMaryMagdalene_new.html"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ks-antiochian-hillsboro-holy-transfiguration",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Transfiguration Church",
+        "local": "Holy Transfiguration Orthodox Christian Church",
+        "dedication": "Holy Transfiguration",
+        "seat": "Hillsboro",
+        "address": ["116 N Washington St, Hillsboro, KS 67063"],
+        "country": "US",
+        "site": "https://www.holytransfigurationhillsboro.com/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.holytransfigurationhillsboro.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["htoccks@gmail.com"],
+        "phones": ["620-947-4030"],
+        "contact_sources": ["https://www.holytransfigurationhillsboro.com/"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ks-antiochian-park-city-saint-michael",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Michael Church",
+        "local": "St. Michael the Archangel Orthodox Church",
+        "dedication": "St. Michael the Archangel",
+        "seat": "Park City",
+        "address": ["2710 E 61st St N, Park City, KS 67219"],
+        "country": "US",
+        "site": "https://www.saintmichaelorthodoxchurch.com/",
+        "services": [
+          "Wednesday 6:00 PM: Divine Liturgy.",
+          "Thursday 7:00 PM: Jesus Prayer.",
+          "Saturday 4:30 PM: Vespers.",
+          "Sunday 9:45 AM: Matins.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.saintmichaelorthodoxchurch.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["jflora@cox.net"],
+        "phones": ["316-648-4438"],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.saintmichaelorthodoxchurch.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ks-antiochian-salina-all-saints",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "All Saints Church",
+        "local": "All Saints Orthodox Christian Church",
+        "dedication": "All Saints",
+        "seat": "Salina",
+        "address": ["2818 Scanlan Ave, Salina, KS 67401"],
+        "country": "US",
+        "site": "https://salinaorthodox.com/",
+        "services": ["Sunday 10:00 AM: Divine Liturgy."],
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://salinaorthodox.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["salinaorthodox@gmail.com", "frchad1012@gmail.com"],
+        "phones": ["785-829-6768", "914-364-0219"],
+        "contact_sources": ["https://salinaorthodox.com/"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ks-antiochian-wichita-saint-george-cathedral",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. George Cathedral",
+        "local": "St. George Orthodox Christian Cathedral",
+        "dedication": "Great Martyr St. George",
+        "seat": "Wichita",
+        "address": ["7515 E 13th St N, Wichita, KS 67206"],
+        "country": "US",
+        "site": "https://www.stgeorgecathedral.net/",
+        "services": [
+          "Saturday 5:00 PM: Confessions.",
+          "Saturday 5:45 PM: Ninth Hour.",
+          "Saturday 6:00 PM: Great Vespers.",
+          "Sunday 8:45 AM: Orthros.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stgeorgecathedral.net/",
+          "https://www.stgeorgecathedral.net/visit-us"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["info@stgeorgecathedral.net", "vrev@stgeorgecathedral.net"],
+        "phones": ["316-636-4676"],
+        "contact_sources": ["https://www.stgeorgecathedral.net/visit-us"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ks-antiochian-wichita-saint-mary",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Mary Church",
+        "local": "St. Mary Orthodox Christian Church",
+        "dedication": "Nativity of the Theotokos",
+        "seat": "Wichita",
+        "address": ["344 S Martinson St, Wichita, KS 67213"],
+        "country": "US",
+        "site": "https://stmarywichita.org/",
+        "services": [
+          "Saturday 4:30 PM: Confessions.",
+          "Saturday 5:00 PM: Vespers.",
+          "Sunday 9:00 AM: Matins.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stmarywichita.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["office@stmarywichita.org", "fraaron@stmarywichita.org"],
+        "phones": ["316-264-1576", "316-204-6725"],
+        "contact_sources": [
+          "https://stmarywichita.org/contact/",
+          "https://stmarywichita.org/wp-content/uploads/2024/10/2024-Annual-Meeting-Report-Booklet.pdf"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ks-antiochian-garden-city-three-hierarchs",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Three Hierarchs Mission",
+        "local": "Three Hierarchs Antiochian Orthodox Christian Mission",
+        "dedication": "Three Holy Hierarchs",
+        "seat": "Garden City",
+        "address": ["2009 N Main St, Garden City, KS 67846"],
+        "country": "US",
+        "site": "https://www.orthodoxkansas.org/ThreeHierarchs.html",
+        "services": [
+          "Saturday 5:00 PM: Vespers.",
+          "Sunday 9:00 AM: Orthros.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.orthodoxkansas.org/ThreeHierarchs.html"
+        ],
+        "checked": "2026-11-28",
+        "phones": ["316-841-9575", "620-640-7953"],
+        "contact_sources": ["https://www.orthodoxkansas.org/ThreeHierarchs.html"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ks-antiochian-wichita-west-wichita-mission",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "West Wichita Orthodox Mission",
+        "local": "West Wichita Orthodox Mission",
+        "dedication": "West Wichita Orthodox Mission",
+        "seat": "Wichita",
+        "address": ["Good Shepherd Episcopal Church, 8021 W 21st St N, Wichita, KS"],
+        "country": "US",
+        "services": ["Monday 6:30 PM: Education and Little Compline."],
+        "sources": [
+          "https://stmarywichita.org/looking-ahead-at-st-mary-november-22-30/",
+          "https://stmarywichita.org/looking-ahead-at-st-mary-november-8-16/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["office@stmarywichita.org", "fraaron@stmarywichita.org"],
+        "phones": ["316-264-1576", "316-204-6725"],
+        "contact_sources": [
+          "https://stmarywichita.org/contact/",
+          "https://stmarywichita.org/looking-ahead-at-st-mary-november-22-30/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ru-mid-america-rocor": [
+      {
+        "id": "us-ks-rocor-merriam-saints-peter-fevronia",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Sts. Peter and Fevronia Church",
+        "local": "Sts. Peter and Fevronia Orthodox Church",
+        "dedication": "SS. Peter and Fevronia",
+        "seat": "Merriam",
+        "address": ["10024 W 49th St, Merriam, KS 66203"],
+        "country": "US",
+        "site": "https://www.stspeterandfevronia.org/",
+        "services": [
+          "Saturday 5:00 PM: Vigil and Confessions.",
+          "Sunday 9:00 AM: Hours and Divine Liturgy."
+        ],
+        "sources": [
+          "https://chicagodiocese.org/directory.html",
+          "https://www.stspeterandfevronia.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["stspeterandfevronia@gmail.com", "zrrose@bellsouth.net"],
+        "phones": ["913-421-9603", "678-549-9150"],
+        "contact_sources": [
+          "https://www.stspeterandfevronia.org/contacts.html",
+          "https://chicagodiocese.org/clergy"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "serbian-midwestern": [
+      {
+        "id": "us-ks-serbian-kansas-city-archangel-michael",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Archangel Michael Church",
+        "local": "St. Archangel Michael Serbian Orthodox Church",
+        "dedication": "St. Michael the Archangel",
+        "seat": "Kansas City",
+        "address": ["310 N 72nd St, Kansas City, KS 66112"],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?id=240&type=details",
+          "https://newgracanica.org/parishes/"
+        ],
+        "checked": "2026-11-28",
+        "phones": ["913-788-5845"],
+        "contact_sources": ["https://www.serborth.org/parishes?id=240&type=details"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-ks-serbian-lenexa-saint-george",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Serbian Orthodox Church",
+        "dedication": "Great Martyr St. George",
+        "seat": "Lenexa",
+        "address": ["11001 Greenwood St, Lenexa, KS 66215"],
+        "country": "US",
+        "site": "https://www.st-george-church.org/",
+        "services": [
+          "Saturday 5:00 PM: Vespers and Confession.",
+          "Sunday 9:40 AM: Third and Sixth Hours.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://newgracanica.org/parishes/",
+          "https://www.st-george-church.org/",
+          "https://st-george-church.org/calendar.html"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["revrplavsic@yahoo.com", "henre@sbcglobal.net"],
+        "phones": ["913-469-9200", "224-717-1689", "913-499-8929", "913-378-8768"],
+        "contact_sources": [
+          "https://www.st-george-church.org/contact.html",
+          "https://newgracanica.org/parishes/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ]
+  }
+}
