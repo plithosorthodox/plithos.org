@@ -1,0 +1,447 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "PA",
+  "checked": "2026-11-28",
+  "published_summary": {
+    "oca-western-pa": 36,
+    "oca-eastern-pa": 31,
+    "oca-romanian": 6,
+    "oca-albanian": 2,
+    "oca": 1,
+    "antiochian-na": 19,
+    "serbian-eastern": 13,
+    "ru-eastern-america-rocor": 11,
+    "romanian-americas": 2,
+    "mp-parishes-usa": 7,
+    "mk-america-canada": 1,
+    "ge-north-america": 2,
+    "ep-pittsburgh": 26,
+    "ep-new-jersey": 7,
+    "acrod": 32,
+    "uoc-usa": 20,
+    "worship_bodies": 216
+  },
+  "assembly_comparison": {
+    "dated_listings": 163,
+    "current_matches": 155,
+    "held_stale_or_unconfirmed": 8,
+    "current_bodies_omitted": 61
+  },
+  "assembly_by_jurisdiction": [
+    {
+      "jurisdiction": "Orthodox Church in America",
+      "dated_listings": 54,
+      "current_matches": 53,
+      "held_stale_or_unconfirmed": 1,
+      "current_bodies_omitted": 23
+    },
+    {
+      "jurisdiction": "Antiochian Orthodox Christian Archdiocese",
+      "dated_listings": 17,
+      "current_matches": 17,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 2
+    },
+    {
+      "jurisdiction": "Serbian Orthodox Church",
+      "dated_listings": 12,
+      "current_matches": 12,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 1
+    },
+    {
+      "jurisdiction": "American Carpatho-Russian Orthodox Diocese",
+      "dated_listings": 21,
+      "current_matches": 20,
+      "held_stale_or_unconfirmed": 1,
+      "current_bodies_omitted": 12
+    },
+    {
+      "jurisdiction": "Ukrainian Orthodox Church of the USA",
+      "dated_listings": 19,
+      "current_matches": 17,
+      "held_stale_or_unconfirmed": 2,
+      "current_bodies_omitted": 3
+    },
+    {
+      "jurisdiction": "Greek Orthodox Archdiocese of America",
+      "dated_listings": 20,
+      "current_matches": 19,
+      "held_stale_or_unconfirmed": 1,
+      "current_bodies_omitted": 14
+    },
+    {
+      "jurisdiction": "Russian Orthodox Church Outside of Russia",
+      "dated_listings": 9,
+      "current_matches": 7,
+      "held_stale_or_unconfirmed": 2,
+      "current_bodies_omitted": 4
+    },
+    {
+      "jurisdiction": "Moscow Patriarchal Parishes in the USA",
+      "dated_listings": 7,
+      "current_matches": 6,
+      "held_stale_or_unconfirmed": 1,
+      "current_bodies_omitted": 1
+    },
+    {
+      "jurisdiction": "Georgian Apostolic Orthodox Church",
+      "dated_listings": 2,
+      "current_matches": 2,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 0
+    },
+    {
+      "jurisdiction": "Romanian Orthodox Metropolia of the Americas",
+      "dated_listings": 2,
+      "current_matches": 2,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 0
+    },
+    {
+      "jurisdiction": "Macedonian Orthodox Diocese of America and Canada",
+      "dated_listings": 0,
+      "current_matches": 0,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 1
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-western-pa",
+      "current_count": 36,
+      "result": "current Pennsylvania roster published",
+      "sources": [
+        "https://www.oca.org/parishes/state/PA"
+      ]
+    },
+    {
+      "parent": "oca-eastern-pa",
+      "current_count": 31,
+      "result": "current Pennsylvania roster published",
+      "sources": [
+        "https://www.oca.org/parishes/state/PA"
+      ]
+    },
+    {
+      "parent": "oca-romanian",
+      "current_count": 6,
+      "result": "current Pennsylvania roster published",
+      "sources": [
+        "https://www.oca.org/parishes/state/PA"
+      ]
+    },
+    {
+      "parent": "oca-albanian",
+      "current_count": 2,
+      "result": "current Pennsylvania roster published",
+      "sources": [
+        "https://www.oca.org/parishes/state/PA"
+      ]
+    },
+    {
+      "parent": "oca",
+      "current_count": 1,
+      "result": "St. Tikhon of Zadonsk Monastery published directly under the OCA",
+      "sources": [
+        "https://www.oca.org/parishes/oca-st-socstm"
+      ]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 19,
+      "result": "current Pennsylvania roster published",
+      "sources": [
+        "https://www.antiochian.us/parishes"
+      ]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 13,
+      "result": "current Pennsylvania roster published",
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=state"
+      ]
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "current_count": 11,
+      "result": "current worship bodies published; cemetery excluded",
+      "sources": [
+        "https://eadiocese.org/pennsylvania.html"
+      ]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 2,
+      "result": "current Pennsylvania roster published",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory"
+      ]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 7,
+      "result": "current Pennsylvania roster published",
+      "sources": [
+        "https://mospatusa.com/parishdirectory.html"
+      ]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 1,
+      "result": "current city-level listing published",
+      "sources": [
+        "https://www.m-p-c.org/?page_id=164"
+      ]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 2,
+      "result": "current Pennsylvania bodies published",
+      "sources": [
+        "https://www.eklesia.us/georgian-orthodox-churches/"
+      ]
+    },
+    {
+      "parent": "ep-pittsburgh",
+      "current_count": 26,
+      "result": "current Pennsylvania roster published",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=215&parish=&searchType=parish&state=44"
+      ]
+    },
+    {
+      "parent": "ep-new-jersey",
+      "current_count": 7,
+      "result": "current Pennsylvania roster published",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=44"
+      ]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 32,
+      "result": "current Pennsylvania roster published",
+      "sources": [
+        "https://www.acrod.org/directories/search/parishes?state=PA&searchType=parish"
+      ]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 20,
+      "result": "current Pennsylvania roster published",
+      "sources": [
+        "https://uocofusa.org/directories_parishes"
+      ]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 0,
+      "result": "no Pennsylvania body listed",
+      "sources": [
+        "https://www.bulgariandiocese.org/parishdirectory"
+      ]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 0,
+      "result": "no Pennsylvania body listed",
+      "sources": [
+        "https://uockp.net/parishes"
+      ]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "result": "no Pennsylvania body listed",
+      "sources": [
+        "https://albanianarchdiocese.org/parishes"
+      ]
+    },
+    {
+      "parent": "ru-mid-america-rocor",
+      "current_count": 0,
+      "result": "no Pennsylvania body listed",
+      "sources": [
+        "https://chicagodiocese.org/parishes"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "us-pa-assembly-oca-wilkes-barre-holy-resurrection",
+      "name": "Holy Resurrection Cathedral",
+      "location": "591 N Main St, Wilkes-Barre, PA 18705",
+      "status": "held stale",
+      "exact_exclusion_reason": "Dated Assembly listing is absent from the current OCA Pennsylvania roster.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes",
+        "https://www.oca.org/parishes/state/PA"
+      ]
+    },
+    {
+      "candidate_id": "us-pa-assembly-goa-new-kensington-annunciation",
+      "name": "Annunciation Of The Virgin Church",
+      "location": "805 Walnut Street, New Kensington, PA 15068",
+      "status": "held stale",
+      "exact_exclusion_reason": "Dated Assembly listing is absent from the current GOARCH Pennsylvania roster.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes",
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=215&parish=&searchType=parish&state=44"
+      ]
+    },
+    {
+      "candidate_id": "us-pa-assembly-acrod-huntingdon-epiphany",
+      "name": "Epiphany of Our Lord Church",
+      "location": "105 Penn Street, Huntingdon, PA 16652",
+      "status": "held stale",
+      "exact_exclusion_reason": "Dated Assembly listing is absent from the current ACROD Pennsylvania roster.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes",
+        "https://www.acrod.org/directories/search/parishes?state=PA&searchType=parish"
+      ]
+    },
+    {
+      "candidate_id": "us-pa-assembly-uoc-arnold-protection",
+      "name": "Protection of Holy Virgin Parish",
+      "location": "1701 Kenneth Ave, Arnold, PA 15068",
+      "status": "held stale",
+      "exact_exclusion_reason": "Dated Assembly listing is absent from the current UOC of USA roster.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes",
+        "https://uocofusa.org/directories_parishes"
+      ]
+    },
+    {
+      "candidate_id": "us-pa-assembly-uoc-smithmill-saint-vladimir",
+      "name": "St. Vladimir Parish",
+      "location": "142 Church St, Smithmill, PA 16680",
+      "status": "held stale",
+      "exact_exclusion_reason": "Dated Assembly listing is absent from the current UOC of USA roster.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes",
+        "https://uocofusa.org/directories_parishes"
+      ]
+    },
+    {
+      "candidate_id": "us-pa-assembly-rocor-california-holy-trinity",
+      "name": "Holy Trinity Church",
+      "location": "630 American Street, California, PA 15419",
+      "status": "held stale",
+      "exact_exclusion_reason": "Dated Assembly church listing is absent from the current Eastern American Diocese roster.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes",
+        "https://eadiocese.org/pennsylvania.html"
+      ]
+    },
+    {
+      "candidate_id": "us-pa-assembly-rocor-erie-nativity",
+      "name": "Nativity of Christ Church",
+      "location": "247 East Front Street, Erie, PA 16507-1560",
+      "status": "held stale",
+      "exact_exclusion_reason": "Dated Assembly listing is absent from the current Eastern American Diocese roster.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes",
+        "https://eadiocese.org/pennsylvania.html"
+      ]
+    },
+    {
+      "candidate_id": "us-pa-assembly-mp-palmerton-saint-george",
+      "name": "St. George Church",
+      "location": "730 Church St, Palmerton, PA 19013",
+      "status": "held stale",
+      "exact_exclusion_reason": "Dated Assembly listing is absent from the current Moscow Patriarchal Parishes roster.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes",
+        "https://mospatusa.com/parishdirectory.html"
+      ]
+    },
+    {
+      "candidate_id": "us-pa-rocor-california-holy-trinity-cemetery",
+      "name": "Holy Trinity Cemetery",
+      "location": "710 Russian Street, California, PA 15419",
+      "status": "excluded from worship-body publication",
+      "exact_exclusion_reason": "Current diocesan record is a cemetery, not a parish, mission, monastery, chapel, or recurring worship body.",
+      "sources": [
+        "https://eadiocese.org/pennsylvania.html",
+        "https://eadiocese.org/parishes.html?type=details&id=118"
+      ]
+    },
+    {
+      "candidate_id": "us-pa-macedonian-southampton-saint-naum-location",
+      "row_id": "us-pa-macedonian-saint-naum-ohrid",
+      "name": "St. Naum of Ohrid Church",
+      "location": "Southampton, PA",
+      "status": "published city-only",
+      "exact_exclusion_reason": "The current official roster publishes the body and city but no current street, phone, email, or body website. An older formation-era street was not carried forward.",
+      "sources": [
+        "https://www.m-p-c.org/?page_id=164"
+      ]
+    },
+    {
+      "candidate_id": "us-pa-georgian-feasterville-saint-george-address",
+      "row_id": "us-pa-georgian-saint-george",
+      "name": "St. George's Georgian Orthodox Church",
+      "status": "stale address excluded",
+      "exact_exclusion_reason": "The dated Assembly address at 1916 Welsh Road was not carried forward. Current official and local evidence supports 412 Philmont Avenue.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes",
+        "https://www.eklesia.us/georgian-orthodox-churches/",
+        "https://www.holyassumptionphilly.org/files/bulletins/2026/2026-3-15_church-bulletin.pdf"
+      ]
+    },
+    {
+      "candidate_id": "us-pa-mp-wilkes-barre-saint-nicholas-zip",
+      "row_id": "us-pa-mp-15",
+      "name": "St. Nicholas Church",
+      "status": "source discrepancy reconciled",
+      "exact_exclusion_reason": "The official roster prints ZIP 19702. The published street is in Wilkes-Barre ZIP 18702, which is retained with a map citation.",
+      "sources": [
+        "https://mospatusa.com/parishdirectory.html?type=details&id=15",
+        "https://maps.google.com/?q=58+Seneca+Street+Wilkes-Barre+PA+18702"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "row_id": "us-pa-oca-socstm",
+      "parent": "oca",
+      "decision": "Publish St. Tikhon of Zadonsk Monastery directly under the OCA with rank Stavropegial Monastery.",
+      "reason": "The official OCA detail identifies Stavropegial Institutions rather than a territorial diocese.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-st-socstm"
+      ]
+    },
+    {
+      "row_id": "us-pa-macedonian-saint-naum-ohrid",
+      "parent": "mk-america-canada",
+      "decision": "Publish the current city-level official listing.",
+      "reason": "The minimum directory row does not require a street, and the competent diocese currently lists the body in Southampton, Pennsylvania.",
+      "sources": [
+        "https://www.m-p-c.org/?page_id=164"
+      ]
+    }
+  ],
+  "omitted_own_sites": [
+    {
+      "row_id": "us-pa-oca-lopsvc",
+      "url": "https://stvladimirlopez.wordpress.com",
+      "reason": "HTTP 403 during live verification; official OCA sources retained on the row.",
+      "official_source": "https://www.oca.org/parishes/oca-ep-lopsvc"
+    },
+    {
+      "row_id": "us-pa-goa-pittsburgh-holy-cross",
+      "url": "https://www.holycrosspgh.org",
+      "reason": "HTTP 403 during live verification; official GOARCH source retained on the row.",
+      "official_source": "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=215&parish=&searchType=parish&state=44"
+    },
+    {
+      "row_id": "us-pa-acrod-0048",
+      "url": "https://www.facebook.com/p/St-Nicholas-Orthodox-Church-100064318406942/",
+      "reason": "HTTP 400 during live verification; official ACROD sources retained on the row.",
+      "official_source": "https://www.acrod.org/directories/parishview?parish=0048"
+    }
+  ]
+}
