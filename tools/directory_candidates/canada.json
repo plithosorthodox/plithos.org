@@ -1,15 +1,16 @@
 {
   "v": 1,
   "country": "CA",
-  "checked": "2026-11-15",
-  "method": "Current first-party parish directories are reconciled body by body. Search engines, maps, historical projects, and general directories are discovery sources only. This tranche publishes two complete live rosters while every other canonical Canadian jurisdiction remains explicitly queued for its own official-source pass.",
+  "checked": "2026-11-28",
+  "method": "Current first-party parish directories are reconciled body by body. Search engines, maps, historical projects, and general directories are discovery sources only. Three complete current rosters are published while every other canonical Canadian jurisdiction remains explicitly queued for its own official-source pass.",
   "published_summary": {
     "greek_archdiocese": 75,
     "uocc_eparchies": 3,
     "uocc_regions": 40,
     "uocc_parishes": 241,
-    "total": 359,
-    "canonical_jurisdictions_represented": 2
+    "oca_romanian_parishes": 30,
+    "total": 389,
+    "canonical_jurisdictions_represented": 3
   },
   "candidates": [
     {
@@ -21,17 +22,6 @@
       "sources": [
         "https://www.archdiocese.ca/communities",
         "https://www.oca.org/dioceses/archdiocese-of-canada"
-      ]
-    },
-    {
-      "candidate_id": "ca-oca-romanian-current-roster",
-      "country": "CA",
-      "name": "Romanian Episcopate and Romanian Orthodox Vicariate of Canada",
-      "status": "queued for exact current first-party body reconciliation",
-      "reason": "The current official vicariate page names the three Canadian deaneries and their parish bodies with public contacts. It remains separate from the Romanian Patriarchate structure.",
-      "sources": [
-        "https://roea.org/romanian-orthodox-vicariate-of-canada/",
-        "https://www.oca.org/dioceses/romanian-episcopate"
       ]
     },
     {
@@ -97,10 +87,18 @@
     },
     {
       "issue": "Body-owned and higher-level websites",
-      "result": "A parish site is attached only when the official roster prints that site for the body. The Greek and Ukrainian directory pages remain provenance sources and are not relabeled as body-owned sites.",
+      "result": "A parish site is attached only when the official roster prints that site for the body. The Greek, Ukrainian, and Romanian Vicariate directory pages remain provenance sources and are not relabeled as body-owned sites. All twenty-four Romanian Vicariate body sites returned a current HTTP response on the checked date.",
       "sources": [
         "https://goarchdiocese.ca/parishes/",
-        "https://www.uocc.ca/about/parishes/"
+        "https://www.uocc.ca/about/parishes/",
+        "https://roea.org/romanian-orthodox-vicariate-of-canada/"
+      ]
+    },
+    {
+      "issue": "Romanian Vicariate inactive and dual-purpose listings",
+      "result": "Two Ontario missions are explicitly marked inactive and remain held. The Fort Qu'Appelle listing names one current Protection of the Holy Mother of God church together with the Vicariate centre at the same address; it is published once as the worship body rather than duplicated as administration.",
+      "sources": [
+        "https://roea.org/romanian-orthodox-vicariate-of-canada/"
       ]
     }
   ],
@@ -121,6 +119,14 @@
       ]
     },
     {
+      "jurisdiction": "OCA Romanian Episcopate and Romanian Orthodox Vicariate of Canada",
+      "result": "The current official Vicariate page yields thirty current churches, cathedrals, missions, and worship chapels across its three Canadian deaneries. Two listings explicitly marked inactive are held. Every published body has a public email and phone, and twenty-four have a body-owned site printed by the roster.",
+      "sources": [
+        "https://roea.org/romanian-orthodox-vicariate-of-canada/",
+        "https://www.oca.org/dioceses/romanian-episcopate"
+      ]
+    },
+    {
       "jurisdiction": "Remaining Canadian canonical jurisdictions",
       "result": "The official Canadian conference and North American jurisdiction directories establish the remaining authorities. They are retained as named queues rather than inferred from maps, ethnicity, or historical affiliation.",
       "sources": [
@@ -132,10 +138,11 @@
   "limitations": [
     {
       "scope": "Current publication boundary",
-      "result": "This is a large safe tranche, not a claim that Canada is complete. Only the two fully reconciled official rosters are published in this module. Every remaining jurisdiction is still queued above.",
+      "result": "This is a large safe tranche, not a claim that Canada is complete. Three fully reconciled official rosters are published in this module. Every remaining jurisdiction is still queued above.",
       "sources": [
         "https://goarchdiocese.ca/parishes/",
-        "https://www.uocc.ca/about/parishes/"
+        "https://www.uocc.ca/about/parishes/",
+        "https://roea.org/romanian-orthodox-vicariate-of-canada/"
       ]
     },
     {
@@ -148,10 +155,11 @@
     },
     {
       "scope": "Public contact fields",
-      "result": "Only public institutional contact data printed by an official Church roster is attached. Clergy names are not reproduced as directory bodies and private contact assumptions are not made.",
+      "result": "Only public contact data printed by an official Church roster is attached, including public clergy-linked numbers and addresses where the competent roster supplies them. Clergy names are not reproduced as directory bodies and private contact assumptions are not made.",
       "sources": [
         "https://goarchdiocese.ca/parishes/",
-        "https://www.uocc.ca/about/parishes/"
+        "https://www.uocc.ca/about/parishes/",
+        "https://roea.org/romanian-orthodox-vicariate-of-canada/"
       ]
     }
   ]
