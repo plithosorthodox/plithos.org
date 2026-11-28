@@ -1,0 +1,988 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "AZ",
+  "checked": "2026-11-28",
+  "rows_by_parent": {
+    "oca-west": [
+      {
+        "id": "us-az-oca-laveen-macarius",
+        "parent": "oca-west",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Monastery of St. Macarius the Great",
+        "local": "Monastery of St. Macarius the Great",
+        "dedication": "St. Macarius the Great",
+        "seat": "Laveen",
+        "address": ["5412 W Glass Ln, Laveen, AZ 85339-6943"],
+        "country": "US",
+        "sources": ["https://www.oca.org/parishes/oca-we-lvnsmm"],
+        "checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-oca-phoenix-john-baptist-monastery",
+        "parent": "oca-west",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Monastery of St. John the Baptist",
+        "local": "Monastery of St. John the Baptist",
+        "dedication": "St. John the Baptist",
+        "seat": "Phoenix",
+        "address": ["2936 N 81st Ave, Phoenix, AZ 85033-4765"],
+        "country": "US",
+        "site": "https://johnthebaptistmonastery.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-we-phxjbm",
+          "https://johnthebaptistmonastery.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "sjb.brotherhood@gmail.com",
+          "stephentheservant@gmail.com"
+        ],
+        "phones": ["520-200-7322", "703-678-5015"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-we-phxjbm",
+          "https://www.oca.org/clergy/Stephen-Guirguis",
+          "https://johnthebaptistmonastery.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-oca-phoenix-peter-paul",
+        "parent": "oca-west",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "SS. Peter and Paul Church",
+        "local": "SS. Peter and Paul Orthodox Church",
+        "dedication": "SS. Peter and Paul",
+        "seat": "Phoenix",
+        "address": ["1614 E Monte Vista Rd, Phoenix, AZ 85006"],
+        "country": "US",
+        "site": "https://sspeterpaulaz.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-we-phxspp",
+          "https://sspeterpaulaz.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frmikel@sspeterpaulaz.org",
+          "frdavidbalmer@sspeterpaulaz.org",
+          "deaconjohn@sspeterpaulaz.org",
+          "deaconrodion@sspeterpaulaz.org",
+          "deaconrodion2021@gmail.com",
+          "pcland98@gmail.com",
+          "jgisenberg@yahoo.com",
+          "stephanie_homyak@yahoo.com"
+        ],
+        "phones": [
+          "602-253-9515",
+          "907-444-8545",
+          "480-213-7631",
+          "602-628-8404",
+          "520-868-5568",
+          "602-432-7473",
+          "623-869-0470"
+        ],
+        "contact_sources": [
+          "https://sspeterpaulaz.org/about/",
+          "https://www.oca.org/parishes/oca-we-phxspp",
+          "https://www.oca.org/clergy/state/AZ"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-oca-mesa-john-evangelist",
+        "parent": "oca-west",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Evangelist Church",
+        "local": "St. John the Evangelist Orthodox Church",
+        "dedication": "St. John the Evangelist",
+        "seat": "Mesa",
+        "address": ["1763 N Gilbert Rd, Mesa, AZ 85203-2802"],
+        "country": "US",
+        "site": "https://www.stjohnaz.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-we-temsje",
+          "https://www.stjohnaz.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "info@stjohnaz.org",
+          "frandre@stjohnaz.org",
+          "operations@stjohnaz.org",
+          "maria.dunnan@stjohnaz.org",
+          "matushka@stjohnaz.org",
+          "matthew.conall@stjohnaz.org"
+        ],
+        "phones": ["480-525-3287", "765-532-0009"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-we-temsje",
+          "https://www.stjohnaz.org/contact-us",
+          "https://www.stjohnaz.org/clergy-and-staff"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-oca-glendale-mary-egypt",
+        "parent": "oca-west",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Monastery of St. Mary of Egypt",
+        "local": "Monastery of St. Mary of Egypt",
+        "dedication": "St. Mary of Egypt",
+        "seat": "Glendale",
+        "address": ["8375 W Midway Ave, Glendale, AZ 85305-6918"],
+        "country": "US",
+        "sources": ["https://www.oca.org/parishes/oca-we-tolmem"],
+        "checked": "2026-11-28",
+        "emails": ["stmaryofegyptaz@gmail.com"],
+        "phones": ["908-627-1095"],
+        "contact_sources": ["https://www.oca.org/parishes/oca-we-tolmem"],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "oca-romanian": [
+      {
+        "id": "us-az-oca-romanian-phoenix-holy-cross",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Exaltation of the Holy Cross Church",
+        "local": "Exaltation of the Holy Cross Orthodox Church",
+        "dedication": "Exaltation of the Holy Cross",
+        "seat": "Phoenix",
+        "address": ["3710 W Greenway Rd, Bldg B, Units 141 and 143, Phoenix, AZ 85053-3705"],
+        "country": "US",
+        "site": "https://holycrossaz.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-ro-phxehc",
+          "https://holycrossaz.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frthomasfrisby@gmail.com",
+          "wmc7777@gmail.com",
+          "florinsoare1981@yahoo.com"
+        ],
+        "phones": [
+          "602-867-6025",
+          "623-226-7947",
+          "602-399-7630",
+          "928-710-5183",
+          "480-296-5429",
+          "623-570-3385"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-phxehc",
+          "https://holycrossaz.org/contact/",
+          "https://www.oca.org/clergy/state/AZ"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-oca-romanian-glendale-john-baptizer",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Baptizer Church",
+        "local": "St. John the Baptizer Romanian Orthodox Church",
+        "dedication": "St. John the Baptizer",
+        "seat": "Glendale",
+        "address": ["3749 W Behrend Dr, Glendale, AZ 85308-2252"],
+        "country": "US",
+        "site": "https://www.stjohnglendale.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-ro-phxsjb",
+          "https://www.stjohnglendale.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["fr.agrigoras1@gmail.com"],
+        "phones": ["623-582-3150", "267-307-8287", "623-332-8058"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-phxsjb",
+          "https://www.oca.org/clergy/Adrian-Grigoras",
+          "https://www.oca.org/clergy/Filimon-Barbos"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ep-san-francisco": [
+      {
+        "id": "us-az-goarch-chandler-katherine",
+        "parent": "ep-san-francisco",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Katherine Greek Orthodox Church",
+        "local": "Saint Katherine Greek Orthodox Church",
+        "dedication": "St. Katherine",
+        "seat": "Chandler",
+        "address": ["2716 N Dobson Rd, Chandler, AZ 85224"],
+        "country": "US",
+        "site": "https://stkatherineaz.org/",
+        "sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://stkatherineaz.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["office@st-katherine.org", "priest@st-katherine.org"],
+        "phones": ["480-899-3330"],
+        "contact_sources": [
+          "https://stkatherineaz.org/contact-us/",
+          "https://stkatherineaz.org/clergy/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-goarch-flagstaff-holy-cross",
+        "parent": "ep-san-francisco",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Holy Cross Greek Orthodox Mission Church",
+        "local": "Holy Cross Greek Orthodox Mission Church",
+        "dedication": "Holy Cross",
+        "seat": "Flagstaff",
+        "address": ["6134 Black Bill Rd, Flagstaff, AZ 86004"],
+        "country": "US",
+        "site": "https://holycrossflagstaff.org/",
+        "sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://holycrossflagstaff.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "parishcouncil@holycrossflagstaff.org",
+          "priest@holycrossflagstaff.org"
+        ],
+        "phones": ["928-225-3814"],
+        "contact_sources": [
+          "https://holycrossflagstaff.org/contact/",
+          "https://sanfran.goarch.org/parishes/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-goarch-florence-joseph-hesychast",
+        "parent": "ep-san-francisco",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Joseph the Hesychast Greek Orthodox Church",
+        "local": "Saint Joseph the Hesychast Greek Orthodox Church",
+        "dedication": "St. Joseph the Hesychast",
+        "seat": "Florence",
+        "address": ["424 E Butte Ave, Florence, AZ 85132"],
+        "country": "US",
+        "site": "https://orthodox-mission.org/",
+        "sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://orthodox-mission.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "office@orthodox-mission.org",
+          "orthodox.mission.church@gmail.com",
+          "parish.council@orthodox-mission.org"
+        ],
+        "phones": ["520-800-4448"],
+        "contact_sources": [
+          "https://orthodox-mission.org/",
+          "https://orthodox-mission.org/about-us/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-goarch-lake-havasu-mission",
+        "parent": "ep-san-francisco",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Greek Orthodox Mission Church of Lake Havasu City",
+        "local": "Greek Orthodox Mission Church of Lake Havasu City",
+        "dedication": "Greek Orthodox Mission Church",
+        "seat": "Lake Havasu City",
+        "address": ["2164 McCulloch Blvd N, Unit B2, Lake Havasu City, AZ 86403-6874"],
+        "country": "US",
+        "site": "https://lakehavasuorthodoxchurch.org/",
+        "sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://lakehavasuorthodoxchurch.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": ["928-846-7781", "480-991-3009"],
+        "contact_sources": [
+          "https://lakehavasuorthodoxchurch.org/contact-us/",
+          "https://sanfran.goarch.org/parishes/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-goarch-peoria-haralambos",
+        "parent": "ep-san-francisco",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Haralambos Greek Orthodox Church",
+        "local": "Saint Haralambos Greek Orthodox Church",
+        "dedication": "St. Haralambos",
+        "seat": "Peoria",
+        "address": ["7950 W Pinnacle Peak Rd, Peoria, AZ 85383"],
+        "country": "US",
+        "site": "https://stharalambos.org/",
+        "sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://stharalambos.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": ["623-486-8665"],
+        "contact_sources": [
+          "https://stharalambos.org/contact/",
+          "https://sanfran.goarch.org/parishes/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-goarch-phoenix-holy-trinity",
+        "parent": "ep-san-francisco",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Holy Trinity Greek Orthodox Cathedral",
+        "local": "Holy Trinity Greek Orthodox Cathedral",
+        "dedication": "Holy Trinity",
+        "seat": "Phoenix",
+        "address": ["1973 E Maryland Ave, Phoenix, AZ 85016"],
+        "country": "US",
+        "site": "https://holytrinityphx.org/",
+        "sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://holytrinityphx.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "bookstore@holytrinityphx.org",
+          "htfrontoffice@holytrinityphx.org",
+          "manager@holytrinityphx.org",
+          "rentals@holytrinityphx.org"
+        ],
+        "phones": ["602-264-7863"],
+        "contact_sources": ["https://holytrinityphx.org/contact-us/"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-goarch-prescott-george",
+        "parent": "ep-san-francisco",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Greek Orthodox Church of Prescott",
+        "local": "Saint George Greek Orthodox Church of Prescott",
+        "dedication": "St. George",
+        "seat": "Prescott",
+        "address": ["607 W Gurley St, Prescott, AZ 86305"],
+        "country": "US",
+        "site": "https://prescottorthodox.org/",
+        "sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://prescottorthodox.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": ["928-777-8750"],
+        "contact_sources": ["https://sanfran.goarch.org/parishes/"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-goarch-scottsdale-assumption",
+        "parent": "ep-san-francisco",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Assumption Greek Orthodox Church",
+        "local": "Assumption Greek Orthodox Church",
+        "dedication": "Dormition of the Theotokos",
+        "seat": "Scottsdale",
+        "address": ["8202 E Cactus Rd, Scottsdale, AZ 85260-5211"],
+        "country": "US",
+        "site": "https://assumptionaz.org/",
+        "sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://assumptionaz.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "accounting@assumptionaz.org",
+          "frgeorge@assumptionaz.org",
+          "frjacob@assumptionaz.org",
+          "office@assumptionaz.org",
+          "priest@assumptionaz.org"
+        ],
+        "phones": ["480-991-3009"],
+        "contact_sources": [
+          "https://assumptionaz.org/contact/",
+          "https://assumptionaz.org/clergy-staff/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-goarch-tucson-demetrios",
+        "parent": "ep-san-francisco",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Demetrios Greek Orthodox Church",
+        "local": "Saint Demetrios Greek Orthodox Church",
+        "dedication": "St. Demetrios",
+        "seat": "Tucson",
+        "address": ["3939 N Alvernon Way, Tucson, AZ 85718"],
+        "country": "US",
+        "site": "https://stdemtucson.org/",
+        "sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://stdemtucson.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": ["520-888-0505", "412-334-4300"],
+        "contact_sources": [
+          "https://stdemtucson.org/contact-us/",
+          "https://stdemtucson.org/clergy/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-goarch-florence-anthony-monastery",
+        "parent": "ep-san-francisco",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "St. Anthony's Greek Orthodox Monastery",
+        "local": "St. Anthony's Greek Orthodox Monastery",
+        "dedication": "St. Anthony the Great",
+        "seat": "Florence",
+        "address": ["4784 N St Joseph's Way, Florence, AZ 85132"],
+        "country": "US",
+        "site": "https://stanthonysmonastery.org/",
+        "sources": [
+          "https://www.goarch.org/-/st-anthony-monastery",
+          "https://stanthonysmonastery.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": ["520-868-3188"],
+        "contact_sources": [
+          "https://www.goarch.org/-/st-anthony-monastery",
+          "https://stanthonysmonastery.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "antiochian-na": [
+      {
+        "id": "us-az-antiochian-mesa-ignatius",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Ignatius Church",
+        "local": "St. Ignatius Antiochian Orthodox Church",
+        "dedication": "St. Ignatius of Antioch",
+        "seat": "Mesa",
+        "address": ["2402 N Usery Pass Rd, Mesa, AZ 85207-1501"],
+        "country": "US",
+        "site": "https://saintig.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://saintig.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frjames@cox.net"],
+        "phones": ["480-892-6224"],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://saintig.org/contact"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-antiochian-phoenix-george",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Antiochian Orthodox Church",
+        "dedication": "St. George",
+        "seat": "Phoenix",
+        "address": ["4530 E Gold Dust Ave, Phoenix, AZ 85028-4221"],
+        "country": "US",
+        "site": "https://www.stgeorgeaz.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stgeorgeaz.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["abouna@stgeorgeaz.org", "office@stgeorgeaz.org"],
+        "phones": ["602-953-1921"],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stgeorgeaz.org/about/contact-the-church/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-antiochian-tucson-holy-resurrection",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Resurrection Church",
+        "local": "Holy Resurrection Orthodox Church",
+        "dedication": "Holy Resurrection",
+        "seat": "Tucson",
+        "address": ["5910 E 5th St, Tucson, AZ 85711-2502"],
+        "country": "US",
+        "site": "https://www.holyresurrectiontucson.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.holyresurrectiontucson.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["hrocoffice@gmail.com"],
+        "phones": ["520-622-2265"],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.holyresurrectiontucson.org/contact"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-antiochian-yuma-paisios",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Paisios Mission",
+        "local": "St. Paisios Orthodox Church",
+        "dedication": "St. Paisios",
+        "seat": "Yuma",
+        "address": [
+          "8621 S Frontage Rd, Yuma, AZ 85365",
+          "Mailing: 10682 E 38th Ln, Yuma, AZ 85365"
+        ],
+        "country": "US",
+        "site": "https://www.saintpaisios.net/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.saintpaisios.net/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["terjanl@roadrunner.com"],
+        "phones": ["928-726-1380", "928-503-4018"],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.saintpaisios.net/contact.html"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ru-western-america-rocor": [
+      {
+        "id": "us-az-rocor-sun-city-all-saints-north-america",
+        "parent": "ru-western-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "All Saints of North America Orthodox Church",
+        "local": "All Saints of North America Orthodox Church",
+        "dedication": "All Saints of North America",
+        "seat": "Sun City",
+        "address": ["18700 N 107th Ave, Unit 5, Sun City, AZ 85373"],
+        "country": "US",
+        "site": "https://arizonaorthodox.com/",
+        "sources": [
+          "https://www.wadiocese.org/parishes.html?type=details&id=48",
+          "https://arizonaorthodox.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "office@arizonaorthodox.com",
+          "frjohn@arizonaorthodox.com",
+          "frjosephmacpherson@proton.me",
+          "dnjoseph@arizonaorthodox.com"
+        ],
+        "phones": [
+          "928-910-2186",
+          "310-773-2042",
+          "208-590-9971",
+          "480-431-7220"
+        ],
+        "contact_sources": [
+          "https://www.wadiocese.org/parishes.html?type=details&id=48",
+          "https://arizonaorthodox.com/contact-us"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-rocor-youngtown-christ-savior",
+        "parent": "ru-western-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Christ the Savior Orthodox Church",
+        "local": "Christ the Savior Orthodox Church",
+        "dedication": "Christ the Savior",
+        "seat": "Youngtown",
+        "address": ["11234 W Alabama Ave, Youngtown, AZ 85363"],
+        "country": "US",
+        "site": "https://christthesavioraz.org/",
+        "sources": [
+          "https://www.wadiocese.org/parishes.html?type=details&id=47",
+          "https://christthesavioraz.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frchristophercsoc@gmail.com",
+          "jmnemkovich@gmail.com",
+          "jerry.hix67@gmail.com"
+        ],
+        "phones": [
+          "626-587-9654",
+          "757-706-2041",
+          "206-225-3265",
+          "925-848-7711"
+        ],
+        "contact_sources": [
+          "https://www.wadiocese.org/parishes.html?type=details&id=47",
+          "https://christthesavioraz.org/contact-us"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-rocor-phoenix-holy-archangels",
+        "parent": "ru-western-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Archangels Orthodox Church",
+        "local": "Holy Archangels Orthodox Church",
+        "dedication": "Holy Archangels",
+        "seat": "Phoenix",
+        "address": ["2037 E Desert Ln, Phoenix, AZ 85042"],
+        "country": "US",
+        "site": "https://www.haocphx.com/",
+        "sources": [
+          "https://www.wadiocese.org/parishes.html?type=details&id=36",
+          "https://www.haocphx.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["Holy_archangels@cox.net", "frvadim46@gmail.com"],
+        "phones": ["602-323-9505", "612-282-8401"],
+        "contact_sources": ["https://www.wadiocese.org/parishes.html?type=details&id=36"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-rocor-safford-paisius-monastery",
+        "parent": "ru-western-america-rocor",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Holy Monastery of St. Paisius",
+        "local": "Holy Monastery of St. Paisius",
+        "dedication": "St. Paisius",
+        "seat": "Safford",
+        "address": [
+          "10250 S Sky Blue Rd, Safford, AZ 85546",
+          "Mailing: PO Box 1075, Safford, AZ 85548"
+        ],
+        "country": "US",
+        "site": "https://stpaisiusmonastery.org/",
+        "sources": [
+          "https://www.wadiocese.org/parishes.html?type=details&id=53",
+          "https://stpaisiusmonastery.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frdbrunton@gmail.com", "dlubliner@msn.com"],
+        "phones": [
+          "928-348-4900",
+          "928-432-1050",
+          "541-337-0821",
+          "928-362-7331"
+        ],
+        "contact_sources": [
+          "https://www.wadiocese.org/parishes.html?type=details&id=53",
+          "https://directory.synod.com/listing/290/the-holy-monastery-of-saint-paisius/",
+          "https://directory.synod.com/clergy"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-rocor-tucson-kursk-root",
+        "parent": "ru-western-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Virgin Russian Orthodox Church of the Kursk Root Icon",
+        "local": "Holy Virgin Russian Orthodox Church of the Kursk Root Icon",
+        "dedication": "Kursk Root Icon of the Theotokos",
+        "seat": "Tucson",
+        "address": ["2351 N Alvernon Way, Suites 202 and 204, Tucson, AZ 85712"],
+        "country": "US",
+        "site": "https://kurskrootroc.com/",
+        "sources": [
+          "https://www.wadiocese.org/parishes.html?type=details&id=46",
+          "https://kurskrootroc.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frdaniil@hotmail.com"],
+        "phones": ["425-697-0243"],
+        "contact_sources": ["https://www.wadiocese.org/parishes.html?type=details&id=46"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-rocor-florence-photios",
+        "parent": "ru-western-america-rocor",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Photios Orthodox Mission",
+        "local": "St. Photios Orthodox Mission",
+        "dedication": "St. Photios",
+        "seat": "Florence",
+        "address": [
+          "700 S Main St, Florence, AZ 85132",
+          "Mailing: PO Box 131, Valley Farms, AZ 85191"
+        ],
+        "country": "US",
+        "site": "https://florenceorthodox.com/",
+        "sources": [
+          "https://www.wadiocese.org/parishes.html?type=details&id=62",
+          "https://florenceorthodox.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["stphotioschurch@gmail.com", "frjohn@arizonaorthodox.com"],
+        "phones": ["928-910-2186"],
+        "contact_sources": [
+          "https://www.wadiocese.org/parishes.html?type=details&id=62",
+          "https://florenceorthodox.com/contact-us"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-rocor-bullhead-city-brendan",
+        "parent": "ru-western-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Brendan Orthodox Church",
+        "local": "St. Brendan Orthodox Church",
+        "dedication": "St. Brendan",
+        "seat": "Bullhead City",
+        "address": ["2011 Commercial Way, Unit 1, Bullhead City, AZ 86442"],
+        "country": "US",
+        "site": "https://bullheadcityorthodox.com/",
+        "sources": [
+          "https://www.wadiocese.org/parishes.html?type=details&id=49",
+          "https://bullheadcityorthodox.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["bullheadcityorthodox@gmail.com", "vshtelenv@gmail.com"],
+        "phones": ["213-377-7747"],
+        "contact_sources": ["https://www.wadiocese.org/parishes.html?type=details&id=49"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-rocor-sedona-gregory-palamas",
+        "parent": "ru-western-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Gregory Palamas Orthodox Church",
+        "local": "St. Gregory Palamas Orthodox Church",
+        "dedication": "St. Gregory Palamas",
+        "seat": "Sedona",
+        "address": ["10 Bell Rock Plaza, Suite B, Sedona, AZ 86351"],
+        "country": "US",
+        "site": "https://stgregorypalamas.com/",
+        "sources": [
+          "https://www.wadiocese.org/parishes.html?type=details&id=68",
+          "https://stgregorypalamas.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["fr.sebastian@stgregorypalamas.com"],
+        "phones": ["928-963-3743"],
+        "contact_sources": ["https://www.wadiocese.org/parishes.html?type=details&id=68"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-rocor-show-low-herman",
+        "parent": "ru-western-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Herman of Alaska Orthodox Church",
+        "local": "St. Herman of Alaska Orthodox Church",
+        "dedication": "St. Herman of Alaska",
+        "seat": "Show Low",
+        "address": ["2190 Woodside Trl, Show Low, AZ 85901"],
+        "country": "US",
+        "site": "https://showloworthodox.com/",
+        "sources": [
+          "https://www.wadiocese.org/parishes.html?type=details&id=50",
+          "https://showloworthodox.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["showloworthodox@gmail.com", "frmichaelvallecillo@yahoo.com"],
+        "phones": ["928-910-2186", "952-693-6034"],
+        "contact_sources": ["https://www.wadiocese.org/parishes.html?type=details&id=50"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-rocor-phoenix-anthony-monastery",
+        "parent": "ru-western-america-rocor",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Holy Monastery of St. Anthony the Great",
+        "local": "Holy Monastery of St. Anthony the Great",
+        "dedication": "St. Anthony the Great",
+        "seat": "Phoenix",
+        "address": ["3044 N 27th St, Phoenix, AZ 85016-7926"],
+        "country": "US",
+        "sources": ["https://directory.synod.com/listing/288/holy-monastery-of-st-anthony-the-great/"],
+        "checked": "2026-11-28",
+        "emails": ["saintanthonythegreatmonastery@gmail.com"],
+        "phones": ["602-957-3054"],
+        "contact_sources": ["https://directory.synod.com/listing/288/holy-monastery-of-st-anthony-the-great/"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-rocor-prescott-valley-nicholas",
+        "parent": "ru-western-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Orthodox Church",
+        "local": "St. Nicholas Orthodox Church",
+        "dedication": "St. Nicholas",
+        "seat": "Prescott Valley",
+        "address": ["6401 E 2nd St, Unit E, Prescott Valley, AZ 86314"],
+        "country": "US",
+        "site": "https://prescottvalleyorthodox.com/",
+        "sources": [
+          "https://directory.synod.com/listing/292/st-nicholas-orthodox-church/",
+          "https://prescottvalleyorthodox.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frjohnpeck@yahoo.com"],
+        "phones": ["928-910-2186"],
+        "contact_sources": [
+          "https://directory.synod.com/listing/292/st-nicholas-orthodox-church/",
+          "https://directory.synod.com/contact/472/priest-john-peck/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-rocor-tucson-herman-community",
+        "parent": "ru-western-america-rocor",
+        "kind": "parish",
+        "rank": "Community",
+        "name": "St. Herman of Alaska Community",
+        "local": "St. Herman of Alaska Community",
+        "dedication": "St. Herman of Alaska",
+        "seat": "Tucson",
+        "address": ["Tucson, AZ"],
+        "country": "US",
+        "sources": ["https://directory.synod.com/listing/287/st-herman-of-alaska-community/"],
+        "checked": "2026-11-28",
+        "emails": ["frjohnmcc@cox.net"],
+        "phones": ["602-565-2725", "602-276-6338"],
+        "contact_sources": [
+          "https://directory.synod.com/listing/287/st-herman-of-alaska-community/",
+          "https://directory.synod.com/contact/468/priest-john-mccuen/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "serbian-western": [
+      {
+        "id": "us-az-serbian-phoenix-sava",
+        "parent": "serbian-western",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Sava Serbian Orthodox Church",
+        "local": "St. Sava Serbian Orthodox Church",
+        "dedication": "St. Sava",
+        "seat": "Phoenix",
+        "address": ["4436 E McKinley St, Phoenix, AZ 85008"],
+        "country": "US",
+        "site": "https://www.stsava.com/",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.stsava.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frdragomir@yahoo.com"],
+        "phones": ["602-275-7360"],
+        "contact_sources": ["https://www.serborth.org/parishes?sortby=jurisdiction"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-serbian-bisbee-stephen-nemanja",
+        "parent": "serbian-western",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Stephen Nemanja Serbian Orthodox Church",
+        "local": "St. Stephen Nemanja Serbian Orthodox Church",
+        "dedication": "St. Stephen Nemanja",
+        "seat": "Bisbee",
+        "address": ["216 Park Ave, Bisbee, AZ 85603"],
+        "country": "US",
+        "site": "https://www.ststephennemanja.org/",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.ststephennemanja.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frdragomir@yahoo.com"],
+        "phones": ["480-661-0815"],
+        "contact_sources": ["https://www.serborth.org/parishes?sortby=jurisdiction"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-az-serbian-phoenix-nikola",
+        "parent": "serbian-western",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nikola Serbian Orthodox Church",
+        "local": "St. Nikola Serbian Orthodox Church",
+        "dedication": "St. Nicholas",
+        "seat": "Phoenix",
+        "address": ["11640 N 16th Pl, Phoenix, AZ 85020"],
+        "country": "US",
+        "site": "https://stnikola.org/",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://stnikola.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": ["602-943-0941"],
+        "contact_sources": ["https://www.serborth.org/parishes?sortby=jurisdiction"],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "bulgarian-usa": [
+      {
+        "id": "us-az-bulgarian-phoenix-sophia",
+        "parent": "bulgarian-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Sophia Bulgarian Eastern Orthodox Church",
+        "local": "St. Sophia Bulgarian Eastern Orthodox Church",
+        "dedication": "Holy Wisdom",
+        "seat": "Phoenix",
+        "address": ["2525 E Osborn Rd, Phoenix, AZ 85016"],
+        "country": "US",
+        "sources": ["https://www.bulgariandiocese.org/parishdirectory"],
+        "checked": "2026-11-28",
+        "phones": ["602-667-3262", "602-249-4777"],
+        "contact_sources": ["https://www.bulgariandiocese.org/parishdirectory"],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ukraine-ocu": [
+      {
+        "id": "us-az-ocu-phoenix-mary-protectress",
+        "parent": "ukraine-ocu",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Mary Protectress Ukrainian Orthodox Church",
+        "local": "Українська Православна Церква св. Покрови",
+        "dedication": "Protection of the Theotokos",
+        "seat": "Phoenix",
+        "address": ["1102 N 10th St, Phoenix, AZ 85006"],
+        "country": "US",
+        "sources": ["https://www.ocuusa.com/parishes"],
+        "checked": "2026-11-28",
+        "phones": ["602-615-1516", "623-516-9812"],
+        "contact_sources": ["https://www.ocuusa.com/parishes"],
+        "contact_checked": "2026-11-28"
+      }
+    ]
+  }
+}

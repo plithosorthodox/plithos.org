@@ -1,0 +1,341 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "AZ",
+  "checked": "2026-11-28",
+  "scope": "Current canonical Orthodox worship bodies in Arizona",
+  "published_summary": {
+    "oca-west": 5,
+    "oca-romanian": 2,
+    "ep-san-francisco": 10,
+    "antiochian-na": 4,
+    "ru-western-america-rocor": 12,
+    "serbian-western": 3,
+    "bulgarian-usa": 1,
+    "ukraine-ocu": 1,
+    "worship_bodies": 38
+  },
+  "type_summary": {
+    "Church": 26,
+    "Monastery": 6,
+    "Mission": 4,
+    "Cathedral": 1,
+    "Community": 1
+  },
+  "contact_summary": {
+    "with_body_site": 32,
+    "with_email": 29,
+    "with_phone": 37,
+    "with_any_contact": 37
+  },
+  "contact_value_summary": {
+    "public_emails": 66,
+    "public_phones": 69
+  },
+  "held_summary": {
+    "held_bodies": 0,
+    "scope_exclusions": 2
+  },
+  "assembly_comparison": {
+    "dated_listings": 17,
+    "current_matches": 17,
+    "held_stale_or_unconfirmed": 0,
+    "current_bodies_omitted": 21,
+    "sources": [
+      "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=6"
+    ]
+  },
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-west",
+      "current_count": 5,
+      "published_count": 5,
+      "result": "Five current Diocese of the West bodies on the OCA Arizona roster.",
+      "sources": ["https://www.oca.org/parishes/state/AZ"]
+    },
+    {
+      "parent": "oca-romanian",
+      "current_count": 2,
+      "published_count": 2,
+      "result": "Two current Romanian Episcopate bodies on the OCA Arizona roster.",
+      "sources": ["https://www.oca.org/parishes/state/AZ"]
+    },
+    {
+      "parent": "ep-san-francisco",
+      "current_count": 10,
+      "published_count": 10,
+      "result": "Nine current Metropolis of San Francisco parishes and missions plus one current GOARCH monastery.",
+      "sources": [
+        "https://sanfran.goarch.org/parishes/",
+        "https://www.goarch.org/-/st-anthony-monastery"
+      ]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 4,
+      "published_count": 4,
+      "result": "Four current Antiochian Archdiocese bodies.",
+      "sources": ["https://www.antiochian.us/parishes"]
+    },
+    {
+      "parent": "ru-western-america-rocor",
+      "current_count": 12,
+      "published_count": 12,
+      "result": "Nine bodies on the current Western American Diocese roster plus three separate current bodies on the current ROCOR Synod roster.",
+      "sources": [
+        "https://www.wadiocese.org/churches",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "parent": "serbian-western",
+      "current_count": 4,
+      "published_count": 3,
+      "result": "Four current Western American Diocese listings. Three distinct parish bodies publish here. Holy Monastery of St. Paisius is the same body also listed by ROCOR and publishes once under its controlling ROCOR roster.",
+      "sources": ["https://www.serborth.org/parishes?sortby=jurisdiction"]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 1,
+      "published_count": 1,
+      "result": "One current Bulgarian Eastern Orthodox Diocese body.",
+      "sources": ["https://www.bulgariandiocese.org/parishdirectory"]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 1,
+      "published_count": 1,
+      "result": "One current Orthodox Church of Ukraine Vicariate body.",
+      "sources": ["https://www.ocuusa.com/parishes"]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arizona body on the current diocesan roster.",
+      "sources": ["https://www.acrod.org/directories/search/parishes"]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arizona body in the Eastern American Diocese.",
+      "sources": ["https://www.easterndiocese.org/parishlistings"]
+    },
+    {
+      "parent": "serbian-midwestern",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arizona body in the New Gracanica and Midwestern American Diocese.",
+      "sources": ["https://newgracanica.org/parishes/"]
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arizona body in the Eastern American Diocese.",
+      "sources": ["https://eadiocese.org/churches?ds_state=AZ"]
+    },
+    {
+      "parent": "ru-mid-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arizona body in the Diocese of Chicago and Mid-America.",
+      "sources": ["https://chicagodiocese.org/directory.html"]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arizona body on the current Ukrainian Orthodox Church of the USA roster.",
+      "sources": ["https://www.uocofusa.org/directories_parishes"]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arizona body on the current Patriarchal Parishes roster.",
+      "sources": ["https://mospatusa.com/parishdirectory.html"]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arizona body on the current Romanian Metropolia roster.",
+      "sources": ["https://www.mitropolia.us/index.php/en/structure/parish-directory"]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arizona body on the current Macedonian Diocese roster.",
+      "sources": ["https://www.m-p-c.org/?page_id=164"]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arizona body on the current Georgian Eparchy roster.",
+      "sources": ["https://orthodox-europe.org/english/eparchies-and-representations/georgian-orthodox-church/diocese-of-north-america/"]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arizona body on the current Albanian Archdiocese roster.",
+      "sources": ["https://www.albanianarchdiocese.org/parish-directory"]
+    },
+    {
+      "parent": "ep-slavic-vicariate",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arizona body on the current Slavic Orthodox Vicariate roster.",
+      "sources": ["https://www.slavonic.org/en/parishes"]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arizona body on the current Palestinian-Jordanian Vicariate roster.",
+      "sources": ["https://www.goarch.org/-/palestinian-jordanian-vicariate"]
+    },
+    {
+      "parent": "ep-mon-st-irene",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Arizona body on the current Monastery of St. Irene Chrysovalantou roster.",
+      "sources": ["https://www.stirene.org/affiliated-parishes"]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "us-az-rocor-phoenix-anthony-kellion",
+      "name": "Stavropegial Kellion of St. Anthony the Great",
+      "seat": "Phoenix",
+      "status": "exclude-scope",
+      "reason": "The official record says this hermitage belongs to Holy Monastery of St. Anthony the Great, shares its Phoenix address, is not open to the public, and has no separate public worship identity.",
+      "sources": ["https://directory.synod.com/listing/445/stavropegial-kellion-of-st-anthony-the-great/"]
+    },
+    {
+      "candidate_id": "us-az-rocor-mountain-home-transfiguration-state-typo",
+      "name": "Holy Transfiguration Orthodox Church",
+      "seat": "Mountain Home",
+      "status": "exclude-geography",
+      "reason": "The global directory writes Arizona beside ZIP 72653. The ZIP, city, and parish identity are in Arkansas, so this is a state-field error rather than an Arizona body.",
+      "sources": ["https://directory.synod.com/listing/297/holy-transfiguration-orthodox-church/"]
+    }
+  ],
+  "reconciliations": [
+    {
+      "row_id": "us-az-goarch-florence-joseph-hesychast",
+      "result": "Current Metropolis roster adds this Florence parish beyond the older national and Assembly lists.",
+      "sources": ["https://sanfran.goarch.org/parishes/"]
+    },
+    {
+      "row_id": "us-az-goarch-lake-havasu-mission",
+      "result": "Current Metropolis roster adds this Lake Havasu mission beyond the older national and Assembly lists.",
+      "sources": ["https://sanfran.goarch.org/parishes/"]
+    },
+    {
+      "row_id": "us-az-goarch-florence-anthony-monastery",
+      "result": "Current GOARCH monastery page controls this body separately from the Metropolis parish roster.",
+      "sources": ["https://www.goarch.org/-/st-anthony-monastery"]
+    },
+    {
+      "row_id": "us-az-rocor-safford-paisius-monastery",
+      "result": "The current Serbian and ROCOR rosters list the same Safford monastery. It publishes once under the current ROCOR diocesan roster, with the Serbian listing retained as a dual-affiliation reconciliation.",
+      "sources": [
+        "https://www.wadiocese.org/parishes.html?type=details&id=53",
+        "https://www.serborth.org/parishes?sortby=jurisdiction"
+      ]
+    },
+    {
+      "row_id": "us-az-rocor-sun-city-all-saints-north-america",
+      "result": "Current Western American Diocese address in Sun City controls over the global directory's older Youngtown address, which is now occupied by Christ the Savior Church.",
+      "sources": [
+        "https://www.wadiocese.org/parishes.html?type=details&id=48",
+        "https://directory.synod.com/listing/291/all-saints-of-north-america-church/"
+      ]
+    },
+    {
+      "row_id": "us-az-rocor-phoenix-holy-archangels",
+      "result": "Current diocesan physical address and current body domain control over the global directory's mailing-only address and older domain.",
+      "sources": [
+        "https://www.wadiocese.org/parishes.html?type=details&id=36",
+        "https://directory.synod.com/listing/286/holy-archangels-church/"
+      ]
+    },
+    {
+      "row_id": "us-az-rocor-sedona-gregory-palamas",
+      "result": "Current diocesan Sedona address controls over the global directory's older Cornville address.",
+      "sources": [
+        "https://www.wadiocese.org/parishes.html?type=details&id=68",
+        "https://directory.synod.com/listing/580/st-gregory-palamas-church/"
+      ]
+    },
+    {
+      "row_id": "us-az-rocor-show-low-herman",
+      "result": "Current diocesan Show Low address controls over the global directory's older address and erroneous ZIP.",
+      "sources": [
+        "https://www.wadiocese.org/parishes.html?type=details&id=50",
+        "https://directory.synod.com/listing/582/st-herman-of-alaska-orthodox-church/"
+      ]
+    },
+    {
+      "row_id": "us-az-oca-mesa-john-evangelist",
+      "result": "Current OCA roster classifies the body as a church at its Mesa address. The dated Assembly listing preserves its former mission designation.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-we-temsje",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=6"
+      ]
+    },
+    {
+      "row_id": "us-az-antiochian-tucson-holy-resurrection",
+      "result": "The current body-owned Tucson domain controls over the former domain still carried by an older official roster record.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.holyresurrectiontucson.org/"
+      ]
+    }
+  ],
+  "contact_exclusions": [
+    {
+      "row_id": "us-az-goarch-chandler-katherine",
+      "value": "email@example.com",
+      "reason": "Template placeholder on the body site, not a public parish contact.",
+      "sources": ["https://stkatherineaz.org/contact-us/"]
+    },
+    {
+      "row_id": "us-az-goarch-florence-anthony-monastery",
+      "value": "[email protected]",
+      "reason": "Redacted display string on the official page, not a usable public address.",
+      "sources": ["https://www.goarch.org/-/st-anthony-monastery"]
+    },
+    {
+      "row_id": "us-az-antiochian-tucson-holy-resurrection",
+      "value": "admin@holyresurrection.us",
+      "reason": "Former-domain address from the jurisdiction record. The domain now resolves away from the parish and the current body site publishes a replacement contact.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.holyresurrectiontucson.org/contact"
+      ]
+    }
+  ],
+  "site_exclusions": [
+    {
+      "row_id": "us-az-rocor-phoenix-anthony-monastery",
+      "url": "https://www.facebook.com/Saint-Anthony-Orthodox-Monastery-205160138673/",
+      "reason": "Official record exposes a social profile rather than a body-owned website, so the body-site field remains empty.",
+      "sources": ["https://directory.synod.com/listing/288/holy-monastery-of-st-anthony-the-great/"]
+    },
+    {
+      "row_id": "us-az-antiochian-tucson-holy-resurrection",
+      "url": "https://www.holyresurrection.us/",
+      "reason": "Former parish domain now resolves away from the church. The current body-owned Tucson domain publishes instead.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.holyresurrectiontucson.org/"
+      ]
+    }
+  ]
+}
