@@ -1,0 +1,67 @@
+{
+  "checked": "2026-11-28",
+  "published_summary": {
+    "total": 76,
+    "parishes": 22,
+    "monasteries": 2,
+    "listed_chapel_category": 1
+  },
+  "source_reconciliations": [
+    {
+      "note": "Detailed parish roster has 22 entries; alphabetic index lists 20, omitting Saint Anastasia and Holy Trinity of Nea Philadelphia. The 2020 Church regulation lists 22 parish rows, though its extracted table places Holy Trinity of Irakleio under Nea Philadelphia. The 2026 Ionian Centre church is newer than the roster.",
+      "sources": [
+        "https://www.nif.gr/enories/",
+        "https://www.nif.gr/alfabitiko-euretirio-ieron-naon/",
+        "https://ecclesiagreece.gr/greek/press/ekklisia/2020_martios.pdf"
+      ]
+    },
+    {
+      "note": "The monastery in Skourta belongs to Nea Ionia despite its geographic location. Both the metropolis and Church of Greece list it there. A hyphen replaces the source dash under the house text rule.",
+      "sources": [
+        "https://www.nif.gr/ieres-mones/",
+        "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/neas-ionias-kai-philadelpheias"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "note": "Saint Stephen profile lists a chapel of Saint Stephen with the same wording as the relic immediately below; its narrative identifies a Saint Olga chapel instead. The latter is included; hold the list label as suspected copied text.",
+      "sources": [
+        "https://www.nif.gr/mitropoli/a-arxieratiki-periferia/ieros-naos-agiou-stefanou/"
+      ]
+    },
+    {
+      "note": "The Saint Nicholas hesychasterion in Aianteio, Salamis is listed as a metochion of Panachrantos. Its canonical relationship and phone are taken from the monastery profile despite its geographic location.",
+      "sources": [
+        "https://www.nif.gr/mitropoli/ieres-mones/androa-iera-moni-panagias-panaxrantou/"
+      ]
+    },
+    {
+      "note": "Panachrantos address differs between the metropolis at number 10 and Church of Greece at 15. The monastery profile address is published; verify the conflicting number before replacement.",
+      "sources": [
+        "https://www.nif.gr/mitropoli/ieres-mones/androa-iera-moni-panagias-panaxrantou/",
+        "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/neas-ionias-kai-philadelpheias"
+      ]
+    },
+    {
+      "note": "The Saints Basil and Kosmas profile lists a private Saint George chapel. The separate chapel profile names a privately owned Saint George chapel on the same street; likely the same place, but identity is not stated explicitly. It is counted once and the possible match needs confirmation.",
+      "sources": [
+        "https://www.nif.gr/mitropoli/c-arxieratiki-periferia/ieros-naos-agion-basileiou-megalou-kai-kosma-aitolou/",
+        "https://www.nif.gr/mitropoli/parekklisia/parekklision-agiou-georgiou-n-filadelfeias/"
+      ]
+    },
+    {
+      "note": "The Dormition cathedral's own contact page gives Koimiseos Theotokou 24. The metropolis profile gives the square rather than a street number; both can describe the same church. The body's own contact address is used.",
+      "sources": [
+        "https://www.panagiafiladelfeias.gr/pages/contact",
+        "https://www.nif.gr/mitropoli/c-arxieratiki-periferia/ieros-kathedrikos-naos-koimiseos-theotokou/"
+      ]
+    },
+    {
+      "note": "The Saint Nektarios profile lists both Saint Savvas and Apostle Paul among its chapels. The former is described in the narrative as an underground church, while the list describes the latter as underground. Their physical relationship needs verification.",
+      "sources": [
+        "https://www.nif.gr/mitropoli/d-arxieratiki-periferia/ieros-naos-agiou-nektariou/"
+      ]
+    }
+  ]
+}

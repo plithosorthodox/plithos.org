@@ -1,0 +1,86 @@
+{
+  "v": 1,
+  "countries": [
+    "GR"
+  ],
+  "checked": "2026-11-28",
+  "method": "The current metropolis comprehensive church page controls the parish roster. The institutional, monastery and cemetery pages supply the additional official categories. Detail pages supply names and contacts. Broken or conflicting official records are held rather than promoted.",
+  "published_summary": {
+    "gr-peiraeus": 45,
+    "total": 45,
+    "parishes": 30,
+    "institutional_and_chapel_bodies": 10,
+    "monasteries": 2,
+    "metochia": 1,
+    "cemetery_churches": 2,
+    "contact_bodies": 40,
+    "phone_bodies": 40,
+    "public_phone_values": 40,
+    "email_bodies": 16,
+    "public_email_values": 16,
+    "body_owned_sites": 10,
+    "address_bodies": 42
+  },
+  "candidates": [
+    {
+      "candidate_id": "gr-peiraeus-palaia-kokkinia-detail",
+      "parent": "gr-peiraeus",
+      "country": "GR",
+      "category": "unavailable-body-detail",
+      "status": "held",
+      "reason": "The comprehensive metropolis roster currently lists the Transfiguration church at Palaia Kokkinia, but its linked official detail page now returns 404. The body remains published from the current roster while its former address, telephone, email and external site are held until the metropolis restores or replaces the contact page.",
+      "sources": [
+        "https://imp.gr/ιεροί-ναοί/",
+        "https://imp.gr/μεταμόρφωση-σωτήρος-παλ-κοκκινιάς/"
+      ]
+    },
+    {
+      "candidate_id": "gr-peiraeus-evangelistria-renti",
+      "parent": "gr-peiraeus",
+      "country": "GR",
+      "category": "conflicting-official-record",
+      "status": "held",
+      "reason": "The institutional list names an Annunciation church at Renti, but its detail link has no body content, the page title names Saint John the Baptist at Renti, and the newer comprehensive roster omits it. It is held until the metropolis provides an unambiguous current body record.",
+      "sources": [
+        "https://imp.gr/ιδρυματικοί-ιεροί-ναοί-παρεκκλήσια/",
+        "https://imp.gr/ιερός-ναός-ευαγγελιστρίας-ρέντη-2/",
+        "https://imp.gr/ιεροί-ναοί/"
+      ]
+    },
+    {
+      "candidate_id": "gr-peiraeus-zoodochos-pigi-phone",
+      "parent": "gr-peiraeus",
+      "country": "GR",
+      "category": "contact-conflict",
+      "status": "reconciled",
+      "reason": "The current body detail gives 210 4918252. The older monastery page prints 210 4118.252, which has an extra digit and conflicts with the current detail. The current detail value is published and the malformed older value is held.",
+      "sources": [
+        "https://imp.gr/ιερός-ναός-ζωοδόχου-πηγής-παλαιάς-κοκ/",
+        "https://imp.gr/ιερά-μονή-ζωοδόχου-πηγής-παλαιάς-κοκκ/"
+      ]
+    },
+    {
+      "candidate_id": "gr-peiraeus-schisto-second-phone",
+      "parent": "gr-peiraeus",
+      "country": "GR",
+      "category": "ambiguous-contact",
+      "status": "held",
+      "reason": "The cemetery page prints a second Schisto telephone as 21040 10 320 - 25, which is not a single unambiguous number. The clear first number is published and the range-like second text is held.",
+      "sources": [
+        "https://imp.gr/κοιμητηριακοί-ιεροί-ναοί-2/"
+      ]
+    },
+    {
+      "candidate_id": "gr-peiraeus-fax-only",
+      "parent": "gr-peiraeus",
+      "country": "GR",
+      "category": "fax-only-contact",
+      "status": "held",
+      "reason": "The Saint John Orphanage chapel and Saint Olga Naval Hospital chapel pages publish fax numbers but no voice telephone. Fax numbers are not presented as telephone contacts.",
+      "sources": [
+        "https://imp.gr/ιερός-ναός-αγίου-ιωάννου-χατζηκυριακ-2/",
+        "https://imp.gr/ιερός-ναός-αγίας-όλγας-ννπ/"
+      ]
+    }
+  ]
+}

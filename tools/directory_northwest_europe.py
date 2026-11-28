@@ -117,6 +117,7 @@ import directory_microstates
 import directory_mithymna_country
 import directory_mytilene_country
 import directory_nea_krini_country
+import directory_nea_ionia_country
 import directory_nea_smyrni_country
 import directory_neapolis_stavroupolis_country
 import directory_netherlands
@@ -128,6 +129,7 @@ import directory_norway
 import directory_palestine
 import directory_paramythia_country
 import directory_peristerion_country
+import directory_peiraeus_country
 import directory_philippines
 import directory_philippoi_country
 import directory_phlorina_country
@@ -165,6 +167,8 @@ import directory_tanzania
 import directory_syria
 import directory_turkey
 import directory_ukraine_country
+import directory_united_states
+import directory_united_states_ohio
 import directory_xanthi_country
 
 
@@ -274,6 +278,7 @@ SOURCE_MODULES = (
     directory_mithymna_country,
     directory_mytilene_country,
     directory_nea_krini_country,
+    directory_nea_ionia_country,
     directory_nea_smyrni_country,
     directory_neapolis_stavroupolis_country,
     directory_netherlands,
@@ -285,6 +290,7 @@ SOURCE_MODULES = (
     directory_palestine,
     directory_paramythia_country,
     directory_peristerion_country,
+    directory_peiraeus_country,
     directory_philippoi_country,
     directory_phlorina_country,
     directory_poland,
@@ -320,6 +326,8 @@ SOURCE_MODULES = (
     directory_tanzania,
     directory_turkey,
     directory_ukraine_country,
+    directory_united_states,
+    directory_united_states_ohio,
     directory_xanthi_country,
 )
 DIRECT_PARENTS = {"romania", "russia", "serbia"}
@@ -464,9 +472,9 @@ def build():
         else:
             payload["countries"] = scope
     row_count = sum(len(p["rows"]) for p in payloads.values())
-    if len(payloads) != 421 or row_count != 33912:
+    if len(payloads) != 437 or row_count != 34156:
         raise ValueError(
-            "combined country branches must publish 421 parents and 33912 "
+            "combined country branches must publish 437 parents and 34156 "
             "rows, got %d parents and %d rows" %
             (len(payloads), row_count))
     return dict(sorted(payloads.items()))
@@ -535,7 +543,7 @@ def main():
         for error in errors:
             print(error, file=sys.stderr)
         return 1
-    print("Combined country branches: 421 parents, 33912 subordinate bodies")
+    print("Combined country branches: 437 parents, 34156 subordinate bodies")
     return 0
 
 

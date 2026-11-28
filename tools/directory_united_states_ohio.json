@@ -1,0 +1,3362 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "OH",
+  "checked": "2026-11-28",
+  "rows_by_parent": {
+    "acrod": [
+      {
+        "id": "us-oh-acrod-0065",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "address": [
+          "70600 Barton Road, St. Clairsville, OH 43950"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=OH&deanery=&searchType=parish",
+          "https://www.acrod.org/directories/parishview?parish=0065",
+          "https://www.stnicholasbarton.org"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stnicholasbarton.org",
+        "emails": [
+          "stnicholas777@yahoo.com"
+        ],
+        "phones": [
+          "(740) 695-9533"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/parishview?parish=0065"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "Vespers: Saturdays & Eve of Great Feasts: 6:00 pm",
+          "Liturgy: Sunday: 10:00 am"
+        ]
+      },
+      {
+        "id": "us-oh-acrod-0067",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Dormition of the Blessed Virgin Mary Chapel",
+        "local": "Dormition of the Blessed Virgin Mary Chapel",
+        "dedication": "Dormition of the Blessed Virgin Mary",
+        "address": [
+          "91 South Arlington Avenue, Akron, OH 44306"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=OH&deanery=&searchType=parish",
+          "https://www.acrod.org/directories/parishview?parish=0067"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "dzuder@neo.rr.com"
+        ],
+        "phones": [
+          "(330) 835-4840"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/parishview?parish=0067"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "Liturgy: Sunday: 9:30 am"
+        ]
+      },
+      {
+        "id": "us-oh-acrod-0068",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "address": [
+          "2053 North Road, NE, Warren, OH 44483"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=OH&deanery=&searchType=parish",
+          "https://www.acrod.org/directories/parishview?parish=0068"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr.timothy.paproski@gmail.com"
+        ],
+        "phones": [
+          "(330) 372-6240"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/parishview?parish=0068"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "Vespers: Saturdays 4:00 pm. Eve of Holy Days 6:00 pm",
+          "Liturgy: Sunday: 10:00 am Holy Days: 9:00 am"
+        ]
+      },
+      {
+        "id": "us-oh-acrod-0069",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Michael's Church",
+        "local": "St. Michael's Church",
+        "dedication": "St. Michael's",
+        "address": [
+          "125 Steel Street, Youngstown, OH 44509"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=OH&deanery=&searchType=parish",
+          "https://www.acrod.org/directories/parishview?parish=0069"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "(330) 799-8133"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/parishview?parish=0069"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "Liturgy: Sunday: 9:30 am"
+        ]
+      },
+      {
+        "id": "us-oh-acrod-0089",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Cross Church",
+        "local": "Holy Cross Church",
+        "dedication": "Holy Cross",
+        "address": [
+          "1015 Chambers Road, Columbus, OH 43212"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=OH&deanery=&searchType=parish",
+          "https://www.acrod.org/directories/parishview?parish=0089",
+          "https://www.holycrossorthodox.com"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.holycrossorthodox.com",
+        "emails": [
+          "HolyCrossOrthodox@gmail.com"
+        ],
+        "phones": [
+          "(614) 825-0826"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/parishview?parish=0089"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "Vespers: Saturdays: 5:30 pm",
+          "Liturgy: Sunday: 9:30 am; Feast Days: Contact The Church"
+        ]
+      }
+    ],
+    "ep-pittsburgh": [
+      {
+        "id": "us-oh-goa-akron-annunciation",
+        "parent": "ep-pittsburgh",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Annunciation Church",
+        "local": "Annunciation Church",
+        "dedication": "Annunciation",
+        "address": [
+          "129 South Union Street, Akron, OH 44304-1518"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.annunciationakron.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.annunciationakron.org/",
+        "emails": [
+          "FRDK@annunciationakron.org",
+          "nmanuel@annunciationakron.org",
+          "office@annunciationakron.org"
+        ],
+        "phones": [
+          "(330) 434-0000"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.annunciationakron.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-goa-belpre-saint-james-the-brother-of-the-lord-orthodox",
+        "parent": "ep-pittsburgh",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saint James the Brother of the Lord Orthodox Church",
+        "local": "Saint James the Brother of the Lord Orthodox Church",
+        "dedication": "Saint James the Brother of the Lord Orthodox",
+        "address": [
+          "120 Maple St, Belpre, OH 45714"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://stjamesbelpre.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://stjamesbelpre.org/",
+        "phones": [
+          "(740) 423-6674"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-goa-campbell-archangel-michael",
+        "parent": "ep-pittsburgh",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Archangel Michael Church",
+        "local": "Archangel Michael Church",
+        "dedication": "Archangel Michael",
+        "address": [
+          "401 12th Street, Campbell, OH 44405-1454"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.archangelmichael.oh.goarch.org"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.archangelmichael.oh.goarch.org",
+        "emails": [
+          "archangel@zoominternet.net"
+        ],
+        "phones": [
+          "(330) 755-3596"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.archangelmichael.oh.goarch.org"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-goa-canton-holy-trinity",
+        "parent": "ep-pittsburgh",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "dedication": "Holy Trinity",
+        "address": [
+          "4705 Fairhaven Avenue Northwest, Canton, OH 44709-1348"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.htgoc.net"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.htgoc.net",
+        "emails": [
+          "office@htgoc.net"
+        ],
+        "phones": [
+          "(330) 494-8770"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.htgoc.net"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-goa-canton-st-haralambos",
+        "parent": "ep-pittsburgh",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Haralambos Church",
+        "local": "St. Haralambos Church",
+        "dedication": "St. Haralambos",
+        "address": [
+          "251 25th Street Northwest, Canton, OH 44709-3923"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "(330) 454-7278"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-goa-cincinnati-holy-trinity-st-nicholas",
+        "parent": "ep-pittsburgh",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity - St. Nicholas Church",
+        "local": "Holy Trinity - St. Nicholas Church",
+        "dedication": "Holy Trinity - St. Nicholas",
+        "address": [
+          "7000 Winton Road, Cincinnati, OH 45224-1331"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.htsnchurch.org"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.htsnchurch.org",
+        "emails": [
+          "FrMark@htsnchurch.org",
+          "office@htsnchurch.org",
+          "ccjonson@cinci.rr.com"
+        ],
+        "phones": [
+          "(513) 591-0030"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.htsnchurch.org"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-goa-cleveland-annunciation",
+        "parent": "ep-pittsburgh",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Annunciation Church",
+        "local": "Annunciation Church",
+        "dedication": "Annunciation",
+        "address": [
+          "2187 West 14th Street, Cleveland, OH 44113-3609"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.annunciationcleveland.net"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.annunciationcleveland.net",
+        "emails": [
+          "office@annunciationcleveland.net"
+        ],
+        "phones": [
+          "(216) 861-0116"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.annunciationcleveland.net"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-goa-cleveland-sts-constantine-helen",
+        "parent": "ep-pittsburgh",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Sts. Constantine & Helen Cathedral",
+        "local": "Sts. Constantine & Helen Cathedral",
+        "dedication": "Sts. Constantine & Helen",
+        "address": [
+          "3352 Mayfield Road, Cleveland, OH 44118-1330"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.stsconstantine.com"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stsconstantine.com",
+        "phones": [
+          "(216) 932-3300"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-goa-columbus-annunciation",
+        "parent": "ep-pittsburgh",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Annunciation Cathedral",
+        "local": "Annunciation Cathedral",
+        "dedication": "Annunciation",
+        "address": [
+          "555 North High Street, Columbus, OH 43215-2068"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://greekcathedral.com/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://greekcathedral.com/",
+        "phones": [
+          "(614) 224-9020"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-goa-dayton-annunciation",
+        "parent": "ep-pittsburgh",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Annunciation Church",
+        "local": "Annunciation Church",
+        "dedication": "Annunciation",
+        "address": [
+          "500 Belmonte Park North, Dayton, OH 45405-4705"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.daytonannunciation.org"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.daytonannunciation.org",
+        "emails": [
+          "office@daytonannunciation.org"
+        ],
+        "phones": [
+          "(937) 224-0601"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.daytonannunciation.org"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-goa-lorain-st-nicholas",
+        "parent": "ep-pittsburgh",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "address": [
+          "2000 Tower Boulevard, Lorain, OH 44053-3034"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.stnlorain.com/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stnlorain.com/",
+        "phones": [
+          "(440) 960-2992"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-goa-mansfield-sts-constantine-helen",
+        "parent": "ep-pittsburgh",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Sts. Constantine & Helen Church",
+        "local": "Sts. Constantine & Helen Church",
+        "dedication": "Sts. Constantine & Helen",
+        "address": [
+          "265 West 3rd Street, Mansfield, OH 44903-7200"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.greekorthodoxmansfield.org"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.greekorthodoxmansfield.org",
+        "emails": [
+          "greekorthodoxmansfield@gmail.com"
+        ],
+        "phones": [
+          "(419) 526-0129"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.greekorthodoxmansfield.org"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-goa-martins-ferry-zoodochos-peghe",
+        "parent": "ep-pittsburgh",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Zoodochos Peghe Church",
+        "local": "Zoodochos Peghe Church",
+        "dedication": "Zoodochos Peghe",
+        "address": [
+          "314 North 5th Street # 316, Martins Ferry, OH 43935-1647"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.lifegivingfount.oh.goarch.org"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.lifegivingfount.oh.goarch.org",
+        "emails": [
+          "Fr.Michael@lifegivingfount.oh.goarch.org",
+          "office@lifegivingfount.oh.goarch.org"
+        ],
+        "phones": [
+          "(740) 633-3707"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.lifegivingfount.oh.goarch.org"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-goa-massillon-st-george",
+        "parent": "ep-pittsburgh",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "address": [
+          "364 1st Street Southeast, Massillon, OH 44646-6718"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.stgeorgemassillon.org"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stgeorgemassillon.org",
+        "phones": [
+          "(330) 832-3659"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-goa-middletown-sts-constantine-helen",
+        "parent": "ep-pittsburgh",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Sts. Constantine & Helen Church",
+        "local": "Sts. Constantine & Helen Church",
+        "dedication": "Sts. Constantine & Helen",
+        "address": [
+          "2500 Grand Avenue, Middletown, OH 45044-4712"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.gostsconstantineandhelen.org"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.gostsconstantineandhelen.org",
+        "phones": [
+          "(513) 422-2312"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-goa-north-royalton-st-paul",
+        "parent": "ep-pittsburgh",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Paul Church",
+        "local": "St. Paul Church",
+        "dedication": "St. Paul",
+        "address": [
+          "4548 Wallings Road, North Royalton, OH 44133-3121"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.stpaulgoc.org"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stpaulgoc.org",
+        "phones": [
+          "(440) 237-8998"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-goa-rocky-river-st-demetrios",
+        "parent": "ep-pittsburgh",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Demetrios Church",
+        "local": "St. Demetrios Church",
+        "dedication": "St. Demetrios",
+        "address": [
+          "22909 Center Ridge Road, Rocky River, OH 44116-3047"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://saintdemetriosrr.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://saintdemetriosrr.org/",
+        "emails": [
+          "alentz@saintdemetriosrr.org",
+          "office@saintdemetriosrr.org",
+          "opsmgr@saintdemetriosrr.org"
+        ],
+        "phones": [
+          "(440) 331-2246"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://saintdemetriosrr.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-goa-springfield-assumption-church-of-the-blessed-virgin",
+        "parent": "ep-pittsburgh",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Assumption Church of the Blessed Virgin",
+        "local": "Assumption Church of the Blessed Virgin",
+        "dedication": "Assumption Church of the Blessed Virgin",
+        "address": [
+          "1127 East High Street, Springfield, OH 45505-1376"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.assumption.oh.goarch.org"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.assumption.oh.goarch.org",
+        "emails": [
+          "father1d1@gmail.com"
+        ],
+        "phones": [
+          "(937) 322-8169"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.assumption.oh.goarch.org"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-goa-steubenville-holy-trinity",
+        "parent": "ep-pittsburgh",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "dedication": "Holy Trinity",
+        "address": [
+          "Post Office Box 788, Steubenville, OH 43952-5788"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.holytrinitystb.org"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.holytrinitystb.org",
+        "emails": [
+          "office@holytrinitystb.org"
+        ],
+        "phones": [
+          "(740) 282-9835"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.holytrinitystb.org"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-goa-toledo-holy-trinity",
+        "parent": "ep-pittsburgh",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Holy Trinity Cathedral",
+        "local": "Holy Trinity Cathedral",
+        "dedication": "Holy Trinity",
+        "address": [
+          "740 Superior Street, Toledo, OH 43604-1737"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.holytrinitytoledo.com"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.holytrinitytoledo.com",
+        "phones": [
+          "(419) 243-9189"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-goa-warren-st-demetrios",
+        "parent": "ep-pittsburgh",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Demetrios Church",
+        "local": "St. Demetrios Church",
+        "dedication": "St. Demetrios",
+        "address": [
+          "429 High Street, Νortheast, Warren, OH 44481"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://saintdemetrioswarren.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://saintdemetrioswarren.org/",
+        "phones": [
+          "(330) 394-9021"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-goa-youngstown-st-john",
+        "parent": "ep-pittsburgh",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John Church",
+        "local": "St. John Church",
+        "dedication": "St. John",
+        "address": [
+          "4955 Glenwood Avenue, Youngstown, OH 44512-1460"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.stjohnboardman.org"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stjohnboardman.org",
+        "phones": [
+          "(330) 788-5257"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-goa-youngstown-st-nicholas",
+        "parent": "ep-pittsburgh",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "address": [
+          "220 North Walnut Street, Youngstown, OH 44503-1623"
+        ],
+        "country": "US",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.stnicksyou.com"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stnicksyou.com",
+        "emails": [
+          "frjdistefano@yahoo.com"
+        ],
+        "phones": [
+          "(330) 743-5493"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=41",
+          "https://www.stnicksyou.com"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "antiochian-na": [
+      {
+        "id": "us-oh-antiochian-akron-st-george",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "address": [
+          "3204 Ridgewood Rd., Akron, OH 44333-3116"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "mail@stgeorgeakron.com"
+        ],
+        "phones": [
+          "(330) 666-7116"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-antiochian-bainbridge-st-luke-the-evangelist",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Luke the Evangelist Church",
+        "local": "St. Luke the Evangelist Church",
+        "dedication": "St. Luke the Evangelist",
+        "address": [
+          "18046 Chillicothe Rd., Bainbridge, OH 44023-4875"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stluke.us"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stluke.us",
+        "emails": [
+          "info@saintlukeorthodoxchurch.org"
+        ],
+        "phones": [
+          "(440) 384-3285"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-antiochian-canton-st-george",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "address": [
+          "1118 Cherry Ave., NE, Canton, OH 44704-1036"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stgeorgecanton.com/index.html"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stgeorgecanton.com/index.html",
+        "emails": [
+          "stgeorgecanton@sbcglobal.net"
+        ],
+        "phones": [
+          "(330) 455-8482"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-antiochian-cleveland-st-george",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "address": [
+          "2587 W 14th St., Cleveland, OH 44113-4487"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stgeorgecleveland.com"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stgeorgecleveland.com",
+        "emails": [
+          "office@stgeorgecleveland.com"
+        ],
+        "phones": [
+          "(216) 781-9020"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-antiochian-loveland-st-james",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. James Church",
+        "local": "St. James Church",
+        "dedication": "St. James",
+        "address": [
+          "6577 Branch Hill Miamiville Rd., Loveland, OH 45140-8898"
+        ],
+        "country": "US",
+          "sources": [
+            "https://www.antiochian.us/parishes"
+          ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fatherhouli@yahoo.com"
+        ],
+        "phones": [
+          "(513) 583-9600"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-antiochian-n-royalton-st-matthew",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Matthew Church",
+        "local": "St. Matthew Church",
+        "dedication": "St. Matthew",
+        "address": [
+          "10383 Albion Rd., N Royalton, OH 44133-1408"
+        ],
+        "country": "US",
+          "sources": [
+            "https://www.antiochian.us/parishes"
+          ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fatherharmon@wowway.com"
+        ],
+        "phones": [
+          "(440) 582-5673"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-antiochian-sunbury-st-barnabas-the-apostle",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Barnabas the Apostle Church",
+        "local": "St. Barnabas the Apostle Church",
+        "dedication": "St. Barnabas the Apostle",
+        "address": [
+          "415 Perfect Dr., Sunbury, OH 43074-9458"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frathanasius@earthlink.net"
+        ],
+        "phones": [
+          "(614) 891-7748"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-antiochian-sylvania-st-elias",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Elias Church",
+        "local": "St. Elias Church",
+        "dedication": "St. Elias",
+        "address": [
+          "4940 Harroun Road, Sylvania, OH 43560-2106"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "office@mystelias.com"
+        ],
+        "phones": [
+          "(419) 882-4037"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-antiochian-toledo-st-george",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. George Cathedral",
+        "local": "St. George Cathedral",
+        "dedication": "St. George",
+        "address": [
+          "3754 Woodley Rd., Toledo, OH 43606-1159"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "stgeorge@bex.net"
+        ],
+        "phones": [
+          "(419) 475-7054"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-antiochian-youngstown-st-mark",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Mark Church",
+        "local": "St. Mark Church",
+        "dedication": "St. Mark",
+        "address": [
+          "3560 Logan Way, Youngstown, OH 44505-1644"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.saintmarkorthodoxchurch.org"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.saintmarkorthodoxchurch.org",
+        "emails": [
+          "fr.danielr@yahoo.com"
+        ],
+        "phones": [
+          "(330) 759-8383"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "oca-albanian": [
+      {
+        "id": "us-oh-oca-clesep",
+        "parent": "oca-albanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. E. Premte Church",
+        "local": "St. E. Premte Church",
+        "dedication": "St. E. Premte",
+        "address": [
+          "10716 Jasper Rd Cleveland, OH 44111"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-al-clesep"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "chancery@albanianarchdiocese.org"
+        ],
+        "phones": [
+          "617-268-1275",
+          "216-433-0280"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-al-clesep"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "10:30 AM Divine Liturgy. Sunday Morning"
+        ],
+        "founded": "Founded 1938",
+        "site": "https://stepremte.org/"
+      }
+    ],
+    "oca-bulgarian": [
+      {
+        "id": "us-oh-oca-akrspe",
+        "parent": "oca-bulgarian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Elia the Prophet Church",
+        "local": "St. Elia the Prophet Church",
+        "dedication": "St. Elia the Prophet",
+        "address": [
+          "64 W Wilbeth Rd Akron, OH 44301"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-bu-akrspe"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "prophetelia1946@gmail.com"
+        ],
+        "phones": [
+          "330-724-7009",
+          "330-336-6127"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-bu-akrspe"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "All services are in English.",
+          "5:00 PM Great Vespers and Confessions. Saturday Evening",
+          "9:45 AM Hours, 10:00 AM Divine Liturgy. (Liturgy is at 9:30 AM from June through August) Sunday Morning",
+          "11:15 AM Church School. Sunday Morning",
+          "6:00 PM Liturgy of the Presanctified Gifts. Wednesday & Friday Evenings During Great Lent",
+          "6:00 PM Vesperal Divine Liturgy (if eve falls on Tuesday through Friday). Eves of Great Feasts",
+          "For a complete list of upcoming services, please visit the Calendar on the parish website."
+        ],
+        "founded": "Founded 1946"
+      },
+      {
+        "id": "us-oh-oca-allsnz",
+        "parent": "oca-bulgarian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nikolai Church",
+        "local": "St. Nikolai Church",
+        "dedication": "St. Nikolai",
+        "address": [
+          "9837 State St Louisville, OH 44641"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-bu-allsnz"
+        ],
+        "checked": "2026-11-28",
+        "services": [
+          "5:00 PM Great Vespers Saturday Evening",
+          "9:30 AM Divine Liturgy Sunday Morning",
+          "For a complete list of upcoming services, please visit the EVENTS on the parish website."
+        ],
+        "founded": "Founded 2013",
+        "site": "https://www.stnikolaiorthodoxchurch.org/"
+      },
+      {
+        "id": "us-oh-oca-lorscm",
+        "parent": "oca-bulgarian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "SS. Cyril and Methodius Church",
+        "local": "SS. Cyril and Methodius Church",
+        "dedication": "SS. Cyril and Methodius",
+        "address": [
+          "3056 Reeves Ave Lorain, OH 44052"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-bu-lorscm"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "440-476-2638",
+          "440-879-1229"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-bu-lorscm"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "5:00 PM Vespers (as announced). Saturday Evening",
+          "10:00 AM Divine Liturgy. Sunday Morning",
+          "For a complete list of upcoming services, please visit the Monthly Calendar on the parish website."
+        ],
+        "founded": "Founded 1933",
+        "site": "https://stscyrilandmethodius.org/"
+      },
+      {
+        "id": "us-oh-oca-rsfenm",
+        "parent": "oca-bulgarian",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Elizabeth the New Martyr Mission",
+        "local": "St. Elizabeth the New Martyr Mission",
+        "dedication": "St. Elizabeth the New Martyr",
+        "address": [
+          "28010 E Broadway St Walbridge, OH 43465-9403"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-bu-rsfenm"
+        ],
+        "checked": "2026-11-28",
+        "services": [
+          "4:00 PM Great Vespers. Saturday Evening",
+          "9:30 AM Divine Liturgy. Sunday Morning",
+          "7:25am Divine Liturgy. Wednesday morning",
+          "6:00 PM Daily Vespers. Wednesday Evening"
+        ],
+        "founded": "Founded 2023",
+        "site": "https://stelizabethmartyr.org/"
+      },
+      {
+        "id": "us-oh-oca-ynghgc",
+        "parent": "oca-bulgarian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Ghost Church",
+        "local": "Holy Ghost Church",
+        "dedication": "Holy Ghost",
+        "address": [
+          "18 S Richview Ave Youngstown, OH 44509"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-bu-ynghgc"
+        ],
+        "checked": "2026-11-28",
+        "services": [
+          "All services are in English.",
+          "6:00 PM Great Vespers. Saturday Evening",
+          "9:40 AM Hours; 10:00 AM Divine Liturgy. Sunday Morning",
+          "9:30 AM Divine Liturgy. Mornings of Great Feasts"
+        ],
+        "founded": "Founded 1936"
+      }
+    ],
+    "oca-midwest": [
+      {
+        "id": "us-oh-oca-atsses",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "St. Ephraim the Syrian Chapel",
+        "local": "St. Ephraim the Syrian Chapel",
+        "dedication": "St. Ephraim the Syrian",
+        "address": [
+          "Christ Lutheran Church 69 Mill St Athens, OH 45701"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-mw-atsses"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frnick65@gmail.com",
+          "maryannsgunderson@gmail.com"
+        ],
+        "phones": [
+          "330-628-1333",
+          "740-590-1218"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-atsses"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "9:40 AM Hours; 10:00 AM Divine Liturgy followed by coffee hour. Saturday Morning (Services are typically held the first and third Saturday of the month, but please check the parish website or contact Fr. Nick in advance to confirm service schedule.)",
+          "Confessions are heard by appointment, after Divine Liturgy, or after Vespers when scheduled."
+        ],
+        "founded": "Founded 2010"
+      },
+      {
+        "id": "us-oh-oca-brosmc",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Archangel Michael Church",
+        "local": "Archangel Michael Church",
+        "dedication": "Archangel Michael",
+        "address": [
+          "5025 E Mill Rd Broadview Heights, OH 44147"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-mw-brosmc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frjohn@stmichaelscleveland.org",
+          "ddimitrijevs@ameritech.net",
+          "Benwharton19@gmail.com",
+          "theangellines@gmail.com",
+          "sarahmindala@gmail.com",
+          "info@stmichaelscleveland.org"
+        ],
+        "phones": [
+          "216-346-5741",
+          "440-225-4822",
+          "609-500-2696",
+          "330-592-7153",
+          "440-526-5192"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-brosmc"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "5:00 PM Great Vespers Saturday Evening",
+          "10:00 AM Divine Liturgy (9:30 AM from Memorial Day through Labor Day) Sunday Morning",
+          "On the SECOND WEDNESDAY OF THE MONTH, 9:30 AM Molieben for the ill-afflicted and infirm Wednesday Morning",
+          "7:00 PM Great Vespers Eves of Great Feasts",
+          "10:00 AM Divine Liturgy (9:30 AM from Memorial Day through Labor Day) Mornings of Great Feasts",
+          "7:00 PM Liturgy of the Presanctified Gifts Wednesday Evenings in Great Lent",
+          "10:00 AM Liturgy of the Presanctified Gifts Friday Mornings in Great Lent",
+          "7:00 PM Akathist to the Crucified Christ Friday Evenings in Great Lent",
+          "For a complete list of upcoming services, please visit the Schedule/Upcoming Calendar on the parish website."
+        ],
+        "founded": "Founded 1922",
+        "site": "https://stmichaelscleveland.org/"
+      },
+      {
+        "id": "us-oh-oca-byecsc",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Christ the Saviour Church",
+        "local": "Christ the Saviour Church",
+        "dedication": "Christ the Saviour",
+        "address": [
+          "286 S 5th St Byesville, OH 43723"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-mw-byecsc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frbenjaminj@gmail.com",
+          "fedorko3@yahoo.com",
+          "cook72@frontier.com"
+        ],
+        "phones": [
+          "567-356-1777",
+          "740-452-0519",
+          "740-685-2327"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-byecsc"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "9:40 AM Hours, 10:00 AM Divine Liturgy followed by coffee hour. Sunday Morning",
+          "Confessions are heard by appointment, after Divine Liturgy or after Saturday Vespers when scheduled.",
+          "Please refer questions concerning services outside of Sunday Morning to Fr. Benjamin."
+        ],
+        "founded": "Founded 1967",
+        "site": "https://www.orthodoxohio.org/"
+      },
+      {
+        "id": "us-oh-oca-cakhac",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Assumption Church",
+        "local": "Holy Assumption Church",
+        "dedication": "Holy Assumption",
+        "address": [
+          "2027 18th St NE Canton, OH 44705-2175"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-mw-cakhac"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "arutz@svots.edu",
+          "mestudebaker@yahoo.com"
+        ],
+        "phones": [
+          "330-455-9146",
+          "330-655-9638",
+          "330-327-8618"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-cakhac"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "All services are in English.",
+          "5:00 PM Great Vespers. Saturday Evening",
+          "9:10 AM Hours; 9:30 AM Divine Liturgy. Sunday Morning",
+          "11:30 AM Christian Education. Sunday Morning",
+          "6:30 PM Vespers Wednesday Evening",
+          "Please call for Festal or Lenten Services."
+        ],
+        "founded": "Founded 1958",
+        "site": "https://holyassumption.net"
+      },
+      {
+        "id": "us-oh-oca-camsjb",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Baptist Church",
+        "local": "St. John the Baptist Church",
+        "dedication": "St. John the Baptist",
+        "address": [
+          "301 Struthers-Liberty Rd Campbell, OH 44405"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-mw-camsjb"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "padrebartek@gmail.com",
+          "fishnik@aol.com",
+          "rewill@zoominternet.net",
+          "my3sons831@hotmail.com"
+        ],
+        "phones": [
+          "570-212-8747",
+          "330-542-9380",
+          "724-738-0722",
+          "330-398-3700"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-camsjb"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "6:00 PM EDT (Daylight Savings) / 4:00 PM EST (Standard Time) Great Vespers and Confessions. Saturday Evening",
+          "10:00 AM Divine Liturgy. Sunday Morning",
+          "6:00 PM Vespers and Confessions; Eves of Great Feasts",
+          "9:00 AM Divine Liturgy. Mornings of Great Feasts",
+          "General Confession is held on the last Saturday of the month at 6:00 PM. No General Confession during Great Lent. General Confession",
+          "For a complete list of services, please visit the monthly calendar on the parish website ."
+        ],
+        "founded": "Founded 1917",
+        "site": "https://www.stjohnthebaptist-campbell.org"
+      },
+      {
+        "id": "us-oh-oca-clestk",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. Theodosius Cathedral",
+        "local": "St. Theodosius Cathedral",
+        "dedication": "St. Theodosius",
+        "address": [
+          "733 Starkweather Ave Cleveland, OH 44113-4642"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-mw-clestk"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "st.theodosiuscathedral@gmail.com",
+          "mtabeling@sbcglobal.net"
+        ],
+        "phones": [
+          "440-732-8182",
+          "216-283-4061"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-clestk"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "6:00 PM Great Vespers. Saturday Evening",
+          "9:00 AM Divine Liturgy, fellowship Hour. Sunday Morning",
+          "6:00 PM Great Vespers. Eves of Great Feasts",
+          "9:00 AM Divine Liturgy. Mornings of Great Feasts",
+          "For a complete list of upcoming services, please visit the Monthly Calendar on the parish website."
+        ],
+        "founded": "Founded 1896",
+        "site": "https://www.sttheodosius.org"
+      },
+      {
+        "id": "us-oh-oca-cmhsgn",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Gregory of Nyssa Church",
+        "local": "St. Gregory of Nyssa Church",
+        "dedication": "St. Gregory of Nyssa",
+        "address": [
+          "2219 Summit St Columbus, OH 43201"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-mw-cmhsgn"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frstephenfrase@yahoo.com",
+          "barbaraann331@yahoo.com"
+        ],
+        "phones": [
+          "614-572-3942"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-cmhsgn"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "6:00 PM Vespers, Confessions. Saturday Evening",
+          "9:10 AM Hours; 9:30 AM Divine Liturgy followed by coffee hour, and Church School (months of September through May). Sunday Morning",
+          "For a complete list of upcoming services, please visit the Monthly Calendar on the parish website.",
+          "Confessions are heard after Saturday Vespers and as arranged with clergy. Confessions",
+          "Please call Fr. Stephen Frase at 614-572-3942 or email him at frstephenfrase@yahoo.com for additional information."
+        ],
+        "founded": "Founded 1983",
+        "site": "https://stgregs.info/"
+      },
+      {
+        "id": "us-oh-oca-colsnc",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas the Wonderworker Church",
+        "local": "St. Nicholas the Wonderworker Church",
+        "dedication": "St. Nicholas the Wonderworker",
+        "address": [
+          "191 King Ave (Corner of King & Forsythe) Columbus, OH"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-mw-colsnc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frmiroljub@snwoca.org"
+        ],
+        "phones": [
+          "614-889-2461"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-colsnc"
+        ],
+        "contact_checked": "2026-11-28",
+        "founded": "Founded 2000",
+        "site": "https://www.snwoca.org"
+      },
+      {
+        "id": "us-oh-oca-cvgcsm",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Christ the Savior / Holy Spirit Church",
+        "local": "Christ the Savior / Holy Spirit Church",
+        "dedication": "Christ the Savior / Holy Spirit",
+        "address": [
+          "4285 Ashland Ave Cincinnati, OH 45212"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-mw-cvgcsm"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "steven.k@zoomtown.com",
+          "cole.schlafer@students.stots.edu"
+        ],
+        "phones": [
+          "513-521-0934",
+          "216-926-1851",
+          "513-518-5878",
+          "513-319-2182"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-cvgcsm"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "Vespers is served at 7:00 PM on differing days (call for schedule). Daily�Evening",
+          "6:00 PM Great Vespers followed by Confessions. Saturday Evening",
+          "9:30 AM Divine Liturgy followed by Church School for the children and a short discussion time for the adults. Sunday Morning",
+          "9:10 AM Hours. Sunday Morning",
+          "8:30 AM Matins (only on some Sundays�call for schedule). Sunday Morning",
+          "7:00 PM Lenten Vespers (DURING GREAT LENT). Sunday Evening",
+          "7:00 PM Great Vespers with Litiya. Eves of Great Feasts",
+          "6:00 PM Liturgy of the Presanctified Gifts. Wednesday Evenings in Great Lent",
+          "7:00 PM Vespers with a Lenten Discussion. Friday Evenings in Great Lent",
+          "For a complete list of upcoming services, please visit the parish website ."
+        ],
+        "founded": "Founded 1976",
+        "site": "https://www.christthesavioroca.org"
+      },
+      {
+        "id": "us-oh-oca-dayspm",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Paul the Apostle Church",
+        "local": "St. Paul the Apostle Church",
+        "dedication": "St. Paul the Apostle",
+        "address": [
+          "4451 Wagner Rd Dayton, OH 45440"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-mw-dayspm"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frgregory@stpdayton.org"
+        ],
+        "phones": [
+          "937-540-4142"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-dayspm"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "5:00 PM Vespers. Saturday Evening",
+          "9:30 AM Divine Liturgy, followed by Church School and Fellowship Hour. Sunday Morning",
+          "11:00 Adult Discussion Wednesday Morning",
+          "Call, or visit the parish webpage , for Feast Days and Lenten Services."
+        ],
+        "founded": "Founded 1985",
+        "site": "https://www.stpdayton.org"
+      },
+      {
+        "id": "us-oh-oca-gresvc",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "St. Vladimir Chapel",
+        "local": "St. Vladimir Chapel",
+        "dedication": "St. Vladimir",
+        "address": [
+          "St. Vladimir Orthodox Camp and Retreat Center 2795 Wakefield Creek Rd Farmdale, OH 44417"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-mw-gresvc"
+        ],
+        "checked": "2026-11-28",
+        "founded": "Founded 2002",
+        "site": "https://stvladimirscamp.com/"
+      },
+      {
+        "id": "us-oh-oca-lakspp",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Sts. Peter and Paul Church",
+        "local": "Sts. Peter and Paul Church",
+        "dedication": "Sts. Peter and Paul",
+        "address": [
+          "12711 Madison Ave Lakewood, OH 44107"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-mw-lakspp"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "yaroslav1958@yahoo.com"
+        ],
+        "phones": [
+          "216-217-0306"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-lakspp"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "6:00 PM Great Vespers (SUMMER); 4:30 PM Great Vespers (WINTER) Saturday Evening",
+          "9:30 AM Divine Liturgy. Sunday Morning",
+          "8:30 AM Divine Liturgy. Saturday Morning",
+          "6:00 PM Vesperal Liturgy (Monday through Thursday evenings) Eves of Great Feasts",
+          "6:00 PM Liturgy of the Presanctified Gifts. Wednesday Evenings in Great Lent",
+          "6:30 PM Akathist. Friday Evenings in Great Lent"
+        ],
+        "founded": "Founded 1917"
+      },
+      {
+        "id": "us-oh-oca-lmaspm",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Stephen the First Martyr Mission",
+        "local": "St. Stephen the First Martyr Mission",
+        "dedication": "St. Stephen the First Martyr",
+        "address": [
+          "3560 Shawnee Rd Lima, OH 45806"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-mw-lmaspm"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frpeterries@gmail.com"
+        ],
+        "phones": [
+          "440-623-9637"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-lmaspm"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "6:00 PM Great Vespers. 7:00 PM Confession. Saturday Evening",
+          "8:10 AM Resurrection Matins. 9:30 AM Divine Liturgy, followed by fellowship hour at 11:30 AM. Sunday Morning",
+          "7:00 PM Great Vespers. Eves of weekday Great Feasts",
+          "8:30 AM Divine Liturgy. Weekday Great Feasts"
+        ],
+        "founded": "Founded 1999"
+      },
+      {
+        "id": "us-oh-oca-lorspp",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "SS. Peter and Paul Church",
+        "local": "SS. Peter and Paul Church",
+        "dedication": "SS. Peter and Paul",
+        "address": [
+          "2238 E 32nd St Lorain, OH 44055-2018"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-mw-lorspp"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frjosephmccartney@gmail.com"
+        ],
+        "phones": [
+          "440-668-2209",
+          "440-748-2661",
+          "440-233-8755"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-lorspp"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "4:00 PM Vespers followed by Confessions. Saturday Evening",
+          "9:00 AM Hours; 9:30 AM Divine Liturgy. Church School. Following the veneration of the Cross, join us for a coffee and Social Hour in the Church Hall. Sunday Morning",
+          "5:30 Confessions; 6:00 PM Liturgy of the Presanctified Gifts, followed by Lenten bread and soup supper. (WEDNESDAYS ONLY). Wednesday & Friday Evenings During Great Lent",
+          "6:00 PM Vespers, blessing of bread, wheat, wine & oil, followed by Confessions. Eves of Great Feasts",
+          "8:30 AM Hours and Confessions. 9:00 AM Divine Liturgy. Mornings of Great Feasts",
+          "For a complete schedule of services, please visit the Monthly Calendar on the parish website.",
+          "Please call the Rectory at 440-277-5281 for schedule of other services, or to arrange Baptisms, Marriages, Memorials (Parastas), Thanksgiving Services, etc."
+        ],
+        "founded": "Founded 1913"
+      },
+      {
+        "id": "us-oh-oca-mapsac",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Andrew Church",
+        "local": "St. Andrew Church",
+        "dedication": "St. Andrew",
+        "address": [
+          "16029 Maple Park Dr Maple Heights, OH 44137"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-mw-mapsac"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "jhuffman@svots.edu",
+          "hoover1143@sbcglobal.net"
+        ],
+        "phones": [
+          "574-536-6358",
+          "440-834-1837"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-mapsac"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "4:00 PM Great Vespers (6:00 PM June through August). Confessions are heard prior. Saturday Evening",
+          "9:40 AM Hours; 10:00 AM Divine Liturgy (from June through August, Hours are at 8:40 AM with Liturgy starting at 9:00 AM). Sunday Morning",
+          "6:00 PM Vespers. Eves of Great Feasts",
+          "10:00 AM Divine Liturgy. Mornings of Great Feasts"
+        ],
+        "founded": "Founded 1968",
+        "site": "https://www.standreweoc.org"
+      },
+      {
+        "id": "us-oh-oca-marhac",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Assumption Church",
+        "local": "Holy Assumption Church",
+        "dedication": "Holy Assumption",
+        "address": [
+          "110 E Main St Marblehead, OH 43440"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-mw-marhac"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frpetertomas@yahoo.com"
+        ],
+        "phones": [
+          "419-798-4591",
+          "419-356-6426"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-marhac"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "4:00 PM Vespers followed by Confessions (4:45 PM). Saturday Evening",
+          "9:15 AM Third Hour; 9:30 AM Divine Liturgy. Sunday Morning",
+          "6:00 PM Vespers with Litiya (on the major Feast Days) or Vesperal Liturgy (on certain weekdays). Please check the parish website or bulletin for details. Eves of Great Feasts",
+          "9:30 AM Divine Liturgy. Mornings of Great Feasts",
+          "For a complete list of upcoming services, please visit the Monthly Calendar on the parish website."
+        ],
+        "founded": "Founded 1898",
+        "site": "https://www.holyassumptionmarblehead.org"
+      },
+      {
+        "id": "us-oh-oca-mensnc",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "address": [
+          "9650 Johnnycake Ridge Rd Mentor, OH 44060"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-mw-mensnc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr.mark.therrien@gmail.com"
+        ],
+        "phones": [
+          "216-678-8181",
+          "440-286-3685"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-mensnc"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "5:30 PM Great Vespers. Saturday Evening",
+          "10:00 AM Divine Liturgy (9:30 AM in the Summer). Sunday Morning",
+          "9:00 AM Church School. Sunday Morning (meets during the school months; does not meet from Memorial Day to Labor Day)",
+          "6:30 PM Festal Vespers. Eves of Great Feasts",
+          "9:00 AM Divine Liturgy. Mornings of Great Feasts",
+          "For a complete list of upcoming services, please visit the Monthly Calendar on the parish website."
+        ],
+        "founded": "Founded 1973",
+        "site": "https://saintnicholas-oca.org"
+      },
+      {
+        "id": "us-oh-oca-mogsnc",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "address": [
+          "755 S Cleveland Ave Mogadore, OH 44260-1584"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-mw-mogsnc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frnick65@gmail.com",
+          "daylight4012@gmail.com"
+        ],
+        "phones": [
+          "330-628-1333",
+          "330-966-8159",
+          "330-418-4584",
+          "330-608-2218"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-mogsnc"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "5:00 PM Great Vespers. Saturday Evening",
+          "9:10 AM Hours and Divine Liturgy. Sunday Morning",
+          "Church School - after Liturgy (September-May)",
+          "For a complete list of upcoming services, please visit the Monthly Calendar on the parish website."
+        ],
+        "founded": "Founded 1917",
+        "site": "https://www.stnickoca.org"
+      },
+      {
+        "id": "us-oh-oca-parhtc",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "dedication": "Holy Trinity",
+        "address": [
+          "6822 Broadview Rd Parma, OH 44134"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-mw-parhtc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frchristopher@holy-trin.org"
+        ],
+        "phones": [
+          "440-447-7704",
+          "440-243-4451"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-parhtc"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "5:00 PM Great Vespers followed by Confessions. Saturday Evening",
+          "9:00 AM Divine Liturgy. Sunday Mornings and Feast Days",
+          "6:00 PM Vigil. Eves of Great Feasts",
+          "10:45 AM Church School, September through May. Sunday Morning",
+          "Other services are posted in the Monthly Calendar on the Parish Website."
+        ],
+        "founded": "Founded 1963",
+        "site": "https://www.holy-trin.org/home1"
+      },
+      {
+        "id": "us-oh-oca-warsjb",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Baptist Church",
+        "local": "St. John the Baptist Church",
+        "dedication": "St. John the Baptist",
+        "address": [
+          "2220 Reeves Rd NE Warren, OH 44483-1704"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-mw-warsjb"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "briancrivella@gmail.com"
+        ],
+        "phones": [
+          "330-980-0134",
+          "330-646-3807",
+          "330-442-6459"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-warsjb"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "5:00 PM Great Vespers. Saturday Evening",
+          "9:15 AM Hours. 9:30 AM Divine Liturgy followed by Church School, Fellowship. Sunday Morning",
+          "6:00 PM Daily Vespers. Tuesday Evening",
+          "9:30 AM Divine Liturgy except when a Feast Day falls on another weekday that week. Wednesday Morning",
+          "9:00 AM Divine Liturgy (During Great Lent). Saturday Morning",
+          "9:30 AM Divine Liturgy. Mornings of Great Feasts",
+          "6:00 PM Liturgy of the Presanctified Gifts. Wednesday Evenings in Great Lent",
+          "Confessions are heard following Great Vespers on Saturday Evening, or by appointment. Confessions",
+          "Please visit the Monthly Calendar on the parish website or call for schedule of other services, or to arrange Baptisms, Marriages, Funerals, etc."
+        ],
+        "founded": "Founded 1927",
+        "site": "https://saintjohnswarren.org/"
+      },
+      {
+        "id": "us-oh-oca-wessia",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Innocent Church",
+        "local": "St. Innocent Church",
+        "dedication": "St. Innocent",
+        "address": [
+          "8526 Usher Rd Olmsted Township, OH 44138-2140"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-mw-wessia"
+        ],
+        "checked": "2026-11-28",
+        "services": [
+          "Typical Schedule of Services",
+          "5:00 PM Great Vespers. Saturday Evening",
+          "8:30 AM Matins; 9:30 AM Divine Liturgy. Sunday Morning",
+          "8:40 AM Hours and Divine Liturgy. Wednesday Morning",
+          "For a complete list of upcoming services, please visit the Monthly Calendar on the parish website."
+        ],
+        "founded": "Founded 1983",
+        "site": "https://www.saintinnocent.org"
+      }
+    ],
+    "oca-romanian": [
+      {
+        "id": "us-oh-oca-akrpol",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Presentation of Our Lord Church",
+        "local": "Presentation of Our Lord Church",
+        "dedication": "Presentation of Our Lord",
+        "address": [
+          "3365 Ridgewood Rd Fairlawn, OH 44333-3197"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-ro-akrpol"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "pacurar@oca.org"
+        ],
+        "phones": [
+          "330-666-1782"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-akrpol"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "Services are in the English. Limited Romanian is used in the Sunday Divine Liturgy.",
+          "6:30 PM Vespers and Confessions. Saturday Evening",
+          "9:00 AM Matins; 10:00 AM Divine Liturgy, followed by fellowship Hour. Sunday Morning",
+          "6:00 AM Divine Liturgy (unless otherwise announced). Mornings of Great Feasts"
+        ],
+        "founded": "Founded 1914"
+      },
+      {
+        "id": "us-oh-oca-allsnc",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "address": [
+          "1621 S Sawburg Rd Alliance, OH 44601"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-ro-allsnc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "florinb14@yahoo.com"
+        ],
+        "phones": [
+          "440-239-1774"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-allsnc"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "9:00 AM Matins (Utrenia) followed by Confessions (Spovedanie) ay 9:30. Sunday Morning",
+          "10:00 AM Divine Liturgy (St Liturghie) and Sunday School. Sunday Morning"
+        ],
+        "founded": "Founded 1912"
+      },
+      {
+        "id": "us-oh-oca-caksgc",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "dedication": "St. George",
+        "address": [
+          "144 30th St NW Canton, OH 44709-3102"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-ro-caksgc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "chancery@roea.org",
+          "rgrama@aol.com"
+        ],
+        "phones": [
+          "517-522-4800",
+          "216-941-5882"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-caksgc"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "Services are held in the English language with some Romanian.",
+          "6:00 PM Great Vespers Saturday Evening",
+          "9:00 AM Matins; 10:00 AM Divine Liturgy. Church School is held after Liturgy, September - May. Fellowship hour follows. Sunday Morning",
+          "Feast Days Check our weekly bulletin for other schedule changes and for the schedule of services for Feast Days",
+          "Please see the Monthly Calendar on the parish website for schedule of services. Call the parish office at 330-492-4592 , or to arrange appointments with the Pastor for Baptisms, Marriages, Memorials, Thanksgiving Services, etc."
+        ],
+        "founded": "Founded 1911",
+        "site": "https://www.stgeorgecanton.org/"
+      },
+      {
+        "id": "us-oh-oca-clefav",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Falling Asleep of the Ever-Virgin Mary (St. Mary) Cathedral",
+        "local": "Falling Asleep of the Ever-Virgin Mary (St. Mary) Cathedral",
+        "dedication": "Falling Asleep of the Ever-Virgin Mary (St. Mary)",
+        "address": [
+          "3256 Warren Rd Cleveland, OH 44111-1144"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-ro-clefav"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "caesarpelin@gmail.com",
+          "nickyus71@yahoo.com"
+        ],
+        "phones": [
+          "440-356-1482"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-clefav"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "Please visit the Calendar link on the parish website for a complete listing of services."
+        ],
+        "founded": "Founded 1904"
+      },
+      {
+        "id": "us-oh-oca-warchr",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Resurrection Church",
+        "local": "Holy Resurrection Church",
+        "dedication": "Holy Resurrection",
+        "address": [
+          "1836 North Rd NE Warren, OH 44483-3653"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-ro-warchr"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "chancery@roea.org",
+          "rgrama@aol.com"
+        ],
+        "phones": [
+          "517-522-4800",
+          "216-941-5882"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-warchr"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "4:30 PM Vespers followed by Confessions. Please check with parish for schedule. Saturday Evening",
+          "9:00 AM Hours; 9:30 AM Divine Liturgy. Sunday Morning",
+          "For Holy Week and for other services please contact the parish office. Holy Week",
+          "Confessions are heard following Vespers, prior to the service, or by appointment. Confessions"
+        ],
+        "founded": "Founded 1917",
+        "site": "https://hroc1917.org/"
+      },
+      {
+        "id": "us-oh-oca-ynghtc",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "dedication": "Holy Trinity",
+        "address": [
+          "626 Wick Ave Youngstown, OH 44502-1215"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-ro-ynghtc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "rgrama@aol.com",
+          "cezarcisloiu@yahoo.com"
+        ],
+        "phones": [
+          "216-941-5882",
+          "412-760-1438",
+          "330-448-6939"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-ynghtc"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "Services are in English and Romanian.",
+          "6:00 PM Great Vespers Saturday Evening",
+          "9:00 AM Matins; 10:00 AM Divine Liturgy Sunday Morning",
+          "Sunday Evening",
+          "6:00 PM Vespers. Eves of Great Feasts",
+          "10:00 AM Divine Liturgy Mornings of Great Feasts",
+          "For a complete list of upcoming services, please visit the Monthly Calendar on the parish website.",
+          "Confessions are heard every Saturday Evening or by appointment (call 330-746-5397). Confessions can be heard in English or Romanian. Confessions",
+          "Church Office is opened Monday through Friday 8:00 AM to 4:00 PM."
+        ],
+        "founded": "Founded 1906",
+        "site": "https://www.htrocy.org/"
+      }
+    ],
+    "oca-western-pa": [
+      {
+        "id": "us-oh-oca-amsasc",
+        "parent": "oca-western-pa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "All Saints Church",
+        "local": "All Saints Church",
+        "dedication": "All Saints",
+        "address": [
+          "1395 County Hwy 75 Wolf Run, OH 43903-9801"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-wp-amsasc"
+        ],
+        "checked": "2026-11-28",
+        "_site_raw": "",
+        "emails": [
+          "frandpnelko@gmail.com"
+        ],
+        "phones": [
+          "757-705-3285",
+          "740-543-3117"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-wp-amsasc"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "All services are in the English language.",
+          "5:00 PM Great Vespers and Confessions. Saturday Evening",
+          "9:30 AM Divine Liturgy. Sunday Morning",
+          "Check Facebook for information for Feast Days and special service schedules."
+        ],
+        "founded": "Founded 1915"
+      },
+      {
+        "id": "us-oh-oca-minsac",
+        "parent": "oca-western-pa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Andrew Church",
+        "local": "St. Andrew Church",
+        "dedication": "St. Andrew",
+        "address": [
+          "100 St Andrew Dr Mingo Junction, OH 43938"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-wp-minsac"
+        ],
+        "checked": "2026-11-28",
+        "_site_raw": "",
+        "emails": [
+          "frandpnelko@gmail.com"
+        ],
+        "phones": [
+          "757-705-3285"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-wp-minsac"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "Services are in English.",
+          "6:30 PM Vespers. Saturday Evening",
+          "10:00 AM Divine Liturgy followed by coffee hour. Sunday Morning",
+          "6:30 PM Vespers. Eves of Great Feasts",
+          "10:00 AM Divine Liturgy. Mornings of Great Feasts"
+        ],
+        "founded": "Founded 1906"
+      },
+      {
+        "id": "us-oh-oca-stuhxc",
+        "parent": "oca-western-pa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Transfiguration Church",
+        "local": "Holy Transfiguration Church",
+        "dedication": "Holy Transfiguration",
+        "address": [
+          "206 N 10th St Steubenville, OH 43952"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/OH",
+          "https://www.oca.org/parishes/oca-wp-stuhxc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frandpnelko@gmail.com"
+        ],
+        "phones": [
+          "757-705-3285"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-wp-stuhxc"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "5:00 PM Great Vespers Saturday Evenings",
+          "9:35 AM Hours, 10:00 AM Divine Liturgy, Church school and coffee hour after services Sunday Mornings",
+          "5:00 PM Daily Vespers followed by Bible Study Wednesday Evenings",
+          "Feast Days are celebrated with Divine Liturgy at 10 am and/or Vigil at 5pm on its eve (see calendar or call ahead) Feast Days",
+          "The Sacrament of Holy Confession is available before and after all services or by appointment"
+        ],
+        "founded": "Founded 1915"
+      }
+    ],
+    "ru-mid-america-rocor": [
+      {
+        "id": "us-oh-rocor-columbus-saint-john-san-francisco",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. John of San Francisco Mission",
+        "local": "St. John of San Francisco Mission",
+        "dedication": "St. John of San Francisco",
+        "address": [
+          "Services currently held at St. Gregory of Nyssa Church, 2219 Summit St, Columbus, OH 43201"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicagodiocese.org/directory.html"
+        ],
+        "checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-rocor-hiram-saint-john-theologian",
+        "parent": "ru-mid-america-rocor",
+        "kind": "monastery",
+        "rank": "Skete",
+        "name": "Skete of St. John the Theologian",
+        "local": "Skete of St. John the Theologian",
+        "dedication": "St. John the Theologian",
+        "address": [
+          "5862 Alyn Road, Hiram, OH 44234"
+        ],
+        "country": "US",
+        "phones": [
+          "330.274.2052"
+        ],
+        "contact_sources": [
+          "https://chicagodiocese.org/directory.html"
+        ],
+        "contact_checked": "2026-11-28",
+        "sources": [
+          "https://chicagodiocese.org/directory.html"
+        ],
+        "checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-rocor-loveland-saint-george",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George the Great-Martyr Russian Orthodox Church",
+        "local": "St. George the Great-Martyr Russian Orthodox Church",
+        "dedication": "St. George the Great-Martyr",
+        "address": [
+          "118 N. Lebanon Road, Loveland, OH 45140"
+        ],
+        "country": "US",
+        "phones": [
+          "(513) 400-3191"
+        ],
+        "contact_sources": [
+          "https://chicagodiocese.org/directory.html"
+        ],
+        "contact_checked": "2026-11-28",
+        "sources": [
+          "https://chicagodiocese.org/directory.html"
+        ],
+        "checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-rocor-parma-saint-sergius",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. Sergius Cathedral",
+        "local": "St. Sergius Cathedral",
+        "dedication": "St. Sergius",
+        "address": [
+          "6520 Broadview Road, Parma, OH 44134"
+        ],
+        "country": "US",
+        "phones": [
+          "(440) 382-9763"
+        ],
+        "contact_sources": [
+          "https://chicagodiocese.org/directory.html"
+        ],
+        "contact_checked": "2026-11-28",
+        "sources": [
+          "https://chicagodiocese.org/directory.html"
+        ],
+        "checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-rocor-urbana-kazan-mother-god",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Kazan Mother of God Church",
+        "local": "Kazan Mother of God Church",
+        "dedication": "Kazan Mother of God",
+        "address": [
+          "218 W. Market St, Urbana, OH 43078"
+        ],
+        "country": "US",
+        "phones": [
+          "(937) 653-5179"
+        ],
+        "contact_sources": [
+          "https://chicagodiocese.org/directory.html"
+        ],
+        "contact_checked": "2026-11-28",
+        "sources": [
+          "https://chicagodiocese.org/directory.html"
+        ],
+        "checked": "2026-11-28"
+      }
+    ],
+    "serbian-eastern": [
+      {
+        "id": "us-oh-serbian-328",
+        "parent": "serbian-eastern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Archangel Michael Serbian Orthodox Church",
+        "local": "Holy Archangel Michael Serbian Orthodox Church",
+        "dedication": "Holy Archangel Michael",
+        "address": [
+          "2552 Pickle Road, Akron, OH 44312"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=state",
+          "https://www.serborth.org/parishes?id=328&type=details",
+          "https://www.starchangelmichaelakron.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.starchangelmichaelakron.org/",
+        "emails": [
+          "stamichael1984@gmail.com"
+        ],
+        "phones": [
+          "330-644-1571"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?id=328&type=details"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-serbian-329",
+        "parent": "serbian-eastern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Demetrius Serbian Orthodox Church",
+        "local": "St. Demetrius Serbian Orthodox Church",
+        "dedication": "St. Demetrius",
+        "address": [
+          "3106 Ridgewood Road, Akron, OH 44313"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=state",
+          "https://www.serborth.org/parishes?id=329&type=details"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "sv.dimitrije.akron@gmail.com"
+        ],
+        "phones": [
+          "330-666-7852"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?id=329&type=details"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-serbian-330",
+        "parent": "serbian-eastern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Serbian Orthodox Church",
+        "local": "St. George Serbian Orthodox Church",
+        "dedication": "St. George",
+        "address": [
+          "5830 Glenview Avenue, Cincinnati, OH 45224-2814"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=state",
+          "https://www.serborth.org/parishes?id=330&type=details",
+          "https://www.stgeorgecinci.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stgeorgecinci.org/",
+        "emails": [
+          "saintgeorgecinci@gmail.com"
+        ],
+        "phones": [
+          "513-542-4452"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?id=330&type=details"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-serbian-331",
+        "parent": "serbian-eastern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Sava Serbian Orthodox Church",
+        "local": "St. Sava Serbian Orthodox Church",
+        "dedication": "St. Sava",
+        "address": [
+          "2151 West Wallings Road, Broadview Heights, OH 44147-1142"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=state",
+          "https://www.serborth.org/parishes?id=331&type=details",
+          "https://easterndiocese.org/parishlistings"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stsavachurch.org/",
+        "emails": [
+          "stsava@icloud.com"
+        ],
+        "phones": [
+          "440-237-2260"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?id=331&type=details"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-serbian-332",
+        "parent": "serbian-eastern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Serbian Orthodox Church",
+        "local": "St. George Serbian Orthodox Church",
+        "dedication": "St. George",
+        "address": [
+          "4669 Applegrove Street NW, North Canton, OH 44720"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=state",
+          "https://www.serborth.org/parishes?id=332&type=details",
+          "https://www.stgeorgenc.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stgeorgenc.org/",
+        "emails": [
+          "secretary@stgeorgenc.org"
+        ],
+        "phones": [
+          "330-494-2712"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?id=332&type=details"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-serbian-333",
+        "parent": "serbian-eastern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Sts. Peter and Paul Serbian Orthodox Church",
+        "local": "Sts. Peter and Paul Serbian Orthodox Church",
+        "dedication": "Holy Apostles Peter and Paul",
+        "address": [
+          "2532 Clark Mill Road, Norton, OH 44203"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=state",
+          "https://www.serborth.org/parishes?id=333&type=details"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "330-753-3968"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?id=333&type=details"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-serbian-334",
+        "parent": "serbian-eastern",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. Sava Serbian Orthodox Cathedral",
+        "local": "St. Sava Serbian Orthodox Cathedral",
+        "dedication": "St. Sava",
+        "address": [
+          "6306 Broadview Road, Parma, OH 44134"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=state",
+          "https://www.serborth.org/parishes?id=334&type=details",
+          "https://saintsavacathedral.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://saintsavacathedral.org/",
+        "emails": [
+          "admin@stsavacathedral.org"
+        ],
+        "phones": [
+          "216-749-0064"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?id=334&type=details"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-serbian-335",
+        "parent": "serbian-eastern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Stephen of Dechani Serbian Orthodox Church",
+        "local": "St. Stephen of Dechani Serbian Orthodox Church",
+        "dedication": "St. Stephen of Dechani",
+        "address": [
+          "1840 North Cassady Avenue, Columbus, OH 43219"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=state",
+          "https://www.serborth.org/parishes?id=335&type=details"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "StStevenSOC@gmail.com"
+        ],
+        "phones": [
+          "614-475-0922"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?id=335&type=details"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-serbian-336",
+        "parent": "serbian-eastern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Serbian Orthodox Church",
+        "local": "St. George Serbian Orthodox Church",
+        "dedication": "St. George",
+        "address": [
+          "3335 Grove Avenue, Lorain, OH 44055"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=state",
+          "https://www.serborth.org/parishes?id=336&type=details",
+          "https://stgeorgelorain.com/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://stgeorgelorain.com/",
+        "emails": [
+          "stgeorgelorain1927@gmail.com"
+        ],
+        "phones": [
+          "440-240-8461"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?id=336&type=details"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-serbian-338",
+        "parent": "serbian-eastern",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Synaxis of St. Archangel Gabriel Serbian Orthodox Monastery",
+        "local": "Synaxis of St. Archangel Gabriel Serbian Orthodox Monastery",
+        "dedication": "Synaxis of the Holy Archangel Gabriel",
+        "address": [
+          "5095 Broadview Road, Richfield, OH 44286"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=state",
+          "https://www.serborth.org/parishes?id=338&type=details"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "newmarcha@easterndiocese.org"
+        ],
+        "phones": [
+          "330-659-3809"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?id=338&type=details"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-serbian-339",
+        "parent": "serbian-eastern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Resurrection Serbian Orthodox Church",
+        "local": "Holy Resurrection Serbian Orthodox Church",
+        "dedication": "Holy Resurrection",
+        "address": [
+          "528 North 4th Street, Steubenville, OH 43952"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=state",
+          "https://www.serborth.org/parishes?id=339&type=details",
+          "https://www.hrsoc-steubenville.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.hrsoc-steubenville.org/",
+        "emails": [
+          "hrsoc@comcast.net"
+        ],
+        "phones": [
+          "740-282-4463"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?id=339&type=details"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-serbian-340",
+        "parent": "serbian-eastern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Elijah Serbian Orthodox Church",
+        "local": "St. Elijah Serbian Orthodox Church",
+        "dedication": "St. Elijah",
+        "address": [
+          "3480 Ridge Avenue SE, Warren, OH 44484-3476",
+          "Mailing address: P.O. Box 2304, Warren, OH 44484"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=state",
+          "https://www.serborth.org/parishes?id=340&type=details"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "saintelijahwarren@gmail.com"
+        ],
+        "phones": [
+          "330-369-6707"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?id=340&type=details"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-serbian-341",
+        "parent": "serbian-eastern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Serbian Orthodox Church",
+        "local": "Holy Trinity Serbian Orthodox Church",
+        "dedication": "Holy Trinity",
+        "address": [
+          "39 Laird Street, Youngstown, OH 44509"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=state",
+          "https://www.serborth.org/parishes?id=341&type=details"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "holytrinityyng@gmail.com"
+        ],
+        "phones": [
+          "330-792-2022"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?id=341&type=details"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-serbian-342",
+        "parent": "serbian-eastern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Serbian Orthodox Church",
+        "local": "Holy Trinity Serbian Orthodox Church",
+        "dedication": "Holy Trinity",
+        "address": [
+          "420 North Racoon Road, Austintown, OH 44515-1520"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=state",
+          "https://www.serborth.org/parishes?id=342&type=details"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "oldholytrinity2020@gmail.com"
+        ],
+        "phones": [
+          "330-799-0075"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?id=342&type=details"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "serbian-midwestern": [
+      {
+        "id": "us-oh-serbian-337",
+        "parent": "serbian-midwestern",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "St. Mark Serbian Orthodox Monastery",
+        "local": "St. Mark Serbian Orthodox Monastery",
+        "dedication": "St. Mark",
+        "address": [
+          "1434 Lake Breeze Road, Sheffield Lake, OH 44054",
+          "Mailing address: P.O. Box 2093, Sheffield Lake, OH 44054"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=state",
+          "https://www.serborth.org/parishes?id=337&type=details"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "440-949-7719",
+          "440-949-8595"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?id=337&type=details"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "romanian-americas": [
+      {
+        "id": "us-oh-romanian-olmsted-falls-annunciation",
+        "parent": "romanian-americas",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Annunciation Romanian Orthodox Cathedral",
+        "local": "Buna Vestire Romanian Orthodox Cathedral",
+        "dedication": "Annunciation",
+        "address": [
+          "7140 Fitch Rd, Olmsted Falls, OH 44138"
+        ],
+        "country": "US",
+        "site": "https://romanianorthodoxbvc.org/",
+        "emails": [
+          "bunavestirecathedral@gmail.com"
+        ],
+        "phones": [
+          "440-793-5032"
+        ],
+        "contact_sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/335-annunciation-romanian-orthodox-cathedral-olmsted-township-oh"
+        ],
+        "contact_checked": "2026-11-28",
+        "sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/335-annunciation-romanian-orthodox-cathedral-olmsted-township-oh",
+          "https://romanianorthodoxbvc.org/"
+        ],
+        "checked": "2026-11-28"
+      }
+    ],
+    "uoc-usa": [
+      {
+        "id": "us-oh-uoc-lakewood-saint-nicholas",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "St. Nicholas Parish",
+        "styled": "St. Nicholas Ukrainian Orthodox Church",
+        "local": "St. Nicholas Ukrainian Orthodox Church",
+        "dedication": "St. Nicholas",
+        "address": [
+          "2101 Quail St, Lakewood, OH 44107"
+        ],
+        "country": "US",
+        "site": "https://www.stnicholaslakewood.org/",
+        "emails": [
+          "stnicholas100@aol.com"
+        ],
+        "phones": [
+          "216-226-5506"
+        ],
+        "contact_sources": [
+          "https://uocofusa.org/directories_parishes",
+          "https://www.stnicholaslakewood.org/"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "Sunday Service Time: Every Week - 10:00am"
+        ],
+        "sources": [
+          "https://uocofusa.org/directories_parishes",
+          "https://www.stnicholaslakewood.org/"
+        ],
+        "checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-uoc-lorain-saint-mary-dormition",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "St. Mary Dormition Parish",
+        "local": "St. Mary Dormition Parish",
+        "dedication": "Dormition of the Mother of God",
+        "address": [
+          "2304 East 34th St, Lorain, OH 44055"
+        ],
+        "country": "US",
+        "phones": [
+          "440-277-8757"
+        ],
+        "contact_sources": [
+          "https://uocofusa.org/directories_parishes"
+        ],
+        "contact_checked": "2026-11-28",
+        "sources": [
+          "https://uocofusa.org/directories_parishes"
+        ],
+        "checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-uoc-parma-saint-vladimir",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. Vladimir Cathedral",
+        "styled": "St. Vladimir Ukrainian Orthodox Cathedral",
+        "local": "St. Vladimir Ukrainian Orthodox Cathedral",
+        "dedication": "St. Vladimir",
+        "address": [
+          "5913 State Rd, Parma, OH 44134"
+        ],
+        "country": "US",
+        "site": "https://www.stvladimirs.org/",
+        "emails": [
+          "st.vladimircathedral@gmail.com"
+        ],
+        "phones": [
+          "440-915-0069"
+        ],
+        "contact_sources": [
+          "https://uocofusa.org/directories_parishes",
+          "https://www.stvladimirs.org/"
+        ],
+        "contact_checked": "2026-11-28",
+        "sources": [
+          "https://uocofusa.org/directories_parishes",
+          "https://www.stvladimirs.org/"
+        ],
+        "checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-uoc-strongsville-zyrovicy",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Mother of God of Zyrovicy Cathedral",
+        "local": "Mother of God of Zyrovicy Cathedral",
+        "dedication": "Mother of God of Zyrovicy",
+        "address": [
+          "11064 Webster Rd., Strongsville, OH 44136"
+        ],
+        "country": "US",
+        "sources": [
+          "https://uocofusa.org/directories_parishes"
+        ],
+        "checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-uoc-youngstown-peter-paul",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Sts. Peter & Paul Parish",
+        "styled": "Sts. Peter & Paul Ukrainian Orthodox Church",
+        "local": "Sts. Peter & Paul Ukrainian Orthodox Church",
+        "dedication": "Sts. Peter & Paul",
+        "address": [
+          "1025 N. Belle Vista Ave, Youngstown, OH 44509"
+        ],
+        "country": "US",
+        "site": "https://stspeterpauluoc.org/",
+        "emails": [
+          "stspeterpauluoc@gmail.com"
+        ],
+        "phones": [
+          "330-799-3830"
+        ],
+        "contact_sources": [
+          "https://uocofusa.org/directories_parishes",
+          "https://stspeterpauluoc.org/"
+        ],
+        "contact_checked": "2026-11-28",
+        "sources": [
+          "https://uocofusa.org/directories_parishes",
+          "https://stspeterpauluoc.org/"
+        ],
+        "checked": "2026-11-28"
+      }
+    ],
+    "bulgarian-usa": [
+      {
+        "id": "us-oh-bulgarian-fairlawn-saint-thomas",
+        "parent": "bulgarian-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Thomas Eastern Orthodox Church",
+        "local": "St Thomas Eastern Orthodox Church",
+        "dedication": "St. Thomas",
+        "address": [
+          "555 S. Cleveland-Massillon Road, Fairlawn, OH 44333"
+        ],
+        "country": "US",
+        "site": "https://www.stteoc.com/",
+        "emails": [
+          "stteoc@netzero.com"
+        ],
+        "phones": [
+          "330-666-8006"
+        ],
+        "contact_sources": [
+          "https://www.bulgariandiocese.org/parishdirectory"
+        ],
+        "contact_checked": "2026-11-28",
+        "sources": [
+          "https://www.bulgariandiocese.org/parishdirectory",
+          "https://www.stteoc.com/"
+        ],
+        "checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-bulgarian-hudson-saint-herman",
+        "parent": "bulgarian-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Herman of Alaska Bulgarian Eastern Orthodox Church",
+        "styled": "Saint Herman of Alaska Eastern Orthodox Church",
+        "local": "Saint Herman of Alaska Eastern Orthodox Church",
+        "dedication": "St. Herman of Alaska",
+        "address": [
+          "5107 Darrow Road, Hudson, OH 44236"
+        ],
+        "country": "US",
+        "site": "https://www.sainthermanchurch.org/",
+        "emails": [
+          "frbasil@gmail.com",
+          "frbasilr@gmail.com"
+        ],
+        "phones": [
+          "330-608-8896"
+        ],
+        "contact_sources": [
+          "https://www.bulgariandiocese.org/parishdirectory",
+          "https://www.sainthermanchurch.org/"
+        ],
+        "contact_checked": "2026-11-28",
+        "sources": [
+          "https://www.bulgariandiocese.org/parishdirectory",
+          "https://www.sainthermanchurch.org/"
+        ],
+        "checked": "2026-11-28"
+      }
+    ],
+    "mp-parishes-usa": [
+      {
+        "id": "us-oh-mp-youngstown-nativity-christ",
+        "parent": "mp-parishes-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Nativity of Christ Church",
+        "local": "Nativity of Christ Church",
+        "dedication": "Nativity of Christ",
+        "address": [
+          "727 Miller Avenue, Youngstown, Ohio 44502"
+        ],
+        "country": "US",
+        "site": "https://nativityofchrist.net/",
+        "emails": [
+          "wmlillie@gmail.com"
+        ],
+        "phones": [
+          "(330) 788-0151"
+        ],
+        "contact_sources": [
+          "https://mospatusa.com/parishdirectory.html?id=35&type=details"
+        ],
+        "contact_checked": "2026-11-28",
+        "languages": [
+          "English",
+          "Church Slavonic"
+        ],
+        "services": [
+          "Saturdays: Confessions - 4:30 pm; Great Vespers - 5:00 pm",
+          "Sundays: Hours - Approx. 9:40 am; Divine Liturgy - 10:00 am",
+          "Feast Days: Vigil - 6:30 pm; Hours followed by Divine Liturgy - 7:30 am"
+        ],
+        "sources": [
+          "https://mospatusa.com/parishdirectory.html?id=35&type=details",
+          "https://nativityofchrist.net/"
+        ],
+        "checked": "2026-11-28"
+      }
+    ],
+    "mk-america-canada": [
+      {
+        "id": "us-oh-macedonian-avon-saint-clement-ohrid",
+        "parent": "mk-america-canada",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "ST. CLEMENT OF OHRID",
+        "local": "ST. CLEMENT OF OHRID",
+        "dedication": "St. Clement of Ohrid",
+        "address": [
+          "38665 French Creek Road, Avon, OH 44011"
+        ],
+        "country": "US",
+        "phones": [
+          "(440) 934-6060"
+        ],
+        "contact_sources": [
+          "https://www.google.com/maps/search/?api=1&query=St+Clement+of+Ohrid+Macedonian+Orthodox+Church+Avon+OH"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "Church services begin at 10:30 am"
+        ],
+        "sources": [
+          "https://www.m-p-c.org/?page_id=164",
+          "https://www.google.com/maps/search/?api=1&query=St+Clement+of+Ohrid+Macedonian+Orthodox+Church+Avon+OH"
+        ],
+        "checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-macedonian-cincinnati-saint-ilija",
+        "parent": "mk-america-canada",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "ST. ILIJA",
+        "local": "ST. ILIJA",
+        "dedication": "St. Ilija",
+        "address": [
+          "8465 Wuest Rd, Cincinnati, OH 45247"
+        ],
+        "country": "US",
+        "phones": [
+          "513-385-4880"
+        ],
+        "contact_sources": [
+          "https://www.google.com/maps/search/?api=1&query=St+Ilija+Macedonian+Orthodox+Church+Cincinnati+OH"
+        ],
+        "contact_checked": "2026-11-28",
+        "sources": [
+          "https://www.m-p-c.org/?page_id=164",
+          "https://www.google.com/maps/search/?api=1&query=St+Ilija+Macedonian+Orthodox+Church+Cincinnati+OH"
+        ],
+        "checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-macedonian-green-saint-nikola",
+        "parent": "mk-america-canada",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "ST. NIKOLA",
+        "styled": "St. NIKOLA MACEDONIAN ORTHODOX CHURCH",
+        "local": "St. NIKOLA MACEDONIAN ORTHODOX CHURCH",
+        "dedication": "St. Nikola",
+        "address": [
+          "5305 MASSILLON RD NW, NORTH CANTON, OH 44720"
+        ],
+        "country": "US",
+        "site": "https://www.saintnikolachurch.com/",
+        "services": [
+          "Holy Liturgy held every Sunday starting at 10:30 AM"
+        ],
+        "languages": [
+          "Macedonian",
+          "English"
+        ],
+        "sources": [
+          "https://www.m-p-c.org/?page_id=164",
+          "https://www.saintnikolachurch.com/"
+        ],
+        "checked": "2026-11-28"
+      },
+      {
+        "id": "us-oh-macedonian-reynoldsburg-dormition",
+        "parent": "mk-america-canada",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "ST. MARY (BOGORODICA)",
+        "styled": "The Dormition of the Virgin Mary Macedonian Orthodox Cathedral",
+        "local": "The Dormition of the Virgin Mary Macedonian Orthodox Cathedral",
+        "dedication": "Dormition of the Virgin Mary",
+        "address": [
+          "400 South Waggoner Road, Reynoldsburg, Ohio 43068"
+        ],
+        "country": "US",
+        "site": "https://www.macedoniancathedral.org/",
+        "emails": [
+          "StMaryChurch47@gmail.com"
+        ],
+        "phones": [
+          "(614) 986-9914",
+          "(614) 370-0446"
+        ],
+        "contact_sources": [
+          "https://www.macedoniancathedral.org/about"
+        ],
+        "contact_checked": "2026-11-28",
+        "services": [
+          "Divine Liturgy Sundays at 10:30am"
+        ],
+        "founded": [
+          "The origins of the Macedonian Orthodox community in Central Ohio can be traced back to 1965.",
+          "In 2006, the community realized their vision with the establishment of The Dormition of the Virgin Mary Macedonian Orthodox Cathedral in Reynoldsburg, Ohio."
+        ],
+        "sources": [
+          "https://www.m-p-c.org/?page_id=164",
+          "https://www.macedoniancathedral.org/about"
+        ],
+        "checked": "2026-11-28"
+      }
+    ]
+  }
+}
