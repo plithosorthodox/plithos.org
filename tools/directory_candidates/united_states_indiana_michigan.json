@@ -1,0 +1,756 @@
+{
+  "v": 1,
+  "country": "US",
+  "states": [
+    "IN",
+    "MI"
+  ],
+  "checked": "2026-11-28",
+  "published_summary": {
+    "acrod": 3,
+    "antiochian-na": 18,
+    "bulgarian-usa": 5,
+    "ep-chicago": 4,
+    "ep-detroit": 28,
+    "mk-america-canada": 3,
+    "mp-parishes-usa": 5,
+    "oca-albanian": 1,
+    "oca-bulgarian": 4,
+    "oca-midwest": 12,
+    "oca-romanian": 10,
+    "romanian-americas": 5,
+    "ru-mid-america-rocor": 18,
+    "serbian-midwestern": 14,
+    "ukraine-ocu": 2,
+    "uoc-usa": 4,
+    "worship_bodies": 136
+  },
+  "state_summary": {
+    "IN": 47,
+    "MI": 89
+  },
+  "type_summary": {
+    "Church": 100,
+    "Cathedral": 13,
+    "Mission": 12,
+    "Monastery": 6,
+    "Chapel": 4,
+    "Hermitage": 1
+  },
+  "contact_summary": {
+    "with_body_site": 92,
+    "with_email": 111,
+    "with_phone": 131,
+    "with_any_contact": 136
+  },
+  "contact_value_summary": {
+    "public_emails": 180,
+    "public_phones": 183
+  },
+  "held_summary": {
+    "held_leads": 10,
+    "held_bodies": 10
+  },
+  "assembly_comparison": {
+    "dated_listings": 126,
+    "current_matches": 116,
+    "held_stale_closed_or_duplicate": 10,
+    "current_bodies_omitted": 20,
+    "sources": [
+      "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=20",
+      "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=28"
+    ]
+  },
+  "official_jurisdiction_audit": [
+    {
+      "parent": "acrod",
+      "current_count": 3,
+      "published_count": 3,
+      "sources": [
+        "https://www.acrod.org/directories/search/parishes"
+      ]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 18,
+      "published_count": 18,
+      "sources": [
+        "https://www.antiochian.us/parishes"
+      ]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 5,
+      "published_count": 5,
+      "sources": [
+        "https://www.bulgariandiocese.org/parishdirectory"
+      ]
+    },
+    {
+      "parent": "ep-chicago",
+      "current_count": 4,
+      "published_count": 4,
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=20",
+        "https://chicago.goarch.org/parishes/"
+      ]
+    },
+    {
+      "parent": "ep-detroit",
+      "current_count": 28,
+      "published_count": 28,
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=20",
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+        "https://www.detroit.goarch.org/about/parishes"
+      ]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 3,
+      "published_count": 3,
+      "sources": [
+        "https://www.m-p-c.org/?page_id=164"
+      ]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 5,
+      "published_count": 5,
+      "sources": [
+        "https://mospatusa.com/parishdirectory.html"
+      ]
+    },
+    {
+      "parent": "oca-albanian",
+      "current_count": 1,
+      "published_count": 1,
+      "sources": [
+        "https://www.oca.org/parishes/state/IN",
+        "https://www.oca.org/parishes/state/MI"
+      ]
+    },
+    {
+      "parent": "oca-bulgarian",
+      "current_count": 4,
+      "published_count": 4,
+      "sources": [
+        "https://www.oca.org/parishes/state/IN",
+        "https://www.oca.org/parishes/state/MI"
+      ]
+    },
+    {
+      "parent": "oca-midwest",
+      "current_count": 12,
+      "published_count": 12,
+      "sources": [
+        "https://www.oca.org/parishes/state/IN",
+        "https://www.oca.org/parishes/state/MI"
+      ]
+    },
+    {
+      "parent": "oca-romanian",
+      "current_count": 10,
+      "published_count": 10,
+      "sources": [
+        "https://www.oca.org/parishes/state/IN",
+        "https://www.oca.org/parishes/state/MI"
+      ]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 5,
+      "published_count": 5,
+      "sources": [
+        "https://mitropolia.us/index.php/en/structure/parish-directory"
+      ]
+    },
+    {
+      "parent": "ru-mid-america-rocor",
+      "current_count": 18,
+      "published_count": 18,
+      "sources": [
+        "https://directory.synod.com/listings/",
+        "https://www.chicagodiocese.org/parishes"
+      ]
+    },
+    {
+      "parent": "serbian-midwestern",
+      "current_count": 14,
+      "published_count": 14,
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=jurisdiction"
+      ]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 2,
+      "published_count": 2,
+      "sources": [
+        "https://www.ocuusa.com/parishes"
+      ]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 4,
+      "published_count": 4,
+      "sources": [
+        "https://www.uocofusa.org/directories_parishes"
+      ]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": [
+        "https://albanianarchdiocese.org/parishes"
+      ]
+    },
+    {
+      "parent": "ep-denver",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": [
+        "https://www.denver.goarch.org/about/parishes"
+      ]
+    },
+    {
+      "parent": "ep-mon-alabama",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": [
+        "https://www.goarch.org/parishes"
+      ]
+    },
+    {
+      "parent": "ep-mon-st-irene",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": [
+        "https://www.goarch.org/parishes"
+      ]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": [
+        "https://www.goarch.org/parishes"
+      ]
+    },
+    {
+      "parent": "ep-pittsburgh",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": [
+        "https://www.pittsburgh.goarch.org/parishes"
+      ]
+    },
+    {
+      "parent": "ep-san-francisco",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": [
+        "https://sanfran.goarch.org/parishes"
+      ]
+    },
+    {
+      "parent": "ep-slavic-vicariate",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": [
+        "https://www.goarch.org/-/vicariate-slavic-tradition",
+        "https://slavonic.org/en/"
+      ]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": [
+        "https://patriarchate.ge/sinodi/members/all",
+        "https://patriarchate.ge/"
+      ]
+    },
+    {
+      "parent": "oca-new-england",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": [
+        "https://www.oca.org/parishes/state/IN",
+        "https://www.oca.org/parishes/state/MI"
+      ]
+    },
+    {
+      "parent": "oca-south",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": [
+        "https://www.oca.org/parishes/state/IN",
+        "https://www.oca.org/parishes/state/MI"
+      ]
+    },
+    {
+      "parent": "oca-washington",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": [
+        "https://www.oca.org/parishes/state/IN",
+        "https://www.oca.org/parishes/state/MI"
+      ]
+    },
+    {
+      "parent": "oca-west",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": [
+        "https://www.oca.org/parishes/state/IN",
+        "https://www.oca.org/parishes/state/MI"
+      ]
+    },
+    {
+      "parent": "oca-western-pa",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": [
+        "https://www.oca.org/parishes/state/IN",
+        "https://www.oca.org/parishes/state/MI"
+      ]
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": [
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "parent": "ru-western-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": [
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=jurisdiction"
+      ]
+    },
+    {
+      "parent": "serbian-western",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=jurisdiction"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "in-antioch-holy-resurrection-hobart",
+      "name": "Holy Resurrection Church",
+      "state": "IN",
+      "status": "hold-absent-current-roster",
+      "note": "The dated Assembly baseline lists this body, but the current Antiochian roster does not.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=20",
+        "https://www.antiochian.us/parishes"
+      ]
+    },
+    {
+      "candidate_id": "in-bulgarian-christ-savior-nashville",
+      "name": "Christ the Savior Church",
+      "state": "IN",
+      "status": "hold-absent-current-roster",
+      "note": "The dated Assembly baseline lists this body, but the current Bulgarian diocesan roster does not.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=20",
+        "https://www.bulgariandiocese.org/parishdirectory"
+      ]
+    },
+    {
+      "candidate_id": "in-acrod-st-nicholas-hobart",
+      "name": "St. Nicholas Church",
+      "state": "IN",
+      "status": "hold-absent-current-roster",
+      "note": "The dated Assembly baseline lists this body, but the current ACROD roster does not.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=20",
+        "https://www.acrod.org/directories/search/parishes"
+      ]
+    },
+    {
+      "candidate_id": "in-rocor-holy-cross-seymour",
+      "name": "Holy Cross Church",
+      "state": "IN",
+      "status": "hold-absent-current-roster",
+      "note": "The dated Assembly baseline lists this body, but current ROCOR rosters do not.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=20",
+        "https://directory.synod.com/listings/",
+        "https://www.chicagodiocese.org/parishes"
+      ]
+    },
+    {
+      "candidate_id": "in-romanian-st-mary-fort-wayne",
+      "name": "St. Mary Church",
+      "state": "IN",
+      "status": "hold-absent-current-roster",
+      "note": "The dated Assembly baseline lists this body, but the current Romanian Metropolia roster does not.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=20",
+        "https://mitropolia.us/index.php/en/structure/parish-directory"
+      ]
+    },
+    {
+      "candidate_id": "mi-antioch-st-andrew-chapel-clinton-township",
+      "name": "St. Andrew Chapel",
+      "state": "MI",
+      "status": "hold-absent-current-roster",
+      "note": "The dated Assembly baseline lists this body, but the current Antiochian roster does not.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=28",
+        "https://www.antiochian.us/parishes"
+      ]
+    },
+    {
+      "candidate_id": "mi-antioch-holy-incarnation-lincoln-park",
+      "name": "Holy Incarnation Church",
+      "state": "MI",
+      "status": "hold-absent-current-roster",
+      "note": "The dated Assembly baseline lists this body, but the current Antiochian roster does not.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=28",
+        "https://www.antiochian.us/parishes"
+      ]
+    },
+    {
+      "candidate_id": "mi-oca-ascension-monastery-clinton",
+      "name": "Ascension Monastery",
+      "state": "MI",
+      "status": "hold-legacy-absent-current-rosters",
+      "note": "A legacy OCA page remains discoverable, but the body is absent from the current state and monastic rosters.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=28",
+        "https://www.oca.org/parishes/state/MI",
+        "https://www.oca.org/parishes"
+      ]
+    },
+    {
+      "candidate_id": "mi-rocor-christ-savior-river-rouge",
+      "name": "Christ the Savior Church",
+      "state": "MI",
+      "status": "hold-absent-current-roster",
+      "note": "The dated Assembly baseline lists this body, but current ROCOR rosters do not.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=28",
+        "https://directory.synod.com/listings/",
+        "https://www.chicagodiocese.org/parishes"
+      ]
+    },
+    {
+      "candidate_id": "mi-bulgarian-st-sabbas-duplicate",
+      "name": "St. Sabbas Monastery",
+      "state": "MI",
+      "status": "hold-duplicate-listing",
+      "note": "The Assembly baseline repeats this current ROCOR monastery under a Bulgarian classification; the current body is published once under ROCOR.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=28",
+        "https://directory.synod.com/listing/407/st-sabbas-russian-orthodox-stavropegial-monastery/",
+        "https://www.bulgariandiocese.org/parishdirectory"
+      ]
+    }
+  ],
+  "reconciliations": [
+    {
+      "row_id": "us-in-ru-mid-america-rocor-indianapolis-holy-resurrection-orthodox-church",
+      "note": "Current competent-jurisdiction sources confirm this body although it is absent from the dated Assembly state baseline.",
+      "sources": [
+        "https://directory.synod.com/listing/380/holy-resurrection-orthodox-church/"
+      ]
+    },
+    {
+      "row_id": "us-in-serbian-midwestern-new-carlisle-the-nativity-of-the-mother-of-god-serbian-orthodox-monastery",
+      "note": "Current competent-jurisdiction sources confirm this body although it is absent from the dated Assembly state baseline.",
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=jurisdiction"
+      ]
+    },
+    {
+      "row_id": "us-in-romanian-americas-merrillville-new-saint-george-romanian-orthodox-parish",
+      "note": "Current competent-jurisdiction sources confirm this body although it is absent from the dated Assembly state baseline.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory/313-st-george-the-new-romanian-orthodox-parish-schereville-in",
+        "https://mitropolia.us/index.php/en/structure/parish-directory"
+      ]
+    },
+    {
+      "row_id": "us-in-mk-america-canada-crown-point-saints-peter-and-paul-macedonian-orthodox-cathedral",
+      "note": "Current competent-jurisdiction sources confirm this body although it is absent from the dated Assembly state baseline.",
+      "sources": [
+        "https://www.m-p-c.org/?page_id=164",
+        "https://stspeterandpaulmoc.org/"
+      ]
+    },
+    {
+      "row_id": "us-mi-ep-detroit-battle-creek-sts-constantine-and-helen-chapel",
+      "note": "Current competent-jurisdiction sources confirm this body although it is absent from the dated Assembly state baseline.",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28"
+      ]
+    },
+    {
+      "row_id": "us-mi-ep-detroit-smiths-creek-holy-trinity-monastery",
+      "note": "Current competent-jurisdiction sources confirm this body although it is absent from the dated Assembly state baseline.",
+      "sources": [
+        "https://www.detroit.goarch.org/about/parishes",
+        "https://www.goarch.org/-/holy-monastery-of-holy-trinity"
+      ]
+    },
+    {
+      "row_id": "us-mi-oca-bulgarian-oca-bu-wilsrm",
+      "note": "Current competent-jurisdiction sources confirm this body although it is absent from the dated Assembly state baseline.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-bu-wilsrm"
+      ]
+    },
+    {
+      "row_id": "us-mi-antiochian-na-holland-st-willibrord-mission-station",
+      "note": "Current competent-jurisdiction sources confirm this body although it is absent from the dated Assembly state baseline.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.stwillibrord.org/"
+      ]
+    },
+    {
+      "row_id": "us-mi-ru-mid-america-rocor-st-ignace-st-ambrose-mission",
+      "note": "Current competent-jurisdiction sources confirm this body although it is absent from the dated Assembly state baseline.",
+      "sources": [
+        "https://www.chicagodiocese.org/parishes"
+      ]
+    },
+    {
+      "row_id": "us-mi-ru-mid-america-rocor-ishpeming-st-jacob-of-alaska-mission",
+      "note": "Current competent-jurisdiction sources confirm this body although it is absent from the dated Assembly state baseline.",
+      "sources": [
+        "https://directory.synod.com/listing/410/st-jacob-of-alaska-mission/",
+        "https://www.chicagodiocese.org/parishes",
+        "https://www.marquetteorthodox.org/"
+      ]
+    },
+    {
+      "row_id": "us-mi-ru-mid-america-rocor-acme-st-sebastian-orthodox-mission",
+      "note": "Current competent-jurisdiction sources confirm this body although it is absent from the dated Assembly state baseline.",
+      "sources": [
+        "https://directory.synod.com/listing/409/st-sebastian-mission/"
+      ]
+    },
+    {
+      "row_id": "us-mi-serbian-midwestern-china-st-prokopije",
+      "note": "Current competent-jurisdiction sources confirm this body although it is absent from the dated Assembly state baseline.",
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=jurisdiction"
+      ]
+    },
+    {
+      "row_id": "us-mi-serbian-midwestern-charlevoix-st-sebastian-of-jackson",
+      "note": "Current competent-jurisdiction sources confirm this body although it is absent from the dated Assembly state baseline.",
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=jurisdiction"
+      ]
+    },
+    {
+      "row_id": "us-mi-bulgarian-usa-baroda-st-joseph-the-betrothed-bulgarian-orthodox-mission",
+      "note": "Current competent-jurisdiction sources confirm this body although it is absent from the dated Assembly state baseline.",
+      "sources": [
+        "https://www.bulgariandiocese.org/parishdirectory",
+        "https://stjosephorthodox.org/"
+      ]
+    },
+    {
+      "row_id": "us-mi-romanian-americas-allegan-protection-of-the-mother-of-god-romanian-orthodox-monastery",
+      "note": "Current competent-jurisdiction sources confirm this body although it is absent from the dated Assembly state baseline.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory/324-protection-of-the-mother-of-god-monastery-allegan-mi",
+        "https://mitropolia.us/index.php/en/structure/parish-directory",
+        "https://www.sfantulacoperamant.org/"
+      ]
+    },
+    {
+      "row_id": "us-mi-romanian-americas-sterling-heights-entrance-of-the-theotokos-into-the-temple-mission",
+      "note": "Current competent-jurisdiction sources confirm this body although it is absent from the dated Assembly state baseline.",
+      "sources": [
+        "https://mitropolia.us/index.php/ro/1649-misiunea-intrarea-in-biserica-a-maicii-domnului-troy-mi",
+        "https://mitropolia.us/index.php/en/structure/parish-directory"
+      ]
+    },
+    {
+      "row_id": "us-mi-mk-america-canada-sterling-heights-nativity-of-the-virgin-mary-macedonian-orthodox-cathedral",
+      "note": "Current competent-jurisdiction sources confirm this body although it is absent from the dated Assembly state baseline.",
+      "sources": [
+        "https://www.m-p-c.org/?page_id=164",
+        "https://stmarysterlingheights.com/"
+      ]
+    },
+    {
+      "row_id": "us-mi-mk-america-canada-farmington-hills-st-george-of-kratovo-macedonian-orthodox-church",
+      "note": "Current competent-jurisdiction sources confirm this body although it is absent from the dated Assembly state baseline.",
+      "sources": [
+        "https://www.m-p-c.org/?page_id=164",
+        "https://www.stgeorgeofkratovo.org/"
+      ]
+    },
+    {
+      "row_id": "us-mi-ukraine-ocu-detroit-st-andrew-ukrainian-orthodox-cathedral",
+      "note": "Current competent-jurisdiction sources confirm this body although it is absent from the dated Assembly state baseline.",
+      "sources": [
+        "https://www.ocuusa.com/parishes"
+      ]
+    },
+    {
+      "row_id": "us-mi-ukraine-ocu-detroit-ukrainian-orthodox-church-of-the-holy-myrrh-bearers",
+      "note": "Current competent-jurisdiction sources confirm this body although it is absent from the dated Assembly state baseline.",
+      "sources": [
+        "https://www.ocuusa.com/parishes"
+      ]
+    }
+  ],
+  "contact_exclusions": [
+    {
+      "row_id": "us-in-antiochian-na-goshen-st-mary-church",
+      "value": "user@domain.com",
+      "reason": "Excluded as a placeholder, automated address, or non-contact service address.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.stmarysorthodox.org/",
+        "https://www.stmarysorthodox.org/about"
+      ]
+    },
+    {
+      "row_id": "us-in-antiochian-na-goshen-st-mary-church",
+      "value": "9rar71svgifmpitkifc0epgtuk@group.calendar.google.com",
+      "reason": "Excluded as a placeholder, automated address, or non-contact service address.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.stmarysorthodox.org/",
+        "https://www.stmarysorthodox.org/about"
+      ]
+    },
+    {
+      "row_id": "us-mi-antiochian-na-holland-st-willibrord-mission-station",
+      "value": "user@domain.com",
+      "reason": "Excluded as a placeholder, automated address, or non-contact service address.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.stwillibrord.org/",
+        "https://www.stwillibrord.org/contact-pastor"
+      ]
+    },
+    {
+      "row_id": "us-in-ep-detroit-carmel-holy-trinity-cathedral",
+      "value": "user@domain.com",
+      "reason": "Excluded as a placeholder, automated address, or non-contact service address.",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=20",
+        "https://htcindy.org/",
+        "https://htcindy.org/about"
+      ]
+    },
+    {
+      "row_id": "us-in-ep-detroit-south-bend-st-andrew-church",
+      "value": "user@domain.com",
+      "reason": "Excluded as a placeholder, automated address, or non-contact service address.",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=20",
+        "https://saintandrewgoc.org/",
+        "https://saintandrewgoc.org/contact-us"
+      ]
+    },
+    {
+      "row_id": "us-mi-ep-detroit-farmington-hills-holy-cross-church",
+      "value": "user@domain.com",
+      "reason": "Excluded as a placeholder, automated address, or non-contact service address.",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+        "https://www.holycrossgo.org/",
+        "https://www.holycrossgo.org/about#wm-mega=/about-menu-dropdown"
+      ]
+    },
+    {
+      "row_id": "us-mi-ep-detroit-kalamazoo-annunciation-church",
+      "value": "user@domain.com",
+      "reason": "Excluded as a placeholder, automated address, or non-contact service address.",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+        "https://www.agockzoo.org/",
+        "https://www.agockzoo.org/about"
+      ]
+    },
+    {
+      "row_id": "us-mi-ep-detroit-lansing-holy-trinity-church",
+      "value": "user@domain.com",
+      "reason": "Excluded as a placeholder, automated address, or non-contact service address.",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+        "https://www.holytrinity-lansing.org/",
+        "https://www.holytrinity-lansing.org/contact"
+      ]
+    },
+    {
+      "row_id": "us-mi-ep-detroit-saint-clair-shores-assumption-church",
+      "value": "user@domain.com",
+      "reason": "Excluded as a placeholder, automated address, or non-contact service address.",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+        "https://www.goassumption.org/",
+        "https://www.goassumption.org/meetourpriest"
+      ]
+    },
+    {
+      "row_id": "us-mi-ep-detroit-troy-st-nicholas-church",
+      "value": "noreply@revize.com",
+      "reason": "Excluded as a placeholder, automated address, or non-contact service address.",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+        "https://www.stnicholastroy.org/",
+        "https://www.stnicholastroy.org/our_st_nicholas_parish/about.php"
+      ]
+    },
+    {
+      "row_id": "us-mi-ep-detroit-troy-st-nicholas-church",
+      "value": "webpageupdate_subscribers@revize.com",
+      "reason": "Excluded as a placeholder, automated address, or non-contact service address.",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=28",
+        "https://www.stnicholastroy.org/",
+        "https://www.stnicholastroy.org/our_st_nicholas_parish/about.php"
+      ]
+    },
+    {
+      "row_id": "us-mi-oca-bulgarian-oca-bu-fensmm",
+      "value": "user@domain.com",
+      "reason": "Excluded as a placeholder, automated address, or non-contact service address.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-bu-fensmm",
+        "https://www.st-marymagdalene.org/",
+        "https://www.st-marymagdalene.org/st-mary-magdalene"
+      ]
+    },
+    {
+      "row_id": "us-in-ru-mid-america-rocor-michigan-city-st-george-orthodox-church",
+      "value": "holy_trinity_bookstore@mail.vresp.com",
+      "reason": "Excluded as a placeholder, automated address, or non-contact service address.",
+      "sources": [
+        "https://directory.synod.com/listing/375/st-george-orthodox-church/",
+        "https://stgeorgemichigancity.org/",
+        "https://stgeorgemichigancity.org/about_orthodoxy"
+      ]
+    }
+  ],
+  "site_exclusions": []
+}
