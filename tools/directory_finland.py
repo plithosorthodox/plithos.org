@@ -54,11 +54,11 @@ SAINT_NICHOLAS_CONTACT = "https://www.svt-nikolai.org/en/?page_id=10"
 
 
 def sacred(work_id, parent, rank, name, local, address, source,
-           dedication=None, site=None, languages=None):
+           dedication=None, site=None, languages=None, country="FI"):
     """Return one officially documented sacred place or worship site."""
     return dict(
         id=work_id, parent=parent, kind="parish", rank=rank,
-        name=name, local=local, country="FI", dedication=dedication,
+        name=name, local=local, country=country, dedication=dedication,
         address=address, site=site, languages=languages,
         sources=[source],
     )
@@ -593,7 +593,8 @@ ROWS["fi-helsinki"].extend([
            ["Turuntie 32", "Loimaa"], TURKU_SITES),
     sacred("fi-maarianhamina-orthodox-worship-site", "fi-turku-parish",
            "Worship Site", "Orthodox Worship Site in Mariehamn",
-           "Margaretagården", ["Måsvägen 4", "Maarianhamina"], TURKU_SITES),
+           "Margaretagården", ["Måsvägen 4", "Maarianhamina"], TURKU_SITES,
+           country="AX"),
     sacred("fi-paimio-orthodox-worship-site", "fi-turku-parish",
            "Worship Site", "Orthodox Worship Site in Paimio",
            "Mikaelintalon kappeli", ["Pyölintie 3", "Paimio"], TURKU_SITES),
@@ -1467,8 +1468,11 @@ def _build_all():
                                  (work_id, row.get("kind")))
             if row.get("kind") == "parish" and not row.get("local"):
                 raise ValueError("%s is a parish without its own name" % work_id)
-            if row.get("country") != "FI":
-                raise ValueError("%s is outside Finland" % work_id)
+            if row.get("country") not in {"FI", "AX"}:
+                raise ValueError("%s is outside Finland and Åland" % work_id)
+            if row.get("country") == "AX" and work_id != \
+                    "fi-maarianhamina-orthodox-worship-site":
+                raise ValueError("%s incorrectly uses Åland" % work_id)
             if not row.get("name") or not row.get("local"):
                 raise ValueError("%s lacks a name" % work_id)
             if row.get("site") and not row["site"].startswith("http"):
@@ -1476,12 +1480,13 @@ def _build_all():
             seen.add(work_id)
             branch_seen.add(work_id)
             rows.append(row)
-        payloads[parent] = {
-            "v": 1,
-            "parent": parent,
-            "country": "FI",
-            "rows": rows,
-        }
+        countries = sorted({row["country"] for row in rows})
+        payloads[parent] = {"v": 1, "parent": parent}
+        if len(countries) == 1:
+            payloads[parent]["country"] = countries[0]
+        else:
+            payloads[parent]["countries"] = countries
+        payloads[parent]["rows"] = rows
     actual = {parent: len(payload["rows"])
               for parent, payload in payloads.items()}
     if actual != EXPECTED:
@@ -1511,15 +1516,19 @@ def contributions(payloads=None):
 
 def manifest(payloads=None):
     payloads = payloads or build()
-    return {
-        parent: {
+    answer = {}
+    for parent, payload in sorted(payloads.items()):
+        entry = {
             "url": "/data/directory/%s.v1.json" % parent,
             "count": len(payload["rows"]),
-            "country": payload["country"],
             "merge_required": parent in SHARED_MULTI_COUNTRY_PARENTS,
         }
-        for parent, payload in sorted(payloads.items())
-    }
+        if "countries" in payload:
+            entry["countries"] = payload["countries"]
+        else:
+            entry["country"] = payload["country"]
+        answer[parent] = entry
+    return answer
 
 
 def encoded(payload):
