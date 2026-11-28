@@ -1,0 +1,215 @@
+{
+  "v": 1,
+  "parent": "gr-paronaxia",
+  "country": "GR",
+  "checked": "2026-11-28",
+  "higher_level_site": "https://i-m-paronaxias.gr/paronaxia/",
+  "published_summary": {
+    "gr-paronaxia": 55,
+    "total": 55,
+    "parish_churches": 45,
+    "monastic_bodies": 8,
+    "shrines": 2,
+    "phone_bodies": 53,
+    "phone_values": 91,
+    "email_bodies": 1,
+    "body_owned_sites": 1,
+    "address_bodies": 1,
+    "rank_counts": {
+      "Hesychasterion": 1,
+      "Metropolitan Cathedral": 1,
+      "Monastery": 6,
+      "Monastery Metochion": 1,
+      "Parish Church": 44,
+      "Shrine": 2
+    }
+  },
+  "authority_audit": [
+    {
+      "source": "https://www.i-m-paronaxias.gr/paronaxia/images/stories/pdf/HMEROLOGIA/Hmerologio_2025.pdf",
+      "finding": "The Metropolis yearbook identifies 45 parish churches, six monasteries, two hesychasteria, two sacred shrines, current clergy assignments, public telephone numbers, foundation years, four named monastery metochia, dissolved monasteries, and category-only totals. The 45 parish churches, eight current monastic bodies, and two shrines are the controlling current roster."
+    },
+    {
+      "source": "https://i-m-paronaxias.gr/paronaxia/index.php/el/iera-mitropolis/dioikisi-nisou-naksou",
+      "finding": "The current Naxos administration page names 31 parish churches and their clergy contacts. It resolves the unreadable Galini telephone in the yearbook and preserves the expanded current dedication of the Naxos church of Venerable Nikodimos and Saint Nicholas Planas."
+    },
+    {
+      "source": "https://i-m-paronaxias.gr/paronaxia/index.php/el/iera-mitropolis/dioikisi-nisou-parou",
+      "finding": "The current Paros administration page names 13 parish churches and their clergy contacts."
+    },
+    {
+      "source": "https://i-m-paronaxias.gr/paronaxia/index.php/el/iera-mitropolis/dioikisi-nisou-antiparou",
+      "finding": "The current Antiparos administration page names Saint Nicholas as the island's one parish church. The 2025 yearbook supplies the current parish telephone and one public clergy mobile."
+    },
+    {
+      "source": "https://ecclesiagreece.gr/greek/press/ekklisia/2020_februarios.pdf",
+      "finding": "The Holy Synod regulation records 44 parish legal persons and two sacred shrines. The current Metropolis roster records 45 operating parish churches and separately includes Kerameio. Current publication follows the Metropolis roster while the legal count remains recorded as a source difference."
+    },
+    {
+      "source": "https://www.ekatontapyliani.gr/",
+      "finding": "The shrine's own site establishes a body-owned web presence, public address, telephone numbers, and email for Panagia Ekatontapyliani."
+    }
+  ],
+  "scope_counts_held": {
+    "source": "https://www.i-m-paronaxias.gr/paronaxia/images/stories/pdf/HMEROLOGIA/Hmerologio_2025.pdf",
+    "counts": {
+      "chapels": 260,
+      "country_churches": 900,
+      "cemetery_churches": 20,
+      "monastic_churches": 25,
+      "metochia": 8
+    },
+    "decision": "Held. The yearbook gives category totals but not a current named roster with ranks and parent relationships for every individual body. No unnamed body was inferred from a count."
+  },
+  "candidates": [
+    {
+      "candidate_id": "gr-paronaxia-agia-kyriaki-faneromeni-metochion",
+      "name": "Saint Kyriaki Metochion of Faneromeni Monastery",
+      "status": "held",
+      "reason": "The current yearbook names the metochion but does not establish its exact seat, current independent contact, or whether it is separately administered. It is held until an official individual record resolves those fields.",
+      "sources": [
+        "https://www.i-m-paronaxias.gr/paronaxia/images/stories/pdf/HMEROLOGIA/Hmerologio_2025.pdf"
+      ]
+    },
+    {
+      "candidate_id": "gr-paronaxia-marpissa-saint-anthony-metochion",
+      "name": "Saint Anthony Metochion of Saint George Monastery, Marpissa",
+      "status": "held",
+      "reason": "The current yearbook names the metochion but does not establish a current independent contact or separately administered body record.",
+      "sources": [
+        "https://www.i-m-paronaxias.gr/paronaxia/images/stories/pdf/HMEROLOGIA/Hmerologio_2025.pdf"
+      ]
+    },
+    {
+      "candidate_id": "gr-paronaxia-prodromos-saint-panteleimon-metochion",
+      "name": "Saint Panteleimon Metochion of Saint George Monastery, Prodromos",
+      "status": "held",
+      "reason": "The current yearbook names the metochion but does not establish a current independent contact or separately administered body record.",
+      "sources": [
+        "https://www.i-m-paronaxias.gr/paronaxia/images/stories/pdf/HMEROLOGIA/Hmerologio_2025.pdf"
+      ]
+    },
+    {
+      "candidate_id": "gr-paronaxia-holy-archangels-longovarda-metochion",
+      "name": "Holy Archangels Metochion of Longovarda Monastery",
+      "status": "held",
+      "reason": "The current yearbook names the metochion but does not establish its exact seat, current independent contact, or separately administered body record.",
+      "sources": [
+        "https://www.i-m-paronaxias.gr/paronaxia/images/stories/pdf/HMEROLOGIA/Hmerologio_2025.pdf"
+      ]
+    },
+    {
+      "candidate_id": "gr-paronaxia-paros-saint-kyriaki-dissolved-monastery",
+      "name": "Saint Kyriaki Monastery, Paros",
+      "status": "excluded_dissolved",
+      "reason": "The current yearbook explicitly lists the monastery among dissolved monasteries.",
+      "sources": [
+        "https://www.i-m-paronaxias.gr/paronaxia/images/stories/pdf/HMEROLOGIA/Hmerologio_2025.pdf"
+      ]
+    },
+    {
+      "candidate_id": "gr-paronaxia-naxos-photodotis-dissolved-monastery",
+      "name": "Photodotis Monastery, Naxos",
+      "status": "excluded_dissolved",
+      "reason": "The current yearbook explicitly lists the monastery among dissolved monasteries. The Metropolis history page also describes it as abandoned for more than a century.",
+      "sources": [
+        "https://www.i-m-paronaxias.gr/paronaxia/images/stories/pdf/HMEROLOGIA/Hmerologio_2025.pdf",
+        "https://i-m-paronaxias.gr/paronaxia/index.php/el/ieroi-naoi-kai-mones-nisou-naksou"
+      ]
+    },
+    {
+      "candidate_id": "gr-paronaxia-naxos-saint-paraskevi-dissolved-monastery",
+      "name": "Saint Paraskevi Monastery, Naxos",
+      "status": "excluded_dissolved",
+      "reason": "The current yearbook explicitly lists the monastery among dissolved monasteries.",
+      "sources": [
+        "https://www.i-m-paronaxias.gr/paronaxia/images/stories/pdf/HMEROLOGIA/Hmerologio_2025.pdf"
+      ]
+    },
+    {
+      "candidate_id": "gr-paronaxia-naxos-agia-dissolved-monastery",
+      "name": "Agia Monastery, Naxos",
+      "status": "excluded_dissolved",
+      "reason": "The current yearbook explicitly lists the monastery among dissolved monasteries.",
+      "sources": [
+        "https://www.i-m-paronaxias.gr/paronaxia/images/stories/pdf/HMEROLOGIA/Hmerologio_2025.pdf"
+      ]
+    },
+    {
+      "candidate_id": "gr-paronaxia-naxos-ypsili-dissolved-monastery",
+      "name": "Ypsili or Ypsilotera Monastery, Naxos",
+      "status": "excluded_dissolved",
+      "reason": "The current yearbook explicitly lists the monastery among dissolved monasteries.",
+      "sources": [
+        "https://www.i-m-paronaxias.gr/paronaxia/images/stories/pdf/HMEROLOGIA/Hmerologio_2025.pdf"
+      ]
+    },
+    {
+      "candidate_id": "gr-paronaxia-naxos-kaloritsa-dissolved-monastery",
+      "name": "Kaloritsa Monastery, Naxos",
+      "status": "excluded_dissolved",
+      "reason": "The current yearbook explicitly lists the monastery among dissolved monasteries.",
+      "sources": [
+        "https://www.i-m-paronaxias.gr/paronaxia/images/stories/pdf/HMEROLOGIA/Hmerologio_2025.pdf"
+      ]
+    },
+    {
+      "candidate_id": "gr-paronaxia-other-dissolved-monasteries",
+      "name": "Approximately twenty other dissolved monasteries",
+      "status": "held_unnamed",
+      "reason": "The current yearbook reports approximately twenty further dissolved monasteries without naming them in the roster. No records were inferred from the count.",
+      "sources": [
+        "https://www.i-m-paronaxias.gr/paronaxia/images/stories/pdf/HMEROLOGIA/Hmerologio_2025.pdf"
+      ]
+    },
+    {
+      "candidate_id": "gr-paronaxia-beheading-forerunner-private-church",
+      "name": "Beheading of Saint John the Forerunner private church or monastery",
+      "status": "excluded_private",
+      "reason": "The Metropolis page describes the property as privately owned by heirs. It is not part of the current official parish, monastery, hesychasterion, or shrine roster.",
+      "sources": [
+        "https://i-m-paronaxias.gr/paronaxia/index.php/el/ieroi-naoi-kai-mones-nisou-parou"
+      ]
+    },
+    {
+      "candidate_id": "gr-paronaxia-fragkomonastiro",
+      "name": "Fragkomonastiro",
+      "status": "excluded_non_orthodox",
+      "reason": "The historical site is Roman Catholic and is not an Eastern Orthodox body of the Metropolis.",
+      "sources": [
+        "https://i-m-paronaxias.gr/paronaxia/index.php/el/ieroi-naoi-kai-mones-nisou-parou"
+      ]
+    },
+    {
+      "candidate_id": "gr-paronaxia-historical-temple-pages",
+      "name": "Historical churches and former monastic sites on the Metropolis temple pages",
+      "status": "held_historical",
+      "reason": "The narrative temple pages include ruins, former institutions, historic foundations, and privately held churches. Only bodies also present in the current administrative or yearbook roster were published.",
+      "sources": [
+        "https://i-m-paronaxias.gr/paronaxia/index.php/el/ieroi-naoi-kai-mones-nisou-naksou",
+        "https://i-m-paronaxias.gr/paronaxia/index.php/el/ieroi-naoi-kai-mones-nisou-parou"
+      ]
+    },
+    {
+      "candidate_id": "gr-paronaxia-galini-yearbook-phone",
+      "name": "Galini Dormition parish yearbook telephone OCR",
+      "status": "source_conflict_resolved",
+      "reason": "The yearbook text extraction yields an invalid number, while the current official Naxos administration page clearly publishes 22850 24373. The readable current official value is published.",
+      "sources": [
+        "https://www.i-m-paronaxias.gr/paronaxia/images/stories/pdf/HMEROLOGIA/Hmerologio_2025.pdf",
+        "https://i-m-paronaxias.gr/paronaxia/index.php/el/iera-mitropolis/dioikisi-nisou-naksou"
+      ]
+    },
+    {
+      "candidate_id": "gr-paronaxia-current-roster-differences",
+      "name": "Current roster and yearbook telephone differences",
+      "status": "source_difference_recorded",
+      "reason": "A small number of clergy telephones differ between the live administration pages and the 2025 yearbook. The explicit dated yearbook controls except where its extracted value is unreadable. Alternative values were not merged merely to maximize contact count.",
+      "sources": [
+        "https://www.i-m-paronaxias.gr/paronaxia/images/stories/pdf/HMEROLOGIA/Hmerologio_2025.pdf",
+        "https://i-m-paronaxias.gr/paronaxia/index.php/el/iera-mitropolis/dioikisi-nisou-naksou",
+        "https://i-m-paronaxias.gr/paronaxia/index.php/el/iera-mitropolis/dioikisi-nisou-antiparou"
+      ]
+    }
+  ]
+}
