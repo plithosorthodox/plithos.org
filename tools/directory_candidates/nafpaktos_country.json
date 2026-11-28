@@ -1,0 +1,290 @@
+{
+  "v": 1,
+  "countries": [
+    "GR"
+  ],
+  "checked": "2026-11-28",
+  "method": "Publish each exact current worship body explicitly established by the Metropolis of Nafpaktos and Agios Vlasios in the complete church inventory that its current Naologion page embeds. Preserve the source category for parish churches, chapels, country chapels, private chapels, cemetery churches, metochia, current churches at former monastery sites, and current monasteries. Use the profile prose rather than image filenames when the two differ. Keep shrines, ruins, duplicate profiles, former institutions, construction-only leads, nonfunctioning structures, and unnamed or unverifiable images on hold. Preserve only exact body-specific public contacts and physical addresses. Do not propagate parent, district, clergy, or settlement contacts and do not infer a body-owned site from a source page.",
+  "published_summary": {
+    "gr-nafpaktos": 337,
+    "total": 337,
+    "embedded_roster_profiles": 70,
+    "substantive_roster_profiles": 69,
+    "exact_profile_rows": 335,
+    "parish_kind_rows": 331,
+    "monastery_kind_rows": 6,
+    "parish_churches": 71,
+    "metropolitan_cathedrals": 1,
+    "parish_chapels": 87,
+    "country_chapels": 144,
+    "private_chapels": 3,
+    "cemetery_churches": 21,
+    "historic_monastery_churches": 4,
+    "metochia": 4,
+    "current_monasteries": 2,
+    "contact_bodies": 3,
+    "phone_bodies": 3,
+    "public_phone_values": 3,
+    "email_bodies": 0,
+    "public_email_values": 0,
+    "body_owned_sites": 0,
+    "address_bodies": 2,
+    "founded_bodies": 2,
+    "regular_service_bodies": 0,
+    "service_language_bodies": 0
+  },
+  "candidates": [
+    {
+      "candidate_id": "gr-nafpaktos-platanos-duplicate-profile",
+      "parent": "gr-nafpaktos",
+      "country": "GR",
+      "category": "duplicate-profile",
+      "status": "held",
+      "reason": "Two official embedded profiles describe the same Saint Nicholas Parish Church in Platanos. Profile 16 supplies the complete Platanos body group and is used. Profile 14 is held as a duplicate and contributes no second body.",
+      "sources": [
+        "https://naologionimnab.blogspot.com/2012/08/blog-post_4590.html",
+        "https://naologionimnab.blogspot.com/2012/08/blog-post_8721.html"
+      ]
+    },
+    {
+      "candidate_id": "gr-nafpaktos-naologion-placeholder-profile",
+      "parent": "gr-nafpaktos",
+      "country": "GR",
+      "category": "non-body-profile",
+      "status": "held",
+      "reason": "One of the 70 embedded feed profiles is only the Naologion construction placeholder. It establishes no worship body and contributes no row.",
+      "sources": [
+        "https://naologionimnab.blogspot.com/2011/12/blog-post.html",
+        "https://www.parembasis.gr/index.php/el/metropolis/naologion"
+      ]
+    },
+    {
+      "candidate_id": "gr-nafpaktos-roadside-shrines",
+      "parent": "gr-nafpaktos",
+      "country": "GR",
+      "category": "roadside-shrine-or-icon-stand",
+      "status": "held",
+      "reason": "The inventory photographs and describes 65 roadside shrines or icon stands as proskenitaria. They are devotional markers rather than churches, chapels, monasteries, metochia, or separately established worship bodies, so no church rows are created from them.",
+      "sources": [
+        "https://www.parembasis.gr/index.php/el/metropolis/naologion",
+        "https://naologionimnab.blogspot.com/feeds/posts/default?alt=json&max-results=500"
+      ]
+    },
+    {
+      "candidate_id": "gr-nafpaktos-static-aggregate-residuals",
+      "parent": "gr-nafpaktos",
+      "country": "GR",
+      "category": "aggregate-only",
+      "status": "held",
+      "reason": "The static Metropolis history page reports 92 parish churches, 200 chapels and country chapels, and four monastic churches, but it does not identify an exact current body for each aggregate unit. Those class totals do not map one to one to the embedded inventory's cemetery churches, private chapels, metochia, surviving former-monastery churches, and current monasteries. No unnamed residual bodies are created by subtraction.",
+      "sources": [
+        "https://www.parembasis.gr/index.php/el/metropolis/history",
+        "https://www.parembasis.gr/index.php/el/metropolis/naologion"
+      ]
+    },
+    {
+      "candidate_id": "gr-nafpaktos-ruins-place-names-and-image-only-leads",
+      "parent": "gr-nafpaktos",
+      "country": "GR",
+      "category": "historical-or-unverifiable-image-lead",
+      "status": "held",
+      "reason": "Five ruined structures, two place-name-only labels, an unidentified DSC00910 image, and other image-only labels are not published. The current source does not establish them as distinct functioning worship bodies, and no identity, current status, address, or canonical role is inferred from a filename.",
+      "sources": [
+        "https://www.parembasis.gr/index.php/el/metropolis/naologion",
+        "https://naologionimnab.blogspot.com/feeds/posts/default?alt=json&max-results=500"
+      ]
+    },
+    {
+      "candidate_id": "gr-nafpaktos-metamorphosis-skala-former-monastery",
+      "parent": "gr-nafpaktos",
+      "country": "GR",
+      "category": "former-monastery",
+      "status": "held",
+      "reason": "The current monastery page retains a page for the Transfiguration Monastery at Skala, but its own text calls it the former monastery. It is not published as a current monastery. No separate current worship body is created without an exact current institutional identity.",
+      "sources": [
+        "https://www.parembasis.gr/index.php/el/metropolis/ieres-mones",
+        "https://www.parembasis.gr/index.php/el/metropolis/ieres-mones/menu-immssn"
+      ]
+    },
+    {
+      "candidate_id": "gr-nafpaktos-gorgoepikoos-hesychasterion-historical-listing",
+      "parent": "gr-nafpaktos",
+      "country": "GR",
+      "category": "historical-monastic-listing",
+      "status": "held",
+      "reason": "The static Metropolis history page lists the Panagia Gorgoepikoos Hesychasterion in Nafpaktos among four monastic institutions. The current dedicated monastery roster does not list it or provide a current body page. It remains held until a current competent source confirms its institutional status.",
+      "sources": [
+        "https://www.parembasis.gr/index.php/el/metropolis/history",
+        "https://www.parembasis.gr/index.php/el/metropolis/ieres-mones"
+      ]
+    },
+    {
+      "candidate_id": "gr-nafpaktos-former-monasteries-and-surviving-churches",
+      "parent": "gr-nafpaktos",
+      "country": "GR",
+      "category": "former-institution-current-church",
+      "status": "reconciled",
+      "reason": "The former monastery institutions at Arachova, Gavrolimni, Kryoneria, Neokastro, and Chomori are not revived as current monasteries. The source explicitly establishes a current church, feast, or metochion at those sites, so the surviving worship body is published under its current function while the dissolved institutional status remains historical.",
+      "sources": [
+        "https://naologionimnab.blogspot.com/2012/08/blog-post_2168.html",
+        "https://naologionimnab.blogspot.com/2012/01/blog-post_94.html",
+        "https://naologionimnab.blogspot.com/2012/01/blog-post_49.html",
+        "https://naologionimnab.blogspot.com/2011/12/blog-post_2130.html",
+        "https://naologionimnab.blogspot.com/2012/03/blog-post_5.html"
+      ]
+    },
+    {
+      "candidate_id": "gr-nafpaktos-chrysovo-former-transfiguration-monastery",
+      "parent": "gr-nafpaktos",
+      "country": "GR",
+      "category": "historical-monument",
+      "status": "held",
+      "reason": "The Chrysovo profile establishes a preserved Transfiguration monument at a former monastery site but does not establish current worship, a current feast, or a current institutional body. It is not published as a church or monastery.",
+      "sources": [
+        "https://naologionimnab.blogspot.com/2012/01/blog-post_7.html"
+      ]
+    },
+    {
+      "candidate_id": "gr-nafpaktos-klepa-panteleimon-unstable",
+      "parent": "gr-nafpaktos",
+      "country": "GR",
+      "category": "stale-or-unsafe-structure",
+      "status": "held",
+      "reason": "The Klepa profile says the Saint Panteleimon structure was under collapse. The source does not establish a later restoration or current function, so it remains unpublished pending current confirmation.",
+      "sources": [
+        "https://naologionimnab.blogspot.com/2012/08/blog-post.html"
+      ]
+    },
+    {
+      "candidate_id": "gr-nafpaktos-perista-paraskevi-nonfunctioning",
+      "parent": "gr-nafpaktos",
+      "country": "GR",
+      "category": "nonfunctioning-structure",
+      "status": "held",
+      "reason": "The Perista profile says the small Saint Paraskevi structure does not function and serves more as an icon stand. It is not published as a chapel or church.",
+      "sources": [
+        "https://naologionimnab.blogspot.com/2012/01/blog-post_64.html"
+      ]
+    },
+    {
+      "candidate_id": "gr-nafpaktos-platanitis-life-giving-spring-construction",
+      "parent": "gr-nafpaktos",
+      "country": "GR",
+      "category": "construction-only",
+      "status": "held",
+      "reason": "The Platanitis profile says an adjacent new Life-Giving Spring church had been under construction since 1999. No current source confirms completion or present worship, so the existing cemetery church is published and the construction lead remains held.",
+      "sources": [
+        "https://naologionimnab.blogspot.com/2012/01/blog-post_90.html"
+      ]
+    },
+    {
+      "candidate_id": "gr-nafpaktos-elatou-unnamed-saint-george",
+      "parent": "gr-nafpaktos",
+      "country": "GR",
+      "category": "ambiguous-body",
+      "status": "held",
+      "reason": "The Elatou material contains a Saint George reference that cannot be reconciled to a distinct current body with a clear category and identity. It is not published by inference.",
+      "sources": [
+        "https://naologionimnab.blogspot.com/2012/01/blog-post_74.html"
+      ]
+    },
+    {
+      "candidate_id": "gr-nafpaktos-unpublished-contact-fields",
+      "parent": "gr-nafpaktos",
+      "country": "GR",
+      "category": "contact-gap",
+      "status": "held",
+      "reason": "The exact body profiles publish three body-associated phone numbers and two physical street addresses. No body-specific public email or body-owned website is published. General Metropolis, clergy, district, settlement, map, and directory contacts are not copied to bodies, and source profile URLs are not misclassified as body-owned sites.",
+      "sources": [
+        "https://www.parembasis.gr/index.php/el/metropolis/naologion",
+        "https://naologionimnab.blogspot.com/2011/12/blog-post_14.html",
+        "https://naologionimnab.blogspot.com/2011/12/blog-post_8863.html",
+        "https://naologionimnab.blogspot.com/2011/12/blog-post_2408.html"
+      ]
+    }
+  ],
+  "source_reconciliations": [
+    {
+      "subject": "Current official Naologion and its embedded inventory",
+      "decision": "The current Metropolis Naologion page embeds the first-party inventory hosted at naologionimnab.blogspot.com. Its feed contains 70 profiles. One is a construction placeholder and the other 69 establish 335 exact publishable worship bodies after the duplicate Platanos profile and held leads are reconciled. Every profile-derived row cites the exact profile that establishes it.",
+      "sources": [
+        "https://www.parembasis.gr/index.php/el/metropolis/naologion",
+        "https://naologionimnab.blogspot.com/feeds/posts/default?alt=json&max-results=500"
+      ]
+    },
+    {
+      "subject": "Static Metropolis aggregate and exact embedded roster",
+      "decision": "The static Metropolis history page reports 92 parish churches, 200 chapels and country chapels, and four monastic churches. Those aggregate classes do not map one to one to the exact embedded inventory, which separately identifies cemetery churches, private chapels, metochia, surviving churches at former monastery sites, and current monasteries. The aggregate is retained as a scope warning. It is not used to invent unnamed residual bodies or suppress exact named current bodies.",
+      "sources": [
+        "https://www.parembasis.gr/index.php/el/metropolis/history",
+        "https://www.parembasis.gr/index.php/el/metropolis/naologion",
+        "https://naologionimnab.blogspot.com/feeds/posts/default?alt=json&max-results=500"
+      ]
+    },
+    {
+      "subject": "Current monastery roster",
+      "decision": "The current monastery roster and individual pages establish Panagia Ampelakiotissa and Saint John the Baptist of Vomvokou as the two current monasteries published. The same roster retains the Transfiguration page, but that page explicitly identifies it as former. The older static history page also names Panagia Gorgoepikoos, which is absent from the current monastery roster and remains held.",
+      "sources": [
+        "https://www.parembasis.gr/index.php/el/metropolis/ieres-mones",
+        "https://www.parembasis.gr/index.php/el/metropolis/ieres-mones/ampelakiotissas",
+        "https://www.parembasis.gr/index.php/el/metropolis/ieres-mones/vomvokous",
+        "https://www.parembasis.gr/index.php/el/metropolis/ieres-mones/menu-immssn",
+        "https://www.parembasis.gr/index.php/el/metropolis/history"
+      ]
+    },
+    {
+      "subject": "Body category and image filename differences",
+      "decision": "The inventory prose controls the published category and current status. Image filenames are used only to corroborate identity. A filename does not turn a shrine, ruin, metochion, historic church, or construction lead into a parish or current monastery.",
+      "sources": [
+        "https://www.parembasis.gr/index.php/el/metropolis/naologion",
+        "https://naologionimnab.blogspot.com/feeds/posts/default?alt=json&max-results=500"
+      ]
+    },
+    {
+      "subject": "Contact and address provenance",
+      "decision": "Only the Saint Demetrius Metropolitan Cathedral, Saint Paraskevi Parish Church, and Saint George Parish Church profiles publish exact body-associated phone numbers. The first two also publish exact physical street addresses. No other phone, email, address, service language, regular service schedule, or body-owned site is inferred. Founding text is retained only where the profile explicitly records the founding and consecration dates rather than a less definite construction history.",
+      "sources": [
+        "https://naologionimnab.blogspot.com/2011/12/blog-post_14.html",
+        "https://naologionimnab.blogspot.com/2011/12/blog-post_8863.html",
+        "https://naologionimnab.blogspot.com/2011/12/blog-post_2408.html"
+      ]
+    }
+  ],
+  "official_parent_audit": [
+    {
+      "parent": "gr-nafpaktos",
+      "status": "current-canonical",
+      "decision": "The Church of Greece profile and Metropolis first-party site establish the current canonical Metropolis of Nafpaktos and Agios Vlasios. Every published body is assigned only to that parent.",
+      "sources": [
+        "https://ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/naupaktou-kai-agiou-blasiou",
+        "https://www.parembasis.gr/index.php/el/metropolis/naologion"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "category": "clergy-and-donor-identifying-text",
+      "reason": "Clergy, donors, builders, committees, and private persons named in narrative histories are omitted. A clergy-linked phone may be retained only when the official profile clearly publishes it as the route for that exact body. No additional such phone was found beyond the three published body-associated numbers.",
+      "sources": [
+        "https://www.parembasis.gr/index.php/el/metropolis/naologion",
+        "https://naologionimnab.blogspot.com/feeds/posts/default?alt=json&max-results=500"
+      ]
+    },
+    {
+      "category": "parent-and-general-contacts",
+      "reason": "Metropolis office, parent, clergy, district, settlement, and general contacts are not propagated to individual churches or monasteries. A contact appears only when an official body profile ties it to that exact body.",
+      "sources": [
+        "https://www.parembasis.gr/index.php/el/metropolis/naologion",
+        "https://www.parembasis.gr/index.php/el/metropolis/ieres-mones"
+      ]
+    },
+    {
+      "category": "discovery-only-sources",
+      "reason": "Search results, maps, social profiles, commercial directories, and event-only references are not used to publish bodies, contacts, ownership, or current status without a competent current Church source.",
+      "sources": [
+        "https://www.parembasis.gr/",
+        "https://ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/naupaktou-kai-agiou-blasiou"
+      ]
+    }
+  ]
+}
