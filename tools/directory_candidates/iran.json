@@ -1,0 +1,198 @@
+{
+  "v": 1,
+  "country": "IR",
+  "countries": [
+    "IR"
+  ],
+  "checked": "2026-11-28",
+  "method": "Current official patriarchal, diocesan, supervising parish, and government records controlled publication. Broader web and map results were used only to discover leads and contact details. An exact named body was published only where a current competent source established present worship or present pastoral use. Historical, closed, proposed, ambiguous, cemetery-only, noncanonical, Oriental Orthodox, Assyrian, Catholic, and Protestant bodies were not converted into Eastern Orthodox rows.",
+  "published_summary": {
+    "by_country": {
+      "IR": 4
+    },
+    "by_parent": {
+      "constantinople": 1,
+      "russia": 3
+    },
+    "by_rank": {
+      "Cathedral": 1,
+      "Church": 1,
+      "House Church": 1,
+      "Prayer House": 1
+    },
+    "total": 4,
+    "contact_bodies": 4,
+    "email_bodies": 3,
+    "phone_bodies": 4,
+    "public_email_values": 3,
+    "public_phone_values": 8,
+    "body_owned_sites": 0,
+    "address_bodies": 4
+  },
+  "published_bodies": [
+    {
+      "body_id": "ir-ru-tehran-saint-nicholas-cathedral",
+      "parent": "russia",
+      "name": "Cathedral of Saint Nicholas the Wonderworker in Tehran",
+      "status": "published from current competent sources",
+      "sources": [
+        "https://mospat.ru/en/news/94146/",
+        "https://www.prav-church.ae/news/v-islamskoy-respublike-iran-v-nikolaevskom-sobore-v-tegerane-proshla-voskresnaya-liturgiya_-2025/",
+        "https://calendar.rop.ru/index.php?inc=12"
+      ]
+    },
+    {
+      "body_id": "ir-ru-bandar-anzali-saint-nicholas-prayer-house",
+      "parent": "russia",
+      "name": "Saint Nicholas Prayer House in Bandar-e Anzali",
+      "status": "published from current competent sources",
+      "sources": [
+        "https://mospat.ru/en/news/94166/",
+        "https://mospat.ru/ru/news/93214/",
+        "https://www.prav-church.ae/news/24-sentyabrya-2019-g_-bogosluzhenie-a-svyato_nikolaevskom-molitvennom-dome-v-g_-enzeli_-iran/"
+      ]
+    },
+    {
+      "body_id": "ir-ru-morvarid-kazan-icon-house-church",
+      "parent": "russia",
+      "name": "House Church of the Kazan Icon of the Mother of God in Morvarid",
+      "status": "published from current competent sources",
+      "sources": [
+        "https://www.prav-church.ae/news/paskhalnye-bogosluzhenie-v-islamskoy-respublike-iran_-2025/",
+        "https://www.prav-church.ae/news/pravoslavnye-bogosluzheniya-v-irane2016/"
+      ]
+    },
+    {
+      "body_id": "ir-ep-tehran-annunciation-theotokos",
+      "parent": "constantinople",
+      "name": "Church of the Annunciation of the Theotokos in Tehran",
+      "status": "published from current competent sources",
+      "sources": [
+        "https://www.mfa.gr/missionsabroad/iran/bilateral-relations/cultural-relations-and-greek-community.html",
+        "https://greek.vema.com.au/2026/02/07/oi-agnostoi-kryptochristianoi-tou-iran/",
+        "https://acci.gr/wp-content/uploads/2022/02/EtisiaEkthesiIran2019ir_F1628574369.pdf"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "ir-ru-tehran-holy-trinity-cemetery-church",
+      "country": "IR",
+      "name": "Holy Trinity cemetery church in Tehran",
+      "status": "excluded as cemetery-only",
+      "reason": "Current Moscow sources establish a preserved church inside the Russian Orthodox cemetery and occasional memorial services there. They do not establish a separately constituted congregation or regular parish distinct from Saint Nicholas Cathedral. The body remains held under the cemetery-only exclusion.",
+      "sources": [
+        "https://mospat.ru/en/news/91150/",
+        "https://mospat.ru/en/news/91430/",
+        "https://prav-church.ae/news/obnovlenie-altarya-svyato_troitskogo-khrama-v-tegerane_-iran2024/"
+      ]
+    },
+    {
+      "candidate_id": "ir-ru-qazvin-cantor-church",
+      "country": "IR",
+      "name": "Former Russian church in Qazvin",
+      "status": "excluded as historical and closed",
+      "reason": "Discovery sources describe the surviving Cantor or Kantur church as a historical Russian structure and museum site. No current competent Church source establishes worship, clergy, or a congregation there.",
+      "sources": [
+        "https://ussr.work/en/abroad/church",
+        "https://sobory.ru/article/?object=45069"
+      ]
+    },
+    {
+      "candidate_id": "ir-ru-historical-imperial-mission-network",
+      "country": "IR",
+      "name": "Former Russian Imperial mission, embassy, and consular churches in Persia",
+      "status": "excluded as historical and closed",
+      "reason": "The Moscow Patriarchate records more than fifty Russian Orthodox churches before 1917 and states that the embassy and consular churches closed after the revolution. No closed historical location is inferred as a current body.",
+      "sources": [
+        "https://mospat.ru/en/news/51158/"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "name": "Oriental Orthodox and Assyrian bodies",
+      "status": "excluded from this Byzantine Eastern Orthodox directory",
+      "reason": "Armenian Apostolic, Syriac Orthodox, Assyrian Church of the East, Coptic, and other non-Byzantine bodies in Iran belong to distinct communions. Their churches and dioceses are not converted into canonical Eastern Orthodox rows.",
+      "sources": [
+        "https://www.armenianchurch.org/",
+        "https://news.assyrianchurch.org/",
+        "https://copticorthodox.church/en/"
+      ]
+    },
+    {
+      "name": "Catholic and Protestant bodies",
+      "status": "excluded from this Eastern Orthodox directory",
+      "reason": "Armenian Catholic, Chaldean Catholic, Latin Catholic, Anglican, Evangelical, and other Protestant bodies discovered in Iran are outside the canonical Eastern Orthodox scope and are not converted into rows.",
+      "sources": [
+        "https://www.vatican.va/content/vatican/en.html",
+        "https://www.anglicancommunion.org/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Moscow Patriarchate",
+      "result": "Current Moscow and supervising parish sources establish Saint Nicholas Cathedral in Tehran, Saint Nicholas Prayer House in Bandar-e Anzali, and the Kazan Icon house church in Morvarid. The Holy Trinity cemetery church remains held because its current use is memorial and cemetery-only.",
+      "sources": [
+        "https://mospat.ru/en/news/94146/",
+        "https://mospat.ru/en/news/94166/",
+        "https://www.prav-church.ae/news/paskhalnye-bogosluzhenie-v-islamskoy-respublike-iran_-2025/"
+      ]
+    },
+    {
+      "jurisdiction": "Ecumenical Patriarchate",
+      "result": "Current Greek government and Ecumenical Patriarchate-affiliated reporting establish the Church of the Annunciation in Tehran and its pastoral service by clergy sent through the Ecumenical Patriarchate. It is published once under the direct Constantinople parent.",
+      "sources": [
+        "https://www.mfa.gr/missionsabroad/iran/bilateral-relations/cultural-relations-and-greek-community.html",
+        "https://greek.vema.com.au/2026/02/07/oi-agnostoi-kryptochristianoi-tou-iran/"
+      ]
+    },
+    {
+      "jurisdiction": "Patriarchate of Antioch",
+      "result": "The 2014 Antiochian synodal statement included Iran in the territory of Baghdad and Kuwait. The current 2025 patriarchal guide instead lists Iraq, Kuwait, Saudi Arabia, Yemen, and Oman for that archdiocese, and its current diocesan site publishes no exact Iran body. No additional Antiochian body is inferred, and the Annunciation church is assigned by its current direct pastoral evidence.",
+      "sources": [
+        "https://antiochpatriarchate.org/ar/page/%D8%A8%D9%8A%D8%A7%D9%86-%D8%B5%D8%A7%D8%AF%D8%B1-%D8%B9%D9%86-%D8%A3%D9%85%D8%A7%D9%86%D8%A9-%D8%B3%D8%B1-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D8%A3%D9%86%D8%B7%D8%A7%D9%83%D9%8A-%D8%A7%D9%84%D9%85%D9%82%D8%AF-%D8%B3/473/",
+        "https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf",
+        "https://gocarch.info/"
+      ]
+    },
+    {
+      "jurisdiction": "Russian Orthodox Church Outside Russia",
+      "result": "The Saint Nicholas community began under Russian Orthodox Church Outside Russia clergy, but the Moscow Patriarchate records that the community entered Moscow jurisdiction in 1994. Current sources establish it under Moscow, and no separate current ROCOR body in Iran was found.",
+      "sources": [
+        "https://mospat.ru/en/news/51158/",
+        "https://mospat.ru/en/news/94146/"
+      ]
+    },
+    {
+      "jurisdiction": "Other canonical Local Churches and diaspora structures",
+      "result": "Targeted current official-source searches did not establish another separately constituted Georgian, Serbian, Romanian, Bulgarian, Ukrainian, Albanian, Polish, Czech and Slovak, Cypriot, Church of Greece, Jerusalem, Alexandria, Orthodox Church in America, or other canonical Eastern Orthodox worship body in Iran. National groups attending the two Tehran churches are not inferred as separate bodies without a competent Church act or current roster.",
+      "sources": [
+        "https://ec-patr.org/en/entities/",
+        "https://www.oca.org/parishes",
+        "https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf"
+      ]
+    }
+  ],
+  "reconciliation": [
+    {
+      "issue": "Current parent of the Church of the Annunciation in Tehran",
+      "resolution": "The 2014 Antiochian territorial statement is preserved as contrary jurisdictional context. Publication follows the current direct evidence: the Greek Ministry of Foreign Affairs says the Ecumenical Patriarchate sends the priest, and current Ecumenical Patriarchate-affiliated reporting identifies the same exact church and its Constantinople-directed clergy. The current Antiochian guide and diocesan site name no exact Iran body. The church is therefore published under Constantinople without a duplicate Antiochian row.",
+      "sources": [
+        "https://www.mfa.gr/missionsabroad/iran/bilateral-relations/cultural-relations-and-greek-community.html",
+        "https://greek.vema.com.au/2026/02/07/oi-agnostoi-kryptochristianoi-tou-iran/",
+        "https://antiochpatriarchate.org/ar/page/%D8%A8%D9%8A%D8%A7%D9%86-%D8%B5%D8%A7%D8%AF%D8%B1-%D8%B9%D9%86-%D8%A3%D9%85%D8%A7%D9%86%D8%A9-%D8%B3%D8%B1-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D8%A3%D9%86%D8%B7%D8%A7%D9%83%D9%8A-%D8%A7%D9%84%D9%85%D9%82%D8%AF-%D8%B3/473/"
+      ]
+    },
+    {
+      "issue": "Non-exhaustive claim that the Annunciation church is Iran's only Orthodox church",
+      "resolution": "The 2026 Greek report is used for the exact Annunciation body and its current service, but not as an exhaustive national census. Current Moscow sources independently establish Saint Nicholas Cathedral, the Anzali prayer house, and the Morvarid house church. All four exact bodies are retained under their competent parents.",
+      "sources": [
+        "https://greek.vema.com.au/2026/02/07/oi-agnostoi-kryptochristianoi-tou-iran/",
+        "https://mospat.ru/en/news/94146/",
+        "https://mospat.ru/en/news/94166/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2543 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "TX",
+  "checked": "2026-11-28",
+  "rows_by_parent": {
+    "oca-south": [
+      {
+        "id": "us-tx-oca-allen-sava",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Sava Church",
+        "local": "St. Sava Church",
+        "dedication": "St. Sava",
+        "seat": "Allen",
+        "address": [
+          "1601 S Jupiter Rd, Allen, TX 75002-4106"
+        ],
+        "country": "US",
+        "site": "https://stsavaoca.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-so-argssm",
+          "https://stsavaoca.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "stsavatx@gmail.com"
+        ],
+        "phones": [
+          "972-612-3881"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-argssm",
+          "https://stsavaoca.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-oca-alpine-jonah",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Jonah the Wonderworker Mission",
+        "local": "St. Jonah the Wonderworker Mission",
+        "dedication": "St. Jonah the Wonderworker",
+        "seat": "Alpine",
+        "address": [
+          "405 E Gallego Ave, Alpine, TX 79830"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-so-alpsjw"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "903-883-6800"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-alpsjw"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-oca-dallas-seraphim",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. Seraphim Cathedral",
+        "local": "St. Seraphim Cathedral",
+        "dedication": "St. Seraphim of Sarov",
+        "seat": "Dallas",
+        "address": [
+          "4208 Wycliff Ave, Dallas, TX 75219"
+        ],
+        "country": "US",
+        "site": "https://stseraphim.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-so-dalssk",
+          "https://stseraphim.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "469-399-7585",
+          "662-743-3572"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-dalssk",
+          "https://stseraphim.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-oca-denison-paul",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Paul the Apostle Mission",
+        "local": "St. Paul the Apostle Mission",
+        "dedication": "St. Paul the Apostle",
+        "seat": "Denison",
+        "address": [
+          "181 Preston Rd, Denison, TX 75020"
+        ],
+        "country": "US",
+        "site": "https://stpauldenison.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-so-denspm",
+          "https://stpauldenison.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "info@stpauldenison.org",
+          "priest@stpauldenison.org"
+        ],
+        "phones": [
+          "903-462-0650"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-denspm",
+          "https://stpauldenison.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-oca-denton-maximus",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Maximus Church",
+        "local": "St. Maximus Church",
+        "dedication": "St. Maximus the Confessor",
+        "seat": "Denton",
+        "address": [
+          "2026 W Oak St, Denton, TX 76201"
+        ],
+        "country": "US",
+        "site": "https://stmaximus.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-so-densmc",
+          "https://stmaximus.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "stmaximus@protonmail.com"
+        ],
+        "phones": [
+          "940-565-6753",
+          "940-293-3032"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-densmc",
+          "https://stmaximus.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-oca-fort-worth-barbara",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Barbara Mission",
+        "local": "St. Barbara Mission",
+        "dedication": "St. Barbara the Great Martyr",
+        "seat": "Fort Worth",
+        "address": [
+          "5201 Altamesa Blvd, Fort Worth, TX 76133-5927"
+        ],
+        "country": "US",
+        "site": "https://saintbarbarafw.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-so-fwasbm",
+          "https://saintbarbarafw.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "stbarbarafw@gmail.com"
+        ],
+        "phones": [
+          "817-294-0325"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-fwasbm",
+          "https://saintbarbarafw.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-oca-fort-worth-catherine",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Catherine Mission",
+        "local": "St. Catherine Mission",
+        "dedication": "St. Catherine the Great Martyr",
+        "seat": "Fort Worth",
+        "address": [
+          "5505 Ramey Ave, Fort Worth, TX 76112"
+        ],
+        "country": "US",
+        "site": "https://saintcatherineoca.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-so-arlmis",
+          "https://saintcatherineoca.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frjoseph@saintcatherineoca.org"
+        ],
+        "phones": [
+          "214-884-8844",
+          "661-496-5793"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-arlmis",
+          "https://saintcatherineoca.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-oca-harlingen-dormition",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Dormition of the Birthgiver of God Mission",
+        "local": "Dormition of the Birthgiver of God Mission",
+        "dedication": "Dormition of the Birthgiver of God",
+        "seat": "Harlingen",
+        "address": [
+          "412 W Van Buren Ave, Harlingen, TX 78550"
+        ],
+        "country": "US",
+        "site": "https://dormitionchurchrgv.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-so-broshm",
+          "https://dormitionchurchrgv.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "info@dormitionchurchrgv.org"
+        ],
+        "phones": [
+          "956-335-5423",
+          "214-864-6707"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-broshm",
+          "https://dormitionchurchrgv.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-oca-kemp-nativity-monastery",
+        "parent": "oca-south",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Nativity of Our Lord Monastery",
+        "local": "Nativity of Our Lord Monastery",
+        "dedication": "Nativity of Our Lord",
+        "seat": "Kemp",
+        "address": [
+          "17671 County Road 4057, Kemp, TX 75143"
+        ],
+        "country": "US",
+        "site": "https://nativitymonastery.com/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-so-dalnlm",
+          "https://nativitymonastery.com/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "903-498-4474"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-dalnlm",
+          "https://nativitymonastery.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-oca-longview-ephraim",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Ephraim Mission",
+        "local": "St. Ephraim Mission",
+        "dedication": "St. Ephraim the Syrian",
+        "seat": "Longview",
+        "address": [
+          "11944 Noonday Rd W, Longview, TX 75605"
+        ],
+        "country": "US",
+        "site": "https://orthodoxlongview.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-so-lgvocm",
+          "https://orthodoxlongview.org/"
+        ],
+        "checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-oca-nacogdoches-paisios",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Paisios Mission",
+        "local": "St. Paisios Mission",
+        "dedication": "St. Paisios the Athonite",
+        "seat": "Nacogdoches",
+        "address": [
+          "614 E Starr Ave, Nacogdoches, TX 75961-4233"
+        ],
+        "country": "US",
+        "site": "https://stpaisiosetx.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-so-ncgocm",
+          "https://stpaisiosetx.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "st.paisios.etx@icloud.com"
+        ],
+        "phones": [
+          "936-622-0622"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-ncgocm",
+          "https://stpaisiosetx.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-oca-paris-thomas",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Thomas the Apostle Mission",
+        "local": "St. Thomas the Apostle Mission",
+        "dedication": "St. Thomas the Apostle",
+        "seat": "Paris",
+        "address": [
+          "2711 E Price St, Paris, TX 75460-4858"
+        ],
+        "country": "US",
+        "site": "https://stthomasparis.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-so-parmis",
+          "https://stthomasparis.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "paristxorthodox@gmail.com"
+        ],
+        "phones": [
+          "903-905-3994"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-parmis",
+          "https://stthomasparis.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-oca-pharr-george",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George the Great Martyr Church",
+        "local": "St. George the Great Martyr Church",
+        "dedication": "St. George the Great Martyr",
+        "seat": "Pharr",
+        "address": [
+          "704 W Sam Houston Blvd, Pharr, TX 78577"
+        ],
+        "country": "US",
+        "site": "https://stgeorgetx.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-so-phasgg",
+          "https://stgeorgetx.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "956-781-6114"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-phasgg",
+          "https://stgeorgetx.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-oca-san-antonio-anthony",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Anthony the Great Church",
+        "local": "St. Anthony the Great Church",
+        "dedication": "St. Anthony the Great",
+        "seat": "San Antonio",
+        "address": [
+          "103 Carolina St, San Antonio, TX 78210"
+        ],
+        "country": "US",
+        "site": "https://orthodoxsanantonio.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-so-satsag",
+          "https://orthodoxsanantonio.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "orthodoxsanantonio@gmail.com"
+        ],
+        "phones": [
+          "210-533-2492"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-satsag",
+          "https://orthodoxsanantonio.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-oca-woodlands-cyril",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Cyril of Jerusalem Mission",
+        "local": "St. Cyril of Jerusalem Mission",
+        "dedication": "St. Cyril of Jerusalem",
+        "seat": "The Woodlands",
+        "address": [
+          "9000 Highway 242, The Woodlands, TX 77385"
+        ],
+        "country": "US",
+        "site": "https://stcyril.us/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-so-houscj",
+          "https://stcyril.us/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "info@stcyril.us"
+        ],
+        "phones": [
+          "281-298-3232"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-houscj",
+          "https://stcyril.us/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-oca-tyler-john-damascus",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John of Damascus Church",
+        "local": "St. John of Damascus Church",
+        "dedication": "St. John of Damascus",
+        "seat": "Tyler",
+        "address": [
+          "12989 County Road 1113, Tyler, TX 75709-5901"
+        ],
+        "country": "US",
+        "site": "https://saintjohntyler.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-so-tylsjd",
+          "https://saintjohntyler.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "stjohnoftyler@gmail.com"
+        ],
+        "phones": [
+          "903-883-6800",
+          "903-698-5577"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-tylsjd",
+          "https://saintjohntyler.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-oca-victoria-all-saints",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "All Saints Mission",
+        "local": "All Saints Mission",
+        "dedication": "All Saints",
+        "seat": "Victoria",
+        "address": [
+          "8394 Nursery Dr, Victoria, TX 77904"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-so-vicasm"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "info@allsaintsvictoria.org"
+        ],
+        "phones": [
+          "608-628-6910"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-vicasm"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-oca-waxahachie-nektarios",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Nektarios Mission",
+        "local": "St. Nektarios Mission",
+        "dedication": "St. Nektarios of Aegina",
+        "seat": "Waxahachie",
+        "address": [
+          "604 Water St, Waxahachie, TX 75165"
+        ],
+        "country": "US",
+        "site": "https://stnektariosdfw.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-so-waxsnm",
+          "https://stnektariosdfw.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr.seraphim.crossman@gmail.com",
+          "stnektariosdfw@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-waxsnm",
+          "https://stnektariosdfw.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-oca-weatherford-gabriel",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Archangel Gabriel Mission",
+        "local": "Archangel Gabriel Mission",
+        "dedication": "Archangel Gabriel",
+        "seat": "Weatherford",
+        "address": [
+          "109 N Line St, Weatherford, TX 76086-2641"
+        ],
+        "country": "US",
+        "site": "https://archangelgabriel.church/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-so-azlagb",
+          "https://archangelgabriel.church/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "parish@archangelgabriel.church"
+        ],
+        "phones": [
+          "985-705-0944"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-azlagb",
+          "https://archangelgabriel.church/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "oca-romanian": [
+      {
+        "id": "us-tx-oca-colleyville-dormition",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Falling Asleep of the Ever Virgin Mary Church",
+        "local": "Falling Asleep of the Ever Virgin Mary Church",
+        "dedication": "Falling Asleep of the Ever Virgin Mary",
+        "seat": "Colleyville",
+        "address": [
+          "3801 Glade Rd, Colleyville, TX 76034-4830"
+        ],
+        "country": "US",
+        "site": "https://sfantamaria-dallas.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-ro-dalfav",
+          "https://sfantamaria-dallas.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "info@sfantamaria-dallas.org"
+        ],
+        "phones": [
+          "945-278-6278"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-dalfav",
+          "https://sfantamaria-dallas.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-oca-houston-andrew",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Andrew the Apostle Church",
+        "local": "St. Andrew the Apostle Church",
+        "dedication": "St. Andrew the Apostle",
+        "seat": "Houston",
+        "address": [
+          "3240 Anderson Rd, Houston, TX 77053"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-ro-housaa"
+        ],
+        "checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-oca-houston-mary-magdala",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Mary of Magdala Church",
+        "local": "St. Mary of Magdala Church",
+        "dedication": "St. Mary Magdalene",
+        "seat": "Houston",
+        "address": [
+          "318 Canino Rd, Houston, TX 77076"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-ro-housmm"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "281-651-1995"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-housmm"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ep-denver": [
+      {
+        "id": "us-tx-goarch-dallas-holy-trinity",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Greek Orthodox Church",
+        "local": "Holy Trinity Greek Orthodox Church",
+        "dedication": "Holy Trinity",
+        "seat": "Dallas",
+        "address": [
+          "13555 Hillcrest Rd, Dallas, TX 75240"
+        ],
+        "country": "US",
+        "site": "https://www.holytrinitydallas.org/",
+        "sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://www.holytrinitydallas.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "htgoc@holytrinitydallas.org"
+        ],
+        "phones": [
+          "972-991-1166"
+        ],
+        "contact_sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://www.holytrinitydallas.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-goarch-euless-john-baptist",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Baptist Greek Orthodox Church",
+        "local": "St. John the Baptist Greek Orthodox Church",
+        "dedication": "St. John the Baptist",
+        "seat": "Euless",
+        "address": [
+          "303 Cullum Dr, Euless, TX 76040"
+        ],
+        "country": "US",
+        "site": "https://stjohndfw.info/",
+        "sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://stjohndfw.info/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "icons@stjohndfw.info"
+        ],
+        "phones": [
+          "817-283-2291",
+          "817-917-6174"
+        ],
+        "contact_sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://stjohndfw.info/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-goarch-fort-worth-demetrios",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Demetrios Greek Orthodox Church",
+        "local": "St. Demetrios Greek Orthodox Church",
+        "dedication": "St. Demetrios",
+        "seat": "Fort Worth",
+        "address": [
+          "2020 NW 21st St, Fort Worth, TX 76164"
+        ],
+        "country": "US",
+        "site": "https://www.stdemetrios.net/",
+        "sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://www.stdemetrios.net/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "817-626-5578"
+        ],
+        "contact_sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://www.stdemetrios.net/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-goarch-wichita-falls-holy-cross",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Cross Greek Orthodox Church",
+        "local": "Holy Cross Greek Orthodox Church",
+        "dedication": "Holy Cross",
+        "seat": "Wichita Falls",
+        "address": [
+          "3804 Seymour Rd, Wichita Falls, TX 76309"
+        ],
+        "country": "US",
+        "site": "https://www.holycross.tx.goarch.org/",
+        "sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://www.holycross.tx.goarch.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "940-692-0860",
+          "940-500-4459"
+        ],
+        "contact_sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://www.holycross.tx.goarch.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-goarch-waco-nicholas",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Greek Orthodox Church",
+        "local": "St. Nicholas Greek Orthodox Church",
+        "dedication": "St. Nicholas",
+        "seat": "Waco",
+        "address": [
+          "617 N 17th St, Waco, TX 76707"
+        ],
+        "country": "US",
+        "site": "https://www.stnicholaswaco.org/",
+        "sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://www.stnicholaswaco.org/contact/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "stnickwaco@gmail.com",
+          "frdanielwright@gmail.com"
+        ],
+        "phones": [
+          "254-754-6519"
+        ],
+        "contact_sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://www.stnicholaswaco.org/contact/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-goarch-san-angelo-assumption",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Assumption Greek Orthodox Church",
+        "local": "Assumption Greek Orthodox Church",
+        "dedication": "Dormition of the Theotokos",
+        "seat": "San Angelo",
+        "address": [
+          "801 Montecito Dr, San Angelo, TX 76903"
+        ],
+        "country": "US",
+        "site": "https://www.orthodoxsanangelo.org/",
+        "sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://www.orthodoxsanangelo.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "ericmorrow@outlook.com"
+        ],
+        "phones": [
+          "325-653-6074",
+          "325-642-1340"
+        ],
+        "contact_sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://www.orthodoxsanangelo.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-goarch-houston-annunciation",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Annunciation Greek Orthodox Cathedral",
+        "local": "Annunciation Greek Orthodox Cathedral",
+        "dedication": "Annunciation of the Theotokos",
+        "seat": "Houston",
+        "address": [
+          "3511 Yoakum Blvd, Houston, TX 77006"
+        ],
+        "country": "US",
+        "site": "https://www.agoc.org/",
+        "sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://www.agoc.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "713-526-5377"
+        ],
+        "contact_sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://www.agoc.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-goarch-houston-basil",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Basil the Great Greek Orthodox Church",
+        "local": "St. Basil the Great Greek Orthodox Church",
+        "dedication": "St. Basil the Great",
+        "seat": "Houston",
+        "address": [
+          "1100 Eldridge Pkwy, Houston, TX 77077"
+        ],
+        "country": "US",
+        "site": "https://www.stbasilstx.com/",
+        "sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://www.stbasilstx.com/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "281-679-5395"
+        ],
+        "contact_sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://www.stbasilstx.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-goarch-galveston-assumption",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Assumption of the Virgin Mary Greek Orthodox Church",
+        "local": "Assumption of the Virgin Mary Greek Orthodox Church",
+        "dedication": "Dormition of the Theotokos",
+        "seat": "Galveston",
+        "address": [
+          "1824 Ball St, Galveston, TX 77550"
+        ],
+        "country": "US",
+        "site": "https://www.assumptiontx.org/",
+        "sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://www.assumptiontx.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "409-762-7591"
+        ],
+        "contact_sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://www.assumptiontx.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-goarch-webster-john-theologian",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Theologian Greek Orthodox Church",
+        "local": "St. John the Theologian Greek Orthodox Church",
+        "dedication": "St. John the Theologian",
+        "seat": "Webster",
+        "address": [
+          "202 N Walnut St, Webster, TX 77598"
+        ],
+        "country": "US",
+        "site": "https://www.stjohnclearlake.org/",
+        "sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://www.stjohnclearlake.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "office@stjohnclearlake.org"
+        ],
+        "phones": [
+          "281-554-7223"
+        ],
+        "contact_sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://www.stjohnclearlake.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-goarch-san-antonio-sophia",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Sophia Greek Orthodox Church",
+        "local": "St. Sophia Greek Orthodox Church",
+        "dedication": "Holy Wisdom",
+        "seat": "San Antonio",
+        "address": [
+          "2504 N St Mary's St, San Antonio, TX 78212-3799"
+        ],
+        "country": "US",
+        "site": "https://www.stsophiagoc.org/",
+        "sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://www.stsophiagoc.org/contact"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "office@stsophiagoc.org"
+        ],
+        "phones": [
+          "210-735-5051"
+        ],
+        "contact_sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://www.stsophiagoc.org/contact"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-goarch-corpus-christi-nicholas",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Greek Orthodox Church",
+        "local": "St. Nicholas Greek Orthodox Church",
+        "dedication": "St. Nicholas",
+        "seat": "Corpus Christi",
+        "address": [
+          "502 S Chaparral St, Corpus Christi, TX 78401"
+        ],
+        "country": "US",
+        "site": "https://www.stnicholasgoc.net/",
+        "sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://www.stnicholasgoc.net/contact-us"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "office.stnicholaschurch@gmail.com",
+          "frthomas.stnicholaschurch@gmail.com"
+        ],
+        "phones": [
+          "361-883-9843"
+        ],
+        "contact_sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://www.stnicholasgoc.net/contact-us"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-goarch-austin-transfiguration",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Transfiguration Greek Orthodox Church",
+        "local": "Transfiguration Greek Orthodox Church",
+        "dedication": "Transfiguration of Our Lord",
+        "seat": "Austin",
+        "address": [
+          "414 St Stephens School Rd, Austin, TX 78746"
+        ],
+        "country": "US",
+        "site": "https://transfiguration.org/",
+        "sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://transfiguration.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "office@transfiguration.org"
+        ],
+        "phones": [
+          "512-329-6363"
+        ],
+        "contact_sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://transfiguration.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-goarch-amarillo-john-prodromos",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Prodromos Greek Orthodox Church",
+        "local": "St. John the Prodromos Greek Orthodox Church",
+        "dedication": "St. John the Forerunner",
+        "seat": "Amarillo",
+        "address": [
+          "1101 Bell St, Amarillo, TX 79106"
+        ],
+        "country": "US",
+        "site": "https://www.stjohnprodromos.org/",
+        "sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://www.stjohnprodromos.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "806-355-0683"
+        ],
+        "contact_sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://www.stjohnprodromos.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-goarch-lubbock-andrew",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Andrew Greek Orthodox Church",
+        "local": "St. Andrew Greek Orthodox Church",
+        "dedication": "St. Andrew the Apostle",
+        "seat": "Lubbock",
+        "address": [
+          "6001 81st St, Lubbock, TX 79424"
+        ],
+        "country": "US",
+        "site": "https://saintandrewlubbock.com/",
+        "sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://saintandrewlubbock.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "saintandrewlubbock@gmail.com"
+        ],
+        "phones": [
+          "806-798-1828"
+        ],
+        "contact_sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://saintandrewlubbock.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-goarch-el-paso-nicholas",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Greek Orthodox Church",
+        "local": "St. Nicholas Greek Orthodox Church",
+        "dedication": "St. Nicholas",
+        "seat": "El Paso",
+        "address": [
+          "124 S Festival Dr, El Paso, TX 79912"
+        ],
+        "country": "US",
+        "site": "https://www.stnicholasep.com/",
+        "sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://www.stnicholasep.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "stnicholas.elpaso@gmail.com",
+          "paradosi@msn.com"
+        ],
+        "phones": [
+          "915-833-0882"
+        ],
+        "contact_sources": [
+          "https://www.denver.goarch.org/texas-parishes",
+          "https://www.stnicholasep.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-goarch-spring-branch-holy-archangels",
+        "parent": "ep-denver",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Holy Archangels Greek Orthodox Monastery",
+        "local": "Holy Archangels Greek Orthodox Monastery",
+        "dedication": "Holy Archangels",
+        "seat": "Spring Branch",
+        "address": [
+          "2191 Twin Sisters Dr, Spring Branch, TX 78070"
+        ],
+        "country": "US",
+        "site": "https://holyarchangels.com/",
+        "sources": [
+          "https://www.denver.goarch.org/monastery-directory",
+          "https://holyarchangels.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "donations@holyarchangels.com"
+        ],
+        "phones": [
+          "830-833-2793"
+        ],
+        "contact_sources": [
+          "https://www.denver.goarch.org/monastery-directory",
+          "https://holyarchangels.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-goarch-washington-paraskevi",
+        "parent": "ep-denver",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Saint Paraskevi Greek Orthodox Monastery",
+        "local": "Saint Paraskevi Greek Orthodox Monastery",
+        "dedication": "St. Paraskevi",
+        "seat": "Washington",
+        "address": [
+          "6855 Little York Ln, Washington, TX 77880"
+        ],
+        "country": "US",
+        "site": "https://www.saintparaskevi.org/",
+        "sources": [
+          "https://www.denver.goarch.org/monastery-directory",
+          "https://www.saintparaskevi.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "936-878-2390",
+          "979-525-8625"
+        ],
+        "contact_sources": [
+          "https://www.denver.goarch.org/monastery-directory",
+          "https://www.saintparaskevi.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "antiochian-na": [
+      {
+        "id": "us-tx-antiochian-abilene-luke",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Luke Orthodox Church",
+        "local": "St. Luke Orthodox Church",
+        "dedication": "St. Luke the Evangelist",
+        "seat": "Abilene",
+        "address": [
+          "501 Sunset Dr, Abilene, TX 79605-2922"
+        ],
+        "country": "US",
+        "site": "https://stlukeorthodox.net/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stlukeorthodox.net/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "plemasters@mcm.edu",
+          "frphiliplemasters@gmail.com"
+        ],
+        "phones": [
+          "325-675-9922",
+          "325-704-2638"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stlukeorthodox.net/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-antiochian-austin-elias",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Elias Orthodox Church",
+        "local": "St. Elias Orthodox Church",
+        "dedication": "Prophet Elias",
+        "seat": "Austin",
+        "address": [
+          "408 E 11th St, Austin, TX 78701-2617"
+        ],
+        "country": "US",
+        "site": "https://sainteliaschurch.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://sainteliaschurch.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "office@sainteliaschurch.org"
+        ],
+        "phones": [
+          "512-476-2314"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://sainteliaschurch.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-antiochian-austin-gregory",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Gregory the Theologian Orthodox Church",
+        "local": "St. Gregory the Theologian Orthodox Church",
+        "dedication": "St. Gregory the Theologian",
+        "seat": "Austin",
+        "address": [
+          "15519 FM 1325, Austin, TX 78728"
+        ],
+        "country": "US",
+        "site": "https://www.stgregory.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stgregory.org/about-us"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "office@stgregory.org"
+        ],
+        "phones": [
+          "512-582-7266"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stgregory.org/about-us"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-antiochian-beaumont-michael",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Michael Orthodox Church",
+        "local": "St. Michael Orthodox Church",
+        "dedication": "Archangel Michael",
+        "seat": "Beaumont",
+        "address": [
+          "680 N 15th St, Beaumont, TX 77702-1403"
+        ],
+        "country": "US",
+        "site": "https://stmichaeltx.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stmichaeltx.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fathermichael@prodigy.net",
+          "info@stmichaeltx.org"
+        ],
+        "phones": [
+          "409-838-4951"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stmichaeltx.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-antiochian-carrollton-constantine-helen",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Sts. Constantine and Helen Orthodox Church",
+        "local": "Sts. Constantine and Helen Orthodox Church",
+        "dedication": "Sts. Constantine and Helen",
+        "seat": "Carrollton",
+        "address": [
+          "1225 E Rosemeade Pkwy, Carrollton, TX 75007"
+        ],
+        "country": "US",
+        "site": "https://www.constantinehelen.com/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.constantinehelen.com/contact-us/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "contact@constantinehelen.com",
+          "administrator@constantinehelen.com"
+        ],
+        "phones": [
+          "214-350-2104"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.constantinehelen.com/contact-us/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-antiochian-cedar-park-john-forerunner",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Forerunner Orthodox Church",
+        "local": "St. John the Forerunner Orthodox Church",
+        "dedication": "St. John the Forerunner",
+        "seat": "Cedar Park",
+        "address": [
+          "800 W Park St, Cedar Park, TX 78613"
+        ],
+        "country": "US",
+        "site": "https://theforerunner.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://theforerunner.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fraidan@austin.rr.com"
+        ],
+        "phones": [
+          "512-258-1711"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://theforerunner.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-antiochian-college-station-silouan",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Silouan the Athonite Orthodox Church",
+        "local": "St. Silouan the Athonite Orthodox Church",
+        "dedication": "St. Silouan the Athonite",
+        "seat": "College Station",
+        "address": [
+          "4544 Gloria Allen Dr, College Station, TX 77845"
+        ],
+        "country": "US",
+        "site": "https://www.stsilouanbcs.com/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stsilouanbcs.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frgregory@st-silouan.org"
+        ],
+        "phones": [
+          "979-774-9080"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stsilouanbcs.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-antiochian-dripping-springs-sophia",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Sophia Orthodox Church",
+        "local": "St. Sophia Orthodox Church",
+        "dedication": "Holy Wisdom",
+        "seat": "Dripping Springs",
+        "address": [
+          "225 Rose Dr, Dripping Springs, TX 78620"
+        ],
+        "country": "US",
+        "site": "https://stsophiaorthodoxchurch.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stsophiaorthodoxchurch.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frjeremiahphillips@gmail.com"
+        ],
+        "phones": [
+          "512-894-2066"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stsophiaorthodoxchurch.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-antiochian-el-paso-george",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Orthodox Church",
+        "local": "St. George Orthodox Church",
+        "dedication": "St. George the Great Martyr",
+        "seat": "El Paso",
+        "address": [
+          "120 N Festival Dr, El Paso, TX 79912"
+        ],
+        "country": "US",
+        "site": "https://stgeorge-elpaso.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stgeorge-elpaso.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frgeorge@stgeorge-elpaso.org",
+          "office@stgeorge-elpaso.org"
+        ],
+        "phones": [
+          "915-584-9100"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stgeorge-elpaso.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-antiochian-fort-worth-peter",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Peter Orthodox Church",
+        "local": "St. Peter Orthodox Church",
+        "dedication": "St. Peter the Apostle",
+        "seat": "Fort Worth",
+        "address": [
+          "7601 Bellaire Dr S, Fort Worth, TX 76132"
+        ],
+        "country": "US",
+        "site": "https://saintpeterorthodox.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://saintpeterorthodox.org/",
+          "https://www.orthodoxwest.com/locate-a-church"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frmarkmcnary@gmail.com",
+          "stpetersantiochianorthodox@gmail.com"
+        ],
+        "phones": [
+          "817-263-5554"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://saintpeterorthodox.org/",
+          "https://www.orthodoxwest.com/locate-a-church"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-antiochian-fredericksburg-thomas",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Thomas Orthodox Mission",
+        "local": "St. Thomas Orthodox Mission",
+        "dedication": "St. Thomas the Apostle",
+        "seat": "Fredericksburg",
+        "address": [
+          "1201 N Llano St, Fredericksburg, TX 78624"
+        ],
+        "country": "US",
+        "site": "https://stthomasorthodoxchurch.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stthomasorthodoxchurch.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "methodios102@yahoo.com"
+        ],
+        "phones": [
+          "512-632-8188"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stthomasorthodoxchurch.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-antiochian-houston-george",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Orthodox Church",
+        "local": "St. George Orthodox Church",
+        "dedication": "St. George the Great Martyr",
+        "seat": "Houston",
+        "address": [
+          "5311 Mercer St, Houston, TX 77005"
+        ],
+        "country": "US",
+        "site": "https://stgeorgehouston.com/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stgeorgehouston.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "admin@stgeorgehouston.com"
+        ],
+        "phones": [
+          "713-665-5252",
+          "713-583-8833"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stgeorgehouston.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-antiochian-houston-joseph",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Joseph Orthodox Church",
+        "local": "St. Joseph Orthodox Church",
+        "dedication": "St. Joseph the Betrothed",
+        "seat": "Houston",
+        "address": [
+          "10644 Hammerly Blvd, Houston, TX 77043"
+        ],
+        "country": "US",
+        "site": "https://saintjosephorthodox.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://saintjosephorthodox.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "office@saintjosephorthodox.org"
+        ],
+        "phones": [
+          "713-973-7001"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://saintjosephorthodox.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-antiochian-jacksonville-christ-saviour",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Christ the Saviour Orthodox Mission",
+        "local": "Christ the Saviour Orthodox Mission",
+        "dedication": "Christ the Saviour",
+        "seat": "Jacksonville",
+        "address": [
+          "207 E Commerce St, Jacksonville, TX 75766"
+        ],
+        "country": "US",
+        "site": "https://ctsorthodox.com/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://ctsorthodox.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "ctsorthodox@yahoo.com"
+        ],
+        "phones": [
+          "903-586-1640"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://ctsorthodox.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-antiochian-katy-paul",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Paul Orthodox Church",
+        "local": "St. Paul Orthodox Church",
+        "dedication": "St. Paul the Apostle",
+        "seat": "Katy",
+        "address": [
+          "1717 Katy Gap Rd, Katy, TX 77494"
+        ],
+        "country": "US",
+        "site": "https://orthodoxkaty.com/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://orthodoxkaty.com/",
+          "https://www.orthodoxwest.com/locate-a-church"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "admin@stpaulkaty.comcastbiz.net",
+          "saintpaulorthodoxchurch@gmail.com",
+          "abounarichard@gmail.com"
+        ],
+        "phones": [
+          "281-201-6439"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://orthodoxkaty.com/",
+          "https://www.orthodoxwest.com/locate-a-church"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-antiochian-mesquite-walsingham",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Our Lady of Walsingham Orthodox Church",
+        "local": "Our Lady of Walsingham Orthodox Church",
+        "dedication": "Our Lady of Walsingham",
+        "seat": "Mesquite",
+        "address": [
+          "933 Cascade St, Mesquite, TX 75149"
+        ],
+        "country": "US",
+        "site": "https://ourladyofwalsingham.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://ourladyofwalsingham.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frdankeller@att.net"
+        ],
+        "phones": [
+          "972-216-9625"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://ourladyofwalsingham.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-antiochian-midland-holy-cross",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Holy Cross Orthodox Mission",
+        "local": "Holy Cross Orthodox Mission",
+        "dedication": "Holy Cross",
+        "seat": "Midland",
+        "address": [
+          "1616 W Golf Course Rd, Midland, TX 79701"
+        ],
+        "country": "US",
+        "site": "https://orthodoxmidlandodessa.com/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://orthodoxmidlandodessa.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "inquiries@orthodoxmidlandodessa.com"
+        ],
+        "phones": [
+          "432-528-0026",
+          "432-741-1040"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://orthodoxmidlandodessa.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-antiochian-san-antonio-ephraim",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Ephraim Orthodox Church",
+        "local": "St. Ephraim Orthodox Church",
+        "dedication": "St. Ephraim the Syrian",
+        "seat": "San Antonio",
+        "address": [
+          "5600 Vance Jackson Rd, San Antonio, TX 78230"
+        ],
+        "country": "US",
+        "site": "https://saintephraim.com/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://saintephraim.com/contact/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frmarkvair@gmail.com",
+          "saintephraim@gmail.com"
+        ],
+        "phones": [
+          "210-646-1116"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://saintephraim.com/contact/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-antiochian-spring-anthony",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Anthony the Great Orthodox Church",
+        "local": "St. Anthony the Great Orthodox Church",
+        "dedication": "St. Anthony the Great",
+        "seat": "Spring",
+        "address": [
+          "7202 FM 2920, Spring, TX 77379"
+        ],
+        "country": "US",
+        "site": "https://stanthonythegreat.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stanthonythegreat.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "franthonybaba@gmail.com",
+          "admin@stanthonythegreat.org"
+        ],
+        "phones": [
+          "281-251-6000"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stanthonythegreat.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-antiochian-sugar-land-forty-martyrs",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Forty Holy Martyrs Orthodox Church",
+        "local": "Forty Holy Martyrs Orthodox Church",
+        "dedication": "Forty Holy Martyrs",
+        "seat": "Sugar Land",
+        "address": [
+          "340 Eldridge Rd, Sugar Land, TX 77478"
+        ],
+        "country": "US",
+        "site": "https://40martyrs.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://40martyrs.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "rf_karam@hotmail.com"
+        ],
+        "phones": [
+          "281-240-4845"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://40martyrs.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-antiochian-wichita-falls-benedict",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Benedict of Nursia Orthodox Church",
+        "local": "St. Benedict of Nursia Orthodox Church",
+        "dedication": "St. Benedict of Nursia",
+        "seat": "Wichita Falls",
+        "address": [
+          "3808 Old Seymour Rd, Wichita Falls, TX 76309"
+        ],
+        "country": "US",
+        "site": "https://saintbenedictorthodox.com/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://saintbenedictorthodox.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fatherkavanaugh@gmail.com",
+          "fatherkavanaugh@benedict.faith"
+        ],
+        "phones": [
+          "940-692-3392"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://saintbenedictorthodox.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-antiochian-woodway-andrew",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Andrew Orthodox Mission",
+        "local": "St. Andrew Orthodox Mission",
+        "dedication": "St. Andrew the First-Called",
+        "seat": "Woodway",
+        "address": [
+          "405 Estates Dr, Woodway, TX 76712"
+        ],
+        "country": "US",
+        "site": "https://saintandrewwaco.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://saintandrewwaco.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "info@saintandrewwaco.org"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://saintandrewwaco.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ru-mid-america-rocor": [
+      {
+        "id": "us-tx-rocor-austin-ksenia",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Ksenia of St. Petersburg Orthodox Mission",
+        "local": "St. Ksenia of St. Petersburg Orthodox Mission",
+        "dedication": "St. Ksenia of St. Petersburg",
+        "seat": "Austin",
+        "address": [
+          "11601 Anderson Mill Rd, Austin, TX 78750"
+        ],
+        "country": "US",
+        "site": "https://stksenia.org/",
+        "sources": [
+          "https://chicagodiocese.org/directory.html",
+          "https://stksenia.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "info@stksenia.org"
+        ],
+        "phones": [
+          "737-354-9203"
+        ],
+        "contact_sources": [
+          "https://chicagodiocese.org/directory.html",
+          "https://stksenia.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-rocor-bryan-life-giving-spring",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Life-Giving Spring of the Mother of God Russian Orthodox Church",
+        "local": "Life-Giving Spring of the Mother of God Russian Orthodox Church",
+        "dedication": "Life-Giving Spring Icon of the Mother of God",
+        "seat": "Bryan",
+        "address": [
+          "1009 Winter St, Bryan, TX 77803"
+        ],
+        "country": "US",
+        "site": "https://www.theotokos-lifegiving-spring.org/",
+        "sources": [
+          "https://chicagodiocese.org/directory.html",
+          "https://www.theotokos-lifegiving-spring.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "campkohak4411@gmail.com"
+        ],
+        "phones": [
+          "979-422-9886"
+        ],
+        "contact_sources": [
+          "https://chicagodiocese.org/directory.html",
+          "https://www.theotokos-lifegiving-spring.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-rocor-corpus-christi-holy-cross",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Holy Cross Orthodox Mission",
+        "local": "Holy Cross Orthodox Mission",
+        "dedication": "Holy Cross",
+        "seat": "Corpus Christi",
+        "address": [
+          "6006 Bobtail Dr, Corpus Christi, TX 78414"
+        ],
+        "country": "US",
+        "site": "https://www.holycrosscorpus.org/",
+        "sources": [
+          "https://chicagodiocese.org/directory.html",
+          "https://www.holycrosscorpus.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "gregsolisjr@gmail.com"
+        ],
+        "phones": [
+          "361-249-7908"
+        ],
+        "contact_sources": [
+          "https://chicagodiocese.org/directory.html",
+          "https://www.holycrosscorpus.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-rocor-georgetown-holy-mother-god",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Mother of God Orthodox Church",
+        "local": "Holy Mother of God Orthodox Church",
+        "dedication": "Protection of the Mother of God",
+        "seat": "Georgetown",
+        "address": [
+          "2806 Mesquite Ln, Georgetown, TX 78628"
+        ],
+        "country": "US",
+        "site": "https://orthodoxaustin.org/",
+        "sources": [
+          "https://chicagodiocese.org/directory.html",
+          "https://orthodoxaustin.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frdcnanesti@gmail.com"
+        ],
+        "phones": [
+          "512-965-7633",
+          "737-202-6242"
+        ],
+        "contact_sources": [
+          "https://chicagodiocese.org/directory.html",
+          "https://orthodoxaustin.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-rocor-lockhart-andrew",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Andrew the First-Called Orthodox Church",
+        "local": "St. Andrew the First-Called Orthodox Church",
+        "dedication": "St. Andrew the First-Called",
+        "seat": "Lockhart",
+        "address": [
+          "205B S Main St, Lockhart, TX 78644"
+        ],
+        "country": "US",
+        "site": "https://www.orthodoxlockhart.org/",
+        "sources": [
+          "https://chicagodiocese.org/directory.html",
+          "https://www.orthodoxlockhart.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "512-213-7719"
+        ],
+        "contact_sources": [
+          "https://chicagodiocese.org/directory.html",
+          "https://www.orthodoxlockhart.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-rocor-lubbock-catherine",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Catherine Orthodox Mission",
+        "local": "St. Catherine Orthodox Mission",
+        "dedication": "St. Catherine the Great Martyr",
+        "seat": "Lubbock",
+        "address": [
+          "1510 Avenue X, Lubbock, TX 79401"
+        ],
+        "country": "US",
+        "site": "https://stcatherinelubbock.org/",
+        "sources": [
+          "https://chicagodiocese.org/directory.html",
+          "https://stcatherinelubbock.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "hello@stcatherinelubbock.org",
+          "stcatherinelubbock@outlook.com"
+        ],
+        "phones": [
+          "806-600-4889",
+          "734-905-0973"
+        ],
+        "contact_sources": [
+          "https://chicagodiocese.org/directory.html",
+          "https://stcatherinelubbock.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-rocor-mckinney-nicholas",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Russian Orthodox Church",
+        "local": "St. Nicholas Russian Orthodox Church",
+        "dedication": "St. Nicholas",
+        "seat": "McKinney",
+        "address": [
+          "708 S Chestnut St, McKinney, TX 75069"
+        ],
+        "country": "US",
+        "site": "https://www.orthodox.net/",
+        "sources": [
+          "https://chicagodiocese.org/directory.html",
+          "https://www.orthodox.net/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "972-658-5433"
+        ],
+        "contact_sources": [
+          "https://chicagodiocese.org/directory.html",
+          "https://www.orthodox.net/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-rocor-houston-vladimir",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Vladimir Russian Orthodox Church",
+        "local": "St. Vladimir Russian Orthodox Church",
+        "dedication": "St. Vladimir",
+        "seat": "Houston",
+        "address": [
+          "24 E Tidwell Rd, Houston, TX 77022-1906"
+        ],
+        "country": "US",
+        "site": "https://www.saintprincevladimir.org/",
+        "sources": [
+          "https://chicagodiocese.org/directory.html",
+          "https://www.saintprincevladimir.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "trussinv@gmail.com"
+        ],
+        "phones": [
+          "713-695-3223",
+          "352-871-5996"
+        ],
+        "contact_sources": [
+          "https://chicagodiocese.org/directory.html",
+          "https://www.saintprincevladimir.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-rocor-spring-jonah",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Jonah of Manchuria Orthodox Church",
+        "local": "St. Jonah of Manchuria Orthodox Church",
+        "dedication": "St. Jonah of Manchuria",
+        "seat": "Spring",
+        "address": [
+          "2910 Spring Cypress Rd, Spring, TX 77388"
+        ],
+        "country": "US",
+        "site": "https://www.saintjonah.org/",
+        "sources": [
+          "https://chicagodiocese.org/directory.html",
+          "https://www.saintjonah.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "shep4569@gmail.com"
+        ],
+        "phones": [
+          "281-467-0264"
+        ],
+        "contact_sources": [
+          "https://chicagodiocese.org/directory.html",
+          "https://www.saintjonah.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-rocor-willis-iveron",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Iveron Icon Chapel",
+        "local": "Iveron Icon Chapel",
+        "dedication": "Iveron Icon of the Mother of God",
+        "seat": "Willis",
+        "address": [
+          "9974 Calvary Rd, Willis, TX 77318"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicagodiocese.org/directory.html"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "832-367-5252"
+        ],
+        "contact_sources": [
+          "https://chicagodiocese.org/directory.html"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-rocor-san-antonio-joachim-anna",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Sts. Joachim and Anna Orthodox Mission",
+        "local": "Sts. Joachim and Anna Orthodox Mission",
+        "dedication": "Sts. Joachim and Anna",
+        "seat": "San Antonio",
+        "address": [
+          "6858 Oxford Trace St, San Antonio, TX 78240"
+        ],
+        "country": "US",
+        "site": "https://www.stsjoachimandannaorthodox.org/",
+        "sources": [
+          "https://chicagodiocese.org/directory.html",
+          "https://www.stsjoachimandannaorthodox.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "210-305-1854"
+        ],
+        "contact_sources": [
+          "https://chicagodiocese.org/directory.html",
+          "https://www.stsjoachimandannaorthodox.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "serbian-midwestern": [
+      {
+        "id": "us-tx-serbian-leander-luke",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Luke Serbian Orthodox Church",
+        "local": "St. Luke Serbian Orthodox Church",
+        "dedication": "St. Luke the Evangelist",
+        "seat": "Leander",
+        "address": [
+          "214 Amanda's Way, Leander, TX 78641"
+        ],
+        "country": "US",
+        "sources": [
+          "https://newgracanica.org/parishes/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "dmpopovich@gmail.com"
+        ],
+        "phones": [
+          "512-986-8610",
+          "512-680-5986"
+        ],
+        "contact_sources": [
+          "https://newgracanica.org/parishes/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-serbian-bulverde-joseph-hesychast",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Joseph the Hesychast Serbian Orthodox Church",
+        "local": "St. Joseph the Hesychast Serbian Orthodox Church",
+        "dedication": "St. Joseph the Hesychast",
+        "seat": "Bulverde",
+        "address": [
+          "31604 Rice Rd, Bulverde, TX 78163"
+        ],
+        "country": "US",
+        "site": "https://sjo.church/",
+        "sources": [
+          "https://newgracanica.org/parishes/",
+          "https://sjo.church/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frjustin@sjo.church"
+        ],
+        "phones": [
+          "801-750-9183"
+        ],
+        "contact_sources": [
+          "https://newgracanica.org/parishes/",
+          "https://sjo.church/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-serbian-irving-three-hierarchs",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Three Hierarchs Serbian Orthodox Church",
+        "local": "Holy Three Hierarchs Serbian Orthodox Church",
+        "dedication": "Holy Three Hierarchs",
+        "seat": "Irving",
+        "address": [
+          "1810 S Story Rd, Irving, TX 75060"
+        ],
+        "country": "US",
+        "site": "https://holythreehierarchs.org/",
+        "sources": [
+          "https://newgracanica.org/parishes/",
+          "https://holythreehierarchs.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "ljubinkosavic@yahoo.com",
+          "father_ljubinko@yahoo.com"
+        ],
+        "phones": [
+          "214-354-9098",
+          "214-441-9267"
+        ],
+        "contact_sources": [
+          "https://newgracanica.org/parishes/",
+          "https://holythreehierarchs.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-serbian-galveston-constantine-helen",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Sts. Constantine and Helen Serbian Orthodox Church",
+        "local": "Sts. Constantine and Helen Serbian Orthodox Church",
+        "dedication": "Sts. Constantine and Helen",
+        "seat": "Galveston",
+        "address": [
+          "4109 Avenue L, Galveston, TX 77550"
+        ],
+        "country": "US",
+        "site": "https://www.orthodoxgalveston.org/",
+        "sources": [
+          "https://newgracanica.org/parishes/",
+          "https://www.orthodoxgalveston.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "sveselinovich@yahoo.com"
+        ],
+        "phones": [
+          "409-373-1895",
+          "430-252-9551",
+          "832-630-4262"
+        ],
+        "contact_sources": [
+          "https://newgracanica.org/parishes/",
+          "https://www.orthodoxgalveston.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-serbian-cypress-sava",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Sava Serbian Orthodox Church",
+        "local": "St. Sava Serbian Orthodox Church",
+        "dedication": "St. Sava of Serbia",
+        "seat": "Cypress",
+        "address": [
+          "16900 Cypress Rose Hill Rd, Cypress, TX 77429"
+        ],
+        "country": "US",
+        "site": "https://stsavahouston.org/",
+        "sources": [
+          "https://newgracanica.org/parishes/",
+          "https://stsavahouston.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frdt1@sbcglobal.net"
+        ],
+        "phones": [
+          "281-256-2939",
+          "281-256-1335"
+        ],
+        "contact_sources": [
+          "https://newgracanica.org/parishes/",
+          "https://stsavahouston.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "romanian-americas": [
+      {
+        "id": "us-tx-romanian-houston-holy-protection",
+        "parent": "romanian-americas",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Protection of the Mother of God Orthodox Church",
+        "local": "Holy Protection of the Mother of God Orthodox Church",
+        "dedication": "Protection of the Mother of God",
+        "seat": "Houston",
+        "address": [
+          "13850 Beechnut St, Houston, TX 77083"
+        ],
+        "country": "US",
+        "site": "https://theholyprotection.org/",
+        "sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory",
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/331-holy-protection-of-the-mother-of-god-mission-houston-tx",
+          "https://theholyprotection.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "holyprotection@gmail.com",
+          "fr_iulian@yahoo.com",
+          "danstanemeritus@gmail.com",
+          "tim.krill@comcast.net",
+          "mgodja@ymail.com",
+          "dana212@hotmail.com",
+          "cornelia.oprea@gmail.com",
+          "paul@jreij.net"
+        ],
+        "phones": [
+          "281-741-0591",
+          "830-743-2693",
+          "347-776-6853",
+          "281-923-7437",
+          "346-302-9359",
+          "832-661-9807",
+          "713-992-8745",
+          "832-677-3294"
+        ],
+        "contact_sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory",
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/331-holy-protection-of-the-mother-of-god-mission-houston-tx",
+          "https://theholyprotection.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-romanian-san-antonio-john-cassian",
+        "parent": "romanian-americas",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John Cassian Romanian Orthodox Church",
+        "local": "St. John Cassian Romanian Orthodox Church",
+        "dedication": "St. John Cassian",
+        "seat": "San Antonio",
+        "address": [
+          "1801 W Thorain Blvd, San Antonio, TX 78201"
+        ],
+        "country": "US",
+        "site": "https://www.saintjohncassian.org/",
+        "sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory",
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/328-st-john-cassian-romanian-orthodox-mission-san-antonio-tx",
+          "https://www.saintjohncassian.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "stjohncassian.sa@gmail.com",
+          "welcome@saintjohncassian.org",
+          "valentindumitruilies@gmail.com",
+          "mdexpress13@hotmail.com",
+          "apasnicu@gmail.com"
+        ],
+        "phones": [
+          "512-919-2776",
+          "916-257-2741",
+          "757-632-8159",
+          "787-366-2866",
+          "210-889-9602"
+        ],
+        "contact_sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory",
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/328-st-john-cassian-romanian-orthodox-mission-san-antonio-tx",
+          "https://www.saintjohncassian.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-romanian-cedar-park-mary",
+        "parent": "romanian-americas",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Mary Romanian Orthodox Mission",
+        "local": "St. Mary Romanian Orthodox Mission",
+        "dedication": "Nativity of the Mother of God",
+        "seat": "Cedar Park",
+        "address": [
+          "200 Monaco Dr, Cedar Park, TX 78613"
+        ],
+        "country": "US",
+        "site": "https://www.saintmaryaustin.org/",
+        "sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory",
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/326-st-mary-romanian-orthodox-mission-cedar-park-tx",
+          "https://www.saintmaryaustin.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "church@saintmaryaustin.org",
+          "mirelaglass74@gmail.com",
+          "cristinaciobotaru@yahoo.com",
+          "claudiaivan708@gmail.com",
+          "mateytuca@gmail.com"
+        ],
+        "phones": [
+          "737-400-4458"
+        ],
+        "contact_sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory",
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/326-st-mary-romanian-orthodox-mission-cedar-park-tx",
+          "https://www.saintmaryaustin.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ukraine-ocu": [
+      {
+        "id": "us-tx-ocu-richardson-george",
+        "parent": "ukraine-ocu",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Ukrainian Orthodox Church",
+        "local": "St. George Ukrainian Orthodox Church",
+        "dedication": "St. George the Great Martyr",
+        "seat": "Richardson",
+        "address": [
+          "200 S Cottonwood Dr, Richardson, TX 75080"
+        ],
+        "country": "US",
+        "site": "https://parishofsaintgeorge.org/",
+        "sources": [
+          "https://www.ocuusa.com/parishes",
+          "https://parishofsaintgeorge.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "862-662-3313"
+        ],
+        "contact_sources": [
+          "https://www.ocuusa.com/parishes",
+          "https://parishofsaintgeorge.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ]
+  }
+}
