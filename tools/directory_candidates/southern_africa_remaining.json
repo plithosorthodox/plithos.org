@@ -1,0 +1,144 @@
+{
+  "v": 1,
+  "countries": [
+    "AO",
+    "GA",
+    "MZ"
+  ],
+  "checked": "2026-11-28",
+  "method": "Current official patriarchal, diocesan, and parish records controlled publication. Search engines and maps were discovery aids only. Parallel canonical structures are recorded without adjudication. Territorial scope, aggregate counts, old reports without current renewal, unnamed communities, and proposed bodies were not converted into current rows.",
+  "published_summary": {
+    "by_country": {
+      "AO": 1,
+      "GA": 1,
+      "MZ": 6
+    },
+    "by_parent": {
+      "ru-south-africa": 8
+    },
+    "total": 8,
+    "contact_bodies": 8,
+    "email_bodies": 8,
+    "phone_bodies": 0,
+    "public_email_values": 8,
+    "public_phone_values": 0,
+    "body_owned_sites": 0,
+    "address_bodies": 8
+  },
+  "candidates": [
+    {
+      "candidate_id": "ao-ax-luanda-consular-chapel",
+      "country": "AO",
+      "name": "Chapel at the Honorary Consulate of Greece in Luanda",
+      "status": "hold until the competent archdiocese publishes a dedication and stable body identity",
+      "reason": "A current 2026 patriarchal visit records a Divine Liturgy in the consular chapel, but gives no dedication and does not establish it as a separately organized parish or recurring public worship body. The venue is retained as a current lead without an invented identity.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/oloklirosi-tis-episimis-episkepseos-toy-patriarchoy-alexandreias-stin-agkola/",
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-zimpampoye-kai-agkolas/"
+      ]
+    },
+    {
+      "candidate_id": "ga-ax-libreville-historical-community",
+      "country": "GA",
+      "name": "Alexandrian Orthodox community in Libreville",
+      "status": "hold until a current exact body-level source renews it",
+      "reason": "The Patriarchate records the community and a proposed Saint Demetrius church in 2010. The current metropolitan parent remains published, but no current first-party body roster found in this audit renews the exact Libreville community or records the proposed church as built.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/his-beatitude-meets-with-the-patriarchal-vicar-of-brazzaville-the-newly-established-diocese-of-brazzaville-and-gabon/?lang=en",
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropolis-mprazavil-kai-gkampon/"
+      ]
+    },
+    {
+      "candidate_id": "ga-ru-2023-unnamed-remainder",
+      "country": "GA",
+      "name": "Three Russian Orthodox parishes received in 2023 but not individually renewed",
+      "status": "hold until the current diocese publishes exact identities",
+      "reason": "The 2023 reception report counted four parishes. The current diocesan roster now reports one Gabon parish and names only the Church of the Icon of the Theotokos The Sign in Ntoum. That exact current body is published; the earlier count is not expanded into three guessed or stale rows.",
+      "sources": [
+        "https://exarchate-africa.ru/en/news/african-exarchates-community-appears-in-gabon/",
+        "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
+        "https://exarchate-africa.ru/en/news/on-the-sunday-of-the-blind-man-metropolitan-konstantin-celebrates-the-divine-liturgy-at-the-church-of-the-icon-of-the-mother-of-god-the-sign-in-gabon/"
+      ]
+    },
+    {
+      "candidate_id": "mz-ru-tomboe-unnamed-parish",
+      "country": "MZ",
+      "name": "Unnamed new parish in Tomboe, Niassa Province",
+      "status": "hold until its dedication is published",
+      "reason": "A current 2026 official report establishes a new parish in Tomboe and current sacramental life, but gives no dedication. It is distinct in the report from the Nativity of Saint John the Baptist parish elsewhere in the same province and remains held rather than receiving an invented name.",
+      "sources": [
+        "https://exarchate-africa.ru/novosti/v-nedelyu-2-yu-po-pyatidesyatnicze-na-severe-mozambika-kreshheny-38-chelovek/"
+      ]
+    },
+    {
+      "candidate_id": "mz-ru-beira-community",
+      "country": "MZ",
+      "name": "Russian Orthodox community in Beira",
+      "status": "hold until a current source publishes its dedication and renews its body identity",
+      "reason": "The community was received in 2023 and placed under pastoral care, but the report gives no dedication. It is not named on the current public diocesan roster, and no later exact first-party source found in this audit establishes whether it is one of the current parishes.",
+      "sources": [
+        "https://exarchate-africa.ru/en/news/orthodox-community-in-beira-mozambique-was-received-into-russian-orthodox-church/",
+        "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/"
+      ]
+    },
+    {
+      "candidate_id": "mz-ax-maputo-holy-archangels",
+      "country": "MZ",
+      "name": "Cathedral of the Holy Archangels Michael and Gabriel in Maputo",
+      "status": "hold until current ordinary worship is renewed by a first-party source",
+      "reason": "The Patriarchate records the cathedral's 2014 inauguration. The current metropolitan parent remains published, but no current exact first-party source found in this audit renews the cathedral as an operating 2026 body. Historical existence is not silently converted into current status.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/inauguration-of-the-cathedral-of-the-holy-archangels-by-his-beatitude-in-maputo-mozambique/?lang=en",
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-zamvia/?lang=en"
+      ]
+    }
+  ],
+  "reconciliation": [
+    {
+      "issue": "Mozambique roster count and current exact reports",
+      "result": "The current diocesan profile reports five Mozambique parishes. Six exact named bodies are independently renewed by official 2026 worship reports, including a Saint Nicholas church under construction. All six exact current bodies are published. The count is treated as a lagging aggregate rather than grounds to discard a named current parish or invent an offsetting closure.",
+      "sources": [
+        "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
+        "https://exarchate-africa.ru/novosti/v-nedelyu-2-yu-po-pyatidesyatnicze-na-severe-mozambika-kreshheny-38-chelovek/",
+        "https://exarchate-africa.ru/novosti/v-mozambike-krestilis-shest-mestnyh-zhitelej/"
+      ]
+    },
+    {
+      "issue": "Parallel Alexandrian and Moscow structures",
+      "result": "Both canonical structures were audited independently. Exact current Moscow bodies are published under the South African Diocese. Existing Alexandrian metropolitan parents remain in the directory, while their subordinate leads stay held where no current exact body source was found. The directory does not adjudicate jurisdictional claims.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/?lang=en",
+        "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Patriarchate of Alexandria",
+      "result": "The existing Zimbabwe and Angola, Zambia and Mozambique, and Brazzaville and Gabon parents remain published. Current exact subordinate evidence in Angola, Gabon, and Mozambique did not meet the publication threshold beyond the held leads recorded here.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-zimpampoye-kai-agkolas/",
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-zamvia/?lang=en",
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropolis-mprazavil-kai-gkampon/"
+      ]
+    },
+    {
+      "jurisdiction": "Moscow Patriarchate, Patriarchal Exarchate of Africa",
+      "result": "Current diocesan and 2026 body-level records establish one exact body in Angola, one in Gabon, and six in Mozambique. Current public emails are preserved. Unnamed and unreconciled aggregate bodies remain held.",
+      "sources": [
+        "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
+        "https://exarchate-africa.ru/en/news/the-patriarchal-exarch-of-africa-met-with-the-minister-of-culture-of-angola/",
+        "https://exarchate-africa.ru/en/news/on-the-sunday-of-the-blind-man-metropolitan-konstantin-celebrates-the-divine-liturgy-at-the-church-of-the-icon-of-the-mother-of-god-the-sign-in-gabon/"
+      ]
+    },
+    {
+      "jurisdiction": "Other canonical Local Churches and diaspora structures",
+      "result": "Current official jurisdictional and diaspora directories were checked for additional exact bodies in Angola, Gabon, and Mozambique. No additional current named body was established by a competent official source. This is a bounded directory result, not a general absence claim.",
+      "sources": [
+        "https://ec-patr.org/en/entities/",
+        "https://www.antiochpatriarchate.org/en/category/dioceses/6/",
+        "https://directory.synod.com/listings/"
+      ]
+    }
+  ]
+}
