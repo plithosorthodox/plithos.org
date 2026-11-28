@@ -35,6 +35,7 @@ import directory_cambodia
 import directory_cameroon
 import directory_chalkis_country
 import directory_chile
+import directory_colombia
 import directory_chios_country
 import directory_congo_brazzaville
 import directory_congo_dr
@@ -216,6 +217,7 @@ SOURCE_MODULES = (
     directory_cameroon,
     directory_chalkis_country,
     directory_chile,
+    directory_colombia,
     directory_chios_country,
     directory_congo_brazzaville,
     directory_congo_dr,
@@ -385,7 +387,9 @@ def build():
         for parent, contribution in module.build().items():
             if parent in DIRECT_PARENTS or (
                     module is directory_united_states_georgia and
-                    parent == "bulgarian-usa"):
+                    parent == "bulgarian-usa") or (
+                    module is directory_colombia and
+                    parent == "ru-australia-and-new-zealand-rocor"):
                 continue
             if contribution.get("v") != 1 or contribution.get("parent") != parent:
                 raise ValueError("invalid contribution for %s" % parent)
@@ -512,9 +516,9 @@ def build():
         else:
             payload["countries"] = scope
     row_count = sum(len(p["rows"]) for p in payloads.values())
-    if len(payloads) != 456 or row_count != 36283:
+    if len(payloads) != 456 or row_count != 36301:
         raise ValueError(
-            "combined country branches must publish 456 parents and 36283 "
+            "combined country branches must publish 456 parents and 36301 "
             "rows, got %d parents and %d rows" %
             (len(payloads), row_count))
     return dict(sorted(payloads.items()))
@@ -583,7 +587,7 @@ def main():
         for error in errors:
             print(error, file=sys.stderr)
         return 1
-    print("Combined country branches: 456 parents, 36283 subordinate bodies")
+    print("Combined country branches: 456 parents, 36301 subordinate bodies")
     return 0
 
 
