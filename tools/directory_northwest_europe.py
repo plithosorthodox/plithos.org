@@ -135,6 +135,7 @@ import directory_norway
 import directory_palestine
 import directory_paronaxia_country
 import directory_paramythia_country
+import directory_paraguay
 import directory_patrai_country
 import directory_peristerion_country
 import directory_peiraeus_country
@@ -173,6 +174,7 @@ import directory_turkmenistan
 import directory_uganda
 import directory_uruguay
 import directory_uzbekistan
+import directory_venezuela
 import directory_vietnam
 import directory_zambia
 import directory_zakynthos_country
@@ -188,6 +190,7 @@ import directory_ukraine_country
 import directory_united_states
 import directory_united_states_delaware
 import directory_united_states_district_of_columbia
+import directory_united_states_florida
 import directory_united_states_georgia
 import directory_united_states_maryland
 import directory_united_states_north_carolina
@@ -322,6 +325,7 @@ SOURCE_MODULES = (
     directory_palestine,
     directory_paronaxia_country,
     directory_paramythia_country,
+    directory_paraguay,
     directory_patrai_country,
     directory_peristerion_country,
     directory_peiraeus_country,
@@ -359,6 +363,7 @@ SOURCE_MODULES = (
     directory_uganda,
     directory_uruguay,
     directory_uzbekistan,
+    directory_venezuela,
     directory_vietnam,
     directory_zambia,
     directory_zakynthos_country,
@@ -373,6 +378,7 @@ SOURCE_MODULES = (
     directory_united_states,
     directory_united_states_delaware,
     directory_united_states_district_of_columbia,
+    directory_united_states_florida,
     directory_united_states_georgia,
     directory_united_states_maryland,
     directory_united_states_north_carolina,
@@ -399,6 +405,8 @@ def build():
         for parent, contribution in module.build().items():
             if parent in DIRECT_PARENTS or (
                     module is directory_united_states_georgia and
+                    parent == "bulgarian-usa") or (
+                    module is directory_united_states_florida and
                     parent == "bulgarian-usa") or (
                     module is directory_colombia and
                     parent == "ru-australia-and-new-zealand-rocor"):
@@ -528,9 +536,9 @@ def build():
         else:
             payload["countries"] = scope
     row_count = sum(len(p["rows"]) for p in payloads.values())
-    if len(payloads) != 458 or row_count != 36525:
+    if len(payloads) != 460 or row_count != 36680:
         raise ValueError(
-            "combined country branches must publish 458 parents and 36525 "
+            "combined country branches must publish 460 parents and 36680 "
             "rows, got %d parents and %d rows" %
             (len(payloads), row_count))
     return dict(sorted(payloads.items()))
@@ -599,7 +607,7 @@ def main():
         for error in errors:
             print(error, file=sys.stderr)
         return 1
-    print("Combined country branches: 458 parents, 36525 subordinate bodies")
+    print("Combined country branches: 460 parents, 36680 subordinate bodies")
     return 0
 
 

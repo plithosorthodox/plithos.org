@@ -15,10 +15,11 @@
     "serbian-eastern": 2,
     "uoc-usa": 2,
     "mp-parishes-usa": 1,
-    "worship_bodies": 41
+    "ep-slavic-vicariate": 1,
+    "worship_bodies": 42
   },
   "type_summary": {
-    "Church": 28,
+    "Church": 29,
     "Cathedral": 1,
     "Mission": 8,
     "Chapel": 2,
@@ -27,15 +28,15 @@
   },
   "contact_summary": {
     "with_body_site": 31,
-    "with_email": 35,
-    "with_phone": 41,
-    "with_any_contact": 41
+    "with_email": 36,
+    "with_phone": 42,
+    "with_any_contact": 42
   },
   "assembly_comparison": {
     "dated_listings": 27,
     "current_matches": 27,
     "held_stale_or_unconfirmed": 0,
-    "current_bodies_omitted": 14
+    "current_bodies_omitted": 15
   },
   "assembly_by_jurisdiction": [
     {
@@ -89,6 +90,13 @@
     },
     {
       "parent": "mp-parishes-usa",
+      "dated_listings": 0,
+      "current_matches": 0,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 1
+    },
+    {
+      "parent": "ep-slavic-vicariate",
       "dated_listings": 0,
       "current_matches": 0,
       "held_stale_or_unconfirmed": 0,
@@ -200,6 +208,12 @@
       "current_count": 1,
       "result": "The current Moscow Patriarchal Parishes roster names one North Carolina church, which is published and absent from the Assembly comparison.",
       "sources": ["https://mospatusa.com/parishdirectory.html"]
+    },
+    {
+      "parent": "ep-slavic-vicariate",
+      "current_count": 1,
+      "result": "The current Slavic Orthodox Vicariate page establishes the Church of St. Xenia of Saint Petersburg in Raleigh. It is published with the public child-level email and phone and is absent from the state-filtered Assembly comparison.",
+      "sources": ["https://slavonic.org/en/church-of-st-xenia-of-saint-petersburg-in-raleigh-north-carolina/"]
     },
     {
       "parent": "romanian-americas",
@@ -328,7 +342,7 @@
     },
     {
       "scope": "Assembly reconciliation",
-      "result": "All twenty-seven dated Assembly listings correspond to current bodies. Fourteen additional current bodies are established by competent jurisdiction rosters and published despite their omission from the dated comparison.",
+      "result": "All twenty-seven dated Assembly listings correspond to current bodies. Fifteen additional current bodies are established by competent jurisdiction rosters and published despite their omission from the dated comparison.",
       "sources": [
         "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=34",
         "https://www.oca.org/parishes/state/NC",

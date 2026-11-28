@@ -1,0 +1,161 @@
+{
+  "v": 1,
+  "country": "VE",
+  "checked": "2026-11-28",
+  "method": "Current competent Church rosters were reconciled across every canonical jurisdiction found with a documented Venezuelan remit. Exact duplicates, older proposed bodies, historical leads, and search or map leads without current competent Church confirmation remain outside the published rows.",
+  "published_summary": {
+    "ep-mexico": 14,
+    "an-mexico": 3,
+    "ru-south-america-rocor": 6,
+    "romanian-americas": 1,
+    "sr-buenos-aires": 2,
+    "worship_bodies": 26
+  },
+  "candidates": [
+    {
+      "candidate_id": "ve-ep-maracay-peter-paul-older-claim",
+      "country": "VE",
+      "name": "Older Ecumenical Patriarchate claim for Saints Peter and Paul Church in Maracay",
+      "status": "hold",
+      "reason": "An older patriarchal roster assigns the Saints Peter and Paul dedication and a Girardot address to the Ecumenical Patriarchate. The current ROCOR roster publishes the same dedication at a near-identical Girardot address, while the current local Ecumenical Patriarchate directory now lists only a generic Maracay community without an address or dedication. The generic current community and the current ROCOR church are published, but the older Ecumenical Patriarchate dedication and address are not duplicated.",
+      "sources": [
+        "https://arzobispado.org/church-directory/church-directory-ecclesiastical-region-of-caracas-and-venezuela/",
+        "https://ec-patr.org/entities/iera-mitropoli-meksikoy/",
+        "https://directory.synod.com/listing/571/sts-peter-and-paul-church/"
+      ]
+    },
+    {
+      "candidate_id": "ve-ep-santa-irene-community",
+      "country": "VE",
+      "name": "Orthodox community in Santa Irene, Falcón",
+      "status": "hold",
+      "reason": "The patriarchal roster described the community as under construction. It is absent from the current local Venezuela directory, which separately lists the Saint George chapel in Buena Vista, Falcón.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-meksikoy/",
+        "https://arzobispado.org/church-directory/church-directory-ecclesiastical-region-of-caracas-and-venezuela/"
+      ]
+    },
+    {
+      "candidate_id": "ve-ep-carora-nicholas-community",
+      "country": "VE",
+      "name": "Saint Nicholas community in Carora",
+      "status": "hold",
+      "reason": "The patriarchal roster described the community as under construction, but it is absent from the current local Venezuela directory.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-meksikoy/",
+        "https://arzobispado.org/church-directory/church-directory-ecclesiastical-region-of-caracas-and-venezuela/"
+      ]
+    },
+    {
+      "candidate_id": "ve-uoc-caracas-holy-protection",
+      "country": "VE",
+      "name": "Holy Protection Ukrainian Orthodox parish in Alta Vista, Caracas",
+      "status": "historical hold",
+      "reason": "Historical accounts name a Ukrainian Orthodox parish in Alta Vista. Current official 2025 and 2026 Ukrainian Orthodox Church sources document the South American Eparchy but do not establish a current Venezuelan worship body.",
+      "sources": [
+        "https://www.uocofusa.org/files/publications/Calendar/Calendar-2026-web.pdf",
+        "https://uocofusa.org/news_250908_1"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "name": "Second Valera line in the current Ecumenical Patriarchate directory",
+      "reason": "The source repeats the same Valera community with the same contact. It was collapsed into one worship body.",
+      "sources": [
+        "https://arzobispado.org/church-directory/church-directory-ecclesiastical-region-of-caracas-and-venezuela/"
+      ]
+    },
+    {
+      "name": "Saint George Milena Foundation",
+      "reason": "The Serbian directory identifies this as a foundation rather than a worship body. Its Caracas and Bailadores references were not published as churches.",
+      "sources": [
+        "https://www.iglesiaortodoxaserbiasca.org/_files/ugd/e8757a_bcd3fd85dc81441196589a1b3065f8bd.pdf"
+      ]
+    },
+    {
+      "name": "Map-only and independent bodies using Orthodox language",
+      "reason": "No body without a current competent canonical Church source was published.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-meksikoy/",
+        "https://directory.synod.com/listings/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Metropolis of Mexico",
+      "result": "14 current unique bodies published, 1 repeated Valera line collapsed, and 3 older or conflicting claims held",
+      "sources": [
+        "https://arzobispado.org/church-directory/church-directory-ecclesiastical-region-of-caracas-and-venezuela/",
+        "https://ec-patr.org/entities/iera-mitropoli-meksikoy/"
+      ]
+    },
+    {
+      "jurisdiction": "Antiochian Orthodox Archdiocese of Mexico, Venezuela, Central America and the Caribbean",
+      "result": "3 current bodies published",
+      "sources": [
+        "https://iglesiaortodoxa.org.mx/informacion/arquidiocesis/parroquias/venezuela/",
+        "https://iglesiaortodoxa.org.mx/informacion/arquidiocesis/el-clero/",
+        "https://iglesiaortodoxa.org.mx/informacion/category/novedades/"
+      ]
+    },
+    {
+      "jurisdiction": "Russian Orthodox Church Outside Russia, Diocese of South America",
+      "result": "6 current bodies published",
+      "sources": [
+        "https://directory.synod.com/listings/",
+        "https://directory.synod.com/clergy"
+      ]
+    },
+    {
+      "jurisdiction": "Romanian Orthodox Metropolia of the Americas",
+      "result": "1 current body published",
+      "sources": [
+        "https://iglesiaortodoxarumana.org/venezuela/",
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory/343-sts-constantine-and-helen-romanian-orthodox-church-caracas-venezuela",
+        "https://mitropolia.us/index.php/en/structure/clergy"
+      ]
+    },
+    {
+      "jurisdiction": "Serbian Orthodox Eparchy of Buenos Aires, South and Central America",
+      "result": "2 current bodies published and 1 non-worship foundation excluded",
+      "sources": [
+        "https://www.iglesiaortodoxaserbiasca.org/diocesis",
+        "https://www.iglesiaortodoxaserbiasca.org/_files/ugd/e8757a_bcd3fd85dc81441196589a1b3065f8bd.pdf"
+      ]
+    },
+    {
+      "jurisdiction": "Moscow Patriarchate, Diocese of Argentina and South America",
+      "result": "No current Venezuelan body found in the current diocesan roster",
+      "sources": [
+        "https://southamerica.cerkov.ru/xramy-eparxii/"
+      ]
+    },
+    {
+      "jurisdiction": "Orthodox Church in America",
+      "result": "No current Venezuelan body found in the current parish directory",
+      "sources": [
+        "https://www.oca.org/parishes"
+      ]
+    },
+    {
+      "jurisdiction": "Orthodox Church of Ukraine and Ukrainian Orthodox Church of the USA South American Eparchy",
+      "result": "No current Venezuelan body established; the historical Caracas lead is held",
+      "sources": [
+        "https://www.pomisna.info/wp-content/uploads/2023/07/polozhennya-pro-upravlinnya.pdf",
+        "https://www.uocofusa.org/files/publications/Calendar/Calendar-2026-web.pdf",
+        "https://uocofusa.org/news_250908_1"
+      ]
+    },
+    {
+      "jurisdiction": "Bulgarian, Georgian, Macedonian, Polish, Albanian, and other canonical structures",
+      "result": "No current Venezuelan worship body found in the competent official sources reviewed",
+      "sources": [
+        "https://bg-patriarshia.bg/",
+        "https://patriarchate.ge/",
+        "https://mpc.org.mk/"
+      ]
+    }
+  ]
+}

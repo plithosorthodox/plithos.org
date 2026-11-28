@@ -1162,3 +1162,7 @@ ROWS = [
 from directory_argentina import CONSTANTINOPLE_ROWS as _ARGENTINA_ROWS
 ROWS.extend(_ARGENTINA_ROWS)
 del _ARGENTINA_ROWS
+
+from directory_united_states_florida import parent_rows as _FLORIDA_PARENT_ROWS
+ROWS.extend(_FLORIDA_PARENT_ROWS())
+del _FLORIDA_PARENT_ROWS
