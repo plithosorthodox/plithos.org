@@ -1,0 +1,99 @@
+{
+  "v": 1,
+  "countries": [
+    "GR"
+  ],
+  "checked": "2026-11-28",
+  "method": "The current metropolis category and individual pages supply named bodies, names and contacts. The exact listings control over the overview counts. Additional official clergy pages are used where a contact is clearly attributed. Central office contacts and suspicious copied or incomplete telephone numbers are held. Monasteries, hesychasteria and dependencies are distinguished by the first-party listing.",
+  "published_summary": {
+    "gr-mesogaia": 85,
+    "total": 85,
+    "parish_churches": 64,
+    "pilgrimages": 3,
+    "metropolitan_chapels": 4,
+    "monasteries": 10,
+    "hesychasteria": 2,
+    "dependencies": 2,
+    "contact_bodies": 81,
+    "phone_bodies": 78,
+    "phone_values": 85,
+    "email_bodies": 69,
+    "email_values": 72,
+    "site_bodies": 25,
+    "address_bodies": 85
+  },
+  "candidates": [
+    {
+      "candidate_id": "gr-mesogaia-region-a-count",
+      "parent": "gr-mesogaia",
+      "country": "GR",
+      "category": "aggregate-and-exact-current-conflict",
+      "status": "reconciled",
+      "reason": "Overview states nine parish churches but current regional category has ten distinct named cards. The Church of Greece independently identifies Saints Anargyroi of Spata as a parish. All ten are retained.",
+      "sources": [
+        "https://imml.gr/ieroi-naoi-ieres-mones-kliros/",
+        "https://imml.gr/category/proskinimata/a-spaton-rafinas/",
+        "https://www.ecclesiagreece.gr/greek/press/ekklisia/material/1997_02_2.pdf"
+      ]
+    },
+    {
+      "candidate_id": "gr-mesogaia-monastic-aggregate",
+      "parent": "gr-mesogaia",
+      "country": "GR",
+      "category": "aggregate-and-exact-current-conflict",
+      "status": "reconciled",
+      "reason": "Overview reports twelve monasteries. The exact page lists ten monasteries and two hesychasteria, plus two separately identified dependencies. These are recorded by the exact categories without inventing an unnamed monastery.",
+      "sources": [
+        "https://imml.gr/ieroi-naoi-ieres-mones-kliros/",
+        "https://imml.gr/iera-mitropolis/ieres-mones/"
+      ]
+    },
+    {
+      "candidate_id": "gr-mesogaia-copy-errors",
+      "parent": "gr-mesogaia",
+      "country": "GR",
+      "category": "contact-conflict",
+      "status": "held",
+      "reason": "The Artemida Saints Constantine and Helen detail page repeats the Kamariza church email, while the Kamariza church repeats the Anavyssos Saints Theodores phone. These values are held for those respective bodies pending corroboration. The Saint Phanourios page prints an eleven digit local phone, which is also withheld.",
+      "sources": [
+        "https://imml.gr/proskinimata/ieros-naos-agiou-konstantinou-kai-elenis-artemis/",
+        "https://imml.gr/proskinimata/ieros-naos-agiou-konstantinou-kai-elenis-kamarizis-agios-konstantinos/",
+        "https://imml.gr/proskinimata/ieros-naos-agion-theodoron-anavyssos/",
+        "https://imml.gr/proskinimata/ieros-naos-agios-fanourios-karella-koropiou/"
+      ]
+    },
+    {
+      "candidate_id": "gr-mesogaia-dependency-parent-phone",
+      "parent": "gr-mesogaia",
+      "country": "GR",
+      "category": "parent-contact-only",
+      "status": "held",
+      "reason": "The New Jerusalem dependency page explicitly labels its telephone as belonging to the Monastery of Saint John the Hunter, so it is not attributed to the dependency.",
+      "sources": [
+        "https://imml.gr/proskinimata/iera-moni-ierousalim-kouvara/"
+      ]
+    },
+    {
+      "candidate_id": "gr-mesogaia-kouvaras-website",
+      "parent": "gr-mesogaia",
+      "country": "GR",
+      "category": "unavailable-body-site",
+      "status": "held",
+      "reason": "The official parish page lists an external site for Saint Demetrios of Kouvaras, but its hostname did not resolve when checked. The address is held pending confirmation that it remains the church's own site.",
+      "sources": [
+        "https://imml.gr/proskinimata/ieros-naos-agiou-dimitriou-kouvaras/"
+      ]
+    },
+    {
+      "candidate_id": "gr-mesogaia-other-churches",
+      "parent": "gr-mesogaia",
+      "country": "GR",
+      "category": "unnamed-or-map-only",
+      "status": "held",
+      "reason": "The overview contains localities and map links rather than additional named body records. No location or unnamed aggregate is promoted to a directory row without an independently identified current body.",
+      "sources": [
+        "https://imml.gr/ieroi-naoi-ieres-mones-kliros/"
+      ]
+    }
+  ]
+}

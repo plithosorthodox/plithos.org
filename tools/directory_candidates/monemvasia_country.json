@@ -1,0 +1,60 @@
+{
+  "jurisdiction": "Holy Metropolis of Monemvasia and Sparta",
+  "checked": "2026-11-28",
+  "official_sources": [
+    "https://immspartis.gr/gnorimia/enories/",
+    "https://immspartis.gr/gnorimia/ierai-monai/",
+    "https://ecclesiagreece.gr/greek/press/ekklisia/2015_ioulios.pdf"
+  ],
+  "published_summary": {
+    "gr-monemvasia": 166,
+    "total": 166,
+    "parish_churches": 141,
+    "institutional_chapels": 7,
+    "pilgrimage_churches": 2,
+    "military_chapels": 1,
+    "monasteries": 14,
+    "metochia": 1,
+    "phone_bodies": 7,
+    "public_phone_values": 7,
+    "email_bodies": 0,
+    "public_email_values": 0,
+    "body_owned_sites": 0,
+    "contact_bodies": 7,
+    "address_bodies": 8
+  },
+  "reconciliation": [
+    "The current official parish table lists 141 parish churches in twelve archpriestly districts. District totals are 32, 14, 9, 8, 16, 3, 6, 5, 12, 13, 10, and 13.",
+    "The institutional chapel table prints the Neapoli Saint Athanasius and Elika Saint Paisios entries without a separator in one malformed row. They are two named bodies with two locations and two clergy assignments, so they are recorded separately.",
+    "The current roster separately lists seven institutional chapels, two pilgrimage churches, and one military chapel. These are subordinate churches in the official directory and are included with their stated ranks.",
+    "The current monastery overview lists five men's monasteries, three women's monasteries, one metochion, and six reestablished monasteries. All fifteen current bodies are published.",
+    "The Church of Greece's July 2015 official legal publication independently enumerates the metropolis's parishes. The current metropolis roster supplies the publication count and current names."
+  ],
+  "excluded": [
+    {
+      "local": "Αγίας Κυριακής Βαμβακούς",
+      "reason": "The official current monastery overview lists it under dissolved monasteries."
+    },
+    {
+      "local": "Παναγίας Καταφυγιωτίσσης Ανωγείων",
+      "reason": "The official current monastery overview lists it under dissolved monasteries."
+    },
+    {
+      "local": "Αγίου Δημητρίου Αναβρυτής",
+      "reason": "The official current monastery overview lists it under dissolved monasteries."
+    },
+    {
+      "local": "Προφήτου Ηλιού Γερακίου",
+      "reason": "The official current monastery overview lists it under dissolved monasteries."
+    },
+    {
+      "local": "Παναγίας Ζαγούνας Ταϋγέτου",
+      "reason": "The official current monastery overview lists it under dissolved monasteries."
+    }
+  ],
+  "notes": [
+    "Clergy names are not published as directory fields.",
+    "Telephone strings and postal fragments are preserved exactly as the official monastery overview prints them.",
+    "The monastery detail links remain pages of the metropolis rather than body-owned sites, so no separate body-owned website is claimed."
+  ]
+}
