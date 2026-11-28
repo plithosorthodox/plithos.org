@@ -26,8 +26,8 @@
     "Parish": 1
   },
   "contact_summary": {
-    "with_body_site": 32,
-    "with_email": 36,
+    "with_body_site": 31,
+    "with_email": 35,
     "with_phone": 41,
     "with_any_contact": 41
   },
@@ -162,8 +162,8 @@
     {
       "parent": "antiochian-na",
       "current_count": 4,
-      "result": "All four current Antiochian North Carolina bodies are published from the live Archdiocese directory. The Concord and Fuquay-Varina missions are absent from the Assembly comparison.",
-      "sources": ["https://www.antiochian.us/parishes"]
+      "result": "All four current Antiochian North Carolina bodies are published from the current diocesan roster. The Concord and Fuquay-Varina missions are absent from the Assembly comparison.",
+      "sources": ["https://domse.org/domse-parishes/"]
     },
     {
       "parent": "ru-eastern-america-rocor",
@@ -299,6 +299,14 @@
       "sources": [
         "https://www.oca.org/parishes/state/NC",
         "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=34"
+      ]
+    },
+    {
+      "scope": "Sts. Peter and Paul relocation",
+      "result": "The current diocesan roster places Sts. Peter and Paul at 326 East Main Street in Jefferson and publishes the current phone. The former Boone site now displays only a private-site notice, so its old address, phone, email, and site field are not retained.",
+      "sources": [
+        "https://domse.org/domse-parishes/",
+        "https://www.saintspeterandpaulboone.com/"
       ]
     },
     {

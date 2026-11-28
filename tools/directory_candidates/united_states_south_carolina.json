@@ -19,7 +19,7 @@
     "Monastery": 1
   },
   "contact_summary": {
-    "with_body_site": 20,
+    "with_body_site": 21,
     "with_email": 18,
     "with_phone": 21,
     "with_any_contact": 22
@@ -87,9 +87,9 @@
     {
       "parent": "antiochian-na",
       "current_count": 4,
-      "result": "The current Antiochian directory names four South Carolina churches, all of which are published.",
+      "result": "The current Antiochian diocesan roster names four South Carolina churches, all of which are published.",
       "sources": [
-        "https://www.antiochian.us/parishes"
+        "https://domse.org/domse-parishes/"
       ]
     },
     {
@@ -203,11 +203,11 @@
       ]
     },
     {
-      "scope": "Christ the Saviour site",
-      "result": "The current Antiochian directory confirms Christ the Saviour Church. Its older body domain does not answer over HTTPS, so the church is published without a body-site URL and with its current roster phone.",
+      "scope": "Christ the Savior current listing",
+      "result": "The current diocesan roster and answering body-owned site publish the Christ the Savior name, 603 North Fant Street address, and current phone. These replace the older central map listing and its stale phone.",
       "sources": [
-        "https://www.antiochian.us/parishes",
-        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=47"
+        "https://domse.org/domse-parishes/",
+        "https://orthodoxanderson.org/"
       ]
     },
     {
@@ -225,7 +225,7 @@
       "sources": [
         "https://www.oca.org/parishes/state/SC",
         "https://eadiocese.org/churches?ds_state=SC",
-        "https://www.antiochian.us/parishes"
+        "https://domse.org/domse-parishes/"
       ]
     }
   ]
