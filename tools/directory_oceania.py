@@ -14,6 +14,7 @@ from pathlib import Path
 
 import directory_australia
 import directory_new_zealand
+import directory_pacific_islands
 import directory_philippines
 import directory_united_states_ohio
 import directory_united_states_georgia
@@ -65,6 +66,16 @@ def build():
         row_ids.add(row_id)
         countries[parent].add(row["country"])
         payload["rows"].append(row)
+    parent = directory_pacific_islands.PARENT
+    contribution = directory_pacific_islands.build()[parent]
+    payload = payloads[parent]
+    for row in contribution["rows"]:
+        row_id = row.get("id")
+        if not row_id or row_id in row_ids:
+            raise ValueError("duplicate or missing row id: %s" % row_id)
+        row_ids.add(row_id)
+        countries[parent].add(row["country"])
+        payload["rows"].append(row)
     parent = "bulgarian-usa"
     contribution = directory_united_states_ohio.build_all()[parent]
     payload = payloads[parent]
@@ -105,8 +116,8 @@ def build():
             payload["country"] = scope[0]
         else:
             payload["countries"] = scope
-    if len(payloads) != 8 or sum(len(p["rows"]) for p in payloads.values()) != 291:
-        raise ValueError("Oceania must publish 8 parents and 291 rows")
+    if len(payloads) != 8 or sum(len(p["rows"]) for p in payloads.values()) != 297:
+        raise ValueError("Oceania must publish 8 parents and 297 rows")
     return dict(sorted(payloads.items()))
 
 
@@ -173,7 +184,7 @@ def main():
         for error in errors:
             print(error, file=sys.stderr)
         return 1
-    print("Oceania branches: 8 parents, 291 subordinate bodies")
+    print("Oceania branches: 8 parents, 297 subordinate bodies")
     return 0
 
 

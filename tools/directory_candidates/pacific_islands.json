@@ -1,0 +1,96 @@
+{
+  "v": 1,
+  "countries": [
+    "FJ",
+    "TO",
+    "WS"
+  ],
+  "checked": "2026-11-28",
+  "method": "Current official patriarchal and metropolitan rosters controlled publication. Search results were used only to discover leads. A named current church, chapel, or monastery was retained. Territorial responsibility, a mission team, an orphanage, and an unbuilt proposal were not converted into additional worship bodies.",
+  "published_summary": {
+    "by_country": {
+      "FJ": 4,
+      "TO": 2
+    },
+    "by_parent": {
+      "ep-new-zealand": 6
+    },
+    "total": 6,
+    "contact_bodies": 6,
+    "email_bodies": 6,
+    "phone_bodies": 6,
+    "public_email_values": 6,
+    "public_phone_values": 11,
+    "body_owned_sites": 6,
+    "address_bodies": 6
+  },
+  "candidates": [
+    {
+      "candidate_id": "ws-ep-mission-team",
+      "country": "WS",
+      "name": "Orthodox mission team in Samoa",
+      "status": "audited - no exact current separately named worship body",
+      "reason": "The Ecumenical Patriarchate places Samoa within the Holy Metropolis of New Zealand and names a mission team there. Its current churches and monasteries roster names bodies in Fiji and Tonga but no separately named parish, mission station, chapel, monastery, or recurring worship community in Samoa. Territorial responsibility and a mission team are not a body row.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-neas-zilandias/",
+        "https://imnz.nz/"
+      ]
+    },
+    {
+      "candidate_id": "to-ep-saint-george-building-status",
+      "country": "TO",
+      "name": "Saint George Church in Tonga",
+      "status": "published - current metropolitan roster now lists the church",
+      "reason": "The patriarchal roster describes Saint George as under construction, while the current Holy Metropolis site lists it among the churches of Tonga and gives it a dedicated page. The current competent roster controls publication.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-neas-zilandias/",
+        "https://imnz.nz/",
+        "https://imnz.nz/church-of-saint-george/"
+      ]
+    },
+    {
+      "candidate_id": "fj-ep-dormition-duplicate-listing",
+      "country": "FJ",
+      "name": "Dormition church and monastery listings in Saweni",
+      "status": "published once as a monastery",
+      "reason": "The current Holy Metropolis navigation links its church and monastery labels to the same Dormition page. The patriarchal roster identifies the institution as a women's monastery. It is one organization and is not duplicated as a separate parish.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-neas-zilandias/",
+        "https://imnz.nz/",
+        "https://imnz.nz/church-of-the-dormition-of-the-theotokos-fj/"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "countries": [
+        "FJ"
+      ],
+      "name": "Saint Tabitha Orphanage in Saweni",
+      "status": "excluded - charitable institution, not a worship body",
+      "reason": "The patriarchal roster lists the orphanage under mission and charitable work, not among churches, chapels, or monasteries. It is not converted into a directory body.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-neas-zilandias/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Holy Metropolis of New Zealand",
+      "result": "The current official rosters establish four Fiji bodies and two Tonga bodies. Samoa is territorial scope with a mission team but no exact named current worship body.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-neas-zilandias/",
+        "https://imnz.nz/"
+      ]
+    },
+    {
+      "jurisdiction": "Other canonical Oceania and diaspora jurisdictions",
+      "result": "Current official Australia and New Zealand parish rosters of the Antiochian, Serbian, Romanian, Macedonian, and Russian Orthodox Church Outside Russia jurisdictions were checked for exact current Fiji, Tonga, and Samoa bodies. None was established beyond the six Holy Metropolis bodies published here.",
+      "sources": [
+        "https://www.antiochian.org.au/portfolio_category/new-zealand/",
+        "https://soc.org.au/state/nz/",
+        "https://roeanz.com.au/eparhia/noua-zeelanda"
+      ]
+    }
+  ]
+}
