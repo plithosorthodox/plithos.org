@@ -15,6 +15,7 @@ import sys
 from pathlib import Path
 
 import directory_australia
+import directory_arabian_peninsula
 import directory_belgium
 import directory_botswana
 import directory_bulgaria
@@ -166,10 +167,16 @@ ROWS["romania"].extend(directory_turkey.build()["romania"]["rows"])
 ROWS["romania"].extend(
     directory_ukraine_country.build()["romania"]["rows"]
 )
+ROWS["romania"].extend(
+    directory_arabian_peninsula.build()["romania"]["rows"]
+)
 ROWS["serbia"].extend(directory_botswana.DIRECT_SERBIA_ROWS)
 ROWS["serbia"].extend(directory_south_africa.build()["serbia"]["rows"])
 ROWS["serbia"].extend(
     directory_central_america_south.build()["serbia"]["rows"]
+)
+ROWS["serbia"].extend(
+    directory_arabian_peninsula.build()["serbia"]["rows"]
 )
 
 
@@ -227,10 +234,10 @@ def build():
         }
     if len(payloads["russia"]["rows"]) != 87:
         raise ValueError("the direct Russia branch must have 87 rows")
-    if len(payloads["romania"]["rows"]) != 15:
-        raise ValueError("the direct Romania branch must have 15 rows")
-    if len(payloads["serbia"]["rows"]) != 6:
-        raise ValueError("the direct Serbia branch must have 6 rows")
+    if len(payloads["romania"]["rows"]) != 16:
+        raise ValueError("the direct Romania branch must have 16 rows")
+    if len(payloads["serbia"]["rows"]) != 7:
+        raise ValueError("the direct Serbia branch must have 7 rows")
     return payloads
 
 
