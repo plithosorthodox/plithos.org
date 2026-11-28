@@ -1,0 +1,2997 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "IL",
+  "checked": "2026-11-28",
+  "rows_by_parent": {
+    "oca-midwest": [
+      {
+        "id": "us-il-oca-bloomington-normal-holy-apostles",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Apostles Church",
+        "local": "Holy Apostles Church",
+        "dedication": "Holy Apostles",
+        "seat": "Bloomington-Normal",
+        "address": [
+          "18884 US Highway 150, Bloomington, IL 61705"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-bloham",
+          "https://holyapostlesbn.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://holyapostlesbn.org/",
+        "emails": [
+          "holyapostlesorthodox@frontier.com",
+          "fatherdavid@frontier.com"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-bloham",
+          "https://holyapostlesbn.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-oca-burr-ridge-saints-peter-paul",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "SS. Peter and Paul Church",
+        "local": "SS. Peter and Paul Church",
+        "dedication": "SS. Peter and Paul",
+        "seat": "Burr Ridge",
+        "address": [
+          "6980 County Line Rd, Burr Ridge, IL 60527"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-chispp",
+          "https://orthodoxsspp.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://orthodoxsspp.org/",
+        "emails": [
+          "frdanielgreeson@gmail.com",
+          "frherman@orthodoxsspp.org"
+        ],
+        "phones": [
+          "865-466-7897"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-chispp",
+          "https://orthodoxsspp.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-oca-chicago-christ-savior",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Christ the Savior Church",
+        "local": "Christ the Savior Church",
+        "dedication": "Christ the Savior",
+        "seat": "Chicago",
+        "address": [
+          "927 N La Salle Dr, Chicago, IL 60610"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-chicts",
+          "https://xcthesavior.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://xcthesavior.org/",
+        "emails": [
+          "xcthesavior@gmail.com"
+        ],
+        "phones": [
+          "312-884-9718"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-chicts",
+          "https://xcthesavior.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-oca-chicago-holy-trinity",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Holy Trinity Cathedral",
+        "local": "Holy Trinity Cathedral",
+        "dedication": "Holy Trinity",
+        "seat": "Chicago",
+        "address": [
+          "1121 N Leavitt St, Chicago, IL 60622-3502"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-chihtk",
+          "https://holytrinitycathedral.net/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://holytrinitycathedral.net/",
+        "emails": [
+          "ajkoranda@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-chihtk",
+          "https://holytrinitycathedral.net/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-oca-chicago-saint-george",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. George Cathedral",
+        "local": "St. George Cathedral",
+        "dedication": "St. George",
+        "seat": "Chicago",
+        "address": [
+          "917 N Wood St, Chicago, IL 60622-5005"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-chisgk",
+          "https://www.saintgeorgecathedral.net/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.saintgeorgecathedral.net/",
+        "emails": [
+          "priest.nikolai.chicago@gmail.com"
+        ],
+        "phones": [
+          "312-835-9938"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-chisgk",
+          "https://www.saintgeorgecathedral.net/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-oca-chicago-hyde-park-saint-makarios",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Makarios Mission",
+        "local": "St. Makarios Mission",
+        "dedication": "St. Makarios",
+        "seat": "Chicago",
+        "address": [
+          "1448 E 53rd St, Chicago, IL 60615"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-hypocx",
+          "https://saintmakarios.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://saintmakarios.org/",
+        "emails": [
+          "pmaikkula@gmail.com"
+        ],
+        "phones": [
+          "561-352-9680"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-hypocx",
+          "https://saintmakarios.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-oca-joliet-saint-nicholas",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "dedication": "St. Nicholas",
+        "seat": "Joliet",
+        "address": [
+          "1000 Barber Ln, Joliet, IL 60435"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-jolsnc",
+          "https://www.stnicholasjoliet.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stnicholasjoliet.org/",
+        "emails": [
+          "stnicholaschurchjoliet@gmail.com",
+          "mykolabodnarchuk@gmail.com",
+          "pjannakos@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-jolsnc",
+          "https://www.stnicholasjoliet.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-oca-madison-nativity-virgin-mary",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Nativity of the Virgin Mary Church",
+        "local": "Nativity of the Virgin Mary Church",
+        "dedication": "Nativity of the Virgin Mary",
+        "seat": "Madison",
+        "address": [
+          "416 Ewing Ave, Madison, IL 62060-1456"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-msnnvm",
+          "https://www.nativityofthevirgin.com/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.nativityofthevirgin.com/",
+        "emails": [
+          "rector@nativityofthevirgin.com"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-msnnvm",
+          "https://www.nativityofthevirgin.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-oca-mchenry-saint-nicholas-myra",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas of Myra Church",
+        "local": "St. Nicholas of Myra Church",
+        "dedication": "St. Nicholas of Myra",
+        "seat": "McHenry",
+        "address": [
+          "3706 W Saint Paul Ave, McHenry, IL 60050-6108"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-mchsnc",
+          "https://www.saint-nicholas-orthodox.com/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.saint-nicholas-orthodox.com/",
+        "emails": [
+          "fr.vladymyr.k@gmail.com"
+        ],
+        "phones": [
+          "224-281-1306"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-mchsnc",
+          "https://www.saint-nicholas-orthodox.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-oca-new-lenox-saint-john-chicago",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "St. John of Chicago Chapel",
+        "local": "St. John of Chicago Chapel",
+        "dedication": "St. John of Chicago",
+        "seat": "New Lenox",
+        "address": [
+          "112 Church St, New Lenox, IL 60451-1829"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-nlxslk",
+          "https://saintjohnofchicago.com/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://saintjohnofchicago.com/",
+        "emails": [
+          "oandrey@aol.com",
+          "ronsmith@interaccess.com"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-nlxslk",
+          "https://saintjohnofchicago.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-oca-palatine-holy-resurrection",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Resurrection Church",
+        "local": "Holy Resurrection Church",
+        "dedication": "Holy Resurrection",
+        "seat": "Palatine",
+        "address": [
+          "1449 N Quentin Rd, Palatine, IL 60067"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-palhrc",
+          "https://holyresurrectionpalatine.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://holyresurrectionpalatine.org/",
+        "emails": [
+          "frnicholas.denysenko@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-palhrc",
+          "https://holyresurrectionpalatine.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-oca-palos-hills-saint-luke",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Luke the Evangelist Church",
+        "local": "St. Luke the Evangelist Church",
+        "dedication": "St. Luke the Evangelist",
+        "seat": "Palos Hills",
+        "address": [
+          "9300 W 107th St, Palos Hills, IL 60465"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-oklsle",
+          "https://www.stlukeorthodox.com/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stlukeorthodox.com/",
+        "emails": [
+          "pjannakos@gmail.com",
+          "michellejannakos@gmail.com",
+          "steazeke@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-oklsle",
+          "https://www.stlukeorthodox.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-oca-quincy-saint-raphael",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Raphael of Brooklyn Mission",
+        "local": "St. Raphael of Brooklyn Mission",
+        "dedication": "St. Raphael of Brooklyn",
+        "seat": "Quincy",
+        "address": [
+          "1664 Vermont St, Quincy, IL 62301"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-quisrb",
+          "https://www.orthodoxquincy.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.orthodoxquincy.org/",
+        "emails": [
+          "saintraphaelorthodox@gmail.com",
+          "tsawchak33@gmail.com",
+          "frnickfin@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-quisrb",
+          "https://www.orthodoxquincy.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-oca-royalton-protection-holy-virgin",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Protection of the Holy Virgin Mary Church",
+        "local": "Protection of the Holy Virgin Mary Church",
+        "dedication": "Protection of the Holy Virgin Mary",
+        "seat": "Royalton",
+        "address": [
+          "112 N Fairdale Ave, Royalton, IL 62983"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-royphv",
+          "https://www.phvm.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.phvm.org/",
+        "emails": [
+          "tsawchak33@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-royphv",
+          "https://www.phvm.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-oca-summit-argo-saint-panteleimon",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "St. Panteleimon Chapel",
+        "local": "St. Panteleimon Chapel",
+        "dedication": "St. Panteleimon",
+        "seat": "Summit Argo",
+        "address": [
+          "7549 W 61st Pl, Summit Argo, IL 60501-1617"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-sumspc",
+          "https://www.saintpanteleimon.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.saintpanteleimon.org/",
+        "emails": [
+          "fresteban@saintpanteleimon.org"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-sumspc",
+          "https://www.saintpanteleimon.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-oca-wheaton-saint-joseph",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Joseph Church",
+        "local": "St. Joseph Church",
+        "dedication": "St. Joseph",
+        "seat": "Wheaton",
+        "address": [
+          "412 Crescent St, Wheaton, IL 60187-5507"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-aursjc",
+          "https://www.stjosephchurchwheaton.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stjosephchurchwheaton.org/",
+        "emails": [
+          "jsegvich@gmail.com"
+        ],
+        "phones": [
+          "312-519-6657"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-aursjc",
+          "https://www.stjosephchurchwheaton.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-oca-buckner-nativity-virgin-mary",
+        "parent": "oca-midwest",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Nativity of the Virgin Mary Chapel",
+        "local": "Nativity of the Virgin Mary Chapel",
+        "dedication": "Nativity of the Virgin Mary",
+        "seat": "Buckner",
+        "address": [
+          "S McDyby St, Buckner, IL 62819"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-bucnvc"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "tsawchak33@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-mw-bucnvc"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "oca-romanian": [
+      {
+        "id": "us-il-oca-aurora-saint-athanasius",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Athanasius the Great Church",
+        "local": "St. Athanasius the Great Church",
+        "dedication": "St. Athanasius the Great",
+        "seat": "Aurora",
+        "address": [
+          "3003 N Eola Rd, Aurora, IL 60502-8939"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-ro-npvsag",
+          "https://www.stathanasiuschurch.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stathanasiuschurch.org/",
+        "emails": [
+          "naperville.mission@gmail.com",
+          "danielteodorpop@yahoo.com"
+        ],
+        "phones": [
+          "872-985-3798"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-ro-npvsag",
+          "https://www.stathanasiuschurch.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-oca-chicago-holy-nativity-lord",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Nativity of the Lord Church",
+        "local": "Holy Nativity of the Lord Church",
+        "dedication": "Holy Nativity of the Lord",
+        "seat": "Chicago",
+        "address": [
+          "5825 N Mozart St, Chicago, IL 60659"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-ro-chichn"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr.jnemes@yahoo.com"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-ro-chichn"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-oca-chicago-falling-asleep-ever-virgin",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Falling Asleep of the Ever-Virgin Mary Church",
+        "local": "Falling Asleep of the Ever-Virgin Mary Church",
+        "dedication": "Falling Asleep of the Ever-Virgin Mary",
+        "seat": "Chicago",
+        "address": [
+          "4225 N Central Ave, Chicago, IL 60634-1800"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-ro-chifav"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "cipurs@yahoo.com"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-ro-chifav"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "oca-bulgarian": [
+      {
+        "id": "us-il-oca-granite-city-saints-cyril-methody",
+        "parent": "oca-bulgarian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "SS. Cyril and Methody Church",
+        "local": "SS. Cyril and Methody Church",
+        "dedication": "SS. Cyril and Methody",
+        "seat": "Granite City",
+        "address": [
+          "4770 Maryville Rd, Granite City, IL 62040"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-bu-grcscm",
+          "https://www.cyril-methody.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.cyril-methody.org/",
+        "emails": [
+          "arkady@bdoca.org",
+          "dimitri1976@hotmail.com"
+        ],
+        "phones": [
+          "419-662-3922"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-bu-grcscm",
+          "https://www.cyril-methody.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-oca-hanover-athonite-saints",
+        "parent": "oca-bulgarian",
+        "kind": "monastery",
+        "rank": "Hermitage",
+        "name": "Athonite Saints Hermitage",
+        "local": "Athonite Saints Hermitage",
+        "dedication": "Athonite Saints",
+        "seat": "Hanover",
+        "address": [
+          "9624 S Lost Horizon Rd, Hanover, IL 61041"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-bu-hanash",
+          "https://www.athonitesaints.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.athonitesaints.org/",
+        "emails": [
+          "info@athonitesaints.org"
+        ],
+        "phones": [
+          "312-522-3487"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/state/IL",
+          "https://www.oca.org/parishes/oca-bu-hanash",
+          "https://www.athonitesaints.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ep-chicago": [
+      {
+        "id": "us-il-goarch-joliet-all-saints",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "All Saints Greek Orthodox Church",
+        "local": "All Saints Greek Orthodox Church",
+        "dedication": "All Saints",
+        "seat": "Joliet",
+        "address": [
+          "102 N Broadway St, Joliet, IL 60435"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.allsaintsjoliet.com/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.allsaintsjoliet.com/",
+        "emails": [
+          "tasso.theo@gmail.com"
+        ],
+        "phones": [
+          "815-722-1727"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.allsaintsjoliet.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-peoria-all-saints",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "All Saints Greek Orthodox Church",
+        "local": "All Saints Greek Orthodox Church",
+        "dedication": "All Saints",
+        "seat": "Peoria",
+        "address": [
+          "1812 N Prospect Rd, Peoria, IL 61603"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://allsaintspeoria.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://allsaintspeoria.org/",
+        "emails": [
+          "frtrauch@gmail.com"
+        ],
+        "phones": [
+          "309-682-5824"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://allsaintspeoria.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-kankakee-annunciation",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Annunciation Greek Orthodox Church",
+        "local": "Annunciation Greek Orthodox Church",
+        "dedication": "Annunciation",
+        "seat": "Kankakee",
+        "address": [
+          "296 N Washington Ave, Kankakee, IL 60901"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "nickgreanias@yahoo.com"
+        ],
+        "phones": [
+          "815-933-5482"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-decatur-annunciation",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Annunciation Greek Orthodox Church",
+        "local": "Annunciation Greek Orthodox Church",
+        "dedication": "Annunciation",
+        "seat": "Decatur",
+        "address": [
+          "570 N Union St, Decatur, IL 62522"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.annunciationdecatur.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.annunciationdecatur.org/",
+        "emails": [
+          "eynon1@earthlink.net"
+        ],
+        "phones": [
+          "217-429-7023"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.annunciationdecatur.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-chicago-annunciation",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Annunciation Greek Orthodox Cathedral",
+        "local": "Annunciation Greek Orthodox Cathedral",
+        "dedication": "Annunciation",
+        "seat": "Chicago",
+        "address": [
+          "1017 N La Salle Dr, Chicago, IL 60610"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://annunciationcathedralchicago.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://annunciationcathedralchicago.org/",
+        "emails": [
+          "frstamati@gmail.com"
+        ],
+        "phones": [
+          "312-664-5485"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://annunciationcathedralchicago.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-lincolnshire-ascension",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Ascension of Our Lord Greek Orthodox Church",
+        "local": "Ascension of Our Lord Greek Orthodox Church",
+        "dedication": "Ascension of Our Lord",
+        "seat": "Lincolnshire",
+        "address": [
+          "1207 Riverwoods Rd, Lincolnshire, IL 60069"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.ascensiongoc.com/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.ascensiongoc.com/",
+        "emails": [
+          "frsotirios@ascensiongoc.com"
+        ],
+        "phones": [
+          "847-482-1200"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.ascensiongoc.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-homer-glen-assumption",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Assumption Greek Orthodox Church",
+        "local": "Assumption Greek Orthodox Church",
+        "dedication": "Assumption",
+        "seat": "Homer Glen",
+        "address": [
+          "15625 S Bell Rd, Homer Glen, IL 60491"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://assumptionorthodoxchurch.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://assumptionorthodoxchurch.org/",
+        "emails": [
+          "office@assumptionorthodoxchurch.org"
+        ],
+        "phones": [
+          "708-645-0652"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://assumptionorthodoxchurch.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-hegewisch-assumption",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Assumption Greek Orthodox Church",
+        "local": "Assumption Greek Orthodox Church",
+        "dedication": "Assumption",
+        "seat": "Hegewisch",
+        "address": [
+          "13631 S Brainard Ave, Chicago, IL 60633"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "assumptionhegchi@gmail.com"
+        ],
+        "phones": [
+          "773-646-2999"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-chicago-assumption",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Assumption Greek Orthodox Church",
+        "local": "Assumption Greek Orthodox Church",
+        "dedication": "Assumption",
+        "seat": "Chicago",
+        "address": [
+          "601 S Central Ave, Chicago, IL 60644"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.assumptionchicago.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.assumptionchicago.org/",
+        "emails": [
+          "fatherapostolos@assumptionchicago.org"
+        ],
+        "phones": [
+          "773-626-3114"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.assumptionchicago.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-east-moline-assumption",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Assumption Greek Orthodox Church",
+        "local": "Assumption Greek Orthodox Church",
+        "dedication": "Assumption",
+        "seat": "East Moline",
+        "address": [
+          "4900 Kennedy Dr, East Moline, IL 61244"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.assumptionem.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.assumptionem.org/",
+        "emails": [
+          "fr.panayiotis@assumptionem.org"
+        ],
+        "phones": [
+          "309-792-2912"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.assumptionem.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-westchester-holy-apostles",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Apostles Greek Orthodox Church",
+        "local": "Holy Apostles Greek Orthodox Church",
+        "dedication": "Holy Apostles",
+        "seat": "Westchester",
+        "address": [
+          "2501 S Wolf Rd, Westchester, IL 60154"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://holyapostleschurch.com/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://holyapostleschurch.com/",
+        "emails": [
+          "fathergd@gmail.com"
+        ],
+        "phones": [
+          "708-562-2744"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://holyapostleschurch.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-justice-holy-cross",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Cross Greek Orthodox Church",
+        "local": "Holy Cross Greek Orthodox Church",
+        "dedication": "Holy Cross",
+        "seat": "Justice",
+        "address": [
+          "7560 S Archer Rd, Justice, IL 60458"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://holycrosschurchjustice.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://holycrosschurchjustice.org/",
+        "emails": [
+          "jkalomas@gmail.com"
+        ],
+        "phones": [
+          "708-594-2040"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://holycrosschurchjustice.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-niles-holy-taxiarhai-saint-haralambos",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Taxiarhai and Saint Haralambos Greek Orthodox Church",
+        "local": "Holy Taxiarhai and Saint Haralambos Greek Orthodox Church",
+        "dedication": "Holy Taxiarhai and Saint Haralambos",
+        "seat": "Niles",
+        "address": [
+          "7373 N Caldwell Ave, Niles, IL 60714"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://saintharalambosgoc.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://saintharalambosgoc.org/",
+        "emails": [
+          "Fr.Tilemahos@saintharalambosgoc.org"
+        ],
+        "phones": [
+          "847-647-8880"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://saintharalambosgoc.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-schiller-park-holy-trinity",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Greek Orthodox Church",
+        "local": "Holy Trinity Greek Orthodox Church",
+        "dedication": "Holy Trinity",
+        "seat": "Schiller Park",
+        "address": [
+          "10050 Ivanhoe Ave, Schiller Park, IL 60176"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.holytrinitychicago.com/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.holytrinitychicago.com/",
+        "emails": [
+          "frtuda.holytrinity@gmail.com"
+        ],
+        "phones": [
+          "773-622-5979"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.holytrinitychicago.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-chicago-saint-andrew",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Andrew Greek Orthodox Church",
+        "local": "St. Andrew Greek Orthodox Church",
+        "dedication": "St. Andrew",
+        "seat": "Chicago",
+        "address": [
+          "5649 N Sheridan Rd, Chicago, IL 60660"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.standreworthodox.church/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.standreworthodox.church/",
+        "emails": [
+          "frk@standreworthodox.org"
+        ],
+        "phones": [
+          "773-334-4515"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.standreworthodox.church/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-springfield-saint-anthony",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Anthony Greek Orthodox Church",
+        "local": "St. Anthony Greek Orthodox Church",
+        "dedication": "St. Anthony",
+        "seat": "Springfield",
+        "address": [
+          "1600 S Glenwood Ave, Springfield, IL 62704"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "geopyle@aol.com"
+        ],
+        "phones": [
+          "217-522-7010"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-aurora-saint-athanasios",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Athanasios Greek Orthodox Church",
+        "local": "St. Athanasios Greek Orthodox Church",
+        "dedication": "St. Athanasios",
+        "seat": "Aurora",
+        "address": [
+          "1855 E 5th Ave, Aurora, IL 60504"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.saintathanasios.com/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.saintathanasios.com/",
+        "emails": [
+          "frp@saintathanasios.com"
+        ],
+        "phones": [
+          "630-851-6106"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.saintathanasios.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-chicago-saint-basil",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Basil Greek Orthodox Church",
+        "local": "St. Basil Greek Orthodox Church",
+        "dedication": "St. Basil",
+        "seat": "Chicago",
+        "address": [
+          "733 S Ashland Ave, Chicago, IL 60607"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.stbasilchicago.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stbasilchicago.org/",
+        "emails": [
+          "office@stbasilchicago.org"
+        ],
+        "phones": [
+          "312-243-3738"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.stbasilchicago.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-libertyville-saint-demetrios",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Demetrios Greek Orthodox Church",
+        "local": "St. Demetrios Greek Orthodox Church",
+        "dedication": "St. Demetrios",
+        "seat": "Libertyville",
+        "address": [
+          "1400 N O'Plaine Rd, Libertyville, IL 60048"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.saintdemetrioslibertyville.com/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.saintdemetrioslibertyville.com/",
+        "emails": [
+          "fralatzakis@gmail.com"
+        ],
+        "phones": [
+          "224-513-5530"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.saintdemetrioslibertyville.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-elmhurst-saint-demetrios",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Demetrios Greek Orthodox Church",
+        "local": "St. Demetrios Greek Orthodox Church",
+        "dedication": "St. Demetrios",
+        "seat": "Elmhurst",
+        "address": [
+          "893 Church Rd, Elmhurst, IL 60126"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.saintdemetrioselmhurst.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.saintdemetrioselmhurst.org/",
+        "emails": [
+          "frstamati@gmail.com"
+        ],
+        "phones": [
+          "630-834-7010"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.saintdemetrioselmhurst.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-chicago-saint-demetrios",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Demetrios Greek Orthodox Church",
+        "local": "St. Demetrios Greek Orthodox Church",
+        "dedication": "St. Demetrios",
+        "seat": "Chicago",
+        "address": [
+          "2727 W Winona St, Chicago, IL 60625"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.stdemetrioschicago.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stdemetrioschicago.org/",
+        "emails": [
+          "papandreasgeorganas@gmail.com"
+        ],
+        "phones": [
+          "773-561-5992"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.stdemetrioschicago.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-dekalb-saint-george",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Greek Orthodox Church",
+        "local": "St. George Greek Orthodox Church",
+        "dedication": "St. George",
+        "seat": "DeKalb",
+        "address": [
+          "320 S Second St, DeKalb, IL 60115"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "Barjonah1958@gmail.com"
+        ],
+        "phones": [
+          "815-758-5731"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-chicago-saint-george",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Greek Orthodox Church",
+        "local": "St. George Greek Orthodox Church",
+        "dedication": "St. George",
+        "seat": "Chicago",
+        "address": [
+          "2701 N Sheffield Ave, Chicago, IL 60614"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.stgeorgechicago.net/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stgeorgechicago.net/",
+        "emails": [
+          "frchrysanthos@gmail.com"
+        ],
+        "phones": [
+          "773-525-1793"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.stgeorgechicago.net/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-rock-island-saint-george",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Greek Orthodox Church",
+        "local": "St. George Greek Orthodox Church",
+        "dedication": "St. George",
+        "seat": "Rock Island",
+        "address": [
+          "2930 31st Ave, Rock Island, IL 61201"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frmike99@aol.com"
+        ],
+        "phones": [
+          "309-786-8163"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-des-plaines-saint-john-baptist",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Baptist Greek Orthodox Church",
+        "local": "St. John the Baptist Greek Orthodox Church",
+        "dedication": "St. John the Baptist",
+        "seat": "Des Plaines",
+        "address": [
+          "2350 Dempster St, Des Plaines, IL 60016"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.stjohnthebaptistgoc.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stjohnthebaptistgoc.org/",
+        "emails": [
+          "frjohnr@stjohnthebaptistgoc.org"
+        ],
+        "phones": [
+          "847-827-5519"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.stjohnthebaptistgoc.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-palatine-saint-nectarios",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nectarios Greek Orthodox Church",
+        "local": "St. Nectarios Greek Orthodox Church",
+        "dedication": "St. Nectarios",
+        "seat": "Palatine",
+        "address": [
+          "133 S Roselle Rd, Palatine, IL 60067"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://stnectariosgoc.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://stnectariosgoc.org/",
+        "emails": [
+          "frchrisrmihalopoulos@gmail.com"
+        ],
+        "phones": [
+          "847-358-5170"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://stnectariosgoc.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-oak-lawn-saint-nicholas",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Greek Orthodox Church",
+        "local": "St. Nicholas Greek Orthodox Church",
+        "dedication": "St. Nicholas",
+        "seat": "Oak Lawn",
+        "address": [
+          "10301 S Kolmar Ave, Oak Lawn, IL 60453"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://stnicholasil.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://stnicholasil.org/",
+        "emails": [
+          "frluke@chicago.goarch.org"
+        ],
+        "phones": [
+          "708-636-5460"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://stnicholasil.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-elgin-saint-sophia",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Sophia Greek Orthodox Church",
+        "local": "St. Sophia Greek Orthodox Church",
+        "dedication": "St. Sophia",
+        "seat": "Elgin",
+        "address": [
+          "525 Church Rd, Elgin, IL 60123"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.st-sophia.com/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.st-sophia.com/",
+        "emails": [
+          "fragk@aol.com"
+        ],
+        "phones": [
+          "847-888-2822"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.st-sophia.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-palos-heights-saint-spyridon",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Spyridon Greek Orthodox Church",
+        "local": "St. Spyridon Greek Orthodox Church",
+        "dedication": "St. Spyridon",
+        "seat": "Palos Heights",
+        "address": [
+          "12307 S Ridgeland Ave, Palos Heights, IL 60463"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://saint-spyridon.net/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://saint-spyridon.net/",
+        "emails": [
+          "office@saint-spyridon.net"
+        ],
+        "phones": [
+          "708-385-2311"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://saint-spyridon.net/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-palos-hills-saints-constantine-helen",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saints Constantine and Helen Greek Orthodox Church",
+        "local": "Saints Constantine and Helen Greek Orthodox Church",
+        "dedication": "Saints Constantine and Helen",
+        "seat": "Palos Hills",
+        "address": [
+          "11025 S Roberts Rd, Palos Hills, IL 60465"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.stconstantinehelen.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stconstantinehelen.org/",
+        "emails": [
+          "cpavro@aol.com"
+        ],
+        "phones": [
+          "708-974-3400"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.stconstantinehelen.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-rockford-saints-constantine-helen",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saints Constantine and Helen Greek Orthodox Church",
+        "local": "Saints Constantine and Helen Greek Orthodox Church",
+        "dedication": "Saints Constantine and Helen",
+        "seat": "Rockford",
+        "address": [
+          "108 N Fifth St, Rockford, IL 61107"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.constantineandhelen.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.constantineandhelen.org/",
+        "emails": [
+          "athanasiosthepriest@gmail.com"
+        ],
+        "phones": [
+          "815-963-8625"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.constantineandhelen.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-swansea-saints-constantine-helen",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saints Constantine and Helen Greek Orthodox Church",
+        "local": "Saints Constantine and Helen Greek Orthodox Church",
+        "dedication": "Saints Constantine and Helen",
+        "seat": "Swansea",
+        "address": [
+          "405 Huntwood Rd, Swansea, IL 62226"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.ssconstantinehelen.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.ssconstantinehelen.org/",
+        "emails": [
+          "papaachilles@gmail.com"
+        ],
+        "phones": [
+          "618-277-0330"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.ssconstantinehelen.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-glenview-saints-peter-paul",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saints Peter and Paul Greek Orthodox Church",
+        "local": "Saints Peter and Paul Greek Orthodox Church",
+        "dedication": "Saints Peter and Paul",
+        "seat": "Glenview",
+        "address": [
+          "1401 Wagner Rd, Glenview, IL 60025"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://ssppglenview.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://ssppglenview.org/",
+        "emails": [
+          "frrick@ssppglenview.org"
+        ],
+        "phones": [
+          "847-729-2235"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://ssppglenview.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-champaign-three-hierarchs",
+        "parent": "ep-chicago",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Three Hierarchs Greek Orthodox Church",
+        "local": "Three Hierarchs Greek Orthodox Church",
+        "dedication": "Three Hierarchs",
+        "seat": "Champaign",
+        "address": [
+          "2010 Three Hierarchs Ct, Champaign, IL 61820"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.threehierarchs.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.threehierarchs.org/",
+        "emails": [
+          "champaignpriest@aol.com"
+        ],
+        "phones": [
+          "217-352-3452"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://www.threehierarchs.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-goarch-harvard-holy-transfiguration",
+        "parent": "ep-chicago",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Holy Transfiguration Monastery",
+        "local": "Holy Transfiguration Monastery",
+        "dedication": "Holy Transfiguration",
+        "seat": "Harvard",
+        "address": [
+          "17906 State Route 173, Harvard, IL 60033"
+        ],
+        "country": "US",
+        "sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/monasteries",
+          "https://holytransfigurationmonastery.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://holytransfigurationmonastery.org/",
+        "phones": [
+          "815-943-3588"
+        ],
+        "contact_sources": [
+          "https://chicago.goarch.org/parishes/",
+          "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/monasteries",
+          "https://holytransfigurationmonastery.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "antiochian-na": [
+      {
+        "id": "us-il-antiochian-chicago-all-saints",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "All Saints Orthodox Church",
+        "local": "All Saints Orthodox Church",
+        "dedication": "All Saints",
+        "seat": "Chicago",
+        "address": [
+          "4129 W Newport Ave, Chicago, IL 60641"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.allsaintsorthodox.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.allsaintsorthodox.org/",
+        "emails": [
+          "phrii@touchstonemag.com"
+        ],
+        "phones": [
+          "773-777-0749"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.allsaintsorthodox.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-antiochian-palos-heights-saint-mary",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Mary Orthodox Church",
+        "local": "St. Mary Orthodox Church",
+        "dedication": "St. Mary",
+        "seat": "Palos Heights",
+        "address": [
+          "6330 W 127th St, Palos Heights, IL 60463"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stmaryoc.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stmaryoc.org/",
+        "emails": [
+          "office@stmaryoc.org"
+        ],
+        "phones": [
+          "708-239-0004"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stmaryoc.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-antiochian-cicero-saint-george",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Antiochian Orthodox Church",
+        "local": "St. George Antiochian Orthodox Church",
+        "dedication": "St. George",
+        "seat": "Cicero",
+        "address": [
+          "1220 S 60th Ct, Cicero, IL 60804"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stgeorgechi.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stgeorgechi.org/",
+        "emails": [
+          "office@stgeorgechi.org"
+        ],
+        "phones": [
+          "708-656-2927"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stgeorgechi.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-antiochian-warrenville-holy-transfiguration",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Transfiguration Orthodox Church",
+        "local": "Holy Transfiguration Orthodox Church",
+        "dedication": "Holy Transfiguration",
+        "seat": "Warrenville",
+        "address": [
+          "28W770 Warrenville Rd, Warrenville, IL 60555"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.htaoc.com/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.htaoc.com/",
+        "emails": [
+          "ellsworthwc@gmail.com"
+        ],
+        "phones": [
+          "630-836-1319"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.htaoc.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-antiochian-urbana-saint-nicholas",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Orthodox Church",
+        "local": "St. Nicholas Orthodox Church",
+        "dedication": "St. Nicholas",
+        "seat": "Urbana",
+        "address": [
+          "1807 N Federal Dr, Urbana, IL 61801"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stnicholasurbana.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stnicholasurbana.org/",
+        "emails": [
+          "vrevjames@gmail.com"
+        ],
+        "phones": [
+          "217-840-8543"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stnicholasurbana.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-antiochian-spring-valley-saint-george",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Orthodox Church",
+        "local": "St. George Orthodox Church",
+        "dedication": "St. George",
+        "seat": "Spring Valley",
+        "address": [
+          "211 E Minnesota St, Spring Valley, IL 61362"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://springvalleyorthodox.com/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://springvalleyorthodox.com/",
+        "emails": [
+          "frandrew@stgeorgeorthodox.org",
+          "springvalleyorthodox@gmail.com"
+        ],
+        "phones": [
+          "815-664-4540"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://springvalleyorthodox.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-antiochian-peoria-saint-elias",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Elias Orthodox Church",
+        "local": "St. Elias Orthodox Church",
+        "dedication": "St. Elias",
+        "seat": "Peoria",
+        "address": [
+          "2515 N Sheridan Rd, Peoria, IL 61604"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "habibaghantous@yahoo.com"
+        ],
+        "phones": [
+          "309-453-2186"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-antiochian-carbondale-saint-john-damascus",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. John of Damascus Orthodox Mission",
+        "local": "St. John of Damascus Orthodox Mission",
+        "dedication": "St. John of Damascus",
+        "seat": "Carbondale",
+        "address": [
+          "419 S Giant City Rd, Carbondale, IL 62901"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://orthodoxsouthernillinois.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://orthodoxsouthernillinois.org/",
+        "phones": [
+          "314-440-8924"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://orthodoxsouthernillinois.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "acrod": [
+      {
+        "id": "us-il-acrod-chicago-saint-george-belarusian",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Belarusian Orthodox Church",
+        "local": "St. George Belarusian Orthodox Church",
+        "dedication": "St. George",
+        "seat": "Chicago",
+        "address": [
+          "1500 N Maplewood Ave, Chicago, IL 60622"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=IL&deanery=-1&searchType=parish",
+          "https://www.acrod.org/directories/parishview?parish=0083"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "773-276-4678"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=IL&deanery=-1&searchType=parish",
+          "https://www.acrod.org/directories/parishview?parish=0083"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-acrod-niles-saint-michael",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Michael's Church",
+        "local": "St. Michael's Church",
+        "dedication": "St. Michael",
+        "seat": "Niles",
+        "address": [
+          "7313 Waukegan Rd, Niles, IL 60714"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=IL&deanery=-1&searchType=parish",
+          "https://www.acrod.org/directories/parishview?parish=0087",
+          "https://stmichaelniles.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://stmichaelniles.org/",
+        "emails": [
+          "FrSam@juno.com"
+        ],
+        "phones": [
+          "847-647-8398"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=IL&deanery=-1&searchType=parish",
+          "https://www.acrod.org/directories/parishview?parish=0087",
+          "https://stmichaelniles.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-acrod-rockford-christ-saviour",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Christ the Saviour Church",
+        "local": "Christ the Saviour Church",
+        "dedication": "Christ the Saviour",
+        "seat": "Rockford",
+        "address": [
+          "1802 Pershing Ave, Rockford, IL 61109"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=IL&deanery=-1&searchType=parish",
+          "https://www.acrod.org/directories/parishview?parish=0074"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "ChristSaviourOrthodox@gmail.com"
+        ],
+        "phones": [
+          "815-721-4952"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=IL&deanery=-1&searchType=parish",
+          "https://www.acrod.org/directories/parishview?parish=0074"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ru-mid-america-rocor": [
+      {
+        "id": "us-il-rocor-benld-holy-dormition",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Dormition of the Theotokos Church",
+        "local": "Holy Dormition of the Theotokos Church",
+        "dedication": "Holy Dormition of the Theotokos",
+        "seat": "Benld",
+        "address": [
+          "304 N Fourth St, Benld, IL 62009-1306"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.chicagodiocese.org/parishes",
+          "https://www.chicagodiocese.org/parishes.html?type=details&id=412"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "217-710-7055"
+        ],
+        "contact_sources": [
+          "https://www.chicagodiocese.org/parishes",
+          "https://www.chicagodiocese.org/parishes.html?type=details&id=412"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-rocor-peoria-holy-transfiguration",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Holy Transfiguration Orthodox Mission",
+        "local": "Holy Transfiguration Orthodox Mission",
+        "dedication": "Holy Transfiguration",
+        "seat": "Peoria",
+        "address": [
+          "3701 N Sheridan Rd, Suite C, Peoria, IL 61614"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.chicagodiocese.org/parishes",
+          "https://www.chicagodiocese.org/parishes.html?type=details&id=404",
+          "https://www.orthodoxpeoria.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.orthodoxpeoria.org/",
+        "phones": [
+          "309-282-6755"
+        ],
+        "contact_sources": [
+          "https://www.chicagodiocese.org/parishes",
+          "https://www.chicagodiocese.org/parishes.html?type=details&id=404",
+          "https://www.orthodoxpeoria.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-rocor-des-plaines-holy-virgin-protection",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Holy Virgin Protection Cathedral",
+        "local": "Holy Virgin Protection Cathedral",
+        "dedication": "Holy Virgin Protection",
+        "seat": "Des Plaines",
+        "address": [
+          "1800 Lee St, Des Plaines, IL 60018-2024"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.chicagodiocese.org/parishes",
+          "https://www.chicagodiocese.org/parishes.html?type=details&id=364",
+          "https://www.holyvirginprotection.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.holyvirginprotection.org/",
+        "phones": [
+          "847-824-0971",
+          "630-715-0977",
+          "847-299-2585",
+          "224-616-0111"
+        ],
+        "contact_sources": [
+          "https://www.chicagodiocese.org/parishes",
+          "https://www.chicagodiocese.org/parishes.html?type=details&id=364",
+          "https://www.holyvirginprotection.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-rocor-carol-stream-saint-innocent-moscow",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Innocent of Moscow Russian Orthodox Church",
+        "local": "St. Innocent of Moscow Russian Orthodox Church",
+        "dedication": "St. Innocent of Moscow",
+        "seat": "Carol Stream",
+        "address": [
+          "1N075 Woods Ave, Carol Stream, IL 60188"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.chicagodiocese.org/parishes",
+          "https://www.chicagodiocese.org/parishes.html?type=details&id=385",
+          "https://www.saintinnocent.net/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.saintinnocent.net/",
+        "phones": [
+          "630-784-1400"
+        ],
+        "contact_sources": [
+          "https://www.chicagodiocese.org/parishes",
+          "https://www.chicagodiocese.org/parishes.html?type=details&id=385",
+          "https://www.saintinnocent.net/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-rocor-muddy-saint-ioasaph-belgorod",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Ioasaph of Belgorod Russian Church",
+        "local": "St. Ioasaph of Belgorod Russian Church",
+        "dedication": "St. Ioasaph of Belgorod",
+        "seat": "Muddy",
+        "address": [
+          "Muddy, IL 62965"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.chicagodiocese.org/parishes",
+          "https://www.chicagodiocese.org/parishes.html?type=details&id=407"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "314-835-1569",
+          "314-647-5061"
+        ],
+        "contact_sources": [
+          "https://www.chicagodiocese.org/parishes",
+          "https://www.chicagodiocese.org/parishes.html?type=details&id=407"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-rocor-rock-city-saint-vladimir",
+        "parent": "ru-mid-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Vladimir Church",
+        "local": "St. Vladimir Church",
+        "dedication": "St. Vladimir",
+        "seat": "Rock City",
+        "address": [
+          "4963 St. Seraphim St, Rock City, IL 61070"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.chicagodiocese.org/parishes",
+          "https://www.chicagodiocese.org/parishes.html?type=details&id=365",
+          "https://www.orprcamp.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.orprcamp.org/",
+        "phones": [
+          "815-633-8252",
+          "815-449-2765"
+        ],
+        "contact_sources": [
+          "https://www.chicagodiocese.org/parishes",
+          "https://www.chicagodiocese.org/parishes.html?type=details&id=365",
+          "https://www.orprcamp.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "serbian-midwestern": [
+      {
+        "id": "us-il-serbian-rockford-holy-ascension",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Ascension Serbian Orthodox Church",
+        "local": "Holy Ascension Serbian Orthodox Church",
+        "dedication": "Holy Ascension",
+        "seat": "Rockford",
+        "address": [
+          "4301 W Riverside Blvd, Rockford, IL 61101"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=232"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "bkoncarevic@hotmail.com"
+        ],
+        "phones": [
+          "815-962-6482"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=232"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-serbian-chicago-holy-resurrection-cathedral",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Holy Resurrection Serbian Orthodox Cathedral",
+        "local": "Holy Resurrection Serbian Orthodox Cathedral",
+        "dedication": "Holy Resurrection",
+        "seat": "Chicago",
+        "address": [
+          "5701 N Redwood Dr, Chicago, IL 60631"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=210",
+          "https://hrsoc.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://hrsoc.org/",
+        "emails": [
+          "frdarko@serbiancathedral.org",
+          "contact@serbiancathedral.org",
+          "contact@hrsoc.org",
+          "frdarko@gmail.com",
+          "dobrimilunovic@comcast.net",
+          "revnkostur@gmail.com"
+        ],
+        "phones": [
+          "773-693-3367",
+          "847-271-2835",
+          "312-593-0974"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=210",
+          "https://hrsoc.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-serbian-chicago-holy-resurrection",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Resurrection Serbian Orthodox Church",
+        "local": "Holy Resurrection Serbian Orthodox Church",
+        "dedication": "Holy Resurrection",
+        "seat": "Chicago",
+        "address": [
+          "3062 W Palmer Sq, Chicago, IL 60647"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=226",
+          "https://www.serbianohr.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.serbianohr.org/",
+        "phones": [
+          "773-252-4545"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=226",
+          "https://www.serbianohr.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-serbian-grayslake-protection-theotokos",
+        "parent": "serbian-midwestern",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Protection of the Most Holy Theotokos Monastery",
+        "local": "Protection of the Most Holy Theotokos Monastery",
+        "dedication": "Protection of the Most Holy Theotokos",
+        "seat": "Grayslake",
+        "address": [
+          "35240 W Grant Ave, Grayslake, IL 60030"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=268"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "847-223-8829"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=268"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-serbian-lansing-archangel-michael",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Archangel Michael Serbian Orthodox Church",
+        "local": "St. Archangel Michael Serbian Orthodox Church",
+        "dedication": "St. Archangel Michael",
+        "seat": "Lansing",
+        "address": [
+          "18550 Stoney Island Ave, Lansing, IL 60438"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=230"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "mives1690@aol.com"
+        ],
+        "phones": [
+          "708-418-3788"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=230"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-serbian-lake-forest-saint-basil-ostrog",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Basil of Ostrog Serbian Orthodox Church",
+        "local": "St. Basil of Ostrog Serbian Orthodox Church",
+        "dedication": "St. Basil of Ostrog",
+        "seat": "Lake Forest",
+        "address": [
+          "27450 N Bradley Rd, Lake Forest, IL 60045"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=231",
+          "https://www.stbasilchurch.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stbasilchurch.org/",
+        "emails": [
+          "frkrosnjar@gmail.com"
+        ],
+        "phones": [
+          "847-247-0077"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=231",
+          "https://www.stbasilchurch.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-serbian-joliet-saint-george",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Serbian Orthodox Church",
+        "local": "St. George Serbian Orthodox Church",
+        "dedication": "St. George",
+        "seat": "Joliet",
+        "address": [
+          "305 S Midland Ave, Joliet, IL 60436"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=228",
+          "https://www.stgeorgejoliet.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stgeorgejoliet.org/",
+        "phones": [
+          "815-741-1023"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=228",
+          "https://www.stgeorgejoliet.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-serbian-bellwood-saint-john-baptist",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Baptist Serbian Orthodox Church",
+        "local": "St. John the Baptist Serbian Orthodox Church",
+        "dedication": "St. John the Baptist",
+        "seat": "Bellwood",
+        "address": [
+          "405 Englewood St, Bellwood, IL 60104"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=222"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "708-544-1524"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=222"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-serbian-grayslake-saint-lazarus",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "St. Lazarus Parish at the Protection of the Most Holy Theotokos Monastery",
+        "local": "St. Lazarus Parish at the Protection of the Most Holy Theotokos Monastery",
+        "dedication": "St. Lazarus",
+        "seat": "Grayslake",
+        "address": [
+          "35240 W Grant Ave, Grayslake, IL 60030"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=229"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "847-223-4311"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=229"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-serbian-brookfield-saint-nikola",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nikola Serbian Orthodox Church",
+        "local": "St. Nikola Serbian Orthodox Church",
+        "dedication": "St. Nikola",
+        "seat": "Brookfield",
+        "address": [
+          "4301 S Prairie Ave, Brookfield, IL 60513"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=224",
+          "https://sites.google.com/view/stnikolachurch/home"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://sites.google.com/view/stnikolachurch/home",
+        "emails": [
+          "StNikolaSOChurch@gmail.com"
+        ],
+        "phones": [
+          "708-387-7810",
+          "708-691-9995",
+          "704-425-3037"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=224",
+          "https://sites.google.com/view/stnikolachurch/home"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-serbian-joliet-saint-sava",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Sava Serbian Orthodox Church",
+        "local": "St. Sava Serbian Orthodox Church",
+        "dedication": "St. Sava",
+        "seat": "Joliet",
+        "address": [
+          "3457 Black Rd, Joliet, IL 60431"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=227"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "cakardicsavo@comcast.net"
+        ],
+        "phones": [
+          "815-729-2138"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=227"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-serbian-libertyville-saint-sava",
+        "parent": "serbian-midwestern",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "St. Sava Serbian Orthodox Monastery",
+        "local": "St. Sava Serbian Orthodox Monastery",
+        "dedication": "St. Sava",
+        "seat": "Libertyville",
+        "address": [
+          "32377 N Milwaukee Ave, Libertyville, IL 60048"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=214",
+          "https://www.stsavamonastery.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.stsavamonastery.org/",
+        "phones": [
+          "847-362-2440"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=214",
+          "https://www.stsavamonastery.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-serbian-chicago-saint-simeon",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Simeon Mirotocivi Serbian Orthodox Church",
+        "local": "St. Simeon Mirotocivi Serbian Orthodox Church",
+        "dedication": "St. Simeon Mirotocivi",
+        "seat": "Chicago",
+        "address": [
+          "3737 E 114th St, Chicago, IL 60617"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=225"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "protaluka@comcast.net"
+        ],
+        "phones": [
+          "773-731-2925"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=225"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-serbian-chicago-saint-stephen-dechani",
+        "parent": "serbian-midwestern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Stephen of Dechani Serbian Orthodox Church",
+        "local": "St. Stephen of Dechani Serbian Orthodox Church",
+        "dedication": "St. Stephen of Dechani",
+        "seat": "Chicago",
+        "address": [
+          "3543 W Leland Ave, Chicago, IL 60625"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=223",
+          "https://www.ststevenofdecani.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.ststevenofdecani.org/",
+        "emails": [
+          "o.aleksa.petrovic@gmail.com"
+        ],
+        "phones": [
+          "773-539-0818"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?sortby=jurisdiction",
+          "https://www.serborth.org/parishes.html?type=details&id=223",
+          "https://www.ststevenofdecani.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "uoc-usa": [
+      {
+        "id": "us-il-uoc-bensenville-holy-trinity",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Holy Trinity Ukrainian Orthodox Parish",
+        "local": "Holy Trinity Ukrainian Orthodox Parish",
+        "dedication": "Holy Trinity",
+        "seat": "Bensenville",
+        "address": [
+          "1009 S Church Rd, Bensenville, IL 60106"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "630-715-2989"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-uoc-chicago-saint-volodymyr",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. Volodymyr Ukrainian Orthodox Cathedral",
+        "local": "St. Volodymyr Ukrainian Orthodox Cathedral",
+        "dedication": "St. Volodymyr",
+        "seat": "Chicago",
+        "address": [
+          "2238 W Cortez St, Chicago, IL 60622"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "773-278-2827"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-uoc-palatine-holy-archangel-michael",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Holy Archangel Michael Ukrainian Orthodox Mission",
+        "local": "Holy Archangel Michael Ukrainian Orthodox Mission",
+        "dedication": "Holy Archangel Michael",
+        "seat": "Palatine",
+        "address": [
+          "1445 W Algonquin Rd, Palatine, IL 60067"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "917-565-3773"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-uoc-palos-park-saints-peter-paul",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Sts. Peter and Paul Ukrainian Orthodox Parish",
+        "local": "Sts. Peter and Paul Ukrainian Orthodox Parish",
+        "dedication": "Sts. Peter and Paul",
+        "seat": "Palos Park",
+        "address": [
+          "8410 W 131st St, Palos Park, IL 60464"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "708-361-5165"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "romanian-americas": [
+      {
+        "id": "us-il-romanian-chicago-saints-constantine-helen",
+        "parent": "romanian-americas",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Saints Constantine and Helen Metropolitan Cathedral",
+        "local": "Saints Constantine and Helen Metropolitan Cathedral",
+        "dedication": "Saints Constantine and Helen",
+        "seat": "Chicago",
+        "address": [
+          "5406 N Newland Ave, Chicago, IL 60656-2026"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory",
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/334-sts-constantine-and-helen-metropolitan-cathedral-chicago-il",
+          "https://www.catedrala.org/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.catedrala.org/",
+        "emails": [
+          "cler@catedrala.org"
+        ],
+        "phones": [
+          "773-353-7416",
+          "773-560-4248",
+          "847-942-8632",
+          "773-780-1874",
+          "773-870-5694"
+        ],
+        "contact_sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory",
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/334-sts-constantine-and-helen-metropolitan-cathedral-chicago-il",
+          "https://www.catedrala.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "bulgarian-usa": [
+      {
+        "id": "us-il-bulgarian-madison-holy-trinity",
+        "parent": "bulgarian-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Bulgarian Eastern Orthodox Church",
+        "local": "Holy Trinity Bulgarian Eastern Orthodox Church",
+        "dedication": "Holy Trinity",
+        "seat": "Madison",
+        "address": [
+          "1300 Grand Ave, Madison, IL 62060"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.bulgariandiocese.org/parishdirectory",
+          "https://www.bulgariandiocese.org/parishdirectory.html?type=details&id=12"
+        ],
+        "checked": "2026-11-28",
+        "phones": [
+          "618-877-5444"
+        ],
+        "contact_sources": [
+          "https://www.bulgariandiocese.org/parishdirectory",
+          "https://www.bulgariandiocese.org/parishdirectory.html?type=details&id=12"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-bulgarian-chicago-saint-john-rila",
+        "parent": "bulgarian-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saint John of Rila Bulgarian Orthodox Church",
+        "local": "Saint John of Rila Bulgarian Orthodox Church",
+        "dedication": "Saint John of Rila",
+        "seat": "Chicago",
+        "address": [
+          "5944 W Cullom Ave, Chicago, IL 60634"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.bulgariandiocese.org/parishdirectory",
+          "https://www.bulgariandiocese.org/parishdirectory.html?type=details&id=47",
+          "https://svivanrilski.com/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://svivanrilski.com/",
+        "emails": [
+          "church@svivanrilski.com",
+          "otec.kiril@svivanrilski.com"
+        ],
+        "phones": [
+          "224-600-2402"
+        ],
+        "contact_sources": [
+          "https://www.bulgariandiocese.org/parishdirectory",
+          "https://www.bulgariandiocese.org/parishdirectory.html?type=details&id=47",
+          "https://svivanrilski.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-il-bulgarian-des-plaines-saint-sophia",
+        "parent": "bulgarian-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Sophia Bulgarian Eastern Orthodox Church",
+        "local": "St. Sophia Bulgarian Eastern Orthodox Church",
+        "dedication": "St. Sophia",
+        "seat": "Des Plaines",
+        "address": [
+          "404 W Oakton St, Des Plaines, IL 60018"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.bulgariandiocese.org/parishdirectory",
+          "https://www.bulgariandiocese.org/parishdirectory.html?type=details&id=11",
+          "https://www.saintsophiachurch.com/"
+        ],
+        "checked": "2026-11-28",
+        "site": "https://www.saintsophiachurch.com/",
+        "emails": [
+          "office@SaintSophiaChurch.com"
+        ],
+        "phones": [
+          "847-827-3201"
+        ],
+        "contact_sources": [
+          "https://www.bulgariandiocese.org/parishdirectory",
+          "https://www.bulgariandiocese.org/parishdirectory.html?type=details&id=11",
+          "https://www.saintsophiachurch.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ge-north-america": [
+      {
+        "id": "us-il-georgian-lincolnshire-saint-vakhtang-gorgasali",
+        "parent": "ge-north-america",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Vakhtang Gorgasali Georgian Orthodox Church",
+        "local": "St. Vakhtang Gorgasali Georgian Orthodox Church",
+        "dedication": "St. Vakhtang Gorgasali",
+        "seat": "Lincolnshire",
+        "address": [
+          "240 Olde Half Day Rd, Lincolnshire, IL 60069"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.assemblyofbishops.org/directories/parishes?jur=geo&searchType=jurisdiction",
+          "https://www.lincolnshireil.gov/component/djcatalog2/?fid=3867&format=raw&task=download",
+          "https://www.lincolnshireil.gov/government/about/recent-board-actions"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "gorgasalichurch@gmail.com"
+        ],
+        "phones": [
+          "773-999-1856"
+        ],
+        "contact_sources": [
+          "https://www.assemblyofbishops.org/directories/parishes?jur=geo&searchType=jurisdiction",
+          "https://www.lincolnshireil.gov/component/djcatalog2/?fid=3867&format=raw&task=download",
+          "https://www.lincolnshireil.gov/government/about/recent-board-actions"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ]
+  }
+}

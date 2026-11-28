@@ -224,6 +224,7 @@ import directory_united_states_idaho_montana_nevada
 import directory_united_states_iowa_nebraska
 import directory_united_states_kansas
 import directory_united_states_kentucky
+import directory_united_states_illinois
 import directory_united_states_louisiana
 import directory_united_states_maryland
 import directory_united_states_mississippi
@@ -454,6 +455,7 @@ SOURCE_MODULES = (
     directory_united_states_iowa_nebraska,
     directory_united_states_kansas,
     directory_united_states_kentucky,
+    directory_united_states_illinois,
     directory_united_states_louisiana,
     directory_united_states_maryland,
     directory_united_states_mississippi,
@@ -495,6 +497,8 @@ def build():
                     module is directory_united_states_florida and
                     parent == "bulgarian-usa") or (
                     module is directory_united_states_arizona and
+                    parent == "bulgarian-usa") or (
+                    module is directory_united_states_illinois and
                     parent == "bulgarian-usa") or (
                     module is directory_colombia and
                     parent == "ru-australia-and-new-zealand-rocor") or (
@@ -628,9 +632,9 @@ def build():
         else:
             payload["countries"] = scope
     row_count = sum(len(p["rows"]) for p in payloads.values())
-    if len(payloads) != 469 or row_count != 37467:
+    if len(payloads) != 469 or row_count != 37561:
         raise ValueError(
-            "combined country branches must publish 469 parents and 37467 "
+            "combined country branches must publish 469 parents and 37561 "
             "rows, got %d parents and %d rows" %
             (len(payloads), row_count))
     return dict(sorted(payloads.items()))
