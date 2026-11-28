@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "countries": [
+    "KP",
+    "MO",
+    "TW"
+  ],
+  "checked": "2026-11-28",
+  "method": "Current official patriarchal, metropolitan, and diocesan records controlled publication. Search engines were used only to discover competent first-party sources and current body-controlled contact pages. Territorial scope, historical activity, and unnamed communities were not converted into church rows.",
+  "published_summary": {
+    "by_country": {
+      "KP": 1,
+      "TW": 2
+    },
+    "by_parent": {
+      "ep-hongkong": 1,
+      "ru-korea": 1,
+      "russia": 1
+    },
+    "by_rank": {
+      "Church": 1,
+      "Parish": 2
+    },
+    "total": 3,
+    "contact_bodies": 2,
+    "email_bodies": 2,
+    "phone_bodies": 1,
+    "public_email_values": 2,
+    "public_phone_values": 2,
+    "body_owned_sites": 2,
+    "address_bodies": 3
+  },
+  "zero_exact_body_countries": [
+    "MO"
+  ],
+  "candidates": [
+    {
+      "candidate_id": "tw-ep-new-taipei-holy-trinity",
+      "country": "TW",
+      "name": "Holy Trinity Orthodox Church in New Taipei City",
+      "status": "published",
+      "reason": "The current Taiwan directory of the Ecumenical Patriarchate's Metropolis of Hong Kong publishes the church, its address, body website, email, clergy, and current Sunday services.",
+      "sources": [
+        "https://omhksea.org/metropolis-of-hong-kong/taiwan-2"
+      ]
+    },
+    {
+      "candidate_id": "tw-ru-taipei-holy-cross",
+      "country": "TW",
+      "name": "Exaltation of the Holy Cross Parish in Taipei",
+      "status": "published",
+      "reason": "Two current Moscow Patriarchate reports name the parish and its rector. The parish's current public page supplies the worship address and Sunday service time.",
+      "sources": [
+        "https://mospat.ru/en/news/92829/",
+        "https://mospat.ru/en/news/92369/",
+        "https://ko-fi.com/orthodoxchurchtaiwan"
+      ]
+    },
+    {
+      "candidate_id": "kp-ru-pyongyang-life-giving-trinity",
+      "country": "KP",
+      "name": "Church of the Life-Giving Trinity in Pyongyang",
+      "status": "published",
+      "reason": "The current Korean Diocese directory publishes the church and diocesan contact details. Current diocesan and Moscow Patriarchate reports confirm active services and identify it as the only Orthodox church in the country.",
+      "sources": [
+        "https://churchkr.com/en/temple-of-the-trinity-of-the-life-giving-in-pyongyang/",
+        "https://mospat.ru/en/news/94486/"
+      ]
+    },
+    {
+      "candidate_id": "mo-ep-territorial-scope",
+      "country": "MO",
+      "name": "Macao within the Metropolis of Hong Kong",
+      "status": "audited - no exact current separately named worship body",
+      "reason": "The current metropolitan scope includes Macao, but the current body directory names no Macao parish, chapel, monastery, mission station, or organized worship community. Territorial responsibility alone is not a church row.",
+      "sources": [
+        "https://omhksea.org/metropolis-of-hong-kong",
+        "https://omhksea.org/metropolis-of-hong-kong/hong-kong",
+        "https://omhksea.org/metropolis-of-hong-kong/taiwan-2"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Metropolis of Hong Kong",
+      "result": "The current directory establishes one exact body in Taiwan. Macao remains within the metropolis's territory but has no exact current body in its published roster.",
+      "sources": [
+        "https://omhksea.org/metropolis-of-hong-kong",
+        "https://omhksea.org/metropolis-of-hong-kong/taiwan-2"
+      ]
+    },
+    {
+      "jurisdiction": "Moscow Patriarchate, direct Taiwan parish",
+      "result": "Current patriarchal reports establish the Exaltation of the Holy Cross Parish in Taipei and its rector. No additional exact Taiwan body is inferred from older reports of island-wide pastoral activity.",
+      "sources": [
+        "https://mospat.ru/en/news/92829/",
+        "https://mospat.ru/en/news/92369/"
+      ]
+    },
+    {
+      "jurisdiction": "Moscow Patriarchate, Diocese of Korea",
+      "result": "The current diocesan roster and 2026 patriarchal record establish one exact current body in North Korea, the Church of the Life-Giving Trinity in Pyongyang.",
+      "sources": [
+        "https://churchkr.com/en/temple-of-the-trinity-of-the-life-giving-in-pyongyang/",
+        "https://mospat.ru/en/news/94486/"
+      ]
+    },
+    {
+      "jurisdiction": "Other canonical Local Churches and diaspora structures",
+      "result": "Current canonical regional and diaspora directories were checked without establishing another exact body in Taiwan, Macao, or North Korea. This is a bounded current-directory result rather than a general historical absence claim.",
+      "sources": [
+        "https://ec-patr.org/en/entities/",
+        "https://directory.synod.com/listings/",
+        "https://www.oca.org/parishes"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "v": 1,
+  "countries": [
+    "FM",
+    "KI",
+    "MH",
+    "NC",
+    "NR",
+    "PF",
+    "PW",
+    "SB",
+    "TV",
+    "VU"
+  ],
+  "checked": "2026-11-28",
+  "method": "Current official Church rosters and direct institutional reports controlled publication. Search engines and maps were used only to discover leads. No body was inferred from territorial scope, an unnamed community, a missionary plan, a historical home service, or use of the word Orthodox by a body outside canonical Eastern Orthodox communion.",
+  "published_summary": {
+    "by_country": {},
+    "by_parent": {},
+    "total": 0,
+    "contact_bodies": 0,
+    "email_bodies": 0,
+    "phone_bodies": 0,
+    "public_email_values": 0,
+    "public_phone_values": 0,
+    "body_owned_sites": 0,
+    "address_bodies": 0
+  },
+  "hold_summary": {
+    "by_country": {
+      "FM": 1,
+      "PF": 1,
+      "PW": 1,
+      "SB": 3,
+      "VU": 2
+    },
+    "by_jurisdiction": {
+      "Anglican Orthodox Church International": 1,
+      "Coptic Orthodox Church": 2,
+      "Moscow Patriarchate": 1,
+      "Russian Orthodox Church Outside of Russia": 4
+    },
+    "total": 8
+  },
+  "candidates": [
+    {
+      "candidate_id": "fm-rocor-pacific-unnamed-coverage",
+      "parent": "ru-western-america-rocor",
+      "country": "FM",
+      "jurisdiction": "Russian Orthodox Church Outside of Russia",
+      "name": "Unnamed ROCOR communities or missions in the Federated States of Micronesia",
+      "category": "unnamed",
+      "status": "held",
+      "reason": "A current report says the new Pacific Islands Deanery covers communities and missions in the Federated States of Micronesia. The Western American Diocese's current Pacific roster names only the Honolulu parish and gives no Micronesian parish, mission, chapel, monastery, recurring worship site, city, dedication, address, or target-country contact. Broad unnamed coverage is not an exact body row.",
+      "higher_level_site": "https://www.wadiocese.org/churches?ds_deanery=Pacific",
+      "emails": [
+        "contact@orthodoxhawaii.org",
+        "webdesigner@orthodoxhawaii.org"
+      ],
+      "phones": [
+        "+1 808-589-2484",
+        "+1 773-800-0077"
+      ],
+      "contact_scope": "Public contacts for the Pacific dean and his Honolulu parish, not a Micronesian body contact.",
+      "contact_checked": "2026-11-28",
+      "contact_sources": [
+        "https://orthodoxhawaii.org/welcome",
+        "https://www.wadiocese.org/clergy"
+      ],
+      "sources": [
+        "https://www.wadiocese.org/churches?ds_deanery=Pacific",
+        "https://directory.synod.com/listings/",
+        "https://orthochristian.com/180368.html"
+      ]
+    },
+    {
+      "candidate_id": "pw-rocor-pacific-unnamed-coverage",
+      "parent": "ru-western-america-rocor",
+      "country": "PW",
+      "jurisdiction": "Russian Orthodox Church Outside of Russia",
+      "name": "Unnamed ROCOR communities or missions in Palau",
+      "category": "unnamed",
+      "status": "held",
+      "reason": "A current report says the new Pacific Islands Deanery covers communities and missions in Palau. The Western American Diocese's current Pacific roster names only the Honolulu parish and gives no Palau parish, mission, chapel, monastery, recurring worship site, city, dedication, address, or target-country contact. Broad unnamed coverage is not an exact body row.",
+      "higher_level_site": "https://www.wadiocese.org/churches?ds_deanery=Pacific",
+      "emails": [
+        "contact@orthodoxhawaii.org",
+        "webdesigner@orthodoxhawaii.org"
+      ],
+      "phones": [
+        "+1 808-589-2484",
+        "+1 773-800-0077"
+      ],
+      "contact_scope": "Public contacts for the Pacific dean and his Honolulu parish, not a Palau body contact.",
+      "contact_checked": "2026-11-28",
+      "contact_sources": [
+        "https://orthodoxhawaii.org/welcome",
+        "https://www.wadiocese.org/clergy"
+      ],
+      "sources": [
+        "https://www.wadiocese.org/churches?ds_deanery=Pacific",
+        "https://directory.synod.com/listings/",
+        "https://orthochristian.com/180368.html"
+      ]
+    },
+    {
+      "candidate_id": "pf-rocor-tahiti-unnamed-coverage",
+      "parent": "ru-western-america-rocor",
+      "country": "PF",
+      "jurisdiction": "Russian Orthodox Church Outside of Russia",
+      "name": "Unnamed ROCOR communities or missions in Tahiti, French Polynesia",
+      "category": "unnamed",
+      "status": "held",
+      "reason": "A current report says the new Pacific Islands Deanery covers communities and missions in Tahiti. The Western American Diocese's current Pacific roster names only the Honolulu parish and gives no French Polynesian parish, mission, chapel, monastery, recurring worship site, dedication, address, or target-country contact. Broad unnamed coverage is not an exact body row.",
+      "higher_level_site": "https://www.wadiocese.org/churches?ds_deanery=Pacific",
+      "emails": [
+        "contact@orthodoxhawaii.org",
+        "webdesigner@orthodoxhawaii.org"
+      ],
+      "phones": [
+        "+1 808-589-2484",
+        "+1 773-800-0077"
+      ],
+      "contact_scope": "Public contacts for the Pacific dean and his Honolulu parish, not a Tahiti body contact.",
+      "contact_checked": "2026-11-28",
+      "contact_sources": [
+        "https://orthodoxhawaii.org/welcome",
+        "https://www.wadiocese.org/clergy"
+      ],
+      "sources": [
+        "https://www.wadiocese.org/churches?ds_deanery=Pacific",
+        "https://directory.synod.com/listings/",
+        "https://orthochristian.com/180368.html"
+      ]
+    },
+    {
+      "candidate_id": "vu-rocor-historical-home-liturgy",
+      "parent": "ru-australia-and-new-zealand-rocor",
+      "country": "VU",
+      "jurisdiction": "Russian Orthodox Church Outside of Russia",
+      "name": "Historical ROCOR home Liturgy and proposed chapel in Vanuatu",
+      "category": "historical",
+      "status": "held",
+      "reason": "The Australian and New Zealand Diocese records a Divine Liturgy served in a private home in March 2010 and the faithful's hope for future visits and a chapel. The current ROCOR directory does not name a Vanuatu body. A historical home service and an unbuilt hope do not establish a current exact body.",
+      "sources": [
+        "https://rocor.org.au/?p=2260",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "candidate_id": "sb-moscow-missionary-responsibility-lead",
+      "parent": "ru-singapore",
+      "country": "SB",
+      "jurisdiction": "Moscow Patriarchate",
+      "name": "Possible Moscow Patriarchate missionary responsibility in Solomon Islands",
+      "category": "ambiguous",
+      "status": "held",
+      "reason": "A public missionary lead says a priest of the Patriarchal Exarchate of Southeast Asia had been given missionary responsibility for Papua New Guinea and Solomon Islands and was planning a trip. The current official exarchate map and diocesan definitions do not name a Solomon Islands parish, mission, chapel, monastery, or recurring worship site. The plan remains a discovery lead rather than a body.",
+      "sources": [
+        "https://www.reddit.com/r/OrthodoxChristianity/comments/1l2bu1n",
+        "https://exarchate.asia/en/karta-prihodov/",
+        "https://exarchate.asia/en/patriarshij-ekzarhat/eparhii/"
+      ]
+    },
+    {
+      "candidate_id": "sb-coptic-community",
+      "country": "SB",
+      "jurisdiction": "Coptic Orthodox Church",
+      "name": "Coptic Orthodox community in Solomon Islands",
+      "category": "Oriental Orthodox",
+      "status": "held",
+      "reason": "Current direct reporting establishes a Coptic Orthodox community, local congregation, clergy, and a bishop's 2025 pastoral visit. The Coptic Orthodox Church is Oriental Orthodox, not a canonical Eastern Orthodox jurisdiction, so the body is not published in this directory.",
+      "sources": [
+        "https://www.solomonstarnews.com/coptic-orthodox-bishop-to-visit-si/",
+        "https://sibconline.com.sb/orthodox-bishop-pays-courtesy-visit-to-prime-minister-manele/"
+      ]
+    },
+    {
+      "candidate_id": "vu-coptic-church-port-vila",
+      "country": "VU",
+      "jurisdiction": "Coptic Orthodox Church",
+      "name": "Coptic Orthodox Church of Vanuatu in Port Vila",
+      "category": "Oriental Orthodox",
+      "status": "held",
+      "reason": "A current public page mirror identifies an active Coptic Orthodox Church of Vanuatu in Port Vila. No competent Eastern Orthodox roster places it in an Eastern Orthodox jurisdiction. The Coptic Orthodox Church is Oriental Orthodox, so this lead is retained but not published.",
+      "sources": [
+        "https://www.findglocal.com/VU/Port-Vila/510407495486332/Coptic-Orthodox-Church-of-Vanuatu",
+        "https://coptic.org.au/churches/"
+      ]
+    },
+    {
+      "candidate_id": "sb-anglican-orthodox-church",
+      "country": "SB",
+      "jurisdiction": "Anglican Orthodox Church International",
+      "name": "Anglican Orthodox Church of the Solomon Islands",
+      "category": "noncanonical",
+      "status": "held",
+      "reason": "The organization's own current material identifies an active Solomon Islands body and describes the parent body as an Anglican and Protestant Catholic church rooted in the English Reformation. Its use of Orthodox in its name does not establish communion with a canonical Eastern Orthodox Local Church.",
+      "emails": [
+        "aocworldwide@gmail.com",
+        "aoc.worldwide@gmail.com"
+      ],
+      "phones": [
+        "+1 704-873-8365"
+      ],
+      "contact_scope": "Public parent headquarters contacts, not a separately published Solomon Islands local contact.",
+      "contact_checked": "2026-11-28",
+      "contact_sources": [
+        "https://aocinternational.org/solomon-islands/"
+      ],
+      "sources": [
+        "https://aocinternational.org/solomon-islands/",
+        "https://aocinternational.org/just-who-is-the-anglican-orthodox-church-or-aoc/"
+      ]
+    }
+  ],
+  "country_audit": [
+    {
+      "country": "SB",
+      "publishable": 0,
+      "held": 3,
+      "result": "No current competent Eastern Orthodox roster names an exact Solomon Islands body. A Moscow missionary plan remains ambiguous, while the current Coptic and Anglican bodies are outside canonical Eastern Orthodox communion.",
+      "sources": [
+        "https://exarchate.asia/en/karta-prihodov/",
+        "https://directory.synod.com/listings/",
+        "https://ec-patr.org/entities/iera-mitropoli-neas-zilandias/"
+      ]
+    },
+    {
+      "country": "VU",
+      "publishable": 0,
+      "held": 2,
+      "result": "No current competent Eastern Orthodox roster names an exact Vanuatu body. A 2010 ROCOR home Liturgy is historical, and the current Coptic body is Oriental Orthodox.",
+      "sources": [
+        "https://rocor.org.au/?p=2260",
+        "https://directory.synod.com/listings/",
+        "https://ec-patr.org/entities/iera-mitropoli-neas-zilandias/"
+      ]
+    },
+    {
+      "country": "KI",
+      "publishable": 0,
+      "held": 0,
+      "result": "Current official Oceania rosters reviewed for this audit do not name a Kiribati parish, mission, chapel, monastery, or recurring worship site. This is a bounded roster result, not a claim that a body could never exist.",
+      "sources": [
+        "https://greekorthodox.org.au/wp-json/wp/v2/churches_locations?per_page=100",
+        "https://directory.synod.com/listings/",
+        "https://www.antiochian.org.au/portfolio_category/parishes/"
+      ]
+    },
+    {
+      "country": "TV",
+      "publishable": 0,
+      "held": 0,
+      "result": "Current official Oceania rosters reviewed for this audit do not name a Tuvalu parish, mission, chapel, monastery, or recurring worship site. This is a bounded roster result, not a claim that a body could never exist.",
+      "sources": [
+        "https://greekorthodox.org.au/wp-json/wp/v2/churches_locations?per_page=100",
+        "https://directory.synod.com/listings/",
+        "https://www.antiochian.org.au/portfolio_category/parishes/"
+      ]
+    },
+    {
+      "country": "NR",
+      "publishable": 0,
+      "held": 0,
+      "result": "Current official Oceania rosters reviewed for this audit do not name a Nauru parish, mission, chapel, monastery, or recurring worship site. This is a bounded roster result, not a claim that a body could never exist.",
+      "sources": [
+        "https://greekorthodox.org.au/wp-json/wp/v2/churches_locations?per_page=100",
+        "https://directory.synod.com/listings/",
+        "https://www.antiochian.org.au/portfolio_category/parishes/"
+      ]
+    },
+    {
+      "country": "PW",
+      "publishable": 0,
+      "held": 1,
+      "result": "A current report places unnamed communities or missions in Palau under the new ROCOR Pacific Islands Deanery, but the competent current diocesan roster names no exact Palau body.",
+      "sources": [
+        "https://www.wadiocese.org/churches?ds_deanery=Pacific",
+        "https://directory.synod.com/listings/",
+        "https://orthochristian.com/180368.html"
+      ]
+    },
+    {
+      "country": "FM",
+      "publishable": 0,
+      "held": 1,
+      "result": "A current report places unnamed communities or missions in the Federated States of Micronesia under the new ROCOR Pacific Islands Deanery, but the competent current diocesan roster names no exact Micronesian body.",
+      "sources": [
+        "https://www.wadiocese.org/churches?ds_deanery=Pacific",
+        "https://directory.synod.com/listings/",
+        "https://orthochristian.com/180368.html"
+      ]
+    },
+    {
+      "country": "MH",
+      "publishable": 0,
+      "held": 0,
+      "result": "Current official Oceania rosters reviewed for this audit do not name a Marshall Islands parish, mission, chapel, monastery, or recurring worship site. This is a bounded roster result, not a claim that a body could never exist.",
+      "sources": [
+        "https://greekorthodox.org.au/wp-json/wp/v2/churches_locations?per_page=100",
+        "https://directory.synod.com/listings/",
+        "https://www.antiochian.org.au/portfolio_category/parishes/"
+      ]
+    },
+    {
+      "country": "NC",
+      "publishable": 0,
+      "held": 0,
+      "result": "Current official Oceania rosters reviewed for this audit do not name a New Caledonia parish, mission, chapel, monastery, or recurring worship site. This is a bounded roster result, not a claim that a body could never exist.",
+      "sources": [
+        "https://greekorthodox.org.au/wp-json/wp/v2/churches_locations?per_page=100",
+        "https://directory.synod.com/listings/",
+        "https://www.antiochian.org.au/portfolio_category/parishes/"
+      ]
+    },
+    {
+      "country": "PF",
+      "publishable": 0,
+      "held": 1,
+      "result": "A current report places unnamed communities or missions in Tahiti under the new ROCOR Pacific Islands Deanery, but the competent current diocesan roster names no exact French Polynesian body.",
+      "sources": [
+        "https://www.wadiocese.org/churches?ds_deanery=Pacific",
+        "https://directory.synod.com/listings/",
+        "https://orthochristian.com/180368.html"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Greek Orthodox Archdiocese of Australia and Holy Metropolis of New Zealand",
+      "result": "The Australian constitution claims broad Oceania territory, but territorial scope is not a body. The current Australian and New Zealand rosters name bodies in Australia, New Zealand, Fiji, and Tonga and no exact body in the ten countries audited here.",
+      "sources": [
+        "https://greekorthodox.org.au/wp-content/uploads/2025/09/1923-%CE%A3%CE%A5%CE%9D%CE%A4%CE%91%CE%93%CE%9C%CE%91-%CE%99%CE%95%CE%A1%CE%91%CE%A3-%CE%91%CE%A1%CE%A7%CE%99%CE%95%CE%A0%CE%99%CE%A3%CE%9A%CE%9F%CE%A0%CE%97%CE%A3-%CE%91%CE%A5%CE%A3%CE%A4%CE%A1%CE%91%CE%9B%CE%99%CE%91%CE%A3-11-06-25.pdf",
+        "https://greekorthodox.org.au/wp-json/wp/v2/churches_locations?per_page=100",
+        "https://ec-patr.org/entities/iera-mitropoli-neas-zilandias/"
+      ]
+    },
+    {
+      "jurisdiction": "Russian Orthodox Church Outside of Russia, Western American Diocese",
+      "result": "The new Pacific Islands Deanery is current. A current report describes broad community and mission coverage in the Federated States of Micronesia, Palau, and Tahiti, but the current official Pacific roster names only the Honolulu parish. The three unnamed target-country leads remain held.",
+      "sources": [
+        "https://www.wadiocese.org/churches?ds_deanery=Pacific",
+        "https://directory.synod.com/listings/",
+        "https://orthochristian.com/180368.html"
+      ]
+    },
+    {
+      "jurisdiction": "Russian Orthodox Church Outside of Russia, Australian and New Zealand Diocese",
+      "result": "The official diocese records a Vanuatu home Liturgy in 2010. The current worldwide roster names no Vanuatu body, so the historical service and proposed chapel remain held rather than being treated as a current mission.",
+      "sources": [
+        "https://rocor.org.au/?p=2260",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "jurisdiction": "Moscow Patriarchate, Patriarchal Exarchate of Southeast Asia",
+      "result": "The current exarchal map and diocesan definitions name no body in the ten audited countries. A public Solomon Islands missionary-responsibility claim describes a planned trip, not an exact constituted body, and remains held.",
+      "sources": [
+        "https://exarchate.asia/en/karta-prihodov/",
+        "https://exarchate.asia/en/patriarshij-ekzarhat/eparhii/",
+        "https://exarchate.asia/en/patriarshij-ekzarhat/istoriya-ekzarhata/"
+      ]
+    },
+    {
+      "jurisdiction": "Antiochian, Serbian, and Romanian Orthodox Oceania structures",
+      "result": "Their current official Australia and New Zealand rosters were checked and name no exact body in the ten audited countries. This is a bounded current-roster result.",
+      "sources": [
+        "https://www.antiochian.org.au/portfolio_category/parishes/",
+        "https://soc.org.au/state/",
+        "https://roeanz.com.au/eparhia/noua-zeelanda"
+      ]
+    },
+    {
+      "jurisdiction": "Macedonian, Bulgarian, and Ukrainian Orthodox Oceania structures",
+      "result": "Their current official regional or diaspora rosters were checked and name no exact body in the ten audited countries. This is a bounded current-roster result.",
+      "sources": [
+        "https://www.mocdanz.org.au/wp-json/wp/v2/pages?per_page=100",
+        "https://www.bulgariandiocese.org/parishdirectory",
+        "https://www.uocofausandnz.org/parishes"
+      ]
+    }
+  ],
+  "existing_package_audit": [
+    {
+      "file": "tools/directory_pacific_islands.py",
+      "result": "Reviewed. Its exact current bodies are confined to Fiji and Tonga, while Samoa remains an audited no-body result. No row overlaps the ten countries in this package."
+    },
+    {
+      "file": "tools/directory_australia.py",
+      "result": "Reviewed for current regional jurisdictions and source rosters. Its rows are Australian and do not overlap this package."
+    },
+    {
+      "file": "tools/directory_new_zealand.py",
+      "result": "Reviewed for current regional jurisdictions and source rosters. Its rows are New Zealand bodies and do not overlap this package."
+    }
+  ]
+}
