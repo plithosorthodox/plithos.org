@@ -1,0 +1,327 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "AK",
+  "checked": "2026-11-28",
+  "scope": "Current canonical Orthodox worship bodies in Alaska",
+  "published_summary": {
+    "oca-alaska": 93,
+    "ep-san-francisco": 1,
+    "antiochian-na": 3,
+    "serbian-western": 2,
+    "worship_bodies": 99
+  },
+  "type_summary": {
+    "Church": 77,
+    "Mission": 9,
+    "Monastic Community": 1,
+    "Cathedral": 5,
+    "Chapel": 3,
+    "Orthodox Community": 2,
+    "Skete": 2
+  },
+  "contact_summary": {
+    "with_body_site": 13,
+    "with_email": 91,
+    "with_phone": 89,
+    "with_any_contact": 95
+  },
+  "held_summary": {
+    "held_bodies": 4,
+    "stale_or_not_currently_rostered": 2,
+    "location_or_identity_ambiguous": 1,
+    "unnamed_community": 1
+  },
+  "assembly_comparison": {
+    "dated_listings": 32,
+    "current_matches": 30,
+    "held_stale_or_unconfirmed": 2,
+    "current_bodies_omitted": 69,
+    "detail": {
+      "oca_listed": 28,
+      "oca_current_matches": 27,
+      "oca_held": 1,
+      "oca_current_omitted": 66,
+      "goarch_listed_and_current": 1,
+      "antiochian_listed_and_current": 2,
+      "antiochian_current_omitted": 1,
+      "bulgarian_listed_and_held": 1,
+      "serbian_current_omitted": 2
+    },
+    "sources": [
+      "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=1"
+    ]
+  },
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-alaska",
+      "current_count": 93,
+      "result": "Ninety-three current bodies on the OCA Alaska roster.",
+      "sources": ["https://www.oca.org/parishes/state/AK"]
+    },
+    {
+      "parent": "ep-san-francisco",
+      "current_count": 1,
+      "result": "One current Metropolis of San Francisco parish.",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=1",
+        "https://sanfran.goarch.org/parishes/holy-transfiguration-greek-orthodox-church-anchorage"
+      ]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 3,
+      "result": "Three current Antiochian bodies in Eagle River, Homer, and Wasilla.",
+      "sources": ["https://www.antiochian.us/parishes"]
+    },
+    {
+      "parent": "serbian-western",
+      "current_count": 2,
+      "result": "Two current Serbian sketes in Ouzinkie.",
+      "sources": [
+        "https://www.serborth.org/map",
+        "https://www.serborth.org/parishes?id=401&type=details",
+        "https://www.serborth.org/parishes?id=402&type=details"
+      ]
+    },
+    {
+      "parent": "ru-western-america-rocor",
+      "current_count": 0,
+      "result": "No named body with an exact current Alaska location is publishable. The St. James listing and the unnamed Homer Old Rite community remain held.",
+      "sources": [
+        "https://directory.synod.com/listings/",
+        "https://www.rocor-wr.org/parishes",
+        "https://www.synod.com/synod/eng2025/20250205_enerie.html"
+      ]
+    },
+    {
+      "parent": "oca-albanian",
+      "current_count": 0,
+      "result": "No separate Albanian Archdiocese body on the current OCA Alaska roster.",
+      "sources": ["https://www.oca.org/parishes/state/AK"]
+    },
+    {
+      "parent": "oca-bulgarian",
+      "current_count": 0,
+      "result": "No separate Bulgarian Diocese body on the current OCA Alaska roster.",
+      "sources": ["https://www.oca.org/parishes/state/AK"]
+    },
+    {
+      "parent": "oca-romanian",
+      "current_count": 0,
+      "result": "No separate Romanian Episcopate body on the current OCA Alaska roster.",
+      "sources": ["https://www.oca.org/parishes/state/AK"]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 0,
+      "result": "No Alaska body on the current diocesan roster.",
+      "sources": ["https://www.acrod.org/directories/search/parishes"]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 0,
+      "result": "No Alaska body on the current Serbian unified roster.",
+      "sources": ["https://www.serborth.org/map"]
+    },
+    {
+      "parent": "serbian-midwestern",
+      "current_count": 0,
+      "result": "No Alaska body on the current Serbian unified roster.",
+      "sources": ["https://www.serborth.org/map"]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 0,
+      "result": "No Alaska body on the current UOC of the USA roster.",
+      "sources": ["https://www.uocofusa.org/parishes"]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 0,
+      "result": "No Alaska body on the current Romanian Metropolia roster.",
+      "sources": ["https://mitropolia.us/index.php/en/structure/parishes"]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 0,
+      "result": "No current Alaska body on the Bulgarian Diocese roster. The dated St. Innocent Academy listing remains held.",
+      "sources": ["https://www.bulgariandiocese.org/parishes"]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 0,
+      "result": "No Alaska body on the current Patriarchal Parishes roster.",
+      "sources": ["https://mospatusa.com/parishdirectory.html"]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 0,
+      "result": "No Alaska body on the current Macedonian diocesan roster.",
+      "sources": ["https://www.mpc-usa.org/"]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "result": "No Alaska body on the current Georgian diocesan roster.",
+      "sources": ["https://namerica.eparchy.ge/"]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 0,
+      "result": "No current canonical OCU body with an Alaska address was found.",
+      "sources": ["https://www.pomisna.info/"]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "result": "No Alaska body on the current Albanian Archdiocese roster.",
+      "sources": ["https://albanianarchdiocese.org/parishes"]
+    },
+    {
+      "parent": "ep-slavic-vicariate",
+      "current_count": 0,
+      "result": "No Alaska body on the current Slavic Vicariate roster.",
+      "sources": ["https://www.slavonic.org/en/parishes"]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 0,
+      "result": "No Alaska body on the current Palestinian-Jordanian Vicariate roster.",
+      "sources": ["https://www.pjvic.org/"]
+    },
+    {
+      "parent": "ep-mon-st-irene",
+      "current_count": 0,
+      "result": "No Alaska dependency on the current St. Irene Chrysovalantou roster.",
+      "sources": ["https://www.stirenevicariate.org/"]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "us-ak-hold-oca-anchorage-saint-alexis",
+      "name": "St. Alexis Mission",
+      "location": "Anchorage, Alaska",
+      "claimed_parent": "oca-alaska",
+      "status": "hold",
+      "reason": "The dated Assembly directory lists the mission, but it is absent from the current OCA Alaska roster.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=1",
+        "https://www.oca.org/parishes/state/AK"
+      ]
+    },
+    {
+      "candidate_id": "us-ak-hold-bulgarian-kodiak-saint-innocent-academy",
+      "name": "Saint Innocent Academy",
+      "location": "Kodiak, Alaska",
+      "claimed_parent": "bulgarian-usa",
+      "status": "hold",
+      "reason": "The dated Assembly directory lists the academy, but it is absent from the current Bulgarian Diocese roster.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=1",
+        "https://www.bulgariandiocese.org/parishes"
+      ]
+    },
+    {
+      "candidate_id": "us-ak-hold-rocor-saint-james-the-just",
+      "name": "St. James the Just Orthodox Church",
+      "location": "Alaska, exact location unresolved",
+      "claimed_parent": "ru-western-america-rocor",
+      "status": "hold",
+      "reason": "Current ROCOR and Assembly records do not provide a consistent exact current location or a locally controlled source.",
+      "sources": [
+        "https://directory.synod.com/listings/",
+        "https://www.rocor-wr.org/parishes",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=1"
+      ]
+    },
+    {
+      "candidate_id": "us-ak-hold-rocor-homer-old-rite-community",
+      "name": "Unnamed Old Rite community",
+      "location": "Homer, Alaska",
+      "claimed_parent": "ru-western-america-rocor",
+      "status": "hold",
+      "reason": "An official ROCOR account confirms the reception and ordination of a priest and flock from Homer, but no current competent roster supplies a body name or worship address.",
+      "sources": [
+        "https://www.synod.com/synod/eng2025/20250205_enerie.html",
+        "https://directory.synod.com/listings/"
+      ]
+    }
+  ],
+  "reconciliations": [
+    {
+      "row_id": "oca-alaska-current-roster-count",
+      "result": "The current state roster contains 93 unique detail records. That live record count controls over older narrative totals.",
+      "sources": ["https://www.oca.org/parishes/state/AK"]
+    },
+    {
+      "row_id": "alaska-assembly-reconciliation",
+      "result": "Thirty of 32 dated Assembly rows match current bodies, two are held, and 69 current bodies are absent from that directory.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=1",
+        "https://www.oca.org/parishes/state/AK"
+      ]
+    },
+    {
+      "row_id": "us-ak-oca-anchorage-protecting-veil-of-the-theotokos",
+      "result": "The body appears on both the OCA state and monastic rosters and is published once as a monastic community.",
+      "sources": [
+        "https://www.oca.org/parishes/state/AK",
+        "https://www.oca.org/monasteries"
+      ]
+    },
+    {
+      "row_id": "us-ak-oca-kodiak-holy-resurrection",
+      "result": "The current parish site redirects to its controlled Square site, which is retained as the body website.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-ak-kodhrc",
+        "https://holy-resurrection-cathedr-678584.square.site/"
+      ]
+    },
+    {
+      "row_id": "us-ak-antiochian-homer-all-saints-america",
+      "result": "The current body-controlled contact page supplies the physical and mailing addresses and supplements the jurisdiction roster.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.homerorthodoxy.org/contact"
+      ]
+    },
+    {
+      "row_id": "serbian-ouzinkie-skete-pair",
+      "result": "The two Ouzinkie sketes have separate current official detail records and are retained as distinct worship bodies.",
+      "sources": [
+        "https://www.serborth.org/map",
+        "https://www.serborth.org/parishes?id=401&type=details",
+        "https://www.serborth.org/parishes?id=402&type=details"
+      ]
+    }
+  ],
+  "contact_exclusions": [
+    {
+      "row_id": "us-ak-oca-chenega-bay-nativity-of-the-theotokos",
+      "reason": "No public current email or phone appears on the competent roster record.",
+      "sources": ["https://www.oca.org/parishes/oca-ak-chentc"]
+    },
+    {
+      "row_id": "us-ak-oca-nanwalek-ss-sergius-herman-of-valaam",
+      "reason": "No public current email or phone appears on the competent roster record.",
+      "sources": ["https://www.oca.org/parishes/oca-ak-egcssh"]
+    },
+    {
+      "row_id": "us-ak-oca-spruce-island-ss-sergius-herman-of-valaam",
+      "reason": "No public current email or phone appears on the competent roster record.",
+      "sources": ["https://www.oca.org/parishes/oca-ak-spinvm"]
+    },
+    {
+      "row_id": "us-ak-oca-ohagamiut-saint-vladimir",
+      "reason": "No public current email or phone appears on the competent roster record.",
+      "sources": ["https://www.oca.org/parishes/oca-ak-yuksvc"]
+    }
+  ],
+  "site_exclusions": [],
+  "notes": [
+    "Public clergy-linked contacts are retained when the competent current source publishes them.",
+    "Commented or hidden legacy contacts in roster markup are not treated as current public contact data.",
+    "Map-only and search-only leads are held unless a competent current Church source establishes canonical affiliation and identity."
+  ]
+}
