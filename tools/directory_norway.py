@@ -104,7 +104,8 @@ OCU_HOLY_VOLODYMYR = (
 
 
 def row(row_id, parent, name, local, sources, rank="Parish", kind="parish",
-        address=None, site=None):
+        address=None, site=None, country="NO", emails=None, phones=None,
+        contact_sources=None):
     value = {
         "id": row_id,
         "parent": parent,
@@ -112,13 +113,20 @@ def row(row_id, parent, name, local, sources, rank="Parish", kind="parish",
         "rank": rank,
         "name": name,
         "local": local,
-        "country": "NO",
+        "country": country,
         "sources": sources,
     }
     if address:
         value["address"] = address
     if site:
         value["site"] = site
+    if emails:
+        value["emails"] = list(emails)
+    if phones:
+        value["phones"] = list(phones)
+    if emails or phones:
+        value["contact_checked"] = CHECKED
+        value["contact_sources"] = list(contact_sources or sources)
     return value
 
 
@@ -162,7 +170,9 @@ ROWS = {
             "no-ro-svalbard-seraphim-antipa-mission", "ro-northern-europe",
             "Mission of Saints Seraphim of Sarov and Antipa of Calapodesti in Svalbard",
             "Misiunea Sfinții Cuvioși Serafim de Sarov și Antipa de la Calapodești",
-            [RO_PARISHES, RO_MAP], rank="Mission",
+            [RO_PARISHES, RO_MAP], rank="Mission", country="SJ",
+            emails=["ardelean.alexandru@yahoo.com"],
+            phones=["+47 40 591 303"], contact_sources=[RO_PARISHES],
         ),
         row(
             "no-ro-alesund-nursing-icon-myrrhbearers-niculitel", "ro-northern-europe",
@@ -377,12 +387,14 @@ ROWS = {
             "no-mp-svalbard-community", "no-mp-deanery",
             "Russian Orthodox Community on Svalbard", "Menigheten på Svalbard",
             [MP_SVALBARD, MP_NORWAY], rank="Parish Community", site=MP_SVALBARD,
+            country="SJ",
         ),
         row(
             "no-mp-barentsburg-dormition-house-church", "no-mp-svalbard-community",
             "Dormition House Church in Barentsburg", "Uspenie huskirke i Barentsburg",
             [MP_SVALBARD], rank="House Church",
             address=["Barentsburg Cultural Centre", "Barentsburg, Svalbard, Norway"],
+            country="SJ",
         ),
         row(
             "no-mp-barentsburg-operafjellet-memorial-chapel", "no-mp-svalbard-community",
@@ -390,6 +402,7 @@ ROWS = {
             "Ortodoks minnekapell for flyulykken ved Operafjellet",
             [MP_SVALBARD], rank="Memorial Chapel",
             address=["Barentsburg, Svalbard, Norway"],
+            country="SJ",
         ),
     ],
     "ru-murmansk": [
@@ -784,8 +797,8 @@ def build():
             if item.get("kind") not in allowed_kinds:
                 raise ValueError("%s has unsupported kind: %s" %
                                  (row_id, item.get("kind")))
-            if item.get("country") != "NO":
-                raise ValueError("%s is outside Norway" % row_id)
+            if item.get("country") not in {"NO", "SJ"}:
+                raise ValueError("%s is outside Norway and Svalbard" % row_id)
             if not item.get("name") or not item.get("local"):
                 raise ValueError("%s lacks a name" % row_id)
             if item.get("site") and not item["site"].startswith("http"):
@@ -796,7 +809,7 @@ def build():
         payloads[parent] = {
             "v": 1,
             "parent": parent,
-            "country": "NO",
+            "countries": sorted({item["country"] for item in rows}),
             "rows": rows,
         }
     actual = {parent: len(payload["rows"])
@@ -838,7 +851,7 @@ def manifest(payloads=None):
         parent: {
             "url": "/data/directory/%s.v1.json" % parent,
             "count": len(payload["rows"]),
-            "country": "NO",
+            "countries": payload["countries"],
             "merge_required": True,
         }
         for parent, payload in sorted(payloads.items())

@@ -157,6 +157,7 @@ import directory_phokis_country
 import directory_poland
 import directory_polyane_country
 import directory_qatar
+import directory_remote_territories_remaining
 import directory_romania
 import directory_rwanda
 import directory_samos_country
@@ -379,6 +380,7 @@ SOURCE_MODULES = (
     directory_poland,
     directory_polyane_country,
     directory_qatar,
+    directory_remote_territories_remaining,
     directory_romania,
     directory_rwanda,
     directory_samos_country,

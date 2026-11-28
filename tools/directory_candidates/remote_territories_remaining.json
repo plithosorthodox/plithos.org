@@ -1,0 +1,321 @@
+{
+  "v": 1,
+  "countries": [
+    "BV",
+    "CC",
+    "CK",
+    "CX",
+    "FK",
+    "GS",
+    "HM",
+    "IO",
+    "NF",
+    "NU",
+    "PM",
+    "PN",
+    "SH",
+    "SJ",
+    "TF",
+    "TK",
+    "UM",
+    "WF"
+  ],
+  "checked": "2026-11-28",
+  "method": "Current official Church rosters controlled publication. Search engines and map listings were used only to discover leads. An exact current parish, mission, chapel, monastery, community, or recurring worship site was required. Territorial responsibility, a historical chaplaincy, transient faithful, and a sovereign-state roster without a target-territory body were not converted into rows.",
+  "published_summary": {
+    "by_country": {
+      "SJ": 4
+    },
+    "by_parent": {
+      "ro-northern-europe": 1,
+      "russia": 3
+    },
+    "total": 4,
+    "contact_bodies": 1,
+    "email_bodies": 1,
+    "phone_bodies": 1,
+    "public_email_values": 1,
+    "public_phone_values": 1,
+    "body_owned_sites": 1,
+    "address_bodies": 2
+  },
+  "hold_summary": {
+    "by_country": {
+      "CX": 1
+    },
+    "by_jurisdiction": {
+      "Russian Orthodox Church Outside of Russia": 1
+    },
+    "total": 1
+  },
+  "candidates": [
+    {
+      "candidate_id": "cx-rocor-historical-detention-centre-chaplaincy",
+      "country": "CX",
+      "jurisdiction": "Russian Orthodox Church Outside of Russia",
+      "name": "Historical Orthodox chaplaincy at the Christmas Island detention centre",
+      "status": "held",
+      "reason": "The official diocesan obituary says Father David Lloyd worked at the detention centre and served there as a chaplain from 2010 to 2011. It names no parish, mission, chapel, monastery, organized community, recurring worship site, or current successor body. A past personal chaplaincy is not a current directory row.",
+      "sources": [
+        "https://rocor.org.au/his-grace-bishop-george-of-canberra-leads-funeral-service-for-priest-david-lloyd/",
+        "https://directory.synod.com/listings/"
+      ]
+    }
+  ],
+  "country_audit": [
+    {
+      "country": "BV",
+      "publishable": 0,
+      "held": 0,
+      "result": "Current official Scandinavian rosters name no exact current body on Bouvet Island. This is a bounded roster result, not an inference from remoteness or population.",
+      "sources": [
+        "https://gomos.se/en/about-the-metropolis/parishes/",
+        "https://www.ortodoks.no/",
+        "https://episcopiascandinavia.se/wp-content/uploads/2026/10/3.-MOBIL_harta_parohii_Scandinavia_v3.html"
+      ]
+    },
+    {
+      "country": "CC",
+      "publishable": 0,
+      "held": 0,
+      "result": "Current official Australian and Oceania rosters name no exact current body on the Cocos (Keeling) Islands.",
+      "sources": [
+        "https://greekorthodox.org.au/wp-json/wp/v2/churches_locations?per_page=100",
+        "https://directory.synod.com/listings/",
+        "https://www.antiochian.org.au/portfolio_category/australian-parishes/"
+      ]
+    },
+    {
+      "country": "CK",
+      "publishable": 0,
+      "held": 0,
+      "result": "Current official New Zealand and Pacific rosters name no exact current body in the Cook Islands.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-neas-zilandias/",
+        "https://directory.synod.com/listings/",
+        "https://roeanz.com.au/eparhia/noua-zeelanda"
+      ]
+    },
+    {
+      "country": "CX",
+      "publishable": 0,
+      "held": 1,
+      "result": "Current official Australian and Oceania rosters name no exact current Christmas Island body. A documented 2010 to 2011 personal chaplaincy remains held as historical activity.",
+      "sources": [
+        "https://greekorthodox.org.au/wp-json/wp/v2/churches_locations?per_page=100",
+        "https://directory.synod.com/listings/",
+        "https://rocor.org.au/his-grace-bishop-george-of-canberra-leads-funeral-service-for-priest-david-lloyd/"
+      ]
+    },
+    {
+      "country": "FK",
+      "publishable": 0,
+      "held": 0,
+      "result": "Current official British Isles and South American rosters name no exact current Eastern Orthodox body in the Falkland Islands. Transient Orthodox residents or visitors are not an organized body.",
+      "sources": [
+        "https://www.thyateira.org.uk/category/archdiocese/communities/",
+        "https://ec-patr.org/entities/iera-mitropoli-mpoyenos-aires/",
+        "https://southamerica.cerkov.ru/xramy-eparxii/"
+      ]
+    },
+    {
+      "country": "GS",
+      "publishable": 0,
+      "held": 0,
+      "result": "Current official British Isles and South American rosters name no exact current body in South Georgia and the South Sandwich Islands.",
+      "sources": [
+        "https://www.thyateira.org.uk/category/archdiocese/communities/",
+        "https://directory.synod.com/listings/",
+        "https://ec-patr.org/entities/iera-mitropoli-mpoyenos-aires/"
+      ]
+    },
+    {
+      "country": "HM",
+      "publishable": 0,
+      "held": 0,
+      "result": "Current official Australian and Oceania rosters name no exact current body on Heard Island or the McDonald Islands.",
+      "sources": [
+        "https://greekorthodox.org.au/wp-json/wp/v2/churches_locations?per_page=100",
+        "https://directory.synod.com/listings/",
+        "https://www.antiochian.org.au/portfolio_category/australian-parishes/"
+      ]
+    },
+    {
+      "country": "IO",
+      "publishable": 0,
+      "held": 0,
+      "result": "Current official British, African, and worldwide diaspora rosters name no exact current body in the British Indian Ocean Territory.",
+      "sources": [
+        "https://www.thyateira.org.uk/category/archdiocese/communities/",
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-antananarivo-and-north-madagascar/?lang=en",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "country": "NF",
+      "publishable": 0,
+      "held": 0,
+      "result": "Current official Australian and Oceania rosters name no exact current body on Norfolk Island.",
+      "sources": [
+        "https://greekorthodox.org.au/wp-json/wp/v2/churches_locations?per_page=100",
+        "https://directory.synod.com/listings/",
+        "https://www.antiochian.org.au/portfolio_category/australian-parishes/"
+      ]
+    },
+    {
+      "country": "NU",
+      "publishable": 0,
+      "held": 0,
+      "result": "Current official New Zealand and Pacific rosters name no exact current body in Niue.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-neas-zilandias/",
+        "https://directory.synod.com/listings/",
+        "https://roeanz.com.au/eparhia/noua-zeelanda"
+      ]
+    },
+    {
+      "country": "PM",
+      "publishable": 0,
+      "held": 0,
+      "result": "Current official France and overseas rosters name no exact current body in Saint Pierre and Miquelon.",
+      "sources": [
+        "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-dom-tom.htm",
+        "https://mgro.fr/fr/paroisses/",
+        "https://cerkov-ru.com/api/v1/map/parishes?locale=fr&bbox=-10%2C40%2C15%2C55&country_code=FRA"
+      ]
+    },
+    {
+      "country": "PN",
+      "publishable": 0,
+      "held": 0,
+      "result": "Current official New Zealand, Pacific, and British rosters name no exact current body in the Pitcairn Islands.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-neas-zilandias/",
+        "https://directory.synod.com/listings/",
+        "https://www.thyateira.org.uk/category/archdiocese/communities/"
+      ]
+    },
+    {
+      "country": "SH",
+      "publishable": 0,
+      "held": 0,
+      "result": "Current official British Isles and worldwide diaspora rosters name no exact current body in Saint Helena, Ascension, or Tristan da Cunha.",
+      "sources": [
+        "https://www.thyateira.org.uk/category/archdiocese/communities/",
+        "https://www.sourozh.org/parishes-eng",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "country": "SJ",
+      "publishable": 4,
+      "held": 0,
+      "result": "Four exact current Svalbard bodies are published: one Romanian mission, one Russian Orthodox community, and the community's Dormition house church and Operafjellet memorial chapel in Barentsburg. Current official rosters name no exact Jan Mayen body.",
+      "sources": [
+        "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-norvegiei/",
+        "https://www.ortodoks.no/svalbard",
+        "https://gomos.se/en/about-the-metropolis/parishes/"
+      ]
+    },
+    {
+      "country": "TF",
+      "publishable": 0,
+      "held": 0,
+      "result": "Current official France and overseas rosters name no exact current body in the French Southern Territories.",
+      "sources": [
+        "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-dom-tom.htm",
+        "https://mgro.fr/fr/paroisses/",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "country": "TK",
+      "publishable": 0,
+      "held": 0,
+      "result": "Current official New Zealand and Pacific rosters name no exact current body in Tokelau.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-neas-zilandias/",
+        "https://directory.synod.com/listings/",
+        "https://roeanz.com.au/eparhia/noua-zeelanda"
+      ]
+    },
+    {
+      "country": "UM",
+      "publishable": 0,
+      "held": 0,
+      "result": "Current official United States parish rosters name no exact current body in the United States Minor Outlying Islands.",
+      "sources": [
+        "https://www.oca.org/parishes",
+        "https://www.goarch.org/parishes",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "country": "WF",
+      "publishable": 0,
+      "held": 0,
+      "result": "Current official France, overseas, and Pacific rosters name no exact current body in Wallis and Futuna.",
+      "sources": [
+        "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-dom-tom.htm",
+        "https://ec-patr.org/entities/iera-mitropoli-neas-zilandias/",
+        "https://directory.synod.com/listings/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Moscow Patriarchate and Romanian Orthodox Diocese of Northern Europe in Svalbard",
+      "result": "The current official Russian and Romanian pages establish four exact bodies on Svalbard. Their country classification is corrected from Norway to the distinct ISO territory code SJ. The Romanian page explicitly directs Svalbard inquiries to the Oslo parish, whose public priest contact is retained. The Russian page publishes no Svalbard-specific email or phone.",
+      "sources": [
+        "https://www.ortodoks.no/svalbard",
+        "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-norvegiei/",
+        "https://episcopiascandinavia.se/wp-content/uploads/2026/10/3.-MOBIL_harta_parohii_Scandinavia_v3.html"
+      ]
+    },
+    {
+      "jurisdiction": "Ecumenical, Antiochian, Romanian, Serbian, Russian, Bulgarian, Macedonian, and Ukrainian Oceania structures",
+      "result": "Their current official rosters were checked for the Pacific and Australian-administered territories in this audit. They name no additional exact current body. Territorial scope and broad missionary responsibility were not treated as bodies.",
+      "sources": [
+        "https://greekorthodox.org.au/wp-json/wp/v2/churches_locations?per_page=100",
+        "https://ec-patr.org/entities/iera-mitropoli-neas-zilandias/",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "jurisdiction": "Ecumenical, Moscow, Romanian, Antiochian, Serbian, and ROCOR British Isles structures",
+      "result": "Their current official rosters were checked for the British overseas territories in this audit. They name no additional exact current body.",
+      "sources": [
+        "https://www.thyateira.org.uk/category/archdiocese/communities/",
+        "https://www.sourozh.org/parishes-eng",
+        "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf"
+      ]
+    },
+    {
+      "jurisdiction": "Ecumenical, Romanian, Moscow, Serbian, Bulgarian, Macedonian, and Ukrainian structures in France and its overseas territories",
+      "result": "Their current official rosters were checked for Saint Pierre and Miquelon, the French Southern Territories, and Wallis and Futuna. They name no exact current body in those territories.",
+      "sources": [
+        "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-dom-tom.htm",
+        "https://mgro.fr/fr/paroisses/",
+        "https://cerkov-ru.com/api/v1/map/parishes?locale=fr&bbox=-10%2C40%2C15%2C55&country_code=FRA"
+      ]
+    },
+    {
+      "jurisdiction": "Canonical South American structures",
+      "result": "Current Ecumenical, Antiochian, Serbian, Moscow, ROCOR, and Romanian South American rosters were checked for the Falklands and South Georgia. They name no exact current body in either territory.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-mpoyenos-aires/",
+        "https://iglesiaortodoxa.ar/parroquias",
+        "https://southamerica.cerkov.ru/xramy-eparxii/"
+      ]
+    },
+    {
+      "jurisdiction": "Other canonical Local Churches and diaspora structures",
+      "result": "No additional exact current body is published without a competent first-party jurisdictional citation. This records bounded current-roster results for the audited territories and does not claim that private faithful, visitors, or occasional services cannot exist.",
+      "sources": [
+        "https://ec-patr.org/en/ecumenical-patriarchate/directory/",
+        "https://directory.synod.com/listings/",
+        "https://www.oca.org/parishes"
+      ]
+    }
+  ]
+}
