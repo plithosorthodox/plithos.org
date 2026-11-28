@@ -18,6 +18,8 @@ import json
 import sys
 from pathlib import Path
 
+import directory_east_asia_remaining
+
 import directory_australia
 import directory_colombia
 import directory_central_america_south
@@ -281,6 +283,10 @@ ROWS = {
     ],
 }
 
+ROWS["ru-korea"].extend(
+    directory_east_asia_remaining.build()["ru-korea"]["rows"]
+)
+
 # The ROCOR diocese spans Australia, New Zealand, and parts of Asia. Keep its
 # single public payload here while country modules retain their own audits.
 ROWS["ru-australia-and-new-zealand-rocor"].extend(
@@ -340,7 +346,7 @@ def build():
     allowed_kinds = {"parish", "monastery"}
     parent_countries = {
         "ep-korea": ["JP", "KR"],
-        "ru-korea": ["KR"],
+        "ru-korea": ["KP", "KR"],
         "ru-australia-and-new-zealand-rocor": [
             "AU", "CO", "ID", "KR", "NI", "NZ", "PH", "PK",
         ],
@@ -386,8 +392,8 @@ def build():
             payloads[parent]["countries"] = parent_countries[parent]
     if len(payloads["ep-korea"]["rows"]) != 12:
         raise ValueError("the Ecumenical Patriarchate branch must have 12 rows")
-    if len(payloads["ru-korea"]["rows"]) != 7:
-        raise ValueError("the Moscow Patriarchate branch must have 7 rows")
+    if len(payloads["ru-korea"]["rows"]) != 8:
+        raise ValueError("the Moscow Patriarchate branch must have 8 rows")
     if len(payloads["ru-australia-and-new-zealand-rocor"]["rows"]) != 75:
         raise ValueError("the ROCOR branch must have 75 rows")
     return payloads
@@ -465,7 +471,7 @@ def main():
         for error in errors:
             print(error, file=sys.stderr)
         return 1
-    print("Korea and shared ROCOR branches: 89 subordinate bodies")
+    print("Korea and shared ROCOR branches: 90 subordinate bodies")
     return 0
 
 

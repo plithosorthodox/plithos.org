@@ -1,0 +1,67 @@
+{
+  "v": 1,
+  "country": "NE",
+  "checked": "2026-11-28",
+  "method": "Current official patriarchal, exarchal, and competent regional sources controlled publication. Search engines and maps were used only to discover competent first-party sources. Territorial responsibility and country names in a scope list were not converted into an invented parish or community.",
+  "published_summary": {
+    "by_country": {},
+    "by_parent": {},
+    "total": 0,
+    "contact_bodies": 0,
+    "email_bodies": 0,
+    "phone_bodies": 0,
+    "public_email_values": 0,
+    "public_phone_values": 0,
+    "body_owned_sites": 0,
+    "address_bodies": 0
+  },
+  "candidates": [
+    {
+      "candidate_id": "ne-ru-territorial-scope",
+      "country": "NE",
+      "name": "Niger within the Diocese of Northern Africa",
+      "status": "audited - no exact current separately named worship body",
+      "reason": "The current diocesan page includes Niger in territorial responsibility. Its current active-parish summary names ten countries and excludes Niger, and its country-by-country roster gives no Niger parish, chapel, monastery, mission station, or organized community.",
+      "sources": [
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
+      ]
+    },
+    {
+      "candidate_id": "ne-ax-current-regional-audit",
+      "country": "NE",
+      "name": "Niger in the current Alexandrian regional structure",
+      "status": "audited - no exact current separately named worship body",
+      "reason": "The current hierarchy and the current Nigeria archdiocesan profile were checked. They identify the competent western African hierarchy and its published seat and contacts but name no exact Niger body. No organization name is inferred from regional oversight.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-nigirias/",
+        "https://www.patriarchateofalexandria.com/archdioceses/?lang=en"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Moscow Patriarchate, Diocese of Northern Africa",
+      "result": "Niger is current territorial scope but not one of the ten countries in which the current roster reports active parishes. No exact Niger body appears in the detailed roster.",
+      "sources": [
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
+      ]
+    },
+    {
+      "jurisdiction": "Patriarchate of Alexandria",
+      "result": "The current hierarchy and regional profile name no exact current parish, monastery, chapel, or organized worship community in Niger.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-nigirias/",
+        "https://www.patriarchateofalexandria.com/archdioceses/?lang=en"
+      ]
+    },
+    {
+      "jurisdiction": "Other canonical Local Church and diaspora rosters",
+      "result": "Current canonical regional directories were checked without establishing an additional exact Niger body. This is a bounded current-source result rather than a general historical absence claim.",
+      "sources": [
+        "https://directory.synod.com/listings/",
+        "https://www.antiochian.org.au/",
+        "https://orthodoxchurchnigeria.org"
+      ]
+    }
+  ]
+}

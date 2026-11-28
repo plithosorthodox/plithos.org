@@ -1,0 +1,196 @@
+{
+  "v": 1,
+  "countries": [
+    "AF",
+    "BD",
+    "BT",
+    "MV",
+    "NP"
+  ],
+  "checked": "2026-11-28",
+  "method": "Current official patriarchal, synodal, diocesan, mission, and parish rosters controlled publication. Search and map results were used only to find leads. A territorial assignment, a historical statement, a single pastoral visit, or a claim without a current competent canonical source was not converted into a body row. The existing India, Pakistan, and Sri Lanka packages were revalidated and were not duplicated.",
+  "published_summary": {
+    "by_country": {
+      "AF": 0,
+      "BD": 0,
+      "BT": 0,
+      "MV": 0,
+      "NP": 0
+    },
+    "by_parent": {},
+    "total": 0,
+    "contact_bodies": 0,
+    "email_bodies": 0,
+    "phone_bodies": 0,
+    "public_email_values": 0,
+    "public_phone_values": 0,
+    "body_owned_sites": 0,
+    "address_bodies": 0
+  },
+  "hold_summary": {
+    "by_country": {
+      "AF": 0,
+      "BD": 0,
+      "BT": 0,
+      "MV": 0,
+      "NP": 0
+    },
+    "by_jurisdiction": {},
+    "total": 0
+  },
+  "reconciled_existing_packages": [
+    {
+      "package": "directory_india.py",
+      "published_by_country": {
+        "IN": 26
+      },
+      "audited_zero": [],
+      "result": "The existing India package remains authoritative and publishes 24 bodies of the Ecumenical Patriarchate and 2 bodies of the Moscow Patriarchate. No India row is repeated here.",
+      "sources": [
+        "https://omsgsa.org/parishes-india",
+        "https://patriarchia.ru/article/123865",
+        "https://mospat.ru/en/news/92624/"
+      ]
+    },
+    {
+      "package": "directory_south_asia_neighbors.py",
+      "published_by_country": {
+        "LK": 7,
+        "PK": 10
+      },
+      "audited_zero": [
+        "AF",
+        "BD",
+        "MV",
+        "NP"
+      ],
+      "result": "The existing neighbors package remains authoritative for 10 Pakistan bodies and 7 Sri Lanka bodies. Its current zero-body audits for Afghanistan, Bangladesh, the Maldives, and Nepal were revalidated and are not repeated as rows here.",
+      "sources": [
+        "https://omsgsa.org/about-us",
+        "https://omsgsa.org/parishes",
+        "https://sinmis.ru/sostoyalas-vosmaya-missionerskaya-ekspedicziya-sinodalnogo-missionerskogo-otdela-v-shri-lanku/"
+      ]
+    }
+  ],
+  "candidates": [],
+  "exclusions": [
+    {
+      "exclusion_id": "south-asia-oriental-orthodox-bodies",
+      "countries": [
+        "AF",
+        "BD",
+        "BT",
+        "MV",
+        "NP"
+      ],
+      "name": "Oriental Orthodox bodies and institutions",
+      "status": "excluded - outside canonical Eastern Orthodox scope",
+      "reason": "Armenian Apostolic, Coptic, Ethiopian, Eritrean, Syriac Orthodox, Malankara Orthodox, and other Oriental Orthodox leads are not Eastern Orthodox directory bodies and were not published.",
+      "sources": [
+        "https://omsgsa.org/marriage",
+        "https://orthodoxalbania.org/2026/en/patriarchates-and-autocephalous-churches/"
+      ]
+    },
+    {
+      "exclusion_id": "bt-ep-territorial-assignment-only",
+      "countries": [
+        "BT"
+      ],
+      "name": "Bhutan territorial assignment without an exact worship body",
+      "status": "excluded - jurisdictional scope is not a body",
+      "reason": "The official 2023 Ecumenical Patriarchate directory included Bhutan in the Holy Metropolitanate of Singapore, while the Metropolitanate's current scope page omits Bhutan. Its current parish roster names no Bhutan parish or community. This boundary difference does not establish an exact current worship body and is therefore not published as one.",
+      "sources": [
+        "https://goa-yearbook.s3.amazonaws.com/2023-directory.pdf",
+        "https://omsgsa.org/about-us",
+        "https://omsgsa.org/parishes"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "audit_id": "south-asia-ep-singapore",
+      "jurisdiction": "Ecumenical Patriarchate, Holy Metropolitanate of Singapore and South Asia",
+      "countries": [
+        "AF",
+        "BD",
+        "BT",
+        "MV",
+        "NP"
+      ],
+      "result": "The current Metropolitanate scope page assigns Afghanistan, Bangladesh, the Maldives, and Nepal to the Metropolitanate, and the official 2023 directory also named Bhutan. The current parish index names bodies only in Singapore, India, Indonesia, Pakistan, and Malaysia. No exact current body in these five countries was established.",
+      "sources": [
+        "https://omsgsa.org/about-us",
+        "https://omsgsa.org/parishes",
+        "https://goa-yearbook.s3.amazonaws.com/2023-directory.pdf"
+      ]
+    },
+    {
+      "audit_id": "south-asia-moscow-rocor",
+      "jurisdiction": "Moscow Patriarchate and Russian Orthodox Church Outside Russia",
+      "countries": [
+        "AF",
+        "BD",
+        "BT",
+        "MV",
+        "NP"
+      ],
+      "result": "The current Patriarchal Exarchate of South-East Asia parish map and diocesan structure do not name a body in the five audited countries. The current ROCOR directory likewise establishes no parish, mission, chapel, monastery, or organized worship community there.",
+      "sources": [
+        "https://exarchate.asia/en/karta-prihodov/",
+        "https://exarchate.asia/en/patriarshij-ekzarhat/eparhii/",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "audit_id": "south-asia-serbian-romanian-bulgarian",
+      "jurisdiction": "Serbian, Romanian, and Bulgarian Orthodox Churches",
+      "countries": [
+        "AF",
+        "BD",
+        "BT",
+        "MV",
+        "NP"
+      ],
+      "result": "Current official diocesan and external-community rosters were checked. None establishes a current exact worship body in the five audited countries.",
+      "sources": [
+        "https://www.spc.rs/en/96.dioceses-of-the-soc.html",
+        "https://patriarhia.ro/en/organization-of-the-romanian-orthodox-church/external-representations-and-communities/",
+        "https://bg-patriarshia.bg/en/"
+      ]
+    },
+    {
+      "audit_id": "south-asia-georgian-oca-albanian",
+      "jurisdiction": "Georgian Orthodox Church, Orthodox Church in America, and Orthodox Church of Albania",
+      "countries": [
+        "AF",
+        "BD",
+        "BT",
+        "MV",
+        "NP"
+      ],
+      "result": "Current official eparchy, diocese, parish, and institutional rosters were checked. None establishes a current exact worship body in the five audited countries.",
+      "sources": [
+        "https://patriarchate.ge/",
+        "https://www.oca.org/parishes/search",
+        "https://orthodoxalbania.org/2026/en/church-organization-2026/"
+      ]
+    },
+    {
+      "audit_id": "south-asia-other-canonical-local-churches",
+      "jurisdiction": "Other canonical Local Churches and diaspora structures",
+      "countries": [
+        "AF",
+        "BD",
+        "BT",
+        "MV",
+        "NP"
+      ],
+      "result": "Targeted current official roster checks for the Patriarchates of Alexandria, Antioch, and Jerusalem, and the Churches of Cyprus, Greece, Poland, and the Czech Lands and Slovakia did not establish another separately constituted current worship body in the five audited countries.",
+      "sources": [
+        "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/en/links/metropolises-of-the-church-of-greece",
+        "https://churchofcyprus.org.cy/diikitiki_diathrosi",
+        "https://orthodoxalbania.org/2026/en/patriarchates-and-autocephalous-churches/"
+      ]
+    }
+  ]
+}

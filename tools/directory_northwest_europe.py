@@ -54,6 +54,7 @@ import directory_didymoteichon_country
 import directory_dodecanese_country
 import directory_drama_country
 import directory_dryinoupolis_country
+import directory_east_asia_remaining
 import directory_ecuador
 import directory_edessa_country
 import directory_elassona_country
@@ -137,6 +138,7 @@ import directory_nigeria
 import directory_north_atlantic
 import directory_north_macedonia
 import directory_norway
+import directory_pacific_islands_remaining
 import directory_palestine
 import directory_paronaxia_country
 import directory_paramythia_country
@@ -167,6 +169,7 @@ import directory_southern_indian_ocean
 import directory_central_africa_remaining
 import directory_horn_africa_remaining
 import directory_northwest_africa_remaining
+import directory_niger_remaining
 import directory_guinea_archdiocese_territory
 import directory_west_africa_accra_benin
 import directory_slovenia
@@ -197,6 +200,7 @@ import directory_sudan
 import directory_south_sudan
 import directory_south_africa
 import directory_south_asia_neighbors
+import directory_south_asia_remaining
 import directory_tanzania
 import directory_syria
 import directory_turkey
@@ -268,6 +272,7 @@ SOURCE_MODULES = (
     directory_dodecanese_country,
     directory_drama_country,
     directory_dryinoupolis_country,
+    directory_east_asia_remaining,
     directory_ecuador,
     directory_edessa_country,
     directory_elassona_country,
@@ -350,6 +355,7 @@ SOURCE_MODULES = (
     directory_north_atlantic,
     directory_north_macedonia,
     directory_norway,
+    directory_pacific_islands_remaining,
     directory_palestine,
     directory_paronaxia_country,
     directory_paramythia_country,
@@ -379,6 +385,7 @@ SOURCE_MODULES = (
     directory_central_africa_remaining,
     directory_horn_africa_remaining,
     directory_northwest_africa_remaining,
+    directory_niger_remaining,
     directory_guinea_archdiocese_territory,
     directory_west_africa_accra_benin,
     directory_slovenia,
@@ -409,6 +416,7 @@ SOURCE_MODULES = (
     directory_south_sudan,
     directory_south_africa,
     directory_south_asia_neighbors,
+    directory_south_asia_remaining,
     directory_tanzania,
     directory_turkey,
     directory_ukraine_country,
@@ -450,6 +458,8 @@ def build():
     for module in SOURCE_MODULES:
         for parent, contribution in module.build().items():
             if parent in DIRECT_PARENTS or (
+                    module is directory_east_asia_remaining and
+                    parent == "ru-korea") or (
                     module is directory_united_states_georgia and
                     parent == "bulgarian-usa") or (
                     module is directory_united_states_florida and
@@ -586,9 +596,9 @@ def build():
         else:
             payload["countries"] = scope
     row_count = sum(len(p["rows"]) for p in payloads.values())
-    if len(payloads) != 464 or row_count != 37034:
+    if len(payloads) != 464 or row_count != 37035:
         raise ValueError(
-            "combined country branches must publish 464 parents and 37034 "
+            "combined country branches must publish 464 parents and 37035 "
             "rows, got %d parents and %d rows" %
             (len(payloads), row_count))
     return dict(sorted(payloads.items()))
@@ -657,7 +667,7 @@ def main():
         for error in errors:
             print(error, file=sys.stderr)
         return 1
-    print("Combined country branches: 464 parents, 37034 subordinate bodies")
+    print("Combined country branches: 464 parents, 37035 subordinate bodies")
     return 0
 
 
