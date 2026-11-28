@@ -1,0 +1,443 @@
+{
+  "v": 1,
+  "country": "US",
+  "states": ["MN", "WI"],
+  "checked": "2026-11-28",
+  "published_summary": {
+    "oca-midwest": 20,
+    "oca-romanian": 1,
+    "ep-chicago": 10,
+    "antiochian-na": 4,
+    "ru-mid-america-rocor": 8,
+    "serbian-midwestern": 6,
+    "uoc-usa": 4,
+    "romanian-americas": 1,
+    "worship_bodies": 54
+  },
+  "state_summary": {"MN": 21, "WI": 33},
+  "type_summary": {
+    "Church": 38,
+    "Mission": 8,
+    "Chapel": 5,
+    "Cathedral": 2,
+    "Monastery": 1
+  },
+  "contact_summary": {
+    "with_body_site": 43,
+    "with_email": 46,
+    "with_phone": 54,
+    "with_any_contact": 54
+  },
+  "contact_value_summary": {
+    "public_emails": 90,
+    "public_phones": 88
+  },
+  "held_summary": {"held_leads": 10, "held_bodies": 8},
+  "assembly_comparison": {
+    "dated_listings": 56,
+    "current_matches": 49,
+    "held_stale_closed_or_duplicate": 7,
+    "current_bodies_omitted": 5,
+    "sources": [
+      "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=29",
+      "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=56"
+    ]
+  },
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-midwest",
+      "current_count": 20,
+      "published_count": 20,
+      "sources": ["https://www.oca.org/parishes/state/MN", "https://www.oca.org/parishes/state/WI"]
+    },
+    {
+      "parent": "oca-romanian",
+      "current_count": 1,
+      "published_count": 1,
+      "sources": ["https://www.oca.org/parishes/state/MN", "https://www.oca.org/parishes/state/WI"]
+    },
+    {
+      "parent": "ep-chicago",
+      "current_count": 10,
+      "published_count": 10,
+      "sources": ["https://chicago.goarch.org/parishes/"]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 4,
+      "published_count": 4,
+      "sources": ["https://www.antiochian.us/parishes"]
+    },
+    {
+      "parent": "ru-mid-america-rocor",
+      "current_count": 8,
+      "published_count": 8,
+      "sources": ["https://directory.synod.com/listings/"]
+    },
+    {
+      "parent": "serbian-midwestern",
+      "current_count": 7,
+      "published_count": 6,
+      "sources": ["https://www.serborth.org/parishes", "https://newgracanica.org/parishes/"]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 4,
+      "published_count": 4,
+      "sources": ["https://www.uocofusa.org/directories_parishes"]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 1,
+      "published_count": 1,
+      "sources": ["https://www.mitropolia.us/index.php/en/structure/parish-directory/399-parish-directory"]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.acrod.org/directories/search/parishes"]
+    },
+    {
+      "parent": "oca-bulgarian",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.oca.org/parishes/state/MN", "https://www.oca.org/parishes/state/WI"]
+    },
+    {
+      "parent": "oca-west",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.oca.org/parishes/state/MN", "https://www.oca.org/parishes/state/WI"]
+    },
+    {
+      "parent": "ep-denver",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.denver.goarch.org/about/parishes"]
+    },
+    {
+      "parent": "ep-san-francisco",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://sanfran.goarch.org/parishes/"]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.easterndiocese.org/parishlistings"]
+    },
+    {
+      "parent": "serbian-western",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://westsrbdio.org/diocesan-news/"]
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://eadiocese.org/churches"]
+    },
+    {
+      "parent": "ru-western-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.wadiocese.org/churches"]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://mospatusa.com/parishdirectory.html"]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.bulgariandiocese.org/parishdirectory"]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.m-p-c.org/?page_id=164"]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.eklesia.us/georgian-orthodox-churches/"]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.ocuusa.com/parishes"]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://albanianarchdiocese.org/parishes"]
+    },
+    {
+      "parent": "ep-slavic-vicariate",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.goarch.org/-/vicariate-slavic-tradition"]
+    },
+    {
+      "parent": "ep-mon-st-irene",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.stirene.org/dependencies---iotaepsilonrho940-muepsilontau972chiiotaalpha.html"]
+    },
+    {
+      "parent": "ep-mon-alabama",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://www.goarch.org/parishes"]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 0,
+      "published_count": 0,
+      "sources": ["https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities"]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "us-mn-serbian-saint-paul-holy-trinity",
+      "parent": "serbian-midwestern",
+      "status": "hold-absent-current-roster",
+      "reason": "The dated Assembly result lists Holy Trinity in Saint Paul, but the current central Serbian roster does not. No current competent-jurisdiction source was found to confirm a worshiping body.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=29",
+        "https://www.serborth.org/parishes"
+      ]
+    },
+    {
+      "candidate_id": "us-mn-serbian-duluth-nativity-theotokos",
+      "parent": "serbian-midwestern",
+      "status": "hold-absent-current-roster",
+      "reason": "The dated Assembly result lists Nativity of the Theotokos in Duluth, but the current central Serbian roster does not. It is held pending current competent-jurisdiction confirmation.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=29",
+        "https://www.serborth.org/parishes"
+      ]
+    },
+    {
+      "candidate_id": "us-mn-serbian-hibbing-st-archangel-michael",
+      "parent": "serbian-midwestern",
+      "status": "hold-conflicting-current-status",
+      "reason": "The current central Serbian roster still lists the Hibbing church, but Minnesota's 2023 state nomination records that the congregation merged into St Basil in Chisholm and the Hibbing building closed. The listed body site remains a template without a current local schedule or contact, so the body is held until its present worship status is confirmed.",
+      "sources": [
+        "https://www.serborth.org/parishes",
+        "https://mn.gov/admin/assets/SRB_St.%20George%20Serbian%20Orthodox%20Church_tcm36-604610.pdf",
+        "https://saintarchangelmichael.org/"
+      ]
+    },
+    {
+      "candidate_id": "us-wi-goarch-appleton-st-nicholas",
+      "parent": "ep-chicago",
+      "status": "hold-merged-closed",
+      "reason": "The dated Assembly result retains St Nicholas in Appleton, but the current Metropolis roster omits it and the Metropolis records its official merger into Holy Trinity in Fond du Lac.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=56",
+        "https://chicago.goarch.org/parishes/",
+        "https://chicago.goarch.org/parish-makes-generous-donation-to-national-shrine/"
+      ]
+    },
+    {
+      "candidate_id": "us-wi-rocor-watertown-holy-zion",
+      "parent": "ru-mid-america-rocor",
+      "status": "hold-absent-current-roster",
+      "reason": "The dated Assembly result lists Holy Zion Western Rite Hermitage in Watertown, but the current ROCOR directory does not. No current body-owned source was found.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=56",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "candidate_id": "us-wi-rocor-kenosha-st-paul",
+      "parent": "ru-mid-america-rocor",
+      "status": "hold-absent-current-roster",
+      "reason": "The dated Assembly result lists St Paul Western Rite Orthodox Church in Kenosha, but the current ROCOR directory does not. No current body-owned source was found.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=56",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "candidate_id": "us-wi-rocor-madison-our-lady-tenderness",
+      "parent": "ru-mid-america-rocor",
+      "status": "hold-stale-duplicate",
+      "reason": "The dated Assembly result lists Our Lady of Tenderness at the same address as the current GOARCH Assumption parish. It is absent from the current ROCOR directory and is not published as a second worship body.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=56",
+        "https://directory.synod.com/listings/",
+        "https://chicago.goarch.org/parishes/"
+      ]
+    },
+    {
+      "candidate_id": "us-mn-rocor-fridley-st-seraphim-chapel-listing",
+      "parent": "ru-mid-america-rocor",
+      "status": "hold-duplicate-listing",
+      "reason": "The current ROCOR directory carries a separate chapel listing at the Resurrection community. The controlling church and skete listing already names that chapel, uses the same telephone, and is published once as the worship body.",
+      "sources": [
+        "https://directory.synod.com/listing/411/resurrection-of-christ-russian-orthodox-church/",
+        "https://directory.synod.com/listing/414/",
+        "https://resurrectionskete.org/"
+      ]
+    },
+    {
+      "candidate_id": "us-wi-rocor-madison-dormition-listing",
+      "parent": "ru-mid-america-rocor",
+      "status": "hold-duplicate-listing",
+      "reason": "The current ROCOR listing uses the exact address of Assumption Greek Orthodox Church, misstates the state as Alabama, and supplies no independent contact. It is held as a stale duplicate rather than published as another body.",
+      "sources": [
+        "https://directory.synod.com/listing/282/",
+        "https://chicago.goarch.org/parishes/",
+        "https://agocwi.org/"
+      ]
+    },
+    {
+      "candidate_id": "us-wi-serbian-racine-st-george-state-street",
+      "parent": "serbian-midwestern",
+      "status": "hold-absent-current-roster",
+      "reason": "The diocesan page retains a second St George entry at 826 State Street, but the current central Serbian roster lists only the Braun Road parish in Racine. The older entry is held pending current competent-jurisdiction confirmation.",
+      "sources": [
+        "https://newgracanica.org/parishes/",
+        "https://www.serborth.org/parishes"
+      ]
+    }
+  ],
+  "reconciliations": [
+    {
+      "row_id": "us-wi-oca-boscobel-st-paul-monastery",
+      "note": "The monastery was founded in 2026 and appears in the current OCA directory and body site although the dated Assembly Wisconsin result does not include it.",
+      "sources": ["https://www.oca.org/parishes/oca-mw-bscspm", "https://saintpaulsmonastery.org/"]
+    },
+    {
+      "row_id": "us-wi-oca-janesville-holy-apostles",
+      "note": "The current OCA directory and parent parish page confirm this worshiping chapel although the dated Assembly Wisconsin result does not include it.",
+      "sources": ["https://www.oca.org/parishes/oca-mw-jnvhac", "https://www.orthodoxmilwaukee.com/janesville-chapel"]
+    },
+    {
+      "row_id": "us-wi-oca-plymouth-st-maria-paris",
+      "note": "The current OCA directory confirms this worshiping chapel although the dated Assembly Wisconsin result does not include it.",
+      "sources": ["https://www.oca.org/parishes/oca-mw-plmmpc", "https://stmariachapels.com/"]
+    },
+    {
+      "row_id": "us-wi-oca-waukesha-holy-nativity",
+      "note": "The current OCA directory confirms this worshiping chapel although the dated Assembly Wisconsin result does not include it.",
+      "sources": ["https://www.oca.org/parishes/oca-mw-wkshnc", "https://stmariachapels.com/"]
+    },
+    {
+      "row_id": "us-wi-oca-waupaca-st-macrina",
+      "note": "The current OCA directory and parent parish page confirm this worshiping chapel although the dated Assembly Wisconsin result does not include it.",
+      "sources": ["https://www.oca.org/parishes/oca-mw-wpcsmy", "https://smocgb.com/waupaca"]
+    },
+    {
+      "row_id": "us-mn-rocor-fridley-resurrection",
+      "note": "The current body home page gives a new telephone and a second current email. Those body-owned contacts replace the older telephone retained by the ROCOR listing.",
+      "sources": ["https://directory.synod.com/listing/411/resurrection-of-christ-russian-orthodox-church/", "https://resurrectionskete.org/"]
+    },
+    {
+      "row_id": "us-wi-goarch-fond-du-lac-holy-trinity",
+      "note": "The Metropolis and current body page disagree on the assigned priest. The body page supplies the current local office, clergy, webmaster, and parish-president contacts, which control the published contacts.",
+      "sources": ["https://chicago.goarch.org/parishes/", "https://www.holytrinity.wi.goarch.org/contact_us/"]
+    },
+    {
+      "row_id": "us-wi-goarch-sheboygan-st-spyridon",
+      "note": "The current Metropolis roster supplies the current clergy contact while the body page retains an older assignment. The Metropolis contact controls publication.",
+      "sources": ["https://chicago.goarch.org/parishes/", "https://www.stspyridonsheboygan.org/"]
+    },
+    {
+      "row_id": "us-wi-antiochian-cedarburg-st-nicholas",
+      "note": "The current body contact page supplies the current parish and clergy telephones. Older clergy contact values retained by the Antiochian directory are not published.",
+      "sources": ["https://www.antiochian.us/parishes", "https://www.stnicholascedarburg.org/contact"]
+    },
+    {
+      "row_id": "us-wi-serbian-racine-st-george",
+      "note": "The current central Serbian roster gives the 262 office number. The diocesan page prints the same number with a 414 area code, while its clergy cell and email remain additional public contacts.",
+      "sources": ["https://www.serborth.org/parishes", "https://newgracanica.org/parishes/"]
+    },
+    {
+      "row_id": "us-mn-serbian-chisholm-st-basil-ostrog",
+      "note": "The current body site supplies the current local clergy phone and two public email forms. The central Serbian roster supplies two additional public numbers.",
+      "sources": ["https://www.serborth.org/parishes", "https://stbasilofostrog.org/contact"]
+    },
+    {
+      "row_id": "us-mn-romanian-south-saint-paul-st-stephen",
+      "note": "The Archdiocese detail supplies all four public parish and clergy-linked emails and telephones. Its listed body domain now redirects outside the parish and is not published as the body site.",
+      "sources": ["https://www.mitropolia.us/index.php/en/structure/parish-directory/308-st-stephen-romanian-orthodox-church-south-saint-paul-mn"]
+    }
+  ],
+  "contact_exclusions": [
+    {
+      "row_id": "us-mn-rocor-fridley-resurrection",
+      "value": "763-574-1001",
+      "reason": "The ROCOR detail retains the prior telephone; the current body home page labels 763-744-8601 as its new number.",
+      "sources": ["https://directory.synod.com/listing/411/resurrection-of-christ-russian-orthodox-church/", "https://resurrectionskete.org/"]
+    },
+    {
+      "row_id": "us-wi-antiochian-cedarburg-st-nicholas",
+      "value": "262-352-3346",
+      "reason": "The Antiochian directory retains an older clergy telephone; the current body contact page supplies the present clergy and parish telephones.",
+      "sources": ["https://www.antiochian.us/parishes", "https://www.stnicholascedarburg.org/contact"]
+    },
+    {
+      "row_id": "us-wi-antiochian-cedarburg-st-nicholas",
+      "value": "chevre@sbcglobal.net",
+      "reason": "The Antiochian directory retains an older clergy email not carried by the current body contact page.",
+      "sources": ["https://www.antiochian.us/parishes", "https://www.stnicholascedarburg.org/contact"]
+    },
+    {
+      "row_id": "us-wi-goarch-fond-du-lac-holy-trinity",
+      "value": "fatherathanasios@gmail.com",
+      "reason": "The Metropolis roster and current body page disagree on the assigned priest; the current body page supplies a different clergy contact and the local office contacts.",
+      "sources": ["https://chicago.goarch.org/parishes/", "https://www.holytrinity.wi.goarch.org/contact_us/"]
+    },
+    {
+      "row_id": "us-wi-serbian-racine-st-george",
+      "value": "414-554-7998",
+      "reason": "The diocesan page prints a 414 area code while the current central Serbian roster gives 262-554-7998 for the same office number.",
+      "sources": ["https://www.serborth.org/parishes", "https://newgracanica.org/parishes/"]
+    },
+    {
+      "row_id": "us-wi-serbian-milwaukee-st-sava-cathedral",
+      "value": "info@mysite.com",
+      "reason": "The body contact page exposes this as a website-template placeholder beside the real office address.",
+      "sources": ["https://www.stsava-milw.org/contact-us"]
+    },
+    {
+      "row_id": "us-mn-goarch-rochester-holy-anargyroi",
+      "value": "555-555-5555",
+      "reason": "The body site exposes this as a template number; the current Metropolis and body contacts give 507-282-1529.",
+      "sources": ["https://chicago.goarch.org/parishes/", "https://www.rochesterorthodoxchurch.org/"]
+    }
+  ],
+  "site_exclusions": [
+    {
+      "row_id": "us-mn-romanian-south-saint-paul-st-stephen",
+      "url": "https://sfantulstefan.org/",
+      "reason": "The Archdiocese retains this former parish domain, but it redirects to an unrelated gambling site and is not published as a body-owned website.",
+      "sources": ["https://www.mitropolia.us/index.php/en/structure/parish-directory/308-st-stephen-romanian-orthodox-church-south-saint-paul-mn"]
+    },
+    {
+      "row_id": "us-wi-rocor-edgar-kursk-icon",
+      "url": "https://orthodoxwisconsin.org/",
+      "reason": "The ROCOR listing retains this domain, but it did not resolve as a current body site and is not published.",
+      "sources": ["https://directory.synod.com/listing/560/kursk-icon-mission/"]
+    },
+    {
+      "row_id": "us-mn-serbian-duluth-st-george",
+      "url": "https://orthodoxduluth.org/",
+      "reason": "An older diocesan page retains this former domain; the current central Serbian roster points to the present body-owned site.",
+      "sources": ["https://www.serborth.org/parishes", "https://newgracanica.org/parishes/"]
+    }
+  ]
+}
