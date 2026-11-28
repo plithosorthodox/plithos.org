@@ -1,0 +1,331 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "NC",
+  "checked": "2026-11-28",
+  "scope": "Current canonical Orthodox worship bodies in North Carolina",
+  "published_summary": {
+    "oca-south": 8,
+    "oca-romanian": 2,
+    "oca": 1,
+    "ep-new-jersey": 13,
+    "antiochian-na": 4,
+    "ru-eastern-america-rocor": 5,
+    "acrod": 3,
+    "serbian-eastern": 2,
+    "uoc-usa": 2,
+    "mp-parishes-usa": 1,
+    "worship_bodies": 41
+  },
+  "type_summary": {
+    "Church": 28,
+    "Cathedral": 1,
+    "Mission": 8,
+    "Chapel": 2,
+    "Military Chapel": 1,
+    "Parish": 1
+  },
+  "contact_summary": {
+    "with_body_site": 32,
+    "with_email": 36,
+    "with_phone": 41,
+    "with_any_contact": 41
+  },
+  "assembly_comparison": {
+    "dated_listings": 27,
+    "current_matches": 27,
+    "held_stale_or_unconfirmed": 0,
+    "current_bodies_omitted": 14
+  },
+  "assembly_by_jurisdiction": [
+    {
+      "parent": "oca",
+      "dated_listings": 7,
+      "current_matches": 7,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 4
+    },
+    {
+      "parent": "ep-new-jersey",
+      "dated_listings": 11,
+      "current_matches": 11,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 2
+    },
+    {
+      "parent": "antiochian-na",
+      "dated_listings": 2,
+      "current_matches": 2,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 2
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "dated_listings": 2,
+      "current_matches": 2,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 3
+    },
+    {
+      "parent": "acrod",
+      "dated_listings": 2,
+      "current_matches": 2,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 1
+    },
+    {
+      "parent": "serbian-eastern",
+      "dated_listings": 2,
+      "current_matches": 2,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 0
+    },
+    {
+      "parent": "uoc-usa",
+      "dated_listings": 1,
+      "current_matches": 1,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 1
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "dated_listings": 0,
+      "current_matches": 0,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 1
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-south",
+      "current_count": 8,
+      "result": "Eight current Diocese of the South bodies are published from the OCA North Carolina roster.",
+      "sources": ["https://www.oca.org/parishes/state/NC"]
+    },
+    {
+      "parent": "oca-romanian",
+      "current_count": 2,
+      "result": "Two current Romanian Episcopate bodies are published from the OCA North Carolina roster.",
+      "sources": ["https://www.oca.org/parishes/state/NC"]
+    },
+    {
+      "parent": "oca",
+      "current_count": 1,
+      "result": "The current OCA roster places the St. Nicholas Military Chapel among the Stavropegial Institutions, so it is published directly under the OCA.",
+      "sources": [
+        "https://www.oca.org/parishes/state/NC",
+        "https://www.oca.org/parishes/oca-st-jckclj"
+      ]
+    },
+    {
+      "parent": "oca-washington",
+      "current_count": 0,
+      "result": "The current OCA state roster names no Archdiocese of Washington body in North Carolina.",
+      "sources": ["https://www.oca.org/parishes/state/NC"]
+    },
+    {
+      "parent": "oca-eastern-pa",
+      "current_count": 0,
+      "result": "The current OCA state roster names no Diocese of Eastern Pennsylvania body in North Carolina.",
+      "sources": ["https://www.oca.org/parishes/state/NC"]
+    },
+    {
+      "parent": "oca-midwest",
+      "current_count": 0,
+      "result": "The current OCA state roster names no Diocese of the Midwest body in North Carolina.",
+      "sources": ["https://www.oca.org/parishes/state/NC"]
+    },
+    {
+      "parent": "oca-western-pa",
+      "current_count": 0,
+      "result": "The current OCA state roster names no Archdiocese of Western Pennsylvania body in North Carolina.",
+      "sources": ["https://www.oca.org/parishes/state/NC"]
+    },
+    {
+      "parent": "oca-albanian",
+      "current_count": 0,
+      "result": "The current OCA state roster names no Albanian Archdiocese body in North Carolina.",
+      "sources": ["https://www.oca.org/parishes/state/NC"]
+    },
+    {
+      "parent": "oca-bulgarian",
+      "current_count": 0,
+      "result": "The current OCA state roster names no Bulgarian Diocese body in North Carolina.",
+      "sources": ["https://www.oca.org/parishes/state/NC"]
+    },
+    {
+      "parent": "ep-new-jersey",
+      "current_count": 13,
+      "result": "All thirteen current GOARCH North Carolina bodies are published. The Grimesland and Wilmington churches are absent from the Assembly comparison.",
+      "sources": ["https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=34"]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 4,
+      "result": "All four current Antiochian North Carolina bodies are published from the live Archdiocese directory. The Concord and Fuquay-Varina missions are absent from the Assembly comparison.",
+      "sources": ["https://www.antiochian.us/parishes"]
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "current_count": 5,
+      "result": "All five current ROCOR Eastern American Diocese bodies in North Carolina are published. Gastonia, Fletcher, and Tobaccoville are absent from the Assembly comparison.",
+      "sources": ["https://eadiocese.org/ncarolina.html"]
+    },
+    {
+      "parent": "ru-mid-america-rocor",
+      "current_count": 0,
+      "result": "The current ROCOR North Carolina roster is under the Eastern American Diocese and names no Mid-American Diocese body in the state.",
+      "sources": ["https://eadiocese.org/ncarolina.html"]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 3,
+      "result": "All three current ACROD North Carolina bodies are published. St. George Chapel in Candler is absent from the Assembly comparison.",
+      "sources": ["https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=NC&deanery=&searchType=parish"]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 2,
+      "result": "Both current Serbian Eastern American Diocese churches in North Carolina are published.",
+      "sources": ["https://www.serborth.org/parishes?sortby=state"]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 2,
+      "result": "Both current UOCUSA North Carolina bodies are published. Annunciation Parish in Lake Park is absent from the Assembly comparison.",
+      "sources": ["https://uocofusa.org/directories_parishes"]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 1,
+      "result": "The current Moscow Patriarchal Parishes roster names one North Carolina church, which is published and absent from the Assembly comparison.",
+      "sources": ["https://mospatusa.com/parishdirectory.html"]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 0,
+      "result": "The current Romanian Orthodox Metropolia of the Americas directory names no North Carolina body.",
+      "sources": ["https://www.mitropolia.us/index.php/en/structure/parish-directory"]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 0,
+      "result": "The current Bulgarian Eastern Orthodox Diocese roster names no North Carolina body.",
+      "sources": ["https://www.bulgariandiocese.org/parishdirectory"]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "result": "The current Georgian North American parish list names no North Carolina body.",
+      "sources": ["https://www.eklesia.us/georgian-orthodox-churches/"]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 0,
+      "result": "The current Macedonian American and Canadian diocesan list names no North Carolina body.",
+      "sources": ["https://www.m-p-c.org/?page_id=164"]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 0,
+      "result": "The current Orthodox Church of Ukraine diaspora parish list names no North Carolina body.",
+      "sources": ["https://uockp.net/parishes"]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "result": "The current Albanian Orthodox Diocese of the Americas directory names no North Carolina body.",
+      "sources": ["https://albanianarchdiocese.org/parishes"]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 0,
+      "result": "The current GOARCH North Carolina roster and Vicariate description name no separate Palestinian or Jordanian Vicariate body in North Carolina.",
+      "sources": [
+        "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities",
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=34"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "us-nc-goa-durham-saint-barbara-old-domain",
+      "row_id": "us-nc-goa-durham-saint-barbara",
+      "name": "St. Barbara Church",
+      "status": "stale and hijacked site excluded",
+      "url": "https://www.stbarbarachurchnc.org/",
+      "exact_exclusion_reason": "The domain printed in the current state roster redirects to unrelated gambling content. A March 2025 GOARCH directory correction and the current parish page establish the replacement domain used on the row.",
+      "sources": [
+        "https://www.goarch.org/documents/32058/14555342/March%2B2025%2BUpdate.pdf",
+        "https://stbarbarachurchdurhamnc.com/2024/03/03/contact-us/",
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=34"
+      ]
+    },
+    {
+      "candidate_id": "us-nc-oca-edenton-saint-george-old-domain",
+      "row_id": "us-nc-oca-edenton-saint-george",
+      "name": "St. George Mission",
+      "status": "stale site excluded",
+      "url": "https://stgeorgeedenton.org/",
+      "exact_exclusion_reason": "The domain published by the OCA did not resolve during this audit. The current OCA roster, address, phones, and emails remain on the row.",
+      "sources": ["https://www.oca.org/parishes/oca-so-ednsgc"]
+    },
+    {
+      "candidate_id": "us-nc-rocor-gastonia-holy-wisdom-old-domain",
+      "row_id": "us-nc-rocor-gastonia-holy-wisdom",
+      "name": "Holy Wisdom Western Rite Church",
+      "status": "stale site excluded",
+      "url": "http://www.holywisdomrocor.com",
+      "exact_exclusion_reason": "The domain published by the current diocesan roster did not resolve during this audit. The current diocesan address, phone, and email remain on the row.",
+      "sources": [
+        "https://eadiocese.org/ncarolina.html",
+        "https://eadiocese.org/parishes.html?type=details&id=164"
+      ]
+    },
+    {
+      "candidate_id": "us-nc-serbian-kernersville-saint-basil-old-domain",
+      "row_id": "us-nc-serbian-kernersville-saint-basil-ostrog",
+      "name": "St. Basil of Ostrog Serbian Orthodox Church",
+      "status": "stale site excluded",
+      "url": "http://ncsaintbasilofostrog.com",
+      "exact_exclusion_reason": "The domain published by the current Serbian roster did not resolve during this audit. The current roster address, phone, and email remain on the row.",
+      "sources": ["https://www.serborth.org/parishes?sortby=state"]
+    }
+  ],
+  "decisions": [
+    {
+      "scope": "Official roster precedence",
+      "result": "Current competent jurisdiction rosters control names, addresses, and current status. In particular, the OCA roster places Holy Cross in Kernersville and Holy Transfiguration in Raleigh, replacing the dated Assembly locations in High Point and Morrisville.",
+      "sources": [
+        "https://www.oca.org/parishes/state/NC",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=34"
+      ]
+    },
+    {
+      "scope": "Body-owned sites",
+      "result": "The site field is used only for a current body-owned site that answered over HTTPS. Jurisdiction pages remain higher-level sources and are not substituted for an absent body site.",
+      "sources": [
+        "https://www.oca.org/parishes/state/NC",
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=34"
+      ]
+    },
+    {
+      "scope": "Public contacts",
+      "result": "Public body and roster contacts are retained, including clergy-linked telephone numbers and email addresses. Current personnel names are not stored.",
+      "sources": [
+        "https://www.oca.org/parishes/state/NC",
+        "https://www.serborth.org/parishes?sortby=state",
+        "https://uocofusa.org/directories_parishes"
+      ]
+    },
+    {
+      "scope": "Assembly reconciliation",
+      "result": "All twenty-seven dated Assembly listings correspond to current bodies. Fourteen additional current bodies are established by competent jurisdiction rosters and published despite their omission from the dated comparison.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=34",
+        "https://www.oca.org/parishes/state/NC",
+        "https://mospatusa.com/parishdirectory.html"
+      ]
+    }
+  ]
+}
