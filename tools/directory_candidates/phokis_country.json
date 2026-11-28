@@ -1,0 +1,138 @@
+{
+  "v": 1,
+  "parent": "gr-phokis",
+  "country": "GR",
+  "checked": "2026-11-28",
+  "published_summary": {
+    "gr-phokis": 116,
+    "total": 116,
+    "parish_churches": 107,
+    "monastic_bodies": 8,
+    "historic_monastery_churches": 1,
+    "contact_bodies": 67,
+    "phone_bodies": 66,
+    "phone_values": 102,
+    "email_bodies": 2,
+    "email_values": 3,
+    "body_owned_sites": 3,
+    "address_bodies": 2,
+    "kind_counts": {
+      "monastery": 8,
+      "parish": 108
+    },
+    "rank_counts": {
+      "Hesychasterion": 1,
+      "Historic Monastery Church": 1,
+      "Metropolitan Cathedral": 1,
+      "Monastery": 7,
+      "Parish Church": 106
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "gr-phokis-former-brallos-saint-panteleimon",
+      "parent": "gr-phokis",
+      "country": "GR",
+      "status": "excluded",
+      "name": "Saint Panteleimon Parish Church, Brallos",
+      "reason": "The Holy Synod transferred Brallos and this parish from Phokis to the Metropolis of Fthiotida in 2023. It is absent from the current Phokis administrative roster.",
+      "sources": [
+        "https://ecclesiagreece.gr/ecclesiajoomla/index.php/el/iera-synodos/deltia-typou/synelthe-epi-diemero-pempte-24-kai-paraskeue-25-augoustou-2023-e-diarkes-iera-synodos",
+        "https://www.imfokid.gr/2015/11/blog-post_4.html"
+      ]
+    },
+    {
+      "candidate_id": "gr-phokis-former-palaiochori-dormition",
+      "parent": "gr-phokis",
+      "country": "GR",
+      "status": "excluded",
+      "name": "Dormition of the Theotokos Parish Church, Palaiochori",
+      "reason": "The Holy Synod transferred Palaiochori and this parish from Phokis to the Metropolis of Fthiotida in 2023. It is absent from the current Phokis administrative roster.",
+      "sources": [
+        "https://ecclesiagreece.gr/ecclesiajoomla/index.php/el/iera-synodos/deltia-typou/synelthe-epi-diemero-pempte-24-kai-paraskeue-25-augoustou-2023-e-diarkes-iera-synodos",
+        "https://www.imfokid.gr/2015/11/blog-post_4.html"
+      ]
+    },
+    {
+      "candidate_id": "gr-phokis-eleonas-incomplete-landline",
+      "parent": "gr-phokis",
+      "country": "GR",
+      "status": "held",
+      "name": "Saint Basil Parish Church in Elaionas",
+      "reason": "The current official roster prints 22650231, which is eight digits and cannot be published as a complete Greek telephone number. The complete mobile number on the same record is published.",
+      "sources": [
+        "https://www.imfokid.gr/2015/11/blog-post_4.html"
+      ]
+    },
+    {
+      "candidate_id": "gr-phokis-unenumerated-chapels-and-shrines",
+      "parent": "gr-phokis",
+      "country": "GR",
+      "status": "held",
+      "name": "Phokis chapels, country chapels, cemetery churches, and shrines",
+      "reason": "The current administrative roster gives an exact parish list but no exact current inventory of subordinate chapels and shrines. Individual news references do not establish a complete, deduplicated, current roster, so no residual bodies were inferred from historical aggregate counts.",
+      "sources": [
+        "https://www.imfokid.gr/2015/11/blog-post_4.html",
+        "https://www.minedu.gov.gr/publications/docs2022/%CE%88%CE%BA%CE%B8%CE%B5%CF%83%CE%B7%202021.pdf"
+      ]
+    },
+    {
+      "candidate_id": "gr-phokis-galaxidi-future-monastic-community",
+      "parent": "gr-phokis",
+      "country": "GR",
+      "status": "held",
+      "name": "Future community at the Transfiguration Monastery in Galaxidi",
+      "reason": "The restored and consecrated historic monastery church is published, but the Metropolis states that it is still seeking a community. It must not be counted as a current monastery community until an official installation is announced.",
+      "sources": [
+        "https://www.imfokid.gr/2026/11/blog-post.html"
+      ]
+    },
+    {
+      "candidate_id": "gr-phokis-koutsouriotissa-unofficial-profile",
+      "parent": "gr-phokis",
+      "country": "GR",
+      "status": "excluded",
+      "name": "Unofficial Koutsouriotissa social profile and website",
+      "reason": "The Metropolis states that the public profile does not belong to or represent the monastery and that an official digital presence will be announced by the Metropolis. No third-party profile is published as the monastery website.",
+      "sources": [
+        "https://www.imfokid.gr/2025/12/blog-post_18.html"
+      ]
+    }
+  ],
+  "source_reconciliations": [
+    {
+      "source": "https://www.imfokid.gr/2015/11/blog-post_4.html",
+      "finding": "The live official administrative page contains exactly 107 named parish churches. All 107 are published, including every public ten-digit telephone value attached to their clergy records."
+    },
+    {
+      "source": "https://www.e-nomothesia.gr/index.php/kanonismoi-ieras-sunodou/kanonismos-ieras-sunodou-ekklesias-530-847-2019.html",
+      "finding": "The 2019 organization regulation records 109 parishes. The 2023 transfer of Brallos and Palaiochori to Fthiotida reconciles that legal count to the 107 on the current Phokis roster."
+    },
+    {
+      "source": "https://www.imfokid.gr/2020/01/blog-post_1.html",
+      "finding": "The Metropolis identifies eight monastic bodies in one bounded official visit to all of its monasteries. Later official or body-owned pages provide current status and contacts without adding an unverified ninth community."
+    },
+    {
+      "source": "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/phokidos",
+      "finding": "The Church of Greece page supplies official contact numbers for four named monastery sites. Its shorter legal-administrative list does not override the Metropolis roster of eight current monastic bodies."
+    },
+    {
+      "source": "https://www.imfokid.gr/2026/11/blog-post.html",
+      "finding": "The restored Galaxidi monastery church is a current consecrated worship body, but the Metropolis explicitly says that no new community has yet been installed. It is published as a historic monastery church rather than a monastery community."
+    }
+  ],
+  "exclusions": [
+    {
+      "scope": "Former Phokis territory",
+      "reason": "Brallos and Palaiochori belong to the Metropolis of Fthiotida after the 2023 canonical and administrative transfer."
+    },
+    {
+      "scope": "Unbounded subordinate worship sites",
+      "reason": "Historical aggregate counts and isolated news items were not converted into unnamed or inferred chapels, cemetery churches, shrines, or ruins."
+    },
+    {
+      "scope": "Unofficial directory and social profiles",
+      "reason": "Third-party listings were not used to establish canonical status, current operation, or body ownership of a website."
+    }
+  ]
+}
