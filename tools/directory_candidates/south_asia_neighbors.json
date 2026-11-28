@@ -1,0 +1,174 @@
+{
+  "v": 1,
+  "countries": [
+    "AF",
+    "BD",
+    "LK",
+    "MV",
+    "NP",
+    "PK"
+  ],
+  "checked": "2026-11-28",
+  "method": "Current official patriarchal, synodal, diocesan, mission, and parish sources controlled publication. Search and map results were used only to discover leads. A named current parish, mission station, or organized worship community was retained even without a permanent church building. Territorial responsibility, a single pastoral visit, an old announcement, a proposed building, and an unnamed group of worshippers were not converted into body rows.",
+  "published_summary": {
+    "by_country": {
+      "LK": 7,
+      "PK": 10
+    },
+    "by_parent": {
+      "ep-singapore": 1,
+      "lk-ru-mission": 6,
+      "ru-australia-and-new-zealand-rocor": 4,
+      "russia": 6
+    },
+    "total": 17,
+    "contact_bodies": 5,
+    "email_bodies": 5,
+    "phone_bodies": 4,
+    "public_email_values": 9,
+    "public_phone_values": 4,
+    "body_owned_sites": 2,
+    "address_bodies": 3
+  },
+  "candidates": [
+    {
+      "candidate_id": "pk-ep-lahore-saint-alexander-current-status",
+      "country": "PK",
+      "name": "Saint Alexander Orthodox Church in Lahore",
+      "status": "hold - current independent listing unresolved",
+      "reason": "The Metropolitanate archive records worship at Saint Alexander in Lahore and flood damage to the church. Its current Pakistan parish page names only the Annunciation parish in Wazirabad. The archival Lahore body remains held until a current competent roster or parish source establishes that it still operates separately.",
+      "sources": [
+        "https://omsgsa.org/archives/tag/pakistan",
+        "https://omsgsa.org/metropolis-of-singapore-01/pakistan"
+      ]
+    },
+    {
+      "candidate_id": "pk-ep-sargodha-village-community-current-status",
+      "country": "PK",
+      "name": "Ecumenical Patriarchate community near Sargodha",
+      "status": "hold - archival community without current exact-body confirmation",
+      "reason": "An older Metropolitanate article announced a new community in a village near Sargodha. The current parish roster does not name it. It is not merged with the separately documented ROCOR mission in Sargodha and is not published without current evidence.",
+      "sources": [
+        "https://omsgsa.org/archives/tag/pakistan",
+        "https://omsgsa.org/metropolis-of-singapore-01/pakistan"
+      ]
+    },
+    {
+      "candidate_id": "pk-rocor-old-islamabad-hyderabad-listings",
+      "country": "PK",
+      "name": "Older ROCOR Saint John Chrysostom Islamabad and Saint Anthony Hyderabad listings",
+      "status": "hold - older roster superseded by current mission account",
+      "reason": "Older mission pages name Saint John Chrysostom in Islamabad and Saint Anthony in Hyderabad under clergy no longer shown in the current mission account. The 2023 official ROCOR account identifies one priest, the Sargodha mission, and three current outreach stations. The older names remain held rather than being conflated with current Moscow Patriarchate bodies in the same cities.",
+      "sources": [
+        "https://orthodoxchurchpakistan.blogspot.com/2015/01/about-st-michael-archangel-orthodox.html",
+        "https://www.eadiocese.org/news_230316_1"
+      ]
+    },
+    {
+      "candidate_id": "lk-ru-kurunegala-future-church-building",
+      "country": "LK",
+      "name": "Proposed first permanent Orthodox church in Kurunegala",
+      "status": "hold - future building, current community already published",
+      "reason": "The mission acquired land, installed a cross, and began planning a permanent church. The Holy Tsar-Martyr Nicholas II community is current and is published once. The future building is not a second worship body.",
+      "sources": [
+        "https://sinmis.ru/zamestitel-predsedatelya-smo-po-vneshnej-missii-sovershil-sedmuyu-ekspedicziyu-na-shri-lanku-vo-vremya-kotoroj-byl-ustanovlen-pervyj-poklonnyj-krest/",
+        "https://sinmis.ru/sostoyalas-vosmaya-missionerskaya-ekspedicziya-sinodalnogo-missionerskogo-otdela-v-shri-lanku/"
+      ]
+    },
+    {
+      "candidate_id": "lk-ru-maspot-current-status",
+      "country": "LK",
+      "name": "Orthodox faithful in Maspot",
+      "status": "hold - no current separately organized body established",
+      "reason": "A 2025 mission report referred to Orthodox locals in Maspot, but current 2026 mission reporting does not name a separately organized Maspot community. The lead remains held until the competent mission identifies it as a current body.",
+      "sources": [
+        "https://gorthodox.com/en/news-item/missionerskaya-gruppa-sinodalnogo-missionerskogo-otdela-sovershila-chetvertuyu-ekspediciyu-na-shri-lanku",
+        "https://sinmis.ru/sostoyalas-vosmaya-missionerskaya-ekspedicziya-sinodalnogo-missionerskogo-otdela-v-shri-lanku/"
+      ]
+    },
+    {
+      "candidate_id": "lk-ru-galle-hikkaduwa-visits",
+      "country": "LK",
+      "name": "Russian-speaking Orthodox worshippers in Galle and Hikkaduwa",
+      "status": "held within the published South Coast community",
+      "reason": "Mission reports describe worshippers and pastoral visits at several south-coast places. The current source constitutes one Russian-speaking South Coast community and records its active meeting in Unawatuna. Individual towns are not multiplied into separate bodies without a current separate organization.",
+      "sources": [
+        "https://sinmis.ru/zamestitel-predsedatelya-smo-po-vneshnej-missii-sovershil-sedmuyu-ekspedicziyu-na-shri-lanku-vo-vremya-kotoroj-byl-ustanovlen-pervyj-poklonnyj-krest/",
+        "https://sinmis.ru/vozvrashhenie-na-czejlon-o-missii-russkoj-pravoslavnoj-czerkvi/"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "countries": [
+        "AF",
+        "BD",
+        "LK",
+        "MV",
+        "NP",
+        "PK"
+      ],
+      "name": "Oriental Orthodox and other non-Byzantine bodies",
+      "status": "excluded from this Eastern Orthodox directory",
+      "reason": "Malankara Orthodox Syrian, Syriac Orthodox, Armenian Apostolic, Coptic Orthodox, Ethiopian Tewahedo, and other Oriental Orthodox bodies are distinct Churches outside the Byzantine Eastern Orthodox communion represented by this directory. The word Orthodox in a name is not treated as evidence of inclusion.",
+      "sources": [
+        "https://omsgsa.org/about-us",
+        "https://omsgsa.org/marriage"
+      ]
+    },
+    {
+      "countries": [
+        "AF",
+        "BD",
+        "MV",
+        "NP"
+      ],
+      "name": "Afghanistan, Bangladesh, Maldives, and Nepal exact-body audit",
+      "status": "audited - no current separately named canonical worship body found",
+      "reason": "All four countries remain within the official territory of the Orthodox Metropolitanate of Singapore and South Asia. Its current parish index names bodies only in Singapore, India, Indonesia, Pakistan, and Malaysia. Current targeted audits of other canonical Local Church and diaspora rosters did not establish an exact parish, mission, monastery, chapel, or organized recurring worship community in these four countries. Territorial responsibility alone is not a body row.",
+      "sources": [
+        "https://omsgsa.org/about-us",
+        "https://omsgsa.org/parishes",
+        "https://ec-patr.org/en/entities/holy-metropolis-of-singapore/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Orthodox Metropolitanate of Singapore and South Asia",
+      "result": "The current territorial and parish sources establish the Annunciation parish in Wazirabad as the one currently named Pakistan body. Older Lahore and Sargodha leads remain held. The same sources establish territorial responsibility but no exact current body in Afghanistan, Bangladesh, the Maldives, or Nepal.",
+      "sources": [
+        "https://omsgsa.org/about-us",
+        "https://omsgsa.org/parishes",
+        "https://omsgsa.org/metropolis-of-singapore-01/pakistan"
+      ]
+    },
+    {
+      "jurisdiction": "Moscow Patriarchate",
+      "result": "Current DECR and Synodal Missionary Department sources establish five Pakistan bodies and the organized Sri Lanka mission with its current named communities. A recurring service is retained as a worship community only where the Church source identifies an organized community rather than a single visit.",
+      "sources": [
+        "https://mospat.ru/ru/news/93135/",
+        "https://mospat.ru/ru/news/93891/",
+        "https://sinmis.ru/sostoyalas-vosmaya-missionerskaya-ekspedicziya-sinodalnogo-missionerskogo-otdela-v-shri-lanku/"
+      ]
+    },
+    {
+      "jurisdiction": "Russian Orthodox Church Outside Russia",
+      "result": "The official 2023 ROCOR account and directory establish the Saint Michael mission in Sargodha and three current outreach stations in Faisalabad, Sargodha, and Fatehpur. Older Islamabad and Hyderabad listings remain held because the current mission account supersedes them without confirming those names.",
+      "sources": [
+        "https://www.eadiocese.org/news_230316_1",
+        "https://www.synod.com/synod/eng2023/20230123_print_ensynod.html",
+        "https://www.holytrinitypublications.com/media/Gratis_ROCOR_Directory-2023_v1.pdf"
+      ]
+    },
+    {
+      "jurisdiction": "Other canonical Local Churches and diaspora structures",
+      "result": "Current official structures and targeted searches for Antiochian, Jerusalem, Alexandrian, Serbian, Romanian, Bulgarian, Georgian, Ukrainian, Polish, Czech and Slovak, Albanian, Cypriot, Japanese, and Orthodox Church in America bodies did not establish another separately constituted current worship body in the audited countries. India is maintained in its separate country audit.",
+      "sources": [
+        "https://omsgsa.org/about-us",
+        "https://www.synod.com/synod/eng2023/20230123_print_ensynod.html",
+        "https://mospat.ru/en/"
+      ]
+    }
+  ]
+}
