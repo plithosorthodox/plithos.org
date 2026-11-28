@@ -1,0 +1,435 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "IL",
+  "checked": "2026-11-28",
+  "scope": "Current canonical Eastern Orthodox worship bodies in Illinois",
+  "published_summary": {
+    "oca-midwest": 17,
+    "oca-romanian": 3,
+    "oca-bulgarian": 2,
+    "ep-chicago": 35,
+    "antiochian-na": 8,
+    "acrod": 3,
+    "ru-mid-america-rocor": 6,
+    "serbian-midwestern": 14,
+    "uoc-usa": 4,
+    "romanian-americas": 1,
+    "bulgarian-usa": 3,
+    "ge-north-america": 1,
+    "worship_bodies": 97
+  },
+  "type_summary": {
+    "Church": 75,
+    "Cathedral": 7,
+    "Mission": 5,
+    "Chapel": 3,
+    "Monastery": 3,
+    "Parish": 3,
+    "Hermitage": 1
+  },
+  "contact_summary": {
+    "with_body_site": 71,
+    "with_email": 77,
+    "with_phone": 84,
+    "with_any_contact": 97,
+    "email_values": 95,
+    "phone_values": 97
+  },
+  "held_summary": {
+    "held_bodies": 6,
+    "non_worship_institutions": 4,
+    "moved_out_of_state": 1,
+    "duplicate_or_misclassified": 1
+  },
+  "assembly_comparison": {
+    "dated_listings": 79,
+    "current_matches": 73,
+    "held_stale_or_unconfirmed": 6,
+    "current_bodies_omitted": 24,
+    "detail": {
+      "oca_listed_and_current": 17,
+      "oca_current_omitted": 5,
+      "goarch_listed_and_current": 26,
+      "goarch_current_omitted": 9,
+      "antiochian_listed_and_current": 6,
+      "antiochian_current_omitted": 2,
+      "acrod_listed_and_current": 3,
+      "rocor_listed_and_current": 6,
+      "rocor_administration_held": 1,
+      "serbian_listed_and_current": 8,
+      "serbian_non_worship_held": 3,
+      "serbian_current_omitted": 6,
+      "uoc_usa_listed_and_current": 3,
+      "uoc_usa_current_omitted": 1,
+      "romanian_listed_and_current": 1,
+      "romanian_moved_held": 1,
+      "bulgarian_listed_and_current": 2,
+      "bulgarian_current_omitted": 1,
+      "georgian_listed_and_current": 1,
+      "moscow_duplicate_held": 1
+    },
+    "sources": [
+      "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=19"
+    ]
+  },
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-midwest",
+      "current_count": 17,
+      "result": "Seventeen current Diocese of the Midwest worship bodies on the OCA Illinois roster.",
+      "sources": [
+        "https://www.oca.org/parishes/state/IL"
+      ]
+    },
+    {
+      "parent": "oca-romanian",
+      "current_count": 3,
+      "result": "Three current Romanian Episcopate worship bodies on the OCA Illinois roster.",
+      "sources": [
+        "https://www.oca.org/parishes/state/IL"
+      ]
+    },
+    {
+      "parent": "oca-bulgarian",
+      "current_count": 2,
+      "result": "Two current Bulgarian Diocese worship bodies on the OCA Illinois roster.",
+      "sources": [
+        "https://www.oca.org/parishes/state/IL"
+      ]
+    },
+    {
+      "parent": "ep-chicago",
+      "current_count": 35,
+      "result": "Thirty-four current Metropolis of Chicago parishes and one current GOARCH monastery. The unfiltered current parish directory includes five Illinois bodies whose state tags are absent from the filtered view.",
+      "sources": [
+        "https://chicago.goarch.org/parishes/",
+        "https://chicago.goarch.org/wp-content/uploads/2024/02/2023-Annual-Impact-Report.pdf",
+        "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/monasteries"
+      ]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 8,
+      "result": "Eight current Antiochian worship bodies on the Archdiocese roster.",
+      "sources": [
+        "https://www.antiochian.us/parishes"
+      ]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 3,
+      "result": "Three current ACROD churches on the Illinois roster search.",
+      "sources": [
+        "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=IL&deanery=-1&searchType=parish"
+      ]
+    },
+    {
+      "parent": "ru-mid-america-rocor",
+      "current_count": 6,
+      "result": "Six current ROCOR worship bodies on the Diocese of Chicago and Mid-America roster. The separate diocesan administration entry is not a worship body.",
+      "sources": [
+        "https://www.chicagodiocese.org/parishes"
+      ]
+    },
+    {
+      "parent": "serbian-midwestern",
+      "current_count": 14,
+      "result": "Fourteen current worship bodies on the Serbian unified roster after excluding the diocesan center, cemetery, and summer camp.",
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=jurisdiction"
+      ]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 4,
+      "result": "Four current Ukrainian Orthodox Church of the USA worship bodies on the official parish roster.",
+      "sources": [
+        "https://www.uocofusa.org/directories_parishes"
+      ]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 1,
+      "result": "One current Romanian Metropolia cathedral in Illinois. The former Lansing parish is now listed in Merrillville, Indiana.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory"
+      ]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 3,
+      "result": "Three current Bulgarian Diocese churches on the official parish roster.",
+      "sources": [
+        "https://www.bulgariandiocese.org/parishdirectory"
+      ]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 1,
+      "result": "One current Georgian Orthodox church. The body moved from Arlington Heights to Lincolnshire, where its submitted use record and local approval establish the current address and contact.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?jur=geo&searchType=jurisdiction",
+        "https://www.lincolnshireil.gov/component/djcatalog2/?fid=3867&format=raw&task=download",
+        "https://www.lincolnshireil.gov/government/about/recent-board-actions"
+      ]
+    },
+    {
+      "parent": "oca-albanian",
+      "current_count": 0,
+      "result": "No separate Albanian Archdiocese body on the current OCA Illinois roster.",
+      "sources": [
+        "https://www.oca.org/parishes/state/IL"
+      ]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "result": "No Illinois body on the current Albanian Archdiocese roster.",
+      "sources": [
+        "https://albanianarchdiocese.org/parishes"
+      ]
+    },
+    {
+      "parent": "ep-slavic-vicariate",
+      "current_count": 0,
+      "result": "No Illinois body on the current Slavic Orthodox Vicariate roster.",
+      "sources": [
+        "https://slavonic.org/en/category/parishes/"
+      ]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 0,
+      "result": "No Illinois body on the current Palestinian-Jordanian Vicariate roster.",
+      "sources": [
+        "https://www.vicariatepjyouth.org/about/our-parishes"
+      ]
+    },
+    {
+      "parent": "ep-mon-st-irene",
+      "current_count": 0,
+      "result": "No Illinois body on the current St. Irene Chrysovalantou dependency roster.",
+      "sources": [
+        "https://www.stirene.org/"
+      ]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 0,
+      "result": "No Illinois worship body in the Eastern Diocese on the current Serbian unified roster.",
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=jurisdiction"
+      ]
+    },
+    {
+      "parent": "serbian-western",
+      "current_count": 0,
+      "result": "No Illinois worship body in the Western American Diocese on the current Serbian unified roster.",
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=jurisdiction"
+      ]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 0,
+      "result": "No separate Illinois body on the current Patriarchal Parishes roster. The Assembly Benld listing is the same church carried by the current ROCOR roster.",
+      "sources": [
+        "https://mospatusa.com/parishdirectory.html",
+        "https://www.chicagodiocese.org/parishes"
+      ]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 0,
+      "result": "No Illinois body on the current Macedonian diocesan roster.",
+      "sources": [
+        "https://www.m-p-c.org/?page_id=164"
+      ]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 0,
+      "result": "No Illinois body found under the Orthodox Church of Ukraine's current official structure.",
+      "sources": [
+        "https://www.pomisna.info/"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "us-il-rocor-des-plaines-diocesan-administration",
+      "status": "hold",
+      "category": "non_worship_institution",
+      "name": "Diocese of Chicago and Mid-America Administration",
+      "location": "Des Plaines, IL",
+      "reason": "The Assembly lists the diocesan administration separately, but it is not a worship body.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=19",
+        "https://www.chicagodiocese.org/parishes"
+      ]
+    },
+    {
+      "candidate_id": "us-il-serbian-grayslake-diocesan-center",
+      "status": "hold",
+      "category": "non_worship_institution",
+      "name": "Diocesan Center",
+      "location": "Grayslake, IL",
+      "reason": "The Serbian roster identifies this as the diocesan center, not a separate worship body.",
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=jurisdiction"
+      ]
+    },
+    {
+      "candidate_id": "us-il-serbian-libertyville-saint-sava-cemetery",
+      "status": "hold",
+      "category": "cemetery_only",
+      "name": "St. Sava Cemetery",
+      "location": "Libertyville, IL",
+      "reason": "The official Serbian roster identifies this as a cemetery rather than a worship body.",
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=jurisdiction"
+      ]
+    },
+    {
+      "candidate_id": "us-il-serbian-libertyville-saint-sava-summer-camp",
+      "status": "hold",
+      "category": "camp_only",
+      "name": "St. Sava Summer Camp",
+      "location": "Libertyville, IL",
+      "reason": "The official Serbian roster identifies this as a summer camp rather than a worship body.",
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=jurisdiction"
+      ]
+    },
+    {
+      "candidate_id": "us-il-romanian-lansing-new-saint-george",
+      "status": "hold",
+      "category": "moved_out_of_state",
+      "name": "New Saint George Romanian Orthodox Parish",
+      "location": "Lansing, IL",
+      "reason": "The Assembly retains the former Illinois location, but the current Romanian Metropolia roster places the parish in Merrillville, Indiana.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=19",
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory"
+      ]
+    },
+    {
+      "candidate_id": "us-il-moscow-benld-holy-dormition",
+      "status": "hold",
+      "category": "duplicate_or_misclassified",
+      "name": "Holy Dormition of the Theotokos Church",
+      "location": "Benld, IL",
+      "reason": "The Assembly carries a separate Patriarchal Parishes listing, but the current ROCOR roster identifies the same address and worship body under the Diocese of Chicago and Mid-America. It is published once under the current competent roster.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=19",
+        "https://www.chicagodiocese.org/parishes",
+        "https://mospatusa.com/parishdirectory.html"
+      ]
+    }
+  ],
+  "reconciliations": [
+    {
+      "row_id": "illinois-assembly-current-scope",
+      "result": "The dated Assembly directory returns 79 listings. Seventy-three match current worship bodies, six are held, and current competent rosters add 24 bodies omitted by the Assembly view.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=19"
+      ]
+    },
+    {
+      "row_id": "illinois-oca-current-scope",
+      "result": "The current OCA state roster carries 22 bodies, five more than the Assembly Illinois view.",
+      "sources": [
+        "https://www.oca.org/parishes/state/IL",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=19"
+      ]
+    },
+    {
+      "row_id": "illinois-goarch-current-scope",
+      "result": "The current unfiltered Metropolis directory carries 34 Illinois parishes, and the GOARCH monastery roster adds Holy Transfiguration Monastery. Nine current bodies are absent from the Assembly Illinois view.",
+      "sources": [
+        "https://chicago.goarch.org/parishes/",
+        "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/monasteries",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=19"
+      ]
+    },
+    {
+      "row_id": "illinois-antiochian-current-scope",
+      "result": "The current Antiochian roster carries eight Illinois bodies, two more than the Assembly Illinois view.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=19"
+      ]
+    },
+    {
+      "row_id": "illinois-serbian-current-scope",
+      "result": "The current Serbian roster carries fourteen Illinois worship bodies. Three other Illinois roster entries are held as a center, cemetery, and camp.",
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=jurisdiction",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=19"
+      ]
+    },
+    {
+      "row_id": "us-il-georgian-lincolnshire-saint-vakhtang-gorgasali",
+      "result": "The Assembly record retains the former Arlington Heights location. The body's Lincolnshire use submission and the village approval establish the current worship address and contact.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?jur=geo&searchType=jurisdiction",
+        "https://www.lincolnshireil.gov/component/djcatalog2/?fid=3867&format=raw&task=download",
+        "https://www.lincolnshireil.gov/government/about/recent-board-actions"
+      ]
+    },
+    {
+      "row_id": "us-il-romanian-chicago-saints-constantine-helen",
+      "result": "The current Romanian Metropolia roster leaves only the Chicago cathedral in Illinois. New Saint George moved from Lansing to Merrillville, Indiana.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=19"
+      ]
+    },
+    {
+      "row_id": "us-il-rocor-benld-holy-dormition",
+      "result": "The current ROCOR roster controls the Benld affiliation. The separate Assembly Patriarchal Parishes result is held as a duplicate or stale classification.",
+      "sources": [
+        "https://www.chicagodiocese.org/parishes",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=19",
+        "https://mospatusa.com/parishdirectory.html"
+      ]
+    }
+  ],
+  "contact_notes": [
+    {
+      "row_id": "illinois-contact-coverage",
+      "result": "Every published worship body has at least one public email or phone. Seventy-seven have a public email, eighty-four have a public phone, and seventy-one have a working body-owned site.",
+      "sources": [
+        "https://www.oca.org/parishes/state/IL",
+        "https://chicago.goarch.org/parishes/",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=19"
+      ]
+    },
+    {
+      "row_id": "illinois-clergy-linked-contacts",
+      "result": "Public clergy-linked phone numbers and email addresses are retained where the body or competent roster publishes them. Fax numbers are not treated as contact phones.",
+      "sources": [
+        "https://www.chicagodiocese.org/parishes",
+        "https://www.serborth.org/parishes?sortby=jurisdiction",
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory"
+      ]
+    }
+  ],
+  "site_exclusions": [
+    {
+      "row_id": "us-il-acrod-chicago-saint-george-belarusian",
+      "result": "The official parish detail lists stgeorgeinchicago.org, but the host refused connections during the current check. No working body-owned site is published.",
+      "sources": [
+        "https://www.acrod.org/directories/parishview?parish=0083"
+      ]
+    },
+    {
+      "row_id": "us-il-acrod-rockford-christ-saviour",
+      "result": "The official parish detail lists orthodoxway.tripod.com, but the host did not resolve during the current check. No working body-owned site is published.",
+      "sources": [
+        "https://www.acrod.org/directories/parishview?parish=0074"
+      ]
+    }
+  ]
+}
