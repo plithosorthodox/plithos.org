@@ -1,0 +1,291 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "KY",
+  "checked": "2026-11-28",
+  "scope": "Current canonical Eastern Orthodox worship bodies in Kentucky",
+  "published_summary": {
+    "oca-south": 2,
+    "ep-detroit": 2,
+    "antiochian-na": 3,
+    "ru-eastern-america-rocor": 1,
+    "worship_bodies": 8
+  },
+  "type_summary": {
+    "Church": 5,
+    "Mission": 2,
+    "Mission Station": 1
+  },
+  "contact_summary": {
+    "with_body_site": 8,
+    "with_email": 8,
+    "with_phone": 8,
+    "with_any_contact": 8
+  },
+  "held_summary": {
+    "held_bodies": 2,
+    "excluded_nonseparate_or_false_category": 3
+  },
+  "assembly_comparison": {
+    "dated_listings": 6,
+    "current_matches": 6,
+    "held_stale_or_unconfirmed": 0,
+    "current_bodies_omitted": 2
+  },
+  "assembly_by_jurisdiction": [
+    {
+      "parent": "oca-south",
+      "dated_listings": 1,
+      "current_matches": 1,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 1
+    },
+    {
+      "parent": "ep-detroit",
+      "dated_listings": 2,
+      "current_matches": 2,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 0
+    },
+    {
+      "parent": "antiochian-na",
+      "dated_listings": 3,
+      "current_matches": 3,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 0
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "dated_listings": 0,
+      "current_matches": 0,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 1
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-south",
+      "current_count": 2,
+      "result": "The current OCA Kentucky roster names St. Nina Mission Station and St. Athanasius Church, both in the Diocese of the South and both published.",
+      "sources": [
+        "https://www.oca.org/parishes/state/KY"
+      ]
+    },
+    {
+      "parent": "ep-detroit",
+      "current_count": 2,
+      "result": "The current Metropolis of Detroit roster names Assumption Church and Panagia Pantovasilissa Church, both published.",
+      "sources": [
+        "https://www.detroit.goarch.org/about/parishes"
+      ]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 3,
+      "result": "The current Antiochian directory names St. Andrew, St. Michael, and Holy Apostles Mission, all published.",
+      "sources": [
+        "https://www.antiochian.us/parishes"
+      ]
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "current_count": 1,
+      "result": "The current Eastern American Diocese roster names St. Matrona of Moscow Mission, which is published at its current Winchester address.",
+      "sources": [
+        "https://eadiocese.org/churches?ds_state=KY",
+        "https://eadiocese.org/parishes?id=145&type=details"
+      ]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 0,
+      "result": "The current ACROD parish search names no body in Kentucky.",
+      "sources": [
+        "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=KY&deanery=&searchType=parish"
+      ]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 0,
+      "result": "The current Serbian central directory names no Eastern American Diocese body in Kentucky.",
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=state"
+      ]
+    },
+    {
+      "parent": "serbian-midwestern",
+      "current_count": 0,
+      "result": "The current Serbian central directory names no New Gracanica and Midwestern American Diocese body in Kentucky.",
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=state"
+      ]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 0,
+      "result": "The current UOCUSA directory names no body in Kentucky.",
+      "sources": [
+        "https://uocofusa.org/directories_parishes"
+      ]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 0,
+      "result": "The current Romanian Orthodox Metropolia directory names no body in Kentucky.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory"
+      ]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 0,
+      "result": "The current Bulgarian diocesan directory names no body in Kentucky.",
+      "sources": [
+        "https://www.bulgariandiocese.org/parishdirectory"
+      ]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 0,
+      "result": "The current Moscow Patriarchal Parishes roster names no body in Kentucky.",
+      "sources": [
+        "https://mospatusa.com/parishdirectory.html"
+      ]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 0,
+      "result": "The current Macedonian American and Canadian diocesan list names no body in Kentucky.",
+      "sources": [
+        "https://www.m-p-c.org/?page_id=164"
+      ]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "result": "The current Georgian North American parish list names no body in Kentucky.",
+      "sources": [
+        "https://www.eklesia.us/georgian-orthodox-churches/"
+      ]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 0,
+      "result": "The current Orthodox Church of Ukraine diaspora list names no body in Kentucky.",
+      "sources": [
+        "https://uockp.net/parishes"
+      ]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "result": "The current Albanian Orthodox Diocese directory names no body in Kentucky.",
+      "sources": [
+        "https://albanianarchdiocese.org/parishes"
+      ]
+    },
+    {
+      "parent": "ep-slavic-vicariate",
+      "current_count": 0,
+      "result": "The current GOARCH Slavic Vicariate list names no body in Kentucky.",
+      "sources": [
+        "https://www.goarch.org/-/vicariate-slavic-tradition"
+      ]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 0,
+      "result": "The current GOARCH roster and Palestinian and Jordanian Vicariate description name no separate body in Kentucky.",
+      "sources": [
+        "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities",
+        "https://www.detroit.goarch.org/about/parishes"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "us-ky-antiochian-owensboro-orthodox-christian-church",
+      "name": "Owensboro Orthodox Christian Church",
+      "location": "717 Frederica St, Owensboro, KY",
+      "status": "held unconfirmed",
+      "exact_exclusion_reason": "The body site identifies an Antiochian community, but the current competent Antiochian parish directory does not name an independent Owensboro body. It is held for future diocesan confirmation.",
+      "sources": [
+        "https://www.orthodoxowensboro.com/",
+        "https://www.antiochian.us/parishes"
+      ]
+    },
+    {
+      "candidate_id": "us-ky-antiochian-elizabethtown-outreach",
+      "name": "Elizabethtown outreach of St. Michael Church",
+      "location": "1105 Woodland Dr, Elizabethtown, KY",
+      "status": "held parish outreach",
+      "exact_exclusion_reason": "St. Michael Church publishes this as its own outreach, while the current Antiochian directory does not name a separate mission. It is not published as an independent worship body.",
+      "sources": [
+        "https://www.orthodoxky.com/copy-of-a-history-of-our-parish",
+        "https://www.antiochian.us/parishes"
+      ]
+    },
+    {
+      "candidate_id": "us-ky-fort-campbell-theotokos-chapel",
+      "name": "Fort Campbell Orthodox chapel lead",
+      "location": "Fort Campbell, KY",
+      "status": "excluded nonseparate",
+      "exact_exclusion_reason": "No current competent jurisdiction roster names a separate Fort Campbell parish. The OCA record states that the former community became Protection of the Holy Virgin Mary Mission in Clarksville, Tennessee, which is counted there.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-so-clapvm",
+        "https://www.oca.org/parishes/state/KY"
+      ]
+    },
+    {
+      "candidate_id": "us-ky-goshen-saint-francis",
+      "name": "St. Francis lead",
+      "location": "Goshen, KY",
+      "status": "excluded false category",
+      "exact_exclusion_reason": "The broad directory lead has no match in any current Eastern Orthodox jurisdiction roster. Searches resolve to non-Eastern-Orthodox institutions, so it is not published.",
+      "sources": [
+        "https://orthodox-world.org/en/z/3639/United-States/Kentucky",
+        "https://www.oca.org/parishes/state/KY",
+        "https://www.antiochian.us/parishes"
+      ]
+    },
+    {
+      "candidate_id": "us-ky-pikeville-saint-francis",
+      "name": "St. Francis lead",
+      "location": "Pikeville, KY",
+      "status": "excluded Roman Catholic",
+      "exact_exclusion_reason": "The lead is St. Francis of Assisi Roman Catholic Church, not an Eastern Orthodox worship body.",
+      "sources": [
+        "https://cdlex.org/wp-content/uploads/2026/03/Directory-2026-27-draft.pdf",
+        "https://orthodox-world.org/en/z/3639/United-States/Kentucky"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "scope": "Competent current roster precedence",
+      "result": "Current jurisdiction rosters control publication. The two current bodies omitted by the dated Assembly comparison are published, while unsupported and nonseparate web leads remain held or excluded.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=22",
+        "https://www.oca.org/parishes/state/KY",
+        "https://eadiocese.org/churches?ds_state=KY"
+      ]
+    },
+    {
+      "scope": "St. Matrona current address",
+      "result": "The Eastern American Diocese detail page was updated in 2026 and places St. Matrona in Winchester. That competent current address controls over older secondary listings in Lexington.",
+      "sources": [
+        "https://eadiocese.org/parishes?id=145&type=details",
+        "https://directory.synod.com/listing/382/st-matrona-of-moscow-mission/"
+      ]
+    },
+    {
+      "scope": "Body-owned sites and public contacts",
+      "result": "Only current body-owned HTTPS sites are published. Current public body and roster contacts are retained, including clergy-linked phone numbers, without storing current personnel names.",
+      "sources": [
+        "https://www.oca.org/parishes/state/KY",
+        "https://www.detroit.goarch.org/about/parishes",
+        "https://www.antiochian.us/parishes"
+      ]
+    }
+  ]
+}

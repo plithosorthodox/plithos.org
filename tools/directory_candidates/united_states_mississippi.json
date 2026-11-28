@@ -1,0 +1,239 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "MS",
+  "checked": "2026-11-28",
+  "scope": "Current canonical Orthodox worship bodies in Mississippi",
+  "published_summary": {
+    "oca-south": 4,
+    "ep-atlanta": 2,
+    "antiochian-na": 4,
+    "ru-eastern-america-rocor": 2,
+    "worship_bodies": 12
+  },
+  "type_summary": {
+    "Church": 5,
+    "Mission Station": 2,
+    "Mission": 4,
+    "Convent": 1
+  },
+  "contact_summary": {
+    "with_body_site": 11,
+    "with_email": 11,
+    "with_phone": 12,
+    "with_any_contact": 12
+  },
+  "held_summary": {
+    "held_bodies": 1,
+    "stale_or_closed": 1,
+    "unverified_canonical_parent": 0
+  },
+  "assembly_comparison": {
+    "dated_listings": 4,
+    "current_matches": 4,
+    "held_stale_or_unconfirmed": 0,
+    "current_bodies_omitted": 8,
+    "sources": [
+      "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=32"
+    ]
+  },
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-south",
+      "current_count": 4,
+      "result": "Four current OCA Diocese of the South bodies.",
+      "sources": ["https://www.oca.org/parishes/state/MS"]
+    },
+    {
+      "parent": "ep-atlanta",
+      "current_count": 2,
+      "result": "Two current Metropolis of Atlanta bodies.",
+      "sources": ["https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=32"]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 4,
+      "result": "Four current Diocese of Miami and the Southeast bodies.",
+      "sources": ["https://domse.org/domse-parishes/"]
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "current_count": 2,
+      "result": "One Eastern American Diocese mission and one Western Rite convent.",
+      "sources": [
+        "https://eadiocese.org/churches?ds_state=MS",
+        "https://www.rocor-wr.org/parishes"
+      ]
+    },
+    {
+      "parent": "oca-romanian",
+      "current_count": 0,
+      "result": "No Mississippi body on the current OCA state roster.",
+      "sources": ["https://www.oca.org/parishes/state/MS"]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 0,
+      "result": "No Mississippi body on the current diocesan roster.",
+      "sources": ["https://www.acrod.org/directories/search/parishes"]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 0,
+      "result": "No Mississippi body on the current Eastern American Diocese roster.",
+      "sources": ["https://www.easterndiocese.org/parishlistings"]
+    },
+    {
+      "parent": "serbian-midwestern",
+      "current_count": 0,
+      "result": "No Mississippi body on the current Midwestern Diocese roster.",
+      "sources": ["https://newgracanica.org/parishes/"]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 0,
+      "result": "No Mississippi body on the current UOC of the USA roster.",
+      "sources": ["https://uocofusa.org/directories_parishes"]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 0,
+      "result": "No Mississippi body on the current Patriarchal Parishes roster.",
+      "sources": ["https://mospatusa.com/parishdirectory.html"]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 0,
+      "result": "No Mississippi body on the current Romanian Metropolia roster.",
+      "sources": ["https://www.mitropolia.us/index.php/en/structure/parish-directory"]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 0,
+      "result": "No Mississippi body on the current Bulgarian Diocese roster.",
+      "sources": ["https://www.bulgariandiocese.org/parishdirectory"]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 0,
+      "result": "No Mississippi body on the current Macedonian Diocese roster.",
+      "sources": ["https://www.m-p-c.org/?page_id=164"]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "result": "No Mississippi body on the current Georgian Diocese roster.",
+      "sources": ["https://www.eklesia.us/georgian-orthodox-churches/"]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 0,
+      "result": "No Mississippi body on the current OCU roster.",
+      "sources": ["https://uockp.net/parishes"]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "result": "No Mississippi body on the current Albanian Archdiocese roster.",
+      "sources": ["https://albanianarchdiocese.org/parishes"]
+    },
+    {
+      "parent": "ep-slavic-vicariate",
+      "current_count": 0,
+      "result": "No Mississippi body on the current Slavic Vicariate roster.",
+      "sources": ["https://www.goarch.org/-/vicariate-slavic-tradition"]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 0,
+      "result": "No Mississippi body on the current Palestinian-Jordanian Vicariate roster.",
+      "sources": ["https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities"]
+    },
+    {
+      "parent": "ep-mon-st-irene",
+      "current_count": 0,
+      "result": "No Mississippi dependency on the current monastery roster.",
+      "sources": ["https://www.stirene.org/dependencies---iotaepsilonrho940-muepsilontau972chiiotaalpha.html"]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "ms-starkville-saint-brigid",
+      "name": "St. Brigid's Orthodox Christian Mission",
+      "seat": "Starkville and West Point",
+      "status": "hold",
+      "reason": "Older directories describe a ROCOR mission, but it is absent from the current Eastern American Diocese Mississippi roster and no current competent body source confirms active worship.",
+      "sources": [
+        "https://orthodox-world.org/en/i/25076/united-states/mississippi/starkville/church/st.-brigid%27s-orthodox-christian-mission",
+        "https://eadiocese.org/churches?ds_state=MS"
+      ]
+    }
+  ],
+  "reconciliations": [
+    {
+      "row_id": "us-ms-rocor-bay-saint-louis-saint-john-wonderworker",
+      "decision": "Use the current diocesan Bay St. Louis address. The older Diamondhead country club address and Weebly site are stale variants, not another mission.",
+      "sources": [
+        "https://eadiocese.org/parishes?id=137&type=details",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=32"
+      ]
+    },
+    {
+      "row_id": "us-ms-rocor-pass-christian-saint-mary-magdalene",
+      "decision": "Use ZIP code 39571 from the current convent site. The Western Rite roster prints 39671, which is inconsistent with Pass Christian.",
+      "sources": [
+        "https://www.rocor-wr.org/parishes",
+        "https://www.convent-stmarym.org/"
+      ]
+    }
+  ],
+  "contact_exclusions": [
+    {
+      "row_id": "us-ms-oca-clinton-holy-resurrection",
+      "value": "555-555-5555 and mymail@mailservice.com",
+      "reason": "Contact-page template placeholders, not church contacts.",
+      "sources": ["https://www.holyres.net/"]
+    },
+    {
+      "row_id": "us-ms-oca-columbus-saint-catherine",
+      "value": "sebastian@aldusleaf.org",
+      "reason": "Site-production contact rather than a published mission contact.",
+      "sources": ["https://www.stcatherineorthodox.com/"]
+    },
+    {
+      "row_id": "us-ms-oca-hattiesburg-holy-cross",
+      "value": "214-522-4149",
+      "reason": "Number found on an unrelated embedded photo page, not the mission contact page.",
+      "sources": ["https://www.holycrosshattiesburg.org/"]
+    },
+    {
+      "row_id": "us-ms-antiochian-tupelo-saint-paul",
+      "value": "user@domain.com",
+      "reason": "Site-template placeholder, not a mission contact.",
+      "sources": ["https://www.stpaultupelo.com/"]
+    },
+    {
+      "row_id": "us-ms-antiochian-oxford-mission",
+      "value": "user@domain.com",
+      "reason": "Site-template placeholder, not a mission contact.",
+      "sources": ["https://www.orthodoxoxford.org/"]
+    },
+    {
+      "row_id": "us-ms-goarch-jackson-holy-trinity-saint-john",
+      "value": "999-999-9999",
+      "reason": "Site-template placeholder, not a church contact.",
+      "sources": ["https://holytrinityjackson.org/"]
+    }
+  ],
+  "site_exclusions": [
+    {
+      "row_id": "us-ms-rocor-bay-saint-louis-saint-john-wonderworker",
+      "url": "https://www.stjohnww-rocor.org/",
+      "reason": "The current diocesan directory names this body site, but repeated browser and direct HTTPS checks timed out on 2026-11-28. The diocesan detail page remains the published higher-level source.",
+      "sources": [
+        "https://eadiocese.org/churches?ds_state=MS",
+        "https://eadiocese.org/parishes?id=137&type=details"
+      ]
+    }
+  ]
+}

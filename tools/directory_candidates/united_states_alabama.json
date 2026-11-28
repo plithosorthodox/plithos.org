@@ -1,0 +1,286 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "AL",
+  "checked": "2026-11-28",
+  "scope": "Current canonical Orthodox worship bodies in Alabama",
+  "published_summary": {
+    "oca-south": 4,
+    "ep-atlanta": 5,
+    "antiochian-na": 1,
+    "ru-eastern-america-rocor": 4,
+    "mp-parishes-usa": 1,
+    "serbian-midwestern": 1,
+    "worship_bodies": 16
+  },
+  "type_summary": {
+    "Church": 10,
+    "Mission": 3,
+    "Mission Station": 1,
+    "Cathedral": 1,
+    "Chapel": 1
+  },
+  "contact_summary": {
+    "with_body_site": 15,
+    "with_email": 15,
+    "with_phone": 15,
+    "with_any_contact": 16
+  },
+  "existing_outside_contribution": {
+    "count": 1,
+    "rows": [
+      {
+        "row_id": "ep-mon-alabama",
+        "name": "Sacred Patriarchal and Stavropegic Monastery of the Entry of the Theotokos in Alabama, USA",
+        "reason": "Already published under the Ecumenical Patriarchate root and therefore not duplicated in this state contribution.",
+        "sources": [
+          "https://ec-patr.org/en/entities/sacred-patriarchal-and-stavropegic-monastery-of-the-entry-of-the-theotokos-in-alabama-usa/",
+          "https://ec-patr.org/iera-patriarxiki-stayropigiaki-moni-esodion-theotokoy/"
+        ]
+      }
+    ]
+  },
+  "held_summary": {
+    "held_bodies": 2,
+    "stale_or_closed": 1,
+    "unverified_canonical_parent": 1
+  },
+  "assembly_comparison": {
+    "dated_listings": 9,
+    "current_matches": 9,
+    "held_stale_or_unconfirmed": 0,
+    "current_bodies_omitted": 8,
+    "sources": [
+      "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=2"
+    ]
+  },
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-south",
+      "current_count": 4,
+      "result": "Four current OCA Diocese of the South bodies.",
+      "sources": ["https://www.oca.org/parishes/state/AL"]
+    },
+    {
+      "parent": "ep-atlanta",
+      "current_count": 5,
+      "result": "Five current Metropolis of Atlanta bodies.",
+      "sources": ["https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=2"]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 1,
+      "result": "One current Diocese of Miami and the Southeast body.",
+      "sources": ["https://domse.org/domse-parishes/"]
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "current_count": 4,
+      "result": "Four current Eastern American Diocese bodies.",
+      "sources": [
+        "https://eadiocese.org/churches?ds_state=AL",
+        "https://www.rocor-wr.org/parishes"
+      ]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 1,
+      "result": "One current Patriarchal Parishes body.",
+      "sources": ["https://mospatusa.com/parishdirectory.html"]
+    },
+    {
+      "parent": "serbian-midwestern",
+      "current_count": 1,
+      "result": "One current New Gracanica and Midwestern America body.",
+      "sources": [
+        "https://newgracanica.org/parishes/",
+        "https://serborth.org/parishes?id=219&type=details"
+      ]
+    },
+    {
+      "parent": "constantinople",
+      "current_count": 1,
+      "result": "One patriarchal monastery is already published outside this contribution.",
+      "sources": ["https://ec-patr.org/en/entities/sacred-patriarchal-and-stavropegic-monastery-of-the-entry-of-the-theotokos-in-alabama-usa/"]
+    },
+    {
+      "parent": "oca-romanian",
+      "current_count": 0,
+      "result": "No Alabama body on the current OCA state roster.",
+      "sources": ["https://www.oca.org/parishes/state/AL"]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 0,
+      "result": "No Alabama body on the current diocesan roster.",
+      "sources": ["https://www.acrod.org/directories/search/parishes"]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 0,
+      "result": "No Alabama body in the Eastern American Diocese. The Huntsville parish belongs to the Midwestern diocese.",
+      "sources": ["https://www.easterndiocese.org/parishlistings"]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 0,
+      "result": "No Alabama body on the current UOC of the USA roster.",
+      "sources": ["https://uocofusa.org/directories_parishes"]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 0,
+      "result": "No Alabama body on the current Romanian Metropolia roster.",
+      "sources": ["https://www.mitropolia.us/index.php/en/structure/parish-directory"]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 0,
+      "result": "No Alabama body on the current Bulgarian Diocese roster.",
+      "sources": ["https://www.bulgariandiocese.org/parishdirectory"]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 0,
+      "result": "No Alabama body on the current Macedonian Diocese roster.",
+      "sources": ["https://www.m-p-c.org/?page_id=164"]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "result": "No Alabama body on the current Georgian Diocese roster.",
+      "sources": ["https://www.eklesia.us/georgian-orthodox-churches/"]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 0,
+      "result": "No Alabama body on the current OCU roster.",
+      "sources": ["https://uockp.net/parishes"]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "result": "No Alabama body on the current Albanian Archdiocese roster.",
+      "sources": ["https://albanianarchdiocese.org/parishes"]
+    },
+    {
+      "parent": "ep-slavic-vicariate",
+      "current_count": 0,
+      "result": "No Alabama body on the current Slavic Vicariate roster.",
+      "sources": ["https://www.goarch.org/-/vicariate-slavic-tradition"]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 0,
+      "result": "No Alabama body on the current Palestinian-Jordanian Vicariate roster.",
+      "sources": ["https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities"]
+    },
+    {
+      "parent": "ep-mon-st-irene",
+      "current_count": 0,
+      "result": "No Alabama dependency on the current monastery roster.",
+      "sources": ["https://www.stirene.org/dependencies---iotaepsilonrho940-muepsilontau972chiiotaalpha.html"]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "al-huntsville-saint-xenia",
+      "name": "Chapel of Saint Xenia the Blessed",
+      "seat": "Huntsville",
+      "status": "hold",
+      "reason": "The archived diocesan page and older broad directories identify it, but it is absent from the current Eastern American Diocese Alabama roster and its former site is no longer a competent current source.",
+      "sources": [
+        "https://archive.eadiocese.org/Parishes/Alabama/huntsville.en.htm",
+        "https://eadiocese.org/churches?ds_state=AL"
+      ]
+    },
+    {
+      "candidate_id": "al-owens-cross-roads-saint-anthony",
+      "name": "St. Anthony the Great Orthodox Church",
+      "seat": "Owens Cross Roads",
+      "status": "hold",
+      "reason": "A broad discovery listing gives an address and phone but explicitly says the jurisdiction is unconfirmed. No current competent canonical roster was found.",
+      "sources": [
+        "https://parishpath.com/parishes/st-anthony-the-great-orthodox-church-owens-cross-roads-al/",
+        "https://www.oca.org/parishes/state/AL",
+        "https://eadiocese.org/churches?ds_state=AL"
+      ]
+    }
+  ],
+  "reconciliations": [
+    {
+      "row_id": "us-al-rocor-midland-city-holy-trinity",
+      "decision": "Use the current diocesan address at 605 Midland Michigan Avenue. Do not publish the older 505 address or the presently non-answering body site.",
+      "sources": [
+        "https://eadiocese.org/parishes?id=165&type=details",
+        "https://www.rocor-wr.org/parishes"
+      ]
+    },
+    {
+      "row_id": "us-al-rocor-bessemer-saint-john-cassian",
+      "decision": "Use the current diocesan Bessemer address rather than the older Lindsey Loop address.",
+      "sources": [
+        "https://eadiocese.org/parishes?id=13&type=details",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=2"
+      ]
+    },
+    {
+      "row_id": "us-al-rocor-montgomery-saint-martin",
+      "decision": "Use the current Montgomery address. Older Phenix City and former Montgomery listings are historical variants, not additional bodies.",
+      "sources": [
+        "https://eadiocese.org/parishes?id=112&type=details",
+        "https://eadiocese.org/churches?ds_state=AL"
+      ]
+    },
+    {
+      "row_id": "us-al-antiochian-dothan-saint-michael",
+      "decision": "Use the current DOMSE and body-site Montgomery Highway address rather than the dated Hartford Highway listing.",
+      "sources": [
+        "https://domse.org/domse-parishes/",
+        "https://www.stmichaelchurchdothan.com/"
+      ]
+    },
+    {
+      "row_id": "us-al-moscow-brookside-saint-nicholas",
+      "decision": "Use the current body-site location at 105 Park Ave. The dated Assembly address at 105 Pastor St is retained only as an audit trail.",
+      "sources": [
+        "https://www.stnicholasbrookside.org/",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=2"
+      ]
+    }
+  ],
+  "contact_exclusions": [
+    {
+      "row_id": "us-al-oca-birmingham-saint-symeon",
+      "value": "example@mysite.com",
+      "reason": "Template placeholder, not a parish contact.",
+      "sources": ["https://www.stsymeon.com/"]
+    },
+    {
+      "row_id": "us-al-goarch-birmingham-holy-trinity-holy-cross",
+      "value": "cathedral@holytrinity-holycross.org",
+      "reason": "Found only in an older yearbook and not asserted by the current body site or current roster.",
+      "sources": [
+        "https://holytrinity-holycross.church/",
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=2"
+      ]
+    },
+    {
+      "row_id": "us-al-goarch-birmingham-holy-trinity-holy-cross",
+      "value": "user@domain.com",
+      "reason": "Site-template placeholder, not a cathedral contact.",
+      "sources": ["https://holytrinity-holycross.church/"]
+    }
+  ],
+  "site_exclusions": [
+    {
+      "row_id": "us-al-rocor-midland-city-holy-trinity",
+      "url": "https://www.wiregrassorthodox.org/",
+      "reason": "The current diocesan directory names this body site, but DNS and HTTPS checks did not produce a live page on 2026-11-28. The current diocesan detail page remains the published higher-level source.",
+      "sources": [
+        "https://eadiocese.org/churches?ds_state=AL",
+        "https://eadiocese.org/parishes?id=165&type=details"
+      ]
+    }
+  ]
+}
