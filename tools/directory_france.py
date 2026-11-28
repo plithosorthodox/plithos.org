@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Validated directory fragments for canonical Orthodox bodies in France.
+"""Validated directory fragments from the France and DOM-TOM rosters.
 
-This module emits France-only fragments for later merging and never writes a
-shared payload.
+This module emits fragments from that roster for later merging and never
+writes a shared payload.
 
     python tools/directory_france.py --check
     python tools/directory_france.py --dump
@@ -569,6 +569,29 @@ ROWS = {
 }
 
 
+# This parish is printed in the France and DOM-TOM source, but Guadeloupe is
+# its own directory country. Keep the established stable key while correcting
+# its country and preserving the current first-party contact details.
+LE_GOSIER_ID = "fr-ro-le-gosier-guadeloupe-paroisse-saint-georges-23-avr"
+LE_GOSIER = next(
+    item for item in ROWS["ro-western-europe"]
+    if item["id"] == LE_GOSIER_ID
+)
+LE_GOSIER.update({
+    "country": "GP",
+    "seat": "Le Gosier",
+    "address": [
+        "Chapelle de Mare-Gaillard, rue de la Chapelle \"Mare-Gaillard\", "
+        "97190 Le Gosier, Guadeloupe",
+        "Chapelle de Grand-Bois, rue de la Source \"Grand-Bois\", "
+        "97190 Le Gosier, Guadeloupe",
+    ],
+    "emails": ["guadeloupe@mitropolia.eu"],
+    "contact_sources": [ROMANIAN_FRANCE],
+    "contact_checked": "2026-11-28",
+})
+
+
 EXPECTED = {
     "an-france": 4,
     "bg-western-central-europe": 4,
@@ -588,6 +611,12 @@ ENGLISH_NAMES = {
     item["id"]: item["name"]
     for source_rows in ROWS.values()
     for item in source_rows
+}
+ENGLISH_SEATS = {
+    item["seat"]: item["seat"]
+    for source_rows in ROWS.values()
+    for item in source_rows
+    if item.get("seat")
 }
 
 
@@ -637,8 +666,8 @@ def build():
                     raise ValueError("invalid France row id: %s" % row_id)
                 if item.get("kind") not in {"parish", "monastery"}:
                     raise ValueError("%s has unsupported kind" % row_id)
-                if item.get("country") != "FR":
-                    raise ValueError("%s is outside France" % row_id)
+                if item.get("country") not in {"FR", "GP"}:
+                    raise ValueError("%s is outside the France roster scope" % row_id)
                 if not item.get("name") or not item.get("local"):
                     raise ValueError("%s lacks a name" % row_id)
                 if item.get("site") and not item["site"].startswith("http"):
@@ -650,12 +679,17 @@ def build():
                 progressed = True
             if not progressed:
                 raise ValueError("France child rows have unresolved parents")
-        payloads[parent] = {
+        payload = {
             "v": 1,
             "parent": parent,
-            "country": "FR",
             "rows": rows,
         }
+        countries = sorted({item["country"] for item in rows})
+        if len(countries) == 1:
+            payload["country"] = countries[0]
+        else:
+            payload["countries"] = countries
+        payloads[parent] = payload
     actual = {parent: len(payload["rows"])
               for parent, payload in payloads.items()}
     if actual != EXPECTED:
@@ -667,15 +701,19 @@ def build():
 
 def manifest(payloads=None):
     payloads = payloads or build()
-    return {
-        parent: {
+    answer = {}
+    for parent, payload in sorted(payloads.items()):
+        entry = {
             "url": "/data/directory/%s.v1.json" % parent,
             "count": len(payload["rows"]),
-            "country": "FR",
             "merge_required": True,
         }
-        for parent, payload in sorted(payloads.items())
-    }
+        if "countries" in payload:
+            entry["countries"] = payload["countries"]
+        else:
+            entry["country"] = payload["country"]
+        answer[parent] = entry
+    return answer
 
 
 def repository_problems(payloads):

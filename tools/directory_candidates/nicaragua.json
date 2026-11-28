@@ -1,0 +1,194 @@
+{
+  "v": 1,
+  "country": "NI",
+  "checked": "2026-11-28",
+  "method": "Current competent patriarchal, diocesan, parish, monastery, and clergy rosters were reconciled across every canonical jurisdiction found with a documented or plausible Nicaragua remit. Search and map results were used only for discovery. A body is published only when a current competent Church source establishes its exact identity, parentage, and current operation. Administrative territory, cultural presence, pastoral travel, unassigned clergy, historical references, proposed bodies, and unverified map leads are not converted into worship-body rows.",
+  "published_summary": {
+    "ep-mexico": 1,
+    "ru-australia-and-new-zealand-rocor": 1,
+    "ru-eastern-america-rocor": 1,
+    "serbia": 1,
+    "worship_bodies": 4,
+    "contact_bodies": 4,
+    "email_bodies": 4,
+    "phone_bodies": 4,
+    "public_email_values": 6,
+    "public_phone_values": 6,
+    "body_owned_sites": 0,
+    "address_bodies": 3
+  },
+  "candidates": [
+    {
+      "candidate_id": "ni-rocor-camoapa-unassigned-hieromonk",
+      "parent": "ru-eastern-america-rocor",
+      "country": "NI",
+      "name": "Unassigned ROCOR hieromonk contact in Camoapa",
+      "status": "hold until the diocese assigns an exact operating worship body",
+      "reason": "The current ROCOR clergy directory gives a hieromonk's Camoapa address and public telephone but lists no parish assignment. A clergy residence is not converted into a mission, chapel, parish, or monastery.",
+      "sources": [
+        "https://directory.synod.com/contact/371/hieromonk-german-victorino-castro-mejias/",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "candidate_id": "ni-ru-managua-pastoral-activity",
+      "parent": "ru-argentina-and-south-america",
+      "country": "NI",
+      "name": "Moscow diocesan pastoral activity in Managua",
+      "status": "hold as pastoral activity unless the diocese constitutes a current worship body",
+      "reason": "A diocesan program records meetings and activity in Managua, but the current diocesan worship-body roster names no Nicaraguan church, parish, mission, chapel, or monastery. The activity is not converted into a row.",
+      "sources": [
+        "https://southamerica.cerkov.ru/files/2024/11/%D0%9F%D0%A0%D0%9E%D0%93%D0%A0%D0%90%D0%9C%D0%9C%D0%90-%D0%BC%D0%B5%D1%80%D0%BE%D0%BF%D1%80%D0%B8%D1%8F%D1%82%D0%B8%D0%B9-%D0%BF%D0%BE-%D0%B5%D0%BF%D0%B0%D1%80%D1%85%D0%B8%D0%B8-2024.pdf",
+        "https://southamerica.cerkov.ru/xramy-eparxii/"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "scope": "Clergy residences without an assigned worship body",
+      "result": "A public clergy contact in Nicaragua is not treated as a parish or mission unless the current competent directory assigns an exact body. Contact data from unassigned clergy is held rather than attached to another church.",
+      "sources": [
+        "https://directory.synod.com/contact/371/hieromonk-german-victorino-castro-mejias/",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "scope": "Independent groups and bodies using Orthodox terminology without a current canonical parent",
+      "result": "No independently named body is published unless a current competent canonical Church roster establishes its parentage and operation. Similar names, self-description, or civil registration alone do not establish a row.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-meksikoy/",
+        "https://directory.synod.com/listings/",
+        "https://www.oca.org/parishes"
+      ]
+    },
+    {
+      "scope": "Oriental Orthodox and Eastern Catholic bodies",
+      "result": "These bodies are outside this canonical Eastern Orthodox directory and are not converted into rows because they use related Christian terminology or rites.",
+      "sources": [
+        "https://ec-patr.org/en/ecumenical-patriarchate/directory/"
+      ]
+    },
+    {
+      "scope": "Map-only, search-only, historical, closed, unnamed, and occasional-service leads",
+      "result": "No row is published without a current competent Church source establishing an exact operating worship body and parent. Discovery listings are retained for later verification and never serve as sole canonical evidence.",
+      "sources": [
+        "https://directory.synod.com/listings/",
+        "https://southamerica.cerkov.ru/xramy-eparxii/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Greek Orthodox Metropolis of Mexico",
+      "result": "1 current Nicaragua body published: the Presentation of the Theotokos church in Managua. The current patriarchal roster supplies its worship location, two assigned clergy, two public emails, and two public telephone numbers.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-meksikoy/"
+      ]
+    },
+    {
+      "jurisdiction": "Russian Orthodox Church Outside Russia, Dioceses of Eastern America and Australia and New Zealand",
+      "result": "2 current Nicaragua bodies published under the exact parents in the official directory: the Saint John of Shanghai and San Francisco mission in Matagalpa and Saint Anthony the Great monastery in Boaco. The current listings and clergy pages supply three public emails and three public telephone numbers across the two bodies.",
+      "sources": [
+        "https://directory.synod.com/listing/232/mision-san-juan-de-shanghai-y-san-fransisco/",
+        "https://directory.synod.com/listing/231/monasterio-san-antonio-el-grande/",
+        "https://directory.synod.com/clergy"
+      ]
+    },
+    {
+      "jurisdiction": "Serbian Orthodox Eparchy of Buenos Aires, South and Central America",
+      "result": "1 current Nicaragua body published: the Three-Handed Icon of the Mother of God mission in Managua. The current roster supplies its assigned priest, public email, and public telephone.",
+      "sources": [
+        "https://www.iglesiaortodoxaserbiasca.org/_files/ugd/e8757a_bcd3fd85dc81441196589a1b3065f8bd.pdf",
+        "https://www.iglesiaortodoxaserbiasca.org/diocesis"
+      ]
+    },
+    {
+      "jurisdiction": "Moscow Patriarchate, Diocese of Argentina and South America",
+      "result": "The current diocesan worship-body roster names no Nicaragua church, parish, mission, chapel, or monastery. A diocesan program recording Managua activity is retained as pastoral activity and not converted into a row.",
+      "sources": [
+        "https://southamerica.cerkov.ru/xramy-eparxii/",
+        "https://southamerica.cerkov.ru/files/2024/11/%D0%9F%D0%A0%D0%9E%D0%93%D0%A0%D0%90%D0%9C%D0%9C%D0%90-%D0%BC%D0%B5%D1%80%D0%BE%D0%BF%D1%80%D0%B8%D1%8F%D1%82%D0%B8%D0%B9-%D0%BF%D0%BE-%D0%B5%D0%BF%D0%B0%D1%80%D1%85%D0%B8%D0%B8-2024.pdf"
+      ]
+    },
+    {
+      "jurisdiction": "Orthodox Church in America",
+      "result": "The current official parish directory reviewed names no Nicaragua worship body.",
+      "sources": [
+        "https://www.oca.org/parishes"
+      ]
+    },
+    {
+      "jurisdiction": "Patriarchate of Antioch, Archdiocese of Mexico, Venezuela, Central America and the Caribbean",
+      "result": "The current official parish roster names no Nicaragua worship body. No row is inferred from regional responsibility.",
+      "sources": [
+        "https://iglesiaortodoxa.org.mx/informacion/arquidiocesis/parroquias/"
+      ]
+    },
+    {
+      "jurisdiction": "Romanian Orthodox Metropolia of the Americas",
+      "result": "The current official parish directory names no Nicaragua worship body.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory/399-parish-directory"
+      ]
+    },
+    {
+      "jurisdiction": "Orthodox Church of Ukraine, Ukrainian Orthodox Church, and Ecumenical Patriarchate Ukrainian diaspora structures",
+      "result": "The current official structures reviewed name no separate Nicaragua worship body. No body is inferred from Ukrainian residence or regional diaspora activity.",
+      "sources": [
+        "https://www.pomisna.info/en/",
+        "https://church.ua/",
+        "https://ec-patr.org/entities/orthodoksoi-oykranoi-stis-ipa/"
+      ]
+    },
+    {
+      "jurisdiction": "Bulgarian, Georgian, and Macedonian Orthodox Churches",
+      "result": "The current official diocesan structures reviewed name no Nicaragua worship body.",
+      "sources": [
+        "https://bg-patriarshia.bg/dioceses",
+        "https://patriarchate.ge/",
+        "https://www.m-p-c.org/?page_id=17"
+      ]
+    },
+    {
+      "jurisdiction": "Patriarchates of Alexandria and Jerusalem",
+      "result": "Their current official structures reviewed do not establish a Nicaragua worship body.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/?lang=en",
+        "https://en.jerusalem-patriarchate.info/"
+      ]
+    },
+    {
+      "jurisdiction": "Churches of Albania, Cyprus, and Greece",
+      "result": "Their current official territorial structures reviewed do not establish a direct Nicaragua worship body.",
+      "sources": [
+        "https://orthodoxalbania.org/2020/en/",
+        "https://churchofcyprus.org.cy/stoixia_epikoin_ierarxon",
+        "https://www.ecclesia.gr/greek/dioceses/dioceses.asp"
+      ]
+    },
+    {
+      "jurisdiction": "Churches of Poland and the Czech Lands and Slovakia",
+      "result": "Their current official structures reviewed do not establish a direct Nicaragua worship body.",
+      "sources": [
+        "https://www.orthodox.pl/administracja/",
+        "https://www.pravoslavnacirkev.cz/"
+      ]
+    },
+    {
+      "jurisdiction": "Autonomous Churches of Finland, Japan, and Estonia",
+      "result": "Their current official structures reviewed do not establish a Nicaragua worship body.",
+      "sources": [
+        "https://ort.fi/en/",
+        "https://www.orthodoxjapan.jp/",
+        "https://www.eoc.ee/"
+      ]
+    },
+    {
+      "jurisdiction": "Church of Sinai",
+      "result": "The current official structure reviewed does not establish a Nicaragua worship body.",
+      "sources": [
+        "https://www.sinaimonastery.com/"
+      ]
+    }
+  ]
+}

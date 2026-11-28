@@ -1,0 +1,131 @@
+{
+  "v": 1,
+  "country": "HN",
+  "checked": "2026-11-28",
+  "method": "Current competent Church rosters were reconciled across every canonical jurisdiction with a documented or plausible Honduras remit. The current Antiochian source expressly identifies one operating Orthodox church in the country. Secondary-only chapel and map leads remain held.",
+  "published_summary": {
+    "an-mexico": 1,
+    "worship_bodies": 1,
+    "contact_bodies": 1,
+    "email_bodies": 1,
+    "phone_bodies": 1,
+    "public_email_values": 2,
+    "public_phone_values": 3,
+    "body_owned_sites": 0,
+    "address_bodies": 1
+  },
+  "candidates": [
+    {
+      "candidate_id": "hn-an-tegucigalpa-orthodox-community",
+      "country": "HN",
+      "name": "Tegucigalpa Orthodox Community",
+      "status": "hold until the Antiochian archdiocese confirms a separate current worship body",
+      "reason": "A secondary directory lists a Tegucigalpa chapel, but the current first-party Antiochian Honduras page states that Saint John the Baptist Cathedral is the only Orthodox church in the republic. No current competent source confirms a separate Tegucigalpa body.",
+      "sources": [
+        "https://orthodox-world.org/es/c/95/honduras",
+        "https://iglesiaortodoxa.org.mx/informacion/arquidiocesis/parroquias/honduras/"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "scope": "Saint Nektarios orphanage, school, dining room, dispensary, and other cathedral ministries",
+      "result": "These institutions and ministries are not duplicated as worship bodies. They remain represented through their governing cathedral.",
+      "sources": [
+        "https://iglesiaortodoxa.org.mx/informacion/arquidiocesis/parroquias/honduras/"
+      ]
+    },
+    {
+      "scope": "Pastoral visits and Russian diplomatic coverage",
+      "result": "A visiting cleric, diplomatic remit, or pastoral contact does not create a parish without a current competent Church roster identity.",
+      "sources": [
+        "https://southamerica.cerkov.ru/2022/04/12/",
+        "https://southamerica.cerkov.ru/xramy-eparxii/"
+      ]
+    },
+    {
+      "scope": "Search, map, historical, closed, proposed, unnamed, and cemetery-only leads",
+      "result": "No row is published without a current competent Church source establishing the exact operating worship body and canonical parent.",
+      "sources": [
+        "https://arzobispado.org/church-directory/",
+        "https://directory.synod.com/listings/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Patriarchate of Antioch, Archdiocese of Mexico, Venezuela, Central America and the Caribbean",
+      "result": "1 current Honduras body published, Saint John the Baptist Cathedral in San Pedro Sula, which the current official page identifies as the country's only Orthodox church",
+      "sources": [
+        "https://iglesiaortodoxa.org.mx/informacion/arquidiocesis/parroquias/honduras/",
+        "https://iglesiaortodoxa.org.mx/informacion/arquidiocesis/el-clero/"
+      ]
+    },
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Holy Metropolis of Mexico",
+      "result": "No Honduras body appears in the current official regional directory.",
+      "sources": [
+        "https://arzobispado.org/church-directory/",
+        "https://arzobispado.org/church-directory/church-directory-central-america/"
+      ]
+    },
+    {
+      "jurisdiction": "Serbian Orthodox Eparchy of Buenos Aires, South and Central America",
+      "result": "The current official diocesan directory names no Honduras worship body.",
+      "sources": [
+        "https://www.iglesiaortodoxaserbiasca.org/diocesis",
+        "https://www.iglesiaortodoxaserbiasca.org/_files/ugd/e8757a_bcd3fd85dc81441196589a1b3065f8bd.pdf"
+      ]
+    },
+    {
+      "jurisdiction": "Moscow Patriarchate and Russian Orthodox Church Outside Russia",
+      "result": "No current Honduras worship body was found in the competent current rosters.",
+      "sources": [
+        "https://southamerica.cerkov.ru/xramy-eparxii/",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "jurisdiction": "Romanian Orthodox Metropolia of the Americas and Orthodox Church in America",
+      "result": "Their current official parish directories name no Honduras worship body.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory",
+        "https://www.oca.org/parishes"
+      ]
+    },
+    {
+      "jurisdiction": "Orthodox Church of Ukraine and Ukrainian Orthodox diaspora structures",
+      "result": "No current official roster reviewed establishes a Honduras worship body.",
+      "sources": [
+        "https://www.pomisna.info/en/",
+        "https://www.uocofusa.org/directories_parishes"
+      ]
+    },
+    {
+      "jurisdiction": "Bulgarian, Georgian, and Macedonian Orthodox Churches",
+      "result": "Their current official diocesan structures reviewed name no Honduras worship body.",
+      "sources": [
+        "https://bg-patriarshia.bg/dioceses",
+        "https://patriarchate.ge/",
+        "https://mpc.org.mk/"
+      ]
+    },
+    {
+      "jurisdiction": "Patriarchates of Alexandria and Jerusalem",
+      "result": "Their current official structures reviewed do not establish a Honduras worship body.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/?lang=en",
+        "https://en.jerusalem-patriarchate.info/"
+      ]
+    },
+    {
+      "jurisdiction": "Churches of Albania, Cyprus, Greece, Poland, and the Czech Lands and Slovakia",
+      "result": "Their current official territorial structures reviewed do not establish a direct Honduras worship body.",
+      "sources": [
+        "https://orthodoxalbania.org/2020/en/",
+        "https://www.orthodox.pl/administracja/",
+        "https://www.pravoslavnacirkev.cz/"
+      ]
+    }
+  ]
+}

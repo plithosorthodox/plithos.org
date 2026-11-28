@@ -18,6 +18,8 @@ import directory_australia
 import directory_belgium
 import directory_botswana
 import directory_bulgaria
+import directory_caribbean
+import directory_central_america_south
 import directory_croatia
 import directory_cyprus
 import directory_czechia
@@ -149,6 +151,7 @@ ROWS["russia"].extend(directory_syria.DIRECT_RUSSIA_ROWS)
 ROWS["russia"].extend(directory_israel.DIRECT_RUSSIA_ROWS)
 ROWS["russia"].extend(directory_palestine.DIRECT_RUSSIA_ROWS)
 ROWS["russia"].extend(directory_turkey.build()["russia"]["rows"])
+ROWS["russia"].extend(directory_caribbean.DIRECT_RUSSIA_ROWS)
 ROWS["romania"].extend(directory_liechtenstein.DIRECT_ROMANIA_ROWS)
 ROWS["romania"].extend(directory_bulgaria.DIRECT_ROMANIA_ROWS)
 ROWS["romania"].extend(directory_belgium.build()["romania"]["rows"])
@@ -165,6 +168,9 @@ ROWS["romania"].extend(
 )
 ROWS["serbia"].extend(directory_botswana.DIRECT_SERBIA_ROWS)
 ROWS["serbia"].extend(directory_south_africa.build()["serbia"]["rows"])
+ROWS["serbia"].extend(
+    directory_central_america_south.build()["serbia"]["rows"]
+)
 
 
 def clean(row):
@@ -219,12 +225,12 @@ def build():
             "countries": sorted(countries),
             "rows": rows,
         }
-    if len(payloads["russia"]["rows"]) != 86:
-        raise ValueError("the direct Russia branch must have 86 rows")
+    if len(payloads["russia"]["rows"]) != 87:
+        raise ValueError("the direct Russia branch must have 87 rows")
     if len(payloads["romania"]["rows"]) != 15:
         raise ValueError("the direct Romania branch must have 15 rows")
-    if len(payloads["serbia"]["rows"]) != 2:
-        raise ValueError("the direct Serbia branch must have 2 rows")
+    if len(payloads["serbia"]["rows"]) != 6:
+        raise ValueError("the direct Serbia branch must have 6 rows")
     return payloads
 
 
