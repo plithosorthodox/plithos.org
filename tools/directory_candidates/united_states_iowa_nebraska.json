@@ -27,10 +27,10 @@
   },
   "held_summary": {"held_bodies": 2},
   "assembly_comparison": {
-    "dated_listings": 26,
-    "current_matches": 24,
-    "held_stale_closed_or_duplicate": 2,
-    "current_bodies_omitted": 2,
+    "dated_listings": 21,
+    "current_matches": 20,
+    "held_stale_closed_or_duplicate": 1,
+    "current_bodies_omitted": 6,
     "sources": [
       "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=17",
       "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=36"
@@ -222,10 +222,10 @@
       "candidate_id": "us-ne-goarch-grand-island-holy-trinity",
       "parent": "ep-denver",
       "status": "hold-closed",
-      "reason": "The dated Assembly listing retains Holy Trinity in Grand Island, but the current Metropolis of Denver directory marks the parish closed and does not include it among the current Nebraska parish cards.",
+      "reason": "The current Metropolis directory and Assembly result omit Holy Trinity in Grand Island, and a 2025 GOARCH address describes it as a small church that was in Grand Island and says its icons were transferred to the newer All Holy Spirit parish.",
       "sources": [
-        "https://www.denver.goarch.org/nebraska-parishes",
         "https://www.denver.goarch.org/about/parishes",
+        "https://www.goarch.org/-/metropolitan-constantine-of-denver-message-to-the-clergy-laity-assembly-june-16-2025",
         "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=36"
       ]
     }
