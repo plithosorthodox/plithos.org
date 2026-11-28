@@ -1,0 +1,1112 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "WA",
+  "checked": "2026-11-28",
+  "rows_by_parent": {
+    "oca-west": [
+      {
+        "id": "us-wa-oca-chattaroy-luke",
+        "parent": "oca-west",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Luke Church",
+        "local": "St. Luke Orthodox Christian Church",
+        "dedication": "St. Luke",
+        "seat": "Chattaroy",
+        "address": [
+          "8216 E Big Meadows Rd, Chattaroy, WA 99003",
+          "Mailing: c/o 16014 N Glencrest Dr, Spokane, WA 99208-7504"
+        ],
+        "country": "US",
+        "site": "https://spokaneorthodoxchurch.com/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-we-spkslc",
+          "https://spokaneorthodoxchurch.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["fr.timothy.wilkinson@gmail.com"],
+        "phones": ["509-426-4510"],
+        "contact_sources": ["https://www.oca.org/parishes/oca-we-spkslc"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-oca-kirkland-katherine",
+        "parent": "oca-west",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Katherine Church",
+        "local": "St. Katherine Orthodox Church",
+        "dedication": "St. Katherine",
+        "seat": "Kirkland",
+        "address": ["14216 132nd Ave NE, Kirkland, WA 98034-1509"],
+        "country": "US",
+        "site": "https://www.stkatherine.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-we-krkeas",
+          "https://www.stkatherine.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["saintkatherine@gmail.com", "secretary@stkatherine.org"],
+        "phones": ["425-623-3653"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-we-krkeas",
+          "https://www.stkatherine.org/contact"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-oca-port-townsend-herman",
+        "parent": "oca-west",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Herman Church",
+        "local": "St. Herman of Alaska Orthodox Church",
+        "dedication": "St. Herman of Alaska",
+        "seat": "Port Townsend",
+        "address": ["1407 30th St, Port Townsend, WA 98368-4800"],
+        "country": "US",
+        "site": "https://www.orthodoxporttownsend.com/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-we-pttsha",
+          "https://www.orthodoxporttownsend.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frjosefc@gmail.com", "cgrant@gmail.com"],
+        "phones": ["619-626-4957", "360-379-5343"],
+        "contact_sources": ["https://www.oca.org/parishes/oca-we-pttsha"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-oca-poulsbo-elizabeth",
+        "parent": "oca-west",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Elizabeth the New Martyr Church",
+        "local": "St. Elizabeth Orthodox Church",
+        "dedication": "St. Elizabeth the New Martyr",
+        "seat": "Poulsbo",
+        "address": ["26580 Breidablik Place NW, Poulsbo, WA 98370-9468"],
+        "country": "US",
+        "site": "https://stelizabethorthodox.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-we-pousem",
+          "https://stelizabethorthodox.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["rector@stelizabethorthodox.org"],
+        "phones": ["360-598-9700", "360-536-1334"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-we-pousem",
+          "https://stelizabethorthodox.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-oca-seattle-spiridon",
+        "parent": "oca-west",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. Spiridon Cathedral",
+        "local": "St. Spiridon Orthodox Cathedral",
+        "dedication": "St. Spiridon",
+        "seat": "Seattle",
+        "address": ["400 Yale Ave N, Seattle, WA 98109"],
+        "country": "US",
+        "site": "https://saintspiridon.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-we-seaspk",
+          "https://saintspiridon.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "iereiyuri@saintspiridon.org",
+          "rector@saintspiridon.org",
+          "stsoc@comcast.net"
+        ],
+        "phones": ["206-624-5341", "425-216-3671"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-we-seaspk",
+          "https://saintspiridon.org/contacts/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-oca-sequim-sophrony",
+        "parent": "oca-west",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Sophrony of Essex Mission",
+        "local": "St. Sophrony Orthodox Mission",
+        "dedication": "St. Sophrony of Essex",
+        "seat": "Sequim",
+        "address": ["803 Carlsborg Rd Unit A, Sequim, WA 98382-6710"],
+        "country": "US",
+        "site": "https://orthodoxsequim.com/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-we-seqmis",
+          "https://orthodoxsequim.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frjosefc@gmail.com", "djlattier@gmail.com"],
+        "phones": ["619-626-4957", "425-443-7136"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-we-seqmis",
+          "https://orthodoxsequim.com/clergy"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-oca-tacoma-trinity-resurrection",
+        "parent": "oca-west",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity / Holy Resurrection Church",
+        "local": "Holy Trinity / Holy Resurrection Orthodox Church",
+        "dedication": "Holy Trinity and Holy Resurrection",
+        "seat": "Tacoma",
+        "address": ["8710 28th Ave E, Tacoma, WA 98445"],
+        "country": "US",
+        "site": "https://www.orthodoxtacoma.com/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-we-puyhtm",
+          "https://www.orthodoxtacoma.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frjosephhroc@gmail.com",
+          "j-k-mckee@hotmail.com",
+          "mail@orthodoxtacoma.com"
+        ],
+        "phones": [
+          "253-209-7557",
+          "360-918-7797",
+          "253-375-7786",
+          "253-537-4883"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-we-puyhtm",
+          "https://www.orthodoxtacoma.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-oca-vancouver-apostles",
+        "parent": "oca-west",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Apostles Church",
+        "local": "Holy Apostles Orthodox Church",
+        "dedication": "Holy Apostles",
+        "seat": "Vancouver",
+        "address": ["3814 Franklin St, Vancouver, WA 98660-1864"],
+        "country": "US",
+        "site": "https://www.holy12.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-we-porham",
+          "https://www.holy12.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frmichael@holy12.org"],
+        "phones": ["425-999-0407", "503-553-9860", "650-701-3370"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-we-porham",
+          "https://holy12.org/about/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-oca-vancouver-matthew",
+        "parent": "oca-west",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Matthew the Evangelist Mission",
+        "local": "St. Matthew the Evangelist Orthodox Mission",
+        "dedication": "St. Matthew the Evangelist",
+        "seat": "Vancouver",
+        "address": ["14001 SE 1st St Ste 220, Vancouver, WA 98684-3513"],
+        "country": "US",
+        "site": "https://blagovest.faith/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-we-vansme",
+          "https://blagovest.faith/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["sergeykakorin@gmail.com", "info@blagovest.faith"],
+        "phones": ["360-904-7794"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-we-vansme",
+          "https://blagovest.faith/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "oca-romanian": [
+      {
+        "id": "us-wa-oca-mountlake-terrace-hierarchs",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Three Hierarchs Church",
+        "local": "Three Hierarchs Orthodox Christian Parish",
+        "dedication": "Three Holy Hierarchs",
+        "seat": "Mountlake Terrace",
+        "address": ["6402 226th St SW, Mountlake Terrace, WA 98043-2437"],
+        "country": "US",
+        "site": "https://www.ortodox.org/",
+        "sources": ["https://www.oca.org/parishes/oca-ro-seathm"],
+        "checked": "2026-11-28",
+        "emails": ["ioan_catana@ortodox.org"],
+        "phones": ["425-825-8296", "425-442-8296"],
+        "contact_sources": ["https://www.oca.org/parishes/oca-ro-seathm"],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ep-san-francisco": [
+      {
+        "id": "us-wa-goarch-bellingham-sophia",
+        "parent": "ep-san-francisco",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saint Sophia Greek Orthodox Church",
+        "local": "Saint Sophia Greek Orthodox Church",
+        "dedication": "St. Sophia",
+        "seat": "Bellingham",
+        "address": ["510 E Sunset Dr, Bellingham, WA 98225-2029"],
+        "country": "US",
+        "site": "https://www.saintsophias.org/",
+        "sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://www.saintsophias.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frmichael@saintsophias.org", "stsophia.bellingham@gmail.com"],
+        "phones": ["360-734-8745"],
+        "contact_sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://www.saintsophias.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-goarch-pasco-nectarios",
+        "parent": "ep-san-francisco",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Saint Nectarios Greek Orthodox Mission",
+        "local": "Saint Nectarios Greek Orthodox Mission",
+        "dedication": "St. Nectarios",
+        "seat": "Pasco",
+        "address": ["627 W Bonneville St, Pasco, WA 99301-5432"],
+        "country": "US",
+        "site": "https://www.stnectariostricities.org/",
+        "sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://www.stnectariostricities.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["dnharalambosryburn@gmail.com"],
+        "phones": ["509-547-3968", "210-325-7330"],
+        "contact_sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://www.stnectariostricities.org/about/clergy"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-goarch-seattle-demetrios",
+        "parent": "ep-san-francisco",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saint Demetrios Greek Orthodox Church",
+        "local": "Saint Demetrios Greek Orthodox Church",
+        "dedication": "St. Demetrios",
+        "seat": "Seattle",
+        "address": ["2100 Boyer Ave E, Seattle, WA 98112-2115"],
+        "country": "US",
+        "site": "https://www.saintdemetrios.com/",
+        "sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://www.saintdemetrios.com/"
+        ],
+        "checked": "2026-11-28",
+        "phones": ["206-631-2500", "206-631-2501", "206-631-2502"],
+        "contact_sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://www.saintdemetrios.com/about-us/clergy"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-goarch-seattle-assumption",
+        "parent": "ep-san-francisco",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Assumption Greek Orthodox Church",
+        "local": "Assumption Greek Orthodox Church",
+        "dedication": "Dormition of the Theotokos",
+        "seat": "Seattle",
+        "address": ["1804 13th Ave, Seattle, WA 98122-2515"],
+        "country": "US",
+        "site": "https://assumptionseattle.org/",
+        "sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://assumptionseattle.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "parishoffice@assumptionseattle.org",
+          "frdaniel@assumptionseattle.org",
+          "frdean@assumptionseattle.org"
+        ],
+        "phones": ["206-323-8557", "206-323-8558"],
+        "contact_sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://assumptionseattle.org/clergy-and-leadership"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-goarch-shoreline-apostles",
+        "parent": "ep-san-francisco",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Apostles Greek Orthodox Church",
+        "local": "Holy Apostles Greek Orthodox Church",
+        "dedication": "Holy Apostles",
+        "seat": "Shoreline",
+        "address": ["19421 Ashworth Ave N, Shoreline, WA 98133-3657"],
+        "country": "US",
+        "site": "https://www.holyapostlesgo.org/",
+        "sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://www.holyapostlesgo.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["office@holyapostlesgo.org"],
+        "phones": ["206-542-1391", "206-486-5212"],
+        "contact_sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://www.holyapostlesgo.org/about-holy-apostles"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-goarch-spokane-trinity",
+        "parent": "ep-san-francisco",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Greek Orthodox Church",
+        "local": "Holy Trinity Greek Orthodox Church",
+        "dedication": "Holy Trinity",
+        "seat": "Spokane",
+        "address": ["1703 N Washington St, Spokane, WA 99205-4769"],
+        "country": "US",
+        "site": "https://www.holytrinityspokane.org/",
+        "sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://www.holytrinityspokane.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": ["509-328-9310"],
+        "contact_sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://www.holytrinityspokane.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-goarch-tacoma-nicholas",
+        "parent": "ep-san-francisco",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saint Nicholas Greek Orthodox Church",
+        "local": "Saint Nicholas Greek Orthodox Church",
+        "dedication": "St. Nicholas",
+        "seat": "Tacoma",
+        "address": ["1523 S Yakima Ave, Tacoma, WA 98405-4460"],
+        "country": "US",
+        "site": "https://stnicholastacoma.org/",
+        "sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://stnicholastacoma.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["mail@stnicholastacoma.org"],
+        "phones": ["253-272-0466"],
+        "contact_sources": [
+          "https://sanfran.goarch.org/parishes/",
+          "https://stnicholastacoma.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-goarch-goldendale-john-monastery",
+        "parent": "ep-san-francisco",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Holy Monastery of St. John the Forerunner",
+        "local": "Holy Monastery of St. John the Forerunner",
+        "dedication": "St. John the Forerunner",
+        "seat": "Goldendale",
+        "address": ["5 Timmer Lane, Goldendale, WA 98620"],
+        "country": "US",
+        "site": "https://stjohnmonastery.org/",
+        "sources": [
+          "https://www.goarch.org/-/st-john-the-forerunner-convent",
+          "https://stjohnmonastery.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": ["509-773-7141", "509-773-6650"],
+        "contact_sources": [
+          "https://www.goarch.org/-/st-john-the-forerunner-convent",
+          "https://stjohnmonastery.org/contact"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "antiochian-na": [
+      {
+        "id": "us-wa-antiochian-arlington-andrew",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Andrew Church",
+        "local": "Saint Andrew Orthodox Christian Church",
+        "dedication": "St. Andrew the First-Called",
+        "seat": "Arlington",
+        "address": ["230 E Burke Ave, Arlington, WA 98223-1007"],
+        "country": "US",
+        "site": "https://www.saocc.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.saocc.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frdhovik@comcast.net"],
+        "phones": ["360-435-9769"],
+        "contact_sources": ["https://www.antiochian.us/parishes"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-antiochian-brier-paul",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Paul Church",
+        "local": "St. Paul Antiochian Orthodox Church",
+        "dedication": "St. Paul the Apostle",
+        "seat": "Brier",
+        "address": [
+          "21236 Poplar Way, Brier, WA 98036-8916",
+          "Mailing: PO Box 437, Lynnwood, WA 98046"
+        ],
+        "country": "US",
+        "site": "https://www.stpaul-orthodox.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stpaul-orthodox.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["stpaulorthodoxchurch@gmail.com", "info@stpaulorthodox.org"],
+        "phones": ["425-771-1916"],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stpaul-orthodox.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-antiochian-ellensburg-elijah",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Prophet Elijah Mission",
+        "local": "Prophet Elijah Antiochian Orthodox Mission",
+        "dedication": "Prophet Elijah",
+        "seat": "Ellensburg",
+        "address": [
+          "107 S Dennis St, Ellensburg, WA 98926-3038",
+          "Mailing: PO Box 1210, Ellensburg, WA 98926"
+        ],
+        "country": "US",
+        "site": "https://www.prophetelijah.net/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.prophetelijah.net/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frpaulmoses1111@gmail.com", "frpaulmoses1111@protonmail.com"],
+        "phones": ["509-933-2720", "907-299-1087"],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.prophetelijah.net/our-clergy-and-staff"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-antiochian-everson-innocent",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Innocent Church",
+        "local": "St. Innocent Orthodox Church",
+        "dedication": "St. Innocent",
+        "seat": "Everson",
+        "address": [
+          "7461 Goodwin Rd, Everson, WA 98247-9467",
+          "Mailing: PO Box 51, Everson, WA 98247"
+        ],
+        "country": "US",
+        "site": "https://www.saintinnocentchurch.com/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.saintinnocentchurch.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["fatherjamesrobinson@gmail.com"],
+        "phones": ["425-754-7726"],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.saintinnocentchurch.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-antiochian-goldendale-joachim-anna",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Ss. Joachim and Anna Orthodox Mission",
+        "local": "Ss. Joachim and Anna Orthodox Mission",
+        "dedication": "Ss. Joachim and Anna",
+        "seat": "Goldendale",
+        "address": [
+          "219 W Main St, Goldendale, WA 98620",
+          "Mailing: PO Box 745, Goldendale, WA 98620"
+        ],
+        "country": "US",
+        "site": "https://www.orthodoxgoldendale.com/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.orthodoxgoldendale.com/"
+        ],
+        "checked": "2026-11-28",
+        "phones": ["907-317-3828"],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.orthodoxgoldendale.com/contact/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-antiochian-pullman-katherine",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Katherine Mission Station",
+        "local": "St. Katherine Orthodox Mission",
+        "dedication": "St. Katherine",
+        "seat": "Pullman",
+        "address": ["225 N Grand Ave, Pullman, WA 99163"],
+        "country": "US",
+        "site": "https://www.stkatherines.net/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stkatherines.net/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["father@stkatherines.net"],
+        "phones": ["208-301-3677"],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stkatherines.net/contact"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-antiochian-seattle-nativity",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Holy Nativity of the Theotokos Mission",
+        "local": "Holy Nativity of the Theotokos Orthodox Mission",
+        "dedication": "Nativity of the Theotokos",
+        "seat": "Seattle",
+        "address": [
+          "1714 13th Ave, Seattle, WA 98122-2513",
+          "Mailing: c/o 15302 40th Ave W #1-101, Lynnwood, WA 98087"
+        ],
+        "country": "US",
+        "site": "https://www.theotokosholynativity.com/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.theotokosholynativity.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "anastasiosmajdalani@gmail.com",
+          "holynativityofthetheotokoswa@hotmail.com"
+        ],
+        "phones": ["508-425-2768", "425-426-7334"],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.theotokosholynativity.com/contact"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-antiochian-snohomish-thomas",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Thomas Church",
+        "local": "St. Thomas Orthodox Church",
+        "dedication": "St. Thomas",
+        "seat": "Snohomish",
+        "address": ["1309 Bonneville Ave Ste D, Snohomish, WA 98290-2065"],
+        "country": "US",
+        "site": "https://orthodoxsnohomish.com/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://orthodoxsnohomish.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["dhjnesommer@yahoo.com"],
+        "phones": ["360-563-0748", "425-737-6123"],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://orthodoxsnohomish.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-antiochian-spokane-nicholas",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Antiochian Orthodox Church",
+        "dedication": "St. Nicholas",
+        "seat": "Spokane",
+        "address": ["1325 E Queen Ave, Spokane, WA 99207-3371"],
+        "country": "US",
+        "site": "https://spokaneorthodox.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://spokaneorthodox.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["archprieststephenherney@gmail.com"],
+        "phones": ["402-603-2669", "509-866-6074"],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://spokaneorthodox.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-antiochian-spokane-valley-savior",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Christ the Savior Church",
+        "local": "Christ the Savior Orthodox Church",
+        "dedication": "Christ the Savior",
+        "seat": "Spokane Valley",
+        "address": ["12407 E 16th Ave, Spokane Valley, WA 99216-0521"],
+        "country": "US",
+        "site": "https://www.christthesavior.us/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.christthesavior.us/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frandrewwelzig@gmail.com"],
+        "phones": ["509-891-7632"],
+        "contact_sources": ["https://www.antiochian.us/parishes"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-antiochian-wenatchee-hierarchs",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Three Holy Hierarchs Mission",
+        "local": "Three Holy Hierarchs Orthodox Mission",
+        "dedication": "Three Holy Hierarchs",
+        "seat": "Wenatchee",
+        "address": ["1915 N Western Ave, Wenatchee, WA 98801-2239"],
+        "country": "US",
+        "site": "https://www.wenorthodox.com/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.wenorthodox.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["michaelmak@aol.com", "wenorthodoxy@gmail.com"],
+        "phones": ["509-263-6441"],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.wenorthodox.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-antiochian-yakima-cross",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Cross Church",
+        "local": "Holy Cross Antiochian Orthodox Church",
+        "dedication": "Holy Cross",
+        "seat": "Yakima",
+        "address": ["706 Stewart St, Yakima, WA 98902-4473"],
+        "country": "US",
+        "site": "https://www.holycrossyakima.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.holycrossyakima.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["holycrossorthodoxchurch@gmail.com"],
+        "phones": ["509-575-0145"],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.holycrossyakima.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ru-western-america-rocor": [
+      {
+        "id": "us-wa-rocor-mount-vernon-elizabeth",
+        "parent": "ru-western-america-rocor",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Saint Elizabeth of Russia ROCOR Mission",
+        "local": "St. Elizabeth of Russia Orthodox Church",
+        "dedication": "St. Elizabeth of Russia",
+        "seat": "Mount Vernon",
+        "address": ["14206 Avon Allen Road, Mount Vernon, WA 98273"],
+        "country": "US",
+        "site": "https://www.stelizabethrocor.org/",
+        "sources": [
+          "https://www.wadiocese.com/parishes?id=63&type=details",
+          "https://www.stelizabethrocor.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frobraztsov@gmail.com"],
+        "phones": ["206-304-0716"],
+        "contact_sources": [
+          "https://www.wadiocese.com/parishes?id=63&type=details",
+          "https://www.stelizabethrocor.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-rocor-bremerton-innocent",
+        "parent": "ru-western-america-rocor",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Saint Innocent of Moscow Mission",
+        "local": "St. Innocent Orthodox Church",
+        "dedication": "St. Innocent of Moscow",
+        "seat": "Bremerton",
+        "address": ["7625 Central Valley Road NE, Bremerton, WA 98311"],
+        "country": "US",
+        "site": "https://stinnocentkitsap.org/",
+        "sources": [
+          "https://www.wadiocese.com/parishes?id=66&type=details",
+          "https://stinnocentkitsap.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["clergy@stinnocentsilverdale.org"],
+        "phones": ["360-377-6376"],
+        "contact_sources": ["https://www.wadiocese.com/parishes?id=66&type=details"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-rocor-kennewick-john",
+        "parent": "ru-western-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saint John Orthodox Church",
+        "local": "Saint John Orthodox Church",
+        "dedication": "St. John of Shanghai and San Francisco",
+        "seat": "Kennewick",
+        "address": ["244 Jackrabbit Lane, Kennewick, WA 99338"],
+        "country": "US",
+        "site": "https://saintjohnorthodoxchurch.org/",
+        "sources": [
+          "https://www.wadiocese.com/parishes?id=40&type=details",
+          "https://saintjohnorthodoxchurch.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fatherjesse@gmail.com",
+          "fr.matthewharrington@gmail.com",
+          "silouan@gmail.com"
+        ],
+        "phones": ["509-301-1691", "225-772-7058", "509-540-3028"],
+        "contact_sources": ["https://www.wadiocese.com/parishes?id=40&type=details"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-rocor-elma-luke",
+        "parent": "ru-western-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saint Luke of Simferopol Church",
+        "local": "Saint Luke of Simferopol Orthodox Church",
+        "dedication": "St. Luke of Simferopol",
+        "seat": "Elma",
+        "address": [
+          "622 W Young St, Elma, WA 98541",
+          "Mailing: PO Box 758, Elma, WA 98541"
+        ],
+        "country": "US",
+        "site": "https://stlukeorthodoxchurch.org/",
+        "sources": [
+          "https://www.wadiocese.com/parishes?id=65&type=details",
+          "https://stlukeorthodoxchurch.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": ["253-432-3739"],
+        "contact_sources": ["https://www.wadiocese.com/parishes?id=65&type=details"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-rocor-seattle-nicholas",
+        "parent": "ru-western-america-rocor",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Saint Nicholas Cathedral",
+        "local": "Saint Nicholas Russian Orthodox Cathedral",
+        "dedication": "St. Nicholas",
+        "seat": "Seattle",
+        "address": ["1714 13th Ave, Seattle, WA 98122"],
+        "country": "US",
+        "site": "https://www.saintnicholascathedral.org/",
+        "sources": [
+          "https://www.wadiocese.com/parishes?id=2&type=details",
+          "https://www.saintnicholascathedral.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "info@saintnicholascathedral.org",
+          "frviatcheslav@gmail.com",
+          "pakarakozoff@gmail.com",
+          "pvolkoff@gmail.com"
+        ],
+        "phones": [
+          "206-905-9636",
+          "425-971-6498",
+          "253-509-3374",
+          "415-503-7705"
+        ],
+        "contact_sources": ["https://www.wadiocese.com/parishes?id=2&type=details"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-rocor-walla-walla-silouan",
+        "parent": "ru-western-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Silouan Orthodox Church",
+        "local": "St. Silouan Orthodox Church",
+        "dedication": "St. Silouan the Athonite",
+        "seat": "Walla Walla",
+        "address": [
+          "601 Newell, Walla Walla, WA 99362",
+          "Mailing: PO Box 247, Walla Walla, WA 99362"
+        ],
+        "country": "US",
+        "site": "https://saintsilouan.org/",
+        "sources": [
+          "https://www.wadiocese.com/parishes?id=24&type=details",
+          "https://saintsilouan.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["fr.daniel@pocketinet.com"],
+        "phones": ["509-529-4035"],
+        "contact_sources": ["https://www.wadiocese.com/parishes?id=24&type=details"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-rocor-vashon-saviour-monastery",
+        "parent": "ru-western-america-rocor",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "All-Merciful Saviour Monastery",
+        "local": "All-Merciful Saviour Monastery",
+        "dedication": "All-Merciful Saviour",
+        "seat": "Vashon Island",
+        "address": [
+          "26621 99th Ave SW, Vashon Island, WA 98070",
+          "Mailing: PO Box 2420, Vashon Island, WA 98070-2420"
+        ],
+        "country": "US",
+        "site": "https://vashonmonks.com/",
+        "sources": [
+          "https://directory.synod.com/listing/554/all-merciful-saviour-monastery/",
+          "https://vashonmonks.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frtryphon@vashonmonks.com",
+          "frpaul@vashonmonks.com",
+          "vashon_monks_contact@vashonmonks.com"
+        ],
+        "phones": ["206-463-5918", "206-714-8319"],
+        "contact_sources": [
+          "https://vashonmonks.com/contact/",
+          "https://directory.synod.com/contact/901/abbot-tryphon-parsons/",
+          "https://directory.synod.com/contact/715/hieromonk-paul-kilman/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "serbian-western": [
+      {
+        "id": "us-wa-serbian-issaquah-sava",
+        "parent": "serbian-western",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Sava Serbian Orthodox Church",
+        "local": "St. Sava Serbian Orthodox Church",
+        "dedication": "St. Sava",
+        "seat": "Issaquah",
+        "address": ["14916 239th Pl SE, Issaquah, WA 98027"],
+        "country": "US",
+        "site": "https://stsavachurch-nw.org/",
+        "sources": [
+          "https://www.serborth.org/parishes?id=399&type=details",
+          "https://stsavachurch-nw.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["aleksic@gmail.com"],
+        "phones": ["425-391-2240"],
+        "contact_sources": ["https://www.serborth.org/parishes?id=399&type=details"],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-wa-serbian-seattle-protection",
+        "parent": "serbian-western",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Protection of the Theotokos Orthodox Church",
+        "local": "Holy Protection of the Theotokos Orthodox Church",
+        "dedication": "Protection of the Theotokos",
+        "seat": "Seattle",
+        "address": ["833 S Thistle St, Seattle, WA 98108"],
+        "country": "US",
+        "site": "https://www.pokrovseattle.org/",
+        "sources": [
+          "https://www.serborth.org/parishes?id=409&type=details",
+          "https://www.pokrovseattle.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["pokrovseattle@hotmail.com", "fserafim@creativecopy.us"],
+        "phones": ["206-483-8589", "206-368-5532"],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?id=409&type=details",
+          "https://www.pokrovseattle.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "uoc-usa": [
+      {
+        "id": "us-wa-uoc-seattle-trinity",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Holy Trinity Mission",
+        "local": "Holy Trinity Ukrainian Orthodox Parish",
+        "dedication": "Holy Trinity",
+        "seat": "Seattle",
+        "address": ["1805 38th Ave, Seattle, WA 98122"],
+        "country": "US",
+        "site": "https://htuocs.weebly.com/",
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes",
+          "https://htuocs.weebly.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frandriy@hotmail.com"],
+        "phones": ["908-414-0946"],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes",
+          "https://htuocs.weebly.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "romanian-americas": [
+      {
+        "id": "us-wa-romanian-seattle-joachim-anna",
+        "parent": "romanian-americas",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saints Joachim and Anna Romanian Orthodox Church",
+        "local": "Biserica Ortodoxa Romana Sfintii Parinti Ioachim si Ana",
+        "dedication": "Ss. Joachim and Anna",
+        "seat": "Seattle",
+        "address": ["4202 34th Ave W, Seattle, WA 98199-1309"],
+        "country": "US",
+        "site": "https://saintana.org/",
+        "sources": [
+          "https://mitropolia.us/index.php/en/structure/parish-directory/321-sts-joachim-and-anna-romanian-orthodox-church-seattle-wa",
+          "https://saintana.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "st.joachim.and.anna.church@gmail.com",
+          "pr.stefandragoi@gmail.com",
+          "adriana.dragoi.biologie@gmail.com",
+          "dcatalin2@gmail.com"
+        ],
+        "phones": [
+          "206-466-2970",
+          "206-739-4546",
+          "206-793-7660",
+          "206-556-9172",
+          "425-749-0908",
+          "206-300-6032"
+        ],
+        "contact_sources": [
+          "https://mitropolia.us/index.php/en/structure/parish-directory/321-sts-joachim-and-anna-romanian-orthodox-church-seattle-wa",
+          "https://saintana.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "mp-parishes-usa": [
+      {
+        "id": "us-wa-mp-spokane-valley-kazan",
+        "parent": "mp-parishes-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Our Lady of Kazan Church",
+        "local": "Holy Lady of Kazan Russian Orthodox Church",
+        "dedication": "Our Lady of Kazan Icon",
+        "seat": "Spokane Valley",
+        "address": ["4820 E 6th Ave, Spokane Valley, WA 99212"],
+        "country": "US",
+        "site": "https://orthodoxspokane.org/",
+        "sources": [
+          "https://mospatusa.com/parishdirectory.html?id=37&type=details",
+          "https://orthodoxspokane.org/en/contact-us/"
+        ],
+        "checked": "2026-11-28",
+        "phones": ["509-590-7552", "509-818-0625"],
+        "contact_sources": [
+          "https://mospatusa.com/parishdirectory.html?id=37&type=details",
+          "https://orthodoxspokane.org/en/contact-us/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ]
+  }
+}

@@ -1,0 +1,429 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "WA",
+  "checked": "2026-11-28",
+  "scope": "Current canonical Orthodox worship bodies in Washington",
+  "published_summary": {
+    "oca-west": 9,
+    "oca-romanian": 1,
+    "ep-san-francisco": 8,
+    "antiochian-na": 12,
+    "ru-western-america-rocor": 7,
+    "serbian-western": 2,
+    "uoc-usa": 1,
+    "romanian-americas": 1,
+    "mp-parishes-usa": 1,
+    "worship_bodies": 42
+  },
+  "type_summary": {
+    "Church": 27,
+    "Mission": 11,
+    "Cathedral": 2,
+    "Monastery": 2
+  },
+  "contact_summary": {
+    "with_body_site": 42,
+    "with_email": 36,
+    "with_phone": 42,
+    "with_any_contact": 42
+  },
+  "contact_value_summary": {
+    "public_emails": 62,
+    "public_phones": 75
+  },
+  "held_summary": {
+    "held_bodies": 3,
+    "scope_exclusions": 3
+  },
+  "assembly_comparison": {
+    "dated_listings": 30,
+    "current_matches": 30,
+    "held_stale_or_unconfirmed": 0,
+    "current_bodies_omitted": 12,
+    "sources": [
+      "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=a&parish=&searchType=parish&state=-1"
+    ]
+  },
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-west",
+      "current_count": 9,
+      "published_count": 9,
+      "result": "Nine current Diocese of the West worship bodies on the OCA Washington roster. The separately listed St. Nicholas Memorial Cemetery is an institution, not a separate worship body.",
+      "sources": ["https://www.oca.org/parishes/state/WA"]
+    },
+    {
+      "parent": "oca-romanian",
+      "current_count": 1,
+      "published_count": 1,
+      "result": "One current Romanian Episcopate body on the OCA Washington roster.",
+      "sources": ["https://www.oca.org/parishes/state/WA"]
+    },
+    {
+      "parent": "ep-san-francisco",
+      "current_count": 8,
+      "published_count": 8,
+      "result": "Seven current Metropolis of San Francisco parishes and one current GOARCH monastery in Washington.",
+      "sources": [
+        "https://sanfran.goarch.org/parishes/",
+        "https://www.goarch.org/-/st-john-the-forerunner-convent"
+      ]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 12,
+      "published_count": 12,
+      "result": "Twelve current Antiochian Archdiocese churches, missions, and mission stations in Washington.",
+      "sources": ["https://www.antiochian.us/parishes"]
+    },
+    {
+      "parent": "ru-western-america-rocor",
+      "current_count": 7,
+      "published_count": 7,
+      "result": "Six current Western American Diocese churches and missions plus one current ROCOR monastery. A current body page mentions St. Olga Mission on Whidbey Island, but no competent roster yet identifies it as a separate body.",
+      "sources": [
+        "https://www.wadiocese.com/churches",
+        "https://directory.synod.com/listing/554/all-merciful-saviour-monastery/",
+        "https://www.stelizabethrocor.org/"
+      ]
+    },
+    {
+      "parent": "serbian-western",
+      "current_count": 2,
+      "published_count": 2,
+      "result": "Two current Western American Diocese bodies on the Serbian central roster.",
+      "sources": ["https://www.serborth.org/parishes?sortby=jurisdiction"]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 1,
+      "published_count": 1,
+      "result": "One current Ukrainian Orthodox Church of the USA mission in Washington.",
+      "sources": ["https://www.uocofusa.org/directories_parishes"]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 1,
+      "published_count": 1,
+      "result": "One current Romanian Orthodox Metropolia parish in Washington.",
+      "sources": [
+        "https://mitropolia.us/index.php/en/structure/parish-directory/321-sts-joachim-and-anna-romanian-orthodox-church-seattle-wa"
+      ]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 1,
+      "published_count": 1,
+      "result": "One current Patriarchal Parishes body in Washington.",
+      "sources": ["https://mospatusa.com/parishdirectory.html"]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Washington body on the current diocesan roster.",
+      "sources": ["https://www.acrod.org/directories/search/parishes"]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Washington body in the Eastern American Diocese.",
+      "sources": ["https://www.easterndiocese.org/parishlistings"]
+    },
+    {
+      "parent": "serbian-midwestern",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Washington body in the New Gracanica and Midwestern American Diocese.",
+      "sources": ["https://newgracanica.org/parishes/"]
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Washington body in the Eastern American Diocese.",
+      "sources": ["https://eadiocese.org/churches?ds_state=WA"]
+    },
+    {
+      "parent": "ru-mid-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Washington body in the Diocese of Chicago and Mid-America.",
+      "sources": ["https://chicagodiocese.org/directory.html"]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Washington body on the current Bulgarian Diocese roster.",
+      "sources": ["https://www.bulgariandiocese.org/parishdirectory"]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Washington body on the current Macedonian Diocese roster.",
+      "sources": ["https://www.m-p-c.org/?page_id=164"]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Washington body on the current Georgian Eparchy roster.",
+      "sources": [
+        "https://orthodox-europe.org/english/eparchies-and-representations/georgian-orthodox-church/diocese-of-north-america/"
+      ]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Washington body on the current Albanian Archdiocese roster.",
+      "sources": ["https://www.albanianarchdiocese.org/parish-directory"]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Washington body on the current Orthodox Church of Ukraine Vicariate roster.",
+      "sources": ["https://www.ocuusa.com/parishes"]
+    },
+    {
+      "parent": "ep-slavic-vicariate",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Washington body on the current Slavic Orthodox Vicariate roster.",
+      "sources": ["https://www.slavonic.org/en/parishes"]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Washington body on the current Palestinian-Jordanian Vicariate roster.",
+      "sources": ["https://www.goarch.org/-/palestinian-jordanian-vicariate"]
+    },
+    {
+      "parent": "ep-mon-st-irene",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Washington body on the current Stavropegial Monastery of St. Irene roster.",
+      "sources": ["https://www.stirene.org/parishes"]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "wa-oca-seattle-nicholas-memorial-cemetery",
+      "name": "St. Nicholas Memorial Cemetery",
+      "seat": "Seattle",
+      "status": "exclude-institutional",
+      "reason": "The OCA roster identifies a cemetery attached to the Seattle Orthodox community, not a separate worship body with its own services and public identity.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-we-seasnc",
+        "https://www.oca.org/parishes/state/WA"
+      ]
+    },
+    {
+      "candidate_id": "wa-oca-aberdeen-sophia",
+      "name": "St. Sophia Mission",
+      "seat": "Aberdeen",
+      "status": "exclude-closed",
+      "reason": "The OCA Statistical Report records the mission as closed effective December 31, 2024, and it is absent from the current Washington roster.",
+      "sources": [
+        "https://www.oca.org/files/PDF/NEWS/2025/STAT689-December-2024.pdf",
+        "https://www.oca.org/parishes/state/WA"
+      ]
+    },
+    {
+      "candidate_id": "wa-rocor-whidbey-olga",
+      "name": "St. Olga Mission",
+      "seat": "Whidbey Island",
+      "status": "hold-current-unrostered",
+      "reason": "St. Elizabeth's current page identifies active worship at St. Olga Mission on Whidbey Island, but the competent Western American Diocese roster does not yet list a separate body, address, or contact identity.",
+      "sources": [
+        "https://www.stelizabethrocor.org/",
+        "https://www.wadiocese.com/churches"
+      ]
+    },
+    {
+      "candidate_id": "wa-chewelah-holy-cross",
+      "name": "Holy Cross Orthodox Mission",
+      "seat": "Chewelah",
+      "status": "hold-ambiguous-jurisdiction",
+      "reason": "A current discovery listing gives a name, address, and phone, but no competent canonical roster or body-owned source identifies the mission's jurisdiction.",
+      "sources": [
+        "https://www.bibletimes.app/find-a-church/us/washington/chewelah/holy-cross-orthodox-mission",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=a&parish=&searchType=parish&state=-1"
+      ]
+    },
+    {
+      "candidate_id": "wa-olympia-holy-dormition",
+      "name": "Holy Dormition of the Theotokos Orthodox Christian Community",
+      "seat": "Olympia",
+      "status": "hold-ambiguous-jurisdiction",
+      "reason": "A discovery index names an Olympia community but no current competent jurisdiction roster or body-owned source identifies its canonical parent or current separate worship identity.",
+      "sources": [
+        "https://parishpath.com/parishes-by-name/dormition/",
+        "https://www.oca.org/parishes/state/WA",
+        "https://www.wadiocese.com/churches"
+      ]
+    },
+    {
+      "candidate_id": "wa-seattle-nectarios-old-calendarist",
+      "name": "Saint Nectarios American Orthodox Church",
+      "seat": "Seattle",
+      "status": "exclude-noncanonical",
+      "reason": "The body belongs to an Old Calendarist structure outside the canonical jurisdictions audited for publication.",
+      "sources": ["https://www.homseattle.com/parishes"]
+    }
+  ],
+  "reconciliations": [
+    {
+      "row_id": "us-wa-goarch-bellingham-sophia",
+      "result": "The Metropolis roster prints ZIP 97301. The current body site identifies Bellingham at ZIP 98225, so the body-owned address controls the corrected ZIP.",
+      "sources": [
+        "https://sanfran.goarch.org/parishes/",
+        "https://www.saintsophias.org/"
+      ]
+    },
+    {
+      "row_id": "us-wa-rocor-mount-vernon-elizabeth",
+      "result": "The current St. Elizabeth body is the renamed and relocated continuation of the former St. Patrick mission in Stanwood, not a second current body.",
+      "sources": [
+        "https://www.stelizabethrocor.org/about-us",
+        "https://www.wadiocese.com/parishes?id=63&type=details"
+      ]
+    },
+    {
+      "row_id": "us-wa-oca-chattaroy-luke",
+      "result": "The current OCA roster address at 8216 E Big Meadows Rd supersedes older listings at 8218.",
+      "sources": ["https://www.oca.org/parishes/oca-we-spkslc"]
+    },
+    {
+      "row_id": "us-wa-oca-vancouver-apostles",
+      "result": "The current OCA roster address at 3814 Franklin St supersedes the dated Assembly address at 3214 N St.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-we-porham",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=a&parish=&searchType=parish&state=-1"
+      ]
+    },
+    {
+      "row_id": "us-wa-antiochian-wenatchee-hierarchs",
+      "result": "The current Antiochian roster address at 1915 N Western Ave supersedes the dated Assembly address at 112 N Wenatchee Ave.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=a&parish=&searchType=parish&state=-1"
+      ]
+    },
+    {
+      "row_id": "us-wa-rocor-bremerton-innocent",
+      "result": "The current Western American Diocese roster's Bremerton address supersedes older Silverdale listings.",
+      "sources": ["https://www.wadiocese.com/parishes?id=66&type=details"]
+    },
+    {
+      "row_id": "us-wa-rocor-kennewick-john",
+      "result": "The current Western American Diocese roster address at 244 Jackrabbit Lane supersedes the dated Assembly address at 283 Reata Road.",
+      "sources": [
+        "https://www.wadiocese.com/parishes?id=40&type=details",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=a&parish=&searchType=parish&state=-1"
+      ]
+    },
+    {
+      "row_id": "us-wa-rocor-walla-walla-silouan",
+      "result": "The current Western American Diocese roster address at 601 Newell supersedes the dated Assembly address at 603 Newell.",
+      "sources": [
+        "https://www.wadiocese.com/parishes?id=24&type=details",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=a&parish=&searchType=parish&state=-1"
+      ]
+    },
+    {
+      "row_id": "us-wa-serbian-seattle-protection",
+      "result": "The current body site identifies the worship address as 833 S Thistle St. The Serbian central roster still prints the former 564 Ravenna Blvd address.",
+      "sources": [
+        "https://www.pokrovseattle.org/",
+        "https://www.serborth.org/parishes?id=409&type=details"
+      ]
+    },
+    {
+      "row_id": "us-wa-goarch-shoreline-apostles",
+      "result": "The current Metropolis and body sources identify ZIP 98133, superseding the dated Assembly ZIP 98177.",
+      "sources": [
+        "https://sanfran.goarch.org/parishes/",
+        "https://www.holyapostlesgo.org/"
+      ]
+    },
+    {
+      "row_id": "us-wa-rocor-vashon-saviour-monastery",
+      "result": "The current ROCOR Synod directory's physical address at 26621 99th Ave SW supersedes the dated Assembly address at 9933 SW 268th St.",
+      "sources": [
+        "https://directory.synod.com/listing/554/all-merciful-saviour-monastery/",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=a&parish=&searchType=parish&state=-1"
+      ]
+    }
+  ],
+  "contact_exclusions": [
+    {
+      "row_id": "us-wa-oca-kirkland-katherine",
+      "value": "user@domain.com",
+      "reason": "Template placeholder, not a parish contact.",
+      "sources": ["https://www.stkatherine.org/contact"]
+    },
+    {
+      "row_id": "us-wa-goarch-bellingham-sophia",
+      "value": "user@domain.com",
+      "reason": "Template placeholder, not a parish contact.",
+      "sources": ["https://www.saintsophias.org/"]
+    },
+    {
+      "row_id": "us-wa-goarch-shoreline-apostles",
+      "value": "*@sentry.*",
+      "reason": "Application telemetry endpoints embedded by the site platform, not parish contacts.",
+      "sources": ["https://www.holyapostlesgo.org/about-holy-apostles"]
+    },
+    {
+      "row_id": "us-wa-goarch-tacoma-nicholas",
+      "value": "user@domain.com",
+      "reason": "Template placeholder, not a parish contact.",
+      "sources": ["https://stnicholastacoma.org/"]
+    },
+    {
+      "row_id": "us-wa-antiochian-brier-paul",
+      "value": "user@domain.com",
+      "reason": "Template placeholder, not a parish contact.",
+      "sources": ["https://www.stpaul-orthodox.org/"]
+    },
+    {
+      "row_id": "us-wa-antiochian-wenatchee-hierarchs",
+      "value": "user@domain.com",
+      "reason": "Template placeholder, not a parish contact.",
+      "sources": ["https://www.wenorthodox.com/"]
+    },
+    {
+      "row_id": "us-wa-rocor-vashon-saviour-monastery",
+      "value": "206-463-3461",
+      "reason": "Published as a fax line, not a public voice phone.",
+      "sources": ["https://directory.synod.com/listing/554/all-merciful-saviour-monastery/"]
+    }
+  ],
+  "site_exclusions": [
+    {
+      "row_id": "us-wa-antiochian-arlington-andrew",
+      "url": "http://www.standrew-parish.org",
+      "reason": "The address carried by an older diocesan detail no longer resolves. The current body-owned site is saocc.org.",
+      "sources": [
+        "https://antiochianladiocese.org/parishes?id=31&type=details",
+        "https://www.saocc.org/"
+      ]
+    },
+    {
+      "row_id": "us-wa-serbian-seattle-protection",
+      "url": "https://orthodoxwashington.com/directory_jurisdiction",
+      "reason": "Jurisdictional association directory retained only as reconciliation evidence, not as the body-owned site.",
+      "sources": [
+        "https://orthodoxwashington.com/directory_jurisdiction",
+        "https://www.pokrovseattle.org/"
+      ]
+    }
+  ]
+}
