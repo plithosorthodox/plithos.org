@@ -1,0 +1,255 @@
+{
+  "v": 1,
+  "countries": [
+    "AS",
+    "GU",
+    "MP"
+  ],
+  "checked": "2026-11-28",
+  "method": "Current official Church rosters and direct body-controlled sources controlled publication. Search engines and maps were used only to discover leads. No body was inferred from territorial scope, an occasional visiting service, a site marked launching soon, or a self-described affiliation that is absent from the competent current jurisdiction roster.",
+  "assembly_jurisdictions_checked": [
+    "ACROD",
+    "Albanian",
+    "Antiochian",
+    "Bulgarian",
+    "GOA",
+    "Georgian",
+    "Moscow",
+    "OCA",
+    "ROCOR",
+    "Romanian",
+    "Serbian",
+    "UOCUSA"
+  ],
+  "published_summary": {
+    "by_country": {},
+    "by_parent": {},
+    "total": 0,
+    "contact_bodies": 0,
+    "email_bodies": 0,
+    "phone_bodies": 0,
+    "public_email_values": 0,
+    "public_phone_values": 0,
+    "body_owned_sites": 0,
+    "address_bodies": 0
+  },
+  "hold_summary": {
+    "by_country": {
+      "GU": 1,
+      "MP": 1
+    },
+    "by_jurisdiction": {
+      "Russian Orthodox Church Outside of Russia": 1,
+      "Unstated": 1
+    },
+    "total": 2
+  },
+  "hold_contact_summary": {
+    "address_bodies": 1,
+    "body_owned_sites": 2,
+    "contact_bodies": 1,
+    "email_bodies": 1,
+    "phone_bodies": 1,
+    "public_email_values": 2,
+    "public_phone_values": 2
+  },
+  "candidates": [
+    {
+      "candidate_id": "gu-orthodox-christian-mission-launching-soon",
+      "country": "GU",
+      "jurisdiction": "Unstated",
+      "name": "Orthodox Christian Mission of Guam",
+      "local": "The Eastern Orthodox Christian Mission of Guam",
+      "rank": "Proposed mission",
+      "dedication": null,
+      "status": "held",
+      "category": "proposed and canonically unverified",
+      "reason": "The body-controlled site is current but says only that it is launching soon. It publishes no dedication, clergy, address, service schedule, parent jurisdiction, or direct email or phone. The current Assembly search and ROCOR Pacific roster name no Guam body. A 2025 fundraiser described a visiting Christmas Liturgy for a community without a resident priest or parish, and a 2026 report described an icon visit rather than a constituted mission. The lead remains held until a competent canonical jurisdiction lists it as a current exact body.",
+      "address": null,
+      "site": "https://orthodoxguam.net/",
+      "higher_level_site": null,
+      "emails": [],
+      "phones": [],
+      "checked": "2026-11-28",
+      "contact_checked": "2026-11-28",
+      "contact_scope": "The site offers a web contact form but publishes no direct local email or phone.",
+      "contact_sources": [
+        "https://orthodoxguam.net/"
+      ],
+      "sources": [
+        "https://orthodoxguam.net/",
+        "https://www.assemblyofbishops.org/directories/parishes/?radius=500&search_address=Guam&search_coordinates=%2813.4443%2C+144.7937%29&search_error=OK&searchType=proximity",
+        "https://www.wadiocese.org/churches?ds_deanery=Pacific"
+      ]
+    },
+    {
+      "candidate_id": "mp-saipan-holy-virgin-vladimir-rocor-claim",
+      "country": "MP",
+      "jurisdiction": "Russian Orthodox Church Outside of Russia",
+      "name": "Holy Virgin of Vladimir Russian Orthodox Church",
+      "local": "Holy Virgin of Vladimir Russian Orthodox Church",
+      "rank": "Claimed parish",
+      "dedication": "Vladimir Icon of the Mother of God",
+      "status": "held",
+      "category": "active self-described parish without competent roster confirmation",
+      "reason": "The current body-controlled site identifies an active Saipan parish, names Priest Nectarios Yangson as rector, gives a local address and email, and claims ROCOR and Western American diocesan oversight. The competent current Western American Diocese Pacific roster names only Holy Theotokos of Iveron in Honolulu, and the current worldwide ROCOR parish directory names no Saipan body. Current official clergy listings identify Fr Nectarios with the Honolulu parish, not Saipan. Because the body site also misidentifies Archbishop Kyrill as ROCOR First Hierarch, the claimed affiliation is not published without direct competent roster confirmation.",
+      "address": [
+        "5P7V+6RH, Isa Drive, Laulau Bay, Saipan"
+      ],
+      "site": "https://orthodoxsaipan.org/",
+      "higher_level_site": "https://www.wadiocese.org/churches?ds_deanery=Pacific",
+      "emails": [
+        "orthodoxsaipan@gmail.com",
+        "rector@orthodoxhawaii.org"
+      ],
+      "phones": [
+        "+1 773-800-0077",
+        "+1 808-533-2818"
+      ],
+      "checked": "2026-11-28",
+      "contact_checked": "2026-11-28",
+      "contact_scope": "The first email is the local body-published inbox. The second email and both phones are current official contacts for Fr Nectarios Yangson, whose competent listings assign him to the Honolulu parish rather than to a Saipan body.",
+      "contact_sources": [
+        "https://orthodoxsaipan.org/",
+        "https://www.wadiocese.org/clergy",
+        "https://directory.synod.com/clergy"
+      ],
+      "sources": [
+        "https://orthodoxsaipan.org/",
+        "https://www.wadiocese.org/churches?ds_deanery=Pacific",
+        "https://directory.synod.com/listings/"
+      ]
+    }
+  ],
+  "country_audit": [
+    {
+      "country": "GU",
+      "publishable": 0,
+      "held": 1,
+      "result": "No current competent canonical roster names an exact Guam body. The current mission site is marked launching soon and does not identify a jurisdiction, clergy member, dedication, address, or service schedule, so it remains a held proposed lead.",
+      "sources": [
+        "https://orthodoxguam.net/",
+        "https://www.assemblyofbishops.org/directories/parishes/?radius=500&search_address=Guam&search_coordinates=%2813.4443%2C+144.7937%29&search_error=OK&searchType=proximity",
+        "https://www.wadiocese.org/churches?ds_deanery=Pacific"
+      ]
+    },
+    {
+      "country": "MP",
+      "publishable": 0,
+      "held": 1,
+      "result": "The Saipan body site describes an active parish and claims ROCOR oversight. The current competent Western American Diocese and worldwide ROCOR rosters do not list Saipan, while the named rector is listed only with Honolulu. The exact body remains held pending competent jurisdiction confirmation.",
+      "sources": [
+        "https://orthodoxsaipan.org/",
+        "https://www.wadiocese.org/churches?ds_deanery=Pacific",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "country": "AS",
+      "publishable": 0,
+      "held": 0,
+      "result": "Current official United States and Oceania rosters reviewed for this audit name no American Samoa parish, mission, chapel, monastery, or recurring worship site. Search results that place Kenyan Coptic churches under an American Samoa heading are a third-party geography error and do not identify a local body.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes/?radius=500&search_address=Pago+Pago%2C+American+Samoa&search_coordinates=%28-14.271%2C+-170.1322%29&search_error=OK&searchType=proximity",
+        "https://greekorthodox.org.au/wp-json/wp/v2/churches_locations?per_page=100",
+        "https://ec-patr.org/entities/iera-mitropoli-neas-zilandias/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Assembly of Canonical Orthodox Bishops of the United States of America unified directory",
+      "result": "The current official unified directory was searched within 500 miles of Guam, Saipan, and Pago Pago with all twelve available jurisdiction filters enabled: Albanian, Antiochian, Bulgarian, ACROD, Georgian, GOA, Moscow, ROCOR, OCA, Romanian, Serbian, and UOCUSA. Each territorial search returned no results.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes/?radius=500&search_address=Guam&search_coordinates=%2813.4443%2C+144.7937%29&search_error=OK&searchType=proximity",
+        "https://www.assemblyofbishops.org/directories/parishes/?radius=500&search_address=Saipan%2C+Northern+Mariana+Islands&search_coordinates=%2815.1778%2C+145.75097%29&search_error=OK&searchType=proximity",
+        "https://www.assemblyofbishops.org/directories/parishes/?radius=500&search_address=Pago+Pago%2C+American+Samoa&search_coordinates=%28-14.271%2C+-170.1322%29&search_error=OK&searchType=proximity"
+      ]
+    },
+    {
+      "jurisdiction": "Russian Orthodox Church Outside of Russia, Western American and Australian and New Zealand diocesan coverage",
+      "result": "The current Western American Diocese Pacific roster names only the Honolulu parish. The current worldwide ROCOR directory names no Guam, Saipan, Northern Mariana Islands, or American Samoa body. The Saipan site and the proposed Guam site therefore remain held rather than published.",
+      "sources": [
+        "https://www.wadiocese.org/churches?ds_deanery=Pacific",
+        "https://www.wadiocese.org/clergy",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Greek Orthodox Archdiocese of Australia and Holy Metropolis of New Zealand",
+      "result": "The current official Australian and New Zealand roster surfaces name no exact body in Guam, the Northern Mariana Islands, or American Samoa. Broad Oceania territory is not treated as a local worship body.",
+      "sources": [
+        "https://greekorthodox.org.au/wp-json/wp/v2/churches_locations?per_page=100",
+        "https://ec-patr.org/entities/iera-mitropoli-neas-zilandias/"
+      ]
+    },
+    {
+      "jurisdiction": "Greek Orthodox Archdiocese of America, Vicariate for Palestinian and Jordanian Orthodox Christian Communities",
+      "result": "The current official Vicariate page lists its parishes and missions in California and Colorado and names no body in any of the three audited territories.",
+      "sources": [
+        "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities"
+      ]
+    },
+    {
+      "jurisdiction": "Moscow Patriarchate, Patriarchal Exarchate of Southeast Asia",
+      "result": "The current official exarchal parish map names no exact Guam, Northern Mariana Islands, or American Samoa body.",
+      "sources": [
+        "https://exarchate.asia/en/karta-prihodov/",
+        "https://exarchate.asia/en/patriarshij-ekzarhat/eparhii/"
+      ]
+    },
+    {
+      "jurisdiction": "Antiochian, Serbian, and Romanian Orthodox Oceania structures",
+      "result": "Their current official Australia and New Zealand rosters were checked and name no exact body in Guam, the Northern Mariana Islands, or American Samoa.",
+      "sources": [
+        "https://www.antiochian.org.au/portfolio_category/parishes/",
+        "https://soc.org.au/state/",
+        "https://roeanz.com.au/eparhia/noua-zeelanda"
+      ]
+    },
+    {
+      "jurisdiction": "Bulgarian, Ukrainian, and Macedonian Orthodox Oceania structures",
+      "result": "Their current official regional or diaspora rosters were checked and name no exact body in Guam, the Northern Mariana Islands, or American Samoa.",
+      "sources": [
+        "https://www.bulgariandiocese.org/parishdirectory",
+        "https://www.uocofausandnz.org/parishes",
+        "https://www.mocdanz.org.au/wp-json/wp/v2/pages?per_page=100"
+      ]
+    }
+  ],
+  "excluded_discovery_leads": [
+    {
+      "country": "AS",
+      "name": "Kenyan Coptic churches mislabeled under Eastern, American Samoa",
+      "category": "third-party geography error and Oriental Orthodox",
+      "reason": "A third-party directory page labels its geography as Eastern, American Samoa but identifies the listed cities and bodies as Kinyui and Miseleni in Kenya. The entries are not in American Samoa and are Coptic Orthodox, not canonical Eastern Orthodox bodies.",
+      "sources": [
+        "https://orthodox-world.org/en/z/117/american-samoa/eastern"
+      ]
+    },
+    {
+      "country": "GU",
+      "name": "Occasional visiting services and icon visits to Guam",
+      "category": "occasional service",
+      "reason": "Public reports describe visiting clergy and an icon visit, not a resident priest, current canonical parish listing, or constituted recurring worship body. These reports support continued follow-up on the proposed mission but do not create a separate row.",
+      "sources": [
+        "https://www.gofundme.com/f/help-fr-andrew-bring-christmas-liturgy-to-guam",
+        "https://uoj.news/news/86755-wonderworking-iveron-icon-to-revisit-saipan-and-guam/"
+      ]
+    }
+  ],
+  "existing_package_audit": [
+    {
+      "file": "tools/directory_pacific_islands.py",
+      "result": "Reviewed. The package covers current bodies in Fiji and Tonga and does not claim Guam, the Northern Mariana Islands, or American Samoa."
+    },
+    {
+      "file": "tools/directory_pacific_islands_remaining.py",
+      "result": "Reviewed. The zero-body Pacific audit covers ten other island countries and territories and does not include Guam, the Northern Mariana Islands, or American Samoa."
+    },
+    {
+      "file": "tools/directory_philippines.py",
+      "result": "Reviewed. The text 35 Guam is a street address in Better Living Subdivision, Metro Manila, and is not a Guam territorial body."
+    }
+  ]
+}
