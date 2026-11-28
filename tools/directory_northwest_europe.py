@@ -26,6 +26,7 @@ import directory_belarus
 import directory_belgium
 import directory_benin
 import directory_beroia_country
+import directory_bolivia
 import directory_bosnia_montenegro
 import directory_brazil
 import directory_burundi
@@ -49,6 +50,7 @@ import directory_didymoteichon_country
 import directory_dodecanese_country
 import directory_drama_country
 import directory_dryinoupolis_country
+import directory_ecuador
 import directory_edessa_country
 import directory_elassona_country
 import directory_egypt
@@ -136,6 +138,7 @@ import directory_paramythia_country
 import directory_patrai_country
 import directory_peristerion_country
 import directory_peiraeus_country
+import directory_peru
 import directory_philippines
 import directory_philippoi_country
 import directory_phlorina_country
@@ -210,6 +213,7 @@ SOURCE_MODULES = (
     directory_belgium,
     directory_benin,
     directory_beroia_country,
+    directory_bolivia,
     directory_bosnia_montenegro,
     directory_brazil,
     directory_burundi,
@@ -233,6 +237,7 @@ SOURCE_MODULES = (
     directory_dodecanese_country,
     directory_drama_country,
     directory_dryinoupolis_country,
+    directory_ecuador,
     directory_edessa_country,
     directory_elassona_country,
     directory_egypt,
@@ -319,6 +324,7 @@ SOURCE_MODULES = (
     directory_patrai_country,
     directory_peristerion_country,
     directory_peiraeus_country,
+    directory_peru,
     directory_philippoi_country,
     directory_phlorina_country,
     directory_phokis_country,
@@ -520,9 +526,9 @@ def build():
         else:
             payload["countries"] = scope
     row_count = sum(len(p["rows"]) for p in payloads.values())
-    if len(payloads) != 458 or row_count != 36512:
+    if len(payloads) != 458 or row_count != 36522:
         raise ValueError(
-            "combined country branches must publish 458 parents and 36512 "
+            "combined country branches must publish 458 parents and 36522 "
             "rows, got %d parents and %d rows" %
             (len(payloads), row_count))
     return dict(sorted(payloads.items()))
@@ -591,7 +597,7 @@ def main():
         for error in errors:
             print(error, file=sys.stderr)
         return 1
-    print("Combined country branches: 458 parents, 36512 subordinate bodies")
+    print("Combined country branches: 458 parents, 36522 subordinate bodies")
     return 0
 
 
