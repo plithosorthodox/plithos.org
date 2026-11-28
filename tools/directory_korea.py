@@ -24,6 +24,7 @@ import directory_central_america_south
 import directory_indonesia
 import directory_new_zealand
 import directory_philippines
+import directory_south_asia_neighbors
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -298,6 +299,9 @@ ROWS["ru-australia-and-new-zealand-rocor"].extend(
 ROWS["ru-australia-and-new-zealand-rocor"].extend(
     directory_central_america_south.build()[
         "ru-australia-and-new-zealand-rocor"]["rows"])
+ROWS["ru-australia-and-new-zealand-rocor"].extend(
+    directory_south_asia_neighbors.build()[
+        "ru-australia-and-new-zealand-rocor"]["rows"])
 
 
 def clean(row):
@@ -338,7 +342,7 @@ def build():
         "ep-korea": ["JP", "KR"],
         "ru-korea": ["KR"],
         "ru-australia-and-new-zealand-rocor": [
-            "AU", "CO", "ID", "KR", "NI", "NZ", "PH",
+            "AU", "CO", "ID", "KR", "NI", "NZ", "PH", "PK",
         ],
     }
     for parent, source_rows in ROWS.items():
@@ -384,8 +388,8 @@ def build():
         raise ValueError("the Ecumenical Patriarchate branch must have 12 rows")
     if len(payloads["ru-korea"]["rows"]) != 7:
         raise ValueError("the Moscow Patriarchate branch must have 7 rows")
-    if len(payloads["ru-australia-and-new-zealand-rocor"]["rows"]) != 71:
-        raise ValueError("the ROCOR branch must have 71 rows")
+    if len(payloads["ru-australia-and-new-zealand-rocor"]["rows"]) != 75:
+        raise ValueError("the ROCOR branch must have 75 rows")
     return payloads
 
 

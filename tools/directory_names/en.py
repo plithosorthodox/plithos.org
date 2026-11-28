@@ -3414,3 +3414,21 @@ SEATS.update({
     "Salwa": u"Salwa",
     "Muscat": u"Muscat",
 })
+
+from directory_india import (
+    ENGLISH_NAMES as _INDIA_NAMES,
+    ENGLISH_SEATS as _INDIA_SEATS,
+)
+NAMES.update(_INDIA_NAMES)
+del _INDIA_NAMES
+SEATS.update(_INDIA_SEATS)
+del _INDIA_SEATS
+
+from directory_south_asia_neighbors import (
+    ENGLISH_NAMES as _SOUTH_ASIA_NEIGHBORS_NAMES,
+    ENGLISH_SEATS as _SOUTH_ASIA_NEIGHBORS_SEATS,
+)
+NAMES.update(_SOUTH_ASIA_NEIGHBORS_NAMES)
+del _SOUTH_ASIA_NEIGHBORS_NAMES
+SEATS.update(_SOUTH_ASIA_NEIGHBORS_SEATS)
+del _SOUTH_ASIA_NEIGHBORS_SEATS

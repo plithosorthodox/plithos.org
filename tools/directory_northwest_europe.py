@@ -77,6 +77,7 @@ import directory_iceland
 import directory_iberia
 import directory_ilia_country
 import directory_ilion_country
+import directory_india
 import directory_indonesia
 import directory_ireland
 import directory_iraq
@@ -187,6 +188,7 @@ import directory_zihna_country
 import directory_sudan
 import directory_south_sudan
 import directory_south_africa
+import directory_south_asia_neighbors
 import directory_tanzania
 import directory_syria
 import directory_turkey
@@ -276,6 +278,7 @@ SOURCE_MODULES = (
     directory_iberia,
     directory_ilia_country,
     directory_ilion_country,
+    directory_india,
     directory_ireland,
     directory_iraq,
     directory_israel,
@@ -384,6 +387,7 @@ SOURCE_MODULES = (
     directory_sudan,
     directory_south_sudan,
     directory_south_africa,
+    directory_south_asia_neighbors,
     directory_tanzania,
     directory_turkey,
     directory_ukraine_country,
@@ -427,6 +431,8 @@ def build():
                     module is directory_colombia and
                     parent == "ru-australia-and-new-zealand-rocor") or (
                     module is directory_central_america_south and
+                    parent == "ru-australia-and-new-zealand-rocor") or (
+                    module is directory_south_asia_neighbors and
                     parent == "ru-australia-and-new-zealand-rocor"):
                 continue
             if contribution.get("v") != 1 or contribution.get("parent") != parent:
@@ -554,9 +560,9 @@ def build():
         else:
             payload["countries"] = scope
     row_count = sum(len(p["rows"]) for p in payloads.values())
-    if len(payloads) != 461 or row_count != 36885:
+    if len(payloads) != 461 or row_count != 36910:
         raise ValueError(
-            "combined country branches must publish 461 parents and 36885 "
+            "combined country branches must publish 461 parents and 36910 "
             "rows, got %d parents and %d rows" %
             (len(payloads), row_count))
     return dict(sorted(payloads.items()))
@@ -625,7 +631,7 @@ def main():
         for error in errors:
             print(error, file=sys.stderr)
         return 1
-    print("Combined country branches: 461 parents, 36885 subordinate bodies")
+    print("Combined country branches: 461 parents, 36910 subordinate bodies")
     return 0
 
 

@@ -1,0 +1,160 @@
+{
+  "v": 1,
+  "countries": [
+    "IN"
+  ],
+  "checked": "2026-11-28",
+  "method": "Current official patriarchal, metropolitan, diocesan, parish, monastery, and mission sources controlled publication. Search and map results were used only to discover leads. A body was published only when a current competent Byzantine Eastern Orthodox parent or roster established its identity. Oriental Orthodox bodies, independent groups without a competent canonical parent, historical leads, unnamed claims, and unresolved same-place duplicates were not converted into rows.",
+  "published_summary": {
+    "by_parent": {
+      "ep-singapore": 24,
+      "russia": 2
+    },
+    "by_rank": {
+      "Chapel": 1,
+      "Church": 13,
+      "Community": 10,
+      "Parish": 2
+    },
+    "total": 26,
+    "contact_bodies": 2,
+    "email_bodies": 1,
+    "phone_bodies": 2,
+    "public_email_values": 1,
+    "public_phone_values": 2,
+    "body_owned_sites": 0,
+    "address_bodies": 26,
+    "service_bodies": 1
+  },
+  "candidates": [
+    {
+      "candidate_id": "in-ep-same-place-community-labels",
+      "country": "IN",
+      "name": "Damodarpur, Ghoshpur, and Ghoradah community labels",
+      "status": "hold - unresolved same-place identity overlap",
+      "reason": "The current metropolitan roster names each place both as an Orthodox community and as the location of a separately named church. No competent source distinguishes the community label as a second constituted worship body at the same place. Each named church is published once, while the three community labels remain held against double-counting.",
+      "sources": [
+        "https://omsgsa.org/parishes-india",
+        "https://ec-patr.org/entities/iera-mitropoli-sigkapoyris/"
+      ]
+    },
+    {
+      "candidate_id": "in-ru-additional-unnamed-parishes",
+      "country": "IN",
+      "name": "Additional Russian Orthodox parishes in India",
+      "status": "hold - current statement lacks exact identities",
+      "reason": "A 2024 report by the Chandrapur rector states that the Russian mission has six small communities in Chandrapur, nearby villages, Mumbai, Rajasthan, Goa, and Andhra Pradesh. Current competent sources establish the named Holy Trinity Parish in Chandrapur and the Parish of the Holy Apostle Thomas in New Delhi, and both are published. The other communities remain held because the report does not supply their exact names, places, parent identities, or contacts.",
+      "sources": [
+        "https://mospat.ru/en/news/90747/pdf/",
+        "https://pravoslavie.ru/159189.html",
+        "https://mospat.ru/en/news/92559/"
+      ]
+    },
+    {
+      "candidate_id": "in-rocor-bangalore-saint-john-chrysostom",
+      "country": "IN",
+      "name": "Saint John Chrysostom Orthodox Church in Bangalore",
+      "status": "hold - historical ROCOR body absent from current directory",
+      "reason": "The official Australia and New Zealand Diocese site reported this Bangalore church and community in 2014. The current ROCOR clergy and parish directory has no India listing, and no current diocesan roster or body-owned source was found. The historical identity is preserved without presenting it as a current body.",
+      "sources": [
+        "https://www.rocor.org.au/news10/?p=9153",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "candidate_id": "in-rocor-mumbai-indian-orthodox-mission",
+      "country": "IN",
+      "name": "Indian Orthodox Mission in Mumbai",
+      "status": "hold - historical ROCOR mission absent from current directory",
+      "reason": "The official Australia and New Zealand Diocese site reported a ROCOR mission visit and service in Mumbai in 2013. The current ROCOR clergy and parish directory has no India listing, and no current diocesan roster or body-owned source was found. The word Indian in the historical mission name is not evidence of the Oriental Orthodox Malankara Church, but current existence still lacks verification.",
+      "sources": [
+        "https://rocor.org.au/first-hierarch-of-rocor-visits-mumbai-india/",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "candidate_id": "in-historical-byzantine-mission-leads",
+      "country": "IN",
+      "name": "Other older Byzantine mission references absent from current rosters",
+      "status": "hold - historical or current status unresolved",
+      "reason": "Older reports, search results, and informal listings contain additional India mission descriptions. They are not published when current competent metropolitan, patriarchal, and diocesan rosters do not provide an exact active body identity. The ledger preserves the gap without converting territorial activity, occasional services, or historical names into current bodies.",
+      "sources": [
+        "https://omsgsa.org/parishes-india",
+        "https://directory.synod.com/listings/",
+        "https://pravoslavie.ru/159189.html"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "countries": [
+        "IN"
+      ],
+      "name": "Oriental Orthodox Churches in India",
+      "status": "excluded from this Byzantine Eastern Orthodox directory",
+      "reason": "The Malankara Orthodox Syrian Church, Jacobite Syrian Orthodox Church, Armenian Apostolic Church, Coptic Orthodox Church, Ethiopian Tewahedo Church, Syriac Orthodox Church, and other Oriental Orthodox bodies are distinct non-Chalcedonian Churches. Their substantial Indian presence is not converted into Byzantine Eastern Orthodox rows.",
+      "sources": [
+        "https://old.mospat.ru/en/department/sekretariat-3/",
+        "https://mospat.ru/en/news/90747/pdf/"
+      ]
+    },
+    {
+      "countries": [
+        "IN"
+      ],
+      "name": "Independent, self-styled, and unverified Orthodox groups",
+      "status": "excluded pending competent canonical verification",
+      "reason": "Search and map results that use Orthodox language but cannot be tied by a current official source to a recognized Byzantine Eastern Orthodox Church are not published. A name, clergy title, worship space, or self-description alone does not establish a canonical body.",
+      "sources": [
+        "https://omsgsa.org/about-us",
+        "https://omsgsa.org/parishes-india",
+        "https://calendar.rop.ru/pdf2024/17.pdf"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Ecumenical Patriarchate",
+      "result": "The Ecumenical Patriarchate establishes India within the Orthodox Metropolitanate of Singapore and South Asia. The current metropolitan India roster supplies 14 named churches or chapels and 13 community labels. Ten community labels are unique publishable bodies, while three same-place overlaps remain held, yielding 24 current unique bodies under the metropolis.",
+      "sources": [
+        "https://omsgsa.org/parishes-india",
+        "https://omsgsa.org/about-us",
+        "https://ec-patr.org/en/entities/holy-metropolis-of-singapore/"
+      ]
+    },
+    {
+      "jurisdiction": "Russian Orthodox Church",
+      "result": "Current official reporting establishes two exact bodies: the Parish of the Holy Apostle Thomas in New Delhi and the Holy Trinity Parish in Chandrapur. The official foreign-institutions directory supplies the New Delhi address, public phone, and public email. A 2024 report by the Chandrapur rector describes six small communities across India but does not identify the other communities precisely enough to publish them.",
+      "sources": [
+        "https://calendar.rop.ru/pdf2024/17.pdf",
+        "https://mospat.ru/en/news/92559/",
+        "https://pravoslavie.ru/159189.html"
+      ]
+    },
+    {
+      "jurisdiction": "Russian Patriarchal Exarchate of South-East Asia and ROCOR",
+      "result": "The current exarchal parish map and the current ROCOR directory were checked for a separately listed India body. Neither supplies an India listing. Historical official diocesan reports identify Saint John Chrysostom Church in Bangalore and the Indian Orthodox Mission in Mumbai, but current status is not established. The two current named Russian bodies remain directly under the Church of Russia rather than being inferred under the exarchate or the ROCOR Australia and New Zealand Diocese.",
+      "sources": [
+        "https://exarchate.asia/en/karta-prihodov/",
+        "https://directory.synod.com/listings/",
+        "https://www.rocor.org.au/news10/?p=9153"
+      ]
+    },
+    {
+      "jurisdiction": "Romanian Orthodox Church",
+      "result": "The current Romanian Patriarchate roster of external representations and communities does not identify a separately constituted current body in India. No Romanian row is inferred from expatriate presence.",
+      "sources": [
+        "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/reprezentante-si-comunitati-externe/"
+      ]
+    },
+    {
+      "jurisdiction": "Other canonical Local Churches and diaspora structures",
+      "result": "Targeted official-structure and roster searches were conducted for Antioch, Alexandria, Jerusalem, Serbia, Bulgaria, Georgia, Cyprus, Greece, Albania, Poland, the Czech and Slovak Church, the Orthodox Church in America, the Ukrainian Orthodox Church, and the Orthodox Church of Ukraine. No additional separately constituted current India parish, mission, monastery, chapel, or recurring worship body was established by a competent source. Territorial responsibility and occasional visiting services were not converted into rows.",
+      "sources": [
+        "https://omsgsa.org/about-us",
+        "https://www.oca.org/parishes",
+        "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/reprezentante-si-comunitati-externe/"
+      ]
+    }
+  ]
+}
