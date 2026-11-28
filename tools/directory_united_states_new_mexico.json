@@ -1,0 +1,322 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "NM",
+  "checked": "2026-11-28",
+  "rows_by_parent": {
+    "oca-south": [
+      {
+        "id": "us-nm-oca-albuquerque-all-saints-north-america",
+        "parent": "oca-south",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "All Saints of North America Church",
+        "local": "All Saints of North America Orthodox Church",
+        "dedication": "All Saints of North America",
+        "seat": "Albuquerque",
+        "address": ["10440 4th St NW, Albuquerque, NM 87114-2218"],
+        "country": "US",
+        "site": "https://allsaintsofnorthamerica.net/",
+        "services": [
+          "Wednesday 6:00 PM: Vespers; 7:00 PM: Orthodoxy and inquirer's class.",
+          "Saturday 6:00 PM: Great Vespers and Confessions.",
+          "Sunday 9:10 AM: Hours; 9:30 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.oca.org/parishes/oca-so-abqscd",
+          "https://allsaintsofnorthamerica.net/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr.nikolay@gmail.com",
+          "eric.debelak@protonmail.com",
+          "sjhenne55@gmail.com"
+        ],
+        "phones": [
+          "505-659-5077",
+          "505-792-4507",
+          "505-359-1351",
+          "505-369-0638"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-abqscd",
+          "https://www.oca.org/clergy/Isaac-Debelak/",
+          "https://www.oca.org/clergy/Stephen-Henne/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-nm-oca-canones-holy-archangel-michael",
+        "parent": "oca-south",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Monastery of the Holy Archangel Michael",
+        "local": "Monastery of the Holy Archangel Michael",
+        "dedication": "Holy Archangel Michael",
+        "seat": "Cañones",
+        "address": [
+          "370 County Road 198, Cañones, NM 87516",
+          "Mailing: HC 84 Box 6C, Cañones, NM 87516-8402"
+        ],
+        "country": "US",
+        "site": "https://holyarchangelmichael.org/",
+        "sources": [
+          "https://www.oca.org/parishes/oca-so-cansms",
+          "https://holyarchangelmichael.org/"
+        ],
+        "checked": "2026-11-28",
+        "phones": ["575-638-5690"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-cansms",
+          "https://holyarchangelmichael.org/guestinformation"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ep-denver": [
+      {
+        "id": "us-nm-goarch-albuquerque-george",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Greek Orthodox Church",
+        "local": "Saint George Greek Orthodox Church of Albuquerque",
+        "dedication": "Great Martyr St. George",
+        "seat": "Albuquerque",
+        "address": ["308 High St SE, Albuquerque, NM 87102"],
+        "country": "US",
+        "site": "https://www.stgeorgenm.org/",
+        "services": [
+          "Saturday 5:30 PM: Vespers.",
+          "Sunday 8:00 AM: Morning Prayers; 9:30 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.denver.goarch.org/new-mexico-parishes",
+          "https://www.stgeorgenm.org/",
+          "https://www.abqgreekfest.com/church-tours"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["fr.conan@gmail.com"],
+        "phones": ["505-247-9411", "505-750-1054"],
+        "contact_sources": [
+          "https://www.denver.goarch.org/new-mexico-parishes",
+          "https://www.abqgreekfest.com/church-tours"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-nm-goarch-santa-fe-elias",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Elias the Prophet Greek Orthodox Church",
+        "local": "St. Elias the Prophet Greek Orthodox Church",
+        "dedication": "Prophet Elijah",
+        "seat": "Santa Fe",
+        "address": ["46 Calle Electra, Santa Fe, NM 87508-9142"],
+        "country": "US",
+        "site": "https://www.steliasnm.org/",
+        "services": [
+          "Sunday 9:00 AM: Orthros; 10:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.denver.goarch.org/new-mexico-parishes",
+          "https://www.steliasnm.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["info@steliasnm.org"],
+        "phones": ["505-466-0015"],
+        "contact_sources": [
+          "https://www.steliasnm.org/about/parish-office"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "antiochian-na": [
+      {
+        "id": "us-nm-antiochian-santa-fe-holy-trinity",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Orthodox Church",
+        "local": "Holy Trinity Orthodox Church",
+        "dedication": "Holy Trinity",
+        "seat": "Santa Fe",
+        "address": ["231 E Cordova Rd, Santa Fe, NM 87505-0620"],
+        "country": "US",
+        "site": "https://www.holytrinitysantafe.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.holytrinitysantafe.org/",
+          "https://www.holytrinitysantafe.org/contact"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["frjesse@holytrinitysantafe.org"],
+        "phones": ["505-983-5826"],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.holytrinitysantafe.org/contact"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "ru-western-america-rocor": [
+      {
+        "id": "us-nm-rocor-clovis-joseph-arimathea",
+        "parent": "ru-western-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Joseph of Arimathea Orthodox Church",
+        "local": "St. Joseph of Arimathea Orthodox Church",
+        "dedication": "St. Joseph of Arimathea",
+        "seat": "Clovis",
+        "address": ["2137 Country Meadows, Clovis, NM 88101"],
+        "country": "US",
+        "site": "https://clovisorthodox.org/",
+        "sources": [
+          "https://www.wadiocese.org/parishes?id=52&type=details",
+          "https://directory.synod.com/listing/446/st-joseph-of-arimathea-orthodox-mission/",
+          "https://clovisorthodox.org/"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "frjohn@arizonaorthodox.com",
+          "clovisorthodox2021@gmail.com"
+        ],
+        "phones": [
+          "928-910-2186",
+          "575-693-0669",
+          "575-693-0703"
+        ],
+        "contact_sources": [
+          "https://www.wadiocese.org/parishes?id=52&type=details",
+          "https://directory.synod.com/listing/446/st-joseph-of-arimathea-orthodox-mission/",
+          "https://clovisorthodox.org/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-nm-rocor-santa-fe-juliana-lazarevo",
+        "parent": "ru-western-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Juliana of Lazarevo Church",
+        "local": "St. Juliana of Lazarevo Orthodox Church",
+        "dedication": "St. Juliana of Lazarevo",
+        "seat": "Santa Fe",
+        "address": ["3877-A West Alameda, Santa Fe, NM 87507-7623"],
+        "country": "US",
+        "site": "https://www.stjuliana.com/",
+        "services": [
+          "Saturday 5:30 PM: Great Vespers and Confession.",
+          "Sunday 9:30 AM: Hours and Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.wadiocese.org/parishes?id=38&type=details",
+          "https://directory.synod.com/listing/444/st-juliana-of-lazarevo-church/",
+          "https://www.stjuliana.com/"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["iereidavid@yahoo.com"],
+        "phones": [
+          "505-310-2805",
+          "505-474-3369",
+          "517-980-6456",
+          "505-474-6614",
+          "505-231-2243"
+        ],
+        "contact_sources": [
+          "https://www.wadiocese.org/parishes?id=38&type=details",
+          "https://directory.synod.com/listing/444/st-juliana-of-lazarevo-church/",
+          "https://www.stjuliana.com/"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-nm-rocor-hobbs-benedict-nursia",
+        "parent": "ru-western-america-rocor",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "St. Benedict of Nursia Chapel",
+        "local": "St. Benedict of Nursia Chapel",
+        "dedication": "St. Benedict of Nursia",
+        "seat": "Hobbs",
+        "address": ["1714 Rose Lane, Hobbs, NM 88240"],
+        "country": "US",
+        "sources": [
+          "https://directory.synod.com/listing/443/st-benedict-of-nursia-chapel/"
+        ],
+        "checked": "2026-11-28",
+        "phones": ["505-393-4630"],
+        "contact_sources": [
+          "https://directory.synod.com/listing/443/st-benedict-of-nursia-chapel/"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ],
+    "uoc-usa": [
+      {
+        "id": "us-nm-uoc-los-alamos-job-pochaiv",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Job of Pochaiv Orthodox Church",
+        "local": "St. Job of Pochaiv Orthodox Christian Church",
+        "dedication": "St. Job of Pochaiv",
+        "seat": "Los Alamos",
+        "address": ["1319 Trinity Drive, Los Alamos, NM 87544"],
+        "country": "US",
+        "site": "https://stjobla.org/",
+        "services": [
+          "Wednesday 5:30 PM: Daily Vespers.",
+          "Friday 5:30 PM: Akathist for Ukraine.",
+          "Saturday 5:30 PM: Vespers.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ],
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes",
+          "https://stjobla.org/",
+          "https://stjobla.org/files/oct-2026-v2.pdf"
+        ],
+        "checked": "2026-11-28",
+        "emails": [
+          "fr.theophan.mackey@gmail.com",
+          "newsletter@stjobla.org"
+        ],
+        "phones": ["575-915-6535"],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes",
+          "https://stjobla.org/contact",
+          "https://stjobla.org/files/oct-2026-v2.pdf"
+        ],
+        "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-nm-uoc-mesilla-park-anthony-desert",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Anthony of the Desert Orthodox Mission",
+        "local": "St. Anthony of the Desert Orthodox Church",
+        "dedication": "St. Anthony the Great",
+        "seat": "Mesilla Park",
+        "address": ["8923 S Main St, Mesilla Park, NM 88047"],
+        "country": "US",
+        "site": "https://stanthonylc.org/",
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes",
+          "https://stanthonylc.org/",
+          "https://stanthonylc.org/contact"
+        ],
+        "checked": "2026-11-28",
+        "emails": ["rolandoofm@aol.com"],
+        "phones": ["724-388-0648", "815-715-2602"],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes",
+          "https://stanthonylc.org/contact"
+        ],
+        "contact_checked": "2026-11-28"
+      }
+    ]
+  }
+}
