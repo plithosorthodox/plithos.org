@@ -1,0 +1,534 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "TX",
+  "checked": "2026-11-28",
+  "scope": "Current canonical Orthodox worship bodies in Texas",
+  "published_summary": {
+    "oca-south": 19,
+    "oca-romanian": 3,
+    "ep-denver": 18,
+    "antiochian-na": 22,
+    "ru-mid-america-rocor": 11,
+    "serbian-midwestern": 5,
+    "romanian-americas": 3,
+    "ukraine-ocu": 1,
+    "worship_bodies": 82
+  },
+  "type_summary": {
+    "Church": 55,
+    "Mission": 21,
+    "Monastery": 3,
+    "Cathedral": 2,
+    "Chapel": 1
+  },
+  "contact_summary": {
+    "with_body_site": 76,
+    "with_email": 63,
+    "with_phone": 78,
+    "with_any_contact": 80
+  },
+  "held_summary": {
+    "held_bodies": 2,
+    "scope_exclusions": 1
+  },
+  "assembly_comparison": {
+    "dated_listings": 71,
+    "current_matches": 70,
+    "held_stale_or_unconfirmed": 1,
+    "current_bodies_omitted": 12,
+    "sources": [
+      "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=50"
+    ]
+  },
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-south",
+      "current_count": 19,
+      "published_count": 19,
+      "result": "Nineteen current OCA Diocese of the South bodies.",
+      "sources": [
+        "https://www.oca.org/parishes/state/TX"
+      ]
+    },
+    {
+      "parent": "oca-romanian",
+      "current_count": 3,
+      "published_count": 3,
+      "result": "Three current OCA Romanian Episcopate bodies.",
+      "sources": [
+        "https://www.oca.org/parishes/state/TX"
+      ]
+    },
+    {
+      "parent": "ep-denver",
+      "current_count": 18,
+      "published_count": 18,
+      "result": "Sixteen current Metropolis of Denver parishes and two current monasteries.",
+      "sources": [
+        "https://www.denver.goarch.org/texas-parishes",
+        "https://www.denver.goarch.org/monastery-directory"
+      ]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 22,
+      "published_count": 22,
+      "result": "Twenty-two current Antiochian Archdiocese bodies after reconciling the new St. Gregory parish identity.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.stgregory.org/about-us"
+      ]
+    },
+    {
+      "parent": "ru-mid-america-rocor",
+      "current_count": 11,
+      "published_count": 11,
+      "result": "Eleven current Diocese of Chicago and Mid-America bodies.",
+      "sources": [
+        "https://chicagodiocese.org/directory.html"
+      ]
+    },
+    {
+      "parent": "serbian-midwestern",
+      "current_count": 5,
+      "published_count": 5,
+      "result": "Five current New Gracanica and Midwestern American Diocese bodies.",
+      "sources": [
+        "https://newgracanica.org/parishes/"
+      ]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 3,
+      "published_count": 3,
+      "result": "Three current Romanian Orthodox Metropolia of the Americas bodies.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory"
+      ]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 1,
+      "published_count": 1,
+      "result": "One current Orthodox Church of Ukraine Vicariate body.",
+      "sources": [
+        "https://www.ocuusa.com/parishes"
+      ]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Texas body on the current diocesan roster.",
+      "sources": [
+        "https://www.acrod.org/directories/search/parishes"
+      ]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Texas body in the Eastern American Diocese.",
+      "sources": [
+        "https://www.easterndiocese.org/parishlistings"
+      ]
+    },
+    {
+      "parent": "serbian-western",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Texas body in the Western American Diocese.",
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=jurisdiction"
+      ]
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Texas body in the Eastern American Diocese.",
+      "sources": [
+        "https://eadiocese.org/churches?ds_state=TX"
+      ]
+    },
+    {
+      "parent": "ru-western-america-rocor",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Texas body in the Western American Diocese.",
+      "sources": [
+        "https://directory.synod.com/churches"
+      ]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Texas body on the current Ukrainian Orthodox Church of the USA roster.",
+      "sources": [
+        "https://www.uocofusa.org/directories_parishes"
+      ]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Texas body on the current Patriarchal Parishes roster.",
+      "sources": [
+        "https://mospatusa.com/parishdirectory.html"
+      ]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Texas body on the current Bulgarian Diocese roster.",
+      "sources": [
+        "https://www.bulgariandiocese.org/parishdirectory"
+      ]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Texas body on the current Macedonian Diocese roster.",
+      "sources": [
+        "https://www.m-p-c.org/?page_id=164"
+      ]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Texas body on the current Georgian Diocese roster.",
+      "sources": [
+        "https://www.eklesia.us/georgian-orthodox-churches/"
+      ]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Texas body on the current Albanian Archdiocese roster.",
+      "sources": [
+        "https://albanianarchdiocese.org/parishes"
+      ]
+    },
+    {
+      "parent": "ep-slavic-vicariate",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Texas body on the current Slavic Vicariate roster.",
+      "sources": [
+        "https://www.goarch.org/-/vicariate-slavic-tradition"
+      ]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Texas body on the current Palestinian-Jordanian Vicariate roster.",
+      "sources": [
+        "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities"
+      ]
+    },
+    {
+      "parent": "ep-mon-st-irene",
+      "current_count": 0,
+      "published_count": 0,
+      "result": "No Texas dependency on the current St. Irene monastery roster.",
+      "sources": [
+        "https://www.stirene.org/dependencies---iotaepsilonrho940-muepsilontau972chiiotaalpha.html"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "tx-port-arthur-goarch-george",
+      "name": "St. George Greek Orthodox Church",
+      "seat": "Port Arthur",
+      "status": "hold",
+      "reason": "The current Metropolis of Denver Texas page explicitly marks this parish closed. It remains in the candidate ledger rather than the current directory.",
+      "sources": [
+        "https://www.denver.goarch.org/texas-parishes"
+      ]
+    },
+    {
+      "candidate_id": "tx-haltom-city-holy-myrrhbearers-outreach",
+      "name": "Holy Myrrhbearers Outreach",
+      "seat": "Haltom City",
+      "status": "hold",
+      "reason": "Current Sts. Constantine and Helen materials identify this as an outreach of the Carrollton parish. No separate body appears on the current Archdiocese roster, so it is held as an attached worship site without separate canonical identity.",
+      "sources": [
+        "https://www.constantinehelen.com/events/week/2026-11-22/",
+        "https://www.antiochian.us/parishes"
+      ]
+    },
+    {
+      "candidate_id": "tx-houston-mark-coptic",
+      "name": "St. Mark Coptic Orthodox Church",
+      "seat": "Houston",
+      "status": "exclude-scope",
+      "reason": "This Coptic Orthodox body belongs to the Oriental Orthodox communion and is outside the Byzantine Eastern Orthodox directory scope.",
+      "sources": [
+        "https://stmarkhouston.org/"
+      ]
+    }
+  ],
+  "reconciliations": [
+    {
+      "row_id": "us-tx-antiochian-austin-gregory",
+      "decision": "Publish St. Gregory the Theologian as the current separate parish established in 2026 from the former St. Elias North Campus. Do not publish the former campus name as a second body.",
+      "sources": [
+        "https://www.stgregory.org/about-us",
+        "https://www.antiochian.us/parishes"
+      ]
+    },
+    {
+      "row_id": "us-tx-oca-denton-maximus",
+      "decision": "Use the current OCA rank of Church rather than the dated Assembly rank of Mission.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-so-densmc",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=50"
+      ]
+    },
+    {
+      "row_id": "us-tx-oca-tyler-john-damascus",
+      "decision": "Use the current OCA rank of Church rather than the dated Assembly rank of Mission.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-so-tylsjd",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=50"
+      ]
+    },
+    {
+      "row_id": "us-tx-oca-longview-ephraim",
+      "decision": "Use the current OCA name St. Ephraim Mission rather than the dated Assembly wording Mission Station.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-so-lgvocm",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=50"
+      ]
+    },
+    {
+      "row_id": "us-tx-oca-nacogdoches-paisios",
+      "decision": "Use the current OCA name St. Paisios Mission rather than the dated Assembly wording Mission Station.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-so-ncgocm",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=50"
+      ]
+    },
+    {
+      "row_id": "us-tx-oca-weatherford-gabriel",
+      "decision": "Use the current Weatherford identity and address rather than the dated Assembly location in Azle.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-so-azlagb",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=50"
+      ]
+    },
+    {
+      "row_id": "us-tx-rocor-georgetown-holy-mother-god",
+      "decision": "Use the current Holy Mother of God name and Georgetown address. The dated Assembly listing retains the congregation's former Protection name and Pflugerville location.",
+      "sources": [
+        "https://chicagodiocese.org/directory.html",
+        "https://orthodoxaustin.org/",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=50"
+      ]
+    },
+    {
+      "row_id": "us-tx-rocor-corpus-christi-holy-cross",
+      "decision": "Use the current Holy Cross Orthodox Mission identity and body contact rather than the dated Assembly generic Corpus Christi mission wording.",
+      "sources": [
+        "https://chicagodiocese.org/directory.html",
+        "https://www.holycrosscorpus.org/",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=50"
+      ]
+    },
+    {
+      "row_id": "us-tx-rocor-san-antonio-joachim-anna",
+      "decision": "Use the current diocesan and body address rather than the dated Assembly location on Research Drive.",
+      "sources": [
+        "https://chicagodiocese.org/directory.html",
+        "https://www.stsjoachimandannaorthodox.org/",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=50"
+      ]
+    },
+    {
+      "row_id": "us-tx-antiochian-san-antonio-ephraim",
+      "decision": "Use the current body-owned 5600 Vance Jackson address rather than the older Archdiocese and Assembly address.",
+      "sources": [
+        "https://saintephraim.com/contact/",
+        "https://www.antiochian.us/parishes",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=50"
+      ]
+    },
+    {
+      "row_id": "us-tx-antiochian-college-station-silouan",
+      "decision": "Use the current body-owned stsilouanbcs.com site rather than the unresolved st-silouan.org address retained by the Archdiocese roster.",
+      "sources": [
+        "https://www.stsilouanbcs.com/",
+        "https://www.antiochian.us/parishes"
+      ]
+    },
+    {
+      "row_id": "us-tx-antiochian-katy-paul",
+      "decision": "Use the current body-owned orthodoxkaty.com site rather than the unresolved stpaulsorthodox.org address retained by the Archdiocese roster.",
+      "sources": [
+        "https://orthodoxkaty.com/",
+        "https://www.antiochian.us/parishes"
+      ]
+    }
+  ],
+  "contact_exclusions": [
+    {
+      "row_id": "us-tx-oca-alpine-jonah",
+      "value": "432-360-3209",
+      "reason": "The dated Assembly number conflicts with the current OCA detail page and was not confirmed on a current body source.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-so-alpsjw",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=50"
+      ]
+    },
+    {
+      "row_id": "us-tx-oca-denison-paul",
+      "value": "903-465-8183",
+      "reason": "The dated Assembly number conflicts with the current OCA and body-owned number.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-so-denspm",
+        "https://stpauldenison.org/",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=50"
+      ]
+    },
+    {
+      "row_id": "us-tx-oca-victoria-all-saints",
+      "value": "361-582-6864",
+      "reason": "The dated Assembly number conflicts with the current OCA detail page and could not be confirmed on a live body site.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-so-vicasm",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=50"
+      ]
+    },
+    {
+      "row_id": "us-tx-oca-weatherford-gabriel",
+      "value": "817-752-4822",
+      "reason": "The dated Assembly number belongs to the former Azle location and is not carried by the current OCA or body page.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-so-azlagb",
+        "https://archangelgabriel.church/",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=50"
+      ]
+    },
+    {
+      "row_id": "us-tx-antiochian-austin-elias",
+      "value": "512-476-2316",
+      "reason": "The dated Assembly number differs from the current first-party and Archdiocese number ending in 2314.",
+      "sources": [
+        "https://sainteliaschurch.org/",
+        "https://www.antiochian.us/parishes",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=50"
+      ]
+    },
+    {
+      "row_id": "us-tx-rocor-georgetown-holy-mother-god",
+      "value": "512-915-0667",
+      "reason": "The dated Assembly number is not carried by the current diocesan or body sources.",
+      "sources": [
+        "https://chicagodiocese.org/directory.html",
+        "https://orthodoxaustin.org/",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=50"
+      ]
+    },
+    {
+      "row_id": "us-tx-rocor-houston-vladimir",
+      "value": "281-580-4374",
+      "reason": "The dated Assembly number conflicts with the current diocesan and body contacts.",
+      "sources": [
+        "https://chicagodiocese.org/directory.html",
+        "https://www.saintprincevladimir.org/",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=50"
+      ]
+    },
+    {
+      "row_id": "us-tx-rocor-san-antonio-joachim-anna",
+      "value": "210-960-0909",
+      "reason": "The dated Assembly number conflicts with the current diocesan number.",
+      "sources": [
+        "https://chicagodiocese.org/directory.html",
+        "https://www.stsjoachimandannaorthodox.org/",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=50"
+      ]
+    },
+    {
+      "row_id": "us-tx-antiochian-san-antonio-ephraim",
+      "value": "210-558-4554",
+      "reason": "The dated Assembly number conflicts with the current body and Archdiocese number.",
+      "sources": [
+        "https://saintephraim.com/contact/",
+        "https://www.antiochian.us/parishes",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=50"
+      ]
+    },
+    {
+      "row_id": "us-tx-antiochian-woodway-andrew",
+      "value": "512-476-2314",
+      "reason": "The Archdiocese roster duplicates St. Elias's Austin office number. The current body site publishes an email but no telephone, so the duplicated number is not attributed to this mission.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://saintandrewwaco.org/"
+      ]
+    },
+    {
+      "row_id": "us-tx-rocor-lubbock-catherine",
+      "value": "901-605-6651",
+      "reason": "The dated Assembly number conflicts with both current diocesan and body-owned numbers.",
+      "sources": [
+        "https://chicagodiocese.org/directory.html",
+        "https://stcatherinelubbock.org/",
+        "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=50"
+      ]
+    }
+  ],
+  "site_exclusions": [
+    {
+      "row_id": "us-tx-oca-alpine-jonah",
+      "url": "https://stjonahalpine.org/",
+      "reason": "The site named by the current roster did not resolve during the audit, so no body link is published.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-so-alpsjw"
+      ]
+    },
+    {
+      "row_id": "us-tx-oca-victoria-all-saints",
+      "url": "https://allsaintsvictoria.org/",
+      "reason": "The site named by the current roster did not resolve during the audit, so no body link is published.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-so-vicasm"
+      ]
+    },
+    {
+      "row_id": "us-tx-oca-houston-mary-magdala",
+      "url": "https://bisericahouston.com/",
+      "reason": "The site named by the current roster refused a current connection during the audit, so no body link is published.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-ro-housmm"
+      ]
+    },
+    {
+      "row_id": "us-tx-antiochian-college-station-silouan",
+      "url": "https://st-silouan.org/",
+      "reason": "The older Archdiocese link no longer resolves. The congregation now publishes at stsilouanbcs.com.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.stsilouanbcs.com/"
+      ]
+    },
+    {
+      "row_id": "us-tx-antiochian-katy-paul",
+      "url": "https://stpaulsorthodox.org/",
+      "reason": "The older Archdiocese link no longer resolves. The congregation now publishes at orthodoxkaty.com.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://orthodoxkaty.com/"
+      ]
+    }
+  ]
+}

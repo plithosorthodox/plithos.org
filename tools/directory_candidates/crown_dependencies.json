@@ -1,0 +1,126 @@
+{
+  "v": 1,
+  "countries": [
+    "GG",
+    "IM",
+    "JE"
+  ],
+  "checked": "2026-11-28",
+  "method": "Current official patriarchal, archdiocesan, and diocesan rosters controlled publication. Search results were used only to discover the competent current rosters. A territorial assignment, historical visit, or unverified directory listing was not converted into a body row.",
+  "published_summary": {
+    "by_country": {
+      "GG": 1,
+      "IM": 1,
+      "JE": 2
+    },
+    "by_parent": {
+      "ep-thyateira": 2,
+      "ro-great-britain": 2
+    },
+    "by_rank": {
+      "Community": 2,
+      "Mission": 2
+    },
+    "total": 4,
+    "contact_bodies": 4,
+    "email_bodies": 3,
+    "phone_bodies": 4,
+    "public_email_values": 4,
+    "public_phone_values": 4,
+    "body_owned_sites": 0,
+    "address_bodies": 3
+  },
+  "candidates": [
+    {
+      "candidate_id": "gg-ep-guernsey-all-saints-community",
+      "country": "GG",
+      "name": "Orthodox Community of All Saints in Guernsey",
+      "status": "published",
+      "reason": "The current Archdiocese of Thyateira and Great Britain roster publishes the community and its public information contact and telephone number.",
+      "sources": [
+        "https://www.thyateira.org.uk/archdiocese/communities/guernsey/",
+        "https://www.thyateira.org.uk/category/archdiocese/communities/channel-islands/"
+      ]
+    },
+    {
+      "candidate_id": "je-ep-saint-helier-simon-andrew-philon-community",
+      "country": "JE",
+      "name": "Orthodox Community of Saints Simon, Andrew the Apostle, and Philon in Jersey",
+      "status": "published",
+      "reason": "The current Archdiocese of Thyateira and Great Britain roster publishes the community, its Saint Helier worship address, and its public chairperson contact details.",
+      "sources": [
+        "https://www.thyateira.org.uk/archdiocese/communities/jersey/",
+        "https://www.thyateira.org.uk/category/archdiocese/communities/channel-islands/"
+      ]
+    },
+    {
+      "candidate_id": "im-ro-douglas-john-baptist-mission",
+      "country": "IM",
+      "name": "Mission of the Nativity of Saint John the Baptist, the Forerunner, in Douglas",
+      "status": "published",
+      "reason": "The current Romanian Orthodox Archdiocese of Great Britain and Northern Ireland roster publishes the mission, its Douglas worship address, its public email, and its serving priest's public telephone and email.",
+      "sources": [
+        "https://roarch.org.uk/parishes-england/",
+        "https://patriarhia.ro/en/organization-of-the-romanian-orthodox-church/metropolises/romanian-orthodox-metropolis-of-western-and-southern-europe/"
+      ]
+    },
+    {
+      "candidate_id": "je-ro-saint-saviour-mission",
+      "country": "JE",
+      "name": "Romanian Orthodox Mission on Jersey Island",
+      "status": "published",
+      "reason": "The current Romanian Orthodox Archdiocese of Great Britain and Northern Ireland roster publishes the Jersey body, its Saint Saviour worship address, and its serving priest's public telephone and email.",
+      "sources": [
+        "https://roarch.org.uk/parishes-england/",
+        "https://patriarhia.ro/en/organization-of-the-romanian-orthodox-church/metropolises/romanian-orthodox-metropolis-of-western-and-southern-europe/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Archdiocese of Thyateira and Great Britain",
+      "result": "The current Channel Islands roster establishes one exact community in Guernsey and one in Jersey. It names no Isle of Man body.",
+      "sources": [
+        "https://www.thyateira.org.uk/category/archdiocese/communities/channel-islands/",
+        "https://www.thyateira.org.uk/archdiocese/communities/guernsey/",
+        "https://www.thyateira.org.uk/archdiocese/communities/jersey/"
+      ]
+    },
+    {
+      "jurisdiction": "Romanian Orthodox Archdiocese of Great Britain and Northern Ireland",
+      "result": "The current roster establishes exact missions in Jersey and the Isle of Man and names no Guernsey body.",
+      "sources": [
+        "https://roarch.org.uk/parishes-england/",
+        "https://patriarhia.ro/en/organization-of-the-romanian-orthodox-church/metropolises/romanian-orthodox-metropolis-of-western-and-southern-europe/"
+      ]
+    },
+    {
+      "jurisdiction": "Antiochian Orthodox Christian Archdiocese of the British Isles and Ireland",
+      "result": "The current parish roster names no exact body in Guernsey, Jersey, or the Isle of Man.",
+      "sources": [
+        "https://www.antiochian-orthodox.com/parish-directory"
+      ]
+    },
+    {
+      "jurisdiction": "Diocese of Sourozh of the Moscow Patriarchate",
+      "result": "The current parish roster names no exact body in Guernsey, Jersey, or the Isle of Man.",
+      "sources": [
+        "https://www.sourozh.org/parishes-eng"
+      ]
+    },
+    {
+      "jurisdiction": "Russian Orthodox Church Outside Russia, Diocese of Great Britain and Western Europe",
+      "result": "The current diocesan directory names no exact body in Guernsey, Jersey, or the Isle of Man.",
+      "sources": [
+        "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf"
+      ]
+    },
+    {
+      "jurisdiction": "Serbian Orthodox Diocese of Great Britain and Ireland",
+      "result": "The current parish roster names no exact body in Guernsey, Jersey, or the Isle of Man.",
+      "sources": [
+        "https://eparhija.uk/parohije/"
+      ]
+    }
+  ]
+}
