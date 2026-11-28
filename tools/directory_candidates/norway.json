@@ -1,5 +1,5 @@
 {
-  "country": "NO",
+  "countries": ["NO", "SJ"],
   "checked": "2026-11-14",
   "method": "Official patriarchal, diocesan, parish, monastery, and Norwegian government sources were checked. Discovery sources were not accepted as proof of canonical parentage.",
   "official_jurisdiction_audit": [
@@ -25,7 +25,7 @@
     },
     {
       "jurisdiction": "Moscow Patriarchate, Norway deanery",
-      "result": "the current deanery, parishes, parish group, community, and subordinate worship sites were published separately",
+      "result": "the current deanery, Norway parishes and parish group, and the Svalbard community with its two subordinate worship sites were published separately",
       "source": "https://www.ortodoks.no/"
     },
     {
@@ -45,7 +45,7 @@
     },
     {
       "jurisdiction": "Romanian Orthodox Diocese of Northern Europe",
-      "result": "twenty geographic bodies and two named episcopal chapels were published",
+      "result": "twenty-one Norway bodies and the Svalbard mission were published, including two named episcopal chapels in Norway",
       "source": "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-norvegiei/"
     },
     {

@@ -740,7 +740,7 @@ COUNTRIES = {
     "EG": "Egypt", "FI": "Finland", "GE": "Georgia", "GR": "Greece",
     "IL": "Israel", "JP": "Japan", "MK": "North Macedonia", "PL": "Poland",
     "RO": "Romania", "RS": "Serbia", "RU": "Russia", "SK": "Slovakia",
-    "SM": "San Marino", "SY": "Syria", "TR": "Turkey", "UA": "Ukraine", "US": "United States",
+    "SJ": "Svalbard and Jan Mayen", "SM": "San Marino", "SY": "Syria", "TR": "Turkey", "UA": "Ukraine", "US": "United States",
     "AU": "Australia", "CN": "China", "HU": "Hungary", "IE": "Ireland",
     "AE": "United Arab Emirates", "AG": "Antigua and Barbuda", "AR": "Argentina", "AX": "Åland Islands", "BH": "Bahrain", "BO": "Bolivia", "BR": "Brazil", "BS": "Bahamas", "CL": "Chile", "CO": "Colombia", "CR": "Costa Rica", "CU": "Cuba",
     "DM": "Dominica", "DO": "Dominican Republic", "EC": "Ecuador", "GD": "Grenada", "GP": "Guadeloupe", "GT": "Guatemala", "HN": "Honduras", "HT": "Haiti", "IQ": "Iraq", "IR": "Iran",
