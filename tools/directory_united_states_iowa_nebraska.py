@@ -188,10 +188,10 @@ def check_ledger():
         "held_stale_closed_or_duplicate", "current_bodies_omitted",
     )}
     if observed != {
-            "dated_listings": 26,
-            "current_matches": 24,
-            "held_stale_closed_or_duplicate": 2,
-            "current_bodies_omitted": 2,
+            "dated_listings": 21,
+            "current_matches": 20,
+            "held_stale_closed_or_duplicate": 1,
+            "current_bodies_omitted": 6,
     }:
         raise ValueError("Assembly comparison is stale")
     validate_sources(comparison, "Assembly comparison")
