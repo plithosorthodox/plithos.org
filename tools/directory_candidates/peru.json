@@ -1,0 +1,117 @@
+{
+  "v": 1,
+  "country": "PE",
+  "checked": "2026-11-28",
+  "method": "Current competent Church rosters were reconciled across every canonical jurisdiction found with a documented Peruvian remit. Search and map leads were retained only when a current competent Church source established the body.",
+  "published_summary": {
+    "an-santiago": 1,
+    "sr-buenos-aires": 3,
+    "ru-argentina-and-south-america": 1,
+    "romanian-americas": 1,
+    "worship_bodies": 6
+  },
+  "candidates": [
+    {
+      "candidate_id": "pe-ep-lima-holy-trinity-overlap",
+      "country": "PE",
+      "name": "Holy Trinity Orthodox Church in Lima",
+      "status": "resolved",
+      "reason": "The Ecumenical Patriarchate roster still lists the same church and address under Buenos Aires. The current Antiochian archdiocesan roster and current Romanian Church account identify the operating body as belonging to Antioch. One physical worship body is published once under its current operating jurisdiction.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-mpoyenos-aires/",
+        "https://www.chileortodoxo.cl/parroquias.html",
+        "https://www.mitropolia.us/index.php/en/1970-sounds-of-faith-and-romanian-tradition-the-tour-of-the-psaltic-choir-saint-inochentie-of-probota-in-latin-america-mexico-peru-ecuador-2"
+      ]
+    },
+    {
+      "candidate_id": "pe-sr-lima-transfiguration-older-name",
+      "country": "PE",
+      "name": "Transfiguration of the Lord Mission in Lima",
+      "status": "hold",
+      "reason": "Older secondary directories use this name. The current Serbian diocesan directory names the Lima body as the Archangel Michael Parish, which is the identity published.",
+      "sources": [
+        "https://www.iglesiaortodoxaserbiasca.org/_files/ugd/e8757a_bcd3fd85dc81441196589a1b3065f8bd.pdf",
+        "https://www.iglesiaortodoxaserbiasca.org/diocesis"
+      ]
+    },
+    {
+      "candidate_id": "pe-ro-lima-parascheva-premises",
+      "country": "PE",
+      "name": "Permanent premises for Saint Parascheva Romanian Orthodox Church",
+      "status": "hold",
+      "reason": "Current Romanian sources establish the Lima church and its parish participation, but do not yet publish a permanent body address, body-owned site, or body-specific contact route.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/1970-sounds-of-faith-and-romanian-tradition-the-tour-of-the-psaltic-choir-saint-inochentie-of-probota-in-latin-america-mexico-peru-ecuador-2",
+        "https://mitropolia.us/index.php/en/2086-the-86th-congress-of-the-romanian-orthodox-archdiocese-of-the-united-states-of-america-convenes-in-philadelphia"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "name": "Independent and Oriental Orthodox bodies using Orthodox language",
+      "reason": "Bodies outside the canonical Eastern Orthodox communion are outside this directory scope and are not published from civil registration or self-description alone.",
+      "sources": [
+        "https://www.iglesiaortodoxaserbiasca.org/diocesis",
+        "https://www.chileortodoxo.cl/parroquias.html"
+      ]
+    },
+    {
+      "name": "Cultural associations and occasional services",
+      "reason": "A cultural association, pastoral visit, or service announcement is not published as a separate worship body without a current competent roster establishing it.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-mpoyenos-aires/",
+        "https://southamerica.cerkov.ru/xramy-eparxii/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Patriarchate of Antioch, Archdiocese of Santiago and All Chile",
+      "result": "1 current Peru body published",
+      "sources": [
+        "https://www.chileortodoxo.cl/parroquias.html"
+      ]
+    },
+    {
+      "jurisdiction": "Serbian Orthodox Eparchy of Buenos Aires, South and Central America",
+      "result": "3 current Peru bodies published",
+      "sources": [
+        "https://www.iglesiaortodoxaserbiasca.org/diocesis",
+        "https://www.iglesiaortodoxaserbiasca.org/_files/ugd/e8757a_bcd3fd85dc81441196589a1b3065f8bd.pdf"
+      ]
+    },
+    {
+      "jurisdiction": "Moscow Patriarchate, Diocese of Argentina and South America",
+      "result": "1 current Peru body published",
+      "sources": [
+        "https://southamerica.cerkov.ru/xramy-eparxii/",
+        "https://santamatrona.com/churches/stMatrona"
+      ]
+    },
+    {
+      "jurisdiction": "Romanian Orthodox Metropolia of the Americas",
+      "result": "1 current Lima parish published",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/1970-sounds-of-faith-and-romanian-tradition-the-tour-of-the-psaltic-choir-saint-inochentie-of-probota-in-latin-america-mexico-peru-ecuador-2",
+        "https://mitropolia.us/index.php/en/2086-the-86th-congress-of-the-romanian-orthodox-archdiocese-of-the-united-states-of-america-convenes-in-philadelphia"
+      ]
+    },
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Metropolis of Buenos Aires",
+      "result": "The roster's Lima Holy Trinity listing overlaps the current Antiochian body and is not duplicated",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-mpoyenos-aires/",
+        "https://www.chileortodoxo.cl/parroquias.html"
+      ]
+    },
+    {
+      "jurisdiction": "ROCOR, OCA, Ukrainian, Bulgarian, Georgian, Macedonian, and other canonical structures",
+      "result": "No additional current Peru worship body found in the competent directories reviewed",
+      "sources": [
+        "https://directory.synod.com/listings/",
+        "https://www.oca.org/parishes",
+        "https://www.uocofusa.org/directories_parishes"
+      ]
+    }
+  ]
+}

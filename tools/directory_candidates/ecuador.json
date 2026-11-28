@@ -1,0 +1,266 @@
+{
+  "v": 1,
+  "country": "EC",
+  "checked": "2026-11-28",
+  "method": "Current official patriarchal, synodal, diocesan, eparchial, parish, and mission records were reconciled across every canonical jurisdiction found with a documented or plausible Ecuador remit. Search and map results were used only to discover first-party sources and possible bodies for later verification. Ambiguous, stale, proposed, duplicate, historical, noncanonical, Oriental Orthodox, and Eastern Catholic leads remain unpublished.",
+  "published_summary": {
+    "sr-buenos-aires": 1,
+    "ru-argentina-and-south-america": 1,
+    "romanian-americas": 1,
+    "worship_bodies": 3
+  },
+  "candidates": [
+    {
+      "candidate_id": "ec-ep-quito-transfiguration",
+      "parent": "ep-buenos-aires",
+      "country": "EC",
+      "name": "Transfiguration of the Savior Orthodox Church in Quito",
+      "status": "hold until the competent metropolis confirms current operation",
+      "reason": "A discovery directory assigns this name to the Ecumenical Patriarchate. The current official Metropolis of Buenos Aires roster covers Ecuador but does not name this church among its current churches and clergy. A map or discovery listing does not meet the publication threshold.",
+      "sources": [
+        "https://orthodox-world.org/es/i/24423/ecuador/pichincha/quito/iglesia/transfiguration-of-the-savior-orthodox-church",
+        "https://ec-patr.org/entities/iera-mitropoli-mpoyenos-aires/"
+      ]
+    },
+    {
+      "candidate_id": "ec-ep-guayaquil-panteleimon",
+      "parent": "ep-buenos-aires",
+      "country": "EC",
+      "name": "Saint Panteleimon Orthodox Church in Guayaquil",
+      "status": "hold until the competent metropolis confirms current operation",
+      "reason": "A discovery directory assigns this name to the Ecumenical Patriarchate. The current official Metropolis of Buenos Aires roster covers Ecuador but does not name this church among its current churches and clergy. It is not inferred from the Hellenic cultural association in Ecuador.",
+      "sources": [
+        "https://orthodox-world.org/es/i/24424/ecuador/guayas/guayaquil/iglesia/saint-panteleimon-orthodox-church",
+        "https://ec-patr.org/entities/iera-mitropoli-mpoyenos-aires/"
+      ]
+    },
+    {
+      "candidate_id": "ec-sr-vilcabamba-john-wonderworker",
+      "parent": "sr-buenos-aires",
+      "country": "EC",
+      "name": "Vilcabamba Orthodox Community",
+      "local": "Comunidad Ortodoxa de Vilcabamba",
+      "status": "hold until the competent Serbian diocese confirms current chapel status",
+      "reason": "A discovery directory attributes a Saint John the Wonderworker chapel in Vilcabamba to the Serbian diocese and names Archimandrite Rafail. The current competent Serbian diocesan directory names only the Guayaquil mission parish under Ecuador and gives no Vilcabamba body or exact address.",
+      "sources": [
+        "https://mail.orthodox-world.org/en/i/26479/ecuador/loja/vilcabamba/chapel/vilcabamba-orthodox-community",
+        "https://www.iglesiaortodoxaserbiasca.org/_files/ugd/e8757a_bcd3fd85dc81441196589a1b3065f8bd.pdf"
+      ]
+    },
+    {
+      "candidate_id": "ec-sr-guayaquil-monastery-overlap",
+      "parent": "sr-buenos-aires",
+      "country": "EC",
+      "name": "Serbian Orthodox monastery identity in Guayaquil",
+      "status": "published once as the Annunciation mission parish and retained as a physical-body overlap",
+      "reason": "Current Serbian records call the Guayaquil foundation both the Annunciation mission parish and the first Serbian monastery and temple in Ecuador. The parish and monastery wording refers to the same acquired and consecrated physical foundation served by Archimandrite Rafail. A second row would duplicate one address and worship body.",
+      "sources": [
+        "https://www.iglesiaortodoxaserbiasca.org/_files/ugd/e8757a_bcd3fd85dc81441196589a1b3065f8bd.pdf",
+        "https://www.iglesiaortodoxaserbiasca.org/single-post/ordenaci%C3%B3n-sacerdotal-y-concelebraci%C3%B3n-episcopal-en-la-visita-del-obispo-kirilo-a-guatemala",
+        "https://www.iglesiaortodoxaserbiasca.org/single-post/gran-consagraci%C3%B3n-del-templo-en-ecuador-%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE-%D0%BE%D1%81%D0%B2%D0%B5%D1%88%D1%82%D0%B5%D1%9A%D0%B5-%D1%85%D1%80%D0%B0%D0%BC%D0%B0"
+      ]
+    },
+    {
+      "candidate_id": "ec-ro-quito-former-borrowed-sites",
+      "parent": "romanian-americas",
+      "country": "EC",
+      "name": "Former and occasional worship sites of the Romanian mission in Quito",
+      "status": "hold as address history and do not publish as separate bodies",
+      "reason": "The mission has served in the Resurrection Catholic Chapel, a southern Quito chapel, San Pedro de Chiche, and San Charbel while seeking a permanent church. The current body-owned contact page gives N1-88 in the historic center for Sunday services. Earlier and occasional borrowed sites are not separate Romanian missions.",
+      "sources": [
+        "https://iglesiaortodoxarumana.org/ecuador/contact/",
+        "https://www.mitropolia.us/index.php/en/1864-paschal-light-in-the-andes-and-the-caribbean-missionary-visit-of-vicar-fr-daniel-ene-to-ecuador-and-colombia",
+        "https://iglesiaortodoxarumana.org/ecuador/2025/03/19/la-iglesia-ortodoxa-rumana-santo-jerarca-jose-el-nuevo-de-partos-en-quito-obtiene-personalidad-juridica-visita-del-padre-vicario-daniel-ene-a-ecuador/"
+      ]
+    },
+    {
+      "candidate_id": "ec-ru-quito-dead-body-site",
+      "parent": "ru-argentina-and-south-america",
+      "country": "EC",
+      "name": "Former ecuadortroitsa.ec website for Holy Trinity Parish",
+      "status": "hold as stale contact metadata",
+      "reason": "The current Moscow diocesan roster still prints ecuadortroitsa.ec, but the domain did not resolve on the check date. The parish remains published from the current diocesan roster, while the dead site is not emitted as its body-owned website.",
+      "sources": [
+        "https://southamerica.cerkov.ru/xramy-eparxii/",
+        "https://www.ecuadortroitsa.ec/"
+      ]
+    },
+    {
+      "candidate_id": "ec-noncanonical-guayaquil-saint-romanus",
+      "country": "EC",
+      "name": "Saint Romanus the Melodist mission in Guayaquil",
+      "local": "Misión San Romano el Melodioso",
+      "status": "exclude unless a competent current canonical jurisdiction receives and confirms the body",
+      "reason": "A self-published mission page associates this body with a Ukrainian structure in Latin America. The competent Antiochian archdiocese explicitly states that the related Iglesia Ortodoxa del Ecuador and Ukrainian Orthodox Church in America institution is outside canonical Orthodox communion. No current canonical synodal or diocesan roster establishes this mission.",
+      "sources": [
+        "https://iglesiaortodoxaenecuadormision.blogspot.com/2021/10/nuestra-nueva-sede-misionera-en-chongon.html",
+        "https://iglesiaortodoxa.org.mx/informacion/2009/12/comunicado-episcopal/"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "scope": "Autonomous Metropolis of Ecuador and Latin America",
+      "result": "The body currently publishing at ortodoxa.net is not entered as a canonical Eastern Orthodox jurisdiction. The competent Antiochian archdiocese states that the Iglesia Ortodoxa del Ecuador and Ukrainian Orthodox Church in America institution is outside canonical communion and records the deposition of its founder from clerical ministry.",
+      "sources": [
+        "https://iglesiaortodoxa.org.mx/informacion/2009/12/comunicado-episcopal/",
+        "https://ortodoxa.net/administration/"
+      ]
+    },
+    {
+      "scope": "Coptic Orthodox church project in Manta",
+      "result": "The Saint Mary and Saint Mark Coptic Orthodox organization received legal personality in 2025 and a cornerstone was laid for a first church in Manta. The Coptic Orthodox Church belongs to the Oriental Orthodox family, not the Eastern Orthodox communion covered by this directory. The project is also a construction lead rather than a completed Eastern Orthodox worship body.",
+      "sources": [
+        "https://sis.gov.eg/es/centro-de-informacion/noticias-exclusivas/colocan-la-primera-piedra-de-la-primera-iglesia-copta-ortodoxa-en-ecuador/",
+        "https://vlex.ec/vid/acuerdos-mdg-sms-2025-1079863790"
+      ]
+    },
+    {
+      "scope": "Hellenic cultural association in Manta",
+      "result": "The Greek metropolis yearbook names the Asociación Comunidad Helénica del Ecuador in Manta as a cultural body. The current metropolis roster does not identify it as a church, chapel, mission, or other worship body, so it is not converted into a directory row.",
+      "sources": [
+        "https://igrejasaonicolau.org/wp-content/uploads/2023/03/Anuario-2023.pdf",
+        "https://ec-patr.org/entities/iera-mitropoli-mpoyenos-aires/"
+      ]
+    },
+    {
+      "scope": "Other Oriental Orthodox bodies",
+      "result": "Armenian Apostolic, Syriac Orthodox, Ethiopian Orthodox, Eritrean Orthodox, and Malankara Orthodox leads belong to the Oriental Orthodox family and remain outside this Eastern Orthodox directory. No such body is inferred from immigrant presence or a general religious registry.",
+      "sources": [
+        "https://www.armenianchurch.org/en/Dioceses/",
+        "https://syriacpatriarchate.org/"
+      ]
+    },
+    {
+      "scope": "Eastern Catholic bodies",
+      "result": "Byzantine and other Eastern Catholic communities are not Eastern Orthodox and are not converted into directory rows, even where they use an Eastern liturgy, share an ethnic tradition, or are described with similar terminology.",
+      "sources": [
+        "https://www.vatican.va/content/vatican/en.html"
+      ]
+    },
+    {
+      "scope": "Historical, proposed, closed, and cemetery-only leads",
+      "result": "No such lead is published without a current competent Church roster establishing an operating worship body. Historical references, a planned church, an isolated cemetery, or an old address cannot establish current parish status by itself.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-mpoyenos-aires/",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "scope": "Discovery directory jurisdiction labels",
+      "result": "Discovery listings are not treated as jurisdictional authority. One current Ecuador listing labels the Moscow Holy Trinity Parish as Serbian, while the current Moscow diocesan roster places it under the Diocese of Argentina and South America. Competent first-party rosters control publication and hierarchy.",
+      "sources": [
+        "https://orthodox-world.org/es/i/26978/ecuador/pichincha/quito/iglesia/holy-trinity-parish",
+        "https://southamerica.cerkov.ru/xramy-eparxii/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Greek Orthodox Metropolis of Buenos Aires",
+      "result": "The current official roster places Ecuador within the metropolis and names its current churches and clergy, but it names no operating Ecuador worship body. The Transfiguration and Saint Panteleimon discovery leads remain held. The roster names an Ecuador representative and a Chile, Peru, and Ecuador episcopal vicariate, neither of which is a worship body.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-mpoyenos-aires/"
+      ]
+    },
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Ukrainian Orthodox clergy and parishes in South America",
+      "result": "The current official South America roster names Ukrainian clergy and bodies in Brazil, Paraguay, and Argentina, but no Ecuador body. The self-described Ukrainian structure in Ecuador is not substituted for this canonical roster.",
+      "sources": [
+        "https://ec-patr.org/entities/orthodoksoi-oykranoi-stis-ipa/",
+        "https://iglesiaortodoxa.org.mx/informacion/2009/12/comunicado-episcopal/"
+      ]
+    },
+    {
+      "jurisdiction": "Antiochian Orthodox Archdiocese of Mexico, Venezuela, Central America, and the Caribbean",
+      "result": "The current official parish roster does not name an Ecuador body. An older episcopal statement specifically rejects the canonical status of the Iglesia Ortodoxa del Ecuador and Ukrainian Orthodox Church in America institution. No Antiochian row is published.",
+      "sources": [
+        "https://iglesiaortodoxa.org.mx/informacion/arquidiocesis/parroquias/",
+        "https://iglesiaortodoxa.org.mx/informacion/2009/12/comunicado-episcopal/"
+      ]
+    },
+    {
+      "jurisdiction": "Moscow Patriarchate, Diocese of Argentina and South America",
+      "result": "The current diocesan roster names Holy Trinity Parish in Quito, Archpriest Alexei Karpov, its exact address, one email, two phone numbers, and an obsolete website. The parish is published under the Moscow parent, with the dead site held rather than emitted.",
+      "sources": [
+        "https://southamerica.cerkov.ru/xramy-eparxii/"
+      ]
+    },
+    {
+      "jurisdiction": "Russian Orthodox Church Outside of Russia, Diocese of South America",
+      "result": "The current official worldwide directory was checked and does not name an Ecuador body. This is a bounded current roster result, not a general historical absence claim.",
+      "sources": [
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "jurisdiction": "Serbian Orthodox Diocese of Buenos Aires, South and Central America",
+      "result": "The current official diocesan directory names the Annunciation of the Mother of God Mission Parish in Guayaquil, Archimandrite Rafail Ceprnic, Presbyter Basilio Reynier Rodríguez González, its exact address, three emails, and two phones. A 2025 diocesan report confirms the current growing mission. One body is published, while Vilcabamba and the monastery wording remain held for separate confirmation and deduplication.",
+      "sources": [
+        "https://www.iglesiaortodoxaserbiasca.org/_files/ugd/e8757a_bcd3fd85dc81441196589a1b3065f8bd.pdf",
+        "https://www.iglesiaortodoxaserbiasca.org/_files/ugd/e8757a_9aa366197ded463990bffda753d9469e.pdf",
+        "https://www.iglesiaortodoxaserbiasca.org/diocesis"
+      ]
+    },
+    {
+      "jurisdiction": "Romanian Orthodox Metropolia of the Americas",
+      "result": "The current official parish directory and 2026 reporting establish the Saint Joseph the New of Partoș mission in Quito under the Romanian Metropolia. The body-owned contact page and official 2025 almanac supply the current public address, six institutional or clergy-linked emails, and eight public phones. One mission is published and earlier borrowed worship sites are not duplicated.",
+      "sources": [
+        "https://mitropolia.us/index.php/en/2068-romanian-orthodoxy-takes-root-in-latin-america-50-new-faithful-received-into-the-church-between-pascha-and-pentecost",
+        "https://iglesiaortodoxarumana.org/ecuador/contact/",
+        "https://www.mitropolia.us/pdf/2025.05.15-almanah.pdf"
+      ]
+    },
+    {
+      "jurisdiction": "Orthodox Church in America",
+      "result": "The current official parish directory was checked and does not name an Ecuador body. No OCA body is inferred from clergy visits, concelebrations, or broader Latin American work.",
+      "sources": [
+        "https://www.oca.org/parishes"
+      ]
+    },
+    {
+      "jurisdiction": "Patriarchates of Alexandria and Jerusalem",
+      "result": "Their current official territorial and institutional directories were checked and do not establish an Ecuador worship body. The Coptic project in Manta is Oriental Orthodox and is not assigned to the Greek Orthodox Patriarchate of Alexandria.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/?lang=en",
+        "https://en.jerusalem-patriarchate.info/",
+        "https://sis.gov.eg/es/centro-de-informacion/noticias-exclusivas/colocan-la-primera-piedra-de-la-primera-iglesia-copta-ortodoxa-en-ecuador/"
+      ]
+    },
+    {
+      "jurisdiction": "Bulgarian Orthodox Church and Macedonian Orthodox Church, Ohrid Archbishopric",
+      "result": "The current official diocesan structures were checked and do not name an Ecuador body or a South American structure with an Ecuador parish. No body is inferred from ethnic presence or general search results.",
+      "sources": [
+        "https://bg-patriarshia.bg/dioceses",
+        "https://www.m-p-c.org/?page_id=17"
+      ]
+    },
+    {
+      "jurisdiction": "Georgian Orthodox Church, Polish Orthodox Church, and Orthodox Church of the Czech Lands and Slovakia",
+      "result": "The current official church and diocesan directories reviewed do not name an Ecuador worship body. This records a bounded roster result and does not make a general historical absence claim.",
+      "sources": [
+        "https://patriarchate.ge/",
+        "https://www.orthodox.pl/administracja/",
+        "https://www.pravoslavnacirkev.cz/"
+      ]
+    },
+    {
+      "jurisdiction": "Orthodox Churches of Albania, Cyprus, and Greece",
+      "result": "The current official territorial structures reviewed do not establish an Ecuador worship body. Overseas Greek diaspora bodies in Ecuador would fall under the Ecumenical Patriarchate roster already audited, not under a domestic Church of Greece diocese.",
+      "sources": [
+        "https://orthodoxalbania.org/2020/en/",
+        "https://churchofcyprus.org.cy/",
+        "https://www.ecclesia.gr/greek/dioceses/dioceses.asp"
+      ]
+    },
+    {
+      "jurisdiction": "Orthodox Church of Ukraine and Ukrainian Orthodox Church foreign structures",
+      "result": "Current official foreign-structure reporting and competent canonical diaspora rosters did not establish an Ecuador worship body. The Saint Romanus mission and autonomous Ecuadorian body are not treated as canonical Ukrainian parishes without current synodal confirmation.",
+      "sources": [
+        "https://www.pomisna.info/",
+        "https://news.church.ua/2026/02/09/pro-sluzhinnya-zaxidnojevropejskogo-vikariatstva-ukrajinskoji-pravoslavnoji-cerkvi/",
+        "https://ec-patr.org/entities/orthodoksoi-oykranoi-stis-ipa/"
+      ]
+    }
+  ]
+}

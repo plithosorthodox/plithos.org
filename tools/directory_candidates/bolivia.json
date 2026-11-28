@@ -1,0 +1,230 @@
+{
+  "v": 1,
+  "country": "BO",
+  "checked": "2026-11-28",
+  "method": "Current competent patriarchal, diocesan, eparchial, parish, and monastery records were reconciled across canonical jurisdictions with a possible Bolivian remit. Search and map results were used only for discovery. A body is published only when a current competent Church source establishes its exact identity and jurisdiction. Administrative territory, pastoral travel, one-time services, historical references, cemetery-only places, cultural associations, proposed bodies, and unverified communities are not converted into worship-body rows.",
+  "published_summary": {
+    "ru-argentina-and-south-america": 1,
+    "worship_bodies": 1,
+    "contact_bodies": 1,
+    "email_bodies": 1,
+    "phone_bodies": 1,
+    "public_email_values": 1,
+    "public_phone_values": 2,
+    "body_owned_sites": 0,
+    "address_bodies": 1
+  },
+  "candidates": [
+    {
+      "candidate_id": "bo-sr-la-paz-holy-trinity-overlap",
+      "parent": "sr-buenos-aires",
+      "country": "BO",
+      "name": "Serbian roster claim for Holy Trinity Church in La Paz",
+      "status": "published once under the current Moscow diocesan placement and retained here as a stale third-party overlap",
+      "reason": "A discovery directory assigns the La Paz church to the Serbian eparchy. The current Moscow diocesan roster identifies the same address and contacts as its Holy Trinity church, while the current Serbian diocesan scope omits Bolivia. The one physical church is published under the current competent Moscow source and is not duplicated.",
+      "sources": [
+        "https://southamerica.cerkov.ru/xramy-eparxii/",
+        "https://www.iglesiaortodoxaserbiasca.org/diocesis",
+        "https://orthodox-world.org/es/i/26800/bolivia/la-paz/la-paz/iglesia/holy-trinity-church"
+      ]
+    },
+    {
+      "candidate_id": "bo-sr-santa-cruz-community",
+      "country": "BO",
+      "name": "Santa Cruz Orthodox Community Chapel",
+      "status": "hold until a current competent Church roster establishes a named operating worship body and exact parent",
+      "reason": "A discovery listing assigns this Santa Cruz chapel to the Serbian eparchy. The current Serbian diocesan scope omits Bolivia, and the current Moscow roster names only La Paz in Bolivia. The third-party listing does not establish a current operating body or exact canonical parent.",
+      "sources": [
+        "https://orthodox-world.org/es/i/28080/bolivia/santa-cruz/santa-cruz-de-la-sierra/capilla/santa-cruz-orthodox-community",
+        "https://southamerica.cerkov.ru/xramy-eparxii/",
+        "https://www.iglesiaortodoxaserbiasca.org/diocesis"
+      ]
+    },
+    {
+      "candidate_id": "bo-ru-santa-cruz-pastoral-services",
+      "parent": "ru-argentina-and-south-america",
+      "country": "BO",
+      "name": "Historical Moscow pastoral services in Santa Cruz de la Sierra",
+      "status": "hold as historical service activity unless a current competent roster constitutes a separate body",
+      "reason": "A 2017 Moscow diocesan report records a pastoral visit and services in Santa Cruz, but it does not name or constitute a separate church, parish, mission, or chapel. The current diocesan roster names only Holy Trinity Church in La Paz for Bolivia.",
+      "sources": [
+        "https://southamerica.cerkov.ru/2017/07/07/blagochinnyj-severo-zapadnogo-okruga-posetil-s-pastyrskim-vizitom-obshhinu-v-bolivii/",
+        "https://southamerica.cerkov.ru/xramy-eparxii/"
+      ]
+    },
+    {
+      "candidate_id": "bo-ro-la-paz-jardines-cristo-service",
+      "parent": "romanian-americas",
+      "country": "BO",
+      "name": "Romanian service at Jardines de Cristo Chapel in La Paz",
+      "status": "exclude as a historical one-time service in a borrowed chapel unless a current Romanian body is constituted",
+      "reason": "The Romanian Metropolia records a Te Deum and memorial service at Jardines de Cristo Chapel during a 2021 pastoral visit. The article calls it the first Romanian Orthodox visit to Bolivia and does not constitute the borrowed chapel as a Romanian parish, mission, or chapel. The current parish directory does not identify a Bolivian body.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/ro/1243-vizita-misionara-in-ecuador-peru-si-bolivia-11-19-noiembrie-2021-prima-vizita-a-unui-preot-ortodox-roman-in-ecuador-si-bolivia",
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "scope": "Coptic Orthodox Diocese of Bolivia",
+      "result": "The active Coptic diocese and its institutions belong to the Oriental Orthodox family and are outside this Eastern Orthodox directory. They are not converted into Byzantine Eastern Orthodox rows.",
+      "sources": [
+        "https://copticorthodox.church/en/dioceses/bolivia/",
+        "https://www.orthodoxbolivia.org/"
+      ]
+    },
+    {
+      "scope": "Russian Old Believer settlements and prayer communities",
+      "result": "An official Old Rite source records Old Believer communities in Bolivia, including communities of the priestless Chasovennye tradition. It does not establish a current body in communion with a parent in this Eastern Orthodox directory. Settlement, prayer-house, and ethnic-community references are therefore not converted into rows.",
+      "sources": [
+        "https://rpsc.ru/publications/abroad/emmigracia-staroverov/"
+      ]
+    },
+    {
+      "scope": "Eastern Catholic and Latin Catholic bodies",
+      "result": "Catholic bodies are not Eastern Orthodox and are not converted into rows even where a Byzantine tradition, Eastern identity, chapel name, or search result uses overlapping language.",
+      "sources": [
+        "https://www.vatican.va/content/vatican/en.html"
+      ]
+    },
+    {
+      "scope": "Cemetery-only, historical, proposed, closed, and independent bodies",
+      "result": "No lead in these categories is published without a current competent canonical synodal, diocesan, or parish source that establishes an operating Eastern Orthodox worship body and exact parent. This is an evidence threshold and does not infer the status of every independently named group.",
+      "sources": [
+        "https://ec-patr.org/en/ecumenical-patriarchate/directory/",
+        "https://directory.synod.com/listings/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Moscow Patriarchate, Diocese of Argentina and South America",
+      "result": "The current diocesan roster publishes one Bolivian body, Holy Trinity Church at the Russian Embassy in La Paz. The same roster supplies its exact address, two clergy-linked Ecuador phone routes, and one clergy-linked email. A higher-level Moscow source confirms episcopal worship there. That one body is published under the diocese.",
+      "sources": [
+        "https://southamerica.cerkov.ru/xramy-eparxii/",
+        "https://southamerica.cerkov.ru/protoierej-aleksej-karpov/",
+        "https://mospat.ru/en/news/89510/"
+      ]
+    },
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Greek Orthodox Metropolis of Buenos Aires",
+      "result": "The current patriarchal roster places Bolivia in the metropolis and names the metropolitan as its temporary archieratical vicar. Its current worship-body sections do not identify a Bolivian church, parish, mission, chapel, or monastery. Administrative territory is not converted into a worship-body row.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-mpoyenos-aires/"
+      ]
+    },
+    {
+      "jurisdiction": "Serbian Orthodox Eparchy of Buenos Aires, South and Central America",
+      "result": "The current diocesan scope lists the countries where it has parishes and missions and omits Bolivia. Its current 2025 directory likewise contains no Bolivia entry. Older third-party assignments for La Paz and Santa Cruz are held and are not treated as current competent roster evidence.",
+      "sources": [
+        "https://www.iglesiaortodoxaserbiasca.org/diocesis",
+        "https://www.iglesiaortodoxaserbiasca.org/_files/ugd/e8757a_bcd3fd85dc81441196589a1b3065f8bd.pdf"
+      ]
+    },
+    {
+      "jurisdiction": "Russian Orthodox Church Outside Russia, Diocese of South America",
+      "result": "The current official worldwide clergy and parish directory was checked and does not identify a Bolivian body. This is a bounded roster result and makes no general historical absence claim.",
+      "sources": [
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "jurisdiction": "Romanian Orthodox Metropolia of the Americas",
+      "result": "The current official parish directory does not identify a Bolivian body. A 2021 pastoral visit and service in a borrowed La Paz chapel are retained as historical service evidence and are not converted into a parish, mission, or chapel.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory",
+        "https://www.mitropolia.us/index.php/ro/1243-vizita-misionara-in-ecuador-peru-si-bolivia-11-19-noiembrie-2021-prima-vizita-a-unui-preot-ortodox-roman-in-ecuador-si-bolivia"
+      ]
+    },
+    {
+      "jurisdiction": "Patriarchate of Antioch and its South American archdioceses",
+      "result": "The current patriarchal index and the competent South American archdiocesan directories reviewed do not establish a Bolivian worship body. No row is inferred from regional proximity or Arabic Christian presence.",
+      "sources": [
+        "https://antiochpatriarchate.org/en/page/3011/",
+        "https://iglesiaortodoxa.ar/",
+        "https://www.chileortodoxo.cl/"
+      ]
+    },
+    {
+      "jurisdiction": "Orthodox Church in America",
+      "result": "The current official parish directory was checked and does not identify a Bolivian body. This is a bounded roster result and makes no country-level historical absence claim.",
+      "sources": [
+        "https://www.oca.org/parishes"
+      ]
+    },
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Ukrainian Orthodox Eparchy of South America",
+      "result": "The current official patriarchal roster was checked and does not identify a Bolivian worship body. No parish is inferred from diaspora presence or general regional responsibility.",
+      "sources": [
+        "https://ec-patr.org/entities/orthodoksoi-oykranoi-stis-ipa/"
+      ]
+    },
+    {
+      "jurisdiction": "Ukrainian Orthodox Church foreign structures and Orthodox Church of Ukraine",
+      "result": "Current official foreign-structure reporting and available competent directories reviewed did not establish a separate Bolivian body. No row is published without a current exact first-party citation.",
+      "sources": [
+        "https://church.ua/",
+        "https://www.pomisna.info/"
+      ]
+    },
+    {
+      "jurisdiction": "Bulgarian Orthodox Church and Macedonian Orthodox Church - Ohrid Archbishopric",
+      "result": "The current official diocesan and diaspora structures reviewed did not identify a Bolivian worship body. Search-discovered names are not published without a current competent citation.",
+      "sources": [
+        "https://bg-patriarshia.bg/dioceses",
+        "https://www.m-p-c.org/?page_id=17"
+      ]
+    },
+    {
+      "jurisdiction": "Georgian Orthodox Church",
+      "result": "The current official patriarchal structures reviewed did not establish a Bolivian worship body. No row is inferred from Georgian diaspora presence.",
+      "sources": [
+        "https://patriarchate.ge/"
+      ]
+    },
+    {
+      "jurisdiction": "Patriarchates of Alexandria and Jerusalem",
+      "result": "Their current territorial and institutional directories were checked and did not establish a Bolivian worship body. This is a bounded source result and makes no general historical absence claim.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/?lang=en",
+        "https://en.jerusalem-patriarchate.info/"
+      ]
+    },
+    {
+      "jurisdiction": "Orthodox Churches of Albania, Poland, and the Czech Lands and Slovakia",
+      "result": "The current official administrative directories reviewed did not identify a Bolivian worship body. No row is published without an exact current first-party jurisdictional citation.",
+      "sources": [
+        "https://orthodoxalbania.org/2020/en/",
+        "https://www.orthodox.pl/administracja/",
+        "https://www.pp-eparchie.cz/"
+      ]
+    },
+    {
+      "jurisdiction": "Orthodox Churches of Cyprus, Greece, and Finland",
+      "result": "The current official structures and parish directories reviewed did not identify a Bolivian worship body. This records a bounded source result for each named Church and makes no general historical absence claim.",
+      "sources": [
+        "https://churchofcyprus.org.cy/",
+        "https://www.ecclesia.gr/",
+        "https://ort.fi/en/parishes/"
+      ]
+    },
+    {
+      "jurisdiction": "Church of Japan, Church of Sinai, Estonian Apostolic Orthodox Church, and other canonical autonomous Churches",
+      "result": "No additional Bolivian row is published without an exact current first-party citation. The official structures reviewed did not establish a separate Bolivian body for any named autonomous Church.",
+      "sources": [
+        "https://www.orthodoxjapan.jp/",
+        "https://www.sinaimonastery.com/",
+        "https://www.eoc.ee/"
+      ]
+    },
+    {
+      "jurisdiction": "Other canonical Local Churches and diaspora structures",
+      "result": "No additional Bolivian row is published without an exact current competent first-party citation. This records the publication threshold for any canonical jurisdiction not separately listed and does not assert a universal country-level absence.",
+      "sources": [
+        "https://ec-patr.org/en/ecumenical-patriarchate/directory/",
+        "https://directory.synod.com/listings/"
+      ]
+    }
+  ]
+}

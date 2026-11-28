@@ -1357,6 +1357,27 @@ from directory_colombia import (
 NAMES.update(_COLOMBIA_NAMES)
 del _COLOMBIA_NAMES
 
+from directory_bolivia import (
+    ENGLISH_NAMES as _BOLIVIA_NAMES,
+    ENGLISH_SEATS as _BOLIVIA_SEATS,
+)
+NAMES.update(_BOLIVIA_NAMES)
+del _BOLIVIA_NAMES
+
+from directory_ecuador import (
+    ENGLISH_NAMES as _ECUADOR_NAMES,
+    ENGLISH_SEATS as _ECUADOR_SEATS,
+)
+NAMES.update(_ECUADOR_NAMES)
+del _ECUADOR_NAMES
+
+from directory_peru import (
+    ENGLISH_NAMES as _PERU_NAMES,
+    ENGLISH_SEATS as _PERU_SEATS,
+)
+NAMES.update(_PERU_NAMES)
+del _PERU_NAMES
+
 from directory_zakynthos_country import (
     ENGLISH_NAMES as _ZAKYNTHOS_COUNTRY_NAMES,
     ENGLISH_SEATS as _ZAKYNTHOS_COUNTRY_SEATS,
@@ -2996,6 +3017,12 @@ SEATS.update(_CHILE_SEATS)
 del _CHILE_SEATS
 SEATS.update(_COLOMBIA_SEATS)
 del _COLOMBIA_SEATS
+SEATS.update(_BOLIVIA_SEATS)
+del _BOLIVIA_SEATS
+SEATS.update(_ECUADOR_SEATS)
+del _ECUADOR_SEATS
+SEATS.update(_PERU_SEATS)
+del _PERU_SEATS
 SEATS.update(_ZAKYNTHOS_COUNTRY_SEATS)
 del _ZAKYNTHOS_COUNTRY_SEATS
 SEATS.update(_TRIKKI_COUNTRY_SEATS)
