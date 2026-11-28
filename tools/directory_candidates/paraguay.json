@@ -1,0 +1,200 @@
+{
+  "v": 1,
+  "country": "PY",
+  "checked": "2026-11-28",
+  "method": "Current competent Church rosters were reconciled across every canonical jurisdiction found with a documented or plausible Paraguay remit. Search and map results were used only to discover first-party sources and possible bodies for later verification.",
+  "published_summary": {
+    "ep-ukrainian-south-america": 8,
+    "ru-south-america-rocor": 2,
+    "worship_bodies": 10,
+    "contact_bodies": 9,
+    "email_bodies": 9,
+    "phone_bodies": 9,
+    "public_email_values": 9,
+    "public_phone_values": 10,
+    "body_owned_sites": 0,
+    "address_bodies": 5
+  },
+  "candidates": [
+    {
+      "candidate_id": "py-epukr-coronel-bogado-community",
+      "country": "PY",
+      "name": "Ukrainian Orthodox community in Coronel Bogado",
+      "status": "hold until the current eparchy confirms a worship body",
+      "reason": "A 2015 Ukrainian Orthodox calendar listed a community in Coronel Bogado, but the current Ecumenical Patriarchate roster does not name it. No current parish row is inferred from the old entry.",
+      "sources": [
+        "https://uocofusa.org/files/PDF%20files_news/2015/2015-Orthodox-Daily-Calendar.pdf",
+        "https://ec-patr.org/entities/orthodoksoi-oykranoi-stis-ipa/"
+      ]
+    },
+    {
+      "candidate_id": "py-ocu-former-kyiv-patriarchate-body",
+      "country": "PY",
+      "name": "Reported former Kyiv Patriarchate body in Encarnación",
+      "status": "hold until the Orthodox Church of Ukraine identifies a current canonical body",
+      "reason": "Secondary material refers to a Paraguay body under the former Kyiv Patriarchate without a stable current identity and may overlap the Saint George cathedral still named by the Ecumenical Patriarchate roster. The OCU states that the former Kyiv Patriarchate ceased separate existence in 2018 and rejects later self-proclaimed structures using that name. No current OCU source identifies a Paraguay parish.",
+      "sources": [
+        "https://www.pomisna.info/en/news/povidomlennya-vid-sekretariatu-svyashhennogo-synodu-pravoslavnoyi-tserkvy-ukrayiny/",
+        "https://www.elterritorio.com.ar/noticias/2022/04/10/743834-siete-iglesias-ortodoxas-para-recorrer-y-admirar-en-semana-santa",
+        "https://ec-patr.org/entities/orthodoksoi-oykranoi-stis-ipa/"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "scope": "Holy Orthodox Church in North America mission in Itauguá",
+      "result": "The Resurrection mission identifies itself as a HOCNA body. It is not published as a parish of a canonical Eastern Orthodox jurisdiction in communion with the Churches covered by this directory.",
+      "sources": [
+        "https://www.iglesiaortodoxa.org.py/index.php",
+        "https://www.assemblyofbishops.org/directories/jurisdictions"
+      ]
+    },
+    {
+      "scope": "Directories of groups using historical ROCOR names outside the canonical Synod directory",
+      "result": "Their duplicated Paraguay entries are not treated as separate canonical bodies and their clergy contacts are not attached to the canonical ROCOR rows. The current canonical Synod listings control the published identities and contacts.",
+      "sources": [
+        "https://church-abroad.com/prihody/",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "scope": "Hellenic and Ukrainian cultural associations",
+      "result": "A cultural association is not converted into a church, chapel, monastery, or mission without a current competent Church roster establishing a worship body.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-mpoyenos-aires/",
+        "https://ec-patr.org/entities/orthodoksoi-oykranoi-stis-ipa/"
+      ]
+    },
+    {
+      "scope": "Visiting clergy and occasional services",
+      "result": "A service by clergy from another canonical jurisdiction does not create a second parish identity or transfer the host church. The 2026 Serbian service in Asunción confirms the Russian church remains active but does not establish a Serbian parish.",
+      "sources": [
+        "https://www.iglesiaortodoxaserbiasca.org/single-post/98-a%C3%B1os-de-historia-y-fe-celebraci%C3%B3n-en-la-iglesia-rusa-en-asuncion-paraguay",
+        "https://directory.synod.com/listing/234/iglesia-ortodoxa-rusa-de-la-virgen-del-amraro/"
+      ]
+    },
+    {
+      "scope": "Oriental Orthodox and Eastern Catholic bodies",
+      "result": "These bodies are outside the canonical Eastern Orthodox directory scope and are not inferred from immigrant presence or similar terminology.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/jurisdictions"
+      ]
+    },
+    {
+      "scope": "Map-only, search-only, historical, closed, and unnamed leads",
+      "result": "No row is published without a current competent Church source establishing its exact identity, parentage, and current operation.",
+      "sources": [
+        "https://directory.synod.com/listings/",
+        "https://ec-patr.org/entities/orthodoksoi-oykranoi-stis-ipa/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Ukrainian Orthodox Eparchy of South America",
+      "result": "8 current Paraguay worship bodies published: 6 parishes, 1 cathedral, and 1 monastery",
+      "sources": [
+        "https://ec-patr.org/entities/orthodoksoi-oykranoi-stis-ipa/",
+        "https://eparquia.wordpress.com/diretorio/paraguay/"
+      ]
+    },
+    {
+      "jurisdiction": "Russian Orthodox Church Outside of Russia, Diocese of South America",
+      "result": "2 current Paraguay churches published in Asunción and Encarnación",
+      "sources": [
+        "https://directory.synod.com/listing/234/iglesia-ortodoxa-rusa-de-la-virgen-del-amraro/",
+        "https://directory.synod.com/listing/235/iglesia-ortodoxa-rusa-de-san-nicolas/",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Greek Orthodox Metropolis of Buenos Aires",
+      "result": "The current roster covers Paraguay but names no separate Greek worship body there. Its Paraguay Hellenic community is not converted into a church row.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-mpoyenos-aires/"
+      ]
+    },
+    {
+      "jurisdiction": "Serbian Orthodox Eparchy of Buenos Aires, South and Central America",
+      "result": "The current diocesan roster names no Paraguay parish. Its 2026 liturgy at the ROCOR Asunción church is recorded as a visit, not a Serbian body.",
+      "sources": [
+        "https://www.iglesiaortodoxaserbiasca.org/diocesis",
+        "https://www.iglesiaortodoxaserbiasca.org/_files/ugd/e8757a_bcd3fd85dc81441196589a1b3065f8bd.pdf",
+        "https://www.iglesiaortodoxaserbiasca.org/single-post/98-a%C3%B1os-de-historia-y-fe-celebraci%C3%B3n-en-la-iglesia-rusa-en-asuncion-paraguay"
+      ]
+    },
+    {
+      "jurisdiction": "Moscow Patriarchate, Diocese of Argentina and South America",
+      "result": "The current diocesan roster names no direct Moscow parish in Paraguay. The canonical ROCOR Asunción church remains under its own current parent.",
+      "sources": [
+        "https://southamerica.cerkov.ru/xramy-eparxii/",
+        "https://directory.synod.com/listing/234/iglesia-ortodoxa-rusa-de-la-virgen-del-amraro/"
+      ]
+    },
+    {
+      "jurisdiction": "Patriarchate of Antioch, Archdiocese of Buenos Aires and All Argentina",
+      "result": "The current official parish roster names no Paraguay worship body. Historical territorial ministry is not treated as current parish status.",
+      "sources": [
+        "https://iglesiaortodoxa.ar/parroquias",
+        "https://iglesiaortodoxa.ar/arquidiocesis/historia"
+      ]
+    },
+    {
+      "jurisdiction": "Romanian Orthodox Metropolia of the Americas",
+      "result": "The current official parish directory names no Paraguay worship body.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory"
+      ]
+    },
+    {
+      "jurisdiction": "Orthodox Church in America",
+      "result": "The current official parish directory names no Paraguay worship body.",
+      "sources": [
+        "https://www.oca.org/parishes"
+      ]
+    },
+    {
+      "jurisdiction": "Orthodox Church of Ukraine and Ukrainian Orthodox Church foreign structures",
+      "result": "No separate current Paraguay body is published beyond the canonical Ecumenical Patriarchate Ukrainian eparchy roster. An unidentified former Kyiv Patriarchate lead remains held.",
+      "sources": [
+        "https://www.pomisna.info/en/",
+        "https://www.pomisna.info/en/news/povidomlennya-vid-sekretariatu-svyashhennogo-synodu-pravoslavnoyi-tserkvy-ukrayiny/",
+        "https://ec-patr.org/entities/orthodoksoi-oykranoi-stis-ipa/"
+      ]
+    },
+    {
+      "jurisdiction": "Bulgarian, Georgian, and Macedonian Orthodox Churches",
+      "result": "The current official diocesan structures reviewed name no Paraguay worship body.",
+      "sources": [
+        "https://bg-patriarshia.bg/dioceses",
+        "https://patriarchate.ge/",
+        "https://www.m-p-c.org/?page_id=17"
+      ]
+    },
+    {
+      "jurisdiction": "Patriarchates of Alexandria and Jerusalem",
+      "result": "Their current official structures reviewed do not establish a Paraguay worship body.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/?lang=en",
+        "https://en.jerusalem-patriarchate.info/"
+      ]
+    },
+    {
+      "jurisdiction": "Churches of Albania, Cyprus, and Greece",
+      "result": "The current official territorial structures reviewed do not establish a direct Paraguay worship body.",
+      "sources": [
+        "https://orthodoxalbania.org/2020/en/",
+        "https://churchofcyprus.org.cy/stoixia_epikoin_ierarxon",
+        "https://www.ecclesia.gr/greek/dioceses/dioceses.asp"
+      ]
+    },
+    {
+      "jurisdiction": "Churches of Poland and the Czech Lands and Slovakia",
+      "result": "The current official territorial structures reviewed do not establish a direct Paraguay worship body.",
+      "sources": [
+        "https://www.orthodox.pl/administracja/",
+        "https://www.pravoslavnacirkev.cz/"
+      ]
+    }
+  ]
+}

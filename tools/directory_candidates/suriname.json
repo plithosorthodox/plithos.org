@@ -1,0 +1,70 @@
+{
+  "v": 1,
+  "country": "SR",
+  "checked": "2026-11-28",
+  "method": "Current competent patriarchal, diocesan, parish, and regional records were checked across canonical jurisdictions with a possible Surinamese remit. Search and map results were used only for discovery. Administrative territory, diaspora presence, pastoral travel, one-time services, historical references, and unverified communities are not converted into worship-body rows.",
+  "published_summary": {
+    "worship_bodies": 0
+  },
+  "candidates": [],
+  "exclusions": [
+    {
+      "scope": "Saronkerk search-result misclassification",
+      "result": "A travel-directory result labels the Saronkerk Orthodox while its own description identifies it as a Dutch Reformed Protestant church. It is not converted into an Eastern Orthodox row.",
+      "sources": [
+        "https://www.adequatetravel.com/placeguide/Suriname/saronkerk-in-suriname-history-facts-services"
+      ]
+    },
+    {
+      "scope": "Catholic, Protestant, Oriental Orthodox, historical, proposed, and independent bodies",
+      "result": "No lead in these categories is converted into an Eastern Orthodox row without a current competent canonical source that establishes an operating worship body and exact parent.",
+      "sources": [
+        "https://ec-patr.org/en/ecumenical-patriarchate/directory/",
+        "https://directory.synod.com/listings/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Greek Orthodox Metropolis of Buenos Aires",
+      "result": "The current patriarchal record places Suriname within the metropolis but its worship-body roster does not identify a church, parish, mission, chapel, or monastery in Suriname. Administrative territory is not converted into a worship-body row.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-mpoyenos-aires/"
+      ]
+    },
+    {
+      "jurisdiction": "Moscow Patriarchate and Russian Orthodox Church Outside Russia",
+      "result": "The current Moscow South American roster and the current ROCOR worldwide directory reviewed do not identify a Surinamese worship body. This is a bounded roster result and makes no universal historical absence claim.",
+      "sources": [
+        "https://southamerica.cerkov.ru/xramy-eparxii/",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "jurisdiction": "Patriarchate of Antioch, Serbian Orthodox Church, and Romanian Orthodox Church",
+      "result": "The current competent South American and diaspora directories reviewed do not establish a Surinamese worship body. No row is inferred from regional remit, ethnicity, or proximity to another country.",
+      "sources": [
+        "https://iglesiaortodoxa.ar/parroquias",
+        "https://www.iglesiaortodoxaserbiasca.org/diocesis",
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory/399-parish-directory"
+      ]
+    },
+    {
+      "jurisdiction": "Orthodox Church in America and Ukrainian Orthodox structures",
+      "result": "The current OCA parish directory and current official Ukrainian South American structures reviewed do not identify a Surinamese worship body.",
+      "sources": [
+        "https://www.oca.org/parishes",
+        "https://ec-patr.org/entities/orthodoksoi-oykranoi-stis-ipa/",
+        "https://www.pomisna.info/"
+      ]
+    },
+    {
+      "jurisdiction": "Other canonical Local Churches and diaspora structures",
+      "result": "Current official structures reviewed for the Alexandrian, Jerusalem, Bulgarian, Georgian, Macedonian, Albanian, Polish, Czech and Slovak, Cypriot, Greek, Finnish, Japanese, Sinaitic, and Estonian Churches did not establish a separate Surinamese worship body. No row is published without an exact current competent first-party citation.",
+      "sources": [
+        "https://ec-patr.org/en/ecumenical-patriarchate/directory/",
+        "https://directory.synod.com/listings/"
+      ]
+    }
+  ]
+}

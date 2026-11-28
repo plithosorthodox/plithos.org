@@ -25,7 +25,8 @@ CANDIDATE_LEDGER = (
     "united_states_north_carolina.json"
 )
 CHECKED = "2026-11-28"
-EXPECTED_TOTAL = 41
+EXPECTED_TOTAL = 42
+EXTERNAL_PARENTS = {"ep-slavic-vicariate"}
 EXPECTED_COUNTS = {
     "oca-south": 8,
     "oca-romanian": 2,
@@ -37,9 +38,10 @@ EXPECTED_COUNTS = {
     "serbian-eastern": 2,
     "uoc-usa": 2,
     "mp-parishes-usa": 1,
+    "ep-slavic-vicariate": 1,
 }
 EXPECTED_RANK_COUNTS = {
-    "Church": 28,
+    "Church": 29,
     "Cathedral": 1,
     "Mission": 8,
     "Chapel": 2,
@@ -78,6 +80,10 @@ ALBANIAN_ROSTER = "https://albanianarchdiocese.org/parishes"
 VICARIATE_ROSTER = (
     "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/"
     "vicariate-for-the-palestinian-jordanian-orthodox-christian-communities"
+)
+SLAVIC_XENIA = (
+    "https://slavonic.org/en/church-of-st-xenia-of-saint-petersburg-in-"
+    "raleigh-north-carolina/"
 )
 
 
@@ -457,6 +463,15 @@ ROWS = [
         [MOSCOW_ROSTER,
          "https://mospatusa.com/parishdirectory.html?type=details&id=38"],
         phones=["910-259-4581"]),
+
+    # GOARCH Vicariate for Slavic Tradition
+    make_row(
+        "us-nc-slavic-raleigh-saint-xenia", "ep-slavic-vicariate", "Church",
+        "Church of St. Xenia of Saint Petersburg",
+        "St. Xenia of Saint Petersburg", "Raleigh",
+        "3405 N New Hope Rd, Raleigh, NC 27604",
+        [SLAVIC_XENIA], emails=["Vasim1994@yahoo.com"],
+        phones=["727-858-9794"]),
 ]
 
 
@@ -486,6 +501,8 @@ LIVE_EXPECTATIONS = {
     GEORGIAN_ROSTER: ["Georgian Orthodox Diocese of North America"],
     OCU_ROSTER: ["Parishes"],
     ALBANIAN_ROSTER: ["Parishes"],
+    SLAVIC_XENIA: ["Church of St. Xenia of Saint Petersburg",
+                   "Vasim1994@yahoo.com"],
 }
 
 
@@ -575,7 +592,7 @@ def check_ledger():
             "dated_listings": 27,
             "current_matches": 27,
             "held_stale_or_unconfirmed": 0,
-            "current_bodies_omitted": 14,
+            "current_bodies_omitted": 15,
     }:
         raise ValueError("North Carolina Assembly comparison is stale")
     totals = {
@@ -591,6 +608,7 @@ def check_ledger():
         "oca-south", "oca-romanian", "oca", "ep-new-jersey",
         "antiochian-na", "ru-eastern-america-rocor", "acrod",
         "serbian-eastern", "uoc-usa", "mp-parishes-usa",
+        "ep-slavic-vicariate",
         "romanian-americas", "bulgarian-usa", "ge-north-america",
         "mk-america-canada", "ukraine-ocu", "albanian-americas",
         "ep-palestinian-jordanian-vicariate",
@@ -621,7 +639,7 @@ def build():
     public = json.loads(DIRECTORY_INDEX.read_text(encoding="utf-8"))
     public_rows = public.get("rows") or []
     public_ids = {row.get("id") for row in public_rows}
-    missing_parents = set(EXPECTED_COUNTS) - public_ids
+    missing_parents = set(EXPECTED_COUNTS) - public_ids - EXTERNAL_PARENTS
     if missing_parents:
         raise ValueError("unknown parent ids: %s" %
                          ", ".join(sorted(missing_parents)))
@@ -737,7 +755,7 @@ def main():
         )
         print(
             "North Carolina Assembly reconciliation: 27 dated, 27 current, "
-            "0 held, 14 current omissions"
+            "0 held, 15 current omissions"
         )
         if args.check_live:
             print("North Carolina live checks passed: %d source pages" %

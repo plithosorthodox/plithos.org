@@ -1,0 +1,565 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "FL",
+  "checked": "2026-11-28",
+  "scope": "Current canonical Orthodox worship bodies in Florida",
+  "published_summary": {
+    "oca-romanian": 6,
+    "oca-south": 21,
+    "ep-atlanta": 36,
+    "antiochian-na": 17,
+    "ru-eastern-america-rocor": 15,
+    "acrod": 2,
+    "serbian-eastern": 7,
+    "uoc-usa": 2,
+    "mp-parishes-usa": 2,
+    "romanian-americas": 2,
+    "bulgarian-usa": 2,
+    "mk-america-canada": 2,
+    "ukraine-ocu": 2,
+    "ep-slavic-vicariate": 3,
+    "ep-mon-st-irene": 1,
+    "worship_bodies": 120
+  },
+  "type_summary": {
+    "Church": 83,
+    "Mission": 19,
+    "Cathedral": 8,
+    "Monastery": 3,
+    "Chapel": 2,
+    "Parish": 2,
+    "Shrine": 1,
+    "Skete": 1,
+    "Dependency": 1
+  },
+  "contact_summary": {
+    "with_body_site": 86,
+    "with_email": 59,
+    "with_phone": 109,
+    "with_any_contact": 116
+  },
+  "held_summary": {
+    "held_bodies": 9,
+    "dated_assembly_held": 7,
+    "official_wrong_state": 1,
+    "search_only_unverified": 1
+  },
+  "assembly_comparison": {
+    "dated_listings": 75,
+    "current_matches": 68,
+    "held_stale_or_unconfirmed": 7,
+    "current_bodies_omitted": 52
+  },
+  "assembly_by_jurisdiction": [
+    {
+      "parent": "ep-atlanta",
+      "dated_listings": 22,
+      "current_matches": 22,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 14
+    },
+    {
+      "parent": "oca",
+      "dated_listings": 16,
+      "current_matches": 16,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 11
+    },
+    {
+      "parent": "antiochian-na",
+      "dated_listings": 14,
+      "current_matches": 14,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 3
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "dated_listings": 11,
+      "current_matches": 5,
+      "held_stale_or_unconfirmed": 6,
+      "current_bodies_omitted": 10
+    },
+    {
+      "parent": "acrod",
+      "dated_listings": 3,
+      "current_matches": 2,
+      "held_stale_or_unconfirmed": 1,
+      "current_bodies_omitted": 0
+    },
+    {
+      "parent": "serbian-eastern",
+      "dated_listings": 6,
+      "current_matches": 6,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 1
+    },
+    {
+      "parent": "uoc-usa",
+      "dated_listings": 1,
+      "current_matches": 1,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 1
+    },
+    {
+      "parent": "bulgarian-usa",
+      "dated_listings": 1,
+      "current_matches": 1,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 1
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "dated_listings": 1,
+      "current_matches": 1,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 1
+    },
+    {
+      "parent": "romanian-americas",
+      "dated_listings": 0,
+      "current_matches": 0,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 2
+    },
+    {
+      "parent": "mk-america-canada",
+      "dated_listings": 0,
+      "current_matches": 0,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 2
+    },
+    {
+      "parent": "ukraine-ocu",
+      "dated_listings": 0,
+      "current_matches": 0,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 2
+    },
+    {
+      "parent": "ep-slavic-vicariate",
+      "dated_listings": 0,
+      "current_matches": 0,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 3
+    },
+    {
+      "parent": "ep-mon-st-irene",
+      "dated_listings": 0,
+      "current_matches": 0,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 1
+    }
+  ],
+  "integration_parent_definitions": [
+    {
+      "id": "ep-slavic-vicariate",
+      "parent": "constantinople",
+      "kind": "diocese",
+      "rank": "Archiepiscopal Vicariate",
+      "name": "Vicariate for the Orthodox Christian Communities of Slavic Tradition",
+      "seat": "Dania Beach, Florida",
+      "address": "113 S Federal Hwy, Dania Beach, FL 33004",
+      "site": "https://slavonic.org/en/",
+      "email": "saintmatrona@gmail.com",
+      "phone": "305-965-6037",
+      "current_children": [
+        {
+          "id": "us-fl-slavic-dania-beach-saint-matrona",
+          "name": "Cathedral of St. Matrona of Moscow in Miami",
+          "seat": "Dania Beach, Florida"
+        },
+        {
+          "id": "us-fl-slavic-north-fort-myers-saint-nicholas",
+          "name": "St. Nicholas the Wonderworker Monastery",
+          "seat": "North Fort Myers, Florida"
+        },
+        {
+          "id": "us-fl-slavic-jacksonville-saint-john-shanghai",
+          "name": "Church of Saint John of Shanghai and San Francisco",
+          "seat": "Jacksonville, Florida"
+        },
+        {
+          "id": "us-nc-slavic-raleigh-saint-xenia",
+          "name": "Church of St. Xenia of Saint Petersburg",
+          "seat": "Raleigh, North Carolina"
+        }
+      ],
+      "sources": [
+        "https://www.goarch.org/-/vicariate-slavic-tradition",
+        "https://slavonic.org/en/"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-south",
+      "current_count": 21,
+      "result": "All twenty-one current Diocese of the South bodies are published from the OCA Florida roster.",
+      "sources": ["https://www.oca.org/parishes/state/FL"]
+    },
+    {
+      "parent": "oca-romanian",
+      "current_count": 6,
+      "result": "All six current Romanian Episcopate bodies are published from the OCA Florida roster.",
+      "sources": ["https://www.oca.org/parishes/state/FL"]
+    },
+    {
+      "parent": "ep-atlanta",
+      "current_count": 36,
+      "result": "The current GOARCH state roster establishes thirty-four parishes and missions, and the current monastic roster establishes two Florida monasteries. All thirty-six are published.",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=12",
+        "https://www.goarch.org/-/holy-convent-of-the-annunciation"
+      ]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 17,
+      "result": "All seventeen current DOMSE Florida bodies are published from the competent diocesan roster.",
+      "sources": ["https://domse.org/domse-parishes/"]
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "current_count": 15,
+      "result": "All fifteen current Eastern American Diocese Florida bodies are published. Six dated Assembly bodies absent from the current diocesan roster remain held.",
+      "sources": [
+        "https://eadiocese.org/churches?ds_state=FL",
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=12"
+      ]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 2,
+      "result": "Both current ACROD Florida bodies are published. The dated Presentation church in Hollywood is absent from the current roster and held.",
+      "sources": ["https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=FL&deanery=&searchType=parish"]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 7,
+      "result": "All seven current Serbian Eastern American Diocese Florida bodies are published.",
+      "sources": ["https://www.easterndiocese.org/parishlistings"]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 2,
+      "result": "Both current UOCUSA Florida parishes are published.",
+      "sources": ["https://uocofusa.org/directories_parishes"]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 2,
+      "result": "Both current Patriarchal Parishes Florida churches are published.",
+      "sources": ["https://mospatusa.com/parishdirectory.html"]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 2,
+      "result": "Both current Romanian Orthodox Metropolia of the Americas Florida bodies are published.",
+      "sources": ["https://www.mitropolia.us/index.php/en/structure/parish-directory"]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 2,
+      "result": "The current Bulgarian diocesan roster establishes St. George in Altamonte Springs and St. Petka in St. Petersburg. The roster's separate Los Angeles, FL line has a California address and is held as a wrong-state listing.",
+      "sources": ["https://www.bulgariandiocese.org/parishdirectory"]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 2,
+      "result": "The current Macedonian American and Canadian diocesan list establishes St. Dimitrija in Palm Beach Gardens and St. Jovan Krstitel in New Port Richey. Both are published.",
+      "sources": [
+        "https://www.m-p-c.org/?page_id=164",
+        "https://stmarysterlingheights.com/diocese-directory/"
+      ]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 2,
+      "result": "The current Orthodox Church of Ukraine diaspora roster establishes the Cooper City and North Port churches. Both are published under the existing OCU parent.",
+      "sources": ["https://uockp.net/parishes"]
+    },
+    {
+      "parent": "ep-slavic-vicariate",
+      "current_count": 3,
+      "result": "The current GOARCH Slavic Vicariate roster establishes three Florida bodies in Dania Beach, North Fort Myers, and Jacksonville. They are published under the separately defined current vicariate parent.",
+      "sources": [
+        "https://www.goarch.org/-/vicariate-slavic-tradition",
+        "https://slavonic.org/en/category/parishes/"
+      ]
+    },
+    {
+      "parent": "ep-mon-st-irene",
+      "current_count": 1,
+      "result": "Holy Ascension in Clearwater is published as the current Florida dependency of the already published St. Irene Chrysovalantou monastery parent.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-patriarchiki-kai-stayropigiaki-moni-tis-osias-eirinis/",
+        "https://holyascensionchurch.weebly.com/"
+      ]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "result": "The current Georgian North American parish list names no Florida body.",
+      "sources": ["https://www.eklesia.us/georgian-orthodox-churches/"]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "result": "The current Albanian Orthodox Diocese of the Americas directory names no Florida body.",
+      "sources": ["https://albanianarchdiocese.org/parishes"]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 0,
+      "result": "The current GOARCH Florida roster and Vicariate description name no separate Palestinian or Jordanian Vicariate body in Florida.",
+      "sources": [
+        "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities",
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=12"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "us-fl-rocor-daytona-saint-andrew",
+      "name": "St. Andrew the First-Called Mission",
+      "status": "dated Assembly body absent from current competent roster",
+      "exact_exclusion_reason": "The dated Assembly listing remains discoverable in Daytona Beach, but the current Eastern American Diocese Florida roster does not name this body. It is held until the competent jurisdiction confirms current status.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=12",
+        "https://eadiocese.org/churches?ds_state=FL"
+      ]
+    },
+    {
+      "candidate_id": "us-fl-rocor-palm-coast-new-tikhvin-skete",
+      "name": "New Tikhvin Skete of the Holy Mother of God",
+      "status": "dated Assembly body with current-looking site but absent from current competent roster",
+      "exact_exclusion_reason": "The skete has a current-looking body site and a dated Assembly entry, but it is absent from the current Eastern American Diocese parish and monastery rosters. A body site alone does not establish current competent jurisdiction.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=12",
+        "https://eadiocese.org/churches?ds_state=FL",
+        "https://newtikhvinsketeoftheholymotherofgod.org/"
+      ]
+    },
+    {
+      "candidate_id": "us-fl-rocor-sunrise-nicholas-gennaro",
+      "name": "St. Nicholas and San Gennaro Mission",
+      "status": "dated Assembly body absent from current competent roster",
+      "exact_exclusion_reason": "The dated Sunrise listing is absent from the current Eastern American Diocese Florida roster and is held until jurisdictional confirmation.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=12",
+        "https://eadiocese.org/churches?ds_state=FL"
+      ]
+    },
+    {
+      "candidate_id": "us-fl-rocor-lantana-saint-panteleimon",
+      "name": "St. Panteleimon Russian Orthodox Church",
+      "status": "dated Assembly body absent from current competent roster",
+      "exact_exclusion_reason": "The dated Lantana listing is absent from the current Eastern American Diocese Florida roster. It is distinct from the current Coconut Creek skete and is held rather than merged or inferred.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=12",
+        "https://eadiocese.org/churches?ds_state=FL"
+      ]
+    },
+    {
+      "candidate_id": "us-fl-rocor-riverview-ascension-monastery",
+      "name": "Ascension Stavropegial Orthodox Monastery",
+      "status": "dated Assembly body absent from current competent rosters",
+      "exact_exclusion_reason": "The dated Riverview listing is absent from the current Eastern American Diocese parish and monastery rosters. It is held pending current competent confirmation.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=12",
+        "https://eadiocese.org/churches?ds_state=FL"
+      ]
+    },
+    {
+      "candidate_id": "us-fl-rocor-kissimmee-holy-protection-isidore",
+      "name": "Holy Protection of the Theotokos and St. Isidore of Sevilla Mission",
+      "status": "dated Assembly body absent from current roster with inactive state entity",
+      "exact_exclusion_reason": "The dated Kissimmee listing is absent from the current Eastern American Diocese roster, and the associated Florida corporation has been inactive since 2018. It is held as closed or unverified.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=12",
+        "https://eadiocese.org/churches?ds_state=FL",
+        "https://search.sunbiz.org/Inquiry/CorporationSearch/ByName"
+      ]
+    },
+    {
+      "candidate_id": "us-fl-acrod-hollywood-presentation",
+      "name": "Presentation of Our Lord in the Temple Church",
+      "status": "dated Assembly body absent from current competent roster",
+      "exact_exclusion_reason": "The dated Hollywood listing is absent from the current ACROD Florida roster and is held pending competent confirmation.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=12",
+        "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=FL&deanery=&searchType=parish"
+      ]
+    },
+    {
+      "candidate_id": "us-fl-bulgarian-los-angeles-saint-george",
+      "name": "St. George Orthodox Church",
+      "status": "official roster line held as wrong state",
+      "exact_exclusion_reason": "The Bulgarian diocesan roster labels this body Los Angeles, FL, but the printed address and coordinates are in Los Angeles, California. It is not published as a Florida body.",
+      "sources": ["https://www.bulgariandiocese.org/parishdirectory"]
+    },
+    {
+      "candidate_id": "us-fl-unverified-north-miami-beach-iviron",
+      "name": "Iviron Orthodox Church",
+      "status": "search-only body without competent jurisdiction confirmation",
+      "exact_exclusion_reason": "Third-party directory results identify a North Miami Beach body, but no current competent canonical roster located in this audit establishes its jurisdiction or current status. It remains held for future verification.",
+      "sources": ["https://orthodox-world.org/en/i/18723/United-States/Florida/North-Miami-Beach/Church/Iviron-Orthodox-Church"]
+    }
+  ],
+  "site_exclusions": [
+    {
+      "row_id": "us-fl-goa-saint-augustine-saint-photios",
+      "url": "https://www.stphotios.com/",
+      "status": "site field excluded",
+      "exact_exclusion_reason": "Repeated HTTPS connection attempts timed out during the TLS handshake. The current GOARCH roster remains the higher-level source and publishes the body phone.",
+      "sources": ["https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=12"]
+    },
+    {
+      "row_id": "us-fl-goa-mary-esther-markella-demetrios",
+      "url": "https://www.stmarkella.org/",
+      "status": "site field excluded",
+      "exact_exclusion_reason": "The body domain presented a self-signed TLS certificate and did not provide a valid HTTPS site. The current GOARCH roster remains the higher-level source.",
+      "sources": ["https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=12"]
+    },
+    {
+      "row_id": "us-fl-goa-sarasota-saint-barbara",
+      "url": "https://www.sarasotaorthodox.com/",
+      "status": "site field excluded",
+      "exact_exclusion_reason": "The body domain did not resolve in DNS. The current GOARCH roster remains the higher-level source and publishes the body phone.",
+      "sources": ["https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=12"]
+    },
+    {
+      "row_id": "us-fl-antiochian-melbourne-saint-anthony",
+      "url": "https://stanthonyorthodoxchurch.com/",
+      "status": "site field excluded",
+      "exact_exclusion_reason": "The body domain repeatedly returned HTTP 500. The current DOMSE roster remains the competent source and publishes the body phone.",
+      "sources": ["https://domse.org/domse-parishes/"]
+    },
+    {
+      "row_id": "us-fl-antiochian-silver-springs-saint-basil",
+      "url": "https://stbasilorthodox.com/",
+      "status": "site field excluded",
+      "exact_exclusion_reason": "The former body domain redirects to an expired-domain marketplace. The current DOMSE roster remains the competent source and publishes the body phone.",
+      "sources": ["https://domse.org/domse-parishes/"]
+    },
+    {
+      "row_id": "us-fl-antiochian-boca-raton-saint-ignatius",
+      "url": "https://saintignatiusboca.com/",
+      "status": "site field excluded",
+      "exact_exclusion_reason": "The body domain presented a TLS certificate that is not valid for its hostname. The current DOMSE roster remains the competent source and publishes both body phones.",
+      "sources": ["https://domse.org/domse-parishes/"]
+    },
+    {
+      "row_id": "us-fl-rocor-key-west-saint-nina",
+      "url": "https://www.orthodoxkeywest.com/eng.html",
+      "status": "site field excluded",
+      "exact_exclusion_reason": "The body domain presented a self-signed TLS certificate and did not provide a valid HTTPS site. The current Eastern American Diocese roster remains the competent source.",
+      "sources": ["https://eadiocese.org/churches?ds_state=FL"]
+    },
+    {
+      "row_id": "us-fl-acrod-spring-hill-holy-trinity",
+      "url": "https://htoc-fl.org/",
+      "status": "site field excluded",
+      "exact_exclusion_reason": "The body domain did not resolve in DNS. The current ACROD roster and detail page remain the competent sources and publish the body contact information.",
+      "sources": [
+        "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=FL&deanery=&searchType=parish",
+        "https://www.acrod.org/directories/parishview?parish=0064"
+      ]
+    },
+    {
+      "row_id": "us-fl-serbian-jacksonville-holy-king-milutin",
+      "url": "https://www.stkingmilutinfl.com/",
+      "status": "site field excluded",
+      "exact_exclusion_reason": "The body domain did not resolve in DNS. The current Serbian Eastern American Diocese roster remains the competent source and publishes the body contacts.",
+      "sources": ["https://www.easterndiocese.org/parishlistings"]
+    },
+    {
+      "row_id": "us-fl-serbian-north-miami-saint-simeon",
+      "url": "https://www.stsimeonmiami.com/",
+      "status": "site field excluded",
+      "exact_exclusion_reason": "The body domain did not resolve in DNS. The current Serbian Eastern American Diocese roster remains the competent source and publishes the body contacts.",
+      "sources": ["https://www.easterndiocese.org/parishlistings"]
+    },
+    {
+      "row_id": "us-fl-serbian-north-port-saint-sava",
+      "url": "https://www.stsavanorthport.org/",
+      "status": "site field excluded",
+      "exact_exclusion_reason": "The body domain did not resolve in DNS. The current Serbian Eastern American Diocese roster remains the competent source and publishes the body contacts.",
+      "sources": ["https://www.easterndiocese.org/parishlistings"]
+    },
+    {
+      "row_id": "us-fl-macedonian-new-port-richey-saint-jovan",
+      "url": "https://svjovankrstitelfl.org/",
+      "status": "site field excluded",
+      "exact_exclusion_reason": "The body domain did not resolve in DNS. The current Macedonian diocesan list and an active diocesan parish directory remain the higher-level sources and publish the body contacts.",
+      "sources": [
+        "https://www.m-p-c.org/?page_id=164",
+        "https://stmarysterlingheights.com/diocese-directory/"
+      ]
+    },
+    {
+      "row_id": "us-fl-slavic-north-fort-myers-saint-nicholas",
+      "url": "https://floridamonastery.org/",
+      "status": "site field excluded",
+      "exact_exclusion_reason": "The body domain presented a self-signed TLS certificate and did not provide a valid HTTPS site. The current GOARCH and Slavic Vicariate pages remain the competent sources and publish the body contacts.",
+      "sources": [
+        "https://www.goarch.org/-/vicariate-slavic-tradition",
+        "https://slavonic.org/en/category/parishes/"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "scope": "Official roster precedence",
+      "result": "Current competent jurisdiction rosters control publication, current names, and current locations. Dated Assembly entries are reconciled but do not override a current jurisdiction roster.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=12",
+        "https://www.oca.org/parishes/state/FL",
+        "https://eadiocese.org/churches?ds_state=FL"
+      ]
+    },
+    {
+      "scope": "Slavic Vicariate hierarchy",
+      "result": "The current GOARCH source establishes the Vicariate for the Orthodox Christian Communities of Slavic Tradition as the competent parent. Its three Florida bodies are published only under that parent. Parent contact information remains on the parent except where a child source independently publishes the same contact.",
+      "sources": [
+        "https://www.goarch.org/-/vicariate-slavic-tradition",
+        "https://slavonic.org/en/category/parishes/"
+      ]
+    },
+    {
+      "scope": "St. Irene dependency",
+      "result": "The existing ep-mon-st-irene row exactly represents the competent parent of Holy Ascension in Clearwater, so no duplicate parent is introduced.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-patriarchiki-kai-stayropigiaki-moni-tis-osias-eirinis/",
+        "https://holyascensionchurch.weebly.com/"
+      ]
+    },
+    {
+      "scope": "St. Nicholas monastery current authority",
+      "result": "St. Nicholas the Wonderworker Monastery in North Fort Myers is published under the current GOARCH Slavic Vicariate. The older ROCOR global monastery listing is not used to duplicate or override the current competent roster.",
+      "sources": [
+        "https://www.goarch.org/-/vicariate-slavic-tradition",
+        "https://slavonic.org/en/category/parishes/"
+      ]
+    },
+    {
+      "scope": "Body-owned sites and contacts",
+      "result": "The site field is reserved for a body-owned site that answers over HTTPS. Higher-level roster pages remain sources. Public roster and body contacts are retained, including clergy-linked telephone numbers and email addresses, without storing current personnel names.",
+      "sources": [
+        "https://www.oca.org/parishes/state/FL",
+        "https://www.easterndiocese.org/parishlistings",
+        "https://eadiocese.org/churches?ds_state=FL"
+      ]
+    },
+    {
+      "scope": "Assembly reconciliation",
+      "result": "Of seventy-five dated Assembly listings, sixty-eight correspond to current bodies and seven remain held. Fifty-two additional current bodies are established by competent rosters despite omission from the dated comparison.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=12",
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=12",
+        "https://www.oca.org/parishes/state/FL"
+      ]
+    }
+  ]
+}

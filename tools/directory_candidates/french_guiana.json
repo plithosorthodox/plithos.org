@@ -1,0 +1,79 @@
+{
+  "v": 1,
+  "country": "GF",
+  "checked": "2026-11-28",
+  "method": "Current competent patriarchal, diocesan, parish, and regional records were checked across canonical jurisdictions with a possible French Guianese remit. Search and map results were used only for discovery. Administrative territory, French national jurisdiction, diaspora presence, pastoral travel, one-time services, historical references, and unverified communities are not converted into worship-body rows.",
+  "published_summary": {
+    "worship_bodies": 0
+  },
+  "candidates": [],
+  "exclusions": [
+    {
+      "scope": "Roman Catholic Diocese of Cayenne and other non-Eastern-Orthodox bodies",
+      "result": "Catholic, Protestant, Oriental Orthodox, historical, proposed, and independent bodies are not converted into Eastern Orthodox rows without a current competent canonical source that establishes an operating worship body and exact parent.",
+      "sources": [
+        "https://eglise.catholique.fr/wp-content/uploads/sites/2/pdf/Guide-de-lEglise-catholique-en-France-Liste-des-dioceses.pdf",
+        "https://ec-patr.org/en/ecumenical-patriarchate/directory/"
+      ]
+    },
+    {
+      "scope": "Mainland France directory results",
+      "result": "A church elsewhere in metropolitan France is not converted into a French Guianese row. The current France-wide Orthodox directory reviewed contains no Cayenne, Guyane, or department 973 entry.",
+      "sources": [
+        "https://orthodoxie.com/annuaire",
+        "https://orthodoxie.com/annuaire-de-leglise-orthodoxe-en-france-2024-2026"
+      ]
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "jurisdiction": "Ecumenical Patriarchate, Greek Orthodox Metropolis of Buenos Aires",
+      "result": "The current patriarchal record places French Guiana within the metropolis but its worship-body roster does not identify a church, parish, mission, chapel, or monastery there. Administrative territory is not converted into a worship-body row.",
+      "sources": [
+        "https://ec-patr.org/entities/iera-mitropoli-mpoyenos-aires/"
+      ]
+    },
+    {
+      "jurisdiction": "Canonical Orthodox jurisdictions represented in France",
+      "result": "The current France-wide Orthodox directory derived from the Assembly of Orthodox Bishops of France was checked and contains no Cayenne, Guyane, or department 973 worship body. This bounded result is reconciled with the competent patriarchal and diocesan directories rather than treated as a universal historical absence claim.",
+      "sources": [
+        "https://orthodoxie.com/annuaire",
+        "https://orthodoxie.com/annuaire-de-leglise-orthodoxe-en-france-2024-2026"
+      ]
+    },
+    {
+      "jurisdiction": "Moscow Patriarchate and Russian Orthodox Church Outside Russia",
+      "result": "The current Moscow South American and Western European structures and the current ROCOR directory reviewed do not identify a French Guianese worship body.",
+      "sources": [
+        "https://southamerica.cerkov.ru/xramy-eparxii/",
+        "https://directory.synod.com/listings/"
+      ]
+    },
+    {
+      "jurisdiction": "Patriarchate of Antioch, Serbian Orthodox Church, and Romanian Orthodox Church",
+      "result": "The current competent French, Western European, South American, and diaspora directories reviewed do not establish a French Guianese worship body. No row is inferred from French national administration or regional proximity.",
+      "sources": [
+        "https://antiochpatriarchate.org/en/page/3011/",
+        "https://www.iglesiaortodoxaserbiasca.org/diocesis",
+        "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-dom-tom.htm"
+      ]
+    },
+    {
+      "jurisdiction": "Orthodox Church in America and Ukrainian Orthodox structures",
+      "result": "The current OCA parish directory and current official Ukrainian South American and Western European structures reviewed do not identify a French Guianese worship body.",
+      "sources": [
+        "https://www.oca.org/parishes",
+        "https://ec-patr.org/entities/orthodoksoi-oykranoi-stis-ipa/",
+        "https://www.pomisna.info/"
+      ]
+    },
+    {
+      "jurisdiction": "Other canonical Local Churches and diaspora structures",
+      "result": "Current official structures reviewed for the Alexandrian, Jerusalem, Bulgarian, Georgian, Macedonian, Albanian, Polish, Czech and Slovak, Cypriot, Greek, Finnish, Japanese, Sinaitic, and Estonian Churches did not establish a separate French Guianese worship body. No row is published without an exact current competent first-party citation.",
+      "sources": [
+        "https://ec-patr.org/en/ecumenical-patriarchate/directory/",
+        "https://directory.synod.com/listings/"
+      ]
+    }
+  ]
+}
