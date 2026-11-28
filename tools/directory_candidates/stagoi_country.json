@@ -1,0 +1,199 @@
+{
+  "v": 1,
+  "countries": [
+    "GR"
+  ],
+  "checked": "2026-11-28",
+  "method": "The complete parish regulation is taken from the official Church of Greece February 2020 issue and reconciled against the current diocesan parish profiles. Current monasteries and their body-associated public contacts are taken from the current Metropolis pages and the current body-owned sites. Historical ruins, incomplete churches, unbounded subordinate chapels and unverifiable discovery leads remain held.",
+  "published_summary": {
+    "gr-stagoi": 81,
+    "total": 81,
+    "regulated_parishes": 70,
+    "current_auxiliary_churches": 1,
+    "current_monasteries": 10,
+    "parish_kind_rows": 71,
+    "monastery_kind_rows": 10,
+    "contact_bodies": 27,
+    "phone_bodies": 27,
+    "public_phone_values": 32,
+    "email_bodies": 5,
+    "public_email_values": 5,
+    "body_owned_sites": 2,
+    "address_bodies": 1
+  },
+  "held_summary": {
+    "candidate_records": 5,
+    "exact_named_held_bodies": 8,
+    "unbounded_candidate_groups": 3
+  },
+  "candidates": [
+    {
+      "candidate_id": "gr-stagoi-historical-ruined-meteora-bodies",
+      "parent": "gr-stagoi",
+      "country": "GR",
+      "category": "historical-or-destroyed",
+      "status": "held",
+      "held_count": 7,
+      "exact_names": [
+        "Μονή Παντοκράτορος",
+        "Μονή Προδρόμου",
+        "Αγία Μονή",
+        "Μονύδριο Αγίου Ευστρατίου",
+        "Μονύδριο Ταξιαρχών",
+        "Μονύδριο Καλλιστράτου",
+        "Κελλίον Αγίου Αποστόλου Παύλου"
+      ],
+      "reason": "The current Rousanou profile explicitly describes these as ruined, destroyed, formerly present or of uncertain location. They are historical sites, not current independently operating communities.",
+      "sources": [
+        "https://www.imstagon.gr/mitropoli/ieres-mones/iera-moni-rousanou-agias-varvaras"
+      ]
+    },
+    {
+      "candidate_id": "gr-stagoi-diava-saint-panteleimon-incomplete",
+      "parent": "gr-stagoi",
+      "country": "GR",
+      "category": "incomplete-or-future",
+      "status": "held",
+      "held_count": 1,
+      "exact_names": [
+        "Ιερός Ναός Αγίου Παντελεήμονος Διάβας"
+      ],
+      "reason": "The current Diava parish profile says that this second church was erected in 2008 but still awaited completion of the iconostasis before consecration. It remains held until an official current source confirms completion and present independent use.",
+      "sources": [
+        "https://www.imstagon.gr/mitropoli-m/enories",
+        "https://www.inadd.net/"
+      ]
+    },
+    {
+      "candidate_id": "gr-stagoi-subordinate-monastery-chapels",
+      "parent": "gr-stagoi",
+      "country": "GR",
+      "category": "unbounded-subordinate",
+      "status": "held",
+      "reason": "Current monastery histories name chapels, katholika, metochia, cells and other subordinate worship spaces without giving one bounded current roster or establishing each as an independently operating body. They remain held as a group rather than being inferred from narrative history.",
+      "examples": [
+        "Παρεκκλήσιο Γενεσίου της Θεοτόκου στη Μονή Ρουσάνου",
+        "Παρεκκλήσιο Αγίου Αντωνίου στη Μονή Αγίου Νικολάου Αναπαυσά",
+        "Παρεκκλήσιο Αγίου Ιωάννου Προδρόμου στη Μονή Αγίου Νικολάου Αναπαυσά",
+        "Ναός Αρχαγγέλων και Αγίας Κλαυδίας στη Μονή Αγίου Στεφάνου",
+        "Παρεκκλήσιο Αγίας Σκέπης στη Μονή Αγίου Στεφάνου"
+      ],
+      "sources": [
+        "https://www.imstagon.gr/mitropoli/ieres-mones/iera-moni-rousanou-agias-varvaras",
+        "https://www.imstagon.gr/mitropoli/ieres-mones/iera-moni-agiou-nikolaou-anapafsa",
+        "https://www.imstagon.gr/mitropoli/ieres-mones/iera-moni-agiou-stefanou-meteoron"
+      ]
+    },
+    {
+      "candidate_id": "gr-stagoi-subordinate-parish-chapels",
+      "parent": "gr-stagoi",
+      "country": "GR",
+      "category": "unbounded-subordinate",
+      "status": "held",
+      "reason": "Current parish narratives mention cemetery churches, chapels and festal churches without a bounded exact roster or separate current body status. The one exact auxiliary church explicitly identified as the present Oxyneia worship site is published; the remaining subordinate references stay held.",
+      "examples": [
+        "Κοιμητηριακός Ναός Μεγάλου Αθανασίου Διάβας",
+        "Εξωκλήσιο Αγίας Παρασκευής Διάβας",
+        "Ναός Αγίου Γεωργίου Διάβας",
+        "Ναός Αγίου Μάμαντος Διάβας"
+      ],
+      "sources": [
+        "https://www.imstagon.gr/mitropoli-m/enories"
+      ]
+    },
+    {
+      "candidate_id": "gr-stagoi-search-map-leads",
+      "parent": "gr-stagoi",
+      "country": "GR",
+      "category": "affiliation-or-status-unverified",
+      "status": "held",
+      "reason": "Search and map listings that are not present in a competent current Church source cannot establish present canonical parentage, community status or exact identity. Any such lead remains unpublished until first-party confirmation is found.",
+      "sources": [
+        "https://ecclesiagreece.gr/greek/press/ekklisia/2020_februarios.pdf",
+        "https://www.imstagon.gr/mitropoli-m/enories",
+        "https://www.imstagon.gr/mitropoli-m/ieres-mones"
+      ]
+    }
+  ],
+  "source_reconciliations": [
+    {
+      "subject": "Complete regulated parish roster",
+      "decision": "The February 2020 Church of Greece regulation prints 70 exact parish rows and states a total of 70. All 70 are preserved. The current diocesan parish pages profile 19 of those exact parishes and do not contradict the regulated roster.",
+      "sources": [
+        "https://ecclesiagreece.gr/greek/press/ekklisia/2020_februarios.pdf",
+        "https://www.imstagon.gr/mitropoli-m/enories",
+        "https://www.imstagon.gr/mitropoli-m/enories?start=12"
+      ]
+    },
+    {
+      "subject": "Oxyneia operating church",
+      "decision": "The regulated parish remains Saint George of Oxyneia. The current diocesan profile states that structural problems prevent its use and that the parish operates at the Dormition church in the village center. The Dormition church is therefore published as a current church under the Metropolis, not as a second parish.",
+      "sources": [
+        "https://ecclesiagreece.gr/greek/press/ekklisia/2020_februarios.pdf",
+        "https://www.imstagon.gr/mitropoli-m/enories"
+      ]
+    },
+    {
+      "subject": "Current monasteries and historical Meteora sites",
+      "decision": "The current diocesan monastery page presents ten active monasteries with current activity, visiting hours or body-associated contact routes. Those ten are published. Ruined, destroyed, formerly present and location-uncertain Meteora institutions named in historical narrative remain held.",
+      "sources": [
+        "https://www.imstagon.gr/mitropoli-m/ieres-mones",
+        "https://www.imstagon.gr/mitropoli/ieres-mones/iera-moni-rousanou-agias-varvaras"
+      ]
+    },
+    {
+      "subject": "Great Meteoron current site and email",
+      "decision": "The diocesan page still prints the former megalometeoro.gr address and email. The former HTTP address redirects to the current body-owned meteoromonastery.gr site, which identifies itself as the official monastery site and publishes the current info@meteoromonastery.gr route. The current domain and email are used; the stale route is not copied.",
+      "sources": [
+        "https://www.imstagon.gr/mitropoli/ieres-mones/iera-vasiliki-moni-agiou-kai-megalou-meteorou-metamorfoseos-tou-sotiros-agion-meteoron",
+        "https://www.meteoromonastery.gr/"
+      ]
+    },
+    {
+      "subject": "Institutional contact boundary",
+      "decision": "Public phone and email routes are attached only where an official current profile associates them with the exact parish or monastery. Clergy-linked public numbers are retained without copying clergy names. The parent Metropolis office phone and email are not copied to subordinate bodies. Fax numbers are not repeated as general phone routes.",
+      "sources": [
+        "https://www.imstagon.gr/mitropoli-m/enories",
+        "https://www.imstagon.gr/mitropoli-m/enories?start=12",
+        "https://www.imstagon.gr/mitropoli-m/ieres-mones"
+      ]
+    }
+  ],
+  "official_parent_audit": [
+    {
+      "parent": "gr-stagoi",
+      "result": "81 exact current bodies published: 70 regulated parishes, one current auxiliary church and ten current monasteries.",
+      "roster_status": "complete legal parish roster reconciled with current diocesan profiles and complete displayed current monastery roster",
+      "sources": [
+        "https://ecclesiagreece.gr/greek/press/ekklisia/2020_februarios.pdf",
+        "https://www.imstagon.gr/mitropoli-m/enories",
+        "https://www.imstagon.gr/mitropoli-m/ieres-mones"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "category": "historic-closed-destroyed",
+      "decision": "A historic, ruined, destroyed, formerly present or location-uncertain Meteora site is not treated as a current community.",
+      "sources": [
+        "https://www.imstagon.gr/mitropoli/ieres-mones/iera-moni-rousanou-agias-varvaras"
+      ]
+    },
+    {
+      "category": "unbounded-subordinate",
+      "decision": "A chapel, cell, metochion or other subordinate worship space mentioned in narrative is not inferred as an independent current body without a bounded official roster or an explicit current independent status statement.",
+      "sources": [
+        "https://www.imstagon.gr/mitropoli-m/ieres-mones",
+        "https://www.imstagon.gr/mitropoli-m/enories"
+      ]
+    },
+    {
+      "category": "contact-provenance",
+      "decision": "Only body-associated public contacts are published. Parent office contacts and fax numbers are not copied to subordinate bodies.",
+      "sources": [
+        "https://www.imstagon.gr/mitropoli-m/enories",
+        "https://www.imstagon.gr/mitropoli-m/ieres-mones"
+      ]
+    }
+  ]
+}
