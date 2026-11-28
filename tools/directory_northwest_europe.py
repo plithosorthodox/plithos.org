@@ -181,6 +181,7 @@ import directory_ukraine_country
 import directory_united_states
 import directory_united_states_delaware
 import directory_united_states_district_of_columbia
+import directory_united_states_georgia
 import directory_united_states_maryland
 import directory_united_states_north_carolina
 import directory_united_states_ohio
@@ -358,6 +359,7 @@ SOURCE_MODULES = (
     directory_united_states,
     directory_united_states_delaware,
     directory_united_states_district_of_columbia,
+    directory_united_states_georgia,
     directory_united_states_maryland,
     directory_united_states_north_carolina,
     directory_united_states_ohio,
@@ -381,7 +383,9 @@ def build():
     row_ids = set()
     for module in SOURCE_MODULES:
         for parent, contribution in module.build().items():
-            if parent in DIRECT_PARENTS:
+            if parent in DIRECT_PARENTS or (
+                    module is directory_united_states_georgia and
+                    parent == "bulgarian-usa"):
                 continue
             if contribution.get("v") != 1 or contribution.get("parent") != parent:
                 raise ValueError("invalid contribution for %s" % parent)
@@ -508,9 +512,9 @@ def build():
         else:
             payload["countries"] = scope
     row_count = sum(len(p["rows"]) for p in payloads.values())
-    if len(payloads) != 456 or row_count != 36251:
+    if len(payloads) != 456 or row_count != 36283:
         raise ValueError(
-            "combined country branches must publish 456 parents and 36251 "
+            "combined country branches must publish 456 parents and 36283 "
             "rows, got %d parents and %d rows" %
             (len(payloads), row_count))
     return dict(sorted(payloads.items()))
@@ -579,7 +583,7 @@ def main():
         for error in errors:
             print(error, file=sys.stderr)
         return 1
-    print("Combined country branches: 456 parents, 36251 subordinate bodies")
+    print("Combined country branches: 456 parents, 36283 subordinate bodies")
     return 0
 
 

@@ -1,0 +1,335 @@
+{
+  "v": 1,
+  "country": "US",
+  "state": "GA",
+  "checked": "2026-11-28",
+  "scope": "Current canonical Orthodox worship bodies in Georgia",
+  "published_summary": {
+    "oca-south": 7,
+    "oca-romanian": 1,
+    "ep-atlanta": 9,
+    "antiochian-na": 5,
+    "ru-eastern-america-rocor": 6,
+    "acrod": 1,
+    "serbian-eastern": 1,
+    "uoc-usa": 1,
+    "romanian-americas": 1,
+    "bulgarian-usa": 1,
+    "worship_bodies": 33
+  },
+  "type_summary": {
+    "Church": 20,
+    "Mission": 10,
+    "Cathedral": 1,
+    "Monastery": 1,
+    "Parish": 1
+  },
+  "contact_summary": {
+    "with_body_site": 28,
+    "with_email": 29,
+    "with_phone": 31,
+    "with_any_contact": 31
+  },
+  "held_summary": {
+    "held_bodies": 2,
+    "dated_assembly_held": 1,
+    "current_cemetery_only": 1
+  },
+  "assembly_comparison": {
+    "dated_listings": 23,
+    "current_matches": 22,
+    "held_stale_or_unconfirmed": 1,
+    "current_bodies_omitted": 11
+  },
+  "assembly_by_jurisdiction": [
+    {
+      "parent": "oca-south",
+      "dated_listings": 5,
+      "current_matches": 5,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 2
+    },
+    {
+      "parent": "oca-romanian",
+      "dated_listings": 1,
+      "current_matches": 1,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 0
+    },
+    {
+      "parent": "ep-atlanta",
+      "dated_listings": 8,
+      "current_matches": 7,
+      "held_stale_or_unconfirmed": 1,
+      "current_bodies_omitted": 2
+    },
+    {
+      "parent": "antiochian-na",
+      "dated_listings": 2,
+      "current_matches": 2,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 3
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "dated_listings": 3,
+      "current_matches": 3,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 3
+    },
+    {
+      "parent": "acrod",
+      "dated_listings": 1,
+      "current_matches": 1,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 0
+    },
+    {
+      "parent": "serbian-eastern",
+      "dated_listings": 1,
+      "current_matches": 1,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 0
+    },
+    {
+      "parent": "uoc-usa",
+      "dated_listings": 1,
+      "current_matches": 1,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 0
+    },
+    {
+      "parent": "romanian-americas",
+      "dated_listings": 1,
+      "current_matches": 1,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 0
+    },
+    {
+      "parent": "bulgarian-usa",
+      "dated_listings": 0,
+      "current_matches": 0,
+      "held_stale_or_unconfirmed": 0,
+      "current_bodies_omitted": 1
+    }
+  ],
+  "official_jurisdiction_audit": [
+    {
+      "parent": "oca-south",
+      "current_count": 7,
+      "result": "The current OCA Georgia roster names seven Diocese of the South bodies, all of which are published. St. Patrick and St. Timothy are absent from the dated Assembly comparison.",
+      "sources": [
+        "https://www.oca.org/parishes/state/GA"
+      ]
+    },
+    {
+      "parent": "oca-romanian",
+      "current_count": 1,
+      "result": "The current OCA Georgia roster names one Romanian Episcopate church, which is published.",
+      "sources": [
+        "https://www.oca.org/parishes/state/GA"
+      ]
+    },
+    {
+      "parent": "ep-atlanta",
+      "current_count": 9,
+      "result": "The current GOARCH Georgia roster names nine Metropolis of Atlanta bodies, all of which are published. Holy Cross in Macon and Holy Transfiguration in Columbus are absent from the dated Assembly comparison.",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=14"
+      ]
+    },
+    {
+      "parent": "antiochian-na",
+      "current_count": 5,
+      "result": "The current DOMSE roster names two churches and three missions in Georgia, all of which are published. Advent, St. James, and the Blue Ridge mission are absent from the dated Assembly comparison.",
+      "sources": [
+        "https://domse.org/domse-parishes/"
+      ]
+    },
+    {
+      "parent": "ru-eastern-america-rocor",
+      "current_count": 6,
+      "result": "The current ROCOR Eastern American Diocese directory names six regular Georgia worship bodies, all of which are published, and one cemetery-only chapel held separately.",
+      "sources": [
+        "https://eadiocese.org/churches?ds_state=GA"
+      ]
+    },
+    {
+      "parent": "acrod",
+      "current_count": 1,
+      "result": "The current ACROD Georgia search names St. Elizabeth Mission, which is published.",
+      "sources": [
+        "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=GA&deanery=&searchType=parish"
+      ]
+    },
+    {
+      "parent": "serbian-eastern",
+      "current_count": 1,
+      "result": "The current Serbian parish directory names one Georgia church in Lilburn, which is published with its current street address.",
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=state"
+      ]
+    },
+    {
+      "parent": "uoc-usa",
+      "current_count": 1,
+      "result": "The current UOCUSA directory names St. Andrew Parish in Georgia, which is published without its hijacked former body-site URL.",
+      "sources": [
+        "https://uocofusa.org/directories_parishes"
+      ]
+    },
+    {
+      "parent": "romanian-americas",
+      "current_count": 1,
+      "result": "The current Romanian Orthodox Metropolia of the Americas directory names Saint Mary Church in Dacula, which is published.",
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory",
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory/306-st-mary-romanian-orthodox-church-dacula-ga"
+      ]
+    },
+    {
+      "parent": "bulgarian-usa",
+      "current_count": 1,
+      "result": "The current Bulgarian diocesan roster names St. Nicholay Mission in Atlanta. It is published with the locality supplied by the roster because no street address or body contact is published.",
+      "sources": [
+        "https://www.bulgariandiocese.org/parishdirectory",
+        "https://www.bulgariandiocese.org/parishdirectory.html?type=details&id=53"
+      ]
+    },
+    {
+      "parent": "mp-parishes-usa",
+      "current_count": 0,
+      "result": "The current Moscow Patriarchal Parishes roster names no body in Georgia.",
+      "sources": [
+        "https://mospatusa.com/parishdirectory.html"
+      ]
+    },
+    {
+      "parent": "mk-america-canada",
+      "current_count": 0,
+      "result": "The current Macedonian American and Canadian diocesan list names no body in Georgia.",
+      "sources": [
+        "https://www.m-p-c.org/?page_id=164"
+      ]
+    },
+    {
+      "parent": "ge-north-america",
+      "current_count": 0,
+      "result": "The current Georgian North American parish list names no body in the U.S. state of Georgia.",
+      "sources": [
+        "https://www.eklesia.us/georgian-orthodox-churches/"
+      ]
+    },
+    {
+      "parent": "ukraine-ocu",
+      "current_count": 0,
+      "result": "The current Orthodox Church of Ukraine diaspora parish list names no body in Georgia.",
+      "sources": [
+        "https://uockp.net/parishes"
+      ]
+    },
+    {
+      "parent": "albanian-americas",
+      "current_count": 0,
+      "result": "The current Albanian Orthodox Diocese of the Americas directory names no body in Georgia.",
+      "sources": [
+        "https://albanianarchdiocese.org/parishes"
+      ]
+    },
+    {
+      "parent": "ep-palestinian-jordanian-vicariate",
+      "current_count": 0,
+      "result": "The current GOARCH Georgia roster and Vicariate description name no separate Palestinian or Jordanian Vicariate body in Georgia.",
+      "sources": [
+        "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities",
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=14"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "us-ga-goa-brunswick-saint-george-chapel",
+      "name": "St. George Chapel",
+      "location": "401 Newcastle Street, Brunswick, GA 31520",
+      "status": "held stale or unconfirmed",
+      "exact_exclusion_reason": "The dated Assembly listing names this chapel, but the current GOARCH Georgia roster does not. It is retained for future verification and not published as current.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=14",
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=14"
+      ]
+    },
+    {
+      "candidate_id": "us-ga-rocor-atlanta-saint-michael-cemetery-chapel",
+      "name": "St. Michael Garden Cemetery Chapel",
+      "location": "5188 Winters Chapel Road, Atlanta, GA 30360",
+      "status": "held cemetery-only",
+      "exact_exclusion_reason": "The current ROCOR directory identifies a cemetery chapel whose services are conducted by clergy of Joy of All Who Sorrow Church. It is retained for verification and not published as a separate regular worship body.",
+      "sources": [
+        "https://eadiocese.org/churches?ds_state=GA",
+        "https://eadiocese.org/parishes.html?type=details&id=115"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "scope": "Competent current roster precedence",
+      "result": "Current jurisdiction rosters control publication. This adds eleven current bodies omitted by the dated Assembly comparison and holds the unconfirmed Brunswick chapel rather than treating the dated list as current authority.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?clergy=a&searchType=parish&state=14",
+        "https://www.oca.org/parishes/state/GA",
+        "https://domse.org/domse-parishes/"
+      ]
+    },
+    {
+      "scope": "St. James relocation",
+      "result": "The current DOMSE roster and body site place St. James Mission at 3579 McEver Road in Gainesville. The former Buford address and dead former domain are not retained.",
+      "sources": [
+        "https://domse.org/domse-parishes/",
+        "https://www.saintjamesorthodoxchurch.org/"
+      ]
+    },
+    {
+      "scope": "St. Stephen former domain",
+      "result": "The domain in the dated Assembly listing now redirects to unrelated commercial content. The current DOMSE roster and current body-owned ststephenoc.org site control publication.",
+      "sources": [
+        "https://domse.org/domse-parishes/",
+        "https://ststephenoc.org/",
+        "https://www.martyr1.org/"
+      ]
+    },
+    {
+      "scope": "St. Andrew former domain",
+      "result": "The former St. Andrew body domain now displays unrelated gambling content. The current UOCUSA roster establishes the parish, which is published without that site URL.",
+      "sources": [
+        "https://uocofusa.org/directories_parishes",
+        "https://ukrainianorthodoxfaith.org/"
+      ]
+    },
+    {
+      "scope": "St. Elias unavailable site",
+      "result": "The current DOMSE roster confirms St. Elias, while the former body domain does not resolve over HTTPS. The church is published without a site field and with the current diocesan phone and public Archdiocese email.",
+      "sources": [
+        "https://domse.org/domse-parishes/",
+        "https://www.antiochian.us/parishes"
+      ]
+    },
+    {
+      "scope": "St. Christopher browser-only site",
+      "result": "The current GOARCH roster names the body-owned HTTPS site. The site serves current parish content to ordinary browsers and search crawlers but returns a 403 response to the standalone validator, so the validator records this one explicit browser-only exception while still validating the current roster and URL.",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=14",
+        "https://www.saintchristopherhoc.org/",
+        "https://www.saintchristopherhoc.org/contact-us"
+      ]
+    },
+    {
+      "scope": "Body-owned sites and public contacts",
+      "result": "Only current body-owned HTTPS sites are published. Public body and roster contacts are retained, including clergy-linked and ministry phone numbers, without storing current personnel names.",
+      "sources": [
+        "https://www.oca.org/parishes/state/GA",
+        "https://eadiocese.org/churches?ds_state=GA",
+        "https://domse.org/domse-parishes/"
+      ]
+    }
+  ]
+}
