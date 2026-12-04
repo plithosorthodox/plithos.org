@@ -1,0 +1,472 @@
+{
+  "schema_version": 1,
+  "site": "plithos.org",
+  "period": {
+    "month": "2026-11",
+    "start_utc": "2026-11-01T00:00:00Z",
+    "end_utc_exclusive": "2026-12-01T00:00:00Z"
+  },
+  "collected_at_utc": "2026-12-04T09:03:20Z",
+  "source": {
+    "provider": "Cloudflare Web Analytics",
+    "pageview_dataset": "rumPageloadEventsAdaptiveGroups",
+    "vitals_dataset": "rumWebVitalsEventsAdaptiveGroups",
+    "request_host": "plithos.org",
+    "bot_filter": 0,
+    "adaptive_sampling": true,
+    "average_sample_interval": 10.097087378640778,
+    "counts_are_estimates": true,
+    "vitals_average_sample_interval": 10
+  },
+  "release": {
+    "build": "2026-11-15bn",
+    "source_commit": "b1d797fb587e53159f37b0ec2cdc8980131914c5"
+  },
+  "totals": {
+    "pageviews_estimated": 1040,
+    "visits_estimated": 230,
+    "confidence_95": {
+      "pageviews": {
+        "lower": 849.36,
+        "upper": 1230.64,
+        "sample_size": 103,
+        "valid": false
+      },
+      "visits": {
+        "lower": 139.91,
+        "upper": 320.09,
+        "sample_size": 23,
+        "valid": false
+      }
+    }
+  },
+  "daily": [
+    {
+      "date": "2026-11-01",
+      "pageviews_estimated": 50,
+      "visits_estimated": 40
+    },
+    {
+      "date": "2026-11-02",
+      "pageviews_estimated": 70,
+      "visits_estimated": 10
+    },
+    {
+      "date": "2026-11-03",
+      "pageviews_estimated": 20,
+      "visits_estimated": 0
+    },
+    {
+      "date": "2026-11-04",
+      "pageviews_estimated": 0,
+      "visits_estimated": 0
+    },
+    {
+      "date": "2026-11-05",
+      "pageviews_estimated": 0,
+      "visits_estimated": 0
+    },
+    {
+      "date": "2026-11-06",
+      "pageviews_estimated": 0,
+      "visits_estimated": 0
+    },
+    {
+      "date": "2026-11-07",
+      "pageviews_estimated": 30,
+      "visits_estimated": 20
+    },
+    {
+      "date": "2026-11-08",
+      "pageviews_estimated": 10,
+      "visits_estimated": 10
+    },
+    {
+      "date": "2026-11-09",
+      "pageviews_estimated": 20,
+      "visits_estimated": 0
+    },
+    {
+      "date": "2026-11-10",
+      "pageviews_estimated": 20,
+      "visits_estimated": 20
+    },
+    {
+      "date": "2026-11-11",
+      "pageviews_estimated": 20,
+      "visits_estimated": 10
+    },
+    {
+      "date": "2026-11-12",
+      "pageviews_estimated": 10,
+      "visits_estimated": 10
+    },
+    {
+      "date": "2026-11-13",
+      "pageviews_estimated": 130,
+      "visits_estimated": 20
+    },
+    {
+      "date": "2026-11-14",
+      "pageviews_estimated": 280,
+      "visits_estimated": 20
+    },
+    {
+      "date": "2026-11-15",
+      "pageviews_estimated": 100,
+      "visits_estimated": 0
+    },
+    {
+      "date": "2026-11-16",
+      "pageviews_estimated": 40,
+      "visits_estimated": 0
+    },
+    {
+      "date": "2026-11-17",
+      "pageviews_estimated": 0,
+      "visits_estimated": 0
+    },
+    {
+      "date": "2026-11-18",
+      "pageviews_estimated": 0,
+      "visits_estimated": 0
+    },
+    {
+      "date": "2026-11-19",
+      "pageviews_estimated": 0,
+      "visits_estimated": 0
+    },
+    {
+      "date": "2026-11-20",
+      "pageviews_estimated": 10,
+      "visits_estimated": 10
+    },
+    {
+      "date": "2026-11-21",
+      "pageviews_estimated": 0,
+      "visits_estimated": 0
+    },
+    {
+      "date": "2026-11-22",
+      "pageviews_estimated": 80,
+      "visits_estimated": 0
+    },
+    {
+      "date": "2026-11-23",
+      "pageviews_estimated": 10,
+      "visits_estimated": 0
+    },
+    {
+      "date": "2026-11-24",
+      "pageviews_estimated": 0,
+      "visits_estimated": 0
+    },
+    {
+      "date": "2026-11-25",
+      "pageviews_estimated": 0,
+      "visits_estimated": 0
+    },
+    {
+      "date": "2026-11-26",
+      "pageviews_estimated": 20,
+      "visits_estimated": 20
+    },
+    {
+      "date": "2026-11-27",
+      "pageviews_estimated": 0,
+      "visits_estimated": 0
+    },
+    {
+      "date": "2026-11-28",
+      "pageviews_estimated": 10,
+      "visits_estimated": 10
+    },
+    {
+      "date": "2026-11-29",
+      "pageviews_estimated": 70,
+      "visits_estimated": 20
+    },
+    {
+      "date": "2026-11-30",
+      "pageviews_estimated": 40,
+      "visits_estimated": 10
+    }
+  ],
+  "routes": [
+    {
+      "path": "/",
+      "pageviews_estimated": 370,
+      "visits_estimated": 180
+    },
+    {
+      "path": "/library",
+      "pageviews_estimated": 270,
+      "visits_estimated": 10
+    },
+    {
+      "path": "/prayers",
+      "pageviews_estimated": 170,
+      "visits_estimated": 0
+    },
+    {
+      "path": "/churches",
+      "pageviews_estimated": 40,
+      "visits_estimated": 0
+    },
+    {
+      "path": "/rule",
+      "pageviews_estimated": 40,
+      "visits_estimated": 0
+    },
+    {
+      "path": "/glossary",
+      "pageviews_estimated": 30,
+      "visits_estimated": 10
+    },
+    {
+      "path": "/contact",
+      "pageviews_estimated": 20,
+      "visits_estimated": 0
+    },
+    {
+      "path": "/saints",
+      "pageviews_estimated": 20,
+      "visits_estimated": 10
+    },
+    {
+      "path": "/zh/prayers",
+      "pageviews_estimated": 20,
+      "visits_estimated": 0
+    },
+    {
+      "path": "/de",
+      "pageviews_estimated": 10,
+      "visits_estimated": 10
+    },
+    {
+      "path": "/el/library",
+      "pageviews_estimated": 10,
+      "visits_estimated": 0
+    },
+    {
+      "path": "/pt",
+      "pageviews_estimated": 10,
+      "visits_estimated": 0
+    },
+    {
+      "path": "/ro/saints",
+      "pageviews_estimated": 10,
+      "visits_estimated": 0
+    },
+    {
+      "path": "/ru/prayers",
+      "pageviews_estimated": 10,
+      "visits_estimated": 0
+    },
+    {
+      "path": "/uk",
+      "pageviews_estimated": 10,
+      "visits_estimated": 10
+    }
+  ],
+  "explicit_locale_paths": [
+    {
+      "locale": "zh",
+      "pageviews_estimated": 20
+    },
+    {
+      "locale": "de",
+      "pageviews_estimated": 10
+    },
+    {
+      "locale": "el",
+      "pageviews_estimated": 10
+    },
+    {
+      "locale": "pt",
+      "pageviews_estimated": 10
+    },
+    {
+      "locale": "ro",
+      "pageviews_estimated": 10
+    },
+    {
+      "locale": "ru",
+      "pageviews_estimated": 10
+    },
+    {
+      "locale": "uk",
+      "pageviews_estimated": 10
+    }
+  ],
+  "devices": [
+    {
+      "device": "mobile",
+      "pageviews_estimated": 830,
+      "visits_estimated": 40
+    },
+    {
+      "device": "desktop",
+      "pageviews_estimated": 210,
+      "visits_estimated": 190
+    }
+  ],
+  "browsers": [
+    {
+      "browser": "ChromeMobile",
+      "pageviews_estimated": 620,
+      "visits_estimated": 30
+    },
+    {
+      "browser": "MobileSafari",
+      "pageviews_estimated": 160,
+      "visits_estimated": 40
+    },
+    {
+      "browser": "Unknown",
+      "pageviews_estimated": 60,
+      "visits_estimated": 60
+    },
+    {
+      "browser": "Chrome",
+      "pageviews_estimated": 40,
+      "visits_estimated": 20
+    },
+    {
+      "browser": "Safari",
+      "pageviews_estimated": 40,
+      "visits_estimated": 0
+    },
+    {
+      "browser": "other",
+      "pageviews_estimated": 20,
+      "visits_estimated": 0
+    }
+  ],
+  "operating_systems": [
+    {
+      "operating_system": "Android",
+      "pageviews_estimated": 620,
+      "visits_estimated": 30
+    },
+    {
+      "operating_system": "iOS",
+      "pageviews_estimated": 160,
+      "visits_estimated": 40
+    },
+    {
+      "operating_system": "MacOSX",
+      "pageviews_estimated": 70,
+      "visits_estimated": 10
+    },
+    {
+      "operating_system": "Unknown",
+      "pageviews_estimated": 60,
+      "visits_estimated": 60
+    },
+    {
+      "operating_system": "Linux",
+      "pageviews_estimated": 20,
+      "visits_estimated": 10
+    }
+  ],
+  "countries": [
+    {
+      "country": "US",
+      "pageviews_estimated": 930,
+      "visits_estimated": 200
+    },
+    {
+      "country": "BR",
+      "pageviews_estimated": 50,
+      "visits_estimated": 0
+    },
+    {
+      "country": "JP",
+      "pageviews_estimated": 30,
+      "visits_estimated": 0
+    },
+    {
+      "country": "other",
+      "pageviews_estimated": 30,
+      "visits_estimated": 30
+    }
+  ],
+  "referrers": [
+    {
+      "host": "plithos.org",
+      "pageviews_estimated": 810,
+      "visits_estimated": 0
+    },
+    {
+      "host": "direct_or_unavailable",
+      "pageviews_estimated": 230,
+      "visits_estimated": 230
+    }
+  ],
+  "core_web_vitals": {
+    "events_estimated": 840,
+    "visits_estimated": 100,
+    "p75": {
+      "cumulative_layout_shift": 0.0,
+      "first_contentful_paint_ms": 488.0,
+      "interaction_to_next_paint_ms": 88.0,
+      "largest_contentful_paint_ms": 440.0,
+      "time_to_first_byte_ms": 316.0
+    },
+    "quality_counts_estimated": {
+      "cumulative_layout_shift": {
+        "good": 490,
+        "needs_improvement": 10,
+        "poor": 50,
+        "total": 550
+      },
+      "first_contentful_paint": {
+        "good": 270,
+        "needs_improvement": 10,
+        "poor": 0,
+        "total": 280
+      },
+      "interaction_to_next_paint": {
+        "good": 340,
+        "needs_improvement": 0,
+        "poor": 0,
+        "total": 340
+      },
+      "largest_contentful_paint": {
+        "good": 600,
+        "needs_improvement": 0,
+        "poor": 10,
+        "total": 610
+      },
+      "time_to_first_byte": {
+        "good": 290,
+        "needs_improvement": 0,
+        "poor": 0,
+        "total": 290
+      }
+    }
+  },
+  "privacy": {
+    "raw_events_stored": false,
+    "small_bucket_threshold": 20,
+    "cross_dimension_tables": false,
+    "excluded": [
+      "ip_addresses",
+      "visitor_and_session_identifiers",
+      "full_user_agents_and_versions",
+      "query_strings",
+      "free_text_searches",
+      "exact_event_timestamps",
+      "referrer_paths"
+    ]
+  },
+  "limitations": [
+    "Counts are adaptive-sampling estimates and are rounded in increments of the sample interval.",
+    "The reported 95 percent confidence intervals are marked invalid because Cloudflare does not validate this approximation.",
+    "A zero visit value in a subgroup does not prove that no visit occurred.",
+    "Visits are not unique people.",
+    "Explicit locale paths are a lower bound on language use.",
+    "Referrer data does not include query strings or campaign parameters."
+  ]
+}
