@@ -568,6 +568,19 @@ only for a reader who already has it - a Greek reader of a Greek metropolis
 would otherwise see the same words twice. What the reader chooses changes
 which translation appears beside the name. It never changes the name.
 
+Directory search checks the published names and place names in every
+available script, regardless of the page language. If a reader searches
+under an alternate name, the matching form can appear with the result.
+Spelling normalization applies to search only. The published text and
+postal address stay as printed.
+
+When the Church publishes names in more than one language, keep the exact
+forms and their sources. Give an English name or a faithful English
+catalogue label where one is available. Distinguish a name the Church uses
+from a rendering supplied by Plithos. A language offered by the website
+identifies where to look for another official name. It does not by itself
+establish that name or the language used in worship.
+
 `tools/check_site.py` warns on every row that has none, and names the worst
 Churches. For a parish it is an outright error: there is no second pass over
 thirty thousand parishes, and a parish written without its own name is a

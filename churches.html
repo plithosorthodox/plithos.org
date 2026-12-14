@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="plithos-build" content="2026-12-13b"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"><meta name="plithos-build" content="2026-12-13c"><meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI0NyIgZmlsbD0iIzZlMmIzYiIvPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YyZWNlMCIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0iYnV0dCIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciI+PGxpbmUgeDE9IjQ1IiB5MT0iMjAiIHgyPSI0NSIgeTI9IjgyIi8+PGxpbmUgeDE9IjMwIiB5MT0iNTEiIHgyPSI2MCIgeTI9IjUxIi8+PHBhdGggZD0iTTQ1LDIwIEM2MSwyMCA2NywyNiA2NywzMyBDNjcsNDAgNjEsNDYgNDUsNDYiLz48L2c+PC9zdmc+">
 <title>Plithos: The Orthodox Churches of the World</title>
 <script>var PL_TITLE=document.title;</script>
@@ -77,6 +77,9 @@ footer .cpy{font-family:var(--mono);font-size:11.5px;letter-spacing:.09em;color:
   padding:11px 14px;margin:0 0 18px;font-size:15px;color:var(--ink-soft);max-width:72ch}
 .note.plain{border-inline-start-color:var(--rule)}
 .partial{font-size:14.5px;color:var(--muted);margin:0 0 18px;max-width:72ch}
+.directoryabout{border-top:1px solid var(--rule);margin-top:28px}
+.directoryabout>summary{min-height:44px;padding:11px 2px;color:var(--porphyry-deep);cursor:pointer}
+.directoryabout[open]>summary{margin-bottom:8px}
 .filtergrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px;margin:0 0 10px}
 .filtercontrol{display:block;min-width:0}
 .filtercontrol[hidden]{display:none}
@@ -197,19 +200,12 @@ footer .cpy{font-family:var(--mono);font-size:11.5px;letter-spacing:.09em;color:
 <main>
   <div class="pagehead">
     <h1 data-t="h1">Churches</h1>
-    <p class="lede" data-t="lede">The Orthodox Churches of the world, with the seat and the address each one publishes.</p>
   </div>
-
-  <div class="note" data-t="note">A body is listed here because an autocephalous Church names it among its own. Where the Churches differ, the entry says who names it, and Plithos does not say which is right.</div>
-
-  <div class="note plain" data-t="spread">Where a people has gone abroad, more than one Church may keep a diocese in the same country, and they are different bodies with different histories rather than duplicates of one another. Every row names the Church it belongs to.</div>
-
-  <p class="partial" data-t="partial">This list is being built. A Church is here once it has been read from an official source and so are its dioceses, which means a Church may have many more dioceses than are shown, and a Church may be missing altogether.</p>
 
   <div class="tools">
     <label class="sbox">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="20" y1="20" x2="16.5" y2="16.5"></line></svg>
-      <input id="q" type="search" autocomplete="off" placeholder="Search by name, city or country">
+      <input id="q" type="search" autocomplete="off" placeholder="Search by name, city, state or country" aria-label="Search by name, city, state or country">
     </label>
     <select id="langpick"></select>
   </div>
@@ -228,6 +224,13 @@ footer .cpy{font-family:var(--mono);font-size:11.5px;letter-spacing:.09em;color:
     <button type="button" class="clearfilters" id="clearfilters" data-t="clearFilters">Clear filters</button>
   </div>
   <div id="rows"></div>
+  <details class="directoryabout" id="directoryabout">
+    <summary data-t="aboutDirectory">About this directory</summary>
+    <p class="lede" data-t="lede">The Orthodox Churches of the world, with the seat and the address each one publishes.</p>
+    <p class="note" data-t="note">A body is listed here because an autocephalous Church names it among its own. Where the Churches differ, the entry says who names it, and Plithos does not say which is right.</p>
+    <p class="note plain" data-t="spread">Where a people has gone abroad, more than one Church may keep a diocese in the same country, and they are different bodies with different histories rather than duplicates of one another. Every row names the Church it belongs to.</p>
+    <p class="partial" data-t="partial">This list is being built. A Church is here once it has been read from an official source and so are its dioceses, which means a Church may have many more dioceses than are shown, and a Church may be missing altogether.</p>
+  </details>
 </main>
 
 <footer><div class="cpy">&copy; Plithos 2026</div></footer>
@@ -239,10 +242,15 @@ var COLLATION={arc:"syr"};
 var DIR=null, W=null, lang="en", query="", country="", region="", jurisdiction="", kind="", rank="", contact="", listed="";
 var byId={}, childrenByParent={}, search={areas:[],words:[]}, searchTimer;
 var branchState={}, branchPromises={}, openNodes={}, jurisdictionTotals={};
+var directoryAliases=null, countryAliases=Object.create(null);
 
 function $(id){ return document.getElementById(id); }
 function esc(s){ return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
-function fold(s){ s=(s||"").toLowerCase(); if(s.normalize)s=s.normalize("NFD").replace(/[̀-ͯ]/g,""); return s; }
+function fold(s){
+  s=(s||"").toLowerCase();
+  if(s.normalize) s=s.normalize("NFKD").replace(/[\u0300-\u036f]/g,"");
+  return s.replace(/[\u0640\u064b-\u0652\u0670]/g,"").replace(/\u03c2/g,"\u03c3");
+}
 function t(k){ var w=W&&(W[lang]||W.en); return (w&&w[k])||(W&&W.en&&W.en[k])||""; }
 
 /* The browser already knows every country in every one of these languages,
@@ -250,24 +258,25 @@ function t(k){ var w=W&&(W[lang]||W.en); return (w&&w[k])||(W&&W.en&&W.en[k])||"
    better than keeping a table of two hundred names written by someone who
    does not read most of them. */
 var _cn={}, _dn={};
-function namer(){
-  if(_dn[lang]!==undefined)return _dn[lang];
+function namer(locale){
+  if(_dn[locale]!==undefined)return _dn[locale];
   var d=null;
   try{
     /* Asked, not assumed: three of the twenty-two are not in the browser's
        region data at all, and it answers those in English without saying so. */
-    if(window.Intl&&Intl.DisplayNames&&Intl.DisplayNames.supportedLocalesOf([lang]).length)
-      d=new Intl.DisplayNames([lang],{type:"region"});
+    if(window.Intl&&Intl.DisplayNames&&Intl.DisplayNames.supportedLocalesOf([locale]).length)
+      d=new Intl.DisplayNames([locale],{type:"region"});
   }catch(e){}
-  _dn[lang]=d; return d;
+  _dn[locale]=d; return d;
 }
-function countryName(cc){
-  var key=lang+"|"+cc;
+function countryName(cc,locale){
+  locale=locale||lang;
+  var key=locale+"|"+cc;
   if(_cn[key])return _cn[key];
-  var v=null, d=namer();
+  var v=null, d=namer(locale);
   if(d){ try{ v=d.of(cc); }catch(e){} }
   if(!v||v===cc){
-    var own=W&&(W[lang]||{}).countries;
+    var own=W&&(W[locale]||{}).countries;
     v=(own&&own[cc])||(DIR&&DIR.countries&&DIR.countries[cc])||cc;
   }
   _cn[key]=v; return v;
@@ -359,9 +368,9 @@ function regionOf(r){
   return "";
 }
 
-function searchText(s){ return fold(s).replace(/[.,;:()[\]\/\s-]+/g," ").trim(); }
+function searchText(s){ return fold(s).replace(/[.,;:()[\]\/\s·،、・-]+/g," ").trim(); }
 function searchTerms(value){
-  var text=value.trim(), areas=[], m;
+  var text=(value.normalize?value.normalize("NFKC"):value).trim(), areas=[], m;
   m=text.match(/(?:^|[,\s])([a-z]{2}-[a-z]{2,3})(?=$|[.,\s])/i);
   if(m&&regionAliases[m[1].toUpperCase()]) areas=[m[1].toUpperCase()];
   else{
@@ -375,6 +384,58 @@ function searchTerms(value){
   text=searchText(text);
   if(!areas.length&&compoundRegions[text]) return {areas:compoundRegions[text],words:[]};
   return {areas:areas,words:text?text.split(" "):[]};
+}
+
+function addAliases(index,labels,locale){
+  Object.keys(labels||{}).forEach(function(key){
+    var label=labels[key], text=searchText(label);
+    if(!text) return;
+    var forms=index[key]||(index[key]=[]);
+    if(!forms.some(function(form){ return form.text===text; }))
+      forms.push({label:label,text:text,locale:locale});
+  });
+}
+
+function aliases(){
+  if(directoryAliases) return directoryAliases;
+  var names=Object.create(null), seats=Object.create(null);
+  W.langs.forEach(function(locale){
+    var words=W[locale];
+    if(locale!=="en") addAliases(names,words.names,locale);
+    addAliases(names,words.styled,locale);
+    addAliases(seats,words.seats,locale);
+  });
+  directoryAliases={names:names,seats:seats};
+  return directoryAliases;
+}
+
+function aliasText(forms){
+  return (forms||[]).map(function(form){ return form.text; }).join(" ");
+}
+
+function countrySearchText(cc){
+  if(countryAliases[cc]===undefined){
+    var names=[];
+    W.langs.forEach(function(locale){
+      var name=searchText(countryName(cc,locale));
+      if(names.indexOf(name)<0) names.push(name);
+    });
+    countryAliases[cc]=names.join(" ");
+  }
+  return countryAliases[cc];
+}
+
+function matchesWords(text){
+  return search.words.every(function(word){ return text.indexOf(word)>=0; });
+}
+
+function matchingName(r,shown){
+  if(!search.words.length||shown.map(searchText).some(matchesWords)) return null;
+  var forms=aliases().names[r.id]||[];
+  for(var i=0;i<forms.length;i++){
+    if(matchesWords(forms[i].text)) return forms[i];
+  }
+  return matchesWords(searchText(r.name))?{label:r.name}:null;
 }
 
 function host(u){ return String(u).replace(/^https?:\/\//,"").replace(/^www\./,"").replace(/\/.*$/,""); }
@@ -398,14 +459,16 @@ function hits(r){
   if(search.areas.length&&search.areas.indexOf(r._region)<0) return false;
   if(!search.words.length) return true;
   if(r._searchLang!==lang){
-    var root=byId[jurisdictionId(r)];
+    var root=byId[jurisdictionId(r)], alt=aliases(), english=W.en.names||{};
     r._searchText=searchText([r.name,rowName(r),r.styled,rowStyled(r),r.local,r.seat,r.seat?rowSeat(r):"",
-             (r.address||[]).join(" "),countryName(r.country),rowRank(r),regionAliases[r._region],r._region,
+             english[r.id],aliasText(alt.names[r.id]),aliasText(alt.seats[r.seat]),
+             (r.address||[]).join(" "),countrySearchText(r.country),rowRank(r),regionAliases[r._region],r._region,
              (r.emails||[]).join(" "),(r.phones||[]).join(" "),
-             (r.parent&&byId[r.parent])?rowName(byId[r.parent]):"",root?rowName(root):""].join(" "));
+             (r.parent&&byId[r.parent])?rowName(byId[r.parent]):"",aliasText(alt.names[r.parent]),
+             root?rowName(root):"",root?aliasText(alt.names[root.id]):""].join(" "));
     r._searchLang=lang;
   }
-  return search.words.every(function(word){ return r._searchText.indexOf(word)>=0; });
+  return matchesWords(r._searchText);
 }
 
 function rowKind(r){
@@ -586,13 +649,18 @@ function admined(id){
    and nothing under it but the last line is. */
 function body(r,tag){
   var nm=rowName(r), st=r.styled?rowStyled(r):"";
+  var match=matchingName(r,[nm,st,r.local]);
   var h='<div class="rh"><'+tag+">"+esc(nm)+"</"+tag+">";
-  if(st&&st!==nm) h+='<span class="styled">'+esc(st)+"</span>";
+  if(st&&st!==nm) h+='<span class="styled" dir="auto">'+esc(st)+"</span>";
   /* The body's own name in its own language is worth showing beside the two
      the page supplies - except to a reader of that language, for whom it is
      the same words a third time. */
   if(r.local&&r.local!==nm&&r.local!==st)
-    h+='<span class="local">'+esc(r.local)+"</span>";
+    h+='<span class="local" dir="auto">'+esc(r.local)+"</span>";
+  if(match){
+    var language=match.locale?' lang="'+esc(match.locale)+'"':"";
+    h+='<span class="local searchname" dir="auto"'+language+'>'+esc(match.label)+"</span>";
+  }
   /* Whose it is, said on the row and not only by where the row sits. There
      is an Albanian Archdiocese of the Orthodox Church in America, an
      Albanian Orthodox Diocese of the Americas under Constantinople, and the
@@ -974,6 +1042,7 @@ function applyChrome(){
   var els=document.querySelectorAll("[data-t]"), i;
   for(i=0;i<els.length;i++){ var v=t(els[i].getAttribute("data-t")); if(v)els[i].textContent=v; }
   $("q").placeholder=t("ph");
+  $("q").setAttribute("aria-label",t("ph"));
   $("langpick").setAttribute("aria-label",t("language"));
   document.documentElement.setAttribute("lang",lang);
   document.documentElement.setAttribute("dir",RTL[lang]?"rtl":"ltr");

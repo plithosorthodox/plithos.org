@@ -570,6 +570,32 @@ LOCATION_UI = {
  "bg": ("Щат или провинция", "Данни за контакт"),
 }
 
+ABOUT_DIRECTORY = {
+ "en": "About this directory",
+ "el": "Σχετικά με τον κατάλογο",
+ "ru": "Об этом справочнике",
+ "ro": "Despre acest catalog",
+ "uk": "Про цей довідник",
+ "de": "Über dieses Verzeichnis",
+ "es": "Sobre este directorio",
+ "ar": "نبذة عن هذا الدليل",
+ "fr": "À propos de cet annuaire",
+ "pt": "Sobre este diretório",
+ "it": "Informazioni su questo elenco",
+ "sr": "О овом именику",
+ "ka": "ამ ცნობარის შესახებ",
+ "zh": "关于此名录",
+ "ja": "この名簿について",
+ "ko": "이 명부에 관하여",
+ "sw": "Kuhusu orodha hii",
+ "hy": "Այս տեղեկատուի մասին",
+ "arc": "ܥܠ ܗܢܐ ܣܘܪܓܕܐ",
+ "hi": "इस निर्देशिका के बारे में",
+ "bn": "এই নির্দেশিকা সম্পর্কে",
+ "ur": "اس فہرست کے بارے میں",
+ "bg": "За този указател",
+}
+
 BRANCH_RANKS = {
  "en": ("Parish", "Chapel Parish", "Monastery"),
  "el": ("Ενορία", "Ενορία παρεκκλησίου", "Μονή"),
@@ -640,6 +666,7 @@ def page_words(lang):
     out.update(BRANCH_UI[lang])
     out.update(FILTER_UI[lang])
     out["regionFilter"], out["contactFilter"] = LOCATION_UI[lang]
+    out["aboutDirectory"] = ABOUT_DIRECTORY[lang]
     if lang == "en":
         out["ph"] = "Search by name, city, state or country"
     out["services"] = SERVICES[lang]
