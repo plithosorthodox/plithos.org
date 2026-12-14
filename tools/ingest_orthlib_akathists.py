@@ -6,8 +6,8 @@ text as a typeset PDF.  This builder downloads the pinned HIP archive, checks
 both archive and source digests, and converts the source through the pinned
 HIP-to-Unicode table maintained by the Slavonic Computing Initiative.
 
-The conversion table is data, not a language model or a transliteration.  It
-maps every HIP token to the corresponding Unicode Church Slavonic character.
+The conversion table maps every HIP token to the corresponding Unicode
+Church Slavonic character.
 The source's accents, titla, historic letters, headings, and abbreviations are
 therefore preserved.
 

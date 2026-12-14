@@ -282,14 +282,11 @@ served files.
 | "auto-generated from the corpus" | "drawn from the sources listed" |
 | "run `tools/x.py` to regenerate" | keep it out of served files entirely |
 
-**Translation is the exception, and it is named plainly.** The site makes no
-claim to reproduce texts exactly; it offers an edition, as any library does,
-and says where that edition came from. So where **a whole work** is rendered
-here rather than taken from a published translator, the entry says so, names
-the tool, admits it is not the work of an expert or a native speaker, and asks
-to be corrected. That is provenance, which is the site's whole business, and
-it is the opposite of letting the machinery show: what is concealed is process,
-what is declared is a source.
+**State the edition and source plainly.** When a whole work is rendered for
+Plithos, identify it as a Plithos rendering, cite the edition it draws from,
+and welcome corrections. Preserve the credited translator, publisher, and
+required attribution for published editions. Only claim review, qualifications,
+or institutional approval when established.
 
 The threshold is the work, not the sentence. A translator's note belongs on a
 book, a set of prayers, a life - something a reader could pick up and read as
@@ -457,6 +454,25 @@ loads no same-origin script at all, so it can only expire or be cleared by hand.
   commemorations and the glossary - and count the competing forms rather than
   choosing by ear. Write the decision into `docs/<LANGUAGE>.md` so it is made
   once, and carry on. Deletion is the exception: ask about that.
+
+## Publication privacy and attribution
+
+Keep private conversations and working sessions outside the repository.
+Never publish chat links, transcripts, prompts, session identifiers, or
+local assistant files. This applies to source and generated files,
+documentation, comments, issues, pull requests, and release notes.
+
+Never add assistant or model signatures, branding, or authorship credits to
+repository content or Git metadata. Use the appropriate contributor identity
+for commits. Keep assistant names out of commit authors and committers,
+subjects, bodies, and trailers, including co-author credits. Use project terms
+for filenames, branches, and tags. Preserve genuine source citations,
+translator credits, and required licence notices.
+
+Before publishing, inspect staged changes and every outgoing commit's author,
+committer, and full message. Remove anything prohibited above from the
+unpublished work before pushing. Cite the source for a decision or work
+directly instead of linking to the conversation about it.
 
 ## Traffic snapshots
 
