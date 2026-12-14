@@ -680,6 +680,18 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "belarus": {
+    "emails": [
+      "minsk.eparchy@gmail.com"
+    ],
+    "phones": [
+      "+375 17 203 4601"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/178"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "bg-dorostol": {
     "emails": [
       "dormit@abv.bg"
@@ -894,6 +906,15 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "cy-arsinoe": {
+    "phones": [
+      "+357 26 352515"
+    ],
+    "contact_sources": [
+      "https://churchofcyprus.org.cy/stixia-eparsinois"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "cy-constantia": {
     "emails": [
       "info@imconstantias.org.cy"
@@ -903,6 +924,15 @@
     ],
     "contact_sources": [
       "https://imconstantias.org.cy/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "cy-karpasia": {
+    "phones": [
+      "+357 22 554603"
+    ],
+    "contact_sources": [
+      "https://churchofcyprus.org.cy/stixia-epkarpasias"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -924,6 +954,18 @@
     ],
     "contact_sources": [
       "https://churchofcyprus.org.cy/stixia_imkukkou"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "cy-kyrenia": {
+    "emails": [
+      "metropolis@metropolisofkyrenia.org"
+    ],
+    "phones": [
+      "+357 22 444242"
+    ],
+    "contact_sources": [
+      "https://www.metropolisofkyrenia.org/%CE%BC%CF%8D%CF%81%CF%84%CE%BF%CF%85/"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -1008,6 +1050,15 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ep-adrianople": {
+    "emails": [
+      "imadrianoupoleos@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://ec-patr.org/entities/iera-mitropoli-adrianoypoleos/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ep-alexandroupolis": {
     "emails": [
       "imalex@imalex.gr"
@@ -1018,6 +1069,15 @@
     ],
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/alexandroupoleos"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ep-arkalochorion": {
+    "phones": [
+      "+30 28910 22042"
+    ],
+    "contact_sources": [
+      "https://ekklisiakritis.com/epikoinonia/"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -1086,6 +1146,19 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ep-chalcedon": {
+    "emails": [
+      "metropolis.chalcedon@gmail.com"
+    ],
+    "phones": [
+      "+90 216 336 0401",
+      "+90 216 338 1286"
+    ],
+    "contact_sources": [
+      "https://ec-patr.org/entities/iera-mitropoli-xalkidonas/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ep-chicago": {
     "emails": [
       "contactus@chicago.goarch.org"
@@ -1112,6 +1185,30 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ep-crete": {
+    "emails": [
+      "iak@iak.gr"
+    ],
+    "phones": [
+      "+30 2810 335840"
+    ],
+    "contact_sources": [
+      "https://ekklisiakritis.com/epikoinonia/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ep-crete-synod": {
+    "emails": [
+      "nifonvasilakis@gmail.com"
+    ],
+    "phones": [
+      "+30 2810 288658"
+    ],
+    "contact_sources": [
+      "https://ekklisiakritis.com/epikoinonia/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ep-denver": {
     "emails": [
       "metropolis@denver.goarch.org"
@@ -1121,6 +1218,19 @@
     ],
     "contact_sources": [
       "https://www.denver.goarch.org/metropolis-staff"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ep-derkoi": {
+    "emails": [
+      "imderkon@gmail.com"
+    ],
+    "phones": [
+      "+90 212 572 1038",
+      "+90 212 572 1039"
+    ],
+    "contact_sources": [
+      "https://ec-patr.org/entities/iera-mitropoli-derkon/"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -1201,6 +1311,15 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ep-gortyne": {
+    "phones": [
+      "+30 28920 22208"
+    ],
+    "contact_sources": [
+      "https://ekklisiakritis.com/epikoinonia/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ep-goumenissa": {
     "emails": [
       "gimgap@gmail.com"
@@ -1227,6 +1346,15 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ep-hierapytne": {
+    "phones": [
+      "+30 28420 22400"
+    ],
+    "contact_sources": [
+      "https://ekklisiakritis.com/epikoinonia/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ep-hierissos": {
     "emails": [
       "im-ierissoy@hotmail.com"
@@ -1237,6 +1365,18 @@
     ],
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/ierissou-agiou-orous-kai-ardameriou"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ep-imbros-tenedos": {
+    "emails": [
+      "mitropoliimvroutenedou@gmail.com"
+    ],
+    "phones": [
+      "+90 286 887 3042"
+    ],
+    "contact_sources": [
+      "https://ec-patr.org/entities/iera-mitropoli-imvroy-tenedoy/"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -1251,6 +1391,18 @@
     ],
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/ioanninon"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ep-karpathos": {
+    "emails": [
+      "imkk@hotmail.gr"
+    ],
+    "phones": [
+      "+30 22450 31222"
+    ],
+    "contact_sources": [
+      "https://ec-patr.org/entities/iera-mitropoli-karpathoy-kasoy/"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -1280,6 +1432,15 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ep-kisamos": {
+    "phones": [
+      "+30 28220 22018"
+    ],
+    "contact_sources": [
+      "https://ekklisiakritis.com/epikoinonia/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ep-kitros": {
     "emails": [
       "imkkp@otenet.gr",
@@ -1291,6 +1452,30 @@
     ],
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/kitrous-katerines-kai-platamonos"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ep-kos": {
+    "emails": [
+      "imkosnis@gmail.com"
+    ],
+    "phones": [
+      "+30 22420 22230"
+    ],
+    "contact_sources": [
+      "https://ec-patr.org/entities/iera-mitropoli-kooy-nisyroy/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ep-kydonia": {
+    "emails": [
+      "imka@imka.gr"
+    ],
+    "phones": [
+      "+30 28210 27807"
+    ],
+    "contact_sources": [
+      "https://imka.gr/dioikitiki-organosi/"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -1308,6 +1493,15 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ep-lampe": {
+    "phones": [
+      "+30 28320 22025"
+    ],
+    "contact_sources": [
+      "https://ekklisiakritis.com/epikoinonia/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ep-lemnos": {
     "phones": [
       "22540-24630",
@@ -1315,6 +1509,21 @@
     ],
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/lemnou-kai-agiou-eustratiou"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ep-leros": {
+    "emails": [
+      "mitropolerou@yahoo.gr",
+      "imlerou1888@gmail.com",
+      "imkalymnoy2011@yahoo.gr"
+    ],
+    "phones": [
+      "+30 22470 23211",
+      "+30 22430 22700"
+    ],
+    "contact_sources": [
+      "https://ec-patr.org/entities/iera-mitropoli-leroy-kalymnoy-astypalaias/"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -1358,6 +1567,40 @@
     ],
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/methymnes"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ep-mon-anastasia": {
+    "emails": [
+      "agia.anastasia@gmail.com"
+    ],
+    "contact_sources": [
+      "https://ec-patr.org/en/entities/sacred-royal-patriarchal-and-stavropegic-monastery-of-saint-anastasia-pharmakolytria-in-chakidiki/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ep-mon-kyiv": {
+    "emails": [
+      "stavropigiainua@gmail.com"
+    ],
+    "phones": [
+      "+380 67 361 1501"
+    ],
+    "contact_sources": [
+      "https://www.stavropigiainua.org/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ep-mon-vlatades": {
+    "emails": [
+      "vlatadon_monastery@yahoo.com"
+    ],
+    "phones": [
+      "+30 2310 209913",
+      "+30 2310 246357"
+    ],
+    "contact_sources": [
+      "https://ec-patr.org/en/entities/sacred-royal-patriarchal-and-stavropegic-monastery-of-vlatades-in-thessaloniki/"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -1440,6 +1683,24 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ep-patmos": {
+    "phones": [
+      "+30 22470 20800"
+    ],
+    "contact_sources": [
+      "https://ec-patr.org/entities/patriarxiki-eksarxia-patmoy/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ep-petra": {
+    "phones": [
+      "+30 28410 31345"
+    ],
+    "contact_sources": [
+      "https://ekklisiakritis.com/epikoinonia/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ep-philippoi": {
     "emails": [
       "imphnth@otenet.gr",
@@ -1469,12 +1730,71 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ep-pisidia": {
+    "emails": [
+      "job.pisidia@gmail.com"
+    ],
+    "phones": [
+      "+90 542 123 7782"
+    ],
+    "contact_sources": [
+      "https://ec-patr.org/entities/iera-mitropoli-pisidias/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ep-pittsburgh": {
     "phones": [
       "412.621.5529"
     ],
     "contact_sources": [
       "https://www.pittsburgh.goarch.org/metropolis-staff"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ep-polyane": {
+    "emails": [
+      "info@impk.gr"
+    ],
+    "phones": [
+      "+30 23410 22248"
+    ],
+    "contact_sources": [
+      "https://www.impk.gr/ypotrofia-eis-mnimi-tou-aeimnistou-p-adamantiou-avgoustidi/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ep-princes-islands": {
+    "emails": [
+      "impringiponnison@gmail.com"
+    ],
+    "phones": [
+      "+90 216 382 7473",
+      "+90 216 382 7526"
+    ],
+    "contact_sources": [
+      "https://impringiponnison.com/%CE%B7-%CE%BC%CE%B7%CF%84%CF%81%CE%BF%CF%80%CE%BF%CE%BB%CE%B9%CF%83/%CE%B4%CE%B9%CE%BF%CE%B9%CE%BA%CE%B7%CF%83%CE%B9%CF%83-%CE%BD%CE%B7%CF%83%CF%89%CE%BD/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ep-rethymne": {
+    "emails": [
+      "sifakis@imra.gr"
+    ],
+    "phones": [
+      "+30 28310 22415"
+    ],
+    "contact_sources": [
+      "https://ekklisiakritis.com/epikoinonia/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ep-rhodes": {
+    "phones": [
+      "+30 22410 44550",
+      "+30 22410 44559"
+    ],
+    "contact_sources": [
+      "https://www.imr.gr/article/603/prokhryxeis"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -1501,6 +1821,15 @@
     "contact_sources": [
       "https://sanfran.goarch.org/contact",
       "https://sanfran.goarch.org/news/orthodox-parish-leadership-2026-webinar-series-expanding-the-living-parish-discerning-leading-and-embracing"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ep-selybria": {
+    "emails": [
+      "metropolisofsilivria@gmail.com"
+    ],
+    "contact_sources": [
+      "https://ec-patr.org/entities/iera-mitropolis-siluvrias/"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -1562,6 +1891,34 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ep-smyrna": {
+    "emails": [
+      "mitropolitis@ecclesiasmyrnis.org",
+      "Secretary@ecclesiasmyrnis.org"
+    ],
+    "phones": [
+      "+90 537 223 6824",
+      "+90 541 109 3858"
+    ],
+    "contact_sources": [
+      "https://ec-patr.org/entities/iera-mitropoli-smyrnis/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ep-syme": {
+    "emails": [
+      "imsymis@gmail.com",
+      "imsymis@yahoo.com"
+    ],
+    "phones": [
+      "+30 22460 71506",
+      "+30 22460 72261"
+    ],
+    "contact_sources": [
+      "https://ec-patr.org/entities/iera-mitropoli-symis/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ep-thessaloniki": {
     "emails": [
       "gr_imth@yahoo.com"
@@ -1575,6 +1932,19 @@
     ],
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/thessalonikes"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ep-vryoula": {
+    "emails": [
+      "panteleimon.s@gmail.com"
+    ],
+    "phones": [
+      "+90 533 314 2161",
+      "+30 2310 306949"
+    ],
+    "contact_sources": [
+      "https://ec-patr.org/entities/ieara-mitropolis-vruoulon/"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -1664,6 +2034,20 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ge-poti": {
+    "phones": [
+      "+995 493 22 21 00",
+      "+995 414 228031"
+    ],
+    "address": [
+      "ქალაქი ფოთი ბარათაშვილის ქუჩა"
+    ],
+    "address_source": "https://www.khobi.ge/index.php?id=526&lang=&slave=318",
+    "contact_sources": [
+      "https://www.khobi.ge/index.php?id=526&lang=&slave=318"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "georgia": {
     "emails": [
       "info@patriarchate.ge"
@@ -1723,6 +2107,18 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "gr-athens": {
+    "emails": [
+      "contact@iaath.gr"
+    ],
+    "phones": [
+      "+30 210 3352300"
+    ],
+    "contact_sources": [
+      "https://iaath.gr/index.php/dimosiotita/epikoinonia"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "gr-chalkis": {
     "emails": [
       "imchalkidos@yahoo.gr"
@@ -1778,6 +2174,18 @@
     ],
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/glyphadas"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "gr-gortys": {
+    "emails": [
+      "imgormeg2022@gmail.com"
+    ],
+    "phones": [
+      "+30 27910 22618"
+    ],
+    "contact_sources": [
+      "https://imgortmeg.gr/contact/"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -1979,6 +2387,18 @@
     ],
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/mantineias-kai-kynourias"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "gr-megara": {
+    "emails": [
+      "immegaron@gmail.com"
+    ],
+    "phones": [
+      "+30 22960 89500"
+    ],
+    "contact_sources": [
+      "https://www.immesa.gr/contact/"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -2292,6 +2712,51 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "je-exarch-constantinople": {
+    "emails": [
+      "anthidonos62@gmail.com"
+    ],
+    "phones": [
+      "+90 216 351 8541"
+    ],
+    "contact_sources": [
+      "https://jerusalem-patriarchate.info/wp-content/uploads/2025/03/GREEK_CALENDAR_OF_PATRIARCHATE_2025_R.pdf#page=148"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "je-exarch-cyprus": {
+    "emails": [
+      "exarhiaptcy@gmail.com"
+    ],
+    "phones": [
+      "+357 22 670626"
+    ],
+    "contact_sources": [
+      "https://exarhiaptcy.com/index.php?id=1&option=com_contact&view=contact"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "je-exarch-greece": {
+    "emails": [
+      "secretariat@jerusalemexarchia.org.gr"
+    ],
+    "phones": [
+      "+30 210 3225810"
+    ],
+    "contact_sources": [
+      "https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=184"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "je-exarch-moscow": {
+    "phones": [
+      "+7 495 6959905"
+    ],
+    "contact_sources": [
+      "https://en.jerusalem-patriarchate.info/administrative-structure/exarchies-of-the-all-holy-sepulchre/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "jerusalem": {
     "emails": [
       "secretariat@jerusalem-patriarchate.info"
@@ -2321,6 +2786,334 @@
     "contact_sources": [
       "https://mpc-spe.mk/contact/",
       "https://www.kovz.gov.mk/pocetna/pregled.nspx"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-basarabia-calarasi-deanery": {
+    "phones": [
+      "+373 69 238 085"
+    ],
+    "contact_sources": [
+      "https://mitropoliabasarabiei.md/protopopiate/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-basarabia-chisinau-deanery": {
+    "phones": [
+      "+373 69 083 448"
+    ],
+    "contact_sources": [
+      "https://mitropoliabasarabiei.md/protopopiate/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-basarabia-criuleni-and-dubasari-deanery": {
+    "phones": [
+      "+373 68 090 450"
+    ],
+    "contact_sources": [
+      "https://mitropoliabasarabiei.md/protopopiate/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-basarabia-hancesti-deanery": {
+    "phones": [
+      "+373 79 212 222"
+    ],
+    "contact_sources": [
+      "https://mitropoliabasarabiei.md/protopopiate/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-basarabia-orhei-deanery": {
+    "phones": [
+      "+373 68 724 817"
+    ],
+    "contact_sources": [
+      "https://mitropoliabasarabiei.md/protopopiate/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-basarabia-ungheni-deanery": {
+    "phones": [
+      "+373 79 601 411"
+    ],
+    "contact_sources": [
+      "https://mitropoliabasarabiei.md/protopopiate/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-bom-anenii-noi-deanery": {
+    "phones": [
+      "+373 692 92 054"
+    ],
+    "contact_sources": [
+      "https://mitropolia.md/protopopiate/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-bom-basarabeasca-deanery": {
+    "phones": [
+      "+373 690 12 080"
+    ],
+    "contact_sources": [
+      "https://episcopiasud.md/ro/protopopiate/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-bom-cahul-deanery": {
+    "phones": [
+      "+373 790 08 121",
+      "+373 689 58 337"
+    ],
+    "contact_sources": [
+      "https://episcopiasud.md/ro/protopopiate/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-bom-calarasi-deanery": {
+    "phones": [
+      "+373 691 38 970"
+    ],
+    "contact_sources": [
+      "https://episcopia-ungheni.md/ro/protopopiate/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-bom-cantemir-deanery": {
+    "phones": [
+      "+373 273 78 221",
+      "+373 797 32 448"
+    ],
+    "contact_sources": [
+      "https://episcopiasud.md/ro/protopopiate/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-bom-causeni-deanery": {
+    "phones": [
+      "+373 243 21 077",
+      "+373 606 01 100"
+    ],
+    "contact_sources": [
+      "https://mitropolia.md/protopopiate/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-bom-chisinau-deanery": {
+    "emails": [
+      "cheibas.vadim@gmail.com"
+    ],
+    "phones": [
+      "+373 22 23 29 29"
+    ],
+    "contact_sources": [
+      "https://mitropolia.md/protopopiate/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-bom-cimislia-deanery": {
+    "phones": [
+      "+373 683 85 432",
+      "+373 798 12 451"
+    ],
+    "contact_sources": [
+      "https://episcopiasud.md/ro/protopopiate/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-bom-criuleni-and-dubasari-deanery": {
+    "emails": [
+      "pr.olegvieru@gmail.com"
+    ],
+    "phones": [
+      "+373 795 45 209"
+    ],
+    "contact_sources": [
+      "https://mitropolia.md/protopopiate/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-bom-drochia-deanery": {
+    "phones": [
+      "+373 795 59 573"
+    ],
+    "address": [
+      "bd. Independenței 60",
+      "or. Drochia, MD-5201"
+    ],
+    "address_source": "https://eparhiasoroca.md/protopopiate/drochia/",
+    "contact_sources": [
+      "https://eparhiasoroca.md/protopopiate/drochia/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-bom-floresti-deanery": {
+    "phones": [
+      "+373 697 80 336"
+    ],
+    "address": [
+      "str. Emilian Bucov 2",
+      "or. Florești, MD-5001"
+    ],
+    "address_source": "https://eparhiasoroca.md/protopopiate/floresti/",
+    "contact_sources": [
+      "https://eparhiasoroca.md/protopopiate/floresti/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-bom-gagauzia-deanery": {
+    "phones": [
+      "+373 291 22 240",
+      "+373 797 75 863"
+    ],
+    "contact_sources": [
+      "https://episcopiasud.md/ro/protopopiate/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-bom-hincesti-deanery": {
+    "phones": [
+      "+373 693 09 956"
+    ],
+    "contact_sources": [
+      "https://episcopia-ungheni.md/ro/consiliul-eparhial/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-bom-ialoveni-deanery": {
+    "emails": [
+      "protopopdeialoveni@yahoo.com"
+    ],
+    "phones": [
+      "+373 268 41 134",
+      "+373 795 48 219"
+    ],
+    "address": [
+      "str. Ștefan Vodă 24",
+      "MD-2003, or. Durlești, mun. Chișinău"
+    ],
+    "address_source": "https://mitropolia.md/protopopiate/",
+    "contact_sources": [
+      "https://mitropolia.md/protopopiate/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-bom-leova-deanery": {
+    "phones": [
+      "+373 686 80 256"
+    ],
+    "contact_sources": [
+      "https://episcopiasud.md/ro/protopopiate/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-bom-nisporeni-deanery": {
+    "phones": [
+      "+373 693 50 846"
+    ],
+    "contact_sources": [
+      "https://episcopia-ungheni.md/ro/protopopiate/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-bom-orhei-deanery": {
+    "emails": [
+      "prot.iulian@yandex.ru"
+    ],
+    "phones": [
+      "+373 684 50 922"
+    ],
+    "contact_sources": [
+      "https://mitropolia.md/protopopiate/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-bom-rezina-deanery": {
+    "phones": [
+      "+373 254 24 656",
+      "+373 684 99 922"
+    ],
+    "contact_sources": [
+      "https://mitropolia.md/protopopiate/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-bom-riscani-deanery": {
+    "phones": [
+      "+373 780 01 996"
+    ],
+    "address": [
+      "str. Sfântul Gheorghe 11",
+      "or. Rîșcani, MD-5600"
+    ],
+    "address_source": "https://eparhiasoroca.md/protopopiate/riscani/",
+    "contact_sources": [
+      "https://eparhiasoroca.md/protopopiate/riscani/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-bom-soldanesti-deanery": {
+    "phones": [
+      "+373 272 58 325",
+      "+373 694 42 736"
+    ],
+    "contact_sources": [
+      "https://mitropolia.md/protopopiate/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-bom-soroca-deanery": {
+    "phones": [
+      "+373 601 07 888"
+    ],
+    "address": [
+      "str. Stan Poetaș 1",
+      "mun. Soroca, MD-3046"
+    ],
+    "address_source": "https://eparhiasoroca.md/protopopiate/soroca/",
+    "contact_sources": [
+      "https://eparhiasoroca.md/protopopiate/soroca/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-bom-stefan-voda-deanery": {
+    "phones": [
+      "+373 689 95 885"
+    ],
+    "contact_sources": [
+      "https://mitropolia.md/protopopiate/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-bom-straseni-deanery": {
+    "phones": [
+      "+373 237 68 465",
+      "+373 237 68 336",
+      "+373 237 68 321",
+      "+373 692 92 054"
+    ],
+    "contact_sources": [
+      "https://mitropolia.md/protopopiate/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-bom-telenesti-deanery": {
+    "phones": [
+      "+373 258 73 214",
+      "+373 691 84 626"
+    ],
+    "contact_sources": [
+      "https://mitropolia.md/protopopiate/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "md-bom-ungheni-deanery": {
+    "phones": [
+      "+373 791 11 407"
+    ],
+    "contact_sources": [
+      "https://episcopia-ungheni.md/ro/protopopiate/"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -3368,6 +4161,31 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ru-abakan": {
+    "emails": [
+      "abakan@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73902242947",
+      "+73902243710"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/4"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-akhtubinsk": {
+    "emails": [
+      "akhtubinsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78512442733"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/429"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ru-aktobe": {
     "emails": [
       "akko-e@mail.ru"
@@ -3378,6 +4196,80 @@
     ],
     "contact_sources": [
       "https://aktobe-eparhiya.kz/kontakty/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-alapayevsk": {
+    "emails": [
+      "alapayevsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+79193735581"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/541"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-alatyr": {
+    "emails": [
+      "alatyr@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78353125320"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/401"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-aleksandrov": {
+    "emails": [
+      "alexandrov@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74924438108",
+      "+74924438037"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/440"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-almetevsk": {
+    "emails": [
+      "almetyevsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78553312924"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/371"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-amur": {
+    "emails": [
+      "amur@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+79142090252",
+      "+74217242019"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/318"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-anadyr": {
+    "emails": [
+      "anadyr@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74272260411"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/5"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -3394,6 +4286,18 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ru-ardatov": {
+    "emails": [
+      "ardatov@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78343131402"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/290"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ru-argentina-and-south-america": {
     "emails": [
       "secrdiocese@mail.ru"
@@ -3403,6 +4307,67 @@
     ],
     "contact_sources": [
       "https://patriarchia.ru/en/church/orgs/eparchy/org/141"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-arkhangelsk": {
+    "emails": [
+      "arkhangelsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78182680773"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/6"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-armavir": {
+    "emails": [
+      "armavir@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78613733878"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/426"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-arsenev": {
+    "emails": [
+      "arsenyev@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+79147932186"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/298"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-astana": {
+    "emails": [
+      "mitropolia.kz@yandex.ru"
+    ],
+    "phones": [
+      "+7 727 229 8630",
+      "+7 727 229 8640"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/151"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-astrakhan": {
+    "emails": [
+      "astrakhan@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78512250980"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/7"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -3418,6 +4383,130 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ru-baku": {
+    "emails": [
+      "baku.eparhia@gmail.com"
+    ],
+    "phones": [
+      "+994 12 539 7291"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/140"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-balakovo": {
+    "emails": [
+      "balakovo@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78453232364",
+      "+78453232363"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/570"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-balashikha": {
+    "emails": [
+      "kanz@mosbalepar.ru"
+    ],
+    "phones": [
+      "+74951919309"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/557"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-balashov": {
+    "emails": [
+      "balashov@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78454563071",
+      "+79173156171"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/314"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-balti": {
+    "emails": [
+      "eparhia_balti@mail.ru"
+    ],
+    "phones": [
+      "+373 231 35 318"
+    ],
+    "contact_sources": [
+      "https://ephbalti.md/contacte"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-barnaul": {
+    "emails": [
+      "barnaul@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73852634717",
+      "+73852632154"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/8"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-barysaw": {
+    "emails": [
+      "borisov.kancyliaryja@bk.ru"
+    ],
+    "phones": [
+      "+375 177 72 3632"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/475"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-barysh": {
+    "emails": [
+      "barysh@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78425322626"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/382"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-belgorod": {
+    "emails": [
+      "belgorod@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74722327089",
+      "+74722335790"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/9"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-belyov": {
+    "emails": [
+      "belyov@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74875362309"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/331"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ru-berlin-and-germany": {
     "emails": [
       "dioezese@rokmp.de"
@@ -3427,6 +4516,44 @@
     ],
     "contact_sources": [
       "https://rokmp.de/eparhiya/eparhialnoe-upravlenie/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-bezhetsk": {
+    "emails": [
+      "bezhetsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74823150544",
+      "+74823120846"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/344"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-birobidzhan": {
+    "emails": [
+      "birobidzhan@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74262224092",
+      "+74262270592"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/10"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-birsk": {
+    "emails": [
+      "birsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73478446557"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/534"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -3443,6 +4570,69 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ru-biysk": {
+    "emails": [
+      "biysk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73854302658"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/490"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-blagoveshchensk": {
+    "emails": [
+      "blagoveschensk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74162771126"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/11"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-borisoglebsk": {
+    "emails": [
+      "bglebsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74735492940",
+      "+74735492944"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/458"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-borovichi": {
+    "emails": [
+      "borovichi@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+79631632044",
+      "+79021473952"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/341"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-bratsk": {
+    "emails": [
+      "bratsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73953373712",
+      "+73953373713"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/316"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ru-brussels-and-belgium": {
     "emails": [
       "info@archiepiskopia.be"
@@ -3455,6 +4645,55 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ru-bryansk": {
+    "emails": [
+      "bryansk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74832740097"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/12"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-budapest-and-hungary": {
+    "emails": [
+      "cancelar@magyarortodox.hu"
+    ],
+    "phones": [
+      "+36 30 714 4787"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/144"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-buzuluk": {
+    "emails": [
+      "buzuluk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73534274470"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/310"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-cahul": {
+    "emails": [
+      "eparhiasud@gmail.com"
+    ],
+    "phones": [
+      "+373 691 22 225"
+    ],
+    "contact_sources": [
+      "https://mitropolia.md/eparhii/",
+      "https://sitevechi.mitropolia.md/eparhii/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ru-canada-rocor": {
     "emails": [
       "canadian.diocese@gmail.com"
@@ -3462,6 +4701,92 @@
     "contact_sources": [
       "https://mcdiocese.com/en/vremennyj-oficialnyj-elektronnyj-adres-kanadskoj-eparxii/",
       "https://directory.synod.com/listing/95/st-seraphim-house-church/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-cheboksary": {
+    "emails": [
+      "cheboksary@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78352586008",
+      "+78352584068"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/62"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-chelyabinsk": {
+    "emails": [
+      "chelyabinsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73517271107"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/63"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-cherepovets": {
+    "emails": [
+      "cherepovets@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78202282509",
+      "+79211284848",
+      "+79005368994"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/478"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-chernyakhovsk": {
+    "emails": [
+      "chernyakhovsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+79211042486",
+      "+79062144001"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/518"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-chistopol": {
+    "emails": [
+      "chistopol@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78434242020",
+      "+78434242022"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/368"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-chita": {
+    "emails": [
+      "chita@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73022353088"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/64"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-daugavpils": {
+    "phones": [
+      "+371 20211082"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/421"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -3503,6 +4828,77 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ru-edinet": {
+    "emails": [
+      "eparhiaedinet@gmail.com"
+    ],
+    "phones": [
+      "+373 790 00 888"
+    ],
+    "contact_sources": [
+      "https://eparhia-edinet.md/contact/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-elista": {
+    "emails": [
+      "elista@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78472230669"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/65"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-exarchate-south-east-asia": {
+    "emails": [
+      "exarchateasia@gmail.com"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/545"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-galich": {
+    "emails": [
+      "galich@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74943722481",
+      "+79536436862"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/523"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-gatchina": {
+    "emails": [
+      "gatchina@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+79219450071"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/419"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-georgiyevsk": {
+    "emails": [
+      "georgiyevsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78795162203",
+      "+78795160311"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/369"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ru-germany-rocor": {
     "emails": [
       "eparhia.de@googlemail.com"
@@ -3515,12 +4911,73 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ru-glazov": {
+    "emails": [
+      "glazov@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73414135359"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/461"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-gorno-altaysk": {
+    "emails": [
+      "galtaysk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73882261009"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/452"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-gorodets": {
+    "emails": [
+      "gorodets@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78316191662"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/363"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ru-great-britain-and-western-europe-rocor": {
     "phones": [
       "+44 1753 393 691"
     ],
     "contact_sources": [
       "https://orthodox-europe.org/english/diocese/chancellery/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-grozny": {
+    "emails": [
+      "pravgorcy@yandex.ru"
+    ],
+    "phones": [
+      "+79184352622"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/638"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-gubkin": {
+    "emails": [
+      "gubkin@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74724138301",
+      "+74724138300"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/377"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -3549,6 +5006,183 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ru-irkutsk": {
+    "emails": [
+      "irkutsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73952778730"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/20"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-ishim": {
+    "emails": [
+      "ishim@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73455175888"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/448"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-isilkul": {
+    "emails": [
+      "isilkul@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+79048213100"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/374"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-iskitim": {
+    "emails": [
+      "iskitim@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73834391081",
+      "+73834391082",
+      "+73834391083"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/348"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-ivanovo-voznesensk": {
+    "emails": [
+      "ivvoznesensk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74932324144",
+      "+74932327477"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/21"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-izhevsk": {
+    "emails": [
+      "izhevsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73412222806",
+      "+73412222807",
+      "+73412222810",
+      "+73412222811"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/22"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-kainsk": {
+    "emails": [
+      "kainsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73836267034"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/346"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-kalach": {
+    "emails": [
+      "kalach@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78443292717"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/354"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-kalachinsk": {
+    "emails": [
+      "kalachinsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73815521210"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/373"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-kaliningrad": {
+    "emails": [
+      "kaliningrad@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74012920664"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/253"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-kaluga": {
+    "emails": [
+      "kaluga@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74842744700",
+      "+74842562700"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/25"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-kamensk": {
+    "emails": [
+      "kamensk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73439364222",
+      "+73439379975"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/299"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-kanash": {
+    "emails": [
+      "kanash@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78353321542",
+      "+79656866310"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/400"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-kansk": {
+    "emails": [
+      "kansk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73916129971"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/338"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ru-karaganda": {
     "emails": [
       "soborkrg@mail.ru"
@@ -3558,6 +5192,30 @@
     ],
     "contact_sources": [
       "https://www.eparhia.kz/content/eparhialnoe-upravlenie"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-karasuk": {
+    "emails": [
+      "karasuk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+79618714465"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/347"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-kasimov": {
+    "emails": [
+      "kasimov@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74913144107"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/312"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -3571,6 +5229,117 @@
     ],
     "contact_sources": [
       "https://www.tatmitropolia.ru/eparhia/kazan/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-kemerovo": {
+    "emails": [
+      "kemerovo@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73842358255"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/67"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-khabarovsk": {
+    "emails": [
+      "khabarovsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74212310131"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/26"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-khanty-mansiysk": {
+    "emails": [
+      "khmansiysk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73467318399",
+      "+73467318375"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/291"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-kinel": {
+    "emails": [
+      "kinel@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78466364015"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/359"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-kineshma": {
+    "emails": [
+      "kineshma@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74933155758"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/380"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-klintsy": {
+    "emails": [
+      "klintsy@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74833642484",
+      "+74833644275"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/438"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-kokshetau": {
+    "emails": [
+      "eparkhia.kokshetau@mail.ru"
+    ],
+    "phones": [
+      "+7 7162 78 0290"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/306"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-kolomna": {
+    "emails": [
+      "kolomna@mosmit.ru"
+    ],
+    "phones": [
+      "+74966251112",
+      "+79150322814"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/556"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-kolpashevo": {
+    "emails": [
+      "kolpashevo@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73822700333"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/431"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -3605,6 +5374,68 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ru-kostomuksha": {
+    "emails": [
+      "kostomuksha@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78145951085"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/434"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-kostroma": {
+    "emails": [
+      "kostroma@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74942316473",
+      "+74942313681",
+      "+74942351496"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/68"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-kotlas": {
+    "emails": [
+      "kotlas@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78185038722"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/333"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-kozelsk": {
+    "emails": [
+      "kozelsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78002509626"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/445"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-krasnoslobodsk": {
+    "emails": [
+      "krasnoslobodsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+79997977080"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/289"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ru-krasnoyarsk": {
     "emails": [
       "kerpc@bk.ru"
@@ -3614,6 +5445,142 @@
     ],
     "contact_sources": [
       "https://kerpc.ru/eparhiya/struktura/eparhialnoe-upravlenie"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-kudymkar": {
+    "emails": [
+      "kudymkar@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73426043648"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/466"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-kurgan": {
+    "emails": [
+      "kurgan@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73522460818",
+      "+73522466043"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/28"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-kursk": {
+    "emails": [
+      "kursk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74712512160"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/29"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-kuznetsk": {
+    "emails": [
+      "kuznetsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78415724878"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/392"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-kyzyl": {
+    "emails": [
+      "kyzyl@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73942256771"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/309"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-lida": {
+    "emails": [
+      "lida.eparhia@mail.ru"
+    ],
+    "phones": [
+      "+375 154 65 2773",
+      "+375 29 783 9060"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/484"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-lipetsk": {
+    "emails": [
+      "lipetsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74742277642",
+      "+74742277724"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/30"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-livny": {
+    "emails": [
+      "livny@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74867720055"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/472"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-lyskovo": {
+    "emails": [
+      "lyskovo@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78314950378"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/357"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-magadan": {
+    "emails": [
+      "magadan@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74132622568"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/31"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-magnitogorsk": {
+    "emails": [
+      "magnitogorsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73519359370",
+      "+73519348942"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/390"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -3629,6 +5596,104 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ru-makhachkala": {
+    "emails": [
+      "makhachkala@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78722691382"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/410"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-maladzyechna": {
+    "emails": [
+      "pochta@molod-eparchy.by"
+    ],
+    "phones": [
+      "+375 176 50 5305",
+      "+375 29 656 6354"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/476"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-mariinsk": {
+    "emails": [
+      "mariinsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73845144554",
+      "+73845148383"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/395"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-maykop": {
+    "emails": [
+      "maykop@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78772555782"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/32"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-melekess": {
+    "emails": [
+      "melekess@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78423598255"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/383"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-metropolia-altai": {
+    "emails": [
+      "priembiaeparh@mail.ru"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/489"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-metropolia-chelyabinsk": {
+    "emails": [
+      "eparhia74@mail.ru"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/388"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-metropolia-kostroma": {
+    "emails": [
+      "info@kostromaeparhia.ru"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/524"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-metropolia-lipetsk": {
+    "emails": [
+      "info@le-eparchy.ru"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/435"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ru-metropolia-moscow": {
     "emails": [
       "mosmit@patriarchia.ru"
@@ -3638,6 +5703,46 @@
     ],
     "contact_sources": [
       "https://mosmit.ru/contacts/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-metropolia-saint-petersburg": {
+    "emails": [
+      "tserkovspb@gmail.com"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/420"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-metropolia-simbirsk": {
+    "emails": [
+      "simbirsk-eparhia@mail.ru"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/384"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-metropolia-stavropol": {
+    "emails": [
+      "eparhia.stv@yandex.ru"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/367"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-michurinsk": {
+    "emails": [
+      "michurinsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+79108512088",
+      "+79996801976"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/412"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -3653,6 +5758,18 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ru-minusinsk": {
+    "emails": [
+      "minusinsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73913221880"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/542"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ru-moscow-city": {
     "emails": [
       "mge@patriarchia.ru"
@@ -3662,6 +5779,104 @@
     ],
     "contact_sources": [
       "https://moseparh.ru/cont"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-murmansk": {
+    "emails": [
+      "murmansk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78152255338"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/34"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-murom": {
+    "emails": [
+      "murom@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74923422050"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/442"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-naberezhnye-chelny": {
+    "emails": [
+      "nab.chelny.eparhia@yandex.ru"
+    ],
+    "phones": [
+      "+78552427106"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/635"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-nakhodka": {
+    "emails": [
+      "nakhodka@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74236686181",
+      "+79089992031"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/297"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-naryan-mar": {
+    "emails": [
+      "naryanmar@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78185341283"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/335"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-neftekamsk": {
+    "emails": [
+      "neftekamsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73478391560",
+      "+73478322317"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/337"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-nerchinsk": {
+    "emails": [
+      "nerchinsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73024241065"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/488"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-nikolayevsk-on-amur": {
+    "emails": [
+      "namur@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+79003418513"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/397"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -3677,6 +5892,67 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ru-nizhny-tagil": {
+    "emails": [
+      "ntagil@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73435423187",
+      "+73435423130"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/300"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-norilsk": {
+    "emails": [
+      "norilsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73919423369"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/470"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-novgorod": {
+    "emails": [
+      "novgorod@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78162974058"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/36"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-novokuznetsk": {
+    "emails": [
+      "novokuznetsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+79627341410"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/396"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-novorossiysk": {
+    "emails": [
+      "novorossiysk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78617729120"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/424"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ru-novosibirsk": {
     "emails": [
       "mail@nskmi.ru"
@@ -3689,12 +5965,122 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ru-odintsovo": {
+    "emails": [
+      "odinc-eparh@patriarchia.ru"
+    ],
+    "phones": [
+      "+74985951785",
+      "+74955968565"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/558"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-omsk": {
+    "emails": [
+      "omsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73812253703"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/38"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-orenburg": {
+    "emails": [
+      "orenburg@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73532378395"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/40"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-orsk": {
+    "emails": [
+      "orsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73537373638"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/311"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-oryol": {
+    "emails": [
+      "oryol@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74862475277"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/39"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-otradny": {
+    "emails": [
+      "otradny@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+79171106907",
+      "+79171106819"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/360"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ru-patriarchal-parishes-canada": {
     "phones": [
       "+1(780) 420 9945"
     ],
     "contact_sources": [
       "https://www.orthodox-canada.com/contacts/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-pavlodar": {
+    "emails": [
+      "pavlodar.eparhia@gmail.com"
+    ],
+    "phones": [
+      "+7 7182 65 2093"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/273"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-penza": {
+    "emails": [
+      "penza@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78412660815"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/41"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-pereslavl": {
+    "emails": [
+      "pereslavl@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74853594065"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/510"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -3710,12 +6096,100 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ru-pesochnya": {
+    "emails": [
+      "pesochnya@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74845657905"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/446"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-petropavl-and-bulayevo": {
+    "emails": [
+      "cathedralpbe@mail.ru"
+    ],
+    "phones": [
+      "+7 7152 50 0767",
+      "+7 777 326 9416",
+      "+7 707 915 3737"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/308"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-petropavlovsk": {
+    "emails": [
+      "petropavlovsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+79147868835",
+      "+79247936129"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/43"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-petrozavodsk": {
+    "emails": [
+      "petrozavodsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78142772700"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/44"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ru-philippines-and-vietnam": {
     "emails": [
       "philippines.eparhia@gmail.com"
     ],
     "contact_sources": [
       "https://phvieparchy.org/ru/contacts/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-plesetsk": {
+    "emails": [
+      "plesetsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+79115635902",
+      "+78183271113"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/531"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-podolsk": {
+    "emails": [
+      "kancpod@patriarchia.ru"
+    ],
+    "phones": [
+      "+74997180719"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/559"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-pokrovsk": {
+    "emails": [
+      "pokrovsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78453568680"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/315"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -3731,6 +6205,45 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ru-pyatigorsk": {
+    "emails": [
+      "pyatigorsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78793389090",
+      "+78793317801",
+      "+78793317804"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/282"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-roslavl": {
+    "emails": [
+      "roslavl@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74813440661"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/533"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-rossosh": {
+    "emails": [
+      "rossosh@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74739658538",
+      "+74739658794"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/456"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ru-rostov-on-don": {
     "emails": [
       "rostoveparhia@mail.ru"
@@ -3743,6 +6256,55 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ru-rubtsovsk": {
+    "emails": [
+      "rubtsovsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73855794538",
+      "+79833993532"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/491"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-ryazan": {
+    "emails": [
+      "ryazan@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74912284005"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/47"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-rybinsk": {
+    "emails": [
+      "rybinsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74855295434"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/356"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-rzhev": {
+    "emails": [
+      "rzhev@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74823231582"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/343"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ru-saint-petersburg": {
     "emails": [
       "spb@mpatriarchia.ru"
@@ -3752,6 +6314,30 @@
     ],
     "contact_sources": [
       "https://mitropolia.spb.ru/about/upravlenie/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-salavat": {
+    "emails": [
+      "salavat@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73476350901"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/339"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-salekhard": {
+    "emails": [
+      "salekhard@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73492233582"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/292"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -3769,12 +6355,278 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ru-saransk": {
+    "emails": [
+      "saransk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78342471147"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/50"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-sarapul": {
+    "emails": [
+      "sarapul@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73414720484"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/460"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-saratov": {
+    "emails": [
+      "saratov@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78452734319"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/51"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-sayansk": {
+    "emails": [
+      "sayansk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73955351779"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/317"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-serdobsk": {
+    "emails": [
+      "serdobsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+79631051862",
+      "+78416759333"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/393"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-sergiyev-posad": {
+    "emails": [
+      "spe@patriarchia.ru"
+    ],
+    "phones": [
+      "+74965415581"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/560"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-serov": {
+    "emails": [
+      "serov@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+79226172121"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/538"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-severobaykalsk": {
+    "emails": [
+      "sbaykalsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+79245506071"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/494"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-severomorsk": {
+    "emails": [
+      "severomorsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78153737018"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/450"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-shadrinsk": {
+    "emails": [
+      "shadrinsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73525331208"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/496"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-shakhty": {
+    "emails": [
+      "shakhty@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78636250985"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/301"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-shchigry": {
+    "emails": [
+      "schigry@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74714542771"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/387"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-shuya": {
+    "emails": [
+      "shuya@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+79109900051",
+      "+79109920068",
+      "+74935131470"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/379"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-shymkent": {
+    "emails": [
+      "shm_eparhia@mail.ru"
+    ],
+    "phones": [
+      "+7 7252 54 9440"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/153"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-simbirsk": {
+    "emails": [
+      "simbirsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78422370582",
+      "+78422370399"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/52"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ru-singapore": {
     "emails": [
       "office@exarchate.sg"
     ],
     "contact_sources": [
       "https://exarchate.asia/kontakty/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-skopin": {
+    "emails": [
+      "skopin@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74915651093",
+      "+74912559607",
+      "+79065414930"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/313"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-slavgorod": {
+    "emails": [
+      "slavgorod@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73856850057"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/492"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-slutsk": {
+    "emails": [
+      "info@sluck-eparchiya.by"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/477"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-smolensk": {
+    "emails": [
+      "smolensk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74812380197",
+      "+74812383520"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/53"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-sochi": {
+    "emails": [
+      "sochi@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78622625939",
+      "+78622625343"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/540"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-solikamsk": {
+    "emails": [
+      "solikamsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73425360020"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/467"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-soroca": {
+    "emails": [
+      "eparhia.soroca@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhiasoroca.md/contacte/"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -3812,6 +6664,71 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ru-stavropol": {
+    "emails": [
+      "stavropol@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78652355163",
+      "+78652355165"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/24"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-syktyvkar": {
+    "emails": [
+      "syktyvkar@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78212202138",
+      "+79128644726",
+      "+78212240407",
+      "+79635560063"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/55"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-syzran": {
+    "emails": [
+      "syzran@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78464361236"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/532"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-tambov": {
+    "emails": [
+      "tambov@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74752718499",
+      "+74752759989"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/56"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-tara": {
+    "emails": [
+      "tara@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+79136772077"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/372"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ru-tashkent": {
     "phones": [
       "(+998 71) 236 79 39"
@@ -3833,6 +6750,119 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ru-tikhoretsk": {
+    "emails": [
+      "tikhoretsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+79180454522"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/427"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-tikhvin": {
+    "emails": [
+      "tikhvin@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78136757557"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/418"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-tiraspol": {
+    "emails": [
+      "diocese@idknet.com",
+      "tdeu@mail.ru"
+    ],
+    "phones": [
+      "+373 533 9 52 18",
+      "+373 533 9 56 74"
+    ],
+    "contact_sources": [
+      "https://diocese-tiras.org/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-tobolsk": {
+    "emails": [
+      "tobolsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73456220956",
+      "+73456222557",
+      "+79829003139"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/57"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-tolyatti": {
+    "emails": [
+      "tolyatti@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78482320049"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/550"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-tomsk": {
+    "emails": [
+      "tomsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73822511385",
+      "+73822511690"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/58"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-troitsk": {
+    "emails": [
+      "troitsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73516320875"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/389"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-tula": {
+    "emails": [
+      "tula@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74872710065"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/59"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-turkmenistan": {
+    "emails": [
+      "orthodoxytm@gmail.com"
+    ],
+    "phones": [
+      "+993 12 75 8202"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/262"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ru-tver": {
     "emails": [
       "info@tvereparhia.ru"
@@ -3842,6 +6872,154 @@
     ],
     "contact_sources": [
       "https://tvereparhia.ru/kontakty/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-ufa": {
+    "emails": [
+      "ufa@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73472736105",
+      "+73472736132",
+      "+73472736102"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/61"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-ulan-ude": {
+    "emails": [
+      "uude@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73012211922"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/259"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-ungheni": {
+    "emails": [
+      "episcopia.ungheni@yandex.com"
+    ],
+    "phones": [
+      "+373 236 2 51 71",
+      "+373 236 2 97 72"
+    ],
+    "contact_sources": [
+      "https://episcopia-ungheni.md/ro/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-uralsk": {
+    "emails": [
+      "ro_ue@mail.ru"
+    ],
+    "phones": [
+      "+7 7112 50 3883",
+      "+7 7112 50 4398"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/152"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-uryupinsk": {
+    "emails": [
+      "uryupinsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78444245560"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/353"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-urzhum": {
+    "emails": [
+      "urzhum@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78336321582"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/403"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-ust-kamenogorsk": {
+    "emails": [
+      "eustkamenogorsk@bk.ru"
+    ],
+    "phones": [
+      "+7 7232 61 6641"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/307"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-uvarovo": {
+    "emails": [
+      "uvarovo@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74755840450"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/413"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-valuyki": {
+    "emails": [
+      "valuyki@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74723637890"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/376"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-vanino": {
+    "emails": [
+      "vanino@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+79244008253"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/519"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-velikiye-luki": {
+    "emails": [
+      "vluki@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78115372707"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/483"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-veliky-ustyug": {
+    "emails": [
+      "vustyug@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78173820185"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/480"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -3857,6 +7035,19 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ru-vilnius": {
+    "emails": [
+      "kanceliarija@orthodoxy.lt"
+    ],
+    "phones": [
+      "+370 5 2626459",
+      "+370 685 89151"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/155"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ru-vitebsk": {
     "emails": [
       "vitebsk_eparhia@mail.ru"
@@ -3866,6 +7057,109 @@
     ],
     "contact_sources": [
       "https://vitprav.by/eparkhialnoe-upravlenie"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-vladikavkaz": {
+    "emails": [
+      "vladikavkaz@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78672531725",
+      "+78672531733"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/283"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-vladimir": {
+    "emails": [
+      "vladimir@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74922326293",
+      "+74922377346",
+      "+74922421216"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/13"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-vladivostok": {
+    "emails": [
+      "vladivostok@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74232401501"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/14"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-volgodonsk": {
+    "emails": [
+      "volgodonsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78639255252"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/302"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-volgograd": {
+    "emails": [
+      "volgograd@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78442393984",
+      "+79093930373",
+      "+78442394662",
+      "+78442368606"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/15"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-vologda": {
+    "emails": [
+      "vologda@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78172755162",
+      "+78172755871"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/16"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-volzhsk": {
+    "emails": [
+      "volzhsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+79278888998"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/536"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-vorkuta": {
+    "emails": [
+      "vorkuta@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78215124500"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/513"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -3882,6 +7176,56 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ru-vyatka": {
+    "emails": [
+      "vyatka@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78332675111",
+      "+78332642547"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/17"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-vyazma": {
+    "emails": [
+      "vyazma@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74813141773",
+      "+79051635849"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/498"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-vyborg": {
+    "emails": [
+      "vyborg@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78137832910"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/417"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-vyksa": {
+    "emails": [
+      "vyksa@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78317735632"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/362"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ru-western-america-rocor": {
     "emails": [
       "sfdiocese@gmail.com"
@@ -3891,6 +7235,44 @@
     ],
     "contact_sources": [
       "https://wadiocese.com/contact"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-yakutsk": {
+    "emails": [
+      "yakutsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74112335152",
+      "+74112335258"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/70"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-yaransk": {
+    "emails": [
+      "yaransk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78336722318"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/404"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-yaroslavl": {
+    "emails": [
+      "yaroslavl@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74852731761",
+      "+74852731762"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/71"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -3917,6 +7299,115 @@
     ],
     "contact_sources": [
       "https://mitropoliakuban.ru/kontakty/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-yelets": {
+    "emails": [
+      "yelets@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74746730431"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/436"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-yeniseysk": {
+    "emails": [
+      "yeniseysk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73919897718"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/293"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-yerevan-and-armenia": {
+    "emails": [
+      "arm.blag@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+374 10 28 1692"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/564"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-yeysk": {
+    "emails": [
+      "yeysk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78613221046"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/425"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-yoshkar-ola": {
+    "emails": [
+      "yola@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+78362429858"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/23"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-yugorsk": {
+    "emails": [
+      "yugorsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73467577024"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/485"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-yuzhno-sakhalinsk": {
+    "emails": [
+      "yuzhnosakhalinsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+74242303818"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/48"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-zheleznogorsk": {
+    "emails": [
+      "zheleznogorsk@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+79510808000"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/386"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-zlatoust": {
+    "emails": [
+      "zlatoust@mpatriarchia.ru"
+    ],
+    "phones": [
+      "+73513646464",
+      "+73513646465"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/525"
     ],
     "contact_checked": "2026-12-13"
   },
