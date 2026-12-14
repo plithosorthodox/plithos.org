@@ -3636,7 +3636,18 @@
       "address": [
         "8 - 14 Stewart St. Wollongong NSW 2500"
       ],
-      "address_source": "https://www.macedonianorthodoxdiocese.org.au/sv-dimitrij-solunski-volongong/"
+      "address_source": "https://www.macedonianorthodoxdiocese.org.au/sv-dimitrij-solunski-volongong/",
+      "phones": [
+        "(02) 4228 6672",
+        "0417 275 988"
+      ],
+      "contact_sources": [
+        "https://www.mocwstdimitrijasolunski.org.au/cms/contact-us.html"
+      ],
+      "contact_checked": "2026-12-13",
+      "emails": [
+        "secretary@mocwollongong.org.au"
+      ]
     },
     "au-ro-australia-nz-adelaide-saint-nicholas": {
       "emails": [
@@ -4207,7 +4218,14 @@
       "address": [
         "103 Ashleigh Ave, Frankston VIC 3199"
       ],
-      "address_source": "https://holy-trinity.org.au/pravoslavnaya-obshhina-rajona-frankston-shtat-victoria/"
+      "address_source": "https://holy-trinity.org.au/pravoslavnaya-obshhina-rajona-frankston-shtat-victoria/",
+      "phones": [
+        "0402554710"
+      ],
+      "contact_sources": [
+        "https://holy-trinity.org.au/pravoslavnaya-obshhina-rajona-frankston-shtat-victoria/"
+      ],
+      "contact_checked": "2026-12-13"
     },
     "au-russia-moscow-oakleigh-holy-trinity": {
       "address": [
@@ -4959,6 +4977,21 @@
       ],
       "contact_checked": "2026-12-13"
     },
+    "au-ukraine-ocu-adelaide-saint-michael": {
+      "address": [
+        "427 Port Road",
+        "Croydon. 5008. Adelaide, SA. Australia"
+      ],
+      "address_source": "https://www.uockp.net/parishes",
+      "phones": [
+        "(08) 8396 5626",
+        "0433 899 580"
+      ],
+      "contact_sources": [
+        "https://www.uockp.net/parishes"
+      ],
+      "contact_checked": "2026-12-13"
+    },
     "au-ukraine-ocu-banksia-saint-savvas": {
       "address": [
         "316 PRINCES HWY, BANKSIA, NSW. 2216."
@@ -4972,6 +5005,48 @@
       ],
       "contact_sources": [
         "https://www.stsavvaskalymnos.org/contact"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ukraine-ocu-blacktown-transfiguration": {
+      "address": [
+        "35A Kildare Road",
+        "Blacktown. 2148. Sydney, New South Wales, Australia"
+      ],
+      "address_source": "https://www.uockp.net/parishes",
+      "phones": [
+        "(02) 964 252 43"
+      ],
+      "contact_sources": [
+        "https://www.uockp.net/parishes"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ukraine-ocu-brisbane-saint-andrew": {
+      "address": [
+        "36 Primrose Street",
+        "Sherwood. 4075. Queensland. Australia"
+      ],
+      "address_source": "https://www.uockp.net/parishes",
+      "phones": [
+        "0402 260 986"
+      ],
+      "contact_sources": [
+        "https://www.uockp.net/parishes"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ukraine-ocu-newcastle-saint-basil": {
+      "address": [
+        "34 Morgan Street",
+        "Islington (Newcastle). 2296. New South Wales, Australia"
+      ],
+      "address_source": "https://www.uockp.net/parishes",
+      "phones": [
+        "0429 968 329"
+      ],
+      "contact_sources": [
+        "https://www.uockp.net/parishes"
       ],
       "contact_checked": "2026-12-13"
     }
