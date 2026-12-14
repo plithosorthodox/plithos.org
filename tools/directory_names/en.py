@@ -662,7 +662,7 @@ NAMES = {
     "uoc-zhytomyr": u"Zhytomyr Eparchy",
     "ocu-cherkasy": u"Cherkasy Eparchy",
     "ocu-chernihiv": u"Chernihiv Eparchy",
-    "ocu-chernivtsi": u"Chernivtsi Eparchy",
+    "ocu-chernivtsi": u"Chernivtsi-Bukovina Eparchy",
     "ocu-crimea": u"Crimea Eparchy",
     "ocu-dnipropetrovsk": u"Dnipropetrovsk Eparchy",
     "ocu-donetsk": u"Donetsk Eparchy",
@@ -2385,6 +2385,18 @@ NAMES.update(_UNITED_STATES_VIRGINIA_NAMES)
 del _UNITED_STATES_VIRGINIA_NAMES
 
 SEATS = {
+    "Rîbnița": u"Rîbnița",
+    "Ocnița": u"Ocnița",
+    "Lipcani": u"Lipcani",
+    "Edineț": u"Edineț",
+    "Briceni": u"Briceni",
+    "Bender": u"Bender",
+    "Chora": u"Chora",
+    "Drochia": u"Drochia",
+    "Dubăsari": u"Dubăsari",
+    "Durlești": u"Durlești",
+    "Florești": u"Florești",
+    "Rîșcani": u"Rîșcani",
     "Curitiba": u"Curitiba",
     "Nikortsminda": u"Nikortsminda",
     "Sachkhere": u"Sachkhere",

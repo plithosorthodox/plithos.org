@@ -1015,7 +1015,9 @@
       "https://patriarchia.ru/org/265",
       "https://mospat.ru/en/documents/92097-xi-the-autonomous-churches/",
       "https://orthodoxchina.cn/_data/lib/books/500/26/mysli_patriarh_upr_2021_1.pdf#page=98"
-    ]
+    ],
+    "site": "https://patriarchia.ru/org/265",
+    "site_of": "russia"
   },
   "cn-labdarin": {
     "address": [
@@ -1545,6 +1547,9 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ep-constantinople": {
+    "address": []
+  },
   "ep-crete": {
     "emails": [
       "iak@iak.gr"
@@ -1733,6 +1738,14 @@
       "https://ec-patr.org/entities/iera-mitropoli-gallias/",
       "https://mgro.fr/fr/contact/"
     ]
+  },
+  "ep-ganos-chora": {
+    "address": [
+      "Hoşköy Mah., Tekel Cad. No. 17",
+      "59570 Şarköy-Tekirdağ"
+    ],
+    "address_source": "https://ec-patr.org/entities/iera-mitropoli-ganou-kai-horas/",
+    "seat": "Chora"
   },
   "ep-germany": {
     "emails": [
@@ -2987,6 +3000,20 @@
       "https://www.orthodoxy.ge/tsnobarebi/eparqiebi/akhalkalaki.htm"
     ]
   },
+  "ge-belgium-holland": {
+    "emails": [
+      "dossiteozy@yahoo.fr"
+    ],
+    "phones": [
+      "+32.2/201.99.50"
+    ],
+    "contact_sources": [
+      "https://orthodoxia.be/fr/conference-episcopale-orthodoxe-du-benelux/membres/",
+      "https://patriarchate.ge/news/3337",
+      "https://mzk.ge/ge/news/91299-mitropoliti-grigoli-belgiisa-da-holandiis-eparkiis-kartul-samrevloebs-etsvia"
+    ],
+    "contact_checked": "2026-12-14"
+  },
   "ge-bodbe": {
     "founded": [
       "ბოდბის ეპარქია 1925 წლის 22 ოქტომბრის საქართველოს საკათალიკოსო საბჭოს დადგენილებით გამოეყო ალავერდის ეპარქიას."
@@ -3028,6 +3055,17 @@
       "https://orthodoxy.ge/samartali/oqmi_18-08-03.htm"
     ]
   },
+  "ge-gori": {
+    "founded": [
+      "2013 წლის 11 ოქტომბერს",
+      "გორისა და ატენის"
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://tabula.ge/ge/news/556903-sakartvelos-sapatriarkom-sinodis-skhdomis-okmi"
+    ]
+  },
   "ge-gurjaani": {
     "founded": [
       "18 აგვისტო, 2003",
@@ -3048,6 +3086,17 @@
       "https://patriarchate.ge/",
       "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
       "https://patriarchate.ge/news/1515"
+    ]
+  },
+  "ge-manglisi": {
+    "founded": [
+      "2013 წლის 11 ოქტომბერს",
+      "მანგლისისა და თეთრიწყაროს"
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://tabula.ge/ge/news/556903-sakartvelos-sapatriarkom-sinodis-skhdomis-okmi"
     ]
   },
   "ge-marneuli": {
@@ -3071,6 +3120,17 @@
       "https://patriarchate.ge/",
       "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
       "https://tabula.ge/ge/news/556903-sakartvelos-sapatriarkom-sinodis-skhdomis-okmi"
+    ]
+  },
+  "ge-mestia": {
+    "founded": [
+      "17 ოქტომბერი, 2002",
+      "დაარსდა ცაგერისა და ლენტეხის ეპარქია და მესტიისა და ზემო სვანეთის ეპარქია."
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://www.orthodoxy.ge/samartali/oqmi_17-10-02.htm"
     ]
   },
   "ge-nikortsminda": {
@@ -3113,6 +3173,51 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ge-ruisi": {
+    "founded": [
+      "2013 წლის 11 ოქტომბერს",
+      "რუისისა და ურბნისის ეპარქია"
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://tabula.ge/ge/news/556903-sakartvelos-sapatriarkom-sinodis-skhdomis-okmi"
+    ]
+  },
+  "ge-rustavi": {
+    "founded": [
+      "2013 წლის 11 ოქტომბერს",
+      "რუსთავის ეპარქია"
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://tabula.ge/ge/news/556903-sakartvelos-sapatriarkom-sinodis-skhdomis-okmi"
+    ]
+  },
+  "ge-sagarejo": {
+    "founded": [
+      "18 აგვისტო, 2003",
+      "დააარსა ახალი ეპარქიები",
+      "საგარეჯოსა და ნინოწმიდის"
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://orthodoxy.ge/samartali/oqmi_18-08-03.htm"
+    ]
+  },
+  "ge-samtavisi": {
+    "founded": [
+      "2013 წლის 11 ოქტომბერს",
+      "სამთავისისა და კასპის ეპარქიად"
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://tabula.ge/ge/news/556903-sakartvelos-sapatriarkom-sinodis-skhdomis-okmi"
+    ]
+  },
   "ge-senaki": {
     "founded": [
       "18 აგვისტო, 2003",
@@ -3149,6 +3254,28 @@
       "https://patriarchate.ge/sinodi/member/13"
     ]
   },
+  "ge-surami": {
+    "founded": [
+      "სურამისა და ხაშურის ეპარქია 2013 წლის 11 ოქტომბერს საქართველოს მართლმადიდებელი ეკლესიის წმინდა სინოდის გადაწყვეტილებით დაარსდა."
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://mzk.ge/ge/news/90954-suramisa-da-khashuris-eparkiis-daarsebidan-13-tseli-shesrulda"
+    ]
+  },
+  "ge-tianeti": {
+    "founded": [
+      "18 აგვისტო, 2003",
+      "დააარსა ახალი ეპარქიები",
+      "ფშავ-ხევსურეთისა და თიანეთის"
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://orthodoxy.ge/samartali/oqmi_18-08-03.htm"
+    ]
+  },
   "ge-tqibuli": {
     "founded": [
       "21 დეკემბერი, 2006",
@@ -3169,6 +3296,17 @@
       "https://patriarchate.ge/",
       "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
       "https://www.orthodoxy.ge/samartali/oqmi_17-10-02.htm"
+    ]
+  },
+  "ge-tsalka": {
+    "founded": [
+      "2013 წლის 11 ოქტომბერს",
+      "აგარაკ-წალკის"
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://tabula.ge/ge/news/556903-sakartvelos-sapatriarkom-sinodis-skhdomis-okmi"
     ]
   },
   "georgia": {
@@ -4196,6 +4334,14 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "md-basarabia-sud-cahul-deanery": {
+    "seat": "Cahul",
+    "sources": [
+      "https://www.episcopiabasarabieidesud.md/",
+      "https://www.episcopiabasarabieidesud.md/manastiri/1/protopopiatul_cahul",
+      "https://episcopiabasarabieidesud.md/articol/110"
+    ]
+  },
   "md-basarabia-sud-cimislia-deanery": {
     "seat": "Cimișlia",
     "sources": [
@@ -4235,6 +4381,20 @@
     "sources": [
       "https://episcopiasud.md/ro/protopopiate/",
       "https://mitropolia.md/eparhii/"
+    ]
+  },
+  "md-bom-bender-deanery": {
+    "seat": "Bender"
+  },
+  "md-bom-briceni-sector-i-deanery": {
+    "seat": "Briceni"
+  },
+  "md-bom-briceni-sector-ii-deanery": {
+    "seat": "Lipcani",
+    "sources": [
+      "https://eparhia-edinet.md/blagocinii/",
+      "https://eparhia-edinet.md/portfolio/blagocinia-briceni-sector-ii/",
+      "https://eparhia-edinet.md/slujitor/prot-mitr-lilian-ciubatii-blagocin/"
     ]
   },
   "md-bom-cahul-deanery": {
@@ -4288,6 +4448,9 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "md-bom-central-deanery": {
+    "seat": "Tiraspol"
+  },
   "md-bom-chisinau-deanery": {
     "emails": [
       "cheibas.vadim@gmail.com"
@@ -4340,7 +4503,11 @@
     "contact_sources": [
       "https://eparhiasoroca.md/protopopiate/drochia/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "seat": "Drochia"
+  },
+  "md-bom-edinet-sector-i-deanery": {
+    "seat": "Edineț"
   },
   "md-bom-floresti-deanery": {
     "phones": [
@@ -4354,7 +4521,8 @@
     "contact_sources": [
       "https://eparhiasoroca.md/protopopiate/floresti/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "seat": "Florești"
   },
   "md-bom-gagauzia-deanery": {
     "phones": [
@@ -4397,7 +4565,8 @@
     "contact_sources": [
       "https://mitropolia.md/protopopiate/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "seat": "Durlești"
   },
   "md-bom-leova-deanery": {
     "phones": [
@@ -4423,6 +4592,9 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "md-bom-ocnita-sector-ii-deanery": {
+    "seat": "Ocnița"
+  },
   "md-bom-orhei-deanery": {
     "emails": [
       "prot.iulian@yandex.ru"
@@ -4445,6 +4617,9 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "md-bom-ribnita-deanery": {
+    "seat": "Rîbnița"
+  },
   "md-bom-riscani-deanery": {
     "phones": [
       "+373 780 01 996"
@@ -4457,7 +4632,8 @@
     "contact_sources": [
       "https://eparhiasoroca.md/protopopiate/riscani/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "seat": "Rîșcani"
   },
   "md-bom-soldanesti-deanery": {
     "phones": [
@@ -4481,7 +4657,8 @@
     "contact_sources": [
       "https://eparhiasoroca.md/protopopiate/soroca/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "seat": "Soroca"
   },
   "md-bom-stefan-voda-deanery": {
     "phones": [
@@ -4513,6 +4690,9 @@
       "https://mitropolia.md/protopopiate/"
     ],
     "contact_checked": "2026-12-13"
+  },
+  "md-bom-tiraspol-dubasari-deanery": {
+    "seat": "Dubăsari"
   },
   "md-bom-ungheni-deanery": {
     "phones": [
@@ -4982,7 +5162,8 @@
       "просп. князя Володимира, 3",
       "09100, Київська обл., м. Біла Церква"
     ],
-    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=130"
+    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=130",
+    "seat": "Bila Tserkva"
   },
   "ocu-cherkasy": {
     "emails": [
@@ -4999,7 +5180,8 @@
       "вул. Слави, 10",
       "18002, м. Черкаси"
     ],
-    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=146"
+    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=146",
+    "seat": "Cherkasy"
   },
   "ocu-chernihiv": {
     "emails": [
@@ -5029,7 +5211,15 @@
       "вул. Заньковецької, 22",
       "58002, м. Чернівці"
     ],
-    "address_source": "https://www.pomisna-ch.info/?page_id=44"
+    "address_source": "https://www.pomisna-ch.info/?page_id=44",
+    "site": "https://www.pomisna-ch.info/",
+    "local": "Чернівецько-Буковинська єпархія",
+    "seat": "Chernivtsi",
+    "sources": [
+      "https://www.pomisna-ch.info/?page_id=44",
+      "https://www.pomisna.info/uk/document-post/dokumenty-zasidannya-svyashhennogo-synodu-7-bereznya-2024-r/",
+      "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=147"
+    ]
   },
   "ocu-crimea": {
     "emails": [
@@ -5105,7 +5295,8 @@
       "вул. Грюнвальдська, 3",
       "76018, м. Івано-Франківськ"
     ],
-    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=136"
+    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=136",
+    "seat": "Ivano-Frankivsk"
   },
   "ocu-kamianets-podilskyi": {
     "phones": [
@@ -5119,7 +5310,13 @@
       "площа Вірменський ринок, 4",
       "32300, Хмельницька обл., м. Кам’янець-Подільський"
     ],
-    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=137"
+    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=137",
+    "seat": "Kamianets-Podilskyi",
+    "sources": [
+      "https://www.pomisna.info/uk/document-post/dokumenty-zasidannya-svyashhennogo-synodu-2-lyutogo-2024-r/",
+      "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=137",
+      "https://www.pomisna.info/uk/vsi-novyny/ofitsijne-povidomlennya-pro-zasidannya-svyashhennogo-synodu-2-lyutogo-2024-r/"
+    ]
   },
   "ocu-kharkiv": {
     "emails": [
@@ -5172,7 +5369,8 @@
       "вул. Козацька, 69",
       "29009, м. Хмельницький"
     ],
-    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=146"
+    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=146",
+    "seat": "Khmelnytskyi"
   },
   "ocu-kirovohrad": {
     "emails": [
@@ -5184,7 +5382,12 @@
     "contact_sources": [
       "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=137"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "seat": "Kropyvnytskyi",
+    "sources": [
+      "https://www.pomisna.info/uk/tserkva/karta-yeparhij/",
+      "https://gre4ka.info/statti/velykden-yak-nadiya-na-normalnist-rozmova-z-arhiyepyskopom-markom-pro-radist-i-vtraty/"
+    ]
   },
   "ocu-kolomyia": {
     "emails": [
@@ -5237,7 +5440,8 @@
       "вул. Грушевського, 2",
       "79005, м. Львів"
     ],
-    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=139"
+    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=139",
+    "seat": "Lviv"
   },
   "ocu-mukachevo": {
     "emails": [
@@ -5268,7 +5472,8 @@
       "вул. Садова, 12",
       "54055, м. Миколаїв"
     ],
-    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=140"
+    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=140",
+    "seat": "Mykolaiv"
   },
   "ocu-odesa": {
     "emails": [
@@ -5286,7 +5491,8 @@
       "вул. Пастера, 5",
       "65023, м. Одеса"
     ],
-    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=141"
+    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=141",
+    "seat": "Odesa"
   },
   "ocu-pereiaslav": {
     "emails": [
@@ -5340,7 +5546,8 @@
       "вул. Словацького, 12",
       "33028, Рівненська обл., м. Рівне"
     ],
-    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=143"
+    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=143",
+    "seat": "Rivne"
   },
   "ocu-sumy": {
     "emails": [
@@ -5357,7 +5564,8 @@
       "вул. Холодногорська, 6",
       "40004, м. Суми"
     ],
-    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=143"
+    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=143",
+    "seat": "Sumy"
   },
   "ocu-ternopil": {
     "emails": [
@@ -5420,7 +5628,8 @@
       "вул. А. Медвідь, 2",
       "21036, м. Вінниця"
     ],
-    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=130"
+    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=130",
+    "seat": "Vinnytsia"
   },
   "ocu-vinnytsia-bar": {
     "emails": [
@@ -5450,7 +5659,8 @@
       "проїзд Павла Корнелюка, 7-а",
       "21022, м. Вінниця"
     ],
-    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=131"
+    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=131",
+    "seat": "Vinnytsia"
   },
   "ocu-volodymyr-volynskyi": {
     "emails": [
@@ -5467,7 +5677,8 @@
       "вул. Миколаївська, 14",
       "44701, Волинська обл., м. Володимир"
     ],
-    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=132"
+    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=132",
+    "seat": "Volodymyr"
   },
   "ocu-volyn": {
     "emails": [
@@ -5485,7 +5696,8 @@
     "contact_sources": [
       "https://pravoslaviavolyni.org.ua/kontakty"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "seat": "Lutsk"
   },
   "ocu-vyshhorod": {
     "phones": [
@@ -5511,7 +5723,13 @@
     "contact_sources": [
       "https://www.pomisna.info/uk/episcopate-post/varsonofij-rudnik/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "address": [
+      "88000, Закарпатська область, Ужгородський район, місто Ужгород",
+      "вулиця Станційна, 16 А"
+    ],
+    "address_source": "https://www.pomisna.info/uk/document-post/dokumenty-zasidannya-svyashhennogo-synodu-13-lypnya-2026-r/",
+    "seat": "Uzhhorod"
   },
   "ocu-zaporizhzhia": {
     "emails": [
@@ -5524,7 +5742,13 @@
     "contact_sources": [
       "https://www.pomisna.info/uk/vsi-novyny/vyznacheno-sklad-svyashhennogo-synodu-na-zymovyj-synodalnyj-period-2026-r/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "seat": "Zaporizhzhia",
+    "sources": [
+      "https://www.pomisna.info/uk/tserkva/karta-yeparhij/",
+      "https://www.pomisna.info/uk/document-post/dokumenty-zasidannya-svyashhennogo-synodu-14-lypnya-shlyahom-telekonferentsiyi-ta-26-lypnya-2023-r/",
+      "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=135"
+    ]
   },
   "ocu-zhytomyr-ovruch": {
     "emails": [
@@ -5536,7 +5760,13 @@
     "contact_sources": [
       "https://saint.in.ua/contacts"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "seat": "Zhytomyr",
+    "sources": [
+      "https://www.pomisna.info/uk/tserkva/karta-yeparhij/",
+      "https://saint.in.ua/contacts",
+      "https://saint.in.ua/blahochynnya"
+    ]
   },
   "ocu-zhytomyr-polissia": {
     "emails": [
@@ -5674,7 +5904,16 @@
     "contact_sources": [
       "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-ardealului/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "Reînființarea Episcopiei Alba Iuliei a fost hotărâtă de Sfântul Sinod în 16 octombrie 1975.",
+      "În anul 1998, eparhia a fost ridicată la rangul de arhiepiscopie."
+    ],
+    "sources": [
+      "https://patriarhia.ro/en/organization-of-the-romanian-orthodox-church/metropolises/metropolis-of-transylvania/",
+      "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-ardealului/",
+      "https://next.basilica.ro/arhiepiscopia-alba-iuliei-50-ani-reactivare-eveniment-festiv/"
+    ]
   },
   "ro-alexandria-teleorman": {
     "emails": [
@@ -5710,7 +5949,18 @@
     "contact_sources": [
       "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-munteniei-si-dobrogei/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "în anul 1990",
+      "a hotărât reînființarea Episcopiei Argeșului",
+      "În anul 2009",
+      "Episcopia Argeşului şi Muscelului a fost ridicată la treapta de Arhiepiscopie"
+    ],
+    "sources": [
+      "https://patriarhia.ro/en/organization-of-the-romanian-orthodox-church/metropolises/metropolis-of-muntenia-and-dobrudja/",
+      "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-munteniei-si-dobrogei/",
+      "https://arhiva.basilica.ro/o-faclie-de-inviere-peste-veacuri-catedrala-de-la-curtea-de-arges/"
+    ]
   },
   "ro-balti": {
     "emails": [
@@ -5760,7 +6010,17 @@
     "contact_sources": [
       "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-munteniei-si-dobrogei/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "reședința mitropolitană va fi mutată iarăși, de data aceasta de la Târgoviște la București",
+      "8 iunie 1668",
+      "De atunci putem vorbi de Arhiepiscopia Bucureștilor"
+    ],
+    "sources": [
+      "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/eparhii/",
+      "https://arhiepiscopiabucurestilor.ro/",
+      "https://arhiva.basilica.ro/aniversarea-a-650-de-ani-de-existenta-a-mitropoliei-tarii-romanesti/"
+    ]
   },
   "ro-buzau": {
     "emails": [
@@ -5773,7 +6033,16 @@
     "contact_sources": [
       "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-munteniei-si-dobrogei/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "Întemeiat în anul 1502 ca Episcopie sufragană a Mitropoliei Ungrovlahiei",
+      "scaunul vlădicesc de la Buzău a fost ridicat în anul 2009 la rangul de Arhiepiscopie"
+    ],
+    "sources": [
+      "https://patriarhia.ro/en/organization-of-the-romanian-orthodox-church/metropolises/metropolis-of-muntenia-and-dobrudja/",
+      "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-munteniei-si-dobrogei/",
+      "https://arhiepiscopiabzvn.ro/istoric.html"
+    ]
   },
   "ro-canada": {
     "emails": [
@@ -5832,7 +6101,15 @@
     "contact_sources": [
       "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-clujului-maramuresului-si-salajului/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "Eparhia Vadului, Feleacului şi Clujului se va reînfiinţa în 1921"
+    ],
+    "sources": [
+      "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/eparhii/",
+      "https://mitropolia-clujului.ro/",
+      "https://mitropolia-clujului.ro/reintemeietorii/"
+    ]
   },
   "ro-covasna": {
     "emails": [
@@ -5857,7 +6134,16 @@
     "contact_sources": [
       "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-olteniei/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "La 24 mai 1947 Adunarea Deputaţilor vota Legea nr. 196",
+      "prin care se înfiinţa Arhiepiscopia Craiovei"
+    ],
+    "sources": [
+      "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/eparhii/",
+      "https://mitropoliaolteniei.ro/",
+      "https://mitropoliaolteniei.ro/despre/arhiepiscopia-craiovei/istoric/"
+    ]
   },
   "ro-dacia-felix": {
     "emails": [
@@ -5908,7 +6194,16 @@
     "contact_sources": [
       "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-munteniei-si-dobrogei/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "Înfiintarea noii Episcopii a Giurgiului",
+      "prin aprobarea acesteia de catre Sfântul Sinod al Bisericii Ortodoxe Române din 23 februarie 2003"
+    ],
+    "sources": [
+      "https://patriarhia.ro/en/organization-of-the-romanian-orthodox-church/metropolises/metropolis-of-muntenia-and-dobrudja/",
+      "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-munteniei-si-dobrogei/",
+      "https://episcopiagiurgiului.ro/catedrala-episcopala/"
+    ]
   },
   "ro-great-britain": {
     "emails": [
@@ -5991,7 +6286,15 @@
     "contact_sources": [
       "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-munteniei-si-dobrogei/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "Eparhia Dunării de Jos a fost înfiinţată la 1864, prin Decretul nr. 1617 din 17 noiembrie"
+    ],
+    "sources": [
+      "https://patriarhia.ro/en/organization-of-the-romanian-orthodox-church/metropolises/metropolis-of-muntenia-and-dobrudja/",
+      "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-munteniei-si-dobrogei/",
+      "https://www.edj.ro/noiembrie-2009/1318-145-de-ani-de-la-infiintarea-eparhiei-dunrii-de-jos"
+    ]
   },
   "ro-maramures": {
     "emails": [
@@ -6027,7 +6330,16 @@
     "contact_sources": [
       "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-ardealului/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "promulgată, la 30 august 1920 prin Decret regal",
+      "Vechea Episcopie Ortodoxă din Oradea Mare, în ţinutul Bihorului, se restatorniceşte în drepturile sale de odinioară"
+    ],
+    "sources": [
+      "https://patriarhia.ro/en/organization-of-the-romanian-orthodox-church/metropolises/metropolis-of-transylvania/",
+      "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-ardealului/",
+      "https://www.eparhiaortodoxaoradea.ro/centrul-eparhial/istoricul-episcopiei-oradiei"
+    ]
   },
   "ro-ramnic": {
     "emails": [
@@ -6088,7 +6400,16 @@
     "contact_sources": [
       "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-ardealului/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "în anul 1761",
+      "au acceptat reactivarea vechiului scaun ierarhic de la Alba Iulia, dar numai la rangul de episcopie, cu sediul la Sibiu"
+    ],
+    "sources": [
+      "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/eparhii/",
+      "https://mitropolia-ardealului.ro/",
+      "https://mitropolia-ardealului.ro/istoric/"
+    ]
   },
   "ro-slatina": {
     "emails": [
@@ -6103,7 +6424,15 @@
     "contact_sources": [
       "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-olteniei/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "Începând cu data de 1 februarie 2008 și-a început activitatea nou înființată Episcopie a Slatinei"
+    ],
+    "sources": [
+      "https://patriarhia.ro/en/organization-of-the-romanian-orthodox-church/metropolises/metropolis-of-oltenia/",
+      "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-olteniei/",
+      "https://arhiva.basilica.ro/ridicarea-eparhiei-ramnicului-la-rang-de-arhiepiscopie/"
+    ]
   },
   "ro-slobozia": {
     "emails": [
@@ -6116,7 +6445,17 @@
     "contact_sources": [
       "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-munteniei-si-dobrogei/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "Sfântul Sinod, în şedinţa sa de lucru din 6-8 iulie 1993",
+      "înfiinţarea unei noi episcopii",
+      "cu denumirea Episcopia Sloboziei şi Călăraşilor"
+    ],
+    "sources": [
+      "https://patriarhia.ro/en/organization-of-the-romanian-orthodox-church/metropolises/metropolis-of-muntenia-and-dobrudja/",
+      "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-munteniei-si-dobrogei/",
+      "https://sf-esc.ro/istoric"
+    ]
   },
   "ro-south-bessarabia": {
     "emails": [
@@ -6167,7 +6506,15 @@
       "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-munteniei-si-dobrogei/",
       "https://arhiepiscopiatargovistei.ro/organizare-administrativa/centrul-eparhial/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "în ședința sa din 4 aprilie 1990, a hotărât reînființarea Eparhiei Târgoviștei, cu titlul de Arhiepiscopie"
+    ],
+    "sources": [
+      "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-munteniei-si-dobrogei/",
+      "https://arhiepiscopiatargovistei.ro/",
+      "https://biblioteca-digitala.ro/reviste/sf-sinod-glasul-bisericii/glasul-bisericii_LVI_01-04_2000.pdf#page=154"
+    ]
   },
   "ro-timisoara": {
     "emails": [
@@ -6179,7 +6526,16 @@
     "contact_sources": [
       "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-banatului/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "reînfiinţarea episcopiei din Timişoara (1939)",
+      "ridicarea ei la rangul de arhiepiscopie şi totodată crearea Mitropoliei Banatului la data de 3 iulie 1947"
+    ],
+    "sources": [
+      "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/eparhii/",
+      "https://mitropolia-banatului.ro/",
+      "https://mitropolia-banatului.ro/scurt-istoric-al-vietii-religioase-din-banat/"
+    ]
   },
   "ro-tomis": {
     "phones": [
@@ -6189,7 +6545,16 @@
     "contact_sources": [
       "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-munteniei-si-dobrogei/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "reînființarea Episcopiei Constanței în 1923",
+      "În anul 1990, Arhiepiscopia Tomisului cu cele două județe dobrogene, Constanța și Tulcea, va deveni eparhie de sine stătătoare"
+    ],
+    "sources": [
+      "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/eparhii/",
+      "https://arhiepiscopiatomisului.ro/",
+      "https://arhiepiscopiatomisului.ro/2022/01/31/protoierieria-i-constanta/"
+    ]
   },
   "ro-tulcea": {
     "emails": [
@@ -6201,7 +6566,15 @@
     "contact_sources": [
       "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-munteniei-si-dobrogei/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "eparhie înființată încă din 15 aprilie 2004 și validată de Adunarea Națională Bisericească în data de 4 martie 2005"
+    ],
+    "sources": [
+      "https://patriarhia.ro/en/organization-of-the-romanian-orthodox-church/metropolises/metropolis-of-muntenia-and-dobrudja/",
+      "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-munteniei-si-dobrogei/",
+      "https://arhiepiscopiabucurestilor.ro/patriarhul-romaniei/cuvantul-chiriarhului/patriarhul-daniel-despre-episcopul-tulcii-un-ierarh"
+    ]
   },
   "ro-ukrainian-vicariate": {
     "phones": [
@@ -6210,7 +6583,15 @@
     "contact_sources": [
       "https://vicariatulortodoxucrainean.ro/protopopiat-sighet/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "pe data de 16 martie 1990, Cancelaria Sfântului Sinod emite actul oficial (Nr. 1432) de reînființare a Vicariatului Ortodox Ucrainean"
+    ],
+    "sources": [
+      "https://patriarhia.ro/en/dioceses/vicariatul-ortodox-ucrainean/",
+      "https://vicariatulortodoxucrainean.ro/",
+      "https://next.basilica.ro/vicariatul-ortodox-ucrainean-al-patriarhiei-romane-a-implinit-35-de-ani-de-la-reactivare/"
+    ]
   },
   "ro-western-europe": {
     "emails": [
@@ -9073,6 +9454,15 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ru-south-africa": {
+    "site": "https://exarchate-africa.ru/dioceses_cat/yuzhno-afrikanskaya-eparhiya/",
+    "site_of": "ru-exarchate-africa",
+    "sources": [
+      "https://patriarchia.ru/org/567",
+      "https://exarchate-africa.ru/",
+      "https://exarchate-africa.ru/dioceses_cat/yuzhno-afrikanskaya-eparhiya/"
+    ]
+  },
   "ru-south-america-rocor": {
     "emails": [
       "episkop.ioann@gmail.com"
@@ -10048,7 +10438,22 @@
     "address": [
       "Алеја Светог Саве 3, 78000 Бања Лука"
     ],
-    "address_source": "https://vladars.rs/sr-SP-Cyrl/Vlada/rsv/crkveivjerzajed/spc/Pages/default.aspx"
+    "address_source": "https://vladars.rs/sr-SP-Cyrl/Vlada/rsv/crkveivjerzajed/spc/Pages/default.aspx",
+    "phones": [
+      "+387 51/305-709"
+    ],
+    "contact_sources": [
+      "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+      "https://vladars.rs/sr-SP-Cyrl/Vlada/rsv/crkveivjerzajed/spc/Pages/default.aspx"
+    ],
+    "contact_checked": "2026-12-14",
+    "site": "https://spc.rs/eparhije-srpske-pravoslavne-crkve/#ep-eparhija-banjalucka",
+    "site_of": "serbia",
+    "sources": [
+      "http://arhiva.spc.rs/sr/linkovi/linkovi_eparhija.html",
+      "https://vladars.rs/sr-SP-Cyrl/Vlada/rsv/crkveivjerzajed/spc/Pages/default.aspx",
+      "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019"
+    ]
   },
   "sr-belgrade-karlovci": {
     "emails": [
@@ -10324,7 +10729,30 @@
     ]
   },
   "sr-scandinavia": {
-    "founded": "2024"
+    "founded": "2024",
+    "emails": [
+      "vladika.dositej@gmail.com"
+    ],
+    "phones": [
+      "08-722 99 30"
+    ],
+    "contact_sources": [
+      "https://www.skr.org/medlemskyrkor/serbisk-ortodoxa-kyrkan/",
+      "https://www.crkva.se/razno/kontakt.htm",
+      "https://spc.rs/sr/news/18068.slava-manastira-pokrova-presvete-bogorodice-u-svedskoj.html"
+    ],
+    "contact_checked": "2026-12-14",
+    "address": [
+      "Bägerstavägen 68",
+      "120 47 ENSKEDE GÅRD"
+    ],
+    "address_source": "https://www.skr.org/medlemskyrkor/serbisk-ortodoxa-kyrkan/",
+    "site": "https://www.crkva.se/razno/kontakt.htm",
+    "sources": [
+      "https://spc.rs/sr/news/3/11107.saopstenje-za-javnost-svetog-arhijerejskog-sabora-srpske-pravoslavne-crkve.html",
+      "https://spc.rs/en/news/news-release/12586.communique-of-the-holy-assembly-of-bishops-of-the-serbian-orthodox-church.html",
+      "https://www.skr.org/medlemskyrkor/serbisk-ortodoxa-kyrkan/"
+    ]
   },
   "sr-srem": {
     "emails": [
@@ -10371,7 +10799,15 @@
     "address": [
       "Piata Unirii 4, Timişoara"
     ],
-    "address_source": "https://adatbank.ro/regio/ispmn/institutii/?oldal=org%7C125"
+    "address_source": "https://adatbank.ro/regio/ispmn/institutii/?oldal=org%7C125",
+    "founded": [
+      "Делови ових епархија у Румунији одлуком Светог архијерејског сабора (1969) спојени су у Темишварску епархију, са седиштем у Темишвару."
+    ],
+    "sources": [
+      "http://arhiva.spc.rs/sr/linkovi/linkovi_eparhija.html",
+      "https://adatbank.ro/regio/ispmn/institutii/?oldal=org%7C125",
+      "https://bogoslovlje.pbf.rs/wp-content/uploads/2024/08/1996-09.pdf#page=5"
+    ]
   },
   "sr-timok": {
     "emails": [
