@@ -186,7 +186,13 @@
     "contact_sources": [
       "https://iglesiaortodoxa.ar/contacto"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "site": "https://iglesiaortodoxa.ar/",
+    "sources": [
+      "https://antiochpatriarchate.org/en/category/68/",
+      "https://antiochpatriarchate.org/en/category/archdioceses/64/",
+      "https://iglesiaortodoxa.ar/contacto"
+    ]
   },
   "an-byblos": {
     "emails": [
@@ -327,7 +333,13 @@
       "https://www.antiochpatriarchate.org/images/pages/dalil-2025-final-6762a4777cc942024-12-18-12-31-19.pdf#page=235",
       "https://iglesiaortodoxa.ar/patriarcado"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "site": "https://www.arquidioceseortodoxa.com.br/",
+    "sources": [
+      "https://antiochpatriarchate.org/en/category/79/",
+      "https://antiochpatriarchate.org/en/category/archdioceses/64/",
+      "https://www.arquidioceseortodoxa.com.br/"
+    ]
   },
   "an-tyre-sidon": {
     "phones": [
@@ -402,6 +414,20 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ax-benin": {
+    "emails": [
+      "orthodoxeveche.benin@gmail.com"
+    ],
+    "phones": [
+      "+2290195371928",
+      "+22898081919"
+    ],
+    "contact_sources": [
+      "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-mpenin-togko-kai-mpoyrkina-faso/",
+      "https://web.arcep.bj/passage-des-numero-a-10-chiffre/"
+    ],
+    "contact_checked": "2026-12-14"
+  },
   "ax-brazzaville": {
     "emails": [
       "imbrazzaville@yahoo.com"
@@ -434,6 +460,15 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ax-caesarea": {
+    "phones": [
+      "+306945883915"
+    ],
+    "contact_sources": [
+      "https://www.patriarchateofalexandria.com/archdioceses/era-mitropolis-kaisareias/"
+    ],
+    "contact_checked": "2026-12-14"
+  },
   "ax-cameroon": {
     "emails": [
       "gregoriosfr@yahoo.gr"
@@ -451,6 +486,9 @@
       "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-karthagenis/"
     ],
     "contact_checked": "2026-12-13"
+  },
+  "ax-cyrene": {
+    "founded": "Την 6η Οκτωβρίου 2009 η πάλαι ποτέ διαλάμψασα Επισκοπής Κυρήνης ανυψώθη σε εν ενεργεία Μητρόπολη"
   },
   "ax-diospolis": {
     "phones": [
@@ -478,6 +516,13 @@
       "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-ermoypoleos/"
     ],
     "contact_checked": "2026-12-13"
+  },
+  "ax-gaborone": {
+    "address": [
+      "Plot 18694, Masokwe Str.",
+      "Gaborone West, BOTSWANA"
+    ],
+    "address_source": "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-botswana/?lang=en"
   },
   "ax-guinea": {
     "emails": [
@@ -508,7 +553,8 @@
     "contact_sources": [
       "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-ilioypoleos/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": "Την 23ην Νοεμβρίου 2013, σεπτή προτάσει της Α.Θ.Μ., η πάλαι ποτέ διαλάμψασα Επισκοπή Ηλιουπόλεως ανυψώθη σε εν ενεργεία Μητρόπολη"
   },
   "ax-jinja": {
     "emails": [
@@ -556,7 +602,8 @@
     "contact_sources": [
       "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-kanagkas/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": "τῆς νεοσυσταθείσης, το 2018, Μητροπόλεως Κανάνγκας"
   },
   "ax-kinshasa": {
     "emails": [
@@ -903,6 +950,12 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "cn-labdarin": {
+    "address": [
+      "呼伦贝尔市额尔古纳市哈撒尔路2号"
+    ],
+    "address_source": "https://www.amap.com/place/B0FFFR0HDP"
+  },
   "constantinople": {
     "emails": [
       "patriarchate@ec-patr.org"
@@ -1210,9 +1263,13 @@
       "(404) 634 - 9345"
     ],
     "contact_sources": [
-      "https://atlmetropolis.org/contact-us"
+      "https://atlmetropolis.org/contact-us",
+      "https://www.atlmetropolis.org/parish-administration"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "chancellor@atlmetropolis.org"
+    ]
   },
   "ep-austria": {
     "emails": [
@@ -1286,7 +1343,8 @@
     "contact_sources": [
       "https://ortodoxia.com.ar/contacto/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "site": "https://ortodoxia.com.ar/"
   },
   "ep-canada": {
     "emails": [
@@ -1373,7 +1431,16 @@
     "contact_sources": [
       "https://www.denver.goarch.org/metropolis-staff"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "site": "https://www.denver.goarch.org/",
+    "founded": [
+      "Established in 1979"
+    ],
+    "sources": [
+      "https://ec-patr.org/en/entities/holy-metropolis-of-denver/",
+      "https://ec-patr.org/entities/iera-mitropoli-ntenver/",
+      "https://www.denver.goarch.org/about/metropolis"
+    ]
   },
   "ep-derkoi": {
     "emails": [
@@ -1397,9 +1464,14 @@
     ],
     "address_source": "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/metropolises",
     "contact_sources": [
-      "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/metropolises"
+      "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/metropolises",
+      "https://www.detroit.goarch.org/uploads/6/5/2/9/65299921/03_shepherds_staff_-christmas_2020.pdf#page=10"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "office@detroit.goarch.org"
+    ],
+    "site": "https://www.detroit.goarch.org/"
   },
   "ep-didymoteichon": {
     "emails": [
@@ -1841,7 +1913,8 @@
     "contact_sources": [
       "https://arzobispado.org/contact-us/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "site": "https://arzobispado.org/"
   },
   "ep-mithymna": {
     "emails": [
@@ -1897,7 +1970,15 @@
     "contact_sources": [
       "https://www.stirene.org/contact-us.html"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "stirene@stirene.org"
+    ],
+    "address": [
+      "36-07 23rd Avenue",
+      "Astoria, NY 11105-1916"
+    ],
+    "address_source": "https://www.stirene.org/contact-us.html"
   },
   "ep-mon-vlatades": {
     "emails": [
@@ -2075,7 +2156,11 @@
     "contact_sources": [
       "https://www.pittsburgh.goarch.org/metropolis-staff"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "chancellor@pittsburgh.goarch.org"
+    ],
+    "site": "https://www.pittsburgh.goarch.org/en/home"
   },
   "ep-polyane": {
     "emails": [
@@ -2148,7 +2233,8 @@
       "https://sanfran.goarch.org/contact",
       "https://sanfran.goarch.org/news/orthodox-parish-leadership-2026-webinar-series-expanding-the-living-parish-discerning-leading-and-embracing"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "site": "https://sanfran.goarch.org/"
   },
   "ep-selybria": {
     "emails": [
@@ -3120,9 +3206,14 @@
       "03-3291-1885"
     ],
     "contact_sources": [
-      "https://www.orthodoxjapan.jp/"
+      "https://www.orthodoxjapan.jp/",
+      "https://www.orthodoxjapan.jp/article/image/230810/data02.pdf#page=1",
+      "https://patriarchia.ru/org/168"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "ocj@gol.com"
+    ]
   },
   "je-amman": {
     "phones": [
@@ -3237,6 +3328,66 @@
       "https://en.jerusalem-patriarchate.info/administrative-structure/patriarchate/"
     ],
     "contact_checked": "2026-12-13"
+  },
+  "jp-east": {
+    "emails": [
+      "orthodox@hyper.ocn.ne.jp"
+    ],
+    "phones": [
+      "+81222252744"
+    ],
+    "contact_sources": [
+      "https://www.orthodox-sendai.com/contact"
+    ],
+    "contact_checked": "2026-12-14",
+    "address": [
+      "〒980-0021",
+      "仙台市青葉区中央3-4-20 仙台ハリストス正教会内"
+    ],
+    "address_source": "https://www.orthodox-sendai.com/contact",
+    "site": "https://www.orthodox-sendai.com/",
+    "sources": [
+      "https://www.orthodoxjapan.jp/area-higashi.html",
+      "https://www.orthodoxjapan.jp/h-n.html",
+      "https://www.orthodox-sendai.com/contact"
+    ]
+  },
+  "jp-tokyo": {
+    "phones": [
+      "+81332911885"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/204"
+    ],
+    "contact_checked": "2026-12-14",
+    "address": [
+      "〒101-0062",
+      "東京都千代田区神田駿河台４-１"
+    ],
+    "address_source": "https://www.orthodoxjapan.jp/article/image/230810/data02.pdf#page=1"
+  },
+  "jp-west": {
+    "emails": [
+      "ocjwdiocese@gmail.com"
+    ],
+    "phones": [
+      "+81752312453"
+    ],
+    "contact_sources": [
+      "https://www.orthodox-jp.com/westjapan/kyoukuhou151.pdf#page=1"
+    ],
+    "contact_checked": "2026-12-14",
+    "address": [
+      "〒604-0965",
+      "京都市中京区柳馬場通二条上る六丁目283 京都ハリストス正教会内"
+    ],
+    "address_source": "https://www.orthodox-jp.com/westjapan/kyoukuhou151.pdf#page=1",
+    "site": "https://www.orthodox-jp.com/westjapan/",
+    "sources": [
+      "https://www.orthodoxjapan.jp/area-nishi.html",
+      "https://www.orthodoxjapan.jp/article/20250615.html",
+      "https://www.orthodox-jp.com/westjapan/kyoukuhou151.pdf#page=1"
+    ]
   },
   "latvia": {
     "emails": [
@@ -3621,6 +3772,16 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "mk-america-canada": {
+    "address": [
+      "Партизански одреди 12, 1000 Скопје"
+    ],
+    "address_source": "https://portal.mdt.gov.mk/post-body-files/direktorat-za-diplomatski-protokol-file-jx4h.pdf#page=31",
+    "sources": [
+      "http://www.mpc.org.mk/MPC/mpc-denes.asp",
+      "http://www.mpc.org.mk/English/news2.asp?id=101"
+    ]
+  },
   "mk-bregalnica": {
     "phones": [
       "00389(0)32/397 - 172"
@@ -3637,16 +3798,97 @@
     "contact_sources": [
       "https://dke.org.mk/kontakt/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "address": [
+      "Климентов универзитет 66, 6000 Охрид"
+    ],
+    "address_source": "https://portal.mdt.gov.mk/post-body-files/direktorat-za-diplomatski-protokol-file-jx4h.pdf#page=30",
+    "sources": [
+      "https://dke.org.mk/eparhija/istorijat/",
+      "https://dke.org.mk/"
+    ]
+  },
+  "mk-europe": {
+    "emails": [
+      "kabinet@mpee.mk",
+      "referent@mpee.mk"
+    ],
+    "contact_sources": [
+      "https://mpee.mk/category/za-eparxijata"
+    ],
+    "contact_checked": "2026-12-14",
+    "address": [
+      "Партизански Одреди бр.12, 1000 Скопје, Р. Македонија"
+    ],
+    "address_source": "https://mpee.mk/category/za-eparxijata",
+    "site": "https://mpee.mk/",
+    "founded": "04.12.1993",
+    "sources": [
+      "http://www.mpc.org.mk/MPC/mpc-denes.asp",
+      "http://www.mpc.org.mk/MPC/eparhii.asp",
+      "https://mpee.mk/category/za-eparxijata"
+    ]
+  },
+  "mk-kumanovo-osogovo": {
+    "emails": [
+      "mitropolija@koe.mk"
+    ],
+    "phones": [
+      "031-492-999"
+    ],
+    "contact_sources": [
+      "https://koe.mk/kontakt/"
+    ],
+    "contact_checked": "2026-12-14",
+    "address": [
+      "Димитар Влахов бр. 40, Куманово, Р. Македонија"
+    ],
+    "address_source": "https://koe.mk/kontakt/",
+    "site": "https://koe.mk/",
+    "sources": [
+      "http://www.mpc.org.mk/MPC/eparhii.asp",
+      "http://www.mpc.org.mk/MPC/mpc-denes.asp",
+      "https://koe.mk/kontakt/"
+    ]
   },
   "mk-povardarie": {
     "phones": [
       "043 221 231"
     ],
     "contact_sources": [
-      "http://www.povardarska-eparhija.org.mk/pe//index.php?option=com_contact&task=view&contact_id=5&Itemid=36"
+      "http://www.povardarska-eparhija.org.mk/pe//index.php?option=com_contact&task=view&contact_id=5&Itemid=36",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=36&contact_id=5&option=com_contact&task=view"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "info@povardarska-eparhija.org.mk"
+    ],
+    "address": [
+      "ул. „Ѓоре Органџиев“ б.б., 1400 - Велес, Република Македонија"
+    ],
+    "address_source": "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=36&contact_id=5&option=com_contact&task=view"
+  },
+  "mk-prespa-pelagonia": {
+    "emails": [
+      "mitropolija.bitola@gmail.com"
+    ],
+    "phones": [
+      "+389 47 236 967"
+    ],
+    "contact_sources": [
+      "https://www.pppe.mk/kontakt/"
+    ],
+    "contact_checked": "2026-12-14",
+    "address": [
+      "Влатко Миленкоски 55, 7000 Битола"
+    ],
+    "address_source": "https://www.pppe.mk/kontakt/",
+    "site": "https://www.pppe.mk/",
+    "sources": [
+      "http://www.mpc.org.mk/MPC/ppe.asp",
+      "http://www.mpc.org.mk/MPC/eparhii.asp",
+      "https://www.pppe.mk/kontakt/"
+    ]
   },
   "mk-skopje": {
     "emails": [
@@ -3657,9 +3899,32 @@
     ],
     "address_source": "https://mpc-spe.mk/contact/",
     "contact_sources": [
-      "https://mpc-spe.mk/contact/"
+      "https://mpc-spe.mk/contact/",
+      "https://yellowpages.com.mk/firma/23726/%D0%A1%D0%9A%D0%9E%D0%9F%D0%A1%D0%9A%D0%90-%D0%95%D0%9F%D0%90%D0%A0%D0%A5%D0%98%D0%88%D0%90"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "phones": [
+      "02/3230780"
+    ],
+    "site": "https://mpc-spe.mk/"
+  },
+  "mk-strumica": {
+    "address": [
+      "Кирил и Методиј 24, 2400 Струмица"
+    ],
+    "address_source": "https://portal.mdt.gov.mk/post-body-files/direktorat-za-diplomatski-protokol-file-jx4h.pdf#page=30"
+  },
+  "mk-tetovo-gostivar": {
+    "address": [
+      "ул. Гоце Делчев 66 (храм „Свети Кирил и Методиј“), 1200 Тетово"
+    ],
+    "address_source": "https://portal.mdt.gov.mk/post-body-files/direktorat-za-diplomatski-protokol-file-jx4h.pdf#page=31",
+    "site": "https://tge.mk/",
+    "sources": [
+      "http://www.mpc.org.mk/tetovsko-gostivarska-aktuelno.asp",
+      "http://www.mpc.org.mk/MPC/eparhii.asp",
+      "https://portal.mdt.gov.mk/post-body-files/direktorat-za-diplomatski-protokol-file-jx4h.pdf#page=31"
+    ]
   },
   "moldova": {
     "phones": [
@@ -3844,9 +4109,13 @@
       "516-922-0550 ext. 136"
     ],
     "contact_sources": [
-      "https://www.oca.org/dioceses/diocese-of-washington-d.c"
+      "https://www.oca.org/dioceses/diocese-of-washington-d.c",
+      "https://wdcoca.org/administration"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "chancellor@wdcoca.org"
+    ]
   },
   "oca-west": {
     "emails": [
@@ -5692,9 +5961,13 @@
     ],
     "contact_sources": [
       "https://mcdiocese.com/en/vremennyj-oficialnyj-elektronnyj-adres-kanadskoj-eparxii/",
-      "https://directory.synod.com/listing/95/st-seraphim-house-church/"
+      "https://directory.synod.com/listing/95/st-seraphim-house-church/",
+      "https://mcdiocese.com/wp-content/uploads/To_matushka-Galina-Martisevich_Jan_Febr_2025.pdf#page=1"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "phones": [
+      "(514) 279-8350"
+    ]
   },
   "ru-cheboksary": {
     "emails": [
@@ -5783,6 +6056,9 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ru-district-central-asia": {
+    "site": "https://okrug.uz/"
+  },
   "ru-district-kazakhstan": {
     "phones": [
       "(+7 727) 229 - 86 - 38",
@@ -5793,9 +6069,13 @@
     ],
     "address_source": "https://www.mitropolia.kz/contacts/office.html",
     "contact_sources": [
-      "https://www.mitropolia.kz/contacts/office.html"
+      "https://www.mitropolia.kz/contacts/office.html",
+      "https://patriarchia.ru/org/270"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "mitropolia.kz@yandex.ru"
+    ]
   },
   "ru-dushanbe": {
     "emails": [
@@ -6402,9 +6682,13 @@
       "8(7142) 542-253"
     ],
     "contact_sources": [
-      "https://kst-eparhia.kz/eparhialnoe-upravlenie/"
+      "https://kst-eparhia.kz/eparhialnoe-upravlenie/",
+      "https://patriarchia.ru/org/272"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "kst-eparhia@mail.ru"
+    ]
   },
   "ru-kostomuksha": {
     "emails": [
@@ -7240,7 +7524,12 @@
     "contact_sources": [
       "https://www.orthodox-canada.com/contacts/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "site": "https://www.orthodox-canada.com/",
+    "sources": [
+      "https://patriarchia.ru/org/304",
+      "https://www.orthodox-canada.com/contacts/"
+    ]
   },
   "ru-pavlodar": {
     "emails": [
@@ -7944,6 +8233,30 @@
     "contact_checked": "2026-12-13",
     "site": "https://xn----7sbbthk5asegc1dxds6c.xn--p1ai/"
   },
+  "ru-taldykorgan-vicariate": {
+    "emails": [
+      "rpc-tdk@yandex.ru"
+    ],
+    "phones": [
+      "+77282328542",
+      "+77282321250"
+    ],
+    "contact_sources": [
+      "https://patriarchia.ru/org/630"
+    ],
+    "contact_checked": "2026-12-14",
+    "address": [
+      "040000 Казахстан, Алматинская область",
+      "г. Талдыкорган, ул. Пушкина 211 «А»"
+    ],
+    "address_source": "https://vikariatstvo.kz/%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D1%8B",
+    "site": "https://vikariatstvo.kz/",
+    "sources": [
+      "https://patriarchia.ru/org/630",
+      "https://patriarchia.ru/org/151",
+      "https://vikariatstvo.kz/%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D1%8B"
+    ]
+  },
   "ru-tambov": {
     "emails": [
       "tambov@mpatriarchia.ru"
@@ -7975,9 +8288,13 @@
       "(+998 71) 236 79 39"
     ],
     "contact_sources": [
-      "https://pravoslavie.uz/archdiocese/diocesan_administration/"
+      "https://pravoslavie.uz/archdiocese/diocesan_administration/",
+      "https://api.patriarchia.ru/v1/organisations/166"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "mitropolit.uz@gmail.com"
+    ]
   },
   "ru-thailand": {
     "emails": [
@@ -8714,9 +9031,13 @@
       "847-223-4300"
     ],
     "contact_sources": [
-      "https://newgracanica.org/monastery/"
+      "https://newgracanica.org/monastery/",
+      "https://newgracanica.org/diocese/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "eparhija@newgracanica.org"
+    ]
   },
   "serbian-western": {
     "emails": [
@@ -8767,7 +9088,8 @@
     "contact_sources": [
       "https://eparhijabacka.info/kontakt/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "site": "https://eparhijabacka.info/"
   },
   "sr-banat": {
     "emails": [
@@ -8786,6 +9108,12 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "sr-banja-luka": {
+    "address": [
+      "Алеја Светог Саве 3, 78000 Бања Лука"
+    ],
+    "address_source": "https://vladars.rs/sr-SP-Cyrl/Vlada/rsv/crkveivjerzajed/spc/Pages/default.aspx"
+  },
   "sr-belgrade-karlovci": {
     "emails": [
       "kancelarija@arhiepiskopija.rs"
@@ -8796,7 +9124,11 @@
     "contact_sources": [
       "https://spc.rs/kontakt/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "address": [
+      "Краља Петра број 5, Београд"
+    ],
+    "address_source": "https://www.tvhram.rs/stranica/1/arhiepioskopija"
   },
   "sr-bihac-petrovac": {
     "phones": [
@@ -8805,7 +9137,10 @@
     "contact_sources": [
       "https://www.eparhijabihackopetrovacka.org/kontakt/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "eparhijabp@gmail.com"
+    ]
   },
   "sr-britain-scandinavia": {
     "emails": [
@@ -8816,7 +9151,13 @@
       "https://eparhija.uk/kategorija/episkop/page/3/",
       "https://eparhija.uk/kontakt/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": "2024",
+    "sources": [
+      "https://eparhija.uk/kontakt/",
+      "https://eparhija.uk/",
+      "https://spc.rs/sr/news/3/11107.saopstenje-za-javnost-svetog-arhijerejskog-sabora-srpske-pravoslavne-crkve.html"
+    ]
   },
   "sr-buda": {
     "emails": [
@@ -8826,7 +9167,10 @@
     "contact_sources": [
       "https://www.serbdiocese.hu/kontakt/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "phones": [
+      "+36 26/314-457"
+    ]
   },
   "sr-budimlja-niksic": {
     "emails": [
@@ -8930,9 +9274,13 @@
       "066/888 25 99"
     ],
     "contact_sources": [
-      "https://www.eparhijakrusevacka.com/?I=215&public=text"
+      "https://www.eparhijakrusevacka.com/?I=215&public=text",
+      "https://www.eparhijakrusevacka.com/?I=13&public=text"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "eparhijakrusevacka@gmail.com"
+    ]
   },
   "sr-milesevo": {
     "emails": [
@@ -8973,7 +9321,10 @@
     "contact_sources": [
       "https://eparhijaniska.rs/eparhija/kontakt-informacije"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "info@eparhija-niska.rs"
+    ]
   },
   "sr-osijek-baranja": {
     "emails": [
@@ -8991,7 +9342,14 @@
     "contact_sources": [
       "https://eparhijaosecka.hr/?G=31"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "site": "https://www.eparhija-osjeckopoljskabaranjska.hr/",
+    "founded": "Поново успостављена 1991. године",
+    "sources": [
+      "http://arhiva.spc.rs/sr/linkovi/linkovi_eparhija.html",
+      "https://eparhijaosecka.hr/?G=31",
+      "https://www.eparhija-osjeckopoljskabaranjska.hr/eparhija.html"
+    ]
   },
   "sr-raska-prizren": {
     "emails": [
@@ -9013,7 +9371,15 @@
     "contact_sources": [
       "https://www.eparhijasabacka.rs/kontakt"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "site": "https://www.eparhijasabacka.rs/",
+    "sources": [
+      "http://arhiva.spc.rs/sr/linkovi/linkovi_eparhija.html",
+      "https://www.rem.rs/sr/registar-pruzalaca-medijskih-usluga/946"
+    ]
+  },
+  "sr-scandinavia": {
+    "founded": "2024"
   },
   "sr-srem": {
     "emails": [
@@ -9031,16 +9397,36 @@
     "contact_sources": [
       "https://eparhijasremska.rs/%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "site": "https://eparhijasremska.rs/",
+    "sources": [
+      "http://arhiva.spc.rs/sr/linkovi/linkovi_eparhija.html",
+      "https://eparhijasremska.rs/%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82/",
+      "https://eparhijasremska.rs/eng/contact/"
+    ]
   },
   "sr-sumadija": {
     "phones": [
       "034/ 302-642"
     ],
     "contact_sources": [
-      "https://www.eparhija-sumadijska.org.rs/index.php/kontakt/eparhija"
+      "https://www.eparhija-sumadijska.org.rs/index.php/kontakt/eparhija",
+      "https://www.eparhija-sumadijska.org.rs/kontakt/eparhija"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "euo.sumadijska@eunet.rs",
+      "spceparhijasumadijska@gmail.com"
+    ]
+  },
+  "sr-switzerland": {
+    "founded": "2024"
+  },
+  "sr-timisoara": {
+    "address": [
+      "Piata Unirii 4, Timişoara"
+    ],
+    "address_source": "https://adatbank.ro/regio/ispmn/institutii/?oldal=org%7C125"
   },
   "sr-timok": {
     "emails": [
@@ -9099,7 +9485,10 @@
     "contact_sources": [
       "https://mitropolija-zagrebacka.org/kontakti/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "euozagreb@gmail.com"
+    ]
   },
   "sr-zahumlje-herzegovina": {
     "emails": [

@@ -973,7 +973,8 @@ def build(branch_payloads=None):
             seen.add(p)
             own.add(dom(where.get(p)))
             p = up.get(p)
-        r["cite"] = [u for u in r["sources"] if dom(u) in own]
+        address_source = offices.get(r["id"], {}).get("address_source")
+        r["cite"] = [u for u in r["sources"] if dom(u) in own or u == address_source]
 
         # Whose door the link is. A row that never had a site of its own,
         # and a row whose site is word for word the site of the Church above
