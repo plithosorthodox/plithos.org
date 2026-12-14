@@ -885,6 +885,45 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "cs-michalovce-kosice": {
+    "emails": [
+      "eparchiamike@gmail.com"
+    ],
+    "phones": [
+      "056/642 41 56",
+      "056/643 15 00",
+      "0908 377 477"
+    ],
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "cs-olomouc-brno": {
+    "emails": [
+      "ob-eparchie-urad@seznam.cz"
+    ],
+    "phones": [
+      "585 224 883"
+    ],
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/",
+      "https://www.ob-eparchie.cz/wp-content/uploads/2024/11/Ver%CC%8Cejne%CC%81-prohla%CC%81s%CC%8Ceni%CC%81-k-Znojmu-1.11.2024.pdf#page=1"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "cs-presov": {
+    "emails": [
+      "tlacove@eparchiapo.sk"
+    ],
+    "phones": [
+      "+421 51/ 381 77 16"
+    ],
+    "contact_sources": [
+      "https://www.eparchiapo.sk/sk/dokumenty/kontakty"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "cy-amathus": {
     "emails": [
       "grammateia.amathountos@imlemesou.org.cy"
@@ -1050,6 +1089,61 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ee-parnu-saare": {
+    "phones": [
+      "+372 5819 3110"
+    ],
+    "contact_sources": [
+      "https://www.eoc.ee/eesti-apostlik-oigeusu-kirik/piiskopkonnad/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ee-tallinn": {
+    "phones": [
+      "+372 552 2265"
+    ],
+    "contact_sources": [
+      "https://www.eoc.ee/eesti-apostlik-oigeusu-kirik/piiskopkonnad/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ee-tartu": {
+    "emails": [
+      "tartu@eoc.ee"
+    ],
+    "phones": [
+      "+372 5600 3601"
+    ],
+    "contact_sources": [
+      "https://www.eoc.ee/eesti-apostlik-oigeusu-kirik/piiskopkonnad/"
+    ],
+    "contact_checked": "2026-12-13",
+    "site": "https://tartu.eoc.ee/"
+  },
+  "ekok-narva": {
+    "emails": [
+      "info@narvaeparhia.ee"
+    ],
+    "phones": [
+      "+372 356 9475"
+    ],
+    "contact_sources": [
+      "https://et.orthodox.ee/contacts/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ekok-tallinn": {
+    "emails": [
+      "info@orthodox.ee"
+    ],
+    "phones": [
+      "+372 641 1301"
+    ],
+    "contact_sources": [
+      "https://et.orthodox.ee/contacts/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ep-adrianople": {
     "emails": [
       "imadrianoupoleos@yahoo.com"
@@ -1087,6 +1181,36 @@
     ],
     "contact_sources": [
       "https://atlmetropolis.org/contact-us"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ep-austria": {
+    "emails": [
+      "kirche@metropolisvonaustria.at"
+    ],
+    "phones": [
+      "+43-1-533.38.89"
+    ],
+    "contact_sources": [
+      "https://metropolisvonaustria.at/de/impressum"
+    ],
+    "contact_checked": "2026-12-13",
+    "site": "https://metropolisvonaustria.at/de",
+    "sources": [
+      "https://ec-patr.org/en/entities/holy-metropolis-of-austria/",
+      "https://ec-patr.org/entities/iera-mitropoli-aystrias/",
+      "https://metropolisvonaustria.at/de/impressum"
+    ]
+  },
+  "ep-belgium": {
+    "emails": [
+      "info@orthodoxia.be"
+    ],
+    "phones": [
+      "+32.2/736.52.78"
+    ],
+    "contact_sources": [
+      "https://orthodoxia.be/fr/conference-episcopale-orthodoxe-du-benelux/bureau/"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -1272,6 +1396,18 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ep-dryinoupolis": {
+    "emails": [
+      "info@imdpk.gr"
+    ],
+    "phones": [
+      "2657022203"
+    ],
+    "contact_sources": [
+      "https://www.imdpk.gr/contact"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ep-edessa": {
     "emails": [
       "imepa.gt@gmail.com",
@@ -1308,6 +1444,36 @@
     ],
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/eleutheroupoleos"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ep-france": {
+    "emails": [
+      "secretariat@mgro.fr"
+    ],
+    "phones": [
+      "01 47 20 82 35"
+    ],
+    "contact_sources": [
+      "https://mgro.fr/fr/contact/"
+    ],
+    "contact_checked": "2026-12-13",
+    "site": "https://mgro.fr/fr/",
+    "sources": [
+      "https://ec-patr.org/en/entities/metropolis-of-france/",
+      "https://ec-patr.org/entities/iera-mitropoli-gallias/",
+      "https://mgro.fr/fr/contact/"
+    ]
+  },
+  "ep-germany": {
+    "emails": [
+      "sekretariat@orthodoxie.net"
+    ],
+    "phones": [
+      "+49 (228) 97 37 84-0"
+    ],
+    "contact_sources": [
+      "https://www.orthodoxie.net/kontakt"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -1368,6 +1534,24 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ep-hongkong": {
+    "emails": [
+      "office@omhksea.org"
+    ],
+    "phones": [
+      "(+852) 25738328"
+    ],
+    "contact_sources": [
+      "https://omhksea.org/contact-us"
+    ],
+    "contact_checked": "2026-12-13",
+    "site": "https://omhksea.org/",
+    "sources": [
+      "https://ec-patr.org/en/entities/holy-metropolis-of-hong-kong/",
+      "https://ec-patr.org/entities/iera-mitropoli-xongk-kongk/",
+      "https://omhksea.org/contact-us"
+    ]
+  },
   "ep-imbros-tenedos": {
     "emails": [
       "mitropoliimvroutenedou@gmail.com"
@@ -1391,6 +1575,28 @@
     ],
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/ioanninon"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ep-ireland": {
+    "emails": [
+      "metropolisofireland@gmail.com"
+    ],
+    "contact_sources": [
+      "https://orthodoxireland.ie/contact/"
+    ],
+    "contact_checked": "2026-12-13",
+    "site": "https://orthodoxireland.ie/"
+  },
+  "ep-italy": {
+    "emails": [
+      "arcidiocesiortodossa@gmail.com"
+    ],
+    "phones": [
+      "+39 041 523 9569"
+    ],
+    "contact_sources": [
+      "https://ortodossia.it/contattaci/"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -1454,6 +1660,28 @@
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/kitrous-katerines-kai-platamonos"
     ],
     "contact_checked": "2026-12-13"
+  },
+  "ep-korea": {
+    "emails": [
+      "orthodoxkorea@gmail.com"
+    ],
+    "phones": [
+      "+82 2-362-6371"
+    ],
+    "contact_sources": [
+      "https://orthodoxkorea.org/contact_ko/"
+    ],
+    "contact_checked": "2026-12-13",
+    "address": [
+      "서울시 마포구 마포대로 18길 43"
+    ],
+    "address_source": "https://orthodoxkorea.org/contact_ko/",
+    "site": "https://orthodoxkorea.org/en/",
+    "sources": [
+      "https://ec-patr.org/en/entities/holy-metropolis-of-korea/",
+      "https://ec-patr.org/entities/iera-mitropoli-koreas/",
+      "https://orthodoxkorea.org/contact_ko/"
+    ]
   },
   "ep-kos": {
     "emails": [
@@ -1527,6 +1755,33 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ep-lithuania": {
+    "emails": [
+      "egzarchatas@ortodoksas.lt"
+    ],
+    "phones": [
+      "+370 656 57038"
+    ],
+    "contact_sources": [
+      "https://obl.lt/en-gb/egzarchato-kontaktai"
+    ],
+    "contact_checked": "2026-12-13",
+    "address": [
+      "Antakalnio g. 10",
+      "10308 Vilnius, Lietuva"
+    ],
+    "address_source": "https://obl.lt/en-gb/egzarchato-kontaktai",
+    "site": "https://obl.lt/"
+  },
+  "ep-malta": {
+    "emails": [
+      "pexarchatemalta@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.exarmalta.com/contacts/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ep-maroneia": {
     "emails": [
       "immKom@otenet.gr"
@@ -1579,6 +1834,19 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ep-mon-essex": {
+    "emails": [
+      "grammateia.monastery.essex@gmail.com"
+    ],
+    "phones": [
+      "01621 816 471"
+    ],
+    "contact_sources": [
+      "https://www.thyateira.org.uk/archdiocese/monasteries/monastery-of-st-john-the-baptist/",
+      "https://ec-patr.org/entities/iera-arxiepiskopi-thyateiron-megalis-vretanias/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ep-mon-kyiv": {
     "emails": [
       "stavropigiainua@gmail.com"
@@ -1588,6 +1856,15 @@
     ],
     "contact_sources": [
       "https://www.stavropigiainua.org/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ep-mon-st-irene": {
+    "phones": [
+      "(718) 626-6225"
+    ],
+    "contact_sources": [
+      "https://www.stirene.org/contact-us.html"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -1653,6 +1930,24 @@
       "https://www.goarch.org/metropolises"
     ],
     "contact_checked": "2026-12-13"
+  },
+  "ep-new-zealand": {
+    "emails": [
+      "info@imnz.nz"
+    ],
+    "phones": [
+      "+64 4 388 8824"
+    ],
+    "contact_sources": [
+      "https://imnz.nz/plan-a-visit/"
+    ],
+    "contact_checked": "2026-12-13",
+    "address": [
+      "365 Broadway, Miramar",
+      "6022 Wellington, NZ"
+    ],
+    "address_source": "https://imnz.nz/plan-a-visit/",
+    "site": "https://imnz.nz/"
   },
   "ep-nikopolis": {
     "emails": [
@@ -1876,6 +2171,18 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ep-singapore": {
+    "emails": [
+      "office@omsgsa.org"
+    ],
+    "phones": [
+      "(+65) 90153735"
+    ],
+    "contact_sources": [
+      "https://omsgsa.org/contact-us"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ep-sisanion": {
     "emails": [
       "mssp@otenet.gr",
@@ -1902,6 +2209,44 @@
     ],
     "contact_sources": [
       "https://ec-patr.org/entities/iera-mitropoli-smyrnis/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ep-spain": {
+    "emails": [
+      "metropoliespo@yahoo.es"
+    ],
+    "phones": [
+      "(0034) 91 3454085",
+      "(0034) 91 3503705"
+    ],
+    "contact_sources": [
+      "https://ec-patr.org/en/entities/holy-metropolis-of-spain-and-portugal/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ep-sweden": {
+    "emails": [
+      "metropolisofsweden@gmail.com"
+    ],
+    "phones": [
+      "+4686123481"
+    ],
+    "contact_sources": [
+      "https://ec-patr.org/en/entities/holy-metropolis-of-sweden-and-all-scandinavia/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ep-switzerland": {
+    "emails": [
+      "mitropolis@dioceseorthodoxe.org"
+    ],
+    "phones": [
+      "+41 22 758.18.33",
+      "+41 22 758.18.51"
+    ],
+    "contact_sources": [
+      "https://ec-patr.org/en/entities/holy-metropolis-of-switzerland/"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -1932,6 +2277,18 @@
     ],
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/thessalonikes"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ep-thyateira": {
+    "emails": [
+      "mail@thyateira.org.uk"
+    ],
+    "phones": [
+      "+442077234787"
+    ],
+    "contact_sources": [
+      "https://www.thyateira.org.uk/contact/"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -2007,6 +2364,18 @@
     ],
     "contact_sources": [
       "https://ort.fi/yhteystiedot/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "fi-oulu": {
+    "emails": [
+      "oulun.hiippakunta@ort.fi"
+    ],
+    "phones": [
+      "040 861 8412"
+    ],
+    "contact_sources": [
+      "https://ort.fi/oulunhiippakunta/yhteystiedot/"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -2712,6 +3081,15 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "je-amman": {
+    "phones": [
+      "+962/6/5921146"
+    ],
+    "contact_sources": [
+      "https://en.jerusalem-patriarchate.info/administrative-structure/patriarchal-management-committees/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "je-exarch-constantinople": {
     "emails": [
       "anthidonos62@gmail.com"
@@ -2754,6 +3132,16 @@
     ],
     "contact_sources": [
       "https://en.jerusalem-patriarchate.info/administrative-structure/exarchies-of-the-all-holy-sepulchre/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "je-qatar": {
+    "phones": [
+      "+974/44818489",
+      "+974 55 565447"
+    ],
+    "contact_sources": [
+      "https://en.jerusalem-patriarchate.info/administrative-structure/patriarchal-management-committees/"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -3365,6 +3753,40 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ocu-bila-tserkva": {
+    "emails": [
+      "bila.tserkva.eparchy@gmail.com"
+    ],
+    "phones": [
+      "+380 96 773 38 39"
+    ],
+    "contact_sources": [
+      "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=130"
+    ],
+    "contact_checked": "2026-12-13",
+    "address": [
+      "просп. князя Володимира, 3",
+      "09100, Київська обл., м. Біла Церква"
+    ],
+    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=130"
+  },
+  "ocu-cherkasy": {
+    "emails": [
+      "c-zaiko@ukr.net"
+    ],
+    "phones": [
+      "+380 472 51 25 60"
+    ],
+    "contact_sources": [
+      "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=146"
+    ],
+    "contact_checked": "2026-12-13",
+    "address": [
+      "вул. Слави, 10",
+      "18002, м. Черкаси"
+    ],
+    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=146"
+  },
   "ocu-chernihiv": {
     "emails": [
       "chernihiv.eparchy@gmail.com"
@@ -3374,6 +3796,37 @@
     ],
     "contact_sources": [
       "https://www.cerkva.in.ua/?page_id=16"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ocu-chernivtsi": {
+    "emails": [
+      "eparhia.cv@gmail.com",
+      "pravosbuk@ukr.net"
+    ],
+    "phones": [
+      "+380 50 920 06 09"
+    ],
+    "contact_sources": [
+      "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=147"
+    ],
+    "contact_checked": "2026-12-13",
+    "address": [
+      "вул. Заньковецької, 22",
+      "58002, м. Чернівці"
+    ],
+    "address_source": "https://www.pomisna-ch.info/?page_id=44"
+  },
+  "ocu-dnipropetrovsk": {
+    "emails": [
+      "dnepreparhiy@ukr.net"
+    ],
+    "phones": [
+      "+380 67 996 27 11",
+      "+380 97 295 35 54"
+    ],
+    "contact_sources": [
+      "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=132"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -3401,6 +3854,37 @@
       "https://pcu.if.ua/%D0%9A%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D0%B8"
     ],
     "contact_checked": "2026-12-13"
+  },
+  "ocu-ivano-frankivsk-halych": {
+    "emails": [
+      "eparhia.if@gmail.com"
+    ],
+    "phones": [
+      "+380 342 53 14 51"
+    ],
+    "contact_sources": [
+      "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=136"
+    ],
+    "contact_checked": "2026-12-13",
+    "address": [
+      "вул. Грюнвальдська, 3",
+      "76018, м. Івано-Франківськ"
+    ],
+    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=136"
+  },
+  "ocu-kamianets-podilskyi": {
+    "phones": [
+      "+380 50 674 66 09"
+    ],
+    "contact_sources": [
+      "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=137"
+    ],
+    "contact_checked": "2026-12-13",
+    "address": [
+      "площа Вірменський ринок, 4",
+      "32300, Хмельницька обл., м. Кам’янець-Подільський"
+    ],
+    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=137"
   },
   "ocu-kharkiv": {
     "emails": [
@@ -3438,6 +3922,35 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ocu-khmelnytskyi": {
+    "emails": [
+      "pomisna.km@gmail.com"
+    ],
+    "phones": [
+      "+380 68 326 89 36"
+    ],
+    "contact_sources": [
+      "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=146"
+    ],
+    "contact_checked": "2026-12-13",
+    "address": [
+      "вул. Козацька, 69",
+      "29009, м. Хмельницький"
+    ],
+    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=146"
+  },
+  "ocu-kirovohrad": {
+    "emails": [
+      "shubyn@ukr.net"
+    ],
+    "phones": [
+      "+380 97 758 67 70"
+    ],
+    "contact_sources": [
+      "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=137"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ocu-kolomyia": {
     "emails": [
       "ep.sayt@gmail.com"
@@ -3460,6 +3973,24 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ocu-lviv-sokal": {
+    "emails": [
+      "lvividomosti@ukr.net"
+    ],
+    "phones": [
+      "+380 32 261 58 25",
+      "+380 98 472 20 68"
+    ],
+    "contact_sources": [
+      "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=139"
+    ],
+    "contact_checked": "2026-12-13",
+    "address": [
+      "вул. Грушевського, 2",
+      "79005, м. Львів"
+    ],
+    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=139"
+  },
   "ocu-mukachevo": {
     "emails": [
       "mke.pcu@gmail.com",
@@ -3472,6 +4003,42 @@
       "https://www.keuapc.org/kontakty-mkie-ptsu-2/"
     ],
     "contact_checked": "2026-12-13"
+  },
+  "ocu-mykolaiv": {
+    "emails": [
+      "romandidora@ukr.net"
+    ],
+    "phones": [
+      "+380 512 36 13 68",
+      "+380 97 539 25 29"
+    ],
+    "contact_sources": [
+      "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=140"
+    ],
+    "contact_checked": "2026-12-13",
+    "address": [
+      "вул. Садова, 12",
+      "54055, м. Миколаїв"
+    ],
+    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=140"
+  },
+  "ocu-odesa": {
+    "emails": [
+      "cerkvainfo@gmail.com",
+      "oteodor@ukr.net"
+    ],
+    "phones": [
+      "+380 98 244 15 48"
+    ],
+    "contact_sources": [
+      "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=141"
+    ],
+    "contact_checked": "2026-12-13",
+    "address": [
+      "вул. Пастера, 5",
+      "65023, м. Одеса"
+    ],
+    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=141"
   },
   "ocu-pereiaslav": {
     "emails": [
@@ -3507,6 +4074,23 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ocu-rivne-volyn": {
+    "emails": [
+      "uaocduh@gmail.com"
+    ],
+    "phones": [
+      "+380 97 443 66 78"
+    ],
+    "contact_sources": [
+      "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=143"
+    ],
+    "contact_checked": "2026-12-13",
+    "address": [
+      "вул. Словацького, 12",
+      "33028, Рівненська обл., м. Рівне"
+    ],
+    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=143"
+  },
   "ocu-ternopil": {
     "emails": [
       "eparhia@cerkva.te.ua"
@@ -3530,6 +4114,20 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ocu-ternopil-terebovlia": {
+    "phones": [
+      "+380 97 008 38 48"
+    ],
+    "contact_sources": [
+      "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=145"
+    ],
+    "contact_checked": "2026-12-13",
+    "address": [
+      "вул. О. Теліги, 16",
+      "48501, Тернопільська область, м. Чортків"
+    ],
+    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=145"
+  },
   "ocu-vinnytsia-bar": {
     "emails": [
       "vinpcu@ukr.net"
@@ -3538,6 +4136,41 @@
       "https://orthodox.vinnica.ua/contacts"
     ],
     "contact_checked": "2026-12-13"
+  },
+  "ocu-vinnytsia-tulchyn": {
+    "emails": [
+      "cerkvavin@gmail.com"
+    ],
+    "phones": [
+      "+380 96 966 89 71",
+      "+380 98 357 97 25"
+    ],
+    "contact_sources": [
+      "https://old.cerkva.vn.ua/index.php/yeparkhiia/yeparkhialne-upravlinnia/11-yeparkhialne-upravlinnia"
+    ],
+    "contact_checked": "2026-12-13",
+    "address": [
+      "проїзд Павла Корнелюка, 7-а",
+      "21022, м. Вінниця"
+    ],
+    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=131"
+  },
+  "ocu-volodymyr-volynskyi": {
+    "emails": [
+      "cerkva.vv@gmail.com"
+    ],
+    "phones": [
+      "+380 67 913 24 62"
+    ],
+    "contact_sources": [
+      "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=132"
+    ],
+    "contact_checked": "2026-12-13",
+    "address": [
+      "вул. Миколаївська, 14",
+      "44701, Волинська обл., м. Володимир"
+    ],
+    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=132"
   },
   "ocu-volyn": {
     "emails": [
@@ -3556,6 +4189,20 @@
       "https://pravoslaviavolyni.org.ua/kontakty"
     ],
     "contact_checked": "2026-12-13"
+  },
+  "ocu-vyshhorod": {
+    "phones": [
+      "+380 66 350 71 29"
+    ],
+    "contact_sources": [
+      "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=130"
+    ],
+    "contact_checked": "2026-12-13",
+    "address": [
+      "вул. Трьохсвятительська, 8",
+      "01001, м. Київ"
+    ],
+    "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=130"
   },
   "ocu-zhytomyr-ovruch": {
     "emails": [
@@ -3580,6 +4227,34 @@
       "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=133"
     ],
     "contact_checked": "2026-12-13"
+  },
+  "pl-bialystok-gdansk": {
+    "emails": [
+      "kancelaria@orthodox.bialystok.pl"
+    ],
+    "phones": [
+      "085 742-40-88"
+    ],
+    "contact_sources": [
+      "https://orthodox.bialystok.pl/kontakt/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "pl-lodz-poznan": {
+    "phones": [
+      "+48 42 633 41 69"
+    ],
+    "contact_sources": [
+      "https://diecezjalp.cerkiew.pl/kontakt"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "pl-wroclaw-szczecin": {
+    "site": "https://www.orthodox.pl/administracja/diecezje/diecezja-wroclawsko-szczecinska/",
+    "site_of": "poland",
+    "sources": [
+      "https://www.orthodox.pl/administracja/diecezje/diecezja-wroclawsko-szczecinska/"
+    ]
   },
   "poland": {
     "emails": [
@@ -4468,7 +5143,13 @@
     "contact_sources": [
       "https://patriarchia.ru/org/475"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "site": "https://borisoveparhia.by/",
+    "sources": [
+      "http://church.by/belorusskiy-ekzarhat/borisovskaja-eparhija",
+      "https://patriarchia.ru/org/475",
+      "https://borisoveparhia.by/kontakty-i-rekvizity"
+    ]
   },
   "ru-barysh": {
     "emails": [
@@ -4630,6 +5311,20 @@
     ],
     "contact_sources": [
       "https://patriarchia.ru/org/316"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-brest": {
+    "emails": [
+      "orthodox-brest@yandex.by",
+      "ekklisia@yandex.by"
+    ],
+    "phones": [
+      "+375 (162) 43-16-74",
+      "+375 (162) 43-16-70"
+    ],
+    "contact_sources": [
+      "https://pravbrest.by/%D0%B5%D0%BF%D0%B0%D1%80%D1%85%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-3/"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -5003,6 +5698,18 @@
     ],
     "contact_sources": [
       "https://gomel.cerkov.ru/"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-hrodna": {
+    "emails": [
+      "k@prihod.info"
+    ],
+    "phones": [
+      "+375 152 39 31 90"
+    ],
+    "contact_sources": [
+      "https://orthos.org/kontakty/"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -5758,6 +6465,20 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ru-minsk": {
+    "emails": [
+      "minsk.eparchy@gmail.com"
+    ],
+    "phones": [
+      "+375 17 357 42 99",
+      "+375 17 375 46 01"
+    ],
+    "contact_sources": [
+      "https://pravminsk.by/kontakty/"
+    ],
+    "contact_checked": "2026-12-13",
+    "site": "https://pravminsk.by/"
+  },
   "ru-minusinsk": {
     "emails": [
       "minusinsk@mpatriarchia.ru"
@@ -5840,6 +6561,19 @@
     ],
     "contact_sources": [
       "https://patriarchia.ru/org/335"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-navahrudak": {
+    "emails": [
+      "novogrud.eparhia@mail.ru"
+    ],
+    "phones": [
+      "+375(1562)51-2-52",
+      "+375(1562)51248"
+    ],
+    "contact_sources": [
+      "http://www.eparhia.by/kontakty.html"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -6156,6 +6890,18 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ru-pinsk": {
+    "emails": [
+      "pinskeparh@yandex.ru"
+    ],
+    "phones": [
+      "8 (0165) 61-60-00"
+    ],
+    "contact_sources": [
+      "https://pinskeparh.by/contucts"
+    ],
+    "contact_checked": "2026-12-13"
+  },
   "ru-plesetsk": {
     "emails": [
       "plesetsk@mpatriarchia.ru"
@@ -6190,6 +6936,18 @@
     ],
     "contact_sources": [
       "https://patriarchia.ru/org/315"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-polatsk": {
+    "emails": [
+      "polotsk_eparh@telegraf.by"
+    ],
+    "phones": [
+      "8-0214-43 92 78"
+    ],
+    "contact_sources": [
+      "https://eparhia992.by/kontakty/"
     ],
     "contact_checked": "2026-12-13"
   },
@@ -6579,9 +7337,14 @@
       "info@sluck-eparchiya.by"
     ],
     "contact_sources": [
-      "https://patriarchia.ru/org/477"
+      "https://patriarchia.ru/org/477",
+      "http://sluck-eparchiya-old.by/kontakty/",
+      "https://kitt.by/budynki/firma/slutsk-slutskoe-eparkhialnoe-upravlenie"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "phones": [
+      "+375-1795-28946"
+    ]
   },
   "ru-smolensk": {
     "emails": [
@@ -6848,6 +7611,19 @@
     ],
     "contact_sources": [
       "https://patriarchia.ru/org/59"
+    ],
+    "contact_checked": "2026-12-13"
+  },
+  "ru-turaw": {
+    "emails": [
+      "turov.eparhia@mail.ru"
+    ],
+    "phones": [
+      "+375 236 24-57-70",
+      "+375 236 24-57-90"
+    ],
+    "contact_sources": [
+      "https://turov.by/kontakty/"
     ],
     "contact_checked": "2026-12-13"
   },
