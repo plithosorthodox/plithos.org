@@ -2658,6 +2658,33 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ep-ukrainian-south-america": {
+    "phones": [
+      "(41) 3335-5142"
+    ],
+    "contact_sources": [
+      "https://eparquia.wordpress.com/diretorio/",
+      "https://uocofusa.org/files/publications/Calendar/Calendar2019web.pdf#page=202"
+    ],
+    "contact_checked": "2026-12-14",
+    "address": [
+      "Av. Cândido Hartmann, 1278 - Bigorrilho",
+      "80710-570 - CURITIBA - PR"
+    ],
+    "address_source": "https://eparquia.wordpress.com/diretorio/",
+    "site": "https://eparquia.wordpress.com/",
+    "founded": [
+      "JUBILEU DE OURO 1969-2019",
+      "A Eparquia da Igreja Ortodoxa Ucraniana na América do Sul, comemora seus 50 anos de fundação"
+    ],
+    "seat": "Curitiba",
+    "country": "BR",
+    "sources": [
+      "https://www.uocofusa.org/news_250908_1",
+      "https://eparquia.wordpress.com/2019/10/28/86-anos-de-perseveranca-e-50-anos-de-eparquia/",
+      "https://www.paroquia-ortodoxa-grega-rj.org/NOTA_ARQUIDIOCESE_2024.pdf#page=1"
+    ]
+  },
   "ep-ukrainian-western-europe": {
     "founded": "Unsere Diözese wurde im Mai 1945, unmittelbar nach dem Ende des zweiten Weltkrieges, durch Exilanten aus der Ukraine, Flüchtlingen und Zwangsarbeitern gegründet"
   },
@@ -2772,6 +2799,112 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ge-akhalkalaki": {
+    "founded": [
+      "2002 წლის 17 ოქტომბერს",
+      "ჩამოუყალიბდა ორი სამღვდელმთავრო სამწყსო",
+      "ახალქალაქისა და კუმურდოს ეპარქიები"
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi/akhalkalaki.htm"
+    ]
+  },
+  "ge-bodbe": {
+    "founded": [
+      "ბოდბის ეპარქია 1925 წლის 22 ოქტომბრის საქართველოს საკათალიკოსო საბჭოს დადგენილებით გამოეყო ალავერდის ეპარქიას."
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://patriarchate.ge/sinodi/member/21"
+    ]
+  },
+  "ge-borjomi": {
+    "founded": [
+      "17 ოქტომბერი, 2002",
+      "დაარსდა ბორჯომისა და ბაკურიანის ეპარქია"
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://www.orthodoxy.ge/samartali/oqmi_17-10-02.htm"
+    ]
+  },
+  "ge-chiatura": {
+    "seat": "Sachkhere",
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://patriarchate.ge/sinodi/member/2"
+    ]
+  },
+  "ge-dmanisi": {
+    "founded": [
+      "18 აგვისტო, 2003",
+      "დააარსა ახალი ეპარქიები",
+      "დმანისის"
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://orthodoxy.ge/samartali/oqmi_18-08-03.htm"
+    ]
+  },
+  "ge-gurjaani": {
+    "founded": [
+      "18 აგვისტო, 2003",
+      "დააარსა",
+      "გურჯაანისა და ველისციხის"
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://orthodoxy.ge/samartali/oqmi_18-08-03.htm"
+    ]
+  },
+  "ge-khoni": {
+    "founded": [
+      "1995 წ. 5 აპრილს კვლავ აღდგა."
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://patriarchate.ge/news/1515"
+    ]
+  },
+  "ge-marneuli": {
+    "founded": [
+      "2013 წლის 11 ოქტომბერს",
+      "რეორგანიზაციის შედეგად შეიქმნას",
+      "მარნეულისა და ჰუჯაბის ეპარქია"
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://tabula.ge/ge/news/556903-sakartvelos-sapatriarkom-sinodis-skhdomis-okmi"
+    ]
+  },
+  "ge-martqopi": {
+    "founded": [
+      "2013 წლის 11 ოქტომბერს",
+      "შეიქმნას მარტყოფისა და გარდაბნის ეპარქია"
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://tabula.ge/ge/news/556903-sakartvelos-sapatriarkom-sinodis-skhdomis-okmi"
+    ]
+  },
+  "ge-nikortsminda": {
+    "seat": "Nikortsminda",
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://patriarchate.ge/sinodi/member/14"
+    ]
+  },
   "ge-north-america": {
     "emails": [
       "gaocna.meupesaba@gmail.com"
@@ -2803,6 +2936,64 @@
       "https://www.khobi.ge/index.php?id=526&lang=&slave=318"
     ],
     "contact_checked": "2026-12-13"
+  },
+  "ge-senaki": {
+    "founded": [
+      "18 აგვისტო, 2003",
+      "დააარსა",
+      "სენაკისა და ჩხოროწყუსი"
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://orthodoxy.ge/samartali/oqmi_18-08-03.htm"
+    ]
+  },
+  "ge-skhalta": {
+    "founded": [
+      "21 დეკემბერი, 2006",
+      "ბათუმისა და სხალთის ეპარქია გაიყოს ორად და შეიქმნას",
+      "სხალთის ეპარქია"
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://www.orthodoxy.ge/samartali/oqmi_21-12-06.htm"
+    ]
+  },
+  "ge-stepantsminda": {
+    "founded": [
+      "17 ოქტომბერი, 2002",
+      "ცალკე გამოეყო ყაზბეგის რაიონი"
+    ],
+    "seat": "Stepantsminda",
+    "sources": [
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://www.orthodoxy.ge/samartali/oqmi_17-10-02.htm",
+      "https://patriarchate.ge/sinodi/member/13"
+    ]
+  },
+  "ge-tqibuli": {
+    "founded": [
+      "21 დეკემბერი, 2006",
+      "შეიქმნას ტყიბულისა და თერჯოლის ეპარქია"
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://www.orthodoxy.ge/samartali/oqmi_21-12-06.htm"
+    ]
+  },
+  "ge-tsageri": {
+    "founded": [
+      "17 ოქტომბერი, 2002",
+      "დაარსდა ცაგერისა და ლენტეხის ეპარქია"
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://www.orthodoxy.ge/samartali/oqmi_17-10-02.htm"
+    ]
   },
   "georgia": {
     "emails": [

@@ -2385,6 +2385,10 @@ NAMES.update(_UNITED_STATES_VIRGINIA_NAMES)
 del _UNITED_STATES_VIRGINIA_NAMES
 
 SEATS = {
+    "Curitiba": u"Curitiba",
+    "Nikortsminda": u"Nikortsminda",
+    "Sachkhere": u"Sachkhere",
+    "Stepantsminda": u"Stepantsminda",
     "Istanbul": u"Istanbul",
     "Alexandria": u"Alexandria",
     "Damascus": u"Damascus",
