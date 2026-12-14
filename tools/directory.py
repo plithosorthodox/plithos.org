@@ -941,7 +941,8 @@ def build(branch_payloads=None):
     # page - so the nearest ancestor sharing that domain was the Metropolia,
     # and the page credited it with patriarchia.ru, which belongs to the Church
     # of Russia. Only a body that declared a site of its own is a candidate.
-    doors = dict((x["id"], x.get("site", "")) for x in rows if x.get("mine"))
+    doors = dict((x["id"], x.get("site", "")) for x in rows
+                 if x.get("mine") and not x.get("site_of"))
 
     # A Church and its own archive are the same Church. Comparing whole
     # hostnames made arhiva.spc.rs a stranger to spc.rs, and the Serbian
