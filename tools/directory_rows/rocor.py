@@ -139,6 +139,10 @@ ROWS = [
       sources=["https://patriarchia.ru/org/619", HIER, LINKS]),
 
  dict(id="ru-australia-and-new-zealand-rocor", parent="rocor",
+      phones=["(02) 9747 5892"],
+      emails=["ANZDIOCESE@IINET.NET.AU"],
+      contact_checked="2026-12-13",
+      contact_sources=["https://www.rocor.org.au/news10/wp-content/uploads/2025/10/FINAL-2025-Diocesan-Assembly-Resolution.pdf"],
       name="Diocese of Australia and New Zealand (ROCOR)",
       rank="Diocese",
       local=u"Австралийско-Новозеландская епархия (РПЦЗ)",

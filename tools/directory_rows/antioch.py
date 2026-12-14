@@ -64,6 +64,9 @@ ROWS = [
       sources=["https://antiochpatriarchate.org/en/category/69/", AN]),
 
  dict(id="an-australia", parent="antioch",
+      phones=["+61 2 9543 6939"],
+      contact_checked="2026-12-13",
+      contact_sources=["https://www.antiochian.org.au/about-us/contact-us/"],
       name="Archdiocese of Australia, New Zealand and the Philippines",
       rank="Archdiocese",
       local=u"أستراليا، نيوزيلندا والفيلبّين",

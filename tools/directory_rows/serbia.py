@@ -119,6 +119,10 @@ ROWS = [
       sources=[SPC]),
 
  dict(id="sr-australia-new-zealand", parent="serbia",
+      phones=["(02) 9601 1215", "(02) 9517 9700"],
+      emails=["secretary@soc.org.au"],
+      contact_checked="2026-12-13",
+      contact_sources=["https://soc.org.au/contact-us/"],
       name="Metropolitanate of Australia and New Zealand",
       rank="Metropolitanate",
       local=u"Митрополија аустралијско-новозеландска",

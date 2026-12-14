@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="plithos-build" content="2026-12-13c"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"><meta name="plithos-build" content="2026-12-13e"><meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI0NyIgZmlsbD0iIzZlMmIzYiIvPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YyZWNlMCIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0iYnV0dCIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciI+PGxpbmUgeDE9IjQ1IiB5MT0iMjAiIHgyPSI0NSIgeTI9IjgyIi8+PGxpbmUgeDE9IjMwIiB5MT0iNTEiIHgyPSI2MCIgeTI9IjUxIi8+PHBhdGggZD0iTTQ1LDIwIEM2MSwyMCA2NywyNiA2NywzMyBDNjcsNDAgNjEsNDYgNDUsNDYiLz48L2c+PC9zdmc+">
 <title>Plithos: The Orthodox Churches of the World</title>
 <script>var PL_TITLE=document.title;</script>
@@ -342,9 +342,19 @@ Object.keys(REGIONS).forEach(function(cc){
 /* Read a postal subdivision from the address as printed. */
 function addressRegion(cc,line){
   var part=String(line||"").trim().replace(/[,.]+$/,"");
+  if(cc==="AU"){
+    part=part.replace(/,\s*Australia(?=\s+\d{4}$|$)/i,"");
+    var tail=fold(part.replace(REGION_POSTCODE.AU,"")).replace(/[,\s]+$/,"");
+    var names=Object.keys(regionNames.AU);
+    for(var i=0;i<names.length;i++){
+      if(tail===names[i]||tail.slice(-names[i].length-1)===" "+names[i]) return regionNames.AU[names[i]];
+    }
+  }
   part=part.replace(REGION_COUNTRY[cc],"").replace(/[,\s]+$/,"");
   var postal=REGION_POSTCODE[cc].test(part);
   part=part.replace(REGION_POSTCODE[cc],"").replace(/[,\s]+$/,"");
+  if(cc==="AU") part=part.replace(/(^|[,\s])([a-z](?:\.?[a-z]){1,2})\.?$/i,
+    function(match,separator,code){ return separator+code.toUpperCase().replace(/\./g,""); });
   var code=part.match(/(?:^|[,\s])([A-Z]{2,3})$/);
   if(code&&REGIONS[cc][code[1]]&&(cc!=="US"||postal||part.indexOf(",")>=0||!/^\d/.test(part))) return code[1];
   return regionNames[cc][fold(part.split(",").pop().trim())]||"";
@@ -534,10 +544,14 @@ function higherSite(r){
   return null;
 }
 
-function telephoneLink(v){
+function telephoneLink(v,country){
   var s=String(v||""), lead=s.charAt(0)==="+"?"+":"", digits;
   if(/ext\s*:|\/\s/i.test(s)||(s.match(/\+/g)||[]).length>1)return "";
   digits=s.replace(/[^0-9]/g,"");
+  if(country==="AU"){
+    var national=digits.match(/^(?:0|(?:011)?610?)?([23478]\d{8})$/);
+    if(national)return "tel:+61"+national[1];
+  }
   if(digits.length<7)return "";
   return "tel:"+lead+digits;
 }
@@ -743,7 +757,7 @@ function body(r,tag){
   if(r.phones&&r.phones.length){
     h+='<p class="contact"><span class="lb">'+esc(t("phone"))+colon()+"</span>";
     r.phones.forEach(function(p,i){
-      var phoneHref=telephoneLink(p);
+      var phoneHref=telephoneLink(p,r.country);
       if(i)h+="<br>";
       h+=phoneHref?'<a href="'+esc(phoneHref)+'">'+esc(p)+"</a>":esc(p);
     });

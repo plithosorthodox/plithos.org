@@ -981,5 +981,3999 @@
       "parish",
       "3 Petrie Street Frankston, VIC 3199"
     ]
-  ]
+  ],
+  "verified_details": {
+    "au-an-australia-goulburn-saint-anna-chapel": {
+      "phones": [
+        "(02) 4821 8696"
+      ],
+      "contact_sources": [
+        "https://www.antiochian.org.au/avada_portfolio/st-michaels-antiochian-village-and-st-anna-monastery-goulburn/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-an-australia-goulburn-saint-michael-monastery": {
+      "phones": [
+        "(02) 4821 8696"
+      ],
+      "contact_sources": [
+        "https://www.antiochian.org.au/avada_portfolio/st-michaels-antiochian-village-and-st-anna-monastery-goulburn/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-an-australia-holy-cross-melbourne": {
+      "phones": [
+        "0475 459 706"
+      ],
+      "contact_sources": [
+        "https://www.antiochian.org.au/avada_portfolio/holy-cross-melbourne/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-an-australia-st-elias-west-croydon": {
+      "address": [
+        "17 Herbert Road, West Croydon, SA 5008"
+      ],
+      "address_source": "https://steliaschurchsa.org.au/contact/",
+      "emails": [
+        "adelaide@antiochian.org.au"
+      ],
+      "phones": [
+        "(08) 8346 6020",
+        "(08) 8297 8898"
+      ],
+      "contact_sources": [
+        "https://www.antiochian.org.au/avada_portfolio/st-elias-west-croydon/",
+        "https://steliaschurchsa.org.au/contact/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-an-australia-st-elias-wollongong": {
+      "address": [
+        "86 Kenny Street, Wollongong 2500 NSW, Australia"
+      ],
+      "address_source": "https://www.antiochian.org.au/avada_portfolio/st-elias-wollongong/",
+      "phones": [
+        "+61 449 011 399"
+      ],
+      "contact_sources": [
+        "https://www.antiochian.org.au/avada_portfolio/st-elias-wollongong/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-an-australia-st-george-cathedral-redfern": {
+      "address": [
+        "Cnr Walker & Cooper Sts, Redfern 2016 NSW, Australia"
+      ],
+      "address_source": "https://www.antiochian.org.au/avada_portfolio/st-george-cathedral-redfern/",
+      "emails": [
+        "info@stgeorgecathedral.com.au"
+      ],
+      "phones": [
+        "(02) 9319 4456",
+        "+61 434 210 733"
+      ],
+      "contact_sources": [
+        "https://www.antiochian.org.au/avada_portfolio/st-george-cathedral-redfern/",
+        "https://stgeorgecathedral.com.au/contact/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-an-australia-st-george-thornbury": {
+      "address": [
+        "28 Shaftesbury Pde, Thornbury 3071 VIC, Australia"
+      ],
+      "address_source": "https://www.antiochian.org.au/avada_portfolio/st-george-thornbury/",
+      "phones": [
+        "(03) 9416 7033"
+      ],
+      "contact_sources": [
+        "https://www.antiochian.org.au/avada_portfolio/st-george-thornbury/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-an-australia-st-john-the-baptist-croydon-park": {
+      "address": [
+        "12-14 Balmoral Avenue, Croydon Park NSW 2133"
+      ],
+      "address_source": "https://www.antiochian.org.au/avada_portfolio/st-john-the-baptist-croydon-park/",
+      "phones": [
+        "(02) 9728 2834",
+        "0405 555 400",
+        "0434 210 733",
+        "0415 903 099"
+      ],
+      "contact_sources": [
+        "https://www.antiochian.org.au/avada_portfolio/st-john-the-baptist-croydon-park/",
+        "https://stjohnthebaptist.church/v1/contact/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-an-australia-st-mary-mays-hill": {
+      "address": [
+        "139 Burnett Street, Mays Hill 2150 NSW"
+      ],
+      "address_source": "https://www.saintmary.org.au/",
+      "emails": [
+        "stmary.mayshill@gmail.com"
+      ],
+      "phones": [
+        "(02) 9689 2747"
+      ],
+      "contact_sources": [
+        "https://www.antiochian.org.au/avada_portfolio/st-mary-mays-hill/",
+        "https://www.saintmary.org.au/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-an-australia-st-mary-yarraville": {
+      "address": [
+        "291 Somerville Rd, Yarraville 3013 VIC, Australia"
+      ],
+      "address_source": "https://www.antiochian.org.au/avada_portfolio/st-mary-yarraville/",
+      "phones": [
+        "0421 979 369"
+      ],
+      "contact_sources": [
+        "https://www.antiochian.org.au/avada_portfolio/st-mary-yarraville/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-an-australia-st-marys-mount-pritchard": {
+      "address": [
+        "91 Hemphill Avenue, Mount Pritchard 2170 NSW, Australia"
+      ],
+      "address_source": "https://www.antiochian.org.au/avada_portfolio/st-marys-mount-pritchard/",
+      "phones": [
+        "(02) 9610 9402"
+      ],
+      "contact_sources": [
+        "https://www.antiochian.org.au/avada_portfolio/st-marys-mount-pritchard/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-an-australia-st-michael-kirrawee": {
+      "address": [
+        "47 Durbar Avenue, Kirrawee 2232 NSW, Australia"
+      ],
+      "address_source": "https://www.antiochian.org.au/avada_portfolio/st-michael-kirrawee/",
+      "phones": [
+        "0416 222 624"
+      ],
+      "contact_sources": [
+        "https://www.antiochian.org.au/avada_portfolio/st-michael-kirrawee/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-an-australia-st-nicholas-bankstown": {
+      "address": [
+        "2a Weigand Ave, Bankstown NSW 2200, Australia"
+      ],
+      "address_source": "https://www.stnicholas-bankstown.org/visit-us",
+      "phones": [
+        "0410 148 831",
+        "0468 886 911"
+      ],
+      "contact_sources": [
+        "https://www.antiochian.org.au/avada_portfolio/st-nicholas-bankstown/",
+        "https://www.stnicholas-bankstown.org/visit-us"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-an-australia-st-nicholas-east-melbourne": {
+      "address": [
+        "176 Simpson Street, East Melbourne, VIC 3002 Australia"
+      ],
+      "address_source": "https://www.antiochian.org.au/avada_portfolio/st-nicholas-east-melbourne/",
+      "emails": [
+        "info@stnicholas.org.au"
+      ],
+      "phones": [
+        "(03) 9417 2266"
+      ],
+      "contact_sources": [
+        "https://www.antiochian.org.au/avada_portfolio/st-nicholas-east-melbourne/",
+        "https://www.stnicholas.org.au/contact-us/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-an-australia-st-nicholas-punchbowl": {
+      "address": [
+        "11 Henry St, Punchbowl 2196 NSW, Australia"
+      ],
+      "address_source": "https://www.antiochian.org.au/avada_portfolio/st-nicholas-punchbowl/",
+      "phones": [
+        "(02) 8764 3990"
+      ],
+      "contact_sources": [
+        "https://www.antiochian.org.au/avada_portfolio/st-nicholas-punchbowl/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-an-australia-st-paul-dandenong": {
+      "address": [
+        "32-34 Plunkett Rd, Dandenong 3175 VIC, Australia"
+      ],
+      "address_source": "https://www.antiochian.org.au/avada_portfolio/st-paul-dandenong/",
+      "emails": [
+        "fr.jmawal@antiochian.org.au"
+      ],
+      "phones": [
+        "0403 222 019"
+      ],
+      "contact_sources": [
+        "https://www.antiochian.org.au/avada_portfolio/st-paul-dandenong/",
+        "https://stpaulchurch.org.au/contact"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-an-australia-st-paul-woolloongabba": {
+      "address": [
+        "66 Junction Street, Woolloongabba 4102 QLD, Australia"
+      ],
+      "address_source": "https://www.antiochian.org.au/avada_portfolio/st-paul-woolloongabba/",
+      "emails": [
+        "frjohnkarim@gmail.com"
+      ],
+      "phones": [
+        "0432 070 214",
+        "(07) 3376 0540"
+      ],
+      "contact_sources": [
+        "https://www.antiochian.org.au/avada_portfolio/st-paul-woolloongabba/",
+        "https://www.stpaulbrisbane.org.au/contact-us/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-an-australia-sts-michael-and-gabriel-ryde": {
+      "address": [
+        "72 Belmore St, (Cnr Junction St) Ryde 2112 NSW, Australia"
+      ],
+      "address_source": "https://www.antiochian.org.au/avada_portfolio/sts-michael-and-gabriel-ryde/",
+      "emails": [
+        "parishpriest@smg.org.au",
+        "fr.jisrael@antiochian.org.au"
+      ],
+      "phones": [
+        "0403 847 690"
+      ],
+      "contact_sources": [
+        "https://www.antiochian.org.au/avada_portfolio/sts-michael-and-gabriel-ryde/",
+        "https://smg.org.au/contact-us/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-an-australia-sts-peter-and-paul-doonside": {
+      "address": [
+        "182 Hill End Road, Doonside 2767 NSW, Australia"
+      ],
+      "address_source": "https://www.antiochian.org.au/avada_portfolio/sts-peter-and-paul-doonside/",
+      "phones": [
+        "(02) 9610 3249"
+      ],
+      "contact_sources": [
+        "https://www.antiochian.org.au/avada_portfolio/sts-peter-and-paul-doonside/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-bulgarian-usa-adelaide-saint-petka": {
+      "address": [
+        "1 Merlin Rd., Fulham 5024 S.A., Adelaide, South Australia"
+      ],
+      "address_source": "https://www.bulgariandiocese.org/parishdirectory",
+      "phones": [
+        "011-61-08-844-57771"
+      ],
+      "contact_sources": [
+        "https://www.bulgariandiocese.org/parishdirectory"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-bulgarian-usa-melbourne-saints-cyril-methodius": {
+      "address": [
+        "3 Bayview St., Northcote 3070, Melbourne, Victoria"
+      ],
+      "address_source": "https://www.bulgariandiocese.org/parishdirectory",
+      "phones": [
+        "011-61-03-9481-6313"
+      ],
+      "contact_sources": [
+        "https://www.bulgariandiocese.org/parishdirectory"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-3439": {
+      "emails": [
+        "stsavvaskalymnos@gmail.com"
+      ],
+      "phones": [
+        "0412672988"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/3439/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-all-saints": {
+      "emails": [
+        "church@allsaints.com.au",
+        "frlambros@allsaints.com.au"
+      ],
+      "phones": [
+        "(02) 9789 1659",
+        "0481 813 330",
+        "0421 776 471"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/all-saints/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-archangels": {
+      "emails": [
+        "fatherpanagiotis@gmail.com"
+      ],
+      "phones": [
+        "(03) 9580 5983",
+        "0411 804 410"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/archangels/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-archangels-michael-gabriel-geraldon": {
+      "address": [
+        "13 Mark Street, Geraldton, WA 6530"
+      ],
+      "address_source": "https://vema.com.au/holy-diocese-of-perth-60th-anniversary-of-the-church-of-the-archangels-michael-and-gabriel-in-geraldton/",
+      "emails": [
+        "nicholasg@autoelite.com.au"
+      ],
+      "phones": [
+        "0428 939 566",
+        "0414 746 612"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/archangels-michael-gabriel-geraldon/",
+        "https://vema.com.au/holy-diocese-of-perth-60th-anniversary-of-the-church-of-the-archangels-michael-and-gabriel-in-geraldton/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-cathedral-of-the-annunciation-of-our-lady": {
+      "emails": [
+        "office@goacathedral.org"
+      ],
+      "phones": [
+        "+61 421 845 994"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/cathedral-of-the-annunciation-of-our-lady/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-greek-orthodox-parish-of-the-sunshine-coast": {
+      "emails": [
+        "gopsunshinecoast@gmail.com"
+      ],
+      "phones": [
+        "0407 833 660"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/greek-orthodox-parish-of-the-sunshine-coast/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-holy-cathedral-of-our-lady-axion-estin": {
+      "emails": [
+        "northcote@greekorthodox.org.au"
+      ],
+      "phones": [
+        "0474 343 776"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/holy-cathedral-of-our-lady-axion-estin/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-holy-cross": {
+      "emails": [
+        "holycrossnsw@gmail.com",
+        "holycrosswollongong@gmail.com"
+      ],
+      "phones": [
+        "(02) 4229 6541",
+        "0478 763 383"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/holy-cross/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-holy-cross-2": {
+      "emails": [
+        "r.fdr@hotmail.com"
+      ],
+      "phones": [
+        "(03) 9890 9087",
+        "0401 502 206"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/holy-cross-2/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-holy-cross-3": {
+      "emails": [
+        "pppp4all@hotmail.com"
+      ],
+      "phones": [
+        "0447 477 844"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/holy-cross-3/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-holy-monastery-of-panagia-gorgoepikoss": {
+      "address": [
+        "31 Monastery Crt, Lovely Banks, Geelong, VIC, 3221"
+      ],
+      "address_source": "https://greekorthodox.org.au/monasteries/holy-monastery-of-panagia-gorgoepikoss/",
+      "emails": [
+        "gorgoepikoos@bigpond.com",
+        "lucca1933@gmail.com"
+      ],
+      "phones": [
+        "(03) 5276 1221",
+        "0419 170 103"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/monasteries/holy-monastery-of-panagia-gorgoepikoss/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-holy-monastery-of-panagia-pantanassa": {
+      "address": [
+        "567 Mangrove Creek Rd, Mangrove Creek, NSW 2250"
+      ],
+      "address_source": "https://greekorthodox.org.au/monasteries/holy-monastery-of-panagia-pantanassa/",
+      "emails": [
+        "admin@pantanassa.org.au"
+      ],
+      "phones": [
+        "(02) 4374 1060"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/monasteries/holy-monastery-of-panagia-pantanassa/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-holy-monastery-of-st-george": {
+      "address": [
+        "316 Singles Ridge Road, Yellow Rock, NSW 2777"
+      ],
+      "address_source": "https://greekorthodox.org.au/monasteries/holy-monastery-of-st-george/",
+      "emails": [
+        "info@stgeorgeyellowrock.org"
+      ],
+      "phones": [
+        "(02) 4754 1382"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/monasteries/holy-monastery-of-st-george/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-holy-monastery-of-st-john": {
+      "address": [
+        "280 Holmes Road, Forrestfield, W.A. 6058"
+      ],
+      "address_source": "https://greekorthodox.org.au/monasteries/holy-monastery-of-st-john/",
+      "emails": [
+        "info@stjohnmonastery.com.au"
+      ],
+      "phones": [
+        "(08) 9359 2988"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/monasteries/holy-monastery-of-st-john/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-holy-monastery-of-the-holy-cross-mangrove-mountain": {
+      "address": [
+        "Lot 1, Holy Cross Rd, Mangrove Mountain, N.S.W. 2250"
+      ],
+      "address_source": "https://greekorthodox.org.au/monasteries/holy-monastery-of-the-holy-cross-mangrove-mountain/",
+      "emails": [
+        "holycrossmonastery@bigpond.com"
+      ],
+      "phones": [
+        "(02) 4374 1657"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/monasteries/holy-monastery-of-the-holy-cross-mangrove-mountain/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-holy-trinity": {
+      "phones": [
+        "(02) 9319 7504",
+        "0424 073 098"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/holy-trinity/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-holy-trinity-2": {
+      "emails": [
+        "krisoulab@gmail.com"
+      ],
+      "phones": [
+        "(03) 9687 2727",
+        "0434 214 998"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/holy-trinity-2/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-holy-trinity-greek-orthodox-parish-of-hobart": {
+      "emails": [
+        "holytrinityhobart@bigpond.com",
+        "andrewjoannou@hotmail.com"
+      ],
+      "phones": [
+        "(03) 6231 5819",
+        "0409 227 896"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/holy-trinity-greek-orthodox-parish-of-hobart/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-our-lady-myrtles": {
+      "phones": [
+        "0418 572 049"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/our-lady-myrtles/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-our-lady-the-merciful": {
+      "phones": [
+        "(03) 5367 3938",
+        "0408 673 938"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/our-lady-the-merciful/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-panagia-kamariani": {
+      "emails": [
+        "admin@panagiakamariani.org.au",
+        "fririnaios@gmail.com",
+        "frmattheos@icloud.com"
+      ],
+      "phones": [
+        "(03) 5983 2661",
+        "0410 599 488",
+        "0414 305 942"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/panagia-kamariani/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-panagia-soumela-2": {
+      "emails": [
+        "frjordan@krikelis.com.au"
+      ],
+      "phones": [
+        "(03) 9331 2010",
+        "0421 682 444"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/panagia-soumela-2/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-pantocrator-churchlands": {
+      "emails": [
+        "fremmstam@hotmail.com"
+      ],
+      "phones": [
+        "(08) 9310 5137",
+        "0419 961 313"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/pantocrator-churchlands/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-prophet-elias-norwood": {
+      "emails": [
+        "prophetelias@esc.net.au",
+        "fatherjohn.choraitis@gmail.com"
+      ],
+      "phones": [
+        "(08) 8362 4139",
+        "0409 396 213"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/prophet-elias-norwood/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-andrew": {
+      "emails": [
+        "fr.anastasios@outlook.com"
+      ],
+      "phones": [
+        "(02) 9816 1859",
+        "0417 256 105"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-andrew/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-andrew-2": {
+      "emails": [
+        "fr.armandos@gmail.com"
+      ],
+      "phones": [
+        "0435 468 867"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-andrew-2/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-andrew-3": {
+      "emails": [
+        "standrewsforest@tpg.com.au",
+        "kypnepp@gmail.com"
+      ],
+      "phones": [
+        "(03) 9802 0165",
+        "0479 178 399"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-andrew-3/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-andrew-west-sunshine": {
+      "emails": [
+        "admin@saintandrew.com.au",
+        "evangelos.georgiou@outlook.com"
+      ],
+      "phones": [
+        "(03) 9311 3468",
+        "0422 353 700"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-andrew-west-sunshine/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-anna-bundall-gold-coast": {
+      "emails": [
+        "admin@gocstanna.org",
+        "father@gocstanna.org"
+      ],
+      "phones": [
+        "(07) 5574 0777",
+        "0414 740 477"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-anna-bundall-gold-coast/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-anthony-prospect": {
+      "emails": [
+        "admin@stanthonychurch.com.au",
+        "pavlou02@tpg.com.au"
+      ],
+      "phones": [
+        "(08) 8344 4583",
+        "0418 833 018"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-anthony-prospect/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-anthony-sunshine-west": {
+      "emails": [
+        "saintanthonysunshine@gmail.com"
+      ],
+      "phones": [
+        "(03) 9311 2348",
+        "0433 795 085"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-anthony-sunshine-west/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-athanasios": {
+      "emails": [
+        "stathanasiosrookwood@gmail.com",
+        "frjohng@bigpond.com.au"
+      ],
+      "phones": [
+        "(02) 9643 2850",
+        "0418 277 034"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-athanasios/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-athanasios-2": {
+      "emails": [
+        "fr.dimitridrougas@icloud.com"
+      ],
+      "phones": [
+        "(03) 9547 8610",
+        "0490 969 068"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-athanasios-2/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-catherine": {
+      "emails": [
+        "revmavrommatis@steuphemia.nsw.edu.au"
+      ],
+      "phones": [
+        "(02) 9667 1001",
+        "0416 145 300"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-catherine/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-catherine-2": {
+      "emails": [
+        "greekcommunityorange@hotmail.com"
+      ],
+      "phones": [
+        "0417 971 935"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-catherine-2/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-catherine-3": {
+      "emails": [
+        "fathergeorgea@gmail.com",
+        "fr.georgios@icloud.com"
+      ],
+      "phones": [
+        "(03) 9563 6623",
+        "0418 112 255",
+        "0406 686 042"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-catherine-3/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-constantine-helen-whyalla-playford": {
+      "phones": [
+        "(08) 8645 8164"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-constantine-helen-whyalla-playford/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-demetrios": {
+      "emails": [
+        "fathersotirios@yahoo.com.au"
+      ],
+      "phones": [
+        "0422 230 391"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-demetrios/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-demetrios-salisbury-plain": {
+      "emails": [
+        "michael.psaromatis@gmail.com"
+      ],
+      "phones": [
+        "(08) 8250 5222",
+        "0417 087 075"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-demetrios-salisbury-plain/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-demetrius": {
+      "emails": [
+        "revdkourabis@hotmail.com"
+      ],
+      "phones": [
+        "(03) 9510 7880",
+        "0418 559 889"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-demetrius/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-demetrius-berri-north": {
+      "phones": [
+        "(08) 8586 6964",
+        "0417 089 905"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-demetrius-berri-north/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-dimitrios": {
+      "phones": [
+        "(02) 6297 8954"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-dimitrios/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-dimitrios-3": {
+      "emails": [
+        "stdimitriosgreekchurch@gmail.com"
+      ],
+      "phones": [
+        "(03) 9375 1119",
+        "0407 717 847"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-dimitrios-3/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-dimitrios-4": {
+      "phones": [
+        "(02) 6785 1151"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-dimitrios-4/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-dionysios": {
+      "emails": [
+        "otsheylnik@gmail.com"
+      ],
+      "phones": [
+        "(02) 4306 5718",
+        "0425 567 655"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-dionysios/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-eleftherios-2": {
+      "emails": [
+        "fr.garyp@gmail.com"
+      ],
+      "phones": [
+        "(03) 9386 5542",
+        "0401296346"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-eleftherios-2/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-euphemia": {
+      "emails": [
+        "revpanagiotis@steuphemia.nsw.edu.au",
+        "fr.melitonharidemos@gmail.com"
+      ],
+      "phones": [
+        "(02) 9709 6908",
+        "0402 219 214",
+        "0499 816 918"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-euphemia/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-eustathios": {
+      "emails": [
+        "frkyrillos3205@gmail.com"
+      ],
+      "phones": [
+        "(03) 9245 9008",
+        "0484 959 688"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-eustathios/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-george": {
+      "emails": [
+        "saintgeorgerosebay@gmail.com"
+      ],
+      "phones": [
+        "(02) 9371 9929",
+        "0404 967 091"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-george/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-george-2": {
+      "emails": [
+        "fr.garyp@gmail.com"
+      ],
+      "phones": [
+        "(03) 5026 3965",
+        "0401 296 346"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-george-2/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-george-3": {
+      "emails": [
+        "platonderlis@hotmail.com"
+      ],
+      "phones": [
+        "(03) 5829 2461",
+        "0423 403 227"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-george-3/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-george-port-pirie": {
+      "emails": [
+        "pppp4all@hotmail.com"
+      ],
+      "phones": [
+        "0408 840 572",
+        "0447 477 844"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-george-port-pirie/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-george-south-brisbane": {
+      "emails": [
+        "info@gocstgeorge.com.au",
+        "frdimitri@gocstgeorge.com.au",
+        "aathanasiadis@hotmail.com"
+      ],
+      "phones": [
+        "(07) 3249 1000",
+        "0413 813 136",
+        "0449 768 080"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-george-south-brisbane/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-george-south-hobart": {
+      "emails": [
+        "stgeorgehobart@gmail.com",
+        "frdimitrikatsis@outlook.com"
+      ],
+      "phones": [
+        "(03) 6231 0822",
+        "0478 722 767"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-george-south-hobart/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-george-thebarton": {
+      "emails": [
+        "fdion@stgeorgechurch.org.au",
+        "fatherkon@gmail.com"
+      ],
+      "phones": [
+        "(08) 8443 7666",
+        "0419 867 186",
+        "0416 104 207"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-george-thebarton/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-george-thornbury": {
+      "emails": [
+        "p.xvezos@gmail.com"
+      ],
+      "phones": [
+        "(03) 9484 3423",
+        "0416 277 621"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-george-thornbury/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-gerasimos": {
+      "emails": [
+        "fr.panteleimon@stgerasimos.org"
+      ],
+      "phones": [
+        "(02) 9560 8330",
+        "0405 819 846"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-gerasimos/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-haralambos": {
+      "emails": [
+        "lesliekostoglou@gmail.com"
+      ],
+      "phones": [
+        "0418 646 043"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-haralambos/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-haralambos-victoria": {
+      "emails": [
+        "info@stharalambos.org.au",
+        "dkatrinei@gmail.com"
+      ],
+      "phones": [
+        "(03) 9846 4066",
+        "0401 744 111"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-haralambos-victoria/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-john-the-forerunner": {
+      "emails": [
+        "church@stioannis.org.au"
+      ],
+      "phones": [
+        "(02) 9635 9480",
+        "0418 298 197"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-john-the-forerunner/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-john-the-forerunner-baptist": {
+      "phones": [
+        "(02) 4472 4141"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-john-the-forerunner-baptist/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-john-the-forerunner-baptist-2": {
+      "emails": [
+        "gocstjohn2@tpg.com.au"
+      ],
+      "phones": [
+        "(02) 4443 7488"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-john-the-forerunner-baptist-2/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-john-the-forerunner-baptist-3": {
+      "emails": [
+        "stjohncarlton.goaa@gmail.com"
+      ],
+      "phones": [
+        "(03) 9380 1869"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-john-the-forerunner-baptist-3/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-john-the-forerunner-baptist-redlynch": {
+      "emails": [
+        "fr.evan@gopcairns.org.au"
+      ],
+      "phones": [
+        "(07) 4058 1116",
+        "0428 470 628"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-john-the-forerunner-baptist-redlynch/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-michael": {
+      "emails": [
+        "fr.timothy@archmichael.org.au"
+      ],
+      "phones": [
+        "(02) 9436 1957",
+        "0404 172 171"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-michael/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-nectarios": {
+      "emails": [
+        "frgeorge@stnectariosburwood.com.au"
+      ],
+      "phones": [
+        "(02) 9747 6522",
+        "0415 124 709"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-nectarios/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-nectarios-2": {
+      "emails": [
+        "info@saintnectarios.org.au",
+        "fr.peter@saintnectarios.org.au"
+      ],
+      "phones": [
+        "(08) 8345 4361",
+        "0412 373 343"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-nectarios-2/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-nektarios": {
+      "emails": [
+        "franastasios.bozikis@gmail.com"
+      ],
+      "phones": [
+        "(02) 4228 4995",
+        "0404 003 903"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-nektarios/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-nektarios-3": {
+      "emails": [
+        "secretary@stnektariosfawkner.org.au",
+        "fatherk@stnektariosfawkner.org.au"
+      ],
+      "phones": [
+        "(03) 9359 4404",
+        "0412 576 011"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-nektarios-3/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-nektarios-dianella": {
+      "emails": [
+        "fr.nicholascarmona@gmail.com"
+      ],
+      "phones": [
+        "(08) 9375 1222",
+        "(08) 9389 1085",
+        "0403 645 649"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-nektarios-dianella/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-nektarios-rockhampton": {
+      "phones": [
+        "0473 133 609"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-nektarios-rockhampton/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-nicholas": {
+      "emails": [
+        "church@stnicholas.com.au",
+        "eirinaios1990@gmail.com"
+      ],
+      "phones": [
+        "(02) 9558 4453",
+        "0418 883 107"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-nicholas/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-nicholas-2": {
+      "phones": [
+        "(03) 5334 2050"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-nicholas-2/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-nicholas-darwin": {
+      "phones": [
+        "(08) 8941 4539",
+        "0419 145 167"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-nicholas-darwin/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-nicholas-east-bunbury": {
+      "address": [
+        "15 Forrest Street, East Bunbury, WA 6230"
+      ],
+      "address_source": "https://www.nationalredress.gov.au/institutions/united-hellenic-association-bunbury-st-nicholas-greek-orthodox-church-wa-registration-a0400009b",
+      "emails": [
+        "revkosmas@gmail.com"
+      ],
+      "phones": [
+        "(08) 9721 3907",
+        "0433 010 542"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-nicholas-east-bunbury/",
+        "https://www.nationalredress.gov.au/institutions/united-hellenic-association-bunbury-st-nicholas-greek-orthodox-church-wa-registration-a0400009b"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-nicholas-kingston": {
+      "emails": [
+        "greekcom.act@bigpond.com",
+        "paterpk@gmail.com"
+      ],
+      "phones": [
+        "(02) 6295 1460",
+        "0432 012 225"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-nicholas-kingston/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-nicholas-oakey": {
+      "phones": [
+        "(07) 4691 1090"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-nicholas-oakey/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-nicholas-thevenard": {
+      "phones": [
+        "(08) 8625 2149"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-nicholas-thevenard/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-nicholas-wallaroo": {
+      "emails": [
+        "michael.psaromatis@gmail.com"
+      ],
+      "phones": [
+        "0417 087 075"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-nicholas-wallaroo/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-nicholas-yarraville": {
+      "emails": [
+        "agiosnikolaosyarraville@gmail.com",
+        "alexandroskorlos23@gmail.com"
+      ],
+      "phones": [
+        "(03) 9687 1513",
+        "0412 662 183"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-nicholas-yarraville/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-panteleimon": {
+      "emails": [
+        "kerry@live.com.au"
+      ],
+      "phones": [
+        "(02) 4822 1928",
+        "0403 742 441"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-panteleimon/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-panteleimon-3": {
+      "emails": [
+        "alphaktm10@gmail.com"
+      ],
+      "phones": [
+        "(03) 9791 8369",
+        "0407 660 228"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-panteleimon-3/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-panteleimon-glenelg-north": {
+      "emails": [
+        "fr.jkrieg@greekwelfaresa.org.au"
+      ],
+      "phones": [
+        "0422 230 032"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-panteleimon-glenelg-north/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-paraskevi-st-barbara": {
+      "emails": [
+        "fatheralexios@stparaskevi.au"
+      ],
+      "phones": [
+        "(02) 9621 5311",
+        "0439 221 982"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-paraskevi-st-barbara/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-paraskevi-st-john-the-merciful-st-barbara": {
+      "emails": [
+        "admin@stparaskevi.org.au",
+        "frdemos@stparaskevi.org.au"
+      ],
+      "phones": [
+        "(03) 9367 2860",
+        "0421 704 806"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-paraskevi-st-john-the-merciful-st-barbara/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-raphael-nicholas-irene": {
+      "emails": [
+        "frasterioszouriakas@gmail.com"
+      ],
+      "phones": [
+        "(02) 9601 6464",
+        "0404 209 844"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-raphael-nicholas-irene/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-savvas-the-new-of-kalymnos": {
+      "emails": [
+        "christostsorak@gmail.com"
+      ],
+      "phones": [
+        "0414 395 705"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-savvas-the-new-of-kalymnos/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-sophia": {
+      "phones": [
+        "(02) 9331 2566",
+        "0407 402 833"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-sophia/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-sophia-holy-wisdom-of-god": {
+      "emails": [
+        "stsophiaadelaide@greekorthodox.org.au",
+        "jsaredakis@gmail.com"
+      ],
+      "phones": [
+        "(08) 7081 5506",
+        "0419 190 238"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-sophia-holy-wisdom-of-god/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-sophia-three-daughters": {
+      "emails": [
+        "info@stsophia.org.au"
+      ],
+      "phones": [
+        "(02) 9331 5031",
+        "0426 988 182"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-sophia-three-daughters/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-sophrony-of-essex": {
+      "emails": [
+        "daniel.bradshaw2@gmail.com"
+      ],
+      "phones": [
+        "0403 984 905"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-sophrony-of-essex/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-spyridon": {
+      "emails": [
+        "admin@stspyridon.org.au",
+        "fathersteven@hotmail.com",
+        "revstavros@outlook.com"
+      ],
+      "phones": [
+        "(02) 9663 5147",
+        "(02) 9313 6890",
+        "0417 771 113",
+        "0411 601 599"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-spyridon/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-spyridon-clayton": {
+      "emails": [
+        "mallios1@yahoo.com"
+      ],
+      "phones": [
+        "(03) 9546 1966",
+        "0418 373 880"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-spyridon-clayton/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-spyridon-unley": {
+      "emails": [
+        "reverendjohn.psalios@gmail.com"
+      ],
+      "phones": [
+        "(08) 8271 4072",
+        "0402 116 907"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-spyridon-unley/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-stephanos": {
+      "emails": [
+        "rector@ststephanos.com.au"
+      ],
+      "phones": [
+        "(02) 9558 8430",
+        "0414 241360"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-stephanos/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-stephen-home-hill": {
+      "phones": [
+        "(07) 4782 1304"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-stephen-home-hill/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-stylianos-sts-peter-paul-st-gregory-of-palama": {
+      "emails": [
+        "fr.con58@gmail.com",
+        "cbaghos@hotmail.com"
+      ],
+      "phones": [
+        "(02) 9526 6577",
+        "0418 511 212",
+        "0405 467 933"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-stylianos-sts-peter-paul-st-gregory-of-palama/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-theodores-townsville": {
+      "emails": [
+        "info@townsvillegreekcommunity.org.au"
+      ],
+      "phones": [
+        "(07) 4721 1625"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-theodores-townsville/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-therapon": {
+      "emails": [
+        "frmichael.tsol@gmail.com"
+      ],
+      "phones": [
+        "(02) 9980 8309",
+        "0403 604 198"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-therapon/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-st-vasilios-2": {
+      "emails": [
+        "stvasiliosbrunswick@gmail.com",
+        "aavrostani@gmail.com",
+        "ctriant@tpg.com.au"
+      ],
+      "phones": [
+        "(03) 9387 7693",
+        "0490 378 215",
+        "0457 692 450"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/st-vasilios-2/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-sts-anargiri": {
+      "emails": [
+        "churchadmin@oakleighgrammar.vic.edu.au"
+      ],
+      "phones": [
+        "(03) 9569 6874",
+        "0411 646 580"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/sts-anargiri/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-sts-basil-and-gregory-ukranian-orthodox-parish": {
+      "phones": [
+        "0425 567 655",
+        "0412 672 988"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/sts-basil-and-gregory-ukranian-orthodox-parish/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-sts-constantine-helen": {
+      "emails": [
+        "goaaus.newtown@gmail.com",
+        "nicholas.stavropoulos@gmail.com"
+      ],
+      "phones": [
+        "(02) 9519 7868",
+        "0455 585 859"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/sts-constantine-helen/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-sts-constantine-helen-2": {
+      "emails": [
+        "pantelilaskaris@gmail.com"
+      ],
+      "phones": [
+        "(03) 9827 2676",
+        "0415 646 955"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/sts-constantine-helen-2/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-sts-constantine-helen-northbridge": {
+      "emails": [
+        "info@hcwa.org",
+        "terry_gerovasilis@hotmail.com"
+      ],
+      "phones": [
+        "(08) 93033890",
+        "0435 235 912"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/sts-constantine-helen-northbridge/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-sts-constantine-helen-renmark": {
+      "emails": [
+        "frdmoraitis@gmail.com"
+      ],
+      "phones": [
+        "0438 977 389",
+        "0417 089 905"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/sts-constantine-helen-renmark/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-sts-cyril-methodius": {
+      "emails": [
+        "frvasilioskourtessis@gmail.com"
+      ],
+      "phones": [
+        "(03) 9480 1138",
+        "0422 008 397"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/sts-cyril-methodius/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-sts-paraskevi-taigum": {
+      "emails": [
+        "secretary@goptaigum.org.au",
+        "parishpriest@gopbrisbane.org.au"
+      ],
+      "phones": [
+        "(07) 3865 1218",
+        "0477 010 983"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/sts-paraskevi-taigum/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-sts-raphael-nicholaos-irene": {
+      "emails": [
+        "straphaelgoasa@gmail.com",
+        "eftcy002@gmail.com"
+      ],
+      "phones": [
+        "(08) 8337 2874",
+        "0407 128 181"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/sts-raphael-nicholaos-irene/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-sts-raphael-nicholas-irene-2": {
+      "emails": [
+        "frchrisd@optusnet.com.au"
+      ],
+      "phones": [
+        "(03) 9557 4877",
+        "0434 116 021"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/sts-raphael-nicholas-irene-2/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-the-annunciation-of-our-lady-west-perth": {
+      "emails": [
+        "admin@evangelismos.com.au",
+        "fremmstam@hotmail.com"
+      ],
+      "phones": [
+        "(08) 9227 6588",
+        "0419 961 313"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/the-annunciation-of-our-lady-west-perth/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-the-annunciation-our-lady-3": {
+      "emails": [
+        "agapitos1964@gmail.com"
+      ],
+      "phones": [
+        "(03) 9662 1362",
+        "0422 077 282"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/the-annunciation-our-lady-3/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-the-annunciation-our-lady-4": {
+      "emails": [
+        "nkatz74.nk@gmail.com"
+      ],
+      "phones": [
+        "(03) 5023 3043",
+        "0412 085 155"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/the-annunciation-our-lady-4/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-the-archangels": {
+      "phones": [
+        "(02) 6021 5273",
+        "0481759940"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/the-archangels/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-the-dormition-of-our-lady": {
+      "phones": [
+        "(02) 9319 5425",
+        "0405 765 076"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/the-dormition-of-our-lady/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-the-dormition-of-our-lady-2": {
+      "phones": [
+        "(02) 6921 2621",
+        "0481 759 940"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/the-dormition-of-our-lady-2/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-the-dormition-of-our-lady-3": {
+      "emails": [
+        "fr.menelaos@gmail.com"
+      ],
+      "phones": [
+        "(03) 9391 6001",
+        "0413 204 172"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/the-dormition-of-our-lady-3/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-the-dormition-of-our-lady-4": {
+      "emails": [
+        "admin@dormition.org.au",
+        "papanikola@hotmail.com",
+        "peter.simos@student.bond.edu.au"
+      ],
+      "phones": [
+        "(07) 3343 7304",
+        "0403 658 420",
+        "0434678591"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/the-dormition-of-our-lady-4/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-the-dormition-of-our-lady-berri": {
+      "emails": [
+        "greekorthodoxberri@hotmail.com"
+      ],
+      "phones": [
+        "0403 583 876",
+        "(08) 8586 6964",
+        "0417 089 905"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/the-dormition-of-our-lady-berri/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-the-dormition-of-our-lady-innisfail": {
+      "emails": [
+        "jckotzas@hotmail.com",
+        "frdimitri@gocstgeorge.com.au"
+      ],
+      "phones": [
+        "(07) 4061 6775",
+        "0419 651 150",
+        "0413 813 136"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/the-dormition-of-our-lady-innisfail/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-the-dormition-of-our-lady-launceston": {
+      "emails": [
+        "andrewjoannou@hotmail.com"
+      ],
+      "phones": [
+        "(03) 6344 7451",
+        "(03) 6327 3667",
+        "0409 273 666",
+        "0409 227 896"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/the-dormition-of-our-lady-launceston/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-the-dormition-our-lady": {
+      "emails": [
+        "committee@hocog.org.au"
+      ],
+      "phones": [
+        "(03) 5278 7310"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/the-dormition-our-lady/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-the-dormition-our-lady-3": {
+      "emails": [
+        "papagiannisadam394@gmail.com"
+      ],
+      "phones": [
+        "(03) 5134 3986",
+        "0434 022 248"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/the-dormition-our-lady-3/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-the-dormition-our-lady-4": {
+      "emails": [
+        "platonderlis@hotmail.com.au"
+      ],
+      "phones": [
+        "(03) 5441 6800",
+        "0423403227"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/the-dormition-our-lady-4/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-the-holy-apostles": {
+      "emails": [
+        "holyapostlesnsw@optusnet.com.au",
+        "frnicholasnewcastle@yahoo.com.au",
+        "markandhelendonnelly@gmail.com"
+      ],
+      "phones": [
+        "(02) 4961 1439",
+        "0425 258 986",
+        "0404 221 874"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/the-holy-apostles/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-the-holy-chapel-of-st-john-the-theologian": {
+      "phones": [
+        "(08) 9242 3466"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/the-holy-chapel-of-st-john-the-theologian/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-the-holy-trinity": {
+      "emails": [
+        "holytrinityrichmond@bigpond.com",
+        "reverendemmanouel@gmail.com"
+      ],
+      "phones": [
+        "(03) 9428 1284",
+        "0408 544 208"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/the-holy-trinity/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-the-holy-virgins-protection": {
+      "phones": [
+        "(03) 9866 4571"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/the-holy-virgins-protection/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-the-lady-of-myrtles": {
+      "phones": [
+        "(02) 6882 4441",
+        "0488 071 679"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/the-lady-of-myrtles/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-the-nativity-of-christ": {
+      "address": [
+        "5-7 Church St. Port Adelaide, SA 5015"
+      ],
+      "address_source": "https://greekorthodox.org.au/churches/the-nativity-of-christ/",
+      "emails": [
+        "admin@pagoc.com.au",
+        "priest@pagoc.com.au"
+      ],
+      "phones": [
+        "(08) 8447 4830",
+        "0413 608 986"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/the-nativity-of-christ/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-the-presentation-our-lady-to-the-temple": {
+      "emails": [
+        "fr.nikolaosgeorgiou@gmail.com"
+      ],
+      "phones": [
+        "(03) 9859 1768",
+        "0436 369 464"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/the-presentation-our-lady-to-the-temple/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-the-presentation-our-lord-2": {
+      "emails": [
+        "presentationofourlord@gmail.com"
+      ],
+      "phones": [
+        "(03) 9350 5559",
+        "0425 853 502",
+        "(03) 9386 6634"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/the-presentation-our-lord-2/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-the-resurrection-of-our-lord-our-lady-or-myrtles-st-elessa": {
+      "emails": [
+        "goparishkogarah@gmail.com",
+        "fr.athanasios@bigpond.com",
+        "s.dokos@unsw.edu.au"
+      ],
+      "phones": [
+        "(02) 9587 5945",
+        "0403 552 117",
+        "0406 033 074",
+        "0422 238 724"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/the-resurrection-of-our-lord-our-lady-or-myrtles-st-elessa/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-the-resurrection-of-st-lazarus": {
+      "emails": [
+        "archmel@greekorthodox.org.au"
+      ],
+      "phones": [
+        "(03) 9245 9000"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/the-resurrection-of-st-lazarus/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-the-three-hierarchs-2": {
+      "emails": [
+        "thethreehierarchs@gmail.com"
+      ],
+      "phones": [
+        "(03) 9544 5706",
+        "0400 805 985"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/the-three-hierarchs-2/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-the-transfiguration-of-our-lord": {
+      "emails": [
+        "sotdrap@bigpond.com"
+      ],
+      "phones": [
+        "(02) 9558 6086",
+        "0422 029 645"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/the-transfiguration-of-our-lord/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-the-transfiguration-our-lord": {
+      "emails": [
+        "thetransfigurationofourlord.au@gmail.com",
+        "frgeorge@thetransfigurationofourlord.org.au"
+      ],
+      "phones": [
+        "(03) 9465 9907",
+        "0410 581 806"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/the-transfiguration-our-lord/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-theofania": {
+      "emails": [
+        "kassy.theologou@gmail.com",
+        "megas.timys@gmail.com"
+      ],
+      "phones": [
+        "(03) 9783 8809",
+        "0400 734 499"
+      ],
+      "contact_sources": [
+        "https://greekorthodox.org.au/churches/theofania/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-ukrainian-adelaide-saint-andrew": {
+      "address": [
+        "420 Torrens Road",
+        "Kilkenny, 5009 Adelaide, South Australia"
+      ],
+      "address_source": "https://www.uocofausandnz.org/parishes",
+      "emails": [
+        "kvasniuk@internode.on.net"
+      ],
+      "contact_sources": [
+        "https://www.uocofausandnz.org/parishes"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-ukrainian-balaclava-dormition": {
+      "address": [
+        "17 Camden Street",
+        "Melbourne, Balaclava, Vic , 3183"
+      ],
+      "address_source": "https://www.uocofausandnz.org/parishes",
+      "phones": [
+        "(03) 98790071"
+      ],
+      "contact_sources": [
+        "https://www.uocofausandnz.org/parishes"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-ukrainian-brisbane-holy-trinity": {
+      "address": [
+        "6 Wilkie St Yeerongpilly QLD. 4105"
+      ],
+      "address_source": "https://www.uocofausandnz.org/parishes",
+      "emails": [
+        "fediv.yuriy@gmail.com",
+        "mykolaserdiuk@optusnet.com.au"
+      ],
+      "phones": [
+        "0435 180 112"
+      ],
+      "contact_sources": [
+        "https://www.uocofausandnz.org/parishes"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-ukrainian-brisbane-saint-nicholas": {
+      "address": [
+        "60 Vallely Street",
+        "Annerley Qld 4103"
+      ],
+      "address_source": "https://www.uocofausandnz.org/parishes"
+    },
+    "au-ep-australia-ukrainian-canberra-saint-nicholas": {
+      "address": [
+        "6 McKay Gardens",
+        "Turner Australian Capital Territory 2601"
+      ],
+      "address_source": "https://www.uocofausandnz.org/parishes",
+      "emails": [
+        "uoccanberra@gmail.com"
+      ],
+      "phones": [
+        "0413 588 963"
+      ],
+      "contact_sources": [
+        "https://www.uocofausandnz.org/parishes"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-ukrainian-essendon-protection": {
+      "address": [
+        "91 Buckley St Essendon, VIC, Australia 3040"
+      ],
+      "address_source": "https://www.uocofausandnz.org/parishes",
+      "emails": [
+        "uaoc.essendon@gmail.com"
+      ],
+      "phones": [
+        "0423 885 069"
+      ],
+      "contact_sources": [
+        "https://www.uocofausandnz.org/parishes"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-ukrainian-geelong-nativity": {
+      "address": [
+        "14 Alder Crescent",
+        "Bell Park, Vic 3215"
+      ],
+      "address_source": "https://www.uocofausandnz.org/parishes",
+      "emails": [
+        "vasylkasyan@yahoo.com.au"
+      ],
+      "phones": [
+        "(03) 5275 7630"
+      ],
+      "contact_sources": [
+        "https://www.uocofausandnz.org/parishes"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-ukrainian-granville-saint-athanasius": {
+      "address": [
+        "53 William Street (corner Enid Avenue), Granville NSW 2142 Australia"
+      ],
+      "address_source": "https://www.uocofausandnz.org/parishes",
+      "emails": [
+        "uoccanberra@gmail.com",
+        "otechmykhailo@gmail.com"
+      ],
+      "phones": [
+        "0413 588 963"
+      ],
+      "contact_sources": [
+        "https://www.uocofausandnz.org/parishes"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-ukrainian-perth-saint-nicholas": {
+      "address": [
+        "2a Ferguson Street",
+        "Perth, Maylands, Western Australia , 6051"
+      ],
+      "address_source": "https://www.uocofausandnz.org/parishes",
+      "emails": [
+        "st.nicholas.uoc.of.wa@gmail.com"
+      ],
+      "phones": [
+        "0420 456 473"
+      ],
+      "contact_sources": [
+        "https://www.uocofausandnz.org/parishes"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ep-australia-ukrainian-strathfield-protection": {
+      "address": [
+        "Cnr Arthur Street & Mitchell Road",
+        "Strathfield West, Sydney, NSW, 2135"
+      ],
+      "address_source": "https://www.uocofausandnz.org/parishes",
+      "emails": [
+        "otechmykhailo@gmail.com"
+      ],
+      "phones": [
+        "0437 454 236"
+      ],
+      "contact_sources": [
+        "https://www.uocofausandnz.org/parishes"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-mk-australia-nz-adelaide-theotokos-cathedral": {
+      "address": [
+        "Lot 4 & 5 Curtis Street, Woodville South, SA 5011"
+      ],
+      "address_source": "https://www.mocdanz.org.au/%d1%86%d1%80%d0%ba%d0%b2%d0%b8/%d0%9c%d0%9f%d0%a6-%d0%a1%d0%be%d0%b1%d0%be%d1%80-%d0%bd%d0%b0-%d0%9f%d1%80%d0%b5%d1%81%d0%b2%d0%b5%d1%82%d0%b0-%d0%91%d0%be%d0%b3%d0%be%d1%80%d0%be%d0%b4%d0%b8%d1%86%d0%b0-%d0%90%d0%b4%d0%b5%d0%bb/",
+      "emails": [
+        "rev.sumracki@mpceanz.org.au"
+      ],
+      "phones": [
+        "0412 254 408"
+      ],
+      "contact_sources": [
+        "https://www.mocdanz.org.au/%d1%86%d1%80%d0%ba%d0%b2%d0%b8/%d0%9c%d0%9f%d0%a6-%d0%a1%d0%be%d0%b1%d0%be%d1%80-%d0%bd%d0%b0-%d0%9f%d1%80%d0%b5%d1%81%d0%b2%d0%b5%d1%82%d0%b0-%d0%91%d0%be%d0%b3%d0%be%d1%80%d0%be%d0%b4%d0%b8%d1%86%d0%b0-%d0%90%d0%b4%d0%b5%d0%bb/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-mk-australia-nz-brisbane-dormition": {
+      "address": [
+        "18-26 Nyanza St., Woodrige, QLD 4114"
+      ],
+      "address_source": "https://www.mocdanz.org.au/%d1%86%d1%80%d0%ba%d0%b2%d0%b8/moc-assumption-of-the-virgin-mary-brisbane/"
+    },
+    "au-mk-australia-nz-donnybrook-saint-prohor": {
+      "address": [
+        "130 Springs Road, Donnybrook, VIC 3064"
+      ],
+      "address_source": "https://www.mocdanz.org.au/%d0%9c%d0%90%d0%9d%d0%90%d0%a1%d0%a2%d0%98%d0%a0%d0%98/monastery-st-prohor-pchinski-donnybrook/",
+      "emails": [
+        "veryrev.j.simonovski@gmail.com"
+      ],
+      "phones": [
+        "0412 049 194"
+      ],
+      "contact_sources": [
+        "https://www.mocdanz.org.au/%d0%9c%d0%90%d0%9d%d0%90%d0%a1%d0%a2%d0%98%d0%a0%d0%98/monastery-st-prohor-pchinski-donnybrook/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-mk-australia-nz-footscray-prophet-elijah": {
+      "address": [
+        "83 - 85 Victoria Street, West Seddon, VIC 3011"
+      ],
+      "address_source": "https://www.mocdanz.org.au/%d1%86%d1%80%d0%ba%d0%b2%d0%b8/%d0%bc%d0%bf%d1%86-%d1%81%d0%b2%d0%b5%d1%82%d0%b8-%d0%bf%d1%80%d0%be%d1%80%d0%be%d0%ba-%d0%b8%d0%bb%d0%b8%d1%98%d0%b0-%d1%84%d1%83%d1%82%d1%81%d0%ba%d1%80%d0%b0%d1%98/",
+      "emails": [
+        "rev.karevski@hotmail.com"
+      ],
+      "phones": [
+        "(03) 9689 4005",
+        "0412 554 410"
+      ],
+      "contact_sources": [
+        "https://www.mocdanz.org.au/%d1%86%d1%80%d0%ba%d0%b2%d0%b8/%d0%bc%d0%bf%d1%86-%d1%81%d0%b2%d0%b5%d1%82%d0%b8-%d0%bf%d1%80%d0%be%d1%80%d0%be%d0%ba-%d0%b8%d0%bb%d0%b8%d1%98%d0%b0-%d1%84%d1%83%d1%82%d1%81%d0%ba%d1%80%d0%b0%d1%98/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-mk-australia-nz-kembla-grange-saint-parasceva": {
+      "address": [
+        "Lot 11 West Dapto Rd., Kembla Grange, 2526, NSW"
+      ],
+      "address_source": "https://www.mocdanz.org.au/%d0%9c%d0%90%d0%9d%d0%90%d0%a1%d0%a2%d0%98%d0%a0%d0%98/monastery-st-parasceva-kembla-grange/",
+      "phones": [
+        "(02) 4275 1473",
+        "0416 031 600"
+      ],
+      "contact_sources": [
+        "https://www.mocdanz.org.au/%d0%9c%d0%90%d0%9d%d0%90%d0%a1%d0%a2%d0%98%d0%a0%d0%98/monastery-st-parasceva-kembla-grange/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-mk-australia-nz-liverpool-theotokos-prechista": {
+      "address": [
+        "37-39 Atkinson Street., Cnr. 64 Nagle Stрeet., Liverpool, NSW 2170"
+      ],
+      "address_source": "https://www.mocdanz.org.au/%d1%86%d1%80%d0%ba%d0%b2%d0%b8/%d0%bc%d0%bf%d1%86-%d1%81%d0%b2%d0%b5%d1%82%d0%b0-%d0%b1%d0%be%d0%b3%d0%be%d1%80%d0%be%d0%b4%d0%b8%d1%86%d0%b0-%d0%bf%d1%80%d0%b5%d1%87%d0%b8%d1%81%d1%82%d0%b0-%d0%bb%d0%b8%d0%b2%d0%b5%d1%80%d0%bf/",
+      "emails": [
+        "bojceski@yahoo.com.au"
+      ],
+      "phones": [
+        "(02) 9601 8444",
+        "0415 131 969"
+      ],
+      "contact_sources": [
+        "https://www.mocdanz.org.au/%d1%86%d1%80%d0%ba%d0%b2%d0%b8/%d0%bc%d0%bf%d1%86-%d1%81%d0%b2%d0%b5%d1%82%d0%b0-%d0%b1%d0%be%d0%b3%d0%be%d1%80%d0%be%d0%b4%d0%b8%d1%86%d0%b0-%d0%bf%d1%80%d0%b5%d1%87%d0%b8%d1%81%d1%82%d0%b0-%d0%bb%d0%b8%d0%b2%d0%b5%d1%80%d0%bf/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-mk-australia-nz-mill-park-saint-petka": {
+      "address": [
+        "281-285 Plenty Road, Mill Park, VIC 3082"
+      ],
+      "address_source": "https://www.mocdanz.org.au/%d1%86%d1%80%d0%ba%d0%b2%d0%b8/%d0%9c%d0%9f%d0%a6-%d0%a1%d0%b2%d0%b5%d1%82%d0%b0-%d0%9f%d0%b5%d1%82%d0%ba%d0%b0-%d0%9c%d0%b8%d0%bb-%d0%9f%d0%b0%d1%80%d0%ba/",
+      "emails": [
+        "revgulev@bigpond.com"
+      ],
+      "phones": [
+        "(03) 9436 0055",
+        "0413 270 938"
+      ],
+      "contact_sources": [
+        "https://www.mocdanz.org.au/%d1%86%d1%80%d0%ba%d0%b2%d0%b8/%d0%9c%d0%9f%d0%a6-%d0%a1%d0%b2%d0%b5%d1%82%d0%b0-%d0%9f%d0%b5%d1%82%d0%ba%d0%b0-%d0%9c%d0%b8%d0%bb-%d0%9f%d0%b0%d1%80%d0%ba/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-mk-australia-nz-perth-saint-nicholas": {
+      "address": [
+        "69 Angove St., North Perth, WA 6006"
+      ],
+      "address_source": "https://www.mocdanz.org.au/%d1%86%d1%80%d0%ba%d0%b2%d0%b8/moc-saint-nicholas-perth/",
+      "phones": [
+        "(08) 9328 8552"
+      ],
+      "contact_sources": [
+        "https://www.mocdanz.org.au/%d1%86%d1%80%d0%ba%d0%b2%d0%b8/moc-saint-nicholas-perth/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-mk-australia-nz-port-kembla-saint-clement": {
+      "address": [
+        "60 Keira St., Port Kembla, NSW 2505"
+      ],
+      "address_source": "https://www.mocdanz.org.au/%d1%86%d1%80%d0%ba%d0%b2%d0%b8/m%d0%bf%d1%86-%d1%81%d0%b2%d0%b5%d1%82%d0%b8-%d0%ba%d0%bb%d0%b8%d0%bc%d0%b5%d0%bd%d1%82-%d0%be%d1%85%d1%80%d0%b8%d0%b4%d1%81%d0%ba%d0%b8-%d0%bf%d0%be%d1%80%d1%82-%d0%ba%d0%b5%d0%bc%d0%b1%d0%bb%d0%b0/",
+      "emails": [
+        "rev.radmil@mpceanz.org.au"
+      ],
+      "phones": [
+        "(02) 4274 1989",
+        "0416 031 600"
+      ],
+      "contact_sources": [
+        "https://www.mocdanz.org.au/%d1%86%d1%80%d0%ba%d0%b2%d0%b8/m%d0%bf%d1%86-%d1%81%d0%b2%d0%b5%d1%82%d0%b8-%d0%ba%d0%bb%d0%b8%d0%bc%d0%b5%d0%bd%d1%82-%d0%be%d1%85%d1%80%d0%b8%d0%b4%d1%81%d0%ba%d0%b8-%d0%bf%d0%be%d1%80%d1%82-%d0%ba%d0%b5%d0%bc%d0%b1%d0%bb%d0%b0/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-mk-australia-nz-preston-saint-nicholas": {
+      "address": [
+        "130 Tyler Street, Preston, VIC 3072"
+      ],
+      "address_source": "https://www.mocdanz.org.au/%d1%86%d1%80%d0%ba%d0%b2%d0%b8/moc-saint-nicholas-preston/",
+      "emails": [
+        "father.mojsov@gmail.com"
+      ],
+      "phones": [
+        "(03) 9471 7177",
+        "0430 060 515"
+      ],
+      "contact_sources": [
+        "https://www.mocdanz.org.au/%d1%86%d1%80%d0%ba%d0%b2%d0%b8/moc-saint-nicholas-preston/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-mk-australia-nz-rocklyn-saint-naum": {
+      "address": [
+        "198 Barkstead - Dean Rd., Rocklyn, VIC 3364"
+      ],
+      "address_source": "https://www.mocdanz.org.au/%d0%9c%d0%90%d0%9d%d0%90%d0%a1%d0%a2%d0%98%d0%a0%d0%98/monastery-st-naum-ohridski-rocklyn/",
+      "emails": [
+        "st.naum.ohridski@gmail.com"
+      ],
+      "phones": [
+        "(03) 5345 7351",
+        "0437 661 255"
+      ],
+      "contact_sources": [
+        "https://www.mocdanz.org.au/%d0%9c%d0%90%d0%9d%d0%90%d0%a1%d0%a2%d0%98%d0%a0%d0%98/monastery-st-naum-ohridski-rocklyn/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-mk-australia-nz-springvale-saint-demetrius": {
+      "address": [
+        "1 Edinburgh Road, Springvale, VIC 3171"
+      ],
+      "address_source": "https://www.mocdanz.org.au/%d1%86%d1%80%d0%ba%d0%b2%d0%b8/sveti-dimitrij-sprinvajl/",
+      "emails": [
+        "mtal1923@bigpond.net.au"
+      ],
+      "phones": [
+        "(03) 9547 6478",
+        "0412 349 738"
+      ],
+      "contact_sources": [
+        "https://www.mocdanz.org.au/%d1%86%d1%80%d0%ba%d0%b2%d0%b8/sveti-dimitrij-sprinvajl/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-mk-australia-nz-sutherland-holy-trinity": {
+      "address": [
+        "121 Linden St, Woronora Memorial Park, Sutherland, NSW 2232"
+      ],
+      "address_source": "https://www.mocdanz.org.au/%d1%86%d1%80%d0%ba%d0%b2%d0%b8/moc-holy-trinity-sutherland/",
+      "emails": [
+        "fathermitrev@live.com"
+      ],
+      "phones": [
+        "0412 356 918"
+      ],
+      "contact_sources": [
+        "https://www.mocdanz.org.au/%d1%86%d1%80%d0%ba%d0%b2%d0%b8/moc-holy-trinity-sutherland/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-mk-australia-nz-sydenham-nativity-cathedral": {
+      "address": [
+        "1 Pecks Road, Sydenham, VIC 3037"
+      ],
+      "address_source": "https://www.mocdanz.org.au/%d1%86%d1%80%d0%ba%d0%b2%d0%b8/%d1%80%d0%b0%d1%93%d0%b0%d1%9a%d0%b5-%d0%bd%d0%b0-%d0%bf%d1%80%d0%b5%d1%81%d0%b2%d0%b5%d1%82%d0%b0-%d0%b1%d0%be%d0%b3%d0%be%d1%80%d0%be%d0%b4%d0%b8%d1%86%d0%b0-%d1%81%d0%be%d0%b1o%d1%80%d0%bd%d0%b0/",
+      "emails": [
+        "catedral.church.sydenham@gmail.com",
+        "o.aleksandarnikolovski@gmail.com"
+      ],
+      "phones": [
+        "(03) 9390 5327",
+        "0438009074"
+      ],
+      "contact_sources": [
+        "https://www.mocdanz.org.au/%d1%86%d1%80%d0%ba%d0%b2%d0%b8/%d1%80%d0%b0%d1%93%d0%b0%d1%9a%d0%b5-%d0%bd%d0%b0-%d0%bf%d1%80%d0%b5%d1%81%d0%b2%d0%b5%d1%82%d0%b0-%d0%b1%d0%be%d0%b3%d0%be%d1%80%d0%be%d0%b4%d0%b8%d1%86%d0%b0-%d1%81%d0%be%d0%b1o%d1%80%d0%bd%d0%b0/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-mk-australia-nz-werribee-saint-zlata": {
+      "address": [
+        "12-14 Lentini Street, Hoppers Crossing, VIC 3029"
+      ],
+      "address_source": "https://www.mocdanz.org.au/%d1%86%d1%80%d0%ba%d0%b2%d0%b8/%d0%9c%d0%9f%d0%a6-%d0%a1%d0%b2%d0%b5%d1%82%d0%b0-%d0%97%d0%bb%d0%b0%d1%82%d0%b0-%d0%9c%d0%b5%d0%b3%d0%bb%d0%b5%d0%bd%d1%81%d0%ba%d0%b0-%d0%92%d0%b5%d1%80%d0%b5%d0%b1%d0%b8/",
+      "emails": [
+        "veryrev.j.simonovski@gmail.com",
+        "rev.dspirkoski@gmail.com"
+      ],
+      "phones": [
+        "0412 049 194",
+        "0401 090 899"
+      ],
+      "contact_sources": [
+        "https://www.mocdanz.org.au/%d1%86%d1%80%d0%ba%d0%b2%d0%b8/%d0%9c%d0%9f%d0%a6-%d0%a1%d0%b2%d0%b5%d1%82%d0%b0-%d0%97%d0%bb%d0%b0%d1%82%d0%b0-%d0%9c%d0%b5%d0%b3%d0%bb%d0%b5%d0%bd%d1%81%d0%ba%d0%b0-%d0%92%d0%b5%d1%80%d0%b5%d0%b1%d0%b8/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-mk-australia-sydney-adelaide-saint-naum": {
+      "address": [
+        "146 Crittenden Rd. Findon SA 5023"
+      ],
+      "address_source": "https://www.macedonianorthodoxdiocese.org.au/crkva-sveti-naum-ohridski-adelaid-i-juzna-avstralija/",
+      "phones": [
+        "(08) 8347 1401"
+      ],
+      "contact_sources": [
+        "https://www.macedonianorthodoxdiocese.org.au/crkva-sveti-naum-ohridski-adelaid-i-juzna-avstralija/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-mk-australia-sydney-cabramatta-saint-nicholas": {
+      "address": [
+        "79 Cabramatta Rd. Cabramatta NSW 2166"
+      ],
+      "address_source": "https://www.macedonianorthodoxdiocese.org.au/sv-nikola-kabramata/",
+      "emails": [
+        "reverend.mladenovski@gmail.com"
+      ],
+      "phones": [
+        "(02) 9725 6676",
+        "+61 450 277 091"
+      ],
+      "contact_sources": [
+        "https://www.macedonianorthodoxdiocese.org.au/sv-nikola-kabramata/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-mk-australia-sydney-canberra-saint-clement": {
+      "address": [
+        "100 Goyder St. Narrabundah ACT 2601"
+      ],
+      "address_source": "https://www.macedonianorthodoxdiocese.org.au/sv-klmient-ohridski-kanbera/",
+      "phones": [
+        "+61 404 446 153"
+      ],
+      "contact_sources": [
+        "https://www.macedonianorthodoxdiocese.org.au/sv-klmient-ohridski-kanbera/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-mk-australia-sydney-epping-saint-george-theotokos": {
+      "address": [
+        "12 - 514 High St. Epping Vic. 3076"
+      ],
+      "address_source": "https://www.macedonianorthodoxdiocese.org.au/eping-sv-gorgi-i-presveta-bogorodica/",
+      "emails": [
+        "fr.kliment@gmail.com"
+      ],
+      "phones": [
+        "(03) 9408 8282",
+        "+61 424 606 100"
+      ],
+      "contact_sources": [
+        "https://www.macedonianorthodoxdiocese.org.au/eping-sv-gorgi-i-presveta-bogorodica/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-mk-australia-sydney-geelong-saint-john": {
+      "address": [
+        "Cnr. Ballarat Rd. & Ballan Rd. Batesford Vic 3215"
+      ],
+      "address_source": "https://www.macedonianorthodoxdiocese.org.au/sveti-krstitel-dzilong/",
+      "phones": [
+        "+61 438 722 186"
+      ],
+      "contact_sources": [
+        "https://www.macedonianorthodoxdiocese.org.au/sveti-krstitel-dzilong/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-mk-australia-sydney-gold-coast-saint-nedela": {
+      "address": [
+        "219 Banyla Drive Gaven, Gold Coast QLD 4211"
+      ],
+      "address_source": "https://www.macedonianorthodoxdiocese.org.au/sv-nedela-gold-kost/",
+      "emails": [
+        "svetanedelachurch@outlook.com.au"
+      ],
+      "phones": [
+        "0424414774"
+      ],
+      "contact_sources": [
+        "https://www.macedonianorthodoxdiocese.org.au/sv-nedela-gold-kost/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-mk-australia-sydney-kinglake-saint-clement-monastery": {
+      "address": [
+        "Macedonian Park National Rd. Kinglake West Vic. 3065"
+      ],
+      "address_source": "https://www.macedonianorthodoxdiocese.org.au/manastir-sv-kliment-ohridski-king-lejk/",
+      "emails": [
+        "otecgavril@icloud.com"
+      ],
+      "phones": [
+        "(03) 9689 1508"
+      ],
+      "contact_sources": [
+        "https://www.macedonianorthodoxdiocese.org.au/manastir-sv-kliment-ohridski-king-lejk/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-mk-australia-sydney-perth-saint-nicholas": {
+      "address": [
+        "8 Macedonia Place North Perth WA 6006"
+      ],
+      "address_source": "https://www.macedonianorthodoxdiocese.org.au/sveti-nikola-pert/",
+      "emails": [
+        "revstanko@hotmail.com"
+      ],
+      "phones": [
+        "+61 408 451 516"
+      ],
+      "contact_sources": [
+        "https://www.macedonianorthodoxdiocese.org.au/sveti-nikola-pert/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-mk-australia-sydney-queanbeyan-saint-elijah": {
+      "address": [
+        "266 Crawford St. Queanbeyan NSW 2620"
+      ],
+      "address_source": "https://www.macedonianorthodoxdiocese.org.au/sv-ilija-kvinbijan/",
+      "phones": [
+        "+61 416 589 250"
+      ],
+      "contact_sources": [
+        "https://www.macedonianorthodoxdiocese.org.au/sv-ilija-kvinbijan/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-mk-australia-sydney-rockdale-saint-petka": {
+      "address": [
+        "65 Railway Street, Rockdale NSW 2216"
+      ],
+      "address_source": "https://www.macedonianorthodoxdiocese.org.au/sveta-petka-rokdejl/",
+      "emails": [
+        "vnedeski@yahoo.com"
+      ],
+      "phones": [
+        "+61 408 986 868"
+      ],
+      "contact_sources": [
+        "https://www.macedonianorthodoxdiocese.org.au/sveta-petka-rokdejl/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-mk-australia-sydney-sydenham-dormition": {
+      "address": [
+        "340 Sydenham Road Sydenham VIC 3037"
+      ],
+      "address_source": "https://www.macedonianorthodoxdiocese.org.au/uspenie-sidenham/",
+      "emails": [
+        "betinski_e@yahoo.com"
+      ],
+      "phones": [
+        "+61 499 007 547"
+      ],
+      "contact_sources": [
+        "https://www.macedonianorthodoxdiocese.org.au/uspenie-sidenham/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-mk-australia-sydney-wollongong-saint-demetrius": {
+      "address": [
+        "8 - 14 Stewart St. Wollongong NSW 2500"
+      ],
+      "address_source": "https://www.macedonianorthodoxdiocese.org.au/sv-dimitrij-solunski-volongong/"
+    },
+    "au-ro-australia-nz-adelaide-saint-nicholas": {
+      "emails": [
+        "viorelstoica72@hotmail.com",
+        "valentinstoica.eng@gmail.com"
+      ],
+      "contact_sources": [
+        "https://roeanz.com.au/api/parish"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ro-australia-nz-bayswater-saint-philothea": {
+      "emails": [
+        "sfantafiloteea@yahoo.com.au"
+      ],
+      "phones": [
+        "+61448191189"
+      ],
+      "contact_sources": [
+        "https://roeanz.com.au/api/parish"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ro-australia-nz-brisbane-saint-demetrius": {
+      "emails": [
+        "suciumihai240@gmail.com"
+      ],
+      "phones": [
+        "0484787587"
+      ],
+      "contact_sources": [
+        "https://roeanz.com.au/api/parish"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ro-australia-nz-brisbane-saint-philip": {
+      "emails": [
+        "pr.romanescuion@yahoo.com.au"
+      ],
+      "phones": [
+        "+61466535221"
+      ],
+      "contact_sources": [
+        "https://roeanz.com.au/api/parish"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ro-australia-nz-dandenong-saint-thomas": {
+      "emails": [
+        "mvtd96@yahoo.com"
+      ],
+      "phones": [
+        "+61424470302"
+      ],
+      "contact_sources": [
+        "https://roeanz.com.au/api/parish"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ro-australia-nz-life-giving-spring-monastery-melton-west": {
+      "emails": [
+        "office@roeanz.com.au"
+      ],
+      "contact_sources": [
+        "https://roeanz.com.au/api/parish"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ro-australia-nz-melbourne-holy-apostles": {
+      "phones": [
+        "+61396635120"
+      ],
+      "contact_sources": [
+        "https://roeanz.com.au/api/parish"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ro-australia-nz-newcastle-saint-andrew": {
+      "emails": [
+        "standrewnewcastle@gmail.com"
+      ],
+      "phones": [
+        "+61413141269"
+      ],
+      "contact_sources": [
+        "https://roeanz.com.au/api/parish"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ro-australia-nz-perth-holy-trinity": {
+      "emails": [
+        "dorubucur@optusnet.com.au"
+      ],
+      "phones": [
+        "+61893492242"
+      ],
+      "contact_sources": [
+        "https://roeanz.com.au/api/parish"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ro-australia-nz-sydney-holy-brancoveanu-martyrs": {
+      "emails": [
+        "psmb.sydney@gmail.com"
+      ],
+      "phones": [
+        "61410897242"
+      ],
+      "contact_sources": [
+        "https://roeanz.com.au/api/parish"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ro-australia-nz-sydney-saint-gregory-theologian": {
+      "emails": [
+        "dcostache@gmail.com"
+      ],
+      "contact_sources": [
+        "https://roeanz.com.au/api/parish"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ro-australia-nz-sydney-saint-john-baptist": {
+      "emails": [
+        "revpip48@gmail.com"
+      ],
+      "phones": [
+        "61413597265"
+      ],
+      "contact_sources": [
+        "https://roeanz.com.au/api/parish"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ro-australia-nz-sydney-saint-mary": {
+      "emails": [
+        "valeriu.botezatu11@gmail.com"
+      ],
+      "phones": [
+        "+61296420260"
+      ],
+      "contact_sources": [
+        "https://roeanz.com.au/api/parish"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-all-russian-saints-croydon": {
+      "phones": [
+        "(029) 746-7316"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/28/all-russian-saints-croydon/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-archangel-michael-blacktown": {
+      "emails": [
+        "parish.priest@archangelmichael.net.au"
+      ],
+      "phones": [
+        "(042) 253-6044"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/contact/5/priest-adrian-augustus/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-archangel-michael-marrickville": {
+      "emails": [
+        "omam@bigpond.net.au"
+      ],
+      "phones": [
+        "(6129) 558-2207"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/31/archangel-michael-marrickville/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-blessed-xenia-tweed-heads": {
+      "emails": [
+        "fr.paramonov@gmail.com"
+      ],
+      "phones": [
+        "(042) 167-0516"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/contact/45/priest-alexander-paramonov/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-christ-saviour-rockdale": {
+      "emails": [
+        "vladimir.bigdan@gmail.com"
+      ],
+      "phones": [
+        "(029) 599-8570"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/230/christ-saviour-rockdale/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-exaltation-holy-cross-lenah-valley": {
+      "phones": [
+        "(042) 255-1262"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/43/exaltation-holy-cross-lenah-valley/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-holy-annunciation-woolloongabba": {
+      "emails": [
+        "frandrew@holyannunciation.net"
+      ],
+      "phones": [
+        "(045) 007-8882"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/37/holy-annunciation-woolloongabba/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-holy-ascension-keilor-east": {
+      "emails": [
+        "dcnemil@gmail.com"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/contact/296/deacon-emil-mishriky/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-holy-dormition-sisterhood-st-marys": {
+      "emails": [
+        "hdsinc@bigpond.net.au"
+      ],
+      "phones": [
+        "(029) 670-2802"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/33/holy-dormition-sisterhood-st-marys/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-holy-dormition-wollongong": {
+      "emails": [
+        "dionysios_sh@yahoo.com.au"
+      ],
+      "phones": [
+        "0458163 881"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/contact/272/priest-dionisius-halim/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-holy-fathers-warrnambool": {
+      "phones": [
+        "(6135) 562-4925"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/45/holy-fathers-warrnambool/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-holy-transfiguration-bombala": {
+      "emails": [
+        "office@htmon.org.au"
+      ],
+      "phones": [
+        "(6126) 458-3009"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/30/holy-transfiguration-bombala/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-holy-trinity-croydon": {
+      "emails": [
+        "ljupco.dvojakovski@gmail.com"
+      ],
+      "phones": [
+        "(6129) 747-5892",
+        "0295998570"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/18/holy-trinity-croydon/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-holy-trinity-lonnavale": {
+      "emails": [
+        "fr.g.morozoff@gmail.com"
+      ],
+      "phones": [
+        "(040) 722-1545"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/44/holy-trinity-lonnavale/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-holy-virgin-protection-east-brunswick": {
+      "emails": [
+        "karipoff@netspace.net.au"
+      ],
+      "phones": [
+        "(6139) 417-4462",
+        "61393068497"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/48/holy-virgin-protection-east-brunswick/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-intercession-cabramatta": {
+      "phones": [
+        "(024) 625-7743"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/23/intercession-cabramatta/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-joy-all-who-sorrow-bell-park": {
+      "emails": [
+        "info@russianchurchingeelong.com.au"
+      ],
+      "phones": [
+        "(6149) 033-1663"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/47/joy-all-who-sorrow-bell-park/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-our-lady-dormition-dandenong": {
+      "emails": [
+        "proto@net2000.com.au"
+      ],
+      "phones": [
+        "(039) 706-7903"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/46/our-lady-dormition-dandenong/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-our-lady-kazan-convent-kentlyn": {
+      "emails": [
+        "abbessmaria@yahoo.com.au"
+      ],
+      "phones": [
+        "(024) 625-7054",
+        "0246263535"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/27/our-lady-kazan-convent-kentlyn/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-our-lady-vladimir-rocklea": {
+      "emails": [
+        "fralexander@viot.org.au"
+      ],
+      "phones": [
+        "(044) 728-9381"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/34/our-lady-vladimir-rocklea/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-presentation-convent-bungarby": {
+      "phones": [
+        "(61026) 453-6272"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/21/presentation-convent-bungarby/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-prophet-elias-monarto": {
+      "emails": [
+        "benofelimon@bigpond.com"
+      ],
+      "phones": [
+        "(040) 150-1315"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/39/prophet-elias-monarto/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-saint-george-carlton": {
+      "emails": [
+        "stgeorge.carlton@gmail.com"
+      ],
+      "phones": [
+        "(6129) 587-1100"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/24/saint-george-carlton/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-saint-john-baptist-skete-kentlyn": {
+      "emails": [
+        "kosovo_au@yahoo.com.au"
+      ],
+      "phones": [
+        "(6124) 626-3945"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/22/saint-john-baptist-skete-kentlyn/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-saint-john-forerunner-canberra": {
+      "address": [
+        "1 Matina St",
+        "Narrabundah ACT 2604"
+      ],
+      "address_source": "https://www.stjohnthebaptist.org.au/",
+      "emails": [
+        "enquiry@stjohnthebaptist.org.au"
+      ],
+      "contact_sources": [
+        "https://www.stjohnthebaptist.org.au/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-saint-john-kronstadt-dandenong": {
+      "emails": [
+        "fr.michael@ruscare.com.au"
+      ],
+      "phones": [
+        "(6139) 706-3122",
+        "(6141) 810-5140"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/contact/603/mitred-archpriest-michael-protopopov/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-saint-nicholas-cathedral-kangaroo-point": {
+      "emails": [
+        "frgabmak@gmail.com"
+      ],
+      "phones": [
+        "61 (0) (7) 3391-2137"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/35/saint-nicholas-cathedral-kangaroo-point/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-saint-nicholas-fairfield": {
+      "phones": [
+        "61 (0) (2) 9724-3061"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/25/saint-nicholas-fairfield/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-saint-nicholas-wallsend": {
+      "emails": [
+        "info@stnicholaswallsend.org.au"
+      ],
+      "phones": [
+        "61 (0) (2) 4950-1353"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/19/saint-nicholas-wallsend/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-saint-nicholas-wayville": {
+      "phones": [
+        "(6188) 271-2653"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/40/saint-nicholas-wayville/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-saint-panteleimon-west-gosford": {
+      "address": [
+        "4/7 Comserv Close",
+        "WEST GOSFORD, NSW 2256 Australia"
+      ],
+      "address_source": "https://www.gosfordrussianchurch.org.au/home",
+      "emails": [
+        "info@gosfordrussianchurch.org.au"
+      ],
+      "contact_sources": [
+        "https://www.gosfordrussianchurch.org.au/home"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-saint-patrick-elizabeth-grove": {
+      "emails": [
+        "frpalhill@gmail.com"
+      ],
+      "phones": [
+        "(046) 672-0088"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/41/saint-patrick-elizabeth-grove/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-saint-vladimir-centennial-park": {
+      "phones": [
+        "(029) 663-3341"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/29/saint-vladimir-centennial-park/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-saints-elizabeth-barbara-happy-valley": {
+      "phones": [
+        "(088) 270-5056"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/42/saints-elizabeth-barbara-happy-valley/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-saints-peter-paul-bayswater": {
+      "emails": [
+        "seokunev@yahoo.com.au"
+      ],
+      "phones": [
+        "61 (08) 9272 6864"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/51/saints-peter-paul-bayswater/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ru-australia-and-new-zealand-rocor-saints-peter-paul-strathfield": {
+      "phones": [
+        "61 (0) (2) 9746-1737"
+      ],
+      "contact_sources": [
+        "https://directory.synod.com/listing/16/saints-peter-paul-strathfield/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-russia-moscow-ballarat-community": {
+      "address": [
+        "St Nicholas Greek Orthodox Church, 116 Humffray St North, BALLARAT"
+      ],
+      "address_source": "https://holy-trinity.org.au/ballarat/",
+      "emails": [
+        "spirot67@gmail.com"
+      ],
+      "contact_sources": [
+        "https://holy-trinity.org.au/ballarat/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-russia-moscow-frankston-community": {
+      "address": [
+        "103 Ashleigh Ave, Frankston VIC 3199"
+      ],
+      "address_source": "https://holy-trinity.org.au/pravoslavnaya-obshhina-rajona-frankston-shtat-victoria/"
+    },
+    "au-russia-moscow-oakleigh-holy-trinity": {
+      "address": [
+        "4 Park Road, Oakleigh, 3166, VIC, Australia"
+      ],
+      "address_source": "https://holy-trinity.org.au/kontakty/",
+      "emails": [
+        "HTCM@yandex.ru"
+      ],
+      "phones": [
+        "+(61 3) 93641728",
+        "0403381967"
+      ],
+      "contact_sources": [
+        "https://holy-trinity.org.au/kontakty/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-act-farrer-saint-sava": {
+      "address": [
+        "57-59 Lambrigg St, Farrer ACT 2607"
+      ],
+      "address_source": "https://soc.org.au/parish/st-sava-serbian-orthodox-church-2/",
+      "emails": [
+        "brankovasilic8@gmail.com"
+      ],
+      "phones": [
+        "0466309513",
+        "0262866399"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-sava-serbian-orthodox-church-2/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-act-forrest-saint-george": {
+      "emails": [
+        "stgeorgechurchforrest@gmail.com"
+      ],
+      "phones": [
+        "0416778198",
+        "0262997040"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/clergy/very-rev-protopresbyter-jakov-jovic/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-act-mawson-entrance-theotokos": {
+      "emails": [
+        "protailija@hotmail.com"
+      ],
+      "phones": [
+        "0415444771"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/entrance-of-the-most-holy-theotokos-serbian-orthodox-parish/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-nsw-alexandria-saint-lazarus": {
+      "address": [
+        "14 Renwick St, Alexandria NSW 2015"
+      ],
+      "address_source": "https://soc.org.au/parish/st-lazarus-serbian-orthodox-parish/",
+      "emails": [
+        "lazarica@bigpond.net.au"
+      ],
+      "phones": [
+        "0295161811"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-lazarus-serbian-orthodox-parish/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-nsw-blacktown-saint-nicholas": {
+      "address": [
+        "33-37 Second Ave, Blacktown NSW 2148"
+      ],
+      "address_source": "https://soc.org.au/parish/st-nicholas-serbian-orthodox-church/",
+      "emails": [
+        "fr.nemanja@stnicholasblacktown.org"
+      ],
+      "phones": [
+        "296721508"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-nicholas-serbian-orthodox-church/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-nsw-broadmeadow-saint-naum": {
+      "address": [
+        "38 Gosford Rd, Broadmeadow NSW 2292"
+      ],
+      "address_source": "https://soc.org.au/parish/st-naum-of-ohrid-serbian-orthodox-church/",
+      "emails": [
+        "dalpal_icxc@yahoo.com"
+      ],
+      "phones": [
+        "0249691057",
+        "0423414008"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-naum-of-ohrid-serbian-orthodox-church/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-nsw-cabramatta-saint-george": {
+      "address": [
+        "348 Cabramatta Rd, Cabramatta NSW 2166"
+      ],
+      "address_source": "https://soc.org.au/parish/st-george-serbian-orthodox-church-cathedral/",
+      "emails": [
+        "ca-crkva@ihug.com.au"
+      ],
+      "phones": [
+        "0296024358"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-george-serbian-orthodox-church-cathedral/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-nsw-dapto-saint-john-baptist": {
+      "address": [
+        "20 Dale St, Penrose, Dapto NSW 2530"
+      ],
+      "address_source": "https://soc.org.au/parish/st-john-the-baptist-serbian-orthodox-church-2/",
+      "emails": [
+        "nikola_kovacevic@live.com.au"
+      ],
+      "phones": [
+        "0242628100",
+        "0406878269"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-john-the-baptist-serbian-orthodox-church-2/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-nsw-homebush-saint-michael": {
+      "address": [
+        "38 Wentworth Rd South, Homebush NSW 2140"
+      ],
+      "address_source": "https://soc.org.au/parish/st-michael-the-archangel-serbian-orthodox-church/",
+      "emails": [
+        "admin@smh.org.au"
+      ],
+      "phones": [
+        "0297642075",
+        "0412110432"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-michael-the-archangel-serbian-orthodox-church/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-nsw-homebush-west-saint-sava": {
+      "address": [
+        "34 Hampstead Rd, Homebush West NSW 2140"
+      ],
+      "address_source": "https://soc.org.au/parish/st-sava-serbian-orthodox-church/",
+      "emails": [
+        "st.sava.flemington@gmail.com"
+      ],
+      "phones": [
+        "0414573757"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-sava-serbian-orthodox-church/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-nsw-ingleside-saint-sava": {
+      "address": [
+        "5 Wilson Ave, Ingleside NSW 2101"
+      ],
+      "address_source": "https://soc.org.au/parish/st-sava-serbian-orthodox-pro-cathedral/",
+      "emails": [
+        "sradoicic@gmail.com"
+      ],
+      "phones": [
+        "0299137365"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-sava-serbian-orthodox-pro-cathedral/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-nsw-lightning-ridge-saint-george": {
+      "address": [
+        "Lot 1 Pandora St, Lightning Ridge NSW 2834"
+      ],
+      "address_source": "https://soc.org.au/parish/st-george-serbian-orthodox-church/",
+      "phones": [
+        "0467166210",
+        "0268290277"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-george-serbian-orthodox-church/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-nsw-liverpool-saint-luke": {
+      "address": [
+        "75 Flowerdale Rd, Liverpool NSW 2170"
+      ],
+      "address_source": "https://soc.org.au/parish/st-luke-the-apostle-serbian-orthodox-church/",
+      "emails": [
+        "aleksandar.milutinovic@ymail.com"
+      ],
+      "phones": [
+        "0413650102",
+        "0296013204"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-luke-the-apostle-serbian-orthodox-church/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-nsw-moree-saints-simeon-anna": {
+      "phones": [
+        "0467166210",
+        "0353319381"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/sts-simeon-and-ana-serbian-orthodox-parish/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-nsw-peats-ridge-serbian-saints": {
+      "address": [
+        "1184 Peats Ridge Rd, Peats Ridge NSW 2250"
+      ],
+      "address_source": "https://soc.org.au/parish/synaxis-of-the-serbian-saints-orthodox-church/",
+      "emails": [
+        "peric.pro.mio@gmail.com"
+      ],
+      "phones": [
+        "0418270208"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/synaxis-of-the-serbian-saints-orthodox-church/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-nsw-plumpton-saint-stephen": {
+      "address": [
+        "411 Woodstock Avenue, Plumpton NSW 2761"
+      ],
+      "address_source": "https://www.ststefan.org.au/contact",
+      "emails": [
+        "aleksandar.ivanovic@ststefan.org.au"
+      ],
+      "phones": [
+        "+61 432 150 431"
+      ],
+      "contact_sources": [
+        "https://www.ststefan.org.au/",
+        "https://soc.org.au/clergy/rev-presbyter-aleksandar-ivanovic/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-nsw-tallong-protection-monastery": {
+      "address": [
+        "852 Caoura Rd, Tallong, Marulan NSW 2579"
+      ],
+      "address_source": "https://soc.org.au/monastery/tallong-protection-of-the-most-holy-theotokos-serbian-orthodox-monastery/",
+      "emails": [
+        "protailija@hotmail.com"
+      ],
+      "phones": [
+        "0248410797",
+        "0415444771"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/clergy/very-rev-protopresbyter-stavrophor-ilija-dragosavljevic/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-nsw-wallaroo-new-kalenich": {
+      "address": [
+        "453 Wallaroo Rd, Wallaroo NSW 2618"
+      ],
+      "address_source": "https://soc.org.au/monastery/st-sava-new-kalenich-serbian-orthodox-monastery/",
+      "emails": [
+        "sisterhood@novikalenic.org.au"
+      ],
+      "phones": [
+        "0447174433"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/monastery/st-sava-new-kalenich-serbian-orthodox-monastery/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-nsw-wollongong-saint-john-baptist": {
+      "address": [
+        "82 Kenny St, Wollongong NSW 2500"
+      ],
+      "address_source": "https://soc.org.au/parish/st-john-the-baptist-serbian-orthodox-church/",
+      "emails": [
+        "wollongongparish@gmail.com"
+      ],
+      "phones": [
+        "0242291287",
+        "0411750882"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-john-the-baptist-serbian-orthodox-church/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-nt-darwin-saint-sava": {
+      "address": [
+        "3 Dalwood Crescent, Malak NT 0812"
+      ],
+      "address_source": "https://soc.org.au/parish/st-sava-serbian-orthodox-church-5/",
+      "emails": [
+        "sasha_978@hotmail.com"
+      ],
+      "phones": [
+        "0427988697",
+        "0889279330"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-sava-serbian-orthodox-church-5/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-qld-arundel-dormition": {
+      "address": [
+        "114-118 Allied Dr, Arundel QLD 4214"
+      ],
+      "address_source": "https://soc.org.au/parish/dormition-of-the-most-holy-theotokos-serbian-orthodox-church/",
+      "emails": [
+        "miroslavb585@gmail.com"
+      ],
+      "phones": [
+        "0412767127"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/dormition-of-the-most-holy-theotokos-serbian-orthodox-church/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-qld-cairns-saint-elijah": {
+      "address": [
+        "Cnr Kamerunga & Fairweather Rds, Redlynch (Cairns), QLD 4870"
+      ],
+      "address_source": "https://greekorthodox.org.au/churches/st-john-the-forerunner-baptist-redlynch/",
+      "phones": [
+        "0740532383"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-elijah-the-prophet-serbian-orthodox-parish/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-qld-sunnybank-saint-nicholas": {
+      "emails": [
+        "frmilos@socgabba.org"
+      ],
+      "phones": [
+        "0452668342"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/clergy/very-rev-presbyter-milos-raketic-2/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-qld-wacol-saint-nicholas": {
+      "address": [
+        "48 Bandara St, Wacol, QLD 4076"
+      ],
+      "address_source": "https://soc.org.au/parish/st-nicholas-serbian-orthodox-church-3/",
+      "emails": [
+        "djordje008@gmail.com"
+      ],
+      "phones": [
+        "0478738857",
+        "0732713795"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-nicholas-serbian-orthodox-church-3/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-qld-woolloongabba-saint-nicholas": {
+      "address": [
+        "6 Ross St, Woolloongabba QLD 4102"
+      ],
+      "address_source": "https://soc.org.au/parish/st-nicholas-serbian-orthodox-church-4/",
+      "emails": [
+        "frmilos@socgabba.org"
+      ],
+      "phones": [
+        "0452668342"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-nicholas-serbian-orthodox-church-4/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-sa-coober-pedy-saint-elijah": {
+      "address": [
+        "Potch Gully, Coober Pedy SA 5723"
+      ],
+      "address_source": "https://soc.org.au/parish/st-elijah-the-prophet-serbian-orthodox-church/",
+      "emails": [
+        "jovcicmilorad7@gmail.com"
+      ],
+      "phones": [
+        "416549910"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-elijah-the-prophet-serbian-orthodox-church/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-sa-hindmarsh-saint-sava-parish": {
+      "address": [
+        "3 Mary St, Hindmarsh SA 5007"
+      ],
+      "address_source": "https://soc.org.au/parish/st-sava-serbian-orthodox-parish/",
+      "emails": [
+        "jovanjovcic3@gmail.com"
+      ],
+      "phones": [
+        "0403993734"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-sava-serbian-orthodox-parish/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-sa-inglewood-nativity-skete": {
+      "address": [
+        "61 Chapmans Rd, Inglewood SA 5133"
+      ],
+      "address_source": "https://soc.org.au/monastery/nativity-of-the-most-holy-theotokos-skete-inglewood/",
+      "emails": [
+        "zoranivanic1@tpg.com.au"
+      ],
+      "phones": [
+        "0883805886",
+        "0413138761"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/clergy/very-rev-protopresbyter-stavrophor-zoran-ivanic/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-sa-woodville-saint-sava": {
+      "address": [
+        "675 Port Rd, Woodville Park SA 5011"
+      ],
+      "address_source": "https://soc.org.au/parish/st-sava-serbian-orthodox-church-4/",
+      "emails": [
+        "sjanjic@yahoo.com"
+      ],
+      "phones": [
+        "0410322903",
+        "0884456716"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-sava-serbian-orthodox-church-4/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-tas-lenah-valley-holy-cross": {
+      "address": [
+        "3 Augusta Rd, Lenah Valley TAS 7008"
+      ],
+      "address_source": "https://soc.org.au/parish/holy-cross-serbian-orthodox-parish/",
+      "phones": [
+        "0353415536"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/holy-cross-serbian-orthodox-parish/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-vic-brunswick-holy-trinity-cathedral": {
+      "address": [
+        "1 Noel St, Brunswick East VIC 3057"
+      ],
+      "address_source": "https://soc.org.au/parish/holy-trinity-serbian-orthodox-cathedral/",
+      "emails": [
+        "admin@svtrojica.melbourne"
+      ],
+      "phones": [
+        "0467613165",
+        "0393802996"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/holy-trinity-serbian-orthodox-cathedral/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-vic-carrum-downs-saint-steven": {
+      "address": [
+        "672-682 Frankston Dandenong Rd, Carrum Downs VIC 3201"
+      ],
+      "address_source": "https://soc.org.au/parish/st-steven-of-dechani-serbian-orthodox-parish/",
+      "emails": [
+        "rev.bvlajic@gmail.com"
+      ],
+      "phones": [
+        "0451090708",
+        "0397830001"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-steven-of-dechani-serbian-orthodox-parish/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-vic-elaine-saint-sava-monastery": {
+      "address": [
+        "Ven. Alypius the Stylite Memorial Church",
+        "414 Mt Mercer Rd, Elaine VIC 3334"
+      ],
+      "address_source": "https://soc.org.au/monastery/st-sava-monastery-elaine/",
+      "emails": [
+        "monahpetar@hotmail.com",
+        "carlazar381@yahoo.com.au"
+      ],
+      "phones": [
+        "0353415536",
+        "0434686271"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/clergy/very-rev-archimandrite-petar-radulovic/",
+        "https://soc.org.au/clergy/very-rev-archimandrite-lazar-caran/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-vic-greensborough-saint-sava": {
+      "address": [
+        "212 Diamond Creek Rd, Greensborough VIC 3088"
+      ],
+      "address_source": "https://soc.org.au/parish/st-sava-serbian-orthodox-church-3/",
+      "emails": [
+        "orthodejan@gmail.com"
+      ],
+      "phones": [
+        "0401537117"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-sava-serbian-orthodox-church-3/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-vic-hamlyn-heights-saint-nicholas": {
+      "address": [
+        "122 Ballarat Rd, Hamlyn Heights VIC 3215"
+      ],
+      "address_source": "https://soc.org.au/parish/st-nicholas-serbian-orthodox-church-2/",
+      "emails": [
+        "o.vuska@hotmail.com"
+      ],
+      "phones": [
+        "0402107728",
+        "0352788760"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-nicholas-serbian-orthodox-church-2/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-vic-keysborough-saint-stephen": {
+      "address": [
+        "115 Church Rd, Keysborough VIC 3173"
+      ],
+      "address_source": "https://soc.org.au/parish/st-stephen-the-archdeacon-serbian-orthodox-church-2/",
+      "emails": [
+        "alek.savic77@gmail.com"
+      ],
+      "phones": [
+        "0451338528",
+        "0397690059"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-stephen-the-archdeacon-serbian-orthodox-church-2/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-vic-langwarrin-saint-basil": {
+      "address": [
+        "195 Warrandyte Rd, Langwarrin VIC 3910"
+      ],
+      "address_source": "https://soc.org.au/parish/st-basil-of-ostrog-serbian-orthodox-church/",
+      "emails": [
+        "milutin1@bigpond.com"
+      ],
+      "phones": [
+        "0407838663",
+        "0397985118"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-basil-of-ostrog-serbian-orthodox-church/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-vic-rockbank-saint-petka": {
+      "address": [
+        "1188-1210 Leakes Rd, Rockbank VIC 3335"
+      ],
+      "address_source": "https://soc.org.au/parish/st-petka-serbian-orthodox-church/",
+      "emails": [
+        "mrakic@hotmail.co.uk"
+      ],
+      "phones": [
+        "418598309",
+        "0352721153"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-petka-serbian-orthodox-church/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-vic-saint-albans-saint-george": {
+      "address": [
+        "6 Kate St, St Albans VIC 3021"
+      ],
+      "address_source": "https://soc.org.au/parish/st-george-serbian-orthodox-church-2/",
+      "emails": [
+        "borislav.petrovic@yahoo.com.au"
+      ],
+      "phones": [
+        "0411186784",
+        "0393669860"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-george-serbian-orthodox-church-2/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-vic-wendouree-saints-ignatius-aidan": {
+      "address": [
+        "369 Forest St, Wendouree VIC 3355"
+      ],
+      "address_source": "https://soc.org.au/parish/st-ignatius-of-antioch-and-st-aidan-of-lindisfarne-orthodox-church/",
+      "phones": [
+        "0353395283"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-ignatius-of-antioch-and-st-aidan-of-lindisfarne-orthodox-church/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-vic-wodonga-saints-peter-paul": {
+      "address": [
+        "54 High St, Wodonga, VIC 3690"
+      ],
+      "address_source": "https://soc.org.au/parish/sts-peter-and-paul-serbian-orthodox-church/",
+      "emails": [
+        "o.vuska@hotmail.com"
+      ],
+      "phones": [
+        "0402107728"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/sts-peter-and-paul-serbian-orthodox-church/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-vic-yallourn-holy-trinity": {
+      "address": [
+        "Yallourn North Rd, Yallourn North VIC 3825"
+      ],
+      "address_source": "https://soc.org.au/parish/holy-trinity-serbian-orthodox-church/",
+      "emails": [
+        "milutin1@bigpond.com"
+      ],
+      "phones": [
+        "0407838663",
+        "0397985118"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/holy-trinity-serbian-orthodox-church/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-wa-highgate-saint-sava": {
+      "address": [
+        "31 Smith St, Highgate WA 6003"
+      ],
+      "address_source": "https://soc.org.au/parish/st-sava-serbian-orthodox-church-6/",
+      "emails": [
+        "sasha_978@hotmail.com"
+      ],
+      "phones": [
+        "0427988697"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-sava-serbian-orthodox-church-6/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-wa-perth-holy-trinity": {
+      "address": [
+        "38 Marlborough St, Perth WA 6000"
+      ],
+      "address_source": "https://soc.org.au/parish/holy-trinity-serbian-orthodox-church-2/",
+      "emails": [
+        "o.goran@protonmail.ch"
+      ],
+      "phones": [
+        "0431916909",
+        "0893285871"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/holy-trinity-serbian-orthodox-church-2/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-wa-rockingham-saint-basil": {
+      "address": [
+        "27 Hurrell Way, Rockingham WA 6168"
+      ],
+      "address_source": "https://soc.org.au/parish/st-basil-of-ostrog-serbian-orthodox-church-3/",
+      "emails": [
+        "overthebethlehem@gmail.com"
+      ],
+      "phones": [
+        "0431046041"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-basil-of-ostrog-serbian-orthodox-church-3/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-wa-waterford-saint-basil-parish": {
+      "address": [
+        "295 Manning Rd, Waterford WA 6152"
+      ],
+      "address_source": "https://soc.org.au/parish/st-basil-of-ostrog-serbian-orthodox-church-2/",
+      "emails": [
+        "ssrbljanin@yahoo.com"
+      ],
+      "phones": [
+        "0422183240"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/parish/st-basil-of-ostrog-serbian-orthodox-church-2/"
+      ],
+      "contact_checked": "2026-12-13"
+    },
+    "au-ukraine-ocu-banksia-saint-savvas": {
+      "address": [
+        "316 PRINCES HWY, BANKSIA, NSW. 2216."
+      ],
+      "address_source": "https://www.stsavvaskalymnos.org/contact",
+      "emails": [
+        "stsavvaskalymnos@gmail.com"
+      ],
+      "phones": [
+        "0412672988"
+      ],
+      "contact_sources": [
+        "https://www.stsavvaskalymnos.org/contact"
+      ],
+      "contact_checked": "2026-12-13"
+    }
+  }
 }

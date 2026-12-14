@@ -183,6 +183,9 @@ ROWS = [
       # hands and now redirects elsewhere; the row gives no link of its own.
       sources=MUNTENIA),
  dict(id="ro-australia-nz", parent="romania",
+      emails=["office@roeanz.com.au"],
+      contact_checked="2026-12-13",
+      contact_sources=["https://roeanz.com.au/parohia/biserica-ortodoxa-romana-sfintii-apostoli-petru-si-pavel-melbourne"],
       name="Romanian Orthodox Diocese of Australia and New Zealand",
       rank="Diocese",
       local="Episcopia Ortodoxa Romana a Australiei si Noii Zeelande",

@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DIRECTORY_INDEX = ROOT / "data" / "directory.v1.json"
 DATA_FILE = ROOT / "tools" / "directory_australia_data.json"
 CHECKED = "2026-11-14"
+DATA = json.loads(DATA_FILE.read_text(encoding="utf-8"))
 
 ROWS_BY_PARENT = {}
 
@@ -37,7 +38,6 @@ def add(parent, suffix, name, rank="Parish", kind="parish", local=None,
 
 
 def load_greek_rows():
-    data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
     church_index = (
         "https://greekorthodox.org.au/wp-json/wp/v2/"
         "churches_locations?per_page=100"
@@ -46,7 +46,7 @@ def load_greek_rows():
         "https://greekorthodox.org.au/wp-json/wp/v2/monasteries?"
         "per_page=100&_fields=id,slug,link,title,monasteries_locations"
     )
-    for slug, name, rank, kind, address in data["greek_specs"]:
+    for slug, name, rank, kind, address in DATA["greek_specs"]:
         stem = "monasteries" if kind == "monastery" else "churches"
         site = "https://greekorthodox.org.au/%s/%s/" % (stem, slug)
         add(
@@ -385,6 +385,15 @@ AUDITED_JURISDICTIONS_WITH_NO_PUBLISHED_AUSTRALIAN_BODY = {
 
 
 def clean(row):
+    details = DATA["verified_details"].get(row["id"], {})
+    if details:
+        row = dict(row, **{key: details[key] for key in (
+            "address", "emails", "phones", "contact_sources", "contact_checked"
+        ) if key in details})
+        if "address" in details:
+            row["sources"] = list(dict.fromkeys(
+                row["sources"] + [details["address_source"]]
+            ))
     out = {key: value for key, value in row.items()
            if value not in (None, "", [])}
     out["name"] = out.pop("english")
@@ -445,6 +454,9 @@ def build():
     if (len(english_names) != len(seen) or set(english_names) != seen or
             ENGLISH_NAMES != english_names):
         raise ValueError("English name coverage differs from row coverage")
+    unknown = set(DATA["verified_details"]) - seen
+    if unknown:
+        raise ValueError("details for unknown rows: %s" % ", ".join(sorted(unknown)))
     if sum(len(rows) for rows in contributions.values()) != 304:
         raise ValueError("Australia must contribute exactly 304 rows")
     return contributions
