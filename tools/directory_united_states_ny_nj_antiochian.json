@@ -1,0 +1,487 @@
+{
+  "v": 1,
+  "country": "US",
+  "states": [
+    "NJ",
+    "NY"
+  ],
+  "checked": "2026-12-13",
+  "rows_by_parent": {
+    "antiochian-na": [
+      {
+        "id": "us-nj-antiochian-bergenfield-st-anthony-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Anthony Church",
+        "local": "St Anthony Orthodox Church",
+        "seat": "Bergenfield",
+        "country": "US",
+        "address": [
+          "385 Ivy Ln.",
+          "Bergenfield, NJ 07621-4508"
+        ],
+        "dedication": "Saint Anthony the Great",
+        "site": "https://www.stanthonybergen.com/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stanthonybergen.com/ourparish"
+        ],
+        "checked": "2026-12-13",
+        "emails": [
+          "stanthonyweb@gmail.com"
+        ],
+        "phones": [
+          "201-568-8840"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "contact_checked": "2026-12-13"
+      },
+      {
+        "id": "us-nj-antiochian-little-falls-st-george-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Antiochian Orthodox Christian Church",
+        "seat": "Little Falls",
+        "country": "US",
+        "address": [
+          "237 Long Hill Rd.",
+          "Little Falls, NJ 07424-2005"
+        ],
+        "dedication": "St. George",
+        "site": "https://stgeorgenj.com/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stgeorgenj.com/"
+        ],
+        "checked": "2026-12-13",
+        "phones": [
+          "973-256-8961"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stgeorgenj.com/contact/"
+        ],
+        "contact_checked": "2026-12-13"
+      },
+      {
+        "id": "us-nj-antiochian-south-plainfield-st-stephen-the-protomartyr-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Stephen the Protomartyr Church",
+        "local": "Saint Stephen the Protomartyr Church",
+        "seat": "South Plainfield",
+        "country": "US",
+        "address": [
+          "609 Lane Avenue",
+          "South Plainfield, NJ 07080-3516"
+        ],
+        "dedication": "Saint Stephen the Protomartyr",
+        "site": "https://www.ststephenchurch.net/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.ststephenchurch.net/"
+        ],
+        "checked": "2026-12-13",
+        "emails": [
+          "saintstephenchurch609@gmail.com"
+        ],
+        "phones": [
+          "908-756-0410",
+          "908-654-4301"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.ststephenchurch.net/"
+        ],
+        "contact_checked": "2026-12-13"
+      },
+      {
+        "id": "us-ny-antiochian-albany-st-george-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Orthodox Church",
+        "seat": "Albany",
+        "country": "US",
+        "address": [
+          "1 St. George Pl.",
+          "Albany, NY 12202-1295"
+        ],
+        "dedication": "St. George",
+        "site": "https://www.stgeorgealbany.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stgeorgealbany.org/"
+        ],
+        "checked": "2026-12-13",
+        "emails": [
+          "fatherjohnvazquez@gmail.com",
+          "st.george.albany@gmail.com"
+        ],
+        "phones": [
+          "518-462-0579"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.stgeorgealbany.org/"
+        ],
+        "contact_checked": "2026-12-13"
+      },
+      {
+        "id": "us-ny-antiochian-brooklyn-st-mary-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Mary Church",
+        "local": "St. Mary's Antiochian Orthodox Church",
+        "seat": "Brooklyn",
+        "country": "US",
+        "address": [
+          "192 81st St",
+          "Brooklyn, NY 11209"
+        ],
+        "dedication": "St. Mary",
+        "site": "https://smaoc.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://smaoc.org/"
+        ],
+        "checked": "2026-12-13",
+        "emails": [
+          "churchsecretary@smaoc.org",
+          "pastor@smaoc.org"
+        ],
+        "phones": [
+          "718-238-8008"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://smaoc.org/about/contact/"
+        ],
+        "contact_checked": "2026-12-13"
+      },
+      {
+        "id": "us-ny-antiochian-brooklyn-st-nicholas-cathedral",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. Nicholas Cathedral",
+        "local": "St. Nicholas Antiochian Orthodox Cathedral",
+        "seat": "Brooklyn",
+        "country": "US",
+        "address": [
+          "355 State St.",
+          "Brooklyn, NY 11217-1705"
+        ],
+        "dedication": "St. Nicholas",
+        "site": "https://stnicholascathedral.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stnicholascathedral.org/"
+        ],
+        "checked": "2026-12-13",
+        "emails": [
+          "info@stnicholascathedral.org"
+        ],
+        "phones": [
+          "718-855-6225"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stnicholascathedral.org/contact"
+        ],
+        "contact_checked": "2026-12-13"
+      },
+      {
+        "id": "us-ny-antiochian-florida-st-ignatius-mission",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Ignatius Mission",
+        "local": "St. Ignatius Antiochian Orthodox Church",
+        "seat": "Florida",
+        "country": "US",
+        "address": [
+          "75 North Main St.",
+          "Florida, NY 10921-1305"
+        ],
+        "dedication": "St. Ignatius",
+        "site": "https://stignatiusflorida.com/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stignatiusflorida.com/"
+        ],
+        "checked": "2026-12-13",
+        "emails": [
+          "frgeorgekev@gmail.com"
+        ],
+        "phones": [
+          "845-651-0888"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stignatiusflorida.com/"
+        ],
+        "contact_checked": "2026-12-13"
+      },
+      {
+        "id": "us-ny-antiochian-geneva-st-michael-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Michael Church",
+        "local": "St. Michael's Orthodox Church",
+        "seat": "Geneva",
+        "country": "US",
+        "address": [
+          "98 Genesee St.",
+          "Geneva, NY 14456"
+        ],
+        "dedication": "St. Michael",
+        "site": "https://stmichaelsgeneva.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stmichaelsgeneva.org/"
+        ],
+        "checked": "2026-12-13",
+        "emails": [
+          "inquiry@stmichaelsgeneva.org",
+          "pastor@stmichaelsgeneva.org"
+        ],
+        "phones": [
+          "315-789-3060"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stmichaelsgeneva.org/contact-us/"
+        ],
+        "contact_checked": "2026-12-13"
+      },
+      {
+        "id": "us-ny-antiochian-hyde-park-st-james-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. James Church",
+        "local": "كنيسة القديس يعقوب الأرثوذكسية الأنطاكية",
+        "seat": "Hyde Park",
+        "country": "US",
+        "address": [
+          "441 Violet Ave",
+          "Hyde Park, NY 12538"
+        ],
+        "dedication": "St. James",
+        "site": "https://stjameschurchny.weebly.com/",
+        "styled": "St. James Antiochian Orthodox Church",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stjameschurchny.weebly.com/contact.html"
+        ],
+        "checked": "2026-12-13",
+        "emails": [
+          "fatherhisham@yahoo.com"
+        ],
+        "phones": [
+          "845-849-1265",
+          "845-240-9272"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stjameschurchny.weebly.com/contact.html"
+        ],
+        "contact_checked": "2026-12-13"
+      },
+      {
+        "id": "us-ny-antiochian-levittown-st-john-the-baptist-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Baptist Church",
+        "local": "St. John the Baptist Church",
+        "seat": "Levittown",
+        "country": "US",
+        "address": [
+          "80 Water Lane N",
+          "Levittown, NY 11756-4444"
+        ],
+        "dedication": "St. John the Baptist",
+        "sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "checked": "2026-12-13",
+        "emails": [
+          "stjohnchurchlevittown@gmail.com"
+        ],
+        "phones": [
+          "516-731-1681"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "contact_checked": "2026-12-13"
+      },
+      {
+        "id": "us-ny-antiochian-new-hartford-st-george-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Antiochian Orthodox Church",
+        "seat": "New Hartford",
+        "country": "US",
+        "address": [
+          "350 Higby Rd.",
+          "New Hartford, NY 13413-3428"
+        ],
+        "dedication": "St. George",
+        "site": "https://stgeorgeutica.weebly.com/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stgeorgeutica.weebly.com/"
+        ],
+        "checked": "2026-12-13",
+        "phones": [
+          "315-507-2987"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stgeorgeutica.weebly.com/"
+        ],
+        "contact_checked": "2026-12-13"
+      },
+      {
+        "id": "us-ny-antiochian-niagara-falls-st-george-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "Saint George Antiochian Orthodox Church",
+        "seat": "Niagara Falls",
+        "country": "US",
+        "address": [
+          "1073 Saunders Settlement Rd.",
+          "Niagara Falls, NY 14305-1431"
+        ],
+        "dedication": "Saint George",
+        "site": "https://stgeorgenf.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://stgeorgenf.org/"
+        ],
+        "checked": "2026-12-13",
+        "emails": [
+          "contact@stgeorgenf.org"
+        ],
+        "phones": [
+          "716-297-2668"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "contact_checked": "2026-12-13"
+      },
+      {
+        "id": "us-ny-antiochian-south-glens-falls-st-george-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Orthodox Church",
+        "seat": "South Glens Falls",
+        "country": "US",
+        "address": [
+          "55 Main St.",
+          "South Glens Falls, NY 12803-4705"
+        ],
+        "dedication": "St. George",
+        "site": "https://sgforthodox.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://sgforthodox.org/"
+        ],
+        "checked": "2026-12-13",
+        "emails": [
+          "pastor@sgforthodox.org"
+        ],
+        "phones": [
+          "518-792-2359"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
+        "contact_checked": "2026-12-13"
+      },
+      {
+        "id": "us-ny-antiochian-syracuse-st-elias-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Elias Church",
+        "local": "Saint Elias Antiochian Orthodox Church",
+        "seat": "Syracuse",
+        "country": "US",
+        "address": [
+          "4988 Onondaga Rd.",
+          "Syracuse, NY 13215-1932"
+        ],
+        "dedication": "Saint Elias",
+        "site": "https://sainteliasny.com/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://sainteliasny.com/location/"
+        ],
+        "checked": "2026-12-13",
+        "emails": [
+          "office@sainteliasny.com"
+        ],
+        "phones": [
+          "315-488-0388"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://sainteliasny.com/wp-content/uploads/2026/06/June-14-2026-AllSaintsofAntioch2ndofMatthew-061426.pdf"
+        ],
+        "contact_checked": "2026-12-13"
+      },
+      {
+        "id": "us-ny-antiochian-yonkers-virgin-mary-church",
+        "parent": "antiochian-na",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Virgin Mary Church",
+        "local": "Virgin Mary Antiochian Orthodox Church",
+        "seat": "Yonkers",
+        "country": "US",
+        "address": [
+          "236 Grandview Blvd.",
+          "Yonkers, NY 10710-2500"
+        ],
+        "dedication": "Virgin Mary",
+        "site": "https://www.virginmaryyonkers.org/",
+        "sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.virginmaryyonkers.org/contact"
+        ],
+        "checked": "2026-12-13",
+        "emails": [
+          "ceid2020@gmail.com"
+        ],
+        "phones": [
+          "914-361-1745"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes",
+          "https://www.virginmaryyonkers.org/contact"
+        ],
+        "contact_checked": "2026-12-13"
+      }
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "country": "US",
+  "states": [
+    "NJ",
+    "NY"
+  ],
+  "checked": "2026-12-13",
+  "coverage": "Orthodox Church in America only. The other Orthodox jurisdictions in New York and New Jersey remain separate passes.",
+  "sources": [
+    "https://www.nynjoca.org/parishes.html",
+    "https://www.oca.org/parishes/state/NJ",
+    "https://www.oca.org/parishes/state/NY"
+  ],
+  "reconciliation": {
+    "national_state_rows": {
+      "NJ": 24,
+      "NY": 48
+    },
+    "diocese_finder_rows": 60,
+    "matches": 58,
+    "diocese_only_current": 2,
+    "held_national_rows": 3
+  },
+  "published_summary": {
+    "rows": 71,
+    "parents": {
+      "oca": 4,
+      "oca-albanian": 2,
+      "oca-ny-nj": 60,
+      "oca-romanian": 5
+    },
+    "states": {
+      "NJ": 23,
+      "NY": 48
+    },
+    "with_sites": 58,
+    "with_email": 20,
+    "with_phone": 43,
+    "with_any_contact": 53,
+    "with_address": 71
+  },
+  "zero_jurisdiction": [
+    {
+      "parent": "oca-bulgarian",
+      "sources": [
+        "https://www.oca.org/parishes/diocese/BU"
+      ],
+      "note": "No New York or New Jersey worship body is listed."
+    }
+  ],
+  "held": [
+    {
+      "candidate_id": "oca-ny-bromgm",
+      "name": "Mother of God of Minsk Mission",
+      "state": "NY",
+      "reason": "shared-worship-site",
+      "note": "The OCA profile says the building is closed for renovations and the community worships at the Cathedral of the Holy Transfiguration.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-ny-bromgm",
+        "https://www.oca.org/parishes/oca-ny-brohxk"
+      ]
+    },
+    {
+      "candidate_id": "oca-ny-nbwssc",
+      "name": "St. Simon of Cyrene Mission",
+      "state": "NJ",
+      "reason": "inactive",
+      "note": "The diocesan detail identifies the mission as inactive.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-ny-nbwssc",
+        "https://www.nynjoca.org/parishes.html?id=33&type=details"
+      ]
+    },
+    {
+      "candidate_id": "oca-st-syoser",
+      "name": "St. Sergius of Radonezh Chapel",
+      "state": "NY",
+      "reason": "visit-unconfirmed-after-relocation",
+      "note": "The 2025 officers' report records the pending property sale and intended chapel relocation, and the September 2026 announcement records completion of the chancery relocation. A current worship site was not verified.",
+      "sources": [
+        "https://www.oca.org/parishes/oca-st-syoser",
+        "https://files.oca.org/aacs/21stAAC-Reports-Officers.pdf#page=8",
+        "https://www.oca.org/news/headline-news/orthodox-church-in-america-acquires-new-metropolitans-residence-and-chancery-in-washington-dc"
+      ]
+    }
+  ],
+  "unresolved_websites": [
+    {
+      "row_id": "us-ny-oca-ny-alfred-holy-theophany-mission-station",
+      "url": "https://www.facebook.com/p/Holy-Theophany-Orthodox-Mission-61592978675470/",
+      "reason": "Only a social media page is published."
+    },
+    {
+      "row_id": "us-ny-oca-ro-quesmc",
+      "url": "http://stmrocny.orthodoxws.com/",
+      "reason": "The published website did not identify the parish when checked."
+    },
+    {
+      "row_id": "us-ny-oca-ro-riwdhs",
+      "url": "http://www.bornewyork.org/",
+      "reason": "The published website did not identify the parish when checked."
+    }
+  ],
+  "address_reconciliation": [
+    {
+      "row_id": "us-nj-oca-ro-alpsjw",
+      "note": "The parish identifies 32 Sycamore Ave in Ho-Ho-Kus as its new worship address. The OCA profile still lists Ridgewood.",
+      "sources": [
+        "https://www.stjohnofwallachia.org/",
+        "https://www.oca.org/parishes/oca-ro-alpsjw"
+      ]
+    }
+  ]
+}

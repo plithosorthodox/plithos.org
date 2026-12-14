@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "country": "US",
+  "states": [
+    "NJ",
+    "NY"
+  ],
+  "checked": "2026-12-13",
+  "scope": "Current Antiochian Archdiocese worship bodies in New Jersey and New York. This audit does not cover other jurisdictions.",
+  "current_roster": {
+    "source": "https://www.antiochian.us/parishes",
+    "entries": 15,
+    "states": {
+      "NJ": 3,
+      "NY": 12
+    },
+    "dioceses": {
+      "Diocese of New York and Washington, D.C.": 9,
+      "Diocese of Ottawa, Eastern Canada, and Upstate New York": 6
+    }
+  },
+  "assembly_comparison": {
+    "sources": [
+      "https://www.assemblyofbishops.org/directories/parishes?searchType=parish&state=38",
+      "https://www.assemblyofbishops.org/directories/parishes?searchType=parish&state=40"
+    ],
+    "listed": 17,
+    "matched": 15,
+    "held": 2
+  },
+  "candidates": [
+    {
+      "name": "St. John Chrysostom Chapel",
+      "seat": "Englewood",
+      "state": "NJ",
+      "status": "hold-absent-current-roster",
+      "note": "Assembly lists a chapel at the archdiocese headquarters. The current archdiocesan parish roster omits it, and current public worship access for the chapel was not verified.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?searchType=parish&state=38",
+        "https://www.antiochian.us/parishes",
+        "https://mail.antiochpatriarchate.org/en/category/127/"
+      ]
+    },
+    {
+      "name": "St. Anthony Church",
+      "seat": "Melville",
+      "state": "NY",
+      "status": "hold-absent-current-roster",
+      "note": "Assembly lists a Melville church. No matching entry appears in the current official parish roster. It is separate from St. Anthony Church in Bergenfield.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?searchType=parish&state=40",
+        "https://www.antiochian.us/parishes"
+      ]
+    }
+  ],
+  "reconciliations": [
+    {
+      "seat": "Bergenfield",
+      "note": "The parish's current website is used in place of the older roster link.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.stanthonybergen.com/ourparish"
+      ]
+    },
+    {
+      "seat": "Florida",
+      "note": "The parish's current .com site answers. Its published street address is the same as the roster address.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://stignatiusflorida.com/"
+      ]
+    },
+    {
+      "seat": "Hyde Park",
+      "note": "The current roster and the parish agree on 441 Violet Avenue. The parish page and the Assembly use Poughkeepsie for the same street address, so the current jurisdiction roster's postal designation is used. The parish's answering site provides the contact numbers missing from the roster.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://stjameschurchny.weebly.com/contact.html",
+        "https://www.assemblyofbishops.org/directories/parishes?searchType=parish&state=40"
+      ]
+    },
+    {
+      "seat": "Levittown",
+      "note": "No distinct working parish website was verified. The directory can show the parent site separately.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.assemblyofbishops.org/directories/parishes?searchType=parish&state=40"
+      ]
+    },
+    {
+      "seat": "Little Falls",
+      "note": "The parish's current office contact page provides a telephone and contact form. The roster email associated with a former parish assignment was not used.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://stgeorgenj.com/contact/"
+      ]
+    },
+    {
+      "seat": "New Hartford",
+      "note": "The current parish site provides the answering site and phone. The roster's former pastor's email was not carried over.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://stgeorgeutica.weebly.com/"
+      ]
+    },
+    {
+      "seat": "Yonkers",
+      "note": "The parish's answering site supplies its current contact phone in place of the roster's differing phone.",
+      "sources": [
+        "https://www.antiochian.us/parishes",
+        "https://www.virginmaryyonkers.org/contact"
+      ]
+    }
+  ]
+}

@@ -118,6 +118,27 @@ found has been hidden from him.
 `standing` carries its own source URL beside it, because an act of a synod
 is a different claim from an address and is not read off the same page.
 
+## Finding a state or province
+
+The directory searches names, places and printed addresses together. Readers
+can select a state or province or type its name, postal abbreviation, or
+country-qualified code. For example, `NM`, `, NM`, and `US-NM` narrow to
+New Mexico. `Albuquerque, NM` also narrows by city. A code used by more
+than one country can be narrowed with the country selector.
+
+Subdivision filtering currently covers the United States, Canada, Australia,
+and Brazil. The page looks at the printed location and, for US state rosters,
+the state recorded in the row key. It leaves other rows unassigned. An
+unassigned row is still searchable and remains visible under its country.
+The postal references are [USPS](https://pe.usps.com/text/pub28/28apb.htm),
+[Canada Post](https://www.canadapost-postescanada.ca/cpc/en/support/articles/addressing-guidelines/symbols-and-abbreviations.page),
+[Australia Post](https://developers.auspost.com.au/apis/shipping-and-tracking/reference/get-shipment-price),
+and [IBGE](https://educa.ibge.gov.br/criancas/brasil/2850-nosso-territorio/19637-divisao-territorial.html).
+
+Contact options select rows with a listed address, public email, or public
+phone, or a site of their own. A website belonging to an authority above
+the body does not qualify as the body's own site.
+
 ## Whose website it is
 
 Two hundred and forty rows had no site of their own and were given the front

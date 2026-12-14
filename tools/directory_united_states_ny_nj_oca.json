@@ -1,0 +1,2550 @@
+{
+  "v": 1,
+  "country": "US",
+  "states": [
+    "NJ",
+    "NY"
+  ],
+  "checked": "2026-12-13",
+  "rows_by_parent": {
+    "oca": [
+      {
+        "id": "us-ny-oca-st-camnsm",
+        "parent": "oca",
+        "kind": "monastery",
+        "rank": "Stavropegial Monastery",
+        "name": "Monks of New Skete",
+        "local": "Monks of New Skete",
+        "seat": "Cambridge",
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-st-camnsm",
+          "https://newskete.org/"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "273 New Skete Lane",
+          "PO Box 128",
+          "Cambridge, NY 12816-0128",
+          "USA"
+        ],
+        "site": "https://newskete.org/",
+        "emails": [
+          "nscom@newskete.org"
+        ],
+        "phones": [
+          "518-677-3928"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-st-camnsm"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "Founded 1966"
+        ],
+        "services": [
+          "The following services are held at the monks' monastery, 273 New Skete Lane, Cambridge, New York",
+          "9:00 AM Matins | 10:00 AM Divine Liturgy | Sunday Morning-Holy Wisdom Church | (followed by coffee hour, all are welcome.)",
+          "7:15 am Matins | Tuesday through Friday-Transfiguration Temple (small church) | (except on Feast Days)",
+          "8:00 AM Matins | Saturday-Transfiguration Temple (small church)"
+        ]
+      },
+      {
+        "id": "us-ny-oca-st-cammls",
+        "parent": "oca",
+        "kind": "monastery",
+        "rank": "Stavropegial Monastery",
+        "name": "Nuns of New Skete",
+        "local": "Nuns of New Skete",
+        "seat": "Cambridge",
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-st-cammls",
+          "https://newskete.org/"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "343 Ash Grove Rd",
+          "Cambridge, NY 12816-4607",
+          "USA"
+        ],
+        "site": "https://newskete.org/",
+        "emails": [
+          "srcecelia@newskete.org"
+        ],
+        "phones": [
+          "518-677-3810"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-st-cammls"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "Founded 1969"
+        ],
+        "services": [
+          "7:00 AM Matins in both the Monks' and Nuns' Chapels. | Daily-Morning",
+          "5:00 PM Vespers on Tuesdays through Saturday evenings. | Daily-Evening",
+          "9:00 AM Matins, 10:00 AM Divine Liturgy. | Sunday Morning",
+          "8:00 AM Matins. | Saturday Morning",
+          "9:00 AM Matins, 10:00 AM Divine Liturgy. | Mornings of Great Feasts"
+        ]
+      },
+      {
+        "id": "us-ny-oca-st-otechm",
+        "parent": "oca",
+        "kind": "monastery",
+        "rank": "Stavropegial Monastery",
+        "name": "Holy Myrrhbearers Monastery",
+        "local": "Holy Myrrhbearers Monastery",
+        "seat": "Otego",
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-st-otechm",
+          "https://hmbmonastery.org/",
+          "https://hmbmonastery.org/visit-us/"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "144 Bert Washburn Rd",
+          "Otego, NY 13825-2265",
+          "USA"
+        ],
+        "site": "https://hmbmonastery.org/",
+        "emails": [
+          "sisters@hmbmonastery.org"
+        ],
+        "phones": [
+          "607-432-3179"
+        ],
+        "contact_sources": [
+          "https://hmbmonastery.org/visit-us/",
+          "https://hmbmonastery.org/"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "Founded 1977"
+        ],
+        "languages": [
+          "English"
+        ],
+        "services": [
+          "7:00 a.m. First Hour",
+          "9:00 a.m. Matins and/or Third Hour",
+          "12 Noon Sixth Hour",
+          "5:00 p.m. Vespers"
+        ]
+      },
+      {
+        "id": "us-ny-oca-st-cre3hc",
+        "parent": "oca",
+        "kind": "parish",
+        "rank": "Stavropegial Chapel",
+        "name": "Three Hierarchs Chapel",
+        "local": "Three Hierarchs Chapel",
+        "seat": "Yonkers",
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-st-cre3hc",
+          "https://www.svots.edu/index.php/community"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "575 Scarsdale Rd",
+          "Yonkers, NY 10707",
+          "USA"
+        ],
+        "emails": [
+          "chapel@svots.edu"
+        ],
+        "phones": [
+          "914-961-8313"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-st-cre3hc"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "Founded 1982"
+        ],
+        "services": [
+          "7:30 AM Matins (during the Academic Year unless otherwise noted). | Daily-Morning",
+          "5:00 PM Vespers (during the Academic Year unless otherwise noted). | Daily-Evening",
+          "6:00 PM All-Night Vigil (during seminary school semesters), or Vespers (call during vacation periods). | Saturday Evening",
+          "9:00 AM Liturgy, then Coffee Hour. | Sunday Morning",
+          "All services are in English. If you need further information on the schedule of services, please visit the seminary website or call St Vladimir's Seminary 9:00 AM to 5:00 PM Monday-Friday. The switchboard is closed on the weekend and in the evening."
+        ],
+        "dedication": "Three Hierarchs"
+      }
+    ],
+    "oca-albanian": [
+      {
+        "id": "us-ny-oca-al-quesnc",
+        "parent": "oca-albanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "seat": "Jamaica Estates",
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-al-quesnc",
+          "https://www.stnicholasalbanian.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "181-14 Midland Pkwy",
+          "Jamaica Estates, NY 11432",
+          "USA"
+        ],
+        "site": "https://www.stnicholasalbanian.org",
+        "phones": [
+          "718-380-5684"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-al-quesnc"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "Founded 1941"
+        ],
+        "services": [
+          "5:00 PM Vespers | Saturday Evening",
+          "10:00 AM Divine Liturgy. Sunday School follows Communion. | Sunday Morning | Confessions are heard by appointment, at Vespers or on weekdays. | Confessions"
+        ],
+        "dedication": "St. Nicholas"
+      },
+      {
+        "id": "us-ny-oca-al-jamsec",
+        "parent": "oca-albanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Elia Church",
+        "local": "St. Elia Church",
+        "seat": "Jamestown",
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-al-jamsec",
+          "https://www.stelia.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "103 Palmer St",
+          "Jamestown, NY 14702",
+          "USA"
+        ],
+        "site": "https://www.stelia.org",
+        "emails": [
+          "nickmanno100@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-al-jamsec"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "Founded 1911"
+        ],
+        "dedication": "St. Elia"
+      }
+    ],
+    "oca-ny-nj": [
+      {
+        "id": "us-ny-oca-ny-alfred-holy-theophany-mission-station",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Holy Theophany Mission Station",
+        "local": "Holy Theophany Mission Station",
+        "seat": "Alfred",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/63/holy-theophany-mission-station/",
+          "https://www.nynjoca.org/news/2179/holy-theophany-mission-station-in-alfred-ny/"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "6 Ford",
+          "Gothic Chapel",
+          "Alfred, NY"
+        ],
+        "founded": [
+          "2026"
+        ],
+        "services": [
+          "Services are held every Sunday at 10:00 AM in the historic Gothic Chapel on the campus of Alfred University"
+        ],
+        "dedication": "Holy Theophany"
+      },
+      {
+        "id": "us-nj-oca-ny-alpsjb",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Baptist Church",
+        "local": "St. John the Baptist Church",
+        "seat": "Alpha",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/3/st-john-the-baptist-church/",
+          "https://www.oca.org/parishes/oca-ny-alpsjb",
+          "http://stjohnsalphaoca.org/"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "1034 2nd Ave",
+          "Alpha, NJ 08865"
+        ],
+        "site": "http://stjohnsalphaoca.org/",
+        "phones": [
+          "908-454-8676"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/3/st-john-the-baptist-church/",
+          "https://www.oca.org/parishes/oca-ny-alpsjb"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1916"
+        ],
+        "services": [
+          "Saturday Evening: 6:30 PM Vespers.",
+          "Sunday Morning: 9:15 AM Hours; 9:30 AM Divine Liturgy.",
+          "Friday Evenings During Great Lent: 6:30 PM Liturgy of the Presanctified Gifts.",
+          "Eves of Great Feasts: 6:30 PM Great Vespers.",
+          "Mornings of Great Feasts: 9:15 AM Third Hour and Divine Liturgy."
+        ],
+        "dedication": "St. John the Baptist"
+      },
+      {
+        "id": "us-ny-oca-ny-aubsnc",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "seat": "Auburn",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/4/st-nicholas-church/",
+          "https://www.oca.org/parishes/oca-ny-aubsnc",
+          "https://www.stnicholasauburn.com/"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "28 Cross St",
+          "Auburn, NY 13021"
+        ],
+        "site": "https://www.stnicholasauburn.com/",
+        "founded": [
+          "1909"
+        ],
+        "services": [
+          "Saturday Evening: 6:00 PM Vespers.",
+          "Sunday Morning: 10:00 AM Divine Liturgy (9:00 AM from June through September).",
+          "Eves of Great Feasts: 6:00 PM Vespers.",
+          "Mornings of Great Feasts: 9:00 AM Divine Liturgy.",
+          "Great and Holy Friday: 3:00 PM Holy Friday Vespers, 7:00 PM Holy Saturday Matins with Lamentations."
+        ],
+        "dedication": "St. Nicholas"
+      },
+      {
+        "id": "us-ny-oca-ny-latcsm",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Christ the Savior Church",
+        "local": "Christ the Savior Church",
+        "seat": "Ballston Lake",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/5/christ-the-savior-church/",
+          "https://www.oca.org/parishes/oca-ny-latcsm",
+          "https://www.xcsavior.org/"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "349 Eastline Rd",
+          "Ballston Lake, NY 12019"
+        ],
+        "site": "https://www.xcsavior.org/",
+        "founded": [
+          "1988"
+        ],
+        "services": [
+          "Sunday Morning: 9:10 AM Hours, 9:30 AM Divine Liturgy, followed by coffee hour, and adult and children Church school."
+        ],
+        "dedication": "Christ the Savior"
+      },
+      {
+        "id": "us-nj-oca-ny-bayspp",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "SS. Peter and Paul Church",
+        "local": "SS. Peter and Paul Church",
+        "seat": "Bayonne",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/6/ss-peter-and-paul-church/",
+          "https://www.oca.org/parishes/oca-ny-bayspp",
+          "https://sspeterandpaulbayonne.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "98 W 28th St",
+          "Bayonne, NJ 07002"
+        ],
+        "site": "https://sspeterandpaulbayonne.org",
+        "emails": [
+          "svpetrapavla1922.baynj@gmail.com"
+        ],
+        "phones": [
+          "201-436-3244"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/6/ss-peter-and-paul-church/",
+          "https://www.oca.org/parishes/oca-ny-bayspp"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "Founded 1922"
+        ],
+        "services": [
+          "5:00 PM Great Vespers and Confessions. | Saturday Evening",
+          "9:30 AM Divine Liturgy followed by the Fellowship Hour. | Sunday Morning",
+          "6:00 PM Great Vespers or Vigil. | Eves of Great Feasts",
+          "9:30 AM Divine Liturgy. | Mornings of Great Feasts"
+        ],
+        "dedication": "SS. Peter and Paul"
+      },
+      {
+        "id": "us-ny-oca-ny-bgmavm",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Dormition of the Virgin Mary Church",
+        "local": "Dormition of the Virgin Mary Church",
+        "seat": "Binghamton",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/8/dormition-of-the-virgin-mary-church/",
+          "https://www.oca.org/parishes/oca-ny-bgmavm",
+          "https://binghamtonorthodox.org/"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "54 Baxter St",
+          "Binghamton, NY 13905"
+        ],
+        "site": "https://binghamtonorthodox.org/",
+        "phones": [
+          "607-232-9026"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/8/dormition-of-the-virgin-mary-church/",
+          "https://www.oca.org/parishes/oca-ny-bgmavm"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1915"
+        ],
+        "services": [
+          "Saturday Evening: 5:00 PM Great Vespers.",
+          "Sunday Morning: 9:00 AM Divine Liturgy.",
+          "Eves of Great Feasts: 6:00 PM Great Vespers.",
+          "Mornings of Great Feasts: 9:00 AM Divine Liturgy."
+        ],
+        "dedication": "Dormition of the Virgin Mary"
+      },
+      {
+        "id": "us-nj-oca-ny-brtann",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Annunciation",
+        "local": "Church of the Annunciation",
+        "seat": "Brick",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/11/church-of-the-annunciation/",
+          "https://www.oca.org/parishes/oca-ny-brtann",
+          "https://holy-annunciation-church.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "360 Van Zile Rd",
+          "Brick, NJ 08724"
+        ],
+        "site": "https://holy-annunciation-church.org",
+        "phones": [
+          "732-458-9032"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/11/church-of-the-annunciation/",
+          "https://www.oca.org/parishes/oca-ny-brtann"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1970"
+        ],
+        "services": [
+          "Saturday Evening: 6:00 PM Vespers and Confessions.",
+          "Sunday Morning: 9:00 AM Divine Liturgy, Coffee Hour (9:00 AM from June through August).",
+          "Sunday Morning: 11:00 AM Church School (September - May).",
+          "Eves of Great Feasts: 6:00 PM Vespers or Vigil.",
+          "Mornings of Great Feasts: 9:00 AM Divine Liturgy (mornings of Great Feasts)."
+        ],
+        "dedication": "Annunciation"
+      },
+      {
+        "id": "us-ny-oca-ny-bxvath",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "St. Athanasius Chapel",
+        "local": "St. Athanasius Chapel",
+        "seat": "Bronxville",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/12/st-athanasius-chapel/",
+          "https://www.oca.org/parishes/oca-ny-bxvath"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "33 Hewitt Avenue",
+          "Bronxville, NY 10708"
+        ],
+        "dedication": "St. Athanasius"
+      },
+      {
+        "id": "us-ny-oca-ny-brohxk",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Cathedral of the Holy Transfiguration of Our Lord",
+        "local": "Cathedral of the Holy Transfiguration of Our Lord",
+        "seat": "Brooklyn",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/9/cathedral-of-the-holy-transfiguration-of-our-lord/",
+          "https://www.oca.org/parishes/oca-ny-brohxk",
+          "https://www.roct.org/"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "228 N 12th St",
+          "Brooklyn, NY 11211"
+        ],
+        "site": "https://www.roct.org/",
+        "phones": [
+          "718-387-1064"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/9/cathedral-of-the-holy-transfiguration-of-our-lord/"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1908"
+        ],
+        "services": [
+          "4:00 PM Vespers (Fall and Winter). 6:00 PM Vespers (Spring and Summer) | Saturday Evening",
+          "9:00 AM Divine Liturgy followed by Church School and fellowship hour. | Sunday Morning"
+        ],
+        "dedication": "Holy Transfiguration of Our Lord"
+      },
+      {
+        "id": "us-ny-oca-ny-brocht",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Holy Trinity",
+        "local": "Church of the Holy Trinity",
+        "seat": "Brooklyn",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/13/church-of-the-holy-trinity/",
+          "https://www.oca.org/parishes/oca-ny-brocht"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "400 Glenmore Ave",
+          "Brooklyn, NY 11207-3523"
+        ],
+        "founded": [
+          "1909"
+        ],
+        "services": [
+          "Saturday Evening: 6:00 PM Vigil followed by Confessions.",
+          "Sunday Morning: 9:30 AM Hours and Confessions.",
+          "Sunday Morning: 10:00 AM Divine Liturgy.",
+          "Mornings of Great Feasts: 9:00 AM Divine Liturgy."
+        ],
+        "dedication": "Holy Trinity"
+      },
+      {
+        "id": "us-ny-oca-ny-brosnm",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Nino Mission",
+        "local": "St. Nino Mission",
+        "seat": "Brooklyn",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/14/st-nino-mission/",
+          "https://www.oca.org/parishes/oca-ny-brosnm"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "Brooklyn, NY"
+        ],
+        "founded": [
+          "2005"
+        ],
+        "dedication": "St. Nino"
+      },
+      {
+        "id": "us-ny-oca-ny-bufspp",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saints Peter and Paul Orthodox Church",
+        "local": "Saints Peter and Paul Orthodox Church",
+        "seat": "Buffalo",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/1/saints-peter-and-paul-orthodox-church/",
+          "https://www.oca.org/parishes/oca-ny-bufspp",
+          "https://www.peterandpauloca.org/"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "44 Benzinger St",
+          "Buffalo, NY 14206"
+        ],
+        "site": "https://www.peterandpauloca.org/",
+        "phones": [
+          "7166810302"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/1/saints-peter-and-paul-orthodox-church/"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1894"
+        ],
+        "services": [
+          "Saturday Evening: 6:00 PM Vespers/Vigil.",
+          "Sunday Morning: 9:30 AM Hours, followed by 10:00 AM Divine Liturgy."
+        ],
+        "dedication": "Saints Peter and Paul"
+      },
+      {
+        "id": "us-ny-oca-ny-bufagc",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Church",
+        "seat": "Buffalo",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/16/st-george-church/",
+          "https://www.oca.org/parishes/oca-ny-bufagc",
+          "https://stgeorgebuffalo.com"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "2 Nottingham Terr",
+          "Buffalo, NY 14216-3636"
+        ],
+        "site": "https://stgeorgebuffalo.com",
+        "phones": [
+          "716-873-9106",
+          "716-875-4222"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/16/st-george-church/",
+          "https://www.oca.org/parishes/oca-ny-bufagc"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1962"
+        ],
+        "services": [
+          "Saturday Evening: 4:00 PM Great Vespers followed by Absolution and Confession.",
+          "Sunday Morning: 9:00 AM Hours, followed by 9:30 AM Divine Liturgy. Coffee Hour Fellowship in Parish Fellowship Hall following Liturgy.Church School in Parish Fellowship Hall following Liturgy. (September through May)",
+          "Eves of Feast Days: 6:00 PM Great Vespers with Litiya.",
+          "Mornings of Feast Days: 8:40 AM Hours, followed by 9:00 AM Divine Liturgy.",
+          "Tuesday Morning: 9:00 AM Akathist Prayer Service"
+        ],
+        "dedication": "St. George"
+      },
+      {
+        "id": "us-ny-oca-ny-pltsoa",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Olga Mission",
+        "local": "St. Olga Mission",
+        "seat": "Cadyville",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/17/st-olga-mission/",
+          "https://www.oca.org/parishes/oca-ny-pltsoa",
+          "https://orthodoxplattsburgh.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "3 Park Row",
+          "Cadyville, NY 12918"
+        ],
+        "site": "https://orthodoxplattsburgh.org",
+        "founded": [
+          "2022"
+        ],
+        "services": [
+          "Sunday Morning: 9:10 AM Hours | 9:30AM Divine Liturgy"
+        ],
+        "dedication": "St. Olga"
+      },
+      {
+        "id": "us-ny-oca-ny-jewsta",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "St. Andrew's Camp and Chapel",
+        "local": "St. Andrew's Camp and Chapel",
+        "seat": "Cleveland",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/18/st-andrew-s-camp-and-chapel/",
+          "https://www.oca.org/parishes/oca-ny-jewsta"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "1280 State Rd 49",
+          "Cleveland, NY 13042"
+        ],
+        "phones": [
+          "315-675-9771"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/18/st-andrew-s-camp-and-chapel/",
+          "https://www.oca.org/parishes/oca-ny-jewsta"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1954"
+        ],
+        "dedication": "St. Andrew"
+      },
+      {
+        "id": "us-nj-oca-ny-cliahv",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Assumption of the Holy Virgin Church",
+        "local": "Assumption of the Holy Virgin Church",
+        "seat": "Clifton",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/19/assumption-of-the-holy-virgin-church/",
+          "https://www.oca.org/parishes/oca-ny-cliahv",
+          "https://holyassumptionclifton.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "35 Orange Ave",
+          "Clifton, NJ 07013"
+        ],
+        "site": "https://holyassumptionclifton.org",
+        "phones": [
+          "973-777-2906"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/19/assumption-of-the-holy-virgin-church/",
+          "https://www.oca.org/parishes/oca-ny-cliahv"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1930"
+        ],
+        "services": [
+          "Saturday Evening: 5:00 PM Great Vespers.",
+          "Sunday Morning: 9:00 AM Divine Liturgy",
+          "Eves of Great Feasts: 6:30 PM Great Vespers.",
+          "Mornings of Great Feasts: 9:00 AM Divine Liturgy.",
+          "Wednesday Evenings in Great Lent: 6:30 PM Liturgy of the Presanctified Gifts."
+        ],
+        "dedication": "Assumption of the Holy Virgin"
+      },
+      {
+        "id": "us-ny-oca-ny-cohsnc",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "seat": "Cohoes",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/20/st-nicholas-church/",
+          "https://www.oca.org/parishes/oca-ny-cohsnc",
+          "https://saintnicholascohoes.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "67 Saratoga St",
+          "Cohoes, NY 12047"
+        ],
+        "site": "https://saintnicholascohoes.org",
+        "phones": [
+          "518-235-7355"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/20/st-nicholas-church/",
+          "https://www.oca.org/parishes/oca-ny-cohsnc"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1914"
+        ],
+        "services": [
+          "Saturday Evening: 5:00 PM Vespers.",
+          "Sunday Morning: 9:30 AM Divine Liturgy.",
+          "Wednesday Evenings in Lent: 6:00 PM Liturgy of the Presanctified Gifts",
+          "Pascha (Easter Sunday): 8:00 AM Nocturnes, Matins. Divine Liturgy followed by Agape meal. Paschal Vespers at 12 noon."
+        ],
+        "dedication": "St. Nicholas"
+      },
+      {
+        "id": "us-ny-oca-ny-dihsac",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Andrew Church",
+        "local": "St. Andrew Church",
+        "seat": "Dix Hills",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/21/st-andrew-church/",
+          "https://www.oca.org/parishes/oca-ny-dihsac",
+          "https://www.standrewsoca.org/"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "1095 Carlls Straight Path",
+          "Dix Hills, NY 11746-8013"
+        ],
+        "site": "https://www.standrewsoca.org/",
+        "emails": [
+          "info@standrewsoca.org"
+        ],
+        "contact_sources": [
+          "https://www.standrewsoca.org/"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1966"
+        ],
+        "services": [
+          "Saturday Evening: 7:00 PM Vespers or Vigil, Confessions.",
+          "Sunday Morning: 9:10 AM Hours;.9:30 AM Divine Liturgy, Church School, Fellowship \"Coffee Hour\".",
+          "Eves of Great Feasts: 7:00 PM Vigil or Great Vespers.",
+          "Mornings of Great Feasts: 9:30 AM Divine Liturgy."
+        ],
+        "dedication": "St. Andrew"
+      },
+      {
+        "id": "us-ny-oca-ny-ehespp",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "SS. Peter and Paul Church",
+        "local": "SS. Peter and Paul Church",
+        "seat": "East Herkimer",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/22/ss-peter-and-paul-church/",
+          "https://www.oca.org/parishes/oca-ny-ehespp",
+          "https://cnyorthodoxchurch.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "305 Main Rd",
+          "East Herkimer, NY 13350-9605"
+        ],
+        "site": "https://cnyorthodoxchurch.org",
+        "emails": [
+          "sspeterandpaul@cnyorthodoxchurch.org"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/22/ss-peter-and-paul-church/",
+          "https://www.oca.org/parishes/oca-ny-ehespp"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1916"
+        ],
+        "services": [
+          "Saturday Evening: 5:00 PM Vespers (4:00 PM during winter and early spring months).",
+          "Sunday Morning: 9:30 AM Divine Liturgy.",
+          "Eves of Great Feasts: 5:00 PM Vespers (4:00 PM during winter and early spring months).",
+          "Mornings of Great Feasts: 9:30 AM Divine Liturgy."
+        ],
+        "dedication": "SS. Peter and Paul"
+      },
+      {
+        "id": "us-ny-oca-ny-emehtc",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "seat": "East Meadow",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/23/holy-trinity-church/",
+          "https://www.oca.org/parishes/oca-ny-emehtc",
+          "https://holytrinityeastmeadow.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "369 Green Ave",
+          "East Meadow, NY 11554"
+        ],
+        "site": "https://holytrinityeastmeadow.org",
+        "emails": [
+          "htocem@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/23/holy-trinity-church/",
+          "https://www.oca.org/parishes/oca-ny-emehtc"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1924"
+        ],
+        "services": [
+          "Saturday Evening: 6:00 PM Great Vespers.",
+          "Sunday Morning: 9:30 AM Divine Liturgy.",
+          "Eves of Great Feasts: 6:00 PM Vigil.",
+          "Mornings of Great Feasts: 9:30 AM Divine Liturgy.",
+          "Wednesday Evenings in Great Lent: 6:30 PM Liturgy of the Presanctified Gifts."
+        ],
+        "dedication": "Holy Trinity"
+      },
+      {
+        "id": "us-ny-oca-ny-elmhtc",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "seat": "Elmira Heights",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/24/holy-trinity-church/",
+          "https://www.oca.org/parishes/oca-ny-elmhtc",
+          "https://HolyTrinityOrthodoxChurch.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "140 Horseheads Blvd",
+          "Elmira Heights, NY 14903"
+        ],
+        "site": "https://HolyTrinityOrthodoxChurch.org",
+        "founded": [
+          "1916"
+        ],
+        "dedication": "Holy Trinity"
+      },
+      {
+        "id": "us-ny-oca-ny-endspp",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "SS. Peter and Paul Church",
+        "local": "SS. Peter and Paul Church",
+        "seat": "Endicott",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/25/ss-peter-and-paul-church/",
+          "https://www.oca.org/parishes/oca-ny-endspp",
+          "https://ssppeny.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "200 Hill Ave",
+          "Endicott, NY 13760-2906"
+        ],
+        "site": "https://ssppeny.org",
+        "phones": [
+          "607-785-4479"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/25/ss-peter-and-paul-church/",
+          "https://www.oca.org/parishes/oca-ny-endspp"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1914"
+        ],
+        "services": [
+          "Saturday Evening: 5:00 PM Vespers.",
+          "Sunday Morning: 8:00 AM Matins; 9:00 AM Hours, 9:30 AM Divine Liturgy followed by Fellowship Hour and Church School",
+          "Wednesday Evening: 6:00 PM Healing Service.",
+          "Eves of Great Feasts: 6:00 PM Great Vespers.",
+          "Mornings of Great Feasts: 9:30 AM Divine Liturgy."
+        ],
+        "dedication": "SS. Peter and Paul"
+      },
+      {
+        "id": "us-nj-oca-ny-flesgp",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Gregory Palamas Church",
+        "local": "St. Gregory Palamas Church",
+        "seat": "Glen Gardner",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/26/st-gregory-palamas-church/",
+          "https://www.oca.org/parishes/oca-ny-flesgp",
+          "https://www.stgregoryoca.org/"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "5 Church St",
+          "Glen Gardner, NJ 08826"
+        ],
+        "site": "https://www.stgregoryoca.org/",
+        "phones": [
+          "908-537-1099"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/26/st-gregory-palamas-church/",
+          "https://www.oca.org/parishes/oca-ny-flesgp"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1981"
+        ],
+        "services": [
+          "Saturday Evenings: 4:00 PM Vespers.",
+          "Sunday Mornings: 10:00 AM Divine Liturgy."
+        ],
+        "dedication": "St. Gregory Palamas"
+      },
+      {
+        "id": "us-nj-oca-ny-jnjnhv",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Nativity of the Holy Virgin Church",
+        "local": "Nativity of the Holy Virgin Church",
+        "seat": "Jackson",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/27/nativity-of-the-holy-virgin-church/",
+          "https://www.oca.org/parishes/oca-ny-jnjnhv",
+          "https://saintmaryinjackson.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "316 Cassville Rd, Jackson, NJ",
+          "Jackson, NJ"
+        ],
+        "site": "https://saintmaryinjackson.org",
+        "founded": [
+          "1946"
+        ],
+        "services": [
+          "Saturday Evening: 6:00 PM Vespers.",
+          "Sunday Morning: 10:00 AM Divine Liturgy.",
+          "Wednesday & Friday Mornings During Great Lent: 10:00 AM Liturgy of the Presanctified Gifts."
+        ],
+        "dedication": "Nativity of the Holy Virgin"
+      },
+      {
+        "id": "us-nj-oca-ny-jerspp",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "SS. Peter and Paul Cathedral",
+        "local": "SS. Peter and Paul Cathedral",
+        "seat": "Jersey City",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/28/ss-peter-and-paul-cathedral/",
+          "https://www.oca.org/parishes/oca-ny-jerspp",
+          "https://www.peterandpaulcathedral.com/"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "109 Grand St",
+          "Jersey City, NJ 07302-4428"
+        ],
+        "site": "https://www.peterandpaulcathedral.com/",
+        "phones": [
+          "(201) 434-1986"
+        ],
+        "contact_sources": [
+          "https://www.peterandpaulcathedral.com/"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1907"
+        ],
+        "services": [
+          "Saturday Evening: 5:00 PM Great Vespers, Confessions.",
+          "Sunday Morning: 9:30 AM Hours, Divine Liturgy, Church School, Fellowship Hour.",
+          "Eves of Great Feasts: 6:30 PM Great Vespers.",
+          "Mornings of Great Feasts: 9:30 PM Hours, Divine Liturgy."
+        ],
+        "dedication": "SS. Peter and Paul"
+      },
+      {
+        "id": "us-ny-oca-ny-lanham",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Holy Apostles Mission",
+        "local": "Holy Apostles Mission",
+        "seat": "Lansing",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/29/holy-apostles-mission/",
+          "https://www.oca.org/parishes/oca-ny-lanham",
+          "https://HolyApostlesLansing.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "345 Ridge Road",
+          "Lansing, NY 14882-8801"
+        ],
+        "site": "https://HolyApostlesLansing.org",
+        "emails": [
+          "office@HolyApostlesLansing.org"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/29/holy-apostles-mission/",
+          "https://www.oca.org/parishes/oca-ny-lanham"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "2010"
+        ],
+        "services": [
+          "Wednesday: 6:00 PM Vespers | Saturday: 6:00 PM Great Vespers | Sunday Morning: 9:10 AM Hours; 9:30 AM Divine Liturgy | Feast Days: 9:00 AM Divine Liturgy"
+        ],
+        "dedication": "Holy Apostles"
+      },
+      {
+        "id": "us-nj-oca-ny-manspp",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "SS. Peter and Paul Church",
+        "local": "SS. Peter and Paul Church",
+        "seat": "Manville",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/30/ss-peter-and-paul-church/",
+          "https://www.oca.org/parishes/oca-ny-manspp",
+          "https://ssppoc.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "605 Washington Ave",
+          "Manville, NJ 08835"
+        ],
+        "site": "https://ssppoc.org",
+        "founded": [
+          "1915"
+        ],
+        "services": [
+          "Daily-Evening: DURING GREAT LENT, daily services at 7:00 PM.",
+          "Saturday Evening: 5:30 PM Vigil; Confessions.",
+          "Sunday Morning: 9:30 AM Divine Liturgy.",
+          "Saturday Morning: 9:30 AM Akathist; Confessions.",
+          "Eves of Great Feasts: 7:00 PM Vigil."
+        ],
+        "dedication": "SS. Peter and Paul"
+      },
+      {
+        "id": "us-nj-oca-ny-malcmg",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Mother of God",
+        "local": "Church of the Mother of God",
+        "seat": "Mays Landing",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/31/church-of-the-mother-of-god/",
+          "https://www.oca.org/parishes/oca-ny-malcmg",
+          "https://churchmotherofgod.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "115 Hudson St, (corner of Hudson St & Ivan's Lane)",
+          "Mays Landing, NJ 08330"
+        ],
+        "site": "https://churchmotherofgod.org",
+        "phones": [
+          "609-645-2999"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/31/church-of-the-mother-of-god/",
+          "https://www.oca.org/parishes/oca-ny-malcmg"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1966"
+        ],
+        "services": [
+          "Sunday Morning: 9:40 AM Hours, 10:00 AM Divine Liturgy, and Coffee Hour",
+          "Confessions are heard one half-hour before any service. General Confession is held on the first Sunday of the month at 9:40 AM (except during Lent)",
+          "Wednesday Evenings during Great Lent: 6:30 PM Liturgy of the Presanctified Gifts"
+        ],
+        "dedication": "Mother of God"
+      },
+      {
+        "id": "us-nj-oca-ny-medchc",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Holy Cross",
+        "local": "Church of the Holy Cross",
+        "seat": "Medford",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/32/church-of-the-holy-cross/",
+          "https://www.oca.org/parishes/oca-ny-medchc",
+          "https://holycrossmedford.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "11 Wilkins Station Rd",
+          "Medford, NJ 08055"
+        ],
+        "site": "https://holycrossmedford.org",
+        "phones": [
+          "609-654-4865"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/32/church-of-the-holy-cross/",
+          "https://www.oca.org/parishes/oca-ny-medchc"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1973"
+        ],
+        "services": [
+          "Saturday Evening: 5:00 PM Great Vespers.",
+          "Sunday Morning: 10:00 AM Divine Liturgy."
+        ],
+        "dedication": "Holy Cross"
+      },
+      {
+        "id": "us-ny-oca-ny-nycprv",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Cathedral of the Holy Virgin Protection",
+        "local": "Cathedral of the Holy Virgin Protection",
+        "seat": "New York",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/10/cathedral-of-the-holy-virgin-protection/",
+          "https://www.oca.org/parishes/state/NY",
+          "https://www.nycathedral.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "59 E 2nd St",
+          "New York, NY 10003-9270"
+        ],
+        "site": "https://www.nycathedral.org",
+        "emails": [
+          "info@nycathedral.org",
+          "nycathedral.org@gmail.com"
+        ],
+        "phones": [
+          "212-677-4664"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/10/cathedral-of-the-holy-virgin-protection/",
+          "https://www.nycathedral.org"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1926"
+        ],
+        "services": [
+          "5:30 PM All-Night Vigil. | Saturday Evening",
+          "9:00 AM Hours, followed by Divine Liturgy. | Sunday Morning",
+          "6:30 PM Daily Vespers. | Wednesday Evening",
+          "6:00 PM Festal Vigil. | *On Appointed Weekdays (see parish calendar of services)",
+          "7:30 AM Divine Liturgy. | *On Appointed Weekdays (see parish calendar of services)"
+        ],
+        "dedication": "Holy Virgin Protection"
+      },
+      {
+        "id": "us-ny-oca-ny-nyccsc",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Christ the Savior Church",
+        "local": "Christ the Savior Church",
+        "seat": "New York",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/34/christ-the-savior-church/",
+          "https://www.oca.org/parishes/state/NY",
+          "https://christthesaviornyc.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "340 E 71st St",
+          "New York, NY 10021"
+        ],
+        "site": "https://christthesaviornyc.org",
+        "emails": [
+          "mail@christthesaviornyc.org"
+        ],
+        "phones": [
+          "212-744-8502"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/34/christ-the-savior-church/"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1924"
+        ],
+        "services": [
+          "Saturday Evening: 5:00 PM Bible Class (English).",
+          "Saturday Evening: 6:00 PM All-Night Vigil and Confessions.",
+          "Sunday Morning: 9:00 AM Choir Rehearsal and voice class; 10:00 AM Divine Liturgy, followed by Coffee & Fellowship Hour (12 Noon), Bible Class in Russian (12:45 PM) and Sunday School (1:00 PM).",
+          "Eves of Great Feasts falling on work days: 6:00 PM Vesperal Liturgy.",
+          "Friday Evenings in Great Lent: 6:00 PM Liturgy of the Presanctified Gifts followed by Lenten Dinner and Discussion."
+        ],
+        "dedication": "Christ the Savior"
+      },
+      {
+        "id": "us-ny-oca-ny-nycsmm",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Mary Magdalen Church",
+        "local": "St. Mary Magdalen Church",
+        "seat": "New York",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/35/st-mary-magdalen-church/",
+          "https://www.oca.org/parishes/oca-ny-nycsmm",
+          "https://saintmarymagdalen.nyc"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "70 W 107th St",
+          "New York, NY 10025"
+        ],
+        "site": "https://saintmarymagdalen.nyc",
+        "emails": [
+          "office@saintmarymagdalen.nyc"
+        ],
+        "phones": [
+          "+1 (646) 846-1020",
+          "646-846-1020"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/35/st-mary-magdalen-church/",
+          "https://www.oca.org/parishes/oca-ny-nycsmm",
+          "https://saintmarymagdalen.nyc"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1985"
+        ],
+        "services": [
+          "First Saturday evening of each month: 5:00 PM Vigil",
+          "Sunday Morning: 9:30 AM Matins; 10:00 AM Divine Liturgy."
+        ],
+        "dedication": "St. Mary Magdalen"
+      },
+      {
+        "id": "us-ny-oca-ny-edwsoh",
+        "parent": "oca-ny-nj",
+        "kind": "monastery",
+        "rank": "Hermitage",
+        "name": "St. Olympia Hermitage",
+        "local": "St. Olympia Hermitage",
+        "seat": "Norwood",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/36/st-olympia-hermitage/",
+          "https://www.oca.org/parishes/oca-ny-edwsoh"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "10 Prospect Street",
+          "Norwood, NY 13668-1111"
+        ],
+        "founded": [
+          "2019"
+        ]
+      },
+      {
+        "id": "us-ny-oca-ny-potsoc",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Olympia Mission",
+        "local": "St. Olympia Mission",
+        "seat": "Norwood",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/42/st-olympia-mission/",
+          "https://www.oca.org/parishes/state/NY",
+          "https://www.saintolympiaorthodoxchurch.org/"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "34 North Main Street",
+          "Norwood, NY 13668"
+        ],
+        "site": "https://www.saintolympiaorthodoxchurch.org/",
+        "emails": [
+          "socofpotsdam@gmail.com"
+        ],
+        "phones": [
+          "607-427-3286"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/42/st-olympia-mission/",
+          "https://www.saintolympiaorthodoxchurch.org/"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "2015"
+        ],
+        "services": [
+          "Saturday Evenings: 5:00 PM Great Vespers.",
+          "Sunday Mornings: 10:00 AM Divine Liturgy."
+        ],
+        "dedication": "St. Olympia"
+      },
+      {
+        "id": "us-ny-oca-ny-onesim",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. Innocent of Alaska Mission",
+        "local": "St. Innocent of Alaska Mission",
+        "seat": "Oneonta",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/37/st-innocent-of-alaska-mission/",
+          "https://www.oca.org/parishes/oca-ny-onesim",
+          "https://www.stinnocentmission.org/"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "305 Main St",
+          "Oneonta, NY 13820"
+        ],
+        "site": "https://www.stinnocentmission.org/",
+        "emails": [
+          "stinnocentoneonta@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/37/st-innocent-of-alaska-mission/",
+          "https://www.oca.org/parishes/oca-ny-onesim"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1997"
+        ],
+        "services": [
+          "Saturday Evening: 5:00 PM Great Vespers.",
+          "Sunday Morning: 9:00 AM Divine Liturgy followed by potluck coffee hour."
+        ],
+        "dedication": "St. Innocent of Alaska"
+      },
+      {
+        "id": "us-nj-oca-ny-parcsc",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Christ the Saviour Church",
+        "local": "Christ the Saviour Church",
+        "seat": "Paramus",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/38/christ-the-saviour-church/",
+          "https://www.oca.org/parishes/oca-ny-parcsc",
+          "https://christthesaviour.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "365 Paramus Rd",
+          "Paramus, NJ 07652-1511"
+        ],
+        "site": "https://christthesaviour.org",
+        "founded": [
+          "1960"
+        ],
+        "services": [
+          "Saturday Evening: 6:00 pm Vigil. Common Confession held on the first Saturday of the month.",
+          "Sunday Morning: 9:00 AM Church School/Adult Education.",
+          "Sunday Morning: 10:00 AM Divine Liturgy",
+          "Sunday Morning: 9:00 AM Divine Liturgy",
+          "Tuesday Evening: 7:00 PM Vespers; 7:30 PM Scripture Study."
+        ],
+        "dedication": "Christ the Saviour"
+      },
+      {
+        "id": "us-nj-oca-ny-passjb",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Baptist Church",
+        "local": "St. John the Baptist Church",
+        "seat": "Passaic",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/39/st-john-the-baptist-church/",
+          "https://www.oca.org/parishes/oca-ny-passjb",
+          "https://stjohnspassaic.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "170 Lexington Ave",
+          "Passaic, NJ 07055"
+        ],
+        "site": "https://stjohnspassaic.org",
+        "phones": [
+          "973-472-7745",
+          "973-473-1928"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/39/st-john-the-baptist-church/",
+          "https://www.oca.org/parishes/oca-ny-passjb"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1925"
+        ],
+        "services": [
+          "Saturday Evening: 6:00 PM Great Vespers",
+          "Sunday Morning: 9:00 AM Divine Liturgy followed by Fellowship and Church School (11:00 AM).",
+          "Eves of Great Feasts: 6:00 PM Great Vespers",
+          "Mornings of Great Feasts: 9:00 AM Divine Liturgy",
+          "Wednesday Evenings in Great Lent: 6:30 PM Liturgy of the Presanctified Gifts."
+        ],
+        "dedication": "St. John the Baptist"
+      },
+      {
+        "id": "us-ny-oca-ny-plrchx",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Holy Transfiguration",
+        "local": "Church of the Holy Transfiguration",
+        "seat": "Pearl River",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/40/church-of-the-holy-transfiguration/",
+          "https://www.oca.org/parishes/oca-ny-plrchx",
+          "https://holytransf.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "35 Sickletown Rd",
+          "Pearl River, NY 10965-0759"
+        ],
+        "site": "https://holytransf.org",
+        "phones": [
+          "845-548-3170"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/40/church-of-the-holy-transfiguration/",
+          "https://www.oca.org/parishes/oca-ny-plrchx"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1968"
+        ],
+        "services": [
+          "Saturday Evening and Eves of Great Feasts: 6:00 PM Great Vespers and Confessions.",
+          "Sunday Morning: 9:10 AM Third and Sixth Hours; 9:30 AM Divine Liturgy followed by Coffee Fellowship.",
+          "Mornings of Great Feasts: 10:00 AM Divine Liturgy.",
+          "Wednesday Evenings in Great Lent: 6:00 PM Liturgy of the Presanctified Gifts."
+        ],
+        "dedication": "Holy Transfiguration"
+      },
+      {
+        "id": "us-nj-oca-ny-pamssc",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Spiridon Church",
+        "local": "St. Spiridon Church",
+        "seat": "Perth Amboy",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/41/st-spiridon-church/",
+          "https://www.oca.org/parishes/oca-ny-pamssc"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "649 Elizabeth St",
+          "Perth Amboy, NJ 08861"
+        ],
+        "phones": [
+          "732-826-4818"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/41/st-spiridon-church/",
+          "https://www.oca.org/parishes/oca-ny-pamssc"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1915"
+        ],
+        "services": [
+          "Saturday Evening: 7:00 PM Vigil (at St. Sergius Chapel).",
+          "Sunday Morning: 9:10 AM Hours; 9:30 AM Divine Liturgy, Church School and Fellowship Hour.",
+          "Eves of Great Feasts: 7:00 PM Vigil (at St. Sergius Chapel).",
+          "Mornings of Great Feasts: 9:30 AM Divine Liturgy.",
+          "Wednesday Mornings in Great Lent: 9:30 AM Liturgy of the Presanctified Gifts."
+        ],
+        "dedication": "St. Spiridon"
+      },
+      {
+        "id": "us-nj-oca-ny-pcthxc",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Holy Transfiguration Chapel",
+        "local": "Holy Transfiguration Chapel",
+        "seat": "Princeton",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/43/holy-transfiguration-chapel/",
+          "https://www.oca.org/parishes/oca-ny-pcthxc",
+          "https://princetonoca.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "Murray-Dodge Hall, Princeton University",
+          "Princeton, NJ 08544"
+        ],
+        "site": "https://princetonoca.org",
+        "founded": [
+          "1964"
+        ],
+        "services": [
+          "Sunday Morning: 10:00 AM Divine Liturgy (During the Academic year [September through June])."
+        ],
+        "dedication": "Holy Transfiguration"
+      },
+      {
+        "id": "us-nj-oca-ny-rptmjs",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Mother of God, Joy of All Who Sorrow Church",
+        "local": "Mother of God, Joy of All Who Sorrow Church",
+        "seat": "Princeton",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/44/mother-of-god-joy-of-all-who-sorrow-church/",
+          "https://www.oca.org/parishes/oca-ny-rptmjs",
+          "https://www.mogoca.org/"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "904 Cherry Hill Rd",
+          "Princeton, NJ 08540"
+        ],
+        "site": "https://www.mogoca.org/",
+        "phones": [
+          "609-466-3058"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/44/mother-of-god-joy-of-all-who-sorrow-church/",
+          "https://www.oca.org/parishes/oca-ny-rptmjs"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1998"
+        ],
+        "services": [
+          "Saturday Evening: 5:00 PM Vespers, followed by Adult Education classes.",
+          "Sunday Morning: 9:15 AM Reading of the Hours, 9:30 AM Divine Liturgy."
+        ],
+        "dedication": "Mother of God, Joy of All Who Sorrow"
+      },
+      {
+        "id": "us-nj-oca-ny-rahhtc",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "seat": "Rahway",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/45/holy-trinity-church/",
+          "https://www.oca.org/parishes/oca-ny-rahhtc",
+          "https://orthodoxrahway.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "830 Jefferson Ave",
+          "Rahway, NJ 07065-2618"
+        ],
+        "site": "https://orthodoxrahway.org",
+        "founded": [
+          "1968"
+        ],
+        "services": [
+          "6:00 PM Vespers | Saturday and Wednesday Evenings, and Eves of Great Feasts",
+          "Sunday Morning and Mornings of Great Feasts: 9:30 AM Divine Liturgy"
+        ],
+        "dedication": "Holy Trinity"
+      },
+      {
+        "id": "us-nj-oca-ny-irohtc",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Church",
+        "seat": "Randolph",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/46/holy-trinity-church/",
+          "https://www.oca.org/parishes/oca-ny-irohtc",
+          "https://www.holytrinityrandolph.com/"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "120 Dover-Chester Rd (County Road 513)",
+          "Randolph, NJ 07801"
+        ],
+        "site": "https://www.holytrinityrandolph.com/",
+        "phones": [
+          "973-366-8360"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/46/holy-trinity-church/",
+          "https://www.oca.org/parishes/oca-ny-irohtc",
+          "https://www.holytrinityrandolph.com/"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1964"
+        ],
+        "services": [
+          "Saturday Evening: 6:00 PM Vespers. (Check calendar at Church Website)",
+          "Sunday Morning: 9:45 AM Prayer Service to St. Xenia of St. Petersburg (celebrated on the first Sunday of the month); 9:45 AM General Confession (on the 2nd and 4th Sunday of the month except during Great Lent); 10:00 AM Divine Liturgy followed by Church School and Coffee Fellowship",
+          "Mornings of Great Feasts: 9:00 AM Divine Liturgy (Check calendar at Church Website)",
+          "Wednesday Evenings in Great Lent: 7:00 PM Liturgy of the Presanctified Gifts."
+        ],
+        "dedication": "Holy Trinity"
+      },
+      {
+        "id": "us-ny-oca-ny-rocsjb",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Baptist Church",
+        "local": "St. John the Baptist Church",
+        "seat": "Rochester",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/47/st-john-the-baptist-church/",
+          "https://www.oca.org/parishes/oca-ny-rocsjb",
+          "https://www.sjoca.org/"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "855 Goodman St South",
+          "Rochester, NY 14620-2545"
+        ],
+        "site": "https://www.sjoca.org/",
+        "founded": [
+          "1964"
+        ],
+        "services": [
+          "Saturday Evening: 6:00 PM Vespers followed by individual Confessions.",
+          "Sunday Morning: 9:45 AM Hours; 10:00 AM Divine Liturgy followed by fellowship and religious education.",
+          "Education Schedule: Saturday, 5:00 PM Seekers Forum, held in the church hall (before Vespers)"
+        ],
+        "dedication": "St. John the Baptist"
+      },
+      {
+        "id": "us-nj-oca-ny-sadhac",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Apostles Church",
+        "local": "Holy Apostles Church",
+        "seat": "Saddle Brook",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/48/holy-apostles-church/",
+          "https://www.oca.org/parishes/oca-ny-sadhac",
+          "https://www.holyapostlesnj.net/"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "17 Platt Ave",
+          "Saddle Brook, NJ 07663"
+        ],
+        "site": "https://www.holyapostlesnj.net/",
+        "phones": [
+          "201-845-7259"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/48/holy-apostles-church/",
+          "https://www.oca.org/parishes/oca-ny-sadhac"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1969"
+        ],
+        "services": [
+          "Saturday Evening: 5:00 PM Vespers. On the FIRST Saturday of the Month, a Panakhida is served immediately following Vespers.",
+          "Sunday Morning: 9:15 AM Church School.",
+          "Sunday Morning: 10:00 AM Divine Liturgy (9:00 AM in July and August) followed by Coffee Hour.",
+          "Eves of Great Feasts: 6:00 PM Vespers.",
+          "Mornings of Great Feasts: 9:00 AM Divine Liturgy."
+        ],
+        "dedication": "Holy Apostles"
+      },
+      {
+        "id": "us-ny-oca-ny-sclolk",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Our Lady of Kazan Church",
+        "local": "Our Lady of Kazan Church",
+        "seat": "Sea Cliff",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/49/our-lady-of-kazan-church/",
+          "https://www.oca.org/parishes/oca-ny-sclolk",
+          "https://churchofourladyofkazan.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "2 Willow Shore Ave",
+          "Sea Cliff, NY 11579"
+        ],
+        "site": "https://churchofourladyofkazan.org",
+        "emails": [
+          "lkishkovsky@gmail.com",
+          "info@churchofourladyofkazan.org"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/49/our-lady-of-kazan-church/",
+          "https://www.oca.org/parishes/oca-ny-sclolk"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1942"
+        ],
+        "services": [
+          "Saturday Evening: 6:00 PM Vigil.",
+          "Sunday Morning: 10:00 AM Divine Liturgy."
+        ],
+        "dedication": "Our Lady of Kazan"
+      },
+      {
+        "id": "us-ny-oca-ny-hwosjt",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Theologian Church",
+        "local": "St. John the Theologian Church",
+        "seat": "Shirley",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/50/st-john-the-theologian-church/",
+          "https://www.oca.org/parishes/oca-ny-hwosjt",
+          "https://stjohnthetheologian.com"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "158 West End Ave",
+          "Shirley, NY 11967"
+        ],
+        "site": "https://stjohnthetheologian.com",
+        "phones": [
+          "631-281-5960"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/50/st-john-the-theologian-church/",
+          "https://www.oca.org/parishes/oca-ny-hwosjt"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1984"
+        ],
+        "services": [
+          "Saturday Evening: 6:00 PM Great Vespers followed by the Sacrament of Confession. Inquirer's Class for those interested in learning more about the Orthodox Christian Faith is held after Vespers on certain Saturdays; call for schedule.",
+          "Sunday Morning: 9:45 AM Third Hour; 10:00 AM Divine Liturgy. Church School and Coffee Hour Fellowship follows at 11:30 AM from September through June.",
+          "Eves of Great Feasts: 7:00 PM Great Vespers with Litiya.",
+          "Mornings of Great Feasts: 9:00 AM Divine Liturgy",
+          "Great Lent: All Lenten PRESANCTIFIED LITURGIES begin at 6:30 PM. During the first week of Great Lent, the CANON OF ST ANDREW OF CRETE (Monday through Thursday) begins at 7:00 PM. HOLY WEEK evening services are at 7:00 PM, and morning services at 10:00 AM."
+        ],
+        "dedication": "St. John the Theologian"
+      },
+      {
+        "id": "us-nj-oca-ny-sorspp",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "SS. Peter and Paul Church",
+        "local": "SS. Peter and Paul Church",
+        "seat": "South River",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/51/ss-peter-and-paul-church/",
+          "https://www.oca.org/parishes/oca-ny-sorspp",
+          "https://saintpeterandpaul.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "76 Whitehead Ave",
+          "South River, NJ 08882"
+        ],
+        "site": "https://saintpeterandpaul.org",
+        "phones": [
+          "732-257-0102"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/51/ss-peter-and-paul-church/",
+          "https://www.oca.org/parishes/oca-ny-sorspp"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1905"
+        ],
+        "services": [
+          "Saturday Evening: 7:00 PM Vespers.",
+          "Sunday Morning: 9:00 AM Divine Liturgy.",
+          "Eves of Great Feasts: 7:00 PM Vespers.",
+          "Mornings of Great Feasts: 9:00 AM Divine Liturgy."
+        ],
+        "dedication": "SS. Peter and Paul"
+      },
+      {
+        "id": "us-ny-oca-ny-spvsjb",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Baptist Church",
+        "local": "St. John the Baptist Church",
+        "seat": "Spring Valley",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/52/st-john-the-baptist-church/",
+          "https://www.oca.org/parishes/oca-ny-spvsjb"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "64 W Church St",
+          "Spring Valley, NY 10977"
+        ],
+        "emails": [
+          "sjbspringvalley@yahoo.com"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/52/st-john-the-baptist-church/",
+          "https://www.oca.org/parishes/oca-ny-spvsjb"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1914"
+        ],
+        "services": [
+          "Saturday Evening: 4:00 PM Vespers. (Visitors should call to confirm)",
+          "Sunday Morning: 9:30 AM Hours and Divine Liturgy.",
+          "Mornings of Great Feasts: 9:00 AM Divine Liturgy."
+        ],
+        "dedication": "St. John the Baptist"
+      },
+      {
+        "id": "us-ny-oca-ny-sisscd",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "SS. Cosmas and Damian Adult Home / St. Ireney Chapel",
+        "local": "SS. Cosmas and Damian Adult Home / St. Ireney Chapel",
+        "seat": "Staten Island",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/53/ss-cosmas-and-damian-adult-home-st-ireney-chapel/",
+          "https://www.oca.org/parishes/oca-ny-sisscd"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "2099 Forest Ave",
+          "Staten Island, NY 10303"
+        ],
+        "phones": [
+          "718-720-8800"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/53/ss-cosmas-and-damian-adult-home-st-ireney-chapel/",
+          "https://www.oca.org/parishes/oca-ny-sisscd"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1977"
+        ],
+        "services": [
+          "Saturday Evening: 4:00 PM Great Vespers.",
+          "Sunday Morning: 10:00 AM Divine Liturgy.",
+          "Eves of Great Feasts: 4:00 PM Great Vespers.",
+          "Mornings of Great Feasts: 10:00 AM Divine Liturgy."
+        ],
+        "dedication": "St. Ireney"
+      },
+      {
+        "id": "us-ny-oca-ny-syrspp",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "SS. Peter and Paul Church",
+        "local": "SS. Peter and Paul Church",
+        "seat": "Syracuse",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/54/ss-peter-and-paul-church/",
+          "https://www.oca.org/parishes/oca-ny-syrspp",
+          "https://www.sspeterandpaulsyracuse.com/"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "401 Hamilton St",
+          "Syracuse, NY 13204"
+        ],
+        "site": "https://www.sspeterandpaulsyracuse.com/",
+        "founded": [
+          "1915"
+        ],
+        "services": [
+          "Saturday Evening: 5:00 PM Vespers and Confessions.",
+          "Sunday Morning: 9:30 AM Divine Liturgy, Fellowship Hour.",
+          "Wednesday Morning: 9:00 AM Divine Liturgy.",
+          "Wednesday Evenings During Great Lent: 6:00 PM Liturgy of the Presanctified Gifts.",
+          "Friday Mornings During Great Lent: 10:00 AM Liturgy of the Presanctified Gifts."
+        ],
+        "dedication": "SS. Peter and Paul"
+      },
+      {
+        "id": "us-nj-oca-ny-tresvc",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Vladimir Church",
+        "local": "St. Vladimir Church",
+        "seat": "Trenton",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/55/st-vladimir-church/",
+          "https://www.oca.org/parishes/state/NJ",
+          "https://saintvladimir.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "812 Grand St",
+          "Trenton, NJ 08610"
+        ],
+        "site": "https://saintvladimir.org",
+        "phones": [
+          "908-494-3620"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/55/st-vladimir-church/"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1915"
+        ],
+        "services": [
+          "Saturday Evening: 5:00 PM Great Vespers followed by Confessions.",
+          "Sunday Morning: 9:45 AM Hours; 10:00 AM Divine Liturgy, followed by Coffee Hour."
+        ],
+        "dedication": "St. Vladimir"
+      },
+      {
+        "id": "us-nj-oca-ny-verhsm",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Spirit Church",
+        "local": "Holy Spirit Church",
+        "seat": "Wantage",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/56/holy-spirit-church/",
+          "https://www.oca.org/parishes/state/NJ",
+          "https://holyspiritorthodox.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "102 Rt 284",
+          "Wantage, NJ 07461"
+        ],
+        "site": "https://holyspiritorthodox.org",
+        "emails": [
+          "info@holyspiritorthodox.org"
+        ],
+        "phones": [
+          "973-702-0622"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/56/holy-spirit-church/"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1988"
+        ],
+        "services": [
+          "Saturday Evening: 5:00 PM Vespers and Confessions.",
+          "Sunday Morning: 9:15 AM Church School; 9:35 AM Hours; 10:00 AM Divine Liturgy, followed by coffee social (fellowship).",
+          "7:00 PM Liturgy of the Presanctified Gifts. | Wednesday and Friday Evenings During Great Lent",
+          "Eves of Great Feasts: 7:00 PM Vespers with Litiya and Confessions.",
+          "Mornings of Great Feasts: 9:00 AM Divine Liturgy (10:00 AM on Sundays)."
+        ],
+        "dedication": "Holy Spirit"
+      },
+      {
+        "id": "us-ny-oca-ny-wafsgc",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Gregory the Theologian Church",
+        "local": "St. Gregory the Theologian Church",
+        "seat": "Wappingers Falls",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/57/st-gregory-the-theologian-church/",
+          "https://www.oca.org/parishes/oca-ny-wafsgc",
+          "https://stgregoryny.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "1500 Route 376",
+          "Wappingers Falls, NY 12590-6104"
+        ],
+        "site": "https://stgregoryny.org",
+        "phones": [
+          "845-462-3887"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/57/st-gregory-the-theologian-church/",
+          "https://www.oca.org/parishes/oca-ny-wafsgc"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1964"
+        ],
+        "services": [
+          "Saturday Evening: 5:00 PM Great Vespers.",
+          "Sunday Morning: 8:45 AM Third Hour; 9:00 AM Divine Liturgy."
+        ],
+        "dedication": "St. Gregory the Theologian"
+      },
+      {
+        "id": "us-ny-oca-ny-watertown-st-john-the-soldier-orthodox-mission",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St. John the Soldier Orthodox Mission",
+        "local": "St. John the Soldier Orthodox Mission",
+        "seat": "Watertown",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/62/st-john-the-soldier-orthodox-mission/",
+          "https://www.nynjoca.org/news_260203_1.html",
+          "https://stjohnthesoldier.org/"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "25169 CR 32 (Bush Rd)",
+          "Calcium, NY 13616"
+        ],
+        "site": "https://stjohnthesoldier.org/",
+        "dedication": "St. John the Soldier"
+      },
+      {
+        "id": "us-ny-oca-ny-watsbc",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Basil Church",
+        "local": "St. Basil Church",
+        "seat": "Watervliet",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/58/st-basil-church/",
+          "https://www.oca.org/parishes/oca-ny-watsbc",
+          "https://stbasilschurch.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "21 Archibald St",
+          "Watervliet, NY 12189-1804"
+        ],
+        "site": "https://stbasilschurch.org",
+        "phones": [
+          "518-273-6262"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/58/st-basil-church/",
+          "https://www.oca.org/parishes/oca-ny-watsbc"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1901"
+        ],
+        "services": [
+          "Saturday Evening: 5:00 PM Panakhida (if requested), 5:30 PM Great Vespers, followed by Holy Confession.",
+          "Sunday Morning: 9:10 AM Hours and Divine Liturgy, followed by coffee hour.",
+          "Mornings of Great Feasts: 9:10 AM Hours and Divine Liturgy.",
+          "Wednesday Evenings in Great Lent: 6:00 PM Liturgy of the Presanctified Gifts. Holy Confession 5:30-6:00 PM.",
+          "Friday Evenings in Great Lent: 6:00 PM Akathist to the Mother of God, followed by Holy Confession."
+        ],
+        "dedication": "St. Basil"
+      },
+      {
+        "id": "us-nj-oca-ny-wayhrc",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Resurrection Church",
+        "local": "Holy Resurrection Church",
+        "seat": "Wayne",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/59/holy-resurrection-church/",
+          "https://www.oca.org/parishes/oca-ny-wayhrc",
+          "https://heisrisen.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "285 French Hill Rd",
+          "Wayne, NJ 07470-3976"
+        ],
+        "site": "https://heisrisen.org",
+        "phones": [
+          "973-696-6572"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/59/holy-resurrection-church/",
+          "https://www.oca.org/parishes/oca-ny-wayhrc"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1964"
+        ],
+        "services": [
+          "Saturday Evening: 5:00 PM Vespers.",
+          "Sunday Morning: 9:00 AM Educational Programs.",
+          "Sunday Morning: 10:00 AM Divine Liturgy (9:00 AM During July and August)."
+        ],
+        "dedication": "Holy Resurrection"
+      },
+      {
+        "id": "us-ny-oca-ny-whisnc",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "seat": "Whitestone",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/60/st-nicholas-church/",
+          "https://www.oca.org/parishes/oca-ny-whisnc",
+          "https://stnicholasny.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "14-65 Clintonville St",
+          "Whitestone, NY 11357"
+        ],
+        "site": "https://stnicholasny.org",
+        "phones": [
+          "718-767-7292"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/60/st-nicholas-church/",
+          "https://www.oca.org/parishes/oca-ny-whisnc"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "1916"
+        ],
+        "services": [
+          "Saturday Evening: 6:00 PM Great Vespers",
+          "Sunday Morning: 10:00 AM Divine Liturgy",
+          "Eves of Feasts (if it falls on a weekday): 6:00 PM Vesperal Liturgy on Eve of Feast"
+        ],
+        "dedication": "St. Nicholas"
+      },
+      {
+        "id": "us-ny-oca-ny-woosjc",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John Chrysostom Church",
+        "local": "St. John Chrysostom Church",
+        "seat": "Woodside",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/61/st-john-chrysostom-church/",
+          "https://www.oca.org/parishes/oca-ny-woosjc",
+          "https://www.stjohnwoodside.org/p/welcome.html"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "70-29 45th Ave",
+          "Woodside, NY 11377"
+        ],
+        "site": "https://www.stjohnwoodside.org/p/welcome.html",
+        "founded": [
+          "1958"
+        ],
+        "services": [
+          "Saturday Evening: | 5:00 PM Great Vespers | Confessions are heard after Saturday evening Vespers or by appointment.",
+          "10:00 AM Divine Liturgy: Sunday Morning:",
+          "8:00 AM Divine Liturgy: Mornings of Great Feasts:",
+          "6:00 PM Presanctified Liturgy: Wednesday Evening (during Great Lent, 2/25 through 4/1 in 2026):"
+        ],
+        "dedication": "St. John Chrysostom"
+      },
+      {
+        "id": "us-ny-oca-ny-yonhtc",
+        "parent": "oca-ny-nj",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Orthodox Church",
+        "local": "Holy Trinity Orthodox Church",
+        "seat": "Yonkers",
+        "country": "US",
+        "sources": [
+          "https://www.nynjoca.org/listing/2/holy-trinity-orthodox-church/",
+          "https://www.oca.org/parishes/oca-ny-yonhtc",
+          "https://holytrinityyonkers.org"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "46 Seymour St",
+          "Yonkers, NY 10701"
+        ],
+        "site": "https://holytrinityyonkers.org",
+        "emails": [
+          "frvlad@holytrinityyonkers.org"
+        ],
+        "contact_sources": [
+          "https://www.nynjoca.org/listing/2/holy-trinity-orthodox-church/"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "Founded 1899"
+        ],
+        "services": [
+          "6:00 PM Great Vespers. | Saturday Evening",
+          "9:15 AM Hours; 9:30 AM Divine Liturgy followed by Coffee Hour and Sunday School. | Sunday Morning",
+          "7:00 PM Great Vespers with Litiya. | Eves of Great Feasts",
+          "9:00 AM Divine Liturgy. | Mornings of Great Feasts"
+        ],
+        "dedication": "Holy Trinity"
+      }
+    ],
+    "oca-romanian": [
+      {
+        "id": "us-ny-oca-ro-quesmc",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Nativity of the Ever-Virgin Mary Church",
+        "local": "Nativity of the Ever-Virgin Mary Church",
+        "seat": "Elmhurst",
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-ro-quesmc",
+          "https://roea.org/parish-directory/"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "42-14 74th St",
+          "Elmhurst, NY 11373-1809",
+          "USA"
+        ],
+        "phones": [
+          "718-565-2522"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-quesmc"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "Founded 1980"
+        ],
+        "services": [
+          "9:30 AM Matins. | Sunday Morning",
+          "10:00 AM Divine Liturgy followed by Fellowship Hour. | Sunday Morning"
+        ],
+        "dedication": "Nativity of the Ever-Virgin Mary"
+      },
+      {
+        "id": "us-nj-oca-ro-alpsjw",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John of Wallachia Church",
+        "local": "Biserica Ortodoxa Româna din Nordul New Jersey, Sfantul Ioan Valahul",
+        "seat": "Ho-Ho-Kus",
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-ro-alpsjw",
+          "https://roea.org/parish-directory/",
+          "https://www.stjohnofwallachia.org/"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "32 Sycamore Ave",
+          "Ho-Ho-Kus, NJ 07423"
+        ],
+        "site": "https://www.stjohnofwallachia.org/",
+        "emails": [
+          "biserica.sfioanvalahul@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-alpsjw"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "Founded 2011"
+        ],
+        "dedication": "St. John of Wallachia"
+      },
+      {
+        "id": "us-ny-oca-ro-riwsmg",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "SS. Michael and Gabriel Church",
+        "local": "SS. Michael and Gabriel Church",
+        "seat": "Middle Village",
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-ro-riwsmg",
+          "https://roea.org/parish-directory/"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "75-27 67th Dr",
+          "Middle Village, NY 11379-2838",
+          "USA"
+        ],
+        "phones": [
+          "718-416-0529"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-riwsmg"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "Founded 1996"
+        ],
+        "dedication": "SS. Michael and Gabriel"
+      },
+      {
+        "id": "us-ny-oca-ro-nycsdc",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Dumitru Church",
+        "local": "Parohia Ortodoxă Română \"Sf. Dumitru\" Manhattan - New York City",
+        "seat": "New York",
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-ro-nycsdc",
+          "https://roea.org/parish-directory/",
+          "https://www.stdumitrunyc.org/language/ro/"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "50 W 89th St",
+          "New York, NY 10024-2001",
+          "USA"
+        ],
+        "site": "https://www.stdumitrunyc.org/language/ro/",
+        "phones": [
+          "212-874-4490"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-nycsdc"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "Founded 1939"
+        ],
+        "services": [
+          "6:00 PM Vespers. | Saturday Evening",
+          "9:15 AM Orthos; 10:30 AM Divine Liturgy. | Sunday Morning"
+        ],
+        "dedication": "St. Dumitru"
+      },
+      {
+        "id": "us-ny-oca-ro-riwdhs",
+        "parent": "oca-romanian",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Descent of the Holy Spirit Church",
+        "local": "Descent of the Holy Spirit Church",
+        "seat": "Ridgewood",
+        "country": "US",
+        "sources": [
+          "https://www.oca.org/parishes/oca-ro-riwdhs",
+          "https://roea.orthodoxws.com/parishes.html?id=47&type=details",
+          "https://roea.org/parish-directory/"
+        ],
+        "checked": "2026-12-13",
+        "address": [
+          "66-79 Forest Ave",
+          "Ridgewood, NY 11385-3832",
+          "USA"
+        ],
+        "phones": [
+          "347-610-6476"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ro-riwdhs"
+        ],
+        "contact_checked": "2026-12-13",
+        "founded": [
+          "Founded 1985"
+        ],
+        "languages": [
+          "Romanian"
+        ],
+        "dedication": "Descent of the Holy Spirit"
+      }
+    ]
+  }
+}

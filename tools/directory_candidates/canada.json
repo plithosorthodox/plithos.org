@@ -1,7 +1,7 @@
 {
   "v": 1,
   "country": "CA",
-  "checked": "2026-11-28",
+  "checked": "2026-12-13",
   "method": "Current first-party parish directories are reconciled body by body. Search engines, maps, historical projects, and general directories are discovery sources only. Five complete current rosters are published while every other canonical Canadian jurisdiction remains explicitly queued for its own official-source pass.",
   "published_summary": {
     "greek_archdiocese": 75,
@@ -11,20 +11,12 @@
     "oca_romanian_parishes": 30,
     "oca_canada_bodies": 85,
     "antiochian_ottawa_canadian_bodies": 13,
-    "total": 487,
+    "antiochian_west_canadian_bodies": 7,
+    "antiochian_midwest_canadian_bodies": 1,
+    "total": 495,
     "canonical_jurisdictions_represented": 5
   },
   "candidates": [
-    {
-      "candidate_id": "ca-antioch-west-midwest-current-rosters",
-      "country": "CA",
-      "name": "Antiochian Canadian bodies outside the Diocese of Ottawa, Eastern Canada and Upstate New York",
-      "status": "queued as two official diocesan roster partitions",
-      "reason": "The current official North American roster lists seven Canadian bodies under the Diocese of Los Angeles and the West and one under the Diocese of Toledo and the Midwest. They remain queued for separate exact reconciliation and contact review.",
-      "sources": [
-        "https://www.antiochian.org/parishes"
-      ]
-    },
     {
       "candidate_id": "ca-russian-current-rosters",
       "country": "CA",
@@ -121,6 +113,24 @@
       "sources": [
         "https://www.antiochian.org/parishes"
       ]
+    },
+    {
+      "issue": "Antiochian Western Canada and Windsor roster boundaries",
+      "result": "Seven Canadian bodies belong to the Diocese of Los Angeles and the West and one to the Diocese of Toledo and the Midwest. The two Edmonton worship bodies share one address, but the Archdiocese lists Christ the King separately as Western Rite; its current local service calendar confirms the shared venue. The New Westminster Nativity mission is a different body from Holy Nativity Church in Langley.",
+      "sources": [
+        "https://www.antiochian.org/parishes",
+        "https://www.icxc.ca/kalendar---service-times.html",
+        "https://www.holynativitychurch.ca/contact"
+      ]
+    },
+    {
+      "issue": "Antiochian Western Canada current body sites and worship addresses",
+      "result": "The current St. Philip parish site is used in place of the old roster domain that returns 404. St. Joseph's own site confirms its Delta address, and St. Vincent's own site confirms its current Third Avenue address. Windsor's roster domain did not answer on the check date, and the New Westminster mission had no parish site in the official roster. Neither is given a body-owned website.",
+      "sources": [
+        "https://stphilipedmonton.com/contact/",
+        "https://stjosephorthodoxchurch.org/",
+        "https://orthodoxsaskatoon.com/about/"
+      ]
     }
   ],
   "official_jurisdiction_audit": [
@@ -160,6 +170,14 @@
       "result": "The complete current official roster yields nineteen bodies: thirteen in Canada and six in New York. The thirteen Canadian churches, cathedral, and missions are published with eighteen public emails, eighteen public phones, and twelve body-owned sites.",
       "sources": [
         "https://www.antiochian.org/parishes"
+      ]
+    },
+    {
+      "jurisdiction": "Antiochian dioceses of Los Angeles and the West and of Toledo and the Midwest",
+      "result": "The current official North American directory yields seven Canadian worship bodies in the western diocese and one in the midwestern diocese. The eight have twelve listed email addresses, ten telephone numbers and six verified body-owned sites. These complete the twenty-one Canadian Antiochian worship bodies named in the Archdiocese's live roster.",
+      "sources": [
+        "https://www.antiochian.org/parishes",
+        "https://www.orthodoxwest.com/locate-a-church"
       ]
     },
     {

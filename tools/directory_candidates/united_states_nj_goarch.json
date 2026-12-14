@@ -1,0 +1,79 @@
+{
+  "v": 1,
+  "country": "US",
+  "states": [
+    "NJ"
+  ],
+  "checked": "2026-12-13",
+  "scope": "Greek Orthodox Archdiocese parish listings in New Jersey under the Metropolis of New Jersey. Monasteries and jurisdictions other than this Metropolis are outside this tranche.",
+  "current_roster": {
+    "sources": [
+      "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+      "https://nj.goarch.org/parish"
+    ],
+    "entries": 24,
+    "states": {
+      "NJ": 24
+    }
+  },
+  "assembly_comparison": {
+    "sources": [
+      "https://www.assemblyofbishops.org/directories/parishes?searchType=parish&state=38"
+    ],
+    "listed": 25,
+    "matched": 24,
+    "held": 1
+  },
+  "candidates": [
+    {
+      "name": "St. Nicholas Church",
+      "seat": "Newark",
+      "state": "NJ",
+      "status": "hold-merged",
+      "note": "The Assembly still lists Newark separately. The current Archdiocese directory omits it, and the Roseland parish's own history confirms the 1998 merger with Saints Constantine and Helen in Orange.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?searchType=parish&state=38",
+        "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+        "https://www.greekchurchroseland.org/about/history"
+      ]
+    }
+  ],
+  "reconciliations": [
+    {
+      "seat": "Hamilton",
+      "note": "The parish calls its locality Hamilton. The Archdiocese and Metropolis give the Trenton postal designation at the same 1200 Klockner Road address.",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+        "https://nj.goarch.org/parish",
+        "https://www.stgeorgehamilton.com/"
+      ]
+    },
+    {
+      "seat": "Jersey City",
+      "note": "The active Saint Demetrios parish site is used in place of the older address that currently displays a maintenance page. It is separate from Evangelismos on Montgomery Street.",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+        "https://nj.goarch.org/parish",
+        "https://stdemetriosjerseycity.com/"
+      ]
+    },
+    {
+      "seat": "Westfield",
+      "note": "The current Metropolis roster and the parish's working site agree on the new website.",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+        "https://nj.goarch.org/parish",
+        "https://holytrinitywestfield.org/"
+      ]
+    },
+    {
+      "seat": "North Wildwood",
+      "note": "The Archdiocese URL currently answers for the parish. It is used in place of the alternative domain in the regional roster, which timed out.",
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+        "https://nj.goarch.org/parish",
+        "https://www.stdemetriosnewjersey.com/"
+      ]
+    }
+  ]
+}

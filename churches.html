@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="plithos-build" content="2026-12-13a"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"><meta name="plithos-build" content="2026-12-13b"><meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI0NyIgZmlsbD0iIzZlMmIzYiIvPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YyZWNlMCIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0iYnV0dCIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciI+PGxpbmUgeDE9IjQ1IiB5MT0iMjAiIHgyPSI0NSIgeTI9IjgyIi8+PGxpbmUgeDE9IjMwIiB5MT0iNTEiIHgyPSI2MCIgeTI9IjUxIi8+PHBhdGggZD0iTTQ1LDIwIEM2MSwyMCA2NywyNiA2NywzMyBDNjcsNDAgNjEsNDYgNDUsNDYiLz48L2c+PC9zdmc+">
 <title>Plithos: The Orthodox Churches of the World</title>
 <script>var PL_TITLE=document.title;</script>
@@ -79,6 +79,7 @@ footer .cpy{font-family:var(--mono);font-size:11.5px;letter-spacing:.09em;color:
 .partial{font-size:14.5px;color:var(--muted);margin:0 0 18px;max-width:72ch}
 .filtergrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px;margin:0 0 10px}
 .filtercontrol{display:block;min-width:0}
+.filtercontrol[hidden]{display:none}
 .filterlabel{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.09em;
   text-transform:uppercase;color:var(--muted);margin:0 0 6px}
 .filtercontrol select{display:block;width:100%;height:44px;min-width:0;border:1px solid var(--rule);border-radius:8px;
@@ -215,9 +216,11 @@ footer .cpy{font-family:var(--mono);font-size:11.5px;letter-spacing:.09em;color:
 
   <div class="filtergrid" id="directoryfilters">
     <label class="filtercontrol"><span class="filterlabel" data-t="countryFilter">Country</span><select id="countryfilter"></select></label>
+    <label class="filtercontrol" id="regioncontrol"><span class="filterlabel" data-t="regionFilter">State or province</span><select id="regionfilter"></select></label>
     <label class="filtercontrol"><span class="filterlabel" data-t="jurisdictionFilter">Jurisdiction</span><select id="jurisdictionfilter"></select></label>
     <label class="filtercontrol"><span class="filterlabel" data-t="kindFilter">Body type</span><select id="kindfilter"></select></label>
     <label class="filtercontrol"><span class="filterlabel" data-t="rankFilter">Rank</span><select id="rankfilter"></select></label>
+    <label class="filtercontrol"><span class="filterlabel" data-t="contactFilter">Contact details</span><select id="contactfilter"></select></label>
     <label class="filtercontrol"><span class="filterlabel" data-t="listedFilter">Directory entries</span><select id="listedfilter"></select></label>
   </div>
   <div class="filteractions">
@@ -233,7 +236,8 @@ footer .cpy{font-family:var(--mono);font-size:11.5px;letter-spacing:.09em;color:
 var LANG_NAMES={en:"English",el:"Ελληνικά",ru:"Русский",ro:"Română",uk:"Українська",de:"Deutsch",es:"Español",ar:"العربية",fr:"Français",pt:"Português",it:"Italiano",sr:"Српски",ka:"ქართული",zh:"简体中文",ja:"日本語",ko:"한국어",sw:"Kiswahili",hy:"Հայերեն",arc:"ܐܪܡܝܐ",hi:"हिन्दी",bn:"বাংলা",ur:"اردو",bg:"Български"};
 var RTL={ar:1,ur:1,arc:1};
 var COLLATION={arc:"syr"};
-var DIR=null, W=null, lang="en", query="", country="", jurisdiction="", kind="", rank="", listed="", byId={}, childrenByParent={};
+var DIR=null, W=null, lang="en", query="", country="", region="", jurisdiction="", kind="", rank="", contact="", listed="";
+var byId={}, childrenByParent={}, search={areas:[],words:[]}, searchTimer;
 var branchState={}, branchPromises={}, openNodes={}, jurisdictionTotals={};
 
 function $(id){ return document.getElementById(id); }
@@ -282,6 +286,97 @@ function countryLine(cc){
   return own===en?own:own+" / "+en;
 }
 
+var REGIONS={
+  US:{AL:"Alabama",AK:"Alaska",AZ:"Arizona",AR:"Arkansas",CA:"California",CO:"Colorado",CT:"Connecticut",
+    DE:"Delaware",DC:"District of Columbia",FL:"Florida",GA:"Georgia",HI:"Hawaii",ID:"Idaho",IL:"Illinois",
+    IN:"Indiana",IA:"Iowa",KS:"Kansas",KY:"Kentucky",LA:"Louisiana",ME:"Maine",MD:"Maryland",
+    MA:"Massachusetts",MI:"Michigan",MN:"Minnesota",MS:"Mississippi",MO:"Missouri",MT:"Montana",
+    NE:"Nebraska",NV:"Nevada",NH:"New Hampshire",NJ:"New Jersey",NM:"New Mexico",NY:"New York",
+    NC:"North Carolina",ND:"North Dakota",OH:"Ohio",OK:"Oklahoma",OR:"Oregon",PA:"Pennsylvania",
+    RI:"Rhode Island",SC:"South Carolina",SD:"South Dakota",TN:"Tennessee",TX:"Texas",UT:"Utah",
+    VT:"Vermont",VA:"Virginia",WA:"Washington",WV:"West Virginia",WI:"Wisconsin",WY:"Wyoming"},
+  CA:{AB:"Alberta",BC:"British Columbia",MB:"Manitoba",NB:"New Brunswick",NL:"Newfoundland and Labrador",
+    NT:"Northwest Territories",NS:"Nova Scotia",NU:"Nunavut",ON:"Ontario",PE:"Prince Edward Island",
+    QC:"Québec",SK:"Saskatchewan",YT:"Yukon"},
+  AU:{ACT:"Australian Capital Territory",NSW:"New South Wales",NT:"Northern Territory",QLD:"Queensland",
+    SA:"South Australia",TAS:"Tasmania",VIC:"Victoria",WA:"Western Australia"},
+  BR:{AC:"Acre",AL:"Alagoas",AP:"Amapá",AM:"Amazonas",BA:"Bahia",CE:"Ceará",DF:"Distrito Federal",
+    ES:"Espírito Santo",GO:"Goiás",MA:"Maranhão",MT:"Mato Grosso",MS:"Mato Grosso do Sul",MG:"Minas Gerais",
+    PA:"Pará",PB:"Paraíba",PR:"Paraná",PE:"Pernambuco",PI:"Piauí",RJ:"Rio de Janeiro",RN:"Rio Grande do Norte",
+    RS:"Rio Grande do Sul",RO:"Rondônia",RR:"Roraima",SC:"Santa Catarina",SP:"São Paulo",SE:"Sergipe",TO:"Tocantins"}
+};
+var REGION_POSTCODE={
+  US:/[\s,]+\d{5}(?:-\d{4})?$/, CA:/[\s,]+[a-z]\d[a-z]\s*\d[a-z]\d$/i,
+  AU:/[\s,]+\d{4}$/, BR:/[\s,]+(?:CEP\s*)?\d{5}-?\d{3}$/i
+};
+var REGION_COUNTRY={
+  US:/(?:^|[\s,])(?:united states(?: of america)?|u\.?s\.?a\.?|us)$/i,
+  CA:/(?:^|[\s,])canada$/i, AU:/(?:^|[\s,])australia$/i, BR:/(?:^|[\s,])bra[sz]il$/i
+};
+var regionNames={}, regionCodes={}, regionAliases={}, compoundRegions={};
+Object.keys(REGIONS).forEach(function(cc){
+  regionNames[cc]={};
+  Object.keys(REGIONS[cc]).forEach(function(code){
+    var id=cc+"-"+code, name=REGIONS[cc][code];
+    regionNames[cc][fold(name)]=code;
+    regionAliases[id]=name;
+    if(!regionCodes[code]) regionCodes[code]=[];
+    regionCodes[code].push(id);
+    var full=searchText(name);
+    if(full.indexOf(" ")>=0){
+      if(!compoundRegions[full]) compoundRegions[full]=[];
+      compoundRegions[full].push(id);
+    }
+  });
+});
+
+/* Read a postal subdivision from the address as printed. */
+function addressRegion(cc,line){
+  var part=String(line||"").trim().replace(/[,.]+$/,"");
+  part=part.replace(REGION_COUNTRY[cc],"").replace(/[,\s]+$/,"");
+  var postal=REGION_POSTCODE[cc].test(part);
+  part=part.replace(REGION_POSTCODE[cc],"").replace(/[,\s]+$/,"");
+  var code=part.match(/(?:^|[,\s])([A-Z]{2,3})$/);
+  if(code&&REGIONS[cc][code[1]]&&(cc!=="US"||postal||part.indexOf(",")>=0||!/^\d/.test(part))) return code[1];
+  return regionNames[cc][fold(part.split(",").pop().trim())]||"";
+}
+
+function regionOf(r){
+  var cc=r.country;
+  if(!REGIONS[cc]) return "";
+  /* In the United States state rosters the row keys record the state. */
+  var state=cc==="US"&&r.id.match(/^us-([a-z]{2})-/);
+  if(state&&REGIONS.US[state[1].toUpperCase()]) return "US-"+state[1].toUpperCase();
+  var lines=r.address||[], code, i;
+  for(i=lines.length-1;i>=0;i--){
+    code=addressRegion(cc,lines[i]);
+    if(code) return cc+"-"+code;
+  }
+  if(r.seat&&r.seat.indexOf(",")>=0){
+    code=addressRegion(cc,r.seat);
+    if(code) return cc+"-"+code;
+  }
+  return "";
+}
+
+function searchText(s){ return fold(s).replace(/[.,;:()[\]\/\s-]+/g," ").trim(); }
+function searchTerms(value){
+  var text=value.trim(), areas=[], m;
+  m=text.match(/(?:^|[,\s])([a-z]{2}-[a-z]{2,3})(?=$|[.,\s])/i);
+  if(m&&regionAliases[m[1].toUpperCase()]) areas=[m[1].toUpperCase()];
+  else{
+    m=text.match(/^(?:,\s*)?([a-z]{2,3})\.?$/i)||
+      text.match(/,\s*([a-z]{2,3})\.?$/i)||
+      text.match(/\s+([A-Z]{2,3})\.?$/)||
+      text.match(/^([A-Z]{2,3})\s+/);
+    if(m) areas=regionCodes[m[1].toUpperCase()]||[];
+  }
+  if(areas.length) text=text.slice(0,m.index)+" "+text.slice(m.index+m[0].length);
+  text=searchText(text);
+  if(!areas.length&&compoundRegions[text]) return {areas:compoundRegions[text],words:[]};
+  return {areas:areas,words:text?text.split(" "):[]};
+}
+
 function host(u){ return String(u).replace(/^https?:\/\//,"").replace(/^www\./,"").replace(/\/.*$/,""); }
 function theDay(iso){
   var p=String(iso).split("-"), d=new Date(+p[0],+p[1]-1,+p[2]);
@@ -291,17 +386,26 @@ function theDay(iso){
 
 function hits(r){
   if(country && r.country!==country) return false;
+  if(region && r._region!==region) return false;
   if(jurisdiction && jurisdictionId(r)!==jurisdiction) return false;
   if(kind && (r.kind||"")!==kind) return false;
   if(rank && (r.rank||"")!==rank) return false;
   if(listed && listedBand(jurisdictionCount(jurisdictionId(r)))!==listed) return false;
-  if(!query) return true;
-  var root=byId[jurisdictionId(r)];
-  var hay=[r.name,rowName(r),r.styled,rowStyled(r),r.local,r.seat||"",r.seat?rowSeat(r):"",
-           (r.address||[]).join(" "),countryName(r.country),rowRank(r),
-           (r.emails||[]).join(" "),(r.phones||[]).join(" "),
-           (r.parent&&byId[r.parent])?rowName(byId[r.parent]):"",root?rowName(root):""].join(" ");
-  return fold(hay).indexOf(query)>=0;
+  if(contact==="email"&&!(r.emails&&r.emails.length)) return false;
+  if(contact==="phone"&&!(r.phones&&r.phones.length)) return false;
+  if(contact==="website"&&(!r.site||r.site_of)) return false;
+  if(contact==="address"&&!(r.address&&r.address.length)) return false;
+  if(search.areas.length&&search.areas.indexOf(r._region)<0) return false;
+  if(!search.words.length) return true;
+  if(r._searchLang!==lang){
+    var root=byId[jurisdictionId(r)];
+    r._searchText=searchText([r.name,rowName(r),r.styled,rowStyled(r),r.local,r.seat,r.seat?rowSeat(r):"",
+             (r.address||[]).join(" "),countryName(r.country),rowRank(r),regionAliases[r._region],r._region,
+             (r.emails||[]).join(" "),(r.phones||[]).join(" "),
+             (r.parent&&byId[r.parent])?rowName(byId[r.parent]):"",root?rowName(root):""].join(" "));
+    r._searchLang=lang;
+  }
+  return search.words.every(function(word){ return r._searchText.indexOf(word)>=0; });
 }
 
 function rowKind(r){
@@ -334,7 +438,7 @@ function jurisdictionCounts(){
 
 function jurisdictionCount(id){ return jurisdictionTotals[id]||0; }
 function listedBand(n){ return n>=50?"50":(n>=10?"10":"1"); }
-function filtersActive(){ return !!(query||country||jurisdiction||kind||rank||listed); }
+function filtersActive(){ return !!(query||country||region||jurisdiction||kind||rank||contact||listed); }
 
 /* The row's name and its seat are the page's words, not the body's, so they
    read in the reader's language. The address and the site are not: one goes
@@ -388,6 +492,7 @@ function indexRow(r){
   /* Older branch entries may give a single address or founding year. */
   if(r.address&&!Array.isArray(r.address)) r.address=[r.address];
   if(r.founded&&!Array.isArray(r.founded)) r.founded=[r.founded];
+  r._region=regionOf(r);
   byId[r.id]=r;
   if(r.parent){
     if(!childrenByParent[r.parent]) childrenByParent[r.parent]=[];
@@ -667,7 +772,26 @@ function renderFilters(){
     html+=optionHtml(cc,countryName(cc),country===cc);
   });
   host=$("countryfilter"); host.innerHTML=html;
-  host.onchange=function(){ country=this.value; refresh(); };
+  host.onchange=function(){ country=this.value; region=""; refresh(); };
+
+  var regional=order.filter(function(cc){ return REGIONS[cc]&&(!country||country===cc); });
+  $("regioncontrol").hidden=!regional.length;
+  html=optionHtml("",t("all"),!region);
+  regional.forEach(function(cc){
+    var group=REGIONS[cc], options=Object.keys(group).sort(function(a,b){ return compareText(group[a],group[b]); });
+    if(!country) html+='<optgroup label="'+esc(countryName(cc))+'">';
+    options.forEach(function(code){
+      var id=cc+"-"+code;
+      html+=optionHtml(id,group[code]+" ("+code+")",id===region);
+    });
+    if(!country) html+="</optgroup>";
+  });
+  host=$("regionfilter"); host.innerHTML=html;
+  host.onchange=function(){
+    region=this.value;
+    if(region) country=region.slice(0,2);
+    refresh();
+  };
 
   roots=DIR.rows.filter(function(r){ return !r.parent; });
   roots.sort(function(a,b){ return compareText(rowName(a),rowName(b)); });
@@ -699,16 +823,23 @@ function renderFilters(){
   host=$("rankfilter"); host.innerHTML=html;
   host.onchange=function(){ rank=this.value; refresh(); };
 
+  html=optionHtml("",t("all"),!contact);
+  ["email","phone","website","address"].forEach(function(field){
+    html+=optionHtml(field,t(field),field===contact);
+  });
+  host=$("contactfilter"); host.innerHTML=html;
+  host.onchange=function(){ contact=this.value; refresh(); };
+
   html=optionHtml("",t("all"),!listed)+optionHtml("1","1-9",listed==="1")+
        optionHtml("10","10-49",listed==="10")+optionHtml("50","50+",listed==="50");
   host=$("listedfilter"); host.innerHTML=html;
   host.onchange=function(){ listed=this.value; refresh(); };
 
-  var active=(query?1:0)+(country?1:0)+(jurisdiction?1:0)+(kind?1:0)+(rank?1:0)+(listed?1:0);
+  var active=[query,country,region,jurisdiction,kind,rank,contact,listed].filter(Boolean).length;
   host=$("clearfilters"); host.disabled=!active;
   host.textContent=t("clearFilters")+(active?" ("+active+")":"");
   host.onclick=function(){
-    query=country=jurisdiction=kind=rank=listed=""; $("q").value=""; refresh();
+    query=country=region=jurisdiction=kind=rank=contact=listed=""; $("q").value=""; refresh();
   };
 }
 
@@ -742,8 +873,9 @@ function relevantBranches(){
   var ids=branchIds();
   if(!filtersActive()||kind==="church"||kind==="autonomous") return [];
   return ids.filter(function(id){
-    var info=DIR.branches[id], root=jurisdictionId(byId[id]);
-    if(country&&branchCountries(info).indexOf(country)<0) return false;
+    var info=DIR.branches[id], root=jurisdictionId(byId[id]), countries=branchCountries(info);
+    if(country&&countries.indexOf(country)<0) return false;
+    if(search.areas.length&&!search.areas.some(function(area){ return countries.indexOf(area.slice(0,2))>=0; })) return false;
     if(jurisdiction&&root!==jurisdiction) return false;
     if(listed&&listedBand(jurisdictionCount(root))!==listed) return false;
     return true;
@@ -791,6 +923,8 @@ function loadBranch(id,force){
 }
 
 function refresh(){
+  clearTimeout(searchTimer);
+  search=searchTerms(query);
   var pending=[];
   jurisdictionTotals=jurisdictionCounts();
   relevantBranches().forEach(function(id){
@@ -880,7 +1014,11 @@ Promise.all([grab("data/directory.v1.json"),grab("data/directory-i18n.v1.json")]
     DIR.rows.forEach(indexRow);
     try{ var st=localStorage.getItem("plithos.lang"); if(st&&W.langs.indexOf(st)>=0)lang=st; }catch(e){}
     mountPicker();
-    $("q").addEventListener("input",function(){ query=fold(this.value); refresh(); });
+    $("q").addEventListener("input",function(){
+      query=this.value.trim();
+      clearTimeout(searchTimer);
+      searchTimer=setTimeout(refresh,180);
+    });
     applyChrome(); render();
   });
 </script>

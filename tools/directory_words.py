@@ -544,6 +544,32 @@ FILTER_UI = {
   listedFilter="Записи в указателя", clearFilters="Изчисти филтрите"),
 }
 
+LOCATION_UI = {
+ "en": ("State or province", "Contact details"),
+ "el": ("Πολιτεία ή επαρχία", "Στοιχεία επικοινωνίας"),
+ "ru": ("Штат или провинция", "Контактные данные"),
+ "ro": ("Stat sau provincie", "Date de contact"),
+ "uk": ("Штат або провінція", "Контактні дані"),
+ "de": ("Bundesstaat oder Provinz", "Kontaktdaten"),
+ "es": ("Estado o provincia", "Datos de contacto"),
+ "ar": ("الولاية أو المقاطعة", "بيانات الاتصال"),
+ "fr": ("État ou province", "Coordonnées"),
+ "pt": ("Estado ou província", "Dados de contato"),
+ "it": ("Stato o provincia", "Contatti"),
+ "sr": ("Држава или покрајина", "Подаци за контакт"),
+ "ka": ("შტატი ან პროვინცია", "საკონტაქტო მონაცემები"),
+ "zh": ("州或省", "联系方式"),
+ "ja": ("州・省", "連絡先"),
+ "ko": ("주 또는 도", "연락처"),
+ "sw": ("Jimbo au mkoa", "Taarifa za mawasiliano"),
+ "hy": ("Նահանգ կամ մարզ", "Կապի տվյալներ"),
+ "arc": ("ܡܕܝܢܬܐ ܐܘ ܦܠܟܐ", "ܐܘܪ̈ܚܬܐ ܕܡܛܝܒܘܬܐ"),
+ "hi": ("राज्य या प्रांत", "संपर्क विवरण"),
+ "bn": ("রাজ্য বা প্রদেশ", "যোগাযোগের তথ্য"),
+ "ur": ("ریاست یا صوبہ", "رابطے کی تفصیلات"),
+ "bg": ("Щат или провинция", "Данни за контакт"),
+}
+
 BRANCH_RANKS = {
  "en": ("Parish", "Chapel Parish", "Monastery"),
  "el": ("Ενορία", "Ενορία παρεκκλησίου", "Μονή"),
@@ -613,6 +639,9 @@ def page_words(lang):
     out = dict(W[lang])
     out.update(BRANCH_UI[lang])
     out.update(FILTER_UI[lang])
+    out["regionFilter"], out["contactFilter"] = LOCATION_UI[lang]
+    if lang == "en":
+        out["ph"] = "Search by name, city, state or country"
     out["services"] = SERVICES[lang]
     email, phone, contact_confirmed = CONTACT_LABELS[lang]
     out["email"] = email

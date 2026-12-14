@@ -1,0 +1,798 @@
+{
+  "v": 1,
+  "country": "US",
+  "states": [
+    "NJ"
+  ],
+  "checked": "2026-12-13",
+  "rows_by_parent": {
+    "ep-new-jersey": [
+      {
+        "id": "us-nj-goarch-atlantic-city-st-nicholas-church",
+        "parent": "ep-new-jersey",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Greek Orthodox Church",
+        "seat": "Atlantic City",
+        "country": "US",
+        "address": [
+          "13 South Mount Vernon Avenue",
+          "Atlantic City, NJ 08401"
+        ],
+        "dedication": "St. Nicholas",
+        "site": "https://stnicholas.nj.goarch.org/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish",
+          "https://stnicholas.nj.goarch.org/"
+        ],
+        "checked": "2026-12-13",
+        "phones": [
+          "609-348-3495"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://ec-patr.org/entities/iera-mitropoli-neas-ierseis/"
+        ],
+        "contact_checked": "2026-12-13",
+        "emails": [
+          "epikentro@gmail.com"
+        ]
+      },
+      {
+        "id": "us-nj-goarch-cherry-hill-st-thomas-church",
+        "parent": "ep-new-jersey",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Thomas Church",
+        "local": "Saint Thomas Greek Orthodox Church",
+        "seat": "Cherry Hill",
+        "country": "US",
+        "address": [
+          "615 Mercer Street",
+          "Cherry Hill, NJ 08002-2635"
+        ],
+        "dedication": "St. Thomas",
+        "site": "https://goc-stthomas.com/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish",
+          "https://goc-stthomas.com/"
+        ],
+        "checked": "2026-12-13",
+        "phones": [
+          "856-665-1731"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://goc-stthomas.com/"
+        ],
+        "contact_checked": "2026-12-13",
+        "emails": [
+          "goc.stthomas@gmail.com"
+        ]
+      },
+      {
+        "id": "us-nj-goarch-clifton-st-george-greek-orthodox-church",
+        "parent": "ep-new-jersey",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Greek Orthodox Church",
+        "local": "St. George Greek Orthodox Church",
+        "seat": "Clifton",
+        "country": "US",
+        "address": [
+          "818 Valley Road",
+          "Clifton, NJ 07013-2206"
+        ],
+        "dedication": "St. George",
+        "site": "https://www.stgeorgeclifton.org/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish",
+          "https://www.stgeorgeclifton.org/"
+        ],
+        "checked": "2026-12-13",
+        "phones": [
+          "973-779-2626"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish"
+        ],
+        "contact_checked": "2026-12-13",
+        "emails": [
+          "church@stgeorgeclifton.org"
+        ]
+      },
+      {
+        "id": "us-nj-goarch-egg-harbor-township-holy-trinity-church",
+        "parent": "ep-new-jersey",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Greek Orthodox Church",
+        "seat": "Egg Harbor Township",
+        "country": "US",
+        "address": [
+          "7004 Ridge Avenue",
+          "Egg Harbor Township, NJ 08234-9651"
+        ],
+        "dedication": "Holy Trinity",
+        "site": "https://www.holytrinityeggharbor.com/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish",
+          "https://www.holytrinityeggharbor.com/"
+        ],
+        "checked": "2026-12-13",
+        "phones": [
+          "609-653-8092"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish"
+        ],
+        "contact_checked": "2026-12-13",
+        "emails": [
+          "frgeorge@cybernet.net"
+        ]
+      },
+      {
+        "id": "us-nj-goarch-elizabeth-st-fanourios-church",
+        "parent": "ep-new-jersey",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Fanourios Church",
+        "local": "Saint Fanourios Greek Orthodox Church",
+        "seat": "Elizabeth",
+        "country": "US",
+        "address": [
+          "1034 East Jersey Street",
+          "Elizabeth, NJ 07201-2544"
+        ],
+        "dedication": "St. Fanourios",
+        "site": "https://stfanourios-nj.com/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish",
+          "https://stfanourios-nj.com/"
+        ],
+        "checked": "2026-12-13",
+        "phones": [
+          "908-289-1250"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://ec-patr.org/entities/iera-mitropoli-neas-ierseis/"
+        ],
+        "contact_checked": "2026-12-13",
+        "emails": [
+          "stfanourioseli@mail.goarch.org"
+        ]
+      },
+      {
+        "id": "us-nj-goarch-fairview-ascension-church",
+        "parent": "ep-new-jersey",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Ascension Church",
+        "local": "Ascension Greek Orthodox Church",
+        "seat": "Fairview",
+        "country": "US",
+        "address": [
+          "101 Anderson Avenue",
+          "Fairview, NJ 07022-2003"
+        ],
+        "dedication": "Ascension",
+        "site": "https://www.ascensionfairview.org/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish",
+          "https://www.ascensionfairview.org/"
+        ],
+        "checked": "2026-12-13",
+        "phones": [
+          "201-945-6448"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish"
+        ],
+        "contact_checked": "2026-12-13",
+        "emails": [
+          "churchoftheascension@nj.rr.com"
+        ]
+      },
+      {
+        "id": "us-nj-goarch-flemington-st-anna-church",
+        "parent": "ep-new-jersey",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Anna Church",
+        "local": "St. Anna Greek Orthodox Church",
+        "seat": "Flemington",
+        "country": "US",
+        "address": [
+          "85 Voorhees Corner Rd.",
+          "Flemington, NJ 08822-2065"
+        ],
+        "dedication": "St. Anna",
+        "site": "https://www.stannagoc.org/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish",
+          "https://www.stannagoc.org/"
+        ],
+        "checked": "2026-12-13",
+        "phones": [
+          "908-968-4004"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://www.stannagoc.org/"
+        ],
+        "contact_checked": "2026-12-13",
+        "emails": [
+          "office@stannagoc.org"
+        ]
+      },
+      {
+        "id": "us-nj-goarch-holmdel-kimisis-tis-theotokou-church",
+        "parent": "ep-new-jersey",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Kimisis Tis Theotokou Church",
+        "local": "Kimisis Tis Theotokou Greek Orthodox Church",
+        "seat": "Holmdel",
+        "country": "US",
+        "address": [
+          "20 Hillcrest Road",
+          "Holmdel, NJ 07733-1614"
+        ],
+        "dedication": "Kimisis Tis Theotokou",
+        "site": "https://www.kimisis.com/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish",
+          "https://www.kimisis.com/"
+        ],
+        "checked": "2026-12-13",
+        "phones": [
+          "732-739-1515"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://www.kimisis.com/"
+        ],
+        "contact_checked": "2026-12-13",
+        "emails": [
+          "office@kimisis.com"
+        ]
+      },
+      {
+        "id": "us-nj-goarch-jersey-city-evangelismos-tis-theotokou-church",
+        "parent": "ep-new-jersey",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Evangelismos Tis Theotokou Church",
+        "local": "Evangelismos Tis Theotokou",
+        "seat": "Jersey City",
+        "country": "US",
+        "address": [
+          "661 Montgomery Street",
+          "Jersey City, NJ 07306-2411"
+        ],
+        "dedication": "Evangelismos Tis Theotokou",
+        "site": "https://evangelismos.nj.goarch.org/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish",
+          "https://evangelismos.nj.goarch.org/"
+        ],
+        "checked": "2026-12-13",
+        "phones": [
+          "201-432-2488"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://evangelismos.nj.goarch.org/"
+        ],
+        "contact_checked": "2026-12-13",
+        "emails": [
+          "officeevangelismos@gmail.com"
+        ]
+      },
+      {
+        "id": "us-nj-goarch-jersey-city-st-demetrios-church",
+        "parent": "ep-new-jersey",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Demetrios Church",
+        "local": "St. Demetrios Greek Orthodox Church",
+        "seat": "Jersey City",
+        "country": "US",
+        "address": [
+          "524 Summit Avenue",
+          "Jersey City, NJ 07306-2913"
+        ],
+        "dedication": "St. Demetrios",
+        "site": "https://stdemetriosjerseycity.com/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish",
+          "https://stdemetriosjerseycity.com/"
+        ],
+        "checked": "2026-12-13",
+        "phones": [
+          "201-792-0697"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://ec-patr.org/entities/iera-mitropoli-neas-ierseis/"
+        ],
+        "contact_checked": "2026-12-13",
+        "emails": [
+          "church@stdemetriosjc.org"
+        ]
+      },
+      {
+        "id": "us-nj-goarch-north-wildwood-st-demetrios-church",
+        "parent": "ep-new-jersey",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Demetrios Church",
+        "local": "St. Demetrios Greek Orthodox Church",
+        "seat": "North Wildwood",
+        "country": "US",
+        "address": [
+          "321 Saint Demetrios Avenue",
+          "North Wildwood, NJ 08260-3107"
+        ],
+        "dedication": "St. Demetrios",
+        "site": "https://www.stdemetriosnewjersey.com/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish",
+          "https://www.stdemetriosnewjersey.com/"
+        ],
+        "checked": "2026-12-13",
+        "phones": [
+          "609-522-0152"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://www.stdemetriosnewjersey.com/"
+        ],
+        "contact_checked": "2026-12-13",
+        "emails": [
+          "frmichaelstdemetrios@gmail.com"
+        ]
+      },
+      {
+        "id": "us-nj-goarch-ocean-st-george-church",
+        "parent": "ep-new-jersey",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Greek Orthodox Church",
+        "seat": "Ocean",
+        "country": "US",
+        "address": [
+          "1033 West Park Avenue",
+          "Ocean, NJ 07712-7223"
+        ],
+        "dedication": "St. George",
+        "site": "https://www.stgeorgeap.org/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish",
+          "https://www.stgeorgeap.org/"
+        ],
+        "checked": "2026-12-13",
+        "phones": [
+          "732-775-2777"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://www.stgeorgeap.org/wp-content/uploads/2026/03/Beacon_MarApr-2026_final-compressed.pdf"
+        ],
+        "contact_checked": "2026-12-13",
+        "emails": [
+          "secretary@stgeorgeap.org"
+        ]
+      },
+      {
+        "id": "us-nj-goarch-paramus-st-athanasios-church",
+        "parent": "ep-new-jersey",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Athanasios Church",
+        "local": "St. Athanasios Greek Orthodox Church",
+        "seat": "Paramus",
+        "country": "US",
+        "address": [
+          "51 Paramus Road",
+          "Paramus, NJ 07652-1320"
+        ],
+        "dedication": "St. Athanasios",
+        "site": "https://www.stathanasiosnj.org/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish",
+          "https://www.stathanasiosnj.org/"
+        ],
+        "checked": "2026-12-13",
+        "phones": [
+          "201-368-8881"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://www.stathanasiosnj.org/"
+        ],
+        "contact_checked": "2026-12-13",
+        "emails": [
+          "info@stathanasiosnj.org"
+        ]
+      },
+      {
+        "id": "us-nj-goarch-perth-amboy-st-demetrios-church",
+        "parent": "ep-new-jersey",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Demetrios Church",
+        "local": "St. Demetrios Greek Orthodox Church",
+        "seat": "Perth Amboy",
+        "country": "US",
+        "address": [
+          "41-47 Wisteria St",
+          "Perth Amboy, NJ 08861"
+        ],
+        "dedication": "St. Demetrios",
+        "site": "https://www.stdemetriosperthamboy.org/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish",
+          "https://www.stdemetriosperthamboy.org/"
+        ],
+        "checked": "2026-12-13",
+        "phones": [
+          "732-826-4466"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://www.stdemetriosperthamboy.org/"
+        ],
+        "contact_checked": "2026-12-13",
+        "emails": [
+          "stdgoa@gmail.com"
+        ]
+      },
+      {
+        "id": "us-nj-goarch-piscataway-st-george-church",
+        "parent": "ep-new-jersey",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Greek Orthodox Church",
+        "seat": "Piscataway",
+        "country": "US",
+        "address": [
+          "1101 River Road",
+          "Piscataway, NJ 08854-5620"
+        ],
+        "dedication": "St. George",
+        "site": "https://www.gocnj.org/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish",
+          "https://www.gocnj.org/"
+        ],
+        "checked": "2026-12-13",
+        "phones": [
+          "732-463-1642"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish"
+        ],
+        "contact_checked": "2026-12-13",
+        "emails": [
+          "stgeorge@gocnj.org"
+        ]
+      },
+      {
+        "id": "us-nj-goarch-randolph-st-andrew-church",
+        "parent": "ep-new-jersey",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Andrew Church",
+        "local": "St Andrew Greek Orthodox Church",
+        "seat": "Randolph",
+        "country": "US",
+        "address": [
+          "1447 Sussex Turnpike",
+          "Randolph, NJ 07869-1830"
+        ],
+        "dedication": "St. Andrew",
+        "site": "https://standrewgonj.org/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish",
+          "https://standrewgonj.org/"
+        ],
+        "checked": "2026-12-13",
+        "phones": [
+          "973-584-0388"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish"
+        ],
+        "contact_checked": "2026-12-13",
+        "emails": [
+          "info@standrewgonj.org"
+        ]
+      },
+      {
+        "id": "us-nj-goarch-roseland-sts-nicholas-constantine-helen-church",
+        "parent": "ep-new-jersey",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Sts. Nicholas, Constantine & Helen Church",
+        "local": "Ss Nicholas, Constantine & Helen Greek Orthodox Church",
+        "seat": "Roseland",
+        "country": "US",
+        "address": [
+          "80 Laurel Avenue",
+          "Roseland, NJ 07068-1461"
+        ],
+        "dedication": "Sts. Nicholas, Constantine & Helen",
+        "site": "https://www.greekchurchroseland.org/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish",
+          "https://www.greekchurchroseland.org/"
+        ],
+        "checked": "2026-12-13",
+        "phones": [
+          "973-251-2920"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://www.greekchurchroseland.org/calendar-events/activities"
+        ],
+        "contact_checked": "2026-12-13",
+        "emails": [
+          "info@gcrmail.org"
+        ]
+      },
+      {
+        "id": "us-nj-goarch-tenafly-st-john-the-theologian-cathedral",
+        "parent": "ep-new-jersey",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. John the Theologian Cathedral",
+        "local": "Metropolitan Cathedral St. John The Theologian",
+        "seat": "Tenafly",
+        "country": "US",
+        "address": [
+          "353 East Clinton Avenue",
+          "Tenafly, NJ 07670-2319"
+        ],
+        "dedication": "St. John the Theologian",
+        "site": "https://stjohntenafly.org/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish",
+          "https://stjohntenafly.org/"
+        ],
+        "checked": "2026-12-13",
+        "phones": [
+          "201-567-5072"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish"
+        ],
+        "contact_checked": "2026-12-13"
+      },
+      {
+        "id": "us-nj-goarch-toms-river-st-barbara-church",
+        "parent": "ep-new-jersey",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Barbara Church",
+        "local": "Saint Barbara Greek Orthodox Church",
+        "seat": "Toms River",
+        "country": "US",
+        "address": [
+          "2200 Church Road",
+          "Toms River, NJ 08753-8106"
+        ],
+        "dedication": "St. Barbara",
+        "site": "https://www.stbarbaranj.org/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish",
+          "https://www.stbarbaranj.org/"
+        ],
+        "checked": "2026-12-13",
+        "phones": [
+          "732-255-5525"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish"
+        ],
+        "contact_checked": "2026-12-13"
+      },
+      {
+        "id": "us-nj-goarch-trenton-st-george-church",
+        "parent": "ep-new-jersey",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "Saint George Greek Orthodox Church",
+        "seat": "Hamilton",
+        "country": "US",
+        "address": [
+          "1200 Klockner Road",
+          "Trenton, NJ 08619-3614"
+        ],
+        "dedication": "St. George",
+        "site": "https://www.stgeorgehamilton.com/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish",
+          "https://www.stgeorgehamilton.com/"
+        ],
+        "checked": "2026-12-13",
+        "phones": [
+          "609-586-4448"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://www.stgeorgehamilton.com/"
+        ],
+        "contact_checked": "2026-12-13",
+        "emails": [
+          "admin@stgeorgehamilton.com"
+        ]
+      },
+      {
+        "id": "us-nj-goarch-union-st-demetrios-church",
+        "parent": "ep-new-jersey",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Demetrios Church",
+        "local": "St. Demetrios Church",
+        "seat": "Union",
+        "country": "US",
+        "address": [
+          "721 Rahway Avenue",
+          "Union, NJ 07083-6689"
+        ],
+        "dedication": "St. Demetrios",
+        "site": "https://www.stdemetriosunion.org/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish",
+          "https://www.stdemetriosunion.org/"
+        ],
+        "checked": "2026-12-13",
+        "phones": [
+          "908-964-7957"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish"
+        ],
+        "contact_checked": "2026-12-13",
+        "emails": [
+          "grstdemetriosunion@hotmail.com"
+        ]
+      },
+      {
+        "id": "us-nj-goarch-vineland-st-anthony-church",
+        "parent": "ep-new-jersey",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Anthony Church",
+        "local": "St. Anthony Greek Orthodox Church",
+        "seat": "Vineland",
+        "country": "US",
+        "address": [
+          "430 West Wheat Road",
+          "Vineland, NJ 08360-1911"
+        ],
+        "dedication": "St. Anthony",
+        "site": "https://www.stanthonyvinelandnj.com/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish",
+          "https://www.stanthonyvinelandnj.com/"
+        ],
+        "checked": "2026-12-13",
+        "phones": [
+          "856-696-0917"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://www.stanthonyvinelandnj.com/"
+        ],
+        "contact_checked": "2026-12-13",
+        "emails": [
+          "contactus@stanthonyvinelandnj.com"
+        ]
+      },
+      {
+        "id": "us-nj-goarch-westfield-holy-trinity-church",
+        "parent": "ep-new-jersey",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Greek Orthodox Church",
+        "seat": "Westfield",
+        "country": "US",
+        "address": [
+          "250 Gallows Hill Road",
+          "Westfield, NJ 07090-1109"
+        ],
+        "dedication": "Holy Trinity",
+        "site": "https://holytrinitywestfield.org/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish",
+          "https://holytrinitywestfield.org/"
+        ],
+        "checked": "2026-12-13",
+        "phones": [
+          "908-233-8533"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish"
+        ],
+        "contact_checked": "2026-12-13",
+        "emails": [
+          "htgoc@westfieldnj.com"
+        ]
+      },
+      {
+        "id": "us-nj-goarch-wyckoff-st-nicholas-church",
+        "parent": "ep-new-jersey",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "Saint Nicholas Greek Orthodox Church",
+        "seat": "Wyckoff",
+        "country": "US",
+        "address": [
+          "467 Grandview Avenue",
+          "Wyckoff, NJ 07481-2543"
+        ],
+        "dedication": "St. Nicholas",
+        "site": "https://www.stnicholasnj.org/",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://nj.goarch.org/parish",
+          "https://www.stnicholasnj.org/"
+        ],
+        "checked": "2026-12-13",
+        "phones": [
+          "201-652-4774"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=38&metropolis=221",
+          "https://www.stnicholasnj.org/"
+        ],
+        "contact_checked": "2026-12-13",
+        "emails": [
+          "office@stnicholasnj.org"
+        ]
+      }
+    ]
+  }
+}
