@@ -29,6 +29,7 @@ import directory_moldova
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "directory.v1.json"
+OFFICE_CONTACTS = Path(__file__).with_name("directory_rows") / "_office_contacts.json"
 
 # The day the spine was read. Every row below was confirmed on it.
 READ = "2026-09-13"
@@ -831,14 +832,28 @@ def build(branch_payloads=None):
             raise SystemExit("%s is administered by no Church: %s"
                              % (r["id"], r["admin"]))
         rows.append(r)
+    offices = json.loads(OFFICE_CONTACTS.read_text(encoding="utf-8"))
+    unmatched = set(offices)
     seen_ids = set()
     for r in rows:
+        office = offices.get(r["id"])
+        if office:
+            if r["kind"] not in {"church", "autonomous", "diocese"}:
+                raise SystemExit("%s is not a church office" % r["id"])
+            unmatched.remove(r["id"])
+            r.update({k: v for k, v in office.items() if k != "address_source"})
         if r["id"] in seen_ids:
             raise SystemExit("duplicate id: " + r["id"])
         seen_ids.add(r["id"])
         if r["country"] not in COUNTRIES:
             raise SystemExit("no country name for " + r["country"])
         r["sources"] = sources_of(r)
+        if office and "address_source" in office:
+            address_source = office["address_source"]
+            if address_source not in r["sources"] and len(r["sources"]) < 3:
+                r["sources"].append(address_source)
+            elif address_source not in r["sources"] + r.get("contact_sources", []):
+                raise SystemExit("%s: cannot cite its office address" % r["id"])
         r.pop("source", None)
         if not r["sources"]:
             raise SystemExit("%s: cites nothing" % r["id"])
@@ -983,6 +998,8 @@ def build(branch_payloads=None):
             raise SystemExit("%s: site_of names nobody: %s"
                              % (r["id"], r["site_of"]))
         r.pop("mine", None)
+    if unmatched:
+        raise SystemExit("contacts for unknown church offices: " + ", ".join(sorted(unmatched)))
     branch_payloads = branch_payloads or directory_branches.build()
     ranks = {r["rank"] for r in rows if r.get("rank")}
     for payload in branch_payloads.values():
