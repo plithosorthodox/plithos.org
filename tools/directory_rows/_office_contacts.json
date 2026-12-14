@@ -6,7 +6,15 @@
     "contact_sources": [
       "https://www.acrod.org/about/administration/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "On September 19, 1938, the Diocese was canonized by Patriarch Benjamin I"
+    ],
+    "sources": [
+      "https://www.acrod.org/about/contact/",
+      "https://ec-patr.org/entities/orthodoksoi-karpathorosoi-stis-ipa/",
+      "https://www.acrod.org/about/history/"
+    ]
   },
   "al-apollonia-fier": {
     "emails": [
@@ -107,7 +115,15 @@
     "contact_sources": [
       "https://albaniandiocese-ep.org/contact/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "Our Albanian Diocese was established in 1950 by Bishop +MARK of Lefkis"
+    ],
+    "sources": [
+      "https://albaniandiocese-ep.org/",
+      "https://ec-patr.org/entities/albanian-orthodox-diocese-in-america/",
+      "https://albaniandiocese-ep.org/who-we-are/history/"
+    ]
   },
   "alexandria": {
     "emails": [
@@ -376,6 +392,29 @@
       "https://mail.antiochpatriarchate.org/en/category/127/"
     ],
     "contact_checked": "2026-12-13"
+  },
+  "athos": {
+    "emails": [
+      "athos.kinotis@gmail.com"
+    ],
+    "phones": [
+      "+30 23770 23886",
+      "+30 23770 23224"
+    ],
+    "contact_sources": [
+      "https://ec-patr.org/entities/monastiki-politeia-agioy-oroys/"
+    ],
+    "contact_checked": "2026-12-14",
+    "address": [
+      "Καρυαί Αγίου Όρους",
+      "63086"
+    ],
+    "address_source": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/notice/attachment/26PROC020278561#page=4",
+    "sources": [
+      "https://ec-patr.org/en/entities/monastic-community-of-the-holy-mountain/",
+      "https://ec-patr.org/entities/monastiki-politeia-agioy-oroys/",
+      "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/notice/attachment/26PROC020278561#page=4"
+    ]
   },
   "ax-accra": {
     "emails": [
@@ -1026,7 +1065,10 @@
     "contact_sources": [
       "https://churchofcyprus.org.cy/stoicheia-epikoinonias"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "iakyprou@cy.net"
+    ]
   },
   "cy-arsinoe": {
     "phones": [
@@ -1035,7 +1077,10 @@
     "contact_sources": [
       "https://churchofcyprus.org.cy/stixia-eparsinois"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "keneikon.i.m.chrysor@hotmail.com"
+    ]
   },
   "cy-constantia": {
     "emails": [
@@ -1056,7 +1101,10 @@
     "contact_sources": [
       "https://churchofcyprus.org.cy/stixia-epkarpasias"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "karpasiasch@iak.org.cy"
+    ]
   },
   "cy-kition": {
     "emails": [
@@ -1075,9 +1123,13 @@
       "22390000"
     ],
     "contact_sources": [
-      "https://churchofcyprus.org.cy/stixia_imkukkou"
+      "https://churchofcyprus.org.cy/stixia_imkukkou",
+      "https://imtrimythountos.org.cy/wp-content/uploads/2025/11/hmerologio2026.pdf#page=73"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "gramateiakykkos@gmail.com"
+    ]
   },
   "cy-kyrenia": {
     "emails": [
@@ -1133,9 +1185,13 @@
       "22465465"
     ],
     "contact_sources": [
-      "https://churchofcyprus.org.cy/stixia_imtamasou"
+      "https://churchofcyprus.org.cy/stixia_imtamasou",
+      "https://churchofcyprus.org.cy/documents/m.tam.pdf#page=2"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "grammateia@imtamasou.org.cy"
+    ]
   },
   "cy-trimythous": {
     "emails": [
@@ -1157,7 +1213,16 @@
     "contact_sources": [
       "https://churchofcyprus.org.cy/stoicheia-epikoinonias"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "Τὸ ἔτος 45 μ.Χ. οἱ Ἀπόστολοι Παῦλος, Βαρνάβας καὶ Μάρκος ἀποβιβάζονται στὴν Σαλαμίνα",
+      "τιμήθηκε μὲ τὸ αὐτοκέφαλο […] (Ἔφεσος 431 καὶ Κωνσταντινούπολη 692)"
+    ],
+    "sources": [
+      "https://churchofcyprus.org.cy/stoicheia-epikoinonias",
+      "https://churchofcyprus.org.cy/diikitiki_diathrosi",
+      "https://churchofcyprus.org.cy/41191"
+    ]
   },
   "czech-slovakia": {
     "emails": [
@@ -1256,7 +1321,15 @@
     "contact_sources": [
       "https://ekklisiakritis.com/epikoinonia/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "imarkal1@otenet.gr"
+    ],
+    "address": [
+      "Πολιτιστικό Πολύκεντρο",
+      "Τ.Κ. 703 00 (Αρκαλοχώρι)"
+    ],
+    "address_source": "https://ekklisiakritis.com/epikoinonia/"
   },
   "ep-atlanta": {
     "phones": [
@@ -1346,6 +1419,21 @@
     "contact_checked": "2026-12-13",
     "site": "https://ortodoxia.com.ar/"
   },
+  "ep-bursa": {
+    "emails": [
+      "Joachim.of.Bursa@gmail.com"
+    ],
+    "contact_sources": [
+      "https://churchofcyprus.org.cy/wp-content/uploads/2025/07/%CE%94%CE%99%CE%9F%CE%99%CE%9A%CE%97%CE%A4%CE%99%CE%9A%CE%9F-%CE%95%CE%9A%CE%9A%CE%9B%CE%97%CE%A3%CE%99%CE%91%CE%A3-%CE%9A%CE%A5%CE%A0%CE%A1%CE%9F%CE%A5-2025.pdf#page=124"
+    ],
+    "contact_checked": "2026-12-14",
+    "address": [
+      "İstanbul Rum Patrikliği",
+      "Dr. Sadik Ahmet Cad. No. 19",
+      "34 083 Fener-Fatih, İstanbul, Türkiye"
+    ],
+    "address_source": "https://churchofcyprus.org.cy/wp-content/uploads/2025/07/%CE%94%CE%99%CE%9F%CE%99%CE%9A%CE%97%CE%A4%CE%99%CE%9A%CE%9F-%CE%95%CE%9A%CE%9A%CE%9B%CE%97%CE%A3%CE%99%CE%91%CE%A3-%CE%9A%CE%A5%CE%A0%CE%A1%CE%9F%CE%A5-2025.pdf#page=124"
+  },
   "ep-canada": {
     "emails": [
       "office@goarchdiocese.ca"
@@ -1381,7 +1469,12 @@
     "contact_sources": [
       "https://chicago.goarch.org/contact-us/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "address": [
+      "555 E. Butterfield Road, Suite 201",
+      "Lombard, Illinois, 60148"
+    ],
+    "address_source": "https://chicago.goarch.org/contact-us/"
   },
   "ep-chios": {
     "emails": [
@@ -1587,7 +1680,15 @@
     "contact_sources": [
       "https://ekklisiakritis.com/epikoinonia/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "info@imga.gr"
+    ],
+    "address": [
+      "Αγ. Νεκταρίου 2",
+      "704 00 Μοίρες Κρήτης"
+    ],
+    "address_source": "https://ekklisiakritis.com/epikoinonia/"
   },
   "ep-goumenissa": {
     "emails": [
@@ -1613,16 +1714,26 @@
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/grebenon"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "site": "https://imgre.gr/"
   },
   "ep-hierapytne": {
     "phones": [
       "+30 28420 22400"
     ],
     "contact_sources": [
-      "https://ekklisiakritis.com/epikoinonia/"
+      "https://ekklisiakritis.com/epikoinonia/",
+      "https://www.imis.gr/el/%CE%B5%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%AF%CE%B1-58"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "imis@imis.gr"
+    ],
+    "address": [
+      "Φιλοθέου Α΄ 8",
+      "72200 Ιεράπετρα"
+    ],
+    "address_source": "https://ekklisiakritis.com/epikoinonia/"
   },
   "ep-hierissos": {
     "emails": [
@@ -1679,7 +1790,8 @@
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/ioanninon"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "site": "https://imioanninon.gr/"
   },
   "ep-ireland": {
     "emails": [
@@ -1713,7 +1825,12 @@
     "contact_sources": [
       "https://ec-patr.org/entities/iera-mitropoli-karpathoy-kasoy/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "address": [
+      "Ἀπέρειον Καρπάθου",
+      "Τ.Κ. 857 00"
+    ],
+    "address_source": "https://ec-patr.org/entities/iera-mitropoli-karpathoy-kasoy/"
   },
   "ep-kassandreia": {
     "emails": [
@@ -1746,9 +1863,13 @@
       "+30 28220 22018"
     ],
     "contact_sources": [
-      "https://ekklisiakritis.com/epikoinonia/"
+      "https://ekklisiakritis.com/epikoinonia/",
+      "https://imks.gr/contact/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "info@imks.gr"
+    ]
   },
   "ep-kitros": {
     "emails": [
@@ -1796,7 +1917,22 @@
     "contact_sources": [
       "https://ec-patr.org/entities/iera-mitropoli-kooy-nisyroy/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "address": [
+      "ΠΛΑΤΕΙΑ ΜΗΤΡΟΠΟΛΕΩΣ",
+      "853 00 ΚΩΣ-ΔΩΔΕΚΑΝΗΣΟΣ"
+    ],
+    "address_source": "https://imkn.gr/",
+    "site": "https://imkn.gr/",
+    "founded": [
+      "μὲ ἡμερομηνία 11 Ἀπριλίου 1838, προάγει τὴν μέχρι τότε Ἀρχιεπισκοπὴ Κῶ σὲ Μητρόπολη",
+      "Τὸ 2004 ὑπήχθη στὴν Ἱερὰ Μητρόπολη Κώου ἡ νῆσος Νίσυρος."
+    ],
+    "sources": [
+      "https://ec-patr.org/entities/iera-mitropoli-kooy-nisyroy/",
+      "https://imkn.gr/",
+      "https://imkn.gr/%CE%B5%CE%BA%CE%BA%CE%BB%CE%B7%CF%83%CE%B9%CE%B1%CF%83%CF%84%CE%B9%CE%BA%CE%AE-%CE%B9%CF%83%CF%84%CE%BF%CF%81%CE%AF%CE%B1"
+    ]
   },
   "ep-kydonia": {
     "emails": [
@@ -1831,17 +1967,34 @@
     "contact_sources": [
       "https://ekklisiakritis.com/epikoinonia/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "imlssspili@yahoo.gr"
+    ],
+    "address": [
+      "Σπήλι Ρεθύμνης",
+      "Τ.Κ. 740 53"
+    ],
+    "address_source": "https://ekklisiakritis.com/epikoinonia/"
   },
   "ep-lemnos": {
     "phones": [
-      "22540-24630",
-      "22540-22474"
+      "+302254024042"
     ],
     "contact_sources": [
-      "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/lemnou-kai-agiou-eustratiou"
+      "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/lemnou-kai-agiou-eustratiou",
+      "https://imlimnou.gr/index.php/2022-06-26-16-43-10/2022-07-23-16-42-19"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "imlimnou@gmail.com"
+    ],
+    "address": [
+      "Μητροπόλεως 7",
+      "Μύρινα Λήμνου 814 00"
+    ],
+    "address_source": "https://imlimnou.gr/index.php/2022-06-26-16-43-10/2022-07-23-16-42-19",
+    "site": "https://imlimnou.gr/"
   },
   "ep-leros": {
     "emails": [
@@ -1856,7 +2009,16 @@
     "contact_sources": [
       "https://ec-patr.org/entities/iera-mitropoli-leroy-kalymnoy-astypalaias/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "address": [
+      "ΛΕΡΟΣ 854 00"
+    ],
+    "address_source": "https://im-leka.gr/wp-content/uploads/2018/08/imerologio_2024-c80.pdf#page=13",
+    "sources": [
+      "https://im-leka.gr/mitropoli-lerou-kalymnou-astypalaias/istorika-stoixeia-kai-mnimeia-ton-trion-nision/",
+      "https://ec-patr.org/entities/iera-mitropoli-leroy-kalymnoy-astypalaias/",
+      "https://im-leka.gr/wp-content/uploads/2018/08/imerologio_2024-c80.pdf#page=13"
+    ]
   },
   "ep-lithuania": {
     "emails": [
@@ -1934,9 +2096,14 @@
       "agia.anastasia@gmail.com"
     ],
     "contact_sources": [
-      "https://ec-patr.org/en/entities/sacred-royal-patriarchal-and-stavropegic-monastery-of-saint-anastasia-pharmakolytria-in-chakidiki/"
+      "https://ec-patr.org/en/entities/sacred-royal-patriarchal-and-stavropegic-monastery-of-saint-anastasia-pharmakolytria-in-chakidiki/",
+      "https://ec-patr.org/entities/iera-vasiliki-patriarxiki-stayropigiaki-moni-agias-anastasias/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "phones": [
+      "+302396022440",
+      "+302396022663"
+    ]
   },
   "ep-mon-essex": {
     "emails": [
@@ -2020,7 +2187,16 @@
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/neas-krenes-kai-kalamarias"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "site": "https://imkal.gr/",
+    "founded": [
+      "Η Ιερά Μητρόπολις Νέας Κρήνης και Καλαμαριάς ιδρύθηκε το 1974 […] με το Νομοθετικό Διάταγμα υπ’ αριθμόν 411."
+    ],
+    "sources": [
+      "https://ec-patr.org/en/entities/holy-metropolis-of-nea-krini-and-kalamaria/",
+      "http://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/neas-krenes-kai-kalamarias",
+      "https://imkal.gr/istoriko/"
+    ]
   },
   "ep-neapolis-stavroupolis": {
     "emails": [
@@ -2039,9 +2215,14 @@
       "(908) 301-0500"
     ],
     "contact_sources": [
-      "https://www.goarch.org/metropolises"
+      "https://www.goarch.org/metropolises",
+      "https://stnicholasmd.org/download/newsletter/KOINONIA/03-KOINONIA_2026.pdf#page=27",
+      "https://newjersey.churchmusic.goarch.org/contact_us/advisors.html"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "metropolis@nj.goarch.org"
+    ]
   },
   "ep-new-zealand": {
     "emails": [
@@ -2095,18 +2276,37 @@
       "+30 22470 20800"
     ],
     "contact_sources": [
-      "https://ec-patr.org/entities/patriarxiki-eksarxia-patmoy/"
+      "https://ec-patr.org/entities/patriarxiki-eksarxia-patmoy/",
+      "https://patmosmonastery.gr/index.php/2015-05-19-15-05-53/dioikisi"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "grammateia@patmosmonastery.gr"
+    ],
+    "site": "https://patmosmonastery.gr/index.php/contact",
+    "sources": [
+      "https://ec-patr.org/en/entities/patriarchal-exarchate-of-patmos/",
+      "https://ec-patr.org/entities/patriarxiki-eksarxia-patmoy/",
+      "https://patmosmonastery.gr/index.php/contact"
+    ]
   },
   "ep-petra": {
     "phones": [
       "+30 28410 31345"
     ],
     "contact_sources": [
-      "https://ekklisiakritis.com/epikoinonia/"
+      "https://ekklisiakritis.com/epikoinonia/",
+      "https://www.impeh.gr/dioikitiki-diakonia/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "info@impeh.gr"
+    ],
+    "address": [
+      "Νεάπολη Λασιθίου",
+      "Τ.Κ. 724 00"
+    ],
+    "address_source": "https://ekklisiakritis.com/epikoinonia/"
   },
   "ep-philippoi": {
     "emails": [
@@ -2135,7 +2335,8 @@
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/phlorines-prespon-kai-eordaias"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "site": "https://imflorinas.gr/"
   },
   "ep-pisidia": {
     "emails": [
@@ -2197,7 +2398,13 @@
     "contact_sources": [
       "https://ekklisiakritis.com/epikoinonia/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "address": [
+      "Π. Μανουσάκη 3, Τ.Θ. 64",
+      "741 31 Ρέθυμνο"
+    ],
+    "address_source": "https://ekklisiakritis.com/epikoinonia/",
+    "site": "https://imra.gr/"
   },
   "ep-rhodes": {
     "phones": [
@@ -2205,9 +2412,18 @@
       "+30 22410 44559"
     ],
     "contact_sources": [
-      "https://www.imr.gr/article/603/prokhryxeis"
+      "https://www.imr.gr/article/603/prokhryxeis",
+      "https://www.imr.gr/article/532/contact"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "imrodou@gmail.com"
+    ],
+    "address": [
+      "Πλατεία Ελευθερίας",
+      "851 31 Ρόδος"
+    ],
+    "address_source": "https://www.imr.gr/article/532/contact"
   },
   "ep-samos": {
     "emails": [
@@ -2241,9 +2457,18 @@
       "metropolisofsilivria@gmail.com"
     ],
     "contact_sources": [
-      "https://ec-patr.org/entities/iera-mitropolis-siluvrias/"
+      "https://ec-patr.org/entities/iera-mitropolis-siluvrias/",
+      "https://churchofcyprus.org.cy/wp-content/uploads/2025/07/%CE%94%CE%99%CE%9F%CE%99%CE%9A%CE%97%CE%A4%CE%99%CE%9A%CE%9F-%CE%95%CE%9A%CE%9A%CE%9B%CE%97%CE%A3%CE%99%CE%91%CE%A3-%CE%9A%CE%A5%CE%A0%CE%A1%CE%9F%CE%A5-2025.pdf#page=124"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "phones": [
+      "+90.539.257.42.77"
+    ],
+    "address": [
+      "Fatih Mah. Ramazan Sezginer Sok. No. 5",
+      "34570 Silivri, İstanbul, Türkiye"
+    ],
+    "address_source": "https://churchofcyprus.org.cy/wp-content/uploads/2025/07/%CE%94%CE%99%CE%9F%CE%99%CE%9A%CE%97%CE%A4%CE%99%CE%9A%CE%9F-%CE%95%CE%9A%CE%9A%CE%9B%CE%97%CE%A3%CE%99%CE%91%CE%A3-%CE%9A%CE%A5%CE%A0%CE%A1%CE%9F%CE%A5-2025.pdf#page=124"
   },
   "ep-serres": {
     "emails": [
@@ -2313,7 +2538,8 @@
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/sisaniou-kai-siatistes"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "site": "https://www.imsiatistis.gr/"
   },
   "ep-smyrna": {
     "emails": [
@@ -2334,13 +2560,20 @@
       "metropoliespo@yahoo.es"
     ],
     "phones": [
-      "(0034) 91 3454085",
+      "(+34) 913454085",
       "(0034) 91 3503705"
     ],
     "contact_sources": [
-      "https://ec-patr.org/en/entities/holy-metropolis-of-spain-and-portugal/"
+      "https://ec-patr.org/en/entities/holy-metropolis-of-spain-and-portugal/",
+      "https://www.metropoliespo.com/p/contacto_15.html"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "site": "https://www.metropoliespo.com/",
+    "sources": [
+      "https://ec-patr.org/en/entities/holy-metropolis-of-spain-and-portugal/",
+      "https://ec-patr.org/entities/iera-mitropoli-ispanias/",
+      "https://www.metropoliespo.com/p/contacto_15.html"
+    ]
   },
   "ep-sweden": {
     "emails": [
@@ -2391,7 +2624,11 @@
     "contact_sources": [
       "https://ec-patr.org/entities/iera-mitropoli-symis/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "address": [
+      "Σύμη, Τ.Κ. 856 00"
+    ],
+    "address_source": "https://ec-patr.org/entities/iera-mitropoli-symis/"
   },
   "ep-thessaloniki": {
     "emails": [
@@ -2420,6 +2657,9 @@
       "https://www.thyateira.org.uk/contact/"
     ],
     "contact_checked": "2026-12-13"
+  },
+  "ep-ukrainian-western-europe": {
+    "founded": "Unsere Diözese wurde im Mai 1945, unmittelbar nach dem Ende des zweiten Weltkrieges, durch Exilanten aus der Ukraine, Flüchtlingen und Zwangsarbeitern gegründet"
   },
   "ep-vryoula": {
     "emails": [
@@ -2496,6 +2736,18 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "fi-kuopio": {
+    "emails": [
+      "kuopionjakarjalan.hiippakunta@ort.fi"
+    ],
+    "phones": [
+      "+358 206 100 230"
+    ],
+    "contact_sources": [
+      "https://ort.fi/kuopionjakarjalanhiippakunta/hiippakunnan-kanttorit/"
+    ],
+    "contact_checked": "2026-12-14"
+  },
   "fi-oulu": {
     "emails": [
       "oulun.hiippakunta@ort.fi"
@@ -2530,7 +2782,13 @@
     "contact_sources": [
       "https://www.chicagodiocese.org/files/condolences-for-Archbishop-Peter/Letter-of-Bishop-Saba.pdf#page=1"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "site": "https://gaocna.org/",
+    "sources": [
+      "https://patriarchate.ge/sinodi/members/all",
+      "https://patriarchate.ge/",
+      "https://gaocna.org/"
+    ]
   },
   "ge-poti": {
     "phones": [
@@ -2564,9 +2822,13 @@
       "(212) 570-3500"
     ],
     "contact_sources": [
-      "https://www.goarch.org/-/general-contact-information"
+      "https://www.goarch.org/-/general-contact-information",
+      "https://chicago.goarch.org/wp-content/uploads/2026/01/2025-CLA-Program-Book.pdf#page=3"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "archbishopoffice@goarch.org"
+    ]
   },
   "gr-aitolia": {
     "emails": [
@@ -2590,7 +2852,13 @@
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/iera-metropole-argolidos"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "site": "https://www.imargolidos.gr/",
+    "sources": [
+      "http://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/iera-metropole-argolidos",
+      "http://www.ecclesiagreece.gr/ecclesiajoomla/index.php/en/dioceses/holy-metropolis-of-argolis",
+      "https://www.imargolidos.gr/"
+    ]
   },
   "gr-arta": {
     "emails": [
@@ -2698,7 +2966,13 @@
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/eleias-kai-olenes"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "site": "https://www.imilias.gr/",
+    "sources": [
+      "http://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/eleias-kai-olenes",
+      "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/iera-synodos/ierarchia",
+      "https://www.imilias.gr/"
+    ]
   },
   "gr-ilion": {
     "emails": [
@@ -2723,7 +2997,15 @@
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/kaisarianes-byronos-kai-ymettou"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "411/1974 […] ιδρύθησαν […] Ιερά Μητρόπολις Καισαριανής, Βύρωνος και Υμηττού"
+    ],
+    "sources": [
+      "http://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/kaisarianes-byronos-kai-ymettou",
+      "https://imkby.gr/",
+      "https://www.ecclesiagreece.gr/greek/press/ekklisia/material/1974_06_11_12.pdf#page=5"
+    ]
   },
   "gr-kalavryta": {
     "emails": [
@@ -2803,9 +3085,13 @@
       "210-8084884"
     ],
     "contact_sources": [
-      "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/kephisias-amarousiou-oropou-kai-marathonos"
+      "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/kephisias-amarousiou-oropou-kai-marathonos",
+      "https://apostoliki-diakonia.gr/links/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "imk@imkifissias.gr"
+    ]
   },
   "gr-korinthos": {
     "emails": [
@@ -2898,7 +3184,15 @@
     "contact_sources": [
       "https://www.immesa.gr/contact/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "411/1974 […] ιδρύθησαν […] Ιερά Μητρόπολις Μεγάρων και Σαλαμίνος"
+    ],
+    "sources": [
+      "http://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/megaron-kai-salaminos",
+      "https://www.immesa.gr/",
+      "https://www.ecclesiagreece.gr/greek/press/ekklisia/material/1974_06_11_12.pdf#page=5"
+    ]
   },
   "gr-mesogaia": {
     "emails": [
@@ -3052,7 +3346,15 @@
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/peristeriou"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "411/1974 […] ιδρύθησαν […] Ιερά Μητρόπολις Περιστερίου"
+    ],
+    "sources": [
+      "http://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/peristeriou",
+      "https://imperisteriou.gr/",
+      "https://www.ecclesiagreece.gr/greek/press/ekklisia/material/1974_06_11_12.pdf#page=5"
+    ]
   },
   "gr-phokis": {
     "emails": [
@@ -3081,7 +3383,17 @@
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/stagon-kai-meteoron"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "site": "https://www.imstagon.gr/",
+    "founded": [
+      "Στά 1991 δημιουργήθηκε ἡ προσωρινή προσωποπαγής μητρόπολις Σταγῶν καί Μετεώρων",
+      "Ἡ μονιμοποίηση τῆς μητροπόλεως ἐγκρίθηκε τό ἔτος 2016 μέ Προεδρικό Διάταγμα."
+    ],
+    "sources": [
+      "http://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/stagon-kai-meteoron",
+      "http://www.ecclesiagreece.gr/ecclesiajoomla/index.php/en/dioceses/holy-metropolis-of-stagoi-and-meteora",
+      "https://www.imstagon.gr/mitropoli-m/istoriko"
+    ]
   },
   "gr-syros": {
     "emails": [
@@ -3106,7 +3418,16 @@
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/thebon-lebadeias-kai-aulidos"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "site": "https://www.imtl.gr/",
+    "founded": [
+      "Το 1922 προήχθη σε Μητρόπολη Θηβών και Λεβαδείας."
+    ],
+    "sources": [
+      "http://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/thebon-lebadeias-kai-aulidos",
+      "http://www.ecclesiagreece.gr/ecclesiajoomla/index.php/en/dioceses/holy-metropolis-of-thevai-and-levadeia",
+      "https://www.imtl.gr/?page_id=8"
+    ]
   },
   "gr-thera": {
     "emails": [
@@ -3199,7 +3520,15 @@
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/en/holy-synod/synodical-committees/main-synodical-committees/chief-secretariat"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "Ὁ Συνοδικός Τόμος τῆς ἐν Κωνσταντινουπόλει Ἁγίας καί Ἱερᾶς Συνόδου τῆς συγκροτηθείσης ἐν ἔτει 1850, ὅτε ἀνεκηρύχθη Αὐτοκέφαλος ἡ Ἐκκλησία τῆς Ἑλλάδος."
+    ],
+    "sources": [
+      "https://ecclesiagreece.gr/",
+      "https://www.oca.org/directories/world-churches",
+      "https://www.ecclesiagreece.gr/greek/holysynod/eisigiseis/arch_noe_o1.pdf#page=1"
+    ]
   },
   "japan": {
     "phones": [
@@ -3398,6 +3727,19 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "lv-daugavpils": {
+    "emails": [
+      "kanceleja@eparhija.lv",
+      "sekretars@eparhija.lv"
+    ],
+    "phones": [
+      "+371 20211082"
+    ],
+    "contact_sources": [
+      "https://eparhija.lv/kontakty/"
+    ],
+    "contact_checked": "2026-12-14"
+  },
   "macedonia": {
     "phones": [
       "02 32 30 697"
@@ -3452,6 +3794,14 @@
       "https://mitropoliabasarabiei.md/protopopiate/"
     ],
     "contact_checked": "2026-12-13"
+  },
+  "md-basarabia-sud-cimislia-deanery": {
+    "seat": "Cimișlia",
+    "sources": [
+      "https://www.episcopiabasarabieidesud.md/",
+      "https://www.episcopiabasarabieidesud.md/manastiri/3/protopopiatul_cimișlia",
+      "https://episcopiabasarabieidesud.md/articol/96"
+    ]
   },
   "md-basarabia-ungheni-deanery": {
     "phones": [
@@ -3924,7 +4274,17 @@
       "http://www.mpc.org.mk/tetovsko-gostivarska-aktuelno.asp",
       "http://www.mpc.org.mk/MPC/eparhii.asp",
       "https://portal.mdt.gov.mk/post-body-files/direktorat-za-diplomatski-protokol-file-jx4h.pdf#page=31"
-    ]
+    ],
+    "emails": [
+      "marjan.madevski@gmail.com"
+    ],
+    "phones": [
+      "+38978448875"
+    ],
+    "contact_sources": [
+      "https://tge.mk/"
+    ],
+    "contact_checked": "2026-12-14"
   },
   "moldova": {
     "phones": [
@@ -3937,6 +4297,15 @@
     "contact_checked": "2026-12-13",
     "emails": [
       "cheibas.vadim@gmail.com"
+    ],
+    "founded": [
+      "21 decembrie 1992",
+      "iar eparhia de acum încolo să se numească MITROPOLIA CHIȘINĂULUI ȘI A MOLDOVEI"
+    ],
+    "sources": [
+      "https://mitropolia.md/contacte/",
+      "https://mospat.ru/en/documents/92098-xii-the-self-governing-churches/",
+      "https://mitropolia.md/wp-content/uploads/2012/02/sbornik_b5_finalaaaaa.pdf#page=93"
     ]
   },
   "mp-parishes-usa": {
@@ -4040,7 +4409,15 @@
       "https://ocamexico.org/contact.html",
       "https://www.oca.org/dioceses/diocese-of-mexico"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "in 1972, at which time the Mexican Exarchate was established"
+    ],
+    "sources": [
+      "https://www.oca.org/dioceses",
+      "https://ocamexico.org/",
+      "https://www.oca.org/news/archived/metropolitan-herman-begins-first-primatial-visit-to-mexican-exarchate"
+    ]
   },
   "oca-midwest": {
     "emails": [
@@ -4573,6 +4950,11 @@
     ],
     "address_source": "https://www.pomisna.info/wp-content/uploads/2024/12/kalendar_2025_final-1.pdf#page=145"
   },
+  "ocu-uzhhorod-khust": {
+    "founded": [
+      "утвореної згідно з Розпорядженням №74 від 13 листопада 2025 р."
+    ]
+  },
   "ocu-vinnytsia": {
     "emails": [
       "vinuapts@gmail.com"
@@ -4786,6 +5168,15 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "pl-rio-recife": {
+    "phones": [
+      "+55 21 2523 1111"
+    ],
+    "contact_sources": [
+      "https://www.orthodox.pl/administracja/diecezje/koscielne-jednostki-zagraniczne/"
+    ],
+    "contact_checked": "2026-12-14"
+  },
   "pl-warsaw-bielsk": {
     "phones": [
       "22 619-08-86"
@@ -4882,7 +5273,16 @@
     "contact_sources": [
       "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-basarabiei-autonoma-si-de-stil-vechi-si-exarhat-al-plaiurilor/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "Episcopia de Bălţi (fostă a Hotinului) a fost înfiinţată",
+      "la data de 8 martie 1923"
+    ],
+    "sources": [
+      "https://patriarhia.ro/en/organization-of-the-romanian-orthodox-church/metropolises/autonomous-of-old-calendar-metropolis-of-bessarabia-and-exarchate-of-lands/",
+      "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-basarabiei-autonoma-si-de-stil-vechi-si-exarhat-al-plaiurilor/",
+      "https://episcopia.md/ro/node/712"
+    ]
   },
   "ro-bessarabia": {
     "emails": [
@@ -4895,7 +5295,10 @@
     "contact_sources": [
       "https://mitropoliabasarabiei.md/contact/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "La 14 septembrie 1992, Adunarea Eparhială constituită la Chişinău a hotărât reactivarea Mitropoliei Basarabiei, care a existat din 1925"
+    ]
   },
   "ro-bucharest": {
     "emails": [
@@ -4958,6 +5361,16 @@
     "contact_checked": "2026-12-13",
     "emails": [
       "secretar.mitropoliabasarabiei@gmail.com"
+    ],
+    "founded": [
+      "In noiembrie 2004",
+      "a incheiat procesul de reactivare a vechilor sale eparhii sufragane",
+      "Arhiepiscopia Chisinaului"
+    ],
+    "sources": [
+      "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/eparhii/",
+      "https://mitropoliabasarabiei.md/",
+      "https://arhiva.basilica.ro/reactivarea-episcopiilor-mitropoliei-basarabiei-un-act-juridic-si-o-reparatie-morala/"
     ]
   },
   "ro-cluj": {
@@ -5370,7 +5783,16 @@
     "contact_sources": [
       "https://www.synod.com/synod/eng2026/endir.html"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "on November 19, 1920",
+      "This date is considered to be the day of the establishment of the Russian Orthodox Church Outside of Russia."
+    ],
+    "sources": [
+      "https://www.synod.com/synod/indexeng.htm",
+      "https://mospat.ru/en/documents/92098-xii-the-self-governing-churches/",
+      "https://www.synod.com/synod/eng2020/20201215_enrem.html"
+    ]
   },
   "romania": {
     "emails": [
@@ -5394,7 +5816,15 @@
     "contact_sources": [
       "https://www.mitropolia.us/pdf/2025.05.15-almanah.pdf#page=52"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "28-30 octombrie 2016 - ridicarea la rangul de Mitropolie a Arhiepiscopiei Ortodoxe Române a celor două Americi"
+    ],
+    "sources": [
+      "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/",
+      "https://www.mitropolia.us/index.php/en/",
+      "https://arhiva.patriarhia.ro/biografia-142.html"
+    ]
   },
   "ru-abakan": {
     "emails": [
@@ -6052,9 +6482,14 @@
       "+371 20211082"
     ],
     "contact_sources": [
-      "https://patriarchia.ru/org/421"
+      "https://patriarchia.ru/org/421",
+      "https://eparhija.lv/kontakty/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-14",
+    "emails": [
+      "kanceleja@eparhija.lv",
+      "sekretars@eparhija.lv"
+    ]
   },
   "ru-district-central-asia": {
     "site": "https://okrug.uz/"
@@ -9539,7 +9974,15 @@
     "contact_sources": [
       "https://www.pomisna.info/uk/kontakti/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "Історичний Об’єднавчий собор відбувся 15 грудня 2018 р. у Софійському соборі.",
+      "було одноголосно створено Православну Церкву України"
+    ],
+    "sources": [
+      "https://www.pomisna.info/",
+      "https://www.pomisna.info/uk/tserkva/istoriya/"
+    ]
   },
   "ukraine-uoc": {
     "emails": [
@@ -9650,6 +10093,16 @@
       "+380 56 745 33 73"
     ]
   },
+  "uoc-donetsk": {
+    "founded": [
+      "Образована в 1944 г."
+    ],
+    "sources": [
+      "https://church.ua/jeparxiji/",
+      "https://sinod.church.ua/2015/10/27/zhurnali-zasidannya-svyashhennogo-sinodu-ukrajinskoji-pravoslavnoji-cerkvi-vid-27-zhovtnya-2015-roku/",
+      "https://patriarchia.ru/db/text/73279"
+    ]
+  },
   "uoc-horlivka": {
     "emails": [
       "nikolosa77@gmail.com"
@@ -9657,7 +10110,15 @@
     "contact_sources": [
       "https://church.ua/jeparxiji/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "Горловская епархия образована 29 июля 1994 г. путем выделения из Донецкой епархии."
+    ],
+    "sources": [
+      "https://church.ua/jeparxiji/",
+      "https://sinod.church.ua/2018/05/25/zhurnali-zasidannya-svyashhennogo-sinodu-ukrajinskoji-pravoslavnoji-cerkvi-vid-25-travnya-2018-roku/",
+      "https://patriarchia.ru/ua/org/246"
+    ]
   },
   "uoc-ivano-frankivsk": {
     "emails": [
@@ -9695,6 +10156,14 @@
     "contact_checked": "2026-12-13",
     "emails": [
       "kp_eparhy@mail.ru"
+    ],
+    "founded": [
+      "в 1993 г. учреждена К.-П. и Г. е."
+    ],
+    "sources": [
+      "https://church.ua/jeparxiji/",
+      "https://sinod.church.ua/2014/01/15/zasidannya-18-kvitnya-2008-roku/",
+      "https://www.pravenc.ru/text/1470091.html?mode=edition&reader=1"
     ]
   },
   "uoc-kamianske": {
@@ -9760,7 +10229,16 @@
     "contact_sources": [
       "https://church.ua/jeparxiji/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "Засідання 29 липня 1994 року",
+      "Створити Хустську єпархію, виділивши іі зі складу Мукачівської єпархії."
+    ],
+    "sources": [
+      "https://church.ua/jeparxiji/",
+      "http://www.orthodoxkhust.org.ua/contacti/",
+      "https://sinod.church.ua/2014/01/02/zasidannya-29-lipnya-1994-roku/"
+    ]
   },
   "uoc-kirovohrad": {
     "emails": [
@@ -9788,7 +10266,15 @@
     "contact_sources": [
       "https://church.ua/jeparxiji/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "учреждена решением Свящ. Синода УПЦ от 22 июня 1993 г. с названием Глуховская и Конотопская, отделена от Сумской епархии"
+    ],
+    "sources": [
+      "https://church.ua/jeparxiji/",
+      "https://konotop.church.ua/kontakti/",
+      "https://www.pravenc.ru/text/1841978.html"
+    ]
   },
   "uoc-kremenchuk": {
     "emails": [
@@ -9813,7 +10299,15 @@
     "contact_sources": [
       "https://church.ua/jeparxiji/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "Учреждена 27 июля 1996 г."
+    ],
+    "sources": [
+      "https://church.ua/jeparxiji/",
+      "https://sinod.church.ua/2016/07/21/zhurnali-zasidannya-svyashhennogo-sinodu-ukrajinskoji-pravoslavnoji-cerkvi-vid-20-lipnya-2016-roku/",
+      "https://patriarchia.ru/org/109"
+    ]
   },
   "uoc-kyiv": {
     "emails": [
@@ -9898,7 +10392,15 @@
     "contact_sources": [
       "https://church.ua/jeparxiji/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "Образована решением Синода Украинской Православной Церкви от 14 декабря 2007 г. (журнал № 120) путем выделения из состава Херсонской епархии."
+    ],
+    "sources": [
+      "https://church.ua/jeparxiji/",
+      "https://sinod.church.ua/2016/10/18/zhurnali-zasidannya-svyashhennogo-sinodu-ukrajinskoji-pravoslavnoji-cerkvi-vid-18-zhovtnya-2016-roku/",
+      "https://patriarchia.ru/org/230"
+    ]
   },
   "uoc-odesa": {
     "emails": [
@@ -9937,7 +10439,15 @@
     "contact_sources": [
       "https://church.ua/jeparxiji/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "Образована решением Синода Украинской Православной Церкви от 22 июня 1993 г. путем выделения из состава Житомирской епархии."
+    ],
+    "sources": [
+      "https://church.ua/jeparxiji/",
+      "https://ovruch.church.ua/kontakti/",
+      "https://patriarchia.ru/org/114"
+    ]
   },
   "uoc-poltava": {
     "emails": [
@@ -10079,7 +10589,15 @@
     "contact_sources": [
       "https://ftp.uocofusa.org/contact"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "The Ukrainian Orthodox Church of the USA had its beginning in 1918"
+    ],
+    "sources": [
+      "https://uocofusa.org/",
+      "https://ec-patr.org/entities/orthodoksoi-oykranoi-stis-ipa/",
+      "https://www.uocofusa.org/history"
+    ]
   },
   "uoc-vinnytsia": {
     "emails": [
@@ -10105,7 +10623,15 @@
     "contact_sources": [
       "https://church.ua/jeparxiji/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "3 травня 1996 року Священний Синод Української Православної Церкви ухвалив розділити Волинську єпархію на дві самостійні: Луцьку і Володимир-Волинську (Журнал № 16)."
+    ],
+    "sources": [
+      "https://church.ua/jeparxiji/",
+      "https://sinod.church.ua/2014/01/15/zasidannya-31-travnya-2007-roku/",
+      "https://sinod.church.ua/2014/01/15/zasidannya-20-lipnya-2012-roku/"
+    ]
   },
   "uoc-volyn": {
     "emails": [
@@ -10118,7 +10644,15 @@
     "contact_sources": [
       "https://church.ua/jeparxiji/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "Епархия с названием «Волынская» была образована в пределах Волынской губернии в 1799 г."
+    ],
+    "sources": [
+      "https://church.ua/jeparxiji/",
+      "https://pravoslavna.volyn.ua/kontakty/",
+      "https://patriarchia.ru/ua/org/111"
+    ]
   },
   "uoc-voznesensk": {
     "emails": [
@@ -10142,7 +10676,15 @@
     "contact_sources": [
       "https://church.ua/jeparxiji/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "Учреждена решением Синода Украинской Православной Церкви в 1992 г. путем выделения из состава Днепропетровской епархии."
+    ],
+    "sources": [
+      "https://church.ua/jeparxiji/",
+      "https://sinod.church.ua/2018/04/26/zhurnali-zasidannya-svyashhennogo-sinodu-ukrajinskoji-pravoslavnoji-cerkvi-vid-14-bereznya-2018-roku/",
+      "https://patriarchia.ru/en/church/orgs/org-ru/org/104"
+    ]
   },
   "uoc-zhytomyr": {
     "phones": [
@@ -10168,6 +10710,14 @@
     "contact_sources": [
       "https://www.uocc.ca/contact/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "The first \"Sobor\" took place anyway on December 28, 1918"
+    ],
+    "sources": [
+      "https://www.uocc.ca/contact/",
+      "https://ec-patr.org/entities/ukrainian-orthodox-church-in-canada/",
+      "https://www.uocc.ca/about/history/"
+    ]
   }
 }
