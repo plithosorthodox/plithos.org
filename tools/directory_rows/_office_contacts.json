@@ -336,7 +336,12 @@
       "https://www.antiochpatriarchate.org/images/pages/dalil-2025-final-6762a4777cc942024-12-18-12-31-19.pdf#page=245",
       "https://mail.antiochpatriarchate.org/en/category/antiochian-vicariates-and-representatives-of-his-beatitude/108/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "seat": "Rio de Janeiro",
+    "sources": [
+      "https://www.antiochpatriarchate.org/en/category/108/",
+      "https://www.antiochpatriarchate.org/images/pages/dalil-2025-final-6762a4777cc942024-12-18-12-31-19.pdf#page=245"
+    ]
   },
   "an-santiago": {
     "phones": [
@@ -434,7 +439,12 @@
       "https://ec-patr.org/en/entities/monastic-community-of-the-holy-mountain/",
       "https://ec-patr.org/entities/monastiki-politeia-agioy-oroys/",
       "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/notice/attachment/26PROC020278561#page=4"
-    ]
+    ],
+    "founded": [
+      "Ἡ ἐπίσημος ὀργάνωσις τοῦ Μοναχικοῦ Βίου ἐν Ἁγίῳ Ὄρει ἄρχεται ἀπό τῆς ἐκδόσεως τοῦ Τυπικοῦ",
+      "Ἰωάννου Τσιμισκῆ τῷ 972 μ.Χ."
+    ],
+    "seat": "Karyes"
   },
   "ax-accra": {
     "emails": [
@@ -1329,7 +1339,13 @@
     "contact_sources": [
       "https://ec-patr.org/entities/iera-mitropoli-adrianoypoleos/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "address": [
+      "Barutluk Mah., Sv. Georgi Kilisesi, Sok. No. 5",
+      "Merkez, Edirne"
+    ],
+    "address_source": "https://ec-patr.org/entities/iera-mitropoli-adrianoypoleos/",
+    "seat": "Adrianople"
   },
   "ep-alexandroupolis": {
     "emails": [
@@ -1359,7 +1375,8 @@
       "Πολιτιστικό Πολύκεντρο",
       "Τ.Κ. 703 00 (Αρκαλοχώρι)"
     ],
-    "address_source": "https://ekklisiakritis.com/epikoinonia/"
+    "address_source": "https://ekklisiakritis.com/epikoinonia/",
+    "seat": "Arkalochori"
   },
   "ep-atlanta": {
     "phones": [
@@ -1465,7 +1482,8 @@
       "https://ortodoxia.com.ar/contacto/"
     ],
     "contact_checked": "2026-12-13",
-    "site": "https://ortodoxia.com.ar/"
+    "site": "https://ortodoxia.com.ar/",
+    "seat": "Buenos Aires"
   },
   "ep-bursa": {
     "emails": [
@@ -1630,10 +1648,11 @@
       "elevated the Dioceses to Metropolises"
     ],
     "sources": [
-      "https://ec-patr.org/en/eparchies-of-the-throne/eparchies-in-america/",
       "https://ec-patr.org/entities/iera-mitropoli-ntitroit/",
-      "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/charter-granted-by-ecumenical-patriarchate"
-    ]
+      "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/charter-granted-by-ecumenical-patriarchate",
+      "https://www.goarch.org/-/parish-highlight-annunciation-greek-orthodox-cathedral-is-detroit-mi"
+    ],
+    "seat": "Detroit"
   },
   "ep-didymoteichon": {
     "emails": [
@@ -1774,7 +1793,8 @@
       "Αγ. Νεκταρίου 2",
       "704 00 Μοίρες Κρήτης"
     ],
-    "address_source": "https://ekklisiakritis.com/epikoinonia/"
+    "address_source": "https://ekklisiakritis.com/epikoinonia/",
+    "seat": "Moires"
   },
   "ep-goumenissa": {
     "emails": [
@@ -1828,7 +1848,8 @@
       "Φιλοθέου Α΄ 8",
       "72200 Ιεράπετρα"
     ],
-    "address_source": "https://ekklisiakritis.com/epikoinonia/"
+    "address_source": "https://ekklisiakritis.com/epikoinonia/",
+    "seat": "Ierapetra"
   },
   "ep-hierissos": {
     "emails": [
@@ -1896,7 +1917,14 @@
       "https://orthodoxireland.ie/contact/"
     ],
     "contact_checked": "2026-12-13",
-    "site": "https://orthodoxireland.ie/"
+    "site": "https://orthodoxireland.ie/",
+    "address": [
+      "Holy Orthodox Metropolis of Ireland",
+      "46 Arbour Hill",
+      "Dublin 7, D07 C958"
+    ],
+    "address_source": "https://ec-patr.org/entities/iera-mitropolis-irlandias/",
+    "seat": "Dublin"
   },
   "ep-italy": {
     "emails": [
@@ -2080,7 +2108,8 @@
       "Σπήλι Ρεθύμνης",
       "Τ.Κ. 740 53"
     ],
-    "address_source": "https://ekklisiakritis.com/epikoinonia/"
+    "address_source": "https://ekklisiakritis.com/epikoinonia/",
+    "seat": "Spili"
   },
   "ep-lemnos": {
     "phones": [
@@ -2141,7 +2170,8 @@
       "10308 Vilnius, Lietuva"
     ],
     "address_source": "https://obl.lt/en-gb/egzarchato-kontaktai",
-    "site": "https://obl.lt/"
+    "site": "https://obl.lt/",
+    "seat": "Vilnius"
   },
   "ep-malta": {
     "emails": [
@@ -2181,7 +2211,13 @@
       "https://arzobispado.org/contact-us/"
     ],
     "contact_checked": "2026-12-13",
-    "site": "https://arzobispado.org/"
+    "site": "https://arzobispado.org/",
+    "seat": "Mexico City",
+    "sources": [
+      "https://ec-patr.org/en/eparchies-of-the-throne/eparchies-in-america/",
+      "https://ec-patr.org/entities/iera-mitropoli-meksikoy/",
+      "https://goa-yearbook.s3.amazonaws.com/2023-directory.pdf#page=61"
+    ]
   },
   "ep-mithymna": {
     "emails": [
@@ -2206,7 +2242,8 @@
       "https://ec-patr.org/en/entities/sacred-patriarchal-and-stavropegic-monastery-of-the-entry-of-the-theotokos-in-alabama-usa/",
       "https://ec-patr.org/en/eparchies-of-the-throne/patriarchal-and-stavropegic-monasteries/",
       "https://www.wolfefuneralhomes.com/obituaries/margaret-markris"
-    ]
+    ],
+    "seat": "Daphne"
   },
   "ep-mon-anastasia": {
     "emails": [
@@ -2369,7 +2406,13 @@
       "6022 Wellington, NZ"
     ],
     "address_source": "https://imnz.nz/plan-a-visit/",
-    "site": "https://imnz.nz/"
+    "site": "https://imnz.nz/",
+    "seat": "Wellington",
+    "sources": [
+      "https://ec-patr.org/en/eparchies-of-the-throne/eparchies-in-oceania/",
+      "https://ec-patr.org/entities/iera-mitropoli-neas-zilandias/",
+      "https://goa-yearbook.s3.amazonaws.com/2023-directory.pdf#page=60"
+    ]
   },
   "ep-nikopolis": {
     "emails": [
@@ -2446,7 +2489,8 @@
       "Νεάπολη Λασιθίου",
       "Τ.Κ. 724 00"
     ],
-    "address_source": "https://ekklisiakritis.com/epikoinonia/"
+    "address_source": "https://ekklisiakritis.com/epikoinonia/",
+    "seat": "Neapoli"
   },
   "ep-philippoi": {
     "emails": [
@@ -2635,7 +2679,8 @@
       "Fatih Mah. Ramazan Sezginer Sok. No. 5",
       "34570 Silivri, İstanbul, Türkiye"
     ],
-    "address_source": "https://churchofcyprus.org.cy/wp-content/uploads/2025/07/%CE%94%CE%99%CE%9F%CE%99%CE%9A%CE%97%CE%A4%CE%99%CE%9A%CE%9F-%CE%95%CE%9A%CE%9A%CE%9B%CE%97%CE%A3%CE%99%CE%91%CE%A3-%CE%9A%CE%A5%CE%A0%CE%A1%CE%9F%CE%A5-2025.pdf#page=124"
+    "address_source": "https://churchofcyprus.org.cy/wp-content/uploads/2025/07/%CE%94%CE%99%CE%9F%CE%99%CE%9A%CE%97%CE%A4%CE%99%CE%9A%CE%9F-%CE%95%CE%9A%CE%9A%CE%9B%CE%97%CE%A3%CE%99%CE%91%CE%A3-%CE%9A%CE%A5%CE%A0%CE%A1%CE%9F%CE%A5-2025.pdf#page=124",
+    "seat": "Selyvria"
   },
   "ep-serres": {
     "emails": [
@@ -2888,7 +2933,13 @@
     "contact_sources": [
       "https://ec-patr.org/entities/ieara-mitropolis-vruoulon/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "address": [
+      "Atatürk Mah., 2224 Sok. No. 13",
+      "Ιskele Urla, İzmir"
+    ],
+    "address_source": "https://ec-patr.org/entities/ieara-mitropolis-vruoulon/",
+    "seat": "Vryoula"
   },
   "ep-xanthi": {
     "emails": [
@@ -3014,6 +3065,16 @@
     ],
     "contact_checked": "2026-12-14"
   },
+  "ge-bichvinta": {
+    "founded": [
+      "1917 წლის სექტემბერში ავტოკეფალიის აღდგენის შემდეგ მოწვეულ საქართველოს პირველ საეკლესიო კრებაზე, აღადგინეს აფახაზეთის ეპარქია"
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://orthodoxy.ge/tsnobarebi/eparqiebi/afkhazeti.htm"
+    ]
+  },
   "ge-bodbe": {
     "founded": [
       "ბოდბის ეპარქია 1925 წლის 22 ოქტომბრის საქართველოს საკათალიკოსო საბჭოს დადგენილებით გამოეყო ალავერდის ეპარქიას."
@@ -3022,6 +3083,16 @@
       "https://patriarchate.ge/",
       "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
       "https://patriarchate.ge/sinodi/member/21"
+    ]
+  },
+  "ge-bolnisi": {
+    "founded": [
+      "ბოლნისი ცალკე ეპარქიად გამოყოფა 1995 წელს წმიდა სინოდის გადაწყვეტილების საფუძველზე მოხდა. იმ დროიდან მას ბოლნისისა და დმანისის ეპარქია ეწოდა."
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://orthodoxy.ge/tsnobarebi/eparqiebi/bolnisi.htm"
     ]
   },
   "ge-borjomi": {
@@ -3039,8 +3110,21 @@
     "seat": "Sachkhere",
     "sources": [
       "https://patriarchate.ge/",
+      "https://patriarchate.ge/sinodi/member/2",
+      "https://www.karibche.ge/eklesia/eparqiebi/672-tciathurisa-da-sachkheris-eparqia.html"
+    ],
+    "founded": [
+      "ჭიათურა-საჩხერის ეპარქია კი საქართველოს მართლმადიდებელი ეკლესიის წმინდა სინოდის 1995 წლის 5 აპრილის განჩინებით შეიქმნა"
+    ]
+  },
+  "ge-chqondidi": {
+    "founded": [
+      "1917 წელს საქართველოს ეკლესიის ავტოკეფალიის აღდგენის შემდეგ განახლებულ 13 ეპარქიას შორის ჭყონდიდის უძველესი ეპარქიაც იხსენიება."
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
       "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
-      "https://patriarchate.ge/sinodi/member/2"
+      "https://patriarchate.ge/news/1315"
     ]
   },
   "ge-dmanisi": {
@@ -3088,6 +3172,16 @@
       "https://patriarchate.ge/news/1515"
     ]
   },
+  "ge-kutaisi": {
+    "founded": [
+      "1917 წ. სექტემბერში, საქართველოს ეკლესიის პირველ კრებაზე განახლებულ 13 ეპარქიას შორის ქუთაისისა და გაენათის ეპარქიებიც აღდგა."
+    ],
+    "sources": [
+      "https://kutais-gaenati.ge/",
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi/old/kutaisi.htm"
+    ]
+  },
   "ge-manglisi": {
     "founded": [
       "2013 წლის 11 ოქტომბერს",
@@ -3133,6 +3227,16 @@
       "https://www.orthodoxy.ge/samartali/oqmi_17-10-02.htm"
     ]
   },
+  "ge-mtskheta-tbilisi": {
+    "founded": [
+      "მეორე საეკლესიო კრების განჩინებით, 1920 წ. 20 ივლისს, გაერთიანდა მცხეთის და თბილისის ეპარქიები"
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi/tbilisi.htm"
+    ]
+  },
   "ge-nikortsminda": {
     "seat": "Nikortsminda",
     "sources": [
@@ -3171,7 +3275,15 @@
     "contact_sources": [
       "https://www.khobi.ge/index.php?id=526&lang=&slave=318"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "1995 წლის აპრილში საქართველოს მართლმადიდებელი ეკლესიის წმინდა სინოდის განჩინებით აღდგა ფოთის უძველესი ეპარქია"
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.khobi.ge/index.php?id=526&lang=&slave=318",
+      "https://www.karibche.ge/eklesia/eparqiebi/642-fothi-khobis-da-senaki-chkhorotsyus-eparqiebi.html"
+    ]
   },
   "ge-ruisi": {
     "founded": [
@@ -3228,6 +3340,16 @@
       "https://patriarchate.ge/",
       "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
       "https://orthodoxy.ge/samartali/oqmi_18-08-03.htm"
+    ]
+  },
+  "ge-shemokmedi": {
+    "founded": [
+      "1995 წლის 5 აპრილს ბათუმ-შემოქმედის ეპარქიას გამოეყო შემოქმედის ეპარქია"
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://karibche.ge/eklesia/eparqiebi/810-shemoqmedis-eparqia.html"
     ]
   },
   "ge-skhalta": {
@@ -3307,6 +3429,26 @@
       "https://patriarchate.ge/",
       "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
       "https://tabula.ge/ge/news/556903-sakartvelos-sapatriarkom-sinodis-skhdomis-okmi"
+    ]
+  },
+  "ge-vani": {
+    "founded": [
+      "1995 წ. 5 აპრილის საქართველოს მართლმადიდებელი ეკლესიის წმინდა სინოდის გადაწყვეტილებით ვანისა და ბაღდათის ეპარქია ჩამოყალიბდა."
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://orthodoxy.ge/tsnobarebi/eparqiebi/vani.htm"
+    ]
+  },
+  "ge-zugdidi": {
+    "founded": [
+      "1995 წლის 5 აპრილს საქართველოს ეკლესიის წმიდა სინოდის სხდომაზე აღდგა 1823 წლიდან გაუქმებული ცაიშის საეპისკოპოსო კათედრა. ახლად აღდგენილ სამღვდელმთავროს ზუგდიდისა და ცაიშის ეპარქია ეწოდა."
+    ],
+    "sources": [
+      "https://patriarchate.ge/",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://orthodoxy.ge/tsnobarebi/eparqiebi/zugdidi.htm"
     ]
   },
   "georgia": {
@@ -4736,8 +4878,9 @@
     "address_source": "https://portal.mdt.gov.mk/post-body-files/direktorat-za-diplomatski-protokol-file-jx4h.pdf#page=30",
     "sources": [
       "https://dke.org.mk/eparhija/istorijat/",
-      "https://dke.org.mk/"
-    ]
+      "https://arhiva.dke.org.mk/"
+    ],
+    "seat": "Ohrid"
   },
   "mk-europe": {
     "emails": [
@@ -4797,7 +4940,13 @@
     "address": [
       "ул. „Ѓоре Органџиев“ б.б., 1400 - Велес, Република Македонија"
     ],
-    "address_source": "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=36&contact_id=5&option=com_contact&task=view"
+    "address_source": "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=36&contact_id=5&option=com_contact&task=view",
+    "seat": "Veles",
+    "sources": [
+      "http://www.povardarska-eparhija.org.mk/pe/",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=36&contact_id=5&option=com_contact&task=view",
+      "https://povardarska-eparhija.org.mk/pe/index.php?Itemid=87&id=489&option=com_content&task=view"
+    ]
   },
   "mk-prespa-pelagonia": {
     "emails": [
@@ -4817,9 +4966,10 @@
     "site": "https://www.pppe.mk/",
     "sources": [
       "http://www.mpc.org.mk/MPC/ppe.asp",
-      "http://www.mpc.org.mk/MPC/eparhii.asp",
-      "https://www.pppe.mk/kontakt/"
-    ]
+      "https://www.pppe.mk/kontakt/",
+      "https://www.mpc.org.mk/ppe-aktuelno.asp"
+    ],
+    "seat": "Bitola"
   },
   "mk-skopje": {
     "emails": [
@@ -10415,7 +10565,13 @@
       "https://eparhijabacka.info/kontakt/"
     ],
     "contact_checked": "2026-12-13",
-    "site": "https://eparhijabacka.info/"
+    "site": "https://eparhijabacka.info/",
+    "seat": "Novi Sad",
+    "sources": [
+      "http://arhiva.spc.rs/sr/linkovi/linkovi_eparhija.html",
+      "https://eparhijabacka.info/kontakt/",
+      "https://spc.rs/vladika-backi-irinej-na-generalnoj-skupstini-kec-a/"
+    ]
   },
   "sr-banat": {
     "emails": [
@@ -10432,7 +10588,8 @@
     "contact_sources": [
       "https://www.eparhijabanatska.rs/saopstenje-za-javnost-22/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "seat": "Vršac"
   },
   "sr-banja-luka": {
     "address": [
@@ -10450,10 +10607,11 @@
     "site": "https://spc.rs/eparhije-srpske-pravoslavne-crkve/#ep-eparhija-banjalucka",
     "site_of": "serbia",
     "sources": [
-      "http://arhiva.spc.rs/sr/linkovi/linkovi_eparhija.html",
       "https://vladars.rs/sr-SP-Cyrl/Vlada/rsv/crkveivjerzajed/spc/Pages/default.aspx",
-      "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019"
-    ]
+      "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+      "https://www.spc.rs/sr/news/18119.mitropolit-lukijan-u-poseti-eparhiji-banjaluckoj.html"
+    ],
+    "seat": "Banja Luka"
   },
   "sr-belgrade-karlovci": {
     "emails": [
@@ -10556,12 +10714,13 @@
     "site": "https://istocnik.ca/",
     "sources": [
       "https://istocnik.ca/prilozi",
-      "https://istocnik.ca/",
-      "https://www.istocnik.ca/eparhija"
+      "https://www.istocnik.ca/eparhija",
+      "https://www.istocnik.ca/en/monastery"
     ],
     "founded": [
       "Српска православна епархија канадска формирана је одлуком Светог архијерејског сабора Српске православне цркве 26. маја 1983. године"
-    ]
+    ],
+    "seat": "Milton"
   },
   "sr-dabar-bosna": {
     "emails": [
@@ -10590,7 +10749,13 @@
     "contact_sources": [
       "https://www.eparhija-dalmatinska.hr/Adresar-c.htm"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "seat": "Šibenik",
+    "sources": [
+      "http://www.eparhija-dalmatinska.hr/",
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+      "https://www.eparhija-dalmatinska.hr/Parohija-Sibenik-c.htm"
+    ]
   },
   "sr-dusseldorf-germany": {
     "emails": [
@@ -10607,7 +10772,13 @@
     "contact_sources": [
       "https://eparhija-nemacka.com/kabinet-episkopa/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "seat": "Düsseldorf",
+    "sources": [
+      "https://eparhija-nemacka.com/istorija/",
+      "https://eparhija-nemacka.com/",
+      "https://eparhija-nemacka.com/mitropolit-grigorije/"
+    ]
   },
   "sr-gornji-karlovac": {
     "phones": [
@@ -10647,7 +10818,13 @@
     "contact_sources": [
       "https://milesevskaeparhija.rs/%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "seat": "Prijepolje",
+    "sources": [
+      "http://milesevskaeparhija.rs/",
+      "https://milesevskaeparhija.rs/%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82/",
+      "https://milesevskaeparhija.rs/sednica-eparhijskog-saveta-i-eparhijskog-upravnog-odbora-eparhije-milesevske/"
+    ]
   },
   "sr-montenegro-littoral": {
     "emails": [
@@ -10699,7 +10876,8 @@
       "http://arhiva.spc.rs/sr/linkovi/linkovi_eparhija.html",
       "https://eparhijaosecka.hr/?G=31",
       "https://www.eparhija-osjeckopoljskabaranjska.hr/eparhija.html"
-    ]
+    ],
+    "seat": "Dalj"
   },
   "sr-raska-prizren": {
     "emails": [
@@ -10725,8 +10903,10 @@
     "site": "https://www.eparhijasabacka.rs/",
     "sources": [
       "http://arhiva.spc.rs/sr/linkovi/linkovi_eparhija.html",
-      "https://www.rem.rs/sr/registar-pruzalaca-medijskih-usluga/946"
-    ]
+      "https://www.rem.rs/sr/registar-pruzalaca-medijskih-usluga/946",
+      "https://www.spc.rs/sr/news/iz-zivota-crkve/8108.ustolicenje-episkopa-sabackog-g-jeroteja.html"
+    ],
+    "seat": "Šabac"
   },
   "sr-scandinavia": {
     "founded": "2024",
@@ -10754,6 +10934,24 @@
       "https://www.skr.org/medlemskyrkor/serbisk-ortodoxa-kyrkan/"
     ]
   },
+  "sr-slavonia": {
+    "seat": "Pakrac",
+    "sources": [
+      "http://arhiva.spc.rs/sr/linkovi/linkovi_eparhija.html",
+      "https://spc.rs/ustolicenje-episkopa-slavonskog-jovana-culibrka/",
+      "https://archive.ph/TMOrX"
+    ],
+    "phones": [
+      "+385 34 411 638"
+    ],
+    "contact_sources": [
+      "https://archive.ph/TMOrX",
+      "https://crkvenematice.com.hr/"
+    ],
+    "contact_checked": "2026-12-14",
+    "site": "https://spc.rs/eparhije-srpske-pravoslavne-crkve/#ep-eparhija-slavonska",
+    "site_of": "serbia"
+  },
   "sr-srem": {
     "emails": [
       "spc@eparhijasremska.rs"
@@ -10776,7 +10974,8 @@
       "http://arhiva.spc.rs/sr/linkovi/linkovi_eparhija.html",
       "https://eparhijasremska.rs/%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82/",
       "https://eparhijasremska.rs/eng/contact/"
-    ]
+    ],
+    "seat": "Sremski Karlovci"
   },
   "sr-sumadija": {
     "phones": [
@@ -10793,7 +10992,14 @@
     ]
   },
   "sr-switzerland": {
-    "founded": "2024"
+    "founded": "2024",
+    "site": "https://spc.rs/eparhije-srpske-pravoslavne-crkve/#ep-eparhija-svajcarska",
+    "site_of": "serbia",
+    "sources": [
+      "https://spc.rs/sr/news/3/11107.saopstenje-za-javnost-svetog-arhijerejskog-sabora-srpske-pravoslavne-crkve.html",
+      "https://spc.rs/en/news/news-release/12586.communique-of-the-holy-assembly-of-bishops-of-the-serbian-orthodox-church.html",
+      "https://spc.rs/eparhije-srpske-pravoslavne-crkve/#ep-eparhija-svajcarska"
+    ]
   },
   "sr-timisoara": {
     "address": [
@@ -10804,10 +11010,25 @@
       "Делови ових епархија у Румунији одлуком Светог архијерејског сабора (1969) спојени су у Темишварску епархију, са седиштем у Темишвару."
     ],
     "sources": [
-      "http://arhiva.spc.rs/sr/linkovi/linkovi_eparhija.html",
       "https://adatbank.ro/regio/ispmn/institutii/?oldal=org%7C125",
-      "https://bogoslovlje.pbf.rs/wp-content/uploads/2024/08/1996-09.pdf#page=5"
-    ]
+      "https://bogoslovlje.pbf.rs/wp-content/uploads/2024/08/1996-09.pdf#page=5",
+      "https://www.infodosar.ro/monitorul-oficial/guvernul/142722-hotarare-1709-2008"
+    ],
+    "seat": "Timișoara",
+    "emails": [
+      "eparhijatemisvarska@yahoo.com"
+    ],
+    "phones": [
+      "+40256204336"
+    ],
+    "contact_sources": [
+      "https://www.dbsr.ro/cats/02-casopisi/glasnik3/cas-glasnik3-2018.pdf#page=2",
+      "https://dosarfirma.ro/organizatie/episcopia-ortodoxa-sarba-de-timisoara-2483777",
+      "https://ghidulmuzeelor.cimec.ro/id.asp?-Colectia-muzeala-a-Episcopiei-Ortodoxe-Sarbe-Timisoara-Timis=&k=616"
+    ],
+    "contact_checked": "2026-12-14",
+    "site": "https://spc.rs/eparhije-srpske-pravoslavne-crkve/#ep-eparhija-temisvarska",
+    "site_of": "serbia"
   },
   "sr-timok": {
     "emails": [
@@ -10845,7 +11066,13 @@
     "contact_sources": [
       "http://www.eparhijavranjska.org/Siteview.asp?ID=200"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "seat": "Vranje",
+    "sources": [
+      "http://www.eparhijavranjska.org/Siteview.asp?ID=423",
+      "http://www.eparhijavranjska.org/",
+      "https://eparhijavranjska.org/Siteview.asp?ID=200"
+    ]
   },
   "sr-western-europe": {
     "emails": [
