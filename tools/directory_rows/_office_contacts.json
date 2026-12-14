@@ -14,7 +14,8 @@
       "https://www.acrod.org/about/contact/",
       "https://ec-patr.org/entities/orthodoksoi-karpathorosoi-stis-ipa/",
       "https://www.acrod.org/about/history/"
-    ]
+    ],
+    "local": "American Carpatho-Russian Orthodox Diocese of North America"
   },
   "al-apollonia-fier": {
     "emails": [
@@ -293,7 +294,16 @@
     "contact_sources": [
       "https://iglesiaortodoxa.org.mx/informacion/arquidiocesis/el-clero/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "El día 12 de junio del año 1996",
+      "elevó el Obispado de México, Venezuela, Centroamérica y el Caribe a la categoría de Arzobispado"
+    ],
+    "sources": [
+      "https://www.iglesiaortodoxa.org.mx/",
+      "https://antiochpatriarchate.org/en/category/archdioceses/64/",
+      "https://iglesiaortodoxa.org.mx/informacion/2017/06/cristo-ha-resucitado-4/"
+    ]
   },
   "an-moscow-metochion": {
     "emails": [
@@ -391,7 +401,17 @@
     "contact_sources": [
       "https://mail.antiochpatriarchate.org/en/category/127/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "On June 24, 1975",
+      "accomplished the administrative and jurisdictional unity",
+      "ratified by the Holy Synod of the Patriarchate on August 19, 1975."
+    ],
+    "sources": [
+      "https://www.antiochian.org/",
+      "https://antiochpatriarchate.org/ar/category/archdioceses/64/",
+      "https://www.oca.org/news/headline-news/holy-synod-prays-for-newly-departed-metropolitan-philip"
+    ]
   },
   "athos": {
     "emails": [
@@ -989,6 +1009,14 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "china": {
+    "local": "中华自治正教会",
+    "sources": [
+      "https://patriarchia.ru/org/265",
+      "https://mospat.ru/en/documents/92097-xi-the-autonomous-churches/",
+      "https://orthodoxchina.cn/_data/lib/books/500/26/mysli_patriarh_upr_2021_1.pdf#page=98"
+    ]
+  },
   "cn-labdarin": {
     "address": [
       "呼伦贝尔市额尔古纳市哈撒尔路2号"
@@ -1342,6 +1370,15 @@
     "contact_checked": "2026-12-14",
     "emails": [
       "chancellor@atlmetropolis.org"
+    ],
+    "founded": [
+      "On December 20, 2002",
+      "elevated the Holy Diocese to become the Holy Metropolis of Atlanta"
+    ],
+    "sources": [
+      "https://ec-patr.org/en/eparchies-of-the-throne/eparchies-in-america/",
+      "https://ec-patr.org/entities/iera-mitropoli-atlantas/",
+      "https://www.goarch.org/en/-/his-eminence-metropolitan-alexios-of-atlanta?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_Hv8TUFys1ipJ_viewSingleAsset=true"
     ]
   },
   "ep-austria": {
@@ -1397,7 +1434,16 @@
     "contact_sources": [
       "https://boston.goarch.org/about_us/contact_us.html"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "12/20/02",
+      "elevated the Dioceses to Metropolises"
+    ],
+    "sources": [
+      "https://ec-patr.org/en/eparchies-of-the-throne/eparchies-in-america/",
+      "https://ec-patr.org/entities/iera-mitropoli-vostonis/",
+      "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/charter-granted-by-ecumenical-patriarchate"
+    ]
   },
   "ep-buenos-aires": {
     "emails": [
@@ -1474,7 +1520,16 @@
       "555 E. Butterfield Road, Suite 201",
       "Lombard, Illinois, 60148"
     ],
-    "address_source": "https://chicago.goarch.org/contact-us/"
+    "address_source": "https://chicago.goarch.org/contact-us/",
+    "founded": [
+      "In December of 2002",
+      "elevated the Dioceses of the Greek Orthodox Archdiocese to Metropolises of the Archdiocese"
+    ],
+    "sources": [
+      "https://ec-patr.org/en/eparchies-of-the-throne/eparchies-in-america/",
+      "https://ec-patr.org/entities/iera-mitropoli-sikagoy/",
+      "https://chicago.goarch.org/funeral-arrangements-for-metropolitan-iakovos-of-chicago/"
+    ]
   },
   "ep-chios": {
     "emails": [
@@ -1564,7 +1619,16 @@
     "emails": [
       "office@detroit.goarch.org"
     ],
-    "site": "https://www.detroit.goarch.org/"
+    "site": "https://www.detroit.goarch.org/",
+    "founded": [
+      "12/20/02",
+      "elevated the Dioceses to Metropolises"
+    ],
+    "sources": [
+      "https://ec-patr.org/en/eparchies-of-the-throne/eparchies-in-america/",
+      "https://ec-patr.org/entities/iera-mitropoli-ntitroit/",
+      "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/charter-granted-by-ecumenical-patriarchate"
+    ]
   },
   "ep-didymoteichon": {
     "emails": [
@@ -1577,7 +1641,16 @@
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/didymoteichou-kai-orestiados"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "Τον Ιούνιο του 1934 καταργείται και η Μητρόπολης Σουφλίου και ενσωματώνεται στη Μητρόπολη Διδυμοτείχου",
+      "Μητρόπολης Διδυμοτείχου, Ορεστιάδος και Σουφλίου"
+    ],
+    "sources": [
+      "https://ec-patr.org/en/entities/holy-metropolis-of-didymoteichon-orestiada-and-souflion/",
+      "https://ec-patr.org/en/eparchies-of-the-throne/metropolitan-sees-in-greece/",
+      "https://imdos.gr/sample-page/%CE%B9%CF%83%CF%84%CE%BF%CF%81%CE%B9%CE%BA%CF%8C/"
+    ]
   },
   "ep-drama": {
     "emails": [
@@ -1701,7 +1774,16 @@
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/goumenisses-axioupoleos-kai-polykastrou"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "ἡ προσωρινή Ἱερά Μητρόπολις κατεστάθη μόνιμος",
+      "1017/8-11-2010 Πράξεως τῆς Ἁγίας καί Ἱερᾶς Συνόδου τοῦ Οἰκουμενικοῦ Πατριαρχείου"
+    ],
+    "sources": [
+      "https://ec-patr.org/en/entities/holy-metropolis-of-goumenissa-axiopolis-and-polykarpos/",
+      "https://ec-patr.org/en/eparchies-of-the-throne/metropolitan-sees-in-greece/",
+      "https://ec-patr.org/entities/iera-mitropoli-goymenissis-aksioypoleos-polykastrou/"
+    ]
   },
   "ep-grevena": {
     "emails": [
@@ -1958,7 +2040,17 @@
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/lankada"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "ἱδρύθηκε στίς 9 Ὀκτωβρίου 1924",
+      "Τό 1967",
+      "ἐπανιδρύθηκε ἡ Μητρόπολη Λαγκαδᾶ διά τοῦ ὑπ’ ἀριθμ. 4589 Νομοθετικοῦ Διατάγματος"
+    ],
+    "sources": [
+      "https://ec-patr.org/en/entities/holy-metropolis-of-lagadas-lete-and-komotini/",
+      "https://ec-patr.org/en/eparchies-of-the-throne/metropolitan-sees-in-greece/",
+      "https://www.imlagada.gr/default.aspx?catid=1"
+    ]
   },
   "ep-lampe": {
     "phones": [
@@ -2091,6 +2183,18 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ep-mon-alabama": {
+    "address": [
+      "29300 Alabama 181",
+      "Daphne, AL 36526"
+    ],
+    "address_source": "https://www.wolfefuneralhomes.com/obituaries/margaret-markris",
+    "sources": [
+      "https://ec-patr.org/en/entities/sacred-patriarchal-and-stavropegic-monastery-of-the-entry-of-the-theotokos-in-alabama-usa/",
+      "https://ec-patr.org/en/eparchies-of-the-throne/patriarchal-and-stavropegic-monasteries/",
+      "https://www.wolfefuneralhomes.com/obituaries/margaret-markris"
+    ]
+  },
   "ep-mon-anastasia": {
     "emails": [
       "agia.anastasia@gmail.com"
@@ -2145,7 +2249,10 @@
       "36-07 23rd Avenue",
       "Astoria, NY 11105-1916"
     ],
-    "address_source": "https://www.stirene.org/contact-us.html"
+    "address_source": "https://www.stirene.org/contact-us.html",
+    "founded": [
+      "Ἡ Ἱερά αὕτη Μονή ὑπήχθη εἰς τό Οἰκουμενικόν Πατριαρχεῖον τό ἔτος 1998."
+    ]
   },
   "ep-mon-vlatades": {
     "emails": [
@@ -2222,6 +2329,15 @@
     "contact_checked": "2026-12-14",
     "emails": [
       "metropolis@nj.goarch.org"
+    ],
+    "founded": [
+      "12/20/02",
+      "elevated the Dioceses to Metropolises"
+    ],
+    "sources": [
+      "https://ec-patr.org/en/eparchies-of-the-throne/eparchies-in-america/",
+      "https://ec-patr.org/entities/iera-mitropoli-neas-ierseis/",
+      "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/charter-granted-by-ecumenical-patriarchate"
     ]
   },
   "ep-new-zealand": {
@@ -2256,6 +2372,17 @@
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/nikopoleos-kai-prebezes"
     ],
     "contact_checked": "2026-12-13"
+  },
+  "ep-palestinian-jordanian-vicariate": {
+    "founded": [
+      "The process of implementation continued through 2008",
+      "including the creation of the Vicariate for Palestinian/Jordanian Christian Orthodox Communities in the USA"
+    ],
+    "sources": [
+      "https://www.goarch.org/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities",
+      "https://www.goarch.org/-/decisions-on-some-palestinian-and-jordanian-communities-in-the-usa",
+      "https://s3.amazonaws.com/goa-yearbook/2011-yearbook.pdf#page=181"
+    ]
   },
   "ep-paramythia": {
     "emails": [
@@ -2320,7 +2447,16 @@
     "contact_sources": [
       "https://www.ecclesiagreece.gr/ecclesiajoomla/index.php/el/metropoleis/philippon-neapoleos-kai-thasou"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "τὸν Νοέμβριο τοῦ 1924",
+      "ἱδρύθη ἡ Μητρόπολις ἀρχικῶς Καβάλας καὶ μετέπειτα Φιλίππων, Νεαπόλεως καὶ Θάσου"
+    ],
+    "sources": [
+      "https://ec-patr.org/en/entities/holy-metropolis-of-philippoi-neapolis-and-thasos/",
+      "https://ec-patr.org/en/eparchies-of-the-throne/metropolitan-sees-in-greece/",
+      "https://ec-patr.org/wp-content/uploads/2025/04/Orthodoxia-7_web.pdf#page=282"
+    ]
   },
   "ep-phlorina": {
     "emails": [
@@ -2361,7 +2497,16 @@
     "emails": [
       "chancellor@pittsburgh.goarch.org"
     ],
-    "site": "https://www.pittsburgh.goarch.org/en/home"
+    "site": "https://www.pittsburgh.goarch.org/en/home",
+    "founded": [
+      "On December 20, 2002",
+      "elevated the Dioceses to Metropolises"
+    ],
+    "sources": [
+      "https://ec-patr.org/en/eparchies-of-the-throne/eparchies-in-america/",
+      "https://ec-patr.org/entities/iera-mitropoli-pittsvoyrgoy/",
+      "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/information-bulletin-new-charter-for-the-archdiocese-granted-by-the-ecumenical-patriarchate?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_rnx3r0EYqisZ_viewSingleAsset=true&redirect=%2Fweb%2Fgreek-orthodox-archdiocese-of-america%2Fdocuments%2Fcharter"
+    ]
   },
   "ep-polyane": {
     "emails": [
@@ -2450,7 +2595,16 @@
       "https://sanfran.goarch.org/news/orthodox-parish-leadership-2026-webinar-series-expanding-the-living-parish-discerning-leading-and-embracing"
     ],
     "contact_checked": "2026-12-13",
-    "site": "https://sanfran.goarch.org/"
+    "site": "https://sanfran.goarch.org/",
+    "founded": [
+      "On December 20, 2002",
+      "elevated the Dioceses to Metropolises"
+    ],
+    "sources": [
+      "https://ec-patr.org/en/eparchies-of-the-throne/eparchies-in-america/",
+      "https://ec-patr.org/entities/iera-mitropoli-agioy-fragkiskoy/",
+      "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/information-bulletin-new-charter-for-the-archdiocese-granted-by-the-ecumenical-patriarchate?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_rnx3r0EYqisZ_viewSingleAsset=true&redirect=%2Fweb%2Fgreek-orthodox-archdiocese-of-america%2Fdocuments%2Fcharter"
+    ]
   },
   "ep-selybria": {
     "emails": [
@@ -2540,6 +2694,16 @@
     ],
     "contact_checked": "2026-12-13",
     "site": "https://www.imsiatistis.gr/"
+  },
+  "ep-slavic-vicariate": {
+    "founded": [
+      "On March 9, 2020, Archbishop Elpidophoros announced the creation of a new Slavic Orthodox Vicariate"
+    ],
+    "sources": [
+      "https://www.goarch.org/-/vicariate-slavic-tradition",
+      "https://slavonic.org/en/",
+      "https://slavonic.org/en/slavic-vicariate-created-in-the-american-archdiocese/"
+    ]
   },
   "ep-smyrna": {
     "emails": [
@@ -2686,7 +2850,19 @@
     ]
   },
   "ep-ukrainian-western-europe": {
-    "founded": "Unsere Diözese wurde im Mai 1945, unmittelbar nach dem Ende des zweiten Weltkrieges, durch Exilanten aus der Ukraine, Flüchtlingen und Zwangsarbeitern gegründet"
+    "founded": "Unsere Diözese wurde im Mai 1945, unmittelbar nach dem Ende des zweiten Weltkrieges, durch Exilanten aus der Ukraine, Flüchtlingen und Zwangsarbeitern gegründet",
+    "emails": [
+      "pfarrervolodymyr@web.de"
+    ],
+    "phones": [
+      "0163/9418643"
+    ],
+    "contact_sources": [
+      "https://www.uokd.de/uk/parafii",
+      "https://uocofusa.org/news_260309_2",
+      "https://www.ack-nrw.de/wir-ueber-uns/mitgliedskirchen"
+    ],
+    "contact_checked": "2026-12-14"
   },
   "ep-vryoula": {
     "emails": [
@@ -3758,7 +3934,13 @@
     "contact_sources": [
       "https://jerusalem-patriarchate.info/wp-content/uploads/2025/03/GREEK_CALENDAR_OF_PATRIARCHATE_2025_R.pdf#page=148"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "local": "Ἐξαρχία τοῦ Παναγίου Τάφου στήν Κωνσταντινούπολη",
+    "sources": [
+      "https://jerusalem-patriarchate.info/%ce%b4%ce%b9%ce%bf%ce%b9%ce%ba%ce%b7%cf%84%ce%b9%ce%ba%ce%ae-%ce%b4%ce%b9%ce%ac%cf%81%ce%b8%cf%81%cf%89%cf%83%ce%b9%cf%82/%e1%bc%90%ce%be%ce%b1%cf%81%cf%87%ce%af%ce%b1%ce%b9-%cf%80%ce%b1%ce%bd%ce%b1%ce%b3%ce%af%ce%bf%cf%85-%cf%84%ce%ac%cf%86%ce%bf%cf%85/",
+      "https://en.jerusalem-patriarchate.info/administrative-structure/exarchies-of-the-all-holy-sepulchre/",
+      "https://www.romfea.gr/images/article-images/2017/11/romfea2/kiminia.pdf#page=2"
+    ]
   },
   "je-exarch-cyprus": {
     "emails": [
@@ -3782,7 +3964,13 @@
     "contact_sources": [
       "https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=184"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "local": "ΕΞΑΡΧΙΑ ΤΟΥ ΠΑΝΑΓΙΟΥ ΤΑΦΟΥ ΕΝ ΕΛΛΑΔΙ",
+    "sources": [
+      "https://jerusalem-patriarchate.info/%ce%b4%ce%b9%ce%bf%ce%b9%ce%ba%ce%b7%cf%84%ce%b9%ce%ba%ce%ae-%ce%b4%ce%b9%ce%ac%cf%81%ce%b8%cf%81%cf%89%cf%83%ce%b9%cf%82/%e1%bc%90%ce%be%ce%b1%cf%81%cf%87%ce%af%ce%b1%ce%b9-%cf%80%ce%b1%ce%bd%ce%b1%ce%b3%ce%af%ce%bf%cf%85-%cf%84%ce%ac%cf%86%ce%bf%cf%85/",
+      "https://en.jerusalem-patriarchate.info/administrative-structure/exarchies-of-the-all-holy-sepulchre/",
+      "https://jerusalem-patriarchate.info/leitourgiki-zoi/%CF%80%CF%81%CE%BF%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1-%CE%B9%CE%B5%CF%81%CF%89%CE%BD-%CE%B1%CE%BA%CE%BF%CE%BB%CE%BF%CF%85%CE%B8%CE%B9%CF%89%CE%BD-%CF%84%CE%B7%CF%83-%CE%B5%CE%BE%CE%B1%CF%81%CF%87/"
+    ]
   },
   "je-exarch-moscow": {
     "phones": [
@@ -3800,9 +3988,31 @@
     "site": "https://jerusalem-podvorie.ru/",
     "sources": [
       "https://jerusalem-patriarchate.info/%ce%b4%ce%b9%ce%bf%ce%b9%ce%ba%ce%b7%cf%84%ce%b9%ce%ba%ce%ae-%ce%b4%ce%b9%ce%ac%cf%81%ce%b8%cf%81%cf%89%cf%83%ce%b9%cf%82/%e1%bc%90%ce%be%ce%b1%cf%81%cf%87%ce%af%ce%b1%ce%b9-%cf%80%ce%b1%ce%bd%ce%b1%ce%b3%ce%af%ce%bf%cf%85-%cf%84%ce%ac%cf%86%ce%bf%cf%85/",
-      "https://en.jerusalem-patriarchate.info/administrative-structure/exarchies-of-the-all-holy-sepulchre/",
-      "https://patriarchia.ru/org/622"
-    ]
+      "https://patriarchia.ru/org/622",
+      "https://jerusalem-podvorie.ru/"
+    ],
+    "local": "Подворье Иерусалимского Патриархата в Москве"
+  },
+  "je-gaza": {
+    "phones": [
+      "08/2818019",
+      "08/2818021"
+    ],
+    "contact_sources": [
+      "https://en.jerusalem-patriarchate.info/administrative-structure/patriarchal-management-committees/",
+      "https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=167"
+    ],
+    "contact_checked": "2026-12-14"
+  },
+  "je-jaffa": {
+    "phones": [
+      "03/6823451"
+    ],
+    "contact_sources": [
+      "https://en.jerusalem-patriarchate.info/administrative-structure/patriarchal-management-committees/",
+      "https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=166"
+    ],
+    "contact_checked": "2026-12-14"
   },
   "je-nazareth": {
     "phones": [
@@ -4509,7 +4719,8 @@
     "contact_sources": [
       "https://www.mospatusa.com/contact.html"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "local": "Патриаршие приходы в США"
   },
   "oca": {
     "emails": [
@@ -4526,7 +4737,8 @@
     "contact_sources": [
       "https://www.oca.org/about/chancery-staff"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "local": "Orthodox Church in America"
   },
   "oca-alaska": {
     "emails": [
@@ -4538,7 +4750,15 @@
     "contact_sources": [
       "https://www.oca.org/dioceses/diocese-of-alaska"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "local": "Diocese of Sitka and Alaska",
+    "founded": [
+      "The Diocese of Alaska is the oldest Orthodox diocese in North America, having been founded in 1840."
+    ],
+    "sources": [
+      "https://www.oca.org/dioceses",
+      "https://www.oca.org/files/PDF/13thAAC/minutes/primateaddress.pdf#page=2"
+    ]
   },
   "oca-albanian": {
     "emails": [
@@ -4562,7 +4782,8 @@
     "contact_sources": [
       "https://www.oca.org/dioceses/bulgarian-diocese"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "local": "Bulgarian Diocese of Toledo"
   },
   "oca-canada": {
     "emails": [
@@ -4575,7 +4796,13 @@
     "contact_sources": [
       "https://www.oca.org/dioceses/archdiocese-of-canada"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "local": "Archidiocèse du Canada",
+    "sources": [
+      "https://www.oca.org/dioceses",
+      "https://www.archdiocese.ca/history",
+      "https://www.archdiocese.ca/fr"
+    ]
   },
   "oca-eastern-pa": {
     "emails": [
@@ -4587,7 +4814,8 @@
     "contact_sources": [
       "https://www.doepa.org/contact"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "local": "Diocese of Philadelphia and Eastern Pennsylvania"
   },
   "oca-mexico": {
     "emails": [
@@ -4620,7 +4848,8 @@
     "contact_sources": [
       "https://www.oca.org/dioceses/diocese-of-the-midwest"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "local": "Diocese of the Midwest"
   },
   "oca-new-england": {
     "emails": [
@@ -4632,7 +4861,8 @@
     "contact_sources": [
       "https://www.oca.org/dioceses/diocese-of-new-england"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "local": "Diocese of New England"
   },
   "oca-ny-nj": {
     "emails": [
@@ -4645,7 +4875,17 @@
     "contact_sources": [
       "https://www.oca.org/dioceses/diocese-of-new-york-and-new-jersey"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "local": "Diocese of New York and New Jersey",
+    "founded": [
+      "On July 1, 2009",
+      "they reestablished, as separate dioceses, the Diocese of Washington and the Diocese of New York-New Jersey"
+    ],
+    "sources": [
+      "https://www.oca.org/dioceses",
+      "https://www.nynjoca.org/",
+      "https://www.oca.org/news/archived/oca-holy-synod-reestablishes-diocese-of-washington-and-diocese-of-new-york-"
+    ]
   },
   "oca-romanian": {
     "emails": [
@@ -4657,7 +4897,13 @@
     "contact_sources": [
       "https://roea.org/warning-concerning-recent-fraudulent-emails/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "local": "Episcopia Ortodoxă Română din America",
+    "sources": [
+      "https://www.oca.org/dioceses",
+      "https://roea.org/about-roea/",
+      "https://www.roea.org/files/Official-Documents/Const-By-Laws-ROMANIAN.pdf#page=2"
+    ]
   },
   "oca-south": {
     "emails": [
@@ -4670,7 +4916,8 @@
     "contact_sources": [
       "https://www.oca.org/dioceses/diocese-of-the-south"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "local": "Diocese of the South"
   },
   "oca-washington": {
     "phones": [
@@ -4683,6 +4930,15 @@
     "contact_checked": "2026-12-14",
     "emails": [
       "chancellor@wdcoca.org"
+    ],
+    "local": "Archdiocese of Washington",
+    "founded": [
+      "was established 35 years ago on January 1, 1981"
+    ],
+    "sources": [
+      "https://www.oca.org/dioceses",
+      "https://wdcoca.org/",
+      "https://www.oca.org/history-archives/35th-anniversary-of-the-archdiocese-of-washington"
     ]
   },
   "oca-west": {
@@ -4695,7 +4951,8 @@
     "contact_sources": [
       "https://www.oca.org/dioceses/diocese-of-the-west"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "local": "Diocese of the West, Orthodox Church in America"
   },
   "oca-western-pa": {
     "emails": [
@@ -4707,7 +4964,8 @@
     "contact_sources": [
       "https://www.ocadwpa.org/contact"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "local": "Archdiocese of Pittsburgh and Western Pennsylvania"
   },
   "ocu-bila-tserkva": {
     "emails": [
@@ -6725,7 +6983,15 @@
     "contact_sources": [
       "https://eadiocese.org/office"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "the Eastern American Diocese (itself organized in 1934)"
+    ],
+    "sources": [
+      "https://patriarchia.ru/org/608",
+      "https://www.synod.com/synod/engrocor/enbishops.html",
+      "https://archive.eadiocese.org/en.index.htm"
+    ]
   },
   "ru-edinet": {
     "emails": [
@@ -8154,7 +8420,12 @@
     "site": "https://www.orthodox-canada.com/",
     "sources": [
       "https://patriarchia.ru/org/304",
-      "https://www.orthodox-canada.com/contacts/"
+      "https://www.orthodox-canada.com/contacts/",
+      "https://www.orthodox-canada.com/archpastoral-epistle-of-his-grace-matthew-bishop-of-sourozh-interim-administrator-of-the-patriarchal-parishes-in-canada-and-in-the-usa-to-the-clergy-and-faithful-on-the-occasion-of-the-50th-annivers/"
+    ],
+    "founded": [
+      "in 1970, special canonical subdivisions of the Russian Orthodox Church were formed",
+      "in the United States of America, Canada and Mexico"
     ]
   },
   "ru-pavlodar": {
@@ -8572,7 +8843,13 @@
     "contact_sources": [
       "https://patriarchia.ru/org/538"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "site": "https://patriarchia.ru/church/orgs/eparchy/org/538",
+    "site_of": "russia",
+    "sources": [
+      "https://patriarchia.ru/org/538",
+      "https://patriarchia.ru/church/orgs/eparchy/org/538"
+    ]
   },
   "ru-severobaykalsk": {
     "emails": [
@@ -9312,7 +9589,12 @@
     "contact_sources": [
       "https://patriarchia.ru/org/302"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "site": "https://vdeparhia.ru/",
+    "sources": [
+      "https://patriarchia.ru/org/302",
+      "https://vdeparhia.ru/"
+    ]
   },
   "ru-volgograd": {
     "emails": [
@@ -9650,7 +9932,17 @@
     "contact_sources": [
       "https://easterndiocese.org/diocesanheadquarters"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "local": "Епархија источноамеричка Српске Православне Цркве",
+    "sources": [
+      "https://www.serborth.org/easternamerica",
+      "https://www.easterndiocese.org/news_260820_1",
+      "https://spc.rs/sr/news/sl-glasnik/9068.drugi-izmenjeni-i-dopunjeni-osnivacki-akt-eparhije-istocnoamerickke-srpske-pravoslavne-crkve.html"
+    ],
+    "founded": [
+      "10. маја 1963. године донео одлуку о реорганизацији",
+      "Епархију источноамеричку и канадску СПЦ"
+    ]
   },
   "serbian-midwestern": {
     "phones": [
@@ -9663,6 +9955,15 @@
     "contact_checked": "2026-12-14",
     "emails": [
       "eparhija@newgracanica.org"
+    ],
+    "founded": [
+      "May 21, 2009",
+      "2. THE DIOCESE OF NEW GRACANICA-MIDWESTERN AMERICA"
+    ],
+    "sources": [
+      "https://newgracanica.org/",
+      "https://www.serborth.org/newgracanica",
+      "https://serborth.org/05222009"
     ]
   },
   "serbian-western": {
@@ -9675,7 +9976,16 @@
     "contact_sources": [
       "https://westsrbdio.org/contact-us/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "local": "Епархија западноамеричка Српске Православне Цркве",
+    "sources": [
+      "https://www.serborth.org/westernamerica",
+      "https://westsrbdio.org/wp-content/uploads/2025/12/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%B7%D0%B0-%D0%BF%D0%B0%D1%80%D0%BE%D1%85%D0%B8%D1%98%D0%B5-%D0%A6%D0%9E-%D0%A6%D0%A8%D0%9E-%D0%B8-%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80%D0%B5-%D0%95%D0%BF%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5-%D0%B7%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D0%BE%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D1%87%D0%BA%D0%B5-%D0%A1%D0%9F%D0%A6.pdf#page=1",
+      "https://westsrbdio.org/wp-content/uploads/2019/05/Press-Release-Diocese.pdf#page=1"
+    ],
+    "founded": [
+      "It was formed in 1963"
+    ]
   },
   "sinai": {
     "emails": [
@@ -9837,7 +10147,16 @@
       "https://istocnik.ca/en/contact",
       "https://istocnik.ca/en/monastery"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "site": "https://istocnik.ca/",
+    "sources": [
+      "https://istocnik.ca/prilozi",
+      "https://istocnik.ca/",
+      "https://www.istocnik.ca/eparhija"
+    ],
+    "founded": [
+      "Српска православна епархија канадска формирана је одлуком Светог архијерејског сабора Српске православне цркве 26. маја 1983. године"
+    ]
   },
   "sr-dabar-bosna": {
     "emails": [
@@ -10788,7 +11107,8 @@
       "https://uocofusa.org/",
       "https://ec-patr.org/entities/orthodoksoi-oykranoi-stis-ipa/",
       "https://www.uocofusa.org/history"
-    ]
+    ],
+    "local": "Українська Православна Церква США"
   },
   "uoc-vinnytsia": {
     "emails": [
@@ -10906,9 +11226,10 @@
       "The first \"Sobor\" took place anyway on December 28, 1918"
     ],
     "sources": [
-      "https://www.uocc.ca/contact/",
       "https://ec-patr.org/entities/ukrainian-orthodox-church-in-canada/",
-      "https://www.uocc.ca/about/history/"
-    ]
+      "https://www.uocc.ca/about/history/",
+      "https://www.uocc.ca/press-release-edmonton-03-04-october-2026-his-eminence-metropolitan-ilarion-presides-over-moleben-for-members-of-the-ukrainian-womens-association-of-canada-in-alberta-on-the-occasion-of/"
+    ],
+    "local": "Українська Православна Церква Канади"
   }
 }
