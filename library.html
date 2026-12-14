@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="plithos-build" content="2026-11-15bn">
+<meta charset="utf-8"><meta name="plithos-build" content="2026-12-13a">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Plithos: Orthodox Library of the Fathers and Scripture</title>
 <meta name="description" content="The Orthodox Library: the writings of the Holy Fathers and Holy Scripture, read whole - the Apostolic Fathers, the councils and their canons, the ascetic and dogmatic works, and the books of the Old and New Testaments.">
@@ -1909,6 +1909,7 @@ function syncContentSelect(){
   var sel=document.getElementById("contentsel"); if(!sel||sel.options.length===0) return;
   var v="";
   if(activeSection==="liturgy"&&currentLit) v="l:"+currentLit;
+  else if(activeSection==="liturgy"&&current) v="w:"+current;
   else if(activeSection==="servicebooks"&&!current) v="guide:"+serviceGuideView;
   else if(activeSection==="scripture"&&scripLastNr) v="ob:"+scripLastNr;
   else if(activeSection==="nt"&&ntLastBook) v="nb:"+ntLastBook;
@@ -2101,7 +2102,7 @@ function renderCatalogSection(cls){
       }});
     });
     WORKS.filter(function(w){return w.source_class==="liturgical"&&!isAkathist(w)&&!isServiceBook(w)&&!liturgyGroupOf(w.work_id);}).forEach(function(w){
-      items.push({value:"k:"+shelfKey(w),label:catalogTitle(w)+" ("+langName(w.language||"en")+")",open:function(){openWork(w.work_id);}});
+      items.push({value:"w:"+w.work_id,label:catalogTitle(w)+" ("+langName(w.language||"en")+")",open:function(){openWork(w.work_id);}});
     });
   } else {
     shelf().filter(function(e){return e.w.source_class===cls;}).sort(function(a,b){return a.title.localeCompare(b.title);}).forEach(function(e){
