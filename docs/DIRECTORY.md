@@ -661,6 +661,19 @@ once a Church's list has stopped moving. A row that reads English for a while
 is visibly unfinished; a row nobody was asked to name is invisibly unfinished,
 and that is the failure worth designing against.
 
+**Category and specific type are separate filters.** Category is for broad
+directory groups such as dioceses, deaneries, parishes and monasteries.
+Specific type uses the designation in the sources, such as eparchy,
+metropolis or chapel. The directories of the Orthodox Church in America
+and the Greek Orthodox Archdiocese of America demonstrate how names and
+structures vary by jurisdiction. A deanery is distinct from its diocese.
+Stavropegic monasteries appear under Monasteries even when they are listed
+directly under a patriarchate. The parent relationship supplies the
+jurisdiction and the broad category does not imply precedence.
+
+- [Orthodox Church in America statute](https://www.oca.org/statute/article-vii)
+- [Greek Orthodox Archdiocese regulations](https://www.goarch.org/documents/32058/3058354/2019%2BRegulations.pdf#page=11)
+
 **Monasteries are a filter, not a section.** They are rows like any other
 with `kind` set, so country, jurisdiction and kind are three filters over
 one list. A separate section would duplicate every filter and split the

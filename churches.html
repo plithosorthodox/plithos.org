@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="plithos-build" content="2026-12-13e"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"><meta name="plithos-build" content="2026-12-14a"><meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI0NyIgZmlsbD0iIzZlMmIzYiIvPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YyZWNlMCIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0iYnV0dCIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciI+PGxpbmUgeDE9IjQ1IiB5MT0iMjAiIHgyPSI0NSIgeTI9IjgyIi8+PGxpbmUgeDE9IjMwIiB5MT0iNTEiIHgyPSI2MCIgeTI9IjUxIi8+PHBhdGggZD0iTTQ1LDIwIEM2MSwyMCA2NywyNiA2NywzMyBDNjcsNDAgNjEsNDYgNDUsNDYiLz48L2c+PC9zdmc+">
 <title>Plithos: The Orthodox Churches of the World</title>
 <script>var PL_TITLE=document.title;</script>
@@ -214,8 +214,8 @@ footer .cpy{font-family:var(--mono);font-size:11.5px;letter-spacing:.09em;color:
     <label class="filtercontrol"><span class="filterlabel" data-t="countryFilter">Country</span><select id="countryfilter"></select></label>
     <label class="filtercontrol" id="regioncontrol"><span class="filterlabel" data-t="regionFilter">State or province</span><select id="regionfilter"></select></label>
     <label class="filtercontrol"><span class="filterlabel" data-t="jurisdictionFilter">Jurisdiction</span><select id="jurisdictionfilter"></select></label>
-    <label class="filtercontrol"><span class="filterlabel" data-t="kindFilter">Body type</span><select id="kindfilter"></select></label>
-    <label class="filtercontrol"><span class="filterlabel" data-t="rankFilter">Rank</span><select id="rankfilter"></select></label>
+    <label class="filtercontrol"><span class="filterlabel" data-t="kindFilter">Category</span><select id="kindfilter"></select></label>
+    <label class="filtercontrol"><span class="filterlabel" data-t="rankFilter">Specific type</span><select id="rankfilter"></select></label>
     <label class="filtercontrol"><span class="filterlabel" data-t="contactFilter">Contact details</span><select id="contactfilter"></select></label>
     <label class="filtercontrol"><span class="filterlabel" data-t="listedFilter">Directory entries</span><select id="listedfilter"></select></label>
   </div>
@@ -459,7 +459,7 @@ function hits(r){
   if(country && r.country!==country) return false;
   if(region && r._region!==region) return false;
   if(jurisdiction && jurisdictionId(r)!==jurisdiction) return false;
-  if(kind && (r.kind||"")!==kind) return false;
+  if(kind && filterCategory(r)!==kind) return false;
   if(rank && (r.rank||"")!==rank) return false;
   if(listed && listedBand(jurisdictionCount(jurisdictionId(r)))!==listed) return false;
   if(contact==="email"&&!(r.emails&&r.emails.length)) return false;
@@ -479,6 +479,15 @@ function hits(r){
     r._searchLang=lang;
   }
   return matchesWords(r._searchText);
+}
+
+function filterCategory(r){
+  if(r.kind==="diocese"){
+    if(r.rank==="Deanery") return "deanery";
+    if(r.rank==="Stavropegion"||
+       /Stavropegic Monastery$/.test(r.rank||"")) return "monastery";
+  }
+  return r.kind;
 }
 
 function rowKind(r){
@@ -885,6 +894,7 @@ function renderFilters(){
   host.onchange=function(){ jurisdiction=this.value; refresh(); };
 
   var kinds=[["",t("all")],["church",t("gauto")],["autonomous",t("gnom")],["diocese",t("kindDioceses")],
+             ["deanery",t("kindDeaneries")||"Deaneries"],["seat",t("kindSees")||"Episcopal sees"],
              ["parish",t("kindParishes")],["monastery",t("kindMonasteries")]];
   html="";
   kinds.forEach(function(k){
@@ -1090,7 +1100,7 @@ function grab(u){
   },function(){ return null; });
 }
 
-Promise.all([grab("data/directory.v1.json"),grab("data/directory-i18n.v1.json")])
+Promise.all([grab("data/directory.v1.json"),grab("data/directory-i18n.v1.json?categories=1")])
   .then(function(a){
     if(!a[0]||!a[1]){ $("rows").innerHTML='<div class="empty">The directory could not be loaded.</div>'; return; }
     DIR=a[0]; W={langs:a[1].langs}; for(var k in a[1].w) W[k]=a[1].w[k];
