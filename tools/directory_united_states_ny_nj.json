@@ -1,0 +1,1075 @@
+{
+  "v": 1,
+  "country": "US",
+  "checked": "2026-12-14",
+  "rows_by_parent": {
+    "acrod": [
+      {
+        "id": "us-nj-acrod-0004",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Mary's Church",
+        "local": "St. Mary's Church",
+        "seat": "Bayonne",
+        "country": "US",
+        "address": [
+          "90 West 30th St.",
+          "Bayonne, NJ 07002"
+        ],
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?city=&clergy=&deanery=-1&parish=&searchType=parish&state=NJ",
+          "https://www.acrod.org/directories/parishview?parish=0004"
+        ],
+        "checked": "2026-12-14",
+        "phones": [
+          "(201) 436-5549"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/search/parishes?city=&clergy=&deanery=-1&parish=&searchType=parish&state=NJ",
+          "https://www.acrod.org/directories/parishview?parish=0004"
+        ],
+        "contact_checked": "2026-12-14",
+        "emails": [
+          "padrefencik@optonline.net"
+        ]
+      },
+      {
+        "id": "us-nj-acrod-0005",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Baptist Church",
+        "local": "St. John the Baptist Church",
+        "seat": "Rahway",
+        "country": "US",
+        "address": [
+          "211 West Grand Avenue",
+          "Rahway, NJ 07065"
+        ],
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?city=&clergy=&deanery=-1&parish=&searchType=parish&state=NJ",
+          "https://www.acrod.org/directories/parishview?parish=0005",
+          "https://www.saintjohnsorthodoxchurch.org/"
+        ],
+        "checked": "2026-12-14",
+        "phones": [
+          "(732)382-8844"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/search/parishes?city=&clergy=&deanery=-1&parish=&searchType=parish&state=NJ",
+          "https://www.acrod.org/directories/parishview?parish=0005"
+        ],
+        "contact_checked": "2026-12-14",
+        "site": "https://www.saintjohnsorthodoxchurch.org/",
+        "emails": [
+          "frandrew@comcast.net"
+        ]
+      },
+      {
+        "id": "us-nj-acrod-0006",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Church",
+        "seat": "Elizabeth",
+        "country": "US",
+        "address": [
+          "668 South Broad Street",
+          "Elizabeth, NJ 07202"
+        ],
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?city=&clergy=&deanery=-1&parish=&searchType=parish&state=NJ",
+          "https://www.acrod.org/directories/parishview?parish=0006"
+        ],
+        "checked": "2026-12-14",
+        "phones": [
+          "(908) 354-1384"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/search/parishes?city=&clergy=&deanery=-1&parish=&searchType=parish&state=NJ",
+          "https://www.acrod.org/directories/parishview?parish=0006"
+        ],
+        "contact_checked": "2026-12-14",
+        "emails": [
+          "FrPrib91@yahoo.com"
+        ]
+      },
+      {
+        "id": "us-nj-acrod-0007",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Paul the Apostle Church",
+        "local": "St. Paul the Apostle Church",
+        "seat": "Freehold",
+        "country": "US",
+        "address": [
+          "24 Burke Road",
+          "Freehold, NJ 07728"
+        ],
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?city=&clergy=&deanery=-1&parish=&searchType=parish&state=NJ",
+          "https://www.acrod.org/directories/parishview?parish=0007",
+          "https://www.spaoc.org/"
+        ],
+        "checked": "2026-12-14",
+        "phones": [
+          "732-358-7280"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/search/parishes?city=&clergy=&deanery=-1&parish=&searchType=parish&state=NJ",
+          "https://www.acrod.org/directories/parishview?parish=0007"
+        ],
+        "contact_checked": "2026-12-14",
+        "site": "https://www.spaoc.org/",
+        "emails": [
+          "stpaulacrod@gmail.com"
+        ]
+      },
+      {
+        "id": "us-nj-acrod-0008",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saints Peter & Paul Church",
+        "local": "Saints Peter & Paul Church",
+        "seat": "Rockaway",
+        "country": "US",
+        "address": [
+          "66 Beach Street",
+          "Rockaway, NJ 07866"
+        ],
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?city=&clergy=&deanery=-1&parish=&searchType=parish&state=NJ",
+          "https://www.acrod.org/directories/parishview?parish=0008",
+          "https://www.ssppacrod.org/"
+        ],
+        "checked": "2026-12-14",
+        "phones": [
+          "(973) 627-1462"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/search/parishes?city=&clergy=&deanery=-1&parish=&searchType=parish&state=NJ",
+          "https://www.acrod.org/directories/parishview?parish=0008"
+        ],
+        "contact_checked": "2026-12-14",
+        "site": "https://www.ssppacrod.org/",
+        "emails": [
+          "fatherstagon@yahoo.com"
+        ]
+      },
+      {
+        "id": "us-nj-acrod-0010",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Baptist Church",
+        "local": "St. John the Baptist Church",
+        "seat": "Perth Amboy",
+        "country": "US",
+        "address": [
+          "145 Broad Street",
+          "Perth Amboy, NJ 08861"
+        ],
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?city=&clergy=&deanery=-1&parish=&searchType=parish&state=NJ",
+          "https://www.acrod.org/directories/parishview?parish=0010",
+          "https://www.sjacrod.org/"
+        ],
+        "checked": "2026-12-14",
+        "phones": [
+          "(732) 826-4442"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/search/parishes?city=&clergy=&deanery=-1&parish=&searchType=parish&state=NJ",
+          "https://www.acrod.org/directories/parishview?parish=0010"
+        ],
+        "contact_checked": "2026-12-14",
+        "site": "https://www.sjacrod.org/"
+      },
+      {
+        "id": "us-nj-acrod-0084",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St Euphrosynia Belarusian Orthodox Church",
+        "local": "St Euphrosynia Belarusian Orthodox Church",
+        "seat": "South River",
+        "country": "US",
+        "address": [
+          "284 Whitehead Avenue",
+          "South River, NJ 08882"
+        ],
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?city=&clergy=&deanery=-1&parish=&searchType=parish&state=NJ",
+          "https://www.acrod.org/directories/parishview?parish=0084",
+          "https://steuphrosynianj.info/"
+        ],
+        "checked": "2026-12-14",
+        "phones": [
+          "(732) 257-5007"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/search/parishes?city=&clergy=&deanery=-1&parish=&searchType=parish&state=NJ",
+          "https://www.acrod.org/directories/parishview?parish=0084"
+        ],
+        "contact_checked": "2026-12-14",
+        "site": "https://steuphrosynianj.info/",
+        "emails": [
+          "kgavrilkin@yahoo.com"
+        ]
+      },
+      {
+        "id": "us-nj-acrod-0009",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Ghost Church",
+        "local": "Holy Ghost Church",
+        "seat": "Manville",
+        "country": "US",
+        "address": [
+          "249 South 7th Avenue",
+          "Manville, NJ 08835"
+        ],
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?city=&clergy=&deanery=-1&parish=&searchType=parish&state=NJ",
+          "https://www.acrod.org/directories/parishview?parish=0009",
+          "https://www.holyghostorthodoxchurch.com/"
+        ],
+        "checked": "2026-12-14",
+        "phones": [
+          "(908) 725-3385"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/search/parishes?city=&clergy=&deanery=-1&parish=&searchType=parish&state=NJ",
+          "https://www.acrod.org/directories/parishview?parish=0009"
+        ],
+        "contact_checked": "2026-12-14",
+        "site": "https://www.holyghostorthodoxchurch.com/",
+        "emails": [
+          "kellis919@aol.com"
+        ]
+      }
+    ],
+    "ru-eastern-america-rocor": [
+      {
+        "id": "us-nj-rocor-3",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Hermitage of the Holy Protection",
+        "local": "The Hermitage of the Holy Protection",
+        "dedication": "Holy Protection",
+        "seat": "Buena",
+        "country": "US",
+        "address": [
+          "333 Weymouth Road",
+          "Buena, NJ 08310"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NJ",
+          "https://eadiocese.org/parishes?id=3&type=details",
+          "https://buenarocor.org/"
+        ],
+        "checked": "2026-12-14",
+        "site": "https://buenarocor.org/",
+        "phones": [
+          "856-391-9330"
+        ],
+        "emails": [
+          "info@buenarocor.org"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=3&type=details"
+        ],
+        "contact_checked": "2026-12-14"
+      },
+      {
+        "id": "us-nj-rocor-12",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Russian Orthodox Church",
+        "dedication": "Holy Trinity",
+        "seat": "Vineland",
+        "country": "US",
+        "address": [
+          "2211 W Landis Avenue",
+          "Vineland, NJ 08360"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NJ",
+          "https://eadiocese.org/parishes?id=12&type=details",
+          "https://holytrinityvineland.org/schedule"
+        ],
+        "checked": "2026-12-14",
+        "site": "https://holytrinityvineland.org/",
+        "phones": [
+          "(856) 696-1579"
+        ],
+        "emails": [
+          "oca33@comcast.net"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=12&type=details"
+        ],
+        "contact_checked": "2026-12-14",
+        "services": [
+          "Sunday Воскресенье 10:00am - Liturgy / Литургия",
+          "Saturday Суббота 6:00pm - Vigil / Всенощное бдение"
+        ]
+      },
+      {
+        "id": "us-nj-rocor-6",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Virgin Protection Church",
+        "local": "Храм Покрова Пресвятой Богородицы",
+        "dedication": "Покрова Пресвятой Богородицы",
+        "seat": "New Brunswick",
+        "country": "US",
+        "address": [
+          "301 Handy Street",
+          "New Brunswick, NJ 08901-2942"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NJ",
+          "https://eadiocese.org/parishes?id=6&type=details",
+          "https://pokrovchurch.net/schedule/"
+        ],
+        "checked": "2026-12-14",
+        "site": "https://pokrovchurch.net/",
+        "phones": [
+          "(732) 271-8737",
+          "908 510-27-14"
+        ],
+        "emails": [
+          "rev.leonid@pokrovchurch.net"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=6&type=details",
+          "https://pokrovchurch.net/contact/"
+        ],
+        "contact_checked": "2026-12-14",
+        "services": [
+          "Часы, Литургия 9:00 утра"
+        ]
+      },
+      {
+        "id": "us-nj-rocor-7",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Our Lady of Kazan Church",
+        "local": "Our Lady of Kazan Russian Orthodox Church",
+        "dedication": "Our Lady of Kazan",
+        "seat": "Newark",
+        "country": "US",
+        "address": [
+          "70-78 Heller Parkway",
+          "Newark, NJ 07104-2234"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NJ",
+          "https://eadiocese.org/parishes?id=7&type=details",
+          "https://www.ourladyofkazan.org/"
+        ],
+        "checked": "2026-12-14",
+        "site": "https://www.ourladyofkazan.org/",
+        "phones": [
+          "973-508-7651"
+        ],
+        "emails": [
+          "paterasmarkos@hotmail.com"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=7&type=details"
+        ],
+        "contact_checked": "2026-12-14"
+      },
+      {
+        "id": "us-nj-rocor-1",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. Alexander Nevsky Cathedral",
+        "local": "St. Alexander Nevsky Cathedral",
+        "dedication": "St. Alexander Nevsky",
+        "seat": "Howell",
+        "country": "US",
+        "address": [
+          "200 Alexander Avenue",
+          "Howell, NJ 07731"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NJ",
+          "https://eadiocese.org/parishes?id=1&type=details",
+          "https://stalexandernevskycathedral.com/our-churches/"
+        ],
+        "checked": "2026-12-14",
+        "site": "https://stalexandernevskycathedral.com/",
+        "phones": [
+          "732-364-3330"
+        ],
+        "emails": [
+          "nevskysobor@gmail.com"
+        ],
+        "contact_sources": [
+          "https://stalexandernevskycathedral.com/contact-us/"
+        ],
+        "contact_checked": "2026-12-14",
+        "founded": [
+          "The cornerstone was laid in 1936 in honor of the Great Prince St. Alexander Nevsky.",
+          "The Great Blessing of the new cathedral, dedicated to St. Alexander Nevsky, took place on October 18, 1997."
+        ]
+      },
+      {
+        "id": "us-nj-rocor-10",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Elizabeth the New Martyr Church",
+        "local": "Saint Elizabeth the New Martyr Orthodox Church",
+        "dedication": "Saint Elizabeth the New Martyr",
+        "seat": "Rocky Hill",
+        "country": "US",
+        "address": [
+          "38 Princeton Avenue",
+          "Rocky Hill, NJ 08553"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NJ",
+          "https://eadiocese.org/parishes?id=10&type=details",
+          "https://www.saint-elizabeths.org/"
+        ],
+        "checked": "2026-12-14",
+        "site": "https://www.saint-elizabeths.org/",
+        "phones": [
+          "(908) 203-1252"
+        ],
+        "emails": [
+          "FrDavidStraut@gmail.com"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=10&type=details"
+        ],
+        "contact_checked": "2026-12-14",
+        "languages": [
+          "English"
+        ],
+        "founded": [
+          "Founded in 1998 in Somerville, New Jersey"
+        ]
+      },
+      {
+        "id": "us-nj-rocor-4",
+        "parent": "us-nj-rocor-1",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George's Church",
+        "dedication": "St. George",
+        "seat": "Howell",
+        "country": "US",
+        "address": [
+          "57 East Third Street",
+          "Howell, NJ 07731"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NJ",
+          "https://eadiocese.org/parishes?id=4&type=details",
+          "https://stalexandernevskycathedral.com/our-churches/"
+        ],
+        "checked": "2026-12-14",
+        "phones": [
+          "(732) 948-9939"
+        ],
+        "emails": [
+          "batushkaoc@gmail.com"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=4&type=details"
+        ],
+        "contact_checked": "2026-12-14",
+        "services": [
+          "Services held once a month in English and Slavonic."
+        ],
+        "languages": [
+          "English",
+          "Slavonic"
+        ],
+        "founded": [
+          "The parish was founded in 1959 by a group of Russian Cossacks"
+        ]
+      },
+      {
+        "id": "us-nj-rocor-117",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "St. John the Baptist Cossack Cemetery Chapel",
+        "local": "St. John the Baptist Cossack Cemetery Chapel",
+        "dedication": "St. John the Baptist",
+        "seat": "Jackson",
+        "country": "US",
+        "address": [
+          "316 Cassville Road",
+          "Jackson, NJ 08527"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NJ",
+          "https://eadiocese.org/parishes?id=117&type=details"
+        ],
+        "checked": "2026-12-14"
+      },
+      {
+        "id": "us-nj-rocor-110",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Michael Church",
+        "local": "St Michael Orthodox Church",
+        "dedication": "Saint Michael",
+        "seat": "Wayne",
+        "country": "US",
+        "address": [
+          "171 Colfax Road",
+          "Wayne, NJ 07470"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NJ",
+          "https://eadiocese.org/parishes?id=110&type=details",
+          "https://stmichaelroc.org/"
+        ],
+        "checked": "2026-12-14",
+        "site": "https://stmichaelroc.org/",
+        "phones": [
+          "(862) 763-1434"
+        ],
+        "emails": [
+          "georgezel@msn.com"
+        ],
+        "contact_sources": [
+          "https://stmichaelroc.org/"
+        ],
+        "contact_checked": "2026-12-14"
+      },
+      {
+        "id": "us-nj-rocor-2",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Panteleimon Church",
+        "local": "St. Panteleimon Church",
+        "dedication": "St. Panteleimon",
+        "seat": "Branchville",
+        "country": "US",
+        "address": [
+          "67 Mountain Trail",
+          "Branchville, NJ 07826"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NJ",
+          "https://eadiocese.org/parishes?id=2&type=details"
+        ],
+        "checked": "2026-12-14",
+        "phones": [
+          "(973) 948-5392"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=2&type=details"
+        ],
+        "contact_checked": "2026-12-14"
+      },
+      {
+        "id": "us-nj-rocor-5",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Vladimir Memorial Church",
+        "local": "St. Vladimir Memorial Church",
+        "dedication": "St. Vladimir",
+        "seat": "Jackson",
+        "country": "US",
+        "address": [
+          "134 Perrineville Road",
+          "Jackson, NJ 08527-4722"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NJ",
+          "https://eadiocese.org/parishes?id=5&type=details",
+          "https://stvladnj.org/"
+        ],
+        "checked": "2026-12-14",
+        "site": "https://stvladnj.org/",
+        "phones": [
+          "(732) 928-1248"
+        ],
+        "emails": [
+          "srgldkvsky@yahoo.com"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=5&type=details"
+        ],
+        "contact_checked": "2026-12-14",
+        "services": [
+          "Every Sunday we serve Divine Liturgy."
+        ]
+      }
+    ],
+    "uoc-usa": [
+      {
+        "id": "us-ny-uoc-brooklyn-holy-trinity",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Holy Trinity Parish",
+        "local": "Holy Trinity Parish",
+        "dedication": "Holy Trinity",
+        "seat": "Brooklyn",
+        "country": "US",
+        "address": [
+          "185 S. 5th St.",
+          "Brooklyn, NY 11211"
+        ],
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NY",
+          "https://htcuoc.com/Contact.html",
+          "https://htcuoc.com/Home-page-Eng.php"
+        ],
+        "checked": "2026-12-14",
+        "phones": [
+          "718-388-4723"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes#NY",
+          "https://htcuoc.com/Contact.html"
+        ],
+        "contact_checked": "2026-12-14",
+        "site": "https://htcuoc.com/Home-page-Eng.php",
+        "emails": [
+          "htcbrooklyn@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ny-uoc-brooklyn-saint-panteleimon",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "St. Panteleimon Parish",
+        "local": "St. Panteleimon Parish",
+        "dedication": "St. Panteleimon",
+        "seat": "Brooklyn",
+        "country": "US",
+        "address": [
+          "1724 Avenue P",
+          "Brooklyn, NY 11229"
+        ],
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NY",
+          "https://ukrainianorthodoxchurchofusa.org/news/4409/glorifying-god-through-service-and-sacrifice-holy/"
+        ],
+        "checked": "2026-12-14",
+        "phones": [
+          "848-702-6481"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes#NY"
+        ],
+        "contact_checked": "2026-12-14"
+      },
+      {
+        "id": "us-ny-uoc-cheektowaga-holy-trinity",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Holy Trinity Parish",
+        "local": "Holy Trinity Parish",
+        "dedication": "Holy Trinity",
+        "seat": "Cheektowaga",
+        "country": "US",
+        "address": [
+          "200 Como Park Blvd",
+          "Cheektowaga, NY 14227"
+        ],
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NY",
+          "https://www.holytrinitybuffalo.com/contact-us/",
+          "https://www.holytrinitybuffalo.com/"
+        ],
+        "checked": "2026-12-14",
+        "phones": [
+          "7166840738"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes#NY"
+        ],
+        "contact_checked": "2026-12-14",
+        "site": "https://www.holytrinitybuffalo.com/"
+      },
+      {
+        "id": "us-ny-uoc-glen-spey-peter-paul",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Sts. Peter & Paul Parish",
+        "local": "Sts. Peter & Paul Parish",
+        "dedication": "Sts. Peter and Paul",
+        "seat": "Glen Spey",
+        "country": "US",
+        "address": [
+          "329 High Rd (Co Route 41)",
+          "Glen Spey, NY 12737"
+        ],
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NY",
+          "https://www.uocofusa.org/news/3633/Ukrainian%2BOrthodox%2BFaithful%2Bof%2BGlen%2BSpey%2C%2BNY%2BMark%2Bthe%2B50th%2BAnniversary%2Bof%2BSts%2BPeter%2Band%2BPaul%2BUkrainian%2BOrthodox%2BParish%2BCommunity"
+        ],
+        "checked": "2026-12-14",
+        "phones": [
+          "267-240-5928"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes#NY"
+        ],
+        "contact_checked": "2026-12-14"
+      },
+      {
+        "id": "us-ny-uoc-herkimer-saint-mary-protectress",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "St. Mary Protectress Parish",
+        "local": "St. Mary Protectress Parish",
+        "dedication": "Protection of the Theotokos",
+        "seat": "Herkimer",
+        "country": "US",
+        "address": [
+          "326 Moore Ave",
+          "Herkimer, NY 13350"
+        ],
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NY"
+        ],
+        "checked": "2026-12-14",
+        "phones": [
+          "315-866-1336"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes#NY"
+        ],
+        "contact_checked": "2026-12-14"
+      },
+      {
+        "id": "us-ny-uoc-hudson-saint-michael",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "St. Michael Parish",
+        "local": "St. Michael Parish",
+        "dedication": "St. Michael",
+        "seat": "Hudson",
+        "country": "US",
+        "address": [
+          "59 Partition St",
+          "Hudson, NY 12534"
+        ],
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NY",
+          "https://www.facebook.com/pages/St-Michaels-Ukrainian-Orthodox-Church/120606854619243"
+        ],
+        "checked": "2026-12-14",
+        "phones": [
+          "518-828-3121"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes#NY"
+        ],
+        "contact_checked": "2026-12-14",
+        "site": "https://www.facebook.com/pages/St-Michaels-Ukrainian-Orthodox-Church/120606854619243"
+      },
+      {
+        "id": "us-ny-uoc-jamaica-saint-andrei",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "St. Andrei Parish",
+        "local": "St. Andrei Parish",
+        "dedication": "St. Andrew",
+        "seat": "Jamaica",
+        "country": "US",
+        "address": [
+          "90-34 139th St",
+          "Jamaica, NY 11435"
+        ],
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NY"
+        ],
+        "checked": "2026-12-14",
+        "phones": [
+          "917-648-1772"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes#NY"
+        ],
+        "contact_checked": "2026-12-14"
+      },
+      {
+        "id": "us-ny-uoc-johnson-city-john-baptist",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "St. John the Baptist Parish",
+        "local": "St. John the Baptist Parish",
+        "dedication": "St. John the Baptist",
+        "seat": "Johnson City",
+        "country": "US",
+        "address": [
+          "1 St. Johns PKY",
+          "Johnson City, NY 13790"
+        ],
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NY",
+          "https://stjohnuoc.org/contact-us",
+          "https://stjohnuoc.org/bulletin-may-28-2023"
+        ],
+        "checked": "2026-12-14",
+        "phones": [
+          "607-797-1584"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes#NY",
+          "https://stjohnuoc.org/bulletin-may-28-2023"
+        ],
+        "contact_checked": "2026-12-14",
+        "site": "https://stjohnuoc.org/",
+        "emails": [
+          "fr.i.synevskyy@uocofusa.org"
+        ]
+      },
+      {
+        "id": "us-ny-uoc-new-york-all-saints",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "All Saints Parish",
+        "local": "All Saints Parish",
+        "dedication": "All Saints",
+        "seat": "New York",
+        "country": "US",
+        "address": [
+          "206 E 11th St",
+          "New York, NY 10003"
+        ],
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NY",
+          "https://www.allsaintschurchny.org/contact",
+          "https://www.allsaintschurchny.org/"
+        ],
+        "checked": "2026-12-14",
+        "phones": [
+          "914-208-5197"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes#NY",
+          "https://www.allsaintschurchny.org/contact"
+        ],
+        "contact_checked": "2026-12-14",
+        "site": "https://www.allsaintschurchny.org/",
+        "emails": [
+          "allsaintschurchny@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ny-uoc-new-york-holy-trinity-cathedral",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Holy Trinity Cathedral",
+        "local": "Holy Trinity Cathedral",
+        "dedication": "Holy Trinity",
+        "seat": "New York",
+        "country": "US",
+        "address": [
+          "359 Broome St",
+          "New York, NY 10013"
+        ],
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NY",
+          "https://uocofusa.org/news_260606_1"
+        ],
+        "checked": "2026-12-14",
+        "phones": [
+          "212-226-4351"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes#NY"
+        ],
+        "contact_checked": "2026-12-14"
+      },
+      {
+        "id": "us-ny-uoc-new-york-saint-volodymyr-cathedral",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. Volodymyr Cathedral",
+        "local": "St. Volodymyr Cathedral",
+        "dedication": "St. Volodymyr",
+        "seat": "New York",
+        "country": "US",
+        "address": [
+          "160 West 82nd St",
+          "New York, NY 10024"
+        ],
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NY",
+          "https://stvuoc.org/contact/",
+          "https://stvuoc.org/"
+        ],
+        "checked": "2026-12-14",
+        "phones": [
+          "212-873-8550"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes#NY",
+          "https://stvuoc.org/contact/"
+        ],
+        "contact_checked": "2026-12-14",
+        "site": "https://stvuoc.org/",
+        "emails": [
+          "stvolodymyr@stvuoc.org"
+        ]
+      },
+      {
+        "id": "us-ny-uoc-rochester-saint-mary-protectress",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "St. Mary Protectress Parish",
+        "local": "St. Mary Protectress Parish",
+        "dedication": "Protection of the Theotokos",
+        "seat": "Rochester",
+        "country": "US",
+        "address": [
+          "3176 St. Paul Blvd",
+          "Rochester, NY 14617"
+        ],
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NY",
+          "https://www.stmarysuoc.org/contact",
+          "https://www.stmarysuoc.org/"
+        ],
+        "checked": "2026-12-14",
+        "phones": [
+          "585-633-0931"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes#NY",
+          "https://www.stmarysuoc.org/contact"
+        ],
+        "contact_checked": "2026-12-14",
+        "site": "https://www.stmarysuoc.org/",
+        "emails": [
+          "fr.igor@yahoo.com"
+        ]
+      },
+      {
+        "id": "us-ny-uoc-troy-saint-nicholas",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "St. Nicholas Parish",
+        "local": "St. Nicholas Parish",
+        "dedication": "St. Nicholas",
+        "seat": "Troy",
+        "country": "US",
+        "address": [
+          "376 Third St",
+          "Troy, NY 12180"
+        ],
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NY",
+          "https://www.stnicholasuoc.org/contactinformation",
+          "https://www.stnicholasuoc.org/files/September-2025.pdf#page=1"
+        ],
+        "checked": "2026-12-14",
+        "phones": [
+          "518-274-5482"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes#NY",
+          "https://www.stnicholasuoc.org/files/September-2025.pdf#page=1"
+        ],
+        "contact_checked": "2026-12-14",
+        "site": "https://www.stnicholasuoc.org/",
+        "emails": [
+          "troy@stnicholasuoc.org"
+        ]
+      },
+      {
+        "id": "us-ny-uoc-warners-saint-luke",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "St. Luke Parish",
+        "local": "St. Luke Parish",
+        "dedication": "St. Luke",
+        "seat": "Warners",
+        "country": "US",
+        "address": [
+          "3290 Warners Rd",
+          "Warners, NY 13164"
+        ],
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NY",
+          "https://www.stlukesuoc.org/home"
+        ],
+        "checked": "2026-12-14",
+        "phones": [
+          "315-468-1981"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes#NY",
+          "https://www.stlukesuoc.org/home"
+        ],
+        "contact_checked": "2026-12-14",
+        "site": "https://www.stlukesuoc.org/home",
+        "emails": [
+          "andryshkiv2@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ny-uoc-west-islip-peter-paul",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Sts. Peter and Paul UOM",
+        "local": "Sts. Peter and Paul UOM",
+        "dedication": "Sts. Peter and Paul",
+        "seat": "West Islip",
+        "country": "US",
+        "address": [
+          "64 Higbie Lane",
+          "West Islip, NY 11795"
+        ],
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NY",
+          "https://www.uocofusa.org/news/2196/consecration-of-restored-sts-peter-and-paul/"
+        ],
+        "checked": "2026-12-14",
+        "phones": [
+          "631-754-1573"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes#NY"
+        ],
+        "contact_checked": "2026-12-14"
+      }
+    ]
+  }
+}

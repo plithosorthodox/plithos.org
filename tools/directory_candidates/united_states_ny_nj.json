@@ -1,0 +1,226 @@
+{
+  "acrod": {
+    "v": 1,
+    "country": "US",
+    "states": [
+      "NJ"
+    ],
+    "checked": "2026-12-14",
+    "scope": "New Jersey worship bodies in the American Carpatho-Russian Orthodox Diocese of North America.",
+    "current_roster": {
+      "sources": [
+        "https://www.acrod.org/directories/search/parishes?city=&clergy=&deanery=-1&parish=&searchType=parish&state=NJ"
+      ],
+      "listed": 8,
+      "proposed": 8,
+      "held": 0,
+      "with_own_sites": 6,
+      "with_public_email": 7,
+      "with_public_phone": 8
+    },
+    "candidates": []
+  },
+  "ru-eastern-america-rocor": {
+    "v": 1,
+    "country": "US",
+    "states": [
+      "NJ"
+    ],
+    "checked": "2026-12-14",
+    "scope": "Current ROCOR Eastern American Diocese worship bodies in New Jersey. Other New Jersey jurisdictions are outside this audit.",
+    "current_roster": {
+      "sources": [
+        "https://eadiocese.org/churches?ds_state=NJ",
+        "https://eadiocese.org/churches?ds_deanery=New+Jersey+Deanery"
+      ],
+      "listed": 12,
+      "proposed": 11,
+      "held": 1,
+      "with_own_sites": 8,
+      "with_public_email": 9,
+      "with_public_phone": 10
+    },
+    "assembly_comparison": {
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?searchType=parish&state=38"
+      ],
+      "listed": 13,
+      "matched": 9,
+      "held": 3,
+      "excluded_office": 1,
+      "current_roster_proposals_omitted": 2
+    },
+    "candidates": [
+      {
+        "name": "Church of the Assumption",
+        "seat": "Trenton",
+        "state": "NJ",
+        "status": "hold-current",
+        "note": "The current state directory links a diocesan profile with no street or worship contact that still names Metropolitan Hilarion as rector. The Assembly supplies 106 Jackson Street, with no recent official services or valid own site identified for this exact body.",
+        "sources": [
+          "https://eadiocese.org/parishes?id=11&type=details",
+          "https://eadiocese.org/churches?ds_state=NJ",
+          "https://www.assemblyofbishops.org/directories/parishes?searchType=parish&state=38"
+        ]
+      },
+      {
+        "name": "Sts. Cosmas and Damian Church",
+        "seat": "Passaic",
+        "state": "NJ",
+        "status": "hold-current",
+        "note": "The Assembly lists this ROCOR body at 44 Van Buren Street. The current Eastern American Diocese state and local-deanery lists omit it. Current operation and jurisdiction require a contemporary authoritative source.",
+        "sources": [
+          "https://www.assemblyofbishops.org/directories/parishes?searchType=parish&state=38",
+          "https://eadiocese.org/churches?ds_state=NJ"
+        ]
+      },
+      {
+        "name": "St. Michael's Cathedral",
+        "seat": "Paterson",
+        "state": "NJ",
+        "status": "hold-current",
+        "note": "The Assembly lists this ROCOR body at 52-56 Sherman Avenue. The current Eastern American diocesan New Jersey list omits it. It is distinct from the confirmed Wayne parish.",
+        "sources": [
+          "https://www.assemblyofbishops.org/directories/parishes?searchType=parish&state=38",
+          "https://eadiocese.org/churches?ds_state=NJ"
+        ]
+      },
+      {
+        "name": "Our Lady of Tikhvin Church",
+        "seat": "Howell",
+        "state": "NJ",
+        "status": "hold-separate-identity",
+        "note": "The cathedral identifies a named church building and services at the same address under its own parish. The diocesan roster has a single named cathedral entry for this address. Track a separate worship-location record if publishing this parish complex at building level.",
+        "sources": [
+          "https://eadiocese.org/parishes?id=1&type=details",
+          "https://stalexandernevskycathedral.com/our-churches/",
+          "https://www.assemblyofbishops.org/directories/parishes?searchType=parish&state=38"
+        ]
+      }
+    ],
+    "reconciliations": [
+      {
+        "name": "St. George Church",
+        "id": "us-nj-rocor-4",
+        "note": "The diocese lists the active church separately at a distinct street address. The cathedral documents its 2014 merger with St. Alexander's and continuing monthly services in St. George's building. Keep the location and attach it to that parish."
+      },
+      {
+        "name": "Hermitage of the Holy Protection",
+        "id": "us-nj-rocor-3",
+        "note": "The own site defines its current role as a parish, with Hermitage in its published name. The Assembly's Holy Virgin Protection in Buena is this row. It is distinct from Holy Virgin Protection in New Brunswick."
+      },
+      {
+        "name": "Diocesan Administration, Diocese of Eastern America",
+        "note": "The Assembly locator includes the diocesan office at 210 Alexander Avenue. The higher office already has an established institutional record and is outside this worship-body audit."
+      },
+      {
+        "name": "Assembly omissions",
+        "note": "The confirmed Wayne church and Jackson cemetery chapel do not appear as equivalent Assembly rows."
+      }
+    ]
+  },
+  "uoc-usa": {
+    "v": 1,
+    "country": "US",
+    "states": [
+      "NY"
+    ],
+    "checked": "2026-12-14",
+    "scope": "Ukrainian Orthodox Church of the USA congregations in New York.",
+    "current_roster": {
+      "sources": [
+        "https://www.uocofusa.org/directories_parishes#NY"
+      ],
+      "listed": 15,
+      "proposed": 15,
+      "held": 0,
+      "with_own_sites": 9,
+      "with_public_email": 7,
+      "with_public_phone": 15
+    },
+    "candidates": [
+      {
+        "name": "Sts. Peter and Paul Church, Utica",
+        "address": "813 Hamilton St, Utica, NY",
+        "reason": "The historical UOC calendar lists the body. It is absent from the current official New York parish section. No current institutional source confirms that the congregation remains active at this location.",
+        "sources": [
+          "https://uocofusa.org/files/PDF%20files_news/2015/2015-Orthodox-Daily-Calendar.pdf#page=184",
+          "https://www.uocofusa.org/directories_parishes#NY"
+        ]
+      }
+    ],
+    "reconciliations": [
+      {
+        "id": "us-ny-uoc-brooklyn-saint-panteleimon",
+        "finding": "Distinct UOC congregation with its own priest and published phone. Worships at the GOARCH Three Hierarchs building, which has its own parish contact. Add the UOC body, and preserve both as independently established congregations when the GOARCH building is added.",
+        "sources": [
+          "https://ukrainianorthodoxchurchofusa.org/news/4409/glorifying-god-through-service-and-sacrifice-holy/",
+          "https://threehierarchsbrooklynny.org/contact"
+        ]
+      },
+      {
+        "id": "us-ny-uoc-brooklyn-holy-trinity",
+        "finding": "The national directory lists this as a Brooklyn parish. Its website uses Cathedral in Ukrainian. Use the national roster rank, and preserve it as distinct from the Holy Trinity Cathedral on Broome Street.",
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NY",
+          "https://htcuoc.com/Contact.html"
+        ]
+      },
+      {
+        "id": "us-ny-uoc-new-york-saint-volodymyr-cathedral",
+        "finding": "The cathedral is also named as the Eastern Eparchy seat. Its public parish phone is in the New York section, separate from the parent office phone shown in the Eparchies section. A second seat row would duplicate this congregation.",
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NY",
+          "https://stvuoc.org/contact/"
+        ]
+      },
+      {
+        "id": "us-ny-uoc-hudson-saint-michael",
+        "finding": "The national roster links the parish's Facebook page, which answers and identifies the church. This is its individual page, with no independent domain confirmed.",
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NY",
+          "https://www.facebook.com/pages/St-Michaels-Ukrainian-Orthodox-Church/120606854619243"
+        ]
+      },
+      {
+        "id": "us-ny-uoc-jamaica-saint-andrei",
+        "finding": "The current UOC parish roster and clergy list establish the Queens congregation. It uses a Romanian-language identity. The old website host no longer resolves. The app-supported replacement domain presents a certificate error, so it is held. No dual affiliation inferred.",
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NY",
+          "https://www.uocofusa.org/directories_clergy",
+          "https://apps.apple.com/dz/app/sf%C3%A2ntul-andrei-church-ny/id6823391937"
+        ]
+      },
+      {
+        "id": "us-ny-uoc-west-islip-peter-paul",
+        "finding": "The national roster omits a spelled-out rank, but the official earlier roster and Brooklyn parish site call this a mission at the same address. The obsolete independent domain no longer resolves. The Brooklyn page is supporting evidence only.",
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NY",
+          "https://htcuoc.com/Home-page-Eng.php",
+          "https://uocofusa.org/files/PDF%20files_news/2015/2015-Orthodox-Daily-Calendar.pdf#page=184"
+        ]
+      },
+      {
+        "id": "us-ny-uoc-johnson-city-john-baptist",
+        "finding": "The currently listed priest's institutional email is explicitly published as the priest's contact in the parish bulletin. The national and parish contact pages agree on the church phone.",
+        "sources": [
+          "https://www.uocofusa.org/directories_clergy",
+          "https://stjohnuoc.org/contact-us",
+          "https://stjohnuoc.org/bulletin-may-28-2023"
+        ]
+      },
+      {
+        "id": "us-ny-uoc-warners-saint-luke",
+        "finding": "The current priest's email appears on the parish's contact panel. The phone is the national parish listing. The site also lists a different priest number and event inbox, which are unnecessary for the core parish contact.",
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NY",
+          "https://www.stlukesuoc.org/home"
+        ]
+      }
+    ],
+    "secondary": [
+      "https://www.uocofusa.org/directories_clergy",
+      "https://www.assemblyofbishops.org/directories/parishes?jur=ukr&searchType=jurisdiction"
+    ]
+  }
+}
