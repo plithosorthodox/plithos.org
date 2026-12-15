@@ -5,7 +5,7 @@
     "NJ",
     "NY"
   ],
-  "checked": "2026-12-13",
+  "checked": "2026-12-15",
   "rows_by_parent": {
     "antiochian-na": [
       {
@@ -24,20 +24,21 @@
         "dedication": "Saint Anthony the Great",
         "site": "https://www.stanthonybergen.com/",
         "sources": [
-          "https://www.antiochian.us/parishes",
-          "https://www.stanthonybergen.com/ourparish"
+          "https://www.antiochian.org/parishes",
+          "https://www.stanthonybergen.com/leadership"
         ],
-        "checked": "2026-12-13",
+        "checked": "2026-12-15",
         "emails": [
-          "stanthonyweb@gmail.com"
+          "frnicholas@stanthonybergen.com"
         ],
         "phones": [
           "201-568-8840"
         ],
         "contact_sources": [
-          "https://www.antiochian.us/parishes"
+          "https://www.antiochian.org/parishes",
+          "https://www.stanthonybergen.com/leadership"
         ],
-        "contact_checked": "2026-12-13"
+        "contact_checked": "2026-12-15"
       },
       {
         "id": "us-nj-antiochian-little-falls-st-george-church",
@@ -55,10 +56,10 @@
         "dedication": "St. George",
         "site": "https://stgeorgenj.com/",
         "sources": [
-          "https://www.antiochian.us/parishes",
+          "https://www.antiochian.org/parishes",
           "https://stgeorgenj.com/"
         ],
-        "checked": "2026-12-13",
+        "checked": "2026-12-15",
         "phones": [
           "973-256-8961"
         ],
@@ -84,10 +85,10 @@
         "dedication": "Saint Stephen the Protomartyr",
         "site": "https://www.ststephenchurch.net/",
         "sources": [
-          "https://www.antiochian.us/parishes",
+          "https://www.antiochian.org/parishes",
           "https://www.ststephenchurch.net/"
         ],
-        "checked": "2026-12-13",
+        "checked": "2026-12-15",
         "emails": [
           "saintstephenchurch609@gmail.com"
         ],
@@ -117,22 +118,22 @@
         "dedication": "St. George",
         "site": "https://www.stgeorgealbany.org/",
         "sources": [
-          "https://www.antiochian.us/parishes",
+          "https://www.antiochian.org/parishes",
           "https://www.stgeorgealbany.org/"
         ],
-        "checked": "2026-12-13",
+        "checked": "2026-12-15",
         "emails": [
           "fatherjohnvazquez@gmail.com",
-          "st.george.albany@gmail.com"
+          "saintgeorge.albany@gmail.com"
         ],
         "phones": [
           "518-462-0579"
         ],
         "contact_sources": [
-          "https://www.antiochian.us/parishes",
-          "https://www.stgeorgealbany.org/"
+          "https://www.stgeorgealbany.org/",
+          "https://www.antiochian.org/parishes"
         ],
-        "contact_checked": "2026-12-13"
+        "contact_checked": "2026-12-15"
       },
       {
         "id": "us-ny-antiochian-brooklyn-st-mary-church",
@@ -150,10 +151,10 @@
         "dedication": "St. Mary",
         "site": "https://smaoc.org/",
         "sources": [
-          "https://www.antiochian.us/parishes",
+          "https://www.antiochian.org/parishes",
           "https://smaoc.org/"
         ],
-        "checked": "2026-12-13",
+        "checked": "2026-12-15",
         "emails": [
           "churchsecretary@smaoc.org",
           "pastor@smaoc.org"
@@ -183,29 +184,32 @@
         "dedication": "St. Nicholas",
         "site": "https://stnicholascathedral.org/",
         "sources": [
-          "https://www.antiochian.us/parishes",
+          "https://www.antiochian.org/parishes",
+          "https://stnicholascathedral.org/contact",
           "https://stnicholascathedral.org/"
         ],
-        "checked": "2026-12-13",
+        "checked": "2026-12-15",
         "emails": [
-          "info@stnicholascathedral.org"
+          "info@stnicholascathedral.org",
+          "stnickcathedral@icloud.com"
         ],
         "phones": [
           "718-855-6225"
         ],
         "contact_sources": [
-          "https://www.antiochian.us/parishes",
-          "https://stnicholascathedral.org/contact"
+          "https://stnicholascathedral.org/contact",
+          "https://stnicholascathedral.org/",
+          "https://www.antiochian.org/parishes"
         ],
-        "contact_checked": "2026-12-13"
+        "contact_checked": "2026-12-15"
       },
       {
         "id": "us-ny-antiochian-florida-st-ignatius-mission",
         "parent": "antiochian-na",
         "kind": "parish",
-        "rank": "Mission",
-        "name": "St. Ignatius Mission",
-        "local": "St. Ignatius Antiochian Orthodox Church",
+        "rank": "Church",
+        "name": "St. Ignatius Church in Florida",
+        "local": "St. Ignatius Church",
         "seat": "Florida",
         "country": "US",
         "address": [
@@ -215,21 +219,21 @@
         "dedication": "St. Ignatius",
         "site": "https://stignatiusflorida.com/",
         "sources": [
-          "https://www.antiochian.us/parishes",
+          "https://www.antiochian.org/parishes",
           "https://stignatiusflorida.com/"
         ],
-        "checked": "2026-12-13",
+        "checked": "2026-12-15",
         "emails": [
-          "frgeorgekev@gmail.com"
+          "frchristophermccoy@gmail.com"
         ],
         "phones": [
           "845-651-0888"
         ],
         "contact_sources": [
-          "https://www.antiochian.us/parishes",
-          "https://stignatiusflorida.com/"
+          "https://stignatiusflorida.com/services/",
+          "https://www.antiochian.org/parishes"
         ],
-        "contact_checked": "2026-12-13"
+        "contact_checked": "2026-12-15"
       },
       {
         "id": "us-ny-antiochian-geneva-st-michael-church",
@@ -247,10 +251,10 @@
         "dedication": "St. Michael",
         "site": "https://stmichaelsgeneva.org/",
         "sources": [
-          "https://www.antiochian.us/parishes",
+          "https://www.antiochian.org/parishes",
           "https://stmichaelsgeneva.org/"
         ],
-        "checked": "2026-12-13",
+        "checked": "2026-12-15",
         "emails": [
           "inquiry@stmichaelsgeneva.org",
           "pastor@stmichaelsgeneva.org"
@@ -281,22 +285,21 @@
         "site": "https://stjameschurchny.weebly.com/",
         "styled": "St. James Antiochian Orthodox Church",
         "sources": [
-          "https://www.antiochian.us/parishes",
+          "https://www.antiochian.org/parishes",
           "https://stjameschurchny.weebly.com/contact.html"
         ],
-        "checked": "2026-12-13",
+        "checked": "2026-12-15",
         "emails": [
-          "fatherhisham@yahoo.com"
+          "saintjames451@outlook.com",
+          "revjohn22@hotmail.com"
         ],
         "phones": [
-          "845-849-1265",
-          "845-240-9272"
+          "951-265-6580"
         ],
         "contact_sources": [
-          "https://www.antiochian.us/parishes",
-          "https://stjameschurchny.weebly.com/contact.html"
+          "https://www.antiochian.org/parishes"
         ],
-        "contact_checked": "2026-12-13"
+        "contact_checked": "2026-12-15"
       },
       {
         "id": "us-ny-antiochian-levittown-st-john-the-baptist-church",
@@ -313,9 +316,9 @@
         ],
         "dedication": "St. John the Baptist",
         "sources": [
-          "https://www.antiochian.us/parishes"
+          "https://www.antiochian.org/parishes"
         ],
-        "checked": "2026-12-13",
+        "checked": "2026-12-15",
         "emails": [
           "stjohnchurchlevittown@gmail.com"
         ],
@@ -343,18 +346,21 @@
         "dedication": "St. George",
         "site": "https://stgeorgeutica.weebly.com/",
         "sources": [
-          "https://www.antiochian.us/parishes",
+          "https://www.antiochian.org/parishes",
           "https://stgeorgeutica.weebly.com/"
         ],
-        "checked": "2026-12-13",
+        "checked": "2026-12-15",
         "phones": [
           "315-507-2987"
         ],
         "contact_sources": [
-          "https://www.antiochian.us/parishes",
-          "https://stgeorgeutica.weebly.com/"
+          "https://stgeorgeutica.weebly.com/",
+          "https://www.antiochian.org/parishes"
         ],
-        "contact_checked": "2026-12-13"
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "frgeorgegoodge@gmail.com"
+        ]
       },
       {
         "id": "us-ny-antiochian-niagara-falls-st-george-church",
@@ -372,10 +378,10 @@
         "dedication": "Saint George",
         "site": "https://stgeorgenf.org/",
         "sources": [
-          "https://www.antiochian.us/parishes",
+          "https://www.antiochian.org/parishes",
           "https://stgeorgenf.org/"
         ],
-        "checked": "2026-12-13",
+        "checked": "2026-12-15",
         "emails": [
           "contact@stgeorgenf.org"
         ],
@@ -403,10 +409,10 @@
         "dedication": "St. George",
         "site": "https://sgforthodox.org/",
         "sources": [
-          "https://www.antiochian.us/parishes",
+          "https://www.antiochian.org/parishes",
           "https://sgforthodox.org/"
         ],
-        "checked": "2026-12-13",
+        "checked": "2026-12-15",
         "emails": [
           "pastor@sgforthodox.org"
         ],
@@ -434,10 +440,10 @@
         "dedication": "Saint Elias",
         "site": "https://sainteliasny.com/",
         "sources": [
-          "https://www.antiochian.us/parishes",
+          "https://www.antiochian.org/parishes",
           "https://sainteliasny.com/location/"
         ],
-        "checked": "2026-12-13",
+        "checked": "2026-12-15",
         "emails": [
           "office@sainteliasny.com"
         ],
@@ -466,10 +472,10 @@
         "dedication": "Virgin Mary",
         "site": "https://www.virginmaryyonkers.org/",
         "sources": [
-          "https://www.antiochian.us/parishes",
+          "https://www.antiochian.org/parishes",
           "https://www.virginmaryyonkers.org/contact"
         ],
-        "checked": "2026-12-13",
+        "checked": "2026-12-15",
         "emails": [
           "ceid2020@gmail.com"
         ],

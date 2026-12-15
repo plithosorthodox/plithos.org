@@ -5,10 +5,10 @@
     "NJ",
     "NY"
   ],
-  "checked": "2026-12-13",
+  "checked": "2026-12-15",
   "scope": "Current Antiochian Archdiocese worship bodies in New Jersey and New York. This audit does not cover other jurisdictions.",
   "current_roster": {
-    "source": "https://www.antiochian.us/parishes",
+    "source": "https://www.antiochian.org/parishes",
     "entries": 15,
     "states": {
       "NJ": 3,
@@ -17,7 +17,9 @@
     "dioceses": {
       "Diocese of New York and Washington, D.C.": 9,
       "Diocese of Ottawa, Eastern Canada, and Upstate New York": 6
-    }
+    },
+    "previous_roster": "https://www.antiochian.us/parishes",
+    "matched_published_addresses": 15
   },
   "assembly_comparison": {
     "sources": [
@@ -109,6 +111,79 @@
       "sources": [
         "https://www.antiochian.us/parishes",
         "https://www.virginmaryyonkers.org/contact"
+      ]
+    }
+  ],
+  "contact_reconciliation": [
+    {
+      "id": "us-nj-antiochian-bergenfield-st-anthony-church",
+      "finding": "Replace the old mirror mailbox with the current pastor's published institutional mailbox. The parish leadership page independently confirms the address and role.",
+      "sources": [
+        "https://www.antiochian.org/parishes",
+        "https://www.stanthonybergen.com/leadership"
+      ]
+    },
+    {
+      "id": "us-ny-antiochian-albany-st-george-church",
+      "finding": "The parish's current site still publishes the rector inbox, which is retained. The national .org roster has the distinct new general mailbox and omits the previous .us mailbox.",
+      "sources": [
+        "https://www.antiochian.org/parishes",
+        "https://www.stgeorgealbany.org/"
+      ]
+    },
+    {
+      "id": "us-ny-antiochian-brooklyn-st-nicholas-cathedral",
+      "finding": "The cathedral contact page publishes its office mailbox. Its current home page also publishes the newly listed .org mailbox for its dean. Keep both roles.",
+      "sources": [
+        "https://www.antiochian.org/parishes",
+        "https://stnicholascathedral.org/",
+        "https://stnicholascathedral.org/contact"
+      ]
+    },
+    {
+      "id": "us-ny-antiochian-florida-st-ignatius-mission",
+      "finding": "The national roster now lists this congregation as a church. Its own services page publishes its current email and confirms the church phone and worship address.",
+      "sources": [
+        "https://www.antiochian.org/parishes",
+        "https://stignatiusflorida.com/services/",
+        "https://stignatiusflorida.com/clergy/"
+      ]
+    },
+    {
+      "id": "us-ny-antiochian-hyde-park-st-james-church",
+      "finding": "The primary national roster prints both current mailboxes and the current public phone. The older parish contact page presents the previous priest and his old phones. Keep the national roster's unchanged worship address and use the national contacts. The national roster's new domain returned a PHP error when requested directly, so no replacement website is proposed.",
+      "sources": [
+        "https://www.antiochian.org/parishes",
+        "https://stjameschurchny.weebly.com/contact.html",
+        "https://stjameschurchny.org/contact-us/"
+      ]
+    },
+    {
+      "id": "us-ny-antiochian-new-hartford-st-george-church",
+      "finding": "The national roster's new clergy inbox matches the pastor named on the parish's own page. The parish's already published phone remains the local direct phone.",
+      "sources": [
+        "https://www.antiochian.org/parishes",
+        "https://stgeorgeutica.weebly.com/"
+      ]
+    }
+  ],
+  "current_source_holds": [
+    {
+      "name": "St. John Chrysostom Chapel, Englewood",
+      "address": "358 Mountain Rd., Englewood, NJ 07631-3727",
+      "finding": "The Assembly lists a chapel at the national headquarters. The new .org roster still omits it. Dedicated contemporary public worship access and chapel-specific contact remain unverified.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?searchType=parish&state=38",
+        "https://www.antiochian.org/parishes"
+      ]
+    },
+    {
+      "name": "St. Anthony Church, Melville",
+      "finding": "The older Assembly and other third-party listings do not establish a current worship venue. The primary roster still omits it, and no separate current church authority or parish contacts were verified.",
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/parishes?searchType=parish&state=40",
+        "https://www.antiochian.org/parishes",
+        "https://orthodox-world.org/en/i/10168/united-states/new-york/melville/church/saint-anthony-orthodox-church"
       ]
     }
   ]

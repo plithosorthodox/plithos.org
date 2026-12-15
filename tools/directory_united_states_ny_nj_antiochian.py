@@ -11,10 +11,10 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 SOURCE = HERE / "directory_united_states_ny_nj_antiochian.json"
 LEDGER = HERE / "directory_candidates" / "united_states_ny_nj_antiochian.json"
-CHECKED = "2026-12-13"
+CHECKED = "2026-12-15"
 PARENT = "antiochian-na"
 STATES = {"NJ": 3, "NY": 12}
-ROSTER = "https://www.antiochian.us/parishes"
+ROSTER = "https://www.antiochian.org/parishes"
 
 
 def read_json(path):
@@ -67,7 +67,8 @@ def build():
         if row.get("site") and not row["site"].startswith("https://"):
             raise ValueError("Unexpected local website on " + row_id)
         if (not verify_sources(row.get("contact_sources"))
-                or row.get("contact_checked") != CHECKED
+                or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", row.get("contact_checked", ""))
+                or row["contact_checked"] > row["checked"]
                 or not row.get("phones")
                 or any(not re.fullmatch(r"\d{3}-\d{3}-\d{4}", phone)
                        for phone in row["phones"])):
