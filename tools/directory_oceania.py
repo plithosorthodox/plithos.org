@@ -24,6 +24,7 @@ import directory_united_states_florida
 import directory_united_states_illinois
 import directory_united_states_indiana_michigan
 import directory_united_states_new_england
+import directory_united_states_ny_nj
 import directory_united_states_virginia
 
 
@@ -155,14 +156,22 @@ def build():
         row_ids.add(row_id)
         countries[parent].add(row["country"])
         payload["rows"].append(row)
+    contribution = directory_united_states_ny_nj.build()[parent]
+    for row in contribution["rows"]:
+        row_id = row.get("id")
+        if not row_id or row_id in row_ids:
+            raise ValueError("duplicate or missing row id: %s" % row_id)
+        row_ids.add(row_id)
+        countries[parent].add(row["country"])
+        payload["rows"].append(row)
     for parent, payload in payloads.items():
         scope = sorted(countries[parent])
         if len(scope) == 1:
             payload["country"] = scope[0]
         else:
             payload["countries"] = scope
-    if len(payloads) != 8 or sum(len(p["rows"]) for p in payloads.values()) != 310:
-        raise ValueError("Oceania must publish 8 parents and 310 rows")
+    if len(payloads) != 8 or sum(len(p["rows"]) for p in payloads.values()) != 312:
+        raise ValueError("Oceania must publish 8 parents and 312 rows")
     return dict(sorted(payloads.items()))
 
 
@@ -229,7 +238,7 @@ def main():
         for error in errors:
             print(error, file=sys.stderr)
         return 1
-    print("Oceania branches: 8 parents, 310 subordinate bodies")
+    print("Oceania branches: 8 parents, 312 subordinate bodies")
     return 0
 
 

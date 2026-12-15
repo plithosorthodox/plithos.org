@@ -10,8 +10,11 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 PREFIXES = {
     "acrod": "acrod",
+    "bulgarian-usa": "bulgarian",
     "ep-detroit": "goa",
     "goarch": "goarch",
+    "mp-parishes-usa": "mp",
+    "romanian-americas": "ro-metropolia",
     "ru-eastern-america-rocor": "rocor",
     "rocor": "rocor",
     "serbia": "serbian",
@@ -63,7 +66,8 @@ def build():
             if not re.search(r"\b" + state + r" \d{5}(?:-\d{4})?$", row["address"][-1]):
                 raise ValueError("Address does not match state on " + rid)
             roster_urls = ledger["current_roster"]["sources"]
-            if not valid_sources(row["sources"]) or roster_urls[0] not in row["sources"]:
+            if not valid_sources(row["sources"]) or not any(
+                    url in row["sources"] for url in roster_urls):
                 raise ValueError("Missing official source on " + rid)
             if row.get("emails") or row.get("phones"):
                 if (row.get("contact_checked") != row["checked"]

@@ -603,19 +603,22 @@
         "NY"
       ],
       "checked": "2026-12-15",
-      "scope": "Direct Archdiocesan District, New York state, Greek Orthodox Archdiocese of America. All 51 entries in the official state-filtered District roster are represented.",
+      "scope": "New York parish and monastic worship bodies of the Direct Archdiocesan District.",
       "current_roster": {
         "sources": [
           "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
-          "https://ny.goarch.org/parish/parishes"
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.ny.goarch.org/about/about"
         ],
         "statewide_goarch": 62,
-        "listed": 51,
-        "proposed": 51,
-        "with_own_sites": 49,
-        "with_public_email": 46,
-        "with_public_phone": 50,
-        "held": 0
+        "listed": 53,
+        "proposed": 53,
+        "with_own_sites": 51,
+        "with_public_email": 47,
+        "with_public_phone": 52,
+        "held": 0,
+        "parish_lookup_listed": 51,
+        "additional_monasteries": 2
       },
       "assembly_comparison": {
         "sources": [
@@ -717,6 +720,37 @@
         }
       ],
       "contact_followup": "Parish contact pages and dated bulletins supplied 27 additional public inboxes. General, office and appointed-clergy contacts were preferred to programme or event contacts."
+    },
+    "NJ": {
+      "v": 1,
+      "country": "US",
+      "states": [
+        "NJ"
+      ],
+      "checked": "2026-12-15",
+      "scope": "New Jersey shrine under the spiritual oversight of the Greek Orthodox Archdiocese of America.",
+      "current_roster": {
+        "sources": [
+          "https://www.goarch.org/-/panagia-soumela-monastery"
+        ],
+        "listed": 1,
+        "proposed": 1,
+        "held": 0,
+        "with_own_sites": 1,
+        "with_public_email": 1,
+        "with_public_phone": 1
+      },
+      "candidates": [],
+      "reconciliations": [
+        {
+          "name": "Holy Institution Panagia Soumela",
+          "finding": "The Archdiocese includes the institution in its monastic directory. Its own current account describes the site as a shrine under the Archdiocese for ecclesiastical matters, with independent civil administration.",
+          "sources": [
+            "https://www.goarch.org/-/panagia-soumela-monastery",
+            "https://panagiasoumela.org/about-us"
+          ]
+        }
+      ]
     }
   },
   "ep-detroit": {
@@ -745,6 +779,271 @@
         "The 11 state records in the Detroit filter and the 51 in the Direct Archdiocesan District filter reconcile to the 62 records in the statewide GOARCH lookup.",
         "Binghamton's archdiocesan and metropolis directories give two different phones at the same address. The published church number on the metropolis page is shown first.",
         "Jamestown's parish contact page gives the street number for the same location listed by the archdiocese at the intersection."
+      ]
+    }
+  },
+  "bulgarian-usa": {
+    "NY": {
+      "v": 1,
+      "country": "US",
+      "states": [
+        "NY"
+      ],
+      "checked": "2026-12-15",
+      "scope": "Current New York and New Jersey worship bodies of the Bulgarian Eastern Orthodox Diocese of the USA, Canada and Australia and the separately governed OCA Bulgarian Diocese.",
+      "official_jurisdiction_audit": [
+        {
+          "id": "bulgarian-usa",
+          "states": {
+            "NY": 2,
+            "NJ": 0
+          },
+          "sources": [
+            "https://www.bulgariandiocese.org/parishdirectory?sortby=state"
+          ]
+        },
+        {
+          "id": "oca-bulgarian",
+          "states": {
+            "NY": 0,
+            "NJ": 0
+          },
+          "sources": [
+            "https://www.oca.org/parishes/diocese/BU",
+            "https://www.bdoca.org/parish-directory.html"
+          ],
+          "note": "Neither the OCA main jurisdiction directory nor the diocese's own complete parish listing identifies a parish, cathedral, monastic house or mission in either state."
+        }
+      ],
+      "current_roster": {
+        "listed": 2,
+        "proposed": 2,
+        "with_own_sites": 1,
+        "with_public_email": 1,
+        "with_public_phone": 2,
+        "held": 0,
+        "sources": [
+          "https://www.bulgariandiocese.org/parishdirectory?sortby=state"
+        ]
+      },
+      "assembly_comparison": {
+        "sources": [
+          "https://www.assemblyofbishops.org/directories/parishes?jur=bgr&searchType=jurisdiction"
+        ],
+        "listed_new_york": 2,
+        "matched": 2,
+        "listed_new_jersey": 0
+      },
+      "candidates": [],
+      "reconciliations": [
+        {
+          "id": "us-ny-bulgarian-east-syracuse-holy-transfiguration",
+          "note": "Use exact parish site for the English worship schedule, address and currently published parish and pastoral phones. The jurisdiction profile retains an alternate phone and labels the number the own site calls Phone as fax.",
+          "sources": [
+            "https://www.bulgariandiocese.org/parishdirectory?id=6&type=details",
+            "https://www.holytransfig.org/",
+            "https://www.holytransfig.org/contact-and-directions"
+          ]
+        },
+        {
+          "id": "us-ny-bulgarian-new-york-kyril-metodi-cathedral",
+          "note": "The cathedral occupies 552 West 50th St. while its separate diocesan office is 550-A West 50th St. The exact profile publishes the cathedral's designated clergy contact. The shared diocesan telephone is kept on the diocesan record. Bulgarian name is taken from the Patriarchate's report.",
+          "sources": [
+            "https://www.bulgariandiocese.org/parishdirectory?id=7&type=details",
+            "https://bg-patriarshia.bg/news/chudotvornata-mirotochiva-havayska-ikona-na-presveta-bogorod",
+            "https://www.bulgariandiocese.org/contact"
+          ]
+        }
+      ]
+    }
+  },
+  "romanian-americas": {
+    "NY": {
+      "v": 1,
+      "country": "US",
+      "states": [
+        "NY"
+      ],
+      "checked": "2026-12-15",
+      "scope": "Worship locations of the Romanian Orthodox Metropolia of the Americas in NY.",
+      "current_roster": {
+        "sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/399-parish-directory"
+        ],
+        "listed": 5,
+        "proposed": 5,
+        "held": 0,
+        "with_own_sites": 3,
+        "with_public_email": 5,
+        "with_public_phone": 5
+      },
+      "candidates": [],
+      "reconciliations": [
+        {
+          "id": "us-ny-ro-metropolia-astoria-peter-paul",
+          "finding": "The diocese explicitly names the current worship address at Saint George's Episcopal Church. Clergy and council mailing addresses were not used for the venue. The direct clergy phone and email are published specifically for parish contact. A personal profile link is not used as a body-owned site.",
+          "sources": [
+            "https://www.mitropolia.us/index.php/en/structure/parish-directory/520-saints-peter-and-paul-romanian-orthodox-church-astoria-ny",
+            "https://www.mitropolia.us/pdf/2025.05.15-almanah.pdf#page=98",
+            "https://www.dioceseli.org/events/st-georges-astoria-visitation"
+          ]
+        },
+        {
+          "id": "us-ny-ro-metropolia-syracuse-three-holy-hierarchs-saint-mary",
+          "finding": "Distinct Romanian mission worships at the already published Greek Orthodox St. Sophia. Use the worship address and keep the two institutional rows. The personal or mailing addresses on the card and yearbook were excluded. Its own site is the mission-operated online store, as linked by the Metropolia. The rector serves both Syracuse and Victor. Both exact roster entries intentionally give his shared parish contact.",
+          "sources": [
+            "https://www.mitropolia.us/index.php/en/structure/parish-directory/325-three-holy-hierarchs-and-saint-mary-romanian-orthodox-mission-syracuse-ny",
+            "https://www.mitropolia.us/pdf/2025.05.15-almanah.pdf#page=98",
+            "https://rocsyr.com/"
+          ]
+        },
+        {
+          "id": "us-ny-ro-metropolia-victor-holy-trinity",
+          "finding": "Official roster and yearbook agree on the physical parish church. The linked independent domain failed certificate verification. The row uses the diocesan card as its primary reference. The parish's named rector is expressly published as the parish contact. The same priest also serves the Syracuse mission.",
+          "sources": [
+            "https://www.mitropolia.us/index.php/en/structure/parish-directory/317-holy-trinity-romanian-orthodox-church-victor-ny",
+            "https://www.mitropolia.us/pdf/2025.05.15-almanah.pdf#page=98"
+          ]
+        },
+        {
+          "id": "us-ny-ro-metropolia-middletown-saint-dumitru-monastery",
+          "finding": "This is a monastery in Middletown, distinct from the OCA Romanian St. Dumitru parish at West 89th Street in Manhattan. The monastery publishes a different address, authority and institutional contact.",
+          "sources": [
+            "https://www.mitropolia.us/index.php/en/structure/parish-directory/323-saint-dumitru-romanian-orthodox-monastery-middletown-ny",
+            "https://sfdumitru.org/en/contact-us/"
+          ]
+        },
+        {
+          "id": "us-ny-ro-metropolia-woodside-nicholas-george",
+          "finding": "The current body-owned site and the Metropolia use the same Woodside worship address and church phone. The parish's own displayed general inbox is used in place of similar addresses on secondary directories.",
+          "sources": [
+            "https://www.mitropolia.us/index.php/en/structure/parish-directory/310-saint-nicholas-and-saint-george-romanian-orthodox-church-woodside-ny",
+            "https://www.stnicholasromanianchurch.com/contact-administratie"
+          ]
+        }
+      ],
+      "historical_candidates": [
+        {
+          "name": "Annunciation Romanian Orthodox Mission, Woodside",
+          "address": "72nd Street at 47th Avenue, Woodside, NY 11377",
+          "reason": "The Assembly directory and the church's 2016 almanac describe this historical meeting location. The current Metropolia roster and 2025 almanac do not list the mission. No current parish authority, meeting location or public contacts were verified.",
+          "sources": [
+            "https://www.assemblyofbishops.org/directories/parishes?jur=rom&searchType=jurisdiction",
+            "https://www.mitropolia.us/pdf/Almanah-2016.pdf#page=81",
+            "https://www.mitropolia.us/index.php/en/structure/parish-directory/399-parish-directory"
+          ]
+        }
+      ]
+    },
+    "NJ": {
+      "v": 1,
+      "country": "US",
+      "states": [
+        "NJ"
+      ],
+      "checked": "2026-12-15",
+      "scope": "Worship locations of the Romanian Orthodox Metropolia of the Americas in NJ.",
+      "current_roster": {
+        "sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/399-parish-directory"
+        ],
+        "listed": 1,
+        "proposed": 1,
+        "held": 0,
+        "with_own_sites": 1,
+        "with_public_email": 1,
+        "with_public_phone": 1
+      },
+      "candidates": [],
+      "reconciliations": [
+        {
+          "id": "us-nj-ro-metropolia-long-valley-life-giving-fountain",
+          "finding": "The priest/institutional number is on the Metropolia card. The parish's own site confirms the physical church address and public office mailbox. Other clerical home addresses and fundraising or school contacts were excluded.",
+          "sources": [
+            "https://www.mitropolia.us/index.php/en/structure/parish-directory/322-the-life-giving-fountain-romanian-orthodox-church-long-valley-nj",
+            "https://en.izvorultamaduirii.org/"
+          ]
+        },
+        {
+          "name": "Assembly historical New Jersey address",
+          "finding": "The Assembly directory's Rockaway address concerns the same Life-Giving Fountain congregation, now at the official consecrated site in Long Valley. One active row uses the current parish address.",
+          "sources": [
+            "https://www.assemblyofbishops.org/directories/parishes?jur=rom&searchType=jurisdiction",
+            "https://www.mitropolia.us/index.php/en/1330-church-consecration-at-the-life-giving-fountain-romanian-orthodox-parish-in-long-valley-new-jersey",
+            "https://en.izvorultamaduirii.org/"
+          ]
+        }
+      ],
+      "historical_candidates": []
+    }
+  },
+  "mp-parishes-usa": {
+    "NJ": {
+      "v": 1,
+      "country": "US",
+      "states": [
+        "NJ"
+      ],
+      "checked": "2026-12-15",
+      "scope": "Worship locations of the Moscow Patriarchate's Patriarchal Parishes in NJ.",
+      "current_roster": {
+        "sources": [
+          "https://mospatusa.com/parishdirectory.html"
+        ],
+        "listed": 6,
+        "proposed": 6,
+        "held": 0,
+        "with_own_sites": 6,
+        "with_public_email": 6,
+        "with_public_phone": 6
+      },
+      "candidates": []
+    },
+    "NY": {
+      "v": 1,
+      "country": "US",
+      "states": [
+        "NY"
+      ],
+      "checked": "2026-12-15",
+      "scope": "Worship locations of the Moscow Patriarchate's Patriarchal Parishes in NY.",
+      "current_roster": {
+        "sources": [
+          "https://mospatusa.com/parishdirectory.html"
+        ],
+        "listed": 3,
+        "proposed": 3,
+        "held": 0,
+        "with_own_sites": 2,
+        "with_public_email": 2,
+        "with_public_phone": 2
+      },
+      "candidates": [],
+      "reconciliations": [
+        {
+          "name": "St. Nicholas Cathedral in New York",
+          "finding": "The cathedral and the Patriarchal Parishes administrative office share the same building. The worship location and governing office are distinct bodies.",
+          "sources": [
+            "https://mospatusa.com/parishdirectory.html"
+          ]
+        },
+        {
+          "name": "Bayside street number",
+          "finding": "Current jurisdictional sources give 211-43. An older listing gives 211-49. The posted parish domain does not resolve, and no direct published contact was verified.",
+          "sources": [
+            "https://mospatusa.com/parishdirectory.html",
+            "https://ruschurchusa.org/vostochnye-shtaty/"
+          ]
+        }
+      ],
+      "historical_candidates": [
+        {
+          "name": "St. Mary, 320 East 3rd Street, Manhattan",
+          "finding": "The current jurisdictions list does not identify an active Patriarchal Parishes worship location at this address.",
+          "sources": [
+            "https://mospatusa.com/parishdirectory.html"
+          ]
+        }
       ]
     }
   }

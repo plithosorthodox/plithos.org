@@ -4341,6 +4341,97 @@
         "emails": [
           "info@kimisisny.org"
         ]
+      },
+      {
+        "id": "us-ny-goarch-calverton-all-saints-monastery",
+        "parent": "goarch",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "All Saints Greek Orthodox Monastery",
+        "local": "All Saints Greek Orthodox Monastery",
+        "seat": "Calverton",
+        "country": "US",
+        "address": [
+          "1676 Middle Road",
+          "Calverton, NY 11933"
+        ],
+        "site": "https://allsaintsgom.org/",
+        "sources": [
+          "https://www.ny.goarch.org/about/about",
+          "https://allsaintsgom.org/",
+          "https://www.allsaintsmonasteryli.org/contact"
+        ],
+        "phones": [
+          "(631) 655-6729"
+        ],
+        "emails": [
+          "Info@AllSaintsMonasteryLI.org"
+        ],
+        "contact_sources": [
+          "https://www.allsaintsmonasteryli.org/contact"
+        ],
+        "checked": "2026-12-15",
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-goarch-roscoe-saint-nektarios-monastery",
+        "parent": "goarch",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Saint Nektarios Greek Orthodox Monastery",
+        "local": "Ιερά Μονή Αγίου Νεκταρίου",
+        "seat": "Roscoe",
+        "country": "US",
+        "address": [
+          "100 Anawanda Lake Road",
+          "Roscoe, NY 12776"
+        ],
+        "site": "https://www.stnektariosmonastery.org/",
+        "sources": [
+          "https://www.ny.goarch.org/about/about",
+          "https://www.stnektariosmonastery.org/en/contactus.html",
+          "https://www.stnektariosmonastery.org/gr/contactus.html"
+        ],
+        "phones": [
+          "(845) 482-2185"
+        ],
+        "contact_sources": [
+          "https://www.stnektariosmonastery.org/en/contactus.html"
+        ],
+        "checked": "2026-12-15",
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-nj-goarch-west-milford-panagia-soumela",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Shrine",
+        "name": "Holy Institution Panagia Soumela",
+        "local": "ΙΕΡΟ ΙΔΡΥΜΑ ΠΑΝΑΓΙΑ ΣΟΥΜΕΛΑ",
+        "seat": "West Milford",
+        "country": "US",
+        "address": [
+          "253 Marshall Hill Road",
+          "West Milford, NJ 07480"
+        ],
+        "site": "https://www.panagiasoumela.org/",
+        "sources": [
+          "https://www.goarch.org/-/panagia-soumela-monastery",
+          "https://panagiasoumela.org/about-us",
+          "https://www.panagiasoumela.org/contact-us"
+        ],
+        "phones": [
+          "(718) 728-3500"
+        ],
+        "emails": [
+          "info@panagiasoumela.org"
+        ],
+        "contact_sources": [
+          "https://www.goarch.org/-/panagia-soumela-monastery",
+          "https://www.panagiasoumela.org/contact-us"
+        ],
+        "checked": "2026-12-15",
+        "contact_checked": "2026-12-15"
       }
     ],
     "ep-detroit": [
@@ -4676,6 +4767,557 @@
         "contact_sources": [
           "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=219",
           "https://www.detroit.goarch.org/about/parishes"
+        ],
+        "contact_checked": "2026-12-15"
+      }
+    ],
+    "bulgarian-usa": [
+      {
+        "id": "us-ny-bulgarian-east-syracuse-holy-transfiguration",
+        "parent": "bulgarian-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Transfiguration Bulgarian Eastern Orthodox Church",
+        "local": "Holy Transfiguration Orthodox Church",
+        "dedication": "Holy Transfiguration",
+        "seat": "East Syracuse",
+        "country": "US",
+        "address": [
+          "783 Franklin Park Drive",
+          "East Syracuse, NY 13057"
+        ],
+        "site": "https://www.holytransfig.org/",
+        "phones": [
+          "315-437-8350",
+          "315-677-9615"
+        ],
+        "services": [
+          "Saturdays: 5:30 PM Vespers",
+          "Sundays: 8:00 AM Matins",
+          "Sundays: 9:30 AM Divine Liturgy"
+        ],
+        "languages": [
+          "English"
+        ],
+        "sources": [
+          "https://www.bulgariandiocese.org/parishdirectory?sortby=state",
+          "https://www.bulgariandiocese.org/parishdirectory?id=6&type=details",
+          "https://www.holytransfig.org/"
+        ],
+        "checked": "2026-12-15",
+        "contact_sources": [
+          "https://www.holytransfig.org/contact-and-directions"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-bulgarian-new-york-kyril-metodi-cathedral",
+        "parent": "bulgarian-usa",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Sts. Kyril & Metodi Bulgarian Eastern Orthodox Diocesan Cathedral",
+        "local": "Св. св. Кирил и Методий",
+        "dedication": "Sts. Kyril & Metodi",
+        "seat": "New York",
+        "country": "US",
+        "address": [
+          "552 West 50th St.",
+          "New York, NY 10019"
+        ],
+        "phones": [
+          "+1-347-899-6719"
+        ],
+        "emails": [
+          "totev_petar@yahoo.com"
+        ],
+        "sources": [
+          "https://www.bulgariandiocese.org/parishdirectory?sortby=state",
+          "https://www.bulgariandiocese.org/parishdirectory?id=7&type=details",
+          "https://bg-patriarshia.bg/news/chudotvornata-mirotochiva-havayska-ikona-na-presveta-bogorod"
+        ],
+        "checked": "2026-12-15",
+        "contact_sources": [
+          "https://www.bulgariandiocese.org/parishdirectory?id=7&type=details"
+        ],
+        "contact_checked": "2026-12-15"
+      }
+    ],
+    "romanian-americas": [
+      {
+        "id": "us-ny-ro-metropolia-astoria-peter-paul",
+        "parent": "romanian-americas",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saints Peter and Paul Romanian Orthodox Church",
+        "local": "Parohia Sfinții Apostoli Petru și Pavel",
+        "dedication": "Saints Peter and Paul",
+        "seat": "Astoria",
+        "address": [
+          "14-02 27th Ave",
+          "Astoria, NY 11102"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/399-parish-directory",
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/520-saints-peter-and-paul-romanian-orthodox-church-astoria-ny",
+          "https://www.mitropolia.us/pdf/2025.05.15-almanah.pdf#page=98"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "516-924-9993"
+        ],
+        "emails": [
+          "spinuf69@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/520-saints-peter-and-paul-romanian-orthodox-church-astoria-ny",
+          "https://www.mitropolia.us/pdf/2025.05.15-almanah.pdf#page=98"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-ro-metropolia-woodside-nicholas-george",
+        "parent": "romanian-americas",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saint Nicholas and Saint George Romanian Orthodox Church",
+        "local": "Parohia Sfântul Nicolae și Sfântul Gheorghe",
+        "dedication": "Saint Nicholas and Saint George",
+        "seat": "Woodside",
+        "address": [
+          "4503 48th Ave",
+          "Woodside, NY 11377"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/399-parish-directory",
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/310-saint-nicholas-and-saint-george-romanian-orthodox-church-woodside-ny",
+          "https://www.stnicholasromanianchurch.com/contact-administratie"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "718-784-4453"
+        ],
+        "emails": [
+          "sfnicolae_ny@yahoo.com"
+        ],
+        "contact_sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/310-saint-nicholas-and-saint-george-romanian-orthodox-church-woodside-ny",
+          "https://www.stnicholasromanianchurch.com/contact-administratie"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://www.stnicholasromanianchurch.com/en"
+      },
+      {
+        "id": "us-ny-ro-metropolia-victor-holy-trinity",
+        "parent": "romanian-americas",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Romanian Orthodox Church",
+        "local": "Parohia Sfânta Treime",
+        "dedication": "Holy Trinity",
+        "seat": "Victor",
+        "address": [
+          "56 Andrews St",
+          "Victor, NY 14564"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/399-parish-directory",
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/317-holy-trinity-romanian-orthodox-church-victor-ny",
+          "https://www.mitropolia.us/pdf/2025.05.15-almanah.pdf#page=98"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "585-924-8737"
+        ],
+        "emails": [
+          "frdanielene@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/317-holy-trinity-romanian-orthodox-church-victor-ny",
+          "https://www.mitropolia.us/pdf/2025.05.15-almanah.pdf#page=98"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-ro-metropolia-syracuse-three-holy-hierarchs-saint-mary",
+        "parent": "romanian-americas",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Three Holy Hierarchs and Saint Mary Romanian Orthodox Mission",
+        "local": "Misiunea Sfinții Trei Ierarhi și Sfânta Maria",
+        "dedication": "The Three Holy Hierarchs and Saint Mary",
+        "seat": "Syracuse",
+        "address": [
+          "325 Waring Rd",
+          "Syracuse, NY 13224"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/399-parish-directory",
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/325-three-holy-hierarchs-and-saint-mary-romanian-orthodox-mission-syracuse-ny",
+          "https://www.mitropolia.us/pdf/2025.05.15-almanah.pdf#page=98"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "585-924-8737"
+        ],
+        "emails": [
+          "frdanielene@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/325-three-holy-hierarchs-and-saint-mary-romanian-orthodox-mission-syracuse-ny",
+          "https://www.mitropolia.us/pdf/2025.05.15-almanah.pdf#page=98"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://rocsyr.com/"
+      },
+      {
+        "id": "us-ny-ro-metropolia-middletown-saint-dumitru-monastery",
+        "parent": "romanian-americas",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Saint Dumitru Romanian Orthodox Monastery",
+        "local": "Mănăstirea Sfântul Dumitru",
+        "dedication": "Saint Dumitru",
+        "seat": "Middletown",
+        "address": [
+          "1572 Mountain Road",
+          "Middletown, NY 10940"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/399-parish-directory",
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/323-saint-dumitru-romanian-orthodox-monastery-middletown-ny",
+          "https://sfdumitru.org/en/contact-us/"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "+1 (845) 345-3060"
+        ],
+        "emails": [
+          "contact@sfdumitru.org"
+        ],
+        "contact_sources": [
+          "https://sfdumitru.org/en/contact-us/"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://sfdumitru.org/en/"
+      },
+      {
+        "id": "us-nj-ro-metropolia-long-valley-life-giving-fountain",
+        "parent": "romanian-americas",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "The Life-Giving Fountain Romanian Orthodox Church",
+        "local": "Parohia Izvorul Tămăduirii",
+        "dedication": "The Life-Giving Fountain",
+        "seat": "Long Valley",
+        "address": [
+          "132 Califon Rd",
+          "Long Valley, NJ 07853"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/399-parish-directory",
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/322-the-life-giving-fountain-romanian-orthodox-church-long-valley-nj",
+          "https://en.izvorultamaduirii.org/"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "973-342-6767"
+        ],
+        "emails": [
+          "info@izvorultamaduirii.org"
+        ],
+        "contact_sources": [
+          "https://www.mitropolia.us/index.php/en/structure/parish-directory/322-the-life-giving-fountain-romanian-orthodox-church-long-valley-nj",
+          "https://en.izvorultamaduirii.org/"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://en.izvorultamaduirii.org/"
+      }
+    ],
+    "mp-parishes-usa": [
+      {
+        "id": "us-nj-mp-9",
+        "parent": "mp-parishes-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "Храм в честь Святого Николая Чудотворца",
+        "dedication": "St. Nicholas the Wonderworker",
+        "seat": "Bayonne",
+        "country": "US",
+        "address": [
+          "606 Kennedy Boulevard",
+          "Bayonne, NJ 07002"
+        ],
+        "sources": [
+          "https://mospatusa.com/parishdirectory.html",
+          "https://mospatusa.com/parishdirectory.html?id=9&type=details",
+          "https://ruschurchusa.org/vostochnye-shtaty/"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "201-339-7488"
+        ],
+        "emails": [
+          "info@saintnicholasbayonne.com",
+          "kapchitsm@hotmail.com"
+        ],
+        "site": "https://www.saintnicholasbayonne.com/",
+        "contact_sources": [
+          "https://mospatusa.com/parishdirectory.html?id=9&type=details",
+          "https://www.saintnicholasbayonne.com/"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-nj-mp-6",
+        "parent": "mp-parishes-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Sts. Peter and Paul Church",
+        "local": "Храм во имя Святых Апостолов Петра и Павла",
+        "dedication": "Ss. Peter and Paul",
+        "seat": "Elizabeth",
+        "country": "US",
+        "address": [
+          "158 Stiles Street",
+          "Elizabeth, NJ 07208"
+        ],
+        "sources": [
+          "https://mospatusa.com/parishdirectory.html",
+          "https://mospatusa.com/parishdirectory.html?id=6&type=details",
+          "https://ruschurchusa.org/vostochnye-shtaty/"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "908-352-1192"
+        ],
+        "emails": [
+          "minkeliz@optonline.net"
+        ],
+        "site": "https://www.sspeterandpaulelizabeth.com/",
+        "contact_sources": [
+          "https://mospatusa.com/parishdirectory.html?id=6&type=details"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-nj-mp-1",
+        "parent": "mp-parishes-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Three Saints Church",
+        "local": "Храм в честь Трех Великих Святителей",
+        "dedication": "Three Holy Hierarchs",
+        "seat": "Garfield",
+        "country": "US",
+        "address": [
+          "454 Outwater Lane",
+          "Garfield, NJ 07026"
+        ],
+        "sources": [
+          "https://mospatusa.com/parishdirectory.html",
+          "https://mospatusa.com/parishdirectory.html?id=1&type=details",
+          "https://ruschurchusa.org/vostochnye-shtaty/"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "973-478-7202"
+        ],
+        "emails": [
+          "fg@3saints.com"
+        ],
+        "site": "https://www.3saints.com/index.html",
+        "contact_sources": [
+          "https://mospatusa.com/parishdirectory.html?id=1&type=details"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-nj-mp-10",
+        "parent": "mp-parishes-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Elevation of the Holy Cross Church",
+        "local": "Храм Воздвижения Животворящего Креста",
+        "dedication": "Elevation of the Holy Cross",
+        "seat": "Hackettstown",
+        "country": "US",
+        "address": [
+          "909 Route 517",
+          "Hackettstown, NJ 07840"
+        ],
+        "sources": [
+          "https://mospatusa.com/parishdirectory.html",
+          "https://mospatusa.com/parishdirectory.html?id=10&type=details",
+          "https://ruschurchusa.org/vostochnye-shtaty/"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "908-852-5611"
+        ],
+        "site": "https://elevationoftheholycross.us/",
+        "emails": [
+          "keithamassey@yahoo.com"
+        ],
+        "contact_sources": [
+          "https://mospatusa.com/parishdirectory.html?id=10&type=details",
+          "https://elevationoftheholycross.us/"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-nj-mp-3",
+        "parent": "mp-parishes-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Baptist Church",
+        "local": "Храм в честь Рождества Иоанна Крестителя",
+        "dedication": "Nativity of St. John the Baptist",
+        "seat": "Little Falls",
+        "country": "US",
+        "address": [
+          "29 Weaver Street",
+          "Little Falls, NJ 07424"
+        ],
+        "sources": [
+          "https://mospatusa.com/parishdirectory.html",
+          "https://mospatusa.com/parishdirectory.html?id=3&type=details",
+          "https://ruschurchusa.org/vostochnye-shtaty/"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "973-256-0314"
+        ],
+        "emails": [
+          "StJohntheBaptistLF@gmail.com"
+        ],
+        "site": "https://www.singac.com/",
+        "contact_sources": [
+          "https://mospatusa.com/parishdirectory.html?id=3&type=details"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-nj-mp-5",
+        "parent": "mp-parishes-usa",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Sts. Peter and Paul Cathedral",
+        "local": "Собор Свв. Апостолов Петра и Павла",
+        "dedication": "Ss. Peter and Paul",
+        "seat": "Passaic",
+        "country": "US",
+        "address": [
+          "200 3rd Street",
+          "Passaic, NJ 07055"
+        ],
+        "sources": [
+          "https://mospatusa.com/parishdirectory.html",
+          "https://mospatusa.com/parishdirectory.html?id=5&type=details",
+          "https://ruschurchusa.org/vostochnye-shtaty/"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "973-778-0826"
+        ],
+        "emails": [
+          "sspproc@verizon.net"
+        ],
+        "site": "https://sspeterpaulroc.org/",
+        "contact_sources": [
+          "https://mospatusa.com/parishdirectory.html?id=5&type=details"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-mp-8",
+        "parent": "mp-parishes-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "Храм в честь Св. Вмч. и Победоносца Георгия",
+        "dedication": "St. George the Great Martyr",
+        "seat": "Bayside",
+        "country": "US",
+        "address": [
+          "211-43 46 Ave.",
+          "Bayside, NY 11361"
+        ],
+        "sources": [
+          "https://mospatusa.com/parishdirectory.html",
+          "https://mospatusa.com/parishdirectory.html?id=8&type=details",
+          "https://ruschurchusa.org/vostochnye-shtaty/"
+        ],
+        "checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-mp-4",
+        "parent": "mp-parishes-usa",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. Nicholas Cathedral",
+        "local": "Свято-Николаевский Собор",
+        "dedication": "St. Nicholas",
+        "seat": "New York",
+        "country": "US",
+        "address": [
+          "15 East 97 Street",
+          "New York, NY 10029"
+        ],
+        "sources": [
+          "https://mospatusa.com/parishdirectory.html",
+          "https://mospatusa.com/parishdirectory.html?id=4&type=details",
+          "https://ruschurchusa.org/vostochnye-shtaty/"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "212-814-1117"
+        ],
+        "site": "https://ruschurchusa.org/en/",
+        "emails": [
+          "cathedral@ruschurchUSA.org"
+        ],
+        "contact_sources": [
+          "https://mospatusa.com/parishdirectory.html?id=4&type=details",
+          "https://ruschurchusa.org/en/kontakty/"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-mp-7",
+        "parent": "mp-parishes-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of All Saints of Russia",
+        "local": "Храм Всех Святых в земле Российской просиявших",
+        "dedication": "All Saints of Russia",
+        "seat": "Pine Bush",
+        "country": "US",
+        "address": [
+          "287 Jansen Rd.",
+          "Pine Bush, NY 12566"
+        ],
+        "sources": [
+          "https://mospatusa.com/parishdirectory.html",
+          "https://mospatusa.com/parishdirectory.html?id=7&type=details",
+          "https://ruschurchusa.org/vostochnye-shtaty/"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "845-744-3129"
+        ],
+        "emails": [
+          "churchofallsaints@gmail.com"
+        ],
+        "site": "https://churchofallsaintsofrussia.org/",
+        "contact_sources": [
+          "https://mospatusa.com/parishdirectory.html?id=7&type=details"
         ],
         "contact_checked": "2026-12-15"
       }

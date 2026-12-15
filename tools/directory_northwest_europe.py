@@ -520,6 +520,8 @@ def build():
                     parent == "bulgarian-usa") or (
                     module is directory_united_states_new_england and
                     parent == "bulgarian-usa") or (
+                    module is directory_united_states_ny_nj and
+                    parent == "bulgarian-usa") or (
                     module is directory_colombia and
                     parent == "ru-australia-and-new-zealand-rocor") or (
                     module is directory_central_america_south and
@@ -652,9 +654,9 @@ def build():
         else:
             payload["countries"] = scope
     row_count = sum(len(p["rows"]) for p in payloads.values())
-    if len(payloads) != 475 or row_count != 38487:
+    if len(payloads) != 475 or row_count != 38505:
         raise ValueError(
-            "combined country branches must publish 475 parents and 38487 "
+            "combined country branches must publish 475 parents and 38505 "
             "rows, got %d parents and %d rows" %
             (len(payloads), row_count))
     return dict(sorted(payloads.items()))
