@@ -96,7 +96,9 @@ def build():
             if not re.fullmatch(r"us-(?:ny|nj)-oca-[a-z0-9-]+", row_id) or row_id in seen:
                 raise ValueError("invalid or duplicate OCA row id %s" % row_id)
             seen.add(row_id)
-            if ((row["parent"], row["country"], row["checked"]) != (parent, "US", CHECKED)
+            if ((row["parent"], row["country"]) != (parent, "US")
+                    or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", row["checked"])
+                    or row["checked"] < CHECKED
                     or row["kind"] not in {"parish", "monastery"}
                     or not all(row.get(key) for key in ("name", "local", "seat", "rank"))):
                 raise ValueError("%s has incomplete or incompatible identity fields" % row_id)
@@ -110,7 +112,7 @@ def build():
                 raise ValueError("%s has an invalid website" % row_id)
             if row.get("emails") or row.get("phones"):
                 check_urls(row.get("contact_sources"), row_id + " contact")
-                if row.get("contact_checked") != CHECKED:
+                if row.get("contact_checked") != row["checked"]:
                     raise ValueError("%s has an undated contact" % row_id)
             elif "contact_sources" in row or "contact_checked" in row:
                 raise ValueError("%s has contact metadata but no contact" % row_id)

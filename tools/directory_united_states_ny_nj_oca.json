@@ -587,21 +587,31 @@
         "kind": "parish",
         "rank": "Mission",
         "name": "St. Nino Mission",
-        "local": "St. Nino Mission",
+        "local": "ნიუ-იორკის წმ. ნინოს ქართული მართლმადიდებელი ეკლესია",
         "seat": "Brooklyn",
         "country": "US",
         "sources": [
-          "https://www.nynjoca.org/listing/14/st-nino-mission/",
-          "https://www.oca.org/parishes/oca-ny-brosnm"
+          "https://www.oca.org/parishes/oca-ny-brosnm",
+          "https://nynjoca.org/files/2024/diocesan-assembly/reports/NYCDeaneryReport.pdf#page=1",
+          "https://www.stninochurch.com/"
         ],
-        "checked": "2026-12-13",
+        "checked": "2026-12-15",
         "address": [
-          "Brooklyn, NY"
+          "3775 18th Avenue",
+          "Brooklyn, NY 11218"
         ],
         "founded": [
           "2005"
         ],
-        "dedication": "St. Nino"
+        "dedication": "St. Nino",
+        "site": "https://www.stninochurch.com/",
+        "phones": [
+          "973-262-4462"
+        ],
+        "contact_checked": "2026-12-15",
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-ny-brosnm"
+        ]
       },
       {
         "id": "us-ny-oca-ny-bufspp",
@@ -2386,21 +2396,25 @@
         "country": "US",
         "sources": [
           "https://www.oca.org/parishes/oca-ro-quesmc",
-          "https://roea.org/parish-directory/"
+          "https://roea.org/parish-directory/",
+          "https://www.stmaryroc.org/contact-1"
         ],
-        "checked": "2026-12-13",
+        "checked": "2026-12-15",
         "address": [
           "42-14 74th St",
           "Elmhurst, NY 11373-1809",
           "USA"
         ],
         "phones": [
-          "718-565-2522"
+          "718-565-2522",
+          "+1 (770) 882-6161"
         ],
         "contact_sources": [
-          "https://www.oca.org/parishes/oca-ro-quesmc"
+          "https://www.oca.org/parishes/oca-ro-quesmc",
+          "https://roea.org/parish-directory/",
+          "https://www.stmaryroc.org/contact-1"
         ],
-        "contact_checked": "2026-12-13",
+        "contact_checked": "2026-12-15",
         "founded": [
           "Founded 1980"
         ],
@@ -2408,7 +2422,11 @@
           "9:30 AM Matins. | Sunday Morning",
           "10:00 AM Divine Liturgy followed by Fellowship Hour. | Sunday Morning"
         ],
-        "dedication": "Nativity of the Ever-Virgin Mary"
+        "dedication": "Nativity of the Ever-Virgin Mary",
+        "emails": [
+          "fatherchesarie@yahoo.com"
+        ],
+        "site": "https://www.stmaryroc.org/"
       },
       {
         "id": "us-nj-oca-ro-alpsjw",
@@ -2424,7 +2442,7 @@
           "https://roea.org/parish-directory/",
           "https://www.stjohnofwallachia.org/"
         ],
-        "checked": "2026-12-13",
+        "checked": "2026-12-15",
         "address": [
           "32 Sycamore Ave",
           "Ho-Ho-Kus, NJ 07423"
@@ -2434,13 +2452,17 @@
           "biserica.sfioanvalahul@gmail.com"
         ],
         "contact_sources": [
-          "https://www.oca.org/parishes/oca-ro-alpsjw"
+          "https://www.oca.org/parishes/oca-ro-alpsjw",
+          "https://roea.org/parish-directory/"
         ],
-        "contact_checked": "2026-12-13",
+        "contact_checked": "2026-12-15",
         "founded": [
           "Founded 2011"
         ],
-        "dedication": "St. John of Wallachia"
+        "dedication": "St. John of Wallachia",
+        "phones": [
+          "917-995-1044"
+        ]
       },
       {
         "id": "us-ny-oca-ro-riwsmg",
@@ -2455,7 +2477,7 @@
           "https://www.oca.org/parishes/oca-ro-riwsmg",
           "https://roea.org/parish-directory/"
         ],
-        "checked": "2026-12-13",
+        "checked": "2026-12-15",
         "address": [
           "75-27 67th Dr",
           "Middle Village, NY 11379-2838",
@@ -2465,13 +2487,17 @@
           "718-416-0529"
         ],
         "contact_sources": [
-          "https://www.oca.org/parishes/oca-ro-riwsmg"
+          "https://www.oca.org/parishes/oca-ro-riwsmg",
+          "https://roea.org/parish-directory/"
         ],
-        "contact_checked": "2026-12-13",
+        "contact_checked": "2026-12-15",
         "founded": [
           "Founded 1996"
         ],
-        "dedication": "SS. Michael and Gabriel"
+        "dedication": "SS. Michael and Gabriel",
+        "emails": [
+          "dimitrie.musta@hotmail.com"
+        ]
       },
       {
         "id": "us-ny-oca-ro-nycsdc",
@@ -2487,7 +2513,7 @@
           "https://roea.org/parish-directory/",
           "https://www.stdumitrunyc.org/language/ro/"
         ],
-        "checked": "2026-12-13",
+        "checked": "2026-12-15",
         "address": [
           "50 W 89th St",
           "New York, NY 10024-2001",
@@ -2498,9 +2524,10 @@
           "212-874-4490"
         ],
         "contact_sources": [
-          "https://www.oca.org/parishes/oca-ro-nycsdc"
+          "https://www.oca.org/parishes/oca-ro-nycsdc",
+          "https://roea.org/parish-directory/"
         ],
-        "contact_checked": "2026-12-13",
+        "contact_checked": "2026-12-15",
         "founded": [
           "Founded 1939"
         ],
@@ -2508,7 +2535,10 @@
           "6:00 PM Vespers. | Saturday Evening",
           "9:15 AM Orthos; 10:30 AM Divine Liturgy. | Sunday Morning"
         ],
-        "dedication": "St. Dumitru"
+        "dedication": "St. Dumitru",
+        "emails": [
+          "stdumitrunyc@gmail.com"
+        ]
       },
       {
         "id": "us-ny-oca-ro-riwdhs",
@@ -2524,7 +2554,7 @@
           "https://roea.orthodoxws.com/parishes.html?id=47&type=details",
           "https://roea.org/parish-directory/"
         ],
-        "checked": "2026-12-13",
+        "checked": "2026-12-15",
         "address": [
           "66-79 Forest Ave",
           "Ridgewood, NY 11385-3832",
@@ -2534,16 +2564,20 @@
           "347-610-6476"
         ],
         "contact_sources": [
-          "https://www.oca.org/parishes/oca-ro-riwdhs"
+          "https://www.oca.org/parishes/oca-ro-riwdhs",
+          "https://roea.org/parish-directory/"
         ],
-        "contact_checked": "2026-12-13",
+        "contact_checked": "2026-12-15",
         "founded": [
           "Founded 1985"
         ],
         "languages": [
           "Romanian"
         ],
-        "dedication": "Descent of the Holy Spirit"
+        "dedication": "Descent of the Holy Spirit",
+        "emails": [
+          "iPredaNY@gmail.com"
+        ]
       }
     ]
   }

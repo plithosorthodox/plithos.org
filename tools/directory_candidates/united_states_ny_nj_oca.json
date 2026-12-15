@@ -34,10 +34,10 @@
       "NJ": 23,
       "NY": 48
     },
-    "with_sites": 58,
-    "with_email": 20,
-    "with_phone": 43,
-    "with_any_contact": 53,
+    "with_sites": 60,
+    "with_email": 24,
+    "with_phone": 45,
+    "with_any_contact": 54,
     "with_address": 71
   },
   "zero_jurisdiction": [
@@ -94,7 +94,8 @@
     {
       "row_id": "us-ny-oca-ro-quesmc",
       "url": "http://stmrocny.orthodoxws.com/",
-      "reason": "The published website did not identify the parish when checked."
+      "reason": "The old OCA domain does not identify the parish. The parish publishes its current site and public contacts through stmaryroc.org.",
+      "resolved_site": "https://www.stmaryroc.org/"
     },
     {
       "row_id": "us-ny-oca-ro-riwdhs",
@@ -110,6 +111,22 @@
         "https://www.stjohnofwallachia.org/",
         "https://www.oca.org/parishes/oca-ro-alpsjw"
       ]
+    },
+    {
+      "row_id": "us-ny-oca-ny-brosnm",
+      "note": "The mission website and the diocesan deanery report identify the same worship address. The OCA profile lists the mission's separate mailing address. The OCA's parish contacts include the published rector telephone.",
+      "sources": [
+        "https://www.stninochurch.com/",
+        "https://nynjoca.org/files/2024/diocesan-assembly/reports/NYCDeaneryReport.pdf#page=1"
+      ]
     }
-  ]
+  ],
+  "contact_reconciliation": {
+    "checked": "2026-12-15",
+    "rows": 5,
+    "sources": [
+      "https://roea.org/parish-directory/",
+      "https://www.stmaryroc.org/contact-1"
+    ]
+  }
 }

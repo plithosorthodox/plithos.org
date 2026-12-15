@@ -5321,6 +5321,289 @@
         ],
         "contact_checked": "2026-12-15"
       }
+    ],
+    "ge-north-america": [
+      {
+        "id": "us-ny-ge-brooklyn-nativity",
+        "parent": "ge-north-america",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Nativity of the Theotokos Georgian Church",
+        "local": "ღვთისმშობლის შობის სახელობის ქართული სამრევლო",
+        "dedication": "Nativity of the Theotokos",
+        "seat": "Brooklyn",
+        "country": "US",
+        "address": [
+          "170 Avenue T",
+          "Brooklyn, NY 11223"
+        ],
+        "sources": [
+          "https://www.eklesia.us/georgian-orthodox-churches/",
+          "https://www.georgianchurchinbrooklyn.com/",
+          "https://orthodoxhawaii.org/news_180906_1"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.georgianchurchinbrooklyn.com/",
+        "emails": [
+          "Georgian.eklesia@gmail.com"
+        ],
+        "phones": [
+          "347-417-1741"
+        ],
+        "contact_sources": [
+          "https://www.georgianchurchinbrooklyn.com/"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-nj-ge-middlesex-st-grigol",
+        "parent": "ge-north-america",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Grigol of Khandzta Georgian Orthodox Church",
+        "local": "ნიუ ჯერსის წმ.გრიგოლ ხანძთელის სახელობის ეკლესია",
+        "dedication": "St. Grigol of Khandzta",
+        "seat": "Middlesex",
+        "country": "US",
+        "address": [
+          "1190 Mountain Ave",
+          "Middlesex, NJ 08846"
+        ],
+        "sources": [
+          "https://www.eklesia.us/georgian-orthodox-churches/",
+          "https://www.facebook.com/stgrigolofkhandztachurch",
+          "https://sstv.ge/post/16291"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "908-930-5139"
+        ],
+        "contact_sources": [
+          "https://www.facebook.com/stgrigolofkhandztachurch"
+        ],
+        "contact_checked": "2026-12-15"
+      }
+    ],
+    "mk-america-canada": [
+      {
+        "id": "us-ny-mk-syracuse-saint-george",
+        "parent": "mk-america-canada",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Macedonian Orthodox Church",
+        "local": "St. George Macedonian Orthodox Church",
+        "dedication": "St. George",
+        "seat": "Syracuse",
+        "country": "US",
+        "address": [
+          "5083 Onondaga Road",
+          "Syracuse, NY 13215"
+        ],
+        "site": "https://www.stgeorgemoc.com/",
+        "emails": [
+          "stgeorgechurch012@gmail.com"
+        ],
+        "phones": [
+          "(315) 487-1265"
+        ],
+        "founded": [
+          "The Macedonian Orthodox Church, \"St. George,\" in Syracuse, NY was founded in the early 1960s by twenty Macedonian immigrant families."
+        ],
+        "sources": [
+          "https://www.m-p-c.org/?page_id=164",
+          "https://www.stgeorgemoc.com/about",
+          "https://www.stgeorgemoc.com/contact"
+        ],
+        "checked": "2026-12-15",
+        "contact_sources": [
+          "https://www.stgeorgemoc.com/contact"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-nj-mk-cedar-grove-saints-kiril-and-metodij",
+        "parent": "mk-america-canada",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Sts. Kiril & Metodij Macedonian Orthodox Church",
+        "local": "Свети Кирил и Методиј",
+        "dedication": "Sts. Kiril & Metodij",
+        "seat": "Cedar Grove",
+        "country": "US",
+        "address": [
+          "1050 Pompton Ave",
+          "Cedar Grove, NJ 07009"
+        ],
+        "site": "https://www.stskirilandmetodij.org/",
+        "emails": [
+          "sts.kirilimetodijnj@gmail.com"
+        ],
+        "phones": [
+          "201-355-7607"
+        ],
+        "services": [
+          "Sunday Liturgy 10:30AM"
+        ],
+        "founded": [
+          "The Church was first found in 1974 in Passaic"
+        ],
+        "sources": [
+          "https://www.m-p-c.org/?page_id=164",
+          "https://www.stskirilandmetodij.org/about/",
+          "https://www.preminportal.mk/vesti/27412-arhiepiskopot-stefan-otsluzhi-sveta-liturgija-vo-sider-grouv-nju-djersi-17-11-2024-21-07"
+        ],
+        "checked": "2026-12-15",
+        "contact_sources": [
+          "https://www.stskirilandmetodij.org/"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-nj-mk-totowa-saint-nikola",
+        "parent": "mk-america-canada",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nikola Macedonian Orthodox Church",
+        "local": "Свети Никола",
+        "dedication": "St. Nikola",
+        "seat": "Totowa",
+        "country": "US",
+        "address": [
+          "55 Wentick St",
+          "Totowa, NJ 07512"
+        ],
+        "site": "https://stnikolanj.org/",
+        "emails": [
+          "info@stnikolanj.org"
+        ],
+        "phones": [
+          "(973) 790-5710"
+        ],
+        "services": [
+          "Sun and Holidays 10:30 AM"
+        ],
+        "sources": [
+          "https://www.m-p-c.org/?page_id=164",
+          "https://stnikolanj.org/mk/home/",
+          "https://stnikolanj.org/the-church/"
+        ],
+        "checked": "2026-12-15",
+        "contact_sources": [
+          "https://stnikolanj.org/contact/"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-nj-mk-randolph-saint-georgij-monastery",
+        "parent": "us-nj-mk-cedar-grove-saints-kiril-and-metodij",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "St Georgij Monastery",
+        "local": "St Georgij Monastery",
+        "dedication": "St Georgij",
+        "seat": "Randolph",
+        "country": "US",
+        "address": [
+          "185 Center Grove Rd",
+          "Randolph, NJ 07869"
+        ],
+        "founded": [
+          "Building of the Monastery finished in 1984, and was consecrated in the same year on September 16th by His Eminence Metropolitan Kiril"
+        ],
+        "sources": [
+          "https://www.m-p-c.org/?page_id=164",
+          "https://www.stskirilandmetodij.org/st-georgij-monastery",
+          "https://stmarysterlingheights.com/diocese-directory/"
+        ],
+        "checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-mk-st-dimitria-west-henrietta",
+        "parent": "mk-america-canada",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Dimitria Macedonian Orthodox Church",
+        "local": "Македонска православна црква \"Св. Димитрија\"",
+        "dedication": "St. Dimitria",
+        "seat": "West Henrietta",
+        "country": "US",
+        "address": [
+          "235 Telephone Road",
+          "West Henrietta, NY 14586"
+        ],
+        "sources": [
+          "https://www.m-p-c.org/?page_id=164",
+          "https://www.macedonianfest.com/what-we-do",
+          "https://mcms.mk/images/docs/2009/adresar-na-organizaciite-na-iselenicite-od-makedonija.pdf#page=174"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.macedonianfest.com/what-we-do",
+        "phones": [
+          "585-334-6135"
+        ],
+        "contact_sources": [
+          "https://www.macedonianfest.com/contact"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-mk-ss-cyril-methody-blasdell",
+        "parent": "mk-america-canada",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Sts. Cyril & Methody Macedonian Orthodox Church",
+        "local": "Светите Кирил и Методиј Македонска Православна Црква",
+        "dedication": "Sts. Cyril and Methody",
+        "seat": "Blasdell",
+        "country": "US",
+        "address": [
+          "4785 Lake Avenue",
+          "Blasdell, NY 14219"
+        ],
+        "sources": [
+          "https://www.m-p-c.org/?page_id=164",
+          "https://www.cyrilmethody.com/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.cyrilmethody.com/",
+        "phones": [
+          "716-823-9292",
+          "716-824-8830"
+        ],
+        "contact_sources": [
+          "https://www.cyrilmethody.com/",
+          "https://www.cyrilmethody.com/divine-liturgy"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-mk-st-clement-college-point",
+        "parent": "mk-america-canada",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Clement of Ohrid Macedonian Orthodox Church",
+        "local": "Македонска православна црква \"Св. Климент Охридски\"",
+        "dedication": "St. Clement of Ohrid",
+        "seat": "College Point",
+        "country": "US",
+        "address": [
+          "20-05 124th Street",
+          "College Point, NY 11356"
+        ],
+        "sources": [
+          "https://www.m-p-c.org/?page_id=164",
+          "https://stmarysterlingheights.com/diocese-directory/",
+          "https://data.cityofnewyork.us/resource/64uk-42ks.json?bbl=4041690017"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "718-762-2468"
+        ],
+        "contact_sources": [
+          "https://stmarysterlingheights.com/diocese-directory/"
+        ],
+        "contact_checked": "2026-12-15"
+      }
     ]
   }
 }

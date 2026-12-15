@@ -719,7 +719,25 @@
           ]
         }
       ],
-      "contact_followup": "Parish contact pages and dated bulletins supplied 27 additional public inboxes. General, office and appointed-clergy contacts were preferred to programme or event contacts."
+      "contact_followup": "Parish contact pages and dated bulletins supplied 27 additional public inboxes. General, office and appointed-clergy contacts were preferred to programme or event contacts.",
+      "related_authorities": [
+        {
+          "name": "Palestinian and Jordanian Orthodox Christian Communities",
+          "finding": "The Greek Orthodox Archdiocese confirmed arrangements for use of Jerusalem Patriarchate property on Long Island. The announcement does not name a public worship site or address. Yonkers Saint George is already included in the current Direct District roster.",
+          "sources": [
+            "https://www.goarch.org/-/communique-holyeparchialsynodfeb2026",
+            "https://orthodoxobserver.org/st-george-orthodox-church-receives-charter-official-certificate-of-consecration/"
+          ]
+        },
+        {
+          "name": "Albanian Orthodox Diocese of America under the Ecumenical Patriarchate",
+          "finding": "The GOARCH roster of this diocese and its affiliated institutions lists no New York or New Jersey worship location. The two Albanian OCA bodies in New York are already in the directory under their own authority.",
+          "sources": [
+            "https://www.goarch.org/-/albanian-orthodox-diocese",
+            "https://www.oca.org/parishes/diocese/AL"
+          ]
+        }
+      ]
     },
     "NJ": {
       "v": 1,
@@ -778,7 +796,11 @@
       "notes": [
         "The 11 state records in the Detroit filter and the 51 in the Direct Archdiocesan District filter reconcile to the 62 records in the statewide GOARCH lookup.",
         "Binghamton's archdiocesan and metropolis directories give two different phones at the same address. The published church number on the metropolis page is shown first.",
-        "Jamestown's parish contact page gives the street number for the same location listed by the archdiocese at the intersection."
+        "Jamestown's parish contact page gives the street number for the same location listed by the archdiocese at the intersection.",
+        "The February 2026 Eparchial Synod authorized the start of a transfer of Gloversville's Saints Theodoroi community to the Direct District. The current national lookup continues to list it under Detroit. The announcement leaves final approval to the Ecumenical Patriarchate."
+      ],
+      "jurisdiction_updates": [
+        "https://www.goarch.org/-/communique-holyeparchialsynodfeb2026"
       ]
     }
   },
@@ -1042,6 +1064,166 @@
           "finding": "The current jurisdictions list does not identify an active Patriarchal Parishes worship location at this address.",
           "sources": [
             "https://mospatusa.com/parishdirectory.html"
+          ]
+        },
+        {
+          "name": "Savior's Desert Monastery, Treadwell",
+          "finding": "The historical Assembly entry is flagged for review. Neither current Patriarchal Parishes directory confirms an active monastery at this address.",
+          "sources": [
+            "https://mospatusa.com/parishdirectory.html",
+            "https://ruschurchusa.org/en/vostochnye-shtaty/",
+            "https://www.assemblyofbishops.org/directories/parishes?jur=mos&searchType=jurisdiction"
+          ]
+        }
+      ]
+    }
+  },
+  "ge-north-america": {
+    "NY": {
+      "v": 1,
+      "country": "US",
+      "states": [
+        "NY"
+      ],
+      "checked": "2026-12-15",
+      "scope": "Current Georgian Orthodox worship locations verified in NY.",
+      "current_roster": {
+        "sources": [
+          "https://www.eklesia.us/georgian-orthodox-churches/"
+        ],
+        "listed": 1,
+        "proposed": 1,
+        "held": 0,
+        "with_own_sites": 1,
+        "with_public_email": 1,
+        "with_public_phone": 1
+      },
+      "candidates": [],
+      "outside_roster_candidates": [
+        {
+          "name": "Georgian Orthodox Parish of St. Mary of Egypt, Manhattan",
+          "address": "320 East 3rd Street, New York, NY 10009",
+          "reason": "Current Georgian parish and clergy activity is documented. The address lacks parish confirmation and also appears as a Moscow monastery address in the Assembly directory. Shared use or succession has not been confirmed.",
+          "sources": [
+            "https://www.facebook.com/saintmary.georgianparish",
+            "https://parishpath.com/parishes/georgian-orthodox-parish-of-saint-mary-of-egypt-new-york-ny/",
+            "https://www.assemblyofbishops.org/directories/parishes?jur=mos&searchType=jurisdiction"
+          ]
+        }
+      ]
+    },
+    "NJ": {
+      "v": 1,
+      "country": "US",
+      "states": [
+        "NJ"
+      ],
+      "checked": "2026-12-15",
+      "scope": "Current Georgian Orthodox worship locations verified in NJ.",
+      "current_roster": {
+        "sources": [
+          "https://www.eklesia.us/georgian-orthodox-churches/"
+        ],
+        "listed": 1,
+        "proposed": 1,
+        "held": 0,
+        "with_own_sites": 0,
+        "with_public_email": 0,
+        "with_public_phone": 1
+      },
+      "candidates": [],
+      "reconciliations": [
+        {
+          "name": "Middlesex St. Grigol of Khandzta",
+          "finding": "The sister parish directory retains the older Somerville address. The parish publishes the Middlesex address and the Georgian Patriarchate broadcaster reports the new church's consecration.",
+          "sources": [
+            "https://www.facebook.com/stgrigolofkhandztachurch",
+            "https://sstv.ge/post/16291",
+            "https://www.eklesia.us/georgian-orthodox-churches/"
+          ]
+        }
+      ]
+    }
+  },
+  "mk-america-canada": {
+    "NJ": {
+      "v": 1,
+      "country": "US",
+      "states": [
+        "NJ"
+      ],
+      "checked": "2026-12-15",
+      "scope": "Worship locations of the Macedonian Orthodox Diocese of America and Canada in NJ.",
+      "current_roster": {
+        "sources": [
+          "https://www.m-p-c.org/?page_id=164",
+          "https://stmarysterlingheights.com/diocese-directory/"
+        ],
+        "listed": 3,
+        "proposed": 3,
+        "held": 0,
+        "with_own_sites": 2,
+        "with_public_email": 2,
+        "with_public_phone": 2
+      },
+      "candidates": [],
+      "reconciliations": [
+        {
+          "name": "Randolph Saint Georgij Monastery",
+          "finding": "The monastery has a distinct worship address and is part of the Cedar Grove parish. The monastery's page is on the parent parish website. The direct number in the sister parish directory lacks recent confirmation.",
+          "sources": [
+            "https://www.m-p-c.org/?page_id=164",
+            "https://www.stskirilandmetodij.org/st-georgij-monastery",
+            "https://stmarysterlingheights.com/diocese-directory/"
+          ]
+        }
+      ]
+    },
+    "NY": {
+      "v": 1,
+      "country": "US",
+      "states": [
+        "NY"
+      ],
+      "checked": "2026-12-15",
+      "scope": "Worship locations of the Macedonian Orthodox Diocese of America and Canada in NY.",
+      "current_roster": {
+        "sources": [
+          "https://www.m-p-c.org/?page_id=164",
+          "https://stmarysterlingheights.com/diocese-directory/"
+        ],
+        "listed": 4,
+        "proposed": 4,
+        "held": 0,
+        "with_own_sites": 3,
+        "with_public_email": 1,
+        "with_public_phone": 4
+      },
+      "candidates": [],
+      "reconciliations": [
+        {
+          "name": "Syracuse Saint George",
+          "finding": "The diocesan roster labels the location Onondaga. The parish publishes the same worship location with Syracuse as the postal locality.",
+          "sources": [
+            "https://www.m-p-c.org/?page_id=164",
+            "https://www.stgeorgemoc.com/contact"
+          ]
+        },
+        {
+          "name": "West Henrietta Saint Dimitria and Saint Nedela",
+          "finding": "The sanctuaries share one worship property and the parish website and telephone. The parish lists a festival inbox but no general church email.",
+          "sources": [
+            "https://www.macedonianfest.com/what-we-do",
+            "https://www.macedonianfest.com/contact"
+          ]
+        },
+        {
+          "name": "College Point Saint Clement of Ohrid",
+          "finding": "The diocese lists the congregation, its sister parish prints the contact and street, and the current city property record names the church as the owner and classifies the building as a church. A current schedule or own site was not confirmed.",
+          "sources": [
+            "https://www.m-p-c.org/?page_id=164",
+            "https://stmarysterlingheights.com/diocese-directory/",
+            "https://data.cityofnewyork.us/resource/64uk-42ks.json?bbl=4041690017"
           ]
         }
       ]
