@@ -10,6 +10,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 PREFIXES = {
     "acrod": "acrod",
+    "ep-detroit": "goa",
+    "goarch": "goarch",
     "ru-eastern-america-rocor": "rocor",
     "rocor": "rocor",
     "serbia": "serbian",

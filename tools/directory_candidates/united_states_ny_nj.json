@@ -594,5 +594,158 @@
         }
       ]
     }
+  },
+  "goarch": {
+    "NY": {
+      "v": 1,
+      "country": "US",
+      "states": [
+        "NY"
+      ],
+      "checked": "2026-12-15",
+      "scope": "Direct Archdiocesan District, New York state, Greek Orthodox Archdiocese of America. All 51 entries in the official state-filtered District roster are represented.",
+      "current_roster": {
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes"
+        ],
+        "statewide_goarch": 62,
+        "listed": 51,
+        "proposed": 51,
+        "with_own_sites": 49,
+        "with_public_email": 46,
+        "with_public_phone": 50,
+        "held": 0
+      },
+      "assembly_comparison": {
+        "sources": [
+          "https://www.assemblyofbishops.org/directories/parishes?searchType=parish&state=40"
+        ],
+        "statewide_goarch_cards": 62,
+        "note": "Assembly comparisons are advisory, because the official archdiocesan state filter determines the current listing. Street spelling, postal delivery addresses, and subordinate worship sites differ in some entries.",
+        "direct_district_matches": 49,
+        "direct_district_omitted_in_state_view": 2,
+        "direct_district_omitted_names": [
+          "Saint George Orthodox Church, Yonkers",
+          "Taxiarchai Chapel, Yonkers"
+        ]
+      },
+      "candidates": [
+        {
+          "state": "NY",
+          "seat": "Yonkers",
+          "name": "Saint George Orthodox Church",
+          "status": "hold-own-site",
+          "note": "Published exact worship body and address on the current archdiocesan roster. Its listed own URL is a generic Launching Soon page, so the site is omitted.",
+          "sources": [
+            "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+            "https://stgeorgeyonkers.org/"
+          ]
+        },
+        {
+          "state": "NY",
+          "seat": "Yonkers",
+          "name": "Taxiarchai Chapel",
+          "status": "hold-own-site-contact",
+          "note": "The archdiocesan roster and Assembly identify this exact chapel at the St. Michael Home. The linked site is the adult-care institution and the same phone is the facility's general line. No dedicated chapel site or direct contact was published.",
+          "sources": [
+            "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+            "https://www.stmichaelshome.org/"
+          ]
+        }
+      ],
+      "reconciliations": [
+        {
+          "name": "Annunciation Church",
+          "seat": "New York",
+          "note": "Corrected doubled protocol printed by the roster after confirming the parish domain."
+        },
+        {
+          "name": "St. George - St. Demetrios Church",
+          "seat": "New York",
+          "note": "The own site lists 140 East 103rd Street next to the PO box. Use the physical worship location."
+        },
+        {
+          "name": "St. Demetrios Cathedral",
+          "seat": "Astoria",
+          "note": "The parish's own website verifies New York Queens hyphenation, 30-11 30th Drive."
+        },
+        {
+          "name": "Transfiguration of Christ Church",
+          "seat": "Corona",
+          "note": "The non-www site answers. Its own contact page prints the worship address as 38-05 98th St and supplies the office email."
+        },
+        {
+          "name": "Kimisis Tis Theotokou Church",
+          "seat": "Southampton",
+          "note": "The diocese and the own site's current redirected domain identify the same 111 Saint Andrews Road body. The current own site names it Dormition of the Virgin Mary Cathedral."
+        },
+        {
+          "name": "St. Demetrios Church",
+          "seat": "Merrick",
+          "note": "Use the current own physical worship address at 2421 Hewlett Avenue, corroborated by the Assembly. The official roster's 24 Kenny Avenue is an alternate address for the parish complex.",
+          "source": "https://saint-demetrios.com/"
+        },
+        {
+          "name": "Transfiguration Of Christ Church",
+          "seat": "Mattituck",
+          "note": "The current own site distinguishes the worship site on Breakwater Road from the roster's PO box.",
+          "source": "https://www.transfigurationofchrist.com/"
+        },
+        {
+          "name": "St. George Church",
+          "seat": "Kingston",
+          "note": "The current own site distinguishes 294 Greenkill Ave, NY 12401, from its mailing box in NY 12402.",
+          "source": "https://www.saintgeorge.ny.goarch.org/"
+        },
+        {
+          "name": "Assumption Church",
+          "seat": "Windham",
+          "note": "The current own site distinguishes the worship site on State Route 23 from the roster's PO box and publishes its email.",
+          "source": "https://www.assumption.ny.goarch.org/"
+        }
+      ],
+      "related_rosters": [
+        {
+          "state": "NY",
+          "parent": "ep-detroit",
+          "listed": 11,
+          "sources": [
+            "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=219",
+            "https://www.detroit.goarch.org/about/parishes"
+          ]
+        }
+      ],
+      "contact_followup": "Parish contact pages and dated bulletins supplied 27 additional public inboxes. General, office and appointed-clergy contacts were preferred to programme or event contacts."
+    }
+  },
+  "ep-detroit": {
+    "NY": {
+      "v": 1,
+      "country": "US",
+      "states": [
+        "NY"
+      ],
+      "checked": "2026-12-15",
+      "scope": "New York worship bodies under the Greek Orthodox Metropolis of Detroit.",
+      "current_roster": {
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=219",
+          "https://www.detroit.goarch.org/about/parishes"
+        ],
+        "listed": 11,
+        "proposed": 11,
+        "held": 0,
+        "with_own_sites": 8,
+        "with_public_email": 8,
+        "with_public_phone": 11
+      },
+      "candidates": [],
+      "notes": [
+        "The 11 state records in the Detroit filter and the 51 in the Direct Archdiocesan District filter reconcile to the 62 records in the statewide GOARCH lookup.",
+        "Binghamton's archdiocesan and metropolis directories give two different phones at the same address. The published church number on the metropolis page is shown first.",
+        "Jamestown's parish contact page gives the street number for the same location listed by the archdiocese at the intersection."
+      ]
+    }
   }
 }

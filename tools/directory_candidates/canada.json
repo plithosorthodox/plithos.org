@@ -1,7 +1,7 @@
 {
   "v": 1,
   "country": "CA",
-  "checked": "2026-12-13",
+  "checked": "2026-12-15",
   "method": "Current first-party parish directories are reconciled body by body. Search engines, maps, historical projects, and general directories are discovery sources only. Five complete current rosters are published while every other canonical Canadian jurisdiction remains explicitly queued for its own official-source pass.",
   "published_summary": {
     "greek_archdiocese": 75,
@@ -13,8 +13,9 @@
     "antiochian_ottawa_canadian_bodies": 13,
     "antiochian_west_canadian_bodies": 7,
     "antiochian_midwest_canadian_bodies": 1,
-    "total": 495,
-    "canonical_jurisdictions_represented": 5
+    "total": 496,
+    "canonical_jurisdictions_represented": 5,
+    "antiochian_monasteries_outside_parish_roster": 1
   },
   "candidates": [
     {
@@ -130,6 +131,24 @@
         "https://stphilipedmonton.com/contact/",
         "https://stjosephorthodoxchurch.org/",
         "https://orthodoxsaskatoon.com/about/"
+      ]
+    },
+    {
+      "issue": "Halifax Saint Antonios street number",
+      "result": "The official parish contact page gives 2480 Windsor St, Halifax, NS B3K 5C1. The Archdiocese roster gives an older street number. The phone and email agree.",
+      "sources": [
+        "https://www.antiochian.org/parishes",
+        "https://saintantonios.ca/contact/",
+        "https://saintantonios.ca/our-parish/"
+      ]
+    },
+    {
+      "issue": "Ennismore Holy Transfiguration Monastery",
+      "result": "The monastery and Archdiocese independently verify its affiliation. The monastery publishes its property address, office email and August 2026 public Divine Liturgy. The national parish roster lists 21 Canadian congregations and does not cover this monastery.",
+      "sources": [
+        "https://htmonastery.org/",
+        "https://www.antiochian.org/regulararticle/2863",
+        "https://htmonastery.org/first-divine-liturgy-celebrated-at-holy-transfiguration-monastery-on-the-feast-of-the-transfiguration/"
       ]
     }
   ],
@@ -368,6 +387,16 @@
       "reason": "The official Archdiocese roster classifies this entry as Cemetery rather than as a current worship body.",
       "sources": [
         "https://www.archdiocese.ca/community/verbitsky-cemetery-canora-sk"
+      ]
+    },
+    {
+      "name": "St. Thekla Antiochian Orthodox Mission, Ottawa",
+      "status": "held for confirmation",
+      "reason": "The address is published by the Anglican host. The current Archdiocese roster and host website do not confirm an Orthodox congregation or service at this location.",
+      "sources": [
+        "https://antiochia.de/en/gemeinden/ca-ottawa-st-thekla-antiochian-orthodox-mission/",
+        "https://www.antiochian.org/parishes",
+        "https://epiphanyanglican.ca/"
       ]
     }
   ]

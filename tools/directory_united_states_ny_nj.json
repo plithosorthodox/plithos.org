@@ -2736,6 +2736,1949 @@
         ],
         "contact_checked": "2026-12-15"
       }
+    ],
+    "goarch": [
+      {
+        "id": "us-ny-goarch-new-york-st-barbara-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Barbara Church",
+        "local": "Saint Barbara Greek Orthodox Church",
+        "seat": "New York",
+        "country": "US",
+        "address": [
+          "27 Forsyth Street",
+          "New York, NY 10002-6001"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.stbarbaragoc.com/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.stbarbaragoc.com/",
+        "phones": [
+          "(212) 226-0499"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.stbarbaragoc.com/contact-us"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "stbarbaranyc@aol.com"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-new-york-st-john-the-baptist-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John The Baptist Church",
+        "local": "Saint John the Baptist Greek Orthodox Church",
+        "seat": "New York",
+        "country": "US",
+        "address": [
+          "143 East 17th Street",
+          "New York, NY 10003-3402"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.stjohn.ny.goarch.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.stjohn.ny.goarch.org/",
+        "phones": [
+          "(212) 473-0648"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.stjohn.ny.goarch.org/contact-us"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "saintjohn.churchnyc@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-new-york-st-nicholas-church-and-national-shrine",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Shrine",
+        "name": "St. Nicholas Church and National Shrine",
+        "local": "Saint Nicholas National Shrine",
+        "seat": "New York",
+        "country": "US",
+        "address": [
+          "130 Liberty Street",
+          "New York, NY 10006"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://stnicholaswtc.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://stnicholaswtc.org/",
+        "phones": [
+          "(914) 667-3100"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://stnicholaswtc.org/contact/"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "info@stnicholaswtc.org"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-new-york-st-eleftherios-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Eleftherios Church",
+        "local": "St. Eleftherios Greek Orthodox Church",
+        "seat": "New York",
+        "country": "US",
+        "address": [
+          "359 West 24th Street",
+          "New York, NY 10011-1501"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://steleftherios.ny.goarch.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://steleftherios.ny.goarch.org/",
+        "phones": [
+          "(212) 924-3919"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://steleftherios.ny.goarch.org/contact.html"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "saint.eleftherios@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-new-york-st-george-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "Saint George Tropeoforos Greek Orthodox Church",
+        "seat": "New York",
+        "country": "US",
+        "address": [
+          "307 West 54th Street",
+          "New York, NY 10019"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://saintgeorgenyc.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://saintgeorgenyc.org/",
+        "phones": [
+          "(212) 265-7808"
+        ],
+        "emails": [
+          "stgeorgechurchnyc@gmail.com"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://saintgeorgenyc.org/"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-goarch-new-york-holy-trinity-cathedral",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Holy Trinity Cathedral",
+        "local": "Greek Orthodox Archdiocesan Cathedral of the Holy Trinity",
+        "seat": "New York",
+        "country": "US",
+        "address": [
+          "319 E 74th Street",
+          "New York, NY 10021-3792"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.thecathedralnyc.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.thecathedralnyc.org/",
+        "phones": [
+          "(212) 288-3215"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.thecathedralnyc.org/about-us/contact-us"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "dirops@thecathedralnyc.org"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-new-york-annunciation-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Annunciation Church",
+        "local": "Annunciation Greek Orthodox Church",
+        "seat": "New York",
+        "country": "US",
+        "address": [
+          "302 West 91st Street",
+          "New York, NY 10024-1011"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.annunciation-nyc.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.annunciation-nyc.org/",
+        "phones": [
+          "(212) 724-2070"
+        ],
+        "emails": [
+          "info@annunciation-nyc.org"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.annunciation-nyc.org/"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-goarch-new-york-st-gerasimos-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Gerasimos Church",
+        "local": "St. Gerasimos Greek Orthodox Church",
+        "seat": "New York",
+        "country": "US",
+        "address": [
+          "153 West 105th Street",
+          "New York, NY 10025-4024"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.stgnyc.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.stgnyc.org/",
+        "phones": [
+          "(212) 749-0017"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.stgnyc.org/about/clergy-staff"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "frpanagiotis@l100.org"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-new-york-st-george-st-demetrios-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George - St. Demetrios Church",
+        "local": "Saint George & Saint Demetrios Greek Orthodox Church",
+        "seat": "New York",
+        "country": "US",
+        "address": [
+          "140 East 103rd Street",
+          "New York, NY 10029-0293"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://stgeorge-stdemetrios.ny.goarch.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://stgeorge-stdemetrios.ny.goarch.org/",
+        "phones": [
+          "(212) 722-6750"
+        ],
+        "emails": [
+          "stgeorge.stdemetriosnyc@gmail.com"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://stgeorge-stdemetrios.ny.goarch.org/"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-goarch-new-york-st-spyridon-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Spyridon Church",
+        "local": "St. Spyridon Greek Orthodox Church",
+        "seat": "New York",
+        "country": "US",
+        "address": [
+          "124 Wadsworth Avenue",
+          "New York, NY 10033-4812"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.saintspyridon.net/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.saintspyridon.net/",
+        "phones": [
+          "(212) 795-5870"
+        ],
+        "emails": [
+          "office@saintspyridon.net"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.saintspyridon.net/"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-goarch-new-york-sts-anargyroi-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Sts. Anargyroi Church",
+        "local": "Saints Anargyroi Greek Orthodox Church",
+        "seat": "New York",
+        "country": "US",
+        "address": [
+          "1547 Saint Nicholas Avenue",
+          "New York, NY 10040-4505"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.saintsanargyroi.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.saintsanargyroi.org/",
+        "phones": [
+          "(212) 568-0367"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.saintsanargyroi.org/contact/"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "stanargyroichurch@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-staten-island-holy-trinity-st-nicholas-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity - St. Nicholas Church",
+        "local": "Holy Trinity-St. Nicholas Greek Orthodox Church of Staten Island, NY",
+        "seat": "Staten Island",
+        "country": "US",
+        "address": [
+          "1641 Richmond Avenue",
+          "Staten Island, NY 10314-1570"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://htsngoc.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://htsngoc.org/",
+        "phones": [
+          "(718) 494-0658"
+        ],
+        "emails": [
+          "info@htsngoc.org"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://htsngoc.org/"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-goarch-bronx-zoodohos-peghe-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Zoodohos Peghe Church",
+        "local": "Zoodohos Peghe Church",
+        "seat": "Bronx",
+        "country": "US",
+        "address": [
+          "3573 Bruckner Boulevard",
+          "Bronx, NY 10461-4605"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.zoodohospeghe.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.zoodohospeghe.org/",
+        "phones": [
+          "(718) 823-2030"
+        ],
+        "emails": [
+          "Secretary@zoodohospeghe.org"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.zoodohospeghe.org/"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-goarch-bronx-st-peter-the-apostle-greek-orthodox-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Peter the Apostle Greek Orthodox Church",
+        "local": "St. Peter the Apostle Greek Orthodox Church",
+        "seat": "Bronx",
+        "country": "US",
+        "address": [
+          "3245 Kingsbridge Avenue",
+          "Bronx, NY 10463-5514"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://stpeter.ny.goarch.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://stpeter.ny.goarch.org/",
+        "phones": [
+          "(718) 549-8773"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://stpeter.ny.goarch.org/contact.html"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "st.petergocbx@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-rye-church-of-our-saviour",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of Our Saviour",
+        "local": "The Greek Orthodox Church of Our Saviour",
+        "seat": "Rye",
+        "country": "US",
+        "address": [
+          "2195 Westchester Avenue, East",
+          "Rye, NY 10580-1981"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.gocoos.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.gocoos.org/",
+        "phones": [
+          "(914) 967-2838"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.gocoos.org/contact"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "churchoffice@gocoos.org"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-yonkers-saint-george-orthodox-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saint George Orthodox Church",
+        "local": "Saint George Orthodox Church",
+        "seat": "Yonkers",
+        "country": "US",
+        "address": [
+          "20 Buckingham Road",
+          "Yonkers, NY 10701"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "(914) 200-5476"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-goarch-yonkers-taxiarchai-chapel",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Taxiarchai Chapel",
+        "local": "Taxiarchai Chapel",
+        "seat": "Yonkers",
+        "country": "US",
+        "address": [
+          "St. Michael Home, 3 Lehman Terrace",
+          "Yonkers, NY 10705-3630"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes"
+        ],
+        "checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-goarch-yonkers-prophet-elias-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Prophet Elias Church",
+        "local": "Prophet Elias Greek Orthodox Church",
+        "seat": "Yonkers",
+        "country": "US",
+        "address": [
+          "15 Leroy Avenue",
+          "Yonkers, NY 10705-4562"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://prophetelias.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://prophetelias.org/",
+        "phones": [
+          "(914) 963-3638"
+        ],
+        "emails": [
+          "prophet@prophetelias.org"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://prophetelias.org/"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-goarch-new-rochelle-holy-trinity-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Greek Orthodox Church",
+        "seat": "New Rochelle",
+        "country": "US",
+        "address": [
+          "10 Mill Road",
+          "New Rochelle, NY 10804-2119"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.holytrinitynr.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.holytrinitynr.org/",
+        "phones": [
+          "(914) 235-6100"
+        ],
+        "emails": [
+          "info@holytrinitynr.org"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.holytrinitynr.org/"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-goarch-middletown-holy-cross-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Cross Church",
+        "local": "Holy Cross Greek Orthodox Church of Middletown, N.Y.",
+        "seat": "Middletown",
+        "country": "US",
+        "address": [
+          "2250 Goshen Turnpike",
+          "Middletown, NY 10941-4031"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.holycrossgreekorthodoxchurch.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.holycrossgreekorthodoxchurch.org/",
+        "phones": [
+          "(845) 695-1976"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.holycrossgreekorthodoxchurch.org/contact-us"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "holycgoc@aol.com"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-west-nyack-sts-constantine-and-helen-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Sts. Constantine & Helen Church",
+        "local": "Saints Constantine and Helen Greek Orthodox Church",
+        "seat": "West Nyack",
+        "country": "US",
+        "address": [
+          "1 Marycrest Rd.",
+          "West Nyack, NY 10994-2426"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.saintsconstantineandhelenwestnyack.com/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.saintsconstantineandhelenwestnyack.com/",
+        "phones": [
+          "(845) 623-4023"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-goarch-port-washington-the-archangel-michael-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "The Archangel Michael Church",
+        "local": "The Archangel Michael Church of Port Washington",
+        "seat": "Port Washington",
+        "country": "US",
+        "address": [
+          "100 Fairway Drive",
+          "Port Washington, NY 11050-4613"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://archangelmichaelchurch.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://archangelmichaelchurch.org/",
+        "phones": [
+          "(516) 944-3180"
+        ],
+        "emails": [
+          "info@archangelmichaelchurch.org"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://archangelmichaelchurch.org/"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-goarch-astoria-st-demetrios-cathedral",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. Demetrios Cathedral",
+        "local": "Saint Demetrios Cathedral of Astoria",
+        "seat": "Astoria",
+        "country": "US",
+        "address": [
+          "30-11 30th Drive",
+          "Astoria, NY 11102-1854"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://saintdemetriosastoria.com/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://saintdemetriosastoria.com/",
+        "phones": [
+          "(718) 728-1718"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://saintdemetriosastoria.com/wp-content/uploads/2025/10/Bulletin-10-26-2025.pdf#page=1"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "church@sdastoria.com"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-brooklyn-sts-constantine-and-helen-cathedral",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Sts. Constantine & Helen Cathedral",
+        "local": "Saints Constantine & Helen Greek Orthodox Cathedral of Brooklyn",
+        "seat": "Brooklyn",
+        "country": "US",
+        "address": [
+          "64 Schermerhorn Street",
+          "Brooklyn, NY 11201-5005"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.stconstantinecathedral.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.stconstantinecathedral.org/",
+        "phones": [
+          "(718) 624-0595"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.stconstantinecathedral.org/parish-life/contact-us/"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "churchsecretary@afantis.org"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-brooklyn-holy-cross-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Cross Church",
+        "local": "Holy Cross Greek Orthodox Church of Brooklyn",
+        "seat": "Brooklyn",
+        "country": "US",
+        "address": [
+          "8401 Ridge Boulevard",
+          "Brooklyn, NY 11209-4327"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.holycrossbrooklyn.com/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.holycrossbrooklyn.com/",
+        "phones": [
+          "(718) 836-3510"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.holycrossbrooklyn.com/"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "holycrossbklyn@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-brooklyn-kimisis-tis-theotokou-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Kimisis Tis Theotokou Church",
+        "local": "Kimisis Theotokou Greek Orthodox Church",
+        "seat": "Brooklyn",
+        "country": "US",
+        "address": [
+          "224 18th Street",
+          "Brooklyn, NY 11215-5303"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.kimisisbrooklyn.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.kimisisbrooklyn.org/",
+        "phones": [
+          "(718) 788-0152"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.kimisisbrooklyn.org/contact"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "kimisistheotokou@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-brooklyn-three-hierarchs-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Three Hierarchs Church",
+        "local": "Three Hierarchs Church",
+        "seat": "Brooklyn",
+        "country": "US",
+        "address": [
+          "1724 Avenue P",
+          "Brooklyn, NY 11229-1206"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://threehierarchsbrooklynny.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://threehierarchsbrooklynny.org/",
+        "phones": [
+          "(718) 339-0280"
+        ],
+        "emails": [
+          "info@threehierarchsbrooklyn.org"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://threehierarchsbrooklynny.org/"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-goarch-whitestone-holy-cross-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Cross Church",
+        "local": "Holy Cross Greek Orthodox Church of Whitestone",
+        "seat": "Whitestone",
+        "country": "US",
+        "address": [
+          "1105 150th Street",
+          "Whitestone, NY 11357-1760"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.holycrossgreekchurch.com/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.holycrossgreekchurch.com/",
+        "phones": [
+          "(718) 767-2955"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.holycrossgreekchurch.com/wp-content/uploads/2026/05/MAY-10-2026.pdf#page=8"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "info@holycrossgreekchurch.com"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-flushing-st-nicholas-greek-orthodox-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Greek Orthodox Church",
+        "local": "St. Nicholas Greek Orthodox Church",
+        "seat": "Flushing",
+        "country": "US",
+        "address": [
+          "196-10 Northern Boulevard",
+          "Flushing, NY 11358-3037"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.stnicholasflushing.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.stnicholasflushing.org/",
+        "phones": [
+          "(718) 357-4200"
+        ],
+        "emails": [
+          "info@stnicholasflushing.org"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.stnicholasflushing.org/"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-goarch-corona-transfiguration-of-christ-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Transfiguration of Christ Church",
+        "local": "Transfiguration of Christ Greek Orthodox Church",
+        "seat": "Corona",
+        "country": "US",
+        "address": [
+          "38-05 98th St",
+          "Corona, NY 11368-2170"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://transfigurationcorona.com/contact/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://transfigurationcorona.com/",
+        "phones": [
+          "(718) 458-5251"
+        ],
+        "emails": [
+          "info@transfigurationcorona.com"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://transfigurationcorona.com/contact/"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-goarch-jackson-heights-sts-constantine-and-helen-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Sts. Constantine & Helen Church",
+        "local": "Sts Constantine & Helen Greek Orthodox Church",
+        "seat": "Jackson Heights",
+        "country": "US",
+        "address": [
+          "37-57 72nd Street",
+          "Jackson Hts, NY 11372-6144"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.stsconstantinehelen.ny.goarch.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.stsconstantinehelen.ny.goarch.org/",
+        "phones": [
+          "(718) 639-0611"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-goarch-jamaica-st-demetrios-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Demetrios Church",
+        "local": "Saint Demetrios Greek Orthodox Church",
+        "seat": "Jamaica",
+        "country": "US",
+        "address": [
+          "84-35 152nd Street",
+          "Jamaica, NY 11432-1641"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.stdemetrios.ny.goarch.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.stdemetrios.ny.goarch.org/",
+        "phones": [
+          "(718) 291-2420"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.stdemetrios.ny.goarch.org/contact_us/contact-us-%CE%B5%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%AE%CF%83%CF%84%CE%B5-%CE%BC%CE%B1%CE%B6%CE%AF-%CE%BC%CE%B1%CF%82"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "office@stdemetrios.ny.goarch.org"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-brookville-church-of-the-holy-resurrection",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Holy Resurrection",
+        "local": "Church of the Holy Resurrection",
+        "seat": "Brookville",
+        "country": "US",
+        "address": [
+          "1400 Cedar Swamp Road",
+          "Brookville, NY 11545-2124"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.resurrectiongoc.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.resurrectiongoc.org/",
+        "phones": [
+          "(516) 671-5200"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-goarch-hempstead-st-paul-cathedral",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. Paul Cathedral",
+        "local": "Greek Orthodox Cathedral of Saint Paul",
+        "seat": "Hempstead",
+        "country": "US",
+        "address": [
+          "110 Cathedral Avenue",
+          "Hempstead, NY 11550-2050"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.stpaulhempstead.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.stpaulhempstead.org/",
+        "phones": [
+          "(516) 483-5700"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.stpaulhempstead.org/contact"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "office@stpaulhempstead.org"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-island-park-kimisis-tis-theotokos-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Kimisis Tis Theotokos Church",
+        "local": "Kimisis Tis Theotokou/Panaghia of Island Park Greek Orthodox Church",
+        "seat": "Island Park",
+        "country": "US",
+        "address": [
+          "83 Newport Road",
+          "Island Park, NY 11558-1012"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.panaghiaip.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.panaghiaip.org/",
+        "phones": [
+          "(516) 432-4086"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.panaghiaip.org/contact/"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "office@panaghiaip.org"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-merrick-st-demetrios-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Demetrios Church",
+        "local": "Saint Demetrios Greek Orthodox Church of Merrick on Long Island, NY",
+        "seat": "Merrick",
+        "country": "US",
+        "address": [
+          "2421 Hewlett Avenue",
+          "Merrick, NY 11566"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://saint-demetrios.com/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://saint-demetrios.com/",
+        "phones": [
+          "(516) 379-1368"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://saint-demetrios.com/contact"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "church@saint-demetrios.com"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-west-babylon-st-nicholas-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas Greek Orthodox Church",
+        "seat": "West Babylon",
+        "country": "US",
+        "address": [
+          "200 Great East Neck Road",
+          "West Babylon, NY 11704-7821"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.stnicholasbabylon.com/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.stnicholasbabylon.com/",
+        "phones": [
+          "(631) 587-1150"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.stnicholasbabylon.com/contact"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "stnickbabylon@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-blue-point-st-john-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John Church",
+        "local": "St. John's Greek Orthodox Church",
+        "seat": "Blue Point",
+        "country": "US",
+        "address": [
+          "77 Montauk Highway",
+          "Blue Point, NY 11715-1130"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.stjohnsbluepoint.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.stjohnsbluepoint.org/",
+        "phones": [
+          "(631) 363-6450"
+        ],
+        "emails": [
+          "office@stjohnsbluepoint.org"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.stjohnsbluepoint.org/"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-goarch-greenlawn-st-paraskevi-greek-orthodox-shrine-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Shrine",
+        "name": "St. Paraskevi Greek Orthodox Shrine Church",
+        "local": "Saint Paraskevi Greek Orthodox Shrine Church",
+        "seat": "Greenlawn",
+        "country": "US",
+        "address": [
+          "1 Shrine Place",
+          "Greenlawn, NY 11740-1512"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.stparaskevi.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.stparaskevi.org/",
+        "phones": [
+          "(631) 261-7272"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.stparaskevi.org/contact"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "office@stparaskevi.org"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-port-jefferson-assumption-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Assumption Church",
+        "local": "Greek Orthodox Church of the Assumption",
+        "seat": "Port Jefferson",
+        "country": "US",
+        "address": [
+          "430 Sheep Pasture Road",
+          "Port Jefferson, NY 11777-2074"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.kimisis.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.kimisis.org/",
+        "phones": [
+          "(631) 473-0894"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.kimisis.org/contact-us"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "goc.assumption@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-wantagh-st-markella-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Markella Church",
+        "local": "Saint Markella Greek Orthodox Church",
+        "seat": "Wantagh",
+        "country": "US",
+        "address": [
+          "1960 Jones Avenue North",
+          "Wantagh, NY 11793-3352"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.saintmarkella.ny.goarch.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.saintmarkella.ny.goarch.org/",
+        "phones": [
+          "(516) 783-5760"
+        ],
+        "emails": [
+          "SaintMarkellaLI@yahoo.com"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.saintmarkella.ny.goarch.org/"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-goarch-hicksville-holy-trinity-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Church",
+        "local": "Holy Trinity Greek Orthodox Church",
+        "seat": "Hicksville",
+        "country": "US",
+        "address": [
+          "20 Field Avenue",
+          "Hicksville, NY 11801-5321"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.holytrinitygoch.com/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.holytrinitygoch.com/",
+        "phones": [
+          "(516) 433-4522"
+        ],
+        "emails": [
+          "office@holytrinitygoch.com"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.holytrinitygoch.com/"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-goarch-mattituck-transfiguration-of-christ-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Transfiguration Of Christ Church",
+        "local": "Transfiguration Of Christ Church",
+        "seat": "Mattituck",
+        "country": "US",
+        "address": [
+          "1950 Breakwater Road",
+          "Mattituck, NY 11952"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.transfigurationofchrist.com/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.transfigurationofchrist.com/",
+        "phones": [
+          "(631) 298-9652"
+        ],
+        "emails": [
+          "MattituckGreekChurch@gmail.com"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.transfigurationofchrist.com/"
+        ],
+        "contact_checked": "2026-12-15",
+        "founded": [
+          "Building our community in Mattituck since 1969"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-southampton-kimisis-tis-theotokou-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Kimisis Tis Theotokou Church",
+        "local": "Dormition of the Virgin Mary Cathedral",
+        "seat": "Southampton",
+        "country": "US",
+        "address": [
+          "111 Saint Andrews Road",
+          "Southampton, NY 11968-3807"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://dormitionhamptons.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://dormitionhamptons.org/",
+        "phones": [
+          "(631) 283-6169"
+        ],
+        "emails": [
+          "info@dormitionhamptons.org"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://dormitionhamptons.org/"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-goarch-troy-st-basil-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Basil Church",
+        "local": "St. Basil Greek Orthodox Church",
+        "seat": "Troy",
+        "country": "US",
+        "address": [
+          "909 River Street",
+          "Troy, NY 12180-1243"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.stbasiltroy.com/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.stbasiltroy.com/",
+        "phones": [
+          "(518) 273-8923"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.stbasiltroy.com/contact"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "info@stbasiltroy.com"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-albany-st-sophia-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Sophia Church",
+        "local": "St. Sophia Greek Orthodox Church",
+        "seat": "Albany",
+        "country": "US",
+        "address": [
+          "440 Whitehall Road",
+          "Albany, NY 12208-1643"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.stsophiaalbany.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.stsophiaalbany.org/",
+        "phones": [
+          "(518) 489-4442"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.stsophiaalbany.org/contact-us"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "parishoffice@stsophiaalbany.org"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-schenectady-st-george-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Greek Orthodox Church",
+        "seat": "Schenectady",
+        "country": "US",
+        "address": [
+          "107 Clinton Street",
+          "Schenectady, NY 12305-2001"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.saintgeorgegoc.com/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.saintgeorgegoc.com/",
+        "phones": [
+          "(518) 393-0742"
+        ],
+        "emails": [
+          "office@saintgeorgegoc.com"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.saintgeorgegoc.com/"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-goarch-kingston-st-george-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "St. George Greek Orthodox Church of Kingston, NY",
+        "seat": "Kingston",
+        "country": "US",
+        "address": [
+          "294 Greenkill Ave",
+          "Kingston, NY 12401"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.saintgeorge.ny.goarch.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.saintgeorge.ny.goarch.org/",
+        "phones": [
+          "(845) 331-3522"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.saintgeorge.ny.goarch.org/contact-us"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "frjimk@goarch.org"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-windham-assumption-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Assumption Church",
+        "local": "Greek Orthodox Church of the Assumption",
+        "seat": "Windham",
+        "country": "US",
+        "address": [
+          "4752 State Rt. 23",
+          "Windham, NY 12496"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.assumption.ny.goarch.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.assumption.ny.goarch.org/",
+        "phones": [
+          "(845) 866-8704"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.assumption.ny.goarch.org/"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "assumptionwindham@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-newburgh-st-nicholas-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "Saint Nicholas Greek Orthodox Church",
+        "seat": "Newburgh",
+        "country": "US",
+        "address": [
+          "19 Fullerton Avenue",
+          "Newburgh, NY 12550"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.stnicholas.ny.goarch.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.stnicholas.ny.goarch.org/",
+        "phones": [
+          "(845) 561-2556"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.stnicholas.ny.goarch.org/contact-us"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "stnicholasnewburgh@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ny-goarch-poughkeepsie-kimisis-tis-theotokou-church",
+        "parent": "goarch",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Kimisis Tis Theotokou Church",
+        "local": "Kimisis tis Theotokou",
+        "seat": "Poughkeepsie",
+        "country": "US",
+        "address": [
+          "140 South Grand Avenue",
+          "Poughkeepsie, NY 12603-3010"
+        ],
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://ny.goarch.org/parish/parishes",
+          "https://www.kimisisny.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.kimisisny.org/",
+        "phones": [
+          "(845) 452-0772"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=213",
+          "https://www.kimisisny.org/contact"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "info@kimisisny.org"
+        ]
+      }
+    ],
+    "ep-detroit": [
+      {
+        "id": "us-ny-goa-gloversville-theodoroi",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Sts. Theodoroi Greek Orthodox Church",
+        "local": "Sts. Theodoroi Greek Orthodox Church",
+        "seat": "Gloversville",
+        "country": "US",
+        "address": [
+          "70 Washington Street",
+          "Gloversville, NY 12078"
+        ],
+        "checked": "2026-12-15",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=219",
+          "https://goa-yearbook.s3.amazonaws.com/2023-directory.pdf#page=141"
+        ],
+        "phones": [
+          "(518) 725-1386"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=219",
+          "https://goa-yearbook.s3.amazonaws.com/2023-directory.pdf#page=141"
+        ],
+        "contact_checked": "2026-12-15",
+        "emails": [
+          "saintstheodoroiglo@mail.goarch.org"
+        ]
+      },
+      {
+        "id": "us-ny-goa-syracuse-saint-sophia",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Sophia's Greek Orthodox Church",
+        "local": "St. Sophia's Greek Orthodox Church",
+        "seat": "Syracuse",
+        "country": "US",
+        "address": [
+          "325 Waring Road",
+          "Syracuse, NY 13224-2254"
+        ],
+        "checked": "2026-12-15",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=219",
+          "https://www.stsophias.org/",
+          "https://www.stsophias.org/donate"
+        ],
+        "phones": [
+          "(315) 446-5222"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=219",
+          "https://www.stsophias.org/donate"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://www.stsophias.org/",
+        "emails": [
+          "nigel@stsophias.org"
+        ]
+      },
+      {
+        "id": "us-ny-goa-watertown-saint-vasilios",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saint Vasilios Greek Orthodox Church",
+        "local": "Saint Vasilios Greek Orthodox Church",
+        "seat": "Watertown",
+        "country": "US",
+        "address": [
+          "516 Franklin Street",
+          "Watertown, NY 13601-3406"
+        ],
+        "checked": "2026-12-15",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=219",
+          "https://saintvasilios.org/"
+        ],
+        "phones": [
+          "(315) 788-4920"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=219",
+          "https://saintvasilios.org/"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://saintvasilios.org/"
+      },
+      {
+        "id": "us-ny-goa-vestal-annunciation",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Annunciation Greek Orthodox Church",
+        "local": "Annunciation Greek Orthodox Church",
+        "seat": "Vestal",
+        "country": "US",
+        "address": [
+          "4121 O'Hara Drive",
+          "Vestal, NY 13850-3543"
+        ],
+        "checked": "2026-12-15",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=219",
+          "https://annunciationvestal.ny.goarch.org/",
+          "https://annunciationvestal.ny.goarch.org/assets/bulletin/2026/Feb22Announcements.pdf#page=1"
+        ],
+        "phones": [
+          "(607) 797-0824"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=219",
+          "https://annunciationvestal.ny.goarch.org/assets/bulletin/2026/Feb22Announcements.pdf#page=1"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://annunciationvestal.ny.goarch.org/",
+        "emails": [
+          "PYanulis@pkyassoc.com"
+        ]
+      },
+      {
+        "id": "us-ny-goa-binghamton-holy-trinity",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Greek Orthodox Church",
+        "local": "Holy Trinity Greek Orthodox Church",
+        "seat": "Binghamton",
+        "country": "US",
+        "address": [
+          "214 Court Street",
+          "Binghamton, NY 13901-3605"
+        ],
+        "checked": "2026-12-15",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=219",
+          "https://www.detroit.goarch.org/about/parishes"
+        ],
+        "phones": [
+          "(607) 723-9662",
+          "(607) 798-0963"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=219",
+          "https://www.detroit.goarch.org/about/parishes"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-goa-buffalo-annunciation",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Annunciation Greek Orthodox Church",
+        "local": "Annunciation Greek Orthodox Church",
+        "seat": "Buffalo",
+        "country": "US",
+        "address": [
+          "146 West Utica Street",
+          "Buffalo, NY 14222-2018"
+        ],
+        "checked": "2026-12-15",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=219",
+          "https://www.greekorthodoxchurchbuffalo.org/"
+        ],
+        "phones": [
+          "(716) 882-9485"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=219",
+          "https://www.greekorthodoxchurchbuffalo.org/"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://www.greekorthodoxchurchbuffalo.org/",
+        "emails": [
+          "office.hoca@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ny-goa-rochester-annunciation",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Annunciation Greek Orthodox Church",
+        "local": "Annunciation Greek Orthodox Church",
+        "seat": "Rochester",
+        "country": "US",
+        "address": [
+          "962 East Avenue",
+          "Rochester, NY 14607-2241"
+        ],
+        "checked": "2026-12-15",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=219",
+          "https://annunciationrochester.org/",
+          "https://annunciationrochester.org/wp-content/uploads/2026/03/03_GN.pdf#page=20"
+        ],
+        "phones": [
+          "(585) 244-3377"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=219",
+          "https://annunciationrochester.org/wp-content/uploads/2026/03/03_GN.pdf#page=20"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://annunciationrochester.org/",
+        "emails": [
+          "office@agocroc.org"
+        ]
+      },
+      {
+        "id": "us-ny-goa-rochester-holy-spirit",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Greek Orthodox Church of the Holy Spirit",
+        "local": "Greek Orthodox Church of the Holy Spirit",
+        "seat": "Rochester",
+        "country": "US",
+        "address": [
+          "835 South Avenue",
+          "Rochester, NY 14620-2315"
+        ],
+        "checked": "2026-12-15",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=219",
+          "https://www.goholyspirit.org/"
+        ],
+        "phones": [
+          "(585) 244-1976"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=219",
+          "https://www.goholyspirit.org/"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://www.goholyspirit.org/",
+        "emails": [
+          "goholyspirit@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ny-goa-jamestown-saint-nicholas",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Greek Orthodox Church",
+        "local": "St. Nicholas Greek Orthodox Church",
+        "seat": "Jamestown",
+        "country": "US",
+        "address": [
+          "15 Francis St.",
+          "Jamestown, NY 14701"
+        ],
+        "checked": "2026-12-15",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=219",
+          "https://www.stnicholasjamestown.org/",
+          "https://www.stnicholasjamestown.org/about-us/contact-us"
+        ],
+        "phones": [
+          "(716) 483-0022"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=219",
+          "https://www.stnicholasjamestown.org/about-us/contact-us"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://www.stnicholasjamestown.org/",
+        "emails": [
+          "stnicholasjamestown@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ny-goa-ithaca-saint-catherine",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Catherine Greek Orthodox Church",
+        "local": "St. Catherine Greek Orthodox Church",
+        "seat": "Ithaca",
+        "country": "US",
+        "address": [
+          "120 West Seneca Street",
+          "Ithaca, NY 14850-4138"
+        ],
+        "checked": "2026-12-15",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=219",
+          "https://stcatherine.ny.goarch.org/",
+          "https://stcatherine.ny.goarch.org/contact-us"
+        ],
+        "phones": [
+          "(607) 273-2767"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=219",
+          "https://stcatherine.ny.goarch.org/contact-us"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://stcatherine.ny.goarch.org/",
+        "emails": [
+          "stcatherinegoc@gmail.com"
+        ]
+      },
+      {
+        "id": "us-ny-goa-elmira-saint-athanasios",
+        "parent": "ep-detroit",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Athanasios Church",
+        "local": "St. Athanasios Church",
+        "seat": "Elmira",
+        "country": "US",
+        "address": [
+          "210 Franklin Street",
+          "Elmira, NY 14904-1706"
+        ],
+        "checked": "2026-12-15",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=219",
+          "https://www.detroit.goarch.org/about/parishes"
+        ],
+        "phones": [
+          "(607) 734-0771"
+        ],
+        "contact_sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?searchType=parish&state=40&metropolis=219",
+          "https://www.detroit.goarch.org/about/parishes"
+        ],
+        "contact_checked": "2026-12-15"
+      }
     ]
   }
 }
