@@ -61,6 +61,21 @@ JP_JOHN_BAPTIST = (
     "https://en.jerusalem-patriarchate.info/announcements/"
     "the-h-monastery-of-st-john-the-baptist-in-the-jordan-river-is-reopened/"
 )
+JP_GAZA_LOCAL = (
+    "https://ar.jerusalem-patriarchate.info/%D8%A7%D8%B9%D9%85%D8%A7%D9%8"
+    "4-%D9%88%D8%A7%D9%86%D8%AC%D8%A7%D8%B2%D8%A7%D8%AA/%D8%A7%D9%84%D8%A"
+    "8%D8%B7%D8%B1%D9%8A%D8%B1%D9%83-%D8%AB%D9%8A%D9%88%D9%81%D9%8A%D9%84"
+    "%D9%88%D8%B3-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%8A%D8%AE%D8%AA"
+    "%D8%AA%D9%85-%D8%B2%D9%8A%D8%A7%D8%B1%D8%AA/"
+)
+JP_OUTSIDE_EL = (
+    "https://jerusalem-patriarchate.info/%CE%B4%CE%B9%CE%BF%CE%B9%CE%BA%C"
+    "E%B7%CF%84%CE%B9%CE%BA%CE%AE-%CE%B4%CE%B9%CE%AC%CF%81%CE%B8%CF%81%CF"
+    "%89%CF%83%CE%B9%CF%82/%E1%BC%B1%CE%B5%CF%81%CE%B1%CE%AF-%CE%BC%CE%BF"
+    "%CE%BD%CE%B1%CE%AF-%CE%BA%CE%B1%CE%AF-%E1%BC%A1%CE%B3%CE%BF%CF%85%CE"
+    "%BC%CE%B5%CE%BD%CE%B5%E1%BF%96%CE%B1-%E1%BC%90%CE%BA%CF%84%CF%8C%CF%"
+    "82-%E1%BC%B1%CE%B5/"
+)
 ROCOR_CONTACTS = "https://missionrocor.ru/contacts"
 MP_CHAPELS = "https://rusdm.ru/chapel/"
 MP_HISTORY = "https://rusdm.ru/history/392"
@@ -100,60 +115,72 @@ JERUSALEM_ROWS = [
          emails=["orthodox_nativity_church@yahoo.com"]),
     body("ps-je-saint-savvas-lavra", "jerusalem",
          "Holy Lavra of Saint Savvas the Sanctified", "Judean Desert",
-         "Lavra", "monastery", [JP_OUTSIDE],
+         "Lavra", "monastery", [JP_OUTSIDE, JP_OUTSIDE_EL],
          address=["Holy Lavra of St. Savvas", "P.O. Box 19824",
                   "Jerusalem 91199"], phones=["+972-2-2762915"],
-         emails=["imas.jer@yandex.com"]),
+         emails=["imas.jer@yandex.com"],
+         local="Ἱερά Λαύρα τοῦ Ὁσίου Σάββα τοῦ Ἡγιασμένου"),
     body("ps-je-saint-george-hozevite", "jerusalem",
          "Holy Monastery of Saint George the Hozevite", "Wadi Qelt",
-         "Monastery", "monastery", [JP_OUTSIDE],
+         "Monastery", "monastery", [JP_OUTSIDE, JP_OUTSIDE_EL],
          address=["P.O. Box 31388", "Jerusalem 91001", "Israel"],
-         phones=["00972/547/306557"]),
+         phones=["00972/547/306557"],
+         local="Ἱερά Μονή Ἁγίου Γεωργίου τοῦ Χοζεβίτου"),
     body("ps-je-mount-temptation", "jerusalem",
          "Holy Monastery of Mount Sarantario of Temptation", "Jericho",
-         "Monastery", "monastery", [JP_OUTSIDE],
+         "Monastery", "monastery", [JP_OUTSIDE, JP_OUTSIDE_EL],
          address=["Greek Orthodox Convent", "P.O. Box 21", "Jericho"],
-         phones=["02/2322827"]),
+         phones=["02/2322827"],
+         local="Ἱερά Μονή Σαρανταρίου Ὄρους"),
     body("ps-je-bethany-martha-maria", "jerusalem",
          "Holy Monastery of Martha and Maria in Bethany", "Bethany",
-         "Monastery", "monastery", [JP_OUTSIDE],
+         "Monastery", "monastery", [JP_OUTSIDE, JP_OUTSIDE_EL],
          address=["Greek Orthodox Convent", "P.O. Box 19121", "Jerusalem"],
-         phones=["+972-2-2799708"]),
+         phones=["+972-2-2799708"],
+         local="Ἱερά Μονή Μάρθας καί Μαρίας ἐν Βηθανίᾳ"),
     body("ps-je-abba-gerasimos", "jerusalem",
          "Holy Monastery of Abba Gerasimos of the Jordan", "Jericho",
-         "Monastery", "monastery", [JP_OUTSIDE],
+         "Monastery", "monastery", [JP_OUTSIDE, JP_OUTSIDE_EL],
          address=["Greek Orthodox Convent", "P.O. Box 35", "Jericho"],
-         phones=["02/9943038"]),
+         phones=["02/9943038"],
+         local="Ἱερά Μονή τοῦ Ἀββᾶ Γερασίμου τοῦ Ἰορδανίτου"),
     body("ps-je-abba-theodosius", "jerusalem",
          "Holy Monastery of Abba Theodosius the Cenobiarch", "Ubeidiya",
-         "Monastery", "monastery", [JP_OUTSIDE],
+         "Monastery", "monastery", [JP_OUTSIDE, JP_OUTSIDE_EL],
          address=["Greek Orthodox Convent", "P.O. Box 1102",
                   "Jerusalem 91010", "Israel"],
-         phones=["02/2761223", "0512/081144"]),
+         phones=["02/2761223", "0512/081144"],
+         local="Ἱερά Μονή Ἀββᾶ Θεοδοσίου τοῦ Κοινοβιάρχου"),
     body("ps-je-jacobs-well", "jerusalem",
          "Holy Monastery of Jacob's Well in Samaria", "Nablus",
-         "Monastery", "monastery", [JP_OUTSIDE]),
+         "Monastery", "monastery", [JP_OUTSIDE, JP_OUTSIDE_EL],
+         local="Ἱερά Μονή Φρέατος τοῦ Ἰακώβ ἐν Σαμαρείᾳ"),
     body("ps-je-prophet-elisha", "jerusalem",
          "Holy Monastery of the Prophet Elisha of Jericho", "Jericho",
-         "Monastery", "monastery", [JP_OUTSIDE],
+         "Monastery", "monastery", [JP_OUTSIDE, JP_OUTSIDE_EL],
          address=["Greek Orthodox Convent", "P.O. Box 89", "Jericho"],
-         phones=["02/2322433", "0507/375139"]),
+         phones=["02/2322433", "0507/375139"],
+         local="Ἱερά Μονή Προφήτου Ἐλισσαίου ἐν Ἱεριχοῖ"),
     body("ps-je-shepherds-beit-sahour", "jerusalem",
          "Holy Monastery of the Shepherds in Beit Sahour", "Beit Sahour",
-         "Monastery", "monastery", [JP_OUTSIDE],
-         phones=["02/2773135", "0522/810522"]),
+         "Monastery", "monastery", [JP_OUTSIDE, JP_OUTSIDE_EL],
+         phones=["02/2773135", "0522/810522"],
+         local="Ἱερά Μονή τῶν Ποιμένων ἐν Μπετσαχούρ"),
     body("ps-je-beit-jala-al-khader-saint-george", "jerusalem",
          "Holy Monastery of Saint George in Beit Jala, Al-Khader",
-         "Al-Khader", "Monastery", "monastery", [JP_OUTSIDE],
-         phones=["02/2743233", "0528/658828", "0544/598201"]),
+         "Al-Khader", "Monastery", "monastery", [JP_OUTSIDE, JP_OUTSIDE_EL],
+         phones=["02/2743233", "0528/658828", "0544/598201"],
+         local="Ἱερά Μονή Ἁγίου Γεωργίου Μπετζαλᾶ (Ἔλ-Χάντερ)"),
     body("ps-je-jordan-john-baptist", "jerusalem",
          "Holy Monastery of Saint John the Baptist on the Jordan River",
          "Jordan River", "Monastery", "monastery",
-         [JP_OUTSIDE, JP_JOHN_BAPTIST], phones=["00972 543158798"]),
+         [JP_OUTSIDE, JP_JOHN_BAPTIST, JP_OUTSIDE_EL], phones=["00972 543158798"],
+         local="Ἱερά Μονή Τιμίου Προδρόμου ἐν Δυτικῇ Ὄχθῃ Ἰορδάνου"),
     body("ps-je-jordan-theophany", "jerusalem",
          "Holy Patriarchal Monastery of the Theophany", "Jordan River",
-         "Patriarchal Monastery", "monastery", [JP_OUTSIDE],
-         phones=["+972/79/6831809"]),
+         "Patriarchal Monastery", "monastery", [JP_OUTSIDE, JP_OUTSIDE_EL],
+         phones=["+972/79/6831809"],
+         local="Ἱερά Πατριαρχική Μονή Ἁγίων Θεοφανείων"),
     body("ps-je-ramallah-transfiguration", "jerusalem",
          "Church of the Transfiguration of the Saviour in Ramallah",
          "Ramallah", sources=[JP_OUTSIDE],
@@ -161,11 +188,13 @@ JERUSALEM_ROWS = [
          phones=["02/2964684", "0599/805586", "02/29656618"]),
     body("ps-je-ramallah-saint-stephen", "jerusalem",
          "Holy Monastery of the First Martyr and Archdeacon Stephen in Ramallah",
-         "Ramallah", "Monastery", "monastery", [JP_OUTSIDE],
-         phones=["0599/805586"]),
+         "Ramallah", "Monastery", "monastery", [JP_OUTSIDE, JP_OUTSIDE_EL],
+         phones=["0599/805586"],
+         local="Ἱερά Μονή Ἁγίου Πρωτομάρτυρος & Ἀρχιδιακόνου Στεφάνου ἐν Ραμμάλᾳ"),
     body("ps-je-ain-farah-saint-chariton", "jerusalem",
          "Lavra of Saint Chariton at Ain Farah", "Ain Farah", "Lavra",
-         "monastery", [JP_OUTSIDE]),
+         "monastery", [JP_OUTSIDE, JP_OUTSIDE_EL],
+         local="Ἀσκητήριον Ἁγίου Χαρίτωνος ἐν Ἄϊν Φάρᾳ"),
 
     body("ps-je-beit-sahour-forefathers", "jerusalem",
          "Holy Church of the Forefathers in Beit Sahour", "Beit Sahour",
@@ -231,12 +260,13 @@ JERUSALEM_ROWS = [
 GAZA_ROWS = [
     body("ps-je-gaza-saint-porphyrios", "je-gaza",
          "Holy Monastery of Saint Porphyrios in Gaza", "Gaza City",
-         "Monastery", "monastery", [JP_COMMITTEES, JP_GAZA_2026],
+         "Monastery", "monastery", [JP_COMMITTEES, JP_GAZA_2026, JP_GAZA_LOCAL],
          address=["Greek Orthodox Convent", "Old City, Zeitoun Quarter",
                   "Church Street", "Gaza"],
          phones=["+970/591/81080", "+972/503/073223", "08/2818019",
                  "08/2818021"], emails=["churchorthodox@yahoo.com"],
-         contact_sources=[JP_COMMITTEES, JP_GAZA_2026]),
+         contact_sources=[JP_COMMITTEES, JP_GAZA_2026],
+         local="دير القديس برفيريوس في غزة"),
 ]
 
 
