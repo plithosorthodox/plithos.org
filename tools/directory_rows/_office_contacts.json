@@ -1318,7 +1318,15 @@
     "contact_sources": [
       "https://et.orthodox.ee/contacts/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "Образована решением Священного Синода Русской Православной Церкви от 30 мая 2011 г. (журнал № 40)."
+    ],
+    "sources": [
+      "https://et.orthodox.ee/contacts/",
+      "https://ru.orthodox.ee/church/",
+      "https://patriarchia.ru/org/287"
+    ]
   },
   "ekok-tallinn": {
     "emails": [
@@ -2977,7 +2985,17 @@
     "contact_sources": [
       "https://www.eoc.ee/eesti-apostlik-oigeusu-kirik/kirikuvalitsus/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "address": [
+      "Wismari 32",
+      "10136 Tallinn"
+    ],
+    "address_source": "https://www.eoc.ee/eesti-apostlik-oigeusu-kirik/meie-inimesed/kirikukeskus/",
+    "sources": [
+      "https://www.eoc.ee/",
+      "https://www.eoc.ee/eesti-apostlik-oigeusu-kirik/ajalugu/",
+      "https://www.eoc.ee/eesti-apostlik-oigeusu-kirik/meie-inimesed/kirikukeskus/"
+    ]
   },
   "estonia-ekok": {
     "emails": [
@@ -11237,7 +11255,17 @@
     "contact_sources": [
       "https://church.ua/jeparxiji/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "Засідання 31 травня 2007 року",
+      "МАЛИ МІРКУВАННЯ про розподіл Чернігівської єпархії на дві самостійні.",
+      "Утворити Ніжинську єпархію, виділивши її зі складу Чернігівської єпархії"
+    ],
+    "sources": [
+      "https://church.ua/jeparxiji/",
+      "https://orthodox.com.ua/kontakty",
+      "https://sinod.church.ua/2014/01/15/zasidannya-31-travnya-2007-roku/"
+    ]
   },
   "uoc-chernivtsi": {
     "emails": [
@@ -11251,6 +11279,14 @@
       "+380 372 52 33 51",
       "+380 98 111 72 44",
       "+380 99 111 72 44"
+    ],
+    "founded": [
+      "Учреждена в 1941 г."
+    ],
+    "sources": [
+      "https://church.ua/jeparxiji/",
+      "https://sinod.church.ua/2014/01/15/zasidannya-20-grudnya-2012-roku/",
+      "https://patriarchia.ru/gr/church/orgs/org-ru/org/128"
     ]
   },
   "uoc-dnipropetrovsk": {
@@ -11264,6 +11300,14 @@
     "contact_checked": "2026-12-13",
     "phones": [
       "+380 56 745 33 73"
+    ],
+    "founded": [
+      "Учреждена в 1775 г. как Славянская и Херсонская."
+    ],
+    "sources": [
+      "https://church.ua/jeparxiji/",
+      "https://eparhia.dp.ua/kontakty/",
+      "https://patriarchia.ru/en/org/101"
     ]
   },
   "uoc-donetsk": {
@@ -11274,6 +11318,17 @@
       "https://church.ua/jeparxiji/",
       "https://sinod.church.ua/2015/10/27/zhurnali-zasidannya-svyashhennogo-sinodu-ukrajinskoji-pravoslavnoji-cerkvi-vid-27-zhovtnya-2015-roku/",
       "https://patriarchia.ru/db/text/73279"
+    ]
+  },
+  "uoc-feodosia": {
+    "founded": [
+      "Засідання 20 грудня 2012 року",
+      "В межах Феодосійського і Керченського благочинницьких округів Сімферопольської єпархії утворити Феодосійську єпархію."
+    ],
+    "sources": [
+      "https://church.ua/jeparxiji/",
+      "https://sinod.church.ua/2016/02/09/zhurnali-zasidannya-svyashhennogo-sinodu-ukrajinskoji-pravoslavnoji-cerkvi-vid-29-sichnya-2016-roku/",
+      "https://sinod.church.ua/2014/01/15/zasidannya-20-grudnya-2012-roku/"
     ]
   },
   "uoc-horlivka": {
@@ -11378,7 +11433,15 @@
     "contact_sources": [
       "https://church.ua/jeparxiji/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "Херсонская епархия УПЦ образована решением Священного Синода УПЦ 11 февраля 1991 г. в результате деления Одесской епархии."
+    ],
+    "sources": [
+      "https://church.ua/jeparxiji/",
+      "http://pravoslavie.ks.ua/article/istoriya-eparhii",
+      "https://www.pravoslavie.ks.ua/article/istoriya-eparhii"
+    ]
   },
   "uoc-khmelnytskyi": {
     "emails": [
@@ -11425,7 +11488,15 @@
     "contact_sources": [
       "https://church.ua/jeparxiji/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "У січні 1947 року в межах однієї Кіровоградської області було вперше створено Кіровоградську єпархію."
+    ],
+    "sources": [
+      "https://church.ua/jeparxiji/",
+      "http://orthodox-kr.org.ua/ru/history",
+      "https://orthodox-kr.org.ua/ru/history"
+    ]
   },
   "uoc-konotop": {
     "emails": [
@@ -11495,6 +11566,16 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "uoc-luhansk": {
+    "founded": [
+      "у 1944 році в тодішній Ворошиловградській області була утворена православна єпархія, як окрема церковна адміністративна одиниця."
+    ],
+    "sources": [
+      "https://church.ua/jeparxiji/",
+      "https://sinod.church.ua/2018/04/26/zhurnali-zasidannya-svyashhennogo-sinodu-ukrajinskoji-pravoslavnoji-cerkvi-vid-14-bereznya-2018-roku/",
+      "https://news.church.ua/2019/09/18/vitannya-predstoyatelya-mitropolitu-mitrofanu-z-75-litnim-yuvilejem-luganskoji-jeparxiji/"
+    ]
+  },
   "uoc-lviv": {
     "emails": [
       "lviv.ep.upc@gmail.com"
@@ -11506,7 +11587,15 @@
     "contact_sources": [
       "https://church.ua/jeparxiji/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "Як повноцінна структура єпархія була відновлена у 1945 році"
+    ],
+    "sources": [
+      "https://church.ua/jeparxiji/",
+      "https://sinod.church.ua/2016/07/21/zhurnali-zasidannya-svyashhennogo-sinodu-ukrajinskoji-pravoslavnoji-cerkvi-vid-20-lipnya-2016-roku/",
+      "https://www.upc.lviv.ua/storinky/istoriya"
+    ]
   },
   "uoc-mohyliv-podilskyi": {
     "emails": [
@@ -11645,7 +11734,15 @@
     "contact_sources": [
       "https://church.ua/jeparxiji/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "Образована 10 апреля 1990 г. путем выделения из состава Волынской епархии."
+    ],
+    "sources": [
+      "https://church.ua/jeparxiji/",
+      "https://sinod.church.ua/2018/04/26/zhurnali-zasidannya-svyashhennogo-sinodu-ukrajinskoji-pravoslavnoji-cerkvi-vid-14-bereznya-2018-roku/",
+      "https://patriarchia.ru/en/church/orgs/eparchy/org/117"
+    ]
   },
   "uoc-romny": {
     "emails": [
@@ -11703,6 +11800,16 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "uoc-simferopol": {
+    "founded": [
+      "Образована 16 ноября (ст. ст.) 1859 года путем выделения из состава Херсонской и Таврической епархии."
+    ],
+    "sources": [
+      "https://church.ua/jeparxiji/",
+      "https://sinod.church.ua/2018/09/25/zhurnali-zasidannya-svyashhennogo-sinodu-ukrajinskoji-pravoslavnoji-cerkvi-vid-25-veresnya-2018-roku/",
+      "https://patriarchia.ru/ua/org/119"
+    ]
+  },
   "uoc-sumy": {
     "emails": [
       "sumy.eparhia@gmail.com"
@@ -11725,7 +11832,15 @@
     "contact_sources": [
       "https://church.ua/jeparxiji/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-13",
+    "founded": [
+      "Образована 28 декабря 1988 г."
+    ],
+    "sources": [
+      "https://church.ua/jeparxiji/",
+      "https://ternopil.church.ua/kontakti/",
+      "https://church-site.kiev.ua/index.php?Itemid=63&catid=61%3A2010-12-05-16-33-45&id=1084%3A2010-12-10-18-56-34&option=com_content&view=article"
+    ]
   },
   "uoc-tulchyn": {
     "emails": [
@@ -11871,6 +11986,9 @@
     "contact_checked": "2026-12-13",
     "emails": [
       "kanc@mail.ru"
+    ],
+    "founded": [
+      "И 16/29 октября 1799г. была образована самостоятельная епархия: Волынско-Житомирская."
     ]
   },
   "uocc": {
