@@ -82,13 +82,10 @@ W = {
 "en": dict(
  lede="The Orthodox Churches of the world, with the seat and the address each one publishes.",
  note="A body is listed here because an autocephalous Church names it among its own. Where the Churches differ, the entry says who names it, and Plithos does not say which is right.",
- spread="Where a people has gone abroad, more than one Church may keep a diocese in the same country, and they are different bodies with different histories rather than duplicates of one another. Every row names the Church it belongs to.",
- partial="This list is being built. A Church is here once it has been read from an official source and so are its dioceses, which means a Church may have many more dioceses than are shown, and a Church may be missing altogether.",
  ph="Search by name, city or country",
  gauto="Autocephalous Churches", gnom="Autonomous Churches",
- address=u"Address", website=u"Website", founded=u"Founded",
- languages=u"Languages",
- dioceses=u"Dioceses", administered=u"Administered",
+ address=u"Address",
+ dioceses=u"Dioceses",
  confirmed="Confirmed",
  ranks={"Eparchy": u"Eparchy", "Metropolis": u"Metropolis",
   "Diocese": u"Diocese", "Archdiocese": u"Archdiocese",
@@ -378,12 +375,10 @@ W = {
 "bg": dict(
  lede="Православните църкви по света, със седалището и адреса, които всяка от тях публикува.",
  note="Една църковна структура е включена тук, защото автокефална църква я посочва като своя. Когато църквите се различават, записът казва коя я посочва; Plithos не казва коя е права.",
- spread="Когато един народ се е преселил в чужбина, повече от една църква може да има епархия в една и съща държава. Това са различни църковни структури с различна история, а не повторения на една и съща. Всеки ред посочва към коя църква принадлежи.",
- partial="Този списък се изгражда. Една църква и нейните епархии са включени тук, след като бъдат прочетени от това, което самата Църква публикува. Затова една църква може да има много повече епархии от показаните, а някоя църква може изобщо да липсва.",
  ph="Търсене по име, град или държава",
  gauto="Автокефални църкви", gnom="Автономни църкви",
- address=u"Адрес", website="Уебсайт", founded="Основана",
- dioceses=u"Епархии", administered="Администрирани", confirmed="Потвърдено",
+ address=u"Адрес",
+ dioceses=u"Епархии", confirmed="Потвърдено",
  all="Всички", none="Няма намерени църкви.", language="Език",
  ranks={"Eparchy": u"Епархия", "Metropolis": u"Митрополия",
   "Diocese": u"Епархия", "Archdiocese": u"Архиепископия",
@@ -683,6 +678,80 @@ CONTACT_LABELS = {
 }
 
 
+# Detail labels and the two notes about directory coverage.
+DETAIL_UI = {
+ "en": ("Under its administration", "Founded", "Languages", "Website",
+  "Dioceses of different Churches can share a territory. Each listing identifies its jurisdiction.",
+  "The directory is still growing. Listings are added as they are verified through official sources."),
+ "el": ("Υπό τη διοίκησή της", "Ίδρυση", "Γλώσσες", "Ιστότοπος",
+  "Στην ίδια περιοχή μπορεί να υπάρχουν επαρχίες διαφορετικών Εκκλησιών. Κάθε εγγραφή αναφέρει σε ποια εκκλησιαστική δικαιοδοσία ανήκει.",
+  "Ο κατάλογος εμπλουτίζεται. Οι εγγραφές προστίθενται αφού επαληθευθούν από επίσημες πηγές."),
+ "ru": ("В её управлении", "Основание", "Языки", "Сайт",
+  "На одной территории могут действовать епархии разных Церквей. В каждой записи указана юрисдикция.",
+  "Справочник пополняется. Сведения добавляются после проверки по официальным источникам."),
+ "ro": ("În administrarea sa", "Înființare", "Limbi", "Site web",
+  "Eparhiile unor Biserici diferite pot funcționa în același teritoriu. Fiecare înregistrare indică jurisdicția.",
+  "Catalogul se completează treptat. Înregistrările se adaugă după verificarea lor în surse oficiale."),
+ "uk": ("У її управлінні", "Заснування", "Мови", "Вебсайт",
+  "На одній території можуть діяти єпархії різних Церков. У кожному записі зазначено юрисдикцію.",
+  "Довідник поповнюється. Записи додаються після перевірки за офіційними джерелами."),
+ "de": ("Unter ihrer Verwaltung", "Gründung", "Sprachen", "Website",
+  "Diözesen verschiedener Kirchen können im selben Gebiet tätig sein. Jeder Eintrag nennt die kirchliche Zuständigkeit.",
+  "Das Verzeichnis wird laufend ergänzt. Einträge kommen nach Prüfung anhand offizieller Quellen hinzu."),
+ "es": ("Bajo su administración", "Fundación", "Idiomas", "Sitio web",
+  "Las diócesis de distintas Iglesias pueden compartir un territorio. Cada ficha indica su jurisdicción.",
+  "El directorio sigue creciendo. Las fichas se incorporan tras verificarlas en fuentes oficiales."),
+ "ar": ("تحت إدارتها", "التأسيس", "اللغات", "الموقع الإلكتروني",
+  "قد توجد أبرشيات تابعة لكنائس مختلفة في المنطقة نفسها. يبيّن كل سجل الجهة الكنسية التي يتبعها.",
+  "يتوسّع الدليل تدريجيًا. تُضاف السجلات بعد التحقق منها في المصادر الرسمية."),
+ "fr": ("Sous son administration", "Fondation", "Langues", "Site web",
+  "Des diocèses de différentes Églises peuvent se trouver sur le même territoire. Chaque fiche indique sa juridiction.",
+  "L'annuaire continue de s'enrichir. Les fiches sont ajoutées après vérification auprès de sources officielles."),
+ "pt": ("Sob a sua administração", "Fundação", "Línguas", "Sítio web",
+  "Dioceses de Igrejas diferentes podem partilhar o mesmo território. Cada registo indica a sua jurisdição.",
+  "O diretório continua a crescer. Os registos são acrescentados após verificação em fontes oficiais."),
+ "it": ("Sotto la sua amministrazione", "Fondazione", "Lingue", "Sito web",
+  "Diocesi di Chiese diverse possono trovarsi nello stesso territorio. Ogni scheda indica la giurisdizione di appartenenza.",
+  "Il repertorio è in aggiornamento. Le schede vengono aggiunte dopo la verifica su fonti ufficiali."),
+ "sr": ("Под њеном управом", "Оснивање", "Језици", "Веб-сајт",
+  "На истом подручју могу деловати епархије различитих Цркава. Уз сваки унос наведено је којој црквеној јурисдикцији припада.",
+  "Именик се допуњује. Уноси се додају после провере у званичним изворима."),
+ "ka": ("მის დაქვემდებარებაში", "დაარსება", "ენები", "ვებსაიტი",
+  "ერთ ტერიტორიაზე შეიძლება სხვადასხვა ეკლესიის ეპარქიები მოქმედებდეს. თითოეულ ჩანაწერში მითითებულია, რომელ ეკლესიას ექვემდებარება იგი.",
+  "ცნობარი თანდათან ივსება. ჩანაწერები ოფიციალურ წყაროებში გადამოწმების შემდეგ ემატება."),
+ "zh": ("由该教会管理", "设立", "语言", "网站",
+  "不同教会的教区可以位于同一地区。每个条目均注明所属教会管辖。",
+  "名录仍在不断补充，条目经官方来源核实后收录。"),
+ "ja": ("この教会の管轄下", "設立", "言語", "ウェブサイト",
+  "同じ地域に、異なる教会に属する教区が置かれる場合があります。各項目に管轄教会を記載しています。",
+  "この名簿は順次更新しています。教会の公式資料で確認できた項目から掲載します。"),
+ "ko": ("이 교회의 관할 아래", "설립", "언어", "웹사이트",
+  "한 지역에 서로 다른 교회의 교구가 있을 수 있습니다. 각 항목에 관할 교회를 표시합니다.",
+  "명부는 계속 보완하고 있습니다. 공식 자료에서 확인한 항목을 추가합니다."),
+ "sw": ("Chini ya usimamizi wake", "Kuanzishwa", "Lugha", "Tovuti",
+  "Dayosisi za Makanisa tofauti zinaweza kuwa katika eneo moja. Kila ingizo linataja Kanisa linaloisimamia.",
+  "Orodha inaendelea kuongezwa. Maingizo yanaongezwa baada ya kuthibitishwa kwa kutumia vyanzo rasmi."),
+ "hy": ("Իր վարչութեան ներքեւ", "Հիմնադրում", "Լեզուներ", "Կայք",
+  "Տարբեր Եկեղեցիներու թեմեր կրնան գործել նոյն տարածքին մէջ։ Իւրաքանչիւր գրառում կը նշէ, թէ որ Եկեղեցիին կը պատկանի թեմը։",
+  "Ցուցակը կը համալրուի։ Գրառումները կ՚աւելցուին պաշտօնական աղբիւրներով ստուգուելէ ետք։"),
+ "arc": ("ܬܚܝܬ ܡܕܒܪܢܘܬܗ̇", "ܫܘܬܐܣܐ", "ܠܫܢ̈ܐ", "ܕܦܐ ܕܒܫܒܟܬܐ",
+  "ܡܪ̈ܥܝܬܐ ܕܥܕ̈ܬܐ ܦܪ̈ܝܫܬܐ ܡܨܝ̈ܢ ܕܢܗܘܝ̈ܢ ܒܐܬܪܐ ܚܕ. ܟܠ ܣܘܪܓܕܐ ܡܘܕܥ ܠܐܝܕܐ ܥܕܬܐ ܡܪܥܝܬܐ ܫܝܟܐ.",
+  "ܗܢܐ ܣܕܪܐ ܡܫܬܡܠܐ ܩܠܝܠ ܩܠܝܠ. ܣܘܪ̈ܓܕܐ ܡܬܬܘܣܦܝܢ ܡܢ ܒܬܪ ܕܡܫܬܪܪܝܢ ܒܡܒܘܥ̈ܐ ܪ̈ܫܡܝܐ."),
+ "hi": ("इसके प्रशासन में", "स्थापना", "भाषाएँ", "वेबसाइट",
+  "एक ही क्षेत्र में अलग-अलग कलीसियाओं के धर्मप्रांत हो सकते हैं। हर प्रविष्टि में उसकी अधिकारिता दी गई है।",
+  "निर्देशिका का विस्तार जारी है। आधिकारिक स्रोतों से सत्यापन के बाद प्रविष्टियाँ जोड़ी जाती हैं।"),
+ "bn": ("এর পরিচালনাধীন", "প্রতিষ্ঠা", "ভাষা", "ওয়েবসাইট",
+  "একই অঞ্চলে বিভিন্ন গির্জার ধর্মপ্রদেশ থাকতে পারে। প্রতিটি তালিকায় সংশ্লিষ্ট গির্জার অধিক্ষেত্র উল্লেখ করা হয়েছে।",
+  "নির্দেশিকা ধীরে ধীরে সমৃদ্ধ হচ্ছে। সরকারি বা প্রাতিষ্ঠানিক উৎসে যাচাই করে তথ্য যোগ করা হয়।"),
+ "ur": ("اس کے زیرِ انتظام", "قیام", "زبانیں", "ویب سائٹ",
+  "ایک ہی علاقے میں مختلف کلیسیاؤں کے اسقفی حلقے ہو سکتے ہیں۔ ہر اندراج میں متعلقہ کلیسیا کا دائرہ اختیار درج ہے۔",
+  "فہرست میں بتدریج اضافہ ہو رہا ہے۔ مستند ادارہ جاتی ذرائع سے تصدیق کے بعد اندراجات شامل کیے جاتے ہیں۔"),
+ "bg": ("Под нейно управление", "Основана", "Езици", "Уебсайт",
+  "На една територия може да има епархии на различни Църкви. Във всеки запис е посочена църковната юрисдикция.",
+  "Указателят се допълва. Записите се добавят след проверка по официални източници."),
+}
+
+
 def page_words(lang):
     """All words the page speaks for one language."""
     out = dict(W[lang])
@@ -690,6 +759,9 @@ def page_words(lang):
     out.update(FILTER_UI[lang])
     out["regionFilter"], out["contactFilter"] = LOCATION_UI[lang]
     out["aboutDirectory"] = ABOUT_DIRECTORY[lang]
+    administered, founded, languages, website, spread, partial = DETAIL_UI[lang]
+    out.update(administered=administered, founded=founded, languages=languages,
+               website=website, spread=spread, partial=partial)
     if lang == "en":
         out["ph"] = "Search by name, city, state or country"
     out["services"] = SERVICES[lang]
