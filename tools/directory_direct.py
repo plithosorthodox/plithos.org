@@ -52,6 +52,7 @@ import directory_switzerland
 import directory_syria
 import directory_turkey
 import directory_ukraine_country
+import directory_united_states_ny_nj
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -192,6 +193,7 @@ ROWS["serbia"].extend(
 ROWS["serbia"].extend(
     directory_arabian_peninsula.build()["serbia"]["rows"]
 )
+ROWS["serbia"].extend(directory_united_states_ny_nj.build()["serbia"]["rows"])
 
 
 def clean(row):
@@ -250,8 +252,8 @@ def build():
         raise ValueError("the direct Russia branch must have 106 rows")
     if len(payloads["romania"]["rows"]) != 16:
         raise ValueError("the direct Romania branch must have 16 rows")
-    if len(payloads["serbia"]["rows"]) != 7:
-        raise ValueError("the direct Serbia branch must have 7 rows")
+    if len(payloads["serbia"]["rows"]) != 8:
+        raise ValueError("the direct Serbia branch must have 8 rows")
     return payloads
 
 

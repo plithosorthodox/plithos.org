@@ -1,7 +1,7 @@
 {
   "v": 1,
   "country": "US",
-  "checked": "2026-12-14",
+  "checked": "2026-12-15",
   "rows_by_parent": {
     "acrod": [
       {
@@ -251,6 +251,287 @@
         "site": "https://www.holyghostorthodoxchurch.com/",
         "emails": [
           "kellis919@aol.com"
+        ]
+      },
+      {
+        "id": "us-ny-acrod-0011",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "St. Nicholas of Myra Orthodox Church",
+        "seat": "New York",
+        "country": "US",
+        "address": [
+          "288 East 10th Street",
+          "New York, NY 10009"
+        ],
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?city=&clergy=&deanery=-1&parish=&searchType=parish&state=NY",
+          "https://www.acrod.org/directories/parishview?parish=0011",
+          "https://stnicholaschurchnyc.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://stnicholaschurchnyc.org/",
+        "phones": [
+          "(212) 254-6685"
+        ],
+        "emails": [
+          "fr.william.bennett@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/parishview?parish=0011"
+        ],
+        "contact_checked": "2026-12-15",
+        "services": [
+          "Sunday Divine Liturgy @ 9:30 AM",
+          "Wednesday \"Vespers, Meal, & Scripture\" @ 6:30 PM",
+          "Saturday Great Vespers @ 6 PM"
+        ],
+        "languages": [
+          "English",
+          "Church Slavonic"
+        ],
+        "dedication": "St. Nicholas of Myra"
+      },
+      {
+        "id": "us-ny-acrod-0013",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Mary's Church",
+        "local": "St. Mary's Orthodox Church",
+        "seat": "Yonkers",
+        "country": "US",
+        "address": [
+          "485 North Broadway",
+          "Yonkers, NY 10701"
+        ],
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?city=&clergy=&deanery=-1&parish=&searchType=parish&state=NY",
+          "https://www.acrod.org/directories/parishview?parish=0013",
+          "https://stmarysorthodoxchurchyonkers.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://stmarysorthodoxchurchyonkers.org/",
+        "phones": [
+          "(914) 963-5549"
+        ],
+        "emails": [
+          "stmarysorthodoxchurchyonkers@hotmail.com"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/parishview?parish=0013",
+          "https://stmarysorthodoxchurchyonkers.org/contact/"
+        ],
+        "contact_checked": "2026-12-15",
+        "services": [
+          "Liturgy: Sunday: 9:30 am"
+        ]
+      },
+      {
+        "id": "us-ny-acrod-0082",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Cyril of Turov Belarusian Orthodox Church",
+        "local": "St. Cyril of Turov Belarusian Orthodox Church",
+        "seat": "Richmond Hill",
+        "country": "US",
+        "address": [
+          "104-29 Atlantic Avenue",
+          "Richmond Hill, NY 11418"
+        ],
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?city=&clergy=&deanery=-1&parish=&searchType=parish&state=NY",
+          "https://www.acrod.org/directories/parishview?parish=0082",
+          "https://www.njnycdeanery.org/directory"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "(718) 847-4123",
+          "718.441.8053"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/parishview?parish=0082",
+          "https://www.njnycdeanery.org/directory"
+        ],
+        "contact_checked": "2026-12-15",
+        "dedication": "St. Cyril of Turov"
+      },
+      {
+        "id": "us-ny-acrod-0014",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Gregory of Nyssa Church",
+        "local": "St. Gregory of Nyssa Orthodox Church",
+        "seat": "Seaford",
+        "country": "US",
+        "address": [
+          "1100 Hicksville Road",
+          "Seaford, NY 11783"
+        ],
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?city=&clergy=&deanery=-1&parish=&searchType=parish&state=NY",
+          "https://www.acrod.org/directories/parishview?parish=0014",
+          "https://www.stgregoryseaford.org/about-us/service-schedule"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.stgregoryseaford.org/",
+        "phones": [
+          "(516) 541-3628"
+        ],
+        "emails": [
+          "onearthasinheaven@yahoo.com"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/parishview?parish=0014"
+        ],
+        "contact_checked": "2026-12-15",
+        "services": [
+          "Saturdays: Vespers at 5:30 PM, with Confessions by request afterwards.",
+          "Sunday Mornings: Third Hour (prepatory prayers) begins at 9:15 AM. Divine Liturgy begins at 9:30 AM."
+        ],
+        "dedication": "St. Gregory of Nyssa"
+      },
+      {
+        "id": "us-ny-acrod-0015",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Mary's Church",
+        "local": "St. Mary's Orthodox Church",
+        "seat": "Endicott",
+        "country": "US",
+        "address": [
+          "1907 Jenkins Street",
+          "Endicott, NY 13760"
+        ],
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?city=&clergy=&deanery=-1&parish=&searchType=parish&state=NY",
+          "https://www.acrod.org/directories/parishview?parish=0015",
+          "https://www.stmarysendicott.org/about/our-parish"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.stmarysendicott.org/",
+        "phones": [
+          "(607) 754-8952"
+        ],
+        "emails": [
+          "fralexanderhurtsellers@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/parishview?parish=0015"
+        ],
+        "contact_checked": "2026-12-15",
+        "services": [
+          "Sunday Divine Liturgy: See home page calendar for current times! (Usually 9 AM in the summer and 10 AM the rest of the year.)"
+        ]
+      },
+      {
+        "id": "us-ny-acrod-0016",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Michael's Church",
+        "local": "St. Michael's Orthodox Church",
+        "seat": "Binghamton",
+        "country": "US",
+        "address": [
+          "280 Clinton Street",
+          "Binghamton, NY 13905"
+        ],
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?city=&clergy=&deanery=-1&parish=&searchType=parish&state=NY",
+          "https://www.acrod.org/directories/parishview?parish=0016",
+          "https://www.saintmichaels.info/welcome"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.saintmichaels.info/welcome",
+        "phones": [
+          "(607) 797-4471"
+        ],
+        "emails": [
+          "Stmikesbng@hotmail.com"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/parishview?parish=0016"
+        ],
+        "contact_checked": "2026-12-15",
+        "services": [
+          "Sunday Divine Liturgy, 9 a.m."
+        ],
+        "founded": [
+          "St. Michael's was founded in 1904."
+        ]
+      },
+      {
+        "id": "us-ny-acrod-0017",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Mary's Church",
+        "local": "St. Mary's Orthodox Church",
+        "seat": "Cheektowaga",
+        "country": "US",
+        "address": [
+          "940 Losson Road",
+          "Cheektowaga, NY 14227"
+        ],
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?city=&clergy=&deanery=-1&parish=&searchType=parish&state=NY",
+          "https://www.acrod.org/directories/parishview?parish=0017",
+          "https://stmarysonlosson.com/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://stmarysonlosson.com/",
+        "phones": [
+          "(716) 892-3150"
+        ],
+        "contact_sources": [
+          "https://www.acrod.org/directories/parishview?parish=0017"
+        ],
+        "contact_checked": "2026-12-15",
+        "services": [
+          "The Liturgy of St. John Chrysostom is celebrated in English every Sunday at 10:00 AM."
+        ],
+        "languages": [
+          "English"
+        ]
+      },
+      {
+        "id": "us-ny-acrod-0018",
+        "parent": "acrod",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Mary's Church",
+        "local": "Saint Mary's Orthodox Church",
+        "seat": "Painted Post",
+        "country": "US",
+        "address": [
+          "61 Canada Road",
+          "Painted Post, NY 14870"
+        ],
+        "sources": [
+          "https://www.acrod.org/directories/search/parishes?city=&clergy=&deanery=-1&parish=&searchType=parish&state=NY",
+          "https://www.acrod.org/directories/parishview?parish=0018",
+          "https://www.saintmarysorthodoxchurchcorning.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.saintmarysorthodoxchurchcorning.org/",
+        "phones": [
+          "(412) 228-9105"
+        ],
+        "emails": [
+          "carpathianpriest@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.saintmarysorthodoxchurchcorning.org/"
+        ],
+        "contact_checked": "2026-12-15",
+        "services": [
+          "Sunday Worship (Divine Liturgy): 9:30 am"
         ]
       }
     ],
@@ -620,6 +901,894 @@
         "services": [
           "Every Sunday we serve Divine Liturgy."
         ]
+      },
+      {
+        "id": "us-ny-rocor-71",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Nativity of the Mother of God",
+        "local": "Храм Рождества Пресвятой Богородицы",
+        "dedication": "Nativity of the Mother of God",
+        "seat": "Albany",
+        "country": "US",
+        "address": [
+          "617 Sand Creek Road",
+          "Albany, NY 12205"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=71&type=details",
+          "https://ru.eadiocese.org/parishes?id=71&type=details"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "(518) 869-3932"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=71&type=details"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://www.albanyrocor.org/"
+      },
+      {
+        "id": "us-ny-rocor-108",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Chapel of St. Anastasia of Serbia",
+        "local": "Часовня им. преп. Анастасии Сербской",
+        "dedication": "St. Anastasia of Serbia",
+        "seat": "Astoria",
+        "country": "US",
+        "address": [
+          "25-23 42nd Street",
+          "Astoria, NY 11103"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=108&type=details",
+          "https://directory.synod.com/listing/487/chapel-of-st-anastasia-of-serbia/"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "808-312-7538"
+        ],
+        "emails": [
+          "hm.Peter@startmail.com"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=108&type=details"
+        ],
+        "contact_checked": "2026-12-15",
+        "languages": [
+          "Church Slavonic"
+        ]
+      },
+      {
+        "id": "us-ny-rocor-76",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Holy Myrrhbearing Women",
+        "local": "Храм свв. Жен-Мироносиц",
+        "dedication": "Holy Myrrhbearing Women",
+        "seat": "Brooklyn",
+        "country": "US",
+        "address": [
+          "2527 Cropsey Avenue",
+          "Brooklyn, NY 11214"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=76&type=details",
+          "https://holymyrrhbearingwomen.us/wpnew/wp-content/uploads/2026/03/schedule_march_2026.pdf"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "(347) 974-1133"
+        ],
+        "emails": [
+          "holymyrrhbearingwomen@gmail.com"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=76&type=details"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://holymyrrhbearingwomen.us/wpnew/"
+      },
+      {
+        "id": "us-ny-rocor-72",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "New Martyrs & Confessors of Russia Church",
+        "local": "Храм свв. Новомучеников и Исповедников Российских",
+        "dedication": "New Martyrs & Confessors of Russia",
+        "seat": "Brooklyn",
+        "country": "US",
+        "address": [
+          "8645 18th Avenue",
+          "Brooklyn, NY 11214"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=72&type=details",
+          "https://ru.eadiocese.org/parishes?id=72&type=details"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "(718) 234-3448"
+        ],
+        "emails": [
+          "info@Brooklyn-Church.org"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=72&type=details"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://www.brooklyn-church.org/"
+      },
+      {
+        "id": "us-ny-rocor-75",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Joasaph of Belgorod Church",
+        "local": "Храм свят. Иоасафа Белгородского",
+        "dedication": "St. Joasaph of Belgorod",
+        "seat": "Brooklyn",
+        "country": "US",
+        "address": [
+          "2477 65th Street",
+          "Brooklyn, NY 11204"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=75&type=details",
+          "https://ru.eadiocese.org/parishes?id=75&type=details"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "347-755-2525"
+        ],
+        "emails": [
+          "frboris92@mail.ru"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=75&type=details"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://www.stjoasaphchurch.com/"
+      },
+      {
+        "id": "us-ny-rocor-96",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Icon of the Mother of God \"Otrada\" Chapel",
+        "local": "Часовня им. иконы Божией Матери \"Отрада и Утешение\"",
+        "dedication": "Icon of the Mother of God \"Otrada\"",
+        "seat": "Chestnut Ridge",
+        "country": "US",
+        "address": [
+          "385 South Pascack Road",
+          "Chestnut Ridge, NY 10977"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=96&type=details",
+          "https://eadiocese.org/news/2683/Chestnut%2BRidge%2BNY%3A%2BMetropolitan%2BNicholas%2Bofficiates%2BPatronal%2BFeast%2Bof%2BOtrada%2BChapel"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "845-735-4694"
+        ],
+        "emails": [
+          "otrada385@gmail.com"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=96&type=details"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-rocor-79",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "Храм свят. Николая Чудотворца",
+        "dedication": "St. Nicholas",
+        "seat": "Endicott",
+        "country": "US",
+        "address": [
+          "308 North Page Avenue",
+          "Endicott, NY 13760"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=79&type=details",
+          "https://www.stnicholasendicott.org/"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "607-221-5542"
+        ],
+        "emails": [
+          "mgsmith@gmail.com"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=79&type=details",
+          "https://www.stnicholasendicott.org/"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://www.stnicholasendicott.org/",
+        "services": [
+          "Saturday Vigil: 5:30pm",
+          "Sunday Hours/Divine Liturgy: 9:15am",
+          "Weekday Festal Vigil: 6:00pm"
+        ]
+      },
+      {
+        "id": "us-ny-rocor-80",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Annunciation Church",
+        "local": "Храм Благовещения Пресвятой Богородицы",
+        "dedication": "Holy Annunciation",
+        "seat": "Flushing",
+        "country": "US",
+        "address": [
+          "4267 147th Street",
+          "Flushing, NY 11355"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=80&type=details",
+          "https://ru.eadiocese.org/parishes?id=80&type=details"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "(718) 359-5373"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=80&type=details"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-rocor-82",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Intercession of the Holy Virgin & St. Sergius",
+        "local": "Храм Покрова Пресвятой Богородицы и преп. Сергия",
+        "dedication": "Intercession of the Holy Virgin & St. Sergius",
+        "seat": "Glen Cove",
+        "country": "US",
+        "address": [
+          "14 Alvin Street",
+          "Glen Cove, NY 11542"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=82&type=details",
+          "https://ru.eadiocese.org/parishes?id=82&type=details"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "(516) 676-2183"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=82&type=details"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://www.omophor.org/"
+      },
+      {
+        "id": "us-ny-rocor-109",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Evangelist Luke Mission",
+        "local": "Община св. евангелиста Луки",
+        "dedication": "Evangelist Luke",
+        "seat": "Highland",
+        "country": "US",
+        "address": [
+          "6 Windsor Hill Road",
+          "Highland, NY 12528"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=109&type=details",
+          "https://www.elomc.org/"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "845-475-5673",
+          "(845) 675-8624"
+        ],
+        "emails": [
+          "frgregory@elomc.org",
+          "info@elomc.org"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=109&type=details",
+          "https://www.elomc.org/"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://www.elomc.org/",
+        "languages": [
+          "English",
+          "Greek",
+          "Arabic"
+        ]
+      },
+      {
+        "id": "us-ny-rocor-98",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Entrance into the Temple of the Holy Virgin",
+        "local": "Церковь Введения во Храм Пресвятой Богородицы",
+        "dedication": "Entrance into the Temple of the Holy Virgin",
+        "seat": "Jamesville",
+        "country": "US",
+        "address": [
+          "607 Tecumseh Road",
+          "Jamesville (Syracuse), NY 13078"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=98&type=details",
+          "https://ru.eadiocese.org/parishes?id=98&type=details"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "(315) 446-1781"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=98&type=details"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-rocor-84",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Holy Trinity Monastery",
+        "local": "Св. Троицкий мужской монастырь",
+        "dedication": "Holy Trinity",
+        "seat": "Jordanville",
+        "country": "US",
+        "address": [
+          "1407 Robinson Road",
+          "Jordanville, NY 13361"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=84&type=details",
+          "https://ru.eadiocese.org/parishes?id=84&type=details"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "(315) 858-0940"
+        ],
+        "emails": [
+          "info@jordanville.org"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=84&type=details"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://jordanville.org/"
+      },
+      {
+        "id": "us-ny-rocor-85",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Nativity of the Holy Mother of God",
+        "local": "Храм Рождества Пресвятой Богородицы",
+        "dedication": "Nativity of the Holy Mother of God",
+        "seat": "Mahopac",
+        "country": "US",
+        "address": [
+          "1050 Route 6",
+          "Mahopac, NY 10541"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=85&type=details",
+          "https://ru.eadiocese.org/parishes?id=85&type=details"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "(845) 221-6236",
+          "(845) 564-7615"
+        ],
+        "emails": [
+          "maltvo@aol.com",
+          "elizavetat@gmail.com"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=85&type=details"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://www.ourladyofkursk.org/",
+        "services": [
+          "All-Night Vigil: 6:00 PM",
+          "Divine Liturgy: 9:30 AM"
+        ]
+      },
+      {
+        "id": "us-ny-rocor-149",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Iveron Mother of God Monastery",
+        "local": "Иверский женский монастырь",
+        "dedication": "Iveron Mother of God",
+        "seat": "Mohawk",
+        "country": "US",
+        "address": [
+          "114 Williams Road N",
+          "Mohawk, NY 13407"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=149&type=details",
+          "https://ru.eadiocese.org/parishes?id=149&type=details"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "315-858-0868"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=149&type=details"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://iveronmonastery.org/"
+      },
+      {
+        "id": "us-ny-rocor-136",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Chapel of the Seven Holy Youths of Ephesus",
+        "local": "Часовня им. Семи отроков Ефесских",
+        "dedication": "Seven Holy Youths of Ephesus",
+        "seat": "Morris",
+        "country": "US",
+        "address": [
+          "166 Main Street",
+          "Morris, NY 13808"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=136&type=details",
+          "https://ru.eadiocese.org/parishes?id=136&type=details"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "607-288-3485"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=136&type=details"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://oneontaorthodox.org/",
+        "services": [
+          "Saturday: 9th Hour & Vespers 5:00 PM",
+          "Sunday: Liturgy 9:00 AM"
+        ]
+      },
+      {
+        "id": "us-ny-rocor-89",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Fathers Church",
+        "local": "Храм свв. Отцов Семи Вселенских Соборов",
+        "dedication": "свв. Отцов Семи Вселенских Соборов",
+        "seat": "New York",
+        "country": "US",
+        "address": [
+          "524 W 153rd Street",
+          "New York, NY 10031"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=89&type=details",
+          "https://ru.eadiocese.org/parishes?id=89&type=details"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "(212) 281-3992"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=89&type=details"
+        ],
+        "contact_checked": "2026-12-15",
+        "services": [
+          "All-Night Vigil: 6:00 PM",
+          "Divine Liturgy: 9:00 AM"
+        ]
+      },
+      {
+        "id": "us-ny-rocor-90",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Great Martyr George Chapel",
+        "local": "Часовня им. св. великомученика Георгия",
+        "dedication": "Great Martyr George",
+        "seat": "Northville",
+        "country": "US",
+        "address": [
+          "385 South Shore Road",
+          "Northville, NY 12134"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=90&type=details",
+          "https://eadiocese.org/news_260806_2"
+        ],
+        "checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-rocor-91",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Virgin Protection Church",
+        "local": "Храм Покрова Пресвятой Богородицы",
+        "dedication": "Holy Virgin Protection",
+        "seat": "Nyack",
+        "country": "US",
+        "address": [
+          "51 Prospect Street",
+          "Nyack, NY 10960"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=91&type=details",
+          "https://www.holyvirginprotectionchurch.org/schedule"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "(845) 353-1155"
+        ],
+        "emails": [
+          "frilya@egcon.com"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=91&type=details"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://www.holyvirginprotectionchurch.org/",
+        "services": [
+          "Sunday",
+          "9:30 AM Hours followed by Divine Liturgy (general time subject to change as per the schedule above)",
+          "Saturday",
+          "6:00 PM Vigil (general time subject to change as per the schedule above)"
+        ]
+      },
+      {
+        "id": "us-ny-rocor-159",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Church",
+        "local": "Свято-Георгиевский храм",
+        "dedication": "St. George",
+        "seat": "Poughkeepsie",
+        "country": "US",
+        "address": [
+          "100 Cannon Street",
+          "Poughkeepsie, NY 12601"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=159&type=details",
+          "https://directory.synod.com/listing/479/saint-george-russian-orthodox-church/"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "914-424-7287"
+        ],
+        "emails": [
+          "Father.Nectarios@gmail.com"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=159&type=details"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-rocor-92",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Nicholas Church",
+        "local": "Храм свят. Николая Чудотворца",
+        "dedication": "St. Nicholas",
+        "seat": "Poughkeepsie",
+        "country": "US",
+        "address": [
+          "100 Livingston Street",
+          "Poughkeepsie, NY 12601"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=92&type=details",
+          "https://www.stnicholaspoughkeepsie.org/"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "(845) 454-6822"
+        ],
+        "emails": [
+          "stnicholaspok@gmail.com"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=92&type=details",
+          "https://www.stnicholaspoughkeepsie.org/"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://www.stnicholaspoughkeepsie.org/"
+      },
+      {
+        "id": "us-ny-rocor-119",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "monastery",
+        "rank": "Convent",
+        "name": "Convent of the Mother of God \"Quick to Hear\"",
+        "local": "Женская община иконы Божией Матери \"Скоропослушница\"",
+        "dedication": "Mother of God \"Quick to Hear\"",
+        "seat": "Richfield Springs",
+        "country": "US",
+        "address": [
+          "235 Cole Hill Road",
+          "Richfield Springs, NY 13439"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=119&type=details",
+          "https://ru.eadiocese.org/parishes?id=119&type=details"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "315-868-6563"
+        ],
+        "emails": [
+          "allidillard17@gmail.com"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=119&type=details"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://www.conventquicktohear.org"
+      },
+      {
+        "id": "us-ny-rocor-94",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Protection of the Mother of God Church",
+        "local": "Храм Покрова Пресвятой Богородицы",
+        "dedication": "Protection of the Mother of God",
+        "seat": "Rochester",
+        "country": "US",
+        "address": [
+          "100 Stanford Drive",
+          "Rochester, NY 14610"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=94&type=details",
+          "https://ru.eadiocese.org/parishes?id=94&type=details"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "(585) 654-7736"
+        ],
+        "emails": [
+          "mail@pomog.org"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=94&type=details"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://pomog.org/"
+      },
+      {
+        "id": "us-ny-rocor-95",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Seraphim of Sarov Memorial Church",
+        "local": "Храм памятник преп. Серафима Саровского",
+        "dedication": "St. Seraphim of Sarov",
+        "seat": "Sea Cliff",
+        "country": "US",
+        "address": [
+          "131A Carpenter Avenue",
+          "Sea Cliff, NY 11579"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=95&type=details",
+          "https://ru.eadiocese.org/parishes?id=95&type=details"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "(917) 543-5199"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=95&type=details"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://www.stseraphimschurch.org/"
+      },
+      {
+        "id": "us-ny-rocor-78",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Monastery of St. Dionysios the Areopagite",
+        "local": "Св. Дионисиевский мужской монастырь",
+        "dedication": "St. Dionysios the Areopagite",
+        "seat": "St. James",
+        "country": "US",
+        "address": [
+          "481 N Country Road",
+          "St. James, NY 11780"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=78&type=details",
+          "https://saintdionysiosmonastery.org/church-building-project/"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "(631) 721-8150"
+        ],
+        "emails": [
+          "archimandritemaximos@gmail.com"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=78&type=details",
+          "https://saintdionysiosmonastery.org/church-building-project/"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://saintdionysiosmonastery.org/"
+      },
+      {
+        "id": "us-ny-rocor-97",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Mother of God \"Unexpected Joy\"",
+        "local": "Храм иконы Божией Матери \"Нечаянная Радость\"",
+        "dedication": "Mother of God \"Unexpected Joy\"",
+        "seat": "Staten Island",
+        "country": "US",
+        "address": [
+          "190 Cebra Avenue",
+          "Staten Island, NY 10304"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=97&type=details",
+          "https://ru.eadiocese.org/parishes?id=97&type=details"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "248-764-0237"
+        ],
+        "emails": [
+          "orthodoxchurchsi@gmail.com"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=97&type=details"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://orthodoxchurchsi.com/"
+      },
+      {
+        "id": "us-ny-rocor-99",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John of Kronstadt Memorial Church",
+        "local": "Храм-памятник св. прав. Иоанна Кронштадтского",
+        "dedication": "St. John of Kronstadt",
+        "seat": "Utica",
+        "country": "US",
+        "address": [
+          "1009 Conkling Avenue",
+          "Utica, NY 13501"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=99&type=details",
+          "https://ru.eadiocese.org/parishes?id=99&type=details"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://stjkutica.org/",
+        "phones": [
+          "(315) 724-4292"
+        ],
+        "contact_sources": [
+          "https://stjkutica.org/contact"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-rocor-77",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Sts. Theodore Church",
+        "local": "Храм свв. великомучч. Феодора Тирона и Феодора Стратилата",
+        "dedication": "Sts. Theodore",
+        "seat": "Williamsville",
+        "country": "US",
+        "address": [
+          "96 Los Robles St",
+          "Williamsville, NY 14221"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=77&type=details",
+          "https://www.ststheodore.org/"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "(716) 634-6712"
+        ],
+        "emails": [
+          "frandrew@ststheodore.org"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=77&type=details",
+          "https://www.ststheodore.org/"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://www.ststheodore.org/"
+      },
+      {
+        "id": "us-ny-rocor-100",
+        "parent": "ru-eastern-america-rocor",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Sts. Peter & Paul Chapel",
+        "local": "Часовня им. свв. апостолов Петра и Павла",
+        "dedication": "Sts. Peter & Paul",
+        "seat": "Woodbourne",
+        "country": "US",
+        "address": [
+          "2408 Ulster Heights Road",
+          "Woodbourne, NY 12788"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=100&type=details",
+          "https://ru.eadiocese.org/parishes?id=100&type=details"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "(845) 434-0093"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=100&type=details"
+        ],
+        "contact_checked": "2026-12-15"
       }
     ],
     "uoc-usa": [
@@ -1069,6 +2238,503 @@
           "https://www.uocofusa.org/directories_parishes#NY"
         ],
         "contact_checked": "2026-12-14"
+      },
+      {
+        "id": "us-nj-uoc-bayonne-saint-sophia",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "St. Sophia Parish",
+        "local": "St. Sophia Parish",
+        "dedication": "St. Sophia",
+        "seat": "Bayonne",
+        "country": "US",
+        "address": [
+          "39 West 22nd Street",
+          "Bayonne, NJ 07002-3701"
+        ],
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NJ",
+          "https://www.stsophia-bayonne.org/english.html"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "551-232-0137"
+        ],
+        "site": "https://www.stsophia-bayonne.org/",
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes#NJ"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-nj-uoc-carteret-saint-demetrius",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. Demetrius Cathedral",
+        "local": "St. Demetrius Cathedral",
+        "dedication": "St. Demetrius",
+        "seat": "Carteret",
+        "country": "US",
+        "address": [
+          "645 Roosevelt Ave",
+          "Carteret, NJ 07008"
+        ],
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NJ",
+          "https://stdemetriusuoc.org/",
+          "https://www.stdemetriusuoc.org/contactinformation"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "(732) 209-5994"
+        ],
+        "site": "https://stdemetriusuoc.org/",
+        "emails": [
+          "fr.i.protsak@uocofusa.org"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes#NJ",
+          "https://stdemetriusuoc.org/",
+          "https://www.stdemetriusuoc.org/contactinformation"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-nj-uoc-maplewood-holy-ascension",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Holy Ascension Parish",
+        "local": "Holy Ascension Parish",
+        "dedication": "Holy Ascension",
+        "seat": "Maplewood",
+        "country": "US",
+        "address": [
+          "650-652 Irvington Ave",
+          "Maplewood, NJ 07040"
+        ],
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NJ",
+          "https://uocofha.org/contact/"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "973-763-7644"
+        ],
+        "site": "https://uocofha.org/",
+        "emails": [
+          "office@uocofha.org"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes#NJ",
+          "https://uocofha.org/contact/"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-nj-uoc-millville-peter-paul",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Sts. Peter and Paul Parish",
+        "local": "Sts. Peter and Paul Parish",
+        "dedication": "Sts. Peter and Paul",
+        "seat": "Millville",
+        "country": "US",
+        "address": [
+          "77 Hogbin Rd",
+          "Millville, NJ 08332"
+        ],
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NJ",
+          "https://stspeterandpaulnj.org/"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "856-825-6720",
+          "(856) 503-8597",
+          "(856) 697-2255"
+        ],
+        "site": "https://stspeterandpaulnj.org/",
+        "emails": [
+          "info@stspeterandpaulnj.org"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes#NJ",
+          "https://stspeterandpaulnj.org/"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-nj-uoc-south-bound-brook-saint-andrew-memorial",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Andrew Memorial Church",
+        "local": "St. Andrew Memorial Church",
+        "dedication": "St. Andrew",
+        "seat": "South Bound Brook",
+        "country": "US",
+        "address": [
+          "280 Main St.",
+          "South Bound Brook, NJ 08880"
+        ],
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NJ",
+          "https://www.uocusa.org/memorial_church"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "908-393-9408",
+          "(908) 400-7099"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes#NJ",
+          "https://www.uocusa.org/memorial_church"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-nj-uoc-somerset-three-holy-hierarchs-chapel",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Three Holy Hierarchs Chapel",
+        "local": "Three Holy Hierarchs Chapel",
+        "dedication": "Three Holy Hierarchs",
+        "seat": "Somerset",
+        "country": "US",
+        "address": [
+          "1950 Easton Ave",
+          "Somerset, NJ 08873"
+        ],
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NJ",
+          "https://stsuots.edu/news/st-sophia-ukrainian-orthodox-theological-seminary-opens-the-2026-2027-academic-year-entering-its-51st-year-of-theological-formation",
+          "https://www.stsuots.edu/contact"
+        ],
+        "checked": "2026-12-15"
+      },
+      {
+        "id": "us-nj-uoc-trenton-holy-trinity",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Holy Trinity Parish",
+        "local": "Holy Trinity Parish",
+        "dedication": "Holy Trinity",
+        "seat": "Trenton",
+        "country": "US",
+        "address": [
+          "824 Adeline St",
+          "Trenton, NJ 08610"
+        ],
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NJ",
+          "https://www.uocholytrinity.org/contact"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "609-393-5330",
+          "(860) 515-4539"
+        ],
+        "site": "https://www.uocholytrinity.org/",
+        "emails": [
+          "romanmarchyshak@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes#NJ",
+          "https://www.uocholytrinity.org/contact"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-nj-uoc-yardville-saint-george",
+        "parent": "uoc-usa",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "St. George Parish",
+        "local": "St. George Parish",
+        "dedication": "St. George",
+        "seat": "Yardville",
+        "country": "US",
+        "address": [
+          "839 Yardville-Allentown Rd",
+          "Yardville, NJ 08620"
+        ],
+        "sources": [
+          "https://www.uocofusa.org/directories_parishes#NJ",
+          "https://www.sguoc.org/"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "609-585-1774"
+        ],
+        "site": "https://www.sguoc.org/",
+        "emails": [
+          "uoc.st.george@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes#NJ",
+          "https://www.sguoc.org/"
+        ],
+        "contact_checked": "2026-12-15"
+      }
+    ],
+    "rocor": [
+      {
+        "id": "us-ny-rocor-73",
+        "parent": "rocor",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of Our Lady \"The Inexhaustible Chalice\"",
+        "local": "Храм иконы Божией Матери \"Неупиваемая Чаша\"",
+        "dedication": "Our Lady \"The Inexhaustible Chalice\"",
+        "seat": "Brooklyn",
+        "country": "US",
+        "address": [
+          "3117 Coney Island Avenue",
+          "Brooklyn, NY 11235"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=73&type=details",
+          "https://ru.eadiocese.org/parishes?id=73&type=details"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "(718) 769-0983"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=73&type=details"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-rocor-86",
+        "parent": "rocor",
+        "kind": "monastery",
+        "rank": "Convent",
+        "name": "Holy Dormition Convent \"Novo-Diveevo\"",
+        "local": "Успенский женский монастырь \"Ново-Дивеево\"",
+        "dedication": "Holy Dormition",
+        "seat": "Nanuet",
+        "country": "US",
+        "address": [
+          "100 Smith Road",
+          "Nanuet, NY 10954"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=86&type=details",
+          "https://ru.eadiocese.org/parishes?id=86&type=details"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "(845) 356-0425"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=86&type=details"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://novo-diveevo.org/",
+        "services": [
+          "Vespers & Matins/All-Night Vigil: 6:00 PM",
+          "Divine Liturgy: 7:50 AM",
+          "Saturdays:",
+          "Hours: 8:40 AM",
+          "Liturgy: 9:00 AM",
+          "Sundays:",
+          "Hours: 9:00 AM",
+          "Akathist to the Holy Theotokos: 9:20 AM",
+          "Liturgy: 10:00 AM"
+        ]
+      },
+      {
+        "id": "us-ny-rocor-87",
+        "parent": "rocor",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Synodal Cathedral of the Mother of God of the Sign",
+        "local": "Синодальный собор Знамения Божией Матери",
+        "dedication": "Mother of God of the Sign",
+        "seat": "New York",
+        "country": "US",
+        "address": [
+          "75 E 93rd Street",
+          "New York, NY 10128"
+        ],
+        "sources": [
+          "https://eadiocese.org/churches?ds_state=NY",
+          "https://eadiocese.org/parishes?id=87&type=details",
+          "https://ru.eadiocese.org/parishes?id=87&type=details"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "(212) 534-1601"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes?id=87&type=details"
+        ],
+        "contact_checked": "2026-12-15",
+        "site": "https://nycathedralofsign.org/"
+      }
+    ],
+    "serbian-eastern": [
+      {
+        "id": "us-nj-serbian-elizabeth-saint-george",
+        "parent": "serbian-eastern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. George Serbian Orthodox Church",
+        "local": "St. George Serbian Orthodox Church",
+        "seat": "Elizabeth",
+        "country": "US",
+        "address": [
+          "654 South Broad Street",
+          "Elizabeth, NJ 07202"
+        ],
+        "sources": [
+          "https://www.easterndiocese.org/parishlistings"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "(908) 576-7905"
+        ],
+        "emails": [
+          "st.george.elizabeth.nj.church@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.easterndiocese.org/parishlistings"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-nj-serbian-elizabeth-holy-ascension",
+        "parent": "serbian-eastern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Ascension Serbian Orthodox Church",
+        "local": "Holy Ascension Serbian Orthodox Church",
+        "seat": "Elizabeth",
+        "country": "US",
+        "address": [
+          "117 Liberty Street",
+          "Elizabeth, NJ 07202-3414"
+        ],
+        "sources": [
+          "https://www.easterndiocese.org/parishlistings",
+          "https://holyascensionelizabeth.org/contact1"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://holyascensionelizabeth.org/",
+        "phones": [
+          "(240) 354-4134"
+        ],
+        "emails": [
+          "fathermicich@yahoo.com"
+        ],
+        "contact_sources": [
+          "https://www.easterndiocese.org/parishlistings",
+          "https://holyascensionelizabeth.org/contact1"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-nj-serbian-paterson-saint-john",
+        "parent": "serbian-eastern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. John the Baptist Serbian Orthodox Church",
+        "local": "St. John the Baptist Serbian Orthodox Church",
+        "seat": "Paterson",
+        "country": "US",
+        "address": [
+          "119 Carlisle Avenue",
+          "Paterson, NJ 07501"
+        ],
+        "sources": [
+          "https://www.easterndiocese.org/parishlistings",
+          "https://easterndiocese.org/news/3056/CONCEPTION%2BOF%2BSAINT%2BJOHN%2BTHE%2BFORERUNNER%2BAND%2BBAPTIST%2BCELEBRATED%2BIN%2BPATERSON%2C%2BNJ"
+        ],
+        "checked": "2026-12-15",
+        "phones": [
+          "(201) 345-6848"
+        ],
+        "emails": [
+          "crkvapaterson@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.easterndiocese.org/parishlistings",
+          "https://easterndiocese.org/news/3056/CONCEPTION%2BOF%2BSAINT%2BJOHN%2BTHE%2BFORERUNNER%2BAND%2BBAPTIST%2BCELEBRATED%2BIN%2BPATERSON%2C%2BNJ"
+        ],
+        "contact_checked": "2026-12-15"
+      },
+      {
+        "id": "us-ny-serbian-lackawanna-saint-stephen",
+        "parent": "serbian-eastern",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St. Stephen Serbian Orthodox Church",
+        "local": "St. Stephen Serbian Orthodox Church",
+        "seat": "Lackawanna",
+        "country": "US",
+        "address": [
+          "177 Weber Road",
+          "Lackawanna, NY 14218"
+        ],
+        "sources": [
+          "https://www.easterndiocese.org/parishlistings",
+          "https://www.saintstephenlackawanna.com/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://www.saintstephenlackawanna.com/",
+        "phones": [
+          "(716) 823-2846"
+        ],
+        "emails": [
+          "saintstephenlackawanna@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.easterndiocese.org/parishlistings",
+          "https://www.saintstephenlackawanna.com/"
+        ],
+        "contact_checked": "2026-12-15"
+      }
+    ],
+    "serbia": [
+      {
+        "id": "us-ny-serbian-new-york-saint-sava-cathedral",
+        "parent": "serbia",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St. Sava Serbian Orthodox Cathedral",
+        "local": "Саборна Црква Светог Саве",
+        "seat": "New York",
+        "country": "US",
+        "address": [
+          "15 West 25th St",
+          "New York, NY 10010"
+        ],
+        "sources": [
+          "https://www.easterndiocese.org/parishlistings",
+          "https://stsavanyc.org/"
+        ],
+        "checked": "2026-12-15",
+        "site": "https://stsavanyc.org/",
+        "phones": [
+          "(440) 552-6406"
+        ],
+        "emails": [
+          "office@stsavanyc.org"
+        ],
+        "contact_sources": [
+          "https://www.easterndiocese.org/parishlistings",
+          "https://stsavanyc.org/"
+        ],
+        "contact_checked": "2026-12-15"
       }
     ]
   }
