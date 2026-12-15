@@ -278,6 +278,23 @@ with its tradition, edition name and licence, and put the books under
 
 Only public-domain or freely licensed texts. Record the licence.
 
+The Bulgarian New Testament still uses the site's English fallback. The
+1850 printing of Hieromonk Neofit Rilski's New Testament is available as
+a [public-domain facsimile](https://commons.wikimedia.org/wiki/File:New_Testament_of_Our_Lord_Jesus_Christ_WDL4127.pdf).
+The [archive's machine transcription](https://archive.org/details/BULBNT_DBS_HS)
+misreads the historic type. A checked transcription of the whole edition
+is needed before it can be used here.
+
+The [Bulgarian Bible Society's digital Synodal edition](https://classic.biblegateway.com/versions/Bulgarian-Orthodox-Bible-BOB/)
+carries its 2016 copyright notice. The [1914 Tsarigrad text at Apostolic Codex](https://apostoliccodex.com/scripture/bulgarian-tsarigrad-nt)
+matches all 7,957 verses of the
+[CrossWire transcription](https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=BulCarigradNT),
+whose stated distribution permission is limited to CrossWire. Bible
+Gateway explicitly permits reprinting the text it supplies as
+[Bulgarian Bible (BULG)](https://www.biblegateway.com/versions/Bulgarian-Bible-BULG/),
+and it lists all 27 New Testament books, but the print edition and
+provenance of the text are unidentified.
+
 The Library's interface names are complete independently of a Bulgarian text
 bundle. The 50 Synodal Old Testament titles and 27 New Testament titles come
 from the Bulgarian Patriarchate's Bible index. The five standalone additions
