@@ -1,0 +1,3379 @@
+{
+  "sk-mk-benatina-dormition": {
+    "parent": "sk-mk-archdeanery-sobrance",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-13",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 56 658 25 80",
+      "+421 915 450 544"
+    ],
+    "emails": [
+      "novak.pavol@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-13"
+    ]
+  },
+  "sk-mk-bezovce-ascension": {
+    "parent": "sk-mk-archdeanery-sobrance",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-11",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 911 138 273"
+    ],
+    "emails": [
+      "milossurma@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-11"
+    ],
+    "name": "Ascension of the Lord and Saint Nektarios of Aegina Orthodox Church in Bežovce",
+    "local": "Chrám Nanebovstúpenia Pána a sv. Nektarija Eginského",
+    "dedication": "Nanebovstúpenie Pána a sv. Nektarij Eginský"
+  },
+  "sk-mk-blatne-remety-cyril-methodius": {
+    "parent": "sk-mk-archdeanery-sobrance",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-11",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 911 138 273"
+    ],
+    "emails": [
+      "milossurma@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-11"
+    ]
+  },
+  "sk-mk-brezina-cyril-methodius": {
+    "parent": "sk-mk-archdeanery-trebisov",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-18",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 905 138 702"
+    ],
+    "emails": [
+      "bardzakv@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-18"
+    ]
+  },
+  "sk-mk-bysta-george": {
+    "parent": "sk-mk-archdeanery-trebisov",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-18",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 905 138 702"
+    ],
+    "emails": [
+      "bardzakv@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-18"
+    ]
+  },
+  "sk-mk-cejkov-nativity-theotokos": {
+    "parent": "sk-mk-archdeanery-trebisov",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-19",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 907 100 579"
+    ],
+    "emails": [
+      "lupjanr@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-19"
+    ]
+  },
+  "sk-mk-chonkovce-transfiguration": {
+    "parent": "sk-mk-archdeanery-sobrance",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-12",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 918 515 610"
+    ],
+    "emails": [
+      "ivo.ozimanic@post.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-12"
+    ]
+  },
+  "sk-mk-cierna-nad-tisou-archangel-michael": {
+    "parent": "sk-mk-archdeanery-trebisov",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-21",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 908 145 661"
+    ],
+    "emails": [
+      "czapsimon@mil.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-21"
+    ],
+    "address": [
+      "Záhradná 196/17",
+      "076 43 Čierna nad Tisou"
+    ],
+    "local": "Chrám archanjela Michala (náhradné bohoslužobné priestory)"
+  },
+  "sk-mk-dubrava-holy-spirit": {
+    "parent": "sk-mk-archdeanery-sobrance",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-15",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 904 641 813",
+      "+421 950 458 165"
+    ],
+    "emails": [
+      "lembej@orthodox.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-15"
+    ]
+  },
+  "sk-mk-dubravka-peter-paul": {
+    "parent": "sk-mk-archdeanery-michalovce",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-4",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 56 647 35 42",
+      "+421 903 497 944"
+    ],
+    "emails": [
+      "marsed@centrum.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-4"
+    ]
+  },
+  "sk-mk-falkusovce-ascension": {
+    "parent": "sk-mk-archdeanery-michalovce",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-2",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 56 649 61 11",
+      "+421 905 110 490"
+    ],
+    "emails": [
+      "krasij@orthodox.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-2"
+    ]
+  },
+  "sk-mk-hazin-nativity-theotokos": {
+    "parent": "sk-mk-archdeanery-michalovce",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-3",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 56 659 62 95",
+      "+421 903 438 866"
+    ],
+    "emails": [
+      "cicvak.marian@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-3"
+    ]
+  },
+  "sk-mk-hnojne-transfiguration": {
+    "parent": "sk-mk-archdeanery-sobrance",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-17",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/",
+      "https://www.obecubrez.sk/pravoslavna-farnost-a76-789"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 56 659 62 95",
+      "+421 903 438 866"
+    ],
+    "emails": [
+      "cicvak.marian@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-17"
+    ],
+    "local": "Chrám Premenenia Pána (náhradné bohoslužobné priestory)"
+  },
+  "sk-mk-inovce-elijah-maximus": {
+    "parent": "sk-mk-archdeanery-sobrance",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-13",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 56 658 25 80",
+      "+421 915 450 544"
+    ],
+    "emails": [
+      "novak.pavol@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-13"
+    ],
+    "local": "Chrám sv. proroka Eliáša a sv. kňaza-mučeníka Maxima Gorlického (Sandoviča)"
+  },
+  "sk-mk-kasov-transfiguration": {
+    "parent": "sk-mk-archdeanery-trebisov",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-19",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 907 100 579"
+    ],
+    "emails": [
+      "lupjanr@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-19"
+    ]
+  },
+  "sk-mk-konus-myrrhbearers": {
+    "parent": "sk-mk-archdeanery-sobrance",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-14",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 907 207 718"
+    ],
+    "emails": [
+      "nikodim@centrum.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-14"
+    ]
+  },
+  "sk-mk-kosice-dormition-john-rosalia": {
+    "parent": "sk-mk-archdeanery-kosice-roznava-velky-krtis",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-24",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/",
+      "http://pravoslavieke.eu/kontakt/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 907 406 189",
+      "+421 907 571 584"
+    ],
+    "emails": [
+      "matusspisak@gmail.com",
+      "bzuco2@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-24",
+      "http://pravoslavieke.eu/kontakt/"
+    ],
+    "address": [
+      "ul. Československej armády 22",
+      "040 01 Košice"
+    ],
+    "site": "http://pravoslavieke.eu/"
+  },
+  "sk-mk-kosice-saca-demetrius": {
+    "parent": "sk-mk-archdeanery-kosice-roznava-velky-krtis",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-25",
+      "https://www.pohrebnictvo.sk/kosicke-sidliskove-cintoriny-ii",
+      "https://www.culture.gov.sk/wp-content/uploads/2019/12/evidencia_CNS-RPO_2026_03_01.pdf#page=13"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 908 836 836"
+    ],
+    "emails": [
+      "miro.janocko@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-25"
+    ],
+    "address": [
+      "Ekumenický dom modlitby a poslednej rozlúčky, Jabloňová",
+      "040 15 Košice-Šaca"
+    ]
+  },
+  "sk-mk-kosice-stanislav-irenaeus": {
+    "parent": "sk-mk-kosice-dormition-john-rosalia",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-24",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/",
+      "http://pravoslavieke.eu/nas-chram/novy-riaditel-pastoracneho-centra-2026/"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "Hlavná 69",
+      "040 01 Košice"
+    ]
+  },
+  "sk-mk-lastomir-holy-spirit": {
+    "parent": "sk-mk-archdeanery-michalovce",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-4",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 56 647 35 42",
+      "+421 903 497 944"
+    ],
+    "emails": [
+      "marsed@centrum.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-4"
+    ]
+  },
+  "sk-mk-markovce-dormition": {
+    "parent": "sk-mk-archdeanery-michalovce",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-5",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 951 230 015"
+    ],
+    "emails": [
+      "martin.halik@krm.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-5"
+    ]
+  },
+  "sk-mk-michalovce-alexis-toth": {
+    "checked": "2026-12-16",
+    "address": [
+      "Duklianska 16",
+      "071 01 Michalovce"
+    ],
+    "sources": [
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/",
+      "https://eparchiamike.sk/directory/schema-1000"
+    ],
+    "parent": "cs-michalovce-kosice"
+  },
+  "sk-mk-michalovce-cyril-methodius": {
+    "parent": "sk-mk-archdeanery-michalovce",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-1",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 907 581 077",
+      "+421 56 647 22 00"
+    ],
+    "emails": [
+      "pco.michalovce@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-1"
+    ],
+    "address": [
+      "Duklianska 16",
+      "071 01 Michalovce"
+    ]
+  },
+  "sk-mk-michalovce-military-barbara": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/",
+      "https://eparchiamike.sk/directory/schema-9"
+    ],
+    "parent": "cs-michalovce-kosice",
+    "phones": [
+      "+421 908 145 661"
+    ],
+    "emails": [
+      "czapsimon@mil.sk"
+    ],
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "sk-mk-nizna-rybnica-dormition": {
+    "parent": "sk-mk-archdeanery-sobrance",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-14",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/",
+      "https://novyklokocov.webnode.sk/o-farnosti/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 907 207 718"
+    ],
+    "emails": [
+      "nikodim@centrum.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-14"
+    ],
+    "site": "https://novyklokocov.webnode.sk/"
+  },
+  "sk-mk-podhorod-rastislav": {
+    "parent": "sk-mk-archdeanery-sobrance",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-12",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 918 515 610"
+    ],
+    "emails": [
+      "ivo.ozimanic@post.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-12"
+    ]
+  },
+  "sk-mk-pozdisovce-transfiguration": {
+    "parent": "sk-mk-archdeanery-michalovce",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-6",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 918 515 610"
+    ],
+    "emails": [
+      "ivo.ozimanic@post.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-6"
+    ]
+  },
+  "sk-mk-roznava-paraskeva": {
+    "parent": "sk-mk-archdeanery-kosice-roznava-velky-krtis",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-27",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 908 836 836"
+    ],
+    "emails": [
+      "miro.janocko@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-27"
+    ],
+    "rank": "Co-Cathedral Chapel",
+    "name": "Venerable Paraskeva of Serbia Orthodox Co-Cathedral Chapel in Rožňava",
+    "local": "Biskupská a farská kaplnka (spolukatedrála) ctihodnej Paraskevy Srbskej",
+    "address": [
+      "Nemocnica Svet zdravia Rožňava",
+      "Špitálska 1",
+      "048 01 Rožňava"
+    ]
+  },
+  "sk-mk-rusky-hrabovec-george": {
+    "parent": "sk-mk-archdeanery-sobrance",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-15",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 904 641 813",
+      "+421 950 458 165"
+    ],
+    "emails": [
+      "lembej@orthodox.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-15"
+    ]
+  },
+  "sk-mk-samudovce-nativity-john-baptist": {
+    "parent": "sk-mk-archdeanery-michalovce",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-8",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 918 690 878"
+    ],
+    "emails": [
+      "pco.samudovce@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-8"
+    ],
+    "address": [
+      "Šamudovce 149",
+      "072 01 Šamudovce"
+    ]
+  },
+  "sk-mk-sklabina": {
+    "parent": "sk-mk-archdeanery-kosice-roznava-velky-krtis",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-26",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 908 836 836"
+    ],
+    "emails": [
+      "miro.janocko@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-26"
+    ],
+    "address": [
+      "Sklabiná, okres Veľký Krtíš"
+    ]
+  },
+  "sk-mk-sobrance-vladimir": {
+    "parent": "sk-mk-archdeanery-sobrance",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-16",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 908 975 640"
+    ],
+    "emails": [
+      "senic@centrum.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-16"
+    ],
+    "rank": "Co-Cathedral",
+    "name": "Saint Prince Vladimir Orthodox Co-Cathedral in Sobrance",
+    "local": "Biskupský a farský chrám (spolukatedrála) sv. kniežaťa Vladimíra"
+  },
+  "sk-mk-strazske-ascension-nicholas": {
+    "parent": "sk-mk-archdeanery-michalovce",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-7",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 56 307 31 19",
+      "+421 915 958 321"
+    ],
+    "emails": [
+      "pcostrazske@orthodox.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-7"
+    ],
+    "address": [
+      "Mierová 274",
+      "072 22 Strážske"
+    ]
+  },
+  "sk-mk-trebisov-peter-paul": {
+    "parent": "sk-mk-archdeanery-trebisov",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-22",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 904 430 083"
+    ],
+    "emails": [
+      "hricpatrik@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-22"
+    ],
+    "rank": "Co-Cathedral",
+    "name": "Holy Apostles Peter and Paul Orthodox Co-Cathedral in Trebišov",
+    "local": "Biskupský a farský chrám (spolukatedrála) sv. apoštolov Petra a Pavla",
+    "address": [
+      "ul. SNP 3316/93",
+      "075 01 Trebišov"
+    ]
+  },
+  "sk-mk-ubrez-holy-spirit": {
+    "parent": "sk-mk-archdeanery-sobrance",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-17",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 56 659 62 95",
+      "+421 903 438 866"
+    ],
+    "emails": [
+      "cicvak.marian@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-17"
+    ]
+  },
+  "sk-mk-velke-kapusany-exaltation-cross": {
+    "parent": "sk-mk-archdeanery-michalovce",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-9",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 908 145 661"
+    ],
+    "emails": [
+      "czapsimon@mil.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-9"
+    ]
+  },
+  "sk-mk-zemplin-moses-hungarian": {
+    "parent": "sk-mk-archdeanery-trebisov",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-20",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/",
+      "https://hodigitria.wordpress.com/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 56 637 61 64",
+      "+421 948 008 708"
+    ],
+    "emails": [
+      "hodigitria@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-20"
+    ],
+    "site": "https://hodigitria.wordpress.com/",
+    "languages": [
+      "maďarský"
+    ]
+  },
+  "sk-mk-zemplinska-siroka-nativity-theotokos": {
+    "parent": "sk-mk-archdeanery-michalovce",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-10",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 949 458 116"
+    ],
+    "emails": [
+      "markoguba@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-10"
+    ]
+  },
+  "sk-mk-zemplinske-hradiste-ascension": {
+    "parent": "sk-mk-archdeanery-trebisov",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-23",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 908 981 022"
+    ],
+    "emails": [
+      "satala@orthodox.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-23"
+    ]
+  },
+  "sk-mk-zemplinsky-klecenov-nativity-john-baptist": {
+    "parent": "sk-mk-archdeanery-trebisov",
+    "sources": [
+      "https://eparchiamike.sk/directory/schema-23",
+      "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+421 908 981 022"
+    ],
+    "emails": [
+      "satala@orthodox.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eparchiamike.sk/directory/schema-23"
+    ]
+  },
+  "sk-po-bajerovce-elijah": {
+    "parent": "sk-presov-archdeanery-presov-sabinov-stara-lubovna-vranov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 905 156 100"
+    ],
+    "emails": [
+      "r.ignac@pobox.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-banovce-mary-magdalene": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 385 378 106",
+      "+421 905 219 842"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "address": [
+      "Na Vrštek 1",
+      "Bánovce nad Bebravou"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+  },
+  "sk-po-banska-bystrica-peter-paul": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 455 353 012",
+      "+421 911 885 785",
+      "+421 903 067 957"
+    ],
+    "emails": [
+      "marek.ignacik@gmail.com",
+      "pcozvbb@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-bardejov-cyril-methodius-lower": {
+    "parent": "sk-po-bardejov-seraphim-upper",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 948 395 313"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "address": [
+      "Pod Vinbargom 1545/18",
+      "085 01 Bardejov"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+  },
+  "sk-po-bardejov-seraphim-upper": {
+    "parent": "sk-presov-archdeanery-bardejov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 948 395 313"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "address": [
+      "Pod Vinbargom 1545/18",
+      "085 01 Bardejov"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+  },
+  "sk-po-bardejovske-kupele-panteleimon": {
+    "parent": "sk-presov-archdeanery-bardejov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 902 151 154"
+    ],
+    "emails": [
+      "mikulas.lakata@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-becherov-protection": {
+    "parent": "sk-presov-archdeanery-bardejov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 905 139 656"
+    ],
+    "emails": [
+      "jan.pilko@unipo.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-belejovce-nativity-theotokos": {
+    "parent": "sk-presov-archdeanery-svidnik",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 949 164 194"
+    ],
+    "emails": [
+      "peter.bacovcin@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-berezovec-all-saints": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 902 031 723"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-bodruzal-peter-paul": {
+    "parent": "sk-presov-archdeanery-svidnik",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 907 416 999"
+    ],
+    "emails": [
+      "rosic.m@centrum.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-bojnice-mier": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 905 827 166"
+    ],
+    "emails": [
+      "zozulak.jan@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-bratislava-bulgarian-chapel": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 907 221 068"
+    ],
+    "emails": [
+      "bg.orthodox@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "address": [
+      "Haburská 83/7",
+      "821 01 Bratislava"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+  },
+  "sk-po-bratislava-rastislav": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "address": [
+      "Tomášikova 34/A",
+      "Bratislava"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/",
+    "phones": [
+      "+421 265 411 569",
+      "+421 907 138 444"
+    ],
+    "emails": [
+      "havercak@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-bratislava-saint-nicholas": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 908 108 186"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "address": [
+      "Mikulášska 11",
+      "Bratislava"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+  },
+  "sk-po-brezova-demetrius": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "address": [
+      "Námestie gen. M. R. Štefánika 10/19",
+      "Brezová pod Bradlom"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/",
+    "phones": [
+      "+421 908 108 186"
+    ],
+    "emails": [
+      "brezova@cerkov.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-brusnica-nativity-theotokos": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 547 521 906",
+      "+421 911 281 777"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-bzany-translation-nicholas": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 908 820 793"
+    ],
+    "emails": [
+      "andantehumoreque@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-cabiny-nativity-theotokos": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 904 025 524"
+    ],
+    "emails": [
+      "pavlenko.miroslav@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-cukalovce-holy-spirit": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 577 682 448",
+      "+421 904 813 597"
+    ],
+    "emails": [
+      "mariankoval@post.sk",
+      "majokoval@centrum.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-dlhona-peter-paul": {
+    "parent": "sk-presov-archdeanery-svidnik",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 944 426 519"
+    ],
+    "emails": [
+      "viliamkimak@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-dobroslava-elijah": {
+    "parent": "sk-presov-archdeanery-svidnik",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 547 594 239",
+      "+421 547 520 124"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-dubova-bardejov-nativity-theotokos": {
+    "parent": "sk-presov-archdeanery-bardejov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 907 320 756"
+    ],
+    "emails": [
+      "danielomaska@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-dubova-svidnik-nativity-theotokos": {
+    "parent": "sk-presov-archdeanery-svidnik",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 904 932 593"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-fricka-archangel-michael": {
+    "parent": "sk-presov-archdeanery-bardejov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 544 881 231",
+      "+421 910 186 688"
+    ],
+    "emails": [
+      "vasileos@centrum.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-gelnica-dormition": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 944 140 043"
+    ],
+    "emails": [
+      "nikolajpr@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-gerlachov-archangel-michael": {
+    "parent": "sk-presov-archdeanery-bardejov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 904 823 211"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-hanigovce-demetrius": {
+    "parent": "sk-presov-archdeanery-presov-sabinov-stara-lubovna-vranov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 908 879 835"
+    ],
+    "emails": [
+      "vasyl.kuzmyk@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-havaj-sergius-radonezh": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 915 877 667"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-holic-pochaev-cyril-methodius": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 346 685 284",
+      "+421 918 941 124"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "address": [
+      "Hurbanova 3461",
+      "Holíč"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+  },
+  "sk-po-hontianske-moravce-dormition": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 455 589 254"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-hostovice-protection": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 940 600 501"
+    ],
+    "emails": [
+      "soroka@orthodox.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-hrabova-roztoka-vladimir": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 917 083 066"
+    ],
+    "emails": [
+      "omaska@centrum.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-hrabske-demetrius": {
+    "parent": "sk-presov-archdeanery-bardejov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 544 799 047"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-humenne-cyril-methodius": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 907 653 460"
+    ],
+    "emails": [
+      "miroslav.zupina@unipo.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-hutka-nativity-theotokos": {
+    "parent": "sk-presov-archdeanery-bardejov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 907 320 756"
+    ],
+    "emails": [
+      "danielomaska@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-jakusovce-protection": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 547 521 906",
+      "+421 911 281 777"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-jalova-george": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 577 625 909"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-jarabina-haj-dormition": {
+    "parent": "sk-presov-archdeanery-presov-sabinov-stara-lubovna-vranov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-jarabina-nativity-theotokos": {
+    "parent": "sk-presov-archdeanery-presov-sabinov-stara-lubovna-vranov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 524 361 308",
+      "+421 908 225 028",
+      "+421 940 771 510"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-jedlinka-dormition": {
+    "parent": "sk-presov-archdeanery-bardejov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 547 592 315",
+      "+421 908 360 813"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-kalna-roztoka-kalna-elijah": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 577 696 260",
+      "+421 908 361 802"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-kalna-roztoka-roztoka-george": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 577 696 260",
+      "+421 908 361 802"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-keckovce-archangel-michael": {
+    "parent": "sk-presov-archdeanery-svidnik",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 547 424 204",
+      "+421 908 077 568"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-klenova-dormition": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 577 696 132",
+      "+421 905 955 930"
+    ],
+    "emails": [
+      "jan.bilorusky@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-kojsov-peter-paul": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 944 140 043"
+    ],
+    "emails": [
+      "nikolajpr@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-komarno-deposition-robe-monastery": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "address": [
+      "Palatínova 32",
+      "945 01 Komárno"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/",
+    "phones": [
+      "+421 357 731 173"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-komarno-entry-theotokos": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "address": [
+      "Palatínova 32",
+      "945 01 Komárno"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/",
+    "phones": [
+      "+421 333 812 867",
+      "+421 908 657 194"
+    ],
+    "emails": [
+      "mkrutsky@centrum.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-krajna-porubka-nativity-theotokos": {
+    "parent": "sk-presov-archdeanery-svidnik",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 915 651 199"
+    ],
+    "emails": [
+      "marian.derco@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-krajne-cierno-basil": {
+    "parent": "sk-presov-archdeanery-svidnik",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 547 593 253",
+      "+421 911 999 249"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-krasny-brod-john-baptist": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 577 323 221",
+      "+421 911 140 118"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-krompachy-george": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 903 925 181"
+    ],
+    "emails": [
+      "sak.stefan@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-krucov-paraskeva": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 908 820 793"
+    ],
+    "emails": [
+      "andantehumoreque@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-kruzlova-peter-paul": {
+    "parent": "sk-presov-archdeanery-svidnik",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 547 594 239",
+      "+421 547 520 124"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-kurov-apostle-luke": {
+    "parent": "sk-presov-archdeanery-bardejov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 918 141 718"
+    ],
+    "emails": [
+      "andrej.nikulin@unipo.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-ladomirov-protection": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 577 625 909"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-ladomirova-archangel-michael": {
+    "parent": "sk-presov-archdeanery-svidnik",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 904 124 753"
+    ],
+    "emails": [
+      "pavolkacmar@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-levoca-cyril-methodius": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 534 512 371",
+      "+421 918 833 462"
+    ],
+    "emails": [
+      "furinova1960@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-liptovsky-mikulas": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-litmanova-transfiguration": {
+    "parent": "sk-presov-archdeanery-presov-sabinov-stara-lubovna-vranov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 915 967 299"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-lomne-archangel-michael": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 908 820 793"
+    ],
+    "emails": [
+      "andantehumoreque@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-lubica-dormition": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 944 949 279"
+    ],
+    "emails": [
+      "pcolubica@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "address": [
+      "Hlboká 1269/14",
+      "Ľubica"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+  },
+  "sk-po-lukov-holy-spirit": {
+    "parent": "sk-presov-archdeanery-bardejov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 918 141 718"
+    ],
+    "emails": [
+      "andrej.nikulin@unipo.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-lutina-dormition": {
+    "parent": "sk-presov-archdeanery-presov-sabinov-stara-lubovna-vranov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 908 879 835"
+    ],
+    "emails": [
+      "vasyl.kuzmyk@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-medvedie-demetrius": {
+    "parent": "sk-presov-archdeanery-svidnik",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 915 651 199"
+    ],
+    "emails": [
+      "marian.derco@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-medzilaborce-holy-spirit": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 577 321 456",
+      "+421 904 119 714"
+    ],
+    "emails": [
+      "zalevskyj.alexander@post.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-medzilaborce-saint-nicholas-charity": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "address": [
+      "Duchnovičova 506",
+      "068 01 Medzilaborce"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/",
+    "phones": [
+      "+421 915 948 822"
+    ],
+    "emails": [
+      "jozefbalbercak@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-michajlov-nativity-theotokos": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 917 083 066"
+    ],
+    "emails": [
+      "omaska@centrum.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-mikova-archangel-michael": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 915 877 667"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-mikulasova-peter-paul": {
+    "parent": "sk-presov-archdeanery-bardejov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 547 592 315",
+      "+421 908 360 813"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-mirola-nativity-theotokos": {
+    "parent": "sk-presov-archdeanery-svidnik",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 907 416 999"
+    ],
+    "emails": [
+      "rosic.m@centrum.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-nechvalova-polianka-ascension": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 577 682 448",
+      "+421 904 813 597"
+    ],
+    "emails": [
+      "mariankoval@post.sk",
+      "majokoval@centrum.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-nitra-seven-saints": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 940 332 333"
+    ],
+    "emails": [
+      "pconitra@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "address": [
+      "Kaplnka Vzkriesenia, mestský cintorín, Cintorínska",
+      "Nitra"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+  },
+  "sk-po-nizna-jablonka-dormition": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 574 452 729",
+      "+421 903 126 583"
+    ],
+    "emails": [
+      "kostmgr@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-nizna-jedlova-protection": {
+    "parent": "sk-presov-archdeanery-svidnik",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 949 164 194"
+    ],
+    "emails": [
+      "peter.bacovcin@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-nizna-pisana-archangel-michael": {
+    "parent": "sk-presov-archdeanery-svidnik",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 547 594 239",
+      "+421 547 520 124"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-nizna-polianka-nativity-theotokos": {
+    "parent": "sk-presov-archdeanery-bardejov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 544 799 047"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-nizny-mirosov-ascension": {
+    "parent": "sk-presov-archdeanery-svidnik",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 547 592 375",
+      "+421 908 664 049"
+    ],
+    "emails": [
+      "klebanalexander@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-nizny-orlik-archangel-michael": {
+    "parent": "sk-presov-archdeanery-svidnik",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 904 932 593"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-nova-bana": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 455 589 254"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "address": [
+      "Pod sekvojou",
+      "Nová Baňa"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+  },
+  "sk-po-nova-lesna": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 907 695 427"
+    ],
+    "emails": [
+      "jozkonemcik@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-nova-polianka-peter-paul": {
+    "parent": "sk-presov-archdeanery-svidnik",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 904 168 445",
+      "+421 908 384 067"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-nova-sedlica-dormition": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 577 694 347",
+      "+421 910 915 640"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-olsavka-nativity-theotokos": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 908 919 839"
+    ],
+    "emails": [
+      "pcoolsavka@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-olsinkov-nativity-theotokos": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 904 025 524"
+    ],
+    "emails": [
+      "pavlenko.miroslav@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-osadne-ascension": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 940 600 501"
+    ],
+    "emails": [
+      "soroka@orthodox.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-palota-nativity-theotokos": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 915 948 822"
+    ],
+    "emails": [
+      "jozefbalbercak@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-parihuzovce-nativity-theotokos": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 940 600 501"
+    ],
+    "emails": [
+      "soroka@orthodox.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-petrova-paraskeva": {
+    "parent": "sk-presov-archdeanery-bardejov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 544 881 231",
+      "+421 910 186 688"
+    ],
+    "emails": [
+      "vasileos@centrum.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-pichne-dormition": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 577 682 448",
+      "+421 904 813 597"
+    ],
+    "emails": [
+      "mariankoval@post.sk",
+      "majokoval@centrum.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-piestany-elizabeth": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 908 108 186"
+    ],
+    "emails": [
+      "piestany@cerkov.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "address": [
+      "Potočná ulica",
+      "921 01 Piešťany"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+  },
+  "sk-po-poprad-exaltation-cross": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 908 053 654"
+    ],
+    "emails": [
+      "vlado.kocvar@post.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "address": [
+      "Nábrežie Jána Pavla II.",
+      "Poprad"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+  },
+  "sk-po-potocky-protection": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 904 168 445",
+      "+421 908 384 067"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-presov-alexander-nevsky": {
+    "parent": "sk-presov-archdeanery-presov-sabinov-stara-lubovna-vranov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 513 812 823",
+      "+421 915 359 328"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "address": [
+      "Partizánska 3",
+      "080 01 Prešov"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+  },
+  "sk-po-presov-exaltation-cross": {
+    "parent": "cs-presov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "address": [
+      "Budovateľská 1",
+      "080 01 Prešov"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+  },
+  "sk-po-prievidza": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 905 827 166"
+    ],
+    "emails": [
+      "zozulak.jan@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-prislop-dormition": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 577 674 111",
+      "+421 905 702 091"
+    ],
+    "emails": [
+      "jan.gliganic@post.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-pstrina-archangel-michael": {
+    "parent": "sk-presov-archdeanery-svidnik",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 907 416 999"
+    ],
+    "emails": [
+      "rosic.m@centrum.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-rokytovce-archangel-michael": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 577 323 221",
+      "+421 911 140 118"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-roztoky-demetrius": {
+    "parent": "sk-presov-archdeanery-svidnik",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 547 424 204",
+      "+421 908 077 568"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-runina-protection": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 577 694 331",
+      "+421 907 152 180"
+    ],
+    "emails": [
+      "hrusticboris@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-ruska-volova-nativity-john-baptist": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 577 696 132",
+      "+421 905 955 930"
+    ],
+    "emails": [
+      "jan.bilorusky@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-rusky-potok-archangel-michael": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 948 042 510",
+      "+421 948 632 054"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-rusky-potok-ascension": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 948 042 510",
+      "+421 948 632 054"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-ruzomberok": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-sabinov-protection": {
+    "parent": "sk-presov-archdeanery-presov-sabinov-stara-lubovna-vranov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 908 879 835"
+    ],
+    "emails": [
+      "vasyl.kuzmyk@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "address": [
+      "Kpt. Nálepku 11",
+      "083 01 Sabinov"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+  },
+  "sk-po-sapinec-cosmas-damian": {
+    "parent": "sk-presov-archdeanery-svidnik",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 517 725 830",
+      "+421 944 417 436"
+    ],
+    "emails": [
+      "portuhalec@azet.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-sarisske-cierne-nativity-theotokos": {
+    "parent": "sk-presov-archdeanery-bardejov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 907 320 756"
+    ],
+    "emails": [
+      "danielomaska@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-sarisske-jastrabie-protection": {
+    "parent": "sk-presov-archdeanery-presov-sabinov-stara-lubovna-vranov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 915 967 299"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "address": [
+      "Šarišské Jastrabie 86",
+      "Šarišské Jastrabie"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+  },
+  "sk-po-slovinky-ascension": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 948 601 099"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-smolnik-protection": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 944 140 043"
+    ],
+    "emails": [
+      "nikolajpr@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-snina-ascension": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 577 685 290",
+      "+421 907 974 713",
+      "+421 907 588 575"
+    ],
+    "emails": [
+      "pco.snina@azet.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-snina-rastislav": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 577 685 290",
+      "+421 907 974 713",
+      "+421 907 588 575"
+    ],
+    "emails": [
+      "pco.snina@azet.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-sobos-cosmas-damian": {
+    "parent": "sk-presov-archdeanery-svidnik",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 517 725 830",
+      "+421 944 417 436"
+    ],
+    "emails": [
+      "portuhalec@azet.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-spisska-nova-ves-clement": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 692 016 674",
+      "+421 918 239 908",
+      "+421 517 724 729",
+      "+421 517 732 677"
+    ],
+    "emails": [
+      "stefan.pruzinsky@unipo.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "address": [
+      "Zimná 74",
+      "Spišská Nová Ves"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+  },
+  "sk-po-stakcin-holy-trinity": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 577 674 111",
+      "+421 905 702 091"
+    ],
+    "emails": [
+      "jan.gliganic@post.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-stara-lubovna-ascension": {
+    "parent": "sk-presov-archdeanery-presov-sabinov-stara-lubovna-vranov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 917 850 681"
+    ],
+    "emails": [
+      "jan.kuzan@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "address": [
+      "Prešovská 29",
+      "064 01 Stará Ľubovňa"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+  },
+  "sk-po-stropkov-cyril-methodius-lower": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 547 522 124",
+      "+421 908 644 670"
+    ],
+    "emails": [
+      "bobakpavol@azet.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-stropkov-deposition-robe-upper": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 547 522 124",
+      "+421 908 644 670"
+    ],
+    "emails": [
+      "bobakpavol@azet.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-sucha-ascension": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 573 811 687",
+      "+421 915 313 741"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-sukov-seven-moravian-saints": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 577 397 191"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-sumiac-ascension": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-svetlice-protection": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 904 025 524"
+    ],
+    "emails": [
+      "pavlenko.miroslav@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-svidnik-holy-trinity": {
+    "parent": "sk-presov-archdeanery-svidnik",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 547 521 097",
+      "+421 903 845 214",
+      "+421 547 521 982",
+      "+421 908 023 892"
+    ],
+    "emails": [
+      "jansovic@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-telgart-holy-spirit": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 918 338 959",
+      "+421 907 138 444"
+    ],
+    "emails": [
+      "pcotelgart@gmail.com",
+      "havercak@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-topolcany-arsenius-paisios": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "address": [
+      "Gagarinova 2490/13",
+      "Topoľčany"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/",
+    "phones": [
+      "+421 905 827 166"
+    ],
+    "emails": [
+      "zozulak.jan@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-trnava-holy-trinity": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 333 812 867",
+      "+421 908 657 194",
+      "+421 905 354 536"
+    ],
+    "emails": [
+      "mkrutsky@centrum.sk",
+      "rauschz@icc.sk"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "address": [
+      "Sladovnícka 31",
+      "Trnava"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+  },
+  "sk-po-ubla-peter-paul": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 902 031 723"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-udol-demetrius": {
+    "parent": "sk-presov-archdeanery-presov-sabinov-stara-lubovna-vranov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 915 967 299"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "address": [
+      "Údol 173",
+      "Údol"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+  },
+  "sk-po-ulic-protection": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 577 694 331",
+      "+421 907 152 180"
+    ],
+    "emails": [
+      "hrusticboris@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-ulicske-krive-nativity-theotokos": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 948 042 510",
+      "+421 948 632 054"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-vagrinec-protection": {
+    "parent": "sk-presov-archdeanery-svidnik",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 547 593 253",
+      "+421 911 999 249"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-valentovce-peter-paul": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 908 338 736"
+    ],
+    "emails": [
+      "vasileschirta7@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-vapenik-protection": {
+    "parent": "sk-presov-archdeanery-svidnik",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 944 426 519"
+    ],
+    "emails": [
+      "viliamkimak@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-varadka-protection": {
+    "parent": "sk-presov-archdeanery-bardejov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 544 799 047"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-velkrop-protection": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 908 919 839"
+    ],
+    "emails": [
+      "pcoolsavka@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-vernar-nativity-theotokos": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 907 695 427"
+    ],
+    "emails": [
+      "jozkonemcik@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-viglas-castle-archangel-michael": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 455 353 012",
+      "+421 911 885 785",
+      "+421 903 067 957"
+    ],
+    "emails": [
+      "marek.ignacik@gmail.com",
+      "pcozvbb@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-vladica-driecna-peter-paul": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 573 811 687",
+      "+421 915 313 741"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-vojtovce-dormition": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 904 168 445",
+      "+421 908 384 067"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-vranov-protection": {
+    "parent": "sk-presov-archdeanery-presov-sabinov-stara-lubovna-vranov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 915 509 830"
+    ],
+    "emails": [
+      "miro.humensky@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "address": [
+      "Bernolákova",
+      "093 01 Vranov nad Topľou"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+  },
+  "sk-po-vydran-archangel-michael": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 915 948 822"
+    ],
+    "emails": [
+      "jozefbalbercak@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-vyrava-dormition": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 904 025 524"
+    ],
+    "emails": [
+      "pavlenko.miroslav@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-vysna-jablonka-peter-paul": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 574 452 729",
+      "+421 903 126 583"
+    ],
+    "emails": [
+      "kostmgr@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-vysna-jedlova-cosmas-damian": {
+    "parent": "sk-presov-archdeanery-svidnik",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 949 164 194"
+    ],
+    "emails": [
+      "peter.bacovcin@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-vysna-olsava-elijah": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 547 521 906",
+      "+421 911 281 777"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-vysna-polianka-peter-paul": {
+    "parent": "sk-presov-archdeanery-bardejov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 544 799 047"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-vysny-mirosov-cosmas-damian": {
+    "parent": "sk-presov-archdeanery-svidnik",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 547 592 375",
+      "+421 908 664 049"
+    ],
+    "emails": [
+      "klebanalexander@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-vysny-orlik-ascension": {
+    "parent": "sk-presov-archdeanery-svidnik",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 904 932 593"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-zavadka-nativity-john-baptist": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 944 140 043"
+    ],
+    "emails": [
+      "nikolajpr@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-zboj-holy-spirit": {
+    "parent": "sk-presov-archdeanery-humenne-snina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 577 694 347",
+      "+421 910 915 640"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-zbudska-bela-ascension": {
+    "parent": "sk-presov-archdeanery-medzilaborce-stropkov",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 908 338 736"
+    ],
+    "emails": [
+      "vasileschirta7@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  },
+  "sk-po-zilina-holy-cross": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "address": [
+      "Kaplnka sv. Kríža, nemocnica",
+      "Žilina"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+  },
+  "sk-po-zvolen-castle-archangel-michael": {
+    "parent": "sk-presov-archdeanery-spis-central-western-slovakia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ],
+    "phones": [
+      "+421 455 353 012",
+      "+421 911 885 785",
+      "+421 903 067 957"
+    ],
+    "emails": [
+      "marek.ignacik@gmail.com",
+      "pcozvbb@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/"
+    ]
+  }
+}

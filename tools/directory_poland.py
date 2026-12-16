@@ -579,12 +579,12 @@ ENGLISH_NAMES = {
 EXPECTED = {
     "pl-army-ordinariate": 7,
     "pl-bialystok-gdansk": 81,
-    "pl-lodz-poznan": 13,
+    "pl-lodz-poznan": 22,
     "pl-lublin-chelm": 36,
     "pl-przemysl-gorlice": 42,
-    "pl-warsaw-bielsk": 150,
+    "pl-warsaw-bielsk": 160,
     "pl-wroclaw-szczecin": 51,
-    "poland": 13,
+    "poland": 16,
 }
 
 
@@ -649,7 +649,7 @@ def build():
                for item in payload["rows"]]
     if len(row_ids) != len(set(row_ids)):
         raise ValueError("Poland row IDs are not unique")
-    if len(ENGLISH_NAMES) != 393:
+    if len(ENGLISH_NAMES) != 415:
         raise ValueError("Poland English name registry changed")
     return payloads
 

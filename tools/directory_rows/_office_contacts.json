@@ -1108,15 +1108,28 @@
   },
   "cs-presov": {
     "emails": [
-      "tlacove@eparchiapo.sk"
+      "sekretariat@ppepoer.sk"
     ],
     "phones": [
-      "+421 51/ 381 77 16"
+      "+421 51 381 77 16",
+      "+421 51 381 28 23"
     ],
     "contact_sources": [
-      "https://www.eparchiapo.sk/sk/dokumenty/kontakty"
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/",
+      "https://www.eparchiapo.sk/sk/dokumenty/schematizmus/ustredie"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Budovateľská 1",
+      "080 01 Prešov"
+    ],
+    "address_source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/",
+    "site": "https://www.eparchiapo.sk/",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/",
+      "https://www.eparchiapo.sk/sk/dokumenty/schematizmus/ustredie"
+    ]
   },
   "cy-amathus": {
     "emails": [

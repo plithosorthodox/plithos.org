@@ -4209,3 +4209,69 @@ SEATS.update({place: place for place in (
 )})
 
 SEATS.setdefault("Pully", "Pully")
+
+# Verified Polish locality spellings.
+SEATS.update({place: place for place in (
+    "Czarna Wielka",
+    "Grabarka",
+    "Koterka",
+    "Maćkowicze",
+    "Mielnik",
+    "Siemiatycze",
+    "Słochy Annopolskie",
+    "Telatycze",
+    "Żerczyce",
+    "Żurobice",
+)})
+
+# Verified Czech locality spellings.
+SEATS.update({place: place for place in (
+    "Hradec Králové",
+    "Jablonec nad Nisou",
+    "Jaroměř",
+    "Kadaň",
+    "Lanškroun",
+    "Liberec",
+    "Litoměřice",
+    "Náchod",
+    "Roudnice nad Labem",
+    "Rumburk",
+    "Stráž pod Ralskem",
+    "Teplice",
+    "Trutnov",
+    "Ústí nad Labem",
+    "Železný Brod",
+)})
+
+# Verified Czech locality spellings.
+SEATS.update({place: place for place in (
+    "Bílina",
+    "Dašice",
+    "Hořovičky",
+    "Jindřichův Hradec",
+    "Kolín",
+    "Kralupy nad Vltavou",
+    "Krupka",
+    "Most",
+    "Příbram",
+    "Rakovník",
+    "Tábor",
+    "Těšov",
+    "České Budějovice",
+)})
+
+# Verified Slovak locality spellings.
+SEATS.update({place: place for place in (
+    "Bežovce",
+    "Košice",
+    "Zemplínska Široká",
+    "Zemplínske Hradište",
+)})
+
+# Verified Polish locality spellings.
+SEATS.update({place: place for place in (
+    "Aleksandrów Kujawski",
+    "Bielsko-Biała",
+    "Chróścin",
+    "Łódź",
+)})

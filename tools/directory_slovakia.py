@@ -258,6 +258,194 @@ ROWS = {
 }
 
 
+ROWS["cs-presov"][0:0] = [
+    {
+        'id': 'sk-presov-archdeanery-presov-sabinov-stara-lubovna-vranov',
+        'parent': 'cs-presov',
+        'name': 'Prešov, Sabinov, Stará Ľubovňa and Vranov nad Topľou Archdeanery',
+        'local': 'Arcidekanát pre okresy Prešov, Sabinov, Stará Ľubovňa a Vranov nad Topľou',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'country': 'SK',
+        'checked': '2026-12-16',
+        'sources': ['https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/'],
+        'phones': ['+421 513 812 823'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/'],
+    },
+    {
+        'id': 'sk-presov-archdeanery-bardejov',
+        'parent': 'cs-presov',
+        'name': 'Bardejov Archdeanery',
+        'local': 'Arcidekanát pre okres Bardejov',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'country': 'SK',
+        'checked': '2026-12-16',
+        'sources': ['https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/'],
+    },
+    {
+        'id': 'sk-presov-archdeanery-humenne-snina',
+        'parent': 'cs-presov',
+        'name': 'Humenné and Snina Archdeanery',
+        'local': 'Arcidekanát pre okresy Humenné a Snina',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'country': 'SK',
+        'checked': '2026-12-16',
+        'sources': ['https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/'],
+        'phones': ['+421 577 685 290', '+421 907 974 713'],
+        'emails': ['pco.snina@azet.sk'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/'],
+    },
+    {
+        'id': 'sk-presov-archdeanery-medzilaborce-stropkov',
+        'parent': 'cs-presov',
+        'name': 'Medzilaborce and Stropkov Archdeanery',
+        'local': 'Arcidekanát pre okresy Medzilaborce a Stropkov',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'country': 'SK',
+        'checked': '2026-12-16',
+        'sources': ['https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/'],
+        'phones': ['+421 904 119 714', '+421 547 522 124', '+421 908 644 670'],
+        'emails': ['zalevskyj.alexander@post.sk', 'bobakpavol@azet.sk'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/'],
+    },
+    {
+        'id': 'sk-presov-archdeanery-svidnik',
+        'parent': 'cs-presov',
+        'name': 'Svidník Archdeanery',
+        'local': 'Arcidekanát pre okres Svidník',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'country': 'SK',
+        'checked': '2026-12-16',
+        'sources': ['https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/'],
+        'phones': ['+421 903 845 214', '+421 547 521 097'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/'],
+    },
+    {
+        'id': 'sk-presov-archdeanery-spis-central-western-slovakia',
+        'parent': 'cs-presov',
+        'name': 'Spiš, Central and Western Slovakia Archdeanery',
+        'local': 'Arcidekanát pre Spiš, stredné a západné Slovensko',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'country': 'SK',
+        'checked': '2026-12-16',
+        'sources': ['https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/'],
+        'phones': ['+421 918 239 908'],
+        'emails': ['stefan.pruzinsky@unipo.sk'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/'],
+    },
+]
+
+ROWS["cs-michalovce-kosice"][0:0] = [
+    {
+        'id': 'sk-mk-archdeanery-michalovce',
+        'parent': 'cs-michalovce-kosice',
+        'country': 'SK',
+        'kind': 'diocese',
+        'rank': 'Archdeanery',
+        'name': 'Michalovce District Orthodox Archdeanery',
+        'local': 'Arcidekanát pre okres Michalovce',
+        'sources': ['https://eparchiamike.sk/directory/schema-100',
+         'https://orthodox.sk/schematizmus/pravoslavna-eparchia/'],
+        'checked': '2026-12-16',
+        'phones': ['+421 949 458 116'],
+        'emails': ['markoguba@gmail.com'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://eparchiamike.sk/directory/schema-100'],
+        'address': ['Zemplínska Široká 234', 'Zemplínska Široká'],
+        'seat': 'Zemplínska Široká',
+    },
+    {
+        'id': 'sk-mk-archdeanery-sobrance',
+        'parent': 'cs-michalovce-kosice',
+        'country': 'SK',
+        'kind': 'diocese',
+        'rank': 'Archdeanery',
+        'name': 'Sobrance District Orthodox Archdeanery',
+        'local': 'Arcidekanát pre okres Sobrance',
+        'sources': ['https://eparchiamike.sk/directory/schema-200',
+         'https://orthodox.sk/schematizmus/pravoslavna-eparchia/'],
+        'checked': '2026-12-16',
+        'phones': ['+421 911 138 273'],
+        'emails': ['milossurma@gmail.com'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://eparchiamike.sk/directory/schema-200'],
+        'address': ['Bežovce 339', '072 53 Bežovce'],
+        'seat': 'Bežovce',
+    },
+    {
+        'id': 'sk-mk-archdeanery-trebisov',
+        'parent': 'cs-michalovce-kosice',
+        'country': 'SK',
+        'kind': 'diocese',
+        'rank': 'Archdeanery',
+        'name': 'Trebišov District Orthodox Archdeanery',
+        'local': 'Arcidekanát pre okres Trebišov',
+        'sources': ['https://eparchiamike.sk/directory/schema-300',
+         'https://orthodox.sk/schematizmus/pravoslavna-eparchia/'],
+        'checked': '2026-12-16',
+        'phones': ['+421 908 981 022'],
+        'emails': ['satala@orthodox.sk'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://eparchiamike.sk/directory/schema-300'],
+        'address': ['Zemplínske Hradište 237', '076 01 Zemplínske Hradište'],
+        'seat': 'Zemplínske Hradište',
+    },
+    {
+        'id': 'sk-mk-archdeanery-kosice-roznava-velky-krtis',
+        'parent': 'cs-michalovce-kosice',
+        'country': 'SK',
+        'kind': 'diocese',
+        'rank': 'Archdeanery',
+        'name': 'Košice, Rožňava and Veľký Krtíš Districts Orthodox Archdeanery',
+        'local': 'Arcidekanát pre okresy Košice, Rožňava a Veľký Krtíš',
+        'sources': ['https://eparchiamike.sk/directory/schema-400',
+         'https://orthodox.sk/schematizmus/pravoslavna-eparchia/'],
+        'checked': '2026-12-16',
+        'phones': ['+421 908 836 836'],
+        'emails': ['miro.janocko@gmail.com'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://eparchiamike.sk/directory/schema-400'],
+    },
+]
+
+ROWS["cs-michalovce-kosice"].extend([
+    {
+        'id': 'sk-mk-kosice-western-rite-oblates',
+        'parent': 'cs-michalovce-kosice',
+        'country': 'SK',
+        'kind': 'parish',
+        'rank': 'Church Community',
+        'name': 'Western Rite Orthodox Community and Oblates of Saints Ambrose and Benedict in Košice',
+        'local': ('Spoločenstvo pravoslávnych veriacich západného (rímskeho a ambroziánskeho) obradu, '
+         'Obláti sv. Ambróza a Benedikta'),
+        'seat': 'Košice',
+        'address': ['Košice'],
+        'sources': ['https://eparchiamike.sk/directory/schema-500',
+         'https://eparchiamike.sk/blog/starobyla-liturgia-milanskej-cirkvi-v-kosickej-katedrale-nedela-29-11--213915',
+         'https://orthodox.news/weeklynews/2026-12-05-weekly-review-of-orthodox-church-news/'],
+        'checked': '2026-12-16',
+    },
+])
+
+CONTACT_REVIEW = json.loads(Path(__file__).with_name(
+    "directory_slovakia_contacts.json").read_text(encoding="utf-8"))
+_contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
+if CONTACT_REVIEW.keys() - _contact_rows.keys():
+    raise ValueError("Slovakia contact review references unknown locations")
+for _id, _update in CONTACT_REVIEW.items():
+    _contact_rows[_id].update(_update)
+
+
 ENGLISH_NAMES = {
     item["id"]: item["name"]
     for source_rows in ROWS.values()
@@ -266,8 +454,8 @@ ENGLISH_NAMES = {
 
 
 EXPECTED = {
-    "cs-presov": 153,
-    "cs-michalovce-kosice": 40,
+    "cs-presov": 159,
+    "cs-michalovce-kosice": 45,
 }
 
 
@@ -276,20 +464,23 @@ def build():
     seen = set(ROWS)
     for parent, source_rows in ROWS.items():
         rows = []
+        branch_seen = {parent}
         for source in source_rows:
             item = dict(source)
             row_id = item.get("id")
             if not row_id or row_id in seen:
                 raise ValueError("duplicate or missing id: %s" % row_id)
-            if item.get("parent") != parent:
+            if item.get("parent") not in branch_seen:
                 raise ValueError("%s hangs off an unknown branch parent" % row_id)
-            if item.get("kind") not in {"parish", "monastery"}:
+            if item.get("kind") not in {"diocese", "parish", "monastery"}:
                 raise ValueError("%s has unsupported kind" % row_id)
             if not item.get("local"):
                 raise ValueError("%s has no local name" % row_id)
             if not item.get("sources") or len(item["sources"]) > 3:
                 raise ValueError("%s has invalid sources" % row_id)
+            item["cite"] = list(item["sources"])
             seen.add(row_id)
+            branch_seen.add(row_id)
             rows.append(item)
         payloads[parent] = {
             "v": 1,
@@ -318,7 +509,8 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("Slovakia: 193 verified bodies across 2 canonical parents")
+    total = sum(len(payload["rows"]) for payload in payloads.values())
+    print(f"Slovakia: {total} verified bodies across {len(payloads)} canonical parents")
     return 0
 
 

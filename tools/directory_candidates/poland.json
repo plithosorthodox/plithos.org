@@ -3384,6 +3384,676 @@
         }
       ],
       "publication_note": "No separate chapel phones or emails copied from parent parish records. Seminary's operating site and cultural centre chapel pages are sources and host resources. Use the established nested mapping for [pl-warsaw-deanery, pl-pol-warszawa-praga-katedra-sw-marii-magdaleny, pl-pol-plock-przemienienia-panskiego, pl-pol-warszawa-wola-sw-jana-klimaka] to shard pl-warsaw-bielsk."
+    },
+    "pl-siemiatycze-deanery": {
+      "v": 1,
+      "country": "PL",
+      "region": "Siemiatycze deanery and Holy Mount Grabarka",
+      "checked": "2026-12-16",
+      "reviewed_parent_ids": [
+        "pl-pol-grodzisk-sw-mikolaja",
+        "pl-pol-mielnik-narodzenia-nmp",
+        "pl-pol-siemiatycze-sw-sw-apostolow-piotra-i-pawla",
+        "pl-pol-telatycze-sw-sw-kosmy-i-damiana",
+        "pl-pol-zerczyce-sw-dymitra-solunskiego",
+        "pl-pol-tokary-ikony-matki-bozej-wszystkich-strapionych-radosc",
+        "pl-pol-grabarka-martha-mary-monastery",
+        "pl-pol-boratyniec-ruski-sw-anny",
+        "pl-pol-drohiczyn-sw-mikolaja",
+        "pl-pol-grabarka-sw-sw-marty-i-marii",
+        "pl-pol-ciechanowiec-wniebowstapienia-panskiego",
+        "pl-pol-czarna-cerkiewna-opieki-matki-bozej",
+        "pl-pol-narojki-sw-sw-kosmy-i-damiana",
+        "pl-pol-rogawka-cudownego-zbawiciela",
+        "pl-pol-siemiatycze-zmartwychwstania-panskiego"
+      ],
+      "confirmed": [
+        {
+          "id": "pl-pol-czarna-wielka-kazan-icon-cemetery-church",
+          "parent": "pl-pol-grodzisk-sw-mikolaja",
+          "sources": [
+            "https://cerkiew.pl/polska/pielgrzymka-do-ciechanowca-i-grodziska-zorganizowana-przez-bractwo-trzech-swietych-hierarchow",
+            "https://podlasie.siemiatycze.pl/271-siematycze-cerkiew-cmentarna-pw-kazanskiej-ikony-matki-bozej-w-czarnej-wielkiej",
+            "https://zabytek.pl/pl/obiekty/zespol-cmentarza-prawosl-792213"
+          ]
+        },
+        {
+          "id": "pl-pol-mackowicze-saints-cyril-and-methodius-church",
+          "parent": "pl-pol-mielnik-narodzenia-nmp",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-narodzenia-najswietszej-marii-panny-w-mielniku",
+            "https://studiaelblaskie.pl/en/assets/Artykuly/21-Piechocka.pdf#page=9",
+            "https://grupabiwakowa.pl/cerkiew-w-mackowiczach"
+          ]
+        },
+        {
+          "id": "pl-pol-mielnik-protection-cemetery-chapel",
+          "parent": "pl-pol-mielnik-narodzenia-nmp",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-narodzenia-najswietszej-marii-panny-w-mielniku",
+            "https://www.xn--meb.pisz.pl/Kaplica_Opieki_Matki_Bo%C5%BCej_w_Mielniku",
+            "https://grupabiwakowa.pl/prawoslawna-kaplica-cmentarna-w-mielniku"
+          ]
+        },
+        {
+          "id": "pl-pol-slochy-annopolskie-mary-magdalene-and-holy-martyrs-church",
+          "parent": "pl-pol-siemiatycze-sw-sw-apostolow-piotra-i-pawla",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-swietych-apostolow-piotra-i-pawla-w-siemiatyczach",
+            "https://cerkiewsiemiatycze.pl/",
+            "https://podlasie.siemiatycze.pl/163-siematycze-cerkiew-pw-swietej-marii-magdaleny-w-slochach-annopolskich"
+          ]
+        },
+        {
+          "id": "pl-pol-siemiatycze-saint-gabriel-chapel",
+          "parent": "pl-pol-siemiatycze-sw-sw-apostolow-piotra-i-pawla",
+          "sources": [
+            "https://cerkiewsiemiatycze.pl/",
+            "https://cerkiewsiemiatycze.pl/kontakt/",
+            "https://cerkiewsiemiatycze.pl/historia-parafii/"
+          ]
+        },
+        {
+          "id": "pl-pol-telatycze-beheading-of-saint-john-cemetery-church",
+          "parent": "pl-pol-telatycze-sw-sw-kosmy-i-damiana",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-swietych-kosmy-i-damiana-w-telatyczach",
+            "https://edziennik.bialystok.uw.gov.pl/WDU_B/2024/5958/oryginal/akt.pdf#page=40",
+            "https://www.xn--meb.pisz.pl/Cerkiew_%C5%9Aci%C4%99cia_G%C5%82owy_%C5%9Bw._Jana_Chrzciciela_w_Telatyczach"
+          ]
+        },
+        {
+          "id": "pl-pol-zurobice-archangel-michael-church",
+          "parent": "pl-pol-zerczyce-sw-dymitra-solunskiego",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-sw-dymitra-solunskiegow-zerczycach",
+            "https://podlasie.siemiatycze.pl/341-siematycze-cerkiew-pw-sw-michala-w-zurobicach",
+            "https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/6402/1/BB_9_2017_J_Matus_Cudowne_ikony_Matki_Bozej_w_parafii_Puchly_i_Nerczyce.pdf#page=7"
+          ]
+        },
+        {
+          "id": "pl-pol-zerczyce-faith-hope-love-sophia-cemetery-chapel",
+          "parent": "pl-pol-zerczyce-sw-dymitra-solunskiego",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-sw-dymitra-solunskiegow-zerczycach",
+            "https://www.tygieldolinybugu.pl/wp-content/uploads/2024/11/przewodnik_turystyczny_obszaru_SLGD_TDB_projekt_RAT_2020.pdf#page=60",
+            "https://mapcarta.com/pl/W309769734"
+          ]
+        },
+        {
+          "id": "pl-pol-koterka-joy-of-all-who-sorrow-church",
+          "parent": "pl-pol-tokary-ikony-matki-bozej-wszystkich-strapionych-radosc",
+          "sources": [
+            "https://orthodoxia.pl/cerkiew-ikony-matki-bozej-wszystkich-strapionych-radosc-w-tokarach/",
+            "https://www.naturalnienadbugiem.pl/warto-zobaczyc/cerkiew-w-koterce.html",
+            "https://www.xn--meb.pisz.pl/Parafia_Ikony_Matki_Bo%C5%BCej_%E2%80%9EWszystkich_Strapionych_Rado%C5%9B%C4%87%E2%80%9D_w_Tokarach"
+          ]
+        },
+        {
+          "id": "pl-pol-grabarka-transfiguration-church",
+          "parent": "pl-pol-grabarka-martha-mary-monastery",
+          "sources": [
+            "https://cerkiew.pl/parafie/monaster-swietych-marty-i-marii-na-swietej-gorze-grabarce",
+            "https://podlasie.siemiatycze.pl/351-siemiatycze-klasztor-na-sw-gorze-grabarce",
+            "https://strazgraniczna.pl/pl/aktualnosci/16106%2CXXXI-Pielgrzymka-Sluzb-Mundurowych-na-Swieta-Gore-Grabarke.html"
+          ]
+        },
+        {
+          "id": "pl-pol-grabarka-joy-of-all-who-sorrow-winter-church",
+          "parent": "pl-pol-grabarka-martha-mary-monastery",
+          "sources": [
+            "https://cerkiew.pl/parafie/monaster-swietych-marty-i-marii-na-swietej-gorze-grabarce",
+            "https://edziennik.bialystok.uw.gov.pl/WDU_B/2024/5958/oryginal/akt.pdf#page=37",
+            "https://podroze-rodzinne.pl/grabarka.html"
+          ]
+        },
+        {
+          "id": "pl-pol-grabarka-dormition-refectory-chapel",
+          "parent": "pl-pol-grabarka-martha-mary-monastery",
+          "sources": [
+            "https://cerkiew.pl/parafie/monaster-swietych-marty-i-marii-na-swietej-gorze-grabarce",
+            "https://edziennik.bialystok.uw.gov.pl/WDU_B/2024/5958/oryginal/akt.pdf#page=37",
+            "https://podroze-rodzinne.pl/grabarka.html"
+          ]
+        }
+      ],
+      "contacts": {
+        "pl-pol-boratyniec-ruski-sw-anny": {
+          "site": "https://boratyniec.pl/",
+          "address": [
+            "Boratyniec Ruski 66",
+            "17-300 Siemiatycze"
+          ],
+          "phones": [
+            "+48 85 655 05 00",
+            "+48 601 662 997"
+          ],
+          "emails": [
+            "proboszcz@boratyniec.pl",
+            "otiecandrej@gmail.com"
+          ],
+          "sources": [
+            "https://boratyniec.pl/kontakt/",
+            "https://cerkiew.pl/ogloszenia/przybycie-relikwii-sw-anny-do-boratynca-ruskiego",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "checked": "2026-12-16",
+          "contact_sources": [
+            "https://boratyniec.pl/kontakt/",
+            "https://cerkiew.pl/ogloszenia/przybycie-relikwii-sw-anny-do-boratynca-ruskiego",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "contact_checked": "2026-12-16"
+        },
+        "pl-pol-siemiatycze-sw-sw-apostolow-piotra-i-pawla": {
+          "site": "https://cerkiewsiemiatycze.pl/",
+          "phones": [
+            "+48 85 655 25 70",
+            "+48 508 345 764"
+          ],
+          "emails": [
+            "kspawel@op.pl"
+          ],
+          "sources": [
+            "https://cerkiewsiemiatycze.pl/",
+            "https://cerkiew.pl/parafie/parafia-swietych-apostolow-piotra-i-pawla-w-siemiatyczach",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "checked": "2026-12-16",
+          "contact_sources": [
+            "https://cerkiewsiemiatycze.pl/kontakt/",
+            "https://cerkiew.pl/parafie/parafia-swietych-apostolow-piotra-i-pawla-w-siemiatyczach",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "contact_checked": "2026-12-16"
+        },
+        "pl-pol-tokary-ikony-matki-bozej-wszystkich-strapionych-radosc": {
+          "phones": [
+            "+48 85 657 73 31",
+            "+48 500 651 148"
+          ],
+          "contact_sources": [
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://www.naturalnienadbugiem.pl/warto-zobaczyc/cerkiew-w-koterce.html",
+            "https://orthodoxia.pl/cerkiew-ikony-matki-bozej-wszystkich-strapionych-radosc-w-tokarach/"
+          ],
+          "contact_checked": "2026-12-16"
+        },
+        "pl-pol-grabarka-sw-sw-marty-i-marii": {
+          "address": [
+            "Grabarka Klasztor 1",
+            "17-330 Nurzec-Stacja"
+          ],
+          "sources": [
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://cerkiew.pl/parafie/monaster-swietych-marty-i-marii-na-swietej-gorze-grabarce",
+            "https://podlasie.siemiatycze.pl/351-siemiatycze-klasztor-na-sw-gorze-grabarce"
+          ],
+          "checked": "2026-12-16"
+        },
+        "pl-pol-grabarka-martha-mary-monastery": {
+          "phones": [
+            "+48 85 655 00 10"
+          ],
+          "emails": [
+            "grabarka@pdt.pl"
+          ],
+          "contact_sources": [
+            "https://podlasie.siemiatycze.pl/351-siemiatycze-klasztor-na-sw-gorze-grabarce",
+            "https://podlaskie.travel/page/uploads/2021/01/Podlaskie.-Prawoslawna-turystyka-pielgrzymkowa.pdf#page=4",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "contact_checked": "2026-12-16"
+        },
+        "pl-pol-drohiczyn-sw-mikolaja": {
+          "address": [
+            "Plac Tadeusza Kościuszki",
+            "17-312 Drohiczyn"
+          ],
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-sw-mikolaja-w-drohiczynie",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "checked": "2026-12-16"
+        }
+      },
+      "notes": [
+        "The Tokary parish office and the Koterka forest church are separate locations. The verified public mobile belongs to the parish.",
+        "The two enclosed Grabarka worship buildings are monastic churches; this research does not establish public visiting hours or access.",
+        "The first-party Boratyniec parish contact emails supersede an older national roster email with a different address.",
+        "Drohiczyn parish services take place at Plac Tadeusza Kościuszki. The postal office is a different address.",
+        "The main Telatycze parish church is listed by the ecclesiastical directory at Anusin 8a. The added child stands at the Telatycze cemetery on the Werpol side."
+      ],
+      "hold": [
+        {
+          "candidate": "Mielnik Castle Hill Saint Alexander Nevsky chapel",
+          "reason": "Historic mention did not establish a separate surviving current worship site."
+        },
+        {
+          "candidate": "Siemiatycze Prophet Elijah church",
+          "reason": "The canonical parish lists the Resurrection church as the place of worship. Independent evidence of another separate venue was not established."
+        },
+        {
+          "candidate": "Grabarka legacy website and additional contacts",
+          "reason": "Both legacy web URL forms failed. An additional phone was labelled for the shop and a different general email was not corroborated."
+        },
+        {
+          "candidate": "Ciechanowiec alternate parish phone",
+          "reason": "The municipality page ties the line to a Siemiatycze office and no independent current confirmation was found."
+        }
+      ],
+      "deanery": {
+        "id": "pl-siemiatycze-deanery",
+        "membership": [
+          "pl-pol-boratyniec-ruski-sw-anny",
+          "pl-pol-ciechanowiec-wniebowstapienia-panskiego",
+          "pl-pol-czarna-cerkiewna-opieki-matki-bozej",
+          "pl-pol-drohiczyn-sw-mikolaja",
+          "pl-pol-grabarka-sw-sw-marty-i-marii",
+          "pl-pol-grodzisk-sw-mikolaja",
+          "pl-pol-mielnik-narodzenia-nmp",
+          "pl-pol-narojki-sw-sw-kosmy-i-damiana",
+          "pl-pol-rogawka-cudownego-zbawiciela",
+          "pl-pol-siemiatycze-sw-sw-apostolow-piotra-i-pawla",
+          "pl-pol-siemiatycze-zmartwychwstania-panskiego",
+          "pl-pol-telatycze-sw-sw-kosmy-i-damiana",
+          "pl-pol-tokary-ikony-matki-bozej-wszystkich-strapionych-radosc",
+          "pl-pol-zerczyce-sw-dymitra-solunskiego"
+        ],
+        "sources": [
+          "https://ukraina.cerkiew.pl/pl/parafie-2/",
+          "https://cerkiew.pl/parafie/diecezja-warszawsko-bielska"
+        ]
+      }
+    },
+    "pl-lodz-poznan-diocese": {
+      "v": 1,
+      "country": "PL",
+      "checked": "2026-12-16",
+      "region": "Łódź-Poznań diocese and Ciechocinek military parish postal correction",
+      "diocesan_roster": "https://diecezjalp.cerkiew.pl/historia",
+      "confirmed": [
+        {
+          "id": "pl-lodz-deanery",
+          "parent": "pl-lodz-poznan",
+          "sources": [
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-lodzki",
+            "https://diecezjalp.cerkiew.pl/historia"
+          ]
+        },
+        {
+          "id": "pl-krakow-deanery",
+          "parent": "pl-lodz-poznan",
+          "sources": [
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-krakowski",
+            "https://diecezjalp.cerkiew.pl/historia"
+          ]
+        },
+        {
+          "id": "pl-kujawsko-pomorski-deanery",
+          "parent": "pl-lodz-poznan",
+          "sources": [
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-kujawsko-pomorski",
+            "https://diecezjalp.cerkiew.pl/historia"
+          ]
+        },
+        {
+          "id": "pl-pol-bielsko-biala-holy-trinity-parish",
+          "parent": "pl-krakow-deanery",
+          "sources": [
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-krakowski/bielsko-biala",
+            "https://bielskobiala.cerkiew.pl/kontakt",
+            "https://bielskobiala.cerkiew.pl/nabozenstwa"
+          ]
+        },
+        {
+          "id": "pl-pol-lodz-saint-olga-church",
+          "parent": "pl-pol-lodz-sw-aleksandra-newskiego",
+          "sources": [
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-lodzki/lodz",
+            "https://nid.pl/wp-content/uploads/2026/06/LDZ-rej_21.05.2026.pdf#page=38",
+            "https://uml.lodz.pl/files/public/uploads/Sciezka_Kulturowa4Wyznan_ULOTKA.pdf#page=1"
+          ]
+        },
+        {
+          "id": "pl-pol-lodz-dormition-doly-cemetery-church",
+          "parent": "pl-pol-lodz-sw-aleksandra-newskiego",
+          "sources": [
+            "https://cerkiew.com.pl/index.php?Itemid=277&catid=24&id=96&lang=pl&option=com_content&view=article",
+            "https://zabytek.pl/pl/obiekty/lodz-cerkiew-cmentarna-pw-zasniecia-najswietszej-marii-panny",
+            "https://nid.pl/wp-content/uploads/2026/06/LDZ-rej_21.05.2026.pdf#page=38"
+          ]
+        },
+        {
+          "id": "pl-pol-lodz-resurrection-old-cemetery-chapel",
+          "parent": "pl-pol-lodz-sw-aleksandra-newskiego",
+          "sources": [
+            "https://cerkiew.com.pl/index.php?Itemid=277&catid=24&id=96&lang=pl&option=com_content&view=article",
+            "https://zabytek.pl/pl/obiekty/lodz-cmentarz-prawoslawny",
+            "https://pogrzeby.skrzydlewska.pl/2025/05/02/pogrzeb-w-obrzadku-prawoslawnym/"
+          ]
+        },
+        {
+          "id": "pl-pol-chroscin-saint-george-victorious-church",
+          "parent": "pl-pol-czestochowa-czestochowskiej-ikony-matki-bozej",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-czestochowskiej-ikony-matki-bozej-w-czestochowie",
+            "https://zabytek.pl/pl/obiekty/chroscin-kaplica-prawoslawna-%28mauzoleum%29",
+            "https://boleslawiec.net.pl/atrakcje/1124/cerkiewny"
+          ]
+        },
+        {
+          "id": "pl-pol-aleksandrow-kujawski-saint-alexander-nevsky-chapel",
+          "parent": "pl-pol-torun-sw-mikolaja",
+          "sources": [
+            "https://diecezjalp.cerkiew.pl/historia",
+            "https://cerkiew.pl/parafie/parafia-sw-mikolaja-w-toruniu",
+            "https://www.aleksandrowkujawski.pl/asp/pliki/pobierz/projekt__perspektywa_rozwoju_oswiaty_w_miescie_aleksandrow_kujawski.pdf#page=5"
+          ]
+        }
+      ],
+      "updates": {
+        "pl-pol-lodz-sw-aleksandra-newskiego": {
+          "parent": "pl-lodz-deanery",
+          "sources": [
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-lodzki/lodz",
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-lodzki",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "checked": "2026-12-16",
+          "phones": [
+            "+48 42 630 87 32",
+            "+48 42 633 41 69"
+          ],
+          "contact_sources": [
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-lodzki/lodz",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://lodz.travel/turystyka/co-zobaczyc/wielokulturowa-lodz/cerkiew-sw-aleksandra-newskiego/"
+          ],
+          "contact_checked": "2026-12-16",
+          "emails": [
+            "parafiaprawoslawnalodz@wp.pl",
+            "lodz@lodz-orthodox.pl"
+          ]
+        },
+        "pl-pol-kalisz-sw-sw-apostolow-piotra-i-pawla": {
+          "parent": "pl-lodz-deanery",
+          "sources": [
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-lodzki/kalisz",
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-lodzki",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "checked": "2026-12-16"
+        },
+        "pl-pol-piotrkow-trybunalski-wszystkich-swietych": {
+          "parent": "pl-lodz-deanery",
+          "sources": [
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-lodzki/piotrkow-trybunalski",
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-lodzki",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "checked": "2026-12-16",
+          "site": "https://piotrkow.cerkiew.pl/",
+          "emails": [
+            "info@cerkiew-piotrkow.pl"
+          ],
+          "phones": [
+            "+48 517 363 772",
+            "+48 44 645 94 74"
+          ],
+          "contact_sources": [
+            "https://piotrkow.cerkiew.pl/",
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-lodzki/piotrkow-trybunalski",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "contact_checked": "2026-12-16"
+        },
+        "pl-pol-poznan-sw-mikolaja": {
+          "parent": "pl-lodz-deanery",
+          "sources": [
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-lodzki/poznan",
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-lodzki",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "checked": "2026-12-16",
+          "phones": [
+            "+48 790 690 332",
+            "+48 61 823 60 87"
+          ],
+          "contact_sources": [
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-lodzki/poznan",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "contact_checked": "2026-12-16"
+        },
+        "pl-pol-krakow-zasniecia-nmp": {
+          "parent": "pl-krakow-deanery",
+          "sources": [
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-krakowski/krakow",
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-krakowski",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "checked": "2026-12-16",
+          "site": "https://krakow-cerkiew.pl/",
+          "emails": [
+            "krakowcerkiew@gmail.com"
+          ],
+          "phones": [
+            "+48 690 205 593",
+            "+48 12 422 72 77"
+          ],
+          "contact_sources": [
+            "https://krakow-cerkiew.pl/kontakt/",
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-krakowski/krakow"
+          ],
+          "contact_checked": "2026-12-16"
+        },
+        "pl-pol-sosnowiec-sw-sw-mecz-wiery-nadziei-luby-i-matki-ich-zofii": {
+          "parent": "pl-krakow-deanery",
+          "sources": [
+            "https://sosnowiec.cerkiew.pl/kontakt",
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-krakowski/sosnowiec",
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-krakowski"
+          ],
+          "checked": "2026-12-16",
+          "site": "https://sosnowiec.cerkiew.pl/"
+        },
+        "pl-pol-czestochowa-czestochowskiej-ikony-matki-bozej": {
+          "parent": "pl-krakow-deanery",
+          "sources": [
+            "https://czestochowa.cerkiew.pl/kontakt",
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-krakowski/czestochowa",
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-krakowski"
+          ],
+          "checked": "2026-12-16",
+          "site": "https://czestochowa.cerkiew.pl/",
+          "address": [
+            "ul. Śląska 21",
+            "42-217 Częstochowa"
+          ],
+          "phones": [
+            "+48 790 698 544",
+            "+48 34 361 54 62"
+          ],
+          "contact_sources": [
+            "https://czestochowa.cerkiew.pl/kontakt",
+            "https://cerkiew.pl/parafie/parafia-czestochowskiej-ikony-matki-bozej-w-czestochowie",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "contact_checked": "2026-12-16"
+        },
+        "pl-pol-radom-sw-mikolaja": {
+          "parent": "pl-krakow-deanery",
+          "sources": [
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-krakowski/radom",
+            "https://cerkiew.pl/parafie/parafia-sw-mikolaja-w-radomiu",
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-krakowski"
+          ],
+          "checked": "2026-12-16",
+          "site": "https://radom.cerkiew.pl/",
+          "address": [
+            "ul. Warszawska 15",
+            "26-605 Radom"
+          ],
+          "emails": [
+            "parafia@radom.cerkiew.pl"
+          ],
+          "contact_sources": [
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-krakowski/radom",
+            "https://cerkiew.pl/parafie/parafia-sw-mikolaja-w-radomiu",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "contact_checked": "2026-12-16"
+        },
+        "pl-pol-kielce-sw-mikolaja": {
+          "parent": "pl-krakow-deanery",
+          "sources": [
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-krakowski/kielce",
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-krakowski",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "checked": "2026-12-16",
+          "phones": [
+            "+48 41 366 43 83",
+            "+48 609 717 516"
+          ],
+          "contact_sources": [
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-krakowski/kielce",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "contact_checked": "2026-12-16"
+        },
+        "pl-pol-bydgoszcz-sw-mikolaja": {
+          "parent": "pl-kujawsko-pomorski-deanery",
+          "sources": [
+            "https://sites.google.com/site/bydgoszczcerkiewpl/kontakt",
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-kujawsko-pomorski/bydgoszcz",
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-kujawsko-pomorski"
+          ],
+          "checked": "2026-12-16",
+          "site": "https://sites.google.com/site/bydgoszczcerkiewpl/",
+          "phones": [
+            "+48 505 454 664",
+            "+48 881 683 720"
+          ],
+          "contact_sources": [
+            "https://sites.google.com/site/bydgoszczcerkiewpl/kontakt",
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-kujawsko-pomorski/bydgoszcz",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "contact_checked": "2026-12-16"
+        },
+        "pl-pol-torun-sw-mikolaja": {
+          "parent": "pl-kujawsko-pomorski-deanery",
+          "sources": [
+            "https://www.cerkiewtorun.pl/",
+            "https://cerkiew.pl/parafie/parafia-sw-mikolaja-w-toruniu",
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-kujawsko-pomorski"
+          ],
+          "checked": "2026-12-16",
+          "site": "https://www.cerkiewtorun.pl/",
+          "emails": [
+            "kshajduczenia@tlen.pl"
+          ],
+          "phones": [
+            "+48 606 910 655",
+            "+48 56 661 01 55",
+            "+48 56 661 01 66"
+          ],
+          "contact_sources": [
+            "https://www.cerkiewtorun.pl/",
+            "https://cerkiew.pl/parafie/parafia-sw-mikolaja-w-toruniu",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "contact_checked": "2026-12-16"
+        },
+        "pl-pol-grudziadz-kazanskiej-ikony-bogarodzicy": {
+          "parent": "pl-kujawsko-pomorski-deanery",
+          "sources": [
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-kujawsko-pomorski/grudziadz",
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-kujawsko-pomorski",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "checked": "2026-12-16",
+          "phones": [
+            "+48 505 454 664",
+            "+48 735 403 362"
+          ],
+          "contact_sources": [
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-kujawsko-pomorski/grudziadz",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "contact_checked": "2026-12-16"
+        },
+        "pl-pol-wloclawek-sw-mikolaja": {
+          "parent": "pl-kujawsko-pomorski-deanery",
+          "sources": [
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-kujawsko-pomorski/wloclawek",
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-kujawsko-pomorski",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "checked": "2026-12-16"
+        },
+        "pl-pol-ciechocinek-sw-michala-archaniola": {
+          "address": [
+            "ul. Wojska Polskiego 3",
+            "87-720 Ciechocinek"
+          ],
+          "sources": [
+            "https://kujawsko-pomorskie.travel/wydarzenia/zwiedzanie-zabytkowej-cerkwi-prawoslawnej/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://www.22wszur.pl/kontakt"
+          ],
+          "checked": "2026-12-16"
+        }
+      },
+      "hold": [
+        {
+          "candidate": "Kraków Saints Cyril and Methodius church",
+          "reason": "The parish confirms a 2026 building project and fundraising. No opened worship site was confirmed.",
+          "sources": [
+            "https://krakow-cerkiew.pl/wp-content/uploads/2026/01/Zbiorka-na-budowe-Cerkwii-Pw.-Sw.-Cyryla-i-Metodego.pdf#page=1"
+          ]
+        },
+        {
+          "candidate": "Sosnowiec House of Saint Nicholas",
+          "reason": "This is a social and outreach project. A separate worship schedule was not confirmed.",
+          "sources": [
+            "https://sosnowiec.cerkiew.pl/dom-sw-mikolaja-cudotworcy"
+          ]
+        },
+        {
+          "candidate": "Łódź and Poznań website leads",
+          "reason": "Lodz-orthodox.pl did not answer, cerkiewlodz.pl is a sale listing and cerkiewpoznan.pl returns 403.",
+          "sources": [
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-lodzki/lodz",
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-lodzki/poznan"
+          ]
+        },
+        {
+          "candidate": "Historic Kalisz cemetery venues",
+          "reason": "The history records past services. No distinct present place of worship was confirmed.",
+          "sources": [
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-lodzki/kalisz"
+          ]
+        },
+        {
+          "candidate": "Wieruszów chapel lead",
+          "reason": "The current parish and diocesan rosters do not corroborate a chapel there in present use. The verified rural church is at separate Chróścin-Zamek.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-czestochowskiej-ikony-matki-bozej-w-czestochowie",
+            "https://diecezjalp.cerkiew.pl/dekanaty-i-parafie/dekanat-lodzki/piotrkow-trybunalski"
+          ]
+        }
+      ],
+      "notes": [
+        "The three diocesan deaneries belong above the 14 parish entries. There is no separate published deanery mailing address.",
+        "The independent Bielsko-Biała parish worships at Jeżynowa and Rysia. Jana III Sobieskiego 10 A is the office and historical venue.",
+        "First-party parish contact information supersedes the erroneous gmail.pl record for Kraków and older email for Piotrków.",
+        "Chróścin is a restored filial church listed by its parish. No regular service hours are asserted.",
+        "Saint Alexius is the former dedication of the Łódź Old Cemetery Resurrection Chapel.",
+        "Ciechocinek church is at Wojska Polskiego 3. The Ministry of Defence gives the correct shared postal code 87-720 at the hospital at no. 5."
+      ]
     }
   }
 }

@@ -519,6 +519,93 @@
           ]
         }
       ]
+    },
+    "cz-north-east-bohemia": {
+      "v": 1,
+      "country": "CZ",
+      "checked": "2026-12-16",
+      "scope": "Northern and northeastern Bohemia, Liberec to Hradec Králové and Trutnov",
+      "verified": {
+        "liberec": "The direct HTTPS parish site has a certificate hostname mismatch. The exact public HTTP contact route was tested successfully and shows the published contact corroborated by the recent parish directory listing and city tourist page.",
+        "jablonec": "Published contacts are in parish first-party footer and ecumenical cooperative member list. The present church is on U Kaple and used in current 2026 events, not the Studentská registered parish office.",
+        "rumburk": "Parish and own deanery visitor details agree on St John the Baptist on Strážný vrch. Active Czech registry names the same priest. Institutional mailbox from parish footer.",
+        "straz": "Historic deanery list maps this existing, now separately registered body to the Saint Panteleimon church at Zámecký vrch. Municipality reports the 99-year lease, with recent 2024 regional civic account still confirming use. No primary contacts identified. Do not infer a current Česká Lípa parent, as that entity appears erased on civil registry.",
+        "zelezny_brod": "First-party December 2026 schedule verifies that the parish is still worshipping. Live direct contact page tested in terminal and provides role contact and worship address, distinct from legal Štefánikova 34.",
+        "litomerice": "Use current registered parish administrator role in first-party contact page and use the domain priest mailbox. Municipal December 2025 works planning document and parish agree on exact building.",
+        "roudnice": "Litoměřice parish page explicitly labels the Roudnice priest and confirms his public role contact. Same priest is listed in current legal registry. Regional heritage and city plan plus map establish the Riegrova chapel, distinct from civil address in Hoštka.",
+        "usti": "Current parish contact and November 2026 liturgy identify Saint Nicholas as active venue, with the dedication of its Orthodox community confirmed by current parish. The older parish contact page gives the exact worship address in Všebořice and current site still maps the same church. The separate Resslova address is administrative.",
+        "teplice": "Official city lease explicitly designates the Czech Church as the tenant of Exaltation of Holy Cross Church in the castle square. Current legal address adds a number belonging to the adjoining museum building, so omit that number for the church. The separate Kyiv Patriarchate contact represents a different body with no current recognized canonical link established by this search.",
+        "kadan": "2026 church visitor listing confirms the 2024 event document location by venue name and matching building location. The event listing links a Roman Catholic event organizer and previous Orthodox domain is inaccessible. Neither is the church website.",
+        "hradec_kralove": "Current parish schedules were updated 15 December 2026 and give the Tomkova domestic chapel as regular worship, not old church location or third-party Na Střezině address. The public email image on the current Czech site is labeled for website errors. Stick to the named priest mobile.",
+        "lanskroun": "The parish's own worship calendar still publishes 2026 services. Hradec parish's updated 15 December 2026 directory addendum explicitly lists the exact independent Lanškroun worship address and its valid role contacts.",
+        "trutnov": "Parish first-party December 2026 schedule shows liturgy recurring at three exact locations. Established Trutnov body hosts the two branches. Main contact there supplies variant institutional emails on home vs contact (pravoslavitu vs pravoslaitu). The correctly spelled variant appears in the more recent December schedule and is selected. No separate aliases or claims based on historic eparchy boundaries."
+      },
+      "held": [
+        {
+          "candidate": "Frýdlant Orthodox Church of Saint Mary Magdalene",
+          "reason": "The Rumburk Church's deanery archive and former Catholic owner confirm the Frýdlant-Větrov church, while current public worship schedule, exact street and current primary role contacts remain unresolved.",
+          "sources": [
+            "https://pravoslavirumburk.webnode.cz/liberecky-okruzni-protopresbyterat/",
+            "https://www-cns.mkcr.cz/cns_internet/CNS/Vypis_uplny_cpo.aspx?id_subj=1205&str_zpet=Detail_cpo.aspx",
+            "https://www.dltm.cz/file/17156/zdislava-2011-07.pdf#page=5"
+          ]
+        },
+        {
+          "candidate": "Česká Lípa, Děčín and Kuřivody",
+          "reason": "Old deanery records distinguish Frýdlant, Česká Lípa, Děčín and Kuřivody. Registry marks Česká Lípa and Děčín erased and no confirmed current exact worship source for Kuřivody found.",
+          "sources": [
+            "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx",
+            "https://pravoslavirumburk.webnode.cz/liberecky-okruzni-protopresbyterat/"
+          ]
+        }
+      ]
+    },
+    "cz-prague-south-central": {
+      "v": 1,
+      "country": "CZ",
+      "checked": "2026-12-16",
+      "scope": "Other verified Prague eparchy records in southern and central Czechia, with two omitted monasteries",
+      "notes": {
+        "bilina": "Only direct church site and role contacts verified. Parish site does not state exact visitor location in accessible contact view.",
+        "tabor": "Current 2026 civil clergy identity and official city tourism's visitor role and address agree. Older municipal social directory gives former clergy email, which was omitted. City states regular worship. Former .cz website unavailable.",
+        "ceske_budejovice": "The archbishop's August 2025 visit confirms the Dormition dedication. The latest Registry and 2026 visit reporting converge on the Mladé site. Historic All Saints chapel on Husova and branches Kaplice and Strakonice may be separate but no current recurring evidence was available. Greek Catholic exarchate worship is distinct.",
+        "pardubice": "Current parish website uniquely names Prague-linked local Orthodox worship of Saint Luke in Dašice at the same contact as the independent identifiable register listing, which uses identical Czech parish entity ID 73632082 to the Ministry's Pardubice entry. Its regular physical worship site is in Dašice, not the legal domicile in Pardubice.",
+        "kralupy": "Primary parish's municipal announcement documents original dedication, exact location and recurring worship. Contemporary local funeral office independently continues to list the Orthodox church as available worship venue. No verified clergy or parish contact.",
+        "pribram": "Official city tourist page confirms use by local Orthodox parish and sites church at Prokopská street. Site of the St Procopius parish differs from the nearby Roman Catholic Saint Adalbert Church and the Hussite congregation. No valid canonical site or role contact.",
+        "rakovnik": "Current Roman Catholic host explicitly says the Church and hermitage are lent to the Orthodox Church. Active civil record puts parish at the same church parcel address.",
+        "kolin": "October 2026 government contract by parish to restore named Saint John church plus Orthodox Church reporting and historical ecclesiastical publisher secure same worship premises. No current role contact from primary publication found.",
+        "krupka": "The civil parish and named Orthodox Saint Wenceslas church share the identical full address. Current local directory reports services. Do not import the old Teplice civic center address or separate Catholic pilgrimage site.",
+        "jindrichuv_hradec": "National Heritage Institute and old official Czech Orthodox roster establish church on Jarošovská. Active registered Orthodox parish and contemporary directory both name this current venue. Roman Catholic inventory lists the building but lists separate Catholic routines, and directory contact is unverified.",
+        "most": "Old canonical Church directory, Orthodox publication and current local listing agree on the long-established worship space within Žižkova 1116/13. The later wooden Ascension and Saint Valentine church collapsed and cannot be used as the current venue.",
+        "horovicky": "Two archbishop liturgies were independently recorded in 2025 and a Georgian delegation visited 30 June 2026 at the named monastery per Prague eparchy news as relayed by Orthodox press. Latest civil registry validates current monastery address and canonical Czech Church. This is distinct from a former dissolved Hořovičky parish body of a different legal identity.",
+        "tesov": "This supersedes the earlier hold in the project candidate notes. Monastery director's 2025 First-party Paschal epistle gives monastery exact address, same as 2026 current civil record. Orthodox Church portal names the canonical monastery, and institution's self-listed fundraising profile identifies public monastery phone and mailbox. No direct standalone monastery website tested working."
+      },
+      "held": [
+        {
+          "candidate": "New parish of Saint James, Zápy",
+          "reason": "Archbishop November 2025 visit named a newly created parish at this church. Public Roman Catholic archdiocesan listing confirms the venue, but no current recurrent Orthodox service source or use agreement was found. Do not infer a parent under Brandýs solely by proximity.",
+          "sources": [
+            "https://www.hlas-pravoslavi.cz/index.php/2025/12/25/z-programu-bohosluzeb-a-dalsich-aktivit-arcibiskupa-michala-v-listopadu-2025/",
+            "https://katalog.apha.cz/web/chramy/750"
+          ]
+        },
+        {
+          "candidate": "Saint Rostislav Monastery, Chabařovice",
+          "reason": "Older government and academic material named the monastery at Husovo náměstí 191. Current Catholic listing has used same address, original domain unreachable and no confirmed current Orthodox services or role contacts.",
+          "sources": [
+            "https://www.mk.gov.cz/doc/cms_library/adres___c_rkv__a_n_bo_ensk_ch_spol-_-_interneten_final-2431.pdf#page=94",
+            "https://www.monastyr-chabarovice.cz/"
+          ]
+        },
+        {
+          "candidate": "Saint Procopius Monastery, Most",
+          "reason": "Old government source and mixed contemporary listings name it, but current Orthodox institutional activity and exact public visitor address are inconclusive.",
+          "sources": [
+            "https://www.mk.gov.cz/doc/cms_library/adres___c_rkv__a_n_bo_ensk_ch_spol-_-_interneten_final-2431.pdf#page=94",
+            "https://www.info-most.cz/katalog/instituce-a-organizace/nabozenstvi-a-cirkve/obec-370-most-strana-1.html"
+          ]
+        }
+      ]
     }
   }
 }

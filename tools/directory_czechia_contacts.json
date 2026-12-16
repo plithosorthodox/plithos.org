@@ -1022,6 +1022,29 @@
     "checked": "2026-12-16",
     "contact_checked": "2026-12-16"
   },
+  "cz-cs-prague-bilina": {
+    "name": "Orthodox Parish Community in Bílina",
+    "local": "Pravoslavná církevní obec v Bílině",
+    "seat": "Bílina",
+    "locality": "Bílina",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx",
+      "https://pravoslavni-obec-bilina.webnode.cz/kontakt/",
+      "https://www.pravoslavi.cz/"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://pravoslavni-obec-bilina.webnode.cz/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://pravoslavni-obec-bilina.webnode.cz/kontakt/"
+    ],
+    "phones": [
+      "+420 725 878 128"
+    ],
+    "emails": [
+      "pravoslavniobecbilina@gmail.com"
+    ]
+  },
   "cz-cs-prague-brandys-stara-boleslav": {
     "name": "Orthodox Parish of Saint Wenceslas in Brandýs nad Labem-Stará Boleslav",
     "local": "Pravoslavná církevní obec v Brandýse nad Labem-Staré Boleslavi",
@@ -1049,6 +1072,23 @@
     ],
     "checked": "2026-12-16",
     "contact_checked": "2026-12-16"
+  },
+  "cz-cs-prague-ceske-budejovice": {
+    "name": "Orthodox Parish of the Dormition of the Most Holy Theotokos in České Budějovice",
+    "local": "Pravoslavná církevní obec v Českých Budějovicích",
+    "seat": "České Budějovice",
+    "locality": "České Budějovice",
+    "address": [
+      "nám. Švabinského 2109/6a, Mladé",
+      "370 08 České Budějovice"
+    ],
+    "address_source": "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=1201&str_zpet=Seznam_CPO.aspx",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=1201&str_zpet=Seznam_CPO.aspx",
+      "https://www.hlas-pravoslavi.cz/index.php/2025/09/25/z-programu-bohosluzeb-a-dalsich-aktivit-arcibiskupa-michala-v-srpnu-2025/",
+      "https://www.hrady.cz/kaple-nanebevzeti-panny-marie-kaple-nanebevzeti-panny-marie-bohorodicky"
+    ],
+    "checked": "2026-12-16"
   },
   "cz-cs-prague-frantiskovy-lazne": {
     "name": "Orthodox Parish of Saint Olga in Františkovy Lázně",
@@ -1106,6 +1146,172 @@
     "checked": "2026-12-16",
     "contact_checked": "2026-12-16"
   },
+  "cz-cs-prague-hradec-kralove": {
+    "name": "Orthodox Parish of Saint Nicholas in Hradec Králové",
+    "local": "Pravoslavná církevní obec v Hradci Králové",
+    "seat": "Hradec Králové",
+    "locality": "Hradec Králové",
+    "address": [
+      "Tomkova 177/17",
+      "500 00 Hradec Králové"
+    ],
+    "address_source": "https://www.pravoslavihk.cz/",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=1208&str_zpet=Seznam_CPO.aspx",
+      "https://www.pravoslavihk.cz/",
+      "https://www.pravoslavihk.cz/kontakt.html"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://www.pravoslavihk.cz/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.pravoslavihk.cz/kontakt.html"
+    ],
+    "phones": [
+      "+420 605 559 798"
+    ]
+  },
+  "cz-cs-prague-jablonec-nad-nisou": {
+    "name": "Orthodox Parish of the Protection of the Mother of God in Jablonec nad Nisou",
+    "local": "Pravoslavná církevní obec v Jablonci nad Nisou",
+    "seat": "Jablonec nad Nisou",
+    "locality": "Jablonec nad Nisou",
+    "address": [
+      "U Kaple, Vrkoslavice",
+      "466 06 Jablonec nad Nisou"
+    ],
+    "address_source": "https://pravoslavijablonec-cz.webnode.cz/o-nas/",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=12254&str_zpet=Seznam_CPO.aspx",
+      "https://pravoslavijablonec-cz.webnode.cz/o-nas/",
+      "https://nockostelu.cz/kostel/9145/"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://pravoslavijablonec-cz.webnode.cz/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://pravoslavijablonec-cz.webnode.cz/o-nas/"
+    ],
+    "phones": [
+      "+420 608 210 863"
+    ],
+    "emails": [
+      "ohryhamichal@seznam.cz"
+    ]
+  },
+  "cz-cs-prague-jindrichuv-hradec": {
+    "name": "Orthodox Parish of the Holy Trinity in Jindřichův Hradec",
+    "local": "Pravoslavná církevní obec v Jindřichově Hradci",
+    "seat": "Jindřichův Hradec",
+    "locality": "Jindřichův Hradec",
+    "address": [
+      "Chrám Přesvaté Trojice, Jarošovská",
+      "377 01 Jindřichův Hradec"
+    ],
+    "address_source": "https://pamatkovykatalog.cz/kostel-nejsvetejsi-trojice-se-hrbitovem-685894",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx",
+      "https://pamatkovykatalog.cz/kostel-nejsvetejsi-trojice-se-hrbitovem-685894",
+      "https://www.okp-elpis.pl/download%2Cattachment%2C2422%2C2423%2Cbook.html#page=78"
+    ],
+    "checked": "2026-12-16"
+  },
+  "cz-cs-prague-kadan": {
+    "name": "Orthodox Parish of the Nativity of the Most Holy Theotokos in Kadaň",
+    "local": "Pravoslavná církevní obec v Kadani",
+    "seat": "Kadaň",
+    "locality": "Kadaň",
+    "address": [
+      "Chrám Narození přesvaté Bohorodice, Na Příkopě",
+      "432 01 Kadaň"
+    ],
+    "address_source": "https://archiv.nockostelu.cz/soubor/1664/Bro%C5%BEura_Noc_kostel%C5%AF_2024#page=27",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx",
+      "https://nockostelu.cz/kostel/903/",
+      "https://archiv.nockostelu.cz/soubor/1664/Bro%C5%BEura_Noc_kostel%C5%AF_2024#page=27"
+    ],
+    "checked": "2026-12-16"
+  },
+  "cz-cs-prague-kolin": {
+    "name": "Orthodox Parish of Saint John the Baptist in Kolín",
+    "local": "Pravoslavná církevní obec v Kolíně",
+    "seat": "Kolín",
+    "locality": "Kolín",
+    "address": [
+      "Kostel svatého Jana Křtitele, Kutnohorská 26",
+      "Kolín IV"
+    ],
+    "address_source": "https://www.okp-elpis.pl/download%2Cattachment%2C2422%2C2423%2Cbook.html#page=79",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx",
+      "https://www.okp-elpis.pl/download%2Cattachment%2C2422%2C2423%2Cbook.html#page=79",
+      "https://smlouvy.gov.cz/smlouva/39795909"
+    ],
+    "checked": "2026-12-16"
+  },
+  "cz-cs-prague-kralupy": {
+    "name": "Orthodox Parish of the Protection of the Most Holy Theotokos in Kralupy nad Vltavou",
+    "local": "Pravoslavná církevní obec v Kralupech nad Vltavou",
+    "seat": "Kralupy nad Vltavou",
+    "locality": "Kralupy nad Vltavou",
+    "address": [
+      "Chrám Záštity Přesvaté Bohorodice, U Hřbitova",
+      "278 01 Kralupy nad Vltavou"
+    ],
+    "address_source": "https://www.kralupskyzpravodaj.cz/wp-content/uploads/2020/09/kz-cerven.pdf#page=11",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx",
+      "https://www.kralupskyzpravodaj.cz/wp-content/uploads/2020/09/kz-cerven.pdf#page=11",
+      "https://www.pohrebni-sluzba-kralupy.cz/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "cz-cs-prague-krupka": {
+    "name": "Orthodox Parish of Saint Wenceslas in Krupka",
+    "local": "Pravoslavná církevní obec v Krupce",
+    "seat": "Krupka",
+    "locality": "Krupka",
+    "address": [
+      "Husitská 225/7",
+      "417 41 Krupka"
+    ],
+    "address_source": "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=1215&str_zpet=Seznam_CPO.aspx",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=1215&str_zpet=Seznam_CPO.aspx",
+      "https://web.kurzy.cz/wiki/Chr%C3%A1m_svat%C3%A9ho_V%C3%A1clava_%28Krupka%29",
+      "https://www.idatabaze.cz/firma/200832-pravoslavna-cirkevni-obec-v-krupce/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "cz-cs-prague-lanskroun": {
+    "name": "Orthodox Parish of Saints Cyril and Methodius in Lanškroun",
+    "local": "Pravoslavná církevní obec v Lanškrouně",
+    "seat": "Lanškroun",
+    "locality": "Lanškroun",
+    "address": [
+      "Svatopluka Čecha 358",
+      "563 01 Lanškroun"
+    ],
+    "address_source": "https://www.pravoslavihk.cz/",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx",
+      "https://www.pravoslavnylanskroun.cz/",
+      "https://www.pravoslavnylanskroun.cz/bohosluzby.html"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://www.pravoslavnylanskroun.cz/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.pravoslavihk.cz/"
+    ],
+    "phones": [
+      "+420 607 151 077"
+    ],
+    "emails": [
+      "o.patrik.la@email.cz"
+    ]
+  },
   "cz-cs-prague-lesna": {
     "name": "Orthodox Parish of Saint Nicholas in Lesná",
     "local": "Pravoslavná církevní obec v Lesné",
@@ -1122,6 +1328,59 @@
       "https://ceskymlesem.eu/lesna-kostel-sv-mikulase.html"
     ],
     "checked": "2026-12-16"
+  },
+  "cz-cs-prague-liberec": {
+    "name": "Orthodox Parish of the Transfiguration in Liberec",
+    "local": "Pravoslavná církevní obec v Liberci",
+    "seat": "Liberec",
+    "locality": "Liberec",
+    "address": [
+      "Klášterní 117/2",
+      "460 05 Liberec"
+    ],
+    "address_source": "http://pravoslavny-liberec.cz/kontakt/",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx",
+      "http://pravoslavny-liberec.cz/kontakt/",
+      "https://www.visitliberec.eu/vyhledavani/?cat=zajimavosti_a_cile&detail=6456"
+    ],
+    "checked": "2026-12-16",
+    "site": "http://pravoslavny-liberec.cz/kontakt/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "http://pravoslavny-liberec.cz/kontakt/"
+    ],
+    "phones": [
+      "+420 608 371 858"
+    ]
+  },
+  "cz-cs-prague-litomerice": {
+    "name": "Orthodox Parish of Saint Wenceslas in Litoměřice",
+    "local": "Pravoslavná církevní obec v Litoměřicích",
+    "seat": "Litoměřice",
+    "locality": "Litoměřice",
+    "address": [
+      "Václavské náměstí 2216",
+      "412 01 Litoměřice"
+    ],
+    "address_source": "https://www.pravoslavi-litomerice.cz/kontakt.html",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=1219&str_zpet=Seznam_CPO.aspx",
+      "https://www.pravoslavi-litomerice.cz/kontakt.html",
+      "https://www.litomerice.cz/images/Clanky/su/zapis_z_komise_ur_a_mp_listopad_2025.pdf#page=3"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://www.pravoslavi-litomerice.cz/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.pravoslavi-litomerice.cz/kontakt.html"
+    ],
+    "phones": [
+      "+420 776 838 627"
+    ],
+    "emails": [
+      "knez@pravoslavi-litomerice.cz"
+    ]
   },
   "cz-cs-prague-marianske-lazne": {
     "name": "Orthodox Parish of Saint Vladimir in Mariánské Lázně",
@@ -1222,6 +1481,51 @@
     ],
     "checked": "2026-12-16",
     "contact_checked": "2026-12-16"
+  },
+  "cz-cs-prague-most": {
+    "name": "Orthodox Parish of the Nativity of the Most Holy Theotokos in Most",
+    "local": "Pravoslavná církevní obec v Mostě",
+    "seat": "Most",
+    "locality": "Most",
+    "address": [
+      "Jana Žižky 1116/13",
+      "434 01 Most"
+    ],
+    "address_source": "https://www.firmy.cz/detail/847181-pravoslavna-cirkevni-obec-v-moste-most.html",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=1222&str_zpet=Seznam_CPO.aspx",
+      "https://www.firmy.cz/detail/847181-pravoslavna-cirkevni-obec-v-moste-most.html",
+      "https://www.okp-elpis.pl/download%2Cattachment%2C2422%2C2423%2Cbook.html#page=83"
+    ],
+    "checked": "2026-12-16"
+  },
+  "cz-cs-prague-pardubice": {
+    "name": "Pardubice Orthodox Parish of Saint Luke of Crimea in Dašice",
+    "local": "Pravoslavná církevní obec v Pardubicích",
+    "seat": "Dašice",
+    "locality": "Dašice",
+    "address": [
+      "Komenského 27, Dašické sklepy",
+      "533 03 Dašice"
+    ],
+    "address_source": "https://cirkev-pardubice.cz/",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=1224&str_zpet=Seznam_CPO.aspx",
+      "https://cirkev-pardubice.cz/",
+      "https://www.zivefirmy.cz/pravoslavna-cirkevni-obec-v-pardubicich_f1770392?cz=130&loc=1"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://cirkev-pardubice.cz/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cirkev-pardubice.cz/"
+    ],
+    "phones": [
+      "+420 775 022 366"
+    ],
+    "emails": [
+      "cirkevpardubice@gmail.com"
+    ]
   },
   "cz-cs-prague-plzen": {
     "name": "Orthodox Parish of Saint Anne in Plzeň",
@@ -1479,6 +1783,39 @@
       "Slujbele sunt săvârşite în limba română. Sâmbăta la 18:00 Vecernia, duminica la 09:00 Sfânta Liturghie. Acces pe jos dinspre Pod Akáty."
     ]
   },
+  "cz-cs-prague-pribram": {
+    "name": "Orthodox Parish of Saint Procopius in Příbram",
+    "local": "Pravoslavná církevní obec v Příbrami",
+    "seat": "Příbram",
+    "locality": "Příbram",
+    "address": [
+      "Kostel sv. Prokopa, Prokopská",
+      "261 01 Příbram VI-Březové Hory"
+    ],
+    "address_source": "https://www.poznejpribram.cz/kostel-sv-prokopa",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx",
+      "https://www.poznejpribram.cz/kostel-sv-prokopa",
+      "https://iispp.npu.cz/mis_public/documentDetail.htm?id=1107736"
+    ],
+    "checked": "2026-12-16"
+  },
+  "cz-cs-prague-rakovnik": {
+    "name": "Orthodox Parish of Saint Giles in Rakovník",
+    "local": "Pravoslavná církevní obec v Rakovníku",
+    "seat": "Rakovník",
+    "locality": "Rakovník",
+    "address": [
+      "Sv. Jiljí 68",
+      "269 01 Rakovník"
+    ],
+    "address_source": "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=13708&str_zpet=Seznam_CPO.aspx",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=13708&str_zpet=Seznam_CPO.aspx",
+      "https://www.rkfrakovnik.cz/farnost/kostely/kostel-sv-jilji/"
+    ],
+    "checked": "2026-12-16"
+  },
   "cz-cs-prague-rokycany": {
     "name": "Orthodox Parish of the Holy Trinity in Rokycany",
     "local": "Pravoslavná církevní obec v Rokycanech",
@@ -1495,6 +1832,61 @@
       "https://isad.npu.cz/rokycany-kostel-nejsvetejsi-trojice-7907"
     ],
     "checked": "2026-12-16"
+  },
+  "cz-cs-prague-roudnice": {
+    "name": "Orthodox Parish of Saint Joseph the Betrothed in Roudnice nad Labem",
+    "local": "Pravoslavná církevní obec v Roudnici nad Labem",
+    "seat": "Roudnice nad Labem",
+    "locality": "Roudnice nad Labem",
+    "address": [
+      "Kaple svatého Josefa, Riegrova",
+      "413 01 Roudnice nad Labem"
+    ],
+    "address_source": "https://www.dataplan.info/img_upload/7bdb1584e3b8a53d337518d988763f8d/chytra_roudnice_nad_labem_2030.pdf#page=96",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=12003&str_zpet=Seznam_CPO.aspx",
+      "https://www.pravoslavi-litomerice.cz/kontakt.html",
+      "https://www.pamatky.cz/pamatky/kaple-svateho-josefa-v-roudnici-nad-labem"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.pravoslavi-litomerice.cz/kontakt.html"
+    ],
+    "phones": [
+      "+420 704 496 564"
+    ],
+    "emails": [
+      "ivanhadrava@seznam.cz"
+    ]
+  },
+  "cz-cs-prague-rumburk": {
+    "name": "Orthodox Parish of Saint John the Baptist in Rumburk",
+    "local": "Pravoslavná církevní obec v Rumburku",
+    "seat": "Rumburk",
+    "locality": "Rumburk",
+    "address": [
+      "Strážný vrch 88",
+      "408 01 Rumburk"
+    ],
+    "address_source": "https://pravoslavirumburk.webnode.cz/liberecky-okruzni-protopresbyterat/",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Vypis_uplny_cpo.aspx?id_subj=1232&str_zpet=Detail_cpo.aspx",
+      "https://pravoslavirumburk.webnode.cz/kontakt/",
+      "https://pravoslavirumburk.webnode.cz/liberecky-okruzni-protopresbyterat/"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://pravoslavirumburk.webnode.cz/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://pravoslavirumburk.webnode.cz/kontakt/"
+    ],
+    "phones": [
+      "+420 603 963 371"
+    ],
+    "emails": [
+      "straznyvrch@interdata.cz"
+    ]
   },
   "cz-cs-prague-sokolov": {
     "name": "Orthodox Parish of the Holy Trinity in Sokolov",
@@ -1521,6 +1913,46 @@
       "+420 723 091 446"
     ]
   },
+  "cz-cs-prague-straz-pod-ralskem": {
+    "name": "Orthodox Parish of Saint Panteleimon in Stráž pod Ralskem",
+    "local": "Pravoslavná církevní obec ve Stráži pod Ralskem",
+    "seat": "Stráž pod Ralskem",
+    "locality": "Stráž pod Ralskem",
+    "address": [
+      "Chrám svatého Pantělejmona, Zámecký vrch",
+      "471 27 Stráž pod Ralskem"
+    ],
+    "address_source": "https://pravoslavirumburk.webnode.cz/liberecky-okruzni-protopresbyterat/",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=14296&str_zpet=Seznam_CPO.aspx",
+      "https://pravoslavirumburk.webnode.cz/liberecky-okruzni-protopresbyterat/",
+      "https://old.strazpr.cz/?page=Mesto-Straz-pod-Ralskem%2CZakladni-informace"
+    ],
+    "checked": "2026-12-16"
+  },
+  "cz-cs-prague-tabor": {
+    "name": "Orthodox Parish of the Exaltation of the Holy Cross in Tábor",
+    "local": "Pravoslavná církevní obec v Táboře",
+    "seat": "Tábor",
+    "locality": "Tábor",
+    "address": [
+      "Špitálské náměstí 281/2",
+      "390 01 Tábor"
+    ],
+    "address_source": "https://www.visittabor.eu/spitalni-kaple-svateho-krize-pravoslavny-chram-povyseni-sv-krize",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=1233&str_zpet=Seznam_CPO.aspx",
+      "https://www.visittabor.eu/spitalni-kaple-svateho-krize-pravoslavny-chram-povyseni-sv-krize"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.visittabor.eu/spitalni-kaple-svateho-krize-pravoslavny-chram-povyseni-sv-krize"
+    ],
+    "phones": [
+      "+420 776 374 963"
+    ]
+  },
   "cz-cs-prague-tachov": {
     "name": "Orthodox Parish of Saint Mary Magdalene in Tachov",
     "local": "Pravoslavná církevní obec v Tachově",
@@ -1537,6 +1969,107 @@
       "https://www.tachov-mesto.cz/rfile/59784/#page=15"
     ],
     "checked": "2026-12-16"
+  },
+  "cz-cs-prague-teplice": {
+    "name": "Orthodox Parish of the Exaltation of the Holy Cross in Teplice",
+    "local": "Pravoslavná církevní obec v Teplicích",
+    "seat": "Teplice",
+    "locality": "Teplice",
+    "address": [
+      "Chrám Povýšení svatého Kříže, Zámecké náměstí",
+      "415 01 Teplice"
+    ],
+    "address_source": "https://www.teplice.cz/assets/File.ashx?id_dokumenty=14502&id_org=16600#page=4",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=1236&str_zpet=Seznam_CPO.aspx",
+      "https://www.teplice.cz/assets/File.ashx?id_dokumenty=14502&id_org=16600#page=4",
+      "https://www.audioteplice.cz/pdf/10290_kostel_povyseni_sv_krize.pdf#page=1"
+    ],
+    "checked": "2026-12-16"
+  },
+  "cz-cs-prague-trutnov": {
+    "name": "Orthodox Parish in Trutnov",
+    "local": "Pravoslavná církevní obec v Trutnově",
+    "seat": "Trutnov",
+    "locality": "Trutnov",
+    "address": [
+      "Kaple Přesvaté Panny Marie Pomáhající, U Elektrárny",
+      "541 03 Trutnov-Poříčí"
+    ],
+    "address_source": "https://www.pravoslavitujosefov.cz/kontakt/",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx",
+      "https://www.pravoslavitujosefov.cz/",
+      "https://www.pravoslavitujosefov.cz/kontakt/"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://www.pravoslavitujosefov.cz/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.pravoslavitujosefov.cz/"
+    ],
+    "phones": [
+      "+420 777 671 447"
+    ],
+    "emails": [
+      "pravoslavitu.josefov@seznam.cz"
+    ]
+  },
+  "cz-cs-prague-usti-nad-labem": {
+    "name": "Orthodox Parish of the New Martyrs and Confessors in Ústí nad Labem",
+    "local": "Pravoslavná církevní obec v Ústí nad Labem",
+    "seat": "Ústí nad Labem",
+    "locality": "Ústí nad Labem",
+    "address": [
+      "Kostel sv. Mikuláše, Pod Vodojemem 41",
+      "400 10 Ústí nad Labem-Všebořice"
+    ],
+    "address_source": "https://zolli.webnode.cz/o-nas/",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=1237&str_zpet=Seznam_CPO.aspx",
+      "https://www.pravoslavni-ul.cz/kontakt/",
+      "https://www.pravoslavni-ul.cz/rozpis-bohosluzeb/"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://www.pravoslavni-ul.cz/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.pravoslavni-ul.cz/kontakt/"
+    ],
+    "phones": [
+      "+420 730 193 920"
+    ],
+    "emails": [
+      "pavel.hempel@centrum.cz"
+    ]
+  },
+  "cz-cs-prague-zelezny-brod": {
+    "name": "Orthodox Parish of Saints John the Baptist and Ivan of Bohemia in Železný Brod",
+    "local": "Pravoslavná církevní obec v Železném Brodě",
+    "seat": "Železný Brod",
+    "locality": "Železný Brod",
+    "address": [
+      "nábřeží Obránců míru",
+      "468 22 Železný Brod"
+    ],
+    "address_source": "https://pravoslavizb.cz/kontakt/",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx",
+      "https://pravoslavizb.cz/kontakt/",
+      "https://pravoslavizb.cz/bohosluzby/"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://pravoslavizb.cz/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://pravoslavizb.cz/kontakt/"
+    ],
+    "phones": [
+      "+420 608 373 470"
+    ],
+    "emails": [
+      "nada.brozkova@seznam.cz"
+    ]
   },
   "cz-ru-karlovy-vary-peter-paul-metochion": {
     "site": "https://podvorie.cz/",

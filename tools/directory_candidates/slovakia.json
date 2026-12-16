@@ -118,5 +118,186 @@
       "result": "No additional current Slovak body was established in the official structures checked. The local Church's two diocesan schematisms remain the controlling current register for the published Slovakia union.",
       "source": "https://ec-patr.org/en/entities/"
     }
-  ]
+  ],
+  "current_parish_review": {
+    "sk-presov-archdeaneries": {
+      "checked": "2026-12-16",
+      "source": "https://orthodox.sk/schematizmus/pe-pravoslavna-eparchia/",
+      "office": "https://www.eparchiapo.sk/sk/dokumenty/schematizmus/ustredie",
+      "scope": "Current official eparchy roster. Six named archdeaneries, existing venue membership and public role contacts. Worship addresses use an explicit church or service-location field.",
+      "archdeaneries": [
+        "sk-presov-archdeanery-presov-sabinov-stara-lubovna-vranov",
+        "sk-presov-archdeanery-bardejov",
+        "sk-presov-archdeanery-humenne-snina",
+        "sk-presov-archdeanery-medzilaborce-stropkov",
+        "sk-presov-archdeanery-svidnik",
+        "sk-presov-archdeanery-spis-central-western-slovakia"
+      ],
+      "addresses": {
+        "sk-po-medzilaborce-saint-nicholas-charity": [
+          "Duchnovičova 506",
+          "068 01 Medzilaborce"
+        ],
+        "sk-po-komarno-deposition-robe-monastery": [
+          "Palatínova 32",
+          "945 01 Komárno"
+        ],
+        "sk-po-presov-alexander-nevsky": [
+          "Partizánska 3",
+          "080 01 Prešov"
+        ],
+        "sk-po-presov-exaltation-cross": [
+          "Budovateľská 1",
+          "080 01 Prešov"
+        ],
+        "sk-po-udol-demetrius": [
+          "Údol 173",
+          "Údol"
+        ],
+        "sk-po-sarisske-jastrabie-protection": [
+          "Šarišské Jastrabie 86",
+          "Šarišské Jastrabie"
+        ],
+        "sk-po-sabinov-protection": [
+          "Kpt. Nálepku 11",
+          "083 01 Sabinov"
+        ],
+        "sk-po-stara-lubovna-ascension": [
+          "Prešovská 29",
+          "064 01 Stará Ľubovňa"
+        ],
+        "sk-po-vranov-protection": [
+          "Bernolákova",
+          "093 01 Vranov nad Topľou"
+        ],
+        "sk-po-bardejov-seraphim-upper": [
+          "Pod Vinbargom 1545/18",
+          "085 01 Bardejov"
+        ],
+        "sk-po-bardejov-cyril-methodius-lower": [
+          "Pod Vinbargom 1545/18",
+          "085 01 Bardejov"
+        ],
+        "sk-po-poprad-exaltation-cross": [
+          "Nábrežie Jána Pavla II.",
+          "Poprad"
+        ],
+        "sk-po-lubica-dormition": [
+          "Hlboká 1269/14",
+          "Ľubica"
+        ],
+        "sk-po-spisska-nova-ves-clement": [
+          "Zimná 74",
+          "Spišská Nová Ves"
+        ],
+        "sk-po-bratislava-rastislav": [
+          "Tomášikova 34/A",
+          "Bratislava"
+        ],
+        "sk-po-bratislava-saint-nicholas": [
+          "Mikulášska 11",
+          "Bratislava"
+        ],
+        "sk-po-holic-pochaev-cyril-methodius": [
+          "Hurbanova 3461",
+          "Holíč"
+        ],
+        "sk-po-banovce-mary-magdalene": [
+          "Na Vrštek 1",
+          "Bánovce nad Bebravou"
+        ],
+        "sk-po-brezova-demetrius": [
+          "Námestie gen. M. R. Štefánika 10/19",
+          "Brezová pod Bradlom"
+        ],
+        "sk-po-piestany-elizabeth": [
+          "Potočná ulica",
+          "921 01 Piešťany"
+        ],
+        "sk-po-komarno-entry-theotokos": [
+          "Palatínova 32",
+          "945 01 Komárno"
+        ],
+        "sk-po-trnava-holy-trinity": [
+          "Sladovnícka 31",
+          "Trnava"
+        ],
+        "sk-po-nitra-seven-saints": [
+          "Kaplnka Vzkriesenia, mestský cintorín, Cintorínska",
+          "Nitra"
+        ],
+        "sk-po-topolcany-arsenius-paisios": [
+          "Gagarinova 2490/13",
+          "Topoľčany"
+        ]
+      },
+      "rule": "A priest location marked as a residence, or a postal contact without a church label, is not a visitor address.",
+      "held": "Unlabeled or historical physical destinations remain for independent checking."
+    },
+    "slovakia-michalovce-kosice": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "country": "SK",
+      "scope": "Michalovce and Košice Eparchy",
+      "published_parish_and_venue_baseline": 40,
+      "official_roster_entries": 33,
+      "existing_updates": 40,
+      "role_contact_updates": 38,
+      "exact_or_district_address_updates": 12,
+      "new_archdeaneries": 4,
+      "new_communities": 1,
+      "primary_sources": [
+        "https://eparchiamike.sk/directory",
+        "https://orthodox.sk/schematizmus/pravoslavna-eparchia/",
+        "https://www.culture.gov.sk/wp-content/uploads/2019/12/evidencia_CNS-RPO_2026_03_01.pdf#page=13"
+      ],
+      "decisions": {
+        "data_priority": "The current diocesan schematism controls conflicting contact data. The national copy provides building-level evidence, the episcopal chapel, military chaplaincy and the independent filial headings.",
+        "filial_contacts": "Repeated details are intentionally included only for named paired venues where the diocesan entry explicitly assigns that priest to both church communities.",
+        "address_boundary": "Parish office addresses and addresses marked as private residences were excluded from venue updates when the worship building could not be independently matched. Government registration alone remains insufficient for household addresses. Šaca is the church-use house of prayer at an identified funeral hall.",
+        "sklabina": "The diocesan venue and villages served belong to the Veľký Krtíš district. The government register gives Church Community No. 53179790 an address in similarly named Sklabiňa, Martin district. The destination of current temporary worship cannot be resolved to the registry address, so only the district-qualified worship locality is published.",
+        "western_rite": "The current diocesan schematism names the Western Rite community and the Oblates of Saints Ambrose and Benedict as one entry, and recent diocesan news records recurring Ambrosian liturgy at the Košice cathedral. The community is distinct, but no permanently assigned worship room or dedicated contact was confirmed.",
+        "kosice_parish_site": "Current official parish site and contact page return HTTP 200 over HTTP; local HTTPS verification returned an untrusted issuer. The pastoral centre director on the official contact page conflicts with the newer parish appointment, so no director contact was copied to the chapel.",
+        "office_published_already": "The eparchy already has public office contacts. An optional main-site update is recorded separately for the integrator.",
+        "private_address_exclusions": [
+          "Košice–Rožňava–Veľký Krtíš deanery does not carry the priest residence listed as byt.",
+          "Košice-Šaca, Sklabiná and Rožňava do not inherit the administrator’s Michalovce address.",
+          "Michalovce military chapel has official role contacts but retains city-only location."
+        ]
+      },
+      "candidate_holds": [
+        {
+          "name": "Saint Basil of Ostrog Monastery in Beňatina",
+          "source": "https://eparchiamike.sk/directory/schema-500",
+          "reason": "Official diocesan schematism marks this monastery under construction. Active worship at its own Beňatina premises was not verified. Its Zemplín skete shares the already-published Saint Moses the Hungarian mission location."
+        },
+        {
+          "name": "Tibava Orthodox cross",
+          "source": "https://orthodox.sk/misijna-cinnost-o-ignatija-cokinu-na-dolnom-zempline-a-posvatenie-kriza-v-tibave/",
+          "reason": "A commemorative wayside cross was blessed in 2018. No recurring worship congregation or distinct current worship site was established."
+        },
+        {
+          "name": "Orthodox Parish of Michalovce own website",
+          "source": "https://eparchiamike.sk/directory/schema-1",
+          "reason": "Both stated hostname variants returned HTTP 403 on verification. The official directory entry and church email and phones carry."
+        }
+      ],
+      "optional_eparchy_site_update": {
+        "id": "cs-michalovce-kosice",
+        "site": "https://eparchiamike.sk/",
+        "sources": [
+          "https://eparchiamike.sk/directory",
+          "https://eparchiamike.sk/directory/schema-1000",
+          "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+        ]
+      },
+      "nested_parent_ids": [
+        "sk-mk-archdeanery-kosice-roznava-velky-krtis",
+        "sk-mk-archdeanery-michalovce",
+        "sk-mk-archdeanery-sobrance",
+        "sk-mk-archdeanery-trebisov",
+        "sk-mk-kosice-dormition-john-rosalia"
+      ]
+    }
+  }
 }
