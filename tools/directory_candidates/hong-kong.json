@@ -55,5 +55,28 @@
       ],
       "result": "The current official diocesan material was checked and did not name a Hong Kong body. This records the bounded audit result, not a claim that a body could never exist."
     }
-  ]
+  ],
+  "current_parish_contact_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "scope": [
+      "Hong Kong",
+      "Macau"
+    ],
+    "notes": [
+      "Both Hong Kong churches list public phone and email. Saint Luke's cathedral contact is explicitly designated and shared with the co-located metropolitan administration.",
+      "The reported cathedral profile is on the authority's site and houses both bodies' details. The source link stays. The individual site column is cleared until a direct own web address can be verified.",
+      "The Chinese Autonomous Orthodox Church parish uses an individually maintained site and current official address uses Lee Fung Commercial Building. Kingdom Power is older naming for the same street and floor."
+    ],
+    "held": {
+      "macau-holy-trinity": {
+        "reason": "Historic house church and current area ministry are attested, but no first-party public evidence establishes a named current separate parish or publicly accessible worship site in Macau. The 2026 public regional Christmas event was held in Hong Kong.",
+        "sources": [
+          "https://smtp.orthodoxy.hk/ru/parish/history_of_parish/",
+          "https://russiancouncil.ru/blogs/InnerAsiaCulture/pravoslavie-v-hongkong/",
+          "https://t.me/s/rusconshk/1211"
+        ]
+      }
+    }
+  }
 }

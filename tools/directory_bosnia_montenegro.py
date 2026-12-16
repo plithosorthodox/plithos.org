@@ -9400,6 +9400,59 @@ ROWS['sr-zvornik-tuzla'].extend([
     },
 ])
 
+ROWS['sr-zvornik-tuzla'][0:0] = [
+    {
+        'id': 'ba-sr-zt-zvornik-deanery',
+        'parent': 'sr-zvornik-tuzla',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'country': 'BA',
+        'name': 'Serbian Orthodox Deanery of Zvornik',
+        'local': 'Архијерејско намјесништво зворничко',
+        'seat': 'Zvornik',
+        'sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko'],
+        'checked': '2026-12-16',
+        'phones': ['+387 65 350 430', '+387 56 231 777'],
+        'emails': ['zvornickonamjesnistvo@gmail.com', 'sabornihramzvornik@gmail.com', 'milos_87@mail.ru'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko'],
+    },
+]
+
+ROWS['sr-zvornik-tuzla'].extend([
+    {
+        'id': 'ba-sr-zt-celopek-third-parish',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'country': 'BA',
+        'parent': 'ba-sr-zt-zvornik-deanery',
+        'name': 'Third Čelopek Saint Marina Parish',
+        'local': 'Челопек - Храм св. велмуч. Марине 3. парохија',
+        'seat': 'Čelopek',
+        'sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/celopek-hram-sv-velmuc-marine-3-parohija',
+         'https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'ba-sr-zt-sepak-branjevo-second-parish',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'country': 'BA',
+        'parent': 'ba-sr-zt-zvornik-deanery',
+        'name': 'Second Šepak-Branjevo Parish',
+        'local': 'Шепачко - брањевска 2. парохија',
+        'seat': 'Branjevo',
+        'sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/sepacko-branevska-2-parohija',
+         'https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko'],
+        'checked': '2026-12-16',
+        'address': 'Ulica 40, broj 12, Branjevo, 75412 Pilica',
+        'phones': ['+387 65 678 448'],
+        'emails': ['jovan.asceric1992@gmail.com'],
+        'contact_sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/sepacko-branevska-2-parohija'],
+        'contact_checked': '2026-12-16',
+    },
+])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_bosnia_montenegro_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -9418,6 +9471,7 @@ _zvornik_rows = ROWS["sr-zvornik-tuzla"]
 for _id in (
     "ba-sr-zt-parish-202-site-filijalni-hram-jelanjska",
     "ba-sr-zt-parish-339-site-filijalni-hram-mirosavci",
+    "ba-sr-zt-parish-237-site-filijalni-hram-branjevo",
     "ba-sr-zt-parish-99-site-hram-uspenja-presvete-bogorodice",
 ):
     _site = _contact_rows[_id]
@@ -9429,6 +9483,13 @@ for _id in (
 for _id in (
     "ba-sr-zt-parish-4832-site-hram-rodjenja-presvete-bogorodice",
     "ba-sr-zt-parish-4832-site-filijalni-hram-grcica",
+):
+    _zvornik_rows.remove(_contact_rows[_id])
+
+# The current filial profiles record construction and no opening for worship.
+for _id in (
+    "ba-sr-zt-parish-227-site-filijalni-hram-donja-pilica",
+    "ba-sr-zt-parish-235-site-filijalni-hram-gornji-brajinci",
 ):
     _zvornik_rows.remove(_contact_rows[_id])
 
@@ -9447,7 +9508,7 @@ EXPECTED = {
     "sr-milesevo": 19,
     "sr-montenegro-littoral": 189,
     "sr-zahumlje-herzegovina": 96,
-    "sr-zvornik-tuzla": 624,
+    "sr-zvornik-tuzla": 625,
 }
 
 

@@ -5032,6 +5032,60 @@
         "https://crkva-karanovac.simdif.com/contact.html",
         "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/karanovacko-sockovacka"
       ]
+    },
+    "ba-zvornik-tuzla-zvornik-contacts": {
+      "country": "BA",
+      "checked": "2026-12-16",
+      "deanery": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko",
+      "updates": 22,
+      "new_rows": [
+        "ba-sr-zt-zvornik-deanery",
+        "ba-sr-zt-celopek-third-parish",
+        "ba-sr-zt-sepak-branjevo-second-parish"
+      ],
+      "distinct_phones": 36,
+      "distinct_emails": 23,
+      "positions": [
+        "Third Zvornik Nativity of Saint John the Baptist Parish",
+        "Serbian Orthodox Deanery of Zvornik",
+        "Third Čelopek Saint Marina Parish"
+      ],
+      "notes": [
+        "The live deanery's historical introductory count says 20, but its current linked list has 24 parish profiles including two explicitly founded in 2026. Retain one deanery row and 24 subordinate parish organizations.",
+        "The new Čelopek Third Parish is explicitly vacant and its phone is incomplete; the same parish profile assigns it to the existing Saint Marina Church with the two other Čelopek parishes.",
+        "The new Šepak-Branjevo Second Parish is based in Branjevo, with Saint Mark Church as its parish church. The diocese prints Jovan Ašćerić's email with whitespace between tokens. The packet removes that whitespace. The existing Saint Mark venue ID will be reparented in the venues packet.",
+        "The Šepak-Branjevo First Parish has its seat in Srednji Šepak and office address in Donji Šepak.",
+        "Pilica's profile publishes both Bosnia and Herzegovina and Serbian phone numbers for parish business.",
+        "The central deanery contacts and cathedral first-parish contacts overlap in the church's roster. No street number is listed for the deanery itself."
+      ]
+    },
+    "ba-zvornik-tuzla-zvornik-venues": {
+      "country": "BA",
+      "checked": "2026-12-16",
+      "reviewed_existing": 40,
+      "updates": 38,
+      "new_rows": 0,
+      "worship_status_holds": {
+        "ba-sr-zt-parish-227-site-filijalni-hram-donja-pilica": {
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/pilicka/filijalni-hram-donja-pilica",
+          "note": "The current direct record documents construction only with no verified worship or consecration found. Existing legacy row should be withheld from active directory until verified."
+        },
+        "ba-sr-zt-parish-235-site-filijalni-hram-gornji-brajinci": {
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/sekovici-hram-pokrova-presvete-bogorodice-1-parohija/filijalni-hram-gornji-brajinci",
+          "note": "The current direct record documents construction only at Krsti. No verified liturgical use or consecration found. Existing legacy row should be withheld from active directory until verified."
+        }
+      },
+      "distinct_phones": 11,
+      "distinct_emails": 8,
+      "notes": [
+        "The cathedral venue already exists under Second Parish's stable key. Keep the ID, reparent to First Cathedral Parish whose profile and recent worship coverage identify its rector and cathedral contact, and update its public street without importing any disputed number.",
+        "Mlađevac's former Saint Stephen filial church became Little Sinai Monastery. The diocese cites the metropolitan's 29 September 2025 decision and current worship. Use the canonical diocesan parent and preserve the exact stable venue ID.",
+        "The direct hospital filial roster says 'under construction,' superseded by the 31 October 2026 diocesan consecration of the Saint Luke chapel. The hospital publishes its own street address. The contact is the chaplain's public number from the diocesan chapel profile; hospital contacts/site are not treated as church contacts/site.",
+        "The 2024 diocesan consecration supersedes the outdated Trnovo filial construction text. Distinguish it from Trnovo municipality and its Dabar-Bosna parish.",
+        "The new Second Šepak-Branjevo Parish now holds the Branjevo Saint Mark Church. Preserve and reparent the existing venue row after its 26 July 2026 consecration.",
+        "No separate liturgically active dedication was established for the crypt of the Zvornik cathedral. This lead is not part of the packet.",
+        "Čelopek's three parishes share one worship location of Saint Marina and the distinct filial church in Cer, which belongs to Second Parish."
+      ]
     }
   }
 }

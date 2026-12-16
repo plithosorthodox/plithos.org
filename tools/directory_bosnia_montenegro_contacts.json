@@ -3852,6 +3852,47 @@
     ],
     "checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-1540": {
+    "parent": "ba-sr-zt-zvornik-deanery",
+    "name": "Zvornik-Karakaj Parish",
+    "local": "Зворник - КАРАКАЈ",
+    "seat": "Karakaj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/zvornik-karakaj",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Karakaj 60c, Zvornik",
+    "phones": [
+      "+387 66 876 626"
+    ],
+    "emails": [
+      "crkvakarakaj@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/zvornik-karakaj"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-1540-site-hram-vaskrsenja-gospodnjeg-u-karakaju": {
+    "seat": "Karakaj",
+    "name": "Resurrection of the Lord Church",
+    "local": "Храм Васкрсења Господњег у Каракају",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/zvornik-karakaj"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 876 626"
+    ],
+    "emails": [
+      "crkvakarakaj@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/zvornik-karakaj"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-158": {
     "name": "Podnovlje Parish",
     "seat": "Podnovlje, Doboj",
@@ -5014,6 +5055,838 @@
     ],
     "sources": [
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/usorska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-210": {
+    "parent": "ba-sr-zt-zvornik-deanery",
+    "name": "Serbian Orthodox Parish of Drinjača",
+    "local": "Дрињачка",
+    "seat": "Drinjača",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/drinjacka",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Drinjača 208, 75410 Drinjača",
+    "phones": [
+      "+387 65 390 437"
+    ],
+    "emails": [
+      "markodanojlovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/drinjacka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-210-site-filijalni-hram-lijesanj": {
+    "seat": "Liješanj",
+    "name": "Nativity of the Mother of God Church",
+    "local": "Храм Рођења Пресвете Богородице у селу Лијешњу",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/drinjacka/filijalni-hram-lijesanj",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/drinjacka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-210-site-filijalni-hram-zelinje": {
+    "seat": "Zelinje",
+    "name": "Holy Prophet Elijah Church",
+    "local": "Храм Светог пророка Илије у селу Зелиње",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/drinjacka/filijalni-hram-zelinje",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/drinjacka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-210-site-hram-svetog-djakona-avakuma-u-drinjaci": {
+    "seat": "Drinjača",
+    "name": "Saint Avakum the Deacon Church",
+    "local": "Храм Светог ђакона Авакума у Дрињачи",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/drinjacka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-212": {
+    "parent": "ba-sr-zt-zvornik-deanery",
+    "name": "First Zvornik Nativity of the Mother of God Cathedral Parish",
+    "local": "Зворник - Саборни храм Рођења Пресвете Богородице 1. парохија",
+    "seat": "Zvornik",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/zvornik-saborni-hram-rodjenja-presvete-bogorodice-1-parohija",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Svetog Save 5a, 4/15, 75400 Zvornik",
+    "phones": [
+      "+387 65 350 430",
+      "+387 56 231 777"
+    ],
+    "emails": [
+      "sabornihramzvornik@gmail.com",
+      "milos_87@mail.ru"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/zvornik-saborni-hram-rodjenja-presvete-bogorodice-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-213": {
+    "parent": "ba-sr-zt-zvornik-deanery",
+    "name": "Second Zvornik Nativity of the Mother of God Cathedral Parish",
+    "local": "Зворник - Саборни храм Рођења Пресвете Богородице 2. парохија",
+    "seat": "Zvornik",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/zvornik-saborni-hram-rodjenja-presvete-bogorodice-2-parohija",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Zmaja od Noćaja 11, 75400 Zvornik",
+    "phones": [
+      "+387 65 449 294",
+      "+387 56 214 777"
+    ],
+    "emails": [
+      "jovamax@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/zvornik-saborni-hram-rodjenja-presvete-bogorodice-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-213-site-filijalni-hram-djurdjev-grad": {
+    "seat": "Zvornik",
+    "name": "Martyr Paraskeva of Rome Church at Đurđev Grad",
+    "local": "Храм Преподобномученице Параскеве (Трнове Петке) на Ђурђев-граду у Зворнику",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/zvornik-saborni-hram-rodjenja-presvete-bogorodice-2-parohija/filijalni-hram-djurdjev-grad",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/zvornik-saborni-hram-rodjenja-presvete-bogorodice-2-parohija"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-213-site-filijalni-hram-mladjevac": {
+    "seat": "Zvornik",
+    "name": "Little Sinai Monastery of Saint Stephen the Protomartyr",
+    "local": "Манастир Светог првомученика и архиђакона Стефана - Мали Синај",
+    "sources": [
+      "https://www.eparhijazt.com/vijesti/bogosluzena/mitropolit-fotije-sluzio-u-manastiru-mali-sinaj-i-osvestao-temele-novog-konaka",
+      "https://www.eparhijazt.com/vijesti/bogosluzena/proslavljena-slava-manastira-mali-sinaj-kod-zvornika",
+      "https://eparhijazt.com/sr/news/vijesti-iz-eparhije/bogosluzenja/8484.osveceno-zemljiste-za-izgradnju-konaka-manastira-mali-sinaj-kod-zvornika.html"
+    ],
+    "checked": "2026-12-16",
+    "parent": "sr-zvornik-tuzla",
+    "rank": "Monastery",
+    "kind": "monastery",
+    "address": "Mlađevac, Zvornik"
+  },
+  "ba-sr-zt-parish-213-site-hram-rodjenja-presvete-bogorodice-u-zvorniku": {
+    "seat": "Zvornik",
+    "name": "Nativity of the Mother of God Cathedral",
+    "local": "Саборни храм Рођења Пресвете Богородице у Зворнику",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/zvornik-saborni-hram-rodjenja-presvete-bogorodice-1-parohija",
+      "https://www.eparhijazt.com/sr/news/vijesti-iz-eparhije/-/8807.slava-sabornog-hrama-u-zvorniku-mitropolit-fotije-sluzio-svetu-arhijerejsku-liturgiju-i-rukopolozio-novog-dakona.html",
+      "https://www.ekapija.com/browse/9136/saborni-hram-rodjenja-presvete-bogorodice-zvornik"
+    ],
+    "checked": "2026-12-16",
+    "parent": "ba-sr-zt-parish-212",
+    "rank": "Cathedral",
+    "address": "Patrijarha Pavla, Zvornik",
+    "phones": [
+      "+387 65 350 430",
+      "+387 56 231 777"
+    ],
+    "emails": [
+      "sabornihramzvornik@gmail.com",
+      "milos_87@mail.ru"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/zvornik-saborni-hram-rodjenja-presvete-bogorodice-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-215": {
+    "parent": "ba-sr-zt-zvornik-deanery",
+    "name": "Second Zvornik Nativity of Saint John the Baptist Parish",
+    "local": "Зворник - Храм Рођења св. Јована Крститеља 2. парохија",
+    "seat": "Zvornik",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/zvornik-hram-rodjenja-sv-jovana-krstitelja-2-parohija",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Braće Obradovića 7, 75400 Zvornik",
+    "phones": [
+      "+387 56 231 770",
+      "+387 65 667 628"
+    ],
+    "emails": [
+      "slavenko.tomic1@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/zvornik-hram-rodjenja-sv-jovana-krstitelja-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-216": {
+    "parent": "ba-sr-zt-zvornik-deanery",
+    "name": "First Zvornik Nativity of Saint John the Baptist Parish",
+    "local": "Зворник - Храм Рођења св. Јована Крститеља 1. парохија",
+    "seat": "Zvornik",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/zvornik-hram-rodjenja-sv-jovana-krstitelja-1-parohija",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Braće Stefanovića 3, 75400 Zvornik",
+    "phones": [
+      "+387 65 970 086"
+    ],
+    "emails": [
+      "dragan.todorovic1973@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/zvornik-hram-rodjenja-sv-jovana-krstitelja-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-216-site-hram-rodjenja-svetog-jovana-krstitelja-u-zvorniku": {
+    "seat": "Zvornik",
+    "name": "Nativity of Saint John the Baptist Church",
+    "local": "Храм Рођења Светог Јована Крститеља у Зворнику",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/zvornik-hram-rodjenja-sv-jovana-krstitelja-1-parohija",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/zvornik-hram-rodjenja-sv-jovana-krstitelja-2-parohija",
+      "https://zvornikturizam.org/v2/bs/rooms/hram-rodenja-svetog-jovana-pretece/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 56 231 770",
+      "+387 65 667 628"
+    ],
+    "emails": [
+      "slavenko.tomic1@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/zvornik-hram-rodjenja-sv-jovana-krstitelja-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-217": {
+    "parent": "ba-sr-zt-zvornik-deanery",
+    "name": "Kiseljak-Jasenica-Trnovica Parish",
+    "local": "Кисељачко - јасеничка и трновичка",
+    "seat": "Trnovica",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/kiseljacko-jasenicka-i-trnovicka",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Trnovica 50, 75413 Kozluk",
+    "phones": [
+      "+387 65 563 120"
+    ],
+    "emails": [
+      "petarstevanovic67@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/kiseljacko-jasenicka-i-trnovicka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-217-site-filijalni-hram-jasenica": {
+    "seat": "Jasenica",
+    "name": "Martyr Paraskeva of Rome Church",
+    "local": "Храм Свете Петке Трнове у Јасеници",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/kiseljacko-jasenicka-i-trnovicka/filijalni-hram-jasenica",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/kiseljacko-jasenicka-i-trnovicka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-217-site-filijalni-hram-kiseljak": {
+    "seat": "Kiseljak",
+    "name": "Saint George Church",
+    "local": "Храм Светог великомученика Георгија - Ђурђиц у Кисељаку",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/kiseljacko-jasenicka-i-trnovicka/filijalni-hram-kiseljak",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/kiseljacko-jasenicka-i-trnovicka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-217-site-hram-preobrazenja-gospodnjeg-u-trnovici": {
+    "seat": "Trnovica",
+    "name": "Transfiguration of the Lord Church",
+    "local": "Храм Преображења Господњег у Трновици",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/kiseljacko-jasenicka-i-trnovicka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-219": {
+    "parent": "ba-sr-zt-zvornik-deanery",
+    "name": "First Kozluk Saints Peter and Paul Parish",
+    "local": "Козлук - Храм св. ап. Петра и Павла 1. парохија",
+    "seat": "Kozluk",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/kozluk-hram-sv-ap-petra-i-pavla-1-parohija",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Drinska 63, 75413 Kozluk",
+    "phones": [
+      "+387 65 325 171",
+      "+387 56 310 175"
+    ],
+    "emails": [
+      "rade.tesic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/kozluk-hram-sv-ap-petra-i-pavla-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-219-site-filijalni-hram-skocic": {
+    "seat": "Skočić",
+    "name": "Saint Sisoes the Great Church",
+    "local": "Храм Преподобног Сисоја Великог у селу Скочић",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/kozluk-hram-sv-ap-petra-i-pavla-1-parohija/filijalni-hram-skocic",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/kozluk-hram-sv-ap-petra-i-pavla-1-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 325 171",
+      "+387 56 310 175"
+    ],
+    "emails": [
+      "rade.tesic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/kozluk-hram-sv-ap-petra-i-pavla-1-parohija/filijalni-hram-skocic"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-219-site-filijalni-hram-stari-hram-kozluk": {
+    "seat": "Kozluk",
+    "name": "Old Holy Apostles Peter and Paul Church",
+    "local": "Стари храм Светих апостола Петра и Павла у Козлуку",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/kozluk-hram-sv-ap-petra-i-pavla-1-parohija/filijalni-hram-stari-hram-kozluk",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/kozluk-hram-sv-ap-petra-i-pavla-1-parohija"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-219-site-hram-svetih-apostola-petra-i-pavla-u-kozluku": {
+    "seat": "Kozluk",
+    "name": "Holy Apostles Peter and Paul Church",
+    "local": "Храм Светих апостола Петра и Павла у Козлуку",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/kozluk-hram-sv-ap-petra-i-pavla-1-parohija"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-221": {
+    "parent": "ba-sr-zt-zvornik-deanery",
+    "name": "Second Kozluk Saints Peter and Paul Parish",
+    "local": "Козлук - Храм св. ап. Петра и Павла 2. парохија",
+    "seat": "Kozluk",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/kozluk-hram-sv-ap-petra-i-pavla-2-parohija",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Drinska 63, 75413 Kozluk",
+    "phones": [
+      "+387 66 686 214",
+      "+387 56 310 175"
+    ],
+    "emails": [
+      "nebojsa.petrovic90@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/kozluk-hram-sv-ap-petra-i-pavla-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-221-site-filijalni-hram-trsic": {
+    "seat": "Tršić",
+    "name": "Saint Basil of Ostrog Church",
+    "local": "Храм Светог Василија Острошког у Тршићу",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/kozluk-hram-sv-ap-petra-i-pavla-2-parohija/filijalni-hram-trsic",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/kozluk-hram-sv-ap-petra-i-pavla-2-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 686 214",
+      "+387 56 310 175"
+    ],
+    "emails": [
+      "nebojsa.petrovic90@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/kozluk-hram-sv-ap-petra-i-pavla-2-parohija/filijalni-hram-trsic"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-223": {
+    "parent": "ba-sr-zt-zvornik-deanery",
+    "name": "Serbian Orthodox Parish of Lokanj",
+    "local": "Локањска",
+    "seat": "Lokanj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/lokanjska",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Lokanj bb, 75412 Pilica",
+    "phones": [
+      "+387 65 629 255",
+      "+387 56 390 154"
+    ],
+    "emails": [
+      "drazenkovukotic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/lokanjska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-223-site-filijalni-hram-donji-lokanj-groblje": {
+    "seat": "Donji Lokanj",
+    "name": "Holy Archangel Gabriel Cemetery Church",
+    "local": "Храм Светог архангела Гаврила на гробљу у Доњем Локању",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/lokanjska/filijalni-hram-donji-lokanj-groblje",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/lokanjska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-223-site-filijalni-hram-gornji-lokanj-groblje": {
+    "seat": "Gornji Lokanj",
+    "name": "Translation of the Relics of Saint Nicholas Cemetery Church",
+    "local": "Храм Преноса моштију Светог Николаја на гробљу у Горњем Локању",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/lokanjska/filijalni-hram-gornji-lokanj-groblje",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/lokanjska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-223-site-hram-pokrova-presvete-bogorodice-u-gornjem-lokanju": {
+    "seat": "Gornji Lokanj",
+    "name": "Protection of the Mother of God Church",
+    "local": "Храм Покрова Пресвете Богородице у Горњем Локању",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/lokanjska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-225": {
+    "parent": "ba-sr-zt-zvornik-deanery",
+    "name": "Serbian Orthodox Parish of Oraovac",
+    "local": "Ораовачка",
+    "seat": "Oraovac",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/oraovacka",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Oraovac 198, 75404 Gušteri",
+    "phones": [
+      "+387 65 578 515",
+      "+387 56 318 453"
+    ],
+    "emails": [
+      "nikolalukic11211@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/oraovacka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-225-site-filijalni-hram-jardan": {
+    "seat": "Jardan",
+    "name": "Protection of the Mother of God Church",
+    "local": "Храм Покрова Пресвете Богородице у селу Јардан",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/oraovacka/filijalni-hram-jardan",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/oraovacka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-225-site-hram-svetog-velikomucenika-pantelejmona-u-oravcu": {
+    "seat": "Oraovac",
+    "name": "Saint Panteleimon Church",
+    "local": "Храм Светог великомученика Пантелејмона у Оравцу",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/oraovacka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-227": {
+    "parent": "ba-sr-zt-zvornik-deanery",
+    "name": "Pilica",
+    "local": "Пиличка",
+    "seat": "Pilica",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/pilicka",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Pilica - Kula 256a, 75412 Pilica",
+    "phones": [
+      "+387 65 404 401",
+      "+381 64 43 93 570",
+      "+387 56 393 560"
+    ],
+    "emails": [
+      "spc.parohijapilica@gmail.com",
+      "veljko09stanojevic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/pilicka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-227-site-filijalni-hram-bare": {
+    "seat": "Bare, Pilica",
+    "name": "Saint Kyriaki Church",
+    "local": "Храм Свете великомученице Недеље у засеоку Баре",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/pilicka/filijalni-hram-bare",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/pilicka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-227-site-hram-prepodobne-mati-paraskeve-svete-petke-u-pilici": {
+    "seat": "Pilica",
+    "name": "Saint Paraskeva Church",
+    "local": "Храм Преподобне мати Параскеве - Свете Петке у Пилици",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/pilicka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-229": {
+    "parent": "ba-sr-zt-zvornik-deanery",
+    "name": "Serbian Orthodox Parish of Roćević",
+    "local": "Роћевићка",
+    "seat": "Roćević",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/rocevicka",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Roćević bb, 75413 Kozluk",
+    "phones": [
+      "+387 65 981 342",
+      "+387 56 398 329"
+    ],
+    "emails": [
+      "teodor.stanisic@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/rocevicka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-229-site-hram-svetog-velikomucenika-prokopija-u-rocevicu": {
+    "seat": "Roćević",
+    "name": "Saint Procopius Church",
+    "local": "Храм Светог великомученика Прокопија у Роћевићу",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/rocevicka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-230": {
+    "parent": "ba-sr-zt-zvornik-deanery",
+    "name": "Serbian Orthodox Parish of Tišča",
+    "local": "Тишчанска",
+    "seat": "Tišča",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/tiscanska",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Tišča 69, 75455 Tišča",
+    "phones": [
+      "+387 65 678 227",
+      "+387 56 765 011"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/tiscanska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-230-site-filijalni-hram-trnovo": {
+    "seat": "Trnovo, Šekovići",
+    "name": "Saints Constantine and Helen Church",
+    "local": "Храм Светих цара Константина и царице Јелене у селу Трново код Шековића",
+    "sources": [
+      "https://www.eparhijazt.com/sr/news/vijesti-iz-eparhije/bogosluzenja/7176.episkop-fotije-osvestao-hram-u-trnovu.html",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/tiscanska/filijalni-hram-trnovo"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-230-site-filijalni-hram-vrelo": {
+    "seat": "Vrelo, Šekovići",
+    "name": "Saint Marina Church",
+    "local": "Храм Свете великомученице Марине - Огњене Марије у селу Врело",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/tiscanska/filijalni-hram-vrelo",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/tiscanska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-230-site-hram-svetog-velikomucenika-prokopija-u-tisci": {
+    "seat": "Tišča",
+    "name": "Saint Procopius Church",
+    "local": "Храм Светог великомученика Прокопија у Тишчи",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/tiscanska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-232": {
+    "parent": "ba-sr-zt-zvornik-deanery",
+    "name": "First Čelopek Saint Marina Parish",
+    "local": "Челопек - Храм св. велмуч. Марине 1. парохија",
+    "seat": "Čelopek",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/celopek-hram-sv-velmuc-marine-1-parohija",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Čelopek 183, 75400 Zvornik",
+    "phones": [
+      "+387 65 167 999"
+    ],
+    "emails": [
+      "dragannegic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/celopek-hram-sv-velmuc-marine-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-232-site-hram-svete-velikomucenice-marine-u-celopeku": {
+    "seat": "Čelopek",
+    "name": "Saint Marina Church",
+    "local": "Храм Свете великомученице Марине у Челопеку",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/celopek-hram-sv-velmuc-marine-1-parohija",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/celopek-hram-sv-velmuc-marine-2-parohija",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/celopek-hram-sv-velmuc-marine-3-parohija"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-234": {
+    "parent": "ba-sr-zt-zvornik-deanery",
+    "name": "Second Čelopek Saint Marina Parish",
+    "local": "Челопек - Храм св. велмуч. Марине 2. парохија",
+    "seat": "Čelopek",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/celopek-hram-sv-velmuc-marine-2-parohija",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Ulica 11/13, Čelopek, 75400 Zvornik",
+    "phones": [
+      "+387 65 412 723"
+    ],
+    "emails": [
+      "dragisa.tomic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/celopek-hram-sv-velmuc-marine-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-234-site-filijalni-hram-cer": {
+    "seat": "Cer",
+    "name": "Synaxis of the Serbian Saints Church",
+    "local": "Храм Сабора Срба светитеља у селу Цер",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/celopek-hram-sv-velmuc-marine-2-parohija/filijalni-hram-cer",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/celopek-hram-sv-velmuc-marine-2-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 412 723"
+    ],
+    "emails": [
+      "dragisa.tomic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/celopek-hram-sv-velmuc-marine-2-parohija/filijalni-hram-cer"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-235": {
+    "parent": "ba-sr-zt-zvornik-deanery",
+    "name": "First Šekovići Protection Parish",
+    "local": "Шековићи - Храм Покрова Пресвете Богородице 1. парохија",
+    "seat": "Šekovići",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/sekovici-hram-pokrova-presvete-bogorodice-1-parohija",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Trg patrijarha Pavla bb, 75450 Šekovići",
+    "phones": [
+      "+387 66 415 579",
+      "+387 56 653 767"
+    ],
+    "emails": [
+      "bojan.gojkovic80@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/sekovici-hram-pokrova-presvete-bogorodice-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-235-site-filijalni-hram-kastijelj": {
+    "seat": "Kaštijelj",
+    "name": "Saint Paraskeva Church",
+    "local": "Храм Преподобне мати Параскеве - Свете Петке у селу Каштијељу",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/sekovici-hram-pokrova-presvete-bogorodice-1-parohija/filijalni-hram-kastijelj",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/sekovici-hram-pokrova-presvete-bogorodice-1-parohija"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-235-site-filijalni-hram-rasevo": {
+    "seat": "Raševo",
+    "name": "Saint Sisoes the Great Church",
+    "local": "Храм Преподобног Сисоја Великог у селу Рашево",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/sekovici-hram-pokrova-presvete-bogorodice-1-parohija/filijalni-hram-rasevo",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/sekovici-hram-pokrova-presvete-bogorodice-1-parohija"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-235-site-filijalni-hram-tupanari": {
+    "seat": "Tupanari",
+    "name": "Ascension of the Lord Church",
+    "local": "Храм Вазнесења Господњег у селу Тупанари",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/sekovici-hram-pokrova-presvete-bogorodice-1-parohija/filijalni-hram-tupanari",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/sekovici-hram-pokrova-presvete-bogorodice-1-parohija"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-235-site-hram-pokrova-presvete-bogorodice-u-sekovicima": {
+    "seat": "Šekovići",
+    "name": "Protection of the Mother of God Church",
+    "local": "Храм Покрова Пресвете Богородице у Шековићима",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/sekovici-hram-pokrova-presvete-bogorodice-1-parohija"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-237": {
+    "parent": "ba-sr-zt-zvornik-deanery",
+    "name": "First Šepak-Branjevo Parish",
+    "local": "Шепачко - брањевска 1. парохија",
+    "seat": "Srednji Šepak",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/sepacko-branjevska",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Donji Šepak bb, 75412 Pilica",
+    "phones": [
+      "+387 65 654 309",
+      "+387 56 370 377"
+    ],
+    "emails": [
+      "milan-milovanovic@teol.net"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/sepacko-branjevska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-237-site-filijalni-hram-branjevo": {
+    "seat": "Branjevo",
+    "name": "Holy Apostle and Evangelist Mark Church",
+    "local": "Храм Светог апостола и јеванђелисте Марка у Брањеву",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/sepacko-branevska-2-parohija",
+      "https://www.eparhijazt.com/vijesti/najave-dogadaja/najava-veliko-osvecenje-hrama-svetog-apostola-i-jevandjeliste-marka-u-branjevu"
+    ],
+    "checked": "2026-12-16",
+    "parent": "ba-sr-zt-sepak-branjevo-second-parish",
+    "phones": [
+      "+387 65 678 448"
+    ],
+    "emails": [
+      "jovan.asceric1992@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/sepacko-branevska-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-237-site-hram-svetog-velikomucenika-pantelejmona-u-sepku": {
+    "seat": "Srednji Šepak",
+    "name": "Saint Panteleimon Church",
+    "local": "Храм Светог великомученика Пантелејмона у Шепку",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/sepacko-branjevska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-239": {
+    "parent": "ba-sr-zt-zvornik-deanery",
+    "name": "Serbian Orthodox Parish of Šetići",
+    "local": "Шетићка",
+    "seat": "Šetići",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/seticka",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Šetići 55, 75400 Zvornik",
+    "phones": [
+      "+387 65 803 523",
+      "+387 56 334 152"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/seticka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-239-site-filijalni-hram-boskovici": {
+    "seat": "Boškovići",
+    "name": "Translation of the Relics of Saint Nicholas Church",
+    "local": "Храм Преноса моштију Светог Николаја Мирликијског у селу Бошковићи код Зворника",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/seticka/filijalni-hram-boskovici",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/seticka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-239-site-filijalni-hram-malesic": {
+    "seat": "Malešić",
+    "name": "Saint Paraskeva Church",
+    "local": "Храм Преподобне мати Параскеве - Свете Петке у селу Малешић",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/seticka/filijalni-hram-malesic",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/seticka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-239-site-hram-svetog-proroka-ilije-u-seticima": {
+    "seat": "Šetići",
+    "name": "Holy Prophet Elijah Church",
+    "local": "Храм Светог пророка Илије у Шетићима",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/seticka"
     ],
     "checked": "2026-12-16"
   },
@@ -8018,6 +8891,25 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-4796": {
+    "parent": "ba-sr-zt-zvornik-deanery",
+    "name": "Second Šekovići Protection Parish",
+    "local": "Шековићи - Храм Покрова Пресвете Богородице 2. парохија",
+    "seat": "Šekovići",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/sekovici-hram-pokrova-presvete-bogorodice-2-parohija",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Prote Matije Nenadovića 54, 75450 Šekovići",
+    "phones": [
+      "+387 66 111 727"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/sekovici-hram-pokrova-presvete-bogorodice-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-4798": {
     "parent": "ba-sr-zt-teslic-deanery",
     "name": "Teslić Third Parish of Prophet Elijah",
@@ -8301,6 +9193,48 @@
     ],
     "checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-4873": {
+    "parent": "ba-sr-zt-zvornik-deanery",
+    "name": "Third Zvornik Nativity of the Mother of God Cathedral Parish",
+    "local": "Зворник - Саборни храм Рођења Пресвете Богородице 3. парохија",
+    "seat": "Zvornik",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/zvornik-saborni-hram-rodjenja-presvete-bogorodice-3-parohija",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Sprečanska B4 8/38, Zvornik",
+    "phones": [
+      "+387 65 237 302"
+    ],
+    "emails": [
+      "o.sladjan@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/zvornik-saborni-hram-rodjenja-presvete-bogorodice-3-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-4873-site-filijalni-hram-bolnica": {
+    "seat": "Zvornik",
+    "name": "Saint Luke the Evangelist Hospital Chapel",
+    "local": "Капела Светог апостола и јеванђелисте Луке при ЈЗУ Болница Зворник",
+    "sources": [
+      "https://www.eparhijazt.com/vijesti/bogosluzena/osvestana-kapela-svetog-apostola-i-jevandjeliste-luke-u-jzu-bolnica-zvornik",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/zvornik-saborni-hram-rodjenja-presvete-bogorodice-3-parohija/filijalni-hram-bolnica",
+      "https://www.bolnicazvornik.com/contact-us/"
+    ],
+    "checked": "2026-12-16",
+    "rank": "Chapel",
+    "address": "Sime Perića 2, 75400 Zvornik",
+    "phones": [
+      "+387 65 237 302"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/zvornik-saborni-hram-rodjenja-presvete-bogorodice-3-parohija/filijalni-hram-bolnica"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-4879": {
     "name": "Derventa Fourth Dormition Cathedral Parish",
     "seat": "Derventa",
@@ -8322,6 +9256,27 @@
     ],
     "contact_sources": [
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/derventa-saborni-hram-uspenja-presvete-bogorodice-4-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-4884": {
+    "parent": "ba-sr-zt-zvornik-deanery",
+    "name": "Third Zvornik Nativity of Saint John the Baptist Parish",
+    "local": "Зворник - Храм Рођења Св. Јована Крститеља 3. парохија",
+    "seat": "Zvornik",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/zvornik-hram-rodjenja-sv-jovana-krstitelja-3-parohija",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 444 732"
+    ],
+    "emails": [
+      "svestenikdrazenstevanovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/zvornik-hram-rodjenja-sv-jovana-krstitelja-3-parohija"
     ],
     "contact_checked": "2026-12-16"
   },

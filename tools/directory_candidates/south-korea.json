@@ -4,8 +4,93 @@
   "checked": "2026-11-14",
   "status": "not published pending current official confirmation as a distinct active body",
   "candidates": [
-    {"name": "Chapel of Saint George", "place": "Busan", "claimed_parent": "ep-korea", "discovery": "https://orthodoxkorea.org/history_en/", "missing": "No exact Korean self-name, separate address, or current standalone directory listing."},
-    {"name": "Chapel of the Dormition", "place": "Seoul", "claimed_parent": "ep-korea", "discovery": "https://orthodoxkorea.org/history_en/", "missing": "No current active-status confirmation, exact Korean self-name, address, or current directory listing."},
-    {"name": "St Helen Chapel", "place": "Chanjho village", "claimed_parent": "ru-australia-and-new-zealand-rocor", "discovery": "https://www.rocor.org.au/news10/?p=1408", "missing": "The 2009 official diocesan report is historical and the chapel is absent from the current ROCOR directory."}
-  ]
+    {
+      "name": "Chapel of Saint George",
+      "place": "Busan",
+      "claimed_parent": "ep-korea",
+      "discovery": "https://orthodoxkorea.org/history_en/",
+      "missing": "No exact Korean self-name, separate address, or current standalone directory listing."
+    },
+    {
+      "name": "Chapel of the Dormition",
+      "place": "Seoul",
+      "claimed_parent": "ep-korea",
+      "discovery": "https://orthodoxkorea.org/history_en/",
+      "missing": "No current active-status confirmation, exact Korean self-name, address, or current directory listing."
+    },
+    {
+      "name": "St Helen Chapel",
+      "place": "Chanjho village",
+      "claimed_parent": "ru-australia-and-new-zealand-rocor",
+      "discovery": "https://www.rocor.org.au/news10/?p=1408",
+      "missing": "The 2009 official diocesan report is historical and the chapel is absent from the current ROCOR directory."
+    }
+  ],
+  "current_parish_contact_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodoxkorea.org/our-parishes_ko/",
+      "https://orthodoxkorea.org/our-parishes_en/",
+      "https://orthodoxkorea.org/clergy_ko/",
+      "https://orthodoxkorea.org/monasteries_ko/",
+      "https://churchkr.com/2337-2/",
+      "https://churchkr.com/ru/hramy/",
+      "https://churchkr.com/ru/contacts/",
+      "https://directory.synod.com/listing/241/holy-trinity-skete-and-st-anna-church/",
+      "https://directory.synod.com/listing/242/korean-orthodox-mission-st-john-the-theologian/"
+    ],
+    "scope": {
+      "EP": 11,
+      "Moscow": 7,
+      "ROCOR": 2
+    },
+    "updates": 14,
+    "existing_with_verified_phone": 14,
+    "existing_with_verified_email": 12,
+    "held": {
+      "incheon-st-anthony": {
+        "reason": "The higher exarchate retains a distinct chapel listing and a 2025 diocesan service report. The active diocesan roster lists only the separate All Saints site. No new place, role contacts or closure verified.",
+        "sources": [
+          "https://exarchate.asia/en/category/map-of-parishes/korean-diocese-en-2/south-korea/",
+          "https://churchkr.com/2337-2/"
+        ]
+      },
+      "gumi-st-john": {
+        "reason": "The current ROCOR directory classifies the rendered apartment address as mailing. The edit removes it from the visitor-address slot. Its listed korthodox.org site currently returns only a 325-byte inactive shell, so no own site is emitted.",
+        "sources": [
+          "https://directory.synod.com/listing/242/korean-orthodox-mission-st-john-the-theologian/"
+        ]
+      },
+      "seoul-cathedral-virgin-mary-chapel": {
+        "reason": "A 2022 official calendar identifies a chapel inside the cathedral. No newer separate recurring services were established.",
+        "sources": [
+          "https://orthodoxkorea.org/wp-content/uploads/doc/calendar/2022/2022_Calendar_Korean.pdf#page=29",
+          "https://orthodoxkorea.org/our-parishes_ko/"
+        ]
+      },
+      "baengnyeong": {
+        "reason": "Official account confirms the July 2025 liturgy on the island. No repeat or known roster listing with permanent venue.",
+        "sources": [
+          "https://churchkr.com/2025/07/10/%EB%B0%B1%EB%A0%B9%EB%8F%84%EC%97%90%EC%84%9C-%EA%B1%B0%ED%96%89%EB%90%9C-%EC%84%B1%EC%B0%AC%EC%98%88%EB%B0%B0/",
+          "https://churchkr.com/2337-2/"
+        ]
+      },
+      "busan-and-ulsan-websites": {
+        "reason": "Legacy officially listed domains www.orthodoxbusan.or.kr and www.orthodoxulsan.org did not resolve while checking. Contacts are available from current metropolis pages.",
+        "sources": [
+          "https://orthodoxkorea.org/our-parishes_ko/",
+          "https://orthodoxkorea.org/our-parishes_en/"
+        ]
+      }
+    },
+    "notes": [
+      "Seoul co-located cathedral and St Maximus use the official street spelling. Maximus is a constituent chapel and has separate public contact and a church-designated Russian-language site that responds over HTTP.",
+      "St Paul Incheon uses the exact numbered street in clergy profile. The heritage parish web site returned an active 2026 bulletin index over HTTP.",
+      "Ulsan is 38 Munjae 7-gil, based on the church-named address registry plus current diocesan abbreviated form. The old printed Ggotbawi address was not reused.",
+      "Yongmi-ri inherits only a specifically listed telephone, not the general metropolis mailbox.",
+      "The Russian diocesan telephone and email are proven at its Seoul parish address, so were not propagated to other parishes.",
+      "The Samcheok ROCOR address is labeled mailing by the synodal directory, but its onsite service schedule and directions on the same listing identify the skete site. No update to the currently rendered address."
+    ]
+  }
 }

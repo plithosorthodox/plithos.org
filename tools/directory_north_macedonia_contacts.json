@@ -279,9 +279,19 @@
     "locality": "Kumanovo",
     "checked": "2026-12-16",
     "sources": [
-      "https://koe.mk/",
-      "https://koe.mk/eparhija/"
-    ]
+      "https://koe.mk/eparhija/soboren-hram-sv-nikola-kumanovo/",
+      "https://koe.mk/kontakt/"
+    ],
+    "contact_sources": [
+      "https://koe.mk/kontakt/"
+    ],
+    "phones": [
+      "+389 31 492 999"
+    ],
+    "emails": [
+      "mitropolija@koe.mk"
+    ],
+    "contact_checked": "2026-12-16"
   },
   "mk-leshani-all-saints-monastery": {
     "sources": [
@@ -446,15 +456,15 @@
   "mk-osogovo-joachim-monastery": {
     "address": [
       "Манастир Свети Јоаким Осоговски",
-      "Крива Паланка, Северна Македонија"
+      "3 км источно од Крива Паланка"
     ],
-    "address_source": "https://yellowpages.com.mk/firma/11158/%D0%9C%D0%90%D0%9D%D0%90%D0%A1%D0%A2%D0%98%D0%A0-%D0%A1%D0%92-%D0%88%D0%9E%D0%90%D0%9A%D0%98%D0%9C-%D0%9E%D0%A1%D0%9E%D0%93%D0%9E%D0%92%D0%A1%D0%9A%D0%98",
+    "address_source": "https://www.krivapalanka.gov.mk/atrakcii/manastirski-kompleks-sveti-joakim-osogovski",
     "locality": "Kriva Palanka",
     "checked": "2026-12-16",
     "sources": [
-      "https://yellowpages.com.mk/firma/11158/%D0%9C%D0%90%D0%9D%D0%90%D0%A1%D0%A2%D0%98%D0%A0-%D0%A1%D0%92-%D0%88%D0%9E%D0%90%D0%9A%D0%98%D0%9C-%D0%9E%D0%A1%D0%9E%D0%93%D0%9E%D0%92%D0%A1%D0%9A%D0%98",
       "https://koe.mk/eparhija/",
-      "https://povrzise.mk/firma/sv-joakim-osogovski-kriva-palanka"
+      "https://koe.mk/novosti/vesti/vecherna-bogosluzhba-na-sveti-joakim-osogovski/",
+      "https://www.krivapalanka.gov.mk/atrakcii/manastirski-kompleks-sveti-joakim-osogovski"
     ],
     "phones": [
       "+389 31 375 063"
@@ -667,6 +677,22 @@
     "contact_sources": [
       "https://abv.mk/biz/sv-kiril-i-metodij-skopje-2"
     ]
+  },
+  "mk-staro-nagorichane-george-monastery": {
+    "sources": [
+      "https://koe.mk/eparhija/",
+      "https://www.svgeorgij.mk/",
+      "https://koe.mk/novosti/vesti/tomina-nedela-3/"
+    ],
+    "site": "https://www.svgeorgij.mk/",
+    "address": [
+      "с. Старо Нагоричане"
+    ],
+    "address_source": "https://www.svgeorgij.mk/",
+    "services": [
+      "Недела и сите големи празници 08:00 - Света Литургија"
+    ],
+    "checked": "2026-12-16"
   },
   "mk-stip-clement": {
     "seat": "Stip",

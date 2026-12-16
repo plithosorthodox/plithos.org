@@ -51,8 +51,14 @@ ROWS = {
                 "3 Arbuthnot Road, Central",
                 "Hong Kong",
             ],
-            site=EP_DIRECTORY,
+            site=None,
             sources=[EP_DIRECTORY, EP_SERVICES],
+             phones=['+85225738328'],
+             emails=['office@omhksea.org'],
+             contact_sources=['https://omhksea.org/metropolis-of-hong-kong/hong-kong',
+                              'https://omhksea.org/about/services'],
+             contact_checked='2026-12-16',
+             checked='2026-12-16',
         ),
     ],
     "china": [
@@ -75,7 +81,14 @@ ROWS = {
             founded=[
                 "The parish was officially restored by the Holy Synod of the Russian Orthodox Church on October 6, 2008."
             ],
-            sources=[MP_PARISH, MP_HISTORY, MP_SYNOD],
+            sources=['https://orthodoxy.hk/',
+                     'https://orthodoxy.hk/hk/',
+                     'https://patriarchia.ru/article/96570'],
+             phones=['+85235858767'],
+             emails=['church@orthodoxy.hk'],
+             contact_sources=['https://orthodoxy.hk/', 'https://rlc.hk/hk/donation/'],
+             contact_checked='2026-12-16',
+             checked='2026-12-16',
         ),
     ],
 }

@@ -929,6 +929,179 @@
           "reason": "Several pages returned a request limit response. Publish only named bodies supported by accessible eparchial pages and current reporting."
         }
       ]
+    },
+    "mk-kumanovo-osogovo-first": {
+      "checked": "2026-12-16",
+      "region": "Kumanovo and Osogovo Eparchy",
+      "method": "The diocesan roster establishes the named offices and villages. Current diocesan services establish worship at the individual buildings. Municipal or directory records are supplemental address evidence only.",
+      "findings": [
+        {
+          "id": "mk-koe-kriva-palanka-demetrius",
+          "canonical_parent": "mk-koe-kriva-palanka-deanery",
+          "sources": [
+            "https://koe.mk/novosti/vesti/dvaeset-i-sedma-nedela-po-pedesetnica/",
+            "https://koe.mk/eparhija/",
+            "https://kumanovo.gov.mk/wp-content/uploads/2018/12/3Dturizam-catologue.pdf#page=10"
+          ]
+        },
+        {
+          "id": "mk-koe-kratovo-john-baptist",
+          "canonical_parent": "mk-koe-kumanovo-kratovo-deanery",
+          "sources": [
+            "https://koe.mk/novosti/vesti/otsekuvanje-na-glavata-na-sv-jovan-krstitel/",
+            "https://koe.mk/eparhija/",
+            "https://www.academia.edu/90176525/%D0%A1%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D1%98%D0%B0_%D0%B7%D0%B0_%D1%80%D0%B0%D0%B7%D0%B2%D0%BE%D1%98_%D0%BD%D0%B0_%D1%82%D1%83%D1%80%D0%B8%D0%B7%D0%BC%D0%BE%D1%82_%D0%B2%D0%BE_%D0%9E%D0%BF%D1%88%D1%82%D0%B8%D0%BD%D0%B0_%D0%9A%D1%80%D0%B0%D1%82%D0%BE%D0%B2%D0%BE_2020_2024"
+          ]
+        },
+        {
+          "id": "mk-koe-kratovo-george",
+          "canonical_parent": "mk-koe-kumanovo-kratovo-deanery",
+          "sources": [
+            "https://koe.mk/novosti/vesti/24-02-2024-liturgija-sveti-georgij-kratovski/",
+            "https://koe.mk/eparhija/"
+          ]
+        },
+        {
+          "id": "mk-koe-shlegovo-presentation",
+          "canonical_parent": "mk-koe-kumanovo-kratovo-deanery",
+          "sources": [
+            "https://koe.mk/novosti/vesti/vovedenie-na-presveta-bogorodica-vo-hramot/",
+            "https://koe.mk/eparhija/"
+          ]
+        },
+        {
+          "id": "mk-koe-kumanovo-archangels",
+          "canonical_parent": "mk-koe-kumanovo-kratovo-deanery",
+          "sources": [
+            "https://koe.mk/novosti/vesti/dvaeset-i-shesta-nedela-po-pedesetnica/",
+            "https://koe.mk/eparhija/"
+          ]
+        },
+        {
+          "id": "mk-koe-kumanovo-holy-trinity",
+          "canonical_parent": "mk-koe-kumanovo-kratovo-deanery",
+          "sources": [
+            "https://koe.mk/novosti/vesti/dvaeset-i-petta-nedela-po-pedesetnica/",
+            "https://koe.mk/eparhija/",
+            "https://www.abv.mk/details/sv-troica-kumanovo"
+          ]
+        },
+        {
+          "id": "mk-koe-proevce-menas",
+          "canonical_parent": "mk-koe-kumanovo-kratovo-deanery",
+          "sources": [
+            "https://koe.mk/novosti/vesti/dvaeset-i-chetvrta-nedela-po-pedesetnica/",
+            "https://koe.mk/eparhija/",
+            "https://abv.mk/biz/sv-mina-kumanovo"
+          ]
+        },
+        {
+          "id": "mk-koe-bedinje-paraskeva",
+          "canonical_parent": "mk-kumanovo-fifteenth-parish",
+          "sources": [
+            "https://koe.mk/novosti/vesti/sveti-slavni-i-sefalni-apostoli-petar-i-pavle-petrovden/",
+            "https://koe.mk/eparhija/",
+            "https://www.abv.mk/details/sv-petka-kumanovo"
+          ]
+        },
+        {
+          "id": "mk-koe-kumanovo-resurrection",
+          "canonical_parent": "mk-koe-kumanovo-kratovo-deanery",
+          "sources": [
+            "https://koe.mk/novosti/vesti/se-upokoi-vo-gospoda-jerej-dragan-spasovski-od-kumanovo-na-9-juli-2026-g-vo-hramot-voskresenie-hristovo-vo-kumanovonegovoto-visokopreosveshtenstvo-mitropolitot-kumanovsko-osogovski-g-grigorij-v-2/",
+            "https://koe.mk/eparhija/"
+          ]
+        },
+        {
+          "id": "mk-koe-matejche-nativity",
+          "canonical_parent": "mk-kumanovo-osogovo",
+          "sources": [
+            "https://koe.mk/novosti/vesti/rozhdestvo-na-presveta-bogorodica/"
+          ]
+        },
+        {
+          "id": "mk-koe-orashac-elijah",
+          "canonical_parent": "mk-orashac-parish",
+          "sources": [
+            "https://koe.mk/novosti/vesti/sveti-prorok-ilija-3/",
+            "https://koe.mk/eparhija/"
+          ]
+        },
+        {
+          "id": "mk-koe-dolno-kojnare-ascension",
+          "canonical_parent": "mk-koe-kumanovo-kratovo-deanery",
+          "sources": [
+            "https://koe.mk/novosti/vesti/voznesenie-hristovo-3/",
+            "https://koe.mk/eparhija/"
+          ]
+        },
+        {
+          "id": "mk-koe-romanovce-ascension",
+          "canonical_parent": "mk-kumanovo-fourteenth-parish",
+          "sources": [
+            "https://koe.mk/novosti/vesti/vecherna-bogosluzhba-za-praznikot-voznesenie-hristovo-spasovden/",
+            "https://koe.mk/eparhija/"
+          ]
+        },
+        {
+          "id": "mk-koe-tromegja-george",
+          "canonical_parent": "mk-koe-kumanovo-kratovo-deanery",
+          "sources": [
+            "https://koe.mk/novosti/vesti/sveti-velikomachenik-georgij-pobedonosec/",
+            "https://koe.mk/eparhija/"
+          ]
+        },
+        {
+          "id": "mk-koe-biljanovce-george",
+          "canonical_parent": "mk-koe-kumanovo-kratovo-deanery",
+          "sources": [
+            "https://koe.mk/novosti/vesti/vecherna-za-praznikot-na-sv-velikomachenik-georgij-pobedonosec/",
+            "https://koe.mk/eparhija/"
+          ]
+        }
+      ],
+      "contact_notes": [
+        {
+          "id": "mk-kumanovo-nicholas-cathedral",
+          "detail": "The eparchial contact page explicitly names the metropolitan cathedral as the shared contact and gives the active eparchial mailbox. The other phone in the state protocol is not carried forward.",
+          "sources": [
+            "https://koe.mk/kontakt/",
+            "https://koe.mk/"
+          ]
+        },
+        {
+          "id": "mk-staro-nagorichane-george-monastery",
+          "detail": "The eparchy links the monastery's current own site. It publishes its visitor location and regular worship times.",
+          "sources": [
+            "https://koe.mk/eparhija/",
+            "https://www.svgeorgij.mk/"
+          ]
+        }
+      ],
+      "held": [
+        {
+          "name": "Saint Tryphon Church in Kumanovo",
+          "detail": "October 2026 article records a foundation stone. Completion and worship are not yet established.",
+          "sources": [
+            "https://koe.mk/novosti/vesti/devetnaesetatta-nedela-po-pedesetnica/"
+          ]
+        },
+        {
+          "name": "Joachim of Kratovo residential complex chapel",
+          "detail": "2026 article reports the blessing of work under construction. A regular worship location is not yet established.",
+          "sources": [
+            "https://koe.mk/novosti/vesti/prepodoben-joakim-krchovski-3/"
+          ]
+        },
+        {
+          "name": "Deljadrovci parish assignment",
+          "detail": "Legacy Kumanovo roster still lists Deljadrovci. December research found the separately titled bishop of Deljadrovci and Ilinden. Establish the current parish assignment from a synodal or local primary source before publishing.",
+          "sources": [
+            "https://koe.mk/eparhija/",
+            "https://koe.mk/novosti/vesti/sobor-na-site-makedonski-svetiteli-3/"
+          ]
+        }
+      ]
     }
   }
 }

@@ -7,7 +7,7 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 425,
+    "total": 439,
     "contacts": 0,
     "ge-zugdidi": 50,
     "ge-poti": 13,
@@ -17,7 +17,8 @@
     "ge-vani": 14,
     "ge-chiatura": 99,
     "ge-manglisi": 15,
-    "ge-martqopi": 7
+    "ge-martqopi": 7,
+    "ge-rustavi": 14
   },
   "candidates": [
     {
@@ -896,6 +897,74 @@
           "place": "Krtsanisi",
           "name": "Saint Nicholas / Holy Archangels",
           "evidence": "The bishop's old visit to Saint Nicholas was in Ortachala in Tbilisi. A separate Archangels foundation consecration in the Krtsanisi record lacks sufficient current venue and parish evidence."
+        }
+      ]
+    },
+    "ge-rustavi": {
+      "v": 1,
+      "parent": "ge-rustavi",
+      "checked": "2026-12-16",
+      "packets": [
+        "ge-rustavi-first-ready.json",
+        "ge-rustavi-second-ready.json"
+      ],
+      "scope": "Rustavi city proper and its canonical Georgian Orthodox eparchy. The 2019 diocesan illustrated monograph has incumbent clergy and exact publicly used visitor locations. Its numerous project-only listings, host-institution chapels and identically titled venues were reviewed separately.",
+      "summary": "14 publishable distinct worship locations. Thirteen have street, cemetery, intersection or district information. The Patriarchate eparchy secretariat and social fields are blank and no current first-party church phones, emails or independent parish sites were found.",
+      "sources": [
+        "https://patriarchate.ge/eparchs/26",
+        "https://patriarchate.ge/eparchs/show/secretary/26",
+        "https://www.mematiane.ge/product-details.php?id=14192"
+      ],
+      "reconciliations": [
+        {
+          "place": "Historic central churches",
+          "decision": "Cathedral of Saint King Vakhtang Gorgasali and Annunciation Church are adjacent but independently named and documented. Modern Sioni Church on Meskhishvili street is a third church."
+        },
+        {
+          "place": "Rustavi Archangels",
+          "decision": "Michael church and Gabriel chapel are one monastic compound at the public address. A government report of the late-medieval Archangels church at a different Rustavi concerns Abkhazia. Saint Gabriel the Confessor Church in the 14th microdistrict is a separate modern parish."
+        },
+        {
+          "place": "Saint George",
+          "decision": "Modern mapped Saint George east of the rail station corresponds to Chkondideli's long-established worship site near Rcheulishvili Street. The 6th microdistrict is a separate title and needs its own map or current appointment to add."
+        },
+        {
+          "place": "Saint Barbara",
+          "decision": "Current transit and map sources corroborate a distinct church at Kldiashvili Street and the detailed roster supplies number 33. Keep Saint Mary of Egypt chapel at the same address within the venue. The school-room Saint Barbara chapel and the Saint George church's side altar of the same name are not duplicate independent rows."
+        },
+        {
+          "place": "Saint Gregory of Khandzta",
+          "decision": "The Rustavi monograph supplies the intersection and worship history, supported by 2017 news documenting an iconographer working at this church. The similarly named urban Samgori church belongs to Tbilisi and is distinct."
+        },
+        {
+          "place": "Saints Peter and Paul",
+          "decision": "Evidence concerns the monastery and its service church on one site by the Rustavi cemetery. The cemetery and street locator are given as a public landmark, with no inferred street number."
+        }
+      ],
+      "held": [
+        {
+          "candidate": "Thirteen Syrian Fathers Chapel / 21st microdistrict",
+          "evidence": "Clergy interviews and 2019 book describe public worship in rooms of kindergarten No. 33. No current venue listing confirms continued use of that site. Public kindergarten office contacts are not parish contacts."
+        },
+        {
+          "candidate": "Protection of the Theotokos, Saints Joachim and Anna, Saint David the Psalmist and other host-institution chapels",
+          "evidence": "The 2019 roster gives regular use and historical presence in schools or kindergartens, including premises close to major churches. Keep for current independent public-service/access confirmation."
+        },
+        {
+          "candidate": "Saint Queen Tamar convent, Saint George in the 6th microdistrict, Saint Cyprian and Justina, Saint Shushanik, Saint Demetrius and cemetery Dormition",
+          "evidence": "Distinct historical sources confirm or describe church and monastery development. No contemporary exact map, recent service report, or independent current appointment was verified in this pass."
+        },
+        {
+          "candidate": "Transfiguration, Saint Marina, Saint John the Baptist, Pentecost, Ascension, seventh microdistrict Nativity, Saint David the Builder",
+          "evidence": "The eparchy book chiefly covers the construction sites or founding blessing. These were not inferred to be complete active public venues."
+        },
+        {
+          "candidate": "Akhali Samgori churches",
+          "evidence": "Commercial listings use Rustavi, but this outlying village is in Gardabani Municipality with no current nearby canonical parish assignment verified. Preserve in Martqopi and Gardabani audit pending clarification."
+        },
+        {
+          "candidate": "Former fixed contact numbers, Rustvelli historical microsite",
+          "evidence": "The monastery roster's old 8(24) fixed lines are not in current sources; do not normalize or republish them as current. The old Rustvelli Yolasite is associated with a former bishop and lacks contemporary eparchy confirmation."
         }
       ]
     }

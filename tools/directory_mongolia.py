@@ -30,12 +30,19 @@ DIRECT_RUSSIA_ROWS = [
         "local": "Свято-Троицкий приход в Улан-Баторе",
         "seat": "Ulaanbaatar",
         "country": "MN",
-        "checked": CHECKED,
+        "checked": '2026-12-16',
         "address": [
             "Bayanzurkh District, 15th Microdistrict",
             "55a Marshal Zhukov Avenue, Ulaanbaatar",
         ],
-        "sources": [FOREIGN_INSTITUTIONS, CURRENT_REPORT, HISTORY],
+        "sources": ['https://t.me/pravoslavievmongolii',
+                    'https://mospat.ru/ru/news/94072/',
+                    'https://mospat.ru/ru/news/92795/'],
+        'phones': ['+97699256732'],
+        'contact_sources': ['https://t.me/pravoslavievmongolii'],
+        'contact_checked': '2026-12-16',
+        'site': 'https://t.me/pravoslavievmongolii',
+        'languages': ['Church Slavonic', 'Mongolian'],
     },
 ]
 

@@ -56,5 +56,26 @@
       "scope": "Independent directories and map results",
       "result": "Discovery results did not establish a second current canonical Eastern Orthodox body independently of a competent Church source."
     }
-  ]
+  ],
+  "current_parish_contact_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "scope": [
+      "Mongolia"
+    ],
+    "notes": [
+      "The Moscow Patriarchate explicitly identifies the linked Telegram channel as the parish's own. Its public landing page has the current exact Ulaanbaatar address and same public parish mobile as the church directory.",
+      "The 2025 church directory republishes the former rector's contact mailbox and defunct pravoslavie.mn. No current published functional mailbox verified. The same directory's telephone is independently current on the own channel.",
+      "The Department for External Church Relations confirms Scripture reading in Church Slavonic and Mongolian. September 2026 regional coverage separately describes expanded Mongolian worship.",
+      "The available sources continue to identify a single parish in Mongolia. A report of historic pastoral activity in Erdenet supplies no present operator or recurring public worship venue."
+    ],
+    "sources": [
+      "https://t.me/pravoslavievmongolii",
+      "https://mospat.ru/ru/news/94072/",
+      "https://mospat.ru/ru/news/92795/",
+      "https://calendar.rop.ru/index.php?inc=12",
+      "https://vestiirk.ru/news/molitvy-na-mongolskom-teper-v-edinstvennom-pravoslavnom-khrame-mongolii-unikalnye-teksty-napechatali-v-irkutske/",
+      "https://sciup.org/pravoslavnoe-missionerstvo-v-mongolii-170168496"
+    ]
+  }
 }

@@ -5530,3 +5530,51 @@ SEATS.update({place: place for place in (
 )})
 
 SEATS.update({place: place for place in ("Obihiro", "Kitami", "Shime, Fukuoka")})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Bare, Pilica",
+    "Bedinje, Kumanovo",
+    "Biljanovce",
+    "Boškovići",
+    "Branjevo",
+    "Cer",
+    "Dolno Kojnare",
+    "Donji Lokanj",
+    "Drinjača",
+    "Gornji Lokanj",
+    "Jardan",
+    "Karakaj",
+    "Kaštijelj",
+    "Kozluk",
+    "Kratovo",
+    "Kriva Palanka",
+    "Liješanj",
+    "Lokanj",
+    "Malešić",
+    "Matejche",
+    "Oraovac",
+    "Orashac",
+    "Pilica",
+    "Proevce, Kumanovo",
+    "Raševo",
+    "Romanovce",
+    "Roćević",
+    "Shlegovo",
+    "Skočić",
+    "Srednji Šepak",
+    "Tišča",
+    "Trnovica",
+    "Trnovo, Šekovići",
+    "Tromegja",
+    "Tršić",
+    "Tupanari",
+    "Vrelo, Šekovići",
+    "Zelinje",
+    "Zvornik",
+    "Čelopek",
+    "Šekovići",
+    "Šetići",
+)})
+
+SEATS["Gumi"] = "Gumi"
