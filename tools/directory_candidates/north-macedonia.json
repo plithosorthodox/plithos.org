@@ -11,7 +11,7 @@
     "mk-debar-kicevo": 93,
     "mk-kumanovo-osogovo": 30,
     "mk-povardarie": 154,
-    "mk-prespa-pelagonia": 13,
+    "mk-prespa-pelagonia": 30,
     "mk-skopje": 112,
     "mk-strumica": 11,
     "mk-tetovo-gostivar": 24,
@@ -910,6 +910,23 @@
           "name": "Baltepe independent monastic administration",
           "source": "https://tge.mk/eparhija/tsrkva-sv-atanasij-tetovo",
           "reason": "The functioning monastery church is listed within the Tetovo Deanery. A separate resident monastic community is unconfirmed."
+        }
+      ]
+    },
+    "mk-prespa-bitola-prilep-resen": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "scope": "First confirmed Bitola, Prilep and Resen Deanery locations",
+      "held": [
+        {
+          "place": "All Macedonian Saints Church in Bitola",
+          "source": "https://www.pppe.mk/2026/%d0%b4%d0%b2%d0%b0%d0%b5%d1%81%d0%b5%d1%82-%d0%b8-%d1%88%d0%b5%d1%81%d1%82%d0%b0-%d0%bd%d0%b5%d0%b4%d0%b5%d0%bb%d0%b0-%d0%bf%d0%be-%d0%bf%d0%b5%d0%b4%d0%b5%d1%81%d0%b5%d1%82%d0%bd%d0%b8%d1%86%d0%b0/",
+          "reason": "The current report distinguishes the active Peter and Paul worship site from the larger church under construction."
+        },
+        {
+          "place": "Unopened parish-detail pages",
+          "source": "https://www.pppe.mk/",
+          "reason": "Several pages returned a request limit response. Publish only named bodies supported by accessible eparchial pages and current reporting."
         }
       ]
     }

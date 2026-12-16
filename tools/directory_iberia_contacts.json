@@ -658,6 +658,33 @@
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-madrid-est"
   },
+  "es-ro-albacete": {
+    "locality": "Albacete",
+    "name": "St Dionysius Exiguus Romanian Orthodox Parish in Albacete",
+    "local": "Parohia „Sfântul Dionisie Exiguul\" din Albacete",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.apostolia.eu/articol_2914/parohia-sf--cuv--dionisie-exiguuldin-localitatea-albacete-imbracata-in-haina-de-sarbatoare-la-10-ani-de-la-infiintare.html"
+    ],
+    "phones": [
+      "+34 624 516 266"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "parohiaortalbacete@yahoo.com"
+    ],
+    "address": [
+      "Polígono Campollano Sur",
+      "Calle F 5, nave 25 (pasaje)",
+      "02005 Albacete"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-castilla-la-mancha"
+  },
   "es-ro-alcala-de-henares": {
     "locality": "Alcalá de Henares",
     "name": "St George Romanian Orthodox Parish in Alcalá de Henares",
@@ -684,6 +711,35 @@
     ],
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-madrid-est"
+  },
+  "es-ro-alcala-del-jucar-casa-ibanez": {
+    "locality": "Casas-Ibáñez",
+    "name": "Holy Cross Romanian Orthodox Parish of Alcalá del Júcar and Casas-Ibáñez",
+    "local": "Parohia „Sfânta Cruce\" din Alcalá del Júcar și Casas-Ibáñez",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/317-septembrie-2026/4064-comunicat-de-presa-parohia-alcala-del-jucar",
+      "https://www.caritas.es/albacete/te-ayudamos/"
+    ],
+    "phones": [
+      "+34 642 619 752"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/317-septembrie-2026/4064-comunicat-de-presa-parohia-alcala-del-jucar",
+      "https://www.obispadoortodoxo.es/images/2026/09/29/IMG-20260929-WA0000.jpg",
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "parohiaalcaladejucar@gmail.com"
+    ],
+    "address": [
+      "Calle Santa Catalina 56",
+      "02200 Casas-Ibáñez, Albacete"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-castilla-la-mancha"
   },
   "es-ro-alcaniz": {
     "locality": "Alcañiz",
@@ -712,6 +768,32 @@
       "pr.mariuspirvulescu@yahoo.es"
     ],
     "parent": "es-ro-deanery-aragon"
+  },
+  "es-ro-alcazar-de-san-juan": {
+    "locality": "Alcázar de San Juan",
+    "name": "St Menas Romanian Orthodox Parish in Alcázar de San Juan",
+    "local": "Parohia „Sfântul Mucenic Mina\" din Alcázar de San Juan",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.apostolia.eu/articol_2914/parohia-sf--cuv--dionisie-exiguuldin-localitatea-albacete-imbracata-in-haina-de-sarbatoare-la-10-ani-de-la-infiintare.html"
+    ],
+    "phones": [
+      "+34 677 262 265"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "achimhelga@yahoo.es"
+    ],
+    "address": [
+      "Calle Ferrocarril 77",
+      "13600 Alcázar de San Juan, Ciudad Real"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-castilla-la-mancha"
   },
   "es-ro-alcorcon": {
     "locality": "Alcorcón",
@@ -1393,6 +1475,57 @@
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-vitoria-gasteiz"
   },
+  "es-ro-cenicientos-monastery": {
+    "locality": "Cenicientos",
+    "name": "Nativity of the Lord Romanian Orthodox Monastery in Cenicientos",
+    "local": "Mănăstirea „Nașterea Domnului\" din Cenicientos",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/316-august-2026/4044-ps-teofil-de-iberia-la-manastirea-cenicientos",
+      "https://www.mitropolia.eu/ro/site/389/"
+    ],
+    "phones": [
+      "+34 642 026 825",
+      "+34 641 126 186"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Camino de Villa del Prado, km 1.2",
+      "28650 Cenicientos, Madrid"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+  },
+  "es-ro-ciudad-real": {
+    "locality": "Ciudad Real",
+    "name": "St Tatiana Romanian Orthodox Parish in Ciudad Real",
+    "local": "Parohia „Sfânta Mare Muceniță Tatiana\" din Ciudad Real",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.apostolia.eu/articol_2914/parohia-sf--cuv--dionisie-exiguuldin-localitatea-albacete-imbracata-in-haina-de-sarbatoare-la-10-ani-de-la-infiintare.html",
+      "https://basilica.ro/e%25CB%259Cedinta-de-protopopiat-in-castilla-la-mancha/"
+    ],
+    "phones": [
+      "+34 642 872 660"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "calin.prgheorghe@gmail.com"
+    ],
+    "address": [
+      "Carretera de Toledo, km 186",
+      "13002 Ciudad Real"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-castilla-la-mancha"
+  },
   "es-ro-colmenar-viejo": {
     "locality": "Colmenar Viejo",
     "name": "St Herodion of Lainici Romanian Orthodox Parish in Colmenar Viejo",
@@ -1475,6 +1608,33 @@
     "address_source": "https://www.sfnectariecoslada.ro/",
     "site": "https://www.sfnectariecoslada.ro/",
     "parent": "es-ro-deanery-madrid-est"
+  },
+  "es-ro-cuenca": {
+    "locality": "Cuenca",
+    "name": "Entry of the Lord into Jerusalem Romanian Orthodox Parish in Cuenca",
+    "local": "Parohia „Intrarea Domnului în Ierusalim\" din Cuenca",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://basilica.ro/e%25CB%259Cedinta-de-protopopiat-in-castilla-la-mancha/"
+    ],
+    "phones": [
+      "+34 643 362 515"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "chicosvas@yahoo.com"
+    ],
+    "address": [
+      "Ermita San Antonio el Largo, Ronda Oeste",
+      "Camino de San Antonio 10",
+      "16003 Cuenca"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-castilla-la-mancha"
   },
   "es-ro-ejea-de-los-caballeros": {
     "locality": "Ejea de los Caballeros",
@@ -1963,6 +2123,27 @@
     "address_source": "https://basilica.ro/parohul-din-ibiza-spune-cum-arata-pastoratia-in-vacanta-romanii-din-insula-muncesc-mult-dar-biserica-se-umple-cu-turisti/",
     "parent": "es-ro-deanery-catalunya-i"
   },
+  "es-ro-iniesta": {
+    "locality": "Iniesta",
+    "name": "Holy Cross Romanian Orthodox Filial Community in Iniesta",
+    "local": "Filia Parohiei „Sfânta Cruce\" din Iniesta",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://rolink.es/iniesta/parohia-ortodoxa-romana-sfanta-cruce-iniesta"
+    ],
+    "phones": [
+      "+34 642 619 752"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "parohiaalcaladejucar@gmail.com"
+    ],
+    "parent": "es-ro-alcala-del-jucar-casa-ibanez"
+  },
   "es-ro-jaen": {
     "locality": "Jaén",
     "name": "Saints Pachomius the Great and Jacob of Putna Romanian Orthodox Parish in Jaén",
@@ -2070,6 +2251,33 @@
     ],
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-asturias"
+  },
+  "es-ro-la-roda": {
+    "locality": "La Roda",
+    "name": "St Christopher Romanian Orthodox Parish in La Roda",
+    "local": "Parohia „Sfântul Mucenic Hristofor\" din La Roda",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.apostolia.eu/articol_2914/parohia-sf--cuv--dionisie-exiguuldin-localitatea-albacete-imbracata-in-haina-de-sarbatoare-la-10-ani-de-la-infiintare.html",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2018/177-aprilie-2018/1557-slujba-invierii-locatii-si-orar-episcopia-spaniei-si-portugaliei"
+    ],
+    "phones": [
+      "+34 627 298 591"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "harhatac@yahoo.es"
+    ],
+    "address": [
+      "Calle Alfredo Atienza 114",
+      "02630 La Roda, Albacete"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-castilla-la-mancha"
   },
   "es-ro-lanzarote-fuerteventura": {
     "name": "St Spyridon Romanian Orthodox Parish in Lanzarote and Fuerteventura",
@@ -2397,6 +2605,33 @@
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-madrid-norte"
   },
+  "es-ro-madrid-catedrala-episcopala": {
+    "locality": "Madrid",
+    "name": "Entry of the Mother of God into the Temple Romanian Orthodox Episcopal Cathedral in Madrid",
+    "local": "Catedrala Episcopală „Intrarea Maicii Domnului în Biserică\" din Madrid",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/317-septembrie-2026/4066-comunicat-de-presa-catedrala-episcopala",
+      "https://ziarullumina.ro/actualitate-religioasa/stiri/evidentierea-stilului-brancovenesc-al-catedralei-episcopale-din-madrid-209588.html"
+    ],
+    "phones": [
+      "+34 642 263 052"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/317-septembrie-2026/4066-comunicat-de-presa-catedrala-episcopala",
+      "https://ziarullumina.ro/actualitate-religioasa/stiri/evidentierea-stilului-brancovenesc-al-catedralei-episcopale-din-madrid-209588.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "catedral.diocesana.madrid@gmail.com"
+    ],
+    "address": [
+      "Calle de las Tubas 9",
+      "28054 Madrid"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/317-septembrie-2026/4066-comunicat-de-presa-catedrala-episcopala"
+  },
   "es-ro-madrid-vicalvaro": {
     "locality": "Madrid, Vicálvaro",
     "name": "St Mercurius Romanian Orthodox Parish in Vicálvaro",
@@ -2537,6 +2772,34 @@
     ],
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-catalunya-i"
+  },
+  "es-ro-manzanares": {
+    "locality": "Manzanares",
+    "name": "St George of Chozeba Romanian Orthodox Filial Community in Manzanares",
+    "local": "Filia ortodoxă română „Sfântul Cuvios Gheorghe Hozevitul\" din Manzanares",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2018/177-aprilie-2018/1557-slujba-invierii-locatii-si-orar-episcopia-spaniei-si-portugaliei"
+    ],
+    "phones": [
+      "+34 646 377 149"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "carmenciurezeanu@yahoo.com"
+    ],
+    "address": [
+      "Calle San Marcos 5A",
+      "13200 Manzanares, Ciudad Real"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-valdepenas",
+    "kind": "parish",
+    "rank": "Filial"
   },
   "es-ro-mejorada-del-campo": {
     "locality": "Mejorada del Campo",
@@ -3112,6 +3375,27 @@
     "address_source": "https://www.parroquiapuertodelrosario.com/p/misas_21.html",
     "parent": "es-ro-lanzarote-fuerteventura"
   },
+  "es-ro-quintanar-del-rey": {
+    "locality": "Quintanar del Rey",
+    "name": "St Christopher Romanian Orthodox Filial Community in Quintanar del Rey",
+    "local": "Filia Parohiei „Sfântul Mucenic Hristofor\" din Quintanar del Rey",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.findglocal.com/ES/La-Roda/72411-2"
+    ],
+    "phones": [
+      "+34 627 298 591"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "harhatac@yahoo.es"
+    ],
+    "parent": "es-ro-la-roda"
+  },
   "es-ro-requena": {
     "name": "St John Climacus Romanian Orthodox Parish in Requena",
     "local": "Parohia „Sfântul Cuvios Ioan Scărarul\" din Requena",
@@ -3590,6 +3874,62 @@
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-vitoria-gasteiz"
   },
+  "es-ro-talavera-de-la-reina": {
+    "locality": "Talavera de la Reina",
+    "name": "Pentecost Romanian Orthodox Parish in Talavera de la Reina",
+    "local": "Parohia „Pogorârea Sfântului Duh\" din Talavera de la Reina",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/318-octombrie-2026/4100-sedinta-de-toamna-a-protopopiatului-de-castilla-la-mancha",
+      "https://www.apostolia.eu/articol_2914/parohia-sf--cuv--dionisie-exiguuldin-localitatea-albacete-imbracata-in-haina-de-sarbatoare-la-10-ani-de-la-infiintare.html"
+    ],
+    "phones": [
+      "+34 661 177 722"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "parohiatalavera@yahoo.com"
+    ],
+    "address": [
+      "Calle Marqués de Mirasol 17",
+      "45600 Talavera de la Reina, Toledo"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-castilla-la-mancha"
+  },
+  "es-ro-tarancon": {
+    "locality": "Tarancón",
+    "name": "Nativity of the Mother of God Romanian Orthodox Parish in Tarancón",
+    "local": "Parohia „Nașterea Maicii Domnului\" din Tarancón",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/317-septembrie-2026/4054-comunicat-de-presa-parohia-tarancon",
+      "https://www.turismocastillalamancha.es/es/cultura-y-patrimonio/monumentos/cuenca/monasterio-de-los-padres-somascos-de-tarancon"
+    ],
+    "phones": [
+      "+34 677 078 486"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/317-septembrie-2026/4054-comunicat-de-presa-parohia-tarancon",
+      "https://www.obispadoortodoxo.es/images/2026/09/10/Comunicat-de-pres.jpg"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "ciunterei.personal@gmail.com"
+    ],
+    "address": [
+      "Capilla de los Padres Somascos",
+      "Calle Melchor Cano 4",
+      "16400 Tarancón, Cuenca"
+    ],
+    "address_source": "https://www.turismocastillalamancha.es/es/cultura-y-patrimonio/monumentos/cuenca/monasterio-de-los-padres-somascos-de-tarancon",
+    "parent": "es-ro-deanery-castilla-la-mancha"
+  },
   "es-ro-tarragona-reus": {
     "locality": "Reus",
     "name": "Saints Calinic of Cernica and Fructuosus of Tarragona Romanian Orthodox Parish in Reus",
@@ -3669,6 +4009,61 @@
       "parohiateruel2025@hotmail.com"
     ],
     "parent": "es-ro-deanery-aragon"
+  },
+  "es-ro-toledo": {
+    "locality": "Toledo",
+    "name": "Protection of the Mother of God Romanian Orthodox Parish in Toledo",
+    "local": "Parohia „Acoperământul Maicii Domnului\" din Toledo",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/318-octombrie-2026/4100-sedinta-de-toamna-a-protopopiatului-de-castilla-la-mancha",
+      "https://bisericaortodoxatoledo.blogspot.com/"
+    ],
+    "phones": [
+      "+34 634 702 052"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "alexander_avva@yahoo.com"
+    ],
+    "address": [
+      "Calle Arroyo Cantaelgallo 28",
+      "45007 Toledo"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "site": "https://bisericaortodoxatoledo.blogspot.com/",
+    "parent": "es-ro-deanery-castilla-la-mancha"
+  },
+  "es-ro-tomelloso": {
+    "locality": "Tomelloso",
+    "name": "St Menas Romanian Orthodox Parish in Tomelloso",
+    "local": "Parohia „Sfântul Mare Mucenic Mina\" din Tomelloso",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/318-octombrie-2026/4100-sedinta-de-toamna-a-protopopiatului-de-castilla-la-mancha",
+      "https://www.apostolia.eu/articol_2914/parohia-sf--cuv--dionisie-exiguuldin-localitatea-albacete-imbracata-in-haina-de-sarbatoare-la-10-ani-de-la-infiintare.html"
+    ],
+    "phones": [
+      "+34 642 157 690"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "prbogdanciprian@yahoo.es"
+    ],
+    "address": [
+      "Calle San Roque 179",
+      "13700 Tomelloso, Ciudad Real"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-castilla-la-mancha"
   },
   "es-ro-torrejon-de-ardoz": {
     "locality": "Torrejón de Ardoz",
@@ -3834,6 +4229,34 @@
     ],
     "address_source": "https://ziarullumina.ro/anunturi/licitatie-la-parohia-sfintii-marturisitori-visarion-sofronie-si-oprea-din-valdemoro-spania-211492.html",
     "parent": "es-ro-deanery-madrid-sud"
+  },
+  "es-ro-valdepenas": {
+    "locality": "Valdepeñas",
+    "name": "St Gregory the Decapolite Romanian Orthodox Parish in Valdepeñas",
+    "local": "Parohia „Sfântul Cuvios Grigorie Decapolitul\" din Valdepeñas",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.apostolia.eu/articol_2914/parohia-sf--cuv--dionisie-exiguuldin-localitatea-albacete-imbracata-in-haina-de-sarbatoare-la-10-ani-de-la-infiintare.html",
+      "https://www.valdepenas.es/directorio/centro-social-de-barrio-los-llanos/"
+    ],
+    "phones": [
+      "+34 646 377 149"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "carmenciurezeanu@yahoo.com"
+    ],
+    "address": [
+      "Centro Social de Barrio Los Llanos",
+      "Calle Postas 84",
+      "Valdepeñas, Ciudad Real"
+    ],
+    "address_source": "https://www.valdepenas.es/directorio/centro-social-de-barrio-los-llanos/",
+    "parent": "es-ro-deanery-castilla-la-mancha"
   },
   "es-ro-valderrobres": {
     "locality": "Valderrobres",
@@ -4154,6 +4577,57 @@
     ],
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-madrid-est"
+  },
+  "es-ro-villarrobledo": {
+    "locality": "Villarrobledo",
+    "name": "Holy Prophet Daniel Romanian Orthodox Parish in Villarrobledo",
+    "local": "Parohia „Sfântul Proroc Daniel\" din Villarrobledo",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/315-iulie-2026/4007-parohia-villarrobledo-15-ani-de-la-infiintare",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2018/177-aprilie-2018/1557-slujba-invierii-locatii-si-orar-episcopia-spaniei-si-portugaliei"
+    ],
+    "phones": [
+      "+34 627 114 218"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Polígono Industrial",
+      "Calle Blasco de Garay 20",
+      "02600 Villarrobledo, Albacete"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-castilla-la-mancha"
+  },
+  "es-ro-villarrubia-de-los-ojos": {
+    "locality": "Villarrubia de los Ojos",
+    "name": "St Barbara Romanian Orthodox Parish in Villarrubia de los Ojos",
+    "local": "Parohia „Sfânta Mare Muceniță Varvara\" din Villarrubia de los Ojos",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://timpulcredintei.ro/hramul-parohiei-sfanta-m-mc-varvara-din-villarrubia-de-los-ojos-spania/"
+    ],
+    "phones": [
+      "+34 642 294 406"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "bezaandrei@gmail.com"
+    ],
+    "address": [
+      "Calle Río Júcar 12",
+      "13670 Villarrubia de los Ojos, Ciudad Real"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-castilla-la-mancha"
   },
   "es-ro-vinaros": {
     "name": "Holy Martyr Charalambos Romanian Orthodox Parish in Vinaròs",

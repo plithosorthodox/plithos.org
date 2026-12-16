@@ -198,7 +198,9 @@ ROWS = {
              name="Parish of the Nativity of Christ in Okinawa",
              local="Parish of the Nativity of Christ", country="JP",
              dedication="Nativity of Christ",
-             sources=[EP_OKINAWA, EP_JAPAN_PASCHA]),
+             sources=['https://orthodoxkorea.org/pastoral-visit-to-okinawa-and-tokyo-japan-2/',
+                      'https://orthodoxkorea.org/new-missionary-journey-to-okinawa-and-tokyo/',
+                      'https://orthodoxkorea.org/mia-nea-evlogimeni-poimantiki-episkepsi-stin-okinaoua-kai-sto-tokio/']),
     ],
     "ru-korea": [
         dict(id="kr-ru-seoul-resurrection", parent="ru-korea",

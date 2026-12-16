@@ -4,10 +4,146 @@
   "checked": "2026-11-14",
   "status": "not published pending a current official name, stable body status, or exact canonical parent",
   "candidates": [
-    {"name": "St Andrew's International Orthodox Center", "place": "Kita-Karuizawa", "claimed_parent": "romania", "discovery": "https://romanianorthodoxy.jp/st-andrews-international-orthodox-center-in-kita-karuizawa-japan/", "missing": "The official page documents acquired land and a proposed complex, but not an opened center or chapel."},
-    {"name": "Tokyo Orthodox worship group", "place": "Tokyo", "claimed_parent": "ep-korea", "discovery": "https://orthodoxkorea.org/new-pastoral-visit-to-japan/", "missing": "Official recurring worship is documented, but no formal body name or permanent premises are published."},
-    {"name": "Nagoya Orthodox worship group", "place": "Nagoya", "claimed_parent": "ep-korea", "discovery": "https://orthodoxkorea.org/new-pastoral-visit-to-japan/", "missing": "Official recurring worship is documented, but no formal body name or permanent premises are published."},
-    {"name": "St Nicholas Church at Camp Foster", "place": "Okinawa", "claimed_parent": "unresolved", "discovery": "https://orthodoxkorea.org/pastoral-visit-to-okinawa-japan/", "missing": "The official visit confirms the chapel, but does not establish whether it is a distinct stable body under the EP exarchate or a United States military chapel with another canonical parent."},
-    {"name": "Chapel of Hope worship group", "place": "Yokosuka", "claimed_parent": "unresolved", "discovery": "https://orthodoxkorea.org/holy-week-and-pascha-in-japan/", "missing": "The official source documents worship at the chapel, but does not establish a distinct Orthodox body or its canonical parent."}
-  ]
+    {
+      "name": "St Andrew's International Orthodox Center",
+      "place": "Kita-Karuizawa",
+      "claimed_parent": "romania",
+      "discovery": "https://romanianorthodoxy.jp/st-andrews-international-orthodox-center-in-kita-karuizawa-japan/",
+      "missing": "The official page documents acquired land and a proposed complex, but not an opened center or chapel."
+    },
+    {
+      "name": "Tokyo Orthodox worship group",
+      "place": "Tokyo",
+      "claimed_parent": "ep-korea",
+      "discovery": "https://orthodoxkorea.org/new-pastoral-visit-to-japan/",
+      "missing": "Official recurring worship is documented, but no formal body name or permanent premises are published."
+    },
+    {
+      "name": "Nagoya Orthodox worship group",
+      "place": "Nagoya",
+      "claimed_parent": "ep-korea",
+      "discovery": "https://orthodoxkorea.org/new-pastoral-visit-to-japan/",
+      "missing": "Official recurring worship is documented, but no formal body name or permanent premises are published."
+    },
+    {
+      "name": "St Nicholas Church at Camp Foster",
+      "place": "Okinawa",
+      "claimed_parent": "unresolved",
+      "discovery": "https://orthodoxkorea.org/pastoral-visit-to-okinawa-japan/",
+      "missing": "The official visit confirms the chapel, but does not establish whether it is a distinct stable body under the EP exarchate or a United States military chapel with another canonical parent."
+    },
+    {
+      "name": "Chapel of Hope worship group",
+      "place": "Yokosuka",
+      "claimed_parent": "unresolved",
+      "discovery": "https://orthodoxkorea.org/holy-week-and-pascha-in-japan/",
+      "missing": "The official source documents worship at the chapel, but does not establish a distinct Orthodox body or its canonical parent."
+    }
+  ],
+  "current_diaspora_contact_review": {
+    "checked": "2026-12-16",
+    "country": "JP",
+    "findings": [
+      {
+        "id": "jp-ocu-tokyo-st-jude",
+        "detail": "A current mission schedule, worship address, institutional active board email, and the affiliation match the local community and OCU vicariate sites. OCU roster Mitaka address is a clergy contact and not the place of worship. Parish now labels the listed priest emeritus, so omit the vicariate's older number. Exarchate of Japan June, October and November St. Alban events are not proof of a separate permanent parish: the October event appears in St. Jude's own schedule.",
+        "sources": [
+          "https://www.ocuusa.com/parishes",
+          "https://www.stjude.jp/contact.html",
+          "https://www.stjude.jp/eng.html",
+          "https://orthodoxkorea.org/new-missionary-journey-to-okinawa-and-tokyo/",
+          "https://orthodoxkorea.org/mia-nea-evlogimeni-poimantiki-episkepsi-stin-okinaoua-kai-sto-tokio/"
+        ]
+      },
+      {
+        "id": "jp-ro-tokyo-st-george",
+        "detail": "Official Tokyo parish gives two language-specific parish contact numbers and a role mailbox. Removed Japanese national trunk prefix zero after +81.",
+        "sources": [
+          "https://romanianorthodoxy.jp/"
+        ]
+      },
+      {
+        "id": "jp-ro-osaka-chapel",
+        "detail": "Patriarchate's entry explicitly groups the Osaka community with Tokyo in one pastoral appointment and publishes the clergy role number/email. Osaka chapel location remains unverified. Osaka Anglican diocesan report confirms a converted worship space, but gives no chapel street address. Do not reuse the Tokyo address for Osaka.",
+        "sources": [
+          "https://patriarhia.ro/en/organization-of-the-romanian-orthodox-church/external-representations-and-communities/",
+          "https://romanianorthodoxy.jp/about/",
+          "https://www.nskk.org/osaka/kyoukuho/osaka513.pdf#page=1"
+        ]
+      },
+      {
+        "id": "jp-ro-minami-alps-lazarus-dimitrios",
+        "detail": "The first-party inauguration and cemetery venue are confirmed. The exact plot street number remains unverified; 600 Tsukuyama is the neighbouring Buddhist temple, not a confirmed Orthodox visitor number. The Minami-Alps church has no separate contact details in the sources.",
+        "sources": [
+          "https://romanianorthodoxy.jp/the-first-divine-liturgy-at-the-church-in-minami-alps-yamanashi/",
+          "https://romanianorthodoxy.jp/orthodox-cemetery-with-burial-minami-alps-yamanashi/",
+          "https://sogo-yamanashi.com/SPSTM/data.php?c=info_main_item&item=i5f92335d"
+        ]
+      },
+      {
+        "id": "jp-mp-meguro-st-alexander-nevsky",
+        "detail": "Moscow calendar publishes the shared office number and email, with a distinct second listing whose direct status was not corroborated. Primorye Metropolia and Azbyka agree on the directly assigned +81 3 6362 2031. Moscow's latest visit article explicitly distinguishes Nevsky from the smaller St. Nicholas chapel. Old Sam Hi-Ho site failed readback.",
+        "sources": [
+          "https://calendar.rop.ru/?inc=12",
+          "https://prim-mitropolia.ru/news/mitropolia/2014/?cachebuild=1&id=13863",
+          "https://mospat.ru/ru/news/93807/"
+        ]
+      },
+      {
+        "id": "jp-mp-tokyo-st-nicholas-metochion",
+        "detail": "2025 calendar lists a shared metochion institutional email and phone. The email spelling uses the normal DNS hyphen, not the printed typographic dash. Separate venue; the 2025 episcopal visit was to Meguro.",
+        "sources": [
+          "https://calendar.rop.ru/?inc=12",
+          "https://www.orthodoxjapan.jp/seizou.html",
+          "https://mospat.ru/ru/news/94113/",
+          "https://mospat.ru/ru/news/93807/"
+        ]
+      },
+      {
+        "id": "jp-ep-okinawa-nativity-parish",
+        "detail": "The 23 November account says principal negotiations for parish property finished November 12; it does not report operational public permanent premises. Orthodox services reported in temporary locations including a US military base and at a private home. Keep sources up to date and withhold a visitor address or personal contacts until the parish publishes access details.",
+        "sources": [
+          "https://orthodoxkorea.org/mia-nea-evlogimeni-poimantiki-episkepsi-stin-okinaoua-kai-sto-tokio/",
+          "https://orthodoxkorea.org/new-missionary-journey-to-okinawa-and-tokyo/",
+          "https://orthodoxkorea.org/holy-week-and-pascha-in-japan/"
+        ]
+      }
+    ],
+    "held": [
+      {
+        "name": "Yokosuka Chapel of Hope",
+        "detail": "Tokyo host reports alternating worship and the Exarchate names Chapel of Hope at Pascha. Current St. Jude calendar lists its Tokyo venue only, and the naval base is access restricted. Await active local calendar or access instructions before a separate filial venue.",
+        "sources": [
+          "https://www.saintalbans.jp/StJude-OCU",
+          "https://www.stjude.jp/",
+          "https://orthodoxkorea.org/holy-week-and-pascha-in-japan/",
+          "https://www.yokosukacatholic.org/"
+        ]
+      },
+      {
+        "name": "Chikaramachi Catholic Church, Nagoya",
+        "detail": "2026 designated Orthodox host at Holy Week/Pascha. Current recurring schedule and separate mission status have not been established. Keep distinct from the autonomous Japanese Orthodox parish in Nagoya.",
+        "sources": [
+          "https://orthodoxkorea.org/holy-week-and-pascha-in-japan/",
+          "https://orthodoxnagoya.com/"
+        ]
+      },
+      {
+        "name": "Saint Andrew International Orthodox Center, Kita-Karuizawa",
+        "detail": "First-party development project. Active open worship or resident monastery has not been verified.",
+        "sources": [
+          "https://romanianorthodoxy.jp/st-andrews-international-orthodox-center-in-kita-karuizawa-japan/"
+        ]
+      },
+      {
+        "name": "Saint Sophia Convent in Matsuo, Sanmu, Chiba",
+        "detail": "Canonical formation, former active nuns, and exact address 372 Kowa, Matsuo-machi, Sanmu-shi are supported. Recent directory entries largely repeat older information. Need a recent confirmed visitor or liturgy notice or direct chancery source to distinguish an active monastery from its historic church and graves.",
+        "sources": [
+          "https://prichod.ru/orthodoxy-everywhere/tihaja-obitel-v-macuo/",
+          "https://pravoslavie.ru/155646.html",
+          "https://azbyka.org/palomnik/Софийский_женский_монастырь_(Мацуо)"
+        ]
+      }
+    ]
+  }
 }

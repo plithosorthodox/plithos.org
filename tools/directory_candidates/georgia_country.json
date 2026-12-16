@@ -7,7 +7,7 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 403,
+    "total": 418,
     "contacts": 0,
     "ge-zugdidi": 50,
     "ge-poti": 13,
@@ -15,7 +15,8 @@
     "ge-khoni": 8,
     "ge-shemokmedi": 26,
     "ge-vani": 14,
-    "ge-chiatura": 99
+    "ge-chiatura": 99,
+    "ge-manglisi": 15
   },
   "candidates": [
     {
@@ -737,6 +738,103 @@
         {
           "place": "Chorvila",
           "evidence": "A Saviour church is described as Resurrection by the 2023 guide and Transfiguration elsewhere. Keep the separate verified Thirteen Assyrian Fathers and Saint Marina entries. Require an independent current source before establishing a definite narrower dedication."
+        }
+      ]
+    },
+    "ge-manglisi": {
+      "v": 1,
+      "parent": "ge-manglisi",
+      "checked": "2026-12-16",
+      "packets": [
+        "ge-manglisi-first-ready.json"
+      ],
+      "primary": [
+        "https://patriarchate.ge/sinodi/member/5",
+        "https://meufeanania.ge/admin/upload/img/1b1e75e5aae11d44215095f72736ec5f.pdf#page=4",
+        "https://meufeanania.ge/admin/upload/img/1b1e75e5aae11d44215095f72736ec5f.pdf#page=5",
+        "https://meufeanania.ge/admin/upload/img/1b1e75e5aae11d44215095f72736ec5f.pdf#page=6"
+      ],
+      "scope": "Eleven Manglisi and Tetritskaro venues. Compare 2026 consecrations, on-site episcopal services, city visitor sources and the episcopal history naming actual placements. The earlier Manglisi and Tsalka eparchy history includes separate modern dioceses, so old Tsalka clergy assignments are not imported.",
+      "contacts": "The currently published Holy Synod institutional address block was updated April 2, 2026. It gives the cathedral as the office landmark, the settlement and postal code, and two full labeled telephone values. No calls made. No page from the website with a named person's private details was treated as a church contact.",
+      "notes": [
+        {
+          "place": "Pitareti",
+          "evidence": "December 4, 2026 liturgy was led by both the metropolitan of Manglisi and Tetritskaro and the archbishop of Bolnisi. The former's own history expressly locates its reopening and appointment in his eparchy, while the other bishop appears as a concelebrant. Use the monastery's exact 2026 feast dedication."
+        },
+        {
+          "place": "Manglisi",
+          "evidence": "The 2022 relic transfer identifies the Saints Peter and Paul church by name. The historic episcopal cathedral is styled Sioni and the municipality reports its own separate bishop-led liturgy. No inferred street/address for either venue."
+        },
+        {
+          "place": "Kldeisi",
+          "evidence": "The municipality and recent episcopal press confirm consecration for Dormition in September 2026. Precise Greater versus Lesser Kldeisi spelling was not supplied by either report, so publish their Kldeisi seat."
+        },
+        {
+          "place": "Gudarekhi",
+          "evidence": "Episcopal history records the modern consecration and actual appointment, and public registration separately identifies the men's monastery under the modern eparchy and specifies its dedication. Do not treat dormant ruins in the former settlement as current churches."
+        },
+        {
+          "place": "Asureti",
+          "evidence": "The diocesan history documents a built Georgian Orthodox parish church with an appointed priest. It is a separate body from the famous historic Lutheran church. Use a plain institutional title because a dedication has not been verified."
+        }
+      ],
+      "held": [
+        {
+          "place": "Koda",
+          "evidence": "The 1995 episcopal history records consecrating a building as Saint Nino. Historic sources label a Koda Saint George and contemporary registry mentions a Saint Nino parish school. Confirm whether the names resolve to distinct current worship sites, the same church, or a church versus school."
+        },
+        {
+          "place": "Tsintskaro and Iraga",
+          "evidence": "Church history explicitly describes resumed worship. Exact singular contemporary visitor site and dedication need corroboration."
+        },
+        {
+          "place": "Forty Martyrs Monastery",
+          "evidence": "The archbishop's history describes the named monastic superior in wooded Vashlovana and Ertisi vicinity. Confirm relationship to Ghoubani's namesake monastery before separate inclusion."
+        },
+        {
+          "place": "Algeti, Tskhluleti and former Tsalka deanery",
+          "evidence": "Confirm present municipality and eparchy before using early jurisdictional records, because historical boundaries and place names differ."
+        }
+      ]
+    },
+    "ge-manglisi-second": {
+      "v": 1,
+      "parent": "ge-manglisi",
+      "checked": "2026-12-16",
+      "packets": [
+        "ge-manglisi-second-ready.json"
+      ],
+      "scope": "Four additional positive Manglisi and Tetritskaro parish records. No reliable role-based direct contact or street address found. The source that documents Marabda worship is the municipality's published account of recurring feast-day services.",
+      "notes": [
+        {
+          "place": "Marabda",
+          "evidence": "The municipality explicitly confirms worship at the named Saint Marina church on the Georgian saints' commemoration date. Preserve the named church. The tourism description provides a village identity, not a current street address."
+        },
+        {
+          "place": "Tsveri",
+          "evidence": "Current visitor listing explicitly says active. Published heritage reporting confirms the same named structure. No visitor-hours or present venue condition inferred from old press."
+        },
+        {
+          "place": "Tsintskaro",
+          "evidence": "The official episcopal history documents resumption of services. The Saint George site is separately identified by the ecclesiastical archive and present village map. The older church listed as Theotokos in the settlement lacks comparable current worship evidence."
+        },
+        {
+          "place": "Koda",
+          "evidence": "The bishop's account says he restored the closed parish, consecrated it in Saint Nino's name and installed its priest. No separate Saint George row is inferred from the historic label. An independently registered parish school bears the Saint Nino name, but no school contact is copied to this parish."
+        }
+      ],
+      "held": [
+        {
+          "place": "Iraga",
+          "evidence": "The bishop records restarting worship for the Greek community at the Iraga church, without naming which Iraga settlement or dedication. Patara Iraga's budget names a church access road, while Didi Iraga has a standing Saint George church. Keep these leads unmerged pending a better current church-specific source."
+        },
+        {
+          "place": "Ghoubani, Vashlovana and Ertisi",
+          "evidence": "Compare precise sites for Forty Martyrs. The bishop places the restored community near Vashlovana and Ertisi, while a tourism record names an ancient church in Ghoubani without clear services. No distinct current location yet established."
+        },
+        {
+          "place": "Didi Toneti and other historic churches",
+          "evidence": "Current named structure and visitable village approach are verified, but no present worship corroboration found to resolve whether the building operates as a parish."
         }
       ]
     }

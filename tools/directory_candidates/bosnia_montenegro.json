@@ -3710,6 +3710,822 @@
         "https://www.eparhijazt.com/manastiri/manastir-gavrilovo-popovo-polje",
         "https://www.eparhijazt.com/vijesti/bogosluzena/mitropolit-fotije-sluzio-svetu-arhijerejsku-liturgiju-u-manastiru-gavrilovo-kod-brckog"
       ]
+    },
+    "ba-zvornik-tuzla-brcko-venues": {
+      "v": 1,
+      "country": "BA",
+      "checked": "2026-12-16",
+      "scope": "Brčko Deanery venue verification, Diocese of Zvornik and Tuzla",
+      "counts": {
+        "venues_updated": 45,
+        "venues_added": 1,
+        "venue_phone_fields": 8,
+        "venue_email_fields": 4,
+        "confirmed_duplicate_ids": 2
+      },
+      "confirmed_duplicates": [
+        {
+          "retain": "ba-sr-zt-parish-99-site-hram-uspenja-presvete-bogorodice",
+          "parent": "ba-sr-zt-parish-4832",
+          "merge": [
+            "ba-sr-zt-parish-4832-site-hram-rodjenja-presvete-bogorodice",
+            "ba-sr-zt-parish-4832-site-filijalni-hram-grcica"
+          ],
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/brcko-grcica-4-parohija/filijalni-hram-grcica",
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-grcica-4-parohija",
+            "https://www.eparhijazt.com/sr/news/vijesti-iz-eparhije/5157.slava-hrama-uspenja-presvete-bogorodice-u-grcici.html",
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-grcica-1-parohija",
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-grcica-3-parohija"
+          ],
+          "decision": "The live Fourth Grčica parish page owns the detailed filial record of the 1932 Tanasković church. The profile's Nativity heading conflicts with its own original Dormition inscription, the diocesan recurring akathist and Dormition patronal liturgy report, and the First Grčica parish's reference to the Dormition church. The First Parish page cross-references the Third. The latest Third Parish page identifies only the Saint Mark cemetery church at Šumari, which has its own structure and contacts. Preserve the established oldest Dormition record ID under the Fourth Parish's verified active roster. Exclude the two generated copies through the established deduplication mechanism. The separate 1971 Srpska Varoš Dormition cathedral remains distinct."
+        }
+      ],
+      "notes": [
+        "The Third Srpska Varoš parish's unlabelled filial link resolves directly in a full HTTP request and identifies the omitted Saint Nicholas church in the Orthodox City Cemetery. The archived diocesan funeral notice independently distinguishes the cemetery venue from the Dormition cathedral.",
+        "Venue contacts are applied where a site-specific profile names the clergy contact, cathedral or church warden is explicitly identified, or a separate venue listing corroborates the parish voice line. Shared parish addresses are not copied to chapels as their location.",
+        "The Brčko Orthodox church municipality historic website linked from the Altena parish site timed out under HTTP and HTTPS, so no independent website recorded.",
+        "Village and cemetery seats use the name reported by the diocese. Additional exact street numbers were left out where the contact address alone could not establish the venue location.",
+        "Orašje church is a restoration site in the municipality of Orašje, not the settlement called Orašje near Trebinje. No regular services verified. Preserve the existing entry with its rebuilding status.",
+        "The 2026 diocesan Donji Brezik consecration report uses both Christ the Savior and Ascension and describes the same parish church. No duplicate venue created.",
+        "Bukovac's 2024 Bosnia and Herzegovina official gazette records fresco funding and confirms the exact locality. It does not attest to services, so no worship schedule inferred."
+      ],
+      "filial_profile_count": 29,
+      "coverage": [
+        {
+          "id": "ba-sr-zt-parish-81-site-hram-vaznesenja-gospodnjeg-u-bijeloj",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/bosansko-bijelska"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-83-site-hram-preobrazenja-gospodnjeg-u-brezovom-polju",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brezovopoljska"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-86-site-hram-uspenja-presvete-bogorodice-u-brckom",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-srpska-varos-1-parohija",
+            "https://www.urz.gov.ba/download2007.php?id=53#page=125",
+            "https://www.eparhijazt.com/vijesti/specijali/brcko-svecana-akademija-povodom-50-godina-od-osvecenja-crkve-u-srpskoj-varosi"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-99-site-hram-prepodobne-mati-paraskeve-svete-petke-u-grcici",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-grcica-1-parohija",
+            "https://vymaps.com/BA/Crkva-Svete-Petke-150501/",
+            "https://www.eparhijazt.com/vijesti/bogosluzena/mitropolit-fotije-u-grcici-u-crkvi-nema-privilegija-blagodat-pripada-smirenima"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-105-site-hram-svete-velikomucenice-nedelje-u-naselju-kolobara-u-brckom",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-kolobara-grbavica-1-parohija"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-91-site-hram-sabor-svetog-arhangela-gavrila-u-selu-buzekara",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/buzekaracka"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-93-site-hram-svetog-proroka-ilije-u-bukviku",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/bukvicka",
+            "https://www.intratext.com/IXT/SCC0003/_PA.HTM"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-102-site-hram-vaznesenja-gospodnjeg-u-donjem-breziku",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/donjobrezicka-prva",
+            "https://www.eparhijazt.com/sr/news/vijesti-iz-eparhije/-/8806.osvestan-hram-hrista-spasitelja-u-donjem-breziku-kod-brckog.html",
+            "https://vymaps.com/BA/Crkva-Hrista-Spasitelja-150499/"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-108-site-hram-vozdvizenja-casnog-krsta-gospodnjeg-u-loncarima",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/loncarsko-vucilovacka"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-110-site-hram-svetoga-proroka-ilije-u-mrtvici",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/mrtvicka",
+            "https://eparhijazt.com/sr/news/vijesti-iz-eparhije/1796.hramovna-slava-u-mrtvici-kod-lopara.html"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-114-site-hram-rodjenja-presvete-bogorodice-u-obudovcu",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/obudovac-hram-rodjenja-presvete-bogorodice-1-parohija"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-95-site-hram-svetoga-proroka-ilije-u-pelagicevu",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/pelagicevo-hram-svetog-proroka-ilije-1-parohija"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-115-site-hram-prepodobne-mati-paraskeve-svete-petke-u-pipercima",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/piperacka",
+            "https://vymaps.com/BA/Pravoslavna-crkva-Svete-Petke-150482/",
+            "https://gradbijeljina.org/lat/1595.mjesne-zajednice.html"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-117-site-hram-prepodobne-mati-paraskeve-svete-petke-u-porebricama",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/porebricka"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-119-site-hram-sabora-srba-svetitelja-u-selu-potocari-kod-brckog",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/potocarsko-brezicka"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-121-site-hram-svetog-velikomucenika-dimitrija-u-razljevu",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/razljevacka"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-123-site-hram-pokrova-presvete-bogorodice-u-donjem-zabaru",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/covicpoljsko-donjozabarska",
+            "https://www.eparhijazt.com/sr/news/vijesti-iz-eparhije/6446.hramovna-slava-u-donjem-zabaru.html"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-81-site-filijalni-hram-cerik",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/bosansko-bijelska/filijalni-hram-cerik"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-83-site-filijalni-hram-d-bukovica",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/brezovopoljska/filijalni-hram-d-bukovica"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-86-site-filijalni-hram-zovik",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/brcko-srpska-varos-1-parohija/filijalni-hram-zovik"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-4831-site-filijalni-hram-groblje-sumari",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/brcko-grcica-3-parohija/filijalni-hram-groblje-sumari"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-107-site-filijalni-hram-grbavica-sv-ap-petra-i-pavla",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/brcko-kolobara-grbavica-2-parohija/filijalni-hram-grbavica-sv-ap-petra-i-pavla"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-107-site-filijalni-hram-grbavica-svetog-nikole",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/brcko-kolobara-grbavica-2-parohija/filijalni-hram-grbavica-svetog-nikole"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-91-site-filijalni-hram-dubravice-groblje",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/buzekaracka/filijalni-hram-dubravice-groblje"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-91-site-filijalni-hram-pukis",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/buzekaracka/filijalni-hram-pukis"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-93-site-filijalni-hram-bukovac",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/bukvicka/filijalni-hram-bukovac",
+            "https://www.sluzbenilist.ba/page/akt/pytANU6TKCs="
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-93-site-filijalni-hram-spomen-hram-bukvik",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/bukvicka/filijalni-hram-spomen-hram-bukvik"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-108-site-filijalni-hram-vucilovac",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/loncarsko-vucilovacka/filijalni-hram-vucilovac"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-108-site-filijalni-hram-krepsic",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/loncarsko-vucilovacka/filijalni-hram-krepsic"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-110-site-filijalni-hram-bobetino-brdo",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/mrtvicka/filijalni-hram-bobetino-brdo"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-112-site-filijalni-hram-batkusa",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/obudovac-hram-rodjenja-presvete-bogorodice-2-parohija/filijalni-hram-batkusa"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-112-site-filijalni-hram-brvnik",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/obudovac-hram-rodjenja-presvete-bogorodice-2-parohija/filijalni-hram-brvnik"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-95-site-filijalni-hram-pelagicevo-groblje",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/pelagicevo-hram-svetog-proroka-ilije-1-parohija/filijalni-hram-pelagicevo-groblje"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-97-site-filijalni-hram-samarevac",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/pelagicevo-hram-svetog-proroka-ilije-2-parohija/filijalni-hram-samarevac"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-115-site-filijalni-hram-g-bukovica",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/piperacka/filijalni-hram-g-bukovica"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-115-site-filijalni-hram-korenita",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/piperacka/filijalni-hram-korenita",
+            "https://vymaps.com/BA/Hram-Svete-Petke-Trnove-150452/"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-117-site-filijalni-hram-blazevac",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/porebricka/filijalni-hram-blazevac"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-119-site-filijalni-hram-potocari-groblje",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/potocarsko-brezicka/filijalni-hram-potocari-groblje"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-119-site-filijalni-hram-g-brezik",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/potocarsko-brezicka/filijalni-hram-g-brezik"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-119-site-filijalni-hram-g-brezik-groblje",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/potocarsko-brezicka/filijalni-hram-g-brezik-groblje"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-121-site-filijalni-hram-sandici",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/razljevacka/filijalni-hram-sandici"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-121-site-filijalni-hram-slijepcevici",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/razljevacka/filijalni-hram-slijepcevici"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-123-site-filijalni-hram-covic-polje",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/covicpoljsko-donjozabarska/filijalni-hram-covic-polje",
+            "https://www.eparhijazt.com/vijesti/bogosluzena/episkop-fotije-osvestao-zvona-i-krstove-za-hram-u-covic-polju"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-123-site-filijalni-hram-orasje",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/covicpoljsko-donjozabarska/filijalni-hram-orasje",
+            "https://www.eparhijazt.com/sr/news/vijesti-iz-eparhije/6446.hramovna-slava-u-donjem-zabaru.html"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-99-site-hram-uspenja-presvete-bogorodice",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/brcko-grcica-4-parohija/filijalni-hram-grcica",
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-grcica-4-parohija",
+            "https://www.eparhijazt.com/sr/news/vijesti-iz-eparhije/5157.slava-hrama-uspenja-presvete-bogorodice-u-grcici.html"
+          ]
+        }
+      ]
+    },
+    "ba-zvornik-tuzla-bijeljina-contacts": {
+      "v": 1,
+      "country": "BA",
+      "checked": "2026-12-16",
+      "scope": "Bijeljina Deanery, Diocese of Zvornik and Tuzla, parish and autonomous cemetery church contacts",
+      "official_roster": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko",
+      "counts": {
+        "official_linked_entries": 37,
+        "current_parishes": 36,
+        "existing_parish_updates": 35,
+        "existing_cemetery_church_updates": 1,
+        "new_rows": 2,
+        "distinct_phones": 48,
+        "distinct_emails": 30,
+        "exact_shared_website_sections": 2
+      },
+      "records": [
+        {
+          "id": "ba-sr-zt-parish-40",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/amajlijska",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-41",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/balatunsko-velinoselska",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-42",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/batkovic-hram-svetog-save-1-parohija",
+          "phones": 2,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-45",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/batkovic-hram-svetog-save-2-parohija",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-47",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-svetog-vlmc-georgija-1-parohija",
+          "phones": 2,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-48",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-svetog-vlmc-georgija-2-parohija",
+          "phones": 2,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-49",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-svetog-vlmc-georgija-3-parohija",
+          "phones": 2,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-4672",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-svetog-vlmc-georgija-4-parohija",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-50",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-rodjenja-presvete-bogorodice-1-parohija",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-51",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-rodjenja-presvete-bogorodice-2-parohija",
+          "phones": 1,
+          "emails": 0
+        },
+        {
+          "id": "ba-sr-zt-parish-52",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-rodjenja-presvete-bogorodice-3-parohija",
+          "phones": 0,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-4670",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-rodjenja-presvete-bogorodice-4-parohija",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-4851",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-rodjenja-presvete-bogorodice-5-parohija",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-53",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-sv-apostola-petra-i-pavla-1-parohija",
+          "phones": 2,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-54",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-sv-apostola-petra-i-pavla-2-parohija",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-56",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-sv-apostola-petra-i-pavla-3-parohija",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-4753",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-sv-apostola-petra-i-pavla-4-parohija",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-57",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-svetog-vmuc-pantelejmona-1-parohija",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-59",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-svetog-vmuc-pantelejmona-2-parohija",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-58",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-svetog-vmuc-pantelejmona-3-parohija",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-4662",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-svetog-vmuc-pantelejmona-4-parohija",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-bijeljina-fifth-panteleimon-parish",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijelina-svetog-vmuc-pantelejmona-5-parohija",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-60",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/brodacka",
+          "phones": 2,
+          "emails": 0
+        },
+        {
+          "id": "ba-sr-zt-parish-62",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/velika-obarska-hram-svetog-apostola-marka-1-parohija",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-79",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/velika-obarska-hram-svetog-apostola-marka-2-parohija",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-63",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/vrsanska",
+          "phones": 2,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-65",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/gornjocrnjelovacka",
+          "phones": 2,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-66",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/dazdarevacko-trijesnicka",
+          "phones": 1,
+          "emails": 0
+        },
+        {
+          "id": "ba-sr-zt-parish-68",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/dvorovi-hram-sv-vmuc-prokopija-1-parohija",
+          "phones": 2,
+          "emails": 0
+        },
+        {
+          "id": "ba-sr-zt-parish-4633",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/dvorovi-hram-sv-vmuc-prokopija-2-parohija",
+          "phones": 2,
+          "emails": 0
+        },
+        {
+          "id": "ba-sr-zt-parish-69",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/donjocrnjelovacka",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-70",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/ljeljenacka",
+          "phones": 2,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-72",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/medjasansko-trnjacanska",
+          "phones": 2,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-74",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/novodvorovska",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-4847",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/popovljanska",
+          "phones": 2,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-77",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/cadjavicka",
+          "phones": 2,
+          "emails": 0
+        }
+      ],
+      "decisions": [
+        "The current deanery roster links 36 proper parish bodies and one autonomous cemetery church. The introductory 31-parish count predates new roles and was not reused as current total.",
+        "The new Fifth Saint Panteleimon Parish uses the same Krušik church as its first four sister parishes. Published as a new 2026 parish body only. Its official mobile and email were checked against the live Vinska profile, which now names Bojan Mitrić and publishes different contacts.",
+        "The two Crnjelovo parish communities each have a dedicated section on their shared church website. Its upper-parish contact agrees with the current diocesan roster. The lower-parish contact on that website is historical and also appears in the current Fourth Peter and Paul Parish profile. The lower parish uses the current official Vaso Popović phone and email.",
+        "Pučile was recognised as an autonomous church in 2020 in its profile and is separately listed on the deanery roster. Keep its existing stable cemetery church ID and place it directly in the deanery.",
+        "Dvorovi Second Parish address and both phones were confirmed in both URL generations. The HTML content extraction does not capture this variant reliably.",
+        "A few parish pages display a truncated landline only as +387 55; these values and blank mailbox fields were excluded. Published Warden contacts are evidence for the subsequent venue review but do not establish street addresses of churches."
+      ]
+    },
+    "ba-zvornik-tuzla-bijeljina-venues": {
+      "v": 1,
+      "country": "BA",
+      "checked": "2026-12-16",
+      "scope": "Bijeljina Deanery parish venues and independent monasteries in the Bijeljina area",
+      "counts": {
+        "venues_updated": 33,
+        "parish_venues_updated": 28,
+        "monasteries_updated": 5,
+        "new_recurring_venues": 2,
+        "phones_on_venues": 15,
+        "emails_on_venues": 4,
+        "venue_websites": 2
+      },
+      "decisions": [
+        "Pučile's independent cemetery church was enriched in the Bijeljina contacts packet and is excluded from overlapping venue writes.",
+        "The newly consecrated permanent summer altar in Velika Obarska has a distinct dedication and the diocese explicitly designates it for recurring summer worship.",
+        "The Saint Sergius lower church at Pet Jezera is distinguished from Saint Paraskeva's upper church by the diocesan monastery profile. Two separately reported worship services establish use of the crypt church.",
+        "Municipal tourism provides the current public visitor addresses of Saint George Church, the Nativity Cathedral, Saint Panteleimon, Brodac and Gornje Crnjelovo. Office addresses are not automatically treated as church addresses.",
+        "Saints Peter and Paul is an existing church. The October 2026 consecration applied to the renovated extension. First parish address is not presumed to be the church entrance. The published clergy contact is cross-identified as the church warden in the diocesan report.",
+        "Municipal tourism names a Saint Panteleimon venue mobile that agrees with the official Fourth Parish profile. Saint Panteleimon's First Parish history still says construction is underway, but dated services are confirmed.",
+        "The Međaši worship evidence confirms a liturgy despite its incomplete building. Its annual feast is distinct from the Trnjaci parish church. No completion or service status inferred for Triješnica.",
+        "The current Novodvorovska filial profile identifies Saint Mark cemetery church as under construction. A November 2026 notice confirms the named cemetery exists, but gives no church completion status.",
+        "The lower branch of the Crnjelovo church website contains historical contact details. Link the exact lower church section and omit its obsolete contact; the new contact for that parish is in the separate Bijeljina contacts packet."
+      ],
+      "sources_verified": [
+        {
+          "id": "ba-sr-zt-parish-40-site-hram-presvete-trojice-u-amajlijama",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/amajlijska"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-41-site-hram-sveta-tri-jerarha-u-balatunu",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/balatunsko-velinoselska"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-42-site-hram-svetoga-save-u-batkovicu",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/batkovic-hram-svetog-save-1-parohija"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-47-site-hram-svetog-velikomucenika-georgija-u-bijeljini",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-svetog-vlmc-georgija-1-parohija",
+            "https://bijeljinaturizam.com/en/plan-your-visit/topic/religious-heritage/",
+            "https://www.eparhijazt.com/sr/news/zapisi/parohijski-hramovi/5595.jedna-od-najstarijih-bijeljinskih-gradevina-hram-svetog-dorda-.html"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-50-site-saborni-hram-rodjenja-presvete-bogorodice-u-bijeljini",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-rodjenja-presvete-bogorodice-1-parohija",
+            "https://bijeljinaturizam.com/en/plan-your-visit/topic/religious-heritage/",
+            "https://spc.rs/sr/news/iz-zivota-crkve/-/12317.mitropolit-fotije-ziveci-u-ljubavi-prema-bogu-i-prema-drugom-coveku-ispunjavamo-blagoslov-bozica.html"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-53-site-hram-svetih-apostola-petra-i-pavla-u-bijeljini",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-sv-apostola-petra-i-pavla-1-parohija",
+            "https://www.eparhijazt.com/vijesti/bogosluzena/osvestan-obnovljeni-i-prosireni-hram-svetih-apostola-petra-i-pavla-u-bijeljini"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-57-site-hram-svetog-velikomucenika-pantelejmona-u-bijeljini-krusik",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-svetog-vmuc-pantelejmona-1-parohija",
+            "https://bijeljinaturizam.com/en/plan-your-visit/topic/religious-heritage/",
+            "https://www.bijeljina.org/novosti/133013/64/Hram-Svetog-Pantelejmona-u-Bijeljini-proslavio-krsnu-slavu-uz-veliki-broj-vjernika.html"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-60-site-hram-svetog-arhangela-mihaila-sabor-svetog-arhangela-mihaila-u-brodcu",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/brodacka",
+            "https://bijeljinaturizam.com/en/plan-your-visit/topic/religious-heritage/"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-62-site-hram-svetog-apostola-i-jevandjeliste-marka-u-velikoj-obarskoj",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/velika-obarska-hram-svetog-apostola-marka-1-parohija",
+            "https://bijeljinaturizam.com/en/plan-your-visit/topic/religious-heritage/"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-63-site-hram-svetoga-save-u-vrsanima",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/vrsanska"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-65-site-hram-vaznesenja-gospodnjeg-u-gornjem-crnjelovu",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/gornjocrnjelovacka",
+            "https://www.crnjelovo.org/index.php?sekcija=gornje&strana=gornje",
+            "https://bijeljinaturizam.com/en/plan-your-visit/topic/religious-heritage/"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-66-site-hram-sabora-srpskih-svetitelja-u-dazdarevu",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/dazdarevacko-trijesnicka"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-68-site-hram-svetog-velikomucenika-prokopija-u-dvorovima",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/dvorovi-hram-sv-vmuc-prokopija-1-parohija"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-69-site-hram-rodjenja-presvete-bogorodice-u-donjem-crnjelovu",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/donjocrnjelovacka",
+            "https://www.crnjelovo.org/index.php?sekcija=donje&strana=donje"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-70-site-hram-presvete-trojice-u-ljeljenci",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/ljeljenacka"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-72-site-hram-svetog-proroka-ilije-u-trnjacima",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/medjasansko-trnjacanska"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-74-site-hram-rodjenja-svetog-jovana-krstitelja-u-novim-dvorovima",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/novodvorovska"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-4847-site-hram-vaskrsenja-hristovog",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/popovljanska"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-77-site-hram-svetoga-proroka-ilije-u-selu-donja-cadjavica",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/cadjavicka"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-42-site-filijalni-hram-groblje-batkovic",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/batkovic-hram-svetog-save-1-parohija/filijalni-hram-groblje-batkovic"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-45-site-filijalni-hram-ostojicevo",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/batkovic-hram-svetog-save-2-parohija/filijalni-hram-ostojicevo"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-63-site-filijalni-hram-d-magnojevic",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/vrsanska/filijalni-hram-d-magnojevic"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-66-site-filijalni-hram-trijesnica",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/dazdarevacko-trijesnicka/filijalni-hram-trijesnica"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-70-site-filijalni-hram-obarska-bukovica",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/ljeljenacka/filijalni-hram-obarska-bukovica"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-72-site-filijalni-hram-medjasi",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/medjasansko-trnjacanska/filijalni-hram-medjasi",
+            "https://www.eparhijazt.com/sr/news/vijesti-iz-eparhije/1774.hramovna-slava-u-medasima.html"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-74-site-filijalni-hram-groblje",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/novodvorovska/filijalni-hram-groblje",
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/novodvorovska"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-77-site-filijalni-hram-d-dragaljevac",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/cadjavicka/filijalni-hram-d-dragaljevac"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-77-site-filijalni-hram-gradac",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/cadjavicka/filijalni-hram-gradac"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-monastery-manastir-svetog-vasilija-ostroskog",
+          "sources": [
+            "https://www.eparhijazt.com/manastiri/manastir-svetog-vasilija-ostroskog",
+            "https://bijeljinaturizam.com/en/places/hram-sv-vasilija/"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-monastery-manastir-svete-petke-pet-jezera",
+          "sources": [
+            "https://www.eparhijazt.com/manastiri/manastir-svete-petke-pet-jezera",
+            "https://bijeljinaturizam.com/en/plan-your-visit/topic/religious-heritage/"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-monastery-manastir-svetog-nikolaja-mirlikijskog",
+          "sources": [
+            "https://www.eparhijazt.com/manastiri/manastir-svetog-nikolaja-mirlikijskog"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-monastery-manastir-dragaljevac",
+          "sources": [
+            "https://www.eparhijazt.com/manastiri/manastir-dragaljevac"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-monastery-manastir-casnog-krsta",
+          "sources": [
+            "https://www.eparhijazt.com/manastiri/manastir-casnog-krsta",
+            "https://bijeljinaturizam.com/en/plan-your-visit/topic/religious-heritage/"
+          ]
+        }
+      ]
     }
   }
 }

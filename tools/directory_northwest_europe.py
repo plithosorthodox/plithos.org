@@ -505,6 +505,28 @@ def payload_countries(payload):
     return [payload["country"]]
 
 
+JAPAN_OCU_ROW = {'id': 'jp-ocu-tokyo-st-jude',
+ 'parent': 'ukraine-ocu',
+ 'kind': 'parish',
+ 'rank': 'Mission',
+ 'country': 'JP',
+ 'name': 'St. Jude Ukrainian Orthodox Mission in Tokyo',
+ 'local': 'Українська Православна Місійна Церква св. Юда',
+ 'dedication': 'Saint Jude',
+ 'address': ["St. Alban's Anglican-Episcopal Church",
+             '3-6-25 Shiba-Koen, Minato-ku, Tokyo 105-0011'],
+ 'site': 'https://www.stjude.jp/',
+ 'services': ['First and third Sundays at 1:00 p.m.'],
+ 'languages': ['Japanese', 'Ukrainian', 'English'],
+ 'sources': ['https://www.ocuusa.com/parishes',
+             'https://www.stjude.jp/contact.html',
+             'https://www.saintalbans.jp/StJude-OCU'],
+ 'cite': ['https://www.ocuusa.com/parishes', 'https://www.stjude.jp/contact.html'],
+ 'contact_sources': ['https://www.stjude.jp/contact.html'],
+ 'contact_checked': '2026-12-16',
+ 'emails': ['mission@stjude.jp'],
+ 'checked': '2026-12-16'}
+
 def build():
     payloads = {}
     countries = {}
@@ -639,20 +661,24 @@ def build():
             raise ValueError("%s is not a Cypriot Antiochian row" % row_id)
         row_ids.add(row_id)
         payload["rows"].append(row)
-    # The OCU vicariate spans Europe and Australia. This module already owns
+    # The OCU vicariate includes Australia and Japan. This module already owns
     # its shared payload, so append the Australian official-directory rows
     # here rather than creating a second branch owner in Oceania.
     parent = "ukraine-ocu"
     payload = payloads[parent]
-    countries[parent].add("AU")
-    for row in directory_australia.build()[parent]:
-        row_id = row.get("id")
-        if not row_id or row_id in row_ids:
-            raise ValueError("duplicate or missing row id: %s" % row_id)
-        if row.get("parent") != parent or row.get("country") != "AU":
-            raise ValueError("%s is not an Australian OCU row" % row_id)
-        row_ids.add(row_id)
-        payload["rows"].append(row)
+    for country, rows in (
+        ("AU", directory_australia.build()[parent]),
+        ("JP", [JAPAN_OCU_ROW]),
+    ):
+        countries[parent].add(country)
+        for row in rows:
+            row_id = row.get("id")
+            if not row_id or row_id in row_ids:
+                raise ValueError("duplicate or missing row id: %s" % row_id)
+            if row.get("parent") != parent or row.get("country") != country:
+                raise ValueError("%s does not match its OCU branch" % row_id)
+            row_ids.add(row_id)
+            payload["rows"].append(row)
     # Apply the European eparchy's cross-border deanery assignments after
     # assembling the national parish lists.
     europe = payloads["mk-europe"]["rows"]
@@ -686,9 +712,9 @@ def build():
         else:
             payload["countries"] = scope
     row_count = sum(len(p["rows"]) for p in payloads.values())
-    if len(payloads) != 495 or row_count != 40427:
+    if len(payloads) != 496 or row_count != 40464:
         raise ValueError(
-            "combined country branches must publish 495 parents and 40427 "
+            "combined country branches must publish 496 parents and 40464 "
             "rows, got %d parents and %d rows" %
             (len(payloads), row_count))
     return dict(sorted(payloads.items()))

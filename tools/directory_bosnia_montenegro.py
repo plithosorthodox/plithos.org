@@ -9220,6 +9220,98 @@ ROWS['sr-zvornik-tuzla'].extend([
     },
 ])
 
+ROWS['sr-zvornik-tuzla'][0:0] = [
+    {
+        'id': 'ba-sr-zt-bijeljina-deanery',
+        'parent': 'sr-zvornik-tuzla',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Bijeljina Deanery',
+        'local': 'Архијерејско намјесништво бијељинско',
+        'seat': 'Bijeljina',
+        'country': 'BA',
+        'address': ['Svetoga Save 125', '76300 Bijeljina', 'Bosnia and Herzegovina'],
+        'founded': '1913',
+        'sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko',
+         'https://www.eparhijazt.com/eparhija/namjesnistva'],
+        'checked': '2026-12-16',
+        'phones': ['+387 65 536 094', '+387 55 209 449'],
+        'emails': ['ljubobogdanovic@yahoo.com'],
+        'contact_sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko'],
+        'contact_checked': '2026-12-16',
+    },
+]
+
+ROWS['sr-zvornik-tuzla'].extend([
+    {
+        'id': 'ba-sr-zt-brcko-srpska-varos-saint-nicholas-cemetery',
+        'kind': 'parish',
+        'rank': 'Cemetery Church',
+        'parent': 'ba-sr-zt-parish-89',
+        'country': 'BA',
+        'name': 'Cemetery Church of the Translation of the Relics of Saint Nicholas',
+        'local': 'Храм преноса моштију Светог Николаја Мирликијског',
+        'seat': 'Orthodox City Cemetery, Srpska Varoš, Brčko',
+        'sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/brcko-srpska-varos-3-parohija/filijalni-hram',
+         'https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-srpska-varos-3-parohija',
+         'https://www.eparhijazt.com/sr/news/vijesti-iz-eparhije/309.upokojio-se-u-gospodu-prota-milivoje-nenic.html'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'ba-sr-zt-bijeljina-fifth-panteleimon-parish',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'country': 'BA',
+        'name': 'Bijeljina Fifth Parish of Saint Panteleimon',
+        'local': 'Бијељина - Светог вмуч. Пантелејмона 5. парохија',
+        'seat': 'Krušik, Bijeljina',
+        'parent': 'ba-sr-zt-bijeljina-deanery',
+        'address': ['76300 Bijeljina', 'Bosnia and Herzegovina'],
+        'sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijelina-svetog-vmuc-pantelejmona-5-parohija',
+         'https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko'],
+        'checked': '2026-12-16',
+        'phones': ['+387 66 706 530'],
+        'emails': ['spcvinska@gmail.com'],
+        'contact_sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijelina-svetog-vmuc-pantelejmona-5-parohija'],
+        'contact_checked': '2026-12-16',
+        'founded': '2026',
+    },
+])
+
+ROWS['sr-zvornik-tuzla'].extend([
+    {
+        'id': 'ba-sr-zt-bijeljina-velika-obarska-nativity-summer-altar',
+        'parent': 'ba-sr-zt-parish-62',
+        'kind': 'parish',
+        'rank': 'Chapel',
+        'country': 'BA',
+        'name': 'Summer Altar of the Nativity of the Theotokos',
+        'local': 'Летњи олтар Рођења Пресвете Богородице',
+        'seat': 'Velika Obarska, Bijeljina',
+        'sources': ['https://eparhijazt.com/sr/news/vijesti-iz-eparhije/bogosluzenja/8816.mitropolit-fotije-u-velikoj-obarskoj-nasa-snaga-je-u-veri,-duhovnom-jedinstvu-i-vernosti-jevandelju.html',
+         'https://bijeljinaturizam.com/en/plan-your-visit/topic/religious-heritage/',
+         'https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/velika-obarska-hram-svetog-apostola-marka-1-parohija'],
+        'checked': '2026-12-16',
+        'notes': 'Consecrated in 2026 for summer services at the Church of Saint Mark.',
+    },
+    {
+        'id': 'ba-sr-zt-bijeljina-pet-jezera-saint-sergius-crypt',
+        'parent': 'ba-sr-zt-monastery-manastir-svete-petke-pet-jezera',
+        'kind': 'parish',
+        'rank': 'Chapel',
+        'country': 'BA',
+        'name': 'Saint Sergius of Radonezh Crypt Church',
+        'local': 'Доњи храм Светог Сергија Радоњешког',
+        'seat': 'Pet Jezera, Bijeljina',
+        'address': ['Mučenika Romanovih bb', '76300 Bijeljina', 'Bosnia and Herzegovina'],
+        'sources': ['https://www.eparhijazt.com/manastiri/manastir-svete-petke-pet-jezera',
+         'https://pravoslavie.ru/67589.html',
+         'https://pravoslavie.ru/68289.html'],
+        'checked': '2026-12-16',
+        'notes': 'Lower church of Saint Paraskeva Monastery.',
+    },
+])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_bosnia_montenegro_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -9233,12 +9325,23 @@ for _id, _update in CONTACT_REVIEW.items():
 for _parent in ("sr-bihac-petrovac", "sr-banja-luka"):
     ROWS[_parent].sort(key=lambda row: "parent" in CONTACT_REVIEW.get(row["id"], {}))
 
-# The present parish roster explicitly places Jelanjska under the Resurrection parish.
-# Keep the filial site after its newly recorded parent in the published hierarchy.
-_jelanjska = _contact_rows["ba-sr-zt-parish-202-site-filijalni-hram-jelanjska"]
+# The eparchial profiles independently identify the current parents of these filial sites.
 _zvornik_rows = ROWS["sr-zvornik-tuzla"]
-_zvornik_rows.remove(_jelanjska)
-_zvornik_rows.insert(_zvornik_rows.index(_contact_rows[_jelanjska["parent"]]) + 1, _jelanjska)
+for _id in (
+    "ba-sr-zt-parish-202-site-filijalni-hram-jelanjska",
+    "ba-sr-zt-parish-99-site-hram-uspenja-presvete-bogorodice",
+):
+    _site = _contact_rows[_id]
+    _zvornik_rows.remove(_site)
+    _zvornik_rows.insert(_zvornik_rows.index(_contact_rows[_site["parent"]]) + 1, _site)
+
+# The two additional profiles describe the same 1932 Grčica Dormition Church.
+# Retain the first identity, now under the current Fourth Parish.
+for _id in (
+    "ba-sr-zt-parish-4832-site-hram-rodjenja-presvete-bogorodice",
+    "ba-sr-zt-parish-4832-site-filijalni-hram-grcica",
+):
+    _zvornik_rows.remove(_contact_rows[_id])
 
 
 ENGLISH_NAMES = {
@@ -9255,7 +9358,7 @@ EXPECTED = {
     "sr-milesevo": 19,
     "sr-montenegro-littoral": 189,
     "sr-zahumlje-herzegovina": 96,
-    "sr-zvornik-tuzla": 616,
+    "sr-zvornik-tuzla": 619,
 }
 
 

@@ -3292,10 +3292,24 @@
       "მანგლისისა და თეთრიწყაროს"
     ],
     "sources": [
-      "https://patriarchate.ge/",
-      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
-      "https://tabula.ge/ge/news/556903-sakartvelos-sapatriarkom-sinodis-skhdomis-okmi"
-    ]
+      "https://patriarchate.ge/sinodi/member/5",
+      "https://georgianencyclopedia.ge/ka/form/29788",
+      "https://orthodoxy.ge/tsnobarebi/eparqiebi.htm"
+    ],
+    "address": [
+      "საკათედრო ტაძარი",
+      "მანგლისი 2309"
+    ],
+    "address_source": "https://patriarchate.ge/sinodi/member/5",
+    "phones": [
+      "+995 32 233 18 10",
+      "+995 599 18 10 97"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://patriarchate.ge/sinodi/member/5"
+    ],
+    "checked": "2026-12-16"
   },
   "ge-marneuli": {
     "founded": [

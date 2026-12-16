@@ -2356,14 +2356,14 @@ EXPECTED = {
     "bg-western-central-europe": 6,
     "ep-spain": 61,
     "ge-western-europe": 11,
-    "ro-spain": 186,
+    "ro-spain": 187,
     "ru-archdiocese-western-europe": 2,
     "ru-great-britain-and-western-europe-rocor": 2,
     "ru-spain-and-portugal": 46,
     "sr-western-europe": 20,
     "ukraine-uoc": 3,
 }
-EXPECTED_COUNTRIES = {"ES": 267, "GI": 1, "PT": 69}
+EXPECTED_COUNTRIES = {"ES": 268, "GI": 1, "PT": 69}
 ROWS['ge-western-europe'].extend([
     {
         'id': 'es-ge-arnedo-saint-george',
@@ -3121,6 +3121,28 @@ ROWS['ro-spain'][0:0] = [
         'contact_sources': ['https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa',
          'https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania',
          'https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/318-octombrie-2026/4108-comunicat-de-presa-parohia-getafe'],
+    },
+]
+
+ROWS['ro-spain'][0:0] = [
+    {
+        'id': 'es-ro-deanery-castilla-la-mancha',
+        'country': 'ES',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'parent': 'ro-spain',
+        'name': 'Romanian Orthodox Deanery of Castilla-La Mancha',
+        'local': 'Protopopiatul Castilla la Mancha',
+        'sources': ['https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa',
+         'https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/318-octombrie-2026/4100-sedinta-de-toamna-a-protopopiatului-de-castilla-la-mancha',
+         'https://www.apostolia.eu/articol_2914/parohia-sf--cuv--dionisie-exiguuldin-localitatea-albacete-imbracata-in-haina-de-sarbatoare-la-10-ani-de-la-infiintare.html'],
+        'checked': '2026-12-16',
+        'phones': ['+34 661 177 722'],
+        'emails': ['parohiatalavera@yahoo.com'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa',
+         'https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/318-octombrie-2026/4100-sedinta-de-toamna-a-protopopiatului-de-castilla-la-mancha',
+         'https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania'],
     },
 ]
 

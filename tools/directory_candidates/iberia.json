@@ -24,9 +24,9 @@
       "total": 11
     },
     "ro-spain": {
-      "ES": 168,
+      "ES": 169,
       "PT": 18,
-      "total": 186
+      "total": 187
     },
     "ru-archdiocese-western-europe": {
       "ES": 2,
@@ -53,9 +53,9 @@
       "PT": 1,
       "total": 3
     },
-    "ES": 267,
+    "ES": 268,
     "PT": 69,
-    "total": 337,
+    "total": 338,
     "GI": 1
   },
   "candidates": [
@@ -1807,6 +1807,127 @@
           "es-ro-pinto",
           "es-ro-san-martin-de-la-vega",
           "es-ro-valdemoro"
+        ]
+      }
+    },
+    "es-ro-castilla-la-mancha-contacts-combined": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "findings": [
+        {
+          "id": "es-ro-deanery-castilla-la-mancha",
+          "finding": "Current October 2026 clergy gathering and administrative roster confirm Cristian Suciu. Thirteen exact parish affiliations map from current and prior diocesan and patriarchate reporting. Three branches are subordinate to their respective parishes, including current Manzanares under Valdepeñas. The Madrid cathedral and Cenicientos monastery are separate diocesan rows.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/318-octombrie-2026/4100-sedinta-de-toamna-a-protopopiatului-de-castilla-la-mancha",
+            "https://www.apostolia.eu/articol_2914/parohia-sf--cuv--dionisie-exiguuldin-localitatea-albacete-imbracata-in-haina-de-sarbatoare-la-10-ani-de-la-infiintare.html",
+            "https://basilica.ro/e%25CB%259Cedinta-de-protopopiat-in-castilla-la-mancha/",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2018/177-aprilie-2018/1557-slujba-invierii-locatii-si-orar-episcopia-spaniei-si-portugaliei",
+            "https://timpulcredintei.ro/hramul-parohiei-sfanta-m-mc-varvara-din-villarrubia-de-los-ojos-spania/",
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+          ]
+        },
+        {
+          "id": "es-ro-alcala-del-jucar-casa-ibanez",
+          "finding": "September 2026 parish announcement confirms public contact and purchase of Calle Cenizate 4 for future worship in Casas-Ibáñez, still requiring renovation. The current diocesan worship place remains Calle Santa Catalina 56. The roster has a copied postcode 02210, while government sources consistently give 02200 for Casas-Ibáñez.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/317-septembrie-2026/4064-comunicat-de-presa-parohia-alcala-del-jucar",
+            "https://www.obispadoortodoxo.es/images/2026/09/29/IMG-20260929-WA0000.jpg",
+            "https://www.caritas.es/albacete/te-ayudamos/"
+          ]
+        },
+        {
+          "id": "es-ro-tarancon",
+          "finding": "September 2026 parish announcement in a press-release image prints a Gmail address, confirming exact mailbox and correcting the malformed diocesan Yahoo address. Regional government tourism confirms the chapel remains the parish worship location despite another institutional part being repurposed.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/317-septembrie-2026/4054-comunicat-de-presa-parohia-tarancon",
+            "https://www.obispadoortodoxo.es/images/2026/09/10/Comunicat-de-pres.jpg",
+            "https://www.turismocastillalamancha.es/es/cultura-y-patrimonio/monumentos/cuenca/monasterio-de-los-padres-somascos-de-tarancon"
+          ]
+        },
+        {
+          "id": "es-ro-toledo",
+          "finding": "The diocesan listed Blogspot www form fails. Bare HTTPS answered as the exact parish with the same current worship address. Official roster supplies current public contact.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/318-octombrie-2026/4100-sedinta-de-toamna-a-protopopiatului-de-castilla-la-mancha",
+            "https://bisericaortodoxatoledo.blogspot.com/"
+          ]
+        },
+        {
+          "id": "es-ro-villarrobledo",
+          "finding": "2026 Orthodox diocesan report directly confirms pastor and activity. Listed email domain is malformed, and no published correction was found. Hold email while adding verified parish phone and address.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/315-iulie-2026/4007-parohia-villarrobledo-15-ani-de-la-infiintare"
+          ]
+        },
+        {
+          "id": "es-ro-manzanares",
+          "finding": "Historically identified as St George of Chozeba parish in archived diocesan Paschal listing, now explicitly filial under Valdepeñas in current roster. Current exact street and supervising contact from the same directory.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2018/177-aprilie-2018/1557-slujba-invierii-locatii-si-orar-episcopia-spaniei-si-portugaliei"
+          ]
+        },
+        {
+          "id": "es-ro-iniesta",
+          "finding": "Current official listing verifies affiliation but does not name a visit street. Keep city and phone/email.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/317-septembrie-2026/4064-comunicat-de-presa-parohia-alcala-del-jucar"
+          ]
+        },
+        {
+          "id": "es-ro-quintanar-del-rey",
+          "finding": "Current official listing verifies affiliation but does not name a visit street. Keep city and phone/email.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2018/177-aprilie-2018/1557-slujba-invierii-locatii-si-orar-episcopia-spaniei-si-portugaliei"
+          ]
+        },
+        {
+          "id": "es-ro-madrid-catedrala-episcopala",
+          "finding": "Current diocesan notice and Patriarchate newspaper confirm direct cathedral public contact and current physical location; not the old Plaza Madre Molas venue.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/317-septembrie-2026/4066-comunicat-de-presa-catedrala-episcopala",
+            "https://ziarullumina.ro/actualitate-religioasa/stiri/evidentierea-stilului-brancovenesc-al-catedralei-episcopale-din-madrid-209588.html"
+          ]
+        },
+        {
+          "id": "es-ro-cenicientos-monastery",
+          "finding": "Two public monastic role phones verified. No own site or email verified. Work in the monastery church does not change the monastery visit address.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/316-august-2026/4044-ps-teofil-de-iberia-la-manastirea-cenicientos",
+            "https://www.mitropolia.eu/ro/site/389/"
+          ]
+        }
+      ],
+      "verified_deanery": {
+        "id": "es-ro-deanery-castilla-la-mancha",
+        "sources": [
+          "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+          "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/318-octombrie-2026/4100-sedinta-de-toamna-a-protopopiatului-de-castilla-la-mancha",
+          "https://www.apostolia.eu/articol_2914/parohia-sf--cuv--dionisie-exiguuldin-localitatea-albacete-imbracata-in-haina-de-sarbatoare-la-10-ani-de-la-infiintare.html"
+        ],
+        "direct_children": [
+          "es-ro-albacete",
+          "es-ro-alcala-del-jucar-casa-ibanez",
+          "es-ro-alcazar-de-san-juan",
+          "es-ro-ciudad-real",
+          "es-ro-cuenca",
+          "es-ro-la-roda",
+          "es-ro-talavera-de-la-reina",
+          "es-ro-tarancon",
+          "es-ro-toledo",
+          "es-ro-tomelloso",
+          "es-ro-valdepenas",
+          "es-ro-villarrubia-de-los-ojos",
+          "es-ro-villarrobledo"
         ]
       }
     }

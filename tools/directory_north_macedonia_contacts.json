@@ -63,6 +63,75 @@
       "info@bigorski.org.mk"
     ]
   },
+  "mk-bitola-cathedral-first-parish": {
+    "parent": "mk-bitola-deanery",
+    "sources": [
+      "https://www.pppe.mk/bitolsko-namesnistvo/soboren-hram-sv-dimitrij/"
+    ],
+    "seat": "Bitola",
+    "checked": "2026-12-16"
+  },
+  "mk-bitola-cathedral-fourth-parish": {
+    "parent": "mk-bitola-deanery",
+    "sources": [
+      "https://www.pppe.mk/bitolsko-namesnistvo/soboren-hram-sv-dimitrij/"
+    ],
+    "seat": "Bitola",
+    "checked": "2026-12-16",
+    "phones": [
+      "+389 78 269 581"
+    ],
+    "contact_sources": [
+      "https://www.pppe.mk/bitolsko-namesnistvo/soboren-hram-sv-dimitrij/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "mk-bitola-cathedral-second-parish": {
+    "parent": "mk-bitola-deanery",
+    "sources": [
+      "https://www.pppe.mk/bitolsko-namesnistvo/soboren-hram-sv-dimitrij/"
+    ],
+    "seat": "Bitola",
+    "checked": "2026-12-16",
+    "phones": [
+      "+389 75 754 955"
+    ],
+    "contact_sources": [
+      "https://www.pppe.mk/bitolsko-namesnistvo/soboren-hram-sv-dimitrij/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "mk-bitola-cathedral-third-parish": {
+    "parent": "mk-bitola-deanery",
+    "sources": [
+      "https://www.pppe.mk/bitolsko-namesnistvo/soboren-hram-sv-dimitrij/"
+    ],
+    "seat": "Bitola",
+    "checked": "2026-12-16",
+    "phones": [
+      "+389 75 352 327"
+    ],
+    "contact_sources": [
+      "https://www.pppe.mk/bitolsko-namesnistvo/soboren-hram-sv-dimitrij/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "mk-bitola-demetrius-cathedral": {
+    "parent": "mk-bitola-deanery",
+    "sources": [
+      "https://www.pppe.mk/bitolsko-namesnistvo/soboren-hram-sv-dimitrij/",
+      "https://ceipa.pmf.ukim.mk/mk/node/164"
+    ],
+    "seat": "Bitola",
+    "checked": "2026-12-16",
+    "phones": [
+      "+389 47 202 345"
+    ],
+    "contact_sources": [
+      "https://www.pppe.mk/bitolsko-namesnistvo/soboren-hram-sv-dimitrij/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "mk-debar-paraskeva": {
     "parent": "mk-dke-debar-deanery"
   },

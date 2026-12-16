@@ -1931,6 +1931,46 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-cemetery-church-pucile": {
+    "name": "Cemetery Church of the Translation of the Relics of Saint Stephen the Archdeacon",
+    "local": "Храм преноса моштију Светог првомученика и архиђакона Стефана",
+    "seat": "Pučile City Cemetery, Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/groblje-pucile-hram-prenosa-mostiju-sv-prvomuc-arhidj-stefana",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 541 407"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/groblje-pucile-hram-prenosa-mostiju-sv-prvomuc-arhidj-stefana"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-monastery-manastir-casnog-krsta": {
+    "name": "Holy Cross Monastery in Suvo Polje",
+    "local": "Манастир Часног Крста",
+    "seat": "Suvo Polje, Bijeljina",
+    "address": [
+      "Suvo Polje bb",
+      "76321 Bijeljina",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-casnog-krsta",
+      "https://bijeljinaturizam.com/en/plan-your-visit/topic/religious-heritage/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 374 937"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-casnog-krsta"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "ba-sr-zt-monastery-manastir-donja-bisnja": {
     "name": "Protection of the Theotokos Monastery in Donja Bišnja",
     "local": "Манастир Покрова Пресвете Богородице у Доњој Бишњи",
@@ -1973,6 +2013,27 @@
     ],
     "contact_sources": [
       "https://www.eparhijazt.com/manastiri/manastir-donji-detlak"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-monastery-manastir-dragaljevac": {
+    "name": "Dragaljevac Monastery of the Archangel Gabriel",
+    "local": "Манастир Драгаљевац",
+    "seat": "Gornji Dragaljevac, Bijeljina",
+    "address": [
+      "Gornji Dragaljevac 65",
+      "76323 Dragaljevac",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-dragaljevac"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 55 373 125"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-dragaljevac"
     ],
     "contact_checked": "2026-12-16"
   },
@@ -2115,6 +2176,75 @@
     ],
     "checked": "2026-12-16"
   },
+  "ba-sr-zt-monastery-manastir-svete-petke-pet-jezera": {
+    "name": "Saint Paraskeva Monastery at Pet Jezera",
+    "local": "Манастир Свете Петке - Пет језера",
+    "seat": "Pet Jezera, Bijeljina",
+    "address": [
+      "Mučenika Romanovih bb",
+      "76300 Bijeljina",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-svete-petke-pet-jezera",
+      "https://bijeljinaturizam.com/en/plan-your-visit/topic/religious-heritage/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 55 251 380"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-svete-petke-pet-jezera"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-monastery-manastir-svetog-nikolaja-mirlikijskog": {
+    "name": "Saint Nicholas of Myra Monastery",
+    "local": "Манастир Светог Николаја Мирликијског",
+    "seat": "Etno-selo Stanišići, Bijeljina",
+    "address": [
+      "Pavlovića put bb",
+      "Etno-selo Stanišići",
+      "76300 Bijeljina",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-svetog-nikolaja-mirlikijskog"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 55 355 310"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-svetog-nikolaja-mirlikijskog"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-monastery-manastir-svetog-vasilija-ostroskog": {
+    "name": "Saint Basil of Ostrog Monastery",
+    "local": "Манастир Светог Василија Острошког",
+    "seat": "Bijeljina",
+    "address": [
+      "Patrijarha Pavla 40",
+      "76300 Bijeljina",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-svetog-vasilija-ostroskog",
+      "https://bijeljinaturizam.com/en/places/hram-sv-vasilija/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 55 201 791"
+    ],
+    "emails": [
+      "ostroskibn@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-svetog-vasilija-ostroskog"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-101": {
     "name": "Grčica Second Parish of Saint Paraskeva",
     "local": "Брчко (Грчица) 2. парохија",
@@ -2165,6 +2295,23 @@
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/donjobrezicka-prva"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-102-site-hram-vaznesenja-gospodnjeg-u-donjem-breziku": {
+    "name": "Church of the Ascension of the Lord",
+    "local": "Храм Вазнесења Господњег",
+    "seat": "Donji Brezik, Brčko",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/donjobrezicka-prva",
+      "https://www.eparhijazt.com/sr/news/vijesti-iz-eparhije/-/8806.osvestan-hram-hrista-spasitelja-u-donjem-breziku-kod-brckog.html",
+      "https://vymaps.com/BA/Crkva-Hrista-Spasitelja-150499/"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "M14.1",
+      "76100 Donji Brezik",
+      "Bosnia and Herzegovina"
+    ],
+    "notes": "Also called the Church of Christ the Savior. Consecrated on 20 September 2026."
   },
   "ba-sr-zt-parish-104": {
     "name": "Donji Brezik Second Parish of the Ascension",
@@ -2217,6 +2364,15 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-105-site-hram-svete-velikomucenice-nedelje-u-naselju-kolobara-u-brckom": {
+    "name": "Church of Saint Kyriaki",
+    "local": "Храм Свете великомученице Недеље",
+    "seat": "Kolobara, Brčko",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-kolobara-grbavica-1-parohija"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-107": {
     "name": "Kolobara and Grbavica Second Parish of Saint Kyriaki",
     "local": "Брчко (Колобара - Грбавица) 2. парохија",
@@ -2239,6 +2395,44 @@
     ],
     "contact_sources": [
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-kolobara-grbavica-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-107-site-filijalni-hram-grbavica-sv-ap-petra-i-pavla": {
+    "name": "Church of Saints Peter and Paul",
+    "local": "Храм Светих апостола Петра и Павла",
+    "seat": "Grbavica, Brčko District",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/brcko-kolobara-grbavica-2-parohija/filijalni-hram-grbavica-sv-ap-petra-i-pavla"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 086 012"
+    ],
+    "emails": [
+      "zelko.durica@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/brcko-kolobara-grbavica-2-parohija/filijalni-hram-grbavica-sv-ap-petra-i-pavla"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-107-site-filijalni-hram-grbavica-svetog-nikole": {
+    "name": "Church of the Translation of the Relics of Saint Nicholas",
+    "local": "Храм преноса моштију Светог Николаја",
+    "seat": "Grbavica, Brčko District",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/brcko-kolobara-grbavica-2-parohija/filijalni-hram-grbavica-svetog-nikole"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 086 012"
+    ],
+    "emails": [
+      "zelko.durica@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/brcko-kolobara-grbavica-2-parohija/filijalni-hram-grbavica-svetog-nikole"
     ],
     "contact_checked": "2026-12-16"
   },
@@ -2268,6 +2462,33 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-108-site-filijalni-hram-krepsic": {
+    "name": "Church of the Holy Trinity",
+    "local": "Храм Пресвете Тројице",
+    "seat": "Krepšić, Brčko District",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/loncarsko-vucilovacka/filijalni-hram-krepsic"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-108-site-filijalni-hram-vucilovac": {
+    "name": "Church of Saint Panteleimon",
+    "local": "Храм Светог великомученика Пантелејмона",
+    "seat": "Vučilovac, Brčko District",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/loncarsko-vucilovacka/filijalni-hram-vucilovac"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-108-site-hram-vozdvizenja-casnog-krsta-gospodnjeg-u-loncarima": {
+    "name": "Church of the Exaltation of the Holy Cross",
+    "local": "Храм Воздвижења Часног крста Господњег",
+    "seat": "Lončari, Donji Žabar",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/loncarsko-vucilovacka"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-110": {
     "name": "Mrtvica Parish",
     "local": "Мртвичка",
@@ -2294,6 +2515,25 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-110-site-filijalni-hram-bobetino-brdo": {
+    "name": "Church of the Apostle Paul",
+    "local": "Храм Светог апостола Павла",
+    "seat": "Bobetino Brdo, Lopare",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/mrtvicka/filijalni-hram-bobetino-brdo"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-110-site-hram-svetoga-proroka-ilije-u-mrtvici": {
+    "name": "Church of Saint Elijah the Prophet",
+    "local": "Храм Светог пророка Илије",
+    "seat": "Mrtvica, Lopare",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/mrtvicka",
+      "https://eparhijazt.com/sr/news/vijesti-iz-eparhije/1796.hramovna-slava-u-mrtvici-kod-lopara.html"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-112": {
     "name": "Obudovac Second Parish of the Nativity of the Theotokos",
     "local": "Обудовац - Храм Рођења Пресвете Богородице 2. парохија",
@@ -2319,6 +2559,38 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-112-site-filijalni-hram-batkusa": {
+    "name": "Church of Saint Paraskeva",
+    "local": "Храм Преподобне мати Параскеве - Свете Петке",
+    "seat": "Batkuša, Šamac",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/obudovac-hram-rodjenja-presvete-bogorodice-2-parohija/filijalni-hram-batkusa"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 373 972"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/obudovac-hram-rodjenja-presvete-bogorodice-2-parohija/filijalni-hram-batkusa"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-112-site-filijalni-hram-brvnik": {
+    "name": "Church of Saint Panteleimon",
+    "local": "Храм Светог великомученика Пантелејмона",
+    "seat": "Brvnik, Šamac",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/obudovac-hram-rodjenja-presvete-bogorodice-2-parohija/filijalni-hram-brvnik"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 373 972"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/obudovac-hram-rodjenja-presvete-bogorodice-2-parohija/filijalni-hram-brvnik"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-114": {
     "name": "Obudovac First Parish of the Nativity of the Theotokos",
     "local": "Обудовац - Храм Рођења Пресвете Богородице 1. парохија",
@@ -2338,6 +2610,22 @@
     ],
     "emails": [
       "danijelpecic61@gmail.com",
+      "parohijaobudovac@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/obudovac-hram-rodjenja-presvete-bogorodice-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-114-site-hram-rodjenja-presvete-bogorodice-u-obudovcu": {
+    "name": "Church of the Nativity of the Theotokos",
+    "local": "Храм Рођења Пресвете Богородице",
+    "seat": "Obudovac, Šamac",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/obudovac-hram-rodjenja-presvete-bogorodice-1-parohija"
+    ],
+    "checked": "2026-12-16",
+    "emails": [
       "parohijaobudovac@gmail.com"
     ],
     "contact_sources": [
@@ -2368,6 +2656,49 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-115-site-filijalni-hram-g-bukovica": {
+    "name": "Church of the Holy Trinity",
+    "local": "Храм Пресвете Тројице",
+    "seat": "Gornja Bukovica",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/piperacka/filijalni-hram-g-bukovica"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-115-site-filijalni-hram-korenita": {
+    "name": "Church of Saint Paraskeva of Tarnovo",
+    "local": "Храм Преподобномученице Параскеве - Свете Петке Трнове",
+    "seat": "Korenita, Ugljevik",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/piperacka/filijalni-hram-korenita",
+      "https://vymaps.com/BA/Hram-Svete-Petke-Trnove-150452/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-115-site-hram-prepodobne-mati-paraskeve-svete-petke-u-pipercima": {
+    "name": "Church of Saint Paraskeva",
+    "local": "Храм Преподобне мати Параскеве - Свете Петке",
+    "seat": "Piperci, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/piperacka",
+      "https://vymaps.com/BA/Pravoslavna-crkva-Svete-Petke-150482/",
+      "https://gradbijeljina.org/lat/1595.mjesne-zajednice.html"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "R459a",
+      "Piperci",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 55 375 198"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/piperacka",
+      "https://vymaps.com/BA/Pravoslavna-crkva-Svete-Petke-150482/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-117": {
     "name": "Porebrice Parish",
     "local": "Поребричка",
@@ -2390,6 +2721,24 @@
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/porebricka"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-117-site-filijalni-hram-blazevac": {
+    "name": "Church of the Protection of the Theotokos",
+    "local": "Храм Покрова Пресвете Богородице",
+    "seat": "Blaževac, Pelagićevo",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/porebricka/filijalni-hram-blazevac"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-117-site-hram-prepodobne-mati-paraskeve-svete-petke-u-porebricama": {
+    "name": "Church of Saint Paraskeva",
+    "local": "Храм Преподобне мати Параскеве - Свете Петке",
+    "seat": "Porebrice, Pelagićevo",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/porebricka"
+    ],
+    "checked": "2026-12-16"
   },
   "ba-sr-zt-parish-119": {
     "name": "Potočari and Brezik Parish",
@@ -2417,6 +2766,42 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-119-site-filijalni-hram-g-brezik": {
+    "name": "Church of Saint Mary Magdalene",
+    "local": "Храм Свете Марије Магдалине",
+    "seat": "Gornji Brezik, Brčko District",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/potocarsko-brezicka/filijalni-hram-g-brezik"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-119-site-filijalni-hram-g-brezik-groblje": {
+    "name": "Cemetery Church of Saints Bartholomew and Barnabas",
+    "local": "Храм Светих апостола Вартоломеја и Варнаве на новом гробљу",
+    "seat": "Gornji Brezik, Brčko District",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/potocarsko-brezicka/filijalni-hram-g-brezik-groblje"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-119-site-filijalni-hram-potocari-groblje": {
+    "name": "Cemetery Church of Saint Mark the Evangelist",
+    "local": "Храм Светог апостола и јеванђелисте Марка на гробљу",
+    "seat": "Potočari, Brčko District",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/potocarsko-brezicka/filijalni-hram-potocari-groblje"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-119-site-hram-sabora-srba-svetitelja-u-selu-potocari-kod-brckog": {
+    "name": "Church of the Synaxis of the Serbian Saints",
+    "local": "Храм Сабора Срба светитеља",
+    "seat": "Potočari, Brčko District",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/potocarsko-brezicka"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-121": {
     "name": "Ražljevo Parish",
     "local": "Ражљевачка",
@@ -2438,6 +2823,33 @@
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/razljevacka"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-121-site-filijalni-hram-sandici": {
+    "name": "Church of Saint Marina",
+    "local": "Храм Свете великомученице Марине",
+    "seat": "Sandići, Brčko District",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/razljevacka/filijalni-hram-sandici"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-121-site-filijalni-hram-slijepcevici": {
+    "name": "Church of Saint Stefan of Dečani",
+    "local": "Храм Светог Стефана Дечанског",
+    "seat": "Slijepčevići, Brčko District",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/razljevacka/filijalni-hram-slijepcevici"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-121-site-hram-svetog-velikomucenika-dimitrija-u-razljevu": {
+    "name": "Church of Saint Demetrius",
+    "local": "Храм Светог великомученика Димитрија",
+    "seat": "Ražljevo, Brčko District",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/razljevacka"
+    ],
+    "checked": "2026-12-16"
   },
   "ba-sr-zt-parish-123": {
     "name": "Čović Polje and Donji Žabar Parish",
@@ -2463,6 +2875,37 @@
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/covicpoljsko-donjozabarska"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-123-site-filijalni-hram-covic-polje": {
+    "name": "Church of Saint King Milutin",
+    "local": "Храм Светог краља Милутина",
+    "seat": "Čović Polje, Donji Žabar",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/covicpoljsko-donjozabarska/filijalni-hram-covic-polje",
+      "https://www.eparhijazt.com/vijesti/bogosluzena/episkop-fotije-osvestao-zvona-i-krstove-za-hram-u-covic-polju"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-123-site-filijalni-hram-orasje": {
+    "name": "Church of the Translation of the Relics of Saint George",
+    "local": "Храм Преноса моштију Светог великомученика Георгија",
+    "seat": "Orašje",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/covicpoljsko-donjozabarska/filijalni-hram-orasje",
+      "https://www.eparhijazt.com/sr/news/vijesti-iz-eparhije/6446.hramovna-slava-u-donjem-zabaru.html"
+    ],
+    "checked": "2026-12-16",
+    "notes": "The church is being rebuilt."
+  },
+  "ba-sr-zt-parish-123-site-hram-pokrova-presvete-bogorodice-u-donjem-zabaru": {
+    "name": "Church of the Protection of the Theotokos",
+    "local": "Храм Покрова Пресвете Богородице",
+    "seat": "Donji Žabar",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/covicpoljsko-donjozabarska",
+      "https://www.eparhijazt.com/sr/news/vijesti-iz-eparhije/6446.hramovna-slava-u-donjem-zabaru.html"
+    ],
+    "checked": "2026-12-16"
   },
   "ba-sr-zt-parish-126": {
     "name": "Brestovo Parish",
@@ -6089,6 +6532,40 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-40": {
+    "name": "Amajlije Parish",
+    "local": "Амајлијска",
+    "seat": "Amajlije, Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Amajlije 7",
+      "76300 Bijeljina",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/amajlijska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 422 296"
+    ],
+    "emails": [
+      "zradul@mail.ru"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/amajlijska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-40-site-hram-presvete-trojice-u-amajlijama": {
+    "name": "Holy Trinity Church",
+    "local": "Храм Пресвете Тројице",
+    "seat": "Amajlije, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/amajlijska"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-409": {
     "name": "Lupljanica Parish",
     "seat": "Donja Lupljanica, Derventa",
@@ -6125,6 +6602,141 @@
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/lupljanicka"
     ],
     "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-41": {
+    "name": "Balatun and Velino Selo Parish",
+    "local": "Балатунско - велиноселска",
+    "seat": "Balatun, Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Glavna Račanska 38",
+      "76310 Balatun",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/balatunsko-velinoselska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 478 468"
+    ],
+    "emails": [
+      "aleksic.darko2@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/balatunsko-velinoselska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-41-site-hram-sveta-tri-jerarha-u-balatunu": {
+    "name": "Church of the Three Holy Hierarchs",
+    "local": "Храм Света три јерарха",
+    "seat": "Balatun, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/balatunsko-velinoselska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-42": {
+    "name": "Batković First Parish of Saint Sava",
+    "local": "Батковић - Храм Светог Саве 1. парохија",
+    "seat": "Batković, Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Batković bb",
+      "76312 Batković",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/batkovic-hram-svetog-save-1-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 664 825",
+      "+387 55 389 214"
+    ],
+    "emails": [
+      "velislavmisura@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/batkovic-hram-svetog-save-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-42-site-filijalni-hram-groblje-batkovic": {
+    "name": "Cemetery Church of Saint Mark the Evangelist",
+    "local": "Храм Светог апостола Марка на гробљу",
+    "seat": "Batković, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/batkovic-hram-svetog-save-1-parohija/filijalni-hram-groblje-batkovic"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-42-site-hram-svetoga-save-u-batkovicu": {
+    "name": "Church of Saint Sava",
+    "local": "Храм Светога Саве",
+    "seat": "Batković, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/batkovic-hram-svetog-save-1-parohija"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-45": {
+    "name": "Batković Second Parish of Saint Sava",
+    "local": "Батковић - Храм Светог Саве 2. парохија",
+    "seat": "Batković, Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Batković bb",
+      "76312 Batković",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/batkovic-hram-svetog-save-2-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 563 408"
+    ],
+    "emails": [
+      "o.ljubomir@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/batkovic-hram-svetog-save-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-45-site-filijalni-hram-ostojicevo": {
+    "name": "Church of Saint Elijah the Prophet",
+    "local": "Храм Светога пророка Илије",
+    "seat": "Ostojićevo, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/batkovic-hram-svetog-save-2-parohija/filijalni-hram-ostojicevo"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-4633": {
+    "name": "Dvorovi Second Parish of Saint Procopius",
+    "local": "Дворови - Храм св. вмуч. Прокопија 2.парохија",
+    "seat": "Dvorovi, Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Karađorđeva 97",
+      "76311 Dvorovi",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/dvorovi-hram-sv-vmuc-prokopija-2-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 738 026",
+      "+387 55 350 908"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/dvorovi-hram-sv-vmuc-prokopija-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
   },
   "ba-sr-zt-parish-4634": {
     "parent": "ba-sr-zt-doboj-deanery",
@@ -6209,6 +6821,75 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-4662": {
+    "name": "Bijeljina Fourth Parish of Saint Panteleimon",
+    "local": "Бијељина - Светог вмуч. Пантелејмона 4. парохија",
+    "seat": "Krušik, Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "76300 Bijeljina",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-svetog-vmuc-pantelejmona-4-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 204 223"
+    ],
+    "emails": [
+      "o.draganilic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-svetog-vmuc-pantelejmona-4-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-4670": {
+    "name": "Bijeljina Fourth Parish of the Nativity of the Theotokos",
+    "local": "Бијељина - храм Рођења Пресвете Богородице 4. парохија",
+    "seat": "Ledinci, Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-rodjenja-presvete-bogorodice-4-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 674 212"
+    ],
+    "emails": [
+      "neso8@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-rodjenja-presvete-bogorodice-4-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-4672": {
+    "name": "Bijeljina Fourth Parish of Saint George",
+    "local": "Бијељина - храм Светог влмч. Георгија 4. парохија",
+    "seat": "Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Dušana Radovića, blok 1/2a",
+      "76300 Bijeljina",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-svetog-vlmc-georgija-4-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 516 250"
+    ],
+    "emails": [
+      "gorannenic@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-svetog-vlmc-georgija-4-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-4675": {
     "parent": "ba-sr-zt-doboj-deanery",
     "name": "Doboj Fourth Parish of the Nativity of the Theotokos",
@@ -6258,6 +6939,79 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-47": {
+    "name": "Bijeljina First Parish of Saint George",
+    "local": "Бијељина - храм Светог влмч. Георгија 1. парохија",
+    "seat": "Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Svetog Save 17",
+      "76300 Bijeljina",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-svetog-vlmc-georgija-1-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 353 777",
+      "+387 55 209 449"
+    ],
+    "emails": [
+      "vaskrsenjehristovo@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-svetog-vlmc-georgija-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-47-site-hram-svetog-velikomucenika-georgija-u-bijeljini": {
+    "name": "Church of Saint George",
+    "local": "Храм Светог великомученика Георгија",
+    "seat": "Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-svetog-vlmc-georgija-1-parohija",
+      "https://bijeljinaturizam.com/en/plan-your-visit/topic/religious-heritage/",
+      "https://www.eparhijazt.com/sr/news/zapisi/parohijski-hramovi/5595.jedna-od-najstarijih-bijeljinskih-gradevina-hram-svetog-dorda-.html"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "Svetog Save 125",
+      "76300 Bijeljina",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 55 209 449"
+    ],
+    "contact_sources": [
+      "https://bijeljinaturizam.com/en/plan-your-visit/topic/religious-heritage/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-4753": {
+    "name": "Bijeljina Fourth Parish of Saints Peter and Paul",
+    "local": "Бијељина - храм св. апостола Петра и Павла 4. парохија",
+    "seat": "Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "76300 Bijeljina",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-sv-apostola-petra-i-pavla-4-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 474 247"
+    ],
+    "emails": [
+      "slobodanmicic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-sv-apostola-petra-i-pavla-4-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-4798": {
     "parent": "ba-sr-zt-teslic-deanery",
     "name": "Teslić Third Parish of Prophet Elijah",
@@ -6281,6 +7035,31 @@
     ],
     "contact_sources": [
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/teslic-hram-sv-proroka-ilije-3-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-48": {
+    "name": "Bijeljina Second Parish of Saint George",
+    "local": "Бијељина - храм Светог влмч. Георгија 2. парохија",
+    "seat": "Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Bijeljina",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-svetog-vlmc-georgija-2-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 517 491",
+      "+387 55 209 449"
+    ],
+    "emails": [
+      "zikomicanovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-svetog-vlmc-georgija-2-parohija"
     ],
     "contact_checked": "2026-12-16"
   },
@@ -6309,6 +7088,22 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-4831-site-filijalni-hram-groblje-sumari": {
+    "name": "Cemetery Church of Saint Mark",
+    "local": "Храм Светог апостола Марка на гробљу",
+    "seat": "Šumari Cemetery, Brčko",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/brcko-grcica-3-parohija/filijalni-hram-groblje-sumari"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 218 902"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/brcko-grcica-3-parohija/filijalni-hram-groblje-sumari"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-4832": {
     "name": "Grčica Fourth Parish of Saint Paraskeva",
     "local": "Брчко (Грчица) 4. парохија",
@@ -6331,6 +7126,61 @@
     ],
     "contact_sources": [
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-grcica-4-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-4847": {
+    "name": "Popovi Parish",
+    "local": "Поповљанска",
+    "seat": "Popovi, Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Popovi bb",
+      "76300 Bijeljina",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/popovljanska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 55 392 406",
+      "+387 66 955 744"
+    ],
+    "emails": [
+      "vasiljevics@mail.ru"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/popovljanska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-4847-site-hram-vaskrsenja-hristovog": {
+    "name": "Church of the Resurrection of Christ",
+    "local": "Храм Васкрсења Христовог",
+    "seat": "Popovi, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/popovljanska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-4851": {
+    "name": "Bijeljina Fifth Parish of the Nativity of the Theotokos",
+    "local": "Бијељина - храм Рођења Пресвете Богородице 5. парохија",
+    "seat": "Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-rodjenja-presvete-bogorodice-5-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 386 451"
+    ],
+    "emails": [
+      "sergijeradmanovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-rodjenja-presvete-bogorodice-5-parohija"
     ],
     "contact_checked": "2026-12-16"
   },
@@ -6407,6 +7257,827 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-49": {
+    "name": "Bijeljina Third Parish of Saint George",
+    "local": "Бијељина - храм Светог влмч. Георгија 3. парохија",
+    "seat": "Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Kneza Ive od Semberije 47B",
+      "76300 Bijeljina",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-svetog-vlmc-georgija-3-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 536 094",
+      "+387 55 209 449"
+    ],
+    "emails": [
+      "ljubobogdanovic@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-svetog-vlmc-georgija-3-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-50": {
+    "name": "Bijeljina First Parish of the Nativity of the Theotokos",
+    "local": "Бијељина - храм Рођења Пресвете Богородице 1. парохија",
+    "seat": "Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-rodjenja-presvete-bogorodice-1-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 515 641"
+    ],
+    "emails": [
+      "dpejcic65@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-rodjenja-presvete-bogorodice-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-50-site-saborni-hram-rodjenja-presvete-bogorodice-u-bijeljini": {
+    "name": "Cathedral of the Nativity of the Theotokos",
+    "local": "Саборни храм Рођења Пресвете Богородице",
+    "seat": "Ledinci, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-rodjenja-presvete-bogorodice-1-parohija",
+      "https://bijeljinaturizam.com/en/plan-your-visit/topic/religious-heritage/",
+      "https://spc.rs/sr/news/iz-zivota-crkve/-/12317.mitropolit-fotije-ziveci-u-ljubavi-prema-bogu-i-prema-drugom-coveku-ispunjavamo-blagoslov-bozica.html"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "Srpske dobrovoljačke garde 24",
+      "76300 Bijeljina",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 55 224 630",
+      "+387 65 515 641"
+    ],
+    "emails": [
+      "dpejcic65@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://bijeljinaturizam.com/en/plan-your-visit/topic/religious-heritage/",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-rodjenja-presvete-bogorodice-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-51": {
+    "name": "Bijeljina Second Parish of the Nativity of the Theotokos",
+    "local": "Бијељина - храм Рођења Пресвете Богородице 2. парохија",
+    "seat": "Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Srpske dobrovoljačke garde 17",
+      "76300 Bijeljina",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-rodjenja-presvete-bogorodice-2-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 779 436"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-rodjenja-presvete-bogorodice-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-52": {
+    "name": "Bijeljina Third Parish of the Nativity of the Theotokos",
+    "local": "Бијељина - храм Рођења Пресвете Богородице 3. парохија",
+    "seat": "Ledinci, Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-rodjenja-presvete-bogorodice-3-parohija"
+    ],
+    "checked": "2026-12-16",
+    "emails": [
+      "thejovics@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-rodjenja-presvete-bogorodice-3-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-53": {
+    "name": "Bijeljina First Parish of Saints Peter and Paul",
+    "local": "Бијељина - храм св. апостола Петра и Павла 1. парохија",
+    "seat": "Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Majora Milana Tepića 1",
+      "76300 Bijeljina",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-sv-apostola-petra-i-pavla-1-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 673 981",
+      "+387 55 206 505"
+    ],
+    "emails": [
+      "ssinisa.arenac@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-sv-apostola-petra-i-pavla-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-53-site-hram-svetih-apostola-petra-i-pavla-u-bijeljini": {
+    "name": "Church of Saints Peter and Paul",
+    "local": "Храм Светих апостола Петра и Павла",
+    "seat": "Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-sv-apostola-petra-i-pavla-1-parohija",
+      "https://www.eparhijazt.com/vijesti/bogosluzena/osvestan-obnovljeni-i-prosireni-hram-svetih-apostola-petra-i-pavla-u-bijeljini"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 55 206 505",
+      "+387 66 673 981"
+    ],
+    "emails": [
+      "ssinisa.arenac@gmail.com"
+    ],
+    "notes": "The expanded church was consecrated on 11 October 2026.",
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-sv-apostola-petra-i-pavla-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-54": {
+    "name": "Bijeljina Second Parish of Saints Peter and Paul",
+    "local": "Бијељина - храм св. апостола Петра и Павла 2. парохија",
+    "seat": "Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "76300 Bijeljina",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-sv-apostola-petra-i-pavla-2-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 675 114"
+    ],
+    "emails": [
+      "djordjeg14@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-sv-apostola-petra-i-pavla-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-56": {
+    "name": "Bijeljina Third Parish of Saints Peter and Paul",
+    "local": "Бијељина - храм св. апостола Петра и Павла 3. парохија",
+    "seat": "Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Ivana Gorana Kovačića 5/3",
+      "76300 Bijeljina",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-sv-apostola-petra-i-pavla-3-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 727 033"
+    ],
+    "emails": [
+      "mirkovicsale@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-sv-apostola-petra-i-pavla-3-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-57": {
+    "name": "Bijeljina First Parish of Saint Panteleimon",
+    "local": "Бијељина - храм Светог вмуч. Пантелејмона 1. парохија",
+    "seat": "Krušik, Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Jermenska 59V",
+      "76300 Bijeljina",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-svetog-vmuc-pantelejmona-1-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 845 187"
+    ],
+    "emails": [
+      "radisajokic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-svetog-vmuc-pantelejmona-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-57-site-hram-svetog-velikomucenika-pantelejmona-u-bijeljini-krusik": {
+    "name": "Church of Saint Panteleimon",
+    "local": "Храм Светог великомученика Пантелејмона",
+    "seat": "Krušik, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-svetog-vmuc-pantelejmona-1-parohija",
+      "https://bijeljinaturizam.com/en/plan-your-visit/topic/religious-heritage/",
+      "https://www.bijeljina.org/novosti/133013/64/Hram-Svetog-Pantelejmona-u-Bijeljini-proslavio-krsnu-slavu-uz-veliki-broj-vjernika.html"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "Stefana Dečanskog bb",
+      "76300 Bijeljina",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 65 204 223"
+    ],
+    "contact_sources": [
+      "https://bijeljinaturizam.com/en/plan-your-visit/topic/religious-heritage/",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-svetog-vmuc-pantelejmona-4-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-58": {
+    "name": "Bijeljina Third Parish of Saint Panteleimon",
+    "local": "Бијељина - Светог вмуч. Пантелејмона 3. парохија",
+    "seat": "Krušik, Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Dušana Baranina 17",
+      "76300 Bijeljina",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-svetog-vmuc-pantelejmona-3-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 478 072"
+    ],
+    "emails": [
+      "mirangavrilovic84@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-svetog-vmuc-pantelejmona-3-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-59": {
+    "name": "Bijeljina Second Parish of Saint Panteleimon",
+    "local": "Бијељина - Светог вмуч. Пантелејмона 2. парохија",
+    "seat": "Krušik, Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Neznanih junaka 9-302",
+      "76300 Bijeljina",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-svetog-vmuc-pantelejmona-2-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 310 572"
+    ],
+    "emails": [
+      "grigorijev@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-svetog-vmuc-pantelejmona-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-60": {
+    "name": "Brodac Parish",
+    "local": "Бродачка",
+    "seat": "Donji Brodac, Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Donji Brodac 12",
+      "76313 Brodac",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/brodacka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 379 887",
+      "+387 55 321 555"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/brodacka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-60-site-hram-svetog-arhangela-mihaila-sabor-svetog-arhangela-mihaila-u-brodcu": {
+    "name": "Church of the Synaxis of Archangel Michael",
+    "local": "Храм Сабора Светог архангела Михаила",
+    "seat": "Donji Brodac, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/brodacka",
+      "https://bijeljinaturizam.com/en/plan-your-visit/topic/religious-heritage/"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "Brodac bb",
+      "76313 Brodac",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 66 379 887"
+    ],
+    "contact_sources": [
+      "https://bijeljinaturizam.com/en/plan-your-visit/topic/religious-heritage/",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/brodacka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-62": {
+    "name": "Velika Obarska First Parish of Saint Mark",
+    "local": "Велика Обарска - Храм светог апостола Марка 1. парохија",
+    "seat": "Velika Obarska, Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Glavna 86",
+      "76329 Velika Obarska",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/velika-obarska-hram-svetog-apostola-marka-1-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 747 858"
+    ],
+    "emails": [
+      "gavro83@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/velika-obarska-hram-svetog-apostola-marka-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-62-site-hram-svetog-apostola-i-jevandjeliste-marka-u-velikoj-obarskoj": {
+    "name": "Church of Saint Mark the Evangelist",
+    "local": "Храм Светог апостола и јеванђелисте Марка",
+    "seat": "Velika Obarska, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/velika-obarska-hram-svetog-apostola-marka-1-parohija",
+      "https://bijeljinaturizam.com/en/plan-your-visit/topic/religious-heritage/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 747 858"
+    ],
+    "contact_sources": [
+      "https://bijeljinaturizam.com/en/plan-your-visit/topic/religious-heritage/",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/velika-obarska-hram-svetog-apostola-marka-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-63": {
+    "name": "Vršani Parish",
+    "local": "Вршанска",
+    "seat": "Vršani, Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Vršani bb",
+      "76325 Vršani",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/vrsanska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 55 371 058",
+      "+387 65 563 337"
+    ],
+    "emails": [
+      "lukam.petrovic@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/vrsanska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-63-site-filijalni-hram-d-magnojevic": {
+    "name": "Church of Saint Paraskeva",
+    "local": "Храм Преподобне мати Параскеве - Свете Петке",
+    "seat": "Donji Magnojević, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/vrsanska/filijalni-hram-d-magnojevic"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-63-site-hram-svetoga-save-u-vrsanima": {
+    "name": "Church of Saint Sava",
+    "local": "Храм Светога Саве",
+    "seat": "Vršani, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/vrsanska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-65": {
+    "name": "Gornje Crnjelovo Parish",
+    "local": "Горњоцрњеловачка",
+    "seat": "Gornje Crnjelovo, Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Gornje Crnjelovo 003",
+      "76328 Crnjelovo",
+      "Bosnia and Herzegovina"
+    ],
+    "site": "https://www.crnjelovo.org/index.php?sekcija=gornje&strana=gornje",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/gornjocrnjelovacka",
+      "https://www.crnjelovo.org/index.php?sekcija=gornje&strana=gornje"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 719 117",
+      "+387 55 301 801"
+    ],
+    "emails": [
+      "radmiloradovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/gornjocrnjelovacka",
+      "https://www.crnjelovo.org/index.php?strana=kontakt"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-65-site-hram-vaznesenja-gospodnjeg-u-gornjem-crnjelovu": {
+    "name": "Church of the Ascension of the Lord",
+    "local": "Храм Вазнесења Господњег",
+    "seat": "Gornje Crnjelovo, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/gornjocrnjelovacka",
+      "https://www.crnjelovo.org/index.php?sekcija=gornje&strana=gornje",
+      "https://bijeljinaturizam.com/en/plan-your-visit/topic/religious-heritage/"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "Glavna ulica 1",
+      "76328 Gornje Crnjelovo",
+      "Bosnia and Herzegovina"
+    ],
+    "site": "https://www.crnjelovo.org/index.php?sekcija=gornje&strana=gornje",
+    "phones": [
+      "+387 55 301 801",
+      "+387 65 719 117"
+    ],
+    "emails": [
+      "radmiloradovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.crnjelovo.org/index.php?strana=kontakt",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/gornjocrnjelovacka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-66": {
+    "name": "Dazdarevo and Triješnica Parish",
+    "local": "Даздаревачко - тријешничка",
+    "seat": "Dazdarevo, Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Dazdarevo 50",
+      "76310 Trnjaci",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/dazdarevacko-trijesnicka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 429 608"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/dazdarevacko-trijesnicka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-66-site-filijalni-hram-trijesnica": {
+    "name": "Church of Saint Mary Magdalene",
+    "local": "Храм Свете Марије Магдалине",
+    "seat": "Triješnica, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/dazdarevacko-trijesnicka/filijalni-hram-trijesnica"
+    ],
+    "checked": "2026-12-16",
+    "notes": "Listed by the diocese as under construction."
+  },
+  "ba-sr-zt-parish-66-site-hram-sabora-srpskih-svetitelja-u-dazdarevu": {
+    "name": "Church of the Synaxis of the Serbian Saints",
+    "local": "Храм Сабора српских светитеља",
+    "seat": "Dazdarevo, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/dazdarevacko-trijesnicka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-68": {
+    "name": "Dvorovi First Parish of Saint Procopius",
+    "local": "Дворови - Храм св. вмуч. Прокопија 1.парохија",
+    "seat": "Dvorovi, Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Dvorovi 80",
+      "76311 Dvorovi",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/dvorovi-hram-sv-vmuc-prokopija-1-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 678 044",
+      "+387 55 350 272"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/dvorovi-hram-sv-vmuc-prokopija-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-68-site-hram-svetog-velikomucenika-prokopija-u-dvorovima": {
+    "name": "Church of Saint Procopius",
+    "local": "Храм Светог великомученика Прокопија",
+    "seat": "Dvorovi, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/dvorovi-hram-sv-vmuc-prokopija-1-parohija"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-69": {
+    "name": "Donje Crnjelovo Parish",
+    "local": "Доњоцрњеловачка",
+    "seat": "Donje Crnjelovo, Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Glavna ulica 122",
+      "76328 Donje Crnjelovo",
+      "Bosnia and Herzegovina"
+    ],
+    "site": "https://www.crnjelovo.org/index.php?sekcija=donje&strana=donje",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/donjocrnjelovacka",
+      "https://www.crnjelovo.org/index.php?sekcija=donje&strana=donje"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 792 222"
+    ],
+    "emails": [
+      "vasopopovic111@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/donjocrnjelovacka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-69-site-hram-rodjenja-presvete-bogorodice-u-donjem-crnjelovu": {
+    "name": "Church of the Nativity of the Theotokos",
+    "local": "Храм Рођења Пресвете Богородице",
+    "seat": "Donje Crnjelovo, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/donjocrnjelovacka",
+      "https://www.crnjelovo.org/index.php?sekcija=donje&strana=donje"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://www.crnjelovo.org/index.php?sekcija=donje&strana=donje"
+  },
+  "ba-sr-zt-parish-70": {
+    "name": "Ljeljenča Parish",
+    "local": "Љељеначка",
+    "seat": "Ljeljenča, Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Ljeljenča 40",
+      "76329 Velika Obarska",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/ljeljenacka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 292 605",
+      "+387 55 377 384"
+    ],
+    "emails": [
+      "sinisa_pajkanovic@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/ljeljenacka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-70-site-filijalni-hram-obarska-bukovica": {
+    "name": "Church of Saint Procopius",
+    "local": "Храм Светог великомученика Прокопија",
+    "seat": "Obarska Bukovica, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/ljeljenacka/filijalni-hram-obarska-bukovica"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-70-site-hram-presvete-trojice-u-ljeljenci": {
+    "name": "Holy Trinity Church",
+    "local": "Храм Пресвете Тројице",
+    "seat": "Ljeljenča, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/ljeljenacka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-72": {
+    "name": "Međaši and Trnjaci Parish",
+    "local": "Међашанско - трњачанска",
+    "seat": "Trnjaci, Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Ulica druga 32",
+      "76310 Trnjaci",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/medjasansko-trnjacanska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 001 060",
+      "+387 55 330 122"
+    ],
+    "emails": [
+      "mladenpan@mail.ru"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/medjasansko-trnjacanska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-72-site-filijalni-hram-medjasi": {
+    "name": "Church of the Synaxis of the Archangel Gabriel",
+    "local": "Храм Сабора Светог архангела Гаврила",
+    "seat": "Međaši, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/medjasansko-trnjacanska/filijalni-hram-medjasi",
+      "https://www.eparhijazt.com/sr/news/vijesti-iz-eparhije/1774.hramovna-slava-u-medasima.html"
+    ],
+    "checked": "2026-12-16",
+    "notes": "Liturgical services take place while work on the church continues."
+  },
+  "ba-sr-zt-parish-72-site-hram-svetog-proroka-ilije-u-trnjacima": {
+    "name": "Church of Saint Elijah the Prophet",
+    "local": "Храм Светог пророка Илије",
+    "seat": "Trnjaci, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/medjasansko-trnjacanska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-74": {
+    "name": "Novi Dvorovi Parish",
+    "local": "Новодворовска",
+    "seat": "Novi Dvorovi, Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Novi Dvorovi, kvart 16, br. 10",
+      "76311 Dvorovi",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/novodvorovska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 644 267"
+    ],
+    "emails": [
+      "otacjovo68@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/novodvorovska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-74-site-filijalni-hram-groblje": {
+    "name": "Cemetery Church of Saint Mark the Evangelist",
+    "local": "Храм Светог апостола и јеванђелисте Марка на гробљу",
+    "seat": "Novi Dvorovi, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/novodvorovska/filijalni-hram-groblje",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/novodvorovska"
+    ],
+    "checked": "2026-12-16",
+    "notes": "Listed by the diocese as under construction."
+  },
+  "ba-sr-zt-parish-74-site-hram-rodjenja-svetog-jovana-krstitelja-u-novim-dvorovima": {
+    "name": "Church of the Nativity of Saint John the Baptist",
+    "local": "Храм Рођења Светог Јована Крститеља",
+    "seat": "Novi Dvorovi, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/novodvorovska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-77": {
+    "name": "Čađavica Parish",
+    "local": "Чађавичка",
+    "seat": "Donja Čađavica, Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Donja Čađavica 101",
+      "76323 Donji Dragaljevac",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/cadjavicka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 138 876",
+      "+387 55 370 433"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/cadjavicka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-77-site-filijalni-hram-d-dragaljevac": {
+    "name": "Church of Saint Sisoes the Great",
+    "local": "Храм Преподобног Сисоја Великог",
+    "seat": "Donji Dragaljevac, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/cadjavicka/filijalni-hram-d-dragaljevac"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-77-site-filijalni-hram-gradac": {
+    "name": "Church of Saints Peter and Paul",
+    "local": "Храм Светих апостола Петра и Павла",
+    "seat": "Gradac, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/cadjavicka/filijalni-hram-gradac"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-77-site-hram-svetoga-proroka-ilije-u-selu-donja-cadjavica": {
+    "name": "Church of Saint Elijah the Prophet",
+    "local": "Храм Светог пророка Илије",
+    "seat": "Donja Čađavica, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/cadjavicka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-79": {
+    "name": "Velika Obarska Second Parish of Saint Mark",
+    "local": "Велика Обарска - Храм светог апостола Марка 2.парохија",
+    "seat": "Velika Obarska, Bijeljina",
+    "parent": "ba-sr-zt-bijeljina-deanery",
+    "address": [
+      "Glavna 86a",
+      "76329 Velika Obarska",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/velika-obarska-hram-svetog-apostola-marka-2-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 337 497"
+    ],
+    "emails": [
+      "mitarm@mail.ru"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/velika-obarska-hram-svetog-apostola-marka-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-81": {
     "name": "Bosanska Bijela Parish",
     "local": "Босанско - бијелска",
@@ -6428,6 +8099,24 @@
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/bosansko-bijelska"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-81-site-filijalni-hram-cerik": {
+    "name": "Church of Saint John the Theologian",
+    "local": "Храм Светог апостола Јована Богослова",
+    "seat": "Cerik, Brčko District",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/bosansko-bijelska/filijalni-hram-cerik"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-81-site-hram-vaznesenja-gospodnjeg-u-bijeloj": {
+    "name": "Church of the Ascension of the Lord",
+    "local": "Храм Вазнесења Господњег",
+    "seat": "Bijela, Brčko District",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/bosansko-bijelska"
+    ],
+    "checked": "2026-12-16"
   },
   "ba-sr-zt-parish-83": {
     "name": "Brezovo Polje Parish",
@@ -6454,6 +8143,24 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-83-site-filijalni-hram-d-bukovica": {
+    "name": "Church of Saint Basil of Ostrog",
+    "local": "Храм Светог Василија Острошког",
+    "seat": "Donja Bukovica, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/brezovopoljska/filijalni-hram-d-bukovica"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-83-site-hram-preobrazenja-gospodnjeg-u-brezovom-polju": {
+    "name": "Church of the Transfiguration of the Lord",
+    "local": "Храм Преображења Господњег",
+    "seat": "Brezovo Polje, Brčko District",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brezovopoljska"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-86": {
     "name": "Srpska Varoš First Parish of the Dormition",
     "local": "Брчко (Српска варош) 1. парохија",
@@ -6471,6 +8178,44 @@
     "phones": [
       "+387 65 153 921",
       "+387 49 217 305"
+    ],
+    "emails": [
+      "crkvenaopstinabrcko@gmail.com",
+      "jeftic@mail.ru"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-srpska-varos-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-86-site-filijalni-hram-zovik": {
+    "name": "Church of the Holy Trinity",
+    "local": "Храм Пресвете Тројице",
+    "seat": "Zovik, Brčko District",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/brcko-srpska-varos-1-parohija/filijalni-hram-zovik"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-86-site-hram-uspenja-presvete-bogorodice-u-brckom": {
+    "name": "Cathedral of the Dormition of the Theotokos",
+    "local": "Саборни храм Успења Пресвете Богородице",
+    "seat": "Srpska Varoš, Brčko",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-srpska-varos-1-parohija",
+      "https://www.urz.gov.ba/download2007.php?id=53#page=125",
+      "https://www.eparhijazt.com/vijesti/specijali/brcko-svecana-akademija-povodom-50-godina-od-osvecenja-crkve-u-srpskoj-varosi"
+    ],
+    "checked": "2026-12-16",
+    "rank": "Cathedral",
+    "address": [
+      "Jovana Dučića 6",
+      "76100 Brčko",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 49 217 305",
+      "+387 65 153 921"
     ],
     "emails": [
       "crkvenaopstinabrcko@gmail.com",
@@ -6558,6 +8303,33 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-91-site-filijalni-hram-dubravice-groblje": {
+    "name": "Cemetery Church of Saints Cosmas and Damian",
+    "local": "Храм Светих Козме и Дамјана",
+    "seat": "Dubravice, Brčko District",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/buzekaracka/filijalni-hram-dubravice-groblje"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-91-site-filijalni-hram-pukis": {
+    "name": "Church of Saint Sisoes the Great",
+    "local": "Храм Преподобног Сисоја Великог",
+    "seat": "Pukiš",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/buzekaracka/filijalni-hram-pukis"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-91-site-hram-sabor-svetog-arhangela-gavrila-u-selu-buzekara": {
+    "name": "Church of the Synaxis of the Archangel Gabriel",
+    "local": "Храм Сабора Светог архангела Гаврила",
+    "seat": "Buzekara, Brčko District",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/buzekaracka"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-93": {
     "name": "Bukvik Parish",
     "local": "Буквичка",
@@ -6579,6 +8351,36 @@
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/bukvicka"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-93-site-filijalni-hram-bukovac": {
+    "name": "Church of Saints Cyril and Methodius",
+    "local": "Храм Светих Кирила и Методија",
+    "seat": "Bukovac, Brčko District",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/bukvicka/filijalni-hram-bukovac",
+      "https://www.sluzbenilist.ba/page/akt/pytANU6TKCs="
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-93-site-filijalni-hram-spomen-hram-bukvik": {
+    "name": "Memorial Church of the New Martyrs of Jasenovac",
+    "local": "Спомен храм Светих новомученика јасеновачких",
+    "seat": "Bukvik, Brčko District",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/bukvicka/filijalni-hram-spomen-hram-bukvik"
+    ],
+    "checked": "2026-12-16",
+    "notes": "Listed by the diocese as under construction."
+  },
+  "ba-sr-zt-parish-93-site-hram-svetog-proroka-ilije-u-bukviku": {
+    "name": "Church of Saint Elijah the Prophet",
+    "local": "Храм Светог пророка Илије",
+    "seat": "Donji Bukvik, Brčko District",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/bukvicka",
+      "https://www.intratext.com/IXT/SCC0003/_PA.HTM"
+    ],
+    "checked": "2026-12-16"
   },
   "ba-sr-zt-parish-95": {
     "name": "Pelagićevo First Parish of Saint Elijah",
@@ -6606,6 +8408,24 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-95-site-filijalni-hram-pelagicevo-groblje": {
+    "name": "Cemetery Church of Saint Basil of Ostrog",
+    "local": "Храм Светог Василија Острошког на гробљу",
+    "seat": "Pelagićevo",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/pelagicevo-hram-svetog-proroka-ilije-1-parohija/filijalni-hram-pelagicevo-groblje"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-95-site-hram-svetoga-proroka-ilije-u-pelagicevu": {
+    "name": "Church of Saint Elijah the Prophet",
+    "local": "Храм Светог пророка Илије",
+    "seat": "Pelagićevo",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/pelagicevo-hram-svetog-proroka-ilije-1-parohija"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-97": {
     "name": "Pelagićevo Second Parish of Saint Elijah",
     "local": "Пелагићево - Храм светог пророка Илије 2. парохија",
@@ -6632,6 +8452,15 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-97-site-filijalni-hram-samarevac": {
+    "name": "Church of Saints Peter and Paul",
+    "local": "Храм Светих апостола Петра и Павла",
+    "seat": "Samarevac, Pelagićevo",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/pelagicevo-hram-svetog-proroka-ilije-2-parohija/filijalni-hram-samarevac"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-99": {
     "name": "Grčica First Parish of Saint Paraskeva",
     "local": "Брчко (Грчица) 1. парохија",
@@ -6654,6 +8483,42 @@
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-grcica-1-parohija"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-99-site-hram-prepodobne-mati-paraskeve-svete-petke-u-grcici": {
+    "name": "Church of Saint Paraskeva",
+    "local": "Храм Преподобне мати Параскеве - Свете Петке",
+    "seat": "Grčica, Brčko",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-grcica-1-parohija",
+      "https://vymaps.com/BA/Crkva-Svete-Petke-150501/",
+      "https://www.eparhijazt.com/vijesti/bogosluzena/mitropolit-fotije-u-grcici-u-crkvi-nema-privilegija-blagodat-pripada-smirenima"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "Prote Mateje Nenadovića",
+      "76100 Brčko",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 65 514 627",
+      "+387 49 231 600"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-grcica-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-99-site-hram-uspenja-presvete-bogorodice": {
+    "parent": "ba-sr-zt-parish-4832",
+    "name": "Dormition Church (Mala Crkva)",
+    "local": "Храм Успења Пресвете Богородице (Мала црква)",
+    "seat": "Grčica, Brčko",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/brcko-grcica-4-parohija/filijalni-hram-grcica",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-grcica-4-parohija",
+      "https://www.eparhijazt.com/sr/news/vijesti-iz-eparhije/5157.slava-hrama-uspenja-presvete-bogorodice-u-grcici.html"
+    ],
+    "checked": "2026-12-16"
   },
   "me-sr-zah-parish-srpska-pravoslavna-parohija-sutorinsko-krusevicka-u-sutorini": {
     "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
