@@ -44,18 +44,19 @@
       "total": 46
     },
     "sr-western-europe": {
-      "ES": 17,
+      "ES": 19,
       "PT": 1,
-      "total": 18
+      "total": 20
     },
     "ukraine-uoc": {
       "ES": 2,
       "PT": 1,
       "total": 3
     },
-    "ES": 237,
-    "PT": 62,
-    "total": 318
+    "ES": 253,
+    "PT": 66,
+    "total": 320,
+    "GI": 1
   },
   "candidates": [
     {
@@ -497,6 +498,161 @@
         "www.ortodoxia.pt": "Início - ORTODOXIA EM PORTUGAL",
         "https://lusortodoxia.org/": "Португальское викариатство",
         "https://www.ortodoxia.pt/": "Início - ORTODOXIA EM PORTUGAL"
+      }
+    },
+    "iberia-serbian-navata": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "fields": {
+        "es-sr-girona-tenderness": {
+          "decision": "Relocated July 2025, publish parish mailbox and source-site only; deceased former priest contact omitted.",
+          "sources": [
+            "https://gironaortodoxa.blogspot.com/",
+            "https://bibgirona.cat/documents/608990/view",
+            "https://www.iglesiaortodoxa.es/gloria_v5/wordpress_3_2_1/?p=1858"
+          ]
+        },
+        "es-sr-estana-george-chapel": {
+          "decision": "Correct geography from Estana (Girona) in the diocese heading to Estana in Montellà i Martinet, Lleida. The only published diocesan phone belongs to the deceased former priest. No verified replacement or visitor address. Existing canonical listing retained.",
+          "sources": [
+            "https://dioceseserbe.org/spanija-i-portugal/",
+            "https://www.iglesiaortodoxa.es/gloria_v5/wordpress_3_2_1/?p=1858"
+          ]
+        },
+        "es-sr-coruna-john-chrysostom": {
+          "decision": "Prefer number 7 from parish site and Spanish vicariate over 17 on Western Europe diocese. 2020 study points to former address number 1/local 17. No need to repeat older contacts.",
+          "sources": [
+            "https://www.iglesiaortodoxadegalicia.com/iglesia-san-juan-crisostomo/",
+            "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+            "https://dioceseserbe.org/spanija-i-portugal/"
+          ]
+        },
+        "es-sr-madrid-apostles": {
+          "decision": "Vicariate and diocesan embedded map independently identify the host; postal code 28001 from actual host, not 28004 from Spanish roster. Both intact mailboxes are separately and explicitly provided. No host telephone as parish contact.",
+          "sources": [
+            "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+            "https://dioceseserbe.org/spanija-i-portugal/",
+            "https://www.stgeorgesmadrid.org/contact-us"
+          ]
+        },
+        "es-sr-ripoll-eudald-paraskeva": {
+          "decision": "Official vicariate gives exact public parish venue and designated responsible person phone, 2026 local reporting confirms active parish.",
+          "sources": [
+            "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+            "https://bibgirona.cat/documents/608990/view"
+          ]
+        },
+        "es-sr-corca-seraphim-john": {
+          "decision": "Diocese groups St John parish and St Seraphim chapel; Spanish vicariate separately labels both at the same site and identical contact. Keep single combined entry. Official embedded map identifies Can Savalls.",
+          "sources": [
+            "https://dioceseserbe.org/spanija-i-portugal/",
+            "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+            "https://corca.cat/municipis/cassa-de-pelras-planils-i-anyells/"
+          ]
+        },
+        "es-sr-lanzarote-george": {
+          "decision": "Publish official designated contact and monthly parish schedule source. Western Europe directory has Calle La Corroquia 23 but an incorrect Tenerife map. Spanish vicariate has a different address explicitly a numbered house. Leave existing address unchanged unless visit source or current community notice resolves conflict.",
+          "sources": [
+            "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+            "https://dioceseserbe.org/spanija-i-portugal/",
+            "https://dioceseserbe.org/fr/espagne-et-portugal/"
+          ]
+        },
+        "es-sr-gran-canaria-annunciation": {
+          "decision": "Retain Las Palmas community at existing canonically listed site pending direct activity evidence. Vecindario official listing uses a separate dedication and locality; the same priest covers several Canary communities. Local Roman Catholic use of the older Las Palmas venue does not establish end of Orthodox worship.",
+          "sources": [
+            "https://dioceseserbe.org/spanija-i-portugal/",
+            "https://dioceseserbe.org/fr/espagne-et-portugal/",
+            "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+            "https://diocesisdecanarias.es/noticias/1775--las-hermandades-comienzan-el-curso-con-un-encuentro-de-formacion-y-oracion"
+          ]
+        },
+        "es-sr-vecindario-presentation-lord": {
+          "decision": "Official Spanish vicariate lists separate named monthly mission and designates public parish contacts. Leave apartment-only address private pending confirmation it is the service venue.",
+          "sources": [
+            "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis"
+          ]
+        },
+        "es-sr-fuengirola-community": {
+          "decision": "Publish the priest’s designated WhatsApp number. Interview confirms established church community with regular services but only town, no exact venue. Older French regional mission San Lucas listing is not by itself evidence of separate Andalusian community.",
+          "sources": [
+            "https://dioceseserbe.org/spanija-i-portugal/",
+            "https://dioceseserbe.org/fr/espagne-et-portugal/",
+            "https://www.chronicle.gi/orthodox-christian-liturgy-to-be-held-at-st-bernards/",
+            "https://serbiantimes.info/en/serbia-to-andalusia-father-dusan-spreads-orthodoxy-across-spain-planning-church-construction-and-a-st-sava-ball-with-his-parishioners/"
+          ]
+        }
+      },
+      "held": {
+        "Estoril": {
+          "decision": "French-language roster has historic Transfiguration parish founded under late Fr Ivan Moody. Current Serbian-language roster removes it. Current Romanian Diocese lists St John the Russian at the exact host with current clergy, and Susana Moody as its contact. Hold Serbian as provisional duplicate or cessation pending new first-party activity or decree.",
+          "sources": [
+            "https://dioceseserbe.org/fr/espagne-et-portugal/",
+            "https://dioceseserbe.org/spanija-i-portugal/",
+            "https://dioceseserbe.org/fr/diocese/",
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia"
+          ]
+        },
+        "Vigo": {
+          "decision": "First-party old parish blog confirms canonical Mother of God of the Passion institution and former active worship. Diocese historical narrative names Vigo, but current Spanish and central rosters both omit it. Latest diocesan/host evidence not found. Separate Romanian parish established in 2023. Do not copy dated contacts/address before current status is verified. Another historical Vigo St John listing at Santa Tegra 14 is connected to the same community in Catholic archdiocese chronology.",
+          "sources": [
+            "https://iglesiaortodoxadevigo.blogspot.com/",
+            "https://dioceseserbe.org/fr/diocese/",
+            "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+            "https://dioceseserbe.org/spanija-i-portugal/",
+            "https://www.pastoralsantiago.org/el-movimiento-ecumenico-en-el-arzobispado-de-santiago-de-compostela-iv/",
+            "https://www.atlantico.net/vigo/iglesia-ortodoxa-abre-parroquia-rumanos-vigo_1_20230912-1923564.html"
+          ]
+        },
+        "Navata": {
+          "decision": "Same St Nectarios, Can Miró parish transferred to Moscow; omit duplicate based on explicit receiving diocese announcement and 2026 use confirmed in local reporting.",
+          "sources": [
+            "https://orthodoxspain.com/pravoslavnyij-prixod-v-navate-voshel-v-sostav-ispano-portugalskoj-eparxii-russkoj-pravoslavnoj-czerkvi",
+            "https://bibgirona.cat/documents/608990/view",
+            "https://dioceseserbe.org/spanija-i-portugal/"
+          ]
+        },
+        "Alella, Cassà de la Selva, Candelaria": {
+          "decision": "Historic academic inventory lists these worship communities, but modern diocesan sites do not confirm active statuses. Retain for later verification.",
+          "sources": [
+            "https://riull.ull.es/xmlui/bitstream/handle/915/22133/Las_iglesias_ortodoxas_en_Espana__retos_y_perspectivas.pdf?isAllowed=y&sequence=1",
+            "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+            "https://dioceseserbe.org/spanija-i-portugal/"
+          ]
+        },
+        "Update-only hierarchy": {
+          "decision": "The Spanish church formally lists its Barcelona-based General Vicariate. Proposed separately to avoid requiring supported administrative type in this same worship shard.",
+          "sources": [
+            "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+            "https://dioceseserbe.org/fr/diocese/"
+          ]
+        }
+      },
+      "spanish_vicariate": {
+        "source": "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+        "members": [
+          "es-sr-barcelona-protection",
+          "es-sr-girona-tenderness",
+          "es-sr-ripoll-eudald-paraskeva",
+          "es-sr-corca-seraphim-john",
+          "es-sr-alicante-andrew-nicholas",
+          "es-sr-palma-michael",
+          "es-sr-bilbao-matthew",
+          "es-sr-coruna-john-chrysostom",
+          "es-sr-tenerife-presentation",
+          "es-sr-lanzarote-george",
+          "es-sr-madrid-apostles",
+          "es-sr-vecindario-presentation-lord"
+        ],
+        "scope": "Exact parishes listed by the Spanish General Vicariate. Retain unlisted parishes under the Western European Diocese."
+      },
+      "navata": {
+        "decision": "Keep the existing Moscow parish ID and record the current host and public contact from the parish and diocese.",
+        "sources": [
+          "https://orthodoxspain.com/prixod-v-chest-svt.-nektariya-eginskogo",
+          "https://www.parroquiaortodoxanavata.org/about.html",
+          "https://orthodoxspain.com/mitropolit-mark-vozglavil-prestolnyie-torzhestva-xrama-svyatyix-serafima-i-nektariya-v-katalonskoj-navate"
+        ]
       }
     }
   }

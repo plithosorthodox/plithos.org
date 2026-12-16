@@ -2863,6 +2863,357 @@
         "Stuplje Holy Trinity listed under existing monastery with official parent evidence. This is a dependent church in the village, separate from the actual monastic church.",
         "Some printed email addresses remain obscured by the copy of the roster; no reconstruction from partial strings. The only independently controlled website verified in this packet is the Prnjavor Slatina church's public website."
       ]
+    },
+    "ba-banja-luka-gradiska": {
+      "country": "BA",
+      "checked": "2026-12-16",
+      "scope": "Diocese of Banja Luka, Gradiška Deanery",
+      "proofs": {
+        "ba-sr-bl-bijakovac-parish": {
+          "evidence": "The national Church roster puts this parish under Gradiška Deanery despite lying in Kozarska Dubica civic municipality. Regional reporting records the 2026 consecration of the new parish house.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.glassrpske.com/cir/novosti/drustvo/hram-u-bijakovcu-proslavio-krsnu-slavu/637121",
+            "https://rtv-kd.com/mitropolit-jefrem-ce-sutra-osvestati-parohijski-dom-u-bijakovcu/"
+          ]
+        },
+        "ba-sr-bl-bijakovac-constantine-helen": {
+          "evidence": "Metropolitan's 2026 liturgy confirms the dedication, church and locality.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.glassrpske.com/cir/novosti/drustvo/hram-u-bijakovcu-proslavio-krsnu-slavu/637121",
+            "https://rtv-kd.com/mitropolit-jefrem-ce-sutra-osvestati-parohijski-dom-u-bijakovcu/"
+          ]
+        },
+        "ba-sr-bl-jablanica-dubica-lazar": {
+          "evidence": "National and diocesan church directories identify the 2009 reconsecrated branch church under Bijakovac. This is not the Jablanica city or any identically named parish.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.scribd.com/document/762380959/III",
+            "https://www.glassrpske.com/cir/novosti/drustvo/hram-u-bijakovcu-proslavio-krsnu-slavu/637121"
+          ]
+        },
+        "ba-sr-bl-pucari-marina": {
+          "evidence": "Two church directories record the identified filial church under Bijakovac after its 2006 consecration.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.scribd.com/document/762380959/III",
+            "https://www.glassrpske.com/cir/novosti/drustvo/hram-u-bijakovcu-proslavio-krsnu-slavu/637121"
+          ]
+        },
+        "ba-sr-bl-vrbaska-parish": {
+          "evidence": "2026 local reporting corroborates the current priest and identity in the official church directory and public entity listing. The church venue is in a neighboring village.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://rtv-gradiska.com/peta-kotlicijada-kruskik-2026-u-nedjelju-17-maja-video/",
+            "https://www.companywall.ba/firma/spc---vrbaska/MM3KyljY"
+          ],
+          "contacts": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.companywall.ba/firma/spc---vrbaska/MM3KyljY",
+            "https://rtv-gradiska.com/peta-kotlicijada-kruskik-2026-u-nedjelju-17-maja-video/"
+          ]
+        },
+        "ba-sr-bl-kruskik-basil": {
+          "evidence": "Named church feast and Vrbaška parent are documented in 2024 and 2026. This is distinct from the parish mailing address.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://rtv-gradiska.com/peta-kotlicijada-kruskik-2026-u-nedjelju-17-maja-video/",
+            "https://rtv-gradiska.com/kruskik-obiljezena-slava-hrama-svetog-vasilija-ostroskog/"
+          ]
+        },
+        "ba-sr-bl-gasica-parish": {
+          "evidence": "The 2026 parish feast notice supports the older official Church register. The office and main church are both in Bistrica rather than the namesake village.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://rtv-gradiska.com/gasicka-parohija-proslavlja-veliku-gospojinu/?pismo=lat",
+            "https://rtv-gradiska.com/program-vozenja-badnjaka-u-gasnici-bistrici-i-trebovljanima-2/"
+          ]
+        },
+        "ba-sr-bl-bistrica-gradiska-dormition": {
+          "evidence": "Contemporary feast announcement plus dated public photo corroborate the Gašica parish church in Bistrica. A different Bistrica in Prijedor is outside this parish.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://rtv-gradiska.com/gasicka-parohija-proslavlja-veliku-gospojinu/?pismo=lat",
+            "https://commons.wikimedia.org/wiki/Category%3ASerbian_Orthodox_churches_in_Gradi%C5%A1ka"
+          ]
+        },
+        "ba-sr-bl-mackovac-marina": {
+          "evidence": "Parish's announced Easter services name the church and city Church municipality. The November 2026 dean's service list separately confirms the Gradiška village churches.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://rtv-gradiska.com/vaskrsnja-tucijada-u-bok-jankovcu-mackovcu/?pismo=cir",
+            "https://rtv-gradiska.com/bozicni-post-pocinje-u-subotu-28-novembra/"
+          ]
+        },
+        "ba-sr-bl-kozinci-twelve-apostles": {
+          "evidence": "Parish priest explicitly identifies the Gradiška third parish church, neighborhood, and monthly schedule.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://rtv-gradiska.com/sutra-pavlovdan-slava-hrama-u-kozincima/",
+            "https://rtv-gradiska.com/bozicni-post-pocinje-u-subotu-28-novembra/"
+          ]
+        },
+        "ba-sr-bl-brestovcina-resurrection": {
+          "evidence": "Diocesan register supplies dedication; the Nov. 2026 dean's public announcement confirms weekly liturgy in Brestovčina. Municipality names the Orthodox cemetery property.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://rtv-gradiska.com/bozicni-post-pocinje-u-subotu-28-novembra/",
+            "https://www.gradgradiska.com/wp-content/uploads/2017/03/011sluzbeni-03-13.pdf#page=49"
+          ]
+        },
+        "ba-sr-bl-greda-gradiska-mary-magdalene": {
+          "evidence": "Diocesan directory names the dedication. November 2026 dean gives a recurring monthly service for Greda.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://rtv-gradiska.com/bozicni-post-pocinje-u-subotu-28-novembra/",
+            "https://www.scribd.com/document/762380959/III"
+          ]
+        },
+        "ba-sr-bl-dragelji-parish": {
+          "evidence": "Separately named parish in the Church roster. The roster shares the Elezagići pastoral contact with Rogolji, so no separate contact or postal address was assumed.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.vjeronauka.net/pravoslavne-novosti/archives/10-2021/2",
+            "https://www.scribd.com/document/762380959/III"
+          ]
+        },
+        "ba-sr-bl-dragelji-paraskeva": {
+          "evidence": "Church register records restoration. Serbian Orthodox religious education news documents Bishop Jefrem's 2021 consecration of the rebuilt parish church.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.vjeronauka.net/pravoslavne-novosti/archives/10-2021/2",
+            "https://www.scribd.com/document/762380959/III"
+          ]
+        },
+        "ba-sr-bl-dubrave-laminci-parish": {
+          "evidence": "The 2026 parish announcement distinguishes Dubrave parish from Laminci parish and places its office with the Saints Peter and Paul church.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://rtv-gradiska.com/svecano-proslavljena-hramovna-slava-svetih-apostola-petra-i-pavla-u-brezik-lamincima/",
+            "https://www.glassrpske.com/cir/novosti/drustvo/proslavljena-slava-hrama-petra-i-pavla-u-dubravama-kod-gradiske/531806"
+          ]
+        },
+        "ba-sr-bl-laminci-brezici-peter-paul": {
+          "evidence": "Sources date the consecration to 2017 and confirm current recurring worship under Dubrave parish.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://rtv-gradiska.com/svecano-proslavljena-hramovna-slava-svetih-apostola-petra-i-pavla-u-brezik-lamincima/",
+            "https://www.glassrpske.com/cir/novosti/drustvo/proslavljena-slava-hrama-petra-i-pavla-u-dubravama-kod-gradiske/531806"
+          ]
+        },
+        "ba-sr-bl-laminci-parish": {
+          "evidence": "Registry and Church roster confirm the same postal address, legal body and priest's public parish contact.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.companywall.ba/firma/spc---laminci/MM3KwWfC",
+            "https://rtv-gradiska.com/u-lamincima-obiljezena-hramovna-slava-i-sluzen-parastos-poginulim-borcima/"
+          ],
+          "contacts": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.companywall.ba/firma/spc---laminci/MM3KwWfC"
+          ]
+        },
+        "ba-sr-bl-laminci-dubrave-elijah": {
+          "evidence": "The national Church directory gives exact village within Laminci. The city and local radio independently record parish liturgy and feast as Saint Elijah.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://rtv-gradiska.com/u-lamincima-obiljezena-hramovna-slava-i-sluzen-parastos-poginulim-borcima/",
+            "https://www.gradgradiska.com/2017/08/2017avg2_lamici_cir/"
+          ]
+        },
+        "ba-sr-bl-laminci-dubrave-nicholas": {
+          "evidence": "Diocesan and national Church directories identify this distinct 1998 cemetery church; no separate schedule or contact found.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.scribd.com/document/762380959/III"
+          ]
+        },
+        "ba-sr-bl-laminci-sredani-platon": {
+          "evidence": "The two Church directories identify the dependent consecrated church, distinct from Saint Elijah. Community memorial report corroborates the locality.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.scribd.com/document/762380959/III",
+            "https://rtv-gradiska.com/u-lamincima-sluzen-parastos-za-poginule-borce-i-zrtve-odbrameno-otadzbinskog-i-drugog-svjtskog-rata/?pismo=cir"
+          ]
+        },
+        "ba-sr-bl-masici-parish": {
+          "evidence": "The regional legislature uses the joint parish name and registry gives exact address and the same phone as the Church's 2019 roster.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.narodnaskupstinars.net/ci/poslanicka-pitanja-i-odgovori/narodni-poslanik-ramiz-salkic-predsjedniku-vlade-republike-srpske-republickom-sekretarijatu-za-vjere-2944",
+            "https://www.companywall.ba/firma/spc---masici/MM3Kyq8R"
+          ],
+          "contacts": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.companywall.ba/firma/spc---masici/MM3Kyq8R"
+          ]
+        },
+        "ba-sr-bl-masici-nativity": {
+          "evidence": "Liturgical celebrations for the church's 120th year in 2025 establish current use and the government names its dedication.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://rtv-gradiska.com/hram-u-masicima-obiljezio-veliki-jubilej/",
+            "https://www.vladars.net/sr-SP-Cyrl/Vlada/rsv/info/vijesti/Pages/masicke-ikone.aspx"
+          ]
+        },
+        "ba-sr-bl-romanovci-wooden-nicholas": {
+          "evidence": "Church roster identifies this filial church, physical location independently corroborated as a standing state-protected worship site by current local tourism and festivals.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://visitsrpska.org/gradiska/",
+            "https://rtv-gradiska.com/bogat-program-gradiske-jeseni-2025/?pismo=cir"
+          ]
+        },
+        "ba-sr-bl-podgradci-parish": {
+          "evidence": "Exact parish office given in national register with recent official feast announcement from its local priest.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://rtv-gradiska.com/parohija-podgradacka-proslavila-slavu-hrama-svetog-dimitrija/",
+            "https://rtv-gradiska.com/u-nedjelju-slava-hrama-svetog-dimitrija-u-gornjim-podgradcima-audio/?pismo=cir"
+          ]
+        },
+        "ba-sr-bl-gornji-podgradci-demetrius": {
+          "evidence": "2026 feast confirms current main church. Older building chronology varies across sources and was omitted.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://rtv-gradiska.com/parohija-podgradacka-proslavila-slavu-hrama-svetog-dimitrija/",
+            "https://www.scribd.com/document/762380959/III"
+          ]
+        },
+        "ba-sr-bl-donji-podgradci-lazar": {
+          "evidence": "The official diocesan directory identifies the filial church and 1989 consecration. Municipality independently identifies its worship community.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.scribd.com/document/762380959/III",
+            "https://www.gradgradiska.com/2017/07/2017jul26_par_dp_cir/"
+          ]
+        },
+        "ba-sr-bl-rogolji-parish": {
+          "evidence": "Federal grant names the separately registered Elezagići church body and parish priest confirms the Rogolji affiliation. Street address not conflated with the monastery entity.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://rtv-gradiska.com/u-toku-obnova-pravoslavnog-hrama-u-elezagicima/",
+            "https://sluzbenilist.ba/page/PdfDownload?BrojIzdanja=34&GodinaIzdanja=2026&NivoIzdavanja_FK=1#page=170"
+          ]
+        },
+        "ba-sr-bl-elezagici-ascension": {
+          "evidence": "Current public evidence confirms exact church and parish. Restoration scheduled through 2027; service schedule unverified.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://rtv-gradiska.com/u-toku-obnova-pravoslavnog-hrama-u-elezagicima/",
+            "https://sluzbenilist.ba/page/PdfDownload?BrojIzdanja=34&GodinaIzdanja=2026&NivoIzdavanja_FK=1#page=170"
+          ]
+        },
+        "ba-sr-bl-rogolji-all-saints": {
+          "evidence": "The national and diocesan directories agree on the standing filial church and Rogolji parish administrator is confirmed in recent reporting.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.scribd.com/document/762380959/III",
+            "https://rtv-gradiska.com/obnova-crkve-u-elezagicima/"
+          ]
+        },
+        "ba-sr-bl-berek-nativity": {
+          "evidence": "Both Church directories give exact title and same parent. Current regional event indicates continuing organized parish prayer in the locality.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.scribd.com/document/762380959/III",
+            "https://rtv-gradiska.com/pomen-parastos-poginulim-borcima-u-krajisniku-troseljima-i-bereku/"
+          ]
+        },
+        "ba-sr-bl-nova-topola-parish": {
+          "evidence": "Registry confirms the exact Orthodox organization. Hold newer registry phone attached to a former priest where current schedule shows another priest and no independent direct parish contact.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://rtv-gradiska.com/zvonik-crkve-u-novoj-topoli-priziva-vjernike-sa-visine-od-47-metara-foto/",
+            "https://www.companywall.ba/firma/spc---nova-topola/MMx9WfviD"
+          ]
+        },
+        "ba-sr-bl-nova-topola-sava": {
+          "evidence": "Active parish church consecrated in 2021 with current diocesan worship in 2026. Roman Catholic churches in the locality are unrelated.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://rtv-gradiska.com/zvonik-crkve-u-novoj-topoli-priziva-vjernike-sa-visine-od-47-metara-foto/",
+            "https://rtv-gradiska.com/parohija-nova-topola-organizuje-proslavu-badnjeg-dana-2/?pismo=cir"
+          ]
+        },
+        "ba-sr-bl-donji-karajzovci-entry": {
+          "evidence": "The Church roster establishes the dedication and Nova Topola parent. The 2026 parish schedule explicitly names a worship stop at the Donji Karajzovci church.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://rtv-gradiska.com/parohija-nova-topola-organizuje-proslavu-badnjeg-dana-2/?pismo=cir",
+            "https://rtv-gradiska.com/nasa-sela-lijepo-selo-donji-karajzovci/?pismo=cir"
+          ]
+        },
+        "ba-sr-bl-turjak-gradiska-parish": {
+          "evidence": "Official register and map listing agree on telephone; local radio confirms identity and activity.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://rtv-gradiska.com/ilindan-slava-hrama-u-turjaku/",
+            "https://xn--ute-strane-3jc.cybo.com/BA-biz/crkva-sv-prorok-ilija"
+          ],
+          "contacts": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://xn--ute-strane-3jc.cybo.com/BA-biz/crkva-sv-prorok-ilija"
+          ]
+        },
+        "ba-sr-bl-turjak-gradiska-elijah": {
+          "evidence": "Local reporting and national paper corroborate the current Saint Elijah church and repeated liturgies.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://rtv-gradiska.com/ilindan-slava-hrama-u-turjaku/",
+            "https://www.politika.rs/scc/clanak/657473/crkva-u-turjaku-je-spomenik-istorije-i-srpske-tragedije"
+          ]
+        },
+        "ba-sr-bl-grbavci-peter-paul": {
+          "evidence": "The city officially identifies the filial church and register gives present affiliation under Turjak parish.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.gradgradiska.com/wp-content/uploads/2022/04/Osnova_Gradiska_UBL_PFBL_i_JUPIRS_BL_2022.pdf#page=128",
+            "https://visitsrpska.org/gradiska/"
+          ]
+        },
+        "ba-sr-bl-karanovac-dormition-chapel": {
+          "evidence": "Patriarchate documents the monastic chapel, distinct from the main church still being fitted out. Existing monastery is church authority, not duplicated.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://spc.rs/sr/news/iz-zivota-crkve/-/14708.osvecenje-manastirske-kapele-uspenja-presvete-bogorodice-u-manastiru-karanovcu.html",
+            "https://rtv-gradiska.com/intenzivna-izgradnja-manastira-karanovac/?pismo=lat"
+          ]
+        },
+        "ba-sr-bl-gradiska-church-municipality": {
+          "evidence": "National Church and earlier diocesan directories independently give the same public main office phone and address. A current 2026 celebration identifies the continuing dean and his office.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.scribd.com/document/762380959/III",
+            "https://rtv-gradiska.com/obiljezena-slava-hrama-pokriva-presvete-bogorodice-u-gradisci/"
+          ]
+        },
+        "ba-sr-bl-gradiska-deanery": {
+          "evidence": "National Church and earlier diocesan directories independently give the same public main office phone and address. A current 2026 celebration identifies the continuing dean and his office.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.scribd.com/document/762380959/III",
+            "https://rtv-gradiska.com/obiljezena-slava-hrama-pokriva-presvete-bogorodice-u-gradisci/"
+          ]
+        },
+        "ba-sr-bl-monastery-manastir-karanovac": {
+          "evidence": "Current public monastery entity explicitly lists a shared pastoral contact of the local parish priest, corroborated as his exact number in the Church register. Registry's mailing location is elsewhere, so existing monastery address remains accurate.",
+          "sources": [
+            "https://www.companywall.ba/firma/spc-manastir-karanovac-kijevci/MM3T3jlD",
+            "https://rtv-gradiska.com/u-toku-obnova-pravoslavnog-hrama-u-elezagicima/",
+            "https://www.glassrpske.com/cir/novosti/drustvo/osvestana-tri-zvona-za-manastir-karanovac-u-kijevcima-kod-gradiske/650023"
+          ]
+        }
+      },
+      "held": [
+        "2024 regional reporting says 16 numbered parishes and 11 church municipalities. The older 2019 roster has 14 numbered pastoral assignments, several already accounted for under the same town municipality, and no current list names the two later numbered additions. Entries represent independently evidenced bodies and venues without inventing extra parishes.",
+        "Further consecrated sites with limited corroboration include Cyril and Methodius in Kijevci, Procopius in Srednja Jurkovica, Nativity in Kozara, Michael and Saint Prince Lazar in Vilusi, Saint Kyricus and Julitta in Čarapashi, and newer Protection in Romanovci. No evidence that listings of Karanovac names refer to the cemetery church.",
+        "Current worship at the older Trošelji cemetery church requires better confirmation. The latest seasonal parish announcement names a village hall as meeting point; the registry was clear about the older church's restoration but current uniqueness was not independently established.",
+        "No independent official parish sites or complete emails found in this group. Phone attached to the actual monastery registry is a shared clergy number as authorized, and does not replace monastery venue address.",
+        "Historic separate Gradiška city church belonging to the restored endowment building is not inferred. The news distinguishes consecration of endowment from the liturgy in the already listed town Protection Church.",
+        "The national register labels Vašarska / Elezagići address as a shared arrangement for separate Dragelji and Rogolji parishes. Contemporary office address beyond Elezagići was not inferred."
+      ]
     }
   }
 }

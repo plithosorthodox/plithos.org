@@ -759,23 +759,30 @@
     "locality": "Navata",
     "sources": [
       "https://orthodoxspain.com/prixod-v-chest-svt.-nektariya-eginskogo",
-      "https://orthodoxspain.com/pravoslavnyij-prixod-v-navate-voshel-v-sostav-ispano-portugalskoj-eparxii-russkoj-pravoslavnoj-czerkvi"
+      "https://www.parroquiaortodoxanavata.org/about.html",
+      "https://orthodoxspain.com/mitropolit-mark-vozglavil-prestolnyie-torzhestva-xrama-svyatyix-serafima-i-nektariya-v-katalonskoj-navate"
     ],
     "checked": "2026-12-16",
     "phones": [
       "+34 600 707 099"
     ],
     "contact_sources": [
-      "https://orthodoxspain.com/prixod-v-chest-svt.-nektariya-eginskogo"
+      "https://orthodoxspain.com/prixod-v-chest-svt.-nektariya-eginskogo",
+      "https://www.parroquiaortodoxanavata.org/schedule.html"
     ],
     "contact_checked": "2026-12-16",
     "address": [
+      "Sant Pere de Can Miró",
       "Diseminado Afueras 50B",
       "17744 Navata, Girona"
     ],
     "address_source": "https://orthodoxspain.com/prixod-v-chest-svt.-nektariya-eginskogo",
     "name": "St Nectarios of Aegina and St Seraphim of Sarov Orthodox Parish in Navata",
-    "local": "Приход в честь святителя Нектария Эгинского и преподобного Серафима Саровского"
+    "local": "Приход в честь святителя Нектария Эгинского и преподобного Серафима Саровского",
+    "site": "https://www.parroquiaortodoxanavata.org/",
+    "emails": [
+      "info@parroquiaortodoxanavata.org"
+    ]
   },
   "es-ru-prixod-v-chest-svyatitelya-luki-kryimskogo": {
     "locality": "Castelló de la Plana",
@@ -971,6 +978,373 @@
     ],
     "contact_checked": "2026-12-16",
     "site": "https://orthodoxtarragona.com/"
+  },
+  "es-sr-alicante-andrew-nicholas": {
+    "locality": "Alicante",
+    "sources": [
+      "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+      "https://dioceseserbe.org/spanija-i-portugal/",
+      "https://parroquiaortodoxadealicante.blogspot.com/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 652 464 695"
+    ],
+    "emails": [
+      "aghiorita@gmail.com",
+      "parroquiaortodoxa@yahoo.es"
+    ],
+    "contact_sources": [
+      "https://parroquiaortodoxadealicante.blogspot.com/",
+      "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis"
+    ],
+    "contact_checked": "2026-12-16",
+    "site": "https://parroquiaortodoxadealicante.blogspot.com/",
+    "address": [
+      "Calle Virgen del Socorro 59",
+      "Barrio del Raval Roig",
+      "03002 Alicante"
+    ],
+    "address_source": "https://dioceseserbe.org/spanija-i-portugal/",
+    "parent": "es-sr-general-vicariate"
+  },
+  "es-sr-barcelona-protection": {
+    "locality": "Barcelona",
+    "sources": [
+      "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+      "https://dioceseserbe.org/spanija-i-portugal/",
+      "https://www.iglesiaortodoxa.es/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 934 532 508",
+      "+34 677 597 836"
+    ],
+    "emails": [
+      "p.marti@iglesiaortodoxa.es"
+    ],
+    "contact_sources": [
+      "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+      "https://dioceseserbe.org/spanija-i-portugal/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Carrer d'Aragó 181",
+      "08011 Barcelona"
+    ],
+    "address_source": "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+    "parent": "es-sr-general-vicariate"
+  },
+  "es-sr-benitachell-nicholas": {
+    "locality": "El Poble Nou de Benitatxell",
+    "sources": [
+      "https://dioceseserbe.org/spanija-i-portugal/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 618 836 669"
+    ],
+    "contact_sources": [
+      "https://dioceseserbe.org/spanija-i-portugal/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "es-sr-bilbao-matthew": {
+    "locality": "Bilbao",
+    "sources": [
+      "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+      "https://dioceseserbe.org/spanija-i-portugal/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 650 404 076"
+    ],
+    "contact_sources": [
+      "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Travesía de Sagarminaga 3",
+      "48004 Bilbao, Bizkaia"
+    ],
+    "address_source": "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+    "parent": "es-sr-general-vicariate"
+  },
+  "es-sr-brun-ventas-mark-monastery": {
+    "locality": "Ventas, Irun",
+    "sources": [
+      "https://dioceseserbe.org/spanija-i-portugal/",
+      "https://dioceseserbe.org/fr/diocese/",
+      "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 682 157 355"
+    ],
+    "emails": [
+      "p.joan@iglesiaortodoxa.es"
+    ],
+    "contact_sources": [
+      "https://dioceseserbe.org/spanija-i-portugal/",
+      "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "es-sr-corca-seraphim-john": {
+    "locality": "Planils, Corçà",
+    "sources": [
+      "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+      "https://dioceseserbe.org/spanija-i-portugal/",
+      "https://bibgirona.cat/documents/608990/view"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 659 444 764"
+    ],
+    "emails": [
+      "mrosa40@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Can Savalls",
+      "Veïnat de Planils",
+      "17121 Corçà, Girona"
+    ],
+    "address_source": "https://dioceseserbe.org/spanija-i-portugal/",
+    "parent": "es-sr-general-vicariate"
+  },
+  "es-sr-coruna-john-chrysostom": {
+    "locality": "A Coruña",
+    "sources": [
+      "https://www.iglesiaortodoxadegalicia.com/iglesia-san-juan-crisostomo/",
+      "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+      "https://dioceseserbe.org/spanija-i-portugal/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 608 982 133"
+    ],
+    "emails": [
+      "comunidadortodoxa@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis"
+    ],
+    "contact_checked": "2026-12-16",
+    "site": "https://www.iglesiaortodoxadegalicia.com/",
+    "address": [
+      "Praza de Luís Seoane 7",
+      "15008 A Coruña"
+    ],
+    "address_source": "https://www.iglesiaortodoxadegalicia.com/iglesia-san-juan-crisostomo/",
+    "parent": "es-sr-general-vicariate"
+  },
+  "es-sr-estana-george-chapel": {
+    "locality": "Estana, Montellà i Martinet",
+    "sources": [
+      "https://dioceseserbe.org/spanija-i-portugal/",
+      "https://www.iglesiaortodoxa.es/gloria_v5/wordpress_3_2_1/?p=1858",
+      "https://riull.ull.es/xmlui/bitstream/handle/915/22133/Las_iglesias_ortodoxas_en_Espana__retos_y_perspectivas.pdf?isAllowed=y&sequence=1"
+    ],
+    "checked": "2026-12-16"
+  },
+  "es-sr-fuengirola-community": {
+    "locality": "Fuengirola",
+    "sources": [
+      "https://dioceseserbe.org/spanija-i-portugal/",
+      "https://www.chronicle.gi/orthodox-christian-liturgy-to-be-held-at-st-bernards/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+31616302622"
+    ],
+    "contact_sources": [
+      "https://dioceseserbe.org/spanija-i-portugal/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "es-sr-girona-tenderness": {
+    "locality": "Montfullà, Bescanó",
+    "sources": [
+      "https://gironaortodoxa.blogspot.com/",
+      "https://bibgirona.cat/documents/608990/view",
+      "https://dioceseserbe.org/spanija-i-portugal/"
+    ],
+    "checked": "2026-12-16",
+    "emails": [
+      "esglesia.ortodoxa.girona@gmail.com"
+    ],
+    "contact_sources": [
+      "https://gironaortodoxa.blogspot.com/"
+    ],
+    "contact_checked": "2026-12-16",
+    "site": "https://gironaortodoxa.blogspot.com/",
+    "address": [
+      "Sant Pere de Montfullà",
+      "Carrer de la Vil·la Romana 12",
+      "17162 Bescanó, Girona"
+    ],
+    "address_source": "https://gironaortodoxa.blogspot.com/",
+    "parent": "es-sr-general-vicariate",
+    "seat": "Bescanó",
+    "name": "Tenderness of the Mother of God Parish in Bescanó"
+  },
+  "es-sr-gran-canaria-annunciation": {
+    "locality": "Las Palmas de Gran Canaria",
+    "sources": [
+      "https://dioceseserbe.org/spanija-i-portugal/",
+      "https://dioceseserbe.org/fr/espagne-et-portugal/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+5493624776755"
+    ],
+    "contact_sources": [
+      "https://dioceseserbe.org/spanija-i-portugal/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "es-sr-lanzarote-george": {
+    "locality": "Playa Blanca, Yaiza",
+    "sources": [
+      "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+      "https://dioceseserbe.org/spanija-i-portugal/",
+      "https://dioceseserbe.org/fr/espagne-et-portugal/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 618 089 481",
+      "+34 747 489 725"
+    ],
+    "emails": [
+      "b_spasojevic@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis"
+    ],
+    "contact_checked": "2026-12-16",
+    "parent": "es-sr-general-vicariate"
+  },
+  "es-sr-madrid-apostles": {
+    "locality": "Madrid",
+    "sources": [
+      "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+      "https://dioceseserbe.org/spanija-i-portugal/",
+      "https://www.stgeorgesmadrid.org/contact-us"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 630 087 750"
+    ],
+    "emails": [
+      "madrid.parohija@gmail.com",
+      "iglesiaospc@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+      "https://dioceseserbe.org/spanija-i-portugal/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "St George's Anglican Church",
+      "Calle de Núñez de Balboa 43",
+      "28001 Madrid"
+    ],
+    "address_source": "https://www.stgeorgesmadrid.org/contact-us",
+    "parent": "es-sr-general-vicariate"
+  },
+  "es-sr-palma-michael": {
+    "locality": "Palma",
+    "sources": [
+      "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+      "https://dioceseserbe.org/spanija-i-portugal/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 670 700 122"
+    ],
+    "emails": [
+      "p.miquel@iglesiaortodoxa.es"
+    ],
+    "contact_sources": [
+      "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+      "https://dioceseserbe.org/spanija-i-portugal/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Plaça de Jorge Luis Borges 3, baixos",
+      "07005 Palma, Illes Balears"
+    ],
+    "address_source": "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+    "parent": "es-sr-general-vicariate"
+  },
+  "es-sr-ripoll-eudald-paraskeva": {
+    "locality": "Ripoll",
+    "sources": [
+      "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+      "https://bibgirona.cat/documents/608990/view",
+      "https://dioceseserbe.org/spanija-i-portugal/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 695 069 699"
+    ],
+    "contact_sources": [
+      "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Carrer de la Trinitat 10",
+      "17500 Ripoll, Girona"
+    ],
+    "address_source": "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+    "parent": "es-sr-general-vicariate"
+  },
+  "es-sr-tenerife-presentation": {
+    "locality": "Puerto de la Cruz",
+    "sources": [
+      "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+      "https://dioceseserbe.org/spanija-i-portugal/",
+      "https://dioceseserbe.org/fr/espagne-et-portugal/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 747 489 725",
+      "+34 665 031 686"
+    ],
+    "contact_sources": [
+      "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+      "https://dioceseserbe.org/fr/espagne-et-portugal/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Calle Teobaldo Power 25",
+      "38400 Puerto de la Cruz, Tenerife"
+    ],
+    "address_source": "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis",
+    "parent": "es-sr-general-vicariate"
+  },
+  "es-sr-valencia-mission": {
+    "locality": "València",
+    "sources": [
+      "https://dioceseserbe.org/spanija-i-portugal/",
+      "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 682 157 355"
+    ],
+    "emails": [
+      "p.joan@iglesiaortodoxa.es"
+    ],
+    "contact_sources": [
+      "https://dioceseserbe.org/spanija-i-portugal/",
+      "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis"
+    ],
+    "contact_checked": "2026-12-16"
   },
   "pt-ep-albufeira-thomas": {
     "locality": "Albufeira",
@@ -1780,5 +2154,24 @@
       "Portimão"
     ],
     "address_source": "https://orthodoxspain.com/xram-v-chest-svyatogo-daniila-zhironskogo-v-portimao"
+  },
+  "pt-sr-lisbon-christ-saints": {
+    "locality": "Lisboa",
+    "sources": [
+      "https://dioceseserbe.org/spanija-i-portugal/",
+      "https://dioceseserbe.org/fr/espagne-et-portugal/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+351 917 023 886"
+    ],
+    "emails": [
+      "igrejaospc@gmail.com"
+    ],
+    "contact_sources": [
+      "https://dioceseserbe.org/spanija-i-portugal/",
+      "https://dioceseserbe.org/fr/espagne-et-portugal/"
+    ],
+    "contact_checked": "2026-12-16"
   }
 }

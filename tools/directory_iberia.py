@@ -2360,10 +2360,10 @@ EXPECTED = {
     "ru-archdiocese-western-europe": 2,
     "ru-great-britain-and-western-europe-rocor": 2,
     "ru-spain-and-portugal": 46,
-    "sr-western-europe": 18,
+    "sr-western-europe": 20,
     "ukraine-uoc": 3,
 }
-EXPECTED_COUNTRIES = {"ES": 251, "GI": 1, "PT": 66}
+EXPECTED_COUNTRIES = {"ES": 253, "GI": 1, "PT": 66}
 ROWS['ge-western-europe'].extend([
     {
         'id': 'es-ge-arnedo-saint-george',
@@ -2724,6 +2724,50 @@ ROWS['ru-spain-and-portugal'].extend([
     },
 ])
 
+ROWS['sr-western-europe'][0:0] = [
+    {
+        'id': 'es-sr-general-vicariate',
+        'parent': 'sr-western-europe',
+        'country': 'ES',
+        'kind': 'diocese',
+        'rank': 'Vicariate',
+        'seat': 'Barcelona',
+        'locality': 'Barcelona',
+        'name': 'Serbian Orthodox General Vicariate in Spain',
+        'local': 'Vicariado General de la Iglesia Ortodoxa Española',
+        'sources': ['https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis',
+         'https://dioceseserbe.org/fr/diocese/'],
+        'checked': '2026-12-16',
+        'phones': ['+34 682 157 355'],
+        'emails': ['p.joan@iglesiaortodoxa.es', 'info@iglesiaortodoxa.es'],
+        'contact_sources': ['https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis',
+         'https://www.iglesiaortodoxa.es/index.php?area=contact&lan=es&pagina=contact'],
+        'contact_checked': '2026-12-16',
+        'site': 'https://www.iglesiaortodoxa.es/',
+        'address': ["Carrer d'Aragó 181", '08011 Barcelona'],
+        'address_source': 'https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis',
+    },
+]
+
+ROWS['sr-western-europe'].extend([
+    {
+        'id': 'es-sr-vecindario-presentation-lord',
+        'parent': 'es-sr-general-vicariate',
+        'country': 'ES',
+        'kind': 'parish',
+        'rank': 'Mission',
+        'seat': 'Vecindario',
+        'name': 'Presentation of the Lord Orthodox Community in Vecindario',
+        'local': 'Comunidad Ortodoxa de la Presentación del Señor, Vecindario',
+        'locality': 'Vecindario, Santa Lucía de Tirajana',
+        'sources': ['https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis'],
+        'checked': '2026-12-16',
+        'phones': ['+34 690 255 393', '+34 747 489 725'],
+        'contact_sources': ['https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis'],
+        'contact_checked': '2026-12-16',
+    },
+])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_iberia_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -2771,7 +2815,7 @@ def build():
                 raise ValueError("%s hangs off unknown branch parent %s" %
                                  (row_id, item.get("parent")))
             if item.get("kind") not in ("parish", "monastery") and not (
-                    parent in {"ep-spain", "ru-spain-and-portugal"}
+                    parent in {"ep-spain", "ru-spain-and-portugal", "sr-western-europe"}
                     and item.get("kind") == "diocese"
                     and item.get("rank") in {"Vicariate", "Deanery"}):
                 raise ValueError("%s has unsupported kind" % row_id)

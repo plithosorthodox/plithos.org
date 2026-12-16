@@ -7,8 +7,9 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 187,
-    "contacts": 0
+    "total": 237,
+    "contacts": 0,
+    "ge-zugdidi": 50
   },
   "candidates": [
     {
@@ -112,5 +113,57 @@
         "https://www.oca.org/parishes"
       ]
     }
-  ]
+  ],
+  "current_parish_review": {
+    "zugdidi": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "country": "GE",
+      "parent": "ge-zugdidi",
+      "source": "https://mematiane.ge/product-details.php?id=10832",
+      "source_title": "Eparchy of Zugdidi and Tsaishi, 2023 edition",
+      "scope": "Functioning church and monastic bodies individually named in the eparchial guide, printed pages 113 to 190",
+      "packets": [
+        "ge-zugdidi-first-ready.json",
+        "ge-zugdidi-second-ready.json"
+      ],
+      "summary": {
+        "rows": 50,
+        "cathedrals": 4,
+        "churches_outside_named_monastic_compounds": 37,
+        "monastery_churches": 2,
+        "monasteries": 3,
+        "convents": 4,
+        "street_or_route_addresses": 3,
+        "confirmed_direct_phones": 0,
+        "confirmed_direct_emails": 0
+      },
+      "reconciliation": [
+        "The foreword attributes publication to the blessing of Metropolitan Gerasime of Zugdidi and Tsaishi and local clergy and monastics. The site transcribes the guide's functioning places of worship chapter from p. 113 and begins the distinct under-construction chapter after p. 190.",
+        "48 illustrated headings plus two named places with photos occurring later in their unit give 50 separately named active bodies. Skuri Nativity and Makharia Saint George are the two sections whose photos do not immediately follow headings. The 2023 guide independently confirms recurring worship for both.",
+        "Iveron Cathedral was still undergoing building and decorative work when the book appeared but the guide documents liturgy from 2012. Independent October 2026 reporting confirms current episcopal liturgy. The official published 2026 title is used.",
+        "Skuri Nativity Church and the Transfiguration Monastery are distinct entries in the eparchy book and in reporting of the August 2026 ordination held at the Nativity Church. The heritage catalogue calls a church at Skuri Transfiguration; use the active eparchial institutions' own names and do not use that alternative as a third place.",
+        "Ochane's Saint Andrew Church serves the Saint Nino Convent. Makharia's Holy Myrrhbearers Church stands on the Queen Tamar Convent premises; Saint George Parish Church is separate. Both monastic churches and their hosting convents are individually named and given distinct ranks.",
+        "The settlement rendered Riqe, Tqaia, and other Roman forms follows available geographical references, with Georgian exact names retained. Mazandara and Naguru are historic locality names retained in the row, with the modern municipality or village described when the eparchial text explicitly connects them."
+      ],
+      "holds": [
+        {
+          "subject": "Under-construction sites and unnamed attached chapels",
+          "reason": "The construction chapter begins at p. 191. Individual entries there await public confirmation of completion, consecration and recurring liturgy. The current-book liturgy chapter also refers to an unnamed Iveron cathedral monastery and a chapel at Gubani without a governing title. Those mentions are retained for dedicated identification and are not extra rows in these packets."
+        },
+        {
+          "subject": "Biographical telephone numbers",
+          "reason": "The guide mentions clergy contacts alongside biographical and residential details. No independently documented public parish or monastery role channels were found in this packet; those numbers are not carried over from personal lines."
+        },
+        {
+          "subject": "Historic state map",
+          "reason": "The map footer dates the government inventory to 2017. The 2018-19 state agency report counted 2,001 Orthodox facilities. The older official source can help locate a named building, while current ecclesiastical classification and activity remain controlled by the current body sources.",
+          "sources": [
+            "https://religion.gov.ge/cults/",
+            "https://religion.gov.ge/assets/2018-2019%20wlebis%20angariSi.pdf#page=88"
+          ]
+        }
+      ]
+    }
+  }
 }

@@ -5041,3 +5041,38 @@ SEATS.update({place: place for place in (
     "Šibovska, Prnjavor",
     "Štrpci, Prnjavor",
 )})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Berek, Gradiška",
+    "Bijakovac, Kozarska Dubica",
+    "Bistrica, Gradiška",
+    "Brestovčina, Gradiška",
+    "Donji Karajzovci, Gradiška",
+    "Donji Podgradci, Gradiška",
+    "Dragelji, Gradiška",
+    "Elezagići, Gradiška",
+    "Gornji Podgradci, Gradiška",
+    "Grbavci, Gradiška",
+    "Greda, Gradiška",
+    "Jablanica, Kozarska Dubica",
+    "Kruškik, Gradiška",
+    "Laminci Brezici, Gradiška",
+    "Laminci Dubrave, Gradiška",
+    "Laminci Sređani, Gradiška",
+    "Mačkovac, Gradiška",
+    "Mašići, Gradiška",
+    "Nova Topola, Gradiška",
+    "Novo Naselje, Kozinci, Gradiška",
+    "Pucari, Kozarska Dubica",
+    "Rogolji, Gradiška",
+    "Romanovci, Gradiška",
+    "Turjak, Gradiška",
+    "Vrbaška, Gradiška",
+)})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Bescanó",
+    "Vecindario",
+)})
