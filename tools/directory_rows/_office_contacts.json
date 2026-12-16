@@ -12299,5 +12299,27 @@
       "Georgia"
     ],
     "address_source": "https://mematiane.ge/product-details.php?id=2082"
+  },
+  "an-tripoli": {
+    "address": [
+      "Greek Orthodox Archdiocese, Al-Maarad Street",
+      "Tripoli, Lebanon"
+    ],
+    "checked": "2026-12-16",
+    "sources": [
+      "https://archtripoli.org/Archdiocese/Administration",
+      "https://antiochpatriarchate.org/en/archdioces/tripoli-al-koura-and-dependencies/"
+    ],
+    "phones": [
+      "+9616442264",
+      "+9616442265"
+    ],
+    "emails": [
+      "info@archtripoli.org"
+    ],
+    "contact_sources": [
+      "https://archtripoli.org/Archdiocese/Administration"
+    ],
+    "contact_checked": "2026-12-16"
   }
 }

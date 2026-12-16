@@ -5907,3 +5907,9 @@ SEATS.update({place: place for place in (
     "Vrba, Glamoč",
     "Vrtoče, Bosanski Petrovac",
 )})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Jajce",
+    "Komar, Donji Vakuf",
+)})

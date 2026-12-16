@@ -6427,6 +6427,141 @@
         "ba-sr-bp-current-parish-kljucke",
         "ba-sr-bp-current-parish-ribnicke"
       ]
+    },
+    "ba-bihac-petrovac-mrkonjic-sipovo-venues": {
+      "checked": "2026-12-16",
+      "counts": {
+        "new_worship_sites": 12,
+        "new_church_communities": 1,
+        "cross_file_parents": [
+          "ba-sr-bp-jajce-mrkonjic-deanery",
+          "ba-sr-bp-parish-bjelajacka-mrkonjic"
+        ],
+        "distinct_phones": 17,
+        "distinct_emails": 13
+      },
+      "notes": [
+        "Jajce's civil Orthodox church community is listed as applicant in the 2022 federal repair record and at Maršala Tita 25 in the registration record. The church address is given at street level separately. The August 2026 bishop's report names Miladin Samardžić as rector of the church. His working contact is published in the diocesan clergy directory under his Jezero parish office, rather than assumed from an attendance list.",
+        "The two active Mrkonjić Grad churches are distinct and each has two named parish priests with the same church address independently recorded in the clergy directory. The 2026 diocesan service confirms Saint Sava, the restored Nativity was consecrated in 2023, and the July 2019 handover article names the latter.",
+        "The bishop served at Bjelajce in May 2025 and identified Čedo Đurić as rector. The Bjelajce church is entered with its Bjelajce locality, separate from the priest's published office address in Mrkonjić Grad.",
+        "The current July 2026 Šipovo service calls Dragan Škalonja the church's rector. The town's other two parish offices remain separate. As no church street number has been confirmed, Šipovo's venue is published at town level and without an assumed office address.",
+        "The church in Medna is distinct from the existing Medna Monastery; the diocesan article describes the parish house and hall on church grounds, while the monastery has a separate dedication and monks.",
+        "The Diocese of Bihać-Petrovac reports the April 2025 consecration of the restored church at Komar; independent reporting locates it near Donji Vakuf. The entrance address, priest and whether this is administered with the historic Donji Vakuf or Oborci parish remain unconfirmed.",
+        "Gustovara's August 2025 report identifies the parish as caretaker. The direct directory contact is the current named parish priest, not the older priest named in that report.",
+        "No standalone local websites were found for these sites in the cited sources. Locations without a verified doorstep address use the exact named settlement only."
+      ],
+      "row_evidence": [
+        {
+          "id": "ba-sr-bp-parish-jajce",
+          "parent": "ba-sr-bp-jajce-mrkonjic-deanery",
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/sveta-arhijerejska-liturgija-i-hramovna-slava-u-jajcu/",
+            "https://ramski-vjesnik.ba/wp-content/uploads/2022/03/PRELIM-Odluka-FBIH-INFRA-21.03.2022..pdf?x92912=#page=51",
+            "https://www.companywall.ba/firma/srpska-pravoslavna-crkvena-opstina-u-jajcu-jajce/MM1kV8kq"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-mrkonjic-saint-sava",
+          "parent": "ba-sr-bp-jajce-mrkonjic-deanery",
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/sveta-arhijerejska-liturgija-u-mrkonjic-gradu-4/",
+            "https://www.eparhijabihackopetrovacka.org/adresar/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-mrkonjic-theotokos-nativity",
+          "parent": "ba-sr-bp-jajce-mrkonjic-deanery",
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/osvecenje-hrama-rodjenja-presvete-bogorodice-u-mrkonjic-gradu/",
+            "https://www.eparhijabihackopetrovacka.org/adresar/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-jajce-theotokos-dormition",
+          "parent": "ba-sr-bp-parish-jajce",
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/sveta-arhijerejska-liturgija-i-hramovna-slava-u-jajcu/",
+            "https://go-bosnia.com/entitet/pravoslavna-crkva-presvete-bogorodice/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-bjelajce-ascension",
+          "parent": "ba-sr-bp-parish-bjelajacka-mrkonjic",
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/praznik-vaznesenja-gospodnjeg-proslavljen-u-bjelajcu/",
+            "https://www.eparhijabihackopetrovacka.org/adresar/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-jezero-saint-lazar",
+          "parent": "ba-sr-bp-current-parish-jezerske",
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/navecerje-spomena-svetog-kneza-lazara-u-jezeru/",
+            "https://opstinajezero.org/sr/krsne-slave-hrama-svetog/n2178",
+            "https://www.eparhijabihackopetrovacka.org/adresar/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-komar-saint-lazar",
+          "parent": "ba-sr-bp-jajce-mrkonjic-deanery",
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/osvecenje-hrama-svetog-kneza-lazara-na-komaru/",
+            "https://www.glassrpske.com/cir/novosti/drustvo/osvecen-hram-svetog-kneza-lazara-na-komaru-kod-donjeg-vakufa/576789",
+            "https://www.eparhijabihackopetrovacka.org/episkop-sergije-trideseti-rodjendan-eparhije-bihacko-petrovacke-i-rmanjske/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-gustovara-peter-and-paul",
+          "parent": "ba-sr-bp-current-parish-gustovarske",
+          "sources": [
+            "https://www.glassrpske.com/cir/novosti/drustvo/proslavljena-velika-gospojina-u-gustovari/594619",
+            "https://www.eparhijabihackopetrovacka.org/adresar/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-podbrdo-paraskeve",
+          "parent": "ba-sr-bp-current-parish-podbrdsko-gracacke",
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/praznik-prepodobne-mati-paraskeve-proslavljen-u-podbrdu/",
+            "https://www.glassrpske.com/cir/novosti/drustvo/hram-u-podbrdu-proslavio-krsnu-slavu/603693",
+            "https://www.eparhijabihackopetrovacka.org/adresar/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-medna-theotokos-nativity",
+          "parent": "ba-sr-bp-current-parish-medljanske",
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/sveta-arhijerejska-liturgija-i-osvecenje-parohijske-sale-u-mednoj/",
+            "https://www.eparhijabihackopetrovacka.org/episkop-atanasije-sluzio-svetu-arhijerejsku-liturgiju-u-mednoj/",
+            "https://www.eparhijabihackopetrovacka.org/adresar/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-sipovo-john-baptist-nativity",
+          "parent": "ba-sr-bp-current-parish-i-sipovske",
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/rodjenje-svetog-jovana-krstitelja-slava-hrama-u-sipovu/",
+            "https://www.eparhijabihackopetrovacka.org/adresar/",
+            "https://spc.rs/sr/news/iz-zivota-crkve/11339.hramovna-slava-u-sipovu.html"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-pljeva-paraskeve",
+          "parent": "ba-sr-bp-current-parish-pljevsko-mujdzicke",
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/sveta-petka-paraskeva-hramovna-slava-u-pljevi/",
+            "https://www.eparhijabihackopetrovacka.org/adresar/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-strojice-theotokos-nativity",
+          "parent": "ba-sr-bp-current-parish-strojicke",
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/praznik-rodjenja-presvete-bogorodice-hramovna-slava-u-strojicama/",
+            "https://www.eparhijabihackopetrovacka.org/adresar/"
+          ]
+        }
+      ]
     }
   }
 }

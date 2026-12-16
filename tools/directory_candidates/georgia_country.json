@@ -7,7 +7,7 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 580,
+    "total": 592,
     "contacts": 0,
     "ge-zugdidi": 50,
     "ge-poti": 13,
@@ -26,7 +26,8 @@
     "ge-surami": 23,
     "ge-samtavisi": 13,
     "ge-nikozi": 1,
-    "ge-ruisi": 40
+    "ge-ruisi": 44,
+    "ge-borjomi": 8
   },
   "candidates": [
     {
@@ -1725,7 +1726,136 @@
           "Historic Dirbi separate Theotokos and Saint Theodore operation is verified. Its directory phone fragment still has only partially printed public digits, and an independent current full role number was not established.",
           "Unlocated Kabadokia, Tabor, Kldekari, Lecheti and multiple old regional sites remain unchecked as visitor locations."
         ]
+      },
+      "fourth_pass": {
+        "v": 1,
+        "checked": "2026-12-16",
+        "country": "GE",
+        "scope": "Ruisi and Urbnisi additional monastic locations",
+        "ready": [
+          "ge-ruisi-kheoba-st-john-theologian-convent",
+          "ge-ruisi-leteti-nativity-theotokos-monastery",
+          "ge-ruisi-dzama-shatberdi-st-catherine-monastery",
+          "ge-ruisi-kintsvisi-st-nino-convent"
+        ],
+        "notes": [
+          "Archival reports and recent named activity are paired with a usable visitor location. Kintsvisi Saint Nino is a distinct mapped convent from Saint Nicholas, the Baptist skete, and the Nativity convent. No separately verified direct public contact found.",
+          "Leteti: November 2026 announcement records death of then abbot, not closure of the venue. No current clergy contact proposed. Saints Peter and Paul chapel has older shared rector/campus evidence only.",
+          "Shatberdi: the Dzama Valley monastery operating in 2026 is distinct from the historic namesake in present-day Turkey."
+        ],
+        "held": [
+          {
+            "site": "Kvatertri All Georgian Saints monastery",
+            "reason": "Strict recent-service evidence missing. The 2024 date in clergy biography concerns the previously assigned abbot on Mount Athos, not continued local ministry. Map place of worship and old address retained for review.",
+            "sources": [
+              "https://orthodoxy.ge/tsnobarebi/monastrebi.htm",
+              "https://mematiane.ge/subproduct-details.php?id=24304",
+              "https://mapcarta.com/ka/N1199900861"
+            ]
+          },
+          {
+            "site": "Saint Cyricus and Julitta Convent in Ruisi",
+            "reason": "Two primary contemporary monastic accounts support current community, but no distinct street, access or mapped site found beyond the village.",
+            "sources": [
+              "https://mematiane.ge/church.php?id=2106",
+              "https://mematiane.ge/subproduct-details.php?id=30367",
+              "https://guriatoday.ge/gt131226c/"
+            ]
+          },
+          {
+            "site": "Kintsvisi Nativity of the Theotokos Convent",
+            "reason": "Distinct mapped site and older ordination, current public access unconfirmed.",
+            "sources": [
+              "https://mematiane.ge/subproduct-details.php?id=22986",
+              "https://madloba.info/ka/region-shida-kartli/churches/kintsvisi-nativity-virgin-convent/"
+            ]
+          },
+          {
+            "site": "Bertubani Saint King Vakhtang Monastery",
+            "reason": "Current worship announcement found, distinct public visitor location unconfirmed. Search results frequently refer to historic David Gareji Bertubani.",
+            "sources": [
+              "https://mzk.ge/ge/news/90064-mitropoliti-iobi-21-ivniss-bertubnis-monastershi-saghmrto-liturgias-aghavlens.html",
+              "https://mematiane.ge/subproduct-details.php?id=16666"
+            ]
+          },
+          {
+            "site": "Kodmani Saint Macarius of Alexandria Monastery",
+            "reason": "Distinct site and travel directions near former Kodmani village, current community or worship unsupported.",
+            "sources": [
+              "https://orthodoxy.ge/tsnobarebi/monastrebi.htm",
+              "https://mail.travelgraph.ge/ka/kodmani-st-macarius-of-alexandria-monastery"
+            ]
+          },
+          {
+            "site": "Urbnisi convent and Saint Thaddeus",
+            "reason": "Current worship under the eparchy is established but a separate public venue from the cathedral compound was not established.",
+            "sources": [
+              "https://mzk.ge/ge/news/90619-urbnisis-dedata-monastershi-saghvto-msakhureba-aghevlineba.html",
+              "https://mematiane.ge/subproduct-details.php?id=23453"
+            ]
+          },
+          {
+            "site": "Other mentioned houses",
+            "reason": "Tbeti, Karmeli, Kabadokia, Tabor, Kldekari, Lecheti and Bebnisi need a discrete current public venue. Keep Avlevi pending resolution of present authority."
+          }
+        ]
       }
+    },
+    "ge-borjomi": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "country": "GE",
+      "scope": "Borjomi and Bakuriani eparchy first pass",
+      "ready": [
+        "ge-borjomi-borjomi-st-nicholas-cathedral",
+        "ge-borjomi-timotesubani-dormition-monastery",
+        "ge-borjomi-chitakhevi-green-st-george-monastery",
+        "ge-borjomi-borjomi-st-seraphim-convent",
+        "ge-borjomi-ardagan-st-tamar",
+        "ge-borjomi-bakuriani-nativity-christ",
+        "ge-borjomi-akhaldaba-nativity-st-john-baptist",
+        "ge-borjomi-sadgeri-st-george-convent"
+      ],
+      "authority": {
+        "parent": "ge-borjomi",
+        "sources": [
+          "https://patriarchate.ge/eparchs/59",
+          "https://trevo.ge/article/5127"
+        ],
+        "note": "Current 2026 ordination and visit record place Metropolitan Daniel in an administering role, independently corroborating the continuing eparchy. The official national eparchy route identifies the eparchy; its shown national office address is in Tbilisi."
+      },
+      "notes": [
+        "Saint Seraphim on the plateau is described by its currently serving priest as a convent. Historical notes point to 40 Giorgi Saakadze and the former bishop but also identify a small chapel in the separately discussed episcopal residence. Use the plateau's active convent address and hold the outdated contact.",
+        "Saint Queen Tamar in Ardagani is separately appointed and mapped from the Saint Seraphim convent. The same clergy profile documents both roles.",
+        "In Akhaldaba the currently appointed rector names the Nativity of Saint John the Baptist exactly. Historic Saint Cyricus and Julitta and other churches are separate leads.",
+        "A mapped church and site-specific service are documented at Bakuriani Nativity of Christ. The distinct local Virgin Mary church also needs current verification."
+      ],
+      "held": [
+        {
+          "site": "Borjomi office historic address and phone",
+          "reason": "40 Giorgi Saakadze and 8 (264) 2-48-80 date to previous episcopate and also appear for a former monastery address. No contemporary confirmation of directory role, office reception or telecom format.",
+          "sources": [
+            "https://orthodoxy.ge/tsnobarebi/monastrebi.htm",
+            "https://karibche.ge/eklesia/mghvdelmthavarni/895-stsored-tadzartha-aghmsheneblobaa-sigharibis-dzlevis-satsindari-adamianebs-khom-ghmerthi-adzlevs-baraqas.html",
+            "https://patriarchate.ge/eparchs/59"
+          ]
+        },
+        {
+          "site": "Likani Saint Spyridon",
+          "reason": "2024 first foundation blessing is corroborated. No completed church or commenced services found.",
+          "sources": [
+            "https://region.kvira.ge/95519/"
+          ]
+        },
+        {
+          "site": "Vardgineti Saint Anna the Prophetess Convent",
+          "reason": "2025 head nun and burial corroborated. Precise current public visitor entrance and ongoing worship still being checked.",
+          "sources": [
+            "https://www.mematiane.ge/product-details.php?id=14810",
+            "https://www.georgianencyclopedia.ge/en/form/8958"
+          ]
+        }
+      ]
     }
   }
 }

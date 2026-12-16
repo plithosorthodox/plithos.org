@@ -6,15 +6,15 @@
   "published_summary": {
     "an-beirut": 16,
     "an-zahleh": 26,
-    "an-tripoli": 17,
+    "an-tripoli": 36,
     "antioch": 3,
     "russia": 2,
-    "total": 176,
+    "total": 195,
     "canonical_jurisdictions_represented": 2,
-    "contact_rows": 74,
-    "public_email_values": 5,
-    "public_phone_values": 89,
-    "body_owned_sites": 5,
+    "contact_rows": 75,
+    "public_email_values": 6,
+    "public_phone_values": 91,
+    "body_owned_sites": 6,
     "an-byblos": 108,
     "an-akkar": 1,
     "an-tyre-sidon": 3
@@ -406,6 +406,22 @@
       "Safita tower": "Official Antiochian Patriarchate confirms the site and names the liturgy there. Independent current destination and scholarly description explicitly confirm it continues to be used for Greek Orthodox worship.",
       "Marjayoun": "Saint George parish has historic first-party evidence and June 2026 AP damage reporting. Held until worship at that exact venue is confirmed after damage.",
       "Jal El Dib": "No action. Old/new Annunciation split remains held for independent exact location matching."
+    }
+  },
+  "current_tripoli_koura_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "country": "LB",
+    "scope": "Tripoli and Koura Orthodox parishes and worship sites with first-party active or current-year confirmation",
+    "new_rows": 19,
+    "updates": 2,
+    "approach": "The Archdiocese publishes weekly Karma bulletins and dated governance, news and homily pages. Those reports establish exact dedications at separate physical venues. The Tripoli parish site publishes street addresses and contacts, and the Mina municipality publishes the exact Orthodox cathedral locator. Same-name cathedrals from other rites are not relied upon.",
+    "holds": {
+      "Prophet Elias in El Mina": "Municipality establishes a distinct Orthodox church, but media mentions a recent attack with conflicting dates and lacks a current worship report following the event.",
+      "Saint Marina in Amioun": "Current archdiocese records call the venue a church while the existing directory calls it a shrine. Exact identification is needed before changing or creating any second record.",
+      "Archangel Michael in Baskinta": "The Tripoli metropolitan has celebrated at this house, but the monastery belongs under Mount Lebanon and is already present in that packet. Celebrant is not a substitute for canonical affiliation.",
+      "Fater or rest of Koura": "Balamand site register establishes identities of additional historic churches but is not treated as a current active roster in this packet.",
+      "Towns and named numbers": "Only contact values published for the current archdiocesan office or its ecclesiastical parish used. The other parish rows have no independently published contacts yet."
     }
   }
 }

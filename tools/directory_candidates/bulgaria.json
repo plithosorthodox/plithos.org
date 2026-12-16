@@ -5,9 +5,9 @@
   "policy": "Only current named bodies supported by first-party rosters are published. Count-only rows, unnamed rows, noncurrent bodies, third-party discoveries, and unproven physical merges remain here.",
   "published_summary": {
     "deanery_rows": 74,
-    "diocesan_body_rows": 3068,
+    "diocesan_body_rows": 3088,
     "synod_direct_rows": 6,
-    "bulgaria_rows": 3148,
+    "bulgaria_rows": 3168,
     "direct_russia_rows": 2,
     "direct_romania_rows": 1,
     "body_counts_by_diocese": {
@@ -19,7 +19,7 @@
       "bg-dorostol": 50,
       "bg-lovech": 148,
       "bg-nevrokop": 199,
-      "bg-pleven": 1,
+      "bg-pleven": 21,
       "bg-plovdiv": 497,
       "bg-ruse": 220,
       "bg-sliven": 370,
@@ -35,7 +35,7 @@
       "bg-dorostol": 53,
       "bg-lovech": 153,
       "bg-nevrokop": 204,
-      "bg-pleven": 3,
+      "bg-pleven": 23,
       "bg-plovdiv": 506,
       "bg-ruse": 224,
       "bg-sliven": 377,
@@ -1322,6 +1322,39 @@
     "structure": [
       "https://bg-patriarshia.bg/statute",
       "https://bg-patriarshia.bg/temples-monasteries"
+    ]
+  },
+  "current_pleven_lukovit_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "region": "Pleven and Lukovit deaneries",
+    "sources": [
+      "https://svetopravoslavie.org/sveti-mesta/eparhii/plevenska/",
+      "https://www.lukovit.bg/bg/obekti-s-religiozno-znachenie",
+      "https://riew-pleven.eu/doc/naturaconsult/OUP_Pleven/OUPO_Pleven_PP_OZ_08.03.pdf#page=138",
+      "https://svetatroica-pleven.eu/",
+      "https://bg-patriarshia.bg/pleven-diocese-history"
+    ],
+    "notes": [
+      "The public national registry expressly describes its Pleven coverage as sparse. Municipal sources, diocesan reporting and church-specific records confirm the bodies added here.",
+      "The existing Holy Trinity parish retains its stable ID. Its 064 824 211 line appears in the national Church newspaper, with current directory corroboration and its own site.",
+      "Pleven Saint Nicholas landline appears in two public directories for the same church square. Its address and continuing worship are supported by the municipality and the national news agency.",
+      "Lukovit municipality publishes the Saint George contact and identifies the exact church. This number was not copied as a general contact for other town or deanery bodies.",
+      "Cherven Bryag Saint Sophronius is within the published eparchy inventory. The municipal events officer's contact was not attributed to the church, and the precise deanery has not been inferred."
+    ],
+    "held": [
+      {
+        "name": "Pleven Saint Elijah on Todor Kableshkov Street",
+        "reason": "The named exact address is an Old Calendarist jurisdiction distinct from the Bulgarian Patriarchate's Pleven eparchy. A similar place name does not establish a canonical Patriarchate parish."
+      },
+      {
+        "name": "Nikopol archaeological churches",
+        "reason": "A visitor resource groups sites by region, but the current Bulgarian Patriarchate lists the Nikopol deanery under Veliko Tarnovo. Existing current coverage and exact worship evidence must be reconciled separately."
+      },
+      {
+        "name": "Karlukovo Old Dormition site and Pleven military mausoleum",
+        "reason": "Current Orthodox services or separate active parish status at the exact historic venues remain to be corroborated."
+      }
     ]
   }
 }
