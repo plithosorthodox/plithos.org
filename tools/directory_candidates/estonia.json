@@ -100,27 +100,20 @@
   "contact_review": {
     "checked": "2026-12-16",
     "official_rows_read": 113,
-    "updated_rows": 104,
+    "updated_rows": 111,
     "fields": {
-      "phones": 100,
-      "emails": 61,
-      "site": 6,
-      "address": 6
+      "phones": 105,
+      "emails": 65,
+      "site": 8,
+      "address": 13
     },
     "sources": [
       "https://www.eoc.ee/",
       "https://et.orthodox.ee/parishes/"
     ],
     "no_selectable_contact_or_address": {
-      "ee-eaok-parsama-puha-innokenti-kogudus": "https://www.eoc.ee/kogudus/parsama-puha-innokenti-kogudus/",
-      "ee-eaok-tallinn-puha-georgi": "https://www.eoc.ee/kogudus/1973-2/",
-      "ee-eaok-voopsu-puha-nikolai-kogudus": "https://www.eoc.ee/kogudus/voopsu-puha-nikolai-kogudus/",
-      "ee-eaok-rapina-puha-sakariase-ja-elisabeti-kogudus": "https://www.eoc.ee/kogudus/rapina-puha-sakariase-ja-elisabeti-kogudus/",
-      "ee-eaok-mehikoorma-issandamuutmise-kogudus": "https://www.eoc.ee/kogudus/mehikoorma-issandamuutmise-kogudus/",
       "ee-ekok-hram-v-chest-svyashhennomuchenikov-aleksandra-i-dimitriya-presviterov-narvskih-narva": "https://et.orthodox.ee/parishes/hram-v-chest-svyashhennomuchenikov-aleksandra-i-dimitriya-presviterov-narvskih-narva/",
-      "ee-ekok-hram-v-chest-svyatyh-pravednyh-simeona-bogopriimcza-i-anny-prorochiczy-v-dome-popecheniya-narva": "https://et.orthodox.ee/parishes/hram-v-chest-svyatyh-pravednyh-simeona-bogopriimcza-i-anny-prorochiczy-v-dome-popecheniya-narva/",
-      "ee-ekok-hram-v-chest-svyashhennomuchenika-ioanna-kochurova-narva": "https://et.orthodox.ee/parishes/hram-v-chest-svyashhennomuchenika-ioanna-kochurova-narva/",
-      "ee-ekok-hram-kazanskoj-ikony-bozhiej-materi-narva-jyesuu": "https://et.orthodox.ee/parishes/hram-kazanskoj-ikony-bozhiej-materi-narva-jyesuu/"
+      "ee-ekok-hram-v-chest-svyashhennomuchenika-ioanna-kochurova-narva": "https://et.orthodox.ee/parishes/hram-v-chest-svyashhennomuchenika-ioanna-kochurova-narva/"
     },
     "notes": [
       "Use clergy numbers and email where the church publishes them for the listed parish.",
@@ -129,5 +122,73 @@
       "The Mustvee site candidate did not resolve during checks. Leave its independent site field as recorded.",
       "Two offices and directly governed bodies are outside this parish-scale roster review."
     ]
+  },
+  "remaining_card_review": {
+    "checked": "2026-12-16",
+    "disposition": {
+      "ee-eaok-parsama-puha-innokenti-kogudus": {
+        "status": "exact_physical_worship_site_no_contact",
+        "evidence": [
+          "https://www.eoc.ee/kogudus/parsama-puha-innokenti-kogudus/",
+          "https://www.muinsuskaitseamet.ee/sites/default/files/documents/2025-07/%C3%95igeusu%20ehitusp%C3%A4randi%20anal%C3%BC%C3%BCs%2C%20autor%20Leele%20V%C3%A4lja.pdf#page=102",
+          "https://www.inforegister.ee/en/80208571-EESTI-APOSTLIK-OIGEUSU-KIRIKU-PARSAMA-PUHA-INNOKENTI-KOGUDUS-MTU/",
+          "https://www.eoc.ee/vaimulik/treima-toivo/",
+          "https://inaadress.maaamet.ee/inaadress/gazetteer?x=427035&y=6485678&radius=20&features=EHITISHOONE&ihist=0"
+        ],
+        "reason": "The state address register identifies the surviving church in Pärsama. The standalone body was removed in February 2024, and National Heritage Board records rare use. The last known cleric died in 2022. The building is classified as a worship site. No updated public contact or regular services were verified."
+      },
+      "ee-ekok-hram-v-chest-svyashhennomuchenikov-aleksandra-i-dimitriya-presviterov-narvskih-narva": {
+        "status": "existing_exact_address_no_direct_contact",
+        "evidence": [
+          "https://et.orthodox.ee/parishes/hram-v-chest-svyashhennomuchenikov-aleksandra-i-dimitriya-presviterov-narvskih-narva/",
+          "https://ru.orthodox.ee/clergy/protoierej-vasilij-kupriyanov/"
+        ],
+        "reason": "Current church profile names assigned priest and confirms Joala 5b. The diocesan administration is co-located, but no separately published priest or worship-site contact was found."
+      },
+      "ee-ekok-hram-v-chest-svyashhennomuchenika-ioanna-kochurova-narva": {
+        "status": "existing_exact_address_no_direct_contact",
+        "evidence": [
+          "https://et.orthodox.ee/parishes/hram-v-chest-svyashhennomuchenika-ioanna-kochurova-narva/",
+          "https://ru.orthodox.ee/clergy/protoierej-vitalij-gavrilov/"
+        ],
+        "reason": "Exact address verified. Same assigned priest leads the separate Narva Icon parish, but its contact information was not presented as a distinct phone or email for Saint John Kochurov."
+      },
+      "ee-ekok-hram-v-chest-svyatyh-pravednyh-simeona-bogopriimcza-i-anny-prorochiczy-v-dome-popecheniya-narva": {
+        "status": "exact_institution_located",
+        "evidence": [
+          "https://ru.orthodox.ee/parishes/hram-v-chest-svyatyh-pravednyh-simeona-bogopriimcza-i-anny-prorochiczy-v-dome-popecheniya-narva/",
+          "https://www.narva.ee/ru/node/4557"
+        ],
+        "reason": "The narrative section of the canonical official Russian card explicitly gives Rahu põik 10 and the church's ministry to care-home residents. Municipal building confirmation gives postal code 20604. Public access and dedicated chapel phone or email could not be verified."
+      },
+      "ee-eaok-mehikoorma-issandamuutmise-kogudus": {
+        "status": "contacts_and_exact_physical_address_verified",
+        "evidence": [
+          "https://www.eoc.ee/kogudus/mehikoorma-issandamuutmise-kogudus/",
+          "https://www.eoc.ee/vaimulik/gorobtsuk-svjatoslav-stanislav/",
+          "https://loomemaja.rapina.ee/firmad-a/",
+          "https://www.waze.com/live-map/directions/ee/tartu-maakond/mehikoorma/mehikoorma-kogudus?to=place.ChIJqWZRy5bR6kYRQ4HZZG1WH-E",
+          "https://inaadress.maaamet.ee/inaadress/gazetteer?x=703583&y=6460191&radius=20&features=EHITISHOONE&ihist=0"
+        ],
+        "reason": "The state address register identifies the actual Orthodox church by name at Kiriku tn 3, Mehikoorma. The separate legal registration address in Räpina and an erroneous secondary map label at no. 4 are not the physical venue."
+      },
+      "ee-eaok-tallinn-puha-georgi": {
+        "status": "contacts_and_current_venues_verified",
+        "evidence": [
+          "https://cerkva.ee/",
+          "https://www.eoc.ee/koguduste-uudised/ukrainakeelsed-liturgiad-tallinna-issandamuutmise-kirikus/",
+          "https://www.eoc.ee/kogudus/1973-2/"
+        ],
+        "reason": "The 2022 EAÕK notice establishes exact identity between the Ukrainian Orthodox community at Suur-Kloostri 14 and parish registration 80210711. Current own page confirms Sunday noon, phone, and email. EAÕK card separately advertises monthly Slavonic services at the diocesan cathedral at Ahtri 7 / Paadi 2."
+      },
+      "ee-ekok-hram-kazanskoj-ikony-bozhiej-materi-narva-jyesuu": {
+        "status": "own_site_and_direct_contacts_verified",
+        "evidence": [
+          "https://kaasani-kirik.ee/et",
+          "https://et.orthodox.ee/parishes/hram-kazanskoj-ikony-bozhiej-materi-narva-jyesuu/"
+        ],
+        "reason": "The parish on its own site specifies a current phone and dot Gmail address. A differing hyphenated email on the parent roster is not substituted for the current address shown on the parish's website. Current schedule and invitation confirm worship at Vabaduse 63."
+      }
+    }
   }
 }

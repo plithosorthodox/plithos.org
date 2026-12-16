@@ -18,6 +18,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "directory"
+OFFICE_REVIEW = json.loads(Path(__file__).with_name(
+    "directory_finland_contacts.json").read_text(encoding="utf-8"))
 CHECKED = "2026-11-14"
 PARISHES = "https://ort.fi/suomen-ortodoksinen-kirkko/seurakunnat/"
 CONTACTS = "https://ort.fi/yhteystiedot/"
@@ -1413,6 +1415,7 @@ DIRECT_RUSSIA_ROWS = ROWS["russia"]
 
 
 def clean(row):
+    row = {**row, **OFFICE_REVIEW.get(row["id"], {})}
     out = {key: value for key, value in row.items()
            if value not in (None, "", [])}
     out.setdefault("checked", CHECKED)
@@ -1493,6 +1496,8 @@ def _build_all():
         raise ValueError("Finland parent counts changed: %r" % actual)
     row_ids = {item["id"] for source_rows in ROWS.values()
                for item in source_rows}
+    if OFFICE_REVIEW.keys() - row_ids:
+        raise ValueError("Finland contact review references unknown locations")
     if (set(ENGLISH_NAMES) != row_ids or
             len(ENGLISH_NAMES) != sum(EXPECTED.values())):
         raise ValueError("Finland English name coverage changed")

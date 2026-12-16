@@ -3958,4 +3958,8 @@ SEATS.update({place: place for place in (
     "Ķurši",
     "Jūrmala",
     "Valgunde",
+    "Baciuty",
+    "Białystok",
+    "Fasty",
+    "Topilec",
 )})

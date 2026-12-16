@@ -1,0 +1,208 @@
+{
+  "fi-helsinki-parish": {
+    "phones": [
+      "+358 9 8564 6100"
+    ],
+    "emails": [
+      "asiakaspalvelu.helsinki@ort.fi"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://hos.fi/yhteystiedot/asiakaspalvelu/",
+      "https://ort.fi/ota-yhteytta/"
+    ]
+  },
+  "fi-ilomantsi-chapel-parish": {
+    "phones": [
+      "+358 50 470 6383"
+    ],
+    "emails": [
+      "ilomantsi@ort.fi"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ort.fi/ilomantsi/yhteystiedot/"
+    ]
+  },
+  "fi-joensuu-parish": {
+    "phones": [
+      "+358 400 397 900"
+    ],
+    "emails": [
+      "joensuu@ort.fi"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ortjoensuu.fi/"
+    ]
+  },
+  "fi-jyvaskyla-parish": {
+    "phones": [
+      "+358 40 756 9589"
+    ],
+    "emails": [
+      "jyvaskyla@ort.fi"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://jklort.fi/yhteystiedot/"
+    ]
+  },
+  "fi-kainuu-chapel-parish": {
+    "phones": [
+      "+358 45 606 2197"
+    ],
+    "emails": [
+      "kainuu@ort.fi"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ort.fi/kajaani/"
+    ]
+  },
+  "fi-kuopio-parish": {
+    "phones": [
+      "+358 50 0574 443"
+    ],
+    "emails": [
+      "kuopio@ort.fi"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ortkuopio.fi/ota-yhteytta/laita-viesti-tai-soita-suoraan/"
+    ]
+  },
+  "fi-lapland-chapel-parish": {
+    "phones": [
+      "+358 400 178 744"
+    ],
+    "emails": [
+      "lappi@ort.fi"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ortlappi.fi/ota-yhteys/",
+      "https://ort.fi/ota-yhteytta/"
+    ]
+  },
+  "fi-lintula-monastery": {
+    "phones": [
+      "+358 40 485 7603"
+    ],
+    "emails": [
+      "lintulan.luostari@ort.fi"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.lintulanluostari.fi/matkailupalvelut/"
+    ]
+  },
+  "fi-northern-parish": {
+    "phones": [
+      "+358 44 5115 741"
+    ],
+    "emails": [
+      "pohjoinen@ort.fi"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.oulunortodoksinenseurakunta.fi/YHTEYSTIEDOT/"
+    ]
+  },
+  "fi-nurmes-chapel-parish": {
+    "phones": [
+      "+358 400 608 601"
+    ],
+    "emails": [
+      "nurmes@ort.fi"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ort.fi/nurmes/yhteystiedot/"
+    ]
+  },
+  "fi-saimaa-parish": {
+    "phones": [
+      "+358 40 502 1838"
+    ],
+    "emails": [
+      "saimaa@ort.fi"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ortsaimaa.net/varkaus-palvelukset"
+    ]
+  },
+  "fi-southeast-parish": {
+    "phones": [
+      "+358 40 0414 792"
+    ],
+    "emails": [
+      "kaakko@ort.fi"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://kaakko.ort.fi/"
+    ]
+  },
+  "fi-taipale-parish": {
+    "phones": [
+      "+358 50 471 8130"
+    ],
+    "emails": [
+      "taipale@ort.fi"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ort.fi/taipale/yhteystiedot/"
+    ]
+  },
+  "fi-tampere-parish": {
+    "phones": [
+      "+358 40 034 6089"
+    ],
+    "emails": [
+      "tampere@ort.fi"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.tampereort.fi/yhteystiedot"
+    ]
+  },
+  "fi-turku-parish": {
+    "phones": [
+      "+358 44 751 4423"
+    ],
+    "emails": [
+      "turku@ort.fi"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ort.fi/turku/ota-yhteytta/"
+    ]
+  },
+  "fi-vaasa-chapel-parish": {
+    "phones": [
+      "+358 44 4939 002"
+    ],
+    "emails": [
+      "tiina.tanner@ort.fi"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.vaasaort.com/yhteystiedot.html"
+    ]
+  },
+  "fi-valamo-monastery": {
+    "phones": [
+      "+358 17 570 111"
+    ],
+    "emails": [
+      "valamo@valamo.fi"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://valamo.fi/yhteystiedot"
+    ]
+  }
+}

@@ -231,5 +231,36 @@
         "https://ort.fi/kajaani/pyhakot/"
       ]
     }
-  ]
+  ],
+  "parish_office_review": {
+    "checked": "2026-12-16",
+    "authority": "https://ort.fi/yhteystiedot/",
+    "parishes": 10,
+    "chapel_parishes": 5,
+    "monasteries": 2,
+    "covered": [
+      "fi-helsinki-parish",
+      "fi-ilomantsi-chapel-parish",
+      "fi-joensuu-parish",
+      "fi-jyvaskyla-parish",
+      "fi-kainuu-chapel-parish",
+      "fi-kuopio-parish",
+      "fi-lapland-chapel-parish",
+      "fi-lintula-monastery",
+      "fi-northern-parish",
+      "fi-nurmes-chapel-parish",
+      "fi-saimaa-parish",
+      "fi-southeast-parish",
+      "fi-taipale-parish",
+      "fi-tampere-parish",
+      "fi-turku-parish",
+      "fi-vaasa-chapel-parish",
+      "fi-valamo-monastery"
+    ],
+    "notes": [
+      "Use direct public offices, or a local officer where that is the published contact. Kuopio and Lapland publish a parish priest for phone inquiries.",
+      "Vaasa uses the published office worker email on its own contact page. The national directory misspells the general mailbox.",
+      "Keep office contacts at the parish or monastery and leave dependent worship-site contacts distinct."
+    ]
+  }
 }

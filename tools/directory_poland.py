@@ -577,7 +577,7 @@ ENGLISH_NAMES = {
 
 EXPECTED = {
     "pl-army-ordinariate": 7,
-    "pl-bialystok-gdansk": 75,
+    "pl-bialystok-gdansk": 81,
     "pl-lodz-poznan": 13,
     "pl-lublin-chelm": 30,
     "pl-przemysl-gorlice": 26,
@@ -648,7 +648,7 @@ def build():
                for item in payload["rows"]]
     if len(row_ids) != len(set(row_ids)):
         raise ValueError("Poland row IDs are not unique")
-    if len(ENGLISH_NAMES) != 280:
+    if len(ENGLISH_NAMES) != 286:
         raise ValueError("Poland English name registry changed")
     return payloads
 
@@ -695,7 +695,7 @@ def main():
         return 0
     ranks = Counter(item["rank"] for payload in payloads.values()
                     for item in payload["rows"])
-    print("Poland: 280 verified bodies under the autocephalous Polish Church")
+    print("Poland: 286 verified bodies under the autocephalous Polish Church")
     print("roster: 251 named bodies; monastic institutions: 12")
     print("branches: 6 dioceses, 1 military ordinariate, 1 national monastic union")
     print("ranks: %s" % ", ".join(

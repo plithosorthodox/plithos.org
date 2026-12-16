@@ -1430,6 +1430,162 @@
         "The map locations of Siderka and Ozierany Wielkie are identified as separate structures by their named building polygons. Their pins do not use the village centre.",
         "The Stara Grzybowszczyzna filial church is under Ostrów Północny parish even though the civil gmina is Krynki."
       ]
+    },
+    "bialystok-secondary-worship-sites": {
+      "v": 1,
+      "country": "PL",
+      "checked": "2026-12-16",
+      "ready_count": 6,
+      "central": {
+        "v": 1,
+        "country": "PL",
+        "checked": "2026-12-16",
+        "scope": "Central Białystok: auxiliary worship sites of the cathedral, Holy Spirit parish, and Saint George parish",
+        "dispositions": [
+          {
+            "parent": "pl-pol-bialystok-sw-mikolaja",
+            "site": "Saint Mary Magdalene Academic Church",
+            "id": "pl-pol-bialystok-saint-mary-magdalene-academic-church",
+            "status": "ready",
+            "evidence": "Separate standing site on the named hill. The cathedral affiliation and regular Saturday, Sunday and great-feast services are published on the church's own site. The custodian's actual phone is explicitly listed. The generic sample number and mail address from the web template are excluded. The cited pin identifies the church building.",
+            "sources": [
+              "https://cerkiewakademicka.bialystok.pl/o-cerkwi",
+              "https://www.openstreetmap.org/way/292657786",
+              "https://orthodox.bialystok.pl/spis-parafii/"
+            ]
+          },
+          {
+            "parent": "pl-pol-bialystok-sw-mikolaja",
+            "site": "Saint Euphrosyne of Polotsk Cemetery Church",
+            "id": "pl-pol-bialystok-saint-euphrosyne-cemetery-church",
+            "status": "ready",
+            "evidence": "Existing diocesan secondary site. The cathedral publishes the cemetery address, Saturday Divine Liturgy and twice-monthly Sunday akathists. The Church guide explicitly assigns the cathedral office phone to inquiries about this cemetery. The cited pin identifies the church building.",
+            "sources": [
+              "https://soborbialystok.pl/cmentarz-sw-eufrozyny-z-polocka/",
+              "https://orthodox.bialystok.pl/spis-parafii/",
+              "https://www.dioblina.eu/Cerkiew_sw_Eufrozyny_Polockiej"
+            ],
+            "contact_sources": [
+              "https://sakramenty.cerkiew.pl/pogrzeb-porady-praktyczne"
+            ]
+          },
+          {
+            "parent": "pl-pol-bialystok-sw-mikolaja",
+            "site": "Saints Cyril and Methodius Orthodox School Chapel",
+            "status": "institutional access, held",
+            "evidence": "The school publishes weekday morning school prayers and names its chaplain. Its page does not establish ordinary public access. Distinct from the earlier chapel of the same dedication in Starosielce, now Roman Catholic.",
+            "sources": [
+              "https://orthodox.bialystok.pl/spis-parafii/",
+              "https://szkolacim.szkolnastrona.pl/p,162,kaplica",
+              "https://archibial.pl/parafie/info/36-sw-andrzeja-boboli-bialystok/"
+            ]
+          },
+          {
+            "parent": "pl-pol-bialystok-swietego-ducha",
+            "site": "Memorial to Orthodox victims of war and postwar persecution",
+            "status": "memorial on existing church property",
+            "evidence": "Chapel-shaped memorial built into the enclosure wall. The documented remembrance service took place inside Holy Spirit Church, with prayers for the departed afterward outdoors at the monument.",
+            "sources": [
+              "https://www.radio.bialystok.pl/wiadomosci/index/id/134390",
+              "https://www.bialystok.pl/resource/2058/pomniki_2015.pdf#page=38",
+              "https://dzieje.pl/aktualnosci/pomnik-upamietniajacy-prawoslawne-ofiary-ii-wojny-swiatowej-w-bialymstoku"
+            ]
+          },
+          {
+            "parent": "pl-pol-bialystok-swietego-ducha",
+            "site": "Lower Church of the Unexpected Joy Icon",
+            "status": "same church building",
+            "evidence": "The lower church is inside the listed Holy Spirit Church. The separate dedication does not identify an additional visitor location.",
+            "sources": [
+              "https://podlaskie.travel/page/uploads/2021/01/Podlaskie.-Prawoslawna-turystyka-pielgrzymkowa.pdf#page=16",
+              "https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/15309/1/Elpis_25_2023_T_Musiuk_Ikony_Bogarodzicy_otoczone_kultem_w_prawoslawnych_parafiach_Bialegostoku.pdf#page=3"
+            ]
+          },
+          {
+            "parent": "pl-pol-bialystok-sw-wielkiego-mecz-jerzego",
+            "site": "Parish-office approach shrine and lower church",
+            "status": "shrine and same-building interior",
+            "evidence": "The shrine is a landmark on the parish's directions to its office; no separate public worship venue was documented. The lower church and upper church are within the same standing church.",
+            "sources": [
+              "https://parafia-swietego-jerzego.pl/kontakt/",
+              "https://cerkiew.pl/parafie/parafia-sw-jerzego-w-bialymstoku",
+              "https://szlaki.bialystok.pl/cerkwie/"
+            ]
+          }
+        ]
+      },
+      "outer": {
+        "v": 1,
+        "country": "PL",
+        "region": "Podlaskie",
+        "deanery": "Białystok",
+        "diocese": "pl-bialystok-gdansk",
+        "checked": "2026-12-16",
+        "sources": [
+          "https://orthodox.bialystok.pl/spis-parafii/",
+          "https://cerkiew.com.pl/index.php?Itemid=272&id=89&lang=pl&option=com_content&view=article"
+        ],
+        "scope": "Bacieczki, Wygoda/Jaroszówka, Fasty, Dojlidy, Starosielce, Zaścianki, Hagia Sophia, Resurrection, Topilec and Baciuty. Central Cathedral, Holy Spirit and Saint George secondary venues were researched separately.",
+        "ready_count": 4,
+        "ready_ids": [
+          "pl-pol-fasty-saint-michael-the-archangel-cemetery-church",
+          "pl-pol-topilec-saint-george-cemetery-chapel",
+          "pl-pol-baciuty-saint-barbara-chapel",
+          "pl-pol-bialystok-bacieczki-saint-nicholas-of-serbia-chapel"
+        ],
+        "own_contacts": "The Orthodox Church's funeral guide identifies the Fasty parish office number for this cemetery. No separate email or website was verified for its church. Each addition has an exact parish parent. The Saint Nicholas chapel has a distinct west entrance within the Saint John parish complex, with church and visitor references supporting its identity. Parish sources publish a common service schedule. The chapel's separate opening hours were not verified.",
+        "location_notes": [
+          "The Fasty and Baciuty coordinates pinpoint each building. The Topilec coordinate is the Orthodox burial ground, not the chapel entrance.",
+          "Fasty parish church is at ul. Św. Krzyża 2 and its parish office at 1. These addresses are distinct from the cemetery church on ul. Łyskowska. Source: https://dobrzyniewo.pl/wp-content/uploads/2024/01/Zalacznik_5.1_projket.pdf#page=10.",
+          "Separate current Bacieczki parish contact: https://cerkiewbacieczki.pl/kontakt/ and parafia@cerkiewbacieczki.pl. The diocesan parish roster and contact page both identify +48 664 062 771 as the rector's publicly listed number.",
+          "The existing Gregory Peradze parish is at ul. Milowa 35 in Dojlidy Górne and independent from Prophet Elijah in Dojlidy. The diocesan decree is definitive for the address and independence. The older diocesan roster still has different personnel. Source: https://orthodox.bialystok.pl/ruch-sluzbowy-w-diecezji-bialostocko-gdanskiej-13/."
+        ],
+        "held": [
+          {
+            "name": "Jaroszówka cemetery czasownia at the All Saints parish grounds",
+            "reason": "A local guide describes a smaller chapel near the main church. The church and parish sources located so far do not independently identify a second named worship site or establish visitor access to its interior.",
+            "sources": [
+              "https://bialystokportal.pl/przewodnik/cmentarze/cmentarz-prawoslawny-w-bialymstoku-jaroszowka/",
+              "https://cerkiew.wygoda.org/"
+            ]
+          },
+          {
+            "name": "Wooden predecessor chapel of Saint Panteleimon, Zaścianki or Grabówka",
+            "reason": "The diocese records temporary filial services in 1993 in Grabówka and consecration of the present parish church in Zaścianki. The current Orthodox parish card lists only one sacred building. Current access and distinct location of any predecessor are unverified.",
+            "sources": [
+              "https://orthodox.bialystok.pl/11575-2/",
+              "https://cerkiew.pl/parafie/parafia-sw-meczennika-pantelejmona-w-zasciankach"
+            ]
+          }
+        ],
+        "excluded": [
+          {
+            "name": "Rüdiger family mausoleum chapel in Dojlidy",
+            "reason": "The old chapel was structurally incorporated into the existing Prophet Elijah parish church. The parish site's memorial shrine is not a second church.",
+            "source": "https://cerkiew.pl/polska/historia-parafii-sw-proroka-eliasza-w-bialymstoku"
+          },
+          {
+            "name": "Dormition Cemetery Chapel in Starosielce",
+            "reason": "The prewar cemetery chapel was expanded into the existing Dormition parish church. The former Saints Cyril and Methodius school chapel became Roman Catholic.",
+            "source": "https://cerkiew-starosielce.pl/wp-content/uploads/2016/05/stulecie-parafii-starosielce.pdf#page=17"
+          },
+          {
+            "name": "Historic Bacieczki church reconstructed at Zawyki",
+            "reason": "The building in Zawyki now serves as a Roman Catholic cemetery chapel and is distinct from the current Bacieczki parish complex.",
+            "source": "https://en.wikipedia.org/wiki/Osiedle_Bacieczki%2C_Bia%C5%82ystok"
+          }
+        ],
+        "no_separate_worship_site_verified": [
+          {
+            "name": "Hagia Sophia",
+            "source": "https://orthodox.bialystok.pl/spis-parafii/"
+          },
+          {
+            "name": "Resurrection parish",
+            "source": "https://woskresienska.pl/"
+          }
+        ]
+      }
     }
   }
 }

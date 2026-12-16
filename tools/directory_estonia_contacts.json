@@ -320,6 +320,33 @@
       "+372 5193 0638"
     ]
   },
+  "ee-eaok-mehikoorma-issandamuutmise-kogudus": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eoc.ee/kogudus/mehikoorma-issandamuutmise-kogudus/",
+      "https://loomemaja.rapina.ee/firmad-a/",
+      "https://www.eoc.ee/vaimulik/gorobtsuk-svjatoslav-stanislav/"
+    ],
+    "phones": [
+      "+372 5836 6061",
+      "+372 510 9144",
+      "+372 5354 2776"
+    ],
+    "emails": [
+      "stasapsolon@gmail.com"
+    ],
+    "address": [
+      "Kiriku tn 3",
+      "62511 Mehikoorma alevik, Räpina vald, Põlva maakond"
+    ],
+    "address_source": "https://inaadress.maaamet.ee/inaadress/gazetteer?x=703583&y=6460191&radius=20&features=EHITISHOONE&ihist=0",
+    "sources": [
+      "https://www.eoc.ee/kogudus/mehikoorma-issandamuutmise-kogudus/",
+      "https://www.eoc.ee/vaimulik/gorobtsuk-svjatoslav-stanislav/",
+      "https://inaadress.maaamet.ee/inaadress/gazetteer?x=703583&y=6460191&radius=20&features=EHITISHOONE&ihist=0"
+    ]
+  },
   "ee-eaok-metskula-issanda-templisseviimise-kogudus": {
     "contact_checked": "2026-12-16",
     "contact_sources": [
@@ -438,6 +465,22 @@
       "+372 5563 1367"
     ]
   },
+  "ee-eaok-parsama-puha-innokenti-kogudus": {
+    "checked": "2026-12-16",
+    "address": [
+      "Pärsama kirik",
+      "94201 Pärsama küla, Saaremaa vald, Saare maakond"
+    ],
+    "address_source": "https://inaadress.maaamet.ee/inaadress/gazetteer?x=427035&y=6485678&radius=20&features=EHITISHOONE&ihist=0",
+    "sources": [
+      "https://www.eoc.ee/kogudus/parsama-puha-innokenti-kogudus/",
+      "https://www.muinsuskaitseamet.ee/sites/default/files/documents/2025-07/%C3%95igeusu%20ehitusp%C3%A4randi%20anal%C3%BC%C3%BCs%2C%20autor%20Leele%20V%C3%A4lja.pdf#page=102",
+      "https://inaadress.maaamet.ee/inaadress/gazetteer?x=427035&y=6485678&radius=20&features=EHITISHOONE&ihist=0"
+    ],
+    "rank": "Worship Site",
+    "name": "Church of Saint Innocent in Pärsama",
+    "local": "Pärsama Püha Innokenti kirik"
+  },
   "ee-eaok-piila-peaingel-miikaeli-kogudus": {
     "contact_checked": "2026-12-16",
     "contact_sources": [
@@ -516,6 +559,25 @@
     ],
     "address_source": "https://www.elva.ee/sites/default/files/documents/2025-02/Seletuskiri_0.pdf#page=84"
   },
+  "ee-eaok-rapina-puha-sakariase-ja-elisabeti-kogudus": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.rapina.ee/kirikud-ja-kogudused/",
+      "https://www.eoc.ee/kogudus/rapina-puha-sakariase-ja-elisabeti-kogudus/"
+    ],
+    "phones": [
+      "+372 510 9623"
+    ],
+    "address": [
+      "Apteegi 5",
+      "64505 Räpina, Põlva maakond"
+    ],
+    "address_source": "https://www.rapina.ee/kirikud-ja-kogudused/",
+    "emails": [
+      "rapinakogudus@gmail.com"
+    ]
+  },
   "ee-eaok-reomae-apostel-andrease-kogudus": {
     "contact_checked": "2026-12-16",
     "contact_sources": [
@@ -580,6 +642,35 @@
       "+372 565 1090",
       "+372 5664 9999",
       "+372 501 2431"
+    ]
+  },
+  "ee-eaok-tallinn-puha-georgi": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkva.ee/",
+      "https://www.eoc.ee/koguduste-uudised/ukrainakeelsed-liturgiad-tallinna-issandamuutmise-kirikus/",
+      "https://www.eoc.ee/kogudus/1973-2/"
+    ],
+    "phones": [
+      "+372 5656 4743"
+    ],
+    "address": [
+      "Suur-Kloostri 14",
+      "10133 Tallinn"
+    ],
+    "address_source": "https://cerkva.ee/",
+    "site": "https://cerkva.ee/",
+    "languages": [
+      "українська",
+      "церковнославянский"
+    ],
+    "services": [
+      "Ukrainakeelne liturgia pühapäeviti kell 12.00, Issandamuutmise kirikus, Suur-Kloostri 14.",
+      "Slaavikeelne liturgia kuu esimesel laupäeval kell 10.00, Püha Siimeoni ja naisprohvet Hanna kirikus, Ahtri 7 / Paadi 2."
+    ],
+    "emails": [
+      "cerkvatallinn@gmail.com"
     ]
   },
   "ee-eaok-tallinn-siimeoni-hanna": {
@@ -726,6 +817,23 @@
       "+372 505 3387"
     ]
   },
+  "ee-eaok-voopsu-puha-nikolai-kogudus": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eoc.ee/kogudus/voopsu-puha-nikolai-kogudus/",
+      "https://www.riigiteataja.ee/akt/318122024003.pdf#page=3"
+    ],
+    "phones": [
+      "+372 510 9623",
+      "+372 795 9485"
+    ],
+    "address": [
+      "Turu tn 3",
+      "64401 Võõpsu, Räpina vald, Põlva maakond"
+    ],
+    "address_source": "https://www.riigiteataja.ee/akt/318122024003.pdf#page=3"
+  },
   "ee-eaok-voru-suurkannataja-ekaterina-kogudus": {
     "contact_checked": "2026-12-16",
     "contact_sources": [
@@ -761,6 +869,26 @@
     ],
     "emails": [
       "aleksandr.silov@inbox.lv"
+    ]
+  },
+  "ee-ekok-hram-kazanskoj-ikony-bozhiej-materi-narva-jyesuu": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://kaasani-kirik.ee/et",
+      "https://et.orthodox.ee/parishes/hram-kazanskoj-ikony-bozhiej-materi-narva-jyesuu/"
+    ],
+    "phones": [
+      "+372 512 5796"
+    ],
+    "site": "https://kaasani-kirik.ee/",
+    "address": [
+      "Vabaduse tn 63",
+      "29023 Narva-Jõesuu, Ida-Viru maakond"
+    ],
+    "address_source": "https://kaasani-kirik.ee/et",
+    "emails": [
+      "kaasani.kirik@gmail.com"
     ]
   },
   "ee-ekok-hram-kazanskoj-ikony-bozhiej-materi-sillamyae": {
@@ -1003,6 +1131,23 @@
     ],
     "emails": [
       "narvaapostol@gmail.com"
+    ]
+  },
+  "ee-ekok-hram-v-chest-svyatyh-pravednyh-simeona-bogopriimcza-i-anny-prorochiczy-v-dome-popecheniya-narva": {
+    "checked": "2026-12-16",
+    "address": [
+      "Rahu põik 10, Narva Hooldekodu",
+      "20604 Narva"
+    ],
+    "address_source": "https://ru.orthodox.ee/parishes/hram-v-chest-svyatyh-pravednyh-simeona-bogopriimcza-i-anny-prorochiczy-v-dome-popecheniya-narva/",
+    "sources": [
+      "https://ru.orthodox.ee/parishes/hram-v-chest-svyatyh-pravednyh-simeona-bogopriimcza-i-anny-prorochiczy-v-dome-popecheniya-narva/",
+      "https://www.narva.ee/ru/node/4557",
+      "https://et.orthodox.ee/parishes/hram-v-chest-svyatyh-pravednyh-simeona-bogopriimcza-i-anny-prorochiczy-v-dome-popecheniya-narva/"
+    ],
+    "rank": "Chapel",
+    "services": [
+      "Hooldekodu elanike jumalateenistused."
     ]
   },
   "ee-ekok-hram-v-chest-svyatyh-ravnoapostolnyh-konstantina-i-eleny-yaama": {
