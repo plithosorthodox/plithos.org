@@ -1261,7 +1261,7 @@
       ]
     },
     "ru-petrozavodsk": {
-      "published": 11,
+      "published": 23,
       "sources": [
         "https://eparhia10.ru/places/",
         "https://eparhia.karelia.ru/xram.htm"
@@ -1320,10 +1320,17 @@
             "https://belomor.blagochin.ru/"
           ]
         }
-      ]
+      ],
+      "second_group": {
+        "published": 12,
+        "scope": "More precisely located public places of worship from the diocesan and monastery rosters.",
+        "reconciliation": "The Synodal monastery directory lists the city Church of the Sign under the Kornilie-Paleostrov Nativity Monastery. The existing city place of worship keeps its own address, public contact and identifier.",
+        "klimenets_supplementary_synodal_visit": "https://eparhia10.ru/news/kollegija-sinodalnogo-otdela-po-monastyrjam-i-monashestvujuschim-posetila-eparhiju/",
+        "pudozh_parent_evidence": "St Alexander Nevsky Church is the public Pudozh metochion of the Murom Dormition Monastery. Its immediate parent can be set when the main island precinct is confirmed as a separately published record."
+      }
     },
     "ru-kostomuksha": {
-      "published": 9,
+      "published": 12,
       "sources": [
         "https://kosta.cerkov.ru/xramy-eparxii/",
         "https://kosta.cerkov.ru/"
@@ -1351,7 +1358,11 @@
         "Both the Kostomuksha diocesan office and Protection Cathedral have published functions at Sovietskaya 20. The office and congregation are different bodies.",
         "The Kostomuksha tourist authority identifies a Trinity chapel on the cathedral grounds. Since the diocesan locator gives only the city and no distinct visitor address, omit this dependent structure for now.",
         "The diocesan detailed page and archive give 12a Krupskoy for St John the Theologian, the distinct church behind the Palace of Children and Youth. The compressed older Christmas schedule omitted the letter."
-      ]
+      ],
+      "second_group": {
+        "published": 3,
+        "scope": "More precisely located public places of worship from the diocesan and monastery rosters."
+      }
     },
     "ru-severomorsk": {
       "sources": [
@@ -1379,5 +1390,98 @@
       ],
       "scope": "The Holy Synod's register places the Baltiysk St Alexander Nevsky metochion directly under the Moscow Patriarchate."
     }
+  },
+  "karelia_second_group_audit": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "scope": "Karelia, exact-location follow-up to first 20. Thirteen sites in packet and two separately verified after handoff.",
+    "diocesan_rosters": [
+      "https://eparhia10.ru/places/",
+      "https://kosta.cerkov.ru/xramy-eparxii/",
+      "https://kosta.cerkov.ru/belomorskoe-blagochinie/"
+    ],
+    "held": [
+      {
+        "candidate": "Iono-Yashezersky Annunciation Monastery",
+        "reason": "Main precinct and a functioning public metochion are distinct. The official contact uses the Church of the Nativity of Christ at 22 Ulitsa Lisitsynoy, Sheltozero. Verify worship and current visitor access at the Yashozero main precinct independently before listing it.",
+        "sources": [
+          "https://eparhia10.ru/places/blagoveschenskij-iono-jashezerskij-muzhskoj-monastyr/",
+          "https://iono-yashezerskiy.ru/"
+        ]
+      },
+      {
+        "candidate": "Murom Dormition Monastery, Lake Onega",
+        "reason": "Monastic community and seasonal access route are documented, but no current public worship service or access could be established on the main precinct. Official telephone and postal address are for Pudozh metochion.",
+        "sources": [
+          "https://eparhia10.ru/places/muromskij-uspenskij-muzhskoj-monastyr/",
+          "https://www.monasterium.ru/monastyri/monastery/muromskiy-svyato-uspenskiy-muzhskoy-monastyr/"
+        ]
+      },
+      {
+        "candidate": "St Nicholas Adriano-Andrusov Monastery",
+        "reason": "Active abbot verified. Official contact is connected to Ilyinsky and the historical lakeshore site near Obzha has excavation and chapel references. Pending independent current public worship and exact location on the monastery grounds.",
+        "sources": [
+          "https://eparhia10.ru/places/nikolskij-adriano-andrusovskij-muzhskoj-monastyr/",
+          "https://kareliya.ru/useful/olonec/andrusovo.html",
+          "https://www.eparhia10.ru/news/-delegatsija-petrozavodskoj-eparhii-prinjala-uchastie-v-sobranii-igumenov-monastyrej/"
+        ]
+      },
+      {
+        "candidate": "Church of the Nativity of Christ, Kotkozero",
+        "reason": "Consecrated September 2026. Sources place the new church apart from the historic site, but village-only location and no parcel or building pin verified.",
+        "sources": [
+          "https://eparchia.patriarchia.ru/article/122943",
+          "https://karel.mk.ru/social/2026/09/21/v-kotkozere-sostoyalos-torzhestvennoe-osvyashhenie-khrama-rozhdestva-khristova.html"
+        ]
+      },
+      {
+        "candidate": "St Nicholas Church, Essoila",
+        "reason": "Address given as Октябрьская 10-8 in a directory and the state safety record needs object-level comparison. The tourism footer gives the Pryazha office address. Verify street and church building before publication.",
+        "sources": [
+          "https://eparhia10.ru/places/hram-svjatitelja-nikolaja-p-essojla/",
+          "https://www.elitsy.ru/parish/15330/",
+          "https://kareliya.ru/useful/pryazha/essojla_cerkov_nikolaja.html"
+        ]
+      },
+      {
+        "candidate": "St Elijah, Svyatozero, and Archangel Michael, Chalna",
+        "reason": "Official diocesan roster contains both. Exact address and current public worship insufficiently corroborated in this sweep.",
+        "sources": [
+          "https://eparhia10.ru/places/hram-proroka-ilii-s-svjatozero/",
+          "https://eparhia10.ru/places/hram-arhistratiga-bozhija-mihaila-pos-chalna/"
+        ]
+      }
+    ],
+    "existing_row_notes": [
+      {
+        "candidate": "Petrozavodsk Sign Mother of God",
+        "action": "Prior packet already mapped the physically distinct city church. Modern diocesan history reports that it is the church of the Paley Island monastery metochion. Once both are present, consider the monastery as the immediate parent.",
+        "sources": [
+          "https://eparhia10.ru/places/kornilie-paleostrovskij-muzhskoj-monastyr/"
+        ]
+      },
+      {
+        "candidate": "Olonets Dormition Church",
+        "action": "First-party page responded HTTPS 200 and identifies this worship venue and active status. Its rector name may be stale versus 2026 diocesan news so retain no clergy name or contact.",
+        "site": "https://petrozavodsk-64.cerkov.ru/"
+      },
+      {
+        "candidate": "Sts Zosima, Savvaty and Herman of Solovki, Belomorsk",
+        "action": "Physical church is on Solunina Street as stated by municipality and inspection. The directory address ul. Solunina 9 and email and mobile number are specifically for the deanery. Map name corresponds to church but uses nearest embankment name. The street and heritage coordinates are appropriate, while associated contact ownership is unclear.",
+        "sources": [
+          "https://kosta.cerkov.ru/xramy-eparxii/",
+          "https://belomorskie-vesti.ru/?action=view&id=40168&module=news",
+          "https://sobory.ru/article/?object=04653"
+        ]
+      },
+      {
+        "candidate": "Vazheozero and Paley Island monasteries",
+        "action": "Legacy vazhemonastery.ru and paleostrov.ru addresses both respond to unrelated commercial websites. Use only the linked modern diocesan pages and tested monastery-specific site where listed."
+      }
+    ],
+    "supplement_note": [
+      "For Pudozh assign to diocese until the Murom Monastery parent is published. Phone is the institution phone for the Pudozh metochion at the worship address.",
+      "Yandex identifies the Holy Trinity Church map pin at 64.282383, 34.372633 from its public organization data. Shkolnaya 47A on the village map is a different Protestant church listing and was excluded. Official diocese records August 2026 prayer service at Holy Trinity."
+    ]
   }
 }

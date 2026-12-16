@@ -2142,34 +2142,6 @@
         "locality": "Петрозаводск"
       },
       {
-        "id": "ru-karelia-petrozavodsk-mother-of-god-of-the-sign",
-        "parent": "ru-petrozavodsk",
-        "country": "RU",
-        "kind": "parish",
-        "rank": "Parish",
-        "name": "Church of the Icon of the Mother of God of the Sign",
-        "local": "Храм во имя иконы Пресвятой Богородицы \"Знамение\"",
-        "seat": "Petrozavodsk",
-        "address": [
-          "Вытегорское шоссе, 4",
-          "Петрозаводск, Республика Карелия"
-        ],
-        "sources": [
-          "https://eparhia10.ru/places/hram-vo-imja-ikony-presvjatoj-bogoroditsy-imenuemoj-znamenie-/",
-          "https://eparhia.karelia.ru/xram.htm",
-          "https://eparhia10.ru/news/vladyka-avel-sovershil-voskresnuju-liturgiju-v-znamenskom-hrame/"
-        ],
-        "checked": "2026-12-16",
-        "phones": [
-          "+7 921 451-74-55"
-        ],
-        "contact_sources": [
-          "https://eparhia.karelia.ru/xram.htm"
-        ],
-        "contact_checked": "2026-12-16",
-        "locality": "Петрозаводск"
-      },
-      {
         "id": "ru-karelia-petrozavodsk-vladimir-mother-of-god",
         "parent": "ru-petrozavodsk",
         "country": "RU",
@@ -2230,6 +2202,338 @@
         ],
         "checked": "2026-12-16",
         "locality": "Кондопога"
+      },
+      {
+        "id": "ru-karelia-vazheozero-transfiguration-monastery",
+        "parent": "ru-petrozavodsk",
+        "country": "RU",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Vazheozero Transfiguration Monastery",
+        "local": "Важеозерский Спасо-Преображенский мужской монастырь",
+        "seat": "Interposyolok",
+        "address": [
+          "Важеозерский монастырь, пос. Интерпосёлок",
+          "Олонецкий район, Республика Карелия, 186012"
+        ],
+        "sources": [
+          "https://eparhia10.ru/places/vazheozerskij-spaso-preobrazhenskij-muzhskoj-monastyr/",
+          "https://eparhia10.ru/news/prihozhane-nikolskogo-hrama-posetili-vazheozerskuju-obitel/"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+7 921 451-86-51",
+          "+7 921 700-76-10"
+        ],
+        "emails": [
+          "monastery.vazhe@mail.ru"
+        ],
+        "contact_sources": [
+          "https://eparhia10.ru/places/vazheozerskij-spaso-preobrazhenskij-muzhskoj-monastyr/"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Интерпосёлок"
+      },
+      {
+        "id": "ru-karelia-paley-island-nativity-monastery",
+        "parent": "ru-petrozavodsk",
+        "country": "RU",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Kornilie-Paleostrov Nativity Monastery",
+        "local": "Корнилие-Палеостровский Рождественский мужской монастырь",
+        "seat": "Paley Island",
+        "address": [
+          "о. Палей, Онежское озеро (62.572541, 35.241169)",
+          "Медвежьегорский район, Республика Карелия, 186306"
+        ],
+        "sources": [
+          "https://eparhia10.ru/places/kornilie-paleostrovskij-muzhskoj-monastyr/",
+          "https://paleostrov.cerkov.ru/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://paleostrov.cerkov.ru/",
+        "phones": [
+          "+7 921 223-10-09"
+        ],
+        "emails": [
+          "paliy-mon@rambler.ru"
+        ],
+        "contact_sources": [
+          "https://eparhia10.ru/places/kornilie-paleostrovskij-muzhskoj-monastyr/",
+          "https://paleostrov.cerkov.ru/"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "остров Палей"
+      },
+      {
+        "id": "ru-karelia-klimenets-holy-trinity-monastery",
+        "parent": "ru-petrozavodsk",
+        "country": "RU",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Klimenets Holy Trinity Monastery",
+        "local": "Клименецкий Свято-Троицкий мужской монастырь",
+        "seat": "Bolshoy Klimenetsky Island",
+        "address": [
+          "урочище Клименицы, о. Большой Клименецкий",
+          "Медвежьегорский район, Республика Карелия"
+        ],
+        "sources": [
+          "https://eparhia10.ru/places/klimenetskij-svjato-troitskij-monastyr/",
+          "https://klimenets.ru/kontakty/",
+          "https://m.skit.ru/article/?object=25610"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://klimenets.ru/",
+        "emails": [
+          "klimenets17@gmail.com",
+          "klimenets@yandex.ru"
+        ],
+        "contact_sources": [
+          "https://klimenets.ru/kontakty/"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "остров Большой Клименецкий"
+      },
+      {
+        "id": "ru-karelia-syandeba-dormition-convent",
+        "parent": "ru-petrozavodsk",
+        "country": "RU",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Syandem Dormition Convent",
+        "local": "Сяндемский Успенский женский монастырь",
+        "seat": "Syandeba",
+        "address": [
+          "Сяндемский монастырь, д. Сяндеба",
+          "Олонецкий район, Республика Карелия, 186000"
+        ],
+        "sources": [
+          "https://eparhia10.ru/places/sjandemskij-uspenskij-zhenskij-monastyr/",
+          "https://syandema.cerkov.ru/",
+          "https://www.eparhia10.ru/news/unynie-smertnyj-greh-mitropolit-konstantin-vozglavil-prestolnyj-prazdnik-v-sjandemskom-monastyre-10380/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://syandema.cerkov.ru/",
+        "phones": [
+          "+7 921 465-62-29",
+          "+7 921 453-64-74"
+        ],
+        "emails": [
+          "siandema@mail.ru"
+        ],
+        "contact_sources": [
+          "https://syandema.cerkov.ru/",
+          "https://eparhia10.ru/places/sjandemskij-uspenskij-zhenskij-monastyr/"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Сяндеба"
+      },
+      {
+        "id": "ru-karelia-maly-kolgosstrov-st-elijah-monastery",
+        "parent": "ru-petrozavodsk",
+        "country": "RU",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "St Elijah of Vodlozero Monastery",
+        "local": "Свято-Ильинская Водлозерская пустынь",
+        "seat": "Maly Kolgostrov Island",
+        "address": [
+          "Ильинский погост, о. Малый Колгостров, Водлозерский национальный парк",
+          "Пудожский район, Республика Карелия, 186154"
+        ],
+        "sources": [
+          "https://eparhia10.ru/places/svjato-ilinskaja-vodlozerskaja-pustyn/",
+          "https://vodlozero.ru/about/kulturnoe-nasledie/",
+          "https://vodlozero.ru/news/11978.html"
+        ],
+        "checked": "2026-12-16",
+        "locality": "остров Малый Колгостров"
+      },
+      {
+        "id": "ru-karelia-kondopoga-meeting-of-the-lord",
+        "parent": "ru-petrozavodsk",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Church of the Meeting of the Lord",
+        "local": "Храм Сретения Господня",
+        "seat": "Kondopoga",
+        "address": [
+          "Октябрьское шоссе, 23А",
+          "Кондопога, Республика Карелия, 186225"
+        ],
+        "sources": [
+          "https://eparhia10.ru/places/sretenskij-hram-g-kondopogi/",
+          "https://kareliya.ru/useful/kondopoga/sretenie.html",
+          "https://elitsy.ru/parish/20444/detail/"
+        ],
+        "checked": "2026-12-16",
+        "locality": "Кондопога"
+      },
+      {
+        "id": "ru-karelia-shuya-nativity-st-john",
+        "parent": "ru-petrozavodsk",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Church of the Nativity of St John the Baptist",
+        "local": "Храм Рождества Иоанна Предтечи",
+        "seat": "Shuya",
+        "address": [
+          "Островная ул., 19",
+          "пос. Шуя, Прионежский район, Республика Карелия, 185504"
+        ],
+        "sources": [
+          "https://eparhia10.ru/places/hram-rozhdestva-ioanna-predtechi-pos-shuja/",
+          "https://eparhia10.ru/news/v-kanun-prestolnogo-prazdnika-v-shue-mitropolit-konstantin-vozglavil-zdes-bogosluzhenie/",
+          "https://prionego.ru/images/docs/sovet/ppr/20170118_2p1.pdf#page=29"
+        ],
+        "checked": "2026-12-16",
+        "locality": "Шуя"
+      },
+      {
+        "id": "ru-karelia-pryazha-protection-theotokos",
+        "parent": "ru-petrozavodsk",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Church of the Protection of the Mother of God",
+        "local": "Храм Покрова Пресвятой Богородицы",
+        "seat": "Pryazha",
+        "address": [
+          "Советская ул., 70",
+          "пгт Пряжа, Республика Карелия, 186120"
+        ],
+        "sources": [
+          "https://eparhia10.ru/places/hram-pokrova-bogoroditsy-p-prjazhi/",
+          "https://pryazha.ticrk.ru/turistam/",
+          "https://sobory.ru/article/?object=01166"
+        ],
+        "checked": "2026-12-16",
+        "locality": "Пряжа"
+      },
+      {
+        "id": "ru-karelia-vedlozero-st-elijah",
+        "parent": "ru-petrozavodsk",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "St Elijah the Prophet Church",
+        "local": "Храм пророка Илии",
+        "seat": "Vedlozero",
+        "address": [
+          "Школьная ул., 3А",
+          "с. Ведлозеро, Пряжинский район, Республика Карелия, 186143"
+        ],
+        "sources": [
+          "https://eparhia10.ru/places/ilinskij-hram-pos-vedlozero/",
+          "https://vedlozero.ru/poselenie/locality/vedlozero/xram-ilii",
+          "https://gazeta-karelia.ru/wp-content/uploads/pdf/3148.pdf#page=11"
+        ],
+        "checked": "2026-12-16",
+        "locality": "Ведлозеро"
+      },
+      {
+        "id": "ru-karelia-olonets-smolensk-cathedral",
+        "parent": "ru-petrozavodsk",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Cathedral of the Smolensk Icon of the Mother of God",
+        "local": "Собор Смоленской иконы Божией Матери",
+        "seat": "Olonets",
+        "address": [
+          "ул. 30-летия Победы, о. Мариам",
+          "Олонец, Республика Карелия, 186000"
+        ],
+        "sources": [
+          "https://eparhia10.ru/places/smolenskij-sobor-g-olontsa/",
+          "https://petrozavodsk-63.cerkov.ru/",
+          "https://sobory.ru/article/?object=01161"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://petrozavodsk-63.cerkov.ru/",
+        "locality": "Олонец"
+      },
+      {
+        "id": "ru-karelia-olonets-kunilitsa-dormition",
+        "parent": "ru-petrozavodsk",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Church of the Dormition of the Mother of God",
+        "local": "Храм Успения Пресвятой Богородицы",
+        "seat": "Olonets",
+        "address": [
+          "кладбище в д. Кунилица (60.966772, 32.927822)",
+          "Олонец, Республика Карелия"
+        ],
+        "sources": [
+          "https://eparhia10.ru/places/hram-uspenija-presvjatoj-bogoroditsy-g-olontsa/",
+          "https://eparhia10.ru/news/opublikovano-raspisanie-bogosluzhenij-mitropolita-konstantina-na-blizhajshie-dni/",
+          "https://sobory.ru/article/?object=01162"
+        ],
+        "checked": "2026-12-16",
+        "locality": "Олонец",
+        "site": "https://petrozavodsk-64.cerkov.ru/"
+      },
+      {
+        "id": "ru-karelia-petrozavodsk-mother-of-god-of-the-sign",
+        "parent": "ru-karelia-paley-island-nativity-monastery",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Metochion",
+        "name": "Church of the Icon of the Mother of God of the Sign",
+        "local": "Храм во имя иконы Пресвятой Богородицы \"Знамение\"",
+        "seat": "Petrozavodsk",
+        "address": [
+          "Вытегорское шоссе, 4",
+          "Петрозаводск, Республика Карелия"
+        ],
+        "sources": [
+          "https://eparhia10.ru/places/hram-vo-imja-ikony-presvjatoj-bogoroditsy-imenuemoj-znamenie-/",
+          "https://monasterium.ru/monastyri/monastery/petrozavodskoe-podvore-kornilie-paleostrovskogo-muzhskogo-monastyrya/",
+          "https://eparhia10.ru/news/vladyka-avel-sovershil-voskresnuju-liturgiju-v-znamenskom-hrame/"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+7 921 451-74-55"
+        ],
+        "contact_sources": [
+          "https://eparhia.karelia.ru/xram.htm"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Петрозаводск"
+      },
+      {
+        "id": "ru-karelia-pudozh-st-alexander-nevsky",
+        "parent": "ru-petrozavodsk",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Metochion",
+        "name": "St Alexander Nevsky Church",
+        "local": "Храм святого благоверного князя Александра Невского",
+        "seat": "Pudozh",
+        "address": [
+          "Пионерская ул., 38Б",
+          "Пудож, Республика Карелия, 186150"
+        ],
+        "sources": [
+          "https://www.eparhia10.ru/places/hram-svjatogo-blagovernogo-knjazja-aleksandra-nevskogo-g-pudozha/",
+          "https://eparhia10.ru/places/muromskij-uspenskij-muzhskoj-monastyr/",
+          "https://www.monasterium.ru/monastyri/monastery/muromskiy-svyato-uspenskiy-muzhskoy-monastyr/"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+7 (81452) 5-11-87"
+        ],
+        "contact_sources": [
+          "https://eparhia10.ru/places/muromskij-uspenskij-muzhskoj-monastyr/"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Пудож"
       }
     ],
     "ru-kostomuksha": [
@@ -2467,6 +2771,69 @@
         ],
         "checked": "2026-12-16",
         "locality": "Сегежа"
+      },
+      {
+        "id": "ru-karelia-belomorsk-solovki-wonderworkers",
+        "parent": "ru-kostomuksha",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Church of Sts Zosima, Savvaty, and Herman of Solovki",
+        "local": "Храм преподобных Зосимы, Савватия и Германа Соловецких чудотворцев",
+        "seat": "Belomorsk",
+        "address": [
+          "ул. Солунина (64.531945, 34.760162)",
+          "Беломорск, Республика Карелия, 186500"
+        ],
+        "sources": [
+          "https://kosta.cerkov.ru/2026/09/04/v-xramax-belomorskogo-blagochiniya-sovershili-molebny-pered-nachalom-uchebnogo-goda/",
+          "https://sobory.ru/article/?object=04653",
+          "https://belomorskie-vesti.ru/?action=view&id=40168&module=news"
+        ],
+        "checked": "2026-12-16",
+        "locality": "Беломорск"
+      },
+      {
+        "id": "ru-karelia-belomorsk-st-nicholas",
+        "parent": "ru-kostomuksha",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "St Nicholas the Wonderworker Church",
+        "local": "Храм святителя Николая Чудотворца",
+        "seat": "Belomorsk",
+        "address": [
+          "Поморская ул., 10",
+          "Беломорск, Республика Карелия, 186500"
+        ],
+        "sources": [
+          "https://kosta.cerkov.ru/belomorskoe-blagochinie/",
+          "https://10.mchs.gov.ru/uploads/resource/2024-05-13/programma-profilaktiki-narusheniy-obyazatelnyh-trebovaniy-na-2024-god_171559333866969596.pdf#page=26",
+          "https://pomorskibereg.ru/muezerskaya-cerkov-vo-imya-svyatitelya-i-chudotvorca-nikolaya/"
+        ],
+        "checked": "2026-12-16",
+        "locality": "Беломорск"
+      },
+      {
+        "id": "ru-karelia-letnerechensky-holy-trinity",
+        "parent": "ru-kostomuksha",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Holy Trinity Church",
+        "local": "Храм Пресвятой Живоначальной Троицы",
+        "seat": "Letnerechensky",
+        "address": [
+          "Троицкая церковь (64.282383, 34.372633)",
+          "пос. Летнереченский, Беломорский район, Республика Карелия, 186550"
+        ],
+        "sources": [
+          "https://kosta.cerkov.ru/2026/09/04/v-xramax-belomorskogo-blagochiniya-sovershili-molebny-pered-nachalom-uchebnogo-goda/",
+          "https://10.mchs.gov.ru/uploads/resource/2024-05-13/programma-profilaktiki-narusheniy-obyazatelnyh-trebovaniy-na-2024-god_171559333866969596.pdf#page=26",
+          "https://yandex.com/maps/org/tserkov_troitsy_zhivonachalnoy/183719971809/"
+        ],
+        "checked": "2026-12-16",
+        "locality": "Летнереченский"
       }
     ],
     "ru-severomorsk": [
