@@ -4379,3 +4379,45 @@ SEATS.update({place: place for place in (
     "Velika Mučna",
     "Weesen",
 )})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Benkovac",
+    "Develier-Dessus",
+    "Glina",
+    "Gornje Dubrave",
+    "Gornji Budački",
+    "Hrvatska Kostajnica",
+    "Knin",
+    "Kolarić",
+    "Krupa",
+    "Markovac",
+    "Niedergösgen",
+    "Peroj",
+    "Petrinja",
+    "Plaški",
+    "Pula",
+    "Velika Popina",
+    "Vrelo Koreničko",
+    "Vrginmost",
+    "Winterthur",
+    "Zadar",
+)})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Donji Lapac",
+    "Donji Žirovac",
+    "Dubrovnik",
+    "Dvor",
+    "Gračac",
+    "Korčula",
+    "Kremena",
+    "Metković",
+    "Otočac",
+    "Ponori",
+    "Sjeničak",
+    "Smiljan",
+    "Sušak, Rijeka",
+    "Vrbovsko",
+)})

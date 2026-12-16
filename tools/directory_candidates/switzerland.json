@@ -395,6 +395,149 @@
           ]
         }
       ]
+    },
+    "ch-serbian-basel-bern-lausanne": {
+      "v": 1,
+      "country": "CH",
+      "checked": "2026-12-16",
+      "coverage": "Serbian Patriarchate existing Basel, Bern, Geneva, St. Gallen and Lausanne-area parishes and dependent worship venues.",
+      "ready_updates": [
+        "ch-sr-basel-all-saints",
+        "ch-sr-belp-cyril-methodius",
+        "ch-sr-solothurn-cyril-methodius",
+        "ch-sr-chancy-andrew",
+        "ch-sr-st-gallen-simon-monk",
+        "ch-sr-chippis-community",
+        "ch-sr-lausanne-three-hierarchs"
+      ],
+      "ready_additions": [
+        "ch-sr-basel-niedergoesgen-worship-site",
+        "ch-sr-basel-olten-worship-site",
+        "ch-sr-basel-develier-dessus-worship-site",
+        "ch-sr-lausanne-bethusy-worship-site"
+      ],
+      "held": [
+        {
+          "locality": "Neuchâtel",
+          "finding": "Current Bern parish calendar confirms Serbian Vespers on 13 December, and the ecumenical directory describes ongoing monthly services. The parish schedule gives the city alone and does not identify the visitor site. Hold for exact church confirmation.",
+          "sources": [
+            "https://www.spcobern.ch/kopie-von-%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D0%B5%D0%B4-%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D1%9A%D0%B0",
+            "https://orthodoxie.ch/en/english/orthodox-parishes-in-switzerland/"
+          ]
+        },
+        {
+          "locality": "Belp/Bern",
+          "finding": "Older sources show a Swiss archpriest deanery, while current church reporting calls the Bern cleric dean for Southern and Western Switzerland. Seek the eparchy's current division before publishing a deanery.",
+          "sources": [
+            "https://www.spcobern.ch/%D1%81%D0%B2%D0%B5%D1%88%D1%82%D0%B5%D0%BD%D0%B8%D0%BA",
+            "https://www.spcobern.ch/kopie-von-%D1%81%D0%B2%D0%B5%D1%88%D1%82%D0%B5%D0%BD%D0%B8%D0%BA",
+            "https://srpskisvet.ch/%D1%86%D1%80%D0%BA%D0%B2%D0%B5%D0%BD%D0%B5-%D0%BE%D0%BF%D1%88%D1%82%D0%B8%D0%BD%D0%B5-%D1%83-%D1%88%D0%B2%D0%B0%D1%98%D1%86%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D1%98/"
+          ]
+        },
+        {
+          "locality": "Veyras and Muraz",
+          "finding": "Both names are historically correct, but the first-party move notice and current schedule place Sierre-area services in Chippis.",
+          "sources": [
+            "https://www.spco-lausanne.org/fr/lieux-de-culte/",
+            "https://www.spco-lausanne.org/za-vernike/",
+            "https://www.spco-lausanne.org/fr/horaires-des-cultes/"
+          ]
+        }
+      ],
+      "notes": [
+        "The Basel community's public clerical office contact and visitor church are separate. Use Mühlenberg 5 for worship.",
+        "Use the location named by both the Orthodox schedule and Catholic host for Develier-Dessus. No number was established.",
+        "Olten's Serbian worship site at Stadtkirche St. Martin and the Greek parish at the Capuchin church are separate."
+      ]
+    },
+    "ch-serbian-ticino-zurich": {
+      "v": 1,
+      "country": "CH",
+      "checked": "2026-12-16",
+      "reviewed": "Serbian Eparchy of Switzerland chancery and remaining 6 existing Swiss parish and worship rows, plus Winterthur.",
+      "ready_updates": [
+        "sr-switzerland",
+        "ch-sr-perlen-nativity-theotokos",
+        "ch-sr-lausanne-maire-gregory",
+        "ch-sr-lugano-ticino",
+        "ch-sr-bellinzona-ticino",
+        "ch-sr-zurich-dormition",
+        "ch-sr-zurich-holy-trinity"
+      ],
+      "ready_additions": [
+        "ch-sr-zurich-winterthur-rosenberg-worship-site"
+      ],
+      "notes": [
+        "The eparchy chancery is Elisabethenstrasse 22 at the same complex as the cathedral, whose address is Elisabethenstrasse 20. The new official patriarchal entry and current December report identify the Eparchy and cathedral explicitly. The latest nationwide ecclesiastical directory reports that the old standalone Eparchy domain stopped working in September 2026, so keep the Patriarchate's eparchy link.",
+        "The Via Varrone 5 office of the Ticino parish is not a worship location. Bellinzona worship is at San Giovanni, which its own site confirms, while Lugano worship remains at San Rocco.",
+        "The Winterthur rector's phone is explicitly listed by the parish for the location in its April liturgy announcement. Current recurring worship is at the Rosenberg venue. St. Josef in Winterthur-Töss was a preceding service location.",
+        "The Swiss ecclesiastical directory publishes the Lausanne Saint Maire parish's own 2026 schedule and current rector role contacts. Its residential correspondence address was not copied."
+      ],
+      "held": [
+        {
+          "locality": "Baar, Altdorf, Buchrain (Perlen satellites)",
+          "finding": "University and older church rosters show historical services in all three, plus Spitalplatz in Altdorf as a prior visitor address. A current site-specific schedule was not found. Perlen is the currently named permanent church.",
+          "sources": [
+            "https://spcoluzern.ch/",
+            "https://www.unilu.ch/fakultaeten/kultur-und-sozialwissenschaftliche-fakultaet/institute/religionswissenschaftliches-seminar/religionsvielfalt-im-kanton-luzern/religionsgemeinschaften-beschreibungen/christliche-gemeinschaften/serbisch-orthodoxe-kirche/",
+            "https://online.flipbuilder.com/szto/pvob/files/basic-html/page62.html"
+          ]
+        },
+        {
+          "locality": "Zurich Dormition",
+          "finding": "Current first-party contact pages list phones only. The old email is omitted because 2023 former combined contacts may no longer be active.",
+          "sources": [
+            "https://pravoslavnacrkva.ch/kontakt/",
+            "https://www.orthodoxie-zuerich.ch/mitglieder/serbisch-orthodoxe-kirche/",
+            "https://online.flipbuilder.com/szto/pvob/files/basic-html/page62.html"
+          ]
+        }
+      ]
+    },
+    "ch-rocor": {
+      "v": 1,
+      "country": "CH",
+      "checked": "2026-12-16",
+      "coverage": "Swiss listings in the ROCOR Diocese of Great Britain and Western Europe, with Lucerne covered in the Swiss UOC and Georgian packet.",
+      "ready_updates": [
+        "ch-rocor-basel-nicholas",
+        "ch-rocor-bern-holy-trinity",
+        "ch-rocor-vevey-saint-barbara",
+        "ch-rocor-geneva-exaltation-cathedral",
+        "ch-rocor-leysin-panteleimon",
+        "ch-rocor-st-gallen-all-swiss-saints",
+        "ch-rocor-frauenfeld-all-swiss-saints",
+        "ch-rocor-schaffhausen-all-swiss-saints",
+        "ch-rocor-fribourg-nicholas",
+        "ch-rocor-zurich-protection"
+      ],
+      "ready_additions": [
+        "ch-rocor-swiss-parishes-deanery"
+      ],
+      "notes": [
+        "The Diocese confirms the Dean of the Swiss Parishes in late September 2026 and the clergy member holds the current Cathedral administrative office. Geneva is the contact seat. The Swiss vicarial cathedra is vacant since March 2024 and is not being added as a separate active office.",
+        "The diocesan directory gives two alternative numbers in towns using the shared All Saints mission. The group's 2026 service page gives one current number and an institutional email, which are recorded on the parent. The two worship sites were verified from the same live page.",
+        "ROCOR's former Lausanne/Pully Nativity chapel at 71 avenue Général-Guisan is distinct from the Czech Orthodox Annunciation entry and closed in 2017 after its host property was sold. The current ROCOR Lausanne-Vevey parish calendar does not establish an additional Lausanne or Pully venue. Historic address: https://www.synod.com/synod/pdf/spisok_june08.pdf#page=38 . Closure: https://orthodoxie.ch/en/english/orthodox-parishes-in-switzerland/ .",
+        "The Vevey restoration foundation's email serves fundraising. The church contacts come from the current diocesan directory and local roster."
+      ],
+      "held": [
+        {
+          "locality": "Vaduz, Liechtenstein",
+          "finding": "The Swiss All Saints mission has served at St.-Johanneskirche and by arrangement at St.-Florinskathedrale. Their December 2026 service schedule is all Swiss. Review active recurring services under Liechtenstein rather than creating a Swiss record.",
+          "sources": [
+            "https://sites.google.com/view/orthodoxe-mission-ch",
+            "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=9"
+          ]
+        },
+        {
+          "locality": "Fribourg",
+          "finding": "Using the current ROCOR diocesan directory. No public local late-2026 dates surfaced. Roman Catholic host website is corroboration for the facility, not an Orthodox mission site.",
+          "sources": [
+            "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=9",
+            "https://www.salesianum.ch/"
+          ]
+        }
+      ]
     }
   }
 }

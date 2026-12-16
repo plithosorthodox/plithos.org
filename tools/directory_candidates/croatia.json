@@ -526,6 +526,357 @@
           "source": "https://mitropolija-zagrebacka.org/kontakti/"
         }
       ]
+    },
+    "croatia-dalmatia": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "country": "HR",
+      "scope": "Serbian Orthodox Metropolitanate of Dalmatia",
+      "baseline": 25,
+      "existing_updates": 25,
+      "existing_contacts": 25,
+      "new_rows": 11,
+      "new_archdeaneries": 2,
+      "sources": [
+        "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+        "https://mint.gov.hr/UserDocsImages/2023_dokumenti/231017_smjernice_vjerski_turizam.pdf#page=23",
+        "https://spc.rs/praznici-u-dalamciji/",
+        "https://spc.rs/slava-kapele-u-manastiru-krupa/"
+      ],
+      "nested_parent_ids": [
+        "hr-sr-da-archdeanery-sibenik-benkovac",
+        "hr-sr-da-archdeanery-knin-split",
+        "hr-sr-da-krupa-monastery",
+        "hr-sr-da-markovac"
+      ],
+      "decisions": {
+        "scope": "Current official address book supplies contacts for all 25 prior records, two present combined archdeaneries, and the previously omitted first Šibenik parish. The site also lists legacy narrower deanery groupings in older individual parish pages. Those are mapped only where they fall under the relevant current combined archdeanery.",
+        "shared_sites": "Split, Knin, Zadar and Šibenik have multiple administrations using shared venues. Their current church or chapel is represented once at the nearest unambiguous common church authority. Administration addresses are retained unless their own current roster corrects them.",
+        "mail": "Use displayed email addresses when stale mailto links conflict. Remove only obviously truncated text corroborated by working link, as with Drniš. No diocese-wide email was copied to venues.",
+        "split": "The official Split parish page lists both numbered parishes and also prints Father Milenko Lošić in an additional line labeled I parohija. His role contact supplements the first parish contact. The active Saint Sava Chapel of 1992 and the unfinished 1938 church are distinguished.",
+        "sibenik": "The Ascension Church and the church known as Sveti Spas are one Varos venue. The Dormition Cathedral is physically separate from this Ascension church. St Julian's former church ruins hosted worship at the site in both 2025 and 2026. It is explicitly a church site, not a restored church.",
+        "knin": "The separate official Second and Third parish records both list the Protection Cathedral. Exact street given as a destination, house number not inferred from the adjacent parish offices.",
+        "attendance": "Potential subordinate churches were not promoted from historical listings without effective worship evidence. Official 2025 or 2026 liturgy verifies added venues."
+      },
+      "candidates": [
+        {
+          "name": "Unfinished 1938 Saint Sava Church in Split",
+          "source": "https://www.eparhija-dalmatinska.hr/Parohija-Split-c.htm",
+          "reason": "Officially designated unfinished. Current Saint Sava worship is in the distinct chapel."
+        },
+        {
+          "name": "Šibenik Chapel of the Precious Cross",
+          "source": "https://www.eparhija-dalmatinska.hr/Parohija-Sibenik-c.htm",
+          "reason": "Official parish page says it was converted into a residence. No new worship confirmation."
+        },
+        {
+          "name": "Holy Archangel Michael Chapel in Zadar",
+          "source": "https://www.eparhija-dalmatinska.hr/Parohija-Zadar-c.htm",
+          "reason": "Official parish history establishes identity; separately continuing worship needs verification."
+        }
+      ]
+    },
+    "hr-croatia-gornji-karlovac-worship-sites": {
+      "v": 1,
+      "country": "HR",
+      "checked": "2026-12-16",
+      "scope": "Physical worship venues in Croatia's Serbian Diocese of Gornji Karlovac and Macedonian Rijeka worship-address follow-up.",
+      "accepted": [
+        {
+          "id": "hr-sr-gk-karlovac-nicholas-cathedral",
+          "sources": [
+            "https://www.eparhija-gornjokarlovacka.hr/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%B0-%D0%BB%D0%B8%D1%82%D1%83%D1%80%D0%B3%D0%B8%D1%98%D0%B0-%D0%B8-%D1%80%D1%83%D0%BA%D0%BE%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5-2/",
+            "https://visitkarlovac.hr/en/culture/the-st-nicholas-church/"
+          ],
+          "evidence": "A current named church-service or consecration report identifies this physical worship site. The first-party parish record or local public authority supports exact address and immediate parent where available. Church rows remain distinct from parish administration addresses."
+        },
+        {
+          "id": "hr-sr-gk-plaski-presentation-cathedral",
+          "sources": [
+            "https://www.eparhija-gornjokarlovacka.hr/%D1%81%D0%B2%D0%B5%D1%82%D0%B0-%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%B0-%D0%BB%D0%B8%D1%82%D1%83%D1%80%D0%B3%D0%B8%D1%98%D0%B0-%D1%83-%D1%81%D0%B0%D0%B1%D0%BE%D1%80-26/",
+            "https://www.plaski.hr/wp-content/uploads/2024/10/STRATEGIJA-ZELENE-URBANE-OBNOVE-OPCINE-PLASKI-2024.-GODINE.pdf#page=124"
+          ],
+          "evidence": "A current named church-service or consecration report identifies this physical worship site. The first-party parish record or local public authority supports exact address and immediate parent where available. Church rows remain distinct from parish administration addresses."
+        },
+        {
+          "id": "hr-sr-gk-rijeka-nicholas",
+          "sources": [
+            "https://www.eparhija-gornjokarlovacka.hr/%D1%81%D0%B2%D0%B5%D1%82%D0%B0-%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%B0-%D0%BB%D0%B8%D1%82%D1%83%D1%80%D0%B3%D0%B8%D1%98%D0%B0-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B0%D0%B7-16/",
+            "https://visitrijeka.hr/en/serbian-orthodox-church-church-of-st-nicholas",
+            "https://www.rijeka.hr/gradska-uprava/nacionalne-manjine-vjerske-zajednice/vjerske-zajednice/"
+          ],
+          "evidence": "A current named church-service or consecration report identifies this physical worship site. The first-party parish record or local public authority supports exact address and immediate parent where available. Church rows remain distinct from parish administration addresses."
+        },
+        {
+          "id": "hr-sr-gk-pula-nicholas",
+          "sources": [
+            "https://www.eparhija-gornjokarlovacka.hr/%D1%81%D0%B2%D0%B5%D1%82%D0%B0-%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%B0-%D0%BB%D0%B8%D1%82%D1%83%D1%80%D0%B3%D0%B8%D1%98%D0%B0-%D1%83-%D1%85%D1%80%D0%B0%D0%BC%D1%83-6/",
+            "https://pulainfo.hr/where/st-nicholas-orthodox-church/"
+          ],
+          "evidence": "A current named church-service or consecration report identifies this physical worship site. The first-party parish record or local public authority supports exact address and immediate parent where available. Church rows remain distinct from parish administration addresses."
+        },
+        {
+          "id": "hr-sr-gk-peroj-spyridon",
+          "sources": [
+            "https://www.eparhija-gornjokarlovacka.hr/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D0%B8-%D0%B3%D0%B5%D1%80%D0%B0%D1%81%D0%B8%D0%BC-%D0%BA%D0%B8%D1%80%D0%B8%D0%BB%D0%BE-%D0%B8-%D0%BD%D0%B8%D0%BA%D0%BE%D0%BD-%D0%B1%D0%BE%D0%B3/",
+            "https://www.istra.hr/hr/dozivljaji/kultura/crkve/1279"
+          ],
+          "evidence": "A current named church-service or consecration report identifies this physical worship site. The first-party parish record or local public authority supports exact address and immediate parent where available. Church rows remain distinct from parish administration addresses."
+        },
+        {
+          "id": "hr-sr-gk-petrinja-spyridon",
+          "sources": [
+            "https://www.eparhija-gornjokarlovacka.hr/%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE-%D0%BE%D1%81%D0%B2%D0%B5%D1%9B%D0%B5%D1%9A%D0%B5-%D1%85%D1%80%D0%B0%D0%BC%D0%B0-%D1%81%D0%B2%D0%B5%D1%82%D0%BE%D0%B3-%D1%81%D0%BF%D0%B8%D1%80%D0%B8%D0%B4%D0%BE/",
+            "https://petrinjaturizam.hr/bastina/",
+            "https://banija.rs/banija/26720-crkva-je-tu-za-svoj-narod.html"
+          ],
+          "evidence": "A current named church-service or consecration report identifies this physical worship site. The first-party parish record or local public authority supports exact address and immediate parent where available. Church rows remain distinct from parish administration addresses."
+        },
+        {
+          "id": "hr-sr-gk-petrinja-nicholas",
+          "sources": [
+            "https://www.eparhija-gornjokarlovacka.hr/%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE-%D0%BE%D1%81%D0%B2%D0%B5%D1%9B%D0%B5%D1%9A%D0%B5-%D1%85%D1%80%D0%B0%D0%BC%D0%B0-%D1%81%D0%B2%D0%B5%D1%82%D0%BE%D0%B3-%D0%BE%D1%86%D0%B0-%D0%BD%D0%B8%D0%BA%D0%BE/",
+            "https://www.hrz.hr/images/nabava/4_izmjene_i_dopune_Plana_nabave_HRZ-a_za_2021.pdf#page=20",
+            "https://banija.rs/banija/26720-crkva-je-tu-za-svoj-narod.html"
+          ],
+          "evidence": "A current named church-service or consecration report identifies this physical worship site. The first-party parish record or local public authority supports exact address and immediate parent where available. Church rows remain distinct from parish administration addresses."
+        },
+        {
+          "id": "hr-sr-gk-kostajnica-archangels",
+          "sources": [
+            "https://www.eparhija-gornjokarlovacka.hr/%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE-%D0%BE%D1%81%D0%B2%D0%B5%D1%9B%D0%B5%D1%9A%D0%B5-%D1%81%D0%B2%D0%B5%D1%82%D0%BE%D0%B0%D1%80%D1%85%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB%D1%81%D0%BA%D0%BE%D0%B3-%D1%85/",
+            "https://hrvatska-kostajnica.hr/wp-content/uploads/2023/04/Plan-djelovanja-CZ_Grada-HK.pdf#page=18"
+          ],
+          "evidence": "A current named church-service or consecration report identifies this physical worship site. The first-party parish record or local public authority supports exact address and immediate parent where available. Church rows remain distinct from parish administration addresses."
+        },
+        {
+          "id": "hr-sr-gk-glina-nativity-theotokos",
+          "sources": [
+            "https://www.eparhija-gornjokarlovacka.hr/%D1%85%D1%80%D0%B0%D0%BC%D0%BE%D0%B2%D0%BD%D0%B0-%D1%81%D0%BB%D0%B0%D0%B2%D0%B0-%D1%83-%D0%B3%D0%BB%D0%B8%D0%BD%D0%B8-2/",
+            "https://ljudskaprava.gov.hr/UserDocsImages/dokumenti/Izvje%C5%A1%C4%87e%20o%20provedbi%20OP%20NM%202021%20do%202024.%2C%20za%202021.%20godinu.pdf#page=115"
+          ],
+          "evidence": "A current named church-service or consecration report identifies this physical worship site. The first-party parish record or local public authority supports exact address and immediate parent where available. Church rows remain distinct from parish administration addresses."
+        },
+        {
+          "id": "hr-sr-gk-kolaric-ascension",
+          "sources": [
+            "https://www.eparhija-gornjokarlovacka.hr/%D0%BF%D1%80%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D0%B0-%D1%85%D1%80%D0%B0%D0%BC%D0%BE%D0%B2%D0%BD%D0%B5-%D1%81%D0%BB%D0%B0%D0%B2%D0%B5-%D0%BD%D0%B0-%D0%BA%D0%BE%D0%BB%D0%B0%D1%80%D0%B8%D1%9B%D1%83-2/",
+            "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+          ],
+          "evidence": "A current named church-service or consecration report identifies this physical worship site. The first-party parish record or local public authority supports exact address and immediate parent where available. Church rows remain distinct from parish administration addresses."
+        },
+        {
+          "id": "hr-sr-gk-gornje-dubrave-paraskeva",
+          "sources": [
+            "https://www.eparhija-gornjokarlovacka.hr/%D0%BF%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%BE%D0%B1%D0%BD%D0%B0-%D0%BC%D0%B0%D1%82%D0%B8-%D0%BF%D0%B0%D1%80%D0%B0%D1%81%D0%BA%D0%B5%D0%B2%D0%B0-%D1%81%D0%BB%D0%B0%D0%B2%D0%B0-%D1%85%D1%80%D0%B0/",
+            "https://www.ogulin.hr/gradani-ogulina/vazni-kontakti/",
+            "https://narodne-novine.nn.hr/clanci/sluzbeni/full/2007_10_111_3252.html"
+          ],
+          "evidence": "A current named church-service or consecration report identifies this physical worship site. The first-party parish record or local public authority supports exact address and immediate parent where available. Church rows remain distinct from parish administration addresses."
+        },
+        {
+          "id": "hr-sr-gk-velika-popina-elijah",
+          "sources": [
+            "https://www.eparhija-gornjokarlovacka.hr/%D1%98%D1%83%D0%B1%D0%B8%D0%BB%D0%B5%D1%98-%D1%83-%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D1%98-%D0%BF%D0%BE%D0%BF%D0%B8%D0%BD%D0%B8-150-%D0%B3%D0%BE%D0%B4%D0%B8%D0%BD%D0%B0-%D1%85%D1%80%D0%B0%D0%BC/",
+            "https://ssr.org.rs/u-velikoj-popini-selu-u-opstini-gracac-lika-svecano-proslavljen-ilindan/",
+            "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+          ],
+          "evidence": "A current named church-service or consecration report identifies this physical worship site. The first-party parish record or local public authority supports exact address and immediate parent where available. Church rows remain distinct from parish administration addresses."
+        },
+        {
+          "id": "hr-sr-gk-gornji-budacki-basil",
+          "sources": [
+            "https://www.eparhija-gornjokarlovacka.hr/%D1%81%D0%BB%D0%B0%D0%B2%D0%B0-%D1%85%D1%80%D0%B0%D0%BC%D0%B0-%D1%81%D0%B2%D0%B5%D1%82%D0%BE%D0%B3-%D0%B2%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D1%98%D0%B0-%D0%BE%D1%81%D1%82%D1%80%D0%BE%D1%88%D0%BA%D0%BE-3/",
+            "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+          ],
+          "evidence": "A current named church-service or consecration report identifies this physical worship site. The first-party parish record or local public authority supports exact address and immediate parent where available. Church rows remain distinct from parish administration addresses."
+        },
+        {
+          "id": "hr-sr-gk-vrelo-korenicko-dormition",
+          "sources": [
+            "https://spc.rs/sr/news/iz-zivota-crkve/-/11623.veliko-osvecenje-hrama-uspenja-presvete-bogorodice-u-vrelu-korenickom.html",
+            "https://heritagemap.eu/hr/lokalitet/crkva-uspenja-presvete-bogorodice-z-6939",
+            "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+          ],
+          "evidence": "A current named church-service or consecration report identifies this physical worship site. The first-party parish record or local public authority supports exact address and immediate parent where available. Church rows remain distinct from parish administration addresses."
+        },
+        {
+          "id": "hr-sr-gk-vrginmost-serbian-saints",
+          "sources": [
+            "https://www.spc.rs/sr/news/iz-zivota-crkve/10026.arhijereji-gerasim-i-nikodim-osvetili-hram-sabora-srpskih-svetitelja-u-vrginmostu.html",
+            "https://www.eparhija-gornjokarlovacka.hr/%D0%BC%D0%BE%D0%BB%D0%B5%D0%B1%D0%B0%D0%BD-%D0%B7%D0%B0-%D0%BF%D0%BE%D1%87%D0%B5%D1%82%D0%B0%D0%BA-%D1%88%D0%BA%D0%BE%D0%BB%D1%81%D0%BA%D0%B5-%D0%B3%D0%BE%D0%B4%D0%B8%D0%BD%D0%B5-%D1%83-%D0%B2%D1%80-2/",
+            "https://ssr.org.rs/djedova-kosidba-u-vrginmostu-okupila-najbolje-kosce-i-cuvare-tradicije/"
+          ],
+          "evidence": "A current named church-service or consecration report identifies this physical worship site. The first-party parish record or local public authority supports exact address and immediate parent where available. Church rows remain distinct from parish administration addresses."
+        }
+      ],
+      "updates": [
+        {
+          "id": "hr-mk-rijeka-constantine-helen",
+          "sources": [
+            "https://mpee.mk/category/juzno-evropsko-namesnistvo-2",
+            "https://mpco.hr/kontakt/",
+            "https://www.rijeka.hr/gradska-uprava/nacionalne-manjine-vjerske-zajednice/vjerske-zajednice/"
+          ],
+          "evidence": "Rijeka municipal religious-community directory explicitly separates Matačićeva 5 organizational address from the exact Catholic host church where the Macedonian community worships. The current Macedonian source supplies contacts already transferred in the prior Croatian packet."
+        }
+      ],
+      "held": [
+        {
+          "name": "Bović Resurrection church, Čatrnja Saint Lazarus church and Crikvenica Saint Nicholas church",
+          "reason": "Diocesan reporting flags unfinished restoration or construction. The article for Čatrnja explicitly says the church is not yet a place of regular worship. Keep these potential venues in candidate follow-up."
+        },
+        {
+          "name": "Further Gornji Karlovac rosters",
+          "reason": "Diocesan deanery inventories are historically broad and list destroyed as well as extant venues. Confirm any further active worship site with current diocesan or parish evidence before adding it."
+        }
+      ]
+    },
+    "hr-croatia-gornji-karlovac-worship-followup": {
+      "v": 1,
+      "country": "HR",
+      "checked": "2026-12-16",
+      "scope": "Additional Croatian Serbian diocesan worship venues in Gornji Karlovac, with one Macedonian Pula address correction.",
+      "accepted": [
+        {
+          "id": "hr-sr-gk-otocac-george",
+          "sources": [
+            "https://www.eparhija-gornjokarlovacka.hr/%D1%81%D0%B2%D0%B5%D1%82%D0%B0-%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%B0-%D0%BB%D0%B8%D1%82%D1%83%D1%80%D0%B3%D0%B8%D1%98%D0%B0-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B0%D0%B7-17/",
+            "https://www.otocac.hr/assets/uploads/Documents/Civilna%20za%C5%A1tita%20i%20vije%C4%87e%20za%20prevenciju/Plan%20djelovanja%20CZ_Grad%20Oto%C4%8Dac.pdf#page=25"
+          ],
+          "evidence": "Direction and rite confirmed by named church service notices from the diocese or patriarchate. Public authorities or specialist sources supply more specific access addresses where indicated. None of the secondary venue phones was inferred from another location."
+        },
+        {
+          "id": "hr-sr-gk-ponori-resurrection",
+          "sources": [
+            "https://www.eparhija-gornjokarlovacka.hr/%D1%81%D0%B2%D0%B5%D1%82%D0%B0-%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%B0-%D0%BB%D0%B8%D1%82%D1%83%D1%80%D0%B3%D0%B8%D1%98%D0%B0-%D1%83-%D0%BF%D0%BE%D0%BD%D0%BE%D1%80/",
+            "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+          ],
+          "evidence": "Direction and rite confirmed by named church service notices from the diocese or patriarchate. Public authorities or specialist sources supply more specific access addresses where indicated. None of the secondary venue phones was inferred from another location."
+        },
+        {
+          "id": "hr-sr-gk-dvor-george",
+          "sources": [
+            "https://www.eparhija-gornjokarlovacka.hr/%D0%BF%D1%80%D0%B0%D0%B7%D0%BD%D0%BE%D0%B2%D0%B0%D1%9A%D0%B5-%D1%81%D0%B2%D0%B5%D1%82%D0%BE%D0%B3-%D1%81%D0%B0%D0%B2%D0%B5-%D1%83-%D0%B4%D0%B2%D0%BE%D1%80%D1%83-%D0%BD%D0%B0-%D1%83%D0%BD%D0%B8/",
+            "https://ljudskaprava.gov.hr/UserDocsImages/dokumenti/Izvje%C5%A1%C4%87e%20o%20provedbi%20OP%20NM%202021%20do%202024.%2C%20za%202021.%20godinu.pdf#page=115"
+          ],
+          "evidence": "Direction and rite confirmed by named church service notices from the diocese or patriarchate. Public authorities or specialist sources supply more specific access addresses where indicated. None of the secondary venue phones was inferred from another location."
+        },
+        {
+          "id": "hr-sr-gk-donji-zirovac-peter-paul",
+          "sources": [
+            "https://www.eparhija-gornjokarlovacka.hr/%D1%81%D0%B2%D0%B5%D1%82%D0%B0-%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%B0-%D0%BB%D0%B8%D1%82%D1%83%D1%80%D0%B3%D0%B8%D1%98%D0%B0-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B0%D0%B7-12/",
+            "https://dvor.hr/wp-content/uploads/2022/10/PPUOkonacna-verzija.pdf#page=63",
+            "https://www.veritas.org.rs/eparhija-gornjokarlovacka-13-07-2018-osvecenjem-hrama-svetih-apostola-petra-i-pavla-obiljezen-petrovdan-u-donjem-zirovcu/"
+          ],
+          "evidence": "Direction and rite confirmed by named church service notices from the diocese or patriarchate. Public authorities or specialist sources supply more specific access addresses where indicated. None of the secondary venue phones was inferred from another location."
+        },
+        {
+          "id": "hr-sr-gk-gracac-ascension",
+          "sources": [
+            "https://www.eparhija-gornjokarlovacka.hr/%D0%BF%D1%80%D0%B0%D0%B7%D0%BD%D0%B8%D0%BA-%D0%B2%D0%B0%D0%B7%D0%BD%D0%B5%D1%81%D0%B5%D1%9A%D0%B0-%D0%B3%D0%BE%D1%81%D0%BF%D0%BE%D0%B4%D1%9A%D0%B5%D0%B3-%D1%81%D0%BB%D0%B0%D0%B2%D0%B0-%D1%85%D1%80/",
+            "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+          ],
+          "evidence": "Direction and rite confirmed by named church service notices from the diocese or patriarchate. Public authorities or specialist sources supply more specific access addresses where indicated. None of the secondary venue phones was inferred from another location."
+        },
+        {
+          "id": "hr-sr-gk-donji-lapac-pentecost",
+          "sources": [
+            "https://www.eparhija-gornjokarlovacka.hr/%D0%BF%D1%80%D0%B0%D0%B7%D0%BD%D0%B8%D0%BA-%D0%BF%D0%B5%D0%B4%D0%B5%D1%81%D0%B5%D1%82%D0%BD%D0%B8%D1%86%D0%B5-%D1%85%D1%80%D0%B0%D0%BC%D0%BE%D0%B2%D0%BD%D0%B0-%D1%81%D0%BB%D0%B0%D0%B2%D0%B0-%D1%83-2/",
+            "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+          ],
+          "evidence": "Direction and rite confirmed by named church service notices from the diocese or patriarchate. Public authorities or specialist sources supply more specific access addresses where indicated. None of the secondary venue phones was inferred from another location."
+        },
+        {
+          "id": "hr-sr-gk-vrbovsko-elijah",
+          "sources": [
+            "https://www.eparhija-gornjokarlovacka.hr/%D1%81%D0%B2%D0%B5%D1%82%D0%B0-%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%B0-%D0%BB%D0%B8%D1%82%D1%83%D1%80%D0%B3%D0%B8%D1%98%D0%B0-%D1%83-%D0%B2%D1%80%D0%B1%D0%BE%D0%B2/",
+            "https://www.vrbovsko.hr/vijesti-grada-vrbovskog/3092-u-hramu-sv-proroka-ilije-u-vrbovskom-obiljezen-blagdan-sv-ilije"
+          ],
+          "evidence": "Direction and rite confirmed by named church service notices from the diocese or patriarchate. Public authorities or specialist sources supply more specific access addresses where indicated. None of the secondary venue phones was inferred from another location."
+        },
+        {
+          "id": "hr-sr-gk-sjenicak-paraskeva",
+          "sources": [
+            "https://www.eparhija-gornjokarlovacka.hr/%D1%81%D0%B2%D0%B5%D1%82%D0%B0-%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%B0-%D0%BB%D0%B8%D1%82%D1%83%D1%80%D0%B3%D0%B8%D1%98%D0%B0-%D1%83-%D1%81%D1%98%D0%B5%D0%BD%D0%B8/",
+            "https://www.eparhija-gornjokarlovacka.hr/%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%B0-%D1%85%D1%80%D0%B0%D0%BC%D0%BE%D0%B2%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%80%D0%BE%D1%85%D0%B8%D1%98%D0%B8-%D0%B4%D1%80%D1%83%D0%B3%D0%BE%D1%98-%D0%BA%D0%B0%D1%80/",
+            "https://fotoport.hu/hrv/karlovacka/"
+          ],
+          "evidence": "Direction and rite confirmed by named church service notices from the diocese or patriarchate. Public authorities or specialist sources supply more specific access addresses where indicated. None of the secondary venue phones was inferred from another location."
+        },
+        {
+          "id": "hr-sr-gk-rijeka-susak-george",
+          "sources": [
+            "https://www.eparhija-gornjokarlovacka.hr/%D0%B1%D0%B0%D0%B4%D1%9A%D0%B5-%D0%B2%D0%B5%D1%87%D0%B5-%D1%83-%D1%85%D1%80%D0%B0%D0%BC%D1%83-%D1%81%D0%B2%D0%B5%D1%82%D0%BE%D0%B3-%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%BC%D1%83%D1%87%D0%B5%D0%BD/",
+            "https://www.rijeka.hr/wp-content/uploads/2023/10/Izmjena-i-dopuna-GUP-grada-Rijeke-2023-4.1.a-Podrucja-posebnih-uvjeta-koristenja-i-posebnih-ogranicenja-u-koristenju-kulturna-bastina.pdf#page=1",
+            "https://www.fotoport.hu/hrv/primorsko-goranska/"
+          ],
+          "evidence": "Direction and rite confirmed by named church service notices from the diocese or patriarchate. Public authorities or specialist sources supply more specific access addresses where indicated. None of the secondary venue phones was inferred from another location."
+        },
+        {
+          "id": "hr-sr-gk-smiljan-peter-paul",
+          "sources": [
+            "https://www.spc.rs/sr/news/patrijarh/7951.patrijarh-osvestao-hram-u-teslinom-smiljanu-nikola-tesla-nikad-nije-zaboravio-svoju-veru.html",
+            "https://ssr.org.rs/mikica-ilic-hodocasce-na-dva-grdna-srpska-gubilista/",
+            "https://mcnikolatesla.hr/en/"
+          ],
+          "evidence": "Direction and rite confirmed by named church service notices from the diocese or patriarchate. Public authorities or specialist sources supply more specific access addresses where indicated. None of the secondary venue phones was inferred from another location."
+        }
+      ],
+      "updates": [
+        {
+          "id": "hr-mk-pula-joachim-osogovo",
+          "evidence": "The Church's own abbreviated street label and the City of Pula civil-protection list agree; Pula gives the complete official street wording."
+        }
+      ],
+      "held": [
+        {
+          "name": "Macedonian Split historic Catholic worship host",
+          "sources": [
+            "https://www.dalmacija.hr/en/savjet-mladih/novosti/zupan-i-zamjenici-primili-protoprezbitera-makedonske-pravoslavne-crkve",
+            "https://mpco.hr/kontakt/"
+          ],
+          "reason": "The current Macedonian community provides a community address. The only specific evidence for the separate shared Catholic church is from 2013-2015. It is not published as a current venue yet."
+        }
+      ]
+    },
+    "croatia-zahumlje": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "country": "HR",
+      "scope": "Croatian worship sites of Serbian Orthodox Eparchy of Zahumlje, Herzegovina and the Littoral",
+      "existing_hr_rows": 0,
+      "confirmed_new_rows": 4,
+      "contact_rows": 2,
+      "nested_parent_ids": [
+        "hr-sr-zah-dubrovnik-annunciation",
+        "hr-sr-zah-metkovic-george"
+      ],
+      "primary_sources": [
+        "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+        "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/",
+        "https://eparhija-zahumskohercegovacka.org/category/dubrovnik/",
+        "https://eparhija-zahumskohercegovacka.org/category/metkovic/"
+      ],
+      "decisions": {
+        "dubrovnik": "Diocesan list publishes parish office at Od puča 6, and national ministry places the worship entrance at number 8. The church row uses the worship address and official role contacts.",
+        "korcula": "Eparchy confirms named Dormition church, worship in 2022 and July 2026. Participating Dubrovnik clergy and the dedicated diocesan Dubrovnik area listing corroborate subdivision. No exact street number or individual email verified.",
+        "metkovic": "Bosnian mobile country code is the official role contact for this Croatian parish and has been retained. Eparchy and parish priest's interview confirm public destination on Ulica Svetog Đorđa.",
+        "kremena": "Two first-party services at this named church confirm recurring worship. Parish priest's current description confirms Kremena or Mihalj location within Metković, distinct from the main parish church.",
+        "jurisdiction": "Current Croatia contacts span two cross-border deaneries. Their Bosnia seats should be added once as part of whole-eparchy hierarchy work, leaving Croatian rows nested directly under the current eparchy shard for this packet."
+      },
+      "holds": [
+        {
+          "name": "Dubrovnik remand prison service",
+          "source": "https://eparhija-zahumskohercegovacka.org/category/dubrovnik/",
+          "reason": "Restricted visit, no public regular services."
+        },
+        {
+          "name": "Glušci venue",
+          "source": "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html%40cat%3D79.html",
+          "reason": "Older liturgy report is documented. Need current evidence of venue use."
+        }
+      ]
     }
   }
 }

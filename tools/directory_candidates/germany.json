@@ -529,6 +529,330 @@
         "bodies": 11,
         "hold": []
       }
+    },
+    "moscow_and_rocor_parish_directories": {
+      "matched": 122,
+      "hold": [
+        [
+          "de-rocor-dingolfing-gemeinde-aller-heiligen",
+          "no public role phone or email in parish fields"
+        ],
+        [
+          "de-rocor-engen-gemeinde-der-gottesmutterikone-freude-aller-trauernden",
+          "no public role phone or email in parish fields"
+        ],
+        [
+          "de-rocor-ettringen-gemeinde-der-hll-fides-spes-caritas-und-sophia",
+          "no public role phone or email in parish fields"
+        ],
+        [
+          "de-rocor-flensburg-gemeinde-des-hl-prokopij",
+          "no public role phone or email in parish fields"
+        ],
+        [
+          "de-rocor-freudenstadt-gemeinde-der-hl-ephrosinia-grossfurstin-von-moskau",
+          "no public role phone or email in parish fields"
+        ],
+        [
+          "de-rocor-hildesheim-gemeinde-der-gottesmutterikone-necajannaja-radost",
+          "no public role phone or email in parish fields"
+        ],
+        [
+          "de-rocor-homburg-gemeinde-der-hl-olga",
+          "no public role phone or email in parish fields"
+        ],
+        [
+          "de-rocor-karlsruhe-gemeinde-des-hl-johannes-von-shanghai-und-san-francisco",
+          "no public role phone or email in parish fields"
+        ],
+        [
+          "de-rocor-landshut-gemeinde-des-hl-nikolaus-von-myra",
+          "no public role phone or email in parish fields"
+        ],
+        [
+          "de-rocor-malmo-gemeinde-der-gottesmutterikone-von-kursk",
+          "no public role phone or email in parish fields"
+        ],
+        [
+          "de-rocor-petershagen-gemeinde-des-hl-grossfursten-wladimir",
+          "no public role phone or email in parish fields"
+        ],
+        [
+          "de-rocor-siegen-gemeinde-der-hl-neumartyrerin-zarin-alexandra",
+          "no public role phone or email in parish fields"
+        ],
+        [
+          "de-rocor-wiesbaden-gemeinde-d-hl-elisabeth",
+          "no public role phone or email in parish fields"
+        ],
+        [
+          "de-mp-bad-hersfeld-gemeinde-zu-ehren-des-hl-apostels-markus",
+          "address mismatch or missing postcode",
+          "Wilhelm-Engelhardt-Straße 32, 36251 Bad Hersfeld"
+        ],
+        [
+          "de-mp-bad-reichenhall-gemeinde-zu-ehren-der-hll-wera-nadezhda-lubow-und-ihren-mutter-sofia",
+          "address mismatch or missing postcode",
+          "Kurstrasse 5, 83435 Bad Reichenhall"
+        ],
+        [
+          "de-mp-bamberg-hl-ehrw-sebastian-von-karaganda",
+          "address mismatch or missing postcode",
+          "Hauptstrasse, 30, 96049 Gaustadt (Katholische Kapelle St. Sebastian)"
+        ],
+        [
+          "de-mp-berlin-hl-sergius-von-radonezh-kirche",
+          "address mismatch or missing postcode",
+          "Wildensteiner Strasse 10, 10318 Berlin"
+        ],
+        [
+          "de-mp-berlin-gemeinde-im-stadtbezirk-von-berlin-marzahn-hellersdorf",
+          "address mismatch or missing postcode",
+          "Allee der Kosmonauten 184-188, 12685 Berlin-Marzahn"
+        ],
+        [
+          "de-mp-bremerhaven-gemeinde-zu-ehren-der-hll-anna-von-kiew-und-wladimir-abarzumow",
+          "address mismatch or missing postcode",
+          "Schillerstraße 117, Bremerhaven"
+        ],
+        [
+          "de-mp-celle-gemeinde-der-gottesmutterikone-iwerskaja",
+          "address mismatch or missing postcode",
+          "29225 Сelle, Heese 18(A)"
+        ],
+        [
+          "de-mp-dusseldorf-maria-obhut-kirche",
+          "no separate parish contact table"
+        ],
+        [
+          "de-mp-erfurt-gemeinde-in-erfurt",
+          "no separate parish contact table"
+        ],
+        [
+          "de-mp-essen-gemeinde-zu-den-hll-uneigennutzigen-kosmas-und-damian-zu-essen",
+          "address mismatch or missing postcode",
+          "St. Elisabeth Kirche, Frohnhauser Str. 388, 45144 Essen"
+        ],
+        [
+          "de-mp-frankfurt-oder-christus-erloser-gemeinde",
+          "address mismatch or missing postcode",
+          "Lindenstraße 7 15230 Frankfurt (Oder)"
+        ],
+        [
+          "de-mp-frankfurt-am-main-gemeinde-zu-ehren-der-hieromart-kyprianos-und-martt-justina",
+          "address mismatch or missing postcode",
+          "Richard-Wagner-Str. 73, 63069 Offenbach am Main"
+        ],
+        [
+          "de-mp-friedrichshafen-ailingen-gemeinde-in-friedrichshafen",
+          "no public role phone or email in parish fields"
+        ],
+        [
+          "de-mp-fulda-gemeinde-zu-ehren-des-festes-begegnung-des-herrn",
+          "address mismatch or missing postcode",
+          "Aschenbergplatz 17, 36039 Fulda"
+        ],
+        [
+          "de-mp-gifhorn-braunschweig-hl-nikolaus-kirche",
+          "address mismatch or missing postcode",
+          "Leipziger Str. 216, Braunschweig-Stöckheim"
+        ],
+        [
+          "de-mp-gotschendorf-st-georg-mannerkloster-in-gotschendorf",
+          "no separate parish contact table"
+        ],
+        [
+          "de-mp-halle-saale-kreuzerhohungs-gemeinde",
+          "no public role phone or email in parish fields"
+        ],
+        [
+          "de-mp-hamburg-gemeinde-hll-kirill-und-method",
+          "address mismatch or missing postcode",
+          "Billhorner Mühlenweg 31, 20539 Hamburg"
+        ],
+        [
+          "de-mp-hannover-maria-verkundigung-gemeinde",
+          "address mismatch or missing postcode",
+          "Schulenburger Landstrasse 126a, Hannover"
+        ],
+        [
+          "de-mp-jena-gemeinde-in-jena",
+          "address mismatch or missing postcode",
+          "Hugo-Schrade-Straße 1, 00745 Jena (Winzerla)"
+        ],
+        [
+          "de-mp-leverkusen-gemeinde-des-hl-alexander-swirsky",
+          "no separate parish contact table"
+        ],
+        [
+          "de-mp-monchengladbach",
+          "no separate parish contact table"
+        ],
+        [
+          "de-mp-neuruppin-gemeinde-in-neuruppin",
+          "no separate parish contact table"
+        ],
+        [
+          "de-mp-nurnberg-gemeinde-zu-ehren-der-seligen-xenia-von-st-petersburg",
+          "no separate parish contact table"
+        ],
+        [
+          "de-mp-pforzheim-epiphanie-gemeinde",
+          "no separate parish contact table"
+        ],
+        [
+          "de-mp-rostock-gemeinde-zu-ehren-der-seligen-xenia-von-st-petersburg",
+          "no separate parish contact table"
+        ],
+        [
+          "de-mp-schwerin-gemeinde-des-hl-grossmart-demetrius-von-thessaloniki",
+          "no separate parish contact table"
+        ],
+        [
+          "de-mp-singen-gemeinde-des-erzengels-michael-und-aller-himmlischen-korperlosen-machte",
+          "address mismatch or missing postcode",
+          "Erzengel-Michael-Kapelle im Park an der Goethe-Straße, Singen"
+        ],
+        [
+          "de-mp-stendal-gemeinde-des-heiligen-apostels-jakobus",
+          "address mismatch or missing postcode",
+          "Jacobikirchhof, 139576 Stendal"
+        ],
+        [
+          "de-mp-stralsund-gemeinde-zu-ehren-des-hl-grossmartyrers-georgij",
+          "address mismatch or missing postcode",
+          "Lindenallee 35 18437 Stralsund"
+        ],
+        [
+          "de-mp-tubingen-gemeinde-d-hl-maria-von-agypten",
+          "address mismatch or missing postcode",
+          "Österbergstrasse 2, 72072 Tübingen"
+        ],
+        [
+          "de-mp-ulm-kirchengemeinde-d-hll-valentin-und-pasikratus",
+          "no separate parish contact table"
+        ],
+        [
+          "de-mp-weimar-hl-maria-magdalena-kirche",
+          "no separate parish contact table"
+        ]
+      ],
+      "own_sites_verified": 22,
+      "own_sites_held": [
+        [
+          "de-mp-aachen-gemeinde-zur-ehre-hl-tamara-zarin-von-georgien",
+          "Postal code not confirmed on the parish-owned site"
+        ],
+        [
+          "de-mp-aalen-gemeinde-der-darstellung-des-herrn",
+          "Postal code not confirmed on the parish-owned site"
+        ],
+        [
+          "de-mp-bad-kreuznach-gemeinde-des-hl-lebensspendenden-kreuzes",
+          "<urlopen error [Errno 11001] getaddrinfo failed>"
+        ],
+        [
+          "de-mp-bad-lippspringe-gemeinde-zu-ehren-der-hl-gottesmutter-ikone-feodorovskaya",
+          "<urlopen error timed out>"
+        ],
+        [
+          "de-mp-berlin-christi-auferstehungs-kathedrale",
+          "HTTP Error 403: Forbidden"
+        ],
+        [
+          "de-mp-berlin-hll-konstantin-und-helena-kirche",
+          "The returned content does not identify an Orthodox church"
+        ],
+        [
+          "de-mp-berlin-gemeinde-in-spandau",
+          "Postal code not confirmed on the parish-owned site"
+        ],
+        [
+          "de-mp-bischofsheim-an-der-rhon-kirche-d-hl-nektarius-von-aigina-und-hl-prokopius-von-ustiug",
+          "Postal code not confirmed on the parish-owned site"
+        ],
+        [
+          "de-mp-bonn-maria-schutz-kirche",
+          "HTTP Error 403: Forbidden"
+        ],
+        [
+          "de-mp-brandenburg-gemeinde-der-ikone-von-gottesmutter-freude-aller-betrubten",
+          "Postal code not confirmed on the parish-owned site"
+        ],
+        [
+          "de-mp-bremen-gemeinde-der-hll-kaiserlichen-martyrer",
+          "Postal code not confirmed on the parish-owned site"
+        ],
+        [
+          "de-mp-dresden-kirche-d-ehrw-symeon-vom-wunderbaren-berge",
+          "Postal code not confirmed on the parish-owned site"
+        ],
+        [
+          "de-mp-freiburg-im-breisgau-hl-nikolaus-in-freiburg",
+          "Postal code not confirmed on the parish-owned site"
+        ],
+        [
+          "de-mp-gottingen-gemeinde-des-hl-erzengels-michael",
+          "Postal code not confirmed on the parish-owned site"
+        ],
+        [
+          "de-mp-hamburg-die-holzkirche-der-hl-myrontragerinnen",
+          "Postal code not confirmed on the parish-owned site"
+        ],
+        [
+          "de-mp-kaiserslautern-gottesmutter-von-vladimir-gemeinde",
+          "Postal code not confirmed on the parish-owned site"
+        ],
+        [
+          "de-mp-kassel-gemeinde-der-hll-neumartyrer-von-russland",
+          "Postal code not confirmed on the parish-owned site"
+        ],
+        [
+          "de-mp-kempten-hll-nikolaus-gemeinde",
+          "HTTP Error 406: Not Acceptable"
+        ],
+        [
+          "de-mp-krefeld-gemeinde-der-hl-grossmartyrerin-barbara-zu-krefeld",
+          "Postal code not confirmed on the parish-owned site"
+        ],
+        [
+          "de-mp-koln-hll-konstantin-und-helena-kirche",
+          "Postal code not confirmed on the parish-owned site"
+        ],
+        [
+          "de-mp-lahr-gemeinde-des-heiligen-geistes",
+          "Postal code not confirmed on the parish-owned site"
+        ],
+        [
+          "de-mp-neuss-gemeinde-zu-den-hll-erzengeln",
+          "Postal code not confirmed on the parish-owned site"
+        ],
+        [
+          "de-mp-passau-gemeinde-in-passau",
+          "Postal code not confirmed on the parish-owned site"
+        ],
+        [
+          "de-mp-saarbrucken-gemeinde-des-hl-panteleimon",
+          "Postal code not confirmed on the parish-owned site"
+        ],
+        [
+          "de-mp-schweinfurt-hl-johannes-der-taufer-gemeinde",
+          "HTTP Error 403: Forbidden"
+        ],
+        [
+          "de-mp-sulingen-maria-entschlafen-gemeinde",
+          "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.sulingen.cerkov.ru'. (_ssl.c:1032)>"
+        ],
+        [
+          "de-mp-trier-wittlich-gemeinde-der-hll-40-martyrer-von-sebaste",
+          "<urlopen error [Errno 11001] getaddrinfo failed>"
+        ],
+        [
+          "de-mp-wuppertal-gemeinde-d-hll-neumartyrerinnen-grossfurstin-elisabeth-und-nonne-warwara",
+          "<urlopen error [Errno 11001] getaddrinfo failed>"
+        ]
+      ],
+      "checked": "2026-12-16"
     }
   }
 }

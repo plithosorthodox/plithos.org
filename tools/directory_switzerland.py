@@ -706,6 +706,119 @@ ROWS['sr-switzerland'].extend([
     },
 ])
 
+ROWS['sr-switzerland'].extend([
+    {
+        'id': 'ch-sr-basel-niedergoesgen-worship-site',
+        'parent': 'ch-sr-basel-all-saints',
+        'kind': 'parish',
+        'rank': 'Worship Site',
+        'name': 'All Saints Serbian Orthodox Parish Worship Site in Niedergösgen',
+        'local': 'Богослужбено место парохије Свих Светих у Нидергерсгену',
+        'seat': 'Niedergösgen',
+        'locality': 'Niedergösgen',
+        'country': 'CH',
+        'checked': '2026-12-16',
+        'sources': ['https://spc-basel.ch/adrese-hramova/',
+         'https://spc-basel.ch/',
+         'https://spc-basel.ch/wp-content/uploads/2026/12/Raspored_Januar_Juni_2027.pdf'],
+        'address': ['Christkatholische Kirche St. Anton', 'Kreuzstrasse 44', '5013 Niedergösgen'],
+        'address_source': 'https://spc-basel.ch/adrese-hramova/',
+    },
+    {
+        'id': 'ch-sr-basel-olten-worship-site',
+        'parent': 'ch-sr-basel-all-saints',
+        'kind': 'parish',
+        'rank': 'Worship Site',
+        'name': 'All Saints Serbian Orthodox Parish Worship Site in Olten',
+        'local': 'Богослужбено место парохије Свих Светих у Олтену',
+        'seat': 'Olten',
+        'locality': 'Olten',
+        'country': 'CH',
+        'checked': '2026-12-16',
+        'sources': ['https://spc-basel.ch/adrese-hramova/',
+         'https://christkatholisch.ch/wp-content/uploads/christkatholische-kirche-der-schweiz-adressen-sekretariate-kirchen-2.pdf#page=3',
+         'https://spc-basel.ch/'],
+        'address': ['Stadtkirche St. Martin', 'Kirchgasse 2', '4600 Olten'],
+        'address_source': 'https://christkatholisch.ch/wp-content/uploads/christkatholische-kirche-der-schweiz-adressen-sekretariate-kirchen-2.pdf#page=3',
+    },
+    {
+        'id': 'ch-sr-basel-develier-dessus-worship-site',
+        'parent': 'ch-sr-basel-all-saints',
+        'kind': 'parish',
+        'rank': 'Worship Site',
+        'name': 'All Saints Serbian Orthodox Parish Worship Site in Develier-Dessus',
+        'local': 'Богослужбено место парохије Свих Светих у Девелије-Десију',
+        'seat': 'Develier-Dessus',
+        'locality': 'Develier-Dessus',
+        'country': 'CH',
+        'checked': '2026-12-16',
+        'sources': ['https://spc-basel.ch/adrese-hramova/',
+         'https://www.jurapastoral.ch/vallee-de-delemont-prevote/agenda/memoire-de-la-dedicace-de-la-chapelle-de-lunite-2/',
+         'https://spc-basel.ch/'],
+        'address': ["Chapelle des Douze Apôtres (Chapelle de l'Unité)", '2802 Develier-Dessus'],
+        'address_source': 'https://www.jurapastoral.ch/vallee-de-delemont-prevote/agenda/memoire-de-la-dedicace-de-la-chapelle-de-lunite-2/',
+    },
+    {
+        'id': 'ch-sr-lausanne-bethusy-worship-site',
+        'parent': 'ch-sr-lausanne-three-hierarchs',
+        'kind': 'parish',
+        'rank': 'Worship Site',
+        'name': 'Three Holy Hierarchs Serbian Orthodox Parish Worship Site in Lausanne',
+        'local': 'Богослужбено место парохије Света Три Јерарха у Лозани',
+        'seat': 'Lausanne',
+        'locality': 'Lausanne',
+        'country': 'CH',
+        'checked': '2026-12-16',
+        'sources': ['https://www.spco-lausanne.org/fr/lieux-de-culte/',
+         'https://www.spco-lausanne.org/fr/horaires-des-cultes/'],
+        'address': ['Chapelle Béthusy', 'Avenue Charles Secrétan 2', '1005 Lausanne'],
+        'address_source': 'https://www.spco-lausanne.org/fr/lieux-de-culte/',
+    },
+    {
+        'id': 'ch-sr-zurich-winterthur-rosenberg-worship-site',
+        'parent': 'ch-sr-zurich-dormition',
+        'kind': 'parish',
+        'rank': 'Worship Site',
+        'name': 'Dormition Serbian Orthodox Parish Worship Site in Winterthur',
+        'local': 'Богослужбено место Успенског храма у Винтертуру',
+        'seat': 'Winterthur',
+        'locality': 'Winterthur',
+        'country': 'CH',
+        'sources': ['https://pravoslavnacrkva.ch/vesti/obavestenje-o-predstojecim-bogosluzenjima-u-vinterturu/',
+         'https://pravoslavnacrkva.ch/crkveni-kalendar/?date=2026-12-20',
+         'https://pravoslavnacrkva.ch/vesti/'],
+        'checked': '2026-12-16',
+        'site': 'https://pravoslavnacrkva.ch/vesti/obavestenje-o-predstojecim-bogosluzenjima-u-vinterturu/',
+        'address_source': 'https://pravoslavnacrkva.ch/vesti/obavestenje-o-predstojecim-bogosluzenjima-u-vinterturu/',
+        'address': ['Reformierte Kirche Rosenberg', 'Bettenstrasse 3', '8400 Winterthur'],
+        'contact_sources': ['https://pravoslavnacrkva.ch/vesti/'],
+        'contact_checked': '2026-12-16',
+        'phones': ['+41 76 508 32 94'],
+    },
+])
+
+ROWS['ru-great-britain-and-western-europe-rocor'][0:0] = [
+    {
+        'id': 'ch-rocor-swiss-parishes-deanery',
+        'parent': 'ru-great-britain-and-western-europe-rocor',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Deanery of the Swiss Parishes',
+        'local': 'Благочиние швейцарских приходов',
+        'seat': 'Geneva',
+        'country': 'CH',
+        'sources': ['https://orthodox-europe.org/content/first-hierarch-visits-bern-parish/',
+         'https://orthodox-europe.org/content/geneva-160th-altar-feast/',
+         'https://eglise-russe.ch/fr/contacts/'],
+        'checked': '2026-12-16',
+        'contact_sources': ['https://orthodox-europe.org/content/first-hierarch-visits-bern-parish/',
+         'https://eglise-russe.ch/fr/contacts/'],
+        'contact_checked': '2026-12-16',
+        'phones': ['+41 76 223 02 49'],
+        'emails': ['emilian.pocinoc@gmail.com'],
+    },
+]
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_switzerland_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -729,10 +842,10 @@ EXPECTED = {
     "ge-western-europe": 4,
     "mk-europe": 3,
     "ro-western-europe": 18,
-    "ru-great-britain-and-western-europe-rocor": 11,
+    "ru-great-britain-and-western-europe-rocor": 12,
     "ru-korsun": 7,
     "russia": 1,
-    "sr-switzerland": 16,
+    "sr-switzerland": 21,
     "ukraine-uoc": 6,
 }
 
@@ -796,7 +909,7 @@ def build():
         raise ValueError("Switzerland parent counts changed: %r" % actual)
     row_ids = {item["id"] for source_rows in ROWS.values()
                for item in source_rows}
-    if set(ENGLISH_NAMES) != row_ids or len(ENGLISH_NAMES) != 83:
+    if set(ENGLISH_NAMES) != row_ids or len(ENGLISH_NAMES) != 89:
         raise ValueError("Switzerland English name coverage changed")
     return payloads
 

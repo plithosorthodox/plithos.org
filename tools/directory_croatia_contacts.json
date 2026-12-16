@@ -25,12 +25,13 @@
   },
   "hr-mk-pula-joachim-osogovo": {
     "address": [
-      "Sv. Franje Asiškog 6",
+      "Uspon Svetog Franje Asiškog 6",
       "52100 Pula, Croatia"
     ],
     "sources": [
       "https://mpco.hr/kontakt/",
-      "https://mpee.mk/category/juzno-evropsko-namesnistvo-2"
+      "https://mpee.mk/category/juzno-evropsko-namesnistvo-2",
+      "https://www.pula.hr/media/uploads/content/images/2025/11/19/web-17-procjena-ugrozenosti-od-pozara-i-plan-zastite.pdf#page=55"
     ],
     "checked": "2026-12-16",
     "phones": [
@@ -54,7 +55,17 @@
     "contact_sources": [
       "https://mpco.hr/kontakt/"
     ],
-    "contact_checked": "2026-12-16"
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Church of Saints Fabian and Sebastian, Ulica Marka Marulića 14",
+      "51000 Rijeka, Croatia"
+    ],
+    "sources": [
+      "https://mpee.mk/category/juzno-evropsko-namesnistvo-2",
+      "https://mpco.hr/kontakt/",
+      "https://www.rijeka.hr/gradska-uprava/nacionalne-manjine-vjerske-zajednice/vjerske-zajednice/"
+    ],
+    "checked": "2026-12-16"
   },
   "hr-mk-zagreb-zlata-maglenska": {
     "address": [
@@ -110,6 +121,478 @@
       "https://mitropolija-zagrebacka.org/kontakti/"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "hr-sr-da-benkovac": {
+    "parent": "hr-sr-da-archdeanery-sibenik-benkovac",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+      "https://www.eparhija-dalmatinska.hr/Parohija-Benkovac-c.htm"
+    ],
+    "phones": [
+      "+385 23 383 023",
+      "+385 98 973 9838"
+    ],
+    "emails": [
+      "cobenkovac@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm"
+    ]
+  },
+  "hr-sr-da-biocic": {
+    "parent": "hr-sr-da-archdeanery-sibenik-benkovac",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+      "https://www.eparhija-dalmatinska.hr/Parohija-Biocic-c.htm"
+    ],
+    "phones": [
+      "+385 92 247 7408"
+    ],
+    "emails": [
+      "spcobiocic@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm"
+    ]
+  },
+  "hr-sr-da-djevrske": {
+    "parent": "hr-sr-da-archdeanery-sibenik-benkovac",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+      "https://www.eparhija-dalmatinska.hr/Parohija-Djevrske-c.htm"
+    ],
+    "phones": [
+      "+385 95 884 5308"
+    ],
+    "emails": [
+      "spcodjevrske@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm"
+    ]
+  },
+  "hr-sr-da-dragovic-monastery": {
+    "parent": "sr-dalmatia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+      "https://www.eparhija-dalmatinska.hr/Manastiri-Dragovic-c.htm"
+    ],
+    "phones": [
+      "+385 95 880 6991"
+    ],
+    "emails": [
+      "man.dragovic@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm"
+    ]
+  },
+  "hr-sr-da-drnis": {
+    "parent": "hr-sr-da-archdeanery-sibenik-benkovac",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+      "https://www.eparhija-dalmatinska.hr/Parohija-Drnis-c.htm"
+    ],
+    "phones": [
+      "+385 91 520 9738"
+    ],
+    "emails": [
+      "spcodrnis@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm"
+    ]
+  },
+  "hr-sr-da-imotski": {
+    "parent": "hr-sr-da-archdeanery-knin-split",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+      "https://www.eparhija-dalmatinska.hr/Parohija-Imotski-c.htm"
+    ],
+    "phones": [
+      "+385 21 841 902",
+      "+385 95 833 3165"
+    ],
+    "emails": [
+      "coimotski@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm"
+    ]
+  },
+  "hr-sr-da-kistanje": {
+    "parent": "hr-sr-da-archdeanery-sibenik-benkovac",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+      "https://www.eparhija-dalmatinska.hr/Parohija-KistanjeI-c.html"
+    ],
+    "phones": [
+      "+385 95 847 5070"
+    ],
+    "emails": [
+      "cokistanje@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm"
+    ]
+  },
+  "hr-sr-da-knin-first": {
+    "parent": "hr-sr-da-archdeanery-knin-split",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+      "https://www.eparhija-dalmatinska.hr/Parohija-1Knin-c.htm"
+    ],
+    "phones": [
+      "+385 95 833 3167"
+    ],
+    "emails": [
+      "sv.georgije.knin@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm"
+    ]
+  },
+  "hr-sr-da-knin-second": {
+    "parent": "hr-sr-da-archdeanery-knin-split",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+      "https://www.eparhija-dalmatinska.hr/Parohija-2Knin-c.htm"
+    ],
+    "phones": [
+      "+385 95 568 0249"
+    ],
+    "emails": [
+      "crkvenaopstinaknin@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm"
+    ]
+  },
+  "hr-sr-da-knin-third": {
+    "parent": "hr-sr-da-archdeanery-knin-split",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+      "https://www.eparhija-dalmatinska.hr/Parohija-3Knin-c.htm"
+    ],
+    "phones": [
+      "+385 22 661 254",
+      "+385 91 891 0095"
+    ],
+    "emails": [
+      "crkvenaopstinaknin@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm"
+    ]
+  },
+  "hr-sr-da-krka-monastery": {
+    "parent": "sr-dalmatia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+      "https://www.eparhija-dalmatinska.hr/Manastiri-Krka-c.htm"
+    ],
+    "phones": [
+      "+385 99 867 8000",
+      "+385 22 763 230"
+    ],
+    "emails": [
+      "manastirkrka@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm"
+    ]
+  },
+  "hr-sr-da-krupa-monastery": {
+    "parent": "sr-dalmatia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+      "https://www.eparhija-dalmatinska.hr/Manastiri-Krupa-c.htm"
+    ],
+    "phones": [
+      "+385 23 646 055"
+    ],
+    "emails": [
+      "manastir.krupa@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm"
+    ],
+    "address": [
+      "Manastir Krupa",
+      "23450 Obrovac"
+    ]
+  },
+  "hr-sr-da-lazarica-monastery": {
+    "parent": "sr-dalmatia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+      "https://www.eparhija-dalmatinska.hr/Manastiri-Lazarica-c.htm"
+    ],
+    "phones": [
+      "+385 22 688 022",
+      "+385 98 198 4273"
+    ],
+    "emails": [
+      "lazarica.manastir@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm"
+    ]
+  },
+  "hr-sr-da-markovac": {
+    "parent": "hr-sr-da-archdeanery-knin-split",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+      "https://www.eparhija-dalmatinska.hr/Parohija-Markovac-c.htm"
+    ],
+    "phones": [
+      "+385 22 786 0207",
+      "+381 65 629 7347"
+    ],
+    "emails": [
+      "spcomarkovac@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm"
+    ]
+  },
+  "hr-sr-da-obrovac": {
+    "parent": "hr-sr-da-archdeanery-sibenik-benkovac",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+      "https://www.eparhija-dalmatinska.hr/Parohija-Obrovac-c.htm"
+    ],
+    "phones": [
+      "+385 91 901 4902"
+    ],
+    "emails": [
+      "coobrovac@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm"
+    ]
+  },
+  "hr-sr-da-padjene": {
+    "parent": "hr-sr-da-archdeanery-knin-split",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+      "https://www.eparhija-dalmatinska.hr/Parohija-Padjani-c.htm"
+    ],
+    "phones": [
+      "+381 64 131 4123"
+    ],
+    "emails": [
+      "spcopadjeni@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm"
+    ]
+  },
+  "hr-sr-da-ravni-kotari": {
+    "parent": "hr-sr-da-archdeanery-sibenik-benkovac",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+      "https://www.eparhija-dalmatinska.hr/Parohija-RavniKotari-c.htm"
+    ],
+    "phones": [
+      "+385 95 573 9145"
+    ],
+    "emails": [
+      "cosmilcic@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm"
+    ]
+  },
+  "hr-sr-da-saint-nedjelja-monastery": {
+    "parent": "sr-dalmatia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+      "https://www.eparhija-dalmatinska.hr/Manastiri-svNedjelja-c.htm"
+    ],
+    "phones": [
+      "+385 22 643 727",
+      "+385 95 865 7842"
+    ],
+    "emails": [
+      "sv.nedelja.ocestovo@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm"
+    ]
+  },
+  "hr-sr-da-sibenik-second": {
+    "parent": "hr-sr-da-archdeanery-sibenik-benkovac",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+      "https://www.eparhija-dalmatinska.hr/Parohija-Sibenik-c.htm"
+    ],
+    "phones": [
+      "+385 91 640 1904"
+    ],
+    "emails": [
+      "spcosibenik@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm"
+    ],
+    "address": [
+      "Mariborska 11",
+      "22000 Šibenik"
+    ]
+  },
+  "hr-sr-da-skradin": {
+    "parent": "hr-sr-da-archdeanery-sibenik-benkovac",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+      "https://www.eparhija-dalmatinska.hr/Parohija-Skradin-c.htm"
+    ],
+    "phones": [
+      "+385 97 604 6330"
+    ],
+    "emails": [
+      "coskradin@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm"
+    ]
+  },
+  "hr-sr-da-split-first": {
+    "parent": "hr-sr-da-archdeanery-knin-split",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+      "https://www.eparhija-dalmatinska.hr/Parohija-Split-c.htm"
+    ],
+    "phones": [
+      "+385 21 343 493",
+      "+385 98 138 9889",
+      "+385 95 508 9205"
+    ],
+    "emails": [
+      "crkvenaopstinasplit@gmail.com",
+      "milenkolosic@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+      "https://www.eparhija-dalmatinska.hr/Parohija-Split-c.htm"
+    ]
+  },
+  "hr-sr-da-split-second": {
+    "parent": "hr-sr-da-archdeanery-knin-split",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+      "https://www.eparhija-dalmatinska.hr/Parohija-Split-c.htm"
+    ],
+    "phones": [
+      "+385 21 343 493",
+      "+385 98 958 6518"
+    ],
+    "emails": [
+      "crkvenaopstinasplit@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm"
+    ]
+  },
+  "hr-sr-da-vrlika": {
+    "parent": "hr-sr-da-archdeanery-knin-split",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+      "https://www.eparhija-dalmatinska.hr/Parohija-Vrlika-c.htm"
+    ],
+    "phones": [
+      "+385 95 574 2548"
+    ],
+    "emails": [
+      "spcovrlika@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm"
+    ]
+  },
+  "hr-sr-da-zadar-first": {
+    "parent": "hr-sr-da-archdeanery-sibenik-benkovac",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+      "https://www.eparhija-dalmatinska.hr/Parohija-Zadar-c.htm"
+    ],
+    "phones": [
+      "+385 23 251 014",
+      "+385 97 643 3241"
+    ],
+    "emails": [
+      "crkvenaopstinazadar@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm"
+    ]
+  },
+  "hr-sr-da-zadar-second": {
+    "parent": "hr-sr-da-archdeanery-sibenik-benkovac",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm",
+      "https://www.eparhija-dalmatinska.hr/Parohija-Zadar-c.htm"
+    ],
+    "phones": [
+      "+385 23 251 014",
+      "+385 95 569 7828"
+    ],
+    "emails": [
+      "crkvenaopstinazadar@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhija-dalmatinska.hr/Adresar-c.htm"
+    ]
   },
   "hr-sr-gk-donji-lapac": {
     "parent": "hr-sr-gk-plaski-deanery",

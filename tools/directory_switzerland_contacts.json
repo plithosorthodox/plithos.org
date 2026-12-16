@@ -727,6 +727,147 @@
     ],
     "parent": "ro-switzerland-deanery"
   },
+  "ch-rocor-basel-nicholas": {
+    "sources": [
+      "https://www.russische-kirche-basel.com/",
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=8"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://www.russische-kirche-basel.com/",
+    "address": [
+      "Amerbachstrasse 72",
+      "4057 Basel"
+    ],
+    "address_source": "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=8",
+    "contact_sources": [
+      "https://www.russische-kirche-basel.com/",
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=8"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+41 76 229 67 55",
+      "+49 152 037 516 10"
+    ],
+    "emails": [
+      "pavel.golynsky@gmail.com"
+    ],
+    "parent": "ch-rocor-swiss-parishes-deanery"
+  },
+  "ch-rocor-bern-holy-trinity": {
+    "sources": [
+      "https://russischekirchebern.ch/",
+      "https://orthodox-europe.org/content/first-hierarch-visits-bern-parish/",
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=8"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://russischekirchebern.ch/",
+    "address": [
+      "Postgasse 62",
+      "3011 Bern"
+    ],
+    "address_source": "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=8",
+    "contact_sources": [
+      "https://russischekirchebern.ch/",
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=8"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+41 78 766 96 94"
+    ],
+    "emails": [
+      "svistun@hotmail.com"
+    ],
+    "parent": "ch-rocor-swiss-parishes-deanery"
+  },
+  "ch-rocor-frauenfeld-all-swiss-saints": {
+    "sources": [
+      "https://sites.google.com/view/orthodoxe-mission-ch",
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=9"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://sites.google.com/view/orthodoxe-mission-ch",
+    "address": [
+      "St.-Anna-Kapelle / Friedhof Oberkirche",
+      "Oberkirchstrasse 66",
+      "8500 Frauenfeld"
+    ],
+    "address_source": "https://sites.google.com/view/orthodoxe-mission-ch"
+  },
+  "ch-rocor-fribourg-nicholas": {
+    "sources": [
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=9",
+      "https://www.salesianum.ch/"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "Convict Salesianum",
+      "Avenue du Moléson 21",
+      "1700 Fribourg"
+    ],
+    "address_source": "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=9",
+    "contact_sources": [
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=9"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+41 78 766 96 94"
+    ],
+    "emails": [
+      "svistun@hotmail.com"
+    ],
+    "parent": "ch-rocor-swiss-parishes-deanery"
+  },
+  "ch-rocor-geneva-exaltation-cathedral": {
+    "sources": [
+      "https://eglise-russe.ch/fr/home-fr/",
+      "https://www.geneve.com/fr/attractions/detail/eglise-orthodoxe-russe",
+      "https://eglise-russe.ch/fr/contacts/"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://eglise-russe.ch/fr/home-fr/",
+    "address": [
+      "Rue Rodolphe-Toepffer 9",
+      "1206 Genève"
+    ],
+    "address_source": "https://www.geneve.com/fr/attractions/detail/eglise-orthodoxe-russe",
+    "contact_sources": [
+      "https://eglise-russe.ch/fr/contacts/",
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=8"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+41 22 346 47 09",
+      "+41 76 223 02 49"
+    ],
+    "emails": [
+      "emilian.pocinoc@gmail.com"
+    ],
+    "parent": "ch-rocor-swiss-parishes-deanery"
+  },
+  "ch-rocor-leysin-panteleimon": {
+    "sources": [
+      "https://eglise-russe.ch/fr/chalet-parroissial/",
+      "https://eglise-russe.ch/fr/camps/",
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=9"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://eglise-russe.ch/fr/chalet-parroissial/",
+    "address": [
+      "Chalet Riant-Val",
+      "Route du Vallon 14",
+      "1854 Leysin VD"
+    ],
+    "address_source": "https://eglise-russe.ch/fr/chalet-parroissial/",
+    "contact_sources": [
+      "https://eglise-russe.ch/fr/camps/",
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=9"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+41 76 223 02 49"
+    ],
+    "parent": "ch-rocor-swiss-parishes-deanery"
+  },
   "ch-rocor-lucerne-theodosius": {
     "site": "https://www.cerkov.ch/",
     "seat": "Lucerne",
@@ -751,6 +892,401 @@
     ],
     "emails": [
       "svistun@hotmail.com"
+    ],
+    "parent": "ch-rocor-swiss-parishes-deanery"
+  },
+  "ch-rocor-schaffhausen-all-swiss-saints": {
+    "sources": [
+      "https://sites.google.com/view/orthodoxe-mission-ch",
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=10"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://sites.google.com/view/orthodoxe-mission-ch",
+    "address": [
+      "St.-Anna-Kapelle",
+      "Baumgartenstrasse 12",
+      "8200 Schaffhausen"
+    ],
+    "address_source": "https://sites.google.com/view/orthodoxe-mission-ch"
+  },
+  "ch-rocor-st-gallen-all-swiss-saints": {
+    "sources": [
+      "https://sites.google.com/view/orthodoxe-mission-ch",
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=9"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://sites.google.com/view/orthodoxe-mission-ch",
+    "address": [
+      "St.-Barbara-Kapelle / Bildkapelle",
+      "Zürcherstrasse 436",
+      "9015 St. Gallen"
+    ],
+    "address_source": "https://sites.google.com/view/orthodoxe-mission-ch",
+    "contact_sources": [
+      "https://sites.google.com/view/orthodoxe-mission-ch",
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=9"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+41 78 471 17 09"
+    ],
+    "emails": [
+      "orthodoxemission@gmail.com",
+      "yuriitytov70@gmail.com"
+    ],
+    "parent": "ch-rocor-swiss-parishes-deanery"
+  },
+  "ch-rocor-vevey-saint-barbara": {
+    "sources": [
+      "https://orthodox-europe.org/content/annunciation-in-vevey-2026/",
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=8",
+      "https://orthodoxie.ch/p/vevey-eglise-sainte-barbara/"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "Rue des Communaux 12",
+      "1800 Vevey"
+    ],
+    "address_source": "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=8",
+    "contact_sources": [
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=8",
+      "https://orthodoxie.ch/p/vevey-eglise-sainte-barbara/",
+      "https://www.vevey.ch/vivre-vevey/religions"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+41 22 700 00 92",
+      "+41 79 250 19 05",
+      "+41 76 538 94 61"
+    ],
+    "emails": [
+      "vevey@orthodoxie.ch",
+      "protodiacremichel@orthodoxie.ch",
+      "avivsaliou@gmail.com"
+    ],
+    "parent": "ch-rocor-swiss-parishes-deanery"
+  },
+  "ch-rocor-zurich-protection": {
+    "sources": [
+      "https://www.pokrov.ch/",
+      "https://www.pokrov.ch/kontakt",
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=9"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://www.pokrov.ch/",
+    "address": [
+      "Haldenbachstrasse 2",
+      "8006 Zürich"
+    ],
+    "address_source": "https://www.pokrov.ch/kontakt",
+    "contact_sources": [
+      "https://www.pokrov.ch/kontakt",
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=9"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+41 71 923 53 15"
+    ],
+    "emails": [
+      "info@pokrov.ch",
+      "v.peter.sturm@gmx.ch"
+    ],
+    "parent": "ch-rocor-swiss-parishes-deanery"
+  },
+  "ch-sr-basel-all-saints": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://spc-basel.ch/adrese-hramova/",
+      "https://spc-basel.ch/kontakt/",
+      "https://spc-basel.ch/"
+    ],
+    "site": "https://spc-basel.ch/",
+    "address": [
+      "St. Alban Kirche",
+      "Mühlenberg 5",
+      "4052 Basel"
+    ],
+    "address_source": "https://spc-basel.ch/adrese-hramova/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://spc-basel.ch/kontakt/",
+      "https://spc-basel.ch/"
+    ],
+    "phones": [
+      "+41 61 272 08 68",
+      "+41 79 667 68 13"
+    ],
+    "emails": [
+      "m.nikolic@spc-basel.ch"
+    ]
+  },
+  "ch-sr-bellinzona-ticino": {
+    "sources": [
+      "https://spc.rs/eparhije-srpske-pravoslavne-crkve/#ep-eparhija-svajcarska",
+      "https://www.spc-ticino.ch/hramovi.html",
+      "https://www.clcct.ch/chi-siamo/delegati/"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://www.spc-ticino.ch/hramovi.html",
+    "address_source": "https://www.spc-ticino.ch/hramovi.html",
+    "address": [
+      "Chiesa di San Giovanni",
+      "Via S. Giovanni 7",
+      "6500 Bellinzona"
+    ]
+  },
+  "ch-sr-belp-cyril-methodius": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.spcobern.ch/",
+      "https://www.spcobern.ch/kopie-von-%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D0%B5%D0%B4-%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D1%9A%D0%B0",
+      "https://www.spcobern.ch/%D1%81%D0%B2%D0%B5%D1%88%D1%82%D0%B5%D0%BD%D0%B8%D0%BA"
+    ],
+    "site": "https://www.spcobern.ch/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.spcobern.ch/%D1%81%D0%B2%D0%B5%D1%88%D1%82%D0%B5%D0%BD%D0%B8%D0%BA",
+      "https://www.spcobern.ch/kopie-von-%D1%81%D0%B2%D0%B5%D1%88%D1%82%D0%B5%D0%BD%D0%B8%D0%BA"
+    ],
+    "phones": [
+      "+41 76 579 10 33"
+    ],
+    "emails": [
+      "stanko.markovic@spcobern.ch",
+      "spco.bern@gmx.ch"
+    ]
+  },
+  "ch-sr-chancy-andrew": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://fr.spczeneva.com/",
+      "https://fr.spczeneva.com/parohija"
+    ],
+    "site": "https://fr.spczeneva.com/",
+    "address": [
+      "Temple de Chancy",
+      "Route de Bellegarde 69",
+      "1284 Chancy"
+    ],
+    "address_source": "https://fr.spczeneva.com/parohija",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://fr.spczeneva.com/parohija"
+    ],
+    "phones": [
+      "+41 76 222 37 31"
+    ],
+    "emails": [
+      "parohijazeneva@gmail.com"
+    ]
+  },
+  "ch-sr-chippis-community": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.spco-lausanne.org/za-vernike/",
+      "https://www.spco-lausanne.org/fr/horaires-des-cultes/"
+    ],
+    "site": "https://www.spco-lausanne.org/za-vernike/",
+    "address": [
+      "Église de Chippis",
+      "Rue de Saint-Urbain 7",
+      "3965 Chippis"
+    ],
+    "address_source": "https://www.spco-lausanne.org/za-vernike/"
+  },
+  "ch-sr-lausanne-maire-gregory": {
+    "sources": [
+      "https://orthodoxie.ch/p/lausanne-paroisse-saint-maire/",
+      "https://orthodoxie.ch/wp-content/uploads/2026/06/lausanne_smg.pdf"
+    ],
+    "checked": "2026-12-16",
+    "address_source": "https://orthodoxie.ch/p/lausanne-paroisse-saint-maire/",
+    "address": [
+      "16 avenue Louis Vulliemin",
+      "1005 Lausanne"
+    ],
+    "contact_sources": [
+      "https://orthodoxie.ch/p/lausanne-paroisse-saint-maire/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+41 21 921 26 44",
+      "+41 76 349 46 23"
+    ],
+    "emails": [
+      "p-francois.mean@sunrise.ch"
+    ]
+  },
+  "ch-sr-lausanne-three-hierarchs": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.spco-lausanne.org/fr/lieux-de-culte/",
+      "https://www.spco-lausanne.org/fr/horaires-des-cultes/",
+      "https://www.spco-lausanne.org/kontakt/"
+    ],
+    "site": "https://www.spco-lausanne.org/",
+    "address": [
+      "Route de Berne 230",
+      "1066 Épalinges"
+    ],
+    "address_source": "https://www.spco-lausanne.org/fr/lieux-de-culte/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.spco-lausanne.org/kontakt/"
+    ],
+    "emails": [
+      "b-popovic@bluewin.ch"
+    ]
+  },
+  "ch-sr-lugano-ticino": {
+    "sources": [
+      "https://spc.rs/eparhije-srpske-pravoslavne-crkve/#ep-eparhija-svajcarska",
+      "https://www.spc-ticino.ch/hramovi.html",
+      "https://www.spc-ticino.ch/"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://www.spc-ticino.ch/",
+    "address_source": "https://www.spc-ticino.ch/hramovi.html",
+    "address": [
+      "Chiesa di San Rocco",
+      "Piazza S. Rocco",
+      "6900 Lugano"
+    ],
+    "contact_sources": [
+      "https://www.spc-ticino.ch/contatto.php"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+41 76 479 97 89"
+    ],
+    "emails": [
+      "info@spc-ticino.ch",
+      "info@spc-ti.ch"
+    ]
+  },
+  "ch-sr-perlen-nativity-theotokos": {
+    "sources": [
+      "https://spc.rs/eparhije-srpske-pravoslavne-crkve/#ep-eparhija-svajcarska",
+      "https://orthodoxie.ch/de/deutsch/verzeichnis/luzern-serbisch-orthodoxe-gemeinde/",
+      "https://spcoluzern.ch/"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://spcoluzern.ch/",
+    "address_source": "https://orthodoxie.ch/de/deutsch/verzeichnis/luzern-serbisch-orthodoxe-gemeinde/",
+    "address": [
+      "Kirche St. Joseph",
+      "Dorfstrasse 2",
+      "6035 Perlen"
+    ],
+    "contact_sources": [
+      "https://online.flipbuilder.com/szto/pvob/files/basic-html/page62.html",
+      "https://www.unilu.ch/fakultaeten/kultur-und-sozialwissenschaftliche-fakultaet/institute/religionswissenschaftliches-seminar/religionsvielfalt-im-kanton-luzern/religionsgemeinschaften-beschreibungen/christliche-gemeinschaften/serbisch-orthodoxe-kirche/",
+      "https://orthodoxie.ch/de/deutsch/verzeichnis/luzern-serbisch-orthodoxe-gemeinde/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+41 76 587 00 11"
+    ],
+    "emails": [
+      "otacdragan@spcoluzern.ch"
+    ]
+  },
+  "ch-sr-solothurn-cyril-methodius": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.spcobern.ch/%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B1%D0%B5%D0%BD%D0%B0-%D0%BC%D0%B5%D1%81%D1%82%D0%B0",
+      "https://www.spcobern.ch/kopie-von-%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D0%B5%D0%B4-%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D1%9A%D0%B0",
+      "https://christkatholisch.ch/wp-content/uploads/christkatholische-kirche-der-schweiz-adressen-sekretariate-kirchen-2.pdf#page=3"
+    ],
+    "site": "https://www.spcobern.ch/%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B1%D0%B5%D0%BD%D0%B0-%D0%BC%D0%B5%D1%81%D1%82%D0%B0",
+    "address": [
+      "Franziskanerkirche",
+      "Barfüssergasse 26",
+      "4500 Solothurn"
+    ],
+    "address_source": "https://christkatholisch.ch/wp-content/uploads/christkatholische-kirche-der-schweiz-adressen-sekretariate-kirchen-2.pdf#page=3"
+  },
+  "ch-sr-st-gallen-simon-monk": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://spc-sg.ch/",
+      "https://spc-sg.ch/%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D0%B8/",
+      "https://spc.rs/eparhije-srpske-pravoslavne-crkve/"
+    ],
+    "site": "https://spc-sg.ch/",
+    "address": [
+      "Langgasse 161",
+      "9008 St. Gallen"
+    ],
+    "address_source": "https://spc-sg.ch/%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D0%B8/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://spc-sg.ch/%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D0%B8/"
+    ],
+    "phones": [
+      "+41 79 546 10 83",
+      "+41 79 850 98 86",
+      "+41 71 222 04 92"
+    ],
+    "emails": [
+      "o.brane@spc-sg.ch",
+      "o.miladin@spc-sg.ch"
+    ]
+  },
+  "ch-sr-zurich-dormition": {
+    "sources": [
+      "https://spc.rs/eparhije-srpske-pravoslavne-crkve/#ep-eparhija-svajcarska",
+      "https://pravoslavnacrkva.ch/kontakt/",
+      "https://pravoslavnacrkva.ch/"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://pravoslavnacrkva.ch/",
+    "address_source": "https://pravoslavnacrkva.ch/kontakt/",
+    "address": [
+      "Glattstegweg 91",
+      "8051 Zürich"
+    ],
+    "contact_sources": [
+      "https://pravoslavnacrkva.ch/kontakt/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+41 78 410 11 28",
+      "+41 76 367 30 47",
+      "+41 76 508 32 94"
+    ]
+  },
+  "ch-sr-zurich-holy-trinity": {
+    "sources": [
+      "https://spc.rs/vavedenje-proslavljeno-u-cirihu-i-sankt-galenu/",
+      "https://www.spczh.ch/kontakt/",
+      "https://www.spczh.ch/"
+    ],
+    "checked": "2026-12-16",
+    "rank": "Cathedral",
+    "name": "Holy Trinity Serbian Orthodox Cathedral in Zurich",
+    "local": "Саборни храм Свете Тројице у Цириху",
+    "site": "https://www.spczh.ch/",
+    "address_source": "https://www.spczh.ch/kontakt/",
+    "address": [
+      "Elisabethenstrasse 20",
+      "8004 Zürich"
+    ],
+    "contact_sources": [
+      "https://www.spczh.ch/kontakt/",
+      "https://www.zh.ch/de/bildung/informationen-fuer-schulen/informationen-volksschule/schulinfo-schule-migration.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+41 44 383 76 50",
+      "+41 76 562 94 44",
+      "+41 76 489 97 89"
+    ],
+    "emails": [
+      "info@crkva.ch",
+      "info@sokg.ch",
+      "o.branimir@crkva.ch",
+      "o.djordje@crkva.ch"
     ]
   },
   "ch-uoc-bern-myrrhbearers": {

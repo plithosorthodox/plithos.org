@@ -11082,8 +11082,14 @@
     "site_of": "serbia",
     "sources": [
       "https://spc.rs/sr/news/3/11107.saopstenje-za-javnost-svetog-arhijerejskog-sabora-srpske-pravoslavne-crkve.html",
-      "https://spc.rs/en/news/news-release/12586.communique-of-the-holy-assembly-of-bishops-of-the-serbian-orthodox-church.html",
-      "https://spc.rs/eparhije-srpske-pravoslavne-crkve/#ep-eparhija-svajcarska"
+      "https://spc.rs/eparhije-srpske-pravoslavne-crkve/#ep-eparhija-svajcarska",
+      "https://orthodoxie.ch/home/dioceses/"
+    ],
+    "checked": "2026-12-16",
+    "address_source": "https://orthodoxie.ch/home/dioceses/",
+    "address": [
+      "Elisabethenstrasse 22",
+      "8004 Zürich"
     ]
   },
   "sr-timisoara": {
