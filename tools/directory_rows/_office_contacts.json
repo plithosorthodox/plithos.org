@@ -3437,10 +3437,24 @@
       "1995 წლის 5 აპრილს ბათუმ-შემოქმედის ეპარქიას გამოეყო შემოქმედის ეპარქია"
     ],
     "sources": [
-      "https://patriarchate.ge/",
-      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
-      "https://karibche.ge/eklesia/eparqiebi/810-shemoqmedis-eparqia.html"
-    ]
+      "https://patriarchate.ge/news/162",
+      "https://patriarchate.ge/eparchs/57",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm"
+    ],
+    "address": [
+      "ცხრა აპრილის ქ. #18",
+      "ქ. ოზურგეთი 3500"
+    ],
+    "address_source": "https://patriarchate.ge/news/162",
+    "phones": [
+      "+995 599 15 77 67",
+      "+995 591 00 17 17"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://patriarchate.ge/news/162"
+    ],
+    "checked": "2026-12-16"
   },
   "ge-skhalta": {
     "founded": [

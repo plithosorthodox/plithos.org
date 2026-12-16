@@ -24,9 +24,9 @@
       "total": 11
     },
     "ro-spain": {
-      "ES": 160,
+      "ES": 161,
       "PT": 18,
-      "total": 178
+      "total": 179
     },
     "ru-archdiocese-western-europe": {
       "ES": 2,
@@ -53,9 +53,9 @@
       "PT": 1,
       "total": 3
     },
-    "ES": 259,
+    "ES": 260,
     "PT": 69,
-    "total": 329,
+    "total": 330,
     "GI": 1
   },
   "candidates": [
@@ -1185,6 +1185,116 @@
           "es-ro-vinaros",
           "es-ro-villa-real",
           "es-ro-oropesa-paisie-cleopa"
+        ]
+      }
+    },
+    "es-ro-catalunya-i-contacts-combined": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "findings": [
+        {
+          "id": "es-ro-deanery-catalunya-i",
+          "finding": "November 2026 diocesan clergy gathering and annual deanery reports verify the office and 11 member communities. The named dean publishes the role contact. No separate office location was confirmed.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4122-intrunirea-preotilor-din-protopopiatul-cataluna-i",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3443-concert-de-colinde-in-protopopiatul-catalunya-i",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/3805-concert-de-colinde-in-protopopiatul-catalunya-i"
+          ]
+        },
+        {
+          "id": "es-ro-arbucies",
+          "finding": "Arbúcies is the parish name; the worship address and chapel in Manlleu are confirmed in both the Orthodox monastic publication and the Catholic Diocese of Vic. Diocese uses Manlleu and Arbúcies for the same parish in successive years.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.bisbatvic.org/ca/noticia/visita-palau-de-la-comunitat-ortodoxa",
+            "https://www.putna.ro/resurse/admin/carti/Stefan-cel-Mare-in-icoana-si-altar.pdf#page=161",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3443-concert-de-colinde-in-protopopiatul-catalunya-i",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/3805-concert-de-colinde-in-protopopiatul-catalunya-i"
+          ]
+        },
+        {
+          "id": "es-ro-barcelona",
+          "finding": "Use the direct parish contact street and postcode. The Romanian bishop confirms consecration at number 25 in 2025. The diocesan roster gives 25-29 and postcode 08040.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.bisericabarcelona.es/CAT/07contact.html",
+            "https://episcopiahusilor.ro/ps-ignatie-participat-sobor-de-ierarhi-la-sfintirea-complexului-parohiei-ortodoxe-romane-din"
+          ]
+        },
+        {
+          "id": "es-ro-castelldefels",
+          "finding": "Viladecans San Juan Bautista hosted the December 2026 festival. Regular parish worship is listed at Santa Eulàlia in Castelldefels.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4122-intrunirea-preotilor-din-protopopiatul-cataluna-i",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4151-festival-de-colinde-castelldefels"
+          ]
+        },
+        {
+          "id": "es-ro-figueres",
+          "finding": "Catholic Sant Pere in Figueres hosted the 2024 deanery festival. Ordinary worship is at the listed Pont de Molins site.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3443-concert-de-colinde-in-protopopiatul-catalunya-i"
+          ]
+        },
+        {
+          "id": "es-ro-girona",
+          "finding": "Diocesan domain did not resolve. Older Salt and city-center Girona rooms are historical. Current diocesan directory gives Sarrià de Ter. Serbian Girona is a different community.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/3805-concert-de-colinde-in-protopopiatul-catalunya-i",
+            "https://educatie-catehetica.ro/activitati/scoala-parohiala/girona/cateheza-parohie-girona-spania.html"
+          ]
+        },
+        {
+          "id": "es-ro-lloret-de-mar",
+          "finding": "One community referenced as Blanes in 2024 and Lloret de Mar in 2025. The recurring place is in Blanes under the diocesan Lloret heading.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3443-concert-de-colinde-in-protopopiatul-catalunya-i",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/3805-concert-de-colinde-in-protopopiatul-catalunya-i"
+          ]
+        },
+        {
+          "id": "es-ro-palma-de-mallorca",
+          "finding": "Diocesan contact matches the legacy parish Wix page but its visitor location is outdated. Current diocesan Camí Salard worship confirmed in the directory and recent diocesan reporting. Government registered legal address is a different place. Listed own .com domain failed verification.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/318-octombrie-2026/4088-moment-aniversar-in-parohia-palma-de-mallorca",
+            "https://bisericamallorca.wixsite.com/biserica-ortodoxa/visit_us",
+            "https://maper.mjusticia.gob.es/Maper/DetalleEntidadReligiosa.action?numeroInscripcion=015273"
+          ]
+        },
+        {
+          "id": "es-ro-sabadell",
+          "finding": "La Purísima provided temporary space for the December 2025 concert. Retain regular diocesan worship address on Carrer del Bruc.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/3805-concert-de-colinde-in-protopopiatul-catalunya-i"
+          ]
+        }
+      ],
+      "verified_deanery": {
+        "id": "es-ro-deanery-catalunya-i",
+        "sources": [
+          "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+          "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4122-intrunirea-preotilor-din-protopopiatul-cataluna-i",
+          "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3443-concert-de-colinde-in-protopopiatul-catalunya-i"
+        ],
+        "direct_children": [
+          "es-ro-arbucies",
+          "es-ro-barcelona",
+          "es-ro-castelldefels",
+          "es-ro-figueres",
+          "es-ro-girona",
+          "es-ro-ibiza",
+          "es-ro-lloret-de-mar",
+          "es-ro-manresa",
+          "es-ro-palma-de-mallorca",
+          "es-ro-sabadell",
+          "es-ro-vielha"
         ]
       }
     }

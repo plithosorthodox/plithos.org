@@ -9130,6 +9130,13 @@ for _id, _update in CONTACT_REVIEW.items():
 for _parent in ("sr-bihac-petrovac", "sr-banja-luka"):
     ROWS[_parent].sort(key=lambda row: "parent" in CONTACT_REVIEW.get(row["id"], {}))
 
+# The present parish roster explicitly places Jelanjska under the Resurrection parish.
+# Keep the filial site after its newly recorded parent in the published hierarchy.
+_jelanjska = _contact_rows["ba-sr-zt-parish-202-site-filijalni-hram-jelanjska"]
+_zvornik_rows = ROWS["sr-zvornik-tuzla"]
+_zvornik_rows.remove(_jelanjska)
+_zvornik_rows.insert(_zvornik_rows.index(_contact_rows[_jelanjska["parent"]]) + 1, _jelanjska)
+
 
 ENGLISH_NAMES = {
     item["id"]: item["name"]

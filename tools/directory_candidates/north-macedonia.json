@@ -8,7 +8,7 @@
   "published_summary": {
     "macedonia": 109,
     "mk-bregalnica": 38,
-    "mk-debar-kicevo": 64,
+    "mk-debar-kicevo": 86,
     "mk-kumanovo-osogovo": 30,
     "mk-povardarie": 154,
     "mk-prespa-pelagonia": 13,
@@ -811,6 +811,38 @@
         "Preserve eparchial parent for the four current rural parishes whose deanery is not named in a source.",
         "Numeric Ohrid parishes 2 through 7 and 9 require a current cross-match of numbered institutions to shared churches.",
         "The older roster gives personal contact numbers beside clergy residences. Use current named parish role contacts and omit those older details."
+      ]
+    },
+    "mk-dke-debrca-rural": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "scope": "Distinct Debrca and lake-area worship sites checked against eparchial and municipal sources",
+      "held": [
+        {
+          "site": "Trebenishta parish office",
+          "source": "https://arhiva.debrca.gov.mk/archives/1979",
+          "reason": "Municipal profile documents incorporation of the former parish. Publish its churches under the deanery while current lower administration is verified."
+        },
+        {
+          "site": "Leshani Saints Peter and Athanasius",
+          "source": "https://arhiva.debrca.gov.mk/archives/1848",
+          "reason": "The village profile labels both unconsecrated; later municipal works do not establish consecration."
+        },
+        {
+          "site": "Velmej Saint Nicholas Talalej",
+          "source": "https://arhiva.debrca.gov.mk/archives/8234",
+          "reason": "Local works were for construction, with no verified consecration or worship."
+        },
+        {
+          "site": "Zlesti Theotokos ruins",
+          "source": "https://arhiva.debrca.gov.mk/archives/1815",
+          "reason": "Municipal profile distinguishes the active monastery church from archaeological remains."
+        },
+        {
+          "site": "Former Peshtani village chapel of Saint George",
+          "source": "https://arhiva.dke.org.mk/index.php/namesnistva",
+          "reason": "Eparchial archive confirms consecration but current exact visitor location not independently corroborated in this review."
+        }
       ]
     }
   }

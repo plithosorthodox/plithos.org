@@ -3114,6 +3114,24 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-165-site-filijalni-hram-konopljista": {
+    "name": "Beheading of Saint John the Baptist Church in Konopljišta",
+    "local": "Храм Усјековања главе Светог Јована Крститеља у Конопљиштима",
+    "seat": "Konopljišta, Boljanić, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/boljanicka/filijalni-hram-konopljista"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-165-site-hram-silaska-svetog-duha-na-apostole-u-boljanicu": {
+    "name": "Pentecost Church in Boljanić",
+    "local": "Храм Силаска Светог Духа на апостоле у Бољанићу",
+    "seat": "Boljanić, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/boljanicka"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-167": {
     "parent": "ba-sr-zt-doboj-deanery",
     "name": "Bočinja Parish",
@@ -3139,6 +3157,17 @@
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/bocinjska"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-167-site-filijalni-hram-dolac": {
+    "name": "Saint Basil of Ostrog Church in Dolac",
+    "local": "Храм Светог Василија Острошког у Доцу",
+    "seat": "Dolac, Zavidovići",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/bocinjska/filijalni-hram-dolac",
+      "https://lat.rtrs.tv/vijesti/vijest.php?id=168594",
+      "https://mapcarta.com/W991712583"
+    ],
+    "checked": "2026-12-16"
   },
   "ba-sr-zt-parish-167-site-hram-prepodobne-mati-paraskeve-svete-petke-u-bocinji": {
     "name": "Saint Paraskeva Church in Gornja Bočinja",
@@ -3169,6 +3198,15 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-169-site-hram-svetih-apostola-petra-i-pavla-u-velikobukovickim-luzanima": {
+    "name": "Saints Peter and Paul Church in Velikobukovički Lužani",
+    "local": "Храм Светих апостола Петра и Павла у Великобуковичким Лужанима",
+    "seat": "Velikobukovički Lužani, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/velikobukovicka-prva"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-170": {
     "parent": "ba-sr-zt-doboj-deanery",
     "name": "Velika Bukovica Second Parish",
@@ -3191,6 +3229,33 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-170-site-filijalni-hram-grabovica": {
+    "name": "Ascension of the Lord Church in Grabovica",
+    "local": "Храм Вазнесења Господњег у селу Грабовица",
+    "seat": "Grabovica, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/velikobukovicka-druga/filijalni-hram-grabovica"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-170-site-filijalni-hram-rudanka": {
+    "name": "Saint Basil of Ostrog Church in Rudanka",
+    "local": "Храм Светог Василија Острошког у Руданци",
+    "seat": "Rudanka, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/velikobukovicka-druga/filijalni-hram-rudanka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-170-site-hram-svetog-proroka-ilije-u-velikoj-bukovici": {
+    "name": "Prophet Elijah Church in Velika Bukovica",
+    "local": "Храм Светог пророка Илије у Великој Буковици",
+    "seat": "Velika Bukovica, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/velikobukovicka-druga"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-172": {
     "parent": "ba-sr-zt-doboj-deanery",
     "name": "Gračanica Parish",
@@ -3210,6 +3275,33 @@
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/gracanicka"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-172-site-filijalni-hram-ozrensko-suvo-polje": {
+    "name": "Exaltation of the Holy Cross Church in Ozrensko Suvo Polje",
+    "local": "Храм Воздвижења Часног крста Господњег у Озренском Сувом Пољу",
+    "seat": "Ozrensko Suvo Polje, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/gracanicka/filijalni-hram-ozrensko-suvo-polje"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-172-site-filijalni-hram-tekucica": {
+    "name": "Saint Paraskeva Church in Tekućica",
+    "local": "Храм Преподобне мати Параскеве - Свете Петке у Текућици",
+    "seat": "Tekućica, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/gracanicka/filijalni-hram-tekucica"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-172-site-hram-vaznesenja-gospodnjeg-u-gracanici": {
+    "name": "Ascension of the Lord Church in Gračanica",
+    "local": "Храм Вазнесења Господњег у Грачаници",
+    "seat": "Gračanica",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/gracanicka"
+    ],
+    "checked": "2026-12-16"
   },
   "ba-sr-zt-parish-174": {
     "parent": "ba-sr-zt-doboj-deanery",
@@ -3399,6 +3491,26 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-182-site-filijalni-hram-sjenina-rijeka": {
+    "name": "Saint Gregory the Wonderworker Church in Sjenina Rijeka",
+    "local": "Храм Светог Григорија чудотворца Неокесаријског у Сјениној Ријеци",
+    "seat": "Sjenina Rijeka, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/donjopaleznicka/filijalni-hram-sjenina-rijeka",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/kozuska/filijalni-hram-sjenina-rijeka-1",
+      "https://www.eparhijazt.com/sr/news/vijesti-iz-eparhije/bogosluzenja/3052.osvecenje-hrama-svetog-grigorija-cudotvorca-u-sjeninoj-rijeci.html"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-182-site-hram-svetog-proroka-ilije-u-donjoj-paleznici": {
+    "name": "Prophet Elijah Church in Donja Paležnica",
+    "local": "Храм Светог пророка Илије у Доњој Палежници",
+    "seat": "Donja Paležnica, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/donjopaleznicka"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-186": {
     "parent": "ba-sr-zt-doboj-deanery",
     "name": "Kladari Parish",
@@ -3424,6 +3536,44 @@
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/kladarska"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-186-site-filijalni-hram-mali-prnjavor": {
+    "name": "Saint Mark Church in Prnjavor Mali",
+    "local": "Храм Светог апостола и јеванђелиста Марка у Малом Прњавору",
+    "seat": "Prnjavor Mali, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/kladarska/filijalni-hram-mali-prnjavor"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-186-site-filijalni-hram-torine": {
+    "name": "Translation of the Relics of Saint Nicholas Church in Torine",
+    "local": "Храм Преноса моштију Светог Николаја Мирликијског у Торинама",
+    "seat": "Torine, Prnjavor Veliki, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/kladarska/filijalni-hram-torine",
+      "https://doboj.gov.ba/wp-content/uploads/2019/03/Slu%C5%BEbeni-glasnik-2-18.pdf#page=143"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-186-site-filijalni-hram-zarjeca": {
+    "name": "Saint Marina Church in Zarječa",
+    "local": "Храм Свете великомученице Марине - Огњене Марије у Зарјечи",
+    "seat": "Zarječa, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/kladarska/filijalni-hram-zarjeca"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-186-site-hram-rodjenja-presvete-bogorodice-u-kladarima": {
+    "name": "Nativity of the Theotokos Church in Kladari",
+    "local": "Храм Рођења Пресвете Богородице у Кладарима",
+    "seat": "Kladari, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/kladarska",
+      "https://www.eparhijazt.com/sr/news/vijesti-iz-eparhije/bogosluzenja/1926.sveta-arhijerejska-liturgija-i-rukopolozenje-u-kladarima.html"
+    ],
+    "checked": "2026-12-16"
   },
   "ba-sr-zt-parish-188": {
     "parent": "ba-sr-zt-doboj-deanery",
@@ -3451,6 +3601,33 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-188-site-filijalni-hram-gornja-paleznica": {
+    "name": "Saint Sisoes Church in Gornja Paležnica",
+    "local": "Храм Преподобног Сисоја Великог у Горњој Палежници",
+    "seat": "Gornja Paležnica, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/kozuska/filijalni-hram-gornja-paleznica"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-188-site-filijalni-hram-skipovac": {
+    "name": "Protection of the Theotokos Church in Skipovac",
+    "local": "Храм Покрова Пресвете Богородице у Скиповцу",
+    "seat": "Skipovac, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/kozuska/filijalni-hram-skipovac"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-188-site-hram-svetog-proroka-ilije-u-kozuhama": {
+    "name": "Prophet Elijah Church in Kožuhe",
+    "local": "Храм Светог пророка Илије у Кожухама",
+    "seat": "Kožuhe, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/kozuska"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-190": {
     "parent": "ba-sr-zt-doboj-deanery",
     "name": "Lipac and Pridjel Parish",
@@ -3477,6 +3654,24 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-190-site-filijalni-hram-pridjel": {
+    "name": "Translation of the Relics of Saint Sava Church in Pridjel",
+    "local": "Храм Преноса моштију Светога Саве у Придјелу",
+    "seat": "Pridjel, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/lipacko-pridjelska/filijalni-hram-pridjel"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-190-site-hram-svete-velikomucenice-nedelje-u-lipcu": {
+    "name": "Saint Kyriaki Church in Lipac",
+    "local": "Храм Свете великомученице Недеље у Липцу",
+    "seat": "Lipac, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/lipacko-pridjelska"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-192": {
     "parent": "ba-sr-zt-doboj-deanery",
     "name": "Maglaj Parish",
@@ -3500,6 +3695,42 @@
     ],
     "contact_sources": [
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/maglajska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-192-site-filijalni-hram-rjecica": {
+    "name": "Pentecost Church in Rječica",
+    "local": "Храм Силаска Светог Духа на апостоле - Рјечица",
+    "seat": "Rječica, Ozren",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/maglajska/filijalni-hram-rjecica"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-192-site-hram-svetog-proroka-ilije-u-maglaju": {
+    "name": "Prophet Elijah Church in Maglaj",
+    "local": "Храм Светог пророка Илије у Маглају",
+    "seat": "Maglaj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/maglajska",
+      "https://www.maglaj.ba/ba/maglaj.php?id=8",
+      "https://kons.gov.ba/publication/read/nacionalni-spomenici-lista?lang=sr"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "Bosanska ulica bb",
+      "74250 Maglaj",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 32 609 500"
+    ],
+    "emails": [
+      "spcmaglaj@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/maglajska",
+      "https://www.maglaj.ba/ba/maglaj.php?id=8"
     ],
     "contact_checked": "2026-12-16"
   },
@@ -3529,6 +3760,24 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-193-site-filijalni-hram-gornji-osjecani": {
+    "name": "Saint Basil of Ostrog Church in Gornji Osječani",
+    "local": "Храм Светог Василија Острошког у Горњим Осјечанима",
+    "seat": "Gornji Osječani, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/osjecanska/filijalni-hram-gornji-osjecani"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-193-site-hram-vavedenja-presvete-bogorodice-u-donjim-osjecanima": {
+    "name": "Entrance of the Theotokos Church in Donji Osječani",
+    "local": "Храм Ваведења Пресвете Богородице у Доњим Осјечанима",
+    "seat": "Donji Osječani, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/osjecanska"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-196": {
     "parent": "ba-sr-zt-doboj-deanery",
     "name": "Poljice and Kostajnica Parish",
@@ -3553,6 +3802,25 @@
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/poljicko-kostajnicka"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-196-site-filijalni-hram-gornja-kostajnica": {
+    "name": "Saint Paraskeva Church in Gornja Kostajnica",
+    "local": "Храм Преподобне мати Параскеве - Свете Петке у Горњој Костајници",
+    "seat": "Gornja Kostajnica, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/poljicko-kostajnicka/filijalni-hram-gornja-kostajnica",
+      "https://mapcarta.com/W207012553"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-196-site-hram-prepodobnog-sisoja-velikog-u-gavricima": {
+    "name": "Saint Sisoes Church in Gavrići",
+    "local": "Храм Преподобног Сисоја Великог у Гаврићима",
+    "seat": "Gavrići, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/poljicko-kostajnicka"
+    ],
+    "checked": "2026-12-16"
   },
   "ba-sr-zt-parish-198": {
     "parent": "ba-sr-zt-doboj-deanery",
@@ -3580,6 +3848,26 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-198-site-filijalni-hram-gornji-rakovac": {
+    "name": "Nativity of the Theotokos Church in Gornji Rakovac",
+    "local": "Храм Рођења Пресвете Богородице у Горњем Раковцу",
+    "seat": "Gornji Rakovac, Maglaj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/rakovacka/filijalni-hram-gornji-rakovac",
+      "https://eparhijazt.com/sr/news/vijesti-iz-eparhije/4145.slava-hrama-u-gornjem-rakovcu.html",
+      "https://www.glassrpske.com/cir/novosti/drustvo/novoizgradjena-pravoslavna-crkva-u-selu-nadomak-maglaja-okupila-nekadasnje-mjestane/293775"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-198-site-hram-silaska-svetog-duha-na-apostole-u-donjem-rakovcu": {
+    "name": "Pentecost Church in Donji Rakovac",
+    "local": "Храм Силаска Светог Духа на апостоле у Доњем Раковцу",
+    "seat": "Donji Rakovac, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/rakovacka"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-200": {
     "parent": "ba-sr-zt-doboj-deanery",
     "name": "Srpska Grapska Parish",
@@ -3600,6 +3888,24 @@
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/srpsko-grapska"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-200-site-filijalni-hram-donja-kostajnica": {
+    "name": "Saint Procopius Church in Donja Kostajnica",
+    "local": "Храм Светог великомученика Прокопија у Доњој Костајници",
+    "seat": "Donja Kostajnica, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/srpsko-grapska/filijalni-hram-donja-kostajnica"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-200-site-hram-vaznesenja-gospodnjeg-u-srpskoj-grapskoj": {
+    "name": "Ascension of the Lord Church in Srpska Grapska",
+    "local": "Храм Вазнесења Господњег у Српској Грапској",
+    "seat": "Donja Grapska, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/srpsko-grapska"
+    ],
+    "checked": "2026-12-16"
   },
   "ba-sr-zt-parish-202": {
     "parent": "ba-sr-zt-doboj-deanery",
@@ -3623,6 +3929,35 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-202-site-filijalni-hram-jelanjska": {
+    "name": "Nativity of the Theotokos Church in Jelanjska",
+    "local": "Храм Рођења Пресвете Богородице у Јелањској",
+    "seat": "Jelanjska, Stanari",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/stanari-hram-vaskrsenja-hristovog-2-parohija/filijalni-hram-jelanska",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/stanari-hram-vaskrsenja-hristovog-2-parohija"
+    ],
+    "checked": "2026-12-16",
+    "parent": "ba-sr-zt-parish-4634"
+  },
+  "ba-sr-zt-parish-202-site-filijalni-hram-ostruznja-donja": {
+    "name": "Beheading of Saint John the Baptist Church in Donja Ostružnja",
+    "local": "Храм Усјековања главе Светог Јована Крститеља у Остружњи Доњој",
+    "seat": "Donja Ostružnja, Stanari",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/stanari-hram-prepodobne-paraskeve-1-parohija/filijalni-hram-ostruznja-donja"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-202-site-hram-prepodobne-mati-paraskeve-svete-petke-u-stanarima": {
+    "name": "Saint Paraskeva Church in Stanari",
+    "local": "Храм Преподобне мати Параскеве - Свете Петке у Станарима",
+    "seat": "Stanari",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/stanari-hram-prepodobne-paraskeve-1-parohija"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-204": {
     "parent": "ba-sr-zt-doboj-deanery",
     "name": "Stanovi Parish",
@@ -3644,6 +3979,33 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-204-site-filijalni-hram-ljeskove-vode": {
+    "name": "Saint Sisoes Church in Ljeskove Vode",
+    "local": "Храм Преподобног Сисоја Великог у селу Љескове Воде",
+    "seat": "Ljeskove Vode, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/stanovska/filijalni-hram-ljeskove-vode"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-204-site-filijalni-hram-tisovac": {
+    "name": "Saint Paraskeva of Rome Church in Tisovac",
+    "local": "Храм Преподобномученице Параскеве (Трнове Петке) у селу Тисовац",
+    "seat": "Tisovac, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/stanovska/filijalni-hram-tisovac"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-204-site-hram-rodjenja-svetog-jovana-krstitelja-u-stanovima": {
+    "name": "Nativity of Saint John the Baptist Church in Stanovi",
+    "local": "Храм Рођења Светог Јована Крститеља у Становима",
+    "seat": "Stanovi, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/stanovska"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-206": {
     "parent": "ba-sr-zt-doboj-deanery",
     "name": "Striježevica Parish",
@@ -3661,6 +4023,42 @@
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/strijezevicka"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-206-site-filijalni-hram-donja-paklenica": {
+    "name": "Protection of the Theotokos Church in Donja Paklenica",
+    "local": "Храм Покрова Пресвете Богородице у Доњој Пакленици",
+    "seat": "Donja Paklenica, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/strijezevicka/filijalni-hram-donja-paklenica"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-206-site-filijalni-hram-gornja-paklenica": {
+    "name": "Saint Paraskeva Church in Gornja Paklenica",
+    "local": "Храм Преподобне мати Параскеве - Свете Петке у Горњој Пакленици",
+    "seat": "Gornja Paklenica, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/strijezevicka/filijalni-hram-gornja-paklenica"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-206-site-filijalni-hram-osojnica": {
+    "name": "Saint Sisoes Church in Osojnica",
+    "local": "Храм Преподобног Сисоја Великог у Осојници",
+    "seat": "Osojnica, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/strijezevicka/filijalni-hram-osojnica"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-206-site-hram-rodjenja-presvete-bogorodice-u-strijezevici": {
+    "name": "Nativity of the Theotokos Church in Striježevica",
+    "local": "Храм Рођења Пресвете Богородице у Стријежевици",
+    "seat": "Spasovište, Striježevica, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/strijezevicka"
+    ],
+    "checked": "2026-12-16"
   },
   "ba-sr-zt-parish-208": {
     "parent": "ba-sr-zt-doboj-deanery",
@@ -3760,6 +4158,15 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-4634-site-hram-vaskrsenja-hristovog-u-stanarima": {
+    "name": "Resurrection of Christ Church in Stanari",
+    "local": "Храм Васкрсења Христовог у Станарима",
+    "seat": "Stanari",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/stanari-hram-vaskrsenja-hristovog-2-parohija"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-4636": {
     "parent": "ba-sr-zt-doboj-deanery",
     "name": "Doboj Third Parish of Saints Peter and Paul",
@@ -3804,6 +4211,15 @@
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/doboj-spomen-hram-rodjenja-presvete-bogorodice-4-parohija"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-4675-site-filijalni-hram-plocnik": {
+    "name": "Ascension of the Lord Church in Pločnik",
+    "local": "Храм Вазнесења Господњег у Плочнику",
+    "seat": "Pločnik, Doboj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/doboj-spomen-hram-rodjenja-presvete-bogorodice-4-parohija/filijalni-hram-plocnik"
+    ],
+    "checked": "2026-12-16"
   },
   "ba-sr-zt-parish-4854": {
     "parent": "ba-sr-zt-doboj-deanery",

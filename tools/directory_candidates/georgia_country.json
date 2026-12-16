@@ -7,12 +7,13 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 264,
+    "total": 279,
     "contacts": 0,
     "ge-zugdidi": 50,
     "ge-poti": 13,
     "ge-nikortsminda": 6,
-    "ge-khoni": 8
+    "ge-khoni": 8,
+    "ge-shemokmedi": 15
   },
   "candidates": [
     {
@@ -335,6 +336,58 @@
         {
           "place": "Khoni city and villages",
           "evidence": "The old Patriarchate list presents duplicate or possible distinct Saint George sites in Gordi and Jikhaishi variants. Resolve exact village and active status before adding. Keep the old 2005 public phone distinct from the current Patriarchate profile."
+        }
+      ]
+    },
+    "ge-shemokmedi": {
+      "v": 1,
+      "parent": "ge-shemokmedi",
+      "checked": "2026-12-16",
+      "packets": [
+        "ge-shemokmedi-first-ready.json"
+      ],
+      "authorities": [
+        "https://guria.gov.ge/geo/static/260",
+        "https://www.mematiane.ge/church.php?id=1985",
+        "https://patriarchate.ge/news/162",
+        "https://patriarchate.ge/eparchs/57"
+      ],
+      "scope": "Guria's three municipalities, Ozurgeti, Lanchkhuti and Chokhatauri. First fifteen named venues from the Patriarchate, diocesan activity, municipal records or matching operating community listings. The current Patriarchate's Shemokmedi directories list no parish inventory values. Regional state material combines historical and operational records with a substantial 2018 survey. Where possible match recent evidence and current active status explicitly.",
+      "contacts": "The patriarchal profile gives Ozurgeti Cathedral, postal street and the institutional telephone block before a separate biography. Assign phones to the eparchy row only. No calls made and no site-specific email identified.",
+      "notes": [
+        {
+          "venue": "ge-shemokmedi-ozurgeti-dormition-cathedral",
+          "evidence": "The archival 2026 ordination report confirms the city cathedral's full dedication. The Patriarchate's public directory ties the exact 9 April Street address to the cathedral."
+        },
+        {
+          "venue": "ge-shemokmedi-lanchkhuti-iveron-cathedral",
+          "evidence": "March 2026 episcopal ordination report expressly describes the cathedral. Municipal operation survey separately describes regularly celebrated services at the Iveron church."
+        },
+        {
+          "venue": "ge-shemokmedi-shemokmedi-convent-archangels",
+          "evidence": "The Archangels church was separately consecrated for worship within Saint Nicholas Convent. It is neither the historic Shemokmedi Saviour Monastery nor the latter's attached Zarzma church."
+        },
+        {
+          "venue": "ge-shemokmedi-dziri-jumati-archangels-monastery",
+          "evidence": "The monastery's exact settlement under Jumati is Dziri Jumati, named explicitly by the current visitor source. The monastery's own old place name is preserved in its name."
+        },
+        {
+          "venue": "ge-shemokmedi-mtsispiri-transfiguration-convent",
+          "evidence": "State source describes an operating convent by the Mtispiri village name. Avoid merging with Mziani convent until separate current sources clarify both dedications and locations."
+        },
+        {
+          "venue": "ge-shemokmedi-atsana-st-nino-monastery",
+          "evidence": "January 2026 ordination in the named monastery. Atsana Christmas account independently describes recurring services at three venues in the area. Additional local churches for the next packet."
+        }
+      ],
+      "held": [
+        {
+          "place": "Lanchkhuti villages",
+          "evidence": "State source explicitly lists worship status for multiple additional churches but omits a number of village names. Match each exact place with municipal evidence before using a row."
+        },
+        {
+          "place": "Chokhatauri villages",
+          "evidence": "Older state reporting describes ruins and functioning churches separately. A local historical guide edited in 2025 supplies some identifications but the operating status is not necessarily contemporary."
         }
       ]
     }

@@ -684,6 +684,34 @@
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-vitoria-gasteiz"
   },
+  "es-ro-arbucies": {
+    "locality": "Manlleu",
+    "name": "St Stephen the Great Romanian Orthodox Parish in Arbúcies and Manlleu",
+    "local": "Parohia „Sfântul Voievod Ștefan cel Mare\" din Arbúcies",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3443-concert-de-colinde-in-protopopiatul-catalunya-i",
+      "https://www.putna.ro/resurse/admin/carti/Stefan-cel-Mare-in-icoana-si-altar.pdf#page=161"
+    ],
+    "phones": [
+      "+34 628 853 985"
+    ],
+    "emails": [
+      "prapostoladrian@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Església de Sant Julià de Vilamirosa",
+      "Via Ausetània 42",
+      "08560 Manlleu, Barcelona"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-catalunya-i"
+  },
   "es-ro-avila": {
     "name": "Holy Protomartyr and Archdeacon Stephen Romanian Orthodox Parish in Ávila",
     "local": "Parohia „Sfântul Întâiul Mucenic și Arhidiacon Ștefan\" din Ávila",
@@ -710,6 +738,35 @@
     ],
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-asturias"
+  },
+  "es-ro-barcelona": {
+    "locality": "Barcelona",
+    "name": "St George Romanian Orthodox Parish in Barcelona",
+    "local": "Parohia „Sfântul Mare Mucenic Gheorghe\" din Barcelona",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4122-intrunirea-preotilor-din-protopopiatul-cataluna-i",
+      "https://episcopiahusilor.ro/ps-ignatie-participat-sobor-de-ierarhi-la-sfintirea-complexului-parohiei-ortodoxe-romane-din"
+    ],
+    "phones": [
+      "+34 650 318 404"
+    ],
+    "emails": [
+      "parohiabarcelona@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.bisericabarcelona.es/CAT/07contact.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Carrer Capella 25",
+      "08041 Barcelona"
+    ],
+    "address_source": "https://www.bisericabarcelona.es/CAT/07contact.html",
+    "site": "https://www.bisericabarcelona.es/",
+    "parent": "es-ro-deanery-catalunya-i"
   },
   "es-ro-bilbao": {
     "name": "All Saints Romanian Orthodox Parish in Bilbao",
@@ -791,6 +848,34 @@
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-vitoria-gasteiz"
   },
+  "es-ro-castelldefels": {
+    "locality": "Castelldefels",
+    "name": "St George of Chozeba Romanian Orthodox Parish in Castelldefels",
+    "local": "Parohia „Sfântul Cuvios Gheorghe Hozevitul\" din Castelldefels",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3443-concert-de-colinde-in-protopopiatul-catalunya-i",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4122-intrunirea-preotilor-din-protopopiatul-cataluna-i"
+    ],
+    "phones": [
+      "+34 642 210 752"
+    ],
+    "emails": [
+      "prcastelldefels@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Església de Santa Eulàlia",
+      "Avinguda dels Eucaliptus 9",
+      "08860 Castelldefels, Barcelona"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-catalunya-i"
+  },
   "es-ro-castellon-de-la-plana": {
     "name": "St Nicholas Romanian Orthodox Parish in Castelló de la Plana",
     "local": "Parohia „Sfântul Ierarh Nicolae\" din Castellón de la Plana",
@@ -842,6 +927,33 @@
     ],
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-vitoria-gasteiz"
+  },
+  "es-ro-figueres": {
+    "locality": "Pont de Molins",
+    "name": "Saints Constantine and Helen Romanian Orthodox Parish of Figueres",
+    "local": "Parohia „Sfinții Împărați Constantin și Elena\" din Figueres",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3443-concert-de-colinde-in-protopopiatul-catalunya-i"
+    ],
+    "phones": [
+      "+34 678 004 034",
+      "+34 610 915 534"
+    ],
+    "emails": [
+      "preot_laurentiu@yahoo.es"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Carrer de l'Església",
+      "17706 Pont de Molins, Girona"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-catalunya-i"
   },
   "es-ro-gandesa": {
     "locality": "Gandesa",
@@ -923,6 +1035,34 @@
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-asturias"
   },
+  "es-ro-girona": {
+    "locality": "Sarrià de Ter",
+    "name": "Prophet Elijah and St Gregory Palamas Romanian Orthodox Parish of Girona",
+    "local": "Parohia „Sfântul Proroc Ilie Tesviteanul și Sfântul Ierarh Grigorie Palama\" din Girona",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3443-concert-de-colinde-in-protopopiatul-catalunya-i",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/3805-concert-de-colinde-in-protopopiatul-catalunya-i"
+    ],
+    "phones": [
+      "+34 696 062 693"
+    ],
+    "emails": [
+      "parohiagirona@yahoo.es"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Carrer de les Lloses 6",
+      "17840 Sarrià de Ter, Girona"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "site": "",
+    "parent": "es-ro-deanery-catalunya-i"
+  },
   "es-ro-guissona": {
     "locality": "Guissona",
     "name": "Romanian Orthodox Filial Community in Guissona",
@@ -949,6 +1089,33 @@
     ],
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-solsona"
+  },
+  "es-ro-ibiza": {
+    "locality": "Eivissa / Ibiza",
+    "name": "Three Holy Hierarchs Romanian Orthodox Parish in Eivissa",
+    "local": "Parohia „Sfinții Trei Ierarhi\" din Ibiza",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3443-concert-de-colinde-in-protopopiatul-catalunya-i"
+    ],
+    "phones": [
+      "+34 641 726 175"
+    ],
+    "emails": [
+      "lostresjerarcas.ibiza@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Església de l'Hospitalet",
+      "Carrer de la Santa Faç, Dalt Vila",
+      "07800 Eivissa, Illes Balears"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-catalunya-i"
   },
   "es-ro-la-aldea-de-san-nicolas": {
     "name": "St Mary of Egypt Romanian Orthodox Filial Community in La Aldea de San Nicolás",
@@ -1112,6 +1279,33 @@
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-catalunya-ii"
   },
+  "es-ro-lloret-de-mar": {
+    "locality": "Blanes",
+    "name": "St Cecilia Romanian Orthodox Parish of Lloret de Mar and Blanes",
+    "local": "Parohia „Sfânta Muceniță Cecilia\" din Lloret de Mar",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3443-concert-de-colinde-in-protopopiatul-catalunya-i",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/3805-concert-de-colinde-in-protopopiatul-catalunya-i"
+    ],
+    "phones": [
+      "+34 642 764 032"
+    ],
+    "emails": [
+      "enric.serbanescu@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Carrer de Valdolitg 17",
+      "17300 Blanes, Girona"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-catalunya-i"
+  },
   "es-ro-logrono": {
     "name": "Holy Trinity Romanian Orthodox Parish in Logroño",
     "local": "Parohia „Sfânta Treime\" din Logroño",
@@ -1191,6 +1385,33 @@
     ],
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-asturias"
+  },
+  "es-ro-manresa": {
+    "locality": "Manresa",
+    "name": "St Teodora of Sihla Romanian Orthodox Parish in Manresa",
+    "local": "Parohia „Sfânta Cuvioasă Teodora de la Sihla\" din Manresa",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3443-concert-de-colinde-in-protopopiatul-catalunya-i",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/3805-concert-de-colinde-in-protopopiatul-catalunya-i"
+    ],
+    "phones": [
+      "+34 697 266 072"
+    ],
+    "emails": [
+      "nely_purcarea@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Carrer de les Saleses 16-18",
+      "08241 Manresa, Barcelona"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-catalunya-i"
   },
   "es-ro-monforte-de-lemos": {
     "name": "Romanian Orthodox Filial Community in Monforte de Lemos",
@@ -1299,6 +1520,34 @@
     ],
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-asturias"
+  },
+  "es-ro-palma-de-mallorca": {
+    "locality": "Palma de Mallorca",
+    "name": "St Luke the Apostle and Evangelist Romanian Orthodox Parish in Palma de Mallorca",
+    "local": "Parohia „Sfântul Apostol și Evanghelist Luca\" din Palma de Mallorca",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3443-concert-de-colinde-in-protopopiatul-catalunya-i",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/318-octombrie-2026/4088-moment-aniversar-in-parohia-palma-de-mallorca"
+    ],
+    "phones": [
+      "+34 666 295 606"
+    ],
+    "emails": [
+      "parohiamallorca@yahoo.es"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Camí Salard 47",
+      "07007 Palma, Illes Balears"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "site": "",
+    "parent": "es-ro-deanery-catalunya-i"
   },
   "es-ro-pamplona": {
     "name": "Miracle of the Archangel Michael at Chonae Romanian Orthodox Parish in Pamplona",
@@ -1515,6 +1764,33 @@
     ],
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-lugo"
+  },
+  "es-ro-sabadell": {
+    "locality": "Sabadell",
+    "name": "St Thecla Romanian Orthodox Parish in Sabadell",
+    "local": "Parohia „Sfânta Muceniță Tecla\" din Sabadell",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3443-concert-de-colinde-in-protopopiatul-catalunya-i",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/3805-concert-de-colinde-in-protopopiatul-catalunya-i"
+    ],
+    "phones": [
+      "+34 642 162 358"
+    ],
+    "emails": [
+      "candea_virgil@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Carrer del Bruc 118",
+      "08203 Sabadell, Barcelona"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-catalunya-i"
   },
   "es-ro-salamanca": {
     "name": "St Basil the Great Romanian Orthodox Parish in Salamanca",
@@ -1910,6 +2186,32 @@
     ],
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-asturias"
+  },
+  "es-ro-vielha": {
+    "locality": "Vielha",
+    "name": "St Pelagia of Tarsus Romanian Orthodox Parish in Vielha",
+    "local": "Parohia „Sfânta Muceniță Pelaghia din Tars\" din Vielha",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3443-concert-de-colinde-in-protopopiatul-catalunya-i"
+    ],
+    "phones": [
+      "+34 610 343 144"
+    ],
+    "emails": [
+      "parroquiasantapelagia@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Carretera de Gausac 22",
+      "25530 Vielha, Lleida"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-catalunya-i"
   },
   "es-ro-vigo": {
     "name": "Holy Hieromartyr Blaise of Sebaste Romanian Orthodox Parish in Vigo",

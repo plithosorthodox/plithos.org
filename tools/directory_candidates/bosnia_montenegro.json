@@ -3370,6 +3370,40 @@
           "reason": "Withheld when not independently identified as an office or church. If a separate parish street differs from a shared church street it remains unassigned in this packet."
         }
       ]
+    },
+    "ba-zvornik-tuzla-doboj-venues": {
+      "v": 1,
+      "country": "BA",
+      "checked": "2026-12-16",
+      "scope": "Doboj Deanery worship venues, including the Maglaj and Stanari sectors",
+      "summary": {
+        "existing_venues_updated": 43,
+        "new_venues": 0,
+        "distinct_venue_emails": 1,
+        "additional_venue_contacts": 1
+      },
+      "decisions": [
+        "The published Jelanjska venue remains under the same stable ID. Its current official filial link sits under the Resurrection First Parish in Stanari. Move the parent only. Donja Ostružnja remains directly linked to the Saint Paraskeva Second Parish.",
+        "Two diocesan links describe the same Saint Gregory the Wonderworker Church in Sjenina Rijeka. Both repeat the same consecration on 5 September 2020. The one published venue ID remains under Donja Paležnica because it remains explicitly linked there and both parishes have the same assigned administrator. The record cites both profiles.",
+        "Later diocesan worship reporting and local reporting establish completion and use of the Nativity church in Gornji Rakovac. Gornji Rakovac lies in Maglaj municipality and Donji Rakovac lies in Doboj.",
+        "Dolac, Zavidovići, is served by Bočinja Parish even though the parish office is in Maglaj. An independently mapped structure and a public-broadcaster report support the exact church location.",
+        "The municipality publishes the Maglaj Prophet Elijah church's own email and its same parish landline. The diocese independently publishes the landline and parish office address. The street is published without a number for the church and with number 4 for the office.",
+        "Names and seats for existing parish and filial churches are from diocesan profiles. No separate business contact or street for the other village venues was verified."
+      ],
+      "held": [
+        {
+          "lead": "Old Doboj hospital chapel",
+          "reason": "A 2021 church report establishes a renovated chapel at the old hospital. The current hospital moved buildings. Location and continued operation remain unverified."
+        },
+        {
+          "lead": "Possible Holy Trinity facility in Maglaj",
+          "reason": "A public funding line does not establish a distinct active worship site and the local government publishes only the Prophet Elijah Church on the cited street."
+        },
+        {
+          "lead": "New chapel for candles at Gavrići",
+          "reason": "The parish describes a candle chapel and shop under construction. Separate public worship was not verified."
+        }
+      ]
     }
   }
 }

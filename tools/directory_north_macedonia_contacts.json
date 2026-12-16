@@ -165,6 +165,14 @@
       "https://koe.mk/eparhija/"
     ]
   },
+  "mk-leshani-all-saints-monastery": {
+    "sources": [
+      "https://dke.org.mk/vesti/nedela-na-site-svetii/",
+      "https://dke.org.mk/hramovi-i-manastiri/manastiri/",
+      "https://dke.org.mk/hramovi-i-manastiri/manastiri/?query-15-page=2"
+    ],
+    "checked": "2026-12-16"
+  },
   "mk-lozhani-blaise": {
     "parent": "mk-dke-lozhani-parish",
     "sources": [
@@ -645,10 +653,16 @@
   "mk-velmej-nicholas": {
     "parent": "mk-dke-velmej-parish",
     "sources": [
+      "https://arhiva.debrca.gov.mk/archives/1774",
       "https://arhiva.dke.org.mk/index.php/namesnistva",
       "https://dke.org.mk/svestenstvo/dimko-dimkovski/"
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "address": [
+      "Средиштен дел на селото",
+      "Велмеј"
+    ],
+    "address_source": "https://arhiva.debrca.gov.mk/archives/1774"
   },
   "mk-vevchani-nicholas": {
     "phones": [

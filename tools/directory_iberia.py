@@ -2356,14 +2356,14 @@ EXPECTED = {
     "bg-western-central-europe": 6,
     "ep-spain": 61,
     "ge-western-europe": 11,
-    "ro-spain": 178,
+    "ro-spain": 179,
     "ru-archdiocese-western-europe": 2,
     "ru-great-britain-and-western-europe-rocor": 2,
     "ru-spain-and-portugal": 46,
     "sr-western-europe": 20,
     "ukraine-uoc": 3,
 }
-EXPECTED_COUNTRIES = {"ES": 259, "GI": 1, "PT": 69}
+EXPECTED_COUNTRIES = {"ES": 260, "GI": 1, "PT": 69}
 ROWS['ge-western-europe'].extend([
     {
         'id': 'es-ge-arnedo-saint-george',
@@ -2949,6 +2949,28 @@ ROWS['ro-spain'].extend([
         'address_source': 'https://romanialangatine.com/institutii-publice/biserici/biserica-parohia-ortodoxa-romana-sfintii-cuviosi--castellon-2549',
     },
 ])
+
+ROWS['ro-spain'][0:0] = [
+    {
+        'id': 'es-ro-deanery-catalunya-i',
+        'country': 'ES',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'parent': 'ro-spain',
+        'name': 'Romanian Orthodox Deanery of Catalunya I',
+        'local': 'Protopopiatul de Catalunya I',
+        'sources': ['https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa',
+         'https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4122-intrunirea-preotilor-din-protopopiatul-cataluna-i',
+         'https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3443-concert-de-colinde-in-protopopiatul-catalunya-i'],
+        'checked': '2026-12-16',
+        'phones': ['+34 650 318 404'],
+        'emails': ['a_bunda@hotmail.com'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa',
+         'https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4122-intrunirea-preotilor-din-protopopiatul-cataluna-i',
+         'https://www.bisericabarcelona.es/CAT/07contact.html'],
+    },
+]
 
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_iberia_contacts.json").read_text(encoding="utf-8"))
