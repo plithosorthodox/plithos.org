@@ -551,6 +551,116 @@
         "The diocesan centre's St Nicholas church at 18/4 is a publicly listed worship site distinct from the cathedral at 18. The separately dedicated St Nicholas church in Penal Colony IK-5 is an institutional site and is outside this public group.",
         "Upper and lower altars of the Holy Trinity Cathedral are counted as one building."
       ]
+    },
+    "ru-petrozavodsk": {
+      "published": 11,
+      "sources": [
+        "https://eparhia10.ru/places/",
+        "https://eparhia.karelia.ru/xram.htm"
+      ],
+      "scope": "First high-confidence tranche from the eparchies' public rosters. Includes Petrozavodsk and Kondopoga in the Central Deanery and eight locations of the northern diocese, plus one explicitly documented dependent temple in Borovoy.",
+      "held_regional_locations": [
+        {
+          "name": "Kazan Icon parish, Kukovka, Petrozavodsk",
+          "reason": "Official schedule documents the community, but on 3 December 2026 the main church was still under construction. Confirm present visitor entrance and temporary worship site separately.",
+          "sources": [
+            "https://eparhia10.ru/news/raspisanie-rozhdestvenskih-bogosluzhenij-v-petrozavodske-7-janvarja/",
+            "https://eparhia10.ru/news/polpred-prezidenta-igor-rudenja-posetil-strojaschijsja-kazanskij-hram/"
+          ]
+        },
+        {
+          "name": "Quick to Hear Icon Church, Petrozavodsk",
+          "reason": "Consecration and Neubrandenburgskaya Street confirmed. Exact visitor location on that street not independently established.",
+          "sources": [
+            "https://eparhia10.ru/news/mitropolit-konstantin-osvjatil-novyj-hram-v-mikrorajone-kljuchevaja/"
+          ]
+        },
+        {
+          "name": "Holy and Life-Giving Spirit Church, Petrozavodsk, and Kizhi parish",
+          "reason": "Exact Fedosovoy Street venue documented. The current parish site calls this a dependent church, and the Patriarchate formerly identifies the body as its own Kizhi metochion. Resolve its precise parent before publication.",
+          "sources": [
+            "https://prihod-kizhi.ru/",
+            "https://foto.patriarchia.ru/church/eparkhii/petrozavodskaya-eparkhiya/pervosvyatitelskiy-vizit-v-karelskuyu-eparkhiyu-poseshchenie-muzeya-zapovednika-kizhi-/"
+          ]
+        },
+        {
+          "name": "St Jonah of Yashozero, Petrozavodsk",
+          "reason": "Within a correctional facility. No clear public worship access.",
+          "sources": [
+            "https://eparhia10.ru/places/"
+          ]
+        },
+        {
+          "name": "Dormition Church, Kondopoga",
+          "reason": "The diocesan listing records destruction by fire in 2018. A restoration project is not an operating worship location.",
+          "sources": [
+            "https://eparhia10.ru/places/"
+          ]
+        },
+        {
+          "name": "Other Kostomuksha-roster entries with incomplete locations or shared sites",
+          "reason": "Further check for public worship access, a complete location or exact separate bodies: Kalevala cemetery and Assuage My Sorrows sites, Kepa, Luusalmi, Voynitsa, Yushkozero, Voknavolok, Kormilo, Sudnozero, Engozero, Nadvoitsy, Popov Porog, and the Segezha Antikaynen Street group.",
+          "sources": [
+            "https://kosta.cerkov.ru/xramy-eparxii/"
+          ]
+        },
+        {
+          "name": "Belomorsk deanery and saints Zosima, Sabbatius and Herman",
+          "reason": "Diocesan roster explicitly identifies deanery at Solunina 9 and a civil source points to the parish on the street. Verify current worship address as distinct from deanery before adding the parish.",
+          "sources": [
+            "https://kosta.cerkov.ru/xramy-eparxii/",
+            "https://belomor.blagochin.ru/"
+          ]
+        }
+      ]
+    },
+    "ru-kostomuksha": {
+      "published": 9,
+      "sources": [
+        "https://kosta.cerkov.ru/xramy-eparxii/",
+        "https://kosta.cerkov.ru/"
+      ],
+      "scope": "First high-confidence tranche from the eparchies' public rosters. Includes Petrozavodsk and Kondopoga in the Central Deanery and eight locations of the northern diocese, plus one explicitly documented dependent temple in Borovoy.",
+      "website_checks": [
+        {
+          "link": "https://chupa.cerkov.ru/",
+          "status": "Responses state the site has been removed. Retain only the published email."
+        },
+        {
+          "link": "https://costomus.cerkov.ru/",
+          "status": "Active deanery domain. No separate cathedral domain verified."
+        },
+        {
+          "link": "https://kalevala.cerkov.ru/",
+          "status": "Active Peter and Paul parish domain. The dependent Borovoy church inherits this as a higher link."
+        },
+        {
+          "link": "https://ledmozero.cerkov.ru/",
+          "status": "Active parish domain. The roster email ends in gmail.ru. No independent confirmation of that address."
+        }
+      ],
+      "address_notes": [
+        "Both the Kostomuksha diocesan office and Protection Cathedral have published functions at Sovietskaya 20. The office and congregation are different bodies.",
+        "The Kostomuksha tourist authority identifies a Trinity chapel on the cathedral grounds. Since the diocesan locator gives only the city and no distinct visitor address, omit this dependent structure for now.",
+        "The diocesan detailed page and archive give 12a Krupskoy for St John the Theologian, the distinct church behind the Palace of Children and Youth. The compressed older Christmas schedule omitted the letter."
+      ]
+    },
+    "ru-severomorsk": {
+      "sources": [
+        "https://severeparh.ru/xramy/",
+        "https://severeparh.ru/blagochiniya-2/",
+        "https://severeparh.ru/duxovensto/"
+      ],
+      "published_overlap": "The production spine contains the Severomorsk Diocese itself. No existing worship rows under it matched the nine entries.",
+      "holds": [
+        "The older Umba site is redirected to the generic hosting provider. The name, current parish activity, address and published phone come from the diocesan roster, a November 2026 service report and the Patriarchate register.",
+        "The parish sites for Chavanga and Kuzomen name a different contact priest from the current diocesan roster. Their older published personal telephone and email were not proposed.",
+        "The visitor postal code for the Luostari monastery differs between the official monastery and diocesan sites. The sources agree on the named monastery and locality. No postcode was supplied.",
+        "The diocese prints some parish contact addresses as apartments. Addresses require corroboration as actual worship premises before they can be used. One-off, access-limited, institutional and military chapels were outside this visitor-address tranche.",
+        "Varzuga has several documented subsidiary churches under the same parish, some with different schedules. The registered parish site was entered once while the named subsidiary locations await individual visit and service verification."
+      ],
+      "published": 9,
+      "scope": "First verified public worship locations across nine communities in the Severomorsk Diocese."
     }
   }
 }

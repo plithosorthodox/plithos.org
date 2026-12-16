@@ -1121,6 +1121,786 @@
         ],
         "contact_checked": "2026-12-16"
       }
+    ],
+    "ru-petrozavodsk": [
+      {
+        "id": "ru-karelia-petrozavodsk-alexander-nevsky-cathedral",
+        "parent": "ru-petrozavodsk",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St Alexander Nevsky Cathedral",
+        "local": "Александро-Невский кафедральный собор",
+        "seat": "Petrozavodsk",
+        "address": [
+          "просп. Александра Невского, 32",
+          "Петрозаводск, Республика Карелия"
+        ],
+        "sources": [
+          "https://eparhia10.ru/places/kafedralnyj-sobor-sv-blg-vel-kn-aleksandra-nevskogo/",
+          "https://petrozavodsk-1.cerkov.ru/",
+          "https://eparhia10.ru/news/vladyka-avel-vozglavil-liturgiju-v-den-prestolnogo-prazdnika-aleksandro-nevskogo-sobora/"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+7 814 257-63-71"
+        ],
+        "emails": [
+          "uteshenie@yandex.ru"
+        ],
+        "contact_sources": [
+          "https://petrozavodsk-1.cerkov.ru/"
+        ],
+        "contact_checked": "2026-12-16",
+        "site": "https://petrozavodsk-1.cerkov.ru/",
+        "locality": "Петрозаводск"
+      },
+      {
+        "id": "ru-karelia-petrozavodsk-exaltation-cathedral",
+        "parent": "ru-petrozavodsk",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Cathedral of the Exaltation of the Holy Cross",
+        "local": "Крестовоздвиженский собор",
+        "seat": "Petrozavodsk",
+        "address": [
+          "ул. Волховская, 1",
+          "185005, Петрозаводск, Республика Карелия"
+        ],
+        "sources": [
+          "https://eparhia10.ru/places/krestovozdvizhenskij-sobor/",
+          "https://petrozavodsk-2.cerkov.ru/",
+          "https://eparhia.karelia.ru/rasp_kr.pdf#page=1"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+7 814 257-64-59"
+        ],
+        "contact_sources": [
+          "https://petrozavodsk-2.cerkov.ru/"
+        ],
+        "contact_checked": "2026-12-16",
+        "site": "https://petrozavodsk-2.cerkov.ru/",
+        "locality": "Петрозаводск"
+      },
+      {
+        "id": "ru-karelia-petrozavodsk-catherine",
+        "parent": "ru-petrozavodsk",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Church of St Catherine the Great Martyr",
+        "local": "Екатерининская церковь святой великомученицы Екатерины",
+        "seat": "Petrozavodsk",
+        "address": [
+          "ул. Вольная, 1",
+          "185000, Петрозаводск, Республика Карелия"
+        ],
+        "sources": [
+          "https://eparhia10.ru/places/ekaterininskaja-tserkov-sv-vmts-ekateriny/",
+          "https://eparhia10.ru/news/raspisanie-rozhdestvenskih-bogosluzhenij-v-petrozavodske-7-janvarja/"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+7 814 278-26-55"
+        ],
+        "contact_sources": [
+          "https://eparhia10.ru/places/ekaterininskaja-tserkov-sv-vmts-ekateriny/"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Петрозаводск"
+      },
+      {
+        "id": "ru-karelia-petrozavodsk-john-the-theologian",
+        "parent": "ru-petrozavodsk",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Church of St John the Theologian",
+        "local": "Храм во имя святого апостола и евангелиста Иоанна Богослова",
+        "seat": "Petrozavodsk",
+        "address": [
+          "ул. Крупской, 12а",
+          "Петрозаводск, Республика Карелия"
+        ],
+        "sources": [
+          "https://eparhia10.ru/places/tserkov-vo-imja-ap-i-ev-ioanna-bogoslova/",
+          "https://eparhia.karelia.ru/ioan.htm"
+        ],
+        "checked": "2026-12-16",
+        "locality": "Петрозаводск"
+      },
+      {
+        "id": "ru-karelia-petrozavodsk-panteleimon",
+        "parent": "ru-petrozavodsk",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Church of St Panteleimon the Great Martyr and Healer",
+        "local": "Храм в честь святого великомученика и целителя Пантелеимона",
+        "seat": "Petrozavodsk",
+        "address": [
+          "ул. Сыктывкарская, 34",
+          "Петрозаводск, Республика Карелия"
+        ],
+        "sources": [
+          "https://eparhia10.ru/places/hram-vo-imja-sv-vmch-panteleimona/",
+          "https://hrampanteleimona.cerkov.ru/kontakty/"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+7 814 259-43-31",
+          "+7 911 409-03-13"
+        ],
+        "emails": [
+          "hram-pantelimona@yandex.ru"
+        ],
+        "contact_sources": [
+          "https://hrampanteleimona.cerkov.ru/kontakty/"
+        ],
+        "contact_checked": "2026-12-16",
+        "site": "https://hrampanteleimona.cerkov.ru/",
+        "locality": "Петрозаводск"
+      },
+      {
+        "id": "ru-karelia-petrozavodsk-prophet-elijah",
+        "parent": "ru-petrozavodsk",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Church of the Holy Prophet Elijah",
+        "local": "Храм во имя святого пророка Божия Илии",
+        "seat": "Petrozavodsk",
+        "address": [
+          "Первомайский проспект, 2А",
+          "Петрозаводск, Республика Карелия"
+        ],
+        "sources": [
+          "https://eparhia10.ru/places/hram-vo-imja-sv-proroka-bozhija-ilii/",
+          "https://eparhia10.ru/news/raspisanie-rozhdestvenskih-bogosluzhenij-v-petrozavodske-7-janvarja/"
+        ],
+        "checked": "2026-12-16",
+        "locality": "Петрозаводск"
+      },
+      {
+        "id": "ru-karelia-petrozavodsk-presentation-of-the-lord",
+        "parent": "ru-petrozavodsk",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Church of the Meeting of the Lord",
+        "local": "Церковь во имя Сретения Господня",
+        "seat": "Petrozavodsk",
+        "address": [
+          "Ялгубское шоссе, 1а",
+          "185032, Петрозаводск, Республика Карелия"
+        ],
+        "sources": [
+          "https://eparhia10.ru/places/tserkov-vo-imja-sretenija-gospodnja/",
+          "https://eparhia.karelia.ru/xram.htm",
+          "https://eparhia10.ru/news/raspisanie-rozhdestvenskih-bogosluzhenij-v-petrozavodske-7-janvarja/"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+7 814 278-94-65"
+        ],
+        "contact_sources": [
+          "https://eparhia10.ru/places/tserkov-vo-imja-sretenija-gospodnja/",
+          "https://eparhia.karelia.ru/xram.htm"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Петрозаводск"
+      },
+      {
+        "id": "ru-karelia-petrozavodsk-mother-of-god-of-the-sign",
+        "parent": "ru-petrozavodsk",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Church of the Icon of the Mother of God of the Sign",
+        "local": "Храм во имя иконы Пресвятой Богородицы \"Знамение\"",
+        "seat": "Petrozavodsk",
+        "address": [
+          "Вытегорское шоссе, 4",
+          "Петрозаводск, Республика Карелия"
+        ],
+        "sources": [
+          "https://eparhia10.ru/places/hram-vo-imja-ikony-presvjatoj-bogoroditsy-imenuemoj-znamenie-/",
+          "https://eparhia.karelia.ru/xram.htm",
+          "https://eparhia10.ru/news/vladyka-avel-sovershil-voskresnuju-liturgiju-v-znamenskom-hrame/"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+7 921 451-74-55"
+        ],
+        "contact_sources": [
+          "https://eparhia.karelia.ru/xram.htm"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Петрозаводск"
+      },
+      {
+        "id": "ru-karelia-petrozavodsk-vladimir-mother-of-god",
+        "parent": "ru-petrozavodsk",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Church of the Vladimir Icon of the Mother of God",
+        "local": "Храм во имя Владимирской иконы Божией Матери",
+        "seat": "Petrozavodsk",
+        "address": [
+          "ул. Птицефабрика, 2а",
+          "Петрозаводск, Республика Карелия"
+        ],
+        "sources": [
+          "https://eparhia10.ru/places/prihod-hrama-vo-imja-ikony-presvjatoj-bogoroditsy-vladimirskaja-/",
+          "https://foma.ru/k-800-letiyu-kreshheniya-karelov-v-petrozavodske-osvyatili-hram.html",
+          "https://eparhia10.ru/news/raspisanie-rozhdestvenskih-bogosluzhenij-v-noch-s-6-na-7-janvarja-v-petrozavodske-8555/"
+        ],
+        "checked": "2026-12-16",
+        "locality": "Петрозаводск"
+      },
+      {
+        "id": "ru-karelia-petrozavodsk-demetrius-sulazhgora",
+        "parent": "ru-petrozavodsk",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Church of St Demetrius of Thessalonica",
+        "local": "Храм во имя святого великомученика Димитрия Солунского",
+        "seat": "Petrozavodsk",
+        "address": [
+          "Сулажгорское кладбище, 2-й участок",
+          "Сулажгора, Петрозаводск, Республика Карелия"
+        ],
+        "sources": [
+          "https://eparhia10.ru/places/hram-vo-imja-sv-vmch-dimitrija-solunskogo/",
+          "https://eparhia10.ru/news/raspisanie-rozhdestvenskih-bogosluzhenij-v-noch-s-6-na-7-janvarja-v-petrozavodske-8555/"
+        ],
+        "checked": "2026-12-16",
+        "locality": "Петрозаводск"
+      },
+      {
+        "id": "ru-karelia-kondopoga-nativity-theotokos",
+        "parent": "ru-petrozavodsk",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Church of the Nativity of the Most Holy Theotokos",
+        "local": "Храм Рождества Пресвятой Богородицы",
+        "seat": "Kondopoga",
+        "address": [
+          "ул. Бумажников, 19",
+          "Кондопога, Республика Карелия"
+        ],
+        "sources": [
+          "https://eparhia10.ru/places/hram-rozhdestva-presvjatoj-bogoroditsy-g-kondopogi/",
+          "https://eparhia10.ru/news/v-prazdnik-rozhdestva-presvjatoj-bogoroditsy-mitropolit-konstantin-sovershil-liturgiju-v-kondopoge/",
+          "https://yandex.com/maps/org/tserkov_rozhdestva_presvyatoy_bogoroditsy/1110308117/"
+        ],
+        "checked": "2026-12-16",
+        "locality": "Кондопога"
+      }
+    ],
+    "ru-kostomuksha": [
+      {
+        "id": "ru-karelia-kostomuksha-holy-protection-cathedral",
+        "parent": "ru-kostomuksha",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Cathedral of the Protection of the Most Holy Theotokos",
+        "local": "Покровский кафедральный храм",
+        "seat": "Kostomuksha",
+        "address": [
+          "ул. Советская, 20",
+          "Костомукша, Республика Карелия"
+        ],
+        "sources": [
+          "https://kosta.cerkov.ru/xramy-eparxii/",
+          "https://kostravel.ru/okostomukshe/dostoprimechatelnosti/15354/"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+7 921 465-71-91"
+        ],
+        "contact_sources": [
+          "https://kosta.cerkov.ru/xramy-eparxii/"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Костомукша"
+      },
+      {
+        "id": "ru-karelia-kem-annunciation-monastery",
+        "parent": "ru-kostomuksha",
+        "country": "RU",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Kem Annunciation Monastery of the New Martyrs and Confessors",
+        "local": "Кемский Благовещенский мужской монастырь во имя Новомучеников и Исповедников Российских",
+        "seat": "Kem",
+        "address": [
+          "ул. Ленина, 12",
+          "Кемь, Республика Карелия"
+        ],
+        "sources": [
+          "https://kosta.cerkov.ru/xramy-eparxii/",
+          "https://monasterium.ru/monastyri/monastery/kemskiy-muzhskoy-monastyr-vo-imya-novomuchenikov-i-ispovednikov-rossiyskikh/",
+          "https://kem.cerkov.ru/"
+        ],
+        "checked": "2026-12-16",
+        "emails": [
+          "sobor@onego.ru"
+        ],
+        "contact_sources": [
+          "https://kosta.cerkov.ru/xramy-eparxii/",
+          "https://kem.cerkov.ru/"
+        ],
+        "contact_checked": "2026-12-16",
+        "site": "https://kem.cerkov.ru/",
+        "locality": "Кемь"
+      },
+      {
+        "id": "ru-karelia-sosnovets-all-saints-of-russia",
+        "parent": "ru-kostomuksha",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Church of All Saints Who Shone Forth in the Russian Land",
+        "local": "Храм Всех святых, в земле Российской просиявших",
+        "seat": "Sosnovets",
+        "address": [
+          "Набережная ул., 3а",
+          "пос. Сосновец, Беломорский район, Республика Карелия"
+        ],
+        "sources": [
+          "https://kosta.cerkov.ru/xramy-eparxii/",
+          "https://sosnovec.cerkov.ru/"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+7 921 622-35-99"
+        ],
+        "emails": [
+          "baral@onego.ru"
+        ],
+        "contact_sources": [
+          "https://kosta.cerkov.ru/xramy-eparxii/"
+        ],
+        "contact_checked": "2026-12-16",
+        "site": "https://sosnovec.cerkov.ru/",
+        "locality": "Сосновец"
+      },
+      {
+        "id": "ru-karelia-kalevala-peter-and-paul",
+        "parent": "ru-kostomuksha",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Church of the Holy Apostles Peter and Paul",
+        "local": "Петропавловский храм",
+        "seat": "Kalevala",
+        "address": [
+          "ул. Вяйнямейнена, 1",
+          "пос. Калевала, Калевальский район, Республика Карелия"
+        ],
+        "sources": [
+          "https://kosta.cerkov.ru/xramy-eparxii/",
+          "https://kalevala.cerkov.ru/kontakty/"
+        ],
+        "checked": "2026-12-16",
+        "emails": [
+          "kalevala.cerkov@yandex.ru"
+        ],
+        "contact_sources": [
+          "https://kosta.cerkov.ru/xramy-eparxii/"
+        ],
+        "contact_checked": "2026-12-16",
+        "site": "https://kalevala.cerkov.ru/",
+        "locality": "Калевала"
+      },
+      {
+        "id": "ru-karelia-borovoy-holy-trinity",
+        "parent": "ru-karelia-kalevala-peter-and-paul",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Church of the Life-Giving Trinity",
+        "local": "Храм Троицы Живоначальной",
+        "seat": "Borovoy",
+        "address": [
+          "ул. Школьная, 7а",
+          "пос. Боровой, Калевальский район, Республика Карелия"
+        ],
+        "sources": [
+          "https://kosta.cerkov.ru/xramy-eparxii/",
+          "https://kosta.cerkov.ru/kalevalskoe-blagochinie/"
+        ],
+        "checked": "2026-12-16",
+        "locality": "Боровой"
+      },
+      {
+        "id": "ru-karelia-chupa-resurrection-varlaam-of-keret",
+        "parent": "ru-kostomuksha",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Resurrection Cathedral of St Varlaam of Keret",
+        "local": "Свято-Воскресенский Варлаамо-Керетский собор",
+        "seat": "Chupa",
+        "address": [
+          "Гористый пер., 8",
+          "пгт Чупа, Лоухский район, Республика Карелия"
+        ],
+        "sources": [
+          "https://kosta.cerkov.ru/xramy-eparxii/",
+          "https://kosta.cerkov.ru/louxskoe-blagochinie/"
+        ],
+        "checked": "2026-12-16",
+        "emails": [
+          "chupa-sobor@yandex.ru"
+        ],
+        "contact_sources": [
+          "https://kosta.cerkov.ru/xramy-eparxii/"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Чупа"
+      },
+      {
+        "id": "ru-karelia-muezersky-pantanassa",
+        "parent": "ru-kostomuksha",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Church of the Icon of the Mother of God \"Pantanassa\"",
+        "local": "Храм иконы Божией Матери \"Всецарица\"",
+        "seat": "Muezersky",
+        "address": [
+          "ул. Гагарина, 16б",
+          "пос. Муезерский, Республика Карелия"
+        ],
+        "sources": [
+          "https://kosta.cerkov.ru/xramy-eparxii/",
+          "https://muezersky-hram.cerkov.ru/"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+7 931 701-54-73"
+        ],
+        "emails": [
+          "muezersky.hram@yandex.ru"
+        ],
+        "contact_sources": [
+          "https://kosta.cerkov.ru/xramy-eparxii/"
+        ],
+        "contact_checked": "2026-12-16",
+        "site": "https://muezersky-hram.cerkov.ru/",
+        "locality": "Муезерский"
+      },
+      {
+        "id": "ru-karelia-ledmozero-nativity-of-christ",
+        "parent": "ru-kostomuksha",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Church of the Nativity of Christ",
+        "local": "Храм Рождества Христова",
+        "seat": "Ledmozero",
+        "address": [
+          "ул. 50 лет ВЛКСМ, стр. 23",
+          "пгт Ледмозеро, Муезерский район, Республика Карелия"
+        ],
+        "sources": [
+          "https://kosta.cerkov.ru/xramy-eparxii/",
+          "https://ledmozero.cerkov.ru/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://ledmozero.cerkov.ru/",
+        "locality": "Ледмозеро"
+      },
+      {
+        "id": "ru-karelia-segezha-saint-nicholas",
+        "parent": "ru-kostomuksha",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Church of St Nicholas the Wonderworker",
+        "local": "Храм Николая Чудотворца",
+        "seat": "Segezha",
+        "address": [
+          "ул. Первомайская, 38",
+          "Сегежа, Республика Карелия"
+        ],
+        "sources": [
+          "https://kosta.cerkov.ru/xramy-eparxii/",
+          "https://wiki-karelia.ru/articles/kultura-regiona/hram-svyatitelya-nikolaya-chudotvorca-v-segezhe/"
+        ],
+        "checked": "2026-12-16",
+        "locality": "Сегежа"
+      }
+    ],
+    "ru-severomorsk": [
+      {
+        "id": "ru-severomorsk-umba-resurrection-cathedral",
+        "parent": "ru-severomorsk",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Resurrection Cathedral of All Saints of the Kola Land",
+        "local": "Кафедральный храм Воскресения Христова во имя всех святых в земле Кольской просиявших",
+        "seat": "Umba",
+        "address": [
+          "ул. Дзержинского, д. 18",
+          "п. Умба, Терский р-н, Мурманская обл."
+        ],
+        "sources": [
+          "https://severeparh.ru/xramy/",
+          "https://severeparh.ru/2026/11/05/arxierejskoe-bogosluzhenie-v-poselke-umba/",
+          "https://patriarchia.ru/ua/church/orgs/org-ru/org/450"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+7 911 317-47-17"
+        ],
+        "contact_sources": [
+          "https://patriarchia.ru/ua/church/orgs/org-ru/org/450"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Умба"
+      },
+      {
+        "id": "ru-severomorsk-teriberka-tikhvin-mother-of-god",
+        "parent": "ru-severomorsk",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Tikhvin Icon of the Mother of God",
+        "local": "Храм Тихвинской иконы Божией Матери",
+        "seat": "Teriberka",
+        "address": [
+          "ул. Пионерская, 3",
+          "с.п. Териберка, Кольский район, Мурманская область"
+        ],
+        "sources": [
+          "https://severeparh.ru/xramy/",
+          "https://teriberka.cerkov.ru/kontakty/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://teriberka.cerkov.ru/",
+        "phones": [
+          "+7 921 513-01-30",
+          "+7 921 163-66-84"
+        ],
+        "emails": [
+          "teriberka@inbox.ru"
+        ],
+        "contact_sources": [
+          "https://teriberka.cerkov.ru/kontakty/"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Териберка"
+      },
+      {
+        "id": "ru-severomorsk-krasnoshchelye-saint-seraphim",
+        "parent": "ru-severomorsk",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of St Seraphim of Sarov",
+        "local": "Церковь святого преподобного Серафима Саровского",
+        "seat": "Krasnoshchelye",
+        "address": [
+          "ул. Центральная, д. 31",
+          "с. Краснощелье, Ловозерский р-н, Мурманская обл."
+        ],
+        "sources": [
+          "https://severeparh.ru/xramy/",
+          "https://krasnoshelye.cerkov.ru/",
+          "https://severeparh.ru/2026/09/11/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://krasnoshelye.cerkov.ru/",
+        "phones": [
+          "+7 911 301-77-61"
+        ],
+        "emails": [
+          "ierey_sergiy_@mail.ru"
+        ],
+        "contact_sources": [
+          "https://krasnoshelye.cerkov.ru/"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Краснощелье"
+      },
+      {
+        "id": "ru-severomorsk-zapolyarny-holy-trinity",
+        "parent": "ru-severomorsk",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Holy Trinity",
+        "local": "Свято-Троицкий храм",
+        "seat": "Zapolyarny",
+        "address": [
+          "ул. Гоголя, д. 2а",
+          "184433, г. Заполярный, Мурманская область"
+        ],
+        "sources": [
+          "https://severeparh.ru/xramy/",
+          "https://zapolyarnyi.cerkov.ru/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://zapolyarnyi.cerkov.ru/",
+        "phones": [
+          "+7 815 543-74-40"
+        ],
+        "emails": [
+          "svyatotroitskiy.hram@yandex.ru"
+        ],
+        "contact_sources": [
+          "https://zapolyarnyi.cerkov.ru/"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Заполярный"
+      },
+      {
+        "id": "ru-severomorsk-nikel-saint-tryphon",
+        "parent": "ru-severomorsk",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of St Tryphon of Pechenga",
+        "local": "Церковь преподобного Трифона Печенгского",
+        "seat": "Nikel",
+        "address": [
+          "ул. Бредова, 14",
+          "п. Никель, Мурманская область"
+        ],
+        "sources": [
+          "https://severeparh.ru/xramy/",
+          "https://tryphon.cerkov.ru/kontakty/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://tryphon.cerkov.ru/",
+        "phones": [
+          "+7 815 543-37-70"
+        ],
+        "emails": [
+          "tryfon@bk.ru"
+        ],
+        "contact_sources": [
+          "https://tryphon.cerkov.ru/kontakty/"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Никель"
+      },
+      {
+        "id": "ru-severomorsk-varzuga-dormition",
+        "parent": "ru-severomorsk",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Dormition of the Theotokos",
+        "local": "Храм Успения Пресвятой Богородицы",
+        "seat": "Varzuga",
+        "address": [
+          "ул. Успенская, д. 37",
+          "с. Варзуга, Терский р-н, Мурманская обл."
+        ],
+        "sources": [
+          "https://severeparh.ru/xramy/",
+          "https://varzuga.cerkov.ru/",
+          "https://severeparh.ru/duxovensto/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://varzuga.cerkov.ru/",
+        "phones": [
+          "+7 911 311-27-47"
+        ],
+        "emails": [
+          "melaniya99@mail.ru"
+        ],
+        "contact_sources": [
+          "https://varzuga.cerkov.ru/"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Варзуга"
+      },
+      {
+        "id": "ru-severomorsk-chavanga-archangel-michael",
+        "parent": "ru-severomorsk",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Archangel Michael",
+        "local": "Церковь святого Архистратига Михаила",
+        "seat": "Chavanga",
+        "address": [
+          "д. 65",
+          "с. Чаваньга, Терский р-н, Мурманская обл."
+        ],
+        "sources": [
+          "https://severeparh.ru/xramy/",
+          "https://chavanga.cerkov.ru/",
+          "https://severeparh.ru/duxovensto/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://chavanga.cerkov.ru/",
+        "locality": "Чаваньга"
+      },
+      {
+        "id": "ru-severomorsk-kuzomen-meeting-of-the-lord",
+        "parent": "ru-severomorsk",
+        "country": "RU",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Meeting of the Lord",
+        "local": "Церковь Сретения Господня",
+        "seat": "Kuzomen",
+        "address": [
+          "д. 22",
+          "с. Кузомень, Терский р-н, Мурманская обл."
+        ],
+        "sources": [
+          "https://severeparh.ru/xramy/",
+          "https://kuzomen.cerkov.ru/",
+          "https://severeparh.ru/duxovensto/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://kuzomen.cerkov.ru/",
+        "locality": "Кузомень"
+      },
+      {
+        "id": "ru-severomorsk-luostari-holy-trinity-tryphon-monastery",
+        "parent": "ru-severomorsk",
+        "country": "RU",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Holy Trinity St Tryphon of Pechenga Monastery",
+        "local": "Свято-Троицкий Трифонов Печенгский мужской монастырь",
+        "seat": "Luostari",
+        "address": [
+          "Трифонов Печенгский монастырь",
+          "н.п. Луостари, Печенгский р-н, Мурманская область"
+        ],
+        "sources": [
+          "https://severeparh.ru/monastyri/",
+          "https://trifon-luostari.cerkov.ru/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://trifon-luostari.cerkov.ru/",
+        "emails": [
+          "trifonov.monastyr@yandex.ru",
+          "Trifon-Luostari@yandex.ru"
+        ],
+        "contact_sources": [
+          "https://severeparh.ru/monastyri/",
+          "https://trifon-luostari.cerkov.ru/informaciya-dlya-palomnikov-i-trudnikov/"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Луостари"
+      }
     ]
   }
 }

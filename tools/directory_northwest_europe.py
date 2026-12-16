@@ -658,9 +658,9 @@ def build():
         else:
             payload["countries"] = scope
     row_count = sum(len(p["rows"]) for p in payloads.values())
-    if len(payloads) != 481 or row_count != 38895:
+    if len(payloads) != 484 or row_count != 38924:
         raise ValueError(
-            "combined country branches must publish 481 parents and 38895 "
+            "combined country branches must publish 484 parents and 38924 "
             "rows, got %d parents and %d rows" %
             (len(payloads), row_count))
     return dict(sorted(payloads.items()))
