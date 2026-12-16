@@ -4,13 +4,13 @@
   "checked": "2026-12-16",
   "jurisdictions": {
     "ru-kaliningrad": {
-      "published": 47,
+      "published": 64,
       "sources": [
         "https://patriarchia.ru/church/orgs/org-ru/org/253",
         "https://kdeparh.ru/blagochiniya-i-xramy/xramy/",
         "https://kdeparh.ru/poisk-po-xramu/"
       ],
-      "scope": "Two verified groups of public worship sites under the Kaliningrad Diocese. The Baltiysk Patriarchal metochion is published separately.",
+      "scope": "Current public Kaliningrad diocesan locations verified in three roster groups. Directly Patriarchal bodies and their dependent worship sites are linked under the Moscow Patriarchate.",
       "raw_roster_cards": 86,
       "worship_links_in_secondary_index": 53,
       "notes": [
@@ -1215,7 +1215,489 @@
       "reconciliations": [
         "The diocesan account describes the Prophet Elijah and Holy Trinity church buildings at the same address in Vzmorye. Holy Trinity is an additional worship site of the parish with its own service schedule.",
         "The Baltiysk Cathedral of St George and Patriarchal Metochion of St Alexander Nevsky are separate sites at separate addresses."
-      ]
+      ],
+      "final_held_review": {
+        "published_diocesan_sites": 64,
+        "new_location_ids": [
+          "ru-kaliningrad-kaliningrad-saint-panteleimon",
+          "ru-kaliningrad-medvedevka-saint-john-warrior",
+          "ru-kaliningrad-svetlogorsk-joy-of-all-who-sorrow",
+          "ru-kaliningrad-otradnoye-pochaev-icon",
+          "ru-kaliningrad-kaliningrad-saint-zechariah-saint-elizabeth",
+          "ru-kaliningrad-russkoye-saint-john-russian",
+          "ru-kaliningrad-kaliningrad-bus-station-unfailing-cup-chapel",
+          "ru-kaliningrad-guryevsk-all-saints",
+          "ru-kaliningrad-kaliningrad-merciful-mother-of-god",
+          "ru-kaliningrad-laskino-life-giving-spring",
+          "ru-kaliningrad-lugovoye-nativity-saint-john-baptist",
+          "ru-kaliningrad-kaliningrad-praise-of-the-mother-of-god",
+          "ru-kaliningrad-svetlogorsk-saint-john-the-theologian",
+          "ru-kaliningrad-tsvetkovo-saint-dimitry-donskoy",
+          "ru-kaliningrad-kaliningrad-unbreakable-wall-chapel",
+          "ru-kaliningrad-nivenskoye-inexhaustible-chalice",
+          "ru-kaliningrad-dobrino-seraphim-diveyevo-tenderness-icon",
+          "ru-kaliningrad-kostrovo-saint-seraphim-of-vyritsa"
+        ],
+        "complex_roster_review": {
+          "v": 1,
+          "country": "RU",
+          "checked": "2026-12-16",
+          "authority": "https://patriarchia.ru/church/orgs/org-ru/org/253",
+          "roster": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/",
+          "scope": "The 26 complex cards held in the previous Kaliningrad diocesan roster audit.",
+          "counts": {
+            "verified public worship location": 6,
+            "institutional site outside public directory": 15,
+            "duplicate institutional site outside public directory": 3,
+            "held for distinct chapel identity and public access": 1,
+            "held for public opening": 1
+          },
+          "roster_dispositions": [
+            {
+              "card": "t33494",
+              "name": "Храм Александра Невского при в/ч 06017",
+              "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33494",
+              "status": "institutional site outside public directory",
+              "why": "Current diocesan roster identifies a worship space inside a military or military medical institution. It does not establish public visitation as a parish worship site."
+            },
+            {
+              "card": "t33492",
+              "name": "Храм Александра Невского при в/ч 21979",
+              "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33492",
+              "status": "duplicate institutional site outside public directory",
+              "why": "The source roster repeats t28865 at the same dedication and address. The dedicated card and a school group's organized historic visit both identify a military compound. An organized visit does not establish ordinary public worship access.",
+              "evidence": [
+                "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t28865",
+                "https://infourok.ru/material.html?mid=55322"
+              ]
+            },
+            {
+              "card": "t33500",
+              "name": "Храм Илии Муромца при КПИ ФСБ России",
+              "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33500",
+              "status": "institutional site outside public directory",
+              "why": "Current diocesan roster identifies a worship space inside a military or military medical institution. It does not establish public visitation as a parish worship site."
+            },
+            {
+              "card": "t33499",
+              "name": "Храм Илии пророка при в/ч 42988",
+              "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33499",
+              "status": "institutional site outside public directory",
+              "why": "Current diocesan roster identifies a worship space inside a military or military medical institution. It does not establish public visitation as a parish worship site."
+            },
+            {
+              "card": "t33498",
+              "name": "Храм Николая Чудотворца при в/ч 20963",
+              "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33498",
+              "status": "institutional site outside public directory",
+              "why": "Current diocesan roster identifies a worship space inside a military or military medical institution. It does not establish public visitation as a parish worship site."
+            },
+            {
+              "card": "t33490",
+              "name": "Храм прав. воина Феодора Ушакова при Балтийском военно-морском институте",
+              "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33490",
+              "status": "institutional site outside public directory",
+              "why": "Current diocesan roster identifies a worship space inside a military or military medical institution. It does not establish public visitation as a parish worship site."
+            },
+            {
+              "card": "t33495",
+              "name": "Храм прав. воина Феодора Ушакова при в/ч 10617",
+              "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33495",
+              "status": "institutional site outside public directory",
+              "why": "Current diocesan roster identifies a worship space inside a military or military medical institution. It does not establish public visitation as a parish worship site."
+            },
+            {
+              "card": "t33496",
+              "name": "Храм прав. воина Феодора Ушакова при в/ч 20829",
+              "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33496",
+              "status": "institutional site outside public directory",
+              "why": "Current diocesan roster identifies a worship space inside a military or military medical institution. It does not establish public visitation as a parish worship site."
+            },
+            {
+              "card": "t33491",
+              "name": "Храм прав. воина Феодора Ушакова при ФГБУ 1409 военно-морской клинический госпиталь МО РФ",
+              "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33491",
+              "status": "institutional site outside public directory",
+              "why": "Current diocesan roster identifies a worship space inside a military or military medical institution. It does not establish public visitation as a parish worship site. The same hospital chapel appears as dependent card t7855."
+            },
+            {
+              "card": "t33497",
+              "name": "Храм свт. Луки Войно-Ясенецкого при ФГКУ 1409 военно-морской клинический госпиталь",
+              "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33497",
+              "status": "institutional site outside public directory",
+              "why": "Current diocesan roster identifies a worship space inside a military or military medical institution. It does not establish public visitation as a parish worship site."
+            },
+            {
+              "card": "t33493",
+              "name": "Храм Сорока мучеников Севастийских при в/ч 13068",
+              "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33493",
+              "status": "institutional site outside public directory",
+              "why": "The card specifies a military chaplaincy site but gives the civilian Protection parish's address, phone and email. Keep the existing distinct Protection parish as the public listing. The chaplaincy building or public access is not independently established.",
+              "evidence": [
+                "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t28806"
+              ]
+            },
+            {
+              "card": "t8744",
+              "name": "Храм иконы Божией Матери «Неупиваемая Чаша» п. Нивенское",
+              "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8744",
+              "status": "verified public worship location",
+              "why": "The old parish profile explicitly describes its Kaliningradskaya 20 premises as temporary. The 2026 diocesan public schedule specifies Pobedy 8B for the same dedication and town, where the diocese confirms Easter worship. The May 2026 feast confirms the rector matches the parish contact page. Use the diocesan public-service address.",
+              "evidence": [
+                "https://vesti-kaliningrad.ru/kaliningradskaya-eparhiya-opublikovala-raspisanie-bogoslosluzhenij-pashi-hristovoj-2026-goda-i-grafik-osvyashheniya-pashalnoj-snedi/",
+                "https://kdeparh.ru/prestolnyj-prazdnik-xrama-otmetili-v-nivenskom/",
+                "https://nivenskoe.cerkov.ru/",
+                "https://kdeparh.ru/pasxa-xristova-v-xrame-pos-nivenskoe/"
+              ],
+              "id": "ru-kaliningrad-nivenskoye-inexhaustible-chalice"
+            },
+            {
+              "card": "t28865",
+              "name": "Храм Александра Невского г. Калининград",
+              "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t28865",
+              "status": "duplicate institutional site outside public directory",
+              "why": "The name-only city card repeats the Alexander Nevsky military chapel on t33492. Parent parish attribution indicates pastoral attachment and does not create a separate building or establish ordinary visitor access.",
+              "evidence": [
+                "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33492"
+              ]
+            },
+            {
+              "card": "t8742",
+              "name": "Храм Димитрия Донского",
+              "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8742",
+              "status": "verified public worship location",
+              "why": "The current cemetery operator identifies the dedicated church and publicly open cemetery. The diocesan account documents Liturgy and funerals. The 2026 Orthodox broadcaster confirms the same priest serves this and the Novosyolovo parish. The diocesan attachment is retained. The duplicated telephone is malformed and the cemetery telephone belongs to the operator.",
+              "evidence": [
+                "https://cvetkovskoe.ru/",
+                "https://kdeparh.ru/sostoyalas-osvyashhenie-kolokola-xrama-sv-kn-dimitriya-donskogo/",
+                "https://rutube.ru/video/ce2a0de59ae0674f43e4085ee240d7e2/?playlist=1816819"
+              ],
+              "id": "ru-kaliningrad-tsvetkovo-saint-dimitry-donskoy"
+            },
+            {
+              "card": "t35998",
+              "name": "Часовня иконы Божией Матери «Нерушимая Стена»",
+              "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t35998",
+              "status": "verified public worship location",
+              "why": "The diocesan roster links the Orthodox chapel to Holy Cross Cathedral. The Orthodox Palestine Society confirms a separate Orthodox chapel visited for pilgrimage, and the current architectural directory and public listings confirm its location inside the historic cathedral. It is a public prayer site; the cultural venue's phone, email and website are not chapel contacts.",
+              "evidence": [
+                "https://sobory.ru/article/?object=32664",
+                "https://www.ippo.ru/pilgrimage/article/chleny-kiprskogo-otdeleniya-ippo-posetili-pridel-i-408184",
+                "https://yandex.com/maps/22/kaliningrad/house/ulitsa_kanta_1/ZkkYcwZhQUQAQFtufXtxd3hnZw%3D%3D/inside/",
+                "https://sobor39.ru/contacts/"
+              ],
+              "id": "ru-kaliningrad-kaliningrad-unbreakable-wall-chapel"
+            },
+            {
+              "card": "t35999",
+              "name": "Часовня св. Елисаветы Феодоровны (Больничная часовня преподобномученицы Елисаветы)",
+              "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t35999",
+              "status": "institutional site outside public directory",
+              "why": "The official card describes a hospital chapel dependent on Holy Cross Cathedral. A regular public service or open chapel-access notice was not established."
+            },
+            {
+              "card": "t7940",
+              "name": "Часовня Смоленской иконы Божией Матери «Одигитрия»",
+              "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t7940",
+              "status": "held for distinct chapel identity and public access",
+              "why": "The August 2026 worship and Easter notices continue to name the existing Transfiguration Church at Moskovskaya 40A, while the Hodegetria roster card points to the same address, a different pastoral attachment and mixed parent contacts. No separate publicly accessible chapel at this site was established. The railway-station Hodegetria and the currently scheduled chapel in Morskoye are different locations.",
+              "evidence": [
+                "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t28646",
+                "https://vesti-kaliningrad.ru/kaliningradskaya-eparhiya-opublikovala-raspisanie-bogoslosluzhenij-pashi-hristovoj-2026-goda-i-grafik-osvyashheniya-pashalnoj-snedi/"
+              ]
+            },
+            {
+              "card": "t8746",
+              "name": "Храм Серафимо-Дивеевской иконы Божией Матери «Умиление» п. Добрино",
+              "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8746",
+              "status": "verified public worship location",
+              "why": "The August 2026 diocesan public patronal-feast announcement names this church at Polevaya, as do the 2022 diocesan notice and parish profile. The parent church's embedded parish map supplies an exact pin. The organization registration address is different. The own profile still identifies deceased rector Alexander Proskuryakov, so its personal contacts and the stale homepage are withheld.",
+              "evidence": [
+                "https://kdeparh.ru/anons-prestolnye-prazdniki-v-avguste-2/",
+                "https://dobrino.cerkov.ru/",
+                "https://kdeparh.ru/anons-prestolnye-prazdniki-v-avguste/",
+                "https://cherneparh.ru/2021/04/20/otoshel-ko-gospodu-ierej-aleksandr-proskuryakov/"
+              ],
+              "id": "ru-kaliningrad-dobrino-seraphim-diveyevo-tenderness-icon"
+            },
+            {
+              "card": "t33580",
+              "name": "Храм Сергия Радонежского Калининградская область, г. Светлогорск (Светлогорск)",
+              "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33580",
+              "status": "verified public worship location",
+              "why": "An October 2026 diocesan report explicitly identifies this as the same church begun as Saint Sergius and later consecrated to Saint John. The 2026 diocesan Pascha schedule names Saint John and gives 3A; the December public notice calls the same site 3 building 1. The site still uses the original dedication and its contact page matches the diocesan roster and the same rector surnamed Gubarev.",
+              "evidence": [
+                "https://kdeparh.ru/palomnichestvo-k-morskim-beregam-chast-2/",
+                "https://vesti-kaliningrad.ru/kaliningradskaya-eparhiya-opublikovala-raspisanie-bogoslosluzhenij-pashi-hristovoj-2026-goda-i-grafik-osvyashheniya-pashalnoj-snedi/",
+                "https://kdeparh.ru/xram-prp-sergiya-radonezhskogo-g-svetlogorska/",
+                "https://infobaltica.ru/?action=view&id=146907&module=articles"
+              ],
+              "id": "ru-kaliningrad-svetlogorsk-saint-john-the-theologian"
+            },
+            {
+              "card": "t36458",
+              "name": "Молельная комната во имя Иоанна Милостивого при Доме пристарелых",
+              "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t36458",
+              "status": "institutional site outside public directory",
+              "why": "The diocesan roster names a room inside an elder-care institution and attaches it to the Tikhvin church. The late-2026 diocesan article confirms the rector served residents and gave Communion to those present, without stating routine access to the room for nonresidents.",
+              "evidence": [
+                "https://kdeparh.ru/"
+              ]
+            },
+            {
+              "card": "t8199",
+              "name": "Храм Серафима Саровского",
+              "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8199",
+              "status": "institutional site outside public directory",
+              "why": "The diocesan card places this chapel in a correctional facility and attaches it to the Archangel Gabriel church. No documented regular public visitor access."
+            },
+            {
+              "card": "t21920",
+              "name": "Прп. Серафима Вырицкого",
+              "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t21920",
+              "status": "verified public worship location",
+              "why": "The diocese published a public invitation with transport and reported the October 2026 liturgy. The photographed church is identified by Sobory at Prokhladnaya 2A. The civic registration address is a different address; the diocesan card attaches the worship location to the Baltiysk Patriarchal metochion.",
+              "evidence": [
+                "https://kdeparh.ru/prestolnyj-prazdnik-xrama-otmetili-v-kostrovo/",
+                "https://sobory.ru/article/?object=54204",
+                "https://kdeparh.ru/anons-prestolnyj-prazdnik-xrama-v-pos-kostrovo/"
+              ],
+              "id": "ru-kaliningrad-kostrovo-saint-seraphim-of-vyritsa"
+            },
+            {
+              "card": "t35560",
+              "name": "Храм Марии Египетской Калининград",
+              "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t35560",
+              "status": "held for public opening",
+              "why": "The parish's site and email were confirmed. The diocesan account dated June 2025 says the church under construction on V. Marienko Street is expected to open for parishioners in 2027. A 2023 patronal service on the construction site and the active parish organization do not confirm a currently open worship site.",
+              "evidence": [
+                "https://stmaria.cerkov.ru/kontakty/",
+                "https://kdeparh.ru/mitropolit-serafim-gubernator-regiona-posetili-stroyashhijsya-xram-na-ul-v-marienko/",
+                "https://kdeparh.ru/prestolnyj-prazdnik-otmetili-v-stroyashhemsya-xrame-v-chest-prepodobnoj-marii-egipetskoj/"
+              ]
+            },
+            {
+              "card": "t8242",
+              "name": "Храм Анастасии Узорешительницы",
+              "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8242",
+              "status": "institutional site outside public directory",
+              "why": "The address is the correctional institution, and the diocesan card gives the existing Saint George parish as the pastoral attachment. No regular public access was established.",
+              "evidence": [
+                "https://kaliningrad.ouuo.ru/cat--ispravitelnoe-uchrejdenie/"
+              ]
+            },
+            {
+              "card": "t7855",
+              "name": "Храм прав. воина Феодора Ушакова",
+              "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t7855",
+              "status": "duplicate institutional site outside public directory",
+              "why": "The Saint Feodor dedication and address match hospital chapel card t33491. Pastoral attachment to the Gerasim parish is additional metadata for the same institutional worship site.",
+              "evidence": [
+                "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33491"
+              ]
+            },
+            {
+              "card": "t14809",
+              "name": "Храм Ксении Петербургской",
+              "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t14809",
+              "status": "institutional site outside public directory",
+              "why": "The diocese identifies this as a perinatal-center chapel served by Saint Andrew clergy. Other diocesan confirmation describes pastoral care for patients in the chapel. Historical hours do not establish current public access and no independent chapel phone confirmed the malformed roster number.",
+              "evidence": [
+                "https://kdeparh.ru/2015/04/11/",
+                "https://cherneparh.ru/2021/11/30/vstrecha-v-perinatalnom-centre/"
+              ]
+            }
+          ]
+        },
+        "ordinary_roster_review": {
+          "v": 1,
+          "country": "RU",
+          "checked": "2026-12-16",
+          "scope": "All 15 cards classified as ordinary follow-up and six additional current public places found in primary diocesan records.",
+          "ordinary_cards_reviewed": 15,
+          "ordinary_cards_verified_for_publication": 6,
+          "ordinary_cards_held": 9,
+          "additional_rows_outside_broad_roster": 6,
+          "dispositions": [
+            {
+              "card": "t8725",
+              "status": "held for public access",
+              "why": "The city hospital occupies Shkolnaya 8. The diocesan card gives the dependent church but no public service or access instructions.",
+              "sources": [
+                "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8725",
+                "https://base.garant.ru/401561116/"
+              ]
+            },
+            {
+              "card": "t8155",
+              "status": "held for public access",
+              "why": "Letnyaya 3-5 is Central City Clinical Hospital. The dependent church has no current published public access. It is distinct from the already listed Cosmas and Damian church on Kartasheva 85.",
+              "sources": [
+                "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8155",
+                "https://1spbgmu.ru/sveden/common",
+                "https://kosma.cerkov.ru/"
+              ]
+            },
+            {
+              "card": "t8243",
+              "status": "verified for publication",
+              "why": "Diocesan roster and current architectural catalogue match the active chapel inside the public Kaliningrad bus station. Station operator confirms the street address. Contact channels for the general bus station are not chapel contacts.",
+              "sources": [
+                "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8243",
+                "https://sobory.ru/article/?object=54535",
+                "https://avl39.ru/contacts/"
+              ],
+              "row_id": "ru-kaliningrad-kaliningrad-bus-station-unfailing-cup-chapel"
+            },
+            {
+              "card": "t36000",
+              "status": "held for public access",
+              "why": "Frunze 48 is the regional infectious diseases hospital. Current public access to the hospital chapel was not established.",
+              "sources": [
+                "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t36000",
+                "https://www.klgd.ru/construction/public/68_pz_pp-moskovskiy-klinicheskaya.pdf#page=39"
+              ]
+            },
+            {
+              "card": "t8619",
+              "status": "verified for publication",
+              "why": "The dependent memorial church has a distinct exact address in the diocese's roster. The parent parish has a dedicated public page and its telephone matches the number printed on this child's own card.",
+              "sources": [
+                "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8619",
+                "https://hram-serafim.ru/chasovnya-pamyatnik/",
+                "https://hram-serafim.ru/kontakty/"
+              ],
+              "row_id": "ru-kaliningrad-svetlogorsk-joy-of-all-who-sorrow"
+            },
+            {
+              "card": "t8751",
+              "status": "verified for publication",
+              "why": "The diocese describes a public congregation at the war memorial in 2014 and records its feast liturgy again in August 2026. The roster identifies its worship location and telephone.",
+              "sources": [
+                "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8751",
+                "https://kdeparh.ru/prestolnyj-prazdnik-xrama-ioanna-voina-otmetili-v-medvedevke/",
+                "https://kdeparh.ru/prestolnyj-prazdnik-v-medvedevke/"
+              ],
+              "row_id": "ru-kaliningrad-medvedevka-saint-john-warrior"
+            },
+            {
+              "card": "t8621",
+              "status": "verified for publication",
+              "why": "The parent parish explicitly says the care-centre church is open to all residents of Otradnoye. The centre confirms active weekly and feast services at this address.",
+              "sources": [
+                "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8621",
+                "https://hram-serafim.ru/domovyj-hram-v-ssots-mechta/",
+                "https://mechta39.ru/o-nas/dlya-vashego-dosuga/"
+              ],
+              "row_id": "ru-kaliningrad-otradnoye-pochaev-icon"
+            },
+            {
+              "card": "t20283",
+              "status": "held for public access",
+              "why": "Diocesan reporting identifies a military chapel. No current ordinary civilian access or visitor instructions found.",
+              "sources": [
+                "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t20283",
+                "https://kdeparh.ru/2014/03/"
+              ]
+            },
+            {
+              "card": "t8237",
+              "status": "held for public access",
+              "why": "The address is the Avtotor factory complex. No public worship or visitor arrangements are stated by the diocesan roster, the parent parish, or the site operator.",
+              "sources": [
+                "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8237",
+                "https://www.avtotor.ru/rabota/aktualnye-vakansii",
+                "https://kosma.cerkov.ru/"
+              ]
+            },
+            {
+              "card": "t8381",
+              "status": "held for current public worship",
+              "why": "The diocesan card gives Yantarnaya 10 and St George as parent. Current public services and a direct contact for the dependent site could not be verified. A property record alone is not evidence of worship.",
+              "sources": [
+                "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8381",
+                "https://georg39.cerkov.ru/",
+                "https://service.garant.ru/objects/2023/06/f690229642a2b8bc66e9fbb05793266b/1.pdf#page=185"
+              ]
+            },
+            {
+              "card": "t8218",
+              "status": "held for current public worship",
+              "why": "Bazhenova 4 is an educational campus. A 2020 account reported St Irene separately from the later church project near Tulskaya 57. The current public status of the former campus worship location remains unconfirmed.",
+              "sources": [
+                "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8218",
+                "https://org.kku39.ru/sveden/objects/cabinets/study_rooms.html",
+                "https://ruwest.ru/news/100770/"
+              ]
+            },
+            {
+              "card": "t8238",
+              "status": "held for public access",
+              "why": "Nevskogo 90 is the municipal emergency hospital. The diocesan card lists an attached chapel, without current public entry or service evidence.",
+              "sources": [
+                "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8238",
+                "https://www.klgd.ru/press/news/detail.php?ID=106067&print=Y"
+              ]
+            },
+            {
+              "card": "t8608",
+              "status": "held for current public worship",
+              "why": "Ivannikova 18 is the diocesan administrative building. The roster supplies general deanery contact channels. No current public schedule or ordinary visitor access was verified for this house chapel.",
+              "sources": [
+                "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8608",
+                "https://kdeparh.ru/kontakty/"
+              ]
+            },
+            {
+              "card": "t8216",
+              "status": "verified for publication",
+              "why": "The independent parish's own website confirms worship address and the telephone published by the diocese, and answers at its HTTPS address.",
+              "sources": [
+                "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8216",
+                "https://panteleimon39.cerkov.ru/"
+              ],
+              "row_id": "ru-kaliningrad-kaliningrad-saint-panteleimon"
+            },
+            {
+              "card": "t14808",
+              "status": "verified for publication",
+              "why": "The diocesan announcement gives the exact second-floor address for the September 2026 public service. A separate diocesan report confirms worship at the former hospital complex.",
+              "sources": [
+                "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t14808",
+                "https://kdeparh.ru/anons-prestolnyj-prazdnik-xrama-zaxarii-elisavety-v-kaliningrade/",
+                "https://kdeparh.ru/xram-na-ulice-kirpichnoj/"
+              ],
+              "row_id": "ru-kaliningrad-kaliningrad-saint-zechariah-saint-elizabeth"
+            }
+          ],
+          "additional_sources": [
+            {
+              "row_id": "ru-kaliningrad-russkoye-saint-john-russian",
+              "why": "Officially approved temporary church. Monthly public worship is confirmed by the current diocesan service report and the exact site is opposite the memorial in Russkoye."
+            },
+            {
+              "row_id": "ru-kaliningrad-guryevsk-all-saints",
+              "why": "The diocese's current service announcements or the 2026 published Easter schedule locate this public place of worship."
+            },
+            {
+              "row_id": "ru-kaliningrad-kaliningrad-merciful-mother-of-god",
+              "why": "The 2024 schedule uses St Natalia at the identical Orudiynaya 6B worship address. The 2026 diocesan schedule and current institutional title use the Merciful Icon. Keep this as one worship place."
+            },
+            {
+              "row_id": "ru-kaliningrad-laskino-life-giving-spring",
+              "why": "The diocese's current service announcements or the 2026 published Easter schedule locate this public place of worship."
+            },
+            {
+              "row_id": "ru-kaliningrad-lugovoye-nativity-saint-john-baptist",
+              "why": "The diocese's current service announcements or the 2026 published Easter schedule locate this public place of worship."
+            },
+            {
+              "row_id": "ru-kaliningrad-kaliningrad-praise-of-the-mother-of-god",
+              "why": "The diocese's current service announcements or the 2026 published Easter schedule locate this public place of worship."
+            }
+          ]
+        }
+      }
     },
     "ru-murmansk": {
       "sources": [
@@ -1382,13 +1864,16 @@
       "scope": "First verified public worship locations across nine communities in the Severomorsk Diocese."
     },
     "russia": {
-      "published": 1,
+      "published": 2,
       "sources": [
         "https://patriarchia.ru/documents/synod/2010/article/96601",
         "https://xn--80aac3afgef8ari3a.xn--p1ai/",
         "https://kdeparh.ru/prestolnyj-prazdnik-otmetili-na-patriarshem-podvore-2/"
       ],
-      "scope": "The Holy Synod's register places the Baltiysk St Alexander Nevsky metochion directly under the Moscow Patriarchate."
+      "scope": "The Holy Synod's register places the Baltiysk St Alexander Nevsky metochion directly under the Moscow Patriarchate.",
+      "dependent_worship_sites": [
+        "The Diocese of Kaliningrad explicitly identifies Kostrovo St Seraphim of Vyritsa as affiliated with the Baltiysk Patriarchal metochion."
+      ]
     }
   },
   "karelia_second_group_audit": {
