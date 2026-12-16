@@ -1078,6 +1078,19 @@
     ],
     "site": "https://tapakirik.ee/et"
   },
+  "ee-ekok-hram-v-chest-svyashhennomuchenika-ioanna-kochurova-narva": {
+    "checked": "2026-12-16",
+    "address": [
+      "Madise tn 4",
+      "20308 Narva, Ida-Viru maakond"
+    ],
+    "address_source": "https://www.narva.ee/elukeskkond-ehitus-transport/maakorraldus/narva-linna-tanavad",
+    "sources": [
+      "https://et.orthodox.ee/parishes/hram-v-chest-svyashhennomuchenika-ioanna-kochurova-narva/",
+      "https://www.narva.ee/elukeskkond-ehitus-transport/maakorraldus/narva-linna-tanavad",
+      "https://enda.ehis.ee/avalik/avalik/oppeasutus/OppeasutusKuva.faces?id=722"
+    ]
+  },
   "ee-ekok-hram-v-chest-svyatitelya-nikolaya-arhiepiskopa-mir-likijskih-chudotvorcza-yaama": {
     "contact_checked": "2026-12-16",
     "contact_sources": [
@@ -1292,6 +1305,17 @@
     ],
     "emails": [
       "sobor@narvasobor.ee"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "Masina tn 4",
+      "20308 Narva, Ida-Viru maakond"
+    ],
+    "address_source": "https://visitnarva.ee/activities/cathedral-of-the-resurrection-of-the-lord/",
+    "sources": [
+      "https://et.orthodox.ee/parishes/voskresenskij-kafedralnyj-sobor-narva/",
+      "https://visitnarva.ee/activities/cathedral-of-the-resurrection-of-the-lord/",
+      "https://www.riigiteataja.ee/akt/129082023003"
     ]
   },
   "ee-kirikla-monastery": {

@@ -24,6 +24,18 @@
       "https://ort.fi/ilomantsi/yhteystiedot/"
     ]
   },
+  "fi-ivalo-saint-nicholas": {
+    "phones": [
+      "+358 40 539 7131"
+    ],
+    "emails": [
+      "rauno.pietarinen@ort.fi"
+    ],
+    "contact_sources": [
+      "https://www.ortlappi.fi/ota-yhteys/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "fi-joensuu-parish": {
     "phones": [
       "+358 400 397 900"
@@ -60,6 +72,60 @@
       "https://ort.fi/kajaani/"
     ]
   },
+  "fi-kalajoki-saint-nicholas": {
+    "emails": [
+      "sabina.sipilae@gmail.com"
+    ],
+    "contact_sources": [
+      "https://sarkkainkappeli.fi/contact/",
+      "https://pohjoissuomenortodoksinenseurakunta.fi/JUMALANPALVELUKSET/KALAJOKI/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Matkailutie 249",
+      "85100 Kalajoki"
+    ],
+    "sources": [
+      "https://pohjoissuomenortodoksinenseurakunta.fi/JUMALANPALVELUKSET/KALAJOKI/",
+      "https://sarkkainkappeli.fi/contact/"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://sarkkainkappeli.fi/",
+    "phones": [
+      "+358 44 2621022"
+    ]
+  },
+  "fi-kemi-nativity-saint-john": {
+    "address": [
+      "Lehtokatu 31",
+      "94100 Kemi"
+    ],
+    "sources": [
+      "https://pohjoissuomenortodoksinenseurakunta.fi/JUMALANPALVELUKSET/KEMI/",
+      "https://visitkemi.fi/kohde/kemin-ortodoksinen-kirkko/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+358 40 960 0855"
+    ],
+    "contact_sources": [
+      "https://pohjoissuomenortodoksinenseurakunta.fi/JUMALANPALVELUKSET/KEMI/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "fi-kokkola-saints-simeon-anna": {
+    "phones": [
+      "+358 400 423 853"
+    ],
+    "emails": [
+      "johannamraunio@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.vaasaort.com/jumalanpalvelukset.html",
+      "https://www.vaasaort.com/gudstjaumlnster-i-foumlrsamlingen.html"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "fi-kuopio-parish": {
     "phones": [
       "+358 50 0574 443"
@@ -71,6 +137,17 @@
     "contact_sources": [
       "https://ortkuopio.fi/ota-yhteytta/laita-viesti-tai-soita-suoraan/"
     ]
+  },
+  "fi-kuusamo-orthodox-worship-site": {
+    "address": [
+      "Kirkkotie 1 B",
+      "93600 Kuusamo"
+    ],
+    "sources": [
+      "https://pohjoissuomenortodoksinenseurakunta.fi/JUMALANPALVELUKSET/KUUSAMO/",
+      "https://kuusamonseurakunta.fi/tietoa-meista/kirkot-tilat-ja-hautausmaat/seurakuntatalo-takkahuone/"
+    ],
+    "checked": "2026-12-16"
   },
   "fi-lapland-chapel-parish": {
     "phones": [
@@ -85,6 +162,18 @@
       "https://ort.fi/ota-yhteytta/"
     ]
   },
+  "fi-lapua-saint-seraphim": {
+    "phones": [
+      "+358 45 354 2648"
+    ],
+    "emails": [
+      "markus.happo@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.vaasaort.com/jumalanpalvelukset.html"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "fi-lintula-monastery": {
     "phones": [
       "+358 40 485 7603"
@@ -96,6 +185,42 @@
     "contact_sources": [
       "https://www.lintulanluostari.fi/matkailupalvelut/"
     ]
+  },
+  "fi-muhos-ankkuri-worship-site": {
+    "phones": [
+      "+358 44 9847748"
+    ],
+    "contact_sources": [
+      "https://pohjoissuomenortodoksinenseurakunta.fi/JUMALANPALVELUKSET/MUHOS/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Valtatie 17",
+      "91500 Muhos"
+    ],
+    "sources": [
+      "https://pohjoissuomenortodoksinenseurakunta.fi/JUMALANPALVELUKSET/MUHOS/",
+      "https://www.posti.fi/en/service-points-on-map/posti-k-rauta-muhos"
+    ],
+    "checked": "2026-12-16"
+  },
+  "fi-muhos-koortila-worship-site": {
+    "phones": [
+      "+358 44 9847748"
+    ],
+    "contact_sources": [
+      "https://pohjoissuomenortodoksinenseurakunta.fi/JUMALANPALVELUKSET/MUHOS/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Koortilantie 30",
+      "91500 Muhos"
+    ],
+    "sources": [
+      "https://pohjoissuomenortodoksinenseurakunta.fi/JUMALANPALVELUKSET/MUHOS/",
+      "https://www.muhoksenseurakunta.fi/tapahtumat/2026-08-08/ekumeeninen-praasniekka"
+    ],
+    "checked": "2026-12-16"
   },
   "fi-northern-parish": {
     "phones": [
@@ -121,6 +246,64 @@
       "https://ort.fi/nurmes/yhteystiedot/"
     ]
   },
+  "fi-oulu-holy-trinity-cathedral": {
+    "phones": [
+      "+358 46 803 0250"
+    ],
+    "contact_sources": [
+      "https://pohjoissuomenortodoksinenseurakunta.fi/JUMALANPALVELUKSET/OULU/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "fi-pietarsaari-prophet-elijah-saint-anna": {
+    "phones": [
+      "+358 50 593 9148"
+    ],
+    "emails": [
+      "nananunnu@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.vaasaort.com/jumalanpalvelukset.html",
+      "https://www.vaasaort.com/gudstjaumlnster-i-foumlrsamlingen.html"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "fi-pori-saint-john-theologian": {
+    "phones": [
+      "+358 41 364 4336"
+    ],
+    "emails": [
+      "porin.kirkko@ort.fi"
+    ],
+    "contact_sources": [
+      "https://www.porinseuduntiistaiseura.fi/yhteystiedot/",
+      "https://www.tampereort.fi/pori"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "fi-raahe-pattijoki-worship-site": {
+    "address": [
+      "Koulutie 8",
+      "92140 Pattijoki"
+    ],
+    "sources": [
+      "https://pohjoissuomenortodoksinenseurakunta.fi/JUMALANPALVELUKSET/RAAHE/",
+      "https://www.raahenseurakunta.fi/tapahtumat/2026-10-12/nuorten-raamis"
+    ],
+    "checked": "2026-12-16"
+  },
+  "fi-rovaniemi-saint-andrew": {
+    "phones": [
+      "+358 400 178 744"
+    ],
+    "emails": [
+      "jaakko.vainio@ort.fi"
+    ],
+    "contact_sources": [
+      "https://www.ortlappi.fi/ota-yhteys/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "fi-saimaa-parish": {
     "phones": [
       "+358 40 502 1838"
@@ -132,6 +315,18 @@
     "contact_sources": [
       "https://www.ortsaimaa.net/varkaus-palvelukset"
     ]
+  },
+  "fi-seinajoki-protection-theotokos": {
+    "phones": [
+      "+358 40 686 1500"
+    ],
+    "emails": [
+      "henna.turkki@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.vaasaort.com/jumalanpalvelukset.html"
+    ],
+    "contact_checked": "2026-12-16"
   },
   "fi-southeast-parish": {
     "phones": [
@@ -169,6 +364,36 @@
       "https://www.tampereort.fi/yhteystiedot"
     ]
   },
+  "fi-tampere-saints-alexander-nicholas": {
+    "phones": [
+      "+358 50 557 0054"
+    ],
+    "emails": [
+      "mika.kangasaho@ort.fi"
+    ],
+    "contact_sources": [
+      "https://www.tampereort.fi/tilat"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "fi-tornio-saints-peter-paul": {
+    "address": [
+      "Lukiokatu 1",
+      "95400 Tornio"
+    ],
+    "sources": [
+      "https://pohjoissuomenortodoksinenseurakunta.fi/JUMALANPALVELUKSET/TORNIO/",
+      "https://haparandatornio.com/fi/service/tornion-ortodoksinen-kirkko-2/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+358 45 783 35 225"
+    ],
+    "contact_sources": [
+      "https://pohjoissuomenortodoksinenseurakunta.fi/JUMALANPALVELUKSET/TORNIO/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "fi-turku-parish": {
     "phones": [
       "+358 44 751 4423"
@@ -180,6 +405,17 @@
     "contact_sources": [
       "https://ort.fi/turku/ota-yhteytta/"
     ]
+  },
+  "fi-vaala-orthodox-worship-site": {
+    "address": [
+      "Järvikyläntie 3",
+      "91700 Vaala"
+    ],
+    "sources": [
+      "https://pohjoissuomenortodoksinenseurakunta.fi/JUMALANPALVELUKSET/MUHOS/",
+      "https://www.vaalanseurakunta.fi/kirkot-ja-tilat/vaalan-kirkko-ja-seurakuntakeskus"
+    ],
+    "checked": "2026-12-16"
   },
   "fi-vaasa-chapel-parish": {
     "phones": [
@@ -193,6 +429,18 @@
       "https://www.vaasaort.com/yhteystiedot.html"
     ]
   },
+  "fi-vaasa-saint-nicholas": {
+    "phones": [
+      "+358 50 341 5605"
+    ],
+    "emails": [
+      "raisa.e.haq@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.vaasaort.com/jumalanpalvelukset.html"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "fi-valamo-monastery": {
     "phones": [
       "+358 17 570 111"
@@ -204,5 +452,27 @@
     "contact_sources": [
       "https://valamo.fi/yhteystiedot"
     ]
+  },
+  "fi-varejoki-saint-tryphon": {
+    "phones": [
+      "+358 40 551 6051"
+    ],
+    "contact_sources": [
+      "https://pohjoissuomenortodoksinenseurakunta.fi/JUMALANPALVELUKSET/VAREJOKI/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "fi-vihanti-protection-theotokos": {
+    "phones": [
+      "+358 400 433 865",
+      "+358 449015367"
+    ],
+    "emails": [
+      "johannes.pulkkanen@ort.fi"
+    ],
+    "contact_sources": [
+      "https://pohjoissuomenortodoksinenseurakunta.fi/JUMALANPALVELUKSET/VIHANTI/"
+    ],
+    "contact_checked": "2026-12-16"
   }
 }

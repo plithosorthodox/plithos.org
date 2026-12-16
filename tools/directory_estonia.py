@@ -76,7 +76,7 @@ ENGLISH_NAMES = {
     "ee-eaok-sindi-jumalailmumise-kogudus": "Parish of the Theophany in Sindi",
     "ee-eaok-seli-tostamaa-puha-vassilius-suure-kogudus": "Parish of Saint Basil the Great in Seli-Tõstamaa",
     "ee-eaok-reomae-apostel-andrease-kogudus": "Parish of the Apostle Andrew in Reomäe",
-    "ee-eaok-parsama-puha-innokenti-kogudus": "Parish of Saint Innocent in Pärsama",
+    "ee-eaok-parsama-puha-innokenti-kogudus": "Church of Saint Innocent in Pärsama",
     "ee-eaok-parnu-issandamuutmise-kogudus": "Parish of the Transfiguration of the Lord in Pärnu",
     "ee-eaok-pootsi-kopu-puha-kolmainu-kogudus": "Parish of the Holy Trinity in Pootsi-Kõpu",
     "ee-eaok-piila-peaingel-miikaeli-kogudus": "Parish of the Archangel Michael in Piila",

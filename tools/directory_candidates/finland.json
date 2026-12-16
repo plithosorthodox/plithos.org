@@ -262,5 +262,218 @@
       "Vaasa uses the published office worker email on its own contact page. The national directory misspells the general mailbox.",
       "Keep office contacts at the parish or monastery and leave dependent worship-site contacts distinct."
     ]
+  },
+  "venue_review": {
+    "fi-northern-lapland-worship": {
+      "v": 1,
+      "country": "FI",
+      "checked": "2026-12-16",
+      "scope": "Published places of worship serving the Orthodox Parish of Northern Finland and the Orthodox Chapel Parish of Lapland. Administrative contact rows were handled separately.",
+      "totals": {
+        "new": 1,
+        "updated": 13,
+        "phone_rows": 10,
+        "email_rows": 4,
+        "new_own_site_rows": 1,
+        "exact_address_rows": 8
+      },
+      "dispositions": [
+        {
+          "site": "Official Lapland-owned sacred sites",
+          "status": "all five already listed",
+          "evidence": "The official roster gives four churches and one chapel. Each was matched by identity and address to fi-oulu. Historic opening limitation at Nellim specifically dates to summer 2020, so it is not treated as the current visitor schedule. The Keväjärvi roster provides Siskelintie without a street number.",
+          "sources": [
+            "https://www.ortlappi.fi/seurakunnan-toiminta/pyhakot/",
+            "https://www.ortlappi.fi/seurakunnan-toiminta/"
+          ]
+        },
+        {
+          "site": "Chapel of the Three Holy Hierarchs, Oulu",
+          "status": "new public worship site",
+          "evidence": "The Orthodox diocese and Northern Finland parish jointly list the diocesan chapel at Nummikatu 30 B 17, third floor. The separate B 16 suite is the diocesan office. Opening is by announced services, with no dedicated public phone or separate site found.",
+          "sources": [
+            "https://ort.fi/oulunhiippakunta/yhteystiedot/",
+            "https://pohjoissuomenortodoksinenseurakunta.fi/JUMALANPALVELUKSET/HIIPPAKUNTA/"
+          ]
+        },
+        {
+          "site": "Utajärvi Orthodox services",
+          "status": "location held for verification",
+          "evidence": "The Orthodox parish reports services in this locality and directs readers to individual announcements. Available service entries identify sites in Muhos and Vaala without naming the Utajärvi location. The local Lutheran parish publishes a church and a separate parish house, with no link assigning Orthodox gatherings to either address.",
+          "sources": [
+            "https://pohjoissuomenortodoksinenseurakunta.fi/JUMALANPALVELUKSET/MUHOS/",
+            "https://www.utajarvenseurakunta.fi/kirkko-ja-tilat/utajarven-kirkko",
+            "https://www.muhoksenseurakunta.fi/documents/d/www.muhoksenseurakunta.fi/kn-2-3-3-2026-poytakirja-pdf#page=1"
+          ]
+        },
+        {
+          "site": "Former Raahe prayer room, Brahenkatu 2",
+          "status": "permanently closed, no addition",
+          "evidence": "The final service was June 6, 2026. The directory already lists the announced Orthodox host site at the Pattijoki rectory. The old prayer-room steward and closure inquiry details were not transferred to the new site.",
+          "sources": [
+            "https://pohjoissuomenortodoksinenseurakunta.fi/JUMALANPALVELUKSET/RAAHE/",
+            "https://www.raahenseurakunta.fi/tapahtumat/2026-10-12/nuorten-raamis"
+          ]
+        },
+        {
+          "site": "Kalajoki Saint Nicholas Orthodox Chapel",
+          "status": "own contact and address verified",
+          "evidence": "Private chapel with published seasonal Orthodox worship through the parish and open by request outside the worship and event schedule. Its own contact page supplies the venue phone and exact visit address, and the parish gives the contact email for visits.",
+          "sources": [
+            "https://sarkkainkappeli.fi/",
+            "https://sarkkainkappeli.fi/contact/",
+            "https://pohjoissuomenortodoksinenseurakunta.fi/JUMALANPALVELUKSET/KALAJOKI/"
+          ]
+        },
+        {
+          "site": "Muhos, Vaala and Kuusamo host venues",
+          "status": "exact address improvements",
+          "evidence": "Official Orthodox pages place the venues. Postal addresses were independently verified. The named Muhos steward covers Ankkuri and Koortila. Vaala and Kuusamo are hosted in Lutheran premises and only Orthodox service-venue details were included.",
+          "sources": [
+            "https://pohjoissuomenortodoksinenseurakunta.fi/JUMALANPALVELUKSET/MUHOS/",
+            "https://pohjoissuomenortodoksinenseurakunta.fi/JUMALANPALVELUKSET/KUUSAMO/"
+          ]
+        },
+        {
+          "site": "Rovaniemi and Ivalo Orthodox churches",
+          "status": "published local clergy contacts",
+          "evidence": "The chapel parish lists its priest for service arrangements in Rovaniemi and the Ivalo priest as separate public contacts. Neither contact was extended to the other Lapland sites.",
+          "sources": [
+            "https://www.ortlappi.fi/ota-yhteys/",
+            "https://www.ortlappi.fi/seurakunnan-toiminta/pyhakot/"
+          ]
+        }
+      ]
+    },
+    "finland-tampere-vaasa": {
+      "checked": "2026-12-16",
+      "scope": "Worship sites and venue-level contacts of Tampere Orthodox Parish and Vaasa Orthodox Chapel Parish, Diocese of Oulu, compared with the 38 rows already in fi-oulu.",
+      "existing_venues": {
+        "fi-tampere-saints-alexander-nicholas": "The published Tampere church caretaker contact explicitly schedules public church tours.",
+        "fi-pori-saint-john-theologian": "The Orthodox church's named partner and support society lists the warden for church tours and news in 2026. Retain the administrative parish website separately.",
+        "fi-vaasa-saint-nicholas": "The official service calendar identifies the St Nicholas Church warden's number and email.",
+        "fi-kokkola-saints-simeon-anna": "The Finnish and Swedish official calendars identify this chapel's warden and contacts.",
+        "fi-pietarsaari-prophet-elijah-saint-anna": "The Finnish and Swedish official calendars identify this chapel's warden and contacts. Keep Narsinkatu 2 from the Orthodox parish contacts and English/Ukrainian material as the Finnish address. The Swedish name Narsgatan is equivalent.",
+        "fi-lapua-saint-seraphim": "The official Finnish calendar identifies this chapel's warden and contacts.",
+        "fi-seinajoki-protection-theotokos": "The official Finnish and English calendars identify this chapel's warden and contacts.",
+        "fi-tampere-kalliosalmi-worship-site": "The current calendar names the existing Kalliosalmi camp at Salmenkalliontie 86 under its own heading, including a 2027 liturgy. No second independent structure verified.",
+        "fi-ylojarvi-saint-john-russian": "The current calendar's Viljakkala, Nopanperäntie 586, is the existing Ylöjärvi chapel, with two published 2027 liturgies."
+      },
+      "new_verified": {
+        "fi-tampere-suvantotila-worship-site": "Parish's own community room, with at least three published Jesus Prayer services in Nov-Dec 2026. Street-level room at Suvantokatu 10. The main Orthodox church is a different building at 27 Tuomiokirkonkatu, and the office is a distinct location inside the Suvantokatu building.",
+        "fi-jamsa-orthodox-worship-site": "Lutheran parish center, building C. Tampere lists four Orthodox liturgies from December 2026 to May 2027 at this exact address. The neighboring Lutheran church at building B is distinct.",
+        "fi-kylmakoski-orthodox-worship-site": "Host parish announced Tampere Orthodox Parish's public liturgy at this exact church on 2026-11-28, and Tampere's current Orthodox service calendar lists the next liturgy on 2027-04-04.",
+        "fi-harrstrom-procession-holy-cross": "The national church calendar publicly documented the Orthodox temple feast liturgy at this exact address on August 3, 2025 and August 1, 2026. This site has recurring public access at announced times despite also being Archbishop Elia's home chapel. No personal residence contact information copied."
+      },
+      "holds": [
+        {
+          "name": "Nikolainsali, Tampere",
+          "address": [
+            "Tuomiokirkonkatu 27, courtyard",
+            "33100 Tampere"
+          ],
+          "reason": "The Orthodox calendar documents one future accessible liturgy in this hall on 2027-01-09. It is on the grounds of the existing main church, and a second service or unpublished recurrence has not been verified.",
+          "sources": [
+            "https://www.tampereort.fi/jumalanpalvelukset",
+            "https://www.tampereort.fi/about-2"
+          ]
+        },
+        {
+          "name": "Kauhajoki Parish Center",
+          "address": [
+            "Kyntäjäntie 3",
+            "61800 Kauhajoki"
+          ],
+          "reason": "Current Vaasa roster names the exact host hall and older calendars record Orthodox use. A recent dated service or confirmation of the next use was not found.",
+          "sources": [
+            "https://www.vaasaort.com/jumalanpalvelukset.html",
+            "https://www.vaasaort.com/gudstjaumlnster-i-foumlrsamlingen.html",
+            "https://www.kauhajoenseurakunta.fi/seurakuntakeskus",
+            "https://www.ortodoksi.net/images/b/b1/PaimenSanomat_4_2011.pdf#page=23",
+            "https://www.ortodoksi.net/images/4/4b/PaimenSanomat_4_2008.pdf#page=15"
+          ]
+        },
+        {
+          "name": "Närpes Parish House",
+          "address": [
+            "Kyrktåget 2 B",
+            "64200 Närpes"
+          ],
+          "reason": "The current Vaasa roster names the exact Lutheran parish house in several languages. No dated recurring Orthodox worship verified.",
+          "sources": [
+            "https://www.vaasaort.com/in-english.html",
+            "https://www.vaasaort.com/gudstjaumlnster-i-foumlrsamlingen.html",
+            "https://www.narpesforsamling.fi/kyrkor-och-lokaler/forsamlingshem/narpes-forsamlingshem"
+          ]
+        },
+        {
+          "name": "Kristiinankaupunki Parish Hall",
+          "address": [
+            "Parmaninkatu 4 / Parmansgatan 4",
+            "64100 Kristiinankaupunki / Kristinestad"
+          ],
+          "reason": "Current Orthodox rosters name the Lutheran hall, and Lutheran minutes confirm the address. No dated recurring Orthodox worship verified.",
+          "sources": [
+            "https://www.vaasaort.com/gudstjaumlnster-i-foumlrsamlingen.html",
+            "https://www.tampereort.fi/jumalanpalvelukset",
+            "https://www.kristiinankaupunginseurakuntayhtyma.fi/documents/d/www.kristiinankaupunginseurakuntayhtyma.fi/poytakirja-18-9-2025#page=7"
+          ]
+        },
+        {
+          "name": "Korsun Icon of the Theotokos Chapel, Ikaalinen",
+          "address": [
+            "Tuulensuuntie 5",
+            "Ikaalinen"
+          ],
+          "reason": "Listed in current Orthodox roster as a chapel, separate from the Ylöjärvi chapel. A 2023 festival included a service at the home chapel. No more recent or upcoming public worship date was identified.",
+          "sources": [
+            "https://www.tampereort.fi/jumalanpalvelukset",
+            "https://www.karjalanliitto.fi/karjalan-liitto/jasenyhteisot/saatiot/vpl.-pyhajarvi-saatio/tapahtumat-2/vpl.-pyhajarvi-juhlat-2023.html"
+          ]
+        },
+        {
+          "name": "Alajärvi Parish Upper Hall and Soinintie gathering",
+          "address": [
+            "Kirkkotie 6, 62900 Alajärvi",
+            "Soinintie 150, Alajärvi"
+          ],
+          "reason": "Two distinct addresses appear in the official material. The current Finnish calendar labels Soinintie a monthly discussion group. Venue-specific contacts for recurring public worship at the Lutheran parish hall remain unconfirmed.",
+          "sources": [
+            "https://www.tampereort.fi/jumalanpalvelukset",
+            "https://www.vaasaort.com/ru.html",
+            "https://www.vaasaort.com/in-english.html"
+          ]
+        },
+        {
+          "name": "Viiala Parish Hall",
+          "address": [
+            "Nordintie 3",
+            "37830 Akaa"
+          ],
+          "reason": "Tampere lists the Lutheran hall with no date. The host lists the hall as out of use until further notice.",
+          "sources": [
+            "https://www.tampereort.fi/jumalanpalvelukset",
+            "https://www.akaanseurakunta.fi/kirkot-ja-tilat/seurakuntatalot/viialan-seurakuntatalo"
+          ]
+        },
+        {
+          "name": "Vaasa Orthodox Cemetery Chapel",
+          "address": [
+            "Kappelimäentie 140, Vaasa"
+          ],
+          "reason": "The Orthodox parish identifies the cemetery and acknowledges a cemetery chapel restoration plan. A municipal tour confirms the cemetery entrance, but a worship schedule and exact public chapel access were not verified.",
+          "sources": [
+            "https://www.vaasaort.com/yhteystiedot.html",
+            "https://www.vaasaort.com/uploads/5/7/0/8/57089587/kappelineuvosto_3.2024.pdf#page=1",
+            "https://www.vaasa.fi/tapahtumat/ortodoksinen-hautausmaa/"
+          ]
+        }
+      ],
+      "scope_exclusions": [
+        "Administrative office contacts are handled by a separate publication packet.",
+        "No borrowed Lutheran host phones or email addresses were put on Orthodox worship entries.",
+        "No dedicated website confirmed for the four additions."
+      ]
+    }
   }
 }

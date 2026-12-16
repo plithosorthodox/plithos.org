@@ -100,20 +100,19 @@
   "contact_review": {
     "checked": "2026-12-16",
     "official_rows_read": 113,
-    "updated_rows": 111,
+    "updated_rows": 112,
     "fields": {
       "phones": 105,
       "emails": 65,
       "site": 8,
-      "address": 13
+      "address": 15
     },
     "sources": [
       "https://www.eoc.ee/",
       "https://et.orthodox.ee/parishes/"
     ],
     "no_selectable_contact_or_address": {
-      "ee-ekok-hram-v-chest-svyashhennomuchenikov-aleksandra-i-dimitriya-presviterov-narvskih-narva": "https://et.orthodox.ee/parishes/hram-v-chest-svyashhennomuchenikov-aleksandra-i-dimitriya-presviterov-narvskih-narva/",
-      "ee-ekok-hram-v-chest-svyashhennomuchenika-ioanna-kochurova-narva": "https://et.orthodox.ee/parishes/hram-v-chest-svyashhennomuchenika-ioanna-kochurova-narva/"
+      "ee-ekok-hram-v-chest-svyashhennomuchenikov-aleksandra-i-dimitriya-presviterov-narvskih-narva": "https://et.orthodox.ee/parishes/hram-v-chest-svyashhennomuchenikov-aleksandra-i-dimitriya-presviterov-narvskih-narva/"
     },
     "notes": [
       "Use clergy numbers and email where the church publishes them for the listed parish.",
@@ -188,6 +187,40 @@
           "https://et.orthodox.ee/parishes/hram-kazanskoj-ikony-bozhiej-materi-narva-jyesuu/"
         ],
         "reason": "The parish on its own site specifies a current phone and dot Gmail address. A differing hyphenated email on the parent roster is not substituted for the current address shown on the parish's website. Current schedule and invitation confirm worship at Vabaduse 63."
+      }
+    }
+  },
+  "narva_street_renaming": {
+    "v": 1,
+    "country": "EE",
+    "checked": "2026-12-16",
+    "rows_by_parent": {},
+    "updates": {
+      "ee-ekok-hram-v-chest-svyashhennomuchenika-ioanna-kochurova-narva": {
+        "checked": "2026-12-16",
+        "address": [
+          "Madise tn 4",
+          "20308 Narva, Ida-Viru maakond"
+        ],
+        "address_source": "https://www.narva.ee/elukeskkond-ehitus-transport/maakorraldus/narva-linna-tanavad",
+        "sources": [
+          "https://et.orthodox.ee/parishes/hram-v-chest-svyashhennomuchenika-ioanna-kochurova-narva/",
+          "https://www.narva.ee/elukeskkond-ehitus-transport/maakorraldus/narva-linna-tanavad",
+          "https://enda.ehis.ee/avalik/avalik/oppeasutus/OppeasutusKuva.faces?id=722"
+        ]
+      },
+      "ee-ekok-voskresenskij-kafedralnyj-sobor-narva": {
+        "checked": "2026-12-16",
+        "address": [
+          "Masina tn 4",
+          "20308 Narva, Ida-Viru maakond"
+        ],
+        "address_source": "https://visitnarva.ee/activities/cathedral-of-the-resurrection-of-the-lord/",
+        "sources": [
+          "https://et.orthodox.ee/parishes/voskresenskij-kafedralnyj-sobor-narva/",
+          "https://visitnarva.ee/activities/cathedral-of-the-resurrection-of-the-lord/",
+          "https://www.riigiteataja.ee/akt/129082023003"
+        ]
       }
     }
   }

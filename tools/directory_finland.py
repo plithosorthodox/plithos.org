@@ -18,7 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "directory"
-OFFICE_REVIEW = json.loads(Path(__file__).with_name(
+CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_finland_contacts.json").read_text(encoding="utf-8"))
 CHECKED = "2026-11-14"
 PARISHES = "https://ort.fi/suomen-ortodoksinen-kirkko/seurakunnat/"
@@ -1012,7 +1012,7 @@ LOCAL_PAYLOAD_PARENTS = ("fi-helsinki", "fi-kuopio", "fi-oulu")
 EXPECTED = {
     "fi-helsinki": 57,
     "fi-kuopio": 113,
-    "fi-oulu": 38,
+    "fi-oulu": 43,
     "russia": 5,
 }
 
@@ -1405,6 +1405,99 @@ ROWS["fi-kuopio"].extend([
 ])
 
 
+ROWS["fi-oulu"].extend([
+    dict(
+         id='fi-oulu-three-holy-hierarchs-diocesan-chapel',
+         parent='fi-oulu',
+         kind='parish',
+         rank='Chapel',
+         name='Diocesan Chapel of the Three Holy Hierarchs',
+         local=('Kolmen pyhän esipaimenen, Basileios Suuren, Gregorios Teologin ja Johannes '
+ 'Krysostomoksen kappeli'),
+         country='FI',
+         seat='Oulu',
+         dedication='Three Holy Hierarchs',
+         address=['Nummikatu 30 B 17 (3. krs)', '90100 Oulu'],
+         sources=[
+             'https://ort.fi/oulunhiippakunta/yhteystiedot/',
+             'https://pohjoissuomenortodoksinenseurakunta.fi/JUMALANPALVELUKSET/HIIPPAKUNTA/',
+         ],
+         checked='2026-12-16',
+    ),
+    dict(
+         id='fi-tampere-suvantotila-worship-site',
+         parent='fi-tampere-parish',
+         kind='parish',
+         rank='Worship Site',
+         name='Orthodox Worship Site at Suvantotila in Tampere',
+         local='Suvantotilan ortodoksinen jumalanpalveluspaikka',
+         country='FI',
+         address=['Suvantokatu 10, Suvantotila', '33100 Tampere'],
+         services=['Jeesus-rukouspalveluksia seurakunnan julkaiseman ohjelman mukaan.'],
+         sources=[
+             'https://www.tampereort.fi/jumalanpalvelukset',
+             'https://www.tampereort.fi/vapaaehtoistoiminta/suvantotila',
+         ],
+         address_source='https://www.tampereort.fi/jumalanpalvelukset',
+         checked='2026-12-16',
+    ),
+    dict(
+         id='fi-jamsa-orthodox-worship-site',
+         parent='fi-tampere-parish',
+         kind='parish',
+         rank='Worship Site',
+         name='Orthodox Worship Site at the Jämsä Parish Center',
+         local='Jämsän seurakuntakeskuksen ortodoksinen jumalanpalveluspaikka',
+         country='FI',
+         address=['Koskentie 30 C', '42100 Jämsä'],
+         services=['Ortodoksisia liturgioita seurakunnan julkaiseman ohjelman mukaan.'],
+         sources=[
+             'https://www.tampereort.fi/jumalanpalvelukset',
+             'https://www.jamsanseurakunta.fi/kirkot-ja-tilat/seurakuntatalot/jamsan-seurakuntakeskus',
+         ],
+         address_source='https://www.tampereort.fi/jumalanpalvelukset',
+         checked='2026-12-16',
+    ),
+    dict(
+         id='fi-kylmakoski-orthodox-worship-site',
+         parent='fi-tampere-parish',
+         kind='parish',
+         rank='Worship Site',
+         name='Orthodox Worship Site at Kylmäkoski Church',
+         local='Kylmäkosken kirkon ortodoksinen jumalanpalveluspaikka',
+         country='FI',
+         address=['Kylmäkoskentie 137', '37910 Akaa'],
+         services=['Ortodoksinen liturgia seurakunnan julkaiseman ohjelman mukaan.'],
+         sources=[
+             'https://www.tampereort.fi/jumalanpalvelukset',
+             'https://www.akaanseurakunta.fi/kirkot-ja-tilat/kirkot/kylmakosken-kirkko',
+             'https://www.akaanseurakunta.fi/tapahtumat/2026-11-28/ortodoksiliturgia-klo-10-kylmakosken-kirkossa',
+         ],
+         address_source='https://www.tampereort.fi/jumalanpalvelukset',
+         checked='2026-12-16',
+    ),
+    dict(
+         id='fi-harrstrom-procession-holy-cross',
+         parent='fi-vaasa-chapel-parish',
+         kind='parish',
+         rank='Chapel',
+         name='Chapel of the Procession of the Holy Cross in Harrström',
+         local='Kunniallisen ja eläväksitekevän Ristin esiintuomisen tsasouna',
+         country='FI',
+         address=['Juthnystuvägen 16', '66290 Harrström'],
+         services=['Temppelijuhlan liturgia seurakunnan julkaiseman ohjelman mukaan.'],
+         sources=[
+             'https://ort.fi/news/elokuun-praasniekat-2/',
+             'https://ort.fi/news/tavataan-praasniekoilla-katso-tasta-luettelo-9-5-1-10-toimitettavista-praasniekkapalveluksista/',
+             'https://www.vaasaort.com/in-english.html',
+         ],
+         address_source='https://ort.fi/news/elokuun-praasniekat-2/',
+         checked='2026-12-16',
+         dedication='Procession of the Precious and Life-Giving Cross',
+    ),
+])
+
+
 ENGLISH_NAMES = {
     item["id"]: item["name"]
     for source_rows in ROWS.values()
@@ -1415,7 +1508,7 @@ DIRECT_RUSSIA_ROWS = ROWS["russia"]
 
 
 def clean(row):
-    row = {**row, **OFFICE_REVIEW.get(row["id"], {})}
+    row = {**row, **CONTACT_REVIEW.get(row["id"], {})}
     out = {key: value for key, value in row.items()
            if value not in (None, "", [])}
     out.setdefault("checked", CHECKED)
@@ -1496,7 +1589,7 @@ def _build_all():
         raise ValueError("Finland parent counts changed: %r" % actual)
     row_ids = {item["id"] for source_rows in ROWS.values()
                for item in source_rows}
-    if OFFICE_REVIEW.keys() - row_ids:
+    if CONTACT_REVIEW.keys() - row_ids:
         raise ValueError("Finland contact review references unknown locations")
     if (set(ENGLISH_NAMES) != row_ids or
             len(ENGLISH_NAMES) != sum(EXPECTED.values())):
