@@ -1208,6 +1208,9 @@ from directory_slovenia import ENGLISH_NAMES as _SLOVENIA_NAMES
 NAMES.update(_SLOVENIA_NAMES)
 del _SLOVENIA_NAMES
 
+from directory_rows.macedonia import EUROPE_DEANERIES
+NAMES.update({row['id']: row['name'] for row in EUROPE_DEANERIES})
+
 from directory_italy import ENGLISH_NAMES as _ITALY_NAMES
 NAMES.update(_ITALY_NAMES)
 del _ITALY_NAMES
@@ -4645,4 +4648,42 @@ SEATS.update({place: place for place in (
     "Zminec",
     "Čajniče",
     "Štrpci, Rudo",
+)})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Cordenons",
+    "Neive",
+    "Piacenza",
+    "Saone",
+    "Vertou",
+)})
+
+SEATS.update({place: place for place in (
+    "Dortmund",
+    "Göteborg",
+    "Karno (Međe), Srebrenica",
+    "Knežina, Sokolac",
+    "Pjenovac, Han Pijesak",
+    "Sase, Srebrenica",
+)})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Bjelovac, Bratunac",
+    "Boljevići, Bratunac",
+    "Bratunac",
+    "Crvica, Srebrenica",
+    "Dugo Polje, Srebrenica",
+    "Fakovići, Bratunac",
+    "Kravica, Bratunac",
+    "Krnjići, Srebrenica",
+    "Orthodox Cemetery, Srebrenica",
+    "Podravanje, Srebrenica",
+    "Polom, Bratunac",
+    "Ravni Buljim, Bratunac",
+    "Skelani, Srebrenica",
+    "Srebrenica",
+    "Toplica (Jezero), Srebrenica",
+    "Žlijebac, Bratunac",
 )})

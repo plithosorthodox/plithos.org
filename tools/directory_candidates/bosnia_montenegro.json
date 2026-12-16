@@ -1683,6 +1683,139 @@
         "No worship row added for Granje, Božovići, S(j)emeć, or the older Rudo Saint Elijah site until active worship in a finished church is verified.",
         "Rogatica tourist office and Rudo municipal contact channels do not belong to the churches. Most venues have no verified public direct contacts."
       ]
+    },
+    "dabro_bosna_2019_monastery_transfers": {
+      "v": 1,
+      "country": "BA",
+      "checked": "2026-12-16",
+      "transfer_source": "https://www.mitropolijadabrobosanska.org/vijest1461.html",
+      "moves": [
+        {
+          "id": "ba-sr-zt-monastery-manastir-sase",
+          "from_shard": "sr-zvornik-tuzla",
+          "to_shard": "sr-dabar-bosna",
+          "patch": {
+            "parent": "sr-dabar-bosna",
+            "name": "Holy Trinity Monastery in Sase",
+            "local": "Манастир Свете Тројице Сасе",
+            "seat": "Sase, Srebrenica",
+            "address": [
+              "Potočari bb",
+              "75433 Srebrenica",
+              "Bosnia and Herzegovina"
+            ],
+            "sources": [
+              "https://www.mitropolijadabrobosanska.org/vijest1461.html",
+              "https://www.mitropolijadabrobosanska.org/vijest3361.html",
+              "https://visitsrpska.org/2780-2/"
+            ],
+            "checked": "2026-12-16",
+            "phones": [
+              "+387 56 480 739"
+            ],
+            "contact_sources": [
+              "https://manastiri.rs/eparhije/mitropolija-dabrobosanska/manastir-sase/"
+            ],
+            "contact_checked": "2026-12-16",
+            "emails": [
+              "manastir.sase@gmail.com"
+            ]
+          }
+        },
+        {
+          "id": "ba-sr-zt-monastery-manastir-karno",
+          "from_shard": "sr-zvornik-tuzla",
+          "to_shard": "sr-dabar-bosna",
+          "patch": {
+            "parent": "sr-dabar-bosna",
+            "name": "Protection of the Theotokos Monastery in Karno",
+            "local": "Манастир Покрова Пресвете Богородице Карно",
+            "seat": "Karno (Međe), Srebrenica",
+            "url": "https://www.manastirkarno.org/",
+            "sources": [
+              "https://www.mitropolijadabrobosanska.org/vijest1461.html",
+              "https://www.mitropolijadabrobosanska.org/vijest3360.html",
+              "https://www.manastirkarno.org/kako-do-manastira/"
+            ],
+            "checked": "2026-12-16",
+            "phones": [
+              "+387 56 488 350"
+            ],
+            "emails": [
+              "manastirkarno@gmail.com"
+            ],
+            "contact_sources": [
+              "https://www.manastirkarno.org/kontakt/"
+            ],
+            "contact_checked": "2026-12-16"
+          }
+        },
+        {
+          "id": "ba-sr-zt-monastery-manastir-pjenovac",
+          "from_shard": "sr-zvornik-tuzla",
+          "to_shard": "sr-dabar-bosna",
+          "patch": {
+            "parent": "sr-dabar-bosna",
+            "name": "Saint John the Baptist Monastery in Pjenovac",
+            "local": "Манастир Светог Јована Крститеља у Пјеновцу",
+            "seat": "Pjenovac, Han Pijesak",
+            "address": [
+              "Pjenovac",
+              "71360 Han Pijesak",
+              "Bosnia and Herzegovina"
+            ],
+            "sources": [
+              "https://www.mitropolijadabrobosanska.org/vijest1461.html",
+              "https://www.mitropolijadabrobosanska.org/vijest3191.html",
+              "https://manastiri.rs/eparhije/mitropolija-dabrobosanska/manastir-pjenovac/"
+            ],
+            "checked": "2026-12-16"
+          }
+        },
+        {
+          "id": "ba-sr-zt-monastery-manastir-knezina",
+          "from_shard": "sr-zvornik-tuzla",
+          "to_shard": "sr-dabar-bosna",
+          "merge_duplicate_id": "ba-sr-db-monastery-knezina",
+          "patch": {
+            "parent": "sr-dabar-bosna",
+            "name": "Most Holy Theotokos Monastery in Knežina",
+            "local": "Манастир Пресвете Богородице у Кнежини",
+            "seat": "Knežina, Sokolac",
+            "sources": [
+              "https://www.mitropolijadabrobosanska.org/vijest2336.html",
+              "https://www.mitropolijadabrobosanska.org/vijest3230.html",
+              "https://www.mitropolijadabrobosanska.org/vijest3076.html"
+            ],
+            "checked": "2026-12-16"
+          }
+        }
+      ],
+      "notes": [
+        "Preserve all four existing public IDs. The legacy ID prefix is historical; parent and owning shard change together.",
+        "Knežina is present twice. Prefer the original public ID after merging the newer row. Merge unique valid fields from the newer row before discarding its duplicate copy.",
+        "Pjenovac phone was published in the former diocesan directory against a named monk, then copied word for word in a 2026 source. Current Dabar reports do not establish that he is still monastery contact, so hold that number.",
+        "The current Manastiri.rs Sase page displays its monastery phone, mailbox and Potočari postal address. The physical seat is Sase settlement. Karno publishes its phone and email on its own website.",
+        "Sase is shown by village in the public directory. The Potočari line is a postal address."
+      ]
+    },
+    "ba-dabar-srebrenica-bratunac": {
+      "title": "Srebrenica and Bratunac churches, parishes, and monasteries",
+      "checked": "2026-12-16",
+      "source": "https://www.mitropolijadabrobosanska.org/vijest1461.html",
+      "new_rows": 23,
+      "existing_updates": 1,
+      "dependencies": [
+        "Toplica has the existing Karno monastery ID as parent. Integrate it along with or after the correction manifest moving Karno to Dabar-Bosna."
+      ],
+      "notes": [
+        "Old public contact pages under the former jurisdiction now resolve to the homepage. Archived search results preserve leads for parish contacts and house numbers, but live church sources confirm current clergy only. Direct parish contact fields need live confirmation.",
+        "The current Skelani parish priest is Srđan Lalović. The old directory lists Stefan Eraković. Do not transfer his old personal contacts.",
+        "The 2022 Dabar report assigned the Bratunac parish priests in the opposite order to the old Zvornik sources. Keep First and Second as ecclesiastical units and one shared church.",
+        "Bratunac town's planned Saint Sava church is distinct from the established Saint Sava Church in Polom. The Solotuša and Kragivode projects were still in progress in recent reports. The Sase mine chapel's public access remains unverified.",
+        "The mapped Saint Panteleimon Church in Crvica is across the river in Serbia. The official Dabar worship venue in Bosnia and Herzegovina is Saint Demetrius.",
+        "Dugo Polje by Srebrenica is distinct from the similarly named parish in Doboj. The Buljim sources disagree on dedication, so follow the metropolitan report's Saint Procopius and hold any second venue pending a distinct location."
+      ]
     }
   }
 }

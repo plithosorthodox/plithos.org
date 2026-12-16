@@ -102,6 +102,7 @@ import directory_ydra_country
 import directory_lefkas_country
 import directory_jordan
 import directory_italy
+from directory_rows.macedonia import EUROPE_DEANERIES, EUROPE_DEANERY_PARENTS
 import directory_kazakhstan
 import directory_kenya
 import directory_karpenision_country
@@ -651,6 +652,17 @@ def build():
             raise ValueError("%s is not an Australian OCU row" % row_id)
         row_ids.add(row_id)
         payload["rows"].append(row)
+    # Apply the European eparchy's cross-border deanery assignments after
+    # assembling the national parish lists.
+    europe = payloads["mk-europe"]["rows"]
+    indexed = {row["id"]: row for row in europe}
+    missing = EUROPE_DEANERY_PARENTS.keys() - indexed.keys()
+    if missing:
+        raise ValueError("unknown Macedonian deanery members: %s" % sorted(missing))
+    for row_id, deanery in EUROPE_DEANERY_PARENTS.items():
+        indexed[row_id]["parent"] = deanery
+    europe[:0] = [dict(row) for row in EUROPE_DEANERIES]
+
     for parent, payload in payloads.items():
         scope = sorted(countries[parent])
         if len(scope) == 1:
@@ -658,9 +670,9 @@ def build():
         else:
             payload["countries"] = scope
     row_count = sum(len(p["rows"]) for p in payloads.values())
-    if len(payloads) != 487 or row_count != 39593:
+    if len(payloads) != 487 or row_count != 39624:
         raise ValueError(
-            "combined country branches must publish 487 parents and 39593 "
+            "combined country branches must publish 487 parents and 39624 "
             "rows, got %d parents and %d rows" %
             (len(payloads), row_count))
     return dict(sorted(payloads.items()))

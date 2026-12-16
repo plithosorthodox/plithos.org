@@ -9,6 +9,7 @@
     "by_parent": {
       "bg-western-central-europe": 2,
       "ep-italy": 113,
+      "mk-europe": 4,
       "ro-italy": 434,
       "ru-archdiocese-western-europe": 13,
       "ru-exarchate-western-europe": 65,
@@ -17,7 +18,7 @@
       "sr-austria-switzerland": 8,
       "ukraine-uoc": 7
     },
-    "total": 647
+    "total": 651
   },
   "candidates": [
     {
@@ -253,6 +254,16 @@
       "result": "No current dependency, body, or recurring worship site in Italy appears in official monastery material.",
       "source": "https://www.sinaimonastery.com/"
     }
-  ]
+  ],
+  "current_parish_review": {
+    "it-macedonian-diocese": {
+      "checked": "2026-12-16",
+      "roster": "https://mpee.mk/category/italija-2",
+      "current_count": "https://mpee.mk/post/crkovni-opstini-na-mpc-oa-eparxija-za-evropa",
+      "address_resolution": {
+        "neive": "The municipality places the Orthodox worship church at Piazza Negro. The address on the community profile is different.",
+        "piacenza": "Current parish reporting identifies the worship church on Via San Bartolomeo. Via San Sepolcro is associated with another location and is not used as the worship address."
+      }
+    }
+  }
 }
-

@@ -521,6 +521,32 @@
         "Drancy uses the church specifically listed by the Metropolis. A Blanc-Mesnil sale approval does not establish a current recurring worship site or replace the Drancy visitor address.",
         "AEOF clergy contact fields are included where the Metropolis lists the same person in the same role. The Clichy host directly designates the parish contact."
       ]
+    },
+    "fr-romanian-west-north": {
+      "v": 1,
+      "country": "FR",
+      "checked": "2026-12-16",
+      "ready_updates": 26,
+      "ready_additions": 1,
+      "scope": "Romanian Orthodox western and northern France",
+      "sources": [
+        "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+        "https://www.mitropolia.eu/ro/site/169/",
+        "https://www.lafranceorthodoxe.fr/index.php/fr/protopopiatul-misionar-de-vest/286-descriere?hitcount=0"
+      ],
+      "notes": [
+        "The Caen parish's main site publishes its present address, 38 avenue de Calvados. In May 2025 the parish's church was consecrated and the parish site shows new regular services. Its older contact page still names 18 rue Tortue. Only the newest main address is included. The Alençon filial venue is published by the parish on its contact page and identified by the municipal map.",
+        "The current Metropolis roster shows parent parish memberships for Châteaubriant and Saint-Nazaire (Nantes-Vertou), Alençon (Caen) and Poitiers-Châtellerault (Chantonnay). Those existing stable rows are mapped to their parent parish IDs without adding duplicates.",
+        "The Western Missionary Deanery's web page was updated with a 2025 clergy/monastery list and identifies its head as the resident rector of the Nantes-Vertou parish. Its recognized secondary administration is under the national France Deanery added in the preceding Provence packet. The published contact is through the dean's parish.",
+        "The Rochefort, Cabariot and La Rochelle branches' old shared rector died in July 2026 according to the host parish. No personal phone or email still associated with him is included. Saintes's current listed venue and institution contact remain available. No current La Rochelle or Cabariot service address has been confirmed. The Rochefort host states the death but does not say when the group will resume. Check successor and current service pattern before creating a distinct new Rochefort site.",
+        "Brest and Morlaix formerly published regional paroisse blogs whose domains returned errors. Addresses now come from the Metropolis roster and first-party host or historic chapel records. Nantes parish has a fresh article at the working www address while older apparent Nantes Metropolis subdomain does not resolve. Vernon advertised Google Site is an authentication wall.",
+        "The Romanian Orthodox parish listed in Le Mans is a separate group from the Ecumenical Patriarchate's Nativity parish and from the Moscow jurisdiction Pokrov chapel in Saint-Mars-de-Locquenay. No independently verified current Romanian worship venue or role contact was found.",
+        "The Tours site has an old last front-page post and the up-to-date Metropolis directory still lists a venue and role email. No schedule was inferred. For the recently formed Romanian parish in Lorient, the diocesan roster lists street and current clergyman, while the French Orthodox assembly's guide verifies the role phone and publicly recognized parish Facebook page."
+      ]
+    },
+    "fr-macedonian-paris-contact": {
+      "checked": "2026-12-16",
+      "roster": "https://mpee.mk/category/francija"
     }
   }
 }

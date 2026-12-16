@@ -250,6 +250,13 @@
         "The Vienna Bulgarian parish bulletin and local church sources give Dunklergasse, with an r, as the visitor address. The chapel in Klagbaumgasse has its own site and contact.",
         "The official UOC report confirms the Vienna and Maria Ellend bodies. Regular visitor addresses and direct public role contacts were not confirmed."
       ]
+    },
+    "at-macedonian-contacts": {
+      "checked": "2026-12-16",
+      "roster": "https://mpee.mk/category/avstrija",
+      "held": {
+        "Traun": "Walzwerkstraße 10 is listed as the contact address. Public worship use there needs corroboration."
+      }
     }
   }
 }

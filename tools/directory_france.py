@@ -598,7 +598,7 @@ EXPECTED = {
     "ep-france": 59,
     "ep-ukrainian-western-europe": 1,
     "mk-europe": 1,
-    "ro-western-europe": 119,
+    "ro-western-europe": 120,
     "ru-archdiocese-western-europe": 47,
     "ru-great-britain-and-western-europe-rocor": 13,
     "ru-korsun": 38,
@@ -796,6 +796,31 @@ ROWS['ep-france'].extend([
          'https://monastere-de-solan.com/magasins'],
     },
 ])
+
+ROWS['ro-western-europe'][0:0] = [
+    {
+        'id': 'ro-western-europe-france-western-missionary-deanery',
+        'parent': 'ro-western-europe-france-deanery',
+        'kind': 'diocese',
+        'rank': 'Missionary deanery',
+        'name': 'Romanian Orthodox Western Missionary Deanery of France',
+        'local': 'Protopopiatul Ortodox Român Misionar de Vest',
+        'seat': 'Vertou',
+        'locality': 'Vertou',
+        'country': 'FR',
+        'site': 'https://www.lafranceorthodoxe.fr/index.php/ro/protopopiatul-misionar-de-vest',
+        'sources': ['https://www.lafranceorthodoxe.fr/index.php/fr/protopopiatul-misionar-de-vest/286-descriere?hitcount=0',
+         'https://www.lafranceorthodoxe.fr/index.php/ro/contact',
+         'https://www.lafranceorthodoxe.fr/index.php/fr/toate-categoriile/preocuparea-momentului/321-slujba-de-multumire-pentru-familiile-casatorite-in-parohie?hitcount=0'],
+        'checked': '2026-12-16',
+        'address': ['85 bis route de Nantes', '44120 Vertou'],
+        'address_source': 'https://www.lafranceorthodoxe.fr/index.php/fr/toate-categoriile/preocuparea-momentului/321-slujba-de-multumire-pentru-familiile-casatorite-in-parohie?hitcount=0',
+        'phones': ['+33 6 45 31 77 18'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.lafranceorthodoxe.fr/index.php/fr/protopopiatul-misionar-de-vest/286-descriere?hitcount=0',
+         'https://www.lafranceorthodoxe.fr/index.php/ro/contact'],
+    },
+]
 
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_france_contacts.json").read_text(encoding="utf-8"))

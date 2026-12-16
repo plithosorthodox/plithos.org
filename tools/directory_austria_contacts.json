@@ -230,6 +230,103 @@
       "+43 1 533 38 89"
     ]
   },
+  "at-mk-linz-demetrios": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://mpee.mk/category/l-i-n-c",
+      "https://mpee.mk/category/sredno-evropsko-namesnistvo"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://mpee.mk/category/l-i-n-c"
+    ],
+    "phones": [
+      "+43 680 226 0404",
+      "+43 676 448 3260"
+    ],
+    "emails": [
+      "linz@mpee.mk",
+      "o.valentin@mpee.mk"
+    ]
+  },
+  "at-mk-salzburg-community": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://mpee.mk/category/salcburg-2",
+      "https://mpee.mk/post/istoriski-den-za-makedoncite-vo-avstrija-gradot-salcburg-ja-dobiva-cetvrtata-makedonska-crkovna-opstina",
+      "https://pretsedatel.mk/en/hallein_27092026-2/"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://mpee.mk/category/salcburg-2"
+    ],
+    "name": "Archangel Michael Macedonian Orthodox Church Community of Salzburg in Hallein",
+    "local": "МПЦО Св. Архангел Михаил, Салцбург",
+    "locality": "Hallein",
+    "phones": [
+      "+43 664 414 0683"
+    ],
+    "emails": [
+      "Salzburg@mpee.mk"
+    ],
+    "address": [
+      "Zechnerstraße 3",
+      "5400 Hallein"
+    ],
+    "address_source": "https://mpee.mk/post/istoriski-den-za-makedoncite-vo-avstrija-gradot-salcburg-ja-dobiva-cetvrtata-makedonska-crkovna-opstina"
+  },
+  "at-mk-vienna-naum-ohrid": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://mpee.mk/category/v-i-e-n-a-2",
+      "https://www.herold.at/gelbe-seiten/wien/pq8Wb/mazedonischer-kulturverein-st-naum-ohridski/",
+      "https://mpee.mk/category/sredno-evropsko-namesnistvo"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://mpee.mk/category/v-i-e-n-a-2"
+    ],
+    "locality": "Wien",
+    "site": "https://www.facebook.com/svnaumohridski",
+    "phones": [
+      "+43 676 443 8847",
+      "+43 676 706 4397"
+    ],
+    "emails": [
+      "Viena@mpee.mk",
+      "o.jovan@mpee.mk"
+    ],
+    "address": [
+      "Siemensstraße 26",
+      "1210 Wien"
+    ],
+    "address_source": "https://www.herold.at/gelbe-seiten/wien/pq8Wb/mazedonischer-kulturverein-st-naum-ohridski/"
+  },
+  "at-mk-villach-community": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://mpee.mk/category/v-i-l-a-x"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://mpee.mk/category/v-i-l-a-x"
+    ],
+    "name": "Saint Paraskeva Macedonian Orthodox Church Community in Villach",
+    "local": "МПЦО Преподобна Параскева, Вилах",
+    "locality": "Villach",
+    "phones": [
+      "+386 40 835 663"
+    ],
+    "emails": [
+      "vilah@mpee.mk",
+      "o.mitko@mpee.mk"
+    ],
+    "address": [
+      "Franz-von-Assisi-Straße 11",
+      "9523 Landskron, Villach"
+    ],
+    "address_source": "https://mpee.mk/category/v-i-l-a-x"
+  },
   "at-mp-graz-protection": {
     "phones": [
       "+43 660 777 18 27"

@@ -5899,10 +5899,93 @@ ROWS = {
     for parent, specs in SPECS.items()
 }
 
-EXPECTED = {
-    parent: len(specs)
-    for parent, specs in SPECS.items()
-}
+EXPECTED = {parent: len(specs) for parent, specs in SPECS.items()}
+EXPECTED['mk-europe'] = 4
+
+ROWS['mk-europe'] = []
+ROWS['mk-europe'].extend([
+    {
+        'id': 'it-mk-neive-archangel-michael',
+        'parent': 'mk-europe',
+        'name': 'Archangel Michael Macedonian Orthodox Parish in Neive',
+        'local': 'МПЦО Св. Архангел Михаил, Неиве',
+        'country': 'IT',
+        'kind': 'parish',
+        'rank': 'Church Community',
+        'seat': 'Neive',
+        'locality': 'Neive',
+        'checked': '2026-12-16',
+        'sources': ['https://mpee.mk/category/n-e-i-v-e',
+         'https://comune.neive.cn.it/vivere-il-comune/luoghi/san-michele-arciconfraternita/',
+         'https://religija.mk/mpts-oa-arhangel-mihail-vo-italijanskoto-neive-ja-odbelezha-tsrkovnata-slava/'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://mpee.mk/category/n-e-i-v-e'],
+        'phones': ['+39 320 210 4865'],
+        'emails': ['neive@mpee.mk', 'o.mihajlo@mpee.mk'],
+        'address': ['Arciconfraternita di San Michele', 'Piazza Negro', '12052 Neive CN'],
+        'address_source': 'https://comune.neive.cn.it/vivere-il-comune/luoghi/san-michele-arciconfraternita/',
+    },
+    {
+        'id': 'it-mk-piacenza-prohor-bartholomew',
+        'parent': 'mk-europe',
+        'name': 'Saints Prohor of Pčinja and Apostle Bartholomew Macedonian Orthodox Parish in Piacenza',
+        'local': 'МПЦО Св. Прохор Пчински и Св. Ап. Вартоломеј, Пјаченца',
+        'country': 'IT',
+        'kind': 'parish',
+        'rank': 'Church Community',
+        'seat': 'Piacenza',
+        'locality': 'Piacenza',
+        'checked': '2026-12-16',
+        'sources': ['https://mpee.mk/category/p-j-a-c-e-n-c-a',
+         'https://stage015.agensir.it/quotidiano/2023/1/7/ortodossi-piacenza-oggi-il-vescovo-cevolotto-alla-liturgia-per-il-bozik-nella-chiesa-macedone-di-san-bartolomeo/',
+         'https://liberta.it/news/attualita/comunita-macedone-incredula-e-scossa-serviva-a-messa/106432'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://mpee.mk/category/p-j-a-c-e-n-c-a'],
+        'phones': ['+39 328 686 6342'],
+        'emails': ['pjacenca@mpee.mk', 'o.kliment@mpee.mk'],
+        'address': ['Chiesa di San Bartolomeo', 'Via San Bartolomeo', '29121 Piacenza'],
+        'address_source': 'https://stage015.agensir.it/quotidiano/2023/1/7/ortodossi-piacenza-oggi-il-vescovo-cevolotto-alla-liturgia-per-il-bozik-nella-chiesa-macedone-di-san-bartolomeo/',
+    },
+    {
+        'id': 'it-mk-cordenons-macedonian-saints',
+        'parent': 'mk-europe',
+        'name': 'All Macedonian Saints Orthodox Parish of Pordenone in Cordenons',
+        'local': 'МПЦО Собор на сите македонски светители, Порденоне',
+        'country': 'IT',
+        'kind': 'parish',
+        'rank': 'Church Community',
+        'seat': 'Cordenons',
+        'locality': 'Cordenons',
+        'checked': '2026-12-16',
+        'sources': ['https://mpee.mk/category/p-o-r-d-e-n-o-n-e',
+         'https://www.ngos1.com/IT/Cordenons/900899059963942/Tutti-i-Santi-Macedoni'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://mpee.mk/category/p-o-r-d-e-n-o-n-e'],
+        'phones': ['+39 320 345 9094', '+39 331 856 1614'],
+        'emails': ['pordenone@mpee.mk', 'tutti.santi.macedoni@gmail.com'],
+        'address': ['Via San Giovanni 87', '33084 Cordenons PN'],
+        'address_source': 'https://www.ngos1.com/IT/Cordenons/900899059963942/Tutti-i-Santi-Macedoni',
+    },
+    {
+        'id': 'it-mk-saone-cyril-methodius',
+        'parent': 'mk-europe',
+        'name': 'Saints Cyril and Methodius Macedonian Orthodox Parish of Trentino in Saone',
+        'local': 'МПЦО Св. Кирил и Методиј, Трентино',
+        'country': 'IT',
+        'kind': 'parish',
+        'rank': 'Church Community',
+        'seat': 'Saone',
+        'locality': 'Saone',
+        'checked': '2026-12-16',
+        'sources': ['https://mpee.mk/category/t-r-e-n-t-i-n-o-2'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://mpee.mk/category/t-r-e-n-t-i-n-o-2'],
+        'phones': ['+39 320 345 9094', '+39 342 372 4272'],
+        'emails': ['trentino@mpee.mk'],
+        'address': ['Chiesa di San Giovanni Battista', '38079 Saone TN'],
+        'address_source': 'https://mpee.mk/category/t-r-e-n-t-i-n-o-2',
+    },
+])
 
 ENGLISH_NAMES = {
     item["id"]: item["name"]
