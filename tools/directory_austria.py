@@ -626,6 +626,15 @@ EXPECTED = {
 }
 
 
+CONTACT_REVIEW = json.loads(Path(__file__).with_name(
+    "directory_austria_contacts.json").read_text(encoding="utf-8"))
+_contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
+if CONTACT_REVIEW.keys() - _contact_rows.keys():
+    raise ValueError("Austria contact review references unknown locations")
+for _id, _update in CONTACT_REVIEW.items():
+    _contact_rows[_id].update(_update)
+
+
 ENGLISH_NAMES = {
     item["id"]: item["name"]
     for source_rows in ROWS.values()

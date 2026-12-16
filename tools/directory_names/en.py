@@ -4275,3 +4275,24 @@ SEATS.update({place: place for place in (
     "Chróścin",
     "Łódź",
 )})
+
+# Verified Czech locality spellings.
+SEATS.update({place: place for place in (
+    "Benešov",
+    "Chomutov",
+    "Frýdlant",
+    "Kladno",
+    "Mochov",
+    "Žatec",
+)})
+
+# Verified Polish locality spellings.
+SEATS.update({place: place for place in (
+    "Gdańsk",
+    "Michałowo",
+    "Olsztyn",
+    "Supraśl",
+    "Wojnowo",
+    "Zwierki",
+    "Łaźnie",
+)})

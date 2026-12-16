@@ -219,5 +219,19 @@
       "source": "https://sinaimonastery.com/st-catherine/index.php/en/description/shrines-dependencies",
       "result": "The official dependencies directory contains no Austrian parish, monastery, metochion or dependency."
     }
-  ]
+  ],
+  "current_parish_review": {
+    "romanian_archdiocese": {
+      "checked": "2026-12-16",
+      "roster_date": "2026-09-15",
+      "source": "https://mitropolia-ro.de/parohii-austria/",
+      "contacts": 37,
+      "address_spellings": 24,
+      "notes": [
+        "The archdiocesan roster names the serving priests at Lauterach, Liezen-Trieben, Mitterpullendorf, Villach, and Zell am See. Their public parish role contacts also serve those locations.",
+        "The Romanian-language roster lists the current venues in St. Ruprecht an der Raab, Mödling, and Spillern. The older German-language roster still carries predecessors.",
+        "The Klagenfurt clergy list one shared mobile. The same source specifically assigns the first priest to Villach."
+      ]
+    }
+  }
 }

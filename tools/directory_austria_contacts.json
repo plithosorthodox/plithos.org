@@ -1,0 +1,607 @@
+{
+  "at-ro-amstetten-paisie-agatha": {
+    "phones": [
+      "+43 660 23 74 691"
+    ],
+    "emails": [
+      "valentin.miloiu@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Südtirolerstraße 1",
+      "3300 Amstetten, Austria"
+    ],
+    "address_source": "https://mitropolia-ro.de/parohii-austria/",
+    "checked": "2026-12-16"
+  },
+  "at-ro-baden-brancoveanu": {
+    "phones": [
+      "+43 676 65 00 916"
+    ],
+    "emails": [
+      "parohiabaden@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "at-ro-bischofshofen-prodromita": {
+    "phones": [
+      "+43 676 90 64 735"
+    ],
+    "emails": [
+      "pr.ghioc@rumkirche.at"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "at-ro-braunau-john-florian": {
+    "phones": [
+      "+43 664 49 22 542"
+    ],
+    "emails": [
+      "parohiabraunau@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "at-ro-bregenz-filial": {
+    "phones": [
+      "+43 660 362 38 77"
+    ],
+    "emails": [
+      "pr.o.cozma@rumkirche.at"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Kloster der Redemptoristinnen, Klosterstraße 1",
+      "6923 Lauterach, Austria"
+    ],
+    "address_source": "https://mitropolia-ro.de/parohii-austria/",
+    "checked": "2026-12-16"
+  },
+  "at-ro-bruck-calinic-sophrony": {
+    "phones": [
+      "+43 688 642 541 61"
+    ],
+    "emails": [
+      "bonapetru@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "at-ro-dornbirn-protection-catherine-dionisie": {
+    "phones": [
+      "+43 681 84 38 98 87"
+    ],
+    "emails": [
+      "pr.andreibordeianu@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "at-ro-feldkirch-nativity-christ": {
+    "phones": [
+      "+43 660 362 38 77"
+    ],
+    "emails": [
+      "pr.o.cozma@rumkirche.at"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Kapuzinerkloster, Bahnhofstraße 4",
+      "6800 Feldkirch, Austria"
+    ],
+    "address_source": "https://mitropolia-ro.de/parohii-austria/",
+    "checked": "2026-12-16"
+  },
+  "at-ro-ganserndorf-constantine-helena-arsenie": {
+    "phones": [
+      "+43 664 38 39 161"
+    ],
+    "emails": [
+      "alinbuliga@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Oed Aigenstraße 9",
+      "2230 Gänserndorf, Austria"
+    ],
+    "address_source": "https://mitropolia-ro.de/parohii-austria/",
+    "checked": "2026-12-16"
+  },
+  "at-ro-gleisdorf-joseph-ruprecht": {
+    "phones": [
+      "+43 664 55 14 724"
+    ],
+    "emails": [
+      "horvath_catalin@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Dietmannsdorferstraße 460",
+      "8181 St. Ruprecht an der Raab, Austria"
+    ],
+    "address_source": "https://mitropolia-ro.de/parohii-austria/",
+    "checked": "2026-12-16"
+  },
+  "at-ro-graz-andrew-florian": {
+    "phones": [
+      "+43 699 196 866 92",
+      "+43 650 330 49 83"
+    ],
+    "emails": [
+      "sf.andrei.graz@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Kalvariengürtel 56",
+      "8020 Graz, Austria"
+    ],
+    "address_source": "https://mitropolia-ro.de/parohii-austria/",
+    "checked": "2026-12-16"
+  },
+  "at-ro-graz-nicholas": {
+    "phones": [
+      "+43 316 57 98 20",
+      "+43 699 10 46 40 15"
+    ],
+    "emails": [
+      "pr.vilcea@rumkirche.at"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Dreifaltigkeitskirche, Schloßbergplatz 1",
+      "8010 Graz, Austria"
+    ],
+    "address_source": "https://mitropolia-ro.de/parohii-austria/",
+    "checked": "2026-12-16"
+  },
+  "at-ro-innsbruck-john-confessors": {
+    "phones": [
+      "+43 660 922 55 06"
+    ],
+    "emails": [
+      "pr.oniga@rumkirche.at"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Kirche St. Pirmin, Radetzkystraße 51",
+      "6020 Innsbruck, Austria"
+    ],
+    "address_source": "https://mitropolia-ro.de/parohii-austria/",
+    "checked": "2026-12-16"
+  },
+  "at-ro-klagenfurt-demetrios": {
+    "phones": [
+      "+43 699 11 98 96 72"
+    ],
+    "emails": [
+      "pr.ipati@rumkirche.at",
+      "sarba_m@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Flughafenstraße 9-11",
+      "9020 Klagenfurt, Austria"
+    ],
+    "address_source": "https://mitropolia-ro.de/parohii-austria/",
+    "checked": "2026-12-16"
+  },
+  "at-ro-knittelfeld-archangels": {
+    "phones": [
+      "+43 3512 441 44",
+      "+43 676 782 51 95",
+      "+43 664 83 97 218"
+    ],
+    "emails": [
+      "pr.greucean@rumkirche.at",
+      "corneliu59b@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "at-ro-krems-archangels-paisie": {
+    "phones": [
+      "+43 676 36 76 217"
+    ],
+    "emails": [
+      "cezar.marksteiner-ungureanu@bildung.gv.at"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Lößgasse 2",
+      "3500 Krems an der Donau, Austria"
+    ],
+    "address_source": "https://mitropolia-ro.de/parohii-austria/",
+    "checked": "2026-12-16"
+  },
+  "at-ro-kufstein-transylvanian-martyrs": {
+    "phones": [
+      "+43 676 945 09 83"
+    ],
+    "emails": [
+      "danieleu07@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "at-ro-liezen-andrew": {
+    "phones": [
+      "+43 664 83 97 218"
+    ],
+    "emails": [
+      "corneliu59b@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "at-ro-linz-descent-holy-spirit": {
+    "phones": [
+      "+43 670 20 16 085"
+    ],
+    "emails": [
+      "bugsorkirche@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Fröbelstraße 30",
+      "4020 Linz, Austria"
+    ],
+    "address_source": "https://mitropolia-ro.de/parohii-austria/",
+    "checked": "2026-12-16"
+  },
+  "at-ro-mattighofen-parascheva": {
+    "phones": [
+      "+43 677 62 43 75 83"
+    ],
+    "emails": [
+      "vasilelungeanu@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Römerstraße 12",
+      "5230 Mattighofen, Austria"
+    ],
+    "address_source": "https://mitropolia-ro.de/parohii-austria/",
+    "checked": "2026-12-16"
+  },
+  "at-ro-modling-ascension-paisie-cleopa": {
+    "phones": [
+      "+43 676 633 57 53"
+    ],
+    "emails": [
+      "pr.popa@rumkirche.at"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Weißes-Kreuz-Gasse 66",
+      "2340 Mödling, Austria"
+    ],
+    "address_source": "https://mitropolia-ro.de/parohii-austria/",
+    "checked": "2026-12-16"
+  },
+  "at-ro-oberpullendorf-sophrony": {
+    "phones": [
+      "+43 676 40 01 406"
+    ],
+    "emails": [
+      "pr.tosumarian@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "at-ro-oberwart-confessors-paisios": {
+    "phones": [
+      "+43 660 314 12 09"
+    ],
+    "emails": [
+      "parohia.oberwart@gmail.com",
+      "argyelanclaudiu29@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "at-ro-salzburg-archangels-epictetus-astion": {
+    "phones": [
+      "+43 662 45 44 30",
+      "+43 664 769 28 33"
+    ],
+    "emails": [
+      "pr.viezuianu@rumkirche.at"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Robinigstraße 48",
+      "5020 Salzburg, Austria"
+    ],
+    "address_source": "https://mitropolia-ro.de/parohii-austria/",
+    "checked": "2026-12-16"
+  },
+  "at-ro-st-polten-hippolytus-brancoveanu": {
+    "phones": [
+      "+43 650 338 77 08",
+      "+43 660 11 39 042"
+    ],
+    "emails": [
+      "soare_catalin_florin@yahoo.com",
+      "ardeleanuaurel1234@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Salcherstraße 43",
+      "3104 St. Pölten-Harland, Austria"
+    ],
+    "address_source": "https://mitropolia-ro.de/parohii-austria/",
+    "checked": "2026-12-16"
+  },
+  "at-ro-stockerau-coloman-arsenie": {
+    "phones": [
+      "+43 660 11 39 042"
+    ],
+    "emails": [
+      "ardeleanuaurel1234@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Stockerauer Straße 23",
+      "2104 Spillern, Austria"
+    ],
+    "address_source": "https://mitropolia-ro.de/parohii-austria/",
+    "checked": "2026-12-16"
+  },
+  "at-ro-traun-calinic-martin": {
+    "phones": [
+      "+43 660 70 47 345"
+    ],
+    "emails": [
+      "lungeanu_stefan16@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Schubertstraße 10",
+      "4050 Traun, Austria"
+    ],
+    "address_source": "https://mitropolia-ro.de/parohii-austria/",
+    "checked": "2026-12-16"
+  },
+  "at-ro-vienna-antony-andrei-saguna": {
+    "phones": [
+      "+43 676 77 281 90",
+      "+43 681 10 56 78 53"
+    ],
+    "emails": [
+      "pr.ioan.moga@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "at-ro-vienna-holy-spirit-stephen": {
+    "phones": [
+      "+43 676 423 24 26",
+      "+43 699 18 30 79 06"
+    ],
+    "emails": [
+      "pr.nutu@rumkirche.at",
+      "florin_corduneanu@yahoo.de"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "at-ro-vienna-john-suceava-chapel": {
+    "phones": [
+      "+43 699 17 28 94 22"
+    ],
+    "emails": [
+      "pr.razvangasca@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Löwelstraße 8/2",
+      "1010 Wien, Austria"
+    ],
+    "address_source": "https://mitropolia-ro.de/parohii-austria/",
+    "checked": "2026-12-16"
+  },
+  "at-ro-vienna-resurrection-andrew": {
+    "phones": [
+      "+43 1 533 03 29",
+      "+43 699 17 37 87 74",
+      "+40 786 29 49 19"
+    ],
+    "emails": [
+      "pr.dura@rumkirche.at",
+      "mirceamorar75@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Simmeringer Hauptstraße 161 / Kobelgasse 18",
+      "1110 Wien, Austria"
+    ],
+    "address_source": "https://mitropolia-ro.de/parohii-austria/",
+    "checked": "2026-12-16"
+  },
+  "at-ro-villach-filial": {
+    "phones": [
+      "+43 699 11 98 96 72"
+    ],
+    "emails": [
+      "pr.ipati@rumkirche.at"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "at-ro-vocklabruck-annunciation-john-jacob": {
+    "phones": [
+      "+43 664 75 09 49 70",
+      "+43 664 86 55 091"
+    ],
+    "emails": [
+      "alexchinta75@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Salzburgerstraße 16",
+      "4840 Vöcklabruck, Austria"
+    ],
+    "address_source": "https://mitropolia-ro.de/parohii-austria/",
+    "checked": "2026-12-16"
+  },
+  "at-ro-voitsberg-elijah-theodora": {
+    "phones": [
+      "+43 688 64 00 74 28"
+    ],
+    "emails": [
+      "niku.bona@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Josef-Radkohl-Straße 18",
+      "8570 Voitsberg, Austria"
+    ],
+    "address_source": "https://mitropolia-ro.de/parohii-austria/",
+    "checked": "2026-12-16"
+  },
+  "at-ro-wels-protection-justin": {
+    "phones": [
+      "+43 688 64 27 72 84"
+    ],
+    "emails": [
+      "melinte.vasile2017@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Welser Straße 15",
+      "4614 Marchtrenk, Austria"
+    ],
+    "address_source": "https://mitropolia-ro.de/parohii-austria/",
+    "checked": "2026-12-16"
+  },
+  "at-ro-wiener-neustadt-nicholas-parascheva": {
+    "phones": [
+      "+43 676 40 01 406"
+    ],
+    "emails": [
+      "pr.tosumarian@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Günthergasse 14",
+      "2700 Wiener Neustadt, Austria"
+    ],
+    "address_source": "https://mitropolia-ro.de/parohii-austria/",
+    "checked": "2026-12-16"
+  },
+  "at-ro-zell-confessors-filial": {
+    "phones": [
+      "+43 676 90 64 735"
+    ],
+    "emails": [
+      "pr.ghioc@rumkirche.at"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-austria/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Hofmannsthalstraße 12",
+      "5700 Zell am See, Austria"
+    ],
+    "address_source": "https://mitropolia-ro.de/parohii-austria/",
+    "checked": "2026-12-16"
+  }
+}

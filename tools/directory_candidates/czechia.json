@@ -606,6 +606,93 @@
           ]
         }
       ]
+    },
+    "cz-prague-remaining": {
+      "v": 1,
+      "country": "CZ",
+      "checked": "2026-12-16",
+      "scope": "Remaining official Prague eparchy bodies reviewed after the first five Czech packets",
+      "notes": {
+        "chomutov": "Municipal chronicle records recurring Orthodox worship at the Holy Spirit church on Hálkova, corroborated by the recent municipal planning document and exact street number published in a church-focused directory. Old Czech parish domain unavailable. Current public phone and email candidates also appear under Kadaň without direct primary confirmation.",
+        "kladno": "The civil registry's current address is the parish property with an Orthodox chapel in a converted house. Historical sources name different dedications, so the record uses the generic civil parish name. Current Orthodox portal links a Kladno parish Facebook profile that could not be independently opened. Castle chapel is an earlier venue.",
+        "mochov": "Municipal council explicitly names the Catholic and Orthodox congregations using the same Saint Bartholomew church. Village and regional materials continue to identify the venue. No public street number in official visitor sources. The civil contact address on Husovo náměstí is not current visitor evidence.",
+        "prague_4_v": "October 2026 Serbian Church interview confirms daily worship in the reworked former library, and the Czech Serbian association gives the exact address of that chapel and lists Karlín for regular Sunday worship. This supersedes the address hold in the earlier Prague audit. Karlín is already proposed under the Czech Prague 3/II host and should not be duplicated. The Serbian diaspora association is an address source, not a parish website. Former Olšany location is unavailable for regular worship.",
+        "prague_5_xi": "Current Catholic host's site explicitly lists regular Orthodox liturgy at Saint Gall Church on Havlín hill. Municipal document names eparchy as Orthodox partner. The registered Modřany address is separate. No Orthodox role contact in the hosting article.",
+        "prague_6_iv": "Current Saint Nicholas parish website contains a December 2026 schedule and identifies its visitor address and public clergy-role contact. Civil parish registry uses the same address and parent. Institution remains distinct from the parish at the historic Saint Nicholas in Old Town.",
+        "zatec": "Czech Orthodox publication documents the assignment and use of Saint James Church. The current municipality identifies the exact site and a current local listing explicitly lists recurring weekly Orthodox services. Registered Družstevní address not used. No first-party parish phone, email or site.",
+        "frydlant": "This supersedes earlier hold: official joint local churches program in 2024 explicitly records Orthodox use of the identified Saint Mary Magdalene church. Orthodox deanery confirms the affiliation and the active 2026 civil entity, alongside the university archive's verified building location. No current clergy contact or separately recurring branch confirmed."
+      },
+      "held": [
+        {
+          "candidate": "cz-cs-prague-as-second",
+          "reason": "Civil registry confirms the second Orthodox community, but the registered dwelling and first Aš church cannot be inferred as its public worship venue. Exact public worship route or named role contacts were not verified.",
+          "sources": [
+            "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx"
+          ]
+        },
+        {
+          "candidate": "cz-cs-prague-halze",
+          "reason": "Historic dedicated Orthodox church still identified by venue and heritage sources, but repairs and active worship references were insufficient to verify routine contemporary open worship at the historic site or an alternative. The civil body remains listed.",
+          "sources": [
+            "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx"
+          ]
+        },
+        {
+          "candidate": "cz-cs-prague-klatovy",
+          "reason": "Luby cemetery Church of Saint Nicholas and the senior center appeared as historical Orthodox worship places. Current venue and contact sources did not establish where this active civil parish regularly gathers now.",
+          "sources": [
+            "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx",
+            "https://ishp.prf.jcu.cz/index.php/kostel-sv-mikulase-3/",
+            "https://www.okp-elpis.pl/download%2Cattachment%2C2422%2C2423%2Cbook.html"
+          ]
+        },
+        {
+          "candidate": "cz-cs-prague-mukarov",
+          "reason": "Municipal newsletter named the house chapel and weekly worship in 2019. Current registry lists a separate address in Babice. No independently verified current services in the house or role details. Do not use residential properties as visitor addresses without fresh confirmation.",
+          "sources": [
+            "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=12246&str_zpet=Seznam_CPO.aspx",
+            "https://www.mukarov.cz/files/zpravodaj/2019/2019-03-web.pdf#page=1"
+          ]
+        },
+        {
+          "candidate": "cz-cs-prague-trnova",
+          "reason": "Registry confirms body and residential domicile in Prague 13. Current public church and recurring Orthodox worship in Trnová were not verified.",
+          "sources": [
+            "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx"
+          ]
+        },
+        {
+          "candidate": "Serbian Orthodox mausoleum chapel, Jindřichovice, Sokolov district",
+          "reason": "Canonical Serbian participation in annual Vidovdan memorial worship is current and Czech Orthodox participation also appears. No recurring non-memorial public schedule or sole parent verified. Distinct from Jindřichovice pod Smrkem.",
+          "sources": [
+            "https://orthodoxnews.de/de/nachrichten/87762-nuernberger-gemeinde-gedachte-am-vidovdan-der-serbischen-kriegstoten",
+            "https://www.spc-linz.at/wp-content/uploads/2025/03/Pravoslavac-79-Februar-2025_57a26c25-a385-4bed-b515-adc47a960687-1.pdf#page=25"
+          ]
+        }
+      ]
+    },
+    "cz-other-jurisdictions": {
+      "v": 1,
+      "country": "CZ",
+      "checked": "2026-12-16",
+      "scope": "Independent Czechia jurisdictions outside the Prague and Olomouc-Brno eparchy rosters",
+      "notes": {
+        "ocu_prague": "Current Prague contact and clergy pages label both Czech phone and institutional email pairs as direct public clergy-role contacts. The national mission's contact page separately lists its main email. September 2026 official venue host corroborates use and parent. The national and Prague web domains describe the same mission association, so do not duplicate the current Prague row.",
+        "ocu_brno": "The mission's own location page identifies recurring Sunday worship and names host vicinity. The street number is a typo on the mission site, as the church host, contemporary Ukrainian reporting and city planning independently confirm Jílkova 1655/74. Current host official address and mission street directions also agree. Use the branch page; the shared institutional phone and email go on the Prague mission row. This is separate from the Czech eparchy's Brno communities.",
+        "ocu_benesov": "The mission's own branch page and 2026 institutional story establish this distinct recurring location. Its branch page says weekly, while the December community event says alternate Sundays; either confirms recurrence. No schedule detail in directory. Host's published visitor address agrees with the mission schedule. The host's own congregational contacts are distinct and not carried into directory.",
+        "uoc": "The canonical Ukrainian Orthodox Church's Vicar for Western Europe explicitly states that the UOC does not found its own Czech congregations, recognizing the domestic Eastern Orthodox church's territorial jurisdiction. Ukrainian-background Czech eparchy parishes remain under their Czech parents. This finding does not apply to the separately sourced OCU mission. See https://vzcz.church.ua/2026/02/09/pro-sluzhinnya-zaxidnojevropejskogo-vikariatstva-ukrajinskoji-pravoslavnoji-cerkvi/."
+      },
+      "held": [
+        {
+          "candidate": "cz-ru-prague-george-embassy",
+          "reason": "Parent's calendar published the street address and clergy contact in 2025, and the parent identified the rector in the same year. An embassy-affiliated spiritual center last announced suspended worship pending building repairs in 2023, and the old church site fails to open. Could not verify current public access, so retain existing informational row without the older visitor address or contacts.",
+          "sources": [
+            "https://calendar.rop.ru/index.php?inc=12",
+            "https://mospat.ru/en/news/92900/",
+            "https://ludmila-prague.cerkov.ru/"
+          ]
+        }
+      ]
     }
   }
 }

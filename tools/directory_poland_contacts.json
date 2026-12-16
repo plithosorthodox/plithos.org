@@ -22,7 +22,8 @@
         "https://orthodox.bialystok.pl/spis-parafii/",
         "https://mapcarta.com/pl/W737421707",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-sokolka-deanery"
     },
     "pl-pol-bialystok-fasty-podwyzszenia-krzyza-swietego": {
       "phones": [
@@ -35,7 +36,8 @@
       "contact_checked": "2026-12-16",
       "emails": [
         "odpiotra@o2.pl"
-      ]
+      ],
+      "parent": "pl-bialystok-deanery"
     },
     "pl-pol-bialystok-hagia-sophia": {
       "phones": [
@@ -51,7 +53,8 @@
       "emails": [
         "hagiasophia.parafia@gmail.com"
       ],
-      "site": "https://hagiasophia.cerkiew.pl/"
+      "site": "https://hagiasophia.cerkiew.pl/",
+      "parent": "pl-bialystok-deanery"
     },
     "pl-pol-bialystok-sw-ap-i-ewangelisty-jana-teologa": {
       "phones": [
@@ -66,7 +69,8 @@
       "emails": [
         "parafia@cerkiewbacieczki.pl"
       ],
-      "site": "https://cerkiewbacieczki.pl/"
+      "site": "https://cerkiewbacieczki.pl/",
+      "parent": "pl-bialystok-deanery"
     },
     "pl-pol-bialystok-sw-mecz-archimandryty-grzegorza": {
       "address": [
@@ -76,7 +80,8 @@
         "https://orthodox.bialystok.pl/ruch-sluzbowy-w-diecezji-bialostocko-gdanskiej-13/",
         "https://cerkiew.pl/polska/powstala-parafia-sw-grzegorza-peradze-w-bialymstoku",
         "https://cerkiew.pl/ogloszenia/pielgrzymka-z-bialegostoku-do-wilna-8-10-maja"
-      ]
+      ],
+      "parent": "pl-bialystok-deanery"
     },
     "pl-pol-bialystok-sw-mikolaja": {
       "phones": [
@@ -100,7 +105,8 @@
         "https://szlaki.bialystok.pl/swiatyn/",
         "https://orthodox.bialystok.pl/spis-parafii/",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-bialystok-deanery"
     },
     "pl-pol-bialystok-sw-proroka-eliasza": {
       "address": [
@@ -125,7 +131,8 @@
         "https://orthodox.bialystok.pl/spis-parafii/",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ],
-      "contact_checked": "2026-12-16"
+      "contact_checked": "2026-12-16",
+      "parent": "pl-bialystok-deanery"
     },
     "pl-pol-bialystok-sw-wielkiego-mecz-jerzego": {
       "phones": [
@@ -149,7 +156,8 @@
         "https://parafia-swietego-jerzego.pl/kontakt/",
         "https://orthodox.bialystok.pl/spis-parafii/",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-bialystok-deanery"
     },
     "pl-pol-bialystok-swietego-ducha": {
       "phones": [
@@ -164,7 +172,8 @@
       "emails": [
         "parafia.antoniuk@wp.pl"
       ],
-      "site": "https://swietegoducha.cerkiew.pl/"
+      "site": "https://swietegoducha.cerkiew.pl/",
+      "parent": "pl-bialystok-deanery"
     },
     "pl-pol-bialystok-wszystkich-swietych": {
       "phones": [
@@ -179,7 +188,8 @@
       "emails": [
         "parafia@wygoda.org"
       ],
-      "site": "https://cerkiew.wygoda.org/"
+      "site": "https://cerkiew.wygoda.org/",
+      "parent": "pl-bialystok-deanery"
     },
     "pl-pol-bialystok-zascianki-sw-wielkiego-mecz-pantelejmona": {
       "phones": [
@@ -194,7 +204,8 @@
         "https://ukraina.cerkiew.pl/pl/parafie-2/",
         "https://cerkiew.pl/parafie/parafia-sw-meczennika-pantelejmona-w-zasciankach"
       ],
-      "contact_checked": "2026-12-16"
+      "contact_checked": "2026-12-16",
+      "parent": "pl-bialystok-deanery"
     },
     "pl-pol-bialystok-zasniecia-nmp": {
       "phones": [
@@ -209,7 +220,8 @@
       "emails": [
         "ppstarosielce@onet.pl"
       ],
-      "site": "https://cerkiew-starosielce.pl/"
+      "site": "https://cerkiew-starosielce.pl/",
+      "parent": "pl-bialystok-deanery"
     },
     "pl-pol-bialystok-zmartwychwstania-panskiego": {
       "phones": [
@@ -225,7 +237,8 @@
       "emails": [
         "parafia.sloneczny@gmail.com"
       ],
-      "site": "https://woskresienska.pl/"
+      "site": "https://woskresienska.pl/",
+      "parent": "pl-bialystok-deanery"
     },
     "pl-pol-braniewo-przemienienia-panskiego": {
       "phones": [
@@ -241,7 +254,8 @@
       "emails": [
         "leonczukwitalis@gmail.com"
       ],
-      "site": "https://www.cerkiewbraniewo.pl/"
+      "site": "https://www.cerkiewbraniewo.pl/",
+      "parent": "pl-gdansk-deanery"
     },
     "pl-pol-choroszcz-opieki-matki-bozej": {
       "phones": [
@@ -254,7 +268,8 @@
       "contact_checked": "2026-12-16",
       "emails": [
         "ksanbo@o2.pl"
-      ]
+      ],
+      "parent": "pl-bialystok-deanery"
     },
     "pl-pol-czarna-bialostocka-sw-sw-niewiast-miro-niosacych": {
       "phones": [
@@ -268,7 +283,8 @@
       "contact_checked": "2026-12-16",
       "emails": [
         "slawomir.tomaszuk@gmail.com"
-      ]
+      ],
+      "parent": "pl-bialystok-deanery"
     },
     "pl-pol-dabrowa-bialostocka-sw-ap-i-ewangelisty-jana-teologa": {
       "phones": [
@@ -281,7 +297,8 @@
       "contact_checked": "2026-12-16",
       "emails": [
         "xtetiurka@vp.pl"
-      ]
+      ],
+      "parent": "pl-sokolka-deanery"
     },
     "pl-pol-elblag-sw-marii-magdaleny": {
       "phones": [
@@ -295,7 +312,8 @@
       "contact_checked": "2026-12-16",
       "emails": [
         "parafiaelblag@gmail.com"
-      ]
+      ],
+      "parent": "pl-gdansk-deanery"
     },
     "pl-pol-elk-sw-sw-apostolow-piotra-i-pawla": {
       "phones": [
@@ -310,23 +328,27 @@
       "emails": [
         "cerkiew.elk@gmail.com"
       ],
-      "site": "https://cerkiew.elk.pl/"
+      "site": "https://cerkiew.elk.pl/",
+      "parent": "pl-bialystok-deanery"
     },
     "pl-pol-gdansk-sw-mikolaja": {
       "phones": [
         "+48 577 281 777",
-        "+48 58 341 95 30"
+        "+48 58 341 95 30",
+        "+48 509 822 576",
+        "+48 667 222 788"
       ],
       "contact_sources": [
         "https://cerkiew-gdansk.pl/kontakt_mapa/",
-        "https://orthodox.bialystok.pl/spis-parafii/",
-        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+        "https://cerkiew-gdansk.pl/duchowienstwo-prawoslawnej-parafii-w-gdansku/",
+        "https://uck.pl/dla-pacjentow/opieka-duszpasterska.html"
       ],
       "contact_checked": "2026-12-16",
       "emails": [
         "dorofiejj@op.pl"
       ],
-      "site": "https://cerkiew-gdansk.pl/"
+      "site": "https://cerkiew-gdansk.pl/",
+      "parent": "pl-gdansk-deanery"
     },
     "pl-pol-gizycko-sw-anny": {
       "phones": [
@@ -340,7 +362,8 @@
       "contact_checked": "2026-12-16",
       "address": [
         "11-500 Giżycko, ul. Warszawska 35"
-      ]
+      ],
+      "parent": "pl-olsztyn-deanery"
     },
     "pl-pol-gorowo-ilaweckie-zasniecia-nmp": {
       "phones": [
@@ -354,7 +377,8 @@
       "contact_checked": "2026-12-16",
       "emails": [
         "jarek.jaszczuk@outlook.com"
-      ]
+      ],
+      "parent": "pl-olsztyn-deanery"
     },
     "pl-pol-grodek-narodzenia-nmp": {
       "phones": [
@@ -370,7 +394,8 @@
       "emails": [
         "ks.ostapczuk1@interia.pl"
       ],
-      "site": "https://grodek.cerkiew.pl/"
+      "site": "https://grodek.cerkiew.pl/",
+      "parent": "pl-grodek-deanery"
     },
     "pl-pol-jaczno-zmartwychwstania-panskiego": {
       "phones": [
@@ -383,7 +408,8 @@
       "contact_checked": "2026-12-16",
       "emails": [
         "parafiajaczno@gmail.com"
-      ]
+      ],
+      "parent": "pl-sokolka-deanery"
     },
     "pl-pol-jalowka-podwyzszenia-krzyza-swietego": {
       "phones": [
@@ -405,7 +431,8 @@
         "https://zabytek.pl/pl/obiekty/jalowka-zespol-cerkwi-prawoslawnej-pw-podwyzszenia-krzyza-sw",
         "https://orthodox.bialystok.pl/spis-parafii/",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-grodek-deanery"
     },
     "pl-pol-jurowlany-sw-jerzego": {
       "phones": [
@@ -415,7 +442,8 @@
         "https://orthodox.bialystok.pl/spis-parafii/",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ],
-      "contact_checked": "2026-12-16"
+      "contact_checked": "2026-12-16",
+      "parent": "pl-sokolka-deanery"
     },
     "pl-pol-juszkowy-grod-narodzenia-nmp": {
       "phones": [
@@ -429,7 +457,8 @@
       "contact_checked": "2026-12-16",
       "emails": [
         "juszkowygrod.cerkiew@gmail.com"
-      ]
+      ],
+      "parent": "pl-grodek-deanery"
     },
     "pl-pol-ketrzyn-narodzenia-nmp": {
       "phones": [
@@ -444,7 +473,8 @@
       "contact_checked": "2026-12-16",
       "emails": [
         "siebiesiewiczpawel@vp.pl"
-      ]
+      ],
+      "parent": "pl-olsztyn-deanery"
     },
     "pl-pol-korsze-sw-sw-apostolow-piotra-i-pawla": {
       "phones": [
@@ -455,7 +485,8 @@
         "https://ukraina.cerkiew.pl/pl/parafie-2/",
         "https://orthodox.olsztyn.pl/dekanat.html"
       ],
-      "contact_checked": "2026-12-16"
+      "contact_checked": "2026-12-16",
+      "parent": "pl-olsztyn-deanery"
     },
     "pl-pol-kozany-podwyzszenia-krzyza-panskiego": {
       "phones": [
@@ -470,7 +501,8 @@
       "emails": [
         "janekkojlo@wp.pl"
       ],
-      "site": "https://kozany.cerkiew.pl/"
+      "site": "https://kozany.cerkiew.pl/",
+      "parent": "pl-bialystok-deanery"
     },
     "pl-pol-krolowy-most-sw-anny": {
       "phones": [
@@ -490,7 +522,8 @@
       ],
       "emails": [
         "irodion84@gamil.com"
-      ]
+      ],
+      "parent": "pl-grodek-deanery"
     },
     "pl-pol-kruklanki-sw-dymitra": {
       "phones": [
@@ -500,7 +533,8 @@
         "https://orthodox.bialystok.pl/spis-parafii/",
         "https://orthodox.olsztyn.pl/dekanat.html"
       ],
-      "contact_checked": "2026-12-16"
+      "contact_checked": "2026-12-16",
+      "parent": "pl-olsztyn-deanery"
     },
     "pl-pol-kruszyniany-sw-anny": {
       "phones": [
@@ -522,7 +556,8 @@
         "https://ukraina.cerkiew.pl/pl/parafie-2/",
         "https://mapcarta.com/W471894881",
         "https://odtur.pl/atrakcje/kruszyniany-cerkiew-sw-anny-cmentarz-7795.html"
-      ]
+      ],
+      "parent": "pl-sokolka-deanery"
     },
     "pl-pol-krynki-narodzenia-nmp": {
       "phones": [
@@ -535,7 +570,8 @@
       "contact_checked": "2026-12-16",
       "emails": [
         "ks_jaroszuk@wp.pl"
-      ]
+      ],
+      "parent": "pl-sokolka-deanery"
     },
     "pl-pol-kuznica-podwyzszenia-krzyza-panskiego": {
       "phones": [
@@ -548,7 +584,8 @@
       "contact_checked": "2026-12-16",
       "emails": [
         "ks.jaroslaw@wp.pl"
-      ]
+      ],
+      "parent": "pl-sokolka-deanery"
     },
     "pl-pol-lidzbark-warminski-sw-sw-apostolow-piotra-i-pawla": {
       "phones": [
@@ -562,7 +599,8 @@
       "contact_checked": "2026-12-16",
       "emails": [
         "jarek.jaszczuk@outlook.com"
-      ]
+      ],
+      "parent": "pl-olsztyn-deanery"
     },
     "pl-pol-michalowo-sw-mikolaja": {
       "phones": [
@@ -576,7 +614,8 @@
       "contact_checked": "2026-12-16",
       "emails": [
         "parafiamichalowo@vp.pl"
-      ]
+      ],
+      "parent": "pl-grodek-deanery"
     },
     "pl-pol-mostowlany-sw-ap-i-ewangelisty-jana-teologa": {
       "phones": [
@@ -589,7 +628,8 @@
       "contact_checked": "2026-12-16",
       "emails": [
         "parafiamostowlany@wp.pl"
-      ]
+      ],
+      "parent": "pl-grodek-deanery"
     },
     "pl-pol-mragowo-przemienienia-panskiego": {
       "phones": [
@@ -601,7 +641,8 @@
         "https://cerkiewmragowo.wixsite.com/parafia/kontakt"
       ],
       "contact_checked": "2026-12-16",
-      "site": "https://cerkiewmragowo.wixsite.com/parafia"
+      "site": "https://cerkiewmragowo.wixsite.com/parafia",
+      "parent": "pl-olsztyn-deanery"
     },
     "pl-pol-nowa-wola-narodzenia-sw-jana-chrzciciela": {
       "phones": [
@@ -615,7 +656,8 @@
       "emails": [
         "jszczerbacz@o2.pl"
       ],
-      "site": "https://parafianowawola.fundacjanowawola.pl/"
+      "site": "https://parafianowawola.fundacjanowawola.pl/",
+      "parent": "pl-grodek-deanery"
     },
     "pl-pol-nowy-dwor-sw-mikolaja": {
       "phones": [
@@ -628,7 +670,8 @@
       "contact_checked": "2026-12-16",
       "emails": [
         "dawid.sulima1@wp.pl"
-      ]
+      ],
+      "parent": "pl-sokolka-deanery"
     },
     "pl-pol-olsztyn-opieki-matki-bozej": {
       "phones": [
@@ -646,7 +689,8 @@
       "site": "https://orthodox.olsztyn.pl/",
       "address": [
         "10-229 Olsztyn, al. Wojska Polskiego 38"
-      ]
+      ],
+      "parent": "pl-olsztyn-deanery"
     },
     "pl-pol-orlowo-narodzenia-sw-jana-chrzciciela": {
       "phones": [
@@ -659,7 +703,8 @@
       "contact_checked": "2026-12-16",
       "address": [
         "11-505 Orłowo 41"
-      ]
+      ],
+      "parent": "pl-olsztyn-deanery"
     },
     "pl-pol-orneta-sw-mikolaja": {
       "phones": [
@@ -675,7 +720,8 @@
       "emails": [
         "cerkiew.orneta@gmail.com"
       ],
-      "site": "https://www.cerkiewbraniewo.pl/parafia-w-ornecie"
+      "site": "https://www.cerkiewbraniewo.pl/parafia-w-ornecie",
+      "parent": "pl-gdansk-deanery"
     },
     "pl-pol-orzysz-sw-jerzego": {
       "phones": [
@@ -689,7 +735,8 @@
       "contact_checked": "2026-12-16",
       "emails": [
         "jaroslaw.kupryjaniuk@gmail.com"
-      ]
+      ],
+      "parent": "pl-olsztyn-deanery"
     },
     "pl-pol-ostrow-pln-zasniecia-nmp": {
       "phones": [
@@ -710,7 +757,8 @@
       ],
       "emails": [
         "parafiaostrowpolnocny@gamil.com"
-      ]
+      ],
+      "parent": "pl-sokolka-deanery"
     },
     "pl-pol-paslek-sw-onufrego": {
       "phones": [
@@ -721,7 +769,8 @@
         "https://ukraina.cerkiew.pl/pl/parafie-2/",
         "https://cerkiew-gdansk.pl/dekanat-gdanski/"
       ],
-      "contact_checked": "2026-12-16"
+      "contact_checked": "2026-12-16",
+      "parent": "pl-gdansk-deanery"
     },
     "pl-pol-samogrod-sw-sw-apostolow-piotra-i-pawla": {
       "phones": [
@@ -734,7 +783,8 @@
       "contact_checked": "2026-12-16",
       "emails": [
         "parafiasamogrod@o2.pl"
-      ]
+      ],
+      "parent": "pl-sokolka-deanery"
     },
     "pl-pol-sokolka-sw-aleksandra-newskiego": {
       "phones": [
@@ -758,7 +808,8 @@
         "https://orthodox.bialystok.pl/spis-parafii/",
         "https://www.cerkiew-sokolka.pl/parafia-w-sokolce.html",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-sokolka-deanery"
     },
     "pl-pol-suprasl-annunciation-john-monastery": {
       "phones": [
@@ -777,18 +828,20 @@
     },
     "pl-pol-suprasl-zwiastowania-nmp": {
       "phones": [
-        "+48 85 718 37 80"
+        "+48 85 718 37 80",
+        "+48 85 718 30 52"
       ],
       "contact_sources": [
-        "https://orthodox.bialystok.pl/spis-parafii/",
-        "https://ukraina.cerkiew.pl/pl/parafie-2/",
-        "https://monaster-suprasl.pl/"
+        "https://www.suprasl.podlasie.pl/index.php/koscioly-w-supraslu",
+        "https://monaster-suprasl.pl/kontakt",
+        "https://podlaskie.travel/page/uploads/2021/01/Podlaskie.-Prawoslawna-turystyka-pielgrzymkowa.pdf#page=8"
       ],
       "contact_checked": "2026-12-16",
       "emails": [
         "monasternmp@gmail.com"
       ],
-      "site": "https://monaster-suprasl.pl/"
+      "site": "https://monaster-suprasl.pl/",
+      "parent": "pl-bialystok-deanery"
     },
     "pl-pol-suwalki-wszystkich-swietych": {
       "phones": [
@@ -810,7 +863,8 @@
         "https://www.cerkiew-sokolka.pl/parafia-w-suwalkach.html",
         "https://orthodox.bialystok.pl/spis-parafii/",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-bialystok-deanery"
     },
     "pl-pol-topilec-sw-mikolaja-cudotworcy": {
       "phones": [
@@ -824,7 +878,8 @@
       "contact_checked": "2026-12-16",
       "emails": [
         "jajozwik@gmail.com"
-      ]
+      ],
+      "parent": "pl-bialystok-deanery"
     },
     "pl-pol-topolany-przemienienia-panskiego": {
       "phones": [
@@ -838,7 +893,8 @@
       "contact_checked": "2026-12-16",
       "emails": [
         "alekela@wp.pl"
-      ]
+      ],
+      "parent": "pl-grodek-deanery"
     },
     "pl-pol-wasilkow-sw-sw-apostolow-piotra-i-pawla": {
       "phones": [
@@ -851,7 +907,8 @@
       "contact_checked": "2026-12-16",
       "emails": [
         "parafia.wasilkow@onet.eu"
-      ]
+      ],
+      "parent": "pl-bialystok-deanery"
     },
     "pl-pol-wegorzewo-sw-sw-apostolow-piotra-i-pawla": {
       "phones": [
@@ -862,7 +919,18 @@
         "https://ukraina.cerkiew.pl/pl/parafie-2/",
         "https://orthodox.olsztyn.pl/dekanat.html"
       ],
-      "contact_checked": "2026-12-16"
+      "contact_checked": "2026-12-16",
+      "parent": "pl-olsztyn-deanery",
+      "address": [
+        "ul. Pionierów 25A",
+        "11-600 Węgorzewo"
+      ],
+      "sources": [
+        "https://zabytek.pl/en/obiekty/g-256720",
+        "https://mapcarta.com/W326299467",
+        "https://orthodox.bialystok.pl/spis-parafii/"
+      ],
+      "checked": "2026-12-16"
     },
     "pl-pol-wierzchlesie-sw-wielkiego-mecz-jerzego": {
       "phones": [
@@ -880,7 +948,8 @@
         "https://orthodox.bialystok.pl/spis-parafii/",
         "https://mapcarta.com/W422823591",
         "https://old.sokolka-powiat.pl/2019/10/20/stoly-uginaly-sie-od-wypiekow-z-chleba/"
-      ]
+      ],
+      "parent": "pl-sokolka-deanery"
     },
     "pl-pol-wojnowo-dormition-monastery": {
       "phones": [
@@ -912,7 +981,8 @@
       "contact_checked": "2026-12-16",
       "emails": [
         "wojnowo@onet.eu"
-      ]
+      ],
+      "parent": "pl-olsztyn-deanery"
     },
     "pl-pol-zabludow-zasniecia-nmp": {
       "phones": [
@@ -926,7 +996,8 @@
       "contact_checked": "2026-12-16",
       "emails": [
         "miroslaw61@wp.pl"
-      ]
+      ],
+      "parent": "pl-bialystok-deanery"
     },
     "pl-pol-warszawa-praga-katedra-sw-marii-magdaleny": {
       "phones": [
@@ -4589,6 +4660,27 @@
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ],
       "contact_checked": "2026-12-16"
+    },
+    "pl-pol-zwierki-nativity-monastery": {
+      "site": "https://monaster-zwierki.pl/",
+      "phones": [
+        "+48 85 674 76 22",
+        "+48 796 442 982"
+      ],
+      "emails": [
+        "monaster.zwierki@gmail.com"
+      ],
+      "contact_sources": [
+        "https://monaster-zwierki.pl/",
+        "https://podlaskie.travel/page/uploads/2021/01/Podlaskie.-Prawoslawna-turystyka-pielgrzymkowa.pdf#page=10"
+      ],
+      "contact_checked": "2026-12-16",
+      "sources": [
+        "https://monaster-zwierki.pl/",
+        "https://cerkiew.pl/parafie/monaster-narodzenia-przenajswietszej-bogurodzicy-w-zwierkach",
+        "https://orthodox.bialystok.pl/monastery/"
+      ],
+      "checked": "2026-12-16"
     }
   },
   "rows_by_parent": {
@@ -5050,6 +5142,112 @@
           "https://orthodox.bialystok.pl/spis-parafii/",
           "https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/13991/1/Elpis_24_2022_A_Naumiuk_Jakuc_Przeksztalcenie_chrzcielnicy_w_swiatynie_domowa.pdf",
           "https://podlaskie.tv/cerkiew-sw-mikolaja-serbskiego-w-bialymstoku-nie-ma-takiej-drugiej-w-polsce/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-bialystok-deanery",
+        "name": "Białystok Deanery",
+        "local": "Dekanat białostocki",
+        "seat": "Białystok",
+        "parent": "pl-bialystok-gdansk",
+        "rank": "Deanery",
+        "kind": "diocese",
+        "country": "PL",
+        "sources": [
+          "https://orthodox.bialystok.pl/historia-diecezji/",
+          "https://orthodox.bialystok.pl/konferencja-duchowienstwa-i-pracownikow-swieckich-prawoslawnej-diecezji-bialostocko-gdanskiej-2/",
+          "https://cerkiew.com.pl/index.php?Itemid=272&id=89&lang=pl&option=com_content&view=article"
+        ],
+        "checked": "2026-12-16",
+        "address": [
+          "ul. Antoniuk Fabryczny 13",
+          "15-762 Białystok"
+        ]
+      },
+      {
+        "id": "pl-gdansk-deanery",
+        "name": "Gdańsk Deanery",
+        "local": "Dekanat gdański",
+        "seat": "Gdańsk",
+        "parent": "pl-bialystok-gdansk",
+        "rank": "Deanery",
+        "kind": "diocese",
+        "country": "PL",
+        "sources": [
+          "https://orthodox.bialystok.pl/historia-diecezji/",
+          "https://orthodox.bialystok.pl/konferencja-duchowienstwa-i-pracownikow-swieckich-prawoslawnej-diecezji-bialostocko-gdanskiej-2/",
+          "https://cerkiew-gdansk.pl/dekanat-gdanski/"
+        ],
+        "checked": "2026-12-16",
+        "address": [
+          "ul. Traugutta 45",
+          "80-221 Gdańsk-Wrzeszcz"
+        ],
+        "phones": [
+          "+48 58 341 95 30"
+        ],
+        "contact_sources": [
+          "https://cerkiew-gdansk.pl/dekanat-gdanski/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "pl-grodek-deanery",
+        "name": "Gródek Deanery",
+        "local": "Dekanat gródecki",
+        "seat": "Michałowo",
+        "parent": "pl-bialystok-gdansk",
+        "rank": "Deanery",
+        "kind": "diocese",
+        "country": "PL",
+        "sources": [
+          "https://orthodox.bialystok.pl/historia-diecezji/",
+          "https://orthodox.bialystok.pl/konferencja-duchowienstwa-i-pracownikow-swieckich-prawoslawnej-diecezji-bialostocko-gdanskiej-2/",
+          "https://cerkiew.com.pl/index.php?Itemid=274&id=93&lang=pl&option=com_content&view=article"
+        ],
+        "checked": "2026-12-16",
+        "address": [
+          "ul. Młynowa 10B",
+          "16-050 Michałowo"
+        ]
+      },
+      {
+        "id": "pl-olsztyn-deanery",
+        "name": "Olsztyn Deanery",
+        "local": "Dekanat olsztyński",
+        "seat": "Olsztyn",
+        "parent": "pl-bialystok-gdansk",
+        "rank": "Deanery",
+        "kind": "diocese",
+        "country": "PL",
+        "sources": [
+          "https://orthodox.bialystok.pl/historia-diecezji/",
+          "https://orthodox.bialystok.pl/konferencja-duchowienstwa-i-pracownikow-swieckich-prawoslawnej-diecezji-bialostocko-gdanskiej-2/",
+          "https://orthodox.olsztyn.pl/dekanat.html"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+48 89 526 70 05"
+        ],
+        "contact_sources": [
+          "https://orthodox.olsztyn.pl/dekanat.html"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "pl-sokolka-deanery",
+        "name": "Sokółka Deanery",
+        "local": "Dekanat sokólski",
+        "seat": "Sokółka",
+        "parent": "pl-bialystok-gdansk",
+        "rank": "Deanery",
+        "kind": "diocese",
+        "country": "PL",
+        "sources": [
+          "https://orthodox.bialystok.pl/historia-diecezji/",
+          "https://orthodox.bialystok.pl/konferencja-duchowienstwa-i-pracownikow-swieckich-prawoslawnej-diecezji-bialostocko-gdanskiej-2/",
+          "https://lemko.org/pdf/prawo2008.pdf#page=26"
         ],
         "checked": "2026-12-16"
       }
@@ -7418,6 +7616,206 @@
           "https://cerkiew.pl/parafie/monaster-swietych-marty-i-marii-na-swietej-gorze-grabarce",
           "https://edziennik.bialystok.uw.gov.pl/WDU_B/2024/5958/oryginal/akt.pdf#page=37",
           "https://podroze-rodzinne.pl/grabarka.html"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-suprasl-annunciation-monastery-church",
+        "name": "Church of the Annunciation of the Most Holy Theotokos in Supraśl",
+        "local": "Cerkiew Zwiastowania Przenajświętszej Bogurodzicy w Supraślu",
+        "parent": "pl-pol-suprasl-annunciation-john-monastery",
+        "seat": "Supraśl",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "address": [
+          "Monaster Supraski, ul. Klasztorna 1",
+          "16-030 Supraśl"
+        ],
+        "country": "PL",
+        "sources": [
+          "https://cerkiew.pl/parafie/monaster-zwiastowania-przenajswietszej-bogurodzicy-i-sw-jana-teologa-w-supraslu",
+          "https://orthodox.bialystok.pl/poswiecenie-cerkwi-w-supraskim-monasterze/",
+          "https://www.dziennikustaw.gov.pl/D2023000022401.pdf#page=2"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-suprasl-apostle-john-the-theologian-church",
+        "name": "Church of Saint John the Theologian in Supraśl",
+        "local": "Cerkiew Świętego Apostoła Jana Teologa w Supraślu",
+        "parent": "pl-pol-suprasl-annunciation-john-monastery",
+        "seat": "Supraśl",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "address": [
+          "Monaster Supraski, ul. Klasztorna 1",
+          "16-030 Supraśl"
+        ],
+        "country": "PL",
+        "sources": [
+          "https://cerkiew.pl/parafie/monaster-zwiastowania-przenajswietszej-bogurodzicy-i-sw-jana-teologa-w-supraslu",
+          "https://orthodox.bialystok.pl/uroczystosci-ku-czci-apostola-jana-teologa-w-monasterze-w-supraslu/",
+          "https://orthodox.bialystok.pl/swieto-apostola-jana-teologa-oraz-wniebowstapienie-panskie-w-supraskim-monasterze/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-suprasl-saint-anthony-of-suprasl-chapel",
+        "name": "Chapel of Saint Anthony of Supraśl",
+        "local": "Cerkiew domowa Świętego Antoniego Supraskiego w Supraślu",
+        "parent": "pl-pol-suprasl-annunciation-john-monastery",
+        "seat": "Supraśl",
+        "kind": "parish",
+        "rank": "Chapel",
+        "address": [
+          "Monaster Supraski, ul. Klasztorna 1",
+          "16-030 Supraśl"
+        ],
+        "country": "PL",
+        "sources": [
+          "https://cerkiew.pl/parafie/monaster-zwiastowania-przenajswietszej-bogurodzicy-i-sw-jana-teologa-w-supraslu",
+          "https://orthodox.bialystok.pl/uroczystosci-ku-czci-sw-antoniego-supraskiego-2/",
+          "https://monaster-suprasl.pl/kontakt"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-suprasl-suprasl-icon-chapel",
+        "name": "Chapel of the Supraśl Icon of the Mother of God",
+        "local": "Kaplica Supraskiej Ikony Matki Bożej w Supraślu",
+        "parent": "pl-pol-suprasl-annunciation-john-monastery",
+        "seat": "Supraśl",
+        "kind": "parish",
+        "rank": "Chapel",
+        "address": [
+          "ul. 3 Maja 13",
+          "16-030 Supraśl"
+        ],
+        "country": "PL",
+        "sources": [
+          "https://cerkiew.pl/parafie/monaster-zwiastowania-przenajswietszej-bogurodzicy-i-sw-jana-teologa-w-supraslu",
+          "https://lemko.org/pdf/prawo2008.pdf#page=49",
+          "https://www.suprasl.podlasie.pl/index.php/infrastruktura-suprasla"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-suprasl-saint-george-cemetery-chapel",
+        "name": "Cemetery Chapel of Saint George the Victorious in Supraśl",
+        "local": "Kaplica cmentarna Świętego Jerzego Zwycięzcy w Supraślu",
+        "parent": "pl-pol-suprasl-annunciation-john-monastery",
+        "seat": "Supraśl",
+        "kind": "parish",
+        "rank": "Chapel",
+        "address": [
+          "Cmentarz prawosławny, Podsupraśl 2",
+          "16-030 Supraśl"
+        ],
+        "country": "PL",
+        "sources": [
+          "https://cerkiew.pl/parafie/monaster-zwiastowania-przenajswietszej-bogurodzicy-i-sw-jana-teologa-w-supraslu",
+          "https://edziennik.bialystok.uw.gov.pl/WDU_B/2025/2892/oryginal/akt.pdf#page=6",
+          "https://kaczynskiispolka.pl/cerkiew-cmentarna-pw-sw-jerzego-meczennika-w-supraslu/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-laznie-saint-luke-of-crimea-church",
+        "name": "Church of Saint Luke of Crimea in Łaźnie",
+        "local": "Cerkiew Świętego Łukasza Biskupa Krymu w Łaźniach",
+        "parent": "pl-pol-suprasl-annunciation-john-monastery",
+        "seat": "Łaźnie",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "address": [
+          "Łaźnie, gmina Supraśl",
+          "16-030 Supraśl"
+        ],
+        "country": "PL",
+        "sources": [
+          "https://cerkiew.pl/parafie/monaster-zwiastowania-przenajswietszej-bogurodzicy-i-sw-jana-teologa-w-supraslu",
+          "https://orthodox.bialystok.pl/oswiecenie-krzyzy-na-cerkwi-w-karakulach/",
+          "https://www.radio.bialystok.pl/wiadomosci/index/id/170711"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-zwierki-saint-gabriel-child-martyr-church",
+        "name": "Church of Saint Gabriel the Child Martyr in Zwierki",
+        "local": "Cerkiew Świętego Męczennika Młodzieńca Gabriela w Zwierkach",
+        "parent": "pl-pol-zwierki-nativity-monastery",
+        "seat": "Zwierki",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "address": [
+          "Monaster Narodzenia Najświętszej Bogarodzicy, Zwierki 46",
+          "16-060 Zabłudów"
+        ],
+        "country": "PL",
+        "sources": [
+          "https://cerkiew.pl/parafie/monaster-narodzenia-przenajswietszej-bogurodzicy-w-zwierkach",
+          "https://orthodox.bialystok.pl/swietego-meczennika-mlodzienca-gabriela-w-monasterze-w-zwierkach/",
+          "https://monaster-zwierki.pl/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-zwierki-nativity-house-chapel",
+        "name": "Chapel of the Nativity of the Most Holy Theotokos in Zwierki",
+        "local": "Kaplica domowa Narodzenia Przenajświętszej Bogurodzicy w Zwierkach",
+        "parent": "pl-pol-zwierki-nativity-monastery",
+        "seat": "Zwierki",
+        "kind": "parish",
+        "rank": "Chapel",
+        "address": [
+          "Monaster Narodzenia Najświętszej Bogarodzicy, Zwierki 46",
+          "16-060 Zabłudów"
+        ],
+        "country": "PL",
+        "sources": [
+          "https://cerkiew.pl/parafie/monaster-narodzenia-przenajswietszej-bogurodzicy-w-zwierkach",
+          "https://orthodox.bialystok.pl/monastery/",
+          "https://monaster-zwierki.pl/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-wojnowo-dormition-monastery-church",
+        "name": "Church of the Dormition of the Mother of God in Wojnowo",
+        "local": "Cerkiew Zaśnięcia Matki Bożej w Wojnowie",
+        "parent": "pl-pol-wojnowo-dormition-monastery",
+        "seat": "Wojnowo",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "address": [
+          "Monaster Zaśnięcia Matki Bożej, Wojnowo 24",
+          "12-220 Ruciane-Nida"
+        ],
+        "country": "PL",
+        "sources": [
+          "https://cerkiew.pl/parafie/monaster-zasniecia-matki-bozej-w-wojnowie",
+          "https://cerkiew.pl/polska/swieto-zasniecia-bogurodzicy-w-monasterze-w-wojnowie-2026",
+          "https://mpk.warmia.mazury.pl/cerkiew-pw-zasniecia-nmp-w-wojnowie/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-wojnowo-saint-ambrose-optina-house-chapel",
+        "name": "Chapel of Saint Ambrose and the Holy Elders of Optina in Wojnowo",
+        "local": "Kaplica Świętego Ambrożego z Optiny i Soboru Świętych Starców Optyńskich w Wojnowie",
+        "parent": "pl-pol-wojnowo-dormition-monastery",
+        "seat": "Wojnowo",
+        "kind": "parish",
+        "rank": "Chapel",
+        "address": [
+          "Monaster Zaśnięcia Matki Bożej, Wojnowo 24",
+          "12-220 Ruciane-Nida"
+        ],
+        "country": "PL",
+        "sources": [
+          "https://cerkiew.pl/parafie/monaster-zasniecia-matki-bozej-w-wojnowie",
+          "https://cerkiew.pl/polska/pielgrzymka-z-bialegostoku-do-monasteru-w-wojnowie",
+          "https://orthodox.olsztyn.pl/45-monaster-zasniecia-najswietszej-marii-panny-w-wojnowie.html"
         ],
         "checked": "2026-12-16"
       }

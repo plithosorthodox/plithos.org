@@ -1090,6 +1090,23 @@
     ],
     "checked": "2026-12-16"
   },
+  "cz-cs-prague-chomutov": {
+    "name": "Orthodox Parish of the Holy Spirit in Chomutov",
+    "local": "Pravoslavná církevní obec v Chomutově",
+    "seat": "Chomutov",
+    "locality": "Chomutov",
+    "address": [
+      "Hálkova 220/16",
+      "430 01 Chomutov"
+    ],
+    "address_source": "https://pravoslaviecz.cz/xomutov/",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Vypis_uplny_cpo.aspx?id_subj=1209&str_zpet=Detail_cpo.aspx",
+      "https://pravoslaviecz.cz/xomutov/",
+      "https://mesto.chomutov.cz/sites/default/files/2026-04/Kronika%20m%C4%9Bsta%20Chomutova%202024_k%20tisku.pdf#page=156"
+    ],
+    "checked": "2026-12-16"
+  },
   "cz-cs-prague-frantiskovy-lazne": {
     "name": "Orthodox Parish of Saint Olga in Františkovy Lázně",
     "local": "Pravoslavná církevní obec ve Františkových Lázních",
@@ -1117,6 +1134,23 @@
     "emails": [
       "svata.olga@seznam.cz"
     ]
+  },
+  "cz-cs-prague-frydlant": {
+    "name": "Orthodox Parish of Saint Mary Magdalene in Frýdlant",
+    "local": "Pravoslavná církevní obec ve Frýdlantu",
+    "seat": "Frýdlant",
+    "locality": "Frýdlant",
+    "address": [
+      "Chrám sv. Maří Magdalény, Žitavská",
+      "464 01 Frýdlant"
+    ],
+    "address_source": "https://archmap.cz/cs/objekt/26449",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Vypis_uplny_cpo.aspx?id_subj=1205&str_zpet=Detail_cpo.aspx",
+      "https://archmap.cz/cs/objekt/26449",
+      "https://pravoslavirumburk.webnode.cz/liberecky-okruzni-protopresbyterat/"
+    ],
+    "checked": "2026-12-16"
   },
   "cz-cs-prague-horsovsky-tyn": {
     "name": "Orthodox Parish of Saint Nicholas in Horšovský Týn",
@@ -1230,6 +1264,23 @@
       "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx",
       "https://nockostelu.cz/kostel/903/",
       "https://archiv.nockostelu.cz/soubor/1664/Bro%C5%BEura_Noc_kostel%C5%AF_2024#page=27"
+    ],
+    "checked": "2026-12-16"
+  },
+  "cz-cs-prague-kladno": {
+    "name": "Orthodox Parish Community in Kladno",
+    "local": "Pravoslavná církevní obec v Kladně",
+    "seat": "Kladno",
+    "locality": "Kladno",
+    "address": [
+      "Bukovská 150",
+      "272 01 Kladno"
+    ],
+    "address_source": "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=11110&str_zpet=Seznam_CPO.aspx",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=11110&str_zpet=Seznam_CPO.aspx",
+      "https://www.okp-elpis.pl/download%2Cattachment%2C2422%2C2423%2Cbook.html#page=79",
+      "https://pravoslaviecz.cz/wp-content/uploads/2012/05/SP_1_2011.pdf#page=28"
     ],
     "checked": "2026-12-16"
   },
@@ -1482,6 +1533,23 @@
     "checked": "2026-12-16",
     "contact_checked": "2026-12-16"
   },
+  "cz-cs-prague-mochov": {
+    "name": "Orthodox Parish in Mochov at the Church of Saint Bartholomew",
+    "local": "Pravoslavná církevní obec v Mochově",
+    "seat": "Mochov",
+    "locality": "Mochov",
+    "address": [
+      "Kostel sv. Bartoloměje",
+      "250 87 Mochov"
+    ],
+    "address_source": "https://www.mochov.cz/aktuality/aktuality/virtualni-prohlidka-mochova-1291cs.html",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=13270&str_zpet=Seznam_CPO.aspx",
+      "https://www.mochov.cz/aktuality/aktuality/virtualni-prohlidka-mochova-1291cs.html",
+      "https://www.mochov.cz/modules/file_storage/download.php?file=5cc9df11%7C416#page=9"
+    ],
+    "checked": "2026-12-16"
+  },
   "cz-cs-prague-most": {
     "name": "Orthodox Parish of the Nativity of the Most Holy Theotokos in Most",
     "local": "Pravoslavná církevní obec v Mostě",
@@ -1724,6 +1792,23 @@
       "Bohoslužby v kapli Ochrany přesvaté Bohorodice a v Karlíně podle aktuálního rozpisu. Chrám na Olšanských hřbitovech je uzavřen kvůli rekonstrukci."
     ]
   },
+  "cz-cs-prague-prague-4-v": {
+    "name": "Serbian Orthodox Parish of Saint Prince Lazar in Prague",
+    "local": "Српска православна црквена општина Светог кнеза Лазара у Прагу",
+    "seat": "Prague",
+    "locality": "Vinohrady",
+    "address": [
+      "Soběslavská 2248/21",
+      "130 00 Praha 3-Vinohrady"
+    ],
+    "address_source": "https://srbovevcesku.cz/crkva/",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=9789&str_zpet=Seznam_CPO.aspx",
+      "https://srbovevcesku.cz/crkva/",
+      "https://mitropolija.com/2026/10/20/otac-srdjan-jablanovic-vjekovne-duhovne-veze-srpskog-i-ceskog-naroda-zive-i-danas/"
+    ],
+    "checked": "2026-12-16"
+  },
   "cz-cs-prague-prague-5-ix": {
     "name": "Orthodox Parish of the Nativity of the Mother of God in Prague-Malá Chuchle",
     "local": "Pravoslavná církevní obec v Praze 5/IX - Malé Chuchli",
@@ -1781,6 +1866,51 @@
     "contact_checked": "2026-12-16",
     "services": [
       "Slujbele sunt săvârşite în limba română. Sâmbăta la 18:00 Vecernia, duminica la 09:00 Sfânta Liturghie. Acces pe jos dinspre Pod Akáty."
+    ]
+  },
+  "cz-cs-prague-prague-5-xi": {
+    "name": "Orthodox Parish in Prague-Zbraslav at the Church of Saint Gall",
+    "local": "Pravoslavná církevní obec v Praze 5/XI - Zbraslav",
+    "seat": "Prague",
+    "locality": "Zbraslav",
+    "address": [
+      "Kostel sv. Havla, vrch Havlín",
+      "156 00 Praha-Zbraslav"
+    ],
+    "address_source": "https://www.farnost-zbraslav.cz/o-farnosti/",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=14538&str_zpet=Seznam_CPO.aspx",
+      "https://www.farnost-zbraslav.cz/o-farnosti/",
+      "https://www.farnost-zbraslav.cz/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "cz-cs-prague-prague-6-iv": {
+    "name": "Orthodox Parish of Saint Nicholas in Prague-Bubeneč",
+    "local": "Pravoslavná církevní obec v Praze 6/IV - Bubeneč",
+    "seat": "Prague",
+    "locality": "Bubeneč",
+    "address": [
+      "Rooseveltova 597/29",
+      "160 00 Praha 6-Bubeneč"
+    ],
+    "address_source": "https://pravoslavnik.cz/",
+    "site": "https://pravoslavnik.cz/",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=8147&str_zpet=Seznam_CPO.aspx",
+      "https://pravoslavnik.cz/",
+      "https://pravoslavnik.cz/raspisanie-sluzhb.html"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://pravoslavnik.cz/category/o-xrame/duxovenstvo/"
+    ],
+    "phones": [
+      "+420 608 367 589"
+    ],
+    "emails": [
+      "pavel.celic@gmail.com"
     ]
   },
   "cz-cs-prague-pribram": {
@@ -2043,6 +2173,23 @@
       "pavel.hempel@centrum.cz"
     ]
   },
+  "cz-cs-prague-zatec": {
+    "name": "Orthodox Parish in Žatec at the Church of Saint James",
+    "local": "Pravoslavná církevní obec v Žatci",
+    "seat": "Žatec",
+    "locality": "Žatec",
+    "address": [
+      "Kostel sv. Jakuba, Tyršova",
+      "438 01 Žatec"
+    ],
+    "address_source": "https://www.mesto-zatec.cz/evt_file.php?file=11860&original=566985_oduvodneni.pdf#page=34",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=1238&str_zpet=Seznam_CPO.aspx",
+      "https://www.mesto-zatec.cz/evt_file.php?file=11860&original=566985_oduvodneni.pdf#page=34",
+      "https://hlas.pravoslavi.cz/pdf/hp-2008-10.pdf#page=24"
+    ],
+    "checked": "2026-12-16"
+  },
   "cz-cs-prague-zelezny-brod": {
     "name": "Orthodox Parish of Saints John the Baptist and Ivan of Bohemia in Železný Brod",
     "local": "Pravoslavná církevní obec v Železném Brodě",
@@ -2069,6 +2216,31 @@
     ],
     "emails": [
       "nada.brozkova@seznam.cz"
+    ]
+  },
+  "cz-ocu-prague-chaplaincy-mission": {
+    "seat": "Prague",
+    "locality": "Smíchov",
+    "address_source": "https://cerkva-praha.cz/en/contact",
+    "sources": [
+      "https://cerkva-praha.cz/en",
+      "https://cerkva-praha.cz/en/contact",
+      "https://cerkva-praha.cz/en/clergy"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkva-praha.cz/en/contact",
+      "https://kmpu.cz/contacts/"
+    ],
+    "phones": [
+      "+420 776 486 496",
+      "+420 722 012 628"
+    ],
+    "emails": [
+      "mykhailo@cerkva-praha.cz",
+      "yosyp@cerkva-praha.cz",
+      "kmpucr@gmail.com"
     ]
   },
   "cz-ru-karlovy-vary-peter-paul-metochion": {

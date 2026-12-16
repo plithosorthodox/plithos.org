@@ -355,7 +355,7 @@ EXPECTED = {
     "cs-olomouc-brno": 55,
     "cs-prague": 66,
     "russia": 2,
-    "ukraine-ocu": 1,
+    "ukraine-ocu": 3,
 }
 
 ROWS["cs-prague"].extend([
@@ -593,6 +593,45 @@ ROWS["cs-prague"].extend([
         'contact_sources': ['https://www.darujme.cz/organizace/1201927'],
         'phones': ['+420 604 382 592'],
         'emails': ['pajsij@gmail.com'],
+    },
+])
+
+ROWS["ukraine-ocu"].extend([
+    {
+        'id': 'cz-ocu-brno-chaplaincy-mission',
+        'parent': 'ukraine-ocu',
+        'kind': 'parish',
+        'rank': 'Mission',
+        'name': 'Orthodox Church of Ukraine Chaplaincy Mission in Brno',
+        'local': 'Брненський осередок Капеланської Місії Православної Церкви України',
+        'country': 'CZ',
+        'seat': 'Brno',
+        'locality': 'Židenice',
+        'address': ['Evangelický kostel, Jílkova 1655/74', '615 00 Brno-Židenice'],
+        'address_source': 'https://zidenice.evangnet.cz/kontakty/',
+        'site': 'https://kmpu.cz/brno/',
+        'sources': ['https://kmpu.cz/brno/',
+         'https://zidenice.evangnet.cz/kontakty/',
+         'https://kmpu.cz/story/'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'cz-ocu-benesov-chaplaincy-mission',
+        'parent': 'ukraine-ocu',
+        'kind': 'parish',
+        'rank': 'Mission',
+        'name': 'Orthodox Church of Ukraine Chaplaincy Mission in Benešov',
+        'local': 'Бенешовський осередок Капеланської Місії Православної Церкви України',
+        'country': 'CZ',
+        'seat': 'Benešov',
+        'locality': 'Benešov',
+        'address': ['Husův sbor, Čechova 433', '256 01 Benešov'],
+        'address_source': 'https://www.ccshpraha.cz/obec-detail.html?bck=1&oid=2',
+        'site': 'https://kmpu.cz/beneschov/',
+        'sources': ['https://kmpu.cz/beneschov/',
+         'https://www.ccshpraha.cz/obec-detail.html?bck=1&oid=2',
+         'https://kmpu.cz/schedule/'],
+        'checked': '2026-12-16',
     },
 ])
 
