@@ -55,5 +55,77 @@
       ],
       "result": "The current official clergy and parish directory was checked and did not name a Qatari body. This records the bounded audit result, not a claim that a body could never exist."
     }
-  ]
+  ],
+  "current_doha_and_al_khor_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "entries": [
+      {
+        "place": "Qatar",
+        "sources": [
+          "https://en.jerusalem-patriarchate.info/administrative-structure/patriarchal-management-committees/",
+          "https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=168",
+          "https://www.qatar.georgetown.edu/news/georgetown-students-embark-on-a-of-interfaith-discovery-at-qatar-religious-complex/",
+          "https://en.jerusalem-patriarchate.info/liturgic-life/the-feast-of-the-dormition-of-the-mother-of-god-in-qatar/"
+        ],
+        "note": "2026 Jerusalem Patriarchate yearbook confirms all three named Qatar worship sites and explicitly publishes the office contact numbers and two emails. The current authority site independently confirms the first office email, decoded from its own publicly visible address; reachability of the mailboxes was not tested. The previously published www.qorthodox.org fails across bare/www HTTPS and HTTP. The current qorthodox.org label is for the central office, not individual bodies. The Doha main church is at Abu Hamour Religious Complex. The Dormition chapel is current, including a 2024 patronal vigil, but its individual public street is not confirmed. Al Khor specific address unverified. The Doha P.O. Box remains valid only on representation."
+      },
+      {
+        "place": "Bahrain",
+        "sources": [
+          "https://sites.google.com/view/greek-orthodox-church-bahrain/Main/Contacts",
+          "https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf",
+          "https://gocbh.org/"
+        ],
+        "note": "Own Saint George Antiochian parish page adds orthodox.bahrain@gmail.com and confirms the named clergy role number. The alternate Batelco mailbox and landline are still officially published as well. The active parish's same future church construction site is not a second body or yet a verified new active venue. Own parish contact site and authoritative jurisdictional guide identify current parish; exclude its P.O. box from visitor address."
+      },
+      {
+        "place": "Abu Dhabi",
+        "sources": [
+          "https://archtripoli.org/Karma/2024/May/26",
+          "https://www.antiochpatriarchate.org/ar/page/472/",
+          "https://antiochpatriarchate.org/en/patriarchate-news-en/patriarch-john-x-receives-a-delegation-from-the-department-of-community-development-in-abu-dhabi-abu-dhabi-november-29-2021/",
+          "https://standrewauh.org/contact.html",
+          "https://maps.yango.com/en-ae/org/89323890746/"
+        ],
+        "note": "Tripoli Antiochian diocesan bulletin specifically states that the active Abu Dhabi parish comprises both St Nicholas and Prophet Elijah Cathedral. Patriarchal reports identify separate venues and Anglican host address independently confirms St Andrew's visitor place for St Nicholas. Cathedral second venue in Mussafah nests within Abu Dhabi's published St Nicholas parish instead of becoming a new independent parish. Its precise maps address matches ecclesiastical Mussafah location and the separate Orthodox World directory entry. No direct Cathedral contact verified; shared phone remains only on St Nicholas. The newly constituted Kazan parish did not publish an exact own venue or mailbox, and a U.S. parish with similar title is not a match."
+      },
+      {
+        "place": "Dubai",
+        "sources": [
+          "https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf",
+          "https://www.thenationalnews.com/news/uae/2026/04/11/major-christian-church-in-dubai-reopens-for-limited-services/",
+          "https://romanialangatine.com/institutii-publice/biserici/biserica-parohia-ortodoxa-romana-nasterea-maicii--dubai-2617"
+        ],
+        "note": "Current Antiochian guide and official Romanian source identify the host venue, with latest dated local reporting confirming continuing independent Antiochian parish services. Direct phone and social media ownership were not verified."
+      },
+      {
+        "place": "Oman and Kuwait",
+        "sources": [
+          "https://gocarch.info/oman/",
+          "https://gocarch.info/kuwait/",
+          "https://gocarch.info/contact/"
+        ],
+        "note": "Body cities and existing contact fields were rechecked through the Archdiocese. No independently verified role email or address forms suitable for replacement. Abu Dhabi priest and Dubai Sharjah numbers not carried between congregations without an explicit first-party role."
+      }
+    ],
+    "held": [
+      {
+        "place": "Al Ain, UAE",
+        "note": "2024 Antiochian diocesan source explicitly says the Al Ain parish is still in formation. No current first-party exact worship venue found.",
+        "sources": [
+          "https://archtripoli.org/Karma/2024/May/26",
+          "https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf"
+        ]
+      },
+      {
+        "place": "Antioch Qatar",
+        "note": "Antioch continues a separate official vicariate listing without a separately verified exact worship venue. Existing Jerusalem-affiliated bodies are kept under their published parent. The 2023 restored communion statement reserved territorial jurisdiction for further discussion.",
+        "sources": [
+          "https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf",
+          "https://www.mecc.org/news-en/2023/10/23/statement-of-the-holy-synod-of-antioch"
+        ]
+      }
+    ]
+  }
 }

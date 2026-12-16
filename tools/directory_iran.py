@@ -22,6 +22,7 @@ from urllib.request import Request, urlopen
 
 
 CHECKED = "2026-11-28"
+REVIEWED = "2026-12-16"
 ROOT = Path(__file__).resolve().parent.parent
 LEDGER = ROOT / "tools" / "directory_candidates" / "iran.json"
 PUBLIC_INDEX = ROOT / "data" / "directory.v1.json"
@@ -181,29 +182,60 @@ ROWS = {
     ],
 }
 
+PARISH_REVIEW = {'ir-ru-tehran-saint-nicholas-cathedral': {'sources': ['https://prav-church.ae/parish-in-iran/',
+                                                       'https://mospat.ru/ru/news/94180/',
+                                                       'https://patriarchia.ru/en/document/118908'],
+                                           'checked': '2026-12-16'},
+ 'ir-ru-bandar-anzali-saint-nicholas-prayer-house': {'sources': ['https://mospat.ru/ru/news/94166/',
+                                                                 'https://mospat.ru/ru/news/93214/',
+                                                                 'https://prav-church.ae/parish-in-iran/'],
+                                                     'checked': '2026-12-16'},
+ 'ir-ru-morvarid-kazan-icon-house-church': {'sources': ['https://www.prav-church.ae/news/paskhalnye-bogosluzhenie-v-islamskoy-respublike-iran_-2025/',
+                                                        'https://prav-church.ae/parish-in-iran/'],
+                                            'checked': '2026-12-16'}}
+_rows_by_id = {row["id"]: row for rows in ROWS.values() for row in rows}
+if PARISH_REVIEW.keys() - _rows_by_id.keys():
+    raise ValueError("Iran parish review references unknown locations")
+for _id, _update in PARISH_REVIEW.items():
+    _rows_by_id[_id].update(_update)
+
+ROWS["russia"].append({'id': 'ir-ru-tehran-doulab-holy-trinity-chapel',
+ 'parent': 'ir-ru-tehran-saint-nicholas-cathedral',
+ 'country': 'IR',
+ 'kind': 'parish',
+ 'rank': 'Cemetery Chapel',
+ 'seat': 'Tehran',
+ 'name': 'Holy Trinity Church at the Russian Orthodox Cemetery in Doulab',
+ 'local': 'Храм Святой Троицы на русском православном кладбище в Тегеране',
+ 'dedication': 'The Holy Trinity',
+ 'address': ['Doulab Christian Cemetery, Pasdaran-e Gomnam Avenue', 'Doulab, Tehran, Iran'],
+ 'sources': ['https://mospat.ru/ru/news/91407/',
+             'https://prav-church.ae/news/liturgiya-v-tegerane_-iran_-na-prazdnik-svyatoy-troitsy_-2024/',
+             'https://dspace.nplg.gov.ge/bitstream/1234/387910/1/Axlo_Agmosavleti_Da_Saqartvelo_2020_N12.pdf#page=166'],
+ 'checked': '2026-12-16',
+ 'address_source': 'https://dspace.nplg.gov.ge/bitstream/1234/387910/1/Axlo_Agmosavleti_Da_Saqartvelo_2020_N12.pdf#page=166'})
+
+
 ALL_SOURCE_ROWS = [item for rows in ROWS.values() for item in rows]
 ENGLISH_NAMES = {item["id"]: item["name"] for item in ALL_SOURCE_ROWS}
 ENGLISH_SEATS = {item["seat"]: item["seat"] for item in ALL_SOURCE_ROWS}
-EXPECTED = {"constantinople": 1, "russia": 3}
-EXPECTED_SUMMARY = {
-    "by_country": {"IR": 4},
-    "by_parent": {"constantinople": 1, "russia": 3},
-    "by_rank": {
-        "Cathedral": 1,
-        "Church": 1,
-        "House Church": 1,
-        "Prayer House": 1,
-    },
-    "total": 4,
-    "contact_bodies": 4,
-    "email_bodies": 3,
-    "phone_bodies": 4,
-    "public_email_values": 3,
-    "public_phone_values": 8,
-    "body_owned_sites": 0,
-    "address_bodies": 4,
-}
-ALLOWED_RANKS = {"Cathedral", "Church", "House Church", "Prayer House"}
+EXPECTED = {"constantinople": 1, "russia": 4}
+EXPECTED_SUMMARY = {'by_country': {'IR': 5},
+ 'by_parent': {'constantinople': 1, 'ir-ru-tehran-saint-nicholas-cathedral': 1, 'russia': 3},
+ 'by_rank': {'Cathedral': 1,
+             'Cemetery Chapel': 1,
+             'Church': 1,
+             'House Church': 1,
+             'Prayer House': 1},
+ 'total': 5,
+ 'contact_bodies': 4,
+ 'email_bodies': 3,
+ 'phone_bodies': 4,
+ 'public_email_values': 3,
+ 'public_phone_values': 8,
+ 'body_owned_sites': 0,
+ 'address_bodies': 5}
+ALLOWED_RANKS = {"Cathedral", "Cemetery Chapel", "Church", "House Church", "Prayer House"}
 FORBIDDEN = (
     "\u2013", "\u2014", "\u2018", "\u2019", "\u201c", "\u201d", "\ufffd",
 )
@@ -234,7 +266,7 @@ def clean(source):
     item = {key: value for key, value in source.items()
             if value not in (None, "", [])}
     row_id = item.get("id")
-    if item.get("checked") != CHECKED:
+    if item.get("checked") not in {CHECKED, REVIEWED}:
         raise ValueError("%s has the wrong checked date" % row_id)
     if not row_id or not re.fullmatch(r"[a-z0-9-]+", row_id):
         raise ValueError("%s is not a stable ASCII id" % row_id)
@@ -263,7 +295,7 @@ def clean(source):
             len(re.sub(r"\D", "", value)) < 8 for value in phones):
         raise ValueError("%s has an invalid or duplicate phone" % row_id)
     if emails or phones:
-        if item.get("contact_checked") != CHECKED:
+        if item.get("contact_checked") not in {CHECKED, REVIEWED}:
             raise ValueError("%s lacks a current contact check" % row_id)
         item["contact_sources"] = bounded_https(
             item.get("contact_sources"), "%s contact" % row_id)
@@ -295,7 +327,7 @@ def summary(rows):
     }
 
 
-def validate_public_parents_and_collisions(rows):
+def validate_public_parents_and_collisions(rows, check_published=False):
     public = load_json(PUBLIC_INDEX)
     parent_ids = {item.get("id") for item in public.get("rows") or []}
     missing = set(ROWS) - parent_ids
@@ -308,6 +340,7 @@ def validate_public_parents_and_collisions(rows):
     proposed_addresses = {
         normalized(item["address"]): item["id"] for item in rows
     }
+    published_ids = set()
     for parent in ROWS:
         branch = ROOT / "data" / "directory" / (parent + ".v1.json")
         if not branch.exists():
@@ -317,7 +350,8 @@ def validate_public_parents_and_collisions(rows):
             raise ValueError("public %s branch has the wrong parent" % parent)
         for item in existing.get("rows") or []:
             if item.get("id") in proposed_ids:
-                if item != proposed_by_id[item["id"]]:
+                published_ids.add(item["id"])
+                if check_published and item != proposed_by_id[item["id"]]:
                     raise ValueError("published row differs: %s" % item.get("id"))
                 continue
             name = str(item.get("name") or "").casefold()
@@ -329,6 +363,9 @@ def validate_public_parents_and_collisions(rows):
             if key and key in proposed_addresses:
                 raise ValueError("public address collision: %s and %s" %
                                  (item.get("id"), proposed_addresses[key]))
+    if check_published and proposed_ids - published_ids:
+        raise ValueError("missing published rows: %s" % ", ".join(
+            sorted(proposed_ids - published_ids)))
 
 
 def check_ledger(rows):
@@ -344,7 +381,7 @@ def check_ledger(rows):
     exclusions = ledger.get("exclusions") or []
     audits = ledger.get("official_jurisdiction_audit") or []
     reconciliation = ledger.get("reconciliation") or []
-    if (len(published) != 4 or len(candidates) != 3 or
+    if (len(published) != 5 or len(candidates) != 2 or
             len(exclusions) != 2 or len(audits) != 5 or
             len(reconciliation) != 2):
         raise ValueError("Iran ledger section counts are stale")
@@ -376,12 +413,13 @@ def build():
     seen_addresses = {}
     for parent, source_rows in ROWS.items():
         rows = []
+        branch_ids = {parent}
         for source in source_rows:
             item = clean(source)
             row_id = item["id"]
             if row_id in seen_ids:
                 raise ValueError("duplicate row id: %s" % row_id)
-            if item.get("parent") != parent:
+            if item.get("parent") not in branch_ids:
                 raise ValueError("%s belongs to the wrong parent" % row_id)
             name_key = item["name"].casefold()
             local_key = item["local"].casefold()
@@ -395,6 +433,7 @@ def build():
                                      (label, seen[key], row_id))
                 seen[key] = row_id
             seen_ids.add(row_id)
+            branch_ids.add(row_id)
             rows.append(item)
             all_rows.append(item)
         if len(rows) != EXPECTED[parent]:
@@ -451,6 +490,10 @@ def main():
     args = parser.parse_args()
     try:
         payloads = build()
+        if args.check:
+            validate_public_parents_and_collisions(
+                [row for branch in payloads.values() for row in branch["rows"]],
+                check_published=True)
         live = check_live() if args.check_live else 0
     except (OSError, ValueError, json.JSONDecodeError) as exc:
         print("directory Iran: %s" % exc, file=sys.stderr)
@@ -458,8 +501,8 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("Iran: 4 current exact bodies under Moscow and Constantinople; "
-          "cemetery-only and historical bodies held")
+    print("Iran: 5 sourced locations under Moscow and Constantinople, "
+          "including the Doulab cemetery chapel")
     if args.check_live:
         print("Iran live checks passed: %d current sources" % live)
     return 0

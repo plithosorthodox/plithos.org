@@ -117,6 +117,31 @@ ROWS = {
     ],
 }
 
+CONTACT_REVIEW = {'qa-je-doha-saints-isaac-george-makarios': {'address': ['Religious Complex, Abu Hamour',
+                                                         'Doha, Qatar'],
+                                             'site': None,
+                                             'sources': ['https://en.jerusalem-patriarchate.info/administrative-structure/patriarchal-management-committees/',
+                                                         'https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=168',
+                                                         'https://www.qatar.georgetown.edu/news/georgetown-students-embark-on-a-of-interfaith-discovery-at-qatar-religious-complex/'],
+                                             'checked': '2026-12-16',
+                                             'address_source': 'https://www.qatar.georgetown.edu/news/georgetown-students-embark-on-a-of-interfaith-discovery-at-qatar-religious-complex/'},
+ 'qa-je-doha-dormition-chapel': {'address': ['Doha, Qatar'],
+                                 'site': None,
+                                 'sources': ['https://en.jerusalem-patriarchate.info/administrative-structure/patriarchal-management-committees/',
+                                             'https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=168',
+                                             'https://en.jerusalem-patriarchate.info/liturgic-life/the-feast-of-the-dormition-of-the-mother-of-god-in-qatar/'],
+                                 'checked': '2026-12-16'},
+ 'qa-je-al-khor-saint-nicholas': {'address': ['Al Khor, Qatar'],
+                                  'sources': ['https://en.jerusalem-patriarchate.info/administrative-structure/patriarchal-management-committees/',
+                                              'https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=168'],
+                                  'checked': '2026-12-16'}}
+_rows_by_id = {row["id"]: row for rows in ROWS.values() for row in rows}
+if CONTACT_REVIEW.keys() - _rows_by_id.keys():
+    raise ValueError("Contact review references unknown directory rows")
+for _id, _update in CONTACT_REVIEW.items():
+    _rows_by_id[_id].update(_update)
+
+
 EXPECTED_COUNTS = {"je-qatar": 3, "antioch": 1}
 
 
@@ -215,7 +240,17 @@ def problems(payloads):
         path = output_path(parent)
         if not path.exists():
             errors.append("missing %s" % path.relative_to(ROOT))
-        elif path.read_bytes().replace(b"\r\n", b"\n") != encoded(payload):
+            continue
+        published = path.read_bytes().replace(b"\r\n", b"\n")
+        if parent == "antioch":
+            # The Antioch shard also contains bodies owned by other regions.
+            branch = json.loads(published)
+            expected_ids = {row["id"] for row in payload["rows"]}
+            current = [row for row in branch["rows"] if row["id"] in expected_ids]
+            matches = branch["parent"] == parent and current == payload["rows"]
+        else:
+            matches = published == encoded(payload)
+        if not matches:
             errors.append("stale %s" % path.relative_to(ROOT))
     return errors
 

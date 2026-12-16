@@ -83,6 +83,31 @@ ROWS = {
         ),
     ],
 }
+CONTACT_REVIEW = {'iq-an-baghdad-saint-george-cathedral': {'phones': ['+96417195235',
+                                                     '+96417198812',
+                                                     '+9647901892631'],
+                                          'contact_sources': ['https://gocarch.info/iraq/',
+                                                              'https://gocarch.info/contact/'],
+                                          'contact_checked': '2026-12-16',
+                                          'checked': '2026-12-16'},
+ 'iq-an-baghdad-apostle-andrew': {'phones': ['+96417195235', '+96417198812', '+9647901892631'],
+                                  'contact_sources': ['https://gocarch.info/iraq/',
+                                                      'https://gocarch.info/contact/'],
+                                  'contact_checked': '2026-12-16',
+                                  'checked': '2026-12-16'},
+ 'iq-an-erbil-saint-abraham': {'address': ['عنكاوا، أربيل، العراق', 'Ankawa, Erbil, Iraq'],
+                               'sources': ['https://gocarch.info/iraq/',
+                                           'https://www.rudawarabia.net/arabic/categories/iraq/798320',
+                                           'https://t.me/s/media964?after=52853'],
+                               'checked': '2026-12-16',
+                               'address_source': 'https://www.rudawarabia.net/arabic/categories/iraq/798320'}}
+_rows_by_id = {row["id"]: row for rows in ROWS.values() for row in rows}
+if CONTACT_REVIEW.keys() - _rows_by_id.keys():
+    raise ValueError("Contact review references unknown directory rows")
+for _id, _update in CONTACT_REVIEW.items():
+    _rows_by_id[_id].update(_update)
+
+
 EXPECTED = {"an-baghdad": 3}
 EXPECTED_TOTAL = 3
 ENGLISH_NAMES = {

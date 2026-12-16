@@ -20,6 +20,7 @@ from pathlib import Path
 
 
 CHECKED = "2026-11-28"
+REVIEWED = "2026-12-16"
 ROOT = Path(__file__).resolve().parent.parent
 LEDGER = ROOT / "tools" / "directory_candidates" / "arabian_peninsula.json"
 
@@ -226,28 +227,141 @@ ROWS = {
     ],
 }
 
+CONTACT_REVIEW = {'bh-an-abu-sayba-saint-george': {'site': 'https://sites.google.com/view/greek-orthodox-church-bahrain/Main/Contacts',
+                                  'emails': ['orthodox.bahrain@gmail.com',
+                                             'orthodox@batelco.com.bh'],
+                                  'phones': ['+97317811464', '+97339981464'],
+                                  'address': ['Abu Sayba, Block 471, Road 73, Gate 35, No. 57',
+                                              'Kingdom of Bahrain'],
+                                  'contact_sources': ['https://sites.google.com/view/greek-orthodox-church-bahrain/Main/Contacts',
+                                                      'https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf'],
+                                  'contact_checked': '2026-12-16',
+                                  'sources': ['https://sites.google.com/view/greek-orthodox-church-bahrain/Main/Contacts',
+                                              'https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf',
+                                              'https://gocbh.org/'],
+                                  'checked': '2026-12-16',
+                                  'address_source': 'https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf'},
+ 'ae-an-abu-dhabi-saint-nicholas': {'address': ["St Andrew's Church Centre, 22 Al Barq Street",
+                                                'Al Mushrif, Abu Dhabi, United Arab Emirates'],
+                                    'sources': ['https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf',
+                                                'https://www.antiochpatriarchate.org/ar/page/472/',
+                                                'https://standrewauh.org/contact.html'],
+                                    'checked': '2026-12-16',
+                                    'address_source': 'https://standrewauh.org/contact.html'},
+ 'ae-an-dubai-annunciation': {'address': ['Al Muntazah Church Complex, Jebel Ali Village',
+                                          'Dubai, United Arab Emirates'],
+                              'sources': ['https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf',
+                                          'https://www.thenationalnews.com/news/uae/2026/04/11/major-christian-church-in-dubai-reopens-for-limited-services/',
+                                          'https://romanialangatine.com/institutii-publice/biserici/biserica-parohia-ortodoxa-romana-nasterea-maicii--dubai-2617'],
+                              'checked': '2026-12-16',
+                              'address_source': 'https://www.thenationalnews.com/news/uae/2026/04/11/major-christian-church-in-dubai-reopens-for-limited-services/'},
+ 'ae-an-abu-dhabi-kazan-icon': {'address': ["Saint Nicholas Greek Orthodox Church, St Andrew's "
+                                            'Church Centre',
+                                            '22 Al Barq Street, Al Mushrif, Abu Dhabi, United '
+                                            'Arab Emirates'],
+                                'phones': ['+971507870612'],
+                                'contact_sources': ['https://patriarchia.ru/article/120112?path=%2Fdocuments',
+                                                    'https://prav-church.ae/contacts/'],
+                                'contact_checked': '2026-12-16',
+                                'sources': ['https://patriarchia.ru/article/120112?path=%2Fdocuments',
+                                            'https://www.prav-church.ae/news/bogosluzhenie-v-emirate-abu-dabi-na-prazdnik-kazanskoy-ikony-bozhiey-materi-2026/',
+                                            'https://www.prav-church.ae/news/rozhdestvenskoe-bogosluzhenie-v-abu_dabi2018/'],
+                                'checked': '2026-12-16',
+                                'address_source': 'https://www.prav-church.ae/news/bogosluzhenie-v-emirate-abu-dabi-na-prazdnik-kazanskoy-ikony-bozhiey-materi-2026/'}}
+_rows_by_id = {row["id"]: row for rows in ROWS.values() for row in rows}
+if CONTACT_REVIEW.keys() - _rows_by_id.keys():
+    raise ValueError("Contact review references unknown directory rows")
+for _id, _update in CONTACT_REVIEW.items():
+    _rows_by_id[_id].update(_update)
+
+ROWS.setdefault('antioch', []).extend([{'id': 'ae-an-abu-dhabi-prophet-elijah-cathedral',
+  'parent': 'ae-an-abu-dhabi-saint-nicholas',
+  'country': 'AE',
+  'kind': 'parish',
+  'rank': 'Cathedral',
+  'seat': 'Abu Dhabi',
+  'name': 'Cathedral of the Prophet Elijah in Mussafah',
+  'local': 'كاتدرائيّة النبيّ إيليّا في المصفح',
+  'dedication': 'The Holy Prophet Elijah',
+  'address': ['12/1, 17 Street, Mussafah Industrial Area', 'Abu Dhabi, United Arab Emirates'],
+  'sources': ['https://archtripoli.org/Karma/2024/May/26',
+              'https://antiochpatriarchate.org/en/patriarchate-news-en/patriarch-john-x-receives-a-delegation-from-the-department-of-community-development-in-abu-dhabi-abu-dhabi-november-29-2021/',
+              'https://maps.yango.com/en-ae/org/89323890746/'],
+  'checked': '2026-12-16',
+  'address_source': 'https://maps.yango.com/en-ae/org/89323890746/'}])
+
+ROWS.setdefault('russia', []).extend([{'id': 'bh-ru-bahrain-worship-community',
+  'parent': 'russia',
+  'country': 'BH',
+  'kind': 'parish',
+  'rank': 'Worship Community',
+  'seat': 'Awali',
+  'name': 'Russian Orthodox Community in Bahrain',
+  'local': 'Русская православная община в Королевстве Бахрейн',
+  'address': ['Our Lady of the Visitation Church, BAPCO compound', 'Awali, Bahrain'],
+  'languages': ['Church Slavonic'],
+  'sources': ['https://mospat.ru/ru/news/94657/',
+              'https://mospat.ru/en/news/93314/',
+              'https://t.me/RusEmbBahrain/2525'],
+  'checked': '2026-12-16'},
+ {'id': 'om-ru-muscat-worship-community',
+  'parent': 'russia',
+  'country': 'OM',
+  'kind': 'parish',
+  'rank': 'Worship Community',
+  'seat': 'Muscat',
+  'name': 'Russian Orthodox Community in Muscat',
+  'local': 'Русская православная община в Маскате',
+  'address': ['Saint Arethas Orthodox Church, Ghala', 'Muscat, Oman'],
+  'languages': ['Church Slavonic'],
+  'sources': ['https://mospat.ru/ru/news/94184/',
+              'https://mospat.ru/ru/news/94333/',
+              'https://gocarch.info/oman/'],
+  'checked': '2026-12-16'},
+ {'id': 'kw-ru-salwa-worship-community',
+  'parent': 'russia',
+  'country': 'KW',
+  'kind': 'parish',
+  'rank': 'Worship Community',
+  'seat': 'Salwa',
+  'name': 'Russian Orthodox Community in Kuwait',
+  'local': 'Русская православная община в Кувейте',
+  'address': ['Annunciation Greek Orthodox Church, Block 10, Mohammad Wasmi Al-Wasmi Street, '
+              'Building 53',
+              'Salwa, Kuwait'],
+  'languages': ['Church Slavonic'],
+  'sources': ['https://mospat.ru/ru/news/94762/',
+              'https://www.prav-church.ae/news/v-emirate-kuveyt-sostoyalos-bogosluzhenie-v-chest-prazdnika-rozhdestva-khristova2026/',
+              'https://gocarch.info/kuwait/'],
+  'checked': '2026-12-16'}])
+
+
 EXPECTED = {
-    "antioch": 7,
+    "antioch": 8,
+    "russia": 3,
     "an-baghdad": 2,
     "bg-western-central-europe": 1,
     "romania": 1,
     "serbia": 1,
 }
-EXPECTED_SUMMARY = {
-    "by_country": {"AE": 8, "BH": 2, "KW": 1, "OM": 1},
-    "by_parent": dict(EXPECTED),
-    "total": 12,
-    "contact_bodies": 8,
-    "email_bodies": 4,
-    "phone_bodies": 7,
-    "public_email_values": 4,
-    "public_phone_values": 11,
-    "body_owned_sites": 2,
-    "address_bodies": 11,
-}
+EXPECTED_SUMMARY = {'by_country': {'AE': 9, 'BH': 3, 'KW': 2, 'OM': 2},
+ 'by_parent': {'antioch': 8,
+               'russia': 3,
+               'an-baghdad': 2,
+               'bg-western-central-europe': 1,
+               'romania': 1,
+               'serbia': 1},
+ 'total': 16,
+ 'contact_bodies': 9,
+ 'email_bodies': 4,
+ 'phone_bodies': 8,
+ 'public_email_values': 5,
+ 'public_phone_values': 12,
+ 'body_owned_sites': 3,
+ 'address_bodies': 16}
 ALLOWED_KINDS = {"diocese", "parish"}
 ALLOWED_RANKS = {
-    "Patriarchal Vicariate", "Church", "Parish", "Church Community",
+    "Patriarchal Vicariate", "Cathedral", "Church", "Parish", "Church Community",
     "Worship Community",
 }
 FORBIDDEN = ("\u2013", "\u2014", "\u2018", "\u2019", "\u201c", "\u201d", "\ufffd")
@@ -291,7 +405,7 @@ def clean(source):
         row["contact_sources"] = bounded_https(
             row.get("contact_sources"), "%s contact" % row.get("id")
         )
-        if row.get("contact_checked") != CHECKED:
+        if row.get("contact_checked") not in {CHECKED, REVIEWED}:
             raise ValueError("%s has an undated contact" % row.get("id"))
     rendered = json.dumps(row, ensure_ascii=False)
     if any(mark in rendered for mark in FORBIDDEN):

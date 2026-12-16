@@ -47,5 +47,69 @@
         "https://gocarch.info/contact/"
       ]
     }
-  ]
+  ],
+  "current_baghdad_and_erbil_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "notes": [
+      {
+        "place": "Iraq",
+        "sources": [
+          "https://gocarch.info/iraq/",
+          "https://gocarch.info/contact/",
+          "https://www.rudawarabia.net/arabic/categories/iraq/798320",
+          "https://t.me/s/media964?after=52853"
+        ],
+        "note": "Diocesan service schedule identifies Friday St George and Sunday St Andrew within the same Baghdad parish. Its named Iraq role contact block publishes two Baghdad landlines and one clergy mobile. Use both landlines and the role mobile on the Baghdad sites where the diocesan block directly applies. The same dated block still labels Fr Younan with Erbil but more recent direct reporting from Erbil documents Fr Abdo Najjar, so do not copy the Baghdad numbers there. Direct parish clergy identifies Ankawa neighborhood. Exact Erbil street and distinct current direct contact not verified."
+      },
+      {
+        "place": "Iran",
+        "sources": [
+          "https://prav-church.ae/parish-in-iran/",
+          "https://mospat.ru/ru/news/94180/",
+          "https://mospat.ru/ru/news/94166/",
+          "https://www.prav-church.ae/news/paskhalnye-bogosluzhenie-v-islamskoy-respublike-iran_-2025/",
+          "https://mospat.ru/ru/news/91407/",
+          "https://prav-church.ae/news/?PAGEN_1=42&year=",
+          "https://dspace.nplg.gov.ge/bitstream/1234/387910/1/Axlo_Agmosavleti_Da_Saqartvelo_2020_N12.pdf#page=166"
+        ],
+        "note": "Apr 2026 official reports verify Tehran cathedral worship, including after April 1 damage, and continued Anzali prayer house service. Parish source confirms 2025 Morvarid site. Existing Iranian Russian pastoral contact roles remain published. Doulab's dedicated 1908 cemetery church saw a service inside the altar in Feb 2024 and Divine Liturgy at Pentecost June 2024, in addition to other cemetery ministry. The Georgian National Library joint research supplies the cemetery's street locator, omitting the unknown specific entrance or house number. Under the Tehran cathedral, not a separate parish. No Greek Annunciation contacts borrowed from Greek Embassy; existing address remains."
+      },
+      {
+        "place": "Bahrain, Kuwait, and Oman",
+        "sources": [
+          "https://mospat.ru/ru/news/94657/",
+          "https://mospat.ru/en/news/93314/",
+          "https://t.me/RusEmbBahrain/2525",
+          "https://bahraincathedral.com/mass-schedule/",
+          "https://mospat.ru/ru/news/94184/",
+          "https://mospat.ru/ru/news/94333/",
+          "https://mospat.ru/ru/news/94762/",
+          "https://www.prav-church.ae/news/v-emirate-kuveyt-sostoyalos-bogosluzhenie-v-chest-prazdnika-rozhdestva-khristova2026/"
+        ],
+        "note": "Official Moscow DECR repeatedly names the three Russian Orthodox worship communities, with their actual clergy and attendance. Kuwait and Oman use existing Antiochian premises, so publish as distinct established worship communities, not additional Orthodox buildings. Bahrain's Embassy notice identifies the actual latest Catholic host church as Our Lady of the Visitation in Awali, verified independently by the Catholic and Anglican owners. The Moscow announcements use Manama loosely. The Catholic address in East Riffa is administrative and must not replace the named BAPCO Awali worship place. No ecclesial creation of an independent parish or direct contact asserted for these three."
+      },
+      {
+        "place": "Abu Dhabi Kazan",
+        "sources": [
+          "https://patriarchia.ru/article/120112?path=%2Fdocuments",
+          "https://www.prav-church.ae/news/bogosluzhenie-v-emirate-abu-dabi-na-prazdnik-kazanskoy-ikony-bozhiey-materi-2026/",
+          "https://www.prav-church.ae/news/rozhdestvenskoe-bogosluzhenie-v-abu_dabi2018/",
+          "https://prav-church.ae/contacts/"
+        ],
+        "note": "March 2026 Holy Synod minute #22 names and formally assigns pastoral care to Archimandrite Alexander (Zarkeshev). Priest's telephone is published in the named clergy role. November 2026 patronal liturgy confirms the separate Kazan parish worships at the Antiochian St Nicholas site. Older parish and 2026 reports corroborate use of same venue. The Russian parish's own future building remains separate and unpublished as a venue."
+      }
+    ],
+    "held": [
+      {
+        "place": "Saudi Arabia/Yemen",
+        "sources": [
+          "https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf",
+          "https://mospat.ru/ru/news/94657/",
+          "https://oam-spb.ru/projects/mezhkulturnyj-czentr-russkoj-kultury-i-pravoslavnyj-hramovyj-kompleks-v-saudovskoj-aravii/"
+        ],
+        "note": "Saudi residents attending Bahrain's Orthodox liturgy and a 2025 architect's interfaith complex proposal do not establish a current Saudi site. Available official Antioch jurisdiction records name no exact separate worship institution in Saudi Arabia or Yemen."
+      }
+    ]
+  }
 }

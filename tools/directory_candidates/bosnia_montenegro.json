@@ -6260,6 +6260,50 @@
           "note": "Parish affiliation is applied where an exact parish is named. Shared and multiple-parish city venues sit under the correct deanery without duplicating the church."
         }
       ]
+    },
+    "me-montenegro-littoral-monasteries": {
+      "v": 1,
+      "country": "ME",
+      "checked": "2026-12-16",
+      "parent": "sr-montenegro-littoral",
+      "scope": "All 47 published monastery rows matched to the original separate official male and female rosters. Names, locality, postal contact, and distinct actual sites verified. Personnel names in legacy profiles were not relied on.",
+      "counts": {
+        "existing_monasteries": 47,
+        "with_contacts": 43,
+        "unique_public_phones": 55,
+        "unique_public_emails": 30,
+        "verified_own_sites": 5
+      },
+      "decisions": [
+        {
+          "subject": "Ostrog location and correspondence",
+          "note": "Physical locality is Ostrog in Danilovgrad. The official monastery publishes a Nikšić post office box, which remains a postal address. The acknowledged monastery website is manastirostrog.com. The email domain's parked web root is not an alternate site."
+        },
+        {
+          "subject": "Prečista Krajinska",
+          "note": "2022, 2024 and 2026 services confirm recurring liturgy at the remains. The venue title says Monastery Site to make the distinction clear. Its operating contact is expressly shared with Beška. The formerly published Beška domain now serves unrelated gambling content and is not included."
+        },
+        {
+          "subject": "Bijelići",
+          "note": "Explicitly a metochion of the Miholjska Prevlaka monastery, assigned under that stable canonical parent. Žanjice's historical Savina parent is not copied into the current record."
+        },
+        {
+          "subject": "Standalone sites",
+          "note": "Ostrog, Vojnić, Ćelija Piperska, Podmaine and Rustovo were checked for normal HTTP 200 and monastery-specific content. For Podmaine and Rustovo the obsolete www hosts failed TLS, while the apex hosts were tested successfully and carry the expected monastery contacts. Prevlaka, Dajbabe and Beška failed access, trust, ownership or content verification. Published diocesan profiles remain sources."
+        },
+        {
+          "subject": "Postal addresses",
+          "note": "Exact postal locality remains distinguishable from the actual seat, including the lake island monasteries and Mikulići mail routed to Saint Nicholas Church at Čeluga."
+        },
+        {
+          "subject": "Vojnić postal code",
+          "note": "The diocesan roster prints 81315 with Sveti Stefan, while municipal material uses 85315 for the same town. The unverified postal code is left off the monastery address."
+        }
+      ],
+      "ostrog_visitor_location": {
+        "source": "https://emontenegro.com/en/monuments/manastir-ostrog/",
+        "notes": "The diocesan listing has a Nikšić mailbox. The visitor location uses the documented monastery site in Danilovgrad municipality, with contact numbers from the diocese."
+      }
     }
   }
 }

@@ -13438,6 +13438,853 @@
     ],
     "checked": "2026-12-16"
   },
+  "me-sr-mcl-monastery-manastir-blagovijesti-beska": {
+    "name": "Beška Monastery of the Annunciation",
+    "seat": "Beška Island, Lake Skadar, Bar",
+    "sources": [
+      "https://mitropolija.com/zenski-manastiri/#beska"
+    ],
+    "checked": "2026-12-16",
+    "address": "81305 Virpazar",
+    "phones": [
+      "+382 67 231 211"
+    ],
+    "emails": [
+      "manastirbeska@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/zenski-manastiri/#beska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-cetinjski": {
+    "name": "Cetinje Monastery of the Nativity of the Mother of God",
+    "seat": "Cetinje",
+    "sources": [
+      "https://mitropolija.com/muski-manastiri/#cetinjski",
+      "https://mitropolija.com/2026/09/21/cetinjski-manastir-proslavio-hramovnu-slavu-rozdestvo-presvete-bogorodice/"
+    ],
+    "checked": "2026-12-16",
+    "address": "81250 Cetinje",
+    "phones": [
+      "+382 41 231 021"
+    ],
+    "emails": [
+      "cetinjskiman@t-com.me"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/muski-manastiri/#cetinjski"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-lavra-sv-simeona-mirotocivog": {
+    "name": "Saint Simeon the Myrrh-Streamer Lavra",
+    "seat": "Podgrad, Podgorica",
+    "sources": [
+      "https://mitropolija.com/muski-manastiri/#lavra"
+    ],
+    "checked": "2026-12-16",
+    "address": "Podgrad, 81000 Podgorica",
+    "phones": [
+      "+382 67 826 603"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/muski-manastiri/#lavra"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-ostrog": {
+    "name": "Ostrog Monastery",
+    "seat": "Ostrog, Danilovgrad",
+    "sources": [
+      "https://mitropolija.com/muski-manastiri/#ostrog",
+      "https://mitropolija.com/2020/04/09/saopstenje-za-javnost-uprave-ostroske-svetinje-povodom-laznih-objava-na-drustvenim-mrezama/",
+      "https://manastirostrog.com/"
+    ],
+    "checked": "2026-12-16",
+    "address": "Ostroška greda, Dabovići, Danilovgrad",
+    "site": "https://manastirostrog.com/",
+    "phones": [
+      "+382 68 330 336"
+    ],
+    "emails": [
+      "office@mostrog.me"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/muski-manastiri/#ostrog"
+    ],
+    "contact_checked": "2026-12-16",
+    "address_source": "https://emontenegro.com/en/monuments/manastir-ostrog/"
+  },
+  "me-sr-mcl-monastery-manastir-pokrova-presvete-bogorodice-gornje-brcele": {
+    "name": "Gornje Brčele Monastery of the Protection of the Mother of God",
+    "seat": "Gornje Brčele, Bar",
+    "sources": [
+      "https://mitropolija.com/zenski-manastiri/#gornjebrcele"
+    ],
+    "checked": "2026-12-16",
+    "address": "81305 Virpazar",
+    "phones": [
+      "+382 20 712 821",
+      "+382 69 015 982"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/zenski-manastiri/#gornjebrcele"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-prepodobne-mati-paraskeve-gostilje": {
+    "name": "Gostilje Monastery of Saint Paraskeva",
+    "seat": "Dobri Do, Gostilje Martinićko, Danilovgrad",
+    "sources": [
+      "https://mitropolija.com/zenski-manastiri/#gostilje"
+    ],
+    "checked": "2026-12-16",
+    "address": "Dobri Do, Gostilje Martinićko, 81410 Danilovgrad",
+    "phones": [
+      "+382 69 359 747"
+    ],
+    "emails": [
+      "manastirsvetapetkadobrido@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/zenski-manastiri/#gostilje"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-presvete-bogorodice-jerusalimske-recine-kolasin": {
+    "name": "Rečine Monastery of the Jerusalem Icon of the Mother of God",
+    "seat": "Rečine, Kolašin",
+    "sources": [
+      "https://mitropolija.com/muski-manastiri/#recine"
+    ],
+    "checked": "2026-12-16",
+    "address": "Rečine, 81210 Kolašin",
+    "phones": [
+      "+382 67 103 435"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/muski-manastiri/#recine"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-presvete-bogorodice-trojerucice-moracnik": {
+    "name": "Moračnik Monastery of the Three-Handed Icon of the Mother of God",
+    "seat": "Moračnik Island, Lake Skadar, Bar",
+    "sources": [
+      "https://mitropolija.com/muski-manastiri/#moracnik"
+    ],
+    "checked": "2026-12-16",
+    "address": "Manastir Moračnik, 81305 Virpazar bb",
+    "phones": [
+      "+382 68 839 419"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/muski-manastiri/#moracnik"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-rodjenja-presvete-bogorodice-celija-piperska": {
+    "name": "Ćelija Piperska Monastery of the Nativity of the Mother of God",
+    "seat": "Gornji Crnci, Piperi, Podgorica",
+    "sources": [
+      "https://mitropolija.com/zenski-manastiri/#celijapiperska",
+      "https://manastirpiperi.me/kontakt/",
+      "https://manastirpiperi.me/"
+    ],
+    "checked": "2026-12-16",
+    "address": "Gornji Crnci bb, Podgorica",
+    "site": "https://manastirpiperi.me/",
+    "phones": [
+      "+382 20 881 118",
+      "+382 68 123 417"
+    ],
+    "emails": [
+      "manastirpiperi@gmail.com",
+      "info@manastirpiperi.me"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/zenski-manastiri/#celijapiperska",
+      "https://manastirpiperi.me/kontakt/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-rodjenja-presvete-bogorodice-podlastva": {
+    "name": "Podlastva Monastery of the Nativity of the Mother of God",
+    "seat": "Lastva Grbaljska, Budva",
+    "sources": [
+      "https://mitropolija.com/muski-manastiri/#podlastva"
+    ],
+    "checked": "2026-12-16",
+    "address": "85318 Lastva Grbaljska",
+    "phones": [
+      "+382 68 226 017"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/muski-manastiri/#podlastva"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-sv-georgija-kosmac": {
+    "name": "Kosmač Monastery of Saint George",
+    "seat": "Kosmač Island, Lake Skadar, Zeta",
+    "sources": [
+      "https://mitropolija.com/muski-manastiri/#kosmac",
+      "https://mitropolija.com/2023/05/06/sveti-georgije-proslavljen-u-manastiru-kosmac-na-skadarskom-jezeru/"
+    ],
+    "checked": "2026-12-16",
+    "address": "Kosmač Island, 81304 Golubovci",
+    "phones": [
+      "+382 67 222 011"
+    ],
+    "emails": [
+      "oadzic55@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/muski-manastiri/#kosmac"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-svete-matrone-moskovske": {
+    "name": "Saint Matrona of Moscow Monastery",
+    "seat": "Kovači, Kotor",
+    "sources": [
+      "https://mitropolija.com/zenski-manastiri/#matronemoskovske"
+    ],
+    "checked": "2026-12-16",
+    "address": "Kovači, 85318 Radanovići",
+    "phones": [
+      "+382 67 364 354"
+    ],
+    "emails": [
+      "mansvmatrone@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/zenski-manastiri/#matronemoskovske"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-svete-paraskeve-bunovici": {
+    "name": "Bunovići Monastery of Saint Paraskeva",
+    "seat": "Bunovići, Morinj, Kotor",
+    "sources": [
+      "https://mitropolija.com/zenski-manastiri/#bunovici"
+    ],
+    "checked": "2026-12-16",
+    "address": "85338 Morinj",
+    "phones": [
+      "+382 67 672 863",
+      "+382 67 510 721"
+    ],
+    "emails": [
+      "svozero@rambler.ru"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/zenski-manastiri/#bunovici"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-svete-trojice-stanjevici": {
+    "name": "Stanjevići Holy Trinity Monastery",
+    "seat": "Pobori, Budva",
+    "sources": [
+      "https://mitropolija.com/muski-manastiri/#stanjevici"
+    ],
+    "checked": "2026-12-16",
+    "address": "Pobori, 85310 Budva",
+    "phones": [
+      "+382 41 762 042",
+      "+382 68 165 514"
+    ],
+    "emails": [
+      "manastirstanjevici@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/muski-manastiri/#stanjevici"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-sveti-nikola-obodski-manastir": {
+    "name": "Obod Monastery of Saint Nicholas",
+    "seat": "Rijeka Crnojevića, Cetinje",
+    "sources": [
+      "https://mitropolija.com/zenski-manastiri/#obodski"
+    ],
+    "checked": "2026-12-16",
+    "address": "81253 Rijeka Crnojevića",
+    "phones": [
+      "+382 41 239 465"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/zenski-manastiri/#obodski"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-svetih-arhangela-u-prekobrdju-moraca": {
+    "name": "Prekobrđe Monastery of the Holy Archangels",
+    "seat": "Prekobrđe, Kolašin",
+    "sources": [
+      "https://mitropolija.com/zenski-manastiri/#moraca"
+    ],
+    "checked": "2026-12-16",
+    "address": "81215 Morača",
+    "phones": [
+      "+382 69 680 787"
+    ],
+    "emails": [
+      "preobrajenca@yandex.ru"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/zenski-manastiri/#moraca"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-svetih-kirila-i-metodija-cirilovac": {
+    "name": "Ćirilovac Monastery of Saints Cyril and Methodius",
+    "seat": "Rečine, Kolašin",
+    "sources": [
+      "https://mitropolija.com/zenski-manastiri/#cirilovac"
+    ],
+    "checked": "2026-12-16",
+    "address": "Rečine, 81210 Kolašin"
+  },
+  "me-sr-mcl-monastery-manastir-svetog-arhandjela-mihaila-bijelici": {
+    "name": "Bijelići Monastery of the Holy Archangel Michael",
+    "seat": "Bijelići, Radovići, Tivat",
+    "sources": [
+      "https://mitropolija.com/muski-manastiri/#bijelici"
+    ],
+    "checked": "2026-12-16",
+    "address": "Bjelići bb, 85323 Radovići",
+    "parent": "me-sr-mcl-monastery-manastir-svetog-arhandjela-mihaila-na-miholjskoj-prevlaci"
+  },
+  "me-sr-mcl-monastery-manastir-svetog-arhandjela-mihaila-na-miholjskoj-prevlaci": {
+    "name": "Miholjska Prevlaka Monastery of the Holy Archangel Michael",
+    "seat": "Miholjska Prevlaka, Tivat",
+    "sources": [
+      "https://mitropolija.com/muski-manastiri/#miholjskaprevlaka"
+    ],
+    "checked": "2026-12-16",
+    "address": "Miholjska Prevlaka bb, 85320 Tivat",
+    "phones": [
+      "+382 32 671 191"
+    ],
+    "emails": [
+      "ilovica70@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/muski-manastiri/#miholjskaprevlaka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-svetog-arhandjela-mihaila-zdrebaonik": {
+    "name": "Ždrebaonik Monastery of the Holy Archangel Michael",
+    "seat": "Danilovgrad",
+    "sources": [
+      "https://mitropolija.com/zenski-manastiri/#zdrebaonik"
+    ],
+    "checked": "2026-12-16",
+    "address": "81410 Danilovgrad",
+    "phones": [
+      "+382 20 812 248",
+      "+382 67 227 241"
+    ],
+    "emails": [
+      "manastirzdrebaonik@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/zenski-manastiri/#zdrebaonik"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-svetog-arhidjakona-stefana-duljevo": {
+    "name": "Duljevo Monastery of Saint Stephen the Archdeacon",
+    "seat": "Duljevo, Budva",
+    "sources": [
+      "https://mitropolija.com/zenski-manastiri/#duljevo"
+    ],
+    "checked": "2026-12-16",
+    "address": "85315 Sveti Stefan",
+    "phones": [
+      "+382 68 301 010"
+    ],
+    "emails": [
+      "manastirduljevo@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/zenski-manastiri/#duljevo"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-svetog-dimitrija-boan-kadica": {
+    "name": "Boan Kadića Monastery of Saint Demetrius",
+    "seat": "Boan Kadića, Danilovgrad",
+    "sources": [
+      "https://mitropolija.com/zenski-manastiri/#boankadica"
+    ],
+    "checked": "2026-12-16",
+    "address": "81410 Danilovgrad",
+    "phones": [
+      "+382 68 800 890"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/zenski-manastiri/#boankadica"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-svetog-dimitrija-tophana": {
+    "name": "Tophana Monastery of Saint Demetrius",
+    "seat": "Tophana, Virpazar, Bar",
+    "sources": [
+      "https://mitropolija.com/muski-manastiri/#tophana"
+    ],
+    "checked": "2026-12-16",
+    "address": "Tophana, 81305 Virpazar",
+    "phones": [
+      "+382 67 429 509"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/muski-manastiri/#tophana"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-svetog-dimitrija-vojnic": {
+    "name": "Vojnić Monastery of Saint Demetrius",
+    "seat": "Vojnić, Budva",
+    "sources": [
+      "https://mitropolija.com/zenski-manastiri/#vojnic",
+      "https://www.manastirvojnich.com/"
+    ],
+    "checked": "2026-12-16",
+    "address": "Sveti Stefan",
+    "site": "https://www.manastirvojnich.com/",
+    "phones": [
+      "+382 69 248 516"
+    ],
+    "emails": [
+      "manastirvojnich@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/zenski-manastiri/#vojnic"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-svetog-georgija-banja": {
+    "name": "Banja Monastery of Saint George",
+    "seat": "Risan, Kotor",
+    "sources": [
+      "https://mitropolija.com/zenski-manastiri/#banja"
+    ],
+    "checked": "2026-12-16",
+    "address": "85337 Risan",
+    "phones": [
+      "+382 32 371 756"
+    ],
+    "emails": [
+      "manastirbanja@t-com.me"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/zenski-manastiri/#banja"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-svetog-nikole-donje-brcele": {
+    "name": "Donje Brčele Monastery of Saint Nicholas",
+    "seat": "Donje Brčele, Bar",
+    "sources": [
+      "https://mitropolija.com/muski-manastiri/#donjebrcele"
+    ],
+    "checked": "2026-12-16",
+    "address": "81305 Virpazar",
+    "phones": [
+      "+382 20 712 187",
+      "+382 68 488 604"
+    ],
+    "emails": [
+      "nikon.1974@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/muski-manastiri/#donjebrcele"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-svetog-nikole-gradiste": {
+    "name": "Gradište Monastery of Saint Nicholas",
+    "seat": "Buljarica, Budva",
+    "sources": [
+      "https://mitropolija.com/muski-manastiri/#gradiste"
+    ],
+    "checked": "2026-12-16",
+    "address": "85300 Petrovac",
+    "phones": [
+      "+382 33 461 288",
+      "+382 69 867 271"
+    ],
+    "emails": [
+      "pavle.kalanj@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/muski-manastiri/#gradiste"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-svetog-nikole-orahovo": {
+    "name": "Orahovo Monastery of Saint Nicholas",
+    "seat": "Orahovo, Bar",
+    "sources": [
+      "https://mitropolija.com/muski-manastiri/#orahovo"
+    ],
+    "checked": "2026-12-16",
+    "address": "81305 Virpazar",
+    "phones": [
+      "+382 68 070 375"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/muski-manastiri/#orahovo"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-svetog-nikole-pelev-brijeg": {
+    "name": "Pelev Brijeg Monastery of Saint Nicholas",
+    "seat": "Pelev Brijeg, Podgorica",
+    "sources": [
+      "https://mitropolija.com/zenski-manastiri/#pelevbrijeg"
+    ],
+    "checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-svetog-nikole-praskvica": {
+    "name": "Praskvica Monastery of Saint Nicholas",
+    "seat": "Sveti Stefan, Budva",
+    "sources": [
+      "https://mitropolija.com/muski-manastiri/#praskvica"
+    ],
+    "checked": "2026-12-16",
+    "address": "85315 Sveti Stefan",
+    "phones": [
+      "+382 33 468 075",
+      "+382 68 655 059"
+    ],
+    "emails": [
+      "man.praskvica@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/muski-manastiri/#praskvica"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-svetog-nikole-vranjina": {
+    "name": "Vranjina Monastery of Saint Nicholas",
+    "seat": "Vranjina, Zeta",
+    "sources": [
+      "https://mitropolija.com/muski-manastiri/#vranjina"
+    ],
+    "checked": "2026-12-16",
+    "address": "Vranjina bb, 81304 Golubovci",
+    "phones": [
+      "+382 68 505 505"
+    ],
+    "emails": [
+      "manastir.vranjina@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/muski-manastiri/#vranjina"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-svetog-save-savina-glavica-grbalj": {
+    "name": "Savina Glavica Monastery of Saint Sava",
+    "seat": "Glavati, Kotor",
+    "sources": [
+      "https://mitropolija.com/zenski-manastiri/#grbalj"
+    ],
+    "checked": "2026-12-16",
+    "address": "Glavati, 85318 Radanovići",
+    "phones": [
+      "+382 67 464 716"
+    ],
+    "emails": [
+      "savinaglavica.man@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/zenski-manastiri/#grbalj"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-svetog-sergija-radonjeskog-mikulici-pod-rumijom-kod-bara": {
+    "name": "Mikulići Monastery of Saint Sergius of Radonezh",
+    "seat": "Mikulići, Bar",
+    "sources": [
+      "https://mitropolija.com/zenski-manastiri/#mikulici"
+    ],
+    "checked": "2026-12-16",
+    "address": "Church of Saint Nicholas, 85353 Čeluga",
+    "phones": [
+      "+382 69 202 583"
+    ],
+    "emails": [
+      "monastir_sv.sergija@mail.ru"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/zenski-manastiri/#mikulici"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-svetog-vasilija-ostroskog-ribnjak": {
+    "name": "Ribnjak Monastery of Saint Basil of Ostrog",
+    "seat": "Ribnjak, Bar",
+    "sources": [
+      "https://mitropolija.com/muski-manastiri/#ribnjak"
+    ],
+    "checked": "2026-12-16",
+    "address": "85000 Bar",
+    "phones": [
+      "+382 68 547 655"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/muski-manastiri/#ribnjak"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-uspenija-presvete-bogorodice-precista-krajinska": {
+    "name": "Prečista Krajinska Monastery Site of the Dormition of the Mother of God",
+    "seat": "Ostros, Bar",
+    "sources": [
+      "https://mitropolija.com/zenski-manastiri/#precistakrajinska",
+      "https://mitropolija.com/2026/06/06/liturgijom-na-ostacima-manastira-precista-krajinska-u-ostrosu-zavrseni-dani-svetog-jovana-vladimira/"
+    ],
+    "checked": "2026-12-16",
+    "address": "85306 Ostros",
+    "phones": [
+      "+382 67 231 211"
+    ],
+    "emails": [
+      "manastirbeska@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/zenski-manastiri/#precistakrajinska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-uspenija-presvete-bogorodice-starceva-gorica": {
+    "name": "Starčeva Gorica Monastery of the Dormition of the Mother of God",
+    "seat": "Starčeva Gorica Island, Lake Skadar, Bar",
+    "sources": [
+      "https://mitropolija.com/muski-manastiri/"
+    ],
+    "checked": "2026-12-16",
+    "address": "81305 Virpazar",
+    "phones": [
+      "+382 69 025 984"
+    ],
+    "emails": [
+      "grigoriije.starcevo@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/muski-manastiri/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-uspenja-presvete-bogorodice-dajbabe": {
+    "name": "Dajbabe Monastery of the Dormition of the Mother of God",
+    "seat": "Dajbabe, Podgorica",
+    "sources": [
+      "https://mitropolija.com/muski-manastiri/#dajbabe"
+    ],
+    "checked": "2026-12-16",
+    "address": "81000 Podgorica",
+    "phones": [
+      "+382 69 811 938",
+      "+382 69 333 065"
+    ],
+    "emails": [
+      "manastir.dajbabe@mail.ru"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/muski-manastiri/#dajbabe"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-uspenja-presvete-bogorodice-duga-moracka": {
+    "name": "Duga Moračka Monastery of the Dormition of the Mother of God",
+    "seat": "Bioče, Podgorica",
+    "sources": [
+      "https://mitropolija.com/zenski-manastiri/#dugamoracka"
+    ],
+    "checked": "2026-12-16",
+    "address": "81214 Bioče",
+    "phones": [
+      "+382 68 111 753",
+      "+382 68 041 003"
+    ],
+    "emails": [
+      "manastirduga@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/zenski-manastiri/#dugamoracka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-uspenja-presvete-bogorodice-kom": {
+    "name": "Kom Monastery of the Dormition of the Mother of God",
+    "seat": "Kom Island, Lake Skadar, Cetinje",
+    "sources": [
+      "https://mitropolija.com/muski-manastiri/#kom"
+    ],
+    "checked": "2026-12-16",
+    "address": "81253 Rijeka Crnojevića",
+    "phones": [
+      "+382 68 227 449"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/muski-manastiri/#kom"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-uspenja-presvete-bogorodice-moraca": {
+    "name": "Morača Monastery of the Dormition of the Mother of God",
+    "seat": "Morača, Kolašin",
+    "sources": [
+      "https://mitropolija.com/muski-manastiri/#moraca"
+    ],
+    "checked": "2026-12-16",
+    "address": "81215 Manastir Morača",
+    "phones": [
+      "+382 20 717 518",
+      "+382 67 511 730"
+    ],
+    "emails": [
+      "spmanastirmoraca@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/muski-manastiri/#moraca"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-uspenja-presvete-bogorodice-podmaine": {
+    "name": "Podmaine Monastery of the Dormition of the Mother of God",
+    "seat": "Podmaine, Budva",
+    "sources": [
+      "https://mitropolija.com/muski-manastiri/#podmaine",
+      "https://manastirpodmaine.org/"
+    ],
+    "checked": "2026-12-16",
+    "address": "Mainski put bb, 85310 Budva",
+    "phones": [
+      "+382 33 459 084"
+    ],
+    "emails": [
+      "manastirmaine@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/muski-manastiri/#podmaine"
+    ],
+    "contact_checked": "2026-12-16",
+    "site": "https://manastirpodmaine.org/"
+  },
+  "me-sr-mcl-monastery-manastir-uspenja-presvete-bogorodice-rezevici": {
+    "name": "Reževići Monastery of the Dormition of the Mother of God",
+    "seat": "Reževići, Budva",
+    "sources": [
+      "https://mitropolija.com/muski-manastiri/#rezevici"
+    ],
+    "checked": "2026-12-16",
+    "address": "85300 Petrovac",
+    "phones": [
+      "+382 33 461 226",
+      "+382 67 408 080"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/muski-manastiri/#rezevici"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-uspenja-presvete-bogorodice-rustovo": {
+    "name": "Rustovo Monastery of the Dormition of the Mother of God",
+    "seat": "Rustovo, Budva",
+    "sources": [
+      "https://mitropolija.com/zenski-manastiri/#rustovo",
+      "https://mitropolija.com/2026/07/17/vladika-pajsije-bogosluzio-u-manastiru-rustovo/",
+      "https://manastirrustovo.org/"
+    ],
+    "checked": "2026-12-16",
+    "address": "85315 Sveti Stefan",
+    "phones": [
+      "+382 33 468 620"
+    ],
+    "emails": [
+      "manastirrustovo@t-com.me"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/zenski-manastiri/#rustovo"
+    ],
+    "contact_checked": "2026-12-16",
+    "site": "https://manastirrustovo.org/"
+  },
+  "me-sr-mcl-monastery-manastir-uspenja-presvete-bogorodice-savina": {
+    "name": "Savina Monastery of the Dormition of the Mother of God",
+    "seat": "Herceg Novi",
+    "sources": [
+      "https://mitropolija.com/muski-manastiri/#savina",
+      "https://www.hercegnovi.travel/me/atrakcija/manastir-savina"
+    ],
+    "checked": "2026-12-16",
+    "address": "85340 Herceg Novi",
+    "phones": [
+      "+382 31 345 300"
+    ],
+    "emails": [
+      "manastirsavina.hercegnovi@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/muski-manastiri/#savina"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-vavedenja-presvete-bogorodice-dobrska-celija": {
+    "name": "Dobrska Ćelija Monastery of the Presentation of the Mother of God",
+    "seat": "Dobrska Ćelija, Cetinje",
+    "sources": [
+      "https://mitropolija.com/zenski-manastiri/#dobrskacelija"
+    ],
+    "checked": "2026-12-16",
+    "address": "81250 Cetinje",
+    "phones": [
+      "+382 67 602 583"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/zenski-manastiri/#dobrskacelija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-vavedenja-presvete-bogorodice-zanjice": {
+    "name": "Žanjice Monastery of the Presentation of the Mother of God",
+    "seat": "Žanjice Island, Luštica, Herceg Novi",
+    "sources": [
+      "https://mitropolija.com/muski-manastiri/#zanjice",
+      "https://mitropolija.com/2025/07/18/sveta-liturgija-u-manastiru-zanjice/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "me-sr-mcl-monastery-manastir-zlatica": {
+    "name": "Zlatica Monastery",
+    "seat": "Zlatica, Podgorica",
+    "sources": [
+      "https://mitropolija.com/zenski-manastiri/#zlatica"
+    ],
+    "checked": "2026-12-16",
+    "address": "Mosorska, 81000 Podgorica",
+    "phones": [
+      "+382 20 660 036",
+      "+382 67 422 433"
+    ],
+    "emails": [
+      "manastirzlatica@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/zenski-manastiri/#zlatica"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "me-sr-mcl-parish-cetrnaesta-parohija-podgoricka": {
     "parent": "me-sr-mcl-podgorica-danilovgrad-deanery",
     "name": "Fourteenth Podgorica (Gornja Gorica) Parish",

@@ -7,7 +7,7 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 526,
+    "total": 539,
     "contacts": 0,
     "ge-zugdidi": 50,
     "ge-poti": 13,
@@ -23,7 +23,8 @@
     "ge-bolnisi": 16,
     "ge-dmanisi": 8,
     "ge-gori": 29,
-    "ge-surami": 23
+    "ge-surami": 23,
+    "ge-samtavisi": 13
   },
   "candidates": [
     {
@@ -1466,6 +1467,92 @@
             "https://karibche.ge/skhvadaskhva/chemi-sofeli/6022-khcisi.html"
           ],
           "reason": "The active Tashiskari church facts warrant a village-level address; available map pins do not securely assign an active nave among various historical sites. A Khtsisi/Korankedi Saint George historical account requires checking against the distinct active monastic dedications."
+        }
+      ]
+    },
+    "ge-samtavisi": {
+      "v": 1,
+      "country": "GE",
+      "country_name": "Georgia",
+      "checked": "2026-12-16",
+      "parent": "ge-samtavisi",
+      "packets": [
+        {
+          "name": "ge-samtavisi-first-ready.json",
+          "new_rows": 8
+        },
+        {
+          "name": "ge-samtavisi-second-ready.json",
+          "new_rows": 5
+        }
+      ],
+      "authority": [
+        "https://patriarchate.ge/eparchs/37",
+        "https://mzk.ge/ge/news/92522-kaspis-sakatedro-tadzarshi-tsminda-motsikul-andria-pirveltsodebulis-khsenebis-dghe-aghinishna.html",
+        "https://mzk.ge/ge/news/90658-samtavisis-sakatedro-tadzarshi-tsminda-aghmsarebelta-khsenebis-dghe-aghinishna",
+        "https://www.mematiane.ge/eparchy.php?id=159"
+      ],
+      "notes": [
+        "Patriarchate eparchy listings and recent services identify this eparchy separately from Gori and Ateni. The latter eparchy bishop currently serves at both Samtavisi and Kaspi cathedrals. Do not copy Gori phone/address or infer a merger. The previous Eparchy Bishop Damian died in 2022 and the biography's phone belongs to the deceased person, not a confirmed ongoing church office. No current independent eparchy, church or monastery email, phone or own domain was established.",
+        "The two current cathedral venues are separate. Samtavisi Cathedral appears to house a current women's community in the same campus, based on the named 2026 abbess and sisters affiliated with the cathedral in the eparchy roster. No second public venue demonstrated. Destination for Ertatsminda is the historic Saint Eustathius parish; current jurisdiction cathedral title corroborates Samtavisi and Kaspi, so Ertatsminda's tourism title is rendered only as Church.",
+        "Current visitors' sources for Kvemo Gomi and Idleti explicitly describe ongoing worship, matched to geography on independent sources. Tsinarekhi uses village-level address because heritage monuments around the village include multiple Marian dedications and the visitor page gives conflicting district-level wording within the same page. Precisely mapped Okami village Dormition is distinct from both mapped Saint George churches. Sasireti church is in the village cemetery. Current priest for Metekhi and affiliation from 2026 are confirmed, and current October news reports planned restoration. Do not represent visit schedules as measured."
+      ],
+      "withheld": [
+        {
+          "name": "Rkoni monastery complex",
+          "sources": [
+            "https://georgia.travel/ka/%E1%83%A0%E1%83%99%E1%83%9D%E1%83%9C%E1%83%98-%E1%83%A1%E1%83%90%E1%83%9B%E1%83%9D%E1%83%9C%E1%83%90%E1%83%A1%E1%83%A2%E1%83%A0%E1%83%9D-%E1%83%99%E1%83%9D%E1%83%9B%E1%83%9E%E1%83%9A%E1%83%94%E1%83%A5%E1%83%A1%E1%83%98"
+          ],
+          "reason": "The Georgian national tourist authority explicitly describes the historic monastery as inactive."
+        },
+        {
+          "name": "Tetratkhevi Monastery and Church of Saint Thaddeus",
+          "sources": [
+            "https://mzk.ge/ge/news/90632-tetratkhevis-monastershi-ghirsi-tadeoz-stepantsmindelis-khsenebis-dghe-aghinishna",
+            "https://www.interpressnews.ge/ka/article/287932-mrevli-tadeoz-stepancmindelis-mier-daarsebuli-monastris-gadarchenas-itxovs/"
+          ],
+          "reason": "Church worship occurred there and was hosted by the Gori and Ateni metropolitan. Site preparation and clearing at the old ruins is ongoing, and current normal visitor access and formal eparchy assignment at this location remain uncertain."
+        },
+        {
+          "name": "Proposed Saint King Mirian and Queen Nana church at Aghaiani",
+          "sources": [
+            "https://mzk.ge/ge/news/90652--aghaianshi-tsminda-mepe-mirianisa-da-nana-dedoplis-sakhelobis-tadzari-ashendeba"
+          ],
+          "reason": "2026 cross and site blessing establish construction plans only. The bulletin calls it Gori municipality even though Aghaiani near Kaspi is in Kaspi municipality; exact locality and authority require current corroboration."
+        },
+        {
+          "name": "Igoeti village church / Red Church, Punagisi church, and Holy Trinity",
+          "sources": [
+            "https://madloba.info/en/region-shida-kartli/churches/igoeti-church/",
+            "https://mapcarta.com/ka/13574262",
+            "https://nea.gov.ge/c/Download/PublicFile/6110#page=30"
+          ],
+          "reason": "One current visitor listing describes a village worship schedule, but it has only a generic name, its review names the old Red Church, and the map has distinct Marian and Trinity sites. Do not infer an exact church or repeat masked phone fragments."
+        },
+        {
+          "name": "Niabi Saint George and Akhalkalaki Dormition",
+          "sources": [
+            "https://karibche.ge/eklesia/tadzrebi-da-monastrebi/1981-saidan-saithken.html",
+            "https://novators.ge/dzeglebi.php?id=16114",
+            "https://georgiantravelguide.com/ka/kovladtsminda-ghvtismshoblis-midzinebis-sakhelobis-tadzari-akhalkalaki"
+          ],
+          "reason": "Older worship and each existing physical location identified. Current recurring worship is not independently confirmed."
+        },
+        {
+          "name": "Khovle Dormition",
+          "sources": [
+            "https://mematiane.ge/subproduct-details.php?id=14295"
+          ],
+          "reason": "Consecration and priest assignment in 2016 confirmed, but recent operating evidence for this specific church distinct from older Khovle chapels not found."
+        },
+        {
+          "name": "Kavtiskhevi // Kavati-Lomisi churches",
+          "sources": [
+            "https://karibche.ge/skhvadaskhva/chemi-sofeli/2871-kavthuras-kheoba.html",
+            "https://www.allgeo.org/index.php/ka/1553-xx-xxi-4",
+            "https://georgianencyclopedia.ge/ka/pdf-export/16272#page=1"
+          ],
+          "reason": "Two historical active churches of the same dedication plus several similarly named ruins. Recent clergy, access or worship patterns require corroboration."
         }
       ]
     }
