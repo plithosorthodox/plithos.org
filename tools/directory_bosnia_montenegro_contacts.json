@@ -1,4 +1,20 @@
 {
+  "ba-sr-db-mokro-dormition-theotokos": {
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/mokro.html",
+      "https://www.mitropolijadabrobosanska.org/vijest3383.html",
+      "https://www.mitropolijadabrobosanska.org/vijest1231.html"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-db-vojkovici-saint-peter-of-dabar-bosna": {
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/vojkovici.html",
+      "https://www.mitropolijadabrobosanska.org/vijest3185.html",
+      "https://katera.news/lat/raspored-bozicnih-bogosluzenja-u-hramovima-u-istocnom-sarajevu-i-sarajevu-4"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zah-monastery-manastir-dobricevo": {
     "name": "Dobrićevo Monastery",
     "seat": "Orah",

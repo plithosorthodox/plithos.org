@@ -10125,7 +10125,7 @@ EXPECTED = {
   "ro-germany": 178,
   "ru-archdiocese-western-europe": 11,
   "bg-western-central-europe": 14,
-  "ukraine-uoc": 15,
+  "ukraine-uoc": 22,
   "ep-ukrainian-western-europe": 30,
   "mk-europe": 15
 }
@@ -10215,6 +10215,154 @@ ROWS['sr-dusseldorf-germany'].extend([
     },
 ])
 
+ROWS['ukraine-uoc'].extend([
+    {
+        'id': 'de-uoc-berlin-kasperivska',
+        'parent': 'ukraine-uoc',
+        'kind': 'parish',
+        'rank': 'Church',
+        'country': 'DE',
+        'name': 'Church of the Kasperivska Icon of the Mother of God in Berlin',
+        'local': 'Храм ікони Касперівської Божої Матері',
+        'seat': 'Berlin',
+        'site': 'https://www.uok-berlin.de/khramy/kasperivskoyi-ikony',
+        'sources': ['https://www.uok-berlin.de/khramy/kasperivskoyi-ikony',
+         'https://www.uok-berlin.de/bogosluzhinnya'],
+        'address': ['Hackbuschstraße 14', '13591 Berlin'],
+        'address_source': 'https://www.uok-berlin.de/khramy/kasperivskoyi-ikony',
+        'checked': '2026-12-16',
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.uok-berlin.de/khramy/kasperivskoyi-ikony',
+         'https://www.uok-berlin.de/kontakty'],
+        'emails': ['pfarrbuero@uok-berlin.de'],
+    },
+    {
+        'id': 'de-uoc-brandenburg-holy-trinity',
+        'parent': 'ukraine-uoc',
+        'kind': 'parish',
+        'rank': 'Church',
+        'country': 'DE',
+        'name': 'Holy Trinity Ukrainian Orthodox Church in Brandenburg an der Havel',
+        'local': 'Храм Святої Трійці',
+        'seat': 'Brandenburg an der Havel',
+        'site': 'https://www.uok-berlin.de/khramy/svyatoyi-triytsi',
+        'sources': ['https://www.uok-berlin.de/khramy/svyatoyi-triytsi',
+         'https://www.uok-berlin.de/bogosluzhinnya'],
+        'address': ['Mendelssohnstraße 3', '14772 Brandenburg an der Havel'],
+        'address_source': 'https://www.uok-berlin.de/khramy/svyatoyi-triytsi',
+        'checked': '2026-12-16',
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.uok-berlin.de/khramy/svyatoyi-triytsi', 'https://www.uok-berlin.de/kontakty'],
+        'phones': ['+49 1575 9612520'],
+        'emails': ['pfarrbuero@uok-berlin.de'],
+    },
+    {
+        'id': 'de-uoc-cottbus-myrrhbearers',
+        'parent': 'ukraine-uoc',
+        'kind': 'parish',
+        'rank': 'Mission',
+        'country': 'DE',
+        'name': 'Holy Myrrh-Bearing Women Ukrainian Orthodox Mission in Cottbus',
+        'local': 'Громада у Котбусі',
+        'seat': 'Cottbus',
+        'site': 'https://www.uok-berlin.de/khramy/misionerski-oseredky/cottbus',
+        'sources': ['https://www.uok-berlin.de/khramy/misionerski-oseredky/cottbus',
+         'https://www.uok-berlin.de/bogosluzhinnya'],
+        'address': ['Straße der Jugend 22', '03046 Cottbus'],
+        'address_source': 'https://www.uok-berlin.de/khramy/misionerski-oseredky/cottbus',
+        'checked': '2026-12-16',
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.uok-berlin.de/khramy/misionerski-oseredky/cottbus',
+         'https://www.uok-berlin.de/kontakty'],
+        'phones': ['+380 95 305 68 10'],
+        'emails': ['pfarrbuero@uok-berlin.de'],
+    },
+    {
+        'id': 'de-uoc-neubrandenburg-mission',
+        'parent': 'ukraine-uoc',
+        'kind': 'parish',
+        'rank': 'Mission',
+        'country': 'DE',
+        'name': 'Ukrainian Orthodox Mission in Neubrandenburg',
+        'local': 'Громада у Нойбранденбурзі',
+        'seat': 'Neubrandenburg',
+        'site': 'https://www.uok-berlin.de/khramy/misionerski-oseredky/neubrandenburg',
+        'sources': ['https://www.uok-berlin.de/khramy/misionerski-oseredky/neubrandenburg',
+         'https://www.uok-berlin.de/bogosluzhinnya'],
+        'address': ['Heidmühlenstraße 15', '17033 Neubrandenburg'],
+        'address_source': 'https://www.uok-berlin.de/khramy/misionerski-oseredky/neubrandenburg',
+        'checked': '2026-12-16',
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.uok-berlin.de/khramy/misionerski-oseredky/neubrandenburg',
+         'https://www.uok-berlin.de/kontakty'],
+        'phones': ['+380 95 305 68 10'],
+        'emails': ['pfarrbuero@uok-berlin.de'],
+    },
+    {
+        'id': 'de-uoc-neustrelitz-mission',
+        'parent': 'ukraine-uoc',
+        'kind': 'parish',
+        'rank': 'Mission',
+        'country': 'DE',
+        'name': 'Ukrainian Orthodox Mission in Neustrelitz',
+        'local': 'Громада у Нойштреліці',
+        'seat': 'Neustrelitz',
+        'site': 'https://www.uok-berlin.de/khramy/misionerski-oseredky/neustrelitz',
+        'sources': ['https://www.uok-berlin.de/khramy/misionerski-oseredky/neustrelitz',
+         'https://www.uok-berlin.de/bogosluzhinnya'],
+        'address': ['Markt 12', '17235 Neustrelitz'],
+        'address_source': 'https://www.uok-berlin.de/khramy/misionerski-oseredky/neustrelitz',
+        'checked': '2026-12-16',
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.uok-berlin.de/khramy/misionerski-oseredky/neustrelitz',
+         'https://www.uok-berlin.de/kontakty'],
+        'phones': ['+380 95 305 68 10'],
+        'emails': ['pfarrbuero@uok-berlin.de'],
+    },
+    {
+        'id': 'de-uoc-parchim-mission',
+        'parent': 'ukraine-uoc',
+        'kind': 'parish',
+        'rank': 'Mission',
+        'country': 'DE',
+        'name': 'Ukrainian Orthodox Mission in Parchim',
+        'local': 'Громада у Пархімі',
+        'seat': 'Parchim',
+        'site': 'https://www.uok-berlin.de/khramy/misionerski-oseredky/parchim',
+        'sources': ['https://www.uok-berlin.de/khramy/misionerski-oseredky/parchim',
+         'https://www.uok-berlin.de/bogosluzhinnya'],
+        'address': ['Ziegeleiweg 1c', '19370 Parchim'],
+        'address_source': 'https://www.uok-berlin.de/khramy/misionerski-oseredky/parchim',
+        'checked': '2026-12-16',
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.uok-berlin.de/khramy/misionerski-oseredky/parchim',
+         'https://www.uok-berlin.de/kontakty'],
+        'phones': ['+380 95 305 68 10'],
+        'emails': ['pfarrbuero@uok-berlin.de'],
+    },
+    {
+        'id': 'de-uoc-wolgast-mission',
+        'parent': 'ukraine-uoc',
+        'kind': 'parish',
+        'rank': 'Mission',
+        'country': 'DE',
+        'name': 'Ukrainian Orthodox Mission in Wolgast',
+        'local': 'Громада у Вольгасті',
+        'seat': 'Wolgast',
+        'site': 'https://www.uok-berlin.de/khramy/misionerski-oseredky/wolgast',
+        'sources': ['https://www.uok-berlin.de/khramy/misionerski-oseredky/wolgast',
+         'https://www.uok-berlin.de/bogosluzhinnya'],
+        'address': ['August-Dähn-Straße 10', '17438 Wolgast'],
+        'address_source': 'https://www.uok-berlin.de/khramy/misionerski-oseredky/wolgast',
+        'checked': '2026-12-16',
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.uok-berlin.de/khramy/misionerski-oseredky/wolgast',
+         'https://www.uok-berlin.de/kontakty'],
+        'phones': ['+380 95 305 68 10'],
+        'emails': ['pfarrbuero@uok-berlin.de'],
+    },
+])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_germany_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -10300,7 +10448,7 @@ def build():
               for parent, payload in payloads.items()}
     if actual != EXPECTED:
         raise ValueError("Germany parent counts changed: %r" % actual)
-    if len(ENGLISH_NAMES) != 651:
+    if len(ENGLISH_NAMES) != 658:
         raise ValueError("Germany English name coverage changed")
     return payloads
 
@@ -10370,7 +10518,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2))
         return 0
-    print("Germany branches: 651 rows")
+    print("Germany branches: 658 rows")
     for parent, count in sorted(EXPECTED.items()):
         print("%s: %d" % (parent, count))
     print("spine proposal: ep-ukrainian-western-europe under constantinople")

@@ -601,10 +601,44 @@ EXPECTED = {
     "ro-western-europe": 113,
     "ru-archdiocese-western-europe": 47,
     "ru-great-britain-and-western-europe-rocor": 13,
-    "ru-korsun": 37,
+    "ru-korsun": 38,
     "sr-western-europe": 29,
     "ukraine-uoc": 2,
 }
+
+
+ROWS['ru-korsun'].extend([
+    {
+        'id': 'fr-korsun-epinay-sous-senart-nativity-church',
+        'parent': 'ru-korsun',
+        'kind': 'parish',
+        'rank': 'Church',
+        'name': 'Nativity of the Mother of God Church at the Russian Orthodox Seminary',
+        'local': 'Église en bois Notre-Dame de la Nativité',
+        'seat': 'Épinay-sous-Sénart, France',
+        'locality': 'Épinay-sous-Sénart',
+        'country': 'FR',
+        'address': ['4 rue Sainte-Geneviève', '91860 Épinay-sous-Sénart'],
+        'address_source': 'https://www.seminaire-orthodoxe.fr/visiter',
+        'site': 'https://www.seminaire-orthodoxe.fr/visiter',
+        'phones': ['+33 9 66 84 04 87'],
+        'emails': ['secretariat@seminaria.fr'],
+        'checked': '2026-12-16',
+        'sources': ['https://www.seminaire-orthodoxe.fr/visiter',
+         'https://www.seminaire-orthodoxe.fr/contact',
+         'https://www.seminaire-orthodoxe.fr/horaires-offices'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.seminaire-orthodoxe.fr/contact'],
+    },
+])
+
+CONTACT_REVIEW = json.loads(Path(__file__).with_name(
+    "directory_france_contacts.json").read_text(encoding="utf-8"))
+_contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
+if CONTACT_REVIEW.keys() - _contact_rows.keys():
+    raise ValueError("France contact review references unknown locations")
+for _id, _update in CONTACT_REVIEW.items():
+    _contact_rows[_id].update(_update)
 
 
 ENGLISH_NAMES = {

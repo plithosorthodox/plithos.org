@@ -880,6 +880,20 @@
         "The municipality confirms the Mainz association mailbox. The current regular worship venue remains under verification.",
         "The present regular worship venue in Düsseldorf remains under verification."
       ]
+    },
+    "de-uoc-berlin-hamburg": {
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.uok-berlin.de/",
+        "https://www.uok-berlin.de/bogosluzhinnya",
+        "https://www.uok-berlin.de/kontakty",
+        "https://pokrov-hamburg.de/kontakty/"
+      ],
+      "notes": [
+        "The common parish office publishes separate church and mission pages with visitor addresses and recurring worship. Wolgast has a usual monthly schedule and a December 2026 cancellation.",
+        "The regional office contacts are publicly supplied by the church. The distinct subordinate canonical arrangements of the regional communities remain under verification.",
+        "The Hamburg parish contact page lists its own Am Diebsteich church address and names other jurisdictions’ Hamburg churches as separate listings."
+      ]
     }
   }
 }

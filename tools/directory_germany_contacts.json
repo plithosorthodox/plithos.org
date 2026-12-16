@@ -6365,5 +6365,72 @@
     "emails": [
       "spc.nuernberg@gmx.de"
     ]
+  },
+  "de-uoc-all-saints-uoc-parish-in-berlin": {
+    "site": "https://www.uok-berlin.de/khramy/vsih-svyatih",
+    "sources": [
+      "https://www.uok-berlin.de/khramy/vsih-svyatih",
+      "https://www.uok-berlin.de/bogosluzhinnya",
+      "https://vzcz.church.ua/2022/08/29/pochala-diyati-gromada-upc-v-berlini/"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.uok-berlin.de/khramy/vsih-svyatih",
+      "https://www.uok-berlin.de/kontakty"
+    ],
+    "phones": [
+      "+380 66 124 38 86"
+    ],
+    "emails": [
+      "pfarrbuero@uok-berlin.de"
+    ]
+  },
+  "de-uoc-holy-archangel-michael-uoc-parish-in-berlin": {
+    "site": "https://www.uok-berlin.de/khramy/arhangela-mihaila",
+    "sources": [
+      "https://www.uok-berlin.de/khramy/arhangela-mihaila",
+      "https://www.uok-berlin.de/bogosluzhinnya",
+      "https://vzcz.church.ua/2024/01/08/v-berlini-pochala-diyati-druga-parafiya-upc/"
+    ],
+    "address": [
+      "Michaelkirchplatz 15",
+      "10179 Berlin"
+    ],
+    "address_source": "https://www.uok-berlin.de/khramy/arhangela-mihaila",
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.uok-berlin.de/khramy/arhangela-mihaila",
+      "https://www.uok-berlin.de/kontakty"
+    ],
+    "phones": [
+      "+380 95 305 68 10"
+    ],
+    "emails": [
+      "pfarrbuero@uok-berlin.de"
+    ]
+  },
+  "de-uoc-protection-of-the-mother-of-god-uoc-parish-in-hamburg": {
+    "site": "https://pokrov-hamburg.de/",
+    "sources": [
+      "https://pokrov-hamburg.de/kontakty/",
+      "https://news.church.ua/2023/03/24/keruyuchij-parafiyami-upc-zakordonom-vidviduje-ukrajinski-gromadi-v-nimechchini/"
+    ],
+    "address": [
+      "Am Diebsteich 4",
+      "22761 Hamburg"
+    ],
+    "address_source": "https://pokrov-hamburg.de/kontakty/",
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://pokrov-hamburg.de/kontakty/"
+    ],
+    "phones": [
+      "+49 1520 6076944"
+    ],
+    "emails": [
+      "priester.ioann@gmail.com"
+    ]
   }
 }

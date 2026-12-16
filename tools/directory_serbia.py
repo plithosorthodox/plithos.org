@@ -1261,6 +1261,64 @@ def build_rows():
 
 
 ROWS = build_rows()
+ROWS["sr-srem"].extend([
+    {
+        'id': 'hr-sr-srem-ilok-michael',
+        'parent': 'rs-sr-srem-deanery-arhijerejsko-namesnistvo-sidsko',
+        'country': 'HR',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'name': 'Saint Michael the Archangel Serbian Orthodox Parish in Ilok',
+        'local': 'Илочка парохија при храму Светог архангела Михаила',
+        'seat': 'Ilok',
+        'address': ['Trg Nikole Iločkog 4', '32236 Ilok, Croatia'],
+        'phones': ['+385 98 270 334', '+381 65 672 54 56'],
+        'contact_sources': ['https://eparhijasremska.rs/намесништва/'],
+        'contact_checked': '2026-12-16',
+        'sources': ['https://eparhijasremska.rs/потражите-храм/',
+         'https://eparhijasremska.rs/намесништва/',
+         'https://orthodox-ilok.blogspot.com/'],
+        'checked': '2026-12-16',
+        'site': 'https://orthodox-ilok.blogspot.com/',
+    },
+    {
+        'id': 'hr-sr-srem-tovarnik-george',
+        'parent': 'rs-sr-srem-deanery-arhijerejsko-namesnistvo-sidsko',
+        'country': 'HR',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'name': 'Saint George Serbian Orthodox Parish in Tovarnik',
+        'local': 'Товарничка парохија при храму Светог великомученика Георгија',
+        'seat': 'Tovarnik',
+        'address': ['Bana Jelačića 8', '32249 Tovarnik, Croatia'],
+        'phones': ['+381 22 710 665', '+381 60 0710 665'],
+        'contact_sources': ['https://eparhijasremska.rs/намесништва/'],
+        'contact_checked': '2026-12-16',
+        'sources': ['https://eparhijasremska.rs/потражите-храм/',
+         'https://eparhijasremska.rs/намесништва/',
+         'https://opcina-tovarnik.hr/wp-content/uploads/2025/01/Procjena-rizika-od-velikih-nesreca-Tovarnik-2024.pdf#page=19'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'hr-sr-srem-banovci-paraskeva',
+        'parent': 'rs-sr-srem-deanery-arhijerejsko-namesnistvo-sidsko',
+        'country': 'HR',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'name': 'Saint Paraskeva Serbian Orthodox Parish in Banovci',
+        'local': 'Шидскобановачка парохија при храму Преподобне мати Параскеве',
+        'seat': 'Banovci',
+        'address': ['Maršala Tita 1', '32247 Banovci, Croatia'],
+        'phones': ['+381 22 710 665', '+381 60 0710 665'],
+        'contact_sources': ['https://eparhijasremska.rs/намесништва/'],
+        'contact_checked': '2026-12-16',
+        'sources': ['https://eparhijasremska.rs/потражите-храм/',
+         'https://eparhijasremska.rs/намесништва/',
+         'https://nijemci.hr/banovci/'],
+        'checked': '2026-12-16',
+    },
+])
+
 ENGLISH_NAMES = {
     item["id"]: item["name"]
     for source_rows in list(ROWS.values()) + [DIRECT_RUSSIA_ROWS]
@@ -1279,7 +1337,7 @@ EXPECTED = {
     "sr-milesevo": 87,
     "sr-nis": 604,
     "sr-raska-prizren": 67,
-    "sr-srem": 177,
+    "sr-srem": 180,
     "sr-sumadija": 25,
     "sr-timok": 63,
     "sr-valjevo": 8,
@@ -1357,7 +1415,8 @@ def validate_rows(source_rows, branch_parent, all_seen):
             )
         if item.get("kind") not in {"diocese", "parish", "monastery"}:
             raise ValueError("%s has unsupported kind" % row_id)
-        if item.get("country") != "RS":
+        valid_countries = {"RS", "HR"} if branch_parent == "sr-srem" else {"RS"}
+        if item.get("country") not in valid_countries:
             raise ValueError("%s has invalid country" % row_id)
         if not item.get("local") or not item.get("name"):
             raise ValueError("%s has no usable local or English name" % row_id)
@@ -1396,6 +1455,8 @@ def build_all():
         payload = {"v": 1, "parent": parent, "rows": rows}
         if len(countries) == 1:
             payload["country"] = next(iter(countries))
+        else:
+            payload["countries"] = sorted(countries)
         payloads[parent] = payload
     direct, _ = validate_rows(DIRECT_RUSSIA_ROWS, "russia", all_seen)
     counts = {

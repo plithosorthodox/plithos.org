@@ -1,0 +1,567 @@
+{
+  "fr-korsun-bordeaux-eglise-saint-seraphim": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/eglise-saint-seraphime-bordeaux?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/eglise-saint-seraphime-bordeaux?locale=fr"
+    ],
+    "phones": [
+      "+33 6 42 46 71 70"
+    ]
+  },
+  "fr-korsun-cannes-communaute-diocesaine-saint-michel-archange-a-cannes": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-cannes?locale=fr",
+      "https://saint-michel-cannes.fr/contacts.html"
+    ],
+    "address": [
+      "3 impasse des deux Églises",
+      "06400 Cannes"
+    ],
+    "address_source": "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-cannes?locale=fr",
+    "site": "https://saint-michel-cannes.fr/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-cannes?locale=fr",
+      "https://saint-michel-cannes.fr/contacts.html"
+    ],
+    "phones": [
+      "+33 6 84 65 71 85"
+    ],
+    "emails": [
+      "shgeorges@gmail.com"
+    ]
+  },
+  "fr-korsun-chevrier-communaute-saint-martin-de-tours-a-chervier": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/communaute-saint-martin-de-tours-a-chervier-a2068html?locale=fr",
+      "https://saint-martin-orthodoxe.org/"
+    ],
+    "address": [
+      "Chapelle Saint-Martin-de-Tours",
+      "Chemin de Pré-Benoît",
+      "74520 Chevrier"
+    ],
+    "address_source": "https://saint-martin-orthodoxe.org/",
+    "site": "https://saint-martin-orthodoxe.org/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/communaute-saint-martin-de-tours-a-chervier-a2068html?locale=fr",
+      "https://saint-martin-orthodoxe.org/"
+    ],
+    "phones": [
+      "+33 6 75 80 04 78"
+    ],
+    "emails": [
+      "revsergeykim@gmail.com"
+    ]
+  },
+  "fr-korsun-clamart-chapelle-du-saint-esprit-clamart": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/chapelle-du-saint-esprit-clamart-a36html?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/chapelle-du-saint-esprit-clamart-a36html?locale=fr"
+    ],
+    "phones": [
+      "+33 9 51 15 00 12"
+    ]
+  },
+  "fr-korsun-clamart-paroisse-saints-constantin-et-helene-clamart": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/paroisse-saints-constantin-et-helene-clamart-a30html?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/paroisse-saints-constantin-et-helene-clamart-a30html?locale=fr"
+    ],
+    "phones": [
+      "+33 1 46 45 92 00"
+    ]
+  },
+  "fr-korsun-clermont-ferrand-paroisse-saint-jean-apotre": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/clermon-saint-jean?locale=fr",
+      "https://cathedrale-sainte-trinite.fr/ru/duhovenstvo/ieromonah-irinej-gribov/clermont/"
+    ],
+    "address": [
+      "Église Saint-Austremoine",
+      "63 rue Pablo Picasso",
+      "63000 Clermont-Ferrand"
+    ],
+    "address_source": "https://cathedrale-sainte-trinite.fr/ru/duhovenstvo/ieromonah-irinej-gribov/clermont/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/clermon-saint-jean?locale=fr",
+      "https://cathedrale-sainte-trinite.fr/ru/duhovenstvo/ieromonah-irinej-gribov/clermont/"
+    ],
+    "phones": [
+      "+33 7 85 69 64 23"
+    ]
+  },
+  "fr-korsun-contrexeville-communaute-saint-prince-vladimir-et-sainte-marie-mad": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/communaute-saint-prince-vladimir-et-sainte-marie-madeleine-a-contrexeville-a2207html?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/communaute-saint-prince-vladimir-et-sainte-marie-madeleine-a-contrexeville-a2207html?locale=fr"
+    ],
+    "phones": [
+      "+33 6 69 13 12 41"
+    ]
+  },
+  "fr-korsun-corse-communaute-diocesaine-en-corse": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-corse?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-corse?locale=fr"
+    ],
+    "phones": [
+      "+33 6 69 13 12 41"
+    ],
+    "emails": [
+      "sidenko.anton@orange.fr"
+    ]
+  },
+  "fr-korsun-epinay-sous-senart-chapelle-saints-martin-et-genevieve-a-epinay-sous-se": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/chapelle-seminaire?locale=fr",
+      "https://www.seminaire-orthodoxe.fr/visiter",
+      "https://www.seminaire-orthodoxe.fr/contact"
+    ],
+    "address": [
+      "4 rue Sainte-Geneviève",
+      "91860 Épinay-sous-Sénart"
+    ],
+    "address_source": "https://www.seminaire-orthodoxe.fr/visiter",
+    "site": "https://www.seminaire-orthodoxe.fr/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/chapelle-seminaire?locale=fr",
+      "https://www.seminaire-orthodoxe.fr/visiter",
+      "https://www.seminaire-orthodoxe.fr/horaires-offices"
+    ],
+    "phones": [
+      "+33 9 66 84 04 87"
+    ],
+    "emails": [
+      "secretariat@seminaria.fr"
+    ]
+  },
+  "fr-korsun-grassac-monastere-feminin-notre-dame-de-chersonese-a-grassac": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/monastere-feminin-notre-dame-de-chersonese-a-grassac-a45html?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/monastere-feminin-notre-dame-de-chersonese-a-grassac-a45html?locale=fr"
+    ],
+    "phones": [
+      "+33 7 59 77 06 56"
+    ]
+  },
+  "fr-korsun-hauteville-sur-mer-chapelle-notre-dame-d-iveron-a-hauteville-sur-mer": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/colonie-de-vacances?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/colonie-de-vacances?locale=fr"
+    ],
+    "phones": [
+      "+33 6 60 45 25 14"
+    ],
+    "emails": [
+      "a.acor@orange.fr"
+    ]
+  },
+  "fr-korsun-le-mesnil-saint-denis-ermitage-skit-du-saint-esprit-au-mesnil-saint-denis": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/ermitage-skit-du-saint-esprit-au-mesnil-saint-denis-a27html?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/ermitage-skit-du-saint-esprit-au-mesnil-saint-denis-a27html?locale=fr"
+    ],
+    "phones": [
+      "+33 1 34 61 49 79"
+    ]
+  },
+  "fr-korsun-limoges-paroisse-notre-dame-du-prompt-secours-a-limoges": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/paroisse-a-limoges-a1296html?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/paroisse-a-limoges-a1296html?locale=fr"
+    ],
+    "phones": [
+      "+33 6 06 99 92 61"
+    ]
+  },
+  "fr-korsun-lyon-paroisse-de-la-protection-de-la-mere-de-dieu-lyon": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/paroisse-de-la-protection-de-la-mere-de-dieu-lyon-a32html?locale=fr"
+    ],
+    "address": [
+      "Chapelle Saint-Joseph des Brotteaux",
+      "146 rue Sully",
+      "69006 Lyon"
+    ],
+    "address_source": "https://cerkov-ru.com/api/v1/parishes/by-slug/paroisse-de-la-protection-de-la-mere-de-dieu-lyon-a32html?locale=fr",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/paroisse-de-la-protection-de-la-mere-de-dieu-lyon-a32html?locale=fr"
+    ],
+    "phones": [
+      "+33 6 59 24 38 30"
+    ]
+  },
+  "fr-korsun-marcenat-monastere-feminin-notre-dame-du-signe-a-marcenat": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/monastere-feminin-notre-dame-du-signe-a-marcenat-a46html?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/monastere-feminin-notre-dame-du-signe-a-marcenat-a46html?locale=fr"
+    ],
+    "phones": [
+      "+33 4 71 78 80 01"
+    ]
+  },
+  "fr-korsun-marseille-paroisse-notre-dame-de-kazan-marseille": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-marseille?locale=fr",
+      "https://www.mospatmarseille.fr/"
+    ],
+    "site": "https://www.mospatmarseille.fr/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-marseille?locale=fr",
+      "https://www.mospatmarseille.fr/"
+    ],
+    "phones": [
+      "+33 6 03 28 16 25",
+      "+33 6 43 73 81 90",
+      "+33 6 51 77 14 78"
+    ],
+    "emails": [
+      "p.jautier@sfr.fr"
+    ]
+  },
+  "fr-korsun-montgeron-eglise-saint-seraphin-de-sarov-a-montgeron": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/eglise-saint-seraphin-motgeron?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/eglise-saint-seraphin-motgeron?locale=fr"
+    ],
+    "phones": [
+      "+33 6 79 87 96 13"
+    ]
+  },
+  "fr-korsun-montpellier-communaute-diocesaine-a-montpelier": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/communaute-diocesaine-a-montpelier?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/communaute-diocesaine-a-montpelier?locale=fr"
+    ],
+    "phones": [
+      "+33 6 07 97 61 66"
+    ]
+  },
+  "fr-korsun-nice-cathedrale-saint-nicolas-nice": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/cathedrale-saint-nicolas-nice-a1196html?locale=fr",
+      "https://www.sobor.fr/index.php?content=contacts&lang=ru"
+    ],
+    "site": "https://www.sobor.fr/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/cathedrale-saint-nicolas-nice-a1196html?locale=fr",
+      "https://www.sobor.fr/index.php?content=contacts&lang=ru"
+    ],
+    "phones": [
+      "+33 9 81 09 53 45",
+      "+33 7 60 19 75 73"
+    ],
+    "emails": [
+      "nizza@sobor.fr"
+    ]
+  },
+  "fr-korsun-paris-eglise-cathedrale-de-trois-saints-hierarques-a-paris": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/trois-saints-hierarques?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/trois-saints-hierarques?locale=fr"
+    ],
+    "phones": [
+      "+33 6 07 96 60 70"
+    ]
+  },
+  "fr-korsun-paris-la-cathedrale-de-la-sainte-trinite-a-paris": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/la-cathedrale-de-la-sainte-trinite-a-paris-a1547html?locale=fr",
+      "https://cathedrale-sainte-trinite.fr/fr/contact/"
+    ],
+    "address": [
+      "1 quai Jacques Chirac",
+      "75007 Paris"
+    ],
+    "address_source": "https://cathedrale-sainte-trinite.fr/fr/contact/",
+    "site": "https://cathedrale-sainte-trinite.fr/fr/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/la-cathedrale-de-la-sainte-trinite-a-paris-a1547html?locale=fr",
+      "https://cathedrale-sainte-trinite.fr/fr/contact/"
+    ],
+    "phones": [
+      "+33 7 67 09 81 01"
+    ],
+    "emails": [
+      "cathedrale.russe@gmail.com"
+    ]
+  },
+  "fr-korsun-paris-paroisse-notre-dame-joie-des-affliges-et-sainte-gene": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/paroisse-notre-dame-joie-des-affliges-et-sainte-genevieve-paris-a22html?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/paroisse-notre-dame-joie-des-affliges-et-sainte-genevieve-paris-a22html?locale=fr"
+    ],
+    "phones": [
+      "+33 1 30 39 20 57"
+    ]
+  },
+  "fr-korsun-perpignan-paroisse-saint-jean-a-perpignan": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/perpignan?locale=fr",
+      "https://www.infogreffe.fr/entreprise/5490fc07-8edf-47bf-abc2-daae187e2cf3",
+      "https://www.perpignan.catholique.fr/messe-de-lascension-le-29-mai-a-la-chapelle-du-saint-esprit/"
+    ],
+    "address": [
+      "Chapelle du Saint-Esprit",
+      "11 rue Claude Monet",
+      "66000 Perpignan"
+    ],
+    "address_source": "https://www.infogreffe.fr/entreprise/5490fc07-8edf-47bf-abc2-daae187e2cf3",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/perpignan?locale=fr",
+      "https://www.infogreffe.fr/entreprise/5490fc07-8edf-47bf-abc2-daae187e2cf3",
+      "https://www.perpignan.catholique.fr/messe-de-lascension-le-29-mai-a-la-chapelle-du-saint-esprit/"
+    ],
+    "phones": [
+      "+33 6 07 97 61 66"
+    ]
+  },
+  "fr-korsun-puyloubard-chapelle-du-sauveur-puyloubard": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/chapelle-du-sauveur-puyloubard-a41html?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/chapelle-du-sauveur-puyloubard-a41html?locale=fr"
+    ],
+    "phones": [
+      "+33 5 53 60 97 98"
+    ]
+  },
+  "fr-korsun-saint-louis-paroisse-saint-nicolas-a-saint-louis": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/paroisse-saint-louis?locale=fr",
+      "https://www.zerkov-st-nikolaja.com/kontakt",
+      "https://5a319c6b-cf83-40ce-9e5e-841dcbace96c.filesusr.com/ugd/c2fda7_a48ce1a78ff04a7d93f0e404c47b2ce1.pdf?index=true#page=1"
+    ],
+    "address": [
+      "3 rue des Jardins",
+      "68300 Saint-Louis"
+    ],
+    "address_source": "https://www.zerkov-st-nikolaja.com/kontakt",
+    "site": "https://www.zerkov-st-nikolaja.com/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/paroisse-saint-louis?locale=fr",
+      "https://www.zerkov-st-nikolaja.com/kontakt",
+      "https://5a319c6b-cf83-40ce-9e5e-841dcbace96c.filesusr.com/ugd/c2fda7_a48ce1a78ff04a7d93f0e404c47b2ce1.pdf?index=true#page=1"
+    ],
+    "phones": [
+      "+33 3 89 08 53 06",
+      "+33 3 89 81 24 00"
+    ],
+    "emails": [
+      "zerkovstnikolaus@gmail.com"
+    ]
+  },
+  "fr-korsun-saint-nicolas-de-port-communaute-diocesaine-saint-nicolas-a-saint-nicolas": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/communaute-diocesaine-saint-nicolas-a-saint-nicolas-de-port?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/communaute-diocesaine-saint-nicolas-a-saint-nicolas-de-port?locale=fr"
+    ],
+    "phones": [
+      "+33 6 50 64 01 26"
+    ]
+  },
+  "fr-korsun-sainte-genevieve-des-bois-chapelle-de-la-maison-russe-sainte-genevieve-des-boi": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/chapelle-de-la-maison-russe-sainte-genevieve-des-bois-a31html?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/chapelle-de-la-maison-russe-sainte-genevieve-des-bois-a31html?locale=fr"
+    ],
+    "phones": [
+      "+33 1 69 46 85 00"
+    ]
+  },
+  "fr-korsun-strasbourg-eglise-stauropegiaque-de-tous-les-saints-a-strasbour": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/eglise-strasbourg?locale=fr",
+      "https://www.ruhram.eu/fr/Contacts/",
+      "https://eparchia.patriarchia.ru/article/122989"
+    ],
+    "address": [
+      "106 rue du Général Conrad",
+      "67000 Strasbourg"
+    ],
+    "address_source": "https://www.ruhram.eu/fr/Contacts/",
+    "site": "https://www.ruhram.eu/fr/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/eglise-strasbourg?locale=fr",
+      "https://www.ruhram.eu/fr/Contacts/",
+      "https://eparchia.patriarchia.ru/article/122989"
+    ],
+    "emails": [
+      "ruhramprojects@gmail.com"
+    ]
+  },
+  "fr-korsun-strasbourg-paroisse-saint-gregoire-palamas-et-sainte-attale-str": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/paroisse-saint-gregoire-palamas-et-sainte-attale-strasbourg-a34html?locale=fr",
+      "https://stgregoirestattale.wordpress.com/contact/",
+      "https://www.egliserusse.eu/Lieux-de-culte_r2.html"
+    ],
+    "site": "https://stgregoirestattale.wordpress.com/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/paroisse-saint-gregoire-palamas-et-sainte-attale-strasbourg-a34html?locale=fr",
+      "https://stgregoirestattale.wordpress.com/contact/",
+      "https://www.egliserusse.eu/Lieux-de-culte_r2.html"
+    ],
+    "phones": [
+      "+33 3 88 64 08 16",
+      "+33 6 77 66 62 25"
+    ],
+    "emails": [
+      "daniel.escleine@wanadoo.fr"
+    ]
+  },
+  "fr-korsun-ugine-paroisse-saint-nicolas-a-ugine": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/paroisse-saint-nicolas-a-ugine?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/paroisse-saint-nicolas-a-ugine?locale=fr"
+    ],
+    "phones": [
+      "+33 4 50 91 12 71"
+    ]
+  },
+  "fr-korsun-valence-communaute-diocesaine-a-valence": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/communaute-diocesaine-a-valence?locale=fr"
+    ],
+    "address": [
+      "Église Saint-Pierre",
+      "Place de la Liberté",
+      "26500 Bourg-lès-Valence"
+    ],
+    "address_source": "https://cerkov-ru.com/api/v1/parishes/by-slug/communaute-diocesaine-a-valence?locale=fr",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/communaute-diocesaine-a-valence?locale=fr"
+    ],
+    "phones": [
+      "+33 6 48 12 07 68"
+    ]
+  },
+  "fr-korsun-vanves-paroisse-sainte-trinite-vanves": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/paroisse-sainte-trinite-vanves-a24html?locale=fr"
+    ],
+    "address": [
+      "16 rue Michel-Ange",
+      "92170 Vanves"
+    ],
+    "address_source": "https://cerkov-ru.com/api/v1/parishes/by-slug/paroisse-sainte-trinite-vanves-a24html?locale=fr",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/paroisse-sainte-trinite-vanves-a24html?locale=fr"
+    ],
+    "phones": [
+      "+33 7 58 50 17 50"
+    ]
+  },
+  "fr-korsun-vezelay-paroisse-saint-etienne-et-saint-germain-vezelay": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/paroisse-saint-etienne-et-saint-germain-vezelay-a33html?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/paroisse-saint-etienne-et-saint-germain-vezelay-a33html?locale=fr"
+    ],
+    "phones": [
+      "+33 3 86 32 31 74"
+    ]
+  }
+}

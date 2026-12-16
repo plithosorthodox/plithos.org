@@ -325,5 +325,20 @@
         "https://spc.rs/sr/82.eparhije-srpske-pravoslavne-crkve.html"
       ]
     }
-  ]
+  ],
+  "current_parish_review": {
+    "srem_across_the_croatian_border": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "scope": "Croatian parishes of the Serbian Orthodox Eparchy of Srem and the Saint Anne monastery resolution",
+      "new_rows": 4,
+      "contact_rows": 3,
+      "notes": {
+        "routing": "The Croatian Srem sites must enter the HR shard while keeping their cross-border parent in the RS data. The eparchy's church finder places all three under the Šid archdeanery. Ilok's parish appears in more than one arrangement of the separate deanery and parish text, but the current church finder, the parish's own report of the Šid archdeacon presiding and the eparchy's English vicarage list support Šid. The vicarage directory is used additionally for contact details, not a second Ilok row.",
+        "registry": "Croatian Srem register entries confirm Ilok and Tovarnik. The third recognized parish in Banovci is confirmed directly on the diocesan church finder and deanery listing. The legal register is not comprehensive for liturgical venues.",
+        "contacts": "Tovarnik and Banovci share the same assigned priest's Serbian contact numbers as printed by the eparchy in national format. Ilok's Croatia mobile is printed with +385; the additional mobile uses the Serbian domestic prefix. The named role is current on the diocesan roster. No personal details beyond published parish contact fields are included.",
+        "anne": "An official Orthodox jurisdiction describes Bishop Jovan's Divine Liturgy and abbess at Saint Anne. The Serbian Patriarchate's August 2020 liturgy report was republished by Orthodox Times. Registry record 41.59 is active in today's government file and independently verifies continued institutional existence. The region's tourism authority confirms the visitor location near Donja Vrijeska. A current regular public worship schedule was not found."
+      }
+    }
+  }
 }

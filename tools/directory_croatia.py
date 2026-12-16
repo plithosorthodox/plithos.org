@@ -1882,6 +1882,24 @@ ROWS['sr-osijek-baranja'].extend([
     },
 ])
 
+ROWS['sr-slavonia'].extend([
+    {
+        'id': 'hr-sr-sl-sveta-ana-monastery',
+        'parent': 'sr-slavonia',
+        'country': 'HR',
+        'kind': 'monastery',
+        'rank': 'Monastery',
+        'name': 'Saint Anne Serbian Orthodox Monastery in Donja Vrijeska',
+        'local': 'Манастир Свете Ане у Доњој Вријески',
+        'seat': 'Donja Vrijeska',
+        'address': ['Donja Vrijeska, Croatia'],
+        'sources': ['https://mitropolija.com/2019/11/17/sveta-arhijerejska-liturgija-u-manastiru-svete-ane-u-donjoj-vrijeski-kod-daruvara/',
+         'https://data.gov.hr/ckan/dataset/evidencija-vjerskih-zajednica-u-republici-hrvatskoj',
+         'https://visitbjelovarbilogoracounty.com/tourist-offer/monastery-of-st-anne-the-oldest-gothic-building-in-memory-of-st-anne'],
+        'checked': '2026-12-16',
+    },
+])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_croatia_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -1900,7 +1918,7 @@ ENGLISH_NAMES = {
 
 EXPECTED = {
     'sr-zahumlje-herzegovina': 4,
-    'sr-slavonia': 22,
+    'sr-slavonia': 23,
     "bg-western-central-europe": 1,
     "mk-europe": 4,
     "romania": 1,

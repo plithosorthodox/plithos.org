@@ -418,5 +418,45 @@
       "result": "No France body appears in the official parish structure.",
       "source": "https://et.orthodox.ee/parishes/"
     }
-  ]
+  ],
+  "current_parish_review": {
+    "fr-korsun-contacts-a": {
+      "v": 1,
+      "country": "FR",
+      "checked": "2026-12-16",
+      "parent": "ru-korsun",
+      "registered_map_pins": 39,
+      "matched_france_ids": 37,
+      "ready_updates": 33,
+      "ready_additions": 1,
+      "sources": [
+        "https://cerkov-ru.com/fr/parishes#nearby",
+        "https://patriarchia.ru/article/124353",
+        "https://www.egliserusse.eu/Lieux-de-culte_r2.html"
+      ],
+      "notes": [
+        "Two FRA map results are in Switzerland and match separate Swiss rows: Melide and Lausanne. They are excluded from this packet.",
+        "The 37 valid French pins match 37 existing IDs, but two of those pins repeat the same Épinay chapel. Both official diocesan entries and the seminary identify a single Saint Martin and Saint Geneviève chapel. The existing IDs fr-korsun-epinay-sous-senart-chapelle-saints-martin-et-genevieve-a-epinay-sous-se and fr-korsun-epinay-sous-senart-chapelle-saint-martin-sainte-genevieve-du-seminaire describe the same chapel at 4 rue Sainte-Geneviève. Update the first existing row and reconcile the duplicate deliberately. The wooden Nativity church is a distinct dedicated building open to visitors on the same site. The consolidated seminary schedule does not specify which building hosts individual offices.",
+        "Official All Saints site uses its current Strasbourg street address and the patriarchate labels this a stavropegial parish. Review possible parent correction through the canonical rank rules. No parent change is encoded here.",
+        "The Saint Helena Paris API number begins 0036 with irregular length and was excluded. Investigating role contact alternatives.",
+        "Marseille, Cannes, Saint-Louis, Chevrier, Saint Gregory Strasbourg, Nice, Holy Trinity Paris, All Saints Strasbourg, and Épinay have responding first-party sites. Older advertised domains for Vanves, Three Holy Hierarchs Paris, Montgeron, Lyon, Bordeaux, and the Paris Our Lady Joy of the Afflicted parish were not added until direct reachability and current identity can be confirmed.",
+        "Cannes uses active Korsun parish and crypt entrance information. Clamart Saint Constantine, Clamart Holy Spirit, and the Sainte-Geneviève-des-Bois care home chapel are separate published diocesan sites. Holy Spirit Chapel Perpignan is the shared physical church used by the Saint John parish.",
+        "The official Strasbourg Saints Gregory and Attala parish page resolves the malformed phone in the Exarchate map and supplies a second phone and parish email."
+      ],
+      "source_conflicts": [
+        {
+          "id": "fr-korsun-ugine-paroisse-saint-nicolas-a-ugine",
+          "note": "Official current listing gives the Combloux address. Historic Ugine church at 28 rue de l'Église remains visible publicly but a current recurring service schedule there still needs corroboration."
+        },
+        {
+          "id": "fr-korsun-saint-louis-paroisse-saint-nicolas-a-saint-louis",
+          "note": "The rector's address in Hirtzfelden is correspondence only. Parish contact page confirms 3 rue des Jardins, Saint-Louis."
+        },
+        {
+          "id": "fr-korsun-epinay-sous-senart-chapelle-saint-martin-sainte-genevieve-du-seminaire",
+          "note": "Duplicate chapel record; do not infer independent chapel dedication or public site based on separate map slug."
+        }
+      ]
+    }
+  }
 }

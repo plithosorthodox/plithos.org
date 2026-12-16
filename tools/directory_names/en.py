@@ -4507,3 +4507,60 @@ SEATS.update({place: place for place in (
     "Čelebići",
     "Đedići",
 )})
+
+# Verified Croatian Srem locality spellings.
+SEATS.update({place: place for place in (
+    "Banovci",
+    "Ilok",
+    "Tovarnik",
+)})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Blažuj",
+    "Brandenburg an der Havel",
+    "Cottbus",
+    "Donja Vrijeska",
+    "Hadžići",
+    "Ilijaš",
+    "Kijevo",
+    "Miljevići",
+    "Mokro",
+    "Neubrandenburg",
+    "Neustrelitz",
+    "Nišići",
+    "Pale",
+    "Parchim",
+    "Pazarić",
+    "Reljevo",
+    "Sokolac",
+    "Tilava",
+    "Veljine",
+    "Vojkovići",
+    "Vranješ",
+    "Wolgast",
+    "Épinay-sous-Sénart, France",
+)})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Bare-Kalauzovići",
+    "Bjelosavljevići",
+    "Breza",
+    "Han Stjenice",
+    "Jasik",
+    "Kiseljak",
+    "Knežina",
+    "Luke",
+    "Podgrab",
+    "Podlugovi",
+    "Prača",
+    "Sokolovići",
+    "Vareš",
+    "Vidrići",
+    "Visoko",
+    "Vučija Luka",
+    "Zimča",
+    "Ćavarine",
+    "Žljebovi",
+)})

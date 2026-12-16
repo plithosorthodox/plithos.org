@@ -860,6 +860,421 @@
           ]
         }
       ]
+    },
+    "ba-dabar-sarajevo-pale-first": {
+      "checked": "2026-12-16",
+      "scope": "Sarajevo and Sokolac-Pale in the Serbian Orthodox Metropolitanate of Dabar and Bosnia",
+      "method": "Start from official metropolitanate places of worship. Prefer recent episcopal reports for old construction/status notes. Official governmental or tourism sources provide physical addresses only where connected to the building. Preserve current deanery structure ahead of the older temple roster.",
+      "added": [
+        {
+          "id": "ba-sr-db-sarajevo-deanery",
+          "parent": "sr-dabar-bosna",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/hramovi.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3378.html"
+          ]
+        },
+        {
+          "id": "ba-sr-db-sokolac-pale-deanery",
+          "parent": "sr-dabar-bosna",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3228.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3346.html"
+          ]
+        },
+        {
+          "id": "ba-sr-db-sarajevo-nativity-theotokos-cathedral",
+          "parent": "ba-sr-db-sarajevo-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/saborna.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3249.html",
+            "https://www.sabornacrkva-sarajevo.org/kontakt.html"
+          ]
+        },
+        {
+          "id": "ba-sr-db-sarajevo-old-archangels-church",
+          "parent": "ba-sr-db-sarajevo-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/saparohija.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3375.html",
+            "https://www.sarajevonavigator.ba/en/places/the-old-orthodox-church-77"
+          ]
+        },
+        {
+          "id": "ba-sr-db-pofalici-transfiguration",
+          "parent": "ba-sr-db-sarajevo-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/novosarajevo.html",
+            "https://fmpu.gov.ba/wp-content/uploads/2022/03/LISTE-ZGRADA-I-DRUGIH-OBJEKATA-glavna_03_2020.pdf#page=42",
+            "https://preobrazenskacrkva-sarajevo.com/"
+          ]
+        },
+        {
+          "id": "ba-sr-db-miljevici-saint-george",
+          "parent": "ba-sr-db-sarajevo-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/istsarajevo.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3374.html",
+            "https://opstinains.net/lat/vjerski-objekti/"
+          ]
+        },
+        {
+          "id": "ba-sr-db-veljine-basil-of-ostrog",
+          "parent": "ba-sr-db-sarajevo-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/kotorac.html",
+            "https://www.mitropolijadabrobosanska.org/vijest1231.html",
+            "https://mvteo.gov.ba/attachments/bs_Home/O_ministarstvu/Financijski_izvje%C5%A1taji/22072026_Godisnji_finansijski_izvjestaj_za_2025_godinu.pdf#page=71"
+          ]
+        },
+        {
+          "id": "ba-sr-db-vranjes-saint-varnava",
+          "parent": "ba-sr-db-sarajevo-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3378.html",
+            "https://opstinains.net/lat/vjerski-objekti/",
+            "https://katera.news/lat/hram-svetog-varnave-hvostanskog-na-vranjesu-proslavio-hramovnu-slavu-foto"
+          ]
+        },
+        {
+          "id": "ba-sr-db-vojkovici-saint-peter-of-dabar-bosna",
+          "parent": "ba-sr-db-sarajevo-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vojkovici.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3338.html"
+          ]
+        },
+        {
+          "id": "ba-sr-db-kijevo-prophet-elijah",
+          "parent": "ba-sr-db-sarajevo-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vojkovici.html",
+            "https://www.glassrpske.com/lat/novosti/drustvo/crkva-svetog-proroka-ilije-u-kijevu-otvorena-svake-prve-nedjelje-u-mjesecu-sa-brda-poziva-vjernike/660042"
+          ]
+        },
+        {
+          "id": "ba-sr-db-blazuj-saint-sava",
+          "parent": "ba-sr-db-sarajevo-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/blazuj.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3255.html",
+            "https://fmpu.gov.ba/wp-content/uploads/2022/03/LISTE-ZGRADA-I-DRUGIH-OBJEKATA-glavna_03_2020.pdf#page=42"
+          ]
+        },
+        {
+          "id": "ba-sr-db-pazaric-peter-and-paul",
+          "parent": "ba-sr-db-sarajevo-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/pazaric.html",
+            "https://www.mitropolijadabrobosanska.org/casopisi/Dabar37.pdf#page=68",
+            "https://fmpu.gov.ba/wp-content/uploads/2022/03/LISTE-ZGRADA-I-DRUGIH-OBJEKATA-glavna_03_2020.pdf#page=42"
+          ]
+        },
+        {
+          "id": "ba-sr-db-hadzici-nativity-theotokos",
+          "parent": "ba-sr-db-sarajevo-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/pazaric.html",
+            "https://fmpu.gov.ba/wp-content/uploads/2022/03/LISTE-ZGRADA-I-DRUGIH-OBJEKATA-glavna_03_2020.pdf#page=42"
+          ]
+        },
+        {
+          "id": "ba-sr-db-reljevo-saint-nicholas",
+          "parent": "ba-sr-db-sarajevo-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/reljevo.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3357.html",
+            "https://fmpu.gov.ba/wp-content/uploads/2022/03/LISTE-ZGRADA-I-DRUGIH-OBJEKATA-glavna_03_2020.pdf#page=42"
+          ]
+        },
+        {
+          "id": "ba-sr-db-ilijas-prophet-elijah",
+          "parent": "ba-sr-db-sarajevo-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/ilijas.html",
+            "https://fmpu.gov.ba/wp-content/uploads/2022/03/LISTE-ZGRADA-I-DRUGIH-OBJEKATA-glavna_03_2020.pdf#page=42",
+            "https://radioilijas.ba/opcina-ilijas-podrzava-obnovu-hrama-svetog-proroka-ilije-asfaltiranje-parkinga-i-ulaza-u-dvoriste-crkve/"
+          ]
+        },
+        {
+          "id": "ba-sr-db-nisici-peter-and-paul",
+          "parent": "ba-sr-db-sarajevo-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/nisici.html",
+            "https://fmpu.gov.ba/wp-content/uploads/2022/03/LISTE-ZGRADA-I-DRUGIH-OBJEKATA-glavna_03_2020.pdf#page=42",
+            "https://radioilijas.ba/opcina-ilijas-podrzava-obnovu-hrama-svetog-proroka-ilije-asfaltiranje-parkinga-i-ulaza-u-dvoriste-crkve/"
+          ]
+        },
+        {
+          "id": "ba-sr-db-kosevo-holy-archangels-chapel",
+          "parent": "ba-sr-db-sarajevo-deanery",
+          "sources": [
+            "https://fmpu.gov.ba/wp-content/uploads/2022/03/LISTE-ZGRADA-I-DRUGIH-OBJEKATA-glavna_03_2020.pdf#page=42",
+            "https://vlada.ks.gov.ba/aktuelnosti/novosti/obnovljena-kapela-sveti-arhandeli-na-starom-pravoslavnom-groblju-na-kosevu",
+            "https://www.princip.news/vijesti/kapela-sarajevsko-vidovdanskih-heroja-na-kosevu-proslavila-miholjdan"
+          ]
+        },
+        {
+          "id": "ba-sr-db-monastery-tilava",
+          "parent": "sr-dabar-bosna",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3098.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3378.html",
+            "https://opstinains.net/lat/vjerski-objekti/"
+          ]
+        },
+        {
+          "id": "ba-sr-db-sokolac-prophet-elijah-cathedral",
+          "parent": "ba-sr-db-sokolac-pale-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/sokolac.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3228.html",
+            "https://www.opstinasokolac.net/dokumenti/brosure/znamenitostizavicaja.pdf#page=42"
+          ]
+        },
+        {
+          "id": "ba-sr-db-pale-archangel-gabriel-cathedral",
+          "parent": "ba-sr-db-sokolac-pale-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3346.html",
+            "https://www.mitropolijadabrobosanska.org/vijest1231.html",
+            "https://toopale.com/vjerski-objekti/"
+          ]
+        },
+        {
+          "id": "ba-sr-db-pale-dormition-theotokos-cathedral",
+          "parent": "ba-sr-db-sokolac-pale-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/pale.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3323.html",
+            "https://toopale.com/vjerski-objekti/"
+          ]
+        },
+        {
+          "id": "ba-sr-db-mokro-dormition-theotokos",
+          "parent": "ba-sr-db-sokolac-pale-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/mokro.html",
+            "https://www.mitropolijadabrobosanska.org/vijest1231.html",
+            "https://www.palelive.com/crkva-uspenja-presvete-bogorodice-u-mokrom/"
+          ]
+        }
+      ],
+      "holds": [
+        {
+          "place": "Christ the Savior Cathedral, Istočno Novo Sarajevo",
+          "reason": "Municipality report describes land blessed for a future cathedral. Check subsequent completion before publishing.",
+          "source": "https://opstinains.net/lat/vjerski-objekti/"
+        },
+        {
+          "place": "Saint Petka in military cemetery, Sokolac",
+          "reason": "Published diocese roster still marks under construction; search for recent worship service before release.",
+          "source": "https://www.mitropolijadabrobosanska.org/sokolac.html"
+        },
+        {
+          "place": "Tilava monastery contact",
+          "reason": "Recent official articles confirm superior, but give no direct email or phone. Municipal number is unrelated.",
+          "source": "https://www.mitropolijadabrobosanska.org/vijest3378.html"
+        }
+      ]
+    },
+    "ba-dabar-sarajevo-pale-second": {
+      "checked": "2026-12-16",
+      "scope": "Second Dabar-Bosna Sarajevo and Sokolac-Pale worship group",
+      "added": [
+        {
+          "id": "ba-sr-db-podlugovi-saint-tryphon",
+          "parent": "ba-sr-db-sarajevo-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3134.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3077.html"
+          ]
+        },
+        {
+          "id": "ba-sr-db-visoko-saint-procopius",
+          "parent": "ba-sr-db-sarajevo-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3307.html",
+            "https://fmpu.gov.ba/wp-content/uploads/2022/03/LISTE-ZGRADA-I-DRUGIH-OBJEKATA-glavna_03_2020.pdf#page=33",
+            "https://www.visoko.gov.ba/zastita-nacionalnog-blaga"
+          ]
+        },
+        {
+          "id": "ba-sr-db-breza-saint-procopius",
+          "parent": "ba-sr-db-sarajevo-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/hramovi.html",
+            "https://fmpu.gov.ba/wp-content/uploads/2022/03/LISTE-ZGRADA-I-DRUGIH-OBJEKATA-glavna_03_2020.pdf#page=33",
+            "https://breza.gov.ba/file/00-tekst-nacrt/1847#page=19"
+          ]
+        },
+        {
+          "id": "ba-sr-db-vares-protection-theotokos",
+          "parent": "ba-sr-db-sarajevo-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vares.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3143.html",
+            "https://fmpu.gov.ba/wp-content/uploads/2022/03/LISTE-ZGRADA-I-DRUGIH-OBJEKATA-glavna_03_2020.pdf#page=33"
+          ]
+        },
+        {
+          "id": "ba-sr-db-kiseljak-prophet-elijah",
+          "parent": "ba-sr-db-sarajevo-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/visoko.html",
+            "https://www.artinfo.ba/index.php/vijesti/88114-kiseljak-pravoslavni-vjernici-se-okupljaju-povodom-svetog-ilije",
+            "https://www.kiseljak.info/2024/01/ponocna-liturgija-u-pravoslavnoj-crkvi-sv-ilije-proroka-u-kiseljaku/"
+          ]
+        },
+        {
+          "id": "ba-sr-db-zimca-conception-saint-john-baptist",
+          "parent": "ba-sr-db-sarajevo-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/golobrdo.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3135.html",
+            "https://fmpu.gov.ba/wp-content/uploads/2022/03/LISTE-ZGRADA-I-DRUGIH-OBJEKATA-glavna_03_2020.pdf#page=33"
+          ]
+        },
+        {
+          "id": "ba-sr-db-vucija-luka-saint-panteleimon",
+          "parent": "ba-sr-db-sokolac-pale-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/mokro.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3316.html",
+            "https://katera.news/lat/raspored-bozicnih-bogosluzenja-u-hramovima-u-istocnom-sarajevu-i-sarajevu-4"
+          ]
+        },
+        {
+          "id": "ba-sr-db-luke-trebevic-prophet-elijah",
+          "parent": "ba-sr-db-sokolac-pale-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/pale.html",
+            "https://lat.rtrs.tv/vijesti/vijest.php?id=441254",
+            "https://katera.news/lat/crkva-svetog-ilije-jedina-crkva-brvnara-mitropolije-dabrobosanske"
+          ]
+        },
+        {
+          "id": "ba-sr-db-praca-peter-and-paul",
+          "parent": "ba-sr-db-sokolac-pale-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/praca.html",
+            "https://katera.news/lat/raspored-bozicnih-bogosluzenja-u-hramovima-u-istocnom-sarajevu-i-sarajevu-4"
+          ]
+        },
+        {
+          "id": "ba-sr-db-podgrab-ascension",
+          "parent": "ba-sr-db-sokolac-pale-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/praca.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3269.html",
+            "https://katera.news/lat/raspored-bozicnih-bogosluzenja-u-hramovima-u-istocnom-sarajevu-i-sarajevu-4"
+          ]
+        },
+        {
+          "id": "ba-sr-db-sokolovici-sokolac-saint-george",
+          "parent": "ba-sr-db-sokolac-pale-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/sokolac.html",
+            "https://www.opstinasokolac.net/religija/",
+            "https://www.princip.news/vijesti/sokolac-praznicne-sluzbe-i-nalaganje-badnjaka-u-tri-manastira-i-9-crkava"
+          ]
+        },
+        {
+          "id": "ba-sr-db-han-stjenice-all-saints",
+          "parent": "ba-sr-db-sokolac-pale-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/sokolac.html",
+            "https://www.princip.news/vijesti/mitropolit-hrizostom-drugog-dana-bozica-sluzi-na-sokocu",
+            "https://www.princip.news/vijesti/sokolac-praznicne-sluzbe-i-nalaganje-badnjaka-u-tri-manastira-i-9-crkava"
+          ]
+        },
+        {
+          "id": "ba-sr-db-sokolac-saint-paraskeva",
+          "parent": "ba-sr-db-sokolac-pale-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest877.html",
+            "https://www.mitropolijadabrobosanska.org/casopisi/Dabar49.pdf#page=75",
+            "https://www.princip.news/vijesti/sokolac-praznicne-sluzbe-i-nalaganje-badnjaka-u-tri-manastira-i-9-crkava"
+          ]
+        },
+        {
+          "id": "ba-sr-db-cavarine-first-ecumenical-council",
+          "parent": "ba-sr-db-sokolac-pale-deanery",
+          "sources": [
+            "https://www.opstinasokolac.net/religija/",
+            "https://infocentar.ba/wp-content/uploads/2022/07/Sokolacke-novine-269.pdf#page=15",
+            "https://www.princip.news/vijesti/sokolac-praznicne-sluzbe-i-nalaganje-badnjaka-u-tri-manastira-i-9-crkava"
+          ]
+        },
+        {
+          "id": "ba-sr-db-jasik-beheading-saint-john-baptist",
+          "parent": "ba-sr-db-sokolac-pale-deanery",
+          "sources": [
+            "https://www.opstinasokolac.net/2018/09/11/krsna-slava-hrama-u-jasiku-praznik-usjekovanja-glave-svetog-jovana-krstitelja-poziva-na-pokajanje/",
+            "https://www.princip.news/vijesti/sokolac-praznicne-sluzbe-i-nalaganje-badnjaka-u-tri-manastira-i-9-crkava"
+          ]
+        },
+        {
+          "id": "ba-sr-db-bjelosavljevici-saint-procopius",
+          "parent": "ba-sr-db-sokolac-pale-deanery",
+          "sources": [
+            "https://opstinasokolac.rs.ba/krsna-slava-hrama-u-bjelosavlevicima-21-jula/",
+            "https://lat.rtrs.tv/vijesti/vijest.php?id=607822",
+            "https://www.princip.news/vijesti/mitropolit-hrizostom-u-subotu-sluzu-u-crkvi-u-bjelosavljevicima"
+          ]
+        },
+        {
+          "id": "ba-sr-db-vidrici-theotokos-three-hands",
+          "parent": "ba-sr-db-sokolac-pale-deanery",
+          "sources": [
+            "https://spc.rs/sr/news/iz-zivota-crkve/10186.mitropolit-hrizostom-osvestao-novu-crkvu-vidricima-kod-sokoca.html",
+            "https://www.princip.news/vijesti/sokolac-praznicne-sluzbe-i-nalaganje-badnjaka-u-tri-manastira-i-9-crkava"
+          ]
+        },
+        {
+          "id": "ba-sr-db-zljebovi-saint-thomas",
+          "parent": "ba-sr-db-sokolac-pale-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest2915.html",
+            "https://www.princip.news/vijesti/sokolac-praznicne-sluzbe-i-nalaganje-badnjaka-u-tri-manastira-i-9-crkava"
+          ]
+        },
+        {
+          "id": "ba-sr-db-bare-kalauzovici-saints-cosmas-damian",
+          "parent": "ba-sr-db-sokolac-pale-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3305.html"
+          ]
+        },
+        {
+          "id": "ba-sr-db-monastery-knezina",
+          "parent": "sr-dabar-bosna",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3230.html",
+            "https://www.opstinasokolac.net/religija/",
+            "https://www.companywall.ba/firma/srpski-pravoslavni-manastir-presvete-bogorodice-u-knezini/MMx9WGKQR"
+          ]
+        }
+      ],
+      "holds": [
+        {
+          "place": "Saint Panteleimon at Brgule",
+          "reason": "A government building register and a 2017 municipal cultural calendar are confirmed. Check a recent liturgy or current parish source before publication.",
+          "sources": [
+            "https://fmpu.gov.ba/wp-content/uploads/2022/03/LISTE-ZGRADA-I-DRUGIH-OBJEKATA-glavna_03_2020.pdf#page=33",
+            "https://www.vares.info/sites/default/files/Kalendar%20doga%C4%91aja%20za%202017_1.pdf#page=2"
+          ]
+        },
+        {
+          "place": "Christ the Savior in Istočno Novo Sarajevo",
+          "reason": "Diocese documents community feast of Ascension, but public reports distinguish the hall and foundational project from a consecrated church; check the full current programme.",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3266.html",
+            "https://opstinains.net/lat/vjerski-objekti/"
+          ]
+        }
+      ],
+      "decision": "The old diocese page lists a few Sokolac-Pale churches beneath Sarajevo. The modern deanery is attested by the 2026 bishop report and works by the Sokolac parish. The oldest records were cross-checked against 2025 and 2026 worship evidence where available."
     }
   }
 }
