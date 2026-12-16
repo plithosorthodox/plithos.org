@@ -662,6 +662,20 @@
       "+372 526 5285"
     ]
   },
+  "ee-eaok-tallinn-hieromartyr-platon-chapel": {
+    "phones": [
+      "+372 660 0780"
+    ],
+    "contact_sources": [
+      "https://www.eoc.ee/fr/structure/archeveche-de-tallinn/"
+    ],
+    "contact_checked": "2026-12-16",
+    "sources": [
+      "https://www.eoc.ee/eesti-apostlik-oigeusu-kirik/meie-inimesed/kirikukeskus/",
+      "https://www.eoc.ee/fr/structure/archeveche-de-tallinn/"
+    ],
+    "checked": "2026-12-16"
+  },
   "ee-eaok-tallinn-issanda-muutmise": {
     "contact_checked": "2026-12-16",
     "contact_sources": [

@@ -1265,6 +1265,195 @@
       "services": [
         "Apmeklējums pēc iepriekšējas pieteikšanās."
       ]
+    },
+    "lv-reg-90000081829": {
+      "site": "https://visu-sveto.lv/",
+      "address": [
+        "Katoļu iela 10A",
+        "LV-1003 Rīga"
+      ],
+      "phones": [
+        "+371 25476728"
+      ],
+      "emails": [
+        "hram.v@inbox.lv"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://visu-sveto.lv/ohrame/svyaz"
+      ],
+      "sources": [
+        "https://www.pravoslavie.lv/",
+        "https://visu-sveto.lv/ohrame/svyaz",
+        "https://visu-sveto.lv/ohrame/raspisanie"
+      ],
+      "checked": "2026-12-16"
+    },
+    "lv-reg-40801051448": {
+      "address": [
+        "Purva iela 2/4",
+        "LV-2112 Baloži"
+      ],
+      "sources": [
+        "https://www.pravoslavie.lv/",
+        "https://turisms.kekava.lv/balozu-vissvetas-dievmates-bogolubskas-ikonas-pareizticigo-baznica/",
+        "https://www.lursoft.lv/nekilnojamieji-turtai/kekavas-novads-balozi?alpha=P"
+      ],
+      "checked": "2026-12-16"
+    },
+    "lv-reg-40801052072": {
+      "address": [
+        "Gaujas iela 16",
+        "LV-2164 Ādaži"
+      ],
+      "phones": [
+        "+371 29412099"
+      ],
+      "emails": [
+        "pravotvet2011@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://adazubaznica.lv/?lapa=kontakti"
+      ],
+      "sources": [
+        "https://www.pravoslavie.lv/",
+        "https://adazubaznica.lv/?lapa=kontakti",
+        "https://www.adazunovads.lv/lv/media/63278/download?attachment=#page=16"
+      ],
+      "checked": "2026-12-16"
+    },
+    "lv-reg-90001075995": {
+      "phones": [
+        "+371 25887577"
+      ],
+      "emails": [
+        "sig.p.baznica@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://sigulda.lv/novads/noderigi/draudzes/"
+      ],
+      "sources": [
+        "https://sigulda.lv/novads/noderigi/draudzes/",
+        "https://sigulda.lv/lieldienu-dievkalpojumi-siguldas-novada-dievnamos-un-draudzes/"
+      ]
+    },
+    "lv-reg-90000987853": {
+      "phones": [
+        "+371 29134920",
+        "+371 29900562"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.visittukums.lv/lv/Ko-skatit/Baznicas/Sv-Nikolaja-Tukuma-pareizticigo-baznica"
+      ],
+      "address": [
+        "Pils iela 13B",
+        "LV-3101 Tukums"
+      ],
+      "address_source": "https://www.visittukums.lv/lv/Ko-skatit/Baznicas/Sv-Nikolaja-Tukuma-pareizticigo-baznica",
+      "sources": [
+        "https://www.visittukums.lv/lv/Ko-skatit/Baznicas/Sv-Nikolaja-Tukuma-pareizticigo-baznica",
+        "https://visittukums.kartes.lv/download/lv/celvedis_LV.pdf#page=6"
+      ],
+      "checked": "2026-12-16"
+    },
+    "lv-reg-90000294543": {
+      "phones": [
+        "+371 29157786"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://visit.salaspils.lv/lv/objekti/salaspils-pareizticigo-draudzes-baznicas/"
+      ],
+      "sources": [
+        "https://visit.salaspils.lv/lv/objekti/salaspils-pareizticigo-draudzes-baznicas/",
+        "https://visit.salaspils.lv/wp-content/uploads/2026/11/Salaspils-2024-2026-RUS.pdf#page=9"
+      ]
+    },
+    "lv-reg-90000438459": {
+      "phones": [
+        "+371 26528880"
+      ],
+      "emails": [
+        "valentinar@oic.lv"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.ogresnovads.lv/lv/strukturvieniba/ogres-sv-nikolaja-pareizticigo-draudze"
+      ],
+      "sources": [
+        "https://www.ogresnovads.lv/lv/strukturvieniba/ogres-sv-nikolaja-pareizticigo-draudze"
+      ]
+    },
+    "lv-reg-99500000198": {
+      "phones": [
+        "+371 65031287"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.ogresnovads.lv/lv/strukturvieniba/aderkasu-svetas-marijas-magdalenas-pareizticigo-draudze"
+      ],
+      "sources": [
+        "https://www.ogresnovads.lv/lv/strukturvieniba/aderkasu-svetas-marijas-magdalenas-pareizticigo-draudze"
+      ]
+    },
+    "lv-reg-99500000319": {
+      "phones": [
+        "+371 65030166"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.ogresnovads.lv/lv/strukturvieniba/ikskiles-sv-gara-pareizticigo-baznicas-draudze"
+      ],
+      "sources": [
+        "https://www.ogresnovads.lv/lv/strukturvieniba/ikskiles-sv-gara-pareizticigo-baznicas-draudze"
+      ]
+    },
+    "lv-reg-99500000287": {
+      "phones": [
+        "+371 65059763"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.ogresnovads.lv/lv/strukturvieniba/krapes-sv-arsenija-pareizticigo-baznica"
+      ],
+      "sources": [
+        "https://www.ogresnovads.lv/lv/strukturvieniba/krapes-sv-arsenija-pareizticigo-baznica"
+      ]
+    },
+    "lv-reg-90000642117": {
+      "phones": [
+        "+371 29342303"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.ogresnovads.lv/lv/strukturvieniba/lielvardes-sv-nikolaja-pareizticigo-baznicas-draudze"
+      ],
+      "address": [
+        "Svētiņi",
+        "LV-5070 Lielvārde"
+      ],
+      "address_source": "https://www.ogresnovads.lv/lv/strukturvieniba/lielvardes-sv-nikolaja-pareizticigo-baznicas-draudze",
+      "sources": [
+        "https://www.ogresnovads.lv/lv/strukturvieniba/lielvardes-sv-nikolaja-pareizticigo-baznicas-draudze",
+        "https://bis.gov.lv/bisp/en/planned_constructions/19780"
+      ],
+      "checked": "2026-12-16"
+    },
+    "lv-reg-99500000817": {
+      "phones": [
+        "+371 28358337"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://visit.smiltenesnovads.lv/wp-content/uploads/sites/4/Sakralais-mantojums-Smiltenes-novada-1.pdf#page=3"
+      ],
+      "sources": [
+        "https://visit.smiltenesnovads.lv/wp-content/uploads/sites/4/Sakralais-mantojums-Smiltenes-novada-1.pdf#page=3",
+        "https://www.smiltenesnovads.lv/lv/jaunums/baznicu-nakts-smiltenes-novada"
+      ]
     }
   },
   "rows_by_parent": {
@@ -1370,6 +1559,29 @@
         "contact_sources": [
           "https://eparhija.lv/o-blagochinijah/"
         ]
+      },
+      {
+        "id": "lv-rezekne-hospital-orthodox-worship-site",
+        "parent": "lv-reg-99500000234",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "name": "Orthodox Worship Site at Rēzekne Hospital Chapel",
+        "local": "Pareizticīgo dievkalpojumu vieta Rēzeknes slimnīcas kapelā",
+        "country": "LV",
+        "address": [
+          "18. novembra iela 41",
+          "Terapijas nodaļa, 4. stāvs, 427. kabinets",
+          "LV-4601 Rēzekne"
+        ],
+        "services": [
+          "Pareizticīgo grēksūdze un Svētā Vakarēdiena saņemšana otrdienās plkst. 7.30. Kapela atvērta katru dienu."
+        ],
+        "sources": [
+          "https://eparhija.lv/istorija-prihodov/sobor-rozhdestva-presvjatoj-bogorodicy-goroda-rezekne/",
+          "https://rslimnica.lv/index.php/pacientiem/",
+          "https://rslimnica.lv/wp-content/uploads/2024/06/Vispariga-informacija.pdf#page=1"
+        ],
+        "checked": "2026-12-16"
       }
     ],
     "lv-riga": [
@@ -1500,6 +1712,67 @@
           "Apmeklējums pēc iepriekšējas pieteikšanās klosterī."
         ],
         "address_source": "https://kulturasdati.lv/lv/kulturvesturiskas-vietas/valgundes-klosteris"
+      },
+      {
+        "id": "lv-ledurga-john-the-baptist-worship-site",
+        "parent": "lv-riga",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "name": "Church of Saint John the Baptist in Lēdurga",
+        "local": "Lēdurgas Jāņa Kristītāja pareizticīgo baznīca",
+        "seat": "Lēdurga",
+        "locality": "Lēdurga",
+        "country": "LV",
+        "address": [
+          "Krīvi, Lēdurgas pagasts",
+          "LV-4012 Lēdurga"
+        ],
+        "address_source": "https://baznicunakts.lv/wp-content/uploads/2025/05/11.maijs-BN-2025-programma.docx.pdf#page=56",
+        "phones": [
+          "+371 20217992"
+        ],
+        "emails": [
+          "pavels.kusnarjovs@inbox.lv"
+        ],
+        "contact_checked": "2026-12-16",
+        "contact_sources": [
+          "https://sigulda.lv/novads/noderigi/draudzes/"
+        ],
+        "sources": [
+          "https://www.xram.lv/post/v-simeono-annenskom-sobore-goroda-elgavy-otmetili-prestolnyj-prazdnik",
+          "https://sigulda.lv/lieldienu-dievkalpojumi-siguldas-novada-dievnamos-un-draudzes/",
+          "https://baznicunakts.lv/wp-content/uploads/2025/05/11.maijs-BN-2025-programma.docx.pdf#page=56"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "lv-salaspils-saint-george-worship-site",
+        "parent": "lv-reg-90000294543",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "name": "Church of the Holy Great Martyr George in Salaspils",
+        "local": "Salaspils Svētā lielmocekļa un Uzvarētāja Georgija pareizticīgo baznīca",
+        "seat": "Salaspils",
+        "locality": "Salaspils",
+        "country": "LV",
+        "address": [
+          "Skolas iela 19",
+          "LV-2121 Salaspils"
+        ],
+        "address_source": "https://visit.salaspils.lv/lv/objekti/salaspils-pareizticigo-draudzes-baznicas/",
+        "phones": [
+          "+371 29157786"
+        ],
+        "contact_checked": "2026-12-16",
+        "contact_sources": [
+          "https://visit.salaspils.lv/lv/objekti/salaspils-pareizticigo-draudzes-baznicas/"
+        ],
+        "sources": [
+          "https://www.pareizticiba.lv/index.php?newid=8437&id=241",
+          "https://visit.salaspils.lv/lv/objekti/salaspils-pareizticigo-draudzes-baznicas/",
+          "https://visit.salaspils.lv/wp-content/uploads/2026/11/Salaspils-2024-2026-RUS.pdf#page=9"
+        ],
+        "checked": "2026-12-16"
       }
     ]
   }

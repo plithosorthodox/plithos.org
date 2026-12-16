@@ -1237,8 +1237,8 @@ def build():
             "country": "LV",
             "rows": rows,
         }
-    if sum(len(payload["rows"]) for payload in payloads.values()) != 142:
-        raise ValueError("Latvia must publish exactly 142 branch rows")
+    if sum(len(payload["rows"]) for payload in payloads.values()) != 145:
+        raise ValueError("Latvia must publish exactly 145 branch rows")
     return payloads
 
 
@@ -1307,8 +1307,8 @@ def main():
         for error in errors:
             print(error, file=sys.stderr)
         return 1
-    print("Latvia branches: 2 dioceses, 127 parishes, 2 churches, "
-          "1 chapel, 3 monasteries")
+    print("Latvia branches: %d parents, %d locations" %
+          (len(payloads), sum(len(p["rows"]) for p in payloads.values())))
     return 0
 
 

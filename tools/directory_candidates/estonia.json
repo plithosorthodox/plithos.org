@@ -362,6 +362,201 @@
           ]
         }
       ]
+    },
+    "ee-setomaa-followup": {
+      "v": 1,
+      "country": "EE",
+      "checked": "2026-12-16",
+      "scope": "Setomaa and southeastern Estonia, Estonian Apostolic Orthodox Church.",
+      "findings": [
+        {
+          "id": "ee-eaok-laossina-nativity-theotokos-chapel",
+          "urls": [
+            "https://kogukond.setomaa.ee/eaok-varska-georgiuse-kogudus",
+            "https://maps.visitsetomaa.ee/et/objekt/laossina-tsaesson/43?map_id=5",
+            "https://setomaa.ee/wp-content/uploads/2026/05/Setomaa-valla-arengukava-2026-2035-4.pdf#page=81"
+          ],
+          "reason": "Värska lists its chapel and the local regional guide reports its annual priest-led service."
+        },
+        {
+          "id": "ee-eaok-podmotsa-pentecost-chapel",
+          "urls": [
+            "https://kogukond.setomaa.ee/eaok-varska-georgiuse-kogudus",
+            "https://www.visitsetomaa.ee/et/vaatamisvaarsused/54/podmotsa-ts%C3%A4sson",
+            "https://www.setomaa.fi/2025/06/suvistopuha/"
+          ],
+          "reason": "Värska lists its chapel and the Finnish Seto association identifies the cemetery chapel as the site of the Pentecost feast and 2025 observance."
+        },
+        {
+          "id": "ee-eaok-treski-john-forerunner-chapel",
+          "urls": [
+            "https://kogukond.setomaa.ee/eaok-varska-georgiuse-kogudus",
+            "https://visitsetomaa.ee/en/attractions/56/treski-village-chapel",
+            "https://www.setomaa.fi/2026/06/jaanipaiv-eli-juhannusjuhlat-setomaalla-vanhan-kalenterin-mukaan/"
+          ],
+          "reason": "Värska identifies its chapel and the Finnish Seto association specifically confirms that a service takes place at the chapel on its July feast."
+        },
+        {
+          "id": "ee-eaok-vaike-rosna-righteous-anna-chapel",
+          "urls": [
+            "https://kogukond.setomaa.ee/eaok-varska-georgiuse-kogudus",
+            "https://setomaa.ee/wp-content/uploads/2025/05/UP_Lisa_2_UlevaadeVallast-02.07.2021.pdf#page=46",
+            "https://www.muinsuskaitseamet.ee/sites/default/files/documents/2025-07/%C3%95igeusu%20ehitusp%C3%A4randi%20anal%C3%BC%C3%BCs%2C%20autor%20Leele%20V%C3%A4lja.pdf#page=139"
+          ],
+          "reason": "National Heritage Board personally observed the chapel's patronal feast service during the building inventory."
+        },
+        {
+          "id": "ee-eaok-rosna-saint-anastasia-chapel",
+          "urls": [
+            "https://kogukond.setomaa.ee/eaok-varska-georgiuse-kogudus",
+            "https://kogukond.setomaa.ee/sundmused-setomaal/2589/teenistused/",
+            "https://setomaa.ee/wp-content/uploads/2025/05/UP_Lisa_2_UlevaadeVallast-02.07.2021.pdf#page=46"
+          ],
+          "reason": "The 2025 service card names the chapel during the patronal feast, with official Rõsna and Seto Suurõ-Rõsna location variants."
+        },
+        {
+          "id": "ee-eaok-sapina-saint-anastasia-chapel",
+          "urls": [
+            "https://kogukond.setomaa.ee/eaok-varska-georgiuse-kogudus",
+            "https://kogukond.setomaa.ee/sundmused-setomaal/2589/teenistused/",
+            "https://setomaa.ee/wp-content/uploads/2025/05/UP_Lisa_2_UlevaadeVallast-02.07.2021.pdf#page=46"
+          ],
+          "reason": "The church and 2025 services use Matsuri, a former designation. Heritage monument 4213 and municipal inventory identify the current village as Säpina."
+        },
+        {
+          "id": "ee-eaok-rokina-saint-anastasia-chapel",
+          "urls": [
+            "https://www.eoc.ee/fr/structure/archeveche-de-tallinn/",
+            "https://kogukond.setomaa.ee/sundmused-setomaal/2589/teenistused/",
+            "https://setomaa.ee/wp-content/uploads/2025/05/UP_Lisa_2_UlevaadeVallast-2.pdf#page=116"
+          ],
+          "reason": "The diocese identifies the chapel and its dedication directly, 2025 service explicitly at the chapel, municipal inventory establishes the actual village."
+        },
+        {
+          "id": "ee-eaok-meldova-saint-anastasia-chapel",
+          "urls": [
+            "https://www.eoc.ee/fr/structure/archeveche-de-tallinn/",
+            "https://kogukond.setomaa.ee/sundmused-setomaal/2589/teenistused/",
+            "https://setomaa.ee/wp-content/uploads/2025/05/UP_Lisa_2_UlevaadeVallast-2.pdf#page=116"
+          ],
+          "reason": "Diocese identifies Saint Anastasia, 2025 annual calendar specifies worship at the chapel, and municipal inventory identifies present-day Polovina."
+        },
+        {
+          "id": "ee-eaok-harma-holy-apostle-thomas-chapel",
+          "urls": [
+            "https://www.eoc.ee/uudised-teated/oikumeenilisel-palverannakul-setomaal/",
+            "https://kogukond.setomaa.ee/sundmused-setomaal/3003/teenistus-pimeda-puhapaev-ja-kirmask/",
+            "https://setomaa.ee/wp-content/uploads/2025/05/Setomaa_05_2024.pdf#page=12"
+          ],
+          "reason": "The diocesan account confirms the Obinitsa rector officiates/hosts at the location, 2026 calendar confirms worship inside the chapel, and local report gives the modern dedication and relationship to Obinitsa."
+        },
+        {
+          "id": "ee-eaok-kikkasepa-dormition-chapel",
+          "urls": [
+            "https://www.eoc.ee/wp-content/uploads/2021/05/Metropoolia_91.pdf#page=19",
+            "https://www.eoc.ee/uudised-teated/jumalateenistused-kirikuaasta-lopuni/",
+            "https://dspace.ut.ee/server/api/core/bitstreams/a1e75521-b140-4d9d-b53c-2be4ad272527/content#page=18"
+          ],
+          "reason": "Named and consecrated by Tallinn archbishop, publicly scheduled Divine Liturgy in 2024, plus building architect documents separate chapel built with intention of public access. Village-only address avoids conflating the farm residence with worship venue."
+        },
+        {
+          "id": "ee-eaok-tallinn-hieromartyr-platon-chapel",
+          "reason": "Diocese publishes the number expressly beside its named Chapel of Saint Platon, even though it is also the centre's number.",
+          "urls": [
+            "https://www.eoc.ee/fr/structure/archeveche-de-tallinn/",
+            "https://www.eoc.ee/eesti-apostlik-oigeusu-kirik/meie-inimesed/kirikukeskus/"
+          ]
+        }
+      ],
+      "held": [
+        {
+          "name": "Mikitamäe, two Thomas chapels",
+          "reason": "The diocese separately identifies older and newer chapels. The 2026 schedule locates the feast in the shared outdoor square. No direct recent confirmation yet identifies which indoor chapel hosts worship, or whether both do.",
+          "urls": [
+            "https://www.eoc.ee/fr/structure/archeveche-de-tallinn/",
+            "https://kogukond.setomaa.ee/eaok-varska-georgiuse-kogudus",
+            "https://kogukond.setomaa.ee/sundmused-setomaal/2980/apostel-tooma-puhapaev/",
+            "https://puhkaeestis.ee/et/mikitamae-tsassonad"
+          ]
+        },
+        {
+          "name": "Võmmorski, two Pentecost chapels",
+          "reason": "Recent schedule confirms worship indoors but says only Võmmorski chapel. Two churches bearing the same title exist. Municipality and second-hand event reporting do not definitively assign the current service to a specific building.",
+          "urls": [
+            "https://www.eoc.ee/fr/structure/archeveche-de-tallinn/",
+            "https://kogukond.setomaa.ee/sundmused-setomaal/2891/teenistus/",
+            "https://setomaa.ee/wp-content/uploads/2025/05/Miljooalade-uuring-1.pdf#page=23"
+          ]
+        },
+        {
+          "name": "Võõpsu Saint Nicholas chapel",
+          "reason": "Confirmed still in use at Silla 3 and separately from the same-dedication parish church on the other bank. EAÕK record names both the Võõpsu/Räpina and Värska priests at its blessing. Current administrative parent requires stronger evidence.",
+          "urls": [
+            "https://www.eoc.ee/wp-content/uploads/2013/11/metro_57.pdf#page=14",
+            "https://www.setomaa.fi/2025/05/kevajane-migulapaiv-22-5/",
+            "https://setomaa.ee/wp-content/uploads/2025/05/UP_Lisa_2_UlevaadeVallast-02.07.2021.pdf#page=46"
+          ]
+        },
+        {
+          "name": "Rannu parish",
+          "reason": "Current registry site should not imply active worship. The tourism office reports congregation closed 1961 and no services in this building now. Municipal inventory notes a non-Orthodox tenant at one point. Official EAÕK lists the historic body and may need correction. No tourism contact was copied. Escalating for an explicit existing-row handling decision.",
+          "urls": [
+            "https://www.eoc.ee/kogudus/rannu-issanda-jeruusalemma-minemise-kogudus/",
+            "https://puhkaeestis.ee/et/rannu-apostliku-oigeusu-kirik",
+            "https://www.elva.ee/sites/default/files/documents/2024-06/Kohaliku%20t%C3%A4htsusega%20ehitusp%C3%A4randi%20loetelu.pdf#page=52"
+          ]
+        }
+      ]
+    },
+    "ee-estonia-mainland-missions": {
+      "v": 1,
+      "country": "EE",
+      "checked": "2026-12-16",
+      "scope": "Additional independent parish and suburban worship sites omitted from existing Estonian directory rows.",
+      "findings": [
+        {
+          "id": "ee-eaok-suure-jaani-peeter-pauli-kogudus",
+          "reason": "Active independent EAÕK parish with registry code 80636060, moved under the Tallinn diocese based on the national church schedule heading. Municipality confirms worship address and recurring services as of August 2026. Parish bulletin confirms public contacts. Municipality links to the parish Facebook page, but its profile was not independently opened and is omitted as an own site.",
+          "urls": [
+            "https://www.eoc.ee/uudised-teated/jumalateenistused-kirikuaasta-lopuni/",
+            "https://www.pohja-sakala.ee/kultuur-sport-kogukonnad/kultuur/kirik-ja-kogudused",
+            "https://ariregister.rik.ee/eng/company/80636060",
+            "https://failid.pohja-sakala.ee/leole/LEOLE_2026_06_juuni_315.pdf#page=22",
+            "https://www.eoc.ee/uudised-teated/piiskoplik-liturgia-27-08-2023-suure-jaani-peeter-pauli-kirikus/"
+          ]
+        },
+        {
+          "id": "ee-eaok-paide-holy-cross-orthodox-worship",
+          "reason": "Lutheran venue publishes month-end EAÕK services in Church Slavonic and the direct Orthodox clergy contact. EAÕK has independently published recurring services and host district annual report confirms worship year-round. Lutheran institution is a host, so its page is used as a source rather than attributed to the Orthodox service as its own website.",
+          "urls": [
+            "https://paidekirik.ee/ajalugu",
+            "https://paidekirik.ee/kontaktpaidekirik",
+            "https://www.eoc.ee/uudised-teated/jumalateenistused-kirikuaasta-lopuni/",
+            "https://paidekirik.ee/wp-content/uploads/2024/11/Jarva-praostkonna-aastaraamat-2024.pdf#page=15"
+          ]
+        },
+        {
+          "id": "ee-ekok-keila-orthodox-prayer-community",
+          "reason": "Tallinn diocese publicly announced this EKÕK prayer community. Own site gives its recurring Saturday activity, separate named worship address and contact details. Exact time omitted because the home and schedule pages give varying start times.",
+          "urls": [
+            "https://ru.orthodox.ee/news/pravoslavnaya-obshhina-goroda-kejla-priglashaet-na-pervoe-bogosluzhenie/",
+            "https://keilak.ee/",
+            "https://keilak.ee/main-page/",
+            "https://keilak.ee/kontakty-2/",
+            "https://keilak.ee/eesti-keeles/"
+          ]
+        }
+      ],
+      "held": [
+        {
+          "name": "Keila EAÕK at St Michael's Lutheran rectory",
+          "reason": "EAÕK lists separate Orthodox services at the Lutheran rectory in 2024. The EKÕK community at the Methodist Church is a separate organization and venue. Later 2025 or 2026 continuity at the EAÕK rectory was not independently confirmed.",
+          "urls": [
+            "https://www.eoc.ee/uudised-teated/jumalateenistused-kirikuaasta-lopuni/",
+            "https://www.eoc.ee/uudised-teated/jumalateenistused-paastuaja-alguses/"
+          ]
+        }
+      ]
     }
   }
 }

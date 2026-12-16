@@ -1208,5 +1208,142 @@
       "The Kaunas Resurrection and Vilnius Martyrs lower churches retain their immediate parish and monastery parents.",
       "The Šilutė group is canonical but held pending confirmation that its school-based place of worship remains accessible to visitors. No independent deanery office contact or own website was published on the five official pages."
     ]
+  },
+  "current_parish_review": {
+    "lithuania-incremental-orthodox": {
+      "v": 1,
+      "country": "LT",
+      "checked": "2026-12-16",
+      "scope": "Incremental source review after eafff980. The existing shards have 56 Moscow Vilnius rows and 10 Constantinople Exarchate rows. Rechecked both current rosters, open holds with a prospect of verification, and the jurisdictions identified in existing candidate notes.",
+      "counts": {
+        "existing_row_updates": 4,
+        "new_canonical_parishes": 1,
+        "new_direct_phones": 3,
+        "new_direct_emails": 1,
+        "new_own_websites": 2,
+        "obsolete_own_sites_removed": 1
+      },
+      "cases": [
+        {
+          "id": "lt-mp-silute-archangel-michael-parish",
+          "finding": "Diocese and current Klaipėda Deanery list an active parish under the same name, founded in 1989, with a public parish telephone. The diocese describes worship in a school and a continuing community, but names no visitable address. Publish parish and phone while leaving address empty, as for Jonava and Alytus. The public legal registration address on Liepų g. is not a verified worship location.",
+          "sources": [
+            "https://www.orthodoxy.lt/khramy/khram-vo-imya-arkhistratiga-bozhiya-mikhaila",
+            "https://www.orthodoxy.lt/blagochiniya/klaipedskoe",
+            "https://www.spec.lt/imone/silutes-staciatikiu-arkangelo-mykolo-parapija"
+          ]
+        },
+        {
+          "id": "lt-mp-klaipeda-deanery",
+          "finding": "Deanery's own website and contact page returned HTTP 200 in a direct content read. Its contact page names the deanery and its current dean and prints the institutional mailbox and associated deanery role phone.",
+          "sources": [
+            "https://www.orthodoxy.lt/blagochiniya/klaipedskoe",
+            "https://blagovestnik.lt/",
+            "https://blagovestnik.lt/kontakty"
+          ]
+        },
+        {
+          "id": "lt-mp-vilnius-mary-magdalene-monastery",
+          "finding": "Official own home and contact pages returned HTTP 200 over plain HTTP and name the exact monastery and Lenkų g. 1 location. HTTPS with both www and apex failed hostname validation. The monastery lists both direct phone numbers and the same institutional mailbox as the archdiocese's church card. The Alexander Nevsky church remains represented by the existing convent row.",
+          "sources": [
+            "https://www.orthodoxy.lt/marie-magdalininskii-monastyr",
+            "https://www.orthodoxy.lt/khramy/khram-v-chest-sv-blg-kn-aleksandra-nevskogo",
+            "http://www.magdala.lt/kontakty.html/"
+          ]
+        },
+        {
+          "id": "lt-mp-vilnius-dormition-cathedral",
+          "finding": "Existing own domain responds 200 but serves generic agency-template content headed An Innovative Agency For Forward-thinking Brands. The old official soborvilnius.lt reference did not resolve during direct testing. Remove current website field and keep direct phone/email as explicitly published by the archdiocese. The published contact email uses the same domain as the placeholder site and has not been independently mail-delivery tested.",
+          "sources": [
+            "https://www.orthodoxy.lt/khramy/kafedralnii-sobor-v-chest-uspeniia-boziei-materi-prechistenskii-kafedralnii-sobor",
+            "https://vilniaussoboras.lt/",
+            "http://www.soborvilnius.lt/",
+            "https://patriarchia.ru/en/org/155"
+          ]
+        },
+        {
+          "id": "lt-mp-kolainiai-dormition-parish",
+          "finding": "Current diocesan parish card calls the existing Kolainiai body the Smolensk Icon parish and gives the same phone and email as the current directory. Touring portal confirms this dedication for the existing street address Ventos g. 11. Correct the label and dedication while preserving the stable key. The earlier Transfiguration church is the returned Catholic building, a separate historical site.",
+          "sources": [
+            "https://www.orthodoxy.lt/khramy/xram-v-chest-ikoni-boziei-materi-smolenskaia",
+            "https://www.orthodoxy.lt/blagochiniya/klaipedskoe",
+            "https://trip.lt/place/kolainiu-dievo-motinos-ikonos-smolenskaja-cerkve"
+          ]
+        },
+        {
+          "id": "ep-lithuania",
+          "finding": "Current service finder lists the same seven localities and the current parish roster the same ten entries. Current clergy card names the Ukrainian chaplaincare assignment, with no published parish-role contact for the two currently blank Vilnius St Andrew and Anykščiai rows. The general exarchate address is already sourced as higher authority. Planned church and monastery buildings are not current worship sites.",
+          "sources": [
+            "https://obl.lt/lt/parapijos",
+            "https://obl.lt/lt/pamald-paieska",
+            "https://obl.lt/en/clergy",
+            "https://obl.lt/en-gb/node/103"
+          ]
+        },
+        {
+          "id": "other-authorities",
+          "finding": "No current separately operating Eastern Orthodox body from another authority was verified. The Antiochian catalogue's only Lithuania listing is an Oriental Orthodox community. The OCU priest's Lithuanian assignment is under the verified Exarchate parish, and no current second Ukrainian jurisdictional structure is established by the sources reviewed.",
+          "sources": [
+            "https://antiochia.de/en/gemeinden/land-lt/",
+            "https://ua.ortodoksas.lt/2026/04/otec-yeremija.html",
+            "https://vzcz.church.ua/2026/02/09/pro-sluzhinnya-zaxidnojevropejskogo-vikariatstva-ukrajinskoji-pravoslavnoji-cerkvi/"
+          ]
+        }
+      ],
+      "holds": [
+        {
+          "id": "lt-mp-alytus-protection-parish",
+          "finding": "In August 2023 the archdiocese reported roughly monthly Orthodox worship at its former Protection Church, now the Catholic St Casimir Church, and host sources establish Varėnos g. 24a, Alytus, 62161. The archdiocese still lists the Orthodox parish but gives no recent event or current recurring address. Hold the visitor location for current confirmation. This is different from the Ecumenical Exarchate chapel in Alytus.",
+          "candidate_address": [
+            "Alytaus Šv. Kazimiero bažnyčia",
+            "Varėnos g. 24a",
+            "62161 Alytus"
+          ],
+          "sources": [
+            "https://www.orthodoxy.lt/khramy/alitusskii-pravoslavnyi-prikhod-v-chest-pokrova",
+            "https://www.orthodoxy.lt/novosti/arkhiereiskoe-bogosluzhenie-v-alituse",
+            "https://www.alytauskazimieras.lt/kontaktai/",
+            "https://vilkaviskiovyskupija.lt/dekanatai-ir-parapijos/alytaus-dekanatas/alytaus-sv-kazimiero-parapija/"
+          ]
+        },
+        {
+          "id": "lt-mp-jonava-resurrection-parish",
+          "finding": "Current archdiocese note verifies monthly worship. It reports the school room as its original meeting place and gives a legal mailing location, without identifying the current actual visit entrance. Continue leaving address blank.",
+          "sources": [
+            "https://www.orthodoxy.lt/khramy/cerkov-v-chest-voskreseniya-khristova-v-ionave"
+          ]
+        },
+        {
+          "id": "lt-mp-vilnius-holy-spirit-monastery",
+          "finding": "Diocesan monastery page confirms the entrance and schedule. Central monastic directory has no phone or email. The address is shared with the diocese, whose chancery telephone and mailbox are explicitly diocesan contacts and should not be copied into either the monastery or its lower church rows.",
+          "sources": [
+            "https://www.orthodoxy.lt/sviato-duxov-monastyr",
+            "https://www.orthodoxy.lt/kontakty",
+            "https://monasterium.ru/monastyri/monastery/muzhskoy-monastyr-v-chest-soshestviya-svyatogo-dukha-na-apostolov-v-g-vilnyuse/"
+          ]
+        },
+        {
+          "id": "lt-mp-vilnius-peter-paul-parish",
+          "finding": "Current own-site candidate newvilnia.lt responds HTTP 200 but gives no readable parish title from the front page. Contacts on the diocesan card remain reliable. Existing own site remains blank pending ownership confirmation.",
+          "sources": [
+            "https://www.orthodoxy.lt/khramy/khram-v-chest-pervoverkhovnykh-apostolov-petra-i-pavla",
+            "https://newvilnia.lt/"
+          ]
+        },
+        {
+          "locations": [
+            "Vievis All Russian Saints Chapel",
+            "Vilnius Euphrosyne cemetery Tikhon and George chapels",
+            "Mikniškės John of Kronstadt burial chapel"
+          ],
+          "finding": "Current searches document historic structures and former services without establishing current distinct accessible worship locations. Keep the previous holds.",
+          "sources": [
+            "https://www.orthodoxy.lt/khramy/xram-v-chest-uspeniia-presviatoi-bogoroditsi",
+            "https://www.orthodoxy.lt/khramy/khram-vo-imya-prepodobnoi-evfrosinii-polockoi",
+            "https://sobory.ru/article/?object=25223"
+          ]
+        }
+      ]
+    }
   }
 }

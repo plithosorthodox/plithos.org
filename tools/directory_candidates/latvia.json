@@ -340,5 +340,114 @@
       "https://visit.jelgava.lv/lv/component/k2/item/153-rigas-sv-trijadibas-sergija-sieviesu-klostera-filiale-valgundes-klosteris",
       "https://data.gov.lv/dati/lv/dataset/uz"
     ]
+  },
+  "current_parish_review": {
+    "lv-riga-rezekne-followup": {
+      "v": 1,
+      "country": "LV",
+      "region": "Riga, Pierīga and Rēzekne",
+      "checked": "2026-12-16",
+      "review": {
+        "verified_updates": 3,
+        "new_recurring_worship_sites": 1,
+        "previous_shard_rows": {
+          "lv-riga": 70,
+          "lv-daugavpils": 72
+        }
+      },
+      "sources": {
+        "https://visu-sveto.lv/ohrame/svyaz": "First-party All Saints contacts, 10A visitor address, phone and email.",
+        "https://visu-sveto.lv/ohrame/raspisanie": "First-party 2026 services confirm current parish identity.",
+        "https://turisms.kekava.lv/balozu-vissvetas-dievmates-bogolubskas-ikonas-pareizticigo-baznica/": "Municipality locates the Baloži Bogolyubsk church at Purva iela 2/4. Website and social media labels contain no links.",
+        "https://socdienests.kekava.lv/aktualitates/kekavas-novada-pieejams-bezmaksas-gatavais-ediens-un-partikas-produkti/": "Municipality confirms the church as the venue at the same address.",
+        "https://www.adazunovads.lv/lv/media/63278/download?attachment=#page=16": "December 2026 municipal bulletin page 16 gives the Orthodox Christmas services at the old town hall, Gaujas iela 16, Ādaži.",
+        "https://www.adazunovads.lv/lv/telpu-nomas-pazinojumi-katalogs/06082026-pazinojums-par-pretendentu-pieteiksanos-pasvaldibas-telpu-regularai-nomai-gaujas-iela-16-adazi": "August municipal room-rental notice verifies the postcode. It does not identify tenants or indicate that the parish ceased worship there.",
+        "https://adazubaznica.lv/?lapa=kontakti": "Parish's public phone and email. TLS hostname mismatch on LV hosts, so retain as contact provenance without setting the website field.",
+        "https://rslimnica.lv/index.php/pacientiem/": "Current host patient page gives chapel location, daily access and recurring Tuesday 07:30 Orthodox confession and communion.",
+        "https://eparhija.lv/istorija-prihodov/sobor-rozhdestva-presvjatoj-bogorodicy-goroda-rezekne/": "Diocesan cathedral history confirms its pastoral ministry at the hospital. Current service times follow the hospital notice."
+      },
+      "held": [
+        {
+          "candidate": "Riga Hodegetria parish legal address",
+          "id": "lv-reg-99500002146",
+          "reason": "No separate active worship premises verified."
+        },
+        {
+          "candidate": "Riga Peter and Paul parish duplicate at Pils iela 14",
+          "id": "lv-reg-40801052693",
+          "reason": "Existing Ave Sol worship site row documents recurring services. No additional site evidenced by the legal address."
+        },
+        {
+          "candidate": "Ropaži residential care chapel",
+          "reason": "Recurring worship is documented by the provider as resident activities. Open worship access and current parent parish were not confirmed.",
+          "sources": [
+            "https://www.vsaczemgale.gov.lv/lv/media/30533/download?attachment=#page=2",
+            "https://www.vsaczemgale.gov.lv/lv/media/32192/download?attachment=#page=2"
+          ]
+        },
+        {
+          "candidate": "Riga Holy Trinity Pārdaugava legacy email",
+          "reason": "Current parish website publishes direct phone. Older superseded site email was not corroborated by the new source.",
+          "sources": [
+            "https://troicezadvinskaja.lv/contacts",
+            "https://xram.pravoslavie.lv/ru/contacts"
+          ]
+        },
+        {
+          "candidate": "Previously held Latvian Autonomous claimant organizations",
+          "reason": "Contact and formal delegation announcements do not document ecclesial reception. No new evidence resolving the existing Latvian candidate ledger hold.",
+          "sources": [
+            "https://ec-patr.org/",
+            "https://www.pravenc.ru/text/%D0%A0%D0%B8%D0%B6%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B8%20%D0%9B%D0%B0%D1%82%D0%B2%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B5%D0%BF%D0%B0%D1%80%D1%85%D0%B8%D1%8F.html"
+          ]
+        }
+      ]
+    },
+    "lv-pieriga-contacts": {
+      "v": 1,
+      "country": "LV",
+      "checked": "2026-12-16",
+      "review": {
+        "existing_rows_updated": 9,
+        "new_worship_site_rows": 2,
+        "contact_provenance": "Current municipal religious-organization directories and official visitor offices, which explicitly label contact information against individual churches. Parent can exclude any contact requiring stricter first-party publication."
+      },
+      "sources": {
+        "https://sigulda.lv/novads/noderigi/draudzes/": "Sigulda lists role phone and email, weekly liturgy and the parish Facebook, also corroborated by Waze. It lists first-choice Lēdurga role contact and Krīvi address.",
+        "https://www.visittukums.lv/lv/Ko-skatit/Baznicas/Sv-Nikolaja-Tukuma-pareizticigo-baznica": "Tukums tourism center labels both church contact numbers beside Pils iela 13B. The older property registration refers to Pils iela 13.",
+        "https://visittukums.kartes.lv/download/lv/celvedis_LV.pdf#page=6": "Tukums municipal visitor guide cross-checks primary direct church phone.",
+        "https://www.ogresnovads.lv/lv/strukturvieniba/ogres-sv-nikolaja-pareizticigo-draudze": "Ogre municipality lists Saint Nicholas direct phone and email under Contacts.",
+        "https://www.ogresnovads.lv/lv/strukturvieniba/aderkasu-svetas-marijas-magdalenas-pareizticigo-draudze": "Ogre municipality lists Aderkaši direct church phone.",
+        "https://www.ogresnovads.lv/lv/strukturvieniba/ikskiles-sv-gara-pareizticigo-baznicas-draudze": "Ogre municipality lists Ikšķile direct church phone.",
+        "https://www.ogresnovads.lv/lv/strukturvieniba/krapes-sv-arsenija-pareizticigo-baznica": "Ogre municipality lists Krape direct church phone.",
+        "https://www.ogresnovads.lv/lv/strukturvieniba/lielvardes-sv-nikolaja-pareizticigo-baznicas-draudze": "Ogre municipality identifies Lielvārde worship address and direct number for service dates.",
+        "https://bis.gov.lv/bisp/en/planned_constructions/19780": "Latvian Building Information System verifies the exact church property and postcode.",
+        "https://visit.smiltenesnovads.lv/wp-content/uploads/sites/4/Sakralais-mantojums-Smiltenes-novada-1.pdf#page=3": "Municipal sacral heritage guide labels first Smiltene phone as church contact and explicitly identifies the second number as belonging to a guide. Only the former is included.",
+        "https://www.smiltenesnovads.lv/lv/jaunums/baznicu-nakts-smiltenes-novada": "2026 municipal program confirms Smiltene church remains open to worship visitors at Dārza iela 14.",
+        "https://sigulda.lv/pasakums/ziemassvetku-dievkalpojums-par-godu-kristus-piedzimsanai-ledurgas-jana-kristitaja-pareizticigo-draudze/": "December 2026 municipal notice confirms the current Orthodox service at the Lēdurga church.",
+        "https://sigulda.lv/lieldienu-dievkalpojumi-siguldas-novada-dievnamos-un-draudzes/": "April 2026 municipal program confirms Orthodox services at both Sigulda and Lēdurga.",
+        "https://www.xram.lv/post/v-simeono-annenskom-sobore-goroda-elgavy-otmetili-prestolnyj-prazdnik": "Jelgava Cathedral first-party ecclesiastical notice ties the Lēdurga minister named by the municipality to the canonical Limbaži clergy.",
+        "https://www.redzet.lv/travel/apskates-vietas/baznicas/jana-kristitaja-pareizticigo-baznica-ledurga": "Detailed same-church evidence documents Riga Metropolitan's blessing and canonical hierarchy/participating clergy for the Lēdurga reinstatement. History ties it to Limbaži, but retain Riga diocese as parent unless current subsidiary relationship is verified.",
+        "https://baznicunakts.lv/wp-content/uploads/2025/05/11.maijs-BN-2025-programma.docx.pdf#page=56": "Mailed/visitor address at Krīvi in the national 2025 church open day program, page 56.",
+        "https://www.pareizticiba.lv/index.php?newid=8437&id=241": "Archival first-party story linked by the local historical directory. Legacy host may fail browser loading.",
+        "https://www.russkije.lv/ru/lib/read/salaspils-2-church.html": "Distinct Saint George church opened for regular worship in 2012 and shares the listed parish's rector, according to dated 2024 history.",
+        "https://visit.salaspils.lv/lv/objekti/salaspils-pareizticigo-draudzes-baznicas/": "Current city visitor office identifies both Salaspils buildings, the shared address and one explicitly labeled Orthodox church contact.",
+        "https://visit.salaspils.lv/wp-content/uploads/2026/11/Salaspils-2024-2026-RUS.pdf#page=9": "Municipal 2026 guide confirms two physically distinct Salaspils churches continue to be listed at the same site."
+      },
+      "held": [
+        {
+          "candidate": "Olaine Saint Demetrius entrance",
+          "reason": "Maps show Stacijas iela 26, current civil and municipal records show Skolas iela 3. No first-party visitor instructions to resolve whether these are different entrances or different premises.",
+          "sources": [
+            "https://yandex.com/maps/org/tserkov_svyatogo_velikomuchenika_dimitriya_solunskogo/88060404613/",
+            "https://www.olaine.lv/uploads/kcfinder/files/ODV_18_nov.pdf#page=1"
+          ]
+        },
+        {
+          "candidate": "Older Krape alternate phone and Aderkaši alternate phone",
+          "reason": "Ogre's current church contact pages list only one number for each; the extra numbers were not corroborated as roles."
+        }
+      ]
+    }
   }
 }

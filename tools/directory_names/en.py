@@ -1008,6 +1008,7 @@ NAMES = {
     "lt-mp-kruonis-protection-parish": u"Parish of the Protection of the Mother of God in Kruonis",
     "lt-mp-klaipeda-all-russian-saints-parish": u"Parish of All Saints Who Shone Forth in the Russian Land in Klaipėda",
     "lt-mp-telsiai-nicholas-parish": u"Parish of Saint Nicholas in Telšiai",
+    "lt-mp-silute-archangel-michael-parish": u"Parish of Saint Michael the Archangel in Šilutė",
     "lt-mp-kolainiai-dormition-parish": u"Parish of the Smolensk Icon of the Mother of God in Kolainiai",
     "lt-mp-klaipeda-protection-nicholas-parish": u"Parish of the Protection of the Mother of God and Saint Nicholas in Klaipėda",
     "lt-mp-salcininkai-tikhon-parish": u"Parish of Saint Tikhon in Šalčininkai",
@@ -4018,3 +4019,35 @@ SEATS.update({place: place for place in (
 )})
 
 SEATS.setdefault("Södertälje", "Södertälje")
+
+# Verified Estonian locality spellings.
+SEATS.update({place: place for place in (
+    "Haava-Tsäpsi",
+    "Härmä",
+    "Laossina",
+    "Podmotsa",
+    "Polovina",
+    "Rokina",
+    "Rõsna",
+    "Säpina",
+    "Treski",
+    "Väike-Rõsna",
+)})
+
+# Verified Estonian locality spellings.
+SEATS.update({place: place for place in (
+    "Keila",
+    "Paide",
+    "Suure-Jaani",
+)})
+
+# Verified Latvian locality spellings.
+SEATS.update({place: place for place in (
+    "Lēdurga",
+    "Salaspils",
+)})
+
+# Verified Lithuanian locality spellings.
+SEATS.update({place: place for place in (
+    "Šilutė",
+)})

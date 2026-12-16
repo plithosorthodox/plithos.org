@@ -529,7 +529,8 @@
       "checked": "2026-12-16",
       "sources": [
         "https://www.orthodoxy.lt/khramy/xram-v-chest-ikoni-boziei-materi-smolenskaia",
-        "https://e-tar.lt/rs/legalact/5dd38b50ecec11e58deaaf0783ebf65b/"
+        "https://www.orthodoxy.lt/blagochiniya/klaipedskoe",
+        "https://trip.lt/place/kolainiu-dievo-motinos-ikonos-smolenskaja-cerkve"
       ],
       "phones": [
         "+370 651 82706"
@@ -542,8 +543,8 @@
       ],
       "contact_checked": "2026-12-16",
       "name": "Parish of the Smolensk Icon of the Mother of God in Kolainiai",
-      "local": "Kolainių stačiatikių Dievo Motinos ikonos „Smolenskaja“ parapija",
-      "dedication": "Dievo Motinos ikona „Smolenskaja“",
+      "local": "Храм в честь иконы Божией Матери «Смоленская»",
+      "dedication": "Смоленская икона Божией Матери",
       "rank": "Parish",
       "address": [
         "Ventos g. 11",
@@ -1277,8 +1278,7 @@
       "checked": "2026-12-16",
       "sources": [
         "https://www.orthodoxy.lt/khramy/kafedralnii-sobor-v-chest-uspeniia-boziei-materi-prechistenskii-kafedralnii-sobor",
-        "https://www.orthodoxy.lt/duxovenstvo",
-        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+        "https://www.orthodoxy.lt/blagochiniya/vilenskoe"
       ],
       "address": [
         "Maironio g. 14",
@@ -1291,10 +1291,9 @@
       "emails": [
         "info@vilniaussoboras.lt"
       ],
-      "site": "https://vilniaussoboras.lt/",
+      "site": null,
       "contact_sources": [
-        "https://www.orthodoxy.lt/khramy/kafedralnii-sobor-v-chest-uspeniia-boziei-materi-prechistenskii-kafedralnii-sobor",
-        "https://vilniaussoboras.lt/"
+        "https://www.orthodoxy.lt/khramy/kafedralnii-sobor-v-chest-uspeniia-boziei-materi-prechistenskii-kafedralnii-sobor"
       ],
       "contact_checked": "2026-12-16",
       "parent": "lt-mp-vilnius-city-deanery"
@@ -1342,23 +1341,25 @@
       "sources": [
         "https://www.orthodoxy.lt/marie-magdalininskii-monastyr",
         "https://www.orthodoxy.lt/khramy/khram-v-chest-sv-blg-kn-aleksandra-nevskogo",
-        "https://vilnius.lt/savivaldybe/miesto-pletra/numatomu-statiniu-projektavimo-viesumas/visuomenes-informavimas-apie-numatoma-religines-paskirties-pastato-lenku-g-1a-vilniuje-rekonstravima"
+        "http://www.magdala.lt/kontakty.html/"
       ],
       "address": [
         "Lenkų g. 1",
         "LT-02115 Vilnius"
       ],
       "phones": [
-        "+370 656 47045"
+        "+370 656 47045",
+        "+370 614 46181"
       ],
       "emails": [
         "magdala@magdala.lt"
       ],
       "contact_sources": [
         "https://www.orthodoxy.lt/khramy/khram-v-chest-sv-blg-kn-aleksandra-nevskogo",
-        "https://vilnius.lt/savivaldybe/miesto-pletra/numatomu-statiniu-projektavimo-viesumas/visuomenes-informavimas-apie-numatoma-religines-paskirties-pastato-lenku-g-1a-vilniuje-rekonstravima"
+        "http://www.magdala.lt/kontakty.html/"
       ],
-      "contact_checked": "2026-12-16"
+      "contact_checked": "2026-12-16",
+      "site": "http://www.magdala.lt/"
     },
     "lt-mp-vilnius-nicholas-parish": {
       "seat": "Vilnius",
@@ -1644,9 +1645,21 @@
         "locality": "Klaipėda",
         "sources": [
           "https://www.orthodoxy.lt/blagochiniya",
-          "https://www.orthodoxy.lt/blagochiniya/klaipedskoe"
+          "https://www.orthodoxy.lt/blagochiniya/klaipedskoe",
+          "https://blagovestnik.lt/kontakty"
         ],
-        "checked": "2026-12-16"
+        "checked": "2026-12-16",
+        "site": "https://blagovestnik.lt/",
+        "phones": [
+          "+370 (682) 91939"
+        ],
+        "emails": [
+          "info@blagovestnik.lt"
+        ],
+        "contact_sources": [
+          "https://blagovestnik.lt/kontakty"
+        ],
+        "contact_checked": "2026-12-16"
       },
       {
         "id": "lt-mp-visaginas-deanery",
@@ -1661,6 +1674,33 @@
         "sources": [
           "https://www.orthodoxy.lt/blagochiniya",
           "https://www.orthodoxy.lt/blagochiniya/visaginskoe"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "lt-mp-silute-archangel-michael-parish",
+        "parent": "lt-mp-klaipeda-deanery",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Parish of Saint Michael the Archangel in Šilutė",
+        "local": "Шилутский православный приход в честь Архангела Михаила",
+        "country": "LT",
+        "seat": "Šilutė",
+        "locality": "Šilutė",
+        "dedication": "архистратиг Божий Михаил",
+        "founded": [
+          "1989"
+        ],
+        "phones": [
+          "+370 460 43-495"
+        ],
+        "contact_sources": [
+          "https://www.orthodoxy.lt/khramy/khram-vo-imya-arkhistratiga-bozhiya-mikhaila"
+        ],
+        "contact_checked": "2026-12-16",
+        "sources": [
+          "https://www.orthodoxy.lt/khramy/khram-vo-imya-arkhistratiga-bozhiya-mikhaila",
+          "https://www.orthodoxy.lt/blagochiniya/klaipedskoe"
         ],
         "checked": "2026-12-16"
       }

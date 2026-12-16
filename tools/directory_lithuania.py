@@ -502,8 +502,8 @@ def build():
         }
     if len(payloads["ep-lithuania"]["rows"]) != 10:
         raise ValueError("Lithuanian Exarchate must publish exactly 10 rows")
-    if len(payloads["ru-vilnius"]["rows"]) != 63:
-        raise ValueError("Vilnius Diocese must publish exactly 63 rows")
+    if len(payloads["ru-vilnius"]["rows"]) != 64:
+        raise ValueError("Vilnius Diocese must publish exactly 64 rows")
     return payloads
 
 
@@ -575,8 +575,8 @@ def main():
         for error in errors:
             print(error, file=sys.stderr)
         return 1
-    print("Lithuania branches: 2 parents, 42 parishes, 20 churches, "
-          "1 chapel, 1 mission, 2 monasteries")
+    print("Lithuania branches: %d parents, %d locations" %
+          (len(payloads), sum(len(p["rows"]) for p in payloads.values())))
     return 0
 
 
