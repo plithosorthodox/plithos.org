@@ -18,9 +18,9 @@
       "total": 54
     },
     "ge-western-europe": {
-      "ES": 3,
-      "PT": 0,
-      "total": 3
+      "ES": 10,
+      "PT": 1,
+      "total": 11
     },
     "ro-spain": {
       "ES": 154,
@@ -54,7 +54,7 @@
     },
     "ES": 237,
     "PT": 62,
-    "total": 299
+    "total": 307
   },
   "candidates": [
     {
@@ -369,5 +369,12 @@
       "result": "No current Spanish or Portuguese body was found in the official structures of its Moscow Patriarchate parent.",
       "source": "https://patriarchia.ru/en/"
     }
-  ]
+  ],
+  "current_parish_review": {
+    "ge-western-europe-iberia": {
+      "checked": "2026-12-16",
+      "canonical_roster": "https://www.qartulieklesiabcn.es/eparquia-europa-occidental",
+      "reconciliation_ledger": "tools/directory_candidates/france.json, current_parish_review, ge-western-europe-france"
+    }
+  }
 }

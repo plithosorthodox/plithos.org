@@ -2355,7 +2355,7 @@ ROWS["sr-western-europe"] = SERBIAN_ROWS
 EXPECTED = {
     "bg-western-central-europe": 6,
     "ep-spain": 54,
-    "ge-western-europe": 3,
+    "ge-western-europe": 11,
     "ro-spain": 169,
     "ru-archdiocese-western-europe": 2,
     "ru-great-britain-and-western-europe-rocor": 2,
@@ -2363,7 +2363,126 @@ EXPECTED = {
     "sr-western-europe": 18,
     "ukraine-uoc": 3,
 }
-EXPECTED_COUNTRIES = {"ES": 237, "PT": 62}
+EXPECTED_COUNTRIES = {"ES": 244, "PT": 63}
+ROWS['ge-western-europe'].extend([
+    {
+        'id': 'es-ge-arnedo-saint-george',
+        'parent': 'ge-western-europe',
+        'country': 'ES',
+        'name': 'Saint George Georgian Orthodox Parish in Arnedo',
+        'local': 'არნედო, წმინდა გიორგი',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'seat': 'Arnedo',
+        'sources': ['https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc60',
+         'https://www.parroquiadearnedo.org/espacios-parroquiales-2/escuela-de-santa-eulalia-2/',
+         'https://www.orthodoxy.ge/tsnobarebi/evropis_samrevloebi.htm'],
+        'checked': '2026-12-16',
+        'address': ['Avenida del Cidacos 11', '26580 Arnedo, La Rioja, Spain'],
+    },
+    {
+        'id': 'es-ge-alicante-saint-nicholas',
+        'parent': 'ge-western-europe',
+        'country': 'ES',
+        'name': 'Saint Nicholas Georgian Orthodox Parish in Alicante',
+        'local': 'ალიკანტე, წმინდა ნიკოლოზი',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'seat': 'Alicante',
+        'sources': ['https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc63',
+         'https://diocesisvitoria.org/d-juan-carlos-elizalde-visita-la-iglesia-ortdoxa-georgiana-san-jorge-en-vitoria-gasteiz/',
+         'https://www.orthodoxy.ge/tsnobarebi/evropis_samrevloebi.htm'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'es-ge-burgos-saint-andrew',
+        'parent': 'ge-western-europe',
+        'country': 'ES',
+        'name': 'Saint Andrew the First-Called Georgian Orthodox Parish in Burgos',
+        'local': 'ბურგოსი, წმინდა ანდრია პირველწოდებული',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'seat': 'Burgos',
+        'sources': ['https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc64',
+         'https://riull.ull.es/xmlui/bitstream/handle/915/22133/Las_iglesias_ortodoxas_en_Espana__retos_y_perspectivas.pdf#page=255'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'es-ge-valencia-saint-andrew',
+        'parent': 'ge-western-europe',
+        'country': 'ES',
+        'name': 'Saint Andrew the First-Called Georgian Orthodox Parish in Valencia',
+        'local': 'ვალენსია, წმინდა ანდრია პირველწოდებული',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'seat': 'Valencia',
+        'sources': ['https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc66',
+         'https://riull.ull.es/xmlui/bitstream/handle/915/22133/Las_iglesias_ortodoxas_en_Espana__retos_y_perspectivas.pdf#page=255'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'es-ge-seville-saint-nino',
+        'parent': 'ge-western-europe',
+        'country': 'ES',
+        'name': 'Saint Nino Georgian Orthodox Parish in Seville',
+        'local': 'სევილია, წმინდა ნინო',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'seat': 'Sevilla',
+        'sources': ['https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc67',
+         'https://riull.ull.es/xmlui/bitstream/handle/915/22133/Las_iglesias_ortodoxas_en_Espana__retos_y_perspectivas.pdf#page=255'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'es-ge-cordoba-saint-ketevan',
+        'parent': 'ge-western-europe',
+        'country': 'ES',
+        'name': 'Saint Ketevan the Martyr Georgian Orthodox Parish in Córdoba',
+        'local': 'კორდობა, წმინდა ქეთევან წამებული',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'seat': 'Córdoba',
+        'sources': ['https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc68'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'es-ge-lleida-saint-george',
+        'parent': 'ge-western-europe',
+        'country': 'ES',
+        'name': 'Saint George Georgian Orthodox Parish in Lleida',
+        'local': 'ლეიდა, წმინდა გიორგი',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'seat': 'Lleida',
+        'sources': ['https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc69',
+         'https://www.bisbatlleida.org/sites/default/files/Nit%20de%20les%20Religions.pdf#page=4'],
+        'checked': '2026-12-16',
+        'address': ['Gran Passeig de Ronda 54', '25006 Lleida, Spain'],
+    },
+    {
+        'id': 'pt-ge-lisbon-saint-ketevan',
+        'parent': 'ge-western-europe',
+        'country': 'PT',
+        'name': 'Saint Ketevan the Martyr Georgian Orthodox Parish in Lisbon',
+        'local': 'ლისაბონი, წმინდა ქეთევან წამებული',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'seat': 'Lisboa',
+        'sources': ['https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc74',
+         'https://www.patriarcado-lisboa.pt/site/docs/2022311anuario_21_22b.pdf#page=102'],
+        'checked': '2026-12-16',
+    },
+])
+
+CONTACT_REVIEW = json.loads(Path(__file__).with_name(
+    "directory_iberia_contacts.json").read_text(encoding="utf-8"))
+_contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
+if CONTACT_REVIEW.keys() - _contact_rows.keys():
+    raise ValueError("Iberia contact review references unknown locations")
+for _id, _update in CONTACT_REVIEW.items():
+    _contact_rows[_id].update(_update)
+
+
 ENGLISH_NAMES = {item["id"]: item["name"]
                  for source_rows in ROWS.values() for item in source_rows}
 

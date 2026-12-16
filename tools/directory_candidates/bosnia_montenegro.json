@@ -1901,6 +1901,18 @@
         "Donja Slabinja has recorded liturgy during reconstruction and is an active recurring worship site. Dobrljin also has a public April 2026 schedule during repair.",
         "The Novi Grad civic list spans dioceses. Blatna, Bušević, Matavazi and Velika Rujiška are not Banja Luka sites, and Svodna belongs with Prijedor Deanery. Prepare matching updates separately."
       ]
+    },
+    "ba-bihac-petrovac-public-pastoral-contacts": {
+      "checked": "2026-12-16",
+      "scope": "Published contacts and pastoral geography from the current Bihać-Petrovac diocesan contact page, plus Novi Grad municipal cross-check.",
+      "notes": [
+        "Exact administrative parish mappings only. The current diocesan clergy roster supersedes the older diocesan deanery page for serving clergy. Used the current roster for its public email, landline, mobile and business address, excluding deacon contacts and independent historical locality assumptions.",
+        "Four worship sites currently assigned to Tomina are actually listed in order under Hadrovačka on the official diocesan deanery page. Reparent to its already-present ba-sr-bp-current-parish-hadrovacke row in the same shard. IDs remain stable.",
+        "Bušević parish office is in neighboring Blatna and its parish church in Krupa na Uni civil municipality. Holy Trinity Blatna is a verified worship site because the diocesan report documents a Divine Liturgy there. The old roster calls it under construction as of its original text, but ongoing building did not prevent worship.",
+        "Do not apply the Novi Grad municipal phone for former Rujiška priest to the Rujiško-Dubovička parish when the current diocesan roster lists another pastor. Do not impose the same Novi Grad postal label on Velika and Mala Krupska Rujiška. Mala Novska Rujiška is a separate place in another parish.",
+        "The diocesan address directory gives two different postcodes for Podrašnica on adjoining pastor records and incompatible zone for Rudice. Ambiguous postcodes were omitted. The Nativity Mrkonjić Grad second parish landline looks anomalous for the town area code and is omitted; the pastor mobile and mailbox are explicit.",
+        "Combined older subdivisions for Glamoč, Livno and Drinić are not promoted as singleton matches. Separate cross-check of the current parish roster and service venues remains appropriate."
+      ]
     }
   }
 }

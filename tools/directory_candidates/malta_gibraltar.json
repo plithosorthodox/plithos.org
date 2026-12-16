@@ -9,14 +9,15 @@
   "published_summary": {
     "by_country": {
       "GI": 1,
-      "MT": 8
+      "MT": 9
     },
     "ep-malta": 5,
     "ro-italy": 1,
     "ru-great-britain-and-western-europe-rocor": 1,
     "russia": 1,
     "sr-switzerland": 1,
-    "total": 9
+    "total": 10,
+    "ge-western-europe": 1
   },
   "candidates": [
     {
@@ -114,5 +115,12 @@
         "https://archeveche.eu/en/lieux/"
       ]
     }
-  ]
+  ],
+  "current_parish_review": {
+    "ge-western-europe-malta": {
+      "checked": "2026-12-16",
+      "canonical_roster": "https://www.qartulieklesiabcn.es/eparquia-europa-occidental",
+      "reconciliation_ledger": "tools/directory_candidates/france.json, current_parish_review, ge-western-europe-france"
+    }
+  }
 }

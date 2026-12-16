@@ -200,6 +200,7 @@ ROWS = {
 
 
 EXPECTED = {
+    'ge-western-europe': 1,
     "ep-malta": 5,
     "ro-italy": 1,
     "ru-great-britain-and-western-europe-rocor": 1,
@@ -207,7 +208,26 @@ EXPECTED = {
     "sr-switzerland": 1,
 }
 
-EXPECTED_COUNTRIES = {"GI": 1, "MT": 8}
+EXPECTED_COUNTRIES = {"GI": 1, "MT": 9}
+
+ROWS['ge-western-europe'] = []
+ROWS['ge-western-europe'].extend([
+    {
+        'id': 'mt-ge-sliema-saint-john-chrysostom',
+        'parent': 'ge-western-europe',
+        'country': 'MT',
+        'name': 'Saint John Chrysostom Georgian Orthodox Parish in Sliema',
+        'local': 'მალტა, წმინდა იოანე ოქროპირი',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'seat': 'Sliema',
+        'sources': ['https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc75',
+         'https://www.salesiansmalta.org/contact-us/',
+         'https://www.interpressnews.ge/ka/article/232178-kunzul-maltaze-kartuli-kulturis-centri-da-samrevlo-daarsda/'],
+        'checked': '2026-12-16',
+        'address': ['Salesian Oratory of Saint John Bosco', 'St John Bosco Street', 'SLM 1925 Sliema, Malta'],
+    },
+])
 
 ENGLISH_NAMES = {
     item["id"]: item["name"]

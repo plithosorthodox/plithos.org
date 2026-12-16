@@ -5457,6 +5457,13 @@ if CONTACT_REVIEW.keys() - _contact_rows.keys():
 for _id, _update in CONTACT_REVIEW.items():
     _contact_rows[_id].update(_update)
 
+# Come after the current Hadrovačka parish when its source roster assigns
+# an existing chapel to that parish.
+_bp_rows = ROWS["sr-bihac-petrovac"]
+ROWS["sr-bihac-petrovac"] = sorted(
+    _bp_rows, key=lambda row: "parent" in CONTACT_REVIEW.get(row["id"], {})
+)
+
 
 ENGLISH_NAMES = {
     item["id"]: item["name"]

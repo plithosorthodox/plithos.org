@@ -655,6 +655,12 @@
           "reason": "The Patriarchate's educational list names weudiocese.ge for the educational and cultural center. Working church content on this shared URL was not confirmed."
         }
       ]
+    },
+    "ge-italy-milan-contact": {
+      "checked": "2026-12-16",
+      "institutional_source_age": "The Milan Council of Christian Churches' 2018 directory published the number in the institutional block for Saint Queen Tamar at Via Adolfo Consolini 3.",
+      "recent_public_match": "Two current public directories continue to list the same number for the Georgian parish, but give a separate location on Via Privata Carlo Antonio Carlone. The current Georgian Church roster remains controlling for the worship address.",
+      "without_current_repeat": "The 2018 directory's second number and email were not corroborated in a current listing."
     }
   }
 }

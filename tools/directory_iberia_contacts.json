@@ -1,0 +1,52 @@
+{
+  "es-ge-barcelona-saint-nino": {
+    "seat": "Barcelona",
+    "address": [
+      "Passeig de Santa Eulàlia 23",
+      "Sarrià-Sant Gervasi",
+      "08017 Barcelona, Spain"
+    ],
+    "site": "https://www.qartulieklesiabcn.es/",
+    "phones": [
+      "+34 631 637 840"
+    ],
+    "emails": [
+      "qartulieklesiabcn@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.qartulieklesiabcn.es/",
+      "https://www.qartulieklesiabcn.es/contacto"
+    ],
+    "contact_checked": "2026-12-16",
+    "sources": [
+      "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc59",
+      "https://www.qartulieklesiabcn.es/contacto",
+      "https://www.qartulieklesiabcn.es/es/historia"
+    ],
+    "checked": "2026-12-16"
+  },
+  "es-ge-madrid-saint-george": {
+    "seat": "Madrid",
+    "address": [
+      "Calle Claudio Sánchez Albornoz 4, bajo B",
+      "28024 Madrid, Spain"
+    ],
+    "sources": [
+      "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc65",
+      "https://maper.mjusticia.gob.es/Maper/DetalleEntidadReligiosa.action?numeroInscripcion=023015"
+    ],
+    "checked": "2026-12-16"
+  },
+  "es-ge-vitoria-saint-george": {
+    "seat": "Vitoria-Gasteiz",
+    "address": [
+      "Calle Reyes Católicos 20, bajo",
+      "Vitoria-Gasteiz, Álava, Spain"
+    ],
+    "sources": [
+      "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc61",
+      "https://diocesisvitoria.org/d-juan-carlos-elizalde-visita-la-iglesia-ortdoxa-georgiana-san-jorge-en-vitoria-gasteiz/"
+    ],
+    "checked": "2026-12-16"
+  }
+}

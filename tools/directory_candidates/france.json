@@ -697,6 +697,245 @@
           "reason": "Current Mexican and Caribbean Archdiocese schedule confirms Sunday liturgy at its only explicitly published Pointe-à-Pitre address and existing role contacts. Do not reuse the Guadeloupe address as a Martinique location."
         }
       ]
+    },
+    "ge-western-europe-france": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "scope": "Western Eparchy of the Georgian Orthodox Church. Sister-parish roster reconciliation for France, Iberia, Malta and Switzerland.",
+      "canonical_roster": "https://www.qartulieklesiabcn.es/eparquia-europa-occidental",
+      "summary": {
+        "first_party_cards": 44,
+        "by_country": {
+          "FR": 27,
+          "ES": 11,
+          "CH": 4,
+          "PT": 1,
+          "MT": 1
+        },
+        "verified_new": 34,
+        "existing": 7,
+        "duplicate_country_card": 1,
+        "ambiguous_localities": 2,
+        "new_venues_with_exact_or_named_worship_destination": 8,
+        "existing_street_address_updates": 3,
+        "new_public_phone_fields": 1,
+        "existing_phone_and_email_updates": 1
+      },
+      "observations": [
+        {
+          "record": "es-ge-barcelona-saint-nino",
+          "decision": "The parish's own current site, telephone, email and Sunday service location are explicit. The roster says 2006 and the parish's own history says 3 January 2007. Omit founding date in this update.",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc59",
+            "https://www.qartulieklesiabcn.es/contacto",
+            "https://www.qartulieklesiabcn.es/es/historia"
+          ]
+        },
+        {
+          "record": "es-ge-madrid-saint-george",
+          "decision": "Current Georgian roster, state registry and earlier study identify the same worship site. The registry does not publish a phone in its parish entry.",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc65",
+            "https://maper.mjusticia.gob.es/Maper/DetalleEntidadReligiosa.action?numeroInscripcion=023015"
+          ]
+        },
+        {
+          "record": "es-ge-vitoria-saint-george",
+          "decision": "Use number 20 from the current roster and Catholic diocesan visit. The sixteen-year-old list gives number 22 and older parish contact details, neither carried forward.",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc61",
+            "https://diocesisvitoria.org/d-juan-carlos-elizalde-visita-la-iglesia-ortdoxa-georgiana-san-jorge-en-vitoria-gasteiz/",
+            "https://www.orthodoxy.ge/tsnobarebi/evropis_samrevloebi.htm"
+          ]
+        },
+        {
+          "record": "es-ge-lleida-saint-george",
+          "decision": "The current sister parish lists the Georgian Saint George body at this address. A current local religious event confirms the separate Romanian host at the same location. Preserve Georgian and Romanian affiliations. The parish roster gives 25006 and current tourist mapping gives 25003. The Romanian listing uses the same 25006 as the Georgian roster. Avoid asserting an alternate door.",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc69",
+            "https://www.bisbatlleida.org/sites/default/files/Nit%20de%20les%20Religions.pdf#page=4",
+            "https://romanialangatine.com/institutii-publice/biserici/biserica-parohia-nasterea-sfantului-ioan-botezatorul-lleida-2265"
+          ]
+        },
+        {
+          "record": "es-ge-cordoba-saint-ketevan",
+          "decision": "Contemporary Georgian roster takes precedence for the current name Saint Ketevan the Martyr. The older academic book's Santa Catalina La Grande wording is not a separate parish confirmation.",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc68",
+            "https://riull.ull.es/xmlui/bitstream/handle/915/22133/Las_iglesias_ortodoxas_en_Espana__retos_y_perspectivas.pdf#page=255"
+          ]
+        },
+        {
+          "record": "pt-ge-lisbon-saint-ketevan",
+          "decision": "Contemporary Georgian roster resolves the old identity/parentage hold. The Catholic Patriarchate's 2021-22 directory gives a second-floor contact address. Current worship at that exact site was not confirmed.",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc74",
+            "https://www.patriarcado-lisboa.pt/site/docs/2022311anuario_21_22b.pdf#page=102"
+          ]
+        },
+        {
+          "record": "mt-ge-sliema-saint-john-chrysostom",
+          "decision": "Current Georgian Eparchy identifies this distinct named parish, parish priest and Sliema venue. The 2013 foundation reporting independently links to the Eparchy. The separate Ecumenical Patriarchate Georgian-speaking parish is documented by Constantinople and should retain its own row. Catholic Salesian host contact is not an Orthodox parish contact.",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc75",
+            "https://ec-patr.org/entities/patriarhiki-eksarxia-melitis/",
+            "https://www.salesiansmalta.org/contact-us/"
+          ]
+        },
+        {
+          "record": "fr-ge-cantauque-saint-george",
+          "decision": "The same Georgian Saint George/Cantauque parish appears twice, under France and Spain. Spain card supplies the monastery worship venue in Villebazy and names the same priest as France card. List one French parish. Retain the separate Romanian monastery listing. Conflicting founding years 2009 and 2026 are omitted.",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc22",
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc62",
+            "https://www.monastere-cantauque.com/en/orthodox-monastery-of-the-theotokos-and-saint-martin/"
+          ]
+        },
+        {
+          "record": "fr-ge-denat-saint-nicholas",
+          "decision": "The 2026 first-party roster says Saint Nicholas, Albi, and directly places services at Église orthodoxe in Dénat. The older directory labels its same-location Georgian listing Saint Nino and names the same parish priest. Publish one current Georgian record and preserve the distinct Serbian host church. No second Georgian site is established.",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc7",
+            "https://orthodoxie.com/annuaire/nino-denat-en-albigeois-sainte-326",
+            "https://dioceseserbe.org/fr/france/"
+          ]
+        },
+        {
+          "record": "fr-ge-rennes-archangel-gabriel",
+          "decision": "The current 2026 announcement prints the exact worship address and names the same priest as the 2023 public interparish newsletter. The newsletter labels its mobile as the Georgian community's parish contact. The newsletter's address also matches the current worship notice. Email and social page ownership remain unverified.",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc27",
+            "https://mzk.ge/ge/news/90543-reneshi-ghvtismshoblis-midzinebis-dghesastsaultan-dakavshirebit-sadghesastsaulo-liturgia-aghevlineba",
+            "https://ro.scribd.com/document/782092062/Feuillet-Ste-Anne-n-117"
+          ]
+        },
+        {
+          "records": [
+            "fr-ge-strasbourg-saint-ketevan",
+            "fr-ge-strasbourg-saint-ilia",
+            "fr-ge-vannes-saint-gregory-khandzta",
+            "fr-ge-vannes-saint-gabriel-confessor"
+          ],
+          "decision": "The foundings, dedications and assigned priests distinguish two currently listed Georgian entities in each city. Only Strasbourg Saint Ketevan has a precise worship address available.",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc1",
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc2",
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc14",
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc25"
+          ]
+        },
+        {
+          "record": "fr-ge-villeneuve-saint-georges-saint-tamar",
+          "decision": "Exact worship address established. AEOF prints eparchy-level contacts for the now deceased metropolitan at the same address. Do not publish them as current parish or higher-level contact.",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc4",
+            "https://www.aeof.fr/uploads/files/AEOF-AnnuaireRegroup%C3%A92024.pdf#page=2",
+            "https://www.youtube.com/watch?v=jyAE8_bPfRQ"
+          ]
+        }
+      ],
+      "switzerland": [
+        {
+          "id": "ch-ge-chambesy-saint-catherine",
+          "source": "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc70",
+          "result": "Published exact address matches. Older Church account and University of Lucerne confirm shared site, with no separate current parish phone or email."
+        },
+        {
+          "id": "ch-ge-zurich-saint-nino",
+          "source": "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc71",
+          "result": "Published Glattstegweg 91 matches current Swiss Orthodox directory, which directs readers to the eparchy's general social page. No verified own site or separate parish-direct contact.",
+          "independent_source": "https://orthodoxie.ch/de/deutsch/verzeichnis/zuerich-georgisch-orthodoxe-gemeinde-der-heiligen-nino/"
+        },
+        {
+          "id": "ch-ge-lausanne-saint-gregory-peradze",
+          "source": "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc72",
+          "result": "Published seat matches. Searches did not identify a current exact address or role contact."
+        },
+        {
+          "id": "ch-ge-bern-saint-nino",
+          "source": "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc73",
+          "result": "Published Rathausgasse 2 matches current Swiss Orthodox directory. That source refers readers to the eparchy's general social page. No verified own site or separate parish-direct contact.",
+          "independent_source": "https://orthodoxie.ch/de/deutsch/verzeichnis/bern-georgisch-orthodoxe-gemeinde-der-heiligen-nino/"
+        }
+      ],
+      "holds": [
+        {
+          "designation": "Saint Nino, Konis",
+          "source": "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc3",
+          "reason": "Both official current and older 2010 Church rosters carry the parish and its parentage. The published Latin name Konis and Georgian form კონი do not establish the civil locality. Do not infer Caen, Cannes, Cognin or Cuneo."
+        },
+        {
+          "designation": "Saint Gregory of Khandzta, Chalon",
+          "source": "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc17",
+          "reason": "Current roster names Chalon without department, street or map. Same-name French communes and a separate Serbian parish with Georgian members make a matching guess unreliable."
+        },
+        {
+          "designation": "Saint George in Rouen",
+          "source": "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc5",
+          "reason": "Eligible parish, but roster street and postcode combination is unresolved. The route is independently documented in Quevillon, 76840, while roster shows 76113. No precise Georgian worship building was established.",
+          "cross_source": "https://www.seine-maritime.gouv.fr/contenu/telechargement/36257/245016/file/Arr%C3%AAt%C3%A9%20et%20annexe.pdf#page=13"
+        },
+        {
+          "designation": "Saint Nicholas in Dijon",
+          "source": "https://asso-info.fr/eglise-orthodoxe-georgienne-de-dijon-paroisse-saint-nikolozi",
+          "reason": "2026 French civil association filing is current, but the Georgian roster omits Dijon and no first-party Church listing or service evidence was found. Retain as a candidate."
+        }
+      ]
+    },
+    "fr-antioch-contacts": {
+      "country": "FR",
+      "checked": "2026-12-16",
+      "scope": "All four existing French Antiochian bodies, one confirmed omitted parish, and two verified Romanian contact follow-ups",
+      "ready": {
+        "Vaucresson": "The own AGOAP site carries the archdiocese tie and association email. The city and AEOF-derived roster agree on the church and two clergy mobiles. The roster labels the parish cathedral, while the own and city sites use parish. The package preserves the existing type. Clergy landline is separate from diocesan administration. Conflicting lay contacts omitted.",
+        "Tours": "Current parish calendar corroborates the telephone as well as recurring 2026 services. The own history puts the main church entrance on Place Paul-Bert and the Catholic parish also gives the square as the church address and postal district 37100. IGN public geocoder confirms Place Paul Bert and 37100, without matching the parish contact page's 69 Quai Paul-Bert as an exact house number. Published visitor location uses the named church and square.",
+        "Nice": "Parish and Catholic host both give number 249. Host and AEOF-derived roster confirm postal district 06200. AEOF-derived roster public role phone is for the Orthodox priest. Catholic host phone and email are separate and excluded.",
+        "Villardonnel": "Patriarchate directly confirms address, hospitality and main phone. AEOF-derived printed monastery listing gives the community email and the current directory adds the second telephone. The same Antiochian congregation appears under the site title La Barthe Haute and monastery title. One row. The French Catholic diocese's separate phone at this property belongs to the hosted Melkite Catholic sisters and is excluded.",
+        "Le Blanc-Mesnil": "Parish association account, association legal identity text expressly naming Orthodox Antioch jurisdiction, and public Orthodox roster confirm one active parish. Registry primary establishment number 3 also matches the IGN exact address. App shows 3-5-7 as the full complex, historic Catholic account 5-7. Current pastor title differs across listings, so public phone is recorded without attributing a role beyond the roster.",
+        "Carcassonne Maquens": "Orthodox and Catholic ecumenical directories confirm the same Romanian clergy and church; host publishes the parish mailbox and public clergy role contacts.",
+        "Reims": "The Romanian archdiocese confirms the same current priest whose public phone is printed by the AEOF-derived directory. Existing exact address remains."
+      },
+      "held": [
+        {
+          "name": "Antiochian listing Les Trois Saints Docteurs, Strasbourg",
+          "reason": "AEOF-derived directory gives only city and route link without physical church, and publishes the same clergy phone as current Vaucresson. The homonymous current parish explicitly belongs to the Ecumenical Patriarchate. Separate Antiochian congregation, service recurrence or current premises need competent first-party confirmation.",
+          "sources": [
+            "https://orthodoxie.com/annuaire/les-trois-saints-docteurs-strasbourg-253",
+            "https://enoriastrasbourg.fr/",
+            "https://orthodoxie.com/annuaire/eglise-cathedrale-sainte-helene-vaucresson-367"
+          ]
+        },
+        {
+          "name": "Historic Antiochian listing in Saint-Laurent-en-Royans",
+          "reason": "Directory gives only town with Fr Nicodème Majalli. His founding Grasse mission's current post says he died, and his own historic public blog identified a residential address in another commune, without evidence of worship there. No active successor or distinct local venue was found. Nearby Greek communities and the Saint-Antoine monastery are separate.",
+          "sources": [
+            "https://orthodoxie.com/annuaire/saint-laurent-en-royans-148",
+            "https://eglise-orthodoxe-grasse.blogspot.com/2026/06/fete-des-15-ans-de-la-mission-orthodoxe.html?m=0",
+            "https://spiritualite-orthodoxe.blogspot.com/"
+          ]
+        },
+        {
+          "name": "Le Blanc-Mesnil historic site",
+          "reason": "The etoiledantioche.com link returned unreachable. Its historic listing and the parish's donation account were not used as a web address for readers.",
+          "sources": [
+            "https://www.etoiledantioche.com/",
+            "https://www.helloasso.com/associations/association-des-grecs-orthodoxes-d-antioche"
+          ]
+        },
+        {
+          "name": "Saint-Julien-le-Pauvre, Paris",
+          "reason": "Melkite Greek Catholic parish, confirmed by its own site and Catholic diocesan registration. Outside the Eastern Orthodox directory scope.",
+          "sources": [
+            "https://www.sjlp-paris.org/",
+            "https://dioceseparis.fr/lieux-de-culte-19371"
+          ]
+        }
+      ],
+      "existing_hierarchy": "Parent an-france already has the current verified administrative phone and mailbox. Its official site is the patriarchal department. The separate 22 avenue Kléber address is an office, not the Vaucresson worship building.",
+      "hierarchy_sources": [
+        "https://www.antiochefrance.org/",
+        "https://www.aeof.fr/uploads/files/AEOF-AnnuaireRegroup%C3%A92024%281%29.pdf#page=1"
+      ]
     }
   }
 }
