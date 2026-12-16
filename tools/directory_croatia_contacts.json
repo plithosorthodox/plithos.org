@@ -999,6 +999,798 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "hr-sr-ob-beli-manastir": {
+    "parent": "hr-sr-ob-baranja-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 31 702 174",
+      "+385 98 689 625"
+    ],
+    "emails": [
+      "spcobelimanastir@mail.inet.hr"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-bijelo-brdo": {
+    "parent": "hr-sr-ob-osijek-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 31 597 695",
+      "+385 98 826 286"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-bobota": {
+    "parent": "hr-sr-ob-borovo-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 32 560 134",
+      "+385 98 1739 771"
+    ],
+    "emails": [
+      "klajic86@mail.ru"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-bolman": {
+    "parent": "hr-sr-ob-baranja-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 31 597 834",
+      "+385 98 589 627"
+    ],
+    "emails": [
+      "parohijabolman@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-borovo-first": {
+    "parent": "hr-sr-ob-borovo-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 32 438 492",
+      "+385 95 9068 702"
+    ],
+    "emails": [
+      "ljubenko@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-borovo-naselje-first": {
+    "parent": "hr-sr-ob-borovo-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 32 422 303",
+      "+385 98 270 352"
+    ],
+    "emails": [
+      "paroh@spco-borovonaselje.org"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-borovo-naselje-second": {
+    "parent": "hr-sr-ob-borovo-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 97 720 2623"
+    ],
+    "emails": [
+      "kostasinisa.m@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-borovo-second": {
+    "parent": "hr-sr-ob-borovo-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 32 439 629",
+      "+385 98 584 642"
+    ],
+    "emails": [
+      "dserdar04@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-brsadin": {
+    "parent": "hr-sr-ob-borovo-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 32 569 030",
+      "+385 97 737 8604"
+    ],
+    "emails": [
+      "brsadinspco@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-budimci": {
+    "parent": "hr-sr-ob-osijek-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 98 543 953"
+    ],
+    "emails": [
+      "aco.vukad@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-cepin": {
+    "parent": "hr-sr-ob-osijek-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66",
+      "https://eparhijaosecka.hr/?A=G&G=2422"
+    ],
+    "phones": [
+      "+385 31 596 061",
+      "+385 31 505 124",
+      "+385 91 567 1847"
+    ],
+    "emails": [
+      "adjuranovic.vu@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-dalj-first": {
+    "parent": "hr-sr-ob-osijek-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 31 301 247",
+      "+385 95 5497 606"
+    ],
+    "emails": [
+      "vukasin.bojic111@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-dalj-mountain-monastery": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 99 245 0264"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-dalj-second": {
+    "parent": "hr-sr-ob-osijek-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 99 424 7678"
+    ],
+    "emails": [
+      "vlaovicmilovan@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-darda": {
+    "parent": "hr-sr-ob-baranja-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 31 740 040",
+      "+385 98 718 632"
+    ],
+    "emails": [
+      "protadjordje154@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-dopsin": {
+    "parent": "hr-sr-ob-osijek-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 98 163 6651"
+    ],
+    "emails": [
+      "savasimiczoran@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-erdut": {
+    "parent": "hr-sr-ob-osijek-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 99 424 7678"
+    ],
+    "emails": [
+      "vlaovicmilovan@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-gabos": {
+    "parent": "hr-sr-ob-osijek-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 32 536 175",
+      "+385 95 393 1669"
+    ],
+    "emails": [
+      "nkesonja@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-gornji-petrovci": {
+    "parent": "hr-sr-ob-vukovar-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 99 741 9924"
+    ],
+    "emails": [
+      "branislav.polimac@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-jagodnjak": {
+    "parent": "hr-sr-ob-baranja-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 31 745 011",
+      "+385 98 589 627"
+    ],
+    "emails": [
+      "slobodan.majkic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-jagodnjak-nectarios": {
+    "rank": "Chapel",
+    "name": "Saint Nectarios Serbian Orthodox Chapel in Jagodnjak",
+    "local": "Капела Светог Нектарија Егинског у Јагодњаку",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66",
+      "https://eparhijaosecka.hr/?A=G&G=1207"
+    ]
+  },
+  "hr-sr-ob-karanac": {
+    "parent": "hr-sr-ob-baranja-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 31 730 651",
+      "+385 98 132 3953"
+    ],
+    "emails": [
+      "spcoknezevivinogradi@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-knezevi-vinogradi": {
+    "parent": "hr-sr-ob-baranja-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 31 730 651",
+      "+385 98 132 3953"
+    ],
+    "emails": [
+      "spcoknezevivinogradi@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-marinci": {
+    "parent": "hr-sr-ob-borovo-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 32 562 027",
+      "+385 99 741 9924"
+    ],
+    "emails": [
+      "branislav.polimac@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-markusica": {
+    "parent": "hr-sr-ob-osijek-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 99 2122 760"
+    ],
+    "emails": [
+      "dragoslavsalajic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-mirkovci": {
+    "parent": "hr-sr-ob-vukovar-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 32 325 055",
+      "+385 98 588 370"
+    ],
+    "emails": [
+      "miladinspasojevic3@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-negoslavci": {
+    "parent": "hr-sr-ob-vukovar-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 32 517 077",
+      "+385 98 712 838"
+    ],
+    "emails": [
+      "o.zivanicd@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-orolik": {
+    "parent": "hr-sr-ob-vukovar-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 98 738 713"
+    ],
+    "emails": [
+      "trajkovic.s89@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "32243 Orolik, Croatia"
+    ]
+  },
+  "hr-sr-ob-osijek": {
+    "parent": "hr-sr-ob-osijek-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 31 505 124",
+      "+385 91 567 1847"
+    ],
+    "emails": [
+      "adjuranovic.vu@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-ostrovo": {
+    "parent": "hr-sr-ob-osijek-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 32 574 038",
+      "+385 95 393 1669"
+    ],
+    "emails": [
+      "nkesonja@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-pacetin": {
+    "parent": "hr-sr-ob-borovo-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 32 562 027",
+      "+385 99 741 9924"
+    ],
+    "emails": [
+      "branislav.polimac@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-petrova-slatina": {
+    "parent": "hr-sr-ob-osijek-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 31 296 819",
+      "+385 99 2924 744"
+    ],
+    "emails": [
+      "ristanic.dragan@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-popovac": {
+    "parent": "hr-sr-ob-baranja-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 31 702 174",
+      "+385 98 689 625"
+    ],
+    "emails": [
+      "spcobelimanastir@mail.inet.hr"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-silas": {
+    "parent": "hr-sr-ob-osijek-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 31 296 819",
+      "+385 99 2924 744"
+    ],
+    "emails": [
+      "ristanic.dragan@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-sotin": {
+    "parent": "hr-sr-ob-vukovar-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 32 440 847",
+      "+385 98 346 146"
+    ],
+    "emails": [
+      "arhnamvu@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-sremske-laze": {
+    "parent": "hr-sr-ob-vukovar-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 32 544 312",
+      "+385 98 738 713"
+    ],
+    "emails": [
+      "trajkovic.s89@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-sremski-cakovci": {
+    "parent": "hr-sr-ob-vukovar-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 98 738 713"
+    ],
+    "emails": [
+      "trajkovic.s89@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-tenja": {
+    "parent": "hr-sr-ob-osijek-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 31 290 955",
+      "+385 95 9041 436"
+    ],
+    "emails": [
+      "nenadrlazic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-trpinja": {
+    "parent": "hr-sr-ob-borovo-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 32 564 290",
+      "+385 99 4609 463"
+    ],
+    "emails": [
+      "sukunda88@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-ugljese": {
+    "parent": "hr-sr-ob-baranja-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66",
+      "https://eparhijaosecka.hr/?A=G&G=1106",
+      "https://eparhijaosecka.hr/?A=G&G=2386"
+    ],
+    "phones": [
+      "+385 31 740 040",
+      "+385 98 718 632"
+    ],
+    "emails": [
+      "protadjordje154@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-valpovo": {
+    "parent": "hr-sr-ob-osijek-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 31 505 124",
+      "+385 91 567 1847"
+    ],
+    "emails": [
+      "adjuranovic.vu@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-vera": {
+    "parent": "hr-sr-ob-borovo-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 32 566 071",
+      "+385 99 437 6430"
+    ],
+    "emails": [
+      "milosk70.mk@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-vinkovci": {
+    "parent": "hr-sr-ob-vukovar-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 32 333 173",
+      "+385 98 588 370"
+    ],
+    "emails": [
+      "spcovinkovci@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-vukovar-first": {
+    "parent": "hr-sr-ob-vukovar-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 32 524 428",
+      "+385 98 346 146"
+    ],
+    "emails": [
+      "arhnamvu@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-ob-vukovar-second": {
+    "parent": "hr-sr-ob-vukovar-archdeanery",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "phones": [
+      "+385 32 534 261",
+      "+385 98 918 4462"
+    ],
+    "emails": [
+      "miljen75@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhijaosecka.hr/?A=G&G=66"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "hr-sr-pavljani-peter-paul": {
     "parent": "hr-sr-bjelovar-deanery",
     "name": "Saints Peter and Paul Serbian Orthodox Church in Novi Pavljani",

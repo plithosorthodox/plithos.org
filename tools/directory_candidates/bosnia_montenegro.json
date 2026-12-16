@@ -267,5 +267,26 @@
         "https://www.oca.org/directories/world-churches"
       ]
     }
-  ]
+  ],
+  "current_parish_review": {
+    "ba-zahumlje-herzegovina-parish-contacts": {
+      "v": 1,
+      "country": "BA",
+      "checked": "2026-12-16",
+      "scope": "Zahumlje-Herzegovina diocesan office data for two deaneries and their named parish administrations in Bosnia and Herzegovina, with Sutorina's Montenegro office update.",
+      "sources": [
+        "https://eparhija-zahumskohercegovacka.org/parohije/",
+        "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+        "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+      ],
+      "accepted": [
+        {
+          "evidence": "The diocesan deanery pages publish named assignments, roles, address lines, phone numbers and email addresses. This reconciles all 27 Bosnia and Herzegovina parish administrations on those pages: 17 preexisting and 10 added, plus both deaneries, and Sutorina in Montenegro. The four Croatian venues are already covered separately and omitted here."
+        },
+        {
+          "evidence": "Transliterated street names and retained published 'bb' where the office is unnumbered. Duvno and Ljubuški keep their actual locality with the official clergy contact serving remotely from Mostar and Stolac respectively. Sutorina's official Igalo office is in Montenegro despite the directory's inconsistent caption. The 2026 first-party named parish activity is the next evidence pass for separate worship sites."
+        }
+      ]
+    }
+  }
 }

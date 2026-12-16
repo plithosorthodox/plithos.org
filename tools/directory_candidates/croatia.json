@@ -877,6 +877,32 @@
           "reason": "Older liturgy report is documented. Need current evidence of venue use."
         }
       ]
+    },
+    "croatia-osijek-baranja": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "scope": "Serbian Orthodox Eparchy of Osijek-Polje and Baranja in Croatia",
+      "published_rows_reviewed": 66,
+      "contacts_on_existing": 44,
+      "new_rows": 7,
+      "archdeaneries": {
+        "baranja": 8,
+        "borovo": 10,
+        "vukovar": 10,
+        "osijek": 15
+      },
+      "source": "https://eparhijaosecka.hr/?A=G&G=66",
+      "notes": [
+        "The address roster repeats the final-i general parish mailbox for Karanac and Kneževi Vinogradi. The named cleric subsections print a competing no-i spelling; retained the mailbox printed in each general parish heading.",
+        "Popovac uses its currently named administrator's published details. The generic leading landline conflicts with Bolman's repeated role contact and was omitted.",
+        "Orolik: the general roster prints an address in Sremski Čakovci and the priest entry prints a street number at Orolik. Town and postcode are supported, but the two addresses do not establish the church's street number.",
+        "Borovo Naselje: the official address directory publishes the parish email. The corresponding domain returns a hosting-panel redirect over HTTP and failed HTTPS, so it is not a confirmed own site.",
+        "Jagodnjak: the bishop's April 2023 consecration report supersedes the address roster's construction-era designation.",
+        "Uglješ: consecrated in 2022 and serving in 2026. Čepin: restoration was still in the tower-cross stage in November 2026; the current parish entry remains attached to the community.",
+        "Branjina's Church of Saint Nicholas, Studenac chapel and Popovac's Nativity chapel are separate venues. First-party reports explicitly verify liturgy at the church and recurring annual worship at Studenac. The canonical hierarchy explicitly identifies Popovac's chapel.",
+        "Archived Brana monastery is a historical ruin and is excluded. The Studenac worship site is distinct; references to the historical monastery do not establish an operating monastery.",
+        "Majar's destroyed church was excluded. Saint Paraskeva at Dobra Voda has recurring worship, but held exact street correction pending a first-party source. Current Vukovar second parish address is a shared administrative entry."
+      ]
     }
   }
 }

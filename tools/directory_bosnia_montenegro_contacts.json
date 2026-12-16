@@ -1,0 +1,425 @@
+{
+  "ba-sr-zah-parish-1-bilecka-parohija": {
+    "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+    "seat": "Bileća",
+    "name": "First Serbian Orthodox Parish in Bileća",
+    "address": [
+      "Kralja Aleksandra 19",
+      "89230 Bileća, Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 921 646"
+    ],
+    "emails": [
+      "nebojsakolovic@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-parish-1-gatacka-parohija": {
+    "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+    "seat": "Gacko",
+    "name": "First Serbian Orthodox Parish in Gacko",
+    "address": [
+      "Trg Save Vladislavića bb",
+      "89240 Gacko, Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 876 701"
+    ],
+    "emails": [
+      "sasakojovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-parish-1-parohija-mostarska": {
+    "parent": "ba-sr-zah-mostar-nevesinje-deanery",
+    "seat": "Mostar",
+    "name": "First Serbian Orthodox Parish in Mostar",
+    "address": [
+      "Konak 7",
+      "88000 Mostar, Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 36 554 121",
+      "+387 66 747 822"
+    ],
+    "emails": [
+      "duskokojic1988@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-parish-1-parohija-nevesinjska": {
+    "parent": "ba-sr-zah-mostar-nevesinje-deanery",
+    "seat": "Nevesinje",
+    "name": "First Serbian Orthodox Parish in Nevesinje",
+    "address": [
+      "Cara Dušana bb",
+      "88280 Nevesinje, Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 678 327"
+    ],
+    "emails": [
+      "mladencalija@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-parish-1-trebinjska-parohija": {
+    "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+    "seat": "Trebinje",
+    "name": "First Serbian Orthodox Parish in Trebinje",
+    "address": [
+      "Svetosavska 4",
+      "89101 Trebinje, Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 59 226 269",
+      "+387 65 669 647"
+    ],
+    "emails": [
+      "mladenzulovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-parish-2-bilecka-parohija": {
+    "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+    "seat": "Bileća",
+    "name": "Second Serbian Orthodox Parish in Bileća",
+    "address": [
+      "Kralja Aleksandra 19",
+      "89230 Bileća, Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 937 410"
+    ],
+    "emails": [
+      "daniloboro@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-parish-2-gatacka-parohija": {
+    "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+    "seat": "Gacko",
+    "name": "Second Serbian Orthodox Parish in Gacko",
+    "address": [
+      "Trg Save Vladislavića bb",
+      "89240 Gacko, Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 59 271 373",
+      "+387 66 689 868"
+    ],
+    "emails": [
+      "alexiongajic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-parish-2-parohija-mostarska": {
+    "parent": "ba-sr-zah-mostar-nevesinje-deanery",
+    "seat": "Mostar",
+    "name": "Second Serbian Orthodox Parish in Mostar",
+    "address": [
+      "Konak 7",
+      "88000 Mostar, Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 36 554 121",
+      "+387 65 849 016"
+    ],
+    "emails": [
+      "miso.grcic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-parish-2-parohija-nevesinjska": {
+    "parent": "ba-sr-zah-mostar-nevesinje-deanery",
+    "seat": "Nevesinje",
+    "name": "Second Serbian Orthodox Parish in Nevesinje",
+    "address": [
+      "Cara Dušana bb",
+      "88280 Nevesinje, Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 61 103 663"
+    ],
+    "emails": [
+      "slavkolalovic86@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-parish-2-trebinjska-parohija": {
+    "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+    "seat": "Trebinje",
+    "name": "Second Serbian Orthodox Parish in Trebinje",
+    "address": [
+      "Nikole Tesle 36",
+      "89101 Trebinje, Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 59 226 269",
+      "+387 65 366 832"
+    ],
+    "emails": [
+      "jerejnikola@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-parish-3-bilecka-parohija": {
+    "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+    "seat": "Bileća",
+    "name": "Third Serbian Orthodox Parish in Bileća",
+    "address": [
+      "Kralja Aleksandra 19",
+      "89230 Bileća, Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 691 558"
+    ],
+    "emails": [
+      "kalabic6@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-parish-3-parohija-mostarska": {
+    "parent": "ba-sr-zah-mostar-nevesinje-deanery",
+    "seat": "Mostar",
+    "name": "Third Serbian Orthodox Parish in Mostar",
+    "address": [
+      "Konak 7",
+      "88000 Mostar, Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 36 554 121",
+      "+387 66 871 089"
+    ],
+    "emails": [
+      "radic.neo84@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-parish-3-trebinjska-parohija": {
+    "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+    "seat": "Trebinje",
+    "name": "Third Serbian Orthodox Parish in Trebinje",
+    "address": [
+      "Svetosavska 4",
+      "89101 Trebinje, Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 59 226 269",
+      "+387 65 442 516"
+    ],
+    "emails": [
+      "borisbanduka@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-parish-4-trebinjska-parohija": {
+    "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+    "seat": "Trebinje",
+    "name": "Fourth Serbian Orthodox Parish in Trebinje",
+    "address": [
+      "Svetosavska 4",
+      "89101 Trebinje, Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 59 226 269",
+      "+387 65 547 424"
+    ],
+    "emails": [
+      "jer.ailic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-parish-5-trebinjska-parohija": {
+    "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+    "seat": "Trebinje",
+    "name": "Fifth Serbian Orthodox Parish in Trebinje",
+    "address": [
+      "Svetosavska 4",
+      "89101 Trebinje, Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 59 226 269",
+      "+387 65 577 248"
+    ],
+    "emails": [
+      "veljkovac77@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-parish-6-trebinjska-parohija": {
+    "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+    "seat": "Trebinje",
+    "name": "Sixth Serbian Orthodox Parish in Trebinje",
+    "address": [
+      "Nikole Tesle 36",
+      "89101 Trebinje, Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 59 226 269",
+      "+387 65 831 432"
+    ],
+    "emails": [
+      "milan_buzanin@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-parish-7-trebinjska-parohija": {
+    "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+    "seat": "Trebinje",
+    "name": "Seventh Serbian Orthodox Parish in Trebinje",
+    "address": [
+      "Svetosavska 4",
+      "89101 Trebinje, Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 59 226 269",
+      "+387 66 787 198"
+    ],
+    "emails": [
+      "otac.miroslav@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-zah-parish-srpska-pravoslavna-parohija-sutorinsko-krusevicka-u-sutorini": {
+    "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+    "name": "Serbian Orthodox Parish of Sutorina and Kruševice",
+    "seat": "Sutorina",
+    "address": [
+      "Dr Živojinovića bb",
+      "85347 Igalo, Montenegro"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 31 332 419",
+      "+382 68 395 400"
+    ],
+    "emails": [
+      "stevanduric2@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "contact_checked": "2026-12-16"
+  }
+}

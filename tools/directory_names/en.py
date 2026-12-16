@@ -4421,3 +4421,28 @@ SEATS.update({place: place for place in (
     "Sušak, Rijeka",
     "Vrbovsko",
 )})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Wachtberg",
+)})
+
+# Verified Balkan and Swiss locality spellings.
+SEATS.update({place: place for place in (
+    "Avtovac",
+    "Berkovići",
+    "Bileća",
+    "Dompierre",
+    "Gacko",
+    "Kifino Selo",
+    "Konjic",
+    "Ljubinje",
+    "Ljubuški",
+    "Mostar",
+    "Nevesinje",
+    "Péry",
+    "Stolac",
+    "Sutorina",
+    "Tomislavgrad",
+    "Čapljina",
+)})

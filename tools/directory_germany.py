@@ -10121,7 +10121,7 @@ EXPECTED = {
   "an-germany": 29,
   "ru-berlin-and-germany": 94,
   "ru-germany-rocor": 74,
-  "sr-dusseldorf-germany": 66,
+  "sr-dusseldorf-germany": 71,
   "ro-germany": 178,
   "ru-archdiocese-western-europe": 11,
   "bg-western-central-europe": 14,
@@ -10129,6 +10129,91 @@ EXPECTED = {
   "ep-ukrainian-western-europe": 30,
   "mk-europe": 15
 }
+
+ROWS['sr-dusseldorf-germany'][0:0] = [
+    {
+        'id': 'de-sr-archdeanery-bavaria',
+        'parent': 'sr-dusseldorf-germany',
+        'kind': 'diocese',
+        'rank': 'Archdeanery',
+        'name': 'Bavaria Serbian Orthodox Archdeanery',
+        'local': 'Архијерејско намесништво за Баварску',
+        'country': 'DE',
+        'checked': '2026-12-16',
+        'sources': ['https://eparhija-nemacka.com/arhijerejski-namjesnici/'],
+        'phones': ['+49 1517 441 60 45'],
+        'emails': ['f.milunovic@spcmuenchen.de'],
+        'contact_sources': ['https://eparhija-nemacka.com/arhijerejski-namjesnici/'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'de-sr-archdeanery-south-germany',
+        'parent': 'sr-dusseldorf-germany',
+        'kind': 'diocese',
+        'rank': 'Archdeanery',
+        'name': 'Southern Germany Serbian Orthodox Archdeanery',
+        'local': 'Архијерејско намесништво за Јужну Немачку',
+        'country': 'DE',
+        'checked': '2026-12-16',
+        'sources': ['https://eparhija-nemacka.com/arhijerejski-namjesnici/'],
+        'phones': ['+49 172 442 72 88'],
+        'emails': ['info@spc-karlsruhe.de'],
+        'contact_sources': ['https://eparhija-nemacka.com/arhijerejski-namjesnici/'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'de-sr-archdeanery-north-rhine-westphalia',
+        'parent': 'sr-dusseldorf-germany',
+        'kind': 'diocese',
+        'rank': 'Archdeanery',
+        'name': 'North Rhine-Westphalia Serbian Orthodox Archdeanery',
+        'local': 'Архијерејско намесништво за Северну Рајну-Вестфалију',
+        'country': 'DE',
+        'checked': '2026-12-16',
+        'sources': ['https://eparhija-nemacka.com/arhijerejski-namjesnici/'],
+        'phones': ['+49 179 166 06 20'],
+        'emails': ['mladen.janjic@web.de'],
+        'contact_sources': ['https://eparhija-nemacka.com/arhijerejski-namjesnici/'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'de-sr-archdeanery-north-east-germany',
+        'parent': 'sr-dusseldorf-germany',
+        'kind': 'diocese',
+        'rank': 'Archdeanery',
+        'name': 'Northern and Eastern Germany Serbian Orthodox Archdeanery',
+        'local': 'Архијерејско намесништво за Северну и Источну Немачку',
+        'country': 'DE',
+        'checked': '2026-12-16',
+        'sources': ['https://eparhija-nemacka.com/arhijerejski-namjesnici/'],
+        'phones': ['+49 175 563 11 57'],
+        'emails': ['o.marinko@yahoo.de'],
+        'contact_sources': ['https://eparhija-nemacka.com/arhijerejski-namjesnici/'],
+        'contact_checked': '2026-12-16',
+    },
+]
+
+ROWS['sr-dusseldorf-germany'].extend([
+    {
+        'id': 'de-sr-bonn-ascension',
+        'parent': 'de-sr-archdeanery-north-rhine-westphalia',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'country': 'DE',
+        'checked': '2026-12-16',
+        'name': 'Ascension of the Lord Serbian Orthodox Parish of Bonn in Wachtberg',
+        'local': 'Парохија Вазнесења Господњег у Бону',
+        'address': ['Dreikönigenstraße 21', '53343 Wachtberg'],
+        'seat': 'Wachtberg',
+        'site': 'https://spcbonn.de/de/',
+        'phones': ['+49 160 6996686'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://spcbonn.de/de/kotakt/'],
+        'sources': ['https://eparhija-nemacka.com/category/novosti/bon/',
+         'https://eparhija-nemacka.com/sveta-arhijerejska-liturgija-u-bonu/',
+         'https://spcbonn.de/de/kotakt/'],
+    },
+])
 
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_germany_contacts.json").read_text(encoding="utf-8"))
@@ -10190,7 +10275,7 @@ def build():
                 row_id = item.get("id")
                 if not row_id or row_id in seen:
                     raise ValueError("duplicate or missing id: %s" % row_id)
-                if item.get("kind") not in {"parish", "monastery"}:
+                if item.get("kind") not in {"diocese", "parish", "monastery"}:
                     raise ValueError("%s has unsupported kind" % row_id)
                 if item.get("country") != "DE":
                     raise ValueError("%s is outside Germany" % row_id)
@@ -10215,7 +10300,7 @@ def build():
               for parent, payload in payloads.items()}
     if actual != EXPECTED:
         raise ValueError("Germany parent counts changed: %r" % actual)
-    if len(ENGLISH_NAMES) != 646:
+    if len(ENGLISH_NAMES) != 651:
         raise ValueError("Germany English name coverage changed")
     return payloads
 
@@ -10285,7 +10370,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2))
         return 0
-    print("Germany branches: 646 rows")
+    print("Germany branches: 651 rows")
     for parent, count in sorted(EXPECTED.items()):
         print("%s: %d" % (parent, count))
     print("spine proposal: ep-ukrainian-western-europe under constantinople")

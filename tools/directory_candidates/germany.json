@@ -853,6 +853,19 @@
         ]
       ],
       "checked": "2026-12-16"
+    },
+    "de-serbian-eparchy": {
+      "country": "DE",
+      "checked": "2026-12-16",
+      "deanery_source": "https://eparhija-nemacka.com/arhijerejski-namjesnici/",
+      "source_matches": 66,
+      "contacts": 66,
+      "unverified": [],
+      "notes": [
+        "Worship sites listed under a single parish use its published public office contact.",
+        "Use the current Nürnberg parish office contact. The November 2026 diocesan notice documents the change of serving clergy.",
+        "Bonn’s 2026 bishop’s visit confirms current parish life. The diocesan roster and the parish contact page give the same Wachtberg church address."
+      ]
     }
   }
 }

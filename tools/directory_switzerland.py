@@ -819,6 +819,52 @@ ROWS['ru-great-britain-and-western-europe-rocor'][0:0] = [
     },
 ]
 
+ROWS['ru-korsun'][0:0] = [
+    {
+        'id': 'ch-ru-korsun-swiss-deanery',
+        'parent': 'ru-korsun',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Swiss Deanery of the Diocese of Chersonese',
+        'local': 'Швейцарское благочиние',
+        'seat': 'Dompierre',
+        'locality': 'Dompierre',
+        'country': 'CH',
+        'sources': ['https://patriarchia.ru/article/124353',
+         'https://m.egliserusse.eu/monastere-de-la-sainte-trinite-a-dompierre_a684.html',
+         'https://cerkov-ru.com/fr/parishes#nearby'],
+        'checked': '2026-12-16',
+        'address': ['Route de Lucens 15', '1682 Dompierre VD'],
+        'address_source': 'https://m.egliserusse.eu/monastere-de-la-sainte-trinite-a-dompierre_a684.html',
+        'contact_sources': ['https://cerkov-ru.com/api/v1/parishes/by-slug/monastere-de-la-sainte-trinite-a-dompierre-a684html?locale=fr',
+         'https://orthodoxie.ch/p/dompierre-monastere-trinite/',
+         'https://orthodoxie.ch/wp-content/uploads/2026/08/dompierre.pdf'],
+        'contact_checked': '2026-12-16',
+        'phones': ['+41 26 652 17 08'],
+        'emails': ['monasteretrinite@vtx.ch'],
+    },
+]
+
+ROWS['ru-korsun'].extend([
+    {
+        'id': 'ch-ru-bienne-theophany-pery',
+        'parent': 'ch-ru-korsun-swiss-deanery',
+        'kind': 'parish',
+        'rank': 'Community',
+        'name': 'Theophany Diocesan Community of Biel/Bienne in Péry',
+        'local': 'Богоявленская община в Биль (Бьен)',
+        'seat': 'Péry',
+        'locality': 'Péry',
+        'country': 'CH',
+        'sources': ['https://patriarchia.ru/article/124353',
+         'https://cerkov-ru.com/api/v1/parishes/by-slug/communaute-diocesaine-de-theophanie-a-bienne?locale=fr',
+         'https://cerkov-ru.com/fr/parishes#nearby'],
+        'checked': '2026-12-16',
+        'address': ['Église de Péry', "Rue de l'Église", '2603 Péry'],
+        'address_source': 'https://cerkov-ru.com/api/v1/parishes/by-slug/communaute-diocesaine-de-theophanie-a-bienne?locale=fr',
+    },
+])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_switzerland_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -843,7 +889,7 @@ EXPECTED = {
     "mk-europe": 3,
     "ro-western-europe": 18,
     "ru-great-britain-and-western-europe-rocor": 12,
-    "ru-korsun": 7,
+    "ru-korsun": 9,
     "russia": 1,
     "sr-switzerland": 21,
     "ukraine-uoc": 6,
@@ -909,7 +955,7 @@ def build():
         raise ValueError("Switzerland parent counts changed: %r" % actual)
     row_ids = {item["id"] for source_rows in ROWS.values()
                for item in source_rows}
-    if set(ENGLISH_NAMES) != row_ids or len(ENGLISH_NAMES) != 89:
+    if set(ENGLISH_NAMES) != row_ids or len(ENGLISH_NAMES) != 91:
         raise ValueError("Switzerland English name coverage changed")
     return payloads
 

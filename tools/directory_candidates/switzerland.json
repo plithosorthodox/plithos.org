@@ -538,6 +538,55 @@
           ]
         }
       ]
+    },
+    "ch-korsun": {
+      "v": 1,
+      "country": "CH",
+      "checked": "2026-12-16",
+      "coverage": "Moscow Patriarchate's Swiss Korsun territory and separate Geneva Stavropegion, checked against December 2026 official map and parish evidence. Map country filter uses ISO alpha-3 CHE and yielded six non-truncated pins.",
+      "ready_updates": [
+        "ch-ru-zurich-resurrection",
+        "ch-ru-lausanne-all-swiss-saints",
+        "ch-ru-sion-theodore-ame",
+        "ch-ru-melide-protection",
+        "ch-ru-dompierre-holy-trinity",
+        "ch-ru-roveredo-holy-cross",
+        "ch-ru-geneva-nativity-stavropegion"
+      ],
+      "ready_additions": [
+        "ch-ru-korsun-swiss-deanery",
+        "ch-ru-bienne-theophany-pery"
+      ],
+      "notes": [
+        "Current source directly verifies the Swiss Deanery and the monastery that serves as its contact office; Geneva Stavropegion is expressly directly assigned to the Patriarchate and stays separate.",
+        "The official map lists five direct Swiss Deanery entries and the Geneva Stavropegion. Melide is also canonically confirmed by an October 2026 Patriarchate report even though no map pin appeared. Lausanne is confirmed by its own late-2026 schedule.",
+        "The official map names the Biel/Bienne community Theophany and shows the Église de Péry coordinates. The older Swiss Orthodox directory lacks a venue and gives the title All Saints of Helvetia for Bienne. Its phone was not copied into the new row because no first-party designation was found for the contact under the new community name. The existing Lausanne community of All Saints of Helvetia is distinct.",
+        "The official map gives the Geneva stavropegion's street as Jacques-Martin; the Commune of Mies corroborates the street name. Saint-Maurice Chapelle des Pèlerins and the Payerne chapel are different places."
+      ],
+      "held": [
+        {
+          "locality": "Payerne",
+          "finding": "The Catholic abbey, Orthodox Moldovan exarchal portal and neighbouring commune identify the Orthodox Saint Maurice chapel at the Maison du Bon Samaritain, Route de Corcelles 42. The church's own survey describes private services here. It is absent from the new diocesan map and current monastery public schedules; hold out of the public parish finder pending current public access.",
+          "sources": [
+            "https://www.abbaye-stmaurice.ch/fr/lieux/eglise-saint-maurice-et-ses-compagnons-chapelle-payerne-maison-du-bon-samaritain-1472",
+            "https://www.ortodoxmd.eu/cler-si-parohii/parohii-si-comunitati/elvetia/",
+            "https://corcelles.ch/affaires-culturelles-et-religieuses",
+            "https://spi-sg.ch/wp-content/uploads/2015/11/verzeichnis-christliche-migrationsgemeinden-2015_franz%C3%A9sisch.pdf#page=98",
+            "https://orthodoxie.ch/wp-content/uploads/2026/08/dompierre.pdf",
+            "https://cerkov-ru.com/api/v1/map/parishes?locale=fr&bbox=5.8%2C45.7%2C10.7%2C48.0&country_code=CHE"
+          ]
+        },
+        {
+          "locality": "Saint-Maurice (Valais)",
+          "id": "ch-ru-saint-maurice-saint-james",
+          "finding": "Historic transfer to Korsun and official monastery bulletin show previous monthly Orthodox services. No current first-party public schedule or contact surfaced, and the new map omits this site. Existing record excluded from change pending direct confirmation.",
+          "sources": [
+            "https://www.egliserusse.eu/La-chapelle-Saint-Jacques-appartenant-a-l-abbaye-Saint-Maurice-canton-suisse-du-Valais-a-ete-transmise-au-diocese-de_a1654.html",
+            "https://orthodoxie.ch/directory/time/dompierre_payerne.pdf#page=5",
+            "https://cerkov-ru.com/api/v1/map/parishes?locale=fr&bbox=5.8%2C45.7%2C10.7%2C48.0&country_code=CHE"
+          ]
+        }
+      ]
     }
   }
 }

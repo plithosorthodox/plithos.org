@@ -13,6 +13,7 @@ import argparse
 import json
 import re
 import sys
+from pathlib import Path
 import unicodedata
 
 
@@ -1082,6 +1083,227 @@ def build_rows():
 
 
 ROWS = build_rows()
+ROWS['sr-zahumlje-herzegovina'][0:0] = [
+    {
+        'id': 'ba-sr-zah-trebinje-dubrovnik-deanery',
+        'parent': 'sr-zahumlje-herzegovina',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Trebinje-Dubrovnik Deanery',
+        'local': 'Архијерејско намјесништво требињско-дубровачко',
+        'seat': 'Trebinje',
+        'country': 'BA',
+        'address': ['Svetosavska 4', '89101 Trebinje, Bosnia and Herzegovina'],
+        'sources': ['https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/',
+         'https://eparhija-zahumskohercegovacka.org/parohije/'],
+        'checked': '2026-12-16',
+        'phones': ['+387 59 226 269', '+387 65 669 647'],
+        'emails': ['mladenzulovic@gmail.com'],
+        'contact_sources': ['https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'ba-sr-zah-mostar-nevesinje-deanery',
+        'parent': 'sr-zahumlje-herzegovina',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Mostar-Nevesinje Deanery',
+        'local': 'Архијерејско намјесништво мостарско-невесињско',
+        'seat': 'Mostar',
+        'country': 'BA',
+        'address': ['Konak 7', '88000 Mostar, Bosnia and Herzegovina'],
+        'sources': ['https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/',
+         'https://eparhija-zahumskohercegovacka.org/parohije/'],
+        'checked': '2026-12-16',
+        'phones': ['+387 36 554 121', '+387 65 849 016'],
+        'emails': ['miso.grcic@gmail.com'],
+        'contact_sources': ['https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/'],
+        'contact_checked': '2026-12-16',
+    },
+]
+
+ROWS['sr-zahumlje-herzegovina'].extend([
+    {
+        'id': 'ba-sr-zah-parish-avtovac',
+        'parent': 'ba-sr-zah-trebinje-dubrovnik-deanery',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'name': 'Serbian Orthodox Parish in Avtovac',
+        'local': 'Српска православна парохија автовачка',
+        'seat': 'Avtovac',
+        'country': 'BA',
+        'address': ['Avtovac bb', '89240 Gacko, Bosnia and Herzegovina'],
+        'sources': ['https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/'],
+        'checked': '2026-12-16',
+        'phones': ['+387 59 474 160', '+387 65 818 035'],
+        'emails': ['miodrag33@yahoo.com'],
+        'contact_sources': ['https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'ba-sr-zah-parish-ljubinje',
+        'parent': 'ba-sr-zah-trebinje-dubrovnik-deanery',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'name': 'Serbian Orthodox Parish in Ljubinje',
+        'local': 'Српска православна парохија љубињска',
+        'seat': 'Ljubinje',
+        'country': 'BA',
+        'address': ['Svetosavska 71', '88380 Ljubinje, Bosnia and Herzegovina'],
+        'sources': ['https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/'],
+        'checked': '2026-12-16',
+        'phones': ['+387 66 434 942', '+387 66 703 663'],
+        'emails': ['ratkozubac88@gmail.com', 'bogdansantrac@gmail.com'],
+        'contact_sources': ['https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'ba-sr-zah-parish-duvno',
+        'parent': 'ba-sr-zah-mostar-nevesinje-deanery',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'name': 'Serbian Orthodox Parish of Duvno',
+        'local': 'Српска православна парохија дувањска',
+        'seat': 'Tomislavgrad',
+        'country': 'BA',
+        'address': ['Tomislavgrad (Duvno), Bosnia and Herzegovina'],
+        'sources': ['https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/'],
+        'checked': '2026-12-16',
+        'phones': ['+387 36 554 121', '+387 65 849 016'],
+        'emails': ['miso.grcic@gmail.com'],
+        'contact_sources': ['https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'ba-sr-zah-parish-kifino-selo-zalom',
+        'parent': 'ba-sr-zah-mostar-nevesinje-deanery',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'name': 'Serbian Orthodox Parish of Kifino Selo and Zalom',
+        'local': 'Српска православна парохија кифиноселска и заломска',
+        'seat': 'Kifino Selo',
+        'country': 'BA',
+        'address': ['Kifino Selo bb', '88280 Nevesinje, Bosnia and Herzegovina'],
+        'sources': ['https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/'],
+        'checked': '2026-12-16',
+        'phones': ['+387 59 480 074', '+387 65 736 557'],
+        'emails': ['drago.zubac@gmail.com'],
+        'contact_sources': ['https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'ba-sr-zah-parish-dabar',
+        'parent': 'ba-sr-zah-mostar-nevesinje-deanery',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'name': 'Serbian Orthodox Parish of Dabar',
+        'local': 'Српска православна парохија дабарска',
+        'seat': 'Berkovići',
+        'country': 'BA',
+        'address': ['Berkovići bb', '88363 Berkovići, Bosnia and Herzegovina'],
+        'sources': ['https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/'],
+        'checked': '2026-12-16',
+        'phones': ['+387 66 159 635'],
+        'emails': ['grco.dejan@gmail.com'],
+        'contact_sources': ['https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'ba-sr-zah-parish-stolac',
+        'parent': 'ba-sr-zah-mostar-nevesinje-deanery',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'name': 'Serbian Orthodox Parish in Stolac',
+        'local': 'Српска православна парохија столачка',
+        'seat': 'Stolac',
+        'country': 'BA',
+        'address': ['Banovinska bb', '88360 Stolac, Bosnia and Herzegovina'],
+        'sources': ['https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/'],
+        'checked': '2026-12-16',
+        'phones': ['+387 65 923 990'],
+        'emails': ['markogojacic85@gmail.com'],
+        'contact_sources': ['https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'ba-sr-zah-parish-ljubuski',
+        'parent': 'ba-sr-zah-mostar-nevesinje-deanery',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'name': 'Serbian Orthodox Parish in Ljubuški',
+        'local': 'Српска православна парохија Љубушки',
+        'seat': 'Ljubuški',
+        'country': 'BA',
+        'address': ['Ljubuški, Bosnia and Herzegovina'],
+        'sources': ['https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/'],
+        'checked': '2026-12-16',
+        'phones': ['+387 65 923 990'],
+        'emails': ['markogojacic85@gmail.com'],
+        'contact_sources': ['https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'ba-sr-zah-parish-konjic',
+        'parent': 'ba-sr-zah-mostar-nevesinje-deanery',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'name': 'Serbian Orthodox Parish in Konjic',
+        'local': 'Српска православна парохија коњичка',
+        'seat': 'Konjic',
+        'country': 'BA',
+        'address': ['Varda 66', '88400 Konjic, Bosnia and Herzegovina'],
+        'sources': ['https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/'],
+        'checked': '2026-12-16',
+        'phones': ['+387 66 510 938'],
+        'emails': ['brabor1984@gmail.com'],
+        'contact_sources': ['https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'ba-sr-zah-parish-capljina',
+        'parent': 'ba-sr-zah-mostar-nevesinje-deanery',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'name': 'Serbian Orthodox Parish in Čapljina',
+        'local': 'Српска православна парохија чапљинска',
+        'seat': 'Čapljina',
+        'country': 'BA',
+        'address': ['Gojka Šuška bb', '88300 Čapljina, Bosnia and Herzegovina'],
+        'sources': ['https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/'],
+        'checked': '2026-12-16',
+        'phones': ['+387 66 774 555'],
+        'emails': ['spcocapljina@gmail.com', 'igor.mastilovic@hotmail.com'],
+        'contact_sources': ['https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'ba-sr-zah-parish-3-parohija-nevesinjska',
+        'parent': 'ba-sr-zah-mostar-nevesinje-deanery',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'name': 'Third Serbian Orthodox Parish in Nevesinje',
+        'local': '3. парохија невесињска',
+        'seat': 'Nevesinje',
+        'country': 'BA',
+        'address': ['Cara Dušana bb', '88280 Nevesinje, Bosnia and Herzegovina'],
+        'sources': ['https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/'],
+        'checked': '2026-12-16',
+        'phones': ['+387 66 880 050'],
+        'emails': ['aleksandar.c52@gmail.com'],
+        'contact_sources': ['https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/'],
+        'contact_checked': '2026-12-16',
+    },
+])
+
+CONTACT_REVIEW = json.loads(Path(__file__).with_name(
+    "directory_bosnia_montenegro_contacts.json").read_text(encoding="utf-8"))
+_contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
+if CONTACT_REVIEW.keys() - _contact_rows.keys():
+    raise ValueError("Bosnia_montenegro contact review references unknown locations")
+for _id, _update in CONTACT_REVIEW.items():
+    _contact_rows[_id].update(_update)
+
+
 ENGLISH_NAMES = {
     item["id"]: item["name"]
     for source_rows in ROWS.values()
@@ -1095,7 +1317,7 @@ EXPECTED = {
     "sr-dabar-bosna": 8,
     "sr-milesevo": 19,
     "sr-montenegro-littoral": 189,
-    "sr-zahumlje-herzegovina": 30,
+    "sr-zahumlje-herzegovina": 42,
     "sr-zvornik-tuzla": 611,
 }
 
@@ -1129,7 +1351,7 @@ def build():
             if item.get("parent") not in branch_seen:
                 raise ValueError("%s hangs off an unknown branch parent: %s" %
                                  (row_id, item.get("parent")))
-            if item.get("kind") not in {"parish", "monastery"}:
+            if item.get("kind") not in {"diocese", "parish", "monastery"}:
                 raise ValueError("%s has unsupported kind" % row_id)
             if item.get("country") not in {"BA", "ME"}:
                 raise ValueError("%s has invalid country" % row_id)

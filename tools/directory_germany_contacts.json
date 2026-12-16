@@ -5294,5 +5294,826 @@
     "emails": [
       "johannes-kassberger@t-online.de"
     ]
+  },
+  "de-sr-dormition-of-the-mother-of-god-monastery": {
+    "address": [
+      "Obere Dorfstraße 12",
+      "31137 Hildesheim-Himmelsthür"
+    ],
+    "address_source": "https://eparhija-nemacka.com/manastir-uspenja-presvete-bogorodice/",
+    "checked": "2026-12-16",
+    "phones": [
+      "+49 5121 64034"
+    ],
+    "emails": [
+      "jovan.humski@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-nemacka.com/manastir-uspenja-presvete-bogorodice/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "de-sr-serbian-orthodox-parish-in-aachen-kirche-der-christi-himmelfahrt-tannenweg-14-d-52146-wu": {
+    "parent": "de-sr-archdeanery-north-rhine-westphalia",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/ahen/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 2405425411"
+    ]
+  },
+  "de-sr-serbian-orthodox-parish-in-altena-kirche-des-hl-simeon-der-myronspender-graf-eberhard-st": {
+    "parent": "de-sr-archdeanery-north-rhine-westphalia",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/altena/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 15735497313"
+    ],
+    "emails": [
+      "msn.stojicic@gmx.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-parish-in-augsburg-c-kirche-der-hl-stefan-und-jelena-jelisaveta-stiljan": {
+    "parent": "de-sr-archdeanery-bavaria",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/augzburg/"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "info@spc-augsburg.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-parish-in-berlin-kirche-des-heiligen-sava-ruppiner-str-28-d-13355-berli": {
+    "parent": "de-sr-archdeanery-north-east-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/berlin/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 304644060",
+      "+49 306265706"
+    ]
+  },
+  "de-sr-serbian-orthodox-parish-in-bielefeld-kirche-des-hl-basilius-des-wundertaters-von-ostrog": {
+    "parent": "de-sr-archdeanery-north-rhine-westphalia",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/bilefeld/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 521104201"
+    ]
+  },
+  "de-sr-serbian-orthodox-parish-in-bonn-bonn": {
+    "parent": "de-sr-archdeanery-south-germany",
+    "phones": [
+      "+49 1523 897 95 43"
+    ],
+    "emails": [
+      "hl.lubentius@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-nemacka.com/category/limburg/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "de-sr-serbian-orthodox-parish-in-bremen-kirche-der-weiche-der-kirche-des-hl-grossmartyrers-geo": {
+    "parent": "de-sr-archdeanery-north-east-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/bremen/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 1794295208"
+    ],
+    "emails": [
+      "svestenik.sasa@gmx.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-parish-in-dortmund-kirche-des-hl-apostel-und-evangelisten-lukas-engelbe": {
+    "parent": "de-sr-archdeanery-north-rhine-westphalia",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/dortmund/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 2317261245"
+    ],
+    "emails": [
+      "spc.dortmund@gmail.com"
+    ]
+  },
+  "de-sr-serbian-orthodox-parish-in-dusseldorf-kathedralkirche-des-heiligen-sava-wanheimer-str-54": {
+    "parent": "de-sr-archdeanery-north-rhine-westphalia",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/diseldorf/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 15226928338"
+    ],
+    "emails": [
+      "jovan.humski@gmail.com"
+    ]
+  },
+  "de-sr-serbian-orthodox-parish-in-essen-kirche-des-heiligen-erstmartyrern-und-erzdiakonen-steph": {
+    "parent": "de-sr-archdeanery-north-rhine-westphalia",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/esen/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 15782024248"
+    ],
+    "emails": [
+      "dusko.spasojevic@web.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-parish-in-frankfurt-kirche-der-auferstehung-christi-sondershausenstr-51": {
+    "parent": "de-sr-archdeanery-south-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/frankfurt/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 6936700666"
+    ],
+    "emails": [
+      "crkvafrankfurt@gmail.com"
+    ]
+  },
+  "de-sr-serbian-orthodox-parish-in-friedrichshafen-kirche-der-serbischen-neumartyrer-adelheidstr": {
+    "parent": "de-sr-archdeanery-south-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/fridrihshafen/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 754132377"
+    ],
+    "emails": [
+      "crkva.fn@gmail.com"
+    ]
+  },
+  "de-sr-serbian-orthodox-parish-in-hamburg-kirche-des-hl-erzengels-michael-schellingstr-7-9-d-22": {
+    "parent": "de-sr-archdeanery-north-east-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/hamburg/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 40240916"
+    ],
+    "emails": [
+      "gugleq@gmail.com"
+    ]
+  },
+  "de-sr-serbian-orthodox-parish-in-hannover-kirche-mengendamm-16-c-d-30177-hannover-list": {
+    "parent": "de-sr-archdeanery-north-east-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/hanover/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 5113941924"
+    ]
+  },
+  "de-sr-serbian-orthodox-parish-in-karlsruhe-kirche-der-ehrwurdigen-mutter-paraskeva-erzbergerst": {
+    "parent": "de-sr-archdeanery-south-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/karlsrue/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 7219768010"
+    ],
+    "emails": [
+      "info@spc-karlsruhe.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-parish-in-kassel-kirche-des-heiligen-martyrers-furst-lazarus-johann-seb": {
+    "parent": "de-sr-archdeanery-north-east-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/kasel/"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "crkvakassel@gmail.com"
+    ]
+  },
+  "de-sr-serbian-orthodox-parish-in-koln-kirche-der-erhohung-des-allehrwurdigen-und-lebenspendend": {
+    "parent": "de-sr-archdeanery-north-rhine-westphalia",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/keln/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 22031039480"
+    ]
+  },
+  "de-sr-serbian-orthodox-parish-in-limburg-limburg": {
+    "parent": "de-sr-archdeanery-south-germany",
+    "phones": [
+      "+49 1523 897 95 43"
+    ],
+    "emails": [
+      "hl.lubentius@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-nemacka.com/category/limburg/"
+    ],
+    "contact_checked": "2026-12-16",
+    "name": "Saint Lubentius Serbian Orthodox Parish in Limburg",
+    "local": "Парохија Светог Лубенција у Лимбургу",
+    "address": [
+      "Dreifaltigkeitskapelle, Herrenberg 1",
+      "65553 Limburg an der Lahn-Dietkirchen"
+    ],
+    "address_source": "https://eparhija-nemacka.com/category/limburg/",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eparhija-nemacka.com/category/limburg/"
+    ]
+  },
+  "de-sr-serbian-orthodox-parish-in-mannheim-kirche-des-ehrwurdigen-simon-des-monchen-deidesheime": {
+    "parent": "de-sr-archdeanery-south-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/manhajm/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 62132696696"
+    ]
+  },
+  "de-sr-serbian-orthodox-parish-in-munchen-kirche-des-heiligen-martyrer-johannes-vladimir-furst": {
+    "parent": "de-sr-archdeanery-bavaria",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/minhen/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 896378458"
+    ],
+    "emails": [
+      "info@spcmuenchen.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-parish-in-nurnberg-k-kirche-der-hl-apostelgleichen-kyrill-und-method-kr": {
+    "parent": "de-sr-archdeanery-bavaria",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/nirnberg/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 9113130202"
+    ],
+    "emails": [
+      "spc.nuernberg@gmx.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-parish-in-osnabruck-kirche-des-hl-grossmartyrers-und-siegestragers-geor": {
+    "parent": "de-sr-archdeanery-north-east-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/osnabrik/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 5419701830"
+    ]
+  },
+  "de-sr-serbian-orthodox-parish-in-regensburg-pfarrei-des-hl-simeon-der-myronspender-st-nikolaus": {
+    "parent": "de-sr-archdeanery-bavaria",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/regensburg/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 15223324016"
+    ],
+    "emails": [
+      "jovanovic-milorad@gmx.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-parish-in-stuttgart-kirche-der-synaxis-der-serbischen-heiligen-mohringe": {
+    "parent": "de-sr-archdeanery-south-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/stutgart/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 7119640020"
+    ],
+    "emails": [
+      "info@spcstuttgart.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-parish-in-ulm-kirche-der-heiligen-wundertater-und-uneigennutzigen-kosma": {
+    "parent": "de-sr-archdeanery-south-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/ulm/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 73136080045"
+    ],
+    "emails": [
+      "info@spc-ulm.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-parish-in-villingen-schwenningen-a-kirche-des-hl-erzengels-michael-unte": {
+    "parent": "de-sr-archdeanery-south-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/filingen-sveningen/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 77219982809"
+    ],
+    "emails": [
+      "spc.schwarzwald@hotmail.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-parish-in-wuppertal-kirche-der-geburt-der-allheiligen-gottesgebarerin-h": {
+    "parent": "de-sr-archdeanery-north-rhine-westphalia",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/vupertal/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 2023703253"
+    ],
+    "emails": [
+      "serbische-kirche-wuppertal@t-online.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-albstadt-albstadt-thomaskirche-ostheimerstr-36-d-72458": {
+    "parent": "de-sr-archdeanery-south-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/filingen-sveningen/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 77219982809"
+    ],
+    "emails": [
+      "spc.schwarzwald@hotmail.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-aschaffenburg-aschaffenburg-st-josef-kirche-uhlandstr-1": {
+    "parent": "de-sr-archdeanery-south-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/frankfurt/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 6936700666"
+    ],
+    "emails": [
+      "crkvafrankfurt@gmail.com"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-bamberg-bamberg-ukrainisch-griech-kath-kirche-st-nikola": {
+    "parent": "de-sr-archdeanery-bavaria",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/nirnberg/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 9113130202"
+    ],
+    "emails": [
+      "spc.nuernberg@gmx.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-bayreuth-bayreuth-ev-luth-epiphanias-kirche-warmenstein": {
+    "parent": "de-sr-archdeanery-bavaria",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/nirnberg/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 9113130202"
+    ],
+    "emails": [
+      "spc.nuernberg@gmx.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-blumberg-blumberg-marienkapelle-waldshuterstrasse-d-781": {
+    "parent": "de-sr-archdeanery-south-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/filingen-sveningen/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 77219982809"
+    ],
+    "emails": [
+      "spc.schwarzwald@hotmail.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-burghausen-burghausen-st-anna-kapuzinerkloster-mautners": {
+    "parent": "de-sr-archdeanery-bavaria",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/regensburg/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 15223324016"
+    ],
+    "emails": [
+      "jovanovic-milorad@gmx.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-calw-calw-ev-versohnungskirche-wielandstr-12-d-75365-ca": {
+    "parent": "de-sr-archdeanery-south-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/stutgart/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 7119640020"
+    ],
+    "emails": [
+      "info@spcstuttgart.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-erfurt-erfurt-saal-im-restaurant-fontana-futter-strasse": {
+    "parent": "de-sr-archdeanery-north-east-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/kasel/"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "crkvakassel@gmail.com"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-erlangen-erlangen-ev-luth-kirche-friedrich-str-15-d-910": {
+    "parent": "de-sr-archdeanery-bavaria",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/nirnberg/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 9113130202"
+    ],
+    "emails": [
+      "spc.nuernberg@gmx.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-frankfurt-frankfurt-beethovenplatz-1-60325-frankfurt-am": {
+    "parent": "de-sr-archdeanery-south-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/frankfurt/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 6936700666"
+    ],
+    "emails": [
+      "crkvafrankfurt@gmail.com"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-freising-freising-altottinger-kapelle-brunnhausgasse-2": {
+    "parent": "de-sr-archdeanery-bavaria",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/regensburg/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 15223324016"
+    ],
+    "emails": [
+      "jovanovic-milorad@gmx.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-fulda-fulda-kreuzkirche-haderwaldstr-89a-d-36041-fulda": {
+    "parent": "de-sr-archdeanery-north-east-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/kasel/"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "crkvakassel@gmail.com"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-gaggenau-gaggenau-ev-markuskirche-amalienbergstr-11-d-7": {
+    "parent": "de-sr-archdeanery-south-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/karlsrue/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 7219768010"
+    ],
+    "emails": [
+      "info@spc-karlsruhe.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-goppingen-goppingen-marstallstr-21-d-73033-goppingen": {
+    "parent": "de-sr-archdeanery-south-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/stutgart/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 7119640020"
+    ],
+    "emails": [
+      "info@spcstuttgart.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-griechische-kirche-elfriedenhohe-1-d-58095-hagen": {
+    "parent": "de-sr-archdeanery-north-rhine-westphalia",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/altena/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 15735497313"
+    ],
+    "emails": [
+      "msn.stojicic@gmx.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-heidelberg-heidelberg-st-bonifatius-kirche-blumenstr-20": {
+    "parent": "de-sr-archdeanery-south-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/manhajm/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 62132696696"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-ingolstadt-ingolstadt-st-johannes-kirche-ettinger-str-4": {
+    "parent": "de-sr-archdeanery-bavaria",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/nirnberg/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 9113130202"
+    ],
+    "emails": [
+      "spc.nuernberg@gmx.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-kapelle-des-hl-stefan-von-decani-st-agnes-kirche-kapell": {
+    "parent": "de-sr-archdeanery-north-rhine-westphalia",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/esen/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 15782024248"
+    ],
+    "emails": [
+      "dusko.spasojevic@web.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-kiel-kiel-jakobi-ost-kirche-knoopen-weg-53-d-24103-kiel": {
+    "parent": "de-sr-archdeanery-north-east-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/hamburg/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 40240916"
+    ],
+    "emails": [
+      "gugleq@gmail.com"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-konstanz-konstanz-schottenkapelle-schlotten-str-73-d-78": {
+    "parent": "de-sr-archdeanery-south-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/fridrihshafen/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 754132377"
+    ],
+    "emails": [
+      "crkva.fn@gmail.com"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-landshut-landshut-auferstehungskirche-fliederstr-17-d-8": {
+    "parent": "de-sr-archdeanery-bavaria",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/regensburg/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 15223324016"
+    ],
+    "emails": [
+      "jovanovic-milorad@gmx.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-lingen-lingen-heinrich-str-1-d-49809-lingen": {
+    "parent": "de-sr-archdeanery-north-east-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/osnabrik/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 5419701830"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-lippstadt-lippstadt-kirchplatz-1-d-59590-monninghausen": {
+    "parent": "de-sr-archdeanery-north-east-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/kasel/"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "crkvakassel@gmail.com"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-lubeck-lubeck-hl-georgios-kirche-kleine-alte-fahre-6a-d": {
+    "parent": "de-sr-archdeanery-north-east-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/hamburg/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 40240916"
+    ],
+    "emails": [
+      "gugleq@gmail.com"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-munchen-munchen-maria-schutz-und-furbitte-kirche-maria": {
+    "parent": "de-sr-archdeanery-bavaria",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/minhen/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 896378458"
+    ],
+    "emails": [
+      "info@spcmuenchen.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-munster-munster-ev-epiphaniaskirche-karntner-str-23-25": {
+    "parent": "de-sr-archdeanery-north-east-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/osnabrik/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 5419701830"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-neumarkt-neumarkt-christuskirche-seel-str-11-d-92318-ne": {
+    "parent": "de-sr-archdeanery-bavaria",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/nirnberg/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 9113130202"
+    ],
+    "emails": [
+      "spc.nuernberg@gmx.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-paderborn-paderborn-marktkirche-kamp-2-d-33098-paderbor": {
+    "parent": "de-sr-archdeanery-north-east-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/kasel/"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "crkvakassel@gmail.com"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-pasau-pasau-bartholomaus-kapelle-prinz-eugen-str-1-d-94": {
+    "parent": "de-sr-archdeanery-bavaria",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/regensburg/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 15223324016"
+    ],
+    "emails": [
+      "jovanovic-milorad@gmx.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-pforzheim-pforzheim-ev-gemeinde-haidach-marienburger-st": {
+    "parent": "de-sr-archdeanery-south-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/karlsrue/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 7219768010"
+    ],
+    "emails": [
+      "info@spc-karlsruhe.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-reutlingen-reutlingen-ev-katharinenkirche-rommelsbacher": {
+    "parent": "de-sr-archdeanery-south-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/stutgart/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 7119640020"
+    ],
+    "emails": [
+      "info@spcstuttgart.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-riedlingen-riedlingen-ev-christuskirche-grabenstr-14-d": {
+    "parent": "de-sr-archdeanery-south-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/ulm/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 73136080045"
+    ],
+    "emails": [
+      "info@spc-ulm.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-rosenheim-rosenheim-e-hochfest-begegnung-des-herrn-im-t": {
+    "parent": "de-sr-archdeanery-bavaria",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/minhen/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 896378458"
+    ],
+    "emails": [
+      "info@spcmuenchen.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-siegen-siegen-am-rain-17-d-56074-siegen-kaan-marienborn": {
+    "parent": "de-sr-archdeanery-north-rhine-westphalia",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/keln/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 22031039480"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-singen-singen-st-michael-kapelle-uhlandstrasse-d-78224": {
+    "parent": "de-sr-archdeanery-south-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/filingen-sveningen/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 77219982809"
+    ],
+    "emails": [
+      "spc.schwarzwald@hotmail.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-speyer-speyer-st-bernhard-kirche-hirschgrabenstr-3-d-67": {
+    "parent": "de-sr-archdeanery-south-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/manhajm/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 62132696696"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-tuttlingen-tuttlingen-auferstehungskirche-mohlstr-23-d": {
+    "parent": "de-sr-archdeanery-south-germany",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/filingen-sveningen/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 77219982809"
+    ],
+    "emails": [
+      "spc.schwarzwald@hotmail.de"
+    ]
+  },
+  "de-sr-serbian-orthodox-worship-site-in-weissenburg-weissenburg-st-nikolaus-kirche-d-98781-wulz": {
+    "parent": "de-sr-archdeanery-bavaria",
+    "contact_sources": [
+      "https://eparhija-nemacka.com/nirnberg/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 9113130202"
+    ],
+    "emails": [
+      "spc.nuernberg@gmx.de"
+    ]
   }
 }

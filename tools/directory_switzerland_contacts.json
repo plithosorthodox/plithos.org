@@ -993,6 +993,167 @@
     ],
     "parent": "ch-rocor-swiss-parishes-deanery"
   },
+  "ch-ru-dompierre-holy-trinity": {
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/monastere-de-la-sainte-trinite-a-dompierre-a684html?locale=fr",
+      "https://m.egliserusse.eu/monastere-de-la-sainte-trinite-a-dompierre_a684.html",
+      "https://orthodoxie.ch/p/dompierre-monastere-trinite/"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "Route de Lucens 15",
+      "1682 Dompierre VD"
+    ],
+    "address_source": "https://m.egliserusse.eu/monastere-de-la-sainte-trinite-a-dompierre_a684.html",
+    "contact_sources": [
+      "https://m.egliserusse.eu/monastere-de-la-sainte-trinite-a-dompierre_a684.html",
+      "https://orthodoxie.ch/p/dompierre-monastere-trinite/",
+      "https://orthodoxie.ch/wp-content/uploads/2026/08/dompierre.pdf"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+41 26 652 17 08"
+    ],
+    "emails": [
+      "monasteretrinite@vtx.ch"
+    ]
+  },
+  "ch-ru-geneva-nativity-stavropegion": {
+    "sources": [
+      "https://patriarchia.ru/church/orgs/exarchates/org/543",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-geneve-stavrop?locale=fr",
+      "https://www.mies.ch/N2505/communautes-religieuses.html"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "Avenue Jacques-Martin 11",
+      "1224 Chêne-Bougeries"
+    ],
+    "address_source": "https://www.mies.ch/N2505/communautes-religieuses.html",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-geneve-stavrop?locale=fr",
+      "https://www.mies.ch/N2505/communautes-religieuses.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+41 22 349 94 54"
+    ]
+  },
+  "ch-ru-lausanne-all-swiss-saints": {
+    "sources": [
+      "https://www.saints-helvetes-orthodoxes.ch/",
+      "https://www.saints-helvetes-orthodoxes.ch/contact-kontakty",
+      "https://www.saints-helvetes-orthodoxes.ch/offices-raspisanie"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://www.saints-helvetes-orthodoxes.ch/",
+    "address": [
+      "English Catholic Mission",
+      "Av. de Béthusy 54",
+      "1012 Lausanne"
+    ],
+    "address_source": "https://www.saints-helvetes-orthodoxes.ch/contact-kontakty",
+    "contact_sources": [
+      "https://www.saints-helvetes-orthodoxes.ch/contact-kontakty",
+      "https://saint-martin-orthodoxe.org/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+33 6 75 80 04 78"
+    ],
+    "emails": [
+      "revsergeykim@gmail.com"
+    ]
+  },
+  "ch-ru-melide-protection": {
+    "sources": [
+      "https://eparchia.patriarchia.ru/article/123462",
+      "https://orthodoxie.ch/it/italiano/parrocchie/melide-chiesa-ortodossa-russa/",
+      "https://orthodoxie.ch/wp-content/uploads/2025/10/dompierre.pdf#page=6"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "Via al Doyro 24",
+      "6815 Melide"
+    ],
+    "address_source": "https://orthodoxie.ch/wp-content/uploads/2025/10/dompierre.pdf#page=6",
+    "contact_sources": [
+      "https://eparchia.patriarchia.ru/article/123462",
+      "https://orthodoxie.ch/wp-content/uploads/2025/10/dompierre.pdf#page=6"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+41 76 389 35 25"
+    ]
+  },
+  "ch-ru-roveredo-holy-cross": {
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/monastere-exaltation-croix?locale=fr",
+      "https://eparchia.patriarchia.ru/article/123116",
+      "https://orthodoxie.ch/it/italiano/parrocchie/eremo-santa-croce/"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "Eremo Santa Croce",
+      "6957 Roveredo TI"
+    ],
+    "address_source": "https://orthodoxie.ch/it/italiano/parrocchie/eremo-santa-croce/",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/monastere-exaltation-croix?locale=fr",
+      "https://orthodoxie.ch/it/italiano/parrocchie/eremo-santa-croce/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+41 91 943 54 80"
+    ]
+  },
+  "ch-ru-sion-theodore-ame": {
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/chapelle-orthodoxe-saint-theodore-et-saint-ame-a1531html?locale=fr",
+      "https://www.orthodox.ch/",
+      "https://www.orthodox.ch/contact"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://www.orthodox.ch/",
+    "address": [
+      "Rue du Grand-Pont 8",
+      "1950 Sion"
+    ],
+    "address_source": "https://cerkov-ru.com/api/v1/parishes/by-slug/chapelle-orthodoxe-saint-theodore-et-saint-ame-a1531html?locale=fr",
+    "contact_sources": [
+      "https://orthodoxie.ch/wp-content/uploads/2025/10/dompierre.pdf#page=6",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/chapelle-orthodoxe-saint-theodore-et-saint-ame-a1531html?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+41 27 323 62 08"
+    ]
+  },
+  "ch-ru-zurich-resurrection": {
+    "sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/paroisse-zurich?locale=fr",
+      "https://www.pravoslavie.ch/kontaktdaten/",
+      "https://www.pravoslavie.ch/"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://www.pravoslavie.ch/",
+    "address": [
+      "Narzissenstrasse 10",
+      "8006 Zürich"
+    ],
+    "address_source": "https://cerkov-ru.com/api/v1/parishes/by-slug/paroisse-zurich?locale=fr",
+    "contact_sources": [
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/paroisse-zurich?locale=fr",
+      "https://www.pravoslavie.ch/kontaktdaten/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+41 78 933 99 99"
+    ],
+    "emails": [
+      "zurich.orthodox@gmail.com"
+    ]
+  },
   "ch-sr-basel-all-saints": {
     "checked": "2026-12-16",
     "sources": [
