@@ -495,14 +495,68 @@ MOUNT_LEBANON_ROWS = json.loads(
     Path(__file__).with_name("directory_lebanon_mount.json").read_text(encoding="utf-8")
 )
 
+LEVANT_ROWS = {'an-akkar': [{'id': 'lb-an-akkar-cheikh-taba-our-lady-cathedral',
+               'parent': 'an-akkar',
+               'country': 'LB',
+               'name': 'Cathedral of Our Lady of Akkar in Cheikh Taba',
+               'local': 'كاتدرائية سيدة عكار - الشيخ طابا',
+               'seat': 'Cheikh Taba',
+               'sources': ['https://archzahle.com/news/archive/news2019/',
+                           'https://www.mtv.com.lb/news/923872',
+                           'https://antiochpatriarchate.org/en/archdioces/akkar-and-dependencies/'],
+               'kind': 'parish',
+               'rank': 'Cathedral',
+               'checked': '2026-12-16',
+               'address': ['Cheikh Taba, Akkar, Lebanon']}],
+ 'an-tyre-sidon': [{'id': 'lb-an-tyre-saint-thomas-apostle',
+                    'parent': 'an-tyre-sidon',
+                    'country': 'LB',
+                    'name': 'Church of Saint Thomas the Apostle in Tyre',
+                    'local': 'كنيسة القديس توما الرسول للروم الأرثوذكس - صور',
+                    'seat': 'Tyre',
+                    'sources': ['https://archzahle.com/%D9%82%D8%AF%D8%A7%D8%B3-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%B1%D8%B3%D9%88%D9%84-%D8%AA%D9%88%D9%85%D8%A7-%D9%88%D8%A7%D8%AD%D8%AF-%D8%A2%D8%A8%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9-%D8%A7/',
+                                'https://www.yasour.org/756773',
+                                'https://web.archive.org/web/20250319190231id_/http://home.balamand.edu.lb/arabic/ARPOA.asp?id=2767'],
+                    'kind': 'parish',
+                    'rank': 'Church',
+                    'checked': '2026-12-16'},
+                   {'id': 'lb-an-sidon-saint-nicholas-cathedral',
+                    'parent': 'an-tyre-sidon',
+                    'country': 'LB',
+                    'name': 'Cathedral of Saint Nicholas in Sidon',
+                    'local': 'كاتدرائية القديس نيقولاوس للروم الأرثوذكس - صيدا',
+                    'seat': 'Sidon',
+                    'sources': ['https://web.archive.org/web/20250319190231id_/http://home.balamand.edu.lb/arabic/ARPOA.asp?id=2767',
+                                'https://www.saidaonline.com/313271',
+                                'https://www.qenshrin.com/archives/qen/%D9%83%D9%86%D9%8A%D8%B3%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3-%D9%86%D9%8A%D9%82%D9%88%D9%84%D8%A7%D9%88%D8%B3-%D8%A7%D9%84%D8%B9%D8%AC%D8%A7%D8%A6%D8%A8%D9%8A'],
+                    'kind': 'parish',
+                    'rank': 'Cathedral',
+                    'checked': '2026-12-16',
+                    'address': ['Souk al-Najjarin, Mar Nicolas quarter', 'Old Sidon, Lebanon']},
+                   {'id': 'lb-an-rashaya-al-wadi-saint-nicholas-cathedral',
+                    'parent': 'an-tyre-sidon',
+                    'country': 'LB',
+                    'name': 'Cathedral of Saint Nicholas in Rashaya Al-Wadi',
+                    'local': 'كاتدرائية القديس نيقولاوس - راشيا الوادي',
+                    'seat': 'Rashaya Al-Wadi',
+                    'sources': ['https://web.archive.org/web/20250410065057id_/http://home.balamand.edu.lb/arabic/ARPOA.asp?id=6120',
+                                'https://www.albawabhnews.com/5445010',
+                                'https://antiochpatriarchate.org/en/archdioces/tyre-sidon-and-dependencies/'],
+                    'kind': 'parish',
+                    'rank': 'Cathedral',
+                    'checked': '2026-12-16',
+                    'address': ['Al-Hara al-Fawqaniyya', 'Rashaya Al-Wadi, Lebanon']}]}
+
 ROWS = {
+    **LEVANT_ROWS,
     "an-beirut": BEIRUT_ROWS,
     "an-byblos": MOUNT_LEBANON_ROWS,
     "an-zahleh": ZAHLE_ROWS,
     "an-tripoli": TRIPOLI_ROWS,
 }
-EXPECTED = {"an-beirut": 16, "an-byblos": 108, "an-zahleh": 26, "an-tripoli": 17}
-EXPECTED_TOTAL = 172
+EXPECTED = {"an-akkar": 1, "an-beirut": 16, "an-byblos": 108,
+            "an-tyre-sidon": 3, "an-zahleh": 26, "an-tripoli": 17}
+EXPECTED_TOTAL = 176
 EXPECTED_CONTACT_ROWS = 74
 EXPECTED_EMAIL_VALUES = 5
 EXPECTED_PHONE_VALUES = 89
@@ -514,7 +568,8 @@ ALLOWED_RANKS = {
 }
 ALL_SOURCE_ROWS = (
     BEIRUT_ROWS + ZAHLE_ROWS + TRIPOLI_ROWS + MOUNT_LEBANON_ROWS +
-    DIRECT_ANTIOCH_ROWS + DIRECT_RUSSIA_ROWS
+    DIRECT_ANTIOCH_ROWS + DIRECT_RUSSIA_ROWS +
+    [row for branch in LEVANT_ROWS.values() for row in branch]
 )
 ENGLISH_NAMES = {item["id"]: item["name"] for item in ALL_SOURCE_ROWS}
 ENGLISH_SEATS = {item["seat"]: item["seat"] for item in ALL_SOURCE_ROWS}
@@ -815,10 +870,7 @@ def validate_candidate_ledger():
         raise ValueError("Lebanon candidate ledger check date is out of sync")
     summary = ledger.get("published_summary") or {}
     expected_summary = {
-        "an-beirut": 16,
-        "an-byblos": 108,
-        "an-zahleh": 26,
-        "an-tripoli": 17,
+        **EXPECTED,
         "antioch": 3,
         "russia": 2,
         "total": EXPECTED_TOTAL,

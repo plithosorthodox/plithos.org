@@ -5880,3 +5880,30 @@ SEATS.update({place: place for place in (
     "Vidov Vrh, Mokrine, Herceg Novi",
     "Žvinje, Herceg Novi",
 )})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Bjelajce, Mrkonjić Grad",
+    "Bosanska Bojna, Velika Kladuša",
+    "Bosanska Krupa",
+    "Crni Lug, Bosansko Grahovo",
+    "Dabar, Sanski Most",
+    "Drinić, Petrovac",
+    "Glamoč",
+    "Gubin, Livno",
+    "Livno",
+    "Livno and Glamoč",
+    "Lušci Palanka, Sanski Most",
+    "Mala Krupska Rujiška, Novi Grad",
+    "Martin Brod, Bihać",
+    "Peći, Bosansko Grahovo",
+    "Prekaja, Drvar",
+    "Rasavci, Prijedor",
+    "Smoljana, Bosanski Petrovac",
+    "Sokolovo, Ključ",
+    "Srpska Jasenica, Bosanska Krupa",
+    "Tomina, Sanski Most",
+    "Veliki Cvjetnić, Bihać",
+    "Vrba, Glamoč",
+    "Vrtoče, Bosanski Petrovac",
+)})

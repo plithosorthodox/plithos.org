@@ -388,16 +388,132 @@ DIRECT_ROMANIA_ROWS = [
 ]
 
 
+LEVANT_ROWS = {'an-akkar': [{'id': 'sy-an-akkar-tartus-office',
+               'parent': 'an-akkar',
+               'country': 'SY',
+               'name': 'Archdiocese of Akkar, Tartus Office',
+               'local': 'مطرانية طرطوس للروم الأرثوذكس - أبرشية عكار',
+               'seat': 'Tartus',
+               'sources': ['https://antiochpatriarchate.org/en/archdioces/akkar-and-dependencies/',
+                           'https://www.antiochpatriarchate.org/images/pages/dalil-2025-final-6762a4777cc942024-12-18-12-31-19.pdf#page=238'],
+               'kind': 'seat',
+               'rank': 'Archdiocesan Office',
+               'checked': '2026-12-16',
+               'phones': ['+963432319635'],
+               'contact_sources': ['https://antiochpatriarchate.org/en/archdioces/akkar-and-dependencies/',
+                                   'https://www.antiochpatriarchate.org/images/pages/dalil-2025-final-6762a4777cc942024-12-18-12-31-19.pdf#page=238'],
+               'contact_checked': '2026-12-16'},
+              {'id': 'sy-an-akkar-marmarita-office',
+               'parent': 'an-akkar',
+               'country': 'SY',
+               'name': 'Archdiocese of Akkar, Marmarita Office',
+               'local': 'مطرانية الوادي للروم الأرثوذكس - مرمريتا',
+               'seat': 'Marmarita',
+               'sources': ['https://antiochpatriarchate.org/en/archdioces/akkar-and-dependencies/',
+                           'https://www.antiochpatriarchate.org/images/pages/dalil-2025-final-6762a4777cc942024-12-18-12-31-19.pdf#page=238'],
+               'kind': 'seat',
+               'rank': 'Archdiocesan Office',
+               'checked': '2026-12-16',
+               'address': ['Greek Orthodox Archdiocese',
+                           'Saint John Square, Marmarita, Talkalakh, Homs, Syria'],
+               'phones': ['+963317732184'],
+               'contact_sources': ['https://antiochpatriarchate.org/en/archdioces/akkar-and-dependencies/',
+                                   'https://www.antiochpatriarchate.org/images/pages/dalil-2025-final-6762a4777cc942024-12-18-12-31-19.pdf#page=238'],
+               'contact_checked': '2026-12-16'},
+              {'id': 'sy-an-akkar-safita-office',
+               'parent': 'an-akkar',
+               'country': 'SY',
+               'name': "Archdiocese of Akkar, Auxiliary Bishop's Office in Safita",
+               'local': 'مطرانية الروم الأرثوذكس في صافيتا',
+               'seat': 'Safita',
+               'sources': ['https://antiochpatriarchate.org/en/archdioces/akkar-and-dependencies/',
+                           'https://www.antiochpatriarchate.org/images/pages/dalil-2025-final-6762a4777cc942024-12-18-12-31-19.pdf#page=238'],
+               'kind': 'seat',
+               'rank': 'Archdiocesan Office',
+               'checked': '2026-12-16',
+               'phones': ['+963435530643', '+963435525803'],
+               'emails': ['demetrios.charbak@yahoo.com'],
+               'contact_sources': ['https://antiochpatriarchate.org/en/archdioces/akkar-and-dependencies/',
+                                   'https://www.antiochpatriarchate.org/images/pages/dalil-2025-final-6762a4777cc942024-12-18-12-31-19.pdf#page=238'],
+               'contact_checked': '2026-12-16'},
+              {'id': 'sy-an-akkar-tartus-dormition',
+               'parent': 'an-akkar',
+               'country': 'SY',
+               'name': 'Cathedral of the Dormition of the Theotokos in Tartus',
+               'local': 'كاتدرائية رقاد السيدة - طرطوس',
+               'seat': 'Tartus',
+               'sources': ['https://archzahle.com/%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D9%91%D9%88%D9%85-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%88%D8%AD%D8%AF%D9%8A%D8%AB-%D8%B1%D9%88%D8%AD%D9%8A%D9%91-%D9%84%D8%B5%D8%A7%D8%AD%D8%A8-%D8%A7%D9%84%D8%B3%D9%91%D9%8A%D8%A7/',
+                           'https://sana.sy/locals/2361241/',
+                           'https://www.qenshrin.com/archives/qen/%D9%83%D9%86%D9%8A%D8%B3%D8%A9-%D8%B1%D9%82%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D9%8A%D8%AF%D8%A9'],
+               'kind': 'parish',
+               'rank': 'Cathedral',
+               'checked': '2026-12-16',
+               'address': ['Kharab Masihiyin quarter, old city of Tartus, Syria']},
+              {'id': 'sy-an-akkar-safita-archangel-michael',
+               'parent': 'an-akkar',
+               'country': 'SY',
+               'name': 'Church of the Archangel Michael at Safita Tower',
+               'local': 'كنيسة مار مخائيل - برج صافيتا',
+               'seat': 'Safita',
+               'sources': ['https://antiochpatriarchate.org/en/archdioces/akkar-and-dependencies/',
+                           'https://www.syriatrails.com/en/place/safita-tower-chastel-blanc-and-st-michael-church-sy-062693/',
+                           'https://comptes-rendus.academie-sciences.fr/geoscience/item/10.1016/j.crte.2015.06.011.pdf#page=2'],
+               'kind': 'parish',
+               'rank': 'Church',
+               'checked': '2026-12-16',
+               'address': ['Ground floor, Safita Tower (Chastel Blanc)',
+                           'Safita, Tartus Governorate, Syria']}],
+ 'an-homs': [{'id': 'sy-an-homs-forty-martyrs-cathedral',
+              'parent': 'an-homs',
+              'country': 'SY',
+              'name': 'Cathedral of the Forty Martyrs in Homs',
+              'local': 'كاتدرائية القديسين الأربعين شهيدًا - حمص',
+              'seat': 'Homs',
+              'sources': ['https://web.archive.org/web/20170906105231id_/http://antiochpatriarchate.org/ar/page/1665/',
+                          'https://www.noursat.tv/news/news-100081',
+                          'https://sana.sy/locals/2384309/'],
+              'kind': 'parish',
+              'rank': 'Cathedral',
+              'checked': '2026-12-16',
+              'address': ['Bustan al-Diwan, Homs, Syria']}],
+ 'an-lattakia': [{'id': 'sy-an-lattakia-archangel-michael',
+                  'parent': 'an-lattakia',
+                  'country': 'SY',
+                  'name': 'Church of the Archangel Michael in Lattakia',
+                  'local': 'كنيسة مار ميخائيل - اللاذقية',
+                  'seat': 'Lattakia',
+                  'sources': ['https://antiochpatriarchate.org/en/archdioces/lattakia-and-dependencies/',
+                              'https://sana.sy/locals/2647093/',
+                              'https://sana.sy/locals/2339450/'],
+                  'kind': 'parish',
+                  'rank': 'Church',
+                  'checked': '2026-12-16'},
+                 {'id': 'sy-an-lattakia-saya-dormition',
+                  'parent': 'an-lattakia',
+                  'country': 'SY',
+                  'name': 'Church of the Dormition of the Theotokos in Saya',
+                  'local': 'كنيسة رقاد السيدة - صايا',
+                  'seat': 'Saya',
+                  'sources': ['https://www.mecc.org/regionalar/2023/9/19/-2',
+                              'https://antiochpatriarchate.org/en/archdioces/lattakia-and-dependencies/'],
+                  'kind': 'parish',
+                  'rank': 'Church',
+                  'checked': '2026-12-16',
+                  'address': ['Saya, Tartus Governorate, Syria']}]}
+
 ROWS = {
+    **LEVANT_ROWS,
     "antioch": DIRECT_ANTIOCH_ROWS,
     "russia": DIRECT_RUSSIA_ROWS,
     "romania": DIRECT_ROMANIA_ROWS,
 }
-EXPECTED = {"antioch": 37, "russia": 1, "romania": 1}
-EXPECTED_TOTAL = 39
-ALLOWED_KINDS = {"parish", "monastery"}
+EXPECTED = {"an-akkar": 5, "an-homs": 1, "an-lattakia": 2,
+            "antioch": 37, "russia": 1, "romania": 1}
+EXPECTED_TOTAL = 47
+ALLOWED_KINDS = {"parish", "monastery", "seat"}
 ALLOWED_RANKS = {
     "Church", "Cathedral", "Patriarchal Monastery", "Metochion", "Community",
+    "Archdiocesan Office",
 }
 ALL_SOURCE_ROWS = [
     item for parent_rows in ROWS.values() for item in parent_rows
@@ -510,11 +626,11 @@ def build():
                    for value in contact[key]):
             raise ValueError("%s contact map has an empty value" % row_id)
     if sum(bool(value["emails"] or value["phones"])
-           for value in CONTACTS.values()) != 25:
+           for value in CONTACTS.values()) != 28:
         raise ValueError("Syria contact-bearing row total is out of sync")
-    if sum(len(value["emails"]) for value in CONTACTS.values()) != 2:
+    if sum(len(value["emails"]) for value in CONTACTS.values()) != 3:
         raise ValueError("Syria email total is out of sync")
-    if sum(len(value["phones"]) for value in CONTACTS.values()) != 29:
+    if sum(len(value["phones"]) for value in CONTACTS.values()) != 33:
         raise ValueError("Syria phone total is out of sync")
     if sum(EXPECTED.values()) != EXPECTED_TOTAL:
         raise ValueError("Syria branch total must remain %d" % EXPECTED_TOTAL)
@@ -528,9 +644,7 @@ def validate_candidate_ledger():
     if ledger.get("checked") != CHECKED:
         raise ValueError("Syria candidate ledger check date is out of sync")
     expected_summary = {
-        "antioch": 37,
-        "russia": 1,
-        "romania": 1,
+        **EXPECTED,
         "total": EXPECTED_TOTAL,
         "canonical_jurisdictions_represented": 3,
     }
@@ -585,7 +699,7 @@ def main():
                          sort_keys=True))
     else:
         print(
-            "Syria: 39 current officially named bodies across "
+            f"Syria: {EXPECTED_TOTAL} current officially named bodies across "
             "3 canonical jurisdictions"
         )
     return 0

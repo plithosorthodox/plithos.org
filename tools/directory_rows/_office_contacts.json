@@ -144,13 +144,14 @@
   },
   "an-akkar": {
     "phones": [
-      "00961 6 693196",
-      "00961 6 690012"
+      "+9616693196",
+      "+9616690012"
     ],
     "contact_sources": [
+      "https://www.antiochpatriarchate.org/images/pages/dalil-2025-final-6762a4777cc942024-12-18-12-31-19.pdf#page=238",
       "https://antiochpatriarchate.org/ar/category/82/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16"
   },
   "an-aleppo": {
     "emails": [
@@ -266,25 +267,27 @@
   },
   "an-homs": {
     "phones": [
-      "00963 31 2484858",
-      "00963 31 222 1139"
+      "+963312221139",
+      "+963312484858"
     ],
     "contact_sources": [
-      "https://www.antiochpatriarchate.org/en/category/homs-and-dependencies/76/"
+      "https://antiochpatriarchate.org/en/archdioces/homs-and-dependencies/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16"
   },
   "an-lattakia": {
     "emails": [
       "lattakia.orthodox@gmail.com"
     ],
     "phones": [
-      "00963 41 2245341"
+      "+963412245341",
+      "+963412245342"
     ],
     "contact_sources": [
-      "https://www.antiochpatriarchate.org/images/pages/dalil-20242023-12-19-07-53-37.pdf#page=247"
+      "https://antiochpatriarchate.org/en/archdioces/lattakia-and-dependencies/",
+      "https://www.antiochpatriarchate.org/images/pages/dalil-2025-final-6762a4777cc942024-12-18-12-31-19.pdf#page=241"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16"
   },
   "an-mexico": {
     "emails": [
@@ -377,13 +380,18 @@
   },
   "an-tyre-sidon": {
     "phones": [
-      "00961 7 830004",
-      "00961 7 740182"
+      "+9617830004",
+      "+9617720881",
+      "+9617740182",
+      "+9618595012"
     ],
     "contact_sources": [
-      "https://old.antiochpatriarchate.org/en/category/tyre-sidon-and-dependencies/80/"
+      "https://antiochpatriarchate.org/en/archdioces/tyre-sidon-and-dependencies/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "greekorthodox.arch@yahoo.com"
+    ]
   },
   "antioch": {
     "emails": [

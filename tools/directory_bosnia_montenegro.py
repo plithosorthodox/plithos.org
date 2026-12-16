@@ -10460,6 +10460,157 @@ ROWS['sr-montenegro-littoral'].extend([
     },
 ])
 
+ROWS['sr-bihac-petrovac'][0:0] = [
+    {
+        'id': 'ba-sr-bp-grahovo-drvar-deanery',
+        'parent': 'sr-bihac-petrovac',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Grahovo-Drvar Serbian Orthodox Deanery',
+        'local': 'Архијерејско намјесништво граховско-дрварско',
+        'seat': 'Drvar',
+        'country': 'BA',
+        'address': ['Titova 24', '80260 Drvar', 'Bosnia and Herzegovina'],
+        'sources': ['https://www.eparhijabihackopetrovacka.org/adresar/',
+         'https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/'],
+        'checked': '2026-12-16',
+        'phones': ['+387 65 238 392'],
+        'emails': ['o.zoranmilovac@gmail.com'],
+        'contact_sources': ['https://www.eparhijabihackopetrovacka.org/adresar/'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'ba-sr-bp-kljuc-deanery',
+        'parent': 'sr-bihac-petrovac',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Ključ Serbian Orthodox Deanery',
+        'local': 'Архијерејско намјесништво кључко',
+        'seat': 'Donja Previja, Ribnik',
+        'country': 'BA',
+        'address': ['Cara Lazara 7, Donja Previja', '79287 Previja', 'Bosnia and Herzegovina'],
+        'sources': ['https://www.eparhijabihackopetrovacka.org/adresar/',
+         'https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/'],
+        'checked': '2026-12-16',
+        'phones': ['+387 66 467 656'],
+        'emails': ['savkoplavsic@yahoo.com'],
+        'contact_sources': ['https://www.eparhijabihackopetrovacka.org/adresar/'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'ba-sr-bp-livno-glamoc-deanery',
+        'parent': 'sr-bihac-petrovac',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Livno-Glamoč Serbian Orthodox Deanery',
+        'local': 'Архијерејско намјесништво лијевљанско-гламочко',
+        'seat': 'Livno and Glamoč',
+        'country': 'BA',
+        'sources': ['https://www.eparhijabihackopetrovacka.org/adresar/',
+         'https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/'],
+        'checked': '2026-12-16',
+        'phones': ['+387 65 238 392'],
+        'emails': ['o.zoranmilovac@gmail.com'],
+        'contact_sources': ['https://www.eparhijabihackopetrovacka.org/adresar/'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'ba-sr-bp-petrovac-bihac-deanery',
+        'parent': 'sr-bihac-petrovac',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Petrovac-Bihać Serbian Orthodox Deanery',
+        'local': 'Архијерејско намјесништво петровачко-бихаћко',
+        'seat': 'Bosanski Petrovac',
+        'country': 'BA',
+        'address': ['Ibrahimpašića bb', '77250 Bosanski Petrovac', 'Bosnia and Herzegovina'],
+        'sources': ['https://www.eparhijabihackopetrovacka.org/adresar/',
+         'https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/'],
+        'checked': '2026-12-16',
+        'phones': ['+387 65 096 153'],
+        'emails': ['jovanbanjac91@gmail.com'],
+        'contact_sources': ['https://www.eparhijabihackopetrovacka.org/adresar/'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'ba-sr-bp-sana-krupa-deanery',
+        'parent': 'sr-bihac-petrovac',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Sana-Krupa Serbian Orthodox Deanery',
+        'local': 'Архијерејско намјесништво санско-крупско',
+        'seat': 'Mala Krupska Rujiška, Novi Grad',
+        'country': 'BA',
+        'address': ['Mala Krupska Rujiška 12', '79266 Rudice', 'Bosnia and Herzegovina'],
+        'sources': ['https://www.eparhijabihackopetrovacka.org/adresar/',
+         'https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/'],
+        'checked': '2026-12-16',
+        'phones': ['+387 66 471 955'],
+        'emails': ['o.alenmaric@gmail.com'],
+        'contact_sources': ['https://www.eparhijabihackopetrovacka.org/adresar/'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'ba-sr-bp-sipovo-deanery',
+        'parent': 'sr-bihac-petrovac',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Šipovo Serbian Orthodox Deanery',
+        'local': 'Архијерејско намјесништво шиповско',
+        'seat': 'Šipovo',
+        'country': 'BA',
+        'address': ['Svetog Save 20', '70270 Šipovo', 'Bosnia and Herzegovina'],
+        'sources': ['https://www.eparhijabihackopetrovacka.org/adresar/',
+         'https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/'],
+        'checked': '2026-12-16',
+        'phones': ['+387 66 547 780'],
+        'emails': ['draganskalonja@gmail.com'],
+        'contact_sources': ['https://www.eparhijabihackopetrovacka.org/adresar/'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'ba-sr-bp-jajce-mrkonjic-deanery',
+        'parent': 'sr-bihac-petrovac',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Jajce-Mrkonjić Serbian Orthodox Deanery',
+        'local': 'Архијерејско намјесништво јајачко-мркоњићко',
+        'seat': 'Mrkonjić Grad',
+        'country': 'BA',
+        'address': ['Stevana Sinđelića 39', '70260 Mrkonjić Grad', 'Bosnia and Herzegovina'],
+        'sources': ['https://www.eparhijabihackopetrovacka.org/adresar/',
+         'https://www.eparhijabihackopetrovacka.org/episkop-sergije-trideseti-rodjendan-eparhije-bihacko-petrovacke-i-rmanjske/',
+         'https://eparhijazt.com/sr/news/vijesti-iz-crkve/1735.primopredaja-arhijerejskog-namjesnistva-jajacko-mrkonjickog.html'],
+        'checked': '2026-12-16',
+        'phones': ['+387 50 232 052', '+387 65 746 265'],
+        'emails': ['savojankovic@hotmail.com'],
+        'contact_sources': ['https://www.eparhijabihackopetrovacka.org/adresar/'],
+        'contact_checked': '2026-12-16',
+    },
+]
+
+ROWS['sr-bihac-petrovac'].extend([
+    {
+        'id': 'ba-sr-bp-parish-bjelajacka-mrkonjic',
+        'parent': 'ba-sr-bp-jajce-mrkonjic-deanery',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'name': 'Bjelajce Serbian Orthodox Parish',
+        'local': 'Парохија бјелајачка',
+        'country': 'BA',
+        'seat': 'Bjelajce, Mrkonjić Grad',
+        'address': ['Stevana Sinđelića 39', '70260 Mrkonjić Grad', 'Bosnia and Herzegovina'],
+        'checked': '2026-12-16',
+        'sources': ['https://www.eparhijabihackopetrovacka.org/adresar/',
+         'https://www.eparhijabihackopetrovacka.org/praznik-vaznesenja-gospodnjeg-proslavljen-u-bjelajcu/',
+         'https://eparhijazt.com/sr/news/vijesti-iz-crkve/1735.primopredaja-arhijerejskog-namjesnistva-jajacko-mrkonjickog.html'],
+        'phones': ['+387 65 331 208'],
+        'emails': ['cedo_djuric@yahoo.com'],
+        'contact_sources': ['https://www.eparhijabihackopetrovacka.org/adresar/'],
+        'contact_checked': '2026-12-16',
+    },
+])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_bosnia_montenegro_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -10508,6 +10659,11 @@ ROWS["sr-budimlja-niksic"].remove(
     _contact_rows["me-sr-bn-monastery-manastir-kicava-ili-kladnik"])
 
 
+# Put the new deaneries and their parish offices before the worship sites.
+_bp_levels = {"Deanery": 0, "Parish": 1}
+ROWS["sr-bihac-petrovac"].sort(key=lambda row: _bp_levels.get(row["rank"], 2))
+
+
 ENGLISH_NAMES = {
     item["id"]: item["name"]
     for source_rows in ROWS.values()
@@ -10516,7 +10672,7 @@ ENGLISH_NAMES = {
 
 EXPECTED = {
     "sr-banja-luka": 341,
-    "sr-bihac-petrovac": 164,
+    "sr-bihac-petrovac": 172,
     "sr-budimlja-niksic": 111,
     "sr-dabar-bosna": 153,
     "sr-milesevo": 26,

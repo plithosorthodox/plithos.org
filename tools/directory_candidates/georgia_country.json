@@ -7,7 +7,7 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 569,
+    "total": 580,
     "contacts": 0,
     "ge-zugdidi": 50,
     "ge-poti": 13,
@@ -26,7 +26,7 @@
     "ge-surami": 23,
     "ge-samtavisi": 13,
     "ge-nikozi": 1,
-    "ge-ruisi": 29
+    "ge-ruisi": 40
   },
   "candidates": [
     {
@@ -1694,7 +1694,38 @@
           ],
           "reason": "Reports describe foundation blessing or active construction, not operating new sites."
         }
-      ]
+      ],
+      "third_pass": {
+        "v": 1,
+        "country": "GE",
+        "parent": "ge-ruisi",
+        "checked": "2026-12-16",
+        "packet": "ge-ruisi-third-ready.json",
+        "new_rows": 11,
+        "total_rows_three_packets": 40,
+        "new_evidence": [
+          "https://mzk.ge/ge/tag/--1043/p6",
+          "https://mzk.ge/ge/tag/--1043/p7",
+          "https://mzk.ge/ge/news/90486-mitropolitma-iobma-pichvnaris-mamata-monastershi-saghmrto-liturgia-aghavlina.html"
+        ],
+        "notes": [
+          "The Kintsvisi Saint John skete now has a separate current mapped feature, W895291010, adjacent to but distinct from Kintsvisi Saint Nicholas Monastery and Saba's Tower. Its mapped Father Naum association matches the September 2026 ecclesiastical reporting identifying him as former abbot. Main chapel dedication from the current feast announcement is Beheading of Saint John the Baptist.",
+          "Ortubani Nativity Convent and Mzovreti Thirteen Assyrian Fathers Monastery are separate near one another. Convent and men's monastery current pins N1199900052 and N5856194186, respectively, and a specialist visitor article explains the two fortified entry points. Ghvlevi Righteous Mary Church is within its Nativity convent and should not add an independent directory row.",
+          "A 2025 Sarki liturgy plus current map documents that Sarki Saint George is separate from Sarkineti Saint Shio in Elbakiantkari. Doghlauri land and the various similar Saint Theodore churches were cross-checked by exact villages. Pichvnari Saint Barbara Monastery public worship is corroborated by 2025 consecration, 2026 August liturgy and the current December plan."
+        ],
+        "sources_important_additions": [
+          "https://mapcarta.com/ka/W895291010",
+          "https://mapcarta.com/ka/N1199900052",
+          "https://mapcarta.com/N5856194186",
+          "https://www.madloba.info/en/blog/sights-of-georgia/ortubani-nunnery/"
+        ],
+        "withheld": [
+          "Breti Dormition newly founded in November 2025 without verified establishment of separate on-site continuing activity, and older Breti references to a convent/Mar Piros of Breti monastery require disambiguation.",
+          "Urbnisi Saint Thaddeus / Saint Nino convent recognized in 2024 and 2026, but separate public venue entry from the published Sioni site still not demonstrated.",
+          "Historic Dirbi separate Theotokos and Saint Theodore operation is verified. Its directory phone fragment still has only partially printed public digits, and an independent current full role number was not established.",
+          "Unlocated Kabadokia, Tabor, Kldekari, Lecheti and multiple old regional sites remain unchecked as visitor locations."
+        ]
+      }
     }
   }
 }

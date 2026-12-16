@@ -414,6 +414,7 @@ SOURCE_MODULES = (
     directory_sisanion_country,
     directory_singapore,
     directory_southeast_asia_remaining,
+    directory_syria,
     directory_southern_africa_remaining,
     directory_southern_indian_ocean,
     directory_central_africa_remaining,
@@ -534,6 +535,7 @@ def build():
     for module in SOURCE_MODULES:
         for parent, contribution in module.build().items():
             if parent in DIRECT_PARENTS or (
+                    module is directory_syria and parent == "antioch") or (
                     module is directory_east_asia_remaining and
                     parent == "ru-korea") or (
                     module is directory_united_states_georgia and
@@ -727,9 +729,9 @@ def build():
         else:
             payload["countries"] = scope
     row_count = sum(len(p["rows"]) for p in payloads.values())
-    if len(payloads) != 507 or row_count != 40855:
+    if len(payloads) != 511 or row_count != 40886:
         raise ValueError(
-            "combined country branches must publish 507 parents and 40855 "
+            "combined country branches must publish 511 parents and 40886 "
             "rows, got %d parents and %d rows" %
             (len(payloads), row_count))
     return dict(sorted(payloads.items()))

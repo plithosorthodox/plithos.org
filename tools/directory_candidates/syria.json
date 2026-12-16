@@ -7,8 +7,11 @@
     "antioch": 37,
     "russia": 1,
     "romania": 1,
-    "total": 39,
-    "canonical_jurisdictions_represented": 3
+    "total": 47,
+    "canonical_jurisdictions_represented": 3,
+    "an-akkar": 5,
+    "an-homs": 1,
+    "an-lattakia": 2
   },
   "candidates": [
     {
@@ -220,5 +223,25 @@
         "https://www.orthodox.pl/"
       ]
     }
-  ]
+  ],
+  "current_akkar_homs_and_lattakia_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "countries": [
+      "LB",
+      "SY"
+    ],
+    "new_rows": 12,
+    "updated_rows": 4,
+    "notes": {
+      "Akkar": "Current Patriarchate lists distinct offices in Tartus, Marmarita and Safita under the cross-border archdiocese. Safita houses the auxiliary Bishop of Banias, and the listing does not establish an independent Diocese of Safita. The official Arabic webpage and printed yearbook agree on the Lebanese +961 6 690012. The November 2026 English page transposes that line to 960012; the corroborated Arabic line controls.",
+      "Tyre, Sidon and Dependencies": "November 2026 official record gives four city office telephone numbers and the role email above. Previous printed guide gives an alternate Sidon line ending 0811, while the new primary public contact ends 0881. Parish and cathedral entries leave direct telephone blank because these are listed for the archdiocesan offices.",
+      "Sidon and Tyre exact identities": "Old Sidon has a physically divided Saint Nicholas building with separate communities. The sound right source section identifies the Orthodox entrance from the Souk al-Najjarin quarter. The Tyre Greek Orthodox parish is distinct from the city's Greek Melkite Catholic Cathedral of Saint Thomas.",
+      "Saya and Tartus": "Saya is explicitly part of Lattakia despite its civil location in Tartus Governorate. Old Tartus city Dormition is administered by Akkar, as the relevant archdiocese worship account confirms.",
+      "Cheikh Taba": "The Patriarchate identifies Our Lady of Akkar as the cathedral in its visit report. The 2026 update separately confirms the current archdiocesan seat in the same town. No diocesan office number carried over to the church entry.",
+      "Safita tower": "Official Antiochian Patriarchate confirms the site and names the liturgy there. Independent current destination and scholarly description explicitly confirm it continues to be used for Greek Orthodox worship.",
+      "Marjayoun": "Saint George parish has historic first-party evidence and June 2026 AP damage reporting. Held until worship at that exact venue is confirmed after damage.",
+      "Jal El Dib": "No action. Old/new Annunciation split remains held for independent exact location matching."
+    }
+  }
 }

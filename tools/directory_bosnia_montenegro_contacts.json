@@ -360,12 +360,14 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
       "https://www.eparhijabihackopetrovacka.org/adresar/"
     ],
     "checked": "2026-12-16",
     "emails": [
       "dejan888@hotmail.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-grahovo-drvar-deanery"
   },
   "ba-sr-bp-current-parish-gustovarske": {
     "seat": "Gustovara, Mrkonjić Grad",
@@ -382,12 +384,15 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/"
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.eparhijabihackopetrovacka.org/episkop-sergije-trideseti-rodjendan-eparhije-bihacko-petrovacke-i-rmanjske/",
+      "https://eparhijazt.com/sr/news/vijesti-iz-crkve/1735.primopredaja-arhijerejskog-namjesnistva-jajacko-mrkonjickog.html"
     ],
     "checked": "2026-12-16",
     "emails": [
       "arcedomir@yahoo.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-jajce-mrkonjic-deanery"
   },
   "ba-sr-bp-current-parish-hadrovacke": {
     "seat": "Budimlić Japra, Oštra Luka",
@@ -404,14 +409,14 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/",
       "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
-      "https://www.eparhijabihackopetrovacka.org/episkop-sergije-u-radnoj-posjeti-budimlic-japri/"
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
     ],
     "checked": "2026-12-16",
     "emails": [
       "dario.petos@gmail.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-sana-krupa-deanery"
   },
   "ba-sr-bp-current-parish-i-mrkonjicke-pri-hramu-rodjenja-presvete-bogorodice": {
     "seat": "Mrkonjić Grad",
@@ -429,12 +434,15 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/"
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.eparhijabihackopetrovacka.org/episkop-sergije-trideseti-rodjendan-eparhije-bihacko-petrovacke-i-rmanjske/",
+      "https://eparhijazt.com/sr/news/vijesti-iz-crkve/1735.primopredaja-arhijerejskog-namjesnistva-jajacko-mrkonjickog.html"
     ],
     "checked": "2026-12-16",
     "emails": [
       "savojankovic@hotmail.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-jajce-mrkonjic-deanery"
   },
   "ba-sr-bp-current-parish-i-mrkonjicke-pri-hramu-svetog-save": {
     "seat": "Mrkonjić Grad",
@@ -451,12 +459,15 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/"
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.eparhijabihackopetrovacka.org/episkop-sergije-trideseti-rodjendan-eparhije-bihacko-petrovacke-i-rmanjske/",
+      "https://eparhijazt.com/sr/news/vijesti-iz-crkve/1735.primopredaja-arhijerejskog-namjesnistva-jajacko-mrkonjickog.html"
     ],
     "checked": "2026-12-16",
     "emails": [
       "aleksandar.djuric87@yahoo.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-jajce-mrkonjic-deanery"
   },
   "ba-sr-bp-current-parish-i-sipovske": {
     "seat": "Šipovo",
@@ -474,13 +485,15 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
       "https://www.eparhijabihackopetrovacka.org/adresar/"
     ],
     "checked": "2026-12-16",
     "emails": [
       "draganskalonja@gmail.com",
       "o.sasacrljic@gmail.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-sipovo-deanery"
   },
   "ba-sr-bp-current-parish-ii-mrkonjicke-pri-hramu-rodjenja-presvete-bogorodice": {
     "seat": "Mrkonjić Grad",
@@ -497,12 +510,15 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/"
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.eparhijabihackopetrovacka.org/episkop-sergije-trideseti-rodjendan-eparhije-bihacko-petrovacke-i-rmanjske/",
+      "https://eparhijazt.com/sr/news/vijesti-iz-crkve/1735.primopredaja-arhijerejskog-namjesnistva-jajacko-mrkonjickog.html"
     ],
     "checked": "2026-12-16",
     "emails": [
       "sinisa.serdar@tel.net.ba"
-    ]
+    ],
+    "parent": "ba-sr-bp-jajce-mrkonjic-deanery"
   },
   "ba-sr-bp-current-parish-ii-mrkonjicke-pri-hramu-svetog-save": {
     "seat": "Mrkonjić Grad",
@@ -519,12 +535,15 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/"
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.eparhijabihackopetrovacka.org/episkop-sergije-trideseti-rodjendan-eparhije-bihacko-petrovacke-i-rmanjske/",
+      "https://eparhijazt.com/sr/news/vijesti-iz-crkve/1735.primopredaja-arhijerejskog-namjesnistva-jajacko-mrkonjickog.html"
     ],
     "checked": "2026-12-16",
     "emails": [
       "dejanzeljkic@gmail.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-jajce-mrkonjic-deanery"
   },
   "ba-sr-bp-current-parish-ii-sipovske": {
     "seat": "Šipovo",
@@ -541,12 +560,14 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
       "https://www.eparhijabihackopetrovacka.org/adresar/"
     ],
     "checked": "2026-12-16",
     "emails": [
       "mkerlec1988@gmail.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-sipovo-deanery"
   },
   "ba-sr-bp-current-parish-iii-sipovske": {
     "seat": "Šipovo",
@@ -563,12 +584,14 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
       "https://www.eparhijabihackopetrovacka.org/adresar/"
     ],
     "checked": "2026-12-16",
     "emails": [
       "jaksicrs@gmail.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-sipovo-deanery"
   },
   "ba-sr-bp-current-parish-jezerske": {
     "seat": "Jezero",
@@ -586,12 +609,15 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/"
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.eparhijabihackopetrovacka.org/episkop-sergije-trideseti-rodjendan-eparhije-bihacko-petrovacke-i-rmanjske/",
+      "https://eparhijazt.com/sr/news/vijesti-iz-crkve/1735.primopredaja-arhijerejskog-namjesnistva-jajacko-mrkonjickog.html"
     ],
     "checked": "2026-12-16",
     "emails": [
       "miladinsamardzic@yahoo.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-jajce-mrkonjic-deanery"
   },
   "ba-sr-bp-current-parish-kljucke": {
     "seat": "Ključ",
@@ -791,6 +817,29 @@
       "nemanjagrabez89@gmail.com"
     ]
   },
+  "ba-sr-bp-monastery-manastir-veselinje": {
+    "seat": "Vrba, Glamoč",
+    "address": [
+      "Vrba-Kamen bb",
+      "80230 Glamoč",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.eparhijabihackopetrovacka.org/malovaskrsnji-sabor-u-manastiru-veselinje/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 332 048"
+    ],
+    "emails": [
+      "gavricobrad@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "ba-sr-bp-parish-babicka": {
     "seat": "Babići, Šipovo",
     "address": [
@@ -806,13 +855,14 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/",
-      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
     ],
     "checked": "2026-12-16",
     "emails": [
       "o.zeljkor@gmail.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-sipovo-deanery"
   },
   "ba-sr-bp-parish-bihacka": {
     "seat": "Bihać",
@@ -830,13 +880,23 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/",
-      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
     ],
     "checked": "2026-12-16",
     "emails": [
       "slavisamilinovic99@gmail.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-petrovac-bihac-deanery"
+  },
+  "ba-sr-bp-parish-bjelajska-vrtocka": {
+    "parent": "ba-sr-bp-petrovac-bihac-deanery",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "checked": "2026-12-16",
+    "seat": "Vrtoče, Bosanski Petrovac"
   },
   "ba-sr-bp-parish-blatnjansko-busevicka": {
     "seat": "Blatna, Novi Grad",
@@ -855,14 +915,14 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/",
       "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
-      "https://www.opstina-novigrad.com/storage/Spisak-udruzenja.pdf#page=3"
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
     ],
     "checked": "2026-12-16",
     "emails": [
       "crepuljamilos@gmail.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-sana-krupa-deanery"
   },
   "ba-sr-bp-parish-blatnjansko-busevicka-site-parohijski-hram-vaznesenja-gospodnjeg-u-busevicu": {
     "seat": "Bušević, Krupa na Uni",
@@ -891,6 +951,50 @@
     "name": "Holy Trinity Church in Blatna",
     "local": "Храм Свете Тројице у Блатној"
   },
+  "ba-sr-bp-parish-bukovacka": {
+    "parent": "ba-sr-bp-petrovac-bihac-deanery",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "checked": "2026-12-16",
+    "seat": "Drinić, Petrovac",
+    "phones": [
+      "+387 65 666 021"
+    ],
+    "emails": [
+      "arkulan@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "contact_checked": "2026-12-16",
+    "name": "Bukovača and Drinić Serbian Orthodox Parish",
+    "local": "Парохија буковачко-дринићка",
+    "address": [
+      "Centar 21",
+      "79290 Drinić",
+      "Bosnia and Herzegovina"
+    ]
+  },
+  "ba-sr-bp-parish-crnoluska": {
+    "parent": "ba-sr-bp-grahovo-drvar-deanery",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "checked": "2026-12-16",
+    "seat": "Crni Lug, Bosansko Grahovo"
+  },
+  "ba-sr-bp-parish-dabarska": {
+    "parent": "ba-sr-bp-sana-krupa-deanery",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "checked": "2026-12-16",
+    "seat": "Dabar, Sanski Most"
+  },
   "ba-sr-bp-parish-drvarska-i": {
     "seat": "Drvar",
     "address": [
@@ -906,13 +1010,14 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/",
-      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
     ],
     "checked": "2026-12-16",
     "emails": [
       "o.zoranmilovac@gmail.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-grahovo-drvar-deanery"
   },
   "ba-sr-bp-parish-drvarska-ii": {
     "seat": "Drvar",
@@ -929,13 +1034,14 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/",
-      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
     ],
     "checked": "2026-12-16",
     "emails": [
       "vukasinjerinic@gmail.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-grahovo-drvar-deanery"
   },
   "ba-sr-bp-parish-gerzovacko-baracka": {
     "seat": "Baraći, Mrkonjić Grad",
@@ -953,13 +1059,78 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/",
-      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
     ],
     "checked": "2026-12-16",
     "emails": [
       "miroslav67gavric@gmail.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-sipovo-deanery"
+  },
+  "ba-sr-bp-parish-glamocka-i": {
+    "parent": "ba-sr-bp-livno-glamoc-deanery",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "checked": "2026-12-16",
+    "seat": "Glamoč"
+  },
+  "ba-sr-bp-parish-glamocka-ii": {
+    "parent": "ba-sr-bp-livno-glamoc-deanery",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "checked": "2026-12-16",
+    "seat": "Glamoč"
+  },
+  "ba-sr-bp-parish-glinicko-kladuska": {
+    "parent": "ba-sr-bp-petrovac-bihac-deanery",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "checked": "2026-12-16",
+    "seat": "Bosanska Bojna, Velika Kladuša"
+  },
+  "ba-sr-bp-parish-grahovsko-preodacka": {
+    "parent": "ba-sr-bp-grahovo-drvar-deanery",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "checked": "2026-12-16",
+    "seat": "Bosansko Grahovo"
+  },
+  "ba-sr-bp-parish-gubinsko-vrbicka": {
+    "parent": "ba-sr-bp-livno-glamoc-deanery",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "checked": "2026-12-16",
+    "seat": "Gubin, Livno",
+    "phones": [
+      "+387 66 332 048"
+    ],
+    "emails": [
+      "gavricobrad@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bp-parish-jasenicko-suvajska": {
+    "parent": "ba-sr-bp-sana-krupa-deanery",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "checked": "2026-12-16",
+    "seat": "Srpska Jasenica, Bosanska Krupa"
   },
   "ba-sr-bp-parish-krnjeusko-vodjenicka": {
     "seat": "Krnjeuša, Bosanski Petrovac",
@@ -976,13 +1147,65 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/",
-      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
     ],
     "checked": "2026-12-16",
     "emails": [
       "nemanjabalaban@gmail.com"
+    ],
+    "parent": "ba-sr-bp-petrovac-bihac-deanery"
+  },
+  "ba-sr-bp-parish-krupska": {
+    "parent": "ba-sr-bp-sana-krupa-deanery",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "checked": "2026-12-16",
+    "seat": "Bosanska Krupa"
+  },
+  "ba-sr-bp-parish-lijevljanska": {
+    "parent": "ba-sr-bp-livno-glamoc-deanery",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "checked": "2026-12-16",
+    "seat": "Livno",
+    "phones": [
+      "+387 66 332 048"
+    ],
+    "emails": [
+      "gavricobrad@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Kraljice Katarine bb",
+      "80101 Livno",
+      "Bosnia and Herzegovina"
     ]
+  },
+  "ba-sr-bp-parish-luscipalanacka": {
+    "parent": "ba-sr-bp-sana-krupa-deanery",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "checked": "2026-12-16",
+    "seat": "Lušci Palanka, Sanski Most"
+  },
+  "ba-sr-bp-parish-martinbrodska": {
+    "parent": "ba-sr-bp-grahovo-drvar-deanery",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "checked": "2026-12-16",
+    "seat": "Martin Brod, Bihać"
   },
   "ba-sr-bp-parish-ostrolucka": {
     "seat": "Oštra Luka",
@@ -999,13 +1222,23 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/",
-      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
     ],
     "checked": "2026-12-16",
     "emails": [
       "gorantravar1979@gmail.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-sana-krupa-deanery"
+  },
+  "ba-sr-bp-parish-pecka": {
+    "parent": "ba-sr-bp-grahovo-drvar-deanery",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "checked": "2026-12-16",
+    "seat": "Peći, Bosansko Grahovo"
   },
   "ba-sr-bp-parish-petrovacka-i": {
     "seat": "Bosanski Petrovac",
@@ -1022,13 +1255,14 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/",
-      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
     ],
     "checked": "2026-12-16",
     "emails": [
       "jerinicmilos86@gmail.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-petrovac-bihac-deanery"
   },
   "ba-sr-bp-parish-petrovacka-ii": {
     "seat": "Bosanski Petrovac",
@@ -1045,13 +1279,14 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/",
-      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
     ],
     "checked": "2026-12-16",
     "emails": [
       "jovanbanjac91@gmail.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-petrovac-bihac-deanery"
   },
   "ba-sr-bp-parish-petrovacka-iii": {
     "seat": "Bosanski Petrovac",
@@ -1068,13 +1303,32 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/",
-      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
     ],
     "checked": "2026-12-16",
     "emails": [
       "zdravkobogojevic@gmail.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-petrovac-bihac-deanery"
+  },
+  "ba-sr-bp-parish-prekajska": {
+    "parent": "ba-sr-bp-grahovo-drvar-deanery",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "checked": "2026-12-16",
+    "seat": "Prekaja, Drvar"
+  },
+  "ba-sr-bp-parish-rasavacka": {
+    "parent": "ba-sr-bp-sana-krupa-deanery",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "checked": "2026-12-16",
+    "seat": "Rasavci, Prijedor"
   },
   "ba-sr-bp-parish-rujisko-dubovicka": {
     "seat": "Velika Rujiška, Novi Grad",
@@ -1091,14 +1345,14 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/",
       "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
-      "https://www.eparhijabihackopetrovacka.org/episkop-bihackop-petrovacki-g-atanasije-sluzio-u-velikoj-rujiskoj/"
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
     ],
     "checked": "2026-12-16",
     "emails": [
       "o.alenmaric@gmail.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-sana-krupa-deanery"
   },
   "ba-sr-bp-parish-rujisko-dubovicka-site-parohijski-hram-rodjenja-presvete-bogorodice-u-velikoj-rujiskoj": {
     "seat": "Velika Rujiška, Novi Grad",
@@ -1124,13 +1378,32 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/",
-      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
     ],
     "checked": "2026-12-16",
     "emails": [
       "vladojerinic1232@gmail.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-sana-krupa-deanery"
+  },
+  "ba-sr-bp-parish-smoljansko-bravska": {
+    "parent": "ba-sr-bp-petrovac-bihac-deanery",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "checked": "2026-12-16",
+    "seat": "Smoljana, Bosanski Petrovac"
+  },
+  "ba-sr-bp-parish-sokolovacko-kozicka": {
+    "parent": "ba-sr-bp-kljuc-deanery",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "checked": "2026-12-16",
+    "seat": "Sokolovo, Ključ"
   },
   "ba-sr-bp-parish-staromajdanska": {
     "seat": "Koprivna, Oštra Luka",
@@ -1147,13 +1420,23 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/",
-      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
     ],
     "checked": "2026-12-16",
     "emails": [
       "neven.marinkovic77@gmail.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-sana-krupa-deanery"
+  },
+  "ba-sr-bp-parish-tominska": {
+    "parent": "ba-sr-bp-sana-krupa-deanery",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "checked": "2026-12-16",
+    "seat": "Tomina, Sanski Most"
   },
   "ba-sr-bp-parish-tominska-site-parohijski-hram-vaznesenja-gospodnjeg-u-japri-budimlic": {
     "seat": "Budimlić Japra, Oštra Luka",
@@ -1201,6 +1484,39 @@
     "parent": "ba-sr-bp-current-parish-hadrovacke",
     "name": "Saints Constantine and Helen Church in Mala Novska Rujiška",
     "local": "Храм Светих царева Константина и Јелене у Малој Новској Рујишкој"
+  },
+  "ba-sr-bp-parish-velikocvjetnicka": {
+    "parent": "ba-sr-bp-grahovo-drvar-deanery",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "checked": "2026-12-16",
+    "seat": "Veliki Cvjetnić, Bihać"
+  },
+  "ba-sr-bp-parish-veselinska": {
+    "parent": "ba-sr-bp-livno-glamoc-deanery",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "checked": "2026-12-16",
+    "seat": "Vrba, Glamoč",
+    "phones": [
+      "+387 66 332 048"
+    ],
+    "emails": [
+      "gavricobrad@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Vrba-Kamen bb",
+      "80230 Glamoč",
+      "Bosnia and Herzegovina"
+    ]
   },
   "ba-sr-db-bratunac-church-municipality": {
     "sources": [

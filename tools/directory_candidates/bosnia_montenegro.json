@@ -6338,6 +6338,95 @@
           "note": "Lučići Saint Nicholas, Prijevor Dormition, Šćepoševići Saint Stephen, Ćenić Saint George, Lober Nativity of Saint John and Petijevići Saint Paraskeva are retained as additional research leads pending an exact contemporary status check. The Malta Saint Nicholas entry expressly describes a church demolished in 1818."
         }
       ]
+    },
+    "ba-bihac-petrovac-deaneries": {
+      "checked": "2026-12-16",
+      "counts": {
+        "deaneries": 7,
+        "reparented_existing": 47,
+        "new_parish_offices": 1,
+        "other_updates": 1
+      },
+      "deanery_evidence": [
+        {
+          "id": "ba-sr-bp-grahovo-drvar-deanery",
+          "clergy": "Протопрезвитер Зоран Миловац",
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/adresar/",
+            "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-kljuc-deanery",
+          "clergy": "Протопрезвитер Савко Плавшић",
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/adresar/",
+            "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-livno-glamoc-deanery",
+          "clergy": "Протопрезвитер Зоран Миловац",
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/adresar/",
+            "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-petrovac-bihac-deanery",
+          "clergy": "Протопрезвитер Јован Бањац",
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/adresar/",
+            "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-sana-krupa-deanery",
+          "clergy": "Протопрезвитер-ставрофор Ален Марић",
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/adresar/",
+            "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-sipovo-deanery",
+          "clergy": "Протопрезвитер-ставрофор Драган Шкалоња",
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/adresar/",
+            "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-jajce-mrkonjic-deanery",
+          "clergy": "Протопрезвитер-ставрофор Саво Јанковић",
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/adresar/",
+            "https://www.eparhijabihackopetrovacka.org/episkop-sergije-trideseti-rodjendan-eparhije-bihacko-petrovacke-i-rmanjske/",
+            "https://eparhijazt.com/sr/news/vijesti-iz-crkve/1735.primopredaja-arhijerejskog-namjesnistva-jajacko-mrkonjickog.html"
+          ]
+        }
+      ],
+      "notes": [
+        "The public diocesan territorial list names six deaneries. The current clergy directory lists all seven deans, and the two church accounts confirm the Jajce-Mrkonjić transfer on 15 July 2019 which followed the 15 May Synod decision.",
+        "The current acting Livno-Glamoč dean is based at a Drvar parish. Retained his direct published administrative contact and stored the deanery territory without an unverified local deanery address.",
+        "The deanery location for other offices is the incumbent clergy contact address published in that role. Older deanery contact information from the territorial list was not copied over it.",
+        "Gerzovo and Baraći is assigned to Šipovo by the diocesan territorial roster despite the civil municipality of Mrkonjić Grad.",
+        "Bjelajce parish is distinct from the Bjelaj and Vrtoče parish already assigned to the Petrovac-Bihać Deanery. Its current parish clergy uses the same published regional office address in Mrkonjić Grad as other parishes, separate from its church site in Bjelajce.",
+        "The current source gives only 'Glamoč parish' for the priest. Contacts were not assigned to both previously numbered units without clarification.",
+        "The remaining rural modern parish assignments are still being independently cross-checked."
+      ],
+      "held_parishes": [
+        "ba-sr-bp-current-parish-medljanske",
+        "ba-sr-bp-current-parish-strojicke",
+        "ba-sr-bp-current-parish-pljevsko-mujdzicke",
+        "ba-sr-bp-current-parish-cadjavicko-orahovljanske",
+        "ba-sr-bp-current-parish-podbrdsko-gracacke",
+        "ba-sr-bp-current-parish-podrasnicke",
+        "ba-sr-bp-current-parish-previjske",
+        "ba-sr-bp-current-parish-vrbljanske",
+        "ba-sr-bp-current-parish-kljucke",
+        "ba-sr-bp-current-parish-ribnicke"
+      ]
     }
   }
 }
