@@ -1,0 +1,252 @@
+{
+  "v": 1,
+  "country": "GB",
+  "checked": "2026-12-16",
+  "jurisdictions": {
+    "ru-great-britain-and-western-europe-rocor": {
+      "sources": [
+        "https://orthodox-europe.org/english/parishes/",
+        "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf"
+      ],
+      "held": [
+        {
+          "name": "Ashford Mission of the Holy Royal Martyrs",
+          "reason": "The 2026 roster names an occasional mission. The last exact worship address located is from 2019.",
+          "sources": [
+            "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=3",
+            "https://orthodox-europe.org/content/divine-liturgy-in-ashford/"
+          ]
+        },
+        {
+          "name": "Colchester Mission of St John the Wonderworker",
+          "reason": "The current ROCOR print roster names an occasional mission without an address. The former Military Road church is now published by the Romanian Archdiocese. A distinct current ROCOR venue was not confirmed.",
+          "sources": [
+            "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=3",
+            "https://roarch.org.uk/parishes-england/"
+          ]
+        },
+        {
+          "name": "Reading Diocesan Mission",
+          "reason": "The 2026 directory gives no worship address. A current venue was not confirmed.",
+          "sources": [
+            "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=3"
+          ]
+        }
+      ],
+      "reconciliations": [
+        {
+          "name": "Walsingham Pan-Orthodox Chapel",
+          "reason": "Multiple Orthodox jurisdictions serve at the same chapel. The Ecumenical Patriarchate and Thyateira both list the chapel; one shared location goes under that roster.",
+          "sources": [
+            "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=3",
+            "https://www.thyateira.org.uk/archdiocese/communities/england/walsingham/"
+          ]
+        },
+        {
+          "name": "Rochester mission",
+          "reason": "The mission opened after the 2026 printed directory. The diocese confirms the chapel and first Divine Liturgy.",
+          "sources": [
+            "https://orthodox-europe.org/content/rochester-mission-first-services-announcement/",
+            "https://orthodox-europe.org/content/rochester-first-liturgy/"
+          ]
+        },
+        {
+          "name": "Belfast",
+          "reason": "The existing Northern Ireland row already covers the parish.",
+          "sources": [
+            "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=1"
+          ]
+        }
+      ],
+      "scope": "ROCOR Diocese of Great Britain and Western Europe",
+      "published": 13
+    },
+    "sr-britain-scandinavia": {
+      "sources": [
+        "https://eparhija.uk/en/parishes/",
+        "https://spclondon.org.uk/en/our-church/diocese"
+      ],
+      "held": [
+        {
+          "name": "Newcastle upon Tyne Serbian Orthodox services",
+          "reason": "Named in the diocesan title with Bradford and Edinburgh, but the page has no current Newcastle venue.",
+          "sources": [
+            "https://eparhija.uk/en/parohije/parish-and-church-community-in-bradford/"
+          ]
+        },
+        {
+          "name": "Derby, 40 Lower Dale Road",
+          "reason": "The diocese lists this as church and office alongside the same dedication at Normanton Road. A distinct public worship schedule was not established.",
+          "sources": [
+            "https://eparhija.uk/parohije/parohija-i-crkvena-opstina-u-darbiju/"
+          ]
+        },
+        {
+          "name": "Telford, 18 Wellington Road",
+          "reason": "The Serbian roster lists the same dedication as at Barclay Court and does not give a separate current schedule. The ROCOR mission's use is independently documented there.",
+          "sources": [
+            "https://eparhija.uk/parohije/parohija-i-crkvena-opstina-u-darbiju/",
+            "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=3"
+          ]
+        }
+      ],
+      "reconciliations": [
+        {
+          "name": "Shared worship venues",
+          "reason": "The Eparchy identifies distinct worship locations served by the parishes in Birmingham, Derby, Bradford, Oxford and Bedford. Satellite rows use the serving parish as parent.",
+          "sources": [
+            "https://eparhija.uk/en/parishes/",
+            "https://eparhija.uk/en/parohije/parish-and-church-community-in-oxford/",
+            "https://eparhija.uk/en/parohije/parish-and-church-community-in-birmingham/"
+          ]
+        }
+      ],
+      "scope": "Serbian Orthodox Eparchy of Britain and Ireland",
+      "published": 16
+    },
+    "ep-thyateira": {
+      "scope": "First section of the official England community roster.",
+      "sources": [
+        "https://www.thyateira.org.uk/communities/"
+      ],
+      "held": [
+        {
+          "id": 613,
+          "finding": "Ampleforth is a separately listed worship venue, while the linked site is operated by the York community. Checking contemporary coverage and the appropriate parent."
+        },
+        {
+          "id": 596,
+          "finding": "Bournemouth community post contains no worship address. Held for a current venue."
+        },
+        {
+          "id": 564,
+          "finding": "University of Surrey student Liturgy notice contains no venue or separate parish identity."
+        }
+      ],
+      "published": 26
+    },
+    "an-british-isles": {
+      "scope": "Current Antiochian parish roster and additional documented worship locations in Great Britain.",
+      "sources": [
+        "https://www.antiochian-orthodox.com/parish-directory"
+      ],
+      "held": [
+        {
+          "id": "gb-antioch-eccles-saint-george",
+          "name": "St George, Eccles",
+          "status": "held",
+          "sources": [
+            "https://www.antiochian-orthodox.com/parish-directory",
+            "https://www.antiochian-orthodox.com/clergy-directory",
+            "https://www.saintgeorgeshermitage.uk/contact"
+          ],
+          "note": "The current roster describes the priest as on sabbatical and the clergy directory reports an extended spiritual retreat. The parish website has a certificate mismatch and no current service could be verified. Historic worship was at St Mary the Virgin, Quidenham Road, Eccles NR16 2PA."
+        },
+        {
+          "id": "gb-antioch-london-western-rite-missions",
+          "name": "Western Rite missions around London",
+          "status": "held",
+          "sources": [
+            "https://www.metbritain.org/locations"
+          ],
+          "note": "The community reports four groups using rented spaces. It provides only former or occasional venue names and no current separate names or public worship addresses."
+        },
+        {
+          "id": "gb-antioch-liverpool-saint-paraskevi",
+          "name": "St Paraskevi of Rome, Liverpool",
+          "status": "held",
+          "sources": [
+            "https://www.antiochian-orthodox.com/parish-directory",
+            "https://orthodoxchurchliverpool.co.uk/news/"
+          ],
+          "note": "The current diocesan parish roster omits the congregation. The site's own account shows an unresolved authority dispute. Current diocesan affiliation could not be independently confirmed."
+        }
+      ],
+      "published": 27,
+      "coverage": {
+        "uk_roster_labels": 24,
+        "reconciled_new_roster_labels": 22,
+        "already_present_in_belfast": 1,
+        "held_roster_labels": 1,
+        "grouped_satellite_sites": 3,
+        "supplemental_western_rite_sites": 2
+      },
+      "reconciliations": [
+        {
+          "id": "gb-antioch-london-saint-george-cathedral",
+          "sources": [
+            "https://stgeorgeantioch.org/services/",
+            "https://stgeorgeantioch.org/contact-find-us/"
+          ],
+          "note": "Regular worship is at Maria Assumpta Chapel. The cathedral vacated the old Redhill Street building in February 2023. The current cathedral is the Metropolitan's London seat. A former diocesan address is superseded by the current cathedral venue."
+        },
+        {
+          "id": "gb-antioch-scunthorpe-saint-hybald",
+          "sources": [
+            "https://www.antiochian-orthodox.com/post/st-hybald-scunthorpe-is-now-a-parish",
+            "https://orthodoxchurchinscunthorpe.co.uk/"
+          ],
+          "note": "The Metropolitan raised St Hybald to the rank of parish in November 2026."
+        },
+        {
+          "id": "gb-antioch-poole-saint-dunstan",
+          "sources": [
+            "https://www.saint-dunstan.org/contact-us/",
+            "https://www.antiochian-orthodox.com/parish-directory"
+          ],
+          "note": "The parish identifies Florence Road as the visitor address. The diocesan roster prints the Saint Osmund's Road side of the same site with the same postcode."
+        },
+        {
+          "id": "gb-antioch-audley-saint-michael",
+          "sources": [
+            "https://www.antiochian-orthodox.com/parish-directory",
+            "https://stokeorthodox.org/contact/",
+            "https://ratings.food.gov.uk/business/1722946"
+          ],
+          "note": "Saint Michael's at Audley is the second regularly used church of the Dresden parish. The Food Standards Agency verifies the Audley postcode. The diocesan roster repeats Dresden's postcode on Audley's line."
+        },
+        {
+          "id": "gb-antioch-colchester-saint-helen-chapel",
+          "sources": [
+            "https://stmartinscolchester.org.uk/",
+            "https://stmartinscolchester.org.uk/contact"
+          ],
+          "note": "The chapel is a separate public worship site of the St Martin and St Helen parish. The published schedule includes December 2026 and January 2027 worship here."
+        },
+        {
+          "id": "gb-antioch-sutton-saint-fursey-chapel",
+          "sources": [
+            "https://saintfurseynorfolk.uk/service-info/",
+            "https://saintfurseynorfolk.uk/contact-find-us/"
+          ],
+          "note": "The parish publicly lists the chapel and its weekly weekday services at this separate address."
+        },
+        {
+          "id": "gb-antioch-buittle-botel-abbey",
+          "sources": [
+            "https://www.metbritain.org/nationalshrineolw",
+            "https://www.metbritain.org/about-us",
+            "https://www.antiochian-orthodox.com/post/a-new-group-coming-home"
+          ],
+          "note": "One monastic location comprises the abbey and the shrine. The brotherhood publishes its public weekday services."
+        },
+        {
+          "id": "gb-antioch-edinburgh-orthodox-mission",
+          "sources": [
+            "https://www.metbritain.org/locations",
+            "https://robinchapel.org.uk/contact-us/"
+          ],
+          "note": "The Antiochian Western Rite community publishes this worship venue. The host confirms the address. The published email is the mission contact supplied by the community."
+        },
+        {
+          "id": "gb-ni-antioch-belfast-saint-ignatius",
+          "sources": [
+            "https://www.antiochian-orthodox.com/parish-directory",
+            "https://saintignatiusbelfast.org/contact"
+          ],
+          "note": "The existing Belfast location is confirmed. The church's general and clergy contacts are published on its own contact page."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2247 @@
+{
+  "v": 1,
+  "country": "GB",
+  "rows_by_parent": {
+    "ru-great-britain-and-western-europe-rocor": [
+      {
+        "id": "gb-rocor-chiswick-nativity-cathedral",
+        "parent": "ru-great-britain-and-western-europe-rocor",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Cathedral of the Nativity of the Mother of God and the Holy Royal Martyrs",
+        "local": "Соборъ Рождества Пресвятыя Богородицы и Святыхъ Царственныхъ Мучениковъ",
+        "seat": "London",
+        "address": [
+          "57 Harvard Road",
+          "Chiswick, London W4 4ED"
+        ],
+        "sources": [
+          "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=1",
+          "https://orthodox-europe.org/english/parishes/london-cathedral/"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+44 7935 700 721"
+        ],
+        "emails": [
+          "fathervitaly12@gmail.com"
+        ],
+        "contact_sources": [
+          "https://orthodox-europe.org/english/parishes/london-cathedral/",
+          "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=1"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-rocor-abingdon-annunciation-skete",
+        "parent": "ru-great-britain-and-western-europe-rocor",
+        "country": "GB",
+        "kind": "monastery",
+        "rank": "Skete",
+        "name": "Skete of the Annunciation",
+        "local": "Подворье Благовѣщенія Богородицы",
+        "seat": "Southmoor",
+        "address": [
+          "1 Worcester Place",
+          "Southmoor, Abingdon OX13 5NG"
+        ],
+        "sources": [
+          "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=1",
+          "https://www.annunciationorthodoxconventuk.com/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://www.annunciationorthodoxconventuk.com/",
+        "phones": [
+          "+44 7789 167 842"
+        ],
+        "emails": [
+          "annunciationorthodoxconvent.uk@gmail.com"
+        ],
+        "contact_sources": [
+          "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=1"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-rocor-wallasey-saint-elisabeth",
+        "parent": "ru-great-britain-and-western-europe-rocor",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St Elisabeth the New Martyr Orthodox Church",
+        "local": "St Elisabeth the New Martyr Orthodox Church",
+        "seat": "Wallasey",
+        "address": [
+          "Rake Lane Cemetery, Rake Lane",
+          "Wallasey CH45 5DE"
+        ],
+        "sources": [
+          "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=1",
+          "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=2",
+          "https://www.newmartyr.info/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://www.newmartyr.info/",
+        "phones": [
+          "+44 7926 194 031"
+        ],
+        "emails": [
+          "frpaulelliott@aol.com"
+        ],
+        "contact_sources": [
+          "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=2"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-rocor-bury-saint-edmund",
+        "parent": "ru-great-britain-and-western-europe-rocor",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Parish of St Edmund the King",
+        "local": "Parish of St Edmund the King",
+        "seat": "Bury St Edmunds",
+        "address": [
+          "St Mary's Church, Honey Hill",
+          "Bury St Edmunds IP33 1RT"
+        ],
+        "sources": [
+          "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=2"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+44 7500 055 415"
+        ],
+        "emails": [
+          "vladdiyachenko9@gmail.com"
+        ],
+        "contact_sources": [
+          "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=2"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-rocor-durham-john-forerunner",
+        "parent": "ru-great-britain-and-western-europe-rocor",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Mission of St John the Forerunner and Baptist",
+        "local": "Mission of St John the Forerunner and Baptist",
+        "seat": "Ushaw Moor",
+        "address": [
+          "St Luke's Church",
+          "Ushaw Moor, Durham DH7 7PL"
+        ],
+        "sources": [
+          "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=2"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+44 7443 489 086"
+        ],
+        "emails": [
+          "alex@illingworth.org"
+        ],
+        "contact_sources": [
+          "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=2"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-rocor-liverpool-saint-gabriel",
+        "parent": "ru-great-britain-and-western-europe-rocor",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "University Student Mission of St Gabriel of Georgia",
+        "local": "University Student Mission of St Gabriel of Georgia",
+        "seat": "Liverpool",
+        "address": [
+          "St Philip Neri's Church, 30 Catharine Street",
+          "Liverpool L8 7NL"
+        ],
+        "sources": [
+          "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=2"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+44 7576 190 111"
+        ],
+        "emails": [
+          "matthew.owenwilliams2004@gmail.com"
+        ],
+        "contact_sources": [
+          "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=2"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-rocor-mettingham-joy-of-all-who-sorrow",
+        "parent": "ru-great-britain-and-western-europe-rocor",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church and College of the Mother of God Joy of All Who Sorrow",
+        "local": "Church and College of the Mother of God Joy of All Who Sorrow",
+        "seat": "Mettingham",
+        "address": [
+          "Low Road",
+          "Mettingham, Suffolk NR35 1TP"
+        ],
+        "sources": [
+          "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=2",
+          "https://www.joyofallwhosorrow.org.uk/about/visiting-us-for-the-first-time/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://www.joyofallwhosorrow.org.uk/",
+        "phones": [
+          "+44 1502 716 914"
+        ],
+        "emails": [
+          "tattumsmith@gmail.com"
+        ],
+        "contact_sources": [
+          "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=2"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-rocor-norwich-alexander-nevsky",
+        "parent": "ru-great-britain-and-western-europe-rocor",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St Alexander Nevsky Orthodox Church",
+        "local": "St Alexander Nevsky Orthodox Church",
+        "seat": "Norwich",
+        "address": [
+          "134-138 Oak Street",
+          "Norwich, Norfolk NR3 3BP"
+        ],
+        "sources": [
+          "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=2",
+          "https://www.norwichorthodoxchurch.org.uk/en/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://www.norwichorthodoxchurch.org.uk/en/",
+        "phones": [
+          "+44 7746 272 011"
+        ],
+        "emails": [
+          "frspasimir.norwich@gmail.com"
+        ],
+        "contact_sources": [
+          "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=2"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-rocor-st-leonards-mother-of-god-of-the-sign",
+        "parent": "ru-great-britain-and-western-europe-rocor",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Mother of God of the Sign",
+        "local": "Church of the Mother of God of the Sign",
+        "seat": "St Leonards-on-Sea",
+        "address": [
+          "Albany Road",
+          "St Leonards-on-Sea TN38 0LL"
+        ],
+        "sources": [
+          "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=2",
+          "https://sites.google.com/view/parishstleonards/news-and-announcements"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://sites.google.com/view/parishstleonards/",
+        "phones": [
+          "+44 1424 434 973",
+          "+44 7725 819 852"
+        ],
+        "emails": [
+          "stephen.groves@zen.co.uk"
+        ],
+        "contact_sources": [
+          "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=2"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-rocor-muxton-saint-chad",
+        "parent": "ru-great-britain-and-western-europe-rocor",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Mission Parish of St Chad of Lichfield",
+        "local": "Mission Parish of St Chad of Lichfield",
+        "seat": "Telford",
+        "address": [
+          "St Nicholas Church, 18 Wellington Road",
+          "Muxton, Telford TF2 8NQ"
+        ],
+        "sources": [
+          "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=3"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+44 1597 851 026"
+        ],
+        "emails": [
+          "fatherspyridonbailey@gmail.com"
+        ],
+        "contact_sources": [
+          "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=3"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-rocor-cheltenham-holy-prince-vladimir",
+        "parent": "ru-great-britain-and-western-europe-rocor",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Mission Parish of the Holy Prince Vladimir",
+        "local": "Mission Parish of the Holy Prince Vladimir",
+        "seat": "Cheltenham",
+        "address": [
+          "United Reformed Church, 5 Deep Street",
+          "Prestbury, Cheltenham GL52 3AW"
+        ],
+        "sources": [
+          "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=3",
+          "https://russianchurchcheltenham.org.uk/services"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://russianchurchcheltenham.org.uk/",
+        "phones": [
+          "+44 7593 239 947"
+        ],
+        "emails": [
+          "otetzmark@hotmail.com"
+        ],
+        "contact_sources": [
+          "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=3"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-rocor-warminster-saint-aldhelm",
+        "parent": "ru-great-britain-and-western-europe-rocor",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Mission of the Holy Hierarch St Aldhelm",
+        "local": "Mission of the Holy Hierarch St Aldhelm",
+        "seat": "Warminster",
+        "address": [
+          "St Lawrence Chapel, High Street",
+          "Warminster, Wiltshire BA12 9AG"
+        ],
+        "sources": [
+          "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=3"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+44 7593 239 947"
+        ],
+        "emails": [
+          "otetzmark@hotmail.com"
+        ],
+        "contact_sources": [
+          "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=3"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-rocor-rochester-diocesan-mission",
+        "parent": "ru-great-britain-and-western-europe-rocor",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Rochester Orthodox Mission",
+        "local": "Rochester Orthodox Mission",
+        "seat": "Rochester",
+        "address": [
+          "Fort Pitt Military Cemetery Chapel, City Way",
+          "Rochester, Kent ME4 6UN"
+        ],
+        "sources": [
+          "https://orthodox-europe.org/content/rochester-mission-first-services-announcement/",
+          "https://orthodox-europe.org/content/rochester-first-liturgy/"
+        ],
+        "checked": "2026-12-16",
+        "founded": [
+          "First Divine Liturgy in June 2026"
+        ]
+      }
+    ],
+    "sr-britain-scandinavia": [
+      {
+        "id": "gb-sr-london-saint-sava-cathedral",
+        "parent": "sr-britain-scandinavia",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Cathedral Church of St Sava",
+        "local": "Саборна црква Св. Саве",
+        "seat": "London",
+        "address": [
+          "89 Lancaster Road",
+          "London W11 1QQ"
+        ],
+        "sources": [
+          "https://eparhija.uk/en/parohije/parish-and-church-community-in-london/",
+          "https://spclondon.org.uk/en/our-church/diocese",
+          "https://www.spclondon.org.uk/images/pdf/raspored-bogosluzenja/decembar-2026-srpski-v2.pdf#page=1"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://spclondon.org.uk/",
+        "phones": [
+          "020 7727 8367"
+        ],
+        "emails": [
+          "crkva@spclondon.org.uk"
+        ],
+        "contact_sources": [
+          "https://spclondon.org.uk/en/our-church/diocese"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sr-ealing-saint-sava",
+        "parent": "sr-britain-scandinavia",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St Sava Orthodox Church, Ealing",
+        "local": "St Sava Orthodox Church, Ealing",
+        "seat": "London",
+        "address": [
+          "Green Man Passage, Ealing",
+          "London W13 0TG"
+        ],
+        "sources": [
+          "https://eparhija.uk/en/parohije/parish-and-church-community-in-ealing/",
+          "https://stsavaealing.co.uk/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://stsavaealing.co.uk/",
+        "phones": [
+          "+44 7828 174593"
+        ],
+        "contact_sources": [
+          "https://eparhija.uk/en/parohije/parish-and-church-community-in-ealing/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sr-birmingham-holy-prince-lazar",
+        "parent": "sr-britain-scandinavia",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Serbian Orthodox Church of the Holy Prince Lazar",
+        "local": "Српска православна црква Светог великомученика кнеза Лазара",
+        "seat": "Birmingham",
+        "address": [
+          "92 Griffins Brook Lane, Bournville",
+          "Birmingham B30 1QG"
+        ],
+        "sources": [
+          "https://eparhija.uk/en/parohije/parish-and-church-community-in-birmingham/",
+          "https://lazarica.co.uk/contact/",
+          "https://lazarica.co.uk/wp-content/uploads/2026/01/TOS-jan-mar-2026-srb.pdf#page=1"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://lazarica.co.uk/",
+        "phones": [
+          "0121 608 2449",
+          "07467 950 076"
+        ],
+        "emails": [
+          "lazaricachurch@gmail.com"
+        ],
+        "contact_sources": [
+          "https://lazarica.co.uk/contact/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sr-coventry-outstation",
+        "parent": "gb-sr-birmingham-holy-prince-lazar",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Serbian Orthodox Worship Community in Coventry",
+        "local": "Serbian Orthodox Worship Community in Coventry",
+        "seat": "Coventry",
+        "address": [
+          "St John the Baptist Church, Fleet Street",
+          "Coventry CV1 3AY"
+        ],
+        "sources": [
+          "https://eparhija.uk/en/parohije/parish-and-church-community-in-birmingham/",
+          "https://lazarica.co.uk/service-times/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sr-worcester-outstation",
+        "parent": "gb-sr-birmingham-holy-prince-lazar",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Serbian Orthodox Worship Community in Worcester",
+        "local": "Serbian Orthodox Worship Community in Worcester",
+        "seat": "Worcester",
+        "address": [
+          "St Martin's in the Cornmarket, Corn Market",
+          "Worcester WR1 2DJ"
+        ],
+        "sources": [
+          "https://eparhija.uk/en/parohije/parish-and-church-community-in-birmingham/",
+          "https://lazarica.co.uk/service-times/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sr-derby-peter-and-paul",
+        "parent": "sr-britain-scandinavia",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of Saints Peter and Paul",
+        "local": "Црква Св. Петра и Павла у Дарбију",
+        "seat": "Derby",
+        "address": [
+          "Normanton Road",
+          "Derby DE1 1TH"
+        ],
+        "sources": [
+          "https://eparhija.uk/parohije/parohija-i-crkvena-opstina-u-darbiju/",
+          "https://eparhija.uk/en/parohije/parish-and-church-community-in-derby/"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+44 7708 576160"
+        ],
+        "emails": [
+          "boris_medak87@yahoo.com"
+        ],
+        "contact_sources": [
+          "https://eparhija.uk/parohije/parohija-i-crkvena-opstina-u-darbiju/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sr-leicester-saint-george",
+        "parent": "gb-sr-derby-peter-and-paul",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St George Serbian Orthodox Church",
+        "local": "Црква Св. Ђорђа у Лестеру",
+        "seat": "Leicester",
+        "address": [
+          "Church Street",
+          "Leicester LE1 1LG"
+        ],
+        "sources": [
+          "https://eparhija.uk/parohije/parohija-i-crkvena-opstina-u-darbiju/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sr-donnington-saint-nicholas",
+        "parent": "gb-sr-derby-peter-and-paul",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "St Nicholas Serbian Orthodox Church",
+        "local": "Црква Св. Николе у Телфорду",
+        "seat": "Telford",
+        "address": [
+          "Barclay Court, Donnington",
+          "Telford TF2 8GA"
+        ],
+        "sources": [
+          "https://eparhija.uk/parohije/parohija-i-crkvena-opstina-u-darbiju/",
+          "https://www.thyateira.org.uk/archdiocese/communities/england/telford/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sr-bradford-holy-trinity",
+        "parent": "sr-britain-scandinavia",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Holy Trinity Serbian Orthodox Church",
+        "local": "Српска православна црква Свете Тројице",
+        "seat": "Bradford",
+        "address": [
+          "98 Little Horton Lane",
+          "Bradford BD5 0JG"
+        ],
+        "sources": [
+          "https://eparhija.uk/en/parohije/parish-and-church-community-in-bradford/",
+          "https://www.orthodoxchurchbradford.com/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://www.orthodoxchurchbradford.com/",
+        "phones": [
+          "+44 1274 724585"
+        ],
+        "emails": [
+          "orthodoxchurchbradford@gmail.com"
+        ],
+        "contact_sources": [
+          "https://eparhija.uk/en/parohije/parish-and-church-community-in-bradford/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sr-edinburgh-outstation",
+        "parent": "gb-sr-bradford-holy-trinity",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Serbian Orthodox Worship Community in Edinburgh",
+        "local": "Serbian Orthodox Worship Community in Edinburgh",
+        "seat": "Edinburgh",
+        "address": [
+          "St Andrew's Church, 77 Belford Road",
+          "Edinburgh EH4 3DS"
+        ],
+        "sources": [
+          "https://eparhija.uk/en/parohije/parish-and-church-community-in-bradford/",
+          "https://www.stmaryscathedral.co.uk/st-andrews-church"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sr-oxford-holy-ascension",
+        "parent": "sr-britain-scandinavia",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Serbian Orthodox Parish of the Holy Ascension",
+        "local": "Serbian Orthodox Parish of the Holy Ascension",
+        "seat": "Oxford",
+        "address": [
+          "St Alban's Church, 67 Charles Street",
+          "Oxford OX4 3AU"
+        ],
+        "sources": [
+          "https://eparhija.uk/en/parohije/parish-and-church-community-in-oxford/",
+          "https://spclondon.org.uk/en/our-church/diocese"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+44 7925 644 440"
+        ],
+        "emails": [
+          "ponjarac@hotmail.com"
+        ],
+        "contact_sources": [
+          "https://eparhija.uk/en/parohije/parish-and-church-community-in-oxford/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sr-wooburn-green-outstation",
+        "parent": "gb-sr-oxford-holy-ascension",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Serbian Orthodox Worship Community in Wooburn Green",
+        "local": "Serbian Orthodox Worship Community in Wooburn Green",
+        "seat": "Wooburn Green",
+        "address": [
+          "St Mary's Church Hall, 24 Glory Mill Lane",
+          "Wooburn Green, High Wycombe HP10 0LU"
+        ],
+        "sources": [
+          "https://eparhija.uk/en/parohije/parish-and-church-community-in-oxford/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sr-reading-outstation",
+        "parent": "gb-sr-oxford-holy-ascension",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Serbian Orthodox Worship Community in Reading",
+        "local": "Serbian Orthodox Worship Community in Reading",
+        "seat": "Reading",
+        "address": [
+          "St Mark's Church, 94 Cranbury Road",
+          "Reading RG30 2TA"
+        ],
+        "sources": [
+          "https://eparhija.uk/en/parohije/parish-and-church-community-in-oxford/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sr-bedford-saint-andrew",
+        "parent": "sr-britain-scandinavia",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Chapel of St Andrew the First-Called Apostle",
+        "local": "Chapel of St Andrew the First-Called Apostle",
+        "seat": "Bedford",
+        "address": [
+          "62 Kimbolton Road",
+          "Bedford MK40 2NX"
+        ],
+        "sources": [
+          "https://eparhija.uk/en/parohije/parish-and-church-community-in-bedford/",
+          "https://eparhija.uk/en/opste/cetrdeset-svetih-liturgija-tokom-bozicnog-posta-u-bedfordu/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://www.spc-bedford.org/spcuk/Default.aspx?id=0&lang=eng&str=8",
+        "phones": [
+          "07350 182518"
+        ],
+        "emails": [
+          "pistis991@gmail.com"
+        ],
+        "contact_sources": [
+          "https://eparhija.uk/en/parohije/parish-and-church-community-in-bedford/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sr-corby-holy-prophet-elijah",
+        "parent": "gb-sr-bedford-saint-andrew",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Serbian Orthodox Church of the Holy Prophet Elijah",
+        "local": "Serbian Orthodox Church of the Holy Prophet Elijah",
+        "seat": "Corby",
+        "address": [
+          "47 Rockingham Road",
+          "Corby NN17 1AJ"
+        ],
+        "sources": [
+          "https://eparhija.uk/en/episkop/arhijerejska-liturgija-u-korbiju-u-27-nedelju-po-pedesetnici/",
+          "https://eparhija.uk/en/parohije/parish-and-church-community-in-bedford/",
+          "https://ns1.bigreddirectory.com/serbian-orthodox-church-of-the-holy-prophet-elijah-corby"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sr-halifax-saint-john-baptist",
+        "parent": "sr-britain-scandinavia",
+        "country": "GB",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saint John the Baptist Serbian Orthodox Church",
+        "local": "Saint John the Baptist Serbian Orthodox Church",
+        "seat": "Halifax",
+        "address": [
+          "Heap Street, Boothtown",
+          "Halifax HX3 6JE"
+        ],
+        "sources": [
+          "https://eparhija.uk/en/parohije/parish-and-church-community-in-halifax/"
+        ],
+        "checked": "2026-12-16",
+        "emails": [
+          "stjohnthebaptisthalifax@gmail.com",
+          "jokicbran@gmail.com"
+        ],
+        "contact_sources": [
+          "https://eparhija.uk/en/parohije/parish-and-church-community-in-halifax/"
+        ],
+        "contact_checked": "2026-12-16"
+      }
+    ],
+    "ep-thyateira": [
+      {
+        "id": "gb-eng-thyateira-alnwick-saint-andrew",
+        "parent": "ep-thyateira",
+        "kind": "parish",
+        "rank": "Community",
+        "name": "Community of St Andrew",
+        "local": "Community of St Andrew",
+        "seat": "Alnwick",
+        "country": "GB",
+        "address": [
+          "the Hermitage of The Glorious Mother of God and St Cuthbert, Shepherd's Law, Alnwick, NE66 2DZ"
+        ],
+        "sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/alnwick-community-of-st-andrew/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "gb-eng-thyateira-ashford-resurrection",
+        "parent": "ep-thyateira",
+        "kind": "parish",
+        "rank": "Community",
+        "name": "Greek Orthodox Community of the Resurrection of Christ",
+        "local": "Greek Orthodox Community of the Resurrection of Christ",
+        "seat": "Ashford",
+        "country": "GB",
+        "address": [
+          "Christ Church",
+          "112 Beaver Road",
+          "Ashford, Kent TN23 5SR"
+        ],
+        "sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/ashford/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "gb-eng-thyateira-bath-saint-john-of-kronstadt",
+        "parent": "ep-thyateira",
+        "kind": "parish",
+        "rank": "Community",
+        "name": "The Greek Orthodox Community of St. John of Kronstadt",
+        "local": "The Greek Orthodox Community of St. John of Kronstadt",
+        "seat": "Bath",
+        "country": "GB",
+        "address": [
+          "Church of Saint John the Baptist",
+          "76A Saint Johns Road",
+          "Bath BA2 6PT"
+        ],
+        "sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/bath/",
+          "https://www.bath-orthodox-church.co.uk/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://www.bath-orthodox-church.co.uk/"
+      },
+      {
+        "id": "gb-eng-thyateira-beaconsfield-saint-gregory",
+        "parent": "ep-thyateira",
+        "kind": "parish",
+        "rank": "Community",
+        "name": "The Greek Orthodox Community of St Gregory the Theologian",
+        "local": "The Greek Orthodox Community of St Gregory the Theologian",
+        "seat": "Beaconsfield",
+        "country": "GB",
+        "address": [
+          "the Anglican Church of St. Mary & All Saints, Windsor End, Old Town, Beaconsfield, Bucks. HP9 2JW"
+        ],
+        "sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/beaconsfield/"
+        ],
+        "checked": "2026-12-16",
+        "contact_sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/beaconsfield/"
+        ],
+        "contact_checked": "2026-12-16",
+        "emails": [
+          "yvonne.k@aol.com"
+        ]
+      },
+      {
+        "id": "gb-eng-thyateira-birmingham-dormition-and-saint-andrew",
+        "parent": "ep-thyateira",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "The Greek Orthodox Cathedral of the Dormition of the Mother of God and St. Andrew",
+        "local": "The Greek Orthodox Cathedral of the Dormition of the Mother of God and St. Andrew",
+        "seat": "Birmingham",
+        "country": "GB",
+        "address": [
+          "8 Arthur Place, Summer Hill, Birmingham B1 3DA"
+        ],
+        "sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/birmingham-cathedral/",
+          "https://www.gocbirmingham.com/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://www.gocbirmingham.com/",
+        "contact_sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/birmingham-cathedral/"
+        ],
+        "contact_checked": "2026-12-16",
+        "phones": [
+          "0121 236 3274"
+        ]
+      },
+      {
+        "id": "gb-eng-thyateira-birmingham-holy-trinity-and-saint-luke",
+        "parent": "ep-thyateira",
+        "kind": "parish",
+        "rank": "Community",
+        "name": "The Greek Orthodox Community of the Holy Trinity and St. Luke",
+        "local": "The Greek Orthodox Community of the Holy Trinity and St. Luke",
+        "seat": "Birmingham",
+        "country": "GB",
+        "address": [
+          "Magnet Centre, Park Approach, Erdington, Birmingham B23 7SJ"
+        ],
+        "sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/birmingham-holy-trinity-st-luke/",
+          "https://www.holytrinityandstluke.org.uk/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://www.holytrinityandstluke.org.uk/",
+        "contact_sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/birmingham-holy-trinity-st-luke/"
+        ],
+        "contact_checked": "2026-12-16",
+        "phones": [
+          "0121 326 7221"
+        ]
+      },
+      {
+        "id": "gb-eng-thyateira-bishops-stortford-saint-sophia",
+        "parent": "ep-thyateira",
+        "kind": "parish",
+        "rank": "Community",
+        "name": "The Greek Orthodox Community of St. Sophia and her three daughters",
+        "local": "The Greek Orthodox Community of St. Sophia and her three daughters",
+        "seat": "Bishop's Stortford",
+        "country": "GB",
+        "address": [
+          "the Anglican Church of the Holy Trinity, South Street, Bishops Stortford, Hertfordshire CM23 3UL"
+        ],
+        "sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/bishops-stortford/"
+        ],
+        "checked": "2026-12-16",
+        "contact_sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/bishops-stortford/"
+        ],
+        "contact_checked": "2026-12-16",
+        "emails": [
+          "dimitri.papaefstratiou@dlapiper.com"
+        ]
+      },
+      {
+        "id": "gb-eng-thyateira-brighton-holy-trinity",
+        "parent": "ep-thyateira",
+        "kind": "parish",
+        "rank": "Community",
+        "name": "The Greek Orthodox Community of the Holy Trinity",
+        "local": "The Greek Orthodox Community of the Holy Trinity",
+        "seat": "Brighton",
+        "country": "GB",
+        "address": [
+          "Carlton Hill, Brighton, East Sussex BN2 0GW"
+        ],
+        "sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/brighton/",
+          "https://www.greekchurchbrighton.co.uk/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://www.greekchurchbrighton.co.uk/",
+        "contact_sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/brighton/"
+        ],
+        "contact_checked": "2026-12-16",
+        "emails": [
+          "gkourkounis@yahoo.gr"
+        ],
+        "phones": [
+          "01273 675 396"
+        ]
+      },
+      {
+        "id": "gb-eng-thyateira-bristol-saints-peter-and-paul",
+        "parent": "ep-thyateira",
+        "kind": "parish",
+        "rank": "Community",
+        "name": "The Greek Orthodox Community of St. Peter and St. Paul",
+        "local": "The Greek Orthodox Community of St. Peter and St. Paul",
+        "seat": "Bristol",
+        "country": "GB",
+        "address": [
+          "Lower Ashley Road, Bristol BS5 0YL"
+        ],
+        "sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/bristol-peter-paul/",
+          "https://www.greekcommunitybristol.org.uk/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://www.greekcommunitybristol.org.uk/",
+        "contact_sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/bristol-peter-paul/"
+        ],
+        "contact_checked": "2026-12-16",
+        "phones": [
+          "0117 951 0500"
+        ]
+      },
+      {
+        "id": "gb-eng-thyateira-bristol-nativity-theotokos",
+        "parent": "ep-thyateira",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "The Orthodox Church of the Nativity of the Mother of God",
+        "local": "The Orthodox Church of the Nativity of the Mother of God",
+        "seat": "Bristol",
+        "country": "GB",
+        "address": [
+          "University Road, Clifton, Bristol BS8 1SP"
+        ],
+        "sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/bristol-nativity/",
+          "https://www.bristol-orthodox-church.co.uk/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://www.bristol-orthodox-church.co.uk/",
+        "contact_sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/bristol-nativity/"
+        ],
+        "contact_checked": "2026-12-16",
+        "emails": [
+          "archimandrite.kyril@gmail.com"
+        ],
+        "phones": [
+          "0117 970 6302"
+        ]
+      },
+      {
+        "id": "gb-eng-thyateira-cambridge-saint-athanasios",
+        "parent": "ep-thyateira",
+        "kind": "parish",
+        "rank": "Community",
+        "name": "The Greek Orthodox Community of St. Athanasios",
+        "local": "The Greek Orthodox Community of St. Athanasios",
+        "seat": "Cambridge",
+        "country": "GB",
+        "address": [
+          "154 Cherry Hinton Road, Cambridge CB1 7AJ"
+        ],
+        "sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/cambridge/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "gb-eng-thyateira-canterbury-saint-theodore",
+        "parent": "ep-thyateira",
+        "kind": "parish",
+        "rank": "Community",
+        "name": "Community of St Theodore",
+        "local": "Community of St Theodore",
+        "seat": "Canterbury",
+        "country": "GB",
+        "address": [
+          "Memorial Chapel, The King's School",
+          "Canterbury CT1 2ES"
+        ],
+        "sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/canterbury/"
+        ],
+        "checked": "2026-12-16",
+        "contact_sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/canterbury/"
+        ],
+        "contact_checked": "2026-12-16",
+        "emails": [
+          "fostiropoulos@clara.net"
+        ]
+      },
+      {
+        "id": "gb-eng-thyateira-bentham-saint-john-chrysostom",
+        "parent": "ep-thyateira",
+        "kind": "parish",
+        "rank": "Community",
+        "name": "The Greek Orthodox Community of St. John Chrysostom",
+        "local": "The Greek Orthodox Community of St. John Chrysostom",
+        "seat": "Bentham",
+        "country": "GB",
+        "address": [
+          "Bentham Lane",
+          "Bentham, Gloucestershire GL3 4UD"
+        ],
+        "sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/cheltenham/",
+          "http://www.greekorthodoxcheltenham.org.uk/"
+        ],
+        "checked": "2026-12-16",
+        "site": "http://www.greekorthodoxcheltenham.org.uk/"
+      },
+      {
+        "id": "gb-eng-thyateira-chester-saint-barbara",
+        "parent": "ep-thyateira",
+        "kind": "parish",
+        "rank": "Community",
+        "name": "The Greek Orthodox Community of St. Barbara",
+        "local": "The Greek Orthodox Community of St. Barbara",
+        "seat": "Chester",
+        "country": "GB",
+        "address": [
+          "Overleigh Cemetery Chapel, Overleigh Road, Handbridge, Chester CH4 7HW"
+        ],
+        "sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/chester/",
+          "https://www.stbarbara.org.uk/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://www.stbarbara.org.uk/",
+        "contact_sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/chester/"
+        ],
+        "contact_checked": "2026-12-16",
+        "emails": [
+          "frjohn@stbarbara.org.uk"
+        ]
+      },
+      {
+        "id": "gb-eng-thyateira-chesterfield-saint-cuthbert",
+        "parent": "ep-thyateira",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Parish of St Cuthbert",
+        "local": "Parish of St Cuthbert",
+        "seat": "Chesterfield",
+        "country": "GB",
+        "address": [
+          "Eyre Chapel, Newbold, Chesterfield, S41 8RH"
+        ],
+        "sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/chesterfield-parish-of-st-cuthbert/",
+          "https://orthodoxsheffield.com/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://orthodoxsheffield.com/",
+        "contact_sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/chesterfield-parish-of-st-cuthbert/"
+        ],
+        "contact_checked": "2026-12-16",
+        "emails": [
+          "father.edwin@gmail.com"
+        ],
+        "phones": [
+          "01246 275141"
+        ]
+      },
+      {
+        "id": "gb-eng-thyateira-coventry-holy-transfiguration",
+        "parent": "ep-thyateira",
+        "kind": "parish",
+        "rank": "Community",
+        "name": "The Greek Orthodox Community of the Holy Transfiguration",
+        "local": "The Greek Orthodox Community of the Holy Transfiguration",
+        "seat": "Coventry",
+        "country": "GB",
+        "address": [
+          "Westwood Heath Road, Coventry CV4 8GP"
+        ],
+        "sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/coventry/",
+          "https://greekchurchcoventry.org/index.html"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://greekchurchcoventry.org/index.html",
+        "contact_sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/coventry/"
+        ],
+        "contact_checked": "2026-12-16",
+        "phones": [
+          "024 7646 4286"
+        ]
+      },
+      {
+        "id": "gb-eng-thyateira-exeter-holy-prophet-elias",
+        "parent": "ep-thyateira",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Parish of the Holy Prophet Elias",
+        "local": "Parish of the Holy Prophet Elias",
+        "seat": "Exeter",
+        "country": "GB",
+        "address": [
+          "St Anne's Chapel, Old Tiverton Road, Exeter EX4 6LA"
+        ],
+        "sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/devon/"
+        ],
+        "checked": "2026-12-16",
+        "contact_sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/devon/"
+        ],
+        "contact_checked": "2026-12-16",
+        "emails": [
+          "hpeliasdevon@gmail.com"
+        ]
+      },
+      {
+        "id": "gb-eng-thyateira-eastbourne-saints-panteleimon-and-theodore",
+        "parent": "ep-thyateira",
+        "kind": "parish",
+        "rank": "Community",
+        "name": "The Greek Orthodox Community of St. Panteleimon & St. Theodore",
+        "local": "The Greek Orthodox Community of St. Panteleimon & St. Theodore",
+        "seat": "Eastbourne",
+        "country": "GB",
+        "address": [
+          "30 Cavendish Place, Eastbourne, East Sussex BN21 3JA"
+        ],
+        "sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/eastbourne/",
+          "https://orthodoxeastbourne.org/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://orthodoxeastbourne.org/"
+      },
+      {
+        "id": "gb-eng-thyateira-ponsanooth-saints-michael-and-piran",
+        "parent": "ep-thyateira",
+        "kind": "parish",
+        "rank": "Community",
+        "name": "The Greek Orthodox Community of St. Michael the Archangel and St. Piran",
+        "local": "The Greek Orthodox Community of St. Michael the Archangel and St. Piran",
+        "seat": "Ponsanooth",
+        "country": "GB",
+        "address": [
+          "Laity Moor, Ponsanooth, nr. Falmouth, Cornwall TR3 7HR"
+        ],
+        "sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/falmouth/",
+          "https://www.orthodoxincornwall.org.uk/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://www.orthodoxincornwall.org.uk/",
+        "contact_sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/falmouth/"
+        ],
+        "contact_checked": "2026-12-16",
+        "emails": [
+          "frnikitas@hotmail.com"
+        ]
+      },
+      {
+        "id": "gb-eng-thyateira-folkestone-saints-mark-and-fotini",
+        "parent": "ep-thyateira",
+        "kind": "parish",
+        "rank": "Community",
+        "name": "The Greek Orthodox Community of St. Mark & St. Fotini",
+        "local": "The Greek Orthodox Community of St. Mark & St. Fotini",
+        "seat": "Folkestone",
+        "country": "GB",
+        "address": [
+          "St Augustine's Church",
+          "39-41 Dover Road",
+          "Folkestone, Kent CT20 1JZ"
+        ],
+        "sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/folkestone/"
+        ],
+        "checked": "2026-12-16",
+        "contact_sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/folkestone/"
+        ],
+        "contact_checked": "2026-12-16",
+        "emails": [
+          "marios.nicholaou1966@gmail.com"
+        ]
+      },
+      {
+        "id": "gb-eng-thyateira-great-yarmouth-saint-spyridon",
+        "parent": "ep-thyateira",
+        "kind": "parish",
+        "rank": "Community",
+        "name": "The Greek Orthodox Community of St. Spyridon",
+        "local": "The Greek Orthodox Community of St. Spyridon",
+        "seat": "Great Yarmouth",
+        "country": "GB",
+        "address": [
+          "St Peter's Road",
+          "Great Yarmouth, Norfolk NR30 3AB"
+        ],
+        "sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/great-yarmouth/",
+          "https://www.saintspyridonchurch.com/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://www.saintspyridonchurch.com/",
+        "contact_sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/great-yarmouth/",
+          "https://www.saintspyridonchurch.com/"
+        ],
+        "contact_checked": "2026-12-16",
+        "emails": [
+          "spyridonwonderworker@gmail.com"
+        ],
+        "phones": [
+          "01493 856 098"
+        ]
+      },
+      {
+        "id": "gb-eng-thyateira-guildford-holy-trinity",
+        "parent": "ep-thyateira",
+        "kind": "parish",
+        "rank": "Community",
+        "name": "Community of the Holy Trinity",
+        "local": "Community of the Holy Trinity",
+        "seat": "Guildford",
+        "country": "GB",
+        "address": [
+          "St. Mary's Church, Quarry Street, Guildford, Surrey, GU1 3TY"
+        ],
+        "sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/guilford-community-of-the-holy-trinity/",
+          "https://www.guildfordorthodox.co.uk/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://www.guildfordorthodox.co.uk/",
+        "contact_sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/guilford-community-of-the-holy-trinity/"
+        ],
+        "contact_checked": "2026-12-16",
+        "emails": [
+          "Father.Constantine@gmail.com"
+        ]
+      },
+      {
+        "id": "gb-eng-thyateira-st-leonards-saint-mary-magdalene",
+        "parent": "ep-thyateira",
+        "kind": "parish",
+        "rank": "Community",
+        "name": "The Greek Orthodox Community of St. Mary Magdalene",
+        "local": "The Greek Orthodox Community of St. Mary Magdalene",
+        "seat": "St Leonards-on-Sea",
+        "country": "GB",
+        "address": [
+          "Church Road, St. Leonards-on-Sea, East Sussex TN37 6EE"
+        ],
+        "sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/hastings/",
+          "http://www.hastings-orthodox-church.co.uk/"
+        ],
+        "checked": "2026-12-16",
+        "site": "http://www.hastings-orthodox-church.co.uk/",
+        "contact_sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/hastings/"
+        ],
+        "contact_checked": "2026-12-16",
+        "emails": [
+          "rev.ierotheos@gmail.com"
+        ]
+      },
+      {
+        "id": "gb-eng-thyateira-leominster-saints-stephen-and-thecla",
+        "parent": "ep-thyateira",
+        "kind": "parish",
+        "rank": "Community",
+        "name": "The Orthodox Community of Ss Stephen & Thecla",
+        "local": "The Orthodox Community of Ss Stephen & Thecla",
+        "seat": "Leominster",
+        "country": "GB",
+        "address": [
+          "Forbury Chapel",
+          "Church Street",
+          "Leominster HR6 8NQ"
+        ],
+        "sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/hereford/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "gb-eng-thyateira-brough-saint-nicholas",
+        "parent": "ep-thyateira",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "St Nicholas Orthodox Church",
+        "local": "St Nicholas Orthodox Church",
+        "seat": "Brough",
+        "country": "GB",
+        "address": [
+          "36 Welton Road",
+          "Brough HU15 1DS"
+        ],
+        "sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/hull/"
+        ],
+        "checked": "2026-12-16",
+        "contact_sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/hull/"
+        ],
+        "contact_checked": "2026-12-16",
+        "emails": [
+          "stnoc.hull@gmail.com"
+        ]
+      },
+      {
+        "id": "gb-eng-thyateira-ipswich-saints-cosmas-and-damian",
+        "parent": "ep-thyateira",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "The Orthodox Church of St. Cosmas & St. Damian",
+        "local": "The Orthodox Church of St. Cosmas & St. Damian",
+        "seat": "Ipswich",
+        "country": "GB",
+        "address": [
+          "Curriers Lane",
+          "Ipswich IP1 2AP"
+        ],
+        "sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/ipswich/",
+          "https://www.ipswichorthodoxchurch.org/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://www.ipswichorthodoxchurch.org/",
+        "contact_sources": [
+          "https://www.thyateira.org.uk/archdiocese/communities/england/ipswich/"
+        ],
+        "contact_checked": "2026-12-16",
+        "emails": [
+          "frjohngarnett@gmail.com"
+        ]
+      }
+    ],
+    "an-british-isles": [
+      {
+        "id": "gb-antioch-lincoln-all-saints",
+        "parent": "an-british-isles",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "All Saints of Lincolnshire Orthodox Church",
+        "local": "All Saints of Lincolnshire Orthodox Church",
+        "country": "GB",
+        "seat": "Lincoln",
+        "address": [
+          "Saint Matthias Church Centre",
+          "Burton Road",
+          "Lincoln",
+          "LN1 3TX"
+        ],
+        "sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://www.allsaintslincs.org/about",
+          "https://www.allsaintslincs.org/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://www.allsaintslincs.org/",
+        "emails": [
+          "fr.philip@antiochbii.org"
+        ],
+        "phones": [
+          "07969 332740"
+        ],
+        "contact_sources": [
+          "https://www.antiochian-orthodox.com/clergy-directory"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-antioch-basildon-all-saints",
+        "parent": "an-british-isles",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "All Saints Orthodox Church",
+        "local": "All Saints Orthodox Church",
+        "country": "GB",
+        "seat": "Basildon",
+        "address": [
+          "North Benfleet Hall Road",
+          "North Benfleet, Essex",
+          "SS12 9JR"
+        ],
+        "sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://www.orthodoxbasildon.org.uk/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://www.orthodoxbasildon.org.uk/",
+        "emails": [
+          "orthodox.basildon@hotmail.co.uk"
+        ],
+        "phones": [
+          "07305 660214"
+        ],
+        "contact_sources": [
+          "https://www.antiochian-orthodox.com/clergy-directory"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-antioch-london-saint-george-cathedral",
+        "parent": "an-british-isles",
+        "kind": "parish",
+        "rank": "Cathedral Parish",
+        "name": "St George's Antiochian Orthodox Cathedral",
+        "local": "St George's Antiochian Orthodox Cathedral",
+        "country": "GB",
+        "seat": "London",
+        "address": [
+          "Maria Assumpta Chapel",
+          "21 Kensington Square",
+          "London",
+          "W8 5HH"
+        ],
+        "sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://stgeorgeantioch.org/services/",
+          "https://stgeorgeantioch.org/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://stgeorgeantioch.org/",
+        "emails": [
+          "secretary@stgeorgeantioch.org",
+          "fathermichaeltouma@gmail.com"
+        ],
+        "phones": [
+          "07955 716299"
+        ],
+        "contact_sources": [
+          "https://www.antiochian-orthodox.com/clergy-directory",
+          "https://stgeorgeantioch.org/contact-find-us/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-antioch-morecambe-holy-cross",
+        "parent": "an-british-isles",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Orthodox Parish of the Holy and Life-Giving Cross",
+        "local": "Orthodox Parish of the Holy and Life-Giving Cross",
+        "country": "GB",
+        "seat": "Morecambe",
+        "address": [
+          "St Martin of Tours Church",
+          "Braddon Close",
+          "Westgate, Morecambe",
+          "LA4 4UZ"
+        ],
+        "sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://www.orthodox-lancaster.org.uk/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://www.orthodox-lancaster.org.uk/",
+        "emails": [
+          "frjahemmings@gmail.com"
+        ],
+        "phones": [
+          "01524 840759",
+          "+44 7951 722877"
+        ],
+        "contact_sources": [
+          "https://www.antiochian-orthodox.com/clergy-directory",
+          "https://www.orthodox-lancaster.org.uk/contact-us.html"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-antioch-louth-saint-aethelheard",
+        "parent": "an-british-isles",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "St Aethelheard's Orthodox Church",
+        "local": "St Aethelheard's Orthodox Church",
+        "country": "GB",
+        "seat": "Louth",
+        "address": [
+          "East Chapel, Louth Cemetery",
+          "London Road",
+          "Louth, Lincolnshire",
+          "LN11 9QP"
+        ],
+        "sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://www.louthorthodox.uk/contact-us/",
+          "https://www.louthorthodox.uk/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://www.louthorthodox.uk/",
+        "emails": [
+          "theclaread@icloud.com"
+        ],
+        "phones": [
+          "01507 610589"
+        ],
+        "contact_sources": [
+          "https://www.louthorthodox.uk/contact-us/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-antioch-grimsby-saint-theodore",
+        "parent": "an-british-isles",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Saint Theodore of Crowland Orthodox Christian Mission",
+        "local": "Saint Theodore of Crowland Orthodox Christian Mission",
+        "country": "GB",
+        "seat": "Grimsby",
+        "address": [
+          "St Mary on Sea Church",
+          "Heneage Road",
+          "Grimsby",
+          "DN32 9DZ"
+        ],
+        "sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://www.grimsbyorthodox.org/contact/",
+          "https://www.grimsbyorthodox.org/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://www.grimsbyorthodox.org/",
+        "emails": [
+          "father.alban11@protonmail.com"
+        ],
+        "phones": [
+          "07729 659181"
+        ],
+        "contact_sources": [
+          "https://www.grimsbyorthodox.org/contact/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-antioch-manchester-saint-aidan",
+        "parent": "an-british-isles",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Orthodox Church of St Aidan of Lindisfarne",
+        "local": "Orthodox Church of St Aidan of Lindisfarne",
+        "country": "GB",
+        "seat": "Manchester",
+        "address": [
+          "Henderson Street",
+          "Levenshulme, Manchester",
+          "M19 2JX"
+        ],
+        "sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://www.aidanorthodox.com/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://www.aidanorthodox.com/",
+        "emails": [
+          "info@aidanorthodox.com"
+        ],
+        "phones": [
+          "07780 970884"
+        ],
+        "contact_sources": [
+          "https://www.aidanorthodox.com/",
+          "https://www.antiochian-orthodox.com/clergy-directory"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-antioch-scunthorpe-saint-hybald",
+        "parent": "an-british-isles",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "St Hybald's Antiochian Orthodox Parish",
+        "local": "St Hybald's Antiochian Orthodox Parish",
+        "country": "GB",
+        "seat": "Scunthorpe",
+        "address": [
+          "St Barnabas Church",
+          "Station Road",
+          "Gunness, Scunthorpe",
+          "DN15 8WA"
+        ],
+        "sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://www.antiochian-orthodox.com/post/st-hybald-scunthorpe-is-now-a-parish",
+          "https://orthodoxchurchinscunthorpe.co.uk/"
+        ],
+        "checked": "2026-12-16",
+        "emails": [
+          "sthybaldorthodoxchurch@gmail.com"
+        ],
+        "phones": [
+          "07525 019441"
+        ],
+        "contact_sources": [
+          "https://www.antiochian-orthodox.com/clergy-directory"
+        ],
+        "contact_checked": "2026-12-16",
+        "site": "https://orthodoxchurchinscunthorpe.co.uk/"
+      },
+      {
+        "id": "gb-antioch-london-saint-botolph",
+        "parent": "an-british-isles",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "St Botolph's Orthodox Church",
+        "local": "St Botolph's Orthodox Church",
+        "country": "GB",
+        "seat": "London",
+        "address": [
+          "All Saints' Nursery and Primary School",
+          "116 Oakleigh Road North",
+          "London",
+          "N20 9EZ"
+        ],
+        "sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://www.orthodox-london.org/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://www.orthodox-london.org/",
+        "emails": [
+          "boniface.carroll@gmail.com"
+        ],
+        "phones": [
+          "07972 755680"
+        ],
+        "contact_sources": [
+          "https://www.antiochian-orthodox.com/clergy-directory"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-antioch-doncaster-saint-columba-saint-kentigern",
+        "parent": "an-british-isles",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "St Columba and St Kentigern Orthodox Church",
+        "local": "St Columba and St Kentigern Orthodox Church",
+        "country": "GB",
+        "seat": "Doncaster",
+        "address": [
+          "126 Staveley Street",
+          "New Edlington, Doncaster",
+          "DN12 1BW"
+        ],
+        "sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://orthodoxdoncaster.org/contact",
+          "https://orthodoxdoncaster.org/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://orthodoxdoncaster.org/",
+        "phones": [
+          "01302 368916",
+          "07900 563749"
+        ],
+        "contact_sources": [
+          "https://orthodoxdoncaster.org/contact"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-antioch-york-saint-constantine",
+        "parent": "an-british-isles",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Orthodox Christian Community of St Constantine the Great",
+        "local": "Orthodox Christian Community of St Constantine the Great",
+        "country": "GB",
+        "seat": "York",
+        "address": [
+          "Chapel of York St John University",
+          "Lord Mayor's Walk",
+          "York",
+          "YO31 7EX"
+        ],
+        "sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://yorkorthodox.org/wp/services/",
+          "https://yorkorthodox.org/wp/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://yorkorthodox.org/wp/",
+        "emails": [
+          "michael@yorkorthodox.org"
+        ],
+        "phones": [
+          "07933 247206"
+        ],
+        "contact_sources": [
+          "https://www.antiochian-orthodox.com/clergy-directory"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-antioch-poole-saint-dunstan",
+        "parent": "an-british-isles",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Saint Dunstan of Canterbury Orthodox Church",
+        "local": "Saint Dunstan of Canterbury Orthodox Church",
+        "country": "GB",
+        "seat": "Poole",
+        "address": [
+          "Florence Road",
+          "Poole",
+          "BH14 9JG"
+        ],
+        "sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://www.saint-dunstan.org/contact-us/",
+          "https://www.saint-dunstan.org/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://www.saint-dunstan.org/",
+        "emails": [
+          "office@saint-dunstan.org"
+        ],
+        "phones": [
+          "01202 602628"
+        ],
+        "contact_sources": [
+          "https://www.saint-dunstan.org/contact-us/",
+          "https://www.antiochian-orthodox.com/clergy-directory"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-antioch-hove-holy-trinity",
+        "parent": "an-british-isles",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Holy Trinity Antiochian Orthodox Mission",
+        "local": "Holy Trinity Antiochian Orthodox Mission",
+        "country": "GB",
+        "seat": "Hove",
+        "address": [
+          "St Peter's Catholic Church",
+          "Portland Road",
+          "Hove, East Sussex",
+          "BN3 5GD"
+        ],
+        "sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://www.antiochian-orthodox.com/parish-profiles",
+          "https://bh.abdiocese.org.uk/locations/st-peter"
+        ],
+        "checked": "2026-12-16",
+        "emails": [
+          "fathermichaeltouma@gmail.com"
+        ],
+        "phones": [
+          "07955 716299"
+        ],
+        "contact_sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://www.antiochian-orthodox.com/clergy-directory"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-antioch-athelhampton-saint-edward",
+        "parent": "gb-antioch-poole-saint-dunstan",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St Edward, King and Martyr Orthodox Mission",
+        "local": "St Edward, King and Martyr Orthodox Mission",
+        "country": "GB",
+        "seat": "Athelhampton",
+        "address": [
+          "Athelhampton Road",
+          "Athelhampton, Dorchester",
+          "DT2 7LG"
+        ],
+        "sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://www.antiochian-orthodox.com/parish-profiles"
+        ],
+        "checked": "2026-12-16",
+        "emails": [
+          "frfiliplommaert@gmx.com"
+        ],
+        "phones": [
+          "07988 762200"
+        ],
+        "contact_sources": [
+          "https://www.antiochian-orthodox.com/clergy-directory"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-antioch-stalham-saint-fursey",
+        "parent": "an-british-isles",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Saint Fursey's Orthodox Christian Community",
+        "local": "Saint Fursey's Orthodox Christian Community",
+        "country": "GB",
+        "seat": "Stalham",
+        "address": [
+          "Yarmouth Road",
+          "Stalham, Norfolk",
+          "NR12 9PG"
+        ],
+        "sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://saintfurseynorfolk.uk/contact-find-us/",
+          "https://saintfurseynorfolk.uk/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://saintfurseynorfolk.uk/",
+        "emails": [
+          "stfurseys.sw@gmail.com"
+        ],
+        "phones": [
+          "01692 581849"
+        ],
+        "contact_sources": [
+          "https://saintfurseynorfolk.uk/contact-find-us/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-antioch-sutton-saint-fursey-chapel",
+        "parent": "gb-antioch-stalham-saint-fursey",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "St Fursey's Chapel",
+        "local": "St Fursey's Chapel",
+        "country": "GB",
+        "seat": "Sutton",
+        "address": [
+          "St Fursey's House",
+          "111 Neville Road",
+          "Sutton, Norfolk",
+          "NR12 9RR"
+        ],
+        "sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://saintfurseynorfolk.uk/service-info/",
+          "https://saintfurseynorfolk.uk/contact-find-us/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "gb-antioch-colchester-saint-martin-saint-helen",
+        "parent": "an-british-isles",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Orthodox Parish of St Martin and St Helen",
+        "local": "Orthodox Parish of St Martin and St Helen",
+        "country": "GB",
+        "seat": "Colchester",
+        "address": [
+          "St Martin's Church",
+          "West Stockwell Street",
+          "Colchester, Essex",
+          "CO1 1HN"
+        ],
+        "sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://stmartinscolchester.org.uk/contact",
+          "https://stmartinscolchester.org.uk/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://stmartinscolchester.org.uk/",
+        "emails": [
+          "enquiries@stmartinscolchester.org.uk",
+          "markshillaker@gmail.com"
+        ],
+        "phones": [
+          "07917 161295"
+        ],
+        "contact_sources": [
+          "https://stmartinscolchester.org.uk/contact"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-antioch-colchester-saint-helen-chapel",
+        "parent": "gb-antioch-colchester-saint-martin-saint-helen",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "St Helen's Chapel",
+        "local": "St Helen's Chapel",
+        "country": "GB",
+        "seat": "Colchester",
+        "address": [
+          "Maidenburgh Street",
+          "Colchester, Essex",
+          "CO1 1UB"
+        ],
+        "sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://stmartinscolchester.org.uk/",
+          "https://stmartinscolchester.org.uk/contact"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "gb-antioch-stoke-on-trent-holy-resurrection",
+        "parent": "an-british-isles",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Church of the Holy Resurrection, Orthodox Parish of St Michael",
+        "local": "Church of the Holy Resurrection, Orthodox Parish of St Michael",
+        "country": "GB",
+        "seat": "Stoke-on-Trent",
+        "address": [
+          "Red Bank",
+          "Chaplin Road",
+          "Dresden, Stoke-on-Trent",
+          "ST3 4PD"
+        ],
+        "sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://stokeorthodox.org/contact/",
+          "https://stokeorthodox.org/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://stokeorthodox.org/",
+        "emails": [
+          "fathersamuel@stokeorthodox.org"
+        ],
+        "phones": [
+          "01782 351044"
+        ],
+        "contact_sources": [
+          "https://stokeorthodox.org/contact/",
+          "https://www.antiochian-orthodox.com/clergy-directory"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-antioch-audley-saint-michael",
+        "parent": "gb-antioch-stoke-on-trent-holy-resurrection",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Saint Michael Orthodox Church",
+        "local": "Saint Michael Orthodox Church",
+        "country": "GB",
+        "seat": "Audley",
+        "address": [
+          "26 Wereton Road",
+          "Audley, Staffordshire",
+          "ST7 8EN"
+        ],
+        "sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://stokeorthodox.org/contact/",
+          "https://ratings.food.gov.uk/business/1722946"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "gb-antioch-eastleigh-twelve-apostles",
+        "parent": "an-british-isles",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Orthodox Church of the Twelve Apostles",
+        "local": "Orthodox Church of the Twelve Apostles",
+        "country": "GB",
+        "seat": "Eastleigh",
+        "address": [
+          "St Francis Hall",
+          "Nightingale Avenue",
+          "Eastleigh",
+          "SO50 9JA"
+        ],
+        "sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://orthodoxeastleigh.uk/contact-us/",
+          "https://orthodoxeastleigh.uk/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://orthodoxeastleigh.uk/",
+        "emails": [
+          "priest@orthodoxeastleigh.uk"
+        ],
+        "phones": [
+          "07456 777264"
+        ],
+        "contact_sources": [
+          "https://orthodoxeastleigh.uk/contact-us/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-antioch-heywood-saint-chad",
+        "parent": "gb-antioch-manchester-saint-aidan",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St Chad of Mercia Orthodox Mission",
+        "local": "St Chad of Mercia Orthodox Mission",
+        "country": "GB",
+        "seat": "Heywood",
+        "address": [
+          "St George's Anglican Church",
+          "Gore Close",
+          "Heap Bridge",
+          "BL9 7JU"
+        ],
+        "sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://www.aidanorthodox.com/st-chad"
+        ],
+        "checked": "2026-12-16",
+        "emails": [
+          "prieststavros@stet1909.onmicrosoft.com"
+        ],
+        "phones": [
+          "07365 415519"
+        ],
+        "contact_sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://www.antiochian-orthodox.com/clergy-directory"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-antioch-dumfries-our-lady-saint-ninian",
+        "parent": "an-british-isles",
+        "kind": "parish",
+        "rank": "Cathedral Parish",
+        "name": "Cathedral Church of Our Lady and Saint Ninian",
+        "local": "Cathedral Church of Our Lady and Saint Ninian",
+        "country": "GB",
+        "seat": "Dumfries",
+        "address": [
+          "Former Greyfriars Church",
+          "Church Crescent",
+          "Dumfries",
+          "DG1 1DF"
+        ],
+        "sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://www.metbritain.org/about-us",
+          "https://www.dumfriesandgalloway.gov.uk/council-elections/grants-funding/common-good-funds"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://www.metbritain.org/cathedral",
+        "emails": [
+          "wrmonastics@gmail.com"
+        ],
+        "phones": [
+          "01556 509 072"
+        ],
+        "contact_sources": [
+          "https://www.metbritain.org/cathedral"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-antioch-halifax-saint-hilda",
+        "parent": "an-british-isles",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "St Hilda of Whitby Orthodox Church",
+        "local": "St Hilda of Whitby Orthodox Church",
+        "country": "GB",
+        "seat": "Halifax",
+        "address": [
+          "St Malachy's Catholic Church",
+          "Nursery Lane",
+          "Halifax",
+          "HX3 5NS"
+        ],
+        "sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://hildaorthodox.com/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://hildaorthodox.com/",
+        "emails": [
+          "caedmon@hildaorthodox.com"
+        ],
+        "phones": [
+          "07870 820232"
+        ],
+        "contact_sources": [
+          "https://hildaorthodox.com/contact-us-1"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-antioch-warrington-saint-oswald",
+        "parent": "gb-antioch-manchester-saint-aidan",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "St Oswald, King and Martyr Orthodox Mission",
+        "local": "St Oswald, King and Martyr Orthodox Mission",
+        "country": "GB",
+        "seat": "Warrington",
+        "address": [
+          "St Elphin's Church",
+          "129 Church Street",
+          "Warrington",
+          "WA1 2TL"
+        ],
+        "sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://www.antiochian-orthodox.com/parish-profiles",
+          "https://www.aidanorthodox.com/post/first-divine-liturgy-for-st-oswald-s-warrington-in-st-elphin-s-church"
+        ],
+        "checked": "2026-12-16",
+        "emails": [
+          "priestgregory@stet1909.onmicrosoft.com"
+        ],
+        "phones": [
+          "07780 970884"
+        ],
+        "contact_sources": [
+          "https://www.antiochian-orthodox.com/clergy-directory"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-antioch-buittle-botel-abbey",
+        "parent": "an-british-isles",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Botel Abbey and the Orthodox Shrine of Our Lady of Walsingham",
+        "local": "Botel Abbey and the Orthodox Shrine of Our Lady of Walsingham",
+        "country": "GB",
+        "seat": "Buittle",
+        "address": [
+          "Buittle Castle",
+          "Castle Douglas",
+          "DG7 1PA"
+        ],
+        "sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://www.metbritain.org/about-us",
+          "https://www.metbritain.org/nationalshrineolw"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://www.metbritain.org/nationalshrineolw",
+        "emails": [
+          "wrmonastics@gmail.com"
+        ],
+        "phones": [
+          "01556 509 072"
+        ],
+        "contact_sources": [
+          "https://www.metbritain.org/nationalshrineolw"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-antioch-edinburgh-orthodox-mission",
+        "parent": "an-british-isles",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Antiochian Orthodox Mission in Edinburgh",
+        "local": "Antiochian Orthodox Mission in Edinburgh",
+        "country": "GB",
+        "seat": "Edinburgh",
+        "address": [
+          "Robin Chapel",
+          "Niddrie Mains Road",
+          "Edinburgh",
+          "EH16 4EA"
+        ],
+        "sources": [
+          "https://www.antiochian-orthodox.com/parish-directory",
+          "https://www.metbritain.org/locations",
+          "https://robinchapel.org.uk/contact-us/"
+        ],
+        "checked": "2026-12-16",
+        "emails": [
+          "wrmonastics@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.metbritain.org/locations"
+        ],
+        "contact_checked": "2026-12-16"
+      }
+    ]
+  }
+}

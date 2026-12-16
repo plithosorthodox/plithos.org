@@ -67,6 +67,7 @@ import directory_fthiotis_country
 import directory_france
 import directory_germany
 import directory_georgia_country
+import directory_great_britain
 import directory_goumenissa_country
 import directory_greece_country
 import directory_glyfada_country
@@ -309,6 +310,7 @@ SOURCE_MODULES = (
     directory_france,
     directory_germany,
     directory_georgia_country,
+    directory_great_britain,
     directory_goumenissa_country,
     directory_greece_country,
     directory_glyfada_country,
@@ -654,9 +656,9 @@ def build():
         else:
             payload["countries"] = scope
     row_count = sum(len(p["rows"]) for p in payloads.values())
-    if len(payloads) != 475 or row_count != 38514:
+    if len(payloads) != 475 or row_count != 38596:
         raise ValueError(
-            "combined country branches must publish 475 parents and 38514 "
+            "combined country branches must publish 475 parents and 38596 "
             "rows, got %d parents and %d rows" %
             (len(payloads), row_count))
     return dict(sorted(payloads.items()))
