@@ -1,0 +1,76 @@
+{
+  "li-ep-greek-community": {
+    "sources": [
+      "https://orthodoxie.li/liechtenstein-orthodox-Orthodoxe-Kirche/griechische-gemeinde",
+      "https://orthodoxie.li/",
+      "https://ec-patr.org/entities/iera-mitropoli-elvetias/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodoxie.li/liechtenstein-orthodox-Orthodoxe-Kirche/griechische-gemeinde",
+      "https://orthodoxie.li/"
+    ],
+    "phones": [
+      "+41 76 318 01 45"
+    ]
+  },
+  "li-ro-refugee-pastoral-ministry": {
+    "sources": [
+      "https://orthodoxie.li/liechtenstein-orthodox-Orthodoxe-Kirche/fluechtlingsseelsorge",
+      "https://orthodoxie.li/",
+      "https://www.eschen.li/wp-content/uploads/2026/09/360-grad-2026-2.pdf#page=71"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodoxie.li/liechtenstein-orthodox-Orthodoxe-Kirche/fluechtlingsseelsorge",
+      "https://orthodoxie.li/"
+    ],
+    "phones": [
+      "+41 78 733 25 98",
+      "+41 78 229 28 39"
+    ],
+    "seat": "Vaduz",
+    "locality": "Vaduz",
+    "address_source": "https://orthodoxie.li/liechtenstein-orthodox-Orthodoxe-Kirche/fluechtlingsseelsorge"
+  },
+  "li-rocor-liechtenstein-mission": {
+    "sources": [
+      "https://orthodox-europe.org/content/first-liturgy-in-lichtenstein/",
+      "https://www.eschen.li/wp-content/uploads/2026/09/360-grad-2026-2.pdf#page=71",
+      "https://sites.google.com/view/orthodoxe-mission-ch"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox-europe.org/content/first-liturgy-in-lichtenstein/",
+      "https://sites.google.com/view/orthodoxe-mission-ch"
+    ],
+    "phones": [
+      "+41 78 471 17 09"
+    ],
+    "emails": [
+      "orthodoxemission@gmail.com"
+    ],
+    "seat": "Vaduz",
+    "locality": "Vaduz",
+    "address_source": "https://www.eschen.li/wp-content/uploads/2026/09/360-grad-2026-2.pdf#page=71"
+  },
+  "li-sr-serbian-community": {
+    "sources": [
+      "https://orthodoxie.li/liechtenstein-orthodox-Orthodoxe-Kirche/serbische-gemeinde",
+      "https://orthodoxie.li/",
+      "https://spc.rs/sr/news/13965.slava-parohije-svetog-vladike-nikolaja-u-melsu.html"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodoxie.li/liechtenstein-orthodox-Orthodoxe-Kirche/serbische-gemeinde",
+      "https://orthodoxie.li/"
+    ],
+    "phones": [
+      "+41 76 580 01 28"
+    ]
+  }
+}

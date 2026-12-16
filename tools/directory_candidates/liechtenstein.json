@@ -144,5 +144,39 @@
       "source": "https://www.sinaimonastery.com/"
     }
   ],
-  "candidates": []
+  "candidates": [],
+  "current_parish_review": {
+    "li-crossborder-contact": {
+      "v": 1,
+      "country": "LI",
+      "checked": "2026-12-16",
+      "coverage": "All four already published Liechtenstein Orthodox bodies, with cross-border Swiss worship place in Grabs verified separately.",
+      "ready_updates": [
+        "li-ep-greek-community",
+        "li-sr-serbian-community",
+        "li-ro-refugee-pastoral-ministry",
+        "li-rocor-liechtenstein-mission"
+      ],
+      "ready_additions": [
+        "ch-ro-grabs-gallus-worship-site"
+      ],
+      "notes": [
+        "The Greek and Serbian communities list clergy with current public role phones on the official Orthodox association page. Their existing record lists multiple sites as shared local services rather than attributing each dated service to one jurisdiction.",
+        "The same Vaduz Johanneskirche hosts both Romanian Patriarchate services and a separate ROCOR mission. Local Orthodox Catholic and Lutheran venue references show the modern number 22 even where a map menu says 20.",
+        "Grabs is a second venue of the same refugee pastoral ministry across the Swiss border, explicitly named on the local association's ministry page. The local Catholic host publishes the visitor address. No date was published for Grabs and no Romanian eparchy named for the parent group.",
+        "The new official Moscow Western European Exarchate map returned no pinned place for ISO 3166 alpha-3 LIE. This agrees with the prior review. The same map does list its distinct Monaco parish."
+      ],
+      "held": [
+        {
+          "locality": "Schaan and Vaduz",
+          "finding": "Orthodox association documentation confirms shared regular services at Laurentiuskirche, St. Peter and Johanneskirche but does not give separate Greek and Serbian calendars. Keep the full wording on existing communities without making duplicate venue children.",
+          "sources": [
+            "https://orthodoxie.li/",
+            "https://orthodoxie.li/liechtenstein-orthodox-Orthodoxe-Kirche/oertliche-traditionen-fuer-liechtenstein",
+            "https://www.schaan.li/leben-soziales/religion"
+          ]
+        }
+      ]
+    }
+  }
 }

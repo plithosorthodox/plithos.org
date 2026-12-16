@@ -1,4 +1,132 @@
 {
+  "ba-sr-zah-monastery-manastir-dobricevo": {
+    "name": "Dobrićevo Monastery",
+    "seat": "Orah",
+    "address": [
+      "Orah, Bileća",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/manastir-dobricevo/",
+      "https://turistickaorganizacijabileca.com/lat/znamenitosti/manastir-dobricevo",
+      "https://komorars.ba/wp-content/uploads/2026/03/Odluka.pdf#page=8"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zah-monastery-manastir-duzi": {
+    "name": "Duži Monastery",
+    "seat": "Duži",
+    "address": [
+      "Duži, Trebinje",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/manastir-duzi/",
+      "https://eparhija-zahumskohercegovacka.org/arhijerejska-liturgija-u-manastiru-duzi-i-osvecenje-zvona-hrama-svetog-danila-humskog/",
+      "https://trebinje.rs.ba/mjesne-zajednice/?script=lat"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zah-monastery-manastir-hercegovacka-gracanica": {
+    "name": "Hercegovačka Gračanica Monastery",
+    "seat": "Trebinje",
+    "address": [
+      "Crkvina bb",
+      "89101 Trebinje, Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/manastir-hercegovacka-gracanica/",
+      "https://gotrebinje.com/en/destinations/hercegovacka-gracanica/",
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 833 579",
+      "+387 66 493 461"
+    ],
+    "emails": [
+      "dtupanjanin@yahoo.com",
+      "duskosarovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-monastery-manastir-petropavlov": {
+    "name": "Saints Peter and Paul Monastery",
+    "seat": "Petrovo Polje",
+    "address": [
+      "Petrovo Polje, Trebinje",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/manastir-petropavlov/",
+      "https://gotrebinje.com/wp-content/uploads/2018/03/brojevi.pdf#page=17"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zah-monastery-manastir-tvrdos": {
+    "name": "Tvrdoš Monastery",
+    "seat": "Tvrdoš",
+    "address": [
+      "Tvrdoš, Trebinje",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/manastir-tvrdos/",
+      "https://gotrebinje.com/sr/destinations/tvrdos/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zah-monastery-manastir-zavala": {
+    "name": "Zavala Monastery",
+    "seat": "Zavala",
+    "address": [
+      "Zavala, Ravno",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/vavedenje-presvete-bogorodice-dobricevo-i-zavala/",
+      "https://eparhija-zahumskohercegovacka.org/cudesni-manastir-zavala-svedok-vecne-ljubavi-bozje/",
+      "https://gotrebinje.com/wp-content/uploads/2018/03/brojevi.pdf#page=17"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zah-monastery-manastir-zitomislic": {
+    "name": "Žitomislić Monastery",
+    "seat": "Žitomislići",
+    "address": [
+      "Žitomislići",
+      "88268 Mostar, Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/manastir-zitomislic/",
+      "https://agroturizam.ba/index.php/en/attractions-attractions-route/item/565-monastery-zitomislici",
+      "https://www.fsk.si/wp-content/uploads/2025/12/FSK_brosuraZiva2025_splet.pdf#page=39"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 36 654 310"
+    ],
+    "contact_sources": [
+      "https://agroturizam.ba/index.php/en/attractions-attractions-route/item/565-monastery-zitomislici"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-monastery-manastir-zubci": {
+    "name": "Saint George Monastery in Zubci",
+    "seat": "Zubci",
+    "address": [
+      "Bravenik, Zubci",
+      "Trebinje, Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/manastir-zubci/",
+      "https://radiotrebinje.com/kategorija/obavjestenja/3"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zah-parish-1-bilecka-parohija": {
     "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
     "seat": "Bileća",

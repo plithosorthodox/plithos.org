@@ -866,6 +866,20 @@
         "Use the current Nürnberg parish office contact. The November 2026 diocesan notice documents the change of serving clergy.",
         "Bonn’s 2026 bishop’s visit confirms current parish life. The diocesan roster and the parish contact page give the same Wachtberg church address."
       ]
+    },
+    "de-bulgarian-parishes": {
+      "checked": "2026-12-16",
+      "roster": "https://bg-patriarshia.bg/west-eu-diocese-temples",
+      "reviewed": 14,
+      "notes": [
+        "The Nürnberg parish announces its own priest and its named church dedication. The Regensburg roster retains its existing public clergy contact.",
+        "Hamburg identifies its current Osterkirche and parish phone on its own site.",
+        "Frankfurt identifies Oeserstraße as the church location and gives separate public role contacts.",
+        "The Köln parish gives its current Marktkapelle entrance. The Bonn and Cologne Nativity community is a separate diocesan listing.",
+        "The Leipzig parish and the Protestant host directory identify Kirche Holzhausen on Hauptstraße as the current public service venue.",
+        "The municipality confirms the Mainz association mailbox. The current regular worship venue remains under verification.",
+        "The present regular worship venue in Düsseldorf remains under verification."
+      ]
     }
   }
 }

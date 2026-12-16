@@ -215,5 +215,61 @@
       "source": "https://sinaimonastery.com/st-catherine/index.php/en/description/shrines-dependencies",
       "result": "The official dependencies directory contains no Belgium parish, monastery, metochion, or dependency."
     }
-  ]
+  ],
+  "current_parish_review": {
+    "be-moscow-contacts": {
+      "v": 1,
+      "country": "BE",
+      "checked": "2026-12-16",
+      "coverage": "All 18 Belgium bodies in the Moscow Patriarchate map matched exactly with the official Brussels-Belgium diocesan roster and the 18 existing Plithos records. Diocese office reviewed as well.",
+      "ready_updates": [
+        "ru-brussels-and-belgium",
+        "be-mp-brussels-nicholas-cathedral",
+        "be-mp-antwerp-nativity-christ",
+        "be-mp-brussels-holy-trinity",
+        "be-mp-brussels-protection",
+        "be-mp-brussels-saint-anne",
+        "be-mp-leuven-matthew",
+        "be-mp-leglise-holy-cross",
+        "be-mp-liege-life-giving-spring",
+        "be-mp-louvain-la-neuve-university-chapel",
+        "be-mp-mechelen-theophany",
+        "be-mp-mons-archangel-michael",
+        "be-mp-namur-seraphim-sarov",
+        "be-mp-ostend-john-theologian",
+        "be-mp-pervijze-joy-all-sorrow",
+        "be-mp-trazegnies-iveron",
+        "be-mp-charleroi-holy-trinity",
+        "be-mp-tournai-annunciation",
+        "be-mp-kortrijk-nativity-theotokos"
+      ],
+      "ready_additions": [],
+      "notes": [
+        "The new exarchate says 77 Rue Ferrer for Seraing; the current local diocesan parish profile and town mapping both show number 73. An official October 2026 diocesan report says the new church is still a project. Retain 73 pending local confirmation of relocation.",
+        "The updated local diocesan Leuven profile gives aliaksandr.yavarouski@telenet.be instead of the older alias on the exarchate map. Its official parish website still works over plain HTTP, but the HTTPS certificate for that hostname does not match.",
+        "Map generated entries for Brussels Trinity, Charleroi, Sainte-Anne and the university chapel contain stale own websites. The official diocesan pages are cited and the failed websites are omitted. The current Pervijze monastery page is on the Orthodox brotherhood domain and is specific to the monastery.",
+        "The Antwerp Nativity parish identifies a separate consecrated baptistery altar dedicated to Saint John of Shanghai inside the Loosplaats 2 church. It shares the address and the priest and is not a separately scheduled directory site."
+      ],
+      "held": [
+        {
+          "locality": "Seraing",
+          "finding": "The projected Russian memorial church at Rue Ferrer 73-75 is not open; no distinct directory row.",
+          "sources": [
+            "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=08_liege&lang=fr",
+            "https://raadvanstate.be/arresten/265327#page=3",
+            "https://www.archiepiskopia.be/index.php?category=news%2F2026&content=article&id=2026-10-03-1&lang=fr"
+          ]
+        },
+        {
+          "locality": "Antwerpen",
+          "finding": "No detached location identified for this separately dedicated baptistery at the existing Nativity parish complex.",
+          "sources": [
+            "https://www.ruskerk.be/",
+            "https://www.ruskerk.be/home/landing_page-1.html",
+            "https://www.ruskerk.be/de-kerk/de-kerk.html"
+          ]
+        }
+      ]
+    }
+  }
 }

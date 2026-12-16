@@ -143,10 +143,39 @@ LOCAL_PAYLOAD_PARENTS = (
 )
 EXPECTED = {
     "ep-switzerland": 1,
-    "romania": 1,
+    "romania": 2,
     "ru-great-britain-and-western-europe-rocor": 1,
     "sr-switzerland": 1,
 }
+
+
+ROWS['romania'].extend([
+    {
+        'id': 'ch-ro-grabs-gallus-worship-site',
+        'parent': 'li-ro-refugee-pastoral-ministry',
+        'kind': 'parish',
+        'rank': 'Worship Site',
+        'name': 'Romanian Patriarchate Pastoral Ministry Worship Site in Grabs',
+        'local': 'Gottesdienstort der orthodoxen Flüchtlingsseelsorge in Grabs',
+        'seat': 'Grabs',
+        'locality': 'Grabs',
+        'country': 'CH',
+        'address': ['Begegnungszentrum Gallus', 'Unterdorfstrasse 11', '9472 Grabs'],
+        'address_source': 'https://www.kathwerdenberg.ch/Portals/0/adam/Content/nDELPSTK6UuNuiiDTk3qIA/Link/BP218559_Kirchgemeinde_Pfarreiforum_1_WEB.pdf#page=3',
+        'sources': ['https://orthodoxie.li/liechtenstein-orthodox-Orthodoxe-Kirche/fluechtlingsseelsorge',
+         'https://www.kathwerdenberg.ch/Portals/0/adam/Content/nDELPSTK6UuNuiiDTk3qIA/Link/BP218559_Kirchgemeinde_Pfarreiforum_1_WEB.pdf#page=3',
+         'https://orthodoxie.li/'],
+        'checked': '2026-12-16',
+    },
+])
+
+CONTACT_REVIEW = json.loads(Path(__file__).with_name(
+    "directory_liechtenstein_contacts.json").read_text(encoding="utf-8"))
+_contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
+if CONTACT_REVIEW.keys() - _contact_rows.keys():
+    raise ValueError("Liechtenstein contact review references unknown locations")
+for _id, _update in CONTACT_REVIEW.items():
+    _contact_rows[_id].update(_update)
 
 
 ENGLISH_NAMES = {
@@ -195,8 +224,9 @@ def _build_all():
             if item.get("kind") != "parish":
                 raise ValueError("%s has unsupported kind: %s" %
                                  (row_id, item.get("kind")))
-            if item.get("country") != "LI":
-                raise ValueError("%s is outside Liechtenstein" % row_id)
+            accepted_countries = {"LI", "CH"} if parent == "romania" else {"LI"}
+            if item.get("country") not in accepted_countries:
+                raise ValueError("%s has an unexpected country for its branch" % row_id)
             if not item.get("name") or not item.get("local"):
                 raise ValueError("%s lacks a name" % row_id)
             if item.get("site") and not item["site"].startswith("http"):
@@ -207,16 +237,20 @@ def _build_all():
         payloads[parent] = {
             "v": 1,
             "parent": parent,
-            "country": "LI",
             "rows": rows,
         }
+        countries = sorted({item["country"] for item in rows})
+        if len(countries) == 1:
+            payloads[parent]["country"] = countries[0]
+        else:
+            payloads[parent]["countries"] = countries
     actual = {parent: len(payload["rows"])
               for parent, payload in payloads.items()}
     if actual != EXPECTED:
         raise ValueError("Liechtenstein parent counts changed: %r" % actual)
     row_ids = {item["id"] for source_rows in ROWS.values()
                for item in source_rows}
-    if set(ENGLISH_NAMES) != row_ids or len(ENGLISH_NAMES) != 4:
+    if set(ENGLISH_NAMES) != row_ids or len(ENGLISH_NAMES) != 5:
         raise ValueError("Liechtenstein English name coverage changed")
     return payloads
 
@@ -286,7 +320,7 @@ def main():
     if args.dump:
         print(json.dumps(all_payloads, ensure_ascii=False, indent=2))
         return 0
-    print("Liechtenstein: 4 bodies under 4 canonical parents")
+    print("Liechtenstein: 4 bodies and 1 cross-border worship site under 4 canonical parents")
     for parent, count in sorted(EXPECTED.items()):
         suffix = " direct row" if parent == "romania" else " branch row"
         print("%s: %d%s" % (parent, count, suffix))

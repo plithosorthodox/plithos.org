@@ -1468,7 +1468,8 @@
     "parent": "hr-sr-ob-vukovar-archdeanery",
     "checked": "2026-12-16",
     "sources": [
-      "https://eparhijaosecka.hr/?A=G&G=66"
+      "https://eparhijaosecka.hr/?A=G&G=66",
+      "https://zpuvsz.hr/wp-content/uploads/PP/planovi/opcine/Stari%20Jankovci/PPUO%20Stari%20Jankovci%2009-24%20-%20PROCISCENI%20TEKST/TEKST/VI_ID_PPUO%20STARI%20JANKOVCI_ODREDBE_%20za%20Objavu.pdf#page=52"
     ],
     "phones": [
       "+385 98 738 713"
@@ -1481,6 +1482,7 @@
     ],
     "contact_checked": "2026-12-16",
     "address": [
+      "Franje Tuđmana 38",
       "32243 Orolik, Croatia"
     ]
   },
@@ -1614,7 +1616,8 @@
     "parent": "hr-sr-ob-vukovar-archdeanery",
     "checked": "2026-12-16",
     "sources": [
-      "https://eparhijaosecka.hr/?A=G&G=66"
+      "https://eparhijaosecka.hr/?A=G&G=66",
+      "https://zpuvsz.hr/wp-content/uploads/PP/planovi/opcine/Stari%20Jankovci/PPUO%20Stari%20Jankovci%2009-24%20-%20PROCISCENI%20TEKST/TEKST/VI_ID_PPUO%20STARI%20JANKOVCI_ODREDBE_%20za%20Objavu.pdf#page=52"
     ],
     "phones": [
       "+385 32 544 312",
@@ -1626,7 +1629,11 @@
     "contact_sources": [
       "https://eparhijaosecka.hr/?A=G&G=66"
     ],
-    "contact_checked": "2026-12-16"
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Branislava Nušića 1",
+      "32242 Srijemske Laze, Croatia"
+    ]
   },
   "hr-sr-ob-sremski-cakovci": {
     "parent": "hr-sr-ob-vukovar-archdeanery",
@@ -1759,7 +1766,9 @@
     "parent": "hr-sr-ob-vukovar-archdeanery",
     "checked": "2026-12-16",
     "sources": [
-      "https://eparhijaosecka.hr/?A=G&G=66"
+      "https://eparhijaosecka.hr/?A=G&G=66",
+      "https://visitvukovar.hr/istrazite/sakralna-bastina/",
+      "https://eparhijaosecka.hr/?A=G&G=2360"
     ],
     "phones": [
       "+385 32 524 428",
@@ -1771,13 +1780,19 @@
     "contact_sources": [
       "https://eparhijaosecka.hr/?A=G&G=66"
     ],
-    "contact_checked": "2026-12-16"
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Ulica Europske unije 48",
+      "32000 Vukovar, Croatia"
+    ]
   },
   "hr-sr-ob-vukovar-second": {
     "parent": "hr-sr-ob-vukovar-archdeanery",
     "checked": "2026-12-16",
     "sources": [
-      "https://eparhijaosecka.hr/?A=G&G=66"
+      "https://eparhijaosecka.hr/?A=G&G=66",
+      "https://visitvukovar.hr/istrazite/sakralna-bastina/",
+      "https://eparhijaosecka.hr/?A=G&G=2137"
     ],
     "phones": [
       "+385 32 534 261",
@@ -1789,7 +1804,11 @@
     "contact_sources": [
       "https://eparhijaosecka.hr/?A=G&G=66"
     ],
-    "contact_checked": "2026-12-16"
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Adica ul. 1",
+      "32000 Vukovar, Croatia"
+    ]
   },
   "hr-sr-pavljani-peter-paul": {
     "parent": "hr-sr-bjelovar-deanery",

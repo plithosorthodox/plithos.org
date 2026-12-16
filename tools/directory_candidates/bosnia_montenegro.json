@@ -287,6 +287,579 @@
           "evidence": "Transliterated street names and retained published 'bb' where the office is unnumbered. Duvno and Ljubuški keep their actual locality with the official clergy contact serving remotely from Mostar and Stolac respectively. Sutorina's official Igalo office is in Montenegro despite the directory's inconsistent caption. The 2026 first-party named parish activity is the next evidence pass for separate worship sites."
         }
       ]
+    },
+    "ba-zahumlje-trebinje-worship": {
+      "v": 1,
+      "country": "BA",
+      "checked": "2026-12-16",
+      "scope": "Trebinje and neighboring villages, with separate monastery additions in Mrkonjići and Danići and public contacts for Hercegovačka Gračanica.",
+      "accepted": [
+        {
+          "id": "ba-sr-zah-trebinje-transfiguration-cathedral",
+          "parent": "sr-zahumlje-herzegovina",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/sveta-liturgija-u-sabornom-hramu-u-trebinju/",
+            "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+            "https://trebinje.rs.ba/kulturno-nasljedje/"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-monastery-mrkonjici",
+          "parent": "sr-zahumlje-herzegovina",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/obavjestenje-iz-manastira-sv-vasilija-tvrdoskog-i-ostroskog-mrkonjici/",
+            "https://spc.rs/sr/news/iz-zivota-crkve/-/16677.prvi-liturgijski-spomen-svete-i-blazene-ane-u-mrkonjicima.html",
+            "https://gotrebinje.com/12-2025/"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-monastery-danici",
+          "parent": "sr-zahumlje-herzegovina",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-manastiru-svetog-svestenomucenika-petra-zimonjica/",
+            "https://eparhija-zahumskohercegovacka.org/category/manastir-danici/"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-trebinje-lazar-memorial",
+          "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/slava-spomen-hrama-svetog-kneza-lazara-u-trebinju-sveta-liturgija-i-molitveni-pomen-postradalim-herojima/"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-church-police-nativity-john-baptist",
+          "parent": "ba-sr-zah-parish-1-trebinjska-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/na-praznik-rodjenja-svetog-jovana-pretece-i-krstitelja-vladika-dimitrije-sluzio-u-policama/",
+            "https://trebinjelive.info/2026/07/07/ivanjdan-proslavljen-u-policama-obnova-hrama-svetog-jovana-krstitelja-ulazi-u-zavrsnu-fazu?lang=cir"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-church-grmljani-nicholas",
+          "parent": "ba-sr-zah-parish-1-trebinjska-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-bogosluzio-u-grmljanima/",
+            "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-church-mrkonjici-nicholas",
+          "parent": "ba-sr-zah-parish-2-trebinjska-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/liturgijsko-sabranje-u-mrkonjicima/",
+            "https://visitsrpska.org/trebinje/"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-church-trebijovi-elijah",
+          "parent": "ba-sr-zah-parish-2-trebinjska-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-trebijovima/",
+            "https://eparhija-zahumskohercegovacka.org/badnje-vece-u-trebijovima/"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-church-zasad-all-saints",
+          "parent": "ba-sr-zah-parish-2-trebinjska-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/slava-hrama-svih-svetih-u-zasadu/"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-church-lug-nativity-theotokos",
+          "parent": "ba-sr-zah-parish-2-trebinjska-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-lugu/"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-church-djedici-barbara",
+          "parent": "ba-sr-zah-parish-3-trebinjska-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/praznicna-radost-u-crkvi-svete-varvare-u-djedicima/"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-church-drazin-dol-clement",
+          "parent": "ba-sr-zah-parish-3-trebinjska-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/praznik-svetog-klimenta-rimskog-u-drazin-dolu/"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-church-slivnica-clement",
+          "parent": "ba-sr-zah-parish-3-trebinjska-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/praznicno-sabranje-u-slivnici/"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-church-gomiljani-george",
+          "parent": "ba-sr-zah-parish-3-trebinjska-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/liturgijsko-sabranje-u-gomiljanima-2/"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-church-konjsko-ascension",
+          "parent": "ba-sr-zah-parish-3-trebinjska-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-konjskom/",
+            "https://kons.gov.ba/data/Novi%20dokumenti/Peticije/Privremena_lista_sa_donesenim_odlukama_43_sjednica-21042021.pdf#page=12"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-church-grab-paraskeva",
+          "parent": "ba-sr-zah-parish-3-trebinjska-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/liturgijska-radost-na-grabu/"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-church-bobovista-george",
+          "parent": "ba-sr-zah-parish-4-trebinjska-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/sluzba-u-bobovistima/"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-church-gola-glavica-elijah",
+          "parent": "ba-sr-zah-parish-4-trebinjska-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/ilindan-u-selu-gola-glavica/"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-church-zaplanik-peter-paul",
+          "parent": "ba-sr-zah-parish-4-trebinjska-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/svecano-proslavljena-hramovna-slava-u-zaplaniku-2/"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-church-hrupjela-holy-archangels",
+          "parent": "ba-sr-zah-parish-5-trebinjska-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/arhijerejska-liturgija-u-hramu-svetih-arhangela-u-hrupjelima/",
+            "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-hrupjelima-3/",
+            "https://gotrebinje.com/en/destinations/crkva-svetog-arhangela-miahaila/"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-church-poljice-andrew",
+          "parent": "ba-sr-zah-parish-6-trebinjska-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/svecano-proslavljena-slava-hrama-svetog-apostola-andreja-prvozvanog-u-poljicu/",
+            "https://eparhija-zahumskohercegovacka.org/sveta-liturgija-u-selu-poljice-4/"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-church-bihovo-paraskeva",
+          "parent": "ba-sr-zah-parish-6-trebinjska-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/hramovna-slava-u-bihovu-5/"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-church-aleksina-medja-panteleimon",
+          "parent": "ba-sr-zah-parish-6-trebinjska-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/slava-hrama-svetog-velikomucenika-pantelejmona-na-aleksinoj-medji-3/"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-church-pridvorci-constantine-helen",
+          "parent": "ba-sr-zah-parish-6-trebinjska-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-pridvorcima-5/",
+            "https://kons.gov.ba/data/Novi%20dokumenti/Peticije/Privremena_lista_sa_donesenim_odlukama_30_sjednica.pdf#page=12"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-church-volujac-trinity",
+          "parent": "ba-sr-zah-parish-6-trebinjska-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/sveta-pedesetnica-u-volujcu-kod-trebinja-5/"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-church-arandjelovo-michael",
+          "parent": "ba-sr-zah-parish-7-trebinjska-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/svecano-proslavljena-hramovna-slava-u-arandjelovu/"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-church-necvijece-dormition",
+          "parent": "ba-sr-zah-parish-7-trebinjska-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/proslavljena-slava-hrama-u-necvjecu/",
+            "https://kons.gov.ba/data/Novi%20dokumenti/Peticije/Privremena_lista_sa_donesenim_odlukama_30_sjednica.pdf#page=12"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-church-orovac-nativity-john-baptist",
+          "parent": "ba-sr-zah-parish-7-trebinjska-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/slava-hrama-na-orovcu-3/",
+            "https://kons.gov.ba/data/Novi%20dokumenti/Peticije/Privremena_lista_sa_donesenim_odlukama_30_sjednica.pdf#page=12"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        },
+        {
+          "id": "ba-sr-zah-church-dolovi-george",
+          "parent": "ba-sr-zah-parish-7-trebinjska-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-dolovima/"
+          ],
+          "evidence": "The first-party diocesan notice documents the named venue in contemporary Orthodox worship. The parish label or locally named serving priest matches the live diocesan deanery roster. Street numbers are supplied only when the source identifies them."
+        }
+      ],
+      "held": [
+        {
+          "name": "Žanjica",
+          "reason": "Already published as an Orthodox monastery in the Montenegro-Littoral shard. A fresh Zahumlje-Herzegovina diocesan report calls it a Tvrdoš dependency. Reconcile the distinct hierarchy rather than duplicating the site.",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/proslavljena-hramovna-slava-manastira-zanjica-3/"
+          ]
+        }
+      ]
+    },
+    "ba-zahumlje-east-west-worship": {
+      "checked": "2026-12-16",
+      "scope": "Zahumlje-Herzegovina worship locations in Bosnia and Herzegovina outside Trebinje proper and Popovo Polje first pass",
+      "method": "Recent official eparchy evidence supplies dedication and active worship. Precise contact or address data attached only when explicitly linked to the location. Roster parishes may remain distinct administrative records.",
+      "rosters": [
+        "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+        "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+      ],
+      "added": [
+        {
+          "id": "ba-sr-zah-avtovac-basil-of-ostrog",
+          "parent": "ba-sr-zah-parish-avtovac",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-avtovcu-3/"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-hodzici-protection-theotokos",
+          "parent": "ba-sr-zah-parish-avtovac",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-hodzicima/"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-bileca-saint-sava-cathedral",
+          "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-bileci-4/",
+            "https://www.turistickaorganizacijabileca.com/en/znamenitosti/saborna-crkva-svetog-save"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-preraca-saint-tryphon",
+          "parent": "ba-sr-zah-parish-3-bilecka-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-selu-preraca/"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-gacko-holy-trinity",
+          "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-gacku-6/",
+            "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+            "https://gacko-rs.info/mitropolit-dimitrije-sluzio-svetu-arhijerejsku-liturgiju-u-hramu-svete-trojice/?sr_pismo=lat"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-jugovici-holy-trinity",
+          "parent": "ba-sr-zah-parish-2-gatacka-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/arhijerejska-liturgija-u-jugovicima/"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-ljeskov-dub-serbian-new-martyrs",
+          "parent": "ba-sr-zah-parish-2-gatacka-parohija",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/sveta-arhijerejska-liturgija-u-ljeskovom-dubu-kod-gacka/",
+            "https://eparhija-zahumskohercegovacka.org/category/gacko/",
+            "https://gacko-rs.info/parohija-druga-gatacka/?sr_pismo=lat"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-berkovici-saint-prince-lazar",
+          "parent": "ba-sr-zah-parish-dabar",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-berkovicima/"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-trusina-berkovici-basil-of-ostrog",
+          "parent": "ba-sr-zah-parish-dabar",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/osvecen-hram-na-trusini/"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-ljubinje-nativity-of-theotokos",
+          "parent": "ba-sr-zah-parish-ljubinje",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-ljubinju/",
+            "https://eparhija-zahumskohercegovacka.org/arhijerejska-liturgija-u-ljubinju/"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-konjic-saint-basil-the-great",
+          "parent": "ba-sr-zah-parish-konjic",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-konjicu/",
+            "https://welcometokonjic.ba/crkva-svetog-vasilija/"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-bradina-ascension",
+          "parent": "ba-sr-zah-parish-konjic",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-bradini/"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-borci-saints-peter-paul",
+          "parent": "ba-sr-zah-parish-konjic",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/petrovdan-u-borcima/"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-celebici-nativity-of-theotokos",
+          "parent": "ba-sr-zah-parish-konjic",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-celebicima/"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-jablanica-saints-zachariah-elizabeth",
+          "parent": "ba-sr-zah-parish-3-parohija-mostarska",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-jablanici/"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-nevesinje-ascension",
+          "parent": "ba-sr-zah-mostar-nevesinje-deanery",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/mitrovdan-u-nevesinju-2/"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-biograd-dormition-of-theotokos",
+          "parent": "ba-sr-zah-parish-2-parohija-nevesinjska",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/arhijerejska-liturgija-u-biogradu/"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-udreznje-prophet-elijah",
+          "parent": "ba-sr-zah-parish-2-parohija-nevesinjska",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/ilindan-u-selu-udreznje/"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-prebilovci-resurrection",
+          "parent": "ba-sr-zah-parish-capljina",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/mitropolit-dimitrije-sluzio-u-prebilovcima/"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-capljina-ascension-cathedral",
+          "parent": "ba-sr-zah-parish-capljina",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/liturgijsko-slavsko-sabranje-u-hramu-vaznesenja-gospodnjeg-u-capljini/",
+            "https://capljina.ba/2019/07/29/upriliceno-osvestenje-pravoslavnog-hrama/"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-mostar-old-nativity-of-theotokos",
+          "parent": "ba-sr-zah-mostar-nevesinje-deanery",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/slava-crkve-rodjenja-presvete-bogorodice-u-mostaru/",
+            "https://fmpu.gov.ba/wp-content/uploads/2025/02/Smjernice%20za%20energijsku%20obnovu%20zgrada%20koje%20imaju%20status%20nacionalnog%20spomenika-reduced.pdf#page=78"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-mostar-holy-trinity-cathedral",
+          "parent": "sr-zahumlje-herzegovina",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/2proslavljena-slava-mostarskog-sabornog-hrama/",
+            "https://eparhija-zahumskohercegovacka.org/dar-ljubavi-iz-kanade-novi-polijelej-zasijao-u-sabornom-hramu-svete-trojice-u-mostaru/",
+            "https://exploremostar.ba/listing/saborna-crkva-svete-trojice/"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-blagaj-basil-of-ostrog",
+          "parent": "ba-sr-zah-parish-2-parohija-mostarska",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/praznik-uspenja-presvete-bogorodice-u-blagaju/"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-bijelo-polje-mostar-ascension",
+          "parent": "ba-sr-zah-parish-3-parohija-mostarska",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-bijelom-polju-2/",
+            "https://www.avaz.ba/vijesti/bih/1034985/veliki-broj-vjernika-proslavio-vaskrs-u-mostarskoj-sabornoj-crkvi"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-stolac-ascension-cathedral",
+          "parent": "ba-sr-zah-parish-stolac",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/poseta-sabornom-hramu-u-stocu/",
+            "https://kons.gov.ba/event/read/176"
+          ]
+        }
+      ],
+      "holds": [
+        {
+          "place": "Mostar Holy Trinity Cathedral website",
+          "reason": "The old candidate domain did not answer; published Cathedral and parish administration addresses refer to the locality only or conflate different buildings.",
+          "source": "https://saborna-crkva-mostar.com/"
+        },
+        {
+          "place": "Ljubinje old church",
+          "reason": "One official current worship site verified. Resolve which publication refers to the second building and which services continue before listing two.",
+          "source": "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-ljubinju/"
+        },
+        {
+          "place": "Dubljani and Kapavica",
+          "reason": "Diocesan articles report worship but a distinct venue name and dedication remain unresolved.",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/liturgijsko-sabranje-u-dubljanima-2/",
+            "https://eparhija-zahumskohercegovacka.org/sveta-liturgija-u-selu-kapavica/"
+          ]
+        },
+        {
+          "place": "Destroyed church site in Ljubuški",
+          "reason": "The official report describes worship at the foundations. Existing parish record remains; no separate worship building verified.",
+          "source": "https://eparhija-zahumskohercegovacka.org/sveta-liturgija-u-ljubuskom-2/"
+        }
+      ]
+    },
+    "ba-zahumlje-monastery-contacts": {
+      "scope": "Canonical Zahumlje-Herzegovina monastery contact and location follow-up. The previously submitted Trebinje packet already covered Gračanica and Tvrdoš except for the withheld winery phone.",
+      "checked": "2026-12-16",
+      "changes": [
+        {
+          "id": "ba-sr-zah-monastery-manastir-zavala",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/vavedenje-presvete-bogorodice-dobricevo-i-zavala/",
+            "https://eparhija-zahumskohercegovacka.org/cudesni-manastir-zavala-svedok-vecne-ljubavi-bozje/",
+            "https://gotrebinje.com/wp-content/uploads/2018/03/brojevi.pdf#page=17"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-monastery-manastir-zitomislic",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/manastir-zitomislic/",
+            "https://agroturizam.ba/index.php/en/attractions-attractions-route/item/565-monastery-zitomislici",
+            "https://www.fsk.si/wp-content/uploads/2025/12/FSK_brosuraZiva2025_splet.pdf#page=39"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-monastery-manastir-duzi",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/manastir-duzi/",
+            "https://eparhija-zahumskohercegovacka.org/arhijerejska-liturgija-u-manastiru-duzi-i-osvecenje-zvona-hrama-svetog-danila-humskog/",
+            "https://trebinje.rs.ba/mjesne-zajednice/?script=lat"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-monastery-manastir-dobricevo",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/manastir-dobricevo/",
+            "https://turistickaorganizacijabileca.com/lat/znamenitosti/manastir-dobricevo",
+            "https://komorars.ba/wp-content/uploads/2026/03/Odluka.pdf#page=8"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-monastery-manastir-petropavlov",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/manastir-petropavlov/",
+            "https://gotrebinje.com/wp-content/uploads/2018/03/brojevi.pdf#page=17"
+          ]
+        },
+        {
+          "id": "ba-sr-zah-monastery-manastir-zubci",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/manastir-zubci/",
+            "https://radiotrebinje.com/kategorija/obavjestenja/3"
+          ]
+        }
+      ],
+      "held": [
+        {
+          "name": "Tvrdoš telephone, email and website",
+          "reason": "The authority explicitly labels these contacts as Podrumi Manastira Tvrdoš, the monastery wine cellars.",
+          "sources": [
+            "https://tvrdos.com/kontakt/"
+          ]
+        },
+        {
+          "name": "Žitomislić museum contacts",
+          "reason": "Different public contact records for a legally distinct foundation, separately reported to be closing. The canton tourist authority publishes the number used here under the monastery itself.",
+          "sources": [
+            "https://agroturizam.ba/index.php/en/attractions-attractions-route/item/565-monastery-zitomislici",
+            "https://www.fsk.si/wp-content/uploads/2025/12/FSK_brosuraZiva2025_splet.pdf#page=39",
+            "https://mostarski.ba/fondacija-muzej-zitomislic-prestaje-s-radom/"
+          ]
+        },
+        {
+          "name": "Saint Anna Skete, Orah",
+          "reason": "Eparchy records the foundation and community near, but not a verified separate visit location or a recent listing under its proper name.",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/manastir-dobricevo/"
+          ]
+        },
+        {
+          "name": "Saint Danilo Church, Duži",
+          "reason": "Consecrated bells verified, yet the related story documents the liturgy in Duži's monastery church. It does not confirm public worship at the construction itself.",
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/arhijerejska-liturgija-u-manastiru-duzi-i-osvecenje-zvona-hrama-svetog-danila-humskog/"
+          ]
+        }
+      ]
     }
   }
 }

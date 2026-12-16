@@ -903,6 +903,53 @@
         "Archived Brana monastery is a historical ruin and is excluded. The Studenac worship site is distinct; references to the historical monastery do not establish an operating monastery.",
         "Majar's destroyed church was excluded. Saint Paraskeva at Dobra Voda has recurring worship, but held exact street correction pending a first-party source. Current Vukovar second parish address is a shared administrative entry."
       ]
+    },
+    "croatia-slavonia-north": {
+      "v": 1,
+      "country": "HR",
+      "scope": "Slatina and Virovitica-Gaćište, second Slavonia packet",
+      "checked": "2026-12-16",
+      "new_rows": 5,
+      "phone_rows": 1,
+      "own_sites": 1,
+      "nested_parent_ids": [
+        "hr-sr-sl-virovitica-gaciste"
+      ],
+      "notes": {
+        "slatina": "2026 patronal liturgy was led by the diocesan bishop. Slatina's municipal library guide identifies the church door at number 7, while FINA lists the church community's registered address at number 9. The phone is from the parish's attributed March 2026 public announcement for pilgrimage registration and inquiries.",
+        "virovitica": "The working bilingual parish site explicitly identifies the jurisdiction and its five church communities. The former church in Virovitica was destroyed and remains excluded. Gaćište is the seat used for navigation; the parish row carries no inferred street address. The former 1748 church site in Gaćište is distinct from the active Nativity church and has no independently confirmed regular worship. Borova is the church in the Suhopolje municipality, separate from Borovo in Osijek/Baranja and from Borovo Naselje. Dijelka is within today's Veliko Polje, as described by the parish itself.",
+        "other_communities": "Katinac and Lisičine are listed as constituent church communities. Their current physical worship locations and public contacts were not established. Do not infer locality-level worship for Voćin or Đulovac from administrative territories. Other possible locations in the historic Slatina catchment require source-by-source confirmation."
+      },
+      "candidate_holds": [
+        {
+          "name": "Serbian Orthodox Church Community in Katinac",
+          "source": "https://spc-virovitica.com/?p=121",
+          "reason": "Named as a constituent church community; physical worship location and current schedule remain unverified."
+        },
+        {
+          "name": "Serbian Orthodox Church Community in Lisičine",
+          "source": "https://spc-virovitica.com/?p=121",
+          "reason": "Named as a constituent church community; physical worship location and current schedule remain unverified."
+        },
+        {
+          "name": "Former Ascension Serbian Orthodox Church in Virovitica",
+          "source": "https://spc-virovitica.com/?p=121",
+          "reason": "The competent parish identifies it as destroyed and never rebuilt."
+        }
+      ]
+    },
+    "croatia-osijek-baranja-venues": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "scope": "Osijek-Polje and Baranja physical worship sites and civic address corrections",
+      "notes": {
+        "application": "Merge fields per existing ID after the main Osijek and Baranja packet. Preserve contact and parent fields previously verified.",
+        "vukovar": "City tourism authority reports physical addresses for both worship locations, and the diocesan roster supplies contact for the parishes.",
+        "orolik": "September 2026 municipality plan independently verifies Franje Tuđmana 38 as the venue, matching the role contact section of the official diocesan roster. This closes the earlier hold.",
+        "srijemske_laze": "The separate physical worship address in the 2026 county plan is Branislava Nušića 1; the clerical office roster gives 3. The site uses location spelling Srijemske Laze for the physical address.",
+        "lipovaca": "The 2022 consecration report and local coverage identify the prayer house of Saint Procopius and tie it to the second Borovo Naselje parish. The 2026 report corroborates current worship and names Saint Procopius in the main report, though its quotation names Saint Panteleimon. Existing Roman Catholic St Anne map links denote a separate worship location.",
+        "dalj": "The 2025 patronal liturgy at the Episcopal Chapel and diocesan residence address identify a site separate from Saint Demetrius Cathedral and the Dormition monastery. Chapel remains directly under the eparchy. No chapel-specific contact established."
+      }
     }
   }
 }

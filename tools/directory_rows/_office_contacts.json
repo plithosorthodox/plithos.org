@@ -7379,15 +7379,25 @@
   },
   "ru-brussels-and-belgium": {
     "emails": [
-      "info@archiepiskopia.be"
+      "info@archiepiskopia.be",
+      "podvorje@yahoo.com"
     ],
     "phones": [
-      "+32 2 513 33 74"
+      "+32 2 513 33 74",
+      "+32 2 513 51 13",
+      "+32 473 94 72 83"
     ],
     "contact_sources": [
-      "https://www.archiepiskopia.be/index.php?category=&content=contacts&id=&lang=fr"
+      "https://archiepiskopia.be/index.php?content=contacts&lang=fr"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://archiepiskopia.be/",
+      "https://archiepiskopia.be/index.php?content=contacts&lang=fr",
+      "https://patriarchia.ru/article/124353"
+    ],
+    "site": "https://archiepiskopia.be/"
   },
   "ru-bryansk": {
     "emails": [

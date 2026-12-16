@@ -1,0 +1,369 @@
+{
+  "be-mp-antwerp-nativity-christ": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=02_antwerp&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-antwerpen?locale=fr",
+      "https://www.ruskerk.be/"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=02_antwerp&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-antwerpen?locale=fr",
+      "https://www.ruskerk.be/contact.html"
+    ],
+    "phones": [
+      "+32 492 61 03 50"
+    ],
+    "emails": [
+      "px@ruskerk.be",
+      "nedioann@gmail.com"
+    ],
+    "site": "https://www.ruskerk.be/"
+  },
+  "be-mp-brussels-holy-trinity": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=03_brussel_trinity&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-trinity-bruxelles?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=03_brussel_trinity&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-trinity-bruxelles?locale=fr"
+    ],
+    "phones": [
+      "+32 2 513 51 13",
+      "+32 473 94 72 83"
+    ],
+    "emails": [
+      "podvorje@yahoo.com"
+    ]
+  },
+  "be-mp-brussels-nicholas-cathedral": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=01_cathedral&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/cathedrale-bruxelles?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=01_cathedral&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/cathedrale-bruxelles?locale=fr"
+    ],
+    "phones": [
+      "+32 2 513 33 74",
+      "+32 476 07 92 87"
+    ],
+    "emails": [
+      "info@archiepiskopia.be",
+      "dm.fednov@gmail.com"
+    ]
+  },
+  "be-mp-brussels-protection": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=04_intercession&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-pokrov-bruxelles?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=04_intercession&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-pokrov-bruxelles?locale=fr"
+    ],
+    "phones": [
+      "+32 473 23 31 17"
+    ],
+    "emails": [
+      "abbasalaouie@hotmail.be"
+    ]
+  },
+  "be-mp-brussels-saint-anne": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=05_brussel_anna&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-st-anne-bruxelles?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=05_brussel_anna&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-st-anne-bruxelles?locale=fr"
+    ],
+    "phones": [
+      "+32 496 02 75 91"
+    ],
+    "emails": [
+      "popandrey1970@gmail.com"
+    ]
+  },
+  "be-mp-charleroi-holy-trinity": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=16_charleroi&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/charleroi-prixod?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=16_charleroi&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/charleroi-prixod?locale=fr"
+    ],
+    "phones": [
+      "+32 2 513 51 13"
+    ],
+    "emails": [
+      "podvorje@yahoo.com"
+    ]
+  },
+  "be-mp-kortrijk-nativity-theotokos": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=18_kortrijk&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-courtrai?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=18_kortrijk&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-courtrai?locale=fr"
+    ],
+    "phones": [
+      "+32 497 10 52 13"
+    ],
+    "emails": [
+      "geboortevandemoedergods@gmail.com",
+      "joerys1967@gmail.com"
+    ]
+  },
+  "be-mp-leglise-holy-cross": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=07_leglise&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-leglise?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=07_leglise&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-leglise?locale=fr"
+    ],
+    "phones": [
+      "+32 2 513 51 13"
+    ],
+    "emails": [
+      "podvorje@yahoo.com"
+    ]
+  },
+  "be-mp-leuven-matthew": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=06_leuven&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-louvain?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=06_leuven&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-louvain?locale=fr"
+    ],
+    "phones": [
+      "+32 498 83 45 56",
+      "+32 495 20 20 22"
+    ],
+    "emails": [
+      "aliaksandr.yavarouski@telenet.be",
+      "stefaan.pelgrim@gmail.com"
+    ],
+    "site": "http://www.leuven.rusorthodox.be/index.php/nl/",
+    "address_source": "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=06_leuven&lang=fr",
+    "address": [
+      "Tervuursestraat 56",
+      "Collegium Latino-Americanum, 1e étage",
+      "3000 Leuven"
+    ]
+  },
+  "be-mp-liege-life-giving-spring": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=08_liege&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-liege?locale=fr",
+      "https://archiepiskopia.be/index.php?content=news&lang=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=08_liege&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-liege?locale=fr",
+      "https://archiepiskopia.be/index.php?content=news&lang=fr"
+    ],
+    "phones": [
+      "+32 471 57 21 90",
+      "+32 16 44 52 64"
+    ],
+    "emails": [
+      "alex_kurjatkin@mail.ru"
+    ],
+    "address_source": "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=08_liege&lang=fr",
+    "address": [
+      "Rue Ferrer 73",
+      "4100 Seraing (Liège)"
+    ]
+  },
+  "be-mp-louvain-la-neuve-university-chapel": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=09_ottignies&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/chapel-louvain?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=09_ottignies&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/chapel-louvain?locale=fr"
+    ],
+    "phones": [
+      "+32 471 57 21 90",
+      "+32 2 633 39 59"
+    ],
+    "emails": [
+      "alex_kurjatkin@mail.ru",
+      "jeanhamblenne@ymail.com"
+    ]
+  },
+  "be-mp-mechelen-theophany": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=10_mechelen&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-malines?locale=fr",
+      "https://orthodoxmechelen.be/contact/"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=10_mechelen&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-malines?locale=fr",
+      "https://orthodoxmechelen.be/contact/"
+    ],
+    "phones": [
+      "+32 484 12 11 34",
+      "+31 655 25 01 62"
+    ],
+    "emails": [
+      "theofanie.mechelen@gmail.com",
+      "priester.dimitri@gmail.com"
+    ],
+    "site": "https://orthodoxmechelen.be/"
+  },
+  "be-mp-mons-archangel-michael": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=11_mons&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-mons?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=11_mons&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-mons?locale=fr"
+    ],
+    "phones": [
+      "+32 478 34 27 99"
+    ],
+    "emails": [
+      "aleksander1962@hotmail.com"
+    ]
+  },
+  "be-mp-namur-seraphim-sarov": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=12_namur&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-namur?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=12_namur&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-namur?locale=fr"
+    ],
+    "phones": [
+      "+32 15 34 03 21",
+      "+32 484 12 11 34"
+    ],
+    "emails": [
+      "priester.dimitri@gmail.com"
+    ]
+  },
+  "be-mp-ostend-john-theologian": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=13_oostende&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-oostende?locale=fr",
+      "https://www.orthodoxy-oostende.com/ru/"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=13_oostende&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/prixod-oostende?locale=fr",
+      "https://www.orthodoxy-oostende.com/ru/"
+    ],
+    "phones": [
+      "+32 495 13 14 70"
+    ],
+    "emails": [
+      "gkiveron@mail.ru"
+    ],
+    "site": "https://www.orthodoxy-oostende.com/ru/"
+  },
+  "be-mp-pervijze-joy-all-sorrow": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=14_perwijze&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/monastere-pervijze?locale=fr",
+      "https://www.orthodox.be/KL0001.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=14_perwijze&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/monastere-pervijze?locale=fr",
+      "https://www.orthodox.be/KL0001.html"
+    ],
+    "phones": [
+      "+32 51 55 54 95"
+    ],
+    "emails": [
+      "vaderjoanthomas@gmail.com"
+    ],
+    "site": "https://www.orthodox.be/KL0001.html"
+  },
+  "be-mp-tournai-annunciation": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=17_tournai&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/chapelle-tournai?locale=fr"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=17_tournai&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/chapelle-tournai?locale=fr"
+    ],
+    "phones": [
+      "+32 69 22 91 41",
+      "+32 495 38 35 94"
+    ],
+    "emails": [
+      "fdermaux@gmail.com"
+    ]
+  },
+  "be-mp-trazegnies-iveron": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=15_trazegnies&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/monastere-trazegnies?locale=fr",
+      "https://couventportaitissa.blogspot.com/"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://archiepiskopia.be/index.php?category=parishes%2Fbe&content=article&id=15_trazegnies&lang=fr",
+      "https://cerkov-ru.com/api/v1/parishes/by-slug/monastere-trazegnies?locale=fr",
+      "https://couventportaitissa.blogspot.com/"
+    ],
+    "phones": [
+      "+32 71 46 28 46"
+    ],
+    "emails": [
+      "portaitissa@skynet.be"
+    ],
+    "site": "https://couventportaitissa.blogspot.com/"
+  }
+}
