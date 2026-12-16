@@ -3,7 +3,8 @@
 
 Current official archdiocesan rosters establish one Ecumenical Patriarchate
 community in Guernsey, one Ecumenical Patriarchate community in Jersey, and
-Romanian Orthodox missions in Jersey and the Isle of Man.
+Romanian Orthodox missions in Jersey and the Isle of Man, and a
+Sourozh parish in the Isle of Man.
 
     python tools/directory_crown_dependencies.py --check
     python tools/directory_crown_dependencies.py --dump
@@ -17,7 +18,7 @@ from collections import Counter
 from pathlib import Path
 
 
-CHECKED = "2026-11-28"
+CHECKED = "2026-12-16"
 ROOT = Path(__file__).resolve().parent.parent
 LEDGER = (
     ROOT / "tools" / "directory_candidates" /
@@ -25,151 +26,120 @@ LEDGER = (
 )
 COUNTRIES = {"GG", "IM", "JE"}
 
-EP_CHANNEL_ISLANDS = (
-    "https://www.thyateira.org.uk/category/"
-    "archdiocese/communities/channel-islands/"
-)
-EP_GUERNSEY = (
-    "https://www.thyateira.org.uk/archdiocese/"
-    "communities/guernsey/"
-)
-EP_JERSEY = (
-    "https://www.thyateira.org.uk/archdiocese/"
-    "communities/jersey/"
-)
-RO_GREAT_BRITAIN = "https://roarch.org.uk/parishes-england/"
-RO_PATRIARCHATE = (
-    "https://patriarhia.ro/en/organization-of-the-romanian-orthodox-church/"
-    "metropolises/romanian-orthodox-metropolis-of-western-and-southern-europe/"
-)
-ANTIOCH_BRITISH_ISLES = (
-    "https://www.antiochian-orthodox.com/parish-directory"
-)
-SOUROZH = "https://www.sourozh.org/parishes-eng"
-ROCOR = (
-    "https://orthodox-europe.org/wp-content/uploads/2025/12/"
-    "2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf"
-)
-SERBIAN = "https://eparhija.uk/parohije/"
-
-
-ROWS = {
-    "ep-thyateira": [
-        {
-            "id": "gg-ep-guernsey-all-saints-community",
-            "parent": "ep-thyateira",
-            "kind": "parish",
-            "rank": "Community",
-            "name": "Orthodox Community of All Saints in Guernsey",
-            "local": "Orthodox Community of All Saints",
-            "seat": "Guernsey",
-            "country": "GG",
-            "phones": ["+44 1481 730712"],
-            "checked": CHECKED,
-            "contact_checked": CHECKED,
-            "sources": [EP_GUERNSEY, EP_CHANNEL_ISLANDS],
-            "contact_sources": [EP_GUERNSEY],
-        },
-        {
-            "id": "je-ep-saint-helier-simon-andrew-philon-community",
-            "parent": "ep-thyateira",
-            "kind": "parish",
-            "rank": "Community",
-            "name": (
-                "Orthodox Community of Saints Simon, Andrew the Apostle, "
-                "and Philon in Jersey"
-            ),
-            "local": (
-                "Orthodox Community of Ss. Simon, Andrew the Apostle and "
-                "Philon"
-            ),
-            "seat": "Saint Helier",
-            "country": "JE",
-            "address": [
-                "St Simon's Anglican Church",
-                "Great Union Road",
-                "St Helier, Jersey JE2 3BW",
-            ],
-            "emails": ["ginasocrates@yahoo.co.uk"],
-            "phones": ["+44 1534 744687"],
-            "checked": CHECKED,
-            "contact_checked": CHECKED,
-            "sources": [EP_JERSEY, EP_CHANNEL_ISLANDS],
-            "contact_sources": [EP_JERSEY],
-        },
-    ],
-    "ro-great-britain": [
-        {
-            "id": "im-ro-douglas-john-baptist-mission",
-            "parent": "ro-great-britain",
-            "kind": "parish",
-            "rank": "Mission",
-            "name": (
-                "Mission of the Nativity of Saint John the Baptist, the "
-                "Forerunner, in Douglas"
-            ),
-            "local": (
-                "Mission Nativity of St. John the Baptist, the Forerunner"
-            ),
-            "seat": "Douglas",
-            "country": "IM",
-            "address": [
-                "St George's Church",
-                "Upper Church Street",
-                "Douglas, Isle of Man IM1 1EE",
-            ],
-            "emails": [
-                "bisericaisleofman@gmail.com",
-                "fr.ciprianbadin@parohiapreston.org.uk",
-            ],
-            "phones": ["+44 7895 600157"],
-            "checked": CHECKED,
-            "contact_checked": CHECKED,
-            "sources": [RO_GREAT_BRITAIN, RO_PATRIARCHATE],
-            "contact_sources": [RO_GREAT_BRITAIN],
-        },
-        {
-            "id": "je-ro-saint-saviour-mission",
-            "parent": "ro-great-britain",
-            "kind": "parish",
-            "rank": "Mission",
-            "name": "Romanian Orthodox Mission on Jersey Island",
-            "local": "Jersey Island Orthodox Mission",
-            "seat": "Saint Saviour",
-            "country": "JE",
-            "address": [
-                "St Luke's Church",
-                "La Route du Fort",
-                "St Saviour, Jersey JE2 7PA",
-            ],
-            "emails": ["neluvasilica@gmail.com"],
-            "phones": ["+44 7518 529068"],
-            "checked": CHECKED,
-            "contact_checked": CHECKED,
-            "sources": [RO_GREAT_BRITAIN, RO_PATRIARCHATE],
-            "contact_sources": [RO_GREAT_BRITAIN],
-        },
-    ],
-}
+ROWS = {'ep-thyateira': [{'id': 'gg-ep-guernsey-all-saints-community',
+                   'parent': 'ep-thyateira',
+                   'kind': 'parish',
+                   'rank': 'Community',
+                   'name': 'Orthodox Community of All Saints in Guernsey',
+                   'local': 'Ἑλληνορθόδοξος Κοινότης Ἁγίων Πάντων',
+                   'seat': 'Saint Peter Port',
+                   'country': 'GG',
+                   'phones': ['+44 1481 730712', '+44 7911 720447'],
+                   'checked': '2026-12-16',
+                   'contact_checked': '2026-12-16',
+                   'sources': ['https://www.thyateira.org.uk/archdiocese/communities/guernsey/',
+                               'https://ec-patr.org/entities/iera-arxiepiskopi-thyateiron-megalis-vretanias/',
+                               'https://holytrinityoxford.org.uk/wp-content/uploads/2024/10/CommunityBulletin89.pdf'],
+                   'contact_sources': ['https://www.thyateira.org.uk/archdiocese/communities/guernsey/',
+                                       'https://ec-patr.org/entities/iera-arxiepiskopi-thyateiron-megalis-vretanias/'],
+                   'emails': ['wolseyx@me.com']},
+                  {'id': 'je-ep-saint-helier-simon-andrew-philon-community',
+                   'parent': 'ep-thyateira',
+                   'kind': 'parish',
+                   'rank': 'Community',
+                   'name': 'Orthodox Community of Saints Simon, Andrew the Apostle, and '
+                           'Philon in Jersey',
+                   'local': 'Ἑλληνορθόδοξος Κοινότης Ἁγίων Σίμωνος, Ἀνδρέου Ἀποστόλου καί '
+                            'Φίλωνος',
+                   'seat': 'Saint Helier',
+                   'country': 'JE',
+                   'emails': ['ginasocrates@yahoo.co.uk'],
+                   'phones': ['+44 1534 744687'],
+                   'checked': '2026-12-16',
+                   'contact_checked': '2026-12-16',
+                   'sources': ['https://www.thyateira.org.uk/archdiocese/communities/jersey/',
+                               'https://ec-patr.org/entities/iera-arxiepiskopi-thyateiron-megalis-vretanias/',
+                               'https://jerseyeveningpost.com/news/2023/10/17/disused-st-helier-church-on-the-market-with-guide-price-of-11-million/'],
+                   'contact_sources': ['https://www.thyateira.org.uk/archdiocese/communities/jersey/',
+                                       'https://ec-patr.org/entities/iera-arxiepiskopi-thyateiron-megalis-vretanias/']}],
+ 'ro-great-britain': [{'id': 'im-ro-douglas-john-baptist-mission',
+                       'parent': 'ro-great-britain',
+                       'kind': 'parish',
+                       'rank': 'Mission',
+                       'name': 'Mission of the Nativity of Saint John the Baptist, the '
+                               'Forerunner, in Douglas',
+                       'local': 'Mission Nativity of St. John the Baptist, the Forerunner',
+                       'seat': 'Douglas',
+                       'country': 'IM',
+                       'address': ["St George's Church",
+                                   'Upper Church Street',
+                                   'Douglas, Isle of Man IM1 1EE'],
+                       'emails': ['bisericaisleofman@gmail.com',
+                                  'fr.ciprianbadin@parohiapreston.org.uk'],
+                       'phones': ['+44 7895 600157'],
+                       'checked': '2026-12-16',
+                       'contact_checked': '2026-12-16',
+                       'sources': ['https://roarch.org.uk/north-deanery/',
+                                   'https://roarch.org.uk/parishes-england/',
+                                   'https://patriarhia.ro/en/organization-of-the-romanian-orthodox-church/metropolises/romanian-orthodox-metropolis-of-western-and-southern-europe/'],
+                       'contact_sources': ['https://roarch.org.uk/north-deanery/']},
+                      {'id': 'je-ro-saint-saviour-mission',
+                       'parent': 'ro-great-britain',
+                       'kind': 'parish',
+                       'rank': 'Mission',
+                       'name': 'Romanian Orthodox Mission on Jersey Island',
+                       'local': 'Jersey Island Orthodox Mission',
+                       'seat': 'Saint Saviour',
+                       'country': 'JE',
+                       'address': ["St Luke's Church",
+                                   'La Route du Fort',
+                                   'St Saviour, Jersey JE2 7PA'],
+                       'emails': ['neluvasilica@gmail.com'],
+                       'phones': ['+44 7518 529068'],
+                       'checked': '2026-12-16',
+                       'contact_checked': '2026-12-16',
+                       'sources': ['https://roarch.org.uk/ro/protopopiatul-londrei-si-al-angliei-de-est/',
+                                   'https://roarch.org.uk/parishes-england/',
+                                   'https://patriarhia.ro/en/organization-of-the-romanian-orthodox-church/metropolises/romanian-orthodox-metropolis-of-western-and-southern-europe/'],
+                       'contact_sources': ['https://roarch.org.uk/ro/protopopiatul-londrei-si-al-angliei-de-est/']}],
+ 'ru-sourozh': [{'id': 'im-sourozh-douglas-royal-passion-bearers',
+                 'parent': 'ru-sourozh',
+                 'kind': 'parish',
+                 'rank': 'Parish',
+                 'name': 'Parish of the Royal Passion-Bearers',
+                 'local': 'Приход святых Царственных страстотерпцев',
+                 'country': 'IM',
+                 'seat': 'Douglas',
+                 'address': ["St Matthew's Church",
+                             'North Quay, Ridgeway Street',
+                             'Douglas',
+                             'IM1 1EL'],
+                 'founded': '2008',
+                 'sources': ['https://www.sourozh.org/parishes-eng/',
+                             'https://www.achurchnearyou.com/church/17674/find-us/',
+                             'https://www.sourozh.org/maineng/2010/10/16/the-first-baptism-took-place-on-the-isle-of-man.html'],
+                 'checked': '2026-12-16',
+                 'phones': ['07624 430967'],
+                 'emails': ['i.r.stone@mcb.net'],
+                 'contact_sources': ['https://www.sourozh.org/parishes-eng/'],
+                 'contact_checked': '2026-12-16'}]}
 
 ALL_ROWS = [item for rows in ROWS.values() for item in rows]
 ENGLISH_NAMES = {item["id"]: item["name"] for item in ALL_ROWS}
 ENGLISH_SEATS = {item["seat"]: item["seat"] for item in ALL_ROWS}
-EXPECTED = {"ep-thyateira": 2, "ro-great-britain": 2}
-EXPECTED_SUMMARY = {
-    "by_country": {"GG": 1, "IM": 1, "JE": 2},
-    "by_parent": {"ep-thyateira": 2, "ro-great-britain": 2},
-    "by_rank": {"Community": 2, "Mission": 2},
-    "total": 4,
-    "contact_bodies": 4,
-    "email_bodies": 3,
-    "phone_bodies": 4,
-    "public_email_values": 4,
-    "public_phone_values": 4,
-    "body_owned_sites": 0,
-    "address_bodies": 3,
-}
-ALLOWED_RANKS = {"Community", "Mission"}
+EXPECTED = {'ep-thyateira': 2, 'ro-great-britain': 2, 'ru-sourozh': 1}
+EXPECTED_SUMMARY = {'by_country': {'GG': 1, 'IM': 2, 'JE': 2},
+ 'by_parent': {'ep-thyateira': 2, 'ro-great-britain': 2, 'ru-sourozh': 1},
+ 'by_rank': {'Community': 2, 'Mission': 2, 'Parish': 1},
+ 'total': 5,
+ 'contact_bodies': 5,
+ 'email_bodies': 5,
+ 'phone_bodies': 5,
+ 'public_email_values': 6,
+ 'public_phone_values': 6,
+ 'body_owned_sites': 0,
+ 'address_bodies': 3}
+ALLOWED_RANKS = {"Community", "Mission", "Parish"}
 FORBIDDEN = (
     "\u2013", "\u2014", "\u2018", "\u2019", "\u201c", "\u201d", "\ufffd"
 )
@@ -265,7 +235,7 @@ def check_ledger():
         raise ValueError("candidate ledger summary is out of sync")
     candidates = ledger.get("candidates") or []
     audits = ledger.get("official_jurisdiction_audit") or []
-    if len(candidates) != 4 or len(audits) != 6:
+    if len(candidates) != 5 or len(audits) != 6:
         raise ValueError("candidate or jurisdiction audit count is stale")
     ids = [entry.get("candidate_id") for entry in candidates]
     if len(ids) != len(set(ids)) or any(not value for value in ids):
@@ -328,7 +298,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("Crown Dependencies: 4 current exact bodies in Guernsey, Jersey, "
+    print("Crown Dependencies: 5 current bodies in Guernsey, Jersey, "
           "and the Isle of Man")
     return 0
 

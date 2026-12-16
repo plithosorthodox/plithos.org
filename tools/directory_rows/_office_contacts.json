@@ -1919,12 +1919,14 @@
   },
   "ep-ireland": {
     "emails": [
-      "metropolisofireland@gmail.com"
+      "metropolisofireland@gmail.com",
+      "metropolitan@orthodoxireland.ie"
     ],
     "contact_sources": [
-      "https://orthodoxireland.ie/contact/"
+      "https://orthodoxireland.ie/contact/",
+      "https://www.irishchurches.org/members/greek-orthodox-church"
     ],
-    "contact_checked": "2026-12-13",
+    "contact_checked": "2026-12-16",
     "site": "https://orthodoxireland.ie/",
     "address": [
       "Holy Orthodox Metropolis of Ireland",
@@ -1932,7 +1934,10 @@
       "Dublin 7, D07 C958"
     ],
     "address_source": "https://ec-patr.org/entities/iera-mitropolis-irlandias/",
-    "seat": "Dublin"
+    "seat": "Dublin",
+    "phones": [
+      "+353 85 741 8067"
+    ]
   },
   "ep-italy": {
     "emails": [
@@ -6421,16 +6426,18 @@
   },
   "ro-ireland-iceland": {
     "emails": [
-      "cancelaria@eorii.com"
+      "cancelaria@eorii.com",
+      "cabinet.dublin@mitropolia.eu"
     ],
     "phones": [
       "+353 1 450 1567"
     ],
     "contact_sources": [
       "https://www.eorii.com/contact/",
-      "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-ortodoxa-romana-a-europei-occidentale-si-meridionale/"
+      "https://www.eorii.com/?p=parohii",
+      "https://patriarhia.ro/en/dioceses/romanian-orthodox-diocese-of-ireland-and-iceland/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16"
   },
   "ro-italy": {
     "emails": [

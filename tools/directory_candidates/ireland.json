@@ -4,8 +4,8 @@
     "IE",
     "GB"
   ],
-  "checked": "2026-11-14",
-  "status": "not published pending current official parent confirmation",
+  "checked": "2026-12-16",
+  "status": "Published bodies and remaining candidates reviewed against recent public church rosters.",
   "candidates": [
     {
       "name": "Parish of Saint Maximus the Confessor",
@@ -19,7 +19,14 @@
         "D08 YWN2"
       ],
       "discovery": "https://georgianorthodoxchurchinireland.com/",
-      "official_note": "The parish's own current site gives its name and address, but no current Georgian Patriarchate or diocesan parish list was found to establish the claimed parent row."
+      "official_note": "The parish confirms its worship address. The current Georgian jurisdiction list and the National Academy encyclopedia corroborate parish identity under the Eparchy of Great Britain and Ireland.",
+      "status": "published",
+      "row_id": "ie-ge-dublin-saint-maximus-the-confessor",
+      "sources": [
+        "https://georgianorthodoxchurchinireland.com/",
+        "https://www.eklesia.us/georgian-orthodox-churches/",
+        "https://georgianencyclopedia.ge/en/pdf-export/4187"
+      ]
     },
     {
       "name": "Bulgarian Orthodox Church Community in Ireland",
@@ -27,7 +34,29 @@
       "place": "Dublin, Ireland",
       "claimed_parent": "Bulgarian Eastern Orthodox Diocese of Western and Central Europe",
       "discovery": "https://bg-patriarshia.bg/orthodox-thought/smelostta-da-si-pozhelaesh-tsarkva-balgarite-v-irlandia-osno",
-      "official_note": "The Bulgarian Patriarchate reports that foundations were laid for a new community at the 2026 Paschal service, but describes it as still being organized and does not yet list a patron, regular place of worship or parish schedule."
+      "official_note": "The Bulgarian Patriarchate reports that foundations were laid for a new community at the 2026 Paschal service, but describes it as still being organized and does not yet list a patron, regular place of worship or parish schedule.",
+      "status": "awaiting recurring worship venue",
+      "corroboration": "https://www.bta.bg/en/news/1101238-metropolitan-anthony-to-lead-first-bulgarian-orthodox-easter-service-in-ireland"
+    },
+    {
+      "name": "Pantanassa, Tralee",
+      "place": "Tralee, County Kerry",
+      "status": "awaiting current jurisdiction and recurring worship venue",
+      "official_note": "Historic sources list this community. No current location was confirmed in the Antiochian parish or clergy roster.",
+      "discovery": "https://www.antiochian-orthodox.com/parish-directory"
     }
-  ]
+  ],
+  "contact_review": {
+    "checked": "2026-12-16",
+    "updates": 41,
+    "romanian_parish_and_monastery_records": 19,
+    "sourozh_irish_records": 12,
+    "source_file": "tools/directory_ireland_contacts.json",
+    "romanian_authority_contacts_updated": 1,
+    "other_review": {
+      "ie-ep-dublin-annunciation-cathedral": "The Patriarchate gives the cathedral's distinct booking email. The 2025 HSE guide and a current Irish service calendar give the same cathedral phone at the same address. Orthodox Ireland is the higher-level site. The legacy Hellenic community church page gives HTTP 404. No independent cathedral website was verified.",
+      "gb-ni-ep-belfast-community": "Thyateira explicitly designates these archdiocesan office contacts for Belfast enquiries and says a visiting priest serves as needed. No public recurring venue or individual website located. The Belfast Antiochian and Romanian communities are separately identified and their details do not apply here.",
+      "ie-ep-cork-saint-nicholas": "The December 2025 pastoral visit and the 2026 gazetteer support the fuller dedication. The visit used a church described in the report as St Matthew's Church, Quay, and the report says the parish was seeking a permanent space. No current recurring worship address, parish website or direct contact verified. The official Metropolis website and its generic contact are available through the existing parent."
+    }
+  }
 }

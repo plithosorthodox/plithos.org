@@ -5,28 +5,30 @@
     "IM",
     "JE"
   ],
-  "checked": "2026-11-28",
+  "checked": "2026-12-16",
   "method": "Current official patriarchal, archdiocesan, and diocesan rosters controlled publication. Search results were used only to discover the competent current rosters. A territorial assignment, historical visit, or unverified directory listing was not converted into a body row.",
   "published_summary": {
     "by_country": {
       "GG": 1,
-      "IM": 1,
+      "IM": 2,
       "JE": 2
     },
     "by_parent": {
       "ep-thyateira": 2,
-      "ro-great-britain": 2
+      "ro-great-britain": 2,
+      "ru-sourozh": 1
     },
     "by_rank": {
       "Community": 2,
-      "Mission": 2
+      "Mission": 2,
+      "Parish": 1
     },
-    "total": 4,
-    "contact_bodies": 4,
-    "email_bodies": 3,
-    "phone_bodies": 4,
-    "public_email_values": 4,
-    "public_phone_values": 4,
+    "total": 5,
+    "contact_bodies": 5,
+    "email_bodies": 5,
+    "phone_bodies": 5,
+    "public_email_values": 6,
+    "public_phone_values": 6,
     "body_owned_sites": 0,
     "address_bodies": 3
   },
@@ -36,10 +38,11 @@
       "country": "GG",
       "name": "Orthodox Community of All Saints in Guernsey",
       "status": "published",
-      "reason": "The current Archdiocese of Thyateira and Great Britain roster publishes the community and its public information contact and telephone number.",
+      "reason": "The Patriarchate lists St Peter Port and gives the designated representative's phone numbers and email. The 2022 account establishes a previous service at Les Cotils and a specifically invited patronal service at Notre Dame du Rosaire. A Thyateira Oxford parish bulletin dated 19 October 2024 confirms later Liturgy on Guernsey, without giving a venue. No current recurring worship address or separate community website corroborated. The representative's street address is a contact address.",
       "sources": [
         "https://www.thyateira.org.uk/archdiocese/communities/guernsey/",
-        "https://www.thyateira.org.uk/category/archdiocese/communities/channel-islands/"
+        "https://ec-patr.org/entities/iera-arxiepiskopi-thyateiron-megalis-vretanias/",
+        "https://holytrinityoxford.org.uk/wp-content/uploads/2024/10/CommunityBulletin89.pdf"
       ]
     },
     {
@@ -47,10 +50,11 @@
       "country": "JE",
       "name": "Orthodox Community of Saints Simon, Andrew the Apostle, and Philon in Jersey",
       "status": "published",
-      "reason": "The current Archdiocese of Thyateira and Great Britain roster publishes the community, its Saint Helier worship address, and its public chairperson contact details.",
+      "reason": "Thyateira and the Ecumenical Patriarchate still list the canonical community, whose published telephone and email remain. Local reporting in 2023 identifies the former St Simon's Church as disused. The broker and a November 2026 listing show the same building being marketed. The alternative St Brelade's Bay address is expressly an office contact, with no verified venue. The Romanian mission in St Saviour is a separate existing row.",
       "sources": [
         "https://www.thyateira.org.uk/archdiocese/communities/jersey/",
-        "https://www.thyateira.org.uk/category/archdiocese/communities/channel-islands/"
+        "https://ec-patr.org/entities/iera-arxiepiskopi-thyateiron-megalis-vretanias/",
+        "https://jerseyeveningpost.com/news/2023/10/17/disused-st-helier-church-on-the-market-with-guide-price-of-11-million/"
       ]
     },
     {
@@ -60,6 +64,7 @@
       "status": "published",
       "reason": "The current Romanian Orthodox Archdiocese of Great Britain and Northern Ireland roster publishes the mission, its Douglas worship address, its public email, and its serving priest's public telephone and email.",
       "sources": [
+        "https://roarch.org.uk/north-deanery/",
         "https://roarch.org.uk/parishes-england/",
         "https://patriarhia.ro/en/organization-of-the-romanian-orthodox-church/metropolises/romanian-orthodox-metropolis-of-western-and-southern-europe/"
       ]
@@ -71,8 +76,21 @@
       "status": "published",
       "reason": "The current Romanian Orthodox Archdiocese of Great Britain and Northern Ireland roster publishes the Jersey body, its Saint Saviour worship address, and its serving priest's public telephone and email.",
       "sources": [
+        "https://roarch.org.uk/ro/protopopiatul-londrei-si-al-angliei-de-est/",
         "https://roarch.org.uk/parishes-england/",
         "https://patriarhia.ro/en/organization-of-the-romanian-orthodox-church/metropolises/romanian-orthodox-metropolis-of-western-and-southern-europe/"
+      ]
+    },
+    {
+      "candidate_id": "im-sourozh-douglas-royal-passion-bearers",
+      "country": "IM",
+      "name": "Parish of the Royal Passion-Bearers",
+      "status": "published",
+      "reason": "The Sourozh roster lists the parish, its occasional services, and a direct public contact. The Anglican host confirms the North Quay address and postcode. This is separate from the Romanian mission at St George's Church.",
+      "sources": [
+        "https://www.sourozh.org/parishes-eng/",
+        "https://www.achurchnearyou.com/church/17674/find-us/",
+        "https://www.sourozh.org/maineng/2010/10/16/the-first-baptism-took-place-on-the-isle-of-man.html"
       ]
     }
   ],
@@ -103,9 +121,10 @@
     },
     {
       "jurisdiction": "Diocese of Sourozh of the Moscow Patriarchate",
-      "result": "The current parish roster names no exact body in Guernsey, Jersey, or the Isle of Man.",
+      "result": "The diocesan directory lists one parish in Douglas and names none in Guernsey or Jersey.",
       "sources": [
-        "https://www.sourozh.org/parishes-eng"
+        "https://www.sourozh.org/parishes-eng/",
+        "https://www.achurchnearyou.com/church/17674/find-us/"
       ]
     },
     {

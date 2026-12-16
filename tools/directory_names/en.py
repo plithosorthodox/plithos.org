@@ -3832,3 +3832,5 @@ SEATS.update(_GREAT_BRITAIN_SEATS)
 del _GREAT_BRITAIN_SEATS
 
 SEATS.update({"Ballymena": "Ballymena", "Belfast": "Belfast"})
+
+SEATS.update({'Drogheda': 'Drogheda', 'Muff': 'Muff', 'Shannonbridge': 'Shannonbridge'})

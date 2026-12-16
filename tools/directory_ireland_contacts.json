@@ -1,0 +1,592 @@
+{
+  "gb-ni-ep-belfast-community": {
+    "emails": [
+      "mail@thyateira.org.uk"
+    ],
+    "phones": [
+      "+44 20 7723 4787"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.thyateira.org.uk/archdiocese/communities/northern-ireland/belfast-orthodox-community/"
+    ],
+    "sources": [
+      "https://ec-patr.org/entities/iera-arxiepiskopi-thyateiron-megalis-vretanias/",
+      "https://www.thyateira.org.uk/archdiocese/communities/northern-ireland/belfast-orthodox-community/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "gb-ni-rocor-belfast-saint-john": {
+    "contact_sources": [
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "studiosanctus@gmail.com"
+    ],
+    "phones": [
+      "+44 7889 618570",
+      "+44 7557 951934"
+    ]
+  },
+  "ie-antioch-dublin-three-patrons": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "0035 38679 13689"
+    ],
+    "emails": [
+      "antiochianorthodoxinireland@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.antiochian-orthodox.com/clergy-directory",
+      "https://www.irishchurches.org/members/antiochian-orthodox-church"
+    ],
+    "seat": "Dublin",
+    "sources": [
+      "https://www.antiochian-orthodox.com/parish-directory",
+      "https://www.antiochian-orthodox.com/clergy-directory"
+    ]
+  },
+  "ie-ep-dublin-annunciation-cathedral": {
+    "contact_sources": [
+      "https://ec-patr.org/entities/iera-mitropolis-irlandias/",
+      "https://www.drugsandalcohol.ie/43507/1/HSE_intercultural-health-guide-2025.pdf#page=88",
+      "https://christianity.ie/events/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "site": "",
+    "emails": [
+      "booking.gota@hotmail.com"
+    ],
+    "phones": [
+      "+353 1 677 9020"
+    ]
+  },
+  "ie-ep-dublin-ukrainian-protection": {
+    "contact_sources": [
+      "https://uop.ie/contact/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "office@uop.ie"
+    ],
+    "phones": [
+      "+353 87 196 7247"
+    ]
+  },
+  "ie-ro-ard-ciaran-life-giving-spring": {
+    "emails": [
+      "monastery@eorii.com",
+      "m.iosifia@yahoo.co.uk"
+    ],
+    "phones": [
+      "+353 89 483 1802"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eorii.com/?p=manastiri",
+      "https://orthodoxmonasteryireland.ie/contact/"
+    ],
+    "seat": "Shannonbridge",
+    "address": [
+      "Ard Ciaran, Raghrabeg",
+      "Shannonbridge, County Roscommon N37 Y153"
+    ],
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eorii.com/?p=manastiri",
+      "https://orthodoxmonasteryireland.ie/contact/",
+      "https://www.eplanning.ie/RoscommonCC/AppFileRefDetails/23211/0"
+    ]
+  },
+  "ie-ro-balbriggan-entry-dometius": {
+    "emails": [
+      "balbriggan@eorii.com"
+    ],
+    "phones": [
+      "+353 877142 724"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eorii.com/?p=parohii"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ie-ro-cork-callinicus-patrick": {
+    "emails": [
+      "cork@eorii.com"
+    ],
+    "phones": [
+      "+353 87 677 22 41"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eorii.com/?p=parohii"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ie-ro-dublin-all-saints-dionysius": {
+    "emails": [
+      "dublin.stdionysios@eorii.com"
+    ],
+    "phones": [
+      "+353 87 251 2101"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eorii.com/?p=parohii"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ie-ro-dublin-annunciation-romanian-saints": {
+    "emails": [
+      "dublin.bunavestire@eorii.com",
+      "secretariat@bisericasfintiiromani.com"
+    ],
+    "phones": [
+      "+353 86 394 07 84",
+      "+353 87 794 19 88"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eorii.com/?p=parohii",
+      "https://www.bisericasfintiiromani.com/contact.htm"
+    ],
+    "site": "https://www.bisericasfintiiromani.com/",
+    "checked": "2026-12-16"
+  },
+  "ie-ro-dublin-holy-cross-cathedral": {
+    "emails": [
+      "diocesan.cathedral@eorii.com"
+    ],
+    "phones": [
+      "+353 87 614 8140"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eorii.com/?p=parohii"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ie-ro-dublin-saint-brendan-joseph": {
+    "emails": [
+      "dublin.stbrendan@eorii.com"
+    ],
+    "phones": [
+      "+353 89 493 2535"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eorii.com/?p=parohii"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ie-ro-dublin-saint-george-columba": {
+    "emails": [
+      "dublin.stgeorge@eorii.com"
+    ],
+    "phones": [
+      "+353 87 63 94 530"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eorii.com/?p=parohii"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ie-ro-dublin-saint-john-diocesan-centre": {
+    "emails": [
+      "diocesan.centre@eorii.com"
+    ],
+    "phones": [
+      "+353 86 374 0302",
+      "+353 89 482 9850"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eorii.com/?p=parohii"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ie-ro-galway-nicholas-brigid": {
+    "emails": [
+      "galway@eorii.com"
+    ],
+    "phones": [
+      "+353 86 228 2690"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eorii.com/?p=parohii"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ie-ro-kildare-pentecost-colman": {
+    "emails": [
+      "kildare@eorii.com"
+    ],
+    "phones": [
+      "+353 89 478 3961"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eorii.com/?p=parohii"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ie-ro-kilkenny-arsenie-canice": {
+    "emails": [
+      "kilkenny@eorii.com"
+    ],
+    "phones": [
+      "+353 87 173 1302"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eorii.com/?p=parohii"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ie-ro-limerick-three-hierarchs-munchin": {
+    "emails": [
+      "limerick@eorii.com"
+    ],
+    "phones": [
+      "+353 87 692 3578"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eorii.com/?p=parohii"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ie-ro-longford-nativity-saint-mel": {
+    "emails": [
+      "longford@eorii.com"
+    ],
+    "phones": [
+      "+353 87 275 1784"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eorii.com/?p=parohii"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ie-ro-monasterevin-saint-evin-paraskeva": {
+    "emails": [
+      "monasterevin@eorii.com"
+    ],
+    "phones": [
+      "+353 86 608 7652",
+      "+353 89 220 4173"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eorii.com/?p=parohii"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ie-ro-navan-protection-saint-erc": {
+    "emails": [
+      "navan@eorii.com"
+    ],
+    "phones": [
+      "+353 85 111 5414"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eorii.com/?p=parohii"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ie-ro-nenagh-limerick-filial": {
+    "emails": [
+      "limerick@eorii.com"
+    ],
+    "phones": [
+      "+353 87 692 3578"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eorii.com/?p=parohii"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ie-ro-newcastle-west-mission": {
+    "emails": [
+      "newcastlewest@eorii.com"
+    ],
+    "phones": [
+      "+353 89 209 1136"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eorii.com/?p=parohii"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ie-ro-waterford-thomas-sunday-kevin": {
+    "emails": [
+      "waterford@eorii.com"
+    ],
+    "phones": [
+      "+353 89 209 1136"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eorii.com/?p=parohii"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ie-rocor-clifden-saint-patrick": {
+    "contact_sources": [
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "father@orthodoxpatrick.ie"
+    ],
+    "phones": [
+      "+353 87 494 4034"
+    ]
+  },
+  "ie-rocor-stradbally-saint-colman": {
+    "contact_sources": [
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "stanislavmarkevcev@gmail.com"
+    ],
+    "phones": [
+      "+353 85 831 3962"
+    ]
+  },
+  "ie-russia-dublin-peter-paul-metochion": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+353-8-6734-7934"
+    ],
+    "emails": [
+      "russianchurch.dublin@gmail.com",
+      "mnasonov@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://stpeterstpaul.net/schedule/",
+      "https://www.sourozh.org/parishes-eng/"
+    ]
+  },
+  "ie-serbian-dublin-saint-george": {
+    "contact_sources": [
+      "https://eparhija.uk/en/contact/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "priest.dublin@eparhija.uk",
+      "serbianparish.irl@gmail.com"
+    ],
+    "phones": [
+      "+353 87 398 1335"
+    ]
+  },
+  "ie-sourozh-athlone-holy-theophany": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+353 851205212"
+    ],
+    "emails": [
+      "massonsundays@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.sourozh.org/parishes-eng/"
+    ]
+  },
+  "ie-sourozh-castlebar-saint-tikhon": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+353 87 780 9076"
+    ],
+    "emails": [
+      "i.kazadojev@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.sourozh.org/parishes-eng/"
+    ]
+  },
+  "ie-sourozh-cork-holy-trinity": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+353-8-6734-7934"
+    ],
+    "emails": [
+      "mnasonov@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://www.sourozh.org/parishes-eng/"
+    ]
+  },
+  "ie-sourozh-drogheda-entry-theotokos": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+353 85 158 0861"
+    ],
+    "emails": [
+      "vermont@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.sourozh.org/parishes-eng/"
+    ],
+    "seat": "Drogheda",
+    "address": [
+      "St Peter's Church of Ireland",
+      "Peter's Hill, Peter Street",
+      "Drogheda, County Louth",
+      "A92 AP95"
+    ],
+    "sources": [
+      "https://www.sourozh.org/parishes-eng/",
+      "https://bellringingireland.org/tower/drogheda-st-peter/",
+      "https://indianorthodoxuk.org/parishes/ireland/drogheda-st-peters-and-st-pauls-indian-orthodox-church"
+    ]
+  },
+  "ie-sourozh-galway-saint-nicholas": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+353 87 780 9076"
+    ],
+    "emails": [
+      "i.kazadojev@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.sourozh.org/parishes-eng/"
+    ]
+  },
+  "ie-sourozh-letterkenny-kazan-icon": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+353-8-6734-7934"
+    ],
+    "emails": [
+      "mnasonov@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://www.sourozh.org/parishes-eng/"
+    ],
+    "seat": "Muff",
+    "address": [
+      "IOSAS Centre",
+      "Lenamore Road",
+      "Derryvane, Muff",
+      "County Donegal",
+      "F93 F104"
+    ],
+    "sources": [
+      "https://www.sourozh.org/parishes-eng/",
+      "https://www.iosascentre.com/iosas-centre"
+    ]
+  },
+  "ie-sourozh-limerick-saint-john": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+353 851205212"
+    ],
+    "emails": [
+      "massonsundays@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.sourozh.org/parishes-eng/"
+    ]
+  },
+  "ie-sourozh-navan-dormition": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+353 89232 0130"
+    ],
+    "emails": [
+      "socolov.ghenadie.79@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.sourozh.org/parishes-eng/"
+    ]
+  },
+  "ie-sourozh-sligo-saint-attracta": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+353 87 780 9076"
+    ],
+    "emails": [
+      "i.kazadojev@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.sourozh.org/parishes-eng/"
+    ]
+  },
+  "ie-sourozh-tralee-saint-brendan": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+353(86)734-7934"
+    ],
+    "emails": [
+      "mnasonov@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://www.sourozh.org/parishes-eng/"
+    ]
+  },
+  "ie-sourozh-waterford-saint-patrick": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+353 87 900 0143"
+    ],
+    "emails": [
+      "kusinna@mail.ru"
+    ],
+    "contact_sources": [
+      "https://www.sourozh.org/parishes-eng/"
+    ]
+  },
+  "ie-sourozh-wexford-community": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+353 86 234 68 55"
+    ],
+    "emails": [
+      "oborogri@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.sourozh.org/parishes-eng/"
+    ]
+  },
+  "ie-uoc-dublin-protection": {
+    "contact_sources": [
+      "https://www.uocdublin.org/kontakti"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "info@uocdublin.org",
+      "priest.ivan@uocdublin.org"
+    ]
+  }
+}

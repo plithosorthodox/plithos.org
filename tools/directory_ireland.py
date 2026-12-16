@@ -14,9 +14,16 @@ before publication.
 import argparse
 import json
 import sys
+from pathlib import Path
 
 
 CHECKED = "2026-11-14"
+CONTACT_FIELDS = {
+    "address", "checked", "contact_checked", "contact_sources", "emails",
+    "phones", "seat", "site", "sources",
+}
+CONTACTS = json.loads(Path(__file__).with_name(
+    "directory_ireland_contacts.json").read_text(encoding="utf-8"))
 EP_IRELAND = "https://ec-patr.org/entities/iera-mitropolis-irlandias/"
 EP_THYATEIRA = (
     "https://ec-patr.org/entities/"
@@ -99,9 +106,11 @@ ROWS = {
         ),
         row(
             "ie-ep-cork-saint-nicholas", "ep-ireland",
-            "Orthodox Parish and Community of Saint Nicholas",
-            "Ορθόδοξος Ενορία και Κοινότης Αγίου Νικολάου", "IE", [],
-            [EP_IRELAND],
+            "Orthodox Parish of Saints Nicholas and Finbarr",
+            "Ορθόδοξη Ενορία Αγίων Νικολάου και Φίνμπαρ", "IE", [],
+            [EP_IRELAND,
+             "https://orthodoxtimes.com/pastoral-visit-of-metropolitan-of-ireland-to-the-parish-of-st-nicholas-and-st-finbarr-in-cork/",
+             "https://www.stnicholascenter.org/gazetteer/st-nicholas-st-finbarr-orthodox-parish"],
         ),
         row(
             "ie-ep-dublin-ukrainian-protection", "ep-ireland",
@@ -533,7 +542,15 @@ EXPECTED = {
 
 
 def clean(source):
-    out = {key: value for key, value in source.items()
+    patch = CONTACTS.get(source["id"], {})
+    if patch and (set(patch) - CONTACT_FIELDS or not patch.get("contact_sources")
+                  or len(patch["contact_sources"]) > 3
+                  or not all(url.startswith("https://") for url in patch["contact_sources"])
+                  or not (patch.get("emails") or patch.get("phones"))
+                  or patch.get("checked") != patch.get("contact_checked")):
+        raise ValueError("%s has invalid sourced contact details" % source["id"])
+    record = {**source, **patch}
+    out = {key: value for key, value in record.items()
            if value not in (None, "", [])}
     out.setdefault("checked", CHECKED)
     sources = list(out.get("sources") or [])
@@ -594,6 +611,8 @@ def build():
         raise ValueError("Ireland country counts changed: %r" % country_counts)
     row_ids = {item["id"] for source_rows in ROWS.values()
                for item in source_rows}
+    if set(CONTACTS) - row_ids:
+        raise ValueError("Ireland contact details target unknown bodies")
     if set(ENGLISH_NAMES) != row_ids or len(ENGLISH_NAMES) != 53:
         raise ValueError("Ireland English name coverage changed")
     return payloads
