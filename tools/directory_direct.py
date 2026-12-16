@@ -277,8 +277,8 @@ def build():
             "countries": sorted(countries),
             "rows": rows,
         }
-    if len(payloads["russia"]["rows"]) != 116:
-        raise ValueError("the direct Russia branch must have 116 rows")
+    if len(payloads["russia"]["rows"]) != 119:
+        raise ValueError("the direct Russia branch must have 119 rows")
     if len(payloads["romania"]["rows"]) != 17:
         raise ValueError("the direct Romania branch must have 17 rows")
     if len(payloads["serbia"]["rows"]) != 8:

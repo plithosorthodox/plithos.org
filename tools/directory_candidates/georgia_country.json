@@ -7,7 +7,7 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 418,
+    "total": 425,
     "contacts": 0,
     "ge-zugdidi": 50,
     "ge-poti": 13,
@@ -16,7 +16,8 @@
     "ge-shemokmedi": 26,
     "ge-vani": 14,
     "ge-chiatura": 99,
-    "ge-manglisi": 15
+    "ge-manglisi": 15,
+    "ge-martqopi": 7
   },
   "candidates": [
     {
@@ -835,6 +836,66 @@
         {
           "place": "Didi Toneti and other historic churches",
           "evidence": "Current named structure and visitable village approach are verified, but no present worship corroboration found to resolve whether the building operates as a parish."
+        }
+      ]
+    },
+    "ge-martqopi": {
+      "v": 1,
+      "parent": "ge-martqopi",
+      "checked": "2026-12-16",
+      "packets": [
+        "ge-martqopi-first-ready.json",
+        "ge-martqopi-second-ready.json"
+      ],
+      "scope": "Canonical Georgian Orthodox Eparchy of Martqopi and Gardabani and the geographically separate direct-patriarchal Iveron convent within Martqopi. Current authority and contact: https://patriarchate.ge/sinodi/member/38 and https://patriarchate.ge/eparchs/40 .",
+      "summary": "Seven eparchial worship locations, one directly administered convent and one eparchy role phone. No independent public contact confirmed for these eight sites.",
+      "reconciliations": [
+        {
+          "place": "Martqopi cathedral",
+          "decision": "The current Holy Synod listing names Martqopi as an episcopal seat distinct from the Gardabani seat. Archival church entry identifies Martqopi Cathedral, with an assigned priest in 2015. Retain catalogue title without asserting an unverified dedication. Local Nativity, Dormition, Saint Nicholas and Archangels listings must not be separately duplicated without establishing independence."
+        },
+        {
+          "place": "Martqopi Monastery of the Divinity",
+          "decision": "Current municipality reports commemorative liturgy at the monastery and places it in Martqopi. Some archival records refer to nearby Norio rather than Martqopi. The monastery and all component churches are one complex entry."
+        },
+        {
+          "place": "Saint George monasteries of Teleti",
+          "decision": "The Patriarchate newspaper records two separate bishop-led actions at the Shavnabada and Teleti monasteries on the same day. Shavnabada is on Mount Shavnabada by Kvemo Teleti and the other monastery is in Zemo Teleti."
+        },
+        {
+          "place": "Martqopi Iveron Icon Convent",
+          "decision": "The ecclesiastical monastery directory explicitly gives stauropegial status. Contemporary mapped site and independently published church documentation distinguish the summer-residence grounds in Martqopi from the mountainside Monastery of the Divinity. Place as a direct Georgia child."
+        },
+        {
+          "place": "Kvemo Teleti Annunciation",
+          "decision": "Official diocesan appointment is confirmed by the Patriarchate newspaper and 2022 worship at the same venue. Municipal records are about naming a street after the church. They do not confirm a church street number, so address fields stay blank."
+        }
+      ],
+      "held": [
+        {
+          "place": "Sartichala",
+          "name": "Saint Lazarus Church",
+          "evidence": "Historic parish life and a present mapped building at the Budioni neighborhood are confirmed. Recent services were not established from the available visitor and government sources."
+        },
+        {
+          "place": "Martqopi",
+          "name": "Additional local churches and the All Saints Monastery",
+          "evidence": "Archival and tourism entries establish sites but cannot yet distinguish some of the dedications from the current cathedral. Confirm distinct physical worship and authority before adding."
+        },
+        {
+          "place": "Norio",
+          "name": "Saint John the Baptist, Archangels, Dormition and Thomas Sunday churches",
+          "evidence": "Historical parish entries and contemporary maps establish several locations. Current use or a specific contemporary clergy assignment has not been corroborated."
+        },
+        {
+          "place": "Akhali Samgori",
+          "name": "Saint Nino and Saint George",
+          "evidence": "Recent listings use the Rustavi placename for Akhali Samgori while national sources tie the municipality to Gardabani. Need first-party local parish assignment. The Saint Gregory of Khandzta church with an older Gardabani-bishop ordination is in urban Samgori, Tbilisi, and has a Mtskheta-Tbilisi clergy assignment in the historical roster."
+        },
+        {
+          "place": "Krtsanisi",
+          "name": "Saint Nicholas / Holy Archangels",
+          "evidence": "The bishop's old visit to Saint Nicholas was in Ortachala in Tbilisi. A separate Archangels foundation consecration in the Krtsanisi record lacks sufficient current venue and parish evidence."
         }
       ]
     }

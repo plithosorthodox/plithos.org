@@ -48,12 +48,23 @@ ROWS = json.loads(r'''{
       "founded": [
         "修復がはじまるまえの準備の期間を入れるとおよそ9年が費やされて、輝けるばかりの姿となった。"
       ],
-      "site": "http://nikolaido.org/",
+      "site": "https://nikolaido.org/",
       "sources": [
-        "https://www.orthodoxjapan.jp/area-tokyo.html",
         "https://www.orthodoxjapan.jp/annai/t-tokyo.html",
-        "http://nikolaido.org/"
-      ]
+        "https://nikolaido.org/"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/t-tokyo.html",
+        "https://nikolaido.org/info/"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81332956879"
+      ],
+      "emails": [
+        "nikolaido.info@gmail.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-suka-parish",
@@ -75,7 +86,19 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-tokyo.html",
         "https://www.orthodoxjapan.jp/annai/t-suka.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/t-suka.html",
+        "https://www.orthodoxjapan.jp/annai/t-yamate.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81333334201"
+      ],
+      "emails": [
+        "agiostrias2022@gmail.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-tega-parish",
@@ -102,7 +125,19 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-tokyo.html",
         "https://www.orthodoxjapan.jp/annai/t-tega.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/t-tega.html",
+        "https://nikolaido.org/info/"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81332956879"
+      ],
+      "emails": [
+        "nikolaido.info@gmail.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-yamate-parish",
@@ -128,12 +163,22 @@ ROWS = json.loads(r'''{
         "明治14年に麹町に始まり、その後、四谷洗礼聖堂として親しまれた。",
         "戦災により聖堂は焼失したが、1955年に現在地に移り、民家を改装して山手ハリストス正教会・主の降誕聖堂と呼んだ。"
       ],
-      "site": "http://orthodox1yamate.web.fc2.com/index.html",
+      "site": "https://orthodox1yamate.web.fc2.com/index.html",
       "sources": [
-        "https://www.orthodoxjapan.jp/area-tokyo.html",
         "https://www.orthodoxjapan.jp/annai/t-yamate.html",
-        "http://orthodox1yamate.web.fc2.com/index.html"
-      ]
+        "https://orthodox1yamate.web.fc2.com/index.html"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/t-yamate.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81333334201"
+      ],
+      "emails": [
+        "agiostrias2022@gmail.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-maebashi-parish",
@@ -162,7 +207,18 @@ ROWS = json.loads(r'''{
         "https://www.orthodoxjapan.jp/area-tokyo.html",
         "https://www.orthodoxjapan.jp/annai/t-maebashi.html",
         "https://ocj-maebashi9s0t8k.wixsite.com/maebashi-new-page"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/t-maebashi.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81272322737"
+      ],
+      "emails": [
+        "ocjmaebashi.216@gmail.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-sukawa-parish",
@@ -193,7 +249,19 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-tokyo.html",
         "https://www.orthodoxjapan.jp/annai/t-sukawa.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/t-sukawa.html",
+        "https://ocj-maebashi9s0t8k.wixsite.com/maebashi-new-page"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81272322737"
+      ],
+      "emails": [
+        "ocjmaebashi.216@gmail.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-takasaki-parish",
@@ -220,7 +288,19 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-tokyo.html",
         "https://www.orthodoxjapan.jp/annai/t-takasaki.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/t-takasaki.html",
+        "https://ocj-maebashi9s0t8k.wixsite.com/maebashi-new-page"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81272322737"
+      ],
+      "emails": [
+        "ocjmaebashi.216@gmail.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-yokohama-parish",
@@ -248,7 +328,18 @@ ROWS = json.loads(r'''{
         "https://www.orthodoxjapan.jp/area-tokyo.html",
         "https://www.orthodoxjapan.jp/annai/t-yokohama.html",
         "http://www.orthodox-yokohama.jp/"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/t-yokohama.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81453231771"
+      ],
+      "emails": [
+        "ocj.yokohama@gmail.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-ashikaga-parish",
@@ -272,7 +363,19 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-tokyo.html",
         "https://www.orthodoxjapan.jp/annai/t-ashikaga.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/t-ashikaga.html",
+        "https://ocj-maebashi9s0t8k.wixsite.com/maebashi-new-page"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81272322737"
+      ],
+      "emails": [
+        "ocjmaebashi.216@gmail.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-kanuma-parish",
@@ -293,7 +396,19 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-tokyo.html",
         "https://www.orthodoxjapan.jp/annai/t-kanuma.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/t-kanuma.html",
+        "https://ocj-maebashi9s0t8k.wixsite.com/maebashi-new-page"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81272322737"
+      ],
+      "emails": [
+        "ocjmaebashi.216@gmail.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-bato-parish",
@@ -318,7 +433,19 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-tokyo.html",
         "https://www.orthodoxjapan.jp/annai/t-batou.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/t-batou.html",
+        "https://nikolaido.org/info/"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81332956879"
+      ],
+      "emails": [
+        "nikolaido.info@gmail.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-utsunomiya-parish",
@@ -344,7 +471,19 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-tokyo.html",
         "https://www.orthodoxjapan.jp/annai/t-utsunomiya.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/t-utsunomiya.html",
+        "https://nikolaido.org/info/"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81332956879"
+      ],
+      "emails": [
+        "nikolaido.info@gmail.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-akutsu-parish",
@@ -369,7 +508,18 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-tokyo.html",
         "https://www.orthodoxjapan.jp/annai/t-akutsu.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/t-akutsu.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81453231771"
+      ],
+      "emails": [
+        "ocj.yokohama@gmail.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-odawara-parish",
@@ -395,12 +545,21 @@ ROWS = json.loads(r'''{
       "founded": [
         "二年後には、信徒たちのあいだに聖堂を建てたいという気持ちが起こり、自主的に募金活動が始まった。"
       ],
-      "site": "http://odawara-orthodox.com/",
+      "site": null,
       "sources": [
-        "https://www.orthodoxjapan.jp/area-tokyo.html",
-        "https://www.orthodoxjapan.jp/annai/t-odawara.html",
-        "http://odawara-orthodox.com/"
-      ]
+        "https://www.orthodoxjapan.jp/annai/t-odawara.html"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/t-odawara.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81465222792"
+      ],
+      "emails": [
+        "holyspiritodawara@gmail.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-shizuoka-parish",
@@ -431,7 +590,20 @@ ROWS = json.loads(r'''{
         "https://www.orthodoxjapan.jp/area-tokyo.html",
         "https://www.orthodoxjapan.jp/annai/t-shizuoka.html",
         "https://www.ocj-shizuoka.org/"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/t-shizuoka.html",
+        "https://www.ocj-shizuoka.org/%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81542515513",
+        "+818087419454"
+      ],
+      "emails": [
+        "ocj.shizuoka2@gmail.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-shuzenji-parish",
@@ -453,7 +625,19 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-tokyo.html",
         "https://www.orthodoxjapan.jp/annai/t-shuzesnji.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/t-shuzesnji.html",
+        "https://www.orthodoxjapan.jp/annai/t-odawara.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81465222792"
+      ],
+      "emails": [
+        "holyspiritodawara@gmail.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-kashiwakubo-parish",
@@ -479,7 +663,19 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-tokyo.html",
         "https://www.orthodoxjapan.jp/annai/t-kashiwakubo.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/t-kashiwakubo.html",
+        "https://www.orthodoxjapan.jp/annai/t-odawara.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81465222792"
+      ],
+      "emails": [
+        "holyspiritodawara@gmail.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-hamamatsu-parish",
@@ -492,7 +688,7 @@ ROWS = json.loads(r'''{
       "dedication": "主の降誕会堂",
       "address": [
         "〒432-8014",
-        "静岡県浜松市中区鹿谷町28-13"
+        "静岡県浜松市中央区鹿谷町28-13"
       ],
       "services": [
         "毎月最終日曜日"
@@ -500,7 +696,19 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-tokyo.html",
         "https://www.orthodoxjapan.jp/annai/t-hamamatsu.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.ocj-shizuoka.org/%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81542515513",
+        "+818087419454"
+      ],
+      "emails": [
+        "ocj.shizuoka2@gmail.com"
+      ],
+      "checked": "2026-12-16"
     }
   ],
   "jp-east": [
@@ -527,12 +735,23 @@ ROWS = json.loads(r'''{
         "正教会初期の伝道は旧仙台藩士から始められた。",
         "1873年（明治6）には最初の公祈祷が行われた。"
       ],
-      "site": "http://www.sendai-orthodox.com/",
+      "site": "https://www.sendai-orthodox.com/",
       "sources": [
-        "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-sendai.html",
-        "http://www.sendai-orthodox.com/"
-      ]
+        "https://www.sendai-orthodox.com/"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-sendai.html",
+        "https://www.sendai-orthodox.com/"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81222252744"
+      ],
+      "emails": [
+        "orthodox@hyper.ocn.ne.jp"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-nakaniida-parish",
@@ -557,7 +776,19 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-nakaniida.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-nakaniida.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81229633784",
+        "+81222252744"
+      ],
+      "emails": [
+        "orthodox@hyper.ocn.ne.jp"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-shirakawa-parish",
@@ -582,7 +813,19 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-shirakawa.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-shirakawa.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81248234543",
+        "+81222252744"
+      ],
+      "emails": [
+        "orthodox@hyper.ocn.ne.jp"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-ishinomaki-parish",
@@ -609,7 +852,18 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-ishinomeki.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-ishinomeki.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81225951571"
+      ],
+      "emails": [
+        "st.j-orthodox_isnmk@jasmine.ocn.ne.jp"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-takashimizu-parish",
@@ -637,7 +891,18 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-takashimizu.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-takashimizu.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81225951571"
+      ],
+      "emails": [
+        "st.j-orthodox_isnmk@jasmine.ocn.ne.jp"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-sanuma-parish",
@@ -658,7 +923,18 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-sanuma.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-sanuma.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81225951571"
+      ],
+      "emails": [
+        "st.j-orthodox_isnmk@jasmine.ocn.ne.jp"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-jogetsutsumi-parish",
@@ -683,7 +959,18 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-jougedutsumi.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-jougedutsumi.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81225951571"
+      ],
+      "emails": [
+        "st.j-orthodox_isnmk@jasmine.ocn.ne.jp"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-wakuya-parish",
@@ -711,7 +998,18 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-wakuya.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-wakuya.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81225951571"
+      ],
+      "emails": [
+        "st.j-orthodox_isnmk@jasmine.ocn.ne.jp"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-hakodate-parish",
@@ -735,12 +1033,22 @@ ROWS = json.loads(r'''{
       "founded": [
         "1861年聖ニコライが来日した日本正教会発祥の地。"
       ],
-      "site": "http://orthodox-hakodate.jp/",
+      "site": "https://www.orthodox-hakodate.jp/",
       "sources": [
-        "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-hakodate.html",
-        "http://orthodox-hakodate.jp/"
-      ]
+        "https://www.orthodox-hakodate.jp/"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-hakodate.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81138237387"
+      ],
+      "emails": [
+        "hakodate.orthodox.church@gmail.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-kamiiso-parish",
@@ -769,7 +1077,19 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-kamiiso.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-kamiiso.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81138734461",
+        "+81138237387"
+      ],
+      "emails": [
+        "hakodate.orthodox.church@gmail.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-sapporo-parish",
@@ -799,7 +1119,18 @@ ROWS = json.loads(r'''{
         "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-sapporo.html",
         "https://sites.google.com/view/orthodox-sapporo"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-sapporo.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81118525644"
+      ],
+      "emails": [
+        "haris-sp@jc5.so-net.ne.jp"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-otaru-parish",
@@ -826,7 +1157,19 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-otaru.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-otaru.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81134336132",
+        "+81118525644"
+      ],
+      "emails": [
+        "haris-sp@jc5.so-net.ne.jp"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-tomakomai-parish",
@@ -854,7 +1197,19 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-tomakomai.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-tomakomai.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81144724688",
+        "+81118525644"
+      ],
+      "emails": [
+        "haris-sp@jc5.so-net.ne.jp"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-kushiro-parish",
@@ -885,7 +1240,19 @@ ROWS = json.loads(r'''{
         "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-kushiro.html",
         "https://www.orthodoxjp.com/kushiro/index.htm"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-kushiro.html",
+        "https://www.orthodoxjp.com/kushiro/"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81154416857"
+      ],
+      "emails": [
+        "kushiro@orthodoxjp.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-kamimusa-parish",
@@ -913,7 +1280,20 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-kamimusa.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-kamimusa.html",
+        "https://www.orthodoxjp.com/kushiro/"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81153742169",
+        "+81154416857"
+      ],
+      "emails": [
+        "kushiro@orthodoxjp.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-shari-parish",
@@ -941,7 +1321,19 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-shari.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-shari.html",
+        "https://www.orthodoxjp.com/kushiro/"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81154416857"
+      ],
+      "emails": [
+        "kushiro@orthodoxjp.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-morioka-parish",
@@ -973,7 +1365,18 @@ ROWS = json.loads(r'''{
         "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-morioka.html",
         "https://www.ocjmorioka.com/"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-morioka.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81196631218"
+      ],
+      "emails": [
+        "morioka.orthodox@gmail.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-hokushika-parish",
@@ -999,7 +1402,16 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-hokushika.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-hokushika.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81186421443",
+        "+81196631218"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-iwayado-parish",
@@ -1022,7 +1434,15 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-iwayadou.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-iwayadou.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81196631218"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-yamada-parish",
@@ -1050,7 +1470,15 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-yamada.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-yamada.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81196631218"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-tono-parish",
@@ -1076,7 +1504,15 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-touno.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-touno.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81196631218"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-ichinoseki-parish",
@@ -1103,7 +1539,15 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-ichinoseki.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-ichinoseki.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81191243398"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-kesennuma-parish",
@@ -1128,7 +1572,16 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-kesennuma.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-kesennuma.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81226237052",
+        "+81191243398"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-kannari-parish",
@@ -1156,7 +1609,15 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-kannari.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-kannari.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81191243398"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-jumonji-parish",
@@ -1183,7 +1644,15 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-jumonji.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-jumonji.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81191243398"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-sakari-parish",
@@ -1207,7 +1676,16 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-sakari.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-sakari.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81192277132",
+        "+81191243398"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-okutama-parish",
@@ -1220,7 +1698,15 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-okutama.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-okutama.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81191243398"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-sogei-parish",
@@ -1236,7 +1722,15 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-sogei.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-sogei.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81191243398"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-hikata-parish",
@@ -1252,10 +1746,112 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-higashi.html",
         "https://www.orthodoxjapan.jp/annai/h-hikata.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/h-hikata.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81191243398"
+      ],
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "jp-obihiro-orthodox-gathering",
+      "parent": "jp-kushiro-parish",
+      "kind": "parish",
+      "rank": "Mission",
+      "country": "JP",
+      "seat": "Obihiro",
+      "name": "Orthodox Gathering in Obihiro",
+      "local": "帯広地区集会",
+      "services": [
+        "Periodic Divine Liturgy at hired venues in Otofuke. Contact Kushiro Orthodox Church for the location and schedule."
+      ],
+      "sources": [
+        "https://www.orthodoxjp.com/kushiro/loca.php",
+        "https://www.orthodoxjp.com/kushiro/schedule.php"
+      ],
+      "phones": [
+        "+81154416857"
+      ],
+      "emails": [
+        "kushiro@orthodoxjp.com"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjp.com/kushiro/",
+        "https://www.orthodoxjp.com/kushiro/loca.php"
+      ],
+      "contact_checked": "2026-12-16",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "jp-kitami-orthodox-gathering",
+      "parent": "jp-kushiro-parish",
+      "kind": "parish",
+      "rank": "Mission",
+      "country": "JP",
+      "seat": "Kitami",
+      "name": "Orthodox Gathering in Kitami",
+      "local": "北見地区集会",
+      "services": [
+        "Periodic Divine Liturgy at Tokiwa District Community Center. See the Kushiro parish schedule for dates."
+      ],
+      "sources": [
+        "https://www.orthodoxjp.com/kushiro/loca.php",
+        "https://www.orthodoxjp.com/kushiro/schedule.php",
+        "https://www.city.kitami.lg.jp/administration/town/detail.php?content=9459"
+      ],
+      "phones": [
+        "+81154416857"
+      ],
+      "emails": [
+        "kushiro@orthodoxjp.com"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjp.com/kushiro/",
+        "https://www.orthodoxjp.com/kushiro/loca.php"
+      ],
+      "contact_checked": "2026-12-16",
+      "address": [
+        "常盤地区住民センター",
+        "北海道北見市常盤町5丁目6番地3"
+      ],
+      "checked": "2026-12-16"
     }
   ],
   "jp-west": [
+    {
+      "id": "jp-west-kyushu-district",
+      "parent": "jp-west",
+      "kind": "diocese",
+      "rank": "District",
+      "country": "JP",
+      "seat": "Shime, Fukuoka",
+      "name": "Kyushu District of the Orthodox Church in Japan",
+      "local": "日本ハリストス正教会九州管区",
+      "address": [
+        "〒811-2232",
+        "福岡県糟屋郡志免町別府西2-7-1"
+      ],
+      "site": "https://www.ocj-kyushu.com/",
+      "phones": [
+        "+81924100540"
+      ],
+      "emails": [
+        "ocj.kyushu@gmail.com"
+      ],
+      "contact_sources": [
+        "https://www.ocj-kyushu.com/contact/"
+      ],
+      "contact_checked": "2026-12-16",
+      "sources": [
+        "https://www.ocj-kyushu.com/",
+        "https://www.ocj-kyushu.com/contact/",
+        "https://www.orthodox-jp.com/westjapan/churchlist.htm"
+      ],
+      "checked": "2026-12-16"
+    },
     {
       "id": "jp-kyoto-parish",
       "parent": "jp-west",
@@ -1277,7 +1873,18 @@ ROWS = json.loads(r'''{
         "https://www.orthodoxjapan.jp/area-nishi.html",
         "https://www.orthodoxjapan.jp/annai/n-kyoto.html",
         "https://kyoto-orthodox.or.jp/"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/n-kyoto.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81752312453"
+      ],
+      "emails": [
+        "rxjkx321@yahoo.co.jp"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-nagoya-parish",
@@ -1301,7 +1908,18 @@ ROWS = json.loads(r'''{
         "https://www.orthodoxjapan.jp/area-nishi.html",
         "https://www.orthodoxjapan.jp/annai/n-nagoya.html",
         "https://orthodoxnagoya.com/"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/n-nagoya.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81527349000"
+      ],
+      "emails": [
+        "nagoya@orthodox-jp.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-toyohashi-parish",
@@ -1325,7 +1943,18 @@ ROWS = json.loads(r'''{
         "https://www.orthodoxjapan.jp/area-nishi.html",
         "https://www.orthodoxjapan.jp/annai/n-toyohashi.html",
         "https://sites.google.com/view/orthodox-ths"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/n-toyohashi.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81532540434"
+      ],
+      "emails": [
+        "toyohashi.ocj@gmail.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-handa-parish",
@@ -1346,7 +1975,18 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-nishi.html",
         "https://www.orthodoxjapan.jp/annai/n-handa.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/n-handa.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81527349000"
+      ],
+      "emails": [
+        "nagoya@orthodox-jp.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-osaka-parish",
@@ -1366,22 +2006,50 @@ ROWS = json.loads(r'''{
         "1910（明治43）年7月、大阪天満橋に木造ビザンチン式の聖堂が建立されて、大阪生神女庇護聖堂と名付けられた。"
       ],
       "sources": [
-        "https://www.orthodoxjapan.jp/area-nishi.html",
-        "https://www.orthodoxjapan.jp/annai/n-osaka.html"
-      ]
+        "https://www.orthodoxjapan.jp/annai/n-osaka.html",
+        "https://orthodox-jp.com/osaka/"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/n-osaka.html",
+        "https://orthodox-jp.com/osaka/"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81663884512"
+      ],
+      "emails": [
+        "osaka.orthodox.church@gmail.com"
+      ],
+      "site": "https://orthodox-jp.com/osaka/",
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-hiroshima-parish",
       "parent": "jp-west",
       "kind": "parish",
-      "rank": "Parish",
+      "rank": "Mission",
       "name": "Hiroshima Orthodox Church",
       "local": "広島ハリストス正教会",
       "country": "JP",
       "sources": [
-        "https://www.orthodoxjapan.jp/area-nishi.html",
-        "https://www.orthodoxjapan.jp/annai/n-hiroshima.html"
-      ]
+        "https://www.orthodoxjapan.jp/annai/n-hiroshima.html",
+        "https://www.orthodox-jp.com/westjapan/churchlist.htm"
+      ],
+      "contact_sources": [
+        "https://www.orthodox-jp.com/westjapan/churchlist.htm",
+        "https://orthodox-jp.com/osaka/"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81663884512"
+      ],
+      "emails": [
+        "osaka.orthodox.church@gmail.com"
+      ],
+      "services": [
+        "Divine Liturgy around April 29 and November 23 in a hired venue. Contact Osaka Orthodox Church for the location."
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-kobe-parish",
@@ -1410,7 +2078,19 @@ ROWS = json.loads(r'''{
         "https://www.orthodoxjapan.jp/area-nishi.html",
         "https://www.orthodoxjapan.jp/annai/n-koube.html",
         "https://kobeorthodox.jp/"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/n-koube.html",
+        "https://kobeorthodox.jp/"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81782214925"
+      ],
+      "emails": [
+        "ocj_kobe@ares.eonet.ne.jp"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-tokushima-parish",
@@ -1431,7 +2111,18 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-nishi.html",
         "https://www.orthodoxjapan.jp/annai/n-tokushima.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/n-tokushima.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81886620078"
+      ],
+      "emails": [
+        "ocj.tokushima@gmail.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-yanaihara-parish",
@@ -1451,13 +2142,25 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-nishi.html",
         "https://www.orthodoxjapan.jp/annai/n-yanaihara.html"
-      ]
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/n-yanaihara.html",
+        "https://www.orthodoxjapan.jp/annai/n-tokushima.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "ocj.tokushima@gmail.com"
+      ],
+      "phones": [
+        "+81886620078"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-wakayama-parish",
-      "parent": "jp-west",
+      "parent": "jp-kyoto-parish",
       "kind": "parish",
-      "rank": "Parish",
+      "rank": "Filial",
       "name": "Wakayama Orthodox Church",
       "local": "和歌山ハリストス正教会",
       "country": "JP",
@@ -1470,13 +2173,25 @@ ROWS = json.loads(r'''{
         "このたび、戦火で失われた教会堂が、信徒たちの祈りと希望により、その復興へ向けた一歩を踏み出します。"
       ],
       "sources": [
-        "https://www.orthodoxjapan.jp/area-nishi.html",
+        "https://www.orthodoxjapan.jp/annai/n-wakayama.html",
+        "https://www.orthodoxjapan.jp/article/20250712.html",
+        "https://www.orthodox-jp.com/westjapan/churchlist.htm"
+      ],
+      "contact_sources": [
         "https://www.orthodoxjapan.jp/annai/n-wakayama.html"
-      ]
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81752312453"
+      ],
+      "emails": [
+        "rxjkx321@yahoo.co.jp"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-hitoyoshi-parish",
-      "parent": "jp-west",
+      "parent": "jp-west-kyushu-district",
       "kind": "parish",
       "rank": "Parish",
       "name": "Hitoyoshi Orthodox Church",
@@ -1498,36 +2213,22 @@ ROWS = json.loads(r'''{
       "sources": [
         "https://www.orthodoxjapan.jp/area-nishi.html",
         "https://www.orthodoxjapan.jp/annai/n-hitoyoshi.html"
-      ]
-    },
-    {
-      "id": "jp-kumamoto-mission",
-      "parent": "jp-west",
-      "kind": "parish",
-      "rank": "Mission",
-      "name": "Kumamoto Mission of Fukuoka Orthodox Church",
-      "local": "福岡ハリストス正教会熊本伝道所",
-      "country": "JP",
-      "address": [
-        "〒862-0975",
-        "熊本県熊本市中央区新屋敷1-18-15"
       ],
-      "services": [
-        "定例会",
-        "毎月第2主日（日曜日） 朝10時",
-        "※これは原則です。変更することもありますので、必ず日時をご確認の上、 いらっしゃってください。"
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/n-hitoyoshi.html"
       ],
-      "founded": [
-        "1962年に現在の敷地を購入して念願の会堂を建設した。"
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81924100540"
       ],
-      "sources": [
-        "https://www.orthodoxjapan.jp/area-nishi.html",
-        "https://www.orthodoxjapan.jp/annai/n-kumamoto.html"
-      ]
+      "emails": [
+        "ocj.kyushu@gmail.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-kagoshima-parish",
-      "parent": "jp-west",
+      "parent": "jp-west-kyushu-district",
       "kind": "parish",
       "rank": "Parish",
       "name": "Kagoshima Orthodox Church",
@@ -1547,13 +2248,25 @@ ROWS = json.loads(r'''{
         "第二次大戦末期には戦災にあって再度焼失した。"
       ],
       "sources": [
-        "https://www.orthodoxjapan.jp/area-nishi.html",
+        "https://www.orthodoxjapan.jp/annai/n-kagoshima.html",
+        "https://www.orthodox-jp.com/westjapan/churchlist.htm",
+        "https://www.ocj-kyushu.com/"
+      ],
+      "contact_sources": [
         "https://www.orthodoxjapan.jp/annai/n-kagoshima.html"
-      ]
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81924100540"
+      ],
+      "emails": [
+        "ocj.kyushu@gmail.com"
+      ],
+      "checked": "2026-12-16"
     },
     {
       "id": "jp-fukuoka-parish",
-      "parent": "jp-west",
+      "parent": "jp-west-kyushu-district",
       "kind": "parish",
       "rank": "Parish",
       "name": "Fukuoka Orthodox Church",
@@ -1564,9 +2277,57 @@ ROWS = json.loads(r'''{
         "福岡県糟屋郡志免町別府西 2-7-1"
       ],
       "sources": [
-        "https://www.orthodoxjapan.jp/area-nishi.html",
+        "https://www.orthodoxjapan.jp/annai/n-fukuoka.html",
+        "https://www.ocj-kyushu.com/"
+      ],
+      "contact_sources": [
         "https://www.orthodoxjapan.jp/annai/n-fukuoka.html"
-      ]
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81924100540"
+      ],
+      "emails": [
+        "ocj.kyushu@gmail.com"
+      ],
+      "site": "https://www.ocj-kyushu.com/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "jp-kumamoto-mission",
+      "parent": "jp-fukuoka-parish",
+      "kind": "parish",
+      "rank": "Mission",
+      "name": "Kumamoto Mission of Fukuoka Orthodox Church",
+      "local": "福岡ハリストス正教会熊本伝道所",
+      "country": "JP",
+      "address": [
+        "〒862-0975",
+        "熊本県熊本市中央区新屋敷1-18-15"
+      ],
+      "services": [
+        "定例会",
+        "毎月第2主日（日曜日） 朝10時",
+        "※これは原則です。変更することもありますので、必ず日時をご確認の上、 いらっしゃってください。"
+      ],
+      "founded": [
+        "1962年に現在の敷地を購入して念願の会堂を建設した。"
+      ],
+      "sources": [
+        "https://www.orthodoxjapan.jp/annai/n-kumamoto.html",
+        "https://www.ocj-kyushu.com/"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxjapan.jp/annai/n-kumamoto.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+81924100540"
+      ],
+      "emails": [
+        "ocj.kyushu@gmail.com"
+      ],
+      "checked": "2026-12-16"
     }
   ]
 }''')
@@ -1601,7 +2362,7 @@ def clean(row):
 def build():
     payloads = {}
     seen = set(ROWS)
-    allowed_kinds = {"parish", "monastery"}
+    allowed_kinds = {"diocese", "parish", "monastery"}
     for parent, source_rows in ROWS.items():
         rows = []
         branch_seen = {parent}
@@ -1634,7 +2395,7 @@ def build():
             "country": "JP",
             "rows": rows,
         }
-    expected = {"jp-tokyo": 18, "jp-east": 29, "jp-west": 14}
+    expected = {"jp-tokyo": 18, "jp-east": 31, "jp-west": 15}
     actual = {parent: len(payload["rows"])
               for parent, payload in payloads.items()}
     if actual != expected:
@@ -1707,7 +2468,7 @@ def main():
         for error in errors:
             print(error, file=sys.stderr)
         return 1
-    print("Japan branches: 3 dioceses, 61 parishes and missions")
+    print("Japan branches: 3 dioceses, 63 parishes and missions, 1 regional district")
     return 0
 
 

@@ -39,90 +39,155 @@ MP_KOREA_ROSTER = (
 MP_PYONGYANG_2026 = "https://mospat.ru/en/news/94486/"
 
 
-ROWS = {
-    "ep-hongkong": [
-        {
-            "id": "tw-ep-new-taipei-holy-trinity",
-            "parent": "ep-hongkong",
-            "kind": "parish",
-            "rank": "Parish",
-            "name": "Holy Trinity Orthodox Church in New Taipei City",
-            "local": "Holy Trinity Orthodox Church",
-            "seat": "New Taipei City",
-            "country": "TW",
-            "dedication": "The Holy Trinity",
-            "address": [
-                "4th Floor, B8, Siyuan Road, 391-12",
-                "New Taipei City 23150, Taiwan",
-            ],
-            "site": "https://theological.asia/",
-            "emails": ["church@orthodox.tw"],
-            "checked": CHECKED,
-            "contact_checked": CHECKED,
-            "sources": [EP_TAIWAN],
-            "contact_sources": [EP_TAIWAN],
-        },
-    ],
-    "russia": [
-        {
-            "id": "tw-ru-taipei-holy-cross",
-            "parent": "russia",
-            "kind": "parish",
-            "rank": "Parish",
-            "name": "Exaltation of the Holy Cross Parish in Taipei",
-            "local": "Крестовоздвиженский приход в Тайбэе",
-            "seat": "Taipei",
-            "country": "TW",
-            "dedication": "The Exaltation of the Holy Cross",
-            "address": [
-                "No. 49 Xiamen Street",
-                "Zhongzheng District, Taipei, Taiwan",
-            ],
-            "site": MP_TAIWAN_BODY,
-            "checked": CHECKED,
-            "sources": [MP_TAIWAN_2025, MP_CHINA_2024, MP_TAIWAN_BODY],
-        },
-    ],
-    "ru-korea": [
-        {
-            "id": "kp-ru-pyongyang-life-giving-trinity",
-            "parent": "ru-korea",
-            "kind": "parish",
-            "rank": "Church",
-            "name": "Church of the Life-Giving Trinity in Pyongyang",
-            "local": "Храм Живоначальной Троицы в Пхеньяне",
-            "seat": "Pyongyang",
-            "country": "KP",
-            "dedication": "The Life-Giving Trinity",
-            "address": ["Chonbek District, Pyongyang"],
-            "emails": ["korthodox19@gmail.com"],
-            "phones": ["+82 10 2783 8771", "+82 10 4316 2046"],
-            "checked": CHECKED,
-            "contact_checked": CHECKED,
-            "sources": [MP_KOREA_ROSTER, MP_PYONGYANG_2026],
-            "contact_sources": [MP_KOREA_ROSTER],
-        },
-    ],
-}
+ROWS = {'ep-hongkong': [{'id': 'tw-ep-new-taipei-holy-trinity',
+                  'parent': 'ep-hongkong',
+                  'kind': 'parish',
+                  'rank': 'Parish',
+                  'name': 'Holy Trinity Orthodox Church in New Taipei City',
+                  'local': 'Holy Trinity Orthodox Church',
+                  'seat': 'New Taipei City',
+                  'country': 'TW',
+                  'dedication': 'The Holy Trinity',
+                  'address': ['B8, 4th Floor, No. 389-12, Siyuan Road',
+                              'Xindian District, New Taipei City 23150, Taiwan'],
+                  'site': 'https://theological.asia/',
+                  'emails': ['church@orthodox.tw'],
+                  'checked': '2026-12-16',
+                  'contact_checked': '2026-12-16',
+                  'sources': ['https://omhksea.org/metropolis-of-hong-kong/taiwan-2',
+                              'https://theological.asia/welcome/',
+                              'https://theological.asia/mrt/'],
+                  'contact_sources': ['https://omhksea.org/metropolis-of-hong-kong/taiwan-2',
+                                      'https://theological.asia/welcome/'],
+                  'phones': ['+886282189009']},
+                 {'id': 'tw-ep-kaohsiung-orthodox-gathering',
+                  'parent': 'tw-ep-new-taipei-holy-trinity',
+                  'country': 'TW',
+                  'kind': 'parish',
+                  'rank': 'Mission',
+                  'seat': 'Kaohsiung',
+                  'name': 'Holy Trinity Orthodox Gathering in Kaohsiung',
+                  'local': '高雄東正教聖禮儀聚會',
+                  'address': ['Le Phare 新左營館, MR501', '高雄市左營區站前北路1號4樓'],
+                  'services': ['Divine Liturgy on announced dates. Contact Holy Trinity '
+                               'Orthodox Church for the next service.'],
+                  'phones': ['+886282189009'],
+                  'emails': ['church@orthodox.tw'],
+                  'contact_sources': ['https://theological.asia/welcome/',
+                                      'https://omhksea.org/metropolis-of-hong-kong/taiwan-2'],
+                  'contact_checked': '2026-12-16',
+                  'sources': ['https://theological.asia/liturgy-at-%E9%AB%98%E9%9B%84-2/',
+                              'https://theological.asia/liturgy-at-%E9%AB%98%E9%9B%84%E5%B8%82/',
+                              'https://khmice.kcg.gov.tw/xcvenue/cont?sid=0Q148539689949206028&xsmsid=0N222391411901281306'],
+                  'checked': '2026-12-16'}],
+ 'russia': [{'id': 'tw-ru-taipei-holy-cross',
+             'parent': 'russia',
+             'kind': 'parish',
+             'rank': 'Parish',
+             'name': 'Exaltation of the Holy Cross Parish in Taipei',
+             'local': 'Крестовоздвиженский приход в Тайбэе',
+             'seat': 'Taipei',
+             'country': 'TW',
+             'dedication': 'The Exaltation of the Holy Cross',
+             'address': ['No. 49 Xiamen Street', 'Zhongzheng District, Taipei, Taiwan'],
+             'site': 'https://www.orthodoxtaiwan.com/',
+             'checked': '2026-12-16',
+             'sources': ['https://mospat.ru/en/news/92829/',
+                         'https://www.orthodoxtaiwan.com/',
+                         'https://www.orthodoxtaiwan.com/contact'],
+             'phones': ['+886979122000'],
+             'emails': ['integralo@rogers.com'],
+             'contact_sources': ['https://www.orthodoxtaiwan.com/contact'],
+             'contact_checked': '2026-12-16'},
+            {'id': 'tw-ru-hsinchu-orthodox-community',
+             'parent': 'tw-ru-taipei-holy-cross',
+             'country': 'TW',
+             'kind': 'parish',
+             'rank': 'Filial',
+             'seat': 'Hsinchu',
+             'name': 'Russian Orthodox Community in Hsinchu',
+             'local': '新竹堂區',
+             'address': ['新竹市中正路186巷16號2樓'],
+             'phones': ['+886979122000'],
+             'emails': ['integralo@rogers.com'],
+             'contact_sources': ['https://www.orthodoxtaiwan.com/contact'],
+             'contact_checked': '2026-12-16',
+             'sources': ['https://www.orthodoxtaiwan.com/contact',
+                         'https://www.orthodoxtaiwan.com/',
+                         'https://mospat.ru/en/news/92829/'],
+             'checked': '2026-12-16'},
+            {'id': 'tw-ru-taichung-orthodox-community',
+             'parent': 'tw-ru-taipei-holy-cross',
+             'country': 'TW',
+             'kind': 'parish',
+             'rank': 'Filial',
+             'seat': 'Taichung',
+             'name': 'Russian Orthodox Community in Taichung',
+             'local': '台中堂區',
+             'address': ['台中市民權路559號3樓'],
+             'phones': ['+886979122000'],
+             'emails': ['integralo@rogers.com'],
+             'contact_sources': ['https://www.orthodoxtaiwan.com/contact'],
+             'contact_checked': '2026-12-16',
+             'sources': ['https://www.orthodoxtaiwan.com/contact',
+                         'https://www.orthodoxtaiwan.com/',
+                         'https://mospat.ru/en/news/92829/'],
+             'checked': '2026-12-16'},
+            {'id': 'tw-ru-kaohsiung-orthodox-community',
+             'parent': 'tw-ru-taipei-holy-cross',
+             'country': 'TW',
+             'kind': 'parish',
+             'rank': 'Filial',
+             'seat': 'Kaohsiung',
+             'name': 'Russian Orthodox Community in Kaohsiung',
+             'local': '高雄堂區',
+             'address': ['高雄市藍田路656號'],
+             'phones': ['+886979122000'],
+             'emails': ['integralo@rogers.com'],
+             'contact_sources': ['https://www.orthodoxtaiwan.com/contact'],
+             'contact_checked': '2026-12-16',
+             'sources': ['https://www.orthodoxtaiwan.com/contact',
+                         'https://www.orthodoxtaiwan.com/',
+                         'https://mospat.ru/en/news/92829/'],
+             'checked': '2026-12-16'}],
+ 'ru-korea': [{'id': 'kp-ru-pyongyang-life-giving-trinity',
+               'parent': 'ru-korea',
+               'kind': 'parish',
+               'rank': 'Church',
+               'name': 'Church of the Life-Giving Trinity in Pyongyang',
+               'local': 'Храм Живоначальной Троицы в Пхеньяне',
+               'seat': 'Pyongyang',
+               'country': 'KP',
+               'dedication': 'The Life-Giving Trinity',
+               'address': ['Chonbek District, Pyongyang'],
+               'emails': ['korthodox19@gmail.com'],
+               'phones': ['+82 10 2783 8771', '+82 10 4316 2046'],
+               'checked': '2026-11-28',
+               'contact_checked': '2026-11-28',
+               'sources': ['https://churchkr.com/en/temple-of-the-trinity-of-the-life-giving-in-pyongyang/',
+                           'https://mospat.ru/en/news/94486/'],
+               'contact_sources': ['https://churchkr.com/en/temple-of-the-trinity-of-the-life-giving-in-pyongyang/']}]}
 
 ALL_ROWS = [item for rows in ROWS.values() for item in rows]
 ENGLISH_NAMES = {item["id"]: item["name"] for item in ALL_ROWS}
 ENGLISH_SEATS = {item["seat"]: item["seat"] for item in ALL_ROWS}
-EXPECTED = {"ep-hongkong": 1, "russia": 1, "ru-korea": 1}
-EXPECTED_SUMMARY = {
-    "by_country": {"KP": 1, "TW": 2},
-    "by_parent": {"ep-hongkong": 1, "ru-korea": 1, "russia": 1},
-    "by_rank": {"Church": 1, "Parish": 2},
-    "total": 3,
-    "contact_bodies": 2,
-    "email_bodies": 2,
-    "phone_bodies": 1,
-    "public_email_values": 2,
-    "public_phone_values": 2,
-    "body_owned_sites": 2,
-    "address_bodies": 3,
-}
-ALLOWED_RANKS = {"Church", "Parish"}
+EXPECTED = {"ep-hongkong": 2, "russia": 4, "ru-korea": 1}
+EXPECTED_SUMMARY = {'by_country': {'KP': 1, 'TW': 6},
+ 'by_parent': {'ep-hongkong': 1,
+               'ru-korea': 1,
+               'russia': 1,
+               'tw-ep-new-taipei-holy-trinity': 1,
+               'tw-ru-taipei-holy-cross': 3},
+ 'by_rank': {'Church': 1, 'Filial': 3, 'Mission': 1, 'Parish': 2},
+ 'total': 7,
+ 'contact_bodies': 7,
+ 'email_bodies': 7,
+ 'phone_bodies': 7,
+ 'public_email_values': 7,
+ 'public_phone_values': 8,
+ 'body_owned_sites': 2,
+ 'address_bodies': 7}
+ALLOWED_RANKS = {"Church", "Filial", "Mission", "Parish"}
 FORBIDDEN = (
     "\u2013", "\u2014", "\u2018", "\u2019", "\u201c", "\u201d", "\ufffd"
 )
@@ -144,7 +209,7 @@ def clean(source):
     item = {key: value for key, value in source.items()
             if value not in (None, "", [])}
     row_id = item.get("id")
-    if item.get("checked") != CHECKED:
+    if item.get("checked") not in {CHECKED, "2026-12-16"}:
         raise ValueError("%s has the wrong checked date" % row_id)
     if not row_id or not re.fullmatch(r"[a-z0-9-]+", row_id):
         raise ValueError("%s is not a stable ASCII id" % row_id)
@@ -173,7 +238,7 @@ def clean(source):
             len(re.sub(r"\D", "", value)) < 8 for value in phones):
         raise ValueError("%s has invalid or duplicate phone" % row_id)
     if emails or phones:
-        if item.get("contact_checked") != CHECKED:
+        if item.get("contact_checked") != item["checked"]:
             raise ValueError("%s lacks a current contact check" % row_id)
         item["contact_sources"] = bounded_https(
             item.get("contact_sources"), "%s contact" % row_id)
@@ -239,15 +304,17 @@ def build():
     all_rows = []
     for parent, source_rows in ROWS.items():
         rows = []
+        parents = {parent}
         countries = set()
         for source in source_rows:
             item = clean(source)
             row_id = item["id"]
             if row_id in seen:
                 raise ValueError("duplicate row id: %s" % row_id)
-            if item.get("parent") != parent:
+            if item.get("parent") not in parents:
                 raise ValueError("%s belongs to the wrong parent" % row_id)
             seen.add(row_id)
+            parents.add(row_id)
             countries.add(item["country"])
             rows.append(item)
             all_rows.append(item)
@@ -303,7 +370,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("East Asia remaining: 3 current bodies, 1 zero-body audit%s" %
+    print("East Asia remaining: 7 current bodies, 1 zero-body audit%s" %
           ("; %d live sources checked" % live if live else ""))
     return 0
 

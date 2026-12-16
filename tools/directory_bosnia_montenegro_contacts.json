@@ -2120,7 +2120,7 @@
     "sources": [
       "https://www.eparhijazt.com/manastiri/manastir-ozren",
       "https://petrovo.ba/lokacije/kaludjerica/",
-      "https://topetrovo.com/manastir-sv-nikole/"
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko"
     ],
     "checked": "2026-12-16",
     "phones": [
@@ -2131,6 +2131,36 @@
     ],
     "contact_sources": [
       "https://www.eparhijazt.com/manastiri/manastir-ozren"
+    ],
+    "contact_checked": "2026-12-16",
+    "parent": "ba-sr-zt-tuzla-deanery"
+  },
+  "ba-sr-zt-monastery-manastir-papraca": {
+    "name": "Papraća Monastery of the Annunciation",
+    "local": "Манастир Папраћа",
+    "seat": "Papraća, Šekovići",
+    "parent": "ba-sr-zt-tuzla-deanery",
+    "address": [
+      "Manastir Papraća",
+      "75453 Papraća",
+      "Bosnia and Herzegovina"
+    ],
+    "site": "https://manastirpapraca.com/",
+    "sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-papraca",
+      "https://manastirpapraca.com/",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 982 961"
+    ],
+    "emails": [
+      "papracamanastir@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-papraca",
+      "https://manastirpapraca.com/"
     ],
     "contact_checked": "2026-12-16"
   },
@@ -2152,6 +2182,31 @@
     ],
     "contact_sources": [
       "https://www.eparhijazt.com/manastiri/manastir-presvete-trojice-podnovlje"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-monastery-manastir-rozanj": {
+    "name": "Rožanj Monastery of Saint Jeremiah",
+    "local": "Манастир Рожањ",
+    "seat": "Rožanj, Sapna",
+    "parent": "ba-sr-zt-tuzla-deanery",
+    "address": [
+      "Rožanj",
+      "Sapna",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-rozanj",
+      "https://eparhijazt.com/sr/news/vijesti-iz-eparhije/bogosluzenja/4835.episkop-fotije-obnova-svetinja---veliki-blagoslov.html",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 802 747",
+      "+387 65 234 481"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-rozanj"
     ],
     "contact_checked": "2026-12-16"
   },
@@ -6532,6 +6587,932 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-331": {
+    "name": "Brijesnica and Tumare Parish",
+    "local": "Бријесничко - тумарска",
+    "seat": "Tumare, Lukavac",
+    "parent": "ba-sr-zt-tuzla-deanery",
+    "address": [
+      "Čaršijska bb",
+      "75305 Puračić",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/brijesnicko-tumarska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 859 760"
+    ],
+    "emails": [
+      "mpantic1992@outlook.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/brijesnicko-tumarska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-331-site-hram-presvete-trojice-u-tumarama": {
+    "name": "Holy Trinity Church",
+    "local": "Храм Пресвете Тројице",
+    "seat": "Tumare, Lukavac",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/brijesnicko-tumarska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-332": {
+    "name": "Dubnica Parish",
+    "local": "Дубничка",
+    "seat": "Dubnica, Kalesija",
+    "parent": "ba-sr-zt-tuzla-deanery",
+    "address": [
+      "Osmaci 126",
+      "75456 Osmaci",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/dubnicka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 960 963"
+    ],
+    "emails": [
+      "michobabich@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/dubnicka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-332-site-filijalni-hram-jeginov-lug": {
+    "name": "Holy Trinity Church",
+    "local": "Храм Пресвете Тројице",
+    "seat": "Jeginov Lug",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/dubnicka/filijalni-hram-jeginov-lug"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-332-site-hram-svetih-pravednih-joakima-i-ane-u-dubnici": {
+    "name": "Church of Saints Joachim and Anna",
+    "local": "Храм Светих праведних Јоакима и Ане",
+    "seat": "Dubnica, Kalesija",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/dubnicka",
+      "https://eparhijazt.com/sr/news/vijesti-iz-eparhije/4126.slava-hrama-u-dubnici-%E2%80%93-sveti-joakim-i-ana.html"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-334": {
+    "name": "Živinice and Podgajevi Parish",
+    "local": "Живиничко - Подгајевска",
+    "seat": "Podgajevi, Živinice",
+    "parent": "ba-sr-zt-tuzla-deanery",
+    "address": [
+      "Mihajla i Živka Crnogorčevića 8/4",
+      "75000 Tuzla",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/zivinicko-podgajevska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 733 933"
+    ],
+    "emails": [
+      "trisic.milos@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/zivinicko-podgajevska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-334-site-hram-silaska-svetog-duha-na-apostole-u-podgajevima": {
+    "name": "Church of the Descent of the Holy Spirit",
+    "local": "Храм Силаска Светог Духа на апостоле",
+    "seat": "Podgajevi, Živinice",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/zivinicko-podgajevska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-335": {
+    "name": "Jasenica and Potpeć Parish",
+    "local": "Јасеничко - Потпећка",
+    "seat": "Jasenica, Srebrenik",
+    "parent": "ba-sr-zt-tuzla-deanery",
+    "address": [
+      "Špionica bb",
+      "75356 Špionica",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/jasenicko-potpecka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 192 718"
+    ],
+    "emails": [
+      "nenicradovan@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/jasenicko-potpecka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-335-site-filijalni-hram-potpec": {
+    "name": "Holy Trinity Church",
+    "local": "Храм Пресвете Тројице",
+    "seat": "Potpeć, Srebrenik",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/jasenicko-potpecka/filijalni-hram-potpec"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-335-site-filijalni-hram-srednja-dragunja": {
+    "name": "Church of Saints Cyril and Methodius",
+    "local": "Храм Светих Кирила и Методија",
+    "seat": "Srednja Dragunja",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/jasenicko-potpecka/filijalni-hram-srednja-dragunja"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-335-site-filijalni-hram-stari-hram-jasenica": {
+    "name": "Church of Saints Peter and Paul at the Old Church Site",
+    "local": "Храм Светих апостола Петра и Павла",
+    "seat": "Jasenica and Potpeć boundary, Srebrenik",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/jasenicko-potpecka/filijalni-hram-stari-hram-jasenica"
+    ],
+    "checked": "2026-12-16",
+    "notes": "Rebuilt on the foundations of the old church and consecrated in 2019."
+  },
+  "ba-sr-zt-parish-335-site-hram-svetih-apostola-petra-i-pavla-u-jasenici-kod-srebrenika": {
+    "name": "Church of Saints Peter and Paul",
+    "local": "Храм Светих апостола Петра и Павла",
+    "seat": "Jasenica, Srebrenik",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/jasenicko-potpecka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-337": {
+    "name": "Kakmuž Parish",
+    "local": "Какмушка",
+    "seat": "Kakmuž, Petrovo",
+    "parent": "ba-sr-zt-tuzla-deanery",
+    "address": [
+      "Pjeskulje 66a",
+      "74317 Kakmuž",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/kakmuska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 323 578"
+    ],
+    "emails": [
+      "zeljkodjeftic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/kakmuska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-337-site-hram-presvete-trojice-u-kakmuzu": {
+    "name": "Holy Trinity Church",
+    "local": "Храм Пресвете Тројице",
+    "seat": "Kakmuž, Petrovo",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/kakmuska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-338": {
+    "name": "Kladanj Parish",
+    "local": "Кладањска",
+    "seat": "Kladanj",
+    "parent": "ba-sr-zt-tuzla-deanery",
+    "address": [
+      "Tišča bb",
+      "75444 Tišča",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/kladanjska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 678 227",
+      "+387 56 765 011"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/kladanjska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-338-site-hram-svetog-velikomucenika-dimitrija-u-kladnju": {
+    "name": "Church of Saint Demetrius",
+    "local": "Храм Светог великомученика Димитрија",
+    "seat": "Kladanj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/kladanjska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-339": {
+    "name": "Mačkovac First Parish of the Nativity of the Theotokos",
+    "local": "Мачковац - Храм Рођења Пресвете Богородице 1. парохија",
+    "seat": "Mačkovac, Lopare",
+    "parent": "ba-sr-zt-tuzla-deanery",
+    "address": [
+      "Lopare 122a",
+      "75240 Lopare",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/mackovac-hram-rodjenja-presvete-bogorodice-1-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 339 243",
+      "+387 55 650 425"
+    ],
+    "emails": [
+      "duskodjuric1983@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/mackovac-hram-rodjenja-presvete-bogorodice-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-339-site-filijalni-hram-mirosavci": {
+    "name": "Church of Saint Paraskeva",
+    "local": "Храм Преподобне мати Параскеве",
+    "seat": "Mirosavci, Lopare",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/mackovac-hram-rodjenja-presvete-bogorodice-2-parohija/filijalni-hram-mirosavci"
+    ],
+    "checked": "2026-12-16",
+    "parent": "ba-sr-zt-parish-341"
+  },
+  "ba-sr-zt-parish-339-site-hram-rodjenja-presvete-bogorodice-u-mackovcu": {
+    "name": "Church of the Nativity of the Theotokos",
+    "local": "Храм Рођења Пресвете Богородице",
+    "seat": "Mačkovac, Lopare",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/mackovac-hram-rodjenja-presvete-bogorodice-1-parohija",
+      "https://eparhijazt.com/sr/news/vijesti-iz-eparhije/bogosluzenja/5677.episkop-fotije-sretenje-nas-vraca-jedne-drugima.html"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-341": {
+    "name": "Mačkovac Second Parish of the Nativity of the Theotokos",
+    "local": "Мачковац - Храм Рођења Пресвете Богородице 2. парохија",
+    "seat": "Mačkovac, Lopare",
+    "parent": "ba-sr-zt-tuzla-deanery",
+    "address": [
+      "Lopare 122b",
+      "75240 Lopare",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/mackovac-hram-rodjenja-presvete-bogorodice-2-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 486 910",
+      "+387 55 650 425"
+    ],
+    "emails": [
+      "dikicostoja@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/mackovac-hram-rodjenja-presvete-bogorodice-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-341-site-filijalni-hram-gornji-mackovac": {
+    "name": "Saint Sisoes the Great Monastery in Gornji Mačkovac",
+    "local": "Манастир Преподобног Сисоја Великог у Горњем Мачковцу",
+    "seat": "Gornji Mačkovac, Lopare",
+    "kind": "monastery",
+    "rank": "Monastery",
+    "parent": "ba-sr-zt-tuzla-deanery",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/mackovac-hram-rodjenja-presvete-bogorodice-2-parohija/filijalni-hram-gornji-mackovac",
+      "https://infobijeljina.com/vijesti/donacija-slavenka-ristica-manastiru-u-gornjem-mackovcu--obezbijedjene-prostorije-za-okupljanje-parohijana"
+    ],
+    "checked": "2026-12-16",
+    "notes": "Women's monastery established in 2026."
+  },
+  "ba-sr-zt-parish-341-site-filijalni-hram-jablanica": {
+    "name": "Church of Saint Procopius",
+    "local": "Храм Светог великомученика Прокопија",
+    "seat": "Jablanica, Lopare",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/mackovac-hram-rodjenja-presvete-bogorodice-1-parohija/filijalni-hram-jablanica"
+    ],
+    "checked": "2026-12-16",
+    "parent": "ba-sr-zt-parish-339"
+  },
+  "ba-sr-zt-parish-343": {
+    "name": "Ozren Parish",
+    "local": "Озренска",
+    "seat": "Porječina, Petrovo",
+    "parent": "ba-sr-zt-tuzla-deanery",
+    "address": [
+      "Luke Radojičića 10",
+      "74317 Petrovo",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/ozrenska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 692 178"
+    ],
+    "emails": [
+      "milanovicradoslav@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/ozrenska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-343-site-filijalni-hram-bajkovac": {
+    "name": "Church of Saints Peter and Paul",
+    "local": "Храм Светих апостола Петра и Павла",
+    "seat": "Bajkovac near Panjik, Lukavac",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/ozrenska/filijalni-hram-bajkovac",
+      "https://www.glassrpske.com/cir/novosti/drustvo/donatorska-vecera-za-izgradnju-crkve-u-bajkovcu/90476"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-343-site-filijalni-hram-brezici": {
+    "name": "Church of the Exaltation of the Holy Cross",
+    "local": "Храм Воздвижења Часног Крста",
+    "seat": "Brezici, Ozren",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/ozrenska/filijalni-hram-brezici",
+      "https://petrovo.ba/2026/09/27/slava-hrama-u-brezicima-okupila-vjerni-narod/?prevod=cir"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-343-site-hram-rodjenja-presvete-bogorodice-u-porjecini": {
+    "name": "Church of the Nativity of the Theotokos",
+    "local": "Храм Рођења Пресвете Богородице",
+    "seat": "Porječina, Petrovo",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/ozrenska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-347": {
+    "name": "Osmaci Parish",
+    "local": "Осмачка",
+    "seat": "Osmaci",
+    "parent": "ba-sr-zt-tuzla-deanery",
+    "address": [
+      "Osmaci 126",
+      "75456 Osmaci",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/osmacka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 960 963"
+    ],
+    "emails": [
+      "michobabich@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/osmacka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-347-site-filijalni-hram-rakino-brdo": {
+    "name": "Church of Saint Panteleimon",
+    "local": "Храм Светог великомученика Пантелејмона",
+    "seat": "Rakino Brdo, Osmaci",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/osmacka/filijalni-hram-rakino-brdo"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-347-site-hram-presvete-trojice-u-osmacima": {
+    "name": "Holy Trinity Church",
+    "local": "Храм Пресвете Тројице",
+    "seat": "Osmaci",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/osmacka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-349": {
+    "name": "Papraća Parish",
+    "local": "Папраћка",
+    "seat": "Papraća, Šekovići",
+    "parent": "ba-sr-zt-tuzla-deanery",
+    "address": [
+      "Manastir Papraća",
+      "75453 Papraća",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/papracka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 56 650 000",
+      "+387 65 309 853"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/papracka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-350": {
+    "name": "Petrovo Parish",
+    "local": "Петровљанска",
+    "seat": "Petrovo",
+    "parent": "ba-sr-zt-tuzla-deanery",
+    "address": [
+      "Svetog Save 35",
+      "74317 Petrovo",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/petrovljanska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 026 472",
+      "+387 53 260 660"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/petrovljanska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-350-site-hram-pokrova-presvete-bogorodice-u-petrovu": {
+    "name": "Church of the Protection of the Theotokos",
+    "local": "Храм Покрова Пресвете Богородице",
+    "seat": "Petrovo",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/petrovljanska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-351": {
+    "name": "Piperi Parish",
+    "local": "Пиперска",
+    "seat": "Piperi, Lopare",
+    "parent": "ba-sr-zt-tuzla-deanery",
+    "address": [
+      "Piperi bb",
+      "75240 Lopare",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/piperska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 208 539",
+      "+387 55 660 314"
+    ],
+    "emails": [
+      "stefanklisaric8@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/piperska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-351-site-filijalni-hram-brusnica": {
+    "name": "Church of Archangel Gabriel",
+    "local": "Храм Светог архангела Гаврила",
+    "seat": "Brusnica, Lopare",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/piperska/filijalni-hram-brusnica",
+      "https://anurs.org/public/data/images/news/Predrag_Puzovic_bibliografija.pdf#page=27"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-351-site-filijalni-hram-lukavica": {
+    "name": "Church of Saint Marina",
+    "local": "Храм Свете великомученице Марине",
+    "seat": "Lukavica, Čelić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/piperska/filijalni-hram-lukavica",
+      "https://mitropolija.com/2014/07/28/u-lukavici-na-majevici-osvestana-novopodignuta-crkva/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-351-site-filijalni-hram-miladici": {
+    "name": "Holy Trinity Wooden Church",
+    "local": "Црква-брвнара Пресвете Тројице",
+    "seat": "Miladići",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/piperska/filijalni-hram-miladici"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-351-site-filijalni-hram-vakuf": {
+    "name": "Church of Saint Kyriaki",
+    "local": "Храм Свете великомученице Недеље",
+    "seat": "Vakuf, Lopare",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/piperska/filijalni-hram-vakuf"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-351-site-hram-svetog-jovana-krstitelja-u-piperima": {
+    "name": "Church of Saint John the Baptist",
+    "local": "Храм Светог Јована Крститеља",
+    "seat": "Piperi, Lopare",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/piperska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-353": {
+    "name": "Požarnica Parish",
+    "local": "Пожарничка",
+    "seat": "Požarnica, Tuzla",
+    "parent": "ba-sr-zt-tuzla-deanery",
+    "address": [
+      "Mihajla i Živka Crnogorčevića 1a",
+      "75000 Tuzla",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/pozarnicka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 195 303"
+    ],
+    "emails": [
+      "slavisa.tubin91@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/pozarnicka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-353-site-hram-vaznesenja-gospodnjeg-u-pozarnici": {
+    "name": "Church of the Ascension of the Lord",
+    "local": "Храм Вазнесења Господњег",
+    "seat": "Požarnica, Tuzla",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/pozarnicka",
+      "https://www.eparhijazt.com/vijesti/bogosluzena/ilindanski-sabor-u-pozarnici-molitva-i-nada-za-povratak"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-354": {
+    "name": "Priboj Parish",
+    "local": "Прибојска",
+    "seat": "Priboj, Lopare",
+    "parent": "ba-sr-zt-tuzla-deanery",
+    "address": [
+      "Priboj bb",
+      "75249 Priboj",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/pribojska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 234 481"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/pribojska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-354-site-filijalni-hram-peljave": {
+    "name": "Church of Saint Marina",
+    "local": "Храм Свете великомученице Марине",
+    "seat": "Peljave, Lopare",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/pribojska/filijalni-hram-peljave"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-354-site-filijalni-hram-potras": {
+    "name": "Church of Saint Mark the Evangelist",
+    "local": "Храм Светог апостола и јеванђелисте Марка",
+    "seat": "Potraš, Lopare",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/pribojska/filijalni-hram-potras"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-354-site-hram-rodjenja-presvete-bogorodice-u-priboju": {
+    "name": "Church of the Nativity of the Theotokos",
+    "local": "Храм Рођења Пресвете Богородице",
+    "seat": "Priboj, Lopare",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/pribojska",
+      "https://www.eparhijazt.com/vijesti/bogosluzena/mitropolit-fotije-sluzio-u-priboju-i-porucio-da-je-stradalnicki-put-srba-plod-odabira-pravoslavne-vere"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-356": {
+    "name": "Puračić Parish",
+    "local": "Пурачићка",
+    "seat": "Puračić, Lukavac",
+    "parent": "ba-sr-zt-tuzla-deanery",
+    "address": [
+      "Čaršijska bb",
+      "75305 Puračić",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/puracicka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 859 760"
+    ],
+    "emails": [
+      "motolifeofficial92@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/puracicka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-356-site-filijalni-hram-krtova": {
+    "name": "Church of Saint Procopius",
+    "local": "Храм Светог великомученика Прокопија",
+    "seat": "Krtova, Lukavac",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/puracicka/filijalni-hram-krtova"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-356-site-hram-svetoga-proroka-ilije-u-puracicu": {
+    "name": "Church of Saint Elijah the Prophet",
+    "local": "Храм Светога пророка Илије",
+    "seat": "Puračić, Lukavac",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/puracicka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-358": {
+    "name": "Rastošnica Parish",
+    "local": "Растошничка",
+    "seat": "Rastošnica, Sapna",
+    "parent": "ba-sr-zt-tuzla-deanery",
+    "address": [
+      "Priboj bb",
+      "75249 Priboj",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/rastosnicka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 234 481"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/rastosnicka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-358-site-hram-svetog-velikomucenika-kneza-lazara-u-rastosnici": {
+    "name": "Church of Saint Prince Lazar",
+    "local": "Храм Светог великомученика кнеза Лазара",
+    "seat": "Rastošnica, Sapna",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/rastosnicka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-359": {
+    "name": "Tobut Parish",
+    "local": "Тобутска",
+    "seat": "Tobut, Lopare",
+    "parent": "ba-sr-zt-tuzla-deanery",
+    "address": [
+      "Tobut bb",
+      "75240 Lopare",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/tobutska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 55 668 133",
+      "+387 65 037 127"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/tobutska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-359-site-filijalni-hram-labucka": {
+    "name": "Church of Saint Elijah the Prophet",
+    "local": "Храм Светог пророка Илије",
+    "seat": "Labucka, Lopare",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/tobutska/filijalni-hram-labucka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-359-site-filijalni-hram-mezgraja-kose": {
+    "name": "Holy Trinity Church",
+    "local": "Храм Пресвете Тројице",
+    "seat": "Mezgraja Kose, Ugljevik",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/tobutska/filijalni-hram-mezgraja-kose",
+      "https://eparhijazt.com/sr/news/vijesti-iz-eparhije/bogosluzenja/8701.mitropolit-fotije-osvestao-hram-svete-trojice-u-mezgraji-kose.html"
+    ],
+    "checked": "2026-12-16",
+    "notes": "Consecrated on 19 July 2026."
+  },
+  "ba-sr-zt-parish-359-site-hram-svetog-jovana-krstitelja-u-tobutu-zacece-sv-jovana-krstitelja": {
+    "name": "Church of the Conception of Saint John the Baptist",
+    "local": "Храм Зачећа Светог Јована Крститеља",
+    "seat": "Tobut, Lopare",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/tobutska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-361": {
+    "name": "Tuzla First Parish of the Dormition",
+    "local": "Тузла - Саборни храм Успења Пресвете Богородице 1. парохија",
+    "seat": "Tuzla",
+    "parent": "ba-sr-zt-tuzla-deanery",
+    "address": [
+      "Mihajla i Živka Crnogorčevića 8/4",
+      "75000 Tuzla",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/tuzla-saborni-hram-uspenja-presvete-bogorodice-1-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 727 970"
+    ],
+    "emails": [
+      "markovicdj22@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/tuzla-saborni-hram-uspenja-presvete-bogorodice-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-361-site-filijalni-hram-trnovac-groblje": {
+    "name": "Cemetery Church of Saint George",
+    "local": "Храм Светог великомученика Георгија на гробљу Трновац",
+    "seat": "Trnovac Cemetery, Tuzla",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/tuzla-saborni-hram-uspenja-presvete-bogorodice-1-parohija/filijalni-hram-trnovac-groblje"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-363": {
+    "name": "Tuzla Second Parish of the Dormition",
+    "local": "Тузла - Саборни храм Успења Пресвете Богородице 2. парохија",
+    "seat": "Tuzla",
+    "parent": "ba-sr-zt-tuzla-deanery",
+    "address": [
+      "Mihajla i Živka Crnogorčevića 1a",
+      "75000 Tuzla",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/tuzla-saborni-hram-uspenja-presvete-bogorodice-2-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 195 303",
+      "+387 35 255 487"
+    ],
+    "emails": [
+      "slavisa.tubin91@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/tuzla-saborni-hram-uspenja-presvete-bogorodice-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-363-site-filijalni-hram-crno-blato": {
+    "name": "Church of the Three-Handed Icon of the Theotokos",
+    "local": "Храм Пресвете Богородице Тројеручице",
+    "seat": "Crno Blato, Tuzla",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/tuzla-saborni-hram-uspenja-presvete-bogorodice-2-parohija/filijalni-hram-crno-blato"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-365": {
+    "name": "Caparde Parish",
+    "local": "Цапарде",
+    "seat": "Caparde, Osmaci",
+    "parent": "ba-sr-zt-tuzla-deanery",
+    "address": [
+      "Caparde 289",
+      "75405 Caparde",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/caparde"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 783 105"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/caparde"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-365-site-hram-svete-velikomucenice-marine-u-capardama": {
+    "name": "Church of Saint Marina",
+    "local": "Храм Свете великомученице Марине",
+    "seat": "Caparde, Osmaci",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/caparde"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-366": {
+    "name": "Špionica Parish",
+    "local": "Шпионичка",
+    "seat": "Špionica, Srebrenik",
+    "parent": "ba-sr-zt-tuzla-deanery",
+    "address": [
+      "Špionica bb",
+      "75356 Špionica",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/spionicka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 192 718"
+    ],
+    "emails": [
+      "nenicradovan@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/spionicka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-366-site-filijalni-hram-donje-srnice": {
+    "name": "Church of Saint Kyriaki",
+    "local": "Храм Свете великомученице Недеље",
+    "seat": "Donje Srnice, Gradačac",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/spionicka/filijalni-hram-donje-srnice"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-366-site-filijalni-hram-groblje-srnice": {
+    "name": "Cemetery Chapel of the Ascension of the Lord",
+    "local": "Храм Вазнесења Господњег на гробљу у Срницама",
+    "seat": "Srnice Cemetery",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/spionicka/filijalni-hram-groblje-srnice"
+    ],
+    "checked": "2026-12-16",
+    "rank": "Cemetery Chapel"
+  },
+  "ba-sr-zt-parish-366-site-hram-uspenja-presvete-bogorodice-u-spionici": {
+    "name": "Church of the Dormition of the Theotokos",
+    "local": "Храм Успења Пресвете Богородице",
+    "seat": "Špionica, Srebrenik",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/spionicka"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-40": {
     "name": "Amajlije Parish",
     "local": "Амајлијска",
@@ -6988,6 +7969,31 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-4747": {
+    "name": "Lopare Parish",
+    "local": "Лопарска",
+    "seat": "Lopare",
+    "parent": "ba-sr-zt-tuzla-deanery",
+    "address": [
+      "Cara Dušana 122",
+      "75240 Lopare",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/loparska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 275 203"
+    ],
+    "emails": [
+      "spasojar@mail.ru"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/loparska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-4753": {
     "name": "Bijeljina Fourth Parish of Saints Peter and Paul",
     "local": "Бијељина - храм св. апостола Петра и Павла 4. парохија",
@@ -7060,6 +8066,68 @@
     ],
     "contact_sources": [
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-bijeljinsko/bijeljina-hram-svetog-vlmc-georgija-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-4803": {
+    "name": "Karanovac and Sočkovac Parish",
+    "local": "Карановачко - сочковачка",
+    "seat": "Karanovac, Petrovo",
+    "parent": "ba-sr-zt-tuzla-deanery",
+    "address": [
+      "Karanovac bb",
+      "74323 Sočkovac",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/karanovacko-sockovacka",
+      "https://crkva-karanovac.simdif.com/",
+      "https://crkva-karanovac.simdif.com/contact.html"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 834 849"
+    ],
+    "emails": [
+      "ivan.savinovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/karanovacko-sockovacka",
+      "https://crkva-karanovac.simdif.com/contact.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "site": "https://crkva-karanovac.simdif.com/"
+  },
+  "ba-sr-zt-parish-4803-site-filijalni-hram-sockovac": {
+    "name": "Church of Saints Constantine and Helen",
+    "local": "Храм Светих цара Константина и царице Јелене",
+    "seat": "Sočkovac, Petrovo",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/karanovacko-sockovacka/filijalni-hram-sockovac"
+    ],
+    "checked": "2026-12-16",
+    "notes": "Under construction. Services take place in the wooden chapel in front."
+  },
+  "ba-sr-zt-parish-4803-site-hram-svetog-proroka-ilije-u-karanovcu": {
+    "name": "Church of Saint Elijah the Prophet",
+    "local": "Храм Светог пророка Илије",
+    "seat": "Karanovac, Petrovo",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/karanovacko-sockovacka",
+      "https://crkva-karanovac.simdif.com/",
+      "https://crkva-karanovac.simdif.com/contact.html"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://crkva-karanovac.simdif.com/",
+    "phones": [
+      "+387 65 834 849"
+    ],
+    "emails": [
+      "ivan.savinovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/karanovacko-sockovacka",
+      "https://crkva-karanovac.simdif.com/contact.html"
     ],
     "contact_checked": "2026-12-16"
   },

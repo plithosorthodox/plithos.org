@@ -145,5 +145,167 @@
         ]
       }
     ]
+  },
+  "current_japanese_church_parish_review": {
+    "jp-japanese-orthodox-parish": {
+      "checked": "2026-12-16",
+      "counts": {
+        "phone": 61,
+        "email": 49,
+        "new": 2
+      },
+      "methods": [
+        "All 61 existing public parish profiles were read. Domestic phones use +81 without the national trunk zero. Only the main number in a TEL/FAX pair is published. Where there is a separate verified venue line and named supervising parish number, both are retained. Number and email included for a supervising parish only where the site publishes them as the local community's point of contact.",
+        "Western diocesan office, Eastern diocesan office and national contacts are already recorded in the directory's higher-level offices. The Sendai cathedral/parish site is distinct from Western or Eastern offices. Exact church addresses and local department contacts were not substituted with registration addresses."
+      ],
+      "findings": [
+        {
+          "ids": [
+            "jp-tokyo-resurrection-cathedral",
+            "jp-tega-parish",
+            "jp-bato-parish",
+            "jp-utsunomiya-parish"
+          ],
+          "detail": "The cathedral its own current office email supersedes inconsistent or older emails on national profiles. Three profiles explicitly route inquiries to the cathedral office.",
+          "sources": [
+            "https://nikolaido.org/info/"
+          ]
+        },
+        {
+          "ids": [
+            "jp-osaka-parish",
+            "jp-hiroshima-parish"
+          ],
+          "detail": "The Western diocese directs Hiroshima inquiries to Osaka, whose current role mailbox supersedes the obsolete provider-hosted one. Hiroshima parish profile gives Osaka inquiry address, not a Hiroshima venue. Diocese reports twice yearly liturgies in a hired local venue and distinguishes the community from a permanent church.",
+          "sources": [
+            "https://www.orthodox-jp.com/westjapan/churchlist.htm",
+            "https://orthodox-jp.com/osaka/"
+          ]
+        },
+        {
+          "ids": [
+            "jp-kushiro-parish",
+            "jp-kamimusa-parish",
+            "jp-shari-parish"
+          ],
+          "detail": "The own site still publishes service schedules and the email. Browsing indexed the owner site and schedule; local terminal probes gave a TLS hostname mismatch for bare and www links. The packet leaves its already published site field untouched and lists its exact documented contact.",
+          "sources": [
+            "https://www.orthodoxjp.com/kushiro/",
+            "https://www.orthodoxjp.com/kushiro/loca.php"
+          ]
+        },
+        {
+          "ids": [
+            "jp-obihiro-orthodox-gathering",
+            "jp-kitami-orthodox-gathering"
+          ],
+          "detail": "Kitami hosted at least two official 2026 services at the recurring Tokiwa District Community Center, where the municipality confirms the address. The Obihiro group took different hired venues in adjacent Otofuke for its two documented 2026 liturgies, so no fixed address. Local dates are variable.",
+          "sources": [
+            "https://www.orthodoxjp.com/kushiro/loca.php",
+            "https://www.orthodoxjp.com/kushiro/scheduleen.php",
+            "https://www.orthodoxjp.com/kushiro/schedule.php",
+            "https://www.city.kitami.lg.jp/administration/town/detail.php?content=9459",
+            "https://www.town.otofuke.hokkaido.jp/bosai/hinanjo/aedmap.html"
+          ]
+        },
+        {
+          "ids": [
+            "jp-wakayama-parish"
+          ],
+          "detail": "The national 2025 assembly explicitly names Wakayama as a Kyoto branch, and the diocesan roster confirms September 2025 opening of the current church hall. Keep the Kyoto website authoritative rather than republishing the Kyoto-hosted branch page as a separate own site.",
+          "sources": [
+            "https://www.orthodoxjapan.jp/article/20250712.html",
+            "https://www.orthodox-jp.com/westjapan/churchlist.htm",
+            "https://kyoto-orthodox.or.jp/wakayama/"
+          ]
+        },
+        {
+          "ids": [
+            "jp-hamamatsu-parish"
+          ],
+          "detail": "Shizuoka parish's own site states the correct new ward name, the direct office and publicly listed priest mobile shared by both venues. National directory incorrectly prints Toyohashi's number.",
+          "sources": [
+            "https://www.ocj-shizuoka.org/%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB",
+            "https://www.orthodoxjapan.jp/annai/t-hamamatsu.html",
+            "https://www.orthodoxjapan.jp/annai/n-toyohashi.html"
+          ]
+        },
+        {
+          "ids": [
+            "jp-odawara-parish"
+          ],
+          "detail": "Parish website failed DNS for bare and www hosts. Setting site null requests deletion of the stale own link. Official national profile confirms exact venue, telephone and email.",
+          "sources": [
+            "https://www.orthodoxjapan.jp/annai/t-odawara.html"
+          ]
+        },
+        {
+          "ids": [
+            "jp-fukuoka-parish",
+            "jp-kumamoto-mission"
+          ],
+          "detail": "The regional site styles itself as Fukuoka's and the Kyushu district's own, and names Kumamoto as a Fukuoka mission. Separate older legal corporation named Kumamoto does not supersede current canonical listing.",
+          "sources": [
+            "https://www.ocj-kyushu.com/"
+          ]
+        },
+        {
+          "ids": [
+            "jp-kagoshima-parish"
+          ],
+          "detail": "Western diocesan roster and the current Kyushu website both give postcode 892-0848 at the exact known venue.",
+          "sources": [
+            "https://www.orthodox-jp.com/westjapan/churchlist.htm",
+            "https://www.ocj-kyushu.com/"
+          ]
+        },
+        {
+          "ids": [
+            "jp-fukuoka-parish"
+          ],
+          "detail": "The official Kyushu site explicitly identifies the Fukuoka church as the administrative office of the Kyushu District (九州管区), with seven Kyushu prefectures and Yamaguchi in its area. A future administrative pass can add this genuine district below jp-west while keeping Fukuoka and its current mission distinct.",
+          "sources": [
+            "https://www.ocj-kyushu.com/"
+          ]
+        }
+      ],
+      "held": [
+        {
+          "name": "Nemuro outreach",
+          "detail": "Kushiro lists two rounds of home prayers annually and no regular public Liturgy. Avoid a visitor location or personal address.",
+          "sources": [
+            "https://www.orthodoxjp.com/kushiro/loca.php"
+          ]
+        },
+        {
+          "name": "Miyazaki gathering",
+          "detail": "Western roster names it as a district gathering and refers callers to the Fukuoka priest. Fukuoka's current schedules and official Kyushu map list four worship venues and omit Miyazaki. Await confirmation of when public worship occurs.",
+          "sources": [
+            "https://www.orthodox-jp.com/westjapan/churchlist.htm",
+            "https://www.ocj-kyushu.com/"
+          ]
+        },
+        {
+          "name": "Hiroshima, Okutama, Sogei, and Hikata addresses",
+          "detail": "The church lists correspondence at Osaka or Ichinoseki only. The Hiroshima venue changes. The others have visiting ministry and private or unpublished prayer locations.",
+          "sources": [
+            "https://www.orthodoxjapan.jp/annai/n-hiroshima.html",
+            "https://www.orthodoxjapan.jp/annai/h-okutama.html",
+            "https://www.orthodoxjapan.jp/annai/h-sogei.html",
+            "https://www.orthodoxjapan.jp/annai/h-hikata.html"
+          ]
+        }
+      ]
+    },
+    "jp-kyushu-district": {
+      "checked": "2026-12-16",
+      "district": "jp-west-kyushu-district",
+      "note": "Separate from the parish because the parish explicitly houses the Kyushu District office. The first-party parish/district site lists four worship locations, naming Kumamoto as a mission of Fukuoka. The district is below the Western Diocese, not a separate diocesan see. Put the district before the three direct parish declarations and Fukuoka before Kumamoto. No independent Miyazaki body is assigned until the current site schedule confirms it.",
+      "sources": [
+        "https://www.ocj-kyushu.com/",
+        "https://www.ocj-kyushu.com/contact/",
+        "https://www.orthodox-jp.com/westjapan/churchlist.htm"
+      ]
+    }
   }
 }

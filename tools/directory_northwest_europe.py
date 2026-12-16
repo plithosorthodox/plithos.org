@@ -611,7 +611,7 @@ def build():
     # this shared branch remains the one owner of the Georgian payload.
     parent = "georgia"
     payload = payloads[parent]
-    countries[parent].add("AZ")
+    countries[parent].update(("AZ", "GE"))
     for row in directory_azerbaijan.DIRECT_GEORGIA_ROWS:
         row_id = row.get("id")
         if not row_id or row_id in row_ids:
@@ -620,6 +620,12 @@ def build():
             raise ValueError("%s is not an Azerbaijani Georgian row" % row_id)
         row_ids.add(row_id)
         payload["rows"].append(directory_azerbaijan.clean(row))
+    for source in directory_georgia_country.DIRECT_GEORGIA_ROWS:
+        row = directory_georgia_country.clean(source)
+        if row["id"] in row_ids or row["parent"] != parent or row["country"] != "GE":
+            raise ValueError("%s is not a Georgian patriarchal row" % row["id"])
+        row_ids.add(row["id"])
+        payload["rows"].append(row)
     # Lebanon's two patriarchal monasteries answer directly to Antioch, and
     # the Younes shrine hangs beneath Balamand. Sweden already owns the shared
     # Antioch branch, so append these exact direct bodies to that one payload.
@@ -712,9 +718,9 @@ def build():
         else:
             payload["countries"] = scope
     row_count = sum(len(p["rows"]) for p in payloads.values())
-    if len(payloads) != 496 or row_count != 40464:
+    if len(payloads) != 497 or row_count != 40478:
         raise ValueError(
-            "combined country branches must publish 496 parents and 40464 "
+            "combined country branches must publish 497 parents and 40478 "
             "rows, got %d parents and %d rows" %
             (len(payloads), row_count))
     return dict(sorted(payloads.items()))

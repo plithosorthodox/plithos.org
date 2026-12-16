@@ -9312,6 +9312,94 @@ ROWS['sr-zvornik-tuzla'].extend([
     },
 ])
 
+ROWS['sr-zvornik-tuzla'][0:0] = [
+    {
+        'id': 'ba-sr-zt-tuzla-deanery',
+        'parent': 'sr-zvornik-tuzla',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Tuzla Deanery',
+        'local': 'Архијерејско намјесништво тузланско',
+        'seat': 'Lopare',
+        'country': 'BA',
+        'address': ['Cara Dušana 122', '75240 Lopare', 'Bosnia and Herzegovina'],
+        'sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko',
+         'https://www.eparhijazt.com/eparhija/namjesnistva'],
+        'checked': '2026-12-16',
+        'phones': ['+387 65 275 203'],
+        'emails': ['spasojar@mail.ru'],
+        'contact_sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko'],
+        'contact_checked': '2026-12-16',
+    },
+]
+
+ROWS['sr-zvornik-tuzla'].extend([
+    {
+        'id': 'ba-sr-zt-tuzla-dormition-cathedral',
+        'parent': 'ba-sr-zt-parish-361',
+        'kind': 'parish',
+        'rank': 'Cathedral',
+        'country': 'BA',
+        'name': 'Cathedral of the Dormition of the Theotokos',
+        'local': 'Саборни храм Успења Пресвете Богородице',
+        'seat': 'Tuzla',
+        'address': ['Đorđa Mihajlovića 3', '75000 Tuzla', 'Bosnia and Herzegovina'],
+        'sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/tuzla-saborni-hram-uspenja-presvete-bogorodice-1-parohija',
+         'https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/tuzla-saborni-hram-uspenja-presvete-bogorodice-2-parohija',
+         'https://tourism-tk.ba/wp-content/uploads/2024/01/broshura-tuzlanski-eng.pdf#page=18'],
+        'checked': '2026-12-16',
+        'phones': ['+387 35 255 487', '+387 66 195 303'],
+        'emails': ['slavisa.tubin91@gmail.com'],
+        'contact_sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/tuzla-saborni-hram-uspenja-presvete-bogorodice-2-parohija',
+         'https://www.eparhijazt.com/sr/363.tuzla-ndash-saborni-hram-uspenja-presvete-bogorodice2-parohija.html'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'ba-sr-zt-lopare-protection-theotokos-church',
+        'parent': 'ba-sr-zt-parish-4747',
+        'kind': 'parish',
+        'rank': 'Church',
+        'country': 'BA',
+        'name': 'Church of the Protection of the Theotokos',
+        'local': 'Храм Покрова Пресвете Богородице',
+        'seat': 'Lopare',
+        'sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/loparska',
+         'https://www.eparhijazt.com/vijesti/vijesti-iz-eparhije/lopare-hram-pokrova-presvete-bogorodice',
+         'https://mapcarta.com/W741914191'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'ba-sr-zt-sockovac-wooden-chapel',
+        'parent': 'ba-sr-zt-parish-4803',
+        'kind': 'parish',
+        'rank': 'Chapel',
+        'country': 'BA',
+        'name': 'Wooden Chapel in Sočkovac',
+        'local': 'Дрвена богомоља у Сочковцу',
+        'seat': 'Sočkovac, Petrovo',
+        'sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/karanovacko-sockovacka/filijalni-hram-sockovac',
+         'https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/karanovacko-sockovacka'],
+        'checked': '2026-12-16',
+        'notes': ('The diocese records services here while the Church of Saints Constantine and Helen is '
+         'under construction.'),
+    },
+    {
+        'id': 'ba-sr-zt-gornje-dubrave-saint-procopius-military-chapel',
+        'parent': 'ba-sr-zt-tuzla-deanery',
+        'kind': 'parish',
+        'rank': 'Chapel',
+        'country': 'BA',
+        'name': 'Military Chapel of Saint Procopius',
+        'local': 'Војна капела Светог великомученика Прокопија',
+        'seat': 'Gornje Dubrave, Živinice',
+        'sources': ['https://www.eparhijazt.com/sr/4659.kasarna-i-aerodrom-dubrave---tuzla.html',
+         'https://www.mod.gov.ba/afoto2016/16072025%20Bilten%20broj%2027%20B.pdf#page=47',
+         'https://www.eparhijazt.com/uploads/myfiles/istocnik-47-f.pdf#page=41'],
+        'checked': '2026-12-16',
+        'notes': 'Military chapel at Dubrave barracks.',
+    },
+])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_bosnia_montenegro_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -9329,6 +9417,7 @@ for _parent in ("sr-bihac-petrovac", "sr-banja-luka"):
 _zvornik_rows = ROWS["sr-zvornik-tuzla"]
 for _id in (
     "ba-sr-zt-parish-202-site-filijalni-hram-jelanjska",
+    "ba-sr-zt-parish-339-site-filijalni-hram-mirosavci",
     "ba-sr-zt-parish-99-site-hram-uspenja-presvete-bogorodice",
 ):
     _site = _contact_rows[_id]
@@ -9358,7 +9447,7 @@ EXPECTED = {
     "sr-milesevo": 19,
     "sr-montenegro-littoral": 189,
     "sr-zahumlje-herzegovina": 96,
-    "sr-zvornik-tuzla": 619,
+    "sr-zvornik-tuzla": 624,
 }
 
 

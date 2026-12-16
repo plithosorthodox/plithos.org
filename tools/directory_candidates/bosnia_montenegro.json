@@ -4526,6 +4526,512 @@
           ]
         }
       ]
+    },
+    "ba-zvornik-tuzla-tuzla-contacts": {
+      "v": 1,
+      "country": "BA",
+      "checked": "2026-12-16",
+      "scope": "Tuzla Deanery parish and monastery contacts, Diocese of Zvornik and Tuzla",
+      "official_roster": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko",
+      "counts": {
+        "linked_parishes": 24,
+        "parish_updates": 24,
+        "monastery_updates": 3,
+        "new_rows": 1,
+        "distinct_phones": 28,
+        "distinct_emails": 15,
+        "exact_monastery_own_sites": 1
+      },
+      "records": [
+        {
+          "id": "ba-sr-zt-parish-331",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/brijesnicko-tumarska",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-332",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/dubnicka",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-334",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/zivinicko-podgajevska",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-335",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/jasenicko-potpecka",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-337",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/kakmuska",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-4803",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/karanovacko-sockovacka",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-338",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/kladanjska",
+          "phones": 2,
+          "emails": 0
+        },
+        {
+          "id": "ba-sr-zt-parish-4747",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/loparska",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-339",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/mackovac-hram-rodjenja-presvete-bogorodice-1-parohija",
+          "phones": 2,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-341",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/mackovac-hram-rodjenja-presvete-bogorodice-2-parohija",
+          "phones": 2,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-343",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/ozrenska",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-347",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/osmacka",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-349",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/papracka",
+          "phones": 2,
+          "emails": 0
+        },
+        {
+          "id": "ba-sr-zt-parish-350",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/petrovljanska",
+          "phones": 2,
+          "emails": 0
+        },
+        {
+          "id": "ba-sr-zt-parish-351",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/piperska",
+          "phones": 2,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-353",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/pozarnicka",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-354",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/pribojska",
+          "phones": 1,
+          "emails": 0
+        },
+        {
+          "id": "ba-sr-zt-parish-356",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/puracicka",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-358",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/rastosnicka",
+          "phones": 1,
+          "emails": 0
+        },
+        {
+          "id": "ba-sr-zt-parish-359",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/tobutska",
+          "phones": 2,
+          "emails": 0
+        },
+        {
+          "id": "ba-sr-zt-parish-361",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/tuzla-saborni-hram-uspenja-presvete-bogorodice-1-parohija",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-363",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/tuzla-saborni-hram-uspenja-presvete-bogorodice-2-parohija",
+          "phones": 2,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-365",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/caparde",
+          "phones": 1,
+          "emails": 0
+        },
+        {
+          "id": "ba-sr-zt-parish-366",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/spionicka",
+          "phones": 1,
+          "emails": 1
+        }
+      ],
+      "decisions": [
+        "The live deanery identifies the dean as Spasoja Radovanović and gives the office in Lopare; the 2026 March event and older roster copy identify his predecessor Miloš Trišić. Use the current contact and address.",
+        "The live page links 24 individual parish profiles although its older prose says 23.",
+        "Parish seats identify the active parish church locality. Listed office contact addresses for administered parishes can be in a different municipality, including Kladanj, Požarnica, Rastošnica, and Jasenica.",
+        "The Petrovo profile gives an initial Cyrillic ј inside an otherwise Latin Gmail address. There is no independent exact address confirmation. Held the email rather than silently replacing the letter.",
+        "The updated Papraća diocesan profile and exact monastery website corroborate the new monastery phone and email. The parish associated with that church publishes a distinct parish contact separately.",
+        "Tuzla deanery's official roster explicitly includes Ozren, Papraća and Rožanj monasteries administratively, so those stable entries are moved beneath it. Gornji Mačkovac will be reconciled separately with the venue batch after its 2026 monastery status change.",
+        "The historic spctuzla.org address timed out over HTTP and HTTPS. A venue or parish website is recorded only where a current organizational page could be verified."
+      ]
+    },
+    "ba-zvornik-tuzla-tuzla-venues": {
+      "v": 1,
+      "country": "BA",
+      "checked": "2026-12-16",
+      "scope": "Tuzla Deanery physical venue verification",
+      "counts": {
+        "updated": 43,
+        "added": 4,
+        "existing_venue_classification_corrections": 1,
+        "corrected_filial_parents": 2
+      },
+      "decisions": [
+        "Tuzla's Dormition Cathedral and Protection of the Theotokos Church in Lopare did not have independent venue rows in the current shard. Preserve the separate parish bodies and add the physical venues.",
+        "The 2026 Tuzla official deanery roster and the first Mačkovac parish priest's November statement establish the women's monastery at the former Saint Sisoes affiliated church. Preserve the existing worship-site ID and reparent/reclassify that single row under the deanery.",
+        "Use the live linked profiles for the current assignment of the Jablanica affiliate to First Mačkovac and Mirosavci affiliate to Second Mačkovac. Update stable venue IDs' parents without changing IDs.",
+        "The existing Mezgaja Kose venue record is retained and linked to the July 2026 consecration. Its secular municipality is Ugljevik and the church is in Tobut parish.",
+        "Sočkovac's diocesan profile distinguishes the main church under construction from the temporary wooden worship site existing since 1993 in front of it. Retain the main church's established record and add the recurring place of worship. A wooden chapel elsewhere in Karanovac was destroyed in 2003 and is not this venue.",
+        "The Dubrave military chapel is separately documented by the diocese and the Bosnia and Herzegovina Ministry of Defence. The directory identifies it as a military chapel and gives its geographic settlement only.",
+        "The two small chapels inside the Tuzla cathedral are mentioned as ongoing conversion works. No worship opening found. The November 2026 Gornji Piperi Saints Cosmas and Damian foundation blessing and the under-construction church at Busija are held outside the ready packet.",
+        "Only the Krtova parish filial profile and a foundation blessing were confirmed. The existing Krtova entry remains with exact name and locality. No status upgrade or services inferred.",
+        "The historical Živinice parish-house Theotokos chapel has no current supporting worship evidence. The nearby current Podgajevi church and Gornje Dubrave military chapel are distinct."
+      ],
+      "held_leads": [
+        {
+          "name": "Two chapels in Tuzla Dormition Cathedral",
+          "location": "Tuzla",
+          "reason": "Conversion/fresco work referenced, no current worship attestation.",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/tuzla-saborni-hram-uspenja-presvete-bogorodice-1-parohija"
+        },
+        {
+          "name": "Saints Cosmas and Damian",
+          "location": "Gornji Piperi, Lopare",
+          "reason": "Foundation blessed November 2026; no open venue.",
+          "source": "https://www.eparhijazt.com/vijesti/bogosluzena/mitropolit-fotije-osvestao-temele-hrama-u-gornim-piperima"
+        },
+        {
+          "name": "Translation of the Relics of Saint Stephen the Archdeacon",
+          "location": "Busija, Majevica",
+          "reason": "Church under construction in June 2026. Latest source did not establish public worship.",
+          "source": "https://www.eparhijazt.com/vijesti/prijemi-i-posjete/mitropolit-fotije-posetio-majevicu-inicijativa-za-proglasenje-manastira-u-gornjem-mackovcu-i-obilazak-radova-na-busiji"
+        },
+        {
+          "name": "Proposed monastery near Gornja Skakava",
+          "location": "Stjepkovica, Brčko District",
+          "reason": "Donor reports construction and planned transfer to Serbian Orthodox Church. Current diocesan acceptance and worship not verified.",
+          "source": "https://www.glassrpske.com/cir/novosti/drustvo/zaduzbina-koja-nice-iz-najveceg-bola-zivan-kod-brckog-gradi-manastir-u-spomen-sinu/654165"
+        }
+      ],
+      "coverage": [
+        {
+          "id": "ba-sr-zt-parish-331-site-hram-presvete-trojice-u-tumarama",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/brijesnicko-tumarska"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-332-site-hram-svetih-pravednih-joakima-i-ane-u-dubnici",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/dubnicka",
+            "https://eparhijazt.com/sr/news/vijesti-iz-eparhije/4126.slava-hrama-u-dubnici-%E2%80%93-sveti-joakim-i-ana.html"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-334-site-hram-silaska-svetog-duha-na-apostole-u-podgajevima",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/zivinicko-podgajevska"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-335-site-hram-svetih-apostola-petra-i-pavla-u-jasenici-kod-srebrenika",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/jasenicko-potpecka"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-337-site-hram-presvete-trojice-u-kakmuzu",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/kakmuska"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-4803-site-hram-svetog-proroka-ilije-u-karanovcu",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/karanovacko-sockovacka",
+            "https://www.eparhijazt.com/sr/news/vijesti-iz-eparhije/-/8496.bratski-sastanak-svestenstva-arhijerejskog-namjesnistva-tuzlanskog.html"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-338-site-hram-svetog-velikomucenika-dimitrija-u-kladnju",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/kladanjska"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-339-site-hram-rodjenja-presvete-bogorodice-u-mackovcu",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/mackovac-hram-rodjenja-presvete-bogorodice-1-parohija",
+            "https://eparhijazt.com/sr/news/vijesti-iz-eparhije/bogosluzenja/5677.episkop-fotije-sretenje-nas-vraca-jedne-drugima.html"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-343-site-hram-rodjenja-presvete-bogorodice-u-porjecini",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/ozrenska"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-347-site-hram-presvete-trojice-u-osmacima",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/osmacka"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-350-site-hram-pokrova-presvete-bogorodice-u-petrovu",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/petrovljanska"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-351-site-hram-svetog-jovana-krstitelja-u-piperima",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/piperska"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-353-site-hram-vaznesenja-gospodnjeg-u-pozarnici",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/pozarnicka",
+            "https://www.eparhijazt.com/vijesti/bogosluzena/ilindanski-sabor-u-pozarnici-molitva-i-nada-za-povratak"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-354-site-hram-rodjenja-presvete-bogorodice-u-priboju",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/pribojska",
+            "https://www.eparhijazt.com/vijesti/bogosluzena/mitropolit-fotije-sluzio-u-priboju-i-porucio-da-je-stradalnicki-put-srba-plod-odabira-pravoslavne-vere"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-356-site-hram-svetoga-proroka-ilije-u-puracicu",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/puracicka"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-358-site-hram-svetog-velikomucenika-kneza-lazara-u-rastosnici",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/rastosnicka"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-359-site-hram-svetog-jovana-krstitelja-u-tobutu-zacece-sv-jovana-krstitelja",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/tobutska"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-365-site-hram-svete-velikomucenice-marine-u-capardama",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/caparde"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-366-site-hram-uspenja-presvete-bogorodice-u-spionici",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/spionicka"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-332-site-filijalni-hram-jeginov-lug",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/dubnicka/filijalni-hram-jeginov-lug"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-335-site-filijalni-hram-stari-hram-jasenica",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/jasenicko-potpecka/filijalni-hram-stari-hram-jasenica"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-335-site-filijalni-hram-potpec",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/jasenicko-potpecka/filijalni-hram-potpec"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-335-site-filijalni-hram-srednja-dragunja",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/jasenicko-potpecka/filijalni-hram-srednja-dragunja"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-4803-site-filijalni-hram-sockovac",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/karanovacko-sockovacka/filijalni-hram-sockovac"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-339-site-filijalni-hram-mirosavci",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/mackovac-hram-rodjenja-presvete-bogorodice-2-parohija/filijalni-hram-mirosavci"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-341-site-filijalni-hram-jablanica",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/mackovac-hram-rodjenja-presvete-bogorodice-1-parohija/filijalni-hram-jablanica"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-343-site-filijalni-hram-brezici",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/ozrenska/filijalni-hram-brezici",
+            "https://petrovo.ba/2026/09/27/slava-hrama-u-brezicima-okupila-vjerni-narod/?prevod=cir"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-343-site-filijalni-hram-bajkovac",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/ozrenska/filijalni-hram-bajkovac",
+            "https://www.glassrpske.com/cir/novosti/drustvo/donatorska-vecera-za-izgradnju-crkve-u-bajkovcu/90476"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-347-site-filijalni-hram-rakino-brdo",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/osmacka/filijalni-hram-rakino-brdo"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-351-site-filijalni-hram-brusnica",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/piperska/filijalni-hram-brusnica",
+            "https://anurs.org/public/data/images/news/Predrag_Puzovic_bibliografija.pdf#page=27"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-351-site-filijalni-hram-vakuf",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/piperska/filijalni-hram-vakuf"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-351-site-filijalni-hram-lukavica",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/piperska/filijalni-hram-lukavica",
+            "https://mitropolija.com/2014/07/28/u-lukavici-na-majevici-osvestana-novopodignuta-crkva/"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-351-site-filijalni-hram-miladici",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/piperska/filijalni-hram-miladici"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-354-site-filijalni-hram-potras",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/pribojska/filijalni-hram-potras"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-354-site-filijalni-hram-peljave",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/pribojska/filijalni-hram-peljave"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-356-site-filijalni-hram-krtova",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/puracicka/filijalni-hram-krtova"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-359-site-filijalni-hram-labucka",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/tobutska/filijalni-hram-labucka"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-359-site-filijalni-hram-mezgraja-kose",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/tobutska/filijalni-hram-mezgraja-kose",
+            "https://eparhijazt.com/sr/news/vijesti-iz-eparhije/bogosluzenja/8701.mitropolit-fotije-osvestao-hram-svete-trojice-u-mezgraji-kose.html"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-361-site-filijalni-hram-trnovac-groblje",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/tuzla-saborni-hram-uspenja-presvete-bogorodice-1-parohija/filijalni-hram-trnovac-groblje"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-363-site-filijalni-hram-crno-blato",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/tuzla-saborni-hram-uspenja-presvete-bogorodice-2-parohija/filijalni-hram-crno-blato"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-366-site-filijalni-hram-donje-srnice",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/spionicka/filijalni-hram-donje-srnice"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-366-site-filijalni-hram-groblje-srnice",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/spionicka/filijalni-hram-groblje-srnice"
+          ]
+        },
+        {
+          "id": "ba-sr-zt-parish-341-site-filijalni-hram-gornji-mackovac",
+          "sources": [
+            "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko",
+            "https://www.eparhijazt.com/eparhija/namjesnistva/mackovac-hram-rodjenja-presvete-bogorodice-2-parohija/filijalni-hram-gornji-mackovac",
+            "https://infobijeljina.com/vijesti/donacija-slavenka-ristica-manastiru-u-gornjem-mackovcu--obezbijedjene-prostorije-za-okupljanje-parohijana"
+          ]
+        }
+      ]
+    },
+    "ba-zvornik-tuzla-karanovac-site": {
+      "v": 1,
+      "country": "BA",
+      "checked": "2026-12-16",
+      "scope": "Additional verification in Karanovac, Tuzla Deanery",
+      "notes": [
+        "The live parish/venue site names the Church of Saint Elijah, records its own service schedule and site location, and identifies the same parish priest and phone published by the diocese. The church venue's direct contact matches the parish record. The stale deanery officer details further down the contact page are excluded."
+      ],
+      "sources": [
+        "https://crkva-karanovac.simdif.com/",
+        "https://crkva-karanovac.simdif.com/contact.html",
+        "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/karanovacko-sockovacka"
+      ]
     }
   }
 }
