@@ -627,6 +627,26 @@ ROWS['ge-western-europe'].extend([
     },
 ])
 
+ROWS['ro-western-europe'][0:0] = [
+    {
+        'id': 'ro-switzerland-deanery',
+        'parent': 'ro-western-europe',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Romanian Orthodox Deanery of Switzerland',
+        'local': 'Protoieria Elveției',
+        'country': 'CH',
+        'sources': ['https://www.mitropolia.eu/ro/site/76/',
+         'https://basilica.ro/parintii-si-bunicii-se-roaga-in-cer-ca-romanii-din-diaspora-sa-rodeasca-crestin-si-ortodox-protopopul-elvetiei/',
+         'https://www.biserica-luzern.ch/contact/'],
+        'checked': '2026-12-16',
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.mitropolia.eu/ro/site/76/', 'https://www.biserica.ch/contact/'],
+        'phones': ['+41 79 689 18 17'],
+        'emails': ['diaconu.adrian@gmail.com'],
+    },
+]
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_switzerland_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -649,7 +669,7 @@ EXPECTED = {
     "ep-switzerland": 14,
     "ge-western-europe": 4,
     "mk-europe": 3,
-    "ro-western-europe": 17,
+    "ro-western-europe": 18,
     "ru-great-britain-and-western-europe-rocor": 11,
     "ru-korsun": 7,
     "russia": 1,
@@ -690,7 +710,7 @@ def build():
             if item.get("parent") not in branch_seen:
                 raise ValueError("%s hangs off an unknown branch parent: %s" %
                                  (row_id, item.get("parent")))
-            if item.get("kind") not in ("parish", "monastery"):
+            if item.get("kind") not in ("diocese", "parish", "monastery"):
                 raise ValueError("%s has unsupported kind: %s" %
                                  (row_id, item.get("kind")))
             if item.get("country") != "CH":
@@ -717,7 +737,7 @@ def build():
         raise ValueError("Switzerland parent counts changed: %r" % actual)
     row_ids = {item["id"] for source_rows in ROWS.values()
                for item in source_rows}
-    if set(ENGLISH_NAMES) != row_ids or len(ENGLISH_NAMES) != 79:
+    if set(ENGLISH_NAMES) != row_ids or len(ENGLISH_NAMES) != 80:
         raise ValueError("Switzerland English name coverage changed")
     return payloads
 

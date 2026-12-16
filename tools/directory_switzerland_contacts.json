@@ -1,4 +1,661 @@
 {
+  "ch-bg-geneva-nativity-theotokos": {
+    "site": "https://bgorthodoxe-ge.ch/",
+    "seat": "Geneva",
+    "locality": "Genève",
+    "address": [
+      "Temple de la Madeleine, Rue de la Madeleine 15",
+      "1204 Genève"
+    ],
+    "address_source": "https://espace-madeleine.ch/index.php/fr/qui-sommes-nous/liens",
+    "sources": [
+      "https://bgorthodoxe-ge.ch/fr/events.html",
+      "https://espace-madeleine.ch/index.php/fr/qui-sommes-nous/liens",
+      "https://espace-madeleine.ch/index.php/fr/eglise-ouverte/partenaires-all"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://bgorthodoxe-ge.ch/fr/contact.html"
+    ],
+    "phones": [
+      "+49 173 205 64 16"
+    ],
+    "emails": [
+      "geneve@bgorthodoxe-ge.ch"
+    ]
+  },
+  "ch-bg-zurich-saint-george": {
+    "seat": "Zürich",
+    "locality": "Leimbach",
+    "sources": [
+      "https://www.mfa.bg/embassies/switzerland/news/46801",
+      "https://orthodoxie.ch/de/deutsch/verzeichnis/zurich-bulgarische-kirche/",
+      "https://www.orthodoxie-zuerich.ch/mitglieder/bulgarisch-orthodoxe-kirche-heiliger-georg/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.orthodoxie-zuerich.ch/mitglieder/bulgarisch-orthodoxe-kirche-heiliger-georg/",
+      "https://www.orthodoxie-zuerich.ch/aktuell/4914/",
+      "https://www.ref-sh.ch/dok/52966#page=10"
+    ],
+    "phones": [
+      "+41 76 259 14 70"
+    ],
+    "emails": [
+      "jordanpashev@yahoo.com"
+    ]
+  },
+  "ch-ep-bern-presentation-theotokos": {
+    "site": "https://www.grgb.ch/ekklisia.html",
+    "seat": "Bern",
+    "locality": "Bern",
+    "address": [
+      "Katholische Kapelle Inselspital, Rosenbühlgasse 28",
+      "3010 Bern"
+    ],
+    "address_source": "https://www.insel.ch/fileadmin/Inselspital/Situationsplan/0386676_Situationsplan_A3.pdf#page=2",
+    "sources": [
+      "https://www.grgb.ch/ekklisia.html",
+      "https://www.insel.ch/fileadmin/Inselspital/Situationsplan/0386676_Situationsplan_A3.pdf#page=2",
+      "https://dioceseorthodoxe.ch/bern/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://dioceseorthodoxe.ch/bern/"
+    ],
+    "phones": [
+      "+41 76 255 82 40"
+    ]
+  },
+  "ch-ep-bissone-theophany-nektarios": {
+    "seat": "Bissone",
+    "locality": "Bissone",
+    "address": [
+      "Chiesa di San Rocco, Piazza Francesco Borromini 1-3",
+      "6816 Bissone"
+    ],
+    "address_source": "https://comunita-ellenica.ch/it/parrocchia/",
+    "sources": [
+      "https://comunita-ellenica.ch/it/parrocchia/",
+      "https://dioceseorthodoxe.ch/greek-orthodoxe-parish-of-titus/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://dioceseorthodoxe.ch/greek-orthodoxe-parish-of-titus/"
+    ],
+    "phones": [
+      "+41 76 574 96 41"
+    ],
+    "emails": [
+      "p.fanourios@hotmail.com"
+    ]
+  },
+  "ch-ep-chambesy-apostle-paul": {
+    "seat": "Chambésy",
+    "locality": "Chambésy",
+    "address": [
+      "Église Saint-Paul, Chemin des Cornillons 12",
+      "1292 Chambésy"
+    ],
+    "address_source": "https://dioceseorthodoxe.ch/geneva/",
+    "sources": [
+      "https://centreorthodoxe.org/eglise-saint-paul/",
+      "https://dioceseorthodoxe.ch/geneva/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://dioceseorthodoxe.ch/geneva/"
+    ],
+    "phones": [
+      "+41 22 755 39 35"
+    ],
+    "emails": [
+      "bkotrotsios@yahoo.fr"
+    ]
+  },
+  "ch-ep-chambesy-catherine-trinity": {
+    "site": "https://saintecatherine.ch/",
+    "seat": "Chambésy",
+    "locality": "Chambésy",
+    "address": [
+      "Crypte de l'église Saint-Paul, Chemin des Cornillons 12",
+      "1292 Chambésy"
+    ],
+    "address_source": "https://saintecatherine.ch/contact/",
+    "sources": [
+      "https://saintecatherine.ch/contact/",
+      "https://dioceseorthodoxe.ch/geneva/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://saintecatherine.ch/contact/",
+      "https://dioceseorthodoxe.ch/geneva/"
+    ],
+    "phones": [
+      "+41 76 223 57 01"
+    ],
+    "emails": [
+      "p.alexandre@saintecatherine.ch"
+    ]
+  },
+  "ch-ep-chavornay-nativity-theotokos": {
+    "sources": [
+      "https://nativitedelamerededieu.ch/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://nativitedelamerededieu.ch/"
+    ],
+    "phones": [
+      "+41 79 395 41 39"
+    ]
+  },
+  "ch-ep-chene-bourg-john-forerunner": {
+    "seat": "Chêne-Bourg",
+    "locality": "Chêne-Bourg",
+    "sources": [
+      "https://orthodoxie.ch/p/chene-bourg-paroisse-roumaine/",
+      "https://dioceseorthodoxe.ch/geneva/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://dioceseorthodoxe.ch/geneva/"
+    ],
+    "phones": [
+      "+41 22 734 25 13"
+    ]
+  },
+  "ch-ep-fribourg-protection-silouan": {
+    "seat": "Fribourg",
+    "locality": "Fribourg",
+    "address": [
+      "Rue du Botzet 2",
+      "1700 Fribourg"
+    ],
+    "address_source": "https://www.unifr.ch/orthodoxia/fr/zentrum/direktorium/quenot.html",
+    "sources": [
+      "https://www.unifr.ch/orthodoxia/fr/zentrum/direktorium/quenot.html",
+      "https://dioceseorthodoxe.ch/fribourg/",
+      "https://orthodoxie.ch/wp-content/uploads/2026/04/fribourg.pdf#page=1"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://dioceseorthodoxe.ch/fribourg/",
+      "https://orthodoxie.ch/wp-content/uploads/2026/04/fribourg.pdf#page=1"
+    ],
+    "phones": [
+      "+41 76 460 73 69",
+      "+41 26 912 66 05"
+    ],
+    "emails": [
+      "p.michelquenot@sunrise.ch"
+    ]
+  },
+  "ch-ep-lausanne-saint-gerasimos": {
+    "sources": [
+      "https://dioceseorthodoxe.ch/lausanne/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://dioceseorthodoxe.ch/lausanne/"
+    ],
+    "phones": [
+      "+41 21 728 71 71"
+    ]
+  },
+  "ch-ep-magenwil-nativity-calinic-paisios": {
+    "seat": "Mägenwil",
+    "locality": "Mägenwil",
+    "site": "https://www.bisericaortodoxabaden.ch/",
+    "address": [
+      "Hauptstrasse 26",
+      "5506 Mägenwil"
+    ],
+    "address_source": "https://www.bisericaortodoxabaden.ch/contact",
+    "sources": [
+      "https://dioceseorthodoxe.ch/baden/",
+      "https://www.bisericaortodoxabaden.ch/contact",
+      "https://www.bisericaortodoxabaden.ch/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.bisericaortodoxabaden.ch/",
+      "https://www.bisericaortodoxabaden.ch/contact"
+    ],
+    "phones": [
+      "+41 77 987 41 64",
+      "+41 76 430 35 70"
+    ],
+    "emails": [
+      "vpur@swissonline.ch"
+    ]
+  },
+  "ch-ep-massagno-theophany-nektarios": {
+    "seat": "Massagno",
+    "locality": "Massagno",
+    "address": [
+      "Chiesa di Sant'Antonio di Gerso, Via Selva",
+      "6900 Massagno"
+    ],
+    "address_source": "https://comunita-ellenica.ch/it/parrocchia/",
+    "sources": [
+      "https://dioceseorthodoxe.ch/greek-orthodoxe-parish-of-titus/",
+      "https://comunita-ellenica.ch/it/parrocchia/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ch-ep-munchenstein-holy-wisdom": {
+    "seat": "Münchenstein",
+    "locality": "Münchenstein",
+    "sources": [
+      "https://www.agiasofia.ch/",
+      "https://dioceseorthodoxe.ch/basel/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.agiasofia.ch/",
+      "https://dioceseorthodoxe.ch/basel/"
+    ],
+    "phones": [
+      "+41 61 411 40 91",
+      "+41 61 411 40 93"
+    ],
+    "emails": [
+      "ekklisiabasel@gmail.com"
+    ]
+  },
+  "ch-ep-olten-saint-george": {
+    "seat": "Olten",
+    "locality": "Olten",
+    "address": [
+      "Kapuzinerklosterkirche, Klosterplatz 8",
+      "4600 Olten"
+    ],
+    "address_source": "https://kloster-olten.org/",
+    "sources": [
+      "https://www.olten.ch/_docn/6683540/26-02-02-pr-Kloster-Musikschule-Beschluss-Verpflichtungskredit_ext.pdf#page=1",
+      "https://kloster-olten.org/",
+      "https://dioceseorthodoxe.ch/olten/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://dioceseorthodoxe.ch/olten/"
+    ],
+    "phones": [
+      "+41 76 574 96 41"
+    ],
+    "emails": [
+      "p.fanourios@hotmail.com"
+    ]
+  },
+  "ch-ep-st-gallen-constantine-helen": {
+    "sources": [
+      "https://dioceseorthodoxe.ch/st-gallen/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://dioceseorthodoxe.ch/st-gallen/"
+    ],
+    "phones": [
+      "+41 71 278 17 08",
+      "+41 76 318 01 45"
+    ],
+    "emails": [
+      "damaskinosk@yahoo.com"
+    ]
+  },
+  "ch-ep-zurich-saint-demetrios": {
+    "sources": [
+      "https://orthodoxie.ch/de/deutsch/verzeichnis/zuerich-griechisch-orthodoxe-kirche/",
+      "https://dioceseorthodoxe.ch/zurich/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://dioceseorthodoxe.ch/zurich/"
+    ],
+    "phones": [
+      "+41 44 361 31 26",
+      "+41 44 361 40 80"
+    ]
+  },
+  "ch-ro-bern-george-mary-arsenie": {
+    "site": "https://biserica-ortodoxa-berna.ch/",
+    "sources": [
+      "https://www.mitropolia.eu/ro/site/172/",
+      "https://biserica-ortodoxa-berna.ch/contact/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://biserica-ortodoxa-berna.ch/contact/"
+    ],
+    "phones": [
+      "+41 78 631 76 48"
+    ],
+    "emails": [
+      "parohia.berna@gmail.com",
+      "laurentiuprecup@yahoo.de"
+    ],
+    "parent": "ro-switzerland-deanery"
+  },
+  "ch-ro-chambesy-resurrection": {
+    "parent": "ro-switzerland-deanery"
+  },
+  "ch-ro-chur-parascheva": {
+    "site": "https://ch.biserica-romana.at/",
+    "address": [
+      "Kirche St. Luzi, Alte Schanfiggerstrasse 9",
+      "7000 Chur"
+    ],
+    "address_source": "https://ch.biserica-romana.at/",
+    "sources": [
+      "https://www.mitropolia.eu/ro/site/172/",
+      "https://ch.biserica-romana.at/",
+      "https://www.chur.ch/kirchen/7362"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ch.biserica-romana.at/",
+      "https://www.mitropolia.eu/ro/site/172/"
+    ],
+    "phones": [
+      "+41 76 700 91 07"
+    ],
+    "emails": [
+      "churstgallen@mitropolia.eu",
+      "mereub@yahoo.com"
+    ],
+    "parent": "ro-switzerland-deanery"
+  },
+  "ch-ro-corcelles-trinity-nektarios": {
+    "sources": [
+      "https://www.mitropolia.eu/ro/site/172/",
+      "https://eglise-orthodoxe-neuchatel.ch/contact/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eglise-orthodoxe-neuchatel.ch/contact/",
+      "https://www.mitropolia.eu/ro/site/172/"
+    ],
+    "phones": [
+      "+41 76 603 21 29"
+    ],
+    "emails": [
+      "info@eglise-orthodoxe-neuchatel.ch",
+      "neuchatel@mitropolia.eu"
+    ],
+    "parent": "ro-switzerland-deanery"
+  },
+  "ch-ro-fribourg-demetrios-new": {
+    "seat": "Fribourg",
+    "locality": "Fribourg",
+    "address": [
+      "Chapelle Saint-Justin, Rue de Rome 3",
+      "1700 Fribourg"
+    ],
+    "address_source": "https://www.biserica-fribourg.ch/program-liturgic.html",
+    "sources": [
+      "https://www.mitropolia.eu/ro/site/172/",
+      "https://www.biserica-fribourg.ch/program-liturgic.html"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.mitropolia.eu/ro/site/172/"
+    ],
+    "emails": [
+      "fribourg@mitropolia.eu"
+    ],
+    "parent": "ro-switzerland-deanery"
+  },
+  "ch-ro-grand-lancy-john-baptist": {
+    "address": [
+      "Église de la Sainte-Trinité, 1 Passage du Premier Août",
+      "1212 Grand-Lancy"
+    ],
+    "address_source": "https://www.biserica.ch/program/program_geneva/",
+    "sources": [
+      "https://www.mitropolia.eu/ro/site/172/",
+      "https://www.biserica.ch/program/program_geneva/",
+      "https://www.biserica.ch/contact/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.biserica.ch/program/program_geneva/",
+      "https://www.biserica.ch/contact/"
+    ],
+    "phones": [
+      "+41 22 700 49 18",
+      "+41 79 689 18 17"
+    ],
+    "emails": [
+      "diaconu.adrian@gmail.com"
+    ],
+    "parent": "ro-switzerland-deanery"
+  },
+  "ch-ro-horw-nativity-theotokos": {
+    "sources": [
+      "https://www.mitropolia.eu/ro/site/172/",
+      "https://www.biserica-luzern.ch/contact/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.biserica-luzern.ch/contact/"
+    ],
+    "phones": [
+      "+41 76 332 82 79"
+    ],
+    "emails": [
+      "biserica.luzern@gmail.com"
+    ],
+    "parent": "ro-switzerland-deanery"
+  },
+  "ch-ro-lausanne-all-romanian-swiss-saints": {
+    "address": [
+      "Église de Montriond, Avenue de la Harpe 2-B",
+      "1007 Lausanne"
+    ],
+    "address_source": "https://www.biserica.ch/program/program-lausanne/",
+    "sources": [
+      "https://www.mitropolia.eu/ro/site/172/",
+      "https://www.biserica.ch/program/program-lausanne/",
+      "https://www.biserica.ch/contact/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.biserica.ch/program/program-lausanne/",
+      "https://www.biserica.ch/contact/"
+    ],
+    "phones": [
+      "+41 21 601 03 30",
+      "+41 79 689 18 17"
+    ],
+    "emails": [
+      "diaconu.adrian@gmail.com"
+    ],
+    "parent": "ro-switzerland-deanery"
+  },
+  "ch-ro-les-sciernes-protection-monastery": {
+    "site": "https://monasteresuisse.mitropolia.eu/",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/351/",
+      "https://monasteresuisse.mitropolia.eu/contact-2/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://monasteresuisse.mitropolia.eu/contact-2/"
+    ],
+    "phones": [
+      "+41 26 928 10 16"
+    ],
+    "emails": [
+      "monastere.sciernes@mitropolia.eu"
+    ]
+  },
+  "ch-ro-lugano-john-suceava": {
+    "sources": [
+      "https://www.mitropolia.eu/ro/site/172/",
+      "https://ortodossi.ch/contatti/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ortodossi.ch/contatti/",
+      "https://www.mitropolia.eu/ro/site/172/"
+    ],
+    "phones": [
+      "+41 79 699 26 42"
+    ],
+    "emails": [
+      "lugano@mitropolia.eu",
+      "bogdanconstantindinca@yahoo.com"
+    ],
+    "parent": "ro-switzerland-deanery"
+  },
+  "ch-ro-reinach-andrew": {
+    "site": "https://biserica-basel.ch/",
+    "sources": [
+      "https://www.mitropolia.eu/ro/site/172/",
+      "https://biserica-basel.ch/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://biserica-basel.ch/"
+    ],
+    "phones": [
+      "+41 76 733 81 21"
+    ],
+    "emails": [
+      "parohiabasel@outlook.com",
+      "mijacatalinionel@gmail.com"
+    ],
+    "parent": "ro-switzerland-deanery"
+  },
+  "ch-ro-saviese-george-maurice-theodora-patapios": {
+    "sources": [
+      "https://www.mitropolia.eu/ro/site/172/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.mitropolia.eu/ro/site/172/"
+    ],
+    "emails": [
+      "saviese@mitropolia.eu"
+    ],
+    "parent": "ro-switzerland-deanery"
+  },
+  "ch-ro-st-gallen-anthony": {
+    "name": "Saint Anthony the Great and Saint Jacob of Putna Romanian Orthodox Parish of St. Gallen in Abtwil",
+    "local": "Parohia Ortodoxă Română Sfântul Antonie cel Mare și Sfântul Iacob Putneanul",
+    "seat": "Abtwil",
+    "locality": "Abtwil SG",
+    "address": [
+      "Moosstrasse 13",
+      "9030 Abtwil SG"
+    ],
+    "address_source": "https://biserica-stgallen.ch/calendar",
+    "sources": [
+      "https://www.mitropolia.eu/ro/site/172/",
+      "https://biserica-stgallen.ch/calendar",
+      "https://biserica-stgallen.ch/contact"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://biserica-stgallen.ch/contact"
+    ],
+    "phones": [
+      "+41 76 774 66 32"
+    ],
+    "emails": [
+      "preot@biserica-stgallen.ch"
+    ],
+    "parent": "ro-switzerland-deanery"
+  },
+  "ch-ro-turgi-peter-paul-athanasius": {
+    "name": "Saints Peter and Paul, Saint Athanasius the Great, and Saint Sofian of Antim Romanian Orthodox Parish in Turgi",
+    "local": "Parohia Sfinții Apostoli Petru și Pavel, Sfântul Atanasie cel Mare și Sfântul Sofian de la Antim",
+    "address": [
+      "Christkönigkirche, Weichlenstrasse",
+      "5300 Turgi"
+    ],
+    "address_source": "https://bisericabaden.ch/",
+    "sources": [
+      "https://www.mitropolia.eu/ro/site/172/",
+      "https://bisericabaden.ch/",
+      "https://bisericabaden.ch/#contact"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://bisericabaden.ch/#contact"
+    ],
+    "phones": [
+      "+41 78 909 79 98"
+    ],
+    "parent": "ro-switzerland-deanery"
+  },
+  "ch-ro-winterthur-dormition": {
+    "sources": [
+      "https://www.mitropolia.eu/ro/site/172/",
+      "https://parohia-winterthur.ch/impresii/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://parohia-winterthur.ch/impresii/"
+    ],
+    "phones": [
+      "+41 79 176 91 40"
+    ],
+    "emails": [
+      "info@parohia-winterthur.ch"
+    ],
+    "parent": "ro-switzerland-deanery"
+  },
+  "ch-ro-zurich-saint-nicholas": {
+    "sources": [
+      "https://www.mitropolia.eu/ro/site/172/",
+      "https://www.bor-zh.ch/contact/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.bor-zh.ch/contact/",
+      "https://www.mitropolia.eu/ro/site/172/"
+    ],
+    "phones": [
+      "+41 76 512 04 52"
+    ],
+    "emails": [
+      "zurich@mitropolia.eu",
+      "r-enoiu@gmx.ch"
+    ],
+    "parent": "ro-switzerland-deanery"
+  },
   "ch-rocor-lucerne-theodosius": {
     "site": "https://www.cerkov.ch/",
     "seat": "Lucerne",

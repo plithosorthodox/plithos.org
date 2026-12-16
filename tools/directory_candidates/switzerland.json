@@ -306,6 +306,72 @@
           ]
         }
       ]
+    },
+    "ch-romanian": {
+      "v": 1,
+      "country": "CH",
+      "checked": "2026-12-16",
+      "scope": "Romanian Orthodox Archdiocese of Western Europe, Swiss deanery and 17 existing Swiss records",
+      "notes": {
+        "deanery": "The Archdiocese's current Protopopiate page formally names Protoieria Elveției and its dean. Patriarchate's Basilica confirms designation and ministry in Geneva and Lausanne. Use the dean's mobile and mailbox the church publicly designates for clergy contact, with no unsupported separate street or central office. The national archdiocesan list and Basilica institutional description support placing the 15 primary Swiss parishes below this administrative level. Keep Savièse Saint Antoine physically nested under its parish. The monastery appears in a separate archdiocesan roster and retains its existing direct parent.",
+        "turgi": "Parish's own December 2026 schedule and home page confirm current worship location, mobile and a third dedication, Saint Sofian of Antim. The canton inventory confirms the building is Christkönigkirche.",
+        "chur": "The current parish's own relocated website and City of Chur identify the visitor church at number 9. The eparchy list's number 7 is the adjacent seminary administration.",
+        "fribourg": "The official 2026 parish schedule expressly confirms Saint Justin Chapel in Fribourg. This is a separate Romanian body from the Ukrainian Orthodox worship group using the same chapel. Only the first-party institutional mailbox verified; omit third-party phones with conflicting values.",
+        "grand_lancy": "December 2026 parish schedule uses the Passage du Premier Août entrance for the same host building identified by the eparchy. Exact latest worship entrance supersedes old avenue number variation. Geneva and Lausanne publish separate local phones and share public dean mobile and mailbox.",
+        "saviese": "Romanian diocesan-language listing confirms Savièse as the main chapel's municipality despite the French list rendering 1950 Sion. Existing Savièse addresses stand. There is no distinct site phone or mailbox for Saint Antoine.",
+        "st_gallen": "The December 2026 own site and schedule explicitly identify current public worship at Moosstrasse 13, Abtwil, superseding Bildstrasse 2a shown by the older diocesan list. Updated co-dedication is on the church's current headline. Contact page has publicly viewable email and telephone buttons; values in rendered links are different from older search listings.",
+        "zurich": "The parish uses hidden placeholder digits in machine-readable extraction. The actually visible digits and hyperlink agree on +41 76 512 04 52. Both archdiocesan inbox and clergy mailbox are verified.",
+        "monastery": "Current monastery and metropolitan contacts list the same phone and email. The monastery site's old German history mentions provisional Grolley premises in a historical paragraph but confirms current street at Les Sciernes in its active visitor contact."
+      },
+      "held": [
+        {
+          "candidate": "ch-ro-chambesy-resurrection contact",
+          "reason": "The metropolitan roster directly links the parish and names the current pastor, but does not print role contact. The original HTTP domain returns a generic home page and prior contact route now 404s; the diocesan subsite currently could not be reached. The only surfaced Sauca phone and email are in a third-party listing. Retain existing parish and verified worship location.",
+          "sources": [
+            "https://www.mitropolia.eu/ro/site/172/",
+            "https://orthodoxie.ch/p/geneve-roumain-resurrection/"
+          ]
+        }
+      ]
+    },
+    "ch-ecumenical-bulgarian": {
+      "v": 1,
+      "country": "CH",
+      "checked": "2026-12-16",
+      "scope": "Fourteen Ecumenical Patriarchate Swiss parish or worship records, national metropolis office, and existing Bulgarian Geneva and Zürich parishes",
+      "notes": {
+        "metropolis": "Use the general contact page's .org email. The contact and administrative roster agree on street and switchboard. A French-speaking pastoral delegate is a named role without separately documented country office.",
+        "chambesy": "Greek Apostle Paul and French-speaking Holy Trinity and Saint Catherine use the Cornillons 12 visitor approach. French parish's contact page names the Chambésy 37 address for post or an alternative pedestrian gate. Preserve distinct communities and role contacts.",
+        "chene_bourg": "Official roster inserts a misplaced plus. Same national telephone is confirmed by independent Swiss Church listings. This is distinct from the Romanian Patriarchate's Geneva communities.",
+        "lausanne": "Metropolitan roster names the Saint Gerasimos venue and publishes a telephone with misplaced plus. Pully address is clergy postal contact, distinct from the Pully church in the Czech/Slovak jurisdiction.",
+        "fribourg": "Parish-authored 2026 schedule adds the priest's mobile and identifies exact visitor street. Metropolitan page publishes second public role phone and email. This church is distinct from Ukrainian and Romanian chaplaincy sites.",
+        "bern": "Greek church page gives a December 2026 schedule and confirms the Catholic hospital chapel. The hospital map provides the exact street. Ukrainian Orthodox parish's current Bern main venue is Friedenskirche.",
+        "zurich": "Older metropolitan source names former rector and email. Both parish phones agree with current and official sources, but exclude the old personal email.",
+        "olten": "Current diocesan page confirms the former order's church is still Orthodox worship site. Municipality continues to permit ecclesiastical worship in the old church during the site's ownership transition. Exact current address comes from the venue association.",
+        "magenwil": "Parish lists 2023-to-present Mägenwil chapel, December 2026 schedule, two direct mobile numbers and public email. Metropolitan page shows old Bruggerstrasse location. Separately keep the Romanian Patriarchate parish in Turgi.",
+        "ticino": "The official Greek community's 2026-27 parish schedule names two seasonal sites. Diocese supplies a direct role contact despite an obsolete less specific address; no third row needed.",
+        "bulgarian_geneva": "Bulgarian parish's own 2026 page and hosting Protestant parish confirm Temple de la Madeleine. The Vésenaz contact-page address is administrative. Use the parish's current mail and clergy phone.",
+        "bulgarian_zurich": "Bulgarian foreign ministry confirms parish and priest. Cantonal Orthodox association member page gives role mailbox, and the same pastor mobile appears in independent current church sources. Rüti line is postal address only."
+      },
+      "held": [
+        {
+          "candidate": "French-speaking Orthodox Group of Lausanne, Maladière",
+          "reason": "Independent Swiss directory gives a regular monthly schedule and assigned rector, but historical Blogspot address could not verify present worship and current metaphropolitan or rector's church site did not confirm. Existing hold retained.",
+          "sources": [
+            "https://orthodoxie.ch/p/lausanne-groupe-orthodoxe-francophone/",
+            "https://dioceseorthodoxe.ch/lausanne/",
+            "https://saintecatherine.ch/contact/"
+          ]
+        },
+        {
+          "candidate": "Saint George Bulgarian Orthodox parish secondary prayers at Saint Anna chapel in Zürich",
+          "reason": "Independent directory names monthly German Matins and priest. Current parish and regional host evidence confirms the pastor but not a recurring schedule at this exact secondary venue.",
+          "sources": [
+            "https://orthodoxe-gottesdienste.ch/orthodoxe-kirchgemeinden-deutsch/",
+            "https://www.orthodoxie-zuerich.ch/mitglieder/bulgarisch-orthodoxe-kirche-heiliger-georg/"
+          ]
+        }
+      ]
     }
   }
 }

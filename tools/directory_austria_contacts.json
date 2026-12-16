@@ -230,6 +230,36 @@
       "+43 1 533 38 89"
     ]
   },
+  "at-mp-graz-protection": {
+    "phones": [
+      "+43 660 777 18 27"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://austria-diocese.com/parish-graz/"
+    ],
+    "emails": [
+      "pokrova-graz@gmx.at"
+    ]
+  },
+  "at-mp-innsbruck-protection": {
+    "phones": [
+      "+43 676 428 93 64"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://austria-diocese.com/parish-innsbruck/"
+    ],
+    "emails": [
+      "innsbruck@russprihod.eu"
+    ],
+    "address": [
+      "Sieberer Straße 7",
+      "6020 Innsbruck, Austria"
+    ],
+    "address_source": "https://austria-diocese.com/parish-innsbruck/",
+    "checked": "2026-12-16"
+  },
   "at-mp-laa-archangel-michael": {
     "contact_sources": [
       "https://austria-diocese.com/parish-laa-an-der-taya/"
@@ -241,6 +271,46 @@
     "emails": [
       "priester@laacerkov.com"
     ]
+  },
+  "at-mp-linz-new-martyrs": {
+    "phones": [
+      "+43 676 427 81 23",
+      "+43 676 305 29 10"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://austria-diocese.com/parish-linz/"
+    ]
+  },
+  "at-mp-st-polten-hippolytus": {
+    "phones": [
+      "+43 676 360 71 54"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://austria-diocese.com/parish-st-pelten/"
+    ],
+    "address": [
+      "Hanuschplatz 1",
+      "3100 St. Pölten-Stattersdorf, Austria"
+    ],
+    "address_source": "https://austria-diocese.com/parish-st-pelten/",
+    "checked": "2026-12-16"
+  },
+  "at-mp-vienna-lazarus": {
+    "phones": [
+      "+43 676 474 35 07"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://austria-diocese.com/parish-lazar/"
+    ],
+    "address": [
+      "Simmeringer Hauptstraße 234",
+      "1110 Wien, Austria"
+    ],
+    "address_source": "https://austria-diocese.com/parish-lazar/",
+    "checked": "2026-12-16"
   },
   "at-mp-vienna-nicholas-cathedral": {
     "contact_sources": [

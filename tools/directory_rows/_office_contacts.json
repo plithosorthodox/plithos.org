@@ -2878,19 +2878,26 @@
       "mitropolis@dioceseorthodoxe.org"
     ],
     "phones": [
-      "+41 22 758.18.33",
-      "+41 22 758.18.51"
+      "+41 22 758 18 33"
     ],
     "contact_sources": [
-      "https://ec-patr.org/en/entities/holy-metropolis-of-switzerland/"
+      "https://dioceseorthodoxe.ch/epikoinonia/"
     ],
-    "contact_checked": "2026-12-13",
+    "contact_checked": "2026-12-16",
     "site": "https://dioceseorthodoxe.ch/",
     "sources": [
-      "https://ec-patr.org/en/entities/holy-metropolis-of-switzerland/",
       "https://ec-patr.org/entities/iera-mitropoli-elvetias/",
+      "https://dioceseorthodoxe.ch/dioikhsh/dioikitikes-ypiresies/",
       "https://dioceseorthodoxe.ch/epikoinonia/"
-    ]
+    ],
+    "seat": "Chambésy",
+    "locality": "Chambésy",
+    "address": [
+      "Archevêché de Suisse, Route de Lausanne 282",
+      "1292 Chambésy"
+    ],
+    "address_source": "https://dioceseorthodoxe.ch/epikoinonia/",
+    "checked": "2026-12-16"
   },
   "ep-syme": {
     "emails": [

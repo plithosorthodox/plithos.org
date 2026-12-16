@@ -89,7 +89,8 @@
     "contact_sources": [
       "https://mitropolija-zagrebacka.org/kontakti/"
     ],
-    "contact_checked": "2026-12-16"
+    "contact_checked": "2026-12-16",
+    "parent": "si-sr-ljubljana-deanery"
   },
   "si-sr-kocevje-basil-ostrog": {
     "rank": "Parish",
@@ -128,7 +129,8 @@
     "contact_sources": [
       "https://mitropolija-zagrebacka.org/kontakti/"
     ],
-    "contact_checked": "2026-12-16"
+    "contact_checked": "2026-12-16",
+    "parent": "si-sr-ljubljana-deanery"
   },
   "si-sr-kranj-archangel-michael": {
     "phones": [
@@ -140,7 +142,8 @@
     "contact_sources": [
       "https://mitropolija-zagrebacka.org/kontakti/"
     ],
-    "contact_checked": "2026-12-16"
+    "contact_checked": "2026-12-16",
+    "parent": "si-sr-ljubljana-deanery"
   },
   "si-sr-ljubljana-cyril-methodius": {
     "phones": [
@@ -154,7 +157,8 @@
       "https://spcoljubljana.si/donacije",
       "https://mitropolija-zagrebacka.org/kontakti/"
     ],
-    "contact_checked": "2026-12-16"
+    "contact_checked": "2026-12-16",
+    "parent": "si-sr-ljubljana-deanery"
   },
   "si-sr-maribor-cyril-methodius": {
     "site": "https://spc-mb.net/",
@@ -178,7 +182,8 @@
       "https://spc-mb.net/",
       "https://spc-mb.net/obavestenje-5/"
     ],
-    "contact_checked": "2026-12-16"
+    "contact_checked": "2026-12-16",
+    "parent": "si-sr-ljubljana-deanery"
   },
   "si-sr-nova-gorica-holy-trinity": {
     "phones": [
@@ -190,7 +195,8 @@
     "contact_sources": [
       "https://mitropolija-zagrebacka.org/kontakti/"
     ],
-    "contact_checked": "2026-12-16"
+    "contact_checked": "2026-12-16",
+    "parent": "si-sr-ljubljana-deanery"
   },
   "si-sr-novo-mesto-saint-sava": {
     "address": [
@@ -212,7 +218,8 @@
     "contact_sources": [
       "https://mitropolija-zagrebacka.org/kontakti/"
     ],
-    "contact_checked": "2026-12-16"
+    "contact_checked": "2026-12-16",
+    "parent": "si-sr-ljubljana-deanery"
   },
   "si-sr-postojna-protection-theotokos": {
     "address": [
@@ -235,7 +242,8 @@
       "https://mitropolija-zagrebacka.org/kontakti/",
       "https://yellowpages-sl.cybo.com/SI/ljubljana/pravoslavna-cerkev"
     ],
-    "contact_checked": "2026-12-16"
+    "contact_checked": "2026-12-16",
+    "parent": "si-sr-ljubljana-deanery"
   },
   "si-sr-ravne-cosmas-damian": {
     "parent": "si-sr-maribor-cyril-methodius",

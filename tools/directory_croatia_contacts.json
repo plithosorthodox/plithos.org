@@ -1,0 +1,623 @@
+{
+  "hr-bg-zagreb-seven-saints": {
+    "address": [
+      "Church of Saint George, Jurjevska ulica 33",
+      "10000 Zagreb, Croatia"
+    ],
+    "sources": [
+      "https://bg-patriarshia.bg/west-eu-diocese-temples",
+      "https://bulchurch.org/%D0%BE%D0%B1%D1%89%D0%B8%D0%BD%D0%B8/%D0%B7%D0%B0%D0%B3%D1%80%D0%B5%D0%B1/",
+      "https://www.infozagreb.hr/en/travel-plan/other-information/religion/other-churches-and-religious-communities/the-bulgarian-orthodox-church-the-church-of-st-george"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+385 98 953 8636",
+      "+385 161 55777"
+    ],
+    "emails": [
+      "oemilhr@mail.bg"
+    ],
+    "contact_sources": [
+      "https://bulchurch.org/%D0%BE%D0%B1%D1%89%D0%B8%D0%BD%D0%B8/%D0%B7%D0%B0%D0%B3%D1%80%D0%B5%D0%B1/",
+      "https://bg-patriarshia.bg/west-eu-diocese-temples"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-mk-pula-joachim-osogovo": {
+    "address": [
+      "Sv. Franje Asiškog 6",
+      "52100 Pula, Croatia"
+    ],
+    "sources": [
+      "https://mpco.hr/kontakt/",
+      "https://mpee.mk/category/juzno-evropsko-namesnistvo-2"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+385 98 366 286"
+    ],
+    "emails": [
+      "mpc@mpco.hr"
+    ],
+    "contact_sources": [
+      "https://mpco.hr/kontakt/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-mk-rijeka-constantine-helen": {
+    "phones": [
+      "+385 95 9154 305"
+    ],
+    "emails": [
+      "mpc@mpco.hr"
+    ],
+    "contact_sources": [
+      "https://mpco.hr/kontakt/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-mk-zagreb-zlata-maglenska": {
+    "address": [
+      "Nova cesta 176",
+      "10000 Zagreb, Croatia"
+    ],
+    "site": "https://mpco.hr/",
+    "sources": [
+      "https://mpco.hr/kontakt/",
+      "https://mpee.mk/category/juzno-evropsko-namesnistvo-2"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+385 1 4813 198",
+      "+385 98 9164 107"
+    ],
+    "emails": [
+      "mpc@mpco.hr"
+    ],
+    "contact_sources": [
+      "https://mpco.hr/kontakt/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-ro-zagreb-community": {
+    "address": [
+      "Voćarska cesta 27-37",
+      "10000 Zagreb, Croatia"
+    ],
+    "sources": [
+      "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/reprezentante-si-comunitati-externe/",
+      "https://basilica.ro/anul-nou-si-boboteaza-comunitatea-romaneasca-din-croatia/",
+      "https://vestitorulortodoxiei.ro/articol/binecuvantare-pentru-credinciosii-romani-din-zagreb-croatia/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+40 723 984 419"
+    ],
+    "emails": [
+      "hristofor99@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/reprezentante-si-comunitati-externe/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-bjelovar-trinity": {
+    "parent": "hr-sr-bjelovar-deanery",
+    "phones": [
+      "+385 97 643 53 27"
+    ],
+    "contact_sources": [
+      "https://mitropolija-zagrebacka.org/kontakti/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-gk-donji-lapac": {
+    "parent": "hr-sr-gk-plaski-deanery",
+    "phones": [
+      "+385 53 765 154",
+      "+385 95 871 6269"
+    ],
+    "emails": [
+      "spco.donji-lapac@eparhija-gornjokarlovacka.hr"
+    ],
+    "contact_sources": [
+      "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-gk-dreznica": {
+    "parent": "hr-sr-gk-plaski-deanery",
+    "phones": [
+      "+385 47 532 475",
+      "+385 91 7863 861"
+    ],
+    "emails": [
+      "spco.dreznica@eparhija-gornjokarlovacka.hr"
+    ],
+    "contact_sources": [
+      "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-gk-dvor": {
+    "parent": "hr-sr-gk-karlovac-deanery",
+    "phones": [
+      "+385 44 871 811",
+      "+385 95 509 4328"
+    ],
+    "emails": [
+      "spco.dvor@eparhija-gornjokarlovacka.hr"
+    ],
+    "contact_sources": [
+      "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-gk-glina": {
+    "parent": "hr-sr-gk-karlovac-deanery",
+    "phones": [
+      "+385 44 880 615",
+      "+385 95 520 8053"
+    ],
+    "emails": [
+      "spco.glina@eparhija-gornjokarlovacka.hr"
+    ],
+    "contact_sources": [
+      "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-gk-gomirje-monastery": {
+    "phones": [
+      "+385 51 878 188",
+      "+385 91 781 4314"
+    ],
+    "emails": [
+      "manastir.gomirje@eparhija-gornjokarlovacka.hr"
+    ],
+    "contact_sources": [
+      "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-gk-gorica-monastery": {
+    "phones": [
+      "+385 47 718 206",
+      "+385 99 744 0029"
+    ],
+    "emails": [
+      "manastir.trojerucica@eparhija-gornjokarlovacka.hr"
+    ],
+    "contact_sources": [
+      "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-gk-gospic-smiljan": {
+    "parent": "hr-sr-gk-plaski-deanery",
+    "phones": [
+      "+385 97 668 2641"
+    ],
+    "emails": [
+      "spco.gospic@eparhija-gornjokarlovacka.hr"
+    ],
+    "contact_sources": [
+      "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-gk-gracac": {
+    "parent": "hr-sr-gk-plaski-deanery",
+    "phones": [
+      "+385 23 7890 864",
+      "+385 99 5962569"
+    ],
+    "emails": [
+      "spco.gracac@eparhija-gornjokarlovacka.hr"
+    ],
+    "contact_sources": [
+      "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-gk-karlovac-first": {
+    "parent": "hr-sr-gk-karlovac-deanery",
+    "phones": [
+      "+385 95 4312121"
+    ],
+    "emails": [
+      "prva.karlovacka@eparhija-gornjokarlovacka.hr"
+    ],
+    "contact_sources": [
+      "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-gk-karlovac-fourth": {
+    "parent": "hr-sr-gk-karlovac-deanery",
+    "phones": [
+      "+385 95 776 7769"
+    ],
+    "emails": [
+      "cetvrta.karlovacka@eparhija-gornjokarlovacka.hr"
+    ],
+    "contact_sources": [
+      "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-gk-karlovac-second": {
+    "parent": "hr-sr-gk-karlovac-deanery",
+    "phones": [
+      "+385 98 563 613"
+    ],
+    "emails": [
+      "druga.karlovacka@eparhija-gornjokarlovacka.hr"
+    ],
+    "contact_sources": [
+      "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-gk-karlovac-third": {
+    "parent": "hr-sr-gk-karlovac-deanery",
+    "phones": [
+      "+385 95 3278 193"
+    ],
+    "emails": [
+      "treca.karlovacka@eparhija-gornjokarlovacka.hr"
+    ],
+    "contact_sources": [
+      "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-gk-kolaric": {
+    "parent": "hr-sr-gk-karlovac-deanery",
+    "phones": [
+      "+385 47 883 519",
+      "+385 95 797 2549"
+    ],
+    "emails": [
+      "spco.kolaric@eparhija-gornjokarlovacka.hr"
+    ],
+    "contact_sources": [
+      "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-gk-korenica": {
+    "parent": "hr-sr-gk-plaski-deanery",
+    "phones": [
+      "+385 53 756 367",
+      "+385 95 806 1838"
+    ],
+    "emails": [
+      "spco.korenica@eparhija-gornjokarlovacka.hr"
+    ],
+    "contact_sources": [
+      "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-gk-kostajnica": {
+    "parent": "hr-sr-gk-karlovac-deanery",
+    "phones": [
+      "+385 95 8787 197"
+    ],
+    "emails": [
+      "spco.kostajnica@eparhija-gornjokarlovacka.hr"
+    ],
+    "contact_sources": [
+      "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-gk-ogulin": {
+    "parent": "hr-sr-gk-plaski-deanery",
+    "phones": [
+      "+385 47 532 475",
+      "+385 91 7863 861"
+    ],
+    "emails": [
+      "spco.ogulin@eparhija-gornjokarlovacka.hr"
+    ],
+    "contact_sources": [
+      "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-gk-otocac": {
+    "parent": "hr-sr-gk-plaski-deanery",
+    "phones": [
+      "+385 53 771 285",
+      "+385 98 900 2171"
+    ],
+    "emails": [
+      "spco.otocac@eparhija-gornjokarlovacka.hr"
+    ],
+    "contact_sources": [
+      "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-gk-petrinja": {
+    "parent": "hr-sr-gk-karlovac-deanery",
+    "phones": [
+      "+385 95 511 4669"
+    ],
+    "emails": [
+      "spco.petrinja@eparhija-gornjokarlovacka.hr"
+    ],
+    "contact_sources": [
+      "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-gk-plaski": {
+    "parent": "hr-sr-gk-plaski-deanery",
+    "phones": [
+      "+385 99 665 6924"
+    ],
+    "emails": [
+      "spco.plaski@eparhija-gornjokarlovacka.hr"
+    ],
+    "contact_sources": [
+      "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-gk-pula-peroj": {
+    "parent": "hr-sr-gk-plaski-deanery",
+    "phones": [
+      "+385 52 520 654",
+      "+385 98 979 3038"
+    ],
+    "emails": [
+      "spco.pula@eparhija-gornjokarlovacka.hr"
+    ],
+    "contact_sources": [
+      "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-gk-rijeka-first": {
+    "parent": "hr-sr-gk-plaski-deanery",
+    "phones": [
+      "+385 51 335 399",
+      "+385 99 430 2121"
+    ],
+    "emails": [
+      "prva.rijecka@eparhija-gornjokarlovacka.hr"
+    ],
+    "contact_sources": [
+      "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-gk-rijeka-second": {
+    "parent": "hr-sr-gk-plaski-deanery",
+    "phones": [
+      "+385 51 319 064",
+      "+385 95 723 3564"
+    ],
+    "emails": [
+      "druga.rijecka@eparhija-gornjokarlovacka.hr"
+    ],
+    "contact_sources": [
+      "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-gk-srpske-moravice": {
+    "parent": "hr-sr-gk-plaski-deanery",
+    "phones": [
+      "+385 51 877 137",
+      "+385 98 801 051"
+    ],
+    "emails": [
+      "spco.moravice@eparhija-gornjokarlovacka.hr"
+    ],
+    "contact_sources": [
+      "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-gk-topusko": {
+    "parent": "hr-sr-gk-karlovac-deanery",
+    "phones": [
+      "+385 44 733 329",
+      "+385 91 5850546"
+    ],
+    "emails": [
+      "spco.topusko@eparhija-gornjokarlovacka.hr"
+    ],
+    "contact_sources": [
+      "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-grubisno-polje-george": {
+    "parent": "hr-sr-grubisno-polje-deanery",
+    "phones": [
+      "+385 43 448 317",
+      "+385 92 34 78 955"
+    ],
+    "emails": [
+      "slavenjovicic88@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija-zagrebacka.org/kontakti/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-koprivnica-trinity": {
+    "parent": "hr-sr-zagreb-deanery",
+    "phones": [
+      "+385 48 642 214",
+      "+385 98 963 22 04"
+    ],
+    "contact_sources": [
+      "https://mitropolija-zagrebacka.org/kontakti/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-krizevci-sava": {
+    "parent": "hr-sr-zagreb-deanery",
+    "phones": [
+      "+385 91 111 09 79"
+    ],
+    "contact_sources": [
+      "https://mitropolija-zagrebacka.org/kontakti/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Trg Ivana Mažuranića",
+      "48260 Križevci, Croatia"
+    ],
+    "sources": [
+      "https://mitropolija-zagrebacka.org/kontakti/",
+      "https://mitropolija-zagrebacka.org/raspored-bogosluzenja/",
+      "https://krizevci.hr/adresar/crkva-sv-save/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "hr-sr-lepavina-monastery": {
+    "address": [
+      "Lepavina",
+      "48306 Sokolovac, Croatia"
+    ],
+    "site": "https://manastir-lepavina.org/",
+    "sources": [
+      "https://mitropolija-zagrebacka.org/kontakti/",
+      "https://manastir-lepavina.org/",
+      "https://mitropolija-zagrebacka.org/manastiri/lepavina/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+385 48 661 032"
+    ],
+    "emails": [
+      "info@manastir-lepavina.org"
+    ],
+    "contact_sources": [
+      "https://mitropolija-zagrebacka.org/kontakti/",
+      "https://manastir-lepavina.org/stranica.php?id=14"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-narta-george": {
+    "parent": "hr-sr-bjelovar-deanery",
+    "phones": [
+      "+385 91 595 22 67"
+    ],
+    "contact_sources": [
+      "https://mitropolija-zagrebacka.org/kontakti/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-sisak-paraskeva": {
+    "parent": "hr-sr-zagreb-deanery"
+  },
+  "hr-sr-stupovaca-demetrius": {
+    "parent": "hr-sr-grubisno-polje-deanery",
+    "phones": [
+      "+385 99 401 31 01"
+    ],
+    "emails": [
+      "daliborp333@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija-zagrebacka.org/kontakti/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-varazdin-george": {
+    "parent": "hr-sr-zagreb-deanery",
+    "phones": [
+      "+385 91 731 24 05"
+    ],
+    "contact_sources": [
+      "https://mitropolija-zagrebacka.org/kontakti/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-velika-brsljanica-translation-nicholas": {
+    "parent": "hr-sr-grubisno-polje-deanery",
+    "phones": [
+      "+385 43 545 168",
+      "+385 95 377 77 79"
+    ],
+    "contact_sources": [
+      "https://mitropolija-zagrebacka.org/kontakti/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-velika-pisanica-lazarus": {
+    "parent": "hr-sr-bjelovar-deanery",
+    "phones": [
+      "+385 43 883 067",
+      "+385 99 638 62 03"
+    ],
+    "contact_sources": [
+      "https://mitropolija-zagrebacka.org/kontakti/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-veliki-poganac-george": {
+    "parent": "hr-sr-zagreb-deanery",
+    "phones": [
+      "+385 97 678 66 15"
+    ],
+    "emails": [
+      "branislav_todorovic@live.de"
+    ],
+    "contact_sources": [
+      "https://mitropolija-zagrebacka.org/kontakti/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-vojakovac-worship": {
+    "parent": "hr-sr-zagreb-deanery",
+    "name": "Saint George Serbian Orthodox Church in Vojakovac",
+    "local": "Храм Светог великомученика Георгија у Војаковцу",
+    "rank": "Church",
+    "sources": [
+      "https://mitropolija-zagrebacka.org/kontakti/",
+      "https://mitropolija-zagrebacka.org/raspored-bogosluzenja/",
+      "https://mitropolija-zagrebacka.org/parohije-hrvatska/page/4/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "hr-sr-zagreb-paraskeva-monastery": {
+    "site": "https://svetapetkazagreb.hr/",
+    "sources": [
+      "https://mitropolija-zagrebacka.org/kontakti/",
+      "https://mitropolija-zagrebacka.org/raspored-bogosluzenja/",
+      "https://svetapetkazagreb.hr/kontakt/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+385 91 6156 380"
+    ],
+    "contact_sources": [
+      "https://mitropolija-zagrebacka.org/kontakti/",
+      "https://svetapetkazagreb.hr/kontakt/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "hr-sr-zagreb-transfiguration": {
+    "parent": "hr-sr-zagreb-deanery",
+    "phones": [
+      "+385 1 48 77 531",
+      "+385 95 811 39 00"
+    ],
+    "emails": [
+      "kancelarija@spco-zagreb.hr"
+    ],
+    "contact_sources": [
+      "https://mitropolija-zagrebacka.org/kontakti/"
+    ],
+    "contact_checked": "2026-12-16"
+  }
+}

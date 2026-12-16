@@ -197,5 +197,93 @@
         "https://ec-patr.org/en/entities/"
       ]
     }
-  ]
+  ],
+  "current_parish_review": {
+    "hr-croatia-cross-jurisdiction": {
+      "v": 1,
+      "country": "HR",
+      "checked": "2026-12-16",
+      "scope": "Macedonian roster reconciliation and Bulgarian and Romanian worship addresses in Zagreb.",
+      "accepted": [
+        {
+          "id": "hr-mk-split-naum-ohrid",
+          "sources": [
+            "https://mpco.hr/kontakt/",
+            "https://mpee.mk/category/za-eparxijata"
+          ],
+          "evidence": "The Macedonian Orthodox Church in Croatia lists all four national communities, including the previously unidentified fourth in Split, and supplies its published address and role contacts. The address is presented as the community address."
+        },
+        {
+          "id": "hr-bg-zagreb-seven-saints",
+          "sources": [
+            "https://bg-patriarshia.bg/west-eu-diocese-temples",
+            "https://bulchurch.org/%D0%BE%D0%B1%D1%89%D0%B8%D0%BD%D0%B8/%D0%B7%D0%B0%D0%B3%D1%80%D0%B5%D0%B1/",
+            "https://www.infozagreb.hr/en/travel-plan/other-information/religion/other-churches-and-religious-communities/the-bulgarian-orthodox-church-the-church-of-st-george"
+          ],
+          "evidence": "The Bulgarian patriarchal roster gives the community name, clergy and older postal address. The diocesan parish page explicitly identifies the current host worship church at Jurjevska 33, independently corroborated by the local tourist office and Zagreb planning documents. Preserve the existing community row and point its public address to the worship site. The purported own website did not open, so no site added."
+        },
+        {
+          "id": "hr-ro-zagreb-community",
+          "sources": [
+            "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/reprezentante-si-comunitati-externe/",
+            "https://basilica.ro/anul-nou-si-boboteaza-comunitatea-romaneasca-din-croatia/",
+            "https://vestitorulortodoxiei.ro/articol/binecuvantare-pentru-credinciosii-romani-din-zagreb-croatia/"
+          ],
+          "evidence": "The Romanian patriarchal directory provides the public parish role contact. The church's news agency gives the exact active chapel location. The church names both dedications and identifies the Catholic host. The Romanian patriarchal archive independently lists the same contact phone and email."
+        }
+      ]
+    },
+    "hr-croatia-gornji-karlovac-contacts": {
+      "v": 1,
+      "country": "HR",
+      "checked": "2026-12-16",
+      "scope": "Official Diocese of Gornji Karlovac address book, all 22 existing parish rows and two matching monasteries.",
+      "sources": [
+        "https://www.eparhija-gornjokarlovacka.hr/adresar/"
+      ],
+      "accepted": [
+        {
+          "evidence": "The live diocesan address book explicitly groups 10 parish administrations under Karlovac and 12 under Plaški. Both deanery records have diocesan phone, email and office address. The same source gives specific contacts for all 22 parish administrations, Gomirje Monastery and the Mother of God of the Three Hands Monastery at the existing Gorica Monastery address. Remove the published optional domestic trunk notation (0) after the international +385 so the generated links dial correctly. Preserve office addresses and file fax lines as untransferred."
+        }
+      ],
+      "held": [
+        {
+          "name": "Komogovina and Medak monastery contacts",
+          "reason": "The diocesan monastery profiles confirm their status and identities, but they have no separate published phone or email in the same address book. Additional monastery research continues."
+        }
+      ]
+    },
+    "hr-croatia-zagreb-contacts": {
+      "v": 1,
+      "country": "HR",
+      "checked": "2026-12-16",
+      "scope": "Croatian deaneries, existing parish records and monastery contacts in the Serbian Diocese of Zagreb and Ljubljana.",
+      "sources": [
+        "https://mitropolija-zagrebacka.org/kontakti/",
+        "https://mitropolija-zagrebacka.org/raspored-bogosluzenja/",
+        "https://mitropolija-zagrebacka.org/linkovi/"
+      ],
+      "accepted": [
+        {
+          "evidence": "Official address book headings and sidebar roster explicitly identify the three Croatian deaneries and existing member church assignments. All newly supplied phones and emails are printed against their named role in the official directory. The Stupovača parish listing and municipality use 44320 Kutina for the shared Grubišno Polje deanery office, despite 43320 in the deanery heading."
+        },
+        {
+          "evidence": "The two monasteries have verified standalone sites. Lepavina phone format is taken from its own contact page. Zagreb's Saint Paraskeva Monastery confirms its own phone on its site."
+        },
+        {
+          "evidence": "Križevci Saint Sava church shares its current street identity, but two city records show different premise numbers, so the verified plaza name is published without a number. The diocesan address book gives Ilica 7 as the offsite administration address."
+        }
+      ],
+      "held": [
+        {
+          "name": "Sisak Saint Paraskeva contact phone",
+          "reason": "The diocesan address book presents two different numbers as visible text and link target. No exact choice has been published pending first-party corroboration."
+        },
+        {
+          "name": "Pavljani and Zagreb chapels",
+          "reason": "Potential site hierarchy and Pavljani identity will be reconciled separately."
+        }
+      ]
+    }
+  }
 }

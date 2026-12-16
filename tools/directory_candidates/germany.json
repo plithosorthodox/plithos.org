@@ -308,5 +308,173 @@
       "source": "https://www.pomisna.info/uk/tserkva/synodalni-ustanovy/",
       "result": "The official structure reviewed identifies no permanent Germany parish, mission, chapel, monastery, metochion, or recurring worship site. The unresolved self-described network is retained as a candidate."
     }
-  ]
+  ],
+  "current_parish_review": {
+    "romanian_archdiocese": {
+      "source": "https://mitropolia-ro.de/parohii-germania/",
+      "updated_on_source": "2026-09-15",
+      "matches": 139,
+      "unmatched": [
+        [
+          "de-ro-backnang-winnenden-filia-sf-ioan-botezatorul-si-sf-ap-andrei",
+          "exact title and city missing or ambiguous"
+        ],
+        [
+          "de-ro-bocholt-filie",
+          "exact title and city missing or ambiguous"
+        ],
+        [
+          "de-ro-borkum-filia-nasterea-maicii-domnului",
+          "no validated contacts"
+        ],
+        [
+          "de-ro-bremerhaven-parohia-sf-ier-spiridon-si-ulrich",
+          "no validated contacts"
+        ],
+        [
+          "de-ro-dachau-parohia-acoperamantul-maicii-domnului-si-sf-alto",
+          "exact title and city missing or ambiguous"
+        ],
+        [
+          "de-ro-emden-parohia",
+          "exact title and city missing or ambiguous"
+        ],
+        [
+          "de-ro-erlangen-parohia-sfintii-apostoli-petru-si-pavel",
+          "no identified church role in entry"
+        ],
+        [
+          "de-ro-flensburg-filie",
+          "exact title and city missing or ambiguous"
+        ],
+        [
+          "de-ro-friedrichshafen-filie",
+          "exact title and city missing or ambiguous"
+        ],
+        [
+          "de-ro-gorlitz-filia-sf-m-mc-dimitrie-izvoratorul-de-mir",
+          "exact title and city missing or ambiguous"
+        ],
+        [
+          "de-ro-grosshennersdorf-filie",
+          "exact title and city missing or ambiguous"
+        ],
+        [
+          "de-ro-gschwend-filia-sf-imparati-constantin-si-elena",
+          "exact title and city missing or ambiguous"
+        ],
+        [
+          "de-ro-halle-saale-parohia-sf-prooroc-ilie-si-sf-mc-mauritiu",
+          "no identified church role in entry"
+        ],
+        [
+          "de-ro-hasloh-filie",
+          "exact title and city missing or ambiguous"
+        ],
+        [
+          "de-ro-hersbruck-parohia-sf-ier-nicolae-si-sf-cuv-gheorghe-de-la-cernica",
+          "postal code missing or contradictory",
+          ""
+        ],
+        [
+          "de-ro-kaiserslautern-parohia-sf-mc-gheorghe-sf-cuv-parascheva",
+          "exact title and city missing or ambiguous"
+        ],
+        [
+          "de-ro-kaufbeuren-filie",
+          "exact title and city missing or ambiguous"
+        ],
+        [
+          "de-ro-landau-in-der-pfalz-parohia-sfintii-trei-ierarhi",
+          "exact title and city missing or ambiguous"
+        ],
+        [
+          "de-ro-lubeck-filie",
+          "exact title and city missing or ambiguous"
+        ],
+        [
+          "de-ro-magdeburg-filie",
+          "exact title and city missing or ambiguous"
+        ],
+        [
+          "de-ro-mainz-gensingen-filie",
+          "exact title and city missing or ambiguous"
+        ],
+        [
+          "de-ro-memmingen-parohia-nasterea-maicii-domnului-si-sf-ier-rupert-din-salzburg-vacanta",
+          "no validated contacts"
+        ],
+        [
+          "de-ro-munchen-centrul-bisericesc-inaltarea-sf-cruci-si-sf-ier-calinic-de-la-cernica",
+          "exact title and city missing or ambiguous"
+        ],
+        [
+          "de-ro-munchen-manastirea-sf-cuv-siluan-athonitul",
+          "no identified church role in entry"
+        ],
+        [
+          "de-ro-norderney-filia-buna-vestire",
+          "no validated contacts"
+        ],
+        [
+          "de-ro-nordlingen-filie",
+          "exact title and city missing or ambiguous"
+        ],
+        [
+          "de-ro-nurnberg-manastirea-sf-martiri-brancoveni-nurnberg",
+          "no identified church role in entry"
+        ],
+        [
+          "de-ro-nurnberg-ii-langwasser-parohia-sf-ier-vasile-cel-mare-si-izvorul-tamaduirii",
+          "no identified church role in entry"
+        ],
+        [
+          "de-ro-olpe-filia-sf-ier-luca-al-crimeei-si-sf-cuv-cleopa-si-paisie-de-la-sihastria",
+          "exact title and city missing or ambiguous"
+        ],
+        [
+          "de-ro-papenburg-filia-sf-ap-petru-si-pavel-sf-ap-iacov-si-sf-ier-nectarie",
+          "no validated contacts"
+        ],
+        [
+          "de-ro-reutlingen-filie",
+          "exact title and city missing or ambiguous"
+        ],
+        [
+          "de-ro-romnitz-schitul-sf-paisie-aghioritul-si-sf-procopie-din-lubeck",
+          "no identified church role in entry"
+        ],
+        [
+          "de-ro-rostock-parohia-nasterea-maicii-domnului-si-sf-ier-iosif-cel-nou-de-la-partos",
+          "postal code missing or contradictory",
+          ""
+        ],
+        [
+          "de-ro-schleswig-filie",
+          "exact title and city missing or ambiguous"
+        ],
+        [
+          "de-ro-wilhelmshaven-filia-sf-cuv-antipa-de-la-calapodesti-si-sf-matrona-de-la-moscova",
+          "exact title and city missing or ambiguous"
+        ],
+        [
+          "de-ro-wolfsburg-filie",
+          "exact title and city missing or ambiguous"
+        ],
+        [
+          "de-ro-wuppertal-parohia-sf-arhid-laurentiu",
+          "exact title and city missing or ambiguous"
+        ],
+        [
+          "de-ro-wurzburg-parohia-sf-ap-andrei",
+          "no identified church role in entry"
+        ],
+        [
+          "de-ro-wesselburen-filia-sf-ap-bartolomeu",
+          "exact title and city missing or ambiguous"
+        ]
+      ],
+      "method": "Match the canonical Romanian title and city jointly, require the same published postal code, and only use the contact block which names a serving cleric. Leave contradictory or uncertain matches for parish-level review."
+    }
+  }
 }

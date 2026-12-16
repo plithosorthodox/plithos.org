@@ -4321,3 +4321,24 @@ SEATS.update({place: place for place in (
 SEATS.update({place: place for place in (
     "Rakičan",
 )})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Abtwil",
+    "Ljubljana",
+    "Split",
+)})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Bissone",
+    "Bjelovar",
+    "Chêne-Bourg",
+    "Grubišno Polje",
+    "Massagno",
+    "Mägenwil",
+    "Münchenstein",
+    "Olten",
+    "Rijeka",
+    "Zürich",
+)})

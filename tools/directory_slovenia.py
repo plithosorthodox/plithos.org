@@ -302,6 +302,27 @@ ROWS['sr-zagreb-ljubljana'].extend([
     },
 ])
 
+ROWS['sr-zagreb-ljubljana'][0:0] = [
+    {
+        'id': 'si-sr-ljubljana-deanery',
+        'parent': 'sr-zagreb-ljubljana',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Ljubljana Deanery',
+        'local': 'Архијерејско намјесништво љубљанско',
+        'country': 'SI',
+        'seat': 'Ljubljana',
+        'sources': ['https://mitropolija-zagrebacka.org/kontakti/',
+         'https://mitropolija-zagrebacka.org/linkovi/',
+         'https://m.pravenc.ru/text/2875387.html'],
+        'checked': '2026-12-16',
+        'phones': ['+386 40 45 90 60'],
+        'emails': ['arhnam.ljubljana@gmail.com'],
+        'contact_sources': ['https://mitropolija-zagrebacka.org/kontakti/'],
+        'contact_checked': '2026-12-16',
+    },
+]
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_slovenia_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -322,7 +343,7 @@ EXPECTED = {
     'sr-gornji-karlovac': 1,
     "mk-europe": 5,
     "romania": 1,
-    "sr-zagreb-ljubljana": 15,
+    "sr-zagreb-ljubljana": 16,
 }
 
 
@@ -359,7 +380,7 @@ def build():
             if item.get("parent") not in branch_seen:
                 raise ValueError("%s hangs off an unknown branch parent: %s" %
                                  (row_id, item.get("parent")))
-            if item.get("kind") not in {"parish", "monastery"}:
+            if item.get("kind") not in {"diocese", "parish", "monastery"}:
                 raise ValueError("%s has unsupported kind" % row_id)
             if not item.get("local"):
                 raise ValueError("%s has no local name" % row_id)

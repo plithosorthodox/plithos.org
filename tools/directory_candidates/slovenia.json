@@ -535,6 +535,24 @@
           ]
         }
       ]
+    },
+    "si-slovenia-ljubljana-deanery": {
+      "v": 1,
+      "country": "SI",
+      "checked": "2026-12-16",
+      "scope": "Current official Ljubljana deanery and direct parish membership.",
+      "accepted": [
+        {
+          "id": "si-sr-ljubljana-deanery",
+          "sources": [
+            "https://mitropolija-zagrebacka.org/kontakti/",
+            "https://mitropolija-zagrebacka.org/linkovi/",
+            "https://m.pravenc.ru/text/2875387.html"
+          ],
+          "evidence": "The current official metropolia contact page identifies the dean and his published role number and mailbox. The same page under its Ljubljana deanery footer explicitly lists Koper, Kranj, Ljubljana, Maribor, Nova Gorica, Novo Mesto, Postojna and Celje. These eight parish rows are reparented. Its subordinate chapels and missions remain under their source-confirmed immediate parishes. The metropolia does not give a separately identified deanery office address."
+        }
+      ],
+      "integration": "Insert the deanery before its members when passing the combined parent-order checks. Existing Slovenia builder currently accepts parish and monastery only. Use established overlay precedent for the new kind or add address-neutral administrative row support. Preserve source arrays on reparented members."
     }
   }
 }

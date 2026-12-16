@@ -11,6 +11,7 @@ and keeps unclear or historical cases in the separate Croatia candidate file.
 import argparse
 import json
 import sys
+from pathlib import Path
 
 
 CHECKED = "2026-11-15"
@@ -422,6 +423,126 @@ ROWS = {
 }
 
 
+ROWS['mk-europe'].extend([
+    {
+        'id': 'hr-mk-split-naum-ohrid',
+        'parent': 'mk-europe',
+        'kind': 'parish',
+        'rank': 'Church Community',
+        'name': 'Saint Naum of Ohrid Macedonian Orthodox Church Community in Split',
+        'local': 'МПЦО Св. Наум Охридски, Сплит',
+        'country': 'HR',
+        'seat': 'Split',
+        'address': ['Mažuranićevo šetalište 8a', '21000 Split, Croatia'],
+        'sources': ['https://mpco.hr/kontakt/', 'https://mpee.mk/category/za-eparxijata'],
+        'checked': '2026-12-16',
+        'phones': ['+385 98 1699 557'],
+        'emails': ['mpc@mpco.hr'],
+        'contact_sources': ['https://mpco.hr/kontakt/'],
+        'contact_checked': '2026-12-16',
+    },
+])
+
+ROWS['sr-gornji-karlovac'][0:0] = [
+    {
+        'id': 'hr-sr-gk-karlovac-deanery',
+        'parent': 'sr-gornji-karlovac',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Karlovac Deanery',
+        'local': 'Архијерејско намесништво карловачко',
+        'country': 'HR',
+        'seat': 'Karlovac',
+        'address': ['Vjekoslava Klaića 4b', '47000 Karlovac, Croatia'],
+        'sources': ['https://www.eparhija-gornjokarlovacka.hr/adresar/'],
+        'checked': '2026-12-16',
+        'phones': ['+385 95 431 2121'],
+        'emails': ['arh.nam.ka@eparhija-gornjokarlovacka.hr'],
+        'contact_sources': ['https://www.eparhija-gornjokarlovacka.hr/adresar/'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'hr-sr-gk-plaski-deanery',
+        'parent': 'sr-gornji-karlovac',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Plaški Deanery',
+        'local': 'Архијерејско намесништво плашчанско',
+        'country': 'HR',
+        'seat': 'Rijeka',
+        'address': ['Ivana Zajca 24/III', '51000 Rijeka, Croatia'],
+        'sources': ['https://www.eparhija-gornjokarlovacka.hr/adresar/'],
+        'checked': '2026-12-16',
+        'phones': ['+385 51 319 064', '+385 95 723 3564'],
+        'emails': ['arh.nam.pl@eparhija-gornjokarlovacka.hr'],
+        'contact_sources': ['https://www.eparhija-gornjokarlovacka.hr/adresar/'],
+        'contact_checked': '2026-12-16',
+    },
+]
+
+ROWS['sr-zagreb-ljubljana'][0:0] = [
+    {
+        'id': 'hr-sr-zagreb-deanery',
+        'parent': 'sr-zagreb-ljubljana',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Zagreb Deanery',
+        'local': 'Архијерејско намјесништво загребачко',
+        'country': 'HR',
+        'seat': 'Zagreb',
+        'address': ['Ilica 7', '10000 Zagreb, Croatia'],
+        'sources': ['https://mitropolija-zagrebacka.org/kontakti/',
+         'https://mitropolija-zagrebacka.org/linkovi/'],
+        'checked': '2026-12-16',
+        'phones': ['+385 95 811 39 00'],
+        'contact_sources': ['https://mitropolija-zagrebacka.org/kontakti/'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'hr-sr-bjelovar-deanery',
+        'parent': 'sr-zagreb-ljubljana',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Bjelovar Deanery',
+        'local': 'Архијерејско намјесништво бјеловарско',
+        'country': 'HR',
+        'seat': 'Bjelovar',
+        'sources': ['https://mitropolija-zagrebacka.org/kontakti/',
+         'https://mitropolija-zagrebacka.org/linkovi/'],
+        'checked': '2026-12-16',
+        'phones': ['+385 95 811 39 00'],
+        'contact_sources': ['https://mitropolija-zagrebacka.org/kontakti/'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'hr-sr-grubisno-polje-deanery',
+        'parent': 'sr-zagreb-ljubljana',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Grubišno Polje Deanery',
+        'local': 'Архијерејско намјесништво грубишно-пољско',
+        'country': 'HR',
+        'seat': 'Grubišno Polje',
+        'address': ['Stupovača Selska 120', '44320 Kutina, Croatia'],
+        'sources': ['https://mitropolija-zagrebacka.org/kontakti/',
+         'https://mitropolija-zagrebacka.org/linkovi/'],
+        'checked': '2026-12-16',
+        'phones': ['+385 99 401 31 01'],
+        'emails': ['daliborp333@gmail.com'],
+        'contact_sources': ['https://mitropolija-zagrebacka.org/kontakti/'],
+        'contact_checked': '2026-12-16',
+    },
+]
+
+CONTACT_REVIEW = json.loads(Path(__file__).with_name(
+    "directory_croatia_contacts.json").read_text(encoding="utf-8"))
+_contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
+if CONTACT_REVIEW.keys() - _contact_rows.keys():
+    raise ValueError("Croatia contact review references unknown locations")
+for _id, _update in CONTACT_REVIEW.items():
+    _contact_rows[_id].update(_update)
+
+
 ENGLISH_NAMES = {
     item["id"]: item["name"]
     for source_rows in ROWS.values()
@@ -431,12 +552,12 @@ ENGLISH_NAMES = {
 
 EXPECTED = {
     "bg-western-central-europe": 1,
-    "mk-europe": 3,
+    "mk-europe": 4,
     "romania": 1,
     "sr-dalmatia": 25,
-    "sr-gornji-karlovac": 26,
+    "sr-gornji-karlovac": 28,
     "sr-osijek-baranja": 66,
-    "sr-zagreb-ljubljana": 18,
+    "sr-zagreb-ljubljana": 21,
 }
 
 
@@ -473,7 +594,7 @@ def build():
             if item.get("parent") not in branch_seen:
                 raise ValueError("%s hangs off an unknown branch parent: %s" %
                                  (row_id, item.get("parent")))
-            if item.get("kind") not in {"parish", "monastery"}:
+            if item.get("kind") not in {"diocese", "parish", "monastery"}:
                 raise ValueError("%s has unsupported kind" % row_id)
             if not item.get("local"):
                 raise ValueError("%s has no local name" % row_id)
@@ -509,7 +630,8 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("Croatia: 140 verified bodies across 7 canonical parents")
+    total = sum(len(payload["rows"]) for payload in payloads.values())
+    print(f"Croatia: {total} verified bodies across {len(payloads)} canonical parents")
     return 0
 
 
