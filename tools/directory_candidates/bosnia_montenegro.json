@@ -1829,6 +1829,17 @@
         "Olovo was transferred to Dabar from a different deanery than Srebrenica-Podrinje. Add under Dabar directly until its new deanery is documented.",
         "Municipal reports on the church in Nova Kasaba and historic data disagree on dedication. No separately corroborated current Orthodox worship found there. Malo Polje, Han Kram and Kraljevo Polje remain construction leads. The two named village churches Koprivno and Derventa sit under the confirmed deanery until each parish link is directly established."
       ]
+    },
+    "ba-banja-luka-city-first": {
+      "area": "Banja Luka city Orthodox deanery and Lauš in Zmijanje deanery",
+      "checked": "2026-12-16",
+      "new_rows": 29,
+      "notes": [
+        "The published baseline contained eight monastery rows only. No new monastery rows are included in this city packet. Lauš falls under Zmijanje Deanery despite being in Banja Luka proper.",
+        "The central cathedral and Holy Trinity court church are distinct current venues. The Holy Trinity church has no separate parish in the church's roster.",
+        "Direct cathedral and Lauš contact numbers verified. Other cadastral or parish office addresses shown only on the appropriate administrative row unless a located venue shares the same street. Historical priest mobiles and unconfirmed mailboxes were withheld.",
+        "The secondary Epiphany listing repeats the cathedral phone, so the Epiphany row has no published phone. New Serbian-Russian Transfiguration Church has held its first liturgy and was visited in 2026. Regular access is still being checked. Military and police chapels await evidence of public worship access."
+      ]
     }
   }
 }

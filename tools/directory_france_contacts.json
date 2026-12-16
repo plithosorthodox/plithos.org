@@ -1669,6 +1669,35 @@
       "alexandru.ojica@mitropolia.eu"
     ]
   },
+  "fr-ro-le-gosier-guadeloupe-paroisse-saint-georges-23-avr": {
+    "checked": "2026-12-16",
+    "locality": "Le Gosier",
+    "name": "Saint George Romanian Orthodox Parish in Le Gosier",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+      "https://app.catholique-guadeloupe.org/actualite/actualite.php?idtf=97100767",
+      "https://stpierre-stpaul.catholique-guadeloupe.org/?view=celebration_liste_jour"
+    ],
+    "address": [
+      "Chapelle du Saint-Esprit de Mare-Gaillard",
+      "Rue de la Chapelle",
+      "97190 Le Gosier"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+      "https://orthodoxie.com/annuaire?departement=971",
+      "https://romaniaexpres.com/wp-content/uploads/2016/11/Ghidul-mediului-asociativ-romanesc.pdf#page=102"
+    ],
+    "phones": [
+      "+590 690 53 09 74",
+      "+590 590 32 45 14"
+    ],
+    "emails": [
+      "guadeloupe@mitropolia.eu"
+    ]
+  },
   "fr-ro-le-havre-paroisse-du-saint-gd-mrt-georges-et-du-saint-ven-pai": {
     "checked": "2026-12-16",
     "locality": "Le Havre",
@@ -2062,6 +2091,329 @@
     ],
     "emails": [
       "metz@mitropolia.eu"
+    ]
+  },
+  "fr-ro-monastic-cantauque-communaute-monastique-de-la-theotokos-et-de-st-marti": {
+    "checked": "2026-12-16",
+    "locality": "Villebazy",
+    "name": "Monastery of the Theotokos and Saint Martin of Cantauque",
+    "sources": [
+      "https://www.monastere-cantauque.com/en/monastery-address-and-location/",
+      "https://www.mitropolia.eu/fr/site/207/",
+      "https://www.mitropolia.eu/fr/site/191/"
+    ],
+    "address": [
+      "Domaine de Cantauque",
+      "11250 Villebazy"
+    ],
+    "address_source": "https://www.monastere-cantauque.com/en/monastery-address-and-location/",
+    "site": "https://www.monastere-cantauque.com/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.monastere-cantauque.com/en/monastery-address-and-location/",
+      "https://www.mitropolia.eu/fr/site/207/",
+      "https://www.mitropolia.eu/fr/site/191/"
+    ],
+    "phones": [
+      "+33 4 68 31 69 61"
+    ],
+    "emails": [
+      "cantauque@mitropolia.eu"
+    ]
+  },
+  "fr-ro-monastic-castellane-skyte-de-la-st-jean-casien-29-fevrier": {
+    "checked": "2026-12-16",
+    "locality": "Castellane",
+    "name": "Saint John Cassian Skete",
+    "sources": [
+      "https://orthodoxie.com/annuaire/monastere-saint-jean-cassien-et-saint-denis-le-petit-399",
+      "https://www.mitropolia.eu/fr/site/207/",
+      "https://www.mitropolia.eu/fr/site/191/"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodoxie.com/annuaire/monastere-saint-jean-cassien-et-saint-denis-le-petit-399",
+      "https://www.mitropolia.eu/fr/site/207/",
+      "https://www.mitropolia.eu/fr/site/191/"
+    ],
+    "phones": [
+      "+33 7 45 17 97 05"
+    ]
+  },
+  "fr-ro-monastic-godoncourt-monastere-la-nativite-de-la-mere-de-dieu-8-septembre": {
+    "checked": "2026-12-16",
+    "locality": "Godoncourt",
+    "name": "Nativity of the Mother of God Monastery",
+    "sources": [
+      "https://www.monasteregodoncourt.com/",
+      "https://www.mitropolia.eu/fr/site/207/",
+      "https://www.mitropolia.eu/fr/site/191/"
+    ],
+    "address": [
+      "116 rue Haute",
+      "88410 Godoncourt"
+    ],
+    "address_source": "https://www.monasteregodoncourt.com/",
+    "site": "https://www.monasteregodoncourt.com/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.monasteregodoncourt.com/",
+      "https://www.mitropolia.eu/fr/site/207/",
+      "https://www.mitropolia.eu/fr/site/191/"
+    ],
+    "phones": [
+      "+33 7 67 78 60 17"
+    ],
+    "emails": [
+      "contact@monasteregodoncourt.com"
+    ]
+  },
+  "fr-ro-monastic-kerbeneat-communaute-monastique-du-st-isaac-le-syrien-28-janvi": {
+    "checked": "2026-12-16",
+    "locality": "Plounéventer",
+    "name": "Saint Isaac the Syrian Monastery of Kerbénéat",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/191/",
+      "https://orthodoxie.com/annuaire/monastere-de-kerbeneat-plouneventer-saint-isaac-le-syrien-407",
+      "https://asso-info.fr/les-amis-de-kerbeneat"
+    ],
+    "address": [
+      "Monastère de Kerbénéat",
+      "29400 Plounéventer"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/191/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.mitropolia.eu/fr/site/191/",
+      "https://orthodoxie.com/annuaire/monastere-de-kerbeneat-plouneventer-saint-isaac-le-syrien-407",
+      "https://www.mitropolia.eu/fr/site/207/"
+    ],
+    "phones": [
+      "+33 7 83 60 20 12"
+    ],
+    "emails": [
+      "kerbeneat@mitropolia.eu"
+    ]
+  },
+  "fr-ro-monastic-la-malvialle-communaute-monastique-de-l-exaltation-de-la-sainte-c": {
+    "checked": "2026-12-16",
+    "locality": "Rochefort-Montagne",
+    "name": "Exaltation of the Holy Cross Monastery of La Malvialle",
+    "sources": [
+      "https://lamalvialle.mitropolia.eu/index.fr.html",
+      "https://www.mitropolia.eu/fr/site/207/",
+      "https://www.mitropolia.eu/fr/site/191/"
+    ],
+    "address": [
+      "Domaine de la Malvialle",
+      "63210 Rochefort-Montagne"
+    ],
+    "address_source": "https://lamalvialle.mitropolia.eu/index.fr.html",
+    "site": "https://lamalvialle.mitropolia.eu/index.fr.html",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://lamalvialle.mitropolia.eu/index.fr.html",
+      "https://www.mitropolia.eu/fr/site/207/",
+      "https://www.mitropolia.eu/fr/site/191/"
+    ],
+    "phones": [
+      "+33 4 73 65 85 13"
+    ],
+    "emails": [
+      "lamalvialle@mitropolia.eu"
+    ]
+  },
+  "fr-ro-monastic-le-ricardes-communaute-monastique-de-la-nativite-de-la-mere-de-d": {
+    "checked": "2026-12-16",
+    "locality": "Saint-Georges-de-Lévéjac",
+    "name": "Nativity of the Mother of God Monastery of Le Ricardès",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/191/",
+      "https://orthodoxie.com/annuaire/monastere-de-la-nativite-de-la-mere-de-dieu-saint-georges-413",
+      "https://www.mitropolia.eu/fr/site/207/"
+    ],
+    "address": [
+      "Le Ricardès",
+      "48500 Saint-Georges-de-Lévéjac"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/191/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.mitropolia.eu/fr/site/191/",
+      "https://orthodoxie.com/annuaire/monastere-de-la-nativite-de-la-mere-de-dieu-saint-georges-413",
+      "https://www.mitropolia.eu/fr/site/207/"
+    ],
+    "phones": [
+      "+33 4 66 31 77 63"
+    ],
+    "emails": [
+      "lericardes@mitropolia.eu"
+    ]
+  },
+  "fr-ro-monastic-le-vilar-communaute-monastique-de-la-dormition-de-la-mere-de": {
+    "checked": "2026-12-16",
+    "locality": "Villelongue-dels-Monts",
+    "name": "Dormition of the Mother of God Monastery of Le Vilar",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/191/",
+      "https://orthodoxie.com/annuaire/monastere-de-la-dormition-de-la-mere-de-dieu-villelongue-417",
+      "https://www.orthodoxe-toulouse.fr/pelerinage-monastere-santa-maria-del-vilar/"
+    ],
+    "address": [
+      "Prieuré Santa Maria del Vilar",
+      "Cami del Vilar, Le Vilar",
+      "66740 Villelongue-dels-Monts"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/191/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.mitropolia.eu/fr/site/191/",
+      "https://orthodoxie.com/annuaire/monastere-de-la-dormition-de-la-mere-de-dieu-villelongue-417",
+      "https://www.mitropolia.eu/fr/site/207/"
+    ],
+    "phones": [
+      "+33 4 68 89 64 61",
+      "+33 6 26 33 52 19"
+    ],
+    "emails": [
+      "vilar@mitropolia.eu"
+    ]
+  },
+  "fr-ro-monastic-limours-communaute-monastique-de-la-protection-de-la-mere-de": {
+    "checked": "2026-12-16",
+    "locality": "Limours",
+    "name": "Protection of the Mother of God Monastery",
+    "sources": [
+      "https://mitropolia.eu/fr/site/147/contact.htm",
+      "https://www.mitropolia.eu/fr/site/207/",
+      "https://www.mitropolia.eu/fr/site/191/"
+    ],
+    "address": [
+      "1 boulevard du Général-Leclerc",
+      "91470 Limours"
+    ],
+    "address_source": "https://mitropolia.eu/fr/site/147/contact.htm",
+    "site": "https://limours.mitropolia.eu/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://mitropolia.eu/fr/site/147/contact.htm",
+      "https://www.mitropolia.eu/fr/site/207/",
+      "https://www.mitropolia.eu/fr/site/191/"
+    ],
+    "phones": [
+      "+33 9 53 75 91 91"
+    ],
+    "emails": [
+      "limours@mitropolia.eu"
+    ]
+  },
+  "fr-ro-monastic-porquerolles-communaute-monastique-saint-marie-l-egyptienne-1-avr": {
+    "checked": "2026-12-16",
+    "locality": "Hyères",
+    "name": "Hermitage of Saint Mary of Egypt and Saint Dionysius the Little",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/191/",
+      "https://orthodoxie.com/annuaire/ermitage-saint-denis-le-petit-hyeres-332",
+      "https://portcros-parcnational.fr/fr/des-connaissances/patrimoine-culturel/personnages-celebres/figures-historiques/le-pere-seraphin-un"
+    ],
+    "address": [
+      "Fort de la Repentance",
+      "Île de Porquerolles",
+      "83400 Hyères"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/191/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.mitropolia.eu/fr/site/191/",
+      "https://orthodoxie.com/annuaire/ermitage-saint-denis-le-petit-hyeres-332",
+      "https://portcros-parcnational.fr/fr/des-connaissances/patrimoine-culturel/les-forts-et-batteries/forts-et-batteries-porquerolles"
+    ],
+    "phones": [
+      "+33 6 49 70 20 12"
+    ]
+  },
+  "fr-ro-monastic-rosiers-communaute-monastique-de-l-annonciation-25-mars": {
+    "checked": "2026-12-16",
+    "locality": "Poligny",
+    "name": "Annunciation Monastery of Rosiers",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/191/",
+      "https://www.mitropolia.eu/fr/site/207/"
+    ],
+    "address": [
+      "30 bis rue du Château",
+      "77167 Rosiers-Poligny"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/191/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.mitropolia.eu/fr/site/191/",
+      "https://www.mitropolia.eu/fr/site/207/"
+    ],
+    "phones": [
+      "+33 1 64 45 07 04"
+    ],
+    "emails": [
+      "rosiers@mitropolia.eu"
+    ]
+  },
+  "fr-ro-monastic-saint-michel-la-foret-communaute-monastique-des-stes-odile-et-theodora-de": {
+    "checked": "2026-12-16",
+    "locality": "Saint-Michel-Tubœuf",
+    "name": "Monastery of Saint Odile and Saint Theodora of Sihla",
+    "sources": [
+      "https://st-michel-la-foret.mitropolia.eu/ro/coordonate-contact/",
+      "https://www.mitropolia.eu/fr/site/207/",
+      "https://www.mitropolia.eu/fr/site/191/"
+    ],
+    "address": [
+      "Ferme des Bruyères",
+      "61300 Saint-Michel-Tubœuf"
+    ],
+    "address_source": "https://st-michel-la-foret.mitropolia.eu/ro/coordonate-contact/",
+    "site": "https://st-michel-la-foret.mitropolia.eu/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://st-michel-la-foret.mitropolia.eu/ro/coordonate-contact/",
+      "https://www.mitropolia.eu/fr/site/207/",
+      "https://www.mitropolia.eu/fr/site/191/"
+    ],
+    "phones": [
+      "+33 2 33 34 21 64",
+      "+33 6 36 63 77 23"
+    ],
+    "emails": [
+      "st.michel-la-foret@mitropolia.eu"
+    ]
+  },
+  "fr-ro-monastic-sauvagnac-communaute-monastique-de-l-entree-de-la-mere-de-dieu": {
+    "checked": "2026-12-16",
+    "locality": "Saint-Léger-la-Montagne",
+    "name": "Monastery of the Entry of the Mother of God into the Temple and Saint Elijah of Sauvagnac",
+    "sources": [
+      "https://sauvagnac.mitropolia.eu/pagina/",
+      "https://www.visitlimousin.com/sejourner/activites/les-activites-culturelles/chapelle-notre-dame-de-sauvagnac-saint-leger-la-montagne-saint-leger-la-montagne-fr-4130243/",
+      "https://www.mitropolia.eu/fr/site/207/"
+    ],
+    "address": [
+      "Prieuré Notre-Dame de Sauvagnac",
+      "Sauvagnac",
+      "87340 Saint-Léger-la-Montagne"
+    ],
+    "address_source": "https://sauvagnac.mitropolia.eu/pagina/",
+    "site": "https://sauvagnac.mitropolia.eu/fr/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://sauvagnac.mitropolia.eu/pagina/",
+      "https://www.visitlimousin.com/sejourner/activites/les-activites-culturelles/chapelle-notre-dame-de-sauvagnac-saint-leger-la-montagne-saint-leger-la-montagne-fr-4130243/",
+      "https://www.mitropolia.eu/fr/site/191/"
+    ],
+    "phones": [
+      "+33 6 95 53 13 04",
+      "+33 7 51 42 14 84"
+    ],
+    "emails": [
+      "sauvagnac@mitropolia.eu"
     ]
   },
   "fr-ro-monestier-paroisse-saint-nectaire-et-sainte-foy-9-nov-et-6-oct": {

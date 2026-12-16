@@ -4702,3 +4702,20 @@ SEATS.update({place: place for place in (
     "Vlasenica",
     "Vukšić Polje, Milići",
 )})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Borik, Banja Luka",
+    "Drakulić, Banja Luka",
+    "Lauš, Banja Luka",
+    "Motike, Banja Luka",
+    "Nova Varoš and Rosulje, Banja Luka",
+    "Obilićevo, Banja Luka",
+    "Paprikovac, Banja Luka",
+    "Petrićevac, Banja Luka",
+    "Rebrovac, Banja Luka",
+    "Starčevica, Banja Luka",
+    "Vrbanja, Banja Luka",
+    "Česma, Banja Luka",
+    "Šargovac, Banja Luka",
+)})

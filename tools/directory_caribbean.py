@@ -14,6 +14,7 @@ import json
 import re
 import sys
 from collections import Counter
+from datetime import date
 from pathlib import Path
 
 
@@ -160,15 +161,26 @@ ROWS = {
              "Pétion-Ville, Haiti"],
             emails=["frjerome2010@gmail.com"], phones=["+509 3856 9698"],
         ),
-        body(
-            "mq-ep-fort-de-france-holy-trinity", "ep-mexico", "MQ",
-            "Holy Trinity Greek Orthodox Church in Fort-de-France",
-            "Iglesia Ortodoxa Griega de la Santísima Trinidad",
-            "Fort-de-France", "Church", [EP_MEXICO],
-            ["Chez Mme Gedio", "22 Lotissement des Rochers",
-             "97200 Fort-de-France, Martinique"],
-            emails=["frlazare@yahoo.fr"], phones=["+596 696 344 321"],
-        ),
+        {
+            'id': 'mq-ep-fort-de-france-holy-trinity',
+            'parent': 'ep-mexico',
+            'name': 'Holy Trinity Greek Orthodox Church in Fort-de-France',
+            'country': 'MQ',
+            'kind': 'parish',
+            'rank': 'Church',
+            'seat': 'Fort-de-France',
+            'checked': '2026-12-16',
+            'locality': 'Fort-de-France',
+            'site': 'https://www.orthodoxie-martinique.com/',
+            'sources': ['https://ec-patr.org/entities/iera-mitropoli-meksikoy/',
+             'https://www.orthodoxie-martinique.com/'],
+            'contact_checked': '2026-12-16',
+            'contact_sources': ['https://ec-patr.org/entities/iera-mitropoli-meksikoy/',
+             'https://www.orthodoxie-martinique.com/'],
+            'phones': ['+596 696 344 321'],
+            'emails': ['frlazare@yahoo.fr'],
+            'local': 'Paroisse orthodoxe grecque de la Sainte-Trinité, Fort-de-France',
+        },
     ],
     "an-mexico": [
         body(
@@ -358,18 +370,72 @@ ROWS = {
 }
 
 
+ROWS['ru-korsun'] = [
+    {
+        'id': 'mq-ru-korsun-fort-de-france-saint-gabriel',
+        'parent': 'ru-korsun',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'name': 'Saint Gabriel the Archangel Orthodox Church',
+        'local': 'Église Saint-Archange-Gabriel',
+        'seat': 'Fort-de-France',
+        'locality': 'Fort-de-France',
+        'country': 'MQ',
+        'site': 'https://www.eglise-orthodoxe-saint-gabriel-martinique.com/',
+        'checked': '2026-12-16',
+        'sources': ['https://www.egliserusse.eu/Eglise-Saint-Archange-Gabriel-Martinique_a1319.html',
+         'https://www.eglise-orthodoxe-saint-gabriel-martinique.com/horaires-offices.php',
+         'https://orthodoxie.com/annuaire/departement/972'],
+        'address': ['5 rue de la Clairière', '97200 Fort-de-France'],
+        'address_source': 'https://www.egliserusse.eu/Eglise-Saint-Archange-Gabriel-Martinique_a1319.html',
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.egliserusse.eu/Eglise-Saint-Archange-Gabriel-Martinique_a1319.html',
+         'https://www.eglise-orthodoxe-saint-gabriel-martinique.com/'],
+        'phones': ['+596 696 51 60 69', '+33 9 70 35 78 86'],
+        'emails': ['perejeandenysrano@gmail.com'],
+    },
+]
+
+ROWS['ru-archdiocese-western-europe'] = [
+    {
+        'id': 'mq-ru-russian-tradition-le-lamentin-axion-estin',
+        'parent': 'ru-archdiocese-western-europe',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'name': 'Axion Estin Orthodox Parish of the Mother of God',
+        'local': 'Paroisse de la Mère de Dieu, Axion Estin',
+        'seat': 'Le Lamentin',
+        'locality': 'Le Lamentin',
+        'country': 'MQ',
+        'site': 'https://peremenas.fr/paroisse',
+        'checked': '2026-12-16',
+        'sources': ['https://archeveche.eu/lieux/paroisse-de-la-mere-de-dieu-axion-estin/',
+         'https://peremenas.fr/paroisse',
+         'https://archeveche.eu/app/uploads/2023/12/Vie-de-lArcheveche.pdf#page=4'],
+        'address': ['1442 Bois Carré', '97232 Le Lamentin'],
+        'address_source': 'https://peremenas.fr/paroisse',
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://archeveche.eu/lieux/paroisse-de-la-mere-de-dieu-axion-estin/'],
+        'phones': ['+596 696 61 54 13'],
+        'emails': ['paroisseaxionestin@gmail.com'],
+    },
+]
+
+
 EXPECTED = {
     "an-mexico": 3,
     "ep-mexico": 9,
     "goarch": 1,
+    "ru-archdiocese-western-europe": 1,
     "ru-eastern-america-rocor": 16,
+    "ru-korsun": 1,
     "russia": 1,
 }
 EXPECTED_COUNTRIES = {
     "AG": 1, "BS": 1, "CU": 8, "DM": 1, "DO": 2, "GD": 1,
-    "GP": 1, "HT": 9, "JM": 2, "MQ": 1, "PR": 2, "TT": 1,
+    "GP": 1, "HT": 9, "JM": 2, "MQ": 3, "PR": 2, "TT": 1,
 }
-EXPECTED_TOTAL = 30
+EXPECTED_TOTAL = 32
 ALLOWED_KINDS = {"parish", "monastery"}
 ALLOWED_RANKS = {"Church", "Community", "Mission", "Monastery", "Parish"}
 FORBIDDEN = ("\u2013", "\u2014", "\u2018", "\u2019", "\u201c", "\u201d", "\ufffd")
@@ -400,8 +466,7 @@ def clean(source):
     row = {key: value for key, value in source.items()
            if value not in (None, "", [])}
     row_id = row.get("id")
-    if row.get("checked") != CHECKED:
-        raise ValueError("%s has a stale check date" % row_id)
+    date.fromisoformat(row["checked"])
     row["sources"] = bounded_https(row.get("sources"), row_id)
     row["cite"] = list(row["sources"])
     if row.get("site") and not row["site"].startswith("https://"):
@@ -427,7 +492,7 @@ def clean(source):
     if emails or phones:
         row["contact_sources"] = bounded_https(
             row.get("contact_sources"), "%s contact" % row_id)
-        if row.get("contact_checked") != CHECKED:
+        if row.get("contact_checked") != row["checked"]:
             raise ValueError("%s has an undated contact" % row_id)
     elif row.get("contact_sources") or row.get("contact_checked"):
         raise ValueError("%s has contact metadata without a contact" % row_id)

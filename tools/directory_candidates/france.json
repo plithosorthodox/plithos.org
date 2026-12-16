@@ -621,6 +621,82 @@
           "reason": "Old direct parish URLs in Besançon, Grenoble and Metz could not be opened reliably in this pass. Nancy uses its working current parish website instead of the older Free.fr host."
         }
       ]
+    },
+    "fr-romanian-monastic": {
+      "v": 1,
+      "country": "FR",
+      "checked": "2026-12-16",
+      "scope": "All twelve existing Romanian Orthodox monastic records in metropolitan France.",
+      "cases": [
+        {
+          "key": "castellane",
+          "status": "role phone verified, precise premises unverified",
+          "sources": [
+            "https://www.mitropolia.eu/fr/site/207/",
+            "https://www.mitropolia.eu/fr/site/191/",
+            "https://orthodoxie.com/annuaire/monastere-saint-jean-cassien-et-saint-denis-le-petit-399",
+            "https://romanialangatine.com/institutii-publice/biserici/biserica-schitul-sfantul-ioan-casian-castellane-2750"
+          ],
+          "reason": "Public sources identify Serapion and Castellane commune. Itinerary search pin appears to be the commune itself. Keep visitor address blank pending a precise first-party statement."
+        },
+        {
+          "key": "porquerolles-canonical-occupant",
+          "status": "single Romanian current record",
+          "sources": [
+            "https://www.mitropolia.eu/fr/site/207/",
+            "https://portcros-parcnational.fr/fr/des-connaissances/patrimoine-culturel/personnages-celebres/figures-historiques/le-pere-seraphin-un",
+            "https://provence-alpes-cotedazur.com/que-faire/culture-et-patrimoine/lieux/fort-de-la-repentance-hyeres-fr-2873785/"
+          ],
+          "reason": "Tourism page still refers to original Saint-Antoine-le-Grand dependency and Séraphin. The national park that owns the fort records transfer to Romanian Saint John Cassian congregation led by Vasile, whom the current Metropolitan and Orthodox directory list. Do not split the double patronage or add a second parish at the same fort."
+        },
+        {
+          "key": "la-malvialle-parish-listing",
+          "status": "one location retained",
+          "sources": [
+            "https://www.mitropolia.eu/fr/site/207/",
+            "https://lamalvialle.mitropolia.eu/index.fr.html",
+            "https://orthodoxie.com/annuaire/departement/63"
+          ],
+          "reason": "Monastery site gives regular Sunday and feast worship and a single congregation at its own site. The aggregator duplicates the place as both monastery and parish-level listing without distinct governance, rites, address or local contact."
+        },
+        {
+          "key": "saint-michel-name",
+          "status": "visitor locality corrected",
+          "sources": [
+            "https://www.mitropolia.eu/fr/site/191/",
+            "https://st-michel-la-foret.mitropolia.eu/ro/coordonate-contact/"
+          ],
+          "reason": "Saint-Michel-la-Forêt is the monastery’s usage. Its own contacts identify Saint-Michel-Tubœuf as the physical commune and a newer set of phones than the regional roster."
+        }
+      ]
+    },
+    "gp-antilles": {
+      "v": 1,
+      "country": "GP",
+      "checked": "2026-12-16",
+      "scope": "Current Romanian and Antiochian jurisdiction listings",
+      "cases": [
+        {
+          "key": "fr-ro-le-gosier-guadeloupe-paroisse-saint-georges-23-avr",
+          "status": "verified two active chapels",
+          "sources": [
+            "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+            "https://app.catholique-guadeloupe.org/actualite/actualite.php?idtf=97100767",
+            "https://stpierre-stpaul.catholique-guadeloupe.org/?view=celebration_liste_jour",
+            "https://orthodoxie.com/annuaire?departement=971",
+            "https://romaniaexpres.com/wp-content/uploads/2016/11/Ghidul-mediului-asociativ-romanesc.pdf#page=102"
+          ],
+          "reason": "First-party Romanian roster names both Le Gosier venues. January 2026 Catholic diocesan report names the ongoing rotating Divine Liturgy and current priest. Host schedule confirms building names. Existing parish row uses roster-first venue; second chapel added as dependent worship site. Old Orthodoxie GP domain failed DNS."
+        },
+        {
+          "key": "gp-an-pointe-a-pitre-community",
+          "status": "existing Antiochian row retained",
+          "sources": [
+            "https://iglesiaortodoxa.org.mx/informacion/arquidiocesis/parroquias/el-caribe/"
+          ],
+          "reason": "Current Mexican and Caribbean Archdiocese schedule confirms Sunday liturgy at its only explicitly published Pointe-à-Pitre address and existing role contacts. Do not reuse the Guadeloupe address as a Martinique location."
+        }
+      ]
     }
   }
 }

@@ -27,7 +27,7 @@
       "GP": 1,
       "HT": 9,
       "JM": 2,
-      "MQ": 1,
+      "MQ": 3,
       "PR": 2,
       "TT": 1
     },
@@ -35,10 +35,12 @@
       "an-mexico": 3,
       "ep-mexico": 9,
       "goarch": 1,
+      "ru-archdiocese-western-europe": 1,
       "ru-eastern-america-rocor": 16,
+      "ru-korsun": 1,
       "russia": 1
     },
-    "total": 30,
+    "total": 32,
     "contact_bodies": 28,
     "email_bodies": 28,
     "phone_bodies": 26,
@@ -285,5 +287,72 @@
         "https://www.m-p-c.org/?page_id=164"
       ]
     }
-  ]
+  ],
+  "current_parish_review": {
+    "mq-antilles": {
+      "v": 1,
+      "country": "MQ",
+      "checked": "2026-12-16",
+      "scope": "Current canonical Martinique Orthodox jurisdictions and active worship places",
+      "cases": [
+        {
+          "key": "mq-ep-fort-de-france-holy-trinity",
+          "status": "direct website verified, remove private mailing address from visitor directions",
+          "sources": [
+            "https://ec-patr.org/entities/iera-mitropoli-meksikoy/",
+            "https://www.orthodoxie-martinique.com/",
+            "https://www.orthodoxie-martinique.com/m%C3%A9tropolegrec-orthodoxedem%C3%A9xique"
+          ],
+          "reason": "The Ecumenical Patriarchate explicitly labels Chez Mme Gedio location a postal address, using Ταχ. διεύθυνσις. Parish website confirms identity and parent Metropolis of Mexico, but gives no exact public worship address. Proposed address:[] means unpublish address only, retaining row and cited source. Do not display the mailing address as worship premises."
+        },
+        {
+          "key": "mq-ep-skyte-notre-dame",
+          "status": "await distinct affiliation and premises",
+          "sources": [
+            "https://orthodoxie.com/annuaire/departement/972",
+            "https://orthodoxie.com/annuaire/skyte-notre-dame-martinique-393",
+            "https://www.orthodoxie-martinique.com/"
+          ],
+          "reason": "Secondary 2024-based roster lists the same priest as Holy Trinity for a possible skete in Ducos. It attributes this to the separate Metropolis of France. No first-party source for distinct governance or public venue; keep as candidate."
+        },
+        {
+          "key": "mq-an-saint-joseph",
+          "status": "await first-party island venue",
+          "sources": [
+            "https://orthodoxie.com/annuaire/departement/972",
+            "https://orthodoxie.com/annuaire/saint-joseph-martinique-391",
+            "https://iglesiaortodoxa.org.mx/informacion/arquidiocesis/parroquias/el-caribe/"
+          ],
+          "reason": "Secondary Orthodox directory names Saint Joseph with priest Yaquoub Mobayed and Antioch France jurisdiction. The Mexico Caribbean Archdiocese gives only Pointe-à-Pitre across Guadeloupe and Martinique. No direct source for current venue, boundaries or priest; do not merge the two listings or use Catholic Saint-Joseph location."
+        },
+        {
+          "key": "mq-ru-korsun-fort-de-france-saint-gabriel",
+          "status": "verified alternate Russian jurisdiction",
+          "sources": [
+            "https://www.egliserusse.eu/Eglise-Saint-Archange-Gabriel-Martinique_a1319.html",
+            "https://www.eglise-orthodoxe-saint-gabriel-martinique.com/horaires-offices.php",
+            "https://orthodoxie.com/annuaire/departement/972"
+          ],
+          "reason": "Korsun official listing and current parish site agree street, and confirm current name and services. Parish association site gives 97233, the distinct Schœlcher postal code. Use 97200 from the Russian diocese and multi-source confirmation for Fort-de-France Rue de la Clairière. Parish web telephone is French non-geographic."
+        },
+        {
+          "key": "mq-ru-russian-tradition-le-lamentin-axion-estin",
+          "status": "verified separate from Korsun Saint Gabriel",
+          "sources": [
+            "https://archeveche.eu/lieux/paroisse-de-la-mere-de-dieu-axion-estin/",
+            "https://peremenas.fr/paroisse"
+          ],
+          "reason": "Both parent Archdiocese and parish confirm street and commander. Own schedule gives 97232, the commune's postal code. Add Archdiocese public phone and email. Saints' honorific and Axion Estin preserved from parent roster."
+        },
+        {
+          "key": "mq-eof-notre-dame-des-graces",
+          "status": "kept out of canonical set",
+          "sources": [
+            "https://www.eof.fr/lieux/autres-lieux-en-france/notre-dame-des-gr%C3%A2ces-martinique/"
+          ],
+          "reason": "Own site identifies the Church of affiliation as Église Orthodoxe Française. No verified link to any canonical jurisdiction or same institutional identity as the separate Orthodox Holy Trinity or Saint Gabriel entries."
+        }
+      ]
+    }
+  }
 }

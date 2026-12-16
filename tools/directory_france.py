@@ -598,7 +598,7 @@ EXPECTED = {
     "ep-france": 59,
     "ep-ukrainian-western-europe": 1,
     "mk-europe": 1,
-    "ro-western-europe": 121,
+    "ro-western-europe": 122,
     "ru-archdiocese-western-europe": 47,
     "ru-great-britain-and-western-europe-rocor": 13,
     "ru-korsun": 38,
@@ -842,6 +842,34 @@ ROWS['ro-western-europe'].extend([
          'Hameau de Verrières',
          '42260 Saint-Germain-Laval'],
         'address_source': 'https://paroisseorthodoxemontbrison.weebly.com/adresse.html',
+    },
+])
+
+ROWS['ro-western-europe'].extend([
+    {
+        'id': 'gp-ro-le-gosier-saint-george-grand-bois',
+        'parent': 'fr-ro-le-gosier-guadeloupe-paroisse-saint-georges-23-avr',
+        'kind': 'parish',
+        'rank': 'Worship site',
+        'name': 'Saint George Parish at the Grand-Bois Chapel',
+        'local': 'Paroisse Saint-Georges à la Chapelle Notre-Dame-de-la-Délivrance',
+        'seat': 'Le Gosier',
+        'locality': 'Le Gosier',
+        'country': 'GP',
+        'sources': ['https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm',
+         'https://app.catholique-guadeloupe.org/actualite/actualite.php?idtf=97100767',
+         'https://stpierre-stpaul.catholique-guadeloupe.org/?view=celebration_liste_jour'],
+        'checked': '2026-12-16',
+        'address': ['Chapelle Notre-Dame-de-la-Délivrance de Grand-Bois',
+         'Rue de la Source',
+         '97190 Le Gosier'],
+        'address_source': 'https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm',
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm',
+         'https://orthodoxie.com/annuaire?departement=971',
+         'https://romaniaexpres.com/wp-content/uploads/2016/11/Ghidul-mediului-asociativ-romanesc.pdf#page=102'],
+        'phones': ['+590 690 53 09 74', '+590 590 32 45 14'],
+        'emails': ['guadeloupe@mitropolia.eu'],
     },
 ])
 
