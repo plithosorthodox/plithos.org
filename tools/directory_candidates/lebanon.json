@@ -2,19 +2,20 @@
   "v": 1,
   "country": "LB",
   "checked": "2026-11-15",
-  "method": "Current official patriarchal, archdiocesan, monastery, and Moscow Patriarchate records were reconciled body by body. Search engines and general directories were used only for discovery. Exact current bodies are published beneath their competent Church parents. Institutional telephone numbers and emails are preserved only where the body or its Church publishes them as public contact details. Clergy mobile numbers remain unpublished. Numbered gaps, unenumerated subordinate bodies, historical-only identities, affiliation-unclear bodies, and institutions without a distinct worship body remain unpublished.",
+  "method": "Current official patriarchal, archdiocesan, monastery, and Moscow Patriarchate records were reconciled body by body. Search engines and general directories were used only for discovery. Exact current bodies are published beneath their competent Church parents. Institutional telephone numbers and emails are preserved only where the body or its Church publishes them as public contact details. Public clergy numbers and addresses may be listed when the church identifies them as a current route for a specific body. Numbered gaps, unenumerated subordinate bodies, historical-only identities, affiliation-unclear bodies, and institutions without a distinct worship body remain unpublished.",
   "published_summary": {
     "an-beirut": 16,
     "an-zahleh": 26,
     "an-tripoli": 17,
     "antioch": 3,
     "russia": 2,
-    "total": 64,
+    "total": 172,
     "canonical_jurisdictions_represented": 2,
-    "contact_rows": 36,
-    "public_email_values": 2,
-    "public_phone_values": 44,
-    "body_owned_sites": 1
+    "contact_rows": 74,
+    "public_email_values": 5,
+    "public_phone_values": 89,
+    "body_owned_sites": 5,
+    "an-byblos": 108
   },
   "candidates": [
     {
@@ -142,7 +143,7 @@
     },
     {
       "issue": "Institutional contact boundary",
-      "result": "The Zahle roster's landline column is retained as parish contact. Its separate mobile column is printed beside named clergy and is not republished as an institutional contact. The Balamand and Shwayya monastery landlines remain, while published mobile or person-named email details are withheld. The Beirut hospital chapel's extension is withheld because the page supplies no usable base number with it.",
+      "result": "Read landline and clergy fields in context. A current parish or monastery can publish a clergy member's role contact. Historical or ambiguous lines and hospital extensions with no public base number were withheld. The current Balamand and Shwayya listings identify usable monastery contacts.",
       "sources": [
         "https://archzahle.com/archdiocese/parishes/",
         "https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf",
@@ -175,7 +176,7 @@
     },
     {
       "scope": "Personal clergy contact details",
-      "result": "Mobile numbers or email addresses printed beside a named clergyman are not republished as institutional contact details. A parish, monastery, or metochion contact is retained only where the official source publishes it for the body itself.",
+      "result": "Clergy contacts belong on a public row only when the church publishes them for outreach to the named body. Contacts assigned to retired clergy, missing numbers, and dates without evidence of a current assignment stay out.",
       "sources": [
         "https://archzahle.com/archdiocese/parishes/",
         "https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf"
@@ -218,5 +219,171 @@
         "https://directory.synod.com/listings/"
       ]
     }
-  ]
+  ],
+  "current_mount_lebanon_monastery_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "country": "LB",
+    "new_rows": 11,
+    "updated_rows": 3,
+    "anchors": {
+      "archdiocese": "https://antiochpatriarchate.org/en/archdioces/byblos-batroun-and-dependencies/",
+      "parish_snapshot": "https://web.archive.org/web/20260712174658id_/http://ortmtlb.org.lb/index.php/parishes",
+      "monastery_snapshot": "https://web.archive.org/web/20261004103125id_/http://www.ortmtlb.org.lb/index.php/monasteries",
+      "current_parishes": "http://www.ortmtlb.org.lb/index.php/parishes",
+      "current_monasteries": "http://www.ortmtlb.org.lb/index.php/monasteries"
+    },
+    "method": "The Patriarchate of Antioch names the diocesan host. That host responded over HTTP. Its direct HTTPS listener responds 404. The archived official records answer over HTTPS and contain the body names and contacts. Websites marked as the body's own are separately verified.",
+    "notes": {
+      "Broummana": "The currently active parish's own site directly supersedes the previously listed landlines and mobile. The main public parish email has two m letters. A nominal clergy email link in a secondary page location has a one-m typo and is omitted.",
+      "Hamatoura": "The active monastery gives current worship and public visitation schedules, and identifies Metropolitan Silouan as its diocesan bishop. The monastery appears in the Mount Lebanon roster and is distinct from already listed Tripoli monasteries in Kousba.",
+      "Douma": "The family publishes one office contact for the two monasteries. Separate monasteries confirmed in current April 2026 Antiochian reporting and kept as children. A third Catholicon point is held as the main church at the Saint John site, not a separate independent body in this packet.",
+      "Nabay": "The 1 February 2026 consecration and 10 July 2026 worship are documented independently of the 2015 stone laying. This is distinct from the Archangel Michael parish in Nabay.",
+      "Jal El Dib": "Held for old/new Annunciation site exact location split. Moscow reports that the old church is Antiochian property granted for Moscow regular use and the new church is separate. https://mospat.ru/en/news/93003/",
+      "Other parishes": "Compiled independently in a subsequent packet. No provisional roster mobiles added here.",
+      "Balamand": "Current monastery website supplies the visitor locality, listed landline, visitor mobile and email. The authoritative older directory prints a different mobile and its text has reversed digits; the current website controls.",
+      "Shwayya": "September 2025 guide and the Patriarchate's monastery page name the bishop as superior, and publish his mobile and email for the monastery. There is no independently owned monastery website."
+    }
+  },
+  "current_mount_lebanon_parish_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "country": "LB",
+    "rows": 97,
+    "contacts": 30,
+    "exact_locator_additions": 3,
+    "official_current_roster": "http://www.ortmtlb.org.lb/index.php/parishes",
+    "official_roster_mirror": "https://web.archive.org/web/20260712174658id_/http://ortmtlb.org.lb/index.php/parishes",
+    "authority": "https://antiochpatriarchate.org/en/archdioces/byblos-batroun-and-dependencies/",
+    "canonical_basis": "The Patriarchate of Antioch names this site as the official Mount Lebanon Archdiocese domain. The diocesan website answers HTTP, while the HTTPS listener returns 404. The working HTTPS mirror is an archived July 2026 capture of the same official rows. December live source returned 103 distinct listings and 103 matching article IDs.",
+    "phones": "Only complete, unique geographic landlines in the official Phone column that agree with the July 2026 archived official copy. Repeated numbers across different parishes, clergy mobile column, and person-name email columns stay omitted pending independent evidence of the current contact scope.",
+    "withheld_shared_landlines": {
+      "lb-an-byblos-aaramoun-prophet-elias": [
+        "+9611687156"
+      ],
+      "lb-an-byblos-abay-saint-george": [
+        "+9611689291"
+      ],
+      "lb-an-byblos-abediyeh-saint-george": [
+        "+9611687156"
+      ],
+      "lb-an-byblos-aghmeed-prophet-elias": [
+        "+9614531984"
+      ],
+      "lb-an-byblos-ain-darah-saint-george": [
+        "+9614531984"
+      ],
+      "lb-an-byblos-ain-sendyaneh-saint-thekla": [
+        "+9614295626",
+        "+9611204499"
+      ],
+      "lb-an-byblos-arsoun-saint-george": [
+        "+9614270806"
+      ],
+      "lb-an-byblos-bhamdoun-station-transfiguration-of-christ-the-saviour": [
+        "+9615260104"
+      ],
+      "lb-an-byblos-bhouwarah-saint-joseph-of-damascus": [
+        "+9615200456"
+      ],
+      "lb-an-byblos-bsaba-saint-george": [
+        "+9615434243"
+      ],
+      "lb-an-byblos-bshamoun-prophet-elias": [
+        "+9611687156"
+      ],
+      "lb-an-byblos-bsous-nativity-of-the-theotokos": [
+        "+9615941305"
+      ],
+      "lb-an-byblos-btaaboura-saint-george": [
+        "+9616730460"
+      ],
+      "lb-an-byblos-deir-el-qamar-our-lady-of-salvation": [
+        "+9614531984"
+      ],
+      "lb-an-byblos-deir-koubel-prophet-elias": [
+        "+9615434243"
+      ],
+      "lb-an-byblos-hammanah-prophet-elias": [
+        "+9615260104"
+      ],
+      "lb-an-byblos-jouar-el-khenchara-annunciation-of-the-theotokos": [
+        "+9611204499",
+        "+9614295626"
+      ],
+      "lb-an-byblos-jouret-arsoun-dormition-of-the-theotokos": [
+        "+9611687156"
+      ],
+      "lb-an-byblos-kfarhilda-saint-george": [
+        "+9616780043"
+      ],
+      "lb-an-byblos-kfarmatta-saint-george": [
+        "+9611689291"
+      ],
+      "lb-an-byblos-kfour-al-arbi-saint-symeon-the-stylite": [
+        "+9616780043"
+      ],
+      "lb-an-byblos-koubba-dormition-of-the-theotokos": [
+        "+9616730342"
+      ],
+      "lb-an-byblos-ksaybe-saint-george": [
+        "+9615200456"
+      ],
+      "lb-an-byblos-mehmarch-saint-george": [
+        "+9616730460"
+      ],
+      "lb-an-byblos-mkalles-prophet-elias": [
+        "+9611689291"
+      ],
+      "lb-an-byblos-mtein-saint-george": [
+        "+9614270168"
+      ],
+      "lb-an-byblos-nabay-holy-archangel-michael": [
+        "+9611250647"
+      ],
+      "lb-an-byblos-qannabet-broummana-annunciation-of-the-theotokos": [
+        "+9611250647"
+      ],
+      "lb-an-byblos-ramlieh-prophet-elias": [
+        "+9614531984"
+      ],
+      "lb-an-byblos-ras-el-metn-annunciation-of-the-theotokos": [
+        "+9614270806"
+      ],
+      "lb-an-byblos-ras-kifa-holy-archangel-michael": [
+        "+9616730460"
+      ],
+      "lb-an-byblos-rujmeh-annunciation-of-the-theotokos": [
+        "+9615200456"
+      ],
+      "lb-an-byblos-saoufar-saints-peter-and-paul": [
+        "+9614531984"
+      ],
+      "lb-an-byblos-shreen-saint-nicholas": [
+        "+9614270168"
+      ],
+      "lb-an-byblos-shweifat-dormition-of-the-theotokos": [
+        "+9615434243"
+      ],
+      "lb-an-byblos-wadi-shahrour-saint-john-the-baptist": [
+        "+9615941305"
+      ],
+      "lb-an-byblos-wajeh-el-hajar-holy-cross": [
+        "+9616730342"
+      ]
+    },
+    "held": {
+      "Annunciation of the Theotokos Church (Jal El Dib)": "The former Annunciation church is used by the Moscow metochion and a distinct new Annunciation church exists at another site. Reconcile exact locations and addresses before another row."
+    },
+    "excluded": [
+      "Four retired clergy entries represent people and contain no parish venue.",
+      "The Church of Saint George in Broummana is already in the monastery and parish packet with its own website and more recent phone and email."
+    ],
+    "article_alias_notes": {
+      "Aaramoun": "Official roster identifies the current dedication as Prophet Elias. Its route retains Saint George in the slug. December municipal news independently identifies Prophet Elias as the parish and its serving priest.",
+      "Btalloun": "Official roster identifies Nativity, but the Joomla URL contains Annunciation. Local reporting independently establishes one operating Eastern Orthodox Church of Our Lady in the locality. The visible Church roster label controls the dedication.",
+      "Qannabet Broummana": "July snapshot spells the locality AlKennabeh, December roster uses Qannabet Broumana. Slug still mentions Saint Anthony. Local pictures and name support the Annunciation venue; no merged St Anthony record.",
+      "Mrah Ghanem": "Separate from the exact Qannabet Broummana site with the same dedication. Official roster lists both and external location corroboration differentiates the quarters."
+    }
+  }
 }

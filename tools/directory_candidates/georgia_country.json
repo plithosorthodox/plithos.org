@@ -7,7 +7,7 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 540,
+    "total": 569,
     "contacts": 0,
     "ge-zugdidi": 50,
     "ge-poti": 13,
@@ -25,7 +25,8 @@
     "ge-gori": 29,
     "ge-surami": 23,
     "ge-samtavisi": 13,
-    "ge-nikozi": 1
+    "ge-nikozi": 1,
+    "ge-ruisi": 29
   },
   "candidates": [
     {
@@ -1624,6 +1625,74 @@
             "https://www.mematiane.ge/subproduct-details.php?id=28862"
           ],
           "reason": "Historic canonical associations are documented. Current recurring activity and routine lawful public access were not verified, with direct examples of clergy being barred from return. Future research candidate group only."
+        }
+      ]
+    },
+    "ge-ruisi": {
+      "v": 1,
+      "country": "GE",
+      "country_name": "Georgia",
+      "parent": "ge-ruisi",
+      "checked": "2026-12-16",
+      "packets": [
+        {
+          "name": "ge-ruisi-first-ready.json",
+          "new_rows": 15,
+          "updated_parents": 1
+        },
+        {
+          "name": "ge-ruisi-second-ready.json",
+          "new_rows": 14,
+          "updated_parents": 0
+        }
+      ],
+      "authority": [
+        "https://patriarchate.ge/eparchs/8",
+        "https://patriarchate.ge/news/154",
+        "https://mzk.ge/ge/tag/--1043",
+        "https://www.mematiane.ge/eparchy.php?id=130"
+      ],
+      "notes": [
+        "The Patriarchate's metropolitan address is the village of Urbnisi, in Kareli Municipality. It prints the current metropolitan's public role mobile next to the office address. The secondary clerical reference matches the same number. No independent eparchy site or public direct email was found. The Patriarchate footer accounts belong to the national church.",
+        "The three separate episcopal worship locations remain Urbnisi Sioni (Saint Stephen), Ruisi Transfiguration and Kareli Holy Trinity. A travel directory mislabels the Kareli church as Dmanisi, so first-party usage and the precise independent city-center placement control. The Kareli Saint George the Hagiorite Church is in the school's courtyard with publicly scheduled worship, but the school's education and data-protection contacts do not serve the church. The parish of Saint Anthim the Iberian is separately confirmed by 2024 consecration and 2026 worship plus parish school.",
+        "Mzovreti has three churches within the one monastery site and gets a single venue listing. Bermukhi is the Saint Mercurius monastic complex; Saint Joseph Catholicos is a church within it. The separate Saint John the Merciful monastery in Parekhi was founded in 2024. Tsiplovana is the Nativity monastery in the Dzama Valley; the St Barbara chapel reported in a later liturgy belongs to the distinct nearby Pichvnari men's monastery.",
+        "Saba's Tower monastery on the height near Kintsvisi is separate from the old Saint Nicholas complex. Its Good Thief chapel and Saint Sabbas nave are part of one operating monastery. August and April 2026 activity documented both cult sites. The Sarkineti Saint Shio Monastery is the Dzama Valley cave church in Elbakiantkari, separate from historic Shio-Mghvime near Mtskheta. A second Saint Job dedication in Sarkineti must be located before a separate listing.",
+        "A 2026 announcement publicly invited pilgrims to Saint John the Theologian Skete in Atotsi. This differs from the historic local Saint George and Saint Marina churches; no use of nearby boundary roads is implied. Newly consecrated Saint Marina is in Akhalsopeli village despite the report's Kareli heading. Vedreba monastery was listed historically as a convent but the latest 2026 notices and map identify a men's house. The current card wording uses Monastery without a gender claim. At Samtsevrisi the elevation of the Cross monastery is the old Saint George church location; the Archangels convent is separate and awaits refreshed activity evidence."
+      ],
+      "held": [
+        {
+          "name": "Kintsvisi Saint John the Baptist Monastery and Urbnisi convent",
+          "sources": [
+            "https://mzk.ge/ge/news/90690-11-sektembers-mitropoloti-iobi-saghvto-liturgias-aghavlens.html",
+            "https://mzk.ge/ge/news/90619-urbnisis-dedata-monastershi-saghvto-msakhureba-aghevlineba.html",
+            "https://karibche.ge/skhvadaskhva/chemi-sofeli/1469-urbnisi.html"
+          ],
+          "reason": "Recent worship confirmed, but independent mapping to a distinct campus or visitor entrance is needed to avoid duplicating the two existing episcopal sites."
+        },
+        {
+          "name": "Kabadokia Saint George, Tabor Transfiguration, Kldekari Saint John the Baptist and Lecheti",
+          "sources": [
+            "https://mzk.ge/ge/news/90757-meupe-iobma-kabadokiis-tsminda-giorgis-mamata-monastershi-liturgia-aghavlina.html",
+            "https://mzk.ge/ge/news/90501-mitropoliti-iobi-taboris-peristsvalebis-mamata-monastershi-msakhurebas-aghavlens.html",
+            "https://mzk.ge/ge/news/90544--mitropoliti-iobi-abukhalosa-da-kldekaris-monastrebshi-saghmrto-liturgias-aghavlens.html",
+            "https://mzk.ge/ge/news/91443-mghvdelmonazoni-shio-ubilava-lechetis-monastrisa-da-tadzris-tsinamdzghvrad-dainishna.html"
+          ],
+          "reason": "Current ecclesiastical activity or appointment is verified. Public site geography, independent local settlement and in Lecheti whether two named worship spaces share a campus need confirmation."
+        },
+        {
+          "name": "Bertubani Saint King Vakhtang",
+          "sources": [
+            "https://mzk.ge/ge/news/90064-mitropoliti-iobi-21-ivniss-bertubnis-monastershi-saghmrto-liturgias-aghavlens.html",
+            "https://mematiane.ge/subproduct-details.php?id=16666"
+          ],
+          "reason": "Current invitation establishes King Vakhtang monastery at Bertubani. Need to distinguish older Saint Mary of Egypt dedication associated with the same abbot and possible same location, and to avoid confusion with David Gareji Bertubani."
+        },
+        {
+          "name": "Kekhijvari new church and Bebnisi Saint Sabbas new church",
+          "sources": [
+            "https://mzk.ge/ge/tag/--1043/p3"
+          ],
+          "reason": "Reports describe foundation blessing or active construction, not operating new sites."
         }
       ]
     }

@@ -1322,7 +1322,8 @@ ROWS["sr-srem"].extend([
 CONTACT_REVIEW = {'rs-sr-mil-deanery-arhijerejsko-namesnistvo-pribojsko': {'name': 'Serbian Orthodox Deanery of '
                                                                   'Priboj',
                                                           'seat': 'Priboj',
-                                                          'address': 'Radnička bb, 31330 Priboj',
+                                                          'address': 'Radnička bb, 31330 '
+                                                                     'Priboj',
                                                           'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
                                                           'checked': '2026-12-16',
                                                           'phones': ['+381 33 244 87 27',
@@ -1531,8 +1532,9 @@ CONTACT_REVIEW = {'rs-sr-mil-deanery-arhijerejsko-namesnistvo-pribojsko': {'name
                                                                            'Michael Church',
                                                                    'seat': 'Poblaće, Priboj',
                                                                    'address': 'Poblaće, '
-                                                                              'Krajčinovići bb, '
-                                                                              '31335 Sastavci',
+                                                                              'Krajčinovići '
+                                                                              'bb, 31335 '
+                                                                              'Sastavci',
                                                                    'parent': 'rs-sr-mil-parish-parohija-poblacka',
                                                                    'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/',
                                                                                'https://milesevskaeparhija.rs/slava-hrama-svetog-arhangela-mihaila-u-poblacu/'],
@@ -1547,14 +1549,17 @@ CONTACT_REVIEW = {'rs-sr-mil-deanery-arhijerejsko-namesnistvo-pribojsko': {'name
                                                                           'seat': 'Kratovo, '
                                                                                   'Priboj',
                                                                           'address': 'Kratovo '
-                                                                                     'bb, 31337 '
-                                                                                     'Banja kod '
+                                                                                     'bb, '
+                                                                                     '31337 '
+                                                                                     'Banja '
+                                                                                     'kod '
                                                                                      'Priboja',
                                                                           'parent': 'rs-sr-mil-parish-parohija-kratovska',
                                                                           'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
                                                                           'checked': '2026-12-16',
                                                                           'phones': ['+381 64 '
-                                                                                     '1261 687'],
+                                                                                     '1261 '
+                                                                                     '687'],
                                                                           'emails': ['stojiljkovmilan@yahoo.com'],
                                                                           'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
                                                                           'contact_checked': '2026-12-16'},
@@ -1614,7 +1619,611 @@ CONTACT_REVIEW = {'rs-sr-mil-deanery-arhijerejsko-namesnistvo-pribojsko': {'name
                                                        'checked': '2026-12-16',
                                                        'emails': ['ognjenperkovic78@gmail.com'],
                                                        'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%99%D0%B5%D0%B2%D0%B0%D1%99%D1%81%D0%BA%D0%BE/'],
-                                                       'contact_checked': '2026-12-16'}}
+                                                       'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-deanery-arhijerejsko-namesnistvo-prijepoljsko': {'name': 'Serbian Orthodox Deanery '
+                                                                     'of Prijepolje',
+                                                             'seat': 'Prijepolje',
+                                                             'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                             'checked': '2026-12-16',
+                                                             'address': 'Vladimira Perića '
+                                                                        'Valtera 74, 31300 '
+                                                                        'Prijepolje',
+                                                             'phones': ['+381 64 800 49 63',
+                                                                        '+381 64 5173 214'],
+                                                             'emails': ['igorr.eric@gmail.com'],
+                                                             'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                             'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-prva-parohija-prijepoljska': {'name': 'First Prijepolje Parish',
+                                                 'seat': 'Prijepolje',
+                                                 'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                 'checked': '2026-12-16',
+                                                 'address': 'Vladimira Perića Valtera 74, '
+                                                            '31300 Prijepolje',
+                                                 'phones': ['+381 64 800 49 63',
+                                                            '+381 64 5173 214'],
+                                                 'emails': ['igorr.eric@gmail.com'],
+                                                 'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                 'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-druga-parohija-prijepoljska': {'name': 'Second Prijepolje Parish',
+                                                  'seat': 'Prijepolje',
+                                                  'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                  'checked': '2026-12-16',
+                                                  'address': 'Vladimira Perića Valtera 74, '
+                                                             '31300 Prijepolje',
+                                                  'phones': ['+381 64 800 49 63',
+                                                             '+381 64 5173 214'],
+                                                  'emails': ['igorr.eric@gmail.com'],
+                                                  'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                  'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-treca-parohija-prijepoljska': {'name': 'Third Prijepolje Parish',
+                                                  'seat': 'Prijepolje',
+                                                  'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                  'checked': '2026-12-16',
+                                                  'address': 'Vladimira Perića Valtera 74, '
+                                                             '31300 Prijepolje',
+                                                  'phones': ['+381 64 800 49 38',
+                                                             '+381 60 3058 096'],
+                                                  'emails': ['obranislavs@gmail.com'],
+                                                  'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                  'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-parohija-tolacko-babinska': {'name': 'Toci and Babine Parish',
+                                                'seat': 'Crkveni Toci, Prijepolje',
+                                                'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                'checked': '2026-12-16',
+                                                'address': 'Vladimira Perića Valtera 74, 31300 '
+                                                           'Prijepolje',
+                                                'phones': ['+381 64 800 49 53',
+                                                           '+381 64 1263 652'],
+                                                'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-prva-parohija-kolovratska': {'name': 'First Kolovrat Parish',
+                                                'seat': 'Kolovrat, Prijepolje',
+                                                'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                'checked': '2026-12-16',
+                                                'address': 'Kolovrat bb, 31303 Prijepolje',
+                                                'phones': ['+381 64 800 49 62',
+                                                           '+381 60 3810 100'],
+                                                'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-druga-parohija-kolovratska': {'name': 'Second Kolovrat Parish',
+                                                 'seat': 'Kolovrat, Prijepolje',
+                                                 'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                 'checked': '2026-12-16',
+                                                 'address': 'Kolovrat bb, 31303 Prijepolje',
+                                                 'phones': ['+381 64 800 49 62',
+                                                            '+381 60 3810 100'],
+                                                 'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                 'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-parohija-ivanjska': {'name': 'Ivanje Parish',
+                                        'seat': 'Ivanje, Prijepolje',
+                                        'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                        'checked': '2026-12-16',
+                                        'address': 'Ivanje bb, 31300 Prijepolje',
+                                        'phones': ['+381 33 743 034',
+                                                   '+381 64 800 49 15',
+                                                   '+381 64 5685 358'],
+                                        'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                        'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-parohija-zupska': {'name': 'Župa Parish',
+                                      'seat': 'Velika Župa, Prijepolje',
+                                      'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                      'checked': '2026-12-16',
+                                      'address': 'Velika Župa bb, 31300 Prijepolje',
+                                      'phones': ['+381 60 4457 583'],
+                                      'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                      'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-parohija-brodarevska': {'name': 'Brodarevo Parish',
+                                           'seat': 'Brodarevo, Prijepolje',
+                                           'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                           'checked': '2026-12-16',
+                                           'address': 'Brodarevo bb, 31305 Prijepolje',
+                                           'phones': ['+381 64 9619 670'],
+                                           'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                           'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-parohija-seljanska': {'name': 'Seljani Parish',
+                                         'seat': 'Seljašnica, Prijepolje',
+                                         'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                         'checked': '2026-12-16',
+                                         'address': 'Seljašnica bb, 31303 Prijepolje',
+                                         'phones': ['+381 33 781 408', '+381 64 800 49 14'],
+                                         'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                         'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-church-hram-svetog-velikomucenika-prokopija-velika-zupa': {'name': 'Saint '
+                                                                               'Procopius '
+                                                                               'Church',
+                                                                       'seat': 'Velika Župa, '
+                                                                               'Prijepolje',
+                                                                       'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                                       'checked': '2026-12-16',
+                                                                       'address': 'Velika Župa '
+                                                                                  'bb, 31300 '
+                                                                                  'Prijepolje',
+                                                                       'parent': 'rs-sr-mil-parish-parohija-zupska',
+                                                                       'phones': ['+381 60 '
+                                                                                  '4457 583'],
+                                                                       'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                                       'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-church-hram-prepodobne-mati-paraskeve-svete-petke-babine': {'name': 'Saint '
+                                                                                'Paraskeva of '
+                                                                                'Rome Church',
+                                                                        'seat': 'Donje Babine, '
+                                                                                'Prijepolje',
+                                                                        'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                                        'checked': '2026-12-16',
+                                                                        'address': 'Donje '
+                                                                                   'Babine bb, '
+                                                                                   '31300 '
+                                                                                   'Prijepolje',
+                                                                        'parent': 'rs-sr-mil-parish-parohija-tolacko-babinska'},
+ 'rs-sr-mil-church-hram-treceg-obretenja-glave-svetog-jovana-krstitelja-dzurovo': {'name': 'Third '
+                                                                                           'Finding '
+                                                                                           'of '
+                                                                                           'the '
+                                                                                           'Head '
+                                                                                           'of '
+                                                                                           'Saint '
+                                                                                           'John '
+                                                                                           'the '
+                                                                                           'Baptist '
+                                                                                           'Church',
+                                                                                   'seat': 'Džurovo, '
+                                                                                           'Prijepolje',
+                                                                                   'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                                                   'checked': '2026-12-16',
+                                                                                   'address': 'Džurovo '
+                                                                                              'bb, '
+                                                                                              '31300 '
+                                                                                              'Prijepolje',
+                                                                                   'parent': 'rs-sr-mil-parish-parohija-tolacko-babinska'},
+ 'rs-sr-mil-church-hram-svetih-apostola-petra-i-pavla-crkveni-toci': {'name': 'Saints Peter '
+                                                                              'and Paul Church',
+                                                                      'seat': 'Crkveni Toci, '
+                                                                              'Prijepolje',
+                                                                      'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                                      'checked': '2026-12-16',
+                                                                      'address': 'Crkveni Toci '
+                                                                                 'bb, 31300 '
+                                                                                 'Prijepolje',
+                                                                      'parent': 'rs-sr-mil-parish-parohija-tolacko-babinska',
+                                                                      'phones': ['+381 64 800 '
+                                                                                 '49 53',
+                                                                                 '+381 64 1263 '
+                                                                                 '652'],
+                                                                      'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                                      'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-church-saborni-hram-svetog-vasilija-ostroskog-prijepolje': {'name': 'Saint Basil '
+                                                                                'of Ostrog '
+                                                                                'Cathedral',
+                                                                        'seat': 'Prijepolje',
+                                                                        'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/',
+                                                                                    'https://milesevskaeparhija.rs/episkop-atanasije-sluzio-u-prijepolju/'],
+                                                                        'checked': '2026-12-16',
+                                                                        'address': 'Vladimira '
+                                                                                   'Perića '
+                                                                                   'Valtera '
+                                                                                   '74, 31300 '
+                                                                                   'Prijepolje',
+                                                                        'parent': 'rs-sr-mil-deanery-arhijerejsko-namesnistvo-prijepoljsko',
+                                                                        'phones': ['+381 60 '
+                                                                                   '1588 835'],
+                                                                        'emails': ['krle606@gmail.com'],
+                                                                        'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                                        'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-church-hram-svetog-cara-konstantina-i-carice-jelene-seljasnica': {'name': 'Saints '
+                                                                                      'Constantine '
+                                                                                      'and '
+                                                                                      'Helen '
+                                                                                      'Church',
+                                                                              'seat': 'Seljašnica, '
+                                                                                      'Prijepolje',
+                                                                              'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                                              'checked': '2026-12-16',
+                                                                              'address': 'Seljašnica '
+                                                                                         'bb, '
+                                                                                         '31303 '
+                                                                                         'Prijepolje',
+                                                                              'parent': 'rs-sr-mil-parish-parohija-seljanska',
+                                                                              'phones': ['+381 '
+                                                                                         '33 '
+                                                                                         '781 '
+                                                                                         '408',
+                                                                                         '+381 '
+                                                                                         '64 '
+                                                                                         '800 '
+                                                                                         '49 '
+                                                                                         '14'],
+                                                                              'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                                              'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-church-hram-vavedenja-presvete-bogorodice-rance-polje': {'name': 'Meeting of the '
+                                                                             'Lord Church',
+                                                                     'seat': 'Ranče Polje, '
+                                                                             'Jabuka, '
+                                                                             'Prijepolje',
+                                                                     'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/',
+                                                                                 'https://milesevskaeparhija.rs/raspored-bogosluzenja-episkopa-atanasija-u-2021-godini/'],
+                                                                     'checked': '2026-12-16',
+                                                                     'address': 'Ranče, '
+                                                                                'Jabuka, 31306 '
+                                                                                'Prijepolje',
+                                                                     'parent': 'rs-sr-mil-parish-parohija-seljanska',
+                                                                     'local': 'Храм Сретења '
+                                                                              'Господњег, '
+                                                                              'Ранче Поље'},
+ 'rs-sr-mil-church-hram-svetog-arhidjakona-stefana-dzurovo-brdo': {'name': 'Saint Stephen the '
+                                                                           'Protomartyr and '
+                                                                           'Archdeacon Church',
+                                                                   'seat': 'Đurovo Brdo, '
+                                                                           'Prijepolje',
+                                                                   'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                                   'checked': '2026-12-16',
+                                                                   'address': 'Đurovo Brdo, '
+                                                                              '31305 '
+                                                                              'Prijepolje',
+                                                                   'parent': 'rs-sr-mil-parish-parohija-brodarevska'},
+ 'rs-sr-mil-church-hram-uspenja-presvete-bogorodice-ivanje': {'name': 'Dormition of the Mother '
+                                                                      'of God Church',
+                                                              'seat': 'Ivanje, Prijepolje',
+                                                              'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                              'checked': '2026-12-16',
+                                                              'address': 'Ivanje bb, 31300 '
+                                                                         'Prijepolje',
+                                                              'parent': 'rs-sr-mil-parish-parohija-ivanjska',
+                                                              'phones': ['+381 33 743 034',
+                                                                         '+381 64 800 49 15',
+                                                                         '+381 64 5685 358'],
+                                                              'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                              'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-church-hram-svetog-velikomucenika-kneza-lazara-brodarevo': {'name': 'Holy Great '
+                                                                                'Martyr Prince '
+                                                                                'Lazar Church',
+                                                                        'seat': 'Brodarevo, '
+                                                                                'Prijepolje',
+                                                                        'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                                        'checked': '2026-12-16',
+                                                                        'address': 'Brodarevo '
+                                                                                   'bb, 31305 '
+                                                                                   'Prijepolje',
+                                                                        'parent': 'rs-sr-mil-parish-parohija-brodarevska',
+                                                                        'phones': ['+381 64 '
+                                                                                   '9619 670'],
+                                                                        'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                                        'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-church-hram-svetog-save-sopotnica': {'name': 'Saint Sava Church',
+                                                 'seat': 'Sopotnica, Prijepolje',
+                                                 'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                 'checked': '2026-12-16',
+                                                 'address': 'Sopotnica bb, 31300 Prijepolje',
+                                                 'parent': 'rs-sr-mil-parish-parohija-ivanjska'},
+ 'rs-sr-mil-church-hram-svetog-nikolaja-srpskog-kolovrat': {'name': 'Saint Nicholas of Ohrid '
+                                                                    'and Žiča Church',
+                                                            'seat': 'Kolovrat, Prijepolje',
+                                                            'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                            'checked': '2026-12-16',
+                                                            'address': 'Kolovrat bb, 31303 '
+                                                                       'Prijepolje',
+                                                            'parent': 'rs-sr-mil-parish-druga-parohija-kolovratska',
+                                                            'local': 'Храм Светог Николаја '
+                                                                     'Охридског и Жичког, '
+                                                                     'Коловрат',
+                                                            'phones': ['+381 64 800 49 62',
+                                                                       '+381 60 3810 100'],
+                                                            'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                            'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-church-hram-svete-velikomucenice-marine-kamena-gora': {'name': 'Great Martyr '
+                                                                           'Marina Church',
+                                                                   'seat': 'Kamena Gora, '
+                                                                           'Prijepolje',
+                                                                   'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/',
+                                                                               'https://spc.rs/sr/news/iz-zivota-crkve/-/17380.mitropolit-atanasije-ljubav-bozja%2C-koja-zivi-u-nama%2C-nas-je-sabrala.html'],
+                                                                   'checked': '2026-12-16',
+                                                                   'address': 'Kamena Gora bb, '
+                                                                              '31306 '
+                                                                              'Prijepolje',
+                                                                   'parent': 'rs-sr-mil-parish-parohija-zupska'},
+ 'rs-sr-mil-deanery-arhijerejsko-namesnistvo-novovarosko': {'name': 'Serbian Orthodox Deanery '
+                                                                    'of Nova Varoš',
+                                                            'seat': 'Nova Varoš',
+                                                            'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                            'checked': '2026-12-16',
+                                                            'address': 'Svetog Save 90, 31320 '
+                                                                       'Nova Varoš',
+                                                            'phones': ['+381 33 61 230',
+                                                                       '+381 64 2615 616'],
+                                                            'emails': ['dafinici1@gmail.com'],
+                                                            'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                            'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-prva-parohija-novovaroska': {'name': 'First Nova Varoš Parish',
+                                                'seat': 'Nova Varoš',
+                                                'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                'checked': '2026-12-16',
+                                                'address': 'Svetog Save 90, 31320 Nova Varoš',
+                                                'phones': ['+381 33 61 230',
+                                                           '+381 64 2615 616'],
+                                                'emails': ['dafinici1@gmail.com'],
+                                                'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-druga-parohija-novovaroska': {'name': 'Second Nova Varoš Parish',
+                                                 'seat': 'Nova Varoš',
+                                                 'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                 'checked': '2026-12-16',
+                                                 'address': 'Svetog Save 90, 31320 Nova Varoš',
+                                                 'phones': ['+381 60 6700 838'],
+                                                 'emails': ['protamilovan@gmail.com'],
+                                                 'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                 'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-treca-parohija-novovaroska': {'name': 'Third Nova Varoš Parish',
+                                                 'seat': 'Nova Varoš',
+                                                 'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                 'checked': '2026-12-16',
+                                                 'address': 'Svetog Save 90, 31320 Nova Varoš',
+                                                 'phones': ['+381 64 9222 868'],
+                                                 'emails': ['radmilo.j.66@gmail.com'],
+                                                 'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                 'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-cetvrta-parohija-novovaroska': {'name': 'Fourth Nova Varoš Parish',
+                                                   'seat': 'Nova Varoš',
+                                                   'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                   'checked': '2026-12-16',
+                                                   'address': 'Svetog Save 82A, 31320 Nova '
+                                                              'Varoš',
+                                                   'phones': ['+381 64 1374 209'],
+                                                   'emails': ['miselmemisevic@gmail.com'],
+                                                   'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                   'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-parohija-rutosko-radoinjska': {'name': 'Rutoši and Radoinja Parish',
+                                                  'seat': 'Kokin Brod, Nova Varoš',
+                                                  'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                  'checked': '2026-12-16',
+                                                  'address': 'Kokin Brod, 31318 Kokin Brod',
+                                                  'phones': ['+381 60 3531 886'],
+                                                  'emails': ['slobodanmilosevic000@gmail.com'],
+                                                  'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                  'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-parohija-stitkovacka': {'name': 'Štitkovo Parish',
+                                           'seat': 'Štitkovo, Nova Varoš',
+                                           'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                           'checked': '2026-12-16',
+                                           'phones': ['+381 64 9222 868', '+381 64 1374 209'],
+                                           'emails': ['radmilo.j.66@gmail.com',
+                                                      'miselmemisevic@gmail.com'],
+                                           'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                           'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-prva-parohija-sjenicka': {'name': 'First Sjenica Parish',
+                                             'seat': 'Sjenica',
+                                             'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                             'checked': '2026-12-16',
+                                             'address': 'Jezdimira Lovića 36, 36310 Sjenica',
+                                             'phones': ['+381 20 744 248', '+381 60 0744 248'],
+                                             'emails': ['jankovic.andrija@yahoo.com'],
+                                             'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                             'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-druga-parohija-sjenicka': {'name': 'Second Sjenica Parish',
+                                              'seat': 'Sjenica',
+                                              'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                              'checked': '2026-12-16',
+                                              'address': 'Jezdimira Lovića 38, 36310 Sjenica',
+                                              'phones': ['+381 64 6305 697', '+381 63 604 577'],
+                                              'emails': ['maja9553@gmail.com'],
+                                              'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                              'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-parohija-stavaljska': {'name': 'Štavalj Parish',
+                                          'seat': 'Štavalj, Sjenica',
+                                          'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                          'checked': '2026-12-16',
+                                          'address': 'Čedovo, 36310 Sjenica',
+                                          'phones': ['+381 64 6305 697', '+381 63 604 577'],
+                                          'emails': ['maja9553@gmail.com'],
+                                          'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                          'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-church-hram-blagovestenja-presvete-bogorodice-bukovik': {'name': 'Holy Archangel '
+                                                                             'Michael Church',
+                                                                     'seat': 'Bukovik, Nova '
+                                                                             'Varoš',
+                                                                     'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/',
+                                                                                 'https://www.poreklo.rs/2012/06/11/nova-varo%C5%A1-i-okolna-sela/comment-page-2/?lang=cir'],
+                                                                     'checked': '2026-12-16',
+                                                                     'address': 'Bukovik, '
+                                                                                '31320 Nova '
+                                                                                'Varoš',
+                                                                     'parent': 'rs-sr-mil-parish-parohija-stitkovacka',
+                                                                     'local': 'Храм Светог '
+                                                                              'архангела '
+                                                                              'Михаила, '
+                                                                              'Буковик'},
+ 'rs-sr-mil-church-hram-svete-trojice-nova-varos': {'name': 'Holy Trinity Cathedral',
+                                                    'seat': 'Nova Varoš',
+                                                    'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                    'checked': '2026-12-16',
+                                                    'address': 'Svetog Save 90, 31320 Nova '
+                                                               'Varoš',
+                                                    'parent': 'rs-sr-mil-deanery-arhijerejsko-namesnistvo-novovarosko',
+                                                    'rank': 'Cathedral',
+                                                    'local': 'Саборни храм Свете Тројице, Нова '
+                                                             'Варош',
+                                                    'phones': ['+381 33 61 230',
+                                                               '+381 64 9222 868'],
+                                                    'emails': ['radmilo.j.66@gmail.com'],
+                                                    'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                    'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-church-hram-svetih-apostola-petra-i-pavla-rutosi': {'name': 'Saints Peter and Paul '
+                                                                        'Church',
+                                                                'seat': 'Rutoši, Nova Varoš',
+                                                                'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                                'checked': '2026-12-16',
+                                                                'address': 'Rutoši, 31318 '
+                                                                           'Kokin Brod',
+                                                                'parent': 'rs-sr-mil-parish-parohija-rutosko-radoinjska',
+                                                                'phones': ['+381 60 3531 886'],
+                                                                'emails': ['slobodanmilosevic000@gmail.com'],
+                                                                'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                                'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-church-hram-preobrazenja-gospodnjeg-radoina': {'name': 'Transfiguration of the '
+                                                                   'Lord Church',
+                                                           'seat': 'Radoinja, Nova Varoš',
+                                                           'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                           'checked': '2026-12-16',
+                                                           'address': 'Radoinja, 31318 Kokin '
+                                                                      'Brod',
+                                                           'parent': 'rs-sr-mil-parish-parohija-rutosko-radoinjska'},
+ 'rs-sr-mil-church-hram-rodjenja-hristovog-zlatar': {'name': 'Nativity of Christ Church',
+                                                     'seat': 'Babića Brdo, Zlatar, Nova Varoš',
+                                                     'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                     'checked': '2026-12-16',
+                                                     'address': 'Babića Brdo, 31320 Nova Varoš',
+                                                     'parent': 'rs-sr-mil-parish-cetvrta-parohija-novovaroska'},
+ 'rs-sr-mil-church-hram-svetog-jovana-krstitelja-vilovi': {'name': 'Nativity of Saint John the '
+                                                                   'Baptist Church',
+                                                           'seat': 'Vilovi, Nova Varoš',
+                                                           'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                           'checked': '2026-12-16',
+                                                           'address': 'Vilovi, 31320 Nova '
+                                                                      'Varoš',
+                                                           'parent': 'rs-sr-mil-parish-prva-parohija-novovaroska',
+                                                           'local': 'Храм Рођења Светог Јована '
+                                                                    'Крститеља, Вилови'},
+ 'rs-sr-mil-church-hram-blagovestenja-presvete-bogorodice-stitkovo': {'name': 'Annunciation of '
+                                                                              'the Mother of '
+                                                                              'God Church',
+                                                                      'seat': 'Štitkovo, Nova '
+                                                                              'Varoš',
+                                                                      'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                                      'checked': '2026-12-16',
+                                                                      'address': 'Štitkovo, '
+                                                                                 '31320 Nova '
+                                                                                 'Varoš',
+                                                                      'parent': 'rs-sr-mil-parish-parohija-stitkovacka',
+                                                                      'phones': ['+381 64 9222 '
+                                                                                 '868',
+                                                                                 '+381 64 1374 '
+                                                                                 '209'],
+                                                                      'emails': ['radmilo.j.66@gmail.com',
+                                                                                 'miselmemisevic@gmail.com'],
+                                                                      'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                                      'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-church-hram-svete-trojice-radijevici': {'name': 'Holy Trinity Wooden Church',
+                                                    'seat': 'Radijevići, Nova Varoš',
+                                                    'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                    'checked': '2026-12-16',
+                                                    'address': 'Radijevići, 31320 Nova Varoš',
+                                                    'parent': 'rs-sr-mil-parish-prva-parohija-novovaroska'},
+ 'rs-sr-mil-church-hram-srpskih-mucenika-i-novomucenika-ljepojevici-javor': {'name': 'All '
+                                                                                     'Saints '
+                                                                                     'Memorial '
+                                                                                     'Church '
+                                                                                     'on Mount '
+                                                                                     'Javor',
+                                                                             'seat': 'Ljepojevići, '
+                                                                                     'Javor, '
+                                                                                     'Nova '
+                                                                                     'Varoš',
+                                                                             'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                                             'checked': '2026-12-16',
+                                                                             'address': 'Ljepojevići, '
+                                                                                        '31320 '
+                                                                                        'Nova '
+                                                                                        'Varoš',
+                                                                             'parent': 'rs-sr-mil-parish-parohija-stitkovacka',
+                                                                             'local': 'Храм '
+                                                                                      'Свих '
+                                                                                      'Светих '
+                                                                                      'и '
+                                                                                      'светих '
+                                                                                      'српских '
+                                                                                      'мученика '
+                                                                                      'и '
+                                                                                      'новомученика, '
+                                                                                      'Љепојевићи '
+                                                                                      '- '
+                                                                                      'Јавор'},
+ 'rs-sr-mil-church-hram-svetog-save-aljinovici': {'name': 'Saint Sava Church',
+                                                  'seat': 'Aljinovići, Prijepolje',
+                                                  'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                  'checked': '2026-12-16',
+                                                  'address': 'Aljinovići, 31300 Prijepolje',
+                                                  'parent': 'rs-sr-mil-parish-druga-parohija-novovaroska'},
+ 'rs-sr-mil-church-hram-svetih-apostola-petra-i-pavla-sjenica': {'name': 'Saints Peter and '
+                                                                         'Paul Cathedral',
+                                                                 'seat': 'Sjenica',
+                                                                 'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                                 'checked': '2026-12-16',
+                                                                 'address': 'Jezdimira Lovića '
+                                                                            '38, 36310 Sjenica',
+                                                                 'parent': 'rs-sr-mil-deanery-arhijerejsko-namesnistvo-novovarosko',
+                                                                 'rank': 'Cathedral',
+                                                                 'local': 'Саборни храм Светих '
+                                                                          'апостола Петра и '
+                                                                          'Павла, Сјеница',
+                                                                 'phones': ['+381 64 6305 697'],
+                                                                 'emails': ['maja9553@gmail.com'],
+                                                                 'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                                 'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-church-hram-svetog-velikomucenika-georgija-lopize': {'name': 'Saint George Church',
+                                                                 'seat': 'Lopiže, Sjenica',
+                                                                 'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                                 'checked': '2026-12-16',
+                                                                 'address': 'Lopiže, 36310 '
+                                                                            'Sjenica',
+                                                                 'parent': 'rs-sr-mil-parish-prva-parohija-sjenicka'},
+ 'rs-sr-mil-church-hram-vaznesenja-gospodnjeg-stavalj': {'name': 'Ascension of the Lord Church',
+                                                         'seat': 'Štavalj, Sjenica',
+                                                         'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                         'checked': '2026-12-16',
+                                                         'address': 'Štavalj, 36311 Sjenica',
+                                                         'parent': 'rs-sr-mil-parish-parohija-stavaljska',
+                                                         'phones': ['+381 64 6305 697',
+                                                                    '+381 63 604 577'],
+                                                         'emails': ['maja9553@gmail.com'],
+                                                         'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                         'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-church-hram-svetih-dvanaest-apostola-budjevo': {'name': 'Holy Twelve Apostles '
+                                                                    'Church',
+                                                            'seat': 'Buđevo, Sjenica',
+                                                            'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                            'checked': '2026-12-16',
+                                                            'address': 'Buđevo, 36311 Sjenica',
+                                                            'parent': 'rs-sr-mil-parish-parohija-stavaljska'},
+ 'rs-sr-mil-church-hram-svete-trojice-brnjica': {'name': 'Holy Trinity Church',
+                                                 'seat': 'Brnjica, Sjenica',
+                                                 'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                 'checked': '2026-12-16',
+                                                 'address': 'Brnjica, 36311 Sjenica',
+                                                 'parent': 'rs-sr-mil-parish-parohija-stavaljska'},
+ 'rs-sr-mil-church-hram-svetog-velikomucenika-kneza-lazara-sjenicke-bare': {'name': 'Holy '
+                                                                                    'Great '
+                                                                                    'Martyr '
+                                                                                    'Prince '
+                                                                                    'Lazar '
+                                                                                    'Church',
+                                                                            'seat': 'Trešnjevica, '
+                                                                                    'Sjenica',
+                                                                            'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                                            'checked': '2026-12-16',
+                                                                            'address': 'Sjeničke '
+                                                                                       'Bare, '
+                                                                                       '36310 '
+                                                                                       'Sjenica',
+                                                                            'parent': 'rs-sr-mil-parish-druga-parohija-sjenicka'},
+ 'rs-sr-mil-church-hram-svete-marije-magdaline-vrsjenice': {'name': 'Saint Mary Magdalene '
+                                                                    'Church',
+                                                            'seat': 'Vrsjenice, Sjenica',
+                                                            'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                            'checked': '2026-12-16',
+                                                            'address': 'Vrsjenice, 36311 '
+                                                                       'Sjenica',
+                                                            'parent': 'rs-sr-mil-parish-parohija-stavaljska'},
+ 'rs-sr-mil-church-hram-vaznesenja-gospodnjeg-visocka': {'name': 'Ascension of the Lord Church',
+                                                         'seat': 'Visočka, Sjenica',
+                                                         'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/arhijerejsko-namesnistvo-novovarosko/'],
+                                                         'checked': '2026-12-16',
+                                                         'address': 'Visočka, 36310 Sjenica',
+                                                         'parent': 'rs-sr-mil-parish-druga-parohija-sjenicka'},
+ 'rs-sr-mil-monastery-manastir-kumanica': {'name': 'Kumanica Monastery of the Holy Archangel '
+                                                   'Gabriel',
+                                           'seat': 'Vrbnica, Sjenica',
+                                           'sources': ['https://milesevskaeparhija.rs/eparhija/manastiri/',
+                                                       'https://srpskispomenici.rs/spomenik/manastir-kumanica/',
+                                                       'https://mitropolija.com/2026/04/08/sabranje-muskog-monastva-eparhije-milesevske-u-manastiru-kumanica/'],
+                                           'checked': '2026-12-16'}}
 _contact_rows = {row['id']: row for row in ROWS["sr-milesevo"]}
 if CONTACT_REVIEW.keys() - _contact_rows.keys():
     raise ValueError("Priboj contact review references unknown rows")
@@ -1630,6 +2239,21 @@ _banja_elijah = _contact_rows[
 ]
 _milesevo.remove(_banja)
 _milesevo.insert(_milesevo.index(_banja_elijah), _banja)
+
+
+# The diocesan roster records construction only at Žitin and Borovice.
+_milesevo.remove(_contact_rows["rs-sr-mil-church-hram-svih-svetih-zitin-borovice"])
+_milesevo.append({'id': 'rs-sr-mil-mileseva-saint-kassiani-chapel',
+ 'parent': 'rs-sr-mil-monastery-manastir-mileseva',
+ 'kind': 'parish',
+ 'rank': 'Chapel',
+ 'name': 'Saint Kassiani Chapel at Mileševa Monastery',
+ 'local': 'Параклис Свете Касијане, манастир Милешева',
+ 'seat': 'Mileševa, Prijepolje',
+ 'country': 'RS',
+ 'checked': '2026-12-16',
+ 'sources': ['https://milesevskaeparhija.rs/raspored-bogosluzenja-episkopa-atanasija-u-2026-godini/',
+             'https://milesevskaeparhija.rs/raspored-bogosluzenja-episkopa-atanasija-u-2025-godini/']})
 
 
 ENGLISH_NAMES = {

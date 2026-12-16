@@ -385,5 +385,52 @@
         "decision": "Saint Nicholas is explicitly the parish church and keeps Banja Parish as parent. The distinct Holy Prophet Elijah Church remains in the same compound under Banja Monastery."
       }
     ]
+  },
+  "current_prijepolje_nova_varos_review": {
+    "v": 1,
+    "country": "RS",
+    "checked": "2026-12-16",
+    "scope": "Verified official rosters of the Prijepolje and Nova Varoš deaneries, including cross-municipal churches near the Montenegro border.",
+    "counts": {
+      "existing_updates": 53,
+      "new_worship_sites": 1,
+      "distinct_public_phones": 26,
+      "distinct_public_emails": 10
+    },
+    "notes": [
+      {
+        "subject": "Borovice All Saints Church",
+        "id": "rs-sr-mil-church-hram-svih-svetih-zitin-borovice",
+        "decision": "The diocesan roster explicitly lists construction in progress, and no independent actual worship evidence was found. Hold as a construction candidate or suppress from the active public directory.",
+        "source": "https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D0%BF%D0%BE%D1%99%D1%81%D0%BA%D0%BE/"
+      },
+      {
+        "subject": "Kamena Gora Saint Marina",
+        "id": "rs-sr-mil-church-hram-svete-velikomucenice-marine-kamena-gora",
+        "decision": "A July 2026 report confirms bishop's Liturgy despite ongoing construction. Keep as active church."
+      },
+      {
+        "subject": "Ranče Polje",
+        "id": "rs-sr-mil-church-hram-vavedenja-presvete-bogorodice-rance-polje",
+        "decision": "Official parish detailed listing and episcopal service schedule both give Meeting of the Lord. Preserve stable ID even though its slug encoded a wrong feast."
+      },
+      {
+        "subject": "Bukovik",
+        "id": "rs-sr-mil-church-hram-blagovestenja-presvete-bogorodice-bukovik",
+        "decision": "Official parish description and a photograph of the named municipality church support Holy Archangel Michael. The older diocese gallery/table use Annunciation. Keep original ID and correct current title."
+      },
+      {
+        "subject": "Kumanica",
+        "decision": "Physical location is Vrbnica, Sjenica, Serbia, between the international checkpoints. Kept in the Diocese of Mileševa. No direct institutional phone or email verified."
+      },
+      {
+        "subject": "Public contact attribution",
+        "decision": "Parenthetical dafinici1@gmail.com is a shared Nova Varoš deanery email and was not assigned to unrelated parish rows. It is directly printed for First Nova Varoš and the deanery."
+      },
+      {
+        "subject": "Drmanovići",
+        "decision": "The roster lists an under-construction Holy Archangel Michael church with no actual worship evidence. Kept out of the new physical venue set."
+      }
+    ]
   }
 }

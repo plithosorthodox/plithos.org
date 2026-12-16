@@ -491,24 +491,29 @@ DIRECT_RUSSIA_ROWS = [
     ),
 ]
 
+MOUNT_LEBANON_ROWS = json.loads(
+    Path(__file__).with_name("directory_lebanon_mount.json").read_text(encoding="utf-8")
+)
+
 ROWS = {
     "an-beirut": BEIRUT_ROWS,
+    "an-byblos": MOUNT_LEBANON_ROWS,
     "an-zahleh": ZAHLE_ROWS,
     "an-tripoli": TRIPOLI_ROWS,
 }
-EXPECTED = {"an-beirut": 16, "an-zahleh": 26, "an-tripoli": 17}
-EXPECTED_TOTAL = 64
-EXPECTED_CONTACT_ROWS = 36
-EXPECTED_EMAIL_VALUES = 2
-EXPECTED_PHONE_VALUES = 44
-EXPECTED_SITE_ROWS = 1
+EXPECTED = {"an-beirut": 16, "an-byblos": 108, "an-zahleh": 26, "an-tripoli": 17}
+EXPECTED_TOTAL = 172
+EXPECTED_CONTACT_ROWS = 74
+EXPECTED_EMAIL_VALUES = 5
+EXPECTED_PHONE_VALUES = 89
+EXPECTED_SITE_ROWS = 5
 ALLOWED_KINDS = {"parish", "monastery"}
 ALLOWED_RANKS = {
     "Church", "Cathedral", "Monastery", "Shrine",
     "Patriarchal Monastery", "Metochion",
 }
 ALL_SOURCE_ROWS = (
-    BEIRUT_ROWS + ZAHLE_ROWS + TRIPOLI_ROWS +
+    BEIRUT_ROWS + ZAHLE_ROWS + TRIPOLI_ROWS + MOUNT_LEBANON_ROWS +
     DIRECT_ANTIOCH_ROWS + DIRECT_RUSSIA_ROWS
 )
 ENGLISH_NAMES = {item["id"]: item["name"] for item in ALL_SOURCE_ROWS}
@@ -658,6 +663,30 @@ for _contact_id, _contact in CONTACTS.items():
     })
 
 
+MONASTERY_CONTACT_REVIEW = {'lb-an-balamand-patriarchal-monastery': {'site': 'https://balamandmonastery.org.lb/',
+                                          'address': ['Kelhat, Balamand, Lebanon'],
+                                          'checked': '2026-12-16',
+                                          'sources': ['https://balamandmonastery.org.lb/',
+                                                      'https://www.antiochpatriarchate.org/ar/page/our-lady-of-balamand-patriarchal-monastery/142/',
+                                                      'https://www.antiochpatriarchate.org/images/pages/dalil-2025-final-6762a4777cc942024-12-18-12-31-19.pdf#page=211'],
+                                          'phones': ['+9616930311', '+96176880886'],
+                                          'emails': ['monastery.balamand@gmail.com'],
+                                          'contact_sources': ['https://balamandmonastery.org.lb/'],
+                                          'contact_checked': '2026-12-16'},
+ 'lb-an-saint-elias-shwayya-patriarchal-monastery': {'phones': ['+9614390046', '+9613349337'],
+                                                     'emails': ['costakayal.ck@gmail.com'],
+                                                     'contact_sources': ['https://antiochpatriarchate.org/en/page/147/',
+                                                                         'https://www.antiochpatriarchate.org/images/pages/dalil-2025-final-6762a4777cc942024-12-18-12-31-19.pdf#page=211'],
+                                                     'contact_checked': '2026-12-16'}}
+for _id, _values in MONASTERY_CONTACT_REVIEW.items():
+    _ROW_BY_ID[_id].update(_values)
+
+for _row in MOUNT_LEBANON_ROWS + [_ROW_BY_ID[_id] for _id in MONASTERY_CONTACT_REVIEW]:
+    CONTACTS[_row["id"]] = {
+        key: list(_row.get(key) or []) for key in ("emails", "phones", "contact_sources")
+    }
+
+
 def clean(source):
     item = {
         key: value for key, value in source.items()
@@ -787,6 +816,7 @@ def validate_candidate_ledger():
     summary = ledger.get("published_summary") or {}
     expected_summary = {
         "an-beirut": 16,
+        "an-byblos": 108,
         "an-zahleh": 26,
         "an-tripoli": 17,
         "antioch": 3,

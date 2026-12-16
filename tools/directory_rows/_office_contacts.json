@@ -218,15 +218,16 @@
       "arch@ortmtlb.org.lb"
     ],
     "phones": [
-      "00961 4 862418",
-      "00961 4 961647",
-      "00961 4 961209"
+      "+9614862418",
+      "+9614862419",
+      "+9614961647",
+      "+9614961209"
     ],
     "contact_sources": [
-      "https://old.antiochpatriarchate.org/en/category/byblos-batroun-and-dependencies/72/",
-      "https://mail.antiochpatriarchate.org/ar/category/byblos-batroun-and-dependencies/72/"
+      "https://antiochpatriarchate.org/en/archdioces/byblos-batroun-and-dependencies/",
+      "https://www.antiochpatriarchate.org/images/pages/dalil-2025-final-6762a4777cc942024-12-18-12-31-19.pdf#page=228"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16"
   },
   "an-france": {
     "emails": [
@@ -3467,6 +3468,20 @@
       "https://patriarchate.ge/",
       "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
       "https://tabula.ge/ge/news/556903-sakartvelos-sapatriarkom-sinodis-skhdomis-okmi"
+    ],
+    "address": [
+      "სოფ. ურბნისი",
+      "ქარელის მუნიციპალიტეტი",
+      "Georgia"
+    ],
+    "address_source": "https://patriarchate.ge/news/154",
+    "phones": [
+      "+995 599 57 78 93"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://patriarchate.ge/news/154",
+      "https://mematiane.ge/product-details.php?id=2077"
     ]
   },
   "ge-rustavi": {
