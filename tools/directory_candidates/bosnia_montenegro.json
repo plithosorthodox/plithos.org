@@ -1491,6 +1491,198 @@
       "location_notes": {
         "ba-sr-db-zavidovici-saint-sava": "National buildings list maps the church to the street. The municipality confirms present spelling as Matije Gupca; the outreach administration has separately been listed at number 10."
       }
+    },
+    "ba-dabar-foca-cajnice": {
+      "checked": "2026-12-16",
+      "scope": "Foča/Srbinje deanery in Dabar-Bosna, including Čajniče parish",
+      "added": [
+        {
+          "id": "ba-sr-db-foca-saint-sava-cathedral",
+          "parent": "ba-sr-db-foca-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3243.html",
+            "https://foca-24.info/vijest/4509/dvije-decenije-od-pocetka-gradnje-hram-svetog-save-ukras-vjere-i-duse-naroda-foce",
+            "https://bih-ru.com/cerkov-savvi-foca/"
+          ]
+        },
+        {
+          "id": "ba-sr-db-foca-saint-nicholas",
+          "parent": "ba-sr-db-foca-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/foca.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3271.html",
+            "https://www.sluzbenilist.ba/page/akt/OnRA5XKE5c4%3D"
+          ]
+        },
+        {
+          "id": "ba-sr-db-velecevo-seminary-church",
+          "parent": "ba-sr-db-foca-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3330.html",
+            "https://www.spc.rs/en/97.the-education-institutions-of-the-soc.html",
+            "https://foca-24.info/vijest/4053/raspored-vaskrsnjih-bogosluzenja-u-focanskim-hramovima"
+          ]
+        },
+        {
+          "id": "ba-sr-db-okolista-constantine-and-helen",
+          "parent": "ba-sr-db-foca-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/foca.html",
+            "https://www.poslovnivodic.com/opstina-foca.html"
+          ]
+        },
+        {
+          "id": "ba-sr-db-miljevina-prophet-elijah",
+          "parent": "ba-sr-db-foca-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/miljevina.html",
+            "https://radiofoca.com/vijest/55380/xram-svetog-ilije-u-miljevini-proslavlja-slavu-bogosluzi-mitropolit-xrizostom"
+          ]
+        },
+        {
+          "id": "ba-sr-db-celebici-foca-dormition-theotokos",
+          "parent": "ba-sr-db-foca-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/celebici.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3238.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3106.html"
+          ]
+        },
+        {
+          "id": "ba-sr-db-rijeka-celebicka-saint-nicholas",
+          "parent": "ba-sr-db-foca-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/celebici.html",
+            "https://www.mitropolijadabrobosanska.org/knjige/Besede%20II.pdf#page=141",
+            "https://www.opstinafoca.rs.ba/wp-content/uploads/2023/10/FOCA_Strateski-plan-razvoja-poljoprivrede-i-ruralnih-podrucja-FINAL.pdf#page=30"
+          ]
+        },
+        {
+          "id": "ba-sr-db-zavait-saint-kyriaki",
+          "parent": "ba-sr-db-foca-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3347.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3306.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3343.html"
+          ]
+        },
+        {
+          "id": "ba-sr-db-luce-dormition-theotokos",
+          "parent": "ba-sr-db-foca-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest851.html",
+            "https://www.opstinafoca.rs.ba/wp-content/uploads/2023/10/FOCA_Strateski-plan-razvoja-poljoprivrede-i-ruralnih-podrucja-FINAL.pdf#page=30",
+            "https://www.herceg.tv/index.php/drustvo/28913/osvecenje-obnovljene-najstarije-crkve-u-focanskom-kraju?lang=cir"
+          ]
+        },
+        {
+          "id": "ba-sr-db-ustikolina-descent-holy-spirit",
+          "parent": "ba-sr-db-foca-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/ustikolina.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3281.html"
+          ]
+        },
+        {
+          "id": "ba-sr-db-jabuka-foca-transfiguration",
+          "parent": "ba-sr-db-foca-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/ustikolina.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3320.html"
+          ]
+        },
+        {
+          "id": "ba-sr-db-kalinovik-peter-and-paul",
+          "parent": "ba-sr-db-foca-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/kalinovik.html",
+            "https://www.mitropolijadabrobosanska.org/2022.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3211.html"
+          ]
+        },
+        {
+          "id": "ba-sr-db-trnovo-saint-george",
+          "parent": "ba-sr-db-foca-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/hramovi.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3299.html"
+          ]
+        },
+        {
+          "id": "ba-sr-db-cajnice-parish",
+          "parent": "ba-sr-db-foca-deanery",
+          "sources": [
+            "https://www.cocajnice.com/",
+            "https://www.mitropolijadabrobosanska.org/hramovi.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3385.html"
+          ]
+        },
+        {
+          "id": "ba-sr-db-cajnice-dormition-theotokos-cathedral",
+          "parent": "ba-sr-db-cajnice-parish",
+          "sources": [
+            "https://www.cocajnice.com/",
+            "https://www.mitropolijadabrobosanska.org/vijest3324.html",
+            "https://katera.news/lat/crkva-vaznesenja-hristovog-i-uspenja-presvete-bogorodice-u-cajnicu"
+          ]
+        },
+        {
+          "id": "ba-sr-db-cajnice-old-ascension",
+          "parent": "ba-sr-db-cajnice-parish",
+          "sources": [
+            "https://www.cocajnice.com/",
+            "https://www.mitropolijadabrobosanska.org/vijest3324.html",
+            "https://katera.news/lat/crkva-vaznesenja-hristovog-i-uspenja-presvete-bogorodice-u-cajnicu"
+          ]
+        },
+        {
+          "id": "ba-sr-db-zaborak-ascension",
+          "parent": "ba-sr-db-cajnice-parish",
+          "sources": [
+            "https://www.cocajnice.com/",
+            "https://www.mitropolijadabrobosanska.org/vijest3287.html"
+          ]
+        }
+      ],
+      "holds": [
+        {
+          "place": "Osija, Holy Trinity",
+          "reason": "Found the historical release naming the new church. Latest accessible record is still an old roster. Check recent parish worship and civil municipality before publishing.",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/miljevina.html",
+            "https://www.mitropolijadabrobosanska.org/2018-1-2-3.html"
+          ]
+        },
+        {
+          "place": "Miljeno near Čajniče",
+          "reason": "The metropolitanate describes a pastoral visit and greetings by parish clergy. It does not establish a newly operating temple at a verified location.",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3385.html"
+          ]
+        },
+        {
+          "place": "Čajniče church numbers",
+          "reason": "Igumana Vasilija 11, the public phones and the mail address identify the responsible church municipality. Both churches have separate records with a street-level campus locator.",
+          "sources": [
+            "https://www.cocajnice.com/"
+          ]
+        }
+      ]
+    },
+    "ba-dabar-visegrad-gorazde": {
+      "project": "Dabar-Bosna, Višegrad-Goražde Deanery and monasteries",
+      "date": "2026-12-16",
+      "diocesan_roster": "https://www.mitropolijadabrobosanska.org/hramovi.html",
+      "new_rows": 21,
+      "existing_rows_enriched": 5,
+      "verified_phones": 3,
+      "notes": [
+        "Višegrad parish administration and worship venue have different publicly recorded street numbers; only the corroborated worship venue number is published. The old parish website redirects to an unrelated betting site. Church phone is also historically identified as the church shop phone and still attributed to the church by map and directory listings.",
+        "The diocesan Bijelo Brdo page confirms two churches but conflicts with itself about the dedication of the earlier wooden church. List both as Saint Paraskeva without deciding the specific saint for the older venue.",
+        "Dobrun locality is listed as Donji Dobrun in registries and Gornji Dobrun in several travel and map sources. Keep Dobrun, Višegrad as the defensible public location. Only the phone corroborated by the registered monastery profile and the municipal directory is included.",
+        "No worship row added for Granje, Božovići, S(j)emeć, or the older Rudo Saint Elijah site until active worship in a finished church is verified.",
+        "Rogatica tourist office and Rudo municipal contact channels do not belong to the churches. Most venues have no verified public direct contacts."
+      ]
     }
   }
 }

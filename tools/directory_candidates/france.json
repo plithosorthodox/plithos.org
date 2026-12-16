@@ -477,6 +477,50 @@
         "Lyon www.egliserussealyon.fr responded to an ordinary browser agent but rendered no readable page content in inspection. Leave it out until an actual parish page appears. Publisher-confirmed Chevrier rector contact is not assigned to Lyon without a targeted recent source.",
         "Nice Romanian parish's direct site gives 26-34 avenue Henri Musso, 06100 Nice. The earlier 22 rue Henri Musso construction address and earlier host chapel at 164 avenue Henry Dunant are superseded for the active parish row."
       ]
+    },
+    "fr-romanian-provence-occitanie": {
+      "v": 1,
+      "country": "FR",
+      "checked": "2026-12-16",
+      "ready_updates": 19,
+      "ready_additions": 3,
+      "scope": "Romanian parishes in Provence, Occitanie and southeast France, plus two administrative or monastic records",
+      "sources": [
+        "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+        "https://www.mitropolia.eu/ro/site/169/"
+      ],
+      "notes": [
+        "The Romanian Metropolis provides a caution to attend Lattes for the current Montpellier parish services. The parish's visitor page still lists services at both Lattes and Aniane. Its published summer 2025 schedule shows multiple dates for both, supporting a separate site entry under the existing parish. The source check date describes when the pages were reviewed.",
+        "The Nîmes parish subdomain is actively displaying gambling links and unrelated promotional copy. Excluded it despite the authority roster linking it. The Metropolis publishes street directions opposite number 52 on rue de Bouillargues. The 2024 AEOF directory on Orthodoxie.com instead lists number 718, a different Catholic church by the same street. Used Metropolis directions and did not add a second address.",
+        "The in-use Saint Nicholas and Saint Alexandra church on rue Longchamp is the Romanian Metropolis' parish of Slavic tradition. Its own current weekly schedule identifies its active parish and that address. This is distinct from the Korsun Diocese's Saint Nicholas Cathedral on avenue Nicolas II. The same parish lists its cemetery church at 78 avenue Sainte-Marguerite, but lists no service there on December 19 and no current recurring schedule. Hold an additional cemetery worship row for confirmation while retaining the existing parish.",
+        "The clergy role contact for Romanian Menton is published by the Romanian Patriarchate's news service, and its operating affiliation is named in the current official Metropolis roster. The published diocesan Orthodox directory identifies the exact shared Fatima chapel visitor entrance. The Menton branch belongs to the Romanian Saints Constantine, Helen and Nicholas parish in Nice. The Romanian branch does not worship at the ROCOR church on rue Paul-Morillot.",
+        "The French national Romanian deanery's 2026 letterhead identifies its office phone, email and address, which are separately corroborated by the Saint John Cassian parish website. The phone and office address also match the Archdiocese chancery. The deanery explicitly publishes its distinct role email, so it is distinct in governance from the archdiocese despite the shared office.",
+        "The parish in Malataverne is an existing row named for nearby Montélimar. The Metropolis states first Sunday services and identifies it as an Avignon filial.",
+        "Cannes Romanian Orthodox is absent from the current Metropolis roster, but the Patriarchate named it in 2023 and its parish social feed reports 2026 activity. Recheck the present site and affiliation before adding it. Official 2023 visitor chapel address was 9 rue Saint-Dizier, while a 2026 mirror shows 107 boulevard Carnot, Cannes. Neither was added.",
+        "Le Vilar's source distinguishes a monastery from a parish community at the same priory. The directory already includes the monastery. More recent primary monastery contacts and named separate public parish activity are still being checked."
+      ]
+    },
+    "fr-romanian-paris": {
+      "v": 1,
+      "country": "FR",
+      "checked": "2026-12-16",
+      "ready_updates": 23,
+      "ready_additions": 2,
+      "scope": "Romanian Orthodox Metropolis Paris and Île-de-France parish section",
+      "sources": [
+        "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+        "https://www.mitropolia.eu/ro/site/169/"
+      ],
+      "notes": [
+        "The official French roster groups 23 named current listings as Paris and Île-de-France. All matched one stable record. The Métropole's Romanian-language listing additionally supplies institutional contacts at Limours and Palaiseau. The existing two-location parish entries retain main contact locations as stable IDs while confirmed recurring sites are assigned dependent IDs.",
+        "The current 2026 city publication confirms the Marbeau Chapel at 14 rue du Père-Brottier was consecrated for the Romanian Holy Spirit parish. The current Metropolis roster also identifies the Clichy site. The Paris 17e registered address at rue Jean-Louis-Forain has no worship citation and is excluded.",
+        "The La Courneuve parish has two published addresses for the same facility. The cathedral and parish-directory sources point worshipers to 1 rue du Colombier-Blanc. No duplicate row for 47 rue Georges-Politzer is created. The first-party-looking former domain now serves gaming and gambling content, so it was excluded. The clean Romainville subdomain explicitly belongs to the separate worship site already named under the same parish.",
+        "The exact current visitor door at Montreuil is 27 rue des Roches in the mapped place and January 2026 published funeral intake. The Metropolitan entry gives 25 rue des Roches and older sources name 125 rue des Ruffins. The exact building match currently maps 27. The Métropole's institutional parish email is used.",
+        "The new Romanian St Nicholas Chapel in Auvers-sur-Oise is the former Catholic chapel, consecrated Orthodox under Saint Antim. Its current site lists the public visitor address and role phone. The Pontoise address is a payment and administration address and is excluded.",
+        "Trappes is confirmed by a readable web index snapshot and the current official French roster. Its direct host gave occasional access controls during direct requests. Role phone and email from an old separate directory were excluded until recovered from a current first-party source.",
+        "Drancy uses the church specifically listed by the Metropolis. A Blanc-Mesnil sale approval does not establish a current recurring worship site or replace the Drancy visitor address.",
+        "AEOF clergy contact fields are included where the Metropolis lists the same person in the same role. The Clichy host directly designates the parish contact."
+      ]
     }
   }
 }

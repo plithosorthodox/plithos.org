@@ -668,6 +668,89 @@
       "+33 3 86 32 31 74"
     ]
   },
+  "fr-ro-aix-en-provence-paroisse-saint-jean-cassien-29-fev": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://aixenprovence.mitropolia.eu/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "site": "https://aixenprovence.mitropolia.eu/",
+    "locality": "Aix-en-Provence",
+    "address": [
+      "Les Granettes",
+      "2235 route de Berre",
+      "13090 Aix-en-Provence"
+    ],
+    "address_source": "https://aixenprovence.mitropolia.eu/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://aixenprovence.mitropolia.eu/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "emails": [
+      "aixenprovence@mitropolia.eu",
+      "pr.mihai.antonin@gmail.com"
+    ]
+  },
+  "fr-ro-aulnay-sous-bois-paroisse-saint-spyridon-aulnay-sous-bois": {
+    "checked": "2026-12-16",
+    "locality": "Aulnay-sous-Bois",
+    "address": [
+      "Église Saint-Pierre de Nonneville",
+      "52 rue de Reims",
+      "93600 Aulnay-sous-Bois"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ]
+  },
+  "fr-ro-auvers-sur-oise-paroisse-saint-anthime-l-ibere-auvers-sur-oise": {
+    "checked": "2026-12-16",
+    "locality": "Auvers-sur-Oise",
+    "address": [
+      "24 rue Simone-le-Danois",
+      "95430 Auvers-sur-Oise"
+    ],
+    "address_source": "https://antimivireanul.fr/",
+    "sources": [
+      "https://antimivireanul.fr/",
+      "https://basilica.ro/sfintire-biserica-romaneasca-auvers-sur-oise-orasul-lui-van-gogh/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "site": "https://antimivireanul.fr/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://antimivireanul.fr/",
+      "https://basilica.ro/sfintire-biserica-romaneasca-auvers-sur-oise-orasul-lui-van-gogh/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "phones": [
+      "+33 7 82 09 99 58"
+    ]
+  },
+  "fr-ro-avignon-paroisse-du-saint-grand-martyr-mina-et-saint-martin": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+      "https://avignon.mitropolia.eu/"
+    ],
+    "site": "https://avignon.mitropolia.eu/",
+    "locality": "Avignon",
+    "address": [
+      "112 chemin des Poiriers",
+      "84000 Avignon"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+      "https://avignon.mitropolia.eu/"
+    ],
+    "emails": [
+      "avignon@mitropolia.eu"
+    ]
+  },
   "fr-ro-bastia-ajaccio-et-ghisonaccia-paroisse-de-saint-gregoire-le-theologien-et-de-la-sa": {
     "checked": "2026-12-16",
     "sources": [
@@ -693,6 +776,551 @@
     ],
     "phones": [
       "+33 6 24 40 92 12"
+    ]
+  },
+  "fr-ro-cachan-paroisse-st-ap-et-ev-jean-cachan": {
+    "checked": "2026-12-16",
+    "locality": "Cachan",
+    "address": [
+      "15 rue de Verdun",
+      "94230 Cachan"
+    ],
+    "address_source": "https://egliseorthodoxesaintjean.com/contact/",
+    "sources": [
+      "https://egliseorthodoxesaintjean.com/contact/",
+      "https://egliseorthodoxesaintjean.com/slujitori/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "site": "https://egliseorthodoxesaintjean.com/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://egliseorthodoxesaintjean.com/contact/",
+      "https://egliseorthodoxesaintjean.com/slujitori/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "phones": [
+      "+33 6 75 17 38 51"
+    ],
+    "emails": [
+      "cachan@mitropolia.eu",
+      "p.alexandru@gheorghiu.co"
+    ]
+  },
+  "fr-ro-carcassonne-paroisse-saint-gauderic": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "site": "https://www.facebook.com/orthodoxecarcassonne/",
+    "locality": "Carcassonne",
+    "address": [
+      "Église de Maquens",
+      "11000 Carcassonne"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+  },
+  "fr-ro-castres-mission-de-castres": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "site": "https://www.facebook.com/parohiaortcastres/",
+    "locality": "Castres",
+    "address": [
+      "Église Saint-Laurent de Lambert",
+      "2 chemin de l’Église Saint-Laurent",
+      "81100 Castres"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+  },
+  "fr-ro-champigny-sur-marne-paroisse-la-sainte-rencontre-de-notre-seigneur-jesus": {
+    "checked": "2026-12-16",
+    "locality": "Champigny-sur-Marne",
+    "address": [
+      "44 avenue d’Alsace-Lorraine",
+      "94500 Champigny-sur-Marne"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+      "https://champigny.mitropolia.eu/contact/"
+    ],
+    "site": "https://champigny.mitropolia.eu/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+      "https://champigny.mitropolia.eu/contact/"
+    ],
+    "phones": [
+      "+33 7 60 36 59 24",
+      "+33 6 52 45 47 00"
+    ],
+    "emails": [
+      "champigny@mitropolia.eu"
+    ]
+  },
+  "fr-ro-clichy-et-meudon-paroisse-de-la-descente-du-saint-esprit": {
+    "checked": "2026-12-16",
+    "locality": "Clichy",
+    "address": [
+      "Chapelle Notre-Dame-Auxiliatrice",
+      "8 rue d’Alsace",
+      "92110 Clichy"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+      "https://paroisseclichy.fr/la-paroisse-aujourdhui/",
+      "https://www.meudon.fr/app/uploads/1/2026/05/Chloroville_232_JUIN_2026.pdf#page=25"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+      "https://paroisseclichy.fr/la-paroisse-aujourdhui/",
+      "https://www.meudon.fr/app/uploads/1/2026/05/Chloroville_232_JUIN_2026.pdf#page=25"
+    ],
+    "phones": [
+      "+33 1 46 27 25 69"
+    ]
+  },
+  "fr-ro-drancy-paroisse-st-glorieux-et-gd-mart-dimitrios-le-myrobly": {
+    "checked": "2026-12-16",
+    "locality": "Drancy",
+    "address": [
+      "Église Saint-Louis-du-Progrès",
+      "33 rue Georges-Marie",
+      "93700 Drancy"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+      "https://orthodoxie.com/annuaire?lieu=1"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+      "https://orthodoxie.com/annuaire?lieu=1"
+    ],
+    "phones": [
+      "+33 6 88 18 52 49"
+    ]
+  },
+  "fr-ro-eaubonne-paroisse-en-formation-eaubonne": {
+    "checked": "2026-12-16",
+    "locality": "Eaubonne",
+    "address": [
+      "25 rue Gabriel-Péri",
+      "95600 Eaubonne"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+      "https://www.eaubonne.fr/wp-content/uploads/2025/06/2025_LIVRET_EAUBONNE_EN_FETE_WEB.pdf#page=4"
+    ]
+  },
+  "fr-ro-fontainebleau-paroisse-les-saints-calinique-de-cernica-et-jean-max": {
+    "checked": "2026-12-16",
+    "locality": "Avon",
+    "address": [
+      "Chapelle Notre-Dame-des-Fougères",
+      "27 avenue du Général-de-Gaulle",
+      "77210 Avon"
+    ],
+    "address_source": "https://fontainebleau.mitropolia.eu/contact/",
+    "sources": [
+      "https://fontainebleau.mitropolia.eu/contact/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "site": "https://fontainebleau.mitropolia.eu/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://fontainebleau.mitropolia.eu/contact/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "phones": [
+      "+33 6 51 83 01 48"
+    ],
+    "emails": [
+      "fontainebleau@mitropolia.eu",
+      "bucaflorin@yahoo.com"
+    ]
+  },
+  "fr-ro-grasse-paroisse-de-la-troisieme-invention-du-chef-de-saint": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://eglise-orthodoxe-grasse.blogspot.com/2026/07/blog-post_15.html?m=0",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "site": "https://eglise-orthodoxe-grasse.blogspot.com/",
+    "locality": "Grasse",
+    "address": [
+      "Chapelle Saint-Jean",
+      "2 chemin de Saint-Jean",
+      "06130 Grasse"
+    ],
+    "address_source": "https://eglise-orthodoxe-grasse.blogspot.com/2026/07/blog-post_15.html?m=0",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://eglise-orthodoxe-grasse.blogspot.com/2026/07/blog-post_15.html?m=0",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "phones": [
+      "+33 6 47 36 09 34"
+    ],
+    "emails": [
+      "mission.orthodoxe.grasse@gmail.com"
+    ]
+  },
+  "fr-ro-joinville-le-pont-paroisse-sainte-genevieve-et-saint-martin-3-jan-et-1": {
+    "checked": "2026-12-16",
+    "locality": "Joinville-le-Pont",
+    "address": [
+      "Église Saint-Charles-Borromée, chapelle Notre-Dame-de-Lourdes",
+      "5 avenue de Paris",
+      "94340 Joinville-le-Pont"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+      "https://sainte-genevieve-paris.fr/",
+      "https://sainte-genevieve-paris.fr/wp-content/uploads/2023/02/Cal.lit-2023-1-%C3%A0-7-23.pdf#page=2"
+    ],
+    "site": "https://sainte-genevieve-paris.fr/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+      "https://sainte-genevieve-paris.fr/",
+      "https://sainte-genevieve-paris.fr/wp-content/uploads/2023/02/Cal.lit-2023-1-%C3%A0-7-23.pdf#page=2"
+    ],
+    "phones": [
+      "+33 6 03 90 91 07"
+    ],
+    "emails": [
+      "paris4@mitropolia.eu",
+      "noel.tanazacq@yahoo.fr"
+    ]
+  },
+  "fr-ro-la-courneuve-et-romainville-paroisse-des-trois-saints-hierarques-30-jan": {
+    "checked": "2026-12-16",
+    "locality": "La Courneuve",
+    "address": [
+      "1 rue du Colombier-Blanc",
+      "93120 La Courneuve"
+    ],
+    "address_source": "https://egliseroumaine.com/fr/actualites/concerts-de-chants-de-noel-2026/115",
+    "sources": [
+      "https://egliseroumaine.com/fr/actualites/concerts-de-chants-de-noel-2026/115",
+      "https://orthodoxie.com/annuaire/trois-saints-hierarques-la-courneuve-371",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://egliseroumaine.com/fr/actualites/concerts-de-chants-de-noel-2026/115",
+      "https://orthodoxie.com/annuaire/trois-saints-hierarques-la-courneuve-371",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "phones": [
+      "+33 6 59 29 14 54"
+    ]
+  },
+  "fr-ro-la-ferte-sous-jouarre-paroisse-st-jean-baptiste-la-ferte-sous-jouarre": {
+    "checked": "2026-12-16",
+    "locality": "Reuil-en-Brie",
+    "address": [
+      "8 rue de Rohan",
+      "77260 Reuil-en-Brie"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "emails": [
+      "lafertesousjouarre@mitropolia.eu"
+    ]
+  },
+  "fr-ro-limours-residence-metropolitaine-eglise-de-la-synaxe-de-la-m": {
+    "checked": "2026-12-16",
+    "locality": "Limours",
+    "address": [
+      "1 boulevard du Général-Leclerc",
+      "91470 Limours"
+    ],
+    "address_source": "https://limours.mitropolia.eu/",
+    "sources": [
+      "https://limours.mitropolia.eu/",
+      "https://www.mitropolia.eu/ro/site/169/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "site": "https://limours.mitropolia.eu/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://limours.mitropolia.eu/",
+      "https://www.mitropolia.eu/ro/site/169/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "phones": [
+      "+33 9 53 75 91 91"
+    ],
+    "emails": [
+      "limours@mitropolia.eu"
+    ]
+  },
+  "fr-ro-livry-gargan-paroisse-de-l-exaltation-de-la-sainte-croix-14-sept": {
+    "checked": "2026-12-16",
+    "locality": "Livry-Gargan",
+    "address": [
+      "Chapelle Saint-Joseph",
+      "5 rue Graffan",
+      "93190 Livry-Gargan"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ]
+  },
+  "fr-ro-louveciennes-paroisse-saint-germain-et-saint-cloud-28-mai-et-7-se": {
+    "checked": "2026-12-16",
+    "locality": "Louveciennes",
+    "address": [
+      "21 rue de Montbuisson",
+      "78430 Louveciennes"
+    ],
+    "address_source": "https://www.sagesse-orthodoxe.fr/paroisse/adresse/",
+    "sources": [
+      "https://www.sagesse-orthodoxe.fr/paroisse/adresse/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "site": "https://www.sagesse-orthodoxe.fr/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.sagesse-orthodoxe.fr/paroisse/adresse/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "phones": [
+      "+33 1 39 69 39 62"
+    ],
+    "emails": [
+      "louveciennes@mitropolia.eu"
+    ]
+  },
+  "fr-ro-manosque-paroisse-saint-jean-cassien-29-fevrier-saints-martyr": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+      "https://aixenprovence.mitropolia.eu/"
+    ],
+    "locality": "Manosque",
+    "address": [
+      "Chapelle Saint-Cassien",
+      "9 rue d’Aubette",
+      "04100 Manosque"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+      "https://aixenprovence.mitropolia.eu/"
+    ],
+    "emails": [
+      "pr.mihai.antonin@gmail.com"
+    ]
+  },
+  "fr-ro-marignane-paroisse-dimanche-des-myrophores": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "locality": "Marignane",
+    "site": "https://www.facebook.com/Parohia-Ortodoxa-Romana-Marignane-Duminica-femeilor-mironosite",
+    "address": [
+      "Chapelle Saint-Joseph",
+      "Rue du Souvenir Français",
+      "13700 Marignane"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+  },
+  "fr-ro-marseille-paroisse-des-trois-saints-hierarques-30-jan": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://saintferreolmarseille.fr/wp-content/uploads/2025/03/info-Paroisse-Orthodoxe.pdf#page=1",
+      "https://diocese-marseille.fr/diocese/pastorales-services/oecumenisme/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "locality": "Marseille",
+    "site": "https://www.facebook.com/profile.php?id=61558720565722",
+    "address": [
+      "Église Saint-Cannat",
+      "4 place des Prêcheurs",
+      "13001 Marseille"
+    ],
+    "address_source": "https://saintferreolmarseille.fr/wp-content/uploads/2025/03/info-Paroisse-Orthodoxe.pdf#page=1",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://saintferreolmarseille.fr/wp-content/uploads/2025/03/info-Paroisse-Orthodoxe.pdf#page=1",
+      "https://diocese-marseille.fr/diocese/pastorales-services/oecumenisme/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "phones": [
+      "+33 6 26 33 52 19",
+      "+33 7 77 37 95 53"
+    ],
+    "emails": [
+      "marsilia@mitropolia.eu",
+      "bormarsilia@yahoo.fr",
+      "simeonm30@yahoo.com",
+      "zavate.emanuel@gmail.com"
+    ]
+  },
+  "fr-ro-meaux-montry-paroisse-saint-marth-sebasten-meaux-montry": {
+    "checked": "2026-12-16",
+    "locality": "Montry",
+    "address": [
+      "Église Saint-Sébastien",
+      "Rue Marceau",
+      "77450 Montry"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "emails": [
+      "montry@mitropolia.eu"
+    ]
+  },
+  "fr-ro-menton-filiale-de-la-paroisse-de-saint-empereurs-voir-nice": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodoxie.com/annuaire/menton-97",
+      "https://basilica.ro/lista-parohiilor-romanesti-din-destinatii-de-vacanta/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "locality": "Menton",
+    "parent": "fr-ro-nice-paroisse-des-saints-constantin-et-helene-21-mai",
+    "rank": "Worship site",
+    "address": [
+      "Chapelle Notre-Dame-de-Fatima",
+      "18 avenue des Acacias",
+      "06500 Menton"
+    ],
+    "address_source": "https://orthodoxie.com/annuaire/menton-97",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodoxie.com/annuaire/menton-97",
+      "https://basilica.ro/lista-parohiilor-romanesti-din-destinatii-de-vacanta/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "phones": [
+      "+33 6 81 73 04 01"
+    ]
+  },
+  "fr-ro-montelimar-filiale-de-la-paroisse-d-avignon-premiere-dimanche-d": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+      "https://avignon.mitropolia.eu/"
+    ],
+    "locality": "Malataverne",
+    "parent": "fr-ro-avignon-paroisse-du-saint-grand-martyr-mina-et-saint-martin",
+    "rank": "Worship site",
+    "address": [
+      "40 montée de l’Église",
+      "26780 Malataverne"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+      "https://avignon.mitropolia.eu/"
+    ],
+    "emails": [
+      "avignon@mitropolia.eu"
+    ]
+  },
+  "fr-ro-montpellier-paroisse-du-saint-apotre-andre-30-nov": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+      "https://montpellier.mitropolia.eu/",
+      "https://www.patrimoinereligieux34.catholique.fr/index.php/eglise-st-laurent-lattes"
+    ],
+    "site": "https://montpellier.mitropolia.eu/",
+    "locality": "Lattes",
+    "address": [
+      "Église Saint-Laurent",
+      "Avenue de Montpellier",
+      "34970 Lattes"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+      "https://montpellier.mitropolia.eu/",
+      "https://www.patrimoinereligieux34.catholique.fr/index.php/eglise-st-laurent-lattes"
+    ],
+    "emails": [
+      "montpellier@mitropolia.eu"
+    ]
+  },
+  "fr-ro-montreuil-paroisse-de-l-ascension-synaxe-du-saint-jean-baptist": {
+    "checked": "2026-12-16",
+    "locality": "Montreuil",
+    "address": [
+      "27 rue des Roches",
+      "93100 Montreuil"
+    ],
+    "address_source": "https://www.family-obseques.fr/avis-de-deces/avis-de-deces-de-madame-raisa-sirbu-obada-paris-13-20012026/",
+    "sources": [
+      "https://www.family-obseques.fr/avis-de-deces/avis-de-deces-de-madame-raisa-sirbu-obada-paris-13-20012026/",
+      "https://orthodoxie.com/annuaire/ascension-et-saint-stephane-montreuil-370",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "site": "https://paris5.mitropolia.eu/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.family-obseques.fr/avis-de-deces/avis-de-deces-de-madame-raisa-sirbu-obada-paris-13-20012026/",
+      "https://orthodoxie.com/annuaire/ascension-et-saint-stephane-montreuil-370",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "emails": [
+      "paris5@mitropolia.eu"
+    ]
+  },
+  "fr-ro-nice-paroisse-de-st-nicolas-et-de-ste-alexandra-19-decemb": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.saint-nicolas-sainte-alexandra.fr/offices/",
+      "https://www.saint-nicolas-sainte-alexandra.fr/contacts-%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D1%8B/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "site": "https://www.saint-nicolas-sainte-alexandra.fr/",
+    "locality": "Nice",
+    "name": "Saint Nicholas and Saint Alexandra Orthodox Parish in Nice",
+    "local": "Paroisse orthodoxe Saint-Nicolas-et-Sainte-Alexandra",
+    "address": [
+      "6 rue Longchamp",
+      "06000 Nice"
+    ],
+    "address_source": "https://www.saint-nicolas-sainte-alexandra.fr/offices/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.saint-nicolas-sainte-alexandra.fr/offices/",
+      "https://www.saint-nicolas-sainte-alexandra.fr/contacts-%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D1%8B/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "phones": [
+      "+33 6 82 44 11 83"
+    ],
+    "emails": [
+      "contact@saint-nicolas-sainte-alexandra.fr",
+      "igor.koritskiy@orange.fr"
     ]
   },
   "fr-ro-nice-paroisse-des-saints-constantin-et-helene-21-mai": {
@@ -722,6 +1350,314 @@
     ],
     "emails": [
       "nice@mitropolia.eu"
+    ]
+  },
+  "fr-ro-nimes-paroisse-de-la-sainte-rencontre-2-fev": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "locality": "Nîmes",
+    "address": [
+      "Chapelle du lycée Emmanuel d’Alzon",
+      "Rue de Bouillargues, en face du 52",
+      "30000 Nîmes"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "emails": [
+      "nimes@mitropolia.eu"
+    ]
+  },
+  "fr-ro-palaiseau-mission-saints-joachim-et-anne-9-sept": {
+    "checked": "2026-12-16",
+    "locality": "Palaiseau",
+    "address": [
+      "14 avenue du 1er Mai",
+      "91120 Palaiseau"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+      "https://biserica.carrd.co/",
+      "https://www.mitropolia.eu/ro/site/169/"
+    ],
+    "rank": "Metropolitan chapel",
+    "site": "https://biserica.carrd.co/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+      "https://biserica.carrd.co/",
+      "https://www.mitropolia.eu/ro/site/169/"
+    ],
+    "emails": [
+      "palaiseau@mitropolia.eu"
+    ]
+  },
+  "fr-ro-paris-cathedrale-metropolitaine-eglise-orthodoxe-roumaine": {
+    "checked": "2026-12-16",
+    "locality": "Paris",
+    "address": [
+      "9 bis rue Jean-de-Beauvais",
+      "75005 Paris"
+    ],
+    "address_source": "https://egliseroumaine.com/fr/contact/",
+    "sources": [
+      "https://egliseroumaine.com/fr/contact/",
+      "https://www.mitropolia.eu/fr/site/140/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "name": "Saints Michael, Gabriel and Raphael Romanian Orthodox Metropolitan Cathedral in Paris",
+    "local": "Cathédrale métropolitaine orthodoxe roumaine des Saints-Archanges Michel, Gabriel et Raphaël",
+    "site": "https://egliseroumaine.com/fr/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://egliseroumaine.com/fr/contact/",
+      "https://www.mitropolia.eu/fr/site/140/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "phones": [
+      "+33 1 43 54 67 47",
+      "+33 6 03 31 80 33",
+      "+33 6 61 84 55 41",
+      "+33 6 25 98 20 67",
+      "+40 757 766 777"
+    ],
+    "emails": [
+      "catedrala@mitropolia.eu",
+      "egliseroumaine@gmail.com",
+      "inistea@yahoo.com",
+      "andrei.stanease@gmail.com"
+    ]
+  },
+  "fr-ro-paris-paroisse-sainte-parasceve-et-sainte-genevieve-14-oct": {
+    "checked": "2026-12-16",
+    "locality": "Paris",
+    "address": [
+      "Église Saint-Sulpice, crypte Saint-François",
+      "35 rue Saint-Sulpice",
+      "75006 Paris"
+    ],
+    "address_source": "https://cdn.paris.fr/paris/2026/11/05/guide-du-6e-2026-avec-compression-rkYy.pdf#page=23",
+    "sources": [
+      "https://cdn.paris.fr/paris/2026/11/05/guide-du-6e-2026-avec-compression-rkYy.pdf#page=23",
+      "https://orthodoxeroumain.fr/fr/contact-2/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "site": "https://orthodoxeroumain.fr/fr/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://cdn.paris.fr/paris/2026/11/05/guide-du-6e-2026-avec-compression-rkYy.pdf#page=23",
+      "https://orthodoxeroumain.fr/fr/contact-2/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "phones": [
+      "+33 6 84 59 40 30"
+    ],
+    "emails": [
+      "pr_razvan_ionescu@yahoo.fr"
+    ]
+  },
+  "fr-ro-perpignan-paroisse-saint-spyridon-12-dec": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://crestinortodoxperpignan.wordpress.com/about/",
+      "https://orthodoxie.com/annuaire/saint-spyridon-perpignan-250",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "site": "https://crestinortodoxperpignan.wordpress.com/",
+    "locality": "Perpignan",
+    "address": [
+      "Chapelle Sainte-Famille",
+      "35 rue Frédéric Bartholdi",
+      "66000 Perpignan"
+    ],
+    "address_source": "https://crestinortodoxperpignan.wordpress.com/about/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://crestinortodoxperpignan.wordpress.com/about/",
+      "https://orthodoxie.com/annuaire/saint-spyridon-perpignan-250",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "phones": [
+      "+33 6 26 33 52 19"
+    ],
+    "emails": [
+      "simeonm30@yahoo.com"
+    ]
+  },
+  "fr-ro-rodez-paroisse-st-andre-et-st-tarcisse": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "site": "https://www.facebook.com/parohia.ortodoxa.Rodez/",
+    "locality": "Le Monastère",
+    "address": [
+      "1 place de l’Église",
+      "12000 Le Monastère"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+  },
+  "fr-ro-saint-lizier-paroisse-saint-seraphim-de-sarov-et-saint-isaac-le-s": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "locality": "Saint-Lizier",
+    "address": [
+      "Chapelle de l’Hôtel-Dieu",
+      "Rue de l’Hôtel-Dieu",
+      "09190 Saint-Lizier"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+  },
+  "fr-ro-sucy-en-brie-paroisse-saint-martin-11-nov": {
+    "checked": "2026-12-16",
+    "locality": "Sucy-en-Brie",
+    "address": [
+      "Église Notre-Dame-des-Bois",
+      "21 boulevard de la Liberté",
+      "94370 Sucy-en-Brie"
+    ],
+    "address_source": "https://sucyenbrie.mitropolia.eu/index.php/localizare/",
+    "sources": [
+      "https://sucyenbrie.mitropolia.eu/index.php/localizare/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "site": "https://sucyenbrie.mitropolia.eu/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://sucyenbrie.mitropolia.eu/index.php/localizare/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "phones": [
+      "+33 6 22 87 14 99"
+    ],
+    "emails": [
+      "sucyenbrie@mitropolia.eu",
+      "nicolae_florea@yahoo.fr"
+    ]
+  },
+  "fr-ro-tarbes-lourdes-pau-paroisse-maica-domnului-izvorul-vietii": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://paroisseorthodoxetarbes.fr/",
+      "https://paroisseorthodoxetarbes.fr/evenements/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "site": "https://paroisseorthodoxetarbes.fr/",
+    "locality": "Tarbes",
+    "address": [
+      "Église du Sacré-Cœur",
+      "10 rue des Pyrénées",
+      "65000 Tarbes"
+    ],
+    "address_source": "https://paroisseorthodoxetarbes.fr/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://paroisseorthodoxetarbes.fr/",
+      "https://paroisseorthodoxetarbes.fr/evenements/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "emails": [
+      "contact@paroisseorthodoxetarbes.fr",
+      "lourdes@mitropolia.eu"
+    ]
+  },
+  "fr-ro-toulon-paroisse-st-empereur-constantin-le-grand-et-sa-mere": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+      "https://paroisse-orthodoxe-toulon.asso-web.com/"
+    ],
+    "site": "https://paroisse-orthodoxe-toulon.asso-web.com/",
+    "locality": "Toulon",
+    "address": [
+      "Chapelle Sainte-Agathe",
+      "Chemin de Sainte-Agathe, Cap Brun",
+      "83000 Toulon"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+      "https://paroisse-orthodoxe-toulon.asso-web.com/"
+    ],
+    "emails": [
+      "toulon@mitropolia.eu"
+    ]
+  },
+  "fr-ro-toulouse-paroisse-de-la-protection-de-la-mere-de-dieu-1-oct": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.orthodoxe-toulouse.fr/adresse-et-contact/",
+      "https://www.mitropolia.eu/ro/site/169/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "site": "https://www.orthodoxe-toulouse.fr/",
+    "locality": "Launaguet",
+    "address": [
+      "Chapelle Notre-Dame-des-Sables",
+      "185 chemin de Boudou",
+      "31140 Launaguet"
+    ],
+    "address_source": "https://www.orthodoxe-toulouse.fr/adresse-et-contact/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.orthodoxe-toulouse.fr/adresse-et-contact/",
+      "https://www.mitropolia.eu/ro/site/169/",
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ],
+    "phones": [
+      "+33 7 68 48 19 33",
+      "+33 6 37 74 88 24"
+    ],
+    "emails": [
+      "paroisse@orthodoxe-toulouse.fr",
+      "pr.ioanfilimon@yahoo.com",
+      "d.jp.hesse@gmail.com"
+    ]
+  },
+  "fr-ro-trappes-paroisse-saint-jean-cassien-et-sainte-genevieve-29-f": {
+    "checked": "2026-12-16",
+    "locality": "Trappes",
+    "address": [
+      "22 rue du Bel-Air",
+      "78190 Trappes"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+      "https://eglise-orthodoxe-trappes.fr/"
+    ],
+    "site": "https://eglise-orthodoxe-trappes.fr/"
+  },
+  "fr-ro-villemomble-paroisse-1ere-et-2eme-inventions-du-chef-de-st-jean": {
+    "checked": "2026-12-16",
+    "locality": "Villemomble",
+    "address": [
+      "101 rue de Neuilly",
+      "93250 Villemomble"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ]
+  },
+  "fr-ro-villeneuve-saint-georges-paroisse-de-la-sainte-trinite-et-du-saint-megalomart": {
+    "checked": "2026-12-16",
+    "locality": "Villeneuve-Saint-Georges",
+    "address": [
+      "10 place des Érables",
+      "94190 Villeneuve-Saint-Georges"
+    ],
+    "address_source": "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+    "sources": [
+      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
     ]
   }
 }

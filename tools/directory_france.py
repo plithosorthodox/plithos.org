@@ -595,10 +595,10 @@ LE_GOSIER.update({
 EXPECTED = {
     "an-france": 4,
     "bg-western-central-europe": 4,
-    "ep-france": 58,
+    "ep-france": 59,
     "ep-ukrainian-western-europe": 1,
     "mk-europe": 1,
-    "ro-western-europe": 115,
+    "ro-western-europe": 119,
     "ru-archdiocese-western-europe": 47,
     "ru-great-britain-and-western-europe-rocor": 13,
     "ru-korsun": 38,
@@ -677,6 +677,126 @@ ROWS['ro-western-europe'].extend([
     },
 ])
 
+ROWS['ro-western-europe'][0:0] = [
+    {
+        'id': 'ro-western-europe-france-deanery',
+        'parent': 'ro-western-europe',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Romanian Orthodox Deanery of France',
+        'local': 'Doyenné Orthodoxe Roumain de France',
+        'seat': 'Limours',
+        'locality': 'Limours',
+        'country': 'FR',
+        'address': ['1 boulevard du Général Leclerc', '91470 Limours'],
+        'address_source': 'https://www.sagesse-orthodoxe.fr/wp-content/uploads/2026/02/Ordo-du-22-mars-2026.pdf#page=1',
+        'sources': ['https://www.sagesse-orthodoxe.fr/wp-content/uploads/2026/02/Ordo-du-22-mars-2026.pdf#page=1',
+         'https://aixenprovence.mitropolia.eu/',
+         'https://www.mitropolia.eu/fr/'],
+        'checked': '2026-12-16',
+        'phones': ['+33 1 64 91 59 24'],
+        'emails': ['doyenne.france@mitropolia.eu'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.sagesse-orthodoxe.fr/wp-content/uploads/2026/02/Ordo-du-22-mars-2026.pdf#page=1',
+         'https://aixenprovence.mitropolia.eu/'],
+    },
+]
+
+ROWS['ro-western-europe'].extend([
+    {
+        'id': 'fr-ro-aniane-notre-dame-delivrance-worship-site',
+        'parent': 'fr-ro-montpellier-paroisse-du-saint-apotre-andre-30-nov',
+        'kind': 'parish',
+        'rank': 'Worship site',
+        'name': 'Romanian Orthodox Worship Site at Notre-Dame de la Délivrance in Aniane',
+        'local': 'Lieu de culte orthodoxe roumain à Notre-Dame de la Délivrance',
+        'seat': 'Aniane, France',
+        'locality': 'Aniane',
+        'country': 'FR',
+        'address': ['Église Notre-Dame de la Délivrance', '8 rue Jean-Casteran', '34150 Aniane'],
+        'address_source': 'https://montpellier.mitropolia.eu/',
+        'site': 'https://montpellier.mitropolia.eu/nouvelles-et-articles/',
+        'sources': ['https://montpellier.mitropolia.eu/',
+         'https://montpellier.mitropolia.eu/nouvelles-et-articles/',
+         'https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm'],
+        'checked': '2026-12-16',
+        'emails': ['montpellier@mitropolia.eu'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm'],
+    },
+    {
+        'id': 'fr-ro-meudon-chapelle-marbeau-pentecost',
+        'parent': 'fr-ro-clichy-et-meudon-paroisse-de-la-descente-du-saint-esprit',
+        'name': 'Romanian Orthodox Holy Spirit Worship Site at the Marbeau Chapel in Meudon',
+        'local': 'Lieu de culte orthodoxe roumain de la Descente du Saint-Esprit, chapelle Marbeau',
+        'locality': 'Meudon',
+        'seat': 'Meudon, France',
+        'country': 'FR',
+        'kind': 'parish',
+        'rank': 'Worship site',
+        'address': ['Chapelle Marbeau', '14 rue du Père-Brottier', '92190 Meudon'],
+        'address_source': 'https://www.meudon.fr/app/uploads/1/2026/05/Chloroville_232_JUIN_2026.pdf#page=25',
+        'sources': ['https://www.meudon.fr/app/uploads/1/2026/05/Chloroville_232_JUIN_2026.pdf#page=25',
+         'https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm',
+         'https://paroisseclichy.fr/la-paroisse-aujourdhui/'],
+        'checked': '2026-12-16',
+        'phones': ['+33 1 46 27 25 69'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.meudon.fr/app/uploads/1/2026/05/Chloroville_232_JUIN_2026.pdf#page=25',
+         'https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm',
+         'https://paroisseclichy.fr/la-paroisse-aujourdhui/'],
+    },
+    {
+        'id': 'fr-ro-romainville-trois-saints-hierarques-worship-site',
+        'parent': 'fr-ro-la-courneuve-et-romainville-paroisse-des-trois-saints-hierarques-30-jan',
+        'name': 'Romanian Orthodox Three Holy Hierarchs Worship Site in Romainville',
+        'local': 'Lieu de culte orthodoxe roumain des Trois Saints Hiérarques, Romainville',
+        'locality': 'Romainville',
+        'seat': 'Romainville, France',
+        'country': 'FR',
+        'kind': 'parish',
+        'rank': 'Worship site',
+        'address': ['56 rue de la Fraternité', '93230 Romainville'],
+        'address_source': 'https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm',
+        'sources': ['https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm',
+         'https://orthodoxie.com/annuaire/departement/93',
+         'https://romainville-paris.mitropolia.eu/'],
+        'checked': '2026-12-16',
+        'site': 'https://romainville-paris.mitropolia.eu/',
+        'phones': ['+33 6 59 29 14 54'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm',
+         'https://orthodoxie.com/annuaire/departement/93',
+         'https://romainville-paris.mitropolia.eu/'],
+    },
+])
+
+ROWS['ep-france'].extend([
+    {
+        'id': 'fr-ep-la-bastide-d-engras-monastere-de-solan',
+        'parent': 'ep-france',
+        'kind': 'monastery',
+        'rank': 'Monastery',
+        'name': 'Protection of the Mother of God Monastery at Solan',
+        'local': 'Monastère de la Protection de la Mère de Dieu de Solan',
+        'seat': "La Bastide-d'Engras, France",
+        'locality': "La Bastide-d'Engras",
+        'country': 'FR',
+        'address': ['1942 route de Cavillargues', "30330 La Bastide-d'Engras"],
+        'address_source': 'https://monastere-de-solan.com/nous-contacter',
+        'site': 'https://monastere-de-solan.com/',
+        'sources': ['https://monastere-de-solan.com/nous-contacter',
+         'https://orthodoxie.com/annuaire?departement=30',
+         'https://mgro.fr/wp-content/uploads/2025/03/03_%CE%9C%CE%91%CE%A1%CE%A4%CE%99%CE%9F%CE%A3-2025.pdf#page=3'],
+        'checked': '2026-12-16',
+        'phones': ['+33 4 66 82 99 12'],
+        'emails': ['contact@monastere-de-solan.com'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://monastere-de-solan.com/nous-contacter',
+         'https://monastere-de-solan.com/magasins'],
+    },
+])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_france_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -743,7 +863,7 @@ def build():
                     raise ValueError("duplicate or missing id: %s" % row_id)
                 if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", row_id):
                     raise ValueError("invalid France row id: %s" % row_id)
-                if item.get("kind") not in {"parish", "monastery"}:
+                if item.get("kind") not in {"diocese", "parish", "monastery"}:
                     raise ValueError("%s has unsupported kind" % row_id)
                 if item.get("country") not in {"FR", "GP"}:
                     raise ValueError("%s is outside the France roster scope" % row_id)

@@ -120,5 +120,26 @@
         "https://www.sinaimonastery.com/"
       ]
     }
-  ]
+  ],
+  "current_parish_review": {
+    "albania-current-first": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "scope": "Albania first current roster, direct contact and worship venue pass",
+      "baseline_local_worship_rows": 28,
+      "existing_contact_updates": 16,
+      "added_worship_rows": 10,
+      "new_contact_rows": 3,
+      "notes": {
+        "rosters": "The two official 2026 Albanian-language organizational versions are not identical. The detailed calendar transcription explicitly names Poliçan Holy Archangels, Përmet Saint Paraskevi and the jurisdictional row for the Entrance of the Theotokos. The Church's parish reports and legacy local gallery distinguish the Entrance church at Bënjë from urban Saint Nicholas and Saint Paraskevi in Përmet.",
+        "phones": "The original roster lists Gjirokastër Resurrection Cathedral and Përmet Saint Paraskevi separately with the same number. The editorial data carries that published shared role number for both and never copies it to a separate chapel or Saint Nicholas in Përmet. The Tirana cathedral row expressly publishes the same central number as the archdiocese. Elbasan's current roster footer identifies +355 54 252 133 for Saint Nicholas. The Fier number published for the diocese was not copied to Saint George Cathedral.",
+        "site": "The Tirana cathedral's official page is a working venue landing page. All five old diocesan navigation links advertised in the expanded 2026 organization page redirected to the national homepage during review and were not republished as own sites.",
+        "kala": "Earlier secondary accounts describe a prior disputed administration of the old Kala church. The diocesan metropolitan's worship reports on December 13 and 15, 2026 explicitly confirm current canonical services at the Nativity parish. No inference was made about ownership or any competing organization's recognition.",
+        "chapels": "The newly consecrated Saint Sophianos chapel is adjacent to Gjirokastër Resurrection Cathedral. The Holy Forty Martyrs chapel is inside Saint Charalambos in Sarandë, separate from the historic monastery ruins. The parent mappings reflect the current Church records.",
+        "terihat": "May 2026 vigil and October 2026 consecration identify the current pilgrimage church. This is separate from the Saint Paraskevi church in Përmet.",
+        "streets": "Tirana Annunciation uses the street name given by the city with no number inferred from the archdiocese's former or current office address. The physical street for Durrës follows the named visitor church's current address without a building number. For those churches with only locality-level evidence, the locality is retained.",
+        "skete": "Saint Anna Skete was already listed under the Church of Albania. The December 2026 report confirms continuing worship, but no additional street or direct phone was located."
+      }
+    }
+  }
 }

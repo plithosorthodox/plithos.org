@@ -14,6 +14,7 @@ the candidate ledger instead of being presented as proof of current worship.
 import argparse
 import json
 import sys
+from pathlib import Path
 
 
 CHECKED = "2026-11-15"
@@ -241,6 +242,176 @@ ROWS = {
 }
 
 
+ROWS['al-tirana-durres'].extend([
+    {
+        'id': 'al-tirana-procopius',
+        'parent': 'al-tirana-durres',
+        'kind': 'parish',
+        'rank': 'Church',
+        'name': 'Saint Procopius Church in Tirana',
+        'local': 'Kisha e Shën Prokopit, Tiranë',
+        'country': 'AL',
+        'seat': 'Tiranë',
+        'address': ['Parku i Madh i Tiranës', 'Tiranë, Albania'],
+        'sources': ['https://orthodoxalbania.org/2026/2026/07/08/radio-ngjallja-u-kremtua-me-gezim-festa-e-shen-prokopit-ne-tirane-8-korrik-2026/',
+         'https://asetcenter.al/wp-content/uploads/2022/11/revista-shqip.pdf#page=25',
+         'https://orthodoxalbania.org/2026/en/2020/11/03/the-feast-of-st-prokopios-the-patron-saint-of-tirana-celebrated-with-joy-in-the-church-holding-his-name/'],
+        'checked': '2026-12-16',
+    },
+])
+
+ROWS['al-elbasan'].extend([
+    {
+        'id': 'al-elbasan-kala-nativity-theotokos',
+        'parent': 'al-elbasan',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'name': 'Nativity of the Theotokos Parish in Kala, Elbasan',
+        'local': 'Famullia Orthodhokse Lindja e Hyjlindëses Mari, Kala, Elbasan',
+        'country': 'AL',
+        'seat': 'Elbasan',
+        'address': ['Rruga Saveta Mishta', 'Kala, Elbasan, Albania'],
+        'sources': ['https://orthodoxalbania.org/2026/2026/12/13/e-diela-xi-e-llukait-ne-kala-elbasan/',
+         'https://orthodoxalbania.org/2026/2026/12/15/elbasan-pershpirtje-episkop-visarion-xhuvani/',
+         'https://lovinalbania.com/attractions/elbasan-county/elbasan/saint-marys-church-elbasan/'],
+        'checked': '2026-12-16',
+    },
+])
+
+ROWS['al-gjirokaster'].extend([
+    {
+        'id': 'al-gjirokaster-sophianos-chapel',
+        'parent': 'al-gjirokaster-resurrection-cathedral',
+        'kind': 'parish',
+        'rank': 'Chapel',
+        'name': 'Saint Sophianos Chapel at Resurrection of Christ Cathedral in Gjirokastër',
+        'local': 'Kishëza e Shën Sofianoit pranë Katedrales Ngjallja e Krishtit, Gjirokastër',
+        'country': 'AL',
+        'seat': 'Gjirokastër',
+        'address': ['Katedralja Ngjallja e Krishtit', 'Gjirokastër, Albania'],
+        'sources': ['https://orthodoxalbania.org/2026/2026/11/26/ardhja-e-lipsaneve-te-shenjta-dhe-shenjterimi-i-kishezes-se-shen-sofianoit-ne-gjirokaster/'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'al-sarande-forty-martyrs-chapel',
+        'parent': 'al-sarande-charalambos',
+        'kind': 'parish',
+        'rank': 'Chapel',
+        'name': 'Holy Forty Martyrs Chapel at Saint Charalambos Church in Sarandë',
+        'local': 'Kishëza e Dyzet Martirëve në Kishën e Shën Harallambit, Sarandë',
+        'country': 'AL',
+        'seat': 'Sarandë',
+        'address': ['Kisha e Shën Harallambit', 'Sarandë, Albania'],
+        'sources': ['https://media.ngjallja.org/shenjterohet-kisheza-e-40-martireve-ne-sarande-nje-trashegimi-e-gjalle-e-besimit-orthodhoks',
+         'https://orthodoxtimes.com/chapel-of-the-forty-martyrs-inaugurated-in-saranda/'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'al-permet-nicholas',
+        'parent': 'al-gjirokaster',
+        'kind': 'parish',
+        'rank': 'Church',
+        'name': 'Saint Nicholas Church in Përmet',
+        'local': 'Kisha e Shën Nikollës, Përmet',
+        'country': 'AL',
+        'seat': 'Përmet',
+        'address': ['Përmet, Albania'],
+        'sources': ['https://orthodoxalbania.org/2026/2026/12/06/permet-shen-nikolla-joan-20261206-sq/',
+         'https://orthodoxalbania.org/2026/2026/12/04/njoftim-mitropolia-gjirokastres-liturgji-panigjirike-permet-shen-nikolla-6-dhjetor-2026/',
+         'https://bashkiapermet.gov.al/objekte-kulti/'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'al-permet-paraskevi',
+        'parent': 'al-gjirokaster',
+        'kind': 'parish',
+        'rank': 'Church',
+        'name': 'Saint Paraskevi Church in Përmet',
+        'local': 'Kisha Shën Parashqevia, Përmet',
+        'country': 'AL',
+        'seat': 'Përmet',
+        'address': ['Rruga Shën Premte', 'Përmet, Albania'],
+        'sources': ['https://orthodoxalbania.org/2026/organizimi-kishtar-2026/',
+         'https://akt.gov.al/atraksionet/kisha-e-shen-premtes/',
+         'https://lovinalbania.com/attractions/gjirokaster-county/permet/church-of-saint-friday-permet/'],
+        'checked': '2026-12-16',
+        'phones': ['+355 69 621 0626'],
+        'contact_sources': ['https://orthodoxalbania.org/2026/organizimi-kishtar-2026/'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'al-benje-entrance-theotokos',
+        'parent': 'al-gjirokaster',
+        'kind': 'parish',
+        'rank': 'Church',
+        'name': 'Entrance of the Theotokos into the Temple Church in Bënjë',
+        'local': 'Kisha e Hyrjes në Tempull të Hyjlindëses Mari, Bënjë',
+        'country': 'AL',
+        'seat': 'Bënjë',
+        'address': ['Bënjë, Përmet, Albania'],
+        'sources': ['https://orthodoxalbania.org/2026/2026/11/21/liturgji-hyjnore-ne-kishen-e-hyrjes-ne-tempull-te-hyjlindeses-mari-ne-benje-te-permetit/',
+         'https://orthodoxalbania.org/2026/organizimi-kishtar-2026/',
+         'https://orthodoxalbania.org/2026/2013/04/13/permet/'],
+        'checked': '2026-12-16',
+        'phones': ['+355 69 691 7314'],
+        'contact_sources': ['https://orthodoxalbania.org/2026/organizimi-kishtar-2026/'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'al-zminec-nicholas',
+        'parent': 'al-gjirokaster',
+        'kind': 'parish',
+        'rank': 'Church',
+        'name': 'Saint Nicholas Church in Zminec',
+        'local': 'Kisha e Shën Nikollës, Zminec',
+        'country': 'AL',
+        'seat': 'Zminec',
+        'address': ['Zminec, Finiq, Albania'],
+        'sources': ['https://orthodoxalbania.org/2026/2026/12/02/liturgji-hyjnore-dhe-misteri-i-marteses-ne-kishen-e-shen-nikolles-ne-zminec-te-finiqit/'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'al-polican-archangels',
+        'parent': 'al-gjirokaster',
+        'kind': 'parish',
+        'rank': 'Church',
+        'name': 'Holy Archangels Church in Poliçan, Pogon',
+        'local': 'Kisha e Kryeengjëjve, Poliçan',
+        'country': 'AL',
+        'seat': 'Poliçan',
+        'address': ['Poliçan, Pogon, Dropull, Albania'],
+        'sources': ['https://orthodoxalbania.org/2026/organizimi-kishtar-2026/',
+         'https://rtsh.al/rti/en/taxharikeve-church-a-jewel-of-pogons-cultural-heritage/'],
+        'checked': '2026-12-16',
+        'phones': ['+355 69 331 3105'],
+        'contact_sources': ['https://orthodoxalbania.org/2026/organizimi-kishtar-2026/'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'al-terihat-paraskevi',
+        'parent': 'al-gjirokaster',
+        'kind': 'parish',
+        'rank': 'Church',
+        'name': 'Saint Paraskevi Pilgrimage Church in Terihat',
+        'local': 'Kisha e Shën Parashqevisë, Terihat',
+        'country': 'AL',
+        'seat': 'Terihat',
+        'address': ['Terihat, Dropull, Albania'],
+        'sources': ['https://media.ngjallja.org/agripni-ne-kishen-e-shen-parashqevise-ne-terihat-dropull',
+         'https://orthodoxtimes.com/metropolitan-of-gjirokaster-consecrates-st-paraskeva-pilgrimage-church-in-albania/'],
+        'checked': '2026-12-16',
+    },
+])
+
+CONTACT_REVIEW = json.loads(Path(__file__).with_name(
+    "directory_albania_contacts.json").read_text(encoding="utf-8"))
+_contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
+if CONTACT_REVIEW.keys() - _contact_rows.keys():
+    raise ValueError("Albania contact review references unknown locations")
+for _id, _update in CONTACT_REVIEW.items():
+    _contact_rows[_id].update(_update)
+
+
 ENGLISH_NAMES = {
     item["id"]: item["name"]
     for source_rows in ROWS.values()
@@ -251,10 +422,10 @@ ENGLISH_NAMES = {
 EXPECTED = {
     "al-apollonia-fier": 6,
     "al-berat": 3,
-    "al-elbasan": 2,
-    "al-gjirokaster": 3,
+    "al-elbasan": 3,
+    "al-gjirokaster": 11,
     "al-korce": 2,
-    "al-tirana-durres": 5,
+    "al-tirana-durres": 6,
     "albania": 7,
 }
 
@@ -282,12 +453,13 @@ def build():
     seen = set(ROWS)
     for parent, source_rows in ROWS.items():
         rows = []
+        branch_seen = {parent}
         for source in source_rows:
             item = clean(source)
             row_id = item.get("id")
             if not row_id or row_id in seen:
                 raise ValueError("duplicate or missing id: %s" % row_id)
-            if item.get("parent") != parent:
+            if item.get("parent") not in branch_seen:
                 raise ValueError("%s hangs off the wrong parent" % row_id)
             if item.get("country") != "AL":
                 raise ValueError("%s is outside Albania" % row_id)
@@ -296,6 +468,7 @@ def build():
             if not item.get("local"):
                 raise ValueError("%s has no local name" % row_id)
             seen.add(row_id)
+            branch_seen.add(row_id)
             rows.append(item)
         payloads[parent] = {
             "v": 1,
@@ -324,7 +497,8 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("Albania: 28 verified bodies across 7 canonical parents")
+    total = sum(len(payload["rows"]) for payload in payloads.values())
+    print(f"Albania: {total} verified bodies across {len(payloads)} canonical parents")
     return 0
 
 

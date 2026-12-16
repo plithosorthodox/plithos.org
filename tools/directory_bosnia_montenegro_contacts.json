@@ -1,9 +1,26 @@
 {
+  "ba-sr-db-foca-deanery": {
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/vijest3199.html",
+      "https://www.mitropolijadabrobosanska.org/vijest3272.html",
+      "https://www.mitropolijadabrobosanska.org/vijest3330.html"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-db-mokro-dormition-theotokos": {
     "sources": [
       "https://www.mitropolijadabrobosanska.org/mokro.html",
       "https://www.mitropolijadabrobosanska.org/vijest3383.html",
       "https://www.mitropolijadabrobosanska.org/vijest1231.html"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-db-monastery-manastir-sv-oca-nikolaja-dobrunska-rijeka": {
+    "seat": "Dobrunska Rijeka, Višegrad",
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/manastiri.html",
+      "https://www.mitropolijadabrobosanska.org/vijest3379.html",
+      "https://manastiri.rs/eparhije/mitropolija-dabrobosanska/manastir-dobrunska-rijeka/"
     ],
     "checked": "2026-12-16"
   },
@@ -18,6 +35,58 @@
       "https://www.mitropolijadabrobosanska.org/vijest3276.html",
       "https://www.mitropolijadabrobosanska.org/vijest3340.html",
       "https://www.zavidovici.ba/wp-content/uploads/2017/12/Slu%C5%BEbeni-glasnik-op%C4%87ine-Zavidovi%C4%87i-broj-8-2017.pdf#page=182"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-db-monastery-manastir-svetog-save-gornja-lijeska": {
+    "seat": "Gornja Lijeska, Višegrad",
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/manastiri.html",
+      "https://www.mitropolijadabrobosanska.org/vijest3265.html",
+      "https://www.mitropolijadabrobosanska.org/2022.html"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-db-monastery-manastir-uspenja-presvete-bogorodice-dobrun": {
+    "seat": "Dobrun, Višegrad",
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/manastiri.html",
+      "https://www.mitropolijadabrobosanska.org/vijest3381.html",
+      "https://www.companywall.ba/firma/srpski-pravoslavni-manastir-uspenja-presvete-bogorodice-u-dobrunu/MM3RjvwC"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 58 612 024"
+    ],
+    "contact_sources": [
+      "https://www.companywall.ba/firma/srpski-pravoslavni-manastir-uspenja-presvete-bogorodice-u-dobrunu/MM3RjvwC",
+      "https://visegradturizam.com/ci/javne-ustanove-za-kulturu-2/",
+      "https://manastiriusrbiji.com/manastir-dobrun/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-db-monastery-manastir-vaznesenja-gospodnjeg-vardiste": {
+    "seat": "Vardište, Višegrad",
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/manvardiste.html",
+      "https://www.mitropolijadabrobosanska.org/vijest3232.html",
+      "https://visegradturizam.com/ci/atrakcije/manastir-vaznesenja-gospodnjeg-u-vardistu-visegrad/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 58 610 017"
+    ],
+    "contact_sources": [
+      "https://visegradturizam.com/ci/atrakcije/manastir-vaznesenja-gospodnjeg-u-vardistu-visegrad/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-db-monastery-manastirski-skit-blagovijesti-presvete-bogorodice-vagan": {
+    "seat": "Vagan, Rudo",
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/manastiri.html",
+      "https://opstinarudo.com/religija/",
+      "https://www.glassrpske.com/cir/novosti/drustvo/crkva-brvnara-u-vaganu-pored-rudog-duhovna-oaza-iz-doba-nemanjica/234531"
     ],
     "checked": "2026-12-16"
   },
