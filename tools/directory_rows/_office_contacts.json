@@ -1066,13 +1066,23 @@
       "ob-eparchie-urad@seznam.cz"
     ],
     "phones": [
-      "585 224 883"
+      "+420 585 224 883",
+      "+420 725 425 722"
     ],
     "contact_sources": [
-      "https://www.ob-eparchie.cz/schematismus/",
-      "https://www.ob-eparchie.cz/wp-content/uploads/2024/11/Ver%CC%8Cejne%CC%81-prohla%CC%81s%CC%8Ceni%CC%81-k-Znojmu-1.11.2024.pdf#page=1"
+      "https://www.ob-eparchie.cz/schematismus/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Masarykova třída 17",
+      "779 00 Olomouc"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/",
+    "site": "https://www.ob-eparchie.cz/",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ]
   },
   "cs-prague": {
     "address": [

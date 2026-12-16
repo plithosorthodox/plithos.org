@@ -352,7 +352,7 @@ ROWS = {
 }
 
 EXPECTED = {
-    "cs-olomouc-brno": 50,
+    "cs-olomouc-brno": 55,
     "cs-prague": 62,
     "russia": 2,
     "ukraine-ocu": 1,
@@ -434,6 +434,94 @@ ROWS["cs-prague"].extend([
     },
 ])
 
+ROWS["cs-olomouc-brno"][0:0] = [
+    {
+        'id': 'cz-cs-ob-olomouc-deanery',
+        'parent': 'cs-olomouc-brno',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Olomouc Deanery',
+        'local': 'Olomoucký okružní protopresbyterát',
+        'country': 'CZ',
+        'seat': 'Olomouc',
+        'checked': '2026-12-16',
+        'sources': ['https://www.ob-eparchie.cz/schematismus/'],
+        'emails': ['libor.raclavsky@seznam.cz'],
+        'phones': ['+420 601 181 095'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.ob-eparchie.cz/schematismus/'],
+    },
+    {
+        'id': 'cz-cs-ob-brno-deanery',
+        'parent': 'cs-olomouc-brno',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Brno Deanery',
+        'local': 'Brněnský okružní protopresbyterát',
+        'country': 'CZ',
+        'seat': 'Brno',
+        'checked': '2026-12-16',
+        'sources': ['https://www.ob-eparchie.cz/schematismus/'],
+        'emails': ['dkbarborka@gmail.com'],
+        'phones': ['+420 733 722 506'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.ob-eparchie.cz/schematismus/'],
+    },
+    {
+        'id': 'cz-cs-ob-jihlava-deanery',
+        'parent': 'cs-olomouc-brno',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Jihlava Deanery',
+        'local': 'Jihlavský okružní protopresbyterát',
+        'country': 'CZ',
+        'seat': 'Jihlava',
+        'checked': '2026-12-16',
+        'sources': ['https://www.ob-eparchie.cz/schematismus/'],
+        'emails': ['jihlava4@pravoslavi.cz'],
+        'phones': ['+420 567 309 264'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.ob-eparchie.cz/schematismus/'],
+        'address': ['Masarykovo náměstí 4', '586 01 Jihlava'],
+    },
+    {
+        'id': 'cz-cs-ob-ostrava-deanery',
+        'parent': 'cs-olomouc-brno',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Ostrava Deanery',
+        'local': 'Ostravský okružní protopresbyterát',
+        'country': 'CZ',
+        'seat': 'Ostrava',
+        'checked': '2026-12-16',
+        'sources': ['https://www.ob-eparchie.cz/schematismus/'],
+        'emails': ['orosvasil12@seznam.cz'],
+        'phones': ['+420 608 873 359'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.ob-eparchie.cz/schematismus/'],
+    },
+]
+
+ROWS["cs-olomouc-brno"].extend([
+    {
+        'id': 'cz-cs-ob-rajhrad-saint-ludmila-parish',
+        'country': 'CZ',
+        'kind': 'parish',
+        'rank': 'Parish Community',
+        'parent': 'cz-cs-ob-brno-deanery',
+        'name': 'Orthodox Parish of Saint Ludmila in Rajhrad',
+        'local': 'Pravoslavná církevní obec při chrámu sv. Ludmily v Rajhradě',
+        'seat': 'Rajhrad',
+        'address': ['Benediktinský klášter, Klášter 1', 'Rajhrad'],
+        'checked': '2026-12-16',
+        'sources': ['https://www.ob-eparchie.cz/schematismus/',
+         'https://www.ob-eparchie.cz/category/zivot-eparchie/'],
+        'phones': ['+420 722 033 329', '+420 721 605 850'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.ob-eparchie.cz/schematismus/'],
+    },
+])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_czechia_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -486,7 +574,7 @@ def build():
                 raise ValueError("%s has wrong parent" % row_id)
             if item.get("country") != "CZ":
                 raise ValueError("%s is outside Czechia" % row_id)
-            if item.get("kind") not in {"parish", "monastery"}:
+            if item.get("kind") not in {"diocese", "parish", "monastery"}:
                 raise ValueError("%s has unsupported kind" % row_id)
             if not item.get("name") or not item.get("local"):
                 raise ValueError("%s lacks a name" % row_id)

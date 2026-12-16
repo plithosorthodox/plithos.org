@@ -4160,3 +4160,52 @@ SEATS.update({place: place for place in (
     "Polžice",
     "Praha",
 )})
+
+# Verified Polish locality spellings.
+SEATS.update({place: place for place in (
+    "Andryjanki",
+    "Augustowo",
+    "Bielsk Podlaski",
+    "Brańsk",
+    "Chraboły",
+    "Dubno",
+    "Gredele",
+    "Hryniewicze Duże",
+    "Kaniuki",
+    "Knorozy",
+    "Knorydy",
+    "Krasna Wieś",
+    "Malinniki",
+    "Orla",
+    "Parcewo",
+    "Pasynki",
+    "Pawły",
+    "Ploski",
+    "Płock",
+    "Rajsk",
+    "Ryboły",
+    "Sobiatyno",
+    "Stryki",
+    "Szastały",
+    "Szeszyły",
+    "Warszawa",
+    "Wojszki",
+)})
+
+# Verified Czech locality spellings.
+SEATS.update({place: place for place in (
+    "Brno",
+    "Františkovy Lázně",
+    "Jihlava",
+    "Lesná",
+    "Mariánské Lázně",
+    "Milíře",
+    "Ostrava",
+    "Plzeň",
+    "Rajhrad",
+    "Rokycany",
+    "Sokolov",
+    "Tachov",
+)})
+
+SEATS.setdefault("Pully", "Pully")

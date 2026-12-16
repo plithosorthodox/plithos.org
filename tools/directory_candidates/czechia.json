@@ -286,6 +286,239 @@
           ]
         }
       ]
+    },
+    "cz-moravia-roster": {
+      "checked": "2026-12-16",
+      "source": "https://www.ob-eparchie.cz/schematismus/",
+      "source_date": "2026-12-10",
+      "scope": "Current official role contacts, confirmed own sites, exact worship addresses and current regional oversight. Clergy residence addresses printed with the contacts are not used as visitor destinations.",
+      "existing_ids": [
+        "cz-cs-ob-olomouc-gorazd-cathedral",
+        "cz-cs-ob-olomouc-city-gorazd",
+        "cz-cs-ob-prerov-cyril-methodius",
+        "cz-cs-ob-prostejov",
+        "cz-cs-ob-libina-james",
+        "cz-cs-ob-unicov-resurrection",
+        "cz-cs-ob-rimice-ludmila",
+        "cz-cs-ob-svitavy-george",
+        "cz-cs-ob-sumperk-holy-spirit",
+        "cz-cs-ob-brno-wenceslas-cathedral",
+        "cz-cs-ob-brno-turany-protection",
+        "cz-cs-ob-brno-north-wenceslas",
+        "cz-cs-ob-brno-south-vladimir",
+        "cz-cs-ob-dolni-kounice-barbara",
+        "cz-cs-ob-mikulov-nicholas",
+        "cz-cs-ob-hodonin-methodius",
+        "cz-cs-ob-hruba-vrbka",
+        "cz-cs-ob-kromeriz-cyril-methodius",
+        "cz-cs-ob-zlin-ivan",
+        "cz-cs-ob-uhersky-brod-george",
+        "cz-cs-ob-jihlava-wenceslas-ludmila-house",
+        "cz-cs-ob-jihlava-holy-spirit-john",
+        "cz-cs-ob-trebic-wenceslas-ludmila",
+        "cz-cs-ob-znojmo-rastislav",
+        "cz-cs-ob-olbramovice-cyril-methodius",
+        "cz-cs-ob-zdar",
+        "cz-cs-ob-milotice-annunciation",
+        "cz-cs-ob-bruntal-consoler",
+        "cz-cs-ob-opava-peter-paul",
+        "cz-cs-ob-osoblaha-nicholas",
+        "cz-cs-ob-ostrava-michalkovice-nativity",
+        "cz-cs-ob-ostrava-pustkovec-angels",
+        "cz-cs-ob-frydek-mistek",
+        "cz-cs-ob-ostrava-poruba-george",
+        "cz-cs-ob-jesenik-dormition",
+        "cz-cs-ob-vilemov-dormition-monastery",
+        "cz-cs-ob-hruba-vrbka-gorazd-monastery",
+        "cz-cs-ob-brno-ludmila-monastery",
+        "cz-cs-ob-hruba-vrbka-gorazd-memorial",
+        "cz-cs-ob-olomouc-protection-chapel",
+        "cz-cs-ob-olomouc-gorazd-ii-chapel",
+        "cz-cs-ob-celechovice-trinity",
+        "cz-cs-ob-stepanov-procopius",
+        "cz-cs-ob-chudobin-cyril-methodius",
+        "cz-cs-ob-chudobin-nicholas-chapel",
+        "cz-cs-ob-stremenicko-wenceslas",
+        "cz-cs-ob-opatov-joachim-anna",
+        "cz-cs-ob-brtnice-rastislav",
+        "cz-cs-ob-sudice-wenceslas",
+        "cs-olomouc-brno"
+      ],
+      "new_ids": [
+        "cz-cs-ob-olomouc-deanery",
+        "cz-cs-ob-brno-deanery",
+        "cz-cs-ob-jihlava-deanery",
+        "cz-cs-ob-ostrava-deanery",
+        "cz-cs-ob-rajhrad-saint-ludmila-parish"
+      ],
+      "notes": {
+        "Olomouc and Brno": "Eparchial cathedral and separately listed local parish community may serve in the same cathedral (the local clergy are separately identified). The cathedral chapel entries retain the physical cathedral address but no duplicate role contacts.",
+        "Hrubá Vrbka": "The monastery and parish are listed separately at the same site in the schematism. The monastery website presented a certificate mismatch and is held.",
+        "Mohelnice": "Existing filial row does not appear in this edition. Kept for further reconciliation.",
+        "Lausanne": "The Czech eparchy lists a Swiss extraterritorial parish, for reconciliation in the Switzerland directory.",
+        "Missing addresses": "Prostějov and Frýdek-Místek show public serving clergy, with no visitor worship address in the schematism."
+      },
+      "own_site_checks": [
+        [
+          4,
+          "http://www.pravoslavi-prerov.hys.cz/",
+          "Úvod - Oficiální stránky pravoslavné církevní obce v Přerově"
+        ],
+        [
+          6,
+          "https://libina.pravoslavi.cz/",
+          "Pravoslavná církevní obec v Libině | Vítejte na oficiálních stránkách Pravoslavné církevní obce v Libině."
+        ],
+        [
+          7,
+          "https://unicov.pravoslavi.cz/",
+          "Pravoslavná církevní obec v Uničově | Vítejte na oficiálních stránkách Pravoslavné církevní obce v Uničově"
+        ],
+        [
+          12,
+          "https://www.pravoslavbrno.cz/",
+          "Pravoslavná církevní obec v Brně – Vítejte na oficiálních stránkách PCO v Brně"
+        ],
+        [
+          17,
+          "https://www.barbora-kounice.cz/",
+          "Pravoslavná církevní obec v Dolních Kounicích — Chrám svaté velkomučednice Barbory | Barborka"
+        ],
+        [
+          18,
+          "https://pravoslavmikulov.wz.cz/",
+          "Chrám Sv. Mikuláše"
+        ],
+        [
+          20,
+          "https://www.monastyrsvgorazda.cz/",
+          "ERROR: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.monastyrsvgorazda.cz'. (_ssl.c:1032)>"
+        ],
+        [
+          21,
+          "http://www.pravoslavi-kromeriz.cz/",
+          "ERROR: HTTP Error 466: "
+        ],
+        [
+          25,
+          "https://pravoslavi.cz/jihlava/",
+          "Jihlavsk� pravoslavn� c�rkevn� obec"
+        ],
+        [
+          26,
+          "https://pravoslavi.cz/jihlava/",
+          "Jihlavsk� pravoslavn� c�rkevn� obec"
+        ],
+        [
+          27,
+          "https://pravoslavi.cz/trebic/",
+          "T�eb�� - pravoslavn� c�rkev"
+        ],
+        [
+          28,
+          "https://www.pravoslavi.cz/znojmo/",
+          "Znojmo - pravoslavn� c�rkev"
+        ],
+        [
+          29,
+          "https://pravoslaviolbramovice.estranky.cz/",
+          "Pravoslavná církevní obec v Olbramovicích"
+        ],
+        [
+          30,
+          "https://www.pravoslavi.cz/zdar/",
+          "���r nad S�zavou - pravoslavn� c�rkev"
+        ],
+        [
+          34,
+          "https://pravoslavi.eu/",
+          "Храм Петра и Павла в Опаве (Чешская республика) — Православная церковь в Опаве"
+        ],
+        [
+          37,
+          "https://www.pravoslavni-ostrava.cz/",
+          "Pravoslavná církevní obec v Ostravě-Pustkovci"
+        ],
+        [
+          43,
+          "https://www.monastyrsvgorazda.cz/",
+          "ERROR: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.monastyrsvgorazda.cz'. (_ssl.c:1032)>"
+        ],
+        [
+          100,
+          "https://stepanov.pravoslavi.cz/",
+          "Štěpánov OBE | Pravoslavná církevní obec ve Štěpánově"
+        ],
+        [
+          101,
+          "https://pravoslavi.cz/opatov/",
+          "Pravoslavn� c�rkevn� obec v Opatov�"
+        ],
+        [
+          102,
+          "https://www.pravoslavi.cz/brtnice/",
+          "Brtnice, kaple sv. Rostislava"
+        ]
+      ]
+    },
+    "cz-west-bohemia": {
+      "v": 1,
+      "country": "CZ",
+      "checked": "2026-12-16",
+      "scope": "Western Bohemia public parish worship and contacts",
+      "verified": {
+        "frantiskovy_lazne": "The parish actively posts November and December 2026 liturgy schedules and explicitly labels Kollárova 8 as the Saint Olga church, distinct from the Zahradní parish office. The old .cz site refers visitors to the current .com site, which publishes the parish clergy number and institutional email. Its chaplaincy page is descriptive and does not name any distinct recurring Orthodox worship location.",
+        "sokolov": "Use the number in the body of the Czech contact page, whose priest agrees with the 2026 Ministry of Culture registry. The Russian contact page and site-wide footer list the priest who served through 2024 and now has a first-party appointment at Hostín. They are stale and are not sources for Sokolov's contact.",
+        "marianske_lazne": "Official city and publicly operated visitor centre corroborate the Saint Vladimir church street address and phone. The official information centre lists the email for Orthodox service inquiries and the current Church representative named by the registry matches that role mailbox. No distinct parish website was verified.",
+        "plzen": "Roman Catholic Plzeň-Bory parish publishes the Orthodox Saint Anne worship venue and public mobile/email of the current parish administrator, corroborated by Ministry of Culture identity. The published landline numbers differ across sources, so choose the shared mobile only. The Orthodox community Facebook link appears in third-party archives as a malformed URL and direct guessed handle is locked, so no site there. The worship venue is on Bezručova, distinct from legal address Bezručova 155/11 and third-party Koterovská office.",
+        "rokycany": "Municipal visitor and heritage sources distinguish active Holy Trinity Orthodox church on Plzeňská from the registered parish address in Borek that coincides with a residential premise. No safe direct public contact or parish site verified.",
+        "tachov": "Current hosting Roman Catholic parish identifies the loan of Saint Mary Magdalene church to Orthodox worship. Recent municipality heritage inventory provides třída Míru exact street. City directory names former clergy contact numbers, one now serving Saint Catherine parish in Prague. Do not use them as current Tachov contacts. Official registry names same representative as Lesná but no equally current parish contact list verified.",
+        "lesna": "The area visitor authority confirms Orthodox services at Saint Nicholas church and the former Roman Catholic owner confirms transfer to local Orthodox community. Do not publish Lesná 58 which is a registry or historic clergy address, not established as the church. Parish's old linked regional domain is unavailable.",
+        "milire": "Church of Saints Peter and Paul corresponds to the parish per Catholic former owner, municipality and current culture venue review. Municipal 2026 event listing resolves location, but it is a local cultural festival and should not be stated as the divine service schedule. The address Bělojarská 1465 is a different city legal address and not the venue.",
+        "karlovy_vary_metochion": "First-party metochion site offers its own address, public phone and institutional email. It continues to name the Russian patriarchal metochion in its own first-party copy. No current first-party evidence to change canonical parent. Correct worship address to the number in the church's visitor information, not 1040/26 from another source."
+      },
+      "held": [
+        {
+          "candidate": "Saint Nicholas Monastery on Doubská Hill, Karlovy Vary",
+          "reason": "Exact active civil Church registry identifies named monastery and canonical parent under Czech Church, but contemporary ecclesiastical public access/contact and regular services have not been confirmed. Do not publish commercial contact.",
+          "sources": [
+            "https://www-cns.mkcr.cz/cns_internet/CNS/Tisk_detail.aspx?id_subj=9040&procedura=sp_vypis_uplny_cpo",
+            "https://www.info-vary.cz/pravoslavny-monastyr-sv-mikul/index.html"
+          ]
+        },
+        {
+          "candidate": "Saints Wenceslas and Ludmila Monastery, Loučky and Loděnice",
+          "reason": "Loučky is a former 2008 to 2013 registration address of the same monastery now civilly registered at Loděnice, not a separate monastery. Old institutional site serves domain parking on live root and public jurisdiction premises are disputed. No current operative worship confirmation.",
+          "sources": [
+            "https://www-cns.mkcr.cz/cns_internet/CNS/Vypis_uplny_cpo.aspx?id_subj=9042&str_zpet=Detail_cpo.aspx",
+            "https://pravoslavnymonastyr.cz/",
+            "https://infocentrumberoun.cz/pro-turisty/turisticke-zajimavosti?category=15&perpage=5&place=18"
+          ]
+        },
+        {
+          "candidate": "Second Orthodox parish of Aš, Mokřiny",
+          "reason": "Current registry confirms church body at Mokřiny 18, but shows also a same-name registered business at that house and historical chapel location separate. No directly verified visitor site or public clergy contact.",
+          "sources": [
+            "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=13428&str_zpet=Seznam_CPO.aspx",
+            "https://orthodoxia.cz/schemat.htm"
+          ]
+        },
+        {
+          "candidate": "Orthodox cemetery, Stará Role, Karlovy Vary",
+          "reason": "The metochion explicitly lists its cemetery and address, but no named church or recurring worship documented there.",
+          "sources": [
+            "https://podvorie.cz/kontakty/"
+          ]
+        },
+        {
+          "candidate": "Halže, Ctiboř, Horní Výšina, Obora and Branka",
+          "reason": "Halže civil body exists. Saints John and Paul Church ownership and current August 2026 repairs are municipal, and old Orthodox sources describe branches. Their current Orthodox use and secure public access were not confirmed.",
+          "sources": [
+            "https://qcm.ezak.cz/contract_display_3023.html",
+            "https://dspace.cuni.cz/bitstream/handle/20.500.11956/60195/BPTX_2012_1_11280_0_332065_0_128915.pdf#page=18"
+          ]
+        }
+      ]
     }
   }
 }

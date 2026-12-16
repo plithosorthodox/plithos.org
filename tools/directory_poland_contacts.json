@@ -938,31 +938,57 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-warsaw-deanery",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-warszawsko-bielska/dekanat-warszawski/",
+        "https://katedra.org.pl/"
+      ],
+      "site": "https://katedra.org.pl/"
     },
     "pl-pol-warszawa-wola-sw-jana-klimaka": {
       "phones": [
-        "+48 22 836-68-16"
+        "+48 22 836-68-16",
+        "+48 536 423 612"
       ],
       "emails": [
         "prawoslawie@prawoslawie.pl"
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
-        "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+        "https://prawoslawie.pl/kontakt/"
+      ],
+      "parent": "pl-warsaw-deanery",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-warszawsko-bielska/dekanat-warszawski/",
+        "https://prawoslawie.pl/kontakt/"
+      ],
+      "site": "https://prawoslawie.pl/"
     },
     "pl-pol-warszawa-ursynow-sw-sofii-madrosci-bozej": {
       "phones": [
-        "+48 575 501 800"
+        "+48 575 501 800",
+        "+48 534 107 280"
       ],
       "emails": [
         "kancelaria.hagiasophia@gmail.com"
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
-        "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+        "https://hagiasophia.waw.pl/kontakt/"
+      ],
+      "parent": "pl-warsaw-deanery",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-warszawsko-bielska/dekanat-warszawski/",
+        "https://hagiasophia.waw.pl/kontakt/"
+      ],
+      "site": "https://hagiasophia.waw.pl/"
     },
     "pl-pol-warszawa-kaplica-sw-sw-cyryla-i-metodego": {
       "phones": [
@@ -974,6 +1000,13 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-warsaw-deanery",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-warszawsko-bielska/dekanat-warszawski/",
+        "https://www.ckp.warszawa.pl/kaplica/"
       ]
     },
     "pl-pol-warszawa-podwale-kaplica-swietej-trojcy": {
@@ -986,6 +1019,12 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-warsaw-deanery",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-warszawsko-bielska/dekanat-warszawski/"
       ]
     },
     "pl-pol-warszawa-saska-kepa-kaplica-seminarium": {
@@ -998,7 +1037,18 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-warsaw-deanery",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://psd.edu.pl/20251205-swieto-wprowadzenia-najswietszej-bogurodzicy-do-swiatyni-w-psd-2025",
+        "https://psd.edu.pl/kaplica/porzadek-nabozenstw"
+      ],
+      "name": "Seminary Chapel of the Entrance of the Mother of God into the Temple in Warsaw",
+      "local": "Kaplica Wprowadzenia do świątyni Najświętszej Bogurodzicy",
+      "dedication": "Wprowadzenie do świątyni Najświętszej Bogurodzicy",
+      "seat": "Warszawa"
     },
     "pl-pol-warszawa-kaplica-sw-mecz-archim-grzegorza": {
       "phones": [
@@ -1010,7 +1060,15 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-pol-warszawa-praga-katedra-sw-marii-magdaleny",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-warszawsko-bielska/dekanat-warszawski/",
+        "https://liturgia.cerkiew.pl/page.php?id=2"
+      ],
+      "site": "https://liturgia.cerkiew.pl/"
     },
     "pl-pol-plock-przemienienia-panskiego": {
       "phones": [
@@ -1022,30 +1080,57 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-warsaw-deanery",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-warszawsko-bielska/dekanat-warszawski/",
+        "https://cerkiew.com.pl/index.php?Itemid=129&id=5&lang=pl&option=com_content&view=article"
+      ],
+      "site": "https://cerkiew.com.pl/index.php?lang=pl"
     },
     "pl-pol-stanislawowo-sw-aleksandry": {
       "phones": [
-        "+48 22 785-59-50"
+        "+48 22 785-59-50",
+        "+48 605 696 770"
       ],
       "emails": [
         "kancelariaorthodox@interia.pl"
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
-        "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+        "https://orthodox.org.pl/kontakt/"
+      ],
+      "parent": "pl-warsaw-deanery",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-warszawsko-bielska/dekanat-warszawski/",
+        "https://orthodox.org.pl/kontakt/"
+      ],
+      "site": "https://orthodox.org.pl/"
     },
     "pl-pol-wolomin-sw-sw-apostolow-piotra-i-pawla": {
       "phones": [
-        "+48 22 787-53-51"
+        "+48 668 096 063",
+        "+48 22 787 53 51"
       ],
       "emails": [
         "parafiawolomin@gmail.com"
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-warszawsko-bielska/dekanat-warszawski/",
+        "https://wolomin.org/parafie/",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-warsaw-deanery",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-warszawsko-bielska/dekanat-warszawski/",
+        "https://wolomin.org/parafie/"
       ]
     },
     "pl-pol-augustowo-sw-ap-i-ewangelisty-jana-teologa": {
@@ -1055,7 +1140,13 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.pl/parafie/diecezja-warszawsko-bielska"
+      ],
+      "parent": "pl-bielsk-podlaski-deanery",
+      "checked": "2026-12-16"
     },
     "pl-pol-bielsk-podlaski-sw-archaniola-michala": {
       "phones": [
@@ -1064,31 +1155,55 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.pl/parafie/diecezja-warszawsko-bielska"
+      ],
+      "parent": "pl-bielsk-podlaski-deanery",
+      "checked": "2026-12-16"
     },
     "pl-pol-bielsk-podlaski-narodzenia-nmp": {
       "phones": [
-        "+48 85 730-21-86"
+        "+48 85 730 21 86",
+        "+48 504 253 988"
       ],
       "emails": [
         "jerzybogacewicz@op.pl"
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
-        "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://umbielskpodlaski.pl/dla-turysty/warto-zobaczyc/"
+      ],
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.pl/parafie/diecezja-warszawsko-bielska"
+      ],
+      "parent": "pl-bielsk-podlaski-deanery",
+      "checked": "2026-12-16"
     },
     "pl-pol-bielsk-podlaski-zmartwychwstania-panskiego": {
       "phones": [
-        "+48 85 730-84-97"
+        "+48 85 730 84 97",
+        "+48 503 847 786"
       ],
       "emails": [
         "woskresienska.bielskpodlaski@gmail.com"
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
-        "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://zmartwychwstania.cerkiew.pl/"
+      ],
+      "site": "https://zmartwychwstania.cerkiew.pl/",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.pl/parafie/parafia-zmartwychwstania-panskiego-w-bielsku-podlaskim",
+        "https://cerkiew.pl/parafie/diecezja-warszawsko-bielska"
+      ],
+      "checked": "2026-12-16",
+      "parent": "pl-bielsk-podlaski-deanery"
     },
     "pl-pol-bielsk-podlaski-zasniecia-nmp": {
       "phones": [
@@ -1100,7 +1215,15 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://uspienskaja.pl/",
+        "https://kreatywnybielsk.pl/przewodnik/parafia-zasniecia-najswietszej-maryi-panny-w-bielsku-podlaskim"
+      ],
+      "parent": "pl-bielsk-podlaski-deanery",
+      "checked": "2026-12-16",
+      "site": "https://uspienskaja.pl/"
     },
     "pl-pol-bielsk-podlaski-opieki-matki-bozej": {
       "phones": [
@@ -1109,19 +1232,34 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.pl/parafie/diecezja-warszawsko-bielska"
+      ],
+      "parent": "pl-bielsk-podlaski-deanery",
+      "checked": "2026-12-16"
     },
     "pl-pol-bocki-zasniecia-nmp": {
       "phones": [
-        "+48 502 086 137"
+        "+48 502 086 137",
+        "+48 85 731 31 48"
       ],
       "emails": [
         "ksmiroslaw@op.pl"
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
-        "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.pl/parafie/parafia-zasniecia-matki-bozej-w-bockach",
+        "https://cerkiew.com.pl/index.php?Itemid=217&catid=24&id=66&lang=pl&option=com_content&view=article"
+      ],
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.pl/parafie/diecezja-warszawsko-bielska"
+      ],
+      "parent": "pl-bielsk-podlaski-deanery",
+      "checked": "2026-12-16"
     },
     "pl-pol-malesze-i-bransk-sw-sw-apostolow-piotra-i-pawla": {
       "phones": [
@@ -1133,19 +1271,33 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.pl/parafie/diecezja-warszawsko-bielska"
+      ],
+      "parent": "pl-bielsk-podlaski-deanery",
+      "checked": "2026-12-16"
     },
     "pl-pol-orla-sw-archaniola-michala": {
       "phones": [
-        "+48 502 024 850"
+        "+48 502 024 850",
+        "+48 85 739 25 16"
       ],
       "emails": [
         "ks_chwojko@wp.pl"
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
-        "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.pl/parafie/parafia-sw-michala-archaniola-w-orli"
+      ],
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.pl/parafie/diecezja-warszawsko-bielska"
+      ],
+      "parent": "pl-bielsk-podlaski-deanery",
+      "checked": "2026-12-16"
     },
     "pl-pol-pasynki-narodzenia-sw-jana-chrzciciela": {
       "phones": [
@@ -1154,7 +1306,13 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.pl/parafie/diecezja-warszawsko-bielska"
+      ],
+      "parent": "pl-bielsk-podlaski-deanery",
+      "checked": "2026-12-16"
     },
     "pl-pol-ploski-przemienienia-panskiego": {
       "phones": [
@@ -1163,7 +1321,13 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.pl/parafie/diecezja-warszawsko-bielska"
+      ],
+      "parent": "pl-bielsk-podlaski-deanery",
+      "checked": "2026-12-16"
     },
     "pl-pol-podbiele-sw-proroka-eliasza": {
       "phones": [
@@ -1172,7 +1336,13 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.pl/parafie/diecezja-warszawsko-bielska"
+      ],
+      "parent": "pl-bielsk-podlaski-deanery",
+      "checked": "2026-12-16"
     },
     "pl-pol-rajsk-sw-sw-apostolow-piotra-i-pawla": {
       "phones": [
@@ -1181,7 +1351,13 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.pl/parafie/diecezja-warszawsko-bielska"
+      ],
+      "parent": "pl-bielsk-podlaski-deanery",
+      "checked": "2026-12-16"
     },
     "pl-pol-ryboly-sw-sw-kosmy-i-damiana": {
       "phones": [
@@ -1190,7 +1366,13 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.pl/parafie/diecezja-warszawsko-bielska"
+      ],
+      "parent": "pl-bielsk-podlaski-deanery",
+      "checked": "2026-12-16"
     },
     "pl-pol-sasiny-przemienienia-panskiego": {
       "phones": [
@@ -1199,7 +1381,13 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.pl/parafie/diecezja-warszawsko-bielska"
+      ],
+      "parent": "pl-bielsk-podlaski-deanery",
+      "checked": "2026-12-16"
     },
     "pl-pol-szczyty-sciecia-glowy-sw-jana-chrzciciela": {
       "phones": [
@@ -1208,7 +1396,13 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.pl/parafie/diecezja-warszawsko-bielska"
+      ],
+      "parent": "pl-bielsk-podlaski-deanery",
+      "checked": "2026-12-16"
     },
     "pl-pol-widowo-kaspierowskiej-ikony-matki-bozej": {
       "phones": [
@@ -1217,7 +1411,13 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.pl/parafie/diecezja-warszawsko-bielska"
+      ],
+      "parent": "pl-bielsk-podlaski-deanery",
+      "checked": "2026-12-16"
     },
     "pl-pol-bialowieza-sw-mikolaja": {
       "phones": [
@@ -5680,6 +5880,674 @@
           "https://bbc.mbp.org.pl/Content/17602/nbin_2021_3_internet.pdf#page=44"
         ],
         "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-bielsk-podlaski-deanery",
+        "parent": "pl-warsaw-bielsk",
+        "kind": "diocese",
+        "rank": "Deanery",
+        "name": "Bielsk Podlaski Deanery",
+        "local": "Dekanat bielski",
+        "country": "PL",
+        "seat": "Bielsk Podlaski",
+        "checked": "2026-12-16",
+        "sources": [
+          "https://ukraina.cerkiew.pl/pl/parafie-2/",
+          "https://cerkiew.pl/parafie/diecezja-warszawsko-bielska"
+        ]
+      },
+      {
+        "id": "pl-pol-orla-saint-symeon-the-stylite-chapel",
+        "name": "Chapel of Saint Symeon the Stylite in Orla",
+        "local": "Kaplica Świętego Symeona Słupnika w Orli",
+        "parent": "pl-pol-orla-sw-archaniola-michala",
+        "seat": "Orla",
+        "rank": "Chapel",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "ul. Bielska 15A",
+          "17-106 Orla"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-sw-michala-archaniola-w-orli",
+          "https://www.cerkiew.com.pl/index.php?Itemid=133&id=39&lang=pl&limitstart=15&option=com_content&view=category",
+          "https://cityon.pl/orla/cerkwie"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-orla-saints-cyril-and-methodius-cemetery-church",
+        "name": "Cemetery Church of Saints Cyril and Methodius in Orla",
+        "local": "Cerkiew cmentarna Świętych Cyryla i Metodego w Orli",
+        "parent": "pl-pol-orla-sw-archaniola-michala",
+        "seat": "Orla",
+        "rank": "Worship Site",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny, ul. Adama Mickiewicza",
+          "17-106 Orla"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-sw-michala-archaniola-w-orli",
+          "https://studiaelblaskie.pl/en/assets/Artykuly/21-Piechocka.pdf#page=9",
+          "https://cityon.pl/orla/cerkwie"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-bielsk-podlaski-holy-trinity-cemetery-church",
+        "name": "Holy Trinity Cemetery Church in Bielsk Podlaski",
+        "local": "Cerkiew cmentarna Świętej Trójcy w Bielsku Podlaskim",
+        "parent": "pl-pol-bielsk-podlaski-opieki-matki-bozej",
+        "seat": "Bielsk Podlaski",
+        "rank": "Worship Site",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny, ul. Wojska Polskiego",
+          "17-100 Bielsk Podlaski"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-opieki-matki-bozej-w-bielsku-podlaskim",
+          "https://www.gov.pl/attachment/e8f56730-0a58-4101-a20a-e051a3118643#page=115",
+          "https://umbielskpodlaski.pl/dla-turysty/warto-zobaczyc/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-hryniewicze-duze-prophet-elijah-cemetery-church",
+        "name": "Cemetery Church of the Prophet Elijah in Hryniewicze Duże",
+        "local": "Cerkiew cmentarna Świętego Proroka Eliasza w Hryniewiczach Dużych",
+        "parent": "pl-pol-bielsk-podlaski-zasniecia-nmp",
+        "seat": "Hryniewicze Duże",
+        "rank": "Worship Site",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny na południowym skraju wsi",
+          "Hryniewicze Duże, gmina Bielsk Podlaski"
+        ],
+        "sources": [
+          "https://uspienskaja.pl/",
+          "https://repozytorium.ispan.pl/Content/53346/kzn-t12-z04.pdf#page=279",
+          "https://bielskpodlaski.pl/asp/hryniewicze-duze%2C66%2Cartykul%2C1%2C491"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-parcewo-saint-demetrius-cemetery-church",
+        "name": "Cemetery Church of Saint Demetrius of Thessalonica in Parcewo",
+        "local": "Cerkiew cmentarna Świętego Dymitra Sołuńskiego w Parcewie",
+        "parent": "pl-pol-bielsk-podlaski-zmartwychwstania-panskiego",
+        "seat": "Parcewo",
+        "rank": "Worship Site",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny",
+          "Parcewo, gmina Bielsk Podlaski"
+        ],
+        "sources": [
+          "https://zmartwychwstania.cerkiew.pl/parcewo/",
+          "https://zmartwychwstania.cerkiew.pl/nabozenstwa/",
+          "https://bielsk.eu/orla/60569-mieszkancy-odwiedzaja-groby-rowniez-na-prawoslawnych-cmentarzach-m-in-w-bielsku-i-orli"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-krasna-wies-saint-seraphim-chapel",
+        "name": "Chapel of Saint Seraphim of Sarov in Krasna Wieś",
+        "local": "Kaplica Świętego Serafina z Sarowa w Krasnej Wsi",
+        "parent": "pl-pol-wolka-wygonowska-sw-michala-archaniola",
+        "seat": "Krasna Wieś",
+        "rank": "Chapel",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "Krasna Wieś, gmina Boćki",
+          "województwo podlaskie"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-sw-michala-archaniola-w-wolce-wygonowskiej",
+          "https://commons.wikimedia.org/wiki/Category%3AOrthodox_chapel_in_Krasna_Wie%C5%9B",
+          "https://ostojawkrasnejwsi.com/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-sobiatyno-saints-peter-and-paul-cemetery-church",
+        "name": "Cemetery Church of Saints Peter and Paul in Sobiatyno",
+        "local": "Cerkiew cmentarna Świętych Apostołów Piotra i Pawła w Sobiatynie",
+        "parent": "pl-pol-sasiny-przemienienia-panskiego",
+        "seat": "Sobiatyno",
+        "rank": "Worship Site",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny",
+          "Sobiatyno, gmina Milejczyce"
+        ],
+        "sources": [
+          "https://orthodoxia.pl/author/mateusz_kiczko/page/39/",
+          "https://nid.pl/wp-content/uploads/2025/10/PDL-rej_22.10.2025.pdf#page=65",
+          "https://bazhum.muzhp.pl/media/texts/elpis/2000-tom-2-numer-3/elpis-r2000-t2-n3-s7-431.pdf#page=159"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-andryjanki-exaltation-of-the-holy-cross-church",
+        "name": "Church of the Exaltation of the Holy Cross in Andryjanki",
+        "local": "Cerkiew Podwyższenia Krzyża Świętego w Andryjankach",
+        "parent": "pl-pol-bocki-zasniecia-nmp",
+        "seat": "Andryjanki",
+        "rank": "Worship Site",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "Andryjanki, gmina Boćki",
+          "województwo podlaskie"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-zasniecia-matki-bozej-w-bockach",
+          "https://www.archidiecezja.lodz.pl/aktualnosci/2026/04/ekumeniczna-pielgrzymka-na-prawoslawne-podlasie-3",
+          "https://w.gminabocki.pl/a%2C5%2Cposwiecenie-cerkwi-w-andryjankach"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-dubno-holy-myrrhbearers-cemetery-chapel",
+        "name": "Cemetery Chapel of the Holy Myrrhbearers in Dubno",
+        "local": "Kaplica cmentarna Świętych Niewiast Niosących Wonności w Dubnie",
+        "parent": "pl-pol-bocki-zasniecia-nmp",
+        "seat": "Dubno",
+        "rank": "Chapel",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny",
+          "Dubno, gmina Boćki"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-zasniecia-matki-bozej-w-bockach",
+          "https://www.archidiecezja.lodz.pl/aktualnosci/2026/04/ekumeniczna-pielgrzymka-na-prawoslawne-podlasie-3",
+          "https://sklep.cerkiew.pl/produkt/perly-doliny-nurca/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-knorydy-joy-of-all-who-sorrow-shrine",
+        "name": "Shrine of the Icon of the Mother of God Joy of All Who Sorrow in Knorydy",
+        "local": "Kaplica Ikony Matki Bożej Wszystkich Strapionych Radość w Knorydach",
+        "parent": "pl-pol-bocki-zasniecia-nmp",
+        "seat": "Knorydy",
+        "rank": "Chapel",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "Przy źródełku koło wsi Knorydy",
+          "gmina Bielsk Podlaski"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-zasniecia-matki-bozej-w-bockach",
+          "https://www.archidiecezja.lodz.pl/aktualnosci/2026/04/ekumeniczna-pielgrzymka-na-prawoslawne-podlasie-3",
+          "https://bbc.mbp.org.pl/Content/13923/NBiN-5-2017.pdf#page=5"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-knorydy-saint-george-cemetery-chapel",
+        "name": "Cemetery Chapel of Saint George in Knorydy",
+        "local": "Kaplica cmentarna Świętego Jerzego w Knorydach",
+        "parent": "pl-pol-bocki-zasniecia-nmp",
+        "seat": "Knorydy",
+        "rank": "Chapel",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny",
+          "Knorydy, gmina Bielsk Podlaski"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-zasniecia-matki-bozej-w-bockach",
+          "https://www.archidiecezja.lodz.pl/aktualnosci/2026/04/ekumeniczna-pielgrzymka-na-prawoslawne-podlasie-3",
+          "https://xn--meb.pisz.pl/Kaplica_%C5%9Bw._Jerzego_w_Knorydach"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-szeszyly-saint-panteleimon-cemetery-chapel",
+        "name": "Cemetery Chapel of Saint Panteleimon in Szeszyły",
+        "local": "Kaplica cmentarna Świętego Męczennika Pantelejmona w Szeszyłach",
+        "parent": "pl-pol-bocki-zasniecia-nmp",
+        "seat": "Szeszyły",
+        "rank": "Chapel",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny",
+          "Szeszyły, gmina Boćki"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-zasniecia-matki-bozej-w-bockach",
+          "https://www.archidiecezja.lodz.pl/aktualnosci/2026/04/ekumeniczna-pielgrzymka-na-prawoslawne-podlasie-3",
+          "https://cerkiew.pl/polska/wspomnienie-sw-sylwana-z-atosu-w-kaplicy-cmentarnej-pw-sw-pantelejmona-w-szeszylach"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-ryboly-saint-george-cemetery-church",
+        "name": "Cemetery Church of Saint George in Ryboły",
+        "local": "Cerkiew cmentarna Świętego Jerzego w Rybołach",
+        "parent": "pl-pol-ryboly-sw-sw-kosmy-i-damiana",
+        "seat": "Ryboły",
+        "rank": "Worship Site",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny",
+          "Ryboły, gmina Zabłudów"
+        ],
+        "sources": [
+          "https://cerkiew.com.pl/index.php?Itemid=217&catid=24&id=66&lang=pl&option=com_content&view=article",
+          "https://www.cerkiew.com.pl/index.php?Itemid=133&catid=39&id=176%3Aryboly-sww-kosmy-i-damiana&lang=pl&option=com_content&view=article",
+          "https://zabytek.pl/pl/obiekty/ryboly-prawoslawna-cerkiew-cmentarna-pw-sw-jerzego"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-pawly-saint-john-the-theologian-cemetery-church",
+        "name": "Cemetery Church of Saint John the Theologian in Pawły",
+        "local": "Cerkiew cmentarna Świętego Apostoła Jana Teologa w Pawłach",
+        "parent": "pl-pol-ryboly-sw-sw-kosmy-i-damiana",
+        "seat": "Pawły",
+        "rank": "Worship Site",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny",
+          "Pawły, gmina Zabłudów"
+        ],
+        "sources": [
+          "https://cerkiew.com.pl/index.php?Itemid=217&catid=24&id=66&lang=pl&option=com_content&view=article",
+          "https://www.cerkiew.com.pl/index.php?Itemid=133&catid=39&id=176%3Aryboly-sww-kosmy-i-damiana&lang=pl&option=com_content&view=article",
+          "https://mpzp.igeomap.pl/doc/bialystok/zabludow/000_ZM9.pdf#page=134"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-wojszki-archangel-michael-church",
+        "name": "Church of the Archangel Michael in Wojszki",
+        "local": "Cerkiew Świętego Archanioła Michała w Wojszkach",
+        "parent": "pl-pol-ryboly-sw-sw-kosmy-i-damiana",
+        "seat": "Wojszki",
+        "rank": "Worship Site",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "Wojszki, gmina Juchnowiec Kościelny",
+          "województwo podlaskie"
+        ],
+        "sources": [
+          "https://cerkiew.com.pl/index.php?Itemid=217&catid=24&id=66&lang=pl&option=com_content&view=article",
+          "https://www.cerkiew.com.pl/index.php?Itemid=133&catid=39&id=176%3Aryboly-sww-kosmy-i-damiana&lang=pl&option=com_content&view=article",
+          "https://www.gov.pl/attachment/adb20ee0-78da-427c-86a2-87f2f1b9ec62#page=17"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-kaniuki-saints-cyril-and-methodius-chapel",
+        "name": "Chapel of Saints Cyril and Methodius in Kaniuki",
+        "local": "Kaplica Świętych Cyryla i Metodego w Kaniukach",
+        "parent": "pl-pol-ryboly-sw-sw-kosmy-i-damiana",
+        "seat": "Kaniuki",
+        "rank": "Chapel",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "Kaniuki, gmina Zabłudów",
+          "województwo podlaskie"
+        ],
+        "sources": [
+          "https://www.cerkiew.com.pl/index.php?Itemid=133&catid=39&id=176%3Aryboly-sww-kosmy-i-damiana&lang=pl&option=com_content&view=article",
+          "https://studiaelblaskie.pl/en/assets/Artykuly/21-Piechocka.pdf#page=9",
+          "https://bazhum.muzhp.pl/media//files/Elpis/Elpis-r2000-t2-n3/Elpis-r2000-t2-n3-s7-431/Elpis-r2000-t2-n3-s7-431.pdf#page=153"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-ryboly-pietraszki-chapel",
+        "name": "Chapel at Pietraszki near Ryboły",
+        "local": "Kaplica na Pietraszkach koło Ryboł",
+        "parent": "pl-pol-ryboly-sw-sw-kosmy-i-damiana",
+        "seat": "Ryboły",
+        "rank": "Chapel",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "Uroczysko Pietraszki, przy drodze z Ryboł do Rzepnik",
+          "gmina Zabłudów"
+        ],
+        "sources": [
+          "https://www.cerkiew.com.pl/index.php?Itemid=133&catid=39&id=176%3Aryboly-sww-kosmy-i-damiana&lang=pl&option=com_content&view=article",
+          "https://mpzp.igeomap.pl/doc/bialystok/zabludow/000_ZM9.pdf#page=134",
+          "https://bazhum.muzhp.pl/media/texts/elpis/2000-tom-2-numer-3/elpis-r2000-t2-n3-s7-431.pdf#page=149"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-stryki-saint-onuphrius-cemetery-church",
+        "name": "Cemetery Church of Saint Onuphrius in Stryki",
+        "local": "Cerkiew cmentarna Świętego Onufrego w Strykach",
+        "parent": "pl-pol-augustowo-sw-ap-i-ewangelisty-jana-teologa",
+        "seat": "Stryki",
+        "rank": "Worship Site",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny przy drodze ze Stryk do Augustowa",
+          "gmina Bielsk Podlaski"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-sw-jana-teologa-w-augustowie",
+          "https://bielskpodlaski.pl/asp/stryki%2C66%2Cartykul%2C1%2C1046",
+          "https://mpzp.igeomap.pl/doc/bielskpodlaski/bielsk/000.pdf#page=53"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-augustowo-borowiska-saint-panteleimon-cemetery-chapel",
+        "name": "Cemetery Chapel of Saint Panteleimon at Borowiska",
+        "local": "Kaplica cmentarna Świętego Pantelejmona w uroczysku Borowiska",
+        "parent": "pl-pol-augustowo-sw-ap-i-ewangelisty-jana-teologa",
+        "seat": "Augustowo",
+        "rank": "Chapel",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny, uroczysko Borowiska",
+          "Augustowo, gmina Bielsk Podlaski"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-sw-jana-teologa-w-augustowie",
+          "https://cerkiew.pl/polska/pielgrzymka-rowerowa-w-bielsku-podlaskim",
+          "https://mpzp.igeomap.pl/doc/bielskpodlaski/bielsk/000.pdf#page=53"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-ploski-saint-luke-cemetery-chapel",
+        "name": "Cemetery Chapel of Saint Luke the Evangelist in Ploski",
+        "local": "Kaplica cmentarna Świętego Łukasza Ewangelisty w Ploskach",
+        "parent": "pl-pol-ploski-przemienienia-panskiego",
+        "seat": "Ploski",
+        "rank": "Chapel",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "Nowy cmentarz prawosławny na południe od wsi",
+          "Ploski, gmina Bielsk Podlaski"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-przemienienia-panskiego-w-ploskach",
+          "https://bielskpodlaski.pl/asp/ploski%2C66%2Cartykul%2C1%2C785",
+          "https://www.cerkiew.com.pl/index.php?Itemid=133&id=39&lang=pl&limitstart=20&option=com_content&view=category"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-knorozy-kazan-icon-cemetery-chapel",
+        "name": "Cemetery Chapel of the Kazan Icon of the Mother of God in Knorozy",
+        "local": "Kaplica cmentarna Kazańskiej Ikony Matki Bożej w Knorozach",
+        "parent": "pl-pol-ploski-przemienienia-panskiego",
+        "seat": "Knorozy",
+        "rank": "Chapel",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny poza wsią",
+          "Knorozy, gmina Bielsk Podlaski"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-przemienienia-panskiego-w-ploskach",
+          "https://mpzp.igeomap.pl/doc/bielskpodlaski/bielsk/000.pdf#page=53",
+          "https://www.cerkiew.com.pl/index.php?Itemid=133&id=39&lang=pl&limitstart=20&option=com_content&view=category"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-rajsk-saint-paraskeva-cemetery-chapel",
+        "name": "Cemetery Chapel of the Martyr Paraskeva in Rajsk",
+        "local": "Kaplica cmentarna Świętej Męczennicy Paraskiewy w Rajsku",
+        "parent": "pl-pol-rajsk-sw-sw-apostolow-piotra-i-pawla",
+        "seat": "Rajsk",
+        "rank": "Chapel",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny",
+          "Rajsk, gmina Bielsk Podlaski"
+        ],
+        "sources": [
+          "https://www.cerkiew.com.pl/index.php?Itemid=133&catid=39%3Acerkiew&id=175%3Arajsk-sww-app-piotra-i-pawla&lang=pl&option=com_content&view=article",
+          "https://bielskpodlaski.pl/asp/rajsk%2C66%2Cartykul%2C1%2C895",
+          "https://samoe-aktualnoe.ru/aggregator/sources/18?page=92"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-chraboly-saint-john-the-theologian-chapel",
+        "name": "Chapel of Saint John the Theologian in Chraboły Forest",
+        "local": "Kaplica Świętego Apostoła Jana Teologa w Chrabołowskim Lesie",
+        "parent": "pl-pol-rajsk-sw-sw-apostolow-piotra-i-pawla",
+        "seat": "Chraboły",
+        "rank": "Chapel",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "Uroczysko Hołowkowo, Turowa Krynica",
+          "Chraboły, gmina Bielsk Podlaski"
+        ],
+        "sources": [
+          "https://www.cerkiew.com.pl/index.php?Itemid=133&catid=39%3Acerkiew&id=175%3Arajsk-sww-app-piotra-i-pawla&lang=pl&option=com_content&view=article",
+          "https://bielskpodlaski.pl/asp/rajsk%2C66%2Cartykul%2C1%2C895",
+          "https://mpzp.igeomap.pl/doc/bielskpodlaski/bielsk/000.pdf#page=53"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-malinniki-saint-gabriel-of-zabludow-cemetery-church",
+        "name": "Cemetery Church of Saint Gabriel of Zabłudów in Malinniki",
+        "local": "Cerkiew cmentarna Świętego Gabriela Zabłudowskiego w Malinnikach",
+        "parent": "pl-pol-podbiele-sw-proroka-eliasza",
+        "seat": "Malinniki",
+        "rank": "Worship Site",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny",
+          "Malinniki, gmina Orla"
+        ],
+        "sources": [
+          "https://www.cerkiew.com.pl/index.php?Itemid=133&catid=39&id=179%3Apodbiele-sw-proroka-eliasza&lang=pl&option=com_content&view=article",
+          "https://www.orla.pl/ug/so%C5%82ectwa/malinniki",
+          "https://wspolczesna.pl/podwojne-swieto-w-podbielu-tlumy-wiernych-wspominalo-swietego-proroka-eliasza-i-swietowalo-150-lecie-budowy-cerkwi/ar/c1p2-29234697"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-gredele-saint-george-chapel",
+        "name": "Chapel of Saint George in Gredele",
+        "local": "Kaplica Świętego Jerzego w Gredełach",
+        "parent": "pl-pol-podbiele-sw-proroka-eliasza",
+        "seat": "Gredele",
+        "rank": "Chapel",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "Kolonia Gredele",
+          "Gredele, gmina Orla"
+        ],
+        "sources": [
+          "https://www.cerkiew.com.pl/index.php?Itemid=133&catid=39&id=179%3Apodbiele-sw-proroka-eliasza&lang=pl&option=com_content&view=article",
+          "https://pdf.kamunikat.org/download.php?item=55322-1.pdf#page=40",
+          "https://lemko.org/pdf/prawo2008.pdf#page=10"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-pasynki-saint-anna-chapel",
+        "name": "Chapel of Saint Anna in Pasynki",
+        "local": "Kaplica Świętej Anny w Pasynkach",
+        "parent": "pl-pol-pasynki-narodzenia-sw-jana-chrzciciela",
+        "seat": "Pasynki",
+        "rank": "Chapel",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "Pasynki, gmina Bielsk Podlaski",
+          "województwo podlaskie"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-narodzenia-sw-jana-chrzciciela-w-pasynkach",
+          "https://mpzp.igeomap.pl/doc/bielskpodlaski/bielsk/000.pdf#page=53",
+          "https://atlasmaps.eu/en/poland/gmina-bielsk-podlaski/sights"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-bransk-saint-symeon-the-stylite-church",
+        "name": "Church of Saint Symeon the Stylite in Brańsk",
+        "local": "Cerkiew Świętego Symeona Słupnika w Brańsku",
+        "parent": "pl-pol-malesze-i-bransk-sw-sw-apostolow-piotra-i-pawla",
+        "seat": "Brańsk",
+        "rank": "Worship Site",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "ul. Tadeusza Kościuszki 2",
+          "17-120 Brańsk"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-swietych-apostolow-piotra-i-pawla-w-maleszach",
+          "https://cerkiew.pl/polska/pielgrzymka-do-branska-zan-i-szpakow-pamieci-sw-meczennikow-podlaskich",
+          "https://www.radzima.net/en/parafia/bransk-cerkiew.html"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-szastaly-multiplier-of-bread-icon-church",
+        "name": "Church of the Icon of the Mother of God Multiplier of Bread in Szastały",
+        "local": "Cerkiew Ikony Matki Bożej Pomnożycielki Chlebów w Szastałach",
+        "parent": "pl-pol-bielsk-podlaski-sw-archaniola-michala",
+        "seat": "Szastały",
+        "rank": "Worship Site",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "Przy cmentarzu prawosławnym, droga krajowa 66",
+          "17-100 Szastały"
+        ],
+        "sources": [
+          "https://bielskpodlaski.pl/asp/szastaly%2C66%2Cartykul%2C1%2C1048",
+          "https://mpzp.igeomap.pl/doc/bielskpodlaski/bielsk/000.pdf#page=53",
+          "https://mapa.targeo.pl/ikony-matki-bozej-pomnozycielki-chlebow-dk66-17-100-szastaly~4557377/cerkiew/adres"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-bielsk-podlaski-icon-school-holy-trinity-chapel",
+        "name": "Holy Trinity Chapel at the Iconography School in Bielsk Podlaski",
+        "local": "Kaplica Świętej Trójcy przy Szkole Ikonograficznej w Bielsku Podlaskim",
+        "parent": "pl-pol-bielsk-podlaski-sw-archaniola-michala",
+        "seat": "Bielsk Podlaski",
+        "rank": "Chapel",
+        "kind": "parish",
+        "country": "PL",
+        "address": [
+          "Studium Ikonograficzne",
+          "ul. Żwirki i Wigury 26",
+          "17-100 Bielsk Podlaski"
+        ],
+        "sources": [
+          "https://www.cerkiew.com.pl/index.php?catid=39%3Acerkiew&id=169%3Abielsk-podlaski-sw-archaniola-michala&lang=pl&option=com_content&view=article",
+          "https://cerkiew.pl/polska/nowe-pocztowki-z-cerkwiami",
+          "https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.ojs-issn-2082-9299-year-2021-volume-Obraz_-_S_owo_-_Litera-issue-12-article-77ddd13e-799e-3a0c-b9e3-e723aa32a2e6/c/articles-2170012.pdf.pdf#page=17"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-warsaw-deanery",
+        "parent": "pl-warsaw-bielsk",
+        "country": "PL",
+        "kind": "diocese",
+        "rank": "Deanery",
+        "name": "Warsaw Deanery",
+        "local": "Dekanat Warszawski",
+        "seat": "Warszawa",
+        "address": [
+          "al. Solidarności 52",
+          "03-402 Warszawa"
+        ],
+        "sources": [
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-warszawsko-bielska/",
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-warszawsko-bielska/dekanat-warszawski/"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+48 22 619-84-67",
+          "+48 22 836-68-16"
+        ],
+        "contact_checked": "2026-12-16",
+        "contact_sources": [
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-warszawsko-bielska/dekanat-warszawski/"
+        ]
+      },
+      {
+        "id": "pl-pol-plock-michael-cemetery-chapel",
+        "parent": "pl-pol-plock-przemienienia-panskiego",
+        "country": "PL",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Saint Michael the Archangel Cemetery Chapel in Płock",
+        "local": "Kaplica św. Arch. Michała",
+        "seat": "Płock",
+        "address": [
+          "ul. Norbertańska 25",
+          "Płock"
+        ],
+        "sources": [
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-warszawsko-bielska/dekanat-warszawski/",
+          "https://www.cerkiew.com.pl/index.php?Itemid=191&id=49&lang=pl&option=com_content&view=article",
+          "https://zabytek.pl/pl/obiekty/plock-kaplica-pw-sw-michala-na-cmentarzu-prawoslawnym"
+        ],
+        "checked": "2026-12-16",
+        "dedication": "św. Archanioł Michał",
+        "services": [
+          "Od Niedzieli Przewodniej do końca września nabożeństwa odbywają się regularnie co drugą niedzielę."
+        ]
+      },
+      {
+        "id": "pl-pol-warszawa-wola-eliasz-hieronim-lower-church",
+        "parent": "pl-pol-warszawa-wola-sw-jana-klimaka",
+        "country": "PL",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Lower Church of the Prophet Elijah and Blessed Jerome of Stridon in Warsaw",
+        "local": "Dolna cerkiew proroka Eliasza i błogosławionego Hieronima ze Strydonu",
+        "seat": "Warszawa",
+        "address": [
+          "ul. Wolska 138/140",
+          "01-126 Warszawa"
+        ],
+        "sources": [
+          "https://prawoslawie.pl/o-parafia/historia-parafii/",
+          "https://prawoslawie.pl/kontakt/",
+          "https://www.prawoslawie.pl/aktualnosci/3434-swieto-parafialne-sw-proroka-eliasza"
+        ],
+        "checked": "2026-12-16",
+        "dedication": "prorok Eliasz i błogosławiony Hieronim ze Strydonu"
       }
     ],
     "pl-przemysl-gorlice": [

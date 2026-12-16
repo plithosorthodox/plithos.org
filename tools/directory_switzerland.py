@@ -140,6 +140,22 @@ SPINE_ROW_PROPOSALS = {
 
 
 ROWS = {
+    "cs-olomouc-brno": [
+        dict(
+            id="ch-cs-pully-annunciation-parish", parent="cs-olomouc-brno",
+            name="Annunciation Orthodox Parish of Lausanne at La Rosiaz in Pully",
+            local="Paroisse orthodoxe de l'Annonciation à Lausanne",
+            kind="parish", rank="Parish", country="CH", seat="Pully",
+            address=["Église de Chantemerle-La Rosiaz", "Avenue de Belmont 2", "1009 Pully"],
+            sources=[
+                "https://www.ob-eparchie.cz/schematismus/",
+                "https://www.eerv.ch/region/lavaux/pully-paudex/pratique/lieux-de-cultes",
+                "https://www.pully.ch/pully-pratique/vie-privee/eglise-et-inhumation/",
+            ],
+            address_source="https://www.eerv.ch/region/lavaux/pully-paudex/pratique/lieux-de-cultes",
+            checked="2026-12-16",
+        ),
+    ],
     "ep-switzerland": [
         row(
             "ch-ep-chambesy-apostle-paul", "ep-switzerland",
@@ -561,6 +577,7 @@ ENGLISH_NAMES = {
 
 
 EXPECTED = {
+    "cs-olomouc-brno": 1,
     "bg-western-central-europe": 2,
     "ep-switzerland": 14,
     "ge-western-europe": 2,
@@ -633,7 +650,7 @@ def build():
         raise ValueError("Switzerland parent counts changed: %r" % actual)
     row_ids = {item["id"] for source_rows in ROWS.values()
                for item in source_rows}
-    if set(ENGLISH_NAMES) != row_ids or len(ENGLISH_NAMES) != 75:
+    if set(ENGLISH_NAMES) != row_ids or len(ENGLISH_NAMES) != 76:
         raise ValueError("Switzerland English name coverage changed")
     return payloads
 
@@ -713,7 +730,8 @@ def main():
     if args.dump:
         print(json.dumps(export(payloads), ensure_ascii=False, indent=2))
         return 0
-    print("Switzerland branches: 75 bodies and worship sites under 10 canonical parents")
+    print("Switzerland branches: %d bodies and worship sites under %d canonical parents" %
+          (sum(EXPECTED.values()), len(EXPECTED)))
     print("spine proposal: ge-western-europe under georgia")
     for parent, entry in manifest(payloads).items():
         print("%s: %d" % (parent, entry["count"]))

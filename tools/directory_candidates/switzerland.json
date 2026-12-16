@@ -16,7 +16,8 @@
     "russia": 1,
     "sr-switzerland": 13,
     "ukraine-uoc": 5,
-    "total": 75
+    "total": 76,
+    "cs-olomouc-brno": 1
   },
   "spine_row_proposals": [
     {
@@ -213,8 +214,8 @@
     },
     {
       "jurisdiction": "Orthodox Church of the Czech Lands and Slovakia",
-      "result": "no Swiss body appears in the official schematism",
-      "source": "https://orthodox.sk/schematizmus/pravoslavna-eparchia/"
+      "result": "The Olomouc-Brno Eparchy's December 2026 directory names its extraterritorial Annunciation parish at La Rosiaz in Pully. The host church and the municipality agree on no. 2 Avenue de Belmont. No public parish role contact was confirmed.",
+      "source": "https://www.ob-eparchie.cz/schematismus/"
     },
     {
       "jurisdiction": "Orthodox Church in America",

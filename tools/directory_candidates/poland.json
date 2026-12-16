@@ -2949,6 +2949,441 @@
         "pl-pol-walcz-swietej-trojcy": "pl-ws-deanery-koszalinski",
         "pl-pol-opole-punkt-duszpasterski-poczajowskiej-ikony-bogurodzicy": "pl-pol-kedzierzyn-kozle-ikony-bogurodzicy-wszystkich-strapionych-radosci"
       }
+    },
+    "pl-bielski-deanery-first": {
+      "v": 1,
+      "country": "PL",
+      "checked": "2026-12-16",
+      "scope": "Bielsk Podlaski deanery and the linked Wólka Wygonowska parish. Verified current Polish Orthodox canonically linked sites and public contact supplements.",
+      "parishes": {
+        "pl-pol-orla-sw-archaniola-michala": {
+          "phones": [
+            "+48 502 024 850",
+            "+48 85 739 25 16"
+          ],
+          "sources": [
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://cerkiew.pl/parafie/parafia-sw-michala-archaniola-w-orli"
+          ]
+        },
+        "pl-pol-bocki-zasniecia-nmp": {
+          "phones": [
+            "+48 502 086 137",
+            "+48 85 731 31 48"
+          ],
+          "sources": [
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://cerkiew.pl/parafie/parafia-zasniecia-matki-bozej-w-bockach",
+            "https://cerkiew.com.pl/index.php?Itemid=217&catid=24&id=66&lang=pl&option=com_content&view=article"
+          ]
+        },
+        "pl-pol-bielsk-podlaski-zmartwychwstania-panskiego": {
+          "phones": [
+            "+48 85 730 84 97",
+            "+48 503 847 786"
+          ],
+          "sources": [
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://zmartwychwstania.cerkiew.pl/"
+          ]
+        }
+      },
+      "venues": {
+        "pl-pol-orla-saint-symeon-the-stylite-chapel": {
+          "result": "Existing consecrated chapel recognized by current church roster. Parish history records recurrent Thomas Sunday prayers at the site.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-sw-michala-archaniola-w-orli",
+            "https://www.cerkiew.com.pl/index.php?Itemid=133&id=39&lang=pl&limitstart=15&option=com_content&view=category",
+            "https://cityon.pl/orla/cerkwie"
+          ]
+        },
+        "pl-pol-orla-saints-cyril-and-methodius-cemetery-church": {
+          "result": "Current church lists cemetery worship site. Recent specialist study independently corroborates canonical parent and location.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-sw-michala-archaniola-w-orli",
+            "https://studiaelblaskie.pl/en/assets/Artykuly/21-Piechocka.pdf#page=9",
+            "https://cityon.pl/orla/cerkwie"
+          ]
+        },
+        "pl-pol-bielsk-podlaski-holy-trinity-cemetery-church": {
+          "result": "Current canonically affiliated cemetery church. Distinct from the similarly dedicated icon school baptistery.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-opieki-matki-bozej-w-bielsku-podlaskim",
+            "https://www.gov.pl/attachment/e8f56730-0a58-4101-a20a-e051a3118643#page=115",
+            "https://umbielskpodlaski.pl/dla-turysty/warto-zobaczyc/"
+          ]
+        },
+        "pl-pol-hryniewicze-duze-prophet-elijah-cemetery-church": {
+          "result": "Municipal and local church history agree on the present Prophet Elijah dedication and Dormition parent. Legacy deanery table uses a different dedication for this location.",
+          "sources": [
+            "https://bielskpodlaski.pl/asp/hryniewicze-duze%2C66%2Cartykul%2C1%2C491",
+            "https://kreatywnybielsk.pl/przewodnik/parafia-zasniecia-najswietszej-maryi-panny-w-bielsku-podlaskim",
+            "https://www.polskaniezwykla.pl/web/place/36586%2Chryniewicze-duze-cerkiew-cmentarna-sw--eliasza.html"
+          ]
+        },
+        "pl-pol-parcewo-saint-demetrius-cemetery-church": {
+          "result": "Parish site and schedule identify the church and regular worship, reported independently in 2026.",
+          "sources": [
+            "https://zmartwychwstania.cerkiew.pl/parcewo/",
+            "https://zmartwychwstania.cerkiew.pl/nabozenstwa/",
+            "https://bielsk.eu/orla/60569-mieszkancy-odwiedzaja-groby-rowniez-na-prawoslawnych-cmentarzach-m-in-w-bielsku-i-orli"
+          ]
+        },
+        "pl-pol-krasna-wies-saint-seraphim-chapel": {
+          "result": "Current church recognizes the separate shrine chapel. Physical site is corroborated; schedule and personal contacts unverified.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-sw-michala-archaniola-w-wolce-wygonowskiej",
+            "https://commons.wikimedia.org/wiki/Category%3AOrthodox_chapel_in_Krasna_Wie%C5%9B",
+            "https://ostojawkrasnejwsi.com/"
+          ]
+        },
+        "pl-pol-sobiatyno-saints-peter-and-paul-cemetery-church": {
+          "result": "Church radio identifies Sasiny as the parent and documents the July patronal worship. National register supplies the current title used for the church complex, which a legacy roster calls Protection.",
+          "sources": [
+            "https://orthodoxia.pl/author/mateusz_kiczko/page/39/",
+            "https://nid.pl/wp-content/uploads/2025/10/PDL-rej_22.10.2025.pdf#page=65",
+            "https://bazhum.muzhp.pl/media/texts/elpis/2000-tom-2-numer-3/elpis-r2000-t2-n3-s7-431.pdf#page=159"
+          ]
+        },
+        "pl-pol-andryjanki-exaltation-of-the-holy-cross-church": {
+          "result": "Current parish affiliate and consecration confirmed. Distinct from the former historical church building.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-zasniecia-matki-bozej-w-bockach",
+            "https://www.archidiecezja.lodz.pl/aktualnosci/2026/04/ekumeniczna-pielgrzymka-na-prawoslawne-podlasie-3",
+            "https://w.gminabocki.pl/a%2C5%2Cposwiecenie-cerkwi-w-andryjankach"
+          ]
+        },
+        "pl-pol-dubno-holy-myrrhbearers-cemetery-chapel": {
+          "result": "Current parish directly identifies the chapel. 2026 parish presentation confirms the cemetery role.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-zasniecia-matki-bozej-w-bockach",
+            "https://www.archidiecezja.lodz.pl/aktualnosci/2026/04/ekumeniczna-pielgrzymka-na-prawoslawne-podlasie-3",
+            "https://sklep.cerkiew.pl/produkt/perly-doliny-nurca/"
+          ]
+        },
+        "pl-pol-knorydy-joy-of-all-who-sorrow-shrine": {
+          "result": "Parish recognizes a distinct sanctuary at the spring and its public feast. Separate from the Saint George cemetery chapel.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-zasniecia-matki-bozej-w-bockach",
+            "https://www.archidiecezja.lodz.pl/aktualnosci/2026/04/ekumeniczna-pielgrzymka-na-prawoslawne-podlasie-3",
+            "https://bbc.mbp.org.pl/Content/13923/NBiN-5-2017.pdf#page=5"
+          ]
+        },
+        "pl-pol-knorydy-saint-george-cemetery-chapel": {
+          "result": "2026 parish presentation and current church roster identify the distinct active cemetery chapel. Secondary source documents annual patronal worship.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-zasniecia-matki-bozej-w-bockach",
+            "https://www.archidiecezja.lodz.pl/aktualnosci/2026/04/ekumeniczna-pielgrzymka-na-prawoslawne-podlasie-3",
+            "https://xn--meb.pisz.pl/Kaplica_%C5%9Bw._Jerzego_w_Knorydach"
+          ]
+        },
+        "pl-pol-szeszyly-saint-panteleimon-cemetery-chapel": {
+          "result": "Canonical role, exact cemetery and 2025 hierarchical liturgy. The feast of Saint Silouan does not change the chapel dedication.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-zasniecia-matki-bozej-w-bockach",
+            "https://www.archidiecezja.lodz.pl/aktualnosci/2026/04/ekumeniczna-pielgrzymka-na-prawoslawne-podlasie-3",
+            "https://cerkiew.pl/polska/wspomnienie-sw-sylwana-z-atosu-w-kaplicy-cmentarnej-pw-sw-pantelejmona-w-szeszylach"
+          ]
+        },
+        "pl-pol-ryboly-saint-george-cemetery-church": {
+          "result": "Canonical parish attachment and state register locate the cemetery church. Church history records a continuing services tradition.",
+          "sources": [
+            "https://cerkiew.com.pl/index.php?Itemid=217&catid=24&id=66&lang=pl&option=com_content&view=article",
+            "https://www.cerkiew.com.pl/index.php?Itemid=133&catid=39&id=176%3Aryboly-sww-kosmy-i-damiana&lang=pl&option=com_content&view=article",
+            "https://zabytek.pl/pl/obiekty/ryboly-prawoslawna-cerkiew-cmentarna-pw-sw-jerzego"
+          ]
+        },
+        "pl-pol-pawly-saint-john-the-theologian-cemetery-church": {
+          "result": "Church and municipality agree on the affiliate and rural cemetery. Parish history names two recurring feasts.",
+          "sources": [
+            "https://cerkiew.com.pl/index.php?Itemid=217&catid=24&id=66&lang=pl&option=com_content&view=article",
+            "https://www.cerkiew.com.pl/index.php?Itemid=133&catid=39&id=176%3Aryboly-sww-kosmy-i-damiana&lang=pl&option=com_content&view=article",
+            "https://mpzp.igeomap.pl/doc/bialystok/zabludow/000_ZM9.pdf#page=134"
+          ]
+        },
+        "pl-pol-wojszki-archangel-michael-church": {
+          "result": "Named church affiliate and recurring November observance, also confirmed in state cultural study.",
+          "sources": [
+            "https://cerkiew.com.pl/index.php?Itemid=217&catid=24&id=66&lang=pl&option=com_content&view=article",
+            "https://www.cerkiew.com.pl/index.php?Itemid=133&catid=39&id=176%3Aryboly-sww-kosmy-i-damiana&lang=pl&option=com_content&view=article",
+            "https://www.gov.pl/attachment/adb20ee0-78da-427c-86a2-87f2f1b9ec62#page=17"
+          ]
+        },
+        "pl-pol-kaniuki-saints-cyril-and-methodius-chapel": {
+          "result": "Church and specialist studies identify the active affiliate and a recurring patronal observance.",
+          "sources": [
+            "https://www.cerkiew.com.pl/index.php?Itemid=133&catid=39&id=176%3Aryboly-sww-kosmy-i-damiana&lang=pl&option=com_content&view=article",
+            "https://studiaelblaskie.pl/en/assets/Artykuly/21-Piechocka.pdf#page=9",
+            "https://bazhum.muzhp.pl/media//files/Elpis/Elpis-r2000-t2-n3/Elpis-r2000-t2-n3-s7-431/Elpis-r2000-t2-n3-s7-431.pdf#page=153"
+          ]
+        },
+        "pl-pol-ryboly-pietraszki-chapel": {
+          "result": "Parish and municipality agree on the shrine. Parish describes recurring Orthodox water blessings. Historical term Spaska and the name of the icon are not treated as a verified dedication.",
+          "sources": [
+            "https://www.cerkiew.com.pl/index.php?Itemid=133&catid=39&id=176%3Aryboly-sww-kosmy-i-damiana&lang=pl&option=com_content&view=article",
+            "https://mpzp.igeomap.pl/doc/bialystok/zabludow/000_ZM9.pdf#page=134",
+            "https://bazhum.muzhp.pl/media/texts/elpis/2000-tom-2-numer-3/elpis-r2000-t2-n3-s7-431.pdf#page=149"
+          ]
+        }
+      },
+      "held": [
+        {
+          "candidate": "Bielsk Podlaski Saint George monument chapel",
+          "reason": "Parish owns the object. Current public worship at this specific memorial on ul. Dubicze not found. Distinct from the historic Saint George dedication of the present parish church building.",
+          "sources": [
+            "https://umbielskpodlaski.pl/dla-turysty/warto-zobaczyc/",
+            "https://cerkiew.pl/parafie/parafia-zmartwychwstania-panskiego-w-bielsku-podlaskim"
+          ]
+        },
+        {
+          "candidate": "Kamionka chapel",
+          "reason": "Municipality lists an affiliate. Dedication, exact venue and actual service not independently paired.",
+          "sources": [
+            "https://mpzp.igeomap.pl/doc/bialystok/zabludow/000_ZM9.pdf#page=134"
+          ]
+        }
+      ],
+      "deanery": {
+        "id": "pl-bielsk-podlaski-deanery",
+        "membership": [
+          "pl-pol-augustowo-sw-ap-i-ewangelisty-jana-teologa",
+          "pl-pol-bielsk-podlaski-narodzenia-nmp",
+          "pl-pol-bielsk-podlaski-opieki-matki-bozej",
+          "pl-pol-bielsk-podlaski-sw-archaniola-michala",
+          "pl-pol-bielsk-podlaski-zasniecia-nmp",
+          "pl-pol-bielsk-podlaski-zmartwychwstania-panskiego",
+          "pl-pol-bocki-zasniecia-nmp",
+          "pl-pol-malesze-i-bransk-sw-sw-apostolow-piotra-i-pawla",
+          "pl-pol-orla-sw-archaniola-michala",
+          "pl-pol-pasynki-narodzenia-sw-jana-chrzciciela",
+          "pl-pol-ploski-przemienienia-panskiego",
+          "pl-pol-podbiele-sw-proroka-eliasza",
+          "pl-pol-rajsk-sw-sw-apostolow-piotra-i-pawla",
+          "pl-pol-ryboly-sw-sw-kosmy-i-damiana",
+          "pl-pol-sasiny-przemienienia-panskiego",
+          "pl-pol-szczyty-sciecia-glowy-sw-jana-chrzciciela",
+          "pl-pol-widowo-kaspierowskiej-ikony-matki-bozej"
+        ],
+        "sources": [
+          "https://ukraina.cerkiew.pl/pl/parafie-2/",
+          "https://cerkiew.pl/parafie/diecezja-warszawsko-bielska"
+        ]
+      }
+    },
+    "pl-bielski-deanery-followup": {
+      "v": 1,
+      "country": "PL",
+      "checked": "2026-12-16",
+      "scope": "Remaining verified satellite temples in the Bielsk Podlaski deanery. Includes the direct Dormition parish website and the separately published Nativity visitor contact.",
+      "parishes": {
+        "pl-pol-bielsk-podlaski-zasniecia-nmp": {
+          "site": "https://uspienskaja.pl/",
+          "sources": [
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://uspienskaja.pl/",
+            "https://kreatywnybielsk.pl/przewodnik/parafia-zasniecia-najswietszej-maryi-panny-w-bielsku-podlaskim"
+          ],
+          "checked": "2026-12-16"
+        },
+        "pl-pol-bielsk-podlaski-narodzenia-nmp": {
+          "phones": [
+            "+48 85 730 21 86",
+            "+48 504 253 988"
+          ],
+          "contact_sources": [
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://umbielskpodlaski.pl/dla-turysty/warto-zobaczyc/"
+          ],
+          "contact_checked": "2026-12-16"
+        }
+      },
+      "venues": {
+        "pl-pol-stryki-saint-onuphrius-cemetery-church": {
+          "result": "Current church card corroborated by municipality. Retain Stryki dedication and area designation; cadastral record records Augustowo.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-sw-jana-teologa-w-augustowie",
+            "https://bielskpodlaski.pl/asp/stryki%2C66%2Cartykul%2C1%2C1046",
+            "https://mpzp.igeomap.pl/doc/bielskpodlaski/bielsk/000.pdf#page=53"
+          ]
+        },
+        "pl-pol-augustowo-borowiska-saint-panteleimon-cemetery-chapel": {
+          "result": "Current church roster, church account of worship on site and municipal cadastral listing.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-sw-jana-teologa-w-augustowie",
+            "https://cerkiew.pl/polska/pielgrzymka-rowerowa-w-bielsku-podlaskim",
+            "https://mpzp.igeomap.pl/doc/bielskpodlaski/bielsk/000.pdf#page=53"
+          ]
+        },
+        "pl-pol-ploski-saint-luke-cemetery-chapel": {
+          "result": "Current canonical roster names the chapel, municipality specifies cemetery, and parish history names the recurring feast.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-przemienienia-panskiego-w-ploskach",
+            "https://bielskpodlaski.pl/asp/ploski%2C66%2Cartykul%2C1%2C785",
+            "https://www.cerkiew.com.pl/index.php?Itemid=133&id=39&lang=pl&limitstart=20&option=com_content&view=category"
+          ]
+        },
+        "pl-pol-knorozy-kazan-icon-cemetery-chapel": {
+          "result": "Current canonical roster plus municipality and church's annual feast.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-przemienienia-panskiego-w-ploskach",
+            "https://mpzp.igeomap.pl/doc/bielskpodlaski/bielsk/000.pdf#page=53",
+            "https://www.cerkiew.com.pl/index.php?Itemid=133&id=39&lang=pl&limitstart=20&option=com_content&view=category"
+          ]
+        },
+        "pl-pol-rajsk-saint-paraskeva-cemetery-chapel": {
+          "result": "Church history and municipality identify the rebuilt cemetery chapel. A preserved church report confirms liturgy and panikhida.",
+          "sources": [
+            "https://www.cerkiew.com.pl/index.php?Itemid=133&catid=39%3Acerkiew&id=175%3Arajsk-sww-app-piotra-i-pawla&lang=pl&option=com_content&view=article",
+            "https://bielskpodlaski.pl/asp/rajsk%2C66%2Cartykul%2C1%2C895",
+            "https://samoe-aktualnoe.ru/aggregator/sources/18?page=92"
+          ]
+        },
+        "pl-pol-chraboly-saint-john-the-theologian-chapel": {
+          "result": "Consecrated spring chapel identified separately and matched to the precise location in the official municipality inventory. No public hours assumed.",
+          "sources": [
+            "https://www.cerkiew.com.pl/index.php?Itemid=133&catid=39%3Acerkiew&id=175%3Arajsk-sww-app-piotra-i-pawla&lang=pl&option=com_content&view=article",
+            "https://bielskpodlaski.pl/asp/rajsk%2C66%2Cartykul%2C1%2C895",
+            "https://mpzp.igeomap.pl/doc/bielskpodlaski/bielsk/000.pdf#page=53"
+          ]
+        },
+        "pl-pol-malinniki-saint-gabriel-of-zabludow-cemetery-church": {
+          "result": "Municipality, church history and 2026 local reporting agree on the affiliated cemetery church.",
+          "sources": [
+            "https://www.cerkiew.com.pl/index.php?Itemid=133&catid=39&id=179%3Apodbiele-sw-proroka-eliasza&lang=pl&option=com_content&view=article",
+            "https://www.orla.pl/ug/so%C5%82ectwa/malinniki",
+            "https://wspolczesna.pl/podwojne-swieto-w-podbielu-tlumy-wiernych-wspominalo-swietego-proroka-eliasza-i-swietowalo-150-lecie-budowy-cerkwi/ar/c1p2-29234697"
+          ]
+        },
+        "pl-pol-gredele-saint-george-chapel": {
+          "result": "Named affiliate of Podbiele confirmed directly by the parish priest in published reporting. Liturgy documented at multiple annual feasts.",
+          "sources": [
+            "https://www.cerkiew.com.pl/index.php?Itemid=133&catid=39&id=179%3Apodbiele-sw-proroka-eliasza&lang=pl&option=com_content&view=article",
+            "https://pdf.kamunikat.org/download.php?item=55322-1.pdf#page=40",
+            "https://lemko.org/pdf/prawo2008.pdf#page=10"
+          ]
+        },
+        "pl-pol-pasynki-saint-anna-chapel": {
+          "result": "Current canonical roster and municipal parcel inventory confirm the named affiliate. Do not conflate with the separate Saint Anna church at Stary Kornin.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-narodzenia-sw-jana-chrzciciela-w-pasynkach",
+            "https://mpzp.igeomap.pl/doc/bielskpodlaski/bielsk/000.pdf#page=53",
+            "https://atlasmaps.eu/en/poland/gmina-bielsk-podlaski/sights"
+          ]
+        },
+        "pl-pol-bransk-saint-symeon-the-stylite-church": {
+          "result": "Current church and recent worship report identify the separate church. National parish line combines Malesze and Brańsk but displays only the Malesze address.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-swietych-apostolow-piotra-i-pawla-w-maleszach",
+            "https://cerkiew.pl/polska/pielgrzymka-do-branska-zan-i-szpakow-pamieci-sw-meczennikow-podlaskich",
+            "https://www.radzima.net/en/parafia/bransk-cerkiew.html"
+          ]
+        },
+        "pl-pol-szastaly-multiplier-of-bread-icon-church": {
+          "result": "Municipality documents the parent, consecration and current recurring observance. Modern mapping provides the road approach.",
+          "sources": [
+            "https://bielskpodlaski.pl/asp/szastaly%2C66%2Cartykul%2C1%2C1048",
+            "https://mpzp.igeomap.pl/doc/bielskpodlaski/bielsk/000.pdf#page=53",
+            "https://mapa.targeo.pl/ikony-matki-bozej-pomnozycielki-chlebow-dk66-17-100-szastaly~4557377/cerkiew/adres"
+          ]
+        },
+        "pl-pol-bielsk-podlaski-icon-school-holy-trinity-chapel": {
+          "result": "Named parish-built liturgical chapel at the school, documented by its architect and Orthodox Metropolia. School administration contacts omitted.",
+          "sources": [
+            "https://www.cerkiew.com.pl/index.php?catid=39%3Acerkiew&id=169%3Abielsk-podlaski-sw-archaniola-michala&lang=pl&option=com_content&view=article",
+            "https://cerkiew.pl/polska/nowe-pocztowki-z-cerkwiami",
+            "https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.ojs-issn-2082-9299-year-2021-volume-Obraz_-_S_owo_-_Litera-issue-12-article-77ddd13e-799e-3a0c-b9e3-e723aa32a2e6/c/articles-2170012.pdf.pdf#page=17"
+          ]
+        }
+      },
+      "held": [
+        {
+          "candidate": "Saint Nicholas chapel near the Archangel Michael church in Bielsk Podlaski",
+          "reason": "Documented as parish commemorative chapel on municipal map. No actual worship schedule secured.",
+          "sources": [
+            "https://umbielskpodlaski.pl/dla-turysty/warto-zobaczyc/",
+            "https://umbielskpodlaski.pl/wp-content/uploads/2021/10/Turystyczny-plan-miasta-Bielsk-Podlaski.pdf#page=1"
+          ]
+        },
+        {
+          "candidate": "Saint John Baptist house baptistery",
+          "reason": "An interior church facility associated with the parish compound. Independent public worship site or access not established.",
+          "sources": [
+            "https://cerkiew.com.pl/index.php?Itemid=217&catid=24&id=66&lang=pl&option=com_content&view=article"
+          ]
+        },
+        {
+          "candidate": "Protection chapel near Hryniewicze Duże/Kotły",
+          "reason": "National catalogue documents the historical spring chapel but does not establish current public worship; do not conflate with Prophet Elijah church.",
+          "sources": [
+            "https://repozytorium.ispan.pl/Content/53346/kzn-t12-z04.pdf#page=279"
+          ]
+        }
+      ]
+    },
+    "poland-warsaw-deanery": {
+      "v": 1,
+      "country": "PL",
+      "scope": "Warsaw deanery in Warsaw-Bielsk",
+      "checked": "2026-12-16",
+      "baseline": "402e1877 when research began",
+      "roster": {
+        "official": "https://www.orthodox.pl/administracja/diecezje/diecezja-warszawsko-bielska/dekanat-warszawski/",
+        "national": "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "existing": 10,
+        "separate_active_chapels": 2,
+        "new_deanery": 1
+      },
+      "changes": {
+        "reparented_as_direct_deanery_children": 9,
+        "reparented_to_cathedral_parish": "pl-pol-warszawa-kaplica-sw-mecz-archim-grzegorza",
+        "working_own_sites": [
+          "pl-pol-warszawa-praga-katedra-sw-marii-magdaleny",
+          "pl-pol-warszawa-wola-sw-jana-klimaka",
+          "pl-pol-warszawa-ursynow-sw-sofii-madrosci-bozej",
+          "pl-pol-warszawa-kaplica-sw-mecz-archim-grzegorza",
+          "pl-pol-plock-przemienienia-panskiego",
+          "pl-pol-stanislawowo-sw-aleksandry"
+        ],
+        "updated_phone_list": [
+          "pl-pol-warszawa-wola-sw-jana-klimaka",
+          "pl-pol-warszawa-ursynow-sw-sofii-madrosci-bozej",
+          "pl-pol-stanislawowo-sw-aleksandry",
+          "pl-pol-wolomin-sw-sw-apostolow-piotra-i-pawla"
+        ],
+        "email_fields_retained": "All ten already had a source-backed mailbox. The national roster provides the Wołomin landline and municipality plus eparchy confirm the new primary mobile.",
+        "sem_chapel_title": "pl-pol-warszawa-saska-kepa-kaplica-seminarium"
+      },
+      "verified_additions": {
+        "pl-pol-plock-michael-cemetery-chapel": {
+          "source": "https://www.cerkiew.com.pl/index.php?Itemid=191&id=49&lang=pl&option=com_content&view=article",
+          "details": "Official parish explicitly labels this the cemetery chapel, confirms the street number and every-other-Sunday services from Thomas Sunday to September, and lists a chapel liturgy for November 8, 2026. National heritage registry independently confirms address. Parent church is at Kościuszki 18."
+        },
+        "pl-pol-warszawa-wola-eliasz-hieronim-lower-church": {
+          "source": "https://prawoslawie.pl/o-parafia/historia-parafii/",
+          "details": "Official parish identifies a distinct lower chapel with a two-saint dedication and continuing every-Wednesday liturgy. The official parish covered the patronal feast in 2025. It shares the parent church address."
+        }
+      },
+      "exclusions": [
+        {
+          "lead": "Lower Chapel of the Passion at Saint Mary Magdalene Metropolitan Cathedral",
+          "source": "https://zabytek.pl/pl/obiekty/cerkiew-prawoslawna-pw-sw-marii-magdaleny-warszawa",
+          "reason": "Distinct room confirmed. Recurring public worship independently named for it was not verified in the current cathedral material."
+        },
+        {
+          "lead": "Russian-era Warsaw Wola cemetery burial structures",
+          "source": "https://prawoslawie.pl/o-parafia/historia-parafii/",
+          "reason": "No independently recurring public worship located."
+        },
+        {
+          "lead": "Military Orthodox Cathedral in Warsaw",
+          "reason": "Existing in the Military Ordinariate, outside the Warsaw deanery scope."
+        },
+        {
+          "lead": "Other suspected sites in Wawer, Białołęka, Pruszków, Piaseczno, Wilanów and Nowy Modlin",
+          "reason": "No omitted named publicly recurring Polish Orthodox Church venue verified."
+        }
+      ],
+      "publication_note": "No separate chapel phones or emails copied from parent parish records. Seminary's operating site and cultural centre chapel pages are sources and host resources. Use the established nested mapping for [pl-warsaw-deanery, pl-pol-warszawa-praga-katedra-sw-marii-magdaleny, pl-pol-plock-przemienienia-panskiego, pl-pol-warszawa-wola-sw-jana-klimaka] to shard pl-warsaw-bielsk."
     }
   }
 }

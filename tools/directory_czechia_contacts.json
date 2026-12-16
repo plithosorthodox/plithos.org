@@ -1,4 +1,999 @@
 {
+  "cz-cs-ob-brno-ludmila-monastery": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "emails": [
+      "biskup.izaias@seznam.cz",
+      "c_popescu@yahoo.com"
+    ],
+    "phones": [
+      "+420 602 586 094"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Vranovská 849/48",
+      "614 00 Brno-Husovice"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/"
+  },
+  "cz-cs-ob-brno-north-wenceslas": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "parent": "cz-cs-ob-brno-deanery",
+    "emails": [
+      "moravsky.miroslav@gmail.com"
+    ],
+    "phones": [
+      "+420 725 138 273",
+      "+420 773 176 773"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Gorazdova 8",
+      "Brno"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/"
+  },
+  "cz-cs-ob-brno-south-vladimir": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "parent": "cz-cs-ob-brno-deanery",
+    "emails": [
+      "ceban.alexandru@gmail.com"
+    ],
+    "phones": [
+      "+420 776 543 267"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Bednářova 308",
+      "Brno-Heršpice"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/"
+  },
+  "cz-cs-ob-brno-turany-protection": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "parent": "cz-cs-ob-brno-deanery",
+    "emails": [
+      "pmfcz2022@gmail.com"
+    ],
+    "phones": [
+      "+420 608 894 817",
+      "+420 777 451 388"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Karkulínova 8",
+      "Brno-Tuřany"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/"
+  },
+  "cz-cs-ob-brno-wenceslas-cathedral": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/",
+      "https://www.pravoslavbrno.cz/"
+    ],
+    "parent": "cz-cs-ob-brno-deanery",
+    "emails": [
+      "biskup.izaias@seznam.cz"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Gorazdova 8",
+      "Brno"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/",
+    "site": "https://www.pravoslavbrno.cz/"
+  },
+  "cz-cs-ob-brtnice-rastislav": {
+    "parent": "cz-cs-ob-jihlava-wenceslas-ludmila-house",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/",
+      "https://www.pravoslavi.cz/brtnice/"
+    ],
+    "site": "https://www.pravoslavi.cz/brtnice/",
+    "phones": [
+      "+420 722 207 479"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ]
+  },
+  "cz-cs-ob-bruntal-consoler": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "parent": "cz-cs-ob-ostrava-deanery",
+    "emails": [
+      "oros.v@seznam.cz"
+    ],
+    "phones": [
+      "+420 776 228 956"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Dukelská 1",
+      "792 01 Bruntál"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/"
+  },
+  "cz-cs-ob-celechovice-trinity": {
+    "parent": "cz-cs-ob-olomouc-gorazd-cathedral",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Ruská 1",
+      "798 16 Čelechovice na Hané"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/"
+  },
+  "cz-cs-ob-chudobin-cyril-methodius": {
+    "parent": "cz-cs-ob-rimice-ludmila",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Chudobín 72",
+      "783 21 Litovel"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/"
+  },
+  "cz-cs-ob-chudobin-nicholas-chapel": {
+    "parent": "cz-cs-ob-chudobin-cyril-methodius",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Chudobín 72",
+      "783 21 Litovel"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/"
+  },
+  "cz-cs-ob-dolni-kounice-barbara": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/",
+      "https://www.barbora-kounice.cz/"
+    ],
+    "parent": "cz-cs-ob-brno-deanery",
+    "emails": [
+      "dkbarborka@gmail.com"
+    ],
+    "phones": [
+      "+420 733 722 506"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "U sboru 461/1",
+      "Dolní Kounice"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/",
+    "site": "https://www.barbora-kounice.cz/"
+  },
+  "cz-cs-ob-frydek-mistek": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "parent": "cz-cs-ob-ostrava-deanery",
+    "emails": [
+      "orosvasil12@seznam.cz"
+    ],
+    "phones": [
+      "+420 608 873 359"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ]
+  },
+  "cz-cs-ob-hodonin-methodius": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "parent": "cz-cs-ob-brno-deanery",
+    "emails": [
+      "a.skib@seznam.cz"
+    ],
+    "phones": [
+      "+420 733 534 606"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Městský hřbitov, Purkyňova 3526/84",
+      "Hodonín"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/"
+  },
+  "cz-cs-ob-hruba-vrbka": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "parent": "cz-cs-ob-brno-deanery",
+    "emails": [
+      "a.skib@seznam.cz"
+    ],
+    "phones": [
+      "+420 733 534 606"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Hrubá Vrbka 194",
+      "696 73 Hrubá Vrbka"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/"
+  },
+  "cz-cs-ob-hruba-vrbka-gorazd-memorial": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "emails": [
+      "anezurp@seznam.cz"
+    ],
+    "phones": [
+      "+420 606 415 247"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Hrubá Vrbka 194",
+      "696 73 Hrubá Vrbka"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/"
+  },
+  "cz-cs-ob-hruba-vrbka-gorazd-monastery": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "emails": [
+      "biskup.izaias@seznam.cz",
+      "a.skib@seznam.cz"
+    ],
+    "phones": [
+      "+420 608 415 567",
+      "+420 733 534 606"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Hrubá Vrbka 194",
+      "696 73 Hrubá Vrbka"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/"
+  },
+  "cz-cs-ob-jesenik-dormition": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "parent": "cz-cs-ob-ostrava-deanery",
+    "emails": [
+      "kratochvila.libor@seznam.cz"
+    ],
+    "phones": [
+      "+420 731 073 017"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Palackého",
+      "790 01 Jeseník"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/"
+  },
+  "cz-cs-ob-jihlava-holy-spirit-john": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/",
+      "https://pravoslavi.cz/jihlava/"
+    ],
+    "parent": "cz-cs-ob-jihlava-deanery",
+    "emails": [
+      "jihlava4@pravoslavi.cz"
+    ],
+    "phones": [
+      "+420 567 309 264"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Smetanovy sady",
+      "Jihlava"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/",
+    "site": "https://pravoslavi.cz/jihlava/"
+  },
+  "cz-cs-ob-jihlava-wenceslas-ludmila-house": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/",
+      "https://pravoslavi.cz/jihlava/"
+    ],
+    "parent": "cz-cs-ob-jihlava-deanery",
+    "emails": [
+      "jihlava4@pravoslavi.cz"
+    ],
+    "phones": [
+      "+420 567 309 264"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Masarykovo náměstí 4",
+      "586 01 Jihlava"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/",
+    "site": "https://pravoslavi.cz/jihlava/"
+  },
+  "cz-cs-ob-kromeriz-cyril-methodius": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "parent": "cz-cs-ob-brno-deanery",
+    "emails": [
+      "st.dolnicek@seznam.cz",
+      "stehlik.frant@seznam.cz"
+    ],
+    "phones": [
+      "+420 731 046 288",
+      "+420 573 331 880",
+      "+420 602 778 221"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Slovanská 1",
+      "Kroměříž"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/"
+  },
+  "cz-cs-ob-libina-james": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/",
+      "https://libina.pravoslavi.cz/"
+    ],
+    "parent": "cz-cs-ob-olomouc-deanery",
+    "emails": [
+      "pcolibina@seznam.cz"
+    ],
+    "phones": [
+      "+420 608 728 631"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Horní Libina 593/27",
+      "788 05 Libina"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/",
+    "site": "https://libina.pravoslavi.cz/"
+  },
+  "cz-cs-ob-mikulov-nicholas": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/",
+      "https://pravoslavmikulov.wz.cz/"
+    ],
+    "parent": "cz-cs-ob-brno-deanery",
+    "emails": [
+      "flaviu.badelita@seznam.cz"
+    ],
+    "phones": [
+      "+420 723 984 537"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Nádražní 27",
+      "692 01 Mikulov"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/",
+    "site": "https://pravoslavmikulov.wz.cz/"
+  },
+  "cz-cs-ob-milotice-annunciation": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "parent": "cz-cs-ob-ostrava-deanery",
+    "emails": [
+      "oros.v@seznam.cz"
+    ],
+    "phones": [
+      "+420 776 228 956"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ]
+  },
+  "cz-cs-ob-olbramovice-cyril-methodius": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/",
+      "https://pravoslaviolbramovice.estranky.cz/"
+    ],
+    "parent": "cz-cs-ob-jihlava-deanery",
+    "emails": [
+      "cyrilmetodej42@gmail.com"
+    ],
+    "phones": [
+      "+420 733 722 506"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Olbramovice 42",
+      "671 76 Olbramovice"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/",
+    "site": "https://pravoslaviolbramovice.estranky.cz/"
+  },
+  "cz-cs-ob-olomouc-city-gorazd": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "parent": "cz-cs-ob-olomouc-deanery",
+    "emails": [
+      "kukhta@seznam.cz"
+    ],
+    "phones": [
+      "+420 776 825 060",
+      "+420 607 482 410",
+      "+420 776 574 959"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Gorazdovo náměstí",
+      "779 00 Olomouc"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/"
+  },
+  "cz-cs-ob-olomouc-gorazd-cathedral": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "parent": "cz-cs-ob-olomouc-deanery",
+    "emails": [
+      "biskup.izaias@seznam.cz",
+      "kukhta@seznam.cz",
+      "spurnyludek@seznam.cz",
+      "dutko.viktor@gmail.com"
+    ],
+    "phones": [
+      "+420 608 415 567",
+      "+420 776 825 060",
+      "+420 608 747 196",
+      "+421 910 111 283"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Gorazdovo náměstí",
+      "779 00 Olomouc"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/"
+  },
+  "cz-cs-ob-olomouc-gorazd-ii-chapel": {
+    "parent": "cz-cs-ob-olomouc-gorazd-cathedral",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Gorazdovo náměstí",
+      "779 00 Olomouc"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/"
+  },
+  "cz-cs-ob-olomouc-protection-chapel": {
+    "parent": "cz-cs-ob-olomouc-gorazd-cathedral",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Gorazdovo náměstí",
+      "779 00 Olomouc"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/"
+  },
+  "cz-cs-ob-opatov-joachim-anna": {
+    "parent": "cz-cs-ob-jihlava-wenceslas-ludmila-house",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/",
+      "https://pravoslavi.cz/opatov/"
+    ],
+    "site": "https://pravoslavi.cz/opatov/"
+  },
+  "cz-cs-ob-opava-peter-paul": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/",
+      "https://pravoslavi.eu/"
+    ],
+    "parent": "cz-cs-ob-ostrava-deanery",
+    "emails": [
+      "petropavlovskychram@seznam.cz"
+    ],
+    "phones": [
+      "+420 602 262 193"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Hlavní 102",
+      "747 06 Opava-Kylešovice"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/",
+    "site": "https://pravoslavi.eu/",
+    "rank": "Church",
+    "name": "Church of Saints Peter and Paul in Opava-Kylešovice"
+  },
+  "cz-cs-ob-osoblaha-nicholas": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "parent": "cz-cs-ob-ostrava-deanery",
+    "emails": [
+      "kratochvila.libor@seznam.cz"
+    ],
+    "phones": [
+      "+420 731 073 017"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ]
+  },
+  "cz-cs-ob-ostrava-michalkovice-nativity": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "parent": "cz-cs-ob-ostrava-deanery",
+    "emails": [
+      "orosvasil12@seznam.cz"
+    ],
+    "phones": [
+      "+420 608 873 359"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Obecní 2",
+      "Ostrava-Michálkovice"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/"
+  },
+  "cz-cs-ob-ostrava-poruba-george": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "parent": "cz-cs-ob-ostrava-deanery",
+    "emails": [
+      "orosvasil12@seznam.cz"
+    ],
+    "phones": [
+      "+420 608 873 359"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Nábřeží SPB 60/46",
+      "708 00 Ostrava-Poruba"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/"
+  },
+  "cz-cs-ob-ostrava-pustkovec-angels": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/",
+      "https://www.pravoslavni-ostrava.cz/"
+    ],
+    "parent": "cz-cs-ob-ostrava-deanery",
+    "emails": [
+      "miroslav.kudla@centrum.cz"
+    ],
+    "phones": [
+      "+420 737 624 864"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Pustkovecká 357/75",
+      "708 00 Ostrava-Pustkovec"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/",
+    "site": "https://www.pravoslavni-ostrava.cz/"
+  },
+  "cz-cs-ob-prerov-cyril-methodius": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/",
+      "http://www.pravoslavi-prerov.hys.cz/"
+    ],
+    "parent": "cz-cs-ob-olomouc-deanery",
+    "emails": [
+      "libor.raclavsky@seznam.cz"
+    ],
+    "phones": [
+      "+420 601 181 095"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Wilsonova 16",
+      "750 02 Přerov"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/",
+    "site": "http://www.pravoslavi-prerov.hys.cz/"
+  },
+  "cz-cs-ob-prostejov": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "parent": "cz-cs-ob-olomouc-deanery",
+    "emails": [
+      "biskup.izaias@seznam.cz"
+    ],
+    "phones": [
+      "+420 608 415 567"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ]
+  },
+  "cz-cs-ob-rimice-ludmila": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "parent": "cz-cs-ob-olomouc-deanery",
+    "emails": [
+      "1foma@seznam.cz"
+    ],
+    "phones": [
+      "+420 773 558 524"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ]
+  },
+  "cz-cs-ob-stepanov-procopius": {
+    "parent": "cz-cs-ob-unicov-resurrection",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/",
+      "https://stepanov.pravoslavi.cz/"
+    ],
+    "site": "https://stepanov.pravoslavi.cz/"
+  },
+  "cz-cs-ob-stremenicko-wenceslas": {
+    "parent": "cz-cs-ob-rimice-ludmila",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Střemeníčko u Bouzova"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/"
+  },
+  "cz-cs-ob-sudice-wenceslas": {
+    "parent": "cz-cs-ob-opava-peter-paul",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Sudice"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/"
+  },
+  "cz-cs-ob-sumperk-holy-spirit": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "parent": "cz-cs-ob-olomouc-deanery",
+    "emails": [
+      "1foma@seznam.cz"
+    ],
+    "phones": [
+      "+420 773 558 524",
+      "+420 702 155 743"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "K. H. Máchy",
+      "787 01 Šumperk"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/"
+  },
+  "cz-cs-ob-svitavy-george": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "parent": "cz-cs-ob-olomouc-deanery",
+    "emails": [
+      "prot.kolar@seznam.cz"
+    ],
+    "phones": [
+      "+420 736 617 278",
+      "+420 605 771 132",
+      "+420 739 438 065"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Nádražní, u hřbitova",
+      "Svitavy"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/"
+  },
+  "cz-cs-ob-trebic-wenceslas-ludmila": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/",
+      "https://pravoslavi.cz/trebic/"
+    ],
+    "parent": "cz-cs-ob-jihlava-deanery",
+    "emails": [
+      "jakob.rojek@seznam.cz"
+    ],
+    "phones": [
+      "+420 606 527 216"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Gorazdovo náměstí 2",
+      "674 01 Třebíč"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/",
+    "site": "https://pravoslavi.cz/trebic/"
+  },
+  "cz-cs-ob-uhersky-brod-george": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "parent": "cz-cs-ob-brno-deanery",
+    "emails": [
+      "oleg.muntean@seznam.cz"
+    ],
+    "phones": [
+      "+420 730 167 555"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Prakšická, u hvězdárny",
+      "Uherský Brod"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/"
+  },
+  "cz-cs-ob-unicov-resurrection": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/",
+      "https://unicov.pravoslavi.cz/"
+    ],
+    "parent": "cz-cs-ob-olomouc-deanery",
+    "emails": [
+      "pcounicov@seznam.cz"
+    ],
+    "phones": [
+      "+420 608 728 631"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Městský hřbitov",
+      "Uničov"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/",
+    "site": "https://unicov.pravoslavi.cz/"
+  },
+  "cz-cs-ob-vilemov-dormition-monastery": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "emails": [
+      "igumenka.alexie@seznam.cz"
+    ],
+    "phones": [
+      "+420 608 838 994"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Vilémov u Litovle 159",
+      "783 23 Vilémov"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/"
+  },
+  "cz-cs-ob-zdar": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/",
+      "https://www.pravoslavi.cz/zdar/"
+    ],
+    "parent": "cz-cs-ob-jihlava-deanery",
+    "emails": [
+      "pmfcz2022@gmail.com",
+      "ob-eparchie-urad@seznam.cz"
+    ],
+    "phones": [
+      "+420 608 894 817",
+      "+420 585 224 883"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Horní",
+      "Žďár nad Sázavou"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/",
+    "site": "https://www.pravoslavi.cz/zdar/",
+    "name": "Holy Trinity Orthodox Church in Žďár nad Sázavou",
+    "rank": "Church"
+  },
+  "cz-cs-ob-zlin-ivan": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/",
+      "https://pravoslavi.cz/zlin/"
+    ],
+    "parent": "cz-cs-ob-brno-deanery",
+    "emails": [
+      "stehlik.frant@seznam.cz"
+    ],
+    "phones": [
+      "+420 573 331 880",
+      "+420 602 778 221"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "site": "https://pravoslavi.cz/zlin/"
+  },
+  "cz-cs-ob-znojmo-rastislav": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.ob-eparchie.cz/schematismus/",
+      "https://www.pravoslavi.cz/znojmo/"
+    ],
+    "parent": "cz-cs-ob-jihlava-deanery",
+    "emails": [
+      "biskup.izaias@seznam.cz"
+    ],
+    "phones": [
+      "+420 608 415 567",
+      "+420 739 124 011",
+      "+420 776 051 929"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ob-eparchie.cz/schematismus/"
+    ],
+    "address": [
+      "Náměstí Kpt. Otmara Chlupa",
+      "669 02 Znojmo"
+    ],
+    "address_source": "https://www.ob-eparchie.cz/schematismus/",
+    "site": "https://www.pravoslavi.cz/znojmo/"
+  },
   "cz-cs-prague-beroun": {
     "name": "Orthodox Parish of the Annunciation of the Most Holy Theotokos in Beroun",
     "local": "Pravoslavná církevní obec v Berouně",
@@ -55,6 +1050,34 @@
     "checked": "2026-12-16",
     "contact_checked": "2026-12-16"
   },
+  "cz-cs-prague-frantiskovy-lazne": {
+    "name": "Orthodox Parish of Saint Olga in Františkovy Lázně",
+    "local": "Pravoslavná církevní obec ve Františkových Lázních",
+    "seat": "Františkovy Lázně",
+    "locality": "Františkovy Lázně",
+    "address": [
+      "Kollárova 8",
+      "351 01 Františkovy Lázně"
+    ],
+    "address_source": "https://www.pravoslavi-frlazne.com/kontakt",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx",
+      "https://www.pravoslavi-frlazne.com/kontakt",
+      "https://www.pravoslavi-frlazne.com/"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://www.pravoslavi-frlazne.com/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.pravoslavi-frlazne.com/kontakt"
+    ],
+    "phones": [
+      "+420 773 660 205"
+    ],
+    "emails": [
+      "svata.olga@seznam.cz"
+    ]
+  },
   "cz-cs-prague-horsovsky-tyn": {
     "name": "Orthodox Parish of Saint Nicholas in Horšovský Týn",
     "local": "Pravoslavná církevní obec v Horšovském Týně",
@@ -82,6 +1105,50 @@
     ],
     "checked": "2026-12-16",
     "contact_checked": "2026-12-16"
+  },
+  "cz-cs-prague-lesna": {
+    "name": "Orthodox Parish of Saint Nicholas in Lesná",
+    "local": "Pravoslavná církevní obec v Lesné",
+    "seat": "Lesná",
+    "locality": "Lesná",
+    "address": [
+      "Kostel sv. Mikuláše, Lesná",
+      "347 01 Lesná"
+    ],
+    "address_source": "https://ceskymlesem.eu/lesna-kostel-sv-mikulase.html",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx",
+      "https://www.tachovskafarnost.eu/",
+      "https://ceskymlesem.eu/lesna-kostel-sv-mikulase.html"
+    ],
+    "checked": "2026-12-16"
+  },
+  "cz-cs-prague-marianske-lazne": {
+    "name": "Orthodox Parish of Saint Vladimir in Mariánské Lázně",
+    "local": "Pravoslavná církevní obec v Mariánských Lázních",
+    "seat": "Mariánské Lázně",
+    "locality": "Mariánské Lázně",
+    "address": [
+      "Ruská 347/9",
+      "353 01 Mariánské Lázně"
+    ],
+    "address_source": "https://www.muml.cz/mesto/cirkve-ve-meste/pravoslavna/",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=1220&str_zpet=Seznam_CPO.aspx",
+      "https://www.muml.cz/mesto/cirkve-ve-meste/pravoslavna/",
+      "https://www.marianskelazne.cz/pravoslavna-cirkev/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.marianskelazne.cz/pravoslavna-cirkev/"
+    ],
+    "phones": [
+      "+420 354 625 010"
+    ],
+    "emails": [
+      "jos.hau@tiscali.cz"
+    ]
   },
   "cz-cs-prague-melnik": {
     "name": "Orthodox Parish of Saint Ludmila in Mělník",
@@ -111,6 +1178,23 @@
     "checked": "2026-12-16",
     "contact_checked": "2026-12-16"
   },
+  "cz-cs-prague-milire": {
+    "name": "Orthodox Parish of Saints Peter and Paul in Milíře",
+    "local": "Pravoslavná církevní obec v Milířích",
+    "seat": "Milíře",
+    "locality": "Milíře",
+    "address": [
+      "Kostel sv. Petra a Pavla, Milíře",
+      "347 01 Milíře"
+    ],
+    "address_source": "https://www.obec-milire.cz/aktualne-1/kalendar-akci/?categ=138",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx",
+      "https://www.tachovskafarnost.eu/",
+      "https://www.obec-milire.cz/aktualne-1/kalendar-akci/?categ=138"
+    ],
+    "checked": "2026-12-16"
+  },
   "cz-cs-prague-mlada-boleslav": {
     "name": "Orthodox Parish of Saint Barbara in Mladá Boleslav",
     "local": "Pravoslavná církevní obec v Mladé Boleslavi",
@@ -138,6 +1222,33 @@
     ],
     "checked": "2026-12-16",
     "contact_checked": "2026-12-16"
+  },
+  "cz-cs-prague-plzen": {
+    "name": "Orthodox Parish of Saint Anne in Plzeň",
+    "local": "Pravoslavná církevní obec v Plzni",
+    "seat": "Plzeň",
+    "locality": "Plzeň",
+    "address": [
+      "Chrám svaté Anny, Bezručova",
+      "301 00 Plzeň"
+    ],
+    "address_source": "https://www.rkfp.cz/cs/bohosluzby-pro-ukrajince",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=1225&str_zpet=Seznam_CPO.aspx",
+      "https://www.rkfp.cz/cs/bohosluzby-pro-ukrajince",
+      "https://www.nockostelu.cz/kostel/262/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.rkfp.cz/cs/bohosluzby-pro-ukrajince"
+    ],
+    "phones": [
+      "+420 777 839 776"
+    ],
+    "emails": [
+      "prot.jan@volny.cz"
+    ]
   },
   "cz-cs-prague-prague-1-iii": {
     "name": "Parish of the Annunciation of the Most Holy Theotokos in Prague-Albertov",
@@ -366,6 +1477,89 @@
     "contact_checked": "2026-12-16",
     "services": [
       "Slujbele sunt săvârşite în limba română. Sâmbăta la 18:00 Vecernia, duminica la 09:00 Sfânta Liturghie. Acces pe jos dinspre Pod Akáty."
+    ]
+  },
+  "cz-cs-prague-rokycany": {
+    "name": "Orthodox Parish of the Holy Trinity in Rokycany",
+    "local": "Pravoslavná církevní obec v Rokycanech",
+    "seat": "Rokycany",
+    "locality": "Rokycany",
+    "address": [
+      "Chrám Nejsvětější Trojice, Plzeňská",
+      "337 01 Rokycany"
+    ],
+    "address_source": "https://mesto-rokycany.cz/index.php?page=atrakce-detail&slug=kostel-nejsvetejsi-trojice",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/detail_cpo.aspx?id_subj=1230&str_zpet=Podminky.aspx",
+      "https://mesto-rokycany.cz/index.php?page=atrakce-detail&slug=kostel-nejsvetejsi-trojice",
+      "https://isad.npu.cz/rokycany-kostel-nejsvetejsi-trojice-7907"
+    ],
+    "checked": "2026-12-16"
+  },
+  "cz-cs-prague-sokolov": {
+    "name": "Orthodox Parish of the Holy Trinity in Sokolov",
+    "local": "Pravoslavná církevní obec v Sokolově",
+    "seat": "Sokolov",
+    "locality": "Sokolov",
+    "address": [
+      "Komenského 113",
+      "356 01 Sokolov"
+    ],
+    "address_source": "https://www.pravoslavi.info/inpage/kontakt/",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=8148&str_zpet=Seznam_CPO.aspx",
+      "https://www.pravoslavi.info/inpage/kontakt/",
+      "https://www.pravoslavi.info/inpage/aktualni-prehled-bohosluzeb/"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://www.pravoslavi.info/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.pravoslavi.info/inpage/kontakt/"
+    ],
+    "phones": [
+      "+420 723 091 446"
+    ]
+  },
+  "cz-cs-prague-tachov": {
+    "name": "Orthodox Parish of Saint Mary Magdalene in Tachov",
+    "local": "Pravoslavná církevní obec v Tachově",
+    "seat": "Tachov",
+    "locality": "Tachov",
+    "address": [
+      "Kostel sv. Máří Magdalény, třída Míru",
+      "347 01 Tachov"
+    ],
+    "address_source": "https://www.tachov-mesto.cz/rfile/59784/#page=15",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Vypis_uplny_cpo.aspx?id_subj=1234&str_zpet=Detail_cpo.aspx",
+      "https://www.tachovskafarnost.eu/",
+      "https://www.tachov-mesto.cz/rfile/59784/#page=15"
+    ],
+    "checked": "2026-12-16"
+  },
+  "cz-ru-karlovy-vary-peter-paul-metochion": {
+    "site": "https://podvorie.cz/",
+    "address": [
+      "Krále Jiřího 2c",
+      "360 01 Karlovy Vary"
+    ],
+    "address_source": "https://podvorie.cz/kontakty/",
+    "sources": [
+      "https://podvorie.cz/kontakty/",
+      "https://podvorie.cz/",
+      "https://mospat.ru/en/news/45656/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://podvorie.cz/kontakty/"
+    ],
+    "phones": [
+      "+420 353 223 451"
+    ],
+    "emails": [
+      "podvorie.karlovyvary@gmail.com"
     ]
   }
 }
