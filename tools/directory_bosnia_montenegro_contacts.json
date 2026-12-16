@@ -1998,6 +1998,29 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-monastery-manastir-gavrilovo-popovo-polje": {
+    "name": "Gavrilovo Monastery",
+    "local": "Манастир Гаврилово",
+    "seat": "Popovo Polje, Brčko District",
+    "address": [
+      "Popovo Polje",
+      "Brčko District",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-gavrilovo-popovo-polje",
+      "https://www.eparhijazt.com/vijesti/bogosluzena/mitropolit-fotije-sluzio-svetu-arhijerejsku-liturgiju-u-manastiru-gavrilovo-kod-brckog"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 245 721"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-gavrilovo-popovo-polje"
+    ],
+    "contact_checked": "2026-12-16",
+    "notes": "Monastery church of the Synaxis of the Archangel Gabriel. Liturgical services take place while construction continues."
+  },
   "ba-sr-zt-monastery-manastir-krstova-gora": {
     "name": "Holy Cross Monastery at Krstova Gora",
     "local": "Манастир Часног Крста на Крстовој гори",
@@ -2091,6 +2114,355 @@
       "https://www.eparhijazt.com/manastiri/manastir-svete-matrone-moskovske"
     ],
     "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-101": {
+    "name": "Grčica Second Parish of Saint Paraskeva",
+    "local": "Брчко (Грчица) 2. парохија",
+    "seat": "Grčica, Brčko",
+    "parent": "ba-sr-zt-brcko-deanery",
+    "address": [
+      "Prote Mateje Nenadovića 2",
+      "76100 Brčko",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-grcica-2-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 959 302",
+      "+387 49 217 633"
+    ],
+    "emails": [
+      "zaric_m@mail.ru"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-grcica-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-102": {
+    "name": "Donji Brezik First Parish of the Ascension",
+    "local": "Доњобрезичка прва",
+    "seat": "Donji Brezik, Brčko",
+    "parent": "ba-sr-zt-brcko-deanery",
+    "address": [
+      "Josipa Eugena Tomića 1a",
+      "76100 Brčko",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/donjobrezicka-prva"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 669 355"
+    ],
+    "emails": [
+      "vujadinbrcko@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/donjobrezicka-prva"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-104": {
+    "name": "Donji Brezik Second Parish of the Ascension",
+    "local": "Доњобрезичка друга",
+    "seat": "Donji Brezik, Brčko",
+    "parent": "ba-sr-zt-brcko-deanery",
+    "address": [
+      "M. M. Mehmedovića 24",
+      "Brčko",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/donjobrezicka-druga"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 531 770"
+    ],
+    "emails": [
+      "draganpopovic77@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/donjobrezicka-druga"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-105": {
+    "name": "Kolobara and Grbavica First Parish of Saint Kyriaki",
+    "local": "Брчко (Колобара - Грбавица) 1. парохија",
+    "seat": "Kolobara, Brčko",
+    "parent": "ba-sr-zt-brcko-deanery",
+    "address": [
+      "Bolnička 3",
+      "Brčko",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-kolobara-grbavica-1-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 521 411",
+      "+387 49 217 723"
+    ],
+    "emails": [
+      "cirkovicbrcko@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-kolobara-grbavica-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-107": {
+    "name": "Kolobara and Grbavica Second Parish of Saint Kyriaki",
+    "local": "Брчко (Колобара - Грбавица) 2. парохија",
+    "seat": "Kolobara, Brčko",
+    "parent": "ba-sr-zt-brcko-deanery",
+    "address": [
+      "Bolnička 3",
+      "76000 Brčko",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-kolobara-grbavica-2-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 086 012"
+    ],
+    "emails": [
+      "zelko.durica@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-kolobara-grbavica-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-108": {
+    "name": "Lončari and Vučilovac Parish",
+    "local": "Лончарско - вучиловачка",
+    "seat": "Lončari, Donji Žabar",
+    "parent": "ba-sr-zt-brcko-deanery",
+    "address": [
+      "Lončarska 2",
+      "76278 Lončari",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/loncarsko-vucilovacka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 043 149",
+      "+387 54 861 003"
+    ],
+    "emails": [
+      "nikola.pekic@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/loncarsko-vucilovacka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-110": {
+    "name": "Mrtvica Parish",
+    "local": "Мртвичка",
+    "seat": "Mrtvica, Lopare",
+    "parent": "ba-sr-zt-brcko-deanery",
+    "address": [
+      "Mrtvica bb",
+      "75247 Koraj",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/mrtvicka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 470 232",
+      "+387 55 676 049"
+    ],
+    "emails": [
+      "krstanovicbojan@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/mrtvicka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-112": {
+    "name": "Obudovac Second Parish of the Nativity of the Theotokos",
+    "local": "Обудовац - Храм Рођења Пресвете Богородице 2. парохија",
+    "seat": "Obudovac, Šamac",
+    "parent": "ba-sr-zt-brcko-deanery",
+    "address": [
+      "Obudovac bb",
+      "76235 Obudovac",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/obudovac-hram-rodjenja-presvete-bogorodice-2-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 373 972"
+    ],
+    "emails": [
+      "branko86spc@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/obudovac-hram-rodjenja-presvete-bogorodice-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-114": {
+    "name": "Obudovac First Parish of the Nativity of the Theotokos",
+    "local": "Обудовац - Храм Рођења Пресвете Богородице 1. парохија",
+    "seat": "Obudovac, Šamac",
+    "parent": "ba-sr-zt-brcko-deanery",
+    "address": [
+      "Obudovac bb",
+      "76235 Obudovac",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/obudovac-hram-rodjenja-presvete-bogorodice-1-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 666 909"
+    ],
+    "emails": [
+      "danijelpecic61@gmail.com",
+      "parohijaobudovac@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/obudovac-hram-rodjenja-presvete-bogorodice-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-115": {
+    "name": "Piperci Parish",
+    "local": "Пиперачка",
+    "seat": "Piperci, Bijeljina",
+    "parent": "ba-sr-zt-brcko-deanery",
+    "address": [
+      "Piperci 20",
+      "76325 Vršani",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/piperacka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 597 773",
+      "+387 55 375 198"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/piperacka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-117": {
+    "name": "Porebrice Parish",
+    "local": "Поребричка",
+    "seat": "Porebrice, Pelagićevo",
+    "parent": "ba-sr-zt-brcko-deanery",
+    "address": [
+      "Put poginulih boraca 15",
+      "Porebrice",
+      "76256 Pelagićevo",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/porebricka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 310 176"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/porebricka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-119": {
+    "name": "Potočari and Brezik Parish",
+    "local": "Поточарско - брезичка",
+    "seat": "Potočari, Brčko District",
+    "parent": "ba-sr-zt-brcko-deanery",
+    "address": [
+      "Potočari bb",
+      "76000 Brčko",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/potocarsko-brezicka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 610 695",
+      "+387 49 312 212"
+    ],
+    "emails": [
+      "protacomihajlovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/potocarsko-brezicka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-121": {
+    "name": "Ražljevo Parish",
+    "local": "Ражљевачка",
+    "seat": "Ražljevo, Brčko District",
+    "parent": "ba-sr-zt-brcko-deanery",
+    "address": [
+      "Ražljevo bb",
+      "76218 Ražljevo",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/razljevacka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 996 388"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/razljevacka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-123": {
+    "name": "Čović Polje and Donji Žabar Parish",
+    "local": "Човићпољско - доњожабарска",
+    "seat": "Donji Žabar",
+    "parent": "ba-sr-zt-brcko-deanery",
+    "address": [
+      "Prote Stevana Avramovića 6",
+      "76273 Donji Žabar",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/covicpoljsko-donjozabarska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 680 906"
+    ],
+    "emails": [
+      "covicpdonjozparohija@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/covicpoljsko-donjozabarska"
+    ],
+    "contact_checked": "2026-12-16"
   },
   "ba-sr-zt-parish-126": {
     "name": "Brestovo Parish",
@@ -5786,6 +6158,32 @@
     ],
     "checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-4635": {
+    "name": "Srpska Varoš Fourth Parish of the Dormition",
+    "local": "Брчко (Српска варош) 4. парохија",
+    "seat": "Srpska Varoš, Brčko",
+    "parent": "ba-sr-zt-brcko-deanery",
+    "address": [
+      "Jovana Dučića 6",
+      "76100 Brčko",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-srpska-varos-4-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 613 595",
+      "+387 49 217 305"
+    ],
+    "emails": [
+      "miodragt69@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-srpska-varos-4-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-4636": {
     "parent": "ba-sr-zt-doboj-deanery",
     "name": "Doboj Third Parish of Saints Peter and Paul",
@@ -5886,6 +6284,56 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-4831": {
+    "name": "Grčica Third Parish of Saint Paraskeva",
+    "local": "Брчко (Грчица) 3. парохија",
+    "seat": "Grčica, Brčko",
+    "parent": "ba-sr-zt-brcko-deanery",
+    "address": [
+      "Prote Mateje Nenadovića 2",
+      "76100 Brčko",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-grcica-3-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 218 902"
+    ],
+    "emails": [
+      "protoaleksandar@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-grcica-3-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-4832": {
+    "name": "Grčica Fourth Parish of Saint Paraskeva",
+    "local": "Брчко (Грчица) 4. парохија",
+    "seat": "Grčica, Brčko",
+    "parent": "ba-sr-zt-brcko-deanery",
+    "address": [
+      "Prote Mateje Nenadovića 2",
+      "76100 Brčko",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-grcica-4-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 648 209"
+    ],
+    "emails": [
+      "zaricd76@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-grcica-4-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-4854": {
     "parent": "ba-sr-zt-doboj-deanery",
     "name": "Doboj Fourth Parish of Saints Peter and Paul",
@@ -5956,6 +6404,254 @@
     ],
     "contact_sources": [
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/derventa-saborni-hram-uspenja-presvete-bogorodice-4-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-81": {
+    "name": "Bosanska Bijela Parish",
+    "local": "Босанско - бијелска",
+    "seat": "Bijela, Brčko District",
+    "parent": "ba-sr-zt-brcko-deanery",
+    "address": [
+      "Porebrice bb",
+      "76256 Pelagićevo",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/bosansko-bijelska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 310 176"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/bosansko-bijelska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-83": {
+    "name": "Brezovo Polje Parish",
+    "local": "Брезовопољска",
+    "seat": "Brezovo Polje, Brčko District",
+    "parent": "ba-sr-zt-brcko-deanery",
+    "address": [
+      "Brezovo Polje bb",
+      "76216 Brezovo Polje",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brezovopoljska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 620 604"
+    ],
+    "emails": [
+      "zeljkomatic21@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brezovopoljska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-86": {
+    "name": "Srpska Varoš First Parish of the Dormition",
+    "local": "Брчко (Српска варош) 1. парохија",
+    "seat": "Srpska Varoš, Brčko",
+    "parent": "ba-sr-zt-brcko-deanery",
+    "address": [
+      "Jovana Dučića 6",
+      "76100 Brčko",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-srpska-varos-1-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 153 921",
+      "+387 49 217 305"
+    ],
+    "emails": [
+      "crkvenaopstinabrcko@gmail.com",
+      "jeftic@mail.ru"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-srpska-varos-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-88": {
+    "name": "Srpska Varoš Second Parish of the Dormition",
+    "local": "Брчко (Српска варош) 2. парохија",
+    "seat": "Srpska Varoš, Brčko",
+    "parent": "ba-sr-zt-brcko-deanery",
+    "address": [
+      "Jovana Dučića 6",
+      "76000 Brčko",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-srpska-varos-2-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 665 065",
+      "+387 49 217 305"
+    ],
+    "emails": [
+      "djezdic@teol.net"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-srpska-varos-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-89": {
+    "name": "Srpska Varoš Third Parish of the Dormition",
+    "local": "Брчко (Српска варош) 3. парохија",
+    "seat": "Srpska Varoš, Brčko",
+    "parent": "ba-sr-zt-brcko-deanery",
+    "address": [
+      "Jovana Dučića 6",
+      "76100 Brčko",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-srpska-varos-3-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 517 240"
+    ],
+    "emails": [
+      "ilijaf5@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-srpska-varos-3-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-91": {
+    "name": "Buzekara Parish",
+    "local": "Бузекарачка",
+    "seat": "Buzekara, Brčko District",
+    "parent": "ba-sr-zt-brcko-deanery",
+    "address": [
+      "Buzekara bb",
+      "76218 Ražljevo",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/buzekaracka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 759 818",
+      "+387 49 331 202"
+    ],
+    "emails": [
+      "svesteniknemanjajokic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/buzekaracka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-93": {
+    "name": "Bukvik Parish",
+    "local": "Буквичка",
+    "seat": "Bukvik, Brčko District",
+    "parent": "ba-sr-zt-brcko-deanery",
+    "address": [
+      "Porebrice bb",
+      "76256 Pelagićevo",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/bukvicka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 310 176"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/bukvicka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-95": {
+    "name": "Pelagićevo First Parish of Saint Elijah",
+    "local": "Пелагићево - Храм светог пророка Илије 1. парохија",
+    "seat": "Pelagićevo",
+    "parent": "ba-sr-zt-brcko-deanery",
+    "address": [
+      "Trg palih boraca Otadžbinskog rata 7",
+      "76246 Pelagićevo",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/pelagicevo-hram-svetog-proroka-ilije-1-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 609 414",
+      "+387 54 810 020"
+    ],
+    "emails": [
+      "crkvapelagicevo@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/pelagicevo-hram-svetog-proroka-ilije-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-97": {
+    "name": "Pelagićevo Second Parish of Saint Elijah",
+    "local": "Пелагићево - Храм светог пророка Илије 2. парохија",
+    "seat": "Pelagićevo",
+    "parent": "ba-sr-zt-brcko-deanery",
+    "address": [
+      "Trg palih boraca Otadžbinskog rata 7",
+      "76246 Pelagićevo",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/pelagicevo-hram-svetog-proroka-ilije-2-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 622 413",
+      "+387 54 810 021"
+    ],
+    "emails": [
+      "crkvapelagicevo@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/pelagicevo-hram-svetog-proroka-ilije-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-99": {
+    "name": "Grčica First Parish of Saint Paraskeva",
+    "local": "Брчко (Грчица) 1. парохија",
+    "seat": "Grčica, Brčko",
+    "parent": "ba-sr-zt-brcko-deanery",
+    "address": [
+      "Prote Mateje Nenadovića 2",
+      "76100 Brčko",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-grcica-1-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 514 627",
+      "+387 49 231 600"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-grcica-1-parohija"
     ],
     "contact_checked": "2026-12-16"
   },

@@ -7,7 +7,7 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 324,
+    "total": 403,
     "contacts": 0,
     "ge-zugdidi": 50,
     "ge-poti": 13,
@@ -15,7 +15,7 @@
     "ge-khoni": 8,
     "ge-shemokmedi": 26,
     "ge-vani": 14,
-    "ge-chiatura": 20
+    "ge-chiatura": 99
   },
   "candidates": [
     {
@@ -590,6 +590,153 @@
         {
           "place": "Chiatura and Sachkhere",
           "evidence": "The same guide covers additional completed churches and documented projects. Where construction, unknown dedication, access on school/clinic property, or confusion between similarly named churches is unresolved, hold for the next audit."
+        }
+      ]
+    },
+    "ge-chiatura-second": {
+      "v": 1,
+      "parent": "ge-chiatura",
+      "checked": "2026-12-16",
+      "packets": [
+        "ge-chiatura-second-ready.json"
+      ],
+      "scope": "22 further churches from the current-worship sources and the 2023 assigned-clergy listings. The eparchy published a March 2026 service schedule for seven named churches. Six are new here; the Sareki Nativity source was upgraded. Where the 2023 source names a completed and separately dedicated church under active clergy but no exact timetable or visitor address exists, only the dedication and settlement are recorded.",
+      "notes": [
+        {
+          "place": "Rgani and Navardzeti",
+          "evidence": "Schedule proves an active Saint George church in each locality. The guide names two historical structures apiece. Represent the one currently documented operating parish under its plain church name. Separate duplicate names and assumed street addresses are held pending precise modern identification."
+        },
+        {
+          "place": "Koreti",
+          "evidence": "The currently scheduled Holy Trinity church is distinct from the newly consecrated Thomas Sunday church and the periodically served Saint George church in Uderdzi."
+        },
+        {
+          "place": "Chikha",
+          "evidence": "The guide describes two Trinity structures; the public directory and modern sources identify a single current main Trinity parish. Do not add a second church of the same dedication until current worship is explicit."
+        },
+        {
+          "place": "Kveda Khevi",
+          "evidence": "The archive distinguishes separate, completed Dormition and Saints Peter and Paul churches under its assigned monastic priest."
+        },
+        {
+          "place": "Ivantsminda",
+          "evidence": "John the Baptist parish is separately identified in the roster. No institutional phone or episcopal address copied down to this parish from the Synod listing."
+        },
+        {
+          "place": "Etseri",
+          "evidence": "Named modern Saint George church in Chiatura municipality per the 2023 guide. Historical Saviour Church in Jvar Etseri is a separate local dedication and not asserted here."
+        }
+      ],
+      "held": [
+        {
+          "place": "Usakhelo",
+          "evidence": "Two buildings share the dedication Saint George. Explicit current venues must be distinguished by the 2023 neighborhoods from visitor map evidence. Historic Archangels temple awaits restoration."
+        },
+        {
+          "place": "Korbouli",
+          "evidence": "One active parish covers multiple Saint George dedications and outlying neighborhoods. Confirm current geographic dedications through direct use and a civic or geographic source before distinguishing additional same-name rows."
+        }
+      ]
+    },
+    "ge-chiatura-third": {
+      "v": 1,
+      "parent": "ge-chiatura",
+      "checked": "2026-12-16",
+      "packets": [
+        "ge-chiatura-third-ready.json"
+      ],
+      "scope": "27 completed or restored, named rural sites in the 2023 guide's current clergy assignments. Many use one direct source only. Identities and locations were carried with the degree of precision that source actually gives. No present phone, email or street address was verified in this increment.",
+      "notes": [
+        {
+          "place": "Gorijvari",
+          "evidence": "The guide distinguishes the named seventeenth-century Sachkhere church restored in the 1990s from a similarly dedicated wooden church with unspecified establishment. One independently featured site retained. The ruined Dormition church stays out."
+        },
+        {
+          "place": "Dunta",
+          "evidence": "The assignment and completed restoration are recorded. Dedication is singular Holy Archangel in the source, without guessing an individual name."
+        },
+        {
+          "place": "Ekhvevi",
+          "evidence": "The source gives the Theotokos title only. Do not supply a narrower feast dedication or historic foundation as a current distinct monastic entity."
+        },
+        {
+          "place": "Beretisa",
+          "evidence": "Two distinct Saint George and Saint Nicholas church bodies explicitly named under the same priest. No parent business or personal detail inferred."
+        },
+        {
+          "place": "Khreiti",
+          "evidence": "The guide explicitly distinguishes current Saint Nino church. Multiple Saint George location/dedication candidates in the same general settlement remain separate audit leads."
+        },
+        {
+          "place": "Merevi",
+          "evidence": "Ministry and villagers restored the exact named church for worship in 2018, distinct from any ruined predecessor photographs."
+        },
+        {
+          "place": "Rgani",
+          "evidence": "Current 2026 services establish the Saint George identity already in the preceding packet. The Ornomeri district Mother of God church is separately named, completed and assigned in the 2023 roster."
+        }
+      ],
+      "held": [
+        {
+          "place": "Sacred hospital, education and military sites",
+          "evidence": "Chapels in the Sachkhere Medical Centre and mountain military school are identified by dedication, but no general public access or independent worship schedule was verified. Do not transfer institutional medical or military contact information to churches."
+        },
+        {
+          "place": "Bazaleti, Bajiti, Zedargani, Sarkveletubani and Tsinsopeli",
+          "evidence": "Unconsecrated, incomplete or site ambiguity holds remain active until a current dedication or new service report supplies a reason to add. The printed guide labels incomplete work explicitly."
+        }
+      ]
+    },
+    "ge-chiatura-fourth": {
+      "v": 1,
+      "parent": "ge-chiatura",
+      "checked": "2026-12-16",
+      "packets": [
+        "ge-chiatura-fourth-ready.json"
+      ],
+      "scope": "Thirty remaining distinct, completed venues from the 2023 assigned-clergy guide and 2025 direct Patriarchate evidence. Physical access beyond the site/location a source identifies and current visitor hours were not inferred. No new public institutional phones, emails or street addresses verified.",
+      "notes": [
+        {
+          "place": "Korbouli",
+          "evidence": "The 2025 April 27 ordination report names Thomas Sunday Church as the site and Saint Gabriel Kikodze Church as the separate ministry placement. The 2023 guide differentiates the ten completed venues through both settlement district and distinct dedications. Keep the ruins at Old Zarnali out."
+        },
+        {
+          "place": "Korbouli Saint George churches",
+          "evidence": "Lower and Upper Dzlevis, Zarnali and Sisvadzeebi are separate worship sites. The 1875 founding from the direct reporting and 2023 guide both identify Lower Dzlevis. Zarnali's restored church is distinct from the old ruins."
+        },
+        {
+          "place": "Gamoghma Argveti",
+          "evidence": "Guide says the former Saint George church was dedicated to the Dormition following restoration, so the currently recorded name is Dormition. It separately mentions an unidentified consecrated 2006 church for which further exact identity evidence is needed."
+        },
+        {
+          "place": "Chalovani and Tsmani",
+          "evidence": "The standing parish churches and the separately named newer Bukilauri and Sakoria cemetery chapels are distinguished in the guide. No chapel phone or guessed entrance supplied."
+        },
+        {
+          "place": "Mghvimevi",
+          "evidence": "Roster explicitly gives the village's Saint George church, completed 1998-2006, a different parish body from Chiatura's Mghvimevi convent. The village's damaged Saint Barbara church is held."
+        },
+        {
+          "place": "Tkemlovani",
+          "evidence": "Printed source directly confirms ministry appointments and renewal of divine services from 2010. Didi and Patara Chkhirauli similarly have separate, assigned and restored Saint George churches in different villages."
+        }
+      ],
+      "held": [
+        {
+          "place": "Korbouli archive",
+          "evidence": "The parish social mirror is not reliable for direct visitor phone, and its linked Facebook entry did not expose public role contacts without a gate. The 2024 local newspaper index responded with a dead PDF route. Neither was needed for the evidence used."
+        },
+        {
+          "place": "Tskhruqveti, Sveri, Zedubani, Tiri, Zekvetsa and other unresolved villages",
+          "evidence": "Some 2023 entries use ambiguous building restoration or duty location wording. Keep worship/service confirmation, safe access and separate dedicatees in audit pending newer evidence."
+        },
+        {
+          "place": "Jalaurta, Khvani and further damaged sites",
+          "evidence": "Exclude sites described as unusable, awaiting repairs or disambiguation even where a memorial or ruins are mapped, including the ruined Khvani Thomas Sunday and the patron sites at unidentified locations."
+        },
+        {
+          "place": "Chorvila",
+          "evidence": "A Saviour church is described as Resurrection by the 2023 guide and Transfiguration elsewhere. Keep the separate verified Thirteen Assyrian Fathers and Saint Marina entries. Require an independent current source before establishing a definite narrower dedication."
         }
       ]
     }

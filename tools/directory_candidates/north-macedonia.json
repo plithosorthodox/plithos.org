@@ -14,7 +14,7 @@
     "mk-prespa-pelagonia": 13,
     "mk-skopje": 112,
     "mk-strumica": 11,
-    "mk-tetovo-gostivar": 7,
+    "mk-tetovo-gostivar": 24,
     "total": 510
   },
   "candidates": [
@@ -888,6 +888,28 @@
           "name": "Maleshevo Deanery",
           "source": "https://sitel.com.mk/osvetena-crkvata-sveti-ilija-vo-pehchevsko-spikovo",
           "reason": "The parish consecration identifies this deanery at the time. Current organization details require confirmation."
+        }
+      ]
+    },
+    "mk-tetovo-gostivar-2026": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "scope": "Tetovo and Gostivar episcopal notices and public cathedral contact",
+      "held": [
+        {
+          "name": "Transfiguration monastery in Gostivar",
+          "source": "https://tge.mk/preobrazenie-gospodovo",
+          "reason": "The current eparchial notice identifies the temple as under construction."
+        },
+        {
+          "name": "Gostivar Deanery",
+          "source": "https://tge.mk/eparhija/all",
+          "reason": "Keep the documented Gostivar churches with the eparchy pending a current explicit roster of any subordinate office."
+        },
+        {
+          "name": "Baltepe independent monastic administration",
+          "source": "https://tge.mk/eparhija/tsrkva-sv-atanasij-tetovo",
+          "reason": "The functioning monastery church is listed within the Tetovo Deanery. A separate resident monastic community is unconfirmed."
         }
       ]
     }

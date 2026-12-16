@@ -24,9 +24,9 @@
       "total": 11
     },
     "ro-spain": {
-      "ES": 166,
+      "ES": 168,
       "PT": 18,
-      "total": 184
+      "total": 186
     },
     "ru-archdiocese-western-europe": {
       "ES": 2,
@@ -53,9 +53,9 @@
       "PT": 1,
       "total": 3
     },
-    "ES": 265,
+    "ES": 267,
     "PT": 69,
-    "total": 335,
+    "total": 337,
     "GI": 1
   },
   "candidates": [
@@ -1659,6 +1659,154 @@
           "es-ro-rivas-vaciamadrid",
           "es-ro-torrejon-de-ardoz",
           "es-ro-villarejo-de-salvanes"
+        ]
+      }
+    },
+    "es-ro-madrid-norte-contacts-combined": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "findings": [
+        {
+          "id": "es-ro-deanery-madrid-norte",
+          "finding": "Official December 2026 publication provides all nine direct parish names and the active dean. The cathedral was a separate visitor, not included in the nine. El Escorial was an event location, not a new recurrent worship point. No separate deanery office verified.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4156-festivalul-de-colinde-bun-esti-doamne-bun-2026-in-protopopiatul-madrid-nord",
+            "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2025/304-decembrie-2025/3811-festival-de-colinde-in-protopopiatul-madrid-nord"
+          ]
+        },
+        {
+          "id": "es-ro-madrid-basarabeni",
+          "finding": "The parish purchased a property at Francisco Paíno 31 and 33, but its parish council and Patriarchate report says regular worship remains at Calle Villalón pending works. Current diocesan roster still lists Villalón, with no verified actual change. This parish is distinct from Moscow-aligned Moldovan parishes.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://basilica.ro/parohia-sf-cuv-parascheva-din-madrid-si-a-achizitionat-spatiu-de-slujire/",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4156-festivalul-de-colinde-bun-esti-doamne-bun-2026-in-protopopiatul-madrid-nord"
+          ]
+        },
+        {
+          "id": "es-ro-colmenar-viejo",
+          "finding": "Official municipality assigned the restored chapel to the parish on a five-year agreement in 2025 and municipal record identifies its official number 1. Diocesan roster supplies visitor contact and parish name.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://colmenarviejo.com/comunicacion/noticias/la-capilla-de-san-francisco-recuperara-su-funcionalidad",
+            "https://gobiernoabierto.colmenarviejo.com/storage/uploads/17473074832024-09-26%20Ordinaria.pdf#page=2"
+          ]
+        },
+        {
+          "id": "es-ro-villalba",
+          "finding": "Official roster lists own .com link, which could not be opened. The public role email and phone are supported and retained.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4156-festivalul-de-colinde-bun-esti-doamne-bun-2026-in-protopopiatul-madrid-nord",
+            "https://romanialangatine.com/institutii-publice/biserici/biserica-parohia-sfantul-cuvios-daniil-sihastrul--madrid-2295"
+          ]
+        },
+        {
+          "id": "es-ro-villanueva-de-la-canada",
+          "finding": "Municipal host record and diocesan source agree on the chapel. The stale .es website in the diocesan roster has been repurposed for unrelated gambling content and was excluded.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.ayto-villacanada.es/servicios-y-tramites/instalaciones/",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4156-festivalul-de-colinde-bun-esti-doamne-bun-2026-in-protopopiatul-madrid-nord"
+          ]
+        }
+      ],
+      "verified_deanery": {
+        "id": "es-ro-deanery-madrid-norte",
+        "sources": [
+          "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+          "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4156-festivalul-de-colinde-bun-esti-doamne-bun-2026-in-protopopiatul-madrid-nord",
+          "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2025/304-decembrie-2025/3811-festival-de-colinde-in-protopopiatul-madrid-nord"
+        ],
+        "direct_children": [
+          "es-ro-boadilla-del-monte-brunete",
+          "es-ro-colmenar-viejo",
+          "es-ro-las-rozas-majadahonda",
+          "es-ro-madrid-12-de-octubre-villaverde",
+          "es-ro-madrid-basarabeni",
+          "es-ro-san-sebastian-de-los-reyes",
+          "es-ro-torrelaguna",
+          "es-ro-villalba",
+          "es-ro-villanueva-de-la-canada"
+        ]
+      }
+    },
+    "es-ro-madrid-sud-contacts-combined": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "findings": [
+        {
+          "id": "es-ro-deanery-madrid-sud",
+          "finding": "Official December 2022 roster lists all eleven parishes, each continues in the current diocesan roster. March 2026 deanery gathering and diocesan administration confirm Cristian Deac. No separate deanery office for visits was verified.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+            "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/311-martie-2026/3892-sinaxa-preotilor-din-protopopiatul-madrid-sud",
+            "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2022/255-decembrie-2022/2707-festivalul-de-colinde-bun-esti-doamne-bun-in-protopopiatul-madrid-sud",
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+          ]
+        },
+        {
+          "id": "es-ro-alcorcon",
+          "finding": "The direct parish site and contact page answered over HTTPS and confirm the public worship address. Telephone and email come from the official diocesan directory.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://parohiaalcorcon.es/",
+            "https://parohiaalcorcon.es/contact/"
+          ]
+        },
+        {
+          "id": "es-ro-aranjuez",
+          "finding": "Use canonical Nave 8 on Camino del Mar Chico 24 rather than generic map number 21. The official email hosting domain returned NXDOMAIN and the second published address is malformed. Both emails and the former parish website are held.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://horariosrezo.es/iglesia/biserica-ortodoxa-romana-sfantul-apostol-iacob-fiul-lui-zevedeu/"
+          ]
+        },
+        {
+          "id": "es-ro-getafe",
+          "finding": "Current October 2026 parish source says completion of first structural phase only at Calle Iniciativa 29. Directory clearly identifies it as construction, distinct from current worship Avenida de las Ciudades. Parish direct email from its public report retained in addition to role email.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/318-octombrie-2026/4108-comunicat-de-presa-parohia-getafe",
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+          ]
+        },
+        {
+          "id": "es-ro-pinto",
+          "finding": "Current parish street spelling normalized to San Joaquín. A neighboring similarly named Catholic chapel on Travesía de San Joaquín should not be assigned as the host without separate confirmation.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://romanialangatine.com/institutii-publice/biserici/biserica-parohia-sfintii-ierarhi-atanasie-si-chir-pinto-2236"
+          ]
+        },
+        {
+          "id": "es-ro-valdemoro",
+          "finding": "A December 2026 parish public notice explicitly confirms exact visitor address, postcode, deanery, and public role contacts.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://ziarullumina.ro/anunturi/licitatie-la-parohia-sfintii-marturisitori-visarion-sofronie-si-oprea-din-valdemoro-spania-211492.html"
+          ]
+        }
+      ],
+      "verified_deanery": {
+        "id": "es-ro-deanery-madrid-sud",
+        "sources": [
+          "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+          "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/311-martie-2026/3892-sinaxa-preotilor-din-protopopiatul-madrid-sud",
+          "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2022/255-decembrie-2022/2707-festivalul-de-colinde-bun-esti-doamne-bun-in-protopopiatul-madrid-sud"
+        ],
+        "direct_children": [
+          "es-ro-alcorcon",
+          "es-ro-aranjuez",
+          "es-ro-fuenlabrada",
+          "es-ro-getafe",
+          "es-ro-leganes",
+          "es-ro-mostoles",
+          "es-ro-navalcarnero",
+          "es-ro-parla",
+          "es-ro-pinto",
+          "es-ro-san-martin-de-la-vega",
+          "es-ro-valdemoro"
         ]
       }
     }

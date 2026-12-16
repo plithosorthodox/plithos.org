@@ -3512,6 +3512,204 @@
           "reason": "Construction is the latest definite ecclesiastical evidence found. The existing lead remains without further publication claims."
         }
       ]
+    },
+    "ba-zvornik-tuzla-brcko-contacts": {
+      "v": 1,
+      "country": "BA",
+      "checked": "2026-12-16",
+      "scope": "Brčko Deanery and Gavrilovo Monastery, Diocese of Zvornik and Tuzla",
+      "official_roster": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko",
+      "counts": {
+        "official_linked_parishes": 28,
+        "existing_parish_updates": 27,
+        "existing_monastery_updates": 1,
+        "new_rows": 2,
+        "distinct_phones": 38,
+        "distinct_emails": 22
+      },
+      "records": [
+        {
+          "id": "ba-sr-zt-parish-81",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/bosansko-bijelska",
+          "phones": 1,
+          "emails": 0
+        },
+        {
+          "id": "ba-sr-zt-parish-83",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brezovopoljska",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-86",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-srpska-varos-1-parohija",
+          "phones": 2,
+          "emails": 2
+        },
+        {
+          "id": "ba-sr-zt-parish-88",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-srpska-varos-2-parohija",
+          "phones": 2,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-89",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-srpska-varos-3-parohija",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-4635",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-srpska-varos-4-parohija",
+          "phones": 2,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-99",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-grcica-1-parohija",
+          "phones": 2,
+          "emails": 0
+        },
+        {
+          "id": "ba-sr-zt-parish-101",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-grcica-2-parohija",
+          "phones": 2,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-4831",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-grcica-3-parohija",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-4832",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-grcica-4-parohija",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-brcko-grcica-fifth-parish",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-grcica-5-parohija",
+          "phones": 1,
+          "emails": 0
+        },
+        {
+          "id": "ba-sr-zt-parish-105",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-kolobara-grbavica-1-parohija",
+          "phones": 2,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-107",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-kolobara-grbavica-2-parohija",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-91",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/buzekaracka",
+          "phones": 2,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-93",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/bukvicka",
+          "phones": 1,
+          "emails": 0
+        },
+        {
+          "id": "ba-sr-zt-parish-102",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/donjobrezicka-prva",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-104",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/donjobrezicka-druga",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-108",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/loncarsko-vucilovacka",
+          "phones": 2,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-110",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/mrtvicka",
+          "phones": 2,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-114",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/obudovac-hram-rodjenja-presvete-bogorodice-1-parohija",
+          "phones": 1,
+          "emails": 2
+        },
+        {
+          "id": "ba-sr-zt-parish-112",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/obudovac-hram-rodjenja-presvete-bogorodice-2-parohija",
+          "phones": 1,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-95",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/pelagicevo-hram-svetog-proroka-ilije-1-parohija",
+          "phones": 2,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-97",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/pelagicevo-hram-svetog-proroka-ilije-2-parohija",
+          "phones": 2,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-115",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/piperacka",
+          "phones": 2,
+          "emails": 0
+        },
+        {
+          "id": "ba-sr-zt-parish-117",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/porebricka",
+          "phones": 1,
+          "emails": 0
+        },
+        {
+          "id": "ba-sr-zt-parish-119",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/potocarsko-brezicka",
+          "phones": 2,
+          "emails": 1
+        },
+        {
+          "id": "ba-sr-zt-parish-121",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/razljevacka",
+          "phones": 1,
+          "emails": 0
+        },
+        {
+          "id": "ba-sr-zt-parish-123",
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/covicpoljsko-donjozabarska",
+          "phones": 1,
+          "emails": 1
+        }
+      ],
+      "decisions": [
+        "The legacy narrative counts 27 parishes. The current roster links 28 individually documented parishes and the new Fifth Grčica parish explicitly dates its establishment to 2026.",
+        "The Grčica Fifth Parish uses the existing Saint Paraskeva parish church. Its record retains the postal locality reported by the profile, with no inferred office street address.",
+        "All four Srpska Varoš parish bodies share the existing Dormition cathedral. They remain distinct parishes and the catalogue has a single venue record.",
+        "The three profiles for Bosanska Bijela, Bukvik and Porebrice give the same official phone and a malformed email string with no @ sign. Preserve the published phone. No mailbox published.",
+        "The Grčica 217-512 line is labelled phone/fax alongside two different voice lines and is not needed as a contact. The Srpska Varoš 217-305 landline is affirmatively listed as telephone on the deanery and other parish pages.",
+        "Parish seats identify the worship locality. Postal addresses represent the explicitly listed parish contact address, including the shared Porebrice address for parishes in Bijela and Bukvik.",
+        "Gavrilovo Monastery is in Popovo Polje, Brčko District. The official December 2026 liturgy notice establishes worship while the monastery remains under construction."
+      ],
+      "monastery_sources": [
+        "https://www.eparhijazt.com/manastiri/manastir-gavrilovo-popovo-polje",
+        "https://www.eparhijazt.com/vijesti/bogosluzena/mitropolit-fotije-sluzio-svetu-arhijerejsku-liturgiju-u-manastiru-gavrilovo-kod-brckog"
+      ]
     }
   }
 }

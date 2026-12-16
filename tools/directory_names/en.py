@@ -5367,3 +5367,42 @@ SEATS.update({place: place for place in (
     "Vukosavlje",
     "Škarić, Šamac",
 )})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Bijela, Brčko District",
+    "Brezovo Polje, Brčko District",
+    "Brčko",
+    "Bukvik, Brčko District",
+    "Buzekara, Brčko District",
+    "Donji Brezik, Brčko",
+    "Donji Žabar",
+    "Grčica, Brčko",
+    "Kolobara, Brčko",
+    "Lončari, Donji Žabar",
+    "Mrtvica, Lopare",
+    "Obudovac, Šamac",
+    "Pelagićevo",
+    "Piperci, Bijeljina",
+    "Popovo Polje, Brčko District",
+    "Porebrice, Pelagićevo",
+    "Potočari, Brčko District",
+    "Ražljevo, Brčko District",
+    "Srpska Varoš, Brčko",
+)})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Duf",
+    "Galate",
+    "Gostivar",
+    "Jeloshnik",
+    "Leshok",
+    "Mavrovi Anovi",
+    "Miletino",
+    "Stenche",
+    "Tearce",
+    "Tudence",
+    "Tumchevishte",
+    "Zubovce",
+)})

@@ -137,6 +137,21 @@
       "https://abv.mk/biz/sv-petar-i-pavle-skopje"
     ]
   },
+  "mk-gostivar-demetrius": {
+    "seat": "Gostivar",
+    "sources": [
+      "https://tge.mk/eparhija/tsrkva-sv-dimitrija-gostivar"
+    ],
+    "checked": "2026-12-16"
+  },
+  "mk-gostivar-petka": {
+    "seat": "Gostivar",
+    "sources": [
+      "https://tge.mk/prepodobna-paraskeva-petka-1",
+      "https://tge.mk/eparhija/tsrkva-sv-petka-gostivar"
+    ],
+    "checked": "2026-12-16"
+  },
   "mk-kapishtec-john-baptist": {
     "checked": "2026-12-16",
     "sources": [
@@ -648,6 +663,55 @@
       "https://www.m-p-c.org/?page_id=121"
     ],
     "checked": "2026-12-16"
+  },
+  "mk-tetovo-athanasius": {
+    "seat": "Tetovo",
+    "sources": [
+      "https://tge.mk/eparhija/tsrkva-sv-atanasij-tetovo"
+    ],
+    "checked": "2026-12-16",
+    "parent": "mk-tetovo-deanery",
+    "rank": "Monastery Church",
+    "address": [
+      "Тетовско Кале, Балтепе",
+      "Тетово"
+    ],
+    "address_source": "https://tge.mk/eparhija/tsrkva-sv-atanasij-tetovo"
+  },
+  "mk-tetovo-demetrius": {
+    "seat": "Tetovo",
+    "sources": [
+      "https://tge.mk/eparhija/tsrkva-sv-dimitrij-tetovo"
+    ],
+    "checked": "2026-12-16",
+    "parent": "mk-tetovo-deanery",
+    "address": [
+      "Градски гробишта, северозападен дел на градот",
+      "Тетово"
+    ],
+    "address_source": "https://tge.mk/eparhija/tsrkva-sv-dimitrij-tetovo"
+  },
+  "mk-tetovo-petka-kyriake": {
+    "seat": "Tetovo",
+    "sources": [
+      "https://tge.mk/eparhija/tsrkva-sv-petka-i-sv-nedela-tetovo"
+    ],
+    "checked": "2026-12-16",
+    "parent": "mk-tetovo-deanery",
+    "address": [
+      "Во дворот на храмот Свети Никола, населба Колтук",
+      "Тетово"
+    ],
+    "address_source": "https://tge.mk/eparhija/tsrkva-sv-petka-i-sv-nedela-tetovo"
+  },
+  "mk-tetovo-theotokos": {
+    "seat": "Tetovo",
+    "sources": [
+      "https://tge.mk/28-ma-nedela-po-pedesetnica-1",
+      "https://tge.mk/eparhija/tsrkva-sv-bogoroditsa-tetovo"
+    ],
+    "checked": "2026-12-16",
+    "parent": "mk-tetovo-deanery"
   },
   "mk-trubarevo-george": {
     "checked": "2026-12-16",

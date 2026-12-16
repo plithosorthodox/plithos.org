@@ -9178,6 +9178,48 @@ ROWS['sr-zvornik-tuzla'].extend([
     },
 ])
 
+ROWS['sr-zvornik-tuzla'][0:0] = [
+    {
+        'id': 'ba-sr-zt-brcko-deanery',
+        'parent': 'sr-zvornik-tuzla',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Brčko Deanery',
+        'local': 'Архијерејско намјесништво брчанско',
+        'seat': 'Brčko',
+        'country': 'BA',
+        'address': ['Jovana Dučića 6', '76100 Brčko', 'Bosnia and Herzegovina'],
+        'sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko',
+         'https://www.eparhijazt.com/eparhija/namjesnistva'],
+        'checked': '2026-12-16',
+        'phones': ['+387 65 613 595', '+387 49 217 305'],
+        'emails': ['miodragt69@gmail.com'],
+        'contact_sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko'],
+        'contact_checked': '2026-12-16',
+    },
+]
+
+ROWS['sr-zvornik-tuzla'].extend([
+    {
+        'id': 'ba-sr-zt-brcko-grcica-fifth-parish',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'country': 'BA',
+        'name': 'Grčica Fifth Parish of Saint Paraskeva',
+        'local': 'Брчко (Грчица) 5. парохија',
+        'seat': 'Grčica, Brčko',
+        'parent': 'ba-sr-zt-brcko-deanery',
+        'address': ['76100 Brčko', 'Bosnia and Herzegovina'],
+        'sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-grcica-5-parohija',
+         'https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko'],
+        'checked': '2026-12-16',
+        'phones': ['+387 65 518 222'],
+        'contact_sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-brcansko/brcko-grcica-5-parohija'],
+        'contact_checked': '2026-12-16',
+        'notes': 'Established in 2026 at Saint Paraskeva Church.',
+    },
+])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_bosnia_montenegro_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -9213,7 +9255,7 @@ EXPECTED = {
     "sr-milesevo": 19,
     "sr-montenegro-littoral": 189,
     "sr-zahumlje-herzegovina": 96,
-    "sr-zvornik-tuzla": 614,
+    "sr-zvornik-tuzla": 616,
 }
 
 

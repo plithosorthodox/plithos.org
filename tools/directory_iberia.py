@@ -2356,14 +2356,14 @@ EXPECTED = {
     "bg-western-central-europe": 6,
     "ep-spain": 61,
     "ge-western-europe": 11,
-    "ro-spain": 184,
+    "ro-spain": 186,
     "ru-archdiocese-western-europe": 2,
     "ru-great-britain-and-western-europe-rocor": 2,
     "ru-spain-and-portugal": 46,
     "sr-western-europe": 20,
     "ukraine-uoc": 3,
 }
-EXPECTED_COUNTRIES = {"ES": 265, "GI": 1, "PT": 69}
+EXPECTED_COUNTRIES = {"ES": 267, "GI": 1, "PT": 69}
 ROWS['ge-western-europe'].extend([
     {
         'id': 'es-ge-arnedo-saint-george',
@@ -3080,6 +3080,47 @@ ROWS['ro-spain'][0:0] = [
         'contact_sources': ['https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa',
          'https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania',
          'https://www.sfnectariecoslada.ro/'],
+    },
+]
+
+ROWS['ro-spain'][0:0] = [
+    {
+        'id': 'es-ro-deanery-madrid-norte',
+        'country': 'ES',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'parent': 'ro-spain',
+        'name': 'Romanian Orthodox Deanery of Madrid North',
+        'local': 'Protopopiatul Madrid Nord',
+        'sources': ['https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa',
+         'https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4156-festivalul-de-colinde-bun-esti-doamne-bun-2026-in-protopopiatul-madrid-nord',
+         'https://obispadoortodoxo.es/index.php/arhiva/evenimente-2025/304-decembrie-2025/3811-festival-de-colinde-in-protopopiatul-madrid-nord'],
+        'checked': '2026-12-16',
+        'phones': ['+34 671 321 067', '+34 911 409 301'],
+        'emails': ['parohiavillalba@yahoo.es'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa',
+         'https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4156-festivalul-de-colinde-bun-esti-doamne-bun-2026-in-protopopiatul-madrid-nord',
+         'https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania'],
+    },
+    {
+        'id': 'es-ro-deanery-madrid-sud',
+        'country': 'ES',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'parent': 'ro-spain',
+        'name': 'Romanian Orthodox Deanery of Madrid South',
+        'local': 'Protopopiatul Madrid Sud',
+        'sources': ['https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa',
+         'https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/311-martie-2026/3892-sinaxa-preotilor-din-protopopiatul-madrid-sud',
+         'https://obispadoortodoxo.es/index.php/arhiva/evenimente-2022/255-decembrie-2022/2707-festivalul-de-colinde-bun-esti-doamne-bun-in-protopopiatul-madrid-sud'],
+        'checked': '2026-12-16',
+        'phones': ['+34 633 740 067'],
+        'emails': ['deac.cristianmihail@yahoo.com'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa',
+         'https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania',
+         'https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/318-octombrie-2026/4108-comunicat-de-presa-parohia-getafe'],
     },
 ]
 
