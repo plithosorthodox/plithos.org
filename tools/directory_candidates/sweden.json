@@ -844,6 +844,106 @@
           ]
         }
       }
+    },
+    "se-uoc-ocu": {
+      "v": 1,
+      "country": "SE",
+      "checked": "2026-12-16",
+      "scope": "UOC Gothenburg and OCU Stockholm with additional Swedish venues and published contact fields",
+      "new_worship_rows": 0,
+      "findings": [
+        {
+          "item": "OCU Stockholm community",
+          "result": "Official social site verified",
+          "reason": "The public Facebook landing and its Open Graph description identify the Stockholm-based Orthodox Church of Ukraine Chaplaincy Mission in Sweden. The 2025 diocesan report connects its priest and countrywide community to the Stockholm parish patronage. Swedish Council of Churches confirms active membership and the regional mission. The specific Stockholm worship address is still unverified. A secondary redistributor quotes two public ministry email contacts attributed to the government, but the official embassy source returned HTTP 403 and no other first-party page confirms them. The Swedish Council describes a Constantinople diocesan tie alongside the OCU affiliation. Hold any row-parent change for direct diocesan confirmation.",
+          "sources": [
+            "https://www.rivne-cerkva.rv.ua/news/5893-ukrainskyi-front-u-krainakh-skandynavii-shvetsiia-norvehiia.html",
+            "https://www.skr.org/medlemskyrkor/ukrainas-ortodoxa-kyrkas-kaplanmission-i-sverige/",
+            "https://www.facebook.com/ukrortodoxsverige/",
+            "https://evropa.org.ua/diaspora/sweden/",
+            "https://sweden.mfa.gov.ua/spivrobitnictvo/ukrajinci-v-shveciji"
+          ]
+        },
+        {
+          "item": "UOC Gothenburg parish and surrounding unnamed missions",
+          "result": "Active city parish confirmed",
+          "reason": "The UOC Synodal office and Department of External Church Relations confirm 8 to 9 August 2026 vigil and Divine Liturgy with local rector. No dated exact venue, independently answering parish site, or role contact for this Swedish parish was located. Online clergy contact information relates to a prior Ukrainian assignment. The surrounding UOC missions are unnamed. The often indexed Saint Mary Magdalene Church in Gothenburg is a Ukrainian Greek Catholic venue.",
+          "sources": [
+            "https://uoc-news.church/2026/08/21/ijerarxi-upc-vidvidali-ukrajinski-parafiji-u-shveciji-norvegiji-ta-ugorshhini/",
+            "https://vzcz.church.ua/2026/08/20/jepiskop-veniamin-vidvidav-parafiji-upc-v-krajinax-skandinaviji/",
+            "https://direct.ugcc.ua/data/dlya-ukraynskoy-gromady-u-shvetsiy-predstavyly-novogo-dushpastyrya-5137/"
+          ]
+        },
+        {
+          "item": "OCU Gävle and other local sites",
+          "result": "Hold",
+          "reason": "The current Swedish Council of Churches confirms a priest assigned to Gävle and surroundings without identifying a separately named congregation or exact worship locus. The 2025 diocese reports services across nine cities with only Stockholm named as its community. Its detail about Karlstad Kronoparkskyrkan documents a visit rather than Ukrainian Orthodox worship there. A 2023 Nyköping Pascha event is documented without current recurrence or a separate canonical body. Royal Chapel services in Stockholm were ecumenical. Ansgarskyrkan hosted Ukrainian Orthodox activities in 2022 and 2023 without identifying the jurisdiction or a current recurring schedule.",
+          "sources": [
+            "https://www.skr.org/medlemskyrkor/ukrainas-ortodoxa-kyrkas-kaplanmission-i-sverige/",
+            "https://www.rivne-cerkva.rv.ua/news/5893-ukrainskyi-front-u-krainakh-skandynavii-shvetsiia-norvehiia.html",
+            "https://www.ukrinform.ua/rubric-diaspora/3697790-kapelanska-misia-pcu-vidpravila-svatkovi-bogosluzinna-v-stokgolmi-ta-nucepingu.html",
+            "https://www.ukrinform.ua/rubric-diaspora/4096212-korolivska-rodina-svecii-vzala-ucast-u-molitvi-za-ukrainu-v-stokgolmi.html",
+            "https://ansgarskyrkan.se/ukrainskaforsamlingen/",
+            "https://ansgarskyrkan.se/internationell-fest-kultur-och-tro-som-forenar/"
+          ]
+        },
+        {
+          "item": "UOC Saint Nicholas parish in Boliden",
+          "result": "Hold with exact address lead",
+          "reason": "UOC's 2017 foundation and its 2021 serving parish report establish historical affiliation and worship. A recently updated secondary directory gives the church address as Marina Gränsen 4, 936 32 Boliden. The former public church Facebook ID now requires login and its accessible About page provides no times. Contemporary UOC Sweden reporting leaves Boliden unmentioned. Active worship needs a current confirmation. The Lutheran Bolidens kyrka at Södra Parkvägen 8 is a different site.",
+          "sources": [
+            "https://uoc-news.church/2017/11/27/mitropolit-upc-vidkriv-novu-pravoslavnu-parafiyu-v-m-buliden-shveciya/",
+            "https://georgievski-hram.church.ua/index.php/tag/aleksandr-bednov/",
+            "https://adress.hk-r.se/index.php?utm_source=106814",
+            "https://www.facebook.com/100080089159306/about",
+            "https://uoc-news.church/2026/08/21/ijerarxi-upc-vidvidali-ukrajinski-parafiji-u-shveciji-norvegiji-ta-ugorshhini/"
+          ]
+        },
+        {
+          "item": "Arboga Resurrection Orthodox parish and Saint Sven Romanian mission",
+          "result": "Hold MP identity and current worship address",
+          "reason": "Arboga Resurrection Orthodox parish remains registered at Prästtorp Slogkärr 603 A, 732 94 Arboga. A Romanian diocesan 2020 schedule gives the same address for its already listed Saint Sven mission, and its current roster still names the mission without street address. Its 2026 Saint Sven feast took place in Stockholm. The Swedish association registration does not establish current Moscow jurisdiction or recurrence.",
+          "sources": [
+            "https://www.ratsit.se/8024477286-KRISTI_UPPSTANDELSE_ORTODOXA_FORSAMLING",
+            "https://episcopiascandinavia.se/en/the-liturgical-schedule-of-his-grace-bishop-macarie-dragoi-of-northern-europe-in-the-period-of-the-great-lent-2020/",
+            "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-suediei/",
+            "https://www.pravoslavie.ru/124737.html"
+          ]
+        }
+      ]
+    },
+    "nordic-antioch-review": {
+      "checked": "2026-12-16",
+      "sources": [
+        "https://antiokia.se/vara-forsamlingar/",
+        "https://antiokia.se/vart-prasterskap/",
+        "https://antiokia.se/kontakt/",
+        "https://www.svpetka.no/about"
+      ],
+      "records": [
+        "se-antioch-sodertalje-annunciation-cathedral",
+        "se-antioch-upplands-vasby-john-damascus",
+        "se-antioch-norrkoping-saint-george",
+        "se-antioch-motala-saint-nicholas",
+        "se-antioch-orebro-saint-basil",
+        "se-antioch-eskilstuna-saint-demetrius",
+        "se-antioch-nykoping-resurrection",
+        "se-antioch-gavle-prophet-elijah",
+        "se-antioch-trollhattan-peter-paul",
+        "se-antioch-jonkoping-andrew-crete",
+        "se-antioch-gothenburg-saint-demetrius",
+        "se-antioch-uddevalla-theophany",
+        "no-mk-oslo-saint-petka",
+        "no-antioch-oslo-transfiguration",
+        "no-antioch-trondheim-nativity",
+        "se-antioch-linkoping-sigfrid-rafael",
+        "se-antioch-skovde-saint-george"
+      ],
+      "held": {
+        "Bergen": "The official Antiochian roster calls the parish under formation. Local worship and a parish name are not yet confirmed.",
+        "Avesta and Katrineholm": "Clergy coverage is listed without a named parish on the jurisdiction roster.",
+        "Oslo and Trondheim": "Named parishes and assigned clergy are confirmed. The roster gives no street address."
+      }
     }
   }
 }

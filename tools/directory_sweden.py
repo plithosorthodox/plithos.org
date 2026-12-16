@@ -838,6 +838,42 @@ ROWS["sr-scandinavia"].extend([
     ),
 ])
 
+ROWS["antioch"].extend([
+    {
+        'id': 'se-antioch-linkoping-sigfrid-rafael',
+        'parent': 'antioch',
+        'country': 'SE',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'name': 'Saints Sigfrid and Raphael Antiochian Orthodox Parish in Linköping',
+        'local': 'Heliga Sigfrid och Rafaels församling',
+        'seat': 'Linköping',
+        'checked': '2026-12-16',
+        'sources': ['https://antiokia.se/vara-forsamlingar/', 'https://antiokia.se/vart-prasterskap/'],
+        'site_of': 'antioch',
+        'emails': ['elia.neamah@antiokia.se'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://antiokia.se/vara-forsamlingar/', 'https://antiokia.se/vart-prasterskap/'],
+    },
+    {
+        'id': 'se-antioch-skovde-saint-george',
+        'parent': 'antioch',
+        'country': 'SE',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'name': 'Saint George Antiochian Orthodox Parish in Skövde',
+        'local': 'Helige Georgios församling',
+        'seat': 'Skövde',
+        'checked': '2026-12-16',
+        'sources': ['https://antiokia.se/vara-forsamlingar/', 'https://antiokia.se/vart-prasterskap/'],
+        'site_of': 'antioch',
+        'emails': ['alishah.khishah@antiokia.se'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://antiokia.se/vara-forsamlingar/', 'https://antiokia.se/vart-prasterskap/'],
+    },
+])
+
+
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
 if CONTACT_REVIEW.keys() - _contact_rows.keys():
     raise ValueError("Sweden contact review references unknown locations")
@@ -853,7 +889,7 @@ ENGLISH_NAMES = {
 
 
 EXPECTED = {
-    "antioch": 14,
+    "antioch": 16,
     "bg-western-central-europe": 3,
     "ep-sweden": 12,
     "georgia": 2,
@@ -929,7 +965,7 @@ def build():
         raise ValueError("Sweden parent counts changed: %r" % actual)
     row_ids = {item["id"] for source_rows in ROWS.values()
                for item in source_rows}
-    if set(ENGLISH_NAMES) != row_ids or len(ENGLISH_NAMES) != 105:
+    if set(ENGLISH_NAMES) != row_ids or len(ENGLISH_NAMES) != 107:
         raise ValueError("Sweden English name coverage changed")
     return payloads
 
@@ -960,7 +996,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2))
         return 0
-    print("Sweden branches: 105 rows")
+    print("Sweden branches: 107 rows")
     for parent, entry in manifest(payloads).items():
         print("%s: %d" % (parent, entry["count"]))
     return 0

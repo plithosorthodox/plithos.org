@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Directory rows for Iceland.
 
-The four published communities belong to parent bodies which also cover other
+The published communities belong to parent bodies which also cover other
 countries. This module therefore emits validated Iceland fragments and does
 not write final branch payloads. Merge each fragment with the matching parent
 payload before publication.
@@ -119,6 +119,35 @@ ROWS = {
 
 # These parents already carry, or will carry, rows from other countries. The
 # Iceland payloads are country fragments, never replacements for those files.
+
+ROWS["russia"].extend([
+    {
+        'id': 'is-russia-akureyri-glerarkirkja-worship',
+        'parent': 'is-russia-reykjavik-saint-nicholas-stauropegic',
+        'kind': 'parish',
+        'rank': 'Worship Site',
+        'name': 'Saint Nicholas Parish Worship at Glerárkirkja Chapel in Akureyri',
+        'local': 'Glerárkirkja',
+        'country': 'IS',
+        'seat': 'Akureyri',
+        'address': ['Glerárkirkja', 'Bugðusíðu 3', '603 Akureyri'],
+        'address_source': 'http://www.orthodox.is/2026/04/12.html',
+        'sources': ['http://www.orthodox.is/2026/04/12.html',
+         'http://www.orthodox.is/2026/09/20-2026.html',
+         'https://www.glerarkirkja.is/is/english'],
+        'checked': '2026-12-16',
+    },
+])
+
+
+CONTACT_REVIEW = json.loads(Path(__file__).with_name(
+    "directory_iceland_contacts.json").read_text(encoding="utf-8"))
+_contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
+if CONTACT_REVIEW.keys() - _contact_rows.keys():
+    raise ValueError("Iceland contact review references unknown locations")
+for _id, _update in CONTACT_REVIEW.items():
+    _contact_rows[_id].update(_update)
+
 SHARED_MULTI_COUNTRY_PARENTS = frozenset(ROWS)
 
 
@@ -134,7 +163,7 @@ ENGLISH_NAMES = {
 EXPECTED = {
     "ep-sweden": 1,
     "ro-ireland-iceland": 1,
-    "russia": 1,
+    "russia": 2,
     "sr-scandinavia": 1,
 }
 
@@ -210,7 +239,7 @@ def build():
         raise ValueError("Iceland parent counts changed: %r" % actual)
     row_ids = {item["id"] for source_rows in ROWS.values()
                for item in source_rows}
-    if set(ENGLISH_NAMES) != row_ids or len(ENGLISH_NAMES) != 4:
+    if set(ENGLISH_NAMES) != row_ids or len(ENGLISH_NAMES) != 5:
         raise ValueError("Iceland English name coverage changed")
     if SHARED_MULTI_COUNTRY_PARENTS != frozenset(EXPECTED):
         raise ValueError("Iceland shared parent coverage changed")
@@ -274,7 +303,8 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2))
         return 0
-    print("Iceland branches: 4 parishes under 4 shared parents")
+    print("Iceland branches: %d entries under %d shared parents" %
+          (sum(EXPECTED.values()), len(EXPECTED)))
     for parent, entry in manifest(payloads).items():
         print("%s: %d" % (parent, entry["count"]))
     print("additional canonical jurisdictions audited without Iceland rows: %d" %

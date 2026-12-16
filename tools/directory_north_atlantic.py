@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """Directory rows for the Faroe Islands and Greenland.
 
-These North Atlantic bodies belong to the Romanian Orthodox Diocese of
-Northern Europe. The shared north-west Europe owner merges them with the
-same diocesan branch used by Denmark, Norway, and Sweden.
+The shared north-west Europe owner merges the Romanian rows with the
+Northern Europe diocese. Direct patriarchal rows go to the direct owner.
 
     python tools/directory_north_atlantic.py --check
     python tools/directory_north_atlantic.py --dump
@@ -12,11 +11,12 @@ same diocesan branch used by Denmark, Norway, and Sweden.
 import argparse
 import json
 import sys
+from pathlib import Path
 
 
 CHECKED = "2026-11-14"
 ROMANIAN_MAP = (
-    "https://episcopiascandinavia.se/wp-content/uploads/2026/10/"
+    "https://episcopiascandinavia.se/wp-content/uploads/2026/12/"
     "3.-MOBIL_harta_parohii_Scandinavia_v3.html"
 )
 FAROE_DIRECTORY = (
@@ -71,6 +71,33 @@ ROWS = {
 }
 
 
+ROWS["russia"] = [
+    {
+        'id': 'fo-russia-torshavn-saint-nicholas-stauropegic',
+        'name': 'Saint Nicholas Stauropegic Parish of the Moscow Patriarchate in the Faroe Islands',
+        'local': 'Свято-Николаевский ставропигиальный приход Московского Патриархата на Фарерских островах',
+        'parent': 'russia',
+        'kind': 'parish',
+        'rank': 'Stauropegic Parish',
+        'country': 'FO',
+        'seat': 'Tórshavn',
+        'sources': ['https://mospat.ru/ru/news/46230/',
+         'https://mospat.ru/ru/news/93756/',
+         'https://mospat.ru/ru/news/93630/'],
+        'checked': '2026-12-16',
+    },
+]
+
+
+CONTACT_REVIEW = json.loads(Path(__file__).with_name(
+    "directory_north_atlantic_contacts.json").read_text(encoding="utf-8"))
+_contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
+if CONTACT_REVIEW.keys() - _contact_rows.keys():
+    raise ValueError("North Atlantic contact review references unknown locations")
+for _id, _update in CONTACT_REVIEW.items():
+    _contact_rows[_id].update(_update)
+
+
 ENGLISH_NAMES = {
     item["id"]: item["name"]
     for source_rows in ROWS.values()
@@ -78,7 +105,7 @@ ENGLISH_NAMES = {
 }
 
 
-EXPECTED = {"ro-northern-europe": 2}
+EXPECTED = {"ro-northern-europe": 2, "russia": 1}
 
 
 def clean(source):
@@ -102,9 +129,9 @@ def clean(source):
 def build():
     payloads = {}
     seen = set(ROWS)
-    countries = set()
     for parent, source_rows in ROWS.items():
         rows = []
+        countries = set()
         for source in source_rows:
             item = clean(source)
             row_id = item.get("id")

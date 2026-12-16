@@ -1,5 +1,8 @@
 {
-  "countries": ["NO", "SJ"],
+  "countries": [
+    "NO",
+    "SJ"
+  ],
   "checked": "2026-11-14",
   "method": "Official patriarchal, diocesan, parish, monastery, and Norwegian government sources were checked. Discovery sources were not accepted as proof of canonical parentage.",
   "official_jurisdiction_audit": [
@@ -316,5 +319,687 @@
         "https://patriarchate.ge/"
       ]
     }
-  ]
+  ],
+  "current_parish_review": {
+    "scandinavia-ecumenical-metropolis-non-sweden": {
+      "v": 1,
+      "countries": [
+        "DK",
+        "IS",
+        "NO"
+      ],
+      "scope": "All seven existing non-Swedish rows in the Greek Orthodox Metropolis of Sweden and All Scandinavia. Checked against current Metropolis, parish and mission sources. The Norwegian Serbian jurisdiction and other authorities are outside this pass.",
+      "checked": "2026-12-16",
+      "ready": {
+        "existing_rows": 7,
+        "existing_rows_with_direct_contacts": 6,
+        "public_phone_values": 7,
+        "public_email_values": 9,
+        "new_own_websites": 3,
+        "incorrect_own_site_removals": 1,
+        "new_or_refined_addresses": 5,
+        "new_worship_rows": 4
+      },
+      "cases": [
+        {
+          "id": "dk-ep-roskilde-saint-george-ioannina",
+          "finding": "Roskilde's own WordPress site answered HTTP 200 and confirms Toldbodgade 7. Metropolis-published vanity .com domain could not be resolved and timed out, so use the working parish-controlled WordPress address.",
+          "sources": [
+            "https://gomos.se/en/about-the-metropolis/parishes/",
+            "https://greekorthodoxparishroskilde.wordpress.com/"
+          ]
+        },
+        {
+          "id": "is-ep-reykjavik-apostle-bartholomew",
+          "finding": "Exact Iceland location is printed in the November 2026 Metropolis liturgy notice. Current site field is the Ecumenical Patriarchate's general Metropolis profile. Remove it as an own site. The Metropolis in Stockholm handles contacts and has no published Iceland parish-specific phone or email.",
+          "sources": [
+            "https://gomos.se/en/about-the-metropolis/parishes/",
+            "https://ec-patr.org/entities/iera-mitropoli-soyidias/",
+            "https://gomos.se/en/hierarchical-divine-liturgy-in-reykjavik-iceland-at-14-09-2026/"
+          ]
+        },
+        {
+          "id": "no-ep-oslo-annunciation",
+          "finding": "Official parish site answered HTTP 200. December 2026 program publishes Oslo parish mailbox, current official priest mailbox, Annunciation priest Lesage's email and primary office mobile. Metropolis repeats Lesage email and supplies both international-format role phones. The recent local-domain priest mailbox supersedes the older roster Gmail for this parish.",
+          "sources": [
+            "https://gomos.se/en/about-the-metropolis/parishes/",
+            "https://greskorthodokskirke.no/index.php/no/",
+            "https://greskorthodokskirke.no/images/documents/Norvighika/2026/12_2026_gudstjenester.pdf"
+          ]
+        },
+        {
+          "id": "no-ep-stavanger-saint-nectarios",
+          "finding": "Official Oslo parish programmes give Divine Liturgies on 24 January, 25 April and 12 September 2026 at Holy Martyr Elizabeth Chapel in Sandnes. The existing Serbian chapel row at this address is unaffected; the Greek record is the parish that worships there, not an independently owned Greek chapel. The Greek Metropolis roster publishes its priest contact.",
+          "sources": [
+            "https://gomos.se/en/about-the-metropolis/parishes/",
+            "https://greskorthodokskirke.no/images/documents/Norvighika/2026/01_2026_gudstjenester.pdf",
+            "https://greskorthodokskirke.no/images/documents/Norvighika/2026/04_2026_gudstjenester.pdf",
+            "https://greskorthodokskirke.no/images/documents/Norvighika/2026/09_2026_gudstjenester.pdf"
+          ]
+        },
+        {
+          "id": "no-ep-bergen-chrysostom-smyrna",
+          "finding": "The official Oslo parish programmes show 2026 liturgies at Hl. Myrrabærende kvinners kirke, Hagavik, on 9 May and 3 October, after the 31 January service at the different Hl. Sunniva kapell, Repslagergaten 17, 5033 Bergen. List the later recurring worship address. Hold the older-only address as a lead. The Metropolis roster publishes the parish priest phone and mail. The Hagavik building's owner was not verified.",
+          "sources": [
+            "https://gomos.se/en/about-the-metropolis/parishes/",
+            "https://greskorthodokskirke.no/images/documents/Norvighika/2026/01_2026_gudstjenester.pdf",
+            "https://greskorthodokskirke.no/images/documents/Norvighika/2026/05_2026_gudstjenester.pdf",
+            "https://greskorthodokskirke.no/images/documents/Norvighika/2026/10_2026_gudstjenester.pdf"
+          ]
+        },
+        {
+          "id": "no-ep-trondheim-saint-gerasimos",
+          "finding": "Official Oslo parish programmes announce services at Stavne kapell on 17 January, 18 April and 5 September 2026. The chapel also hosts a separate Romanian parish. The Greek entry retains its own higher authority and Metropolis-published priest contact. Address uses Trondheim with the ordinary initial Latin T.",
+          "sources": [
+            "https://gomos.se/en/about-the-metropolis/parishes/",
+            "https://greskorthodokskirke.no/images/documents/Norvighika/2026/01_2026_gudstjenester.pdf",
+            "https://greskorthodokskirke.no/images/documents/Norvighika/2026/04_2026_gudstjenester.pdf",
+            "https://greskorthodokskirke.no/images/documents/Norvighika/2026/09_2026_gudstjenester.pdf"
+          ]
+        },
+        {
+          "id": "no-ep-bo-saint-olav",
+          "finding": "Official Mission site identifies the Ecumenical Patriarchate and care for Ukrainian Orthodox in Norway. It distinguishes the c/o mailing office at Kyrkjevegen 78 from worship sites. It gives a direct institutional email and public phone. The Metropolitan roster assigns the parish priest's email separately.",
+          "sources": [
+            "https://gomos.se/en/about-the-metropolis/parishes/",
+            "https://olavsmisjon.no/en/about-us/",
+            "https://olavsmisjon.no/kontakt/",
+            "https://gomos.se/en/his-eminence-metropolitan-cleopas-of-swedens-homily-at-st-olav-missionary-community-for-the-ukrainian-speaking-brethren/"
+          ]
+        },
+        {
+          "id": "no-ep-bo-saint-olav-tomaskapellet",
+          "finding": "Mission confirms repeated liturgies and its April 2026 Palm Sunday notice gives St Thomas Chapel's street as Kyrkjevegen 62. The host's older bilingual notice used 63, while its current office distinguishes street 78 for post and 62 for the old and modern church buildings. Use the newer Mission notice and the current host address. Distinguish the chapel at the modern church from the separate medieval church on the same site.",
+          "sources": [
+            "https://olavsmisjon.no/en/palm-sunday-in-b-invitation-to-divine-service-and-fellowship/",
+            "https://olavsmisjon.no/en/prayer-for-ukrainian-youth-during-the-entrance-exam-period/",
+            "https://mtkyrkje.no/kontakt",
+            "https://bokyrkje.no/Artikler/Artikkeldetaljer/ArticleId/6440/Ukrainsk-messe-i-Tomaskapellet"
+          ]
+        },
+        {
+          "id": "no-ep-bo-saint-olav-old-church",
+          "finding": "Mission advertised a Divine Liturgy on 12 April 2026 and a second on 17 October 2026 at Bø gamle kyrkje. The Metropolitan himself published the homily from the October service. The Mission gives the exact visit address in the April service list.",
+          "sources": [
+            "https://olavsmisjon.no/oversikt-over-ortodokse-p-skegudstjenester-i-norge-la-oss-feire-oppstandelsen-sammen/",
+            "https://olavsmisjon.no/category/kunngjoringer/",
+            "https://gomos.se/en/his-eminence-metropolitan-cleopas-of-swedens-homily-at-st-olav-missionary-community-for-the-ukrainian-speaking-brethren/"
+          ]
+        },
+        {
+          "id": "no-ep-floro-saint-olav-mission-worship",
+          "finding": "The mission's own 6 January and 14 April 2026 notices explicitly announce Orthodox worship at the same Florø Church, Hans Blomgate 1.",
+          "sources": [
+            "https://olavsmisjon.no/ortodokse-festgudstjenester-i-ikornnes-flor-og-sogndal-5-7-januar/",
+            "https://olavsmisjon.no/oversikt-over-ortodokse-p-skegudstjenester-i-norge-la-oss-feire-oppstandelsen-sammen/"
+          ]
+        },
+        {
+          "id": "no-ep-sogndal-saint-olav-mission-worship",
+          "finding": "The mission's own 7 January and 13 April 2026 notices give the same SIM Church at Granden 23. April prints 2. etasje. Its 2025 Sogndal Easter service used another venue, which remains a historical note only.",
+          "sources": [
+            "https://olavsmisjon.no/ortodokse-festgudstjenester-i-ikornnes-flor-og-sogndal-5-7-januar/",
+            "https://olavsmisjon.no/oversikt-over-ortodokse-p-skegudstjenester-i-norge-la-oss-feire-oppstandelsen-sammen/",
+            "https://olavsmisjon.no/ortodoks-p-skefeiring-i-sirdal-vinje-b-fyresdal-veggli-og-sogndal/"
+          ]
+        }
+      ],
+      "holds": [
+        {
+          "locations": [
+            "Vinje kyrkje, Vinjevegen 1439, 3890 Vinje",
+            "Moland kirke, Prestegardsvegen 20, 3870 Fyresdal",
+            "Baptistkirken, Tonstad"
+          ],
+          "finding": "Mission announces worship at the same three venues in 2025 and 2026 Pascha programs, but only for the annual visit. Hold until an ongoing schedule or designation as a recurring mission outreach point can be confirmed. Tonstad also lacks an exact host address.",
+          "sources": [
+            "https://olavsmisjon.no/ortodoks-p-skefeiring-i-sirdal-vinje-b-fyresdal-veggli-og-sogndal/",
+            "https://olavsmisjon.no/oversikt-over-ortodokse-p-skegudstjenester-i-norge-la-oss-feire-oppstandelsen-sammen/"
+          ]
+        },
+        {
+          "locations": [
+            "Drammen",
+            "Førde",
+            "Askvoll",
+            "Sykkylven",
+            "Notodden",
+            "Porsgrunn",
+            "Seljord",
+            "Vanse",
+            "Veggli",
+            "Ikornnes",
+            "Stedje kyrkje, Sogndal"
+          ],
+          "finding": "One or insufficiently verified services per exact location. Keep as follow-up candidates. The Oslo Annunciation Church also hosted the mission's Easter service, but is already a separately registered Orthodox row and needs no duplicate location.",
+          "sources": [
+            "https://olavsmisjon.no/ortodoks-p-skefeiring-i-sirdal-vinje-b-fyresdal-veggli-og-sogndal/",
+            "https://olavsmisjon.no/ortodokse-festgudstjenester-i-ikornnes-flor-og-sogndal-5-7-januar/",
+            "https://olavsmisjon.no/oversikt-over-ortodokse-p-skegudstjenester-i-norge-la-oss-feire-oppstandelsen-sammen/"
+          ]
+        }
+      ]
+    },
+    "no-serbian-scandinavia": {
+      "v": 1,
+      "country": "NO",
+      "checked": "2026-12-16",
+      "scope": "Serbian Orthodox Church in Norway and Faroe Islands",
+      "records": [
+        {
+          "scope": "Saint Basil community and its three parishes",
+          "sources": [
+            "https://www.vasilijeostroski.com/kontakt/",
+            "https://www.vasilijeostroski.com/parohije/",
+            "https://www.vasilijeostroski.com/oslo/",
+            "https://spc.rs/sr/news/16540.osvestan-novi-srpski-pravoslavni-hram-u-bergenu.html"
+          ],
+          "result": "Public pastoral support contacts appear under explicitly assigned parish roles. Oslo church directs visitors to both assigned Oslo clergy. The April 2026 consecration report identifies the serving priest for the Bergen Church of the Holy Myrrhbearers. The general Oslo office address and email were confined to the community record."
+        },
+        {
+          "scope": "Saint Demetrius Parish and its Ålgård church",
+          "sources": [
+            "https://www.svetidimitrije.no/kontakt.html",
+            "https://www.svetidimitrije.no/vesti/363-ltg.html",
+            "https://svetidimitrije.no/vesti.html?start=25",
+            "https://gjesdal.friskus.com/events/8989f583-a471-4d67-90db-61e4bf419338"
+          ],
+          "result": "The Kristiansand parish publishes a telephone on its contact page and has a form in place of a public email. Its own 2025 and 2026 worship reports connect the Saints Constantine and Helen church with the old Ålgård building. Gjesdal's local event verifies Kyrkjeveien 36 and the postcode. The newer Lutheran church at 21 is a different destination."
+        },
+        {
+          "scope": "Holy Nicholas parish and its associations",
+          "sources": [
+            "https://www.ortodokskirke.no/kontakt",
+            "https://www.ortodokskirke.no/hellige-trifon-skita",
+            "https://ortodoksstavanger.no/"
+          ],
+          "result": "Used the parish's named public administrative or pastoral contacts for the precise churches, associations and monastery for which they are published. The Helgøya chapel and Neiden chapel have no distinct contact on the roster. The historic HTTP church URL has a current HTTPS destination."
+        },
+        {
+          "scope": "Dormition parish in Halden/Sarpsborg and Lien Gård",
+          "sources": [
+            "https://ortodoks-sarpsborg.no/",
+            "https://ortodoks-sarpsborg.no/kontakt",
+            "https://en.visitoestfold.com/listing/lien-g%C3%A5rd/547250301/"
+          ],
+          "result": "The current parish site explicitly identifies membership in the Serbian Orthodox Scandinavian Diocese and names two recurring worship buildings. Tistedal is the principal church. The regional public tourism directory supplies the official farm visitor address for the same site. The separate Soli worship point belongs to the Saint Basil community and was preserved."
+        },
+        {
+          "scope": "Serbian Orthodox worship in the Faroe Islands",
+          "sources": [
+            "https://www.mucf.se/sites/default/files/2025/11/serbisk-ort.2024.master.pdf#page=37",
+            "https://www.vasilijeostroski.com/",
+            "https://www.vasilijeostroski.com/parohije/",
+            "https://spc.rs/en/dioceses-of-the-serbian-orthodox-church/",
+            "https://episcopiascandinavia.se/parohia-ortodoxa-romana-din-insulele-feroe/"
+          ],
+          "result": "Hold. The Swedish agency report attests regular Norwegian Serbian services since 2022, but gives no exact venue. The Oslo parish and central Serbian diocesan listing did not supply a current Faroe worship address. The Romanian Tórshavn parish already in the directory is clearly distinct and supplies no evidence of a shared location."
+        }
+      ]
+    },
+    "no-serbian-scandinavia-followup": {
+      "v": 1,
+      "country": "NO",
+      "checked": "2026-12-16",
+      "scope": "Norway Serbian Scandinavian Diocese venue supplement",
+      "records": [
+        {
+          "scope": "Bygstad chapel location correction",
+          "sources": [
+            "https://ortodoks.org/Kirkeside/NO/sider/TEMA10/tema10bunn.html",
+            "https://ortodoks.org/Kirkeside/NO/sider/TEMA10/tema10EE.htm",
+            "https://www.ortodokskirke.no/kontakt",
+            "https://www.kirken-ringsaker.no/Kirkelige-handlinger/Gravferd/Gravplass"
+          ],
+          "result": "Two first-party Holy Nicholas visit and worship reports identify the same active catalogued chapel in Bygstad. The phrase Gravplass: Helgøya kirkegård is a separate cemetery line on the compact roster and not the chapel's location. Ringsaker lists that cemetery independently. Retain the existing ID for stable links and correct the visible name, locality and address."
+        },
+        {
+          "scope": "Saint Sunniva's Church Association and its chapel",
+          "sources": [
+            "https://ortodoksibergen.no/",
+            "https://greskorthodokskirke.no/images/documents/Norvighika/2025/06_2025_gudstjenester.pdf#page=2",
+            "https://ortodoks.org/Kirkeside/Jubileumshefte23.pdf#page=10"
+          ],
+          "result": "The association's own website provides the current name, role email, and exact location. The Orthodox owner separately describes its worship chapel inside the church house. An official Greek calendar establishes the full postal address and chapel name, in a hosted-service context. The historical Roman Catholic chapel of a similar name several streets away was excluded."
+        },
+        {
+          "scope": "Selje parish festival worship",
+          "sources": [
+            "https://www.seljakloster.com/seljumannamesse-2026",
+            "https://ortodoks.org/Kirkeside/MB2_2024.pdf#page=2",
+            "https://skjerikirken.no/arrangement/lysmesse-b3fb2861bc14"
+          ],
+          "result": "Announcement for 2026 and the parish's own 2024 bulletin both assign the recurring Orthodox Divine Liturgy to Holy Nicholas Parish at Selje church on the mainland. The host church's event page supplies its exact visitor address. There is no separate resident body or claim about the historic island monastery."
+        },
+        {
+          "scope": "Exact addresses for existing worship venues",
+          "sources": [
+            "https://www.vasilijeostroski.com/sarpsborg/",
+            "https://www.vasilijeostroski.com/tonsberg-2/",
+            "https://lokalhistoriewiki.no/Tor%C3%B8dveien",
+            "https://www.vasilijeostroski.com/mo-i-rana/",
+            "https://www.katolsk.no/organisasjon/nn/Mosjoen/var-frelsers-kirke-mo-i-rana",
+            "https://www.katolsk.no/nyheter/2013/01/ikke-lenger-utleie-av-var-frelsers-kirke-pa-selfors-til-dnk",
+            "https://www.ortodokskirke.no/hellige-trifon-skita",
+            "https://ortodoks.org/Kirkeside/Jubileumshefte23.pdf#page=16",
+            "https://ortodoks.org/Kirkeside/MB2_2022.pdf#page=2",
+            "https://arkitekturguide.uit.no/items/show/1098",
+            "https://dvmv.no/ssm-kulturminner/kulturminner-1/",
+            "https://www.ortodokskirke.no/kontakt",
+            "https://greskorthodokskirke.no/images/documents/Norvighika/2024/02_2024_gudstjenester.pdf#page=2"
+          ],
+          "result": "First-party Orthodox venues were identified before address refinement. For Selfors, the first-party Serbian page uses the alias Selfors Kirke, and the Catholic owner's official history identifies the building as Vår Frelsers; no host contacts were copied. Hurdal's church and forest chapel share the skete visitor site. Neiden was recorded with the named historic settlement, while Sandnes and Torød earned exact postal addresses."
+        },
+        {
+          "scope": "Bergen Myrrhbearers exact address",
+          "sources": [
+            "https://spc.rs/sr/news/16540.osvestan-novi-srpski-pravoslavni-hram-u-bergenu.html",
+            "https://www.vasilijeostroski.com/bergen/",
+            "https://www.dagen.no/nyheter/bedehus-solgt-til-ortodoks-menighet/528906"
+          ],
+          "result": "Hold exact street. The first-party consecration confirms the 2022 purchase but omits the street. A contemporary newspaper indicates Hagavik assembly house, but an exact street has not been tied to the Orthodox church by a competent current source. No assumption was made from the building occupied by a different association."
+        },
+        {
+          "scope": "Ålesund exact address",
+          "sources": [
+            "https://www.vasilijeostroski.com/olesund/"
+          ],
+          "result": "Hold exact address. The first-party page gives a historical worship notice and no venue. Its footer returns the central Oslo office, which does not belong here."
+        }
+      ]
+    },
+    "no-romanian-contacts": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "country": "NO",
+      "scope": "All Romanian Orthodox Diocese of Northern Europe rows for Norway plus its separately coded Svalbard mission",
+      "counts": {
+        "existing_rows_reviewed": 22,
+        "new_rows": 3,
+        "existing_rows_with_verified_phone_email": 22,
+        "new_rows_with_verified_phone_email": 2,
+        "new_rows_with_email_only": 1,
+        "local_role_contact_pairs": 9,
+        "address_updates_on_existing": 13
+      },
+      "canonical_sources": [
+        "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-norvegiei/",
+        "https://episcopiascandinavia.se/harta-interactiva-a-parohiilor-si-manastirilor-din-episcopia-ortodoxa-romana-a-europei-de-nord/",
+        "https://episcopiascandinavia.se/wp-content/uploads/2026/12/3.-MOBIL_harta_parohii_Scandinavia_v3.html",
+        "https://episcopiascandinavia.se/paraclisele-episcopale-ale-episcopiei-ortodoxe-romane-a-europei-de-nord/",
+        "https://episcopiascandinavia.se/manastirile-ortodoxe-romanesti-din-episcopia-ortodoxa-romana-a-europei-de-nord/"
+      ],
+      "notes": [
+        {
+          "item": "Official diocesan map version",
+          "decision": "Use stable map landing in citations and current December embed for the actual reading. The predecessor October embed now returns HTTP 404. Obtain the current embed from the landing page in future audits."
+        },
+        {
+          "item": "Public role contacts",
+          "decision": "The December map provides nine direct parish role pairs and explicitly assigns contact pairs to named satellite bodies. Copy those paired referrals only where the owning church explicitly attaches them to the location. Do not suggest these are dedicated branch offices. A separately listed Oslo deacon number differs between outdated snapshots and a proposed new domain, so only the established official pastoral contact is included."
+        },
+        {
+          "item": "Three formerly omitted directory bodies",
+          "decision": "Harstad is a filial and Porsgrunn/Skien a parish in the December diocese roster and map. Neither publishes an exact address, and the map uses city-center pins. Nodeland monastery is documented separately from its co-located parish with institutional email, current diocese map and monastery index, and the Patriarchate newspaper confirms the December 2025 founding and 2026 church consecration. Do not collapse different canonical bodies into a single row because they share a building."
+        },
+        {
+          "item": "Narvik rank and expanded patronage",
+          "decision": "The live diocesan roster and December map title it a parish under the Nursing Icon of Tibles, with Saints George the Pilgrim, Theodoret of Kola and Varlaam of Keret. Keep the established ID even though its suffix reflects the old filial status."
+        },
+        {
+          "item": "Oslo parish website",
+          "decision": "Remove the obsolete dot-net domain, which returned HTTP 200 for unrelated casino content. Norway organization registry gives dot-no, which failed DNS. A dot-com page repeats the correct chapel, clergy information and service times, but no first-party parish or church links establish control and the HTML title is romania-build-express. Leave site field empty pending confirmation. The old Ullern address remains a historical venue. The official diocese and map both confirm Voksen kapell."
+        },
+        {
+          "item": "Other website destinations",
+          "decision": "Bergen resolves to the non-www HTTPS URL. Stavanger answered with its own active site. Haugesund no longer resolves. Kristiansand returns HTTP 503 across HTTPS, www and contact page probes, so keep the verified parish and contacts with no own website until it answers. No alternate unrelated listings were assigned as official sites."
+        },
+        {
+          "item": "Postal and host evidence",
+          "decision": "Kartverket confirms Ålesund 6005, Brattholmen 5350, Nodeland 4645, and Tromsø 9009. The Norwegian host names Østre Fredrikstad chapel and confirms Gamlebyveien 1. The municipality lists Tromsø cemetery at Kirkegårdsvegen 41 rather than 1. Use 41 for the same named official diocesan venue, while holding the January 2026 special liturgy at Norkirken as an occasional event."
+        },
+        {
+          "item": "Skjervøy recurring host",
+          "decision": "The genuine Strandveien 39B address of Skjervøy kirke is supported by the Romanian diocese 2019 schedule, 2025 host meeting minutes releasing the church to the Romanian Orthodox community, the January 2026 bishop schedule naming the same host, and the Norwegian church database. The 2026 event schedule transcription says number 393, which does not exist there according to Kartverket."
+        },
+        {
+          "item": "Existing rows without verified street",
+          "decision": "Hamar, Harstad, Flekkefjord, Kirkenes, Mo i Rana, Molde, Myre, Narvik, Porsgrunn/Skien, Stord and Svalbard are retained with the officially assigned parent parish contact. City-center pins do not establish worship premises. Do not copy a different jurisdiction’s street where the community names overlap."
+        }
+      ]
+    },
+    "nordic-antioch-review": {
+      "checked": "2026-12-16",
+      "sources": [
+        "https://antiokia.se/vara-forsamlingar/",
+        "https://antiokia.se/vart-prasterskap/",
+        "https://antiokia.se/kontakt/",
+        "https://www.svpetka.no/about"
+      ],
+      "records": [
+        "se-antioch-sodertalje-annunciation-cathedral",
+        "se-antioch-upplands-vasby-john-damascus",
+        "se-antioch-norrkoping-saint-george",
+        "se-antioch-motala-saint-nicholas",
+        "se-antioch-orebro-saint-basil",
+        "se-antioch-eskilstuna-saint-demetrius",
+        "se-antioch-nykoping-resurrection",
+        "se-antioch-gavle-prophet-elijah",
+        "se-antioch-trollhattan-peter-paul",
+        "se-antioch-jonkoping-andrew-crete",
+        "se-antioch-gothenburg-saint-demetrius",
+        "se-antioch-uddevalla-theophany",
+        "no-mk-oslo-saint-petka",
+        "no-antioch-oslo-transfiguration",
+        "no-antioch-trondheim-nativity",
+        "se-antioch-linkoping-sigfrid-rafael",
+        "se-antioch-skovde-saint-george"
+      ],
+      "held": {
+        "Bergen": "The official Antiochian roster calls the parish under formation. Local worship and a parish name are not yet confirmed.",
+        "Avesta and Katrineholm": "Clergy coverage is listed without a named parish on the jurisdiction roster.",
+        "Oslo and Trondheim": "Named parishes and assigned clergy are confirmed. The roster gives no street address."
+      }
+    },
+    "december_venue_and_identity_changes": {
+      "no-ep-bo-saint-olav": {
+        "address": {
+          "previous": [
+            "Kyrkjevegen 78",
+            "3800 Bo i Telemark, Norway"
+          ],
+          "current": [
+            "c/o Midt-Telemark kyrkjelege fellesråd",
+            "Kyrkjevegen 78",
+            "3800 Bø i Telemark"
+          ]
+        }
+      },
+      "no-sr-nicholas-bergen-association": {
+        "address": {
+          "previous": [
+            "Repslagergaten 17",
+            "Skuteviken, Bergen, Norway"
+          ],
+          "current": [
+            "Repslagergaten 17",
+            "5033 Bergen"
+          ]
+        },
+        "site": {
+          "previous": "https://www.ortodoksibergen.no",
+          "current": "https://ortodoksibergen.no/"
+        },
+        "name": {
+          "previous": "Bergen Church Association",
+          "current": "Church Association of Saint Sunniva of Selja in Bergen"
+        }
+      },
+      "no-sr-nicholas-rogaland-transfiguration-association": {
+        "site": {
+          "previous": "http://ortodoksstavanger.no/",
+          "current": "https://ortodoksstavanger.no/"
+        }
+      },
+      "no-sr-hurdal-holy-tryphon-skete": {
+        "address": {
+          "previous": [
+            "Hurdal, Norway"
+          ],
+          "current": [
+            "Hellige Trifon Skita",
+            "Stensrudveien 1",
+            "2090 Hurdal"
+          ]
+        }
+      },
+      "no-sr-sarpsborg-soli-church-service-point": {
+        "address": {
+          "previous": [
+            "Soli kirke",
+            "Desiderias vei 200",
+            "1719 Greaker, Norway"
+          ],
+          "current": [
+            "Soli kirke",
+            "Desiderias vei 200",
+            "1719 Greåker"
+          ]
+        }
+      },
+      "no-sr-tonsberg-torod-church-service-point": {
+        "address": {
+          "previous": [
+            "Torod kirke",
+            "3135 Torod, Norway"
+          ],
+          "current": [
+            "Torød kirke",
+            "Torødveien 29",
+            "3135 Torød"
+          ]
+        },
+        "name": {
+          "previous": "Serbian Orthodox Service Point at Torod Church in Tonsberg",
+          "current": "Serbian Orthodox Service Point at Torød Church near Tønsberg"
+        }
+      },
+      "no-sr-mo-i-rana-selfors-church-service-point": {
+        "address": {
+          "previous": [
+            "Selfors Kirke",
+            "Mo i Rana, Norway"
+          ],
+          "current": [
+            "Vår Frelsers kirke (Selfors kirke)",
+            "Skipper Nilsens gate 49",
+            "8613 Mo i Rana"
+          ]
+        }
+      },
+      "no-sr-sandnes-saint-elizabeth-chapel": {
+        "address": {
+          "previous": [
+            "Daleveien 3",
+            "Sandnes, Norway"
+          ],
+          "current": [
+            "Daleveien 3",
+            "4328 Sandnes"
+          ]
+        }
+      },
+      "no-sr-neiden-saint-george-chapel": {
+        "address": {
+          "previous": [
+            "Neiden, Norway"
+          ],
+          "current": [
+            "Skoltebyen",
+            "9930 Neiden"
+          ]
+        }
+      },
+      "no-sr-helgoya-saint-john-theologian-chapel": {
+        "address": {
+          "previous": [
+            "Helgoya kirkegard",
+            "Norway"
+          ],
+          "current": [
+            "Johnsegarden",
+            "6977 Bygstad"
+          ]
+        },
+        "name": {
+          "previous": "Holy Apostle John the Theologian Chapel at Helgoya Cemetery",
+          "current": "Chapel of Saint John the Theologian at Johnsegarden in Bygstad"
+        }
+      },
+      "no-ro-alesund-nursing-icon-myrrhbearers-niculitel": {
+        "address": {
+          "previous": [
+            "Kirkegata 33A",
+            "Alesund, Norway"
+          ],
+          "current": [
+            "Kirkegata 33A",
+            "6005 Ålesund"
+          ]
+        }
+      },
+      "no-ro-bergen-theotokos-icons-martyrs": {
+        "address": {
+          "previous": [
+            "Brattholmen 35",
+            "5350 Bergen, Norway"
+          ],
+          "current": [
+            "Brattholmen 35",
+            "5350 Brattholmen"
+          ]
+        },
+        "site": {
+          "previous": "https://www.parohiabergen.no",
+          "current": "https://parohiabergen.no/"
+        }
+      },
+      "no-ro-bergen-saints-macarius-episcopal-chapel": {
+        "name": {
+          "previous": "Episcopal Chapel of the Synaxis of the Saints Macarius in Bergen",
+          "current": "Episcopal Chapel of the Nursing Theotokos Icon of Tibles and the Synaxis of the Saints Macarius in Bergen"
+        }
+      },
+      "no-ro-forde-ascension": {
+        "address": {
+          "previous": [
+            "Forde Bedehus",
+            "Elstervegen 2A",
+            "6809 Forde, Norway"
+          ],
+          "current": [
+            "Førde Bedehus",
+            "Elstervegen 2A",
+            "6809 Førde"
+          ]
+        }
+      },
+      "no-ro-fredrikstad-theotokos-martyrs": {
+        "address": {
+          "previous": [
+            "Ostre Gravlund kapell",
+            "Gamlebyveien 1",
+            "1632 Gamle Fredrikstad, Norway"
+          ],
+          "current": [
+            "Østre Fredrikstad kapell",
+            "Gamlebyveien 1",
+            "1632 Gamle Fredrikstad"
+          ]
+        }
+      },
+      "no-ro-haugesund-all-blessed-icon-macarius": {
+        "address": {
+          "previous": [
+            "Tittelsnesvegen 346",
+            "5514 Haugesund, Norway"
+          ],
+          "current": [
+            "Tittelsnesvegen 346",
+            "5514 Haugesund"
+          ]
+        }
+      },
+      "no-ro-kristiansand-theotokos-mina-macarius": {
+        "address": {
+          "previous": [
+            "Songdalsvegen 342",
+            "4645 Nodeland, Norway"
+          ],
+          "current": [
+            "Songdalsvegen 342",
+            "4645 Nodeland"
+          ]
+        },
+        "site": {
+          "previous": "https://parohia-kristiansand.org",
+          "current": null
+        }
+      },
+      "no-ro-narvik-george-theodoret-filial": {
+        "rank": {
+          "previous": "Filial",
+          "current": "Parish"
+        },
+        "name": {
+          "previous": "Filial of Saints George the Pilgrim and Theodoret of Kola in Narvik",
+          "current": "Parish of the Nursing Theotokos Icon of Tibles and Saints George the Pilgrim, Theodoret of Kola, and Varlaam of Keret in Narvik"
+        }
+      },
+      "no-ro-oslo-resurrection-theotokos-martyrs": {
+        "address": {
+          "previous": [
+            "Voksen kapell",
+            "Jarbakken 7",
+            "0767 Oslo, Norway"
+          ],
+          "current": [
+            "Voksen kapell",
+            "Jarbakken 7",
+            "0767 Oslo"
+          ]
+        },
+        "site": {
+          "previous": "https://www.parohiaoslo.net",
+          "current": null
+        }
+      },
+      "no-ro-stavanger-theotokos-annunciation-calnic-swithun": {
+        "address": {
+          "previous": [
+            "Stefanuskyrkja",
+            "Tarnveien 4",
+            "4365 Narbo, Norway"
+          ],
+          "current": [
+            "Stefanuskyrkja",
+            "Tårnveien 4",
+            "4365 Nærbø"
+          ]
+        },
+        "site": {
+          "previous": "https://www.parohiastavanger.no",
+          "current": "https://www.parohiastavanger.no/"
+        }
+      },
+      "no-ro-tromso-shepherdess-icon-saints": {
+        "address": {
+          "previous": [
+            "Tromso gravlunds kapell",
+            "Kirkegardsvegen 1",
+            "Tromso, Norway"
+          ],
+          "current": [
+            "Tromsø gravlunds kapell",
+            "Kirkegårdsvegen 41",
+            "9009 Tromsø"
+          ]
+        }
+      },
+      "no-ro-trondheim-theotokos-voivodes-olav": {
+        "address": {
+          "previous": [
+            "Stavne Kapell",
+            "Osloveien 155D",
+            "7019 Trondheim, Norway"
+          ],
+          "current": [
+            "Stavne kapell",
+            "Osloveien 155D",
+            "7019 Trondheim"
+          ]
+        }
+      }
+    }
+  }
 }

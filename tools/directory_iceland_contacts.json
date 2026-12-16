@@ -1,0 +1,104 @@
+{
+  "is-ep-reykjavik-apostle-bartholomew": {
+    "seat": "Reykjavík",
+    "address": [
+      "Friðrikskapella",
+      "Hlíðarendi 6 (Valshlíð)",
+      "102 Reykjavík"
+    ],
+    "address_source": "https://gomos.se/en/hierarchical-divine-liturgy-in-reykjavik-iceland-at-14-09-2026/",
+    "sources": [
+      "https://gomos.se/en/hierarchical-divine-liturgy-in-reykjavik-iceland-at-14-09-2026/",
+      "https://gomos.se/en/about-the-metropolis/parishes/",
+      "https://kirkjan.is/kirkjur/fridrikskapella"
+    ],
+    "checked": "2026-12-16",
+    "site": null,
+    "site_of": "ep-sweden"
+  },
+  "is-ro-reykjavik-resurrection": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eorii.com/?p=parohii",
+      "https://basilica.ro/povestea-emotionanta-a-capelei-romanesti-de-la-reykjavik/",
+      "https://gomos.se/en/hierarchical-divine-liturgy-in-reykjavik-iceland-at-14-09-2026/"
+    ],
+    "site_of": "ro-ireland-iceland",
+    "phones": [
+      "+44 7492 299927"
+    ],
+    "emails": [
+      "reykjavik@eorii.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eorii.com/?p=parohii"
+    ],
+    "seat": "Reykjavík",
+    "address": [
+      "Friðrikskapella",
+      "Hlíðarendi 6 (Valshlíð)",
+      "102 Reykjavík"
+    ],
+    "address_source": "https://gomos.se/en/hierarchical-divine-liturgy-in-reykjavik-iceland-at-14-09-2026/",
+    "site": null
+  },
+  "is-russia-reykjavik-saint-nicholas-stauropegic": {
+    "site": "http://www.orthodox.is/",
+    "checked": "2026-12-16",
+    "sources": [
+      "http://www.orthodox.is/",
+      "http://www.orthodox.is/p/blog-page.html",
+      "https://eparchia.patriarchia.ru/article/123540"
+    ],
+    "phones": [
+      "+354-776-47-34"
+    ],
+    "emails": [
+      "eycetim@yahoo.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "http://www.orthodox.is/"
+    ],
+    "seat": "Reykjavík",
+    "address": [
+      "Öldugata 44",
+      "101 Reykjavík"
+    ],
+    "address_source": "http://www.orthodox.is/p/blog-page.html",
+    "services": [
+      "Суббота: Вечернее богослужение в 18:00",
+      "Воскресенье: Божественная литургия с 10:00 до 12:30"
+    ]
+  },
+  "is-serbian-reykjavik-nativity-theotokos": {
+    "address": [
+      "Friðrikskapella",
+      "Hlíðarendi 6-10",
+      "102 Reykjavík"
+    ],
+    "site": "https://www.spc.is/novosti.php",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.spc.is/novosti.php",
+      "https://www.spc.is/kontakt.php",
+      "https://eparchia.patriarchia.ru/article/117598?path=/news/europe"
+    ],
+    "phones": [
+      "+354 843 5859",
+      "+354 777 5629",
+      "+387 65 561 812"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.spc.is/kontakt.php",
+      "https://www.spc.is/novosti.php"
+    ],
+    "seat": "Reykjavík",
+    "address_source": "https://www.spc.is/novosti.php",
+    "emails": [
+      "spc@spc.is"
+    ]
+  }
+}

@@ -1,4 +1,24 @@
 {
+  "se-antioch-eskilstuna-saint-demetrius": {
+    "emails": [
+      "basillios.alkhalil@antiokia.se"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://antiokia.se/vara-forsamlingar/",
+      "https://antiokia.se/vart-prasterskap/"
+    ]
+  },
+  "se-antioch-gavle-prophet-elijah": {
+    "emails": [
+      "josef.awad@antiokia.se"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://antiokia.se/vara-forsamlingar/",
+      "https://antiokia.se/vart-prasterskap/"
+    ]
+  },
   "se-antioch-gothenburg-resurrection": {
     "contact_checked": "2026-12-16",
     "contact_sources": [
@@ -24,6 +44,16 @@
       "Söndagsliturgier i S:t Matteus kapell. Lördagsliturgier i Stefan Dečanskis kyrka enligt församlingens kalender."
     ]
   },
+  "se-antioch-gothenburg-saint-demetrius": {
+    "emails": [
+      "demetrios.elias@antiokia.se"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://antiokia.se/vara-forsamlingar/",
+      "https://antiokia.se/vart-prasterskap/"
+    ]
+  },
   "se-antioch-hammaro-saint-olav": {
     "contact_checked": "2026-12-16",
     "contact_sources": [
@@ -42,6 +72,96 @@
       "https://www.heligeolav.se/om-oss",
       "https://www.heligeolav.se/kalender",
       "https://kristiuppstandelse.se/lankar/"
+    ]
+  },
+  "se-antioch-jonkoping-andrew-crete": {
+    "emails": [
+      "issa.saleiby@antiokia.se"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://antiokia.se/vara-forsamlingar/",
+      "https://antiokia.se/vart-prasterskap/"
+    ]
+  },
+  "se-antioch-motala-saint-nicholas": {
+    "emails": [
+      "elia.neamah@antiokia.se"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://antiokia.se/vara-forsamlingar/",
+      "https://antiokia.se/vart-prasterskap/"
+    ]
+  },
+  "se-antioch-norrkoping-saint-george": {
+    "emails": [
+      "issa.saleiby@antiokia.se"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://antiokia.se/vara-forsamlingar/",
+      "https://antiokia.se/vart-prasterskap/"
+    ]
+  },
+  "se-antioch-nykoping-resurrection": {
+    "emails": [
+      "boutros.albitar@antiokia.se"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://antiokia.se/vara-forsamlingar/",
+      "https://antiokia.se/vart-prasterskap/"
+    ]
+  },
+  "se-antioch-orebro-saint-basil": {
+    "emails": [
+      "basillios.alkhalil@antiokia.se"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://antiokia.se/vara-forsamlingar/",
+      "https://antiokia.se/vart-prasterskap/"
+    ]
+  },
+  "se-antioch-sodertalje-annunciation-cathedral": {
+    "emails": [
+      "basillios.alkhalil@antiokia.se"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://antiokia.se/vara-forsamlingar/",
+      "https://antiokia.se/vart-prasterskap/"
+    ]
+  },
+  "se-antioch-trollhattan-peter-paul": {
+    "emails": [
+      "demetrios.elias@antiokia.se"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://antiokia.se/vara-forsamlingar/",
+      "https://antiokia.se/vart-prasterskap/"
+    ]
+  },
+  "se-antioch-uddevalla-theophany": {
+    "emails": [
+      "paulos.esber@antiokia.se"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://antiokia.se/vara-forsamlingar/",
+      "https://antiokia.se/vart-prasterskap/"
+    ]
+  },
+  "se-antioch-upplands-vasby-john-damascus": {
+    "emails": [
+      "josef.awad@antiokia.se"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://antiokia.se/vara-forsamlingar/",
+      "https://antiokia.se/vart-prasterskap/"
     ]
   },
   "se-bg-malmo-theotokos": {
@@ -277,6 +397,15 @@
     ],
     "emails": [
       "malmo@mpc-oa.se"
+    ]
+  },
+  "se-ocu-stockholm-faith-hope-love-sophia": {
+    "site": "https://www.facebook.com/ukrortodoxsverige/",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.rivne-cerkva.rv.ua/news/5893-ukrainskyi-front-u-krainakh-skandynavii-shvetsiia-norvehiia.html",
+      "https://www.skr.org/medlemskyrkor/ukrainas-ortodoxa-kyrkas-kaplanmission-i-sverige/",
+      "https://www.facebook.com/ukrortodoxsverige/"
     ]
   },
   "se-ro-boden-lady-of-lapland": {
@@ -894,6 +1023,13 @@
     "contact_sources": [
       "https://www.crkva.se/razno/kontakta_oss.htm",
       "https://www.eniro.se/serbisk-ortodoxa+kyrkans+biskopsstift+f%C3%B6r+ska+v%C3%A5xtorp/14360750/firma"
+    ]
+  },
+  "se-uoc-gothenburg-parish": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://uoc-news.church/2026/08/21/ijerarxi-upc-vidvidali-ukrajinski-parafiji-u-shveciji-norvegiji-ta-ugorshhini/",
+      "https://vzcz.church.ua/2026/08/20/jepiskop-veniamin-vidvidav-parafiji-upc-v-krajinax-skandinaviji/"
     ]
   },
   "se-uoc-stockholm-pochaiv-icon": {

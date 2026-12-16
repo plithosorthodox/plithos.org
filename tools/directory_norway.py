@@ -721,6 +721,248 @@ ROWS = {
 }
 
 
+
+ROWS["ep-sweden"].extend([
+    {
+        'id': 'no-ep-bo-saint-olav-tomaskapellet',
+        'parent': 'no-ep-bo-saint-olav',
+        'kind': 'parish',
+        'rank': 'Worship Site',
+        'name': 'Saint Olav Mission Worship at St Thomas Chapel in Bø',
+        'local': 'Tomaskapellet ved Bø kyrkje',
+        'country': 'NO',
+        'seat': 'Bø i Telemark',
+        'address': ['Tomaskapellet ved Bø kyrkje', 'Kyrkjevegen 62', '3800 Bø i Telemark'],
+        'address_source': 'https://olavsmisjon.no/en/palm-sunday-in-b-invitation-to-divine-service-and-fellowship/',
+        'sources': ['https://olavsmisjon.no/en/palm-sunday-in-b-invitation-to-divine-service-and-fellowship/',
+         'https://olavsmisjon.no/en/prayer-for-ukrainian-youth-during-the-entrance-exam-period/',
+         'https://mtkyrkje.no/kontakt'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'no-ep-bo-saint-olav-old-church',
+        'parent': 'no-ep-bo-saint-olav',
+        'kind': 'parish',
+        'rank': 'Worship Site',
+        'name': 'Saint Olav Mission Worship at Bø Old Church',
+        'local': 'Bø gamle kyrkje',
+        'country': 'NO',
+        'seat': 'Bø i Telemark',
+        'address': ['Bø gamle kyrkje', 'Kyrkjevegen 62', '3800 Bø i Telemark'],
+        'address_source': 'https://olavsmisjon.no/oversikt-over-ortodokse-p-skegudstjenester-i-norge-la-oss-feire-oppstandelsen-sammen/',
+        'sources': ['https://olavsmisjon.no/oversikt-over-ortodokse-p-skegudstjenester-i-norge-la-oss-feire-oppstandelsen-sammen/',
+         'https://olavsmisjon.no/category/kunngjoringer/',
+         'https://gomos.se/en/his-eminence-metropolitan-cleopas-of-swedens-homily-at-st-olav-missionary-community-for-the-ukrainian-speaking-brethren/'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'no-ep-floro-saint-olav-mission-worship',
+        'parent': 'no-ep-bo-saint-olav',
+        'kind': 'parish',
+        'rank': 'Worship Site',
+        'name': 'Saint Olav Mission Worship at Florø Church',
+        'local': 'Florø kyrkje',
+        'country': 'NO',
+        'seat': 'Florø',
+        'address': ['Florø kyrkje', 'Hans Blomgate 1', '6905 Florø'],
+        'address_source': 'https://olavsmisjon.no/oversikt-over-ortodokse-p-skegudstjenester-i-norge-la-oss-feire-oppstandelsen-sammen/',
+        'sources': ['https://olavsmisjon.no/ortodokse-festgudstjenester-i-ikornnes-flor-og-sogndal-5-7-januar/',
+         'https://olavsmisjon.no/oversikt-over-ortodokse-p-skegudstjenester-i-norge-la-oss-feire-oppstandelsen-sammen/'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'no-ep-sogndal-saint-olav-mission-worship',
+        'parent': 'no-ep-bo-saint-olav',
+        'kind': 'parish',
+        'rank': 'Worship Site',
+        'name': 'Saint Olav Mission Worship at SIM Church in Sogndal',
+        'local': 'SIM-kirken',
+        'country': 'NO',
+        'seat': 'Sogndal',
+        'address': ['SIM-kirken, 2. etasje', 'Granden 23', '6856 Sogndal'],
+        'address_source': 'https://olavsmisjon.no/oversikt-over-ortodokse-p-skegudstjenester-i-norge-la-oss-feire-oppstandelsen-sammen/',
+        'sources': ['https://olavsmisjon.no/ortodokse-festgudstjenester-i-ikornnes-flor-og-sogndal-5-7-januar/',
+         'https://olavsmisjon.no/oversikt-over-ortodokse-p-skegudstjenester-i-norge-la-oss-feire-oppstandelsen-sammen/'],
+        'checked': '2026-12-16',
+    },
+])
+
+
+ROWS["sr-scandinavia"].extend([
+    {
+        'id': 'no-sr-tistedal-dormition-parish',
+        'name': 'Orthodox Parish of the Dormition of the Mother of God in Halden and Sarpsborg',
+        'local': 'Guds Moders Hensovnelse, ortodoks menighet i Halden og Sarpsborg',
+        'parent': 'sr-scandinavia',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'country': 'NO',
+        'seat': 'Tistedal',
+        'address': ['Anders Syvertsens vei 5', '1792 Tistedal'],
+        'site': 'https://ortodoks-sarpsborg.no/',
+        'languages': ['Norwegian'],
+        'services': ['Hver Søndag kl. 10'],
+        'checked': '2026-12-16',
+        'sources': ['https://ortodoks-sarpsborg.no/', 'https://ortodoks-sarpsborg.no/kontakt'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://ortodoks-sarpsborg.no/kontakt'],
+        'phones': ['+47 47 48 82 77'],
+        'emails': ['ortodoksprest@gmail.com'],
+    },
+    {
+        'id': 'no-sr-skjeberg-lien-gard-chapel',
+        'name': 'Lien Gård Chapel in Skjeberg',
+        'local': 'Gårdskapellet på Lien Gård',
+        'parent': 'no-sr-tistedal-dormition-parish',
+        'kind': 'parish',
+        'rank': 'Chapel',
+        'country': 'NO',
+        'seat': 'Skjeberg',
+        'address': ['Lien Gård', 'Hornneslien 55', '1746 Skjeberg'],
+        'checked': '2026-12-16',
+        'sources': ['https://ortodoks-sarpsborg.no/',
+         'https://ortodoks-sarpsborg.no/kontakt',
+         'https://en.visitoestfold.com/listing/lien-g%C3%A5rd/547250301/'],
+    },
+    {
+        'id': 'no-sr-bergen-saint-sunniva-chapel',
+        'name': 'Chapel of Saint Sunniva of Selja in Bergen',
+        'local': 'Hellige Sunniva av Selja kapell',
+        'parent': 'no-sr-nicholas-bergen-association',
+        'kind': 'parish',
+        'rank': 'Chapel',
+        'country': 'NO',
+        'seat': 'Bergen',
+        'address': ['Repslagergaten 17', '5033 Bergen'],
+        'checked': '2026-12-16',
+        'sources': ['https://ortodoksibergen.no/',
+         'https://greskorthodokskirke.no/images/documents/Norvighika/2025/06_2025_gudstjenester.pdf#page=2',
+         'https://ortodoks.org/Kirkeside/Jubileumshefte23.pdf#page=10'],
+    },
+    {
+        'id': 'no-sr-selje-saint-nicholas-worship-site',
+        'name': 'Holy Nicholas Parish Worship Site at Selje Church',
+        'local': 'Ortodoks guddommelig liturgi i Selje kyrkje',
+        'parent': 'no-sr-holy-nicholas-parish',
+        'kind': 'parish',
+        'rank': 'Worship Site',
+        'country': 'NO',
+        'seat': 'Selje',
+        'address': ['Selje kyrkje', 'Kyrkjevegen 73', '6740 Selje'],
+        'checked': '2026-12-16',
+        'sources': ['https://www.seljakloster.com/seljumannamesse-2026',
+         'https://ortodoks.org/Kirkeside/MB2_2024.pdf#page=2',
+         'https://skjerikirken.no/arrangement/lysmesse-b3fb2861bc14'],
+    },
+])
+
+
+ROWS["ro-northern-europe"].extend([
+    {
+        'id': 'no-ro-harstad-eulogia-boniface-aglaia-drosida-hyacinth-filial',
+        'parent': 'ro-northern-europe',
+        'kind': 'parish',
+        'rank': 'Filial',
+        'name': 'Filial of the Martyrs Eulogia, Boniface, Aglaia, Drosida, and Hyacinth in Harstad',
+        'local': ('Filia Sfinții Mucenici Evloghia de la Samurcășești, Bonifatie și Aglaia, Drosida, fiica '
+         'împăratului Traian, și Iachint, paharnicul lui, de la Roma'),
+        'country': 'NO',
+        'checked': '2026-12-16',
+        'sources': ['https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-norvegiei/',
+         'https://episcopiascandinavia.se/harta-interactiva-a-parohiilor-si-manastirilor-din-episcopia-ortodoxa-romana-a-europei-de-nord/',
+         'https://episcopiascandinavia.se/wp-content/uploads/2026/12/3.-MOBIL_harta_parohii_Scandinavia_v3.html'],
+        'phones': ['+47 41 063 773'],
+        'emails': ['prioannicolae@gmail.com'],
+        'contact_sources': ['https://episcopiascandinavia.se/wp-content/uploads/2026/12/3.-MOBIL_harta_parohii_Scandinavia_v3.html'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'no-ro-porsgrunn-skien-nursing-icon-blandina-martyrs',
+        'parent': 'ro-northern-europe',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'name': ('Parish of the Nursing Theotokos Icon of Tibles, St Blandina, and the Martyrs Trajan, '
+         'Hippolytus, Quadratus, and Primus in Porsgrunn and Skien'),
+        'local': ('Parohia Cinstirea Icoanei Maicii Domnului „Alăptătoarea de la Țibleș”, Sfânta '
+         'Mărturisitoare Blandina de la Iași și Sfinții Mucenici Traian, Ipolit, Codrat și Prim '
+         'de la Roma'),
+        'country': 'NO',
+        'checked': '2026-12-16',
+        'sources': ['https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-norvegiei/',
+         'https://episcopiascandinavia.se/harta-interactiva-a-parohiilor-si-manastirilor-din-episcopia-ortodoxa-romana-a-europei-de-nord/',
+         'https://episcopiascandinavia.se/wp-content/uploads/2026/12/3.-MOBIL_harta_parohii_Scandinavia_v3.html'],
+        'phones': ['+47 46 350 375'],
+        'emails': ['prvaleriu@gmail.com'],
+        'contact_sources': ['https://episcopiascandinavia.se/wp-content/uploads/2026/12/3.-MOBIL_harta_parohii_Scandinavia_v3.html'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'no-ro-nodeland-nursing-icon-girdle-saints-macarius-monastery',
+        'parent': 'ro-northern-europe',
+        'kind': 'monastery',
+        'rank': 'Monastery',
+        'name': ('Monastery of the Nursing Theotokos Icon of Tibles, the Girdle of the Theotokos, and the '
+         'Saints Macarius in Nodeland'),
+        'local': ('Mănăstirea Cinstirea Icoanei Maicii Domnului „Alăptătoarea” de la Țibleș și a Brâului '
+         'Preasfintei Născătoare de Dumnezeu, Sfântul Cuvios Macarie Protopsaltul de la București '
+         'și Soborul Tuturor Sfinților Macarie'),
+        'country': 'NO',
+        'checked': '2026-12-16',
+        'sources': ['https://episcopiascandinavia.se/manastirile-ortodoxe-romanesti-din-episcopia-ortodoxa-romana-a-europei-de-nord/',
+         'https://episcopiascandinavia.se/wp-content/uploads/2026/12/3.-MOBIL_harta_parohii_Scandinavia_v3.html',
+         'https://ziarullumina.ro/actualitate-religioasa/diaspora/evenimente-misionare-si-duhovnicesti-in-danemarca-si-norvegia-210133.html'],
+        'address': ['Songdalsvegen 342', '4645 Nodeland'],
+        'emails': ['manastireanodeland@gmail.com'],
+        'contact_sources': ['https://episcopiascandinavia.se/wp-content/uploads/2026/12/3.-MOBIL_harta_parohii_Scandinavia_v3.html'],
+        'contact_checked': '2026-12-16',
+    },
+])
+
+
+ROWS["antioch"] = [
+    {
+        'id': 'no-antioch-oslo-transfiguration',
+        'parent': 'antioch',
+        'country': 'NO',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'name': 'Transfiguration Antiochian Orthodox Parish in Oslo',
+        'local': 'Kristi förklarings församling',
+        'seat': 'Oslo',
+        'checked': '2026-12-16',
+        'sources': ['https://antiokia.se/vara-forsamlingar/', 'https://antiokia.se/vart-prasterskap/'],
+        'site_of': 'antioch',
+        'emails': ['paisios.yazgi@antiokia.se'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://antiokia.se/vara-forsamlingar/', 'https://antiokia.se/vart-prasterskap/'],
+    },
+    {
+        'id': 'no-antioch-trondheim-nativity',
+        'parent': 'antioch',
+        'country': 'NO',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'name': 'Nativity of Christ Antiochian Orthodox Parish in Trondheim',
+        'local': 'Kristi födelses församling',
+        'seat': 'Trondheim',
+        'checked': '2026-12-16',
+        'sources': ['https://antiokia.se/vara-forsamlingar/', 'https://antiokia.se/vart-prasterskap/'],
+        'site_of': 'antioch',
+        'emails': ['paisios.yazgi@antiokia.se'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://antiokia.se/vara-forsamlingar/', 'https://antiokia.se/vart-prasterskap/'],
+    },
+]
+
+
+CONTACT_REVIEW = json.loads(Path(__file__).with_name(
+    "directory_norway_contacts.json").read_text(encoding="utf-8"))
+_contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
+if CONTACT_REVIEW.keys() - _contact_rows.keys():
+    raise ValueError("Norway contact review references unknown locations")
+for _id, _update in CONTACT_REVIEW.items():
+    _contact_rows[_id].update(_update)
+
 SHARED_MULTI_COUNTRY_PARENTS = frozenset(ROWS)
 
 ENGLISH_NAMES = {
@@ -730,14 +972,15 @@ ENGLISH_NAMES = {
 }
 
 EXPECTED = {
+    "antioch": 2,
     "bg-western-central-europe": 1,
-    "ep-sweden": 5,
+    "ep-sweden": 9,
     "mk-europe": 1,
-    "ro-northern-europe": 22,
+    "ro-northern-europe": 25,
     "ru-archdiocese-western-europe": 2,
     "ru-murmansk": 1,
     "russia": 14,
-    "sr-scandinavia": 29,
+    "sr-scandinavia": 33,
     "ukraine-uoc": 8,
     "ukraine-ocu": 3,
 }
@@ -745,7 +988,6 @@ EXPECTED = {
 AUDITED_NO_ROWS = {
     "alexandria": "https://www.patriarchateofalexandria.com/archdioceses/?lang=en",
     "albania": "https://orthodoxalbania.org/2026/en/church-organization-2026/",
-    "antioch": "https://antiochpatriarchate.org/en/page/3011/",
     "cyprus": "https://churchofcyprus.org.cy/diikitiki_diathrosi",
     "czech-slovak": "https://orthodox.sk/schematizmus/pravoslavna-eparchia/",
     "estonia": "https://www.eoc.ee/fr/eglise-orthodoxe-destonie/structure/",

@@ -1,0 +1,471 @@
+{
+  "dk-ep-roskilde-saint-george-ioannina": {
+    "site": "https://greekorthodoxparishroskilde.wordpress.com/",
+    "sources": [
+      "https://gomos.se/en/about-the-metropolis/parishes/",
+      "https://greekorthodoxparishroskilde.wordpress.com/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+46735614845"
+    ],
+    "emails": [
+      "stafan70@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://gomos.se/en/about-the-metropolis/parishes/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "dk-ro-aabenraa-nursing-theotokos": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/",
+      "https://biserica-aabenraa.dk/"
+    ],
+    "phones": [
+      "+4550111452"
+    ],
+    "emails": [
+      "info@biserica-aabenraa.dk",
+      "preotmarinconstantinciumasu@gmail.com",
+      "pr.marin@biserica-aabenraa.dk"
+    ],
+    "address": [
+      "Vestergade 5",
+      "6360 Bolderslev"
+    ],
+    "sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/",
+      "https://biserica-aabenraa.dk/"
+    ],
+    "site": "https://biserica-aabenraa.dk/"
+  },
+  "dk-ro-aalborg-entry-theotokos": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/"
+    ],
+    "phones": [
+      "+4581928901"
+    ],
+    "emails": [
+      "dragos_cucuzel@yahoo.com"
+    ]
+  },
+  "dk-ro-aarhus-danish-protection-filial": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/",
+      "https://ortodoks.dk/gudstjenester/jylland",
+      "https://ortodoks.dk/kontakt"
+    ],
+    "services": [
+      "Gudstjenesterne i Aarhus er indtil videre indstillet."
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ortodoks.dk/kontakt",
+      "https://ortodoks.dk/gudstjenester/jylland"
+    ],
+    "phones": [
+      "+4531707762"
+    ],
+    "emails": [
+      "paradokset8362@gmail.com"
+    ]
+  },
+  "dk-ro-aarhus-theotokos-parascheva": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/"
+    ],
+    "phones": [
+      "+4571320215"
+    ],
+    "emails": [
+      "mihairaducraciunescu@yahoo.com"
+    ]
+  },
+  "dk-ro-copenhagen-danish-protection": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/",
+      "https://ortodoks.dk/kontakt"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ortodoks.dk/kontakt"
+    ],
+    "phones": [
+      "+4593805646",
+      "+4538873696"
+    ],
+    "emails": [
+      "forstander@ortodoks.dk",
+      "diakonirakli@ortodoks.dk"
+    ]
+  },
+  "dk-ro-copenhagen-nativity-theotokos": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/"
+    ],
+    "phones": [
+      "+4591451462",
+      "+4522373240",
+      "+4591811517"
+    ],
+    "emails": [
+      "andreisofa@yahoo.com",
+      "andreigmc150790@gmail.com",
+      "raul.lucian_marc@yahoo.com"
+    ]
+  },
+  "dk-ro-esbjerg-healer-icon": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/"
+    ],
+    "phones": [
+      "+4553464432"
+    ],
+    "emails": [
+      "claudiuceteras@yahoo.com"
+    ]
+  },
+  "dk-ro-fredericia-middelfart-nursing-theotokos": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/"
+    ],
+    "phones": [
+      "+4581499178"
+    ],
+    "emails": [
+      "floreadan86@gmail.com",
+      "ortodoks.fredericia@gmail.com"
+    ]
+  },
+  "dk-ro-grindsted-saint-john": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/"
+    ],
+    "phones": [
+      "+4591826148"
+    ],
+    "emails": [
+      "panzariumc@yahoo.com"
+    ]
+  },
+  "dk-ro-haderslev-nursing-theotokos": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/"
+    ],
+    "phones": [
+      "+4577178593"
+    ],
+    "emails": [
+      "negrut.ioan@yahoo.com"
+    ]
+  },
+  "dk-ro-helsingor-nursing-theotokos": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/",
+      "https://episcopiascandinavia.se/wp-content/uploads/2026/12/3.-MOBIL_harta_parohii_Scandinavia_v3.html"
+    ],
+    "phones": [
+      "+4550653429"
+    ],
+    "emails": [
+      "pr.teodor@protonmail.com"
+    ]
+  },
+  "dk-ro-herning-ikast-saint-john": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/"
+    ],
+    "phones": [
+      "+4550135069"
+    ],
+    "emails": [
+      "preotcasian@yahoo.com"
+    ]
+  },
+  "dk-ro-holstebro-theotokos-saint-nicholas": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/"
+    ],
+    "phones": [
+      "+4552655452"
+    ],
+    "emails": [
+      "mariancibotaru.mc@yahoo.com"
+    ]
+  },
+  "dk-ro-horsens-myrrhbearers": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/"
+    ],
+    "phones": [
+      "+4591400758"
+    ],
+    "emails": [
+      "pr.matei_dragos@yahoo.com"
+    ]
+  },
+  "dk-ro-jelling-hedensted-saints-macarius-gopon": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/"
+    ],
+    "phones": [
+      "+4552764452"
+    ],
+    "emails": [
+      "iulianhenea@yahoo.com"
+    ],
+    "address": [
+      "Bredgade 44",
+      "7160 Tørring"
+    ],
+    "sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/",
+      "https://episcopiascandinavia.se/harta-interactiva-a-parohiilor-si-manastirilor-din-episcopia-ortodoxa-romana-a-europei-de-nord/"
+    ]
+  },
+  "dk-ro-nykobing-falster-saint-panteleimon": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/"
+    ],
+    "phones": [
+      "+4591834025"
+    ],
+    "emails": [
+      "grigluci7@gmail.com"
+    ]
+  },
+  "dk-ro-nykobing-mors-saint-tryphon": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/"
+    ],
+    "phones": [
+      "+4578802007"
+    ],
+    "emails": [
+      "lunguf951@gmail.com"
+    ],
+    "address": [
+      "Tingvej 2A",
+      "7900 Nykøbing Mors"
+    ],
+    "sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/",
+      "https://episcopiascandinavia.se/harta-interactiva-a-parohiilor-si-manastirilor-din-episcopia-ortodoxa-romana-a-europei-de-nord/",
+      "https://tvaerkulturelt-center.dk/index.php/docman-dokumenter/information/875-2026-kortlaegning-med-adresser/file#page=25"
+    ]
+  },
+  "dk-ro-odense-transfiguration": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/"
+    ],
+    "phones": [
+      "+4591708896",
+      "+4531513642"
+    ],
+    "emails": [
+      "mihai_hornicar@yahoo.com",
+      "aileneisilviu@yahoo.com"
+    ]
+  },
+  "dk-ro-ringkobing-skjern-irodion-theodgar": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/"
+    ],
+    "phones": [
+      "+4592265335"
+    ],
+    "emails": [
+      "atudorei.florin11@yahoo.com"
+    ]
+  },
+  "dk-ro-roskilde-saint-ansgar": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/"
+    ],
+    "phones": [
+      "+4591708896",
+      "+4557772308"
+    ],
+    "emails": [
+      "mihai_hornicar@yahoo.com",
+      "daniezaharia@gmail.com"
+    ]
+  },
+  "dk-ro-skagen-joseph-job": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/"
+    ],
+    "phones": [
+      "+4581938392"
+    ],
+    "emails": [
+      "gaby_page83@yahoo.com"
+    ]
+  },
+  "dk-ro-sonderborg-theophany": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/"
+    ],
+    "phones": [
+      "+4527967869"
+    ],
+    "emails": [
+      "leon2iacob@yahoo.com"
+    ]
+  },
+  "dk-ro-svendborg-prophets-moses-elijah-filial": {
+    "parent": "ro-northern-europe",
+    "name": "Holy Prophets Moses and Elijah Romanian Orthodox Parish in Svendborg",
+    "local": "Parohia Sfinții Proroci Moise și Ilie Tesviteanul din Svendborg",
+    "rank": "Parish",
+    "sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/",
+      "https://episcopiascandinavia.se/harta-interactiva-a-parohiilor-si-manastirilor-din-episcopia-ortodoxa-romana-a-europei-de-nord/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "dk-ro-tonder-burning-bush": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/"
+    ],
+    "phones": [
+      "+4520564342"
+    ],
+    "emails": [
+      "andrei.cojocariu.dk@gmail.com"
+    ]
+  },
+  "dk-ro-vejen-danish-odinkar-mission": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/"
+    ],
+    "phones": [
+      "+4527833961"
+    ],
+    "emails": [
+      "paddy.zyklone@gmail.com"
+    ],
+    "name": "Danish Orthodox Parish of Saints Odinkar the Elder, Asa, and Odinkar the Younger in Kolding",
+    "local": "Parohia ortodoxă daneză a Sfinților Odincar cel Bătrân, Åsa și Odincar cel Tânăr din Kolding",
+    "rank": "Parish",
+    "sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/",
+      "https://episcopiascandinavia.se/harta-interactiva-a-parohiilor-si-manastirilor-din-episcopia-ortodoxa-romana-a-europei-de-nord/"
+    ]
+  },
+  "dk-ro-vejen-nursing-theotokos": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/"
+    ],
+    "phones": [
+      "+4550241586"
+    ],
+    "emails": [
+      "mykhelino60@gmail.com"
+    ],
+    "address": [
+      "Fuglesangsalle 10",
+      "6600 Vejen"
+    ],
+    "sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/",
+      "https://episcopiascandinavia.se/harta-interactiva-a-parohiilor-si-manastirilor-din-episcopia-ortodoxa-romana-a-europei-de-nord/"
+    ]
+  },
+  "dk-ro-vejle-kolding-saints-niphon-macarius": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/"
+    ],
+    "phones": [
+      "+4591622395",
+      "+4571364008",
+      "+4550285178"
+    ],
+    "emails": [
+      "maryus.marcel@yahoo.com",
+      "gabytz_coisin@yahoo.com",
+      "ionadrianlungu@gmail.com"
+    ],
+    "site": "https://biserica-vejle.dk/",
+    "sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/",
+      "https://biserica-vejle.dk/",
+      "https://tvaerkulturelt-center.dk/index.php/docman-dokumenter/information/875-2026-kortlaegning-med-adresser/file#page=25"
+    ]
+  },
+  "dk-ro-viborg-presentation": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/"
+    ],
+    "phones": [
+      "+4591759185"
+    ],
+    "emails": [
+      "adrianchitulescu@yahoo.ro"
+    ]
+  },
+  "dk-serbian-silkeborg-saint-demetrius": {
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://svetidimitrije.dk/"
+    ],
+    "emails": [
+      "svestenik@svetigeorgije.dk"
+    ]
+  }
+}

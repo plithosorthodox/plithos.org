@@ -3982,3 +3982,23 @@ SEATS.update({place: place for place in (
     "Rättvik",
     "Uppsala",
 )})
+
+# Verified Nordic locality spellings.
+SEATS.update({place: place for place in (
+    "Akureyri",
+    "Bergen",
+    "Bygstad",
+    "Bø i Telemark",
+    "Florø",
+    "Linköping",
+    "Oslo",
+    "Reykjavík",
+    "Selje",
+    "Skive",
+    "Skjeberg",
+    "Skövde",
+    "Sogndal",
+    "Tistedal",
+    "Trondheim",
+    "Tórshavn",
+)})

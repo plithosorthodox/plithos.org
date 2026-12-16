@@ -43,6 +43,7 @@ import directory_liechtenstein
 import directory_lebanon
 import directory_malta_gibraltar
 import directory_mongolia
+import directory_north_atlantic
 import directory_norway
 import directory_palestine
 import directory_serbia
@@ -158,6 +159,7 @@ ROWS["russia"].extend(directory_jordan.DIRECT_RUSSIA_ROWS)
 ROWS["russia"].extend(directory_australia.build()["russia"])
 ROWS["russia"].extend(directory_czechia.build()["russia"]["rows"])
 ROWS["russia"].extend(directory_norway.build()["russia"]["rows"])
+ROWS["russia"].extend(directory_north_atlantic.build()["russia"]["rows"])
 ROWS["russia"].extend(directory_serbia.DIRECT_RUSSIA_ROWS)
 ROWS["russia"].extend(directory_sweden.DIRECT_RUSSIA_ROWS)
 ROWS["russia"].extend(directory_switzerland.build()["russia"]["rows"])
@@ -252,8 +254,8 @@ def build():
             "countries": sorted(countries),
             "rows": rows,
         }
-    if len(payloads["russia"]["rows"]) != 109:
-        raise ValueError("the direct Russia branch must have 109 rows")
+    if len(payloads["russia"]["rows"]) != 111:
+        raise ValueError("the direct Russia branch must have 111 rows")
     if len(payloads["romania"]["rows"]) != 16:
         raise ValueError("the direct Romania branch must have 16 rows")
     if len(payloads["serbia"]["rows"]) != 8:

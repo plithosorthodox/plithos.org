@@ -90,5 +90,356 @@
       "source": "https://island.is/en/list-of-registered-religious-and-philosophical-organisations"
     }
   ],
-  "candidates": []
+  "candidates": [],
+  "current_parish_review": {
+    "scandinavia-ecumenical-metropolis-non-sweden": {
+      "v": 1,
+      "countries": [
+        "DK",
+        "IS",
+        "NO"
+      ],
+      "scope": "All seven existing non-Swedish rows in the Greek Orthodox Metropolis of Sweden and All Scandinavia. Checked against current Metropolis, parish and mission sources. The Norwegian Serbian jurisdiction and other authorities are outside this pass.",
+      "checked": "2026-12-16",
+      "ready": {
+        "existing_rows": 7,
+        "existing_rows_with_direct_contacts": 6,
+        "public_phone_values": 7,
+        "public_email_values": 9,
+        "new_own_websites": 3,
+        "incorrect_own_site_removals": 1,
+        "new_or_refined_addresses": 5,
+        "new_worship_rows": 4
+      },
+      "cases": [
+        {
+          "id": "dk-ep-roskilde-saint-george-ioannina",
+          "finding": "Roskilde's own WordPress site answered HTTP 200 and confirms Toldbodgade 7. Metropolis-published vanity .com domain could not be resolved and timed out, so use the working parish-controlled WordPress address.",
+          "sources": [
+            "https://gomos.se/en/about-the-metropolis/parishes/",
+            "https://greekorthodoxparishroskilde.wordpress.com/"
+          ]
+        },
+        {
+          "id": "is-ep-reykjavik-apostle-bartholomew",
+          "finding": "Exact Iceland location is printed in the November 2026 Metropolis liturgy notice. Current site field is the Ecumenical Patriarchate's general Metropolis profile. Remove it as an own site. The Metropolis in Stockholm handles contacts and has no published Iceland parish-specific phone or email.",
+          "sources": [
+            "https://gomos.se/en/about-the-metropolis/parishes/",
+            "https://ec-patr.org/entities/iera-mitropoli-soyidias/",
+            "https://gomos.se/en/hierarchical-divine-liturgy-in-reykjavik-iceland-at-14-09-2026/"
+          ]
+        },
+        {
+          "id": "no-ep-oslo-annunciation",
+          "finding": "Official parish site answered HTTP 200. December 2026 program publishes Oslo parish mailbox, current official priest mailbox, Annunciation priest Lesage's email and primary office mobile. Metropolis repeats Lesage email and supplies both international-format role phones. The recent local-domain priest mailbox supersedes the older roster Gmail for this parish.",
+          "sources": [
+            "https://gomos.se/en/about-the-metropolis/parishes/",
+            "https://greskorthodokskirke.no/index.php/no/",
+            "https://greskorthodokskirke.no/images/documents/Norvighika/2026/12_2026_gudstjenester.pdf"
+          ]
+        },
+        {
+          "id": "no-ep-stavanger-saint-nectarios",
+          "finding": "Official Oslo parish programmes give Divine Liturgies on 24 January, 25 April and 12 September 2026 at Holy Martyr Elizabeth Chapel in Sandnes. The existing Serbian chapel row at this address is unaffected; the Greek record is the parish that worships there, not an independently owned Greek chapel. The Greek Metropolis roster publishes its priest contact.",
+          "sources": [
+            "https://gomos.se/en/about-the-metropolis/parishes/",
+            "https://greskorthodokskirke.no/images/documents/Norvighika/2026/01_2026_gudstjenester.pdf",
+            "https://greskorthodokskirke.no/images/documents/Norvighika/2026/04_2026_gudstjenester.pdf",
+            "https://greskorthodokskirke.no/images/documents/Norvighika/2026/09_2026_gudstjenester.pdf"
+          ]
+        },
+        {
+          "id": "no-ep-bergen-chrysostom-smyrna",
+          "finding": "The official Oslo parish programmes show 2026 liturgies at Hl. Myrrabærende kvinners kirke, Hagavik, on 9 May and 3 October, after the 31 January service at the different Hl. Sunniva kapell, Repslagergaten 17, 5033 Bergen. List the later recurring worship address. Hold the older-only address as a lead. The Metropolis roster publishes the parish priest phone and mail. The Hagavik building's owner was not verified.",
+          "sources": [
+            "https://gomos.se/en/about-the-metropolis/parishes/",
+            "https://greskorthodokskirke.no/images/documents/Norvighika/2026/01_2026_gudstjenester.pdf",
+            "https://greskorthodokskirke.no/images/documents/Norvighika/2026/05_2026_gudstjenester.pdf",
+            "https://greskorthodokskirke.no/images/documents/Norvighika/2026/10_2026_gudstjenester.pdf"
+          ]
+        },
+        {
+          "id": "no-ep-trondheim-saint-gerasimos",
+          "finding": "Official Oslo parish programmes announce services at Stavne kapell on 17 January, 18 April and 5 September 2026. The chapel also hosts a separate Romanian parish. The Greek entry retains its own higher authority and Metropolis-published priest contact. Address uses Trondheim with the ordinary initial Latin T.",
+          "sources": [
+            "https://gomos.se/en/about-the-metropolis/parishes/",
+            "https://greskorthodokskirke.no/images/documents/Norvighika/2026/01_2026_gudstjenester.pdf",
+            "https://greskorthodokskirke.no/images/documents/Norvighika/2026/04_2026_gudstjenester.pdf",
+            "https://greskorthodokskirke.no/images/documents/Norvighika/2026/09_2026_gudstjenester.pdf"
+          ]
+        },
+        {
+          "id": "no-ep-bo-saint-olav",
+          "finding": "Official Mission site identifies the Ecumenical Patriarchate and care for Ukrainian Orthodox in Norway. It distinguishes the c/o mailing office at Kyrkjevegen 78 from worship sites. It gives a direct institutional email and public phone. The Metropolitan roster assigns the parish priest's email separately.",
+          "sources": [
+            "https://gomos.se/en/about-the-metropolis/parishes/",
+            "https://olavsmisjon.no/en/about-us/",
+            "https://olavsmisjon.no/kontakt/",
+            "https://gomos.se/en/his-eminence-metropolitan-cleopas-of-swedens-homily-at-st-olav-missionary-community-for-the-ukrainian-speaking-brethren/"
+          ]
+        },
+        {
+          "id": "no-ep-bo-saint-olav-tomaskapellet",
+          "finding": "Mission confirms repeated liturgies and its April 2026 Palm Sunday notice gives St Thomas Chapel's street as Kyrkjevegen 62. The host's older bilingual notice used 63, while its current office distinguishes street 78 for post and 62 for the old and modern church buildings. Use the newer Mission notice and the current host address. Distinguish the chapel at the modern church from the separate medieval church on the same site.",
+          "sources": [
+            "https://olavsmisjon.no/en/palm-sunday-in-b-invitation-to-divine-service-and-fellowship/",
+            "https://olavsmisjon.no/en/prayer-for-ukrainian-youth-during-the-entrance-exam-period/",
+            "https://mtkyrkje.no/kontakt",
+            "https://bokyrkje.no/Artikler/Artikkeldetaljer/ArticleId/6440/Ukrainsk-messe-i-Tomaskapellet"
+          ]
+        },
+        {
+          "id": "no-ep-bo-saint-olav-old-church",
+          "finding": "Mission advertised a Divine Liturgy on 12 April 2026 and a second on 17 October 2026 at Bø gamle kyrkje. The Metropolitan himself published the homily from the October service. The Mission gives the exact visit address in the April service list.",
+          "sources": [
+            "https://olavsmisjon.no/oversikt-over-ortodokse-p-skegudstjenester-i-norge-la-oss-feire-oppstandelsen-sammen/",
+            "https://olavsmisjon.no/category/kunngjoringer/",
+            "https://gomos.se/en/his-eminence-metropolitan-cleopas-of-swedens-homily-at-st-olav-missionary-community-for-the-ukrainian-speaking-brethren/"
+          ]
+        },
+        {
+          "id": "no-ep-floro-saint-olav-mission-worship",
+          "finding": "The mission's own 6 January and 14 April 2026 notices explicitly announce Orthodox worship at the same Florø Church, Hans Blomgate 1.",
+          "sources": [
+            "https://olavsmisjon.no/ortodokse-festgudstjenester-i-ikornnes-flor-og-sogndal-5-7-januar/",
+            "https://olavsmisjon.no/oversikt-over-ortodokse-p-skegudstjenester-i-norge-la-oss-feire-oppstandelsen-sammen/"
+          ]
+        },
+        {
+          "id": "no-ep-sogndal-saint-olav-mission-worship",
+          "finding": "The mission's own 7 January and 13 April 2026 notices give the same SIM Church at Granden 23. April prints 2. etasje. Its 2025 Sogndal Easter service used another venue, which remains a historical note only.",
+          "sources": [
+            "https://olavsmisjon.no/ortodokse-festgudstjenester-i-ikornnes-flor-og-sogndal-5-7-januar/",
+            "https://olavsmisjon.no/oversikt-over-ortodokse-p-skegudstjenester-i-norge-la-oss-feire-oppstandelsen-sammen/",
+            "https://olavsmisjon.no/ortodoks-p-skefeiring-i-sirdal-vinje-b-fyresdal-veggli-og-sogndal/"
+          ]
+        }
+      ],
+      "holds": [
+        {
+          "locations": [
+            "Vinje kyrkje, Vinjevegen 1439, 3890 Vinje",
+            "Moland kirke, Prestegardsvegen 20, 3870 Fyresdal",
+            "Baptistkirken, Tonstad"
+          ],
+          "finding": "Mission announces worship at the same three venues in 2025 and 2026 Pascha programs, but only for the annual visit. Hold until an ongoing schedule or designation as a recurring mission outreach point can be confirmed. Tonstad also lacks an exact host address.",
+          "sources": [
+            "https://olavsmisjon.no/ortodoks-p-skefeiring-i-sirdal-vinje-b-fyresdal-veggli-og-sogndal/",
+            "https://olavsmisjon.no/oversikt-over-ortodokse-p-skegudstjenester-i-norge-la-oss-feire-oppstandelsen-sammen/"
+          ]
+        },
+        {
+          "locations": [
+            "Drammen",
+            "Førde",
+            "Askvoll",
+            "Sykkylven",
+            "Notodden",
+            "Porsgrunn",
+            "Seljord",
+            "Vanse",
+            "Veggli",
+            "Ikornnes",
+            "Stedje kyrkje, Sogndal"
+          ],
+          "finding": "One or insufficiently verified services per exact location. Keep as follow-up candidates. The Oslo Annunciation Church also hosted the mission's Easter service, but is already a separately registered Orthodox row and needs no duplicate location.",
+          "sources": [
+            "https://olavsmisjon.no/ortodoks-p-skefeiring-i-sirdal-vinje-b-fyresdal-veggli-og-sogndal/",
+            "https://olavsmisjon.no/ortodokse-festgudstjenester-i-ikornnes-flor-og-sogndal-5-7-januar/",
+            "https://olavsmisjon.no/oversikt-over-ortodokse-p-skegudstjenester-i-norge-la-oss-feire-oppstandelsen-sammen/"
+          ]
+        }
+      ]
+    },
+    "north-atlantic-parishes": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "scope": "Faroe Islands and Iceland cross-jurisdiction directory verification",
+      "records": [
+        {
+          "scope": "Faroe Islands Moscow Patriarchate Saint Nicholas",
+          "sources": [
+            "https://mospat.ru/ru/news/46230/",
+            "https://mospat.ru/ru/news/93756/",
+            "https://mospat.ru/ru/news/93630/"
+          ],
+          "result": "Moscow Synod journal no. 89 received the newly formed parish and explicitly handed its pastoral care to the rector in Reykjavík. September and November 2025 official reports identify the still-operating distinct Faroe parish, present in Tórshavn. Add with its precise canonical status and no assumed permanent address or contact. A 2018 visit reported by the press at a different church and a shared honorary consul event provide no institutional street address. The Romanian parish is separate."
+        },
+        {
+          "scope": "Faroe Islands Serbian Orthodox worship",
+          "sources": [
+            "https://www.mucf.se/sites/default/files/2025/11/serbisk-ort.2024.master.pdf#page=37",
+            "https://www.vasilijeostroski.com/parohije/",
+            "https://spc.rs/en/dioceses-of-the-serbian-orthodox-church/"
+          ],
+          "result": "Hold. The precise current host, locality, visiting schedule and public contact remain unconfirmed. The Moscow Synod record and recent Moscow reports identify a different body."
+        },
+        {
+          "scope": "Iceland Serbian Nativity parish",
+          "sources": [
+            "https://www.spc.is/novosti.php",
+            "https://mospat.ru/ru/news/93630/",
+            "https://kirkjan.is/kirkjur/fridrikskapella"
+          ],
+          "result": "The parish advertises recurring Paschal and Christmas worship at Friðrikskapella, most recently its 2025 Holy Week and its 2025 feast with the Moscow parish. It publicly invites enquiries about this parish on the Bosnia and Herzegovina visiting priest's number. The 2025 report independently confirms the same role. The host's church confirms the address; do not imply the parish owns the chapel."
+        },
+        {
+          "scope": "Iceland Moscow Saint Nicholas parish",
+          "sources": [
+            "https://www.orthodox.is/",
+            "https://fundur.reykjavik.is/sites/default/files/agenda-items/27_braedraborgarstigur_2_og_bakkastigur_8_framlenging_framkvaemdafresta_r18110202.pdf#page=20",
+            "https://new.mospat.ru/ru/news/94667/"
+          ],
+          "result": "The official parish site provides the current public number and corresponding address. The parish's own letter in the municipal archive corroborates that number and gives the domain mailbox. Current patriarchal articles confirm that worship continues at the house church. The proposed construction lot is not the worship site."
+        },
+        {
+          "scope": "Iceland Ecumenical Patriarchate parish",
+          "sources": [
+            "https://gomos.se/en/hierarchical-divine-liturgy-in-reykjavik-iceland-at-14-09-2026/",
+            "https://gomos.se/en/about-the-metropolis/parishes/",
+            "https://kirkjan.is/kirkjur/fridrikskapella"
+          ],
+          "result": "November 2026 official metropolis service notice provides the exact street and postal code for Friðrikskapella. The current official roster supplies diocesan contacts only, which were not copied into the parish. The website field points at the higher authority."
+        },
+        {
+          "scope": "Iceland Romanian Resurrection parish",
+          "sources": [
+            "https://www.eorii.com/?p=parohii",
+            "https://www.mitropolia.eu/ro/site/290/"
+          ],
+          "result": "The church's current competent diocese publishes an international parish contact phone and parish-specific institutional mailbox but does not repeat an earlier exact host address in its current roster. Preserve city-level address in this packet. The website field points at the higher authority."
+        }
+      ]
+    },
+    "iceland-remaining-orthodox": {
+      "v": 1,
+      "country": "IS",
+      "checked": "2026-12-16",
+      "scope": "All three non-Greek canonical Iceland rows in the current country source, with a scan for omitted distinct venues and public contact details. The Greek parish is in the separate Metropolis packet.",
+      "ready": {
+        "existing_rows": 3,
+        "contact_rows": 3,
+        "phone_values": 5,
+        "email_values": 3,
+        "new_or_refined_addresses": 3,
+        "new_worship_rows": 1,
+        "corrected_own_site_urls": 1,
+        "incorrect_own_site_removals": 1
+      },
+      "cases": [
+        {
+          "id": "is-russia-reykjavik-saint-nicholas-stauropegic",
+          "finding": "Own parish homepage and the public schedule answered HTTP 200 over HTTP. The HTTPS URL fails TLS. Homepage is current with 13 December 2026 liturgy, registry-quality direct phone and mail, and Öldugata 44 temple. Schedule prints the accented destination and Saturday evening and Sunday Liturgy times. Moscow October report confirms the continued use of this house church. Do not replace the directly published phone with the different civil land-lease letter number.",
+          "sources": [
+            "http://www.orthodox.is/",
+            "http://www.orthodox.is/p/blog-page.html",
+            "https://eparchia.patriarchia.ru/article/123540"
+          ]
+        },
+        {
+          "id": "is-russia-akureyri-glerarkirkja-worship",
+          "finding": "Parish announces April Pascha and 20 September 2026 Divine Liturgy in the side chapel of the same Glerárkirkja in Akureyri. April notice and the Lutheran host both give Bugðusíðu 3, 603 Akureyri. This is visiting worship under the Reykjavík parish, not a separate parish or cathedral. The current official sources do not give a distinct Akureyri contact.",
+          "sources": [
+            "http://www.orthodox.is/2026/04/12.html",
+            "http://www.orthodox.is/2026/09/20-2026.html",
+            "https://www.glerarkirkja.is/is/english"
+          ]
+        },
+        {
+          "id": "is-serbian-reykjavik-nativity-theotokos",
+          "finding": "Serbian parish's current news page and official 2025 joint-service report repeatedly use Friðrikskapella. April 2026 shared-service notice gives the same site and identifies the visiting Serbian priest who is also listed by the parish. Parish general contacts page prints the board email and the Iceland president and treasurer pastoral-contact phones, both corroborated by the parish's recent notices. Parish newsletter also explicitly publishes the visiting priest's number for pastoral contact. Omit older choir and separate uncorroborated board phone. The live news landing is regularly updated and more useful to readers than the older Icelandic landing; both answer HTTP 200. Preserve the old Icelandic registered name as an alphabet-search alias.",
+          "sources": [
+            "https://www.spc.is/novosti.php",
+            "https://www.spc.is/kontakt.php",
+            "https://eparchia.patriarchia.ru/article/117598?path=/news/europe",
+            "http://www.orthodox.is/2026/04/2026_11.html"
+          ]
+        },
+        {
+          "id": "is-ro-reykjavik-resurrection",
+          "finding": "Diocese publishes the parish's direct email and missionary priest phone. November 2025 Basilica report quotes the missionary priest confirming Friðrikskapella has been the Romanian community's worship site for ten years. Basilica's older Hlíðarendi 101 notation matches the place, but the latest November 2026 church notice for the same chapel prints Hlíðarendi 6 (Valshlíð), 102 Reykjavík for street navigation. The diocesan list is not an own website. The church's announcement page is Facebook, which could not be read directly during this pass. Its older blog is linked by the Russian parish but lacks current posts.",
+          "sources": [
+            "https://www.eorii.com/?p=parohii",
+            "https://basilica.ro/povestea-emotionanta-a-capelei-romanesti-de-la-reykjavik/",
+            "https://gomos.se/en/hierarchical-divine-liturgy-in-reykjavik-iceland-at-14-09-2026/",
+            "https://romanianorthodoxiceland.blogspot.com/"
+          ]
+        }
+      ],
+      "holds": [
+        {
+          "place": "Akureyrarkirkja in Akureyri",
+          "finding": "A 2013 Serbian joint service at Akureyrarkirkja and the Romanian missionary priest's 2024 hope of visiting are evidence of earlier activity or intention. The separate Akureyri Museum Church held Russian Easter worship in 2023. In 2026 the verified repeated venue is Glerárkirkja. No current distinct second Akureyri ministry at either historical location is established.",
+          "sources": [
+            "https://www.spc.is/novosti.php",
+            "https://next.basilica.ro/nasterea-unei-parohii-preotul-misionar-pentru-romanii-din-islanda-va-liturghisi-duminica-la-reykjavik/",
+            "https://rus.is/pravoslavnye-islandii-vstrechayut-pashu-raspisanie-bogosluzhenij-v-rejkyavike-i-akurejri/",
+            "http://www.orthodox.is/2026/09/20-2026.html"
+          ]
+        },
+        {
+          "place": "Friðrikskapella as a separate Moscow parish row",
+          "finding": "It is a shared special-service venue for Moscow, Greek, Romanian and Serbian congregations. Moscow's Reykjavík parish already has a separate house church for its regular prayer and worship at Öldugata 44. No independent Moscow body exists at the shared chapel.",
+          "sources": [
+            "http://www.orthodox.is/p/blog-page.html",
+            "http://www.orthodox.is/2026/04/2026_11.html",
+            "https://eparchia.patriarchia.ru/article/117598?path=/news/europe"
+          ]
+        }
+      ]
+    },
+    "december_venue_and_identity_changes": {
+      "is-ep-reykjavik-apostle-bartholomew": {
+        "address": {
+          "previous": [
+            "Friðrikskapella",
+            "Reykjavik, Iceland"
+          ],
+          "current": [
+            "Friðrikskapella",
+            "Hlíðarendi 6 (Valshlíð)",
+            "102 Reykjavík"
+          ]
+        },
+        "site": {
+          "previous": "https://ec-patr.org/entities/iera-mitropoli-soyidias/",
+          "current": null
+        }
+      },
+      "is-serbian-reykjavik-nativity-theotokos": {
+        "site": {
+          "previous": "https://www.spc.is/icelandic/index.php",
+          "current": "https://www.spc.is/novosti.php"
+        }
+      },
+      "is-russia-reykjavik-saint-nicholas-stauropegic": {
+        "address": {
+          "previous": [
+            "Öldugata 44",
+            "101 Reykjavik, Iceland"
+          ],
+          "current": [
+            "Öldugata 44",
+            "101 Reykjavík"
+          ]
+        }
+      },
+      "is-ro-reykjavik-resurrection": {
+        "address": {
+          "previous": [
+            "Reykjavik, Iceland"
+          ],
+          "current": [
+            "Friðrikskapella",
+            "Hlíðarendi 6 (Valshlíð)",
+            "102 Reykjavík"
+          ]
+        },
+        "site": {
+          "previous": "https://www.eorii.com/?p=parohii",
+          "current": null
+        }
+      }
+    }
+  }
 }

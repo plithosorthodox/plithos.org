@@ -4,11 +4,12 @@
     "FO",
     "GL"
   ],
-  "checked": "2026-11-14",
+  "checked": "2026-12-16",
   "status": "only bodies without sufficient current official classification are held here",
   "published_summary": {
     "ro-northern-europe": 2,
-    "total": 2
+    "russia": 1,
+    "total": 3
   },
   "candidates": [
     {
@@ -29,12 +30,11 @@
       "result": "The current official parish directory lists no Faroe Islands or Greenland body."
     },
     {
-      "authority": "Russian Orthodox Church and Russian Orthodox Church Outside Russia",
+      "authority": "Russian Orthodox Church Outside Russia",
       "sources": [
-        "https://calendar.rop.ru/?inc=12",
         "https://directory.synod.com/"
       ],
-      "result": "The current official external and ROCOR directories list no Faroe Islands or Greenland body."
+      "result": "The ROCOR directory supplies no Faroe Islands or Greenland body. Moscow Patriarchate publishes its separate stauropegic parish in Tórshavn."
     },
     {
       "authority": "Antiochian Orthodox Church",
@@ -73,5 +73,186 @@
       ],
       "result": "Their official structural directories supplied no Faroe Islands or Greenland body."
     }
-  ]
+  ],
+  "current_parish_review": {
+    "denmark-romanian-contact-review": {
+      "checked": "2026-12-16",
+      "sources": [
+        "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/",
+        "https://episcopiascandinavia.se/harta-interactiva-a-parohiilor-si-manastirilor-din-episcopia-ortodoxa-romana-a-europei-de-nord/",
+        "https://episcopiascandinavia.se/wp-content/uploads/2026/12/3.-MOBIL_harta_parohii_Scandinavia_v3.html",
+        "https://tvaerkulturelt-center.dk/index.php/docman-dokumenter/information/875-2026-kortlaegning-med-adresser/file#page=25",
+        "https://ortodoks.dk/gudstjenester/jylland",
+        "https://ortodoks.dk/kontakt",
+        "https://www.trinitas.tv/preasfintitul-parinte-macarie-a-tarnosit-biserica-parohiei-romanesti-din-nykobing-mors/"
+      ],
+      "records": [
+        "dk-ro-aalborg-entry-theotokos",
+        "dk-ro-aabenraa-nursing-theotokos",
+        "dk-ro-aarhus-theotokos-parascheva",
+        "dk-ro-grindsted-saint-john",
+        "dk-ro-copenhagen-nativity-theotokos",
+        "dk-ro-esbjerg-healer-icon",
+        "dk-ro-fredericia-middelfart-nursing-theotokos",
+        "dk-ro-haderslev-nursing-theotokos",
+        "dk-ro-helsingor-nursing-theotokos",
+        "dk-ro-herning-ikast-saint-john",
+        "dk-ro-holstebro-theotokos-saint-nicholas",
+        "dk-ro-horsens-myrrhbearers",
+        "dk-ro-jelling-hedensted-saints-macarius-gopon",
+        "dk-ro-nykobing-falster-saint-panteleimon",
+        "dk-ro-nykobing-mors-saint-tryphon",
+        "dk-ro-odense-transfiguration",
+        "dk-ro-ringkobing-skjern-irodion-theodgar",
+        "dk-ro-roskilde-saint-ansgar",
+        "dk-ro-sonderborg-theophany",
+        "dk-ro-skagen-joseph-job",
+        "dk-ro-tonder-burning-bush",
+        "dk-ro-vejen-nursing-theotokos",
+        "dk-ro-vejen-danish-odinkar-mission",
+        "dk-ro-vejle-kolding-saints-niphon-macarius",
+        "dk-ro-viborg-presentation",
+        "dk-ro-svendborg-prophets-moses-elijah-filial",
+        "dk-ro-copenhagen-danish-protection",
+        "dk-ro-aarhus-danish-protection-filial",
+        "dk-serbian-silkeborg-saint-demetrius",
+        "fo-ro-torshavn-mistress-islands",
+        "dk-ro-skive-nursing-theotokos-filial"
+      ],
+      "reconciliations": {
+        "Nykøbing Mors": "The Diocese and the 2026 Danish roster give the consecrated church on Tingvej. Råghøj 43 is the association registration address.",
+        "Kolding": "Current December diocesan map and parish list show the Danish-language community with the same dedication as a parish in Kolding. Preserve the identifier of the previous Vejen mission. The Vejle-Kolding Romanian parish is a separate community.",
+        "Aarhus": "The Danish-language filial contact remains listed. Its own public schedule page states that Aarhus services are suspended.",
+        "Svendborg": "The diocesan list and map show parish status. The Diocese directs inquiries to the Odense parish.",
+        "Skive": "The diocesan roster and map confirm filial status and parish clergy contact but give only the city as a location.",
+        "Greenland": "The December map shows the diocesan office in Sweden for inquiries. It is not a Greenland worship address."
+      },
+      "held": [
+        {
+          "source": "https://orthodoxua.dk/about-2/",
+          "reason": "The linked site currently presents a mismatched TLS certificate. Verify an official alternate contact."
+        }
+      ]
+    },
+    "north-atlantic-parishes": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "scope": "Faroe Islands and Iceland cross-jurisdiction directory verification",
+      "records": [
+        {
+          "scope": "Faroe Islands Moscow Patriarchate Saint Nicholas",
+          "sources": [
+            "https://mospat.ru/ru/news/46230/",
+            "https://mospat.ru/ru/news/93756/",
+            "https://mospat.ru/ru/news/93630/"
+          ],
+          "result": "Moscow Synod journal no. 89 received the newly formed parish and explicitly handed its pastoral care to the rector in Reykjavík. September and November 2025 official reports identify the still-operating distinct Faroe parish, present in Tórshavn. Add with its precise canonical status and no assumed permanent address or contact. A 2018 visit reported by the press at a different church and a shared honorary consul event provide no institutional street address. The Romanian parish is separate."
+        },
+        {
+          "scope": "Faroe Islands Serbian Orthodox worship",
+          "sources": [
+            "https://www.mucf.se/sites/default/files/2025/11/serbisk-ort.2024.master.pdf#page=37",
+            "https://www.vasilijeostroski.com/parohije/",
+            "https://spc.rs/en/dioceses-of-the-serbian-orthodox-church/"
+          ],
+          "result": "Hold. The precise current host, locality, visiting schedule and public contact remain unconfirmed. The Moscow Synod record and recent Moscow reports identify a different body."
+        },
+        {
+          "scope": "Iceland Serbian Nativity parish",
+          "sources": [
+            "https://www.spc.is/novosti.php",
+            "https://mospat.ru/ru/news/93630/",
+            "https://kirkjan.is/kirkjur/fridrikskapella"
+          ],
+          "result": "The parish advertises recurring Paschal and Christmas worship at Friðrikskapella, most recently its 2025 Holy Week and its 2025 feast with the Moscow parish. It publicly invites enquiries about this parish on the Bosnia and Herzegovina visiting priest's number. The 2025 report independently confirms the same role. The host's church confirms the address; do not imply the parish owns the chapel."
+        },
+        {
+          "scope": "Iceland Moscow Saint Nicholas parish",
+          "sources": [
+            "https://www.orthodox.is/",
+            "https://fundur.reykjavik.is/sites/default/files/agenda-items/27_braedraborgarstigur_2_og_bakkastigur_8_framlenging_framkvaemdafresta_r18110202.pdf#page=20",
+            "https://new.mospat.ru/ru/news/94667/"
+          ],
+          "result": "The official parish site provides the current public number and corresponding address. The parish's own letter in the municipal archive corroborates that number and gives the domain mailbox. Current patriarchal articles confirm that worship continues at the house church. The proposed construction lot is not the worship site."
+        },
+        {
+          "scope": "Iceland Ecumenical Patriarchate parish",
+          "sources": [
+            "https://gomos.se/en/hierarchical-divine-liturgy-in-reykjavik-iceland-at-14-09-2026/",
+            "https://gomos.se/en/about-the-metropolis/parishes/",
+            "https://kirkjan.is/kirkjur/fridrikskapella"
+          ],
+          "result": "November 2026 official metropolis service notice provides the exact street and postal code for Friðrikskapella. The current official roster supplies diocesan contacts only, which were not copied into the parish. The website field points at the higher authority."
+        },
+        {
+          "scope": "Iceland Romanian Resurrection parish",
+          "sources": [
+            "https://www.eorii.com/?p=parohii",
+            "https://www.mitropolia.eu/ro/site/290/"
+          ],
+          "result": "The church's current competent diocese publishes an international parish contact phone and parish-specific institutional mailbox but does not repeat an earlier exact host address in its current roster. Preserve city-level address in this packet. The website field points at the higher authority."
+        }
+      ]
+    },
+    "december_venue_and_identity_changes": {
+      "fo-ro-torshavn-mistress-islands": {
+        "address": {
+          "previous": [
+            "Strada Velbastaðvegur, cod postal 100, Tórshavn"
+          ],
+          "current": [
+            "Velbastaðvegur",
+            "100 Tórshavn"
+          ]
+        }
+      }
+    },
+    "faroe-greenland-orthodox": {
+      "v": 1,
+      "countries": [
+        "FO",
+        "GL"
+      ],
+      "checked": "2026-12-16",
+      "scope": "Faroe Islands and Greenland, prompted by an official Moscow parish confirmation and a refresh of both listed Romanian rows. [The Serbian candidate remains a hold.]",
+      "cases": [
+        {
+          "id": "fo-russia-torshavn-saint-nicholas-stauropegic",
+          "finding": "Moscow DECR names a distinct Saint Nicholas stauropegic parish in the Faroe Islands and confirms its Tórshavn worship in November 2025. The serving priest's own Iceland parish reports the same and explicitly describes its rector's pastoral care of the Faroe parish. January 2026 reporting corroborates a further service held by the same pastor in the honorary consulate office. No Faroe-specific contact or permanent worship address is published in those sources. Use direct Moscow parent, and do not list the consulate company address or Reykjavík phone as this parish's own. This supersedes the earlier no-current-body finding in the North Atlantic candidate audit.",
+          "sources": [
+            "https://mospat.ru/en/news/93756/",
+            "http://www.orthodox.is/2025/11/blog-post.html",
+            "https://www.vksrs.com/news/kreshchenie-otprazdnovali-sootechestvenniki-na-farerskikh-ostrovakh/"
+          ]
+        },
+        {
+          "id": "fo-ro-torshavn-mistress-islands",
+          "finding": "Current Romanian Diocese parish page and live December map agree on two direct priest contact numbers, email and published street. The map prints both numbers without braces. No separate own website or number on the street is published.",
+          "sources": [
+            "https://episcopiascandinavia.se/parohia-ortodoxa-romana-din-insulele-feroe/",
+            "https://episcopiascandinavia.se/wp-content/uploads/2026/12/3.-MOBIL_harta_parohii_Scandinavia_v3.html"
+          ]
+        },
+        {
+          "id": "gl-ro-peter-paul-mission",
+          "finding": "Current Diocese page and December map give the additional dedication to Saints Cleopa and Paisie of Sihăstria. The map points to Nuuk but labels the mission as Greenland, and the patriarchal news archive confirms an earlier liturgy in Nuuk. The map clearly labels the postal address, phone and email as the episcopal centre in Stockholm, so exclude them as direct mission contacts. No current local worship street or unique website is established.",
+          "sources": [
+            "https://episcopiascandinavia.se/parohia-ortodoxa-romana-din-groenlanda/",
+            "https://episcopiascandinavia.se/wp-content/uploads/2026/12/3.-MOBIL_harta_parohii_Scandinavia_v3.html",
+            "https://arhiva.basilica.ro/ps-macarie-s-a-rugat-cu-romanii-din-nuuk-la-sfanta-liturghie-oficiata-pentru-prima-data-in-groenlanda/"
+          ]
+        }
+      ],
+      "holds": [
+        {
+          "name": "Serbian Orthodox worship in the Faroe Islands",
+          "finding": "Existing audit notes regular visits reported by Swedish government research. No named body or permanent venue was verified via the current Serbian authority site during this pass.",
+          "sources": [
+            "https://eparhija.se/",
+            "https://www.mucf.se/sites/default/files/2025/11/serbisk-ort.2024.master.pdf"
+          ]
+        }
+      ]
+    }
+  }
 }

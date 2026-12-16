@@ -1,0 +1,38 @@
+{
+  "fo-ro-torshavn-mistress-islands": {
+    "checked": "2026-12-16",
+    "address": [
+      "Velbastaðvegur",
+      "100 Tórshavn"
+    ],
+    "sources": [
+      "https://episcopiascandinavia.se/parohia-ortodoxa-romana-din-insulele-feroe/",
+      "https://episcopiascandinavia.se/harta-interactiva-a-parohiilor-si-manastirilor-din-episcopia-ortodoxa-romana-a-europei-de-nord/",
+      "https://episcopiascandinavia.se/wp-content/uploads/2026/12/3.-MOBIL_harta_parohii_Scandinavia_v3.html"
+    ],
+    "phones": [
+      "+298 288 314",
+      "+45 91 848 593"
+    ],
+    "emails": [
+      "iulian_mindru@yahoo.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohia-ortodoxa-romana-din-insulele-feroe/",
+      "https://episcopiascandinavia.se/wp-content/uploads/2026/12/3.-MOBIL_harta_parohii_Scandinavia_v3.html"
+    ],
+    "seat": "Tórshavn"
+  },
+  "gl-ro-peter-paul-mission": {
+    "sources": [
+      "https://episcopiascandinavia.se/parohia-ortodoxa-romana-din-groenlanda/",
+      "https://episcopiascandinavia.se/wp-content/uploads/2026/12/3.-MOBIL_harta_parohii_Scandinavia_v3.html",
+      "https://arhiva.basilica.ro/ps-macarie-s-a-rugat-cu-romanii-din-nuuk-la-sfanta-liturghie-oficiata-pentru-prima-data-in-groenlanda/"
+    ],
+    "site_of": "ro-northern-europe",
+    "checked": "2026-12-16",
+    "name": "Mission of the Holy Apostles Peter and Paul and Saints Cleopa and Paisie of Sihastria in Greenland",
+    "local": "Misiunea Sfinții Apostoli Petru și Pavel și Sfinții Cuvioși Cleopa și Paisie de la Sihăstria"
+  }
+}

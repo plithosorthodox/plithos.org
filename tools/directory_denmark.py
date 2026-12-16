@@ -12,6 +12,7 @@ exports Denmark's contribution without writing shared branch payloads.
 import argparse
 import json
 import sys
+from pathlib import Path
 
 
 CHECKED = "2026-11-14"
@@ -458,6 +459,38 @@ ROWS = {
 }
 
 
+ROWS["ro-northern-europe"].extend([
+    {
+        'id': 'dk-ro-skive-nursing-theotokos-filial',
+        'parent': 'ro-northern-europe',
+        'kind': 'parish',
+        'rank': 'Filial Parish',
+        'country': 'DK',
+        'seat': 'Skive',
+        'name': 'Nursing Mother Icon and Holy Confessor Priests Romanian Orthodox Filial Church in Skive',
+        'local': ('Filia Cinstirea Icoanei Maicii Domnului „Alăptătoarea de la Țibleș” și Sfinții Preoți '
+         'Mărturisitori Dumitru Stăniloae, Constantin Sârbu și Ilie Lăcătușu'),
+        'checked': '2026-12-16',
+        'sources': ['https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/',
+         'https://episcopiascandinavia.se/harta-interactiva-a-parohiilor-si-manastirilor-din-episcopia-ortodoxa-romana-a-europei-de-nord/'],
+        'phones': ['+45 52 655 452'],
+        'emails': ['mariancibotaru.mc@yahoo.com'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-danemarcei/',
+         'https://episcopiascandinavia.se/wp-content/uploads/2026/12/3.-MOBIL_harta_parohii_Scandinavia_v3.html'],
+    },
+])
+
+
+CONTACT_REVIEW = json.loads(Path(__file__).with_name(
+    "directory_denmark_contacts.json").read_text(encoding="utf-8"))
+_contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
+if CONTACT_REVIEW.keys() - _contact_rows.keys():
+    raise ValueError("Denmark contact review references unknown locations")
+for _id, _update in CONTACT_REVIEW.items():
+    _contact_rows[_id].update(_update)
+
+
 ENGLISH_NAMES = {
     item["id"]: item["name"]
     for source_rows in ROWS.values()
@@ -468,7 +501,7 @@ ENGLISH_NAMES = {
 EXPECTED = {
     "ep-sweden": 1,
     "mk-europe": 1,
-    "ro-northern-europe": 33,
+    "ro-northern-europe": 34,
     "ru-germany-rocor": 2,
     "russia": 5,
     "sr-scandinavia": 3,
@@ -538,7 +571,7 @@ def build():
         raise ValueError("Denmark parent counts changed: %r" % actual)
     row_ids = {item["id"] for source_rows in ROWS.values()
                for item in source_rows}
-    if set(ENGLISH_NAMES) != row_ids or len(ENGLISH_NAMES) != 53:
+    if set(ENGLISH_NAMES) != row_ids or len(ENGLISH_NAMES) != 54:
         raise ValueError("Denmark English name coverage changed")
     return payloads
 
