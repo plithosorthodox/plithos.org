@@ -7,9 +7,10 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 237,
+    "total": 250,
     "contacts": 0,
-    "ge-zugdidi": 50
+    "ge-zugdidi": 50,
+    "ge-poti": 13
   },
   "candidates": [
     {
@@ -162,6 +163,95 @@
             "https://religion.gov.ge/cults/",
             "https://religion.gov.ge/assets/2018-2019%20wlebis%20angariSi.pdf#page=88"
           ]
+        }
+      ]
+    },
+    "poti-khobi": {
+      "v": 1,
+      "parent": "ge-poti",
+      "checked": "2026-12-16",
+      "packets": [
+        "ge-poti-first-ready.json",
+        "ge-poti-second-ready.json"
+      ],
+      "scope": "Canonical Georgian Orthodox Eparchy of Poti and Khobi. The Patriarchate reposted its roster in 2021, but the underlying list includes older status data and explicitly separates projects from active worship. Each of the thirteen ready entries has corroboration from an independently identified civic, ecclesiastical, institutional or pilgrim source. No parish public email or phone was confirmed.",
+      "sources": [
+        "https://patriarchate.ge/news/1319",
+        "https://www.khobi.ge/index.php?id=526&lang=&slave=318",
+        "https://mematiane.ge/eparchy.php?id=136"
+      ],
+      "reconciliations": [
+        {
+          "place": "Poti cathedral",
+          "decision": "The roster's Nativity label and the current Resurrection designation refer to the same cathedral. Current episcopal worship reporting governs the title."
+        },
+        {
+          "place": "Nojikhevi",
+          "decision": "Roster's Annunciation and current Dormition identify one monastery, matching its site, priest and abbess. Current Dormition dedication governs the title."
+        },
+        {
+          "place": "Saint Gregory monastery, Saint Andrew monastery and Poti seminary",
+          "decision": "Recent news independently confirms St Gregory. The older roster labels Saint Andrew separately and also identifies the Saint Gregory seminary. Saint Andrew is held until exact current evidence distinguishes the other house."
+        },
+        {
+          "place": "Saint Nicholas churches",
+          "decision": "The institutional biography confirms the Ninoshvili District church and its rector. The roster distinguishes a port church, but general St Nicholas map and heritage listings do not reliably distinguish the two, so the port remained audit-only."
+        }
+      ],
+      "held": [
+        {
+          "place": "Poti, Nabada District",
+          "name": "Saint Ilia the Righteous Church",
+          "evidence": "Listed in the Patriarchate roster. Current separate active venue remained uncorroborated."
+        },
+        {
+          "place": "Patara Poti",
+          "name": "Saint Barbara Church",
+          "evidence": "Patriarchate village-centre listing conflicts with contemporary Locvani's Saint Nino map listing, https://locvani.ge/tadzrebi/sia/p . Hold both until church identity/location is independently resolved."
+        },
+        {
+          "place": "Shua Khorga",
+          "name": "Prophet Elijah Chapel / planned church",
+          "evidence": "The old roster gives a chapel in an administration building and a planned church of the same dedication. Treat as one unresolved congregation lead until a specific current venue can be established."
+        },
+        {
+          "place": "Kariata",
+          "name": "Saint George Church",
+          "evidence": "The old roster names a chapel at a public school. The municipal locality page https://www.khobi.ge/index.php?id=619 does not establish a current public service site. Exclude school contact details."
+        },
+        {
+          "place": "Poti and Khobi",
+          "name": "Other planned, damaged, or commemorative sites",
+          "evidence": "Review planned or damaged buildings separately. The Holy Archangels Church is explicitly distinct from Kheta's damaged Church of Saint Cyricus and Saint Theodore in Qorati."
+        }
+      ]
+    },
+    "zugdidi_role_contacts": {
+      "v": 1,
+      "parent": "ge-zugdidi",
+      "checked": "2026-12-16",
+      "scope": "Public 2023 diocesan guide clergy telephones compared with corroborated assignments. No personal address or telephone values retained in this audit.",
+      "source": "https://mematiane.ge/product-details.php?id=10832",
+      "held": [
+        {
+          "venue": "ge-zugdidi-thomas-sunday-church",
+          "evidence": "Guide pp. 47-48 and worship chapter pp. 122-123 match appointment. A 2024 ecclesiastical archival entry corroborates appointment. The guide prints the telephone under a household address in the biography, without identifying it as the church contact.",
+          "source": "https://www.mematiane.ge/product-details.php?id=10842"
+        },
+        {
+          "venue": "ge-zugdidi-saints-peter-paul",
+          "evidence": "Guide pp. 79-80 and a 2026 diocesan account corroborate appointment. The guide prints the telephone under the residential line without identifying it as the church contact.",
+          "source": "https://mzk.ge/ge/news/88970-zugdidshi-mirkmis-dghesastsaulis-mnishvnelobaze-akhalgazrdebistvis-saganmanatleblo-shekhvedra-gaimarta"
+        },
+        {
+          "venue": "ge-zugdidi-kortskheli-dormition-church",
+          "evidence": "Only the same biographical format and substantially derived archival appointment. No explicit role contact designation.",
+          "source": "https://mematiane.ge/product-details.php?id=10856"
+        },
+        {
+          "venue": "ge-zugdidi-anaklia-st-nicholas",
+          "evidence": "No newer independently verified same-venue assignment or dedicated phone for parish enquiries. Guide supplies a clergy biographical telephone only.",
+          "source": "https://mematiane.ge/product-details.php?id=10860"
         }
       ]
     }

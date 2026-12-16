@@ -747,6 +747,48 @@
         "no_street": "Only a municipality, village or neighborhood is listed for the newly identified churches. No street address is implied.",
         "velmej_and_slatino": "The eparchy explicitly lists both parishes as served by the same priest."
       }
+    },
+    "mk-bregalnica-current": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "scope": "Bregalnica Eparchy parish and worship site verification",
+      "matched": [
+        "mk-kochani-george",
+        "mk-kochani-john-baptist-chapel",
+        "mk-vinica-archangel-michael",
+        "mk-vinica-luke",
+        "mk-stip-clinical-center-cosmas-damian",
+        "mk-radovish-holy-trinity",
+        "mk-stip-clement",
+        "mk-stip-nicholas-cathedral",
+        "mk-novo-selo-dormition-stip",
+        "mk-radovish-elijah"
+      ],
+      "held": [
+        {
+          "name": "Transfiguration Cathedral in Kochani",
+          "source": "https://radiokocani.mk/20626/",
+          "reason": "Current documentation concerns completing the building and its future consecration."
+        },
+        {
+          "name": "Saints Peter and Paul in Kochani",
+          "source": "https://radiokocani.mk/21038/",
+          "reason": "Source identifies a public mosaic and city festival with the service at Saint George."
+        },
+        {
+          "name": "Stip direct church phone numbers",
+          "sources": [
+            "https://abv.mk/shtip/crkvi-pravoslavni",
+            "https://abv.mk/biz/sv-nikolaj-shtip"
+          ],
+          "reason": "Single directory occurrence for each number without current corroboration."
+        },
+        {
+          "name": "Kaneo Saint John the Theologian fire closure",
+          "source": "https://dke.org.mk/vesti/izvestuvanje-za-pozharot-vo-hramot-sveti-jovan-bogoslov-kaneo/",
+          "reason": "Eparchy reported the fire was extinguished without initial signs of serious damage and issued no visitor closure in the notice."
+        }
+      ]
     }
   }
 }

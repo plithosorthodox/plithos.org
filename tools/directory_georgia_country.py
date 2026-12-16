@@ -587,7 +587,175 @@ ZUGDIDI_RANKS = {
     "Monastery": 3,
     "Monastery Church": 2,
 }
-ALL_ROWS = ROWS + ZUGDIDI_ROWS
+POTI_ROWS = [{'id': 'ge-poti-resurrection-cathedral',
+  'parent': 'ge-poti',
+  'country': 'GE',
+  'kind': 'parish',
+  'rank': 'Cathedral',
+  'seat': 'Poti',
+  'name': 'Cathedral of the Resurrection of Christ in Poti',
+  'local': 'ფოთის მაცხოვრის ბრწყინვალე აღდგომის სახელობის საკათედრო ტაძარი',
+  'checked': '2026-12-16',
+  'sources': ['https://mzk.ge/ge/news/90827-potshi-sakatedro-tadzris-sadzirkvlis-kurtkhevidan-120-tslis-iubile-aghinishna',
+              'https://georgia.travel/ka/%E1%83%AA%E1%83%94%E1%83%9C%E1%83%A2%E1%83%A0%E1%83%98%E1%83%A1-%E1%83%A3%E1%83%91%E1%83%90%E1%83%9C%E1%83%98-%E1%83%A4%E1%83%9D%E1%83%97%E1%83%98',
+              'https://georgiantravelguide.com/en/fotis-sakatedro-tadzari'],
+  'address': ['შოთა რუსთაველის რკალი', 'ფოთი'],
+  'address_source': 'https://georgia.travel/ka/%E1%83%AA%E1%83%94%E1%83%9C%E1%83%A2%E1%83%A0%E1%83%98%E1%83%A1-%E1%83%A3%E1%83%91%E1%83%90%E1%83%9C%E1%83%98-%E1%83%A4%E1%83%9D%E1%83%97%E1%83%98'},
+ {'id': 'ge-poti-iveron-icon-island',
+  'parent': 'ge-poti',
+  'country': 'GE',
+  'kind': 'parish',
+  'rank': 'Church',
+  'seat': 'Poti',
+  'name': 'Iveron Icon of the Mother of God Church in the Island District of Poti',
+  'local': 'ფოთის ივერიის ყოვლადწმინდა ღვთისმშობლის ხატის სახელობის ტაძარი',
+  'checked': '2026-12-16',
+  'sources': ['https://patriarchate.ge/news/1319',
+              'https://mzk.ge/ge/news/90460-gardaitsvala-potisa-da-khobis-eparkiis-mghvdelmsakhuri-dekanozi-ioseb-khurtsilava.html']},
+ {'id': 'ge-poti-st-nicholas-ninoshvili',
+  'parent': 'ge-poti',
+  'country': 'GE',
+  'kind': 'parish',
+  'rank': 'Church',
+  'seat': 'Poti',
+  'name': 'Saint Nicholas Church in the Ninoshvili District of Poti',
+  'local': 'ფოთის წმინდა ნიკოლოზის ტაძარი ნინოშვილის უბანში',
+  'checked': '2026-12-16',
+  'sources': ['https://patriarchate.ge/news/1319',
+              'https://ngu.edu.ge/ka/about-university/academic-personnel/mghvdeli-svimon-bukia-staff']},
+ {'id': 'ge-poti-st-gregory-theologian-monastery',
+  'parent': 'ge-poti',
+  'country': 'GE',
+  'kind': 'monastery',
+  'rank': 'Monastery',
+  'seat': 'Poti',
+  'name': 'Saint Gregory the Theologian Monastery in Poti',
+  'local': 'ფოთის წმინდა გრიგოლ ღვთისმეტყველის სახელობის მონასტერი',
+  'checked': '2026-12-16',
+  'sources': ['https://mzk.ge/ge/news/90370-chekhetis-elchi-potisa-da-khobis-eparkias-etsvia/',
+              'https://www.khobi.ge/index.php?id=526&lang=&slave=318']},
+ {'id': 'ge-poti-nojikhevi-dormition-convent',
+  'parent': 'ge-poti',
+  'country': 'GE',
+  'kind': 'monastery',
+  'rank': 'Convent',
+  'seat': 'Nojikhevi',
+  'name': 'Dormition of the Theotokos Convent of Khobi in Nojikhevi',
+  'local': 'ნოჯიხევის ყოვლადწმინდა ღვთისმშობლის მიძინების დედათა მონასტერი',
+  'checked': '2026-12-16',
+  'sources': ['https://mzk.ge/ge/news/90461-khobis-ghvtismshoblis-monastershi-tsminda-tsotne-aghmsareblis-khsenebis-dghe-aghinishna',
+              'https://visit-samegrelo.ge/ka/discover/khobi-monastery',
+              'https://mematiane.ge/church.php?id=1719'],
+  'address': ['ნოჯიხევის გზა', 'ხობი'],
+  'address_source': 'https://visit-samegrelo.ge/ka/discover/khobi-monastery'},
+ {'id': 'ge-poti-pirveli-khorga-john-the-baptist-monastery',
+  'parent': 'ge-poti',
+  'country': 'GE',
+  'kind': 'monastery',
+  'rank': 'Monastery',
+  'seat': 'Pirveli Khorga',
+  'name': 'Saint John the Baptist Monastery in Pirveli Khorga',
+  'local': 'პირველი ხორგის იოანე ნათლისმცემლის სახელობის მონასტერი',
+  'checked': '2026-12-16',
+  'sources': ['https://patriarchate.ge/news/1319',
+              'https://matsne.gov.ge/ka/document/download/6703866/0/ge/pdf#page=14',
+              'https://khorga.blogspot.com/2013/']},
+ {'id': 'ge-poti-khobi-holy-trinity',
+  'parent': 'ge-poti',
+  'country': 'GE',
+  'kind': 'parish',
+  'rank': 'Church',
+  'seat': 'Khobi',
+  'name': 'Holy Trinity Church in Khobi',
+  'local': 'ხობის წმინდა სამების სახელობის ეკლესია',
+  'checked': '2026-12-16',
+  'sources': ['https://patriarchate.ge/news/1319',
+              'https://georgiantravelguide.com/ka/khobis-tsm-samebis-sakhelobis-eklesia',
+              'https://madloba.info/ka/khobi/kuda-poiti/tserkov-sviatoi-troitsy/']},
+ {'id': 'ge-poti-sajijao-japishaqari-st-george',
+  'parent': 'ge-poti',
+  'country': 'GE',
+  'kind': 'parish',
+  'rank': 'Church',
+  'seat': 'Sajijao',
+  'name': 'Saint George Church at Japishaqari Cemetery in Sajijao',
+  'local': 'საჯიჯაოს ჯაპიშაქრის წმინდა გიორგის სახელობის ტაძარი',
+  'checked': '2026-12-16',
+  'sources': ['https://patriarchate.ge/news/1319',
+              'https://www.khobi.ge/index.php?id=526&lang=&slave=318'],
+  'address': ['ჯაპიშაქრის სასაფლაო', 'საჯიჯაო, ხობის მუნიციპალიტეტი'],
+  'address_source': 'https://patriarchate.ge/news/1319'},
+ {'id': 'ge-poti-kheta-archangels',
+  'parent': 'ge-poti',
+  'country': 'GE',
+  'kind': 'parish',
+  'rank': 'Church',
+  'seat': 'Kheta',
+  'name': 'Holy Archangels Church in Kheta',
+  'local': 'ხეთის მთავარანგელოზთა სახელობის ტაძარი',
+  'checked': '2026-12-16',
+  'sources': ['https://patriarchate.ge/news/1319',
+              'https://www.khobi.ge/index.php?id=526&lang=&slave=318',
+              'https://www.khobi.ge/index.php?id=607&slave=694'],
+  'address': ['ოხვამეკარის სასაფლაო', 'ხეთა, ხობის მუნიციპალიტეტი'],
+  'address_source': 'https://patriarchate.ge/news/1319'},
+ {'id': 'ge-poti-khamiskuri-nativity-theotokos',
+  'parent': 'ge-poti',
+  'country': 'GE',
+  'kind': 'parish',
+  'rank': 'Church',
+  'seat': 'Khamiskuri',
+  'name': 'Nativity of the Theotokos Church in Khamiskuri',
+  'local': 'ხამისკურის ყოვლადწმინდა ღვთისმშობლის შობის სახელობის ეკლესია',
+  'checked': '2026-12-16',
+  'sources': ['https://patriarchate.ge/news/1319',
+              'https://www.khobi.ge/index.php?id=526&lang=&slave=318'],
+  'address': ['ნალანგერი, საქირიოს სასაფლაოსთან', 'ხამისკური, ხობის მუნიციპალიტეტი'],
+  'address_source': 'https://patriarchate.ge/news/1319'},
+ {'id': 'ge-poti-sagvichio-entry-theotokos',
+  'parent': 'ge-poti',
+  'country': 'GE',
+  'kind': 'parish',
+  'rank': 'Church',
+  'seat': 'Sagvichio',
+  'name': 'Entry of the Theotokos into the Temple Church in Sagvichio',
+  'local': 'საგვიჩიოს ღვთისმშობლის ტაძრად მიყვანების ეკლესია',
+  'checked': '2026-12-16',
+  'sources': ['https://patriarchate.ge/news/1319', 'https://www.khobi.ge/index.php?id=616'],
+  'address': ['სასაფლაო', 'საგვიჩიო, ხობის მუნიციპალიტეტი'],
+  'address_source': 'https://patriarchate.ge/news/1319'},
+ {'id': 'ge-poti-chaladidi-st-nino',
+  'parent': 'ge-poti',
+  'country': 'GE',
+  'kind': 'parish',
+  'rank': 'Church',
+  'seat': 'Chaladidi',
+  'name': 'Saint Nino Church in Chaladidi',
+  'local': 'ჭალადიდის წმინდა ნინოს სახელობის ტაძარი',
+  'checked': '2026-12-16',
+  'sources': ['https://patriarchate.ge/news/1319',
+              'https://www.khobi.ge/index.php?id=526&lang=&slave=318',
+              'https://www.khobi.ge/index.php?id=605'],
+  'address': ['ცენტრი', 'ჭალადიდი, ხობის მუნიციპალიტეტი'],
+  'address_source': 'https://patriarchate.ge/news/1319'},
+ {'id': 'ge-poti-pirveli-maisi-entry-theotokos-monastery',
+  'parent': 'ge-poti',
+  'country': 'GE',
+  'kind': 'monastery',
+  'rank': 'Monastery',
+  'seat': 'Pirveli Maisi',
+  'name': 'Entry of the Theotokos into the Temple Monastery in Pirveli Maisi',
+  'local': 'პირველი მაისის ყოვლადწმინდა ღვთისმშობლის ტაძრად მიყვანების მონასტერი',
+  'checked': '2026-12-16',
+  'sources': ['https://patriarchate.ge/news/1319',
+              'https://www.khobi.ge/index.php?date=2013-08-29&month=8&news=1&year=2013',
+              'https://sashonio.blogspot.com/2026/?m=1']}]
+POTI_RANKS = {'Cathedral': 1, 'Church': 8, 'Monastery': 3, 'Convent': 1}
+EPARCHY_ROWS = {
+    "ge-zugdidi": (ZUGDIDI_ROWS, ZUGDIDI_RANKS),
+    "ge-poti": (POTI_ROWS, POTI_RANKS),
+}
+ALL_ROWS = ROWS + ZUGDIDI_ROWS + POTI_ROWS
 ENGLISH_NAMES = {row["id"]: row["name"] for row in ALL_ROWS}
 ENGLISH_SEATS = {
     row["seat"]: row["seat"] for row in ALL_ROWS if row.get("seat")
@@ -632,8 +800,10 @@ def validate_ledger():
     if ledger.get("v") != 1 or ledger.get("countries") != ["GE"]:
         raise ValueError("Georgia candidate ledger metadata drifted")
     summary = ledger.get("published_summary") or {}
-    if (summary.get("ge-kutaisi") != EXPECTED_COUNT or
-            summary.get("ge-zugdidi") != sum(ZUGDIDI_RANKS.values())):
+    expected = {"ge-kutaisi": EXPECTED_COUNT}
+    expected.update({parent: sum(ranks.values())
+                     for parent, (_, ranks) in EPARCHY_ROWS.items()})
+    if any(summary.get(parent) != count for parent, count in expected.items()):
         raise ValueError("Georgia candidate ledger count drifted")
     held = {
         item.get("candidate_id") for item in ledger.get("candidates") or []
@@ -691,25 +861,37 @@ def build():
         raise ValueError("Georgia rank counts drifted: %r" % rank_counts)
     if kind_counts != EXPECTED_KINDS:
         raise ValueError("Georgia kind counts drifted: %r" % kind_counts)
-    zugdidi = [clean(source) for source in ZUGDIDI_ROWS]
-    for row in zugdidi:
-        row_id = row["id"]
-        if row_id in seen or row["parent"] != "ge-zugdidi" or row["country"] != "GE":
-            raise ValueError("%s has an invalid Zugdidi identity" % row_id)
-        if not row["name"] or not any("\u10a0" <= char <= "\u10ff" for char in row["local"]):
-            raise ValueError("%s lacks the published Georgian name" % row_id)
-        if any(FORBIDDEN_PUNCTUATION.search(value) for value in walk_strings(row)):
-            raise ValueError("%s contains forbidden dash punctuation" % row_id)
-        seen.add(row_id)
-    if Counter(row["rank"] for row in zugdidi) != ZUGDIDI_RANKS:
-        raise ValueError("Zugdidi roster does not match the diocesan guide")
-    if len({row["local"] for row in zugdidi}) != len(zugdidi):
-        raise ValueError("Zugdidi roster repeats a local source name")
+    branches = {"ge-kutaisi": rows}
+    for parent, (sources, ranks) in EPARCHY_ROWS.items():
+        branches[parent] = build_eparchy(parent, sources, ranks, seen)
     validate_ledger()
     return {
         parent: {"v": 1, "parent": parent, "country": "GE", "rows": entries}
-        for parent, entries in (("ge-kutaisi", rows), ("ge-zugdidi", zugdidi))
+        for parent, entries in branches.items()
     }
+
+
+def build_eparchy(parent, sources, ranks, seen):
+    rows = [clean(source) for source in sources]
+    for row in rows:
+        row_id = row["id"]
+        if not row_id or row_id in seen or row["parent"] != parent or row["country"] != "GE":
+            raise ValueError("%s has an invalid identity under %s" % (row_id, parent))
+        if not row["name"] or not any("\u10a0" <= char <= "\u10ff" for char in row["local"]):
+            raise ValueError("%s lacks the published Georgian name" % row_id)
+        if row["kind"] not in {"parish", "monastery"}:
+            raise ValueError("%s carries an unsupported kind" % row_id)
+        if not 1 <= len(row["sources"]) <= 3 or not all(
+                source.startswith("https://") for source in row["sources"]):
+            raise ValueError("%s lacks an eparchial or locality source" % row_id)
+        if any(FORBIDDEN_PUNCTUATION.search(value) for value in walk_strings(row)):
+            raise ValueError("%s contains forbidden dash punctuation" % row_id)
+        seen.add(row_id)
+    if Counter(row["rank"] for row in rows) != ranks:
+        raise ValueError("%s roster does not match the documented ranks" % parent)
+    if len({row["local"] for row in rows}) != len(rows):
+        raise ValueError("%s roster repeats a local source name" % parent)
+    return rows
 
 
 def main():
@@ -722,8 +904,8 @@ def main():
         print(json.dumps(payloads, ensure_ascii=False, indent=2))
     if args.check or not args.dump:
         print(
-            "Georgia: %d bodies across the Kutaisi and Zugdidi eparchies"
-            % sum(len(payload["rows"]) for payload in payloads.values())
+            "Georgia: %d bodies across %d eparchies"
+            % (sum(len(payload["rows"]) for payload in payloads.values()), len(payloads))
         )
 
 

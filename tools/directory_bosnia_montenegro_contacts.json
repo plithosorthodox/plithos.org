@@ -43,6 +43,16 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-bl-laus-church-municipality": {
+    "phones": [
+      "+387 51 282 478"
+    ],
+    "contact_sources": [
+      "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+      "https://banjalukacity.info/bs/profil/hram-svetog-jovana-bogoslova"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "ba-sr-bl-monastery-manastir-gomionica": {
     "seat": "Kmećani, Banja Luka",
     "address": [
@@ -297,6 +307,21 @@
       "https://gradprnjavor.com/wp-content/uploads/2025/05/Izvjestaj-o-realizaciji-Plana-kapitalnih-ulaganja-2024.pdf#page=18"
     ],
     "checked": "2026-12-16"
+  },
+  "ba-sr-bl-zmijanje-deanery": {
+    "address": [
+      "Sanska bb",
+      "78000 Banja Luka",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 51 282 478"
+    ],
+    "contact_sources": [
+      "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+      "https://banjalukacity.info/bs/profil/hram-svetog-jovana-bogoslova"
+    ],
+    "contact_checked": "2026-12-16"
   },
   "ba-sr-bp-current-parish-cadjavicko-orahovljanske": {
     "seat": "Orahovljani, Mrkonjić Grad",

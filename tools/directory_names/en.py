@@ -5076,3 +5076,50 @@ SEATS.update({place: place for place in (
     "Bescanó",
     "Vecindario",
 )})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Ansoáin / Antsoain",
+    "Dénia",
+)})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Bare, Donje Rekavice, Banja Luka",
+    "Bistrica, Banja Luka",
+    "Borkovići, Banja Luka",
+    "Bronzani Majdan, Banja Luka",
+    "Donja Kola, Banja Luka",
+    "Donja Stratinska, Banja Luka",
+    "Donji Pervan, Banja Luka",
+    "Goleši, Banja Luka",
+    "Gornja Tramošnja",
+    "Gornje Rekavice, Banja Luka",
+    "Gornji Maksimovići, Obrovac, Banja Luka",
+    "Gradina, Prijedor",
+    "Han Kola, Kola, Banja Luka",
+    "Kola, Banja Luka",
+    "Krmine, Banja Luka",
+    "Lusići, Banja Luka",
+    "Makivine, Donje Rekavice, Banja Luka",
+    "Melina, Banja Luka",
+    "Niševići, Prijedor",
+    "Pavlovac, Banja Luka",
+    "Popovići, Bistrica, Banja Luka",
+    "Radosavska, Banja Luka",
+    "Rekavice, Banja Luka",
+    "Rogići, Slavićka, Banja Luka",
+    "Sutrašnjica, Kola, Banja Luka",
+    "Tovilovići, Krupa na Vrbasu, Banja Luka",
+    "Veliko Brdo, Stratinska",
+    "Zelenci, Banja Luka",
+    "Šljivno, Banja Luka",
+)})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Kochani",
+    "Novo Selo (Stip)",
+    "Radovish",
+    "Vinica",
+)})

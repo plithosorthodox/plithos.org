@@ -1,4 +1,118 @@
 {
+  "es-bg-barcelona-nativity-theotokos": {
+    "locality": "Barcelona",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://bulchurchbcn.wordpress.com/",
+      "https://bg-patriarshia.bg/news/duhovna-radost-za-sanarodnitsite-ni-v-barselona-ispania",
+      "https://bulchurch.org/%D0%BE%D0%B1%D1%89%D0%B8%D0%BD%D0%B8/%D0%B1%D0%B0%D1%80%D1%81%D0%B5%D0%BB%D0%BE%D0%BD%D0%B0/"
+    ],
+    "address": [
+      "Cripta de Santa Maria Reina",
+      "Avinguda d'Esplugues 103",
+      "08034 Barcelona"
+    ],
+    "address_source": "https://bulchurchbcn.wordpress.com/",
+    "emails": [
+      "nikohristov@yahoo.es"
+    ],
+    "contact_sources": [
+      "https://bulchurchbcn.wordpress.com/"
+    ],
+    "contact_checked": "2026-12-16",
+    "site": "https://bulchurchbcn.wordpress.com/"
+  },
+  "es-bg-palma-zlata-maglenska": {
+    "locality": "Palma",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://bg-patriarshia.bg/west-eu-diocese-temples",
+      "https://www.borbabg.com/2023/09/01/evgeni-i-daniela-poddrzhat-zhiv-ezika-ni-v-blgarskoto-uchilishhe-vasil-levski-v-palma-de-mayorka/"
+    ],
+    "emails": [
+      "jordanpashev@yahoo.com"
+    ],
+    "phones": [
+      "+49 163 1727443"
+    ],
+    "contact_sources": [
+      "https://bg-patriarshia.bg/west-eu-diocese-temples"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "es-bg-pamplona-fermin-nedelya": {
+    "locality": "Ansoáin / Antsoain",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.bta.bg/bg/news/1263083-sveta-liturgiya-shte-bade-otsluzhena-na-25-dekemvri-v-balgarskata-pravoslavna-mi",
+      "https://iglesianavarra.org/wp-content/uploads/2026/01/parroquias.-enero-2026.pdf#page=7",
+      "https://bg-patriarshia.bg/newspaper/2026-07.pdf#page=4"
+    ],
+    "address": [
+      "Parroquia de San Cosme y San Damián",
+      "Calle Divina Pastora 17",
+      "31013 Ansoáin / Antsoain, Navarra"
+    ],
+    "address_source": "https://iglesianavarra.org/wp-content/uploads/2026/01/parroquias.-enero-2026.pdf#page=7",
+    "seat": "Ansoáin / Antsoain",
+    "name": "Saint Fermin and Great-Martyr Nedelya Bulgarian Orthodox Mission in Ansoáin",
+    "local": "Българска православна мисия \"Св. великомъченица Неделя и св. Фермин\" в Навара"
+  },
+  "es-bg-segovia-theophany": {
+    "locality": "Segovia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://bulchurch.org/%D0%BE%D0%B1%D1%89%D0%B8%D0%BD%D0%B8/%D1%81%D0%B5%D0%B3%D0%BE%D0%B2%D0%B8%D1%8F/",
+      "https://maper.mjusticia.gob.es/Maper/DetalleEntidadReligiosa.action?numeroInscripcion=013471",
+      "https://bg-patriarshia.bg/west-eu-diocese-temples"
+    ],
+    "address": [
+      "Iglesia del Hospital de la Misericordia",
+      "Calle del Doctor Velasco 21-23",
+      "40003 Segovia"
+    ],
+    "address_source": "https://maper.mjusticia.gob.es/Maper/DetalleEntidadReligiosa.action?numeroInscripcion=013471",
+    "emails": [
+      "yunk00@gmail.com",
+      "ortodox.es@gmail.com"
+    ],
+    "phones": [
+      "+34 659 963 052"
+    ],
+    "contact_sources": [
+      "https://bg-patriarshia.bg/west-eu-diocese-temples",
+      "https://bg-tzarkva-ispania.blogspot.com/2026/09/2026_0783891893.html"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "es-bg-valencia-cyril-methodius": {
+    "locality": "Dénia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://bg-tzarkva-ispania.blogspot.com/2026/09/2026_0783891893.html",
+      "https://www.aba.government.bg/organizations/blgarska-pravoslavna-tsrkovna-obshchina-svsvkiril-i-metodiy-deniya/1721",
+      "https://www.comunitatvalenciana.com/es/alacant-alicante/denia/monumentos/ermita-de-santa-lucia"
+    ],
+    "address": [
+      "Ermita de Santa Llúcia",
+      "Camí de l'Ermita de Santa Llúcia 29",
+      "03700 Dénia, Alicante"
+    ],
+    "address_source": "https://www.aba.government.bg/organizations/blgarska-pravoslavna-tsrkovna-obshchina-svsvkiril-i-metodiy-deniya/1721",
+    "emails": [
+      "rev_aleksandar@yahoo.es"
+    ],
+    "phones": [
+      "+34 690 109 682"
+    ],
+    "contact_sources": [
+      "https://www.aba.government.bg/organizations/blgarska-pravoslavna-tsrkovna-obshchina-svsvkiril-i-metodiy-deniya/1721"
+    ],
+    "contact_checked": "2026-12-16",
+    "site": "https://bg-tzarkva-ispania.blogspot.com/",
+    "seat": "Dénia",
+    "name": "Saints Cyril and Methodius Bulgarian Orthodox Parish in Dénia"
+  },
   "es-ep-alcala-nativity-theotokos": {
     "locality": "Alcalá de Henares",
     "checked": "2026-12-16",
@@ -1345,6 +1459,16 @@
       "https://www.iglesiaortodoxa.es/index.php?area=nuestra_diocesis&lan=es&pagina=nuestra_diocesis"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "pt-bg-lisbon-john-rila": {
+    "locality": "Lisboa",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.aba.government.bg/organizations/blgarskata-pravoslavna-tsrkovna-obshchina-sv-ioan-rilski-chudotvorets-lisabon/202",
+      "https://www.mfa.bg/en/embassyinfo/portugal"
+    ],
+    "address": [],
+    "address_source": ""
   },
   "pt-ep-albufeira-thomas": {
     "locality": "Albufeira",

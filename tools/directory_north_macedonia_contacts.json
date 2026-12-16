@@ -156,6 +156,14 @@
     ],
     "address_source": "https://abv.mk/biz/sv-dimitrija-markov-manastir-skopje"
   },
+  "mk-novo-selo-dormition-stip": {
+    "seat": "Novo Selo (Stip)",
+    "sources": [
+      "https://www.bregalnickaeparhija.org.mk/?p=4478",
+      "https://www.bregalnickaeparhija.org.mk/?page_id=332"
+    ],
+    "checked": "2026-12-16"
+  },
   "mk-ohrid-george": {
     "phones": [
       "+389 75 446 472",
@@ -264,6 +272,14 @@
     "contact_sources": [
       "https://abv.mk/biz/sv-gjorgji-skopje"
     ]
+  },
+  "mk-radovish-elijah": {
+    "seat": "Radovish",
+    "sources": [
+      "https://www.bregalnickaeparhija.org.mk/?p=3506",
+      "https://radovis.gov.mk/wp-content/uploads/2025/01/sl.18-24.pdf#page=58"
+    ],
+    "checked": "2026-12-16"
   },
   "mk-rajchica-george-monastery": {
     "address": [
@@ -414,6 +430,33 @@
     "contact_sources": [
       "https://abv.mk/biz/sv-kiril-i-metodij-skopje-2"
     ]
+  },
+  "mk-stip-clement": {
+    "seat": "Stip",
+    "locality": "Сењак",
+    "sources": [
+      "https://www.bregalnickaeparhija.org.mk/?p=641",
+      "https://abv.mk/shtip/crkvi-pravoslavni"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "Сремски Фронт",
+      "нас. Сењак, Штип"
+    ],
+    "address_source": "https://abv.mk/shtip/crkvi-pravoslavni"
+  },
+  "mk-stip-nicholas-cathedral": {
+    "seat": "Stip",
+    "sources": [
+      "https://www.bregalnickaeparhija.org.mk/?page_id=58",
+      "https://abv.mk/biz/sv-nikolaj-shtip"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "Тошо Арсов 3",
+      "Штип"
+    ],
+    "address_source": "https://abv.mk/biz/sv-nikolaj-shtip"
   },
   "mk-struga-george": {
     "phones": [

@@ -654,6 +654,90 @@
           "https://orthodoxspain.com/mitropolit-mark-vozglavil-prestolnyie-torzhestva-xrama-svyatyix-serafima-i-nektariya-v-katalonskoj-navate"
         ]
       }
+    },
+    "bg-iberia-contacts": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "parent": "bg-western-central-europe",
+      "observations": [
+        {
+          "id": "es-bg-barcelona-nativity-theotokos",
+          "finding": "Parish and patriarchate confirm Fr Nikolay Kambarev and the crypt entrance. Older diocesan page still lists former rector Fr Avenir and special-purpose emergency sacramental phone. Keep the local rector email and avoid the former or emergency contact for this parish.",
+          "sources": [
+            "https://bulchurchbcn.wordpress.com/",
+            "https://bg-patriarshia.bg/news/duhovna-radost-za-sanarodnitsite-ni-v-barselona-ispania",
+            "https://bulchurch.org/%D0%BE%D0%B1%D1%89%D0%B8%D0%BD%D0%B8/%D0%B1%D0%B0%D1%80%D1%81%D0%B5%D0%BB%D0%BE%D0%BD%D0%B0/"
+          ]
+        },
+        {
+          "id": "es-bg-valencia-cyril-methodius",
+          "finding": "The Valencia region title refers to the Dénia parish, not Valencia city. Santa Llúcia chapel civic and agency listing give No. 29. The parish schedule directs to nearby No. 27 on the same lane and identifies the same chapel. Old Gandia, Valencia and Enguera services ended in 2009 per 2026 agency profile. The santaluciadenia.su alternative can return a placeholder and .es did not reliably load; use the current first-party Blogspot service calendar.",
+          "sources": [
+            "https://bg-tzarkva-ispania.blogspot.com/2026/09/2026_0783891893.html",
+            "https://www.aba.government.bg/organizations/blgarska-pravoslavna-tsrkovna-obshchina-svsvkiril-i-metodiy-deniya/1721",
+            "https://www.comunitatvalenciana.com/es/alacant-alicante/denia/monumentos/ermita-de-santa-lucia",
+            "https://www.mfa.bg/embassies/spaingk/news/48552"
+          ]
+        },
+        {
+          "id": "es-bg-segovia-theophany",
+          "finding": "The religious registry confirms the active registered worship site is the Hospital de la Misericordia church. The Madrid area apartment is contact-only. Dénia church directory publishes the recurring parish priest contact and a historical direct blog; link omitted pending current hosting confirmation.",
+          "sources": [
+            "https://bulchurch.org/%D0%BE%D0%B1%D1%89%D0%B8%D0%BD%D0%B8/%D1%81%D0%B5%D0%B3%D0%BE%D0%B2%D0%B8%D1%8F/",
+            "https://maper.mjusticia.gob.es/Maper/DetalleEntidadReligiosa.action?numeroInscripcion=013471",
+            "https://bg-patriarshia.bg/west-eu-diocese-temples",
+            "https://bg-tzarkva-ispania.blogspot.com/2026/09/2026_0783891893.html",
+            "https://www.turismodesegovia.com/es/informacion-practica"
+          ]
+        },
+        {
+          "id": "es-bg-palma-zlata-maglenska",
+          "finding": "The patriarchate names Fr Yordan Pashev as the mission pastoral contact and publishes the listed role email and German mobile. 2026 reporting places his ordinary assignment in Zurich, so a Palma worship address and frequency stay unverified. No regular address added.",
+          "sources": [
+            "https://bg-patriarshia.bg/west-eu-diocese-temples",
+            "https://www.borbabg.com/2023/09/01/evgeni-i-daniela-poddrzhat-zhiv-ezika-ni-v-blgarskoto-uchilishhe-vasil-levski-v-palma-de-mayorka/",
+            "https://bnrnews.bg/radiobulgaria/post/505997/kak-edin-balgarski-sveshtenik-prevurna-ikonopista-v-obsht-ezik-v-sartseto-na-tcyurih"
+          ]
+        },
+        {
+          "id": "es-bg-pamplona-fermin-nedelya",
+          "finding": "Mission board says Christmas 2026 liturgy and regular mission gatherings occur at the named Catholic host in Ansoáin. 2026 host diocesan roster identifies current parish branch at Calle Divina Pastora 17. No linked Orthodox contact, do not use Catholic office number.",
+          "sources": [
+            "https://www.bta.bg/bg/news/1263083-sveta-liturgiya-shte-bade-otsluzhena-na-25-dekemvri-v-balgarskata-pravoslavna-mi",
+            "https://iglesianavarra.org/wp-content/uploads/2026/01/parroquias.-enero-2026.pdf#page=7",
+            "https://bg-patriarshia.bg/newspaper/2026-07.pdf#page=4"
+          ]
+        },
+        {
+          "id": "pt-bg-lisbon-john-rila",
+          "finding": "Clear the old public worship address Igreja Nossa Senhora da Lapa, Rua da Lapa 100. New official agency timeline confirms its subsequent public host Nossa Senhora do Cabo was returned in September 2025 and implements were transferred to Strasbourg 1 March 2026. Official agency confirms the embassy grounds chapel at Rua do Sacramento à Lapa 31, 1200-792 Lisboa remains available for occasional rites on need and clergy presence. No regular public opening or current parish contacts verified. Retain institution at city level, with embassy chapel as a restricted candidate.",
+          "sources": [
+            "https://www.aba.government.bg/organizations/blgarskata-pravoslavna-tsrkovna-obshchina-sv-ioan-rilski-chudotvorets-lisabon/202",
+            "https://www.mfa.bg/en/embassyinfo/portugal",
+            "https://bg-patriarshia.bg/west-eu-diocese-temples"
+          ]
+        }
+      ],
+      "held": [
+        {
+          "label": "Bulgarian mission in Málaga",
+          "finding": "2023 official patriarchate statement identifies a canonically established mission but does not name parish patron or address. Current roster and current liturgy evidence not found. Existing Moscow St Mary of Egypt in Málaga is its own parish.",
+          "sources": [
+            "https://www.bta.bg/bg/news/bulgaria/oficial-messages/559387-balgarska-pravoslavna-tsarkva-balgarska-patriarshiya-tarzhestva-po-povod-dese",
+            "https://bg-patriarshia.bg/west-eu-diocese-temples",
+            "https://malaga.church/contacts"
+          ]
+        },
+        {
+          "label": "Málaga follow-up and Spanish deanery seat",
+          "finding": "June 2026 Bulgarian Ministry identifies Archimandrite Avenir Georgiev as episcopal vicar over both Spain and Portugal. His current Navarra pastoral remit is verified, but office seat remains uncertain. Could add region-level Vicariate without a city or visitor address if canonical schema supports its whole remit.",
+          "sources": [
+            "https://www.mfa.bg/embassies/spaingk/news/48552",
+            "https://www.bta.bg/bg/news/1263083-sveta-liturgiya-shte-bade-otsluzhena-na-25-dekemvri-v-balgarskata-pravoslavna-mi",
+            "https://bg-patriarshia.bg/news/duhovna-radost-za-sanarodnitsite-ni-v-barselona-ispania"
+          ]
+        }
+      ]
     }
   }
 }

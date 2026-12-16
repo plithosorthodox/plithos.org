@@ -3214,6 +3214,56 @@
         "Historic separate Gradiška city church belonging to the restored endowment building is not inferred. The news distinguishes consecration of endowment from the liturgy in the already listed town Protection Church.",
         "The national register labels Vašarska / Elezagići address as a shared arrangement for separate Dragelji and Rogolji parishes. Contemporary office address beyond Elezagići was not inferred."
       ]
+    },
+    "ba-banja-luka-zmijanje-rural": {
+      "v": 1,
+      "country": "BA",
+      "checked": "2026-12-16",
+      "scope": "Serbian Orthodox Diocese of Banja Luka, Zmijanje Deanery parish bodies and public worship sites",
+      "primary_sources": [
+        "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+        "https://www.scribd.com/document/762380959/III"
+      ],
+      "summary": {
+        "new_rows": 36,
+        "new_parish_bodies": 6,
+        "updates": 2,
+        "distinct_phones": 4
+      },
+      "decisions": [
+        "Saint Nicholas in Jelićka has a modern masonry parish church and a wooden church in the same courtyard. The preexisting wooden church remains separate. Contemporary reporting with the parish priest expressly distinguishes both buildings.",
+        "The Ascension parish church and wooden Ascension church in Kola are separately identified by the church register and venue sources.",
+        "The published business listing gives a Rekavice church municipality number distinct from the 2019 printed number. Use the public institutional number shown with the parish legal entity and the same responsible representative. Other register-only phones and OCR-masked emails remain unpublished.",
+        "The Lauš number serves both administrative units at the same address and is also publicly listed by Banja Luka city tourism. The number is counted once.",
+        "The Tovilovići and Krmine churches are attributed to the existing Monastery of Krupa na Vrbasu parish in both church registers. The primary monastery churches already have directory representation.",
+        "Postal addresses on parish rows refer to the parish office. Where a separate church street address was unavailable, the church row identifies the settlement or hamlet only."
+      ],
+      "held": [
+        {
+          "lead": "Saint Basil in Janković Brdo and Saint Paraskeva in Jošikova Voda, Bistrica",
+          "reason": "Construction appears in the older church register. Hold until current worship or completion can be corroborated."
+        },
+        {
+          "lead": "Additional Nativity location in Bronzani Majdan",
+          "reason": "No independent official listing verified."
+        },
+        {
+          "lead": "Nicholas in Slavićka-Petraši and Peter and Paul in Slavićka-Grujića Gaj",
+          "reason": "Old Church detail or foundations without adequate later independent venue confirmation."
+        },
+        {
+          "lead": "Resurrection Church in Pobrđe",
+          "reason": "2013 source is a foundation blessing and the 2019 register still says under construction. No current service or active venue confirmed."
+        },
+        {
+          "lead": "Saint Paraskeva cemetery church in Donje Rekavice",
+          "reason": "2019 register lists construction. Exact completed location requires newer evidence."
+        },
+        {
+          "lead": "Saints Peter and Paul in Gomionica and Protection at Krupa na Vrbasu",
+          "reason": "Consecrated monastic-lodging chapels. Separate public access remains unclear."
+        }
+      ]
     }
   }
 }
