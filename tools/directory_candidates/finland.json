@@ -151,10 +151,12 @@
     {
       "candidate_id": "fi-jyvaskyla-private-chapels",
       "name": "Three privately owned chapels in the Jyväskylä parish area",
-      "status": "hold for exact identification",
-      "reason": "The official parish page says privately owned chapels exist in Hankasalmi, Keuruu, and Konnevesi, but it gives no names, patrons, addresses, stable service schedules, or separate pages from which reliable rows can be formed.",
+      "status": "two published, one held for current public worship",
+      "reason": "The 2026 national calendar and 2025 parish calendar confirm the Keuruu and Konnevesi chapels. The 2025 feast at the chapel of Saint Mary Magdalene in Niemisjärvi fixes its identity and address. A more recent public service there remains unconfirmed.",
       "sources": [
-        "https://jklort.fi/tietoja/pyhakot/"
+        "https://ort.fi/news/tavataan-praasniekoilla-katso-tasta-luettelo-9-5-1-10-toimitettavista-praasniekkapalveluksista/",
+        "https://jklort.fi/wp-content/uploads/2025/06/Jumalanpalvelukset-ja-toiminta-25-3.pdf#page=1",
+        "https://ort.fi/news/heinakuun-praasniekat-2/"
       ]
     },
     {
@@ -474,6 +476,796 @@
         "No borrowed Lutheran host phones or email addresses were put on Orthodox worship entries.",
         "No dedicated website confirmed for the four additions."
       ]
+    },
+    "fi-jyvaskyla-saimaa": {
+      "checked": "2026-12-16",
+      "scope": [
+        "Orthodox Parish of Jyväskylä",
+        "Orthodox Parish of Saimaa"
+      ],
+      "official_sources": [
+        "https://jklort.fi/tietoja/pyhakot/",
+        "https://jklort.fi/jumalanpalvelukset/",
+        "https://jklort.fi/wp-content/uploads/2025/09/Jumalanpalvelukset-ja-toiminta-25-4.pdf#page=1",
+        "https://jklort.fi/wp-content/uploads/2025/06/Jumalanpalvelukset-ja-toiminta-25-3.pdf#page=1",
+        "https://ort.fi/news/tavataan-praasniekoilla-katso-tasta-luettelo-9-5-1-10-toimitettavista-praasniekkapalveluksista/",
+        "https://www.ortsaimaa.net/10",
+        "https://www.ortsaimaa.net/henkilosto",
+        "https://www.ortsaimaa.net/muualla-palvelukset"
+      ],
+      "updated_existing": [
+        "fi-karstula-nativity-theotokos",
+        "fi-lievestuore-saint-nicholas",
+        "fi-saarijarvi-saint-arsenius-konevsky",
+        "fi-viitasaari-transfiguration",
+        "fi-aanekoski-dormition-theotokos",
+        "fi-pyhakangas-exaltation-cross",
+        "fi-varkaus-ascension",
+        "fi-mikkeli-archangel-michael",
+        "fi-savonlinna-saints-zacharias-elizabeth",
+        "fi-pieksamaki-nativity-theotokos",
+        "fi-joroinen-saint-george",
+        "fi-haukiniemi-saint-seraphim",
+        "fi-visulahti-saints-peter-paul"
+      ],
+      "published_venues": [
+        {
+          "id": "fi-keuruu-partiotalo-orthodox-worship-site",
+          "address": [
+            "Kippavuorentie 11",
+            "Keuruu"
+          ],
+          "sources": [
+            "https://jklort.fi/jumalanpalvelukset/",
+            "https://jklort.fi/wp-content/uploads/2025/09/Jumalanpalvelukset-ja-toiminta-25-4.pdf#page=1"
+          ],
+          "reason": "Matching public Divine Liturgy at the same venue in the 2025 and 2026 parish calendars."
+        },
+        {
+          "id": "fi-hankasalmi-parish-house-orthodox-worship-site",
+          "address": [
+            "Pappilantie 4",
+            "Hankasalmi"
+          ],
+          "sources": [
+            "https://jklort.fi/jumalanpalvelukset/",
+            "https://jklort.fi/wp-content/uploads/2025/09/Jumalanpalvelukset-ja-toiminta-25-4.pdf#page=1"
+          ],
+          "reason": "Matching public Divine Liturgy at the same venue in the 2025 and 2026 parish calendars."
+        },
+        {
+          "id": "fi-konnevesi-havurinne-orthodox-worship-site",
+          "address": [
+            "Kauppatie 38",
+            "Konnevesi"
+          ],
+          "sources": [
+            "https://jklort.fi/jumalanpalvelukset/",
+            "https://jklort.fi/wp-content/uploads/2025/09/Jumalanpalvelukset-ja-toiminta-25-4.pdf#page=1"
+          ],
+          "reason": "Matching public Divine Liturgy at the same venue in the 2025 and 2026 parish calendars."
+        },
+        {
+          "id": "fi-muurame-cemetery-chapel-orthodox-worship-site",
+          "address": [
+            "Kappelintie 4",
+            "Muurame"
+          ],
+          "sources": [
+            "https://jklort.fi/jumalanpalvelukset/",
+            "https://jklort.fi/wp-content/uploads/2025/09/Jumalanpalvelukset-ja-toiminta-25-4.pdf#page=1"
+          ],
+          "reason": "Matching public Divine Liturgy at the same venue in the 2025 and 2026 parish calendars."
+        },
+        {
+          "id": "fi-laukaa-bell-tower-orthodox-worship-site",
+          "address": [
+            "Saravedentie 9",
+            "Laukaa"
+          ],
+          "sources": [
+            "https://jklort.fi/jumalanpalvelukset/",
+            "https://jklort.fi/wp-content/uploads/2025/09/Jumalanpalvelukset-ja-toiminta-25-4.pdf#page=1"
+          ],
+          "reason": "Matching public Divine Liturgy at the same venue in the 2025 and 2026 parish calendars."
+        },
+        {
+          "id": "fi-pihtipudas-sallila-orthodox-worship-site",
+          "address": [
+            "Sallilantie 4",
+            "Pihtipudas"
+          ],
+          "sources": [
+            "https://jklort.fi/jumalanpalvelukset/",
+            "https://jklort.fi/wp-content/uploads/2025/09/Jumalanpalvelukset-ja-toiminta-25-4.pdf#page=1"
+          ],
+          "reason": "Matching public Divine Liturgy at the same venue in the 2025 and 2026 parish calendars."
+        },
+        {
+          "id": "fi-keuruu-kurkipelto-passion-icon-chapel",
+          "address": [
+            "Virkalahdentie 69",
+            "Keuruu"
+          ],
+          "sources": [
+            "https://ort.fi/news/tavataan-praasniekoilla-katso-tasta-luettelo-9-5-1-10-toimitettavista-praasniekkapalveluksista/",
+            "https://jklort.fi/wp-content/uploads/2025/06/Jumalanpalvelukset-ja-toiminta-25-3.pdf#page=1"
+          ],
+          "reason": "Public temple feast at the same named chapel in the 2025 parish calendar and 2026 national Church calendar."
+        },
+        {
+          "id": "fi-konnevesi-icon-not-made-by-hands-chapel",
+          "address": [
+            "Pietilänniementie 448",
+            "Konnevesi"
+          ],
+          "sources": [
+            "https://ort.fi/news/tavataan-praasniekoilla-katso-tasta-luettelo-9-5-1-10-toimitettavista-praasniekkapalveluksista/",
+            "https://jklort.fi/wp-content/uploads/2025/06/Jumalanpalvelukset-ja-toiminta-25-3.pdf#page=1"
+          ],
+          "reason": "Public temple feast at the same named chapel in the 2025 parish calendar and 2026 national Church calendar."
+        }
+      ],
+      "contact_choices": [
+        "Use contacts explicitly identified for a given church or prayer house. No general office or incidental third-party hosts are assigned to each venue.",
+        "The official venue and property committee pages agree on the complete Pieksämäki steward number. The personnel page truncates the final digit.",
+        "Joroinen chapel email remains published by the parish. The linked independent domain returned 404 over HTTP or reset over HTTPS on the review date, so the site field stays empty."
+      ],
+      "held": [
+        {
+          "place": "Saint Mary Magdalene Chapel, Niemisjärvi, Hankasalmi",
+          "address": "Ysitie 55",
+          "reason": "Exact chapel and a publicly announced 2025 temple feast confirmed. Current 2026 or future public worship at this private chapel has not been established.",
+          "sources": [
+            "https://jklort.fi/wp-content/uploads/2025/06/Jumalanpalvelukset-ja-toiminta-25-3.pdf#page=1",
+            "https://ort.fi/news/heinakuun-praasniekat-2/"
+          ]
+        },
+        {
+          "place": "Summassaari Chapel, Saarijärvi",
+          "reason": "The parish confirms privately owned chapel. No current invitation to worship or visitor arrangements were found.",
+          "sources": [
+            "https://jklort.fi/tietoja/pyhakot/",
+            "https://yle.fi/a/3-5381855"
+          ]
+        },
+        {
+          "place": "Juva Lutheran parish centre",
+          "address": "Virastotie 2, Juva",
+          "reason": "The parish explicitly reports that Orthodox services are suspended during renovation.",
+          "sources": [
+            "https://www.ortsaimaa.net/muualla-palvelukset"
+          ]
+        },
+        {
+          "place": "Saint Alexander of Svir Chapel, Mikkeli",
+          "reason": "Existing site has an official address. The parish does not know the current owner and publishes no direct visitor contact.",
+          "sources": [
+            "https://www.ortsaimaa.net/10"
+          ]
+        },
+        {
+          "place": "Leppävirta Chapel",
+          "reason": "The current chapel and personnel rosters both mark the steward position vacant.",
+          "sources": [
+            "https://www.ortsaimaa.net/10",
+            "https://www.ortsaimaa.net/henkilosto"
+          ]
+        }
+      ]
+    },
+    "fi-turku-southeast-contacts": {
+      "v": 1,
+      "country": "FI",
+      "checked": "2026-12-16",
+      "region": "Turku and Southeast Finland",
+      "sources": [
+        "https://ort.fi/turku/pyhakot/",
+        "https://ort.fi/turku/jumalanpalvelukset/",
+        "https://kaakko.ort.fi/yhteystiedot/",
+        "https://kaakko.ort.fi/yhteystiedot-2/",
+        "https://kaakko.ort.fi/kotka-loviisa/yhteystiedot/"
+      ],
+      "decisions": [
+        "Use published venue steward phones only. The Parikkala and Koitsanlahti sources explicitly give a shared contact for both prayer rooms.",
+        "Use parish service calendar's visitor addresses for Aleksandra, Rauma and Salo. Keep the parent Turku office distinct.",
+        "Keep the established Pajusuontie 2 spelling at Saarnisto. The calendar label has a variant spelling, but the site paragraph and the host agree on Pajusuontie.",
+        "No separate institutional email or venue website was identified for these phone records."
+      ],
+      "closed_candidates": [
+        {
+          "id": "fi-myllykoski-theotokos",
+          "result": "The parish gave up the Myllykoski tsasouna effective 1 January 2026. Its farewell service was 21 December 2025. The Church Board confirmed the closure and the 16 April 2026 Eastern Finland administrative court entry records that appeals were not examined. A May 2026 national Church report considered a possible relocation to Juuka without confirming a replacement address or resumed services. No contact update and no active worship at the prior address established.",
+          "sources": [
+            "https://kaakko.ort.fi/kouvola-hamina/jumalanpalvelukset/",
+            "https://ort.fi/wp-content/uploads/2026/02/KH_26.1.2026_poytakirja_lopullinen.pdf#page=15",
+            "https://www.tuomioistuimet.fi/ajankohtaista/tiedotteet/ita-suomen-hallinto-oikeuden-ratkaisuja-27-5-2026/",
+            "https://ort.fi/news/taipaleen-seurakunta-luopumassa-juuan-tsasounasta/"
+          ]
+        }
+      ]
+    },
+    "fi-turku-southeast-venues": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "authority": "Orthodox Diocese of Helsinki",
+      "regions": [
+        "Turku",
+        "Southeast Finland",
+        "Åland"
+      ],
+      "new_worship_evidence": {
+        "fi-laitila-walon-talo-worship-site": {
+          "dates": [
+            "2025-10-04",
+            "2027-05-08"
+          ],
+          "reason": "Orthodox parish printed and live calendars independently name public liturgy at the exact same address."
+        },
+        "fi-mariehamn-saint-goran-worship-site": {
+          "dates": [
+            "2025-10-11",
+            "2026-08-14",
+            "2026-12-13"
+          ],
+          "reason": "Orthodox parish magazine documents liturgy in St. Göran's church. Official calendar documents the 2026 August akathist in the church and December liturgy in the hall. Host separately identifies both facilities at the same visitor address. One shared-address listing preserves the exact facility distinction in its service note. Margaretagården at Måsvägen 4 remains a distinct existing Orthodox venue.",
+          "calendar_feed": "https://ort.fi/turku/kalenteri/jumalanpalvelukset.ics"
+        }
+      },
+      "held_venues": [
+        {
+          "label": "Turku VPK-talo and Aleksandra Hall",
+          "reason": "Signed lease and recurring posted Orthodox services start April 2027 and support a dated relocation entry nearer reopening of the schedule. No current replacement of the active Aleksandra church was inferred.",
+          "addresses": [
+            [
+              "Eskelinkatu 5",
+              "20110 Turku"
+            ],
+            [
+              "Yliopistonkatu 19 B 3",
+              "20100 Turku"
+            ]
+          ],
+          "sources": [
+            "https://ort.fi/turku/2026/09/01/vaistotilat-sinetoityivat-turun-ortodoksinen-seurakunta-ja-vpk-talo-allekirjoittivat-sopimuksen/",
+            "https://ort.fi/turku/jumalanpalvelukset/"
+          ]
+        },
+        {
+          "label": "Laitila St. Michael Church",
+          "id": "fi-laitila-orthodox-worship-site",
+          "reason": "Host venue page says major renovation started 1 September 2026 and the building is out of use at that time, but the same page advertises a host service on 13 December 2026. The current Orthodox iCal schedules none at this venue. Keep address verified and avoid declaring permanently closed or in current Orthodox use pending a dated Orthodox booking.",
+          "sources": [
+            "https://laitilanseurakunta.fi/tietoa-meista/kirkot-tilat-ja-hautausmaat/pyhan-mikaelin-kirkko/",
+            "https://ort.fi/turku/jumalanpalvelukset/"
+          ]
+        },
+        {
+          "label": "Laessaaren chapel",
+          "reason": "One exact Orthodox liturgy at Salontie 24, Laitila on 3 October 2026. Host uses the chapel; separate recurring public Orthodox services not established.",
+          "sources": [
+            "https://ort.fi/turku/jumalanpalvelukset/",
+            "https://ort.fi/turku/kalenteri/jumalanpalvelukset.ics"
+          ]
+        },
+        {
+          "label": "Salon kirkko, Kirkkokatu 6",
+          "reason": "One school liturgy at the exact site, no separately recurring public Orthodox use confirmed.",
+          "sources": [
+            "https://ort.fi/turku/jumalanpalvelukset/",
+            "https://ort.fi/turku/kalenteri/jumalanpalvelukset.ics"
+          ]
+        },
+        {
+          "label": "Meriristin camp center",
+          "reason": "Calendar liturgy is a confirmation camp service. The next camp is announced separately, but recurring public worship at the venue was not confirmed.",
+          "sources": [
+            "https://ort.fi/turku/jumalanpalvelukset/",
+            "https://ort.fi/turku/2026/11/11/ilmoittautuminen-kesan-2027-kristinoppileirille-on-alkanut/"
+          ]
+        },
+        {
+          "label": "Mannen vid ratten and Jomala church, Åland",
+          "reason": "Seafarers memorial and a vespers listing do not establish a continuing Orthodox worship site.",
+          "sources": [
+            "https://ort.fi/turku/jumalanpalvelukset/",
+            "https://ort.fi/turku/kalenteri/jumalanpalvelukset.ics"
+          ]
+        },
+        {
+          "label": "Mynämäki church",
+          "reason": "Parish venue page uses an image showing a historic liturgy, but the published current venue list and calendar did not establish continuing public Orthodox use.",
+          "sources": [
+            "https://ort.fi/turku/pyhakot/",
+            "https://ort.fi/turku/jumalanpalvelukset/"
+          ]
+        },
+        {
+          "label": "Lappeenranta cemetery memorial",
+          "reason": "A scheduled cemetery panihida documents a service but does not identify a chapel or recurring distinct worship facility.",
+          "sources": [
+            "https://kaakko.ort.fi/lappeenranta-imatra/jumalanpalvelukset/"
+          ]
+        }
+      ]
+    },
+    "fi-joensuu-ilomantsi": {
+      "area": "Joensuu Orthodox Parish and Ilomantsi chapel parish",
+      "checked": "2026-12-16",
+      "source_set": [
+        "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot",
+        "https://ort.fi/ilomantsi/pyhakot/",
+        "https://ortjoensuu.fi/kalenteri/joensuun-muut-alueet",
+        "https://ortjoensuu.fi/kalenteri/lieksa-ja-pielisen-karjala",
+        "https://ortjoensuu.fi/kalenteri/vaara-karjala",
+        "https://ort.fi/ilomantsi/"
+      ],
+      "known_venue_ids": [
+        "fi-joensuu-saint-nicholas",
+        "fi-joensuu-kuhasalo-icon-shelter",
+        "fi-joensuu-cemetery-holy-cross",
+        "fi-joensuu-seminary-saint-john-theologian",
+        "fi-kontiolahti-ascension",
+        "fi-eno-transfiguration",
+        "fi-heinavaara-not-made-by-hands",
+        "fi-sikrenvaara-enlighteners-karelia",
+        "fi-kitee-holy-trinity",
+        "fi-honkavaara-saint-john-baptist",
+        "fi-lieksa-prophet-elijah",
+        "fi-lieksa-kirkkopuisto-transfiguration",
+        "fi-vuonisjarvi-dormition-theotokos",
+        "fi-viekijarvi-saint-nicholas",
+        "fi-lontsinniemi-konevitsa-icon",
+        "fi-konttinen-archangel-gabriel",
+        "fi-sonkajanranta-saint-anna",
+        "fi-hoilola-saint-nicholas",
+        "fi-saarivaara-transfiguration",
+        "fi-tuupovaara-not-made-by-hands",
+        "fi-kovero-saint-herman-alaska",
+        "fi-valkeavaara-saint-george",
+        "fi-ilomantsi-prophet-elijah",
+        "fi-mutalahti-nativity-theotokos",
+        "fi-hattuvaara-saints-peter-paul",
+        "fi-sonkaja-holy-cross",
+        "fi-huhus-ascension",
+        "fi-parppeinvaara-all-saints"
+      ],
+      "published_venue_contact_evidence": {
+        "fi-joensuu-cemetery-holy-cross": [
+          "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+        ],
+        "fi-kontiolahti-ascension": [
+          "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+        ],
+        "fi-eno-transfiguration": [
+          "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+        ],
+        "fi-heinavaara-not-made-by-hands": [
+          "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+        ],
+        "fi-kitee-holy-trinity": [
+          "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+        ],
+        "fi-honkavaara-saint-john-baptist": [
+          "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+        ],
+        "fi-lieksa-prophet-elijah": [
+          "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+        ],
+        "fi-lieksa-kirkkopuisto-transfiguration": [
+          "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+        ],
+        "fi-viekijarvi-saint-nicholas": [
+          "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+        ],
+        "fi-hoilola-saint-nicholas": [
+          "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+        ],
+        "fi-saarivaara-transfiguration": [
+          "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+        ],
+        "fi-tuupovaara-not-made-by-hands": [
+          "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+        ],
+        "fi-kovero-saint-herman-alaska": [
+          "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+        ],
+        "fi-mutalahti-nativity-theotokos": [
+          "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+        ],
+        "fi-joensuu-seminary-saint-john-theologian": [
+          "https://ort.fi/seminaari/index.php/kirkko/"
+        ]
+      },
+      "published_address_corrections": {
+        "fi-joensuu-kuhasalo-icon-shelter": [
+          "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot",
+          "https://www.joensuu.fi/vapaa-aika/liikunta-ja-ulkoilupaikat/ulkoilu-ja-reitit/kuhasalo/"
+        ],
+        "fi-sikrenvaara-enlighteners-karelia": [
+          "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+        ],
+        "fi-lontsinniemi-konevitsa-icon": [
+          "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+        ]
+      },
+      "new_venues": {
+        "fi-lammassaari-valaam-icon": [
+          "https://ortjoensuu.fi/ajankohtaista/tsasounan-vihkiminen-lammassaaressa-782025",
+          "https://ortjoensuu.fi/ajankohtaista/praasniekkakesa-jatkuu",
+          "https://korpiselka.fi/?page_id=950"
+        ],
+        "fi-ilomantsi-potonkangas-orthodox-cemetery-chapel": [
+          "https://ort.fi/ilomantsi/pyhakot/",
+          "https://ortjoensuu.fi/ota-yhteytta/hautausmaista"
+        ]
+      },
+      "access_notes": {
+        "fi-lammassaari-valaam-icon": "The chapel stands on an island owned by the lake association. The parish announced both the 2025 consecration and the 2026 liturgy, and the chapel appears on the parish's current regional calendar. Older mainland boat departure addresses do not identify the chapel's location.",
+        "fi-ilomantsi-potonkangas-orthodox-cemetery-chapel": "The chapel parish's current page explicitly places recurring memorial services in this chapel at Enontie 8. The Lutheran chapel at Enontie 2 is a separate building.",
+        "fi-joensuu-kuhasalo-icon-shelter": "The parish lists Luostarintie without a street number. The city provides the public trailhead at Kukkosensaari 5 and the trail to Kalmoniemi. The row labels the trailhead separately from the icon shelter."
+      },
+      "held_or_merged": [
+        {
+          "item": "Sonkaja Holy Cross chapel street number",
+          "status": "preserve",
+          "evidence": [
+            "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot",
+            "https://ort.fi/ilomantsi/pyhakot/",
+            "https://www.ortodoksinenkulttuurikeskus.fi/fi/tulevat-tapahtumat",
+            "https://ort.fi/ilomantsi/"
+          ],
+          "note": "Both directory pages and the September 2026 cultural calendar give Issakantie 115. One event notice uses 113b. Preserve the street number corroborated by the institutional listings."
+        },
+        {
+          "item": "Kitee parish hall",
+          "status": "same venue address",
+          "evidence": [
+            "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+          ],
+          "note": "The hall is part of the current Holy Trinity church listing at Valamontie 4."
+        },
+        {
+          "item": "Joensuu and Lieksa parish halls and Ilomantsi Elia parish centre",
+          "status": "no separate regular worship venue verified",
+          "evidence": [
+            "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+          ],
+          "note": "Current venue pages describe community, office, or rental use. The Elia parish centre address is already listed under the Ilomantsi chapel parish."
+        },
+        {
+          "item": "Möhkö moonlight service",
+          "status": "hold",
+          "evidence": [
+            "https://ort.fi/ilomantsi/"
+          ],
+          "note": "Recurring ecumenical event changes location with weather between the arboretum and a community room. No permanent Orthodox worship venue is established."
+        },
+        {
+          "item": "Petravaara Chapel of Saint Andrew the Apostle",
+          "status": "exclude: former chapel",
+          "evidence": [
+            "https://ort.fi/wp-content/uploads/2024/01/Poytakirja-KH-10.6.2022-1.pdf#page=18",
+            "https://aluejaymparisto.journal.fi/article/download/143879/version/104408/98204/368784#page=14"
+          ],
+          "note": "The national church administration confirmed the sale decision in 2022. The chapel's bells, icons and altar furniture were excluded from the sale. Current scholarship documents that chapel worship declined and the bell structure was removed. The cemetery is separate."
+        },
+        {
+          "item": "Kemie Orthodox chapel in Tohmajärvi",
+          "status": "hold",
+          "evidence": [
+            "https://yle.fi/a/3-5488678",
+            "https://aluejaymparisto.journal.fi/article/download/143879/version/104408/98204/368784#page=14",
+            "https://ortjoensuu.fi/kalenteri/keski-karjala"
+          ],
+          "note": "The 2010 rented chapel is mentioned in historical and academic sources. The current church calendar has no venue or recurring service in Kemie."
+        }
+      ]
+    },
+    "fi-karelia-followup": {
+      "area": "Ilomantsi and Taipale Orthodox Parish worship sites",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://ort.fi/taipale/wp-content/uploads/2026/11/Taipale-tavoite-ja-toimintasuunnitelma-2027.pdf#page=2",
+        "https://ort.fi/taipale/jumalanpalvelukset/",
+        "https://ortjoensuu.fi/ota-yhteytta/hautausmaista"
+      ],
+      "new_venues": {
+        "fi-ilomantsi-kokonniemi-orthodox-worship-site": [
+          "https://ort.fi/news/sonkajanrannalla-vietetaan-12-13-7-pyhan-johannes-sonkajanrantalaisen-kanonisointipaivan-juhlaa/",
+          "https://ortodoksinenkulttuurikeskus.fi/fi/tulevat-tapahtumat/menneet-tapahtumat",
+          "https://visitilomantsi.fi/p/48/pyhan-elian-kirkko"
+        ],
+        "fi-jyri-kirkkoniemi-orthodox-worship-site": [
+          "https://ort.fi/taipale/wp-content/uploads/2026/11/Taipale-tavoite-ja-toimintasuunnitelma-2027.pdf#page=2",
+          "https://ortodoksinenkulttuurikeskus.fi/fi/tulevat-tapahtumat/menneet-tapahtumat",
+          "https://kotiseutu-uutiset.com/wp-content/uploads/2025/07/Kotiseutu-uutiset-23.7.2025.pdf#page=4"
+        ],
+        "fi-saynelampi-saint-john-russian-chapel": [
+          "https://ort.fi/taipale/leirikeskus/",
+          "https://ort.fi/news/tavataan-praasniekoilla-katso-tasta-luettelo-9-5-1-10-toimitettavista-praasniekkapalveluksista/",
+          "https://ort.fi/taipale/2026/08/13/nuortenleiri-saynelammella-4-6-9-2026/"
+        ],
+        "fi-ylamylly-orthodox-worship-site": [
+          "https://ort.fi/taipale/jumalanpalvelukset/",
+          "https://ort.fi/taipale/wp-content/uploads/2026/11/Taipale-tavoite-ja-toimintasuunnitelma-2027.pdf#page=2",
+          "https://ortodoksinenkulttuurikeskus.fi/fi/tulevat-tapahtumat/menneet-tapahtumat"
+        ]
+      },
+      "current_access": {
+        "fi-ilomantsi-kokonniemi-orthodox-worship-site": "Public annual liturgy at Saint John's grave documented by the national church and by the July 2026 event calendar. Local tourism site identifies the confirmed short path from the church parking area. The row names the cemetery instead of giving the nearby church's street number.",
+        "fi-jyri-kirkkoniemi-orthodox-worship-site": "Outdoor ecumenical location. 2025 and 2026 calendars show multiple Orthodox services, and the parish's 2027 plan confirms summer recurrence.",
+        "fi-saynelampi-saint-john-russian-chapel": "The camp's parish page identifies the chapel in its main building. The public national feast calendar confirms services, and the parish's 2026 announcement gives the exact postal locality.",
+        "fi-ylamylly-orthodox-worship-site": "Shared Lutheran parish hall. The Orthodox service calendar names the venue, and the 2027 parish plan confirms liturgies several times a year.",
+        "fi-juuka-prophet-elijah": "The published church row at Laurilantie 7 is closed. The original church's separate memorial location stays visible with a clear closure notice and directions to the already-listed temporary worship hall at Laurilantie 9."
+      }
+    },
+    "finland-helsinki-venues": {
+      "checked": "2026-12-16",
+      "coverage": "All 31 HOS sacred-place directory entries matched existing rows. Individual HOS venue pages were checked for usable public phone and email contacts. Under a church's contact section, well-defined venue and published duty-role contacts were kept. General office and regional emergency contacts were left at their proper level.",
+      "updates": {
+        "fi-helsinki-home-church": {
+          "sources": [
+            "https://hos.fi/kirkot/helsinki-kotikirkko/"
+          ],
+          "basis": "Caretaker contact published on the individual worship venue's own HOS page. Address now preserves the parish's own floor notation."
+        },
+        "fi-helsinki-prophet-elijah-cemetery": {
+          "sources": [
+            "https://hos.fi/kirkot/profeetta-elian-kirkko/"
+          ],
+          "basis": "Caretaker contact published on the individual worship venue's own HOS page."
+        },
+        "fi-espoo-tapiola-saint-herman-alaska": {
+          "sources": [
+            "https://hos.fi/kirkot/tapiola-pyhan-herman-alaskalaisen-kirkko/"
+          ],
+          "basis": "Caretaker contact published on the individual worship venue's own HOS page."
+        },
+        "fi-helsinki-myllypuro-saint-alexander-svir": {
+          "sources": [
+            "https://hos.fi/kirkot/helsinki-myllypuro-pyhittaja-aleksanteri-syvarilaisen-kappeli/"
+          ],
+          "basis": "Caretaker contact published on the individual worship venue's own HOS page."
+        },
+        "fi-vantaa-tikkurila-ascension": {
+          "sources": [
+            "https://hos.fi/kirkot/tikkurilan-kirkko/"
+          ],
+          "basis": "Caretaker contact published on the individual worship venue's own HOS page."
+        },
+        "fi-helsinki-holy-trinity": {
+          "sources": [
+            "https://hos.fi/kirkot/pyhan-kolminaisuuden-kirkko/"
+          ],
+          "basis": "Caretaker contact published on the individual worship venue's own HOS page."
+        },
+        "fi-hanko-saints-vladimir-mary-magdalene": {
+          "sources": [
+            "https://hos.fi/kirkot/hangon-ortodoksinen-kirkko/"
+          ],
+          "basis": "Serving priest listed in the individual church's contact section."
+        },
+        "fi-loppi-kaunisniemi-saints-james-anna": {
+          "sources": [
+            "https://hos.fi/kirkot/kaunisniemen-kirkko/"
+          ],
+          "basis": "Caretaker contact published on the individual worship venue's own HOS page."
+        },
+        "fi-heinola-ascension": {
+          "sources": [
+            "https://hos.fi/kirkot/heinolan-kirkko/"
+          ],
+          "basis": "Serving priest listed in the individual church's contact section."
+        },
+        "fi-hyvinkaa-enlighteners-karelia": {
+          "sources": [
+            "https://hos.fi/kirkot/hyvinkaan-kirkko/"
+          ],
+          "basis": "Serving priest listed in the individual church's contact section."
+        },
+        "fi-jarvenpaa-kazan-icon": {
+          "sources": [
+            "https://hos.fi/kirkot/jarvenpaa-jumalansynnyttajan-kazanilaisen-ikonin-kirkko/"
+          ],
+          "basis": "Caretaker contact published on the individual worship venue's own HOS page."
+        },
+        "fi-iitti-kausala-nativity-theotokos": {
+          "sources": [
+            "https://hos.fi/kirkot/kausalan-tsasouna/"
+          ],
+          "basis": "Designated cantor contact published on the individual chapel or prayer room's HOS page."
+        },
+        "fi-lahti-holy-trinity": {
+          "sources": [
+            "https://hos.fi/kirkot/lahden-kirkko/"
+          ],
+          "basis": "Caretaker contact published on the individual worship venue's own HOS page."
+        },
+        "fi-lohja-enlighteners-karelia": {
+          "sources": [
+            "https://hos.fi/kirkot/lohja-karjalan-valistajien-kirkko/"
+          ],
+          "basis": "Caretaker contact published on the individual worship venue's own HOS page."
+        },
+        "fi-lohja-metsola-all-saints": {
+          "sources": [
+            "https://hos.fi/kirkot/lohjan-metsolan-tsasouna/"
+          ],
+          "basis": "Caretaker contact published on the individual worship venue's own HOS page."
+        },
+        "fi-orimattila-saints-peter-paul": {
+          "sources": [
+            "https://hos.fi/kirkot/orimattilan-tsasouna/"
+          ],
+          "basis": "Designated cantor contact published on the individual chapel or prayer room's HOS page."
+        },
+        "fi-porvoo-transfiguration": {
+          "sources": [
+            "https://hos.fi/kirkot/porvoo-kristuksen-kirkastumisen-kirkko/"
+          ],
+          "basis": "Caretaker contact published on the individual worship venue's own HOS page."
+        },
+        "fi-riihimaki-minea": {
+          "sources": [
+            "https://hos.fi/kirkot/riihimaen-toimitila-minea/"
+          ],
+          "basis": "Designated cantor contact published on the individual chapel or prayer room's HOS page."
+        },
+        "fi-helsinki-uspenski-cathedral": {
+          "sources": [
+            "https://hos.fi/kirkot/uspenskin-katedraali/"
+          ],
+          "basis": "Cathedral's public desk and institutional email are listed under Yhteystiedot."
+        },
+        "fi-hameenlinna-ahvenisto-saint-john": {
+          "sources": [
+            "https://hos.fi/kirkot/ahveniston-kirkko/"
+          ],
+          "basis": "Visitor phone of the church's local warden is published under Yhteystiedot."
+        },
+        "fi-klaukkala-saint-nektarios": {
+          "sources": [
+            "https://hos.fi/kirkot/klaukkala-pyhan-nektarios-eginalaisen-kirkko/"
+          ],
+          "basis": "Local warden's phone and designated cantor's published email are shown in the church's own contact block."
+        },
+        "fi-forssa-saint-seraphim": {
+          "sources": [
+            "https://hos.fi/kirkot/forssan-rukoushuone/"
+          ],
+          "basis": "Church warden's phone is listed in the prayer room's public contact block."
+        },
+        "fi-helsinki-mikonkatu-nativity-theotokos": {
+          "sources": [
+            "https://hos.fi/kirkot/mikonkadun-kappeli/"
+          ],
+          "basis": "The chapel's official listing gives its own phone and email under Yhteystiedot."
+        },
+        "fi-nummela-nativity-theotokos": {
+          "sources": [
+            "https://hos.fi/kirkot/nummelan-rukoushuone/"
+          ],
+          "basis": "Prayer room contact and call hours are published in its direct contact block."
+        },
+        "fi-helsinki-sofia-holy-wisdom": {
+          "sources": [
+            "https://hos.fi/kirkot/sofian-kappeli/"
+          ],
+          "basis": "HOS publishes the Sofia reception number and email in the chapel's own contact block."
+        },
+        "fi-helsinki-sofia-saint-maria-paris": {
+          "sources": [
+            "https://hos.fi/kirkot/sofian-tsasouna/"
+          ],
+          "basis": "HOS publishes the Sofia reception number and email in the separate Saint Maria chapel's own contact block."
+        },
+        "fi-janakkala-lintuvuori-all-athonite-saints": {
+          "sources": [
+            "https://hos.fi/kirkot/lintuvuoren-tsasouna/"
+          ],
+          "basis": "Association email is explicitly printed under the chapel's own parish contact block. The standalone site timed out and is held."
+        },
+        "fi-hameenlinna-tikhvin-icon": {
+          "sources": [
+            "https://hos.fi/kirkot/hameenlinnan-kirkko/"
+          ],
+          "basis": "The church's own contact block lists its warden and caretaker lines, with the latter's email published below."
+        },
+        "fi-kirkkonummi-pokrova": {
+          "sources": [
+            "https://hos.fi/kirkot/pokrovan-kirkko/",
+            "https://pokrova.fi/"
+          ],
+          "basis": "The HOS Pokrova page links to the brotherhood's own site. Its current public worship, address and contact block give the site details. The developer's direct GET reached the named page with HTTP 200."
+        }
+      },
+      "new_venues": {
+        "fi-lammi-stone-church-orthodox-worship-site": {
+          "sources": [
+            "https://hos.fi/jumalanpalvelukset/?area=all&church=&month=11",
+            "https://hos.fi/jumalanpalvelukset/?area=all&church=all&month=12",
+            "https://lamminseurakunta.fi/tietoa-meista/kirkot-tilat-ja-hautausmaat/lammin-kirkko/"
+          ],
+          "support": "Current HOS calendars identify Orthodox liturgies at the Lammi Lutheran stone church on 28 November and 19 December 2026. The Lutheran host verifies the exact address. The separately located Panagia centre is outside this row, as HOS states that it ceased providing services there on 23 March 2026.",
+          "separate_hold": "https://hos.fi/seurakunta-katkaisee-yhteyden-lammin-panagia-toimintakeskuksen-kanssa/"
+        },
+        "fi-helsinki-uspenski-saint-alexander-hotovitzky-crypt": {
+          "sources": [
+            "https://hos.fi/kirkot/uspenskin-katedraali/",
+            "https://hos.fi/seurakuntamme-kirkkoherranakin-toiminut-pyha-pappismarttyyri-aleksander-on-meille-hengellisena-majakkana-uspenskin-katedraalin-kryptassa-vietettiin-temppelijuhlaa-19-8/",
+            "https://hos.fi/praasniekat/"
+          ],
+          "support": "HOS identifies a distinct dedicated chapel in the cathedral's lower level. The 2026 church report records the public feast service and the standing feast roster marks the practice annual."
+        }
+      },
+      "holds": {
+        "Hanko's association site": "HOS identifies it as the Friends of Hanko Orthodox Church support association, separate from the church. It was left as a source lead instead of an own website.",
+        "Sofia venue website": "Both chapel contact blocks identify cultural centre reception, which was kept as published. The combined chapel and meeting venue page is evidence, rather than a separate body website for either row.",
+        "Stefanoskoti residence contacts": "The property numbers and emails are published exclusively for enquiries about housing. The chapel is separately open at service times.",
+        "Helena residence contacts": "The HOS venue record links the residential home. Its general resident or administrative contact does not establish a chapel inquiry contact.",
+        "Lintuvuori own website": "The venue page lists www.lintuvuori.fi, which did not answer a direct request in the time allowed. The official listed email remains eligible.",
+        "Kotikirkko and crypt": "The Kotikirkko is at Liisankatu 29 A. The dedicated cathedral crypt chapel is separate, at Pormestarinrinne 1."
+      }
+    },
+    "finland-helsinki-suvela": {
+      "checked": "2026-12-16",
+      "new_venues": {
+        "fi-espoo-suvela-holy-myrrhbearers": {
+          "sources": [
+            "https://hos.fi/mirhantuojien-sunnuntaina-muistamme-kristuksen-ylosnousemuksen-ensimmaisia-todistajia/",
+            "https://hos.fi/en/sermon-heikki-huttunen-myrrhbearers/",
+            "https://www.espoonseurakunnat.fi/fi/kirkot-ja-tilat/kappelit/suvelan-kappeli",
+            "https://hos.fi/jumalanpalvelukset/?area=all&church=all&month=12"
+          ],
+          "support": "HOS explicitly confirms that the Holy Myrrhbearers community celebrates the Divine Liturgy once a month at the Lutheran Suvela Chapel. The Finnish HOS feast notice and the Lutheran owner agree on the street. The current HOS calendar shows another liturgy at Suvela on 19 December 2026. The earlier Trapesa premise is closed, and the host's Lutheran personnel contacts are not Orthodox community contacts."
+        }
+      },
+      "holds": {
+        "Karjaa and other Raasepori former venues": "Historical HOS issues document Karjaa, Pohja, and Tammisaari worship. The later 2026 Karjaa listing is a parish election, which does not establish that public worship continues there."
+      }
+    },
+    "helsinki-independent-chapel-sites": {
+      "checked": "2026-12-16",
+      "verified": {
+        "fi-helsinki-mikonkatu-nativity-theotokos": "https://theotokos.fi/",
+        "fi-janakkala-lintuvuori-all-athonite-saints": "https://lintuvuori.fi/"
+      },
+      "notes": [
+        "Both canonical venue URLs answered and correspond to existing rows."
+      ]
+    }
+  },
+  "retired_venues": {
+    "fi-myllykoski-theotokos": {
+      "retired": "2026-01-01",
+      "checked": "2026-12-16",
+      "reason": "The Church Board confirmed the Southeast Finland parish decision to close the chapel. Moving the building to Juuka remains a proposal.",
+      "sources": [
+        "https://ort.fi/wp-content/uploads/2026/02/KH_26.1.2026_poytakirja_lopullinen.pdf#page=15",
+        "https://ort.fi/news/taipaleen-seurakunta-luopumassa-juuan-tsasounasta/"
+      ],
+      "last_published_row": {
+        "id": "fi-myllykoski-theotokos",
+        "parent": "fi-southeast-parish",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Chapel of the Mother of God in Myllykoski",
+        "local": "Myllykosken Jumalansynnyttäjän muistolle pyhitetty tsasouna",
+        "country": "FI",
+        "dedication": "The Mother of God",
+        "address": [
+          "Koulutie 4",
+          "Kouvola"
+        ],
+        "sources": [
+          "https://kaakko.ort.fi/yhteystiedot-2/"
+        ],
+        "checked": "2026-11-14",
+        "cite": [
+          "https://kaakko.ort.fi/yhteystiedot-2/"
+        ]
+      }
     }
   }
 }

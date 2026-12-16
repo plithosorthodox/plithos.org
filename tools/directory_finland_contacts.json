@@ -1,4 +1,219 @@
 {
+  "fi-aanekoski-dormition-theotokos": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://jklort.fi/tietoja/pyhakot/"
+    ],
+    "phones": [
+      "040 762 3399"
+    ]
+  },
+  "fi-eno-transfiguration": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+    ],
+    "phones": [
+      "040 321 8180"
+    ]
+  },
+  "fi-espoo-tapiola-saint-herman-alaska": {
+    "emails": [
+      "nadja.lampinen@ort.fi"
+    ],
+    "phones": [
+      "+358403537419"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/tapiola-pyhan-herman-alaskalaisen-kirkko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "fi-eura-orthodox-worship-site": {
+    "address": [
+      "Sorkkistentie 3",
+      "27510 Eura"
+    ],
+    "address_source": "https://www.euranseurakunta.fi/info-ja-asiointi",
+    "sources": [
+      "https://ort.fi/turku/pyhakot/",
+      "https://www.euranseurakunta.fi/info-ja-asiointi"
+    ],
+    "checked": "2026-12-16"
+  },
+  "fi-forssa-saint-seraphim": {
+    "phones": [
+      "040 558 0465"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/forssan-rukoushuone/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "fi-hameenlinna-ahvenisto-saint-john": {
+    "phones": [
+      "050 3495985"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/ahveniston-kirkko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "fi-hameenlinna-tikhvin-icon": {
+    "phones": [
+      "050 3495985",
+      "050 5713713"
+    ],
+    "emails": [
+      "ari.minkkinen@ort.fi"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/hameenlinnan-kirkko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "fi-hamina-cemetery-joy-all-sorrow": {
+    "phones": [
+      "+358 40 584 0282"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://kaakko.ort.fi/yhteystiedot-2/"
+    ],
+    "address": [
+      "Hirveläntie 22",
+      "49400 Hamina"
+    ],
+    "address_source": "https://www.kyppi.fi/palveluikkuna/rapea/read/asp/r_kohde_det.aspx?KOHDE_ID=203328",
+    "sources": [
+      "https://kaakko.ort.fi/yhteystiedot-2/",
+      "https://www.kyppi.fi/palveluikkuna/rapea/read/asp/r_kohde_det.aspx?KOHDE_ID=203328"
+    ],
+    "checked": "2026-12-16"
+  },
+  "fi-hamina-saints-peter-paul": {
+    "phones": [
+      "+358 40 554 8994"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://kaakko.ort.fi/yhteystiedot-2/"
+    ],
+    "address": [
+      "Raatihuoneentori 2",
+      "49400 Hamina"
+    ],
+    "address_source": "https://www.kyppi.fi/palveluikkuna/rapea/read/asp/r_kohde_det.aspx?KOHDE_ID=200961",
+    "sources": [
+      "https://kaakko.ort.fi/yhteystiedot-2/",
+      "https://www.kyppi.fi/palveluikkuna/rapea/read/asp/r_kohde_det.aspx?KOHDE_ID=200961"
+    ],
+    "checked": "2026-12-16"
+  },
+  "fi-hanko-saints-vladimir-mary-magdalene": {
+    "emails": [
+      "antti.partiainen@ort.fi"
+    ],
+    "phones": [
+      "+358505954327"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/hangon-ortodoksinen-kirkko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "fi-haukiniemi-saint-seraphim": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ortsaimaa.net/10"
+    ],
+    "phones": [
+      "0500 174 200"
+    ],
+    "emails": [
+      "norppa.taskinen@spynet.fi"
+    ]
+  },
+  "fi-heinavaara-not-made-by-hands": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+    ],
+    "phones": [
+      "0400 835 758"
+    ]
+  },
+  "fi-heinola-ascension": {
+    "emails": [
+      "jonas.bergenstad@ort.fi"
+    ],
+    "phones": [
+      "+358400330484"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/heinolan-kirkko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "fi-helsinki-holy-trinity": {
+    "emails": [
+      "andrei.pylsy@ort.fi"
+    ],
+    "phones": [
+      "+358403537415"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/pyhan-kolminaisuuden-kirkko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "fi-helsinki-home-church": {
+    "emails": [
+      "britta.hellenurm@ort.fi"
+    ],
+    "phones": [
+      "+358404842426"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/helsinki-kotikirkko/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Liisankatu 29 A (4.krs)",
+      "00170 Helsinki"
+    ],
+    "address_source": "https://hos.fi/kirkot/helsinki-kotikirkko/",
+    "sources": [
+      "https://hos.fi/kirkot/helsinki-kotikirkko/",
+      "https://hos.fi/kirkot-ja-pyhakot/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "fi-helsinki-mikonkatu-nativity-theotokos": {
+    "phones": [
+      "045 165 30 65"
+    ],
+    "emails": [
+      "nunna.elisabet@ort.fi"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/mikonkadun-kappeli/"
+    ],
+    "contact_checked": "2026-12-16",
+    "site": "https://theotokos.fi/"
+  },
+  "fi-helsinki-myllypuro-saint-alexander-svir": {
+    "emails": [
+      "rebecca.carp@ort.fi"
+    ],
+    "phones": [
+      "+358406288068"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/helsinki-myllypuro-pyhittaja-aleksanteri-syvarilaisen-kappeli/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "fi-helsinki-parish": {
     "phones": [
       "+358 9 8564 6100"
@@ -12,6 +227,108 @@
       "https://ort.fi/ota-yhteytta/"
     ]
   },
+  "fi-helsinki-prophet-elijah-cemetery": {
+    "emails": [
+      "aki.arola@ort.fi"
+    ],
+    "phones": [
+      "+358409232268"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/profeetta-elian-kirkko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "fi-helsinki-sofia-holy-wisdom": {
+    "phones": [
+      "010 277 900"
+    ],
+    "emails": [
+      "reception@sofia.fi"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/sofian-kappeli/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "fi-helsinki-sofia-saint-maria-paris": {
+    "phones": [
+      "010 277 900"
+    ],
+    "emails": [
+      "reception@sofia.fi"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/sofian-tsasouna/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "fi-helsinki-uspenski-cathedral": {
+    "phones": [
+      "09 634 267"
+    ],
+    "emails": [
+      "uspenski@ort.fi"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/uspenskin-katedraali/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "fi-hoilola-saint-nicholas": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+    ],
+    "phones": [
+      "050 566 1431"
+    ]
+  },
+  "fi-honkavaara-saint-john-baptist": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+    ],
+    "phones": [
+      "040 557 9580"
+    ]
+  },
+  "fi-huittinen-orthodox-worship-site": {
+    "address": [
+      "Papintie 1",
+      "32700 Huittinen"
+    ],
+    "address_source": "https://www.huittistenseurakunta.fi/documents/d/www.huittistenseurakunta.fi/ikkuna_04_2024_271124-pdf#page=1",
+    "sources": [
+      "https://ort.fi/turku/pyhakot/",
+      "https://www.huittistenseurakunta.fi/documents/d/www.huittistenseurakunta.fi/ikkuna_04_2024_271124-pdf#page=1"
+    ],
+    "checked": "2026-12-16"
+  },
+  "fi-hyvinkaa-enlighteners-karelia": {
+    "emails": [
+      "andrei.verikov@ort.fi"
+    ],
+    "phones": [
+      "+358409231215"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/hyvinkaan-kirkko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "fi-iitti-kausala-nativity-theotokos": {
+    "emails": [
+      "petri.huttu@ort.fi"
+    ],
+    "phones": [
+      "+358440251062"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/kausalan-tsasouna/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "fi-ilomantsi-chapel-parish": {
     "phones": [
       "+358 50 470 6383"
@@ -22,6 +339,15 @@
     "contact_checked": "2026-12-16",
     "contact_sources": [
       "https://ort.fi/ilomantsi/yhteystiedot/"
+    ]
+  },
+  "fi-imatra-saint-nicholas": {
+    "phones": [
+      "+358 44 331 1843"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://kaakko.ort.fi/yhteystiedot/"
     ]
   },
   "fi-ivalo-saint-nicholas": {
@@ -36,6 +362,48 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "fi-janakkala-lintuvuori-all-athonite-saints": {
+    "emails": [
+      "lintuvuori.ry@gmail.com"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/lintuvuoren-tsasouna/"
+    ],
+    "contact_checked": "2026-12-16",
+    "site": "https://lintuvuori.fi/"
+  },
+  "fi-jarvenpaa-kazan-icon": {
+    "emails": [
+      "mikko.blom@ort.fi"
+    ],
+    "phones": [
+      "+358401262209"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/jarvenpaa-jumalansynnyttajan-kazanilaisen-ikonin-kirkko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "fi-joensuu-cemetery-holy-cross": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+    ],
+    "phones": [
+      "045 111 53 71"
+    ]
+  },
+  "fi-joensuu-kuhasalo-icon-shelter": {
+    "address": [
+      "Kalmoniemi, Kuhasalo",
+      "Kukkosensaari 5 (Kuhasalon lähtöpaikka), Joensuu"
+    ],
+    "sources": [
+      "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot",
+      "https://www.joensuu.fi/vapaa-aika/liikunta-ja-ulkoilupaikat/ulkoilu-ja-reitit/kuhasalo/"
+    ],
+    "checked": "2026-12-16"
+  },
   "fi-joensuu-parish": {
     "phones": [
       "+358 400 397 900"
@@ -46,6 +414,41 @@
     "contact_checked": "2026-12-16",
     "contact_sources": [
       "https://ortjoensuu.fi/"
+    ]
+  },
+  "fi-joensuu-seminary-saint-john-theologian": {
+    "emails": [
+      "ort.seminaari@ort.fi"
+    ],
+    "site": "https://ort.fi/seminaari/index.php/kirkko/",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ort.fi/seminaari/index.php/kirkko/"
+    ],
+    "sources": [
+      "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot",
+      "https://ort.fi/seminaari/index.php/kirkko/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "fi-joroinen-saint-george": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ortsaimaa.net/10"
+    ],
+    "emails": [
+      "info@stgeorge.fi"
+    ]
+  },
+  "fi-juuka-prophet-elijah": {
+    "services": [
+      "Tsasouna on suljettu. Juuan jumalanpalvelukset toimitetaan ortodoksisessa seurakuntasalissa, Laurilantie 9."
+    ],
+    "checked": "2026-12-16",
+    "sources": [
+      "https://ort.fi/taipale/2025/11/17/juuan-ortodoksisen-tsasounan-kayttokielto/",
+      "https://ort.fi/news/taipaleen-seurakunta-luopumassa-juuan-tsasounasta/",
+      "https://ort.fi/taipale/wp-content/uploads/2026/11/Taipale-tavoite-ja-toimintasuunnitelma-2027.pdf#page=2"
     ]
   },
   "fi-jyvaskyla-parish": {
@@ -95,6 +498,15 @@
       "+358 44 2621022"
     ]
   },
+  "fi-karstula-nativity-theotokos": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://jklort.fi/tietoja/pyhakot/"
+    ],
+    "phones": [
+      "040 058 9357"
+    ]
+  },
   "fi-kemi-nativity-saint-john": {
     "address": [
       "Lehtokatu 31",
@@ -113,6 +525,59 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "fi-kirkkonummi-pokrova": {
+    "site": "https://pokrova.fi/",
+    "phones": [
+      "09-2211400"
+    ],
+    "emails": [
+      "pokrova@pokrova.fi"
+    ],
+    "address": [
+      "Elfvinginkuja 11",
+      "02420 Jorvas"
+    ],
+    "address_source": "https://pokrova.fi/",
+    "sources": [
+      "https://hos.fi/kirkot/pokrovan-kirkko/",
+      "https://pokrova.fi/"
+    ],
+    "checked": "2026-12-16",
+    "contact_sources": [
+      "https://pokrova.fi/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "fi-kitee-holy-trinity": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+    ],
+    "phones": [
+      "044 591 3563"
+    ]
+  },
+  "fi-klaukkala-saint-nektarios": {
+    "phones": [
+      "045 889 9494"
+    ],
+    "emails": [
+      "maria.verikov@ort.fi"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/klaukkala-pyhan-nektarios-eginalaisen-kirkko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "fi-koitsanlahti-saints-peter-paul": {
+    "phones": [
+      "+358 40 584 3581"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://kaakko.ort.fi/yhteystiedot/"
+    ]
+  },
   "fi-kokkola-saints-simeon-anna": {
     "phones": [
       "+358 400 423 853"
@@ -125,6 +590,52 @@
       "https://www.vaasaort.com/gudstjaumlnster-i-foumlrsamlingen.html"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "fi-kontiolahti-ascension": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+    ],
+    "phones": [
+      "050 375 6971"
+    ]
+  },
+  "fi-kotka-saint-nicholas": {
+    "phones": [
+      "+358 40 722 7279"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://kaakko.ort.fi/kotka-loviisa/yhteystiedot/"
+    ]
+  },
+  "fi-kouvola-exaltation-cross": {
+    "phones": [
+      "+358 40 731 8689"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://kaakko.ort.fi/yhteystiedot-2/"
+    ],
+    "address": [
+      "Kirkonmäenkatu 2",
+      "45100 Kouvola"
+    ],
+    "address_source": "https://www.visitkouvola.fi/kohde/pyhan-ristin-kirkko/",
+    "sources": [
+      "https://kaakko.ort.fi/yhteystiedot-2/",
+      "https://www.visitkouvola.fi/kohde/pyhan-ristin-kirkko/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "fi-kovero-saint-herman-alaska": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+    ],
+    "phones": [
+      "050 555 2660"
+    ]
   },
   "fi-kuopio-parish": {
     "phones": [
@@ -149,6 +660,30 @@
     ],
     "checked": "2026-12-16"
   },
+  "fi-lahti-holy-trinity": {
+    "emails": [
+      "kimmo.maenrinne@ort.fi"
+    ],
+    "phones": [
+      "+358405041176"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/lahden-kirkko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "fi-laitila-orthodox-worship-site": {
+    "address": [
+      "Keskuskatu 7",
+      "23800 Laitila"
+    ],
+    "address_source": "https://laitilanseurakunta.fi/tietoa-meista/kirkot-tilat-ja-hautausmaat/pyhan-mikaelin-kirkko/",
+    "sources": [
+      "https://ort.fi/turku/pyhakot/",
+      "https://laitilanseurakunta.fi/tietoa-meista/kirkot-tilat-ja-hautausmaat/pyhan-mikaelin-kirkko/"
+    ],
+    "checked": "2026-12-16"
+  },
   "fi-lapland-chapel-parish": {
     "phones": [
       "+358 400 178 744"
@@ -160,6 +695,15 @@
     "contact_sources": [
       "https://www.ortlappi.fi/ota-yhteys/",
       "https://ort.fi/ota-yhteytta/"
+    ]
+  },
+  "fi-lappeenranta-protection-theotokos": {
+    "phones": [
+      "+358 400 350 673"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://kaakko.ort.fi/yhteystiedot/"
     ]
   },
   "fi-lapua-saint-seraphim": {
@@ -174,6 +718,41 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "fi-lieksa-kirkkopuisto-transfiguration": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+    ],
+    "phones": [
+      "0400 271 122"
+    ]
+  },
+  "fi-lieksa-prophet-elijah": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+    ],
+    "phones": [
+      "040 745 8535"
+    ]
+  },
+  "fi-lievestuore-saint-nicholas": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://jklort.fi/tietoja/pyhakot/"
+    ],
+    "phones": [
+      "044 975 9405"
+    ],
+    "services": [
+      "Jumalanpalvelus kesäkaudella kerran kuukaudessa."
+    ],
+    "checked": "2026-12-16",
+    "sources": [
+      "https://jklort.fi/tietoja/pyhakot/",
+      "https://jklort.fi/jumalanpalvelukset/"
+    ]
+  },
   "fi-lintula-monastery": {
     "phones": [
       "+358 40 485 7603"
@@ -184,6 +763,94 @@
     "contact_checked": "2026-12-16",
     "contact_sources": [
       "https://www.lintulanluostari.fi/matkailupalvelut/"
+    ]
+  },
+  "fi-lohja-enlighteners-karelia": {
+    "emails": [
+      "markus.raikas@ort.fi"
+    ],
+    "phones": [
+      "+358409232645"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/lohja-karjalan-valistajien-kirkko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "fi-lohja-metsola-all-saints": {
+    "emails": [
+      "riitta.pesonen@dnainternet.net"
+    ],
+    "phones": [
+      "+358408327011"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/lohjan-metsolan-tsasouna/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "fi-loimaa-orthodox-worship-site": {
+    "address": [
+      "Turuntie 32",
+      "32200 Loimaa"
+    ],
+    "address_source": "https://www.loimaanseurakunta.fi/kirkot-ja-tilat/kirkot/kaupunginkirkko",
+    "sources": [
+      "https://ort.fi/turku/pyhakot/",
+      "https://www.loimaanseurakunta.fi/kirkot-ja-tilat/kirkot/kaupunginkirkko"
+    ],
+    "checked": "2026-12-16"
+  },
+  "fi-lontsinniemi-konevitsa-icon": {
+    "address": [
+      "Lontsinniemi, Viensuuntie",
+      "81820 Kylänlahti"
+    ],
+    "sources": [
+      "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+    ],
+    "checked": "2026-12-16"
+  },
+  "fi-loppi-kaunisniemi-saints-james-anna": {
+    "emails": [
+      "petri.jeskanen@ort.fi"
+    ],
+    "phones": [
+      "+358405757974"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/kaunisniemen-kirkko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "fi-loviisa-kazan-icon": {
+    "phones": [
+      "+358 44 307 3083"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://kaakko.ort.fi/kotka-loviisa/yhteystiedot/"
+    ]
+  },
+  "fi-maarianhamina-orthodox-worship-site": {
+    "address": [
+      "Måsvägen 4",
+      "22100 Mariehamn"
+    ],
+    "address_source": "https://www.mariehamnsforsamling.fi/kyrkor-och-lokaler/margaretagarden",
+    "sources": [
+      "https://ort.fi/turku/pyhakot/",
+      "https://www.mariehamnsforsamling.fi/kyrkor-och-lokaler/margaretagarden"
+    ],
+    "checked": "2026-12-16"
+  },
+  "fi-mikkeli-archangel-michael": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ortsaimaa.net/10"
+    ],
+    "phones": [
+      "045 602 6110"
     ]
   },
   "fi-muhos-ankkuri-worship-site": {
@@ -222,6 +889,15 @@
     ],
     "checked": "2026-12-16"
   },
+  "fi-mutalahti-nativity-theotokos": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+    ],
+    "phones": [
+      "050 442 3303"
+    ]
+  },
   "fi-northern-parish": {
     "phones": [
       "+358 44 5115 741"
@@ -233,6 +909,18 @@
     "contact_sources": [
       "https://www.oulunortodoksinenseurakunta.fi/YHTEYSTIEDOT/"
     ]
+  },
+  "fi-nummela-nativity-theotokos": {
+    "phones": [
+      "045 7833 9772"
+    ],
+    "emails": [
+      "vihdinortodoksit@gmail.com"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/nummelan-rukoushuone/"
+    ],
+    "contact_checked": "2026-12-16"
   },
   "fi-nurmes-chapel-parish": {
     "phones": [
@@ -246,6 +934,18 @@
       "https://ort.fi/nurmes/yhteystiedot/"
     ]
   },
+  "fi-orimattila-saints-peter-paul": {
+    "emails": [
+      "petri.huttu@ort.fi"
+    ],
+    "phones": [
+      "+358440251062"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/orimattilan-tsasouna/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "fi-oulu-holy-trinity-cathedral": {
     "phones": [
       "+358 46 803 0250"
@@ -254,6 +954,37 @@
       "https://pohjoissuomenortodoksinenseurakunta.fi/JUMALANPALVELUKSET/OULU/"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "fi-paimio-orthodox-worship-site": {
+    "address": [
+      "Pyölintie 3",
+      "21530 Paimio"
+    ],
+    "address_source": "https://www.paimionseurakunta.fi/kirkot-ja-tilat/mikaelintalo",
+    "sources": [
+      "https://ort.fi/turku/pyhakot/",
+      "https://www.paimionseurakunta.fi/kirkot-ja-tilat/mikaelintalo"
+    ],
+    "checked": "2026-12-16"
+  },
+  "fi-parikkala-saint-john-baptist": {
+    "phones": [
+      "+358 40 584 3581"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://kaakko.ort.fi/yhteystiedot/"
+    ]
+  },
+  "fi-pieksamaki-nativity-theotokos": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ortsaimaa.net/10",
+      "https://www.ortsaimaa.net/kiinteistolautakunta"
+    ],
+    "phones": [
+      "050 537 3652"
+    ]
   },
   "fi-pietarsaari-prophet-elijah-saint-anna": {
     "phones": [
@@ -281,6 +1012,35 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "fi-porvoo-transfiguration": {
+    "emails": [
+      "niko.laakso@ort.fi"
+    ],
+    "phones": [
+      "+358401681466"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/porvoo-kristuksen-kirkastumisen-kirkko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "fi-pyhakangas-exaltation-cross": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://jklort.fi/tietoja/pyhakot/"
+    ],
+    "phones": [
+      "050 551 7123"
+    ],
+    "services": [
+      "Jumalanpalveluksia leirien aikana."
+    ],
+    "checked": "2026-12-16",
+    "sources": [
+      "https://jklort.fi/tietoja/pyhakot/",
+      "https://jklort.fi/jumalanpalvelukset/"
+    ]
+  },
   "fi-raahe-pattijoki-worship-site": {
     "address": [
       "Koulutie 8",
@@ -291,6 +1051,36 @@
       "https://www.raahenseurakunta.fi/tapahtumat/2026-10-12/nuorten-raamis"
     ],
     "checked": "2026-12-16"
+  },
+  "fi-rauma-saint-nicholas": {
+    "phones": [
+      "+358 50 514 0011"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ort.fi/turku/pyhakot/"
+    ],
+    "address": [
+      "Länsikatu 10",
+      "26100 Rauma"
+    ],
+    "checked": "2026-12-16",
+    "sources": [
+      "https://ort.fi/turku/pyhakot/",
+      "https://ort.fi/turku/jumalanpalvelukset/"
+    ]
+  },
+  "fi-riihimaki-minea": {
+    "emails": [
+      "minna.jokinen@ort.fi"
+    ],
+    "phones": [
+      "+358468757090"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/riihimaen-toimitila-minea/"
+    ],
+    "contact_checked": "2026-12-16"
   },
   "fi-rovaniemi-saint-andrew": {
     "phones": [
@@ -304,6 +1094,29 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "fi-saarijarvi-saint-arsenius-konevsky": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://jklort.fi/tietoja/pyhakot/"
+    ],
+    "phones": [
+      "040 544 2348"
+    ],
+    "checked": "2026-12-16",
+    "sources": [
+      "https://jklort.fi/tietoja/pyhakot/",
+      "https://jklort.fi/jumalanpalvelukset/"
+    ]
+  },
+  "fi-saarivaara-transfiguration": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+    ],
+    "phones": [
+      "0500 186 284"
+    ]
+  },
   "fi-saimaa-parish": {
     "phones": [
       "+358 40 502 1838"
@@ -314,6 +1127,58 @@
     "contact_checked": "2026-12-16",
     "contact_sources": [
       "https://www.ortsaimaa.net/varkaus-palvelukset"
+    ]
+  },
+  "fi-sakyla-orthodox-worship-site": {
+    "address": [
+      "Tuulimyllyntie 21",
+      "27800 Säkylä"
+    ],
+    "address_source": "https://www.sakyla-koylionseurakunta.fi/kirkot-ja-tilat/sakylan-seurakuntatalo",
+    "sources": [
+      "https://ort.fi/turku/pyhakot/",
+      "https://www.sakyla-koylionseurakunta.fi/kirkot-ja-tilat/sakylan-seurakuntatalo"
+    ],
+    "checked": "2026-12-16"
+  },
+  "fi-salo-holy-cross": {
+    "phones": [
+      "+358 40 5144107"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ort.fi/turku/pyhakot/"
+    ],
+    "address": [
+      "Uskelankirkkotie 23",
+      "24100 Salo"
+    ],
+    "checked": "2026-12-16",
+    "sources": [
+      "https://ort.fi/turku/pyhakot/",
+      "https://ort.fi/turku/jumalanpalvelukset/"
+    ]
+  },
+  "fi-sauvo-orthodox-worship-site": {
+    "address": [
+      "Sauvontie 50",
+      "21570 Sauvo"
+    ],
+    "address_source": "https://www.paimionseurakunta.fi/kirkot-ja-tilat/sauvon-kirkko",
+    "sources": [
+      "https://ort.fi/turku/pyhakot/",
+      "https://www.paimionseurakunta.fi/kirkot-ja-tilat/sauvon-kirkko"
+    ],
+    "checked": "2026-12-16"
+  },
+  "fi-savonlinna-saints-zacharias-elizabeth": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ortsaimaa.net/10",
+      "https://www.ortsaimaa.net/henkilosto"
+    ],
+    "phones": [
+      "050 536 6455"
     ]
   },
   "fi-seinajoki-protection-theotokos": {
@@ -327,6 +1192,17 @@
       "https://www.vaasaort.com/jumalanpalvelukset.html"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "fi-sikrenvaara-enlighteners-karelia": {
+    "address": [
+      "Sikrenvaaran leirikeskus",
+      "Koveronvaarantie 2",
+      "81320 Kuismavaara"
+    ],
+    "sources": [
+      "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+    ],
+    "checked": "2026-12-16"
   },
   "fi-southeast-parish": {
     "phones": [
@@ -406,6 +1282,38 @@
       "https://ort.fi/turku/ota-yhteytta/"
     ]
   },
+  "fi-turku-saint-alexandra": {
+    "address": [
+      "Yliopistonkatu 19",
+      "20100 Turku"
+    ],
+    "checked": "2026-12-16",
+    "sources": [
+      "https://ort.fi/turku/pyhakot/",
+      "https://ort.fi/turku/jumalanpalvelukset/"
+    ]
+  },
+  "fi-tuupovaara-not-made-by-hands": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+    ],
+    "phones": [
+      "050 412 5825"
+    ]
+  },
+  "fi-uusikaupunki-orthodox-worship-site": {
+    "address": [
+      "Pajusuontie 2",
+      "23500 Uusikaupunki"
+    ],
+    "address_source": "https://uudenkaupunginseurakunta.fi/tietoa-meista/kirkot-tilat-ja-hautausmaat/",
+    "sources": [
+      "https://ort.fi/turku/pyhakot/",
+      "https://uudenkaupunginseurakunta.fi/tietoa-meista/kirkot-tilat-ja-hautausmaat/"
+    ],
+    "checked": "2026-12-16"
+  },
   "fi-vaala-orthodox-worship-site": {
     "address": [
       "Järvikyläntie 3",
@@ -453,6 +1361,18 @@
       "https://valamo.fi/yhteystiedot"
     ]
   },
+  "fi-vantaa-tikkurila-ascension": {
+    "emails": [
+      "kristiina.kulmala@ort.fi"
+    ],
+    "phones": [
+      "+358403537418"
+    ],
+    "contact_sources": [
+      "https://hos.fi/kirkot/tikkurilan-kirkko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "fi-varejoki-saint-tryphon": {
     "phones": [
       "+358 40 551 6051"
@@ -461,6 +1381,28 @@
       "https://pohjoissuomenortodoksinenseurakunta.fi/JUMALANPALVELUKSET/VAREJOKI/"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "fi-varkaus-ascension": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ortsaimaa.net/10",
+      "https://www.ortsaimaa.net/henkilosto"
+    ],
+    "phones": [
+      "040 747 5200"
+    ],
+    "emails": [
+      "jarmo.ihalainen@ektenia.fi"
+    ]
+  },
+  "fi-viekijarvi-saint-nicholas": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://ortjoensuu.fi/ota-yhteytta/alueet-ja-pyhakot"
+    ],
+    "phones": [
+      "050 574 9118"
+    ]
   },
   "fi-vihanti-protection-theotokos": {
     "phones": [
@@ -474,5 +1416,23 @@
       "https://pohjoissuomenortodoksinenseurakunta.fi/JUMALANPALVELUKSET/VIHANTI/"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "fi-viitasaari-transfiguration": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://jklort.fi/tietoja/pyhakot/"
+    ],
+    "phones": [
+      "040 839 4309"
+    ]
+  },
+  "fi-visulahti-saints-peter-paul": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ortsaimaa.net/10"
+    ],
+    "phones": [
+      "045 326 9191"
+    ]
   }
 }

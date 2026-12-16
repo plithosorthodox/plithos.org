@@ -3963,3 +3963,14 @@ SEATS.update({place: place for place in (
     "Fasty",
     "Topilec",
 )})
+
+# Verified Finnish worship-place spellings.
+SEATS.update({place: place for place in (
+    "Espoo",
+    "Hoilola",
+    "Ilomantsi",
+    "Lammi",
+    "Liperi",
+    "Polvijärvi",
+    "Ylämylly",
+)})
