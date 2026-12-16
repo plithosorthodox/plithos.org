@@ -2693,6 +2693,262 @@
         ],
         "source": "https://cerkiewnarew.pl/dekanat/"
       }
+    },
+    "pl-kleszczele-deanery": {
+      "v": 1,
+      "country": "PL",
+      "checked": "2026-12-16",
+      "scope": "All eleven Kleszczele deanery parish bodies already listed. Parish-only national phone/email staging already present. Supplement Kuzawa plus public monastery contacts where supported.",
+      "parishes": {
+        "pl-pol-kuzawa-sw-barbary": {
+          "phones": [
+            "+48 509 148 859",
+            "+48 85 685 00 04"
+          ],
+          "sources": [
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://cerkiew.pl/parafie/parafia-sw-barbary-w-kuzawie"
+          ]
+        },
+        "pl-pol-saki-demetrius-monastery": {
+          "phones": [
+            "+48 85 681 87 21",
+            "+48 508 068 657"
+          ],
+          "sources": [
+            "https://cerkiew.pl/parafie/monaster-sw-dymitra-solunskiego-w-sakach",
+            "https://podlaskie.travel/page/uploads/2021/01/Podlaskie.-Prawoslawna-turystyka-pielgrzymkowa.pdf#page=5"
+          ]
+        },
+        "pl-pol-zaleszany-catherine-house": {
+          "phones": [
+            "+48 505 593 347"
+          ],
+          "sources": [
+            "https://zaleszanymonaster.pl/kontakt/",
+            "https://cerkiew.pl/parafie/monaster-sw-katarzyny-w-zaleszanach"
+          ]
+        }
+      },
+      "venues": {
+        "pl-pol-kleszczele-saint-george-church": {
+          "result": "Current church affiliate rebuilt on original site. Sources establish annual May services and exact street intersection.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-zasniecia-najswietszej-maryi-panny-w-kleszczelach",
+            "https://hladyszka.pl/szlak-spacerowy-kleszczele-krolewskie-miasto-na-kresach/",
+            "https://www.dioblina.eu/Cerkiew_sw_Jerzego_Kleszczele"
+          ]
+        },
+        "pl-pol-kleszczele-saint-nicholas-chapel": {
+          "result": "Current chapel in former bell tower on parish grounds; distinct from the destroyed historical church. Parish announces Divine Liturgy here.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-zasniecia-najswietszej-maryi-panny-w-kleszczelach",
+            "https://cerkiew.pl/ogloszenia/kleszczele-swieto-zasniecia-najswietszej-bogurodzicy",
+            "https://edziennik.bialystok.uw.gov.pl/WDU_B/2023/1040/oryginal/akt.pdf#page=27"
+          ]
+        },
+        "pl-pol-dobrowoda-saint-paraskeva-church": {
+          "result": "Current masonry church. Priest-authored source confirms annual patronal worship. The former wooden church now serves Kostomłoty and is excluded from this location.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-zasniecia-najswietszej-maryi-panny-w-kleszczelach",
+            "https://www.polskaniezwykla.pl/web/place/45042%2Cdobrowoda-cerkiew-sw--paraskiewy-.html",
+            "https://www.dikpsiemiatycze.org/przeglad-piesni-religijnej-i-paraliturgicznej-2012-program-z-repertuarem/"
+          ]
+        },
+        "pl-pol-suchowolce-saint-mary-magdalene-cemetery-church": {
+          "result": "Current canonical parent, cemetery location and annual patronal feast. Church reporting independently documents worship at the church.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-zasniecia-najswietszej-maryi-panny-w-kleszczelach",
+            "https://www.dioblina.eu/Cerkiew_sw_Marii_Magdaleny",
+            "https://cerkiew.pl/fotogalerie/pielgrzymka-relikwii-sw-marii-magdaleny-do-polski"
+          ]
+        },
+        "pl-pol-jelonka-saint-john-the-theologian-cemetery-chapel": {
+          "result": "Canonical parent, cemetery and annual May and October patronal observance documented.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-opieki-matki-bozej-w-dubiczach-cerkiewnych",
+            "https://www.dubicze1.home.pl/stary/turystyka_c.htm",
+            "https://www.xn--meb.pisz.pl/Parafia_Opieki_Matki_Bo%C5%BCej_w_Dubiczach_Cerkiewnych"
+          ]
+        },
+        "pl-pol-wolka-terechowska-saint-anna-cemetery-chapel": {
+          "result": "Canonical affiliate of Kuzawa confirmed by the current church directory and its published predecessor. Map evidence establishes the separate cemetery point; no public hours asserted.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-sw-barbary-w-kuzawie",
+            "https://lemko.org/pdf/prawo2008.pdf#page=17",
+            "https://mapcarta.com/W459079824"
+          ]
+        },
+        "pl-pol-opaka-duza-nativity-of-the-theotokos-cemetery-church": {
+          "result": "Current church directory explicitly names Werstok as parent. Municipality separately lists the cemetery owner; that does not supersede church affiliation. Regional broadcaster identifies the church for the patronal feast.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-podwyzszenia-krzyza-panskiego-w-werstoku",
+            "https://edziennik.bialystok.uw.gov.pl/eli/POL_WOJ_PL/2026/476/ogl/pol/pdf#page=23",
+            "https://www.wwww.radio.bialystok.pl/wiadomosci/index/id/254002"
+          ]
+        },
+        "pl-pol-policzna-saint-george-stepaniuk-chapel": {
+          "result": "Canonical parent, public village site and recurring liturgy.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-podwyzszenia-krzyza-panskiego-w-werstoku",
+            "https://cerkiew.pl/polska/swietego-jerzego-stepaniuka-w-policznej",
+            "https://www.radio.bialystok.pl/wiadomosci/index/id/198722"
+          ]
+        },
+        "pl-pol-czeremcha-wies-saints-cosmas-and-damian-cemetery-church": {
+          "result": "Municipality registers current site; official church calendar cited in parish history establishes parent and two annual feast services.",
+          "sources": [
+            "https://edziennik.bialystok.uw.gov.pl/eli/POL_WOJ_PL/2026/476/ogl/pol/pdf#page=22",
+            "https://xn--meb.pisz.pl/Parafia_Matki_Bo%C5%BCej_Mi%C5%82uj%C4%85cej_w_Czeremsze",
+            "https://www.dioblina.eu/Cerkiew_sw_Kosmy_i_Damiana_Czeremcha-Wies"
+          ]
+        },
+        "pl-pol-milejczyce-saint-nicholas-cemetery-church": {
+          "result": "Church roster and national heritage record identify Saint Nicholas church. Street-level location agrees with modern mapping; uncorroborated house number omitted.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-sw-barbary-w-milejczycach",
+            "https://zabytek.pl/pl/obiekty/milejczyce-cerkiew-cmentarna-prawoslawna-pw-sw-mikolaja?setlang=1",
+            "https://cityon.pl/milejczyce/cerkwie"
+          ]
+        },
+        "pl-pol-milejczyce-saint-thomas-cemetery-church": {
+          "result": "Canonically listed second cemetery church. Local-government association and regional journal distinguish it from Saint Nicholas in the old cemetery.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-sw-barbary-w-milejczycach",
+            "https://www.zgwrp.pl/milejczyce/",
+            "https://bbc.mbp.org.pl/Content/17602/nbin_2021_3_internet.pdf#page=44"
+          ]
+        },
+        "pl-pol-saki-saint-nektarios-chapel": {
+          "result": "Distinct chapel at the existing monastery, with named recurring services. Existing Saint Demetrius parish row already represents the main church.",
+          "sources": [
+            "https://cerkiew.pl/parafie/monaster-sw-dymitra-solunskiego-w-sakach",
+            "https://cerkiew.pl/ogloszenia/swietego-nektariusza-z-eginy-w-sakach",
+            "https://podlaskie.travel/page/uploads/2021/01/Podlaskie.-Prawoslawna-turystyka-pielgrzymkowa.pdf#page=5"
+          ]
+        }
+      },
+      "held": [
+        {
+          "candidate": "Stawiszcze Archangel Michael, Połowce Saint John and Zubacze Saint Nicholas",
+          "reason": "Physical cemeteries are apparent. Zubacze parish calendar-derived secondary source conflicts with the current municipal attribution of the cemeteries. Holding pending church evidence for present-day responsibility.",
+          "sources": [
+            "https://edziennik.bialystok.uw.gov.pl/eli/POL_WOJ_PL/2026/476/ogl/pol/pdf#page=23",
+            "https://xn--meb.pisz.pl/Parafia_Opieki_Matki_Bo%C5%BCej_w_Zubaczach"
+          ]
+        },
+        {
+          "candidate": "Pawlinowo Schulz tomb chapel",
+          "reason": "The Wólka Wygonowska Orthodox parish owns and restores the grave chapel. No active worship confirmed.",
+          "sources": [
+            "https://www.orla.pl/images/zalaczniki/2024/zabytki/pawlinowo/Za%C5%82%C4%85cznik_nr_5__Decyzja_Podlaskiego_Wojew%C3%B3dzkiego_Konserwatora_Zabytk%C3%B3w.pdf#page=1"
+          ]
+        },
+        {
+          "candidate": "Kostomłoty former Dobrowoda church",
+          "reason": "Already under Kostomłoty monastery entry. Do not assign old structure to Dobrowoda.",
+          "sources": [
+            "https://www.polskaniezwykla.pl/web/place/45042%2Cdobrowoda-cerkiew-sw--paraskiewy-.html"
+          ]
+        },
+        {
+          "candidate": "Saki monastery old domain",
+          "reason": "Church lists www.saki.pl, but current HTTPS requests failed. Public phone and email still supported.",
+          "sources": [
+            "https://cerkiew.pl/parafie/monaster-sw-dymitra-solunskiego-w-sakach",
+            "https://podlaskie.travel/page/uploads/2021/01/Podlaskie.-Prawoslawna-turystyka-pielgrzymkowa.pdf#page=5"
+          ]
+        }
+      ],
+      "deanery": {
+        "id": "pl-kleszczele-deanery",
+        "membership": [
+          "pl-pol-czeremcha-matki-bozej-milujacej",
+          "pl-pol-dubicze-cerkiewne-opieki-matki-bozej",
+          "pl-pol-kleszczele-zasniecia-nmp",
+          "pl-pol-kosna-sw-mikolaja",
+          "pl-pol-kuzawa-sw-barbary",
+          "pl-pol-milejczyce-sw-barbary",
+          "pl-pol-rogacze-narodzenia-nmp",
+          "pl-pol-saki-sw-dymitra-solunskiego",
+          "pl-pol-werstok-podwyzszenia-krzyza-panskiego",
+          "pl-pol-wolka-wygonowska-sw-michala-archaniola",
+          "pl-pol-zubacze-opieki-matki-bozej"
+        ],
+        "sources": [
+          "https://ukraina.cerkiew.pl/pl/parafie-2/",
+          "https://cerkiew.com.pl/index.php?Itemid=221&id=72&lang=pl&option=com_content&view=article",
+          "https://bielsk.eu/bielsk-podlaski/57652-zmian-personalnych-w-prawoslawnych-parafiach-w-okolicach-bielska-i-hajnowki-jest-wiecej"
+        ],
+        "contact": "The older deanery page gives an earlier dean. The present dean serves in Werstok. The sources do not state a separate current deanery office address or role inbox."
+      }
+    },
+    "pl-wroclaw-deaneries": {
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://www.cerkiewkoszalin.pl/pl/strona-glowna/",
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/display-parish?id=47",
+        "https://pomorzezachodnie.travel/cerkiew-pw-zasniecia-przenajswietszej-bogurodzicy-w-koszalinie/",
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/display-parish?id=18",
+        "https://www.diecezja.opole.pl/index.php/duszpasterstwo-specjalistyczne/dla-migrantow-ze-wschodu",
+        "https://cerkiew.szczecin.pl/",
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/display-parish?id=1"
+      ],
+      "decisions": {
+        "deaneries": "Five named deaneries and 45 exact parish or chapel placements confirmed by the diocesan list.",
+        "Koszalin": "Parish site explicitly separates the church at Mickiewicza 22, the parish office at Mickiewicza 9 and the older Tatarkiewicza contact address still printed by the Diocese.",
+        "Opole": "The national table gives the serving parish address in Kędzierzyn-Koźle. It is not an Opole venue. The earlier hosted venue on Plac Adama Mickiewicza remains under review for a current schedule."
+      },
+      "membership": {
+        "pl-pol-wroclaw-katedra-narodzenia-przenajswietszej-bogurodzicy": "pl-ws-deanery-wroclawski",
+        "pl-pol-wroclaw-sw-sw-cyryla-i-metodego": "pl-ws-deanery-wroclawski",
+        "pl-pol-wroclaw-sw-piotra-mohyly": "pl-ws-deanery-wroclawski",
+        "pl-pol-kedzierzyn-kozle-ikony-bogurodzicy-wszystkich-strapionych-radosci": "pl-ws-deanery-wroclawski",
+        "pl-pol-malczyce-zwiastowania-przenajswietszej-bogurodzicy": "pl-ws-deanery-wroclawski",
+        "pl-pol-olesnica-zasniecia-przenajswietszej-bogurodzicy": "pl-ws-deanery-wroclawski",
+        "pl-pol-sokolowsko-sw-archaniola-michala": "pl-ws-deanery-wroclawski",
+        "pl-pol-swidnica-sw-mikolaja": "pl-ws-deanery-wroclawski",
+        "pl-pol-walbrzych-wszystkich-swietych": "pl-ws-deanery-wroclawski",
+        "pl-pol-stary-wolow-sw-dymitra-solunskiego": "pl-ws-deanery-wroclawski",
+        "pl-pol-zabkowice-slaskie-sw-jerzego": "pl-ws-deanery-wroclawski",
+        "pl-pol-zmigrod-sw-jerzego": "pl-ws-deanery-wroclawski",
+        "pl-pol-samborz-sw-paraskiewy": "pl-ws-deanery-wroclawski",
+        "pl-pol-glogow-sw-maksyma-gorlickiego": "pl-ws-deanery-lubinski",
+        "pl-pol-jelenia-gora-sw-sw-apostolow-piotra-i-pawla": "pl-ws-deanery-lubinski",
+        "pl-pol-legnica-zmartwychwstania-panskiego": "pl-ws-deanery-lubinski",
+        "pl-pol-lubin-swietej-trojcy": "pl-ws-deanery-lubinski",
+        "pl-pol-michalow-sw-archaniola-michala": "pl-ws-deanery-lubinski",
+        "pl-pol-rudna-podwyzszenia-krzyza-swietego": "pl-ws-deanery-lubinski",
+        "pl-pol-studzionki-sw-sw-kosmy-i-damiana": "pl-ws-deanery-lubinski",
+        "pl-pol-zimna-woda-zasniecia-przenajswietszej-bogurodzicy": "pl-ws-deanery-lubinski",
+        "pl-pol-zgorzelec-sw-sw-rownych-apostolom-konstantyna-i-heleny": "pl-ws-deanery-lubinski",
+        "pl-pol-cieplice-kaplica-pw-swietego-apostola-pierwszego-meczennika-i-archidiakona-stefan": "pl-ws-deanery-lubinski",
+        "pl-pol-buczyna-sw-dymitra-solunskiego": "pl-ws-deanery-zielonogorski",
+        "pl-pol-kozuchow-wszystkich-swietych": "pl-ws-deanery-zielonogorski",
+        "pl-pol-leszno-gorne-narodzenia-przenajswietszej-bogurodzicy": "pl-ws-deanery-zielonogorski",
+        "pl-pol-lipiny-sw-michala-archaniola": "pl-ws-deanery-zielonogorski",
+        "pl-pol-przemkow-sw-archaniola-michala": "pl-ws-deanery-zielonogorski",
+        "pl-pol-slubice-opieki-matki-bozej": "pl-ws-deanery-zielonogorski",
+        "pl-pol-torzym-sw-archaniola-michala": "pl-ws-deanery-zielonogorski",
+        "pl-pol-zielona-gora-sw-mikolaja-cudotworcy": "pl-ws-deanery-zielonogorski",
+        "pl-pol-barlinek-zasniecia-przenajswietszej-bogurodzicy": "pl-ws-deanery-szczecinski",
+        "pl-pol-brzoza-sw-archaniola-michala": "pl-ws-deanery-szczecinski",
+        "pl-pol-gorzow-wielkopolski-narodzenia-przenajswietszej-bogurodzicy": "pl-ws-deanery-szczecinski",
+        "pl-pol-gryfice-zasniecia-przenajswietszej-bogurodzicy": "pl-ws-deanery-szczecinski",
+        "pl-pol-lobez-sw-jerzego": "pl-ws-deanery-szczecinski",
+        "pl-pol-lugi-zasniecia-przenajswietszej-bogurodzicy": "pl-ws-deanery-szczecinski",
+        "pl-pol-stargard-sw-sw-apostolow-piotra-i-pawla": "pl-ws-deanery-szczecinski",
+        "pl-pol-szczecin-sw-mikolaja": "pl-ws-deanery-szczecinski",
+        "pl-pol-trzebiatow-swietego-ducha": "pl-ws-deanery-szczecinski",
+        "pl-pol-bobolice-wszystkich-swietych": "pl-ws-deanery-koszalinski",
+        "pl-pol-koszalin-zasniecia-przenajswietszej-bogurodzicy": "pl-ws-deanery-koszalinski",
+        "pl-pol-slupsk-sw-sw-apostolow-piotra-i-pawla": "pl-ws-deanery-koszalinski",
+        "pl-pol-szczecinek-swietej-trojcy": "pl-ws-deanery-koszalinski",
+        "pl-pol-walcz-swietej-trojcy": "pl-ws-deanery-koszalinski",
+        "pl-pol-opole-punkt-duszpasterski-poczajowskiej-ikony-bogurodzicy": "pl-pol-kedzierzyn-kozle-ikony-bogurodzicy-wszystkich-strapionych-radosci"
+      }
     }
   }
 }

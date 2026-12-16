@@ -4132,3 +4132,31 @@ SEATS.update({place: place for place in (
     "Łosinka",
     "Żdynia",
 )})
+
+# Verified Polish locality spellings.
+SEATS.update({place: place for place in (
+    "Czeremcha-Wieś",
+    "Dobrowoda",
+    "Jelonka",
+    "Kleszczele",
+    "Milejczyce",
+    "Opaka Duża",
+    "Opole",
+    "Policzna",
+    "Saki",
+    "Suchowolce",
+    "Wólka Terechowska",
+)})
+
+# Verified Czech locality spellings.
+SEATS.update({place: place for place in (
+    "Beroun",
+    "Brandýs nad Labem-Stará Boleslav",
+    "Domažlice",
+    "Horšovský Týn",
+    "Hostín u Vojkovic",
+    "Mladá Boleslav",
+    "Mělník",
+    "Polžice",
+    "Praha",
+)})

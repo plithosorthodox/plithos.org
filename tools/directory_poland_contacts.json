@@ -1680,6 +1680,12 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-kleszczele-deanery",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.com.pl/index.php?Itemid=221&id=72&lang=pl&option=com_content&view=article"
       ]
     },
     "pl-pol-dubicze-cerkiewne-opieki-matki-bozej": {
@@ -1689,6 +1695,12 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-kleszczele-deanery",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.com.pl/index.php?Itemid=221&id=72&lang=pl&option=com_content&view=article"
       ]
     },
     "pl-pol-kleszczele-zasniecia-nmp": {
@@ -1698,6 +1710,12 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-kleszczele-deanery",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.com.pl/index.php?Itemid=221&id=72&lang=pl&option=com_content&view=article"
       ]
     },
     "pl-pol-kosna-sw-mikolaja": {
@@ -1707,15 +1725,29 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-kleszczele-deanery",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.com.pl/index.php?Itemid=221&id=72&lang=pl&option=com_content&view=article"
       ]
     },
     "pl-pol-kuzawa-sw-barbary": {
       "phones": [
-        "+48 509 148 859"
+        "+48 509 148 859",
+        "+48 85 685 00 04"
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
-        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.pl/parafie/parafia-sw-barbary-w-kuzawie"
+      ],
+      "parent": "pl-kleszczele-deanery",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.com.pl/index.php?Itemid=221&id=72&lang=pl&option=com_content&view=article"
       ]
     },
     "pl-pol-milejczyce-sw-barbary": {
@@ -1725,6 +1757,12 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-kleszczele-deanery",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.com.pl/index.php?Itemid=221&id=72&lang=pl&option=com_content&view=article"
       ]
     },
     "pl-pol-rogacze-narodzenia-nmp": {
@@ -1734,6 +1772,12 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-kleszczele-deanery",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.com.pl/index.php?Itemid=221&id=72&lang=pl&option=com_content&view=article"
       ]
     },
     "pl-pol-saki-sw-dymitra-solunskiego": {
@@ -1746,6 +1790,12 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-kleszczele-deanery",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.com.pl/index.php?Itemid=221&id=72&lang=pl&option=com_content&view=article"
       ]
     },
     "pl-pol-werstok-podwyzszenia-krzyza-panskiego": {
@@ -1755,6 +1805,12 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-kleszczele-deanery",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.com.pl/index.php?Itemid=221&id=72&lang=pl&option=com_content&view=article"
       ]
     },
     "pl-pol-wolka-wygonowska-sw-michala-archaniola": {
@@ -1764,6 +1820,12 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-kleszczele-deanery",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.com.pl/index.php?Itemid=221&id=72&lang=pl&option=com_content&view=article"
       ]
     },
     "pl-pol-zubacze-opieki-matki-bozej": {
@@ -1773,6 +1835,12 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-kleszczele-deanery",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.com.pl/index.php?Itemid=221&id=72&lang=pl&option=com_content&view=article"
       ]
     },
     "pl-pol-lodz-sw-aleksandra-newskiego": {
@@ -2533,6 +2601,12 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-wroclawski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
     "pl-pol-wroclaw-sw-sw-cyryla-i-metodego": {
@@ -2545,6 +2619,12 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-wroclawski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
     "pl-pol-wroclaw-sw-piotra-mohyly": {
@@ -2554,6 +2634,12 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-wroclawski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
     "pl-pol-kedzierzyn-kozle-ikony-bogurodzicy-wszystkich-strapionych-radosci": {
@@ -2562,7 +2648,13 @@
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
-        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/display-parish?id=18"
+      ],
+      "parent": "pl-ws-deanery-wroclawski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/display-parish?id=18",
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index"
       ]
     },
     "pl-pol-malczyce-zwiastowania-przenajswietszej-bogurodzicy": {
@@ -2574,6 +2666,12 @@
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-wroclawski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
@@ -2587,6 +2685,12 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-wroclawski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
     "pl-pol-opole-punkt-duszpasterski-poczajowskiej-ikony-bogurodzicy": {
@@ -2596,6 +2700,15 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-pol-kedzierzyn-kozle-ikony-bogurodzicy-wszystkich-strapionych-radosci",
+      "address": [],
+      "seat": "Opole",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/display-parish?id=18",
+        "https://www.diecezja.opole.pl/index.php/duszpasterstwo-specjalistyczne/dla-migrantow-ze-wschodu"
       ]
     },
     "pl-pol-sokolowsko-sw-archaniola-michala": {
@@ -2604,6 +2717,12 @@
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-wroclawski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
@@ -2617,6 +2736,12 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-wroclawski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
     "pl-pol-walbrzych-wszystkich-swietych": {
@@ -2625,6 +2750,12 @@
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-wroclawski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
@@ -2638,6 +2769,12 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-wroclawski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
     "pl-pol-zabkowice-slaskie-sw-jerzego": {
@@ -2649,6 +2786,12 @@
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-wroclawski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
@@ -2662,6 +2805,12 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-wroclawski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
     "pl-pol-samborz-sw-paraskiewy": {
@@ -2674,6 +2823,12 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-wroclawski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
     "pl-pol-glogow-sw-maksyma-gorlickiego": {
@@ -2682,6 +2837,12 @@
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-lubinski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
@@ -2695,6 +2856,12 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-lubinski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
     "pl-pol-legnica-zmartwychwstania-panskiego": {
@@ -2707,6 +2874,15 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-lubinski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "address": [
+        "59-220 Legnica, ul. Zofii Kossak 9"
       ]
     },
     "pl-pol-lubin-swietej-trojcy": {
@@ -2718,6 +2894,12 @@
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-lubinski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
@@ -2731,6 +2913,15 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-lubinski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "address": [
+        "59-140 Michałów"
       ]
     },
     "pl-pol-rudna-podwyzszenia-krzyza-swietego": {
@@ -2739,6 +2930,12 @@
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-lubinski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
@@ -2752,6 +2949,12 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-lubinski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
     "pl-pol-zimna-woda-zasniecia-przenajswietszej-bogurodzicy": {
@@ -2764,6 +2967,15 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-lubinski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "address": [
+        "Zimna Woda 54, 59-300 Lubin"
       ]
     },
     "pl-pol-zgorzelec-sw-sw-rownych-apostolom-konstantyna-i-heleny": {
@@ -2776,6 +2988,15 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-lubinski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "address": [
+        "59-903 Zgorzelec, pl. św. św. Konstantyna i Heleny 1"
       ]
     },
     "pl-pol-cieplice-kaplica-pw-swietego-apostola-pierwszego-meczennika-i-archidiakona-stefan": {
@@ -2787,6 +3008,12 @@
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-lubinski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
@@ -2800,6 +3027,12 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-zielonogorski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
     "pl-pol-kozuchow-wszystkich-swietych": {
@@ -2808,6 +3041,12 @@
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-zielonogorski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
@@ -2821,6 +3060,12 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-zielonogorski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
     "pl-pol-lipiny-sw-michala-archaniola": {
@@ -2830,6 +3075,15 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-zielonogorski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "address": [
+        "67-108 Lubięcin, w. Lipiny"
       ]
     },
     "pl-pol-przemkow-sw-archaniola-michala": {
@@ -2841,6 +3095,12 @@
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-zielonogorski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
@@ -2854,6 +3114,15 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-zielonogorski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "address": [
+        "69-100 Słubice, ul. Bolesława Krzywoustego 4"
       ]
     },
     "pl-pol-torzym-sw-archaniola-michala": {
@@ -2866,6 +3135,15 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-zielonogorski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "address": [
+        "66-235 Torzym, ul. Sulęcińska 12"
       ]
     },
     "pl-pol-zielona-gora-sw-mikolaja-cudotworcy": {
@@ -2877,6 +3155,12 @@
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-zielonogorski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
@@ -2890,6 +3174,12 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-szczecinski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
     "pl-pol-brzoza-sw-archaniola-michala": {
@@ -2901,6 +3191,12 @@
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-szczecinski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
@@ -2914,6 +3210,12 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-szczecinski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
     "pl-pol-gryfice-zasniecia-przenajswietszej-bogurodzicy": {
@@ -2926,6 +3228,12 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-szczecinski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
     "pl-pol-lobez-sw-jerzego": {
@@ -2934,6 +3242,12 @@
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-szczecinski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
@@ -2946,6 +3260,12 @@
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-szczecinski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
@@ -2960,19 +3280,39 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-szczecinski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
     "pl-pol-szczecin-sw-mikolaja": {
       "phones": [
-        "+48 91 434-50-08"
+        "+48 91 434 50 08",
+        "+48 601 781 356"
       ],
       "emails": [
         "stefanowski@cerkiew.szczecin.pl"
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
-        "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+        "https://cerkiew.szczecin.pl/",
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/display-parish?id=1"
+      ],
+      "parent": "pl-ws-deanery-szczecinski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://cerkiew.szczecin.pl/",
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/display-parish?id=1",
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index"
+      ],
+      "address": [
+        "ul. Zygmunta Starego 1A",
+        "70-504 Szczecin"
+      ],
+      "site": "https://cerkiew.szczecin.pl/"
     },
     "pl-pol-trzebiatow-swietego-ducha": {
       "phones": [
@@ -2984,6 +3324,16 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-szczecinski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "address": [
+        "ul. Wojska Polskiego 44",
+        "72-320 Trzebiatów"
       ]
     },
     "pl-pol-bobolice-wszystkich-swietych": {
@@ -2996,19 +3346,40 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-koszalinski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
     "pl-pol-koszalin-zasniecia-przenajswietszej-bogurodzicy": {
       "phones": [
-        "+48 94 343-18-52"
+        "+48 94 343 18 52",
+        "+48 502 117 834"
       ],
       "emails": [
+        "cerkiewkoszalin@wp.pl",
         "mikolajlewczuk@wp.pl"
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
-        "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+        "https://www.cerkiewkoszalin.pl/pl/strona-glowna/",
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/display-parish?id=47"
+      ],
+      "parent": "pl-ws-deanery-koszalinski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.cerkiewkoszalin.pl/pl/strona-glowna/",
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/display-parish?id=47",
+        "https://pomorzezachodnie.travel/cerkiew-pw-zasniecia-przenajswietszej-bogurodzicy-w-koszalinie/"
+      ],
+      "address": [
+        "ul. Adama Mickiewicza 22",
+        "75-004 Koszalin"
+      ],
+      "site": "https://www.cerkiewkoszalin.pl/pl/strona-glowna/"
     },
     "pl-pol-slupsk-sw-sw-apostolow-piotra-i-pawla": {
       "phones": [
@@ -3019,6 +3390,12 @@
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-koszalinski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
@@ -3032,6 +3409,12 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-koszalinski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
     "pl-pol-walcz-swietej-trojcy": {
@@ -3043,6 +3426,12 @@
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-ws-deanery-koszalinski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
@@ -3701,6 +4090,40 @@
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
+    },
+    "pl-pol-saki-demetrius-monastery": {
+      "phones": [
+        "+48 85 681 87 21",
+        "+48 508 068 657"
+      ],
+      "emails": [
+        "saki.monaster@gmail.com"
+      ],
+      "contact_sources": [
+        "https://cerkiew.pl/parafie/monaster-sw-dymitra-solunskiego-w-sakach",
+        "https://podlaskie.travel/page/uploads/2021/01/Podlaskie.-Prawoslawna-turystyka-pielgrzymkowa.pdf#page=5"
+      ],
+      "contact_checked": "2026-12-16"
+    },
+    "pl-pol-zaleszany-catherine-house": {
+      "phones": [
+        "+48 505 593 347"
+      ],
+      "emails": [
+        "zaleszany21@gmail.com"
+      ],
+      "site": "https://zaleszanymonaster.pl/",
+      "contact_sources": [
+        "https://zaleszanymonaster.pl/kontakt/",
+        "https://cerkiew.pl/parafie/monaster-sw-katarzyny-w-zaleszanach"
+      ],
+      "contact_checked": "2026-12-16",
+      "sources": [
+        "https://zaleszanymonaster.pl/kontakt/",
+        "https://cerkiew.pl/parafie/monaster-sw-katarzyny-w-zaleszanach",
+        "https://zaleszanymonaster.pl/"
+      ],
+      "checked": "2026-12-16"
     }
   },
   "rows_by_parent": {
@@ -5022,6 +5445,241 @@
           "https://hospicjumeliasz.pl/opieka/"
         ],
         "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-kleszczele-deanery",
+        "parent": "pl-warsaw-bielsk",
+        "kind": "diocese",
+        "rank": "Deanery",
+        "name": "Kleszczele Deanery",
+        "local": "Dekanat Kleszczelowski",
+        "country": "PL",
+        "checked": "2026-12-16",
+        "sources": [
+          "https://ukraina.cerkiew.pl/pl/parafie-2/",
+          "https://cerkiew.com.pl/index.php?Itemid=221&id=72&lang=pl&option=com_content&view=article",
+          "https://bielsk.eu/bielsk-podlaski/57652-zmian-personalnych-w-prawoslawnych-parafiach-w-okolicach-bielska-i-hajnowki-jest-wiecej"
+        ]
+      },
+      {
+        "id": "pl-pol-kleszczele-saint-george-church",
+        "name": "Church of Saint George in Kleszczele",
+        "local": "Cerkiew Świętego Jerzego w Kleszczelach",
+        "parent": "pl-pol-kleszczele-zasniecia-nmp",
+        "seat": "Kleszczele",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "country": "PL",
+        "address": [
+          "U zbiegu ul. Kościelnej i ul. Białowieskiej",
+          "17-250 Kleszczele"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-zasniecia-najswietszej-maryi-panny-w-kleszczelach",
+          "https://hladyszka.pl/szlak-spacerowy-kleszczele-krolewskie-miasto-na-kresach/",
+          "https://www.dioblina.eu/Cerkiew_sw_Jerzego_Kleszczele"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-kleszczele-saint-nicholas-chapel",
+        "name": "Chapel of Saint Nicholas in Kleszczele",
+        "local": "Kaplica Świętego Mikołaja w Kleszczelach",
+        "parent": "pl-pol-kleszczele-zasniecia-nmp",
+        "seat": "Kleszczele",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "address": [
+          "ul. 1 Maja 2",
+          "17-250 Kleszczele"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-zasniecia-najswietszej-maryi-panny-w-kleszczelach",
+          "https://cerkiew.pl/ogloszenia/kleszczele-swieto-zasniecia-najswietszej-bogurodzicy",
+          "https://edziennik.bialystok.uw.gov.pl/WDU_B/2023/1040/oryginal/akt.pdf#page=27"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-dobrowoda-saint-paraskeva-church",
+        "name": "Church of Saint Paraskeva in Dobrowoda",
+        "local": "Cerkiew Świętej Paraskiewy Serbskiej w Dobrowodzie",
+        "parent": "pl-pol-kleszczele-zasniecia-nmp",
+        "seat": "Dobrowoda",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "country": "PL",
+        "address": [
+          "Dobrowoda, gmina Kleszczele",
+          "województwo podlaskie"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-zasniecia-najswietszej-maryi-panny-w-kleszczelach",
+          "https://www.polskaniezwykla.pl/web/place/45042%2Cdobrowoda-cerkiew-sw--paraskiewy-.html",
+          "https://www.dikpsiemiatycze.org/przeglad-piesni-religijnej-i-paraliturgicznej-2012-program-z-repertuarem/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-suchowolce-saint-mary-magdalene-cemetery-church",
+        "name": "Cemetery Church of Saint Mary Magdalene in Suchowolce",
+        "local": "Cerkiew cmentarna Świętej Marii Magdaleny w Suchowolcach",
+        "parent": "pl-pol-kleszczele-zasniecia-nmp",
+        "seat": "Suchowolce",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny",
+          "Suchowolce, gmina Kleszczele"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-zasniecia-najswietszej-maryi-panny-w-kleszczelach",
+          "https://www.dioblina.eu/Cerkiew_sw_Marii_Magdaleny",
+          "https://cerkiew.pl/fotogalerie/pielgrzymka-relikwii-sw-marii-magdaleny-do-polski"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-jelonka-saint-john-the-theologian-cemetery-chapel",
+        "name": "Cemetery Chapel of Saint John the Theologian in Jelonka",
+        "local": "Kaplica cmentarna Świętego Apostoła Jana Teologa w Jelonce",
+        "parent": "pl-pol-dubicze-cerkiewne-opieki-matki-bozej",
+        "seat": "Jelonka",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny",
+          "Jelonka, gmina Dubicze Cerkiewne"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-opieki-matki-bozej-w-dubiczach-cerkiewnych",
+          "https://www.dubicze1.home.pl/stary/turystyka_c.htm",
+          "https://www.xn--meb.pisz.pl/Parafia_Opieki_Matki_Bo%C5%BCej_w_Dubiczach_Cerkiewnych"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-wolka-terechowska-saint-anna-cemetery-chapel",
+        "name": "Cemetery Chapel of Saint Anna in Wólka Terechowska",
+        "local": "Kaplica cmentarna Świętej Anny w Wólce Terechowskiej",
+        "parent": "pl-pol-kuzawa-sw-barbary",
+        "seat": "Wólka Terechowska",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny, Chlewiszcze",
+          "Wólka Terechowska, gmina Czeremcha"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-sw-barbary-w-kuzawie",
+          "https://lemko.org/pdf/prawo2008.pdf#page=17",
+          "https://mapcarta.com/W459079824"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-opaka-duza-nativity-of-the-theotokos-cemetery-church",
+        "name": "Cemetery Church of the Nativity of the Theotokos in Opaka Duża",
+        "local": "Cerkiew cmentarna Narodzenia Przenajświętszej Bogurodzicy w Opace Dużej",
+        "parent": "pl-pol-werstok-podwyzszenia-krzyza-panskiego",
+        "seat": "Opaka Duża",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny",
+          "Opaka Duża, gmina Czeremcha"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-podwyzszenia-krzyza-panskiego-w-werstoku",
+          "https://edziennik.bialystok.uw.gov.pl/eli/POL_WOJ_PL/2026/476/ogl/pol/pdf#page=23",
+          "https://www.wwww.radio.bialystok.pl/wiadomosci/index/id/254002"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-policzna-saint-george-stepaniuk-chapel",
+        "name": "Chapel of Saint George Stepaniuk in Policzna",
+        "local": "Kaplica Świętego Męczennika Jerzego Stepaniuka w Policznej",
+        "parent": "pl-pol-werstok-podwyzszenia-krzyza-panskiego",
+        "seat": "Policzna",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "address": [
+          "Centrum wsi",
+          "Policzna, gmina Kleszczele"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-podwyzszenia-krzyza-panskiego-w-werstoku",
+          "https://cerkiew.pl/polska/swietego-jerzego-stepaniuka-w-policznej",
+          "https://www.radio.bialystok.pl/wiadomosci/index/id/198722"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-czeremcha-wies-saints-cosmas-and-damian-cemetery-church",
+        "name": "Cemetery Church of Saints Cosmas and Damian in Czeremcha-Wieś",
+        "local": "Cerkiew cmentarna Świętych Kosmy i Damiana w Czeremsze-Wsi",
+        "parent": "pl-pol-czeremcha-matki-bozej-milujacej",
+        "seat": "Czeremcha-Wieś",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny",
+          "Czeremcha-Wieś, gmina Czeremcha"
+        ],
+        "sources": [
+          "https://edziennik.bialystok.uw.gov.pl/eli/POL_WOJ_PL/2026/476/ogl/pol/pdf#page=22",
+          "https://xn--meb.pisz.pl/Parafia_Matki_Bo%C5%BCej_Mi%C5%82uj%C4%85cej_w_Czeremsze",
+          "https://www.dioblina.eu/Cerkiew_sw_Kosmy_i_Damiana_Czeremcha-Wies"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-milejczyce-saint-nicholas-cemetery-church",
+        "name": "Cemetery Church of Saint Nicholas in Milejczyce",
+        "local": "Cerkiew cmentarna Świętego Mikołaja w Milejczycach",
+        "parent": "pl-pol-milejczyce-sw-barbary",
+        "seat": "Milejczyce",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "country": "PL",
+        "address": [
+          "Cmentarz wielowyznaniowy, ul. Parkowa",
+          "17-332 Milejczyce"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-sw-barbary-w-milejczycach",
+          "https://zabytek.pl/pl/obiekty/milejczyce-cerkiew-cmentarna-prawoslawna-pw-sw-mikolaja?setlang=1",
+          "https://cityon.pl/milejczyce/cerkwie"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-milejczyce-saint-thomas-cemetery-church",
+        "name": "Cemetery Church of Saint Thomas the Apostle in Milejczyce",
+        "local": "Cerkiew cmentarna Świętego Apostoła Tomasza w Milejczycach",
+        "parent": "pl-pol-milejczyce-sw-barbary",
+        "seat": "Milejczyce",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "country": "PL",
+        "address": [
+          "Nowy cmentarz prawosławny",
+          "17-332 Milejczyce"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-sw-barbary-w-milejczycach",
+          "https://www.zgwrp.pl/milejczyce/",
+          "https://bbc.mbp.org.pl/Content/17602/nbin_2021_3_internet.pdf#page=44"
+        ],
+        "checked": "2026-12-16"
       }
     ],
     "pl-przemysl-gorlice": [
@@ -5344,6 +6002,101 @@
         "sources": [
           "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/",
           "https://cerkiew.pl/polska/poswiecenie-kaplicy-prawoslawnej-w-tylawie"
+        ],
+        "checked": "2026-12-16"
+      }
+    ],
+    "poland": [
+      {
+        "id": "pl-pol-saki-saint-nektarios-chapel",
+        "name": "Chapel of Saint Nektarios of Aegina in Saki",
+        "local": "Kaplica Świętego Nektariusza z Eginy w Sakach",
+        "parent": "pl-pol-saki-demetrius-monastery",
+        "seat": "Saki",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "address": [
+          "Monaster Świętego Dymitra Sołuńskiego",
+          "Saki 54",
+          "17-250 Kleszczele"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/monaster-sw-dymitra-solunskiego-w-sakach",
+          "https://cerkiew.pl/ogloszenia/swietego-nektariusza-z-eginy-w-sakach",
+          "https://podlaskie.travel/page/uploads/2021/01/Podlaskie.-Prawoslawna-turystyka-pielgrzymkowa.pdf#page=5"
+        ],
+        "checked": "2026-12-16"
+      }
+    ],
+    "pl-wroclaw-szczecin": [
+      {
+        "id": "pl-ws-deanery-wroclawski",
+        "name": "Wrocław Deanery",
+        "local": "Dekanat wroclawski",
+        "parent": "pl-wroclaw-szczecin",
+        "kind": "diocese",
+        "rank": "Deanery",
+        "country": "PL",
+        "sources": [
+          "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+          "https://ukraina.cerkiew.pl/pl/parafie-2/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-ws-deanery-lubinski",
+        "name": "Lubin Deanery",
+        "local": "Dekanat lubinski",
+        "parent": "pl-wroclaw-szczecin",
+        "kind": "diocese",
+        "rank": "Deanery",
+        "country": "PL",
+        "sources": [
+          "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+          "https://ukraina.cerkiew.pl/pl/parafie-2/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-ws-deanery-zielonogorski",
+        "name": "Zielona Góra Deanery",
+        "local": "Dekanat zielonogorski",
+        "parent": "pl-wroclaw-szczecin",
+        "kind": "diocese",
+        "rank": "Deanery",
+        "country": "PL",
+        "sources": [
+          "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+          "https://ukraina.cerkiew.pl/pl/parafie-2/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-ws-deanery-szczecinski",
+        "name": "Szczecin Deanery",
+        "local": "Dekanat szczecinski",
+        "parent": "pl-wroclaw-szczecin",
+        "kind": "diocese",
+        "rank": "Deanery",
+        "country": "PL",
+        "sources": [
+          "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+          "https://ukraina.cerkiew.pl/pl/parafie-2/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-ws-deanery-koszalinski",
+        "name": "Koszalin Deanery",
+        "local": "Dekanat koszalinski",
+        "parent": "pl-wroclaw-szczecin",
+        "kind": "diocese",
+        "rank": "Deanery",
+        "country": "PL",
+        "sources": [
+          "https://www.diecezjawroclawsko-szczecinska.pl/parish/index",
+          "https://ukraina.cerkiew.pl/pl/parafie-2/"
         ],
         "checked": "2026-12-16"
       }

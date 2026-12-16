@@ -204,5 +204,88 @@
         "https://www.oca.org/parishes"
       ]
     }
-  ]
+  ],
+  "current_parish_review": {
+    "cz-prague-city": {
+      "v": 1,
+      "country": "CZ",
+      "region": "Prague city",
+      "checked": "2026-12-16",
+      "review": {
+        "prior_eparchy_parish_communities": 58,
+        "prior_parish_addresses": 0,
+        "prior_parish_sites": 0,
+        "existing_updates_including_eparchy": 8,
+        "new_current_worship_sites": 1
+      },
+      "sources": {
+        "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx": "Prague membership and stable legal identities. Registry seats are not counted as visiting addresses without separate evidence.",
+        "https://orthodox.sk/posvatna-synoda/arcibiskup-michal/": "Central church office confirms Prague eparchy postal address and official institutional channels; the listed website currently presents an untrusted certificate and no readable first-party site.",
+        "https://www.katedrala.info/index.php/kontakt": "Cathedral first-party contact explicitly ties the Cathedral itself to Czech registration 68402503 and its delegate for public arrangements.",
+        "https://pravmir.cz/cz": "First-party Třebonice church gives its Prague-eparchy affiliation, weekly Sunday service, visitor address and role contacts.",
+        "https://www.svkaterina.eu/p/kontakt.html": "Identifies first-party parish contacts and exact matching Czech legal ID. It gives specific public access from the corner of Kateřinská and Viničná.",
+        "http://pravoslavie-albertov.cz/contact": "First-party Albertov contact and exact building entrance. The /contact HTTP endpoint returned 200 with contact content. HTTPS has expired certificate. Prague City Tourism confirms ongoing Orthodox use.",
+        "https://pravoslavie.cz/Home": "Church reports historic Olšany building closed and identifies two alternative recurring worship sites. Parent parish shows Soběslavská 21 as its current visiting venue. Karlín is a separately listed worship site.",
+        "https://uspensky-bogosluzby.blogspot.com/2025/08/2025.html": "Parish schedule publishes recurring services at the Protection Chapel and at Saints Cyril and Methodius in Karlín. The parish site still advertises both in December 2026.",
+        "https://hpspraha.cz/hrbitovy-a-hroby/hrbitovni-spravy/hrbitovni-sprava-olsany/olsanske-hrbitovy/": "Municipal cemetery confirms historic temple closed for reconstruction at least until 2028.",
+        "https://www.parohiapraga.eu/": "Current first-party Romanian-language church explicitly identifies the matching Prague 5/VI legal parish and gives the replacement Velká Chuchle church, times and church-published role contacts.",
+        "https://basilica.ro/en/new-place-of-worship-for-romanian-community-prague-blessing-ceremony/": "Romanian Patriarchate news confirms Czech Orthodox Archbishop led the blessing of the current Romanian-language worship site. This is a Romanian-language parish of the Czech eparchy.",
+        "https://prague.eu/en/objevujte/chuchelsky-haj-grove/": "Official municipal site locates the actual church in Chuchelský háj; published private-road starting point Pod Akáty 574/90 is not submitted as the church address.",
+        "https://katalog.apha.cz/web/chramy/45": "The host Prague Roman Catholic archdiocese formally names the Czech Orthodox tenant community and its designated Greek-language role contact. Municipality signed Orthodox parish lease extension through 31 December 2026."
+      },
+      "held": [
+        {
+          "candidate": "Former Kinský garden Saint Michael church",
+          "reason": "Church destroyed by fire. The parish gives its new location and municipal reporting says Orthodox worship will not return on opening the restored heritage site.",
+          "sources": [
+            "https://prague.eu/cs/objevujte/chram-sv-archandela-michaela-na-petrine/",
+            "https://svazpn.cz/cz/news/90270-pravoslavn-crkev-se-do-chrmu-sv-michaela-na-petn-nevrt.html",
+            "https://www.parohiapraga.eu/"
+          ]
+        },
+        {
+          "candidate": "Prague 1/VII, Prague 4/V and Zbraslav office addresses",
+          "reason": "Current state registry confirms legal entities. No distinct publicly advertised worship site yet corroborated. Do not present registered or residential addresses as a place to visit."
+        },
+        {
+          "candidate": "Prague eparchy web address",
+          "reason": "The legacy official domain did not answer from command line and the authority-documented successor was unavailable in web retrieval and served an untrusted certificate. No link assigned."
+        }
+      ]
+    },
+    "cz-prague-bohemia": {
+      "v": 1,
+      "country": "CZ",
+      "checked": "2026-12-16",
+      "scope": "Prague eparchy second pass, Central Bohemia and Horšovský Týn branches",
+      "verified": {
+        "brandys": "The parish contact and recurring Sunday schedule name the Saint Wenceslas Chapel and give the same contact at both sites. Registry identifier 03759407 distinguishes it from the next row.",
+        "prague_climent": "Supersedes the hold in cz-prague-city-audit.json for Prague 1/VII. Verified the independent registered Bulgarian-language parish, ID 73635162, from its own website. Saturday worship resumed on 5 September 2026. The Prague and Stará Boleslav parishes share a priest and verified role contacts, with separate worship locations and legal identities. The Bulgarian-language parish explicitly lists the Czech and Slovak Church's Prague eparchy as its canonical parent.",
+        "beroun": "Parish names the Annunciation church as its active current service site, and its municipality names Plzeňská street. A secondary listing used 139/37, a cadastral address not confirmed by official visitors sources, so omit the number. An older listing places a different Saints Cosmas and Damian venue on Prof. Veselého without current parish confirmation. The parish clergy contact page explicitly labels +420 725 374 917 and f.hrynyuk@email.cz as the role contact.",
+        "mlada_boleslav": "Parish's own contact page, parish site, and Ministry of Culture registry agree on Josefodolská 389 in Debř. The main site and contact page both serve readable parish data. Disregard the old externally linked .cz domain (403) and the different third-party address at Husova 199/15.",
+        "melnik": "Parish first-party visitor information places regular Orthodox worship in the Chapel of Saint Ludmila, not in the Roman Catholic parish church next door or the care facility chapel of the same dedication. Role phone and email supplied explicitly for visitors. The chapel and Spiritual Center of Saint Nicholas Cabasilas share the same site and should not be split.",
+        "horsovsky_tyn": "Parish current 2026 holiday schedule and site details confirm Saint Nicholas Chapel as the main worship site and list regular services in the Domažlice and Polžice branches. Branches do not show distinct direct contacts or sites, so inherit parent resources when displayed. The Church of All Saints venue in Domažlice is also known as the Church of the Annunciation in municipal sources.",
+        "hostin": "The first-party parish site explicitly names Prague eparchy affiliation, identifies the cemetery church as a distinct weekly Sunday worship venue and publishes its own public contact. The Prague archbishop celebrated there in August 2025, recorded in the Church periodical. No distinct civil parish record is present in the official Prague roster, so publish as a worship site with Prague eparchy parent and no inferred Mělník or Sokolov parent."
+      },
+      "held": [
+        {
+          "candidate": "Srby village itself, separately from Polžice",
+          "reason": "The Horšovský Týn parish says it also serves in Srby but does not yet identify the separate church or premises.",
+          "sources": [
+            "https://www.pravoslavi-horsovskytyn.cz/kontakt",
+            "https://www.pravoslavi-horsovskytyn.cz/informace"
+          ]
+        },
+        {
+          "candidate": "Milovice",
+          "reason": "Official Church news documents the community worshipping in Saint Catherine Church in December 2023, but the related parish's new service schedules omit it and the current municipality addresses plans for a distinct future center. Current venue uncertain.",
+          "sources": [
+            "https://www.hlas-pravoslavi.cz/index.php/2024/01/20/z-programu-bohosluzeb-a-dalsich-aktivit-arcibiskupa-michala-v-prosinci-2023/",
+            "https://pravoslavni.cz/services/",
+            "https://www.mesto-milovice.cz/assets/File.ashx?id_dokumenty=18314&id_org=9519#page=10"
+          ]
+        }
+      ]
+    }
+  }
 }

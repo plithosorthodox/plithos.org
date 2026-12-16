@@ -15,6 +15,7 @@ import json
 import re
 import sys
 import unicodedata
+from pathlib import Path
 
 
 CHECKED = "2026-11-15"
@@ -352,10 +353,95 @@ ROWS = {
 
 EXPECTED = {
     "cs-olomouc-brno": 50,
-    "cs-prague": 58,
+    "cs-prague": 62,
     "russia": 2,
     "ukraine-ocu": 1,
 }
+
+ROWS["cs-prague"].extend([
+    {
+        'id': 'cz-cs-prague-dormition-karlin-worship-site',
+        'parent': 'cz-cs-prague-prague-3-ii',
+        'kind': 'parish',
+        'rank': 'Worship Site',
+        'name': 'Dormition Parish Worship Site at Saints Cyril and Methodius Church in Prague-Karlín',
+        'local': 'Bohoslužebné místo pravoslavné farnosti Zesnutí přesvaté Bohorodice v Karlíně',
+        'country': 'CZ',
+        'seat': 'Praha',
+        'locality': 'Praha',
+        'address': ['Křížíkova 57, boční vchod vlevo', '186 00 Praha 8-Karlín'],
+        'address_source': 'https://pravoslavie.cz/Home',
+        'sources': ['https://pravoslavie.cz/Home',
+         'https://uspensky-bogosluzby.blogspot.com/2025/08/2025.html',
+         'https://hpspraha.cz/hrbitovy-a-hroby/hrbitovni-spravy/hrbitovni-sprava-olsany/olsanske-hrbitovy/'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'cz-cs-prague-hostin-spyridon-worship-site',
+        'parent': 'cs-prague',
+        'kind': 'parish',
+        'rank': 'Worship Site',
+        'country': 'CZ',
+        'name': 'Orthodox Church of Saint Spyridon of Trimythous in Hostín u Vojkovic',
+        'local': 'Chrám světitele Spyridona Trimifuntského',
+        'seat': 'Hostín u Vojkovic',
+        'locality': 'Hostín u Vojkovic',
+        'address': ['Hřbitov obce Hostín u Vojkovic', '277 44 Hostín u Vojkovic'],
+        'site': 'https://www.pravoslavie.church/',
+        'address_source': 'https://www.pravoslavie.church/',
+        'sources': ['https://www.pravoslavie.church/',
+         'https://www.pravoslavie.church/aktualni-prehled-bohosluzeb/',
+         'https://www.hlas-pravoslavi.cz/index.php/2025/09/25/z-programu-bohosluzeb-a-dalsich-aktivit-arcibiskupa-michala-v-srpnu-2025/'],
+        'phones': ['+420 775 412 831'],
+        'emails': ['igor.efremushkin@gmail.com'],
+        'contact_sources': ['https://www.pravoslavie.church/'],
+        'checked': '2026-12-16',
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'cz-cs-prague-horsovsky-tyn-domazlice-worship-site',
+        'parent': 'cz-cs-prague-horsovsky-tyn',
+        'kind': 'parish',
+        'rank': 'Worship Site',
+        'country': 'CZ',
+        'name': 'Orthodox Worship Site at the Church of All Saints in Domažlice',
+        'local': 'Pravoslavné bohoslužebné místo při chrámu U Svatých v Domažlicích',
+        'seat': 'Domažlice',
+        'locality': 'Domažlice',
+        'address': ['Chrastavická 1, u Husovy třídy', '344 01 Domažlice'],
+        'address_source': 'https://www.pravoslavi-horsovskytyn.cz/informace',
+        'sources': ['https://www.pravoslavi-horsovskytyn.cz/informace',
+         'https://www.pravoslavi-horsovskytyn.cz/kontakt',
+         'https://www.domazlice.eu/e_download.php?file=data%2Feditor%2F441cs_6.pdf&original=Domazlice.pdf#page=2'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'cz-cs-prague-horsovsky-tyn-polzice-worship-site',
+        'parent': 'cz-cs-prague-horsovsky-tyn',
+        'kind': 'parish',
+        'rank': 'Worship Site',
+        'country': 'CZ',
+        'name': 'Orthodox Worship Site at the Chapel of Saints Peter and Paul in Polžice',
+        'local': 'Pravoslavné bohoslužebné místo při kapli sv. Petra a Pavla v Polžicích',
+        'seat': 'Polžice',
+        'locality': 'Polžice',
+        'address': ['Kaple sv. Petra a Pavla, Polžice', '346 01 Srby'],
+        'address_source': 'https://www.pravoslavi-horsovskytyn.cz/informace',
+        'sources': ['https://www.pravoslavi-horsovskytyn.cz/informace',
+         'https://www.pravoslavi-horsovskytyn.cz/kontakt',
+         'https://www.bip.cz/cs/katalog/kostely/kaple-sv-petra-a-pavla-polzice'],
+        'checked': '2026-12-16',
+    },
+])
+
+CONTACT_REVIEW = json.loads(Path(__file__).with_name(
+    "directory_czechia_contacts.json").read_text(encoding="utf-8"))
+_contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
+if CONTACT_REVIEW.keys() - _contact_rows.keys():
+    raise ValueError("Czechia contact review references unknown locations")
+for _id, _update in CONTACT_REVIEW.items():
+    _contact_rows[_id].update(_update)
+
 
 ENGLISH_NAMES = {
     item["id"]: item["name"]
@@ -388,6 +474,7 @@ def build():
     seen = set(ROWS)
     for parent, source_rows in ROWS.items():
         rows = []
+        branch_seen = {parent}
         for source in source_rows:
             item = clean(source)
             row_id = item.get("id")
@@ -395,7 +482,7 @@ def build():
                 raise ValueError("duplicate or missing id: %s" % row_id)
             if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", row_id):
                 raise ValueError("invalid Czechia row id: %s" % row_id)
-            if item.get("parent") != parent:
+            if item.get("parent") not in branch_seen:
                 raise ValueError("%s has wrong parent" % row_id)
             if item.get("country") != "CZ":
                 raise ValueError("%s is outside Czechia" % row_id)
@@ -404,6 +491,7 @@ def build():
             if not item.get("name") or not item.get("local"):
                 raise ValueError("%s lacks a name" % row_id)
             seen.add(row_id)
+            branch_seen.add(row_id)
             rows.append(item)
         payloads[parent] = {
             "v": 1,

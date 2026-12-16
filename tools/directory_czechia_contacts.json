@@ -1,0 +1,371 @@
+{
+  "cz-cs-prague-beroun": {
+    "name": "Orthodox Parish of the Annunciation of the Most Holy Theotokos in Beroun",
+    "local": "Pravoslavná církevní obec v Berouně",
+    "seat": "Beroun",
+    "locality": "Beroun",
+    "address": [
+      "Kostel Zvěstování Panny Marie, Plzeňská",
+      "266 01 Beroun"
+    ],
+    "site": "https://www.pravoslavi-beroun.cz/",
+    "address_source": "https://www.mesto-beroun.cz/o-beroune/pamatky/35-kostel-zvestovani-panny-marie-0_679.html",
+    "sources": [
+      "https://www.pravoslavi-beroun.cz/",
+      "https://www.pravoslavi-beroun.cz/kontakty/",
+      "https://www.mesto-beroun.cz/o-beroune/pamatky/35-kostel-zvestovani-panny-marie-0_679.html"
+    ],
+    "phones": [
+      "+420 725 374 917"
+    ],
+    "emails": [
+      "f.hrynyuk@email.cz"
+    ],
+    "contact_sources": [
+      "https://www.pravoslavi-beroun.cz/kontakty/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16"
+  },
+  "cz-cs-prague-brandys-stara-boleslav": {
+    "name": "Orthodox Parish of Saint Wenceslas in Brandýs nad Labem-Stará Boleslav",
+    "local": "Pravoslavná církevní obec v Brandýse nad Labem-Staré Boleslavi",
+    "seat": "Brandýs nad Labem-Stará Boleslav",
+    "locality": "Brandýs nad Labem-Stará Boleslav",
+    "address": [
+      "nám. sv. Václava 108/9, Stará Boleslav",
+      "250 01 Brandýs nad Labem-Stará Boleslav"
+    ],
+    "site": "https://pravoslavni.cz/",
+    "address_source": "https://pravoslavni.cz/contact/",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx",
+      "https://pravoslavni.cz/contact/",
+      "https://pravoslavni.cz/services/"
+    ],
+    "phones": [
+      "+420 720 070 796"
+    ],
+    "emails": [
+      "o.konstantin@pravoslavni.cz"
+    ],
+    "contact_sources": [
+      "https://pravoslavni.cz/contact/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16"
+  },
+  "cz-cs-prague-horsovsky-tyn": {
+    "name": "Orthodox Parish of Saint Nicholas in Horšovský Týn",
+    "local": "Pravoslavná církevní obec v Horšovském Týně",
+    "seat": "Horšovský Týn",
+    "locality": "Horšovský Týn",
+    "address": [
+      "Pivovarská 31",
+      "346 01 Horšovský Týn"
+    ],
+    "site": "https://www.pravoslavi-horsovskytyn.cz/",
+    "address_source": "https://www.pravoslavi-horsovskytyn.cz/kontakt",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx",
+      "https://www.pravoslavi-horsovskytyn.cz/kontakt",
+      "https://www.pravoslavi-horsovskytyn.cz/informace"
+    ],
+    "phones": [
+      "+420 723 073 376"
+    ],
+    "emails": [
+      "htyn.orthodox@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.pravoslavi-horsovskytyn.cz/kontakt"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16"
+  },
+  "cz-cs-prague-melnik": {
+    "name": "Orthodox Parish of Saint Ludmila in Mělník",
+    "local": "Pravoslavná církevní obec v Mělníku",
+    "seat": "Mělník",
+    "locality": "Mělník",
+    "address": [
+      "Českolipská 1112, Pšovka",
+      "276 01 Mělník"
+    ],
+    "site": "https://pravoslavi-melnik.webnode.cz/",
+    "address_source": "https://pravoslavi-melnik.webnode.cz/kontakt/",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx",
+      "https://pravoslavi-melnik.webnode.cz/kontakt/",
+      "https://pravoslavi-melnik.webnode.cz/"
+    ],
+    "phones": [
+      "+420 606 694 688"
+    ],
+    "emails": [
+      "milko@volny.cz"
+    ],
+    "contact_sources": [
+      "https://pravoslavi-melnik.webnode.cz/kontakt/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16"
+  },
+  "cz-cs-prague-mlada-boleslav": {
+    "name": "Orthodox Parish of Saint Barbara in Mladá Boleslav",
+    "local": "Pravoslavná církevní obec v Mladé Boleslavi",
+    "seat": "Mladá Boleslav",
+    "locality": "Mladá Boleslav",
+    "address": [
+      "Josefodolská 389, Debř",
+      "293 01 Mladá Boleslav"
+    ],
+    "site": "https://www.pravoslavnacirkevmladaboleslav.com/",
+    "address_source": "https://www.pravoslavnacirkevmladaboleslav.com/clanky/kontakty.html",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=10362&str_zpet=Seznam_CPO.aspx",
+      "https://www.pravoslavnacirkevmladaboleslav.com/clanky/kontakty.html",
+      "https://www.pravoslavnacirkevmladaboleslav.com/clanky/cirkobec.html"
+    ],
+    "phones": [
+      "+420 776 289 231"
+    ],
+    "emails": [
+      "prav.mladaboleslav@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.pravoslavnacirkevmladaboleslav.com/clanky/kontakty.html"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16"
+  },
+  "cz-cs-prague-prague-1-iii": {
+    "name": "Parish of the Annunciation of the Most Holy Theotokos in Prague-Albertov",
+    "local": "Chrám Zvěstování přesvaté Bohorodice na Slupi",
+    "seat": "Praha",
+    "locality": "Praha",
+    "address": [
+      "Na Slupi 450/4a",
+      "128 00 Praha 2-Nové Město"
+    ],
+    "site": "http://pravoslavie-albertov.cz/contact",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx",
+      "http://pravoslavie-albertov.cz/contact",
+      "https://prague.eu/cs/objevujte/kostel-zvestovani-panny-marie-na-travnicku/"
+    ],
+    "address_source": "http://pravoslavie-albertov.cz/contact",
+    "checked": "2026-12-16",
+    "phones": [
+      "+420 607 613 151",
+      "+420 777 019 235"
+    ],
+    "emails": [
+      "pravoslavie-albertov@seznam.cz"
+    ],
+    "contact_sources": [
+      "http://pravoslavie-albertov.cz/contact"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "cz-cs-prague-prague-1-vii": {
+    "name": "Bulgarian Orthodox Parish of Saint Clement of Ohrid in Prague",
+    "local": "Православна църковна община „Св. Климент Охридски“ в Прага",
+    "seat": "Praha",
+    "locality": "Praha",
+    "address": [
+      "Klimentská 10, Nové Město",
+      "110 00 Praha 1"
+    ],
+    "site": "https://bg.pravoslavni.cz/",
+    "address_source": "https://bg.pravoslavni.cz/",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Detail_cpo.aspx?id_subj=11789&str_zpet=Seznam_CPO.aspx",
+      "https://bg.pravoslavni.cz/",
+      "https://pravoslavni.cz/contact/"
+    ],
+    "phones": [
+      "+420 720 070 796"
+    ],
+    "emails": [
+      "o.konstantin@pravoslavni.cz"
+    ],
+    "contact_sources": [
+      "https://bg.pravoslavni.cz/",
+      "https://pravoslavni.cz/contact/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16"
+  },
+  "cz-cs-prague-prague-13-xii": {
+    "name": "Parish of Saints John and Paul in Prague-Třebonice",
+    "local": "Pravoslavný chrám sv. Jana a Pavla",
+    "seat": "Praha",
+    "locality": "Praha",
+    "address": [
+      "K Řeporyjím",
+      "155 00 Praha 13-Krteň"
+    ],
+    "site": "https://pravmir.cz/cz",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx",
+      "https://pravmir.cz/cz"
+    ],
+    "address_source": "https://pravmir.cz/cz",
+    "checked": "2026-12-16",
+    "phones": [
+      "+420 602 515 881"
+    ],
+    "emails": [
+      "yrijsonin@gmail.com"
+    ],
+    "contact_sources": [
+      "https://pravmir.cz/cz"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "cz-cs-prague-prague-2-i": {
+    "name": "Parish of Saints Cyril and Methodius Cathedral in Prague",
+    "local": "Katedrální chrám sv. Cyrila a Metoděje",
+    "seat": "Praha",
+    "locality": "Praha",
+    "address": [
+      "Resslova 9a",
+      "120 00 Praha 2"
+    ],
+    "site": "https://www.katedrala.info/",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx",
+      "https://www.katedrala.info/index.php/kontakt",
+      "https://prague.eu/en/objevujte/cathedral-church-of-sts-cyril-and-methodius-katedralni-chram-sv-cyrila-a-metodeje/"
+    ],
+    "address_source": "https://www.katedrala.info/index.php/kontakt",
+    "checked": "2026-12-16",
+    "phones": [
+      "+420 603 597 983"
+    ],
+    "emails": [
+      "pravoslavnakatedrala@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.katedrala.info/index.php/kontakt"
+    ],
+    "contact_checked": "2026-12-16",
+    "rank": "Cathedral"
+  },
+  "cz-cs-prague-prague-2-viii": {
+    "name": "Parish of Saint Catherine of Alexandria in Prague",
+    "local": "Pravoslavný chrám sv. Kateřiny Alexandrijské",
+    "seat": "Praha",
+    "locality": "Praha",
+    "address": [
+      "Viničná 468/2, Kateřinská zahrada",
+      "128 00 Praha 2-Nové Město"
+    ],
+    "site": "https://www.svkaterina.eu/",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx",
+      "https://www.svkaterina.eu/p/kontakt.html",
+      "https://encyklopedie.praha2.cz/sites/default/files/publikace/sv-katerina-web-min.pdf#page=28"
+    ],
+    "address_source": "https://www.svkaterina.eu/p/kontakt.html",
+    "checked": "2026-12-16",
+    "phones": [
+      "+420 607 813 055"
+    ],
+    "emails": [
+      "o.milan@svkaterina.eu"
+    ],
+    "contact_sources": [
+      "https://www.svkaterina.eu/p/kontakt.html"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "cz-cs-prague-prague-3-ii": {
+    "name": "Parish of the Dormition of the Most Holy Theotokos in Prague-Žižkov",
+    "local": "Pravoslavný chrám Zesnutí přesvaté Bohorodice",
+    "seat": "Praha",
+    "locality": "Praha",
+    "address": [
+      "Soběslavská 21",
+      "130 00 Praha 3-Vinohrady"
+    ],
+    "site": "https://pravoslavie.cz/Home",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx",
+      "https://pravoslavie.cz/Home",
+      "https://hpspraha.cz/hrbitovy-a-hroby/hrbitovni-spravy/hrbitovni-sprava-olsany/olsanske-hrbitovy/"
+    ],
+    "address_source": "https://pravoslavie.cz/Home",
+    "checked": "2026-12-16",
+    "phones": [
+      "+420 773 477 694"
+    ],
+    "contact_sources": [
+      "https://pravoslavie.cz/contacts"
+    ],
+    "contact_checked": "2026-12-16",
+    "services": [
+      "Bohoslužby v kapli Ochrany přesvaté Bohorodice a v Karlíně podle aktuálního rozpisu. Chrám na Olšanských hřbitovech je uzavřen kvůli rekonstrukci."
+    ]
+  },
+  "cz-cs-prague-prague-5-ix": {
+    "name": "Orthodox Parish of the Nativity of the Mother of God in Prague-Malá Chuchle",
+    "local": "Pravoslavná církevní obec v Praze 5/IX - Malé Chuchli",
+    "seat": "Praha",
+    "locality": "Praha",
+    "address": [
+      "Kostel Narození Panny Marie, V Lázních",
+      "159 00 Praha-Malá Chuchle"
+    ],
+    "site": "https://www.facebook.com/GreekOrthodoxPrague/",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx",
+      "https://katalog.apha.cz/web/chramy/45",
+      "https://smlouvy.gov.cz/smlouva/36444517?backlink=19t2y"
+    ],
+    "address_source": "https://katalog.apha.cz/web/chramy/45",
+    "checked": "2026-12-16",
+    "phones": [
+      "+420 739 181 728"
+    ],
+    "emails": [
+      "PapaKyrillosPraha@GMail.com"
+    ],
+    "contact_sources": [
+      "https://katalog.apha.cz/web/chramy/45"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "cz-cs-prague-prague-5-vi-michael": {
+    "name": "Parish of the Holy Archangel Michael and Right-Believing Stephen the Great in Prague",
+    "local": "Pravoslavná církevní obec sv. archanděla Michaela a sv. Štěpána Velikého",
+    "seat": "Praha",
+    "locality": "Praha",
+    "address": [
+      "Kostel sv. Jana Nepomuckého, Chuchelský háj",
+      "159 00 Praha-Velká Chuchle"
+    ],
+    "site": "https://www.parohiapraga.eu/",
+    "sources": [
+      "https://www-cns.mkcr.cz/cns_internet/CNS/Seznam_cpo.aspx?id_subj=1198&str_zpet=Seznam_CPO.aspx",
+      "https://www.parohiapraga.eu/",
+      "https://basilica.ro/en/new-place-of-worship-for-romanian-community-prague-blessing-ceremony/"
+    ],
+    "address_source": "https://www.parohiapraga.eu/",
+    "checked": "2026-12-16",
+    "phones": [
+      "+420 777 329 275"
+    ],
+    "emails": [
+      "aidanciu@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.parohiapraga.eu/"
+    ],
+    "contact_checked": "2026-12-16",
+    "services": [
+      "Slujbele sunt săvârşite în limba română. Sâmbăta la 18:00 Vecernia, duminica la 09:00 Sfânta Liturghie. Acces pe jos dinspre Pod Akáty."
+    ]
+  }
+}

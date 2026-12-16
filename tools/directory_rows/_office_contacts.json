@@ -1074,6 +1074,28 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "cs-prague": {
+    "address": [
+      "Šárecká 1065/36",
+      "160 00 Praha 6-Dejvice"
+    ],
+    "address_source": "https://orthodox.sk/posvatna-synoda/arcibiskup-michal/",
+    "phones": [
+      "+420 245 009 507"
+    ],
+    "emails": [
+      "arcibiskup.michal@pp-eparchie.cz"
+    ],
+    "contact_sources": [
+      "https://orthodox.sk/posvatna-synoda/arcibiskup-michal/"
+    ],
+    "contact_checked": "2026-12-16",
+    "sources": [
+      "https://orthodox.sk/posvatna-synoda/arcibiskup-michal/",
+      "https://www.eparchiapo.sk/sk/dokumenty/pravoslavna-cirkev/posvatna-synoda"
+    ],
+    "checked": "2026-12-16"
+  },
   "cs-presov": {
     "emails": [
       "tlacove@eparchiapo.sk"
