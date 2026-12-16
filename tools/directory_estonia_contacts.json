@@ -72,7 +72,13 @@
     ],
     "emails": [
       "aabraham@eoc.ee"
-    ]
+    ],
+    "checked": "2026-12-16",
+    "sources": [
+      "https://kirik-hiiumaal.ee/et",
+      "https://www.eoc.ee/kogudus/hiiumaa-jumalasunnitaja-sundimise-kogudus/"
+    ],
+    "site": "https://kirik-hiiumaal.ee/et"
   },
   "ee-eaok-ilmjarve-jumalailmutamise-kogudus": {
     "contact_checked": "2026-12-16",
@@ -182,15 +188,28 @@
   "ee-eaok-korgessaare-kristuse-sundimise-kogudus": {
     "contact_checked": "2026-12-16",
     "contact_sources": [
-      "https://www.eoc.ee/kogudus/korgessaare-kristuse-sundimise-kogudus/"
+      "https://kirik-hiiumaal.ee/orthodox-sacral-buildings-in-hiiumaa/church-of-the-nativity-of-christ-at-puski"
     ],
     "phones": [
-      "+372 509 0251",
-      "+372 521 0970"
+      "+372 509 0251"
     ],
     "emails": [
       "aabraham@eoc.ee"
-    ]
+    ],
+    "address": [
+      "Puski kirik",
+      "Puski küla",
+      "92260 Hiiumaa vald"
+    ],
+    "sources": [
+      "https://kirik-hiiumaal.ee/et",
+      "https://ariregister.rik.ee/eng/company/80634233/Eesti-Apostlik-%C3%95igeusu-Kiriku-Puski-Kristuse-S%C3%BCndimise-kogudus",
+      "https://www.eoc.ee/kogudus/korgessaare-kristuse-sundimise-kogudus/"
+    ],
+    "checked": "2026-12-16",
+    "local": "Puski Kristuse Sündimise kogudus",
+    "seat": "Puski",
+    "site": "https://kirik-hiiumaal.ee/orthodox-sacral-buildings-in-hiiumaa/church-of-the-nativity-of-christ-at-puski"
   },
   "ee-eaok-kuressaare-puha-nikolai-kogudus": {
     "contact_checked": "2026-12-16",
@@ -421,7 +440,17 @@
     "phones": [
       "+372 514 0322",
       "+372 5326 7546"
-    ]
+    ],
+    "address": [
+      "Kesktänav 42",
+      "65301 Obinitsa küla, Setomaa vald"
+    ],
+    "sources": [
+      "https://www.eoc.ee/kogudus/obinitsa-issanda-muutmise-kogudus/",
+      "https://ariregister.rik.ee/est/company/80209085/Eesti-Apostlik--%C3%95igeusu-Kiriku-Obinitsa-Issanda-Muutmise-Kogudus",
+      "https://www.avaandmed.ee/Kirikuhoone"
+    ],
+    "checked": "2026-12-16"
   },
   "ee-eaok-ooriku-puha-kolmainu-kogudus": {
     "contact_checked": "2026-12-16",
@@ -914,10 +943,28 @@
   },
   "ee-ekok-hram-pokrova-presvyatoj-bogorodiczy-nina": {
     "address": [
-      "Nina küla",
-      "Peipsiääre vald, Tartu maakond"
+      "Jumalaema Kaitsmise kirik",
+      "60212 Nina küla, Peipsiääre vald",
+      "Tartu maakond"
     ],
-    "address_source": "https://www.peipsivald.ee/kirikud-ja-kogudused"
+    "address_source": "https://ariregister.rik.ee/eng/company/80202551",
+    "sources": [
+      "https://et.orthodox.ee/parishes/hram-pokrova-presvyatoj-bogorodiczy-nina/",
+      "https://www.peipsivald.ee/kirikud-ja-kogudused",
+      "https://ariregister.rik.ee/eng/company/80202551"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+372 55509060"
+    ],
+    "emails": [
+      "velabrum@yandex.ru"
+    ],
+    "contact_sources": [
+      "https://ariregister.rik.ee/eng/company/80202551",
+      "https://www.inforegister.ee/en/80202551-MOSKVA-PATRIARHAADI-EESTI-OIGEUSU-KIRIKU-NINA-JUMALAEMA-KAITSMISE-KOGUDUS-MTU/"
+    ],
+    "contact_checked": "2026-12-16"
   },
   "ee-ekok-hram-preobrazheniya-gospodnya-kohtla-yarve": {
     "contact_checked": "2026-12-16",
@@ -1173,7 +1220,17 @@
     ],
     "emails": [
       "nikolskihram@online.ee"
-    ]
+    ],
+    "address": [
+      "Jaama küla, Alutaguse vald",
+      "Ida-Viru maakond"
+    ],
+    "address_source": "https://ru.orthodox.ee/parishes/hram-v-chest-svyatyh-ravnoapostolnyh-konstantina-i-eleny-yaama/",
+    "sources": [
+      "https://ru.orthodox.ee/parishes/hram-v-chest-svyatyh-ravnoapostolnyh-konstantina-i-eleny-yaama/",
+      "https://et.orthodox.ee/parishes/"
+    ],
+    "checked": "2026-12-16"
   },
   "ee-ekok-hram-v-chest-velikomucheniczy-ekateriny-pyarnu": {
     "contact_checked": "2026-12-16",
@@ -1331,6 +1388,32 @@
       "kirikla.klooster@gmail.com"
     ],
     "site": "https://kiriklaklooster.ee/"
+  },
+  "ee-nevsky-stauropegic": {
+    "phones": [
+      "+372 644 3484"
+    ],
+    "emails": [
+      "info@nevskysobor.ee"
+    ],
+    "contact_sources": [
+      "https://nevskysobor.ee/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ee-puehtitsa-monastery": {
+    "phones": [
+      "+372 337 0715"
+    ],
+    "emails": [
+      "kloster.ee@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.puhtitsa.ee/index.php/palomnikam/kontakt",
+      "https://www.puhtitsa.ee/",
+      "https://sprav.moseparh.ru/org/728"
+    ],
+    "contact_checked": "2026-12-16"
   },
   "ee-reomae-monastery": {
     "contact_checked": "2026-12-16",

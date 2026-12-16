@@ -223,5 +223,145 @@
         ]
       }
     }
+  },
+  "current_worship_site_review": {
+    "ee-eaok-worship-sites": {
+      "v": 1,
+      "country": "EE",
+      "checked": "2026-12-16",
+      "scope": "Estonia worship sites outside the main parish roster",
+      "records": [
+        {
+          "scope": "Tallinn Saint Platon chapel",
+          "sources": [
+            "https://www.eoc.ee/eesti-apostlik-oigeusu-kirik/meie-inimesed/kirikukeskus/",
+            "https://orthodoxa.org/EE/estonieEE/clergeparoisses/clergeEE.htm"
+          ],
+          "result": "Current Orthodox church-centre page gives location and twice-daily weekday prayers. Its metropolitan office also shares the street address, but a dedicated chapel contact is not specified."
+        },
+        {
+          "scope": "Hiiumaa",
+          "sources": [
+            "https://kirik-hiiumaal.ee/et",
+            "https://ariregister.rik.ee/eng/company/80634233/Eesti-Apostlik-%C3%95igeusu-Kiriku-Puski-Kristuse-S%C3%BCndimise-kogudus",
+            "https://kirik-hiiumaal.ee/orthodox-sacral-buildings-in-hiiumaa/church-of-the-nativity-of-christ-at-puski",
+            "https://kirik-hiiumaal.ee/elust-hiiumaal/koguduste-uhinemine",
+            "https://hiiuleht.ee/wp-content/uploads/2023/10/HL27102023_paaritu.pdf#page=9",
+            "https://dokumendiregistrid.karlerss.com/dokumendid/1032964/eaok-kuriste-jumalasunnitaja-sundimise-koguduse-taotlus",
+            "https://dokumendiregistrid.karlerss.com/dokumendid/1032965/eaok-puski-kristuse-sundimise-koguduse-taotlus",
+            "https://www.kirik-hiiumaal.ee/kuriste-jumalasunnitaja-sundimise-kirik/malvaste-prohvet-eelija-kabel",
+            "https://dokumendiregistrid.karlerss.com/dokumendid/831673/nousoleku-andmine",
+            "https://dokumendiregistrid.karlerss.com/dokumendid/817950/eksperthinnang-nr-0007-25-sa-malvaste-kabel"
+          ],
+          "result": "The first-party merger notice and later Kõrgessaare refounding announcement trace the original Kõrgessaare/Puski parish through its merger into Hiiumaa and return as the Puski congregation in 2023. The church's live site and current register give the current title, exact address and direct contact. Puski remains in restoration, so don't assert a regular service schedule. Correct the old Luidja congregation record in place and publish the verified connected Malvaste chapel separately."
+        },
+        {
+          "scope": "Setomaa",
+          "sources": [
+            "https://www.eoc.ee/fr/eglise-orthodoxe-destonie/structure/",
+            "https://www.eoc.ee/wp-content/uploads/2025/07/metropoolia_107_SUVI_varviline.pdf#page=24",
+            "https://kogukond.setomaa.ee/sundmused-setomaal/2026/7",
+            "https://kogukond.setomaa.ee/?id=sundmused-setomaal&item1_id=4&item_id=2025"
+          ],
+          "result": "Orthodox Church of Estonia identifies these named village chapels in its Tallinn archdiocese. The independent current local church calendar verifies worship at each. Obinitsa parish was identified as the Serga chapel custodian by the local restoration record. Miikse and Pelsi are paired by annual liturgies in 2024-2026. Use bishopric parenting for the other three without assigning an unverified parish. The French diocesan list calls Uusvada apostle Peter, while Setomaa's heritage study calls it Nahtsi/Anastasia and its 2026 calendar says it observes Nahtsipäiv. Publish the local place-name title without selecting a dedication."
+        },
+        {
+          "scope": "Other Setomaa leads",
+          "sources": [
+            "https://kogukond.setomaa.ee/sundmused-setomaal/2934/teenistus/",
+            "https://www.eoc.ee/uudised-teated/jumalateenistused-kirikuaasta-lopuni/",
+            "https://ctc.ee/peipsimaa/e-kaart-parandirada/seto-keele-rada"
+          ],
+          "result": "Hold the Obinitsa tsässon pending confirmation of a specific current service physically in the village chapel. A December 2026 diary title says tsässon but its description explicitly says the separate parish church. Hold Lüübnitsa pending reconciliation of a historical demolished chapel and the worship destination printed in the 2024 church schedule. Additional active chapels are being matched to distinct sources."
+        }
+      ]
+    },
+    "ee-ekok-moscow-worship-sites": {
+      "v": 1,
+      "country": "EE",
+      "checked": "2026-12-16",
+      "scope": "Estonian Orthodox Christian Church and Moscow stauropegic bodies, checked separately from the Estonian Apostolic Orthodox Church.",
+      "findings": [
+        {
+          "id": "ee-nevsky-stauropegic",
+          "reason": "The cathedral's own contact block prints its own phone and email next to the current Lossi plats visitor location. The same page also shows a bank address and these use separate labels.",
+          "urls": [
+            "https://nevskysobor.ee/"
+          ]
+        },
+        {
+          "id": "ee-puehtitsa-monastery",
+          "reason": "The convent lists its own switchboard and published mailbox. The patriarchal directory repeats both.",
+          "urls": [
+            "https://www.puhtitsa.ee/index.php/palomnikam/kontakt",
+            "https://www.puhtitsa.ee/",
+            "https://sprav.moseparh.ru/org/728"
+          ]
+        },
+        {
+          "id": "ee-ekok-hram-pokrova-presvyatoj-bogorodiczy-nina",
+          "reason": "Same active congregation is the registrant of the address, mobile and email in the public register's Contacts section. Registry card masks email in text readback, but two distinct public business mirrors identify it. The former domain ninajumalaema.ee expired 2021 and was left out.",
+          "urls": [
+            "https://et.orthodox.ee/parishes/hram-pokrova-presvyatoj-bogorodiczy-nina/",
+            "https://ariregister.rik.ee/eng/company/80202551",
+            "https://www.inforegister.ee/en/80202551-MOSKVA-PATRIARHAADI-EESTI-OIGEUSU-KIRIKU-NINA-JUMALAEMA-KAITSMISE-KOGUDUS-MTU/",
+            "https://www.e-krediidiinfo.ee/80202551-MOSKVA-PATRIARHAADI-EESTI-%C3%95IGEUSU-KIRIKU-NINA-JUMALAEMA-KAITSMISE-KOGUDUS"
+          ]
+        },
+        {
+          "id": "ee-ekok-hram-v-chest-svyatyh-ravnoapostolnyh-konstantina-i-eleny-yaama",
+          "reason": "Official church card distinguishes the new 2017 temple from Saint Nicholas Church. The active church is confirmed in Jaama only. The cemetery discussion is historical and no street number was applied to the replacement.",
+          "urls": [
+            "https://ru.orthodox.ee/parishes/hram-v-chest-svyatyh-ravnoapostolnyh-konstantina-i-eleny-yaama/",
+            "https://www.nikolskihram.com/"
+          ]
+        },
+        {
+          "ids": [
+            "ee-puehtitsa-vasknarva-skete",
+            "ee-puehtitsa-vasknarva-elijah-church"
+          ],
+          "reason": "Patriarchal directory gives current precise affiliation and postal village, listing the actual church separately. Estonian Orthodox Christian Church documents customary 2026 Divine Liturgy within this church, followed by the outdoor procession. Municipal report confirms the complex in the village centre. No direct public phone or email verified.",
+          "urls": [
+            "https://sprav.moseparh.ru/org/1089",
+            "https://ru.orthodox.ee/news/sostoyalsya-krestnyj-hod-iz-ilinskogo-skita-v-vasknarve-v-pyuhticzkij-monastyr/",
+            "https://www.alutagusevald.ee/sites/default/files/documents/2026-05/0_2019.12.18_Vasknarva_KP_seletuskiri.pdf#page=9"
+          ]
+        },
+        {
+          "ids": [
+            "ee-puehtitsa-dormition-cathedral",
+            "ee-puehtitsa-baptismal-church",
+            "ee-puehtitsa-alexius-barbara-church"
+          ],
+          "reason": "First-party listing identifies separate buildings. Confirmed cathedral service in August 2026, ongoing use of the baptistery for baptisms and December 2026 Liturgy planned at the infirmary church. Compound address only. No direct public phone or email verified.",
+          "urls": [
+            "https://puhtitsa.ee/index.php/monastyr/khramy-monastyrya",
+            "https://sprav.moseparh.ru/org/728",
+            "https://puhtitsa.ee/index.php/palomnikam/kreshchenie-v-monastyre",
+            "https://www.puhtitsa.ee/index.php/palomnikam/raspisanie-bogosluzhenij",
+            "https://www.youtube.com/watch?v=B7Po6nOrAdE"
+          ]
+        }
+      ],
+      "held": [
+        {
+          "name": "Other churches of Pühtitsa and the second church of Vasknarva",
+          "reason": "Official records identify buildings and titular feasts, without clearly providing current recurring public attendance for the refectory, cemetery, Saint Sergius and Burning Bush churches in this pass.",
+          "urls": [
+            "https://puhtitsa.ee/index.php/monastyr/khramy-monastyrya",
+            "https://sprav.moseparh.ru/org/728",
+            "https://sprav.moseparh.ru/org/1089"
+          ]
+        },
+        {
+          "name": "Narva three uncontacted institutions",
+          "reason": "The official active church cards establish the worship sites. Contact numbers elsewhere for neighbouring parishes were not attributed to these specific sites.",
+          "urls": [
+            "https://ru.orthodox.ee/parishes/"
+          ]
+        }
+      ]
+    }
   }
 }

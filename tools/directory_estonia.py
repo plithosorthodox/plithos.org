@@ -21,6 +21,18 @@ ESTONIA_CHURCH_STRUCTURE = (
 
 
 ENGLISH_NAMES = {
+    "ee-eaok-tallinn-hieromartyr-platon-chapel": "Chapel of the Hieromartyr Platon in Tallinn",
+    "ee-eaok-malvaste-prophet-elijah-chapel": "Chapel of the Prophet Elijah in Malvaste",
+    "ee-eaok-kuigo-pentecost-chapel": "Pentecost Chapel in Kuigõ",
+    "ee-eaok-kullatuva-saint-anastasia-chapel": "Chapel of Saint Anastasia in Küllätüvä",
+    "ee-eaok-serga-saint-anastasia-chapel": "Chapel of Saint Anastasia in Serga",
+    "ee-eaok-uusvada-chapel": "Chapel in Uusvada",
+    "ee-eaok-pelsi-saint-anna-chapel": "Chapel of Righteous Anna in Pelsi",
+    "ee-puehtitsa-vasknarva-skete": "Elijah Skete of Pühtitsa Convent in Vasknarva",
+    "ee-puehtitsa-vasknarva-elijah-church": "Church of the Prophet Elijah in Vasknarva",
+    "ee-puehtitsa-dormition-cathedral": "Dormition Cathedral of Pühtitsa Convent",
+    "ee-puehtitsa-baptismal-church": "Baptismal Church of Saint John the Forerunner and Hieromartyr Isidore of Yuryev",
+    "ee-puehtitsa-alexius-barbara-church": "Church of Saint Alexius and Great Martyr Barbara at Pühtitsa Convent",
     "ee-eaok-priipalu-puha-vassili-suure-kirik": "Parish of Saint Basil the Great in Priipalu",
     "ee-eaok-vandra-apostlite-peetruse-pauluse-kogudus": "Parish of the Holy Apostles Peter and Paul in Vändra",
     "ee-eaok-velise-ristija-johannese-kogudus": "Parish of Saint John the Baptist in Velise",
@@ -35,7 +47,7 @@ ENGLISH_NAMES = {
     "ee-eaok-laatre-puhavaimu-kirik": "Parish of the Holy Spirit in Laatre",
     "ee-eaok-laanemetsa-peeter-pauli-kirik": "Parish of the Holy Apostles Peter and Paul in Laanemetsa",
     "ee-eaok-kahri-peaingel-miikaeli-kogudus": "Parish of the Archangel Michael in Kähri",
-    "ee-eaok-korgessaare-kristuse-sundimise-kogudus": "Parish of the Nativity of Christ in Kõrgessaare",
+    "ee-eaok-korgessaare-kristuse-sundimise-kogudus": "Parish of the Nativity of Christ in Puski (Kõrgessaare)",
     "ee-eaok-obinitsa-issanda-muutmise-kogudus": "Parish of the Transfiguration of the Lord in Obinitsa",
     "ee-eaok-saatse-puha-paraskeva-kogudus": "Parish of Saint Paraskeva in Saatse",
     "ee-eaok-hiiumaa-jumalasunnitaja-sundimise-kogudus": "Parish of the Nativity of the Mother of God in Hiiumaa",
@@ -353,6 +365,197 @@ DIRECT_RUSSIA_ROWS = [
 ]
 
 
+WORSHIP_ROWS = (
+    {
+        'id': 'ee-eaok-tallinn-hieromartyr-platon-chapel',
+        'name': 'Chapel of the Hieromartyr Platon in Tallinn',
+        'local': 'Piiskopmärter Platoni kabel',
+        'parent': 'ee-tallinn',
+        'seat': 'Tallinn',
+        'kind': 'parish',
+        'rank': 'Chapel',
+        'country': 'EE',
+        'address': ['Püha Platoni nimeline kirikukeskus', 'Wismari 32', '10136 Tallinn'],
+        'sources': ['https://www.eoc.ee/eesti-apostlik-oigeusu-kirik/meie-inimesed/kirikukeskus/',
+         'https://orthodoxa.org/EE/estonieEE/clergeparoisses/clergeEE.htm'],
+        'checked': '2026-12-16',
+        'services': ['palvused esmaspäevast reedeni kell 10:00 ja kell 16:00'],
+    },
+    {
+        'id': 'ee-eaok-malvaste-prophet-elijah-chapel',
+        'name': 'Chapel of the Prophet Elijah in Malvaste',
+        'local': 'Malvaste prohvet Eelija kabel',
+        'parent': 'ee-eaok-korgessaare-kristuse-sundimise-kogudus',
+        'seat': 'Malvaste',
+        'kind': 'parish',
+        'rank': 'Chapel',
+        'country': 'EE',
+        'address': ['Kabeliaia tee, Malvaste kalmistu', 'Malvaste küla, Hiiumaa vald'],
+        'sources': ['https://www.kirik-hiiumaal.ee/kuriste-jumalasunnitaja-sundimise-kirik/malvaste-prohvet-eelija-kabel',
+         'https://dokumendiregistrid.karlerss.com/dokumendid/831673/nousoleku-andmine',
+         'https://dokumendiregistrid.karlerss.com/dokumendid/817950/eksperthinnang-nr-0007-25-sa-malvaste-kabel'],
+        'checked': '2026-12-16',
+        'site': 'https://www.kirik-hiiumaal.ee/kuriste-jumalasunnitaja-sundimise-kirik/malvaste-prohvet-eelija-kabel',
+    },
+    {
+        'id': 'ee-eaok-kuigo-pentecost-chapel',
+        'name': 'Pentecost Chapel in Kuigõ',
+        'local': 'Kuigõ tsässon',
+        'parent': 'ee-tallinn',
+        'seat': 'Kuigõ',
+        'kind': 'parish',
+        'rank': 'Chapel',
+        'country': 'EE',
+        'address': ['Kuigõ küla, Setomaa vald', 'Võru maakond'],
+        'sources': ['https://www.eoc.ee/fr/eglise-orthodoxe-destonie/structure/',
+         'https://kogukond.setomaa.ee/sundmused-setomaal/2892/teenistus/',
+         'https://www.muinsuskaitseamet.ee/sites/default/files/documents/2025-07/%C3%95igeusu%20ehitusp%C3%A4randi%20anal%C3%BC%C3%BCs%2C%20autor%20Leele%20V%C3%A4lja.pdf#page=144'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'ee-eaok-kullatuva-saint-anastasia-chapel',
+        'name': 'Chapel of Saint Anastasia in Küllätüvä',
+        'local': 'Küllätüvä Nahtsi tsässon',
+        'parent': 'ee-tallinn',
+        'seat': 'Küllätüvä',
+        'kind': 'parish',
+        'rank': 'Chapel',
+        'country': 'EE',
+        'address': ['Küllätüvä küla, Setomaa vald', 'Võru maakond'],
+        'sources': ['https://www.eoc.ee/fr/eglise-orthodoxe-destonie/structure/',
+         'https://kogukond.setomaa.ee/sundmused-setomaal/2926/teenistus/',
+         'https://www.muinsuskaitseamet.ee/sites/default/files/documents/2025-07/%C3%95igeusu%20ehitusp%C3%A4randi%20anal%C3%BC%C3%BCs%2C%20autor%20Leele%20V%C3%A4lja.pdf#page=143'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'ee-eaok-serga-saint-anastasia-chapel',
+        'name': 'Chapel of Saint Anastasia in Serga',
+        'local': 'Serga tsässon',
+        'parent': 'ee-eaok-obinitsa-issanda-muutmise-kogudus',
+        'seat': 'Serga',
+        'kind': 'parish',
+        'rank': 'Chapel',
+        'country': 'EE',
+        'address': ['65334 Serga küla, Setomaa vald', 'Võru maakond'],
+        'sources': ['https://kogukond.setomaa.ee/sundmused-setomaal/2932/teenistus/',
+         'https://kogukond.setomaa.ee/teemaveeb/sef/edulood/serga-tsassona-katus',
+         'https://www.visitsetomaa.ee/et/vaatamisvaarsused/62/serga-ts%C3%A4sson'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'ee-eaok-uusvada-chapel',
+        'name': 'Chapel in Uusvada',
+        'local': 'Uusvada tsässon',
+        'parent': 'ee-tallinn',
+        'seat': 'Uusvada',
+        'kind': 'parish',
+        'rank': 'Chapel',
+        'country': 'EE',
+        'address': ['Uusvada küla, Setomaa vald', 'Võru maakond'],
+        'sources': ['https://www.eoc.ee/fr/eglise-orthodoxe-destonie/structure/',
+         'https://kogukond.setomaa.ee/sundmused-setomaal/2929/teenistus/',
+         'https://setomaa.ee/wp-content/uploads/2025/05/Miljooalade-uuring-1.pdf#page=48'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'ee-eaok-pelsi-saint-anna-chapel',
+        'name': 'Chapel of Righteous Anna in Pelsi',
+        'local': 'Pelsi püha õiglase Anna tsässon',
+        'parent': 'ee-eaok-meeksi-ristija-johannese-kogudus',
+        'seat': 'Pelsi',
+        'kind': 'parish',
+        'rank': 'Chapel',
+        'country': 'EE',
+        'address': ['Pelsi küla, Setomaa vald', 'Võru maakond'],
+        'sources': ['https://www.eoc.ee/fr/eglise-orthodoxe-destonie/structure/',
+         'https://kogukond.setomaa.ee/sundmused-setomaal/2865/teenistus/',
+         'https://setomaa.ee/wp-content/uploads/2025/05/UP_Lisa_2_UlevaadeVallast-2.pdf#page=100'],
+        'checked': '2026-12-16',
+    },
+)
+
+
+DIRECT_RUSSIA_ROWS.extend([
+    {
+        'id': 'ee-puehtitsa-vasknarva-skete',
+        'name': 'Elijah Skete of Pühtitsa Convent in Vasknarva',
+        'local': 'Ильинский скит Пюхтицкого монастыря в Васкнарве',
+        'parent': 'ee-puehtitsa-monastery',
+        'seat': 'Vasknarva',
+        'kind': 'monastery',
+        'rank': 'Skete',
+        'country': 'EE',
+        'address': ['41007 Vasknarva küla, Alutaguse vald', 'Ida-Viru maakond'],
+        'sources': ['https://sprav.moseparh.ru/org/1089',
+         'https://ru.orthodox.ee/news/sostoyalsya-krestnyj-hod-iz-ilinskogo-skita-v-vasknarve-v-pyuhticzkij-monastyr/',
+         'https://www.alutagusevald.ee/sites/default/files/documents/2026-05/0_2019.12.18_Vasknarva_KP_seletuskiri.pdf#page=9'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'ee-puehtitsa-vasknarva-elijah-church',
+        'name': 'Church of the Prophet Elijah in Vasknarva',
+        'local': 'Храм пророка Божия Илии',
+        'parent': 'ee-puehtitsa-vasknarva-skete',
+        'seat': 'Vasknarva',
+        'kind': 'parish',
+        'rank': 'Church',
+        'country': 'EE',
+        'address': ['41007 Vasknarva küla, Alutaguse vald', 'Ida-Viru maakond'],
+        'sources': ['https://sprav.moseparh.ru/org/1089',
+         'https://ru.orthodox.ee/news/sostoyalsya-krestnyj-hod-iz-ilinskogo-skita-v-vasknarve-v-pyuhticzkij-monastyr/',
+         'https://www.alutagusevald.ee/sites/default/files/documents/2026-05/0_2019.12.18_Vasknarva_KP_seletuskiri.pdf#page=9'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'ee-puehtitsa-dormition-cathedral',
+        'name': 'Dormition Cathedral of Pühtitsa Convent',
+        'local': 'Успенский собор Пюхтицкого монастыря',
+        'parent': 'ee-puehtitsa-monastery',
+        'seat': 'Kuremäe',
+        'kind': 'parish',
+        'rank': 'Cathedral',
+        'country': 'EE',
+        'address': ['Pühtitsa klooster', '41201 Kuremäe küla, Alutaguse vald', 'Ida-Viru maakond'],
+        'sources': ['https://puhtitsa.ee/index.php/monastyr/khramy-monastyrya',
+         'https://sprav.moseparh.ru/org/728',
+         'https://www.youtube.com/watch?v=B7Po6nOrAdE'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'ee-puehtitsa-baptismal-church',
+        'name': 'Baptismal Church of Saint John the Forerunner and Hieromartyr Isidore of Yuryev',
+        'local': 'Крестильная церковь во имя Иоанна Предтечи и священномученика Исидора Юрьевского',
+        'parent': 'ee-puehtitsa-monastery',
+        'seat': 'Kuremäe',
+        'kind': 'parish',
+        'rank': 'Church',
+        'country': 'EE',
+        'address': ['Pühtitsa klooster', '41201 Kuremäe küla, Alutaguse vald', 'Ida-Viru maakond'],
+        'sources': ['https://puhtitsa.ee/index.php/monastyr/khramy-monastyrya',
+         'https://sprav.moseparh.ru/org/728',
+         'https://puhtitsa.ee/index.php/palomnikam/kreshchenie-v-monastyre'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'ee-puehtitsa-alexius-barbara-church',
+        'name': 'Church of Saint Alexius and Great Martyr Barbara at Pühtitsa Convent',
+        'local': 'Храм святителя Алексия, митрополита Московского, и великомученицы Варвары',
+        'parent': 'ee-puehtitsa-monastery',
+        'seat': 'Kuremäe',
+        'kind': 'parish',
+        'rank': 'Church',
+        'country': 'EE',
+        'address': ['Pühtitsa klooster', '41201 Kuremäe küla, Alutaguse vald', 'Ida-Viru maakond'],
+        'sources': ['https://puhtitsa.ee/index.php/monastyr/khramy-monastyrya',
+         'https://sprav.moseparh.ru/org/728',
+         'https://www.puhtitsa.ee/index.php/palomnikam/raspisanie-bogosluzhenij'],
+        'checked': '2026-12-16',
+    },
+])
+for _row in DIRECT_RUSSIA_ROWS:
+    _row.update(CONTACTS.get(_row["id"], {}))
+
+
 def clean(row):
     out = {key: value for key, value in row.items()
            if value not in (None, "", [])}
@@ -372,8 +575,8 @@ def clean(row):
 
 
 def build():
-    source_rows = eaok_rows() + ekok_rows()
-    if CONTACTS.keys() - {row["id"] for row in source_rows}:
+    source_rows = eaok_rows() + ekok_rows() + list(WORSHIP_ROWS)
+    if CONTACTS.keys() - {row["id"] for row in source_rows + DIRECT_RUSSIA_ROWS}:
         raise ValueError("Estonia contact review references unknown locations")
     for row in source_rows:
         row.update(CONTACTS.get(row["id"], {}))
@@ -388,13 +591,15 @@ def build():
         "ee-tallinn", "ee-tartu", "ee-parnu-saare",
         "ekok-tallinn", "ekok-narva")}
     seen = set(grouped)
+    branch_of = {parent: parent for parent in grouped}
     for source in source_rows:
         row = clean(source)
         row_id = row.get("id")
         parent = row.get("parent")
+        branch = branch_of.get(parent)
         if not row_id or row_id in seen:
             raise ValueError("duplicate or missing id: %s" % row_id)
-        if parent not in grouped:
+        if branch is None:
             raise ValueError("%s hangs off unknown parent %s" % (row_id, parent))
         if row.get("kind") not in {"parish", "monastery"}:
             raise ValueError("%s has unsupported kind" % row_id)
@@ -402,9 +607,10 @@ def build():
             raise ValueError("%s lacks its Estonian source identity" % row_id)
         row["name"] = ENGLISH_NAMES[row_id]
         seen.add(row_id)
-        grouped[parent].append(row)
+        branch_of[row_id] = branch
+        grouped[branch].append(row)
     expected = {
-        "ee-tallinn": 28,
+        "ee-tallinn": 35,
         "ee-tartu": 20,
         "ee-parnu-saare": 27,
         "ekok-tallinn": 22,
@@ -485,8 +691,10 @@ def main():
         for error in errors:
             print(error, file=sys.stderr)
         return 1
-    print("Estonia branches: 5 parents, 111 parishes, 2 monasteries; "
-          "2 direct Moscow bodies exported for central integration")
+    print("Estonia branches: %d parents, %d locations; "
+          "%d direct Moscow bodies exported for central integration" %
+          (len(payloads), sum(len(p["rows"]) for p in payloads.values()),
+           len(DIRECT_RUSSIA_ROWS)))
     return 0
 
 

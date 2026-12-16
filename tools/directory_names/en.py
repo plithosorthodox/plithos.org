@@ -941,6 +941,7 @@ NAMES = {
     "mk-australia-sydney": u"Diocese of Australia and Sydney",
     "mk-europe": u"Diocese of Europe",
     "pl-rio-recife": u"Missionary Diocese of Rio de Janeiro and Olinda-Recife",
+    "an-scandinavia": "Antiochian Vicariate of Sweden and the Scandinavian Countries",
     "an-moscow-metochion": u"The Antiochian Metochion in Moscow, Russia",
     "ocu-bila-tserkva": u"Bila Tserkva Eparchy",
     "ocu-chernivtsi-khotyn": u"Chernivtsi-Khotyn Eparchy",
@@ -4002,3 +4003,18 @@ SEATS.update({place: place for place in (
     "Trondheim",
     "Tórshavn",
 )})
+
+# Verified Estonian locality spellings.
+SEATS.update({place: place for place in (
+    "Kuigõ",
+    "Kuremäe",
+    "Küllätüvä",
+    "Malvaste",
+    "Pelsi",
+    "Puski",
+    "Serga",
+    "Uusvada",
+    "Vasknarva",
+)})
+
+SEATS.setdefault("Södertälje", "Södertälje")

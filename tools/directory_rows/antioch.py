@@ -298,4 +298,19 @@ ROWS = [
       sources=["https://antiochpatriarchate.org/en/category/"
                "his-eminence-the-most-reverend-niphon-metropolitan-of-shahba/"
                "155/", AN]),
+
+ # The Patriarchate places the vicar's postal office at the Annunciation
+ # church. The vicariate roster also includes the named parishes in Norway.
+ dict(id="an-scandinavia", parent="antioch",
+      name="Antiochian Vicariate of Sweden and the Scandinavian Countries",
+      rank="Vicariate",
+      local="Antiokias grekisk-ortodoxa patriarkat i Skandinavien",
+      seat="Södertälje", country="SE", checked="2026-12-16",
+      address=["Nyköpingsvägen 20", "151 32 Södertälje"],
+      site="https://antiokia.se/vara-forsamlingar/",
+      sources=[
+          "https://antiochpatriarchate.org/en/patriarchate-news-en/"
+          "antiochian-vicariates-and-representatives-of-his-beatitude/",
+          "https://antiokia.se/vara-forsamlingar/",
+      ]),
 ]

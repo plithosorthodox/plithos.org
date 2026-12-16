@@ -561,83 +561,83 @@ ROWS = {
             site=MACEDONIAN_GOTHENBURG,
         ),
     ],
-    "antioch": [
+    "an-scandinavia": [
         row(
-            "se-antioch-sodertalje-annunciation-cathedral", "antioch",
+            "se-antioch-sodertalje-annunciation-cathedral", "an-scandinavia",
             "Annunciation of the Mother of God Cathedral Parish in Sodertalje",
             "Jungfru Marie Bebådelses ortodoxa församling",
             ["Nyköpingsvägen 20", "151 32 Södertälje"],
             [ANTIOCH_SWEDEN, ANTIOCH_CENTRAL], rank="Cathedral Parish",
         ),
         row(
-            "se-antioch-upplands-vasby-john-damascus", "antioch",
+            "se-antioch-upplands-vasby-john-damascus", "an-scandinavia",
             "Saint John of Damascus Parish in Upplands Vasby",
             "Helige Johannes av Damaskus", ["Upplands Väsby"],
             [ANTIOCH_SWEDEN, ANTIOCH_CENTRAL],
         ),
         row(
-            "se-antioch-norrkoping-saint-george", "antioch",
+            "se-antioch-norrkoping-saint-george", "an-scandinavia",
             "Saint George Parish in Norrkoping", "Helige Georgios i Norrköping",
             ["Borgs kyrka", "605 97 Norrköping"],
             [ANTIOCH_SWEDEN, ANTIOCH_CENTRAL],
         ),
         row(
-            "se-antioch-motala-saint-nicholas", "antioch",
+            "se-antioch-motala-saint-nicholas", "an-scandinavia",
             "Saint Nicholas Parish in Motala", "Helige Nikolaos i Motala",
             ["Motala"], [ANTIOCH_SWEDEN, ANTIOCH_CENTRAL],
         ),
         row(
-            "se-antioch-orebro-saint-basil", "antioch",
+            "se-antioch-orebro-saint-basil", "an-scandinavia",
             "Saint Basil Parish in Orebro", "Helige Basileios i Örebro",
             ["Sturegatan 9", "Örebro"], [ANTIOCH_SWEDEN, ANTIOCH_CENTRAL],
         ),
         row(
-            "se-antioch-eskilstuna-saint-demetrius", "antioch",
+            "se-antioch-eskilstuna-saint-demetrius", "an-scandinavia",
             "Saint Demetrius Parish in Eskilstuna", "Helige Demetrios i Eskilstuna",
             ["Eskilstuna"], [ANTIOCH_SWEDEN, ANTIOCH_CENTRAL],
         ),
         row(
-            "se-antioch-nykoping-resurrection", "antioch",
+            "se-antioch-nykoping-resurrection", "an-scandinavia",
             "Resurrection of Christ Parish in Nykoping", "Kristi Uppståndelse i Nyköping",
             ["Nyköping"], [ANTIOCH_SWEDEN, ANTIOCH_CENTRAL],
         ),
         row(
-            "se-antioch-gavle-prophet-elijah", "antioch",
+            "se-antioch-gavle-prophet-elijah", "an-scandinavia",
             "Prophet Elijah Parish in Gavle", "Helige Profeten Elias i Gävle",
             ["Forellplan 3", "806 31 Gävle"], [ANTIOCH_SWEDEN, ANTIOCH_CENTRAL],
         ),
         row(
-            "se-antioch-trollhattan-peter-paul", "antioch",
+            "se-antioch-trollhattan-peter-paul", "an-scandinavia",
             "Saints Peter and Paul Parish in Trollhattan",
             "Helige Petrus och Paulus i Trollhättan", ["Trollhättan"],
             [ANTIOCH_SWEDEN, ANTIOCH_CENTRAL],
         ),
         row(
-            "se-antioch-jonkoping-andrew-crete", "antioch",
+            "se-antioch-jonkoping-andrew-crete", "an-scandinavia",
             "Saint Andrew of Crete Parish in Jonkoping",
             "Helige Andreas av Kreta i Jönköping", ["Jönköping"],
             [ANTIOCH_SWEDEN, ANTIOCH_CENTRAL],
         ),
         row(
-            "se-antioch-gothenburg-saint-demetrius", "antioch",
+            "se-antioch-gothenburg-saint-demetrius", "an-scandinavia",
             "Saint Demetrius Parish in Gothenburg", "Helige Dimitrios i Göteborg",
             ["Göteborg"], [ANTIOCH_SWEDEN, ANTIOCH_CENTRAL],
         ),
         row(
-            "se-antioch-gothenburg-resurrection", "antioch",
+            "se-antioch-gothenburg-resurrection", "an-scandinavia",
             "Resurrection of Christ Parish in Gothenburg",
             "Kristi Uppståndelses Ortodoxa församling",
             ["Sankt Matteus kapell and Sveti Stefan Dečanski", "Göteborg"],
             [ANTIOCH_SWEDEN, ANTIOCH_CENTRAL], site="https://kristiuppstandelse.se/",
         ),
         row(
-            "se-antioch-uddevalla-theophany", "antioch",
+            "se-antioch-uddevalla-theophany", "an-scandinavia",
             "Holy Theophany Parish in Uddevalla", "Heliga Teofania i Uddevalla",
             ["Vargstigen 3", "451 54 Uddevalla"],
             [ANTIOCH_SWEDEN, ANTIOCH_CENTRAL],
         ),
         row(
-            "se-antioch-hammaro-saint-olav", "antioch",
+            "se-antioch-hammaro-saint-olav", "an-scandinavia",
             "Saint Olav Parish in Hammaro and Karlstad",
             "Helige Olavs Ortodoxa Församling",
             ["Bärstavägen 1", "663 41 Hammarö"],
@@ -838,10 +838,10 @@ ROWS["sr-scandinavia"].extend([
     ),
 ])
 
-ROWS["antioch"].extend([
+ROWS["an-scandinavia"].extend([
     {
         'id': 'se-antioch-linkoping-sigfrid-rafael',
-        'parent': 'antioch',
+        'parent': 'an-scandinavia',
         'country': 'SE',
         'kind': 'parish',
         'rank': 'Parish',
@@ -850,14 +850,14 @@ ROWS["antioch"].extend([
         'seat': 'Linköping',
         'checked': '2026-12-16',
         'sources': ['https://antiokia.se/vara-forsamlingar/', 'https://antiokia.se/vart-prasterskap/'],
-        'site_of': 'antioch',
+        'site_of': 'an-scandinavia',
         'emails': ['elia.neamah@antiokia.se'],
         'contact_checked': '2026-12-16',
         'contact_sources': ['https://antiokia.se/vara-forsamlingar/', 'https://antiokia.se/vart-prasterskap/'],
     },
     {
         'id': 'se-antioch-skovde-saint-george',
-        'parent': 'antioch',
+        'parent': 'an-scandinavia',
         'country': 'SE',
         'kind': 'parish',
         'rank': 'Parish',
@@ -866,7 +866,7 @@ ROWS["antioch"].extend([
         'seat': 'Skövde',
         'checked': '2026-12-16',
         'sources': ['https://antiokia.se/vara-forsamlingar/', 'https://antiokia.se/vart-prasterskap/'],
-        'site_of': 'antioch',
+        'site_of': 'an-scandinavia',
         'emails': ['alishah.khishah@antiokia.se'],
         'contact_checked': '2026-12-16',
         'contact_sources': ['https://antiokia.se/vara-forsamlingar/', 'https://antiokia.se/vart-prasterskap/'],
@@ -889,7 +889,7 @@ ENGLISH_NAMES = {
 
 
 EXPECTED = {
-    "antioch": 16,
+    "an-scandinavia": 16,
     "bg-western-central-europe": 3,
     "ep-sweden": 12,
     "georgia": 2,

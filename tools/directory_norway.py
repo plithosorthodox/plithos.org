@@ -919,10 +919,10 @@ ROWS["ro-northern-europe"].extend([
 ])
 
 
-ROWS["antioch"] = [
+ROWS["an-scandinavia"] = [
     {
         'id': 'no-antioch-oslo-transfiguration',
-        'parent': 'antioch',
+        'parent': 'an-scandinavia',
         'country': 'NO',
         'kind': 'parish',
         'rank': 'Parish',
@@ -931,14 +931,14 @@ ROWS["antioch"] = [
         'seat': 'Oslo',
         'checked': '2026-12-16',
         'sources': ['https://antiokia.se/vara-forsamlingar/', 'https://antiokia.se/vart-prasterskap/'],
-        'site_of': 'antioch',
+        'site_of': 'an-scandinavia',
         'emails': ['paisios.yazgi@antiokia.se'],
         'contact_checked': '2026-12-16',
         'contact_sources': ['https://antiokia.se/vara-forsamlingar/', 'https://antiokia.se/vart-prasterskap/'],
     },
     {
         'id': 'no-antioch-trondheim-nativity',
-        'parent': 'antioch',
+        'parent': 'an-scandinavia',
         'country': 'NO',
         'kind': 'parish',
         'rank': 'Parish',
@@ -947,7 +947,7 @@ ROWS["antioch"] = [
         'seat': 'Trondheim',
         'checked': '2026-12-16',
         'sources': ['https://antiokia.se/vara-forsamlingar/', 'https://antiokia.se/vart-prasterskap/'],
-        'site_of': 'antioch',
+        'site_of': 'an-scandinavia',
         'emails': ['paisios.yazgi@antiokia.se'],
         'contact_checked': '2026-12-16',
         'contact_sources': ['https://antiokia.se/vara-forsamlingar/', 'https://antiokia.se/vart-prasterskap/'],
@@ -972,7 +972,7 @@ ENGLISH_NAMES = {
 }
 
 EXPECTED = {
-    "antioch": 2,
+    "an-scandinavia": 2,
     "bg-western-central-europe": 1,
     "ep-sweden": 9,
     "mk-europe": 1,
