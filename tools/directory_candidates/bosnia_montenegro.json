@@ -6562,6 +6562,281 @@
           ]
         }
       ]
+    },
+    "ba-bihac-petrovac-monasteries": {
+      "checked": "2026-12-16",
+      "counts": {
+        "existing_monasteries_reviewed": 9,
+        "verified_location": 9,
+        "verified_contacts": 9,
+        "distinct_phones": 11,
+        "distinct_emails": 8,
+        "own_websites": 1
+      },
+      "notes": [
+        "The diocesan address book names a monastery separately for each of nine records. Street, phones and emails come from those individual monastery sections.",
+        "Klisina's own website and contact page are live and use postal code 79101 and man.klisina@gmail.com. The diocesan directory uses the general Prijedor postcode 79000 and separately publishes the monastery's manastirklisina@blic.net. Both addresses are explicitly displayed for the monastery. The diocese displays +387 65 394 241 in the abbot's staff profile and for Milanovac and Gubin, not in Klisina's monastery contact box.",
+        "Rmanj's former independent domain redirects to an unrelated Japanese compliance website. Treskavac's two historical domains fail DNS. No active replacement for those domains was verified.",
+        "Gubin's monastery was formally established in 2025 at the existing Dormition church. Both listed phone numbers come from Gubin's dedicated block. No separate phone or email was inferred from the parish office.",
+        "Medna's monastery published postal code 70267 in its own block is retained. The distinct Medna parish church uses its current parish priest's contacts.",
+        "The +381 Serbian mobile number for Glogovac is published alongside the Bosnian landline in the diocesan monastery entry."
+      ],
+      "direct_sources": [
+        {
+          "id": "ba-sr-bp-monastery-manastir-rmanj",
+          "fields": [
+            "seat",
+            "address",
+            "phones",
+            "emails"
+          ],
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/adresar/",
+            "https://www.eparhijabihackopetrovacka.org/spomen-prenosa-mostiju-svetog-nikolaja-mirlikijskog-cudotvorca-proslavljen-u-manastiru-rmnju/",
+            "https://bihac.ba/obilazak/manastir-rmanj"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-monastery-manastir-glogovac",
+          "fields": [
+            "seat",
+            "address",
+            "phones",
+            "emails"
+          ],
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/adresar/",
+            "https://turizamsipovo.ba/kulturno-istorijsko-naslijede/",
+            "https://lat.rtrs.tv/vijesti/vijest.php?id=648652"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-monastery-manastir-klisina",
+          "fields": [
+            "seat",
+            "address",
+            "phones",
+            "emails",
+            "site"
+          ],
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/adresar/",
+            "https://www.manastirklisina.com/o-nama/kontakt/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-monastery-manastir-veselinje",
+          "fields": [
+            "seat",
+            "address",
+            "phones",
+            "emails"
+          ],
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/adresar/",
+            "https://www.eparhijabihackopetrovacka.org/malovaskrsnji-sabor-u-manastiru-veselinje/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-monastery-manastir-treskavac",
+          "fields": [
+            "seat",
+            "address",
+            "phones",
+            "emails"
+          ],
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/adresar/",
+            "https://www.eparhijabihackopetrovacka.org/svetoarhangelski-manastir-treskavac/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-monastery-manastir-medna",
+          "fields": [
+            "seat",
+            "address",
+            "phones",
+            "emails"
+          ],
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/adresar/",
+            "https://www.eparhijabihackopetrovacka.org/liturgijski-proslavljena-slava-manastira-medna/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-monastery-manastir-milanovac",
+          "fields": [
+            "seat",
+            "address",
+            "phones"
+          ],
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/adresar/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-monastery-manastir-sokolovo",
+          "fields": [
+            "seat",
+            "address",
+            "phones",
+            "emails"
+          ],
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/adresar/",
+            "https://www.eparhijabihackopetrovacka.org/petrovdan-i-osvecenje-zvona-u-manastiru-sokolovo/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-monastery-manastir-gubin",
+          "fields": [
+            "seat",
+            "address",
+            "phones"
+          ],
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/adresar/",
+            "https://www.eparhijabihackopetrovacka.org/praznik-nerukotvorenog-obraza-gospodnjeg-prva-arhijerejska-liturgija-u-novoproglasenom-manastiru-gubinu/",
+            "https://www.glassrpske.com/lat/novosti/drustvo/prikupljene-brojne-donacije-za-izgradnju-konaka-pri-hramu-u-selu-gubin-nadomak-livna/374914"
+          ]
+        }
+      ]
+    },
+    "ba-bihac-petrovac-kljuc-ribnik-vakuf": {
+      "checked": "2026-12-16",
+      "counts": {
+        "new_churches": 11,
+        "new_parish_communities": 2,
+        "reparented_parishes": 7,
+        "existing_venue_corrections": 1,
+        "distinct_phones": 9,
+        "distinct_emails": 7
+      },
+      "notes": [
+        "The printed Serbian Orthodox 2019 schematism explicitly places seven currently active rural parish offices under the Ključ deanery, including Podbrdo, Podrašnica and Orahovljani despite their proximity to Mrkonjić Grad. Each office has a matching current clergy listing.",
+        "Sitnica's church was consecrated in September 2024 and had a feast service in August 2026. The 2019 roster names Ratkovo's parish and its seat in Sitnica, and a municipal grant identifies the Sitnica church community. A current public parish phone or email is still unconfirmed.",
+        "Komar and Oborci are the same worship site. The diocese's 2019 cross blessing and 2020 bell blessing both refer to the exact dedication in Oborci at Komar, the 2025 report to the same newly reconsecrated church. Existing stable ID retained; no extra Oborci row.",
+        "Donji Vakuf's church is different from Komar. The 2022 federal file lists its parish office contact address in Jajce, while the 2018 federal file places the church applicant's local location on 14. septembar and the 2026 Jezero municipal account confirms active worship in Donji Vakuf. The 2025 regional broadcaster expressly identifies Miladin Samardžić as Donji Vakuf parish priest; the diocesan clergy directory publishes his working contact under Jezero.",
+        "The parish church at Orahovljani and the subsidiary Saint Sava church at Gornji Graci are both named in the official printed schematism and corroborated by municipal documents. Gornji Graci is distinct from Saint Sava in Mrkonjić Grad proper.",
+        "Jasenovi Potoci and Gorinja are separate from the existing namesakes in adjacent villages. The bishop's reports name their exact sites and dedications. Gorinja is assigned to the Sana-Krupa deanery at this time while its exact parish parent is still unresolved.",
+        "The replacement Protection church at Podrašnica has a 2024 foundation blessing and 2025 construction report. No confirmed public worship after the rebuilding was located, so this new venue is held pending later evidence. Also held the old Dragoraj church where worship ceased following a landslide, and archives alone do not verify reopening."
+      ],
+      "row_evidence": [
+        {
+          "id": "ba-sr-bp-parish-donji-vakuf",
+          "parent": "ba-sr-bp-jajce-mrkonjic-deanery",
+          "sources": [
+            "https://fmroi.gov.ba/v3/wp-content/uploads/2022/03/PRELIM-Odluka-FBIH-INFRA-21.03.2022..pdf#page=26",
+            "https://rtv-gradiska.com/svecano-u-donjem-vakufu-povodom-velike-gospoJine/?pismo=lat",
+            "https://www.opstinajezero.org/lat/vijesti/nacelnica-opstine-jezero-snezana-ruzicic-prisustvovala-proslavi-hramovne-slave-uspenja"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-parish-ratkovo-sitnica",
+          "parent": "ba-sr-bp-kljuc-deanery",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://cms.bitlab.host/api/data/72/documents/359/007_6.pdf#page=12",
+            "https://www.eparhijabihackopetrovacka.org/osvecenje-hrama-svetog-proroka-ilije-u-sitnici/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-donji-vakuf-theotokos-dormition",
+          "parent": "ba-sr-bp-parish-donji-vakuf",
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/22331/",
+            "https://www.opstinajezero.org/lat/vijesti/nacelnica-opstine-jezero-snezana-ruzicic-prisustvovala-proslavi-hramovne-slave-uspenja",
+            "https://fmroi.gov.ba/v3/wp-content/uploads/2019/12/KONACNAOdluka-FBiH-infrastruktura2018.pdf#page=28"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-donja-previja-saint-lazar",
+          "parent": "ba-sr-bp-current-parish-previjske",
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/episkop-atanasije-sluzio-u-donjoj-previji-2/",
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.eparhijabihackopetrovacka.org/adresar/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-donji-vrbljani-theotokos-dormition",
+          "parent": "ba-sr-bp-current-parish-vrbljanske",
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/hramovna-slava-u-vrbljanima-osvecenje-zivopisa-i-parohijske-sale/",
+            "https://www.eparhijabihackopetrovacka.org/osvecenje-obnovljenog-hrama-u-vrbljanima/",
+            "https://www.eparhijabihackopetrovacka.org/adresar/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-gornji-ribnik-theotokos-nativity",
+          "parent": "ba-sr-bp-current-parish-ribnicke",
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/krstovdan-u-gornjem-ribniku-2/",
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.eparhijabihackopetrovacka.org/adresar/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-kljuc-ascension",
+          "parent": "ba-sr-bp-current-parish-kljucke",
+          "sources": [
+            "https://katera.news/prikupljeno-oko-8500-km-za-uredjenje-porte-hrama-vaznesenja-gospodnjeg",
+            "https://ssr.org.rs/wp-content/uploads/2026/01/SRPSKO-KOLO-119.pdf#page=24",
+            "https://www.eparhijabihackopetrovacka.org/adresar/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-kopjenica-pentecost",
+          "parent": "ba-sr-bp-current-parish-kljucke",
+          "sources": [
+            "https://spc.rs/sr/news/iz-zivota-crkve/11229.vladika-sergije-osvestao-hram-u-kopjenici-i-temelje-hrama-u-podrasnici.html",
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.eparhijabihackopetrovacka.org/adresar/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-sitnica-prophet-elijah",
+          "parent": "ba-sr-bp-parish-ratkovo-sitnica",
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/osvecenje-hrama-svetog-proroka-ilije-u-sitnici/",
+            "https://vladars.rs/sr-SP-Cyrl/Vlada/Premijer/Media/Aktuelnosti/Pages/protokol_020826.aspx",
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-orahovljani-saint-mark",
+          "parent": "ba-sr-bp-current-parish-cadjavicko-orahovljanske",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://cms.bitlab.host/api/data/92/documents/2766/Situaciona-analiza-konsultacije.pdf#page=22",
+            "https://www.eparhijabihackopetrovacka.org/adresar/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-gornji-graci-saint-sava",
+          "parent": "ba-sr-bp-current-parish-podbrdsko-gracacke",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://cms.bitlab.host/api/data/92/documents/1822/Dokumentacioni-osnov.pdf#page=197"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-jasenovi-potoci-pentecost",
+          "parent": "ba-sr-bp-current-parish-medljanske",
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/episkop-atanasije-osvetio-novi-hram-u-jasenovim-potocima/",
+            "https://www.eparhijabihackopetrovacka.org/adresar/"
+          ]
+        },
+        {
+          "id": "ba-sr-bp-gorinja-peter-paul",
+          "parent": "ba-sr-bp-sana-krupa-deanery",
+          "sources": [
+            "https://www.eparhijabihackopetrovacka.org/osvecenje-hrama-svetih-apostola-petra-i-pavla-u-gorinji/",
+            "https://fzs.ba/wp-content/uploads/2017/01/Sifarnik_opcina_naseljenihmjesta_FBiH_2016.pdf#page=1"
+          ]
+        }
+      ]
     }
   }
 }

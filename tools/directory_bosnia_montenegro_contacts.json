@@ -338,12 +338,14 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/"
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019"
     ],
     "checked": "2026-12-16",
     "emails": [
       "otacbosko@gmail.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-kljuc-deanery"
   },
   "ba-sr-bp-current-parish-grahovsko-marinkovacke": {
     "seat": "Bosansko Grahovo",
@@ -634,12 +636,14 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/"
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019"
     ],
     "checked": "2026-12-16",
     "emails": [
       "nemanjarosic19@gmail.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-kljuc-deanery"
   },
   "ba-sr-bp-current-parish-medljanske": {
     "seat": "Medna, Mrkonjić Grad",
@@ -702,12 +706,14 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/"
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019"
     ],
     "checked": "2026-12-16",
     "emails": [
       "travarz@gmail.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-kljuc-deanery"
   },
   "ba-sr-bp-current-parish-podrasnicke": {
     "seat": "Podrašnica, Mrkonjić Grad",
@@ -725,9 +731,11 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/"
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019"
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "parent": "ba-sr-bp-kljuc-deanery"
   },
   "ba-sr-bp-current-parish-previjske": {
     "seat": "Donja Previja, Ribnik",
@@ -744,12 +752,14 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/"
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019"
     ],
     "checked": "2026-12-16",
     "emails": [
       "savkoplavsic@yahoo.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-kljuc-deanery"
   },
   "ba-sr-bp-current-parish-ribnicke": {
     "seat": "Gornji Ribnik",
@@ -766,12 +776,14 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/"
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019"
     ],
     "checked": "2026-12-16",
     "emails": [
       "predragmiletic83@yahoo.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-kljuc-deanery"
   },
   "ba-sr-bp-current-parish-strojicke": {
     "seat": "Strojice, Šipovo",
@@ -810,12 +822,220 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/"
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019"
     ],
     "checked": "2026-12-16",
     "emails": [
       "nemanjagrabez89@gmail.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-kljuc-deanery"
+  },
+  "ba-sr-bp-komar-saint-lazar": {
+    "name": "Saint Great Martyr Prince Lazar Serbian Orthodox Church at Komar",
+    "local": "Храм Светог великомученика кнеза Лазара, Оборци на Комару",
+    "seat": "Oborci, Donji Vakuf (Komar)",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/osvecenje-hrama-svetog-kneza-lazara-na-komaru/",
+      "https://www.eparhijabihackopetrovacka.org/osvecenje-krsnih-znamenja-za-hram-u-oborcima/",
+      "https://www.eparhijabihackopetrovacka.org/osvecenje-novog-hramovnog-zvona-u-oborcima/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-bp-monastery-manastir-glogovac": {
+    "name": "Glogovac Serbian Orthodox Monastery",
+    "seat": "Babići, Šipovo",
+    "address": [
+      "Babići bb",
+      "70273 Strojice",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 50 483 271",
+      "+381 64 439 0034"
+    ],
+    "emails": [
+      "manastirglogovac@gmail.com"
+    ],
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://turizamsipovo.ba/kulturno-istorijsko-naslijede/",
+      "https://lat.rtrs.tv/vijesti/vijest.php?id=648652"
+    ],
+    "checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bp-monastery-manastir-gubin": {
+    "name": "Dormition of the Theotokos Serbian Orthodox Monastery in Gubin",
+    "seat": "Gubin, Livno",
+    "address": [
+      "Gubin bb",
+      "80101 Livno",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 65 394 241",
+      "+387 66 332 048"
+    ],
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.eparhijabihackopetrovacka.org/praznik-nerukotvorenog-obraza-gospodnjeg-prva-arhijerejska-liturgija-u-novoproglasenom-manastiru-gubinu/",
+      "https://www.glassrpske.com/lat/novosti/drustvo/prikupljene-brojne-donacije-za-izgradnju-konaka-pri-hramu-u-selu-gubin-nadomak-livna/374914"
+    ],
+    "checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bp-monastery-manastir-klisina": {
+    "name": "Klisina Serbian Orthodox Monastery",
+    "seat": "Ništavci, Prijedor",
+    "address": [
+      "Ništavci bb",
+      "79101 Prijedor",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 52 338 083"
+    ],
+    "emails": [
+      "man.klisina@gmail.com",
+      "manastirklisina@blic.net"
+    ],
+    "site": "https://www.manastirklisina.com/",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.manastirklisina.com/o-nama/kontakt/"
+    ],
+    "checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.manastirklisina.com/o-nama/kontakt/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bp-monastery-manastir-medna": {
+    "name": "Medna Serbian Orthodox Monastery",
+    "seat": "Medna, Mrkonjić Grad",
+    "address": [
+      "Medna bb",
+      "70267 Baraći",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 50 483 111",
+      "+387 66 185 000"
+    ],
+    "emails": [
+      "manastirmedna@gmail.com"
+    ],
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.eparhijabihackopetrovacka.org/liturgijski-proslavljena-slava-manastira-medna/"
+    ],
+    "checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bp-monastery-manastir-milanovac": {
+    "name": "Milanovac Serbian Orthodox Monastery",
+    "seat": "Bosanski Milanovac, Sanski Most",
+    "address": [
+      "Bosanski Milanovac bb",
+      "79260 Sanski Most",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 65 394 241"
+    ],
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bp-monastery-manastir-rmanj": {
+    "name": "Rmanj Serbian Orthodox Monastery",
+    "seat": "Martin Brod, Bihać",
+    "address": [
+      "Martin Brod bb",
+      "77206 Kulen Vakuf",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 37 366 047"
+    ],
+    "emails": [
+      "rmanjmanastir@gmail.com"
+    ],
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.eparhijabihackopetrovacka.org/spomen-prenosa-mostiju-svetog-nikolaja-mirlikijskog-cudotvorca-proslavljen-u-manastiru-rmnju/",
+      "https://bihac.ba/obilazak/manastir-rmanj"
+    ],
+    "checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bp-monastery-manastir-sokolovo": {
+    "name": "Sokolovo Serbian Orthodox Monastery",
+    "seat": "Sokolovo, Ključ",
+    "address": [
+      "Sokolovo bb",
+      "79280 Ključ",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 66 474 114"
+    ],
+    "emails": [
+      "sokolovomanastir@gmail.com"
+    ],
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.eparhijabihackopetrovacka.org/petrovdan-i-osvecenje-zvona-u-manastiru-sokolovo/"
+    ],
+    "checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bp-monastery-manastir-treskavac": {
+    "name": "Treskavac Serbian Orthodox Monastery",
+    "seat": "Treskavac, Ribnik",
+    "address": [
+      "Treskavac bb",
+      "79287 Previja",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 50 461 623",
+      "+387 65 440 754"
+    ],
+    "emails": [
+      "m.treskavac@gmail.com"
+    ],
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.eparhijabihackopetrovacka.org/svetoarhangelski-manastir-treskavac/"
+    ],
+    "checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
   },
   "ba-sr-bp-monastery-manastir-veselinje": {
     "seat": "Vrba, Glamoč",
@@ -838,7 +1058,8 @@
     "contact_sources": [
       "https://www.eparhijabihackopetrovacka.org/adresar/"
     ],
-    "contact_checked": "2026-12-16"
+    "contact_checked": "2026-12-16",
+    "name": "Veselinje Serbian Orthodox Monastery"
   },
   "ba-sr-bp-parish-babicka": {
     "seat": "Babići, Šipovo",

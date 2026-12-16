@@ -7,7 +7,7 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 592,
+    "total": 597,
     "contacts": 0,
     "ge-zugdidi": 50,
     "ge-poti": 13,
@@ -27,7 +27,7 @@
     "ge-samtavisi": 13,
     "ge-nikozi": 1,
     "ge-ruisi": 44,
-    "ge-borjomi": 8
+    "ge-borjomi": 13
   },
   "candidates": [
     {
@@ -1855,7 +1855,150 @@
             "https://www.georgianencyclopedia.ge/en/form/8958"
           ]
         }
-      ]
+      ],
+      "second_pass": {
+        "v": 1,
+        "checked": "2026-12-16",
+        "country": "GE",
+        "scope": "Borjomi and Bakuriani second pass",
+        "ready": [
+          "ge-borjomi-tsikhisjvari-st-theodore-tyro",
+          "ge-borjomi-bakuriani-holy-trinity",
+          "ge-borjomi-bakuriani-theotokos",
+          "ge-borjomi-borjomi-nativity-theotokos-convent",
+          "ge-borjomi-qvibisi-berisakdrebi-st-athanasius-monastery"
+        ],
+        "notes": [
+          "Saint Theodore in Tsikhisjvari is the village's historic Greek church, called active and served by a Georgian Orthodox hieromonk in a 2026 report. Greek is verified for the dated service only. The destroyed medieval church at the fortress is a separate site.",
+          "Borjomi's Nativity of the Theotokos convent near Meskheti Street is independently attested by its exact church-community name in a seminary account and in the mapped place listing at 41.83709, 43.37721. Saint Constantine and Helen church inside its courtyard is part of the same visit. Public direct phone and independent site uncorroborated by the convent.",
+          "The newer Saint Athanasius monastery and the older archaeological church site at Berisakdrebi share a visitor destination. The modern buildings, monastic life, and same geography are independently documented.",
+          "Bakuriani Nativity of Christ, Trinity and the village's Theotokos church are three separate sites."
+        ],
+        "held": [
+          {
+            "site": "Borjomi Nativity contact",
+            "reason": "Yandex and Madloba show +995 591 11 51 30 for the Virgin church at this map point. The convent's possible Facebook page (numeric ID 2015493348490872) could not verify that published number first-party. The street number 23 is formally the national park visitor center; published landmark uses the adjacent public center rather than its precise legal mailbox.",
+            "sources": [
+              "https://yandex.com/maps/org/bogoroditskaya_tserkov/63078154998/",
+              "https://www.madloba.info/en/borjomi/monuments-and-statues/",
+              "https://georgia.worldplaces.me/ru/review/241871724-borjomis-ghvtismshoblis-shobis-dedata-monasteri.html",
+              "https://www.apa.gov.ge/Ge/ProtectedAreas/ProtectedAreaDetails?areaId=57"
+            ]
+          },
+          {
+            "site": "Borjomi Dormition Church on Giorgi Zedgenidze Street",
+            "reason": "Distinct map locality from Nativity convent, but formal canonical naming and worship evidence still from general travel account only.",
+            "sources": [
+              "https://madloba.info/ka/borjomi/monuments-and-statues/tserkov-uspeniia-presviatoi-bogoroditsy/"
+            ]
+          },
+          {
+            "site": "Borjomi Saint David the Builder Church",
+            "reason": "2026 Borjomi municipal ordinance exactly confirms Georgian dedication on Tori Street. Current church service or current official church listing remains unconfirmed.",
+            "sources": [
+              "https://new.matsne.gov.ge/ka/document/view/7066927"
+            ]
+          },
+          {
+            "site": "Tsaghveri Saint Nino",
+            "reason": "Historic consecration and current map found, recent recurring worship evidence still missing.",
+            "sources": [
+              "https://www.mematiane.ge/church.php?id=2060",
+              "https://locvani.ge/tadzrebi/sia/w"
+            ]
+          },
+          {
+            "site": "Bakuriani Saint George, Saint Elijah, and additional sites in Likani, Daba, Tadzrisi, Vardgineti and Tabatskuri",
+            "reason": "Historical lists and map points found, but present operation, physical distinction or address corroboration remains incomplete."
+          }
+        ]
+      }
     }
+  },
+  "current_eparchy_contact_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "country": "GE",
+    "scope": "Previously contact-empty Georgian eparchy seats, first packet",
+    "authority": "https://patriarchate.ge/sinodi/members/all",
+    "verified": [
+      {
+        "id": "ge-akhalkalaki",
+        "source": "https://patriarchate.ge/sinodi/member/15"
+      },
+      {
+        "id": "ge-akhaltsikhe",
+        "source": "https://patriarchate.ge/sinodi/member/16"
+      },
+      {
+        "id": "ge-alaverdi",
+        "source": "https://patriarchate.ge/sinodi/member/11"
+      },
+      {
+        "id": "ge-batumi",
+        "source": "https://patriarchate.ge/sinodi/member/18"
+      },
+      {
+        "id": "ge-bodbe",
+        "source": "https://patriarchate.ge/sinodi/member/32"
+      },
+      {
+        "id": "ge-gurjaani",
+        "source": "https://patriarchate.ge/sinodi/member/25"
+      },
+      {
+        "id": "ge-margveti",
+        "source": "https://patriarchate.ge/sinodi/member/31"
+      },
+      {
+        "id": "ge-mestia",
+        "source": "https://patriarchate.ge/sinodi/member/23"
+      },
+      {
+        "id": "ge-nikortsminda",
+        "source": "https://patriarchate.ge/sinodi/member/14"
+      },
+      {
+        "id": "ge-nikozi",
+        "source": "https://patriarchate.ge/sinodi/member/4"
+      },
+      {
+        "id": "ge-sagarejo",
+        "source": "https://patriarchate.ge/sinodi/member/26"
+      },
+      {
+        "id": "ge-skhalta",
+        "source": "https://patriarchate.ge/sinodi/member/30"
+      },
+      {
+        "id": "ge-stepantsminda",
+        "source": "https://patriarchate.ge/sinodi/member/13"
+      },
+      {
+        "id": "ge-tianeti",
+        "source": "https://patriarchate.ge/sinodi/member/28"
+      },
+      {
+        "id": "ge-tsageri",
+        "source": "https://patriarchate.ge/sinodi/member/24"
+      },
+      {
+        "id": "ge-tsalka",
+        "source": "https://patriarchate.ge/sinodi/member/34"
+      },
+      {
+        "id": "ge-zugdidi",
+        "source": "https://patriarchate.ge/sinodi/member/20"
+      }
+    ],
+    "notes": [
+      "Current individual pages responded HTTP 200 and the matching bishops are named in the current Synod members list. The contacts come from the explicit address/phone blocks of their official biographies. Printed telephone formatting retained for normalization by the publication workflow.",
+      "National Patriarchate footer numbers and emails are omitted. The Khulo address is explicitly published for Skhalta; Sno's named cultural center is explicitly published for Stepantsminda and Khevi. Agara is the Nikortsminda office location listed by the current bishop.",
+      "Bodbe role mobile is labeled on the current Bodbe bishop's official profile. This profile prints the national Tbilisi Patriarchate as mailing address, so this address is omitted.",
+      "Batumi: combined telephone/fax field is the eparchy number. The other number is introduced as Theotokos Cathedral mobile and was withheld from the eparchy row. Akhaltsikhe: fax and the separate Tbilisi chorepiscopal secretariat number excluded. Tsalka number appears without international dialing prefix; country is Georgia.",
+      "Tsageri address and contact apply to Tsageri and Lentekhi. The associated Chqondidi authority is separately discussed by current sources, but no distinct Chqondidi address or direct number was found in this same profile.",
+      "Nikozi already has cathedral correspondence address and receives only a role mobile. Zagudidi's contact has city and postcode only, which are the measured completeness of the mailing address explicitly shown.",
+      "Tsilkani and Tqibuli are both withheld because the profile header for Bishop Zosime of Tsilkani contains a contact paragraph and biography about Metropolitan Giorgi of Tqibuli. Research is continuing from independent church sources."
+    ]
   }
 }

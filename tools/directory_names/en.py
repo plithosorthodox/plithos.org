@@ -5913,3 +5913,17 @@ SEATS.update({place: place for place in (
     "Jajce",
     "Komar, Donji Vakuf",
 )})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Bosanski Milanovac, Sanski Most",
+    "Donji Vakuf",
+    "Gorinja, Bosanska Krupa",
+    "Gornji Graci, Mrkonjić Grad",
+    "Jasenovi Potoci, Mrkonjić Grad",
+    "Kopjenica, Ključ",
+    "Ništavci, Prijedor",
+    "Oborci, Donji Vakuf (Komar)",
+    "Sitnica, Ribnik",
+    "Treskavac, Ribnik",
+)})

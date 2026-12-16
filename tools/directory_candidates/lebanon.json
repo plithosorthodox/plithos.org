@@ -9,14 +9,14 @@
     "an-tripoli": 36,
     "antioch": 3,
     "russia": 2,
-    "total": 195,
+    "total": 206,
     "canonical_jurisdictions_represented": 2,
-    "contact_rows": 75,
+    "contact_rows": 80,
     "public_email_values": 6,
-    "public_phone_values": 91,
-    "body_owned_sites": 6,
+    "public_phone_values": 118,
+    "body_owned_sites": 10,
     "an-byblos": 108,
-    "an-akkar": 1,
+    "an-akkar": 12,
     "an-tyre-sidon": 3
   },
   "candidates": [
@@ -423,5 +423,384 @@
       "Fater or rest of Koura": "Balamand site register establishes identities of additional historic churches but is not treated as a current active roster in this packet.",
       "Towns and named numbers": "Only contact values published for the current archdiocesan office or its ecclesiastical parish used. The other parish rows have no independently published contacts yet."
     }
+  },
+  "current_zahle_role_contact_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "details": {
+      "saint-nicholas-midan": {
+        "roster_venue": "القديس نيقولاوس- الميدان",
+        "roster_public_numbers_normalized": [
+          "+9618820527",
+          "+9618818630",
+          "+9613009609",
+          "+9613379808"
+        ],
+        "social_roster_labels": "الرعية / الجمعية",
+        "social_urls": [
+          "https://www.facebook.com/%D9%83%D8%A7%D8%AB%D8%AF%D8%B1%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3-%D9%86%D9%8A%D9%82%D9%88%D9%84%D8%A7%D9%88%D8%B3_%D8%B2%D8%AD%D9%84%D8%A9-451050905096151/",
+          "https://www.facebook.com/-%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3-%D9%86%D9%83%D8%AA%D8%A7%D8%B1%D9%8A%D9%88%D8%B3-%D8%A7%D9%84%D8%AE%D9%8A%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D8%AB%D9%88%D8%B0%D9%83%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A-448233845684141/"
+        ],
+        "social_check": {
+          "status": 200,
+          "title": "Log into Facebook",
+          "url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2F%25D9%2583%25D8%25A7%25D8%25AB%25D8%25AF%25D8%25B1%25D8%25A7%25D8%25A6%25D9%258A%25D8%25A9-%25D8%25A7%25D9%2584%25D9%2582%25D8%25AF%25D9%258A%25D8%25B3-%25D9%2586%25D9%258A%25D9%2582%25D9%2588%25D9%2584%25D8%25A7%25D9%2588%25D8%25B3_%25D8%25B2%25D8%25AD%25D9%2584%25D8%25A9-451050905096151%2F"
+        }
+      },
+      "saint-nicholas-gardenia": {
+        "roster_venue": "القديس نيقولاوس- معمل غاردينيا",
+        "roster_public_numbers_normalized": [
+          "+9618820527",
+          "+9613009609"
+        ],
+        "social_roster_labels": "-",
+        "social_urls": []
+      },
+      "saint-george-deir-el-ghazal": {
+        "roster_venue": "القديس جاورجيوس - دير الغزال",
+        "roster_public_numbers_normalized": [
+          "+9613138265"
+        ],
+        "social_roster_labels": "الرعية / الأخوية",
+        "social_urls": [
+          "https://www.facebook.com/deirlghazale/",
+          "https://www.facebook.com/%D8%A3%D8%AE%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3-%D8%AC%D8%A7%D9%88%D8%B1%D8%AC%D9%8A%D9%88%D8%B3-%D9%84%D9%84%D8%B3%D9%8A%D8%AF%D8%A7%D8%AA-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%BA%D8%B2%D8%A7%D9%84-1781849768698905/"
+        ],
+        "social_check": {
+          "status": 200,
+          "title": "Greek Orthodox Parish of Saint George in Deir Gazal",
+          "url": "https://www.facebook.com/deirlghazale/"
+        }
+      },
+      "saint-andrew-rayak": {
+        "roster_venue": "القديس أندراوس- رياق",
+        "roster_public_numbers_normalized": [
+          "+9618951127",
+          "+9613662892"
+        ],
+        "social_roster_labels": "الشبيبة",
+        "social_urls": [
+          "https://www.facebook.com/saint.andreas.rayak"
+        ]
+      },
+      "saint-george-housh-el-omara": {
+        "roster_venue": "القديس جاورجيوس - حوش الأمراء",
+        "roster_public_numbers_normalized": [
+          "+9618811695",
+          "+9613329627",
+          "+9613672273"
+        ],
+        "social_roster_labels": "الرعية",
+        "social_urls": [
+          "https://www.facebook.com/stgeorgeshochelomara/"
+        ],
+        "social_check": {
+          "status": 200,
+          "title": "St. Georges Orthodox Church - Hoch el Omara | Zahlé ",
+          "url": "https://www.facebook.com/stgeorgeshochelomara/"
+        }
+      },
+      "nativity-theotokos-qabb-elias": {
+        "roster_venue": "ميلاد السيدة - قب الياس",
+        "roster_public_numbers_normalized": [
+          "+9618501166",
+          "+96181310211"
+        ],
+        "social_roster_labels": "الرعية",
+        "social_urls": [
+          "https://www.facebook.com/miledlsayde.roumorthozox"
+        ],
+        "social_check": {
+          "status": 200,
+          "title": "Log into Facebook",
+          "url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fmiledlsayde.roumorthozox"
+        }
+      },
+      "annunciation-theotokos-chlifa": {
+        "roster_venue": "سيدة البشارة- شليفا",
+        "roster_public_numbers_normalized": [
+          "+9618300082",
+          "+96171676416"
+        ],
+        "social_roster_labels": "-",
+        "social_urls": []
+      },
+      "dormition-theotokos-hadath-baalbek": {
+        "roster_venue": "رقاد السيدة- حدث بعلبك",
+        "roster_public_numbers_normalized": [
+          "+9618300082",
+          "+96171676416"
+        ],
+        "social_roster_labels": "-",
+        "social_urls": []
+      },
+      "our-lady-earthquake-zahleh": {
+        "roster_venue": "سيدة الزلزلة- زحلة",
+        "roster_public_numbers_normalized": [
+          "+9618817868",
+          "+9613321248"
+        ],
+        "social_roster_labels": "الرعية",
+        "social_urls": [
+          "https://www.facebook.com/zalzalehchurch/"
+        ],
+        "social_check": {
+          "status": 200,
+          "title": "Saydit El Zalzaleh | Zahlé ",
+          "url": "https://www.facebook.com/zalzalehchurch/"
+        }
+      },
+      "saint-george-qaraoun": {
+        "roster_venue": "القديس جاورجيوس - القرعون",
+        "roster_public_numbers_normalized": [
+          "+9618801232",
+          "+96176827982"
+        ],
+        "social_roster_labels": "-",
+        "social_urls": []
+      },
+      "transfiguration-makseh": {
+        "roster_venue": "كنيسة التجلي- مكسه",
+        "roster_public_numbers_normalized": [
+          "+9618801232",
+          "+96176827982"
+        ],
+        "social_roster_labels": "-",
+        "social_urls": []
+      },
+      "saint-anthony-maallaqa": {
+        "roster_venue": "القديس أنطونيوس - المعلقة",
+        "roster_public_numbers_normalized": [
+          "+9618800890",
+          "+9613239871"
+        ],
+        "social_roster_labels": "الرعية",
+        "social_urls": [
+          "https://www.facebook.com/%D9%83%D9%86%D9%8A%D8%B3%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3-%D8%A3%D9%86%D8%B7%D9%88%D9%86%D9%8A%D9%88%D8%B3-%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A9-993488200742712/"
+        ],
+        "social_check": {
+          "status": 200,
+          "title": "Log into Facebook",
+          "url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2F%25D9%2583%25D9%2586%25D9%258A%25D8%25B3%25D8%25A9-%25D8%25A7%25D9%2584%25D9%2582%25D8%25AF%25D9%258A%25D8%25B3-%25D8%25A3%25D9%2586%25D8%25B7%25D9%2588%25D9%2586%25D9%258A%25D9%2588%25D8%25B3-%25D8%25A7%25D9%2584%25D9%2583%25D8%25A8%25D9%258A%25D8%25B1-%25D8%25A7%25D9%2584%25D9%2585%25D8%25B9%25D9%2584%25D9%2582%25D8%25A9-993488200742712%2F"
+        }
+      },
+      "archangel-michael-ablah": {
+        "roster_venue": "رئيس الملائكة ميخائيل- أبلح",
+        "roster_public_numbers_normalized": [
+          "+9618950776",
+          "+9613226286"
+        ],
+        "social_roster_labels": "الرعية",
+        "social_urls": [
+          "https://www.facebook.com/stmichaelchurch.ablah"
+        ],
+        "social_check": {
+          "status": 200,
+          "title": "Stmichael Church Ablah (&#064;stmichaelchurch.ablah) • Facebook, Connect with friends",
+          "url": "https://www.facebook.com/stmichaelchurch.ablah"
+        }
+      },
+      "our-lady-beit-chama": {
+        "roster_venue": "كنيسة السيدة- بيت شاما",
+        "roster_public_numbers_normalized": [
+          "+9618950776",
+          "+9613226286"
+        ],
+        "social_roster_labels": "-",
+        "social_urls": []
+      },
+      "saint-george-qaa-el-rim": {
+        "roster_venue": "القديس جاورجيوس- قاع الريم",
+        "roster_public_numbers_normalized": [
+          "+9618800130",
+          "+96170528920"
+        ],
+        "social_roster_labels": "-",
+        "social_urls": []
+      },
+      "holy-cross-rayit": {
+        "roster_venue": "الصليب- رعيت",
+        "roster_public_numbers_normalized": [
+          "+9618800130",
+          "+96170528920"
+        ],
+        "social_roster_labels": "الرعية",
+        "social_urls": [
+          "https://www.facebook.com/%D9%83%D9%86%D9%8A%D8%B3%D8%A9-%D8%A7%D9%84%D9%86%D8%A8%D9%8A-%D8%A7%D9%8A%D9%84%D9%8A%D8%A7%D8%B3-%D9%88%D8%A7%D9%84%D8%B5%D9%84%D9%8A%D8%A8-%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%91%D8%B3-%D8%B1%D8%B9%D9%8A%D8%AA-1720934898143782/"
+        ],
+        "social_check": {
+          "status": 200,
+          "title": "Log into Facebook",
+          "url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2F%25D9%2583%25D9%2586%25D9%258A%25D8%25B3%25D8%25A9-%25D8%25A7%25D9%2584%25D9%2586%25D8%25A8%25D9%258A-%25D8%25A7%25D9%258A%25D9%2584%25D9%258A%25D8%25A7%25D8%25B3-%25D9%2588%25D8%25A7%25D9%2584%25D8%25B5%25D9%2584%25D9%258A%25D8%25A8-%25D8%25A7%25D9%2584%25D9%2585%25D9%2582%25D8%25AF%25D9%2591%25D8%25B3-%25D8%25B1%25D8%25B9%25D9%258A%25D8%25AA-1720934898143782%2F"
+        }
+      },
+      "saint-george-kafr-zabad": {
+        "roster_venue": "القديس جاورجيوس- كفرزبد",
+        "roster_public_numbers_normalized": [
+          "+9618807932",
+          "+96170777173"
+        ],
+        "social_roster_labels": "الرعية",
+        "social_urls": [
+          "https://www.facebook.com/St-Georges-Orthodox-Church-Kafarzabad-%D9%83%D9%86%D9%8A%D8%B3%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3-%D8%AC%D8%A7%D9%88%D8%B1%D8%AC%D9%8A%D9%88%D8%B3-%D9%83%D9%81%D8%B1%D8%B2%D8%A8%D8%AF-405945879831802/"
+        ],
+        "social_check": {
+          "status": 200,
+          "title": "Log into Facebook",
+          "url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FSt-Georges-Orthodox-Church-Kafarzabad-%25D9%2583%25D9%2586%25D9%258A%25D8%25B3%25D8%25A9-%25D8%25A7%25D9%2584%25D9%2582%25D8%25AF%25D9%258A%25D8%25B3-%25D8%25AC%25D8%25A7%25D9%2588%25D8%25B1%25D8%25AC%25D9%258A%25D9%2588%25D8%25B3-%25D9%2583%25D9%2581%25D8%25B1%25D8%25B2%25D8%25A8%25D8%25AF-405945879831802%2F"
+        }
+      },
+      "saint-george-talia": {
+        "roster_venue": "القديس جاورجيوس- طليا",
+        "roster_public_numbers_normalized": [
+          "+9618829599",
+          "+9613581847"
+        ],
+        "social_roster_labels": "الرعية",
+        "social_urls": [
+          "https://www.facebook.com/St-Georges-Parish-Talia-Lebanon-1014771351952935/"
+        ],
+        "social_check": {
+          "status": 200,
+          "title": "Log into Facebook",
+          "url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FSt-Georges-Parish-Talia-Lebanon-1014771351952935%2F"
+        }
+      },
+      "prophet-elias-housh-barada": {
+        "roster_venue": "مار الياس- حوش بردى",
+        "roster_public_numbers_normalized": [
+          "+9618829599",
+          "+9613581847"
+        ],
+        "social_roster_labels": "-",
+        "social_urls": []
+      },
+      "saint-john-baptist-taalabaya": {
+        "roster_venue": "النبي يوحنا المعمدان- تعلبايا",
+        "roster_public_numbers_normalized": [
+          "+9618925533",
+          "+9613940157"
+        ],
+        "social_roster_labels": "-",
+        "social_urls": []
+      },
+      "saint-george-jdita": {
+        "roster_venue": "القديس جاورجيوس- جديتا",
+        "roster_public_numbers_normalized": [
+          "+9618925533",
+          "+9613940157"
+        ],
+        "social_roster_labels": "-",
+        "social_urls": []
+      },
+      "prophet-elias-niha": {
+        "roster_venue": "النبي إيليا- نيحا",
+        "roster_public_numbers_normalized": [
+          "+96170865170"
+        ],
+        "social_roster_labels": "الرعية",
+        "social_urls": [
+          "https://www.facebook.com/%D9%83%D9%86%D9%8A%D8%B3%D8%A9-%D8%A7%D9%84%D9%86%D8%A8%D9%8A-%D8%A5%D9%8A%D9%84%D9%8A%D8%A7%D8%B3-%D9%86%D9%8A%D8%AD%D8%A7-%D8%B2%D8%AD%D9%84%D8%A9-876401209134178/"
+        ],
+        "social_check": {
+          "status": 200,
+          "title": "Log into Facebook",
+          "url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2F%25D9%2583%25D9%2586%25D9%258A%25D8%25B3%25D8%25A9-%25D8%25A7%25D9%2584%25D9%2586%25D8%25A8%25D9%258A-%25D8%25A5%25D9%258A%25D9%2584%25D9%258A%25D8%25A7%25D8%25B3-%25D9%2586%25D9%258A%25D8%25AD%25D8%25A7-%25D8%25B2%25D8%25AD%25D9%2584%25D8%25A9-876401209134178%2F"
+        }
+      },
+      "saint-nicholas-terbol": {
+        "roster_venue": "القديس نيقولاوس- تربل",
+        "roster_public_numbers_normalized": [
+          "+96170865170"
+        ],
+        "social_roster_labels": "الرعية",
+        "social_urls": [
+          "https://www.facebook.com/%D8%B1%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3-%D9%86%D9%8A%D9%82%D9%88%D9%84%D8%A7%D9%88%D8%B3-%D8%A7%D9%84%D8%B9%D8%AC%D8%A7%D8%A6%D8%A8%D9%8A-%D8%AA%D8%B1%D8%A8%D9%84-207017276720654/"
+        ],
+        "social_check": {
+          "status": 200,
+          "title": "Log into Facebook",
+          "url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2F%25D8%25B1%25D8%25B9%25D9%258A%25D8%25A9-%25D8%25A7%25D9%2584%25D9%2582%25D8%25AF%25D9%258A%25D8%25B3-%25D9%2586%25D9%258A%25D9%2582%25D9%2588%25D9%2584%25D8%25A7%25D9%2588%25D8%25B3-%25D8%25A7%25D9%2584%25D8%25B9%25D8%25AC%25D8%25A7%25D8%25A6%25D8%25A8%25D9%258A-%25D8%25AA%25D8%25B1%25D8%25A8%25D9%2584-207017276720654%2F"
+        }
+      },
+      "dormition-theotokos-qousaya": {
+        "roster_venue": "كنيسة رقاد السيدة- قوسايا",
+        "roster_public_numbers_normalized": [
+          "+9613688257"
+        ],
+        "social_roster_labels": "المركز الرعائي / الدير",
+        "social_urls": [
+          "https://www.facebook.com/mjoa.koussaya",
+          "https://www.facebook.com/دير-ميلاد-والدة-الإله-قوسايا-1818230455084638/"
+        ]
+      },
+      "saint-george-baalbek": {
+        "roster_venue": "القديس جاورجيوس- بعلبك",
+        "roster_public_numbers_normalized": [
+          "+96171964720"
+        ],
+        "social_roster_labels": "-",
+        "social_urls": []
+      }
+    },
+    "decisions": [
+      "Diocesan parish directory expressly publishes clergy office and mobile numbers for each assigned parish. Shared numbers are expressly published for both served parishes.",
+      "Qaa El Rim 80/800130 is corrected to 08/800130 from the diocesan priest roster and the next parish row for both concurrent assignments.",
+      "Qousaya retired cleric numbers omitted. The current priest is Andraous Eid with the same role mobile in both directories.",
+      "Only sites with current verified public access and church ownership qualify as website fields. Social accounts are documented separately for follow-through.",
+      "Archdiocesan mobile appears in the official Kaniasti bulletin and the archdiocese contact page confirms the two local landlines and official email.",
+      "Four church-sponsored parish accounts displayed the public named church page and are used as the congregation website. Parish groups and other login-only responses remain audit-only."
+    ]
+  },
+  "current_lebanese_akkar_parish_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "source_set": [
+      "https://antiochpatriarchate.org/en/archdioces/akkar-and-dependencies/",
+      "https://web.archive.org/web/20260717211336id_/http://home.balamand.edu.lb/arabic/arpoa.asp?id=2769",
+      "https://web.archive.org/web/20190823110443id_/https://www.antiochpatriarchate.org/ar/page/2182/",
+      "https://web.archive.org/web/20210119060900id_/https://www.antiochpatriarchate.org/ar/page/2184/"
+    ],
+    "findings": {
+      "lb-an-akkar-rahbeh-holy-cross-cathedral": "Antioch 05 May 2019 report registered the exact cathedral title; Annahar confirms joint worship with the Metropolitan of Akkar. Site still held a liturgy in May 2026. The title is documented at https://antiochpatriarchate.org/ar/page/2172/ in the search archive, though the upgraded site intermittently returns 404.",
+      "lb-an-akkar-rahbeh-saint-george": "Independent December 2026 report names the active Saint George Church; the university and legal notice document the exact church separately from the Holy Cross Cathedral.",
+      "lb-an-akkar-halba-saint-basil": "Archdiocesan inventory gives the full dedication, confirmed by 2026 rites at the exact church. Omitted a historical cathedral title that is not demonstrated as current.",
+      "lb-an-akkar-charbila-dormition": "Patriarchal report names the chapel and priest, and the MECC names the same priest as Charbila incumbent in 2025. University gives Dormition; several other Greek Orthodox churches in the same locality are distinct.",
+      "lb-an-akkar-dabbabiyeh-prophet-elias": "Patriarchal pastoral visit names the church and its parish priest. Exact site independently confirmed through August 2026 service notice.",
+      "lb-an-akkar-rmah-dormition": "The parish church and local parish facility were identified at a 2022 ecumenical health programme report after the patriarchal pastoral visit. Address remains parish locality pending a street.",
+      "lb-an-akkar-cheikhlar-prophet-elias": "Church named at the patriarchal visit and in the Lebanon Public Procurement Administration award for new approach works in 2026.",
+      "lb-an-akkar-aaydamoun-saint-george": "The reviewed service page, patriarchal parish visit and university inventory establish the parish Church of Saint George separately from the same-town Saint George Monastery.",
+      "lb-an-akkar-bzebina-saint-george": "Archdiocesan visit and named 2026 approach project corroborate the exact church. Bishop served a liturgy in this church in 2022 as reported at https://www.akhbaralyawm.com/news/180336.",
+      "lb-an-akkar-adbel-dormition": "Middle East Council of Churches identified the exact church venue. The serving metropolitan and parish priest held Pascha in that Church of the Dormition in 2026. The Lebanon Public Procurement Administration identifies its approach road at https://www.ppa.gov.lb/ar/tenders/details/3304.",
+      "lb-an-akkar-hmayra-saint-nicholas": "Orthodox Youth Movement records the Saint Nicholas choir and Hmayra group; the patriarchal visit reported by MTV Lebanon gathered worshippers at this church, where the same two named priests served Pascha 2026."
+    },
+    "held": [
+      {
+        "key": "Cheikh Taba Prophet Elias cathedral",
+        "status": "review",
+        "reason": "The existing Cheikh Taba Our Lady cathedral remains current. Exact continuing operation of the older named cathedral, and whether old sources refer to a separate cathedral, need verification."
+      },
+      {
+        "key": "Kfar Harra Dormition",
+        "status": "review",
+        "reason": "Exact pastoral venue and 2021 Harat ad-Daya evidence found. Seeking recent exact status."
+      },
+      {
+        "key": "Tallileh Dormition and Hteila Saint George",
+        "status": "review",
+        "reason": "Exact patriarchal archival sites; recent local Catholic Holy Week evidence does not resolve same-town Orthodox site activity."
+      },
+      {
+        "key": "Aouainat, Chadra, Doura, Nahriyeh",
+        "status": "review",
+        "reason": "First-party historic site evidence located. Need current service or distinct exact venue confirmation where town dedications overlap."
+      },
+      {
+        "key": "Jdeidet al-Joumeh Saint George",
+        "status": "review",
+        "reason": "The 2026 prayer notice distinguishes the exact town church from a same-dedication church in New Matn, but the exact official link currently returns 404. Find accessible primary archival report."
+      }
+    ],
+    "contact_policy": "The historical articles do not publish current congregation-facing church phone numbers, email addresses or own websites. Those fields are left empty."
   }
 }

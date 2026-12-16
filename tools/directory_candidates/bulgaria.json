@@ -5,9 +5,9 @@
   "policy": "Only current named bodies supported by first-party rosters are published. Count-only rows, unnamed rows, noncurrent bodies, third-party discoveries, and unproven physical merges remain here.",
   "published_summary": {
     "deanery_rows": 74,
-    "diocesan_body_rows": 3088,
+    "diocesan_body_rows": 3102,
     "synod_direct_rows": 6,
-    "bulgaria_rows": 3168,
+    "bulgaria_rows": 3182,
     "direct_russia_rows": 2,
     "direct_romania_rows": 1,
     "body_counts_by_diocese": {
@@ -15,7 +15,7 @@
       "bg-varna": 176,
       "bg-veliko-tarnovo": 336,
       "bg-vidin": 52,
-      "bg-vratsa": 0,
+      "bg-vratsa": 14,
       "bg-dorostol": 50,
       "bg-lovech": 148,
       "bg-nevrokop": 199,
@@ -31,7 +31,7 @@
       "bg-varna": 181,
       "bg-veliko-tarnovo": 346,
       "bg-vidin": 57,
-      "bg-vratsa": 4,
+      "bg-vratsa": 18,
       "bg-dorostol": 53,
       "bg-lovech": 153,
       "bg-nevrokop": 204,
@@ -1354,6 +1354,38 @@
       {
         "name": "Karlukovo Old Dormition site and Pleven military mausoleum",
         "reason": "Current Orthodox services or separate active parish status at the exact historic venues remain to be corroborated."
+      }
+    ]
+  },
+  "current_vratsa_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "region": "Vratsa, Byala Slatina, Mezdra and Oryahovo",
+    "sources": [
+      "https://svetopravoslavie.org/sveti-mesta/eparhii/vrachanska/",
+      "https://old.vratza.bg/?category=4",
+      "https://vratsa.government.bg/files/file/ADI%20OSR_com.pdf#page=49",
+      "https://www.byala-slatina.bg/inc/service/service-download-file.php?control=20260527155629&identifier=1b356f6f-6103-4234-82ba-9d70fff72f87#page=1",
+      "https://bg-patriarshia.bg/vraca-diocese-history"
+    ],
+    "notes": [
+      "Publish civic and church records together where the national register does not enumerate the eparchy. Recent press confirms current worship at the cathedral, Strupets, Kozloduy and the two distinct Oryahovo churches.",
+      "The Byala Slatina municipal calendar's role phone is printed for the parish board's service. Old personal contacts on the archived parish site were not extrapolated.",
+      "The monastery's public line for Cherepish is normalized by removing the duplicated national trunk zero after the Bulgarian country code.",
+      "The exact locality for Strupets and Cherepish is recorded. Their parent remains the eparchy where a narrower deanery assignment was not established."
+    ],
+    "held": [
+      {
+        "name": "Saints Constantine and Helen / Saint Tsarei in Vratsa",
+        "reason": "Municipal building history is clear but another current ecclesial directory uses the same dedication. Resolve the exact operating body and canonical authority before listing the building."
+      },
+      {
+        "name": "Historic Ascension / Saint Sophronius in Vratsa",
+        "reason": "The sources establish a museum-managed historic church. Confirm a current worship listing or actual liturgy at that exact site before publication."
+      },
+      {
+        "name": "Miziya Saints Peter and Paul",
+        "reason": "A regional directory separately names this site, but direct competent current documentation for the exact site remains to be corroborated."
       }
     ]
   }
