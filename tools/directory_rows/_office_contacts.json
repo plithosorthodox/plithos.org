@@ -3185,13 +3185,27 @@
   "ge-chiatura": {
     "seat": "Sachkhere",
     "sources": [
-      "https://patriarchate.ge/",
       "https://patriarchate.ge/sinodi/member/2",
-      "https://www.karibche.ge/eklesia/eparqiebi/672-tciathurisa-da-sachkheris-eparqia.html"
+      "https://patriarchate.ge/eparchs/48",
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm"
     ],
     "founded": [
       "ჭიათურა-საჩხერის ეპარქია კი საქართველოს მართლმადიდებელი ეკლესიის წმინდა სინოდის 1995 წლის 5 აპრილის განჩინებით შეიქმნა"
-    ]
+    ],
+    "address": [
+      "ლესელიძის ქ. #75",
+      "ივანწმინდა"
+    ],
+    "address_source": "https://patriarchate.ge/sinodi/member/2",
+    "phones": [
+      "+995 32 298 27 10",
+      "+995 599 53 20 00"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://patriarchate.ge/sinodi/member/2"
+    ],
+    "checked": "2026-12-16"
   },
   "ge-chqondidi": {
     "founded": [

@@ -630,6 +630,61 @@
     ],
     "checked": "2026-12-16"
   },
+  "es-ro-ajalvir-daganzo": {
+    "locality": "Daganzo de Arriba",
+    "name": "St Arsenie of Prislop Romanian Orthodox Parish of Ajalvir and Daganzo",
+    "local": "Parohia „Sfântul Cuvios Mărturisitor Arsenie de la Prislop\" din Ajalvir-Daganzo",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4152-festivalul-de-colinde-bun-esti-doamne-bun-editia-2026-in-protoieria-madrid-est",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4134-hramul-parohiei-din-ajalvir"
+    ],
+    "phones": [
+      "+34 624 309 458"
+    ],
+    "emails": [
+      "florentino400@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Ermita de la Virgen del Espino",
+      "Camino de Camarma del Caño",
+      "Daganzo de Arriba, Madrid"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-madrid-est"
+  },
+  "es-ro-alcala-de-henares": {
+    "locality": "Alcalá de Henares",
+    "name": "St George Romanian Orthodox Parish in Alcalá de Henares",
+    "local": "Parohia „Sfântul Mare Mucenic Gheorghe\" din Alcalá de Henares",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4152-festivalul-de-colinde-bun-esti-doamne-bun-editia-2026-in-protoieria-madrid-est",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/309-ianuarie-2026/3854-sarbatoare-in-parohia-alcala-de-henares"
+    ],
+    "phones": [
+      "+34 666 949 885"
+    ],
+    "emails": [
+      "valerianpintea@yahoo.es"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Cuesta de Teatinos 12",
+      "28807 Alcalá de Henares, Madrid"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-madrid-est"
+  },
   "es-ro-alcaniz": {
     "locality": "Alcañiz",
     "name": "Conception of St John the Baptist Romanian Orthodox Parish in Alcañiz",
@@ -714,6 +769,60 @@
     "address_source": "https://www.diocesisoa.org/sites/diocesisoa.org/files/nodis/NODI%20624.pdf#page=9",
     "parent": "es-ro-deanery-levante"
   },
+  "es-ro-almendralejo": {
+    "locality": "Almendralejo",
+    "name": "St Mark the Apostle and Evangelist Romanian Orthodox Parish in Almendralejo",
+    "local": "Parohia „Sfântul Apostol și Evanghelist Marcu\" din Almendralejo",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2018/177-aprilie-2018/1557-slujba-invierii-locatii-si-orar-episcopia-spaniei-si-portugaliei"
+    ],
+    "phones": [
+      "+34 667 844 586"
+    ],
+    "emails": [
+      "parinteleion@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Capilla del Hospital San Juan de Dios",
+      "Calle Monsalud 5",
+      "06200 Almendralejo, Badajoz"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-sevilla"
+  },
+  "es-ro-almeria": {
+    "locality": "Almería",
+    "name": "St John the Apostle and Evangelist Romanian Orthodox Parish in Almería",
+    "local": "Parohia „Sfântul Apostol și Evanghelist Ioan\" din Almería",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3444-concert-de-colinde-in-protopopiatul-sevilla"
+    ],
+    "phones": [
+      "+34 641 417 357"
+    ],
+    "emails": [
+      "mariusioan.morariu@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Edificio San Luis I",
+      "Calle Antonio Cano 32, bajo",
+      "04009 Almería"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-sevilla"
+  },
   "es-ro-amposta": {
     "locality": "Amposta",
     "name": "St Paraskeva Romanian Orthodox Parish in Amposta",
@@ -796,6 +905,33 @@
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-catalunya-i"
   },
+  "es-ro-arganda-del-rey": {
+    "locality": "Arganda del Rey",
+    "name": "St Andrew the Apostle Romanian Orthodox Parish in Arganda del Rey",
+    "local": "Parohia „Sfântul Apostol Andrei\" din Arganda del Rey",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4152-festivalul-de-colinde-bun-esti-doamne-bun-editia-2026-in-protoieria-madrid-est",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2025/303-noiembrie-2025/3792-hramul-parohiei-arganda-del-rey"
+    ],
+    "phones": [
+      "+34 662 968 886"
+    ],
+    "emails": [
+      "cfarcas78@yahoo.es"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Avenida de Madrid 25, nave D12",
+      "28500 Arganda del Rey, Madrid"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-madrid-est"
+  },
   "es-ro-avila": {
     "name": "Holy Protomartyr and Archdeacon Stephen Romanian Orthodox Parish in Ávila",
     "local": "Parohia „Sfântul Întâiul Mucenic și Arhidiacon Ștefan\" din Ávila",
@@ -822,6 +958,33 @@
     ],
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-asturias"
+  },
+  "es-ro-azuqueca-de-henares": {
+    "locality": "Azuqueca de Henares",
+    "name": "Saints Cyprian and Justina Romanian Orthodox Parish in Azuqueca de Henares",
+    "local": "Parohia „Sfântul Sfințit Mucenic Ciprian și Sfânta Muceniță Iustina\" din Azuqueca de Henares",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4152-festivalul-de-colinde-bun-esti-doamne-bun-editia-2026-in-protoieria-madrid-est",
+      "https://codigopostal.nearfinderes.com/codigo-postal/19200"
+    ],
+    "phones": [
+      "+34 610 950 829"
+    ],
+    "emails": [
+      "marian_traila_78@yahoo.es"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Calle Azucena 18",
+      "19200 Azuqueca de Henares, Guadalajara"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-madrid-est"
   },
   "es-ro-barcelona": {
     "locality": "Barcelona",
@@ -851,6 +1014,33 @@
     "address_source": "https://www.bisericabarcelona.es/CAT/07contact.html",
     "site": "https://www.bisericabarcelona.es/",
     "parent": "es-ro-deanery-catalunya-i"
+  },
+  "es-ro-baza": {
+    "locality": "Baza",
+    "name": "St Emilian of Durostorum Romanian Orthodox Parish in Baza",
+    "local": "Parohia „Sfântul Mucenic Emilian de la Durostorum\" din Baza",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3444-concert-de-colinde-in-protopopiatul-sevilla"
+    ],
+    "phones": [
+      "+34 697 184 029"
+    ],
+    "emails": [
+      "ionel65.b@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Iglesia Santa Rita",
+      "Calle Espíritu Santo",
+      "18800 Baza, Granada"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-sevilla"
   },
   "es-ro-benidorm-finestrat": {
     "locality": "Finestrat",
@@ -931,6 +1121,34 @@
     ],
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-vitoria-gasteiz"
+  },
+  "es-ro-cadiz": {
+    "locality": "San Martín del Tesorillo",
+    "name": "St Paisius of Neamț Romanian Orthodox Parish of Cádiz",
+    "local": "Parohia „Sfântul Cuvios Paisie de la Neamț\" din Cádiz",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2018/177-aprilie-2018/1557-slujba-invierii-locatii-si-orar-episcopia-spaniei-si-portugaliei",
+      "https://rolink.es/es/san-martin-del-tesorillo"
+    ],
+    "phones": [
+      "+34 642 886 355"
+    ],
+    "emails": [
+      "rihanaanisia@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.romaniidinspania.com/biserici-ortodoxe-andaluzia/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Montenegral",
+      "San Martín del Tesorillo, Cádiz"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-sevilla"
   },
   "es-ro-calahorra": {
     "name": "St Spyridon the Wonderworker Romanian Orthodox Parish in Calahorra",
@@ -1093,6 +1311,61 @@
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-vitoria-gasteiz"
   },
+  "es-ro-cordoba": {
+    "locality": "Córdoba",
+    "name": "St Hosius of Córdoba Romanian Orthodox Parish in Córdoba",
+    "local": "Parohia „Sfântul Ierarh Osie de Córdoba\" din Córdoba",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3444-concert-de-colinde-in-protopopiatul-sevilla"
+    ],
+    "phones": [
+      "+34 624 023 190"
+    ],
+    "emails": [
+      "parohia.sf.osie.cordoba@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Calle Pintor Arbasia 1",
+      "14006 Córdoba"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-sevilla"
+  },
+  "es-ro-coslada": {
+    "locality": "Coslada",
+    "name": "St Nectarios the Wonderworker Romanian Orthodox Parish in Coslada",
+    "local": "Parohia „Sfântul Ierarh Nectarie Taumaturgul\" din Coslada",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4152-festivalul-de-colinde-bun-esti-doamne-bun-editia-2026-in-protoieria-madrid-est",
+      "https://www.sfnectariecoslada.ro/"
+    ],
+    "phones": [
+      "+34 677 275 236"
+    ],
+    "emails": [
+      "gcimpoca@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.sfnectariecoslada.ro/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Calle del Ferrocarril 21-23",
+      "28821 Coslada, Madrid"
+    ],
+    "address_source": "https://www.sfnectariecoslada.ro/",
+    "site": "https://www.sfnectariecoslada.ro/",
+    "parent": "es-ro-deanery-madrid-est"
+  },
   "es-ro-ejea-de-los-caballeros": {
     "locality": "Ejea de los Caballeros",
     "name": "St George the Pilgrim Romanian Orthodox Parish in Ejea de los Caballeros",
@@ -1119,6 +1392,32 @@
       "zaharieflorin48@gmail.com"
     ],
     "parent": "es-ro-deanery-aragon"
+  },
+  "es-ro-el-ejido": {
+    "locality": "El Ejido",
+    "name": "St John the Russian Romanian Orthodox Parish in El Ejido",
+    "local": "Parohia „Sfântul Mărturisitor Ioan Rusul\" din El Ejido",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3444-concert-de-colinde-in-protopopiatul-sevilla"
+    ],
+    "phones": [
+      "+34 642 065 453"
+    ],
+    "emails": [
+      "parohiaelejido@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Calle Venezuela 121",
+      "04700 El Ejido, Almería"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-sevilla"
   },
   "es-ro-elche": {
     "locality": "Elx / Elche",
@@ -1311,6 +1610,32 @@
     "site": "",
     "parent": "es-ro-deanery-catalunya-i"
   },
+  "es-ro-granada": {
+    "locality": "Maracena",
+    "name": "Saints Tryphon and Cecilius Romanian Orthodox Parish of Granada",
+    "local": "Parohia „Sfinții Mucenici Trifon și Ceciliu\" din Granada",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3444-concert-de-colinde-in-protopopiatul-sevilla"
+    ],
+    "phones": [
+      "+34 642 765 447"
+    ],
+    "emails": [
+      "prflopet@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Calle San Carlos 3",
+      "18200 Maracena, Granada"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-sevilla"
+  },
   "es-ro-graus": {
     "locality": "Graus",
     "name": "Romanian Orthodox Filial Community in Graus",
@@ -1338,6 +1663,33 @@
     ],
     "parent": "es-ro-huesca"
   },
+  "es-ro-guadalajara": {
+    "locality": "Guadalajara",
+    "name": "St John Cassian Romanian Orthodox Parish in Guadalajara",
+    "local": "Parohia „Sfântul Cuvios Ioan Casian\" din Guadalajara",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4152-festivalul-de-colinde-bun-esti-doamne-bun-editia-2026-in-protoieria-madrid-est",
+      "https://maper.mjusticia.gob.es/Maper/DetalleEntidadReligiosa.action?numeroInscripcion=015248"
+    ],
+    "phones": [
+      "+34 634 720 393"
+    ],
+    "emails": [
+      "parohiaguadalajara@yahoo.es"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Calle Nuevo Alamín, s/n",
+      "19005 Guadalajara"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-madrid-est"
+  },
   "es-ro-guissona": {
     "locality": "Guissona",
     "name": "Romanian Orthodox Filial Community in Guissona",
@@ -1364,6 +1716,32 @@
     ],
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-solsona"
+  },
+  "es-ro-huelva": {
+    "locality": "Huelva",
+    "name": "St Neagoe Basarab Romanian Orthodox Parish in Huelva",
+    "local": "Parohia „Sfântul Voievod Neagoe Basarab\" din Huelva",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3444-concert-de-colinde-in-protopopiatul-sevilla"
+    ],
+    "phones": [
+      "+34 662 508 703"
+    ],
+    "emails": [
+      "parohia_huelva@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Calle Santiago Apóstol 26, bajo izquierda",
+      "21002 Huelva"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-sevilla"
   },
   "es-ro-huesca": {
     "locality": "Huesca",
@@ -1413,11 +1791,66 @@
     "contact_checked": "2026-12-16",
     "address": [
       "Església de l'Hospitalet",
-      "Carrer de la Santa Faç, Dalt Vila",
+      "Carrer de la Santa Faç 12, Dalt Vila",
       "07800 Eivissa, Illes Balears"
     ],
-    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "address_source": "https://basilica.ro/parohul-din-ibiza-spune-cum-arata-pastoratia-in-vacanta-romanii-din-insula-muncesc-mult-dar-biserica-se-umple-cu-turisti/",
     "parent": "es-ro-deanery-catalunya-i"
+  },
+  "es-ro-jaen": {
+    "locality": "Jaén",
+    "name": "Saints Pachomius the Great and Jacob of Putna Romanian Orthodox Parish in Jaén",
+    "local": "Parohia „Sfântul Cuvios Pahomie cel Mare și Sfântul Ierarh Iacob Putneanul\" din Jaén",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/313-mai-2026/3958-hram-si-cununie-in-parohia-jaen",
+      "https://codigopostal.nearfinderes.com/codigo-postal/23009"
+    ],
+    "phones": [
+      "+34 643 248 148"
+    ],
+    "emails": [
+      "stefanbarsan87@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Polígono Los Olivares",
+      "Calle Iznatoraf 22",
+      "23009 Jaén"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+  },
+  "es-ro-jerez-de-la-frontera": {
+    "locality": "Jerez de la Frontera",
+    "name": "St Paisius of Neamț Romanian Orthodox Filial Community in Jerez de la Frontera",
+    "local": "Filia Parohiei „Sfântul Cuvios Paisie de la Neamț\" din Jerez de la Frontera",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.jerez.es/guianoreste"
+    ],
+    "phones": [
+      "+34 642 886 355"
+    ],
+    "emails": [
+      "rihanaanisia@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.romaniidinspania.com/biserici-ortodoxe-andaluzia/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Iglesia San Enrique, Barriada San Enrique",
+      "Calle Abiertas de Caulina 5",
+      "11405 Jerez de la Frontera, Cádiz"
+    ],
+    "address_source": "https://www.jerez.es/guianoreste",
+    "parent": "es-ro-cadiz"
   },
   "es-ro-la-aldea-de-san-nicolas": {
     "name": "St Mary of Egypt Romanian Orthodox Filial Community in La Aldea de San Nicolás",
@@ -1688,6 +2121,92 @@
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-asturias"
   },
+  "es-ro-madrid-vicalvaro": {
+    "locality": "Madrid, Vicálvaro",
+    "name": "St Mercurius Romanian Orthodox Parish in Vicálvaro",
+    "local": "Parohia „Sfântul Mare Mucenic Mercurie\" din Vicálvaro",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://obispadoortodoxo.es/index.php/component/content/article/295-evenimente-2025/aprilie-2025/3534-intrunirea-preotilor-protoieriei-madrid-est",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4134-hramul-parohiei-din-ajalvir"
+    ],
+    "phones": [
+      "+34 643 892 907"
+    ],
+    "emails": [
+      "vadimpatrinica@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Carretera de Vicálvaro a la Estación de O'Donnell 1",
+      "28032 Madrid"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-madrid-est"
+  },
+  "es-ro-mahon": {
+    "parent": "es-ro-menorca",
+    "name": "Holy Brâncoveanu Martyrs Romanian Orthodox Worship Site in Maó",
+    "local": "Loc de slujire al Parohiei „Sfinții Martiri Brâncoveni\" din Maó",
+    "seat": "Maó",
+    "locality": "Maó / Mahón",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://bisbatdemenorca.org/diocesi/parroquies-esglesies-i-ermites-de-menorca/arxiprestat-de-mao/esglesia-de-sant-josep/",
+      "https://www.pluralismoyconvivencia.es/wp-content/uploads/2018/12/Minor%C3%ADas-religiosas-en-las-Illes-Balears.pdf#page=79"
+    ],
+    "address_source": "https://bisbatdemenorca.org/diocesi/parroquies-esglesies-i-ermites-de-menorca/arxiprestat-de-mao/esglesia-de-sant-josep/",
+    "address": [
+      "Església de Sant Josep",
+      "Carrer Cós de Gràcia 22",
+      "07702 Maó, Illes Balears"
+    ],
+    "phones": [
+      "+40 742 511 771"
+    ],
+    "emails": [
+      "alexandru_mldvn@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "es-ro-malaga": {
+    "locality": "Benalmádena",
+    "name": "St John the Baptist Romanian Orthodox Parish of Málaga",
+    "local": "Parohia „Sfântul Ioan Botezătorul\" din Málaga",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3444-concert-de-colinde-in-protopopiatul-sevilla",
+      "https://bisericaortodoxamalaga.com/contact/"
+    ],
+    "phones": [
+      "+34 670 891 805",
+      "+34 678 163 523"
+    ],
+    "emails": [
+      "dimitrie3@yahoo.es"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://bisericaortodoxamalaga.com/contact/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Avenida del Atlántico 1",
+      "Benalmádena, Málaga"
+    ],
+    "address_source": "https://bisericaortodoxamalaga.com/contact/",
+    "site": "https://bisericaortodoxamalaga.com/",
+    "parent": "es-ro-deanery-sevilla"
+  },
   "es-ro-mallen-tudela": {
     "locality": "Tudela",
     "name": "St Simeon the Righteous Romanian Orthodox Parish of Mallén and Tudela",
@@ -1742,6 +2261,60 @@
     ],
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-catalunya-i"
+  },
+  "es-ro-mejorada-del-campo": {
+    "locality": "Mejorada del Campo",
+    "name": "Meeting of the Lord Romanian Orthodox Parish in Mejorada del Campo",
+    "local": "Parohia „Întâmpinarea Domnului\" din Mejorada del Campo",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4152-festivalul-de-colinde-bun-esti-doamne-bun-editia-2026-in-protoieria-madrid-est",
+      "https://obispadoortodoxo.es/index.php/component/content/article/295-evenimente-2025/aprilie-2025/3534-intrunirea-preotilor-protoieriei-madrid-est"
+    ],
+    "phones": [
+      "+34 642 139 236"
+    ],
+    "emails": [
+      "csa_sem@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Calle Castilla 4, nave 16",
+      "28840 Mejorada del Campo, Madrid"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-madrid-est"
+  },
+  "es-ro-menorca": {
+    "locality": "Ciutadella de Menorca",
+    "name": "Holy Brâncoveanu Martyrs Romanian Orthodox Parish on Menorca",
+    "local": "Parohia „Sfinții Martiri Brâncoveni\" din Menorca",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://bisbatdemenorca.org/diocesi/parroquies-esglesies-i-ermites-de-menorca/arxiprestat-de-ciutadella/esglesia-verge-del-carme/",
+      "https://www.pluralismoyconvivencia.es/wp-content/uploads/2018/12/Minor%C3%ADas-religiosas-en-las-Illes-Balears.pdf#page=79"
+    ],
+    "address": [
+      "Església Verge del Carme",
+      "Carrer de Maó 16",
+      "07760 Ciutadella de Menorca, Illes Balears"
+    ],
+    "address_source": "https://bisbatdemenorca.org/diocesi/parroquies-esglesies-i-ermites-de-menorca/arxiprestat-de-ciutadella/esglesia-verge-del-carme/",
+    "phones": [
+      "+40 742 511 771"
+    ],
+    "emails": [
+      "alexandru_mldvn@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16"
   },
   "es-ro-monforte-de-lemos": {
     "name": "Romanian Orthodox Filial Community in Monforte de Lemos",
@@ -1823,6 +2396,37 @@
     ],
     "address_source": "https://www.diocesisbarbastromonzon.org/diocesis/nuestras-delegaciones/",
     "parent": "es-ro-lleida-lerida"
+  },
+  "es-ro-motril": {
+    "locality": "Motril",
+    "name": "Pentecost Romanian Orthodox Parish in Motril",
+    "local": "Parohia „Pogorârea Sfântului Duh\" din Motril",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3444-concert-de-colinde-in-protopopiatul-sevilla",
+      "https://parohiamotril.es/contact"
+    ],
+    "phones": [
+      "+34 627 268 482",
+      "+34 642 215 001"
+    ],
+    "emails": [
+      "parohia.motril.episcopia@gmail.com",
+      "motril@mitropolia.eu"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://parohiamotril.es/contact"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Calle Miguel Hernández 4",
+      "18600 Motril, Granada"
+    ],
+    "address_source": "https://parohiamotril.es/contact",
+    "site": "https://parohiamotril.es/index.php",
+    "parent": "es-ro-deanery-sevilla"
   },
   "es-ro-murcia": {
     "locality": "Murcia",
@@ -2043,6 +2647,33 @@
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-asturias"
   },
+  "es-ro-pozoblanco": {
+    "locality": "Pozoblanco",
+    "name": "St Philothea Romanian Orthodox Parish in Pozoblanco",
+    "local": "Parohia „Sfânta Muceniță Filofteia\" din Pozoblanco",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://maper.mjusticia.gob.es/Maper/DetalleEntidadReligiosa.action?numeroInscripcion=015226",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2018/177-aprilie-2018/1557-slujba-invierii-locatii-si-orar-episcopia-spaniei-si-portugaliei"
+    ],
+    "phones": [
+      "+34 671 413 868"
+    ],
+    "emails": [
+      "prsorinmunteanu@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Calle Cervantes 26",
+      "14400 Pozoblanco, Córdoba"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-sevilla"
+  },
   "es-ro-puerto-de-sagunto": {
     "name": "Synaxis of the Mother of God Romanian Orthodox Parish in Port de Sagunt",
     "local": "Parohia „Soborul Maicii Domnului\" din Puerto de Sagunto",
@@ -2177,6 +2808,61 @@
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-lugo"
   },
+  "es-ro-rivas-vaciamadrid": {
+    "locality": "Rivas-Vaciamadrid",
+    "name": "St Menas Romanian Orthodox Parish in Rivas-Vaciamadrid",
+    "local": "Parohia „Sfântul Mare Mucenic Mina\" din Rivas-Vaciamadrid",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4152-festivalul-de-colinde-bun-esti-doamne-bun-editia-2026-in-protoieria-madrid-est",
+      "https://obispadoortodoxo.es/index.php/component/content/article/295-evenimente-2025/aprilie-2025/3534-intrunirea-preotilor-protoieriei-madrid-est"
+    ],
+    "phones": [
+      "+34 630 201 989"
+    ],
+    "emails": [
+      "bisericarivas@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Calle Gabriel Celaya 3",
+      "28523 Rivas-Vaciamadrid, Madrid"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-madrid-est"
+  },
+  "es-ro-roquetas-de-mar": {
+    "locality": "Roquetas de Mar",
+    "name": "Baptism of the Lord Romanian Orthodox Parish in Roquetas de Mar",
+    "local": "Parohia „Botezul Domnului\" din Roquetas de Mar",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4135-sedinta-de-toamna-a-protopopiatului-sevilla",
+      "https://rolink.es/es/roquetas-de-mar/iglesias"
+    ],
+    "phones": [
+      "+34 670 716 938"
+    ],
+    "emails": [
+      "ioan_postoi@yahoo.es"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://rolink.es/es/roquetas-de-mar/iglesias"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Avenida Asturias 39",
+      "04740 Roquetas de Mar, Almería"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-sevilla"
+  },
   "es-ro-sabadell": {
     "locality": "Sabadell",
     "name": "St Thecla Romanian Orthodox Parish in Sabadell",
@@ -2231,6 +2917,34 @@
     ],
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-asturias"
+  },
+  "es-ro-san-isidro-de-nijar": {
+    "locality": "San Isidro de Níjar",
+    "name": "Saints Cyrus and John Romanian Orthodox Parish in San Isidro de Níjar",
+    "local": "Parohia „Sfinții Doctori fără de arginți Chir și Ioan\" din San Isidro de Níjar",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4137-slujire-arhiereasca-in-parohia-san-isidro-de-nijar",
+      "https://www.caritasalmeria.org/te-ayudamos/te-ayudamos/"
+    ],
+    "phones": [
+      "+34 641 133 044"
+    ],
+    "emails": [
+      "iacov_2itb@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://rolink.es/es/nijar/parohia-ortodoxa-romana-sfintii-doctori-fara-de-arginti-chir"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Iglesia de San Isidro Labrador",
+      "Plaza de la Colonización 6",
+      "04117 San Isidro de Níjar, Almería"
+    ],
+    "address_source": "https://www.caritasalmeria.org/te-ayudamos/te-ayudamos/"
   },
   "es-ro-san-sebastian-donostia": {
     "name": "Holy Martyr Sebastian Romanian Orthodox Parish in Donostia",
@@ -2358,6 +3072,33 @@
     ],
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-asturias"
+  },
+  "es-ro-sevilla": {
+    "locality": "Sevilla",
+    "name": "St Demetrius of Basarabov Romanian Orthodox Parish in Sevilla",
+    "local": "Parohia „Sfântul Dimitrie Basarabov\" din Sevilla",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3444-concert-de-colinde-in-protopopiatul-sevilla"
+    ],
+    "phones": [
+      "+34 642 513 440"
+    ],
+    "emails": [
+      "viorel.halauca@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Iglesia de la Misericordia",
+      "Calle Misericordia 1, Plaza de Zurbarán",
+      "41003 Sevilla"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-sevilla"
   },
   "es-ro-solsona": {
     "locality": "Solsona",
@@ -2492,6 +3233,33 @@
       "parohiateruel2025@hotmail.com"
     ],
     "parent": "es-ro-deanery-aragon"
+  },
+  "es-ro-torrejon-de-ardoz": {
+    "locality": "Torrejón de Ardoz",
+    "name": "St Panteleimon Romanian Orthodox Parish in Torrejón de Ardoz",
+    "local": "Parohia „Sfântul Mare Mucenic Pantelimon\" din Torrejón de Ardoz",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4152-festivalul-de-colinde-bun-esti-doamne-bun-editia-2026-in-protoieria-madrid-est",
+      "https://obispadoortodoxo.es/index.php/component/content/article/295-evenimente-2025/aprilie-2025/3534-intrunirea-preotilor-protoieriei-madrid-est"
+    ],
+    "phones": [
+      "+34 642 263 801"
+    ],
+    "emails": [
+      "savumihaicatalin@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Calle Solana 13, nave",
+      "28850 Torrejón de Ardoz, Madrid"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-madrid-est"
   },
   "es-ro-torrent": {
     "name": "St Ephraim the New Romanian Orthodox Parish in Torrent",
@@ -2812,6 +3580,33 @@
     ],
     "contact_checked": "2026-12-16",
     "parent": "es-ro-deanery-castellon"
+  },
+  "es-ro-villarejo-de-salvanes": {
+    "locality": "Villarejo de Salvanés",
+    "name": "St John of Prislop Romanian Orthodox Parish in Villarejo de Salvanés",
+    "local": "Parohia „Sfântul Cuvios Ioan de la Prislop\" din Villarejo de Salvanés",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://obispadoortodoxo.es/index.php/component/content/article/295-evenimente-2025/aprilie-2025/3534-intrunirea-preotilor-protoieriei-madrid-est",
+      "https://romanialangatine.com/institutii-publice/biserici/biserica-parohia-sfantul-cuvios-ioan-de-la-prislo-madrid-2299"
+    ],
+    "phones": [
+      "+34 667 270 217"
+    ],
+    "emails": [
+      "pr.sebastianhart@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Calle Silo 3, nave",
+      "28590 Villarejo de Salvanés, Madrid"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-madrid-est"
   },
   "es-ro-vinaros": {
     "name": "Holy Martyr Charalambos Romanian Orthodox Parish in Vinaròs",

@@ -3430,6 +3430,88 @@
         "Where a numbered address is designated the priest's address and its institutional use is not independently established, the entry keeps the documented settlement without that address. Buletić's postal code appears inverted in the diocesan listing and is withheld.",
         "The landline printed as +387 53 for Rastuša and Ukrinica is incomplete. The separately listed complete parish mobile remains."
       ]
+    },
+    "ba-zvornik-tuzla-teslic-venues": {
+      "v": 1,
+      "country": "BA",
+      "checked": "2026-12-16",
+      "scope": "Teslić Deanery parish and filial worship venues",
+      "summary": {
+        "existing_worship_sites_updated": 40,
+        "new_sites": 0
+      },
+      "decisions": [
+        "The civic count of two churches in Čečava covers the village's Nativity church and Saint Procopius in the Stupa hamlet. The eparchy and local publication identify Saint Procopius as part of Osredak Parish. The existing row now has the local postal location.",
+        "The older Kuzmani filial profile still says construction, while the diocesan report of the 2025 patronal feast establishes current liturgical use at Gornji Kuzmani.",
+        "The official Bosnian government grant specifies Donji Vitkovci for the Saints Constantine and Helen Church, matching diocesan reporting.",
+        "Ljeb's church and cemetery chapel have the same dedication and distinct buildings. The two Saint Sisoes venues in Uzvinska likewise are physically distinct.",
+        "The wooden Dormition Church in Vrućica was consecrated in 2012. It is distinct from both the Saints Peter and Paul parish church and the Ascension Church in Banja Vrućica."
+      ],
+      "held": [
+        {
+          "lead": "Markovića Cemetery Chapel in Mladikovine",
+          "reason": "The diocesan profile reports construction and exact completion remains unverified."
+        },
+        {
+          "lead": "Očauš Cemetery Chapel, Gornje Bijelo Bučje Chapel and Archangel Michael Church at Krivaja",
+          "reason": "The source describes construction or foundations. No newer public worship evidence verified."
+        },
+        {
+          "lead": "Upper Šnjegotina church",
+          "reason": "The municipality lists a church in its spatial plan. Current public worship, dedication and exact canonical affiliation could not be verified."
+        },
+        {
+          "lead": "New Tešanj candle chapel",
+          "reason": "Recent project funding does not establish separate worship or public opening."
+        }
+      ]
+    },
+    "ba-zvornik-tuzla-modrica-gradacac-contacts": {
+      "v": 1,
+      "country": "BA",
+      "checked": "2026-12-16",
+      "scope": "Modriča and Gradačac Deanery, including Šamac",
+      "summary": {
+        "new_deaneries": 1,
+        "existing_parishes_updated": 18,
+        "existing_venues_updated": 5,
+        "existing_monasteries_updated": 1,
+        "distinct_phones": 25,
+        "distinct_emails": 10,
+        "direct_websites": 1
+      },
+      "decision": [
+        "All 18 current parish profile links have stable IDs. The deanery introduction repeats a 2013 count of 19 and does not identify the additional historical entry.",
+        "The deanery office is published in Šamac, with a shared office and clergy contact with Šamac First Parish. The Šamac church name and street are preserved independently.",
+        "Duga Njiva is the monastery's published name. Its upper church is dedicated to Prophet Elijah and its lower crypt is separately dedicated to Saint Prince Lazar and the Serbian New Martyrs.",
+        "The diocesan catalog and national Church site link the former Miloševac parish website. The published old HTTP address now redirects to the parish's official Facebook page, which identifies the same parish municipality and church and responded during verification. Publish that canonical secure destination.",
+        "The historic Modriča parish website failed DNS or lookup in HTTPS and HTTP probes, and the web reader could not open it. The official diocesan individual pages remain as sources. The shared fax number on the Modriča profiles was excluded from phone fields.",
+        "The official Tolisa profile truncates both phone fields and leaves email blank. The parish remains listed with its verified seat and no inferred contact. Later research can look for a public number for the currently assigned priest.",
+        "Only shared addresses explicitly identified as official seats or the institution itself are published. Numbered priest-address lines that do not meet that test were held."
+      ]
+    },
+    "ba-zvornik-tuzla-modrica-gradacac-venues": {
+      "v": 1,
+      "country": "BA",
+      "checked": "2026-12-16",
+      "scope": "Filial worship sites of the Modriča and Gradačac Deanery",
+      "summary": {
+        "new_worship_venues": 1,
+        "existing_venues_updated": 31
+      },
+      "decisions": [
+        "Duga Njiva Monastery has a Prophet Elijah upper church and a distinct lower crypt dedicated to Saint Prince Lazar and the Serbian New Martyrs. Both the diocese and the municipal field study describe two places of worship. Add the crypt under the one existing monastery and leave its primary church represented by the monastery record.",
+        "Saint Basil of Ostrog in Vukosavlje was solemnly consecrated in October 2026, and the diocese's 2024 reports already show liturgical use. The older construction label in the filial page is superseded.",
+        "The Saint Basil of Ostrog site described as Grebnice by the parish corresponds to the independently mapped church in neighboring Novo Selo 2, whose consecration was reported in 2016. The existing row is retained, with the exact site qualified by Novo Selo and Grebnice rather than a duplicate.",
+        "The Jasenovac New Martyrs Cemetery Chapel in Škarić was consecrated by Metropolitan Fotije in October 2025. The other cemetery and filial chapels were identified by their official profiles.",
+        "Where the civic settlement crosses a municipal boundary and a more precise venue location is unavailable, only the shared settlement name is used."
+      ],
+      "held": [
+        {
+          "lead": "Holy Cross Church at Spletena Lipa, Gornja Zelinja",
+          "reason": "Construction is the latest definite ecclesiastical evidence found. The existing lead remains without further publication claims."
+        }
+      ]
     }
   }
 }

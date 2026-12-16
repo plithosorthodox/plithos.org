@@ -1976,6 +1976,28 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-monastery-manastir-duga-njiva": {
+    "name": "Duga Njiva Monastery",
+    "local": "Манастир Дуга Њива",
+    "seat": "Duga Njiva, Trebava, Modriča",
+    "address": [
+      "Duga Njiva bb",
+      "74489 Koprivna",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-duga-njiva",
+      "https://manastiri.rs/eparhije/zvornicko-tuzlanska/manastir-duga-njiva/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 300 740"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-duga-njiva"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "ba-sr-zt-monastery-manastir-krstova-gora": {
     "name": "Holy Cross Monastery at Krstova Gora",
     "local": "Манастир Часног Крста на Крстовој гори",
@@ -4125,6 +4147,755 @@
     ],
     "checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-242": {
+    "name": "Vranjak Parish",
+    "local": "Врањачка",
+    "seat": "Vranjak, Modriča",
+    "parent": "ba-sr-zt-modrica-gradacac-deanery",
+    "address": [
+      "Vranjak bb",
+      "74487 Vranjak",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/vranjacka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 680 599",
+      "+387 53 871 446"
+    ],
+    "emails": [
+      "slobodan75tosic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/vranjacka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-242-site-filijalni-hram-groblje-njivice": {
+    "name": "Saint Stephen Cemetery Church in Njivice",
+    "local": "Храм Светог архиђакона и првомученика Стефана у Врањаку, на гробљу Њивице",
+    "seat": "Njivice, Vranjak, Modriča",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/vranjacka/filijalni-hram-groblje-njivice"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-242-site-filijalni-hram-pokrova-presvete-bogorodice": {
+    "name": "Protection of the Theotokos Church in Vranjak",
+    "local": "Храм Покрова Пресвете Богородице у Врањаку",
+    "seat": "Vranjak, Modriča",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/vranjacka/filijalni-hram-pokrova-presvete-bogorodice"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-242-site-hram-svetog-velikomucenika-georgija-u-vranjaku": {
+    "name": "Saint George Church in Vranjak",
+    "local": "Храм Светог великомученика Георгија у Врањаку",
+    "seat": "Vranjak, Modriča",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/vranjacka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-244": {
+    "name": "Garevac First Parish of Saint Paraskeva",
+    "local": "Гаревац - Храм Преподобне Параскеве 1. парохија",
+    "seat": "Novo Naselje, Garevac, Modriča",
+    "parent": "ba-sr-zt-modrica-gradacac-deanery",
+    "address": [
+      "Svetog Ilije 15",
+      "74480 Modriča",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/garevac-hram-prepodobne-paraskeve-1-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 804 654"
+    ],
+    "emails": [
+      "otacnikola86@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/garevac-hram-prepodobne-paraskeve-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-244-site-hram-prepodobne-mati-paraskeve-svete-petke-u-garevcu": {
+    "name": "Saint Paraskeva Church in Garevac",
+    "seat": "Novo Naselje, Garevac, Modriča",
+    "address": [
+      "Svetog Ilije 15",
+      "74480 Modriča",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/garevac-hram-prepodobne-paraskeve-1-parohija",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/garevac-hram-prepodobne-paraskeve-2-parohija"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-245": {
+    "name": "Garevac Second Parish of Saint Paraskeva",
+    "local": "Гаревац - Храм Преподобне Параскеве 2. парохија",
+    "seat": "Novo Naselje, Garevac, Modriča",
+    "parent": "ba-sr-zt-modrica-gradacac-deanery",
+    "address": [
+      "Svetog Ilije 15",
+      "74480 Modriča",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/garevac-hram-prepodobne-paraskeve-2-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 000 676"
+    ],
+    "emails": [
+      "nenadjeremic@ymail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/garevac-hram-prepodobne-paraskeve-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-246": {
+    "name": "Gradačac Parish",
+    "local": "Градачачка",
+    "seat": "Gradačac",
+    "parent": "ba-sr-zt-modrica-gradacac-deanery",
+    "address": [
+      "Huseina kapetana Gradaščevića bb",
+      "76250 Gradačac",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/gradacacka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 536 162"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/gradacacka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-246-site-hram-svetog-proroka-ilije-u-gradaccu": {
+    "name": "Prophet Elijah Church in Gradačac",
+    "seat": "Gradačac",
+    "address": [
+      "Huseina kapetana Gradaščevića bb",
+      "76250 Gradačac",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/gradacacka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-247": {
+    "name": "Koprivna Parish",
+    "local": "Копривљанска",
+    "seat": "Koprivna, Modriča",
+    "parent": "ba-sr-zt-modrica-gradacac-deanery",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/koprivljanska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 881 206",
+      "+387 53 878 171"
+    ],
+    "emails": [
+      "jadranko.st@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/koprivljanska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-247-site-filijalni-hram-svete-petke": {
+    "name": "Saint Paraskeva Church in Koprivna",
+    "local": "Храм Преподобне мати Параскеве - Свете Петке у Копривни",
+    "seat": "Koprivna, Modriča",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/koprivljanska/filijalni-hram-svete-petke"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-247-site-hram-vaznesenja-gospodnjeg-u-koprivni": {
+    "name": "Ascension of the Lord Church in Koprivna",
+    "local": "Храм Вазнесења Господњег у Копривни",
+    "seat": "Koprivna, Modriča",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/koprivljanska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-249": {
+    "name": "Kruškovo Polje Parish",
+    "local": "Крушковопољска",
+    "seat": "Kruškovo Polje, Šamac",
+    "parent": "ba-sr-zt-modrica-gradacac-deanery",
+    "address": [
+      "Kruškovo Polje bb",
+      "76239 Crkvina",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/kruskovopoljska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 238 803",
+      "+387 54 684 042"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/kruskovopoljska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-249-site-filijalni-hram-lugovi": {
+    "name": "Saint Sisoes Church in Lugovi",
+    "local": "Храм Преподобног Сисоја Великог у селу Лугови",
+    "seat": "Lugovi, Šamac",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/kruskovopoljska/filijalni-hram-lugovi"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-249-site-hram-svetog-kneza-lazara-u-kruskovom-polju": {
+    "name": "Saint Prince Lazar Church in Kruškovo Polje",
+    "local": "Храм Светог кнеза Лазара у Крушковом Пољу",
+    "seat": "Kruškovo Polje, Šamac",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/kruskovopoljska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-251": {
+    "name": "Miloševac Parish",
+    "local": "Милошевачка",
+    "seat": "Miloševac, Modriča",
+    "parent": "ba-sr-zt-modrica-gradacac-deanery",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/milosevacka",
+      "https://www.facebook.com/svetinikola.org"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 528 320",
+      "+387 53 870 009"
+    ],
+    "site": "https://www.facebook.com/svetinikola.org",
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/milosevacka",
+      "https://www.facebook.com/svetinikola.org"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-251-site-hram-svetoga-nikole-u-milosevcu": {
+    "name": "Saint Nicholas Church in Miloševac",
+    "seat": "Miloševac, Modriča",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/milosevacka",
+      "https://www.facebook.com/svetinikola.org"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 53 870 009"
+    ],
+    "site": "https://www.facebook.com/svetinikola.org",
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/milosevacka",
+      "https://www.facebook.com/svetinikola.org"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-252": {
+    "name": "Modriča First Parish",
+    "local": "Модричка прва",
+    "seat": "Modriča",
+    "parent": "ba-sr-zt-modrica-gradacac-deanery",
+    "address": [
+      "Vidovdanska 15",
+      "74480 Modriča",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/modricka-prva"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 838 222"
+    ],
+    "emails": [
+      "stankovicstamenko@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/modricka-prva"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-252-site-filijalni-hram-dobrinja": {
+    "name": "Saint Panteleimon Church in Dobrinja",
+    "local": "Храм Светог великомученика Пантелејмона у Добрињи",
+    "seat": "Dobrinja, Modriča",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/modricka-prva/filijalni-hram-dobrinja"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-252-site-hram-uspenja-presvete-bogorodice-u-modrici": {
+    "name": "Dormition of the Theotokos Church in Modriča",
+    "seat": "Modriča",
+    "address": [
+      "Vidovdanska 15",
+      "74480 Modriča",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/modricka-prva",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/modricka-treca"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-254": {
+    "name": "Modriča Second Parish",
+    "local": "Модричка друга",
+    "seat": "Modriča",
+    "parent": "ba-sr-zt-modrica-gradacac-deanery",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/modricka-druga"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 549 452"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/modricka-druga"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-254-site-filijalni-hram-visnjik": {
+    "name": "Protection of the Theotokos Church in Višnjik",
+    "local": "Храм Покрова Пресвете Богородице у насељу Вишњик, Модрича",
+    "seat": "Višnjik, Modriča",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/modricka-druga/filijalni-hram-visnjik"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-256": {
+    "name": "Modriča Third Parish",
+    "local": "Модричка трећа",
+    "seat": "Modriča",
+    "parent": "ba-sr-zt-modrica-gradacac-deanery",
+    "address": [
+      "Vidovdanska 15",
+      "74480 Modriča",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/modricka-treca"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 568 706"
+    ],
+    "emails": [
+      "branko.cvjetkovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/modricka-treca"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-257": {
+    "name": "Modriča Fourth Parish",
+    "local": "Модричка четврта",
+    "seat": "Modriča",
+    "parent": "ba-sr-zt-modrica-gradacac-deanery",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/modricka-cetvrta"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 930 240"
+    ],
+    "emails": [
+      "lazicsinisa@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/modricka-cetvrta"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-258": {
+    "name": "Novi Grad Parish near Odžak",
+    "local": "Новоградска",
+    "seat": "Novi Grad, Odžak",
+    "parent": "ba-sr-zt-modrica-gradacac-deanery",
+    "address": [
+      "Novi Grad bb",
+      "76290 Odžak",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/novogradska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 002 740"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/novogradska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-258-site-filijalni-hram-gnionica": {
+    "name": "Saint Prince Lazar Church in Gnionica",
+    "local": "Храм Светог великомученика кнеза Лазара у Гнионици",
+    "seat": "Gnionica, Vukosavlje",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/novogradska/filijalni-hram-gnionica"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-258-site-filijalni-hram-gnionica-groblje": {
+    "name": "Pentecost Cemetery Chapel in Gnionica",
+    "local": "Гробљанска капела Силаска Светог Духа на апостоле у Гнионици",
+    "seat": "Gnionica, Vukosavlje",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/novogradska/filijalni-hram-gnionica-groblje"
+    ],
+    "checked": "2026-12-16",
+    "rank": "Cemetery Chapel"
+  },
+  "ba-sr-zt-parish-258-site-filijalni-hram-josava": {
+    "name": "Saint Marina Church in Jošava",
+    "local": "Храм Свете великомученице Марине у Јошави",
+    "seat": "Jošava, Vukosavlje",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/novogradska/filijalni-hram-josava"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-258-site-filijalni-hram-vukosavlje": {
+    "name": "Saint Basil of Ostrog Church in Vukosavlje",
+    "local": "Храм Светог Василија Острошког у Вукосављу",
+    "seat": "Vukosavlje",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/novogradska/filijalni-hram-vukosavlje",
+      "https://www.eparhijazt.com/sr/news/vijesti-iz-eparhije/bogosluzenja/8848.osvestan-hram-svetog-vasilija-ostroskog-u-vukosavlju.html",
+      "https://www.eparhijazt.com/vijesti/vijesti-iz-eparhije/vukosavlje-sveti-sava-moja-slava"
+    ],
+    "checked": "2026-12-16",
+    "rank": "Church"
+  },
+  "ba-sr-zt-parish-258-site-hram-svetih-apostola-petra-i-pavla-u-novom-gradu": {
+    "name": "Saints Peter and Paul Church in Novi Grad near Odžak",
+    "local": "Храм Светих апостола Петра и Павла у Новом Граду",
+    "seat": "Novi Grad, Odžak",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/novogradska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-260": {
+    "name": "Skugrić Parish",
+    "local": "Скугрићка",
+    "seat": "Skugrić, Modriča",
+    "parent": "ba-sr-zt-modrica-gradacac-deanery",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/skugricka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 804 990",
+      "+387 53 876 115"
+    ],
+    "emails": [
+      "tovirac_nebojsa@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/skugricka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-260-site-hram-rodjenja-presvete-bogorodice-u-skugricu": {
+    "name": "Nativity of the Theotokos Church in Skugrić",
+    "local": "Храм Рођења Пресвете Богородице у Скугрићу",
+    "seat": "Skugrić, Modriča",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/skugricka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-261": {
+    "name": "Slatina Parish",
+    "local": "Слатинска",
+    "seat": "Gornja Slatina, Šamac",
+    "parent": "ba-sr-zt-modrica-gradacac-deanery",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/slatinska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 809 656"
+    ],
+    "emails": [
+      "drdragan87@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/slatinska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-261-site-filijalni-hram-donja-slatina": {
+    "name": "Saint Lupus Church in Donja Slatina",
+    "local": "Храм Светог мученика Лупа у Доњој Слатини",
+    "seat": "Donja Slatina, Šamac",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/slatinska/filijalni-hram-donja-slatina"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-261-site-filijalni-hram-gajevi": {
+    "name": "Saint Paraskeva Memorial Church in Gajevi",
+    "local": "Спомен храм Преподобне мати Параскеве - Свете Петке у селу Гајеви",
+    "seat": "Gajevi, Šamac",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/slatinska/filijalni-hram-gajevi"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-261-site-filijalni-hram-srednja-slatina": {
+    "name": "Prophet Elijah Cemetery Chapel in Srednja Slatina",
+    "local": "Капела Светог пророка Илије на гробљу у Средњој Слатини",
+    "seat": "Srednja Slatina, Šamac",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/slatinska/filijalni-hram-srednja-slatina"
+    ],
+    "checked": "2026-12-16",
+    "rank": "Cemetery Chapel"
+  },
+  "ba-sr-zt-parish-261-site-hram-svetoga-save-u-gornjoj-slatini": {
+    "name": "Saint Sava Church in Gornja Slatina",
+    "local": "Храм Светога Саве у Горњој Слатини",
+    "seat": "Gornja Slatina, Šamac",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/slatinska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-265": {
+    "name": "Tolisa Parish",
+    "local": "Толишка",
+    "seat": "Gornja Tolisa, Modriča",
+    "parent": "ba-sr-zt-modrica-gradacac-deanery",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/toliska",
+      "https://fmroi.gov.ba/v3/wp-content/uploads/2024/06/KONACNA-RANG-LISTA-JP-INFRA-BiH-2024-2025_31.05.2024.-1.pdf#page=92"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-265-site-filijalni-hram-gornja-zelinja": {
+    "name": "Dormition of the Theotokos Church in Gornja Zelinja",
+    "local": "Храм Успења Пресвете Богородице у Горњој Зелињи",
+    "seat": "Gornja Zelinja",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/toliska/filijalni-hram-gornja-zelinja"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-265-site-filijalni-hram-gornje-krecane": {
+    "name": "Saint Mark Church in Gornje Krečane",
+    "local": "Храм Светог апостола и јеванђелисте Марка у Горњим Кречанама",
+    "seat": "Gornje Krečane",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/toliska/filijalni-hram-gornje-krecane"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-265-site-filijalni-hram-gornji-rijecani": {
+    "name": "Ascension of the Lord Church in Gornji Riječani",
+    "local": "Храм Вазнесења Господњег у Горњим Ријечанима",
+    "seat": "Gornji Riječani",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/toliska/filijalni-hram-gornji-rijecani"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-265-site-hram-svetih-apostola-petra-i-pavla-u-gornjoj-tolisi": {
+    "name": "Saints Peter and Paul Church in Gornja Tolisa",
+    "local": "Храм Светих апостола Петра и Павла у Горњој Толиси",
+    "seat": "Gornja Tolisa, Modriča",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/toliska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-267": {
+    "name": "Crkvina Parish",
+    "local": "Црквинска",
+    "seat": "Crkvina, Šamac",
+    "parent": "ba-sr-zt-modrica-gradacac-deanery",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/crkvinska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 750 969",
+      "+387 54 683 030"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/crkvinska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-267-site-filijalni-hram-groblje-skaric": {
+    "name": "Holy New Martyrs of Jasenovac Cemetery Chapel in Škarić",
+    "local": "Капела Светих српских новомученика јасеновачких на гробљу у Шкарићу",
+    "seat": "Škarić, Šamac",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/crkvinska/filijalni-hram-groblje-skaric",
+      "https://www.eparhijazt.com/vijesti/bogosluzena/mitropolit-fotije-u-skaricu-osvestao-kapelu-novomucenika-jasenovackih"
+    ],
+    "checked": "2026-12-16",
+    "rank": "Cemetery Chapel"
+  },
+  "ba-sr-zt-parish-267-site-hram-vaznesenja-gospodnjeg-u-crkvini": {
+    "name": "Ascension of the Lord Church in Crkvina",
+    "local": "Храм Вазнесења Господњег у Црквини",
+    "seat": "Crkvina, Šamac",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/crkvinska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-268": {
+    "name": "Šamac First Parish",
+    "local": "Шамачка прва",
+    "seat": "Šamac",
+    "parent": "ba-sr-zt-modrica-gradacac-deanery",
+    "address": [
+      "Cara Dušana 25",
+      "76230 Šamac",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/samacka-prva"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 337 347"
+    ],
+    "emails": [
+      "o.nenadtojic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/samacka-prva"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-268-site-filijalni-hram-donja-dubica": {
+    "name": "Dormition of the Theotokos Church in Donja Dubica",
+    "local": "Храм Успења Пресвете Богородице у Доњој Дубици код Шамца",
+    "seat": "Donja Dubica, Odžak",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/samacka-prva/filijalni-hram-donja-dubica"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-268-site-filijalni-hram-groblje-kapela-sv-kneza-lazara": {
+    "name": "Saint Prince Lazar and the Serbian New Martyrs Cemetery Chapel in Šamac",
+    "local": "Капела Светог великомученика кнеза Лазара и Светих српских новомученика на гробљу у Шамцу",
+    "seat": "Šamac",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/samacka-prva/filijalni-hram-groblje-kapela-sv-kneza-lazara"
+    ],
+    "checked": "2026-12-16",
+    "rank": "Cemetery Chapel"
+  },
+  "ba-sr-zt-parish-268-site-filijalni-hram-pisari": {
+    "name": "Beheading of Saint John the Baptist Chapel in Pisari",
+    "local": "Капела Усјековања главе Светог Јована Крститеља у селу Писари код Шамца",
+    "seat": "Pisari, Šamac",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/samacka-prva/filijalni-hram-pisari"
+    ],
+    "checked": "2026-12-16",
+    "rank": "Chapel"
+  },
+  "ba-sr-zt-parish-268-site-hram-svetog-velikomucenika-dimitrija-u-samcu": {
+    "name": "Saint Demetrius Church in Šamac",
+    "seat": "Šamac",
+    "address": [
+      "Cara Dušana 25",
+      "76230 Šamac",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/samacka-prva",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-270": {
+    "name": "Šamac Second Parish",
+    "local": "Шамачка друга",
+    "seat": "Šamac",
+    "parent": "ba-sr-zt-modrica-gradacac-deanery",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/samacka-druga"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 602 550",
+      "+387 54 611 588"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko/samacka-druga"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-270-site-filijalni-hram-grebnice": {
+    "name": "Saint Basil of Ostrog Church in Novo Selo near Grebnice",
+    "local": "Храм Светог Василија Острошког у Новом Селу код Гребница",
+    "seat": "Novo Selo 2, Šamac",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/samacka-druga/filijalni-hram-grebnice",
+      "https://www.blic.rs/vesti/republika-srpska/episkop-hrizostom-osvestao-hram-svetog-vasilija-ostroskog-kod-samca/gw0nlm5",
+      "https://mapcarta.com/W412912439"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-270-site-filijalni-hram-groblje-kapela-sv-ap-marka": {
+    "name": "Saint Mark Cemetery Chapel in Šamac",
+    "local": "Капела светог апостола Марка на гробљу у Шамцу",
+    "seat": "Šamac",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/samacka-druga/filijalni-hram-groblje-kapela-sv-ap-marka"
+    ],
+    "checked": "2026-12-16",
+    "rank": "Cemetery Chapel"
+  },
+  "ba-sr-zt-parish-270-site-filijalni-hram-srpska-tisina": {
+    "name": "Protection of the Theotokos Church in Srpska Tišina",
+    "local": "Храм Покрова Пресвете Богородице у Српској Тишини",
+    "seat": "Srpska Tišina, Šamac",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/samacka-druga/filijalni-hram-srpska-tisina"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-298": {
     "parent": "ba-sr-zt-teslic-deanery",
     "name": "Banja Vrućica Parish",
@@ -4144,6 +4915,15 @@
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/banjavrucicka"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-298-site-hram-vaznesenja-gospodnjeg-u-banji-vrucici": {
+    "name": "Ascension of the Lord Church in Banja Vrućica",
+    "local": "Храм Вазнесења Господњег у Бањи Врућици",
+    "seat": "Banja Vrućica, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/banjavrucicka"
+    ],
+    "checked": "2026-12-16"
   },
   "ba-sr-zt-parish-300": {
     "parent": "ba-sr-zt-teslic-deanery",
@@ -4166,6 +4946,51 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-300-site-filijalni-hram-jasenica": {
+    "name": "Saint Sisoes Church in Jasenica",
+    "local": "Храм Преподобног Сисоја Великог у селу Јасеница",
+    "seat": "Jasenica",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/blatnicka/filijalni-hram-jasenica-1"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-300-site-filijalni-hram-kozila": {
+    "name": "Saint Marina Church in Kozila",
+    "local": "Храм Свете великомученице Марине у селу Козиле",
+    "seat": "Kozila",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/blatnicka/filijalni-hram-kozila"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-300-site-filijalni-hram-presedlo": {
+    "name": "Archangel Gabriel Church in Presedlo",
+    "local": "Храм Светог архангела Гаврила у селу Преседло",
+    "seat": "Presedlo",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/blatnicka/filijalni-hram-presedlo"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-300-site-filijalni-hram-ziraja": {
+    "name": "Ascension of the Lord Church in Žiraja",
+    "local": "Храм Вазнесења Господњег у селу Жираја",
+    "seat": "Žiraja, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/blatnicka/filijalni-hram-ziraja"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-300-site-hram-svetog-velikomucenika-kneza-lazara-kosovskog-u-blatnici": {
+    "name": "Saint Prince Lazar Church in Blatnica",
+    "local": "Храм Светог великомученика кнеза Лазара Косовског у Блатници",
+    "seat": "Blatnica, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/blatnicka"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-302": {
     "parent": "ba-sr-zt-teslic-deanery",
     "name": "Buletić Parish",
@@ -4187,6 +5012,15 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-302-site-hram-svete-velikomucenice-marine-ognjene-marije-u-buleticu": {
+    "name": "Saint Marina Church in Buletić",
+    "local": "Храм Свете великомученице Марине - Огњене Марије у Булетићу",
+    "seat": "Buletić, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/buleticka"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-303": {
     "parent": "ba-sr-zt-teslic-deanery",
     "name": "Vrućica Parish",
@@ -4206,6 +5040,25 @@
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/vrucicka"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-303-site-filijalni-hram-brvnara": {
+    "name": "Wooden Dormition of the Theotokos Church in Vrućica",
+    "local": "Црква брвнара Успења Пресвете Богородице у Врућици",
+    "seat": "Vrućica, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/vrucicka/filijalni-hram-brvnara",
+      "https://visitsrpska.org/teslic/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-303-site-hram-svetih-apostola-petra-i-pavla-u-vrucici": {
+    "name": "Saints Peter and Paul Church in Vrućica",
+    "local": "Храм Светих апостола Петра и Павла у Врућици",
+    "seat": "Vrućica, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/vrucicka"
+    ],
+    "checked": "2026-12-16"
   },
   "ba-sr-zt-parish-305": {
     "parent": "ba-sr-zt-teslic-deanery",
@@ -4231,6 +5084,44 @@
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/gornjoradnjanska"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-305-site-filijalni-hram-donja-radnja-draganici": {
+    "name": "Saint Panteleimon Church in Draganići, Donja Radnja",
+    "local": "Храм Светог великомученика Пантелејмона у Доњој Радњи, заселак Драганићи",
+    "seat": "Draganići, Donja Radnja, Stanari",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/gornjoradnjanska/filijalni-hram-donja-radnja-draganici"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-305-site-filijalni-hram-donja-radnja-groblje": {
+    "name": "Saints Constantine and Helen Cemetery Chapel in Donja Radnja",
+    "local": "Капела Светих - цара Константина и царице Јелене у Доњој Радњи",
+    "seat": "Donja Radnja, Stanari",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/gornjoradnjanska/filijalni-hram-donja-radnja-groblje"
+    ],
+    "checked": "2026-12-16",
+    "rank": "Cemetery Chapel"
+  },
+  "ba-sr-zt-parish-305-site-filijalni-hram-osivica-groblje": {
+    "name": "Chains of Saint Peter Cemetery Chapel in Osivica",
+    "local": "Капела Св. ап. Петра (Благочестиве вериге апостола Петра) - Осивица (гробље)",
+    "seat": "Osivica, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/gornjoradnjanska/filijalni-hram-osivica-groblje"
+    ],
+    "checked": "2026-12-16",
+    "rank": "Cemetery Chapel"
+  },
+  "ba-sr-zt-parish-305-site-hram-svetog-velikomucenika-kneza-lazara-kosovskog-u-gornjoj-radnji": {
+    "name": "Saint Prince Lazar Church in Gornja Radnja",
+    "local": "Храм Светог великомученика кнеза Лазара Косовског у Горњој Радњи",
+    "seat": "Gornja Radnja, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/gornjoradnjanska"
+    ],
+    "checked": "2026-12-16"
   },
   "ba-sr-zt-parish-307": {
     "parent": "ba-sr-zt-teslic-deanery",
@@ -4258,6 +5149,91 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-307-site-filijalni-hram-glavice-groblje": {
+    "name": "Holy Trinity Cemetery Chapel at Glavice Cemetery",
+    "local": "Капела Пресвете Тројице на гробљу Главице у Младиковинама",
+    "seat": "Glavice Cemetery, Mladikovine, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/mladikovinska/filijalni-hram-glavice-groblje"
+    ],
+    "checked": "2026-12-16",
+    "rank": "Cemetery Chapel"
+  },
+  "ba-sr-zt-parish-307-site-filijalni-hram-karpica-groblje": {
+    "name": "Saint George Cemetery Chapel at Karpića Cemetery",
+    "local": "Капела Светог великомученика Георгија на Карпића гробљу",
+    "seat": "Karpića Cemetery, Mladikovine, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/mladikovinska/filijalni-hram-karpica-groblje"
+    ],
+    "checked": "2026-12-16",
+    "rank": "Cemetery Chapel"
+  },
+  "ba-sr-zt-parish-307-site-filijalni-hram-milan-polje": {
+    "name": "Saint Basil of Ostrog Church in Milan Polje",
+    "local": "Храм Светог Василија Острошког у засеоку Милан Поље",
+    "seat": "Milan Polje, Mladikovine, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/mladikovinska/filijalni-hram-milan-polje"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-307-site-filijalni-hram-milan-polje-cvijica-groblje": {
+    "name": "Saint George Cemetery Chapel at Cvijića Cemetery",
+    "local": "Капела Светог великомученика Георгија на Цвијића гробљу у Милан Пољу",
+    "seat": "Cvijića Cemetery, Milan Polje, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/mladikovinska/filijalni-hram-milan-polje-cvijica-groblje"
+    ],
+    "checked": "2026-12-16",
+    "rank": "Cemetery Chapel"
+  },
+  "ba-sr-zt-parish-307-site-filijalni-hram-savici": {
+    "name": "Saints Bartholomew and Barnabas Church in Savići",
+    "local": "Храм Светих Вартоломеја и Варнаве у засеоку Савићи",
+    "seat": "Savići, Mladikovine, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/mladikovinska/filijalni-hram-savici"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-307-site-filijalni-hram-savici-djurica-groblje": {
+    "name": "Saint Nicholas Cemetery Chapel at Đurića Cemetery",
+    "local": "Капела Светог Николаја на Ђурића гробљу у Савићима",
+    "seat": "Đurića Cemetery, Savići, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/mladikovinska/filijalni-hram-savici-djurica-groblje"
+    ],
+    "checked": "2026-12-16",
+    "rank": "Cemetery Chapel"
+  },
+  "ba-sr-zt-parish-307-site-filijalni-hram-uzvinska": {
+    "name": "Saint Sisoes Church in Uzvinska",
+    "local": "Храм преподобног Сисоја Великог у засеоку Узвинска",
+    "seat": "Uzvinska, Mladikovine, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/mladikovinska/filijalni-hram-uzvinska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-307-site-filijalni-hram-uzvinska-kapela": {
+    "name": "Wooden Saint Sisoes Chapel in Uzvinska",
+    "local": "Капела преподобног Сисоја Великог у засеоку Узвинска",
+    "seat": "Uzvinska, Mladikovine, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/mladikovinska/filijalni-hram-uzvinska-kapela"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-307-site-hram-pokrova-presvete-bogorodice-u-mladikovinama": {
+    "name": "Protection of the Theotokos Church in Mladikovine",
+    "local": "Храм Покрова Пресвете Богородице у Младиковинама",
+    "seat": "Mladikovine, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/mladikovinska"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-309": {
     "parent": "ba-sr-zt-teslic-deanery",
     "name": "Osredak Parish",
@@ -4278,6 +5254,61 @@
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/osredacka"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-309-site-filijalni-hram-ljeb": {
+    "name": "Dormition of the Theotokos Church in Ljeb",
+    "local": "Храм Успења Пресвете Богородице у Љебу",
+    "seat": "Ljeb, Stanari",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/osredacka/filijalni-hram-ljeb"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-309-site-filijalni-hram-ljeb-groblje": {
+    "name": "Dormition of the Theotokos Cemetery Chapel in Ljeb",
+    "local": "Капела Успења Пресвете Богородице на гробљу у Љебу",
+    "seat": "Ljeb, Stanari",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/osredacka/filijalni-hram-ljeb-groblje"
+    ],
+    "checked": "2026-12-16",
+    "rank": "Cemetery Chapel"
+  },
+  "ba-sr-zt-parish-309-site-filijalni-hram-stupa": {
+    "name": "Saint Procopius Church in Stupa",
+    "local": "Храм Светог великомученика Прокопија у Ступи",
+    "seat": "Stupa, Čečava, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/osredacka/filijalni-hram-stupa",
+      "https://cecava.org/lat/spc-cecava/hram-svetog-velikomucenika-prokopija/",
+      "https://cecava.org/kategorija-mjesta-na-mapi/vjerski-objekti/"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "Stupa",
+      "74274 Čečava",
+      "Bosnia and Herzegovina"
+    ]
+  },
+  "ba-sr-zt-parish-309-site-filijalni-hram-stupa-groblje": {
+    "name": "Saint Thomas Cemetery Chapel in Stupa",
+    "local": "Капела Светог апостола Томе на гробљу у Ступи",
+    "seat": "Stupa, Čečava, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/osredacka/filijalni-hram-stupa-groblje",
+      "https://cecava.org/lat/spc-cecava/hram-svetog-velikomucenika-prokopija/"
+    ],
+    "checked": "2026-12-16",
+    "rank": "Cemetery Chapel"
+  },
+  "ba-sr-zt-parish-309-site-hram-svetog-apostola-i-jevandjeliste-luke-u-osretku": {
+    "name": "Saint Luke Church in Osredak",
+    "local": "Храм Светог апостола и јеванђелисте Луке у Осретку",
+    "seat": "Osredak, Stanari",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/osredacka"
+    ],
+    "checked": "2026-12-16"
   },
   "ba-sr-zt-parish-311": {
     "parent": "ba-sr-zt-teslic-deanery",
@@ -4305,6 +5336,25 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-311-site-filijalni-hram-kasimovina-groblje": {
+    "name": "Saint Nicholas Cemetery Chapel in Kasimovina",
+    "local": "Капела Светог Николаја Мирликијског на гробљу Касимовина у Прибинићу",
+    "seat": "Kasimovina, Pribinić, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/pribinicka/filijalni-hram-kasimovina-groblje"
+    ],
+    "checked": "2026-12-16",
+    "rank": "Cemetery Chapel"
+  },
+  "ba-sr-zt-parish-311-site-hram-svetih-cara-konstantina-i-carice-jelene-u-pribinicu": {
+    "name": "Saints Constantine and Helen Church in Pribinić",
+    "local": "Храм Светих цара Константина и царице Јелене у Прибинићу",
+    "seat": "Pribinić, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/pribinicka"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-313": {
     "parent": "ba-sr-zt-teslic-deanery",
     "name": "Rastuša and Ukrinica Parish",
@@ -4324,6 +5374,25 @@
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/rastusko-ukrinicka"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-313-site-filijalni-hram-rijeka-groblje": {
+    "name": "Saints Peter and Paul Cemetery Chapel in Rijeka, Rastuša",
+    "local": "Капела Св. апостола Петра и Павла у селу Растуша, заселак Ријека",
+    "seat": "Rijeka, Rastuša, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/rastusko-ukrinicka/filijalni-hram-rijeka-groblje"
+    ],
+    "checked": "2026-12-16",
+    "rank": "Cemetery Chapel"
+  },
+  "ba-sr-zt-parish-313-site-hram-pokrova-presvete-bogorodice-u-rastusi": {
+    "name": "Protection of the Theotokos Church in Rastuša",
+    "local": "Храм Покрова Пресвете Богородице у Растуши",
+    "seat": "Rastuša, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/rastusko-ukrinicka"
+    ],
+    "checked": "2026-12-16"
   },
   "ba-sr-zt-parish-315": {
     "parent": "ba-sr-zt-teslic-deanery",
@@ -4393,6 +5462,25 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-316-site-filijalni-hram-gornji-vlajici": {
+    "name": "Saint Demetrius Church in Gornji Vlajići",
+    "local": "Храм Светог великомученика Димитрија у Горњим Влајићима",
+    "seat": "Gornji Vlajići, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/teslic-hram-presvete-trojice-2-parohija/filijalni-hram-gornji-vlajici"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-316-site-filijalni-hram-kuzmani": {
+    "name": "Saints Constantine and Helen Church in Gornji Kuzmani",
+    "local": "Храм Светих цара Константина и царице Јелене у насељу Кузмани",
+    "seat": "Gornji Kuzmani, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/teslic-hram-presvete-trojice-2-parohija/filijalni-hram-kuzmani",
+      "https://www.eparhijazt.com/sr/news/vijesti-iz-eparhije/-/7958.proslava-svetog-cara-konstantina-i-carice-jelene-u-gornjim-kuzmanima.html"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-320": {
     "parent": "ba-sr-zt-teslic-deanery",
     "name": "Teslić First Parish of the Holy Trinity",
@@ -4456,6 +5544,15 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-321-site-filijalni-hram-vujanovici-groblje": {
+    "name": "Saint George Cemetery Church in Vujanovići, Vlajići",
+    "local": "Храм Светог великомученика Георгија у селу Влајићи - заселак Вујановићи у мјесном гробљу",
+    "seat": "Vujanovići, Vlajići, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/teslic-hram-sv-proroka-ilije-2-parohija/filijalni-hram-vujanovici-groblje"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-323": {
     "parent": "ba-sr-zt-teslic-deanery",
     "name": "Tešanj Parish",
@@ -4475,6 +5572,25 @@
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/tesanjska"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-323-site-filijalni-hram-rosulje": {
+    "name": "Saint Kyriaki Chapel in Rosulje",
+    "local": "Капела Свете великомученице Недеље у селу Росуље",
+    "seat": "Rosulje, Tešanj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/tesanjska/filijalni-hram-rosulje"
+    ],
+    "checked": "2026-12-16",
+    "rank": "Chapel"
+  },
+  "ba-sr-zt-parish-323-site-hram-pokrova-presvete-bogorodice-u-tesnju": {
+    "name": "Protection of the Theotokos Church in Tešanj",
+    "local": "Храм Покрова Пресвете Богородице у Тешњу",
+    "seat": "Tešanj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/tesanjska"
+    ],
+    "checked": "2026-12-16"
   },
   "ba-sr-zt-parish-325": {
     "parent": "ba-sr-zt-teslic-deanery",
@@ -4496,6 +5612,15 @@
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/ugodnovicko-ocauska"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-325-site-hram-svetog-velikomucenika-prokopija-u-ocausu": {
+    "name": "Saint Procopius Church in Očauš",
+    "local": "Храм Светог великомученика Прокопија у Очаушу",
+    "seat": "Očauš, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/ugodnovicko-ocauska"
+    ],
+    "checked": "2026-12-16"
   },
   "ba-sr-zt-parish-327": {
     "parent": "ba-sr-zt-teslic-deanery",
@@ -4523,6 +5648,26 @@
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/cerovicka"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-327-site-filijalni-hram-vitkovci": {
+    "name": "Saints Constantine and Helen Church in Donji Vitkovci",
+    "local": "Храм Светих цара Константина и царице Јелене у Витковцима",
+    "seat": "Donji Vitkovci, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/cerovicka/filijalni-hram-vitkovci",
+      "https://sluzbenilist.ba/page/PdfDownload?BrojIzdanja=34&GodinaIzdanja=2026&NivoIzdavanja_FK=1#page=169",
+      "https://www.eparhijazt.com/sr/news/vijesti-iz-eparhije/-/7956.mitropolit-fotije-osvestao-mozaik-svetog-cara-konstantina-i-carice-jelene-u-vitkovcima-kod-teslica.html"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-327-site-hram-svetih-apostola-petra-i-pavla-u-cerovici": {
+    "name": "Saints Peter and Paul Church in Cerovica",
+    "local": "Храм Светих апостола Петра и Павла у Церовици",
+    "seat": "Cerovica, Stanari",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/cerovicka"
+    ],
+    "checked": "2026-12-16"
   },
   "ba-sr-zt-parish-329": {
     "parent": "ba-sr-zt-teslic-deanery",
@@ -4780,6 +5925,15 @@
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/teslic-hram-presvete-trojice-4-parohija"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-4857-site-filijalni-hram-u-zarkovini": {
+    "name": "Holy Trinity Church in Žarkovina",
+    "local": "Храм Пресвете Тројице у Жарковини",
+    "seat": "Žarkovina, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/teslic-hram-presvete-trojice-4-parohija/filijalni-hram-zarkovina"
+    ],
+    "checked": "2026-12-16"
   },
   "ba-sr-zt-parish-4879": {
     "name": "Derventa Fourth Dormition Cathedral Parish",

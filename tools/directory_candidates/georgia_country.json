@@ -7,14 +7,15 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 298,
+    "total": 324,
     "contacts": 0,
     "ge-zugdidi": 50,
     "ge-poti": 13,
     "ge-nikortsminda": 6,
     "ge-khoni": 8,
     "ge-shemokmedi": 26,
-    "ge-vani": 8
+    "ge-vani": 14,
+    "ge-chiatura": 20
   },
   "candidates": [
     {
@@ -500,6 +501,95 @@
           "place": "Baghdati Municipality",
           "name": "Saint Nino convent",
           "evidence": "Municipal tourism page establishes modern foundation and current community, but settlement identification is being checked before entering a row."
+        }
+      ]
+    },
+    "ge-vani-follow-up": {
+      "v": 1,
+      "parent": "ge-vani",
+      "checked": "2026-12-16",
+      "packets": [
+        "ge-vani-second-ready.json"
+      ],
+      "scope": "Six more identified Vani and Baghdati worship venues plus a current municipal street address for Vani Cathedral. The official calendar's 2006 active-roster status is matched to a separate signed local, municipal, geographic or contemporary venue source. Week-by-week schedules mostly remain unpublished.",
+      "notes": [
+        {
+          "place": "Khopi",
+          "evidence": "Current visitor source describes an operating parish and its oblique town-edge placement. The old monastery guide says Obcha and explicitly ties the Khopi dedication to a monastic place. Keep one active parish church, neutral in local display, without a separately presumed residential monastic community. Third-party street and number held pending independent confirmation."
+        },
+        {
+          "place": "Kveda Dimi",
+          "evidence": "Roster identifies the Archangels church in lower Dimi, contrasting explicitly with Zemo Dimi's Saint George. Regional tourism and map each substantiate the distinct place but no current service schedule is published."
+        },
+        {
+          "place": "Tsitelkhevi",
+          "evidence": "Orthodox calendar identifies the Entry church, and a local account reports actual liturgy at the distinct White Church. Recent photographic visitor identification gives the same dedication. Do not confuse it with the Ascension and Devidze family Saint George churches, both separately mapped."
+        },
+        {
+          "place": "Vartsikhe",
+          "evidence": "The mapped Dormition venue is the calendar's assigned parish. Separate Saint John the Baptist Nativity Church stands approximately 60 metres away in the same grounds, but no independent current worship status for the second venue was established."
+        },
+        {
+          "place": "Dikhashkho",
+          "evidence": "The mayor's office describes the named twenty-first-century church, distinct from the ruins in the village. External location corroborates the present building. No public worship timetable, contact or street number confirmed."
+        }
+      ],
+      "held": [
+        {
+          "place": "Baghdati Municipality",
+          "evidence": "Hold the modern Saint Nino convent pending unambiguous settlement and safe independently confirmable source. Hold further outlying worship venues from the old roster until physical/current status is established. Do not reuse the Baghdati public tourism landing page as a visitor entry; static evidence can be independently verified through other sources."
+        },
+        {
+          "place": "Vani Municipality",
+          "evidence": "Uncorroborated names among the older roster include Kedi Saint George, Qumuri Saint George and Zeindari Saint Nicholas. Similar dedications in other Georgian municipalities are not evidence for these."
+        }
+      ]
+    },
+    "ge-chiatura": {
+      "v": 1,
+      "parent": "ge-chiatura",
+      "checked": "2026-12-16",
+      "packets": [
+        "ge-chiatura-first-ready.json"
+      ],
+      "authority": "https://patriarchate.ge/sinodi/member/2",
+      "roster": "https://mematiane.ge/product-details.php?id=15858",
+      "scope": "First twenty explicitly identified worship venues in Chiatura and Sachkhere municipalities. Marine Demetrashvili's 2023 guide matches temples with serving clergy and distinguishes working churches, projects and ruined places. Additional reports verify post-2023 completions and exact current activities.",
+      "contacts": "Official Holy Synod public directory published two exact telephone values in the eparchy contact block, last updated April 2, 2026. The published address is in Ivantsminda, irrespective of separate parish/cathedral addresses. No calls made.",
+      "notes": [
+        {
+          "place": "Katskhi",
+          "evidence": "Nativity of the Saviour parish church in the village is separate from the Saint Symeon monastery at the pillar. The monastery has public access at the base. The Exaltation of the Cross summit church is clergy-only and remains part of the one monastic entry rather than an independently visitable place."
+        },
+        {
+          "place": "Koreti",
+          "evidence": "August 31, 2026 Patriarchate press announcement confirms the completed Thomas Sunday church. The 2023 book calls it the Resurrection project in Pasieti and already records periodic worship separately at Uderdzi's Saint George church."
+        },
+        {
+          "place": "Chiatura, Lezhubani",
+          "evidence": "The 2023 roster gives the construction district. Direct church news confirms consecration April 30, 2025. Preserve Church rather than third-party assertion of Cathedral."
+        },
+        {
+          "place": "Nigozeti",
+          "evidence": "The new source gives June 4, 2024 as the actual consecration of the restored Saint George church."
+        },
+        {
+          "place": "Jruchi, Tskhomareti",
+          "evidence": "November 20, 2026 report corroborates active monastic community after restoration outlined in the January 2026 national broadcaster story. Do not publish each shrine at the complex as its own venue unless separately visitable and clearly distinct."
+        },
+        {
+          "place": "Itkhvisi",
+          "evidence": "The 2023 clergy chapter explicitly identifies the three active churches separately. The historical Baptist church ruins are distinct from the 1991 Baptist church and omitted."
+        },
+        {
+          "place": "Perevisa, Skindori and Mordzgveti",
+          "evidence": "Guide specifically states regular worship at the principal Mother of God church (exclude the smaller chapel at that address for now) and alternating services at two distinct Saint George churches in neighboring villages."
+        }
+      ],
+      "held": [
+        {
+          "place": "Chiatura and Sachkhere",
+          "evidence": "The same guide covers additional completed churches and documented projects. Where construction, unknown dedication, access on school/clinic property, or confusion between similarly named churches is unresolved, hold for the next audit."
         }
       ]
     }

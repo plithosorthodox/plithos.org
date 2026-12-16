@@ -9140,6 +9140,44 @@ ROWS['sr-zvornik-tuzla'][0:0] = [
     },
 ]
 
+ROWS['sr-zvornik-tuzla'][0:0] = [
+    {
+        'id': 'ba-sr-zt-modrica-gradacac-deanery',
+        'parent': 'sr-zvornik-tuzla',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Modriča and Gradačac Deanery',
+        'local': 'Архијерејско намјесништво модричко-градачачко',
+        'seat': 'Šamac',
+        'country': 'BA',
+        'address': ['Cara Dušana 25', '76230 Šamac', 'Bosnia and Herzegovina'],
+        'sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko',
+         'https://www.eparhijazt.com/eparhija/namjesnistva'],
+        'checked': '2026-12-16',
+        'phones': ['+387 65 337 347'],
+        'emails': ['o.nenadtojic@gmail.com'],
+        'contact_sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-modricko-gradacacko'],
+        'contact_checked': '2026-12-16',
+    },
+]
+
+ROWS['sr-zvornik-tuzla'].extend([
+    {
+        'id': 'ba-sr-zt-duga-njiva-crypt',
+        'parent': 'ba-sr-zt-monastery-manastir-duga-njiva',
+        'kind': 'parish',
+        'rank': 'Chapel',
+        'name': 'Crypt of Saint Prince Lazar and the Serbian New Martyrs at Duga Njiva',
+        'local': 'Крипта Светог кнеза Лазара Косовског и Светих српских новомученика на Дугој Њиви',
+        'seat': 'Duga Njiva, Trebava, Modriča',
+        'country': 'BA',
+        'sources': ['https://www.eparhijazt.com/manastiri/manastir-duga-njiva',
+         'https://modrica.ba/md/wp-content/uploads/2026/02/Studija-zastite-za-proglasenje-Zasticenog-prirodnog-stanista-Duga-njiva.pdf#page=107',
+         'https://slovoljubve.com/cir/ArhivaVestiview.asp?ID=40357'],
+        'checked': '2026-12-16',
+    },
+])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_bosnia_montenegro_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -9175,7 +9213,7 @@ EXPECTED = {
     "sr-milesevo": 19,
     "sr-montenegro-littoral": 189,
     "sr-zahumlje-herzegovina": 96,
-    "sr-zvornik-tuzla": 612,
+    "sr-zvornik-tuzla": 614,
 }
 
 

@@ -24,9 +24,9 @@
       "total": 11
     },
     "ro-spain": {
-      "ES": 164,
+      "ES": 166,
       "PT": 18,
-      "total": 182
+      "total": 184
     },
     "ru-archdiocese-western-europe": {
       "ES": 2,
@@ -53,9 +53,9 @@
       "PT": 1,
       "total": 3
     },
-    "ES": 263,
+    "ES": 265,
     "PT": 69,
-    "total": 333,
+    "total": 335,
     "GI": 1
   },
   "candidates": [
@@ -1473,6 +1473,192 @@
           "es-ro-zaragoza",
           "es-ro-zaragoza-ii-utebo",
           "es-ro-zuera"
+        ]
+      }
+    },
+    "es-ro-sevilla-contacts-combined": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "findings": [
+        {
+          "id": "es-ro-deanery-sevilla",
+          "finding": "2026 diocesan meeting confirms Poștoi in office and Roquetas membership. The combined diocesan 2018 and 2024 reports plus exact civil church continuity for Pozoblanco identify thirteen active direct parish entries. Jaén and San Isidro de Níjar are verified diocesan parishes with no exact public proof of deanery attachment. No separate office location.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+            "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4135-sedinta-de-toamna-a-protopopiatului-sevilla",
+            "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3444-concert-de-colinde-in-protopopiatul-sevilla",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2018/177-aprilie-2018/1557-slujba-invierii-locatii-si-orar-episcopia-spaniei-si-portugaliei",
+            "https://maper.mjusticia.gob.es/Maper/DetalleEntidadReligiosa.action?numeroInscripcion=015226"
+          ]
+        },
+        {
+          "id": "es-ro-cadiz",
+          "finding": "Diocesan and other listings specify Montenegral but do not identify a building or number. Preserve locality-level address only. Jerez is a separately listed filial under the same priest.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://rolink.es/es/san-martin-del-tesorillo",
+            "https://www.romaniidinspania.com/biserici-ortodoxe-andaluzia/"
+          ]
+        },
+        {
+          "id": "es-ro-jerez-de-la-frontera",
+          "finding": "Romanian Diocese ties the active filial to San Enrique. Its street is different from the current municipal guide, which locates the named church on Abiertas de Caulina 5 and lists a separate Evangelical church on the previously given street. The Orthodox site uses the named San Enrique building.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.jerez.es/guianoreste",
+            "https://www.romaniidinspania.com/biserici-ortodoxe-andaluzia/"
+          ]
+        },
+        {
+          "id": "es-ro-pozoblanco",
+          "finding": "Ministry of Justice register confirms the former Córdoba-based St Philothea entity at the exact new Pozoblanco address, distinct from current St Hosius of Córdoba. Same priest continuity as the 2018 deanery listing.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://maper.mjusticia.gob.es/Maper/DetalleEntidadReligiosa.action?numeroInscripcion=015226",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2018/177-aprilie-2018/1557-slujba-invierii-locatii-si-orar-episcopia-spaniei-si-portugaliei"
+          ]
+        },
+        {
+          "id": "es-ro-malaga",
+          "finding": "Official own site verifies both Spanish mobile numbers and the Benalmádena worship address. Local and diocesan postcode conflict preserved in audit. Old Mijas address is historical.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://bisericaortodoxamalaga.com/contact/",
+            "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3444-concert-de-colinde-in-protopopiatul-sevilla",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2018/177-aprilie-2018/1557-slujba-invierii-locatii-si-orar-episcopia-spaniei-si-portugaliei"
+          ]
+        },
+        {
+          "id": "es-ro-roquetas-de-mar",
+          "finding": "Diocesan visible text resolves to first listed parish email, but the underlying HTML mailto points to another individual. The visible complete email is independently confirmed and attributed to public clergy role. Do not publish the conflicting mailto.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://rolink.es/es/roquetas-de-mar/iglesias",
+            "https://www.diasporamadrid.com/wp-content/uploads/2020/03/BISERICI-ORTODOXE.pdf#page=2"
+          ]
+        }
+      ],
+      "verified_deanery": {
+        "id": "es-ro-deanery-sevilla",
+        "sources": [
+          "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+          "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4135-sedinta-de-toamna-a-protopopiatului-sevilla",
+          "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3444-concert-de-colinde-in-protopopiatul-sevilla"
+        ],
+        "direct_children": [
+          "es-ro-almendralejo",
+          "es-ro-almeria",
+          "es-ro-baza",
+          "es-ro-cadiz",
+          "es-ro-cordoba",
+          "es-ro-el-ejido",
+          "es-ro-granada",
+          "es-ro-huelva",
+          "es-ro-malaga",
+          "es-ro-motril",
+          "es-ro-pozoblanco",
+          "es-ro-roquetas-de-mar",
+          "es-ro-sevilla"
+        ]
+      }
+    },
+    "es-ro-menorca-contacts": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "findings": [
+        {
+          "id": "es-ro-menorca",
+          "finding": "Romanian diocesan listing explicitly gives two recurring worship locations, Ciutadella and Maó. Catholic diocesan records supply native text and exact addresses of both hosts. Balearic study documents the Orthodox use of both named churches. Parent stays directly diocesan until Menorca deanery affiliation is explicitly found. Older scientific study used tentative language before the establishment now confirmed by the official roster.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://bisbatdemenorca.org/diocesi/parroquies-esglesies-i-ermites-de-menorca/arxiprestat-de-ciutadella/esglesia-verge-del-carme/",
+            "https://bisbatdemenorca.org/diocesi/parroquies-esglesies-i-ermites-de-menorca/arxiprestat-de-mao/esglesia-de-sant-josep/",
+            "https://www.pluralismoyconvivencia.es/wp-content/uploads/2018/12/Minor%C3%ADas-religiosas-en-las-Illes-Balears.pdf#page=79"
+          ]
+        },
+        {
+          "id": "es-ro-mahon",
+          "finding": "Maó is the recurring alternate Sunday site under the same priest, not a separate parish. Host contact belongs to the Catholic proprietor and was not copied.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://bisbatdemenorca.org/diocesi/parroquies-esglesies-i-ermites-de-menorca/arxiprestat-de-mao/esglesia-de-sant-josep/",
+            "https://www.pluralismoyconvivencia.es/wp-content/uploads/2018/12/Minor%C3%ADas-religiosas-en-las-Illes-Balears.pdf#page=79"
+          ]
+        },
+        {
+          "id": "es-ro-ibiza",
+          "finding": "Romanian Patriarchate parish interview confirms building number 12 despite the diocesan roster s/n. Same parish social account name also references Formentera, but a current separate recurring Formentera site has not been found.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://basilica.ro/parohul-din-ibiza-spune-cum-arata-pastoratia-in-vacanta-romanii-din-insula-muncesc-mult-dar-biserica-se-umple-cu-turisti/",
+            "https://mapcarta.com/es/W323497920",
+            "https://www.pluralismoyconvivencia.es/wp-content/uploads/2018/12/Minor%C3%ADas-religiosas-en-las-Illes-Balears.pdf#page=79"
+          ]
+        }
+      ]
+    },
+    "es-ro-madrid-est-contacts-combined": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "findings": [
+        {
+          "id": "es-ro-deanery-madrid-est",
+          "finding": "April 2025 clergy meeting names ten existing parishes. First 2026 hram and December 2026 deanery report add Ajalvir-Daganzo, giving eleven. It also confirms the current dean. Guadalajara and Azuqueca de Henares are in Guadalajara province but the Orthodox deanery is Madrid East.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+            "https://obispadoortodoxo.es/index.php/component/content/article/295-evenimente-2025/aprilie-2025/3534-intrunirea-preotilor-protoieriei-madrid-est",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4152-festivalul-de-colinde-bun-esti-doamne-bun-editia-2026-in-protoieria-madrid-est",
+            "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4134-hramul-parohiei-din-ajalvir"
+          ]
+        },
+        {
+          "id": "es-ro-ajalvir-daganzo",
+          "finding": "Current Romanian diocesan parish only recently erected. The combined parish name names both municipalities. The hermitage road and exact municipality are independently confirmed in a Madrid government publication, placing regular worship in Daganzo de Arriba.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4134-hramul-parohiei-din-ajalvir",
+            "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/04/13/BOCM-20260413-57.PDF"
+          ]
+        },
+        {
+          "id": "es-ro-guadalajara",
+          "finding": "Use the visitor address on the diocesan roster. Registered society address is a different location. An older Catholic diocesan bulletin names number 4 on the same street inaugurating the space, while the current canonical listing uses s/n.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://maper.mjusticia.gob.es/Maper/DetalleEntidadReligiosa.action?numeroInscripcion=015248",
+            "https://aprenderly.com/doc/3407422/boletin-oficial-del-obispado-de-sig%C3%BCenza"
+          ]
+        },
+        {
+          "id": "es-ro-coslada",
+          "finding": "Direct parish website with a current full match. The bare domain failed while www works. Office role phones and mail derive from the dean’s roster role and first-party parish.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.sfnectariecoslada.ro/",
+            "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4152-festivalul-de-colinde-bun-esti-doamne-bun-editia-2026-in-protoieria-madrid-est"
+          ]
+        }
+      ],
+      "verified_deanery": {
+        "id": "es-ro-deanery-madrid-est",
+        "sources": [
+          "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+          "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4152-festivalul-de-colinde-bun-esti-doamne-bun-editia-2026-in-protoieria-madrid-est",
+          "https://obispadoortodoxo.es/index.php/component/content/article/295-evenimente-2025/aprilie-2025/3534-intrunirea-preotilor-protoieriei-madrid-est"
+        ],
+        "direct_children": [
+          "es-ro-ajalvir-daganzo",
+          "es-ro-alcala-de-henares",
+          "es-ro-arganda-del-rey",
+          "es-ro-azuqueca-de-henares",
+          "es-ro-coslada",
+          "es-ro-guadalajara",
+          "es-ro-madrid-vicalvaro",
+          "es-ro-mejorada-del-campo",
+          "es-ro-rivas-vaciamadrid",
+          "es-ro-torrejon-de-ardoz",
+          "es-ro-villarejo-de-salvanes"
         ]
       }
     }

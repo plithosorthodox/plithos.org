@@ -2356,14 +2356,14 @@ EXPECTED = {
     "bg-western-central-europe": 6,
     "ep-spain": 61,
     "ge-western-europe": 11,
-    "ro-spain": 182,
+    "ro-spain": 184,
     "ru-archdiocese-western-europe": 2,
     "ru-great-britain-and-western-europe-rocor": 2,
     "ru-spain-and-portugal": 46,
     "sr-western-europe": 20,
     "ukraine-uoc": 3,
 }
-EXPECTED_COUNTRIES = {"ES": 263, "GI": 1, "PT": 69}
+EXPECTED_COUNTRIES = {"ES": 265, "GI": 1, "PT": 69}
 ROWS['ge-western-europe'].extend([
     {
         'id': 'es-ge-arnedo-saint-george',
@@ -3039,6 +3039,47 @@ ROWS['ro-spain'][0:0] = [
         'contact_sources': ['https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa',
          'https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania',
          'https://parohiaortodoxazaragoza.com/'],
+    },
+]
+
+ROWS['ro-spain'][0:0] = [
+    {
+        'id': 'es-ro-deanery-sevilla',
+        'country': 'ES',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'parent': 'ro-spain',
+        'name': 'Romanian Orthodox Deanery of Sevilla',
+        'local': 'Protopopiatul de Sevilla',
+        'sources': ['https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa',
+         'https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4135-sedinta-de-toamna-a-protopopiatului-sevilla',
+         'https://obispadoortodoxo.es/index.php/arhiva/evenimente-2024/284-decembrie-2024/3444-concert-de-colinde-in-protopopiatul-sevilla'],
+        'checked': '2026-12-16',
+        'phones': ['+34 670 716 938'],
+        'emails': ['ioan_postoi@yahoo.es'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4135-sedinta-de-toamna-a-protopopiatului-sevilla',
+         'https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania',
+         'https://rolink.es/es/roquetas-de-mar/iglesias'],
+    },
+    {
+        'id': 'es-ro-deanery-madrid-est',
+        'country': 'ES',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'parent': 'ro-spain',
+        'name': 'Romanian Orthodox Deanery of Madrid East',
+        'local': 'Protopopiatul Madrid Est',
+        'sources': ['https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa',
+         'https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4152-festivalul-de-colinde-bun-esti-doamne-bun-editia-2026-in-protoieria-madrid-est',
+         'https://obispadoortodoxo.es/index.php/component/content/article/295-evenimente-2025/aprilie-2025/3534-intrunirea-preotilor-protoieriei-madrid-est'],
+        'checked': '2026-12-16',
+        'phones': ['+34 677 275 236'],
+        'emails': ['gcimpoca@yahoo.com'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa',
+         'https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania',
+         'https://www.sfnectariecoslada.ro/'],
     },
 ]
 

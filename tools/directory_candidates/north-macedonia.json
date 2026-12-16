@@ -13,7 +13,7 @@
     "mk-povardarie": 154,
     "mk-prespa-pelagonia": 13,
     "mk-skopje": 112,
-    "mk-strumica": 6,
+    "mk-strumica": 11,
     "mk-tetovo-gostivar": 7,
     "total": 510
   },
@@ -863,6 +863,32 @@
       "held": [
         "https://dke.org.mk/vesti/osveteni-temelite-na-nov-hram-posveten-na-sveta-paraskeva-vo-selo-izdeglavje/",
         "https://dke.org.mk/vesti/osvetuvanje-na-kamen-temelnik-na-hramot-sveti-jovan-krstitel-vo-s-knezhino-kichevo/"
+      ]
+    },
+    "mk-strumica-verified-venues": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "matched": 5,
+      "scope": "Strumica Eparchy worship and public contact review",
+      "held": [
+        {
+          "name": "Vodocha and Veljusa monastery phone",
+          "sources": [
+            "https://abv.mk/biz/manastir-sv-bogorodica-strumica",
+            "https://www.abv.mk/details/manastir-vodocha-strumica"
+          ],
+          "reason": "The same published number is assigned to both houses. Individual ownership is unconfirmed."
+        },
+        {
+          "name": "Saint Elijah in Star Dojran",
+          "source": "https://dojran.gov.mk/%D0%BA%D1%83%D0%BB%D1%82%D1%83%D1%80%D0%B0/",
+          "reason": "Municipality identifies the historic site as ruins; routine current worship is unconfirmed."
+        },
+        {
+          "name": "Maleshevo Deanery",
+          "source": "https://sitel.com.mk/osvetena-crkvata-sveti-ilija-vo-pehchevsko-spikovo",
+          "reason": "The parish consecration identifies this deanery at the time. Current organization details require confirmation."
+        }
       ]
     }
   }
