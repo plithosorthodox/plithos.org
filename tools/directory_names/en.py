@@ -4051,3 +4051,34 @@ SEATS.update({place: place for place in (
 SEATS.update({place: place for place in (
     "Šilutė",
 )})
+
+# Verified Latvian locality spellings.
+SEATS.update({place: place for place in (
+    "Skaņkalne",
+)})
+
+# Verified Polish locality spellings.
+SEATS.update({place: place for place in (
+    "Biała Podlaska",
+    "Białowieża",
+    "Czyże",
+    "Czyżyki",
+    "Dratów",
+    "Dubicze Osoczne",
+    "Dubiny",
+    "Hajnówka",
+    "Kojły",
+    "Kuraszewo",
+    "Lewkowo Nowe",
+    "Lipiny",
+    "Międzyleś",
+    "Morze",
+    "Nowa Łuka",
+    "Nowoberezowo",
+    "Nowokornino",
+    "Siemianówka",
+    "Stary Kornin",
+    "Włodawa",
+    "Zamość",
+    "Zbucz",
+)})

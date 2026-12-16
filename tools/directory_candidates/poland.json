@@ -1587,5 +1587,822 @@
         ]
       }
     }
+  },
+  "current_parish_review": {
+    "national_roster_contact_review": {
+      "checked": "2026-12-16",
+      "source": "https://ukraina.cerkiew.pl/pl/parafie-2/",
+      "exact_matches": 250,
+      "method": "Match the existing settlement, dedication and complete source address to the published roster. Fill available phone and email fields while preserving more specific contacts.",
+      "updated_count": 198,
+      "updated_ids": [
+        "pl-pol-augustowo-sw-ap-i-ewangelisty-jana-teologa",
+        "pl-pol-barlinek-zasniecia-przenajswietszej-bogurodzicy",
+        "pl-pol-bartne-sw-sw-kosmy-i-damiana",
+        "pl-pol-biala-podlaska-sw-mecz-serafina-abpa-smolenskiego",
+        "pl-pol-biala-podlaska-sw-sw-rownych-apostolom-cyryla-i-metodego",
+        "pl-pol-biala-podlaska-wojskowo-cywilna-parafia-sw-ap-i-ewangelisty-marka",
+        "pl-pol-bialowieza-sw-mikolaja",
+        "pl-pol-bialystok-sw-wlk-mecz-dymitra-solunskiego",
+        "pl-pol-bielanka-opieki-matki-bozej-i-poczajowskiej-ikony-matki-bozej",
+        "pl-pol-bielsk-podlaski-narodzenia-nmp",
+        "pl-pol-bielsk-podlaski-opieki-matki-bozej",
+        "pl-pol-bielsk-podlaski-sw-archaniola-michala",
+        "pl-pol-bielsk-podlaski-zasniecia-nmp",
+        "pl-pol-bielsk-podlaski-zmartwychwstania-panskiego",
+        "pl-pol-bilgoraj-sw-jerzego-zwyciezcy",
+        "pl-pol-bobolice-wszystkich-swietych",
+        "pl-pol-bocki-zasniecia-nmp",
+        "pl-pol-boncza-opieki-matki-bozej",
+        "pl-pol-boratyniec-ruski-sw-anny",
+        "pl-pol-brzoza-sw-archaniola-michala",
+        "pl-pol-buczyna-sw-dymitra-solunskiego",
+        "pl-pol-bydgoszcz-sw-mikolaja",
+        "pl-pol-chelm-sw-ap-i-ewangelisty-jana-teologa",
+        "pl-pol-ciechanowiec-wniebowstapienia-panskiego",
+        "pl-pol-ciechocinek-sw-michala-archaniola",
+        "pl-pol-cieplice-kaplica-pw-swietego-apostola-pierwszego-meczennika-i-archidiakona-stefan",
+        "pl-pol-czarna-bialostocka-sw-sw-niewiast-miro-niosacych",
+        "pl-pol-czarna-cerkiewna-opieki-matki-bozej",
+        "pl-pol-czeremcha-matki-bozej-milujacej",
+        "pl-pol-czestochowa-czestochowskiej-ikony-matki-bozej",
+        "pl-pol-czyze-zasniecia-nmp",
+        "pl-pol-dobratycze-podwyzszenia-krzyza-panskiego",
+        "pl-pol-drohiczyn-sw-mikolaja",
+        "pl-pol-dubicze-cerkiewne-opieki-matki-bozej",
+        "pl-pol-dubiny-zasniecia-nmp",
+        "pl-pol-gdansk-sw-jerzego-zwyciezcy",
+        "pl-pol-gladyszow-narodzenia-sw-jana-chrzciciela",
+        "pl-pol-glogow-sw-maksyma-gorlickiego",
+        "pl-pol-gorlice-katedra-swietej-trojcy",
+        "pl-pol-gorzow-wielkopolski-narodzenia-przenajswietszej-bogurodzicy",
+        "pl-pol-grabarka-sw-sw-marty-i-marii",
+        "pl-pol-grodzisk-sw-mikolaja",
+        "pl-pol-grudziadz-kazanskiej-ikony-bogarodzicy",
+        "pl-pol-gryfice-zasniecia-przenajswietszej-bogurodzicy",
+        "pl-pol-hajnowka-narodzenia-sw-jana-chrzciciela",
+        "pl-pol-hajnowka-sw-wielkiego-mecz-dymitra",
+        "pl-pol-hajnowka-swietej-trojcy",
+        "pl-pol-hanczowa-opieki-matki-bozej",
+        "pl-pol-holeszow-sw-michala-archaniola",
+        "pl-pol-horostyta-podwyzszenia-krzyza-panskiego",
+        "pl-pol-hrubieszow-zasniecia-nmp",
+        "pl-pol-jelenia-gora-sw-sw-apostolow-piotra-i-pawla",
+        "pl-pol-kalisz-sw-sw-apostolow-piotra-i-pawla",
+        "pl-pol-kalnikow-zasniecia-nmp",
+        "pl-pol-kedzierzyn-kozle-ikony-bogurodzicy-wszystkich-strapionych-radosci",
+        "pl-pol-kielce-sw-mikolaja",
+        "pl-pol-kijowiec-swietego-ducha",
+        "pl-pol-klejniki-wniebowstapienia-panskiego",
+        "pl-pol-kleszczele-zasniecia-nmp",
+        "pl-pol-klokowice-opieki-matki-bozej",
+        "pl-pol-kobylany-opieki-matki-bozej",
+        "pl-pol-koden-sw-michala-archaniola",
+        "pl-pol-komancza-opieki-matki-bozej",
+        "pl-pol-kopytow-sw-ap-i-ewangelisty-jana-teologa",
+        "pl-pol-kosna-sw-mikolaja",
+        "pl-pol-kostomloty-sw-serafina-z-sarowa",
+        "pl-pol-koszalin-zasniecia-przenajswietszej-bogurodzicy",
+        "pl-pol-kozuchow-wszystkich-swietych",
+        "pl-pol-krakow-zasniecia-nmp",
+        "pl-pol-krolowy-most-sw-anny",
+        "pl-pol-krynica-zdroj-sw-wlodzimierza-wielkiego",
+        "pl-pol-kunkowa-sw-ap-i-ewangelisty-lukasza",
+        "pl-pol-kuraszewo-sw-antoniego-pieczerskiego",
+        "pl-pol-kuzawa-sw-barbary",
+        "pl-pol-legnica-zmartwychwstania-panskiego",
+        "pl-pol-leszczyny-sw-ap-i-ewangelisty-lukasza",
+        "pl-pol-leszno-gorne-narodzenia-przenajswietszej-bogurodzicy",
+        "pl-pol-lewkowo-stare-sw-sw-apostolow-piotra-i-pawla",
+        "pl-pol-lipiny-sw-michala-archaniola",
+        "pl-pol-lobez-sw-jerzego",
+        "pl-pol-lodz-sw-aleksandra-newskiego",
+        "pl-pol-losinka-sw-apostola-jakuba",
+        "pl-pol-lubin-swietej-trojcy",
+        "pl-pol-lublin-przemienienia-panskiego",
+        "pl-pol-lublin-sw-metropolity-piotra-mohyly",
+        "pl-pol-lugi-zasniecia-przenajswietszej-bogurodzicy",
+        "pl-pol-malczyce-zwiastowania-przenajswietszej-bogurodzicy",
+        "pl-pol-malesze-i-bransk-sw-sw-apostolow-piotra-i-pawla",
+        "pl-pol-michalow-sw-archaniola-michala",
+        "pl-pol-miedzyles-sw-anny",
+        "pl-pol-mielnik-narodzenia-nmp",
+        "pl-pol-milejczyce-sw-barbary",
+        "pl-pol-minsk-mazowiecki-sw-spirydona-cudotworcy",
+        "pl-pol-morochow-spotkania-panskiego",
+        "pl-pol-narew-podwyzszenia-krzyza-panskiego",
+        "pl-pol-narewka-sw-mikolaja",
+        "pl-pol-narojki-sw-sw-kosmy-i-damiana",
+        "pl-pol-nosow-sw-michala-archaniola",
+        "pl-pol-nowoberezowo-wniebowstapienia-panskiego",
+        "pl-pol-nowy-sacz-prawoslawny-punkt-duszpasterski-sw-sw-cyryla-i-metodego",
+        "pl-pol-olesnica-zasniecia-przenajswietszej-bogurodzicy",
+        "pl-pol-opole-punkt-duszpasterski-poczajowskiej-ikony-bogurodzicy",
+        "pl-pol-orla-sw-archaniola-michala",
+        "pl-pol-orzeszkowo-wniebowstapienia-panskiego",
+        "pl-pol-orzysz-sw-jerzego",
+        "pl-pol-ostrow-pln-zasniecia-nmp",
+        "pl-pol-pasynki-narodzenia-sw-jana-chrzciciela",
+        "pl-pol-pielgrzymka-sw-archaniola-michala",
+        "pl-pol-piotrkow-trybunalski-wszystkich-swietych",
+        "pl-pol-plock-przemienienia-panskiego",
+        "pl-pol-ploski-przemienienia-panskiego",
+        "pl-pol-podbiele-sw-proroka-eliasza",
+        "pl-pol-poznan-sw-mikolaja",
+        "pl-pol-przemkow-sw-archaniola-michala",
+        "pl-pol-przemysl-narodzenia-nmp",
+        "pl-pol-przemysl-prokatedra-zasniecia-nmp",
+        "pl-pol-puchly-opieki-matki-bozej",
+        "pl-pol-pulawy-sw-rownej-apostolom-marii-magdaleny",
+        "pl-pol-radom-sw-mikolaja",
+        "pl-pol-rajsk-sw-sw-apostolow-piotra-i-pawla",
+        "pl-pol-rogacze-narodzenia-nmp",
+        "pl-pol-rogawka-cudownego-zbawiciela",
+        "pl-pol-rozdziele-narodzenia-najswietszej-marii-panny",
+        "pl-pol-rudna-podwyzszenia-krzyza-swietego",
+        "pl-pol-ryboly-sw-sw-kosmy-i-damiana",
+        "pl-pol-rzeszow-przeniesienia-relikwii-sw-mikolaja-z-mir-licejskich-do-bari",
+        "pl-pol-saki-sw-dymitra-solunskiego",
+        "pl-pol-samborz-sw-paraskiewy",
+        "pl-pol-sandomierz-sw-sw-rownych-apostolom-braci-cyryla-i-metodego",
+        "pl-pol-sanok-swietej-trojcy",
+        "pl-pol-sasiny-przemienienia-panskiego",
+        "pl-pol-siedlce-swietej-trojcy",
+        "pl-pol-siemianowka-sw-jerzego",
+        "pl-pol-siemiatycze-sw-sw-apostolow-piotra-i-pawla",
+        "pl-pol-siemiatycze-zmartwychwstania-panskiego",
+        "pl-pol-slawatycze-opieki-matki-bozej",
+        "pl-pol-slubice-opieki-matki-bozej",
+        "pl-pol-slupsk-sw-sw-apostolow-piotra-i-pawla",
+        "pl-pol-sokolowsko-sw-archaniola-michala",
+        "pl-pol-sosnowiec-sw-sw-mecz-wiery-nadziei-luby-i-matki-ich-zofii",
+        "pl-pol-stanislawowo-sw-aleksandry",
+        "pl-pol-stargard-sw-sw-apostolow-piotra-i-pawla",
+        "pl-pol-stary-kornin-sw-michala-archaniola",
+        "pl-pol-stary-wolow-sw-dymitra-solunskiego",
+        "pl-pol-studzionki-sw-sw-kosmy-i-damiana",
+        "pl-pol-swidnica-sw-mikolaja",
+        "pl-pol-szczawne-zasniecia-nmp",
+        "pl-pol-szczecin-sw-mikolaja",
+        "pl-pol-szczecinek-swietej-trojcy",
+        "pl-pol-szczyty-sciecia-glowy-sw-jana-chrzciciela",
+        "pl-pol-tarnogrod-swietej-trojcy",
+        "pl-pol-tarnow-prawoslawny-punkt-duszpasterski-pw-czestochowskiej-ikony-matki-bozej",
+        "pl-pol-telatycze-sw-sw-kosmy-i-damiana",
+        "pl-pol-terespol-sw-ap-i-ewangelisty-jana-teologa",
+        "pl-pol-tokary-ikony-matki-bozej-wszystkich-strapionych-radosc",
+        "pl-pol-tomaszow-lubelski-sw-mikolaja-cudotworcy",
+        "pl-pol-topolany-przemienienia-panskiego",
+        "pl-pol-torun-sw-mikolaja",
+        "pl-pol-torzym-sw-archaniola-michala",
+        "pl-pol-trzebiatow-swietego-ducha",
+        "pl-pol-trzescianka-sw-michala-archaniola",
+        "pl-pol-turzansk-sw-archaniola-michala",
+        "pl-pol-tyniewicze-duze-sw-ew-i-apostola-lukasza",
+        "pl-pol-walbrzych-wszystkich-swietych",
+        "pl-pol-walcz-swietej-trojcy",
+        "pl-pol-warszawa-kaplica-sw-mecz-archim-grzegorza",
+        "pl-pol-warszawa-kaplica-sw-sw-cyryla-i-metodego",
+        "pl-pol-warszawa-podwale-kaplica-swietej-trojcy",
+        "pl-pol-warszawa-praga-katedra-sw-marii-magdaleny",
+        "pl-pol-warszawa-saska-kepa-kaplica-seminarium",
+        "pl-pol-warszawa-sw-jerzego-zwyciezcy",
+        "pl-pol-warszawa-ursynow-sw-sofii-madrosci-bozej",
+        "pl-pol-warszawa-wola-sw-jana-klimaka",
+        "pl-pol-werstok-podwyzszenia-krzyza-panskiego",
+        "pl-pol-widowo-kaspierowskiej-ikony-matki-bozej",
+        "pl-pol-wloclawek-sw-mikolaja",
+        "pl-pol-wlodawa-narodzenia-nmp",
+        "pl-pol-wolka-wygonowska-sw-michala-archaniola",
+        "pl-pol-wolomin-sw-sw-apostolow-piotra-i-pawla",
+        "pl-pol-wroclaw-cywilno-wojskowa-parafia-swietych-cyryla-i-metodego",
+        "pl-pol-wroclaw-katedra-narodzenia-przenajswietszej-bogurodzicy",
+        "pl-pol-wroclaw-sw-piotra-mohyly",
+        "pl-pol-wroclaw-sw-sw-cyryla-i-metodego",
+        "pl-pol-wysowa-zdroj-sw-michala-archaniola",
+        "pl-pol-zabkowice-slaskie-sw-jerzego",
+        "pl-pol-zablocie-sw-mikolaja-cudotworcy",
+        "pl-pol-zagorz-sw-archaniola-michala",
+        "pl-pol-zahorow-sw-sw-apostolow-piotra-i-pawla",
+        "pl-pol-zamosc-sw-mikolaja-cudotworcy",
+        "pl-pol-zapalow-sw-sw-kosmy-i-damiana",
+        "pl-pol-zdynia-opieki-matki-bozej",
+        "pl-pol-zerczyce-sw-dymitra-solunskiego",
+        "pl-pol-zgorzelec-sw-sw-rownych-apostolom-konstantyna-i-heleny",
+        "pl-pol-zielona-gora-sw-mikolaja-cudotworcy",
+        "pl-pol-zimna-woda-zasniecia-przenajswietszej-bogurodzicy",
+        "pl-pol-zmigrod-sw-jerzego",
+        "pl-pol-zubacze-opieki-matki-bozej",
+        "pl-pol-zyndranowa-sw-mikolaja"
+      ],
+      "notes": [
+        "Typographic double quotes in Tokary and Czeremcha are normalized before comparing the otherwise identical source fields."
+      ]
+    },
+    "pl-lublin-chelm-contact-review": {
+      "checked": "2026-12-16",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://lublin.cerkiew.pl/parafie/",
+        "https://lublin.cerkiew.pl/parafie/dekanat-lubelski/dratow-sw-mikolaja-cudotworcy/",
+        "https://powiatleczynski.pl/turystyka/warto-zobaczyc/najciekawsze-miejsca/dratow/",
+        "https://lublininfo.com/odkryj-lublin/sobor-przemienienia-panskiego",
+        "https://edziennik.lublin.uw.gov.pl/WDU_L/2024/1402/oryginal/akt.pdf#page=25",
+        "https://wkz.lublin.pl/wp-content/uploads/2023/11/powiat-tomaszowski-gmina-MIASTO-TOMASZOW-LUB.-aktualizacja-31.10.2023.pdf#page=1"
+      ],
+      "parishes": {
+        "pl-pol-biala-podlaska-sw-sw-rownych-apostolom-cyryla-i-metodego": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-bialski/biala-podlaska-sww-rownych-apostolom-braci-cyryla-i-metodego/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-bialski"
+        },
+        "pl-pol-biala-podlaska-sw-mecz-serafina-abpa-smolenskiego": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-bialski/biala-podlaska-sw-mecz-serafina-ostroumowa/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-bialski"
+        },
+        "pl-pol-kijowiec-swietego-ducha": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-bialski/kijowiec-sw-ducha/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-bialski"
+        },
+        "pl-pol-minsk-mazowiecki-sw-spirydona-cudotworcy": {
+          "sources": [
+            "https://www.cerkiew-minskmaz.pl/",
+            "https://lublin.cerkiew.pl/parafie/dekanat-bialski/minsk-mazowiecki-pw-sw-spirydona-cudotworcy/"
+          ],
+          "deanery": "pl-lublin-deanery-bialski"
+        },
+        "pl-pol-nosow-sw-michala-archaniola": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-bialski/nosow-sw-michala-archaniola/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-bialski"
+        },
+        "pl-pol-siedlce-swietej-trojcy": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-bialski/siedlce-sw-trojcy/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-bialski"
+        },
+        "pl-pol-zahorow-sw-sw-apostolow-piotra-i-pawla": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-bialski/zahorow-sww-app-piotra-i-pawla/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-bialski"
+        },
+        "pl-pol-chelm-sw-ap-i-ewangelisty-jana-teologa": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-chelmski/chelm-sw-ap-jana-teologa/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-chelmski"
+        },
+        "pl-pol-boncza-opieki-matki-bozej": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-chelmski/boncza-opieki-matki-bozej-2/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-chelmski"
+        },
+        "pl-pol-holeszow-sw-michala-archaniola": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-chelmski/holeszow-sw-michala-archaniola/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-chelmski"
+        },
+        "pl-pol-horostyta-podwyzszenia-krzyza-panskiego": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-chelmski/horostyta-podwyzszenia-krzyza-panskiego/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-chelmski"
+        },
+        "pl-pol-wlodawa-narodzenia-nmp": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-chelmski/wlodawa-narodzenia-najswietszej-marii-panny/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-chelmski"
+        },
+        "pl-pol-lublin-przemienienia-panskiego": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-lubelski/lublin-katedra-przemienienia-panskiego/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-lubelski"
+        },
+        "pl-pol-lublin-sw-metropolity-piotra-mohyly": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-lubelski/lublin-sw-metr-piotra-mohyly/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-lubelski"
+        },
+        "pl-pol-pulawy-sw-rownej-apostolom-marii-magdaleny": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-lubelski/pulawy-sw-rownej-apostolom-marii-magdaleny/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-lubelski"
+        },
+        "pl-pol-sandomierz-sw-sw-rownych-apostolom-braci-cyryla-i-metodego": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-lubelski/sandomierz-sw-rownych-apostolom-braci-cyryla-i-metodego/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-lubelski"
+        },
+        "pl-pol-miedzyles-sw-anny": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/miedzyles-sw-anny/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-terespolski"
+        },
+        "pl-pol-dobratycze-podwyzszenia-krzyza-panskiego": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/dobratycze-podwyzszenia-krzyza-panskiego/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-terespolski"
+        },
+        "pl-pol-kobylany-opieki-matki-bozej": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/kobylany-opieki-matki-bozej/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-terespolski"
+        },
+        "pl-pol-koden-sw-michala-archaniola": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/koden-sw-ducha/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-terespolski"
+        },
+        "pl-pol-kopytow-sw-ap-i-ewangelisty-jana-teologa": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/kopytow-sw-ap-jana-teologa/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-terespolski"
+        },
+        "pl-pol-kostomloty-sw-serafina-z-sarowa": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/kostomloty-sw-serafina-z-sarowa/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-terespolski"
+        },
+        "pl-pol-slawatycze-opieki-matki-bozej": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/slawatycze-opieki-matki-bozej/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-terespolski"
+        },
+        "pl-pol-terespol-sw-ap-i-ewangelisty-jana-teologa": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/terespol-sw-ap-jana-teologa/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-terespolski"
+        },
+        "pl-pol-zablocie-sw-mikolaja-cudotworcy": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/zablocie-sw-mikolaja-cudotworcy/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-terespolski"
+        },
+        "pl-pol-zamosc-sw-mikolaja-cudotworcy": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-zamojski/zamosc-sw-mikolaja-cudotworcy/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-zamojski"
+        },
+        "pl-pol-bilgoraj-sw-jerzego-zwyciezcy": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-zamojski/bilgoraj-sw-jerzego-zwyciezcy/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-zamojski"
+        },
+        "pl-pol-hrubieszow-zasniecia-nmp": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-zamojski/hrubieszow-zasniecia-najswietszej-marii-panny/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-zamojski"
+        },
+        "pl-pol-tarnogrod-swietej-trojcy": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-zamojski/tarnogrod-sw-trojcy/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-zamojski"
+        },
+        "pl-pol-tomaszow-lubelski-sw-mikolaja-cudotworcy": {
+          "sources": [
+            "https://lublin.cerkiew.pl/parafie/dekanat-zamojski/tomaszow-lubelski-sw-mikolaja-cudotworcy/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "deanery": "pl-lublin-deanery-zamojski"
+        }
+      },
+      "address_decisions": {
+        "Lublin Cathedral": "Ruska 15 confirmed independently by the city and national monument inventory. Ruska 20 is a notice on the diocesan parish page for another local premises.",
+        "Tomaszów Lubelski": "Rynek 13 is the church per diocesan contact panel and provincial register. Kopernika 19 is separately listed in the body text.",
+        "Hrubieszów": "3 Maja 4 is the church per the provincial register. Bolesława Prusa was printed as a separate address by the Diocese.",
+        "Kodeń": "Use the active Holy Spirit parish church at Sławatycka 11. The former Saint Michael building houses the Orthodox cultural centre. Parish name follows the Diocese.",
+        "Dratów": "The Diocese and county agree the Lublin cathedral parish clergy serve this filial church. The county gives Dratów 21."
+      },
+      "held": {
+        "Olszanki": "Diocese confirms a distinct subsidiary church. A current service notice and exact cemetery destination still need verification."
+      }
+    },
+    "pl-hajnowka-parish-contacts": {
+      "v": 1,
+      "country": "PL",
+      "checked": "2026-12-16",
+      "scope": "Current official Hajnówka Deanery parish contact roster, Diocese of Warsaw and Bielsk. All thirteen existing parish rows reconciled with the current national and deanery pages before pairing phone or email.",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://dekanat-hajnowski.pl/index.php/parafie/"
+      ],
+      "findings": [
+        {
+          "id": "pl-pol-bialowieza-sw-mikolaja",
+          "urls": [
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://bialowieza.cerkiew.pl/kontakt/",
+            "https://gmina.bialowieza.pl/cms/8281/koscioly_i_parafie"
+          ]
+        },
+        {
+          "id": "pl-pol-czyze-zasniecia-nmp",
+          "urls": [
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ]
+        },
+        {
+          "id": "pl-pol-dubiny-zasniecia-nmp",
+          "urls": [
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ]
+        },
+        {
+          "id": "pl-pol-hajnowka-swietej-trojcy",
+          "urls": [
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://sobor.pl/kontakt/"
+          ]
+        },
+        {
+          "id": "pl-pol-hajnowka-sw-wielkiego-mecz-dymitra",
+          "urls": [
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ]
+        },
+        {
+          "id": "pl-pol-hajnowka-narodzenia-sw-jana-chrzciciela",
+          "urls": [
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ]
+        },
+        {
+          "id": "pl-pol-kuraszewo-sw-antoniego-pieczerskiego",
+          "urls": [
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ]
+        },
+        {
+          "id": "pl-pol-lewkowo-stare-sw-sw-apostolow-piotra-i-pawla",
+          "urls": [
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://cerkiew-lewkowo.eu/"
+          ]
+        },
+        {
+          "id": "pl-pol-narewka-sw-mikolaja",
+          "urls": [
+            "https://cerkiew-narewka.eu/kontakt.html",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ]
+        },
+        {
+          "id": "pl-pol-nowoberezowo-wniebowstapienia-panskiego",
+          "urls": [
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://cerkiew.pl/parafie/parafia-wniebowstapienia-panskiego-w-nowoberezowie"
+          ]
+        },
+        {
+          "id": "pl-pol-orzeszkowo-wniebowstapienia-panskiego",
+          "urls": [
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ]
+        },
+        {
+          "id": "pl-pol-siemianowka-sw-jerzego",
+          "urls": [
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ]
+        },
+        {
+          "id": "pl-pol-stary-kornin-sw-michala-archaniola",
+          "urls": [
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ]
+        }
+      ],
+      "held": [
+        {
+          "name": "Dymitra parish website",
+          "reason": "Search index renders parish home and recent notices, but neither tested current HTTPS route returned consistently. Published national-roster phone and email are verified separately.",
+          "urls": [
+            "https://swdymitra.pl/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ]
+        },
+        {
+          "name": "Lewkowo current clergy identity",
+          "reason": "Parish site lists current contact phone and a new rector after the previous one changed in September 2026. No names carried into the directory. Older web URLs are omitted.",
+          "urls": [
+            "https://cerkiew-lewkowo.eu/",
+            "https://cerkiew.pl/polska/zmiana-proboszcza-w-lewkowie-starym"
+          ]
+        },
+        {
+          "name": "Narewka older directory phone",
+          "reason": "The national directory's currently printed landline agrees with municipal visitor literature. Placed the newer parish-published contact mobile first and omitted a conflicting number from the older Cerkiew structure roster.",
+          "urls": [
+            "https://cerkiew-narewka.eu/kontakt.html",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://podlaskie.it/wp-content/uploads/2021/01/Podlaskie-dostepne-turystyka-dla-osob-z-niepelnosprawnosciami.pdf#page=71"
+          ]
+        }
+      ]
+    },
+    "pl-hajnowka-worship-sites": {
+      "v": 1,
+      "country": "PL",
+      "checked": "2026-12-16",
+      "scope": "Hajnówka Deanery subordinate Orthodox worship sites, Warsaw and Bielsk Diocese (initial eleven verified locations). No numbers or addresses were inherited from the primary parish office where a site is distinct.",
+      "findings": [
+        {
+          "id": "pl-pol-bialowieza-saints-cyril-and-methodius-cemetery-church",
+          "urls": [
+            "https://dekanat-hajnowski.pl/index.php/cerkwie/",
+            "https://gmina.bialowieza.pl/cms/8281/koscioly_i_parafie",
+            "https://zabytek.pl/pl/obiekty/bialowieza-uklad-przestrzenny"
+          ],
+          "reason": "Municipality and church roster actively list the property under the parish, and the national heritage register specifically locates the church on Puszczańska."
+        },
+        {
+          "id": "pl-pol-czyze-saints-cosmas-and-damian-cemetery-chapel",
+          "urls": [
+            "https://dekanat-hajnowski.pl/index.php/cerkwie/",
+            "https://cms.ugczyze.pl/tematy/gok/publikacje/1_czyze_trad.pdf#page=3",
+            "https://bazagrobow.pl/cmentarze/podlaskie/czyze/cmentarz-zasniecia-najswietszej-bogarodzicy-czyze/"
+          ],
+          "reason": "Municipal and cemetery descriptions place the chapel inside the cemetery toward Leniewo. The frequently printed 72 is the parish address. Recent directory says services occur at the chapel."
+        },
+        {
+          "id": "pl-pol-zbucz-martyrs-of-chelm-and-podlasie-church",
+          "urls": [
+            "https://dekanat-hajnowski.pl/index.php/cerkwie/",
+            "https://dekanat-hajnowski.pl/index.php/2022/06/06/pamiec-swietych-meczennikow-chelmskich-i-podlaskich-w-zbuczu/",
+            "https://cerkiew.pl/parafie/parafia-zasniecia-najswietszej-marii-panny-w-czyzach"
+          ],
+          "reason": "Official deanery confirms its parent. Bishop celebrated in the church for the customary feast, and the current church card still lists it. Leave house number and postcode unset because search sources attach multiple postal codes to Zbucz."
+        },
+        {
+          "id": "pl-pol-krynoczka-holy-maccabees-church",
+          "urls": [
+            "https://dekanat-hajnowski.pl/index.php/cerkwie/",
+            "https://dekanat-hajnowski.pl/index.php/2026/06/03/uroczystosci-ku-czci-swietej-trojcy-na-krynoczce/",
+            "https://edziennik.bialystok.uw.gov.pl/WDU_B/2023/2918/oryginal/akt.pdf#page=6"
+          ],
+          "reason": "Official deanery documents 2026 annual vigils and liturgies. Regional register places the building in the Lipiny district, distinct from the parish church and holy spring watershed."
+        },
+        {
+          "id": "pl-pol-dubiny-prophet-elijah-cemetery-chapel",
+          "urls": [
+            "https://dekanat-hajnowski.pl/index.php/cerkwie/",
+            "https://poszukiwania.ipn.gov.pl/bbp/aktualnosci/25083%2CUroczystosci-pogrzebowe-sp-Marii-Nazaruk-w-Dubinach.html",
+            "https://cerkiew.pl/parafie/parafia-zasniecia-najswietszej-marii-panny-w-dubinach"
+          ],
+          "reason": "The clergy card and deanery tie the chapel to the parish, and the National Remembrance Institute reports 2025 Divine Liturgy there before the procession. No exact street tied to this cemetery chapel."
+        },
+        {
+          "id": "pl-pol-hajnowka-kazan-icon-chapel",
+          "urls": [
+            "https://dekanat-hajnowski.pl/index.php/cerkwie/",
+            "https://dekanat-hajnowski.pl/index.php/2020/07/22/swieto-kazanskiej-ikony-bogurodzicy-w-hajnowce/",
+            "https://www.cerkiew.com.pl/index.php?Itemid=133&catid=39&id=182%3Ahajnowka-sw-dymitra&lang=pl&option=com_content&view=article"
+          ],
+          "reason": "Parish and deanery agree on Górna street and recurring services. This is the newer physical chapel under the Saint Demetrius parish, distinct from the historical prayer house in the cathedral parish."
+        },
+        {
+          "id": "pl-pol-hajnowka-all-saints-cemetery-chapel",
+          "urls": [
+            "https://dekanat-hajnowski.pl/index.php/cerkwie/",
+            "https://www.hajnowka.pl/strona/dla-turysty/896-szlak-po-duchowa-i-witalna-energie-spacer-po-atrakcjach-hajnowki",
+            "https://hajnowka.pl/aktualnosc/dla-mieszkanca/8647-bezpieczenstwo-w-okresie-wszystkich-swietych-zmiana-organizacji"
+          ],
+          "reason": "Official current deanery parent, municipality gives Saturday liturgy at the cemetery, and 2026 town notice confirms the access street. No parish office street number applied to the chapel itself."
+        },
+        {
+          "id": "pl-pol-nowoberezowo-saint-john-the-theologian-church",
+          "urls": [
+            "https://dekanat-hajnowski.pl/index.php/cerkwie/",
+            "https://cerkiew.pl/polska/dzien-pamieci-sw-apostola-i-ewangelisty-jana-teologa-w-nowoberezowie",
+            "https://zabytek.pl/pl/obiekty/nowoberezowo-unicka-cerkiew-par-pw-sw-jana-ewangelisty-ob-p"
+          ],
+          "reason": "Official deanery and 2026 clergy service report verify recurring worship in this building. Current state heritage card corroborates location. No number given by heritage card."
+        },
+        {
+          "id": "pl-pol-wygoda-transfiguration-cemetery-church",
+          "urls": [
+            "https://dekanat-hajnowski.pl/index.php/cerkwie/",
+            "https://cerkiew.pl/parafie/parafia-wniebowstapienia-panskiego-w-nowoberezowie",
+            "https://cerkiew.pl/ogloszenia/nowoberezowo-swieto-przemienienia-panskiego-3"
+          ],
+          "reason": "Parish announcement specifies actual cemetery site and special celebrations at the church. Current official directory confirms distinct current parish venue."
+        },
+        {
+          "id": "pl-pol-siemianowka-saint-panteleimon-cemetery-chapel",
+          "urls": [
+            "https://dekanat-hajnowski.pl/index.php/cerkwie/",
+            "https://cerkiew-siemianowka.eu/pantelejmon-2026.html",
+            "https://cerkiew-siemianowka.eu/"
+          ],
+          "reason": "Deanery identifies the cemetery chapel and dedication. Parish separately posts the 2026 celebration and a September 2026 service expressly in the cemetery chapel."
+        },
+        {
+          "id": "pl-pol-stary-kornin-righteous-anna-church",
+          "urls": [
+            "https://dekanat-hajnowski.pl/index.php/cerkwie/",
+            "https://zabytek.pl/pl/obiekty/stary-kornin-prawoslawna-cerkiew-fil-pw-sw-anny",
+            "https://dekanat-hajnowski.pl/index.php/2026/08/10/swieto-zasniecia-sprawiedliwej-anny-w-starym-korninie-2/"
+          ],
+          "reason": "Current deanery roster gives the parish, heritage card establishes the separate recognizable building within the same complex, and regional August 2026 feast confirms the complex is currently in worship use. No schedule or own contact for this church."
+        }
+      ]
+    },
+    "pl-hajnowka-worship-followup": {
+      "v": 1,
+      "country": "PL",
+      "checked": "2026-12-16",
+      "parishes": {
+        "pl-pol-nowoberezowo-wniebowstapienia-panskiego": {
+          "result": "Public parish role mobile in the current church card",
+          "sources": [
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://cerkiew.pl/parafie/parafia-wniebowstapienia-panskiego-w-nowoberezowie"
+          ]
+        },
+        "pl-pol-stary-kornin-sw-michala-archaniola": {
+          "result": "Current church card links legacy first-party site. HTTPS 200 content includes parish icon, affiliated churches, feast calendar and public worship. Legacy service times were not copied.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-sw-michala-archaniola-w-starym-korninie",
+            "https://starykornin.cerkiew.pl/"
+          ]
+        }
+      },
+      "venues": {
+        "pl-pol-kojly-saint-alexis-chapel": {
+          "result": "Official deanery venue and state register. The local journal documents the October patronal services.",
+          "sources": [
+            "https://dekanat-hajnowski.pl/index.php/cerkwie/",
+            "https://edziennik.bialystok.uw.gov.pl/WDU_B/2023/2335/oryginal/akt.pdf#page=92",
+            "https://cyfrowemazowsze.pl/Content/98256/PDF/00106407_-_Bramy-Powiatu-Kwartalnik-2021-nr-1-8_sygn-P-39108.pdf#page=45"
+          ]
+        },
+        "pl-pol-nowa-luka-prophet-elijah-church": {
+          "result": "Parish history and current deanery confirm the parent. Public radio confirms the 2026 service.",
+          "sources": [
+            "https://cerkiew-lewkowo.eu/historia.html",
+            "https://dekanat-hajnowski.pl/index.php/2026/09/09/zmiana-proboszcza-w-lewkowie-starym/",
+            "https://www.radio.bialystok.pl/wiadomosci/index/id/263482"
+          ]
+        },
+        "pl-pol-lewkowo-nowe-resurrection-cemetery-chapel": {
+          "result": "Current deanery and church roster identify the cemetery chapel. Church reporting records the service after renovation.",
+          "sources": [
+            "https://dekanat-hajnowski.pl/index.php/2026/09/09/zmiana-proboszcza-w-lewkowie-starym/",
+            "https://cerkiew.pl/parafie/parafia-swietych-apostolow-piotra-i-pawla-w-lewkowie-starym",
+            "https://cerkiew.pl/polska/poswiecenie-cerkwi-w-lewkowie-nowym"
+          ]
+        },
+        "pl-pol-morze-prophet-elijah-cemetery-chapel": {
+          "result": "Official parent and dedication. Public radio confirms the 2026 patronal service.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-sw-michala-archaniola-w-starym-korninie",
+            "https://dekanat-hajnowski.pl/index.php/cerkwie/",
+            "https://www.radio.bialystok.pl/wiadomosci/index/id/263482"
+          ]
+        },
+        "pl-pol-nowokornino-prophet-elijah-chapel": {
+          "result": "Church directory, municipality and first-party service report.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-wniebowstapienia-panskiego-w-nowoberezowie",
+            "https://dekanat-hajnowski.pl/index.php/2020/08/04/pamiec-sw-proroka-eliasza-w-nowokorninie/",
+            "https://www.gmina-hajnowka.pl/o-gminie/organizacja/zwiazki-wyznaniowe/222-parafia-pw-wniebowstapienia-panskiego-w-nowoberezowie"
+          ]
+        },
+        "pl-pol-czyzyki-saint-george-chapel": {
+          "result": "Official church and municipality identify this chapel. The recurring May liturgy is documented in the local parish history.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-wniebowstapienia-panskiego-w-nowoberezowie",
+            "https://www.gmina-hajnowka.pl/o-gminie/organizacja/zwiazki-wyznaniowe/222-parafia-pw-wniebowstapienia-panskiego-w-nowoberezowie",
+            "https://www.xn--meb.pisz.pl/Parafia_Wniebowst%C4%85pienia_Pa%C5%84skiego_w_Nowoberezowie"
+          ]
+        },
+        "pl-pol-dubicze-osoczne-saint-seraphim-chapel": {
+          "result": "Official parent, dated service and historic cemetery location.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-wniebowstapienia-panskiego-w-nowoberezowie",
+            "https://dekanat-hajnowski.pl/index.php/2020/08/04/uroczystosci-ku-czci-sw-serafina-z-sarowa-w-dubiczach-osocznych/",
+            "https://www.xn--meb.pisz.pl/Parafia_Wniebowst%C4%85pienia_Pa%C5%84skiego_w_Nowoberezowie"
+          ]
+        },
+        "pl-pol-nowoberezowo-saint-alexander-nevsky-chapel": {
+          "result": "Recognized parish chapel and annual procession with prayer at the site. No weekly or indoor services claimed.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-wniebowstapienia-panskiego-w-nowoberezowie",
+            "https://www.gmina-hajnowka.pl/o-gminie/organizacja/zwiazki-wyznaniowe/222-parafia-pw-wniebowstapienia-panskiego-w-nowoberezowie",
+            "https://www.xn--meb.pisz.pl/Parafia_Wniebowst%C4%85pienia_Pa%C5%84skiego_w_Nowoberezowie"
+          ]
+        },
+        "pl-pol-nowoberezowo-chytra-holy-maccabees-chapel": {
+          "result": "Parish venue with annual procession and blessing of water. Distinct from Krynoczka, Kuraszewo and Białowieża.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-wniebowstapienia-panskiego-w-nowoberezowie",
+            "https://www.gmina-hajnowka.pl/o-gminie/organizacja/zwiazki-wyznaniowe/222-parafia-pw-wniebowstapienia-panskiego-w-nowoberezowie",
+            "https://www.xn--meb.pisz.pl/Parafia_Wniebowst%C4%85pienia_Pa%C5%84skiego_w_Nowoberezowie"
+          ]
+        },
+        "pl-pol-kuraszewo-lady-holy-maccabees-chapel": {
+          "result": "Current parish listing, published annual all-parish observance and municipal location.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-sw-antoniego-pieczerskiego-w-kuraszewie",
+            "https://www.pninstytut.org/pl/swieto-makoweja-w-tradycji-ludowej/",
+            "https://cms.ugczyze.pl/tematy/gok/publikacje/przew_archeol.pdf#page=17"
+          ]
+        },
+        "pl-pol-bialowieza-saint-alexander-nevsky-chapel": {
+          "result": "Current church parent, exact national cultural registry address and reported annual worship. No museum contacts attached.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-sw-mikolaja-w-bialowiezy",
+            "https://nck.pl/upload/attachments/317193/Raport%20o%20muzeach%20etnograficznych%20i%20skansenach.pdf#page=12",
+            "https://odtur.pl/atrakcje/bialowieza-skansen-architektury-drewnianej-ludnosci-rosyjskiej-podlasia-39818.html"
+          ]
+        }
+      },
+      "held": [
+        {
+          "candidate": "Dubiny Saint Thomas chapel",
+          "reason": "Named parish property with historical closure. Current regular use unresolved.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-zasniecia-najswietszej-marii-panny-w-dubinach",
+            "https://commons.wikimedia.org/wiki/Category%3AOrthodox_Saint_Thomas_chapel_in_Dubiny"
+          ]
+        },
+        {
+          "candidate": "Hajnówka hospital chapel",
+          "reason": "Orthodox blessing of donated icon confirmed. Orthodox ownership or worship recurrence unresolved.",
+          "sources": [
+            "https://dekanat-hajnowski.pl/index.php/2026/07/18/ofiarowanie-ikony-sw-panteleimona-dla-kaplicy-szpitala-w-hajnowce/"
+          ]
+        },
+        {
+          "candidate": "Orzeszkowo Ascension cemetery church",
+          "reason": "Duplicate. The parish church stands in the cemetery.",
+          "sources": [
+            "https://www.my.gmina-hajnowka.pl/o-gminie/organizacja/zwiazki-wyznaniowe/221-parafia-wniebowstapienia-panskiego-w-orzeszkowie",
+            "https://www.cerkiew.com.pl/index.php?Itemid=133&id=39&lang=pl&option=com_content&view=category"
+          ]
+        }
+      ]
+    },
+    "hajnowka_deanery": {
+      "checked": "2026-12-16",
+      "source": "https://dekanat-hajnowski.pl/index.php/contact-us/",
+      "parish_membership": "https://dekanat-hajnowski.pl/index.php/parafie/"
+    }
   }
 }

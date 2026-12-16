@@ -557,6 +557,33 @@
           ]
         }
       ]
+    },
+    "ee-estonia-final-corrections": {
+      "v": 1,
+      "country": "EE",
+      "checked": "2026-12-16",
+      "scope": "Final mainland Estonia hierarchy and worship information corrections.",
+      "findings": [
+        {
+          "id": "ee-eaok-uue-virtsu-kristuse-sundimise",
+          "reason": "Church card explicitly states that the former independent parish entity was dissolved in 2023 and that Uue-Virtsu became an auxiliary of Haapsalu Mary Magdalene. Villages remain stable while Hanila municipality and Lääne county on the church card are obsolete. Different properties on the same street carry separate church-related records, so no house number is supplied.",
+          "urls": [
+            "https://www.eoc.ee/kogudus/kogudus-4/",
+            "https://www.riigiteataja.ee/akt/413082025010.pdf#page=1",
+            "https://scope.ee/en/address/laaneranna-vald-komsi-kula-komsi-tee-3",
+            "https://infomasin.ee/80208476-Eesti-Apostlik-Oigeusu-Kirik"
+          ]
+        },
+        {
+          "id": "ee-kirikla-monastery",
+          "reason": "Monastery calendar confirms current worship inside the existing monastery farmhouse chapel and posts its usual weekday schedule. Recorded on existing monastery row rather than creating a duplicate unnamed interior chapel.",
+          "urls": [
+            "https://kiriklaklooster.ee/",
+            "https://kiriklaklooster.ee/calendar/",
+            "https://kiriklaklooster.ee/visiting"
+          ]
+        }
+      ]
     }
   }
 }

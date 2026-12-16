@@ -138,18 +138,22 @@
       "locality": "Jelgava",
       "checked": "2026-12-16",
       "sources": [
-        "https://www.visit.jelgava.lv/lv/piedzivot/kultura-un-tradicijas/baznicas-un-klosteri/item/91-sv-simeona-un-sv-annas-pareizticigo-katedrale",
-        "https://data.gov.lv/dati/lv/dataset/uz"
+        "https://www.jelgavasbaznica.lv/contact-us/",
+        "https://www.jelgava.lv/jaunumi/lieldienu-laika-dievkalpojumi-pilsetas-dievnamos-piektdien-ekumeniskais-krusta-cels/"
       ],
       "phones": [
         "+371 63020207"
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
-        "https://www.visit.jelgava.lv/lv/piedzivot/kultura-un-tradicijas/baznicas-un-klosteri/item/91-sv-simeona-un-sv-annas-pareizticigo-katedrale"
+        "https://www.jelgavasbaznica.lv/contact-us/"
       ],
       "rank": "Cathedral",
-      "name": "Cathedral of Saints Simeon and Anna in Jelgava"
+      "name": "Cathedral of Saints Simeon and Anna in Jelgava",
+      "site": "https://www.jelgavasbaznica.lv/",
+      "emails": [
+        "ier.aleksandr@gmail.com"
+      ]
     },
     "lv-reg-90000081937": {
       "seat": "Rīga",
@@ -1454,6 +1458,159 @@
         "https://visit.smiltenesnovads.lv/wp-content/uploads/sites/4/Sakralais-mantojums-Smiltenes-novada-1.pdf#page=3",
         "https://www.smiltenesnovads.lv/lv/jaunums/baznicu-nakts-smiltenes-novada"
       ]
+    },
+    "lv-reg-90000234578": {
+      "phones": [
+        "+371 64022178",
+        "+371 20217992"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.visitlimbazi.lv/de/box/bukleti/1714630265.K%C4%81zas-Limba%C5%BEu-novad%C4%81-2024.pdf#page=4"
+      ],
+      "sources": [
+        "https://www.vestnesis.lv/op/2026/28.1",
+        "https://www.nkmp.gov.lv/lv/notikums/eiropas-kulturas-mantojuma-dienas-2025-kustamais-mantojums?date=0",
+        "https://www.visitlimbazi.lv/de/box/bukleti/1714630265.K%C4%81zas-Limba%C5%BEu-novad%C4%81-2024.pdf#page=4"
+      ],
+      "checked": "2026-12-16"
+    },
+    "lv-reg-90000455459": {
+      "phones": [
+        "+371 26497658"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.visitlimbazi.lv/fi/box/bukleti/1743250700.Aina%C5%BEi_LV.pdf#page=1",
+        "https://www.visitlimbazi.lv/lv/box/bukleti/1743249466.Limbazu_nov_LAT.pdf#page=1"
+      ],
+      "sources": [
+        "https://www.limbazunovads.lv/lv/jaunums/svecisu-vakari-limbazu-novada-2026",
+        "https://www.visitlimbazi.lv/fi/box/bukleti/1743250700.Aina%C5%BEi_LV.pdf#page=1",
+        "https://www.visitlimbazi.lv/lv/box/bukleti/1743249466.Limbazu_nov_LAT.pdf#page=1"
+      ],
+      "checked": "2026-12-16"
+    },
+    "lv-reg-99500000785": {
+      "sources": [
+        "https://www.debesbrauksanas.lv/dievkalpojumi/2025/26",
+        "https://www.cesis.lv/lv/novads/aktualitates/zinas/kultura/piedzivo-baznicu-nakti-cesu-novada/"
+      ],
+      "checked": "2026-12-16"
+    },
+    "lv-reg-90000238175": {
+      "phones": [
+        "+371 29129578"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://visitaizkraukle.lv/apskates-objekti/jaunjelgavas-kristus-apskaidrosanas-pareizticigo-baznica"
+      ],
+      "sources": [
+        "https://visitaizkraukle.lv/apskates-objekti/jaunjelgavas-kristus-apskaidrosanas-pareizticigo-baznica",
+        "https://dati.lnb.lv/onto/nllsh/lv/page/LNC10-000315408?anylang=on&clang=ru"
+      ],
+      "checked": "2026-12-16"
+    },
+    "lv-reg-90000349659": {
+      "phones": [
+        "+371 65223886"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://visit.jekabpils.lv/lv/objekti/apskates-vietas/dievnami/vieta/krustpils-sv-nikolaja-pareizticigo-baznica/",
+        "https://visit.jekabpils.lv/uploads/files/pielikumi/lt-2026-28744-jekabpils-novads-lt-60x42cm-web-2022026.pdf#page=1",
+        "https://kulturasdati.lv/lv/kulturvesturiskas-vietas/krustpils-sv-nikolaja-pareizticigo-baznica"
+      ],
+      "sources": [
+        "https://visit.jekabpils.lv/lv/objekti/apskates-vietas/dievnami/vieta/krustpils-sv-nikolaja-pareizticigo-baznica/",
+        "https://kulturasdati.lv/lv/kulturvesturiskas-vietas/krustpils-sv-nikolaja-pareizticigo-baznica"
+      ],
+      "checked": "2026-12-16"
+    },
+    "lv-reg-99500000751": {
+      "phones": [
+        "+371 65231486"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://visit.jekabpils.lv/uploads/files/pielikumi/lt-2026-28744-jekabpils-novads-lt-60x42cm-web-2022026.pdf#page=1"
+      ],
+      "sources": [
+        "https://visit.jekabpils.lv/lv/objekti/apskates-vietas/dievnami/vieta/vissvetas-dievmates-patveruma-pareizticigo-baznica-uniatu-baznica-/",
+        "https://visit.jekabpils.lv/uploads/files/pielikumi/lt-2026-28744-jekabpils-novads-lt-60x42cm-web-2022026.pdf#page=1"
+      ],
+      "checked": "2026-12-16"
+    },
+    "lv-reg-99500000802": {
+      "address": [
+        "Striķu iela 26",
+        "LV-3801 Saldus"
+      ],
+      "address_source": "https://turisms.saldus.lv/wp-content/uploads/sites/2/2025/02/Saldus_Broshura_170x240mm_2025_LV.pdf#page=7",
+      "phones": [
+        "+371 26537911"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://turisms.saldus.lv/wp-content/uploads/sites/2/2025/02/Saldus_Broshura_170x240mm_2025_LV.pdf#page=7",
+        "https://turisms.saldus.lv/wp-content/uploads/sites/2/2025/02/Saldus_karte_B2_2025_LV.pdf#page=1"
+      ],
+      "sources": [
+        "https://turisms.saldus.lv/wp-content/uploads/sites/2/2025/02/Saldus_Broshura_170x240mm_2025_LV.pdf#page=7",
+        "https://turisms.saldus.lv/wp-content/uploads/sites/2/2025/02/Saldus_karte_B2_2025_LV.pdf#page=1",
+        "https://www.russkije.lv/lv/lib/read/saldus-church.html"
+      ],
+      "checked": "2026-12-16"
+    },
+    "lv-reg-99500000179": {
+      "phones": [
+        "+371 29489979"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://zavet.lv/informacija-par-latvijas-pareizticigo-baznicu-begliem-kuri-ierodas/"
+      ],
+      "sources": [
+        "https://zavet.lv/informacija-par-latvijas-pareizticigo-baznicu-begliem-kuri-ierodas/",
+        "https://vissviena.lv/uznemums/99500000179/liepajas-sveta-aleksandra-nevska-pareizticigo-draudze/",
+        "https://faili.liepaja.lv/Bildes/Pasvaldiba/Draudzes-Liepaja-2020.pdf#page=2"
+      ],
+      "checked": "2026-12-16"
+    },
+    "lv-reg-99500000342": {
+      "phones": [
+        "+371 22070152"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://visittalsi.com/kur-doties/kolka/",
+        "https://www.visit.dundaga.lv/en/various/baznicas/68/"
+      ],
+      "sources": [
+        "https://visittalsi.com/kur-doties/kolka/",
+        "https://www.visit.dundaga.lv/en/various/baznicas/68/"
+      ],
+      "checked": "2026-12-16"
+    },
+    "lv-reg-90000924044": {
+      "address": [
+        "Ugāles pareizticīgo baznīca, Ugāles pagasts",
+        "LV-3615 Ugāle"
+      ],
+      "address_source": "https://www.ventspilsnovads.lv/lv/religiskas-organizacijas",
+      "phones": [
+        "+371 20302949"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.ventspilsnovads.lv/lv/religiskas-organizacijas"
+      ],
+      "sources": [
+        "https://www.ventspilsnovads.lv/lv/religiskas-organizacijas",
+        "https://www.lursoft.lv/nekustamie-ipasumi/ugales-pareizticigo-baznica-ugale-ugales-pagasts-ventspils-novads-lv-3615"
+      ],
+      "checked": "2026-12-16"
     }
   },
   "rows_by_parent": {
@@ -1771,6 +1928,28 @@
           "https://www.pareizticiba.lv/index.php?newid=8437&id=241",
           "https://visit.salaspils.lv/lv/objekti/salaspils-pareizticigo-draudzes-baznicas/",
           "https://visit.salaspils.lv/wp-content/uploads/2026/11/Salaspils-2024-2026-RUS.pdf#page=9"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "lv-skankalne-presentation-worship-site",
+        "parent": "lv-reg-90000234578",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "name": "Church of the Meeting of the Lord in Skaņkalne",
+        "local": "Skaņkalnes Kunga Pretīmņemšanas pareizticīgo baznīca",
+        "seat": "Skaņkalne",
+        "locality": "Skaņkalne",
+        "country": "LV",
+        "address": [
+          "Skaņkalnes iela 14, Skaņkalnes pagasts",
+          "LV-4215 Skaņkalne"
+        ],
+        "address_source": "https://kulturasdati.lv/lv/kulturvesturiskas-vietas/skulbergu-baznica",
+        "sources": [
+          "https://www.xram.lv/post/v-simeono-annenskom-sobore-goroda-elgavy-otmetili-prestolnyj-prazdnik",
+          "https://biblioteka.valmiera.lv/lv/novadpetnieciba/valmieras-apkaime-un-novadi/mazsalacas-novads/skulbergu-jezus-skistisanas-pareizticigo-baznica-skankalne/",
+          "https://kulturasdati.lv/lv/kulturvesturiskas-vietas/skulbergu-baznica"
         ],
         "checked": "2026-12-16"
       }

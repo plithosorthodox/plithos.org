@@ -805,7 +805,19 @@
     ],
     "phones": [
       "+372 5301 5251"
-    ]
+    ],
+    "parent": "ee-eaok-haapsalu-maria-magdaleena-kogudus",
+    "address": [
+      "Kõmsi küla, Lääneranna vald",
+      "Pärnu maakond"
+    ],
+    "address_source": "https://www.riigiteataja.ee/akt/413082025010.pdf#page=1",
+    "sources": [
+      "https://www.eoc.ee/kogudus/kogudus-4/",
+      "https://www.eoc.ee/piiskopkond/tallinna-peapiiskopkond/",
+      "https://www.riigiteataja.ee/akt/413082025010.pdf#page=1"
+    ],
+    "checked": "2026-12-16"
   },
   "ee-eaok-valga-issidori-peakirik": {
     "contact_checked": "2026-12-16",
@@ -1401,7 +1413,16 @@
     "emails": [
       "kirikla.klooster@gmail.com"
     ],
-    "site": "https://kiriklaklooster.ee/"
+    "site": "https://kiriklaklooster.ee/",
+    "sources": [
+      "https://www.eoc.ee/eesti-apostlik-oigeusu-kirik/kirikla-klooster/",
+      "https://kiriklaklooster.ee/",
+      "https://kiriklaklooster.ee/calendar/"
+    ],
+    "checked": "2026-12-16",
+    "services": [
+      "Tavaliselt toimuvad tööpäeviti (esmaspäevast laupäevani) kesköö- ja hommikuteenistused kloostri peahoone kabelis kella 4st kella 6ni hommikul (suvel kella 6st kella 8ni)."
+    ]
   },
   "ee-nevsky-stauropegic": {
     "phones": [

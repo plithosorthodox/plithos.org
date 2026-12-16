@@ -448,6 +448,238 @@
           "reason": "Ogre's current church contact pages list only one number for each; the extra numbers were not corroborated as roles."
         }
       ]
+    },
+    "other_jurisdictions": {
+      "v": 1,
+      "country": "LV",
+      "checked": "2026-12-16",
+      "updates": 0,
+      "checked_sources": [
+        {
+          "source": "https://spc.rs/en/dioceses-of-the-serbian-orthodox-church/",
+          "result": "No Riga or Latvian entity identified in official Serbian diocese listings or targeted parish searches."
+        },
+        {
+          "source": "https://arhiva.patriarhia.ro/images/documente/Statutul%20pentru%20organizarea%20si%20functionarea%20Bisericii%20Ortodoxe%20Romane.pdf#page=3",
+          "result": "No Latvian Romanian Orthodox diaspora entity identified. The multilingual Romanian page found by search is for the Latvian Orthodox Ascension parish."
+        },
+        {
+          "source": "https://www.debesbrauksanas.lv/ro",
+          "result": "Riga Orthodox parish provides Romanian, Greek, Ukrainian and other languages on its site. Its own affiliation identifies the Latvian Orthodox Church."
+        },
+        {
+          "source": "https://news.church.ua/2026/02/09/pro-sluzhinnya-zaxidnojevropejskogo-vikariatstva-ukrajinskoji-pravoslavnoji-cerkvi/",
+          "result": "The official Ukrainian Orthodox Church vicariate announcement does not identify a Latvian parish."
+        },
+        {
+          "source": "https://evropa.org.ua/en/diaspora/latvia/",
+          "result": "Latvian Ukrainian diaspora guide likewise does not confirm an OCU parish in Riga."
+        },
+        {
+          "source": "https://ukr.lsm.lv/stattja/korisno/zaxodi-ta-mozlivosti/16.10.2026-ukrayinskii-tizden-u-latviyi-z-16-po-25-zovtnya-propoziciyi-ta-zaprosennya.a667754/",
+          "result": "The Ukrainian-language Riga chapel identified publicly actually belongs to the Ukrainian Greek Catholic Church."
+        },
+        {
+          "source": "https://ec-patr.org/en/entities/orthodox-church-of-estonia/",
+          "result": "No Latvia venue found in the Ecumenical Patriarchate search or the neighboring Estonian Church listing. Existing claimant jurisdiction holds unchanged."
+        },
+        {
+          "source": "https://www.youtube.com/channel/UCB1HQwYPei7vRQQ1So8wliA",
+          "result": "Official Latvian Church channel lists named November 2025 visits to Olaine and Baloži, corroborating active canonical status for both."
+        }
+      ],
+      "address_checks": [
+        {
+          "id": "lv-reg-50801052341",
+          "current": "Skolas iela 3",
+          "finding": "Olaine municipality lists services, original church complex project and 2016 changed purpose zoning for the site at Skolas iela 3. Third-party sources give Stacijas iela 26 or 28. Preserve existing address unless newer Church or city directions establish another public entrance.",
+          "sources": [
+            "https://www.olaine.lv/uploads/kcfinder/files/ODV_18_nov.pdf#page=1",
+            "https://dom.lndb.lv/data/obj/file/259065#page=92",
+            "https://www.olaine.lv/uploads/filedir/Domes%20vestis/2016/ODV_novembris.pdf#page=7",
+            "https://www.russkije.lv/lv/lib/read/olaine-church.html",
+            "https://yandex.com/maps/org/tserkov_svyatogo_velikomuchenika_dimitriya_solunskogo/88060404613/"
+          ]
+        },
+        {
+          "current": "Kalna iela 21",
+          "finding": "Riga official conservation grant record identifies the existing Saint John the Baptist church building at number 21. No address correction to 21B is supported.",
+          "sources": [
+            "https://www.riga.lv/lv/jaunums/sakrala-mantojuma-saglabasanas-konkursa-pieteikusies-rigas-sveta-jana-prieksteca-pareizticigo-baznica-un-rigas-sveta-jekaba-katedrale",
+            "https://atjauno.riga.lv/kulturvesturiskas-majas/wp-content/uploads/sites/3/2022/05/Sakrala-mantojuma-apstiprinatie-projekti_2021.pdf#page=1"
+          ]
+        }
+      ]
+    },
+    "lv-northern-vidzeme": {
+      "v": 1,
+      "country": "LV",
+      "region": "Northern Vidzeme",
+      "checked": "2026-12-16",
+      "review": {
+        "updatable_existing": 3,
+        "additional_worship_site": 1
+      },
+      "sources": {
+        "https://biblioteka.valmiera.lv/lv/novadpetnieciba/valmieras-apkaime-un-novadi/mazsalacas-novads/skulbergu-jezus-skistisanas-pareizticigo-baznica-skankalne/": "Valmiera public library documents restored Skaņkalne worship and the regular serving canonical Limbaži clergy.",
+        "https://www.russkije.lv/lv/lib/read/skankalne-church.html": "Dated 2024 historical directory corroborates continuing recurring worship and Limbaži parish ministry.",
+        "https://kulturasdati.lv/lv/kulturvesturiskas-vietas/skulbergu-baznica": "Latvian cultural registry confirms the name variation, building and precise postal address.",
+        "https://visit.valmiera.lv/content/uploads/2025/07/mazsalacas-pilsetas-karte_web_visit.valmiera.lv_.pdf#page=1": "Current Valmiera municipal map identifies the Orthodox church in Skaņkalne.",
+        "https://www.xram.lv/post/v-simeono-annenskom-sobore-goroda-elgavy-otmetili-prestolnyj-prazdnik": "Official cathedral report verifies the canonical role of the serving Limbaži clergy named in the above secondary sources.",
+        "https://www.vestnesis.lv/op/2026/28.1": "2026 Latvian official gazette confirms the Limbaži church itself is at Klostera iela 6.",
+        "https://www.nkmp.gov.lv/lv/notikums/eiropas-kulturas-mantojuma-dienas-2025-kustamais-mantojums?date=0": "Official 2025 heritage event venue confirms visitor address Klostera iela 6 despite older tourism and ministry references to 8.",
+        "https://www.visitlimbazi.lv/de/box/bukleti/1714630265.K%C4%81zas-Limba%C5%BEu-novad%C4%81-2024.pdf#page=4": "Official tourism center guide explicitly labels Limbaži parish office and serving priest phone. The mobile phone appears independently as the same priest's public Lēdurga parish contact in the Sigulda municipal registry.",
+        "https://www.visitlimbazi.lv/fi/box/bukleti/1743250700.Aina%C5%BEi_LV.pdf#page=1": "Ainaži tourist bureau guide explicitly lists the church role phone.",
+        "https://www.visitlimbazi.lv/lv/box/bukleti/1743249466.Limbazu_nov_LAT.pdf#page=1": "Regional guide independently supplies the same current Ainaži number.",
+        "https://www.limbazunovads.lv/lv/jaunums/svecisu-vakari-limbazu-novada-2026": "September 2026 municipality announcement confirms the current Orthodox services at Ainaži.",
+        "https://www.debesbrauksanas.lv/dievkalpojumi/2025/26": "Canonical Riga parish first-party announcement confirms its Nītaure service in December 2025.",
+        "https://www.cesis.lv/lv/novads/aktualitates/zinas/kultura/piedzivo-baznicu-nakti-cesu-novada/": "Municipal 2026 event confirms visitor access at the established Nītaure site."
+      },
+      "held": [
+        {
+          "candidate": "Limbaži parish Facebook",
+          "reason": "Historic handle repeated in multiple sources and used for the 2025 parish fire appeal, but could not read back an active endpoint directly. No website entered.",
+          "sources": [
+            "https://www.facebook.com/LimbazuPareizticigoBaznica/",
+            "https://nasha.la.lv/pravoslavnyy-hram-vlimbazhi-postradal-ot-pozhara-prihozhane-prosyat-o-pomoschi"
+          ]
+        },
+        {
+          "candidate": "Salacgrīva public contact",
+          "reason": "Multiple commercial directories repeat the number, but current municipal guide omits it and no church source publishes it. Existing exact address remains supported.",
+          "sources": [
+            "https://www.1188.lv/katalogs/baznicas-religiskas-organizacijas-930/salacgrivas-vissvetas-dievmates-patveruma-pareizticigo-draudze-855620",
+            "https://www.visitlimbazi.lv/lv/box/bukleti/1743250568.Salacgriva-LV.pdf#page=1"
+          ]
+        },
+        {
+          "candidate": "Umurga Dormition historical church in Pociems",
+          "reason": "Recorded as ruins and out of worship since the 1940s. Current generic Umurga cemetery and service notices do not show Orthodox worship returning to these buildings.",
+          "sources": [
+            "https://priede.bf.lu.lv/Jonins/x_zeme/Latv_ia/Bazn2.shtml",
+            "https://www.limbazunovads.lv/lv/jaunums/svecisu-vakari-limbazu-novada-2026"
+          ]
+        },
+        {
+          "candidate": "Aloja and Kosa direct parish contacts",
+          "reason": "Current civil addresses checked. Public church role email, phone and dedicated website remain unverified."
+        }
+      ]
+    },
+    "lv-zemgale-jekabpils": {
+      "v": 1,
+      "country": "LV",
+      "region": "Zemgale and Jēkabpils",
+      "checked": "2026-12-16",
+      "review": {
+        "existing_rows_updated": 4,
+        "new_worship_site_rows": 0
+      },
+      "sources": {
+        "https://www.jelgavasbaznica.lv/contact-us/": "Official cathedral contacts show address, telephone and email. The public site answers, though its visible home news archive stops in 2021.",
+        "https://www.jelgava.lv/jaunumi/lieldienu-laika-dievkalpojumi-pilsetas-dievnamos-piektdien-ekumeniskais-krusta-cels/": "Jelgava municipality confirms current Orthodox services at the cathedral.",
+        "https://visitaizkraukle.lv/apskates-objekti/jaunjelgavas-kristus-apskaidrosanas-pareizticigo-baznica": "Municipal visitor office lists the direct church phone and street; the different number in a general listing is not corroborated.",
+        "https://dati.lnb.lv/onto/nllsh/lv/page/LNC10-000315408?anylang=on&clang=ru": "National library controlled authority ID derives the church name from the official Latvian Orthodox Church source.",
+        "https://visit.jekabpils.lv/lv/objekti/apskates-vietas/dievnami/vieta/krustpils-sv-nikolaja-pareizticigo-baznica/": "Municipal destination page places the church in Krustpils; 2026 municipal map and cultural register both print the same phone against the church.",
+        "https://visit.jekabpils.lv/lv/objekti/apskates-vietas/dievnami/vieta/vissvetas-dievmates-patveruma-pareizticigo-baznica-uniatu-baznica-/": "Municipal visitor listing identifies the Orthodox recipient of the formerly Uniate building. The name in parentheses is historical only.",
+        "https://visit.jekabpils.lv/uploads/files/pielikumi/lt-2026-28744-jekabpils-novads-lt-60x42cm-web-2022026.pdf#page=1": "Updated municipal map labels both Krustpils and Protection churches, with distinct direct phones and matching street addresses."
+      },
+      "held": [
+        {
+          "candidate": "Aizkraukle Saint John Orthodox church alternate address",
+          "reason": "Official cadastre records Druvas iela 4. A 2023 news account lists Druvas 3 and quotes nearby parish hall. Keep cadastre address. No current direct contact verified.",
+          "sources": [
+            "https://www.lursoft.lv/nekustamie-ipasumi/property/32010020292",
+            "https://mixnews.lv/latviya/2023/07/15/den-pamyati-svyaschennomuchenika-ioanna-rizhskogo-20-let-nazad-byli-obreteny-ego-netlennye-moschi/"
+          ]
+        },
+        {
+          "candidate": "Bauska Saint George contact",
+          "reason": "Funeral-services aggregator repeats the church address but offers its own commercial contacts. Existing official location stands.",
+          "sources": [
+            "https://memorialservices.lv/lv/sv-georgija-bauskas-pareizticigo-baznica/kontakti"
+          ]
+        },
+        {
+          "candidate": "Iecava and Pļaviņas",
+          "reason": "Current legal addresses verified independently. No recent direct public contacts located."
+        }
+      ]
+    },
+    "lv-kurzeme-parish": {
+      "v": 1,
+      "country": "LV",
+      "region": "Kurzeme",
+      "checked": "2026-12-16",
+      "review": {
+        "existing_rows_updated": 2,
+        "new_worship_site_rows": 0
+      },
+      "sources": {
+        "https://turisms.saldus.lv/wp-content/uploads/sites/2/2025/02/Saldus_Broshura_170x240mm_2025_LV.pdf#page=7": "Current Saldus municipal guide names the church numbered 26 and explicitly prints the direct phone.",
+        "https://turisms.saldus.lv/wp-content/uploads/sites/2/2025/02/Saldus_karte_B2_2025_LV.pdf#page=1": "Saldus municipal city map independently confirms visitor entrance number 26 and the same phone.",
+        "https://www.russkije.lv/lv/lib/read/saldus-church.html": "Historical record identifies the Striķu iela 26 worship building and its Jāņa Rozentāla iela 1A alternate/registered address.",
+        "https://zavet.lv/informacija-par-latvijas-pareizticigo-baznicu-begliem-kuri-ierodas/": "Official Latvian Orthodox Ķemeri Peter and Paul parish relays a published Latvian Orthodox Church contact list. It explicitly labels the serving Liepāja parish telephone. Notification dates to 2022.",
+        "https://vissviena.lv/uznemums/99500000179/liepajas-sveta-aleksandra-nevska-pareizticigo-draudze/": "2026 same church registry confirms the cleric in the institutional contact remains the church's representative.",
+        "https://faili.liepaja.lv/Bildes/Pasvaldiba/Draudzes-Liepaja-2020.pdf#page=2": "Municipal parish roster verifies church name and exact known address at Uliha iela 61."
+      },
+      "held": [
+        {
+          "candidate": "Kuldīga Protection parish phone",
+          "reason": "Maps and commercial directories list the same number. The current municipal attraction contact block omits it. No first-party church publication located.",
+          "sources": [
+            "https://visitkuldiga.com/kulturvietas/dievnami/kuldigas-sv-dievmates-patveruma-pareizticigo-baznica/?lang=en",
+            "https://yandex.com/maps/org/tserkov_pokrova_presvyatoy_bogoroditsy/46777777475/"
+          ]
+        },
+        {
+          "candidate": "Liepāja Saint Alexius email",
+          "reason": "The 2020 municipal list has an address without a later corroborating role publication.",
+          "sources": [
+            "https://faili.liepaja.lv/Bildes/Pasvaldiba/Draudzes-Liepaja-2020.pdf#page=2"
+          ]
+        },
+        {
+          "candidate": "Priekule dedicated contacts",
+          "reason": "2026 register confirms the existing exact civil address, but current visited worship frontage and publicly designated contacts were not established.",
+          "sources": [
+            "https://www.lursoft.lv/kalendars/2026/05/31/religisko-organizaciju-registrs?period=year&sort=codeCol"
+          ]
+        }
+      ]
+    },
+    "lv-north-kurzeme": {
+      "v": 1,
+      "country": "LV",
+      "region": "Northern Kurzeme",
+      "checked": "2026-12-16",
+      "review": {
+        "existing_rows_updated": 2,
+        "new_worship_site_rows": 0
+      },
+      "sources": {
+        "https://visittalsi.com/kur-doties/kolka/": "Current official Talsi district visitor listing labels the number for the Orthodox church.",
+        "https://www.visit.dundaga.lv/en/various/baznicas/68/": "Current local tourism office independently supplies the same church-specific number and cadastral visitor address.",
+        "https://www.ventspilsnovads.lv/lv/religiskas-organizacijas": "Official municipal religious-organization listing confirms twice-monthly services and publishes the direct church contact under Orthodox, separately from Ugāle Lutheran and Catholic entries.",
+        "https://www.lursoft.lv/nekustamie-ipasumi/ugales-pareizticigo-baznica-ugale-ugales-pagasts-ventspils-novads-lv-3615": "Current public cadastral information identifies the wider Ugāle Orthodox church building address. The municipal visitor address does not designate the subsidiary registration unit -1."
+      },
+      "held": [
+        {
+          "candidate": "Kolka alternate number",
+          "reason": "A legacy tourism map has a conflicting landline. Two living official visitor listings agree on the selected mobile and no source establishes parallel current use.",
+          "sources": [
+            "https://visit.dundaga.lv/various/routes/138"
+          ]
+        },
+        {
+          "candidate": "Talsi and Dundaga congregations",
+          "reason": "Current public registry entries were checked. No church location or contact beyond existing registration address supported by current Orthodox church announcements and municipal sources.",
+          "sources": [
+            "https://saraksts.lv/99500002131",
+            "https://company.lursoft.lv/lv/dundagas-sveto-helenas-un-konstantina-pareizticigo-draudze/90000798323"
+          ]
+        }
+      ]
     }
   }
 }

@@ -265,7 +265,10 @@
         "https://ukraina.cerkiew.pl/pl/parafie-2/",
         "https://orthodox.bialystok.pl/swietych-niewiast-niosacych-wonnosci-w-czarnej-bialostockiej/"
       ],
-      "contact_checked": "2026-12-16"
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "slawomir.tomaszuk@gmail.com"
+      ]
     },
     "pl-pol-dabrowa-bialostocka-sw-ap-i-ewangelisty-jana-teologa": {
       "phones": [
@@ -484,6 +487,9 @@
       "sources": [
         "https://edziennik.bialystok.uw.gov.pl/WDU_B/2024/132/oryginal/akt.pdf#page=10",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "emails": [
+        "irodion84@gamil.com"
       ]
     },
     "pl-pol-kruklanki-sw-dymitra": {
@@ -677,9 +683,13 @@
       ],
       "contact_sources": [
         "https://orthodox.bialystok.pl/spis-parafii/",
-        "https://orthodox.olsztyn.pl/dekanat.html"
+        "https://orthodox.olsztyn.pl/dekanat.html",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ],
-      "contact_checked": "2026-12-16"
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "jaroslaw.kupryjaniuk@gmail.com"
+      ]
     },
     "pl-pol-ostrow-pln-zasniecia-nmp": {
       "phones": [
@@ -697,6 +707,9 @@
         "https://orthodox.bialystok.pl/spis-parafii/",
         "https://panoramafirm.pl/ko%C5%9Bcio%C5%82y_i_zwi%C4%85zki_wyznaniowe/podlaskie%2Csok%C3%B3lski",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "emails": [
+        "parafiaostrowpolnocny@gamil.com"
       ]
     },
     "pl-pol-paslek-sw-onufrego": {
@@ -822,7 +835,10 @@
         "https://orthodox.bialystok.pl/spis-parafii/",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ],
-      "contact_checked": "2026-12-16"
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "alekela@wp.pl"
+      ]
     },
     "pl-pol-wasilkow-sw-sw-apostolow-piotra-i-pawla": {
       "phones": [
@@ -910,6 +926,2460 @@
       "contact_checked": "2026-12-16",
       "emails": [
         "miroslaw61@wp.pl"
+      ]
+    },
+    "pl-pol-warszawa-praga-katedra-sw-marii-magdaleny": {
+      "phones": [
+        "+48 22 619-84-67"
+      ],
+      "emails": [
+        "cerkiew@op.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-warszawa-wola-sw-jana-klimaka": {
+      "phones": [
+        "+48 22 836-68-16"
+      ],
+      "emails": [
+        "prawoslawie@prawoslawie.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-warszawa-ursynow-sw-sofii-madrosci-bozej": {
+      "phones": [
+        "+48 575 501 800"
+      ],
+      "emails": [
+        "kancelaria.hagiasophia@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-warszawa-kaplica-sw-sw-cyryla-i-metodego": {
+      "phones": [
+        "+48 698 942 104"
+      ],
+      "emails": [
+        "kskoledalukasz@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-warszawa-podwale-kaplica-swietej-trojcy": {
+      "phones": [
+        "+48 605 921 027"
+      ],
+      "emails": [
+        "xbaczynski@op.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-warszawa-saska-kepa-kaplica-seminarium": {
+      "phones": [
+        "+48 22 617 83 48"
+      ],
+      "emails": [
+        "psd@psd.edu.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-warszawa-kaplica-sw-mecz-archim-grzegorza": {
+      "phones": [
+        "+48 790 505 636"
+      ],
+      "emails": [
+        "henryk_paprocki@o2.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-plock-przemienienia-panskiego": {
+      "phones": [
+        "+48 24 262 56 39"
+      ],
+      "emails": [
+        "eliasz@eliasz.eu"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-stanislawowo-sw-aleksandry": {
+      "phones": [
+        "+48 22 785-59-50"
+      ],
+      "emails": [
+        "kancelariaorthodox@interia.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-wolomin-sw-sw-apostolow-piotra-i-pawla": {
+      "phones": [
+        "+48 22 787-53-51"
+      ],
+      "emails": [
+        "parafiawolomin@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-augustowo-sw-ap-i-ewangelisty-jana-teologa": {
+      "phones": [
+        "+48 85 731-10-79"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-bielsk-podlaski-sw-archaniola-michala": {
+      "phones": [
+        "+48 85 730-35-47"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-bielsk-podlaski-narodzenia-nmp": {
+      "phones": [
+        "+48 85 730-21-86"
+      ],
+      "emails": [
+        "jerzybogacewicz@op.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-bielsk-podlaski-zmartwychwstania-panskiego": {
+      "phones": [
+        "+48 85 730-84-97"
+      ],
+      "emails": [
+        "woskresienska.bielskpodlaski@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-bielsk-podlaski-zasniecia-nmp": {
+      "phones": [
+        "+48 85 876-75-60"
+      ],
+      "emails": [
+        "zasniecia@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-bielsk-podlaski-opieki-matki-bozej": {
+      "phones": [
+        "+48 85 730-11-13"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-bocki-zasniecia-nmp": {
+      "phones": [
+        "+48 502 086 137"
+      ],
+      "emails": [
+        "ksmiroslaw@op.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-malesze-i-bransk-sw-sw-apostolow-piotra-i-pawla": {
+      "phones": [
+        "+48 85 731-09-40"
+      ],
+      "emails": [
+        "ks.jakimiuk@op.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-orla-sw-archaniola-michala": {
+      "phones": [
+        "+48 502 024 850"
+      ],
+      "emails": [
+        "ks_chwojko@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-pasynki-narodzenia-sw-jana-chrzciciela": {
+      "phones": [
+        "+48 85 731-05-21"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-ploski-przemienienia-panskiego": {
+      "phones": [
+        "+48 85 731-72-24"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-podbiele-sw-proroka-eliasza": {
+      "phones": [
+        "+48 85 731-15-36"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-rajsk-sw-sw-apostolow-piotra-i-pawla": {
+      "phones": [
+        "+48 85 731-71-67"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-ryboly-sw-sw-kosmy-i-damiana": {
+      "phones": [
+        "+48 85 717-82-14"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-sasiny-przemienienia-panskiego": {
+      "phones": [
+        "+48 85 731-42-74"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-szczyty-sciecia-glowy-sw-jana-chrzciciela": {
+      "phones": [
+        "+48 85 739-27-30"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-widowo-kaspierowskiej-ikony-matki-bozej": {
+      "phones": [
+        "+48 537 047 694"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-bialowieza-sw-mikolaja": {
+      "phones": [
+        "+48 85 681 25 00"
+      ],
+      "emails": [
+        "bialowieza@cerkiew.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://bialowieza.cerkiew.pl/kontakt/",
+        "https://gmina.bialowieza.pl/cms/8281/koscioly_i_parafie"
+      ],
+      "site": "https://bialowieza.cerkiew.pl/",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://dekanat-hajnowski.pl/index.php/parafie/",
+        "https://bialowieza.cerkiew.pl/"
+      ],
+      "checked": "2026-12-16",
+      "parent": "pl-hajnowka-deanery"
+    },
+    "pl-pol-czyze-zasniecia-nmp": {
+      "phones": [
+        "+48 85 681 35 42"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-hajnowka-deanery"
+    },
+    "pl-pol-dubiny-zasniecia-nmp": {
+      "phones": [
+        "+48 85 682 40 40"
+      ],
+      "emails": [
+        "parafiadubiny@op.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-hajnowka-deanery"
+    },
+    "pl-pol-hajnowka-swietej-trojcy": {
+      "phones": [
+        "+48 85 873 29 71",
+        "+48 512 217 599"
+      ],
+      "emails": [
+        "dekanathajnowski@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://sobor.pl/kontakt/"
+      ],
+      "site": "https://sobor.pl/",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://dekanat-hajnowski.pl/index.php/parafie/",
+        "https://sobor.pl/"
+      ],
+      "checked": "2026-12-16",
+      "parent": "pl-hajnowka-deanery"
+    },
+    "pl-pol-hajnowka-sw-wielkiego-mecz-dymitra": {
+      "phones": [
+        "+48 85 683 28 08"
+      ],
+      "emails": [
+        "swdymitrahajnowka@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-hajnowka-deanery"
+    },
+    "pl-pol-hajnowka-narodzenia-sw-jana-chrzciciela": {
+      "phones": [
+        "+48 85 682 48 84"
+      ],
+      "emails": [
+        "xrystoforos@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-hajnowka-deanery"
+    },
+    "pl-pol-kuraszewo-sw-antoniego-pieczerskiego": {
+      "phones": [
+        "+48 85 681 35 63"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-hajnowka-deanery"
+    },
+    "pl-pol-lewkowo-stare-sw-sw-apostolow-piotra-i-pawla": {
+      "phones": [
+        "+48 85 685 60 15"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew-lewkowo.eu/"
+      ],
+      "site": "https://cerkiew-lewkowo.eu/",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://dekanat-hajnowski.pl/index.php/parafie/",
+        "https://cerkiew-lewkowo.eu/"
+      ],
+      "checked": "2026-12-16",
+      "parent": "pl-hajnowka-deanery"
+    },
+    "pl-pol-narewka-sw-mikolaja": {
+      "phones": [
+        "+48 695 801 188",
+        "+48 85 685 80 11"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://cerkiew-narewka.eu/kontakt.html",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "site": "https://cerkiew-narewka.eu/",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://dekanat-hajnowski.pl/index.php/parafie/",
+        "https://cerkiew-narewka.eu/"
+      ],
+      "checked": "2026-12-16",
+      "parent": "pl-hajnowka-deanery"
+    },
+    "pl-pol-nowoberezowo-wniebowstapienia-panskiego": {
+      "phones": [
+        "+48 85 686 44 85",
+        "+48 604 770 532"
+      ],
+      "emails": [
+        "nowoberezowo@cerkiew.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.pl/parafie/parafia-wniebowstapienia-panskiego-w-nowoberezowie"
+      ],
+      "parent": "pl-hajnowka-deanery"
+    },
+    "pl-pol-orzeszkowo-wniebowstapienia-panskiego": {
+      "phones": [
+        "+48 85 685 31 44"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-hajnowka-deanery"
+    },
+    "pl-pol-siemianowka-sw-jerzego": {
+      "phones": [
+        "+48 85 685 70 06"
+      ],
+      "emails": [
+        "siemianowka.cerkiew@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "site": "https://cerkiew-siemianowka.eu/",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://dekanat-hajnowski.pl/index.php/parafie/",
+        "https://cerkiew-siemianowka.eu/"
+      ],
+      "checked": "2026-12-16",
+      "services": [
+        "Boska liturgia odprawiana jest w każdą niedzielę o godz. 9.00."
+      ],
+      "parent": "pl-hajnowka-deanery"
+    },
+    "pl-pol-stary-kornin-sw-michala-archaniola": {
+      "phones": [
+        "+48 85 685 30 65"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-hajnowka-deanery",
+      "site": "https://starykornin.cerkiew.pl/",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://dekanat-hajnowski.pl/index.php/cerkwie/",
+        "https://cerkiew.pl/parafie/parafia-sw-michala-archaniola-w-starym-korninie"
+      ],
+      "checked": "2026-12-16"
+    },
+    "pl-pol-klejniki-wniebowstapienia-panskiego": {
+      "phones": [
+        "+48 85 681-30-11"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-losinka-sw-apostola-jakuba": {
+      "phones": [
+        "+48 85 681-50-06"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-narew-podwyzszenia-krzyza-panskiego": {
+      "phones": [
+        "+48 85 681-60-45"
+      ],
+      "emails": [
+        "parafia@cerkiewnarew.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-puchly-opieki-matki-bozej": {
+      "phones": [
+        "+48 85 681-55-27"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-trzescianka-sw-michala-archaniola": {
+      "phones": [
+        "+48 505 121 467"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-tyniewicze-duze-sw-ew-i-apostola-lukasza": {
+      "phones": [
+        "+48 85 681-65-60"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-boratyniec-ruski-sw-anny": {
+      "phones": [
+        "+48 85 655-05-00"
+      ],
+      "emails": [
+        "opolskia@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-ciechanowiec-wniebowstapienia-panskiego": {
+      "phones": [
+        "+48 85 655-50-37"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-czarna-cerkiewna-opieki-matki-bozej": {
+      "phones": [
+        "+48 85 656-83-33"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-drohiczyn-sw-mikolaja": {
+      "phones": [
+        "+48 85 655-70-38"
+      ],
+      "emails": [
+        "kontakt@drohiczyn.info"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-grabarka-sw-sw-marty-i-marii": {
+      "phones": [
+        "+48 85 655-00-10"
+      ],
+      "emails": [
+        "grabarka@pdt.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-grodzisk-sw-mikolaja": {
+      "phones": [
+        "+48 85 656-80-66"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-mielnik-narodzenia-nmp": {
+      "phones": [
+        "+48 85 657-70-20"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-narojki-sw-sw-kosmy-i-damiana": {
+      "phones": [
+        "+48 85 655-12-24"
+      ],
+      "emails": [
+        "cerkiew-narojki@o2.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-rogawka-cudownego-zbawiciela": {
+      "phones": [
+        "+48 85 656-15-75"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-siemiatycze-sw-sw-apostolow-piotra-i-pawla": {
+      "phones": [
+        "+48 85 655-25-70"
+      ],
+      "emails": [
+        "kspawel@op.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-siemiatycze-zmartwychwstania-panskiego": {
+      "phones": [
+        "+48 85 656-16-25"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-telatycze-sw-sw-kosmy-i-damiana": {
+      "phones": [
+        "+48 85 657-40-29"
+      ],
+      "emails": [
+        "parafia.telatycze@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-tokary-ikony-matki-bozej-wszystkich-strapionych-radosc": {
+      "phones": [
+        "+48 85 657-73-31"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-zerczyce-sw-dymitra-solunskiego": {
+      "phones": [
+        "+48 85 657-50-11"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-czeremcha-matki-bozej-milujacej": {
+      "phones": [
+        "+48 85 685-02-57"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-dubicze-cerkiewne-opieki-matki-bozej": {
+      "phones": [
+        "+48 85 685-20-15"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-kleszczele-zasniecia-nmp": {
+      "phones": [
+        "+48 85 681-80-43"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-kosna-sw-mikolaja": {
+      "phones": [
+        "+48 85 681-80-29"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-kuzawa-sw-barbary": {
+      "phones": [
+        "+48 509 148 859"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-milejczyce-sw-barbary": {
+      "phones": [
+        "+48 85 657-90-16"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-rogacze-narodzenia-nmp": {
+      "phones": [
+        "+48 85 657-90-69"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-saki-sw-dymitra-solunskiego": {
+      "phones": [
+        "+48 85 681-87-21"
+      ],
+      "emails": [
+        "saki.monaster@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-werstok-podwyzszenia-krzyza-panskiego": {
+      "phones": [
+        "+48 503 019 114"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-wolka-wygonowska-sw-michala-archaniola": {
+      "phones": [
+        "+48 85 739-18-94"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-zubacze-opieki-matki-bozej": {
+      "phones": [
+        "+48 85 685-00-59"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-lodz-sw-aleksandra-newskiego": {
+      "phones": [
+        "+48 42 633-41-69"
+      ],
+      "emails": [
+        "parafiaprawoslawnalodz@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-kalisz-sw-sw-apostolow-piotra-i-pawla": {
+      "phones": [
+        "+48 503 185 696"
+      ],
+      "emails": [
+        "kalisz@lodz-orthodox.pl",
+        "miroslaw.antosiuk@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-piotrkow-trybunalski-wszystkich-swietych": {
+      "phones": [
+        "+48 44 645-94-74"
+      ],
+      "emails": [
+        "piotrkow@lodz-orthodox.pl",
+        "ks.jakimiuk@op.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-poznan-sw-mikolaja": {
+      "phones": [
+        "+48 61 823 60 87"
+      ],
+      "emails": [
+        "cerkiew.poznan@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-krakow-zasniecia-nmp": {
+      "phones": [
+        "+48 12 422-72-77"
+      ],
+      "emails": [
+        "krakow@lodz-orthodox.pl",
+        "krakowcerkiew@gmail.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-sosnowiec-sw-sw-mecz-wiery-nadziei-luby-i-matki-ich-zofii": {
+      "phones": [
+        "+48 600 216 059"
+      ],
+      "emails": [
+        "parafia@sosnowiec.cerkiew.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-czestochowa-czestochowskiej-ikony-matki-bozej": {
+      "phones": [
+        "+48 34 361-54-62"
+      ],
+      "emails": [
+        "czestochowa@lodz-orthodox.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-radom-sw-mikolaja": {
+      "phones": [
+        "+48 48 364-71-90"
+      ],
+      "emails": [
+        "paradom@lodz-orthodox.pl",
+        "parafia@radom.cerkiew.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-kielce-sw-mikolaja": {
+      "phones": [
+        "+48 41 366-43-83"
+      ],
+      "emails": [
+        "kielce@lodz-orthodox.pl",
+        "ks.tyszuk@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-bydgoszcz-sw-mikolaja": {
+      "phones": [
+        "+48 881 683 720"
+      ],
+      "emails": [
+        "bydgoszcz@lodz-orthodox.pl",
+        "bydgoskaparafia@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-torun-sw-mikolaja": {
+      "phones": [
+        "+48 56 661-01-66"
+      ],
+      "emails": [
+        "torun@lodz-orthodox.pl",
+        "kshajduczenia@o2.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-grudziadz-kazanskiej-ikony-bogarodzicy": {
+      "phones": [
+        "+48 735 403 362"
+      ],
+      "emails": [
+        "aficner81@yahoo.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-wloclawek-sw-mikolaja": {
+      "phones": [
+        "+48 503 185 696"
+      ],
+      "emails": [
+        "cerkiew.wloclawek@wp.pl",
+        "miroslaw.antosiuk@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-gorlice-katedra-swietej-trojcy": {
+      "phones": [
+        "+48 18 352-69-89"
+      ],
+      "emails": [
+        "lemromandubec@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-bartne-sw-sw-kosmy-i-damiana": {
+      "phones": [
+        "+48 18 351-84-54"
+      ],
+      "emails": [
+        "miroslaw.cidylo@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-bielanka-opieki-matki-bozej-i-poczajowskiej-ikony-matki-bozej": {
+      "phones": [
+        "+48 18 351-64-12"
+      ],
+      "emails": [
+        "grycz3@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-kunkowa-sw-ap-i-ewangelisty-lukasza": {
+      "phones": [
+        "+48 18 351-64-12"
+      ],
+      "emails": [
+        "grycz3@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-leszczyny-sw-ap-i-ewangelisty-lukasza": {
+      "phones": [
+        "+48 18 351-64-12"
+      ],
+      "emails": [
+        "grycz3@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-gladyszow-narodzenia-sw-jana-chrzciciela": {
+      "phones": [
+        "+48 18 351-00-23"
+      ],
+      "emails": [
+        "jarogrycz@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-rozdziele-narodzenia-najswietszej-marii-panny": {
+      "phones": [
+        "+48 18 352-69-89"
+      ],
+      "emails": [
+        "lemromandubec@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-zdynia-opieki-matki-bozej": {
+      "phones": [
+        "+48 697 523 701"
+      ],
+      "emails": [
+        "jarogrycz@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-hanczowa-opieki-matki-bozej": {
+      "phones": [
+        "+48 18 353-21-24"
+      ],
+      "emails": [
+        "wkaniuk@interia.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-krynica-zdroj-sw-wlodzimierza-wielkiego": {
+      "phones": [
+        "+48 18 471-58-36"
+      ],
+      "emails": [
+        "kspiotr1@op.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-wysowa-zdroj-sw-michala-archaniola": {
+      "phones": [
+        "+48 18 353 23 83"
+      ],
+      "emails": [
+        "monasterwysowa@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-nowy-sacz-prawoslawny-punkt-duszpasterski-sw-sw-cyryla-i-metodego": {
+      "phones": [
+        "+48 604 435 394"
+      ],
+      "emails": [
+        "kspiotr1@op.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-tarnow-prawoslawny-punkt-duszpasterski-pw-czestochowskiej-ikony-matki-bozej": {
+      "phones": [
+        "+48 511 519 043"
+      ],
+      "emails": [
+        "ksdbojczyk@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-kalnikow-zasniecia-nmp": {
+      "phones": [
+        "+48 16 671-42-05"
+      ],
+      "emails": [
+        "b.zabrocki@op.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-klokowice-opieki-matki-bozej": {
+      "phones": [
+        "+48 16 671-96-65"
+      ],
+      "emails": [
+        "awjaniel@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-przemysl-prokatedra-zasniecia-nmp": {
+      "phones": [
+        "+48 16 670-15-82"
+      ],
+      "emails": [
+        "jerzymokrauz@poczta.onet.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-rzeszow-przeniesienia-relikwii-sw-mikolaja-z-mir-licejskich-do-bari": {
+      "phones": [
+        "+48 511 519 043"
+      ],
+      "emails": [
+        "ksdbojczyk@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-zapalow-sw-sw-kosmy-i-damiana": {
+      "phones": [
+        "+48 16 628-60-19"
+      ],
+      "emails": [
+        "b.zabrocki@op.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-komancza-opieki-matki-bozej": {
+      "phones": [
+        "+48 13 467-72-24"
+      ],
+      "emails": [
+        "maregock@vp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-morochow-spotkania-panskiego": {
+      "phones": [
+        "+48 13 462-90-61"
+      ],
+      "emails": [
+        "ksfelenczak@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-pielgrzymka-sw-archaniola-michala": {
+      "phones": [
+        "+48 18 352-69-89"
+      ],
+      "emails": [
+        "lemromandubec@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-sanok-swietej-trojcy": {
+      "phones": [
+        "+48 13 464-10-04"
+      ],
+      "emails": [
+        "diecezjasanok@poczta.onet.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-szczawne-zasniecia-nmp": {
+      "phones": [
+        "+48 13 462-90-61"
+      ],
+      "emails": [
+        "ksfelenczak@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-turzansk-sw-archaniola-michala": {
+      "phones": [
+        "+48 13 467-72-24"
+      ],
+      "emails": [
+        "maregock@vp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-zagorz-sw-archaniola-michala": {
+      "phones": [
+        "+48 13 464-10-04"
+      ],
+      "emails": [
+        "diecezjasanok@poczta.onet.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-zyndranowa-sw-mikolaja": {
+      "phones": [
+        "+48 13 467-72-24"
+      ],
+      "emails": [
+        "maregock@vp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-wroclaw-katedra-narodzenia-przenajswietszej-bogurodzicy": {
+      "phones": [
+        "+48 71 363-85-18"
+      ],
+      "emails": [
+        "katedra.wroclaw@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-wroclaw-sw-sw-cyryla-i-metodego": {
+      "phones": [
+        "+48 668 021 010"
+      ],
+      "emails": [
+        "cerkiew.wroclaw.piaski@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-wroclaw-sw-piotra-mohyly": {
+      "emails": [
+        "parafiawroclaw@op.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-kedzierzyn-kozle-ikony-bogurodzicy-wszystkich-strapionych-radosci": {
+      "phones": [
+        "+48 885 762 567"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-malczyce-zwiastowania-przenajswietszej-bogurodzicy": {
+      "phones": [
+        "+48 662332789"
+      ],
+      "emails": [
+        "parafia@cerkiew-malczyce.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-olesnica-zasniecia-przenajswietszej-bogurodzicy": {
+      "phones": [
+        "+48 71 363-85-18"
+      ],
+      "emails": [
+        "jeszczur@poczta.onet.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-opole-punkt-duszpasterski-poczajowskiej-ikony-bogurodzicy": {
+      "phones": [
+        "+48 885 762 567"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-sokolowsko-sw-archaniola-michala": {
+      "phones": [
+        "+48 505703845"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-swidnica-sw-mikolaja": {
+      "phones": [
+        "+48 74 852-52-57"
+      ],
+      "emails": [
+        "nikolius@poczta.onet.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-walbrzych-wszystkich-swietych": {
+      "phones": [
+        "+48 609 453 424"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-stary-wolow-sw-dymitra-solunskiego": {
+      "phones": [
+        "+48 (71) 344 69 16"
+      ],
+      "emails": [
+        "akonachowicz@op.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-zabkowice-slaskie-sw-jerzego": {
+      "phones": [
+        "+48 511 872 445"
+      ],
+      "emails": [
+        "pawel_kuziak@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-zmigrod-sw-jerzego": {
+      "phones": [
+        "+48 71 385-33-98"
+      ],
+      "emails": [
+        "jaroszuka@poczta.onet.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-samborz-sw-paraskiewy": {
+      "phones": [
+        "+48 601 562 226"
+      ],
+      "emails": [
+        "igor.habura@o2.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-glogow-sw-maksyma-gorlickiego": {
+      "phones": [
+        "+48 601 479 471"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-jelenia-gora-sw-sw-apostolow-piotra-i-pawla": {
+      "phones": [
+        "+48 75 767-88-22"
+      ],
+      "emails": [
+        "bazylisawczuk@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-legnica-zmartwychwstania-panskiego": {
+      "phones": [
+        "+48 76 862-61-82"
+      ],
+      "emails": [
+        "orthodox.leg@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-lubin-swietej-trojcy": {
+      "phones": [
+        "+48 76 844-20-10"
+      ],
+      "emails": [
+        "cerkiew_lubin@op.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-michalow-sw-archaniola-michala": {
+      "phones": [
+        "+48 609 787 104"
+      ],
+      "emails": [
+        "labroh@yandex.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-rudna-podwyzszenia-krzyza-swietego": {
+      "phones": [
+        "+48 601 479 471"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-studzionki-sw-sw-kosmy-i-damiana": {
+      "phones": [
+        "+48 76 831-19-15"
+      ],
+      "emails": [
+        "slawsor@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-zimna-woda-zasniecia-przenajswietszej-bogurodzicy": {
+      "phones": [
+        "+48 609787104"
+      ],
+      "emails": [
+        "labroh@yandex.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-zgorzelec-sw-sw-rownych-apostolom-konstantyna-i-heleny": {
+      "phones": [
+        "+48 75 645-05-16"
+      ],
+      "emails": [
+        "zorgraf@poczta.onet.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-cieplice-kaplica-pw-swietego-apostola-pierwszego-meczennika-i-archidiakona-stefan": {
+      "phones": [
+        "+48 (75) 767 88 22"
+      ],
+      "emails": [
+        "bazylisawczuk@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-buczyna-sw-dymitra-solunskiego": {
+      "phones": [
+        "+48 76 831-15-46"
+      ],
+      "emails": [
+        "o.jerzyk@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-kozuchow-wszystkich-swietych": {
+      "phones": [
+        "+48 68 355-25-65"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-leszno-gorne-narodzenia-przenajswietszej-bogurodzicy": {
+      "phones": [
+        "+48 504 757 121"
+      ],
+      "emails": [
+        "jszmajda@poczta.onet.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-lipiny-sw-michala-archaniola": {
+      "phones": [
+        "+48 68 355-25-65"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-przemkow-sw-archaniola-michala": {
+      "phones": [
+        "+48 76 831-93-38"
+      ],
+      "emails": [
+        "ksipopowicz@op.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-slubice-opieki-matki-bozej": {
+      "phones": [
+        "+48 693 050 559"
+      ],
+      "emails": [
+        "slubice.parafia@o2.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-torzym-sw-archaniola-michala": {
+      "phones": [
+        "+48 693 050 559"
+      ],
+      "emails": [
+        "torzym.parafia@o2.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-zielona-gora-sw-mikolaja-cudotworcy": {
+      "phones": [
+        "+48 (68) 320 86 76"
+      ],
+      "emails": [
+        "cerkiew.zgora@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-barlinek-zasniecia-przenajswietszej-bogurodzicy": {
+      "phones": [
+        "+48 91-834-10-51"
+      ],
+      "emails": [
+        "j.birylko@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-brzoza-sw-archaniola-michala": {
+      "phones": [
+        "+48 509 071 499"
+      ],
+      "emails": [
+        "lemkofolk@o2.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-gorzow-wielkopolski-narodzenia-przenajswietszej-bogurodzicy": {
+      "phones": [
+        "+48 606357187"
+      ],
+      "emails": [
+        "parafiaprawoslawna.gorzow@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-gryfice-zasniecia-przenajswietszej-bogurodzicy": {
+      "phones": [
+        "+48 91 384-39-11"
+      ],
+      "emails": [
+        "gryfice1orthodox@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-lobez-sw-jerzego": {
+      "phones": [
+        "+48 504 181 651"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-lugi-zasniecia-przenajswietszej-bogurodzicy": {
+      "phones": [
+        "+48 509 071 499"
+      ],
+      "emails": [
+        "grabany@poczta.onet.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-stargard-sw-sw-apostolow-piotra-i-pawla": {
+      "phones": [
+        "+48 91 834-10-51"
+      ],
+      "emails": [
+        "j.birylko@wp.pl",
+        "stargard.cerkiew@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-szczecin-sw-mikolaja": {
+      "phones": [
+        "+48 91 434-50-08"
+      ],
+      "emails": [
+        "stefanowski@cerkiew.szczecin.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-trzebiatow-swietego-ducha": {
+      "phones": [
+        "+48 91 384-39-11"
+      ],
+      "emails": [
+        "gryfice1orthodox@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-bobolice-wszystkich-swietych": {
+      "phones": [
+        "+48 94 374-00-76"
+      ],
+      "emails": [
+        "leonkarpiuk@op.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-koszalin-zasniecia-przenajswietszej-bogurodzicy": {
+      "phones": [
+        "+48 94 343-18-52"
+      ],
+      "emails": [
+        "mikolajlewczuk@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-slupsk-sw-sw-apostolow-piotra-i-pawla": {
+      "phones": [
+        "+48 59 842-31-17"
+      ],
+      "emails": [
+        "ks.synak@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-szczecinek-swietej-trojcy": {
+      "phones": [
+        "+48 94 374-00-76"
+      ],
+      "emails": [
+        "leonkarpiuk@op.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-walcz-swietej-trojcy": {
+      "phones": [
+        "+48 67 259-95-23"
+      ],
+      "emails": [
+        "lemkofolk@o2.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-lublin-przemienienia-panskiego": {
+      "phones": [
+        "+48 817477438"
+      ],
+      "emails": [
+        "lublin@cerkiew.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-lubelski/lublin-katedra-przemienienia-panskiego/"
+      ],
+      "parent": "pl-lublin-deanery-lubelski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-lubelski/lublin-katedra-przemienienia-panskiego/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "address": [
+        "ul. Ruska 15",
+        "20-126 Lublin"
+      ],
+      "rank": "Cathedral",
+      "name": "Transfiguration Orthodox Cathedral in Lublin"
+    },
+    "pl-pol-lublin-sw-metropolity-piotra-mohyly": {
+      "phones": [
+        "+48 814444160"
+      ],
+      "emails": [
+        "piotrmohyla@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-lubelski/lublin-sw-metr-piotra-mohyly/"
+      ],
+      "parent": "pl-lublin-deanery-lubelski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-lubelski/lublin-sw-metr-piotra-mohyly/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-pulawy-sw-rownej-apostolom-marii-magdaleny": {
+      "phones": [
+        "+48 506458082"
+      ],
+      "emails": [
+        "cerkiewpulawy@onet.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-lubelski/pulawy-sw-rownej-apostolom-marii-magdaleny/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-lublin-deanery-lubelski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-lubelski/pulawy-sw-rownej-apostolom-marii-magdaleny/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-sandomierz-sw-sw-rownych-apostolom-braci-cyryla-i-metodego": {
+      "phones": [
+        "+48 501596877"
+      ],
+      "emails": [
+        "marcinchyl@op.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-lubelski/sandomierz-sw-rownych-apostolom-braci-cyryla-i-metodego/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-lublin-deanery-lubelski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-lubelski/sandomierz-sw-rownych-apostolom-braci-cyryla-i-metodego/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-bilgoraj-sw-jerzego-zwyciezcy": {
+      "phones": [
+        "+48 846860898"
+      ],
+      "emails": [
+        "karol.wilkiel@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-zamojski/bilgoraj-sw-jerzego-zwyciezcy/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-lublin-deanery-zamojski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-zamojski/bilgoraj-sw-jerzego-zwyciezcy/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-boncza-opieki-matki-bozej": {
+      "phones": [
+        "+48 825774126"
+      ],
+      "emails": [
+        "prawoslawna_boncza@op.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-chelmski/boncza-opieki-matki-bozej-2/"
+      ],
+      "parent": "pl-lublin-deanery-chelmski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-chelmski/boncza-opieki-matki-bozej-2/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-hrubieszow-zasniecia-nmp": {
+      "phones": [
+        "+48 846964062"
+      ],
+      "emails": [
+        "jasio020@op.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-zamojski/hrubieszow-zasniecia-najswietszej-marii-panny/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-lublin-deanery-zamojski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-zamojski/hrubieszow-zasniecia-najswietszej-marii-panny/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "address": [
+        "ul. 3 Maja 4",
+        "22-500 Hrubieszów"
+      ]
+    },
+    "pl-pol-tarnogrod-swietej-trojcy": {
+      "phones": [
+        "+48 846897081"
+      ],
+      "emails": [
+        "cerkiew.tarnogrod@op.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-zamojski/tarnogrod-sw-trojcy/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-lublin-deanery-zamojski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-zamojski/tarnogrod-sw-trojcy/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-zamosc-sw-mikolaja-cudotworcy": {
+      "phones": [
+        "+48 846390899"
+      ],
+      "emails": [
+        "prawoslawie_zamosc@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-zamojski/zamosc-sw-mikolaja-cudotworcy/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-lublin-deanery-zamojski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-zamojski/zamosc-sw-mikolaja-cudotworcy/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-tomaszow-lubelski-sw-mikolaja-cudotworcy": {
+      "phones": [
+        "+48 846642836"
+      ],
+      "emails": [
+        "tomaszowmikolaj@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-zamojski/tomaszow-lubelski-sw-mikolaja-cudotworcy/"
+      ],
+      "parent": "pl-lublin-deanery-zamojski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-zamojski/tomaszow-lubelski-sw-mikolaja-cudotworcy/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "address": [
+        "Rynek 13",
+        "22-600 Tomaszów Lubelski"
+      ]
+    },
+    "pl-pol-chelm-sw-ap-i-ewangelisty-jana-teologa": {
+      "phones": [
+        "+48 825652480"
+      ],
+      "emails": [
+        "ojaroslawszczur@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-chelmski/chelm-sw-ap-jana-teologa/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-lublin-deanery-chelmski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-chelmski/chelm-sw-ap-jana-teologa/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-horostyta-podwyzszenia-krzyza-panskiego": {
+      "phones": [
+        "+48 825914892"
+      ],
+      "emails": [
+        "lotysta@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-chelmski/horostyta-podwyzszenia-krzyza-panskiego/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-lublin-deanery-chelmski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-chelmski/horostyta-podwyzszenia-krzyza-panskiego/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-wlodawa-narodzenia-nmp": {
+      "phones": [
+        "+48 825721750"
+      ],
+      "emails": [
+        "parafia@cerkiew.wlodawa.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-chelmski/wlodawa-narodzenia-najswietszej-marii-panny/"
+      ],
+      "parent": "pl-lublin-deanery-chelmski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-chelmski/wlodawa-narodzenia-najswietszej-marii-panny/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-biala-podlaska-sw-sw-rownych-apostolom-cyryla-i-metodego": {
+      "phones": [
+        "+48 833432553"
+      ],
+      "emails": [
+        "apugacewicz@poczta.onet.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-bialski/biala-podlaska-sww-rownych-apostolom-braci-cyryla-i-metodego/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-lublin-deanery-bialski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-bialski/biala-podlaska-sww-rownych-apostolom-braci-cyryla-i-metodego/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-biala-podlaska-sw-mecz-serafina-abpa-smolenskiego": {
+      "phones": [
+        "+48 834116001"
+      ],
+      "emails": [
+        "parafialotnisko@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-bialski/biala-podlaska-sw-mecz-serafina-ostroumowa/"
+      ],
+      "parent": "pl-lublin-deanery-bialski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-bialski/biala-podlaska-sw-mecz-serafina-ostroumowa/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-kijowiec-swietego-ducha": {
+      "phones": [
+        "+48 833751505",
+        "+48 500654209"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-bialski/kijowiec-sw-ducha/"
+      ],
+      "parent": "pl-lublin-deanery-bialski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-bialski/kijowiec-sw-ducha/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "emails": [
+        "elmici@wp.pl"
+      ],
+      "address": [
+        "Kijowiec 61",
+        "21-512 Kijowiec"
+      ]
+    },
+    "pl-pol-minsk-mazowiecki-sw-spirydona-cudotworcy": {
+      "phones": [
+        "+48 506 966 339"
+      ],
+      "emails": [
+        "parafia@cerkiew-minskmaz.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.cerkiew-minskmaz.pl/Kontakt",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-lublin-deanery-bialski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.cerkiew-minskmaz.pl/",
+        "https://lublin.cerkiew.pl/parafie/dekanat-bialski/minsk-mazowiecki-pw-sw-spirydona-cudotworcy/"
+      ],
+      "site": "https://www.cerkiew-minskmaz.pl/"
+    },
+    "pl-pol-nosow-sw-michala-archaniola": {
+      "phones": [
+        "+48 833545546"
+      ],
+      "emails": [
+        "ks.janjaloza@interia.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-bialski/nosow-sw-michala-archaniola/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-lublin-deanery-bialski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-bialski/nosow-sw-michala-archaniola/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-siedlce-swietej-trojcy": {
+      "phones": [
+        "+48 256445611"
+      ],
+      "emails": [
+        "s_kochan@o2.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-bialski/siedlce-sw-trojcy/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-lublin-deanery-bialski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-bialski/siedlce-sw-trojcy/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-zahorow-sw-sw-apostolow-piotra-i-pawla": {
+      "phones": [
+        "+48 833775040"
+      ],
+      "emails": [
+        "j.kul@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-bialski/zahorow-sww-app-piotra-i-pawla/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-lublin-deanery-bialski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-bialski/zahorow-sww-app-piotra-i-pawla/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-holeszow-sw-michala-archaniola": {
+      "phones": [
+        "+48 825914892",
+        "+48 661919239"
+      ],
+      "emails": [
+        "ks.tomaszlotysz@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-chelmski/holeszow-sw-michala-archaniola/"
+      ],
+      "parent": "pl-lublin-deanery-chelmski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-chelmski/holeszow-sw-michala-archaniola/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-kobylany-opieki-matki-bozej": {
+      "phones": [
+        "+48 833751505"
+      ],
+      "emails": [
+        "elmici@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/kobylany-opieki-matki-bozej/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-lublin-deanery-terespolski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/kobylany-opieki-matki-bozej/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-koden-sw-michala-archaniola": {
+      "phones": [
+        "+48 833754326",
+        "+48 725921917"
+      ],
+      "emails": [
+        "koden@cerkiew.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/koden-sw-ducha/"
+      ],
+      "parent": "pl-lublin-deanery-terespolski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/koden-sw-ducha/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "name": "Orthodox Parish of Saint Michael the Archangel in Kodeń",
+      "address": [
+        "Cerkiew Świętego Ducha",
+        "ul. Sławatycka 11",
+        "21-509 Kodeń"
+      ]
+    },
+    "pl-pol-kopytow-sw-ap-i-ewangelisty-jana-teologa": {
+      "phones": [
+        "+48 885626323"
+      ],
+      "emails": [
+        "tomekwolosik@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/kopytow-sw-ap-jana-teologa/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-lublin-deanery-terespolski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/kopytow-sw-ap-jana-teologa/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-kostomloty-sw-serafina-z-sarowa": {
+      "phones": [
+        "+48 798940809"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/kostomloty-sw-serafina-z-sarowa/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-lublin-deanery-terespolski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/kostomloty-sw-serafina-z-sarowa/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-miedzyles-sw-anny": {
+      "phones": [
+        "+48 833771188"
+      ],
+      "emails": [
+        "krystynadmitruk1@o2.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/miedzyles-sw-anny/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-lublin-deanery-terespolski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/miedzyles-sw-anny/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-dobratycze-podwyzszenia-krzyza-panskiego": {
+      "phones": [
+        "+48 833753000"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/dobratycze-podwyzszenia-krzyza-panskiego/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-lublin-deanery-terespolski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/dobratycze-podwyzszenia-krzyza-panskiego/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "address": [
+        "Lebiedziew 11",
+        "21-550 Dobratycze"
+      ]
+    },
+    "pl-pol-slawatycze-opieki-matki-bozej": {
+      "phones": [
+        "+48 833554100"
+      ],
+      "emails": [
+        "ksmisza@o2.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/slawatycze-opieki-matki-bozej/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-lublin-deanery-terespolski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/slawatycze-opieki-matki-bozej/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-terespol-sw-ap-i-ewangelisty-jana-teologa": {
+      "phones": [
+        "+48 833753000"
+      ],
+      "emails": [
+        "jareklos-69@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/terespol-sw-ap-jana-teologa/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-lublin-deanery-terespolski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/terespol-sw-ap-jana-teologa/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-zablocie-sw-mikolaja-cudotworcy": {
+      "phones": [
+        "+48 833756745"
+      ],
+      "emails": [
+        "mml.78@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/zablocie-sw-mikolaja-cudotworcy/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "parent": "pl-lublin-deanery-terespolski",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/zablocie-sw-mikolaja-cudotworcy/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-warszawa-sw-jerzego-zwyciezcy": {
+      "phones": [
+        "+48 261 847 716"
+      ],
+      "emails": [
+        "parafia.wojskowa.wawa@gamil.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-bialystok-sw-wlk-mecz-dymitra-solunskiego": {
+      "phones": [
+        "+48 796 487 752"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-gdansk-sw-jerzego-zwyciezcy": {
+      "phones": [
+        "+48 502 640 154"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-wroclaw-cywilno-wojskowa-parafia-swietych-cyryla-i-metodego": {
+      "phones": [
+        "+48 668 021 010"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-ciechocinek-sw-michala-archaniola": {
+      "phones": [
+        "+48 54 283-43-35"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-przemysl-narodzenia-nmp": {
+      "phones": [
+        "+48 16 670-42-18"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-biala-podlaska-wojskowo-cywilna-parafia-sw-ap-i-ewangelisty-marka": {
+      "phones": [
+        "+48 519 038 599"
+      ],
+      "emails": [
+        "parafialotnisko@wp.pl"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     }
   },
@@ -1372,6 +3842,646 @@
           "https://orthodox.bialystok.pl/spis-parafii/",
           "https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/13991/1/Elpis_24_2022_A_Naumiuk_Jakuc_Przeksztalcenie_chrzcielnicy_w_swiatynie_domowa.pdf",
           "https://podlaskie.tv/cerkiew-sw-mikolaja-serbskiego-w-bialymstoku-nie-ma-takiej-drugiej-w-polsce/"
+        ],
+        "checked": "2026-12-16"
+      }
+    ],
+    "pl-lublin-chelm": [
+      {
+        "id": "pl-lublin-deanery-lubelski",
+        "parent": "pl-lublin-chelm",
+        "name": "Lublin Deanery",
+        "seat": "Lublin",
+        "country": "PL",
+        "kind": "diocese",
+        "rank": "Deanery",
+        "local": "Dekanat lubelski",
+        "sources": [
+          "https://lublin.cerkiew.pl/parafie/dekanat-lubelski/",
+          "https://lublin.cerkiew.pl/parafie/"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+48 817477438"
+        ],
+        "emails": [
+          "andrzej_los@wp.pl"
+        ],
+        "contact_checked": "2026-12-16",
+        "contact_sources": [
+          "https://lublin.cerkiew.pl/parafie/dekanat-lubelski/"
+        ],
+        "address": [
+          "ul. Ruska 15",
+          "20-126 Lublin"
+        ]
+      },
+      {
+        "id": "pl-lublin-deanery-chelmski",
+        "parent": "pl-lublin-chelm",
+        "name": "Chełm Deanery",
+        "seat": "Włodawa",
+        "country": "PL",
+        "kind": "diocese",
+        "rank": "Deanery",
+        "local": "Dekanat chelmski",
+        "sources": [
+          "https://lublin.cerkiew.pl/parafie/dekanat-chelmski/",
+          "https://lublin.cerkiew.pl/parafie/"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+48 825721750",
+          "+48 503099788"
+        ],
+        "emails": [
+          "ksjerzyignaciuk@gmail.com"
+        ],
+        "contact_checked": "2026-12-16",
+        "contact_sources": [
+          "https://lublin.cerkiew.pl/parafie/dekanat-chelmski/"
+        ],
+        "address": [
+          "ul. Kościelna 11A",
+          "22-200 Włodawa"
+        ]
+      },
+      {
+        "id": "pl-lublin-deanery-bialski",
+        "parent": "pl-lublin-chelm",
+        "name": "Biała Podlaska Deanery",
+        "seat": "Biała Podlaska",
+        "country": "PL",
+        "kind": "diocese",
+        "rank": "Deanery",
+        "local": "Dekanat bialski",
+        "sources": [
+          "https://lublin.cerkiew.pl/parafie/dekanat-bialski/",
+          "https://lublin.cerkiew.pl/parafie/"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+48 833432553",
+          "+48 603767140"
+        ],
+        "emails": [
+          "apugacewicz@poczta.onet.pl"
+        ],
+        "contact_checked": "2026-12-16",
+        "contact_sources": [
+          "https://lublin.cerkiew.pl/parafie/dekanat-bialski/"
+        ],
+        "address": [
+          "ul. Terebelska 19",
+          "21-500 Biała Podlaska"
+        ]
+      },
+      {
+        "id": "pl-lublin-deanery-terespolski",
+        "parent": "pl-lublin-chelm",
+        "name": "Terespol Deanery",
+        "seat": "Międzyleś",
+        "country": "PL",
+        "kind": "diocese",
+        "rank": "Deanery",
+        "local": "Dekanat terespolski",
+        "sources": [
+          "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/",
+          "https://lublin.cerkiew.pl/parafie/"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+48 833771188"
+        ],
+        "emails": [],
+        "contact_checked": "2026-12-16",
+        "contact_sources": [
+          "https://lublin.cerkiew.pl/parafie/dekanat-terespolski/"
+        ],
+        "address": [
+          "Międzyleś 74A",
+          "21-523 Tuczna"
+        ]
+      },
+      {
+        "id": "pl-lublin-deanery-zamojski",
+        "parent": "pl-lublin-chelm",
+        "name": "Zamość Deanery",
+        "seat": "Zamość",
+        "country": "PL",
+        "kind": "diocese",
+        "rank": "Deanery",
+        "local": "Dekanat zamojski",
+        "sources": [
+          "https://lublin.cerkiew.pl/parafie/dekanat-zamojski/",
+          "https://lublin.cerkiew.pl/parafie/"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+48 846390899"
+        ],
+        "emails": [
+          "prawoslawie_zamosc@wp.pl"
+        ],
+        "contact_checked": "2026-12-16",
+        "contact_sources": [
+          "https://lublin.cerkiew.pl/parafie/dekanat-zamojski/"
+        ],
+        "address": [
+          "ul. Gen. Mikołaja Bołtucia 26",
+          "22-400 Zamość"
+        ]
+      },
+      {
+        "id": "pl-lublin-dratow-saint-nicholas-church",
+        "parent": "pl-pol-lublin-przemienienia-panskiego",
+        "name": "Church of Saint Nicholas the Wonderworker in Dratów",
+        "seat": "Dratów",
+        "country": "PL",
+        "kind": "parish",
+        "rank": "Filial Church",
+        "local": "Cerkiew św. Mikołaja Cudotwórcy w Dratowie",
+        "address": [
+          "Dratów 21",
+          "21-114 Ludwin"
+        ],
+        "sources": [
+          "https://lublin.cerkiew.pl/parafie/dekanat-lubelski/dratow-sw-mikolaja-cudotworcy/",
+          "https://dratow.pl/",
+          "https://powiatleczynski.pl/turystyka/warto-zobaczyc/najciekawsze-miejsca/dratow/"
+        ],
+        "site": "https://dratow.pl/",
+        "checked": "2026-12-16"
+      }
+    ],
+    "pl-warsaw-bielsk": [
+      {
+        "id": "pl-hajnowka-deanery",
+        "parent": "pl-warsaw-bielsk",
+        "country": "PL",
+        "kind": "diocese",
+        "rank": "Deanery",
+        "name": "Hajnówka Deanery",
+        "local": "Dekanat Hajnowski",
+        "seat": "Hajnówka",
+        "checked": "2026-12-16",
+        "address": [
+          "ul. Księdza Antoniego Dziewiatowskiego 15",
+          "17-200 Hajnówka"
+        ],
+        "site": "https://dekanat-hajnowski.pl/",
+        "sources": [
+          "https://dekanat-hajnowski.pl/index.php/parafie/",
+          "https://dekanat-hajnowski.pl/index.php/contact-us/"
+        ],
+        "phones": [
+          "+48 85 873 29 71"
+        ],
+        "emails": [
+          "kontakt@dekanat-hajnowski.pl"
+        ],
+        "contact_checked": "2026-12-16",
+        "contact_sources": [
+          "https://dekanat-hajnowski.pl/index.php/contact-us/"
+        ]
+      },
+      {
+        "id": "pl-pol-bialowieza-saints-cyril-and-methodius-cemetery-church",
+        "name": "Cemetery Church of Saints Cyril and Methodius in Białowieża",
+        "local": "Cerkiew cmentarna Świętych Cyryla i Metodego w Białowieży",
+        "parent": "pl-pol-bialowieza-sw-mikolaja",
+        "seat": "Białowieża",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławno-katolicki, ul. Puszczańska",
+          "17-230 Białowieża"
+        ],
+        "sources": [
+          "https://dekanat-hajnowski.pl/index.php/cerkwie/",
+          "https://gmina.bialowieza.pl/cms/8281/koscioly_i_parafie",
+          "https://zabytek.pl/pl/obiekty/bialowieza-uklad-przestrzenny"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-czyze-saints-cosmas-and-damian-cemetery-chapel",
+        "name": "Cemetery Chapel of Saints Cosmas and Damian in Czyże",
+        "local": "Kaplica cmentarna Świętych Kosmy i Damiana w Czyżach",
+        "parent": "pl-pol-czyze-zasniecia-nmp",
+        "seat": "Czyże",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "address": [
+          "Cmentarz parafialny w kierunku Leniewa",
+          "17-207 Czyże"
+        ],
+        "sources": [
+          "https://dekanat-hajnowski.pl/index.php/cerkwie/",
+          "https://cms.ugczyze.pl/tematy/gok/publikacje/1_czyze_trad.pdf#page=3",
+          "https://bazagrobow.pl/cmentarze/podlaskie/czyze/cmentarz-zasniecia-najswietszej-bogarodzicy-czyze/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-zbucz-martyrs-of-chelm-and-podlasie-church",
+        "name": "Church of the Holy Martyrs of Chełm and Podlasie in Zbucz",
+        "local": "Cerkiew Świętych Męczenników Ziemi Chełmskiej i Podlaskiej w Zbuczu",
+        "parent": "pl-pol-czyze-zasniecia-nmp",
+        "seat": "Zbucz",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "country": "PL",
+        "address": [
+          "Zbucz",
+          "gmina Czyże, województwo podlaskie"
+        ],
+        "sources": [
+          "https://dekanat-hajnowski.pl/index.php/cerkwie/",
+          "https://dekanat-hajnowski.pl/index.php/2022/06/06/pamiec-swietych-meczennikow-chelmskich-i-podlaskich-w-zbuczu/",
+          "https://cerkiew.pl/parafie/parafia-zasniecia-najswietszej-marii-panny-w-czyzach"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-krynoczka-holy-maccabees-church",
+        "name": "Church of the Holy Maccabean Brothers at Krynoczka",
+        "local": "Cerkiew Świętych Braci Machabeuszy na uroczysku Krynoczka",
+        "parent": "pl-pol-dubiny-zasniecia-nmp",
+        "seat": "Lipiny",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "country": "PL",
+        "address": [
+          "Uroczysko Krynoczka",
+          "Lipiny, gmina Hajnówka"
+        ],
+        "sources": [
+          "https://dekanat-hajnowski.pl/index.php/cerkwie/",
+          "https://dekanat-hajnowski.pl/index.php/2026/06/03/uroczystosci-ku-czci-swietej-trojcy-na-krynoczce/",
+          "https://edziennik.bialystok.uw.gov.pl/WDU_B/2023/2918/oryginal/akt.pdf#page=6"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-dubiny-prophet-elijah-cemetery-chapel",
+        "name": "Cemetery Chapel of the Prophet Elijah in Dubiny",
+        "local": "Kaplica cmentarna Świętego Proroka Eliasza w Dubinach",
+        "parent": "pl-pol-dubiny-zasniecia-nmp",
+        "seat": "Dubiny",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "address": [
+          "Cmentarz parafialny",
+          "Dubiny, gmina Hajnówka"
+        ],
+        "sources": [
+          "https://dekanat-hajnowski.pl/index.php/cerkwie/",
+          "https://poszukiwania.ipn.gov.pl/bbp/aktualnosci/25083%2CUroczystosci-pogrzebowe-sp-Marii-Nazaruk-w-Dubinach.html",
+          "https://cerkiew.pl/parafie/parafia-zasniecia-najswietszej-marii-panny-w-dubinach"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-hajnowka-kazan-icon-chapel",
+        "name": "Chapel of the Kazan Icon of the Mother of God in Hajnówka",
+        "local": "Kaplica Kazańskiej Ikony Matki Bożej w Hajnówce",
+        "parent": "pl-pol-hajnowka-sw-wielkiego-mecz-dymitra",
+        "seat": "Hajnówka",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "address": [
+          "ul. Górna",
+          "17-200 Hajnówka"
+        ],
+        "sources": [
+          "https://dekanat-hajnowski.pl/index.php/cerkwie/",
+          "https://dekanat-hajnowski.pl/index.php/2020/07/22/swieto-kazanskiej-ikony-bogurodzicy-w-hajnowce/",
+          "https://www.cerkiew.com.pl/index.php?Itemid=133&catid=39&id=182%3Ahajnowka-sw-dymitra&lang=pl&option=com_content&view=article"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-hajnowka-all-saints-cemetery-chapel",
+        "name": "All Saints Cemetery Chapel in Hajnówka",
+        "local": "Kaplica cmentarna Wszystkich Świętych w Hajnówce",
+        "parent": "pl-pol-hajnowka-narodzenia-sw-jana-chrzciciela",
+        "seat": "Hajnówka",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny, ul. Mikołaja Reja",
+          "17-200 Hajnówka"
+        ],
+        "sources": [
+          "https://dekanat-hajnowski.pl/index.php/cerkwie/",
+          "https://www.hajnowka.pl/strona/dla-turysty/896-szlak-po-duchowa-i-witalna-energie-spacer-po-atrakcjach-hajnowki",
+          "https://hajnowka.pl/aktualnosc/dla-mieszkanca/8647-bezpieczenstwo-w-okresie-wszystkich-swietych-zmiana-organizacji"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-nowoberezowo-saint-john-the-theologian-church",
+        "name": "Church of Saint John the Theologian in Nowoberezowo",
+        "local": "Cerkiew Świętego Apostoła i Ewangelisty Jana Teologa w Nowoberezowie",
+        "parent": "pl-pol-nowoberezowo-wniebowstapienia-panskiego",
+        "seat": "Nowoberezowo",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "country": "PL",
+        "address": [
+          "Nowoberezowo, gmina Hajnówka"
+        ],
+        "sources": [
+          "https://dekanat-hajnowski.pl/index.php/cerkwie/",
+          "https://cerkiew.pl/polska/dzien-pamieci-sw-apostola-i-ewangelisty-jana-teologa-w-nowoberezowie",
+          "https://zabytek.pl/pl/obiekty/nowoberezowo-unicka-cerkiew-par-pw-sw-jana-ewangelisty-ob-p"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-wygoda-transfiguration-cemetery-church",
+        "name": "Transfiguration Cemetery Church near Wygoda",
+        "local": "Cerkiew cmentarna Przemienienia Pańskiego w okolicy wsi Wygoda",
+        "parent": "pl-pol-nowoberezowo-wniebowstapienia-panskiego",
+        "seat": "Nowoberezowo",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "country": "PL",
+        "address": [
+          "Cmentarz parafialny pomiędzy Nowoberezowem a Wygodą",
+          "gmina Hajnówka"
+        ],
+        "sources": [
+          "https://dekanat-hajnowski.pl/index.php/cerkwie/",
+          "https://cerkiew.pl/parafie/parafia-wniebowstapienia-panskiego-w-nowoberezowie",
+          "https://cerkiew.pl/ogloszenia/nowoberezowo-swieto-przemienienia-panskiego-3"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-siemianowka-saint-panteleimon-cemetery-chapel",
+        "name": "Cemetery Chapel of Saint Panteleimon in Siemianówka",
+        "local": "Kaplica cmentarna Świętego Pantelejmona w Siemianówce",
+        "parent": "pl-pol-siemianowka-sw-jerzego",
+        "seat": "Siemianówka",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny",
+          "17-222 Siemianówka"
+        ],
+        "sources": [
+          "https://dekanat-hajnowski.pl/index.php/cerkwie/",
+          "https://cerkiew-siemianowka.eu/pantelejmon-2026.html",
+          "https://cerkiew-siemianowka.eu/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-stary-kornin-righteous-anna-church",
+        "name": "Church of Righteous Anna in Stary Kornin",
+        "local": "Cerkiew Świętej Anny w Starym Korninie",
+        "parent": "pl-pol-stary-kornin-sw-michala-archaniola",
+        "seat": "Stary Kornin",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "country": "PL",
+        "address": [
+          "Zespół cerkiewny w Starym Korninie",
+          "Stary Kornin, gmina Dubicze Cerkiewne"
+        ],
+        "sources": [
+          "https://dekanat-hajnowski.pl/index.php/cerkwie/",
+          "https://zabytek.pl/pl/obiekty/stary-kornin-prawoslawna-cerkiew-fil-pw-sw-anny",
+          "https://dekanat-hajnowski.pl/index.php/2026/08/10/swieto-zasniecia-sprawiedliwej-anny-w-starym-korninie-2/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-kojly-saint-alexis-chapel",
+        "name": "Chapel of Saint Alexis, Metropolitan of Moscow, in Kojły",
+        "local": "Kaplica św. Aleksego w Kojłach",
+        "parent": "pl-pol-czyze-zasniecia-nmp",
+        "seat": "Kojły",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "address": [
+          "Kojły, gmina Czyże",
+          "województwo podlaskie"
+        ],
+        "sources": [
+          "https://dekanat-hajnowski.pl/index.php/cerkwie/",
+          "https://edziennik.bialystok.uw.gov.pl/WDU_B/2023/2335/oryginal/akt.pdf#page=92",
+          "https://cyfrowemazowsze.pl/Content/98256/PDF/00106407_-_Bramy-Powiatu-Kwartalnik-2021-nr-1-8_sygn-P-39108.pdf#page=45"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-nowa-luka-prophet-elijah-church",
+        "name": "Church of the Prophet Elijah in Nowa Łuka",
+        "local": "Cerkiew Świętego Proroka Eliasza w Nowej Łuce",
+        "parent": "pl-pol-lewkowo-stare-sw-sw-apostolow-piotra-i-pawla",
+        "seat": "Nowa Łuka",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "country": "PL",
+        "address": [
+          "Nowa Łuka, gmina Narewka",
+          "województwo podlaskie"
+        ],
+        "sources": [
+          "https://cerkiew-lewkowo.eu/historia.html",
+          "https://dekanat-hajnowski.pl/index.php/2026/09/09/zmiana-proboszcza-w-lewkowie-starym/",
+          "https://www.radio.bialystok.pl/wiadomosci/index/id/263482"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-lewkowo-nowe-resurrection-cemetery-chapel",
+        "name": "Cemetery Chapel of the Resurrection in Lewkowo Nowe",
+        "local": "Kaplica cmentarna Zmartwychwstania Pańskiego w Lewkowie Nowym",
+        "parent": "pl-pol-lewkowo-stare-sw-sw-apostolow-piotra-i-pawla",
+        "seat": "Lewkowo Nowe",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny",
+          "Lewkowo Nowe, gmina Narewka"
+        ],
+        "sources": [
+          "https://dekanat-hajnowski.pl/index.php/2026/09/09/zmiana-proboszcza-w-lewkowie-starym/",
+          "https://cerkiew.pl/parafie/parafia-swietych-apostolow-piotra-i-pawla-w-lewkowie-starym",
+          "https://cerkiew.pl/polska/poswiecenie-cerkwi-w-lewkowie-nowym"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-morze-prophet-elijah-cemetery-chapel",
+        "name": "Cemetery Chapel of the Prophet Elijah in Morze",
+        "local": "Kaplica cmentarna Świętego Proroka Eliasza w Morzu",
+        "parent": "pl-pol-stary-kornin-sw-michala-archaniola",
+        "seat": "Morze",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny",
+          "Morze, gmina Czyże"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-sw-michala-archaniola-w-starym-korninie",
+          "https://dekanat-hajnowski.pl/index.php/cerkwie/",
+          "https://www.radio.bialystok.pl/wiadomosci/index/id/263482"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-nowokornino-prophet-elijah-chapel",
+        "name": "Chapel of the Prophet Elijah in Nowokornino",
+        "local": "Kaplica Świętego Proroka Eliasza w Nowokorninie",
+        "parent": "pl-pol-nowoberezowo-wniebowstapienia-panskiego",
+        "seat": "Nowokornino",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "address": [
+          "Nowokornino, gmina Hajnówka",
+          "województwo podlaskie"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-wniebowstapienia-panskiego-w-nowoberezowie",
+          "https://dekanat-hajnowski.pl/index.php/2020/08/04/pamiec-sw-proroka-eliasza-w-nowokorninie/",
+          "https://www.gmina-hajnowka.pl/o-gminie/organizacja/zwiazki-wyznaniowe/222-parafia-pw-wniebowstapienia-panskiego-w-nowoberezowie"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-czyzyki-saint-george-chapel",
+        "name": "Chapel of Saint George in Czyżyki",
+        "local": "Kaplica Świętego Jerzego Zwycięzcy w Czyżykach",
+        "parent": "pl-pol-nowoberezowo-wniebowstapienia-panskiego",
+        "seat": "Czyżyki",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "address": [
+          "Czyżyki, gmina Hajnówka",
+          "województwo podlaskie"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-wniebowstapienia-panskiego-w-nowoberezowie",
+          "https://www.gmina-hajnowka.pl/o-gminie/organizacja/zwiazki-wyznaniowe/222-parafia-pw-wniebowstapienia-panskiego-w-nowoberezowie",
+          "https://www.xn--meb.pisz.pl/Parafia_Wniebowst%C4%85pienia_Pa%C5%84skiego_w_Nowoberezowie"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-dubicze-osoczne-saint-seraphim-chapel",
+        "name": "Chapel of Saint Seraphim of Sarov near Dubicze Osoczne",
+        "local": "Kaplica Świętego Serafina z Sarowa w okolicy wsi Dubicze Osoczne",
+        "parent": "pl-pol-nowoberezowo-wniebowstapienia-panskiego",
+        "seat": "Dubicze Osoczne",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "address": [
+          "Dawny cmentarz choleryczny",
+          "Dubicze Osoczne, gmina Hajnówka"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-wniebowstapienia-panskiego-w-nowoberezowie",
+          "https://dekanat-hajnowski.pl/index.php/2020/08/04/uroczystosci-ku-czci-sw-serafina-z-sarowa-w-dubiczach-osocznych/",
+          "https://www.xn--meb.pisz.pl/Parafia_Wniebowst%C4%85pienia_Pa%C5%84skiego_w_Nowoberezowie"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-nowoberezowo-saint-alexander-nevsky-chapel",
+        "name": "Chapel of Saint Alexander Nevsky in Nowoberezowo",
+        "local": "Kaplica Świętego Aleksandra Newskiego w Nowoberezowie",
+        "parent": "pl-pol-nowoberezowo-wniebowstapienia-panskiego",
+        "seat": "Nowoberezowo",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "address": [
+          "Przy drodze do Nowokornina",
+          "Nowoberezowo, gmina Hajnówka"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-wniebowstapienia-panskiego-w-nowoberezowie",
+          "https://www.gmina-hajnowka.pl/o-gminie/organizacja/zwiazki-wyznaniowe/222-parafia-pw-wniebowstapienia-panskiego-w-nowoberezowie",
+          "https://www.xn--meb.pisz.pl/Parafia_Wniebowst%C4%85pienia_Pa%C5%84skiego_w_Nowoberezowie"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-nowoberezowo-chytra-holy-maccabees-chapel",
+        "name": "Chapel of the Holy Maccabean Brothers and Their Mother Salome at Chytra",
+        "local": "Kaplica Świętych Braci Machabeuszy i Matki Ich Salomei w Nowoberezowie",
+        "parent": "pl-pol-nowoberezowo-wniebowstapienia-panskiego",
+        "seat": "Nowoberezowo",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "address": [
+          "Uroczysko Chytra, przy drodze z Nowoberezowa do Hajnówki",
+          "gmina Hajnówka"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-wniebowstapienia-panskiego-w-nowoberezowie",
+          "https://www.gmina-hajnowka.pl/o-gminie/organizacja/zwiazki-wyznaniowe/222-parafia-pw-wniebowstapienia-panskiego-w-nowoberezowie",
+          "https://www.xn--meb.pisz.pl/Parafia_Wniebowst%C4%85pienia_Pa%C5%84skiego_w_Nowoberezowie"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-kuraszewo-lady-holy-maccabees-chapel",
+        "name": "Chapel of the Holy Maccabean Brothers near Lady",
+        "local": "Kaplica Świętych Braci Machabeuszy w Kuraszewie",
+        "parent": "pl-pol-kuraszewo-sw-antoniego-pieczerskiego",
+        "seat": "Kuraszewo",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "address": [
+          "Przy źródle między Kuraszewem a wsią Lady",
+          "gmina Czyże"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-sw-antoniego-pieczerskiego-w-kuraszewie",
+          "https://www.pninstytut.org/pl/swieto-makoweja-w-tradycji-ludowej/",
+          "https://cms.ugczyze.pl/tematy/gok/publikacje/przew_archeol.pdf#page=17"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-bialowieza-saint-alexander-nevsky-chapel",
+        "name": "Chapel of Saint Alexander Nevsky in Białowieża",
+        "local": "Kaplica Świętego Aleksandra Newskiego w Białowieży",
+        "parent": "pl-pol-bialowieza-sw-mikolaja",
+        "seat": "Białowieża",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "address": [
+          "Skansen Architektury Drewnianej Ludności Ruskiej Podlasia",
+          "ul. Zastawa 66b",
+          "17-230 Białowieża"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-sw-mikolaja-w-bialowiezy",
+          "https://nck.pl/upload/attachments/317193/Raport%20o%20muzeach%20etnograficznych%20i%20skansenach.pdf#page=12",
+          "https://odtur.pl/atrakcje/bialowieza-skansen-architektury-drewnianej-ludnosci-rosyjskiej-podlasia-39818.html"
         ],
         "checked": "2026-12-16"
       }
