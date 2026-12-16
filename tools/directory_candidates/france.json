@@ -936,6 +936,180 @@
         "https://www.antiochefrance.org/",
         "https://www.aeof.fr/uploads/files/AEOF-AnnuaireRegroup%C3%A92024%281%29.pdf#page=1"
       ]
+    },
+    "ge-western-europe-france-venue-followup": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "scope": "Georgian Orthodox Western Europe parish venues, follow-up to Barcelona roster",
+      "ready_packets": [
+        "ge-western-europe-france-venue-followup-ready.json",
+        "ge-western-europe-france-venue-followup-2-ready.json"
+      ],
+      "supersedes": [
+        {
+          "row": "fr-ge-caen-saint-nino",
+          "earlier": "Roster #pc3 Konis locality unresolved",
+          "current": "Same Ephrem Jolokhava ministry and Saint Nino dedication as current Caen notices. June and September worship at Saint Sergius in Colombelles.",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc3",
+            "https://mzk.ge/ge/news/89887-kaenis-tsminda-ninos-sakhelobis-samrevloshi-saghmrto-liturgia-aghevlineba",
+            "https://mzk.ge/ge/news/90650-kaenshi-tsminda-ninos-sakhelobis-samrevloshi-saghvto-liturgia-aghevlineba"
+          ]
+        },
+        {
+          "row": "fr-ge-dijon-saint-nikolozi",
+          "earlier": "Association registry only",
+          "current": "December service schedule explicitly approved by Metropolitan Gerasime corroborates parish. Public registry at 4 boulevard Edmé-Nicolas Machureau establishes a civil office only. The linked March news is about Lamballe, a separate parish.",
+          "sources": [
+            "https://mzk.ge/ge/news/92525-dizhonis-tsminda-nikolozis-samrevloshi-nikolozobis-dghesastsaulze-saghmrto-liturgia-aghevlineba.html",
+            "https://asso-info.fr/eglise-orthodoxe-georgienne-de-dijon-paroisse-saint-nikolozi"
+          ]
+        },
+        {
+          "row": "fr-ge-rouen-saint-george",
+          "earlier": "Roster's Route de la Rivière Bourdet with no number",
+          "current": "Current March and May services repeat Chapelle Saint-Victrice, 8 rue de l'Industrie, 76100 Rouen."
+        },
+        {
+          "row": "fr-ge-nice-saint-nicholas",
+          "current": "October service notice specifies Saint-Nicolas-et-Sainte-Alexandra, rue Longchamp. It is distinct from the Saint Nicholas Cathedral."
+        },
+        {
+          "row": "fr-ge-nantes-saint-shushanik",
+          "current": "September Georgian notice specifies 53 boulevard de la Beaujoire. Greek parish directory corroborates shared premises. The Greek parish's point of contact applies to its own separate congregation."
+        },
+        {
+          "row": "fr-ge-saint-brieuc-saint-nicholas",
+          "current": "2026 foundation statement gives 29 rue Charles Cartel in Lamballe as the Saint-Brieuc region parish venue. The Romanian metropolia roster independently confirms recurring liturgical use at this shared building."
+        },
+        {
+          "row": "fr-ge-reims-saint-nicholas",
+          "current": "Separate current service notice corroborates activity with no street address."
+        },
+        {
+          "row": "fr-ge-angers-iveron-icon",
+          "current": "Separate current service notice corroborates activity with no street address."
+        }
+      ],
+      "hold": [
+        {
+          "locality": "Chalon",
+          "reason": "No source resolves Chalon-sur-Saône v. Châlons-en-Champagne for the current distinct Georgian parish. An older source finds Georgian congregants in the canonical Romanian network at Chalon-sur-Saône without corroborating Saint Gregory's Georgian parish location.",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc17",
+            "https://www.monasteresaintgeny.fr/assemblee-diocesaine-a-paris/"
+          ]
+        },
+        {
+          "locality": "Montpellier",
+          "reason": "2026 icon blessing only. No independently confirmed congregation, recurring venue or address.",
+          "sources": [
+            "https://mzk.ge/ge/news/90443-monpelieshi-kartveli-emigrantebis-dakvetit-datserili-mama-gabrielis-khati-ikurtkha"
+          ]
+        },
+        {
+          "locality": "Lisbon",
+          "reason": "2021-22 Catholic directory still discoverable, with mobile +351 966 315 371 and a second-floor community contact address. Current Georgian roster confirms the community only. Current phone and worship address await corroboration.",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc74",
+            "https://www.patriarcado-lisboa.pt/site/docs/2022311anuario_21_22b.pdf#page=102"
+          ]
+        },
+        {
+          "locality": "Lausanne",
+          "reason": "Saint Grigol Peradze is already listed seat-only and the eparchy roster gives no address. No independent active venue located.",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc72"
+          ]
+        }
+      ]
+    },
+    "ge-western-europe-france-venue-followup-2": {
+      "checked": "2026-12-16",
+      "details_in": "ge-western-europe-france-venue-followup"
+    },
+    "fr-rocor-contacts": {
+      "country": "FR",
+      "checked": "2026-12-16",
+      "scope": "Mainland France ROCOR roster and competing active ownership of the exact premises",
+      "updates": 11,
+      "notes": {
+        "Annecy": "The live 2026 ROCOR roster and Synod both give 12 place Notre-Dame. Earlier older diocesan public instructions and the AEOF-derived directory give 2. Congregation contacts are current first-party; house number retained from the live directory with no address refresh until exact worship entrance is clear.",
+        "Cannes": "First-party parish website independently returned HTTPS HTML with the current 13 rue de la Plage worship point. Parish is canonically diocesan as of December 2025. The historic Cannes edifice is a separate disputed property without current services from this parish.",
+        "Lyon": "Current diocese gives double dedication and current parish uses the 77 cours Eugénie worship site. City and church directory confirm the public general mailbox. The building purchase announcement does not change the worship address.",
+        "Menton": "Official diocesan report confirms the November 2026 altar feast and clergy assignment. Church directory and municipal plan agree on 14 rue Paul-Morillot. Current tourism uses 12 associated with the property and does not override the worship address.",
+        "Coarraze": "2026 diocesan directory deliberately gives 19 rue du Gabizos as provisional worship distinct from the priest's residence and from Pau's older parish. The diocesan foundation identifies this as a parish.",
+        "Pau Saint Alexandre Nevsky": "Keep the existing canonical parish and building. The 2026 diocese directory gives services as announced and no direct local role number. An apparently local site, nevsky.fr, announces a December 6 reopening but has a generic sequential contact number and lacks a current jurisdiction link or named clergy. The earlier repair notice is official. Wait for a diocesan reference to its schedule or a competent confirmation before adding an independent direct website, mail or documented reopening status.",
+        "Rouen": "2026 ROCOR roster and own public site confirm monthly worship separate from the Romanian parish sharing the same chapel. CathoRouen confirms venue and IGN national address lookup exactly matches 8 rue de l’Industrie in 76100 instead of the shared older 76000 postal spelling. Direct ROCOR site returned current reachable HTTPS and corroborates priest phone and email."
+      },
+      "recommended_exclusions": {
+        "fr-rocor-marseille-eglise-saint-georges": {
+          "recommendation": "Retire duplicate and keep fr-ep-marseille-paroisse-saint-georges",
+          "reason": "ROCOR 2026 says its historic church is temporarily unserved. Current worship at the exact dedicated church is independently confirmed by the EP Vicariate's official page and the parish's own website. The current parish explicitly identifies the Vicariate and Ecumenical Patriarchate. ROCOR Synod directory omission of the service warning does not show a second community at this address.",
+          "sources": [
+            "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=7",
+            "https://mgro.fr/fr/paroisse/paroisse-saint-georges-2/",
+            "https://marsorthodoxe.fr/"
+          ]
+        },
+        "fr-rocor-nilvange-sainte-trinite-et-saint-nicolas": {
+          "recommendation": "Retire duplicate and keep fr-ep-nilvange-paroisse-saint-nicolas-et-la-sainte-trinite",
+          "reason": "ROCOR 2026 gives the same dedication and address without clergy or service. Current EP profile and official Vicariate roster both place it under the French Vicariate. Current publicly listed pastoral contact and address belong to the EP record.",
+          "sources": [
+            "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=7",
+            "https://mgro.fr/fr/paroisse/paroisse-saint-nicolas-et-la-sainte-trinite/",
+            "https://mgro.fr/fr/region/vicariat/"
+          ]
+        },
+        "fr-rocor-provemonte-lesna-convent": {
+          "recommendation": "Retire as outside the directory's canonical remit and record historical identification in the audit ledger",
+          "reason": "Current abbess identifies the convent with the Serbian True Orthodox Church in a 2025 interview. That community's October 2025 report documents its bishop at Provemont. The 2016 signed convent statement records its transfer after previously leaving ROCOR. The convent is absent from the current diocesan directory. The old ROCOR listing quotes historic ties.",
+          "sources": [
+            "https://orthodoxmiscellany.blogspot.com/2026/07/to-remain-free-and-not-seek-sponsors.html?m=0",
+            "https://serbiantrueorthodox.blogspot.com/2025/?m=0",
+            "https://www.ripc.info/fileadmin/user_upload/documents/2019/Fruits_of_Schism_EN.pdf#page=7"
+          ]
+        },
+        "fr-rocor-paris-tous-les-saints-glorifies-en-terre-russe": {
+          "recommendation": "Hold active worship listing for documented resumption. Preserve the currently registered canonical entity if the directory keeps temporarily unserved bodies.",
+          "reason": "Current first-party 2026 roster explicitly marks it temporarily without services. The registered historic site exists and current ROCOR jurisdiction is recorded. No official dated notice of a resumption was found.",
+          "sources": [
+            "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=8",
+            "https://www.societe.com/societe/association-cultuelle-de-l-eglise-orthodoxe-russe-de-tous-les-saints-beatifies-en-russie-784661795.html"
+          ]
+        }
+      },
+      "reviewed_publication": {
+        "fr-rocor-marseille-eglise-saint-georges": {
+          "result": "Prior listing retired. The current directory describes the ROCOR site as temporarily not served. The existing canonical Vicariate parish and public worship location at this address remain listed.",
+          "sources": [
+            "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=7",
+            "https://marsorthodoxe.fr/",
+            "https://mgro.fr/fr/paroisse/paroisse-saint-georges-2/"
+          ]
+        },
+        "fr-rocor-nilvange-sainte-trinite-et-saint-nicolas": {
+          "result": "Prior listing retired. The current Ecumenical Patriarchate roster and local Orthodox directory show the same dedication and address. The ROCOR directory lists no clergy or service there.",
+          "sources": [
+            "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=7",
+            "https://mgro.fr/fr/paroisse/paroisse-saint-nicolas-et-la-sainte-trinite/",
+            "https://orthodoxie.com/annuaire/sainte-trinite-et-saint-nicolas-nilvange-226"
+          ]
+        },
+        "fr-rocor-provemonte-lesna-convent": {
+          "result": "The convent and receiving body record its transfer out of the jurisdictions covered by this directory. The earlier monastery inventory is historical for its affiliation.",
+          "sources": [
+            "https://monasterelesna.com/%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B/",
+            "https://serbiantrueorthodox.blogspot.com/2025/10/a-short-history-of-lesna-convent-of.html?m=1"
+          ]
+        },
+        "fr-rocor-paris-tous-les-saints-glorifies-en-terre-russe": {
+          "result": "Retain as canonical parish with the city listed. The current diocesan roster reports a temporary pause in services.",
+          "sources": [
+            "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=7"
+          ]
+        }
+      }
     }
   }
 }

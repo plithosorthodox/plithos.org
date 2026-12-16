@@ -13,6 +13,7 @@ not duplicate the former Serbian structure as a current jurisdiction.
 import argparse
 import json
 import sys
+from pathlib import Path
 
 
 CHECKED = "2026-11-15"
@@ -1053,6 +1054,15 @@ ROWS = {
     "mk-strumica": STRUMICA_ROWS,
     "mk-tetovo-gostivar": TGE_ROWS + TGE_ACTIVE_MONASTERY_ROWS,
 }
+
+
+CONTACT_REVIEW = json.loads(Path(__file__).with_name(
+    "directory_north_macedonia_contacts.json").read_text(encoding="utf-8"))
+_contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
+if CONTACT_REVIEW.keys() - _contact_rows.keys():
+    raise ValueError("North_macedonia contact review references unknown locations")
+for _id, _update in CONTACT_REVIEW.items():
+    _contact_rows[_id].update(_update)
 
 
 ENGLISH_NAMES = {

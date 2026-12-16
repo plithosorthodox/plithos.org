@@ -1913,6 +1913,19 @@
         "The diocesan address directory gives two different postcodes for Podrašnica on adjoining pastor records and incompatible zone for Rudice. Ambiguous postcodes were omitted. The Nativity Mrkonjić Grad second parish landline looks anomalous for the town area code and is omitted; the pastor mobile and mailbox are explicit.",
         "Combined older subdivisions for Glamoč, Livno and Drinić are not promoted as singleton matches. Separate cross-check of the current parish roster and service venues remains appropriate."
       ]
+    },
+    "ba-banja-luka-prijedor-first": {
+      "checked": "2026-12-16",
+      "scope": "Prijedor deanery active town parishes and corroborated physical churches, plus the Jelićka boundary parish.",
+      "count": 31,
+      "notes": [
+        "Jelićka is assigned to Zmijanje Deanery by the official 2019 church roster despite its civil address in Prijedor and Omarska postal district. Both municipal and 2026 community sources corroborate active municipal church administration.",
+        "Svodna is assigned to Prijedor Deanery although the civil register is Novi Grad. The holiday schedule confirms separate Saint Sava and Prophet Elijah churches. Grouped physical parish and branch church.",
+        "Kozarac has two Saints Peter and Paul churches on one site. The 2019 church roster identifies the 1887 church as no longer in worship use. Published only the active new church. The parish pastor is independently confirmed in 2026 and the two public numbers are from his associated church directory entry.",
+        "Prijedor active registration and 2019 book both publish the direct clergy mobile under the institutional record. Keep independently sourced office landline. Corporate listing says newly registered in 2024, not that the church is new. The separately named Saint George Church serves the Tukovi neighborhood. The principal Holy Trinity Church was previously staged.",
+        "Do not put the still-old 'under construction' labels on Gomjenica, Orlovci and Tukovi, which are independently documented physical churches in 2025–2026. Urije venue and parish use locality-only exactness where map street labels conflict. Some offered phone numbers are for event registrations and were excluded.",
+        "Rakelići's 1856 wooden Ascension church was in restoration and a new Holy Trinity building was being constructed. The old Holy Trinity current worship venue and any transfer to a new one need a direct service or reopening report. Radomirovac, Marini and other churches remain candidates for a second rural pass."
+      ]
     }
   }
 }

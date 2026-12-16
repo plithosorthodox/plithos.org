@@ -701,5 +701,29 @@
         "https://www.oca.org/parishes"
       ]
     }
-  ]
+  ],
+  "current_parish_review": {
+    "mk-skopje-parish-contacts": {
+      "checked": "2026-12-16",
+      "canonical_sources": [
+        "https://mpc-spe.mk/skopskaeparhija/crkvi-vo-eparhijata/",
+        "https://mpc-spe.mk/skopskaeparhija/manastiri/"
+      ],
+      "method": "Match each diocesan roster dedication and neighborhood with its public contact listing. Publish the shared contact where the precise body and locality match. Where the public page omits a street, use the named locality.",
+      "holds": [
+        {
+          "name": "Saint Panteleimon in Nerezi",
+          "reason": "The telephone listing does not distinguish the monastery in Gorno Nerezi from the church in Dolno Nerezi."
+        },
+        {
+          "name": "Saint Nicholas in Skopje",
+          "reason": "The public listing says Chair, whereas the possible diocesan record says Skopje North. Confirm the venue before assigning it."
+        },
+        {
+          "name": "Saint John the Baptist in Kapishtec",
+          "reason": "The public listing calls the building a monastery and the diocesan list calls it a church. The address matches the locality. Hold contact until the label/role is confirmed."
+        }
+      ]
+    }
+  }
 }

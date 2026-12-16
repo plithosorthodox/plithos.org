@@ -397,10 +397,8 @@ Annecy|Communauté de Tous les Saints|Community|12 place Notre Dame, Annecy
 Vichy|Eglise Saints Pierre et Paul|Church|Les Rochelles, Périgny, 03120 Lapalisse
 Cannes|Eglise Archange Michel|Church|13 rue de la Plage, Mandelieu-la-Napoule
 Lyon|Eglise Saint Jean le Russe|Church|77 cours Eugénie, Lyon
-Marseille|Eglise Saint Georges|Church|16 rue Clapier, Marseille
 Meudon|Résurrection du Christ|Church|8 rue des Bigots, Meudon
 Menton|Mère de Dieu Joie de tous les Affligés|Church|14 rue Paul-Morillot, Menton
-Nilvange|Sainte-Trinité et Saint Nicolas|Church|22 rue de Verdun, Nilvange
 Paris|Tous les Saints glorifiés en Terre Russe|Church|19 rue Claude Lorrain, Paris
 Pau|Saint Jean de Shanghai|Community|19 rue du Gabizos, Coarraze
 Pau|Saint Alexandre Nevsky|Church|18 rue Jean-Réveil, Pau
@@ -475,22 +473,9 @@ ROWS = {
         "ru-korsun", "korsun", "Russian Orthodox", KORSUN_API,
         KORSUN_DATA,
     ),
-    "ru-great-britain-and-western-europe-rocor": (
-        parse_rows(
+    "ru-great-britain-and-western-europe-rocor": parse_rows(
             "ru-great-britain-and-western-europe-rocor", "rocor",
             "ROCOR", ROCOR_DIRECTORY, ROCOR_DATA,
-        ) + [
-            row(
-                "fr-rocor-provemonte-lesna-convent",
-                "ru-great-britain-and-western-europe-rocor",
-                "Lesna Icon of the Mother of God Convent in Provemont",
-                "Couvent de la Sainte Vierge de Lesna",
-                ["https://directory.synod.com/listings/",
-                 "https://www.synod.com/synod/en/rocor/enmonasteries.html"],
-                rank="Monastery", kind="monastery",
-                address=["1 rue du Moulin", "Provemont, 27150 Etrepagny"],
-            ),
-        ]
     ),
     "sr-western-europe": parse_rows(
         "sr-western-europe", "sr", "Serbian Orthodox", SERBIAN_FRANCE,
@@ -593,7 +578,7 @@ LE_GOSIER.update({
 
 
 EXPECTED = {
-    'ge-western-europe': 25,
+    'ge-western-europe': 27,
     "an-france": 5,
     "bg-western-central-europe": 4,
     "ep-france": 59,
@@ -601,7 +586,7 @@ EXPECTED = {
     "mk-europe": 1,
     "ro-western-europe": 122,
     "ru-archdiocese-western-europe": 47,
-    "ru-great-britain-and-western-europe-rocor": 13,
+    "ru-great-britain-and-western-europe-rocor": 10,
     "ru-korsun": 38,
     "sr-western-europe": 29,
     "ukraine-uoc": 2,
@@ -1222,6 +1207,37 @@ ROWS['an-france'].extend([
         'phones': ['+33 6 59 35 07 23'],
         'contact_sources': ['https://orthodoxie.com/annuaire/sts-archanges-michel-le-blanc-mesnil-373'],
         'contact_checked': '2026-12-16',
+    },
+])
+
+ROWS['ge-western-europe'].extend([
+    {
+        'id': 'fr-ge-caen-saint-nino',
+        'parent': 'ge-western-europe',
+        'country': 'FR',
+        'name': 'Saint Nino Georgian Orthodox Parish in Caen',
+        'local': 'კაენის წმინდა ნინოს სახელობის სამრევლო',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'seat': 'Caen',
+        'address': ['Église Saint-Serge-de-Radonège', 'Rue Raspail', '14460 Colombelles, France'],
+        'sources': ['https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc3',
+         'https://mzk.ge/ge/news/89887-kaenis-tsminda-ninos-sakhelobis-samrevloshi-saghmrto-liturgia-aghevlineba',
+         'https://mzk.ge/ge/news/90650-kaenshi-tsminda-ninos-sakhelobis-samrevloshi-saghvto-liturgia-aghevlineba'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'fr-ge-dijon-saint-nikolozi',
+        'parent': 'ge-western-europe',
+        'country': 'FR',
+        'name': 'Saint Nicholas Georgian Orthodox Parish in Dijon',
+        'local': 'დიჟონის წმინდა ნიკოლოზის სახელობის სამრევლო',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'seat': 'Dijon',
+        'sources': ['https://mzk.ge/ge/news/92525-dizhonis-tsminda-nikolozis-samrevloshi-nikolozobis-dghesastsaulze-saghmrto-liturgia-aghevlineba.html',
+         'https://asso-info.fr/eglise-orthodoxe-georgienne-de-dijon-paroisse-saint-nikolozi'],
+        'checked': '2026-12-16',
     },
 ])
 

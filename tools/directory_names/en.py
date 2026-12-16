@@ -4874,3 +4874,29 @@ SEATS.update({place: place for place in (
     "Vitoria-Gasteiz",
     "Šipovo",
 )})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Bistrica, Prijedor",
+    "Brezici, Svodna, Novi Grad",
+    "Busnovi, Prijedor",
+    "Caen",
+    "Dijon",
+    "Donja Ljubija, Prijedor",
+    "Gomjenica, Prijedor",
+    "Gornja Lamovita, Prijedor",
+    "Gornji Orlovci, Prijedor",
+    "Jelićka, Prijedor",
+    "Kozarac, Prijedor",
+    "Lamballe",
+    "Ljubija, Prijedor",
+    "Malo Palančište, Prijedor",
+    "Marićka, Prijedor",
+    "Omarska, Prijedor",
+    "Orlovci, Prijedor",
+    "Pašinac, Prijedor",
+    "Petrovo, Prijedor",
+    "Svodna, Novi Grad",
+    "Tukovi, Prijedor",
+    "Urije, Prijedor",
+)})

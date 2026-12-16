@@ -98,6 +98,124 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "fr-ep-marseille-paroisse-saint-georges": {
+    "locality": "Marseille",
+    "sources": [
+      "https://mgro.fr/fr/paroisse/paroisse-saint-georges-2/",
+      "https://marsorthodoxe.fr/"
+    ],
+    "checked": "2026-12-16",
+    "name": "St George Orthodox Parish in Marseille",
+    "address": [
+      "16 rue Clapier",
+      "13001 Marseille"
+    ],
+    "address_source": "https://mgro.fr/fr/paroisse/paroisse-saint-georges-2/",
+    "contact_sources": [
+      "https://mgro.fr/fr/paroisse/paroisse-saint-georges-2/",
+      "https://marsorthodoxe.fr/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+33 7 68 30 06 99"
+    ],
+    "emails": [
+      "dmyshuko@gmail.com"
+    ],
+    "site": "https://marsorthodoxe.fr/"
+  },
+  "fr-ep-nilvange-paroisse-saint-nicolas-et-la-sainte-trinite": {
+    "locality": "Nilvange",
+    "sources": [
+      "https://mgro.fr/fr/paroisse/paroisse-saint-nicolas-et-la-sainte-trinite/",
+      "https://mgro.fr/fr/region/vicariat/"
+    ],
+    "checked": "2026-12-16",
+    "name": "St Nicholas and Holy Trinity Orthodox Parish in Nilvange",
+    "address": [
+      "22 rue de Verdun",
+      "57240 Nilvange"
+    ],
+    "address_source": "https://mgro.fr/fr/paroisse/paroisse-saint-nicolas-et-la-sainte-trinite/",
+    "contact_sources": [
+      "https://mgro.fr/fr/paroisse/paroisse-saint-nicolas-et-la-sainte-trinite/",
+      "https://www.nilvange.fr/Divertir/Associations.html",
+      "https://www.nilvange.fr/dynamic/pdf/nilv_en_poche_2023_2024.pdf#page=22"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+33 6 08 52 57 71",
+      "+33 3 82 85 41 59"
+    ],
+    "emails": [
+      "blnil@bbox.fr"
+    ]
+  },
+  "fr-ge-angers-iveron-icon": {
+    "sources": [
+      "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc24",
+      "https://mzk.ge/ge/news/90616-renesa-da-anzheshi-ghvtismsakhurebebs-dekanozi-spiridon-grigolashvili-aghasrulebs"
+    ],
+    "checked": "2026-12-16"
+  },
+  "fr-ge-nantes-saint-shushanik": {
+    "address": [
+      "53 boulevard de la Beaujoire",
+      "44300 Nantes, France"
+    ],
+    "sources": [
+      "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc18",
+      "https://mzk.ge/ge/news/90649-nantshi-tsminda-shushanikis-sakhelobis-samrevloshi-saghmrto-liturgia-aghevlineba",
+      "https://ec-patr.org/entities/iera-mitropoli-gallias/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "fr-ge-nice-saint-nicholas": {
+    "address": [
+      "Église Saint-Nicolas-et-Sainte-Alexandra",
+      "6 rue Longchamp",
+      "06000 Nice, France"
+    ],
+    "sources": [
+      "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc8",
+      "https://mzk.ge/ge/news/90935-nitsis-tsminda-nikolozis-samrevloshi-24-oktombers-saghmrto-liturgia-aghevlineba.html"
+    ],
+    "checked": "2026-12-16"
+  },
+  "fr-ge-reims-saint-nicholas": {
+    "sources": [
+      "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc12",
+      "https://mzk.ge/ge/news/89354-reimsshi-zetis-kurtkhevis-msakhureba-da-panashvidi-gaimarteba"
+    ],
+    "checked": "2026-12-16"
+  },
+  "fr-ge-rouen-saint-george": {
+    "address": [
+      "Chapelle Saint-Victrice",
+      "8 rue de l'Industrie",
+      "76100 Rouen, France"
+    ],
+    "sources": [
+      "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc5",
+      "https://mzk.ge/ge/news/89033-ruanshi-tsminda-giorgis-sakhelobis-samrevloshi-zetis-kurtkhevis-msakhureba-gaimarteba",
+      "https://mzk.ge/ge/news/89740-ruanshi-tsminda-giorgis-sakhelobis-samrevloshi-16-maiss-saghmrto-liturgia-aghevlineba"
+    ],
+    "checked": "2026-12-16"
+  },
+  "fr-ge-saint-brieuc-saint-nicholas": {
+    "name": "Saint Nicholas Georgian Orthodox Parish of Saint-Brieuc in Lamballe",
+    "seat": "Lamballe",
+    "address": [
+      "29 rue Charles Cartel",
+      "22400 Lamballe, France"
+    ],
+    "sources": [
+      "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc26",
+      "https://mzk.ge/ge/news/89324-saprangetshi-tsminda-nikolozis-sakhelobis-kartuli-samrevlo-daarsda",
+      "https://www.mitropolia.eu/fr/site/184/"
+    ],
+    "checked": "2026-12-16"
+  },
   "fr-korsun-bordeaux-eglise-saint-seraphim": {
     "checked": "2026-12-16",
     "sources": [
@@ -3054,14 +3172,14 @@
     "sources": [
       "https://rouen.mitropolia.eu/contact.html",
       "https://www.cathorouen.org/",
-      "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+      "https://data.geopf.fr/geocodage/search/?q=8%20rue%20de%20l%27Industrie%20Rouen&limit=3"
     ],
     "address": [
       "Chapelle Saint-Victrice",
       "8 rue de l’Industrie, île Lacroix",
-      "76000 Rouen"
+      "76100 Rouen"
     ],
-    "address_source": "https://rouen.mitropolia.eu/contact.html",
+    "address_source": "https://data.geopf.fr/geocodage/search/?q=8%20rue%20de%20l%27Industrie%20Rouen&limit=3",
     "site": "https://rouen.mitropolia.eu/",
     "contact_checked": "2026-12-16",
     "contact_sources": [
@@ -3427,6 +3545,224 @@
     "address_source": "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
     "sources": [
       "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm"
+    ]
+  },
+  "fr-rocor-annecy-communaute-de-tous-les-saints": {
+    "locality": "Annecy",
+    "sources": [
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=7",
+      "https://directory.synod.com/listing/122/eglise-de-tous-les-saints/?lang=en"
+    ],
+    "checked": "2026-12-16",
+    "contact_sources": [
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=7"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+41 76 538 94 61",
+      "+33 4 50 08 85 71"
+    ],
+    "emails": [
+      "avivsaliou@gmail.com",
+      "marina_oganova@mail.ru"
+    ]
+  },
+  "fr-rocor-cannes-eglise-archange-michel": {
+    "locality": "Mandelieu-la-Napoule",
+    "sources": [
+      "https://www.stmichelcannes.fr/",
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=7",
+      "https://orthodox-europe.org/content/cannes-parish-returns-to-diocesan-status/"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "13 rue de la Plage",
+      "06210 Mandelieu-la-Napoule"
+    ],
+    "address_source": "https://www.stmichelcannes.fr/",
+    "contact_sources": [
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=7",
+      "https://www.stmichelcannes.fr/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+33 6 01 51 98 94"
+    ],
+    "emails": [
+      "p.antony@stmichelcannes.fr"
+    ],
+    "site": "https://www.stmichelcannes.fr/"
+  },
+  "fr-rocor-lyon-eglise-saint-jean-le-russe": {
+    "locality": "Lyon",
+    "sources": [
+      "https://saint-jean-le-confesseur-lyon.fr/",
+      "https://orthodox-europe.org/content/lyon-parish-church-purchase-appeal/",
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=7"
+    ],
+    "checked": "2026-12-16",
+    "name": "St John the Russian and St Luke the Evangelist ROCOR Parish in Lyon",
+    "local": "Paroisse Saint-Jean-le-Russe et Saint-Luc-l’Évangéliste",
+    "rank": "Parish",
+    "address": [
+      "77 cours Eugénie",
+      "69003 Lyon"
+    ],
+    "address_source": "https://saint-jean-le-confesseur-lyon.fr/",
+    "contact_sources": [
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=7",
+      "https://www.lyon.fr/lieu/eglises-orthodoxes/eglise-orthodoxe-russe-hors-frontieres"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+33 6 08 34 18 16",
+      "+33 6 27 99 00 76"
+    ],
+    "emails": [
+      "saintjeanlerusse@gmail.com",
+      "quentin.decastelbajac@orange.fr",
+      "mirza73@hotmail.com"
+    ],
+    "site": "https://saint-jean-le-confesseur-lyon.fr/"
+  },
+  "fr-rocor-menton-mere-de-dieu-joie-de-tous-les-affliges": {
+    "locality": "Menton",
+    "sources": [
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=7",
+      "https://orthodox-europe.org/content/menton-altar-feast-2026/",
+      "https://www.menton.fr/dossiers/plu/plu-menton-avril-2018/3%20-%20REGLEMENT/3%20-%20REGLEMENT_APPRO_02.03.2018.pdf#page=102"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "14 rue Paul-Morillot",
+      "06500 Menton"
+    ],
+    "address_source": "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=7",
+    "contact_sources": [
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=7",
+      "https://directory.synod.com/contact/314/priest-evgeny-nikitin/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+33 7 55 04 96 30"
+    ],
+    "emails": [
+      "o.evgeny.nikitin@gmail.com"
+    ]
+  },
+  "fr-rocor-meudon-resurrection-du-christ": {
+    "locality": "Meudon",
+    "sources": [
+      "https://egliseorthodoxerussemeudon.wordpress.com/",
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=7"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "8 rue des Bigots",
+      "92190 Meudon"
+    ],
+    "address_source": "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=7",
+    "contact_sources": [
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=7"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+33 6 37 97 41 15",
+      "+33 7 82 44 90 99",
+      "+33 6 42 26 36 11"
+    ],
+    "emails": [
+      "michel.goudkoff@gmail.com",
+      "alexyreff@gmail.com",
+      "martzimovitch@gmail.com"
+    ],
+    "site": "https://egliseorthodoxerussemeudon.wordpress.com/"
+  },
+  "fr-rocor-paris-tous-les-saints-glorifies-en-terre-russe": {
+    "checked": "2026-12-16",
+    "name": "ROCOR Parish of All Saints Glorified in the Russian Land in Paris",
+    "rank": "Parish",
+    "address": [],
+    "sources": [
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=7"
+    ],
+    "locality": "Paris"
+  },
+  "fr-rocor-pau-saint-jean-de-shanghai": {
+    "locality": "Coarraze",
+    "sources": [
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=8",
+      "https://orthodox-europe.org/content/new-parish-in-pau-france/"
+    ],
+    "checked": "2026-12-16",
+    "name": "St John of Shanghai ROCOR Parish of Pau in Coarraze",
+    "local": "Paroisse Saint-Jean-de-Shanghai-le-Thaumaturge",
+    "rank": "Parish",
+    "address": [
+      "19 rue du Gabizos",
+      "64800 Coarraze"
+    ],
+    "address_source": "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=8",
+    "contact_sources": [
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=8"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+33 7 81 03 11 08"
+    ],
+    "emails": [
+      "orthodoxe64@gmail.com"
+    ]
+  },
+  "fr-rocor-rouen-saint-jean-de-shanghai": {
+    "locality": "Rouen",
+    "sources": [
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=8",
+      "https://orthodoxe-rouen.cerkov.ru/",
+      "https://data.geopf.fr/geocodage/search/?q=8%20rue%20de%20l%27Industrie%20Rouen&limit=3"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "Chapelle Saint-Victrice",
+      "8 rue de l’Industrie, île Lacroix",
+      "76100 Rouen"
+    ],
+    "address_source": "https://data.geopf.fr/geocodage/search/?q=8%20rue%20de%20l%27Industrie%20Rouen&limit=3",
+    "contact_sources": [
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=8",
+      "https://orthodoxe-rouen.cerkov.ru/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+33 6 37 97 41 15"
+    ],
+    "emails": [
+      "michel.goudkoff@gmail.com"
+    ],
+    "site": "https://orthodoxe-rouen.cerkov.ru/"
+  },
+  "fr-rocor-vichy-eglise-saints-pierre-et-paul": {
+    "locality": "Périgny",
+    "sources": [
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=7",
+      "https://orthodoxie.com/annuaire/saints-apotres-pierre-et-paul-lapalisse-76"
+    ],
+    "checked": "2026-12-16",
+    "name": "Holy Apostles Peter and Paul ROCOR Church in Périgny",
+    "address": [
+      "Les Rochelles",
+      "03120 Périgny"
+    ],
+    "address_source": "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=7",
+    "contact_sources": [
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=7"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+33 6 08 34 18 16"
+    ],
+    "emails": [
+      "quentin.decastelbajac@orange.fr"
     ]
   }
 }

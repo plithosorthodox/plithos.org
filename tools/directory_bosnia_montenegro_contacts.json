@@ -200,6 +200,24 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-bl-prijedor-church-municipality": {
+    "phones": [
+      "+387 52 232 356",
+      "+387 65 511 844"
+    ],
+    "sources": [
+      "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+      "https://www.companywall.ba/firma/spc--prijedor/MMxK9TBQR",
+      "https://www.prijedorgrad.org/sr-EU/vijesti-sadrzaj.html?vid=23302"
+    ],
+    "checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+      "https://www.companywall.ba/firma/spc--prijedor/MMxK9TBQR",
+      "https://www.nekros.info/vjerski-okrug/358"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "ba-sr-bp-current-parish-cadjavicko-orahovljanske": {
     "seat": "Orahovljani, Mrkonjić Grad",
     "address": [
