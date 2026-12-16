@@ -23,9 +23,12 @@
     "parent": "mk-dke-belchishta-parish",
     "sources": [
       "https://arhiva.dke.org.mk/index.php/namesnistva",
-      "https://dke.org.mk/eparhija/sveshtenstvo/?query-15-page=2"
+      "https://arhiva.debrca.gov.mk/archives/8234"
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "phones": [],
+    "contact_sources": [],
+    "contact_checked": null
   },
   "mk-bigorski-john-baptist-monastery": {
     "address": [
@@ -54,6 +57,29 @@
   },
   "mk-debar-paraskeva": {
     "parent": "mk-dke-debar-deanery"
+  },
+  "mk-dke-belchishta-parish": {
+    "phones": [],
+    "contact_sources": [],
+    "contact_checked": null,
+    "sources": [
+      "https://arhiva.dke.org.mk/index.php/namesnistva",
+      "https://arhiva.debrca.gov.mk/archives/8234"
+    ],
+    "checked": "2026-12-16"
+  },
+  "mk-dke-botun-theotokos-monastery-church": {
+    "parent": "mk-dke-ohrid-deanery",
+    "name": "Dormition of the Theotokos Monastery in Botun",
+    "local": "Манастир Успение на Пресвета Богородица, Ботун",
+    "sources": [
+      "https://dke.org.mk/vesti/trieset-godini-od-osvetuvanjeto-na-manastirskiot-hram-uspenie-na-presveta-bogorodica-vo-botun/",
+      "https://arhiva.debrca.gov.mk/archives/8234",
+      "https://arhiva.dke.org.mk/index.php/namesnistva"
+    ],
+    "rank": "Monastery",
+    "kind": "monastery",
+    "checked": "2026-12-16"
   },
   "mk-draslajca-dormition": {
     "parent": "mk-dke-draslajca-parish",

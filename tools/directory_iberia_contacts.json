@@ -630,6 +630,90 @@
     ],
     "checked": "2026-12-16"
   },
+  "es-ro-alcaniz": {
+    "locality": "Alcañiz",
+    "name": "Conception of St John the Baptist Romanian Orthodox Parish in Alcañiz",
+    "local": "Parohia „Zămislirea Sfântului Ioan Botezătorul\" din Alcañiz",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4145-bucuria-nasterii-domnului-vestita-prin-colind-in-comunitatea-de-aragon",
+      "https://236ws.dpteruel.es/estatico/boletines/2025/22diciembre.pdf#page=5"
+    ],
+    "phones": [
+      "+34 627 243 639"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Atrium",
+      "Plaza Santo Domingo 9",
+      "44600 Alcañiz, Teruel"
+    ],
+    "address_source": "https://236ws.dpteruel.es/estatico/boletines/2025/22diciembre.pdf#page=5",
+    "emails": [
+      "pr.mariuspirvulescu@yahoo.es"
+    ],
+    "parent": "es-ro-deanery-aragon"
+  },
+  "es-ro-alcoy": {
+    "locality": "Alcoi / Alcoy",
+    "name": "St Hyacinth of Vicina Romanian Orthodox Parish in Alcoi",
+    "local": "Parohia „Sfântul Ierarh Iachint de Vicina\" din Alcoy",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2017/172-decembrie-2017/1512-festivalul-de-colinde-si-datini-de-craciun-bun-esti-doamne-bun-protopopiatul-levante",
+      "https://timpulcredintei.ro/hramul-parohiei-alcoy-spania/"
+    ],
+    "phones": [
+      "+34 666 392 254"
+    ],
+    "emails": [
+      "parohiaortodoxa.alcoy@yahoo.es"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Iglesia del Divino Maestro",
+      "Carrer Enginyer Cort Merita 6",
+      "Alcoi / Alcoy, Alicante"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-levante"
+  },
+  "es-ro-alicante": {
+    "locality": "Alacant / Alicante",
+    "name": "Holy Martyrs and Confessors of Năsăud Romanian Orthodox Parish in Alicante",
+    "local": "Parohia „Sfinții Martiri și Mărturisitori Năsăudeni\" din Alicante",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2023/269-noiembrie-2023/3032-sedinta-de-toamna-a-protopopiatului-levante",
+      "https://www.diocesisoa.org/sites/diocesisoa.org/files/nodis/NODI%20624.pdf#page=9"
+    ],
+    "phones": [
+      "+34 667 985 378"
+    ],
+    "emails": [
+      "florinavramclaudiu@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Iglesia de San Pablo, Edificio Montreal",
+      "Calle Doctor Sánchez San Julián 8, bajo",
+      "03013 Alicante"
+    ],
+    "address_source": "https://www.diocesisoa.org/sites/diocesisoa.org/files/nodis/NODI%20624.pdf#page=9",
+    "parent": "es-ro-deanery-levante"
+  },
   "es-ro-amposta": {
     "locality": "Amposta",
     "name": "St Paraskeva Romanian Orthodox Parish in Amposta",
@@ -768,6 +852,33 @@
     "site": "https://www.bisericabarcelona.es/",
     "parent": "es-ro-deanery-catalunya-i"
   },
+  "es-ro-benidorm-finestrat": {
+    "locality": "Finestrat",
+    "name": "Nativity of the Mother of God Romanian Orthodox Parish of Benidorm and Finestrat",
+    "local": "Parohia „Nașterea Maicii Domnului\" din Benidorm-Finestrat",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/301-septembrie-2025/3707-sfintirea-bisericii-din-finestrat",
+      "https://deafara.com/firme/ro-osm-es-parroquia-ortodoxa-rumana-natividad-de-la-madre-de-dios"
+    ],
+    "phones": [
+      "+34 687 165 206"
+    ],
+    "emails": [
+      "chiorescucristian@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Carrer Beniarrés 6D",
+      "03509 Finestrat, Alicante"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-levante"
+  },
   "es-ro-bilbao": {
     "name": "All Saints Romanian Orthodox Parish in Bilbao",
     "local": "Parohia „Duminica Tuturor Sfinților\" din Bilbao",
@@ -847,6 +958,60 @@
     ],
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-vitoria-gasteiz"
+  },
+  "es-ro-calatayud": {
+    "locality": "Calatayud",
+    "name": "St John Jacob of Chozeba Romanian Orthodox Parish in Calatayud",
+    "local": "Parohia „Sfântul Ioan Iacob Hozevitul\" din Calatayud",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4115-sedinta-de-toamna-a-protopopiatului-de-aragon",
+      "https://torrealbarrana.com/religioso-3/"
+    ],
+    "phones": [
+      "+34 717 167 995"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Bajada de Margarita, UE Margarita 1A",
+      "50300 Calatayud, Zaragoza"
+    ],
+    "address_source": "https://torrealbarrana.com/religioso-3/",
+    "emails": [
+      "ilincaigheorghesorin@yahoo.com"
+    ],
+    "parent": "es-ro-deanery-aragon"
+  },
+  "es-ro-caspe": {
+    "locality": "Caspe",
+    "name": "Romanian Orthodox Filial Community in Caspe",
+    "local": "Filia ortodoxă română din Caspe",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4145-bucuria-nasterii-domnului-vestita-prin-colind-in-comunitatea-de-aragon"
+    ],
+    "phones": [
+      "+34 627 243 639"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Santa Lucía",
+      "Calle Alta 2",
+      "50700 Caspe, Zaragoza"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "emails": [
+      "pr.mariuspirvulescu@yahoo.es"
+    ],
+    "parent": "es-ro-alcaniz"
   },
   "es-ro-castelldefels": {
     "locality": "Castelldefels",
@@ -928,6 +1093,60 @@
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-vitoria-gasteiz"
   },
+  "es-ro-ejea-de-los-caballeros": {
+    "locality": "Ejea de los Caballeros",
+    "name": "St George the Pilgrim Romanian Orthodox Parish in Ejea de los Caballeros",
+    "local": "Parohia „Sfântul Gheorghe Pelerinul\" din Ejea de los Caballeros",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://parohiaortodoxazaragoza.com/2024/03/02/oaspeti-din-sfantul-munte-athos-la-taina-sfantului-maslu/",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2025/302-octombrie-2025/3737-hramul-manastirii-sf-cuv-parascheva"
+    ],
+    "phones": [
+      "+34 642 264 794"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Calle Mediavilla 41, primera planta",
+      "50600 Ejea de los Caballeros, Zaragoza"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "emails": [
+      "zaharieflorin48@gmail.com"
+    ],
+    "parent": "es-ro-deanery-aragon"
+  },
+  "es-ro-elche": {
+    "locality": "Elx / Elche",
+    "name": "Protection of the Mother of God Romanian Orthodox Parish in Elche",
+    "local": "Parohia „Acoperământul Maicii Domnului\" din Elche",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/317-septembrie-2026/4061-moment-aniversar-in-parohia-elche",
+      "https://www.elche.es/wp-content/uploads/2019/03/CALLEJERO-CASCO-URBANO.pdf#page=1"
+    ],
+    "phones": [
+      "+34 670 671 725"
+    ],
+    "emails": [
+      "prtoderici@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Calle Adsubia 13",
+      "03206 Elx / Elche, Alicante"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-levante"
+  },
   "es-ro-figueres": {
     "locality": "Pont de Molins",
     "name": "Saints Constantine and Helen Romanian Orthodox Parish of Figueres",
@@ -981,6 +1200,35 @@
     ],
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-catalunya-ii"
+  },
+  "es-ro-gandia-oliva": {
+    "locality": "Gandia",
+    "name": "St Demetrius Romanian Orthodox Parish of Gandia and Oliva",
+    "local": "Parohia „Sfântul Mare Mucenic Dimitrie Izvorâtorul de Mir\" din Gandia-Oliva",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2017/172-decembrie-2017/1512-festivalul-de-colinde-si-datini-de-craciun-bun-esti-doamne-bun-protopopiatul-levante",
+      "https://timpulcredintei.ro/congresul-tinerilor-nepsis-spania-2025/"
+    ],
+    "phones": [
+      "+34 667 929 117",
+      "+34 677 712 214"
+    ],
+    "emails": [
+      "emipop13@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Iglesia Santos Apóstoles Pedro y Pablo",
+      "Calle La Rioja, Plaza del Temple",
+      "46730 Platja de Gandia, València"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-levante"
   },
   "es-ro-gernika-lumo": {
     "name": "St Anthony of Iezerul-Vâlcea Romanian Orthodox Parish in Gernika-Lumo",
@@ -1063,6 +1311,33 @@
     "site": "",
     "parent": "es-ro-deanery-catalunya-i"
   },
+  "es-ro-graus": {
+    "locality": "Graus",
+    "name": "Romanian Orthodox Filial Community in Graus",
+    "local": "Filia ortodoxă română din Graus",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4145-bucuria-nasterii-domnului-vestita-prin-colind-in-comunitatea-de-aragon"
+    ],
+    "phones": [
+      "+34 627 719 535"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Iglesia de San Miguel",
+      "Plaza San Miguel",
+      "22430 Graus, Huesca"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "emails": [
+      "florinraducu@yahoo.es"
+    ],
+    "parent": "es-ro-huesca"
+  },
   "es-ro-guissona": {
     "locality": "Guissona",
     "name": "Romanian Orthodox Filial Community in Guissona",
@@ -1089,6 +1364,33 @@
     ],
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-solsona"
+  },
+  "es-ro-huesca": {
+    "locality": "Huesca",
+    "name": "Conception of the Mother of God Romanian Orthodox Parish in Huesca",
+    "local": "Parohia „Zămislirea Maicii Domnului\" din Huesca",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4145-bucuria-nasterii-domnului-vestita-prin-colind-in-comunitatea-de-aragon",
+      "https://codigo-postal.co/espana/huesca/huesca/nuestra-senora-de-la-huerta/"
+    ],
+    "phones": [
+      "+34 627 719 535"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Calle Nuestra Señora de la Huerta 4, local izquierda",
+      "22006 Huesca"
+    ],
+    "address_source": "https://codigo-postal.co/espana/huesca/huesca/nuestra-senora-de-la-huerta/",
+    "emails": [
+      "florinraducu@yahoo.es"
+    ],
+    "parent": "es-ro-deanery-aragon"
   },
   "es-ro-ibiza": {
     "locality": "Eivissa / Ibiza",
@@ -1386,6 +1688,34 @@
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-asturias"
   },
+  "es-ro-mallen-tudela": {
+    "locality": "Tudela",
+    "name": "St Simeon the Righteous Romanian Orthodox Parish of Mallén and Tudela",
+    "local": "Parohia „Sfântul și Dreptul Simeon\" din Mallén-Tudela",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4145-bucuria-nasterii-domnului-vestita-prin-colind-in-comunitatea-de-aragon",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/310-februarie-2026/3873-hramul-parohiei-mallen-tudela"
+    ],
+    "phones": [
+      "+34 642 981 956"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Ermita Virgen de la Cabeza",
+      "Calle Virgen de la Cabeza 2 bis",
+      "31500 Tudela, Navarra"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "emails": [
+      "icons32@yahoo.com"
+    ],
+    "parent": "es-ro-deanery-aragon"
+  },
   "es-ro-manresa": {
     "locality": "Manresa",
     "name": "St Teodora of Sihla Romanian Orthodox Parish in Manresa",
@@ -1493,6 +1823,60 @@
     ],
     "address_source": "https://www.diocesisbarbastromonzon.org/diocesis/nuestras-delegaciones/",
     "parent": "es-ro-lleida-lerida"
+  },
+  "es-ro-murcia": {
+    "locality": "Murcia",
+    "name": "Exaltation of the Holy Cross Romanian Orthodox Parish in Murcia",
+    "local": "Parohia „Înălțarea Sfintei Cruci\" din Murcia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/317-septembrie-2026/4063-sedinta-administrativa-a-protopopiatului-levante",
+      "https://diocesisdecartagena.org/parroquias-y-organizacion-territorial/"
+    ],
+    "phones": [
+      "+34 600 282 544"
+    ],
+    "emails": [
+      "hordoan_ovidiu@yahoo.es"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Centro parroquial, Santiago el Mayor",
+      "Calle Pío XII",
+      "30012 Murcia"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-levante"
+  },
+  "es-ro-murcia-ii": {
+    "locality": "Sangonera la Seca",
+    "name": "Saints Epictetus and Astion Romanian Orthodox Parish in Murcia",
+    "local": "Parohia „Sfinții Mucenici Epictet și Astion\" din Murcia II",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://mail.apostolia.eu/rubrici/37/din-viata-parohiilor/?p=1"
+    ],
+    "phones": [
+      "+34 614 631 922"
+    ],
+    "emails": [
+      "iuliadiapitic@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Carretera de Barqueros 183",
+      "30835 Sangonera la Seca, Murcia"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-levante"
   },
   "es-ro-palencia": {
     "name": "St Dometius the Merciful of Râmeț Romanian Orthodox Parish in Palencia",
@@ -1602,6 +1986,34 @@
     ],
     "contact_checked": "2026-12-16",
     "parent": "es-ro-deanery-castellon"
+  },
+  "es-ro-pilar-de-la-horadada": {
+    "locality": "Torre de la Horadada",
+    "name": "St Stylianos Romanian Orthodox Filial Community in Pilar de la Horadada",
+    "local": "Filia „Sfântul Stelian, ocrotitorul copiilor\" din Pilar de la Horadada",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2017/172-decembrie-2017/1512-festivalul-de-colinde-si-datini-de-craciun-bun-esti-doamne-bun-protopopiatul-levante",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2018/177-aprilie-2018/1557-slujba-invierii-locatii-si-orar-episcopia-spaniei-si-portugaliei"
+    ],
+    "phones": [
+      "+34 600 282 544"
+    ],
+    "emails": [
+      "hordoan_ovidiu@yahoo.es"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Capilla Torre de la Horadada",
+      "Calle Salar",
+      "03191 Torre de la Horadada, Alicante"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-murcia"
   },
   "es-ro-plasencia": {
     "name": "Holy Martyr Sabbas of Buzău Romanian Orthodox Parish in Plasencia",
@@ -1847,6 +2259,29 @@
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-deanery-vitoria-gasteiz"
   },
+  "es-ro-sant-esteve-de-la-sarga-monastery": {
+    "locality": "Sant Esteve de la Sarga",
+    "name": "St Paraskeva Romanian Orthodox Monastery in Sant Esteve de la Sarga",
+    "local": "Mănăstirea „Sfânta Cuvioasă Parascheva\" din Sant Esteve de la Sarga",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/300-august-2025/3697-inaugurarea-noului-sediul-a-manastirii-vilaller",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2025/302-octombrie-2025/3737-hramul-manastirii-sf-cuv-parascheva"
+    ],
+    "phones": [
+      "+34 614 783 031"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Camí de la Clua, s/n",
+      "Sant Esteve de la Sarga, Lleida"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+  },
   "es-ro-santander": {
     "name": "Holy Apostles Peter and Paul Romanian Orthodox Parish in Santander",
     "local": "Parohia „Sfinții Apostoli Petru și Pavel\" din Santander",
@@ -2032,6 +2467,32 @@
     "address_source": "https://www.adeje.es/plazas-y-parques/plazas/765-plaza-de-san-sebastian",
     "parent": "es-ro-deanery-canary-islands"
   },
+  "es-ro-teruel": {
+    "locality": "Teruel",
+    "name": "St Nikephoros the Confessor Romanian Orthodox Parish in Teruel",
+    "local": "Parohia „Sfântul Ierarh Nichifor Mărturisitorul\" din Teruel",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2018/177-aprilie-2018/1557-slujba-invierii-locatii-si-orar-episcopia-spaniei-si-portugaliei"
+    ],
+    "phones": [
+      "+34 642 811 876"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Calle Dolores Romero 39, bajo",
+      "44003 Teruel"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "emails": [
+      "parohiateruel2025@hotmail.com"
+    ],
+    "parent": "es-ro-deanery-aragon"
+  },
   "es-ro-torrent": {
     "name": "St Ephraim the New Romanian Orthodox Parish in Torrent",
     "local": "Parohia „Sfântul Efrem cel Nou\" din Torrent",
@@ -2060,6 +2521,34 @@
     "site": "https://parohiatorrent.wordpress.com/",
     "parent": "es-ro-deanery-castellon"
   },
+  "es-ro-torrevieja": {
+    "locality": "Orihuela Costa",
+    "name": "St Ephrem the Syrian Romanian Orthodox Parish of Torrevieja",
+    "local": "Parohia „Sfântul Efrem Sirul\" din Torrevieja",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2017/172-decembrie-2017/1512-festivalul-de-colinde-si-datini-de-craciun-bun-esti-doamne-bun-protopopiatul-levante",
+      "https://www.pcristoresucitadoce.com/horario-misas"
+    ],
+    "phones": [
+      "+34 600 681 136"
+    ],
+    "emails": [
+      "sorincosmin28@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Parroquia Cristo Resucitado, Centro Ecuménico",
+      "Calle Diamante 7, La Regia",
+      "03189 Orihuela Costa, Alicante"
+    ],
+    "address_source": "https://www.pcristoresucitadoce.com/horario-misas",
+    "parent": "es-ro-deanery-levante"
+  },
   "es-ro-tortosa": {
     "locality": "Tortosa",
     "name": "Nativity of the Mother of God Romanian Orthodox Filial Community in Tortosa",
@@ -2087,6 +2576,33 @@
     ],
     "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
     "parent": "es-ro-gandesa"
+  },
+  "es-ro-valderrobres": {
+    "locality": "Valderrobres",
+    "name": "St Macarius the Great Romanian Orthodox Parish in Valderrobres",
+    "local": "Parohia „Sfântul Cuvios Macarie cel Mare\" din Valderrobres",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4115-sedinta-de-toamna-a-protopopiatului-de-aragon"
+    ],
+    "phones": [
+      "+34 642 002 494"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Capilla de las Hermanas",
+      "Calle La Paz 9",
+      "44580 Valderrobres, Teruel"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "emails": [
+      "marius_ferent@yahoo.com"
+    ],
+    "parent": "es-ro-deanery-aragon"
   },
   "es-ro-valencia": {
     "name": "Holy Archangels Michael and Gabriel Romanian Orthodox Parish in València",
@@ -2370,6 +2886,88 @@
       "salamancaortodox@gmail.com"
     ],
     "parent": "es-ro-salamanca"
+  },
+  "es-ro-zaragoza": {
+    "locality": "Zaragoza",
+    "name": "Dormition of the Mother of God and St Vincent Romanian Orthodox Parish in Zaragoza",
+    "local": "Parohia „Adormirea Maicii Domnului și Sfântul Mare Mucenic Vichentie\" din Zaragoza",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4145-bucuria-nasterii-domnului-vestita-prin-colind-in-comunitatea-de-aragon",
+      "https://parohiaortodoxazaragoza.com/"
+    ],
+    "phones": [
+      "+34 686 792 227"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://parohiaortodoxazaragoza.com/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Calle Florentino Ballesteros 23",
+      "50013 Zaragoza"
+    ],
+    "address_source": "https://parohiaortodoxazaragoza.com/",
+    "emails": [
+      "aurelnae@yahoo.com"
+    ],
+    "site": "https://parohiaortodoxazaragoza.com/",
+    "parent": "es-ro-deanery-aragon"
+  },
+  "es-ro-zaragoza-ii-utebo": {
+    "locality": "Utebo",
+    "name": "Saints Ignatius the Godbearer and Victor of Zaragoza Romanian Orthodox Parish in Utebo",
+    "local": "Parohia „Sfântul Sfințit Mucenic Ignatie Teoforul și Sfântul Ierarh Victor de Zaragoza\" din Utebo",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4145-bucuria-nasterii-domnului-vestita-prin-colind-in-comunitatea-de-aragon"
+    ],
+    "phones": [
+      "+34 642 848 031"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Camino Estación 22",
+      "50180 Utebo, Zaragoza"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "emails": [
+      "florincfc@yahoo.com"
+    ],
+    "parent": "es-ro-deanery-aragon"
+  },
+  "es-ro-zuera": {
+    "locality": "Zuera",
+    "name": "St Photini the Samaritan Romanian Orthodox Parish in Zuera",
+    "local": "Parohia „Sfânta Muceniță Fotini Samarineanca\" din Zuera",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2018/177-aprilie-2018/1557-slujba-invierii-locatii-si-orar-episcopia-spaniei-si-portugaliei"
+    ],
+    "phones": [
+      "+34 653 320 164"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Capilla Cristo del Portazgo",
+      "Calle Valle de Ordesa",
+      "50800 Zuera, Zaragoza"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "emails": [
+      "raduquad1@gmail.com"
+    ],
+    "parent": "es-ro-deanery-aragon"
   },
   "es-rocor-alicante-john-theologian": {
     "locality": "Alicante",

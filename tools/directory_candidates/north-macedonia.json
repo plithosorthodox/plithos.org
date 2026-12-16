@@ -8,7 +8,7 @@
   "published_summary": {
     "macedonia": 109,
     "mk-bregalnica": 38,
-    "mk-debar-kicevo": 86,
+    "mk-debar-kicevo": 93,
     "mk-kumanovo-osogovo": 30,
     "mk-povardarie": 154,
     "mk-prespa-pelagonia": 13,
@@ -843,6 +843,26 @@
           "source": "https://arhiva.dke.org.mk/index.php/namesnistva",
           "reason": "Eparchial archive confirms consecration but current exact visitor location not independently corroborated in this review."
         }
+      ]
+    },
+    "mk-dke-2026-venue-confirmations": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "scope": "December parish contact review and named 2026 worship venues",
+      "belchishta_contact": {
+        "decision": "Remove the previous priest's phone from the parish and church following the eparchy's published notice of his death. No public replacement confirmed.",
+        "sources": [
+          "https://dke.org.mk/vesti/se-upokoi-vo-gospoda-sveshtenikot-nikola-kiprijanov/",
+          "https://dke.org.mk/eparhija/sveshtenstvo/?query-15-page=2"
+        ]
+      },
+      "botun_monastery": {
+        "decision": "Preserve the established row ID, with the Dormition dedication and monastery classification confirmed by the current eparchial announcement.",
+        "source": "https://dke.org.mk/vesti/trieset-godini-od-osvetuvanjeto-na-manastirskiot-hram-uspenie-na-presveta-bogorodica-vo-botun/"
+      },
+      "held": [
+        "https://dke.org.mk/vesti/osveteni-temelite-na-nov-hram-posveten-na-sveta-paraskeva-vo-selo-izdeglavje/",
+        "https://dke.org.mk/vesti/osvetuvanje-na-kamen-temelnik-na-hramot-sveti-jovan-krstitel-vo-s-knezhino-kichevo/"
       ]
     }
   }

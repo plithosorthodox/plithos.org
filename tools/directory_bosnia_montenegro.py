@@ -9117,6 +9117,29 @@ ROWS['sr-zvornik-tuzla'].extend([
     },
 ])
 
+ROWS['sr-zvornik-tuzla'][0:0] = [
+    {
+        'id': 'ba-sr-zt-teslic-deanery',
+        'parent': 'sr-zvornik-tuzla',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Teslić Deanery',
+        'local': 'Архијерејско намјесништво теслићко',
+        'seat': 'Teslić',
+        'country': 'BA',
+        'address': ['Kralja Dragutina Nemanjića 01', '74270 Teslić', 'Bosnia and Herzegovina'],
+        'sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko',
+         'https://www.eparhijazt.com/eparhija/namjesnistva',
+         'https://www.companywall.ba/firma/-/MM7fb0qY'],
+        'checked': '2026-12-16',
+        'phones': ['+387 65 529 585', '+387 53 430 429'],
+        'emails': ['miladinvukovic74@gmail.com'],
+        'contact_sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko',
+         'https://www.companywall.ba/firma/-/MM7fb0qY'],
+        'contact_checked': '2026-12-16',
+    },
+]
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_bosnia_montenegro_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -9152,7 +9175,7 @@ EXPECTED = {
     "sr-milesevo": 19,
     "sr-montenegro-littoral": 189,
     "sr-zahumlje-herzegovina": 96,
-    "sr-zvornik-tuzla": 611,
+    "sr-zvornik-tuzla": 612,
 }
 
 

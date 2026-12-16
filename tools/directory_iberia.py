@@ -2356,14 +2356,14 @@ EXPECTED = {
     "bg-western-central-europe": 6,
     "ep-spain": 61,
     "ge-western-europe": 11,
-    "ro-spain": 179,
+    "ro-spain": 182,
     "ru-archdiocese-western-europe": 2,
     "ru-great-britain-and-western-europe-rocor": 2,
     "ru-spain-and-portugal": 46,
     "sr-western-europe": 20,
     "ukraine-uoc": 3,
 }
-EXPECTED_COUNTRIES = {"ES": 260, "GI": 1, "PT": 69}
+EXPECTED_COUNTRIES = {"ES": 263, "GI": 1, "PT": 69}
 ROWS['ge-western-europe'].extend([
     {
         'id': 'es-ge-arnedo-saint-george',
@@ -2969,6 +2969,76 @@ ROWS['ro-spain'][0:0] = [
         'contact_sources': ['https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa',
          'https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4122-intrunirea-preotilor-din-protopopiatul-cataluna-i',
          'https://www.bisericabarcelona.es/CAT/07contact.html'],
+    },
+]
+
+ROWS['ro-spain'][0:0] = [
+    {
+        'id': 'es-ro-deanery-levante',
+        'country': 'ES',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'parent': 'ro-spain',
+        'name': 'Romanian Orthodox Deanery of Levante',
+        'local': 'Protopopiatul de Levante',
+        'sources': ['https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa',
+         'https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/317-septembrie-2026/4063-sedinta-administrativa-a-protopopiatului-levante',
+         'https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2017/172-decembrie-2017/1512-festivalul-de-colinde-si-datini-de-craciun-bun-esti-doamne-bun-protopopiatul-levante'],
+        'checked': '2026-12-16',
+        'phones': ['+34 670 671 725'],
+        'emails': ['prtoderici@yahoo.com'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa',
+         'https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/317-septembrie-2026/4061-moment-aniversar-in-parohia-elche',
+         'https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania'],
+    },
+]
+
+ROWS['ro-spain'].extend([
+    {
+        'locality': 'Aielo de Malferit',
+        'name': 'Three Holy Hierarchs Romanian Orthodox Parish in Aielo de Malferit',
+        'local': 'Parohia „Sfinții Trei Ierarhi" din Aielo de Malferit',
+        'checked': '2026-12-16',
+        'sources': ['https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania',
+         'https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2024/276-mai-2024/3220-instalarea-noului-paroh-al-comunitatii-din-aielo-de-malferit',
+         'https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/309-ianuarie-2026/3863-hramul-parohiei-aielo-de-malferit'],
+        'phones': ['+34 613 882 527'],
+        'emails': ['dursarescu@gmail.com'],
+        'contact_sources': ['https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania'],
+        'contact_checked': '2026-12-16',
+        'address': ['Ermita de Sant Joaquim (Ermita del Calvari)',
+         'Calle de la Ermita, s/n',
+         '46812 Aielo de Malferit, València'],
+        'address_source': 'https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania',
+        'id': 'es-ro-aielo-de-malferit',
+        'parent': 'es-ro-deanery-levante',
+        'country': 'ES',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'seat': 'Aielo de Malferit',
+    },
+])
+
+ROWS['ro-spain'][0:0] = [
+    {
+        'id': 'es-ro-deanery-aragon',
+        'country': 'ES',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'parent': 'ro-spain',
+        'name': 'Romanian Orthodox Deanery of Aragón',
+        'local': 'Protopopiatul de Aragon',
+        'sources': ['https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa',
+         'https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4115-sedinta-de-toamna-a-protopopiatului-de-aragon',
+         'https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4145-bucuria-nasterii-domnului-vestita-prin-colind-in-comunitatea-de-aragon'],
+        'checked': '2026-12-16',
+        'phones': ['+34 686 792 227'],
+        'emails': ['aurelnae@yahoo.com'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa',
+         'https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania',
+         'https://parohiaortodoxazaragoza.com/'],
     },
 ]
 

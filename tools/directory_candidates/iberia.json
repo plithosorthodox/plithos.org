@@ -24,9 +24,9 @@
       "total": 11
     },
     "ro-spain": {
-      "ES": 161,
+      "ES": 164,
       "PT": 18,
-      "total": 179
+      "total": 182
     },
     "ru-archdiocese-western-europe": {
       "ES": 2,
@@ -53,9 +53,9 @@
       "PT": 1,
       "total": 3
     },
-    "ES": 260,
+    "ES": 263,
     "PT": 69,
-    "total": 330,
+    "total": 333,
     "GI": 1
   },
   "candidates": [
@@ -1295,6 +1295,184 @@
           "es-ro-palma-de-mallorca",
           "es-ro-sabadell",
           "es-ro-vielha"
+        ]
+      }
+    },
+    "es-ro-levante-contacts-combined": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "findings": [
+        {
+          "id": "es-ro-deanery-levante",
+          "finding": "September 2026 meeting confirms the office, Toderici and Murcia I. The 2017 complete roster confirms eight parishes, still present in the current diocesan directory. The Orthodox metropolitan magazine separately confirms Murcia II. Pilar is the filial chapel of Murcia I. No separate office premises.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/317-septembrie-2026/4063-sedinta-administrativa-a-protopopiatului-levante",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/317-septembrie-2026/4061-moment-aniversar-in-parohia-elche",
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2017/172-decembrie-2017/1512-festivalul-de-colinde-si-datini-de-craciun-bun-esti-doamne-bun-protopopiatul-levante",
+            "https://mail.apostolia.eu/rubrici/37/din-viata-parohiilor/?p=1"
+          ]
+        },
+        {
+          "id": "es-ro-aielo-de-malferit",
+          "finding": "Canonically independent parish split from Gandia-Oliva. This site was missing from the directory. Official 2024 appointment and 2026 episcopal liturgy confirm the parish. The diocesan street and hermitage names distinguish it from the Catholic central Sant Pere church.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2024/276-mai-2024/3220-instalarea-noului-paroh-al-comunitatii-din-aielo-de-malferit",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/309-ianuarie-2026/3863-hramul-parohiei-aielo-de-malferit",
+            "https://www.aielodemalferit.es/files/253/PLA-IGUALTAT-AIELO.pdf#page=47",
+            "https://obispadoortodoxo.es/index.php/martie-2012/254-sarbatoarea-romanilor-din-aielo-de-malferit"
+          ]
+        },
+        {
+          "id": "es-ro-alcoy",
+          "finding": "Current Orthodox roster identifies Divino Maestro at exact number 6. The Catholic diocesan and national archives disagree between 03800 and 03801. Keep street, number and city.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://timpulcredintei.ro/hramul-parohiei-alcoy-spania/",
+            "https://www.archivalencia.org/wp-content/uploads/2025/05/Relacion-de-Parroquias-Diocesis-de-Valencia.pdf#page=15",
+            "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirDetalleArchivo.htm?id=22500"
+          ]
+        },
+        {
+          "id": "es-ro-alicante",
+          "finding": "Catholic host and Orthodox roster confirm San Pablo site. Listed own domain could not be opened. Serbian Saints Andrew and Nicholas serves at a separate site and is already covered separately.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.diocesisoa.org/sites/diocesisoa.org/files/nodis/NODI%20624.pdf#page=9",
+            "https://parroquiaortodoxadealicante.blogspot.com/"
+          ]
+        },
+        {
+          "id": "es-ro-elche",
+          "finding": "Municipal street form Adsubia corrects transposed spelling Absudia in current roster. Episcopal current report confirms recipient parish and pastor.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/317-septembrie-2026/4061-moment-aniversar-in-parohia-elche",
+            "https://www.elche.es/wp-content/uploads/2019/03/CALLEJERO-CASCO-URBANO.pdf#page=1"
+          ]
+        },
+        {
+          "id": "es-ro-pilar-de-la-horadada",
+          "finding": "The official Romanian diocese describes this as a filial of Murcia and both entries use the same current pastoral contact. Current directory lists number 80 and 2018 diocesan notice gives number 47. Keep the named chapel and exact street with the building number unresolved.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2017/172-decembrie-2017/1512-festivalul-de-colinde-si-datini-de-craciun-bun-esti-doamne-bun-protopopiatul-levante",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2018/177-aprilie-2018/1557-slujba-invierii-locatii-si-orar-episcopia-spaniei-si-portugaliei"
+          ]
+        },
+        {
+          "id": "es-ro-torrevieja",
+          "finding": "Torrevieja names the parish, which worships in Orihuela Costa. Catholic host itself confirms exact current meeting building at number 7. Host site and public contacts belong to its own community.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2017/172-decembrie-2017/1512-festivalul-de-colinde-si-datini-de-craciun-bun-esti-doamne-bun-protopopiatul-levante",
+            "https://www.pcristoresucitadoce.com/horario-misas"
+          ]
+        }
+      ],
+      "verified_deanery": {
+        "id": "es-ro-deanery-levante",
+        "sources": [
+          "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+          "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/317-septembrie-2026/4063-sedinta-administrativa-a-protopopiatului-levante",
+          "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2017/172-decembrie-2017/1512-festivalul-de-colinde-si-datini-de-craciun-bun-esti-doamne-bun-protopopiatul-levante"
+        ],
+        "direct_children": [
+          "es-ro-alcoy",
+          "es-ro-alicante",
+          "es-ro-benidorm-finestrat",
+          "es-ro-elche",
+          "es-ro-gandia-oliva",
+          "es-ro-murcia",
+          "es-ro-murcia-ii",
+          "es-ro-torrevieja",
+          "es-ro-aielo-de-malferit"
+        ]
+      }
+    },
+    "es-ro-aragon-contacts-combined": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "findings": [
+        {
+          "id": "es-ro-deanery-aragon",
+          "finding": "The December 2026 diocesan report confirms a current 10-parish total. It names Huesca, Utebo, Zaragoza, Alcañiz and Mallén-Tudela. The November 2026 gathering confirms Calatayud and Valderrobres. Earlier Orthodox sources tie Ejea de los Caballeros, Zuera and Teruel to Aragón and current diocesan directory confirms activity. Lleida moved to Catalunya II. Two current filial communities are subordinate to their parishes.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4115-sedinta-de-toamna-a-protopopiatului-de-aragon",
+            "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4145-bucuria-nasterii-domnului-vestita-prin-colind-in-comunitatea-de-aragon",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2018/177-aprilie-2018/1557-slujba-invierii-locatii-si-orar-episcopia-spaniei-si-portugaliei",
+            "https://parohiaortodoxazaragoza.com/2024/03/02/oaspeti-din-sfantul-munte-athos-la-taina-sfantului-maslu/"
+          ]
+        },
+        {
+          "id": "es-ro-alcaniz",
+          "finding": "Atrium is the diocesan worship location and the provincial government confirms exact number 9. Caspe Vespers is a real recurring subsidiary location.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4145-bucuria-nasterii-domnului-vestita-prin-colind-in-comunitatea-de-aragon",
+            "https://236ws.dpteruel.es/estatico/boletines/2025/22diciembre.pdf#page=5"
+          ]
+        },
+        {
+          "id": "es-ro-calatayud",
+          "finding": "Bajada de Margarita is the physical street. The Orthodox Diocese provides the urban site identifier UE Margarita 1A. Do not convert that planning identifier to a street number.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4115-sedinta-de-toamna-a-protopopiatului-de-aragon",
+            "https://torrealbarrana.com/religioso-3/",
+            "https://www.aragondigital.es/articulo/sociedad/calatayud-contara-iglesia-ortodoxa/20120130201200665927.amp.html"
+          ]
+        },
+        {
+          "id": "es-ro-huesca",
+          "finding": "Correct diocesan postcode 22005 to 22006, which matches the street and specific church address.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://codigo-postal.co/espana/huesca/huesca/nuestra-senora-de-la-huerta/",
+            "https://horariosrezo.es/iglesia/parohia-zamislirea-maicii-domnului/"
+          ]
+        },
+        {
+          "id": "es-ro-mallen-tudela",
+          "finding": "Current parish worship address is in Tudela, Navarra, under the Spanish Aragón deanery. Older Mallén venue is historical unless a recurring second site is confirmed.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4145-bucuria-nasterii-domnului-vestita-prin-colind-in-comunitatea-de-aragon",
+            "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/310-februarie-2026/3873-hramul-parohiei-mallen-tudela",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2018/177-aprilie-2018/1557-slujba-invierii-locatii-si-orar-episcopia-spaniei-si-portugaliei"
+          ]
+        },
+        {
+          "id": "es-ro-sant-esteve-de-la-sarga-monastery",
+          "finding": "Already present as a single relocated monastery. Vilaller was its previous home. Regional deanery was not stated after relocation and no public email or independent site was verified.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/300-august-2025/3697-inaugurarea-noului-sediul-a-manastirii-vilaller",
+            "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2025/302-octombrie-2025/3737-hramul-manastirii-sf-cuv-parascheva"
+          ]
+        }
+      ],
+      "verified_deanery": {
+        "id": "es-ro-deanery-aragon",
+        "sources": [
+          "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+          "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4115-sedinta-de-toamna-a-protopopiatului-de-aragon",
+          "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4145-bucuria-nasterii-domnului-vestita-prin-colind-in-comunitatea-de-aragon"
+        ],
+        "direct_children": [
+          "es-ro-alcaniz",
+          "es-ro-calatayud",
+          "es-ro-ejea-de-los-caballeros",
+          "es-ro-huesca",
+          "es-ro-mallen-tudela",
+          "es-ro-teruel",
+          "es-ro-valderrobres",
+          "es-ro-zaragoza",
+          "es-ro-zaragoza-ii-utebo",
+          "es-ro-zuera"
         ]
       }
     }

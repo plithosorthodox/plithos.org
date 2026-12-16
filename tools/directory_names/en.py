@@ -5267,3 +5267,32 @@ SEATS.update({place: place for place in (
     "Zarječa, Doboj",
     "Zlesti",
 )})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Aielo de Malferit",
+    "Banja Vrućica, Teslić",
+    "Blatnica, Teslić",
+    "Buletić, Teslić",
+    "Cerovica, Stanari",
+    "Gornja Radnja, Teslić",
+    "Gornji Ružević, Teslić",
+    "Mladikovine, Teslić",
+    "Osredak, Stanari",
+    "Očauš, Teslić",
+    "Pribinić, Teslić",
+    "Rastuša, Teslić",
+    "Teslić",
+    "Tešanj",
+    "Vrućica, Teslić",
+    "Čečava, Teslić",
+)})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Bezovo",
+    "Godivje",
+    "Laktinje",
+    "Orovnik",
+    "Vishni",
+)})

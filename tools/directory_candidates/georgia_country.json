@@ -7,13 +7,14 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 279,
+    "total": 298,
     "contacts": 0,
     "ge-zugdidi": 50,
     "ge-poti": 13,
     "ge-nikortsminda": 6,
     "ge-khoni": 8,
-    "ge-shemokmedi": 15
+    "ge-shemokmedi": 26,
+    "ge-vani": 8
   },
   "candidates": [
     {
@@ -388,6 +389,117 @@
         {
           "place": "Chokhatauri villages",
           "evidence": "Older state reporting describes ruins and functioning churches separately. A local historical guide edited in 2025 supplies some identifications but the operating status is not necessarily contemporary."
+        }
+      ]
+    },
+    "ge-shemokmedi-rural": {
+      "v": 1,
+      "parent": "ge-shemokmedi",
+      "checked": "2026-12-16",
+      "packets": [
+        "ge-shemokmedi-second-ready.json"
+      ],
+      "scope": "Eleven additional named places across rural Guria. No reliable role-based telephone, email, or postal address confirmed in this group.",
+      "notes": [
+        {
+          "place": "Kokati",
+          "evidence": "The May 28, 2026 consecration identifies the current church, place and named rector, with a linked diocesan report. An earlier clerical label at the same congregation may describe the predecessor venue; only the named present church is retained."
+        },
+        {
+          "place": "Bakhvi",
+          "evidence": "December 24, 2023 consecration names the exact Okroskedi district, also called Mshvidobauri. The documented chapel is distinct from historical or restored Okroskedi monuments in the wider hills."
+        },
+        {
+          "place": "Kvemo Shukhuti",
+          "evidence": "The regional state description explicitly reports weekly services and the municipal site identifies the village-centre location. Zemo Shukhuti has different chapels. This row is Saint George, not the separately alluded to Shukhuti Saint Thomas."
+        },
+        {
+          "place": "Khevi",
+          "evidence": "The regional administration directly identifies the church by Saint Nicholas and names the Khevi village parish as supporting the construction, with periodic worship. Older Saint George, historically listed in the same village, is not conflated."
+        },
+        {
+          "place": "Sameba",
+          "evidence": "Consecrated in 2006 and ecclesiastical source assigns a rector. This is the parish in Sameba, Chokhatauri Municipality, and not the convent in Sameba-Jikheti, Lanchkhuti Municipality."
+        },
+        {
+          "place": "Udabno",
+          "evidence": "The historical 1858 church was displaced by the revived monastic site. The current men's monastery has held services since 2007. No separate row for nearby historical cave remains."
+        },
+        {
+          "place": "Oragve",
+          "evidence": "March 8, 2026 national broadcaster featured the current monastic community. Local development plan identifies its name and place."
+        }
+      ],
+      "held": [
+        {
+          "place": "Ozurgeti",
+          "evidence": "2006 patriarchal notice names Saint Nino Cathedral. The valid current eparchial seat is the Dormition Cathedral. Confirm whether this is a separate currently active building or former title/seat before adding."
+        },
+        {
+          "place": "Lanchkhuti Municipality",
+          "evidence": "State operating-worship list contains Saint Lazarus, Saint John the Baptist, Entry of the Theotokos and an Equal-to-the-Apostles chapel without consistently identifying individual villages. Continue geolocating and disambiguating them. The Saint John the Baptist Orthodox school, including its phone and street, is not a parish identity or contact."
+        },
+        {
+          "place": "Shukhuti municipality cluster",
+          "evidence": "Municipality lists Gorisgverdi church, Saint Nicholas and Saint Marina alongside Saint George. Saint Marina was in restoration, Saint Nicholas's potentially private venue and the others require a precise public worship address and corroboration."
+        },
+        {
+          "place": "Atsana",
+          "evidence": "Reserve an Okoni row until checking identity against Saint Nino Monastery. The municipal page describes a new church on old monastic grounds but does not specify dedication. Historic wooden Saviour church is explicitly not extant."
+        },
+        {
+          "place": "Achi",
+          "evidence": "Older ecclesiastical reports indicate conflicting monastic categories for the same Saint George venue. Keep Monastery and the gender-neutral local name until an explicit current authority resolves the historical references."
+        }
+      ]
+    },
+    "ge-vani": {
+      "v": 1,
+      "parent": "ge-vani",
+      "checked": "2026-12-16",
+      "packets": [
+        "ge-vani-first-ready.json"
+      ],
+      "authority": [
+        "https://patriarchate.ge/sinodi/member/19",
+        "https://orthodoxy.ge/tsnobarebi/eparqiebi/vani.htm",
+        "https://patriarchate.ge/eparchs/19"
+      ],
+      "scope": "Initial corroborated worship places in Vani and Baghdati municipalities. The 2006 official ecclesiastical calendar assigns 9 active Vani and 13 active Baghdati churches. Recheck current status and exact settlement before carrying the remainder forward. The Patriarchate confirms current jurisdiction but has no populated online parish roster for this eparchy.",
+      "contacts": "The Holy Synod's public profile was updated April 2, 2026, and expressly prints the mobile as contact under the cathedral and Vani eparchy address. No call made. The profile gives city and cathedral only, so no street address is inferred.",
+      "notes": [
+        {
+          "place": "Sairme",
+          "evidence": "The September 6, 2026 Patriarchate Press Office announcement confirms actual consecration and appointment after the planned-event announcement. The monastic community and separately built consecrated Dormition church are both attested, with no further abbey dedication published."
+        },
+        {
+          "place": "Vani",
+          "evidence": "All Georgian Saints Cathedral is current as the Holy Synod still lists the cathedral as the eparchial address. The earlier recorded same-campus convent has separate institutional activity only in older sources. Hold until contemporary evidence clarifies the active convent."
+        },
+        {
+          "place": "Baghdati",
+          "evidence": "August 2026 direct episcopal account announces the cathedral vigil and pilgrimage route after the parish roster gave its dedication as Saint George."
+        },
+        {
+          "place": "Meore Obcha",
+          "evidence": "The calendar names a dedicated Obcha Theotokos parish alongside Saint George. Current village-source descriptions establish the distinct Nativity church in Meore Obcha, with intermittent services."
+        }
+      ],
+      "held": [
+        {
+          "place": "Baghdati",
+          "name": "Saint Tamar convent",
+          "evidence": "Older interview confirms an operating convent and two churches on its campus, but newer evidence for active community and exact site is still being checked."
+        },
+        {
+          "place": "Obcha / Khopi",
+          "name": "Saint George church / monastery",
+          "evidence": "The roster names an Obcha Saint George church, the monastic index labels Khopi as Obcha, and contemporary tourism lists a Khopi church. Decode whether the roster refers to the same site and whether the monastery still has a resident community."
+        },
+        {
+          "place": "Baghdati Municipality",
+          "name": "Saint Nino convent",
+          "evidence": "Municipal tourism page establishes modern foundation and current community, but settlement identification is being checked before entering a row."
         }
       ]
     }

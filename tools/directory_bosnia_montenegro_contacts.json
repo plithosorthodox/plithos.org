@@ -1976,6 +1976,33 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-monastery-manastir-krstova-gora": {
+    "name": "Holy Cross Monastery at Krstova Gora",
+    "local": "Манастир Часног Крста на Крстовој гори",
+    "seat": "Gornji Ružević, Teslić",
+    "address": [
+      "Gornji Ružević",
+      "Teslić",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-krstova-gora",
+      "https://manastiri.rs/eparhije/zvornicko-tuzlanska/manastir-krstova-gora/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 972 672",
+      "+381 63 874 03 04",
+      "+387 65 901 632"
+    ],
+    "emails": [
+      "nedjo.andjelic1970@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-krstova-gora"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "ba-sr-zt-monastery-manastir-ozren": {
     "name": "Saint Nicholas Monastery of Ozren",
     "seat": "Kaluđerica, Petrovo",
@@ -4098,6 +4125,453 @@
     ],
     "checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-298": {
+    "parent": "ba-sr-zt-teslic-deanery",
+    "name": "Banja Vrućica Parish",
+    "local": "Бањаврућичка",
+    "seat": "Banja Vrućica, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/banjavrucicka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 660 747"
+    ],
+    "emails": [
+      "mirodjukaric@outlook.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/banjavrucicka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-300": {
+    "parent": "ba-sr-zt-teslic-deanery",
+    "name": "Blatnica Parish",
+    "local": "Блатничка",
+    "seat": "Blatnica, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/blatnicka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 776 758",
+      "+387 53 446 010"
+    ],
+    "emails": [
+      "mladenjurosevic1983@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/blatnicka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-302": {
+    "parent": "ba-sr-zt-teslic-deanery",
+    "name": "Buletić Parish",
+    "local": "Булетићка",
+    "seat": "Buletić, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/buleticka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 733 011",
+      "+387 53 424 404"
+    ],
+    "emails": [
+      "milos_jovic@mail.ru"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/buleticka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-303": {
+    "parent": "ba-sr-zt-teslic-deanery",
+    "name": "Vrućica Parish",
+    "local": "Врућичка",
+    "seat": "Vrućica, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/vrucicka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 688 327"
+    ],
+    "emails": [
+      "slavenjovicic88@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/vrucicka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-305": {
+    "parent": "ba-sr-zt-teslic-deanery",
+    "name": "Gornja Radnja Parish",
+    "local": "Горњорадњанска",
+    "seat": "Gornja Radnja, Teslić",
+    "address": [
+      "Gornja Radnja bb",
+      "74270 Teslić",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/gornjoradnjanska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 686 849"
+    ],
+    "emails": [
+      "ljuban.b.1985@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/gornjoradnjanska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-307": {
+    "parent": "ba-sr-zt-teslic-deanery",
+    "name": "Mladikovine Parish",
+    "local": "Младиковинска",
+    "seat": "Mladikovine, Teslić",
+    "address": [
+      "Mladikovine bb",
+      "74275 Blatnica",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/mladikovinska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 471 937",
+      "+387 53 446 004"
+    ],
+    "emails": [
+      "apavle@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/mladikovinska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-309": {
+    "parent": "ba-sr-zt-teslic-deanery",
+    "name": "Osredak Parish",
+    "local": "Осредачка",
+    "seat": "Osredak, Stanari",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/osredacka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 241 106",
+      "+387 53 798 227"
+    ],
+    "emails": [
+      "nemanja.m995@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/osredacka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-311": {
+    "parent": "ba-sr-zt-teslic-deanery",
+    "name": "Pribinić Parish",
+    "local": "Прибинићка",
+    "seat": "Pribinić, Teslić",
+    "address": [
+      "Pribinić bb",
+      "74276 Pribinić",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/pribinicka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 671 794",
+      "+387 53 423 450"
+    ],
+    "emails": [
+      "markovicidr@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/pribinicka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-313": {
+    "parent": "ba-sr-zt-teslic-deanery",
+    "name": "Rastuša and Ukrinica Parish",
+    "local": "Растушко-укриничка",
+    "seat": "Rastuša, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/rastusko-ukrinicka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 202 004"
+    ],
+    "emails": [
+      "nebojsa_nedic989@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/rastusko-ukrinicka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-315": {
+    "parent": "ba-sr-zt-teslic-deanery",
+    "name": "Teslić First Parish of Prophet Elijah",
+    "local": "Теслић - Храм св. пророка Илије 1.парохија",
+    "seat": "Teslić",
+    "address": [
+      "Svetog Save 30",
+      "74270 Teslić",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/teslic-hram-sv-proroka-ilije-1-parohija",
+      "https://azbyka.ru/palomnik/%D0%9A%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%A1%D0%B2%D1%8F%D1%82%D0%BE%D0%B3%D0%BE_%D0%BF%D1%80%D0%BE%D1%80%D0%BE%D0%BA%D0%B0_%D0%91%D0%BE%D0%B6%D0%B8%D1%8F_%D0%98%D0%BB%D0%B8%D0%B8_%28%D0%A2%D0%B5%D1%81%D0%BB%D0%B8%D1%87%29"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 643 866",
+      "+387 53 430 043"
+    ],
+    "emails": [
+      "popcedomir@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/teslic-hram-sv-proroka-ilije-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-315-site-hram-svetog-proroka-ilije-u-teslicu": {
+    "name": "Prophet Elijah Church in Teslić",
+    "seat": "Teslić",
+    "address": [
+      "Svetog Save 30",
+      "74270 Teslić",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/teslic-hram-sv-proroka-ilije-1-parohija",
+      "https://azbyka.ru/palomnik/%D0%9A%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%A1%D0%B2%D1%8F%D1%82%D0%BE%D0%B3%D0%BE_%D0%BF%D1%80%D0%BE%D1%80%D0%BE%D0%BA%D0%B0_%D0%91%D0%BE%D0%B6%D0%B8%D1%8F_%D0%98%D0%BB%D0%B8%D0%B8_%28%D0%A2%D0%B5%D1%81%D0%BB%D0%B8%D1%87%29"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 53 430 043"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/teslic-hram-sv-proroka-ilije-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-316": {
+    "parent": "ba-sr-zt-teslic-deanery",
+    "name": "Teslić Second Parish of the Holy Trinity",
+    "local": "Теслић - Храм Пресвете Тројице 2.парохија",
+    "seat": "Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/teslic-hram-presvete-trojice-2-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 526 416"
+    ],
+    "emails": [
+      "vukansubic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/teslic-hram-presvete-trojice-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-320": {
+    "parent": "ba-sr-zt-teslic-deanery",
+    "name": "Teslić First Parish of the Holy Trinity",
+    "local": "Теслић - Храм Пресвете Тројице 1.парохија",
+    "seat": "Teslić",
+    "address": [
+      "Kralja Dragutina Nemanjića 01",
+      "74270 Teslić",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/teslic-hram-presvete-trojice-1-parohija",
+      "https://www.companywall.ba/firma/-/MM7fb0qY"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 529 585",
+      "+387 53 430 429"
+    ],
+    "emails": [
+      "miladinvukovic74@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/teslic-hram-presvete-trojice-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-320-site-spomen-hram-presvete-trojice-u-teslicu": {
+    "name": "Holy Trinity Memorial Church in Teslić",
+    "seat": "Teslić",
+    "address": [
+      "Svetog Save bb",
+      "74270 Teslić",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/teslic-hram-presvete-trojice-1-parohija",
+      "https://www.poslovni-adresar.ba/hram-presvete-trojice-teslic.html",
+      "https://tourismbih.com/location/holy-trinity-memorial-church-teslic/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-321": {
+    "parent": "ba-sr-zt-teslic-deanery",
+    "name": "Teslić Second Parish of Prophet Elijah",
+    "local": "Теслић - Храм св. пророка Илије 2.парохија",
+    "seat": "Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/teslic-hram-sv-proroka-ilije-2-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 458 625",
+      "+387 53 431 011"
+    ],
+    "emails": [
+      "jmarinko@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/teslic-hram-sv-proroka-ilije-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-323": {
+    "parent": "ba-sr-zt-teslic-deanery",
+    "name": "Tešanj Parish",
+    "local": "Тешањска",
+    "seat": "Tešanj",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/tesanjska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 628 746"
+    ],
+    "emails": [
+      "duskonedic76@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/tesanjska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-325": {
+    "parent": "ba-sr-zt-teslic-deanery",
+    "name": "Ugodnović and Očauš Parish",
+    "local": "Угодновичко - очаушка",
+    "seat": "Očauš, Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/ugodnovicko-ocauska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 520 877",
+      "+387 53 486 476"
+    ],
+    "emails": [
+      "svestenikdarko@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/ugodnovicko-ocauska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-327": {
+    "parent": "ba-sr-zt-teslic-deanery",
+    "name": "Cerovica Parish",
+    "local": "Церовичка",
+    "seat": "Cerovica, Stanari",
+    "address": [
+      "Cerovica bb",
+      "74265 Vitkovci",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/cerovicka",
+      "https://www.opstinastanari.com/turizam/kulturno-istorijska-bastina/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 739 182",
+      "+387 53 695 071"
+    ],
+    "emails": [
+      "nemanja_prodic@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/cerovicka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-329": {
+    "parent": "ba-sr-zt-teslic-deanery",
+    "name": "Čečava Parish",
+    "local": "Чечавска",
+    "seat": "Čečava, Teslić",
+    "address": [
+      "Čečava 106",
+      "74274 Čečava",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/cecavska",
+      "https://cecava.org/spc-cecava/hram-rodjenja-presvete-bogorodice/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 171 222",
+      "+387 53 445 761"
+    ],
+    "emails": [
+      "slavko.pantelic@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/cecavska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-329-site-hram-rodjenja-presvete-bogorodice-u-cecavi": {
+    "name": "Nativity of the Theotokos Church in Čečava",
+    "seat": "Čečava, Teslić",
+    "address": [
+      "Čečava 106",
+      "74274 Čečava",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/cecavska",
+      "https://cecava.org/spc-cecava/hram-rodjenja-presvete-bogorodice/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 53 445 761"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/cecavska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-409": {
     "name": "Lupljanica Parish",
     "seat": "Donja Lupljanica, Derventa",
@@ -4221,6 +4695,52 @@
     ],
     "checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-4677": {
+    "parent": "ba-sr-zt-teslic-deanery",
+    "name": "Teslić Third Parish of the Holy Trinity",
+    "local": "Теслић - Храм Пресвете Тројице 3.парохија",
+    "seat": "Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/teslic-hram-presvete-trojice-3-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 351 508"
+    ],
+    "emails": [
+      "gostionicapasha@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/teslic-hram-presvete-trojice-3-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-4798": {
+    "parent": "ba-sr-zt-teslic-deanery",
+    "name": "Teslić Third Parish of Prophet Elijah",
+    "local": "Теслић - Храм св. пророка Илије 3. парохија",
+    "seat": "Teslić",
+    "address": [
+      "Svetog Save 30",
+      "74270 Teslić",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/teslic-hram-sv-proroka-ilije-3-parohija",
+      "https://azbyka.ru/palomnik/%D0%9A%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%A1%D0%B2%D1%8F%D1%82%D0%BE%D0%B3%D0%BE_%D0%BF%D1%80%D0%BE%D1%80%D0%BE%D0%BA%D0%B0_%D0%91%D0%BE%D0%B6%D0%B8%D1%8F_%D0%98%D0%BB%D0%B8%D0%B8_%28%D0%A2%D0%B5%D1%81%D0%BB%D0%B8%D1%87%29"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 901 632"
+    ],
+    "emails": [
+      "nedjo.andjelic1970@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/teslic-hram-sv-proroka-ilije-3-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-4854": {
     "parent": "ba-sr-zt-doboj-deanery",
     "name": "Doboj Fourth Parish of Saints Peter and Paul",
@@ -4238,6 +4758,26 @@
     ],
     "contact_sources": [
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/doboj-hram-sv-ap-petra-i-pavla-4-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-4857": {
+    "parent": "ba-sr-zt-teslic-deanery",
+    "name": "Teslić Fourth Parish of the Holy Trinity",
+    "local": "Теслић - Храм Пресвете Тројице 4.парохија",
+    "seat": "Teslić",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/teslic-hram-presvete-trojice-4-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 993 531"
+    ],
+    "emails": [
+      "aleksandarteslic08@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko/teslic-hram-presvete-trojice-4-parohija"
     ],
     "contact_checked": "2026-12-16"
   },

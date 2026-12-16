@@ -3404,6 +3404,32 @@
           "reason": "The parish describes a candle chapel and shop under construction. Separate public worship was not verified."
         }
       ]
+    },
+    "ba-zvornik-tuzla-teslic-contacts": {
+      "v": 1,
+      "country": "BA",
+      "checked": "2026-12-16",
+      "scope": "Teslić Deanery of the Eparchy of Zvornik and Tuzla",
+      "summary": {
+        "deaneries_added": 1,
+        "existing_parishes_updated": 20,
+        "existing_worship_sites_updated": 3,
+        "existing_monasteries_updated": 1,
+        "distinct_phones": 33,
+        "distinct_emails": 20
+      },
+      "sources": [
+        "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-teslicko",
+        "https://www.eparhijazt.com/eparhija/namjesnistva"
+      ],
+      "decisions": [
+        "The current eparchy roster links 20 parish profiles. The number 19 in its summary is older. All 20 current parishes match existing stable IDs and are reparented to the new deanery row.",
+        "All contacts were explicitly supplied as contacts on the individual diocesan office and monastery profiles. The Serbian mobile explicitly listed for the superior at Krstova Gora is preserved along with the two Bosnian contact numbers.",
+        "The separate historic Holy Cross Monastery in Suvo Polje near Bijeljina is unaffected. Krstova Gora in Gornji Ružević is the monastery established in 2024.",
+        "The diocesan website and registered Church Municipality of Teslić Center corroborate its institutional address and contact. The Holy Trinity building's separately published location remains on its church row.",
+        "Where a numbered address is designated the priest's address and its institutional use is not independently established, the entry keeps the documented settlement without that address. Buletić's postal code appears inverted in the diocesan listing and is withheld.",
+        "The landline printed as +387 53 for Rastuša and Ukrinica is incomplete. The separately listed complete parish mobile remains."
+      ]
     }
   }
 }
