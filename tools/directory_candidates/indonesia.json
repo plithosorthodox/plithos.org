@@ -137,5 +137,20 @@
         "https://www.oca.org/directories/world-churches"
       ]
     }
-  ]
+  ],
+  "current_bulgarian_chapel_review": {
+    "id-bg-jakarta-chapel": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "notes": [
+        "The Bulgarian Church announcement is authored by the Metropolis of Western and Central Europe and identifies consecration under instruction of the Bulgarian Holy Synod. The account explicitly says the chapel is in the courtyard of the Bulgarian diplomatic mission and is intended for worship, but does not explicitly state the metropolitan branch of this Asian chapel. Direct Bulgarian Synod is the conservative proposed parent pending formal assignment.",
+        "The Embassy confirms opening and supplies host address. Its public diplomatic phone and emails are not expressly designated for chapel enquiries and were not carried over. No posted public entry arrangements or repeating schedule were verified."
+      ],
+      "sources": [
+        "https://bg-patriarshia.bg/news/zapadno-i-srednoevropeyskiat-mitropolit-antoniy-osveti-pravo",
+        "https://mfa.bg/embassies/indonesia/news/49840",
+        "https://www.mfa.bg/en/embassies/indonesia"
+      ]
+    }
+  }
 }

@@ -199,3 +199,19 @@ ROWS = [
       rank="Diocese",
       sources=[BG + "west-eu-diocese-administration", BG_LIST, BG_STATUTE]),
 ]
+
+ROWS.extend([{'id': 'id-bg-jakarta-st-george-chapel',
+  'parent': 'bulgaria',
+  'kind': 'parish',
+  'rank': 'Chapel',
+  'name': 'Bulgarian Orthodox Chapel of Saint George the Victorious in Jakarta',
+  'local': 'Български православен параклис "Св. Георги Победоносец"',
+  'seat': 'Jakarta',
+  'country': 'ID',
+  'dedication': 'Great Martyr George the Victorious',
+  'address': ['Kedutaan Besar Republik Bulgaria', 'Jl. Imam Bonjol No. 34-36, Jakarta 10310'],
+  'founded': ['Consecrated on 26 November 2026.'],
+  'sources': ['https://bg-patriarshia.bg/news/zapadno-i-srednoevropeyskiat-mitropolit-antoniy-osveti-pravo',
+              'https://mfa.bg/embassies/indonesia/news/49840',
+              'https://www.mfa.bg/en/embassies/indonesia'],
+  'checked': '2026-12-16'}])

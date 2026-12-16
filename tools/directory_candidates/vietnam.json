@@ -59,5 +59,54 @@
       "scope": "Oriental Orthodox bodies and independent map results",
       "result": "Oriental Orthodox bodies are outside this Eastern Orthodox directory, and discovery results without a competent current canonical parent are not published."
     }
-  ]
+  ],
+  "current_parish_and_deanery_review": {
+    "ph-vn-orthodox-deaneries": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "total_new": 6,
+      "reparent_existing": 31,
+      "notes": [
+        "The current diocesan clergy roster names all five deaneries and officeholder assignments. Membership is limited to the exact named assignments and August 2026 official deanery report for Magulo. Older 2021 article lists historical Davao del Sur deanery but current staff roster and August 2026 official articles use Davao for its known active parishes. No extra historical unit added.",
+        "The public professional correspondence of each named dean is reproduced. No separate chancery street or deanery-owned site is asserted.",
+        "December 13 diocesan report explicitly identifies Saint Mark of Ephesus as a mission of the Russian Orthodox Church with recurring weekly Typika and monthly Divine Liturgy. This resolves the existing November candidate concern about reception. No deanery or house unit is asserted without explicit assignment.",
+        "Late 2026 reports alternate Nativity of Christ and Christ the Savior for Tagaytay, whereas rector Grubbs and historical map align. No duplicate church without a verified separate address or concurrent parish confirmation.",
+        "Tubabao current church appeal remains for foundation construction. The 2024 first outdoor liturgy alone does not prove a completed recurring public worship site.",
+        "Philippines and Vietnam host separate current EP, Antioch, and ROCOR jurisdictions where individually verified. Only the existing Moscow Patriarchate parishes named in the clergy roster are reparented here."
+      ],
+      "sources": [
+        "https://phvieparchy.org/en/priesthood/",
+        "https://phvieparchy.org/ru/priesthood/",
+        "https://phvieparchy.org/ru/parish-news/praktika-dlya-klirikov/",
+        "https://phvieparchy.org/ru/parish-news/uspenie-presvyatoj-bogorodiczy-5/",
+        "https://phvieparchy.org/ru/2026/08/page/2/",
+        "https://phvieparchy.org/ru/archpastoral-ministry/mitropolit-pavel-pribyl-na-filippiny-3/",
+        "https://phvieparchy.org/ru/homilies/baptism-in-the-pacific-ocean/",
+        "https://phvieparchy.org/ru/parish-news/liturgiya-v-kagayan-de-oro-2/",
+        "https://phvieparchy.org/ru/donations_cat/donate/",
+        "https://phvieparchy.org/ru/parish-news/kreshhenie-v-tagajtae-2/",
+        "https://phvieparchy.org/ru/page/17/"
+      ]
+    },
+    "vn-ph-orthodox-addresses": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "sources": [
+        "https://phvieparchy.org/ru/contacts/",
+        "https://phvieparchy.org/en/priesthood/",
+        "https://phvieparchy.org/ru/parish-news/den-pobedy-3/",
+        "https://phvieparchy.org/ru/parish-news/pasha-v-hanoe-2/",
+        "https://www.is.vnu.edu.vn/hop-tac-phat-trien/doi-tac-nuoc-ngoai/co-quan-doanh-nghiep-doi-tac-quoc-te/",
+        "https://phvieparchy.org/en/archpastoral-ministry/novyj-prihod-vo-vetname/",
+        "https://phvieparchy.org/ru/archpastoral-ministry/bozhestvennaya-liturgiya-v-nyachange/"
+      ],
+      "notes": [
+        "The native Russian contacts page explicitly lists current role WhatsApp numbers by city and exact sites in Cebu, Panglao, Davao and Ho Chi Minh City. This supersedes omission of Cebu phone from the older map. Contemporary diocesan coverage relates the Cebu and Panglao parishes to those cities and gatherings.",
+        "All four existing Vietnam parish phone and email pairs were verified. No exact Nha Trang parish address is published on the authority contacts page, and the old Latin parish used by an earlier gathering is withheld. Vung Tau existing address remains in the exarchal map. Ho Chi Minh current diocesan address reproduced with expanded street abbreviation.",
+        "The Hanoi parish was repeatedly documented in the Russian House, including Pascha in April 2026. The official September ceremony received religious activity permission for the same community and venue. The host's exact street number is corroborated by the Vietnam National University partner page.",
+        "The Da Nang parish was formally constituted in December in the presence of the diocesan bishop and Dean of Vietnam. The founding parish meeting assigned its dedication. The new row carries no inferred address or direct contact. Its parent expects the five-deanery packet to be applied first, or can remain directly under the diocese until then.",
+        "Mui Ne November first liturgy and earlier Phu Quoc visit do not establish separately recurring named Orthodox bodies."
+      ]
+    }
+  }
 }

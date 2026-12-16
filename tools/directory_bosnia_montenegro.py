@@ -9453,6 +9453,101 @@ ROWS['sr-zvornik-tuzla'].extend([
     },
 ])
 
+ROWS['sr-zvornik-tuzla'][0:0] = [
+    {
+        'id': 'ba-sr-zt-ugljevik-janja-deanery',
+        'parent': 'sr-zvornik-tuzla',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'country': 'BA',
+        'name': 'Serbian Orthodox Deanery of Ugljevik and Janja',
+        'local': 'Архијерејско намјесништво угљевичко-јањско',
+        'seat': 'Ugljevik',
+        'sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko',
+         'https://www.eparhijazt.com/vijesti/prijemi-i-posjete/bratski-sastanak-ugljevicko-janjskog-namesnistva'],
+        'checked': '2026-12-16',
+        'phones': ['+387 65 916 500'],
+        'emails': ['tesicaleksandar@yahoo.com'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko'],
+    },
+]
+
+ROWS['sr-zvornik-tuzla'].extend([
+    {
+        'id': 'ba-sr-zt-ugljevik-selo-saint-sisoes-church',
+        'parent': 'ba-sr-zt-parish-1539',
+        'name': 'Saint Sisoes the Great Wooden Church',
+        'local': 'Храм Преподобног Сисоја Великог',
+        'kind': 'parish',
+        'rank': 'Church',
+        'country': 'BA',
+        'seat': 'Ugljevik Selo',
+        'sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/ugljevik-sjever-hram-sv-kozme-i-damjana-1-parohija',
+         'https://www.rtvbn.com/cirilica/3990555/crkva-brvnara-cuva-od-zaborava-nacin-starinskog-zivota'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'ba-sr-zt-tavna-saint-mark-cemetery-chapel',
+        'parent': 'ba-sr-zt-monastery-manastir-tavna',
+        'name': 'Saint Mark the Evangelist Monastic Cemetery Chapel',
+        'local': 'Капела Светог апостола и јеванђелисте Марка',
+        'kind': 'parish',
+        'rank': 'Chapel',
+        'country': 'BA',
+        'seat': 'Banjica, Bijeljina',
+        'address': 'Tavna Monastery Cemetery, 76335 Donja Trnova - Banjica',
+        'sources': ['https://www.eparhijazt.com/vijesti/bogosluzena/osvecenje-krsta-i-slava-kapele-u-manastiru-tavna',
+         'https://www.eparhijazt.com/manastiri/manastir-tavna'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'ba-sr-zt-dragaljevac-saint-nektarios-chapel',
+        'parent': 'ba-sr-zt-monastery-manastir-dragaljevac',
+        'name': 'Saint Nektarios of Aegina Chapel',
+        'local': 'Капела Светог Нектарија Егинског',
+        'kind': 'parish',
+        'rank': 'Chapel',
+        'country': 'BA',
+        'seat': 'Gornji Dragaljevac, Bijeljina',
+        'address': 'Dragaljevac Monastery, Gornji Dragaljevac 65, 76323 Dragaljevac',
+        'sources': ['https://www.eparhijazt.com/manastiri/manastir-dragaljevac',
+         'https://www.eparhijazt.com/vijesti/bogosluzena/sv-nektarije-eginski-slava-kapele-u-manastiru-dragaljevac',
+         'https://www.eparhijazt.com/vijesti/vijesti-iz-eparhije/sveti-nektarije-proslavljen-u-manastiru-u-dragaljevcu'],
+        'checked': '2026-12-16',
+    },
+])
+
+ROWS['sr-dabar-bosna'].extend([
+    {
+        'id': 'ba-sr-db-nova-kasaba-holy-prophet-elijah',
+        'parent': 'ba-sr-db-srebrenica-podrinje-deanery',
+        'country': 'BA',
+        'kind': 'parish',
+        'rank': 'Church',
+        'name': 'Holy Prophet Elijah Church in Nova Kasaba',
+        'local': 'Храм Светог пророка Илије у Новој Касаби',
+        'seat': 'Nova Kasaba, Milići',
+        'sources': ['https://www.mitropolijadabrobosanska.org/vijest2691.html',
+         'https://www.mitropolijadabrobosanska.org/2023.html'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'ba-sr-db-milici-saint-demetrius-memorial-chapel',
+        'parent': 'ba-sr-db-milici-church-municipality',
+        'country': 'BA',
+        'kind': 'parish',
+        'rank': 'Chapel',
+        'name': 'Saint Demetrius Memorial Chapel in Milići',
+        'local': 'Капела Светог великомученика Димитрија у Милићима',
+        'seat': 'Milići',
+        'address': 'Svetosavski dom, Milići',
+        'sources': ['https://www.mitropolijadabrobosanska.org/vijest2323.html',
+         'https://www.mitropolijadabrobosanska.org/2022.html'],
+        'checked': '2026-12-16',
+    },
+])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_bosnia_montenegro_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -9490,6 +9585,8 @@ for _id in (
 for _id in (
     "ba-sr-zt-parish-227-site-filijalni-hram-donja-pilica",
     "ba-sr-zt-parish-235-site-filijalni-hram-gornji-brajinci",
+    "ba-sr-zt-parish-1539-site-filijalni-hram-stari-ugljevik",
+    "ba-sr-zt-parish-376-site-filijalni-hram-hase",
 ):
     _zvornik_rows.remove(_contact_rows[_id])
 
@@ -9504,11 +9601,11 @@ EXPECTED = {
     "sr-banja-luka": 341,
     "sr-bihac-petrovac": 164,
     "sr-budimlja-niksic": 77,
-    "sr-dabar-bosna": 151,
+    "sr-dabar-bosna": 153,
     "sr-milesevo": 19,
     "sr-montenegro-littoral": 189,
     "sr-zahumlje-herzegovina": 96,
-    "sr-zvornik-tuzla": 625,
+    "sr-zvornik-tuzla": 627,
 }
 
 

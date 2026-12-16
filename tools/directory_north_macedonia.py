@@ -2691,6 +2691,51 @@ ROWS['mk-kumanovo-osogovo'].extend([
     },
 ])
 
+ROWS['mk-povardarie'].extend([
+    {
+        'id': 'mk-veles-agathangel-bitola',
+        'parent': 'mk-povardarie-veles-deanery',
+        'country': 'MK',
+        'kind': 'parish',
+        'rank': 'Church',
+        'name': 'Saint Agathangel of Bitola Church in Veles',
+        'local': 'Храм Свети Агатангел Битолски',
+        'seat': 'Veles',
+        'checked': '2026-12-16',
+        'sources': ['https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=32&id=3&limit=13&limitstart=52&option=com_content&task=blogcategory',
+         'https://koe.mk/novosti/vesti/nedela-na-samarijankata/',
+         'https://lighthousedirectory.org/veles-mkd/index.html'],
+        'address': ['Прохор Пчињски', 'Велес'],
+        'address_source': 'https://lighthousedirectory.org/veles-mkd/index.html',
+    },
+    {
+        'id': 'mk-ivankovci-holy-trinity',
+        'parent': 'mk-povardarie-veles-deanery',
+        'country': 'MK',
+        'kind': 'parish',
+        'rank': 'Church',
+        'name': 'Holy Trinity Church in Ivankovci',
+        'local': 'Храм Света Троица',
+        'seat': 'Ivankovci',
+        'checked': '2026-12-16',
+        'sources': ['https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=32&id=3&limit=4&limitstart=120&option=com_content&task=blogcategory',
+         'https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=2090'],
+    },
+    {
+        'id': 'mk-mrezhichko-apostle-peter',
+        'parent': 'mk-povardarie-kavadarci-deanery',
+        'country': 'MK',
+        'kind': 'parish',
+        'rank': 'Church',
+        'name': 'Saint Apostle Peter Church in Mrezhichko',
+        'local': 'Храм Свети апостол Петар',
+        'seat': 'Mrezhichko',
+        'checked': '2026-12-16',
+        'sources': ['https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=32&id=3&limit=13&limitstart=52&option=com_content&task=blogcategory',
+         'https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=36'],
+    },
+])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_north_macedonia_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -2712,7 +2757,7 @@ EXPECTED = {
     "mk-bregalnica": 38,
     "mk-debar-kicevo": 93,
     "mk-kumanovo-osogovo": 45,
-    "mk-povardarie": 154,
+    "mk-povardarie": 157,
     "mk-prespa-pelagonia": 30,
     "mk-skopje": 112,
     "mk-strumica": 11,

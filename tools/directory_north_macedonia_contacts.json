@@ -19,6 +19,22 @@
       "https://abv.mk/biz/sv-ilija-skopje"
     ]
   },
+  "mk-bashino-selo-parish": {
+    "checked": "2026-12-16",
+    "phones": [
+      "+389 75 841 346"
+    ],
+    "contact_sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=61"
+    ],
+    "contact_checked": "2026-12-16",
+    "sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=61",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=category&sectionid=8&id=20&Itemid=46"
+    ]
+  },
   "mk-belchishta-nicholas": {
     "parent": "mk-dke-belchishta-parish",
     "sources": [
@@ -132,8 +148,44 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "mk-bogdanci-parish": {
+    "checked": "2026-12-16",
+    "phones": [
+      "+389 71 730 543"
+    ],
+    "contact_sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=34",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=63"
+    ],
+    "contact_checked": "2026-12-16",
+    "sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=34",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=63",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=category&sectionid=8&id=20&Itemid=46"
+    ]
+  },
   "mk-debar-paraskeva": {
     "parent": "mk-dke-debar-deanery"
+  },
+  "mk-demir-kapija-dormition": {
+    "checked": "2026-12-16",
+    "phones": [
+      "+389 43 366 346"
+    ],
+    "contact_sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=99999999&contact_id=20&option=com_contact&task=view"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Западниот дел на градот",
+      "Демир Капија"
+    ],
+    "address_source": "https://wbprojects-mtc.mk/wp-content/uploads/2021/12/3.%D0%97%D0%A1%D0%A3%D0%96%D0%A1%D0%90_ESMP-Checklist-Demir-Kapija_MK_.pdf#page=45",
+    "sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=99999999&contact_id=20&option=com_contact&task=view",
+      "https://wbprojects-mtc.mk/wp-content/uploads/2021/12/3.%D0%97%D0%A1%D0%A3%D0%96%D0%A1%D0%90_ESMP-Checklist-Demir-Kapija_MK_.pdf#page=45",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=376&Itemid=55"
+    ]
   },
   "mk-dke-belchishta-parish": {
     "phones": [],
@@ -165,6 +217,46 @@
       "https://dke.org.mk/svestenstvo/dimitrij-pavleski/"
     ],
     "checked": "2026-12-16"
+  },
+  "mk-gevgelija-ascension": {
+    "checked": "2026-12-16",
+    "phones": [
+      "+389 34 212 955"
+    ],
+    "contact_sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=99999999&contact_id=22&option=com_contact&task=view"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Илинденска бб",
+      "Гевгелија"
+    ],
+    "address_source": "https://abv.mk/gevgelija/crkvi-pravoslavni",
+    "sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=99999999&contact_id=22&option=com_contact&task=view",
+      "https://abv.mk/gevgelija/crkvi-pravoslavni",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=367&Itemid=55"
+    ]
+  },
+  "mk-gevgelija-cyril-methodius": {
+    "checked": "2026-12-16",
+    "phones": [
+      "+389 34 212 350"
+    ],
+    "contact_sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=99999999&contact_id=21&option=com_contact&task=view"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Ристо Фаршинин бб",
+      "Гевгелија"
+    ],
+    "address_source": "https://abv.mk/gevgelija/crkvi-pravoslavni",
+    "sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=99999999&contact_id=21&option=com_contact&task=view",
+      "https://abv.mk/gevgelija/crkvi-pravoslavni",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=367&Itemid=55"
+    ]
   },
   "mk-gornjani-nikita-monastery": {
     "checked": "2026-12-16",
@@ -233,6 +325,42 @@
       "Северна Македонија"
     ],
     "address_source": "https://abv.mk/biz/manastir-sv-jovan-krstitel-skopje"
+  },
+  "mk-kavadarci-demetrius-cathedral": {
+    "checked": "2026-12-16",
+    "phones": [
+      "+389 43 413 770"
+    ],
+    "contact_sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=99999999&contact_id=18&option=com_contact&task=view"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Ѓ. Ѓаковиќ 66",
+      "Кавадарци"
+    ],
+    "address_source": "https://povrzise.mk/dejnost/crkvi/kavadarci",
+    "sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=99999999&contact_id=18&option=com_contact&task=view",
+      "https://povrzise.mk/dejnost/crkvi/kavadarci",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=36&Itemid=46"
+    ]
+  },
+  "mk-kavadarci-petka": {
+    "checked": "2026-12-16",
+    "phones": [
+      "+389 71 375 538"
+    ],
+    "contact_sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=36",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=62"
+    ],
+    "contact_checked": "2026-12-16",
+    "sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=36",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=62",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=36&Itemid=46"
+    ]
   },
   "mk-kicevo-peter-paul": {
     "phones": [
@@ -333,6 +461,22 @@
     ],
     "checked": "2026-12-16"
   },
+  "mk-miravci-parish": {
+    "checked": "2026-12-16",
+    "phones": [
+      "+389 70 551 185"
+    ],
+    "contact_sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=34",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=63"
+    ],
+    "contact_checked": "2026-12-16",
+    "sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=34",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=63",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=category&sectionid=8&id=20&Itemid=46"
+    ]
+  },
   "mk-misleshevo-john-baptist": {
     "parent": "mk-dke-misleshevo-parish",
     "sources": [
@@ -340,6 +484,26 @@
       "https://dke.org.mk/svestenstvo/gjorgji-naumoski/"
     ],
     "checked": "2026-12-16"
+  },
+  "mk-negotino-athanasius": {
+    "checked": "2026-12-16",
+    "phones": [
+      "+389 43 370 545"
+    ],
+    "contact_sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=99999999&contact_id=19&option=com_contact&task=view"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Партизанска бб",
+      "Неготино"
+    ],
+    "address_source": "https://www.abv.mk/details/sv-atanasija-negotino",
+    "sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=99999999&contact_id=19&option=com_contact&task=view",
+      "https://www.abv.mk/details/sv-atanasija-negotino",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=36&Itemid=46"
+    ]
   },
   "mk-novo-selo-dormition-stip": {
     "seat": "Novo Selo (Stip)",
@@ -510,6 +674,70 @@
     "contact_checked": "2026-12-16",
     "contact_sources": [
       "https://abv.mk/biz/sv-gjorgji-skopje"
+    ]
+  },
+  "mk-pirava-parish": {
+    "checked": "2026-12-16",
+    "phones": [
+      "+389 34 381 243"
+    ],
+    "contact_sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=34",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=63"
+    ],
+    "contact_checked": "2026-12-16",
+    "sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=34",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=63",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=category&sectionid=8&id=20&Itemid=46"
+    ]
+  },
+  "mk-povardarie-gevgelija-deanery": {
+    "checked": "2026-12-16",
+    "phones": [
+      "+389 34 212 955"
+    ],
+    "contact_sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=34",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=99999999&contact_id=22&option=com_contact&task=view"
+    ],
+    "contact_checked": "2026-12-16",
+    "sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=34",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=99999999&contact_id=22&option=com_contact&task=view",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=category&sectionid=8&id=20&Itemid=46"
+    ]
+  },
+  "mk-povardarie-kavadarci-deanery": {
+    "checked": "2026-12-16",
+    "phones": [
+      "+389 70 906 045"
+    ],
+    "contact_sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=36",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=62"
+    ],
+    "contact_checked": "2026-12-16",
+    "sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=36",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=62",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=category&sectionid=8&id=20&Itemid=46"
+    ]
+  },
+  "mk-povardarie-veles-deanery": {
+    "checked": "2026-12-16",
+    "phones": [
+      "+389 70 220 127"
+    ],
+    "contact_sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=61"
+    ],
+    "contact_checked": "2026-12-16",
+    "sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=61",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=category&sectionid=8&id=20&Itemid=46"
     ]
   },
   "mk-radovish-elijah": {
@@ -808,6 +1036,22 @@
     "checked": "2026-12-16",
     "parent": "mk-tetovo-deanery"
   },
+  "mk-timjanik-parish": {
+    "checked": "2026-12-16",
+    "phones": [
+      "+389 71 637 140"
+    ],
+    "contact_sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=36",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=62"
+    ],
+    "contact_checked": "2026-12-16",
+    "sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=36",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=62",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=category&sectionid=8&id=20&Itemid=46"
+    ]
+  },
   "mk-trubarevo-george": {
     "checked": "2026-12-16",
     "sources": [
@@ -826,6 +1070,126 @@
     "contact_checked": "2026-12-16",
     "contact_sources": [
       "https://abv.mk/biz/sv-gjorgjija-skopje-2"
+    ]
+  },
+  "mk-vatasha-parish": {
+    "checked": "2026-12-16",
+    "phones": [
+      "+389 70 441 934"
+    ],
+    "contact_sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=36",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=62"
+    ],
+    "contact_checked": "2026-12-16",
+    "sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=36",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=62",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=category&sectionid=8&id=20&Itemid=46"
+    ]
+  },
+  "mk-veles-cosmas-damian-hospital": {
+    "checked": "2026-12-16",
+    "phones": [
+      "+389 76 488 633"
+    ],
+    "contact_sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=61"
+    ],
+    "contact_checked": "2026-12-16",
+    "sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=61",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35&Itemid=46"
+    ]
+  },
+  "mk-veles-demetrius-monastery": {
+    "checked": "2026-12-16",
+    "phones": [
+      "+389 77 766 381"
+    ],
+    "contact_sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=61"
+    ],
+    "contact_checked": "2026-12-16",
+    "sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=61",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35&Itemid=46"
+    ]
+  },
+  "mk-veles-dormition": {
+    "checked": "2026-12-16",
+    "phones": [
+      "+389 43 227 949"
+    ],
+    "contact_sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=99999999&contact_id=17&option=com_contact&task=view"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Прохор Пчински 13",
+      "Велес"
+    ],
+    "address_source": "https://abv.mk/veles/crkvi-pravoslavni",
+    "sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=99999999&contact_id=17&option=com_contact&task=view",
+      "https://abv.mk/veles/crkvi-pravoslavni",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35&Itemid=46"
+    ]
+  },
+  "mk-veles-elijah-ridot-monastery": {
+    "checked": "2026-12-16",
+    "phones": [
+      "+389 76 443 445"
+    ],
+    "contact_sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=61"
+    ],
+    "contact_checked": "2026-12-16",
+    "sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=61",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35&Itemid=46"
+    ]
+  },
+  "mk-veles-john-baptist": {
+    "checked": "2026-12-16",
+    "phones": [
+      "+389 76 443 445"
+    ],
+    "contact_sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=61"
+    ],
+    "contact_checked": "2026-12-16",
+    "sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=61",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35&Itemid=46"
+    ]
+  },
+  "mk-veles-panteleimon-cathedral": {
+    "checked": "2026-12-16",
+    "phones": [
+      "+389 43 529 298"
+    ],
+    "contact_sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=99999999&contact_id=16&option=com_contact&task=view"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Кирил и Методиј 66",
+      "Велес"
+    ],
+    "address_source": "https://abv.mk/biz/sv-pantelejmon-veles",
+    "sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=99999999&contact_id=16&option=com_contact&task=view",
+      "https://abv.mk/biz/sv-pantelejmon-veles",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35&Itemid=46"
     ]
   },
   "mk-velgoshti-panteleimon": {
@@ -872,6 +1236,19 @@
       "Велмеј"
     ],
     "address_source": "https://arhiva.debrca.gov.mk/archives/1774"
+  },
+  "mk-vetersko-john-baptist-monastery": {
+    "checked": "2026-12-16",
+    "address": [
+      "Под село Ветерско, во близина на патот кон Скопје",
+      "25 км северно од Велес"
+    ],
+    "address_source": "https://veles.gov.mk/downloads/2024/dekemvri/Integriran%20lokalen%20razvoen%20plan%20Veles%202024%202027.pdf#page=103",
+    "sources": [
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=32&id=3&limit=9&limitstart=9&option=com_content&task=blogcategory",
+      "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=2537",
+      "https://veles.gov.mk/downloads/2024/dekemvri/Integriran%20lokalen%20razvoen%20plan%20Veles%202024%202027.pdf#page=103"
+    ]
   },
   "mk-vevchani-nicholas": {
     "phones": [

@@ -5086,6 +5086,96 @@
         "No separate liturgically active dedication was established for the crypt of the Zvornik cathedral. This lead is not part of the packet.",
         "Čelopek's three parishes share one worship location of Saint Marina and the distinct filial church in Cer, which belongs to Second Parish."
       ]
+    },
+    "ba-zvornik-tuzla-ugljevik-janja-contacts": {
+      "country": "BA",
+      "checked": "2026-12-16",
+      "deanery": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko",
+      "updates": 20,
+      "new_rows": [
+        "ba-sr-zt-ugljevik-janja-deanery"
+      ],
+      "distinct_phones": 32,
+      "distinct_emails": 17,
+      "notes": [
+        "The official deanery introduction retains a count of 18 parishes, but its live directory links to 19 profiles after the addition of Second Patkovača. All 19 appear under this deanery and already have stable parish IDs.",
+        "Tavna Parish uses Tavna Monastery's Holy Trinity church. The parish contact and postal address are individually sourced from its direct profile, live after the 2026 assignment of Fr Mladen Jović. The institutional monastery phone and precise site address are separate fields on the monastery row from its own diocesan profile.",
+        "Dragaljevac Parish uses the church at Dragaljevac Monastery, already independently listed and contacted. No additional parish church was inferred.",
+        "The North Ugljevik parish profile's email contains Cyrillic о U+043E in a gmail.com username. The malformed address is held rather than repairing an unverified address.",
+        "The Second Ugljevik office profile combines Vidovdanska 4, Ugljevik with Bijeljina's 76300 code, so the street and city are recorded without the conflicting postal code.",
+        "The diocesan deanery roster directly publishes the same cell and email contact as First Ugljevik Parish, which is the current dean's parish. 2025 diocesan coverage confirms Ugljevik deanery meetings, but no separate deanery building address is inferred."
+      ]
+    },
+    "ba-zvornik-tuzla-ugljevik-janja-venues": {
+      "country": "BA",
+      "checked": "2026-12-16",
+      "reviewed_existing": 23,
+      "updates": 21,
+      "new_rows": [
+        "ba-sr-zt-ugljevik-selo-saint-sisoes-church",
+        "ba-sr-zt-tavna-saint-mark-cemetery-chapel",
+        "ba-sr-zt-dragaljevac-saint-nektarios-chapel"
+      ],
+      "distinct_phones": 6,
+      "distinct_emails": 2,
+      "holds": {
+        "ba-sr-zt-parish-376-site-filijalni-hram-hase": {
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/zagonska/filijalni-hram-hase",
+          "second": "https://www.infobijeljina.com/vijesti/kako-je-badnji-dan-obiljezen-u-hasama/",
+          "finding": "The diocese records a church under construction. A 2021 report records a community Christmas Eve gathering in front of the church, without an interior service or clergy. Keep in verified lead ledger until clergy-led worship or consecration is established."
+        },
+        "ba-sr-zt-parish-1539-site-filijalni-hram-stari-ugljevik": {
+          "source": "https://www.eparhijazt.com/eparhija/namjesnistva/ugljevik-sjever-hram-sv-kozme-i-damjana-1-parohija/filijalni-hram-stari-ugljevik",
+          "second": "https://www.rtvbn.com/cirilica/3990555/crkva-brvnara-cuva-od-zaborava-nacin-starinskog-zivota",
+          "third": "https://www.glassrpske.com/cir/novosti/drustvo/vjera-i-masta-utkane-u-rukotvorine-protinice-jelice-tanackovic-iz-ugljevika-foto/417005",
+          "finding": "The parish priest confirms 2014 expropriation of the old Saint Paraskeva church for mining and loss of the congregation's worship space. The replacement is Saint Sisoes of Ugljevik Selo. Preserve legacy ID for history and suppress as an active venue."
+        },
+        "ba-sr-zt-janja-new-settlement-archangel-michael": {
+          "source": "https://www.eparhijazt.com/vijesti/bogosluzena/mitropolit-fotije-osvestao-zemljiste-za-hram-u-novom-naselju-janja",
+          "finding": "The diocese consecrated land only on 10 October 2026. Record as future lead, with no finished site assumed."
+        },
+        "ba-sr-zt-tavna-summer-altar": {
+          "source": "https://bijeljinaturizam.com/lat/mjesta/manastir-tavna/",
+          "second": "https://mrv.ba/lat/clanci/vijesti/poljoprivredno-imanje-manastira-tavna/",
+          "finding": "The permanent outdoor altar is verified, but no service report naming the site specifically. Do not add an inferred separate schedule."
+        }
+      },
+      "notes": [
+        "See the separate parish contact packet for official postal contacts and Tavna's institutional contact. This venue packet intentionally avoids copying office addresses to churches where not expressly verified.",
+        "Bijeljina tourism lists Karađorđeva 93 as the Janja church address and the Diocese lists Karađorđeva 80 as the first parish address. The 2026 feast report identifies the first parish priest as the church rector, enabling direct contact on the venue row.",
+        "Patkovača Resurrection Church holds Divine Liturgy inside the building according to official diocesan worship reports, although construction or finishing work continues in the parish profile. Keep its stable key, remove the obsolete public 'under construction' qualifier from the venue name, and distinguish two parish offices from one worship site.",
+        "The current parish text describes the North Ugljevik Cosmas and Damian Church's construction history. 2025 liturgical reporting confirms worship and Fr Duško as its rector, with two valid direct phones from the parish profile. Its malformed mixed-script Gmail address is held.",
+        "The monasteries' own main temples already serve the Tavna and Dragaljevac parish rows and the monastic organization records. The independent dedicated chapels newly listed are documented active worship sites."
+      ]
+    },
+    "ba-zvornik-tuzla-monastery-closeout": {
+      "country": "BA",
+      "checked": "2026-12-16",
+      "updates": 2,
+      "distinct_phones": 4,
+      "distinct_emails": 1,
+      "direct_sites": 1,
+      "notes": [
+        "Lovnica's current diocesan source names its Saint George dedication, registered postal address and public phone. The Republic of Srpska tourism authority confirms Donji Birač locality. A conflicting private business directory listing was not used.",
+        "Saint Alexander Nevsky Monastery's own current bilingual site and contact page both returned HTTP 200 and published its two Bosnia and Herzegovina phone numbers and institutional email. The diocesan roster separately publishes the local number of the serving priest. An older Viber number superseded by the monastery's own page was not used. The historical Russian church role does not change its current canonical diocesan parent."
+      ]
+    },
+    "ba-dabar-srebrenica-supplement": {
+      "country": "BA",
+      "checked": "2026-12-16",
+      "new_rows": 2,
+      "updates": 2,
+      "notes": [
+        "Dabar-Bosna's 2023 direct article reports reconsecration and a Divine Liturgy at the Nova Kasaba Holy Prophet Elijah Church. This resolves the provisional dedication disagreement from map and municipal summaries. Its current metropolitan is established and the exact subordinate parish is carried as an open lead; use the confirmed deanery as parent.",
+        "The Dabar-Bosna report on the Saint Demetrius chapel names its dedication and exact building, Svetosavski dom at the Milići parish complex. The previously indexing schematism corroborated the filial chapel as distinct from the Saint Nicholas main church. No contact lines were borrowed from the neighboring hall or municipal office.",
+        "The metropolitan's September 2020 antimension announcement explicitly names Olovo Parish under Sokolac-Pale Deanery. 2019 transfer and 2025 active parish feast support the current facts.",
+        "In 2026 the metropolitan names Dušan Spasojević as the Srebrenica-Podrinje dean; the official 2022 coverage places him in Bratunac. The deanery has no published separate direct address or contact on these sources."
+      ],
+      "other_leads": [
+        "Konjević Polje has a registry church organization, but the old church was removed in 2021 and no valid replacement worship site is established. The planned Saint Sava church at Bratunac remains a construction lead.",
+        "Koprivno has a historic association with Jeremići, but the directly sourced modern parish assignment remains unresolved. No reparenting was made.",
+        "No sourced publishable local phone, email or standalone website was located in this bounded follow-up."
+      ]
     }
   }
 }

@@ -1343,6 +1343,15 @@
     ],
     "checked": "2026-12-16"
   },
+  "ba-sr-db-olovo-church-municipality": {
+    "parent": "ba-sr-db-sokolac-pale-deanery",
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/vijest1756.html",
+      "https://www.mitropolijadabrobosanska.org/vijest3115.html",
+      "https://www.mitropolijadabrobosanska.org/vijest1461.html"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-db-skelani-parish": {
     "sources": [
       "https://www.mitropolijadabrobosanska.org/vijest3360.html",
@@ -1380,10 +1389,11 @@
   "ba-sr-db-srebrenica-podrinje-deanery": {
     "sources": [
       "https://www.mitropolijadabrobosanska.org/vijest1461.html",
-      "https://www.mitropolijadabrobosanska.org/vijest3199.html",
-      "https://www.mitropolijadabrobosanska.org/vijest3360.html"
+      "https://www.mitropolijadabrobosanska.org/vijest3280.html",
+      "https://www.mitropolijadabrobosanska.org/2022.html"
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "seat": "Bratunac"
   },
   "ba-sr-db-vojkovici-saint-peter-of-dabar-bosna": {
     "sources": [
@@ -2109,6 +2119,24 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-monastery-manastir-lovnica": {
+    "name": "Lovnica Monastery of Saint George",
+    "local": "Манастир Ловница (Ломница)",
+    "seat": "Donji Birač, Šekovići",
+    "address": "Manastir Lovnica bb, 75450 Šekovići",
+    "phones": [
+      "+387 56 653 063"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-lovnica",
+      "https://turizamrs.org/manastir-lovnica/"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-lovnica"
+    ],
+    "contact_checked": "2026-12-16",
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-monastery-manastir-ozren": {
     "name": "Saint Nicholas Monastery of Ozren",
     "seat": "Kaluđerica, Petrovo",
@@ -2210,6 +2238,32 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-monastery-manastir-sv-aleksandra-nevskog": {
+    "name": "Saint Alexander Nevsky Monastery in Ugljevik",
+    "local": "Манастир Светог Александра Невског",
+    "seat": "Ugljevik",
+    "address": "Ugljevik bb, 76330 Ugljevik",
+    "phones": [
+      "+387 66 939 846",
+      "+387 65 082 531",
+      "+387 65 612 363"
+    ],
+    "emails": [
+      "info@manastirnevski.com"
+    ],
+    "site": "https://manastirnevski.com/",
+    "sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-sv-aleksandra-nevskog",
+      "https://manastirnevski.com/",
+      "https://manastirnevski.com/kontakt/"
+    ],
+    "contact_sources": [
+      "https://manastirnevski.com/kontakt/",
+      "https://www.eparhijazt.com/manastiri/manastir-sv-aleksandra-nevskog"
+    ],
+    "contact_checked": "2026-12-16",
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-monastery-manastir-svete-matrone-moskovske": {
     "name": "Saint Matrona of Moscow Monastery in Ritešić",
     "local": "Манастир Свете Матроне Московске у Ритешићу",
@@ -2299,6 +2353,24 @@
       "https://www.eparhijazt.com/manastiri/manastir-svetog-vasilija-ostroskog"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-monastery-manastir-tavna": {
+    "name": "Tavna Monastery of the Holy Trinity",
+    "local": "Манастир Тавна",
+    "seat": "Banjica, Bijeljina",
+    "address": "Manastir Tavna, 76335 Donja Trnova - Banjica",
+    "phones": [
+      "+387 55 552 455"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-tavna",
+      "https://bijeljinaturizam.com/lat/mjesta/manastir-tavna/"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-tavna"
+    ],
+    "contact_checked": "2026-12-16",
+    "checked": "2026-12-16"
   },
   "ba-sr-zt-parish-101": {
     "name": "Grčica Second Parish of Saint Paraskeva",
@@ -3800,6 +3872,44 @@
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/majevacka"
     ],
     "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-1539": {
+    "parent": "ba-sr-zt-ugljevik-janja-deanery",
+    "name": "Ugljevik North Saints Cosmas and Damian Parish",
+    "local": "Угљевик Сјевер - Храм св. Козме и Дамјана 1. парохија",
+    "seat": "Ugljevik - Sjever",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/ugljevik-sjever-hram-sv-kozme-i-damjana-1-parohija",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Miloša Obilića bb, 76330 Ugljevik",
+    "phones": [
+      "+387 65 532 069",
+      "+387 55 776 075"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/ugljevik-sjever-hram-sv-kozme-i-damjana-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-1539-site-hram-svetih-besrebrenika-kozme-i-damjana-u-ugljeviku-naselje-sjever": {
+    "seat": "Ugljevik - Sjever",
+    "name": "Holy Unmercenaries Cosmas and Damian Church",
+    "local": "Храм Светих бесребреника Козме и Дамјана у Угљевику, насеље Сјевер",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/ugljevik-sjever-hram-sv-kozme-i-damjana-1-parohija",
+      "https://www.eparhijazt.com/sr/news/vijesti-iz-eparhije/bogosluzenja/8030.mitropolit-fotije-na-hramovnoj-slavi-u-ugljeviku-sjever-moramo-da-cuvamo-pravoslavlje.html"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 532 069",
+      "+387 55 776 075"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/ugljevik-sjever-hram-sv-kozme-i-damjana-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
   },
   "ba-sr-zt-parish-154": {
     "name": "Osinja Parish",
@@ -8386,6 +8496,605 @@
     ],
     "checked": "2026-12-16"
   },
+  "ba-sr-zt-parish-369": {
+    "parent": "ba-sr-zt-ugljevik-janja-deanery",
+    "name": "Glavičice Parish",
+    "local": "Главичичка",
+    "seat": "Glavičice",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/glavicicka",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Glavičice 33, 76318 Glavičice",
+    "phones": [
+      "+387 66 314 008",
+      "+387 55 551 193"
+    ],
+    "emails": [
+      "tanackovicrade@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/glavicicka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-369-site-filijalni-hram-groblje-glavicice": {
+    "seat": "Glavičice",
+    "name": "Holy Archangel Gabriel Cemetery Church",
+    "local": "Храм Светог архангела Гаврила на гробљу у Главичицама",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/glavicicka/filijalni-hram-groblje-glavicice",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/glavicicka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-369-site-filijalni-hram-groblje-ruhotina": {
+    "seat": "Ruhotina",
+    "name": "Saint Stephen the Protomartyr Cemetery Church",
+    "local": "Храм Светог архиђакона и првомученика Стефана на гробљу у Рухотини",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/glavicicka/filijalni-hram-groblje-ruhotina",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/glavicicka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-369-site-hram-rodjenja-presvete-bogorodice-u-glavicicama": {
+    "seat": "Glavičice",
+    "name": "Nativity of the Mother of God Church",
+    "local": "Храм Рођења Пресвете Богородице у Главичицама",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/glavicicka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-371": {
+    "parent": "ba-sr-zt-ugljevik-janja-deanery",
+    "name": "Gornje Zabrđe Parish",
+    "local": "Горњозабрђска",
+    "seat": "Gornje Zabrđe",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/gornjozabrdjska",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Gornje Zabrđe 525, 76333 Gornje Zabrđe",
+    "phones": [
+      "+387 65 404 740"
+    ],
+    "emails": [
+      "zoran.mihajlovic18@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/gornjozabrdjska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-371-site-hram-svetoga-proroka-ilije-u-gornjem-zabrdju": {
+    "seat": "Gornje Zabrđe",
+    "name": "Holy Prophet Elijah Church",
+    "local": "Храм Светога пророка Илије у Горњем Забрђу",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/gornjozabrdjska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-373": {
+    "parent": "ba-sr-zt-ugljevik-janja-deanery",
+    "name": "Donje Zabrđe Parish",
+    "local": "Доњозабрђска",
+    "seat": "Donje Zabrđe",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/donjozabrdjska",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Donje Zabrđe 71, 76333 Donje Zabrđe",
+    "phones": [
+      "+387 66 819 783",
+      "+387 55 771 539"
+    ],
+    "emails": [
+      "sojicigor@rambler.ru"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/donjozabrdjska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-373-site-filijalni-hram-ugljevicka-obrijez": {
+    "seat": "Ugljevička Obrijež",
+    "name": "Nativity of Saint John the Baptist Church",
+    "local": "Храм Рођења Светог Јована Крститеља у Угљевичкој Обријежи",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/donjozabrdjska/filijalni-hram-ugljevicka-obrijez",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/donjozabrdjska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-373-site-hram-svetih-apostola-petra-i-pavla-u-donjem-zabrdju": {
+    "seat": "Donje Zabrđe",
+    "name": "Holy Apostles Peter and Paul Church",
+    "local": "Храм Светих апостола Петра и Павла у Доњем Забрђу",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/donjozabrdjska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-375": {
+    "parent": "ba-sr-zt-ugljevik-janja-deanery",
+    "name": "Dragaljevac Parish",
+    "local": "Драгаљевачка",
+    "seat": "Gornji Dragaljevac",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/dragaljevacka",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Gornji Dragaljevac 65, 76323 Dragaljevac",
+    "phones": [
+      "+387 55 373 437"
+    ],
+    "emails": [
+      "slazo296@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/dragaljevacka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-376": {
+    "parent": "ba-sr-zt-ugljevik-janja-deanery",
+    "name": "Zagoni Parish",
+    "local": "Загонска",
+    "seat": "Zagoni",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/zagonska",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Zagoni 28, 76316 Zagoni",
+    "phones": [
+      "+387 65 277 527",
+      "+387 55 325 274"
+    ],
+    "emails": [
+      "tomic.dragan1976@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/zagonska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-376-site-hram-svetog-velikomucenika-prokopija-u-zagonima": {
+    "seat": "Zagoni",
+    "name": "Saint Procopius Church",
+    "local": "Храм Светог великомученика Прокопија у Загонима",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/zagonska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-378": {
+    "parent": "ba-sr-zt-ugljevik-janja-deanery",
+    "name": "First Janja Holy Prophet Elijah Parish",
+    "local": "Јања - Храм св. пророка Илије 1. парохија",
+    "seat": "Janja",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/janja-hram-sv-proroka-ilije-1-parohija",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Karađorđeva 80, 76316 Janja",
+    "phones": [
+      "+387 66 948 671",
+      "+387 55 544 264"
+    ],
+    "emails": [
+      "drazen_s@mail.ru"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/janja-hram-sv-proroka-ilije-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-378-site-hram-svetog-proroka-ilije-u-janji": {
+    "seat": "Janja",
+    "name": "Holy Prophet Elijah Church",
+    "local": "Храм Светог пророка Илије у Јањи",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/janja-hram-sv-proroka-ilije-1-parohija",
+      "https://www.eparhijazt.com/vijesti/bogosluzena/hramovna-slava-i-osvecenje-freskopisa-u-janji",
+      "https://bijeljinaturizam.com/lat/planiraj-posjetu/tema/vjerska-bastina/"
+    ],
+    "checked": "2026-12-16",
+    "address": "Karađorđeva 93, Janja",
+    "phones": [
+      "+387 55 544 264",
+      "+387 66 948 671"
+    ],
+    "emails": [
+      "drazen_s@mail.ru"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/janja-hram-sv-proroka-ilije-1-parohija",
+      "https://bijeljinaturizam.com/lat/planiraj-posjetu/tema/vjerska-bastina/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-379": {
+    "parent": "ba-sr-zt-ugljevik-janja-deanery",
+    "name": "Second Janja Holy Prophet Elijah Parish",
+    "local": "Јања - Храм св. пророка Илије 2. парохија",
+    "seat": "Janja",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/janja-hram-sv-proroka-ilije-2-parohija",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Bijeljinska 91a, 76316 Janja",
+    "phones": [
+      "+387 65 305 119"
+    ],
+    "emails": [
+      "spajkanovic@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/janja-hram-sv-proroka-ilije-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-380": {
+    "parent": "ba-sr-zt-ugljevik-janja-deanery",
+    "name": "Ljeskovac Parish",
+    "local": "Љесковачка",
+    "seat": "Ljeskovac",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/ljeskovacka",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Ljeskovac 37, 76316 Janja",
+    "phones": [
+      "+387 65 661 660",
+      "+387 55 389 214"
+    ],
+    "emails": [
+      "o.milijan@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/ljeskovacka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-380-site-hram-svete-velikomucenice-marine-u-ljeskovcu": {
+    "seat": "Ljeskovac",
+    "name": "Saint Marina Church",
+    "local": "Храм Свете великомученице Марине у Љесковцу",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/ljeskovacka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-381": {
+    "parent": "ba-sr-zt-ugljevik-janja-deanery",
+    "name": "Modran-Čengić Parish",
+    "local": "Модранско-ченгићка",
+    "seat": "Modran",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/modransko-cengicka",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 951 104"
+    ],
+    "emails": [
+      "svetislavpejcic1@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/modransko-cengicka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-381-site-filijalni-hram-modran": {
+    "seat": "Modran",
+    "name": "Holy Apostles Peter and Paul Church",
+    "local": "Храм Светих апостола Петра и Павла у Модрану",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/modransko-cengicka/filijalni-hram-modran",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/modransko-cengicka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-381-site-hram-svetog-jovana-krstitelja-u-cengicu": {
+    "seat": "Čengić",
+    "name": "Saint John the Baptist Church",
+    "local": "Храм Светог Јована Крститеља у Ченгићу",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/modransko-cengicka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-383": {
+    "parent": "ba-sr-zt-ugljevik-janja-deanery",
+    "name": "First Patkovača Resurrection Parish",
+    "local": "Патковача - Храм Васкрсења Господњег 1. парохија",
+    "seat": "Patkovača",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/patkovaca-hram-vaskrsenja-gospodnjeg-1-parohija",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Patkovača bb, 76315 Patkovača",
+    "phones": [
+      "+387 65 963 351"
+    ],
+    "emails": [
+      "stefanerakovic@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/patkovaca-hram-vaskrsenja-gospodnjeg-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-383-site-hram-vaskrsenja-gospodnjeg-u-patkovaci-u-izgradnji": {
+    "seat": "Patkovača",
+    "name": "Resurrection of the Lord Church",
+    "local": "Храм Васкрсења Господњег у Патковачи",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/patkovaca-hram-vaskrsenja-gospodnjeg-1-parohija",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/patkovacka-hram-vaskrsenja-gospodnjeg-2-parohija",
+      "https://eparhijazt.com/sr/news/vijesti-iz-eparhije/vijesti-iz-vjeronauke/6358.priziv-svetog-duha-u-patkovaci.html"
+    ],
+    "checked": "2026-12-16",
+    "rank": "Church"
+  },
+  "ba-sr-zt-parish-384": {
+    "parent": "ba-sr-zt-ugljevik-janja-deanery",
+    "name": "Pučile Parish",
+    "local": "Пучиљанска",
+    "seat": "Pučile, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/puciljanska",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Pučile, Brdo 4, 76300 Bijeljina",
+    "phones": [
+      "+387 65 647 554"
+    ],
+    "emails": [
+      "milantopic71@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/puciljanska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-384-site-hram-svetih-pravednih-joakima-i-ane-u-pucilama": {
+    "seat": "Pučile, Bijeljina",
+    "name": "Saints Joachim and Anna Church",
+    "local": "Храм Светих праведних Јоакима и Ане у Пучилама",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/puciljanska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-385": {
+    "parent": "ba-sr-zt-ugljevik-janja-deanery",
+    "name": "Suvo Polje Parish",
+    "local": "Сувопољска",
+    "seat": "Suvo Polje",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/suvopoljska",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Suvo Polje 437, 76321 Suvo Polje",
+    "phones": [
+      "+387 65 713 731",
+      "+387 55 243 644"
+    ],
+    "emails": [
+      "sretenmicic@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/suvopoljska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-385-site-hram-vaznesenja-gospodnjeg-u-suvom-polju": {
+    "seat": "Suvo Polje, Bijeljina",
+    "name": "Ascension of the Lord Church",
+    "local": "Храм Вазнесења Господњег у Сувом Пољу",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/suvopoljska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-386": {
+    "parent": "ba-sr-zt-ugljevik-janja-deanery",
+    "name": "Tavna Parish",
+    "local": "Тавњанска",
+    "seat": "Banjica, Bijeljina",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/tavnjanska",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Manastir Tavna, 76300 Bijeljina",
+    "phones": [
+      "+387 65 429 608",
+      "+387 55 552 540"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/tavnjanska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-387": {
+    "parent": "ba-sr-zt-ugljevik-janja-deanery",
+    "name": "Trnova Parish",
+    "local": "Трновска",
+    "seat": "Donja Trnova",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/trnovska",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Donja Trnova 148, 76333 Donja Trnova",
+    "phones": [
+      "+387 65 614 204",
+      "+387 55 552 702"
+    ],
+    "emails": [
+      "saramarko@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/trnovska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-387-site-filijalni-hram-gornja-trnova": {
+    "seat": "Gornja Trnova",
+    "name": "Saint Marina Church",
+    "local": "Храм Свете великомученице Марине у Горњој Трнови",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/trnovska/filijalni-hram-gornja-trnova",
+      "https://eparhijazt.com/sr/news/vijesti-iz-eparhije/8522.bratski-sastanak-svestenstva-arhijerejskog-namjesnistva-ugljevicko-janjskog.html"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-387-site-hram-svetih-apostola-petra-i-pavla-u-donjoj-trnovi": {
+    "seat": "Donja Trnova",
+    "name": "Holy Apostles Peter and Paul Church",
+    "local": "Храм Светих апостола Петра и Павла у Доњој Трнови",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/trnovska"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-389": {
+    "parent": "ba-sr-zt-ugljevik-janja-deanery",
+    "name": "Tutnjevac Parish",
+    "local": "Тутњевачка",
+    "seat": "Tutnjevac",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/tutnjevacka",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko"
+    ],
+    "checked": "2026-12-16",
+    "address": "76333 Tutnjevac",
+    "phones": [
+      "+387 65 630 778",
+      "+387 55 799 114"
+    ],
+    "emails": [
+      "slavomirradjen130@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/tutnjevacka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-389-site-filijalni-hram-puskovac": {
+    "seat": "Puškovac",
+    "name": "Nativity of the Mother of God Church",
+    "local": "Храм Рођења Пресвете Богородице у Пушковцу",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/tutnjevacka/filijalni-hram-puskovac",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/tutnjevacka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-389-site-hram-pokrova-presvete-bogorodice-u-tutnjevcu": {
+    "seat": "Tutnjevac",
+    "name": "Protection of the Mother of God Church",
+    "local": "Храм Покрова Пресвете Богородице у Тутњевцу",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/tutnjevacka"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-391": {
+    "parent": "ba-sr-zt-ugljevik-janja-deanery",
+    "name": "First Ugljevik Saint Paraskeva Parish",
+    "local": "Угљевик - Храм Свете Петке 1. парохија",
+    "seat": "Ugljevik",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/ugljevik-hram-svete-petke-1-parohija",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Patrijarha Pavla 2, 76330 Ugljevik",
+    "phones": [
+      "+387 65 916 500",
+      "+387 55 773 001"
+    ],
+    "emails": [
+      "tesicaleksandar@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/ugljevik-hram-svete-petke-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-391-site-hram-prepodobne-mati-paraskeve-svete-petke-u-ugljeviku": {
+    "seat": "Ugljevik",
+    "name": "Saint Paraskeva Church",
+    "local": "Храм Преподобне мати Параскеве - Свете Петке у Угљевику",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/ugljevik-hram-svete-petke-1-parohija",
+      "https://www.spc.rs/sr/news/iz-zivota-crkve/-/18194.slava-hrama-i-optinve-u-ugljeviku.html",
+      "https://www.eparhijazt.com/vijesti/prijemi-i-posjete/bratski-sastanak-ugljevicko-janjskog-namesnistva"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 916 500",
+      "+387 55 773 001"
+    ],
+    "emails": [
+      "tesicaleksandar@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/ugljevik-hram-svete-petke-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-392": {
+    "parent": "ba-sr-zt-ugljevik-janja-deanery",
+    "name": "Second Ugljevik Saint Paraskeva Parish",
+    "local": "Угљевик - Храм Свете Петке 2. парохија",
+    "seat": "Ugljevik",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/ugljevik-hram-svete-petke-2-parohija",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Vidovdanska 4, Ugljevik",
+    "phones": [
+      "+387 65 916 891",
+      "+387 55 420 705"
+    ],
+    "emails": [
+      "miladin.krsic@live.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/ugljevik-hram-svete-petke-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-392-site-filijalni-hram-mezgraja": {
+    "seat": "Mezgraja, Ugljevik",
+    "name": "Translation of the Relics of Saint Stephen Church",
+    "local": "Храм Светог архиђакона Стефана у Мезграји код Угљевика",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/ugljevik-hram-svete-petke-2-parohija/filijalni-hram-mezgraja",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/ugljevik-hram-svete-petke-2-parohija"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-zt-parish-40": {
     "name": "Amajlije Parish",
     "local": "Амајлијска",
@@ -9256,6 +9965,28 @@
     ],
     "contact_sources": [
       "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/derventa-saborni-hram-uspenja-presvete-bogorodice-4-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-4883": {
+    "parent": "ba-sr-zt-ugljevik-janja-deanery",
+    "name": "Second Patkovača Resurrection Parish",
+    "local": "Патковача - Храм Васкрсења Господњег 2. парохија",
+    "seat": "Patkovača",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/patkovacka-hram-vaskrsenja-gospodnjeg-2-parohija",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko"
+    ],
+    "checked": "2026-12-16",
+    "address": "Patkovača bb, 76315 Patkovača",
+    "phones": [
+      "+387 66 084 971"
+    ],
+    "emails": [
+      "nikolaceketic@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-ugljevicko-janjsko/patkovacka-hram-vaskrsenja-gospodnjeg-2-parohija"
     ],
     "contact_checked": "2026-12-16"
   },

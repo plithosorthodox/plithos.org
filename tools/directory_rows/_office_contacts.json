@@ -3166,10 +3166,23 @@
       "ბოლნისი ცალკე ეპარქიად გამოყოფა 1995 წელს წმიდა სინოდის გადაწყვეტილების საფუძველზე მოხდა. იმ დროიდან მას ბოლნისისა და დმანისის ეპარქია ეწოდა."
     ],
     "sources": [
-      "https://patriarchate.ge/",
-      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
-      "https://orthodoxy.ge/tsnobarebi/eparqiebi/bolnisi.htm"
-    ]
+      "https://patriarchate.ge/sinodi/member/33",
+      "https://patriarchate.ge/eparchs/32"
+    ],
+    "address": [
+      "საკათედრო ტაძარი",
+      "ბოლნისი",
+      "Georgia"
+    ],
+    "address_source": "https://patriarchate.ge/sinodi/member/33",
+    "phones": [
+      "+995 599 00 30 03"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://patriarchate.ge/sinodi/member/33"
+    ],
+    "checked": "2026-12-16"
   },
   "ge-borjomi": {
     "founded": [
@@ -3318,10 +3331,17 @@
       "მარნეულისა და ჰუჯაბის ეპარქია"
     ],
     "sources": [
-      "https://patriarchate.ge/",
-      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
-      "https://tabula.ge/ge/news/556903-sakartvelos-sapatriarkom-sinodis-skhdomis-okmi"
-    ]
+      "https://patriarchate.ge/sinodi/member/42",
+      "https://patriarchate.ge/eparchs/39"
+    ],
+    "phones": [
+      "+995 599 67 67 93"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://patriarchate.ge/sinodi/member/42"
+    ],
+    "checked": "2026-12-16"
   },
   "ge-martqopi": {
     "founded": [

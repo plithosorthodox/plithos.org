@@ -86,7 +86,80 @@ ROWS = [
     },
 ]
 
-EXPECTED = 4
+# Published diocesan assignments and public parish contacts.
+NEW_WORSHIP_ROWS = [{'id': 'vn-ru-da-nang-transfiguration',
+  'parent': 'vn-ru-vietnam-deanery',
+  'country': 'VN',
+  'kind': 'parish',
+  'rank': 'Parish',
+  'seat': 'Da Nang',
+  'name': 'Transfiguration of the Lord Parish in Da Nang',
+  'local': 'Приход в честь Преображения Господня в городе Дананг',
+  'dedication': 'The Transfiguration of the Lord',
+  'founded': ['The founding parish assembly took place in December 2026 under Metropolitan Pavel '
+              'of Manila and Hanoi.'],
+  'sources': ['https://phvieparchy.org/en/archpastoral-ministry/novyj-prihod-vo-vetname/',
+              'https://phvieparchy.org/ru/archpastoral-ministry/bozhestvennaya-liturgiya-v-nyachange/'],
+  'checked': '2026-12-16'}]
+DEANERY_ROWS = [{'id': 'vn-ru-vietnam-deanery',
+  'parent': 'ru-philippines-and-vietnam',
+  'country': 'VN',
+  'seat': 'Hanoi',
+  'name': 'Deanery of Vietnam',
+  'local': 'Вьетнамское благочиние',
+  'kind': 'diocese',
+  'rank': 'Deanery',
+  'emails': ['mi4475@mail.ru'],
+  'sources': ['https://phvieparchy.org/en/priesthood/',
+              'https://phvieparchy.org/ru/priesthood/',
+              'https://phvieparchy.org/ru/homilies/baptism-in-the-pacific-ocean/'],
+  'contact_sources': ['https://phvieparchy.org/en/priesthood/'],
+  'checked': '2026-12-16',
+  'contact_checked': '2026-12-16'}]
+CONTACT_AND_PARENT_REVIEW = {'vn-ru-hanoi-saint-xenia': {'parent': 'vn-ru-vietnam-deanery',
+                             'checked': '2026-12-16',
+                             'address': ['Trung tâm Khoa học và Văn hóa Nga tại Hà Nội',
+                                         '501 Kim Mã, Hà Nội'],
+                             'phones': ['+79129994475'],
+                             'emails': ['mi4475@mail.ru'],
+                             'contact_sources': ['https://phvieparchy.org/ru/contacts/',
+                                                 'https://phvieparchy.org/en/priesthood/'],
+                             'contact_checked': '2026-12-16',
+                             'sources': ['https://phvieparchy.org/ru/parish-news/pasha-v-hanoe-2/',
+                                         'https://www.is.vnu.edu.vn/hop-tac-phat-trien/doi-tac-nuoc-ngoai/co-quan-doanh-nghiep-doi-tac-quoc-te/',
+                                         'https://phvieparchy.org/ru/archpastoral-ministry/mitropolit-pavel-sovershil-liturgiyu-v-hanoe/']},
+ 'vn-ru-nha-trang-saint-nicholas': {'parent': 'vn-ru-vietnam-deanery',
+                                    'checked': '2026-12-16',
+                                    'phones': ['+79129994475'],
+                                    'emails': ['mi4475@mail.ru'],
+                                    'contact_sources': ['https://phvieparchy.org/ru/contacts/',
+                                                        'https://phvieparchy.org/en/priesthood/'],
+                                    'contact_checked': '2026-12-16'},
+ 'vn-ru-vung-tau-kazan-icon': {'parent': 'vn-ru-vietnam-deanery',
+                               'checked': '2026-12-16',
+                               'phones': ['+79114265200'],
+                               'emails': ['rsvaug@gmail.com'],
+                               'contact_sources': ['https://phvieparchy.org/ru/contacts/',
+                                                   'https://phvieparchy.org/en/priesthood/'],
+                               'contact_checked': '2026-12-16'},
+ 'vn-ru-ho-chi-minh-intercession': {'parent': 'vn-ru-vietnam-deanery',
+                                    'checked': '2026-12-16',
+                                    'address': ['40 Đường Số 4, Làng Báo Chí',
+                                                'Khu phố 3, Hồ Chí Minh'],
+                                    'phones': ['+79114265200'],
+                                    'emails': ['rsvaug@gmail.com'],
+                                    'contact_sources': ['https://phvieparchy.org/ru/contacts/',
+                                                        'https://phvieparchy.org/en/priesthood/'],
+                                    'contact_checked': '2026-12-16',
+                                    'sources': ['https://phvieparchy.org/ru/contacts/',
+                                                'https://phvieparchy.org/en/priesthood/',
+                                                'https://phvieparchy.org/en/parish-news/pokrov-presvyatoj-bogorodiczy-5/']}}
+
+for row in ROWS:
+    row.update(CONTACT_AND_PARENT_REVIEW.get(row["id"], {}))
+ROWS = DEANERY_ROWS + ROWS + NEW_WORSHIP_ROWS
+
+EXPECTED = 6
 ENGLISH_NAMES = {row["id"]: row["name"] for row in ROWS}
 ENGLISH_SEATS = {row["seat"]: row["seat"] for row in ROWS}
 FORBIDDEN_FIELDS = {
@@ -129,6 +202,7 @@ def clean(source):
 def build():
     rows = []
     seen = set()
+    branch_parents = {PARENT}
     for source in ROWS:
         row = clean(source)
         row_id = row.get("id")
@@ -136,13 +210,14 @@ def build():
             raise ValueError("duplicate or missing id: %s" % row_id)
         if not re.fullmatch(r"[a-z0-9-]+", row_id):
             raise ValueError("%s is not a stable ASCII id" % row_id)
-        if row.get("parent") != PARENT or row.get("country") != "VN":
+        if row.get("parent") not in branch_parents or row.get("country") != "VN":
             raise ValueError("%s is grouped outside Vietnam" % row_id)
-        if row.get("kind") != "parish" or row.get("rank") != "Parish":
+        if (row.get("kind"), row.get("rank")) not in {("diocese", "Deanery"), ("parish", "Parish")}:
             raise ValueError("%s has an unsupported kind or rank" % row_id)
         if not row.get("name") or not row.get("local"):
             raise ValueError("%s lacks a usable official identity" % row_id)
         seen.add(row_id)
+        branch_parents.add(row_id)
         rows.append(row)
     if len(rows) != EXPECTED:
         raise ValueError("Vietnam must publish exactly %d rows" % EXPECTED)
@@ -172,7 +247,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("Vietnam: 4 current bodies under 1 canonical branch")
+    print(f'Vietnam: {len(payloads[PARENT]["rows"])} current bodies under 1 canonical branch')
     return 0
 
 

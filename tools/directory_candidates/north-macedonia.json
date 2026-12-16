@@ -1102,6 +1102,259 @@
           ]
         }
       ]
+    },
+    "mk-povardarie-phones-venues": {
+      "checked": "2026-12-16",
+      "region": "Povardarie Diocese",
+      "method": "Current published eparchial switchboard and worship registers verify the seven church landlines. Clergy contacts are used where the diocesan role roster identifies the same office or church. Visitor locators come from the named civic or address source.",
+      "contact_review": [
+        {
+          "id": "mk-gevgelija-ascension",
+          "sources": [
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=99999999&contact_id=22&option=com_contact&task=view",
+            "https://abv.mk/gevgelija/crkvi-pravoslavni",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=367&Itemid=55"
+          ]
+        },
+        {
+          "id": "mk-gevgelija-cyril-methodius",
+          "sources": [
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=99999999&contact_id=21&option=com_contact&task=view",
+            "https://abv.mk/gevgelija/crkvi-pravoslavni",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=367&Itemid=55"
+          ]
+        },
+        {
+          "id": "mk-veles-panteleimon-cathedral",
+          "sources": [
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=99999999&contact_id=16&option=com_contact&task=view",
+            "https://abv.mk/biz/sv-pantelejmon-veles",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35&Itemid=46"
+          ]
+        },
+        {
+          "id": "mk-demir-kapija-dormition",
+          "sources": [
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=99999999&contact_id=20&option=com_contact&task=view",
+            "https://wbprojects-mtc.mk/wp-content/uploads/2021/12/3.%D0%97%D0%A1%D0%A3%D0%96%D0%A1%D0%90_ESMP-Checklist-Demir-Kapija_MK_.pdf#page=45",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=376&Itemid=55"
+          ]
+        },
+        {
+          "id": "mk-negotino-athanasius",
+          "sources": [
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=99999999&contact_id=19&option=com_contact&task=view",
+            "https://www.abv.mk/details/sv-atanasija-negotino",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=36&Itemid=46"
+          ]
+        },
+        {
+          "id": "mk-kavadarci-demetrius-cathedral",
+          "sources": [
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=99999999&contact_id=18&option=com_contact&task=view",
+            "https://povrzise.mk/dejnost/crkvi/kavadarci",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=36&Itemid=46"
+          ]
+        },
+        {
+          "id": "mk-veles-dormition",
+          "sources": [
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=99999999&contact_id=17&option=com_contact&task=view",
+            "https://abv.mk/veles/crkvi-pravoslavni",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35&Itemid=46"
+          ]
+        },
+        {
+          "id": "mk-povardarie-veles-deanery",
+          "sources": [
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=61",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=category&sectionid=8&id=20&Itemid=46"
+          ]
+        },
+        {
+          "id": "mk-povardarie-kavadarci-deanery",
+          "sources": [
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=36",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=62",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=category&sectionid=8&id=20&Itemid=46"
+          ]
+        },
+        {
+          "id": "mk-veles-john-baptist",
+          "sources": [
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=61",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35&Itemid=46"
+          ]
+        },
+        {
+          "id": "mk-veles-cosmas-damian-hospital",
+          "sources": [
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=61",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35&Itemid=46"
+          ]
+        },
+        {
+          "id": "mk-veles-elijah-ridot-monastery",
+          "sources": [
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=61",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35&Itemid=46"
+          ]
+        },
+        {
+          "id": "mk-veles-demetrius-monastery",
+          "sources": [
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=61",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35&Itemid=46"
+          ]
+        },
+        {
+          "id": "mk-bashino-selo-parish",
+          "sources": [
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=35",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=61",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=category&sectionid=8&id=20&Itemid=46"
+          ]
+        },
+        {
+          "id": "mk-kavadarci-petka",
+          "sources": [
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=36",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=62",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=36&Itemid=46"
+          ]
+        },
+        {
+          "id": "mk-vatasha-parish",
+          "sources": [
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=36",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=62",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=category&sectionid=8&id=20&Itemid=46"
+          ]
+        },
+        {
+          "id": "mk-timjanik-parish",
+          "sources": [
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=36",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=62",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=category&sectionid=8&id=20&Itemid=46"
+          ]
+        },
+        {
+          "id": "mk-bogdanci-parish",
+          "sources": [
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=34",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=63",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=category&sectionid=8&id=20&Itemid=46"
+          ]
+        },
+        {
+          "id": "mk-miravci-parish",
+          "sources": [
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=34",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=63",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=category&sectionid=8&id=20&Itemid=46"
+          ]
+        },
+        {
+          "id": "mk-pirava-parish",
+          "sources": [
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=34",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=63",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=category&sectionid=8&id=20&Itemid=46"
+          ]
+        },
+        {
+          "id": "mk-povardarie-gevgelija-deanery",
+          "sources": [
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=34",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=99999999&contact_id=22&option=com_contact&task=view",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=category&sectionid=8&id=20&Itemid=46"
+          ]
+        },
+        {
+          "id": "mk-vetersko-john-baptist-monastery",
+          "sources": [
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=32&id=3&limit=9&limitstart=9&option=com_content&task=blogcategory",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=2537",
+            "https://veles.gov.mk/downloads/2024/dekemvri/Integriran%20lokalen%20razvoen%20plan%20Veles%202024%202027.pdf#page=103"
+          ]
+        }
+      ],
+      "new_site_review": [
+        {
+          "id": "mk-veles-agathangel-bitola",
+          "parent": "mk-povardarie-veles-deanery",
+          "country": "MK",
+          "kind": "parish",
+          "rank": "Church",
+          "name": "Saint Agathangel of Bitola Church in Veles",
+          "local": "Храм Свети Агатангел Битолски",
+          "seat": "Veles",
+          "checked": "2026-12-16",
+          "sources": [
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=32&id=3&limit=13&limitstart=52&option=com_content&task=blogcategory",
+            "https://koe.mk/novosti/vesti/nedela-na-samarijankata/",
+            "https://lighthousedirectory.org/veles-mkd/index.html"
+          ],
+          "address": [
+            "Прохор Пчињски",
+            "Велес"
+          ],
+          "address_source": "https://lighthousedirectory.org/veles-mkd/index.html"
+        },
+        {
+          "id": "mk-ivankovci-holy-trinity",
+          "parent": "mk-povardarie-veles-deanery",
+          "country": "MK",
+          "kind": "parish",
+          "rank": "Church",
+          "name": "Holy Trinity Church in Ivankovci",
+          "local": "Храм Света Троица",
+          "seat": "Ivankovci",
+          "checked": "2026-12-16",
+          "sources": [
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=32&id=3&limit=4&limitstart=120&option=com_content&task=blogcategory",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=2090"
+          ]
+        },
+        {
+          "id": "mk-mrezhichko-apostle-peter",
+          "parent": "mk-povardarie-kavadarci-deanery",
+          "country": "MK",
+          "kind": "parish",
+          "rank": "Church",
+          "name": "Saint Apostle Peter Church in Mrezhichko",
+          "local": "Храм Свети апостол Петар",
+          "seat": "Mrezhichko",
+          "checked": "2026-12-16",
+          "sources": [
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?Itemid=32&id=3&limit=13&limitstart=52&option=com_content&task=blogcategory",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=36"
+          ]
+        }
+      ],
+      "held": [
+        {
+          "name": "Saint Panteleimon Church in Huma",
+          "detail": "Municipal tourism sources identify a building and village festivities. Eparchial affiliation and current full liturgical services have not been found.",
+          "sources": [
+            "https://www.gevgelija-tourism.mk/istrazuvanje-na-potekloto/crkvi-i-manastiri/"
+          ]
+        },
+        {
+          "name": "Current clerical assignments with conflicting biographies",
+          "detail": "Published older titles and former appointments are not taken as a second current parish contact. Cathedral and church landlines take precedence where available.",
+          "sources": [
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=34",
+            "https://www.povardarska-eparhija.org.mk/pe/index.php?option=com_content&task=view&id=63"
+          ]
+        }
+      ]
     }
   }
 }

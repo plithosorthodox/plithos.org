@@ -7,7 +7,7 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 439,
+    "total": 466,
     "contacts": 0,
     "ge-zugdidi": 50,
     "ge-poti": 13,
@@ -18,7 +18,9 @@
     "ge-chiatura": 99,
     "ge-manglisi": 15,
     "ge-martqopi": 7,
-    "ge-rustavi": 14
+    "ge-rustavi": 14,
+    "ge-marneuli": 11,
+    "ge-bolnisi": 16
   },
   "candidates": [
     {
@@ -965,6 +967,136 @@
         {
           "candidate": "Former fixed contact numbers, Rustvelli historical microsite",
           "evidence": "The monastery roster's old 8(24) fixed lines are not in current sources; do not normalize or republish them as current. The old Rustvelli Yolasite is associated with a former bishop and lacks contemporary eparchy confirmation."
+        }
+      ]
+    },
+    "ge-marneuli": {
+      "v": 1,
+      "parent": "ge-marneuli",
+      "checked": "2026-12-16",
+      "packets": [
+        "ge-marneuli-first-ready.json",
+        "ge-marneuli-second-ready.json"
+      ],
+      "scope": "Georgian Orthodox Eparchy of Marneuli and Hujabi, principally named 2025 civil operating sites with 2017 municipal visitor landmarks or other current sources.",
+      "summary": "11 verified worship venues, 8 exact addresses or visitor landmarks, and 1 currently published eparchy mobile. Bishop profile supplies an office contact and city but no street. The separate eparchy public secretary page is blank. No separate current parish phone, email or independent parish website was verified.",
+      "sources": [
+        "https://marneulifm.ge/az/xeberler/article/93673-marneulshi-10-eklesias-meriam-saaghdgomo-nobathi-4-064-larad-sheudzina",
+        "https://patriarchate.ge/sinodi/member/42",
+        "https://marneuli.gov.ge/images/sakrebulo/samartlebrivi.aqtebi/gankargulebebi/2017/2017.08.07-60-66/2017.08.07-65-gankarguleba.pdf#page=22",
+        "https://marneuli.gov.ge/images/sakrebulo/samartlebrivi.aqtebi/gankargulebebi/2017/2017.08.07-60-66/2017.08.07-65-gankarguleba.pdf#page=24"
+      ],
+      "reconciliations": [
+        {
+          "place": "Marneuli cathedral",
+          "decision": "Holy Synod event, service reporting and current maps identify Saint King David the Builder Cathedral. Yandex puts the named cathedral at Pirosmani Street 1. A municipal budget has a garbled Saint John Baptist reference at Pirosmani 2, possibly reused text from the Marghveti and Ubisa budget, so no second site or parent headquarters street was inferred."
+        },
+        {
+          "place": "Saint George in Tamarisi",
+          "decision": "The April 2025 source lists the church. The municipal list identifies that church in the Svan cemetery and a distinct monastery by the Khrami. Current visitor guide says no permanent service schedule and free visitor access for the church. Preserve only the documented church as an occasional worship site and no claim about schedule."
+        },
+        {
+          "place": "Saint Queen Tamar in Tamarisi",
+          "decision": "Municipal sources specify the Queen Tamar monastery near the German cemetery and an incumbent in 2014. The 2025 decision verifies the active church under the same dedication, so the public row remains a Church unless the monastic community is specifically confirmed to operate today."
+        },
+        {
+          "place": "Tserakvi",
+          "decision": "Georgia Travel confirms that the Dormition complex is active. Its Archangels and Saint George components are part of the one complex. A separately registered old Saint George church in Tserakvi village and Saturday-of-Thomas church on the mountain remain unverified for current worship."
+        },
+        {
+          "place": "Holy Archangels at the Red Bridge",
+          "decision": "The Holy Synod's 2024 ordination report identifies the monastery. The 2025 active-site civic list names the associated Saint Queen Tamar chapel by the highway. Both refer to the same monastic stop. Municipal 2017 text assigns the chapel to Pirveli Kesalo territory, while the current commercial visitor map refers to Kirach-Mughanlo. Route-side landmark is consistent across records and avoids imposing a village boundary. Saint Andrew was reported as an adjoining building project in 2023."
+        },
+        {
+          "place": "Shulaveri",
+          "decision": "The 2023 inauguration and 2025 operational list agree on Holy Apostle Matthias in Shulaveri. Some reports call the community Mareti in Shulaveri. Keep Shulaveri as published in the municipality's account. Other old churches under the wider Shulaveri/Shaumiani toponym include independently active Armenian Apostolic venues and were not conflated with it."
+        }
+      ],
+      "held": [
+        {
+          "candidate": "Hujabi monastery",
+          "evidence": "The eparchial bishop described the historical monastery as outside the eparchy's physical control in the 2023 Matthias inauguration report. No public current canonical worship or access could be confirmed."
+        },
+        {
+          "candidate": "Saint George Church in the Shaumiani displaced persons settlement",
+          "evidence": "Municipality's 2017 and 2018 lists establish a specific church. An old appointment account names a Shaumiani parish. Current regular services or independent continuing public access were not corroborated."
+        },
+        {
+          "candidate": "Saint George Monastery in Tamarisi and Saint George Church in Akhkerpi",
+          "evidence": "Municipal or national heritage listings establish buildings, distinct from operating sites in the 2025 municipal list, without current worship confirmation."
+        },
+        {
+          "candidate": "Baptism/Communion Church in Ofreti",
+          "evidence": "The register and July 2026 article establish the protected building and visits to the spring. Contemporary canonical congregation or services were not confirmed."
+        },
+        {
+          "candidate": "Red Bridge monastery legacy mobile",
+          "evidence": "The 2018 Karibche report included a public fundraising contact associated with the then-abbot. No current institutional confirmation of that number or role was found."
+        },
+        {
+          "candidate": "Khojorni, Qudro, Damia, Sadakhlo, Sioni, Tserakvi village, and churches listed only in heritage records",
+          "evidence": "Hold for an identifiable active Georgian Orthodox parish, not just a building, archaeological feature or historic dedication. The regional inventory includes Armenian Apostolic sites whose titles can look similar in translations."
+        }
+      ]
+    },
+    "ge-bolnisi": {
+      "v": 1,
+      "parent": "ge-bolnisi",
+      "checked": "2026-12-16",
+      "packets": [
+        "ge-bolnisi-first-ready.json",
+        "ge-bolnisi-second-ready.json"
+      ],
+      "scope": "Canonical Georgian Orthodox Eparchy of Bolnisi, using national Church news, current liturgy accounts, municipal landmarks and institutional history to establish active venues independently of the heritage catalogue.",
+      "summary": "16 verified worship venues and one public diocesan role mobile. The National Parliamentary Library describes 22 active churches at the time of its entry without listing each name. Historical inventory counts and today's current evidence are independent.",
+      "sources": [
+        "https://patriarchate.ge/sinodi/member/33",
+        "https://patriarchate.ge/eparchs/32",
+        "https://www.nplg.gov.ge/wikidict/index.php/%E1%83%91%E1%83%9D%E1%83%9A%E1%83%9C%E1%83%98%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%94%E1%83%9E%E1%83%90%E1%83%A0%E1%83%A5%E1%83%98%E1%83%90",
+        "https://mzk.ge/ge/news/90941-bolnisis-eparkiashi-pekhit-msvleloba-gaimarta.html"
+      ],
+      "reconciliations": [
+        {
+          "place": "Bolnisi Sioni",
+          "decision": "The eparchy identifies the cathedral in Kvemo Bolnisi. The 2026 national public broadcaster explicitly places the Saint Mary Magdalene convent inside the same cathedral grounds. No independent visitor worship destination was established for the convent, so treat the cathedral and its multiple chapels as one physical site."
+        },
+        {
+          "place": "Saint Queen Ketevan in Tsurtavi",
+          "decision": "Municipality identifies the active district institution as the convent inside Qolagiri fortress. Recent archiepiscopal liturgy refers to its Saint Queen Ketevan church. One monastery site entry."
+        },
+        {
+          "place": "Bolnisi city Saint George, Kvemo Bolnisi Saint George, Tsughrughasheni Saint George",
+          "decision": "Distinct physical and ecclesiastical identities. City center was named separately from Sioni in a government visit announcement, municipality identifies resumed monastic life at the Kvemo Bolnisi site, and contemporary diocesan public notice names the abbot at Tsughrughasheni."
+        },
+        {
+          "place": "Pitareti",
+          "decision": "The monastery is civilly in Tetritskaro, and a contemporary interview records the canonical transfer from Manglisi and Tsalka to Bolnisi. Current 2026 worship confirms continuity. Keep the ecclesiastical assignment despite geography."
+        },
+        {
+          "place": "Church of the Annunciation in Kveshi",
+          "decision": "2026 episcopal award notice describes the active parish by the Annunciation dedication. Earlier press sometimes used Nativity for the same priest; a 2010 priest interview agrees with Annunciation. The fortress's Saint Nicholas church is a separate historical site."
+        },
+        {
+          "place": "Disveli",
+          "decision": "Official Church chronicle describes consecration and named rector of the new central Saint Andrew church. Scholarly field record locates it in the village centre, independent of the historical Mirtasheni and Ordisuni churches. No precise street or current parish hours were found."
+        }
+      ],
+      "held": [
+        {
+          "candidate": "Sathkhe Monastery",
+          "evidence": "Historical sources show monastic worship and proposed restoration. A more recent monument survey describes severe damage and necessary rehabilitation. A new public worship schedule or relocation could not be verified."
+        },
+        {
+          "candidate": "Qoranta Saint George and nearby sites",
+          "evidence": "Current municipality provides walking directions to the hill church but no institutional confirmation of contemporary repeated services. Preserve for another check rather than equating an accessible heritage site with an active parish."
+        },
+        {
+          "candidate": "Tandzia second church, Poladauri Saint George, Bolnisi Qapanakchi ruins",
+          "evidence": "Maps, architecture records and some historical designations exist. No sufficiently current records of active independent public worship."
+        },
+        {
+          "candidate": "Directory social profile",
+          "evidence": "Contemporary Church-affiliated reports identify the DioceseBolnisi Facebook account as theirs. Several direct Facebook reads did not resolve here and no contact fields were verified, so no independent website was asserted."
         }
       ]
     }

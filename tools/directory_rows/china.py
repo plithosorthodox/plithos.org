@@ -6,59 +6,14 @@ and Shanghai stand vacant. What it has are congregations, and those are what a
 reader can be sent to. So these rows are communities rather than dioceses: a
 church, the city it stands in, and where it is written about.
 
-THERE IS NO NUMBER TO TAKE, AND THAT IS THE FINDING. The Church of China
-publishes nothing of its own: it has had no bishop since 1962, orthodox.cn is
-a fellowship's site and not a Church's, and the Church above it - the Moscow
-Patriarchate, whose Statute names it, with the Japanese Orthodox Church, as
-one of the two Autonomous Churches - sets out no list of its communities and
-no count of them in that Statute or on its own register page for the Church at
-patriarchia.ru/org/265, which answers here with no text at all. So this file
-is not a list checked against a list. It is as many communities as the Moscow
-Patriarchate has been found naming, which on 14 September 2026 is still two,
-and the ones known to be missing are named below so that the page is not
-mistaken for the whole.
+The Church of China does not publish a roster. The Moscow Patriarchate
+identifies the Harbin, Labdarin, Urumqi and Yining churches. Current
+research confirms those as recognized operating religious centers.
+The historic church in Tacheng and the museum at Enhe do not have
+sufficient evidence of a current local worship venue.
 
-Two of them are here and the reason only two are is worth writing down.
-
-The Moscow Patriarchate is the Church these communities belong to, and it is
-what establishes that a community exists and what it is called. It names the
-church of the Protecting Veil in Harbin as an acting parish of the Chinese
-Autonomous Orthodox Church, and it reports the Divine Liturgy celebrated at
-the church of St Innocent of Irkutsk in Labdarin, consecrated in 2009 by the
-eldest priest of that Church. Those two are rows.
-
-Orthodoxy in China, at orthodox.cn, publishes a page for every Orthodox church
-in the country and the street many of them stand on. It is a fellowship's site
-and not a Church's, so under the rule in docs/DIRECTORY.md it may give an
-address and may not establish a body. The Harbin address is taken from it and
-cited to it; nothing here rests on it alone.
-
-READ AGAIN ON 14 SEPTEMBER 2026, IN CHINESE. The two rows were citing that
-site's English edition, which writes both the name and the street in pinyin.
-An address on this page is reproduced in the language the destination reads
-and a transliteration is not that, so each row now cites the Chinese edition
-of the same article, carries the church's name as it is written in Chinese,
-and gives the Harbin street in the characters a postman there would read.
-
-That leaves real churches out, and they are named here so the next pass looks
-for them rather than concluding there are only two:
-
-  - St Nicholas of Urumqi, at 90 Xindong Street, rebuilt by the local
-    government and finished in 1991, with no priest of its own.
-  - St Nicholas of Ghulja (Yining), rebuilt in 2000 and consecrated in 2003,
-    with no priest of its own.
-
-Both are published by orthodox.cn and both are counted among the Chinese
-Church's legally operating parishes in general accounts of it. No page of the
-Moscow Patriarchate naming either was found here, so they are deferred for a
-citation, not excluded. The church at Enhe is not deferred: the same source
-says the building houses the museum of the Russian minority, which is not a
-community.
-
-The Orthodox communities in Beijing, Hong Kong, Shanghai, Guangzhou,
-Shenzhen, Dalian and Taipei are not here either, and that is not an oversight.
-The Moscow Patriarchate names them together as its own, not as this Church's.
-They belong under Russia. The reasoning is set out in _churches.py.
+Beijing and Shanghai receive pastoral care directly from the Moscow
+Patriarchate. They are recorded with the other direct Moscow parishes.
 """
 
 READ = "2026-09-14"
@@ -98,8 +53,43 @@ ROWS = [
       name="Church of St Innocent of Irkutsk in Labdarin",
       local=u"\u989d\u5c14\u53e4\u7eb3\u5723\u82f1\u8bfa\u80af\u63d0\u4e59\u5802",
       seat="Labdarin", country="CN",
+      address=['内蒙古自治区呼伦贝尔市额尔古纳市哈撒尔路2号'],
+      checked="2026-12-16",
       site_of="russia",
       founded=[u"由政府建于1999年，这座教堂位于中国 内蒙古自治区 呼伦贝尔市 额尔古纳（拉布达林）。",
                u"原圣英诺肯提乙堂 被毁于1967年文化大革命中。"],
-      sources=[LABDARIN_MP, LABDARIN_CN]),
+      sources=['https://mospat.ru/en/news/50408/',
+ 'https://www.orthodox.cn/contemporary/neimenggu/eerguna_cn.htm',
+ 'https://www.amap.com/place/B0FFFR0HDP']),
 ]
+
+ROWS.extend([{'id': 'cn-urumqi-st-nicholas',
+  'parent': 'china',
+  'kind': 'parish',
+  'rank': 'Church',
+  'name': 'Church of Saint Nicholas in Urumqi',
+  'local': '乌鲁木齐市东正教堂',
+  'seat': 'Urumqi',
+  'country': 'CN',
+  'dedication': 'Saint Nicholas',
+  'address': ['新疆维吾尔自治区乌鲁木齐市天山区新东路90号'],
+  'sources': ['https://mospat.ru/ru/news/55887/',
+              'https://journals.rcsi.science/2713-3125/article/view/305659',
+              'https://www.amap.com/place/B03DF02F38'],
+  'checked': '2026-12-16',
+  'site_of': 'russia'},
+ {'id': 'cn-yining-st-nicholas',
+  'parent': 'china',
+  'kind': 'parish',
+  'rank': 'Church',
+  'name': 'Church of Saint Nicholas in Yining (Ghulja)',
+  'local': '伊宁市尼古拉东正教堂',
+  'seat': 'Yining',
+  'country': 'CN',
+  'dedication': 'Saint Nicholas',
+  'address': ['新疆维吾尔自治区伊犁哈萨克自治州伊宁市六星街黎光街四巷'],
+  'sources': ['https://mospat.ru/ru/news/55887/',
+              'https://journals.rcsi.science/2713-3125/article/view/305659',
+              'https://www.xjyl.gov.cn/xjylz/c112874/202407/de55c45ba97a4afbbfc67c18c6272ecf.shtml'],
+  'checked': '2026-12-16',
+  'site_of': 'russia'}])

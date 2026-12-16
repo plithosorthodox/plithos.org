@@ -86,6 +86,38 @@ DIRECT_RUSSIA_ROWS = [
     },
 ]
 
+CONTACT_REVIEW = {'cn-ru-beijing-dormition': {'address': ['中国北京市东城区东直门内北中街4号', '俄罗斯大使馆'],
+                             'site': 'https://orthodoxbj.com/',
+                             'phones': ['+8615600511541'],
+                             'emails': ['kiriosk@mail.ru', 'orthodoxbj@yandex.ru'],
+                             'contact_sources': ['https://orthodoxbj.com/contacts/',
+                                                 'https://orthodoxbj.com/en/requirements/'],
+                             'contact_checked': '2026-12-16',
+                             'services': ['Services on Saturdays, Sundays and feast days. See the '
+                                          'parish website for times and embassy entry '
+                                          'arrangements.'],
+                             'sources': ['https://mospat.ru/en/news/94160/',
+                                         'https://orthodoxbj.com/contacts/',
+                                         'https://orthodoxbj.com/requirements/'],
+                             'checked': '2026-12-16'},
+ 'cn-ru-shanghai-community': {'address': ['中国上海市虹口区黄浦路20号', '俄罗斯驻上海总领事馆'],
+                              'phones': ['+8615000466094'],
+                              'emails': ['gaoren@yandex.ru'],
+                              'contact_sources': ['https://www.russianshanghai.com/orthodox/',
+                                                  'https://mospat.ru/ru/news/94422/'],
+                              'contact_checked': '2026-12-16',
+                              'services': ['The community publishes a Sunday service schedule and '
+                                           'entry arrangements on the Russian Club in Shanghai '
+                                           'website.'],
+                              'sources': ['https://mospat.ru/ru/news/94422/',
+                                          'https://www.russianshanghai.com/orthodox/',
+                                          'https://mospat.ru/en/news/93357/'],
+                              'checked': '2026-12-16'}}
+
+for row in DIRECT_RUSSIA_ROWS:
+    row.update(CONTACT_REVIEW.get(row["id"], {}))
+
+
 EXPECTED_TOTAL = 5
 ENGLISH_NAMES = {row["id"]: row["name"] for row in DIRECT_RUSSIA_ROWS}
 ENGLISH_SEATS = {row["seat"]: row["seat"] for row in DIRECT_RUSSIA_ROWS}

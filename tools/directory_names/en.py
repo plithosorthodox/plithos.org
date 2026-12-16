@@ -5578,3 +5578,40 @@ SEATS.update({place: place for place in (
 )})
 
 SEATS["Gumi"] = "Gumi"
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Banjica, Bijeljina",
+    "Donja Trnova",
+    "Donje Zabrđe",
+    "Donji Birač, Šekovići",
+    "Glavičice",
+    "Gornja Trnova",
+    "Gornje Zabrđe",
+    "Gornji Dragaljevac",
+    "Ivankovci",
+    "Janja",
+    "Ljeskovac",
+    "Mezgraja, Ugljevik",
+    "Modran",
+    "Mrezhichko",
+    "Nova Kasaba, Milići",
+    "Patkovača",
+    "Pučile, Bijeljina",
+    "Puškovac",
+    "Ruhotina",
+    "Suvo Polje",
+    "Tutnjevac",
+    "Ugljevik",
+    "Ugljevik - Sjever",
+    "Ugljevik Selo",
+    "Ugljevička Obrijež",
+    "Zagoni",
+    "Čengić",
+)})
+
+NAMES.update({'cn-urumqi-st-nicholas': 'Church of Saint Nicholas in Urumqi',
+ 'cn-yining-st-nicholas': 'Church of Saint Nicholas in Yining (Ghulja)',
+ 'id-bg-jakarta-st-george-chapel': 'Bulgarian Orthodox Chapel of Saint George the Victorious in '
+                                   'Jakarta'})
+SEATS.update({'Urumqi': 'Urumqi', 'Yining': 'Yining', 'Jakarta': 'Jakarta'})

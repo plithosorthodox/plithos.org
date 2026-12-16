@@ -113,5 +113,56 @@
       "scope": "Maps and independent directories",
       "result": "Discovery results supplied possible buildings and addresses but did not independently establish canonical standing or a current functioning body."
     }
-  ]
+  ],
+  "current_parish_review": {
+    "cn-orthodox-parishes": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "updates": 3,
+      "additions": 2,
+      "sources": [
+        "https://mospat.ru/en/news/94160/",
+        "https://orthodoxbj.com/",
+        "https://mospat.ru/ru/news/94422/",
+        "https://www.russianshanghai.com/orthodox/",
+        "https://www.amap.com/place/B0FFFR0HDP",
+        "https://mospat.ru/ru/news/55887/",
+        "https://journals.rcsi.science/2713-3125/article/view/305659",
+        "https://www.xjyl.gov.cn/xjylz/c112874/202407/de55c45ba97a4afbbfc67c18c6272ecf.shtml",
+        "https://www.amap.com/place/B03DF02F38"
+      ],
+      "notes": [
+        "Direct Beijing site currently posts news on 14 December 2026 and confirms exact address and embassy arrangements in Chinese, Russian and English. The site explicitly publishes the public role telephone and two mailboxes for church enquiries.",
+        "Shanghai DECR July 2026 confirms the same serving priest named on the current Russian Club's weekly schedule and exact consulate directions. The community's service page publicly links the priest's donation mailbox. The venue shown is the consulate's usual meeting site. The historic St Nicholas sanctuary hosted a specially authorized July liturgy and remains without proof of recurring current public use.",
+        "Labdarin street number and venue photo are both present on the current Amap record; local academic history independently names the building and same street. No public role email or phone was found.",
+        "Urumqi and Yining were previously withheld expressly for absence of competent Church recognition. The Moscow Patriarchate report explicitly includes both Orthodox communities and churches in Xinjiang. The 2024 Russian Academy journal verifies both as active recognized Orthodox centers. The Urumqi address is on a current map listing. Yining municipality visitor material and independent local reporting use Liguan Street Fourth Lane, so no uncorroborated property number is inferred.",
+        "No publicly listed role number, email, or own websites were verified for these two communities. Earlier sources describe lay-led worship without resident priests. Those historical schedule times were not reintroduced."
+      ],
+      "held": {
+        "tacheng-chuguchak": {
+          "reason": "Older DECR mentions a church in Chuguchak. Later Chinese research specifically distinguishes the stopped construction plan and lack of a present church. Former serving Uralsk priest describes pastoral care only through 2020. Exact current venue not established.",
+          "sources": [
+            "https://mospat.ru/ru/news/55887/",
+            "https://www.aisixiang.com/data/110178.html",
+            "https://uralsk-eparhiya.kz/index.php?L=0&cHash=892c56fa1bddb3f8ec10664c03d50fe6&id=20&tx_news_pi1%5Bnews%5D=3133"
+          ]
+        },
+        "shenzhen-guangzhou-dalian": {
+          "reason": "Existing bodies retained. Chinese-region clergy reports confirm the Dalian community and an own WeChat group, but no public role number or worship address. Shenzhen and Guangzhou non-public home venues and informal outreach sources are insufficient for exact public visitors' directions.",
+          "sources": [
+            "https://mospat.ru/en/news/92369/",
+            "https://mospat.ru/en/news/93357/",
+            "https://mitropolia74.ru/upload/%D0%A7%D0%95%D0%92.%202024.%20%E2%84%9610.pdf#page=13"
+          ]
+        },
+        "shanghai-st-nicholas": {
+          "reason": "Same community and priest, site use expressly agreed with local religious authorities for the anniversary event, no evidence that a separate stable public parish should be listed there.",
+          "sources": [
+            "https://mospat.ru/ru/news/94422/",
+            "https://www.russianshanghai.com/orthodox/"
+          ]
+        }
+      }
+    }
+  }
 }
