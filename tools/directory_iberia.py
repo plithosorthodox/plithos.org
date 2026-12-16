@@ -2354,7 +2354,7 @@ SERBIAN_ROWS = [
 ROWS["sr-western-europe"] = SERBIAN_ROWS
 EXPECTED = {
     "bg-western-central-europe": 6,
-    "ep-spain": 55,
+    "ep-spain": 61,
     "ge-western-europe": 11,
     "ro-spain": 169,
     "ru-archdiocese-western-europe": 2,
@@ -2363,7 +2363,7 @@ EXPECTED = {
     "sr-western-europe": 18,
     "ukraine-uoc": 3,
 }
-EXPECTED_COUNTRIES = {"ES": 245, "PT": 63}
+EXPECTED_COUNTRIES = {"ES": 249, "GI": 1, "PT": 64}
 ROWS['ge-western-europe'].extend([
     {
         'id': 'es-ge-arnedo-saint-george',
@@ -2498,6 +2498,156 @@ ROWS['ep-spain'].extend([
     },
 ])
 
+ROWS['ep-spain'][0:0] = [
+    {
+        'id': 'es-ep-central-northern-spain-gibraltar-vicariate',
+        'parent': 'ep-spain',
+        'country': 'ES',
+        'kind': 'diocese',
+        'rank': 'Vicariate',
+        'name': 'Metropolitan Vicariate of Central and Northern Spain and Gibraltar',
+        'local': 'Vicariato Metropolitano para España Central y del Norte y para Gibraltar',
+        'seat': 'Madrid',
+        'sources': ['https://www.metropoliespo.com/p/comunidades.html',
+         'https://ec-patr.org/entities/iera-mitropoli-ispanias/'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'es-ep-eastern-spain-andorra-vicariate',
+        'parent': 'ep-spain',
+        'country': 'ES',
+        'kind': 'diocese',
+        'rank': 'Vicariate',
+        'name': 'Metropolitan Vicariate of Eastern Spain and Andorra',
+        'local': 'Vicariato Metropolitano para España Oriental y para Andorra',
+        'seat': 'Barcelona',
+        'sources': ['https://www.metropoliespo.com/p/comunidades.html',
+         'https://ec-patr.org/entities/iera-mitropoli-ispanias/'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'es-ep-southern-spain-vicariate',
+        'parent': 'ep-spain',
+        'country': 'ES',
+        'kind': 'diocese',
+        'rank': 'Vicariate',
+        'name': 'Metropolitan Vicariate of Southern Spain',
+        'local': 'Vicariato Metropolitano para España Meridional',
+        'seat': 'Málaga',
+        'sources': ['https://www.metropoliespo.com/p/comunidades.html',
+         'https://ec-patr.org/entities/iera-mitropoli-ispanias/'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'es-ep-canary-islands-vicariate',
+        'parent': 'ep-spain',
+        'country': 'ES',
+        'kind': 'diocese',
+        'rank': 'Vicariate',
+        'name': 'Metropolitan Vicariate of the Canary Islands',
+        'local': 'Vicariato Metropolitano para las Islas Canarias',
+        'seat': 'Las Palmas de Gran Canaria',
+        'sources': ['https://www.metropoliespo.com/p/comunidades.html'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'pt-ep-portugal-islands-galicia-vicariate',
+        'parent': 'ep-spain',
+        'country': 'PT',
+        'kind': 'diocese',
+        'rank': 'Vicariate',
+        'name': 'Metropolitan Vicariate of Portugal, its Islands and Galicia',
+        'local': 'Vicariato Metropolitano para Portugal y sus Islas y Galicia',
+        'seat': 'Lisboa',
+        'sources': ['https://www.metropoliespo.com/p/comunidades.html',
+         'https://ec-patr.org/entities/iera-mitropoli-ispanias/'],
+        'checked': '2026-12-16',
+    },
+]
+
+ROWS['ep-spain'].extend([
+    {
+        'id': 'gi-ep-bartholomew-and-barnabas-mission',
+        'parent': 'es-ep-central-northern-spain-gibraltar-vicariate',
+        'country': 'GI',
+        'kind': 'parish',
+        'rank': 'Mission',
+        'seat': 'Gibraltar',
+        'locality': 'Gibraltar',
+        'name': 'Orthodox Mission of the Holy Apostles Bartholomew and Barnabas in Gibraltar',
+        'local': 'Misión Ortodoxa de los Santos Apóstoles Bartolomé y Bernabé',
+        'sources': ['https://www.metropoliespo.com/p/comunidades.html',
+         'https://ec-patr.org/entities/iera-mitropoli-ispanias/'],
+        'checked': '2026-12-16',
+        'phones': ['+34 679 185 664'],
+        'emails': ['rogeliosaez@yahoo.es'],
+        'contact_sources': ['https://www.metropoliespo.com/p/comunidades.html'],
+        'contact_checked': '2026-12-16',
+    },
+])
+
+# The metropolitan roster identifies these parish assignments.
+EP_VICARIATE_PARENTS = {
+    'es-ep-madrid-andrew-demetrios': 'es-ep-central-northern-spain-gibraltar-vicariate',
+    'es-ep-madrid-greek-community': 'es-ep-central-northern-spain-gibraltar-vicariate',
+    'es-ep-madrid-peter-paul-ukrainian': 'es-ep-central-northern-spain-gibraltar-vicariate',
+    'es-ep-madrid-volodymyr': 'es-ep-central-northern-spain-gibraltar-vicariate',
+    'es-ep-alcorcon-annunciation': 'es-ep-central-northern-spain-gibraltar-vicariate',
+    'es-ep-getafe-nicholas': 'es-ep-central-northern-spain-gibraltar-vicariate',
+    'es-ep-parla-ukrainian': 'es-ep-central-northern-spain-gibraltar-vicariate',
+    'es-ep-alcala-nativity-theotokos': 'es-ep-central-northern-spain-gibraltar-vicariate',
+    'es-ep-guadalajara-holy-spirit': 'es-ep-central-northern-spain-gibraltar-vicariate',
+    'es-ep-valladolid-joachim-anna': 'es-ep-central-northern-spain-gibraltar-vicariate',
+    'es-ep-villarrobledo-protection': 'es-ep-central-northern-spain-gibraltar-vicariate',
+    'es-ep-barcelona-nectarios': 'es-ep-eastern-spain-andorra-vicariate',
+    'es-ep-barcelona-andrew-ukrainian': 'es-ep-eastern-spain-andorra-vicariate',
+    'es-ep-catalonia-greek-community': 'es-ep-eastern-spain-andorra-vicariate',
+    'es-ep-tarragona-nicholas-chapel': 'es-ep-eastern-spain-andorra-vicariate',
+    'es-ep-valencia-vincent': 'es-ep-eastern-spain-andorra-vicariate',
+    'es-ep-valencia-peter-paul-ukrainian': 'es-ep-eastern-spain-andorra-vicariate',
+    'es-ep-alicante-nicholas': 'es-ep-eastern-spain-andorra-vicariate',
+    'es-ep-ibiza-annunciation-chapel': 'es-ep-eastern-spain-andorra-vicariate',
+    'es-ep-malaga-nativity-christ': 'es-ep-southern-spain-vicariate',
+    'es-ep-ronda-quick-to-hear': 'es-ep-southern-spain-vicariate',
+    'es-ep-marbella-protection': 'es-ep-southern-spain-vicariate',
+    'es-ep-torremolinos-nativity-theotokos': 'es-ep-southern-spain-vicariate',
+    'es-ep-fuengirola-ukrainian-mission': 'es-ep-southern-spain-vicariate',
+    'es-ep-seville-isidore-leander-seraphim': 'es-ep-southern-spain-vicariate',
+    'es-ep-jerez-dormition-melania': 'es-ep-southern-spain-vicariate',
+    'es-ep-cordoba-hosius': 'es-ep-southern-spain-vicariate',
+    'es-ep-cartagena-ukrainian': 'es-ep-southern-spain-vicariate',
+    'es-ep-gran-canaria-nicholas': 'es-ep-canary-islands-vicariate',
+    'es-ep-lanzarote-paraskeva-mission': 'es-ep-canary-islands-vicariate',
+    'pt-ep-lisbon-theotokos-greek': 'pt-ep-portugal-islands-galicia-vicariate',
+    'pt-ep-lisbon-john-baptist-ukrainian': 'pt-ep-portugal-islands-galicia-vicariate',
+    'pt-ep-mafra-andrew': 'pt-ep-portugal-islands-galicia-vicariate',
+    'pt-ep-alverca-vladimir-olga': 'pt-ep-portugal-islands-galicia-vicariate',
+    'pt-ep-coimbra-george': 'pt-ep-portugal-islands-galicia-vicariate',
+    'pt-ep-figueira-ukrainian-mission': 'pt-ep-portugal-islands-galicia-vicariate',
+    'pt-ep-batalha-job-pochaev': 'pt-ep-portugal-islands-galicia-vicariate',
+    'pt-ep-batalha-three-hierarchs-monastery': 'pt-ep-portugal-islands-galicia-vicariate',
+    'pt-ep-marinha-grande-nativity-theotokos': 'pt-ep-portugal-islands-galicia-vicariate',
+    'pt-ep-castelo-branco-michael': 'pt-ep-portugal-islands-galicia-vicariate',
+    'pt-ep-ponta-delgada-ukrainian-mission': 'pt-ep-portugal-islands-galicia-vicariate',
+    'pt-ep-lagos-protection': 'pt-ep-portugal-islands-galicia-vicariate',
+    'pt-ep-albufeira-thomas': 'pt-ep-portugal-islands-galicia-vicariate',
+    'pt-ep-faro-trinity': 'pt-ep-portugal-islands-galicia-vicariate',
+    'pt-ep-porto-panteleimon': 'pt-ep-portugal-islands-galicia-vicariate',
+    'pt-ep-porto-blaise': 'pt-ep-portugal-islands-galicia-vicariate',
+    'pt-ep-aveiro-nicholas': 'pt-ep-portugal-islands-galicia-vicariate',
+    'pt-ep-viana-andrew': 'pt-ep-portugal-islands-galicia-vicariate',
+    'pt-ep-trofa-catherine': 'pt-ep-portugal-islands-galicia-vicariate',
+    'pt-ep-povoa-theodosius': 'pt-ep-portugal-islands-galicia-vicariate',
+    'pt-ep-monsul-gregory-palamas': 'pt-ep-portugal-islands-galicia-vicariate',
+    'pt-ep-braga-all-saints-ukraine': 'pt-ep-portugal-islands-galicia-vicariate',
+    'pt-ep-famalicao-myrrhbearers': 'pt-ep-portugal-islands-galicia-vicariate',
+    'pt-ep-vila-real-john-forerunner': 'pt-ep-portugal-islands-galicia-vicariate',
+}
+for _row in ROWS["ep-spain"]:
+    if _row["id"] in EP_VICARIATE_PARENTS:
+        _row["parent"] = EP_VICARIATE_PARENTS[_row["id"]]
+
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_iberia_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -2544,9 +2694,11 @@ def build():
             if item.get("parent") not in branch_seen:
                 raise ValueError("%s hangs off unknown branch parent %s" %
                                  (row_id, item.get("parent")))
-            if item.get("kind") not in ("parish", "monastery"):
+            if item.get("kind") not in ("parish", "monastery") and not (
+                    parent == "ep-spain" and item.get("kind") == "diocese"
+                    and item.get("rank") == "Vicariate"):
                 raise ValueError("%s has unsupported kind" % row_id)
-            if item.get("country") not in ("ES", "PT"):
+            if item.get("country") not in EXPECTED_COUNTRIES:
                 raise ValueError("%s is outside Iberia scope" % row_id)
             if not item.get("name") or not item.get("local"):
                 raise ValueError("%s lacks a name" % row_id)

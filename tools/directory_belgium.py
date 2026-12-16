@@ -468,7 +468,7 @@ ROWS = {
 EXPECTED = {
     "bg-western-central-europe": 2,
     "ep-belgium": 35,
-    "ge-belgium-holland": 2,
+    "ge-belgium-holland": 5,
     "mk-europe": 1,
     "ro-western-europe": 23,
     "romania": 1,
@@ -479,6 +479,50 @@ EXPECTED = {
     "ukraine-uoc": 2,
 }
 
+
+ROWS['ge-belgium-holland'].extend([
+    {
+        'parent': 'ge-belgium-holland',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'checked': '2026-12-16',
+        'id': 'be-ge-liege-saint-john-theologian',
+        'country': 'BE',
+        'name': 'Saint John the Theologian Georgian Orthodox Parish in Liège',
+        'local': 'ლიეჟის წმინდა იოანე ღვთისმეტყველის სახელობის სამრევლო',
+        'seat': 'Liège',
+        'address': ['Chapelle du Calvaire', 'Rue du Calvaire 105', '4000 Liège, Belgium'],
+        'address_source': 'https://amlcompany.com/fr-be/entreprises/0778264553-communaute-orthodoxe-georgienne-saint-jean-le-theologien',
+        'sources': ['https://belgium.mfa.gov.ge/ka/news/196939-saqartvelos-sapatriarqos-delegatsiis-viziti-belgiis-samephoshi',
+         'https://amlcompany.com/fr-be/entreprises/0778264553-communaute-orthodoxe-georgienne-saint-jean-le-theologien',
+         'https://dipot.ulb.ac.be/dspace/bitstream/2013/312917/3/RapportZORELAZ2019.pdf#page=31'],
+    },
+    {
+        'parent': 'ge-belgium-holland',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'checked': '2026-12-16',
+        'id': 'be-ge-ghent-saint-george',
+        'country': 'BE',
+        'name': 'Saint George Georgian Orthodox Parish in Ghent',
+        'local': 'გენტის წმინდა გიორგის სახელობის სამრევლო',
+        'seat': 'Ghent',
+        'sources': ['https://belgium.mfa.gov.ge/ka/news/196939-saqartvelos-sapatriarqos-delegatsiis-viziti-belgiis-samephoshi',
+         'https://geodiocese.be/%E1%83%93%E1%83%98%E1%83%90%E1%83%A1%E1%83%9E%E1%83%9D%E1%83%A0%E1%83%90/'],
+    },
+    {
+        'parent': 'ge-belgium-holland',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'checked': '2026-12-16',
+        'id': 'be-ge-ostend-saint-nicholas',
+        'country': 'BE',
+        'name': 'Saint Nicholas Georgian Orthodox Parish in Ostend',
+        'local': 'ოსტენდის წმინდა ნიკოლოზის სახელობის სამრევლო',
+        'seat': 'Ostend',
+        'sources': ['https://geodiocese.be/%E1%83%93%E1%83%98%E1%83%90%E1%83%A1%E1%83%9E%E1%83%9D%E1%83%A0%E1%83%90/'],
+    },
+])
 
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_belgium_contacts.json").read_text(encoding="utf-8"))
@@ -563,7 +607,7 @@ def build():
               for parent, payload in payloads.items()}
     if actual != EXPECTED:
         raise ValueError("Belgium parent counts changed: %r" % actual)
-    if len(ENGLISH_NAMES) != 96:
+    if len(ENGLISH_NAMES) != 99:
         raise ValueError("Belgium English name coverage changed")
     return payloads
 
@@ -620,7 +664,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2))
         return 0
-    print("Belgium branches: 96 rows")
+    print("Belgium branches: %d rows" % len(ENGLISH_NAMES))
     for parent, count in sorted(EXPECTED.items()):
         print("%s: %d" % (parent, count))
     return 0

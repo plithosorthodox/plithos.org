@@ -200,6 +200,7 @@ ROWS = {
 
 
 EXPECTED = {
+    'ru-sourozh': 1,
     'ge-western-europe': 1,
     "ep-malta": 5,
     "ro-italy": 1,
@@ -208,7 +209,7 @@ EXPECTED = {
     "sr-switzerland": 1,
 }
 
-EXPECTED_COUNTRIES = {"GI": 1, "MT": 9}
+EXPECTED_COUNTRIES = {"GI": 2, "MT": 9}
 
 ROWS['ge-western-europe'] = []
 ROWS['ge-western-europe'].extend([
@@ -228,6 +229,42 @@ ROWS['ge-western-europe'].extend([
         'address': ['Salesian Oratory of Saint John Bosco', 'St John Bosco Street', 'SLM 1925 Sliema, Malta'],
     },
 ])
+
+ROWS['ru-sourozh'] = []
+ROWS['ru-sourozh'].extend([
+    {
+        'id': 'gi-ru-sourozh-st-george',
+        'parent': 'ru-sourozh',
+        'country': 'GI',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'seat': 'Gibraltar',
+        'locality': 'Gibraltar',
+        'name': 'St George the Trophy-Bearer Orthodox Parish in Gibraltar',
+        'local': 'Приход в честь святого великомученика Георгия Победоносца',
+        'sources': ['https://mospat.ru/en/news/90488/',
+         'https://orthodoxspain.com/prixod-v-chest-svyatogo-velikomuchenika-georgiya-pobedonoscza',
+         'https://orthodox-gg.com/?page_id=33'],
+        'checked': '2026-12-16',
+        'address': ['St Bernard Church', 'Europa Road', 'Gibraltar GX11 1AA'],
+        'address_source': 'https://orthodox-gg.com/?page_id=33',
+        'site': 'https://orthodox-gg.com/',
+        'phones': ['+34 611 146 030'],
+        'emails': ['hitpalut@gmail.com'],
+        'contact_sources': ['https://orthodox-gg.com/?page_id=33',
+         'https://orthodoxspain.com/prixod-v-chest-svyatogo-velikomuchenika-georgiya-pobedonoscza'],
+        'contact_checked': '2026-12-16',
+    },
+])
+
+CONTACT_REVIEW = json.loads(Path(__file__).with_name(
+    "directory_malta_gibraltar_contacts.json").read_text(encoding="utf-8"))
+_contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
+if CONTACT_REVIEW.keys() - _contact_rows.keys():
+    raise ValueError("Malta_gibraltar contact review references unknown locations")
+for _id, _update in CONTACT_REVIEW.items():
+    _contact_rows[_id].update(_update)
+
 
 ENGLISH_NAMES = {
     item["id"]: item["name"]

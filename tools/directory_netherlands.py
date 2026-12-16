@@ -660,6 +660,42 @@ ROWS = {
 }
 
 
+ROWS['ge-belgium-holland'].extend([
+    {
+        'parent': 'ge-belgium-holland',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'checked': '2026-12-16',
+        'id': 'nl-ge-rotterdam-saint-nicholas',
+        'country': 'NL',
+        'name': 'Saint Nicholas Georgian Orthodox Parish in Rotterdam',
+        'local': 'როტერდამის წმინდა ნიკოლოზის სახელობის სამრევლო',
+        'seat': 'Rotterdam',
+        'sources': ['https://geodiocese.be/%E1%83%93%E1%83%98%E1%83%90%E1%83%A1%E1%83%9E%E1%83%9D%E1%83%A0%E1%83%90/'],
+    },
+])
+
+ROWS['georgia'] = []
+ROWS['georgia'].extend([
+    {
+        'id': 'nl-ge-dinteloord-elia-ii-monastery',
+        'parent': 'georgia',
+        'kind': 'monastery',
+        'rank': 'Monastery',
+        'country': 'NL',
+        'name': 'Elia II Georgian Orthodox Monastery in Dinteloord',
+        'local': 'Kloosterschip Elia II',
+        'seat': 'Dinteloord',
+        'site': 'https://www.hetkloosterbier.com/en/our-story',
+        'address': ['Kloosterschip Elia II', 'Sasdijk 18', '4671 RN Dinteloord, Netherlands'],
+        'address_source': 'https://www.hetkloosterbier.com/authentic-abbey-beer-living-monastery',
+        'sources': ['https://www.hetkloosterbier.com/en/our-story',
+         'https://www.hetkloosterbier.com/authentic-abbey-beer-living-monastery',
+         'https://www.oosterschristendom.nl/nederland/heilige-ruimten/'],
+        'checked': '2026-12-16',
+    },
+])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_netherlands_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -677,10 +713,11 @@ ENGLISH_NAMES = {
 
 
 EXPECTED = {
+    'georgia': 1,
     "an-germany": 2,
     "bg-western-central-europe": 1,
     "ep-belgium": 20,
-    "ge-belgium-holland": 2,
+    "ge-belgium-holland": 3,
     "mk-europe": 1,
     "ro-western-europe": 7,
     "ru-archdiocese-western-europe": 3,
@@ -775,7 +812,7 @@ def build():
         raise ValueError("Netherlands parent counts changed: %r" % actual)
     row_ids = {item["id"] for source_rows in ROWS.values()
                for item in source_rows}
-    if set(ENGLISH_NAMES) != row_ids or len(ENGLISH_NAMES) != 61:
+    if set(ENGLISH_NAMES) != row_ids or len(ENGLISH_NAMES) != 63:
         raise ValueError("Netherlands English name coverage changed")
     return payloads
 
@@ -806,7 +843,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2))
         return 0
-    print("Netherlands branches: 61 rows")
+    print("Netherlands branches: %d rows" % len(ENGLISH_NAMES))
     for parent, entry in manifest(payloads).items():
         print("%s: %d" % (parent, entry["count"]))
     return 0

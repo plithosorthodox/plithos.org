@@ -8,7 +8,7 @@
   "published_summary": {
     "bg-western-central-europe": 2,
     "ep-belgium": 35,
-    "ge-belgium-holland": 2,
+    "ge-belgium-holland": 5,
     "mk-europe": 1,
     "ro-western-europe": 23,
     "romania": 1,
@@ -17,7 +17,7 @@
     "ru-great-britain-and-western-europe-rocor": 2,
     "sr-western-europe": 6,
     "ukraine-uoc": 2,
-    "total": 96
+    "total": 99
   },
   "candidates": [
     {
@@ -276,6 +276,60 @@
       "checked": "2026-12-16",
       "source": "https://mpee.mk/category/b-r-i-s-e-l",
       "address_held": "The diocesan contact page lists Avenue des Saisons 57 in Ixelles. No worship at that address is documented."
+    },
+    "ge-benelux-belgium": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "countries": [
+        "BE",
+        "NL"
+      ],
+      "scope": "Georgian Orthodox Eparchy of Belgium and the Netherlands, plus direct patriarchal monastery",
+      "ready": "ge-benelux-first-ready.json",
+      "coverage": {
+        "existing_eparchy_parishes": 4,
+        "additional_eparchy_parishes": 4,
+        "additional_direct_monasteries": 1,
+        "existing_contact_updates": 3
+      },
+      "findings": [
+        {
+          "row": "be-ge-liege-saint-john-theologian",
+          "verification": "June 2026 Georgian Embassy reports liturgy led by visiting Georgian Patriarchate delegation. ULB Observatory independently documents Calvaire Chapel as the Georgian Orthodox place of worship. The active Belgian enterprise entry for this exact church names 105 rue du Calvaire. Combined sources tie the physical venue to the named parish."
+        },
+        {
+          "row": "be-ge-ghent-saint-george",
+          "verification": "June 2026 Georgian Embassy directly reports liturgy, also present in the Georgian diocesan roster. Belgian State Archive documents an access request for Saint Macharius Church; permission and actual current use are unverified, so the new row is seat-only.",
+          "additional_source": "https://agatha.arch.be/data/ead/BE-A0514_723650_806936/annexes/BE-A0514_723650_806936_dut.ead.pdf#page=33"
+        },
+        {
+          "row": "be-ge-ostend-saint-nicholas",
+          "verification": "Named in the Georgian eparchy's published roster. Current Russian parish Saint John the Theologian at Sint-Catharinaplein 23 is a separate confirmed jurisdiction and dedication. No specific Georgian worship venue identified.",
+          "additional_source": "https://www.orthodoxy-oostende.com/en/"
+        },
+        {
+          "row": "nl-ge-rotterdam-saint-nicholas",
+          "verification": "Named in the Georgian eparchy's published roster. Current Dutch pan-Orthodox page still lists the two legacy Georgian communities, and neither disproves Rotterdam nor supplies a street address. The Greek Saint Nicholas cathedral, Romanian Schiedam parish, and other local Orthodox bodies are distinct."
+        },
+        {
+          "row": "be-ge-antwerp-nino",
+          "verification": "Flemish ministerial recognition lists Goedendagstraat 48 as the worship building, consistent with the tracked directory. Georgian Patriarchate directly documents October 25 consecration and appointment of the same rector whose public phone and email are listed in the Orthodox diocese's older Benelux directory. That older directory's Mortsel address is stale and superseded."
+        },
+        {
+          "row": "ge-belgium-holland",
+          "verification": "Benelux Orthodox Bishops Conference and national Dutch Orthodox organization publish matching bishop office details at the Brussels cathedral. The old roster directly uses the same phone for the cathedral. Its diocese homepage produces expired-certificate errors, and no direct own site is added by this packet."
+        },
+        {
+          "row": "nl-ge-dinteloord-elia-ii-monastery",
+          "verification": "Monastery's own page describes Patriarch Ilia II's blessing, current home and access for visitors. Platform Oosters Christendom's onsite study and independent Dutch broadcaster agree it answers directly to the Patriarchate. The monastery's public site gives Sasdijk 18. Brewing and commercial booking details have not been promoted as ecclesiastical contacts.",
+          "additional_source": "https://www.omroepbrabant.nl/nieuws/4251537/het-enige-varende-klooster-ter-wereld-ligt-in-de-haven-van-dinteloord"
+        }
+      ],
+      "conditions": [
+        "Georgian eparchy roster text remains publicly indexed and returned HTTP 200 on 2026-12-16 using certificate verification bypass for document-only inspection. Public browsing fails with expired TLS; retain as provenance and never set as the body website.",
+        "Aalsmeer’s Oosteinderweg address and The Hague’s Bakkerstraat address are already present. Dutch co-directory provides the eparchy contact only. No new direct number, mailbox or own site was verified for either parish.",
+        "Specific current addresses, own sites and parish direct contacts remain unverified for Ghent, Ostend and Rotterdam."
+      ]
     }
   }
 }

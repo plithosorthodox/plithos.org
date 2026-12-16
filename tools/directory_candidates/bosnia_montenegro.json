@@ -2269,6 +2269,261 @@
         "Trn and Zalužani is one issuing administration and one shared church; its numbered pastoral assignments do not duplicate the site. The existing Laktaši town Protection church is separate.",
         "Naseobina Hrvaćani uses the Serbian Orthodox diocesan parent published in its Church's directory. Ukrainian language and heritage do not imply Ukrainian national church jurisdiction. Its map duplicate has conflicting phone information; the included phone is the one matching the Church's public roster. The linked higher-level page was under maintenance and was not added."
       ]
+    },
+    "ba-banja-luka-srbac": {
+      "country": "BA",
+      "checked": "2026-12-16",
+      "scope": "Diocese of Banja Luka, Srbac Deanery",
+      "proofs": {
+        "ba-sr-bl-kobas-parish": {
+          "evidence": "The Church register gives the parish address. Its April 2026 worship notice confirms the local title, current use of the main church and recurring observance at Trstenci.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://radiosrbac.com/raspored-bogosluzenja-u-kobaskoj-parohiji-u-dane-vaskrsnjih-praznika-2/",
+            "https://radiosrbac.com/proslavljena-hramovna-slava-u-kobasu/"
+          ]
+        },
+        "ba-sr-bl-kobas-nativity": {
+          "evidence": "The April 2026 schedule and feast at the parish confirm worship in this church.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://radiosrbac.com/raspored-bogosluzenja-u-kobaskoj-parohiji-u-dane-vaskrsnjih-praznika-2/",
+            "https://radiosrbac.com/proslavljena-hramovna-slava-u-kobasu/"
+          ]
+        },
+        "ba-sr-bl-trstenci-ascension": {
+          "evidence": "The national Church register puts the 1980 filial church under Kobaš. Kobaš's published 2026 service schedule confirms its pastoral assignment; Derventa geographers identify the same Ascension church in the civil city of Derventa.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://radiosrbac.com/raspored-bogosluzenja-u-kobaskoj-parohiji-u-dane-vaskrsnjih-praznika-2/",
+            "https://www.scribd.com/document/963518074/Derventa-geographical-historical-tourismological-studies"
+          ]
+        },
+        "ba-sr-bl-kukulje-parish": {
+          "evidence": "The national register and municipality's publication of parish Easter services confirm the church body.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://radiosrbac.com/ivanjdan-u-kukuljama-tradicija-koja-traje/",
+            "https://srbac-rs.com/%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D0%B5%D0%B4-%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D1%9A%D0%B0-%D1%83-%D0%BA%D1%83%D0%BA%D1%83%D1%99%D1%81%D0%BA%D0%BE%D1%98-%D0%BF%D0%B0%D1%80-2/"
+          ]
+        },
+        "ba-sr-bl-kukulje-baptist-nativity": {
+          "evidence": "The church's feast and an interview with its priest corroborate the dedication and recurring worship.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://radiosrbac.com/ivanjdan-u-kukuljama-tradicija-koja-traje/",
+            "https://radiosrbac.com/poceli-radovi-na-obnovi-fasade-na-pravoslavnom-hramu-u-kukuljama/"
+          ]
+        },
+        "ba-sr-bl-kosjerovo-otoke-george": {
+          "evidence": "The Kukulje priest distinguished this cemetery church in the hamlet of Otoke from the Resurrection church. The municipality published an Easter service in Kosjerovo under Kukulje parish.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://radiosrbac.com/poceli-radovi-na-obnovi-fasade-na-pravoslavnom-hramu-u-kukuljama/",
+            "https://srbac-rs.com/%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D0%B5%D0%B4-%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D1%9A%D0%B0-%D1%83-%D0%BA%D1%83%D0%BA%D1%83%D1%99%D1%81%D0%BA%D0%BE%D1%98-%D0%BF%D0%B0%D1%80-2/"
+          ]
+        },
+        "ba-sr-bl-kosjerovo-resurrection": {
+          "evidence": "Church register and interview with the parish priest independently name two different churches of Kosjerovo.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://radiosrbac.com/poceli-radovi-na-obnovi-fasade-na-pravoslavnom-hramu-u-kukuljama/",
+            "https://srbac-rs.com/%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D0%B5%D0%B4-%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D1%9A%D0%B0-%D1%83-%D0%BA%D1%83%D0%BA%D1%83%D1%99%D1%81%D0%BA%D0%BE%D1%98-%D0%BF%D0%B0%D1%80-2/"
+          ]
+        },
+        "ba-sr-bl-lepenica-parish": {
+          "evidence": "National register gives Sitneši as parish mailing locality and the 2024 service bulletin confirms the existing church municipality. The same public pastoral phone was printed in the official roster and provided for parish work by the same serving priest.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://radiosrbac.com/lepenicka-parohija-objavila-raspored-bogosluzenja/",
+            "https://radiosrbac.com/proslava-130-godina-hrama-svetog-proroka-ilije-u-lepenici-2/"
+          ],
+          "contacts": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.rtvbn.com/4017634/srbac-potrebna-pomoc-za-cetvoro-maloljetne-djece"
+          ]
+        },
+        "ba-sr-bl-gornja-lepenica-elijah": {
+          "evidence": "Lepenica parish's published services and 130th anniversary liturgy verify the 1891 church.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://radiosrbac.com/lepenicka-parohija-objavila-raspored-bogosluzenja/",
+            "https://radiosrbac.com/proslava-130-godina-hrama-svetog-proroka-ilije-u-lepenici-2/"
+          ]
+        },
+        "ba-sr-bl-gornji-srdevici-peter-paul": {
+          "evidence": "Liturgy at the dependent church explicitly named in the parish schedule.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://radiosrbac.com/lepenicka-parohija-objavila-raspored-bogosluzenja/"
+          ]
+        },
+        "ba-sr-bl-donja-lepenica-transfiguration": {
+          "evidence": "National Church register establishes dedication and cemetery role. Parish published services in Donja Lepenica.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://radiosrbac.com/lepenicka-parohija-objavila-raspored-bogosluzenja/"
+          ]
+        },
+        "ba-sr-bl-donji-srdevici-basil": {
+          "evidence": "Church register establishes dedication and 2014 consecration. The parish schedule lists services at the village chapel.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://radiosrbac.com/lepenicka-parohija-objavila-raspored-bogosluzenja/"
+          ]
+        },
+        "ba-sr-bl-sitnesi-ascension": {
+          "evidence": "Parish seasonal liturgy is explicitly scheduled in this chapel, which local reporting also records.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://radiosrbac.com/lepenicka-parohija-objavila-raspored-bogosluzenja/",
+            "https://radiosrbac.com/2025/10/page/13/"
+          ]
+        },
+        "ba-sr-bl-nozicko-parish": {
+          "evidence": "Active parish explicitly confirmed by its priest and bishop in contemporary reporting.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://radiosrbac.com/dan-duhovne-radosti-u-starom-martincu-osvestan-obnovljeni-hram-svetih-apostola-petra-i-pavla/",
+            "https://radiosrbac.com/episkop-marcanski-sava-osvestao-grobljanski-hram-i-sluzio-svetu-arhijerejsku-litugiju-u-hramu-presvete-trojice-u-nozickom/"
+          ]
+        },
+        "ba-sr-bl-nozicko-dormition": {
+          "evidence": "The resident priest and consecration report refer to the main church as Dormition, corroborated by art-historical evidence and the 2026 feast on the Dormition. The 2019 roster's Nativity title conflicts and is not used.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://radiosrbac.com/2026/08/page/2/",
+            "https://radiosrbac.com/episkop-marcanski-sava-osvestao-grobljanski-hram-i-sluzio-svetu-arhijerejsku-litugiju-u-hramu-presvete-trojice-u-nozickom/"
+          ]
+        },
+        "ba-sr-bl-nozicko-trinity-cemetery": {
+          "evidence": "Dedicated cemetery church, consecrated in May 2026 in an episcopal liturgy and documented separately from the main church.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://radiosrbac.com/episkop-marcanski-sava-osvestao-grobljanski-hram-i-sluzio-svetu-arhijerejsku-litugiju-u-hramu-presvete-trojice-u-nozickom/",
+            "https://radiosrbac.com/dan-duhovne-radosti-u-starom-martincu-osvestan-obnovljeni-hram-svetih-apostola-petra-i-pavla/"
+          ]
+        },
+        "ba-sr-bl-stari-martinac-peter-paul": {
+          "evidence": "Bishop led service in the restored dependent church in July 2026. The parish priest gave the parent by name.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://radiosrbac.com/dan-duhovne-radosti-u-starom-martincu-osvestan-obnovljeni-hram-svetih-apostola-petra-i-pavla/"
+          ]
+        },
+        "ba-sr-bl-razboj-zupski-gabriel": {
+          "evidence": "Church register lists the venue under Nožičko. The 2026 feast and consecration of the new attached hall verify current worship and the local parent.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://radiosrbac.com/razboj-zupski-dobio-novu-parohijsku-salu-zajednistvo-kao-temelj-crkvenog-zivota/",
+            "https://radiosrbac.com/dan-duhovne-radosti-u-starom-martincu-osvestan-obnovljeni-hram-svetih-apostola-petra-i-pavla/"
+          ]
+        },
+        "ba-sr-bl-ilijcani-paraskeva": {
+          "evidence": "Official Serbian Church report records consecration and liturgy in August 2026. Nožičko's priest separately confirms the dependent church.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.spc.rs/sr/news/iz-zivota-crkve/-/17499.osvestana-dva-hrama-i-parohijski-dom-u-eparhiji-banjaluckoj.html",
+            "https://radiosrbac.com/dan-duhovne-radosti-u-starom-martincu-osvestan-obnovljeni-hram-svetih-apostola-petra-i-pavla/"
+          ]
+        },
+        "ba-sr-bl-cukali-marina": {
+          "evidence": "Site is used annually for the local parish feast and was serving by 2026 according to the parish priest. Formal consecration was announced for a later date.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.glassrpske.com/lat/novosti/drustvo/cukalcani-dobijaju-prvi-hram-u-istoriji-sela/356256",
+            "https://radiosrbac.com/2026/07/"
+          ]
+        },
+        "ba-sr-bl-kaoci-mary-magdalene": {
+          "evidence": "Parish schedule and feast coverage corroborate the former construction entry. No second administration inferred from historical Kaoci parish.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://radiosrbac.com/praznike-svete-marije-magdaline-svecano-proslavljen-u-kaocima/",
+            "https://radiosrbac.com/raspored-bogosluzenja-u-srbackim-parohijama-od-lazareve-subote-do-tomine-nedelje/"
+          ]
+        },
+        "ba-sr-bl-prijebljezi-nativity": {
+          "evidence": "The Church roster gives its dedication. The parish lists the Prijebljezi church among its seasonal services.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://radiosrbac.com/raspored-bogosluzenja-u-srbackim-parohijama/",
+            "https://radiosrbac.com/2022/01/page/8/"
+          ]
+        },
+        "ba-sr-bl-dvorine-trinity": {
+          "evidence": "The 2026 parish schedule explicitly lists Divine Liturgy at Dvorine. A previous parish feast confirms the dedication.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://radiosrbac.com/raspored-bogosluzenja-u-srbackim-parohijama-od-lazareve-subote-do-tomine-nedelje/",
+            "https://radiosrbac.com/2025/06/page/10/"
+          ]
+        },
+        "ba-sr-bl-povelic-elijah": {
+          "evidence": "Parish 2026 schedule confirms service, while the Church register confirms dedication and official planning confirms location.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://radiosrbac.com/raspored-bogosluzenja-u-srbackim-parohijama-od-lazareve-subote-do-tomine-nedelje/",
+            "https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mgr/Documents/%D0%97%D0%95%D0%94%D0%94%20%D1%84%D0%BF%20%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B%20%D0%92%D0%B5%D0%BB%D0%B8%D0%B1%D0%BE%D1%80%2C%20%D0%A1%D1%80%D0%B1%D0%B0%D1%86_312478371.pdf#page=22"
+          ]
+        },
+        "ba-sr-bl-stapari-parish": {
+          "evidence": "Parish office is posted as Glamočani 30 under Razboj. Contemporary parish feast and invitation corroborate the current body.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://radiosrbac.com/proslavljena-krsna-slava-hrama-preobrazenja-gospodnjeg-u-razboju-2/",
+            "https://micromreza.com/mitropolit-jefrem-u-nedjelju-osvestava-hram-svetih-apostola-petra-i-pavla-u-kocicevu/"
+          ]
+        },
+        "ba-sr-bl-razboj-ljevcanski-transfiguration": {
+          "evidence": "2026 festal worship confirms active 2004 church. The former church of the same name is expressly disused according to the ecclesiastical register.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://radiosrbac.com/proslavljena-krsna-slava-hrama-preobrazenja-gospodnjeg-u-razboju-2/"
+          ]
+        },
+        "ba-sr-bl-bajinci-lazar-cemetery": {
+          "evidence": "Current regional documentation of the annual village feast and 1962 consecration identifies the older church. The 2019 register gives a second dedication in Bajinci but recent evidence did not distinguish its worship status.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://rtv-gradiska.com/bajinci-selo-na-uscu-vrbasa-u-savu-poznato-po-seretima-i-sportistima/?pismo=cir",
+            "https://www.nezavisne.com/novosti/drustvo/Sava-poplavila-crkvu-i-groblje/470079"
+          ]
+        },
+        "ba-sr-bl-kocicevo-peter-paul": {
+          "evidence": "The chapel under construction in the Church register is the new parish filial church consecrated in October 2026. Contemporary public notice assigns it to ecclesiastical Stapari.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://rtv-gradiska.com/osvestan-hram-svetih-apostola-petra-i-pavla-u-kocicevu/",
+            "https://micromreza.com/mitropolit-jefrem-u-nedjelju-osvestava-hram-svetih-apostola-petra-i-pavla-u-kocicevu/"
+          ]
+        },
+        "ba-sr-bl-kocicevo-peter-paul-cemetery": {
+          "evidence": "The 2019 roster gives this as the separate 1985 cemetery site, identified in the 2026 interview as the older church standing in the village cemetery. Orthogonal to the new consecrated church.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://rtv-gradiska.com/osvecenje-hrama-svetih-apostola-petra-i-pavla-u-kocicevu-u-nedjelju/",
+            "https://rtv-gradiska.com/osvestan-hram-svetih-apostola-petra-i-pavla-u-kocicevu/"
+          ]
+        },
+        "ba-sr-bl-srbac-church-municipality": {
+          "evidence": "Srbac Orthodox Church municipality's parish priest phone is printed by the Serbian Church and publicly published again for parish business. The same clergy and role are confirmed in later worship announcements.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://radiosrbac.com/plivanje-za-bogojavljenski-krst-u-srpcu/",
+            "https://radiosrbac.com/raspored-bogosluzenja-u-srbackim-parohijama-od-lazareve-subote-do-tomine-nedelje/"
+          ]
+        }
+      },
+      "held": [
+        "Srbac's older Protection Church was active in 2025 and retains its historic identity. The October 2026 church report and celebration schedules still describe restoration and move the October liturgy to the existing Resurrection church. Hold the older public worship listing pending observed routine services, so no duplication with the current Srbac Resurrection church.",
+        "Korovi and Vlaknica under Kobaš had construction reported but latest completed worship unclear; municipal public-area events do not verify a service in those buildings.",
+        "Lilić's earlier Saint Elijah church and the nearby newer church, first used for a 2021 service and under construction in 2022, could be the same site reconstructed. Hold until completion, ongoing status and unique venue are clear.",
+        "Other Stapari cemetery sites recorded in the 2019 church register: newer Prince Lazar church in Bajinci, Peter and Paul in Orubica, Baptist in Kočićevo, Ascension and Procopius in Razboj, Trinity in Glamočani, Dormition in Donja Dolina and Lazarus of Bethany in Bardača. No claims of present routine worship from the roster alone.",
+        "Map and parish church bodies divided by civil boundaries. There are distinct localities Glamočani in Srbac and in Laktaši; these data use the Srbac one only.",
+        "Official source used for the 2026 Ilićani consecration is available in search index. Radio Srbac has the contemporary confirmation from the parish priest if that direct link is temporarily inaccessible.",
+        "Only two pastoral phones cross-verified. Some printed emails obscured and generally no independent parish websites found. Osovica Monastery already covered in the monastic contacts packet."
+      ]
     }
   }
 }

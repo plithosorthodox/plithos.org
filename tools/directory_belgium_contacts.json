@@ -1,4 +1,39 @@
 {
+  "be-ge-antwerp-nino": {
+    "address": [
+      "Goedendagstraat 48",
+      "2140 Antwerpen, Belgium"
+    ],
+    "address_source": "https://docs.vlaamsparlement.be/files/pfile?id=2206371#page=1",
+    "sources": [
+      "https://sazu.ge/posts/post/3241",
+      "https://docs.vlaamsparlement.be/files/pfile?id=2206371#page=1",
+      "https://www.archiepiskopia.be/index.php?category=&content=benelux&id=&lang=nl"
+    ],
+    "phones": [
+      "+32 483 47 21 75"
+    ],
+    "emails": [
+      "dekanozidaviti@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.archiepiskopia.be/index.php?category=&content=benelux&id=&lang=nl",
+      "https://sazu.ge/posts/post/3241"
+    ],
+    "contact_checked": "2026-12-16",
+    "checked": "2026-12-16"
+  },
+  "be-ge-brussels-queen-tamar": {
+    "phones": [
+      "+32 2 201 99 50"
+    ],
+    "contact_sources": [
+      "https://www.archiepiskopia.be/index.php?category=&content=benelux&id=&lang=nl",
+      "https://orthodoxia.be/fr/conference-episcopale-orthodoxe-du-benelux/membres/"
+    ],
+    "contact_checked": "2026-12-16",
+    "checked": "2026-12-16"
+  },
   "be-mk-brussels-elijah-michael": {
     "checked": "2026-12-16",
     "phones": [

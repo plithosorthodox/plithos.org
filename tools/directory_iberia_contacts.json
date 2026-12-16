@@ -259,18 +259,23 @@
       "https://www.metropoliespo.com/p/comunidades.html"
     ],
     "contact_sources": [
-      "https://www.metropoliespo.com/p/comunidades.html"
+      "https://www.metropoliespo.com/p/comunidades.html",
+      "https://ec-patr.org/entities/iera-mitropoli-ispanias/"
     ],
     "contact_checked": "2026-12-16",
     "phones": [
       "+34 678 377 121"
+    ],
+    "emails": [
+      "tak13ukr@hotmail.com"
     ]
   },
   "es-ep-madrid-volodymyr": {
     "locality": "Madrid",
     "checked": "2026-12-16",
     "sources": [
-      "https://www.metropoliespo.com/p/comunidades.html"
+      "https://www.metropoliespo.com/p/comunidades.html",
+      "https://ec-patr.org/entities/iera-mitropoli-ispanias/"
     ],
     "contact_sources": [
       "https://www.metropoliespo.com/p/comunidades.html"
@@ -281,7 +286,12 @@
     ],
     "emails": [
       "maupstudio@gmail.com"
-    ]
+    ],
+    "address": [
+      "Calle Julia García Boután 43",
+      "28022 Madrid"
+    ],
+    "address_source": "https://ec-patr.org/entities/iera-mitropoli-ispanias/"
   },
   "es-ep-malaga-nativity-christ": {
     "locality": "Málaga",
@@ -524,6 +534,51 @@
     ],
     "address": [],
     "seat": "Alicante"
+  },
+  "es-ru-prixod-v-chest-isidora-i-leandra-sevilskix": {
+    "locality": "Guadacorte",
+    "checked": "2026-12-16",
+    "site": "https://orthodox-gg.com/",
+    "sources": [
+      "https://orthodoxspain.com/prixod-v-chest-isidora-i-leandra-sevilskix",
+      "https://orthodox-gg.com/?page_id=33"
+    ],
+    "address": [
+      "Capilla de Guadacorte",
+      "11379 Los Barrios, Cádiz"
+    ],
+    "address_source": "https://orthodox-gg.com/?page_id=33",
+    "phones": [
+      "+34 611 146 030"
+    ],
+    "emails": [
+      "hitpalut@gmail.com"
+    ],
+    "contact_sources": [
+      "https://orthodox-gg.com/?page_id=33"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "es-ru-xram-preobrazheniya-gospodnya": {
+    "locality": "Estepona",
+    "checked": "2026-12-16",
+    "site": "https://ortodoxestepona.es/es",
+    "sources": [
+      "https://orthodoxspain.com/xram-preobrazheniya-gospodnya",
+      "https://ortodoxestepona.es/es"
+    ],
+    "address": [
+      "Avenida Parque Selwo 18",
+      "29680 Estepona"
+    ],
+    "address_source": "https://ortodoxestepona.es/es",
+    "emails": [
+      "ortodoxestepona@gmail.com"
+    ],
+    "contact_sources": [
+      "https://ortodoxestepona.es/es"
+    ],
+    "contact_checked": "2026-12-16"
   },
   "pt-ep-albufeira-thomas": {
     "locality": "Albufeira",

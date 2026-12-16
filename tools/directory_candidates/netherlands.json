@@ -6,10 +6,11 @@
   "checked": "2026-11-14",
   "status": "only bodies without sufficient current official classification are held here",
   "published_summary": {
+    "georgia": 1,
     "an-germany": 2,
     "bg-western-central-europe": 1,
     "ep-belgium": 20,
-    "ge-belgium-holland": 2,
+    "ge-belgium-holland": 3,
     "mk-europe": 1,
     "ro-western-europe": 7,
     "ru-archdiocese-western-europe": 3,
@@ -17,7 +18,7 @@
     "ru-hague-and-the-netherlands": 10,
     "sr-western-europe": 10,
     "ukraine-uoc": 2,
-    "total": 61
+    "total": 63
   },
   "candidates": [
     {
@@ -261,6 +262,10 @@
       "checked": "2026-12-16",
       "source": "https://mpee.mk/category/utrext",
       "address": "Public venue in Rossum. The church lists a separate postal address in Nieuwegein."
+    },
+    "ge-benelux-netherlands": {
+      "checked": "2026-12-16",
+      "audit": "See Georgian Benelux review in the Belgium ledger."
     }
   }
 }

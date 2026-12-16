@@ -8,7 +8,7 @@
   "method": "Current official patriarchal, diocesan, parish, mission, and government sources were checked. Search and map results were used only for discovery. Unclear or historically documented bodies remain here rather than being published as current rows.",
   "published_summary": {
     "by_country": {
-      "GI": 1,
+      "GI": 2,
       "MT": 9
     },
     "ep-malta": 5,
@@ -16,8 +16,9 @@
     "ru-great-britain-and-western-europe-rocor": 1,
     "russia": 1,
     "sr-switzerland": 1,
-    "total": 10,
-    "ge-western-europe": 1
+    "total": 11,
+    "ge-western-europe": 1,
+    "ru-sourozh": 1
   },
   "candidates": [
     {
@@ -121,6 +122,14 @@
       "checked": "2026-12-16",
       "canonical_roster": "https://www.qartulieklesiabcn.es/eparquia-europa-occidental",
       "reconciliation_ledger": "tools/directory_candidates/france.json, current_parish_review, ge-western-europe-france"
+    },
+    "gi-sourozh-rocor-contacts": {
+      "checked": "2026-12-16",
+      "notes": {
+        "Moscow St George": "Moscow DECR and the Iberian Diocese explicitly said the entity canonically belongs to the Diocese of Sourozh, ministered to by an Iberian diocesan priest under bishop's blessing. The current Iberian diocesan roster lists this parish in its directory and its own website identifies that regional ministry. I found no explicit transfer decree. Use Sourozh canonical parent and retain Iberian participation through cited sources. Latest private-to-parish own visitor contact, dated past service, and local reporting confirm St Bernard Church. The archival Anglican cathedral directory venue may still be used for announced services but is not shown as the main point at present.",
+        "ROCOR St Frideswide": "Distinct newly founded diocesan parish with 2025 inaugural liturgy and 2026 distinct contact and King's Chapel address. Moscow St George priest attended the inauguration, and the Iberian report explicitly calls him rector of St George, confirming the communities are different. No need to reuse unrelated parish site.",
+        "Serbian Orthodox presence": "The current St George public source names the visiting Serbian priest for joint liturgy and Chronicle states he serves Fuengirola. No Gibraltar Serbian parish or routine ministry was independently documented. Existing parish engagement is not grounds to add a Gibraltar Serbian entity."
+      }
     }
   }
 }

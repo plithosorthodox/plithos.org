@@ -13,9 +13,10 @@
       "total": 6
     },
     "ep-spain": {
-      "ES": 31,
-      "PT": 24,
-      "total": 55
+      "ES": 35,
+      "PT": 25,
+      "total": 61,
+      "GI": 1
     },
     "ge-western-europe": {
       "ES": 10,
@@ -54,7 +55,7 @@
     },
     "ES": 237,
     "PT": 62,
-    "total": 308
+    "total": 314
   },
   "candidates": [
     {
@@ -428,6 +429,25 @@
           ]
         }
       ]
+    },
+    "ep-iberia-vicariates": {
+      "checked": "2026-12-16",
+      "notes": {
+        "Central and northern": "Current metropolitan directory groups Madrid, Alcorcón, Getafe, Parla, Alcalá, Guadalajara, Valladolid, Villarrobledo and Gibraltar mission here. Madrid seat, Spain, with neighboring territory admitted separately.",
+        "Eastern": "Jurisdiction groups Barcelona, Tarragona, Valencia, Alicante, Catalonia and Ibiza worship here. Alicante's Torrevieja location is parish-dependent and can remain nested under its parish.",
+        "Southern": "Jurisdiction groups Málaga, Ronda, Marbella, Torremolinos, Fuengirola, Sevilla, Jerez, Córdoba and Cartagena. Its southern Spanish scope additionally names Ceuta and Melilla but lists no verified public Orthodox congregation for either enclave.",
+        "Canary Islands": "Use the current metropolitan name and Las Palmas seat. The old central patriarchal entry instead called it Atlantic Islands with Tenerife seat, included the Portuguese islands, and should not override the current direct diocesan roster. Current Portuguese islands are under fifth vicariate.",
+        "Portugal": "The current direct metropolitan roster groups all existing Portuguese EP parishes here, covers Galicia and gives three internal geographic list sections. Those section labels did not establish named offices or separate administrations. Central patriarchal listing supplies officially named Lisboa seat and confirms jurisdiction's Galicia scope.",
+        "Builder notes": "Current Iberia source builder allows only parish/monastery kind and ES/PT for its own shard. Gibraltar rows or administration rows need the existing builder intended for those shapes, or a minimal extension of the canonical source structure by the integration worker. Parish ID continuity matters when assigning a newly added administrative parent. No tracked changes made by researcher."
+      }
+    },
+    "gi-ep-and-spain-contacts": {
+      "checked": "2026-12-16",
+      "notes": {
+        "EP Bartholomew and Barnabas": "Current metropolitan roster directly names this mission and its own clergy role contact. It states occasional worship at various locations. Greek central roster and an older diocesan report describe the Anglican Holy Trinity cathedral, but the current local jurisdiction does not promise the same site. Keep the canonical mission with no fixed address.",
+        "Spain direct sites": "Guadacorte and Gibraltar share one official website and public rector contacts by own publication. Spanish diocesan convention parent remains unchanged for Guadacorte. Estepona, the distinct Transfiguration church in a separate town, has its own current website and email, a publicly active dated schedule, and its own visitor street. Do not substitute Fr Alexei's other community's phone into that record solely because he serves at Estepona as well."
+      },
+      "updated_madrid_source": "https://www.metropoliespo.com/p/comunidades.html"
     }
   }
 }
