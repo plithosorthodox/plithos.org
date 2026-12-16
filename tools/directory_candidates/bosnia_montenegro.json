@@ -3264,6 +3264,47 @@
           "reason": "Consecrated monastic-lodging chapels. Separate public access remains unclear."
         }
       ]
+    },
+    "ba-zvornik-tuzla-derventa-contacts": {
+      "v": 1,
+      "country": "BA",
+      "checked": "2026-12-16",
+      "scope": "Derventa Deanery and churches in the western part of the Eparchy of Zvornik and Tuzla",
+      "summary": {
+        "deaneries_added": 1,
+        "parish_rows_updated": 21,
+        "venue_rows_updated": 5,
+        "monastery_rows_updated": 3,
+        "distinct_phone_numbers": 35,
+        "distinct_emails": 22
+      },
+      "primary_sources": [
+        "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko",
+        "https://www.eparhijazt.com/eparhija/namjesnistva"
+      ],
+      "decisions": [
+        "The current official directory links 21 parish entries. The introductory count says 20, reflecting an older jurisdictional statement. The 21 linked parish rows match stable published IDs exactly. All 21 have an expressly published parish contact.",
+        "The numeric office is labeled fax on the First Dormition Cathedral Parish page and phone on the deanery page. It remains a telephone field only on the deanery row.",
+        "Brod parish numbers and other clergy-listed addresses and phones come from the current diocese's parish-specific contact blocks. Where an address appears as a different address for the priest, or a numbered address cannot be independently identified as a parish office, this packet leaves it off. Both Transfiguration parish rows use the published worship/administrative seat.",
+        "Individual parish and monastery profiles are hosted by the eparchy. They are credited in the source and contact fields, with no independent website inferred.",
+        "Existing numbered administrative parishes sharing a church remain separate offices. The cathedral and other physical venues retain their stable IDs and are not duplicated for common use.",
+        "The Monastery of the Holy Trinity and the Transfiguration Church are distinct venues in Podnovlje. The monastery phone and the parish numbers are sourced separately.",
+        "The November 2026 diocesan liturgy establishes that the Derventa Transfiguration Church is in use with formal consecration planned for 2027."
+      ],
+      "held": [
+        {
+          "lead": "Fourth monastery referred to in the deanery summary",
+          "reason": "Three monastery contacts verified here. The fourth was not named on the deanery profile and no canonical deanery affiliation was inferred."
+        },
+        {
+          "lead": "Dedicated parish websites",
+          "reason": "No independent website verified in the official parish pages checked."
+        }
+      ],
+      "majevac_current_contact": {
+        "decision": "Retain the public Majevac landline. Hold the shared clergy mobile while the current parallel assignment is checked.",
+        "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/majevacka"
+      }
     }
   }
 }

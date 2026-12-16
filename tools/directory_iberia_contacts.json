@@ -630,6 +630,404 @@
     ],
     "checked": "2026-12-16"
   },
+  "es-ro-avila": {
+    "name": "Holy Protomartyr and Archdeacon Stephen Romanian Orthodox Parish in Ávila",
+    "local": "Parohia „Sfântul Întâiul Mucenic și Arhidiacon Ștefan\" din Ávila",
+    "locality": "Ávila",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/304-decembrie-2025/3806-festival-de-colinde-in-protopopiatul-asturias"
+    ],
+    "phones": [
+      "+34 642 889 514"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "ionitamarius80@yahoo.com"
+    ],
+    "address": [
+      "Real Monasterio de Santo Tomás",
+      "Plaza de Granada 1",
+      "Ávila"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-asturias"
+  },
+  "es-ro-gijon-oviedo": {
+    "name": "St Anthony the Great Romanian Orthodox Parish in Gijón and Oviedo",
+    "local": "Parohia „Sfântul Cuvios Antonie cel Mare\" din Gijón-Oviedo",
+    "locality": "Gijón",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/304-decembrie-2025/3806-festival-de-colinde-in-protopopiatul-asturias",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/302-octombrie-2025/3728-comunicat-de-presa-parohia-gijon"
+    ],
+    "phones": [
+      "+34 647 874 347"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "ortodoxasturias@protonmail.com"
+    ],
+    "address": [
+      "Calle Puerto del Palo 4",
+      "Gijón, Asturias"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-asturias"
+  },
+  "es-ro-la-coruna": {
+    "name": "St John the New of Suceava Romanian Orthodox Parish in A Coruña",
+    "local": "Parohia „Sfântul Ioan cel Nou de la Suceava\" din A Coruña",
+    "locality": "A Coruña",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/304-decembrie-2025/3806-festival-de-colinde-in-protopopiatul-asturias"
+    ],
+    "phones": [
+      "+34 680 914 092"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "trifan.danu@yahoo.es"
+    ],
+    "address": [
+      "Parroquia da Resurrección do Señor",
+      "Rúa das Petunias 8",
+      "15008 A Coruña"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-asturias"
+  },
+  "es-ro-leon": {
+    "name": "St Joseph the New of Partoș Romanian Orthodox Parish in León",
+    "local": "Parohia „Sfântul Ierarh Iosif cel Nou de la Partoș\" din León",
+    "locality": "León",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/304-decembrie-2025/3806-festival-de-colinde-in-protopopiatul-asturias",
+      "https://www.monasterioortodoxoleon.com/contact-2"
+    ],
+    "phones": [
+      "+34 642 912 878"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.monasterioortodoxoleon.com/contact-2"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "prporfirie@gmail.com"
+    ],
+    "address": [
+      "Avenida del Alcalde Miguel Castaño 57, bajo",
+      "24005 León"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "site": "https://www.monasterioortodoxoleon.com/es/parohia",
+    "parent": "es-ro-deanery-asturias"
+  },
+  "es-ro-lugo": {
+    "name": "Holy Hieromartyr Charalambos Romanian Orthodox Parish in Lugo",
+    "local": "Parohia „Sfântul Sfințit Mucenic Haralambie\" din Lugo",
+    "locality": "Lugo",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/304-decembrie-2025/3806-festival-de-colinde-in-protopopiatul-asturias"
+    ],
+    "phones": [
+      "+34 624 437 368"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "sfantulharalambielugo@gmail.com"
+    ],
+    "address": [
+      "Rúa Bispo Ona de Echave 14",
+      "27002 Lugo"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-asturias"
+  },
+  "es-ro-monforte-de-lemos": {
+    "name": "Romanian Orthodox Filial Community in Monforte de Lemos",
+    "local": "Filia ortodoxă română din Monforte de Lemos",
+    "locality": "Monforte de Lemos",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "phones": [
+      "+34 624 437 368"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "sfantulharalambielugo@gmail.com"
+    ],
+    "address": [
+      "Igrexa de Santa María da Régoa",
+      "Rúa Costa da Pena",
+      "27400 Monforte de Lemos, Lugo"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-lugo"
+  },
+  "es-ro-montejos-del-camino-monastery": {
+    "name": "St Joseph the New of Partoș Romanian Orthodox Monastery in Montejos del Camino",
+    "local": "Mănăstirea „Sfântul Ierarh Iosif cel Nou de la Partoș\" din León",
+    "locality": "Montejos del Camino, Valverde de la Virgen",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.monasterioortodoxoleon.com/contact",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/317-septembrie-2026/4056-sf-iosif-cel-nou-de-la-partos-praznuit-la-leon"
+    ],
+    "phones": [
+      "+34 642 912 878"
+    ],
+    "contact_sources": [
+      "https://www.monasterioortodoxoleon.com/contact"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "prporfirie@gmail.com"
+    ],
+    "address": [
+      "Zona Diseminado los Picones 3",
+      "24282 Montejos del Camino, León"
+    ],
+    "address_source": "https://www.monasterioortodoxoleon.com/contact",
+    "site": "https://www.monasterioortodoxoleon.com/",
+    "parent": "ro-spain"
+  },
+  "es-ro-palencia": {
+    "name": "St Dometius the Merciful of Râmeț Romanian Orthodox Parish in Palencia",
+    "local": "Parohia „Sfântul Cuvios Dometie cel Milostiv de la Râmeț\" din Palencia",
+    "locality": "Palencia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/304-decembrie-2025/3806-festival-de-colinde-in-protopopiatul-asturias"
+    ],
+    "phones": [
+      "+34 642 880 858"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "iuliangrosu10@gmail.com"
+    ],
+    "address": [
+      "Ermita de Santo Domingo de la Calzada",
+      "Carretera de Carrión 11",
+      "34005 Palencia"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-asturias"
+  },
+  "es-ro-plasencia": {
+    "name": "Holy Martyr Sabbas of Buzău Romanian Orthodox Parish in Plasencia",
+    "local": "Parohia „Sfântul Mucenic Sava de la Buzău\" din Plasencia",
+    "locality": "Plasencia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/304-decembrie-2025/3806-festival-de-colinde-in-protopopiatul-asturias",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/314-iunie-2026/3975-tabara-de-vara-parohia-plasencia"
+    ],
+    "phones": [
+      "+34 642 567 973"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "parroquiaplacencia@gmail.com"
+    ],
+    "address": [
+      "Convento de San Ildefonso",
+      "Calle Sancho Polo 8",
+      "10600 Plasencia, Cáceres"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-asturias"
+  },
+  "es-ro-ribadeo": {
+    "name": "Romanian Orthodox Filial Community in Ribadeo",
+    "local": "Filia ortodoxă română din Ribadeo",
+    "locality": "Ove, Ribadeo",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "phones": [
+      "+34 624 437 368"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "sfantulharalambielugo@gmail.com"
+    ],
+    "address": [
+      "Ermida de Santa Cruz de Ove",
+      "Área Recreativa de Santa Cruz",
+      "27713 Ribadeo, Lugo"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-lugo"
+  },
+  "es-ro-salamanca": {
+    "name": "St Basil the Great Romanian Orthodox Parish in Salamanca",
+    "local": "Parohia „Sfântul Ierarh Vasile cel Mare\" din Salamanca",
+    "locality": "Salamanca",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/304-decembrie-2025/3806-festival-de-colinde-in-protopopiatul-asturias",
+      "https://www.diocesisdesalamanca.com/agenda/lista/p%C3%A1gina/3/?tribe-bar-date=2026-01-16"
+    ],
+    "phones": [
+      "+34 642 514 692"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "salamancaortodox@gmail.com"
+    ],
+    "address": [
+      "Iglesia de Santa María de los Caballeros",
+      "Calle de las Úrsulas 5",
+      "37002 Salamanca"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-asturias"
+  },
+  "es-ro-segovia": {
+    "name": "St George of Cernica Romanian Orthodox Parish in Cuéllar",
+    "local": "Parohia „Sfântul Cuvios Gheorghe de la Cernica\" din Segovia",
+    "locality": "Cuéllar",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/304-decembrie-2025/3806-festival-de-colinde-in-protopopiatul-asturias",
+      "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2013/107-martie-2013/525-instalarea-noului-preot-in-parohia-segovia"
+    ],
+    "phones": [
+      "+34 624 096 124"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Calle Las Vacas 6",
+      "40200 Cuéllar, Segovia"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-asturias"
+  },
+  "es-ro-valladolid": {
+    "name": "St Gregory the Theologian Romanian Orthodox Parish in Valladolid",
+    "local": "Parohia „Sfântul Grigorie Teologul\" din Valladolid",
+    "locality": "Valladolid",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/304-decembrie-2025/3806-festival-de-colinde-in-protopopiatul-asturias"
+    ],
+    "phones": [
+      "+34 600 839 470"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "laurentiudatcu2004@yahoo.com"
+    ],
+    "address": [
+      "Capilla de Santa Teresa de Jesús",
+      "Calle Cardenal Torquemada 20-22",
+      "47010 Valladolid"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-asturias"
+  },
+  "es-ro-vigo": {
+    "name": "Holy Hieromartyr Blaise of Sebaste Romanian Orthodox Parish in Vigo",
+    "local": "Parohia „Sfântul Sfințit Mucenic Vlasie, Episcopul Sevastiei\" din Vigo",
+    "locality": "Alcabre, Vigo",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/304-decembrie-2025/3806-festival-de-colinde-in-protopopiatul-asturias",
+      "https://www.atlantico.net/vigo/iglesia-ortodoxa-abre-parroquia-rumanos-vigo_1_20230912-1923564.html"
+    ],
+    "phones": [
+      "+34 624 101 374"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "sergiubote2014@gmail.com"
+    ],
+    "address": [
+      "Camino da Igrexa 68",
+      "36208 Alcabre, Vigo"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+    "parent": "es-ro-deanery-asturias"
+  },
+  "es-ro-zamora": {
+    "name": "Romanian Orthodox Filial Community in Zamora",
+    "local": "Filia ortodoxă română din Zamora",
+    "locality": "Zamora",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+      "https://salamancartvaldia.es/noticia/2025-01-07-asi-se-celebra-en-salamanca-la-navidad-ortodoxa-360984"
+    ],
+    "phones": [
+      "+34 642 514 692"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "salamancaortodox@gmail.com"
+    ],
+    "parent": "es-ro-salamanca"
+  },
   "es-rocor-alicante-john-theologian": {
     "locality": "Alicante",
     "checked": "2026-12-16",
@@ -1884,6 +2282,428 @@
     "emails": [
       "sergio.ua000@gmail.com"
     ]
+  },
+  "pt-ro-alcochete": {
+    "name": "Romanian Orthodox Filial Community in Alcochete",
+    "local": "Filia ortodoxă română din Alcochete",
+    "locality": "Alcochete",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+      "https://bo.cm-alcochete.pt/FileUploads/municipio/camara-municipal/reunioes-de-camara/2025/atacma-18_2025-09-17.pdf#page=11",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/312-aprilie-2026/3924-2026-04-12-13-41-57"
+    ],
+    "parent": "pt-ro-setubal",
+    "address": [
+      "Capela de São Sebastião",
+      "Rua da Liberdade 236",
+      "Quinta do Valbom",
+      "2890-102 Alcochete"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+    "phones": [
+      "+351 966 256 585"
+    ],
+    "emails": [
+      "burzocornelco@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "pt-ro-aldeia-de-santa-margarida-monastery": {
+    "name": "Dormition of the Mother of God Romanian Orthodox Monastery in Aldeia de Santa Margarida",
+    "local": "Mănăstirea „Adormirea Maicii Domnului\" din Aldeia de Santa Margarida",
+    "locality": "Aldeia de Santa Margarida, Idanha-a-Nova",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/300-august-2025/3690-ps-teofil-la-praznicul-adormirii-maicii-domnului"
+    ],
+    "parent": "ro-spain",
+    "address": [
+      "Lage do Lobos, Fonte do Cortiço ou Freixal",
+      "6060-021 Aldeia de Santa Margarida"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+    "phones": [
+      "+40 743 956 955",
+      "+34 641 602 447"
+    ],
+    "emails": [
+      "manastirea.adormireamd@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "pt-ro-castro-marim": {
+    "name": "Romanian Orthodox Filial Community in Castro Marim",
+    "local": "Filia ortodoxă română din Castro Marim",
+    "locality": "Castro Marim",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+      "https://cm-castromarim.pt/info/conteudo/revelim-de-sto-antonio"
+    ],
+    "parent": "pt-ro-faro",
+    "address": [
+      "Ermida de Santo António",
+      "Colina do Revelim de Santo António",
+      "Castro Marim"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+    "phones": [
+      "+351 965 773 965"
+    ],
+    "emails": [
+      "parohia.faro@gmail.com",
+      "faro.pr.ioan@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "pt-ro-estoril": {
+    "name": "St John the Russian Romanian Orthodox Parish in Estoril",
+    "local": "Parohia „Sfântul Ioan Rusul\" din Estoril",
+    "locality": "Estoril, Cascais",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+      "https://www.europe.anglican.org/about-us/where-we-are/churches/st-paul-estoril"
+    ],
+    "address": [
+      "St Paul's Anglican Church",
+      "Avenida dos Bombeiros Voluntários 59",
+      "2765-202 Estoril"
+    ],
+    "address_source": "https://www.europe.anglican.org/about-us/where-we-are/churches/st-paul-estoril",
+    "phones": [
+      "+351 964 297 355",
+      "+351 913 393 660"
+    ],
+    "emails": [
+      "paroquiaortodoxaromenalisboa@gmail.com",
+      "susanamoody@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia"
+    ],
+    "contact_checked": "2026-12-16",
+    "parent": "pt-ro-deanery-portugal"
+  },
+  "pt-ro-faro": {
+    "name": "Holy Apostle Thomas Romanian Orthodox Parish in Faro",
+    "local": "Parohia „Sfântul Apostol Toma\" din Faro",
+    "locality": "Faro",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia"
+    ],
+    "address": [
+      "Igreja de São Sebastião",
+      "Largo de São Sebastião",
+      "8800-155 Faro"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+    "phones": [
+      "+351 965 773 965"
+    ],
+    "emails": [
+      "parohia.faro@gmail.com",
+      "faro.pr.ioan@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia"
+    ],
+    "contact_checked": "2026-12-16",
+    "parent": "pt-ro-deanery-portugal"
+  },
+  "pt-ro-lisabona": {
+    "name": "Entry of the Mother of God into the Temple Romanian Orthodox Parish in Lisbon",
+    "local": "Parohia „Intrarea Maicii Domnului în Biserică\" din Lisabona",
+    "locality": "Lisboa",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+      "https://paroquiaortodoxaromenalisboa.blogspot.com/",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/304-decembrie-2025/3831-ps-teofil-de-iberia-in-parohia-lisabona"
+    ],
+    "address": [
+      "Capela de São Crispim e São Crispiniano",
+      "Rua de São Mamede 18B",
+      "1100-534 Lisboa"
+    ],
+    "address_source": "https://paroquiaortodoxaromenalisboa.blogspot.com/",
+    "phones": [
+      "+351 963 205 541"
+    ],
+    "emails": [
+      "paroquiaortodoxaromenalisboa@gmail.com",
+      "pionflorentin@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia"
+    ],
+    "contact_checked": "2026-12-16",
+    "site": "https://paroquiaortodoxaromenalisboa.blogspot.com/",
+    "parent": "pt-ro-deanery-portugal"
+  },
+  "pt-ro-loures-monastery": {
+    "name": "Presentation of the Lord Romanian Orthodox Monastery in Loures",
+    "local": "Mănăstirea „Întâmpinarea Domnului\" din Loures",
+    "locality": "Apelação, Loures",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/312-aprilie-2026/3924-2026-04-12-13-41-57",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/300-august-2025/3691-centrul-comunitar-din-portugalia-sfintirea-paraclisului"
+    ],
+    "parent": "ro-spain",
+    "address": [
+      "Quinta dos Fartos, Lote 23",
+      "Apelação, Loures"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+    "phones": [
+      "+351 927 570 070"
+    ],
+    "emails": [
+      "mosteiro.lisboa@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "pt-ro-madeira": {
+    "name": "St John Climacus Romanian Orthodox Parish in Funchal",
+    "local": "Parohia „Sfântul Cuvios Ioan Scărarul\" din Madeira",
+    "locality": "Funchal, Madeira",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+      "https://visitmadeira.com/pt/o-que-fazer/viver-a-cidade-do-funchal/explorar-a-cidade/igrejas-no-funchal/capela-de-santa-catarina/"
+    ],
+    "address": [
+      "Capela de Santa Catarina",
+      "Avenida do Infante, Parque de Santa Catarina",
+      "Funchal, Madeira"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+    "phones": [
+      "+351 918 669 297"
+    ],
+    "emails": [
+      "parohia_madeira@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia"
+    ],
+    "contact_checked": "2026-12-16",
+    "parent": "pt-ro-deanery-portugal"
+  },
+  "pt-ro-portimao-lagos": {
+    "name": "St John the Baptist and St Joseph the Confessor Romanian Orthodox Parish in Lagos",
+    "local": "Parohia „Sfântul Ioan Botezătorul și Sfântul Iosif Mărturisitorul\" din Portimão-Lagos",
+    "locality": "Lagos",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4153-taina-sfantului-maslu-in-parohia-portimao-lagos",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2018/177-aprilie-2018/1557-slujba-invierii-locatii-si-orar-episcopia-spaniei-si-portugaliei"
+    ],
+    "address": [
+      "Ermida de São João Baptista",
+      "Estrada Nacional 125",
+      "Lagos"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+    "phones": [
+      "+351 969 127 928"
+    ],
+    "emails": [
+      "parohia.lagos.portimao@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia"
+    ],
+    "contact_checked": "2026-12-16",
+    "parent": "pt-ro-deanery-portugal"
+  },
+  "pt-ro-porto": {
+    "name": "St Sophrony of Essex Romanian Orthodox Episcopal Chapel in Porto",
+    "local": "Paraclisul Episcopal „Sfântul Cuvios Sofronie de la Essex\" din Porto",
+    "locality": "Porto",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+      "https://possp.pt/",
+      "https://possp.pt/contact/"
+    ],
+    "address": [
+      "Capela de Nossa Senhora da Lada",
+      "Cais da Ribeira 24",
+      "4000-509 Porto"
+    ],
+    "address_source": "https://possp.pt/",
+    "phones": [
+      "+351 910 628 615",
+      "+40 748 985 237"
+    ],
+    "emails": [
+      "contact@possp.pt"
+    ],
+    "contact_sources": [
+      "https://possp.pt/contact/",
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia"
+    ],
+    "contact_checked": "2026-12-16",
+    "site": "https://possp.pt/",
+    "parent": "pt-ro-deanery-portugal"
+  },
+  "pt-ro-santarem": {
+    "name": "Ascension of the Lord Romanian Orthodox Parish in Santarém",
+    "local": "Parohia „Înălțarea Domnului\" din Santarém",
+    "locality": "Santarém",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+      "https://parohiasantarem.blogspot.com/",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2018/177-aprilie-2018/1557-slujba-invierii-locatii-si-orar-episcopia-spaniei-si-portugaliei"
+    ],
+    "address": [
+      "Capela de Nossa Senhora do Monte",
+      "Rua Senhora do Monte",
+      "2005-180 Santarém"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+    "phones": [
+      "+351 918 669 297",
+      "+351 969 637 090"
+    ],
+    "emails": [
+      "parohiasantarem@yahoo.com",
+      "ciurean_flo@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia"
+    ],
+    "contact_checked": "2026-12-16",
+    "site": "https://parohiasantarem.blogspot.com/",
+    "parent": "pt-ro-deanery-portugal"
+  },
+  "pt-ro-setubal": {
+    "name": "Three Holy Hierarchs Romanian Orthodox Parish in Setúbal",
+    "local": "Parohia „Sfinții Trei Ierarhi\" din Setúbal",
+    "locality": "Setúbal",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+      "https://bo.cm-alcochete.pt/FileUploads/municipio/camara-municipal/reunioes-de-camara/2025/atacma-18_2025-09-17.pdf#page=11"
+    ],
+    "address": [
+      "Capela da Nossa Senhora da Saúde",
+      "Rua Outeiro da Saúde 5",
+      "2900-543 Setúbal"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+    "phones": [
+      "+351 966 256 585"
+    ],
+    "emails": [
+      "burzocornelco@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia"
+    ],
+    "contact_checked": "2026-12-16",
+    "parent": "pt-ro-deanery-portugal"
+  },
+  "pt-ro-sines": {
+    "name": "Holy Apostle Bartholomew Romanian Orthodox Parish in Sines",
+    "local": "Parohia „Sfântul Apostol Bartolomeu\" din Sines",
+    "locality": "Sines",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/300-august-2025/3690-ps-teofil-la-praznicul-adormirii-maicii-domnului",
+      "https://www.sines.pt/uploads/document/file/6614/Sines_Municipal_15__Agosto_2017_.pdf#page=23"
+    ],
+    "address": [
+      "Ermida de São Bartolomeu",
+      "Cadaveira, Sines"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+    "phones": [
+      "+351 927 602 673"
+    ],
+    "emails": [
+      "parohia_sines@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia"
+    ],
+    "contact_checked": "2026-12-16",
+    "parent": "pt-ro-deanery-portugal"
+  },
+  "pt-ro-sintra-mucifal": {
+    "name": "Saints Sila, Paisie and Natan of Sihăstria Putnei Romanian Orthodox Parish in Mucifal",
+    "local": "Parohia „Sfinții Cuvioși Sila, Paisie și Natan de la Sihăstria Putnei\" din Sintra-Mucifal",
+    "locality": "Mucifal, Colares, Sintra",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4109-ps-timotei-a-slujit-in-parohia-sintra-sao-pedro"
+    ],
+    "address": [
+      "Capela de Nossa Senhora das Dores",
+      "Largo de Nossa Senhora das Dores 16",
+      "2705-239 Colares, Sintra"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+    "phones": [
+      "+351 964 297 355"
+    ],
+    "emails": [
+      "parohiasintra@gmail.com",
+      "adrianadam703@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia"
+    ],
+    "contact_checked": "2026-12-16",
+    "parent": "pt-ro-deanery-portugal"
+  },
+  "pt-ro-sintra-sao-pedro": {
+    "name": "Protection of the Mother of God Romanian Orthodox Parish in Sintra",
+    "local": "Parohia „Acoperământul Maicii Domnului\" din Sintra-São Pedro",
+    "locality": "São Pedro de Penaferrim, Sintra",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+      "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4109-ps-timotei-a-slujit-in-parohia-sintra-sao-pedro"
+    ],
+    "address": [
+      "Estrada Chão de Meninos 11",
+      "2710-497 Sintra"
+    ],
+    "address_source": "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+    "phones": [
+      "+351 917 638 835"
+    ],
+    "emails": [
+      "paroquiaortodoxaromenalisboa@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia"
+    ],
+    "contact_checked": "2026-12-16",
+    "parent": "pt-ro-deanery-portugal"
   },
   "pt-rocor-lisbon-diocesan-mission": {
     "locality": "Lisboa",

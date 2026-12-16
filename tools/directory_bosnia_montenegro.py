@@ -9037,6 +9037,28 @@ ROWS['sr-banja-luka'].extend([
     },
 ])
 
+ROWS['sr-zvornik-tuzla'][0:0] = [
+    {
+        'id': 'ba-sr-zt-derventa-deanery',
+        'parent': 'sr-zvornik-tuzla',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Derventa Deanery',
+        'local': 'Архијерејско намјесништво дервентско',
+        'seat': 'Derventa',
+        'country': 'BA',
+        'address': ['Trg pravoslavlja bb', '74400 Derventa', 'Bosnia and Herzegovina'],
+        'sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko',
+         'https://www.eparhijazt.com/eparhija/namjesnistva',
+         'https://spc.rs/sr/news/iz-zivota-crkve/-/16129.bratski-sastanak-svestenstva-namesnistva-derventskog.html'],
+        'checked': '2026-12-16',
+        'phones': ['+387 53 333 108'],
+        'emails': ['arhijerejskinamjesnik@gmail.com'],
+        'contact_sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko'],
+        'contact_checked': '2026-12-16',
+    },
+]
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_bosnia_montenegro_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -9065,7 +9087,7 @@ EXPECTED = {
     "sr-milesevo": 19,
     "sr-montenegro-littoral": 189,
     "sr-zahumlje-herzegovina": 96,
-    "sr-zvornik-tuzla": 607,
+    "sr-zvornik-tuzla": 608,
 }
 
 

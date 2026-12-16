@@ -5123,3 +5123,38 @@ SEATS.update({place: place for place in (
     "Radovish",
     "Vinica",
 )})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Aveiro",
+    "Bosanski Lužani, Derventa",
+    "Brod",
+    "Derventa",
+    "Donja Bišnja, Derventa",
+    "Donja Lupljanica, Derventa",
+    "Donjani, Dugo Polje, Modriča",
+    "Donje Brestovo, Stanari",
+    "Donji Detlak, Derventa",
+    "Gijón",
+    "Gornji Kalenderovci, Derventa",
+    "Liješće, Brod",
+    "Loures",
+    "Majevac, Doboj",
+    "Novo Naselje, Derventa",
+    "Osinja, Derventa",
+    "Podnovlje, Doboj",
+    "Pojezna, Derventa",
+    "Srpska Varoš, Derventa",
+    "Velika Sočanica, Derventa",
+    "Vinska, Brod",
+    "Čardak, Derventa",
+)})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Kichevo",
+    "Peshtani",
+    "Struga",
+    "Velgoshti",
+    "Vevchani",
+)})

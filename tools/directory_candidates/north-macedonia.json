@@ -7,8 +7,8 @@
   "method": "Current official patriarchal, synodal, diocesan, parish, monastery, clergy, and service sources were checked. Search and map results were used only for discovery. The published union follows the current Macedonian Orthodox Church structure after the 2023 integration of the former Orthodox Ohrid Archbishopric. Historical, ruined, abandoned, unfinished, unconsecrated, duplicated, archaeologically attested, or otherwise unclear bodies remain here rather than being published as current rows.",
   "published_summary": {
     "macedonia": 109,
-    "mk-bregalnica": 32,
-    "mk-debar-kicevo": 47,
+    "mk-bregalnica": 38,
+    "mk-debar-kicevo": 64,
     "mk-kumanovo-osogovo": 30,
     "mk-povardarie": 154,
     "mk-prespa-pelagonia": 13,
@@ -788,6 +788,29 @@
           "source": "https://dke.org.mk/vesti/izvestuvanje-za-pozharot-vo-hramot-sveti-jovan-bogoslov-kaneo/",
           "reason": "Eparchy reported the fire was extinguished without initial signs of serious damage and issued no visitor closure in the notice."
         }
+      ]
+    },
+    "mk-dke-deaneries-parishes": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "scope": "Debar and Kichevo Eparchy's five deaneries and corroborated parish bodies",
+      "sources": [
+        "https://dke.org.mk/eparhija/istorijat/",
+        "https://arhiva.dke.org.mk/index.php/namesnistva",
+        "https://dke.org.mk/eparhija/sveshtenstvo/",
+        "https://dke.org.mk/kontakt/",
+        "https://svtroicaohrid.weebly.com/kontakt.html",
+        "https://ohrid1.com/archives/102117"
+      ],
+      "current_counts": {
+        "deaneries": 5,
+        "named_parishes_in_packet": 12,
+        "parishes_eparchy_reports": 33
+      },
+      "held": [
+        "Preserve eparchial parent for the four current rural parishes whose deanery is not named in a source.",
+        "Numeric Ohrid parishes 2 through 7 and 9 require a current cross-match of numbered institutions to shared churches.",
+        "The older roster gives personal contact numbers beside clergy residences. Use current named parish role contacts and omit those older details."
       ]
     }
   }

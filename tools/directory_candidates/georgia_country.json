@@ -7,10 +7,11 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 250,
+    "total": 256,
     "contacts": 0,
     "ge-zugdidi": 50,
-    "ge-poti": 13
+    "ge-poti": 13,
+    "ge-nikortsminda": 6
   },
   "candidates": [
     {
@@ -252,6 +253,44 @@
           "venue": "ge-zugdidi-anaklia-st-nicholas",
           "evidence": "No newer independently verified same-venue assignment or dedicated phone for parish enquiries. Guide supplies a clergy biographical telephone only.",
           "source": "https://mematiane.ge/product-details.php?id=10860"
+        }
+      ]
+    },
+    "ge-nikortsminda": {
+      "v": 1,
+      "parent": "ge-nikortsminda",
+      "checked": "2026-12-16",
+      "packets": [
+        "ge-nikortsminda-first-ready.json"
+      ],
+      "scope": "Named current worship sites in Ambrolauri and Oni municipalities. The official Patriarchate territory page has no direct parish roster entries in its public data. Use episcopal activity, dates and municipal or location sources; the older church gazetteer is not sufficient in isolation.",
+      "authority": [
+        "https://patriarchate.ge/eparchs/42",
+        "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+        "https://www.mematiane.ge/eparchy.php?id=3"
+      ],
+      "verified_active_worship": "2025 December episcopal ordination at Nikortsminda Saint Nicholas Cathedral. February 2026 episcopal awards at Ambrolauri Cathedral included the standing Chrebalo rector and Utsera monastic superior. Barakoni had an announced and separately reported 2026 episcopal liturgy. Contemporary visitor record expressly reports Mravaldzali as operating with daytime visitor hours, alongside 2023 Easter worship reporting.",
+      "contacts": "No venue-specific public phone, email, postal street address or own site corroborated in this packet.",
+      "held": [
+        {
+          "place": "Oni",
+          "name": "Church of the Archangel Gabriel",
+          "evidence": "The ecclesiastical source https://mematiane.ge/church.php?id=1741 names the Oni parish and 2011 appointment but its 2013-2025 label describes clerical rank, not a dated newer placement at the same church. Locate a current published worship or local source before publication."
+        },
+        {
+          "place": "Near Nikortsminda",
+          "name": "Chelishi Monastery",
+          "evidence": "The state tourist agency documents an historic complex. Earlier church publications vary Dormition versus Nativity in dedication. Current regular worship, a current community and precise identity still require confirmation."
+        },
+        {
+          "place": "Abari",
+          "name": "Saint George Church",
+          "evidence": "A construction report exists at https://top-news.ge/main-news/6221-.html . Current opening or consecration not verified."
+        },
+        {
+          "place": "Ghari",
+          "name": "Holy Archangels Church",
+          "evidence": "The ownership and history record at https://mematiane.ge/church.php?id=1616 is distinct from Oni city's venue but needs current worship evidence."
         }
       ]
     }

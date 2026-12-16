@@ -2356,14 +2356,14 @@ EXPECTED = {
     "bg-western-central-europe": 6,
     "ep-spain": 61,
     "ge-western-europe": 11,
-    "ro-spain": 169,
+    "ro-spain": 173,
     "ru-archdiocese-western-europe": 2,
     "ru-great-britain-and-western-europe-rocor": 2,
     "ru-spain-and-portugal": 46,
     "sr-western-europe": 20,
     "ukraine-uoc": 3,
 }
-EXPECTED_COUNTRIES = {"ES": 253, "GI": 1, "PT": 66}
+EXPECTED_COUNTRIES = {"ES": 254, "GI": 1, "PT": 69}
 ROWS['ge-western-europe'].extend([
     {
         'id': 'es-ge-arnedo-saint-george',
@@ -2768,6 +2768,95 @@ ROWS['sr-western-europe'].extend([
     },
 ])
 
+ROWS['ro-spain'][0:0] = [
+    {
+        'id': 'pt-ro-deanery-portugal',
+        'country': 'PT',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'seat': 'Lisboa',
+        'name': 'Romanian Orthodox Deanery of Portugal',
+        'local': 'Protopopiatul de Portugalia',
+        'locality': 'Lisboa',
+        'checked': '2026-12-16',
+        'sources': ['https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa',
+         'https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/304-decembrie-2025/3831-ps-teofil-de-iberia-in-parohia-lisabona',
+         'https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4153-taina-sfantului-maslu-in-parohia-portimao-lagos'],
+        'parent': 'ro-spain',
+        'phones': ['+351 963 205 541'],
+        'emails': ['pionflorentin@yahoo.com'],
+        'contact_sources': ['https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia',
+         'https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/304-decembrie-2025/3831-ps-teofil-de-iberia-in-parohia-lisabona'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'es-ro-deanery-asturias',
+        'country': 'ES',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'seat': 'Gijón',
+        'parent': 'ro-spain',
+        'name': 'Romanian Orthodox Deanery of Asturias',
+        'local': 'Protopopiatul de Asturias',
+        'locality': 'Gijón, Asturias',
+        'checked': '2026-12-16',
+        'sources': ['https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa',
+         'https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/304-decembrie-2025/3806-festival-de-colinde-in-protopopiatul-asturias',
+         'https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/302-octombrie-2025/3728-comunicat-de-presa-parohia-gijon'],
+        'phones': ['+34 647 874 347'],
+        'contact_sources': ['https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa',
+         'https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania'],
+        'contact_checked': '2026-12-16',
+        'emails': ['ortodoxasturias@protonmail.com'],
+    },
+]
+
+ROWS['ro-spain'].extend([
+    {
+        'id': 'pt-ro-aveiro-gregory-decapolite',
+        'country': 'PT',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'seat': 'Aveiro',
+        'name': 'St Gregory the Decapolite Romanian Orthodox Parish in Aveiro',
+        'local': 'Parohia „Sfântul Grigorie Decapolitul" din Aveiro',
+        'locality': 'Esgueira, Aveiro',
+        'checked': '2026-12-16',
+        'sources': ['https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia',
+         'https://possp.pt/',
+         'https://possp.pt/contact/'],
+        'parent': 'pt-ro-deanery-portugal',
+        'address': ['Capela do Espírito Santo', 'Travessa do Espírito Santo 42', '3800-192 Esgueira, Aveiro'],
+        'address_source': 'https://possp.pt/',
+        'phones': ['+351 910 628 615', '+40 748 985 237'],
+        'emails': ['parohiaaveiro@gmail.com', 'contact@possp.pt'],
+        'contact_sources': ['https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia',
+         'https://possp.pt/contact/'],
+        'contact_checked': '2026-12-16',
+        'site': 'https://possp.pt/',
+    },
+    {
+        'id': 'pt-ro-loures-spiridon-martin-chapel',
+        'country': 'PT',
+        'kind': 'parish',
+        'rank': 'Chapel',
+        'seat': 'Loures',
+        'name': 'Saints Spyridon of Trimythous and Martin of Braga Romanian Orthodox Chapel in Loures',
+        'local': ('Paraclisul „Sfântul Ierarh Spiridon al Trimitundei și Sfântul Ierarh Martin de Braga" '
+         'din Loures'),
+        'locality': 'Apelação, Loures',
+        'checked': '2026-12-16',
+        'sources': ['https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/300-august-2025/3691-centrul-comunitar-din-portugalia-sfintirea-paraclisului',
+         'https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/301-septembrie-2025/3722-comunicat-de-presa-centrul-comunitar-din-lisabona',
+         'https://paroquiaortodoxaromenalisboa.blogspot.com/2025/08/domingo-17-agosto-sem-celebracao-da.html'],
+        'parent': 'pt-ro-loures-monastery',
+        'address': ['Centrul Comunitar Român',
+         'Quinta dos Fartos, Avenida José Afonso 10',
+         'Apelação, Loures'],
+        'address_source': 'https://paroquiaortodoxaromenalisboa.blogspot.com/2025/08/domingo-17-agosto-sem-celebracao-da.html',
+    },
+])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_iberia_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -2815,7 +2904,8 @@ def build():
                 raise ValueError("%s hangs off unknown branch parent %s" %
                                  (row_id, item.get("parent")))
             if item.get("kind") not in ("parish", "monastery") and not (
-                    parent in {"ep-spain", "ru-spain-and-portugal", "sr-western-europe"}
+                    parent in {"ep-spain", "ro-spain", "ru-spain-and-portugal",
+                               "sr-western-europe"}
                     and item.get("kind") == "diocese"
                     and item.get("rank") in {"Vicariate", "Deanery"}):
                 raise ValueError("%s has unsupported kind" % row_id)

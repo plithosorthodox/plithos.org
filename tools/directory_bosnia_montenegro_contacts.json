@@ -1931,6 +1931,630 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-zt-monastery-manastir-donja-bisnja": {
+    "name": "Protection of the Theotokos Monastery in Donja Bišnja",
+    "local": "Манастир Покрова Пресвете Богородице у Доњој Бишњи",
+    "seat": "Donja Bišnja, Derventa",
+    "address": [
+      "Donja Bišnja bb",
+      "74400 Derventa",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-donja-bisnja"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 920 028"
+    ],
+    "emails": [
+      "simobisnja@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-donja-bisnja"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-monastery-manastir-donji-detlak": {
+    "name": "Prophet Elijah Monastery in Donji Detlak",
+    "local": "Манастир Светог пророка Илије у Доњем Детлаку",
+    "seat": "Donji Detlak, Derventa",
+    "address": [
+      "Donji Detlak",
+      "74413 Kalenderovci",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-donji-detlak"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 974 474"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-donji-detlak"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-monastery-manastir-presvete-trojice-podnovlje": {
+    "name": "Holy Trinity Monastery in Podnovlje",
+    "local": "Манастир Пресвете Тројице у Подновљу",
+    "seat": "Podnovlje, Doboj",
+    "address": [
+      "Crkveno brdo bb",
+      "74217 Podnovlje",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-presvete-trojice-podnovlje"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 658 455"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/manastiri/manastir-presvete-trojice-podnovlje"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-126": {
+    "name": "Brestovo Parish",
+    "seat": "Donje Brestovo, Stanari",
+    "parent": "ba-sr-zt-derventa-deanery",
+    "address": [
+      "Donje Brestovo bb, Podgajci",
+      "74209 Dragalovci",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/brestovacka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 582 742",
+      "+387 51 675 578"
+    ],
+    "emails": [
+      "radoslav.andelic70@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/brestovacka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-128": {
+    "name": "Brod First Parish, Protection of the Theotokos",
+    "seat": "Brod",
+    "parent": "ba-sr-zt-derventa-deanery",
+    "address": [
+      "Svetog Save bb",
+      "74450 Brod",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/brod-hram-pokrova-presvete-bogorodice-1-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 345 216",
+      "+387 53 610 006"
+    ],
+    "emails": [
+      "jekolazic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/brod-hram-pokrova-presvete-bogorodice-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-128-site-hram-pokrova-presvete-bogorodice-u-brodu": {
+    "name": "Protection of the Theotokos Church in Brod",
+    "seat": "Brod",
+    "address": [
+      "Svetog Save bb",
+      "74450 Brod",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/brod-hram-pokrova-presvete-bogorodice-1-parohija",
+      "https://ba.ekapija.com/browse/9240/hram-pokrova-presvete-bogorodice-brod",
+      "https://www.eparhijazt.com/vijesti/najave-dogadaja/najava-pokrov-presvete-bogorodice-slava-hrama-i-opstine-brod"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-130": {
+    "name": "Brod Second Parish, Protection of the Theotokos",
+    "seat": "Brod",
+    "parent": "ba-sr-zt-derventa-deanery",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/brod-hram-pokrova-presvete-bogorodice-2-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 823 432",
+      "+387 53 610 619"
+    ],
+    "emails": [
+      "protomiroslav@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/brod-hram-pokrova-presvete-bogorodice-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-131": {
+    "name": "Brod Third Parish, Protection of the Theotokos",
+    "seat": "Brod",
+    "parent": "ba-sr-zt-derventa-deanery",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/brod-hram-pokrova-presvete-bogorodice-3-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 814 042",
+      "+387 53 610 464"
+    ],
+    "emails": [
+      "blestjascij@mail.ru"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/brod-hram-pokrova-presvete-bogorodice-3-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-132": {
+    "name": "Vinska Parish",
+    "seat": "Vinska, Brod",
+    "parent": "ba-sr-zt-derventa-deanery",
+    "address": [
+      "Vinska bb",
+      "74455 Vinska",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/viscanska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 965 919"
+    ],
+    "emails": [
+      "bojanmitric81@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/viscanska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-134": {
+    "name": "Derventa First Dormition Cathedral Parish",
+    "seat": "Derventa",
+    "parent": "ba-sr-zt-derventa-deanery",
+    "address": [
+      "Trg pravoslavlja bb",
+      "74400 Derventa",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/derventa-saborni-hram-uspenja-presvete-bogorodice-1-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 532 673"
+    ],
+    "emails": [
+      "prvaparohijaderventska@gmail.com",
+      "coderventa@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/derventa-saborni-hram-uspenja-presvete-bogorodice-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-134-site-saborni-hram-uspenja-presvete-bogorodice-u-derventi": {
+    "name": "Dormition of the Theotokos Cathedral in Derventa",
+    "seat": "Derventa",
+    "address": [
+      "Trg pravoslavlja bb",
+      "74400 Derventa",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/derventa-saborni-hram-uspenja-presvete-bogorodice-1-parohija",
+      "https://derventa.ba/turisticka-organizacija/"
+    ],
+    "checked": "2026-12-16",
+    "emails": [
+      "coderventa@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/derventa-saborni-hram-uspenja-presvete-bogorodice-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-136": {
+    "name": "Derventa Second Dormition Cathedral Parish",
+    "seat": "Derventa",
+    "parent": "ba-sr-zt-derventa-deanery",
+    "address": [
+      "Trg pravoslavlja bb",
+      "74400 Derventa",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/derventa-saborni-hram-uspenja-presvete-bogorodice-2-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 417 119"
+    ],
+    "emails": [
+      "svestenikvelibor@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/derventa-saborni-hram-uspenja-presvete-bogorodice-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-136-site-kapela-svetog-apostola-tome-u-spomen-kompleksu-cardak-derventa": {
+    "name": "Saint Thomas Chapel at the Čardak Memorial Complex",
+    "seat": "Čardak, Derventa",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/derventa-saborni-hram-uspenja-presvete-bogorodice-2-parohija/filijalni-hram-cardak",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/derventa-saborni-hram-uspenja-presvete-bogorodice-2-parohija"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-137": {
+    "name": "Derventa Third Dormition Cathedral Parish",
+    "seat": "Derventa",
+    "parent": "ba-sr-zt-derventa-deanery",
+    "address": [
+      "Trg pravoslavlja bb",
+      "74400 Derventa",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/derventa-saborni-hram-uspenja-presvete-bogorodice-3-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 747 886"
+    ],
+    "emails": [
+      "novic.ljubisa@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/derventa-saborni-hram-uspenja-presvete-bogorodice-3-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-137-site-filijalni-hram-stara-crkva": {
+    "name": "Old Church of the Annunciation in Derventa",
+    "local": "Благовјештенски храм у Српској вароши у Дервенти",
+    "seat": "Srpska Varoš, Derventa",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/derventa-saborni-hram-uspenja-presvete-bogorodice-3-parohija/filijalni-hram-stara-crkva",
+      "https://derventskilist.net/wp-content/uploads/2026/04/2991.pdf#page=5"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 747 886"
+    ],
+    "emails": [
+      "novic.ljubisa@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/derventa-saborni-hram-uspenja-presvete-bogorodice-3-parohija/filijalni-hram-stara-crkva"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-139": {
+    "name": "Derventa First Transfiguration Parish",
+    "seat": "Novo Naselje, Derventa",
+    "parent": "ba-sr-zt-derventa-deanery",
+    "address": [
+      "Branka Ćopića bb, Novo Naselje",
+      "74400 Derventa",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/derventa-hram-preobrazenja-gospodnjeg-novo-naselje-1-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 355 460"
+    ],
+    "emails": [
+      "avamaks@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/derventa-hram-preobrazenja-gospodnjeg-novo-naselje-1-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-139-site-hram-preobrazenja-gospodnjeg": {
+    "name": "Transfiguration of the Lord Church in Novo Naselje, Derventa",
+    "seat": "Novo Naselje, Derventa",
+    "address": [
+      "Branka Ćopića bb, Novo Naselje",
+      "74400 Derventa",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/derventa-hram-preobrazenja-gospodnjeg-novo-naselje-1-parohija",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/derventa-hram-preobrazenja-gospodnjeg-novo-naselje-2-parohija",
+      "https://www.eparhijazt.com/vijesti/bogosluzena/mitropolit-fotije-sluzio-svetu-arhijerejsku-liturgiju-u-derventi-i-najavio-osvecene-hrama-preobrazena-gospodneg"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-141": {
+    "name": "Derventa Second Transfiguration Parish",
+    "seat": "Novo Naselje, Derventa",
+    "parent": "ba-sr-zt-derventa-deanery",
+    "address": [
+      "Branka Ćopića bb, Novo Naselje",
+      "74400 Derventa",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/derventa-hram-preobrazenja-gospodnjeg-novo-naselje-2-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 585 155"
+    ],
+    "emails": [
+      "o.dalibordj@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/derventa-hram-preobrazenja-gospodnjeg-novo-naselje-2-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-143": {
+    "name": "Dugo Polje Parish",
+    "seat": "Donjani, Dugo Polje, Modriča",
+    "parent": "ba-sr-zt-derventa-deanery",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/dugopoljska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 523 484"
+    ],
+    "emails": [
+      "knezdejan79@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/dugopoljska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-145": {
+    "name": "Kalenderovci Parish",
+    "seat": "Gornji Kalenderovci, Derventa",
+    "parent": "ba-sr-zt-derventa-deanery",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/kalenderovacka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 465 972",
+      "+387 53 329 025"
+    ],
+    "emails": [
+      "klirik@outlook.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/kalenderovacka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-147": {
+    "name": "Liješće Parish",
+    "seat": "Liješće, Brod",
+    "parent": "ba-sr-zt-derventa-deanery",
+    "address": [
+      "Liješće bb",
+      "74450 Brod",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/lijescanska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 53 665 414",
+      "+387 65 813 362"
+    ],
+    "emails": [
+      "tomicjovan@mail.ru"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/lijescanska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-149": {
+    "name": "Lužani Parish",
+    "seat": "Bosanski Lužani, Derventa",
+    "parent": "ba-sr-zt-derventa-deanery",
+    "address": [
+      "Bosanski Lužani bb",
+      "74400 Derventa",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/luzanska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 665 052",
+      "+387 53 350 219"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/luzanska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-152": {
+    "name": "Majevac Parish",
+    "seat": "Majevac, Doboj",
+    "parent": "ba-sr-zt-derventa-deanery",
+    "address": [
+      "Majevac bb",
+      "74216 Majevac",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/majevacka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 53 278 042"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/majevacka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-154": {
+    "name": "Osinja Parish",
+    "seat": "Osinja, Derventa",
+    "parent": "ba-sr-zt-derventa-deanery",
+    "address": [
+      "Osinja bb",
+      "74412 Osinja",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/osinja"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 66 432 429"
+    ],
+    "emails": [
+      "ilijatrivic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/osinja"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-158": {
+    "name": "Podnovlje Parish",
+    "seat": "Podnovlje, Doboj",
+    "parent": "ba-sr-zt-derventa-deanery",
+    "address": [
+      "Podnovlje bb",
+      "74217 Podnovlje",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/podnovljanska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 608 754",
+      "+387 53 280 158"
+    ],
+    "emails": [
+      "bojan_jokanovic@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/podnovljanska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-160": {
+    "name": "Pojezna Parish",
+    "seat": "Pojezna, Derventa",
+    "parent": "ba-sr-zt-derventa-deanery",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/pojeznjanska"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 299 597"
+    ],
+    "emails": [
+      "radomirpetkovic90@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/pojeznjanska"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-162": {
+    "name": "Sočanica Parish",
+    "seat": "Velika Sočanica, Derventa",
+    "parent": "ba-sr-zt-derventa-deanery",
+    "address": [
+      "Velika Sočanica bb",
+      "74418 Mala Sočanica",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/socanicka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 522 669",
+      "+387 53 322 300"
+    ],
+    "emails": [
+      "trivics@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/socanicka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-409": {
+    "name": "Lupljanica Parish",
+    "seat": "Donja Lupljanica, Derventa",
+    "parent": "ba-sr-zt-derventa-deanery",
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/lupljanicka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 021 153"
+    ],
+    "emails": [
+      "dragan.mihajlovic78@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/lupljanicka"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zt-parish-4879": {
+    "name": "Derventa Fourth Dormition Cathedral Parish",
+    "seat": "Derventa",
+    "parent": "ba-sr-zt-derventa-deanery",
+    "address": [
+      "Trg pravoslavlja bb",
+      "74400 Derventa",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/derventa-saborni-hram-uspenja-presvete-bogorodice-4-parohija"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 757 940"
+    ],
+    "emails": [
+      "davorpetkovic@mail.ru"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/derventa-saborni-hram-uspenja-presvete-bogorodice-4-parohija"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "me-sr-zah-parish-srpska-pravoslavna-parohija-sutorinsko-krusevicka-u-sutorini": {
     "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
     "name": "Serbian Orthodox Parish of Sutorina and Kruševice",

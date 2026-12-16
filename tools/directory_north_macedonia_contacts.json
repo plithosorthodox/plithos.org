@@ -19,6 +19,14 @@
       "https://abv.mk/biz/sv-ilija-skopje"
     ]
   },
+  "mk-belchishta-nicholas": {
+    "parent": "mk-dke-belchishta-parish",
+    "sources": [
+      "https://arhiva.dke.org.mk/index.php/namesnistva",
+      "https://dke.org.mk/eparhija/sveshtenstvo/?query-15-page=2"
+    ],
+    "checked": "2026-12-16"
+  },
   "mk-bigorski-john-baptist-monastery": {
     "address": [
       "Бигорски манастир",
@@ -43,6 +51,17 @@
     "emails": [
       "info@bigorski.org.mk"
     ]
+  },
+  "mk-debar-paraskeva": {
+    "parent": "mk-dke-debar-deanery"
+  },
+  "mk-draslajca-dormition": {
+    "parent": "mk-dke-draslajca-parish",
+    "sources": [
+      "https://dke.org.mk/eparhija/sveshtenstvo/",
+      "https://dke.org.mk/svestenstvo/dimitrij-pavleski/"
+    ],
+    "checked": "2026-12-16"
   },
   "mk-gornjani-nikita-monastery": {
     "checked": "2026-12-16",
@@ -99,16 +118,19 @@
   },
   "mk-kicevo-peter-paul": {
     "phones": [
+      "+389 45 223 987",
       "+389 78 422 153",
       "+389 78 330 441",
       "+389 78 330 446"
     ],
     "contact_sources": [
+      "https://dke.org.mk/kontakt/",
       "https://dke.org.mk/eparhija/sveshtenstvo/",
       "https://dke.org.mk/eparhija/sveshtenstvo/?query-15-page=3"
     ],
     "contact_checked": "2026-12-16",
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "parent": "mk-dke-kicevo-deanery"
   },
   "mk-kisela-voda-george": {
     "checked": "2026-12-16",
@@ -143,6 +165,17 @@
       "https://koe.mk/eparhija/"
     ]
   },
+  "mk-lozhani-blaise": {
+    "parent": "mk-dke-lozhani-parish",
+    "sources": [
+      "https://dke.org.mk/eparhija/sveshtenstvo/",
+      "https://dke.org.mk/svestenstvo/riste-naumoski/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "mk-makedonski-brod-dormition": {
+    "parent": "mk-dke-brod-deanery"
+  },
   "mk-markova-sushica-demetrius-monastery": {
     "checked": "2026-12-16",
     "sources": [
@@ -156,6 +189,22 @@
     ],
     "address_source": "https://abv.mk/biz/sv-dimitrija-markov-manastir-skopje"
   },
+  "mk-mesheishta-peter-paul": {
+    "parent": "mk-dke-mesheishta-parish",
+    "sources": [
+      "https://arhiva.dke.org.mk/index.php/namesnistva",
+      "https://dke.org.mk/svestenstvo/romeo-petreski-2/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "mk-misleshevo-john-baptist": {
+    "parent": "mk-dke-misleshevo-parish",
+    "sources": [
+      "https://dke.org.mk/eparhija/sveshtenstvo/",
+      "https://dke.org.mk/svestenstvo/gjorgji-naumoski/"
+    ],
+    "checked": "2026-12-16"
+  },
   "mk-novo-selo-dormition-stip": {
     "seat": "Novo Selo (Stip)",
     "sources": [
@@ -166,6 +215,7 @@
   },
   "mk-ohrid-george": {
     "phones": [
+      "+389 46 261 673",
       "+389 75 446 472",
       "+389 78 330 403",
       "+389 78 330 415",
@@ -173,22 +223,36 @@
       "+389 78 331 450"
     ],
     "contact_sources": [
+      "https://dke.org.mk/kontakt/",
       "https://dke.org.mk/eparhija/sveshtenstvo/",
-      "https://dke.org.mk/eparhija/sveshtenstvo/?query-15-page=2",
-      "https://dke.org.mk/eparhija/sveshtenstvo/?query-15-page=3"
-    ],
-    "contact_checked": "2026-12-16",
-    "checked": "2026-12-16"
-  },
-  "mk-ohrid-kamensko-dormition": {
-    "phones": [
-      "+389 72 233 653",
-      "+389 71 339 229"
-    ],
-    "contact_sources": [
       "https://dke.org.mk/eparhija/sveshtenstvo/?query-15-page=2"
     ],
     "contact_checked": "2026-12-16",
+    "checked": "2026-12-16",
+    "parent": "mk-dke-ohrid-deanery"
+  },
+  "mk-ohrid-kamensko-dormition": {
+    "phones": [
+      "+389 46 267 832",
+      "+389 72 233 653",
+      "+389 71 339 229",
+      "+389 78 330 416"
+    ],
+    "contact_sources": [
+      "https://dke.org.mk/kontakt/",
+      "https://dke.org.mk/eparhija/sveshtenstvo/?query-15-page=2",
+      "https://dke.org.mk/svestenstvo/dimche-azeski/"
+    ],
+    "contact_checked": "2026-12-16",
+    "checked": "2026-12-16",
+    "parent": "mk-dke-ohrid-deanery"
+  },
+  "mk-ohrid-nativity-theotokos": {
+    "parent": "mk-dke-ohrid-first-parish",
+    "sources": [
+      "https://arhiva.dke.org.mk/index.php/namesnistva",
+      "https://ohridpress.com.mk/%D1%86%D1%80%D0%BA%D0%B2%D0%B0-%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%BE-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B5%D1%81%D0%B2%D0%B5%D1%82%D0%B0-%D0%B1%D0%BE%D0%B3%D0%BE%D1%80%D0%BE%D0%B4-5/"
+    ],
     "checked": "2026-12-16"
   },
   "mk-ohrid-nicholas-dolna-maala": {
@@ -199,7 +263,8 @@
       "https://dke.org.mk/eparhija/sveshtenstvo/?query-15-page=2"
     ],
     "contact_checked": "2026-12-16",
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "parent": "mk-dke-ohrid-deanery"
   },
   "mk-ohrid-nicholas-gerakomija": {
     "phones": [
@@ -211,15 +276,46 @@
     "contact_checked": "2026-12-16",
     "checked": "2026-12-16"
   },
-  "mk-ohrid-radojca-trinity": {
+  "mk-ohrid-perivlepta": {
+    "parent": "mk-dke-ohrid-first-parish",
+    "sources": [
+      "https://arhiva.dke.org.mk/index.php/namesnistva",
+      "https://ohridpress.com.mk/%D1%86%D1%80%D0%BA%D0%B2%D0%B0-%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%BE-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B5%D1%81%D0%B2%D0%B5%D1%82%D0%B0-%D0%B1%D0%BE%D0%B3%D0%BE%D1%80%D0%BE%D0%B4-5/"
+    ],
+    "checked": "2026-12-16",
     "phones": [
-      "+389 70 307 189"
+      "+389 46 266 393"
     ],
     "contact_sources": [
-      "https://dke.org.mk/eparhija/sveshtenstvo/?query-15-page=3"
+      "https://dke.org.mk/kontakt/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "mk-ohrid-radojca-trinity": {
+    "phones": [
+      "+389 46 260 425",
+      "+389 70 307 189",
+      "+389 75 438 383"
+    ],
+    "contact_sources": [
+      "https://dke.org.mk/kontakt/",
+      "https://dke.org.mk/eparhija/sveshtenstvo/?query-15-page=3",
+      "https://dke.org.mk/svestenstvo/oliver-dimitrov/"
     ],
     "contact_checked": "2026-12-16",
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "parent": "mk-dke-ohrid-eighth-parish",
+    "site": "https://svtroicaohrid.weebly.com/",
+    "address": [
+      "ул. 130, населба Радојца Новичиќ",
+      "6000 Охрид"
+    ],
+    "address_source": "https://dke.org.mk/kontakt/",
+    "sources": [
+      "https://dke.org.mk/kontakt/",
+      "https://svtroicaohrid.weebly.com/kontakt.html",
+      "https://ohrid1.com/archives/102117"
+    ]
   },
   "mk-osogovo-joachim-monastery": {
     "address": [
@@ -245,13 +341,20 @@
   },
   "mk-peshtani-unmercenaries": {
     "phones": [
+      "+389 46 285 221",
       "+389 70 593 553"
     ],
     "contact_sources": [
+      "https://dke.org.mk/kontakt/",
       "https://dke.org.mk/eparhija/sveshtenstvo/"
     ],
     "contact_checked": "2026-12-16",
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "parent": "mk-dke-peshtani-parish",
+    "sources": [
+      "https://arhiva.dke.org.mk/index.php/namesnistva",
+      "https://dke.org.mk/svestenstvo/atanas-kazandzhiski/"
+    ]
   },
   "mk-petrovec-george": {
     "checked": "2026-12-16",
@@ -411,6 +514,14 @@
       "https://yellowpages.com.mk/firma/15636/%D0%A1%D0%92-%D0%9A%D0%9B%D0%98%D0%9C%D0%95%D0%9D%D0%A2-%D0%A1%D0%9E%D0%91%D0%9E%D0%A0%D0%95%D0%9D-%D0%A5%D0%A0%D0%90%D0%9C"
     ]
   },
+  "mk-slatino-presentation-theotokos": {
+    "parent": "mk-dke-slatino-parish",
+    "sources": [
+      "https://arhiva.dke.org.mk/index.php/namesnistva",
+      "https://dke.org.mk/svestenstvo/dimko-dimkovski/"
+    ],
+    "checked": "2026-12-16"
+  },
   "mk-stajkovci-cyril-methodius": {
     "checked": "2026-12-16",
     "sources": [
@@ -460,16 +571,25 @@
   },
   "mk-struga-george": {
     "phones": [
+      "+389 46 780 633",
+      "+389 46 780 634",
       "+389 71 937 412",
       "+389 78 330 454",
       "+389 71 242 915"
     ],
     "contact_sources": [
+      "https://dke.org.mk/kontakt/",
       "https://dke.org.mk/eparhija/sveshtenstvo/",
       "https://dke.org.mk/eparhija/sveshtenstvo/?query-15-page=4"
     ],
     "contact_checked": "2026-12-16",
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "parent": "mk-dke-struga-deanery",
+    "address": [
+      "ул. Маршал Тито б.б.",
+      "Струга"
+    ],
+    "address_source": "https://dke.org.mk/kontakt/"
   },
   "mk-trubarevo-george": {
     "checked": "2026-12-16",
@@ -493,13 +613,20 @@
   },
   "mk-velgoshti-panteleimon": {
     "phones": [
+      "+389 46 288 109",
       "+389 70 471 571"
     ],
     "contact_sources": [
+      "https://dke.org.mk/kontakt/",
       "https://dke.org.mk/eparhija/sveshtenstvo/?query-15-page=3"
     ],
     "contact_checked": "2026-12-16",
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "parent": "mk-dke-velgoshti-parish",
+    "sources": [
+      "https://arhiva.dke.org.mk/index.php/namesnistva",
+      "https://dke.org.mk/svestenstvo/pavel-krcoski/"
+    ]
   },
   "mk-veljusa-eleusa-monastery": {
     "address": [
@@ -515,15 +642,30 @@
       "https://www.tiveriopol.mk/%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B5%D1%81%D0%B2%D0%B5%D1%82%D0%B0-%D0%B1%D0%BE%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B8%D1%86%D0%B0-%D0%B5%D0%BB%D0%B5%D1%83/"
     ]
   },
+  "mk-velmej-nicholas": {
+    "parent": "mk-dke-velmej-parish",
+    "sources": [
+      "https://arhiva.dke.org.mk/index.php/namesnistva",
+      "https://dke.org.mk/svestenstvo/dimko-dimkovski/"
+    ],
+    "checked": "2026-12-16"
+  },
   "mk-vevchani-nicholas": {
     "phones": [
+      "+389 46 798 133",
       "+389 78 329 019"
     ],
     "contact_sources": [
+      "https://dke.org.mk/kontakt/",
       "https://dke.org.mk/eparhija/sveshtenstvo/?query-15-page=2"
     ],
     "contact_checked": "2026-12-16",
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "parent": "mk-dke-vevchani-parish",
+    "sources": [
+      "https://dke.org.mk/eparhija/sveshtenstvo/",
+      "https://dke.org.mk/svestenstvo/dragan-shuminoski/"
+    ]
   },
   "mk-vodocha-leontius-monastery": {
     "address": [

@@ -24,9 +24,9 @@
       "total": 11
     },
     "ro-spain": {
-      "ES": 154,
-      "PT": 15,
-      "total": 169
+      "ES": 155,
+      "PT": 18,
+      "total": 173
     },
     "ru-archdiocese-western-europe": {
       "ES": 2,
@@ -53,9 +53,9 @@
       "PT": 1,
       "total": 3
     },
-    "ES": 253,
-    "PT": 66,
-    "total": 320,
+    "ES": 254,
+    "PT": 69,
+    "total": 324,
     "GI": 1
   },
   "candidates": [
@@ -738,6 +738,174 @@
           ]
         }
       ]
+    },
+    "pt-romanian-contacts-combined": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "held": [
+        {
+          "label": "Additional Vicariatul Ortodox de Portugalia",
+          "finding": "Proposed at August 2023 deanery meeting. 2026 canonical published structure retains Protopopiatul de Portugalia and no Portuguese vicariate. No second administrative row.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2023/265-august-2023/2926-sedinta-administrativa-a-preotilor-protopopiatului-din-portugalia",
+            "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4153-taina-sfantului-maslu-in-parohia-portimao-lagos"
+          ]
+        },
+        {
+          "label": "Estoril same-dedication listings",
+          "finding": "Old Ecumenical roster also puts St John the Russian at exact same Anglican address and association with late Fr Ivan Moody; Serbian French roster older separate Transfiguration named and same author, currently omitted from Serbian-language roster. Published Romanian roster identifies St John the Russian with Fr Adrian Ciprian Adam and Susana Moody, retain as single current liturgy entry. No proof of separate current Serbian or EP community at the same premises.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+            "https://www.europe.anglican.org/about-us/where-we-are/churches/st-paul-estoril",
+            "https://sacrametropolisortodoxa.jimdofree.com/inicio/organizaci%C3%B3n/",
+            "https://dioceseserbe.org/spanija-i-portugal/"
+          ]
+        },
+        {
+          "label": "Cascais",
+          "finding": "Third-party Romanian page generic Cascais row. Official Romanian roster only Estoril in the municipality of Cascais. No independent parish confirmed.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+            "https://diaspora.ro/parohii/"
+          ]
+        },
+        {
+          "label": "Estremoz",
+          "finding": "Historical 2009 and 2013 Setúbal filial. Not in current roster or dated current sources.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+            "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/preasfintitul-timotei-lauran/agenda-ps-timotei/102-agenda-ps-timotei/205-anul-2009"
+          ]
+        },
+        {
+          "label": "Porto second address",
+          "finding": "Diocese lists alternate Rua de Cima do Muro 12, but official local schedule and contact show the Cais da Ribeira chapel only. The footprint may share an access point and the address is not published as a second site.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+            "https://possp.pt/",
+            "https://possp.pt/contact/"
+          ]
+        },
+        {
+          "label": "Quinta dos Fartos, Loures postcode",
+          "finding": "Official monastic listing and center press note print different postcodes, civic post list gives another. Use current specific estate/door physical location without an unverified postcode.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/301-septembrie-2025/3722-comunicat-de-presa-centrul-comunitar-din-lisabona",
+            "https://paroquiaortodoxaromenalisboa.blogspot.com/2025/08/domingo-17-agosto-sem-celebracao-da.html"
+          ]
+        },
+        {
+          "label": "Alcochete rank",
+          "finding": "Official list calls a filie of Setúbal; April diocesan editorial calls Parohia Alcochete generally, September 2025 Alcochete municipality use protocol states the legal user is Romanian Setúbal parish. Keep chaplain role, existing branch rank and Setúbal parent until explicit canonical act.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+            "https://bo.cm-alcochete.pt/FileUploads/municipio/camara-municipal/reunioes-de-camara/2025/atacma-18_2025-09-17.pdf#page=11",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/312-aprilie-2026/3924-2026-04-12-13-41-57"
+          ]
+        },
+        {
+          "label": "Castro Marim",
+          "finding": "Diocese uses filie în formare, accessible city heritage names chapel and OpenStreetMap names Orthodox community. Existing mission case retained as filial with its Faro priest contact, no standalone parish entity.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-portugalia",
+            "https://cm-castromarim.pt/info/conteudo/revelim-de-sto-antonio",
+            "https://mapcarta.com/pt/W435407613"
+          ]
+        }
+      ],
+      "verified_deanery": {
+        "id": "pt-ro-deanery-portugal",
+        "sources": [
+          "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+          "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/304-decembrie-2025/3831-ps-teofil-de-iberia-in-parohia-lisabona",
+          "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4153-taina-sfantului-maslu-in-parohia-portimao-lagos"
+        ],
+        "direct_children": [
+          "pt-ro-estoril",
+          "pt-ro-faro",
+          "pt-ro-lisabona",
+          "pt-ro-madeira",
+          "pt-ro-portimao-lagos",
+          "pt-ro-porto",
+          "pt-ro-santarem",
+          "pt-ro-setubal",
+          "pt-ro-sines",
+          "pt-ro-sintra-mucifal",
+          "pt-ro-sintra-sao-pedro",
+          "pt-ro-aveiro-gregory-decapolite"
+        ]
+      }
+    },
+    "es-ro-asturias-contacts-combined": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "findings": [
+        {
+          "id": "es-ro-segovia",
+          "finding": "Published diocesan roster gives malformed iclita@gmail.con. Third-party lists corrected .com but no independent first party confirmation. Phone published; omit email. Current worship venue in Cuéllar, Segovia province. Historic Villacastín filial not in current roster.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/304-decembrie-2025/3806-festival-de-colinde-in-protopopiatul-asturias",
+            "https://rolink.es/es/cuellar/iglesias"
+          ]
+        },
+        {
+          "id": "es-ro-gijon-oviedo",
+          "finding": "Public parish domain provided in roster did not resolve; keep direct public email and phone. Only Gijón worship venue published. Separate Moscow parish in Oviedo also verified, no conflation.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/302-octombrie-2025/3728-comunicat-de-presa-parohia-gijon"
+          ]
+        },
+        {
+          "id": "es-ro-zamora",
+          "finding": "Active filial currently named in Romanian diocese, but a historic San Lorenzo venue is unconfirmed for current services. Surface locality and Salamanca responsible priest contact.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://salamancartvaldia.es/noticia/2025-01-07-asi-se-celebra-en-salamanca-la-navidad-ortodoxa-360984"
+          ]
+        },
+        {
+          "id": "es-ro-ribadeo",
+          "finding": "Diocesan roster lists monthly worship site; structured local chapel name substituted for its unnamed path. Same supervising Lugo priest contact, separate locality.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://mapagalicia.es/es/lugar/ermida-de-santa-cruz-de-ove"
+          ]
+        },
+        {
+          "id": "es-ro-deanery-asturias",
+          "finding": "11 confirmed constituent parish sites named in official 2025 festival story in northeast and southern deanery areas. Deanery roles held by parish priest Nicolae Florin Goia, as official structure and Gijón parish project both confirm. Retain three filial entries under their own parish parents.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/304-decembrie-2025/3806-festival-de-colinde-in-protopopiatul-asturias",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/302-octombrie-2025/3728-comunicat-de-presa-parohia-gijon"
+          ]
+        }
+      ],
+      "verified_deanery": {
+        "id": "es-ro-deanery-asturias",
+        "sources": [
+          "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+          "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/304-decembrie-2025/3806-festival-de-colinde-in-protopopiatul-asturias",
+          "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/302-octombrie-2025/3728-comunicat-de-presa-parohia-gijon"
+        ],
+        "direct_children": [
+          "es-ro-avila",
+          "es-ro-gijon-oviedo",
+          "es-ro-la-coruna",
+          "es-ro-leon",
+          "es-ro-lugo",
+          "es-ro-palencia",
+          "es-ro-plasencia",
+          "es-ro-salamanca",
+          "es-ro-segovia",
+          "es-ro-valladolid",
+          "es-ro-vigo"
+        ]
+      }
     }
   }
 }
