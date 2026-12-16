@@ -475,6 +475,60 @@
         ]
       ],
       "method": "Match the canonical Romanian title and city jointly, require the same published postal code, and only use the contact block which names a serving cleric. Leave contradictory or uncertain matches for parish-level review."
+    },
+    "antiochian_metropolis": {
+      "checked": "2026-12-16",
+      "direct_parish_profiles": 29,
+      "method": "Each existing parish own profile returned its named parish, the same postal code, and public church role mailbox and telephone information."
+    },
+    "additional_german_rosters": {
+      "metropolis": {
+        "bodies": 120,
+        "hold": [
+          [
+            "de-ep-kirchengemeinde-heiliger-nikolaos-bremen-wird-von-der-kirchengemeinde-des-heiligen-georg",
+            "official venue title or postcode unmatched",
+            0
+          ],
+          [
+            "de-ep-kirchengemeinde-heiliger-georg-leipzig-kirche-des-heiligen-georg-russenstr-194-04288-lei",
+            "no validated contact in the parish block"
+          ],
+          [
+            "de-ep-kirchengemeinde-verklarung-des-erlosers-munchen-kirche-der-verklarung-des-erlosers-salva",
+            "official venue title or postcode unmatched",
+            2
+          ],
+          [
+            "de-ep-kirchengemeinde-heiliger-andreas-munchen-deutschsprachig-kirche-der-verklarung-des-erlos",
+            "official venue title or postcode unmatched",
+            2
+          ],
+          [
+            "de-ep-kirchengemeinde-heiliger-athanasios-trier-wird-von-der-kirchengemeinde-des-heiligen-unei",
+            "official venue title or postcode unmatched",
+            0
+          ]
+        ],
+        "blocks": 56
+      },
+      "ukrainian_diaspora": {
+        "bodies": 30,
+        "hold": [
+          [
+            "de-ep-ukr-ukrainian-orthodox-parish-in-erfurt-erfurt-gemeinde-geburt-des-herrn",
+            "Official entry could not be paired with a published contact and worship address."
+          ],
+          [
+            "de-ep-ukr-ukrainian-orthodox-parish-in-ravensburg-ravensburg-gemeinde-des-hl-amphilochius-von-pots",
+            "Official entry could not be paired with a published contact and worship address."
+          ]
+        ]
+      },
+      "russian_tradition": {
+        "bodies": 11,
+        "hold": []
+      }
     }
   }
 }

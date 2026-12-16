@@ -516,6 +516,21 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "hr-sr-pavljani-peter-paul": {
+    "parent": "hr-sr-bjelovar-deanery",
+    "name": "Saints Peter and Paul Serbian Orthodox Church in Novi Pavljani",
+    "local": "Храм Светих апостола Петра и Павла у Новим Пављанима",
+    "seat": "Novi Pavljani",
+    "address": [
+      "Novi Pavljani, Croatia"
+    ],
+    "sources": [
+      "https://mitropolija-zagrebacka.org/raspored-bogosluzenja/",
+      "https://mitropolija-zagrebacka.org/ljetna-slava-u-novim-pavljanima-uspenije-svete-ane/",
+      "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2023/04_07_2023_Elaborat_odvodnja_aglomeracija_Bjelovar_Rovisce_II.pdf#page=80"
+    ],
+    "checked": "2026-12-16"
+  },
   "hr-sr-sisak-paraskeva": {
     "parent": "hr-sr-zagreb-deanery"
   },
@@ -589,6 +604,19 @@
     ],
     "checked": "2026-12-16"
   },
+  "hr-sr-zagreb-mirogoj-peter-paul": {
+    "parent": "hr-sr-zagreb-transfiguration",
+    "address": [
+      "Mirogoj Cemetery, Aleja Hermanna Bollea 27",
+      "10000 Zagreb, Croatia"
+    ],
+    "sources": [
+      "https://mitropolija-zagrebacka.org/raspored-bogosluzenja/",
+      "https://mitropolija-zagrebacka.org/parohije-hrvatska/page/3/",
+      "https://www.gradskagroblja.hr/mirogoj/141"
+    ],
+    "checked": "2026-12-16"
+  },
   "hr-sr-zagreb-paraskeva-monastery": {
     "site": "https://svetapetkazagreb.hr/",
     "sources": [
@@ -618,6 +646,16 @@
     "contact_sources": [
       "https://mitropolija-zagrebacka.org/kontakti/"
     ],
-    "contact_checked": "2026-12-16"
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Preobraženska ulica 4",
+      "10000 Zagreb, Croatia"
+    ],
+    "sources": [
+      "https://mitropolija-zagrebacka.org/kontakti/",
+      "https://mitropolija-zagrebacka.org/raspored-bogosluzenja/",
+      "https://arhiva.strukturnifondovi.hr/wp-content/uploads/2021/05/Prilog-8b-GRADEVINSKI-PROJEKT-HITNA-SANACIJA-1.pdf#page=12"
+    ],
+    "checked": "2026-12-16"
   }
 }

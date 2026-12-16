@@ -1,4 +1,2122 @@
 {
+  "de-an-achim-gemeinde-st-ignatius": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/achim/"
+    ],
+    "phones": [
+      "+49 1511 2318260",
+      "+49 4202 1370",
+      "+49 1623457625"
+    ],
+    "emails": [
+      "em@rum-orthodox.de",
+      "achim@rum-orthodox.de"
+    ]
+  },
+  "de-an-berlin-gemeinde-st-georgios": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/berlin/"
+    ],
+    "phones": [
+      "+49 30 80499821",
+      "+49 163 6698554"
+    ],
+    "emails": [
+      "hh@rum-orthodox.de",
+      "nm@rum-orthodox.de",
+      "berlin@rum-orthodox.de"
+    ]
+  },
+  "de-an-butzbach-gemeinde-st-petrus-und-paulus": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/butzbach/"
+    ],
+    "phones": [
+      "+49 157 53653294",
+      "+49 177 2925989"
+    ],
+    "emails": [
+      "ne@rum-orthodox.de",
+      "butzbach@rum-orthodox.de"
+    ]
+  },
+  "de-an-dresden-gemeinde-st-michael": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/dresden/"
+    ],
+    "phones": [
+      "+49 152 22545987",
+      "+49 176 43436272"
+    ],
+    "emails": [
+      "si@rum-orthodox.de",
+      "dresden@rum-orthodox.de"
+    ]
+  },
+  "de-an-duelmen-gemeinde-der-verklarung": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/duelmen/"
+    ],
+    "phones": [
+      "+49 1704690797",
+      "+49 15170008663"
+    ],
+    "emails": [
+      "ne@rum-orthodox.de",
+      "duelmen@rum-orthodox.de"
+    ]
+  },
+  "de-an-elsenfeld-gemeinde-st-paulus": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/elsenfeld/"
+    ],
+    "phones": [
+      "+49 171 8823146"
+    ],
+    "emails": [
+      "elsenfeld@rum-orthodox.de"
+    ]
+  },
+  "de-an-essen-gemeinde-st-josef-von-damaskus": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/essen/"
+    ],
+    "phones": [
+      "+49 2166 390909",
+      "+49 172 2131103",
+      "+49 176 64463664"
+    ],
+    "emails": [
+      "ee@rum-orthodox.de",
+      "sf@rum-orthodox.de",
+      "Essen@rum-orthodox.de"
+    ]
+  },
+  "de-an-hamburg-gemeinde-st-petrus": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/hamburg/"
+    ],
+    "phones": [
+      "+49 1511 2318260",
+      "+49 176 21713338"
+    ],
+    "emails": [
+      "em@rum-orthodox.de",
+      "hamburg@rum-orthodox.de"
+    ]
+  },
+  "de-an-hannover-gemeinde-erzengel-gabriel": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/hannover/"
+    ],
+    "phones": [
+      "+49 2381 3733930",
+      "+49 163 7849706",
+      "+49 511 4382080"
+    ],
+    "emails": [
+      "ng@rum-orthodox.de",
+      "hannover@rum-orthodox.de"
+    ]
+  },
+  "de-an-hueckelhoven-gemeinde-prophet-elias": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/hueckelhoven/"
+    ],
+    "phones": [
+      "+49 1577 0622194"
+    ],
+    "emails": [
+      "aj@rum-orthodox.de",
+      "hueckelhoven@rum-orthodox.de"
+    ]
+  },
+  "de-an-isaak-der-syrer-gemeinde-heiligen-isaak-der-syrer": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/isaak_der_syrer/"
+    ],
+    "phones": [
+      "+49 176 20517365"
+    ],
+    "emails": [
+      "aa@rum-orthodox.de",
+      "Isaak_der_syrer@rum-orthodox.de",
+      "h.isaakdersyrer@gmail.com"
+    ]
+  },
+  "de-an-karlsruhe-gemeinde-st-petrus-und-paulus": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/karlsruhe/"
+    ],
+    "phones": [
+      "+49 7249 954826",
+      "+49 163 6505536",
+      "+49 172 7199198"
+    ],
+    "emails": [
+      "ad@rum-orthodox.de",
+      "karlsruhe@rum-orthodox.de"
+    ]
+  },
+  "de-an-kassel-gemeinde-st-nikolaus": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/kassel/"
+    ],
+    "phones": [
+      "+49 15217567471"
+    ],
+    "emails": [
+      "GM@rum-orthodox.de",
+      "kassel@rum-orthodox.de"
+    ]
+  },
+  "de-an-koblenz-gemeinde-st-katharina": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/koblenz/"
+    ],
+    "phones": [
+      "+49 15126977559"
+    ],
+    "emails": [
+      "jh@rum-orthodox.de",
+      "koblenz@rum-orthodox.de"
+    ]
+  },
+  "de-an-koeln-d-gemeinde-st-dimitrios": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/koeln-d/"
+    ],
+    "phones": [
+      "+49 163 4678439",
+      "+49 1577 0622194"
+    ],
+    "emails": [
+      "DY@rum-orthodox.de",
+      "aj@rum-orthodox.de",
+      "koeln-d@rum-orthodox.de"
+    ]
+  },
+  "de-an-koeln-g-gemeinde-st-georgios": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/koeln-g/"
+    ],
+    "phones": [
+      "+49 221 7024394",
+      "+49 171 6880197"
+    ],
+    "emails": [
+      "my@rum-orthodox.de",
+      "koeln-g@rum-orthodox.de"
+    ]
+  },
+  "de-an-kreuz-gemeinde-des-heiligen-kreuzes": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/kreuz/"
+    ],
+    "phones": [
+      "+49 17634534353"
+    ],
+    "emails": [
+      "aa@rum-orthodox.de",
+      "kreuz@rum-orthodox.de"
+    ]
+  },
+  "de-an-leipzig-gemeinde-theophanie": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/leipzig/"
+    ],
+    "phones": [
+      "+49 157 557 54578",
+      "+49 1787643677"
+    ],
+    "emails": [
+      "rn@rum-orthodox.de",
+      "leipzig@rum-orthodox.de"
+    ]
+  },
+  "de-an-mannheim-gemeinde-st-petrus-und-paulus": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/mannheim/"
+    ],
+    "phones": [
+      "+49 15751665870",
+      "+49 176 24289255"
+    ],
+    "emails": [
+      "mz@rum-orthodox.de",
+      "mannheim@rum-orthodox.de"
+    ]
+  },
+  "de-an-muenchen-gemeinde-st-paisios": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/muenchen/"
+    ],
+    "phones": [
+      "+49 721 786765",
+      "+49 176 47709669",
+      "+49 179 8420770"
+    ],
+    "emails": [
+      "fm@rum-orthodox.de",
+      "muenchen@rum-orthodox.de"
+    ]
+  },
+  "de-an-muenster-gemeinde-mutter-gottes-maria": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/muenster/"
+    ],
+    "phones": [
+      "+49 1708910362"
+    ],
+    "emails": [
+      "EN@rum-orthodox.de",
+      "muenster@rum-orthodox.de"
+    ]
+  },
+  "de-an-nuernberg-gemeinde-st-michael": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/nuernberg/"
+    ],
+    "phones": [
+      "+49 721 786765",
+      "+49 176 47709669",
+      "+49 1515 7819431"
+    ],
+    "emails": [
+      "fm@rum-orthodox.de",
+      "ns@rum-orthodox.de",
+      "nuernberg@rum-orthodox.de"
+    ]
+  },
+  "de-an-osnabrueck-gemeinde-mutter-gottes-maria": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/osnabrueck/"
+    ],
+    "phones": [
+      "+49 2532 9596337",
+      "+49 173 4155960"
+    ],
+    "emails": [
+      "dk@rum-orthodox.de",
+      "osnabrueck@rum-orthodox.de"
+    ]
+  },
+  "de-an-paderborn-gemeinde-st-raphael": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/paderborn/"
+    ],
+    "phones": [
+      "+49 15217567471"
+    ],
+    "emails": [
+      "GM@rum-orthodox.de",
+      "paderborn@rum-orthodox.de"
+    ]
+  },
+  "de-an-pforzheim-gemeinde-st-petrus-und-paulus": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/pforzheim/"
+    ],
+    "phones": [
+      "+49 15751665870",
+      "+49 15118780765",
+      "+49 1631390545"
+    ],
+    "emails": [
+      "mz@rum-orthodox.de",
+      "sm@rum-orthodox.de",
+      "pforzheim@rum-orthodox.de"
+    ]
+  },
+  "de-an-schwenningen-gemeinde-st-georgios": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/schwenningen/"
+    ],
+    "phones": [
+      "+49 772 09688170",
+      "+49 174 2089671"
+    ],
+    "emails": [
+      "eg@rum-orthodox.de",
+      "schwenningen@rum-orthodox.de"
+    ]
+  },
+  "de-an-stuttgart-gemeinde-st-johannes-der-taufer": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/stuttgart/"
+    ],
+    "phones": [
+      "+49 178 1331397",
+      "+49 152 53637868"
+    ],
+    "emails": [
+      "sk@rum-orthodox.de",
+      "stuttgart@rum-orthodox.de"
+    ]
+  },
+  "de-an-walldorf-gemeinde-st-johannes-von-damaskus": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/walldorf/"
+    ],
+    "phones": [
+      "+49 721 786765",
+      "+49 176 47709669",
+      "+49 6251 2651"
+    ],
+    "emails": [
+      "fm@rum-orthodox.de",
+      "walldorf@rum-orthodox.de"
+    ]
+  },
+  "de-an-wiesbaden-gemeinde-st-johannes-chrysostomos": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/wiesbaden/"
+    ],
+    "phones": [
+      "+49 15126977559"
+    ],
+    "emails": [
+      "jh@rum-orthodox.de",
+      "wiesbaden@rum-orthodox.de"
+    ]
+  },
+  "de-ep-kirchengemeinde-agia-trias-bonn-metropolitankathedrale-agia-trias-dietrich-bonhoeffer-st": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 2 28 97 37 84 0"
+    ],
+    "emails": [
+      "bonn@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-allerheiligen-munchen-allerheiligenkirche-ungererstr-131-80805-munchen": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 89 36 03 87 88"
+    ],
+    "emails": [
+      "muenchen.allerheiligen@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-allerheiligen-munchen-garmisch-partenkirchen-kirche-des-heiligen-nektari": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 89 36 03 87 88"
+    ],
+    "emails": [
+      "muenchen.allerheiligen@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-allerheiligen-munchen-geretsried-kirche-des-heiligen-petrus-in-der-petru": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 89 36 03 87 88"
+    ],
+    "emails": [
+      "muenchen.allerheiligen@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-allerheiligen-offenbach-am-main-kirche-allerheiligen-gersprenzweg-42-630": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 69 87 87 69 30"
+    ]
+  },
+  "de-ep-kirchengemeinde-allerheiligen-offenbach-am-main-maintal-alte-evangelische-kirche-kirchga": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 69 87 87 69 30"
+    ]
+  },
+  "de-ep-kirchengemeinde-auferstehung-des-herrn-saarbrucken-rumanischsprachig-kirche-der-auferste": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 6 21 7 99 05 61",
+      "+49 33 388 37 96 93"
+    ],
+    "emails": [
+      "mannheim@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-auferstehung-des-herrn-sindelfingen-herrenberg-kirche-der-heiligen-dreie": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 70 31 87 28 03",
+      "+49 76 32 4 31 95 86"
+    ]
+  },
+  "de-ep-kirchengemeinde-auferstehung-des-herrn-sindelfingen-kirche-der-auferstehung-des-herrn-wo": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 70 31 87 28 03",
+      "+49 76 32 4 31 95 86"
+    ]
+  },
+  "de-ep-kirchengemeinde-christi-himmelfahrt-berlin-kirche-der-himmelfahrt-christi-mittelstr-32-1": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 30 7 92 02 36"
+    ],
+    "emails": [
+      "berlin@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-christi-himmelfahrt-stuttgart-kirche-der-himmelfahrt-christi-rotenwaldst": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 7 11 6 57 23 59",
+      "+49 33 388 37 96 93"
+    ],
+    "emails": [
+      "stuttgart.west@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-entschlafen-der-gottesgebarerin-koln-kirche-des-entschlafens-der-gottesg": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 174 2 14 01 40"
+    ],
+    "emails": [
+      "koeln@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-entschlafen-der-mutter-des-herrn-frankfurt-am-main-rumanischsprachig-kir": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 61 42 6 89 92",
+      "+49 62 23 7 24 27"
+    ],
+    "emails": [
+      "frankfurt.hl.georg@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-geburt-der-mutter-des-herrn-freiburg-rumanischsprachig-kirche-der-geburt": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 72 22 1 59 00 07",
+      "+49 151 11 81 34 70",
+      "+49 76 32 4 31 95 86"
+    ],
+    "emails": [
+      "freiburg@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heilige-apostel-dortmund-kirche-der-heiligen-apostel-luisenstr-17-44137": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 176 20 19 25 54"
+    ],
+    "emails": [
+      "dortmund@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heilige-apostel-petrus-und-paulus-duisburg-kirche-der-heiligen-apostel-p": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 172 5 17 84 00"
+    ],
+    "emails": [
+      "duisburg@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heilige-apostel-petrus-und-paulus-stuttgart-kirche-der-heiligen-apostel": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 7 11 8 89 21 00"
+    ]
+  },
+  "de-ep-kirchengemeinde-heilige-apostel-petrus-und-paulus-stuttgart-kornwestheim-kirche-der-heil": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 7 11 8 89 21 00"
+    ]
+  },
+  "de-ep-kirchengemeinde-heilige-apostel-petrus-und-paulus-stuttgart-leonberg-kirche-der-heiligen": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 7 11 8 89 21 00"
+    ]
+  },
+  "de-ep-kirchengemeinde-heilige-apostel-petrus-und-paulus-stuttgart-weil-der-stadt-kirche-des-he": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 7 11 8 89 21 00"
+    ]
+  },
+  "de-ep-kirchengemeinde-heilige-drei-hierarchen-hannover-kirche-der-drei-hierarchen-mengendamm-1": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 5 11 1 70 60"
+    ],
+    "emails": [
+      "hannover@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heilige-drei-hierarchen-wurzburg-aschaffenburg-kirche-der-heiligen-ekate": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 9 31 61 16 70",
+      "+49 178 3 63 33 97"
+    ],
+    "emails": [
+      "wuerzburg@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heilige-drei-hierarchen-wurzburg-fulda-severikirche-in-der-kapelle-sever": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 9 31 61 16 70",
+      "+49 178 3 63 33 97"
+    ],
+    "emails": [
+      "wuerzburg@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heilige-drei-hierarchen-wurzburg-kirche-der-drei-hierarchen-wurzburg-mar": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 9 31 61 16 70",
+      "+49 178 3 63 33 97"
+    ],
+    "emails": [
+      "wuerzburg@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heilige-drei-hierarchen-wurzburg-kunzelsau-kirche-der-heiligen-konstanti": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 9 31 61 16 70",
+      "+49 178 3 63 33 97"
+    ],
+    "emails": [
+      "wuerzburg@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heilige-drei-hierarchen-wurzburg-schweinfurt-kirche-des-heiligen-antoniu": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 9 31 61 16 70",
+      "+49 178 3 63 33 97"
+    ],
+    "emails": [
+      "wuerzburg@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heilige-erzengel-oberhausen-kirche-der-heiligen-erzengel-vestische-str-8": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 176 43 48 34 56"
+    ],
+    "emails": [
+      "oberhausen@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heilige-erzengel-zu-dusseldorf-deutschsprachig-kirche-heilige-erzengel-u": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 2 11 74 10 51",
+      "+49 173 8 18 25 22"
+    ],
+    "emails": [
+      "duesseldorf@orthodoxie.net",
+      "vaterpeter@icloud.com"
+    ]
+  },
+  "de-ep-kirchengemeinde-heilige-konstantin-und-eleni-siegen-gummersbach-rebbelroth-kirche-der-he": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 151 67 22 88 69"
+    ],
+    "emails": [
+      "siegen@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heilige-konstantin-und-eleni-siegen-kirche-der-heiligen-konstantin-und-h": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 151 67 22 88 69"
+    ],
+    "emails": [
+      "siegen@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heilige-konstantin-und-eleni-siegen-olpe-kirche-des-heiligen-nikolaous-s": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 151 67 22 88 69"
+    ],
+    "emails": [
+      "siegen@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heilige-konstantin-und-helena-waiblingen-kirche-der-heiligen-konstantin": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 71 51 5 77 36",
+      "+49 151 11 68 85 80"
+    ],
+    "emails": [
+      "waiblingen@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heilige-konstantin-und-helena-waiblingen-schorndorf-stadtkirche-kirchpla": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 71 51 5 77 36",
+      "+49 151 11 68 85 80"
+    ],
+    "emails": [
+      "waiblingen@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heilige-konstantin-und-helena-waiblingen-schwabisch-gmund-st-michael-eut": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 71 51 5 77 36",
+      "+49 151 11 68 85 80"
+    ],
+    "emails": [
+      "waiblingen@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heilige-kyrillos-und-methodios-kirchheim-u-teck-goppingen-kirche-der-hei": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 70 21 4 88 22 34",
+      "+49 176 27 08 56 10"
+    ],
+    "emails": [
+      "kirchheim@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heilige-kyrillos-und-methodios-kirchheim-u-teck-kirche-der-heiligen-kyri": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 70 21 4 88 22 34",
+      "+49 176 27 08 56 10"
+    ],
+    "emails": [
+      "kirchheim@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heilige-paraskevi-solingen-burscheid-durscheid-kirche-der-heiligen-paras": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 173 4 95 90 47"
+    ],
+    "emails": [
+      "solingen@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heilige-paraskevi-solingen-kirche-der-heiligen-paraskevi-wupperstr-120-4": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 173 4 95 90 47"
+    ],
+    "emails": [
+      "solingen@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heilige-rafael-nikolaos-und-irini-gifhorn-braunschweig-kirche-des-heilig": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 53 71 40 81"
+    ],
+    "emails": [
+      "gifhorn@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heilige-rafael-nikolaos-und-irini-gifhorn-kirche-der-heiligen-rafael-nik": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 53 71 40 81"
+    ],
+    "emails": [
+      "gifhorn@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heilige-uneigennutzige-arzte-wetzlar-giessen-petruskirche-wartweg-9-3539": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 6 41 97 27 93 80",
+      "+49 176 32 57 85 12"
+    ],
+    "emails": [
+      "wetzlar@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-apostel-andreas-dusseldorf-kirche-des-heiligen-apostels-andreas": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 2 11 74 10 51",
+      "+49 173 8 18 25 22"
+    ],
+    "emails": [
+      "duesseldorf@orthodoxie.net",
+      "vaterpeter@icloud.com"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-apostel-paulus-bielefeld-kirche-des-apostels-paulus-weissenburg": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 5 21 15 09 08"
+    ],
+    "emails": [
+      "bielefeld@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-apostel-paulus-nurnberg-kirche-des-heiligen-apostels-paulus-obe": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 8 21 9 06 91 37",
+      "+49 162 2 74 02 59",
+      "+49 9 11 2 87 82 82"
+    ],
+    "emails": [
+      "augsburg@orthodoxie.net",
+      "nuernberg@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-athanasios-bietigheim-bissingen-kirche-des-heiligen-athanasios": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 71 42 91 53 48"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-basilius-der-grosse-backnang-kirche-des-heiligen-basilius-des-g": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 71 91 90 43 88 17"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-dimitrios-aachen-duren-nord-st-joachim-alte-julicher-str-52353": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 2 41 2 85 72",
+      "+49 157 36 49 24 09"
+    ],
+    "emails": [
+      "aachen@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-dimitrios-aachen-heinsberg-oberbruch-st-antonius-kapelle-grebbe": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 2 41 2 85 72",
+      "+49 157 36 49 24 09"
+    ],
+    "emails": [
+      "aachen@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-dimitrios-aachen-kirche-des-heiligen-erzengels-michael-des-heil": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 2 41 2 85 72",
+      "+49 157 36 49 24 09"
+    ],
+    "emails": [
+      "aachen@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-dimitrios-herten-in-der-griechischen-gemeinde-castrop-rauxel-ze": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 171 9 26 01 01"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-dimitrios-herten-kirche-des-heiligen-dimitrios-herner-str-99-ec": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 171 9 26 01 01"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-dimitrios-herten-munster-kirche-des-heiligen-photios-im-kapuzin": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 171 9 26 01 01"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-dimitrios-troisdorf-kirche-des-heiligen-dimitrios-demetriosplat": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 22 41 9 11 56 88",
+      "+49 172 6 31 04 25"
+    ],
+    "emails": [
+      "troisdorf@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-geist-krefeld-kirche-des-heiligen-geistes-sachsenweg-1-47807-kr": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 172 5 17 84 00"
+    ],
+    "emails": [
+      "krefeld@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-georg-munchen-kirche-des-heiligen-georg-in-der-evangelisch-luth": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 89 98 89 50",
+      "+49 152 33 76 40 94",
+      "+49 89 22 80 76 76"
+    ],
+    "emails": [
+      "muenchen.hl.georg@orthodoxie.net",
+      "muenchen.salvator@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-georgios-frankfurt-am-main-kirche-des-heiligen-georgios-sebasti": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 61 42 6 89 92",
+      "+49 62 23 7 24 27"
+    ],
+    "emails": [
+      "frankfurt.hl.georg@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-georgios-lubeck-flensburg-johanniskirche-johanniskirchof-22-249": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 155 11 28 81 32"
+    ],
+    "emails": [
+      "luebeck@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-georgios-lubeck-hamburg-harburg-franz-josef-kirche-reeseberg-10": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 155 11 28 81 32"
+    ],
+    "emails": [
+      "luebeck@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-georgios-lubeck-kirche-des-heiligen-georgios-kleine-altefahre-6": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 155 11 28 81 32"
+    ],
+    "emails": [
+      "luebeck@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-georgios-lubeck-wilhelmshaven-banter-kirche-werftstr-75-26382-w": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 155 11 28 81 32"
+    ],
+    "emails": [
+      "luebeck@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-georgios-wiesbaden-kirche-des-heiligen-georgios-rheingaustr-170": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 6 11 60 28 25",
+      "+49 177 7 60 28 25"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-jakobus-der-herrenbruder-muhlacker-heilbronn-kirche-der-heilige": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 176 96 63 48 73",
+      "+49 62 23 7 24 27"
+    ],
+    "emails": [
+      "muehlacker@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-jakobus-der-herrenbruder-muhlacker-kirche-des-heiligen-jakobus": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 176 96 63 48 73",
+      "+49 62 23 7 24 27"
+    ],
+    "emails": [
+      "muehlacker@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-johannes-der-taufer-bruhl-kirche-des-heiligen-johannes-des-tauf": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 22 32 4 76 86"
+    ],
+    "emails": [
+      "bruehl@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-johannes-der-taufer-bruhl-wesseling-kirche-der-heiligen-konstan": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 22 32 4 76 86"
+    ],
+    "emails": [
+      "bruehl@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-johannes-der-taufer-heilbronn-rumanischsprachig-kirche-des-heil": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 176 96 63 48 73",
+      "+49 62 23 7 24 27"
+    ],
+    "emails": [
+      "muehlacker@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-johannes-der-taufer-pforzheim-rumanischsprachig-kirche-des-heil": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 70 31 87 28 03",
+      "+49 76 32 4 31 95 86"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-johannes-der-theologe-freiburg-bruchsal-kirche-des-heiligen-ant": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 72 22 1 59 00 07",
+      "+49 151 11 81 34 70",
+      "+49 76 32 4 31 95 86"
+    ],
+    "emails": [
+      "freiburg@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-johannes-der-theologe-freiburg-buhlertal-kirche-der-heiligen-ir": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 72 22 1 59 00 07",
+      "+49 151 11 81 34 70",
+      "+49 76 32 4 31 95 86"
+    ],
+    "emails": [
+      "freiburg@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-johannes-der-theologe-freiburg-karlsruhe-kirche-der-heiligen-fo": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 72 22 1 59 00 07",
+      "+49 151 11 81 34 70",
+      "+49 76 32 4 31 95 86"
+    ],
+    "emails": [
+      "freiburg@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-johannes-der-theologe-freiburg-kirche-des-heiligen-johannes-des": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 72 22 1 59 00 07",
+      "+49 151 11 81 34 70",
+      "+49 76 32 4 31 95 86"
+    ],
+    "emails": [
+      "freiburg@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-nektarios-ludenscheid-hagen-kirche-der-heiligen-irini-chrisoval": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 23 51 38 02 02",
+      "+49 23 31 2 95 14"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-nektarios-ludenscheid-kirche-des-heiligen-nektarios-sedanstr-7": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 23 51 38 02 02",
+      "+49 23 31 2 95 14"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-nektarios-neuss-kirche-des-heiligen-nektarios-am-lindenplatz-31": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 21 31 47 64 66"
+    ],
+    "emails": [
+      "neuss@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-nikolaos-hamburg-kirche-des-heiligen-nikolaos-sievekingsallee-1": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 40 45 45 66"
+    ],
+    "emails": [
+      "hamburg@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-nikolaos-iserlohn-kirche-des-heiligen-nikolaos-wiemer-3-58636-i": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 152 32 18 05 34"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-nikolaos-iserlohn-menden-kirche-des-heiligen-georgios-an-der-he": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 152 32 18 05 34"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-nikolaos-lippstadt-herford-kirche-des-heiligen-nektarios-in-der": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 170 7 48 94 03"
+    ],
+    "emails": [
+      "lippstadt@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-nikolaos-lippstadt-kirche-des-heiligen-nikolaos-und-des-heilige": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 170 7 48 94 03"
+    ],
+    "emails": [
+      "lippstadt@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-nikolaos-monchengladbach-kirche-des-heiligen-nikolaos-karstr-1": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 21 61 4 66 92 00",
+      "+49 171 8 37 62 09"
+    ],
+    "emails": [
+      "moenchengladbach@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-nikolaus-darmstadt-kelsterbach-kirche-der-heiligen-sofia-von-kl": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 61 51 1 52 30 73"
+    ],
+    "emails": [
+      "darmstadt@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-nikolaus-darmstadt-kirche-des-heiligen-nikolaus-heinrich-delp-s": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 61 51 1 52 30 73"
+    ],
+    "emails": [
+      "darmstadt@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-panteleimon-augsburg-ehingen-donau-ev-stadtkirche-lindenstr-25": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 8 21 9 06 91 37",
+      "+49 162 2 74 02 59",
+      "+49 9 11 2 87 82 82"
+    ],
+    "emails": [
+      "augsburg@orthodoxie.net",
+      "nuernberg@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-panteleimon-augsburg-giengen-brenz-spitalkirche-spitalstr-10-89": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 8 21 9 06 91 37",
+      "+49 162 2 74 02 59",
+      "+49 9 11 2 87 82 82"
+    ],
+    "emails": [
+      "augsburg@orthodoxie.net",
+      "nuernberg@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-panteleimon-augsburg-kirche-des-heiligen-panteleimon-max-von-la": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 8 21 9 06 91 37",
+      "+49 162 2 74 02 59",
+      "+49 9 11 2 87 82 82"
+    ],
+    "emails": [
+      "augsburg@orthodoxie.net",
+      "nuernberg@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-panteleimon-augsburg-ulm-pauluskirche-frauenstr-110-89073-ulm": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 8 21 9 06 91 37",
+      "+49 162 2 74 02 59",
+      "+49 9 11 2 87 82 82"
+    ],
+    "emails": [
+      "augsburg@orthodoxie.net",
+      "nuernberg@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-prophet-elias-frankfurt-am-main-kirche-des-propheten-elias-solm": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 69 77 74 12"
+    ],
+    "emails": [
+      "g.sorovakos@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-prophet-elias-stuttgart-rumanischsprachig-kirche-des-heiligen-p": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 7 11 6 57 23 59",
+      "+49 33 388 37 96 93"
+    ],
+    "emails": [
+      "stuttgart.west@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-stephanos-dachau-kirche-des-heiligen-stephanos-des-ersten-marty": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 81 31 33 92 40"
+    ],
+    "emails": [
+      "dachau@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-therapon-gutersloh-kirche-des-heiligen-therapon-oststr-47-33332": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 52 41 4 03 13 71",
+      "+49 178 6 81 45 14"
+    ],
+    "emails": [
+      "guetersloh@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-therapon-gutersloh-minden-kirche-des-heiligen-kosmas-des-aitoli": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 52 41 4 03 13 71",
+      "+49 178 6 81 45 14"
+    ],
+    "emails": [
+      "guetersloh@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-heiliger-therapon-gutersloh-oelde-kirche-des-heiligen-orestis-carl-haver": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 52 41 4 03 13 71",
+      "+49 178 6 81 45 14"
+    ],
+    "emails": [
+      "guetersloh@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-kreuzerhohung-mannheim-heidelberg-erloserkirche-plock-44-69117-heidelber": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 6 21 7 99 05 61",
+      "+49 33 388 37 96 93"
+    ],
+    "emails": [
+      "mannheim@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-kreuzerhohung-mannheim-kreuzerhohungskirche-spiegelstr-4-68305-mannheim": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 6 21 7 99 05 61",
+      "+49 33 388 37 96 93"
+    ],
+    "emails": [
+      "mannheim@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-kreuzerhohung-mannheim-ladenburg-stadtkirche-kirchenstr-28-68526-ladenbu": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 6 21 7 99 05 61",
+      "+49 33 388 37 96 93"
+    ],
+    "emails": [
+      "mannheim@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-kreuzerhohung-mannheim-schwetzingen-st-maria-uhlandstr-8-68723-schwetzin": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 6 21 7 99 05 61",
+      "+49 33 388 37 96 93"
+    ],
+    "emails": [
+      "mannheim@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-kreuzerhohung-russelsheim-kirche-der-kreuzerhohung-russelsheim-godesberg": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 157 30 91 89 60"
+    ]
+  },
+  "de-ep-kirchengemeinde-kreuzerhohung-russelsheim-walldorf-kirche-des-heiligen-nikolaos-in-der-e": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 157 30 91 89 60"
+    ]
+  },
+  "de-ep-kirchengemeinde-lebensspendende-quelle-wuppertal-kirche-der-lebensspendenden-quelle-uell": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 2 02 70 07 62"
+    ],
+    "emails": [
+      "wuppertal@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-lebensspendende-quelle-wuppertal-velbert-kirche-des-heiligen-dimitrios-a": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 2 02 70 07 62"
+    ],
+    "emails": [
+      "wuppertal@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-maria-entschlafung-lauf-bamberg-st-otto-siechenstr-61-96052-bamberg": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 172 8 54 67 84"
+    ],
+    "emails": [
+      "lauf@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-maria-entschlafung-lauf-bayreuth-nikolaikirche-erlanger-str-29-95444-bay": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 172 8 54 67 84"
+    ],
+    "emails": [
+      "lauf@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-maria-entschlafung-lauf-erlangen-christophoruskapelle-sieboldstr-3-91052": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 172 8 54 67 84"
+    ],
+    "emails": [
+      "lauf@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-maria-entschlafung-lauf-furth-kirche-der-heiligen-paraskevi-in-st-konrad": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 172 8 54 67 84"
+    ],
+    "emails": [
+      "lauf@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-maria-entschlafung-lauf-hof-st-marien-bernhard-lichtenberg-platz-1-95028": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 172 8 54 67 84"
+    ],
+    "emails": [
+      "lauf@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-maria-entschlafung-lauf-kirche-der-entschlafung-maria-in-der-salvatorkir": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 172 8 54 67 84"
+    ],
+    "emails": [
+      "lauf@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-maria-entschlafung-lauf-schwabach-dreieinigkeitkirche-bahnhofstr-1-91126": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 172 8 54 67 84"
+    ],
+    "emails": [
+      "lauf@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-maria-entschlafung-reutlingen-kirche-der-entschlafung-maria-des-heiligen": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 176 82 01 91 70",
+      "+49 33 388 37 96 93"
+    ],
+    "emails": [
+      "reutlingen@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-maria-entschlafung-reutlingen-schwenningen-johanneskirche-mozartstr-42-7": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 176 82 01 91 70",
+      "+49 33 388 37 96 93"
+    ],
+    "emails": [
+      "reutlingen@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-maria-verkundigung-esslingen-filderstadt-kirche-der-heiligen-konstantin": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 7 11 3 16 70 94"
+    ],
+    "emails": [
+      "esslingen@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-maria-verkundigung-esslingen-kirche-der-verkundigung-maria-dammstr-1-1-7": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 7 11 3 16 70 94"
+    ],
+    "emails": [
+      "esslingen@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-maria-verkundigung-lorrach-rumanischsprachig-kirche-der-verkundigung-in": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 176 82 01 91 70",
+      "+49 33 388 37 96 93"
+    ],
+    "emails": [
+      "reutlingen@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-maria-verkundigung-ludwigshafen-am-rhein-kaiserslautern-st-franziskus-ka": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 6 21 56 43 10"
+    ],
+    "emails": [
+      "ludwigshafen@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-maria-verkundigung-ludwigshafen-am-rhein-kirche-der-verkundigung-maria-h": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 6 21 56 43 10"
+    ],
+    "emails": [
+      "ludwigshafen@orthodoxie.net"
+    ]
+  },
+  "de-ep-kirchengemeinde-maria-verkundigung-ludwigshafen-am-rhein-worms-st-martin-martingasse-6-6": {
+    "contact_sources": [
+      "https://www.orthodoxie.net/kirchengemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 6 21 56 43 10"
+    ],
+    "emails": [
+      "ludwigshafen@orthodoxie.net"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-augsburg-augsburg-gemeinder-der-hl-grossmartyrerin-barbara": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 162 3309173"
+    ],
+    "emails": [
+      "vvm1013@gmail.com"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-bad-kissing-bad-kissing-gemeinde-der-geburt-der-gottesgebar": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 152 16452199"
+    ],
+    "emails": [
+      "ua.bad_kissingen@ukr.net"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-berlin-berlin-gemeinde-des-hl-fursten-ihor-von-tschernihiw": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 162 5373512"
+    ],
+    "emails": [
+      "pope2007@ukr.net"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-burghausen-burghausen-gemeinde-des-hl-hiob-von-potschajiw": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 151 26139261"
+    ],
+    "emails": [
+      "pascha290678@gmail.com"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-dusseldorf-dusseldorf-gemeinde-des-hl-nikolaus-erzbischof-v": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 172 6750051"
+    ],
+    "emails": [
+      "cerkvaduss@gmail.com"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-freising-b-munchen-freising-b-munchen-gemeinde-der-einfuhru": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 172 8820478"
+    ],
+    "emails": [
+      "as.uokd01@gmail.com"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-hamburg-hamburg-gemeinde-des-hl-nikolaus-erzbischof-von-myr": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 152 36106913"
+    ],
+    "emails": [
+      "y.bohodyst@gmail.com"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-hannover-hannover-gemeinde-des-heiligen-apostelgleichen-gro": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 152 33970874"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-ingolstadt-ingolstadt-gemeinde-der-hl-maria-schutz": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 172 8820478",
+      "+49 155 60680762"
+    ],
+    "emails": [
+      "as.uokd01@gmail.com"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-karlsruhe-karlsruhe-gemeinde-des-hl-nikolaus-erzbischof-von": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 151 22815710"
+    ],
+    "emails": [
+      "ukrorthodoxstuttgart@gmail.com"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-kiel-kiel-gemeinde-allerheiligen": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 179 6938005"
+    ],
+    "emails": [
+      "ukrainian.church.all.saints@gmail.com"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-krefeld-krefeld-gemeinde-der-hl-maria-schutz": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 163 9418643"
+    ],
+    "emails": [
+      "pfarrervolodymyr@web.de"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-landshut-landshut-gemeinde-des-hl-erzengel-michael": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 96 3712978"
+    ],
+    "emails": [
+      "igorkub61@gmail.com"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-lindau-lindau-gemeinde-des-hl-apostel-johannes-d-theologen": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 160 4782852"
+    ],
+    "emails": [
+      "vadym.karpenko@gmail.com"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-lubeck-lubeck-gemeinde-des-hl-makarii-von-kaniv": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 163 6956880"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-munchen-munchen-gemeinde-der-hl-apostelfursten-peter-und-pa": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 172 6063642"
+    ],
+    "emails": [
+      "info@ukrainisch-orthodox.de"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-munchen-munchen-gemeinde-der-hl-maria-schutz": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 172 6063642"
+    ],
+    "emails": [
+      "info@ukrainisch-orthodox.de"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-neu-ulm-neu-ulm-gemeinde-der-hl-kreuzerhohung": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 152 56032246"
+    ],
+    "emails": [
+      "vgawryluk@yahoo.de"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-nurnberg-nurnberg-gemeinde-des-hl-nikolaus-erzbischof-von-m": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 151 24501591"
+    ],
+    "emails": [
+      "isihast72@gmail.com"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-oldenburg-oldenburg-gemeinde-der-geburt-der-allheiligen-got": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 163 1450426"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-regensburg-regensburg-gemeinde-des-hl-nikolaus-erzbischof-v": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 151 24501591"
+    ],
+    "emails": [
+      "isihast72@gmail.com"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-rosenheim-rosenheim-gemeinde-der-hl-sophia-und-ihrer-tochte": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 96 996 87 27"
+    ],
+    "emails": [
+      "info@ukrainisch-orthodox.de"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-saarbrucken-saarbrucken-gemeinde-der-entschlafung-der-gotte": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 160 96298884"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-schwerin-schwerin-gemeinde-des-hl-apostel-paulus": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 95 604 2701"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-straubing-straubing-gemeinde-des-hl-hiob-von-potschajiw": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 96 996 87 27"
+    ],
+    "emails": [
+      "info@ukrainisch-orthodox.de"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-stuttgart-stuttgart-gemeinde-der-hl-dreifaltigkeit": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 151 22815710"
+    ],
+    "emails": [
+      "ukrorthodoxstuttgart@gmail.com"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-traunreut-traunreut-gemeinde-allerheiligen": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 151 26139261"
+    ],
+    "emails": [
+      "pascha290678@gmail.com"
+    ]
+  },
+  "de-ep-ukr-ukrainian-orthodox-parish-in-vechta-vechta-gemeinder-des-hl-panteleimon-grossmartyrer-un": {
+    "contact_sources": [
+      "https://www.uokd.de/gemeinden"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 163 1450426"
+    ]
+  },
   "de-ro-aachen-parohia-sfanta-treime": {
     "phones": [
       "+49 241 15 92 69",
@@ -202,6 +2320,18 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "de-ro-boblingen-parohia-sf-ioan-evanghelistul-si-sf-mc-afra-din-augsburg": {
+    "phones": [
+      "+49 177 670 38 80"
+    ],
+    "emails": [
+      "sa@parohia-boeblingen.de"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-germania/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "de-ro-bonn-parohia-sf-mc-stefan-cassius-si-florentius": {
     "phones": [
       "+49 228 928 92 252",
@@ -221,18 +2351,6 @@
     ],
     "emails": [
       "cornel303@gmail.com"
-    ],
-    "contact_sources": [
-      "https://mitropolia-ro.de/parohii-germania/"
-    ],
-    "contact_checked": "2026-12-16"
-  },
-  "de-ro-boblingen-parohia-sf-ioan-evanghelistul-si-sf-mc-afra-din-augsburg": {
-    "phones": [
-      "+49 177 670 38 80"
-    ],
-    "emails": [
-      "sa@parohia-boeblingen.de"
     ],
     "contact_sources": [
       "https://mitropolia-ro.de/parohii-germania/"
@@ -663,24 +2781,24 @@
     ],
     "contact_checked": "2026-12-16"
   },
-  "de-ro-hamburg-parohia-sf-ioan-botezatorul": {
-    "phones": [
-      "+49 178 89 44 995"
-    ],
-    "emails": [
-      "pmanolache@hotmail.com"
-    ],
-    "contact_sources": [
-      "https://mitropolia-ro.de/parohii-germania/"
-    ],
-    "contact_checked": "2026-12-16"
-  },
   "de-ro-hamburg-harburg-parohia-sf-martiri-brancoveni-si-sf-ier-ansgar": {
     "phones": [
       "+49 151 45 40 84 92"
     ],
     "emails": [
       "alexandru_carbunescu@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-germania/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "de-ro-hamburg-parohia-sf-ioan-botezatorul": {
+    "phones": [
+      "+49 178 89 44 995"
+    ],
+    "emails": [
+      "pmanolache@hotmail.com"
     ],
     "contact_sources": [
       "https://mitropolia-ro.de/parohii-germania/"
@@ -857,21 +2975,6 @@
     ],
     "contact_checked": "2026-12-16"
   },
-  "de-ro-konstanz-parohia-pogorarea-sfantului-duh-si-sf-cuv-teodora-de-la-sihla": {
-    "phones": [
-      "+49 7531 80 48 008",
-      "+49 151 14 13 11 26",
-      "+49 176 93 15 83 46"
-    ],
-    "emails": [
-      "pr.nemes@yahoo.de",
-      "fteo2000@yahoo.com"
-    ],
-    "contact_sources": [
-      "https://mitropolia-ro.de/parohii-germania/"
-    ],
-    "contact_checked": "2026-12-16"
-  },
   "de-ro-koln-parohia-duminica-tuturor-sfintilor": {
     "phones": [
       "+49 179 58 75 971",
@@ -894,6 +2997,21 @@
     ],
     "emails": [
       "theodor.psychology@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-germania/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "de-ro-konstanz-parohia-pogorarea-sfantului-duh-si-sf-cuv-teodora-de-la-sihla": {
+    "phones": [
+      "+49 7531 80 48 008",
+      "+49 151 14 13 11 26",
+      "+49 176 93 15 83 46"
+    ],
+    "emails": [
+      "pr.nemes@yahoo.de",
+      "fteo2000@yahoo.com"
     ],
     "contact_sources": [
       "https://mitropolia-ro.de/parohii-germania/"
@@ -1341,24 +3459,24 @@
     ],
     "contact_checked": "2026-12-16"
   },
-  "de-ro-rheine-parohia-sf-arh-mihail-si-gavriil-si-sf-ier-nectarie-de-eghina": {
-    "phones": [
-      "+49 176 85 98 79 92"
-    ],
-    "emails": [
-      "dascalumcezar@yahoo.ro"
-    ],
-    "contact_sources": [
-      "https://mitropolia-ro.de/parohii-germania/"
-    ],
-    "contact_checked": "2026-12-16"
-  },
   "de-ro-rheda-wiedenbruck-parohia-sfintii-arhangheli": {
     "phones": [
       "+49 151 728 79 521"
     ],
     "emails": [
       "iulisimo@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-germania/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "de-ro-rheine-parohia-sf-arh-mihail-si-gavriil-si-sf-ier-nectarie-de-eghina": {
+    "phones": [
+      "+49 176 85 98 79 92"
+    ],
+    "emails": [
+      "dascalumcezar@yahoo.ro"
     ],
     "contact_sources": [
       "https://mitropolia-ro.de/parohii-germania/"
@@ -1649,24 +3767,24 @@
     ],
     "contact_checked": "2026-12-16"
   },
-  "de-ro-wertheim-parohia-botezul-domnului": {
+  "de-ro-weissenburg-gunzenhausen-parohia-sfintii-arhangheli-mihail-si-gavriil": {
     "phones": [
-      "+49 1573 92 64 765"
+      "+49 170 53 89 867"
     ],
     "emails": [
-      "daniels.wertheim@gmail.com"
+      "alexlabont@gmail.com"
     ],
     "contact_sources": [
       "https://mitropolia-ro.de/parohii-germania/"
     ],
     "contact_checked": "2026-12-16"
   },
-  "de-ro-wittlich-parohia-sf-cuv-serafim-cel-milostiv-de-la-sambata": {
+  "de-ro-wertheim-parohia-botezul-domnului": {
     "phones": [
-      "+49 171 17 76 759"
+      "+49 1573 92 64 765"
     ],
     "emails": [
-      "alex_taflan@yahoo.com"
+      "daniels.wertheim@gmail.com"
     ],
     "contact_sources": [
       "https://mitropolia-ro.de/parohii-germania/"
@@ -1680,6 +3798,18 @@
     ],
     "emails": [
       "mesaje@parohia-wiesbaden.de"
+    ],
+    "contact_sources": [
+      "https://mitropolia-ro.de/parohii-germania/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "de-ro-wittlich-parohia-sf-cuv-serafim-cel-milostiv-de-la-sambata": {
+    "phones": [
+      "+49 171 17 76 759"
+    ],
+    "emails": [
+      "alex_taflan@yahoo.com"
     ],
     "contact_sources": [
       "https://mitropolia-ro.de/parohii-germania/"
@@ -1710,16 +3840,103 @@
     ],
     "contact_checked": "2026-12-16"
   },
-  "de-ro-weissenburg-gunzenhausen-parohia-sfintii-arhangheli-mihail-si-gavriil": {
-    "phones": [
-      "+49 170 53 89 867"
-    ],
-    "emails": [
-      "alexlabont@gmail.com"
-    ],
+  "de-ru-trad-albstadt-gemeinde-zu-ehren-des-hl-sergius-von-radonesch-communaute": {
     "contact_sources": [
-      "https://mitropolia-ro.de/parohii-germania/"
+      "https://erzbistum.net/gemeinden/"
     ],
-    "contact_checked": "2026-12-16"
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "orthodoxe.kirche.albstadt@gmx.net"
+    ]
+  },
+  "de-ru-trad-balingen-gemeinde-zu-ehren-des-hl-martin-von-tours": {
+    "contact_sources": [
+      "https://erzbistum.net/gemeinden/"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "orthodoxe.kirche.balingen@gmx.net"
+    ]
+  },
+  "de-ru-trad-bruchsal-gemeinde-zu-ehren-des-festes-maria-geburt": {
+    "contact_sources": [
+      "https://erzbistum.net/gemeinden/"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "olegkuchta@web.de"
+    ]
+  },
+  "de-ru-trad-dusseldorf-gemeinde-zu-ehren-des-heiligen-nikolaus-des-wundertaters": {
+    "contact_sources": [
+      "https://erzbistum.net/gemeinden/"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "tsurkan@gmail.com"
+    ]
+  },
+  "de-ru-trad-hannover-orthodoxe-kirchengemeinde-heiliger-seraphim-von-sarow": {
+    "contact_sources": [
+      "https://erzbistum.net/gemeinden/"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "info@orthodoxie-hannover.de"
+    ]
+  },
+  "de-ru-trad-ingelheim-am-rhein-orthodoxe-kirchengemeinde-st-andreas-und-st-nikolaus": {
+    "contact_sources": [
+      "https://erzbistum.net/gemeinden/"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "v.arsenij@web.de"
+    ]
+  },
+  "de-ru-trad-karlsruhe-gemeinde-zu-ehren-der-hl-apostel-petrus-und-paulus": {
+    "contact_sources": [
+      "https://erzbistum.net/gemeinden/"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "olegkuchta@web.de"
+    ]
+  },
+  "de-ru-trad-klausen-kloster-maria-geburt": {
+    "contact_sources": [
+      "https://erzbistum.net/gemeinden/"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "in.trier@gmail.com"
+    ]
+  },
+  "de-ru-trad-regensburg-monastische-bruderschaft-zu-ehren-der-gottesgebarerin-des-zeichens": {
+    "contact_sources": [
+      "https://erzbistum.net/gemeinden/"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "info@orthodoxregensburg.de"
+    ]
+  },
+  "de-ru-trad-regensburg-orthodoxe-kirchengemeinde-verklarung-christi": {
+    "contact_sources": [
+      "https://erzbistum.net/gemeinden/"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "info@orthodoxregensburg.de"
+    ]
+  },
+  "de-ru-trad-stuttgart-gemeinde-zu-ehren-des-heiligen-und-rechtglaubigen-fursten-alexander-nevskij": {
+    "contact_sources": [
+      "https://erzbistum.net/gemeinden/"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "johannes-kassberger@t-online.de"
+    ]
   }
 }

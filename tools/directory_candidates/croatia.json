@@ -284,6 +284,248 @@
           "reason": "Potential site hierarchy and Pavljani identity will be reconciled separately."
         }
       ]
+    },
+    "croatia-slavonia": {
+      "v": 1,
+      "country": "HR",
+      "scope": "Serbian Orthodox Diocese of Slavonia, individually verified venues",
+      "checked": "2026-12-16",
+      "baseline_current_children": 0,
+      "confirmed_new_rows": 17,
+      "phone_rows": 2,
+      "emails": 0,
+      "nested_parent_ids": [
+        "hr-sr-sl-pakrac-holy-trinity",
+        "hr-sr-sl-jasenovac-monastery",
+        "hr-sr-sl-orahovica-monastery"
+      ],
+      "notes": {
+        "policy": "Patriarchate and Montenegro Metropolitanate public reports, with published sources identified as Slavonia Diocese or Pakrac Cathedral, substantiate specific modern services and functioning bodies. This packet does not infer a complete diocesan roster and does not rely on the compromised former diocesan domain.",
+        "contacts": "Požega and Nova Gradiška numbers appear in municipality directories as Orthodox church/parish role contacts. For Nova Gradiška the same source lists a parish correspondence address, but the church and parish office were not matched to the same building. A city-level church address is retained.",
+        "pakrac": "Annunciation and Holy Wisdom are physically distinct chapels in the Episcopal Palace, with the September 2026 consecration of Holy Wisdom specifying the Episcopal Library. Nativity at Gavrinica is a separate active church in the Cathedral parish. The cathedral and palace share the registered contemporary parish destination.",
+        "jasenovac": "The current Patriarchate records specifically distinguish the monastery, its Nativity of Saint John church, and the Holy New Martyrs chapel. All share the official monastery address.",
+        "orahovica": "2026 report explicitly places services at the Saint Anastasia church. County listing also confirms a historic Saint Nicholas church at the monastery, but current separate recurring services there were not located.",
+        "slavonski_brod": "The active Saint George of Slavonia Chapel and the Saint George Cathedral under construction are expressly identified separately in the November 2026 report. The parish office address is not inferred to be the chapel address.",
+        "obrijez": "First-party documents identify Obrijež near Pakrac but do not disambiguate Gornja versus Donja Obrijež or publish a street number. Only the source locality is retained.",
+        "rajic": "Current eparchial report confirms the named church. Government spatial plan disambiguates it from the church at Upper Rajić. Public mapping provides the exact street and house number."
+      },
+      "candidate_holds": [
+        {
+          "name": "Saint Paraskeva Chapel at Jazavica",
+          "sources": [
+            "https://spc.rs/hramovna-slava-manastira-jasenovac/",
+            "https://glasila.hr/upload_data/site_files/sv4210.pdf#page=39"
+          ],
+          "reason": "Current bishop's visit confirms building, but independent proof of present public worship was not found."
+        },
+        {
+          "name": "Protection of the Most Holy Theotokos Church at Paklenica",
+          "sources": [
+            "https://spc.rs/hramovna-slava-manastira-jasenovac/"
+          ],
+          "reason": "2026 diocesan notice describes only foundations."
+        },
+        {
+          "name": "Saint Nicholas Historic Monastery Church at Orahovica",
+          "sources": [
+            "https://www.vpz.hr/wp-content/uploads/2024/12/VPZ-Sluzbeni-glasnik-11b_2024.pdf#page=123",
+            "https://spc.rs/velikoposno-bdenije-u-manastiru-orahovici/"
+          ],
+          "reason": "Secure church identity and site. Current worship is specifically confirmed at separate Saint Anastasia church only."
+        },
+        {
+          "name": "Saint Anne Monastery in Donja Vrijeska",
+          "sources": [
+            "https://mitropolija.com/2019/11/17/sveta-arhijerejska-liturgija-u-manastiru-svete-ane-u-donjoj-vrijeski-kod-daruvara/",
+            "https://www.visitdaruvar.hr/images/Web_brosura/GRAD_DARUVAR_web_BROSURA_A02_-_final_-_uredeno_2024_compressed.pdf#page=18"
+          ],
+          "reason": "Older first-party archpastoral liturgy and 2024 civic heritage sources establish identity. Current named worship or active monastic status still needs corroboration."
+        },
+        {
+          "name": "Saint George Cathedral in Slavonski Brod",
+          "sources": [
+            "https://spc.rs/pomen-milosu-crnjanskom-u-pakracu/",
+            "https://mitropolija.com/2026/12/02/pomen-milosu-crnjanskom-u-pakracu/"
+          ],
+          "reason": "November 2026 specifically describes construction after a liturgy at the distinct chapel. Keep until public worship is independently confirmed for the cathedral itself."
+        }
+      ]
+    },
+    "hr-croatia-zagreb-worship-sites": {
+      "v": 1,
+      "country": "HR",
+      "checked": "2026-12-16",
+      "scope": "Orthodox churches with recently documented liturgies in the Zagreb, Bjelovar and Grubišno Polje deaneries.",
+      "accepted": [
+        {
+          "id": "hr-sr-bolfan-paraskeva",
+          "parent": "hr-sr-zagreb-deanery",
+          "sources": [
+            "https://mitropolija-zagrebacka.org/svecano-proslavljena-hramovna-slava-svete-petke-u-bolfanu/",
+            "https://heritagemap.eu/hr/lokalitet/crkva-sv-petke-5",
+            "https://podravski.hr/proslavili-svetkovinu-svete-petke/"
+          ],
+          "evidence": "The named metropolia report establishes current Orthodox worship and the named church. City/heritage data supplies precise address where independently shown. Church records listed separately by the diocesan roster sit under their deanery; clearly filial sites follow the evidenced parish."
+        },
+        {
+          "id": "hr-sr-velika-mucna-archangel-michael",
+          "parent": "hr-sr-zagreb-deanery",
+          "sources": [
+            "https://mitropolija-zagrebacka.org/arandjelovdan-u-velikoj-mucni/",
+            "https://arhiva.kckzz.hr/wp-content/uploads/2017/11/Sluzbeni_glasnik_br17_2017.pdf#page=151",
+            "https://mitropolija-zagrebacka.org/kontakti/"
+          ],
+          "evidence": "The named metropolia report establishes current Orthodox worship and the named church. City/heritage data supplies precise address where independently shown. Church records listed separately by the diocesan roster sit under their deanery; clearly filial sites follow the evidenced parish."
+        },
+        {
+          "id": "hr-sr-mali-poganac-stephen",
+          "parent": "hr-sr-zagreb-deanery",
+          "sources": [
+            "https://mitropolija-zagrebacka.org/hramovna-slava-u-malom-pogancu/",
+            "https://arhiva.kckzz.hr/wp-content/uploads/2017/11/Sluzbeni_glasnik_br17_2017.pdf#page=151",
+            "https://mitropolija-zagrebacka.org/kontakti/"
+          ],
+          "evidence": "The named metropolia report establishes current Orthodox worship and the named church. City/heritage data supplies precise address where independently shown. Church records listed separately by the diocesan roster sit under their deanery; clearly filial sites follow the evidenced parish."
+        },
+        {
+          "id": "hr-sr-salnik-paraskeva",
+          "parent": "hr-sr-zagreb-deanery",
+          "sources": [
+            "https://mitropolija-zagrebacka.org/hramovna-slava-proslavljena-u-salniku/",
+            "https://mitropolija-zagrebacka.org/hramovna-slava-u-salniku/",
+            "https://mitropolija-zagrebacka.org/kontakti/"
+          ],
+          "evidence": "The named metropolia report establishes current Orthodox worship and the named church. City/heritage data supplies precise address where independently shown. Church records listed separately by the diocesan roster sit under their deanery; clearly filial sites follow the evidenced parish."
+        },
+        {
+          "id": "hr-sr-plavsinac-lazarus",
+          "parent": "hr-sr-zagreb-deanery",
+          "sources": [
+            "https://mitropolija-zagrebacka.org/lazareva-subota-u-plavsincu/",
+            "https://mitropolija-zagrebacka.org/kontakti/",
+            "https://mitropolija-zagrebacka.org/parohije-hrvatska/page/7/"
+          ],
+          "evidence": "The named metropolia report establishes current Orthodox worship and the named church. City/heritage data supplies precise address where independently shown. Church records listed separately by the diocesan roster sit under their deanery; clearly filial sites follow the evidenced parish."
+        },
+        {
+          "id": "hr-sr-novoseljani-annunciation",
+          "parent": "hr-sr-bjelovar-deanery",
+          "sources": [
+            "https://mitropolija-zagrebacka.org/ilindan-u-novoseljanima/",
+            "https://mitropolija-zagrebacka.org/blagovijesti-hramovna-slava-u-novoseljanima/",
+            "https://mitropolija-zagrebacka.org/kontakti/"
+          ],
+          "evidence": "The named metropolia report establishes current Orthodox worship and the named church. City/heritage data supplies precise address where independently shown. Church records listed separately by the diocesan roster sit under their deanery; clearly filial sites follow the evidenced parish."
+        },
+        {
+          "id": "hr-sr-severin-peter-paul",
+          "parent": "hr-sr-bjelovar-deanery",
+          "sources": [
+            "https://mitropolija-zagrebacka.org/proslavljena-slava-hrama-u-severinu/",
+            "https://severin.hr/wp-content/uploads/Sluzbeni-glasnik-Opcine-Severin-broj-03-2011-svecani.pdf#page=8",
+            "https://mitropolija-zagrebacka.org/kontakti/"
+          ],
+          "evidence": "The named metropolia report establishes current Orthodox worship and the named church. City/heritage data supplies precise address where independently shown. Church records listed separately by the diocesan roster sit under their deanery; clearly filial sites follow the evidenced parish."
+        },
+        {
+          "id": "hr-sr-lipnica-nicholas",
+          "parent": "hr-sr-salnik-paraskeva",
+          "sources": [
+            "https://mitropolija-zagrebacka.org/sveto-nikolajska-proslava-u-lipnici/",
+            "https://mitropolija-zagrebacka.org/hramovna-slava-proslavljena-u-salniku/"
+          ],
+          "evidence": "The named metropolia report establishes current Orthodox worship and the named church. City/heritage data supplies precise address where independently shown. Church records listed separately by the diocesan roster sit under their deanery; clearly filial sites follow the evidenced parish."
+        },
+        {
+          "id": "hr-sr-javorovac-first-council",
+          "parent": "hr-sr-plavsinac-lazarus",
+          "sources": [
+            "https://mitropolija-zagrebacka.org/34328-2/",
+            "https://mitropolija-zagrebacka.org/parohije-hrvatska/page/3/"
+          ],
+          "evidence": "The named metropolia report establishes current Orthodox worship and the named church. City/heritage data supplies precise address where independently shown. Church records listed separately by the diocesan roster sit under their deanery; clearly filial sites follow the evidenced parish."
+        },
+        {
+          "id": "hr-sr-pobrdani-vojakovacki-elijah",
+          "parent": "hr-sr-vojakovac-worship",
+          "sources": [
+            "https://mitropolija-zagrebacka.org/hramovna-slava-proslavljena-u-pobrdjanima-vojakovackim/",
+            "https://mitropolija-zagrebacka.org/vaskrs-u-vojakovcu/"
+          ],
+          "evidence": "The named metropolia report establishes current Orthodox worship and the named church. City/heritage data supplies precise address where independently shown. Church records listed separately by the diocesan roster sit under their deanery; clearly filial sites follow the evidenced parish."
+        },
+        {
+          "id": "hr-sr-osijek-vojakovacki-nicholas",
+          "parent": "hr-sr-vojakovac-worship",
+          "sources": [
+            "https://mitropolija-zagrebacka.org/sveto-nikolajevski-sabor-u-vojakovackom-osijeku-kod-krizevaca/"
+          ],
+          "evidence": "The named metropolia report establishes current Orthodox worship and the named church. City/heritage data supplies precise address where independently shown. Church records listed separately by the diocesan roster sit under their deanery; clearly filial sites follow the evidenced parish."
+        },
+        {
+          "id": "hr-sr-duga-rijeka-trinity",
+          "parent": "hr-sr-veliki-poganac-george",
+          "sources": [
+            "https://mitropolija-zagrebacka.org/hramovna-slava-u-dugoj-rijeci/"
+          ],
+          "evidence": "The named metropolia report establishes current Orthodox worship and the named church. City/heritage data supplies precise address where independently shown. Church records listed separately by the diocesan roster sit under their deanery; clearly filial sites follow the evidenced parish."
+        },
+        {
+          "id": "hr-sr-donja-kovacica-mary-magdalene",
+          "parent": "hr-sr-grubisno-polje-george",
+          "sources": [
+            "https://mitropolija-zagrebacka.org/spomen-svete-marije-magdalene-u-donjoj-kovacici/",
+            "https://www.lag-sjeverna-bilogora.hr/dokumenti/Lokalna_razvojna_strategija_LAG_a_Sjeverna_Bilogora_2023.___2027._ODOBRENA_21.12.2023.pdf#page=93"
+          ],
+          "evidence": "The named metropolia report establishes current Orthodox worship and the named church. City/heritage data supplies precise address where independently shown. Church records listed separately by the diocesan roster sit under their deanery; clearly filial sites follow the evidenced parish."
+        },
+        {
+          "id": "hr-sr-disnik-thomas",
+          "parent": "hr-sr-velika-brsljanica-translation-nicholas",
+          "sources": [
+            "https://mitropolija-zagrebacka.org/mala-gospojina-u-disniku/"
+          ],
+          "evidence": "The named metropolia report establishes current Orthodox worship and the named church. City/heritage data supplies precise address where independently shown. Church records listed separately by the diocesan roster sit under their deanery; clearly filial sites follow the evidenced parish."
+        },
+        {
+          "id": "hr-sr-kutinica-george",
+          "parent": "hr-sr-stupovaca-demetrius",
+          "sources": [
+            "https://mitropolija-zagrebacka.org/svecano-proslavljen-praznik-preobrazenja-gospodnjeg-u-kutinici/"
+          ],
+          "evidence": "The named metropolia report establishes current Orthodox worship and the named church. City/heritage data supplies precise address where independently shown. Church records listed separately by the diocesan roster sit under their deanery; clearly filial sites follow the evidenced parish."
+        },
+        {
+          "id": "hr-sr-trnoviticki-popovac-paraskeva",
+          "parent": "hr-sr-stupovaca-demetrius",
+          "sources": [
+            "https://mitropolija-zagrebacka.org/svecano-je-proslavljena-hramovna-slava-svete-petke-u-trnovitickom-popovcu/"
+          ],
+          "evidence": "The named metropolia report establishes current Orthodox worship and the named church. City/heritage data supplies precise address where independently shown. Church records listed separately by the diocesan roster sit under their deanery; clearly filial sites follow the evidenced parish."
+        }
+      ],
+      "edited": [
+        "hr-sr-zagreb-transfiguration",
+        "hr-sr-zagreb-mirogoj-peter-paul",
+        "hr-sr-pavljani-peter-paul"
+      ],
+      "held": [
+        {
+          "name": "Velika Peratovica church",
+          "reason": "Metropolia explicitly says the old Saint Paraskeva church is out of liturgical use. A 2025 service was held in a separate parish hall. Current recurring schedule or precise hall location still needed.",
+          "source": "https://mitropolija-zagrebacka.org/praznik-svete-petke-proslavljen-u-velikoj-peratovici/"
+        },
+        {
+          "name": "Jasenaš church ruins",
+          "reason": "Metropolia says the liturgy was held near remains of former church. Preserve as a site lead pending recurring practice and exact venue.",
+          "source": "https://mitropolija-zagrebacka.org/novosti-iz-mitropolije/page/4/"
+        },
+        {
+          "name": "Lesser documented Zagreb-Ljubljana roster members",
+          "reason": "The footer gives many parish names yet only a subset has named current worship locations or stable contact evidence. Continue checking first-party activity and authorities before mapping church buildings.",
+          "source": "https://mitropolija-zagrebacka.org/kontakti/"
+        }
+      ]
     }
   }
 }

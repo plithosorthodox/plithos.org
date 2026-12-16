@@ -333,6 +333,77 @@
       "+41 44 361 40 80"
     ]
   },
+  "ch-mk-lausanne-all-macedonian-saints": {
+    "seat": "Denges",
+    "locality": "Denges",
+    "address_source": "https://mpc-lausanne.ch/%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82/",
+    "sources": [
+      "https://mpee.mk/category/juzno-evropsko-namesnistvo-2",
+      "https://mpc-lausanne.ch/%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82/",
+      "https://mpc-lausanne.ch/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://mpc-lausanne.ch/%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82/"
+    ],
+    "phones": [
+      "+41 76 222 04 09"
+    ],
+    "emails": [
+      "kontakt@mpc-lausanne.ch"
+    ]
+  },
+  "ch-mk-locarno-theotokos": {
+    "name": "Most Holy Mother of God Macedonian Orthodox Church Community of Locarno in Ascona",
+    "seat": "Ascona",
+    "locality": "Ascona",
+    "address": [
+      "Chiesa della Madonna della Fontana, Strada Madonna della Fontana 15",
+      "6612 Ascona"
+    ],
+    "address_source": "https://www.babs.admin.ch/dam/it/sd-web/mWHtrTNtxoyh/KGS-Liste%20TI%202026.pdf#page=2",
+    "sources": [
+      "https://mpee.mk/category/l-o-k-a-r-n-o",
+      "https://www.babs.admin.ch/dam/it/sd-web/mWHtrTNtxoyh/KGS-Liste%20TI%202026.pdf#page=2",
+      "https://mpee.mk/category/juzno-evropsko-namesnistvo-2"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://mpee.mk/category/l-o-k-a-r-n-o"
+    ],
+    "phones": [
+      "+41 76 262 47 00",
+      "+41 79 531 64 05"
+    ],
+    "emails": [
+      "lokarno@mpee.mk",
+      "o.dragi@mpee.mk"
+    ]
+  },
+  "ch-mk-triengen-saint-naum": {
+    "seat": "Triengen",
+    "locality": "Triengen",
+    "address_source": "https://www.unilu.ch/fakultaeten/kultur-und-sozialwissenschaftliche-fakultaet/institute/religionswissenschaftliches-seminar/religionsvielfalt-im-kanton-luzern/religionsgemeinschaften-beschreibungen/christliche-gemeinschaften/mazedonisch-orthodoxe-kirche/",
+    "site": "https://mpc-triengen.ch/",
+    "sources": [
+      "https://mpee.mk/category/juzno-evropsko-namesnistvo-2",
+      "https://www.unilu.ch/fakultaeten/kultur-und-sozialwissenschaftliche-fakultaet/institute/religionswissenschaftliches-seminar/religionsvielfalt-im-kanton-luzern/religionsgemeinschaften-beschreibungen/christliche-gemeinschaften/mazedonisch-orthodoxe-kirche/",
+      "https://mpc-triengen.ch/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://mpee.mk/category/juzno-evropsko-namesnistvo-2"
+    ],
+    "phones": [
+      "+41 78 646 83 07"
+    ],
+    "emails": [
+      "o.goran@mpee.mk"
+    ]
+  },
   "ch-ro-bern-george-mary-arsenie": {
     "site": "https://biserica-ortodoxa-berna.ch/",
     "sources": [

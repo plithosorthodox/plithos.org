@@ -647,6 +647,65 @@ ROWS['ro-western-europe'][0:0] = [
     },
 ]
 
+ROWS['sr-switzerland'].extend([
+    {
+        'id': 'ch-sr-mels-nicholas-of-zhicha',
+        'parent': 'sr-switzerland',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'name': 'Saint Nicholas of Žiča Serbian Orthodox Parish in Mels',
+        'local': 'Парохија Светог Николаја Жичког у Мелсу',
+        'seat': 'Mels',
+        'locality': 'Mels',
+        'country': 'CH',
+        'address': ['Kapuzinerkloster, Klosterweg 6', '8887 Mels'],
+        'address_source': 'https://spc-gr.ch/%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82/',
+        'sources': ['https://spc-gr.ch/%D1%86%D1%80%D0%BA%D0%B2%D0%B5%D0%BD%D0%B0-%D0%BE%D0%BF%D1%88%D1%82%D0%B8%D0%BD%D0%B0/%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%98%D0%B0%D1%82-%D1%86%D1%80%D0%BA%D0%B2%D0%B5%D0%BD%D0%B5-%D0%BE%D0%BF%D1%88%D1%82%D0%B8%D0%BD%D0%B5/',
+         'https://spc-gr.ch/%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82/',
+         'https://spc-gr.ch/bogosluzenja/'],
+        'checked': '2026-12-16',
+        'site': 'https://spc-gr.ch/',
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://spc-gr.ch/%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82/', 'https://spc-gr.ch/'],
+        'phones': ['+41 76 580 01 28'],
+        'emails': ['info@spc-gr.ch', 'o.nenad@spc-gr.ch'],
+    },
+    {
+        'id': 'ch-sr-mels-weesen-worship-site',
+        'parent': 'ch-sr-mels-nicholas-of-zhicha',
+        'kind': 'parish',
+        'rank': 'Worship Site',
+        'name': 'Serbian Orthodox Parish of Mels Worship Site at Holy Cross Church in Weesen',
+        'local': 'Богослужбено место Парохије Светог Николаја Жичког у Везену',
+        'seat': 'Weesen',
+        'locality': 'Weesen',
+        'country': 'CH',
+        'address': ['Heiligkreuzkirche auf dem Büel, Büelstrasse', '8872 Weesen'],
+        'address_source': 'https://www.amden-weesen.ch/en/poi/detail/church-of-the-holy-cross-on-the-bueel-roman-catholic-f1974357fa',
+        'sources': ['https://spc-gr.ch/%D1%86%D1%80%D0%BA%D0%B2%D0%B5%D0%BD%D0%B0-%D0%BE%D0%BF%D1%88%D1%82%D0%B8%D0%BD%D0%B0/%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%98%D0%B0%D1%82-%D1%86%D1%80%D0%BA%D0%B2%D0%B5%D0%BD%D0%B5-%D0%BE%D0%BF%D1%88%D1%82%D0%B8%D0%BD%D0%B5/',
+         'https://www.amden-weesen.ch/en/poi/detail/church-of-the-holy-cross-on-the-bueel-roman-catholic-f1974357fa',
+         'https://spc-gr.ch/bogosluzenja/'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'ch-sr-mels-davos-worship-site',
+        'parent': 'ch-sr-mels-nicholas-of-zhicha',
+        'kind': 'parish',
+        'rank': 'Worship Site',
+        'name': 'Serbian Orthodox Parish of Mels Worship Site at the Sacred Heart Church in Davos',
+        'local': 'Богослужбено место Парохије Светог Николаја Жичког у Давосу',
+        'seat': 'Davos Dorf',
+        'locality': 'Davos Dorf',
+        'country': 'CH',
+        'address': ['Herz-Jesu-Kirche, Aelastrasse 1', '7260 Davos Dorf'],
+        'address_source': 'https://www.davos.ch/entdecken/kunst-kultur/kirchen-kapellen/herz-jesu-kirche',
+        'sources': ['https://spc-gr.ch/%D1%86%D1%80%D0%BA%D0%B2%D0%B5%D0%BD%D0%B0-%D0%BE%D0%BF%D1%88%D1%82%D0%B8%D0%BD%D0%B0/%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%98%D0%B0%D1%82-%D1%86%D1%80%D0%BA%D0%B2%D0%B5%D0%BD%D0%B5-%D0%BE%D0%BF%D1%88%D1%82%D0%B8%D0%BD%D0%B5/',
+         'https://spc-gr.ch/bogosluzenja/',
+         'https://www.davos.ch/entdecken/kunst-kultur/kirchen-kapellen/herz-jesu-kirche'],
+        'checked': '2026-12-16',
+    },
+])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_switzerland_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -673,7 +732,7 @@ EXPECTED = {
     "ru-great-britain-and-western-europe-rocor": 11,
     "ru-korsun": 7,
     "russia": 1,
-    "sr-switzerland": 13,
+    "sr-switzerland": 16,
     "ukraine-uoc": 6,
 }
 
@@ -737,7 +796,7 @@ def build():
         raise ValueError("Switzerland parent counts changed: %r" % actual)
     row_ids = {item["id"] for source_rows in ROWS.values()
                for item in source_rows}
-    if set(ENGLISH_NAMES) != row_ids or len(ENGLISH_NAMES) != 80:
+    if set(ENGLISH_NAMES) != row_ids or len(ENGLISH_NAMES) != 83:
         raise ValueError("Switzerland English name coverage changed")
     return payloads
 

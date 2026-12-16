@@ -372,6 +372,29 @@
           ]
         }
       ]
+    },
+    "ch-macedonian-mels": {
+      "v": 1,
+      "country": "CH",
+      "checked": "2026-12-16",
+      "scope": "All three existing Macedonian Orthodox Swiss communities, omitted Serbian Orthodox Mels parish and current recurring sites",
+      "notes": {
+        "denges": "Public contact address and phone on the community's own site. The Denges venue is the established active site; their building project should not be recorded as a second venue.",
+        "triengen": "Own site currently displays temporary maintenance. Current eparchy public clergy contact matches the University of Lucerne study and physical church site. Use the first-party clergy phone/email, which is also assigned to Denges by the eparchy but that parish publishes its own direct contact.",
+        "ascona": "Own eparchy page locates regular worship at the Ascona Madonna della Fontana Church and publishes parish and clergy contacts. 2026 federal heritage inventory confirms exact street number. Old Locarno C.P. box denotes postal area only; preserve name and stable ID.",
+        "mels": "The Serbian parish's founding, place, Saint Nicholas dedication, 2026 diocesan visits and public scheduled worship are directly documented. Its 2024 material sometimes retained St. Gallen's administrative title before institutional separation. Modern first-party articles confirm the distinct Mels parish. Dates in 2025 and December 2026 independently confirm recurring worship in two satellite locations, Weesen and Davos, with the host or city confirming precise visitor directions. Weesen has two churches on one street, use only exact named Catholic Holy Cross.",
+        "makedonian_deanery": "Official eparchy mentions a Southern European Deanery covering Swiss communities as well as Italy and Croatia. Its dean serves in Italy and no separate Swiss national dean office was indicated."
+      },
+      "held": [
+        {
+          "candidate": "Mels additional missions in Sargans, Netstal, and Vaduz",
+          "reason": "Own parish overview and early-2025 schedule list occasional historical worship, but its latest Dec 2026 schedule publishes only Mels, Weesen and Davos. Distinct contemporary recurring site confirmation needed. Vaduz is a separate country.",
+          "sources": [
+            "https://spc-gr.ch/%D1%86%D1%80%D0%BA%D0%B2%D0%B5%D0%BD%D0%B0-%D0%BE%D0%BF%D1%88%D1%82%D0%B8%D0%BD%D0%B0/%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%98%D0%B0%D1%82-%D1%86%D1%80%D0%BA%D0%B2%D0%B5%D0%BD%D0%B5-%D0%BE%D0%BF%D1%88%D1%82%D0%B8%D0%BD%D0%B5/",
+            "https://spc-gr.ch/bogosluzenja/"
+          ]
+        }
+      ]
     }
   }
 }
