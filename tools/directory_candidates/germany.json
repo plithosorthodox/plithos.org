@@ -990,6 +990,90 @@
         "Hannover",
         "Osnabrück"
       ]
+    },
+    "ge-germany-followup": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "country": "DE",
+      "authority": "Georgian Orthodox Eparchy of Germany and Austria",
+      "packets": [
+        "ge-germany-first-ready.json",
+        "ge-germany-paderborn-ready.json",
+        "ge-germany-followup-ready.json"
+      ],
+      "summary": {
+        "new_eparchies": 1,
+        "new_parish_or_community_rows": 12,
+        "worship_addresses": 6,
+        "public_phone_email_pairs": 7,
+        "own_sites": 2
+      },
+      "authority_notes": [
+        "The 2026 Orthodox Bishops Conference report and the Oldenburg parish each name Metropolitan Gerasime as bishop of the German-Austrian Eparchy. Older Georgian Patriarchate and Austrian bishops pages still name Bishop Lazare. The public parent row should name the institution with no current bishop assertion. The regional church survey establishes administration from Munich, but no visitable diocesan office is confirmed.",
+        "The current Georgian North American sister parish roster confirms six German parishes plus Vienna, but is selective. Oldenburg and Paderborn are independently corroborated. In its 2026 revised edition, the German Music Information Centre identifies Berlin as a major Georgian congregation and Hamburg and Nuremberg as smaller recurring worship communities. Older Georgian patriarchal directories or official histories establish their exact dedications; no current German-Austrian addresses for those three were found.",
+        "Vienna, Graz, and Linz are already in the Austria shard. The current sister roster specifically places Vienna in the eparchy; the Austrian conference gives the three together and names the historical German-based Georgian bishop; Austrian rows can keep stable IDs when reparented."
+      ],
+      "authority_sources": [
+        "https://www.eklesia.us/georgian-orthodox-churches/",
+        "https://www.oldenburg-orthodox.de/",
+        "https://orthodoxnews.de/de/nachrichten/89696-orthodoxe-bischoefe-berieten-in-koeln-ueber-die-jugendseelsorge",
+        "https://www.orthodoxe-kirche.at/site/orthodoxedioezesen/georgischeorthodoxekirche",
+        "https://www.orthodoxe-kirche.at/site/orthodoxebischofskonfrenz/mitglieder",
+        "https://miz.org/en/articles/musik-in-den-orthodoxen-kirchen-0"
+      ],
+      "holds": [
+        {
+          "place": "Munich",
+          "reason": "Gartenstraße 5 is the association registration/contact address. Golgathakirche/Kristallstraße 8 or 8a was historically the worship site. A reported 2019 displacement date did not end use, since 2022 municipal and 2023 Protestant landlord material still document temporary space there, but later sources also put a community center at 8a. Keep seat-only until recent parish or host dates venue activity and provides exact number.",
+          "sources": [
+            "https://www.sueddeutsche.de/muenchen/moeglicher-umbruch-in-der-siedlung-exodus-aus-ludwigsfeld-1.4421947",
+            "https://www.muenchen-transparent.de/dokumente/7201030",
+            "https://www.evangelisch.de/inhalte/218722/22-07-2023/nach-81-jahren-kirchenglocke-kehrt-polnische-heimat-zurueck",
+            "https://www.eklesia.us/georgian-orthodox-churches/"
+          ]
+        },
+        {
+          "place": "Hannover",
+          "reason": "Riepestraße 17 is expressly mail only, and 2022 Catholic and 2016 interfaith sources used St Sava, Mengendamm 16C, as worship venue. Current regional and municipal entries repeat only the contact details. Keep parish seat-only pending current venue confirmation.",
+          "sources": [
+            "https://bistum-osnabrueck.de/wp-content/uploads/2017/01/Orthoxe-Gemeinden-in-Nds.pdf#page=2",
+            "https://integreat.app/hannover/de/freizeit-kultur-religion-und-sport/religion/christliche-kirchen"
+          ]
+        },
+        {
+          "place": "Osnabrück",
+          "reason": "The 2024 Lower Saxony clergy roster supplies the named parish and direct contact. An older Catholic directory reports monthly liturgy with the Antiochians but no current worship site confirmation. No Greek, Antiochian or local organization contact transferred."
+        },
+        {
+          "place": "Berlin",
+          "reason": "Archived Georgian calendar lists Holzmannstraße 34, noting monthly worship in a Serbian church. An old global directory still carries a different, Maltese Hall location and stale eparchy. Withhold both exact addresses and phone contacts.",
+          "sources": [
+            "https://www.orthodoxy.ge/tsnobarebi/evropis_samrevloebi.htm",
+            "https://orthodox-world.org/en/i/11486/germany/berlin/berlin-charlottenburg/church/georgian-orthodox-parish-of-maltese-hall"
+          ]
+        },
+        {
+          "place": "Hamburg and Nuremberg",
+          "reason": "Current scholarly confirmation supports seat-only entries alongside historic names and canonical parent, but no current specific building or parish-owned phone or website found. The official Nuremberg story describes monthly worship starting in 2010 and was moved to the current website in 2021; its republication date does not date the event."
+        },
+        {
+          "place": "Saarbrücken, Münster, Essen, Bochum, Duisburg, Dortmund, Neuss, Gelsenkirchen, Cologne, Bonn, Ratingen",
+          "reason": "Current secondary survey groups these as smaller Georgian communities with monthly Liturgies. Most appear as areas served by Düsseldorf in the parish's own description, which does not confirm distinct contemporary worship sites in those cities. Münster has a 2011 invite-based Saint George of Mount Athos parish entry, but no current first-party roster or venue. Hold individually until distinct current clergy assignment, venue or parish source is available.",
+          "sources": [
+            "https://miz.org/en/articles/musik-in-den-orthodoxen-kirchen-0",
+            "https://www.mrevli.de/html/start.htm",
+            "https://www.orthodoxy.ge/tsnobarebi/evropis_samrevloebi.htm"
+          ]
+        },
+        {
+          "place": "Bielefeld, Karlsruhe and Regensburg",
+          "reason": "Historical Georgian Church parishes are credible leads, but no current canonical parish roster, interview or schedule confirms continuing worship there. Current diaspora entries for the German-Georgian associations do not by themselves indicate an active parish.",
+          "sources": [
+            "https://www.orthodoxy.ge/tsnobarebi/evropis_samrevloebi.htm",
+            "https://germany.mfa.gov.ge/de/qartuli-diaspora-germaniashi"
+          ]
+        }
+      ]
     }
   }
 }

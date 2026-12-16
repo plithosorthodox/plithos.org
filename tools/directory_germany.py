@@ -10117,7 +10117,7 @@ ROWS = {
 }
 
 EXPECTED = {
-    'ge-germany-austria': 8,
+    'ge-germany-austria': 12,
   "ep-germany": 120,
   "an-germany": 29,
   "ru-berlin-and-germany": 94,
@@ -10522,6 +10522,65 @@ ROWS['ge-germany-austria'].extend([
     },
 ])
 
+ROWS['ge-germany-austria'].extend([
+    {
+        'parent': 'ge-germany-austria',
+        'country': 'DE',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'checked': '2026-12-16',
+        'id': 'de-ge-frankfurt-saint-nicholas',
+        'name': 'Saint Nicholas Georgian Orthodox Parish in Frankfurt am Main',
+        'local': 'ფრანკფურტის წმინდა ნიკოლოზის სახელობის სამრევლო',
+        'seat': 'Frankfurt am Main',
+        'address': ['Prophet Elias Church Chapel', 'Solmsstraße 1', '60486 Frankfurt am Main, Germany'],
+        'address_source': 'https://www.zentrum-oekumene.de/fileadmin/redaktion/Kirchen_und_internationale_Gemeinden/2025_Orthodoxe_Gemeinden_final.pdf#page=49',
+        'sources': ['https://www.ttimes.ge/archives/87960',
+         'https://www.zentrum-oekumene.de/fileadmin/redaktion/Kirchen_und_internationale_Gemeinden/2025_Orthodoxe_Gemeinden_final.pdf#page=49',
+         'https://prophetelias.de/anfahrt/'],
+    },
+    {
+        'parent': 'ge-germany-austria',
+        'country': 'DE',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'checked': '2026-12-16',
+        'id': 'de-ge-berlin-saint-kyrion',
+        'name': 'Saint Kyrion Georgian Orthodox Parish in Berlin',
+        'local': 'ბერლინის წმინდა მღვდელმოწამე კირიონის სახელობის სამრევლო',
+        'seat': 'Berlin',
+        'sources': ['https://www.orthodoxy.ge/tsnobarebi/evropis_samrevloebi.htm',
+         'https://miz.org/en/articles/musik-in-den-orthodoxen-kirchen-0'],
+    },
+    {
+        'parent': 'ge-germany-austria',
+        'country': 'DE',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'checked': '2026-12-16',
+        'id': 'de-ge-hamburg-saint-nino',
+        'name': 'Saint Nino Georgian Orthodox Parish in Hamburg',
+        'local': 'ჰამბურგის წმინდა ნინოს სახელობის სამრევლო',
+        'seat': 'Hamburg',
+        'sources': ['https://www.orthodoxy.ge/tsnobarebi/evropis_samrevloebi.htm',
+         'https://miz.org/en/articles/musik-in-den-orthodoxen-kirchen-0',
+         'https://orthodoxnews.de/de/mensch-und-kirche/85172-einheit-im-glauben-bei-gleichzeitiger-vielfalt-erzpriester-elias-schlepegrell.html'],
+    },
+    {
+        'parent': 'ge-germany-austria',
+        'country': 'DE',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'checked': '2026-12-16',
+        'id': 'de-ge-nuremberg-saint-george',
+        'name': 'Saint George Georgian Orthodox Parish in Nuremberg',
+        'local': 'ნიურნბერგის წმინდა გიორგის სახელობის სამრევლო',
+        'seat': 'Nuremberg',
+        'sources': ['https://patriarchate.ge/news/1116',
+         'https://miz.org/en/articles/musik-in-den-orthodoxen-kirchen-0'],
+    },
+])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_germany_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -10607,7 +10666,7 @@ def build():
               for parent, payload in payloads.items()}
     if actual != EXPECTED:
         raise ValueError("Germany parent counts changed: %r" % actual)
-    if len(ENGLISH_NAMES) != 666:
+    if len(ENGLISH_NAMES) != 670:
         raise ValueError("Germany English name coverage changed")
     return payloads
 
@@ -10677,7 +10736,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2))
         return 0
-    print("Germany branches: 666 rows")
+    print("Germany branches: 670 rows")
     for parent, count in sorted(EXPECTED.items()):
         print("%s: %d" % (parent, count))
     print("spine proposal: ep-ukrainian-western-europe under constantinople")

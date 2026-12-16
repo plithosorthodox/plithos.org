@@ -1940,6 +1940,335 @@
         "Hold Saint Basil of Ostrog in Ot­lovići because the official listed build status is old and current use is not established. Retained Rađići Saint Marina since church roster explicitly notes consecration and municipality documents the venue as an existing church.",
         "Some Čelinac rural chapel and landline identities remain pending. The Čelinac church municipality street number differs by source, so this did not override earlier locality-only choice."
       ]
+    },
+    "ba-banja-luka-laktasi-and-hrvacani": {
+      "country": "BA",
+      "checked": "2026-12-16",
+      "scope": "Diocese of Banja Luka, Laktaši Deanery and the Prnjavor Deanery's Ukrainian parish in Naseobina Hrvaćani",
+      "proofs": {
+        "ba-sr-bl-aleksandrovac-parish": {
+          "evidence": "National church register lists the Aleksandrovac office and charges. Belgrade diocesan radio identifies Mrčevci's priest as Aleksandrovac parish priest.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://slovoljubve.com/cir/ArhivaVestiview.asp?ID=14633",
+            "https://sl.cybo.com/BA-biz/crkva-sv-ap-petra-i-pavla-parohija"
+          ],
+          "contacts": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://sl.cybo.com/BA-biz/crkva-sv-ap-petra-i-pavla-parohija"
+          ]
+        },
+        "ba-sr-bl-seferovci-peter-paul": {
+          "evidence": "Church register distinguishes this venue in Seferovci from its administering office in Aleksandrovac. The listing describes it as the parish church.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://sl.cybo.com/BA-biz/crkva-sv-ap-petra-i-pavla-parohija"
+          ]
+        },
+        "ba-sr-bl-mrcevci-constantine-helen": {
+          "evidence": "The national register and Belgrade Orthodox diocesan broadcaster identify the same church and Aleksandrovac parish. The broadcaster covered its consecration.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://slovoljubve.com/cir/ArhivaVestiview.asp?ID=14633"
+          ]
+        },
+        "ba-sr-bl-veliko-blasko-susnjari-parish": {
+          "evidence": "National register establishes the joint parish. Later seasonal worship news independently confirms the local church's use.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://atvbl.rs/vijesti/drustvo/badnji-dan-u-velikom-blasku-slaven-stevelic-i-tamburasi-100-cirilica/2222814"
+          ]
+        },
+        "ba-sr-bl-veliko-blasko-trinity": {
+          "evidence": "The register identifies the dedication. A later Christmas account confirms use of the venue after construction.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://atvbl.rs/vijesti/drustvo/badnji-dan-u-velikom-blasku-slaven-stevelic-i-tamburasi-100-cirilica/2222814"
+          ]
+        },
+        "ba-sr-bl-glamocani-parish": {
+          "evidence": "The 2019 register lists a separate Glamočani parish; the older diocesan report documents its establishment and worship venues. Municipal website confirms the locality.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.scribd.com/document/762380959/III",
+            "https://grad-laktasi.com/o-opstini/"
+          ]
+        },
+        "ba-sr-bl-glamocani-dormition": {
+          "evidence": "The register distinguishes the Dormition parish church and the Resurrection cemetery church within the same parish. The diocesan report records the site.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.scribd.com/document/762380959/III"
+          ]
+        },
+        "ba-sr-bl-glamocani-resurrection": {
+          "evidence": "Official church roster names the cemetery church and documents its 2003 consecration.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.scribd.com/document/762380959/III"
+          ]
+        },
+        "ba-sr-bl-drugovici-parish": {
+          "evidence": "National roster and city documents corroborate the church administration. Hrvaćani in the street address is postal, while Drugovići is the locality.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://grad-laktasi.com/wp-content/uploads/2017/12/%D0%A1%D0%BB%D1%83%D0%B6%D0%B1%D0%B5%D0%BD%D0%B8-%D0%B3%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA-1-2016.pdf#page=10",
+            "https://grad-laktasi.com/o-opstini/"
+          ]
+        },
+        "ba-sr-bl-drugovici-nativity": {
+          "evidence": "National Church register and municipal land records tie the Orthodox main church to Drugovići.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://grad-laktasi.com/wp-content/uploads/2017/12/%D0%A1%D0%BB%D1%83%D0%B6%D0%B1%D0%B5%D0%BD%D0%B8-%D0%B3%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA-1-2016.pdf#page=10",
+            "https://www.poreklo.rs/2012/06/21/lakta%C5%A1i-i-okolna-sela/comment-page-1/?lang=lat"
+          ]
+        },
+        "ba-sr-bl-jablan-parish": {
+          "evidence": "The Serbian Orthodox Church municipality in the company registry and the church register name the same parish. Distinct from the Greek Catholic parish's filial church.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.companywall.ba/firma/spc---jablan-srpska-pravoslavna-crkvena-op-u-jablanu/MM3POWJR",
+            "https://www.scribd.com/document/762380959/III"
+          ]
+        },
+        "ba-sr-bl-jablan-nativity": {
+          "evidence": "The national directory records the Serbian Orthodox church consecrated in 2013 and the diocese records its construction. The Greek Catholic church with the same village and similar dedication is separate.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.scribd.com/document/762380959/III",
+            "https://www.companywall.ba/firma/spc---jablan-srpska-pravoslavna-crkvena-op-u-jablanu/MM3POWJR"
+          ]
+        },
+        "ba-sr-bl-klasnice-jakupovci-parish": {
+          "evidence": "Administrative address is in Jakupovci. Church register names both settlements.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://grad-laktasi.com/wp-content/uploads/2024/11/plan-upravljanja-zhivonom-sredinom-i-drushtvenim-pitanjima-naczrt.pdf#page=27",
+            "https://grad-laktasi.com/o-opstini/"
+          ]
+        },
+        "ba-sr-bl-klasnice-elijah": {
+          "evidence": "Church name and locality come from the national Church register and the municipal environment plan. The church is distinct from the parish mailing address.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://grad-laktasi.com/wp-content/uploads/2024/11/plan-upravljanja-zhivonom-sredinom-i-drushtvenim-pitanjima-naczrt.pdf#page=27",
+            "https://www.scribd.com/document/762380959/III"
+          ]
+        },
+        "ba-sr-bl-kriskovci-parish": {
+          "evidence": "Church register establishes the parish. The municipal record supports the separate church asset and city verifies the villages.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://grad-laktasi.com/wp-content/uploads/2017/12/%D0%A1%D0%BB%D1%83%D0%B6%D0%B1%D0%B5%D0%BD%D0%B8-%D0%B3%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA-1-2016.pdf#page=10",
+            "https://grad-laktasi.com/o-opstini/"
+          ]
+        },
+        "ba-sr-bl-kriskovci-transfiguration": {
+          "evidence": "Church register records consecration in 2009. Church structure has a named parcel in municipal registry.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://grad-laktasi.com/wp-content/uploads/2017/12/%D0%A1%D0%BB%D1%83%D0%B6%D0%B1%D0%B5%D0%BD%D0%B8-%D0%B3%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA-1-2016.pdf#page=10",
+            "https://www.scribd.com/document/762380959/III"
+          ]
+        },
+        "ba-sr-bl-seskovci-luke": {
+          "evidence": "National and diocesan records corroborate the parish affiliation and 2010 reconsecration.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.scribd.com/document/762380959/III",
+            "https://grad-laktasi.com/o-opstini/"
+          ]
+        },
+        "ba-sr-bl-papazani-procopius": {
+          "evidence": "National and diocesan evidence for this dependent church. The register records the 2012 reconsecration.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.scribd.com/document/762380959/III",
+            "https://grad-laktasi.com/o-opstini/"
+          ]
+        },
+        "ba-sr-bl-kuljani-parish": {
+          "evidence": "Same priest and number in both national register and current listing. The school corroborates worship at the parish.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.mapingo.com/sr-cyrl/religija/crkva-svete-petke-kuljani-banja-luka",
+            "https://osjovanduciczaluzani.edu.ba/savindan-3/"
+          ],
+          "contacts": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.mapingo.com/sr-cyrl/religija/crkva-svete-petke-kuljani-banja-luka"
+          ]
+        },
+        "ba-sr-bl-kuljani-paraskeva": {
+          "evidence": "School documents parish worship. Mapingo gives the locality; postcode varies across sources so no postcode is specified for the church.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.mapingo.com/sr-cyrl/religija/crkva-svete-petke-kuljani-banja-luka",
+            "https://osjovanduciczaluzani.edu.ba/savindan-3/"
+          ]
+        },
+        "ba-sr-bl-kuljani-trinity": {
+          "evidence": "National Church news records consecration of the separate cemetery chapel under the local parish.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://spc.rs/sr/news/iz-zivota-crkve/-/14864.duhovne-svetkovine-u-eparhiji-banjaluckoj.html",
+            "https://www.mapingo.com/sr-cyrl/religija/crkva-svete-petke-kuljani-banja-luka"
+          ]
+        },
+        "ba-sr-bl-maglajani-parish": {
+          "evidence": "Diocesan register gives Maglajani address under Aleksandrovac postal area; city and environment documents independently corroborate locality.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mgr/Documents/%D0%A1%D1%82%D1%83%D0%B4%D0%B8%D1%98%D0%B0%20%D1%83%D1%82%D0%B8%D1%86%D0%B0%D1%98%D0%B0%20%D0%BD%D0%B0%20%D0%B6%D1%81%20%D0%9C%D0%A5%D0%95%20%D0%92%D1%80%D0%B1%D0%B0%D1%81%202%20%D0%9B%D0%B0%D0%BA%D1%82%D0%B0%D1%88%D0%B8%20%D0%BA%D0%BE%D0%BD%D0%B0%D1%87%D0%BD%D0%B0_237366796.pdf#page=99",
+            "https://grad-laktasi.com/opstinska-uprava/?activate=Odsjek+za+dru%C5%A1tvene+djelatnosti&lng=lat"
+          ]
+        },
+        "ba-sr-bl-maglajani-dormition": {
+          "evidence": "National roster documents the same church restored in 2018; regional study lists its location.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mgr/Documents/%D0%A1%D1%82%D1%83%D0%B4%D0%B8%D1%98%D0%B0%20%D1%83%D1%82%D0%B8%D1%86%D0%B0%D1%98%D0%B0%20%D0%BD%D0%B0%20%D0%B6%D1%81%20%D0%9C%D0%A5%D0%95%20%D0%92%D1%80%D0%B1%D0%B0%D1%81%202%20%D0%9B%D0%B0%D0%BA%D1%82%D0%B0%D1%88%D0%B8%20%D0%BA%D0%BE%D0%BD%D0%B0%D1%87%D0%BD%D0%B0_237366796.pdf#page=99"
+          ]
+        },
+        "ba-sr-bl-bakinci-paraskeva": {
+          "evidence": "National and diocesan Church records document the filial church and 2007 consecration.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.scribd.com/document/762380959/III",
+            "https://grad-laktasi.com/o-opstini/"
+          ]
+        },
+        "ba-sr-bl-prijecani-parish": {
+          "evidence": "National register lists the distinct parish. Later government and reporting document its church after construction.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://vecernjenovosti.ba/350087/vijesti/iz-banjaluke-na-ostrog-pjeske-vojnik-nosi-ikonu-u-najvecu-svetinju-da-bi-se-pomolio-za-bolesne-foto/?c=cir",
+            "https://chj.mft.gov.ba/Content/OpenAttachment?id=e13f55ad-8c45-4f1c-abca-20ff7a5d9e4b&lang=sr#page=76"
+          ]
+        },
+        "ba-sr-bl-prijecani-basil": {
+          "evidence": "Exact consecrated church named by later coverage and government documentation. Earlier directory reported the building under construction.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://vecernjenovosti.ba/350087/vijesti/iz-banjaluke-na-ostrog-pjeske-vojnik-nosi-ikonu-u-najvecu-svetinju-da-bi-se-pomolio-za-bolesne-foto/?c=cir",
+            "https://chj.mft.gov.ba/Content/OpenAttachment?id=e13f55ad-8c45-4f1c-abca-20ff7a5d9e4b&lang=sr#page=76"
+          ]
+        },
+        "ba-sr-bl-slatina-laktasi-parish": {
+          "evidence": "The Church register gives the parish address and telephone. Local news identifies the same Slatina near Banja Luka, and independent map listing corroborates parish number.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.glassrpske.com/cir/novosti/drustvo/narod-i-crkva-u-slatini-neraskidivo-povezani/587698",
+            "https://hr.cybo.com/BA-biz/hram-svetih-apostola-petra-i-pavla_6m"
+          ],
+          "contacts": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://hr.cybo.com/BA-biz/hram-svetih-apostola-petra-i-pavla_6m"
+          ]
+        },
+        "ba-sr-bl-slatina-laktasi-peter-paul": {
+          "evidence": "The church register records present parish church and the local account independently confirms title and parish association.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.glassrpske.com/cir/novosti/drustvo/narod-i-crkva-u-slatini-neraskidivo-povezani/587698",
+            "https://hr.cybo.com/BA-biz/hram-svetih-apostola-petra-i-pavla_6m"
+          ]
+        },
+        "ba-sr-bl-malo-blasko-wooden-nativity": {
+          "evidence": "Church register gives it as a cemetery church assigned to Slatina. Municipal tourist organization confirms standing, conserved church and its locality.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://laktasiturizam.org/index.php/crkva-brvnara/o72?lang=lat",
+            "https://www.glassrpske.com/cir/novosti/drustvo/narod-i-crkva-u-slatini-neraskidivo-povezani/587698"
+          ]
+        },
+        "ba-sr-bl-gornji-kadinjani-basil": {
+          "evidence": "Two Church registers record this Slatina branch church and its consecration. Village researcher verifies the two Kadinjani locations.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.scribd.com/document/762380959/III",
+            "https://www.poreklo.rs/2022/11/20/poreklo-prezimena-selo-kadinjani-laktasi/"
+          ]
+        },
+        "ba-sr-bl-donji-kadinjani-marina": {
+          "evidence": "The Church register lists this consecrated filial church in Lower Kadinjani, distinct from the Saint Basil in Upper Kadinjani.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.scribd.com/document/762380959/III",
+            "https://www.poreklo.rs/2022/11/20/poreklo-prezimena-selo-kadinjani-laktasi/"
+          ]
+        },
+        "ba-sr-bl-trn-zaluzani-church-municipality": {
+          "evidence": "One administration serving formally numbered Trn parishes. Banja Luka 2026 gazette and Patriarchate report corroborate location and public church organization name.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://spc.rs/sr/news/17977.duhovne-svecanosti-u-trnu-i-gradiski.html",
+            "https://www.banjaluka.rs.ba/wp-content/uploads/2026/03/Sl.-glasnik-br.-12-od-09.03.26.pdf#page=26"
+          ]
+        },
+        "ba-sr-bl-trn-zaluzani-protection": {
+          "evidence": "The national Church calls it the Trn parish church. The municipality explicitly locates the same church along Put srpskih branilaca in Zalužani.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://spc.rs/sr/news/17977.duhovne-svecanosti-u-trnu-i-gradiski.html",
+            "https://www.banjaluka.rs.ba/wp-content/uploads/2026/03/Sl.-glasnik-br.-12-od-09.03.26.pdf#page=26"
+          ]
+        },
+        "ba-sr-bl-cardacani-parish": {
+          "evidence": "Church register identifies the active parish and address. The gazette verifies the local church property.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://grad-laktasi.com/wp-content/uploads/2017/12/%D0%A1%D0%BB%D1%83%D0%B6%D0%B1%D0%B5%D0%BD%D0%B8-%D0%B3%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA-1-2016.pdf#page=11",
+            "https://grad-laktasi.com/o-opstini/"
+          ]
+        },
+        "ba-sr-bl-cardacani-dormition": {
+          "evidence": "Church register specifies the parish church consecrated in 2001. Distinct from Aleksići branch church of the same dedication.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://grad-laktasi.com/wp-content/uploads/2017/12/%D0%A1%D0%BB%D1%83%D0%B6%D0%B1%D0%B5%D0%BD%D0%B8-%D0%B3%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA-1-2016.pdf#page=11",
+            "https://www.scribd.com/document/762380959/III"
+          ]
+        },
+        "ba-sr-bl-aleksici-dormition": {
+          "evidence": "Diocesan publication explicitly gives this dependent church under Čardačani parish, consecrated 2010.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.scribd.com/document/762380959/III",
+            "https://www.poreklo.rs/2012/06/21/lakta%C5%A1i-i-okolna-sela/comment-page-1/"
+          ]
+        },
+        "ba-sr-bl-naseobina-hrvacani-ukrainian-parish": {
+          "evidence": "National Serbian Orthodox register lists the independent parish in its Prnjavor Deanery, served by its Serbian diocesan clergy. Bishop's visit corroborates the relationship and the community reports monthly worship.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://tvk3.info/prnjavor-100-godina-od-osnivanja-parohije-pravoslavnih-ukrajinaca-foto/",
+            "https://www.snm.rs.ba/ukrajinci/ukrajinsko-rusko-pravoslavna-crkva-hrvacani-2/"
+          ],
+          "contacts": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://hr.cybo.com/BA/prnjavor/crkve?p=2"
+          ]
+        },
+        "ba-sr-bl-naseobina-hrvacani-protection": {
+          "evidence": "Federal minority federation independently gives the exact Ukrainian title and site. This is the current Orthodox building; the older church survives as foundations only and the Greek Catholic church is separate.",
+          "sources": [
+            "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+            "https://www.snm.rs.ba/ukrajinci/ukrajinsko-rusko-pravoslavna-crkva-hrvacani-2/",
+            "https://tvk3.info/prnjavor-100-godina-od-osnivanja-parohije-pravoslavnih-ukrajinaca-foto/"
+          ]
+        }
+      },
+      "held": [
+        "Other Glamočani contacts were not independently resolved. A funeral notice establishes use of the local church without a dedication; omitted as a public source because the Church records are stronger.",
+        "Srpski Vakuf, Borac and the cemetery church in Koljani have an official older entry but no contemporary public use corroboration inspected in this batch. Saint George Cemetery Church in Mahovljani and Saint Nicholas Church in Hrvaćani were still building in the roster; no subsequent completion established here.",
+        "Kuljani police academy chapel was not added because public access is unverified.",
+        "Historical phone numbers were held where the only source was the 2019 printed registry. Search masking in the printed copy does not establish working email addresses.",
+        "Romanovci crosses Gradiška and Laktaši. Historic Saint Nicholas church is documented separately from the Aleksandrovac-served Saint Paraskeva cemetery church, for a follow-up pass.",
+        "Trn and Zalužani is one issuing administration and one shared church; its numbered pastoral assignments do not duplicate the site. The existing Laktaši town Protection church is separate.",
+        "Naseobina Hrvaćani uses the Serbian Orthodox diocesan parent published in its Church's directory. Ukrainian language and heritage do not imply Ukrainian national church jurisdiction. Its map duplicate has conflicting phone information; the included phone is the one matching the Church's public roster. The linked higher-level page was under maintenance and was not added."
+      ]
     }
   }
 }

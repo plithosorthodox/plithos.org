@@ -230,6 +230,31 @@
       "+43 1 533 38 89"
     ]
   },
+  "at-ge-graz-nino": {
+    "parent": "ge-germany-austria",
+    "sources": [
+      "https://www.orthodoxe-kirche.at/site/orthodoxedioezesen/georgischeorthodoxekirche",
+      "https://www.orthodoxe-kirche.at/site/orthodoxebischofskonfrenz/mitglieder"
+    ],
+    "checked": "2026-12-16"
+  },
+  "at-ge-linz-george": {
+    "parent": "ge-germany-austria",
+    "sources": [
+      "https://www.orthodoxe-kirche.at/site/orthodoxedioezesen/georgischeorthodoxekirche",
+      "https://www.orthodoxe-kirche.at/site/orthodoxebischofskonfrenz/mitglieder"
+    ],
+    "checked": "2026-12-16"
+  },
+  "at-ge-vienna-david-builder": {
+    "parent": "ge-germany-austria",
+    "sources": [
+      "https://www.orthodoxe-kirche.at/site/orthodoxedioezesen/georgischeorthodoxekirche",
+      "https://www.orthodoxe-kirche.at/site/orthodoxebischofskonfrenz/mitglieder",
+      "https://www.eklesia.us/georgian-orthodox-churches/"
+    ],
+    "checked": "2026-12-16"
+  },
   "at-mk-linz-demetrios": {
     "checked": "2026-12-16",
     "sources": [

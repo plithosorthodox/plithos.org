@@ -2354,7 +2354,7 @@ SERBIAN_ROWS = [
 ROWS["sr-western-europe"] = SERBIAN_ROWS
 EXPECTED = {
     "bg-western-central-europe": 6,
-    "ep-spain": 54,
+    "ep-spain": 55,
     "ge-western-europe": 11,
     "ro-spain": 169,
     "ru-archdiocese-western-europe": 2,
@@ -2363,7 +2363,7 @@ EXPECTED = {
     "sr-western-europe": 18,
     "ukraine-uoc": 3,
 }
-EXPECTED_COUNTRIES = {"ES": 244, "PT": 63}
+EXPECTED_COUNTRIES = {"ES": 245, "PT": 63}
 ROWS['ge-western-europe'].extend([
     {
         'id': 'es-ge-arnedo-saint-george',
@@ -2471,6 +2471,30 @@ ROWS['ge-western-europe'].extend([
         'sources': ['https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc74',
          'https://www.patriarcado-lisboa.pt/site/docs/2022311anuario_21_22b.pdf#page=102'],
         'checked': '2026-12-16',
+    },
+])
+
+ROWS['ep-spain'].extend([
+    {
+        'locality': 'Torrevieja',
+        'checked': '2026-12-16',
+        'sources': ['https://www.metropoliespo.com/p/comunidades.html',
+         'https://t.me/cerkva_alicante/784',
+         'https://maps.app.goo.gl/nrxsq8EF6yoZmhG16'],
+        'contact_sources': ['https://www.metropoliespo.com/p/comunidades.html'],
+        'contact_checked': '2026-12-16',
+        'phones': ['+34 610 967 615'],
+        'id': 'es-ep-torrevieja-st-nicholas-alicante-worship-site',
+        'parent': 'es-ep-alicante-nicholas',
+        'country': 'ES',
+        'kind': 'parish',
+        'rank': 'Worship Site',
+        'seat': 'Torrevieja',
+        'name': 'St Nicholas Ukrainian Orthodox Worship Site in Torrevieja',
+        'local': 'Lugar de culto en Torrevieja de la Parroquia Ortodoxa Ucraniana de San Nicolás',
+        'address': ['Parroquia Nuestra Señora del Carmen', 'Calle Finlandia 41A', '03183 Torrevieja'],
+        'address_source': 'https://maps.app.goo.gl/nrxsq8EF6yoZmhG16',
+        'site': 'https://t.me/s/cerkva_alicante',
     },
 ])
 

@@ -9,14 +9,14 @@
     "an-germany": 2,
     "bg-western-central-europe": 2,
     "ep-austria": 19,
-    "georgia": 3,
     "mk-europe": 4,
     "ro-germany": 37,
     "ru-germany-rocor": 1,
     "ru-vienna-and-austria": 7,
     "sr-austria-switzerland": 25,
     "ukraine-uoc": 2,
-    "total": 102
+    "total": 102,
+    "ge-germany-austria": 3
   },
   "candidates": [
     {
@@ -256,6 +256,36 @@
       "roster": "https://mpee.mk/category/avstrija",
       "held": {
         "Traun": "Walzwerkstraße 10 is listed as the contact address. Public worship use there needs corroboration."
+      }
+    },
+    "ge-austria-reparent": {
+      "checked": "2026-12-16",
+      "authority_assignments": {
+        "at-ge-vienna-david-builder": {
+          "parent": "ge-germany-austria",
+          "sources": [
+            "https://www.orthodoxe-kirche.at/site/orthodoxedioezesen/georgischeorthodoxekirche",
+            "https://www.orthodoxe-kirche.at/site/orthodoxebischofskonfrenz/mitglieder",
+            "https://www.eklesia.us/georgian-orthodox-churches/"
+          ],
+          "checked": "2026-12-16"
+        },
+        "at-ge-graz-nino": {
+          "parent": "ge-germany-austria",
+          "sources": [
+            "https://www.orthodoxe-kirche.at/site/orthodoxedioezesen/georgischeorthodoxekirche",
+            "https://www.orthodoxe-kirche.at/site/orthodoxebischofskonfrenz/mitglieder"
+          ],
+          "checked": "2026-12-16"
+        },
+        "at-ge-linz-george": {
+          "parent": "ge-germany-austria",
+          "sources": [
+            "https://www.orthodoxe-kirche.at/site/orthodoxedioezesen/georgischeorthodoxekirche",
+            "https://www.orthodoxe-kirche.at/site/orthodoxebischofskonfrenz/mitglieder"
+          ],
+          "checked": "2026-12-16"
+        }
       }
     }
   }

@@ -1,4 +1,461 @@
 {
+  "es-ep-alcala-nativity-theotokos": {
+    "locality": "Alcalá de Henares",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+34 640 092 489"
+    ],
+    "emails": [
+      "andriyzelinskyi946@gmail.com"
+    ]
+  },
+  "es-ep-alcorcon-annunciation": {
+    "locality": "Alcorcón",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+34 647 105 005"
+    ],
+    "emails": [
+      "padrebogdan70@gmail.com"
+    ]
+  },
+  "es-ep-alicante-nicholas": {
+    "locality": "Alicante",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html",
+      "https://ec-patr.org/entities/iera-mitropoli-ispanias/",
+      "https://www.cartociudad.es/geocoder/api/geocoder/reverseGeocode?lat=38.3650175&lon=-0.5073145"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+34 610 967 615"
+    ],
+    "address": [
+      "Iglesia de la Sagrada Família de Rabassa",
+      "Calle Juan Alemany Limiñana 19",
+      "03009 Alicante"
+    ],
+    "address_source": "https://ec-patr.org/entities/iera-mitropoli-ispanias/",
+    "site": "https://t.me/s/cerkva_alicante"
+  },
+  "es-ep-barcelona-andrew-ukrainian": {
+    "locality": "Barcelona",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+34 643 698 331"
+    ]
+  },
+  "es-ep-barcelona-nectarios": {
+    "locality": "Barcelona",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+34 627 162 857"
+    ],
+    "emails": [
+      "parroquiaortodoxagriegabcn@yahoo.com"
+    ],
+    "site": "https://www.elliniki-ekklisia-varkelonis.org/wordpress/"
+  },
+  "es-ep-cartagena-ukrainian": {
+    "locality": "Cartagena",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+34 600 561 112"
+    ]
+  },
+  "es-ep-catalonia-greek-community": {
+    "locality": "Barcelona",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+34 606 553 197"
+    ],
+    "emails": [
+      "comgriega@gmail.com"
+    ]
+  },
+  "es-ep-cordoba-hosius": {
+    "locality": "Córdoba",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+34 606 285 225"
+    ],
+    "emails": [
+      "alexand.65@gmail.com"
+    ]
+  },
+  "es-ep-fuengirola-ukrainian-mission": {
+    "locality": "Mijas Costa",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+34 677 725 336"
+    ],
+    "emails": [
+      "vasylstefanyuk27@gmail.com"
+    ]
+  },
+  "es-ep-getafe-nicholas": {
+    "locality": "Getafe",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+34 647 105 005"
+    ],
+    "emails": [
+      "padrebogdan70@gmail.com"
+    ]
+  },
+  "es-ep-gran-canaria-nicholas": {
+    "locality": "Las Palmas de Gran Canaria",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+34 679 185 664"
+    ],
+    "emails": [
+      "rogeliosaez@yahoo.es"
+    ]
+  },
+  "es-ep-guadalajara-holy-spirit": {
+    "locality": "Guadalajara",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+34 640 092 489"
+    ],
+    "emails": [
+      "andriyzelinskyi946@gmail.com"
+    ]
+  },
+  "es-ep-jerez-dormition-melania": {
+    "locality": "Jerez de la Frontera",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+34 660 202 614"
+    ],
+    "emails": [
+      "mikelpjic@gmail.com"
+    ]
+  },
+  "es-ep-lanzarote-paraskeva-mission": {
+    "locality": "Tías",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+34 679 185 664"
+    ],
+    "emails": [
+      "rogeliosaez@yahoo.es"
+    ]
+  },
+  "es-ep-madrid-andrew-demetrios": {
+    "locality": "Madrid",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+34 91 345 40 85"
+    ]
+  },
+  "es-ep-madrid-peter-paul-ukrainian": {
+    "locality": "Madrid",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+34 678 377 121"
+    ]
+  },
+  "es-ep-madrid-volodymyr": {
+    "locality": "Madrid",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+34 647 191 705"
+    ],
+    "emails": [
+      "maupstudio@gmail.com"
+    ]
+  },
+  "es-ep-malaga-nativity-christ": {
+    "locality": "Málaga",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+34 677 152 767",
+      "+34 951 092 130"
+    ],
+    "emails": [
+      "sacerdote13@gmail.com"
+    ]
+  },
+  "es-ep-marbella-protection": {
+    "locality": "Marbella",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+34 677 725 336"
+    ],
+    "emails": [
+      "vasylstefanyuk27@gmail.com"
+    ]
+  },
+  "es-ep-parla-ukrainian": {
+    "locality": "Parla",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+34 622 487 687"
+    ],
+    "emails": [
+      "lvivdruk1604@gmail.com"
+    ]
+  },
+  "es-ep-ronda-quick-to-hear": {
+    "locality": "Ronda",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html",
+      "https://iglesiasparroquiales.com/andalucia/malaga/ronda/santuario-ortodoxo/",
+      "https://diocesismalaga.es/ecumenismo/2014058011/excursion-ecumenica-a-ronda"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+34 722 525 455"
+    ],
+    "emails": [
+      "rodionmarynyuk@gmail.com",
+      "rondaortodoxa@gmail.com"
+    ],
+    "address": [
+      "Santuario Ortodoxo de la Pronta Escucha",
+      "Partido la Vieja",
+      "29400 Ronda"
+    ],
+    "address_source": "https://iglesiasparroquiales.com/andalucia/malaga/ronda/santuario-ortodoxo/",
+    "site": ""
+  },
+  "es-ep-seville-isidore-leander-seraphim": {
+    "locality": "Sevilla",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+34 697 461 702"
+    ],
+    "emails": [
+      "padrevictorsevilla@yahoo.es"
+    ]
+  },
+  "es-ep-torremolinos-nativity-theotokos": {
+    "locality": "Torremolinos",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+34 677 725 336"
+    ],
+    "emails": [
+      "vasylstefanyuk27@gmail.com"
+    ]
+  },
+  "es-ep-valencia-peter-paul-ukrainian": {
+    "locality": "Valencia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+34 647 156 657"
+    ],
+    "emails": [
+      "bodua7579@gmail.com"
+    ]
+  },
+  "es-ep-valencia-vincent": {
+    "locality": "Valencia",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ]
+  },
+  "es-ep-valladolid-joachim-anna": {
+    "locality": "Valladolid",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+34 679 185 664",
+      "+34 697 947 706"
+    ],
+    "emails": [
+      "rogeliosaez@yahoo.es",
+      "e.herguegon@gmail.com"
+    ]
+  },
+  "es-ep-villarrobledo-protection": {
+    "locality": "Villarrobledo",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+34 617 823 332"
+    ],
+    "emails": [
+      "paliyivan1972@gmail.com"
+    ]
+  },
   "es-ge-barcelona-saint-nino": {
     "seat": "Barcelona",
     "address": [
@@ -48,6 +505,25 @@
       "https://diocesisvitoria.org/d-juan-carlos-elizalde-visita-la-iglesia-ortdoxa-georgiana-san-jorge-en-vitoria-gasteiz/"
     ],
     "checked": "2026-12-16"
+  },
+  "es-rocor-alicante-john-theologian": {
+    "locality": "Alicante",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=4"
+    ],
+    "contact_sources": [
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=4"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+41 76 223 02 49"
+    ],
+    "emails": [
+      "emilian.pocinoc@gmail.com"
+    ],
+    "address": [],
+    "seat": "Alicante"
   },
   "pt-ep-albufeira-thomas": {
     "locality": "Albufeira",
