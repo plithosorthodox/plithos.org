@@ -289,12 +289,56 @@
     "decisions": {
       "Ilūkste historic convent": "Hold as a separate present-day institution. Recent canonical evidence supports the existing active Nativity parish at Raiņa iela 2A.",
       "Jāņuciems physical worship": "Municipality and legal register differ on postal code. Use the directly verified street and locality, omit disputed postcode.",
-      "Maļinova physical worship": "Current parish now worships at its new church, Rēzeknes iela 25A. The legal address at number 27 is the preceding church. Do not add a second parish.",
+      "Maļinova physical worship": "The new church is at Rēzeknes iela 25A, LV-5459 Maļinova on the current municipal church card. The previous legal address is number 27.",
       "Jēkabpils Holy Spirit Monastery additional churches": "St Nicholas is separate and open to visitors; St Seraphim has public access expressly only on 15 January and 1 August according to the monastery. Do not imply weekly public access. Closed Athonite skete and St George gate chapel without independently verified current public worship held.",
       "Daugavpils central and garrison St Alexander Nevsky": "Different venues and legal entities. The central location is a functioning chapel and the garrison site a separate cemetery church.",
       "Daugavpils St Nicholas cemetery and Grīva": "Different active physical venues. No current precisely assigned church-office contact could be confirmed. Old emergency restrictions and other churches' reused contacts were not carried across.",
-      "Riga Trinity cathedral crypt": "The cathedral describes and schedules this as a distinct lower church. No separate website or office inferred."
+      "Riga Trinity cathedral crypt": "The cathedral describes and schedules this as a distinct lower church. No separate website or office inferred.",
+      "Daugavpils Dormition physical worship": "Use Puškina iela 54. The State Land Service-derived property record names the actual church at 54 and the current congregation register concurs. The older tourism card still supplies the published phone and repeats the previous registered address at 52."
     },
     "highest_level_website_decision": "Existing diocesan and parent links are retained. Only public dedicated websites were added as own sites."
+  },
+  "north_west_madona_review": {
+    "v": 1,
+    "country": "LV",
+    "checked": "2026-12-16",
+    "counts": {
+      "existing": 17,
+      "new": 2,
+      "phones": 15,
+      "emails": 3,
+      "own_sites": 3
+    },
+    "decisions": {
+      "Madona organization": "Diocesan map defines Madona Deanery and its named administrative territories. Assigned six exact existing worship sites in those territories plus explicitly rostered Viļaka. Remaining geographic matches can be added after exact church-level review. The acting dean's contact is published directly by the diocese. No distinct office street or email inferred.",
+      "Av​e Sol": "Current Latvian Orthodox Church announcement explicitly lists recurring monthly public services. City evidences the physical worship venue and its shared public function. Do not claim a separately governed parish, current cathedral rank or the concert venue's private details as church contacts.",
+      "Ventspils": "Named current municipal sources publish both phone lines. The municipal church-specific contact block displays the inbox email through standard browser rendering.",
+      "Riga Pārdaugava": "Current parish site supplies a verified direct phone. Old site expressly invites technical feedback via its displayed address, so it is not presented as the current general church email.",
+      "Liepāja Naval Cathedral": "Current official site offers a designated general web contact form. Older municipality email was not carried into the current listing.",
+      "Seda": "Current municipality physical church venue is Uzvaras iela 12. Preserve registered congregation identity but replace registered Saules iela 12 with physical venue.",
+      "Ķurši and Liepna": "Published municipal site-specific phones for arranging access to each church. Generic regional tourist office phone/email omitted.",
+      "Rūjiena": "Registration remains active and historical sources identify Baltic church property. Exact present-day public worship pattern and contact not verified, so no additional public site or contact was promoted.",
+      "Liepāja Holy Trinity": "Current municipal documentation reaffirms its location and organization. The 2020 municipal email at an industrial domain was not affirmed by currently published sources."
+    }
+  },
+  "jurmala_valgunde_review": {
+    "v": 1,
+    "country": "LV",
+    "checked": "2026-12-16",
+    "existing": 4,
+    "new_worship_sites": 3,
+    "decisions": {
+      "Dzintari Kazan": "Current parish's official Latvian page says all services shifted to new Turaidas iela 11 church on 6 June 2020. Do not add earlier Aizkraukles iela 2 venue or use its site-specific legacy phone still indexed by public municipal tourism.",
+      "Valgunde": "Municipality and national culture register list both monastery churches as individually visitable. Monastery visitor contact covers the compound. The unnamed chapel, Holy Hill and cemetery are not claimed as separate current worship venues.",
+      "Ķemeri": "Municipality services calendar verifies public Orthodox worship at the named building. Heritage locator notes Ķemeru parks, where the church stands, to distinguish nearby postal/amenity listings. Current local materials establish the broader diocesan parent; no local administrative intermediary assumed.",
+      "Riga Holy Trinity and Saint Sergius Convent": "Published general visitor phone crosschecked against multiple directories. The 2026 procurement contact was designated for financial work, so it was omitted."
+    },
+    "sources": [
+      "https://www.kazanskijhram.lv/lv/dievkalpojumi-un-aizlugumi/",
+      "https://www.visitjurmala.lv/lv/veseliba-un-spa/ambulatorie-centri/svapustulu-petera-un-pavila-kemeru-pareizticigo-baznica/",
+      "https://www.jurmala.lv/lv/jaunums/dievkalpojumi-ziemassvetkos-1",
+      "https://visit.jelgava.lv/lv/component/k2/item/153-rigas-sv-trijadibas-sergija-sieviesu-klostera-filiale-valgundes-klosteris",
+      "https://data.gov.lv/dati/lv/dataset/uz"
+    ]
   }
 }

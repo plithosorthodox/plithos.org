@@ -45,6 +45,33 @@
       "local": "Opoļu avota Vissvētās Dievmātes Piedzimšanas pareizticīgo kapela",
       "parent": "lv-rezekne-deanery"
     },
+    "lv-reg-40801051486": {
+      "seat": "Jūrmala",
+      "locality": "Jūrmala",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.kazanskijhram.lv/ru/o-hrame/",
+        "https://www.kazanskijhram.lv/lv/dievkalpojumu-saraksts/",
+        "https://dokumenti.jurmala.lv/docs/k21/x/L25_1_1_PASK_Raksts_T17.pdf#page=15"
+      ],
+      "phones": [
+        "+371 20184220",
+        "+371 26351728"
+      ],
+      "contact_sources": [
+        "https://www.kazanskijhram.lv/ru/o-hrame/"
+      ],
+      "contact_checked": "2026-12-16",
+      "site": "https://www.kazanskijhram.lv/",
+      "address": [
+        "Turaidas iela 11, Dzintari",
+        "LV-2015 Jūrmala"
+      ],
+      "address_source": "https://www.kazanskijhram.lv/ru/o-hrame/",
+      "emails": [
+        "dzintaru.draudze@gmail.com"
+      ]
+    },
     "lv-reg-40801052640": {
       "phones": [
         "+371 25770025"
@@ -105,6 +132,24 @@
         "https://www.spasriga.lv/%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D1%8B"
       ],
       "site": "https://www.spasriga.lv/"
+    },
+    "lv-reg-90000081693": {
+      "seat": "Jelgava",
+      "locality": "Jelgava",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.visit.jelgava.lv/lv/piedzivot/kultura-un-tradicijas/baznicas-un-klosteri/item/91-sv-simeona-un-sv-annas-pareizticigo-katedrale",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 63020207"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.visit.jelgava.lv/lv/piedzivot/kultura-un-tradicijas/baznicas-un-klosteri/item/91-sv-simeona-un-sv-annas-pareizticigo-katedrale"
+      ],
+      "rank": "Cathedral",
+      "name": "Cathedral of Saints Simeon and Anna in Jelgava"
     },
     "lv-reg-90000081937": {
       "seat": "Rīga",
@@ -170,6 +215,70 @@
       "rank": "Cathedral",
       "name": "Cathedral of the Holy Trinity in Riga"
     },
+    "lv-reg-90000088579": {
+      "seat": "Rīga",
+      "locality": "Rīga",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://lv.zavet.lv/drukat-zina.php?id=999995816",
+        "https://www.vietas.lv/objekts/rigas_sv_trijadibas_sergija_sieviesu_klosteris/",
+        "https://eformsb.pvs.iub.gov.lv/show/661c53a8-7a2d-479c-a355-a1ee41578b81"
+      ],
+      "phones": [
+        "+371 67294508"
+      ],
+      "contact_sources": [
+        "https://lv.zavet.lv/drukat-zina.php?id=999995816"
+      ],
+      "contact_checked": "2026-12-16"
+    },
+    "lv-reg-90000088776": {
+      "seat": "Liepāja",
+      "locality": "Liepāja",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.morskoj-sobor.lv/kontakty/",
+        "https://liepaja.travel/darit-un-redzet/sv-nikolaja-pareizticigo-juras-katedrale/",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 63457634"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.morskoj-sobor.lv/kontakty/"
+      ],
+      "site": "https://www.morskoj-sobor.lv/",
+      "rank": "Cathedral",
+      "name": "Naval Cathedral of Saint Nicholas in Liepāja",
+      "address": [
+        "Studentu rotas iela 7",
+        "LV-3414 Liepāja"
+      ],
+      "address_source": "https://www.morskoj-sobor.lv/kontakty/"
+    },
+    "lv-reg-90000106304": {
+      "seat": "Jūrmala",
+      "locality": "Jūrmala",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.visitjurmala.lv/en/see-and-do/tourism-attractions/churches/dubulti-st-prince-vladimir-orthodox-church/",
+        "https://www.jurmala.lv/lv/jaunums/atbalstiti-18-projekti-kulturas-piemineklu-atjaunosanai",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 67769667"
+      ],
+      "contact_sources": [
+        "https://www.visitjurmala.lv/en/see-and-do/tourism-attractions/churches/dubulti-st-prince-vladimir-orthodox-church/"
+      ],
+      "contact_checked": "2026-12-16",
+      "address": [
+        "Strēlnieku prospekts 26, Dubulti",
+        "LV-2015 Jūrmala"
+      ],
+      "address_source": "https://www.visitjurmala.lv/en/see-and-do/tourism-attractions/churches/dubulti-st-prince-vladimir-orthodox-church/"
+    },
     "lv-reg-90000158306": {
       "seat": "Daugavpils",
       "locality": "Daugavpils",
@@ -188,6 +297,42 @@
       ],
       "rank": "Cathedral",
       "name": "Cathedral of the Holy Martyrs Boris and Gleb in Daugavpils"
+    },
+    "lv-reg-90000159759": {
+      "seat": "Vecstāmeriena",
+      "locality": "Vecstāmeriena",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.visitgulbene.lv/lv/ko-redzet/kulturvesturiskais-mantojums/stamerienas-sveta-nevas-aleksandra-pareizticigo-baznica",
+        "https://eparhija.lv/o-blagochinijah/",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 29178536"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.visitgulbene.lv/lv/ko-redzet/kulturvesturiskais-mantojums/stamerienas-sveta-nevas-aleksandra-pareizticigo-baznica"
+      ],
+      "parent": "lv-madona-deanery"
+    },
+    "lv-reg-90000253598": {
+      "seat": "Jāņukalns",
+      "locality": "Jāņukalns",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://kalsnava.lv/turisms",
+        "https://eparhija.lv/o-blagochinijah/",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 29498028"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://kalsnava.lv/turisms"
+      ],
+      "parent": "lv-madona-deanery"
     },
     "lv-reg-90000256556": {
       "seat": "Ilūkste",
@@ -214,6 +359,45 @@
       ],
       "address_source": "https://www.augsdaugavasnovads.lv/lv/pareizticigo-baznicas"
     },
+    "lv-reg-90000261275": {
+      "seat": "Rīga",
+      "locality": "Rīga",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://troicezadvinskaja.lv/ru/kontakty",
+        "https://troicezadvinskaja.lv/",
+        "https://xram.pravoslavie.lv/ru/contacts"
+      ],
+      "phones": [
+        "+371 67612079"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://troicezadvinskaja.lv/ru/kontakty"
+      ],
+      "site": "https://troicezadvinskaja.lv/"
+    },
+    "lv-reg-90000291674": {
+      "seat": "Alūksne",
+      "locality": "Alūksne",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://visitaluksne.lv/visit/aluksnes-svetas-trijadibas-pareizticigo-baznica/",
+        "https://eparhija.lv/o-blagochinijah/",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 28289558"
+      ],
+      "emails": [
+        "pareizticigo.draudze@inbox.lv"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://visitaluksne.lv/visit/aluksnes-svetas-trijadibas-pareizticigo-baznica/"
+      ],
+      "parent": "lv-madona-deanery"
+    },
     "lv-reg-90000403993": {
       "phones": [
         "+371 25448825"
@@ -234,6 +418,24 @@
         "https://www.tm.gov.lv/lv/media/27902/download?attachment="
       ],
       "parent": "lv-rezekne-deanery"
+    },
+    "lv-reg-90000409500": {
+      "seat": "Jelgava",
+      "locality": "Jelgava",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.uspenijapb.lv/",
+        "https://visit.jelgava.lv/lv/izgarsot/itemlist/category/48-sakums?start=336",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 63021006"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.uspenijapb.lv/"
+      ],
+      "site": "https://www.uspenijapb.lv/"
     },
     "lv-reg-90000410158": {
       "seat": "Maļinova",
@@ -256,7 +458,7 @@
       ],
       "address": [
         "Rēzeknes iela 25A",
-        "LV-5451 Maļinova"
+        "LV-5459 Maļinova"
       ],
       "address_source": "https://www.augsdaugavasnovads.lv/lv/pareizticigo-baznicas"
     },
@@ -281,6 +483,22 @@
         "https://klosteris.lv/kontakti/"
       ],
       "site": "https://klosteris.lv/"
+    },
+    "lv-reg-90000435804": {
+      "seat": "Krāslava",
+      "locality": "Krāslava",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.visitkraslava.com/lv/strukturvieniba/sv-aleksandra-nevas-pareizticigo-baznica",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 26783660"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.visitkraslava.com/lv/strukturvieniba/sv-aleksandra-nevas-pareizticigo-baznica"
+      ]
     },
     "lv-reg-90000438092": {
       "seat": "Daugavpils",
@@ -334,6 +552,25 @@
       ],
       "parent": "lv-rezekne-deanery"
     },
+    "lv-reg-90000465226": {
+      "seat": "Madona",
+      "locality": "Madona",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://eparhija.lv/pomogite-hramu-madona/",
+        "https://eparhija.lv/o-blagochinijah/",
+        "https://www.visitmadona.lv/lv/box/files/Turisma%20Celvedis%20LV%202026%20web.pdf#page=3"
+      ],
+      "phones": [
+        "+371 29426458"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://eparhija.lv/pomogite-hramu-madona/",
+        "https://eparhija.lv/o-blagochinijah/"
+      ],
+      "parent": "lv-madona-deanery"
+    },
     "lv-reg-90000465739": {
       "phones": [
         "+371 29185326"
@@ -355,14 +592,32 @@
       ],
       "parent": "lv-rezekne-deanery"
     },
+    "lv-reg-90000495199": {
+      "seat": "Liepna",
+      "locality": "Liepna",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://visitaluksne.lv/visit/liepnas-praviesa-elijas-pareizticigo-baznica/",
+        "https://eparhija.lv/o-blagochinijah/",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 26551704"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://visitaluksne.lv/visit/liepnas-praviesa-elijas-pareizticigo-baznica/"
+      ],
+      "parent": "lv-madona-deanery"
+    },
     "lv-reg-90000501955": {
       "seat": "Daugavpils",
       "locality": "Daugavpils",
       "checked": "2026-12-16",
       "sources": [
-        "https://www.visitdaugavpils.lv/turisma-objekts/dievmates-aizmigsanas-pareizticigo-baznica/",
-        "https://www.augsdaugavasnovads.lv/lv/pareizticigo-baznicas",
-        "https://data.gov.lv/dati/lv/dataset/uz"
+        "https://www.lursoft.lv/nekustamie-ipasumi/property/05000043601",
+        "https://www.firmas.lv/en/companies/daugavpils-vissvetas-dievmates-aizmigsanas-pareizticigo-draudze/90000501955",
+        "https://www.visitdaugavpils.lv/turisma-objekts/dievmates-aizmigsanas-pareizticigo-baznica/"
       ],
       "phones": [
         "+371 29897413"
@@ -372,10 +627,10 @@
         "https://www.visitdaugavpils.lv/turisma-objekts/dievmates-aizmigsanas-pareizticigo-baznica/"
       ],
       "address": [
-        "Puškina iela 52",
+        "Puškina iela 54",
         "LV-5404 Daugavpils"
       ],
-      "address_source": "https://www.visitdaugavpils.lv/turisma-objekts/dievmates-aizmigsanas-pareizticigo-baznica/"
+      "address_source": "https://www.lursoft.lv/nekustamie-ipasumi/property/05000043601"
     },
     "lv-reg-90000504190": {
       "seat": "Rīga",
@@ -665,7 +920,8 @@
       "contact_sources": [
         "https://eparhija.lv/hramy-eparhii/hramy-madonskogo-blagochinija/"
       ],
-      "contact_checked": "2026-12-16"
+      "contact_checked": "2026-12-16",
+      "parent": "lv-madona-deanery"
     },
     "lv-reg-90001046568": {
       "seat": "Daugavpils",
@@ -675,6 +931,52 @@
         "https://www.visitdaugavpils.lv/turisma-objekts/daugavpils-sveto-petera-un-pavila-pareizticigo-draudzes-baznica/",
         "https://data.gov.lv/dati/lv/dataset/uz",
         "https://www.tm.gov.lv/lv/media/27902/download?attachment="
+      ]
+    },
+    "lv-reg-99500000060": {
+      "seat": "Ķurši",
+      "locality": "Ķurši",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://visitaluksne.lv/visit/kursu-sv-gaisrega-elijas-pareizticigo-baznica/",
+        "https://eparhija.lv/o-blagochinijah/",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 29176039"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://visitaluksne.lv/visit/kursu-sv-gaisrega-elijas-pareizticigo-baznica/"
+      ],
+      "parent": "lv-madona-deanery",
+      "address": [
+        "Baznīca",
+        "Ķurši, Pededzes pagasts, Alūksnes novads",
+        "LV-4352"
+      ],
+      "address_source": "https://visitaluksne.lv/visit/kursu-sv-gaisrega-elijas-pareizticigo-baznica/"
+    },
+    "lv-reg-99500000200": {
+      "seat": "Cēsis",
+      "locality": "Cēsis",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.cesis.lv/lv/novads/cesu-novads/sabiedribas-lidzdaliba/sabiedriskas-organizacijas/cesu-organizacijas/religiskas-organizacijas/",
+        "https://visit.cesis.lv/baznicas/",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 29297152",
+        "+371 29608697"
+      ],
+      "emails": [
+        "nikolajs767@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.cesis.lv/lv/novads/cesu-novads/sabiedribas-lidzdaliba/sabiedriskas-organizacijas/cesu-organizacijas/religiskas-organizacijas/",
+        "https://visit.cesis.lv/baznicas/"
       ]
     },
     "lv-reg-99500000234": {
@@ -699,6 +1001,28 @@
       "rank": "Cathedral",
       "name": "Cathedral of the Nativity of the Mother of God in Rēzekne",
       "parent": "lv-rezekne-deanery"
+    },
+    "lv-reg-99500000253": {
+      "seat": "Ventspils",
+      "locality": "Ventspils",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.ventspils.lv/par-ventspili/religija/",
+        "https://www.visitventspils.com/activity/ventspils-sv-nikolaja-pareizticigo-baznica/",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 63621602",
+        "+371 27557519"
+      ],
+      "emails": [
+        "ventorthodox@inbox.lv"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.ventspils.lv/par-ventspili/religija/",
+        "https://www.visitventspils.com/activity/ventspils-sv-nikolaja-pareizticigo-baznica/"
+      ]
     },
     "lv-reg-99500000268": {
       "seat": "Daugavpils",
@@ -803,6 +1127,22 @@
       ],
       "parent": "lv-rezekne-deanery"
     },
+    "lv-reg-99500000840": {
+      "seat": "Valmiera",
+      "locality": "Valmiera",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.valmierasnovads.lv/sabiedriba/sabiedribai/religija/",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 26585304"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.valmierasnovads.lv/sabiedriba/sabiedribai/religija/"
+      ]
+    },
     "lv-reg-99500000963": {
       "phones": [
         "+371 25916791"
@@ -824,6 +1164,20 @@
       ],
       "parent": "lv-rezekne-deanery"
     },
+    "lv-reg-99500000997": {
+      "seat": "Seda",
+      "locality": "Seda",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://visit.valmiera.lv/content/uploads/2026/05/web_strenci-un-seda_karte_2026_visit.valmiera.lv_.pdf#page=2",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "address": [
+        "Uzvaras iela 12",
+        "LV-4728 Seda"
+      ],
+      "address_source": "https://visit.valmiera.lv/content/uploads/2026/05/web_strenci-un-seda_karte_2026_visit.valmiera.lv_.pdf#page=2"
+    },
     "lv-reg-99500001009": {
       "phones": [
         "+371 25685682"
@@ -844,6 +1198,23 @@
         "https://www.tm.gov.lv/lv/media/27902/download?attachment="
       ],
       "parent": "lv-rezekne-deanery"
+    },
+    "lv-reg-99500001013": {
+      "seat": "Valka",
+      "locality": "Valka",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.valka.lv/lv/draudzes",
+        "https://www.valka.lv/lv/media/44705/download?attachment=#page=47",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 64725919"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.valka.lv/lv/draudzes"
+      ]
     },
     "lv-reg-99500001066": {
       "seat": "Daugavpils",
@@ -873,6 +1244,27 @@
         "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
       ],
       "parent": "lv-rezekne-deanery"
+    },
+    "lv-valgunde-monastery-affiliate": {
+      "seat": "Valgunde",
+      "locality": "Valgunde",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://visit.jelgava.lv/lv/component/k2/item/153-rigas-sv-trijadibas-sergija-sieviesu-klostera-filiale-valgundes-klosteris",
+        "https://kulturasdati.lv/lv/kulturvesturiskas-vietas/valgundes-klosteris",
+        "https://likumi.lv/ta/id/184626-latvijas-pareizticigas-baznicas-likums"
+      ],
+      "phones": [
+        "+371 63085215",
+        "+371 63085244"
+      ],
+      "contact_sources": [
+        "https://visit.jelgava.lv/lv/component/k2/item/153-rigas-sv-trijadibas-sergija-sieviesu-klostera-filiale-valgundes-klosteris"
+      ],
+      "contact_checked": "2026-12-16",
+      "services": [
+        "Apmeklējums pēc iepriekšējas pieteikšanās."
+      ]
     }
   },
   "rows_by_parent": {
@@ -954,6 +1346,30 @@
         "services": [
           "Dievnams apmeklētājiem atvērts 15. janvārī un 1. augustā. Dievkalpojuma laiku var uzzināt klosterī."
         ]
+      },
+      {
+        "id": "lv-madona-deanery",
+        "parent": "lv-daugavpils",
+        "kind": "diocese",
+        "rank": "Deanery",
+        "name": "Madona Deanery",
+        "local": "Madonas prāvestība",
+        "country": "LV",
+        "seat": "Madona",
+        "locality": "Madona",
+        "phones": [
+          "+371 29426458"
+        ],
+        "checked": "2026-12-16",
+        "contact_checked": "2026-12-16",
+        "sources": [
+          "https://eparhija.lv/o-blagochinijah/",
+          "https://eparhija.lv/hramy-eparhii/hramy-madonskogo-blagochinija/",
+          "https://eparhija.lv/pomogite-hramu-madona/"
+        ],
+        "contact_sources": [
+          "https://eparhija.lv/o-blagochinijah/"
+        ]
       }
     ],
     "lv-riga": [
@@ -978,6 +1394,112 @@
           "https://jugendstils.riga.lv/JugendstilsRiga/katedrale/"
         ],
         "address_source": "https://jugendstils.riga.lv/JugendstilsRiga/katedrale/"
+      },
+      {
+        "id": "lv-riga-peter-paul-ave-sol",
+        "parent": "lv-riga",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "name": "Church of Saints Peter and Paul at Ave Sol in Riga",
+        "local": "Rīgas Svēto Pētera un Pāvila pareizticīgo baznīca (Ave Sol)",
+        "country": "LV",
+        "seat": "Rīga",
+        "locality": "Rīga",
+        "address": [
+          "Citadeles iela 7, Ave Sol",
+          "LV-1010 Rīga"
+        ],
+        "checked": "2026-12-16",
+        "services": [
+          "Aizlūgumi reizi mēnesī pēc Latvijas Pareizticīgās Baznīcas dievkalpojumu saraksta."
+        ],
+        "sources": [
+          "https://www.pravoslavie.lv/",
+          "https://www.liveriga.com/lv/apmekle/ko-redzet/apskates-vietas/arhitektura/koncertzale-ave-sol",
+          "https://kultura.riga.lv/media/KULTURA/2025/RVP%20Kulturpolitikas%20pamatnostadnes%202025-2028.pdf#page=44"
+        ],
+        "address_source": "https://www.liveriga.com/lv/apmekle/ko-redzet/apskates-vietas/arhitektura/koncertzale-ave-sol"
+      },
+      {
+        "id": "lv-jurmala-kemeri-saints-peter-paul",
+        "parent": "lv-riga",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "name": "Church of Saints Peter and Paul in Ķemeri",
+        "local": "Svēto apustuļu Pētera un Pāvila Ķemeru pareizticīgo baznīca",
+        "country": "LV",
+        "seat": "Jūrmala",
+        "locality": "Jūrmala",
+        "address": [
+          "Katedrāles iela 1, Ķemeru parks",
+          "LV-2012 Jūrmala"
+        ],
+        "sources": [
+          "https://www.visitjurmala.lv/lv/veseliba-un-spa/ambulatorie-centri/svapustulu-petera-un-pavila-kemeru-pareizticigo-baznica/",
+          "https://www.jurmala.lv/lv/jaunums/dievkalpojumi-ziemassvetkos-1",
+          "https://www.russkije.lv/ru/lib/read/peter-paul-church-kemeri.html"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+371 67765417"
+        ],
+        "contact_sources": [
+          "https://www.visitjurmala.lv/lv/veseliba-un-spa/ambulatorie-centri/svapustulu-petera-un-pavila-kemeru-pareizticigo-baznica/"
+        ],
+        "contact_checked": "2026-12-16",
+        "address_source": "https://www.visitjurmala.lv/lv/veseliba-un-spa/ambulatorie-centri/svapustulu-petera-un-pavila-kemeru-pareizticigo-baznica/"
+      },
+      {
+        "id": "lv-valgunde-monastery-transfiguration",
+        "parent": "lv-valgunde-monastery-affiliate",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "name": "Transfiguration Church at Valgunde Monastery",
+        "local": "Valgundes klostera Kristus apskaidrošanās pareizticīgo baznīca",
+        "country": "LV",
+        "seat": "Valgunde",
+        "locality": "Valgunde",
+        "address": [
+          "Ķīšu Klosteris",
+          "Valgundes pagasts, Jelgavas novads",
+          "LV-3017"
+        ],
+        "sources": [
+          "https://visit.jelgava.lv/lv/component/k2/item/153-rigas-sv-trijadibas-sergija-sieviesu-klostera-filiale-valgundes-klosteris",
+          "https://www.vestnesis.lv/op/2023/58.15",
+          "https://bauskasdzive.lv/wp-content/uploads/2026/03/Baznicu-katalogsA-Z.pdf#page=46"
+        ],
+        "checked": "2026-12-16",
+        "services": [
+          "Apmeklējums pēc iepriekšējas pieteikšanās klosterī."
+        ],
+        "address_source": "https://bauskasdzive.lv/wp-content/uploads/2026/03/Baznicu-katalogsA-Z.pdf#page=46"
+      },
+      {
+        "id": "lv-valgunde-monastery-john-climacus",
+        "parent": "lv-valgunde-monastery-affiliate",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "name": "Church of Saint John Climacus at Valgunde Monastery",
+        "local": "Valgundes klostera Svētā Jāņa Trepnieka pareizticīgo baznīca",
+        "country": "LV",
+        "seat": "Valgunde",
+        "locality": "Valgunde",
+        "address": [
+          "Ķīšu Klosteris",
+          "Valgundes pagasts, Jelgavas novads",
+          "LV-3017"
+        ],
+        "sources": [
+          "https://visit.jelgava.lv/lv/component/k2/item/153-rigas-sv-trijadibas-sergija-sieviesu-klostera-filiale-valgundes-klosteris",
+          "https://kulturasdati.lv/lv/kulturvesturiskas-vietas/valgundes-klosteris",
+          "https://www.jelgavasnovads.lv/lv/media/204/download?attachment=#page=96"
+        ],
+        "checked": "2026-12-16",
+        "services": [
+          "Apmeklējums pēc iepriekšējas pieteikšanās klosterī."
+        ],
+        "address_source": "https://kulturasdati.lv/lv/kulturvesturiskas-vietas/valgundes-klosteris"
       }
     ]
   }

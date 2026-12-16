@@ -24,6 +24,50 @@
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
+    "pl-pol-bialystok-fasty-podwyzszenia-krzyza-swietego": {
+      "phones": [
+        "+48 85 653 18 45"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "odpiotra@o2.pl"
+      ]
+    },
+    "pl-pol-bialystok-hagia-sophia": {
+      "phones": [
+        "+48 85 676 21 73",
+        "+48 85 676 20 23"
+      ],
+      "contact_sources": [
+        "https://hagiasophia.cerkiew.pl/",
+        "https://hagiasophia.cerkiew.pl/kontakt/",
+        "https://orthodox.bialystok.pl/spis-parafii/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "hagiasophia.parafia@gmail.com"
+      ],
+      "site": "https://hagiasophia.cerkiew.pl/"
+    },
+    "pl-pol-bialystok-sw-ap-i-ewangelisty-jana-teologa": {
+      "phones": [
+        "+48 664 062 771"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiewbacieczki.pl/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "parafia@cerkiewbacieczki.pl"
+      ],
+      "site": "https://cerkiewbacieczki.pl/"
+    },
     "pl-pol-bialystok-sw-mecz-archimandryty-grzegorza": {
       "address": [
         "15-591 Białystok, ul. Milowa 35"
@@ -32,6 +76,30 @@
         "https://orthodox.bialystok.pl/ruch-sluzbowy-w-diecezji-bialostocko-gdanskiej-13/",
         "https://cerkiew.pl/polska/powstala-parafia-sw-grzegorza-peradze-w-bialymstoku",
         "https://cerkiew.pl/ogloszenia/pielgrzymka-z-bialegostoku-do-wilna-8-10-maja"
+      ]
+    },
+    "pl-pol-bialystok-sw-mikolaja": {
+      "phones": [
+        "+48 85 742 07 80"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://soborbialystok.pl/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "kancelaria@soborbialystok.pl"
+      ],
+      "site": "https://soborbialystok.pl/",
+      "address": [
+        "15-424 Białystok, ul. Lipowa 15",
+        "15-419 Białystok, ul. Świętego Mikołaja 4A (kancelaria parafialna)"
+      ],
+      "sources": [
+        "https://szlaki.bialystok.pl/swiatyn/",
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
     "pl-pol-bialystok-sw-proroka-eliasza": {
@@ -59,6 +127,60 @@
       ],
       "contact_checked": "2026-12-16"
     },
+    "pl-pol-bialystok-sw-wielkiego-mecz-jerzego": {
+      "phones": [
+        "+48 728 728 660",
+        "+48 600 287 654"
+      ],
+      "contact_sources": [
+        "https://parafia-swietego-jerzego.pl/kontakt/",
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "o.grzegorz@interia.pl"
+      ],
+      "site": "https://parafia-swietego-jerzego.pl/",
+      "address": [
+        "15-338 Białystok, ul. Pułaskiego 36"
+      ],
+      "sources": [
+        "https://parafia-swietego-jerzego.pl/kontakt/",
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-bialystok-swietego-ducha": {
+      "phones": [
+        "+48 85 653 28 54"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://swietegoducha.cerkiew.pl/kontakt/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "parafia.antoniuk@wp.pl"
+      ],
+      "site": "https://swietegoducha.cerkiew.pl/"
+    },
+    "pl-pol-bialystok-wszystkich-swietych": {
+      "phones": [
+        "+48 85 675 18 98"
+      ],
+      "contact_sources": [
+        "https://cerkiew.wygoda.org/",
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "parafia@wygoda.org"
+      ],
+      "site": "https://cerkiew.wygoda.org/"
+    },
     "pl-pol-bialystok-zascianki-sw-wielkiego-mecz-pantelejmona": {
       "phones": [
         "+48 85 741 85 77",
@@ -73,6 +195,37 @@
         "https://cerkiew.pl/parafie/parafia-sw-meczennika-pantelejmona-w-zasciankach"
       ],
       "contact_checked": "2026-12-16"
+    },
+    "pl-pol-bialystok-zasniecia-nmp": {
+      "phones": [
+        "+48 85 664 33 45"
+      ],
+      "contact_sources": [
+        "https://cerkiew-starosielce.pl/kontakt/",
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "ppstarosielce@onet.pl"
+      ],
+      "site": "https://cerkiew-starosielce.pl/"
+    },
+    "pl-pol-bialystok-zmartwychwstania-panskiego": {
+      "phones": [
+        "+48 85 661 47 85",
+        "+48 512 467 124"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://woskresienska.pl/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "parafia.sloneczny@gmail.com"
+      ],
+      "site": "https://woskresienska.pl/"
     },
     "pl-pol-braniewo-przemienienia-panskiego": {
       "phones": [
@@ -89,6 +242,30 @@
         "leonczukwitalis@gmail.com"
       ],
       "site": "https://www.cerkiewbraniewo.pl/"
+    },
+    "pl-pol-choroszcz-opieki-matki-bozej": {
+      "phones": [
+        "+48 85 719 14 52"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "ksanbo@o2.pl"
+      ]
+    },
+    "pl-pol-czarna-bialostocka-sw-sw-niewiast-miro-niosacych": {
+      "phones": [
+        "+48 85 307 08 77"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://orthodox.bialystok.pl/swietych-niewiast-niosacych-wonnosci-w-czarnej-bialostockiej/"
+      ],
+      "contact_checked": "2026-12-16"
     },
     "pl-pol-dabrowa-bialostocka-sw-ap-i-ewangelisty-jana-teologa": {
       "phones": [
@@ -131,6 +308,22 @@
         "cerkiew.elk@gmail.com"
       ],
       "site": "https://cerkiew.elk.pl/"
+    },
+    "pl-pol-gdansk-sw-mikolaja": {
+      "phones": [
+        "+48 577 281 777",
+        "+48 58 341 95 30"
+      ],
+      "contact_sources": [
+        "https://cerkiew-gdansk.pl/kontakt_mapa/",
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "dorofiejj@op.pl"
+      ],
+      "site": "https://cerkiew-gdansk.pl/"
     },
     "pl-pol-gizycko-sw-anny": {
       "phones": [
@@ -260,6 +453,21 @@
         "https://orthodox.olsztyn.pl/dekanat.html"
       ],
       "contact_checked": "2026-12-16"
+    },
+    "pl-pol-kozany-podwyzszenia-krzyza-panskiego": {
+      "phones": [
+        "+48 85 719 67 53"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://kozany.cerkiew.pl/?page_id=75"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "janekkojlo@wp.pl"
+      ],
+      "site": "https://kozany.cerkiew.pl/"
     },
     "pl-pol-krolowy-most-sw-anny": {
       "phones": [
@@ -539,6 +747,72 @@
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ]
     },
+    "pl-pol-suprasl-annunciation-john-monastery": {
+      "phones": [
+        "+48 85 718 37 80"
+      ],
+      "emails": [
+        "monasternmp@gmail.com"
+      ],
+      "site": "https://monaster-suprasl.pl/",
+      "contact_sources": [
+        "https://monaster-suprasl.pl/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://www.cyril-methodius.eu/suprasl-orthodox-monastery/"
+      ],
+      "contact_checked": "2026-12-16"
+    },
+    "pl-pol-suprasl-zwiastowania-nmp": {
+      "phones": [
+        "+48 85 718 37 80"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://monaster-suprasl.pl/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "monasternmp@gmail.com"
+      ],
+      "site": "https://monaster-suprasl.pl/"
+    },
+    "pl-pol-suwalki-wszystkich-swietych": {
+      "phones": [
+        "+48 607 870 067"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://www.cerkiew-sokolka.pl/parafia-w-suwalkach.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "cerkiew.suwalki@gmail.com"
+      ],
+      "address": [
+        "16-400 Suwałki, ul. Zarzecze 6"
+      ],
+      "sources": [
+        "https://www.cerkiew-sokolka.pl/parafia-w-suwalkach.html",
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-topilec-sw-mikolaja-cudotworcy": {
+      "phones": [
+        "+48 85 650 44 29"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.pl/parafie/parafia-prawoslawna-pw-sw-mikolaja-cudotworcy-w-topilcu"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "jajozwik@gmail.com"
+      ]
+    },
     "pl-pol-topolany-przemienienia-panskiego": {
       "phones": [
         "+48 698 886 123",
@@ -549,6 +823,19 @@
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
       ],
       "contact_checked": "2026-12-16"
+    },
+    "pl-pol-wasilkow-sw-sw-apostolow-piotra-i-pawla": {
+      "phones": [
+        "+48 85 718 55 71"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "parafia.wasilkow@onet.eu"
+      ]
     },
     "pl-pol-wegorzewo-sw-sw-apostolow-piotra-i-pawla": {
       "phones": [
@@ -609,6 +896,20 @@
       "contact_checked": "2026-12-16",
       "emails": [
         "wojnowo@onet.eu"
+      ]
+    },
+    "pl-pol-zabludow-zasniecia-nmp": {
+      "phones": [
+        "+48 85 718 81 97"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.pl/parafie/parafia-zasniecia-najswietszej-maryi-panny-w-zabludowie"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "miroslaw61@wp.pl"
       ]
     }
   },
@@ -763,6 +1064,177 @@
           "https://cerkiew.pl/polska/pielgrzymka-bractwa-trzech-swietych-hierarchow-do-jalowki",
           "https://pcr.uwb.edu.pl/BKWP/files/BKWP_2000_6_024.pdf#page=2",
           "https://www.openstreetmap.org/way/885689823"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-siderka-nativity-of-saint-john-the-baptist",
+        "parent": "pl-pol-jaczno-zmartwychwstania-panskiego",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "name": "Church of the Nativity of Saint John the Baptist",
+        "local": "Cerkiew filialna Narodzenia św. Jana Chrzciciela",
+        "country": "PL",
+        "seat": "Siderka",
+        "address": [
+          "Siderka, cmentarz prawosławny, gm. Sidra (53.58164, 23.46285)"
+        ],
+        "sources": [
+          "https://www.cerkiew-sokolka.pl/parafia-w-jacznie.html",
+          "https://www.gov.pl/attachment/7e1f0415-e339-4782-b183-81accc8a3c78#page=94",
+          "https://www.openstreetmap.org/way/495051808"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-jaczno-holy-myrrhbearers-cemetery-chapel",
+        "parent": "pl-pol-jaczno-zmartwychwstania-panskiego",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Holy Myrrhbearers Cemetery Chapel",
+        "local": "Kaplica cmentarna Świętych Niewiast Niosących Wonności",
+        "country": "PL",
+        "seat": "Jaczno",
+        "address": [
+          "Jaczno, cmentarz prawosławny (53.65035, 23.43241)"
+        ],
+        "sources": [
+          "https://www.cerkiew-sokolka.pl/parafia-w-jacznie.html",
+          "https://orthodox.bialystok.pl/poswiecenie-kaplicy-sww-niewiast-niosacych-wonnosci-w-jacznie/",
+          "https://www.openstreetmap.org/way/1004276897"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-krynki-saint-anthony-the-great-cemetery-chapel",
+        "parent": "pl-pol-krynki-narodzenia-nmp",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Saint Anthony the Great Cemetery Chapel",
+        "local": "Kaplica cmentarna św. Antoniego Wielkiego",
+        "country": "PL",
+        "seat": "Krynki",
+        "address": [
+          "16-120 Krynki, ul. Grodzieńska, cmentarz prawosławny (53.27017, 23.77945)"
+        ],
+        "sources": [
+          "https://www.cerkiew-sokolka.pl/parafia-w-krynkach.html",
+          "https://cerkiew.pl/polska/jubileusz-cerkwi-narodzenia-bogurodzicy-w-krynkach",
+          "https://www.openstreetmap.org/way/422531188"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-ozierany-wielkie-deposition-of-the-robe-of-the-mother-of-god",
+        "parent": "pl-pol-krynki-narodzenia-nmp",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "name": "Church of the Deposition of the Robe of the Mother of God",
+        "local": "Cerkiew filialna Położenia Ryzy Matki Bożej",
+        "country": "PL",
+        "seat": "Ozierany Wielkie",
+        "address": [
+          "16-120 Ozierany Wielkie, cmentarz prawosławny, gm. Krynki (53.21220, 23.82968)"
+        ],
+        "sources": [
+          "https://www.cerkiew-sokolka.pl/parafia-w-krynkach.html",
+          "https://isokolka.eu/krynki/34499-procesja-przeszla-wsrod-pol-proboszcz-pozegnal-sie-z-parafianami-foto",
+          "https://www.openstreetmap.org/way/789188941"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-jurowlany-saints-boris-and-gleb-cemetery-chapel",
+        "parent": "pl-pol-jurowlany-sw-jerzego",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Saints Boris and Gleb Cemetery Chapel",
+        "local": "Kaplica cmentarna Świętych Męczenników Borysa i Gleba",
+        "country": "PL",
+        "seat": "Jurowlany",
+        "address": [
+          "Jurowlany, cmentarz prawosławny (53.32311, 23.76652)"
+        ],
+        "sources": [
+          "https://www.cerkiew-sokolka.pl/parafia-w-jurowlanach.html",
+          "https://zabytek.pl/pl/obiekty/jurowlany-cerkiew-prawoslawna-cmentarna-pw-ss-meczennikow-bor",
+          "https://www.openstreetmap.org/way/512595183"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-sokolka-saint-paula-cemetery-chapel",
+        "parent": "pl-pol-sokolka-sw-aleksandra-newskiego",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Saint Paula the Martyr Cemetery Chapel",
+        "local": "Kaplica cmentarna św. Męczennicy Pawły",
+        "country": "PL",
+        "seat": "Sokółka",
+        "address": [
+          "16-100 Sokółka, ul. Mariańska, cmentarz prawosławny (53.412056, 23.505944)"
+        ],
+        "sources": [
+          "https://www.cerkiew-sokolka.pl/parafia-w-sokolce.html",
+          "https://zabytek.pl/pl/obiekty/kaplica-cmentarna-pw-sw-meczennicy-pawly-945968",
+          "https://mmsokolka.pl/przewodnik/kaplica-sw-pawly-w-sokolce"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-nowowola-all-saints-cemetery-chapel",
+        "parent": "pl-pol-sokolka-sw-aleksandra-newskiego",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "All Saints Cemetery Chapel",
+        "local": "Kaplica cmentarna Wszystkich Świętych",
+        "country": "PL",
+        "seat": "Nowowola",
+        "address": [
+          "Nowowola, cmentarz prawosławny, gm. Janów (53.48732, 23.38531)"
+        ],
+        "sources": [
+          "https://www.cerkiew-sokolka.pl/parafia-w-sokolce.html",
+          "https://dialogpokolen.uw.edu.pl/wp-content/uploads/2024/07/Dialog-pokolen.-Podlasie-powiat-Sokolka-2019.pdf#page=330",
+          "https://www.ecmentarze.pl/cmentarze/cmentarz-prawoslawny-w-nowowoli-nowowola"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-ostrow-polnocny-saint-vladimir-cemetery-chapel",
+        "parent": "pl-pol-ostrow-pln-zasniecia-nmp",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Saint Vladimir the Great Cemetery Chapel",
+        "local": "Kaplica cmentarna św. Włodzimierza Wielkiego",
+        "country": "PL",
+        "seat": "Ostrów Północny",
+        "address": [
+          "Ostrów Północny, cmentarz prawosławny (53.26697, 23.69352)"
+        ],
+        "sources": [
+          "https://www.cerkiew-sokolka.pl/parafia-w-ostrowiu-polnocnym.html",
+          "https://www.cerkiew-sokolka.pl/wspomnienie-sw-wlodzimierza-w-ostrowiu-polnocnym,1144.html",
+          "https://www.openstreetmap.org/way/789173769"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-stara-grzybowszczyzna-nativity-of-saint-john-the-baptist",
+        "parent": "pl-pol-ostrow-pln-zasniecia-nmp",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "name": "Church of the Nativity of Saint John the Baptist",
+        "local": "Cerkiew filialna Narodzenia św. Jana Chrzciciela",
+        "country": "PL",
+        "seat": "Stara Grzybowszczyzna",
+        "address": [
+          "Stara Grzybowszczyzna, gm. Krynki (53.21367, 23.70156)"
+        ],
+        "sources": [
+          "https://www.cerkiew-sokolka.pl/parafia-w-ostrowiu-polnocnym.html",
+          "https://zabytek.pl/pl/obiekty/g-227131",
+          "https://www.openstreetmap.org/way/238562272"
         ],
         "checked": "2026-12-16"
       }

@@ -9,6 +9,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "directory"
+CONTACTS = json.loads(Path(__file__).with_name(
+    "directory_estonia_contacts.json").read_text(encoding="utf-8"))
 CHECKED = "2026-11-14"
 EAOK = "https://www.eoc.ee/"
 EOKK = "https://et.orthodox.ee/parishes/"
@@ -371,6 +373,10 @@ def clean(row):
 
 def build():
     source_rows = eaok_rows() + ekok_rows()
+    if CONTACTS.keys() - {row["id"] for row in source_rows}:
+        raise ValueError("Estonia contact review references unknown locations")
+    for row in source_rows:
+        row.update(CONTACTS.get(row["id"], {}))
     source_ids = {row["id"] for row in source_rows + DIRECT_RUSSIA_ROWS}
     name_ids = set(ENGLISH_NAMES)
     if source_ids != name_ids:

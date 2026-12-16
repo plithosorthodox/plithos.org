@@ -1237,8 +1237,8 @@ def build():
             "country": "LV",
             "rows": rows,
         }
-    if sum(len(payload["rows"]) for payload in payloads.values()) != 137:
-        raise ValueError("Latvia must publish exactly 137 branch rows")
+    if sum(len(payload["rows"]) for payload in payloads.values()) != 142:
+        raise ValueError("Latvia must publish exactly 142 branch rows")
     return payloads
 
 

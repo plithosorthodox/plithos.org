@@ -96,5 +96,38 @@
         "https://rpsc.ru/"
       ]
     }
-  ]
+  ],
+  "contact_review": {
+    "checked": "2026-12-16",
+    "official_rows_read": 113,
+    "updated_rows": 104,
+    "fields": {
+      "phones": 100,
+      "emails": 61,
+      "site": 6,
+      "address": 6
+    },
+    "sources": [
+      "https://www.eoc.ee/",
+      "https://et.orthodox.ee/parishes/"
+    ],
+    "no_selectable_contact_or_address": {
+      "ee-eaok-parsama-puha-innokenti-kogudus": "https://www.eoc.ee/kogudus/parsama-puha-innokenti-kogudus/",
+      "ee-eaok-tallinn-puha-georgi": "https://www.eoc.ee/kogudus/1973-2/",
+      "ee-eaok-voopsu-puha-nikolai-kogudus": "https://www.eoc.ee/kogudus/voopsu-puha-nikolai-kogudus/",
+      "ee-eaok-rapina-puha-sakariase-ja-elisabeti-kogudus": "https://www.eoc.ee/kogudus/rapina-puha-sakariase-ja-elisabeti-kogudus/",
+      "ee-eaok-mehikoorma-issandamuutmise-kogudus": "https://www.eoc.ee/kogudus/mehikoorma-issandamuutmise-kogudus/",
+      "ee-ekok-hram-v-chest-svyashhennomuchenikov-aleksandra-i-dimitriya-presviterov-narvskih-narva": "https://et.orthodox.ee/parishes/hram-v-chest-svyashhennomuchenikov-aleksandra-i-dimitriya-presviterov-narvskih-narva/",
+      "ee-ekok-hram-v-chest-svyatyh-pravednyh-simeona-bogopriimcza-i-anny-prorochiczy-v-dome-popecheniya-narva": "https://et.orthodox.ee/parishes/hram-v-chest-svyatyh-pravednyh-simeona-bogopriimcza-i-anny-prorochiczy-v-dome-popecheniya-narva/",
+      "ee-ekok-hram-v-chest-svyashhennomuchenika-ioanna-kochurova-narva": "https://et.orthodox.ee/parishes/hram-v-chest-svyashhennomuchenika-ioanna-kochurova-narva/",
+      "ee-ekok-hram-kazanskoj-ikony-bozhiej-materi-narva-jyesuu": "https://et.orthodox.ee/parishes/hram-kazanskoj-ikony-bozhiej-materi-narva-jyesuu/"
+    },
+    "notes": [
+      "Use clergy numbers and email where the church publishes them for the listed parish.",
+      "Preserve separate lines for distinct parish contacts on the same source card.",
+      "The Narva cathedral profile links a domain that answers with a diocesan website and no matching secure certificate. Do not use it as the cathedral website.",
+      "The Mustvee site candidate did not resolve during checks. Leave its independent site field as recorded.",
+      "Two offices and directly governed bodies are outside this parish-scale roster review."
+    ]
+  }
 }
