@@ -59,7 +59,76 @@
         }
       ],
       "scope": "ROCOR Diocese of Great Britain and Western Europe",
-      "published": 13
+      "published": 15,
+      "supplemental_review": [
+        {
+          "place": "Kazan Icon parish, Cardiff / Rhydyfelin",
+          "status": "new",
+          "sources": [
+            "https://russianorthodoxchurchcardiff.com/",
+            "https://orthodox-europe.org/content/cardiff-parish-new-building-purchased/",
+            "https://russianorthodoxchurchcardiff.com/parish-news-30-november"
+          ],
+          "decision": "Parish home and diary confirm regular worship at its permanent Rhydyfelin building. The diary reports blessing of the building, Vespers and the first Sunday Liturgy. Older St Philip Church wording persists in the 2026 diocesan PDF, the main services page and the Llanelli website. Cardiff remains part of its body designation and Pontypridd is the address locality."
+        },
+        {
+          "place": "St David and St Nicholas, Llanelli",
+          "status": "new",
+          "sources": [
+            "https://orthodoxchurch.co.uk/",
+            "https://orthodoxchurch.co.uk/services",
+            "https://orthodoxchurch.co.uk/clergy-orthodox-church-swansea-llanell",
+            "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=6"
+          ],
+          "decision": "The mission lists its exact recurring public chapel location on its own service page and its clergy as public contacts. The diocesan PDF confirms the chapel address and contains a typographical error in the published email. Use the parish contact page email."
+        },
+        {
+          "place": "Holy Prince Vladimir, Cheltenham",
+          "status": "existing patch",
+          "sources": [
+            "https://russianchurchcheltenham.org.uk/",
+            "https://russianchurchcheltenham.org.uk/services",
+            "https://russianchurchcheltenham.org.uk/clergy-orthodox-church-cheltenham",
+            "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=3"
+          ],
+          "decision": "The parish and diocesan directory agree on the ongoing Prestbury United Reformed Church location. The parish itself supplies the second serving priest phone and current email, and gives 2013 as establishment. The Cardiff services listing differs in its postcode suffix, so the Cheltenham and diocesan sources control."
+        },
+        {
+          "place": "St Aldhelm mission, Warminster",
+          "status": "existing patch",
+          "sources": [
+            "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=3",
+            "https://russianorthodoxchurchcardiff.com/orthodox-church-services-cardiff",
+            "https://russianorthodoxchurchcardiff.com/today-in-warminster"
+          ],
+          "decision": "Public schedule confirms that its clergy still serve at St Lawrence Chapel, High Street, and style it as a mission parish of both Sts Birinus and Aldhelm. The diocesan name and registered ID remain the stable identity."
+        }
+      ],
+      "supplemental_holds": [
+        {
+          "place": "Swansea, St David and St Nicholas mission venue",
+          "sources": [
+            "https://orthodoxchurch.co.uk/",
+            "https://orthodoxchurch.co.uk/services",
+            "https://russianorthodoxchurchcardiff.com/blog-orthodox-church-cardiff/page/89",
+            "https://orthodox-world.org/en/i/26941/united-kingdom/carmarthenshire/llanelli/mission/parish-of-st-david-and-st-nicholas"
+          ],
+          "last_exact_public_venue": [
+            "Vivian Hall",
+            "82 Mumbles Road",
+            "Blackpill, Swansea",
+            "SA3 5AS"
+          ],
+          "reason": "The Cardiff parish announced an intended recurring Swansea site in 2021. The newest services page for the mission lists only the Llanelli chapel and the diocesan 2026 list publishes only Llanelli. The third-party two-location listing provides no current dated Swansea venue proof. Treat as a potential second site, never a second parish."
+        },
+        {
+          "place": "Bath mission work",
+          "sources": [
+            "https://orthodox-europe.org/content/cardiff-parish-new-building-purchased/"
+          ],
+          "reason": "The diocese reports new missionary work in October 2026. No recurring public worship address or separate parish designation was established. The established St John of Kronstadt community belongs to the Ecumenical Patriarchate, so its address cannot be reused."
+        }
+      ]
     },
     "sr-britain-scandinavia": {
       "sources": [
@@ -1343,6 +1412,59 @@
           ]
         }
       ]
+    },
+    "ru-archdiocese-western-europe-great-britain-ireland": {
+      "parent": "ru-archdiocese-western-europe",
+      "published": 8,
+      "roster_total": 8,
+      "sources": [
+        "https://archeveche.eu/en/lieu-type/deanery-of-great-britain/",
+        "https://archeveche.eu/en/annuaires/hieromonk-augustine-mcbeth/",
+        "https://www.orthodoxcardiff.com/about-the-archdiocese"
+      ],
+      "office": "No separate deanery address is published. The official directory names the deanery's bishop and publishes his contacts.",
+      "rostered_bodies_published": 7,
+      "held": [
+        {
+          "name": "Parish of St Edward the Confessor, the King of England, and St Parascheva of Jassy",
+          "seat": "Liverpool",
+          "reason": "The archdiocesan page prints a Liverpool address and clergy contact. The address is documented as a residential letting, the same contact is named in an Antiochian deposition notice, and recent parish material still addresses Antioch as its own authority. Confirm an active public worship venue and whether a transfer was officially accepted.",
+          "sources": [
+            "https://archeveche.eu/en/lieux/parish-of-st-edward-the-confessor-the-king-of-england-and-st-parascheva-of-jassy/",
+            "https://www.suttonkersh.co.uk/auction_details/107/81.pdf#page=1",
+            "https://yorkorthodox.org/documents/Deposition%20from%20Priesthood%20Matei%20Vulcanescu.pdf#page=1",
+            "https://www.pazaortodoxiei.ro/2026/07/25/sesizare-adresata-sinodului-bisericii-ortodoxe-a-antiohiei-de-parintele-matei-vulcanescu-si-parohia-sf-edward-martirul-si-sf-paraskevi-romana/"
+          ]
+        }
+      ],
+      "venue_notes": [
+        {
+          "id": "gb-rue-daru-cardiff-theodore-and-teilo",
+          "detail": "Current parish worship remains at Conway Road Methodist Church. In early 2026 the parish purchased its new temple in Abercarn and is fitting it out. Track relocation before changing the address.",
+          "sources": [
+            "https://www.orthodoxcardiff.com/",
+            "https://www.orthodoxcardiff.com/ournewbuilding"
+          ]
+        },
+        {
+          "id": "gb-rue-daru-glasgow-archangel-gabriel",
+          "detail": "The parish website also names a Sunday location at 72 Charlotte Street, Glasgow G1 5DW. The archdiocesan record and parish site identify the weekday crypt chapel as the principal chapel. The two venues serve one parish.",
+          "sources": [
+            "https://glasgoworthodox.org/",
+            "https://archeveche.eu/en/lieux/saint-archangel-gabriel-parish/"
+          ]
+        }
+      ]
     }
+  },
+  "orthodox_church_of_ukraine_review": {
+    "scope": "Church authority for Ukrainian Orthodox worship bodies in Great Britain.",
+    "result": "The Ecumenical Patriarchate lists the London Holy Protection parish under Thyateira, and Thyateira documents the OCU clergy loan. The visit of the OCU primate to the Acton cathedral was arranged with the diaspora jurisdiction. No separately governed OCU worship body was verified.",
+    "sources": [
+      "https://ec-patr.org/en/14/01/00/00/patriarchal-and-synodal-tomos-for-the-bestowal-of/",
+      "https://www.thyateira.org.uk/news/announcements/ukrainian-orthodox-parishes-established-2/",
+      "https://ec-patr.org/entities/iera-arxiepiskopi-thyateiron-megalis-vretanias/",
+      "https://www.pomisna.info/uk/vsi-novyny/predstoyatel-ptsu-vidvidav-ukrayinsku-pravoslavnu-gromadu-v-londoni/"
+    ]
   }
 }

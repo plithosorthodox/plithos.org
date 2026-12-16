@@ -924,6 +924,7 @@ NAMES = {
     "ru-exarchate-south-east-asia": u"Patriarchal Exarchate of South-East Asia",
     "ru-district-kazakhstan": u"Metropolitan District in the Republic of Kazakhstan",
     "ru-district-central-asia": u"Central Asian Metropolitan District",
+    "ru-archdiocese-western-europe-great-britain-ireland": u"Deanery of Great Britain and Ireland",
     "ru-archdiocese-western-europe": u"Archdiocese of Orthodox Churches of Russian Tradition in Western Europe",
     "ru-patriarchal-parishes-canada": u"The Patriarchal Parishes in Canada",
     # -- names: balkans

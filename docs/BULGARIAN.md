@@ -285,6 +285,12 @@ The [archive's machine transcription](https://archive.org/details/BULBNT_DBS_HS)
 misreads the historic type. A checked transcription of the whole edition
 is needed before it can be used here.
 
+Google Books lists a [public-domain scan of the 1925 Synodal Bible](https://books.google.com/books?id=pq0998lqNnYC&printsec=frontcover).
+The [Shumen University catalogue](https://eclipse.shu.bg/catalog/view/96KVC7ZX8CA)
+independently identifies the edition. The available download routes have
+not yet yielded a complete file for inspection. Verify all 27 New Testament
+books against the printed pages before publishing a transcription.
+
 The [Bulgarian Bible Society's digital Synodal edition](https://classic.biblegateway.com/versions/Bulgarian-Orthodox-Bible-BOB/)
 carries its 2016 copyright notice. The [1914 Tsarigrad text at Apostolic Codex](https://apostoliccodex.com/scripture/bulgarian-tsarigrad-nt)
 matches all 7,957 verses of the
