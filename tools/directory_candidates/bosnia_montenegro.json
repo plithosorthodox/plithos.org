@@ -3305,6 +3305,71 @@
         "decision": "Retain the public Majevac landline. Hold the shared clergy mobile while the current parallel assignment is checked.",
         "source": "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-derventsko/majevacka"
       }
+    },
+    "ba-zvornik-tuzla-derventa-venues": {
+      "v": 1,
+      "country": "BA",
+      "checked": "2026-12-16",
+      "scope": "Derventa Deanery rural worship sites and venue contacts",
+      "summary": {
+        "new_venues": 1,
+        "existing_rows_enriched": 60,
+        "new_phones": 2,
+        "new_emails": 1
+      },
+      "decisions": [
+        "The diocese's detailed filial pages supply dedications and distinguish chapels, cemetery chapels, and churches. General eparchy header contacts are excluded. Separate parish contact fields remain attached to their own offices.",
+        "Čardak Memorial Chapel has its own published contact, which differs from the Second Dormition Cathedral Parish contact.",
+        "The existing Polje site row is the Saints Peter and Paul Church. Its exact filial profile describes a separate Saint Demetrius Church, consecrated in 2017, with ongoing worship confirmed locally in 2024.",
+        "The Holy Cross cemetery chapel and Saint Paraskeva Church in Agići are separate venues. Local reporting in 2024 and 2025 establishes that Saint Paraskeva Church has been consecrated and hosts services despite an older construction note still published on its diocesan detail page.",
+        "The modern and older Prophet Elijah cemetery chapels in Vinska are distinct consecrated structures. Existing stable IDs preserve both.",
+        "Donji Detlak's Prophet Elijah Monastery and the Paraskeva Church of Gornji Detlak are in distinct settlements.",
+        "The eparchy gives a distinct monastery contact for Saint Matrona in Ritešić, where it lists a superior and ongoing church construction. The already-published monastery body was retained at its eparchy parent. Its precise deanery placement and current visitor arrangements require further evidence."
+      ],
+      "held": [
+        {
+          "lead": "New Holy Unmercenaries Cosmas and Damian Church in Polje",
+          "reason": "An official church report establishes a separate foundation in 2021. Completion and public worship were not confirmed in this pass."
+        }
+      ]
+    },
+    "ba-zvornik-tuzla-doboj-contacts": {
+      "v": 1,
+      "country": "BA",
+      "checked": "2026-12-16",
+      "scope": "Doboj Deanery of the Eparchy of Zvornik and Tuzla, original parish rosters and contacts",
+      "summary": {
+        "deaneries_added": 1,
+        "parishes_added": 1,
+        "existing_parish_updates": 27,
+        "existing_other_updates": 5,
+        "distinct_phones": 38,
+        "distinct_emails": 23
+      },
+      "primary_sources": [
+        "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko"
+      ],
+      "decisions": [
+        "The live diocesan roster links 28 parish entries. Its historical summary still counts 27. The eparchy states its Fifth Saints Peter and Paul Parish was founded July 24, 2026. Add the parish body at the existing Saints Peter and Paul worship complex without another physical church row.",
+        "Stanari's live headings, independently confirmed by the current roster, designate Resurrection as First and Saint Paraskeva as Second. The two URL slugs and legacy directory entries retain the older, opposite numbers. Existing stable IDs match by dedication. Separate churches are unchanged.",
+        "Bočinja and Rakovac share their published administrator's office and contact with Maglaj. Donja Paležnica shares its published administrator with Kožuhe. The seat field distinguishes their parish localities and the address field records the stated office.",
+        "The Nov. 2026 Majevac and July 2026 Doboj Fifth profiles list the same public mobile for Nikola Janjušić. The Derventa packet holds it on the former entry pending evidence of concurrent assignment.",
+        "Individual parish and monastery pages are diocesan, with no parish-owned website confirmed in this first pass."
+      ],
+      "held": [
+        {
+          "lead": "Striježevica Parish email",
+          "reason": "Published with Cyrillic homoglyphs in the email local part. No corroborating valid mailbox spelling found."
+        },
+        {
+          "lead": "Velika Bukovica Second mobile",
+          "reason": "Official record currently displays only the initial +387 6. The complete landline is included."
+        },
+        {
+          "lead": "Numbered addresses listed only as the priest's address",
+          "reason": "Withheld when not independently identified as an office or church. If a separate parish street differs from a shared church street it remains unassigned in this packet."
+        }
+      ]
     }
   }
 }

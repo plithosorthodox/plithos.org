@@ -9059,6 +9059,64 @@ ROWS['sr-zvornik-tuzla'][0:0] = [
     },
 ]
 
+ROWS['sr-zvornik-tuzla'].extend([
+    {
+        'id': 'ba-sr-zt-derventa-polje-demetrius',
+        'parent': 'ba-sr-zt-parish-149',
+        'kind': 'parish',
+        'rank': 'Church',
+        'name': 'Saint Demetrius Church in Polje',
+        'local': 'Храм Светог великомученика Димитрија у Пољу',
+        'seat': 'Polje, Derventa',
+        'country': 'BA',
+        'sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/luzanska/filijalni-hram-polje',
+         'https://derventskilist.net/wp-content/uploads/2024/11/2921.pdf#page=9'],
+        'checked': '2026-12-16',
+    },
+])
+
+ROWS['sr-zvornik-tuzla'][0:0] = [
+    {
+        'id': 'ba-sr-zt-doboj-deanery',
+        'parent': 'sr-zvornik-tuzla',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'country': 'BA',
+        'name': 'Doboj Deanery',
+        'local': 'Архијерејско намјесништво добојско',
+        'seat': 'Doboj',
+        'address': ['Krnjinskih srpskih brigada bb', '74000 Doboj', 'Bosnia and Herzegovina'],
+        'sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko',
+         'https://www.eparhijazt.com/eparhija/namjesnistva'],
+        'checked': '2026-12-16',
+        'phones': ['+387 65 549 779', '+387 53 241 678'],
+        'emails': ['mirkonikolic001@gmail.com'],
+        'contact_sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko'],
+        'contact_checked': '2026-12-16',
+    },
+]
+
+ROWS['sr-zvornik-tuzla'].extend([
+    {
+        'id': 'ba-sr-zt-doboj-peter-paul-fifth-parish',
+        'country': 'BA',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'founded': '2026',
+        'parent': 'ba-sr-zt-doboj-deanery',
+        'name': 'Doboj Fifth Parish of Saints Peter and Paul',
+        'local': 'Добој - Храм св. ап. Петра и Павла 5. парохија',
+        'seat': 'Doboj',
+        'address': ['Krnjinskih srpskih brigada bb', '74000 Doboj', 'Bosnia and Herzegovina'],
+        'sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/doboj-hram-sv-ap-petra-i-pavla-5-parohija'],
+        'checked': '2026-12-16',
+        'phones': ['+387 66 700 997', '+387 53 241 678'],
+        'emails': ['nikolajanjusic@gmail.com'],
+        'contact_sources': ['https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-dobojsko/doboj-hram-sv-ap-petra-i-pavla-5-parohija'],
+        'contact_checked': '2026-12-16',
+    },
+])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_bosnia_montenegro_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -9087,7 +9145,7 @@ EXPECTED = {
     "sr-milesevo": 19,
     "sr-montenegro-littoral": 189,
     "sr-zahumlje-herzegovina": 96,
-    "sr-zvornik-tuzla": 608,
+    "sr-zvornik-tuzla": 611,
 }
 
 

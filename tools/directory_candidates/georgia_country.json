@@ -7,11 +7,12 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 256,
+    "total": 264,
     "contacts": 0,
     "ge-zugdidi": 50,
     "ge-poti": 13,
-    "ge-nikortsminda": 6
+    "ge-nikortsminda": 6,
+    "ge-khoni": 8
   },
   "candidates": [
     {
@@ -291,6 +292,49 @@
           "place": "Ghari",
           "name": "Holy Archangels Church",
           "evidence": "The ownership and history record at https://mematiane.ge/church.php?id=1616 is distinct from Oni city's venue but needs current worship evidence."
+        }
+      ]
+    },
+    "ge-khoni": {
+      "v": 1,
+      "parent": "ge-khoni",
+      "checked": "2026-12-16",
+      "packets": [
+        "ge-khoni-first-ready.json"
+      ],
+      "authority": "https://patriarchate.ge/news/1515",
+      "scope": "First eight distinct Khoni and Samtredia venues. The Patriarchate inventory combines churches already operating with construction projects. Current October 2026 patriarchal reporting gives about 85 built or under construction in the eparchy, without listing active places by name. Match locally and do not convert the full count into active worship sites.",
+      "contacts": "The first-party institutional block at patriarchate.ge/news/168 prints the address, fixed line and mobile in connection with the cathedral and eparchy, separate from the biography. Preserve both as printed on the eparchy row only. Read from the current online listing, with no test calls. The 2005 monastery guide independently confirms the location but has an obsolete differently printed number, excluded.",
+      "notes": [
+        {
+          "venue": "ge-khoni-khoni-st-george-cathedral",
+          "evidence": "Civil regional authority confirms the current cathedral of Saint George. The Patriarchate lists its exact Solomon II Street address, separate from biographies. Do not transfer the eparchy's phones to the cathedral or convent without a separately identified parish line."
+        },
+        {
+          "venue": "ge-khoni-khoni-st-sabbas-convent",
+          "evidence": "This is the episcopal-residence convent and differs from the church body of the cathedral at the same street number."
+        },
+        {
+          "venue": "ge-khoni-udzlouri-ascension-monastery",
+          "evidence": "The Patriarchate names it Udzlouri, the 2005 guide gives village Akhalbediseuli, and contemporary Locvani locates the same named monastery in Udzlouri. Keep the seat Udzlouri pending a precise church-authenticated visitor address."
+        },
+        {
+          "venue": "ge-khoni-bashi-dormition",
+          "evidence": "The one two-aisled building contains a Dormition altar and a Saint Nicholas altar. Current coverage confirms the main church. Purpose to revive a convent in the 2003 consecration report does not independently establish a separate monastic community."
+        },
+        {
+          "venue": "ge-khoni-melauri-saints-peter-paul",
+          "evidence": "MegaTV reports the place, dedication and completed August 2021 consecration directly quoting the eparchy's public account. No independent contact or postal address was recovered."
+        }
+      ],
+      "held": [
+        {
+          "place": "Samtredia city and villages",
+          "evidence": "Continue authority-level comparison. Some present map points have no current worship confirmation. The 2026 municipal budget funds the eparchy but names no individual venues in its religious-program description."
+        },
+        {
+          "place": "Khoni city and villages",
+          "evidence": "The old Patriarchate list presents duplicate or possible distinct Saint George sites in Gordi and Jikhaishi variants. Resolve exact village and active status before adding. Keep the old 2005 public phone distinct from the current Patriarchate profile."
         }
       ]
     }

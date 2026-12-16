@@ -24,9 +24,9 @@
       "total": 11
     },
     "ro-spain": {
-      "ES": 155,
+      "ES": 160,
       "PT": 18,
-      "total": 173
+      "total": 178
     },
     "ru-archdiocese-western-europe": {
       "ES": 2,
@@ -53,9 +53,9 @@
       "PT": 1,
       "total": 3
     },
-    "ES": 254,
+    "ES": 259,
     "PT": 69,
-    "total": 324,
+    "total": 329,
     "GI": 1
   },
   "candidates": [
@@ -904,6 +904,287 @@
           "es-ro-segovia",
           "es-ro-valladolid",
           "es-ro-vigo"
+        ]
+      }
+    },
+    "es-ro-vitoria-contacts-combined": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "findings": [
+        {
+          "id": "es-ro-deanery-vitoria-gasteiz",
+          "finding": "Thirteen constituent parishes named by combined canonical north and south festivals (2023 and 2026). Official administration names Fr Andrei Turea as dean. His parish is Santander but no official office seat assigned, so no invented visitor address or seat elsewhere.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4155-festival-de-colinde-in-protopopiatului-vitoria-gasteiz",
+            "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2023/270-decembrie-2023/3071-festivalul-de-colinde-bun-esti-doamne-bun-in-protopopiatul-victoria-gasteiz",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4117-sedinta-protopopiatului-vitoria-gasteiz"
+          ]
+        },
+        {
+          "id": "es-ro-aranda-de-duero",
+          "finding": "The 2026 municipal environmental licence application for Calle Montelatorre 9 and 2025 acquisition publicity do not demonstrate services have moved. Preserve existing worship address in current diocesan directory and the church contact.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4155-festival-de-colinde-in-protopopiatului-vitoria-gasteiz",
+            "https://www.diariodelaribera.net/hemeroteca/aranda/la-comunidad-ortodoxa-rumana-se-abre-camino-en-el-barrio-de-santa-catalina/",
+            "https://basilica.ro/wp-content/uploads/2025/05/Revista-BDS-aprilie-2025.pdf#page=101"
+          ]
+        },
+        {
+          "id": "es-ro-calahorra",
+          "finding": "Municipal land use record confirms the diocesan parcel identifier is for Orthodox St Spyridon worship. The separate Romanian Greek-Catholic St Nicholas congregation has its own rites and address.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://calahorra.es/wp-content/uploads/01-2025-JGL-ORD_13_enero_CONVOCATORIA.pdf",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4155-festival-de-colinde-in-protopopiatului-vitoria-gasteiz",
+            "https://www.egco.ro/2026/12/10/hramul-parohiei-din-calahorra-la-rioja-spania/"
+          ]
+        },
+        {
+          "id": "es-ro-bilbao",
+          "finding": "The official current Romanian worship site in Derio and local Bilbao naming refer to one same community. Existing Serbian St Matthew in Sagarminaga, Bilbao is separate.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2023/270-decembrie-2023/3071-festivalul-de-colinde-bun-esti-doamne-bun-in-protopopiatul-victoria-gasteiz"
+          ]
+        }
+      ],
+      "verified_deanery": {
+        "id": "es-ro-deanery-vitoria-gasteiz",
+        "sources": [
+          "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+          "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4117-sedinta-protopopiatului-vitoria-gasteiz",
+          "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2023/270-decembrie-2023/3071-festivalul-de-colinde-bun-esti-doamne-bun-in-protopopiatul-victoria-gasteiz"
+        ],
+        "direct_children": [
+          "es-ro-aranda-de-duero",
+          "es-ro-bilbao",
+          "es-ro-burgos",
+          "es-ro-castro-urdiales",
+          "es-ro-calahorra",
+          "es-ro-gernika-lumo",
+          "es-ro-logrono",
+          "es-ro-logrono-ii",
+          "es-ro-pamplona",
+          "es-ro-san-sebastian-donostia",
+          "es-ro-santander",
+          "es-ro-soria",
+          "es-ro-vitoria-gasteiz"
+        ]
+      }
+    },
+    "es-ro-canaries-contacts-combined": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "findings": [
+        {
+          "id": "es-ro-las-palmas-de-gran-canaria",
+          "finding": "Official Romanian diocesan list uses Calle Timanfaya 31; Catholic host records and older exact parish site print 3B. The churches and square are identical. Provide named host, street and plaza and no disputed door number or postcode.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.conferenciaepiscopal.es/parroquias-de-la-diocesis-de-canarias/",
+            "https://next.basilica.ro/ps-teofil-de-iberia-s-a-rugat-impreuna-cu-romanii-din-insulele-canare/",
+            "https://parohiagrancanaria.wordpress.com/"
+          ]
+        },
+        {
+          "id": "es-ro-la-aldea-de-san-nicolas",
+          "finding": "Distinct recurring bishop-visited filial, exact address printed in diocesan roster, retain supervising saint and priest contact.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://next.basilica.ro/ps-teofil-de-iberia-s-a-rugat-impreuna-cu-romanii-din-insulele-canare/"
+          ]
+        },
+        {
+          "id": "es-ro-puerto-del-rosario",
+          "finding": "Current Catholic host corroborates Calle Viriato 81, existing Fuerteventura sibling worship site, not second free-standing parish. Attach to Arrecife.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.parroquiapuertodelrosario.com/p/misas_21.html"
+          ]
+        },
+        {
+          "id": "es-ro-deanery-canary-islands",
+          "finding": "Mission deanery explicitly appears in 2026 statutory roster, coordinated by diocesan center. No local dean, office address or website asserted.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://next.basilica.ro/ps-teofil-de-iberia-s-a-rugat-impreuna-cu-romanii-din-insulele-canare/"
+          ]
+        }
+      ],
+      "verified_deanery": {
+        "id": "es-ro-deanery-canary-islands",
+        "sources": [
+          "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+          "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+          "https://next.basilica.ro/ps-teofil-de-iberia-s-a-rugat-impreuna-cu-romanii-din-insulele-canare/"
+        ],
+        "direct_children": [
+          "es-ro-las-palmas-de-gran-canaria",
+          "es-ro-lanzarote-fuerteventura",
+          "es-ro-tenerife"
+        ]
+      }
+    },
+    "es-ro-catalunya-ii-contacts-combined": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "findings": [
+        {
+          "id": "es-ro-reus",
+          "finding": "St Nicholas Ukrainian-language parish is a distinct canonical Romanian parish and worships at a different site from the Tarragona-Reus Calinic and Fructuosus parish, confirmed in the 2026 deanery report. Keep both.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4157-concertul-de-colinde-bun-esti-doamne-bun-al-protoieriei-catalunya-ii",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2018/177-aprilie-2018/1557-slujba-invierii-locatii-si-orar-episcopia-spaniei-si-portugaliei"
+          ]
+        },
+        {
+          "id": "es-ro-tortosa",
+          "finding": "December report names the Tortosa congregation in the festival, but canonical roster and joint October parish report name the existing Tortosa-Gandesa pastoral community, with Gandesa as parent. Exact worship address from diocesan directory; October announcement prints a different project/mailing address.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4157-concertul-de-colinde-bun-esti-doamne-bun-al-protoieriei-catalunya-ii",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/318-octombrie-2026/4073-comunicat-de-presa-parohia-gandesa"
+          ]
+        },
+        {
+          "id": "es-ro-monzon",
+          "finding": "Orthodox branch attached to Lleida, but the named Catholic host correctly places the building in Huesca province, Aragón.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.diocesisbarbastromonzon.org/diocesis/nuestras-delegaciones/"
+          ]
+        },
+        {
+          "id": "es-ro-amposta",
+          "finding": "Correct a copied 43780 postcode to published municipal 43870. Current roster identifies Via Crucis on Santa Fe, municipal street form Costa de Santa Fe.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4157-concertul-de-colinde-bun-esti-doamne-bun-al-protoieriei-catalunya-ii",
+            "https://amposta.cat/contactar/",
+            "https://www.amposta.cat/documents/resum-de-acta-de-la-junta-de-govern-local-del-2025-10-27.pdf#page=19"
+          ]
+        },
+        {
+          "id": "es-ro-vilanova-i-la-geltru",
+          "finding": "City directory supplies exact Carrer de Sant Sebastià 7 and records Orthodox worship use. Diocesan webpage web link has conflicted suffixes .com and .ro, neither verified as actual current parish site.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4157-concertul-de-colinde-bun-esti-doamne-bun-al-protoieriei-catalunya-ii",
+            "https://www.vilanova.cat/directori/detall?id=46668"
+          ]
+        },
+        {
+          "id": "es-ro-deanery-catalunya-ii",
+          "finding": "Dated Dec 2026 diocesan report identifies dean and unambiguously maps the named communities. Tortosa remains subordinate to Gandesa, not separately reparented. Separate official office seat not found.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4157-concertul-de-colinde-bun-esti-doamne-bun-al-protoieriei-catalunya-ii",
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+          ]
+        }
+      ],
+      "verified_deanery": {
+        "id": "es-ro-deanery-catalunya-ii",
+        "sources": [
+          "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+          "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4157-concertul-de-colinde-bun-esti-doamne-bun-al-protoieriei-catalunya-ii",
+          "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania"
+        ],
+        "direct_children": [
+          "es-ro-amposta",
+          "es-ro-lleida-lerida",
+          "es-ro-reus",
+          "es-ro-solsona",
+          "es-ro-tarragona-reus",
+          "es-ro-vilanova-i-la-geltru",
+          "es-ro-gandesa"
+        ]
+      }
+    },
+    "es-ro-castellon-contacts-combined": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "findings": [
+        {
+          "id": "es-ro-valencia-ii",
+          "finding": "New priest Cristian Gheorghiță Sacaliuc was ordained in November 2026 for this parish and is named as its priest at December deanery event. The old public roster lists priest Gabriel Cojocaru and his role-provided mobile and named mailbox. No current Sacaliuc contact found; omit the older priest-linked details pending confirmation. Preserve canonically listed venue.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4154-concertul-traditional-de-colinde-oropesa-del-mar",
+            "https://basilica.ro/en/romanian-orthodox-cathedral-madrid-patronal-feast-2026/"
+          ]
+        },
+        {
+          "id": "es-ro-villa-real",
+          "finding": "Worship roster calls the church location Carrer Joan Baptista Llorens 29 and corroborating map resolves it. October first-party press address Escultor Amorós 18 appears in project contact block, without designating it as worship. Keep long-standing church street and current priest contact.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/318-octombrie-2026/4104-comunicat-de-presa-parohia-villareal",
+            "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4124-hramul-parohiei-vila-real",
+            "https://www.waze.com/es/live-map/directions/es/vc/vila-real/parohia-ortodoxa-romana-sf.-ioan-gura-de-aur?to=place.ChIJZSPsSxkHYA0RUjWUY6cORvA"
+          ]
+        },
+        {
+          "id": "es-ro-valencia-sunday-worship-site",
+          "finding": "Diocesan roster explicitly assigns Sunday venue, municipal locator corroborates exact address, Jesuit facility past cohost matches community. Link filial to main parish.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://www.valencia.es/es/-/fernando-el-catolico-78-300-1",
+            "https://ev-kicb.com/aktuell/page/250/"
+          ]
+        },
+        {
+          "id": "es-ro-torrent",
+          "finding": "Church maintains active independent website. Separately blessed St Liviu Galaction socio-educational facility at Calle Virgen de la Paz 25 has regular education and social programming, but no independently documented recurring Divine Liturgy or dedicated chapel. Preserve as future lead, not parish worship point.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/parohii/parohii-din-spania",
+            "https://parohiatorrent.wordpress.com/",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2025/304-decembrie-2025/3798-sfintirea-centrului-socio-educational-sfantul-mucenic-liviu-galaction-de-la-cluj-al-parohiei-torrent",
+            "https://next.basilica.ro/en/romanian-orthodox-community-centre-torrent-valencia/"
+          ]
+        },
+        {
+          "id": "es-ro-deanery-castellon",
+          "finding": "Direct December 2026 evidence for 11 parishes in this structure, including newly verified Orpesa. Designated dean sources publish his parish office role contact and not a seat for the deanery.",
+          "sources": [
+            "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+            "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4154-concertul-traditional-de-colinde-oropesa-del-mar",
+            "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4124-hramul-parohiei-vila-real"
+          ]
+        }
+      ],
+      "oropesa": {
+        "sources": [
+          "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4154-concertul-traditional-de-colinde-oropesa-del-mar",
+          "https://timpulcredintei.ro/hramul-parohiei-oropesa-del-mar-spania/",
+          "https://romanialangatine.com/institutii-publice/biserici/biserica-parohia-ortodoxa-romana-sfintii-cuviosi--castellon-2549",
+          "https://encuentre-abierto.es/oropesa-del-mar/parohia-ortodoxa-oropesa-del-mar-sfinii-cuvioi-cleopa-i-paisie-1873051"
+        ],
+        "decision": "Current Orthodox Diocese confirms canonically erected independent parish. 2025 first episcopal liturgy report verifies establishment. Regular venue attributed to parish social site and independently corroborated by listed place. Facebook fetch is robots restricted. No direct phone or email verified. Festival was at unrelated temporary hall. Castellón deanery explicitly confirmed; this staged row is directly under diocesan parent until Castellón deanery is added."
+      },
+      "verified_deanery": {
+        "id": "es-ro-deanery-castellon",
+        "sources": [
+          "https://www.obispadoortodoxo.es/index.php/ierarhii-nostri/structura-administrativa",
+          "https://www.obispadoortodoxo.es/index.php/arhiva/evenimente-2026/320-decembrie-2026/4154-concertul-traditional-de-colinde-oropesa-del-mar",
+          "https://obispadoortodoxo.es/index.php/arhiva/evenimente-2026/319-noiembrie-2026/4124-hramul-parohiei-vila-real"
+        ],
+        "direct_children": [
+          "es-ro-castellon-de-la-plana",
+          "es-ro-paterna",
+          "es-ro-puerto-de-sagunto",
+          "es-ro-requena",
+          "es-ro-segorbe",
+          "es-ro-torrent",
+          "es-ro-valencia",
+          "es-ro-valencia-ii",
+          "es-ro-vinaros",
+          "es-ro-villa-real",
+          "es-ro-oropesa-paisie-cleopa"
         ]
       }
     }
