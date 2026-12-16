@@ -7445,16 +7445,22 @@
   },
   "ru-chernyakhovsk": {
     "emails": [
-      "chernyakhovsk@mpatriarchia.ru"
+      "chernyakhovsk@mpatriarchia.ru",
+      "cherneparh@yandex.ru"
     ],
     "phones": [
-      "+79211042486",
-      "+79062144001"
+      "+7 (921) 104-24-86"
     ],
     "contact_sources": [
+      "https://cherneparh.ru/kontakty/",
       "https://patriarchia.ru/org/518"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16",
+    "site": "https://cherneparh.ru/",
+    "address": [
+      "Калининградская область, г. Черняховск, ул. Пионерская, 20"
+    ],
+    "address_source": "https://cherneparh.ru/kontakty/"
   },
   "ru-chistopol": {
     "emails": [

@@ -1874,6 +1874,997 @@
       "dependent_worship_sites": [
         "The Diocese of Kaliningrad explicitly identifies Kostrovo St Seraphim of Vyritsa as affiliated with the Baltiysk Patriarchal metochion."
       ]
+    },
+    "ru-chernyakhovsk": {
+      "published": 59,
+      "sources": [
+        "https://cherneparh.ru/kirchen/",
+        "https://cherneparh.ru/kontakty/"
+      ],
+      "scope": "All 78 official cards across the Eastern and Nemansky deaneries were reconciled. Confirmed public worship locations and two deanery offices are listed separately.",
+      "counts": {
+        "official_roster_cards": 78,
+        "worship_locations": 57,
+        "deanery_offices": 2
+      },
+      "nemansky_review": {
+        "checked": "2026-12-16",
+        "sources": [
+          "https://cherneparh.ru/kirchen/",
+          "https://patriarchia.ru/db/text/4646392"
+        ],
+        "rows": [
+          {
+            "card": "t8903",
+            "name": "Женский монастырь иконы Божией Матери «Державная»",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-izobilnoye-sovereign-icon-convent",
+            "source": "https://cherneparh.ru/kirchen/#t8903",
+            "evidence": [
+              "https://visit-kaliningrad.ru/entertainment/sights/sightseeings/monastyr-derzhavnoj-ikony-bozhiej-materi/"
+            ],
+            "note": "Tourism authority independently confirms public pilgrimage and the same contact phone."
+          },
+          {
+            "card": "t8905",
+            "name": "Женский монастырь преподобномученицы Елисаветы",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-priozerye-saint-elizabeth-convent",
+            "source": "https://cherneparh.ru/kirchen/#t8905",
+            "evidence": [
+              "https://elisavetinskiy.ru/kontakty",
+              "https://elisavetinskiy.ru/palomnikam"
+            ],
+            "note": "The convent itself specifies 87А and gives distinct public numbers for the convent and pilgrims."
+          },
+          {
+            "card": "t8772",
+            "name": "Собор Трех святителей г. Советск",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-sovetsk-three-holy-hierarchs-cathedral",
+            "source": "https://cherneparh.ru/kirchen/#t8772",
+            "evidence": [
+              "https://cherneparh.ru/2026/09/"
+            ],
+            "note": ""
+          },
+          {
+            "card": "t8801",
+            "name": "Храм Введения во храм Пресвятой Богородицы пос. Тимофеево",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-timofeyevo-entry-mother-of-god",
+            "source": "https://cherneparh.ru/kirchen/#t8801",
+            "evidence": [
+              "https://cherneparh.ru/2026/12/03/blizhajshie-prestolnye-prazdniki/"
+            ],
+            "note": ""
+          },
+          {
+            "card": "t8790",
+            "name": "Храм Владимирской иконы Божией Матери пос. Ульяново",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-ulyanovo-vladimir-icon",
+            "source": "https://cherneparh.ru/kirchen/#t8790",
+            "evidence": [
+              "https://cherneparh.ru/2026/12/05/"
+            ],
+            "note": ""
+          },
+          {
+            "card": "t8800",
+            "name": "Храм Воскресения Христова пос. Ясное",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-yasnoye-resurrection",
+            "source": "https://cherneparh.ru/kirchen/#t8800",
+            "evidence": [
+              "https://voskresenia.cerkov.ru/"
+            ],
+            "note": "Official parish site names the Resurrection of the Lord; use the current diocesan name."
+          },
+          {
+            "card": "t8783",
+            "name": "Храм Иоанна Кронштадтского г. Славск",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-slavsk-saint-john-of-kronstadt",
+            "source": "https://cherneparh.ru/kirchen/#t8783",
+            "evidence": [
+              "https://elisavetinskiy.ru/novosti/page/25/"
+            ],
+            "note": "Convent public pilgrimage announcement establishes ordinary parish worship location."
+          },
+          {
+            "card": "t8793",
+            "name": "Храм Кирилла и Мефодия пос. Большаково",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-bolshakovo-saints-cyril-and-methodius",
+            "source": "https://cherneparh.ru/kirchen/#t8793",
+            "evidence": [
+              "https://cherneparh.ru/2026/07/"
+            ],
+            "note": "Roster website timed out; church and listed public contacts are confirmed independently of the dead link."
+          },
+          {
+            "card": "t8780",
+            "name": "Храм Новомучеников и исповедников Церкви Русской г. Неман",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-neman-new-martyrs-and-confessors",
+            "source": "https://cherneparh.ru/kirchen/#t8780",
+            "evidence": [
+              "https://cherneparh.ru/2026/09/",
+              "https://kedo.ru/hram-novomuchenikov/"
+            ],
+            "note": "The diocesan report explicitly verifies two current separate churches with the same priest. This building is at Kalinina 12."
+          },
+          {
+            "card": "t29312",
+            "name": "Храм Пантелеимона Целителя г. Немана",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-neman-saint-panteleimon",
+            "source": "https://cherneparh.ru/kirchen/#t29312",
+            "evidence": [
+              "https://cherneparh.ru/2026/08/09/prestolnyj-prazdnik-v-nemane-4/",
+              "https://cherneparh.ru/2026/09/"
+            ],
+            "note": "Separate active church at Oktyabrskaya 25, attached to the New Martyrs parish. Own domain did not resolve."
+          },
+          {
+            "card": "t34314",
+            "name": "Храм Петра и Павла г. Краснознаменска",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-krasnoznamensk-saints-peter-and-paul",
+            "source": "https://cherneparh.ru/kirchen/#t34314",
+            "evidence": [
+              "https://cherneparh.ru/2026/11/11/osvyashhenie-ikon-v-krasnoznamenske/"
+            ],
+            "note": "November 2026 diocesan liturgy confirms the currently functioning church, with roster address and priest contacts. Own site timed out."
+          },
+          {
+            "card": "t29603",
+            "name": "Храм Святой Троицы г. Советск",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-sovetsk-holy-trinity",
+            "source": "https://cherneparh.ru/kirchen/#t29603",
+            "evidence": [
+              "https://cherneparh.ru/2026/06/01/troica-v-svyato-troickom-xrame-sovetska/",
+              "https://visit-kaliningrad.ru/entertainment/sights/kirhi/khram-svyatoy-troitsy/"
+            ],
+            "note": "Diocesan feast article and tourism authority establish the dedication and Krasnoznamennaya 12 as the public church."
+          },
+          {
+            "card": "t8736",
+            "name": "Храм Тихона, Патриарха Московского г. Полесск",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-polessk-saint-tikhon",
+            "source": "https://cherneparh.ru/kirchen/#t8736",
+            "evidence": [
+              "https://cherneparh.ru/2026/07/"
+            ],
+            "note": ""
+          },
+          {
+            "card": "t29856",
+            "name": "Храм Сергия Радонежского пос. Славянское",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-slavyanskoye-saint-sergius-of-radonezh",
+            "source": "https://cherneparh.ru/kirchen/#t29856",
+            "evidence": [
+              "https://cherneparh.ru/2022/10/08/prestolnyj-prazdnik-v-poselke-slavyanskoe/"
+            ],
+            "note": "The diocesan roster provides a distinct exact worship address and names its attached parish in Polessk."
+          },
+          {
+            "card": "t9713",
+            "name": "Подворье женского монастыря иконы Божией Матери \"Державная\"",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-kaliningrad-saint-nicholas-metochion",
+            "source": "https://cherneparh.ru/kirchen/#t9713",
+            "evidence": [
+              "https://nikolaos.pravorg.ru/kontakty-i-rekvizity/",
+              "https://visit-kaliningrad.ru/entertainment/sights/kirhi/kirkha-yuditten-svyato-nikolskiy-khram/"
+            ],
+            "note": "The active Saint Nicholas parish church and metochion are one public destination. Diocesan and own contact pages document the two published numbers."
+          },
+          {
+            "card": "t8906",
+            "name": "Подворье женского монастыря преподобномученицы Елисаветы",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-kaliningrad-soothe-my-sorrows-metochion",
+            "source": "https://cherneparh.ru/kirchen/#t8906",
+            "evidence": [
+              "https://elisavetinskiy.ru/",
+              "https://monasterium.ru/monastyri/monastery/podvore-svyato-elisavetinskogo-monastyrya-v-chest-ikony-bozhey-materi-utoli-moya-pechali-/"
+            ],
+            "note": "The convent announces public December 2026 liturgy at Poletskogo 24 and gives the metochion visitor phone. The convent contact page gives the other number."
+          },
+          {
+            "card": "t31712",
+            "name": "Храм Иоанна Богослова пос. Сосновка",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-sosnovka-saint-john-the-theologian",
+            "source": "https://cherneparh.ru/kirchen/#t31712",
+            "evidence": [
+              "https://cherneparh.ru/prestolnye-prazdniki/",
+              "https://kenigo.ru/galereya/kirha-augstagirrena/"
+            ],
+            "note": "Parish contact page and architectural survey agree on the building map pin in the converted former church."
+          },
+          {
+            "card": "t29309",
+            "name": "Храм Николая Чудотворца пос. Охотное",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-okhotnoye-saint-nicholas",
+            "source": "https://cherneparh.ru/kirchen/#t29309",
+            "evidence": [
+              "https://elitsy.ru/parish/17514/detail/",
+              "https://days.pravoslavie.ru/name/13515.html"
+            ],
+            "note": "The public parish community gives precise GPS, identifies the shrines and lists two patronal commemorations; contacts are the attached parish numbers published for this site by the diocese."
+          },
+          {
+            "card": "t29268",
+            "name": "Храм Почаевской иконы Божией Матери г. Советск",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-sovetsk-pochaev-icon",
+            "source": "https://cherneparh.ru/kirchen/#t29268",
+            "evidence": [
+              "https://kdeparh.ru/ekskursionnaya-dekada-dlya-uchashhixsya-texnologicheskogo-kolledzha/",
+              "https://soul-konig.ru/interesting/sobor-trekh-svyatiteley-v-chest-svyatykh-vasiliya-velikogo-grigoriya-bogoslova-i/"
+            ],
+            "note": "Public separate wooden church on the cathedral grounds. Diocesan visit account identifies both buildings."
+          },
+          {
+            "card": "t35757",
+            "name": "Храм Смоленской иконы Божией Матери «Одигитрия» пос. Добровольск",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-dobrovolsk-smolensk-hodegetria",
+            "source": "https://cherneparh.ru/kirchen/#t35757",
+            "evidence": [
+              "https://cherneparh.ru/2026/08/10/prestolnyj-prazdnik-v-p-dobrovolsk/",
+              "https://pillkallen.cerkov.ru/"
+            ],
+            "note": "The parish website supplies a building map pin and the same direct contacts as the diocese. The August 2026 feast establishes completion and public services."
+          },
+          {
+            "card": "t8909",
+            "name": "Храм Александра Свирского",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-priozerye-saint-alexander-of-svir",
+            "source": "https://cherneparh.ru/kirchen/#t8909",
+            "evidence": [
+              "https://monasterium.ru/monastyri/monastery/svyato-elisavetinskiy-zhenskiy-monastyr-/",
+              "https://sobory.ru/article/?object=54671"
+            ],
+            "note": "Separate consecrated building on the convent grounds with regular weekend public liturgy."
+          },
+          {
+            "card": "t34007",
+            "name": "Храм апостола Луки (при Доме милосердия)",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-priozerye-saint-luke-the-evangelist",
+            "source": "https://cherneparh.ru/kirchen/#t34007",
+            "evidence": [
+              "https://elisavetinskiy.ru/category/news/",
+              "https://elisavetinskiy.ru/kontakty"
+            ],
+            "note": "The convent records and invites the public to a liturgy at this named skete reached through the convent complex. Historical construction wording is superseded by the convent worship announcement."
+          },
+          {
+            "card": "t8904",
+            "name": "Храм Жен-Мироносиц",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-izobilnoye-holy-myrrhbearers",
+            "source": "https://cherneparh.ru/kirchen/#t8904",
+            "evidence": [
+              "https://cherneparh.ru/2026/04/26/prestolnyj-prazdnik-v-izobilnom-4/",
+              "https://tv-soyuz.ru/peredachi/po-svyatym-mestam-monastyr-v-chest-derzhavnoy-ikony-bozhiey-materi-pos-izobilnoe"
+            ],
+            "note": "Distinct indoor church in a separate former manor building. The diocesan April 2026 liturgy establishes continued worship."
+          },
+          {
+            "card": "t29121",
+            "name": "Храм св. Елисаветы Феодоровны",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-priozerye-saint-elizabeth-the-new-martyr",
+            "source": "https://cherneparh.ru/kirchen/#t29121",
+            "evidence": [
+              "https://monasterium.ru/monastyri/monastery/svyato-elisavetinskiy-zhenskiy-monastyr-/",
+              "https://elisavetinskiy.ru/novosti/"
+            ],
+            "note": "The diocesan card and monastery identify a distinct building and the monastery has announced public liturgies there."
+          },
+          {
+            "card": "t8910",
+            "name": "Храм Спиридона Тримифунтского",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-priozerye-saint-spyridon",
+            "source": "https://cherneparh.ru/kirchen/#t8910",
+            "evidence": [
+              "https://monasterium.ru/monastyri/monastery/svyato-elisavetinskiy-zhenskiy-monastyr-/",
+              "https://elisavetinskiy.ru/nastoyatelnitsa/deyatelnost-2/"
+            ],
+            "note": "Separate consecrated church and baptistery building on the convent grounds. Church directory confirms the dedication and the functioning baptistery."
+          },
+          {
+            "card": "t29123",
+            "name": "Храм Входа Господня в Иерусалим",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-novokolkhoznoye-entry-into-jerusalem",
+            "source": "https://cherneparh.ru/kirchen/#t29123",
+            "evidence": [
+              "https://cherneparh.ru/2026/03/",
+              "https://sobory.ru/article/?object=54285"
+            ],
+            "note": "Exact old church building pin; published sources differ on street number. A 2026 diocesan invitation and the convent public service schedule confirm attendance."
+          },
+          {
+            "card": "t34535",
+            "name": "Храм Николая Чудотворца г. Краснознаменска",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-krasnoznamensk-saint-nicholas-winter-church",
+            "source": "https://cherneparh.ru/kirchen/#t34535",
+            "evidence": [
+              "https://petr-pavel.pravorg.ru/",
+              "https://k39.online/kirha-lazdenen"
+            ],
+            "note": "Parish reports current public worship in the winter chapel; local history locates it in a separate church house beside the main church."
+          },
+          {
+            "card": "t8782",
+            "name": "Часовня иконы Божией Матери «Державная» г. Неман",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-neman-sovereign-icon-chapel",
+            "source": "https://cherneparh.ru/kirchen/#t8782",
+            "evidence": [
+              "https://moyneman.ru/articles/4/"
+            ],
+            "note": "Local account confirms a public church destination, distinct address and three functioning Neman locations."
+          },
+          {
+            "card": "t34004",
+            "name": "Часовня иконы Божией Матери «Живоносный Источник» г. Советск",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-sovetsk-life-giving-spring-chapel",
+            "source": "https://cherneparh.ru/kirchen/#t34004",
+            "evidence": [
+              "https://sobory.ru/article/?object=54279"
+            ],
+            "note": "The architectural survey confirms the standing active public chapel and its exact mapped point on the cathedral grounds."
+          },
+          {
+            "card": "t29308",
+            "name": "Храм Спиридона Тримифунтского пос. Громово",
+            "source": "https://cherneparh.ru/kirchen/#t29308",
+            "status": "held worship address",
+            "note": "The church is active according to tourism and diocesan sources. Zelonaya 24 is a parish registration address and no source verifies it as the church building address.",
+            "evidence": [
+              "https://reabiz.ru/organization/1233900001994-mestnaya-religioznaya-organizaciya-pravoslavny-prihod"
+            ],
+            "id": null
+          },
+          {
+            "card": "t29269",
+            "name": "Храм иконы Божией Матери «Державная»",
+            "source": "https://cherneparh.ru/kirchen/#t29269",
+            "status": "covered by public monastery listing",
+            "note": "Main church at the same monastery address. Sources identify two convent buildings, but the main church is already represented by the convent dedication and listing.",
+            "evidence": [],
+            "id": "ru-chernyakhovsk-izobilnoye-sovereign-icon-convent"
+          },
+          {
+            "card": "t8907",
+            "name": "Храм иконы Божией Матери «Утоли моя печали»",
+            "source": "https://cherneparh.ru/kirchen/#t8907",
+            "status": "covered by named metochion listing",
+            "note": "The metochion is listed under this main public church dedication.",
+            "evidence": [
+              "https://elisavetinskiy.ru/"
+            ],
+            "id": "ru-chernyakhovsk-kaliningrad-soothe-my-sorrows-metochion"
+          },
+          {
+            "card": "t29094",
+            "name": "Храм Николая Чудотворца подворья монастыря иконы Божией Матери «Державная» (Свято-Никольский храм)",
+            "source": "https://cherneparh.ru/kirchen/#t29094",
+            "status": "covered by named metochion listing",
+            "note": "Own public contact page identifies the Saint Nicholas church as the metochion with the same address and contact.",
+            "evidence": [
+              "https://nikolaos.pravorg.ru/kontakty-i-rekvizity/"
+            ],
+            "id": "ru-chernyakhovsk-kaliningrad-saint-nicholas-metochion"
+          },
+          {
+            "card": "t8908",
+            "name": "Храм св. Елисаветы Феодоровны",
+            "source": "https://cherneparh.ru/kirchen/#t8908",
+            "status": "held restricted house church",
+            "note": "The Synodal monastery department labels it a separate house church. Public liturgy notices expressly give the Soothe My Sorrows Church; current ordinary access to the house church is unverified.",
+            "evidence": [
+              "https://elisavetinskiy.ru/",
+              "https://monasterium.ru/monastyri/monastery/podvore-svyato-elisavetinskogo-monastyrya-v-chest-ikony-bozhey-materi-utoli-moya-pechali-/"
+            ],
+            "id": null
+          },
+          {
+            "card": "t34003",
+            "name": "Храм Николая Чудотворца пос. Заливино",
+            "source": "https://cherneparh.ru/kirchen/#t34003",
+            "status": "held construction and public access",
+            "note": "The rector confirms construction at Zalivino; the roster indicates Morskaya Street without identifying a public worship site.",
+            "evidence": [
+              "https://kaliningrad-vremya.ru/%D1%81%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D1%8F%D1%8F-%D0%B2%D0%B5%D1%80%D1%83-%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D0%BD%D1%83%D1%8E/"
+            ],
+            "id": null
+          },
+          {
+            "card": "t34005",
+            "name": "Храм Тихвинской иконы Божией Матери пос. Ясное",
+            "source": "https://cherneparh.ru/kirchen/#t34005",
+            "status": "held public access",
+            "note": "The convent lists a Tikhvin chapel at Centralnaya 6. It is distinct from the Resurrection parish at No. 3; no source confirms current public worship/access to the chapel.",
+            "evidence": [
+              "https://elisavetinskiy.ru/nastoyatelnitsa/deyatelnost-2/"
+            ],
+            "id": null
+          },
+          {
+            "card": "t30784",
+            "name": "Скит прп. Серафима Вырицкого",
+            "source": "https://cherneparh.ru/kirchen/#t30784",
+            "status": "held separate public access",
+            "note": "Officially registered skete in a broader woodland area. The diocesan card repeats the convent address. Independent access and current regular public worship are unverified.",
+            "evidence": [
+              "https://monasterium.ru/monastyri/monastery/troitse-serafimov-skit-svyato-elisavetinskogo-zhenskogo-monastyrya/"
+            ],
+            "id": null
+          },
+          {
+            "card": "t29122",
+            "name": "Скит прп. Ферапонта Можайского",
+            "source": "https://cherneparh.ru/kirchen/#t29122",
+            "status": "held separate public access",
+            "note": "Separate woodland skete and consecrated church, but no precise chapel access route or current public worship schedule is available elsewhere than the general convent information.",
+            "evidence": [
+              "https://monasterium.ru/monastyri/monastery/skit-v-chest-prepodobnogo-feraponta-luzhnetskogo-svyato-elisavetinskogo-zhenskogo-monastyrya/"
+            ],
+            "id": null
+          },
+          {
+            "card": "t21033",
+            "name": "Иверской иконы Божией Матери пос. Большаково",
+            "source": "https://cherneparh.ru/kirchen/#t21033",
+            "status": "institutional site outside public directory",
+            "note": "Diocesan roster places the worship room inside a hospital, care home, or specialized boarding institution. No independent public access verified.",
+            "evidence": [],
+            "id": null
+          },
+          {
+            "card": "t8779",
+            "name": "Часовня иконы Божией Матери «Всех скорбящих Радосте» г. Советск",
+            "source": "https://cherneparh.ru/kirchen/#t8779",
+            "status": "institutional site outside public directory",
+            "note": "Diocesan roster places the worship room inside a hospital, care home, or specialized boarding institution. No independent public access verified.",
+            "evidence": [],
+            "id": null
+          },
+          {
+            "card": "t8778",
+            "name": "Часовня иконы Божией Матери «Целительница» г. Советск",
+            "source": "https://cherneparh.ru/kirchen/#t8778",
+            "status": "institutional site outside public directory",
+            "note": "Diocesan roster places the worship room inside a hospital, care home, or specialized boarding institution. No independent public access verified.",
+            "evidence": [],
+            "id": null
+          },
+          {
+            "card": "t8776",
+            "name": "Часовня Марфы и Марии г. Советск",
+            "source": "https://cherneparh.ru/kirchen/#t8776",
+            "status": "institutional site outside public directory",
+            "note": "Diocesan roster places the worship room inside a hospital, care home, or specialized boarding institution. No independent public access verified.",
+            "evidence": [],
+            "id": null
+          },
+          {
+            "card": "t8775",
+            "name": "Часовня Пантелеимона Целителя",
+            "source": "https://cherneparh.ru/kirchen/#t8775",
+            "status": "institutional site outside public directory",
+            "note": "Diocesan roster places the worship room inside a hospital, care home, or specialized boarding institution. No independent public access verified.",
+            "evidence": [],
+            "id": null
+          },
+          {
+            "card": "t34536",
+            "name": "Часовня Пантелеимона Целителя при Краснознаменской центральной районной больнице",
+            "source": "https://cherneparh.ru/kirchen/#t34536",
+            "status": "institutional site outside public directory",
+            "note": "Diocesan roster places the worship room inside a hospital, care home, or specialized boarding institution. No independent public access verified.",
+            "evidence": [],
+            "id": null
+          },
+          {
+            "card": "t8919",
+            "name": "Часовня прп. Афанасия Афонского",
+            "source": "https://cherneparh.ru/kirchen/#t8919",
+            "status": "held chapel access",
+            "note": "Convent confirms historical chapel dedication and its complex address. No current public access for this separate chapel was established.",
+            "evidence": [
+              "https://elisavetinskiy.ru/nastoyatelnitsa/deyatelnost-2/"
+            ],
+            "id": null
+          }
+        ]
+      },
+      "eastern_review": {
+        "checked": "2026-12-16",
+        "sources": [
+          "https://cherneparh.ru/kirchen/",
+          "https://vostok.blagochin.ru/",
+          "https://patriarchia.ru/db/text/4646392"
+        ],
+        "rows": [
+          {
+            "card": "t8827",
+            "name": "Собор Архангела Михаила г. Черняховск",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-chernyakhovsk-archangel-michael-cathedral",
+            "source": "https://cherneparh.ru/kirchen/#t8827",
+            "evidence": [
+              "https://patriarchia.ru/db/text/4646392",
+              "https://cherneparh.ru/2026/09/21/ekskursiya-magistrantov-po-xramam/"
+            ],
+            "note": "The cathedral explicitly publishes the same mailbox as the deanery and its different telephone. Offices share the street address."
+          },
+          {
+            "card": "t29110",
+            "name": "Храм Адриана и Наталии пос. Краснолесье",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-krasnolesye-saints-adrian-and-natalia",
+            "source": "https://cherneparh.ru/kirchen/#t29110",
+            "evidence": [
+              "https://cherneparh.ru/2026/09/08/prestolnyj-prazdnik-v-krasnolese-2/",
+              "https://rominten.cerkov.ru/"
+            ],
+            "note": "Parish map pin locates the church at the former Gross Rominten church building; the 2026 diocesan account establishes worship."
+          },
+          {
+            "card": "t8845",
+            "name": "Храм Александра Невского г. Озерск",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-ozyorsk-saint-alexander-nevsky",
+            "source": "https://cherneparh.ru/kirchen/#t8845",
+            "evidence": [
+              "https://nevskogo-39.cerkov.ru/"
+            ],
+            "note": ""
+          },
+          {
+            "card": "t26597",
+            "name": "Храм Георгия Победоносца г. Правдинск",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-pravdinsk-saint-george",
+            "source": "https://cherneparh.ru/kirchen/#t26597",
+            "evidence": [
+              "https://cherneparh.ru/2026/09/21/ekskursiya-magistrantov-po-xramam/",
+              "https://st-ge.org/"
+            ],
+            "note": "Own church site reached over HTTPS. The diocesan report confirms the exact public building and identifies it as the former Friedland church."
+          },
+          {
+            "card": "t27571",
+            "name": "Храм Иоанна Богослова пос. Ермаково",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-ermakovo-saint-john-the-theologian",
+            "source": "https://cherneparh.ru/kirchen/#t27571",
+            "evidence": [
+              "https://wilten.cerkov.ru/"
+            ],
+            "note": ""
+          },
+          {
+            "card": "t8830",
+            "name": "Храм Иоанна Кронштадтского пос. Загорское",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-zagorskoye-saint-john-of-kronstadt",
+            "source": "https://cherneparh.ru/kirchen/#t8830",
+            "evidence": [
+              "https://kronshtadt39.cerkov.ru/"
+            ],
+            "note": ""
+          },
+          {
+            "card": "t8848",
+            "name": "Храм Петра и Павла пос. Железнодорожный",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-zheleznodorozhny-saints-peter-and-paul",
+            "source": "https://cherneparh.ru/kirchen/#t8848",
+            "evidence": [
+              "https://petra-pavla-39.cerkov.ru/",
+              "https://cherneparh.ru/2023/04/09/verbnoe-voskresene-v-xramax-chernyaxovskoj-eparxii/"
+            ],
+            "note": "Current church and exact worship address are separate from the former Gerdauen church used for secular events."
+          },
+          {
+            "card": "t8831",
+            "name": "Храм Петра и Февронии пос. Свобода",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-svoboda-saints-peter-and-fevronia",
+            "source": "https://cherneparh.ru/kirchen/#t8831",
+            "evidence": [
+              "https://petr-fevronia.cerkov.ru/",
+              "https://cherneparh.ru/2023/04/09/verbnoe-voskresene-v-xramax-chernyaxovskoj-eparxii/"
+            ],
+            "note": ""
+          },
+          {
+            "card": "t8838",
+            "name": "Храм Святого Духа г. Нестеров",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-nesterov-holy-spirit",
+            "source": "https://cherneparh.ru/kirchen/#t8838",
+            "evidence": [
+              "https://admnesterov.ru/wp-content/uploads/2023/03/%D0%9A%D0%B8%D1%80%D1%85%D0%B8-%D1%85%D1%80%D0%B0%D0%BC%D1%8B-%D1%87%D0%B0%D1%81%D0%BE%D0%B2%D0%BD%D0%B8.pdf#page=2",
+              "https://soul.cerkov.ru/"
+            ],
+            "note": "Use the church site and e-mail with the letter y. Several dependent cards use a different spelling for the same priest mailbox."
+          },
+          {
+            "card": "t29197",
+            "name": "Храм Архангела Михаила пос. Невское",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-nevskoye-archangel-michael",
+            "source": "https://cherneparh.ru/kirchen/#t29197",
+            "evidence": [
+              "https://cherneparh.ru/2022/10/23/molitva-v-prigranichnyx-poselkax/"
+            ],
+            "note": "The attached parish and the exact Sadovaya 39B public building are explicit. The child card domain is the parent parish domain and did not resolve over HTTPS."
+          },
+          {
+            "card": "t29196",
+            "name": "Храм св. Екатерины пос. Луговое",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-lugovoye-saint-catherine",
+            "source": "https://cherneparh.ru/kirchen/#t29196",
+            "evidence": [
+              "https://cherneparh.ru/2022/10/23/molitva-v-prigranichnyx-poselkax/",
+              "https://admnesterov.ru/wp-content/uploads/2023/03/%D0%9A%D0%B8%D1%80%D1%85%D0%B8-%D1%85%D1%80%D0%B0%D0%BC%D1%8B-%D1%87%D0%B0%D1%81%D0%BE%D0%B2%D0%BD%D0%B8.pdf#page=1"
+            ],
+            "note": "Diocesan worship report and municipal heritage guide establish the church in the former Melkehmen church building."
+          },
+          {
+            "card": "t29601",
+            "name": "Храм Сергия Радонежского г. Черняховск",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-chernyakhovsk-saint-sergius-of-radonezh",
+            "source": "https://cherneparh.ru/kirchen/#t29601",
+            "evidence": [
+              "https://cherneparh.ru/2026/11/22/bozhestvennaya-liturgiya-v-chernyaxovske-3/",
+              "https://sprindt.cerkov.ru/"
+            ],
+            "note": "The church publishes contacts shared with the current rector and Eastern dean. This church is on Leningradskaya; the office contact card is at Pionerskaya."
+          },
+          {
+            "card": "t34010",
+            "name": "Храм Смоленской иконы Божией Матери «Умиление» пос. Мозырь",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-mozyr-tenderness-icon",
+            "source": "https://cherneparh.ru/kirchen/#t34010",
+            "evidence": [
+              "https://sobory.ru/article/?object=54178"
+            ],
+            "note": "Architectural directory verifies acting church and precise building pin, under the existing Zheleznodorozhny parish."
+          },
+          {
+            "card": "t29204",
+            "name": "Часовня Георгия Победоносца пос. Краснолесье",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-krasnolesye-saint-george-chapel",
+            "source": "https://cherneparh.ru/kirchen/#t29204",
+            "evidence": [
+              "https://admnesterov.ru/wp-content/uploads/2023/03/%D0%9A%D0%B8%D1%80%D1%85%D0%B8-%D1%85%D1%80%D0%B0%D0%BC%D1%8B-%D1%87%D0%B0%D1%81%D0%BE%D0%B2%D0%BD%D0%B8.pdf#page=2",
+              "https://sobory.ru/photo/587711"
+            ],
+            "note": "Municipal guide identifies the public central-square chapel and field photographs show a separate completed structure."
+          },
+          {
+            "card": "t29195",
+            "name": "Часовня иконы Божией Матери «Августовская» пос. Чернышевское",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-chernyshevskoye-augustow-icon-chapel",
+            "source": "https://cherneparh.ru/kirchen/#t29195",
+            "evidence": [
+              "https://cherneparh.ru/2022/10/23/molitva-v-prigranichnyx-poselkax/",
+              "https://admnesterov.ru/wp-content/uploads/2023/03/%D0%9A%D0%B8%D1%80%D1%85%D0%B8-%D1%85%D1%80%D0%B0%D0%BC%D1%8B-%D1%87%D0%B0%D1%81%D0%BE%D0%B2%D0%BD%D0%B8.pdf#page=2"
+            ],
+            "note": "Municipality lists the completed public chapel and the diocese records services. Separate proposed Saint Basil church is unverified."
+          },
+          {
+            "card": "t29198",
+            "name": "Часовня Пантелеимона Целителя г. Нестеров",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-nesterov-saint-panteleimon-cemetery-chapel",
+            "source": "https://cherneparh.ru/kirchen/#t29198",
+            "evidence": [
+              "https://admnesterov.ru/wp-content/uploads/2023/03/%D0%9A%D0%B8%D1%80%D1%85%D0%B8-%D1%85%D1%80%D0%B0%D0%BC%D1%8B-%D1%87%D0%B0%D1%81%D0%BE%D0%B2%D0%BD%D0%B8.pdf#page=2"
+            ],
+            "note": "The diocesan and municipal records independently confirm the public city cemetery location."
+          },
+          {
+            "card": "t30905",
+            "name": "Часовня св. кнг. Ольги пос. Лесистое",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-lesistoye-saint-olga-chapel",
+            "source": "https://cherneparh.ru/kirchen/#t30905",
+            "evidence": [
+              "https://admnesterov.ru/wp-content/uploads/2023/03/%D0%9A%D0%B8%D1%80%D1%85%D0%B8-%D1%85%D1%80%D0%B0%D0%BC%D1%8B-%D1%87%D0%B0%D1%81%D0%BE%D0%B2%D0%BD%D0%B8.pdf#page=2",
+              "https://russian-church.ru/viewpage.php?page=920"
+            ],
+            "note": "Municipal locator describes the roadside chapel by the lake. The current diocesan roster names the Krasnolesye attachment, superseding the earlier municipal identification."
+          },
+          {
+            "card": "t30904",
+            "name": "Храм Казанской иконы Божией Матери пос. Калинино",
+            "status": "verified public worship location",
+            "id": "ru-chernyakhovsk-kalinino-kazan-icon",
+            "source": "https://cherneparh.ru/kirchen/#t30904",
+            "evidence": [
+              "https://russian-church.ru/viewpage.php?page=908",
+              "https://sobory.ru/mapsearch/?altar=167"
+            ],
+            "note": "Orthodox church registries identify the community and the Tsentralnaya Street location. The current diocesan roster gives the attached parish and contact."
+          },
+          {
+            "card": "t29194",
+            "name": "Храм Василия Блаженного пос. Чернышевское",
+            "source": "https://cherneparh.ru/kirchen/#t29194",
+            "status": "held distinct public worship site",
+            "note": "The diocesan card names a church on Kaliningradskaya Street. Independent references identify the completed Augustow chapel and mention the church project was frozen. No distinct current worship building or precise venue was found.",
+            "evidence": [
+              "https://rusk.ru/st.php?idar=56152",
+              "https://admnesterov.ru/wp-content/uploads/2023/03/%D0%9A%D0%B8%D1%80%D1%85%D0%B8-%D1%85%D1%80%D0%B0%D0%BC%D1%8B-%D1%87%D0%B0%D1%81%D0%BE%D0%B2%D0%BD%D0%B8.pdf#page=2",
+              "https://elitsy.ru/parish/32591/"
+            ]
+          },
+          {
+            "card": "t8828",
+            "name": "Храм Ксении Петербургской г. Черняховск",
+            "source": "https://cherneparh.ru/kirchen/#t8828",
+            "status": "institutional site outside public directory",
+            "note": "The diocesan card explicitly locates the church on the grounds of the psychiatric hospital. Ordinary public visitation was not verified.",
+            "evidence": []
+          },
+          {
+            "card": "t29092",
+            "name": "Часовня Успения Пресвятой Богородицы пос. Крылово",
+            "source": "https://cherneparh.ru/kirchen/#t29092",
+            "status": "held worship address and current access",
+            "note": "Diocese recently lists a Dormition chapel affiliated with Saints Peter and Paul in Zheleznodorozhny, but provides only Krylovo village. No active point or church-specific contacts verified. Adjacent roster metadata is the separate Nemansky office at Sovetsk.",
+            "evidence": [
+              "https://mysvet.ru/mesta/hramy/kaliningradskaya-oblast/"
+            ]
+          }
+        ],
+        "offices": [
+          {
+            "name": "Eastern Deanery",
+            "local": "Восточное благочиние",
+            "seat": "Chernyakhovsk",
+            "address": "Калининградская область, г. Черняховск, ул. Пионерская, 20",
+            "phones": [
+              "+7 (906) 214-40-01"
+            ],
+            "emails": [
+              "vostokblag@mail.ru"
+            ],
+            "site": "https://vostok.blagochin.ru/",
+            "source": "https://vostok.blagochin.ru/kontakty/",
+            "checked": "2026-12-16"
+          },
+          {
+            "name": "Nemansky Deanery",
+            "local": "Неманское благочиние",
+            "seat": "Sovetsk",
+            "address": "Калининградская область, г. Советск, Калининградское шоссе, 1Б",
+            "phones": [
+              "+7 (921) 260-10-55"
+            ],
+            "emails": [
+              "nemanblag@mail.ru"
+            ],
+            "site": "https://neman.blagochin.ru/",
+            "source": "https://neman.blagochin.ru/kontakty/",
+            "checked": "2026-12-16"
+          },
+          {
+            "name": "Diocese of Chernyakhovsk",
+            "local": "Черняховская епархия",
+            "seat": "Chernyakhovsk",
+            "address": "Калининградская область, г. Черняховск, ул. Пионерская, 20",
+            "phones": [
+              "+7 (921) 104-24-86"
+            ],
+            "emails": [
+              "chernyakhovsk@mpatriarchia.ru",
+              "cherneparh@yandex.ru"
+            ],
+            "site": "https://cherneparh.ru/",
+            "source": "https://cherneparh.ru/kontakty/",
+            "checked": "2026-12-16"
+          }
+        ]
+      },
+      "gusev_and_gvardeysk_review": {
+        "v": 1,
+        "country": "RU",
+        "checked": "2026-12-16",
+        "authority": "https://patriarchia.ru/db/text/4646392",
+        "roster": "https://cherneparh.ru/kirchen/",
+        "deanery": "Восточное благочиние",
+        "deanery_roster": "https://vostok.blagochin.ru/",
+        "scope": [
+          "Гвардейский городской округ",
+          "Гусевский городской округ"
+        ],
+        "status_counts": {
+          "reviewed": 12,
+          "ready": 9,
+          "held": 3
+        },
+        "ready_contacts": {
+          "with_phones": 8,
+          "with_emails": 6,
+          "with_own_sites": 6
+        },
+        "notes": [
+          "The region-wide diocesan roster has 78 cards, 33 of which match the Eastern deanery roster. The two municipalities here are geographic selections within that deanery.",
+          "Cards with parish attachments follow the specific currently named parent. A shared clergy contact is retained only where published on the specific card or church website. The two Gusev churches are distinct worship sites with the same confirmed email and different street addresses and phone listings.",
+          "Map coordinates are taken from labeled points on the official diocesan roster, not from a town centroid or verification-only candidate."
+        ],
+        "dispositions": [
+          {
+            "id": "t17516",
+            "name": "Gvardeysk Nativity of St John the Baptist",
+            "disposition": "ready",
+            "note": "Diocesan and parish pages agree on Central Lane 1a. Parish validates telephone and email.",
+            "sources": [
+              "https://cherneparh.ru/kirchen/#t17516",
+              "https://gvard.cerkov.ru/kontakty/"
+            ]
+          },
+          {
+            "id": "t8753",
+            "name": "Znamensk Sign Icon",
+            "disposition": "ready",
+            "note": "Diocese validates Lenin Street 1. Parish website validates both published phones.",
+            "sources": [
+              "https://cherneparh.ru/kirchen/#t8753",
+              "https://znamenie39.cerkov.ru/"
+            ]
+          },
+          {
+            "id": "t29602",
+            "name": "Znamensk St Dmitry Donskoy cemetery church",
+            "disposition": "ready",
+            "note": "Officially attached to the Sign parish. Labeled diocesan map point matches the public settlement cemetery near road 27K-079. Diocesan card publishes the shared direct number.",
+            "sources": [
+              "https://cherneparh.ru/kirchen/#t29602",
+              "https://sobory.ru/article/?object=54164"
+            ]
+          },
+          {
+            "id": "t32928",
+            "name": "Ozerki Sts Boris and Gleb",
+            "disposition": "ready",
+            "note": "Parish website specifically identifies its currently active community at Sadovaya Street 8A and confirms the phone and email. The shared public address is also associated with the village cultural center, and the newer building is still described as under construction. The legal Gvardeysk address is the registered office, distinct from the Ozerki worship venue.",
+            "sources": [
+              "https://cherneparh.ru/kirchen/#t32928",
+              "https://lindenau.cerkov.ru/",
+              "https://39.mchs.gov.ru/uploads/resource/2024-08-09/2023-god_1723207916962594430.pdf#page=54"
+            ]
+          },
+          {
+            "id": "t29111",
+            "name": "Slavinsk Quick to Hear Icon",
+            "disposition": "ready",
+            "note": "The parish publishes active status, exact mapped location, phone and email. The diocese explicitly confirms public liturgy occurred in the new church building despite ongoing construction, with visiting pilgrims, and confirms continued parish worship in November 2026. Old cultural center and penal-colony references describe prior arrangements. No street number asserted.",
+            "sources": [
+              "https://cherneparh.ru/kirchen/#t29111",
+              "https://slavinsk.cerkov.ru/",
+              "https://cherneparh.ru/2021/11/22/v-slavinske-otmetili-prestolnyj-prazdnik/",
+              "https://cherneparh.ru/2026/11/27/prestolnyj-prazdnik-v-slavinske/"
+            ]
+          },
+          {
+            "id": "t3407",
+            "name": "Gusev Dormition",
+            "disposition": "ready",
+            "note": "The current diocese confirms exact 17A worship address and all contacts. Own site is verified and continues to document the parish. Historical diocese name in site's older heading does not outweigh the current jurisdiction roster.",
+            "sources": [
+              "https://cherneparh.ru/kirchen/#t3407",
+              "https://gusev.cerkov.ru/"
+            ]
+          },
+          {
+            "id": "t29304",
+            "name": "Gusev All Saints Memorial",
+            "disposition": "ready",
+            "note": "Separate public church with distinct address and telephone. Own site and November 2026 diocesan service report support continuing activity.",
+            "sources": [
+              "https://cherneparh.ru/kirchen/#t29304",
+              "https://gumbinnen.cerkov.ru/",
+              "https://cherneparh.ru/2026/11/28/den-rozhdeniya-chernyaxovskoj-eparxii/"
+            ]
+          },
+          {
+            "id": "t35764",
+            "name": "Mayakovskoye St Panteleimon",
+            "disposition": "ready",
+            "note": "Current diocese identifies parish attachment, the church map pin and direct contacts. The August 2026 public feast confirms the warden and welcomes pilgrims. The historic Nemmersdorf kirk now housing the public cultural center is a different building.",
+            "sources": [
+              "https://cherneparh.ru/kirchen/#t35764",
+              "https://cherneparh.ru/2026/08/10/prestolnyj-prazdnik-v-mayakovskom-2/",
+              "https://admgusev.ru/power/selpos/mayakovskoe/pasport.pdf#page=7"
+            ]
+          },
+          {
+            "id": "t34008",
+            "name": "Krasnogorskoye St Nicholas",
+            "disposition": "ready",
+            "note": "Diocese assigns this worship site to All Saints Memorial and labels its exact map pin. An older pastoral page confirms recurring liturgy. Architectural catalogue confirms its distinct former Nibudschen kirk venue and active status. Carry no separate phone, email, or own site.",
+            "sources": [
+              "https://cherneparh.ru/kirchen/#t34008",
+              "https://gusev.cerkov.ru/",
+              "https://sobory.ru/article/?object=54179"
+            ]
+          },
+          {
+            "id": "t34009",
+            "name": "Mezhdurechye St Anna Kashinskaya",
+            "disposition": "hold",
+            "note": "Official identity and parish attachment are clear. The roster provides a settlement and a labeled map pin near its center. No recent worship, public access, building address, or parish contact could be corroborated. Unrelated Mezhdurechye villages were excluded.",
+            "sources": [
+              "https://cherneparh.ru/kirchen/#t34009",
+              "https://www.admgusev.ru/city/grad/zonir/kubanGP/doc/karta_megdur.pdf#page=1"
+            ]
+          },
+          {
+            "id": "t8836",
+            "name": "Gusev Unfailing Cup",
+            "disposition": "hold",
+            "note": "Diocese and an older community profile give Shkolnaya Street 3, but public services recounted in search results are documented at the Dormition parent or during city processions. Residential administration also lists this building. Hold until an operating worship space and public access at the listed address are confirmed.",
+            "sources": [
+              "https://cherneparh.ru/kirchen/#t8836",
+              "https://elitsy.ru/parish/18178/",
+              "https://cherneparh.ru/2018/05/18/"
+            ]
+          },
+          {
+            "id": "t8837",
+            "name": "Gusev St George military hospital chapel",
+            "disposition": "hold",
+            "note": "The diocese explicitly identifies an on-base military hospital chapel. No published ordinary civilian access. Do not present it as a public parish.",
+            "sources": [
+              "https://cherneparh.ru/kirchen/#t8837"
+            ]
+          }
+        ]
+      },
+      "off_roster_review": {
+        "checked": "2026-12-16",
+        "notes": [
+          {
+            "id": "ru-chernyakhovsk-zalesye-saint-andrew-the-first-called",
+            "status": "verified worship location beyond the diocesan roster",
+            "note": "Two diocesan public feast announcements and the architectural inventory identify the distinct active log church and its map pin. The organization's registered apartment is separate from the worship address. No church-specific public phone, email or site was found.",
+            "sources": [
+              "https://cherneparh.ru/2026/12/10/",
+              "https://cherneparh.ru/2025/12/13/prestolnyj-prazdnik-v-zalese-2/",
+              "https://sobory.ru/article/?object=63474"
+            ]
+          }
+        ]
+      },
+      "office_note": "The Eastern deanery and diocesan offices share a street address and publish different contact channels. The Nemansky office shares the address of the cathedral in Sovetsk."
     }
   },
   "karelia_second_group_audit": {
