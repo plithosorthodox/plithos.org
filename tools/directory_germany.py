@@ -10117,6 +10117,7 @@ ROWS = {
 }
 
 EXPECTED = {
+    'ge-germany-austria': 8,
   "ep-germany": 120,
   "an-germany": 29,
   "ru-berlin-and-germany": 94,
@@ -10363,6 +10364,164 @@ ROWS['ukraine-uoc'].extend([
     },
 ])
 
+ROWS['ge-germany-austria'] = []
+ROWS['ge-germany-austria'].extend([
+    {
+        'parent': 'ge-germany-austria',
+        'country': 'DE',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'checked': '2026-12-16',
+        'id': 'de-ge-munich-saint-vakhtang-gorgasali',
+        'name': 'Saint King Vakhtang Gorgasali Georgian Orthodox Parish in Munich',
+        'local': 'მიუნხენის წმინდა ვახტანგ გორგასლის სახელობის ქართული მართლმადიდებლური სამრევლო',
+        'seat': 'Munich',
+        'sources': ['https://www.eklesia.us/georgian-orthodox-churches/',
+         'https://germany.mfa.gov.ge/de/qartuli-diaspora-germaniashi',
+         'https://www.zentrum-oekumene.de/fileadmin/redaktion/Kirchen_und_internationale_Gemeinden/2025_Orthodoxe_Gemeinden_final.pdf#page=49'],
+        'contact_sources': ['https://germany.mfa.gov.ge/de/qartuli-diaspora-germaniashi',
+         'https://www.zentrum-oekumene.de/fileadmin/redaktion/Kirchen_und_internationale_Gemeinden/2025_Orthodoxe_Gemeinden_final.pdf#page=49'],
+        'contact_checked': '2026-12-16',
+        'phones': ['+49 176 24040716'],
+        'emails': ['info@ge-orthkirche-muenchen.de'],
+    },
+    {
+        'parent': 'ge-germany-austria',
+        'country': 'DE',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'checked': '2026-12-16',
+        'id': 'de-ge-stuttgart-saint-ilia-righteous',
+        'name': 'Saint Ilia the Righteous Georgian Orthodox Parish in Stuttgart',
+        'local': 'შტუტგარტის წმ. ილია მართლის სახელობის სამრევლო',
+        'seat': 'Stuttgart',
+        'sources': ['https://www.eklesia.us/georgian-orthodox-churches/',
+         'https://germany.mfa.gov.ge/ka/qartuli-diaspora-germaniashi',
+         'https://www.prophet-elias.com/deutsch/gottesdienstzeiten/'],
+        'address': ['Steigerwaldstraße 10', '70469 Stuttgart, Germany'],
+        'address_source': 'https://germany.mfa.gov.ge/ka/qartuli-diaspora-germaniashi',
+        'contact_sources': ['https://germany.mfa.gov.ge/ka/qartuli-diaspora-germaniashi'],
+        'contact_checked': '2026-12-16',
+        'phones': ['+49 179 3838580'],
+        'emails': ['nikoloz_kizikurashvili@yahoo.de'],
+    },
+    {
+        'parent': 'ge-germany-austria',
+        'country': 'DE',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'checked': '2026-12-16',
+        'id': 'de-ge-duesseldorf-saint-anthim-iberia',
+        'name': 'Saint Anthim the Iberian Georgian Orthodox Parish in Düsseldorf',
+        'local': 'დიუსელდორფის წმ. ანთიმოზ ივერიელის სახელობის ქართული მართლმადიდებლური სამრევლო',
+        'seat': 'Düsseldorf',
+        'sources': ['https://www.mrevli.de/html/start.htm',
+         'https://www.mrevli.de/chveni%20eklesia.htm',
+         'https://germany.mfa.gov.ge/ka/qartuli-diaspora-germaniashi'],
+        'address': ['Fährstraße 95', '40221 Düsseldorf, Germany'],
+        'address_source': 'https://www.mrevli.de/chveni%20eklesia.htm',
+        'site': 'https://www.mrevli.de/html/start.htm',
+        'contact_sources': ['https://germany.mfa.gov.ge/ka/qartuli-diaspora-germaniashi'],
+        'contact_checked': '2026-12-16',
+        'phones': ['+49 179 4839824'],
+        'emails': ['info@mrewli.de'],
+    },
+    {
+        'parent': 'ge-germany-austria',
+        'country': 'DE',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'checked': '2026-12-16',
+        'id': 'de-ge-hanover-georgian-parish',
+        'name': 'Georgian Orthodox Parish in Hanover',
+        'local': 'ჰანოვერის ქართული სამრევლო',
+        'seat': 'Hanover',
+        'sources': ['https://www.eklesia.us/georgian-orthodox-churches/',
+         'https://cdn.landeskirche-hannovers.de/damfiles/default/landeskirche/landeskirchenamt-dokumente/abteilung-2/Flucht/Orthodoxe-Kirchen-in-Niedersachsen---Stand-9.12.2024.pdf-fd33e6bb08848a9b01e85e8f5e9577dc.pdf#page=5',
+         'https://integreat.app/hannover/de/freizeit-kultur-religion-und-sport/religion/christliche-kirchen'],
+        'contact_sources': ['https://integreat.app/hannover/de/freizeit-kultur-religion-und-sport/religion/christliche-kirchen',
+         'https://cdn.landeskirche-hannovers.de/damfiles/default/landeskirche/landeskirchenamt-dokumente/abteilung-2/Flucht/Orthodoxe-Kirchen-in-Niedersachsen---Stand-9.12.2024.pdf-fd33e6bb08848a9b01e85e8f5e9577dc.pdf#page=5'],
+        'contact_checked': '2026-12-16',
+        'phones': ['+49 176 77163163'],
+        'emails': ['geo.kirche@yahoo.de'],
+    },
+    {
+        'parent': 'ge-germany-austria',
+        'country': 'DE',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'checked': '2026-12-16',
+        'id': 'de-ge-osnabrueck-saint-nino',
+        'name': 'Saint Nino Georgian Orthodox Parish in Osnabrück',
+        'local': 'ოსნაბრიუკის წმ. ნინოს სახელობის სამრევლო',
+        'seat': 'Osnabrück',
+        'sources': ['https://www.eklesia.us/georgian-orthodox-churches/',
+         'https://cdn.landeskirche-hannovers.de/damfiles/default/landeskirche/landeskirchenamt-dokumente/abteilung-2/Flucht/Orthodoxe-Kirchen-in-Niedersachsen---Stand-9.12.2024.pdf-fd33e6bb08848a9b01e85e8f5e9577dc.pdf#page=8'],
+        'contact_sources': ['https://cdn.landeskirche-hannovers.de/damfiles/default/landeskirche/landeskirchenamt-dokumente/abteilung-2/Flucht/Orthodoxe-Kirchen-in-Niedersachsen---Stand-9.12.2024.pdf-fd33e6bb08848a9b01e85e8f5e9577dc.pdf#page=8'],
+        'contact_checked': '2026-12-16',
+        'phones': ['+49 178 6911855'],
+        'emails': ['mamaise@mrewli.de'],
+    },
+    {
+        'parent': 'ge-germany-austria',
+        'country': 'DE',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'checked': '2026-12-16',
+        'id': 'de-ge-achim-saint-george',
+        'name': 'Saint George Georgian Orthodox Parish of Bremen in Achim',
+        'local': 'წმ. გიორგის სახელობის სამრევლო',
+        'seat': 'Achim',
+        'sources': ['https://www.eklesia.us/georgian-orthodox-churches/',
+         'https://cdn.landeskirche-hannovers.de/damfiles/default/landeskirche/landeskirchenamt-dokumente/abteilung-2/Flucht/Orthodoxe-Kirchen-in-Niedersachsen---Stand-9.12.2024.pdf-fd33e6bb08848a9b01e85e8f5e9577dc.pdf#page=1',
+         'https://orthodoxnews.de/de/nachrichten/85814-georgisch-orthodoxe-gemeinde-bremen-gedachte-des-verstorbenen-patriarchen'],
+        'address': ['Magdeburger Straße 32', '28832 Achim, Germany'],
+        'address_source': 'https://cdn.landeskirche-hannovers.de/damfiles/default/landeskirche/landeskirchenamt-dokumente/abteilung-2/Flucht/Orthodoxe-Kirchen-in-Niedersachsen---Stand-9.12.2024.pdf-fd33e6bb08848a9b01e85e8f5e9577dc.pdf#page=1',
+        'contact_sources': ['https://cdn.landeskirche-hannovers.de/damfiles/default/landeskirche/landeskirchenamt-dokumente/abteilung-2/Flucht/Orthodoxe-Kirchen-in-Niedersachsen---Stand-9.12.2024.pdf-fd33e6bb08848a9b01e85e8f5e9577dc.pdf#page=1'],
+        'contact_checked': '2026-12-16',
+        'phones': ['+49 176 28218274'],
+        'emails': ['iljusha_@web.de'],
+    },
+    {
+        'parent': 'ge-germany-austria',
+        'country': 'DE',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'checked': '2026-12-16',
+        'id': 'de-ge-oldenburg-saints-ansgar-lambert',
+        'name': 'Saints Ansgar and Lambert Georgian Orthodox Parish in Oldenburg',
+        'local': 'Orthodoxe Gemeinde der Hll. Ansgar und Lambert',
+        'seat': 'Oldenburg',
+        'sources': ['https://www.oldenburg-orthodox.de/',
+         'https://orthodoxnews.de/de/mensch-und-kirche/85172-einheit-im-glauben-bei-gleichzeitiger-vielfalt-erzpriester-elias-schlepegrell.html'],
+        'address': ['Kapelle auf dem katholischen Friedhof',
+         'Ammerländer Heerstraße 40',
+         '26129 Oldenburg, Germany'],
+        'site': 'https://www.oldenburg-orthodox.de/',
+        'address_source': 'https://www.oldenburg-orthodox.de/',
+        'contact_sources': ['https://www.oldenburg-orthodox.de/'],
+        'contact_checked': '2026-12-16',
+        'phones': ['+49 176 28218274'],
+        'emails': ['iljusha_@web.de'],
+    },
+    {
+        'id': 'de-ge-paderborn-georgian-community',
+        'parent': 'ge-germany-austria',
+        'country': 'DE',
+        'kind': 'parish',
+        'rank': 'Church Community',
+        'name': 'Georgian Orthodox Church Community in Paderborn',
+        'local': 'Georgisch-Orthodoxe Gemeinde Paderborn',
+        'seat': 'Paderborn',
+        'address': ['Alexiuskapelle', 'Am Abdinghof', '33098 Paderborn, Germany'],
+        'address_source': 'https://www.teutonavigator.de/de/paderborner-land/terminal/detail/POI/p_100038381/alexiuskapelle',
+        'sources': ['https://www.dalheimer-klostermarkt.lwl.org/de/aussteller/georgisch-orthodoxe-gemeinde-paderborn/',
+         'https://www.teutonavigator.de/de/paderborner-land/terminal/detail/POI/p_100038381/alexiuskapelle',
+         'https://orthodoxnews.de/de/mensch-und-kirche/85172-einheit-im-glauben-bei-gleichzeitiger-vielfalt-erzpriester-elias-schlepegrell.html'],
+        'checked': '2026-12-16',
+    },
+])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_germany_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -10448,7 +10607,7 @@ def build():
               for parent, payload in payloads.items()}
     if actual != EXPECTED:
         raise ValueError("Germany parent counts changed: %r" % actual)
-    if len(ENGLISH_NAMES) != 658:
+    if len(ENGLISH_NAMES) != 666:
         raise ValueError("Germany English name coverage changed")
     return payloads
 
@@ -10518,7 +10677,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2))
         return 0
-    print("Germany branches: 658 rows")
+    print("Germany branches: 666 rows")
     for parent, count in sorted(EXPECTED.items()):
         print("%s: %d" % (parent, count))
     print("spine proposal: ep-ukrainian-western-europe under constantinople")

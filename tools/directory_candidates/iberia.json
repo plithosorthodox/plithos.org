@@ -375,6 +375,27 @@
       "checked": "2026-12-16",
       "canonical_roster": "https://www.qartulieklesiabcn.es/eparquia-europa-occidental",
       "reconciliation_ledger": "tools/directory_candidates/france.json, current_parish_review, ge-western-europe-france"
+    },
+    "pt-ep-contacts": {
+      "country": "PT",
+      "checked": "2026-12-16",
+      "scope": "All 24 Portuguese EP rows reconciled with the live metropolitan roster and ROCOR Lisbon",
+      "notes": {
+        "Valbom": "The official roster gives a second-floor apartment-format reference beside the priest's name and recurring service, without labeling it as the visitor venue, and no independent worship notice shows the flat is the worship entrance. Keep named parish and contacts while omitting the ambiguous address.",
+        "Monsul": "Both reciprocal first-party registers identify a chapel beside the Sumares family's residence as private. Keep the named parish, locality and directly published clergy contact so a visitor can confirm arrangements, without advertising the family's address as a public visitor point.",
+        "Ponta Delgada": "Active mission is in current jurisdiction roster and city is verified. No parish street or assigned clergy is shown there. A local immigrant association independently records an Orthodox Easter service at Igreja Nossa Senhora de Fátima in 2022, too old to present as the mission's recurring current place.",
+        "Lisbon Greek": "The current Greek parish serves at Nossa Senhora da Vitória. Older EP listing and Anglican host site place the predecessor community at São Paulo in Estoril. The current roster does not show either a separate same-name Estoril body or recurring EP worship there. Two lines use the explicitly printed non-Portuguese country codes.",
+        "Lisbon ROCOR": "The Diocese assigns its chancellery as the official contact for its Lisbon mission, including when and where to attend. The address belongs to the chancellery in London and is not a Lisbon worship address. Keep separate from the Moscow diocesan All Saints church and the two EP Lisbon communities.",
+        "Viana do Castelo": "The competent Portuguese EP listing prints the Spanish dialing prefix for its priest's phone. Preserve it.",
+        "Batalha": "The Orthodox monastery in Faniqueira and church at the Batalha parish are two current canonical entries of the same caretaker. The civil heritage monument Monastery of Santa Maria da Vitória is a different named site and its website must not be used as the Orthodox monastery's link.",
+        "Famalicão": "Municipality spelling corrected from Familicão to Famalicão while retaining the metropolitan-listed chapel and postcode."
+      },
+      "sources": [
+        "https://www.metropoliespo.com/p/comunidades.html",
+        "https://ec-patr.org/entities/iera-mitropoli-ispanias/",
+        "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=6",
+        "https://aipa-azores.com/wp-content/uploads/2024/08/1682589950.pdf#page=45"
+      ]
     }
   }
 }

@@ -19,6 +19,31 @@
       "https://abv.mk/biz/sv-ilija-skopje"
     ]
   },
+  "mk-bigorski-john-baptist-monastery": {
+    "address": [
+      "Бигорски манастир",
+      "Ростуше 1254",
+      "Северна Македонија"
+    ],
+    "address_source": "https://bigorski.org.mk/kontakt/",
+    "locality": "Rostushe",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://bigorski.org.mk/kontakt/",
+      "https://dke.org.mk/hramovi-i-manastiri/manastiri/"
+    ],
+    "site": "https://bigorski.org.mk/",
+    "phones": [
+      "+389 42 333 399"
+    ],
+    "contact_sources": [
+      "https://bigorski.org.mk/kontakt/"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "info@bigorski.org.mk"
+    ]
+  },
   "mk-gornjani-nikita-monastery": {
     "checked": "2026-12-16",
     "sources": [
@@ -92,6 +117,19 @@
       "https://abv.mk/biz/sv-georgij-skopje"
     ]
   },
+  "mk-kumanovo-nicholas-cathedral": {
+    "address": [
+      "Димитар Влахов бр. 40",
+      "Куманово, Северна Македонија"
+    ],
+    "address_source": "https://koe.mk/",
+    "locality": "Kumanovo",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://koe.mk/",
+      "https://koe.mk/eparhija/"
+    ]
+  },
   "mk-markova-sushica-demetrius-monastery": {
     "checked": "2026-12-16",
     "sources": [
@@ -104,6 +142,28 @@
       "Северна Македонија"
     ],
     "address_source": "https://abv.mk/biz/sv-dimitrija-markov-manastir-skopje"
+  },
+  "mk-osogovo-joachim-monastery": {
+    "address": [
+      "Манастир Свети Јоаким Осоговски",
+      "Крива Паланка, Северна Македонија"
+    ],
+    "address_source": "https://yellowpages.com.mk/firma/11158/%D0%9C%D0%90%D0%9D%D0%90%D0%A1%D0%A2%D0%98%D0%A0-%D0%A1%D0%92-%D0%88%D0%9E%D0%90%D0%9A%D0%98%D0%9C-%D0%9E%D0%A1%D0%9E%D0%93%D0%9E%D0%92%D0%A1%D0%9A%D0%98",
+    "locality": "Kriva Palanka",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://yellowpages.com.mk/firma/11158/%D0%9C%D0%90%D0%9D%D0%90%D0%A1%D0%A2%D0%98%D0%A0-%D0%A1%D0%92-%D0%88%D0%9E%D0%90%D0%9A%D0%98%D0%9C-%D0%9E%D0%A1%D0%9E%D0%93%D0%9E%D0%92%D0%A1%D0%9A%D0%98",
+      "https://koe.mk/eparhija/",
+      "https://povrzise.mk/firma/sv-joakim-osogovski-kriva-palanka"
+    ],
+    "phones": [
+      "+389 31 375 063"
+    ],
+    "contact_sources": [
+      "https://yellowpages.com.mk/firma/11158/%D0%9C%D0%90%D0%9D%D0%90%D0%A1%D0%A2%D0%98%D0%A0-%D0%A1%D0%92-%D0%88%D0%9E%D0%90%D0%9A%D0%98%D0%9C-%D0%9E%D0%A1%D0%9E%D0%93%D0%9E%D0%92%D0%A1%D0%9A%D0%98",
+      "https://povrzise.mk/firma/sv-joakim-osogovski-kriva-palanka"
+    ],
+    "contact_checked": "2026-12-16"
   },
   "mk-petrovec-george": {
     "checked": "2026-12-16",
@@ -123,6 +183,32 @@
     "contact_checked": "2026-12-16",
     "contact_sources": [
       "https://abv.mk/biz/sv-gjorgji-skopje"
+    ]
+  },
+  "mk-rajchica-george-monastery": {
+    "address": [
+      "Рајчица 1250",
+      "Дебар, Северна Македонија"
+    ],
+    "address_source": "https://bigorski.org.mk/kontakt/",
+    "locality": "Rajchica",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://bigorski.org.mk/kontakt/",
+      "https://bigorski.org.mk/metosi-skitovi/rajchica/",
+      "https://dke.org.mk/hramovi-i-manastiri/manastiri/"
+    ],
+    "parent": "mk-bigorski-john-baptist-monastery",
+    "rank": "Metochion",
+    "phones": [
+      "+389 46 834 916"
+    ],
+    "contact_sources": [
+      "https://bigorski.org.mk/kontakt/"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "mrajcica@t.mk"
     ]
   },
   "mk-skopje-avtokomanda-michael": {
@@ -267,6 +353,34 @@
     "contact_checked": "2026-12-16",
     "contact_sources": [
       "https://abv.mk/biz/sv-gjorgjija-skopje-2"
+    ]
+  },
+  "mk-veljusa-eleusa-monastery": {
+    "address": [
+      "Вељуса",
+      "Струмица, Северна Македонија"
+    ],
+    "address_source": "https://strumica.gov.mk/%D0%B2%D0%B5%D1%80%D1%81%D0%BA%D0%B8-%D0%BE%D0%B1%D1%98%D0%B5%D0%BA%D1%82%D0%B8/",
+    "locality": "Veljusa",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://strumica.gov.mk/%D0%B2%D0%B5%D1%80%D1%81%D0%BA%D0%B8-%D0%BE%D0%B1%D1%98%D0%B5%D0%BA%D1%82%D0%B8/",
+      "https://www.m-p-c.org/?page_id=121",
+      "https://www.tiveriopol.mk/%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B5%D1%81%D0%B2%D0%B5%D1%82%D0%B0-%D0%B1%D0%BE%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B8%D1%86%D0%B0-%D0%B5%D0%BB%D0%B5%D1%83/"
+    ]
+  },
+  "mk-vodocha-leontius-monastery": {
+    "address": [
+      "Водоча",
+      "Струмица, Северна Македонија"
+    ],
+    "address_source": "https://strumica.gov.mk/%D0%B2%D0%B5%D1%80%D1%81%D0%BA%D0%B8-%D0%BE%D0%B1%D1%98%D0%B5%D0%BA%D1%82%D0%B8/",
+    "locality": "Vodocha",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://strumica.gov.mk/%D0%B2%D0%B5%D1%80%D1%81%D0%BA%D0%B8-%D0%BE%D0%B1%D1%98%D0%B5%D0%BA%D1%82%D0%B8/",
+      "https://www.m-p-c.org/?page_id=121",
+      "https://www.tiveriopol.mk/%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80-%D1%81%D0%B2-%D0%BB%D0%B5%D0%BE%D0%BD%D1%82%D0%B8%D1%98-%D0%B2%D0%BE%D0%B4%D0%BE%D1%87%D0%B0/"
     ]
   },
   "mk-volkovo-athanasius": {

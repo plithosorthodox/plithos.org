@@ -724,6 +724,13 @@
           "reason": "The public listing calls the building a monastery and the diocesan list calls it a church. The address matches the locality. Hold contact until the label/role is confirmed."
         }
       ]
+    },
+    "mk-monastic-public": {
+      "checked": "2026-12-16",
+      "contacts": "https://bigorski.org.mk/kontakt/",
+      "method": "Use direct monastery contacts where the monastery identifies them. The Kumanovo site lists an eparchy office phone and email, which remain on the eparchy rather than being duplicated on the cathedral.",
+      "relationship_source": "https://bigorski.org.mk/metosi-skitovi/rajchica/",
+      "regional_visitor_locations": "https://strumica.gov.mk/%D0%B2%D0%B5%D1%80%D1%81%D0%BA%D0%B8-%D0%BE%D0%B1%D1%98%D0%B5%D0%BA%D1%82%D0%B8/"
     }
   }
 }

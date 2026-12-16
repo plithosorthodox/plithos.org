@@ -48,5 +48,439 @@
       "https://diocesisvitoria.org/d-juan-carlos-elizalde-visita-la-iglesia-ortdoxa-georgiana-san-jorge-en-vitoria-gasteiz/"
     ],
     "checked": "2026-12-16"
+  },
+  "pt-ep-albufeira-thomas": {
+    "locality": "Albufeira",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "phones": [
+      "+351 964 871 744"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "vovcun@gmail.com"
+    ]
+  },
+  "pt-ep-alverca-vladimir-olga": {
+    "locality": "Alverca do Ribatejo",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "phones": [
+      "+351 969 032 670"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "igorgalja@mail.ru"
+    ]
+  },
+  "pt-ep-aveiro-nicholas": {
+    "locality": "Aveiro",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "phones": [
+      "+351 933 562 696"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "igoryaremus@gmail.com"
+    ]
+  },
+  "pt-ep-batalha-job-pochaev": {
+    "locality": "Batalha",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "phones": [
+      "+351 961 702 393"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "yura.dirigent@gmail.com"
+    ]
+  },
+  "pt-ep-batalha-three-hierarchs-monastery": {
+    "locality": "Faniqueira",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "phones": [
+      "+351 961 702 393"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "yura.dirigent@gmail.com"
+    ]
+  },
+  "pt-ep-braga-all-saints-ukraine": {
+    "locality": "Braga",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "phones": [
+      "+351 920 514 809"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "tkachuk.dymitro@gmail.com"
+    ]
+  },
+  "pt-ep-castelo-branco-michael": {
+    "locality": "Castelo Branco",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "phones": [
+      "+351 967 363 259"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "ivanbuhakov78.uk@gmail.com"
+    ]
+  },
+  "pt-ep-coimbra-george": {
+    "locality": "Coimbra",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "phones": [
+      "+351 967 363 259"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "ivanbuhakov78.uk@gmail.com"
+    ]
+  },
+  "pt-ep-famalicao-myrrhbearers": {
+    "locality": "Vila Nova de Famalicão",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "address": [
+      "Capela de Santo António",
+      "Rua Alves Roçadas",
+      "4760-118 Vila Nova de Famalicão"
+    ],
+    "address_source": "https://www.metropoliespo.com/p/comunidades.html",
+    "phones": [
+      "+351 937 624 951"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "fr.ignatiylitynskyy@gmail.com"
+    ]
+  },
+  "pt-ep-faro-trinity": {
+    "locality": "Faro",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "phones": [
+      "+351 964 871 744"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "vovcun@gmail.com"
+    ]
+  },
+  "pt-ep-figueira-ukrainian-mission": {
+    "locality": "Figueira da Foz",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "phones": [
+      "+351 967 363 259"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "ivanbuhakov78.uk@gmail.com"
+    ]
+  },
+  "pt-ep-lagos-protection": {
+    "locality": "Lagos",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "phones": [
+      "+351 938 681 101"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "ruslanugornyky@gmail.com"
+    ]
+  },
+  "pt-ep-lisbon-john-baptist-ukrainian": {
+    "locality": "Lisboa",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "phones": [
+      "+351 969 032 670"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "igorgalja@mail.ru"
+    ]
+  },
+  "pt-ep-lisbon-theotokos-greek": {
+    "locality": "Lisboa",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "phones": [
+      "+30 697 708 1183",
+      "+34 651 584 741"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Igreja de Nossa Senhora da Vitória",
+      "Rua da Vitória 104",
+      "1100-619 Lisboa"
+    ],
+    "address_source": "https://www.metropoliespo.com/p/comunidades.html"
+  },
+  "pt-ep-mafra-andrew": {
+    "locality": "Mafra",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "phones": [
+      "+351 969 032 670"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "igorgalja@mail.ru"
+    ]
+  },
+  "pt-ep-marinha-grande-nativity-theotokos": {
+    "locality": "Marinha Grande",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "phones": [
+      "+351 961 702 393"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "yura.dirigent@gmail.com"
+    ]
+  },
+  "pt-ep-monsul-gregory-palamas": {
+    "locality": "Monsul",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html",
+      "https://ec-patr.org/entities/iera-mitropoli-ispanias/"
+    ],
+    "address": [],
+    "phones": [
+      "+351 969 146 558"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "op14089@mail.telepac.pt"
+    ]
+  },
+  "pt-ep-ponta-delgada-ukrainian-mission": {
+    "locality": "Ponta Delgada",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "address": [],
+    "seat": "Ponta Delgada"
+  },
+  "pt-ep-porto-blaise": {
+    "locality": "Valbom",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "address": [],
+    "name": "St Blaise Orthodox Parish in Valbom",
+    "local": "Paróquia Ortodoxa de São Brás",
+    "phones": [
+      "+351 969 485 160"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "dumansky@hotmail.com"
+    ]
+  },
+  "pt-ep-porto-panteleimon": {
+    "locality": "Porto",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "phones": [
+      "+351 967 363 259"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "ivanbuhakov78.uk@gmail.com"
+    ]
+  },
+  "pt-ep-povoa-theodosius": {
+    "locality": "Póvoa de Varzim",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "phones": [
+      "+351 939 075 059"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "padre_sergiy@hotmail.com"
+    ]
+  },
+  "pt-ep-trofa-catherine": {
+    "locality": "Trofa",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "phones": [
+      "+351 939 075 059"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "padre_sergiy@hotmail.com"
+    ]
+  },
+  "pt-ep-viana-andrew": {
+    "locality": "Viana do Castelo",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "phones": [
+      "+34 687 300 942"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "padrevasili@hotmail.es"
+    ]
+  },
+  "pt-ep-vila-real-john-forerunner": {
+    "locality": "Vila Real",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "phones": [
+      "+351 915 613 630"
+    ],
+    "contact_sources": [
+      "https://www.metropoliespo.com/p/comunidades.html"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "sergio.ua000@gmail.com"
+    ]
+  },
+  "pt-rocor-lisbon-diocesan-mission": {
+    "locality": "Lisboa",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=6",
+      "https://orthodox-europe.org/english/diocese/chancellery/"
+    ],
+    "phones": [
+      "+44 20 3620 8309"
+    ],
+    "emails": [
+      "chancellery@orthodox-europe.org"
+    ],
+    "contact_sources": [
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=6",
+      "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=1"
+    ],
+    "contact_checked": "2026-12-16"
   }
 }
