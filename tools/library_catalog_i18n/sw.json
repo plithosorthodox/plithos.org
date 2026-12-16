@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "ec91054165e05f1fec625c0738464d46aabcd53b7d589caecc1c979ef088131d",
+  "catalog_sha256": "c9a3e620b9795b79882fed1edee6843a995c80a5beeaf6e5b8645cf290b371a4",
   "format": "plithos-library-catalog-i18n-language-source",
   "language": "sw",
   "terms": {
@@ -19,21 +19,35 @@
       "description": "Kuhani mkuu wa Edessa, ambaye alikuwa ameongoza dhabihu za jiji hilo, anakuwa Mkristo na kuhukumiwa na gavana aliyekuwa rafiki yake. Kutoka kwa kumbukumbu za Kisiria za jiji hilo, ambapo Kanisa lilikita mizizi mapema na kuweka kumbukumbu yake katika lugha yake yenyewe.",
       "title": "Matendo ya Sharbil"
     },
-    "akathist-athanasius-athos-cu": {
-      "description": "Akathisti ya Kislavoni cha Kanisa kwa Mtakatifu Athanasi wa Athos, iliyochapishwa tena kutoka toleo la Moscow Synodal Press la 1908 lililotolewa na Skiti ya Kirusi ya Kupaa kwa Bwana katika Mlima Athos. Vistari vifupi vinachukua nafasi ya vistari vya uchapaji vya toleo.",
-      "title": "Akathisti kwa Mtakatifu Athanasi wa Athos, Mtenda Miujiza (Kislavoni cha Kanisa)"
-    },
-    "akathist-theotokos-cu": {
-      "description": "Akathisti Mkuu kamili ya Kislavoni cha Kanisa kutoka maandishi yaliyopokelewa ya Triodioni ya Mfungo Mkuu: kontakio ya mwanzo, ikoi kumi na mbili na kondakia nyingine kumi na mbili, agizo la kurudia, na sala ya mwisho. Unakili wa HIP wa Orthlib ulio katika milki ya umma unahifadhi alama za mkazo, titla, herufi za kale, vichwa na vifupisho vilivyopokelewa.",
-      "title": "Wimbo wa Akathisti kwa Mzazi-Mungu Mtakatifu Sana (Kislavoni cha Kanisa)"
-    },
     "akathist-ambrose-optina-cu": {
       "description": "Akathisti kamili ya Kislavoni cha Kanisa kwa Mtakatifu Ambrosi wa Optina: kondakia kumi na tatu, ikoi kumi na mbili, agizo la kurudia kontakio ya mwisho na kurudi kwenye ikos na kontakio ya kwanza, na sala ya mwisho. Haya ndiyo maandishi yaliyoidhinishwa na Kanisa la Kiorthodoksi la Urusi chini ya Patriarki Pimen tarehe 22 Septemba 1988 na kuchapishwa na Monasteri ya Optina.",
       "title": "Akathisti kwa Mtakatifu Ambrosi wa Optina (Kislavoni cha Kanisa)"
     },
+    "akathist-ambrose-optina-sr": {
+      "title": "Akathisti kwa Mtakatifu Ambrosi wa Optina (Kiserbia)",
+      "description": "Akathisti kamili ya Kiserbia kwa Mtakatifu Ambrosi wa Optina: kondakia kumi na tatu, ikoi kumi na mbili, agizo la kurudia kontakion ya mwisho na kurudi kwenye ikos na kontakion ya kwanza, na sala ya mwisho. Bojan Borovicanin aliitafsiri na kuihariri huko Kragujevac mwaka 2020 kutoka maandishi ya Kislavoni cha Kanisa yaliyoidhinishwa na Kanisa la Kiorthodoksi la Urusi chini ya Patriarki Pimen tarehe 22 Septemba 1988; Biljana Todorcevic alikagua na kusahihisha maandishi ya Kiserbia. Chanzo kinatoa maandishi haya bila hakimiliki kwa matumizi yasiyo na mipaka."
+    },
+    "akathist-athanasius-athos-cu": {
+      "description": "Akathisti ya Kislavoni cha Kanisa kwa Mtakatifu Athanasi wa Athos, iliyochapishwa tena kutoka toleo la Moscow Synodal Press la 1908 lililotolewa na Skiti ya Kirusi ya Kupaa kwa Bwana katika Mlima Athos. Vistari vifupi vinachukua nafasi ya vistari vya uchapaji vya toleo.",
+      "title": "Akathisti kwa Mtakatifu Athanasi wa Athos, Mtenda Miujiza (Kislavoni cha Kanisa)"
+    },
+    "akathist-divine-passion-en": {
+      "title": "Akathisti, au Sala kwa heshima ya Mateso ya Kimungu ya Bwana wetu Yesu Kristo",
+      "description": "Toleo la 1859 linamtaja mwandishi kuwa Inosenti, Askofu Mkuu wa Odessa; anaheshimiwa kama Askofu Mkuu Mtakatifu Inosenti wa Kherson na Taurida. Ibada kamili ya Askofu Mkuu Mtakatifu Inosenti kwa heshima ya Mateso ya Kimungu ya Kristo, katika tafsiri ya Kiingereza ya John Mason Neale. Ina sala za mwanzo, oda na kanuni, Akathisti kamili yenye kondakia kumi na tatu na ikoi kumi na mbili, kuabudu majeraha matano, na oda, sifa na troparia za mwisho. Maneno, matumizi ya herufi kubwa, uakifishaji na mpangilio wa sehemu ni wa toleo la 1859.",
+      "date": "ilitungwa kabla ya 1857; tafsiri hii ya Kiingereza ni ya 1859"
+    },
     "akathist-kazan-icon-cu": {
       "description": "Akathisti ya Kislavoni cha Kanisa mbele ya Ikoni ya Kazan ya Mzazi-Mungu Mtakatifu Sana, iliyochapishwa tena kutoka toleo la kumi na moja lililochapishwa na Synodal Press mwaka 1897. Vistari vifupi vinachukua nafasi ya vistari vya uchapaji vya toleo.",
       "title": "Akathisti kwa Mzazi-Mungu Mtakatifu Sana mbele ya Ikoni yake ya Kazan yenye Kutenda Miujiza (Kislavoni cha Kanisa)"
+    },
+    "akathist-thanksgiving-en": {
+      "title": "ACATHISTUS: Shukrani kwa Mungu kwa Kila Jambo (Kiingereza)",
+      "description": "Tafsiri kamili ya Kiingereza kutoka Akafist podiaka Bohovi za vse ya Kiukrainia: kondakia kumi na tatu na ikoi kumi na mbili za kumshukuru Mungu kwa vipawa vinavyoonekana na visivyoonekana vya uumbaji, maongozi, ukombozi, Kanisa na uzima wa milele. Toleo la TranscUlturAl la 2011 linamtaja mtunzi kuwa hajulikani na kusema kuwa kazi hii inaaminika kuwa ilikusanywa kutoka maandishi ya Mtakatifu Yohane Krisostomo. Toleo hili linaunganisha mistari iliyokatwa kimwili katika jarida na kuandika mstari mmoja wa uchapaji kama kistari kifupi.",
+      "date": "tarehe haijulikani; tafsiri hii ya Kiingereza ni ya 2011"
+    },
+    "akathist-theotokos-cu": {
+      "description": "Akathisti Mkuu kamili ya Kislavoni cha Kanisa kutoka maandishi yaliyopokelewa ya Triodioni ya Mfungo Mkuu: kontakio ya mwanzo, ikoi kumi na mbili na kondakia nyingine kumi na mbili, agizo la kurudia, na sala ya mwisho. Unakili wa HIP wa Orthlib ulio katika milki ya umma unahifadhi alama za mkazo, titla, herufi za kale, vichwa na vifupisho vilivyopokelewa.",
+      "title": "Wimbo wa Akathisti kwa Mzazi-Mungu Mtakatifu Sana (Kislavoni cha Kanisa)"
     },
     "akathist-theotokos-el": {
       "description": "Huimbwa kwa kusimama, kama jina lake linavyosema, katika Ijumaa za Mfungo Mkuu na kwa ukamilifu wake Jumamosi ya juma la tano. Ina beti ishirini na nne ambazo herufi zake za kwanza zinafuata alfabeti, na salamu mia moja arobaini na nne zinazoanza kwa neno \"Salamu\", kila moja ikielekezwa kwa Mzazi-Mungu, zikitanguliwa na kontakio na kumaliziwa na kontakio ya kumi na tatu. Ni ya karne ya sita; kwa muda mrefu Kanisa limemtaja Romanos Mtunga-Melodia miongoni mwa wale ambao huenda waliiandika, bila kuthibitisha jambo hilo. Haya ndiyo maandishi ya asili ya Kigiriki.",
@@ -42,16 +56,6 @@
     "akathist-theotokos-en": {
       "description": "Huimbwa kwa kusimama, kama jina lake linavyosema, katika Ijumaa za Mfungo Mkuu na kwa ukamilifu wake Jumamosi ya juma la tano. Ina beti ishirini na nne ambazo herufi zake za kwanza zinafuata alfabeti, na salamu mia moja arobaini na nne zinazoanza kwa neno \"Salamu\", kila moja ikielekezwa kwa Mzazi-Mungu, zikitanguliwa na kontakio na kumaliziwa na kontakio ya kumi na tatu. Ni ya karne ya sita; kwa muda mrefu Kanisa limemtaja Romanos Mtunga-Melodia miongoni mwa wale ambao huenda waliiandika, bila kuthibitisha jambo hilo. Hii ni tafsiri ya Kiingereza ya toleo lililochapishwa London mwaka 1919 kwa matumizi ya Kanisa la Kigiriki la Orthodoksi huko. Toleo linaweka Kigiriki na Kiingereza katika kurasa zinazotazamana na kupanga yote mawili kwa utaratibu wa kuimba ibada, likionyesha sehemu ya kuhani na majibu ya kwaya. Wafasiri waliunda akrostiki yao wenyewe badala ya alfabeti ya Kigiriki: beti ishirini na nne zinaanza A hadi Z, huku J na X zikirukwa ili idadi ibaki ileile.",
       "title": "Wimbo wa Akathisti kwa Mzazi-Mungu Mtakatifu Sana (Kiingereza)"
-    },
-    "akathist-divine-passion-en": {
-      "title": "Akathisti, au Sala kwa heshima ya Mateso ya Kimungu ya Bwana wetu Yesu Kristo",
-      "description": "Toleo la 1859 linamtaja mwandishi kuwa Inosenti, Askofu Mkuu wa Odessa; anaheshimiwa kama Askofu Mkuu Mtakatifu Inosenti wa Kherson na Taurida. Ibada kamili ya Askofu Mkuu Mtakatifu Inosenti kwa heshima ya Mateso ya Kimungu ya Kristo, katika tafsiri ya Kiingereza ya John Mason Neale. Ina sala za mwanzo, oda na kanuni, Akathisti kamili yenye kondakia kumi na tatu na ikoi kumi na mbili, kuabudu majeraha matano, na oda, sifa na troparia za mwisho. Maneno, matumizi ya herufi kubwa, uakifishaji na mpangilio wa sehemu ni wa toleo la 1859.",
-      "date": "ilitungwa kabla ya 1857; tafsiri hii ya Kiingereza ni ya 1859"
-    },
-    "akathist-thanksgiving-en": {
-      "title": "ACATHISTUS: Shukrani kwa Mungu kwa Kila Jambo (Kiingereza)",
-      "description": "Tafsiri kamili ya Kiingereza kutoka Akafist podiaka Bohovi za vse ya Kiukrainia: kondakia kumi na tatu na ikoi kumi na mbili za kumshukuru Mungu kwa vipawa vinavyoonekana na visivyoonekana vya uumbaji, maongozi, ukombozi, Kanisa na uzima wa milele. Toleo la TranscUlturAl la 2011 linamtaja mtunzi kuwa hajulikani na kusema kuwa kazi hii inaaminika kuwa ilikusanywa kutoka maandishi ya Mtakatifu Yohane Krisostomo. Toleo hili linaunganisha mistari iliyokatwa kimwili katika jarida na kuandika mstari mmoja wa uchapaji kama kistari kifupi.",
-      "date": "tarehe haijulikani; tafsiri hii ya Kiingereza ni ya 2011"
     },
     "aphrahat-select-demonstrations": {
       "caution": "Afrahati hapewi cheo cha mtakatifu hapa. Kanisa la Orthodoksi linamkumbuka Mwajemi aitwaye Afraati tarehe ishirini na tisa Januari, lakini huyo ni mtu mwingine: mkaaji wa jangwani wa Antiokia ambaye Theodoret alikutana naye akiwa mvulana na ambaye alikufa karibu miaka sitini baada ya Mwenye Hekima. Watu hawa wawili hutazamwa mara nyingi kuwa mtu mmoja. Hakuna alichoandika Afrahati kilichowahi kulaaniwa, na hakuna mtaguso unaomtaja; aliandika karne moja kabla ya Efeso, katika kanisa ambalo halikuwa bado limegawanywa na mabishano yaliyokuwa yakija katika ulimwengu wa Kigiriki. Fundisho lake la nane linafundisha kwamba roho hulala kaburini hadi ufufuo, jambo ambalo si fundisho la Kanisa; fundisho la Kanisa linasemwa katika sala zake kwa waliolala.",
@@ -97,6 +101,10 @@
     "bible-arc": {
       "description": "Agano Jipya katika Kiaramu, katika Peshitta ya Kisiria.",
       "title": "Agano Jipya (Kiaramu)"
+    },
+    "bible-bg": {
+      "title": "Agano Jipya (Kibulgaria)",
+      "description": "Agano Jipya kwa Kibulgaria, katika toleo la Sinodi Takatifu lililochapishwa mjini Sofia mwaka 1992."
     },
     "bible-bn": {
       "description": "Agano Jipya katika Kibengali. Ni toleo ambalo Agano la Kale la Kibengali la tovuti hii limetolewa.",
@@ -538,6 +546,10 @@
       "description": "Kigiriki cha barua kwa Diognetus.",
       "title": "Waraka kwa Diognetus (Kigiriki)"
     },
+    "euchology-shann-1891": {
+      "title": "Eukolojia: Mwongozo wa Sala wa Kanisa Takatifu la Kiorthodoksi",
+      "description": "Mwongozo wa Kiingereza wa G. V. Shann wa 1891, ulioandikwa hasa kama kitabu cha mkononi kwa walei. Unatoa muhtasari mfupi lakini kamili wa ibada ya kila siku ya Kanisa la Kiorthodoksi, ukiwemo Vesperi, Komplini, Ibada ya Usiku wa Manane, Matini, Saa za Sala, Typika, sehemu zinazosikika za Liturujia ya Kimungu, sala kabla na baada ya Ushirika Mtakatifu, ibada za Jumapili na siku za juma, ibada za sikukuu kuu, ibada za Mateso na Pasaka, kanoni, diptyki, na kalenda. Matini kamili yanapatikana hapa Maktabani, na nakala kamili ya picha iliyo katika milki ya umma inaendelea kupatikana kama toleo la chanzo."
+    },
     "eusebius-church-history": {
       "caution": "Eusebio alitengwa kwa muda huko Antiokia mwaka 325 kwa kuunga mkono Uario na akaondolewa lawama Nikea mwaka huohuo; Mtaguso Mkuu wa Saba ulimwita Muario. Anasomwa hapa kama mwanahistoria wa kwanza wa Kanisa, kwa ajili ya hati na masimulizi ya mashahidi wa imani ambayo yeye pekee alihifadhi, si kama mwalimu wa mafundisho.",
       "description": "Historia ya kwanza ya Kanisa, kutoka kwa mitume hadi amani ya Konstantino, ikihifadhi hati nyingi na masimulizi ya mashahidi wa imani ambayo vinginevyo yangepotea.",
@@ -550,6 +562,10 @@
     "fragments-of-papias": {
       "description": "Vipande vilivyosalia vya vile vitabu vitano vya Papias, askofu wa Hierapolis, juu ya maneno ya Bwana, vilivyohifadhiwa katika manukuu na waandikaji wa baadaye. Zinatia ndani simulizi lake la asili ya Injili za Marko na Mathayo na mapokeo yaliyopokelewa kutoka kwa wale waliokuwa wamewasikia mitume.",
       "title": "Vipande vya Papias"
+    },
+    "great-euchologion-1869-el": {
+      "title": "Eukolojia Kuu",
+      "description": "Toleo kamili la Venice la 1869 la Eukolojia Kuu katika Kigiriki. Lina ibada za Mafumbo Matakatifu saba, mzunguko wa kila siku, baraka, kuwekwa wakfu, sala kwa mahitaji maalum, sala za kufukuza pepo za Ubatizo, na sala saba rasmi za kufukuza pepo ambazo kwa mapokeo zinahusishwa na Mtakatifu Basili Mkuu na Mtakatifu Yohane Krisostomo. Rekodi hii ya Maktaba inatoa nakala kamili ya picha iliyo katika milki ya umma na nakala iliyokaguliwa ya sala saba rasmi za kufukuza pepo."
     },
     "gregory-great-pastoral-rule": {
       "description": "Juu ya mzigo wa ofisi ya uchungaji na jinsi mchungaji anapaswa kufundisha kila aina ya nafsi tofauti.",
@@ -816,6 +832,10 @@
       "description": "Maandishi ya Kigiriki ya mahubiri ya Kikristo ya kale zaidi yaliyosalia, kama Kirsopp Lake alivyochapisha.",
       "title": "Mahubiri ya Kale (Kigiriki)"
     },
+    "service-book-hapgood-1906": {
+      "title": "Kitabu cha Ibada cha Kanisa Takatifu la Kiorthodoksi-Katoliki la Kitume (Kigiriki-Kirusi)",
+      "description": "Toleo kamili lililorekebishwa la 1922 la kitabu cha ibada cha Kiingereza cha Isabel Florence Hapgood, lililokusanywa na kutafsiriwa kutoka vitabu vya ibada vya Kislavoni cha Kanisa la Urusi na kulinganishwa na vitabu vya ibada vya Kigiriki. Kurasa zake 615 zinajumuisha ibada za kila siku, Liturujia za Kimungu, sikukuu kuu, Ubatizo, Kupakwa Krismati, Kuungama, Taji la Ndoa, Mpako wa Wagonjwa, kuwekwa wakfu, ibada za mazishi, baraka za maji, sala za safari, shukrani, na baraka nyingine. Hapgood anaeleza kwamba hakuna juzuu moja inayoweza kuwa na kila ibada ya Kiorthodoksi; huu ndio uteuzi mpana alioona unahitajika kwa kawaida."
+    },
     "seven-ecumenical-councils": {
       "description": "Katika toleo la Henry R. Percival la 1900, kitabu hiki kinakusanya maamuzi ya imani na kanuni za mitaguso saba iliyopokelewa kuwa mikuu, pamoja na kanuni za sinodi kadhaa za mahali zilizopokelewa katika mapokeo ya kikanoni, kila moja ikiwa na maelezo ya mhariri. Yamepangwa kwa tarehe: Mtaguso wa Kwanza wa Nikea mwaka 325 pamoja na Kanuni yake ya Imani na kanuni (sehemu 1); kanuni za mitaguso ya mahali ya Ancyra, Gangra, Neocaesarea, Antiokia, Laodikia na mingine (sehemu 2); Mtaguso wa Kwanza wa Konstantinopoli mwaka 381 (sehemu 3); Mtaguso wa Efeso mwaka 431 (sehemu 4); Mtaguso wa Kalkedoni mwaka 451 na uamuzi wake wa imani (sehemu 5); Mtaguso wa Pili wa Konstantinopoli mwaka 553 (sehemu 6); Mtaguso wa Tatu wa Konstantinopoli mwaka 680-681 (sehemu 7); kanuni za Mtaguso wa Trullo, unaoitwa pia Quinisext (sehemu 8); kanuni za sinodi za Sardica, Carthage, Konstantinopoli na mingine (sehemu 9); Mtaguso wa Pili wa Nikea mwaka 787 kuhusu ikoni takatifu (sehemu 10); na kiambatisho cha kanuni na maamuzi yasiyo na mamlaka kamili ya kimtaguso (sehemu 11).",
       "title": "Mitaguso Saba Mikuu: Kanuni na Maamuzi ya Imani"
@@ -851,22 +871,6 @@
     "vincent-lerins-commonitory": {
       "description": "Kikiandikwa karibu mwaka 434 kwa jina la kalamu Peregrinus, Kumbusho linatoa kanuni ya kawaida ya kutofautisha imani katoliki na uzushi: kile kilichoaminiwa kila mahali, siku zote na watu wote. Ni kauli kuu ya Mababa juu ya Mapokeo kama kipimo cha mafundisho.",
       "title": "Kumbusho"
-    },
-    "akathist-ambrose-optina-sr": {
-      "title": "Akathisti kwa Mtakatifu Ambrosi wa Optina (Kiserbia)",
-      "description": "Akathisti kamili ya Kiserbia kwa Mtakatifu Ambrosi wa Optina: kondakia kumi na tatu, ikoi kumi na mbili, agizo la kurudia kontakion ya mwisho na kurudi kwenye ikos na kontakion ya kwanza, na sala ya mwisho. Bojan Borovicanin aliitafsiri na kuihariri huko Kragujevac mwaka 2020 kutoka maandishi ya Kislavoni cha Kanisa yaliyoidhinishwa na Kanisa la Kiorthodoksi la Urusi chini ya Patriarki Pimen tarehe 22 Septemba 1988; Biljana Todorcevic alikagua na kusahihisha maandishi ya Kiserbia. Chanzo kinatoa maandishi haya bila hakimiliki kwa matumizi yasiyo na mipaka."
-    },
-    "euchology-shann-1891": {
-      "title": "Eukolojia: Mwongozo wa Sala wa Kanisa Takatifu la Kiorthodoksi",
-      "description": "Mwongozo wa Kiingereza wa G. V. Shann wa 1891, ulioandikwa hasa kama kitabu cha mkononi kwa walei. Unatoa muhtasari mfupi lakini kamili wa ibada ya kila siku ya Kanisa la Kiorthodoksi, ukiwemo Vesperi, Komplini, Ibada ya Usiku wa Manane, Matini, Saa za Sala, Typika, sehemu zinazosikika za Liturujia ya Kimungu, sala kabla na baada ya Ushirika Mtakatifu, ibada za Jumapili na siku za juma, ibada za sikukuu kuu, ibada za Mateso na Pasaka, kanoni, diptyki, na kalenda. Matini kamili yanapatikana hapa Maktabani, na nakala kamili ya picha iliyo katika milki ya umma inaendelea kupatikana kama toleo la chanzo."
-    },
-    "great-euchologion-1869-el": {
-      "title": "Eukolojia Kuu",
-      "description": "Toleo kamili la Venice la 1869 la Eukolojia Kuu katika Kigiriki. Lina ibada za Mafumbo Matakatifu saba, mzunguko wa kila siku, baraka, kuwekwa wakfu, sala kwa mahitaji maalum, sala za kufukuza pepo za Ubatizo, na sala saba rasmi za kufukuza pepo ambazo kwa mapokeo zinahusishwa na Mtakatifu Basili Mkuu na Mtakatifu Yohane Krisostomo. Rekodi hii ya Maktaba inatoa nakala kamili ya picha iliyo katika milki ya umma na nakala iliyokaguliwa ya sala saba rasmi za kufukuza pepo."
-    },
-    "service-book-hapgood-1906": {
-      "title": "Kitabu cha Ibada cha Kanisa Takatifu la Kiorthodoksi-Katoliki la Kitume (Kigiriki-Kirusi)",
-      "description": "Toleo kamili lililorekebishwa la 1922 la kitabu cha ibada cha Kiingereza cha Isabel Florence Hapgood, lililokusanywa na kutafsiriwa kutoka vitabu vya ibada vya Kislavoni cha Kanisa la Urusi na kulinganishwa na vitabu vya ibada vya Kigiriki. Kurasa zake 615 zinajumuisha ibada za kila siku, Liturujia za Kimungu, sikukuu kuu, Ubatizo, Kupakwa Krismati, Kuungama, Taji la Ndoa, Mpako wa Wagonjwa, kuwekwa wakfu, ibada za mazishi, baraka za maji, sala za safari, shukrani, na baraka nyingine. Hapgood anaeleza kwamba hakuna juzuu moja inayoweza kuwa na kila ibada ya Kiorthodoksi; huu ndio uteuzi mpana alioona unahitajika kwa kawaida."
     }
   }
 }

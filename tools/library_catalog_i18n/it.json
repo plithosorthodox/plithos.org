@@ -2,7 +2,7 @@
   "format": "plithos-library-catalog-i18n-language-source",
   "version": 1,
   "language": "it",
-  "catalog_sha256": "ec91054165e05f1fec625c0738464d46aabcd53b7d589caecc1c979ef088131d",
+  "catalog_sha256": "c9a3e620b9795b79882fed1edee6843a995c80a5beeaf6e5b8645cf290b371a4",
   "terms": {
     "19th century": "XIX secolo",
     "20th century": "XX secolo",
@@ -19,6 +19,14 @@
       "title": "Gli Atti di Sharbil",
       "description": "Il sommo sacerdote di Edessa, che aveva guidato i sacrifici della città, diventa cristiano ed è processato dal governatore che era stato suo amico. Dai registri siriaci di quella città, dove la Chiesa mise radici presto e mantenne la propria memoria nella propria lingua."
     },
+    "akathist-ambrose-optina-cu": {
+      "title": "Acatisto a sant'Ambrogio di Optina (slavo ecclesiastico)",
+      "description": "L'Acatisto completo in slavo ecclesiastico a sant'Ambrogio di Optina: tredici kontakia, dodici ikoi, l'indicazione di ripetere l'ultimo kontakion e tornare al primo ikos e kontakion, e la preghiera conclusiva. Questo è il testo approvato dalla Chiesa Ortodossa Russa sotto il patriarca Pimen il 22 settembre 1988 e pubblicato dal Monastero di Optina."
+    },
+    "akathist-ambrose-optina-sr": {
+      "title": "Acatisto a sant'Ambrogio di Optina (serbo)",
+      "description": "L'Acatisto serbo completo a sant'Ambrogio di Optina: tredici kondakia, dodici ikoi, l'indicazione di ripetere l'ultimo kontakion e tornare al primo ikos e kontakion, e la preghiera conclusiva. Bojan Borovicanin lo tradusse e curò a Kragujevac nel 2020 dal testo in slavo ecclesiastico approvato dalla Chiesa Ortodossa Russa sotto il patriarca Pimen il 22 settembre 1988; Biljana Todorcevic verificò e revisionò il testo serbo. La fonte rende disponibile questo testo senza diritti d'autore per uso illimitato."
+    },
     "akathist-athanasius-athos-cu": {
       "title": "Acatisto al nostro venerabile padre Atanasio l'Atonita, taumaturgo (slavo ecclesiastico)",
       "description": "L'acatisto in slavo ecclesiastico a Sant'Atanasio dell'Athos, riprodotto dall'edizione del 1908 della Tipografia sinodale di Mosca, pubblicata dallo skite russo dell'Ascensione sul Monte Athos. I trattini sostituiscono i segni tipografici dell'edizione."
@@ -28,14 +36,18 @@
       "title": "Acatisto; ovvero, preghiere in onore della divina Passione di nostro Signore Gesù Cristo",
       "date": "composto prima del 1857; questa traduzione inglese è del 1859"
     },
+    "akathist-kazan-icon-cu": {
+      "title": "Acatisto alla Santissima Madre di Dio davanti alla sua miracolosa icona di Kazan (slavo ecclesiastico)",
+      "description": "L'acatisto in slavo ecclesiastico davanti all'icona di Kazan della Santissima Madre di Dio, riprodotto dall'undicesima edizione stampata dalla Tipografia sinodale nel 1897. I trattini sostituiscono i segni tipografici dell'edizione."
+    },
     "akathist-thanksgiving-en": {
       "description": "Traduzione inglese completa dell'ucraino Akafist podiaka Bohovi za vse: tredici kontakia e dodici ikoi di ringraziamento a Dio per i doni visibili e invisibili della creazione, della provvidenza, della redenzione, della Chiesa e della vita eterna. L'edizione TranscUlturAl del 2011 indica l'autore come anonimo e afferma che si ritiene che l'opera sia stata composta sulla base degli scritti di san Giovanni Crisostomo. Questa edizione ricongiunge le righe spezzate dall'impaginazione della rivista e sostituisce un tratto tipografico lungo con un trattino breve.",
       "title": "ACATHISTUS: Gratitudine a Dio per ogni cosa (inglese)",
       "date": "data sconosciuta; questa traduzione inglese è del 2011"
     },
-    "akathist-kazan-icon-cu": {
-      "title": "Acatisto alla Santissima Madre di Dio davanti alla sua miracolosa icona di Kazan (slavo ecclesiastico)",
-      "description": "L'acatisto in slavo ecclesiastico davanti all'icona di Kazan della Santissima Madre di Dio, riprodotto dall'undicesima edizione stampata dalla Tipografia sinodale nel 1897. I trattini sostituiscono i segni tipografici dell'edizione."
+    "akathist-theotokos-cu": {
+      "title": "Inno Acatisto alla Santissima Madre di Dio (slavo ecclesiastico)",
+      "description": "Il Grande Acatisto completo in slavo ecclesiastico, secondo il testo ricevuto del Triodion quaresimale: il kontakion iniziale, dodici ikoi e altri dodici kontakia, la rubrica della ripetizione e la preghiera conclusiva. La trascrizione HIP di Orthlib, di pubblico dominio, conserva gli accenti, i titla, le lettere storiche, i titoli e le abbreviazioni ricevuti."
     },
     "akathist-theotokos-el": {
       "title": "Inno Acatisto alla Santissima Madre di Dio (greco)",
@@ -44,14 +56,6 @@
     "akathist-theotokos-en": {
       "title": "Inno Acatisto alla Santissima Madre di Dio (inglese)",
       "description": "Cantato in piedi, come indica il nome, nei venerdì della Grande Quaresima e per intero il sabato della quinta settimana. Comprende ventiquattro strofe le cui iniziali seguono l'alfabeto e centoquarantaquattro salutazioni che iniziano con Ave, ciascuna rivolta alla Madre di Dio, precedute da un kontakion e seguite da un tredicesimo. Risale al VI secolo; la Chiesa annovera da tempo Romano il Melode tra i possibili autori, senza affermarlo con certezza. Questa è la versione inglese dell'edizione pubblicata a Londra nel 1919 per l'uso della Chiesa greco-ortodossa locale, con il greco e l'inglese su pagine affiancate e disposti secondo lo svolgimento del servizio, indicando la parte del sacerdote e la risposta del coro. I traduttori costruirono un proprio alfabeto in luogo di quello greco: le ventiquattro strofe vanno dalla A alla Z, omettendo J e X per mantenere lo stesso numero."
-    },
-    "akathist-theotokos-cu": {
-      "title": "Inno Acatisto alla Santissima Madre di Dio (slavo ecclesiastico)",
-      "description": "Il Grande Acatisto completo in slavo ecclesiastico, secondo il testo ricevuto del Triodion quaresimale: il kontakion iniziale, dodici ikoi e altri dodici kontakia, la rubrica della ripetizione e la preghiera conclusiva. La trascrizione HIP di Orthlib, di pubblico dominio, conserva gli accenti, i titla, le lettere storiche, i titoli e le abbreviazioni ricevuti."
-    },
-    "akathist-ambrose-optina-cu": {
-      "title": "Acatisto a sant'Ambrogio di Optina (slavo ecclesiastico)",
-      "description": "L'Acatisto completo in slavo ecclesiastico a sant'Ambrogio di Optina: tredici kontakia, dodici ikoi, l'indicazione di ripetere l'ultimo kontakion e tornare al primo ikos e kontakion, e la preghiera conclusiva. Questo è il testo approvato dalla Chiesa Ortodossa Russa sotto il patriarca Pimen il 22 settembre 1988 e pubblicato dal Monastero di Optina."
     },
     "aphrahat-select-demonstrations": {
       "title": "Dimostrazioni scelte",
@@ -97,6 +101,10 @@
     "bible-arc": {
       "title": "Il Nuovo Testamento (aramaico)",
       "description": "Il Nuovo Testamento in aramaico, nella Peshitta siriaca."
+    },
+    "bible-bg": {
+      "title": "Il Nuovo Testamento (bulgaro)",
+      "description": "Il Nuovo Testamento in bulgaro, nell'edizione del Santo Sinodo pubblicata a Sofia nel 1992."
     },
     "bible-bn": {
       "title": "Il Nuovo Testamento (bengalese)",
@@ -538,6 +546,10 @@
       "title": "Lettera a Diogneto (greco)",
       "description": "Il greco della lettera a Diogneto."
     },
+    "euchology-shann-1891": {
+      "title": "Eucologio: manuale di preghiere della Santa Chiesa Ortodossa",
+      "description": "Manuale inglese di G. V. Shann del 1891, scritto principalmente come vademecum per i laici. Offre un compendio breve ma completo del culto quotidiano della Chiesa Ortodossa, comprendente Vespri, Compieta, Ufficio di Mezzanotte, Mattutino, Ore, Tipica, parti udibili della Divina Liturgia, preghiere prima e dopo la Santa Comunione, uffici domenicali e feriali, uffici delle feste principali, uffici della Passione e della Pasqua, canoni, dittici e calendario. Il testo completo è disponibile qui nella Biblioteca, mentre il facsimile di pubblico dominio resta disponibile come edizione di riferimento."
+    },
     "eusebius-church-history": {
       "title": "Storia della Chiesa",
       "description": "La prima storia della Chiesa, dagli apostoli alla pace di Costantino, conservando molti documenti e racconti di martiri altrimenti perduti.",
@@ -550,6 +562,10 @@
     "fragments-of-papias": {
       "title": "Frammenti di Papia",
       "description": "I frammenti superstiti dei cinque libri di Papia, vescovo di Gerapoli, sui detti del Signore, conservati nelle citazioni di autori successivi. Comprendono il suo racconto sull'origine dei Vangeli di Marco e Matteo e le tradizioni ricevute da coloro che avevano ascoltato gli apostoli."
+    },
+    "great-euchologion-1869-el": {
+      "title": "Grande Eucologio",
+      "description": "L'edizione veneziana completa del 1869 del Grande Eucologio in greco. Contiene gli uffici dei sette Misteri, il ciclo quotidiano, benedizioni, consacrazioni, preghiere per necessità particolari, gli esorcismi battesimali e le sette preghiere formali di esorcismo tradizionalmente attribuite a san Basilio il Grande e san Giovanni Crisostomo. Questa voce della Biblioteca offre il facsimile completo di pubblico dominio e una trascrizione verificata delle sette preghiere formali di esorcismo."
     },
     "gregory-great-pastoral-rule": {
       "title": "Il Libro della Regola Pastorale",
@@ -816,6 +832,10 @@
       "title": "Antica omelia (greco)",
       "description": "Il testo greco del più antico sermone cristiano giunto fino a noi, come lo stampò Kirsopp Lake."
     },
+    "service-book-hapgood-1906": {
+      "title": "Libro degli uffici della Santa Chiesa Ortodossa Cattolica Apostolica (greco-russa)",
+      "description": "L'edizione inglese riveduta e completa del 1922 del libro degli uffici di Isabel Florence Hapgood, compilata e tradotta dai libri liturgici in slavo ecclesiastico della Chiesa russa e collazionata con libri liturgici greci. Le sue 615 pagine comprendono gli uffici quotidiani, le Divine Liturgie, le feste principali, il Battesimo, la Crismazione, la Confessione, l'Incoronazione, l'Unzione, le ordinazioni, gli uffici funebri, le benedizioni delle acque, le preghiere per i viaggi, i ringraziamenti e altre benedizioni. Hapgood afferma che nessun singolo volume poteva contenere ogni ufficio ortodosso; questa è l'ampia selezione che riteneva ordinariamente necessaria."
+    },
     "seven-ecumenical-councils": {
       "title": "I Sette Concili Ecumenici: Canoni e Definizioni",
       "description": "Questo volume raccoglie, nell'edizione di Henry R. Percival del 1900, le definizioni e i canoni dei sette Concili riconosciuti come ecumenici, insieme ai canoni di diversi sinodi locali recepiti nella tradizione canonica, ciascuno corredato dalle note dell'editore. Segue l'ordine cronologico: il Primo Concilio di Nicea del 325 con il suo Credo e i suoi canoni (unità 1); i canoni dei concili locali di Ancira, Gangra, Neocesarea, Antiochia, Laodicea e altri (unità 2); il Primo Concilio di Costantinopoli del 381 (unità 3); il Concilio di Efeso del 431 (unità 4); il Concilio di Calcedonia del 451 e la sua definizione di fede (unità 5); il Secondo Concilio di Costantinopoli del 553 (unità 6); il Terzo Concilio di Costantinopoli del 680-681 (unità 7); i canoni del Concilio in Trullo, detto anche Quinisesto (unità 8); i canoni dei sinodi di Sardica, Cartagine, Costantinopoli e altri (unità 9); il Secondo Concilio di Nicea del 787 sulle immagini sacre (unità 10); e un'appendice di canoni e disposizioni prive di piena autorità conciliare (unità 11)."
@@ -851,22 +871,6 @@
     "vincent-lerins-commonitory": {
       "title": "Il Commonitorium",
       "description": "Scritto intorno all'anno 434 sotto lo pseudonimo di Peregrinus, il Commonitorium offre la regola classica per distinguere la fede cattolica dall'eresia: ciò che è stato creduto ovunque, sempre e da tutti. È la grande affermazione patristica della Tradizione come misura della dottrina."
-    },
-    "akathist-ambrose-optina-sr": {
-      "title": "Acatisto a sant'Ambrogio di Optina (serbo)",
-      "description": "L'Acatisto serbo completo a sant'Ambrogio di Optina: tredici kondakia, dodici ikoi, l'indicazione di ripetere l'ultimo kontakion e tornare al primo ikos e kontakion, e la preghiera conclusiva. Bojan Borovicanin lo tradusse e curò a Kragujevac nel 2020 dal testo in slavo ecclesiastico approvato dalla Chiesa Ortodossa Russa sotto il patriarca Pimen il 22 settembre 1988; Biljana Todorcevic verificò e revisionò il testo serbo. La fonte rende disponibile questo testo senza diritti d'autore per uso illimitato."
-    },
-    "euchology-shann-1891": {
-      "title": "Eucologio: manuale di preghiere della Santa Chiesa Ortodossa",
-      "description": "Manuale inglese di G. V. Shann del 1891, scritto principalmente come vademecum per i laici. Offre un compendio breve ma completo del culto quotidiano della Chiesa Ortodossa, comprendente Vespri, Compieta, Ufficio di Mezzanotte, Mattutino, Ore, Tipica, parti udibili della Divina Liturgia, preghiere prima e dopo la Santa Comunione, uffici domenicali e feriali, uffici delle feste principali, uffici della Passione e della Pasqua, canoni, dittici e calendario. Il testo completo è disponibile qui nella Biblioteca, mentre il facsimile di pubblico dominio resta disponibile come edizione di riferimento."
-    },
-    "great-euchologion-1869-el": {
-      "title": "Grande Eucologio",
-      "description": "L'edizione veneziana completa del 1869 del Grande Eucologio in greco. Contiene gli uffici dei sette Misteri, il ciclo quotidiano, benedizioni, consacrazioni, preghiere per necessità particolari, gli esorcismi battesimali e le sette preghiere formali di esorcismo tradizionalmente attribuite a san Basilio il Grande e san Giovanni Crisostomo. Questa voce della Biblioteca offre il facsimile completo di pubblico dominio e una trascrizione verificata delle sette preghiere formali di esorcismo."
-    },
-    "service-book-hapgood-1906": {
-      "title": "Libro degli uffici della Santa Chiesa Ortodossa Cattolica Apostolica (greco-russa)",
-      "description": "L'edizione inglese riveduta e completa del 1922 del libro degli uffici di Isabel Florence Hapgood, compilata e tradotta dai libri liturgici in slavo ecclesiastico della Chiesa russa e collazionata con libri liturgici greci. Le sue 615 pagine comprendono gli uffici quotidiani, le Divine Liturgie, le feste principali, il Battesimo, la Crismazione, la Confessione, l'Incoronazione, l'Unzione, le ordinazioni, gli uffici funebri, le benedizioni delle acque, le preghiere per i viaggi, i ringraziamenti e altre benedizioni. Hapgood afferma che nessun singolo volume poteva contenere ogni ufficio ortodosso; questa è l'ampia selezione che riteneva ordinariamente necessaria."
     }
   }
 }

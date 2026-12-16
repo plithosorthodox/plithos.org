@@ -1,0 +1,382 @@
+[
+  {
+    "book": "Matthew",
+    "chapter": 12,
+    "verse": 38,
+    "before": "някой",
+    "after": "някои",
+    "print_1925_page": 1193,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1193",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-1#12"
+  },
+  {
+    "book": "Mark",
+    "chapter": 4,
+    "verse": 24,
+    "before": "такова",
+    "after": "такава",
+    "print_1925_page": 1221,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1221",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-2#4"
+  },
+  {
+    "book": "Luke",
+    "chapter": 2,
+    "verse": 21,
+    "before": "преда",
+    "after": "преди",
+    "print_1925_page": 1243,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1243",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-3#2"
+  },
+  {
+    "book": "Luke",
+    "chapter": 6,
+    "verse": 15,
+    "before": "Сифона,",
+    "after": "Симона,",
+    "print_1925_page": 1249,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1249",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-3#6"
+  },
+  {
+    "book": "Luke",
+    "chapter": 19,
+    "verse": 19,
+    "before": "бъде",
+    "after": "бъди",
+    "print_1925_page": 1270,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1270",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-3#19"
+  },
+  {
+    "book": "John",
+    "chapter": 1,
+    "verse": 29,
+    "before": "Божии,",
+    "after": "Божий,",
+    "print_1925_page": 1281,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1281",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-4#1"
+  },
+  {
+    "book": "John",
+    "chapter": 3,
+    "verse": 12,
+    "before": "работа",
+    "after": "работи",
+    "print_1925_page": 1283,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1283",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-4#3"
+  },
+  {
+    "book": "Acts",
+    "chapter": 5,
+    "verse": 36,
+    "before": "изчезваха.",
+    "after": "изчезнаха.",
+    "print_1925_page": 1316,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1316",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-5#5"
+  },
+  {
+    "book": "Acts",
+    "chapter": 7,
+    "verse": 20,
+    "before": "които",
+    "after": "който",
+    "print_1925_page": 1318,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1318",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-5#7"
+  },
+  {
+    "book": "Acts",
+    "chapter": 8,
+    "verse": 25,
+    "before": "проповядайки",
+    "after": "проповядвайки",
+    "print_1925_page": 1321,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1321",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-5#8"
+  },
+  {
+    "book": "Acts",
+    "chapter": 11,
+    "verse": 25,
+    "before": "Таре",
+    "after": "Тарс",
+    "print_1925_page": 1325,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1325",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-5#11"
+  },
+  {
+    "book": "Acts",
+    "chapter": 12,
+    "verse": 10,
+    "before": "врага,",
+    "after": "врата,",
+    "print_1925_page": 1326,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1326",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-5#12"
+  },
+  {
+    "book": "Acts",
+    "chapter": 12,
+    "verse": 13,
+    "before": "врага,",
+    "after": "врата,",
+    "print_1925_page": 1326,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1326",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-5#12"
+  },
+  {
+    "book": "Acts",
+    "chapter": 15,
+    "verse": 20,
+    "before": "храни, блудство",
+    "after": "храни, от блудство",
+    "print_1925_page": 1330,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1330",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-5#15"
+  },
+  {
+    "book": "Acts",
+    "chapter": 23,
+    "verse": 11,
+    "before": "за Мене и Иерусалим",
+    "after": "за Мене в Иерусалим",
+    "print_1925_page": 1342,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1342",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-5#23"
+  },
+  {
+    "book": "Acts",
+    "chapter": 24,
+    "verse": 1,
+    "before": "някои",
+    "after": "някой",
+    "print_1925_page": 1343,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1343",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-5#24"
+  },
+  {
+    "book": "Acts",
+    "chapter": 25,
+    "verse": 23,
+    "before": "Вероника",
+    "after": "Вереника",
+    "print_1925_page": 1344,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1344",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-5#25"
+  },
+  {
+    "book": "James",
+    "chapter": 1,
+    "verse": 21,
+    "before": "приемете",
+    "after": "приемайте",
+    "print_1925_page": 1350,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1350",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-6#1"
+  },
+  {
+    "book": "James",
+    "chapter": 2,
+    "verse": 23,
+    "before": "бъде",
+    "after": "биде",
+    "print_1925_page": 1351,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1351",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-6#2"
+  },
+  {
+    "book": "1 Peter",
+    "chapter": 3,
+    "verse": 3,
+    "before": "плетено",
+    "after": "плетене",
+    "print_1925_page": 1355,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1355",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-7#3"
+  },
+  {
+    "book": "Romans",
+    "chapter": 11,
+    "verse": 22,
+    "before": "бъдещ",
+    "after": "бъдеш",
+    "print_1925_page": 1379,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1379",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-13#11"
+  },
+  {
+    "book": "Romans",
+    "chapter": 13,
+    "verse": 12,
+    "before": "провали,",
+    "after": "превали,",
+    "print_1925_page": 1381,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1381",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-13#13"
+  },
+  {
+    "book": "1 Corinthians",
+    "chapter": 4,
+    "verse": 6,
+    "before": "никого",
+    "after": "някого",
+    "print_1925_page": 1387,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1387",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-14#4"
+  },
+  {
+    "book": "1 Corinthians",
+    "chapter": 7,
+    "verse": 10,
+    "before": "раздели",
+    "after": "разделя",
+    "print_1925_page": 1389,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1389",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-14#7"
+  },
+  {
+    "book": "1 Corinthians",
+    "chapter": 10,
+    "verse": 17,
+    "before": "причестяваме",
+    "after": "причастяваме",
+    "print_1925_page": 1392,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1392",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-14#10"
+  },
+  {
+    "book": "2 Corinthians",
+    "chapter": 1,
+    "verse": 7,
+    "before": "пак",
+    "after": "ни,",
+    "print_1925_page": 1400,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1400",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-15#1"
+  },
+  {
+    "book": "2 Corinthians",
+    "chapter": 3,
+    "verse": 5,
+    "before": "аде",
+    "after": "иде",
+    "print_1925_page": 1401,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1401",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-15#3"
+  },
+  {
+    "book": "2 Corinthians",
+    "chapter": 8,
+    "verse": 2,
+    "before": "изобилно;",
+    "after": "изобилна;",
+    "print_1925_page": 1405,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1405",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-15#8"
+  },
+  {
+    "book": "2 Corinthians",
+    "chapter": 9,
+    "verse": 7,
+    "before": "отдели,",
+    "after": "отделя,",
+    "print_1925_page": 1406,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1406",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-15#9"
+  },
+  {
+    "book": "Galatians",
+    "chapter": 1,
+    "verse": 13,
+    "before": "поведание",
+    "after": "поведение",
+    "print_1925_page": 1410,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1410",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-16#1"
+  },
+  {
+    "book": "Ephesians",
+    "chapter": 5,
+    "verse": 19,
+    "before": "славославия",
+    "after": "славословия",
+    "print_1925_page": 1419,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1419",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-17#5"
+  },
+  {
+    "book": "Philippians",
+    "chapter": 3,
+    "verse": 11,
+    "before": "достигне",
+    "after": "достигна",
+    "print_1925_page": 1423,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1423",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-18#3"
+  },
+  {
+    "book": "Philippians",
+    "chapter": 4,
+    "verse": 3,
+    "before": "имена се в книгата",
+    "after": "имена са в книгата",
+    "print_1925_page": 1424,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1424",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-18#4"
+  },
+  {
+    "book": "Colossians",
+    "chapter": 3,
+    "verse": 11,
+    "before": "един",
+    "after": "елин",
+    "print_1925_page": 1427,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1427",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-19#3"
+  },
+  {
+    "book": "1 Timothy",
+    "chapter": 5,
+    "verse": 24,
+    "before": "явни и предварят",
+    "after": "явни и ги предварят",
+    "print_1925_page": 1437,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1437",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-22#5"
+  },
+  {
+    "book": "1 Timothy",
+    "chapter": 6,
+    "verse": 20,
+    "before": "отвърщай",
+    "after": "отвръщай",
+    "print_1925_page": 1438,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1438",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-22#6"
+  },
+  {
+    "book": "Hebrews",
+    "chapter": 9,
+    "verse": 19,
+    "before": "чернена",
+    "after": "червена",
+    "print_1925_page": 1451,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1451",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-26#9"
+  },
+  {
+    "book": "Hebrews",
+    "chapter": 12,
+    "verse": 19,
+    "before": "които",
+    "after": "който",
+    "print_1925_page": 1455,
+    "print_1925": "https://books.google.com/books?id=pq0998lqNnYC&pg=PA1455",
+    "patriarchate_source": "https://bg-patriarshia.bg/bible-new-testament-26#12"
+  }
+]

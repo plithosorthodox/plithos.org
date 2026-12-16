@@ -2,7 +2,7 @@
   "format": "plithos-library-catalog-i18n-language-source",
   "version": 1,
   "language": "de",
-  "catalog_sha256": "ec91054165e05f1fec625c0738464d46aabcd53b7d589caecc1c979ef088131d",
+  "catalog_sha256": "c9a3e620b9795b79882fed1edee6843a995c80a5beeaf6e5b8645cf290b371a4",
   "terms": {
     "19th century": "19. Jahrhundert",
     "20th century": "20. Jahrhundert",
@@ -19,26 +19,26 @@
       "title": "Die Taten von Sharbil",
       "description": "Der Hohepriester von Edessa, der die Opfer der Stadt geleitet hatte, wird Christ und von dem Statthalter vor Gericht gestellt, der zuvor sein Freund gewesen war. Der Bericht stammt aus den syrischen Aufzeichnungen jener Stadt, in der die Kirche früh Wurzeln schlug und ihr eigenes Gedächtnis in der eigenen Sprache bewahrte."
     },
+    "akathist-ambrose-optina-cu": {
+      "title": "Akathistos zum heiligen Ambrosius von Optina (Kirchenslawisch)",
+      "description": "Der vollständige kirchenslawische Akathistos zum heiligen Ambrosius von Optina: dreizehn Kontakien, zwölf Ikoi, die Anweisung, das letzte Kontakion zu wiederholen und zum ersten Ikos und Kontakion zurückzukehren, sowie das Schlussgebet. Dies ist der Text, den die Russische Orthodoxe Kirche unter Patriarch Pimen am 22. September 1988 genehmigte und den das Kloster Optina veröffentlichte."
+    },
+    "akathist-ambrose-optina-sr": {
+      "title": "Akathistos zum heiligen Ambrosius von Optina (Serbisch)",
+      "description": "Der vollständige serbische Akathistos zum heiligen Ambrosius von Optina: dreizehn Kontakien, zwölf Ikoi, die Anweisung, das letzte Kontakion zu wiederholen und zum ersten Ikos und Kontakion zurückzukehren, sowie das Schlussgebet. Bojan Borovicanin übersetzte und bearbeitete ihn 2020 in Kragujevac nach dem kirchenslawischen Text, den die Russische Orthodoxe Kirche unter Patriarch Pimen am 22. September 1988 genehmigt hatte; Biljana Todorcevic prüfte und lektorierte den serbischen Text. Die Quelle gibt diesen Text ohne Urheberrecht zur uneingeschränkten Nutzung frei."
+    },
     "akathist-athanasius-athos-cu": {
       "title": "Akathist an unseren ehrwürdigen Vater Athanasius den Athoniten, den Wundertäter (Kirchenslawisch)",
       "description": "Der kirchenslawische Akathist an den heiligen Athanasius den Athoniten, wiedergegeben nach der 1908 von der russischen Skite der Himmelfahrt auf dem Berg Athos herausgegebenen Ausgabe der Moskauer Synodaldruckerei. Bindestriche ersetzen die typografischen Striche der Ausgabe."
-    },
-    "akathist-kazan-icon-cu": {
-      "title": "Akathist an die Allerheiligste Gottesmutter vor ihrer wundertätigen Ikone von Kasan (Kirchenslawisch)",
-      "description": "Der kirchenslawische Akathist vor der Kasaner Ikone der Allerheiligsten Gottesmutter, wiedergegeben nach der elften, 1897 von der Synodaldruckerei gedruckten Auflage. Bindestriche ersetzen die typografischen Striche der Ausgabe."
-    },
-    "akathist-theotokos-el": {
-      "title": "Akathistos-Hymnos an die Allerheiligste Gottesmutter (Griechisch)",
-      "description": "Wie sein Name sagt, wird der Hymnos an den Freitagen der Großen Fastenzeit stehend und am Samstag der fünften Woche vollständig gesungen. Er umfasst vierundzwanzig Strophen, deren Anfangsbuchstaben das Alphabet durchlaufen, und einhundertvierundvierzig Anrufungen mit dem Beginn Freue dich, jede an die Gottesmutter gerichtet, mit einem Kontakion davor und einem dreizehnten am Schluss. Er stammt aus dem 6. Jahrhundert; die Kirche hat Romanos den Meloden lange zu den möglichen Verfassern gezählt, ohne dies mit Gewissheit zu behaupten. Dies ist der griechische Originaltext."
-    },
-    "akathist-theotokos-en": {
-      "title": "Akathistos-Hymnos an die Allerheiligste Gottesmutter (Englisch)",
-      "description": "Wie sein Name sagt, wird der Hymnos an den Freitagen der Großen Fastenzeit stehend und am Samstag der fünften Woche vollständig gesungen. Er umfasst vierundzwanzig Strophen, deren Anfangsbuchstaben das Alphabet durchlaufen, und einhundertvierundvierzig Anrufungen mit dem Beginn Freue dich, jede an die Gottesmutter gerichtet, mit einem Kontakion davor und einem dreizehnten am Schluss. Er stammt aus dem 6. Jahrhundert; die Kirche hat Romanos den Meloden lange zu den möglichen Verfassern gezählt, ohne dies mit Gewissheit zu behaupten. Dies ist der englische Text der 1919 in London für die dortige griechisch-orthodoxe Kirche veröffentlichten Ausgabe. Sie stellt den griechischen und englischen Text auf gegenüberliegenden Seiten dar und ordnet beide nach dem Ablauf des Gottesdienstes, mit Kennzeichnung des Priesterteils und der Antwort des Chores. Die Übersetzer schufen als Gegenstück zum griechischen Akrostichon ein eigenes Alphabet: Die vierundzwanzig Strophen beginnen mit A bis Z, wobei J und X ausgelassen werden, damit die Zahl gleich bleibt."
     },
     "akathist-divine-passion-en": {
       "description": "Die Ausgabe von 1859 nennt als Verfasser Innozenz, Erzbischof von Odessa; er wird als hl. Innozenz von Cherson und Taurien verehrt. Dies ist sein vollständiger Gottesdienst zu Ehren des göttlichen Leidens Christi in der englischen Übersetzung von John Mason Neale. Er enthält die Eingangsgebete, Oden und den Kanon, den vollständigen Akathistos mit dreizehn Kontakien und zwölf Ikoi, die Verehrung der fünf Wunden sowie die abschließenden Oden, Lobgesänge und Troparien. Wortlaut, Großschreibung, Zeichensetzung und Reihenfolge der Abschnitte folgen der Ausgabe von 1859.",
       "title": "Akathistos oder Gebete zu Ehren des göttlichen Leidens unseres Herrn Jesus Christus",
       "date": "vor 1857 verfasst; diese englische Übersetzung erschien 1859"
+    },
+    "akathist-kazan-icon-cu": {
+      "title": "Akathist an die Allerheiligste Gottesmutter vor ihrer wundertätigen Ikone von Kasan (Kirchenslawisch)",
+      "description": "Der kirchenslawische Akathist vor der Kasaner Ikone der Allerheiligsten Gottesmutter, wiedergegeben nach der elften, 1897 von der Synodaldruckerei gedruckten Auflage. Bindestriche ersetzen die typografischen Striche der Ausgabe."
     },
     "akathist-thanksgiving-en": {
       "description": "Eine vollständige englische Übersetzung des ukrainischen Akafist podiaka Bohovi za vse: dreizehn Kontakien und zwölf Ikoi des Dankes an Gott für die sichtbaren und unsichtbaren Gaben der Schöpfung, der Vorsehung, der Erlösung, der Kirche und des ewigen Lebens. Die TranscUlturAl-Ausgabe von 2011 nennt den Verfasser anonym und erklärt, das Werk sei vermutlich aus Schriften des heiligen Johannes Chrysostomos zusammengestellt worden. Diese Ausgabe fügt die durch den physischen Zeilenumbruch der Zeitschrift getrennten Zeilen zusammen und gibt einen typografischen Gedankenstrich als Bindestrich wieder.",
@@ -49,9 +49,13 @@
       "title": "Akathistos-Hymnos an die Allerheiligste Gottesmutter (Kirchenslawisch)",
       "description": "Der vollständige Große Akathistos auf Kirchenslawisch aus dem überlieferten Text des Fastentriodions: das einleitende Kontakion, zwölf Ikoi und zwölf weitere Kontakien, die Wiederholungsanweisung und das Schlussgebet. Die gemeinfreie HIP-Transkription von Orthlib bewahrt die überlieferten Akzente, Titla, historischen Buchstaben, Überschriften und Abkürzungen."
     },
-    "akathist-ambrose-optina-cu": {
-      "title": "Akathistos zum heiligen Ambrosius von Optina (Kirchenslawisch)",
-      "description": "Der vollständige kirchenslawische Akathistos zum heiligen Ambrosius von Optina: dreizehn Kontakien, zwölf Ikoi, die Anweisung, das letzte Kontakion zu wiederholen und zum ersten Ikos und Kontakion zurückzukehren, sowie das Schlussgebet. Dies ist der Text, den die Russische Orthodoxe Kirche unter Patriarch Pimen am 22. September 1988 genehmigte und den das Kloster Optina veröffentlichte."
+    "akathist-theotokos-el": {
+      "title": "Akathistos-Hymnos an die Allerheiligste Gottesmutter (Griechisch)",
+      "description": "Wie sein Name sagt, wird der Hymnos an den Freitagen der Großen Fastenzeit stehend und am Samstag der fünften Woche vollständig gesungen. Er umfasst vierundzwanzig Strophen, deren Anfangsbuchstaben das Alphabet durchlaufen, und einhundertvierundvierzig Anrufungen mit dem Beginn Freue dich, jede an die Gottesmutter gerichtet, mit einem Kontakion davor und einem dreizehnten am Schluss. Er stammt aus dem 6. Jahrhundert; die Kirche hat Romanos den Meloden lange zu den möglichen Verfassern gezählt, ohne dies mit Gewissheit zu behaupten. Dies ist der griechische Originaltext."
+    },
+    "akathist-theotokos-en": {
+      "title": "Akathistos-Hymnos an die Allerheiligste Gottesmutter (Englisch)",
+      "description": "Wie sein Name sagt, wird der Hymnos an den Freitagen der Großen Fastenzeit stehend und am Samstag der fünften Woche vollständig gesungen. Er umfasst vierundzwanzig Strophen, deren Anfangsbuchstaben das Alphabet durchlaufen, und einhundertvierundvierzig Anrufungen mit dem Beginn Freue dich, jede an die Gottesmutter gerichtet, mit einem Kontakion davor und einem dreizehnten am Schluss. Er stammt aus dem 6. Jahrhundert; die Kirche hat Romanos den Meloden lange zu den möglichen Verfassern gezählt, ohne dies mit Gewissheit zu behaupten. Dies ist der englische Text der 1919 in London für die dortige griechisch-orthodoxe Kirche veröffentlichten Ausgabe. Sie stellt den griechischen und englischen Text auf gegenüberliegenden Seiten dar und ordnet beide nach dem Ablauf des Gottesdienstes, mit Kennzeichnung des Priesterteils und der Antwort des Chores. Die Übersetzer schufen als Gegenstück zum griechischen Akrostichon ein eigenes Alphabet: Die vierundzwanzig Strophen beginnen mit A bis Z, wobei J und X ausgelassen werden, damit die Zahl gleich bleibt."
     },
     "aphrahat-select-demonstrations": {
       "title": "Ausgewählte Unterweisungen",
@@ -97,6 +101,10 @@
     "bible-arc": {
       "title": "Das Neue Testament (Aramäisch)",
       "description": "Das Neue Testament auf Aramäisch in der syrischen Peschitta."
+    },
+    "bible-bg": {
+      "title": "Das Neue Testament (Bulgarisch)",
+      "description": "Das Neue Testament auf Bulgarisch, in der 1992 in Sofia erschienenen Ausgabe des Heiligen Synods."
     },
     "bible-bn": {
       "title": "Das Neue Testament (Bengalisch)",
@@ -538,6 +546,10 @@
       "title": "Brief an Diognet (Griechisch)",
       "description": "Der griechische Text des Briefes an Diognet."
     },
+    "euchology-shann-1891": {
+      "title": "Euchologion: Ein Gebetshandbuch der Heiligen Orthodoxen Kirche",
+      "description": "G. V. Shanns englisches Handbuch von 1891, hauptsächlich als Vademekum für Laien verfasst. Es bietet eine kurze, aber vollständige Übersicht über den täglichen Gottesdienst der Orthodoxen Kirche, darunter Vesper, Komplet, Mitternachtsgottesdienst, Matutin, Horen, Typika, die hörbaren Teile der Göttlichen Liturgie, Gebete vor und nach der Heiligen Kommunion, Sonntags- und Werktagsgottesdienste, Gottesdienste der Hauptfeste, Passions- und Ostergottesdienste, Kanones, Diptychen und Kalender. Der vollständige Text ist hier in der Bibliothek verfügbar, und das gemeinfreie Faksimile bleibt als Quellenausgabe zugänglich."
+    },
     "eusebius-church-history": {
       "title": "Kirchengeschichte",
       "description": "Die erste Geschichte der Kirche, von den Aposteln bis zum Frieden Konstantins, die viele andernfalls verlorene Dokumente und Märtyrerberichte bewahrt.",
@@ -550,6 +562,10 @@
     "fragments-of-papias": {
       "title": "Fragmente von Papias",
       "description": "Die erhaltenen Fragmente der fünf Bücher des Papias, Bischof von Hierapolis, über die Worte des Herrn, bewahrt in Zitaten späterer Schriftsteller. Dazu gehören sein Bericht über den Ursprung der Evangelien nach Markus und Matthäus sowie Überlieferungen, die er von Menschen empfing, welche die Apostel gehört hatten."
+    },
+    "great-euchologion-1869-el": {
+      "title": "Großes Euchologion",
+      "description": "Die vollständige venezianische Ausgabe von 1869 des Großen Euchologions in griechischer Sprache. Sie enthält die Gottesdienste der sieben Mysterien, den täglichen Zyklus, Segnungen, Weihen, Gebete für besondere Anliegen, die Taufexorzismen und die sieben förmlichen Exorzismusgebete, die traditionell dem heiligen Basilius dem Großen und dem heiligen Johannes Chrysostomos zugeschrieben werden. Dieser Bibliothekseintrag stellt das vollständige gemeinfreie Faksimile und eine geprüfte Transkription der sieben förmlichen Exorzismusgebete bereit."
     },
     "gregory-great-pastoral-rule": {
       "title": "Die Pastoralregel",
@@ -816,6 +832,10 @@
       "title": "Antike Predigt (Griechisch)",
       "description": "Der griechische Text der ältesten erhaltenen christlichen Predigt, wie Kirsopp Lake ihn druckte."
     },
+    "service-book-hapgood-1906": {
+      "title": "Gottesdienstbuch der Heiligen Orthodox-Katholischen Apostolischen (Griechisch-Russischen) Kirche",
+      "description": "Die vollständige überarbeitete englische Ausgabe von 1922 des Gottesdienstbuchs von Isabel Florence Hapgood, zusammengestellt und übersetzt aus den kirchenslawischen Gottesdienstbüchern der Russischen Kirche und mit griechischen Gottesdienstbüchern verglichen. Ihre 615 Seiten enthalten die täglichen Gottesdienste, Göttlichen Liturgien, Hauptfeste, Taufe, Myronsalbung, Beichte, Krönung, Krankensalbung, Weihen, Bestattungsgottesdienste, Wasserweihen, Reisegebete, Danksagungen und weitere Segnungen. Hapgood erklärt, dass kein einzelner Band sämtliche orthodoxen Gottesdienste enthalten könne; dies ist die umfangreiche Auswahl, die sie für gewöhnlich erforderlich hielt."
+    },
     "seven-ecumenical-councils": {
       "title": "Die sieben ökumenischen Konzile: Kanons und Definitionen",
       "description": "Dieser Band versammelt in Henry R. Percivals Ausgabe von 1900 die Definitionen und Kanones der sieben als ökumenisch rezipierten Konzilien sowie die Kanones mehrerer in die kanonische Tradition aufgenommener örtlicher Synoden, jeweils mit den Anmerkungen des Herausgebers. Er folgt der zeitlichen Reihenfolge: das Erste Konzil von Nicäa 325 mit seinem Glaubensbekenntnis und seinen Kanones (Einheit 1); die Kanones der örtlichen Konzilien von Ankyra, Gangra, Neocäsarea, Antiochia, Laodicea und anderen (Einheit 2); das Erste Konzil von Konstantinopel 381 (Einheit 3); das Konzil von Ephesus 431 (Einheit 4); das Konzil von Chalcedon 451 mit seiner Glaubensdefinition (Einheit 5); das Zweite Konzil von Konstantinopel 553 (Einheit 6); das Dritte Konzil von Konstantinopel 680 bis 681 (Einheit 7); die Kanones des Konzils in Trullo, auch Quinisextum genannt (Einheit 8); die Kanones der Synoden von Sardica, Karthago, Konstantinopel und anderen (Einheit 9); das Zweite Konzil von Nicäa 787 über die heiligen Bilder (Einheit 10); und ein Anhang mit Kanones und Entscheidungen ohne volle konziliare Autorität (Einheit 11)."
@@ -851,22 +871,6 @@
     "vincent-lerins-commonitory": {
       "title": "Das Commonitorium",
       "description": "Das um 434 unter dem Pseudonym Peregrinus verfasste Commonitorium enthält die klassische Regel zur Unterscheidung des katholischen Glaubens von der Häresie: das, was überall, immer und von allen geglaubt wurde. Dies ist die große patristische Darlegung der Tradition als Maßstab der Lehre."
-    },
-    "akathist-ambrose-optina-sr": {
-      "title": "Akathistos zum heiligen Ambrosius von Optina (Serbisch)",
-      "description": "Der vollständige serbische Akathistos zum heiligen Ambrosius von Optina: dreizehn Kontakien, zwölf Ikoi, die Anweisung, das letzte Kontakion zu wiederholen und zum ersten Ikos und Kontakion zurückzukehren, sowie das Schlussgebet. Bojan Borovicanin übersetzte und bearbeitete ihn 2020 in Kragujevac nach dem kirchenslawischen Text, den die Russische Orthodoxe Kirche unter Patriarch Pimen am 22. September 1988 genehmigt hatte; Biljana Todorcevic prüfte und lektorierte den serbischen Text. Die Quelle gibt diesen Text ohne Urheberrecht zur uneingeschränkten Nutzung frei."
-    },
-    "euchology-shann-1891": {
-      "title": "Euchologion: Ein Gebetshandbuch der Heiligen Orthodoxen Kirche",
-      "description": "G. V. Shanns englisches Handbuch von 1891, hauptsächlich als Vademekum für Laien verfasst. Es bietet eine kurze, aber vollständige Übersicht über den täglichen Gottesdienst der Orthodoxen Kirche, darunter Vesper, Komplet, Mitternachtsgottesdienst, Matutin, Horen, Typika, die hörbaren Teile der Göttlichen Liturgie, Gebete vor und nach der Heiligen Kommunion, Sonntags- und Werktagsgottesdienste, Gottesdienste der Hauptfeste, Passions- und Ostergottesdienste, Kanones, Diptychen und Kalender. Der vollständige Text ist hier in der Bibliothek verfügbar, und das gemeinfreie Faksimile bleibt als Quellenausgabe zugänglich."
-    },
-    "great-euchologion-1869-el": {
-      "title": "Großes Euchologion",
-      "description": "Die vollständige venezianische Ausgabe von 1869 des Großen Euchologions in griechischer Sprache. Sie enthält die Gottesdienste der sieben Mysterien, den täglichen Zyklus, Segnungen, Weihen, Gebete für besondere Anliegen, die Taufexorzismen und die sieben förmlichen Exorzismusgebete, die traditionell dem heiligen Basilius dem Großen und dem heiligen Johannes Chrysostomos zugeschrieben werden. Dieser Bibliothekseintrag stellt das vollständige gemeinfreie Faksimile und eine geprüfte Transkription der sieben förmlichen Exorzismusgebete bereit."
-    },
-    "service-book-hapgood-1906": {
-      "title": "Gottesdienstbuch der Heiligen Orthodox-Katholischen Apostolischen (Griechisch-Russischen) Kirche",
-      "description": "Die vollständige überarbeitete englische Ausgabe von 1922 des Gottesdienstbuchs von Isabel Florence Hapgood, zusammengestellt und übersetzt aus den kirchenslawischen Gottesdienstbüchern der Russischen Kirche und mit griechischen Gottesdienstbüchern verglichen. Ihre 615 Seiten enthalten die täglichen Gottesdienste, Göttlichen Liturgien, Hauptfeste, Taufe, Myronsalbung, Beichte, Krönung, Krankensalbung, Weihen, Bestattungsgottesdienste, Wasserweihen, Reisegebete, Danksagungen und weitere Segnungen. Hapgood erklärt, dass kein einzelner Band sämtliche orthodoxen Gottesdienste enthalten könne; dies ist die umfangreiche Auswahl, die sie für gewöhnlich erforderlich hielt."
     }
   }
 }

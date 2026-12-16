@@ -2,7 +2,7 @@
   "format": "plithos-library-catalog-i18n-language-source",
   "version": 1,
   "language": "fr",
-  "catalog_sha256": "ec91054165e05f1fec625c0738464d46aabcd53b7d589caecc1c979ef088131d",
+  "catalog_sha256": "c9a3e620b9795b79882fed1edee6843a995c80a5beeaf6e5b8645cf290b371a4",
   "terms": {
     "19th century": "XIXe siècle",
     "20th century": "XXe siècle",
@@ -19,6 +19,14 @@
       "description": "Le grand prêtre d'Édesse, qui avait dirigé les sacrifices de la ville, devient chrétien et est jugé par le gouverneur qui avait été son ami. D'après les archives syriaques de cette ville, où l'Église s'est implantée très tôt et a gardé sa propre mémoire dans sa propre langue.",
       "title": "Les Actes de Sharbil"
     },
+    "akathist-ambrose-optina-cu": {
+      "title": "Acathiste à saint Ambroise d'Optina (slavon d'Église)",
+      "description": "L'Acathiste complet en slavon d'Église à saint Ambroise d'Optina: treize kontakia, douze ikoi, l'indication de répéter le dernier kontakion puis de revenir au premier ikos et au premier kontakion, et la prière finale. Il s'agit du texte approuvé par l'Église orthodoxe russe sous le patriarche Pimène le 22 septembre 1988 et publié par le monastère d'Optina."
+    },
+    "akathist-ambrose-optina-sr": {
+      "title": "Acathiste à saint Ambroise d'Optina (serbe)",
+      "description": "L'Acathiste serbe complet à saint Ambroise d'Optina: treize kondakia, douze ikoi, l'indication de répéter le dernier kontakion puis de revenir au premier ikos et au premier kontakion, et la prière finale. Bojan Borovicanin l'a traduit et édité à Kragujevac en 2020 à partir du texte slavon d'Église approuvé par l'Église orthodoxe russe sous le patriarche Pimène le 22 septembre 1988; Biljana Todorcevic a vérifié et révisé le texte serbe. La source met ce texte à disposition sans droit d'auteur pour une utilisation sans restriction."
+    },
     "akathist-athanasius-athos-cu": {
       "title": "Acathiste à notre vénérable père Athanase l'Athonite, thaumaturge (slavon d'Église)",
       "description": "L'acathiste en slavon d'Église à saint Athanase l'Athonite, reproduit d'après l'édition de 1908 de la Presse synodale de Moscou publiée par le skite russe de l'Ascension au mont Athos. Des traits d'union remplacent les tirets typographiques de l'édition."
@@ -28,14 +36,18 @@
       "description": "L'édition de 1859 donne pour auteur Innocent, archevêque d'Odessa; il est vénéré comme saint Innocent de Kherson et de Tauride. L'office complet de saint Innocent en l'honneur de la divine Passion du Christ est présenté dans la traduction anglaise de John Mason Neale. Il comprend les prières initiales, les odes et le canon, l'acathiste complet de treize kontakia et douze ikoi, l'adoration des cinq plaies, ainsi que les odes, les louanges et les tropaires de conclusion. Le vocabulaire, l'emploi des majuscules, la ponctuation et l'ordre des sections sont ceux de l'édition de 1859.",
       "date": "composé avant 1857; cette traduction anglaise date de 1859"
     },
+    "akathist-kazan-icon-cu": {
+      "title": "Acathiste à la Très Sainte Mère de Dieu devant son icône miraculeuse de Kazan (slavon d'Église)",
+      "description": "L'acathiste en slavon d'Église devant l'icône de Kazan de la Très Sainte Mère de Dieu, reproduit d'après la onzième édition imprimée par la Presse synodale en 1897. Des traits d'union remplacent les tirets typographiques de l'édition."
+    },
     "akathist-thanksgiving-en": {
       "title": "ACATHISTUS: Gratitude à Dieu pour toutes choses (anglais)",
       "description": "Traduction anglaise complète de l'Akafist podiaka Bohovi za vse ukrainien: treize kontakia et douze ikoi d'action de grâce à Dieu pour les dons visibles et invisibles de la création, de la providence, de la rédemption, de l'Église et de la vie éternelle. L'édition TranscUlturAl de 2011 donne l'auteur comme anonyme et indique que l'œuvre aurait été composée à partir d'écrits de saint Jean Chrysostome. Cette édition réunit les retours à la ligne matériels de la revue et rend un tiret typographique par un trait d'union.",
       "date": "date inconnue; cette traduction anglaise date de 2011"
     },
-    "akathist-kazan-icon-cu": {
-      "title": "Acathiste à la Très Sainte Mère de Dieu devant son icône miraculeuse de Kazan (slavon d'Église)",
-      "description": "L'acathiste en slavon d'Église devant l'icône de Kazan de la Très Sainte Mère de Dieu, reproduit d'après la onzième édition imprimée par la Presse synodale en 1897. Des traits d'union remplacent les tirets typographiques de l'édition."
+    "akathist-theotokos-cu": {
+      "title": "Hymne acathiste à la Très Sainte Mère de Dieu (slavon d'Église)",
+      "description": "Le Grand Acathiste complet en slavon d'Église, tiré du texte reçu du Triode de Carême: le kontakion d'ouverture, douze ikoi et douze autres kontakia, la rubrique de répétition et la prière finale. La transcription HIP d'Orthlib, dans le domaine public, conserve les accents reçus, les titla, les lettres historiques, les titres et les abréviations."
     },
     "akathist-theotokos-el": {
       "description": "Chanté debout, comme l'indique son nom, les vendredis du Grand Jeûne et en entier le samedi de la cinquième semaine. Vingt-quatre strophes dont les initiales parcourent l'alphabet, et cent quarante-quatre salutations commençant par Je vous salue, chacune adressée à la Mère de Dieu, précédées d'un kontakion et suivies d'un treizième. Il date du VIe siècle ; l'Église a longtemps compté Romanos le Mélode parmi ceux qui ont pu l'écrire, sans l'affirmer avec certitude. Voici le texte grec original.",
@@ -44,14 +56,6 @@
     "akathist-theotokos-en": {
       "title": "Hymne acathiste à la Très Sainte Mère de Dieu (anglais)",
       "description": "Chanté debout, comme l'indique son nom, les vendredis du Grand Jeûne et en entier le samedi de la cinquième semaine. Vingt-quatre strophes dont les initiales parcourent l'alphabet, et cent quarante-quatre salutations commençant par Je vous salue, chacune adressée à la Mère de Dieu, précédées d'un kontakion et suivies d'un treizième. Il date du VIe siècle ; l'Église a longtemps compté Romanos le Mélode parmi ceux qui ont pu l'écrire, sans l'affirmer avec certitude. Voici le texte anglais de l'édition publiée à Londres en 1919 pour l'Église grecque orthodoxe locale. Elle présente le grec et l'anglais en regard et dispose les deux textes selon le déroulement de l'office, en indiquant la partie du prêtre et la réponse du chœur. Les traducteurs ont construit leur propre alphabet en parallèle de l'acrostiche grec : les vingt-quatre strophes commencent par les lettres A à Z, J et X étant omis afin de conserver le même nombre."
-    },
-    "akathist-theotokos-cu": {
-      "title": "Hymne acathiste à la Très Sainte Mère de Dieu (slavon d'Église)",
-      "description": "Le Grand Acathiste complet en slavon d'Église, tiré du texte reçu du Triode de Carême: le kontakion d'ouverture, douze ikoi et douze autres kontakia, la rubrique de répétition et la prière finale. La transcription HIP d'Orthlib, dans le domaine public, conserve les accents reçus, les titla, les lettres historiques, les titres et les abréviations."
-    },
-    "akathist-ambrose-optina-cu": {
-      "title": "Acathiste à saint Ambroise d'Optina (slavon d'Église)",
-      "description": "L'Acathiste complet en slavon d'Église à saint Ambroise d'Optina: treize kontakia, douze ikoi, l'indication de répéter le dernier kontakion puis de revenir au premier ikos et au premier kontakion, et la prière finale. Il s'agit du texte approuvé par l'Église orthodoxe russe sous le patriarche Pimène le 22 septembre 1988 et publié par le monastère d'Optina."
     },
     "aphrahat-select-demonstrations": {
       "title": "Démonstrations choisies",
@@ -97,6 +101,10 @@
     "bible-arc": {
       "title": "Le Nouveau Testament (araméen)",
       "description": "Le Nouveau Testament en araméen, en Peshitta syriaque."
+    },
+    "bible-bg": {
+      "title": "Le Nouveau Testament (bulgare)",
+      "description": "Le Nouveau Testament en bulgare, dans l'édition du Saint-Synode parue à Sofia en 1992."
     },
     "bible-bn": {
       "title": "Le Nouveau Testament (bengali)",
@@ -538,6 +546,10 @@
       "description": "Le grec de la lettre à Diognète.",
       "title": "Épître à Diognète (grec)"
     },
+    "euchology-shann-1891": {
+      "title": "Euchologe: manuel de prières de la Sainte Église orthodoxe",
+      "description": "Manuel anglais de G. V. Shann publié en 1891, rédigé principalement comme vade-mecum pour les laïcs. Il donne un aperçu bref mais complet du culte quotidien de l'Église orthodoxe, notamment les Vêpres, les Complies, l'Office de minuit, les Matines, les Heures, les Typiques, les parties audibles de la Divine Liturgie, les prières avant et après la Sainte Communion, les offices du dimanche et de la semaine, les offices des principales fêtes, les offices de la Passion et de Pâques, les canons, les diptyques et le calendrier. Le texte intégral est disponible ici dans la Bibliothèque, et le fac-similé du domaine public reste disponible comme édition de référence."
+    },
     "eusebius-church-history": {
       "title": "Histoire de l'Église",
       "description": "La première histoire de l'Église, depuis les apôtres jusqu'à la paix de Constantin, qui conserve de nombreux documents et récits de martyrs perdus par ailleurs.",
@@ -550,6 +562,10 @@
     "fragments-of-papias": {
       "title": "Fragments de Papias",
       "description": "Les fragments survivants des cinq livres de Papias, évêque de Hiérapolis, sur les paroles du Seigneur, conservés dans les citations d'écrivains ultérieurs. Ils incluent son récit sur l'origine des Évangiles de Marc et de Matthieu et les traditions reçues de ceux qui avaient entendu les apôtres."
+    },
+    "great-euchologion-1869-el": {
+      "title": "Grand Euchologe",
+      "description": "L'édition vénitienne complète de 1869 du Grand Euchologe en grec. Elle contient les offices des sept Mystères, le cycle quotidien, les bénédictions, les consécrations, les prières pour des besoins particuliers, les exorcismes baptismaux et les sept prières formelles d'exorcisme traditionnellement attribuées à saint Basile le Grand et à saint Jean Chrysostome. Cette notice de la Bibliothèque donne le fac-similé complet du domaine public et une transcription vérifiée des sept prières formelles d'exorcisme."
     },
     "gregory-great-pastoral-rule": {
       "title": "La Règle pastorale",
@@ -816,6 +832,10 @@
       "description": "Le texte grec du plus ancien sermon chrétien conservé, tel que Kirsopp Lake l'a imprimé.",
       "title": "Homélie ancienne (grec)"
     },
+    "service-book-hapgood-1906": {
+      "title": "Livre des offices de la Sainte Église orthodoxe catholique apostolique (gréco-russe)",
+      "description": "L'édition anglaise révisée et complète de 1922 du livre d'offices d'Isabel Florence Hapgood, compilée et traduite à partir des livres liturgiques en slavon d'Église de l'Église russe et collationnée avec des livres liturgiques grecs. Ses 615 pages comprennent les offices quotidiens, les Divines Liturgies, les principales fêtes, le Baptême, la Chrismation, la Confession, le Couronnement, l'Onction, les ordinations, les offices funèbres, les bénédictions des eaux, les prières pour les voyages, les actions de grâces et d'autres bénédictions. Hapgood déclare qu'aucun volume ne pouvait contenir tous les offices orthodoxes; il s'agit de la vaste sélection qu'elle estimait ordinairement nécessaire."
+    },
     "seven-ecumenical-councils": {
       "title": "Les sept conciles œcuméniques : canons et définitions",
       "description": "Ce volume rassemble, dans l'édition de Henry R. Percival (1900), les définitions et canons des sept conciles reçus comme œcuméniques, ainsi que les canons de plusieurs synodes locaux reçus dans la tradition canonique, chacun accompagné des notes de l'éditeur. Il suit l'ordre chronologique : le premier concile de Nicée en 325, avec son Credo et ses canons (unité 1) ; les canons des conciles locaux d'Ancyre, Gangres, Néocésarée, Antioche, Laodicée et d'autres (unité 2) ; le premier concile de Constantinople en 381 (unité 3) ; le concile d'Éphèse en 431 (unité 4) ; le concile de Chalcédoine en 451 et sa définition de la foi (unité 5) ; le deuxième concile de Constantinople en 553 (unité 6) ; le troisième concile de Constantinople en 680-681 (unité 7) ; les canons du concile in Trullo, aussi appelé Quinisexte (unité 8) ; les canons des synodes de Sardique, Carthage, Constantinople et d'autres (unité 9) ; le deuxième concile de Nicée en 787 sur les saintes images (unité 10) ; enfin une annexe de canons et de décisions qui ne possèdent pas la pleine autorité conciliaire (unité 11)."
@@ -851,22 +871,6 @@
     "vincent-lerins-commonitory": {
       "title": "Le Commonitorium",
       "description": "Écrit vers 434 sous le pseudonyme de Peregrinus, le Commonitorium donne la règle classique permettant de distinguer la foi catholique de l'hérésie : ce qui a été cru partout, toujours et par tous. C'est le grand exposé patristique de la Tradition comme mesure de la doctrine."
-    },
-    "akathist-ambrose-optina-sr": {
-      "title": "Acathiste à saint Ambroise d'Optina (serbe)",
-      "description": "L'Acathiste serbe complet à saint Ambroise d'Optina: treize kondakia, douze ikoi, l'indication de répéter le dernier kontakion puis de revenir au premier ikos et au premier kontakion, et la prière finale. Bojan Borovicanin l'a traduit et édité à Kragujevac en 2020 à partir du texte slavon d'Église approuvé par l'Église orthodoxe russe sous le patriarche Pimène le 22 septembre 1988; Biljana Todorcevic a vérifié et révisé le texte serbe. La source met ce texte à disposition sans droit d'auteur pour une utilisation sans restriction."
-    },
-    "euchology-shann-1891": {
-      "title": "Euchologe: manuel de prières de la Sainte Église orthodoxe",
-      "description": "Manuel anglais de G. V. Shann publié en 1891, rédigé principalement comme vade-mecum pour les laïcs. Il donne un aperçu bref mais complet du culte quotidien de l'Église orthodoxe, notamment les Vêpres, les Complies, l'Office de minuit, les Matines, les Heures, les Typiques, les parties audibles de la Divine Liturgie, les prières avant et après la Sainte Communion, les offices du dimanche et de la semaine, les offices des principales fêtes, les offices de la Passion et de Pâques, les canons, les diptyques et le calendrier. Le texte intégral est disponible ici dans la Bibliothèque, et le fac-similé du domaine public reste disponible comme édition de référence."
-    },
-    "great-euchologion-1869-el": {
-      "title": "Grand Euchologe",
-      "description": "L'édition vénitienne complète de 1869 du Grand Euchologe en grec. Elle contient les offices des sept Mystères, le cycle quotidien, les bénédictions, les consécrations, les prières pour des besoins particuliers, les exorcismes baptismaux et les sept prières formelles d'exorcisme traditionnellement attribuées à saint Basile le Grand et à saint Jean Chrysostome. Cette notice de la Bibliothèque donne le fac-similé complet du domaine public et une transcription vérifiée des sept prières formelles d'exorcisme."
-    },
-    "service-book-hapgood-1906": {
-      "title": "Livre des offices de la Sainte Église orthodoxe catholique apostolique (gréco-russe)",
-      "description": "L'édition anglaise révisée et complète de 1922 du livre d'offices d'Isabel Florence Hapgood, compilée et traduite à partir des livres liturgiques en slavon d'Église de l'Église russe et collationnée avec des livres liturgiques grecs. Ses 615 pages comprennent les offices quotidiens, les Divines Liturgies, les principales fêtes, le Baptême, la Chrismation, la Confession, le Couronnement, l'Onction, les ordinations, les offices funèbres, les bénédictions des eaux, les prières pour les voyages, les actions de grâces et d'autres bénédictions. Hapgood déclare qu'aucun volume ne pouvait contenir tous les offices orthodoxes; il s'agit de la vaste sélection qu'elle estimait ordinairement nécessaire."
     }
   }
 }

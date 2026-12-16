@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "ec91054165e05f1fec625c0738464d46aabcd53b7d589caecc1c979ef088131d",
+  "catalog_sha256": "c9a3e620b9795b79882fed1edee6843a995c80a5beeaf6e5b8645cf290b371a4",
   "format": "plithos-library-catalog-i18n-language-source",
   "language": "es",
   "terms": {
@@ -19,26 +19,26 @@
       "description": "El sumo sacerdote de Édesa, que había dirigido los sacrificios de la ciudad, se convierte en cristiano y es juzgado por el gobernador que había sido su amigo. Según los registros siríacos de esa ciudad, donde la Iglesia echó raíces temprano y preservó su propia memoria en su propia lengua.",
       "title": "Los Hechos de Sharbil"
     },
+    "akathist-ambrose-optina-cu": {
+      "title": "Acatisto a san Ambrosio de Optina (eslavo eclesiástico)",
+      "description": "El Acatisto completo en eslavo eclesiástico a san Ambrosio de Optina: trece kontakion, doce ikoi, la indicación de repetir el último kontakion y volver al primer ikos y kontakion, y la oración final. Este es el texto aprobado por la Iglesia Ortodoxa Rusa bajo el patriarca Pimen el 22 de septiembre de 1988 y publicado por el monasterio de Optina."
+    },
+    "akathist-ambrose-optina-sr": {
+      "title": "Acatisto a san Ambrosio de Optina (serbio)",
+      "description": "El Acatisto serbio completo a san Ambrosio de Optina: trece kondakia, doce ikoi, la indicación de repetir el último kontakion y volver al primer ikos y kontakion, y la oración final. Bojan Borovicanin lo tradujo y editó en Kragujevac en 2020 a partir del texto en eslavo eclesiástico aprobado por la Iglesia Ortodoxa Rusa bajo el patriarca Pimen el 22 de septiembre de 1988; Biljana Todorcevic revisó y corrigió el texto serbio. La fuente publica este texto sin derechos de autor para su uso sin restricciones."
+    },
     "akathist-athanasius-athos-cu": {
       "description": "Acatisto en eslavo eclesiástico a san Atanasio de Athos, reproducido a partir de la edición de 1908 de la Imprenta Sinodal de Moscú, publicada por el skete ruso de la Ascensión en el monte Athos. Los guiones cortos sustituyen las rayas tipográficas de la edición.",
       "title": "Acatisto a nuestro venerable padre Atanasio de Athos, taumaturgo (eslavo eclesiástico)"
-    },
-    "akathist-kazan-icon-cu": {
-      "description": "Acatisto en eslavo eclesiástico ante el icono de Kazán de la Santísima Madre de Dios, reproducido a partir de la undécima edición impresa por la Imprenta Sinodal en 1897. Los guiones cortos sustituyen las rayas tipográficas de la edición.",
-      "title": "Acatisto a la Santísima Madre de Dios ante su icono milagroso de Kazán (eslavo eclesiástico)"
-    },
-    "akathist-theotokos-el": {
-      "description": "Se canta de pie, como indica su nombre, los viernes de la Gran Cuaresma y completo el sábado de la quinta semana. Consta de veinticuatro estrofas cuyas letras iniciales recorren el alfabeto y de ciento cuarenta y cuatro salutaciones que comienzan con \"Salve\", cada una dirigida a la Madre de Dios. Un kontakion las precede y un decimotercer kontakion cierra el himno. Data del siglo VI; la Iglesia ha contado desde antiguo a Romanos el Melodista entre sus posibles autores, sin afirmarlo con certeza. Este es el texto griego original.",
-      "title": "Himno acatisto a la Santísima Madre de Dios (griego)"
-    },
-    "akathist-theotokos-en": {
-      "description": "Se canta de pie, como indica su nombre, los viernes de la Gran Cuaresma y completo el sábado de la quinta semana. Consta de veinticuatro estrofas cuyas letras iniciales recorren el alfabeto y de ciento cuarenta y cuatro salutaciones que comienzan con \"Salve\", cada una dirigida a la Madre de Dios. Un kontakion las precede y un decimotercer kontakion cierra el himno. Data del siglo VI; la Iglesia ha contado desde antiguo a Romanos el Melodista entre sus posibles autores, sin afirmarlo con certeza. Esta es la versión inglesa de la edición publicada en Londres en 1919 para uso de la Iglesia Ortodoxa Griega local. Presenta el griego y el inglés en páginas enfrentadas y ordena ambos textos según se canta el oficio, señalando la parte del sacerdote y la respuesta del coro. Los traductores construyeron un alfabeto propio que corresponde al acróstico griego: las veinticuatro estrofas van de la A a la Z, omitiendo J y X para conservar el mismo número.",
-      "title": "Himno acatisto a la Santísima Madre de Dios (inglés)"
     },
     "akathist-divine-passion-en": {
       "description": "La edición de 1859 identifica al autor como Inocencio, arzobispo de Odesa; es venerado como san Inocencio de Jersón y Táurida. Este es su oficio completo en honor de la Divina Pasión de Cristo, en la traducción inglesa de John Mason Neale. Contiene las oraciones iniciales, odas y canon, el acatisto completo de trece kontakion y doce ikos, la veneración de las cinco llagas y las odas, alabanzas y troparios finales. La redacción, el uso de mayúsculas, la puntuación y el orden de las secciones siguen la edición de 1859.",
       "title": "Acatisto, o oraciones en honor de la Divina Pasión de nuestro Señor Jesucristo",
       "date": "compuesto antes de 1857; esta traducción inglesa es de 1859"
+    },
+    "akathist-kazan-icon-cu": {
+      "description": "Acatisto en eslavo eclesiástico ante el icono de Kazán de la Santísima Madre de Dios, reproducido a partir de la undécima edición impresa por la Imprenta Sinodal en 1897. Los guiones cortos sustituyen las rayas tipográficas de la edición.",
+      "title": "Acatisto a la Santísima Madre de Dios ante su icono milagroso de Kazán (eslavo eclesiástico)"
     },
     "akathist-thanksgiving-en": {
       "description": "Traducción inglesa completa del ucraniano Akafist podiaka Bohovi za vse: trece kontakion y doce ikos de acción de gracias a Dios por los dones visibles e invisibles de la creación, la providencia, la redención, la Iglesia y la vida eterna. La edición de TranscUlturAl de 2011 indica que el autor es anónimo y que se cree que la obra fue compilada a partir de escritos de san Juan Crisóstomo. Esta edición une las líneas separadas por la disposición física de la revista y representa una raya tipográfica como guion corto.",
@@ -49,9 +49,13 @@
       "title": "Himno acatisto a la Santísima Madre de Dios (eslavo eclesiástico)",
       "description": "El Gran Acatisto completo en eslavo eclesiástico según el texto recibido del Triodion de Cuaresma: el kontakion inicial, doce ikoi y otros doce kontakion, la rúbrica de repetición y la oración final. La transcripción HIP de Orthlib, de dominio público, conserva los acentos, titla, letras históricas, encabezamientos y abreviaturas recibidos."
     },
-    "akathist-ambrose-optina-cu": {
-      "title": "Acatisto a san Ambrosio de Optina (eslavo eclesiástico)",
-      "description": "El Acatisto completo en eslavo eclesiástico a san Ambrosio de Optina: trece kontakion, doce ikoi, la indicación de repetir el último kontakion y volver al primer ikos y kontakion, y la oración final. Este es el texto aprobado por la Iglesia Ortodoxa Rusa bajo el patriarca Pimen el 22 de septiembre de 1988 y publicado por el monasterio de Optina."
+    "akathist-theotokos-el": {
+      "description": "Se canta de pie, como indica su nombre, los viernes de la Gran Cuaresma y completo el sábado de la quinta semana. Consta de veinticuatro estrofas cuyas letras iniciales recorren el alfabeto y de ciento cuarenta y cuatro salutaciones que comienzan con \"Salve\", cada una dirigida a la Madre de Dios. Un kontakion las precede y un decimotercer kontakion cierra el himno. Data del siglo VI; la Iglesia ha contado desde antiguo a Romanos el Melodista entre sus posibles autores, sin afirmarlo con certeza. Este es el texto griego original.",
+      "title": "Himno acatisto a la Santísima Madre de Dios (griego)"
+    },
+    "akathist-theotokos-en": {
+      "description": "Se canta de pie, como indica su nombre, los viernes de la Gran Cuaresma y completo el sábado de la quinta semana. Consta de veinticuatro estrofas cuyas letras iniciales recorren el alfabeto y de ciento cuarenta y cuatro salutaciones que comienzan con \"Salve\", cada una dirigida a la Madre de Dios. Un kontakion las precede y un decimotercer kontakion cierra el himno. Data del siglo VI; la Iglesia ha contado desde antiguo a Romanos el Melodista entre sus posibles autores, sin afirmarlo con certeza. Esta es la versión inglesa de la edición publicada en Londres en 1919 para uso de la Iglesia Ortodoxa Griega local. Presenta el griego y el inglés en páginas enfrentadas y ordena ambos textos según se canta el oficio, señalando la parte del sacerdote y la respuesta del coro. Los traductores construyeron un alfabeto propio que corresponde al acróstico griego: las veinticuatro estrofas van de la A a la Z, omitiendo J y X para conservar el mismo número.",
+      "title": "Himno acatisto a la Santísima Madre de Dios (inglés)"
     },
     "aphrahat-select-demonstrations": {
       "caution": "Aquí no se da a Afraates el título de santo. La Iglesia ortodoxa conmemora el 29 de enero a un persa llamado Afraates, pero se trata de otro hombre: el ermitaño de Antioquía a quien Teodoreto conoció de niño y que murió unos sesenta años después que el Sabio. Ambos se confunden constantemente. Nada de lo escrito por Afraates fue censurado jamás, y ningún concilio lo menciona; escribió un siglo antes de Éfeso, en una Iglesia que todavía no había sido dividida por las controversias que pronto surgirían en el mundo griego. Su octava Demostración enseña que el alma duerme en la tumba hasta la resurrección, doctrina que la Iglesia no sostiene; lo que ella enseña se expresa en sus propias oraciones por los difuntos.",
@@ -97,6 +101,10 @@
     "bible-arc": {
       "description": "El Nuevo Testamento en arameo, en la Peshitta siríaca.",
       "title": "Nuevo Testamento (arameo)"
+    },
+    "bible-bg": {
+      "title": "El Nuevo Testamento (búlgaro)",
+      "description": "El Nuevo Testamento en búlgaro, en la edición del Santo Sínodo publicada en Sofía en 1992."
     },
     "bible-bn": {
       "description": "El Nuevo Testamento en bengalí. Es la edición de la cual se toma el Antiguo Testamento bengalí de este sitio.",
@@ -538,6 +546,10 @@
       "description": "El griego de la carta a Diogneto.",
       "title": "Epístola a Diogneto (griego)"
     },
+    "euchology-shann-1891": {
+      "title": "Eucologio: manual de oraciones de la Santa Iglesia Ortodoxa",
+      "description": "Manual inglés de G. V. Shann de 1891, escrito principalmente como vademécum para los laicos. Ofrece un resumen breve pero completo del culto cotidiano de la Iglesia Ortodoxa, que incluye Vísperas, Completas, el Oficio de Medianoche, Maitines, las Horas, los Típica, las partes audibles de la Divina Liturgia, las oraciones antes y después de la Santa Comunión, los oficios dominicales y feriales, los oficios de las fiestas principales, los oficios de la Pasión y la Pascua, cánones, dípticos y el calendario. El texto completo está disponible aquí en la Biblioteca, y el facsímil de dominio público sigue disponible como edición de referencia."
+    },
     "eusebius-church-history": {
       "caution": "Eusebio fue excomulgado provisionalmente en Antioquía en 325 por simpatías arrianas y rehabilitado en Nicea ese mismo año; el Séptimo Concilio Ecuménico lo llamó arriano. Aquí se lo lee como el primer historiador de la Iglesia, por los documentos y relatos de los mártires que solo él conservó, y no como maestro de doctrina.",
       "description": "La primera historia de la Iglesia, desde los apóstoles hasta la paz de Constantino, conservando muchos documentos y relatos de mártires que de otro modo se habrían perdido.",
@@ -550,6 +562,10 @@
     "fragments-of-papias": {
       "description": "Los fragmentos supervivientes de los cinco libros de Papías, obispo de Hierápolis, sobre las palabras del Señor, conservados en citas por escritores posteriores. Incluyen su relato sobre el origen de los Evangelios de Marcos y Mateo y tradiciones recibidas de aquellos que habían escuchado a los apóstoles.",
       "title": "Fragmentos de Papías"
+    },
+    "great-euchologion-1869-el": {
+      "title": "Gran Eucologio",
+      "description": "La edición veneciana completa de 1869 del Gran Eucologio en griego. Contiene los oficios de los siete Misterios, el ciclo diario, bendiciones, consagraciones, oraciones para necesidades particulares, los exorcismos bautismales y las siete oraciones formales de exorcismo atribuidas tradicionalmente a san Basilio el Grande y san Juan Crisóstomo. Este registro de la Biblioteca ofrece el facsímil completo de dominio público y una transcripción revisada de las siete oraciones formales de exorcismo."
     },
     "gregory-great-pastoral-rule": {
       "description": "Sobre la carga del oficio pastoral y cómo un pastor debe enseñar a cada tipo de alma de manera diferente.",
@@ -816,6 +832,10 @@
       "description": "El texto griego del sermón cristiano más antiguo que se conserva, tal como lo imprimió Lake.",
       "title": "Una antigua homilía (griego)"
     },
+    "service-book-hapgood-1906": {
+      "title": "Libro de oficios de la Santa Iglesia Ortodoxa Católica Apostólica (greco-rusa)",
+      "description": "La edición inglesa revisada completa de 1922 del libro de oficios de Isabel Florence Hapgood, compilada y traducida a partir de los libros litúrgicos en eslavo eclesiástico de la Iglesia rusa y cotejada con libros litúrgicos griegos. Sus 615 páginas incluyen los oficios diarios, las Divinas Liturgias, las fiestas principales, el Bautismo, la Crismación, la Confesión, la Coronación, la Unción, las ordenaciones, los oficios de exequias, las bendiciones de las aguas, las oraciones para viajes, las acciones de gracias y otras bendiciones. Hapgood afirma que ningún volumen podía contener todos los oficios ortodoxos; esta es la amplia selección que juzgó ordinariamente necesaria."
+    },
     "seven-ecumenical-councils": {
       "description": "Este volumen reúne, en la edición de Henry R. Percival (1900), las definiciones y los cánones de los siete concilios recibidos como ecuménicos, junto con los cánones de varios sínodos locales incorporados a la tradición canónica, cada uno acompañado de las notas del editor. Sigue el orden cronológico: el Primer Concilio de Nicea de 325, con su credo y sus cánones (unidad 1); los cánones de los concilios locales de Ancira, Gangra, Neocesarea, Antioquía, Laodicea y otros (unidad 2); el Primer Concilio de Constantinopla de 381 (unidad 3); el Concilio de Éfeso de 431 (unidad 4); el Concilio de Calcedonia de 451 y su definición de fe (unidad 5); el Segundo Concilio de Constantinopla de 553 (unidad 6); el Tercer Concilio de Constantinopla de 680 a 681 (unidad 7); los cánones del Concilio in Trullo, también llamado Quinisexto (unidad 8); los cánones de los sínodos de Sárdica, Cartago, Constantinopla y otros (unidad 9); el Segundo Concilio de Nicea de 787 sobre las santas imágenes (unidad 10); y un apéndice de cánones y decisiones que no poseen plena autoridad conciliar (unidad 11).",
       "title": "Los siete concilios ecuménicos: cánones y definiciones"
@@ -851,22 +871,6 @@
     "vincent-lerins-commonitory": {
       "description": "Escrito alrededor del año 434 bajo el seudónimo Peregrino, el Conmonitorio ofrece la regla clásica para distinguir la fe católica de la herejía: lo que ha sido creído en todas partes, siempre y por todos. Es la gran formulación patrística de la Tradición como medida de la doctrina.",
       "title": "El Conmonitorio"
-    },
-    "akathist-ambrose-optina-sr": {
-      "title": "Acatisto a san Ambrosio de Optina (serbio)",
-      "description": "El Acatisto serbio completo a san Ambrosio de Optina: trece kondakia, doce ikoi, la indicación de repetir el último kontakion y volver al primer ikos y kontakion, y la oración final. Bojan Borovicanin lo tradujo y editó en Kragujevac en 2020 a partir del texto en eslavo eclesiástico aprobado por la Iglesia Ortodoxa Rusa bajo el patriarca Pimen el 22 de septiembre de 1988; Biljana Todorcevic revisó y corrigió el texto serbio. La fuente publica este texto sin derechos de autor para su uso sin restricciones."
-    },
-    "euchology-shann-1891": {
-      "title": "Eucologio: manual de oraciones de la Santa Iglesia Ortodoxa",
-      "description": "Manual inglés de G. V. Shann de 1891, escrito principalmente como vademécum para los laicos. Ofrece un resumen breve pero completo del culto cotidiano de la Iglesia Ortodoxa, que incluye Vísperas, Completas, el Oficio de Medianoche, Maitines, las Horas, los Típica, las partes audibles de la Divina Liturgia, las oraciones antes y después de la Santa Comunión, los oficios dominicales y feriales, los oficios de las fiestas principales, los oficios de la Pasión y la Pascua, cánones, dípticos y el calendario. El texto completo está disponible aquí en la Biblioteca, y el facsímil de dominio público sigue disponible como edición de referencia."
-    },
-    "great-euchologion-1869-el": {
-      "title": "Gran Eucologio",
-      "description": "La edición veneciana completa de 1869 del Gran Eucologio en griego. Contiene los oficios de los siete Misterios, el ciclo diario, bendiciones, consagraciones, oraciones para necesidades particulares, los exorcismos bautismales y las siete oraciones formales de exorcismo atribuidas tradicionalmente a san Basilio el Grande y san Juan Crisóstomo. Este registro de la Biblioteca ofrece el facsímil completo de dominio público y una transcripción revisada de las siete oraciones formales de exorcismo."
-    },
-    "service-book-hapgood-1906": {
-      "title": "Libro de oficios de la Santa Iglesia Ortodoxa Católica Apostólica (greco-rusa)",
-      "description": "La edición inglesa revisada completa de 1922 del libro de oficios de Isabel Florence Hapgood, compilada y traducida a partir de los libros litúrgicos en eslavo eclesiástico de la Iglesia rusa y cotejada con libros litúrgicos griegos. Sus 615 páginas incluyen los oficios diarios, las Divinas Liturgias, las fiestas principales, el Bautismo, la Crismación, la Confesión, la Coronación, la Unción, las ordenaciones, los oficios de exequias, las bendiciones de las aguas, las oraciones para viajes, las acciones de gracias y otras bendiciones. Hapgood afirma que ningún volumen podía contener todos los oficios ortodoxos; esta es la amplia selección que juzgó ordinariamente necesaria."
     }
   }
 }

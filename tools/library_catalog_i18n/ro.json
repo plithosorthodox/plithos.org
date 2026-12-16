@@ -2,7 +2,7 @@
   "format": "plithos-library-catalog-i18n-language-source",
   "version": 1,
   "language": "ro",
-  "catalog_sha256": "ec91054165e05f1fec625c0738464d46aabcd53b7d589caecc1c979ef088131d",
+  "catalog_sha256": "c9a3e620b9795b79882fed1edee6843a995c80a5beeaf6e5b8645cf290b371a4",
   "terms": {
     "19th century": "secolul al XIX-lea",
     "20th century": "secolul al XX-lea",
@@ -19,26 +19,26 @@
       "title": "Faptele lui Sharbil",
       "description": "Preotul principal al Edesei, care conducea jertfele orașului, devine creștin și este judecat de guvernatorul care îi fusese prieten. Din înregistrările siriene ale acelui oraș, unde Biserica a prins rădăcină devreme și și-a păstrat propria memorie în propria limbă."
     },
+    "akathist-ambrose-optina-cu": {
+      "title": "Acatistul Cuviosului Ambrozie de la Optina (slavonă bisericească)",
+      "description": "Acatistul slavon bisericesc complet al Cuviosului Ambrozie de la Optina: treisprezece condace, doisprezece icoase, îndrumarea de a repeta condacul final și de a reveni la primul icos și condac, precum și rugăciunea de încheiere. Acesta este textul aprobat de Biserica Ortodoxă Rusă sub Patriarhul Pimen la 22 septembrie 1988 și publicat de Mănăstirea Optina."
+    },
+    "akathist-ambrose-optina-sr": {
+      "title": "Acatistul Cuviosului Ambrozie de la Optina (în limba sârbă)",
+      "description": "Acatistul sârbesc complet al Cuviosului Ambrozie de la Optina: treisprezece condace, doisprezece icoase, îndrumarea de a repeta condacul final și de a reveni la primul icos și condac, precum și rugăciunea de încheiere. Bojan Borovicanin l-a tradus și editat la Kragujevac în 2020 după textul slavon bisericesc aprobat de Biserica Ortodoxă Rusă sub Patriarhul Pimen la 22 septembrie 1988. Biljana Todorcevic a verificat și a revizuit textul sârbesc. Sursa pune acest text la dispoziție fără drepturi de autor, pentru folosire nerestricționată."
+    },
     "akathist-athanasius-athos-cu": {
       "title": "Acatistul Cuviosului și de Dumnezeu purtătorului Părintelui nostru Atanasie Athonitul, Făcătorul de minuni",
       "description": "Acatistul slav bisericesc către Sfântul Atanasie de la Athos, reprodus din ediția din 1908 a Tipografiei Sinodale din Moscova, emisă de Schitul Rus al Înălțării de pe Muntele Athos. Liniile de despărțire (-) înlocuiesc cratimele tipografice ale ediției."
-    },
-    "akathist-kazan-icon-cu": {
-      "title": "Acatistul Preasfintei Născătoare de Dumnezeu, pentru arătarea minunilor Icoanei Sale din Kazan",
-      "description": "Akafistul slavon bisericesc înaintea Icoanei de la Kazan a Preasfintei Născătoare de Dumnezeu, reprodus după ediția a unsprezecea tipărită de Tipografia Sinodală în 1897. Linioarele înlocuiesc cratimele tipografice ale ediției."
-    },
-    "akathist-theotokos-el": {
-      "title": "Imnul Acatist al Preasfintei Născătoare de Dumnezeu (greacă)",
-      "description": "Cântat stând în picioare, ceea ce spune și numele său, în vinerea Postului Mare și întreg sâmbăta celei de-a cincea săptămâni. Douăzeci și patru de strofe ale căror prime litere parcurg alfabetul și o sută patruzeci și patru de salutări începând cu Bucură-te, fiecare adresată Maicii Domnului, cu un kontakion înaintea lor și un al treisprezecelea la sfârșit. Este din secolul al șaselea; Biserica l-a numit demult pe Romanos Melodist între cei care ar fi putut să-l fi scris și nu afirmă asta cu siguranță. Acesta este greaca, care este originalul."
-    },
-    "akathist-theotokos-en": {
-      "title": "Imnul Acatist către Preasfânta Născătoare de Dumnezeu (engleză)",
-      "description": "Cântat în picioare, ceea ce spune și numele său, vinerea Postului Mare și întreg sâmbăta celei de-a cincea săptămâni. Douăzeci și patru de strofe ale căror prime litere parcurg alfabetul și o sută patruzeci și patru de saluturi începând cu \"Bucură-te\", fiecare adresată Maicii Domnului, cu un kontakion înaintea lor și un al treisprezecelea la sfârșit. Este din secolul al VI-lea; Biserica l-a numit de mult pe Romanos Melodul printre cei care ar fi putut să-l fi scris și nu afirmă acest lucru cu certitudine. Aceasta este versiunea în engleză a ediției publicate la Londra în 1919 pentru uzul Bisericii Ortodoxe Grecești de acolo, care pune greaca și engleza pe pagini opuse și aranjează ambele așa cum se cântă slujba, cu partea preotului și răspunsul corului marcate. Traducătorii săi au construit un alfabet propriu pentru a înlocui cel grecesc: cele douăzeci și patru de strofe se deschid de la A la Z, evitând J și X, astfel încât numărătoarea să iasă la fel."
     },
     "akathist-divine-passion-en": {
       "title": "Acatist sau Rugăciuni în cinstea Dumnezeieștii Patimi a Domnului nostru Iisus Hristos",
       "description": "Ediția din 1859 îl identifică pe autor drept Inochentie, Arhiepiscopul Odesei; el este cinstit ca Sfântul Ierarh Inochentie al Hersonului și Tauridei. Slujba completă a Sfântului Ierarh Inochentie în cinstea Dumnezeieștii Patimi a lui Hristos, în traducerea engleză a lui John Mason Neale. Cuprinde rugăciunile începătoare, odele și canonul, Acatistul complet cu treisprezece condace și douăsprezece icoase, închinarea la cele cinci răni și odele, laudele și troparele de încheiere. Formularea, majusculele, punctuația și ordinea secțiunilor sunt cele ale ediției din 1859.",
       "date": "alcătuit înainte de 1857; această traducere engleză este din 1859"
+    },
+    "akathist-kazan-icon-cu": {
+      "title": "Acatistul Preasfintei Născătoare de Dumnezeu, pentru arătarea minunilor Icoanei Sale din Kazan",
+      "description": "Akafistul slavon bisericesc înaintea Icoanei de la Kazan a Preasfintei Născătoare de Dumnezeu, reprodus după ediția a unsprezecea tipărită de Tipografia Sinodală în 1897. Linioarele înlocuiesc cratimele tipografice ale ediției."
     },
     "akathist-thanksgiving-en": {
       "title": "ACATHISTUS: Recunoștință lui Dumnezeu pentru toate (engleză)",
@@ -49,9 +49,13 @@
       "title": "Imnul Acatist către Preasfânta Născătoare de Dumnezeu (slavonă bisericească)",
       "description": "Marele Acatist complet în slavonă bisericească din textul primit al Triodului Postului: condacul de început, douăsprezece icoase și alte douăsprezece condace, indicația de repetare și rugăciunea de încheiere. Transcrierea HIP a Orthlib, aflată în domeniul public, păstrează accentele, semnele titlo, literele istorice, titlurile secțiunilor și abrevierile textului primit."
     },
-    "akathist-ambrose-optina-cu": {
-      "title": "Acatistul Cuviosului Ambrozie de la Optina (slavonă bisericească)",
-      "description": "Acatistul slavon bisericesc complet al Cuviosului Ambrozie de la Optina: treisprezece condace, doisprezece icoase, îndrumarea de a repeta condacul final și de a reveni la primul icos și condac, precum și rugăciunea de încheiere. Acesta este textul aprobat de Biserica Ortodoxă Rusă sub Patriarhul Pimen la 22 septembrie 1988 și publicat de Mănăstirea Optina."
+    "akathist-theotokos-el": {
+      "title": "Imnul Acatist al Preasfintei Născătoare de Dumnezeu (greacă)",
+      "description": "Cântat stând în picioare, ceea ce spune și numele său, în vinerea Postului Mare și întreg sâmbăta celei de-a cincea săptămâni. Douăzeci și patru de strofe ale căror prime litere parcurg alfabetul și o sută patruzeci și patru de salutări începând cu Bucură-te, fiecare adresată Maicii Domnului, cu un kontakion înaintea lor și un al treisprezecelea la sfârșit. Este din secolul al șaselea; Biserica l-a numit demult pe Romanos Melodist între cei care ar fi putut să-l fi scris și nu afirmă asta cu siguranță. Acesta este greaca, care este originalul."
+    },
+    "akathist-theotokos-en": {
+      "title": "Imnul Acatist către Preasfânta Născătoare de Dumnezeu (engleză)",
+      "description": "Cântat în picioare, ceea ce spune și numele său, vinerea Postului Mare și întreg sâmbăta celei de-a cincea săptămâni. Douăzeci și patru de strofe ale căror prime litere parcurg alfabetul și o sută patruzeci și patru de saluturi începând cu \"Bucură-te\", fiecare adresată Maicii Domnului, cu un kontakion înaintea lor și un al treisprezecelea la sfârșit. Este din secolul al VI-lea; Biserica l-a numit de mult pe Romanos Melodul printre cei care ar fi putut să-l fi scris și nu afirmă acest lucru cu certitudine. Aceasta este versiunea în engleză a ediției publicate la Londra în 1919 pentru uzul Bisericii Ortodoxe Grecești de acolo, care pune greaca și engleza pe pagini opuse și aranjează ambele așa cum se cântă slujba, cu partea preotului și răspunsul corului marcate. Traducătorii săi au construit un alfabet propriu pentru a înlocui cel grecesc: cele douăzeci și patru de strofe se deschid de la A la Z, evitând J și X, astfel încât numărătoarea să iasă la fel."
     },
     "aphrahat-select-demonstrations": {
       "title": "Demonstrații alese",
@@ -97,6 +101,10 @@
     "bible-arc": {
       "title": "Noul Testament (aramaică)",
       "description": "Noul Testament în aramaică, în Peshitta siriacă."
+    },
+    "bible-bg": {
+      "title": "Noul Testament (bulgară)",
+      "description": "Noul Testament în limba bulgară, în ediția Sfântului Sinod publicată la Sofia în 1992."
     },
     "bible-bn": {
       "title": "Noul Testament (bengali)",
@@ -538,6 +546,10 @@
       "title": "Epistola către Diognet",
       "description": "Greaca scrisorii către Diognet."
     },
+    "euchology-shann-1891": {
+      "title": "Evhologhion: Manual de rugăciuni al Sfintei Biserici Ortodoxe",
+      "description": "Manualul englez al lui G. V. Shann din 1891, scris în principal ca îndreptar la îndemână pentru mireni. Oferă un rezumat scurt, dar complet, al cultului zilnic al Bisericii Ortodoxe, cuprinzând Vecernia, Pavecernița, Miezonoptica, Utrenia, Ceasurile, Obednița, părțile rostite cu glas tare din Dumnezeiasca Liturghie, rugăciunile dinainte și de după Sfânta Împărtășanie, slujbele de duminică și din zilele săptămânii, slujbele praznicelor principale, slujbele Patimilor și ale Paștilor, canoane, diptice și calendarul. Textul complet este disponibil aici, în Bibliotecă, iar facsimilul aflat în domeniul public rămâne disponibil ca ediție de referință."
+    },
     "eusebius-church-history": {
       "title": "Istoria Bisericii",
       "description": "Prima istorie a Bisericii, de la apostoli până la pacea lui Constantin, păstrând multe documente și relatări despre martiri altfel pierdute.",
@@ -550,6 +562,10 @@
     "fragments-of-papias": {
       "title": "Fragmente din Papias",
       "description": "Fragmentele supraviețuitoare din cele cinci cărți ale lui Papias, episcopul Hierapolisului, despre zicerile Domnului, păstrate în citate de către scriitori ulteriori. Ele includ relatarea sa despre originea Evangheliilor după Marcu și Matei și tradițiile primite de la cei care au auzit de la apostoli."
+    },
+    "great-euchologion-1869-el": {
+      "title": "Marele Evhologhion",
+      "description": "Ediția venețiană completă din 1869 a Marelui Evhologhion în limba greacă. Cuprinde slujbele celor șapte Taine, ciclul zilnic, binecuvântări, sfințiri, rugăciuni pentru nevoi deosebite, exorcismele Botezului și cele șapte rugăciuni formale de exorcizare atribuite prin tradiție Sfântului Vasile cel Mare și Sfântului Ioan Gură de Aur. Această înregistrare a Bibliotecii oferă facsimilul complet aflat în domeniul public și o transcriere verificată a celor șapte rugăciuni formale de exorcizare."
     },
     "gregory-great-pastoral-rule": {
       "title": "Cartea Regulii Pastorale",
@@ -816,6 +832,10 @@
       "title": "O omilie veche",
       "description": "Greaca celei mai vechi predici creștine păstrate, așa cum a tipărit-o Lake."
     },
+    "service-book-hapgood-1906": {
+      "title": "Cartea de slujbă a Sfintei Biserici Ortodoxe Catolice Apostolice (Greco-Ruse)",
+      "description": "Ediția completă revizuită din 1922 a cărții de slujbă engleze a lui Isabel Florence Hapgood, alcătuită și tradusă după cărțile de slujbă slavone bisericești ale Bisericii Ruse și confruntată cu cărțile de slujbă grecești. Cele 615 pagini cuprind slujbele zilnice, Dumnezeieștile Liturghii, praznicele principale, Botezul, Mirungerea, Spovedania, Cununia, Maslul, hirotoniile, slujbele de înmormântare, sfințirile apei, rugăciunile pentru călătorie, mulțumirile și alte binecuvântări. Hapgood arată că niciun singur volum nu putea cuprinde toate slujbele ortodoxe. Aceasta este selecția amplă pe care a socotit-o necesară în mod obișnuit."
+    },
     "seven-ecumenical-councils": {
       "title": "Cele șapte Sinoade Ecumenice: canoane și definiții",
       "description": "Acest volum adună, în ediția lui Henry R. Percival (1900), definițiile și canoanele celor șapte concilii recunoscute ca ecumenice, împreună cu canoanele mai multor sinoade locale primite în tradiția canonică, fiecare dat cu notele editorului. Se desfășoară în ordine cronologică: Primul Conciliu de la Niceea în 325 cu crezul și canoanele sale (unitatea 1); canoanele sinoadelor locale de la Ancyra, Gangra, Neocaesarea, Antiohia, Laodiceea și altele (unitatea 2); Primul Conciliu de la Constantinopol în 381 (unitatea 3); Sinodul de la Efes în 431 (unitatea 4); Sinodul de la Calcedon în 451 și definiția sa a credinței (unitatea 5); al Doilea Conciliu de la Constantinopol în 553 (unitatea 6); al Treilea Conciliu de la Constantinopol în 680-681 (unitatea 7); canoanele Sinodului de la Trullo, numit și Quinisext (unitatea 8); canoanele sinoadelor de la Sardica, Cartagina, Constantinopol și altele (unitatea 9); cel de-al Doilea Sinod de la Niceea din 787 privind sfintele icoane (unitatea 10); și un appendice de canoane și hotărâri care nu au autoritate conciliară deplină (unitatea 11)."
@@ -851,22 +871,6 @@
     "vincent-lerins-commonitory": {
       "title": "Commonitoriul",
       "description": "Scris în jurul anului 434 sub pseudonimul Peregrinus, Commonitory oferă regula clasică pentru a deosebi credința catolică de erezie: ceea ce a fost crezut peste tot, întotdeauna și de toți. Este marea afirmație patristică a Tradiției ca măsură a doctrinei."
-    },
-    "akathist-ambrose-optina-sr": {
-      "title": "Acatistul Cuviosului Ambrozie de la Optina (în limba sârbă)",
-      "description": "Acatistul sârbesc complet al Cuviosului Ambrozie de la Optina: treisprezece condace, doisprezece icoase, îndrumarea de a repeta condacul final și de a reveni la primul icos și condac, precum și rugăciunea de încheiere. Bojan Borovicanin l-a tradus și editat la Kragujevac în 2020 după textul slavon bisericesc aprobat de Biserica Ortodoxă Rusă sub Patriarhul Pimen la 22 septembrie 1988. Biljana Todorcevic a verificat și a revizuit textul sârbesc. Sursa pune acest text la dispoziție fără drepturi de autor, pentru folosire nerestricționată."
-    },
-    "euchology-shann-1891": {
-      "title": "Evhologhion: Manual de rugăciuni al Sfintei Biserici Ortodoxe",
-      "description": "Manualul englez al lui G. V. Shann din 1891, scris în principal ca îndreptar la îndemână pentru mireni. Oferă un rezumat scurt, dar complet, al cultului zilnic al Bisericii Ortodoxe, cuprinzând Vecernia, Pavecernița, Miezonoptica, Utrenia, Ceasurile, Obednița, părțile rostite cu glas tare din Dumnezeiasca Liturghie, rugăciunile dinainte și de după Sfânta Împărtășanie, slujbele de duminică și din zilele săptămânii, slujbele praznicelor principale, slujbele Patimilor și ale Paștilor, canoane, diptice și calendarul. Textul complet este disponibil aici, în Bibliotecă, iar facsimilul aflat în domeniul public rămâne disponibil ca ediție de referință."
-    },
-    "great-euchologion-1869-el": {
-      "title": "Marele Evhologhion",
-      "description": "Ediția venețiană completă din 1869 a Marelui Evhologhion în limba greacă. Cuprinde slujbele celor șapte Taine, ciclul zilnic, binecuvântări, sfințiri, rugăciuni pentru nevoi deosebite, exorcismele Botezului și cele șapte rugăciuni formale de exorcizare atribuite prin tradiție Sfântului Vasile cel Mare și Sfântului Ioan Gură de Aur. Această înregistrare a Bibliotecii oferă facsimilul complet aflat în domeniul public și o transcriere verificată a celor șapte rugăciuni formale de exorcizare."
-    },
-    "service-book-hapgood-1906": {
-      "title": "Cartea de slujbă a Sfintei Biserici Ortodoxe Catolice Apostolice (Greco-Ruse)",
-      "description": "Ediția completă revizuită din 1922 a cărții de slujbă engleze a lui Isabel Florence Hapgood, alcătuită și tradusă după cărțile de slujbă slavone bisericești ale Bisericii Ruse și confruntată cu cărțile de slujbă grecești. Cele 615 pagini cuprind slujbele zilnice, Dumnezeieștile Liturghii, praznicele principale, Botezul, Mirungerea, Spovedania, Cununia, Maslul, hirotoniile, slujbele de înmormântare, sfințirile apei, rugăciunile pentru călătorie, mulțumirile și alte binecuvântări. Hapgood arată că niciun singur volum nu putea cuprinde toate slujbele ortodoxe. Aceasta este selecția amplă pe care a socotit-o necesară în mod obișnuit."
     }
   }
 }

@@ -2,7 +2,7 @@
   "format": "plithos-library-catalog-i18n-language-source",
   "version": 1,
   "language": "pt",
-  "catalog_sha256": "ec91054165e05f1fec625c0738464d46aabcd53b7d589caecc1c979ef088131d",
+  "catalog_sha256": "c9a3e620b9795b79882fed1edee6843a995c80a5beeaf6e5b8645cf290b371a4",
   "terms": {
     "19th century": "século XIX",
     "20th century": "século XX",
@@ -19,26 +19,26 @@
       "title": "Os Atos de Sharbil",
       "description": "O sumo sacerdote de Edessa, que dirigia os sacrifícios da cidade, torna-se cristão e é julgado pelo governador que havia sido seu amigo. O relato provém dos registros siríacos dessa cidade, onde a Igreja cedo criou raízes e conservou sua própria memória em sua própria língua."
     },
+    "akathist-ambrose-optina-cu": {
+      "title": "Acátisto a santo Ambrósio de Optina (eslavônico eclesiástico)",
+      "description": "O Acátisto completo em eslavônico eclesiástico a santo Ambrósio de Optina: treze kontakia, doze ikoi, a indicação de repetir o último kontakion e retornar ao primeiro ikos e kontakion, e a oração final. Este é o texto aprovado pela Igreja Ortodoxa Russa sob o patriarca Pimen em 22 de setembro de 1988 e publicado pelo Mosteiro de Optina."
+    },
+    "akathist-ambrose-optina-sr": {
+      "title": "Acátisto a santo Ambrósio de Optina (sérvio)",
+      "description": "O Acátisto sérvio completo a santo Ambrósio de Optina: treze kondakia, doze ikoi, a indicação de repetir o último kontakion e retornar ao primeiro ikos e kontakion, e a oração final. Bojan Borovicanin o traduziu e editou em Kragujevac em 2020 a partir do texto em eslavo eclesiástico aprovado pela Igreja Ortodoxa Russa sob o patriarca Pimen em 22 de setembro de 1988; Biljana Todorcevic verificou e revisou o texto sérvio. A fonte disponibiliza este texto sem direitos autorais para uso irrestrito."
+    },
     "akathist-athanasius-athos-cu": {
       "title": "Acátisto a nosso venerável pai Atanásio, o Atonita, taumaturgo (eslavo eclesiástico)",
       "description": "O acátisto em eslavo eclesiástico a Santo Atanásio, o Atonita, reproduzido da edição de 1908 da Imprensa Sinodal de Moscou, publicada pelo esquete russo da Ascensão no Monte Athos. Hífens substituem os traços tipográficos da edição."
-    },
-    "akathist-kazan-icon-cu": {
-      "title": "Acátisto à Santíssima Mãe de Deus diante de seu ícone milagroso de Kazan (eslavo eclesiástico)",
-      "description": "O acátisto em eslavo eclesiástico diante do ícone de Kazan da Santíssima Mãe de Deus, reproduzido da décima primeira edição, impressa pela Imprensa Sinodal em 1897. Hífens substituem os traços tipográficos da edição."
-    },
-    "akathist-theotokos-el": {
-      "title": "Hino Acátisto à Santíssima Mãe de Deus (grego)",
-      "description": "Cantado de pé, como indica o nome, nas sextas-feiras do Grande Jejum e por inteiro no sábado da quinta semana. São vinte e quatro estrofes cujas iniciais percorrem o alfabeto e cento e quarenta e quatro saudações que começam com Salve, cada uma dirigida à Mãe de Deus, precedidas por um kontakion e seguidas por um décimo terceiro. O hino data do século VI; a Igreja há muito inclui Romano, o Melodista, entre seus possíveis autores, sem afirmá-lo com certeza. Este é o texto grego original."
-    },
-    "akathist-theotokos-en": {
-      "title": "Hino Acátisto à Santíssima Mãe de Deus (inglês)",
-      "description": "Cantado de pé, como indica o nome, nas sextas-feiras do Grande Jejum e por inteiro no sábado da quinta semana. São vinte e quatro estrofes cujas iniciais percorrem o alfabeto e cento e quarenta e quatro saudações que começam com Salve, cada uma dirigida à Mãe de Deus, precedidas por um kontakion e seguidas por um décimo terceiro. O hino data do século VI; a Igreja há muito inclui Romano, o Melodista, entre seus possíveis autores, sem afirmá-lo com certeza. Este é o texto inglês da edição publicada em Londres em 1919 para uso da Igreja Ortodoxa Grega local. Ela apresenta o grego e o inglês em páginas opostas e organiza ambos segundo o andamento do ofício, indicando a parte do sacerdote e a resposta do coro. Os tradutores criaram um alfabeto próprio em paralelo ao acróstico grego: as vinte e quatro estrofes começam com as letras de A a Z, omitindo J e X para manter o mesmo total."
     },
     "akathist-divine-passion-en": {
       "title": "Acátisto, ou Orações em honra da Divina Paixão de nosso Senhor Jesus Cristo",
       "description": "A edição de 1859 identifica o autor como Inocêncio, Arcebispo de Odessa; ele é venerado como São Inocêncio de Quérson e Táurida. O ofício completo de São Inocêncio em honra da Divina Paixão de Cristo, na tradução inglesa de John Mason Neale. Contém as orações iniciais, odes e cânone, o Acátisto completo de treze kontakia e doze ikoi, a adoração das cinco chagas e as odes, louvores e tropários finais. A redação, as maiúsculas, a pontuação e a ordem das seções são as da edição de 1859.",
       "date": "composto antes de 1857; esta tradução inglesa é de 1859"
+    },
+    "akathist-kazan-icon-cu": {
+      "title": "Acátisto à Santíssima Mãe de Deus diante de seu ícone milagroso de Kazan (eslavo eclesiástico)",
+      "description": "O acátisto em eslavo eclesiástico diante do ícone de Kazan da Santíssima Mãe de Deus, reproduzido da décima primeira edição, impressa pela Imprensa Sinodal em 1897. Hífens substituem os traços tipográficos da edição."
     },
     "akathist-thanksgiving-en": {
       "title": "ACATHISTUS: Gratidão a Deus por tudo (inglês)",
@@ -49,9 +49,13 @@
       "title": "Hino Acátisto à Santíssima Mãe de Deus (eslavônico eclesiástico)",
       "description": "O Grande Acátisto completo em eslavônico eclesiástico, segundo o texto recebido do Triódion da Quaresma: o kontakion inicial, doze ikoi e outros doze kontakia, a rubrica de repetição e a oração final. A transcrição HIP de Orthlib, em domínio público, preserva os acentos, titla, letras históricas, cabeçalhos e abreviações recebidos."
     },
-    "akathist-ambrose-optina-cu": {
-      "title": "Acátisto a santo Ambrósio de Optina (eslavônico eclesiástico)",
-      "description": "O Acátisto completo em eslavônico eclesiástico a santo Ambrósio de Optina: treze kontakia, doze ikoi, a indicação de repetir o último kontakion e retornar ao primeiro ikos e kontakion, e a oração final. Este é o texto aprovado pela Igreja Ortodoxa Russa sob o patriarca Pimen em 22 de setembro de 1988 e publicado pelo Mosteiro de Optina."
+    "akathist-theotokos-el": {
+      "title": "Hino Acátisto à Santíssima Mãe de Deus (grego)",
+      "description": "Cantado de pé, como indica o nome, nas sextas-feiras do Grande Jejum e por inteiro no sábado da quinta semana. São vinte e quatro estrofes cujas iniciais percorrem o alfabeto e cento e quarenta e quatro saudações que começam com Salve, cada uma dirigida à Mãe de Deus, precedidas por um kontakion e seguidas por um décimo terceiro. O hino data do século VI; a Igreja há muito inclui Romano, o Melodista, entre seus possíveis autores, sem afirmá-lo com certeza. Este é o texto grego original."
+    },
+    "akathist-theotokos-en": {
+      "title": "Hino Acátisto à Santíssima Mãe de Deus (inglês)",
+      "description": "Cantado de pé, como indica o nome, nas sextas-feiras do Grande Jejum e por inteiro no sábado da quinta semana. São vinte e quatro estrofes cujas iniciais percorrem o alfabeto e cento e quarenta e quatro saudações que começam com Salve, cada uma dirigida à Mãe de Deus, precedidas por um kontakion e seguidas por um décimo terceiro. O hino data do século VI; a Igreja há muito inclui Romano, o Melodista, entre seus possíveis autores, sem afirmá-lo com certeza. Este é o texto inglês da edição publicada em Londres em 1919 para uso da Igreja Ortodoxa Grega local. Ela apresenta o grego e o inglês em páginas opostas e organiza ambos segundo o andamento do ofício, indicando a parte do sacerdote e a resposta do coro. Os tradutores criaram um alfabeto próprio em paralelo ao acróstico grego: as vinte e quatro estrofes começam com as letras de A a Z, omitindo J e X para manter o mesmo total."
     },
     "aphrahat-select-demonstrations": {
       "title": "Demonstrações escolhidas",
@@ -97,6 +101,10 @@
     "bible-arc": {
       "title": "O Novo Testamento (aramaico)",
       "description": "O Novo Testamento em aramaico, na Peshitta siríaca."
+    },
+    "bible-bg": {
+      "title": "O Novo Testamento (búlgaro)",
+      "description": "O Novo Testamento em búlgaro, na edição do Santo Sínodo publicada em Sófia em 1992."
     },
     "bible-bn": {
       "title": "O Novo Testamento (bengali)",
@@ -538,6 +546,10 @@
       "title": "Epístola a Diogneto (grego)",
       "description": "O texto grego da carta a Diogneto."
     },
+    "euchology-shann-1891": {
+      "title": "Eucológio: manual de orações da Santa Igreja Ortodoxa",
+      "description": "Manual inglês de G. V. Shann de 1891, escrito principalmente como vade-mécum para os leigos. Oferece uma síntese breve, mas completa, do culto diário da Igreja Ortodoxa, incluindo Vésperas, Completas, Ofício da Meia-Noite, Matinas, as Horas, a Típica, as partes audíveis da Divina Liturgia, orações antes e depois da Santa Comunhão, ofícios dominicais e feriais, ofícios das festas principais, ofícios da Paixão e da Páscoa, cânones, dípticos e o calendário. O texto completo está disponível aqui na Biblioteca, e o fac-símile em domínio público continua disponível como edição de referência."
+    },
     "eusebius-church-history": {
       "title": "História Eclesiástica",
       "description": "A história inicial da Igreja, dos apóstolos à paz de Constantino, que preserva muitos documentos e relatos de mártires que de outra forma seriam perdidos.",
@@ -550,6 +562,10 @@
     "fragments-of-papias": {
       "title": "Fragmentos de Papias",
       "description": "Os fragmentos sobreviventes dos cinco livros de Papias, bispo de Hierápolis, sobre as palavras do Senhor, preservados em citações de escritores posteriores. Eles incluem seu relato sobre a origem dos Evangelhos de Marcos e Mateus e as tradições recebidas daqueles que ouviram os apóstolos."
+    },
+    "great-euchologion-1869-el": {
+      "title": "Grande Eucológio",
+      "description": "A edição completa de Veneza de 1869 do Grande Eucológio em grego. Contém os ofícios dos sete Mistérios, o ciclo diário, bênçãos, consagrações, orações para necessidades particulares, os exorcismos batismais e as sete orações formais de exorcismo tradicionalmente atribuídas a São Basílio Magno e São João Crisóstomo. Este registro da Biblioteca oferece o fac-símile completo em domínio público e uma transcrição conferida das sete orações formais de exorcismo."
     },
     "gregory-great-pastoral-rule": {
       "title": "A regra pastoral",
@@ -816,6 +832,10 @@
       "title": "Homilia Antiga (grego)",
       "description": "O texto grego do mais antigo sermão cristão sobrevivente, impresso por Kirsopp Lake."
     },
+    "service-book-hapgood-1906": {
+      "title": "Livro de ofícios da Santa Igreja Ortodoxa Católica Apostólica (greco-russa)",
+      "description": "A edição inglesa revista e completa de 1922 do livro de ofícios de Isabel Florence Hapgood, compilada e traduzida a partir dos livros litúrgicos em eslavo eclesiástico da Igreja Russa e cotejada com livros litúrgicos gregos. Suas 615 páginas incluem os ofícios diários, as Divinas Liturgias, as festas principais, o Batismo, a Crisma, a Confissão, o Coroamento, a Unção, as ordenações, os ofícios de sepultamento, as bênçãos das águas, as orações para viagens, as ações de graças e outras bênçãos. Hapgood afirma que nenhum volume poderia conter todos os ofícios ortodoxos; esta é a ampla seleção que ela julgou ordinariamente necessária."
+    },
     "seven-ecumenical-councils": {
       "title": "Os sete concílios ecumênicos: cânones e definições",
       "description": "Este volume reúne, na edição de Henry R. Percival de 1900, as definições e os cânones dos sete concílios recebidos como ecumênicos, juntamente com os cânones de vários sínodos locais recebidos na tradição canônica, cada qual acompanhado das notas do editor. Segue a ordem cronológica: o Primeiro Concílio de Niceia em 325, com seu Credo e cânones (unidade 1); os cânones dos concílios locais de Ancira, Gangra, Neocesareia, Antioquia, Laodiceia e outros (unidade 2); o Primeiro Concílio de Constantinopla em 381 (unidade 3); o Concílio de Éfeso em 431 (unidade 4); o Concílio de Calcedônia em 451 e sua definição de fé (unidade 5); o Segundo Concílio de Constantinopla em 553 (unidade 6); o Terceiro Concílio de Constantinopla em 680 a 681 (unidade 7); os cânones do Concílio in Trullo, também chamado Quinisexto (unidade 8); os cânones dos sínodos de Sárdica, Cartago, Constantinopla e outros (unidade 9); o Segundo Concílio de Niceia em 787 sobre as santas imagens (unidade 10); e um apêndice de cânones e decisões sem plena autoridade conciliar (unidade 11)."
@@ -851,22 +871,6 @@
     "vincent-lerins-commonitory": {
       "title": "O Commonitorium",
       "description": "Escrito por volta de 434 sob o pseudônimo de Peregrinus, o Commonitorium apresenta a regra clássica para distinguir a fé católica da heresia: o que foi acreditado em todos os lugares, sempre e por todos. Esta é a grande exposição patrística da Tradição como medida de doutrina."
-    },
-    "akathist-ambrose-optina-sr": {
-      "title": "Acátisto a santo Ambrósio de Optina (sérvio)",
-      "description": "O Acátisto sérvio completo a santo Ambrósio de Optina: treze kondakia, doze ikoi, a indicação de repetir o último kontakion e retornar ao primeiro ikos e kontakion, e a oração final. Bojan Borovicanin o traduziu e editou em Kragujevac em 2020 a partir do texto em eslavo eclesiástico aprovado pela Igreja Ortodoxa Russa sob o patriarca Pimen em 22 de setembro de 1988; Biljana Todorcevic verificou e revisou o texto sérvio. A fonte disponibiliza este texto sem direitos autorais para uso irrestrito."
-    },
-    "euchology-shann-1891": {
-      "title": "Eucológio: manual de orações da Santa Igreja Ortodoxa",
-      "description": "Manual inglês de G. V. Shann de 1891, escrito principalmente como vade-mécum para os leigos. Oferece uma síntese breve, mas completa, do culto diário da Igreja Ortodoxa, incluindo Vésperas, Completas, Ofício da Meia-Noite, Matinas, as Horas, a Típica, as partes audíveis da Divina Liturgia, orações antes e depois da Santa Comunhão, ofícios dominicais e feriais, ofícios das festas principais, ofícios da Paixão e da Páscoa, cânones, dípticos e o calendário. O texto completo está disponível aqui na Biblioteca, e o fac-símile em domínio público continua disponível como edição de referência."
-    },
-    "great-euchologion-1869-el": {
-      "title": "Grande Eucológio",
-      "description": "A edição completa de Veneza de 1869 do Grande Eucológio em grego. Contém os ofícios dos sete Mistérios, o ciclo diário, bênçãos, consagrações, orações para necessidades particulares, os exorcismos batismais e as sete orações formais de exorcismo tradicionalmente atribuídas a São Basílio Magno e São João Crisóstomo. Este registro da Biblioteca oferece o fac-símile completo em domínio público e uma transcrição conferida das sete orações formais de exorcismo."
-    },
-    "service-book-hapgood-1906": {
-      "title": "Livro de ofícios da Santa Igreja Ortodoxa Católica Apostólica (greco-russa)",
-      "description": "A edição inglesa revista e completa de 1922 do livro de ofícios de Isabel Florence Hapgood, compilada e traduzida a partir dos livros litúrgicos em eslavo eclesiástico da Igreja Russa e cotejada com livros litúrgicos gregos. Suas 615 páginas incluem os ofícios diários, as Divinas Liturgias, as festas principais, o Batismo, a Crisma, a Confissão, o Coroamento, a Unção, as ordenações, os ofícios de sepultamento, as bênçãos das águas, as orações para viagens, as ações de graças e outras bênçãos. Hapgood afirma que nenhum volume poderia conter todos os ofícios ortodoxos; esta é a ampla seleção que ela julgou ordinariamente necessária."
     }
   }
 }

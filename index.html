@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="plithos-build" content="2026-12-14a">
+<head><meta charset="utf-8"><meta name="plithos-build" content="2026-12-16d">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Plithos: Orthodox Christian Calendar, Saints, Prayers, and Library</title>
 <meta name="description" content="The Orthodox Christian companion: the liturgical year with the daily saints, traditional prayers, writings of the Holy Fathers and Holy Scripture, across many jurisdictions and more than twenty languages.">
@@ -2267,11 +2267,40 @@ function parseRef(ref){
   }
   return ranges.length?{book,ranges}:null;
 }
+/* The calendar uses the English reading references. These locations carry
+   the same reading under a different number in the Bulgarian Synodal text. */
+function bulgarianReadingVerse(book,c,v){
+  if(book==="Romans"&&c===16&&v>=25&&v<=27) return [14,v-1];
+  if(book==="Acts"&&c===19&&v===41) return [c,40];
+  if(book==="2 Corinthians"&&c===11&&v===33) return [c,32];
+  if(book==="2 Corinthians"&&c===13&&v===14) return [c,13];
+  if(book==="Philemon"&&c===1&&v===25) return [c,24];
+  return [c,v];
+}
 function pericope(book,ranges){
-  const B=BIBLE[book],out=[];if(!B)return out; const add=(c,v)=>{const a=B[c-1];if(a&&a[v-1]!==undefined){let t=a[v-1];if(lang!=="en"){const L=BIBLE_I18N[lang]&&BIBLE_I18N[lang][book];const Ti=L&&L[c]&&L[c][v];if(Ti)t=Ti;}out.push({c,v,t});}};
+  const B=BIBLE[book],out=[];if(!B)return out;
+  const local=lang!=="en"&&BIBLE_I18N[lang]&&BIBLE_I18N[lang][book];
+  const bg=lang==="bg"&&local, seen={};
+  const add=(c,v)=>{
+    if(bg){
+      const ref=bulgarianReadingVerse(book,c,v), chapter=local[ref[0]];
+      const text=chapter&&chapter[ref[1]], key=ref.join(":");
+      if(text){
+        if(!seen[key])out.push({c:ref[0],v:ref[1],t:text,bg:true});
+        seen[key]=true;
+        return;
+      }
+    }
+    const a=B[c-1],t=a&&a[v-1];
+    if(a&&t!==undefined)out.push({c,v,t:(local&&local[c]&&local[c][v])||t});
+  };
+  const last=c=>Math.max((B[c-1]||[]).length,bg?Object.keys(local[c]||{}).length:0);
   for(const r of ranges){
-    if(r.ch2){const lastV=(B[r.ch-1]||[]).length;for(let v=r.v1;v<=lastV;v++)add(r.ch,v);for(let c=r.ch+1;c<r.ch2;c++){const a=B[c-1]||[];for(let v=1;v<=a.length;v++)add(c,v);}for(let v=1;v<=r.v2;v++)add(r.ch2,v);}
-    else for(let v=r.v1;v<=r.v2;v++)add(r.ch,v);
+    if(r.ch2){
+      for(let v=r.v1,end=last(r.ch);v<=end;v++)add(r.ch,v);
+      for(let c=r.ch+1;c<r.ch2;c++)for(let v=1,end=last(c);v<=end;v++)add(c,v);
+      for(let v=1;v<=r.v2;v++)add(r.ch2,v);
+    }else for(let v=r.v1;v<=r.v2;v++)add(r.ch,v);
   }
   return out;
 }
@@ -2286,7 +2315,7 @@ function verSrc(book,ch){const deut=book==="Judith"||book==="Sirach"||book==="Es
    type below keeps the page right; not asking keeps it quick. The
    list is checked against the bundles themselves before every
    publication, and so is the completeness of each one. */
-var BIBLE_LANGS={ar:1,arc:1,bn:1,cu:1,de:1,el:1,en:1,es:1,fr:1,hi:1,hy:1,it:1,ja:1,ka:1,ko:1,pt:1,ro:1,ru:1,sr:1,sw:1,uk:1,ur:1,zh:1};
+var BIBLE_LANGS={ar:1,arc:1,bg:1,bn:1,cu:1,de:1,el:1,en:1,es:1,fr:1,hi:1,hy:1,it:1,ja:1,ka:1,ko:1,pt:1,ro:1,ru:1,sr:1,sw:1,uk:1,ur:1,zh:1};
 var _bibPending={};
 function loadBibleLang(L,cb){
   if(!L||L==="en"||bibLoaded[L]||!BIBLE_LANGS[L]){if(cb)cb();return;}
@@ -2335,7 +2364,10 @@ function showVerses(ref){
   if(!parsed){$("vbody").innerHTML=`<p class="vgap">${lz(ref)}</p>`;$("vsrc").textContent="";$("vov").hidden=false;return;}
   const vs=pericope(parsed.book,parsed.ranges);
   $("vbody").innerHTML=vs.length?vs.map(x=>`<p class="vverse"><span class="vnum">${x.c}:${x.v}</span> ${x.t}</p>`).join(""):`<p class="vgap">${lz(ref)}</p>`;
-  $("vsrc").textContent=verSrc(parsed.book,parsed.ranges[0].ch);
+  const source=verSrc(parsed.book,parsed.ranges[0].ch);
+  $("vsrc").textContent=vs.some(x=>x.bg)
+    ?"Синодално издание, София 1992 г."+(vs.every(x=>x.bg)?"":" / "+source)
+    :source;
   $("vov").hidden=false;
 }
 const pad=n=>String(n).padStart(2,"0");
@@ -3702,6 +3734,6 @@ renderAll();
 
 
 
-<script defer src="assets/plithos-ui.v24.js"></script><script defer src="assets/plithos-lang-routes.v2.js"></script>
+<script defer src="assets/plithos-ui.v25.js"></script><script defer src="assets/plithos-lang-routes.v2.js"></script>
 </body>
 </html>

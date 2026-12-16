@@ -32,6 +32,9 @@ ENTRIES = {
            "translation, with the vowel points as the edition prints them."),
     "arc": ("Aramaic", "Peshitta", None, None,
             "The New Testament in Aramaic, in the Syriac Peshitta."),
+    "bg": ("Bulgarian", "Библия, Синодално издание", 1992, None,
+           "The New Testament in Bulgarian, in the Holy Synod's Sofia printing of "
+           "its Synodal translation."),
     "cu": ("Church Slavonic", "Elizabeth Bible", 1751, None,
            "The New Testament in Church Slavonic, in the Elizabeth Bible of "
            "1751, the edition the Slavic Churches read in their services. It "
@@ -130,6 +133,13 @@ def main():
             "language": lang,
             "description": desc,
         }
+        if lang == "bg":
+            want.update(
+                publisher="Светият Синод на Българската църква",
+                rights="Public domain",
+                attribution="Моята библиотека",
+                transcription_url="https://chitanka.creativesolutions.bg/text/2256-biblija-nov-zavet/0",
+            )
         w = have.get(wid)
         if w is None:
             base = dict(have.get("bible-en", {}))

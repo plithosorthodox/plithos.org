@@ -278,28 +278,30 @@ with its tradition, edition name and licence, and put the books under
 
 Only public-domain or freely licensed texts. Record the licence.
 
-The Bulgarian New Testament still uses the site's English fallback. The
-1850 printing of Hieromonk Neofit Rilski's New Testament is available as
-a [public-domain facsimile](https://commons.wikimedia.org/wiki/File:New_Testament_of_Our_Lord_Jesus_Christ_WDL4127.pdf).
-The [archive's machine transcription](https://archive.org/details/BULBNT_DBS_HS)
-misreads the historic type. A checked transcription of the whole edition
-is needed before it can be used here.
+The Bulgarian New Testament carries the Holy Synod's Sofia 1992 printing of
+the Bulgarian Synodal translation. All 27 books, 260 chapters and 7,954
+numbered verses are taken from the [complete text at Моята библиотека](https://chitanka.creativesolutions.bg/text/2256-biblija-nov-zavet/0), which
+identifies the printing and marks the 1925 translation as public domain.
+The digital text was independently compared with passages from eight books in
+the [1925 Synodal facsimile](https://books.google.com/books?id=pq0998lqNnYC&printsec=frontcover). The
+[edition history](https://www.icr.ro/uploads/files/quaderni-vii-2010.pdf#page=152)
+documents the Synod's continued use of this translation through subsequent
+printings and changes in spelling. The text here follows the 1992 printing's wording and numbering.
+All verses were also compared with the Patriarchate's digital Synodal text.
+The 38 small repairs in `tools/scripture_bg_transcription_fixes.json` are
+documented transcription errors confirmed in the 1925 facsimile. Cases of
+uncertain spelling and attested edition differences retain the reprint's
+reading. Linked editorial footnotes are outside the verse text, and long
+dashes are set as plain hyphens.
 
-Google Books lists a [public-domain scan of the 1925 Synodal Bible](https://books.google.com/books?id=pq0998lqNnYC&printsec=frontcover).
-The [Shumen University catalogue](https://eclipse.shu.bg/catalog/view/96KVC7ZX8CA)
-independently identifies the edition. The available download routes have
-not yet yielded a complete file for inspection. Verify all 27 New Testament
-books against the printed pages before publishing a transcription.
+Acts 19, the end of 3 John, the doxology in Romans, the closing verses of
+2 Corinthians 11 and 13, and Philemon use the numbering found in the Synodal
+facsimile. Calendar readings keep those verse labels when a reference uses a
+different number in English. The Library retains the source numbering.
 
-The [Bulgarian Bible Society's digital Synodal edition](https://classic.biblegateway.com/versions/Bulgarian-Orthodox-Bible-BOB/)
-carries its 2016 copyright notice. The [1914 Tsarigrad text at Apostolic Codex](https://apostoliccodex.com/scripture/bulgarian-tsarigrad-nt)
-matches all 7,957 verses of the
-[CrossWire transcription](https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=BulCarigradNT),
-whose stated distribution permission is limited to CrossWire. Bible
-Gateway explicitly permits reprinting the text it supplies as
-[Bulgarian Bible (BULG)](https://www.biblegateway.com/versions/Bulgarian-Bible-BULG/),
-and it lists all 27 New Testament books, but the print edition and
-provenance of the text are unidentified.
+Rebuild from the saved complete text with
+`python tools/ingest_scripture_bg.py PATH --write` and verify the result
+with the same command without `--write`.
 
 The Library's interface names are complete independently of a Bulgarian text
 bundle. The 50 Synodal Old Testament titles and 27 New Testament titles come
