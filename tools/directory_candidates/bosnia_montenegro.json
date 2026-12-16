@@ -5176,6 +5176,64 @@
         "Koprivno has a historic association with Jeremići, but the directly sourced modern parish assignment remains unresolved. No reparenting was made.",
         "No sourced publishable local phone, email or standalone website was located in this bounded follow-up."
       ]
+    },
+    "me-milesevo-pljevlja": {
+      "country": "ME",
+      "checked": "2026-12-16",
+      "updates": 19,
+      "new_rows": [
+        "me-sr-mil-pljevlja-deanery",
+        "me-sr-mil-brvenica-nativity-mother-of-god",
+        "me-sr-mil-srecanje-dormition-mother-of-god",
+        "me-sr-mil-piperi-saint-marina",
+        "me-sr-mil-strahov-do-saints-cosmas-damian",
+        "me-sr-mil-kakmuze-saints-peter-paul",
+        "me-sr-mil-kosanica-saint-panteleimon"
+      ],
+      "distinct_phones": 7,
+      "distinct_emails": 6,
+      "own_sites": 2,
+      "notes": [
+        "The existing deanery link is misspelled. Use the current direct canonical diocesan page in the updated rows.",
+        "The deanery roster separates six parish offices from two shared town worship sites. It expressly identifies the cathedral rector at Saint George First Parish and the Saint Paraskeva rector at Pljevlja Second Parish; filial venue parents follow the deanery's subdivisions.",
+        "Third Pljevlja's priest has a Serbian mobile country code confirmed in the Đurđevića Tara monastery's own public contact page. The other parish's email appears parenthetically in the diocesan roster and is not duplicated on the Third Parish.",
+        "Holy Trinity and Đurđevića Tara monasteries both designate the same monastic public telephone on their own contact pages. Each has a separate site and verified visitor address. No separate line was inferred for Dubočica or Dovolja.",
+        "Kakmuže and Kosanica are within explicitly listed parish territory. Both have church worship announcements. Kosanica finishing works remain in the available reports, but Holy Liturgy and Christmas observances are documented.",
+        "Bučje's 2024 Ascension Church is geographically in Priboj, Serbia, although the Orthodox deanery is based in Pljevlja. It belongs in the Serbian geographic directory under the verified cross-border church parent, not a Montenegro row.",
+        "Contrasting the church-owned 2026 service pages with local schedules distinguished worship from preliminary building projects."
+      ],
+      "holds": [
+        {
+          "place": "Petine",
+          "source": "https://milesevskaeparhija.rs/osvestani-temelji-buduceg-hrama-u-selu-petine-kod-pljevalja/",
+          "reason": "2026 foundation only."
+        },
+        {
+          "place": "Odžak",
+          "source": "https://manastir-svete-trojice-pljevlja.simdif.com/pravoslavna_pljevlja.html",
+          "reason": "Construction only in current monastery directory."
+        }
+      ]
+    },
+    "me-budimlja-niksic-contacts": {
+      "country": "ME",
+      "checked": "2026-12-16",
+      "updates": 55,
+      "new_rows": [
+        "me-sr-bn-niksic-deanery",
+        "me-sr-bn-berane-andrijevica-deanery",
+        "me-sr-bn-bijelo-polje-deanery"
+      ],
+      "distinct_phones": 33,
+      "distinct_emails": 1,
+      "notes": [
+        "The official diocesan parish roster updated 23 November 2025 documents three deaneries and all 55 current Plithos parish offices, allocated as 28 Nikšić, 17 Berane and Andrijevica, and 10 Bijelo Polje. All 55 have a published active priest or temporary coverage; shared numbers follow explicit listed coverage.",
+        "The Nikšić and Berane and Andrijevica deanery addresses are given explicitly. Only postal town is supplied for Bijelo Polje deanery, so a street address is omitted.",
+        "Third Bijelo Polje Parish's public email is displayed with JavaScript in the diocesan page. Its published mail link decodes to the single stored email address, not a guessed alternative.",
+        "Pavino Polje's parish mobile is published with a Serbian country code and is preserved as listed.",
+        "The Sutivan priest also serves Njegnjevo, Voljavac and Bistrica localities. No separate parish office is inferred from the service territory.",
+        "Street lines belonging to a priest's home or diocesan offices are not inferred for other rows. Church contact research follows separately."
+      ]
     }
   }
 }

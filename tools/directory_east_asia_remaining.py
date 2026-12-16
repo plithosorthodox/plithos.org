@@ -168,6 +168,23 @@ ROWS = {'ep-hongkong': [{'id': 'tw-ep-new-taipei-holy-trinity',
                            'https://mospat.ru/en/news/94486/'],
                'contact_sources': ['https://churchkr.com/en/temple-of-the-trinity-of-the-life-giving-in-pyongyang/']}]}
 
+CONTACT_REVIEW = {'kp-ru-pyongyang-life-giving-trinity': {'checked': '2026-12-16',
+                                         'contact_checked': '2026-12-16',
+                                         'address': ['Jongbaek-dong 2, Rangnang-guyok',
+                                                     'Pyongyang, DPRK'],
+                                         'phones': ['+850 2 381 4650',
+                                                    '+82 10 2783 8771',
+                                                    '+82 10 4316 2046'],
+                                         'contact_sources': ['https://exarchate.asia/karta-prihodov/',
+                                                             'https://churchkr.com/en/temple-of-the-trinity-of-the-life-giving-in-pyongyang/'],
+                                         'sources': ['https://exarchate.asia/karta-prihodov/',
+                                                     'https://churchkr.com/en/temple-of-the-trinity-of-the-life-giving-in-pyongyang/',
+                                                     'https://mospat.ru/en/news/94486/']}}
+
+for row in [item for branch in ROWS.values() for item in branch]:
+    row.update(CONTACT_REVIEW.get(row["id"], {}))
+
+
 ALL_ROWS = [item for rows in ROWS.values() for item in rows]
 ENGLISH_NAMES = {item["id"]: item["name"] for item in ALL_ROWS}
 ENGLISH_SEATS = {item["seat"]: item["seat"] for item in ALL_ROWS}
@@ -184,7 +201,7 @@ EXPECTED_SUMMARY = {'by_country': {'KP': 1, 'TW': 6},
  'email_bodies': 7,
  'phone_bodies': 7,
  'public_email_values': 7,
- 'public_phone_values': 8,
+ 'public_phone_values': 9,
  'body_owned_sites': 2,
  'address_bodies': 7}
 ALLOWED_RANKS = {"Church", "Filial", "Mission", "Parish"}

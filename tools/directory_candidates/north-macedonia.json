@@ -1355,6 +1355,68 @@
           ]
         }
       ]
+    },
+    "mk-skopje-visit-2026": {
+      "checked": "2026-12-16",
+      "office": "https://mpc-spe.mk/contact/",
+      "findings": [
+        {
+          "id": "mk-skopje-centar-constantine-helen",
+          "sources": [
+            "https://mpc-spe.mk/arhiepiskop/aktivnosti/soopshteniepo-do-mediumite-2026/",
+            "https://religija.mk/osvetena-tsrkvata-sveti-konstantin-i-elena-vo-tsentarot-na-skopje/",
+            "https://gjorgeivanov.mk/osvetuvanje-na-noviot-hram-sv-konstantin-i-elena/"
+          ],
+          "detail": "September 2025 consecration and December 2026 direct eparchial notice confirm the central Macedonia Street church. It is a distinct place from the same dedication in the separate municipality of Ilinden."
+        }
+      ],
+      "updates": {
+        "mk-ljubanci-john-baptist-monastery": [
+          "https://mpc-spe.mk/skopskaeparhija/manastiri/",
+          "https://mpc-spe.mk/contact/page/6/"
+        ],
+        "mk-dolno-lisiche-trinity": [
+          "https://mpc-spe.mk/skopskaeparhija/crkvi-vo-eparhijata/",
+          "https://mpc-spe.mk/contact/page/6/"
+        ],
+        "mk-markova-sushica-demetrius-monastery": [
+          "https://mpc-spe.mk/skopskaeparhija/manastiri/",
+          "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/A-gudie-to-the-monasteries-in-the-RM.pdf#page=34",
+          "https://abv.mk/biz/sv-dimitrija-markov-manastir-skopje"
+        ],
+        "mk-matka-dormition-monastery": [
+          "https://mpc-spe.mk/skopskaeparhija/manastiri/",
+          "https://denesen.mk/prikazna-na-mia-od-matka-odezdite-od-manastirot-uspenie-na-presveta-bogorodica-patuvaat-od-havaite-do-rusija-i-od-aljaska/"
+        ],
+        "mk-gorno-nerezi-panteleimon-monastery": [
+          "https://mpc-spe.mk/skopskaeparhija/manastiri/",
+          "https://www.kovz.gov.mk/content/Stav/Strategija/StrategijaFin.pdf#page=24"
+        ],
+        "mk-ajvatovci-tryphon": [
+          "https://mpc-spe.mk/skopskaeparhija/crkvi-vo-eparhijata/",
+          "https://arhiva.ilinden.gov.mk/saem-na-domashno-vino-2025-opshtina-ilinden/",
+          "https://ilinden.gov.mk/wp-content/uploads/2026/04/ILINDEN-OTCET-2025-compress.pdf#page=28"
+        ]
+      },
+      "held": [
+        {
+          "name": "Saint Tryphon ecclesiastical transfer",
+          "detail": "The eparchial roster still lists the Ajvatovci church under Skopje. Ilinden municipality records the bishop of the new Deljadrovo and Ilinden Eparchy serving annually, but does not explicitly establish permanent parish assignment. Keep the stable source assignment pending a canonical register or act.",
+          "sources": [
+            "https://mpc-spe.mk/skopskaeparhija/crkvi-vo-eparhijata/",
+            "https://arhiva.ilinden.gov.mk/saem-na-domashno-vino-2025-opshtina-ilinden/",
+            "https://ilinden.gov.mk/wp-content/uploads/2026/04/ILINDEN-OTCET-2025-compress.pdf#page=28"
+          ]
+        },
+        {
+          "name": "Uncorroborated Nerezi visitor phone",
+          "detail": "Commercial phone entries are older and conflicting. Official sources establish the visitor location.",
+          "sources": [
+            "https://mpc-spe.mk/skopskaeparhija/manastiri/",
+            "https://www.kovz.gov.mk/content/Stav/Strategija/StrategijaFin.pdf#page=24"
+          ]
+        }
+      ]
     }
   }
 }

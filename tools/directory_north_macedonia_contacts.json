@@ -19,6 +19,20 @@
       "https://abv.mk/biz/sv-ilija-skopje"
     ]
   },
+  "mk-ajvatovci-tryphon": {
+    "sources": [
+      "https://mpc-spe.mk/skopskaeparhija/crkvi-vo-eparhijata/",
+      "https://arhiva.ilinden.gov.mk/saem-na-domashno-vino-2025-opshtina-ilinden/",
+      "https://ilinden.gov.mk/wp-content/uploads/2026/04/ILINDEN-OTCET-2025-compress.pdf#page=28"
+    ],
+    "address": [
+      "с. Ајватовци",
+      "Општина Илинден"
+    ],
+    "address_source": "https://arhiva.ilinden.gov.mk/saem-na-domashno-vino-2025-opshtina-ilinden/",
+    "seat": "Ajvatovci",
+    "checked": "2026-12-16"
+  },
   "mk-bashino-selo-parish": {
     "checked": "2026-12-16",
     "phones": [
@@ -210,6 +224,19 @@
     "kind": "monastery",
     "checked": "2026-12-16"
   },
+  "mk-dolno-lisiche-trinity": {
+    "sources": [
+      "https://mpc-spe.mk/skopskaeparhija/crkvi-vo-eparhijata/",
+      "https://mpc-spe.mk/contact/page/6/"
+    ],
+    "seat": "Dolno Lisiche",
+    "address": [
+      "с. Долно Лисиче",
+      "Општина Аеродром, Скопје"
+    ],
+    "address_source": "https://mpc-spe.mk/skopskaeparhija/crkvi-vo-eparhijata/",
+    "checked": "2026-12-16"
+  },
   "mk-draslajca-dormition": {
     "parent": "mk-dke-draslajca-parish",
     "sources": [
@@ -297,6 +324,19 @@
     "contact_sources": [
       "https://abv.mk/biz/sv-petar-i-pavle-skopje"
     ]
+  },
+  "mk-gorno-nerezi-panteleimon-monastery": {
+    "sources": [
+      "https://mpc-spe.mk/skopskaeparhija/manastiri/",
+      "https://www.kovz.gov.mk/content/Stav/Strategija/StrategijaFin.pdf#page=24"
+    ],
+    "address": [
+      "с. Горно Нерези",
+      "Водно, Скопје"
+    ],
+    "address_source": "https://www.kovz.gov.mk/content/Stav/Strategija/StrategijaFin.pdf#page=24",
+    "seat": "Gorno Nerezi",
+    "checked": "2026-12-16"
   },
   "mk-gostivar-demetrius": {
     "seat": "Gostivar",
@@ -429,6 +469,19 @@
     ],
     "checked": "2026-12-16"
   },
+  "mk-ljubanci-john-baptist-monastery": {
+    "sources": [
+      "https://mpc-spe.mk/skopskaeparhija/manastiri/",
+      "https://mpc-spe.mk/contact/page/6/"
+    ],
+    "seat": "Ljubanci",
+    "address": [
+      "с. Љубанци",
+      "Општина Бутел, Скопје"
+    ],
+    "address_source": "https://mpc-spe.mk/skopskaeparhija/manastiri/",
+    "checked": "2026-12-16"
+  },
   "mk-lozhani-blaise": {
     "parent": "mk-dke-lozhani-parish",
     "sources": [
@@ -444,14 +497,34 @@
     "checked": "2026-12-16",
     "sources": [
       "https://mpc-spe.mk/skopskaeparhija/manastiri/",
+      "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/A-gudie-to-the-monasteries-in-the-RM.pdf#page=34",
       "https://abv.mk/biz/sv-dimitrija-markov-manastir-skopje"
     ],
     "address": [
-      "Маркова Сушица",
-      "Скопје",
-      "Северна Македонија"
+      "Јужно од Маркова Сушица, левиот брег на Маркова Река",
+      "Општина Студеничани, Скопје"
     ],
-    "address_source": "https://abv.mk/biz/sv-dimitrija-markov-manastir-skopje"
+    "address_source": "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/A-gudie-to-the-monasteries-in-the-RM.pdf#page=34",
+    "phones": [
+      "+389 75 334 041"
+    ],
+    "contact_sources": [
+      "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/A-gudie-to-the-monasteries-in-the-RM.pdf#page=34"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "mk-matka-dormition-monastery": {
+    "sources": [
+      "https://mpc-spe.mk/skopskaeparhija/manastiri/",
+      "https://denesen.mk/prikazna-na-mia-od-matka-odezdite-od-manastirot-uspenie-na-presveta-bogorodica-patuvaat-od-havaite-do-rusija-i-od-aljaska/"
+    ],
+    "address": [
+      "Лев брег на Треска, пред браната на езерото Матка",
+      "Кањон Матка, Скопје"
+    ],
+    "address_source": "https://denesen.mk/prikazna-na-mia-od-matka-odezdite-od-manastirot-uspenie-na-presveta-bogorodica-patuvaat-od-havaite-do-rusija-i-od-aljaska/",
+    "seat": "Matka",
+    "checked": "2026-12-16"
   },
   "mk-mesheishta-peter-paul": {
     "parent": "mk-dke-mesheishta-parish",

@@ -7,7 +7,7 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 466,
+    "total": 474,
     "contacts": 0,
     "ge-zugdidi": 50,
     "ge-poti": 13,
@@ -20,7 +20,8 @@
     "ge-martqopi": 7,
     "ge-rustavi": 14,
     "ge-marneuli": 11,
-    "ge-bolnisi": 16
+    "ge-bolnisi": 16,
+    "ge-dmanisi": 8
   },
   "candidates": [
     {
@@ -1097,6 +1098,95 @@
         {
           "candidate": "Directory social profile",
           "evidence": "Contemporary Church-affiliated reports identify the DioceseBolnisi Facebook account as theirs. Several direct Facebook reads did not resolve here and no contact fields were verified, so no independent website was asserted."
+        }
+      ]
+    },
+    "ge-dmanisi": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "parent": "ge-dmanisi",
+      "region": "Dmanisi and Agarak-Tashiri",
+      "ready": 8,
+      "contacts": {
+        "office_email_source": "https://patriarchate.ge/sinodi/member/27",
+        "office_title_sources": [
+          "https://patriarchate.ge/eparchs/29",
+          "https://netgazeti.ge/news/655319/",
+          "https://risu.ua/gruzinska-pravoslavna-cerkva--ostannij-bastion-moskvi-chi-pochatok-rozrivu_n163719/amp"
+        ],
+        "note": "Synod office line lists email. The live eparchy title remains Dmanisi and Agarak-Tashiri. The Synod biography's repeated historic concurrent UK and Ireland assignment ended in 2023. The historic 2008 Ktsia monastery roster cannot establish an up-to-date role phone, and the monk it listed is documented at the Sioni Cathedral in 2026.",
+        "phone_corroboration": "https://mematiane.ge/subproduct-details.php?id=12441"
+      },
+      "notes": [
+        {
+          "venue": "Dmanisi Sioni precinct",
+          "decision": "One visitor record covers the historic Sioni precinct. No independently verified recurrent services for the separate restored Saint Marina building or a distinct public destination for the on-site men's monastery.",
+          "sources": [
+            "https://www.karibche.ge/eklesia/mghvdelmthavarni/425-dmanisis-eparqiis-kurthkheuli-momavlis-momastsavebeli-nishania-dmanisis-ghvthismshoblis-sastsaulmoqmedi-khatis-aghmochena.html",
+            "https://matsne.gov.ge/ka/document/view/99220"
+          ]
+        },
+        {
+          "venue": "Gantiadi Exaltation of the Cross",
+          "decision": "Dmanisi parish, not the historical Gantiadi basilica in Gagra or the modern Archangels convent in Ozurgeti. Chaplain interview gives recurring use and district. Current exact map identifies 41.33845,44.25246. Directions and named worship matching are verified; old weekly service times are omitted.",
+          "sources": [
+            "https://karibche.ge/skhvadaskhva/chemi-sofeli/7824-javakhi-ganthiadi.html",
+            "https://locvani.ge/tadzrebi/sia/g",
+            "https://georgiatoday.ge/remains-of-early-christian-church-discovered-near-nagzauri-monastery-complex-in-dmanisi/"
+          ]
+        },
+        {
+          "venue": "Vardisubani Saint Barbara",
+          "decision": "Active worship from named parish interviews, with Dmanisi clergy directly identifying the village among places served. No current explicit Saint Barbara pin; village is sufficient and is distinct from the heritage round church and cemetery monastery.",
+          "sources": [
+            "https://karibche.ge/skhvadaskhva/chemi-sofeli/6503-dmanisi.html",
+            "https://karibche.ge/skhvadaskhva/chemi-sofeli/12327-dmanisi.html",
+            "https://about.ge/ka/poi/4466"
+          ]
+        },
+        {
+          "venue": "Sarkineti Saint Basil Monastery",
+          "decision": "The bishop reports a restored community circa 2005. Visitor map establishes the intact church but no current community or recent services could be independently verified. Watch for namesake Shio of Sarkineti cave monastery in Ruis-Urbnisi.",
+          "sources": [
+            "https://www.karibche.ge/eklesia/mghvdelmthavarni/425-dmanisis-eparqiis-kurthkheuli-momavlis-momastsavebeli-nishania-dmanisis-ghvthismshoblis-sastsaulmoqmedi-khatis-aghmochena.html",
+            "https://georgiantravelguide.com/ka/sarkinetis-tsm-basilis-eklesia",
+            "https://say.ge/place/sarkinetis-tsminda-basilis-eklesia"
+          ]
+        },
+        {
+          "venue": "Velispiri Saint Demetrius Convent",
+          "decision": "Bishop confirms a 2005 community, but current named records provide only historic church and a map. No current resident community or services independently verified.",
+          "sources": [
+            "https://www.karibche.ge/eklesia/mghvdelmthavarni/425-dmanisis-eparqiis-kurthkheuli-momavlis-momastsavebeli-nishania-dmanisis-ghvthismshoblis-sastsaulmoqmedi-khatis-aghmochena.html",
+            "https://georgiantravelguide.com/ka/velispiris-tsm-demetres-eklesia",
+            "https://georgianencyclopedia.ge/ka/form/9406"
+          ]
+        },
+        {
+          "venue": "Holy Trinity in Boslebi",
+          "decision": "The church in the middle of the village is not the hill ruins between Boslebi and Kakliani. Documented under construction in 2011, built per named priest in 2013. Exact visitor pin and independent active services remain unclear.",
+          "sources": [
+            "https://karibche.ge/skhvadaskhva/chemi-sofeli/7913-boslebi.html",
+            "https://karibche.ge/skhvadaskhva/chemi-sofeli/12327-dmanisi.html",
+            "https://georgiantravelguide.com/ka/boslebis-samebis-eklesia"
+          ]
+        },
+        {
+          "venue": "Gomareti Saint George and Sakire Prophet Elijah",
+          "decision": "Eparchy reported their restoration circa 2005, but neither has independently confirmed recent services. Distinct medieval churches exist in both villages. Gomaretoba record is a folk festival at the culture house and does not identify a worship venue.",
+          "sources": [
+            "https://www.karibche.ge/eklesia/mghvdelmthavarni/425-dmanisis-eparqiis-kurthkheuli-momavlis-momastsavebeli-nishania-dmanisis-ghvthismshoblis-sastsaulmoqmedi-khatis-aghmochena.html",
+            "https://saunje.ge/index.php?id=317",
+            "https://dmanisi.gov.ge/proaqtiuli-informacia/siaxleebi1/2498-dmanisis-municipalitetis-merma-koba-muradashvilma-sakrebulos-tavmjdomare-paata-kuliashvilma-da-bolnisis-dmanisis-tetritskarosa-da-tsalkis-delegatma-davit-sherazadashvilma-sofel-gomaretis-mcxovreblebs-saxalxo-zeimi--gomaretobaquot-miuloces.html"
+          ]
+        },
+        {
+          "venue": "Armenian Lori and border historic monuments",
+          "decision": "The historical title does not establish current Georgian Orthodox congregation or operating public church across the border. No additions from historical claims or Armenian Apostolic worship sources.",
+          "sources": [
+            "https://karibche.ge/skhvadaskhva/chemi-sofeli/6503-dmanisi.html",
+            "https://patriarchate.ge/eparchs/29"
+          ]
         }
       ]
     }

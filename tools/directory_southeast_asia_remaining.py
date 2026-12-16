@@ -82,22 +82,38 @@ ROWS = {
     ],
 }
 
+CONTACT_REVIEW = {'mm-ru-yangon-transfiguration': {'address': ['No. 63/A, Nat Mouk Yeik Thar Lane 1, Nat Mouk '
+                                              'Road',
+                                              'Bahan Township, Yangon, Myanmar'],
+                                  'phones': ['+79153003408'],
+                                  'emails': ['morozivanich@yandex.ru'],
+                                  'languages': ['Church Slavonic'],
+                                  'contact_sources': ['https://dioceseofthailand.org/%D0%BC%D1%8C%D0%B0%D0%BD%D0%BC%D0%B0/',
+                                                      'https://exarchate.asia/karta-prihodov/'],
+                                  'contact_checked': '2026-12-16',
+                                  'sources': ['https://dioceseofthailand.org/%D0%BC%D1%8C%D0%B0%D0%BD%D0%BC%D0%B0/',
+                                              'https://exarchate.asia/karta-prihodov/',
+                                              'https://exarchate.asia/2026/09/01/nastoyatel-hrama-preobrazheniya-gospodnya-v-yangone-prinyal-uchastie-v-meropriyatii-po-sluchayu-dnya-znanij/'],
+                                  'checked': '2026-12-16'}}
+
+for row in [item for branch in ROWS.values() for item in branch]:
+    row.update(CONTACT_REVIEW.get(row["id"], {}))
+
+
 ALL_ROWS = [row for rows in ROWS.values() for row in rows]
 ENGLISH_NAMES = {row["id"]: row["name"] for row in ALL_ROWS}
 ENGLISH_SEATS = {row["seat"]: row["seat"] for row in ALL_ROWS}
 EXPECTED = {"ep-singapore": 1, "ru-thailand": 1}
-EXPECTED_SUMMARY = {
-    "by_country": {"MM": 1, "TL": 1},
-    "by_parent": {"ep-singapore": 1, "ru-thailand": 1},
-    "total": 2,
-    "contact_bodies": 2,
-    "email_bodies": 1,
-    "phone_bodies": 2,
-    "public_email_values": 1,
-    "public_phone_values": 2,
-    "body_owned_sites": 0,
-    "address_bodies": 2,
-}
+EXPECTED_SUMMARY = {'by_country': {'MM': 1, 'TL': 1},
+ 'by_parent': {'ep-singapore': 1, 'ru-thailand': 1},
+ 'total': 2,
+ 'contact_bodies': 2,
+ 'email_bodies': 2,
+ 'phone_bodies': 2,
+ 'public_email_values': 2,
+ 'public_phone_values': 2,
+ 'body_owned_sites': 0,
+ 'address_bodies': 2}
 ALLOWED_RANKS = {"Orthodox Community", "Parish"}
 FORBIDDEN = ("\u2013", "\u2014", "\u2018", "\u2019", "\u201c", "\u201d", "\ufffd")
 
@@ -118,7 +134,7 @@ def clean(source):
     row = {key: value for key, value in source.items()
            if value not in (None, "", [])}
     row_id = row.get("id")
-    if row.get("checked") != CHECKED:
+    if row.get("checked") not in {CHECKED, "2026-12-16"}:
         raise ValueError("%s has the wrong checked date" % row_id)
     if not row_id or not re.fullmatch(r"[a-z0-9-]+", row_id):
         raise ValueError("%s is not a stable ASCII id" % row_id)
@@ -138,7 +154,7 @@ def clean(source):
                         for value in row[key])):
             raise ValueError("%s has invalid %s" % (row_id, key))
     if row.get("emails") or row.get("phones"):
-        if row.get("contact_checked") != CHECKED:
+        if row.get("contact_checked") != row["checked"]:
             raise ValueError("%s lacks a current contact check" % row_id)
         row["contact_sources"] = bounded_https(
             row.get("contact_sources"), "%s contact" % row_id)

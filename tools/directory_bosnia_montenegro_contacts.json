@@ -11274,6 +11274,1184 @@
     ],
     "checked": "2026-12-16"
   },
+  "me-sr-bn-parish-andrijevicka-parohija": {
+    "parent": "me-sr-bn-berane-andrijevica-deanery",
+    "name": "Andrijevica Parish",
+    "seat": "Andrijevica",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 519 196"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-banjansko-rudinska-parohija": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "Banjani-Rudine Parish",
+    "seat": "Vraćenovići",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 291 296"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-bucicko-vinicka-parohija": {
+    "parent": "me-sr-bn-berane-andrijevica-deanery",
+    "name": "Buče and Vinicka Parish",
+    "seat": "Berane",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 222 521"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-dapsicko-petnjicka-parohija": {
+    "parent": "me-sr-bn-berane-andrijevica-deanery",
+    "name": "Dapsići and Petnjica Parish",
+    "seat": "Berane",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 322 879"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-dragovolucka-parohija": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "Dragovoljići Parish",
+    "seat": "Dragovoljići, Nikšić",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 555 356"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-druga-bistricka-parohija": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "Second Bistrica Parish",
+    "seat": "Nikšić",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 502 804"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-druga-bjelopoljska-parohija": {
+    "parent": "me-sr-bn-bijelo-polje-deanery",
+    "name": "Second Bijelo Polje Parish",
+    "seat": "Bijelo Polje",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 913 771"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-druga-gradska-parohija": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "Second Nikšić City Parish",
+    "seat": "Nikšić",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 544 468"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": "Trg Šaka Petrovića 1, 81400 Nikšić"
+  },
+  "me-sr-bn-parish-druga-mojkovacka-parohija": {
+    "parent": "me-sr-bn-bijelo-polje-deanery",
+    "name": "Second Mojkovac Parish",
+    "seat": "Mojkovac",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 550 734"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-druga-trebjeska-parohija": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "Second Trebjesa Parish",
+    "seat": "Nikšić",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 502 804"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-duska-parohija": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "Duška Parish",
+    "seat": "Nikšić",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 40 213 496",
+      "+382 67 564 689"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-golijska-parohija": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "Golija Parish",
+    "seat": "Golija, Nikšić",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 40 213 496",
+      "+382 67 564 689"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-gornjepolimsko-gusinjska-parohija": {
+    "parent": "me-sr-bn-berane-andrijevica-deanery",
+    "name": "Upper Polimlje and Gusinje Parish",
+    "seat": "Gusinje",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 462 711"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-gornjepoljska-parohija": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "Gornje Polje Parish",
+    "seat": "Gornje Polje, Nikšić",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 40 213 496",
+      "+382 67 564 689"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-grahovska-parohija": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "Grahovo Parish",
+    "seat": "Grahovo",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 546 246"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-ivanjska-parohija": {
+    "parent": "me-sr-bn-bijelo-polje-deanery",
+    "name": "Ivanje Parish",
+    "seat": "Ivanje, Bijelo Polje",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 692 521"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-jasikovacka-parohija": {
+    "parent": "me-sr-bn-berane-andrijevica-deanery",
+    "name": "Jasikovac Parish",
+    "seat": "Jasikovac, Berane",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 322 879"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-kocanska-parohija": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "Kočani Parish",
+    "seat": "Kočani, Nikšić",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 389 951"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-limska-parohija": {
+    "parent": "me-sr-bn-berane-andrijevica-deanery",
+    "name": "Lim Parish",
+    "seat": "Berane",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 222 521"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-lubnicka-parohija": {
+    "parent": "me-sr-bn-berane-andrijevica-deanery",
+    "name": "Lubnice Parish",
+    "seat": "Lubnice, Berane",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 222 521"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-luzacko-dolacka-parohija": {
+    "parent": "me-sr-bn-berane-andrijevica-deanery",
+    "name": "Lužac and Dolac Parish",
+    "seat": "Berane",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 692 521"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-mrkosnicka-parohija": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "Mrkošnica Parish",
+    "seat": "Nikšić",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 502 803"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-novonaseljska-parohija": {
+    "parent": "me-sr-bn-berane-andrijevica-deanery",
+    "name": "Novo Naselje Parish",
+    "seat": "Berane",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 385 318"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-ozrinicka-parohija": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "Ozrinići Parish",
+    "seat": "Ozrinići, Nikšić",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 578 865"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-parohija-beranselo": {
+    "parent": "me-sr-bn-berane-andrijevica-deanery",
+    "name": "Beranselo Parish",
+    "seat": "Beranselo, Berane",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 385 318"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-parohija-grudske-mahale-i-rastoka": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "Grudska Mahala and Rastoka Parish",
+    "seat": "Nikšić",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 40 213 496",
+      "+382 67 564 689"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-parohija-milocani": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "Miločani Parish",
+    "seat": "Miločani, Nikšić",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 389 951"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-parohija-orah": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "Orah Parish",
+    "seat": "Orah, Nikšić",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 544 468"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-parohija-park": {
+    "parent": "me-sr-bn-berane-andrijevica-deanery",
+    "name": "Park Parish",
+    "seat": "Berane",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 692 521"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-parohija-pesca": {
+    "parent": "me-sr-bn-berane-andrijevica-deanery",
+    "name": "Pešca Parish",
+    "seat": "Pešca, Berane",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 222 521"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-parohija-sipacno": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "Šipačno Parish",
+    "seat": "Šipačno, Nikšić",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 544 468"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-parohija-zaostro": {
+    "parent": "me-sr-bn-berane-andrijevica-deanery",
+    "name": "Zaostro Parish",
+    "seat": "Zaostro, Berane",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 385 318"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-parohija-zavrh": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "Zavrh Parish",
+    "seat": "Zavrh, Nikšić",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 389 951"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-pavinopoljska-parohija": {
+    "parent": "me-sr-bn-bijelo-polje-deanery",
+    "name": "Pavino Polje Parish",
+    "seat": "Pavino Polje, Bijelo Polje",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+381 69 0050283"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-pivska-parohija": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "Piva Parish",
+    "seat": "Plužine",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 101 012"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-prva-beranska-parohija": {
+    "parent": "me-sr-bn-berane-andrijevica-deanery",
+    "name": "First Berane Parish",
+    "seat": "Berane",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 692 521"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-prva-bistricka-parohija": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "First Bistrica Parish",
+    "seat": "Nikšić",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 502 804"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-prva-bjelopoljska-parohija": {
+    "parent": "me-sr-bn-bijelo-polje-deanery",
+    "name": "First Bijelo Polje Parish",
+    "seat": "Bijelo Polje",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 509 641"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-prva-gradska-parohija": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "First Nikšić City Parish",
+    "seat": "Nikšić",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 544 468"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": "Trg Šaka Petrovića 1, 81400 Nikšić"
+  },
+  "me-sr-bn-parish-prva-mojkovacka-parohija": {
+    "parent": "me-sr-bn-bijelo-polje-deanery",
+    "name": "First Mojkovac Parish",
+    "seat": "Mojkovac",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 591 421"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-prva-trebjeska-parohija": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "First Trebjesa Parish",
+    "seat": "Nikšić",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 502 803"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-rozajska-parohija": {
+    "parent": "me-sr-bn-berane-andrijevica-deanery",
+    "name": "Rožaje Parish",
+    "seat": "Rožaje",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 729 337"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-rubesko-humacka-parohija": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "Rubeža and Humci Parish",
+    "seat": "Nikšić",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 823 478",
+      "+382 40 255 395"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-rudopoljska-parohija": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "Rudo Polje Parish",
+    "seat": "Nikšić",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 767 477"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-savnicka-parohija": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "Šavnik Parish",
+    "seat": "Šavnik",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 296 024"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-starogradska-parohija": {
+    "parent": "me-sr-bn-berane-andrijevica-deanery",
+    "name": "Stari Grad Parish",
+    "seat": "Berane",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 692 521"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-starotrebjesko-klicevska-parohija": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "Stara Trebjesa and Kličevo Parish",
+    "seat": "Nikšić",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 502 735"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-strasevinska-parohija": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "Straševina Parish",
+    "seat": "Nikšić",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 502 735"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-sutivanska-parohija": {
+    "parent": "me-sr-bn-bijelo-polje-deanery",
+    "name": "Sutivan Parish",
+    "seat": "Sutivan, Bijelo Polje",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 535 076"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-tomasevska-parohija": {
+    "parent": "me-sr-bn-bijelo-polje-deanery",
+    "name": "Tomaševo Parish",
+    "seat": "Tomaševo, Bijelo Polje",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 532 369"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-treca-bjelopoljska-parohija": {
+    "parent": "me-sr-bn-bijelo-polje-deanery",
+    "name": "Third Bijelo Polje Parish",
+    "seat": "Bijelo Polje",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 268 609"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "parohijanikoljac@gmail.com"
+    ]
+  },
+  "me-sr-bn-parish-trepacko-sekularska-parohija": {
+    "parent": "me-sr-bn-berane-andrijevica-deanery",
+    "name": "Trepča and Šekular Parish",
+    "seat": "Trepča, Andrijevica",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 462 711"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-zabljacka-parohija": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "Žabljak Parish",
+    "seat": "Žabljak",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 597 420"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-zatonsko-brzavska-parohija": {
+    "parent": "me-sr-bn-bijelo-polje-deanery",
+    "name": "Zaton and Brzava Parish",
+    "seat": "Zaton",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 692 521"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-parish-zupska-parohija": {
+    "parent": "me-sr-bn-niksic-deanery",
+    "name": "Župa Parish",
+    "seat": "Župa Nikšićka, Nikšić",
+    "sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 610 143"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/parohije"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mil-church-hram-prepodobne-mati-paraskeve-u-pljevljima": {
+    "parent": "me-sr-mil-parish-druga-parohija-pljevaljska",
+    "name": "Saint Paraskeva Church",
+    "seat": "Pljevlja",
+    "address": "Avalska, 84210 Pljevlja",
+    "sources": [
+      "https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%99%D0%B5%D0%B2%D0%B0%D1%99%D1%81%D0%BA%D0%BE/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 52 301 276"
+    ],
+    "emails": [
+      "darkojovic1008@gmail.com"
+    ],
+    "contact_sources": [
+      "https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%99%D0%B5%D0%B2%D0%B0%D1%99%D1%81%D0%BA%D0%BE/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mil-church-hram-svetih-apostola-petra-i-pavla-na-boljanicima": {
+    "parent": "me-sr-mil-parish-druga-parohija-pri-hramu-sv-velikomucenika-georgija",
+    "name": "Holy Apostles Peter and Paul Church",
+    "seat": "Boljanići, Pljevlja",
+    "address": "Boljanići, 84201 Pljevlja",
+    "sources": [
+      "https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%99%D0%B5%D0%B2%D0%B0%D1%99%D1%81%D0%BA%D0%BE/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "me-sr-mil-church-hram-svetih-ravnoapostolnih-kirila-i-metodija-u-obardama": {
+    "parent": "me-sr-mil-parish-prva-parohija-pljevaljska",
+    "name": "Saints Cyril and Methodius Church",
+    "seat": "Obarde, Pljevlja",
+    "address": "Obarde, 84210 Pljevlja",
+    "sources": [
+      "https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%99%D0%B5%D0%B2%D0%B0%D1%99%D1%81%D0%BA%D0%BE/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "me-sr-mil-church-hram-svetog-proroka-ilije-na-ilinom-brdu": {
+    "parent": "me-sr-mil-parish-druga-parohija-pljevaljska",
+    "name": "Holy Prophet Elijah Church",
+    "seat": "Ilino Brdo, Pljevlja",
+    "address": "Ilino Brdo, 84201 Pljevlja",
+    "sources": [
+      "https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%99%D0%B5%D0%B2%D0%B0%D1%99%D1%81%D0%BA%D0%BE/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "me-sr-mil-church-hram-svetog-vasilija-ostroskog-u-malim-krcama": {
+    "parent": "me-sr-mil-parish-druga-parohija-pri-hramu-sv-velikomucenika-georgija",
+    "name": "Saint Basil of Ostrog Church",
+    "seat": "Male Krće, Pljevlja",
+    "address": "Male Krće, 84210 Pljevlja",
+    "sources": [
+      "https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%99%D0%B5%D0%B2%D0%B0%D1%99%D1%81%D0%BA%D0%BE/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "me-sr-mil-church-hram-svetog-velikomucenika-dimitrija-u-vrulji": {
+    "parent": "me-sr-mil-parish-prva-parohija-pljevaljska",
+    "name": "Saint Demetrius Church",
+    "seat": "Vrulja, Pljevlja",
+    "address": "Vrulja, 84210 Pljevlja",
+    "sources": [
+      "https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%99%D0%B5%D0%B2%D0%B0%D1%99%D1%81%D0%BA%D0%BE/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "me-sr-mil-church-hram-svetog-velikomucenika-prokopija-na-sulima": {
+    "parent": "me-sr-mil-parish-druga-parohija-pljevaljska",
+    "name": "Saint Procopius Church",
+    "seat": "Šula, Pljevlja",
+    "address": "Šula, 84201 Pljevlja",
+    "sources": [
+      "https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%99%D0%B5%D0%B2%D0%B0%D1%99%D1%81%D0%BA%D0%BE/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "me-sr-mil-church-hram-svetog-velikomucenika-prokopija-u-ljuticima": {
+    "parent": "me-sr-mil-parish-prva-parohija-pljevaljska",
+    "name": "Saint Procopius Church",
+    "seat": "Ljutići, Pljevlja",
+    "address": "Ljutići, 84210 Pljevlja",
+    "sources": [
+      "https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%99%D0%B5%D0%B2%D0%B0%D1%99%D1%81%D0%BA%D0%BE/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "me-sr-mil-church-saborni-hram-svetog-velikomucenika-georgija-na-gukama-pljevlja": {
+    "parent": "me-sr-mil-parish-prva-parohija-pri-hramu-sv-velikomucenika-georgija",
+    "name": "Saint George Cathedral in Guke",
+    "seat": "Guke, Pljevlja",
+    "address": "Guke, 84210 Pljevlja",
+    "sources": [
+      "https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%99%D0%B5%D0%B2%D0%B0%D1%99%D1%81%D0%BA%D0%BE/"
+    ],
+    "checked": "2026-12-16",
+    "emails": [
+      "ognjenperkovic78@gmail.com"
+    ],
+    "contact_sources": [
+      "https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%99%D0%B5%D0%B2%D0%B0%D1%99%D1%81%D0%BA%D0%BE/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mil-monastery-manastir-svete-trojice-u-pljevljima": {
+    "name": "Holy Trinity Monastery in Pljevlja",
+    "seat": "Pljevlja",
+    "address": "Manastirska bb, 84210 Pljevlja",
+    "sources": [
+      "https://milesevskaeparhija.rs/u-manastiru-svete-trojice-kod-pljevalja-proslavljena-manastirska-slava/",
+      "https://manastir-svete-trojice-pljevlja.simdif.com/",
+      "https://manastir-svete-trojice-pljevlja.simdif.com/contact.html"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://manastir-svete-trojice-pljevlja.simdif.com/",
+    "phones": [
+      "+382 52 352 025"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://manastir-svete-trojice-pljevlja.simdif.com/contact.html"
+    ]
+  },
+  "me-sr-mil-monastery-manastir-svetog-arhangela-mihaila-u-djurdjevica-tari": {
+    "name": "Holy Archangel Michael Monastery in Đurđevića Tara",
+    "seat": "Đurđevića Tara, Pljevlja",
+    "address": "Đurđevića Tara bb, 84220 Đurđevića Tara",
+    "sources": [
+      "https://milesevskaeparhija.rs/eparhija/manastiri/",
+      "https://manastir-djurdjevica-tara.simdif.com/",
+      "https://manastir-djurdjevica-tara.simdif.com/contact.html"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://manastir-djurdjevica-tara.simdif.com/",
+    "phones": [
+      "+382 52 352 025"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://manastir-djurdjevica-tara.simdif.com/contact.html"
+    ]
+  },
+  "me-sr-mil-monastery-manastir-svetog-nikolaja-mirlikijskog-dubocica-u-otilovicima": {
+    "name": "Dubočica Monastery of Saint Nicholas of Myra",
+    "seat": "Otilovići, Pljevlja",
+    "address": "Otilovići, Pljevlja",
+    "sources": [
+      "https://milesevskaeparhija.rs/eparhija/manastiri/",
+      "https://milesevskaeparhija.rs/sveta-arhijerejska-liturgija-u-manastiru-dubocica-kod-pljevalja-2/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "me-sr-mil-monastery-manastir-uspenja-presvete-bogorodice-dovolja-u-premcanima": {
+    "name": "Dovolja Monastery of the Dormition of the Mother of God",
+    "seat": "Dovolja, Premćani",
+    "address": "Dovolja, Premćani, Pljevlja",
+    "sources": [
+      "https://milesevskaeparhija.rs/eparhija/manastiri/",
+      "https://milesevskaeparhija.rs/u-susret-slavi-manastira-dovolja-kod-pljevalja/",
+      "https://visitpljevlja.com/sl/explore-pljevlja/dovolja-monastery"
+    ],
+    "checked": "2026-12-16"
+  },
+  "me-sr-mil-parish-druga-parohija-pljevaljska": {
+    "parent": "me-sr-mil-pljevlja-deanery",
+    "name": "Second Pljevlja Parish",
+    "seat": "Pljevlja",
+    "sources": [
+      "https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%99%D0%B5%D0%B2%D0%B0%D1%99%D1%81%D0%BA%D0%BE/",
+      "https://manastir-svete-trojice-pljevlja.simdif.com/contact.html"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%99%D0%B5%D0%B2%D0%B0%D1%99%D1%81%D0%BA%D0%BE/",
+      "https://manastir-svete-trojice-pljevlja.simdif.com/contact.html"
+    ],
+    "emails": [
+      "darkojovic1008@gmail.com"
+    ],
+    "address": "Kralja Petra 55/8, 84210 Pljevlja",
+    "phones": [
+      "+382 68 622 112"
+    ]
+  },
+  "me-sr-mil-parish-druga-parohija-pri-hramu-sv-velikomucenika-georgija": {
+    "parent": "me-sr-mil-pljevlja-deanery",
+    "name": "Second Parish at Saint George Cathedral",
+    "seat": "Pljevlja",
+    "sources": [
+      "https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%99%D0%B5%D0%B2%D0%B0%D1%99%D1%81%D0%BA%D0%BE/",
+      "https://manastir-svete-trojice-pljevlja.simdif.com/contact.html"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%99%D0%B5%D0%B2%D0%B0%D1%99%D1%81%D0%BA%D0%BE/",
+      "https://manastir-svete-trojice-pljevlja.simdif.com/contact.html"
+    ],
+    "emails": [
+      "sasaspc1979@gmail.com"
+    ],
+    "address": "Narodne revolucije 11, 84210 Pljevlja",
+    "phones": [
+      "+382 68 384 120"
+    ]
+  },
+  "me-sr-mil-parish-prva-parohija-pljevaljska": {
+    "parent": "me-sr-mil-pljevlja-deanery",
+    "name": "First Pljevlja Parish",
+    "seat": "Pljevlja",
+    "sources": [
+      "https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%99%D0%B5%D0%B2%D0%B0%D1%99%D1%81%D0%BA%D0%BE/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%99%D0%B5%D0%B2%D0%B0%D1%99%D1%81%D0%BA%D0%BE/"
+    ],
+    "emails": [
+      "otacborivoje@gmail.com"
+    ],
+    "address": "Vuka Karadžića 18, 84210 Pljevlja",
+    "phones": [
+      "+382 68 542 437"
+    ]
+  },
+  "me-sr-mil-parish-prva-parohija-pri-hramu-sv-velikomucenika-georgija": {
+    "parent": "me-sr-mil-pljevlja-deanery",
+    "name": "First Parish at Saint George Cathedral",
+    "seat": "Pljevlja",
+    "sources": [
+      "https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%99%D0%B5%D0%B2%D0%B0%D1%99%D1%81%D0%BA%D0%BE/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%99%D0%B5%D0%B2%D0%B0%D1%99%D1%81%D0%BA%D0%BE/"
+    ],
+    "emails": [
+      "ognjenperkovic78@gmail.com"
+    ],
+    "address": "Tanasija Pejatovića 15, 84201 Pljevlja"
+  },
+  "me-sr-mil-parish-treca-parohija-pljevaljska": {
+    "parent": "me-sr-mil-pljevlja-deanery",
+    "name": "Third Pljevlja Parish",
+    "seat": "Pljevlja",
+    "sources": [
+      "https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%99%D0%B5%D0%B2%D0%B0%D1%99%D1%81%D0%BA%D0%BE/",
+      "https://manastir-djurdjevica-tara.simdif.com/contact.html"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%99%D0%B5%D0%B2%D0%B0%D1%99%D1%81%D0%BA%D0%BE/",
+      "https://manastir-djurdjevica-tara.simdif.com/contact.html"
+    ],
+    "emails": [
+      "lazarveljancic@gmail.com"
+    ],
+    "phones": [
+      "+381 64 4415 130"
+    ]
+  },
+  "me-sr-mil-parish-treca-parohija-pri-hramu-sv-velikomucenika-georgija": {
+    "parent": "me-sr-mil-pljevlja-deanery",
+    "name": "Third Parish at Saint George Cathedral",
+    "seat": "Pljevlja",
+    "sources": [
+      "https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%99%D0%B5%D0%B2%D0%B0%D1%99%D1%81%D0%BA%D0%BE/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%99%D0%B5%D0%B2%D0%B0%D1%99%D1%81%D0%BA%D0%BE/"
+    ],
+    "emails": [
+      "protojerej.nikola@gmail.com"
+    ],
+    "address": "Vuka Karadžića 18, 84201 Pljevlja",
+    "phones": [
+      "+382 68 760 518"
+    ]
+  },
   "me-sr-zah-parish-srpska-pravoslavna-parohija-sutorinsko-krusevicka-u-sutorini": {
     "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
     "name": "Serbian Orthodox Parish of Sutorina and Kruševice",

@@ -145,7 +145,59 @@ ROWS = {
     ],
 }
 
-EXPECTED_COUNTS = {"ep-singapore": 1, "ru-singapore": 5}
+CONTACT_REVIEW = {'sg-ep-holy-resurrection-cathedral': {'phones': ['+6590153735'],
+                                       'emails': ['cathedral@omsgsa.org'],
+                                       'contact_sources': ['https://orthodoxchurch.sg/'],
+                                       'contact_checked': '2026-12-16',
+                                       'checked': '2026-12-16'},
+ 'sg-ru-dormition-theotokos': {'phones': ['+6564622448'],
+                               'emails': ['roc.singapore@gmail.com'],
+                               'contact_sources': ['https://exarchate.asia/karta-prihodov/'],
+                               'contact_checked': '2026-12-16',
+                               'checked': '2026-12-16'},
+ 'my-ru-kuala-lumpur-archangel-michael': {'parent': 'my-ru-malaysia-deanery',
+                                          'site': 'https://malaysia.cerkov.ru/',
+                                          'phones': ['+60169961323'],
+                                          'emails': ['malaysia@rocsg.org'],
+                                          'sources': ['https://exarchate.asia/karta-prihodov/',
+                                                      'https://malaysia.cerkov.ru/',
+                                                      'https://exarchate.asia/en/2024/11/17/patriarshij-ekzarh-yugo-vostochnoj-azii-sovershil-velikoe-osvyashhenie-hrama-arhangela-mihaila-v-g-kuala-lumpure-malajziya-i-bozhestvennuyu-liturgiyu-v-novoosvyashhennom-hrame/'],
+                                          'contact_sources': ['https://exarchate.asia/karta-prihodov/',
+                                                              'https://malaysia.cerkov.ru/'],
+                                          'contact_checked': '2026-12-16',
+                                          'checked': '2026-12-16'},
+ 'my-ru-penang-saint-george': {'parent': 'my-ru-malaysia-deanery',
+                               'address': ['George Town', 'Penang', 'Malaysia'],
+                               'sources': ['https://exarchate.asia/karta-prihodov/',
+                                           'https://exarchate.asia/en/2024/04/27/v-lazarevu-subbotu-patriarshij-ekzarh-yugo-vostochnoj-azii-sovershil-bozhestvennuyu-liturgiyu-na-prihode-vmch-georgiya-pobedonoscza-v-g-dzhordzhtaun-malajziya/'],
+                               'checked': '2026-12-16'},
+ 'my-ru-johor-bahru-annunciation': {'parent': 'my-ru-malaysia-deanery',
+                                    'sources': ['https://exarchate.asia/karta-prihodov/',
+                                                'https://exarchate.asia/2022/05/29/pervaya-liturgiya-posle-lokdauna-v-g-dzhohore-baru-malajziya/'],
+                                    'checked': '2026-12-16'},
+ 'my-ru-lukut-saint-andrew': {'parent': 'my-ru-malaysia-deanery',
+                              'sources': ['https://exarchate.asia/karta-prihodov/',
+                                          'https://exarchate.asia/en/2022/05/17/mitropolit-sergij-posetil-novoobrazovannuyu-pravoslavnuyu-obshhinu-v-malajzii/'],
+                              'checked': '2026-12-16'}}
+
+for row in [item for branch in ROWS.values() for item in branch]:
+    row.update(CONTACT_REVIEW.get(row["id"], {}))
+
+
+ROWS["ru-singapore"] = [{'id': 'my-ru-malaysia-deanery',
+  'parent': 'ru-singapore',
+  'kind': 'diocese',
+  'rank': 'Deanery',
+  'name': 'Malaysia Deanery of the Russian Orthodox Church',
+  'local': 'Благочиние приходов в Малайзии',
+  'country': 'MY',
+  'sources': ['https://exarchate.asia/2022/10/07/episkop-dzhakartskij-pitirim-posetil-myanmu/',
+              'https://exarchate.asia/category/map/singapurskaya-eparhiya-map/malajziya-singapurskaya-eparhiya-map/',
+              'https://exarchate.asia/en/patriarshij-ekzarhat/eparhii/'],
+  'checked': '2026-12-16'}] + ROWS["ru-singapore"]
+ENGLISH_NAMES.update({row["id"]: row["name"] for row in ROWS["ru-singapore"]})
+
+EXPECTED_COUNTS = {"ep-singapore": 1, "ru-singapore": 6}
 
 
 def clean(source):
@@ -180,18 +232,20 @@ def build():
     seen = set(ROWS)
     for parent, source_rows in ROWS.items():
         rows = []
+        parents = {parent}
         for source in source_rows:
             row = clean(source)
             row_id = row.get("id")
             if not row_id or row_id in seen:
                 raise ValueError("duplicate or missing id: %s" % row_id)
-            if row.get("parent") != parent:
+            if row.get("parent") not in parents:
                 raise ValueError("%s is grouped under the wrong parent" % row_id)
             if row.get("country") not in {"SG", "MY"}:
                 raise ValueError("%s is outside Singapore and Malaysia" % row_id)
-            if row.get("kind") != "parish" or not row.get("local"):
+            if row.get("kind") not in {"diocese", "parish"} or not row.get("local"):
                 raise ValueError("%s lacks its official parish identity" % row_id)
             seen.add(row_id)
+            parents.add(row_id)
             rows.append(row)
         if len(rows) != EXPECTED_COUNTS[parent]:
             raise ValueError("%s must publish exactly %d rows" %

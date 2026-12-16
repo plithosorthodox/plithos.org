@@ -30,7 +30,7 @@
     "email_bodies": 7,
     "phone_bodies": 7,
     "public_email_values": 7,
-    "public_phone_values": 8,
+    "public_phone_values": 9,
     "body_owned_sites": 2,
     "address_bodies": 7
   },
@@ -69,6 +69,7 @@
       "status": "published",
       "reason": "The current Korean Diocese directory publishes the church and diocesan contact details. Current diocesan and Moscow Patriarchate reports confirm active services and identify it as the only Orthodox church in the country.",
       "sources": [
+        "https://exarchate.asia/karta-prihodov/",
         "https://churchkr.com/en/temple-of-the-trinity-of-the-life-giving-in-pyongyang/",
         "https://mospat.ru/en/news/94486/"
       ]
@@ -173,5 +174,10 @@
         ]
       }
     ]
+  },
+  "current_pyongyang_contact_review": {
+    "checked": "2026-12-16",
+    "address_and_local_phone_source": "https://exarchate.asia/karta-prihodov/",
+    "diocesan_contact_source": "https://churchkr.com/en/temple-of-the-trinity-of-the-life-giving-in-pyongyang/"
   }
 }

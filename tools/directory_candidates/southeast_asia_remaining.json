@@ -19,9 +19,9 @@
     },
     "total": 2,
     "contact_bodies": 2,
-    "email_bodies": 1,
+    "email_bodies": 2,
     "phone_bodies": 2,
-    "public_email_values": 1,
+    "public_email_values": 2,
     "public_phone_values": 2,
     "body_owned_sites": 0,
     "address_bodies": 2
@@ -91,5 +91,40 @@
         "https://roeanz.com.au/eparhia/noua-zeelanda"
       ]
     }
-  ]
+  ],
+  "current_myanmar_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "sources": [
+      "https://dioceseofthailand.org/%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%81%D1%82%D0%B2%D0%BE-%D0%BA%D0%B0%D0%BC%D0%B1%D0%BE%D0%B4%D0%B6%D0%B0/",
+      "https://orthodoxchurchcambodia.org/parishes/",
+      "https://dioceseofthailand.org/%D0%BB%D0%B0%D0%BE%D1%81/",
+      "https://dioceseofthailand.org/%D0%BC%D1%8C%D0%B0%D0%BD%D0%BC%D0%B0/",
+      "https://exarchate.asia/karta-prihodov/",
+      "https://exarchate.asia/2026/09/01/nastoyatel-hrama-preobrazheniya-gospodnya-v-yangone-prinyal-uchastie-v-meropriyatii-po-sluchayu-dnya-znanij/",
+      "https://exarchate.asia/en/2024/12/09/sostoyalas-vstrecha-patriarshego-ekzarha-yugo-vostochnoj-azii-s-predsedatelem-naczionalnoj-assamblei-laosskoj-narodno-demokraticheskoj-respubliki/"
+    ],
+    "notes": [
+      "Thai Diocese expressly labels its three Cambodian bodies as the Cambodia Deanery. The latter's own country-wide site reports the dean, a public role email and the same current public priest phone and email for all three local bodies. The country site belongs on the deanery rather than duplicated as three independent websites.",
+      "Phnom Penh street number and postal code come from the exarchal map. The current Russian authoritative parish list gives Kouk Khleang as the more specific corrected subdistrict; the earlier English page and map say Phnom Penh Thmey in the same Sen Sok locality.",
+      "Siem Reap official Thai Diocese and Cambodian church directory explicitly record a parish founded in 2022 and services on irregular dates, but no fixed site. The current role phone/mail should be used for arrangements. Parish in Formation rank retained for now.",
+      "Vientiane exact house chapel and public role contacts are supplied by the official Thai Diocese. The proposed permanent church construction site is distinct. Namthuam, Luang Prabang, had a first December liturgy, so a new row waits for proof of a lasting body or recurring venue.",
+      "Myanmar current official Thai Diocese directory lists the house church and rector's mailbox, with the same minister present in September and published exarchal phone. The future North Dagon site is not the existing Bahan house church."
+    ],
+    "held": {
+      "la-namthuam-first-liturgy": {
+        "reason": "December 2 first liturgy published, without independent current evidence of continuing public worship.",
+        "sources": [
+          "https://new.mospat.ru/ru/news/94848/",
+          "https://dioceseofthailand.org/%D0%BB%D0%B0%D0%BE%D1%81/"
+        ]
+      },
+      "mm-yangon-north-dagon-future-church": {
+        "reason": "Official archpastoral report describes land for future church construction. No consecration or permanent public worship yet established at that site.",
+        "sources": [
+          "https://exarchate.asia/2026/06/12/patriarshij-ekzarh-yugo-vostochnoj-azii-mitropolit-singapurskij-i-yugo-vostochno-aziatskij-sergij-pribyl-s-arhipastyrskim-vizitom-v-respubliku-soyuz-myanma/"
+        ]
+      }
+    }
+  }
 }

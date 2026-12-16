@@ -51,5 +51,82 @@
       ],
       "result": "The current official clergy and parish directory was checked and did not name a Singapore body. This records the bounded audit result, not a claim that a body could never exist."
     }
-  ]
+  ],
+  "current_parish_review": {
+    "checked": "2026-12-16",
+    "rows": {
+      "sg-ep-holy-resurrection-cathedral": {
+        "state": "verified existing parish",
+        "sources": [
+          "https://orthodoxchurch.sg/"
+        ],
+        "note": "Own contact block lists cathedral role mailbox and phone and separately corroborates existing worship address at No. 2 Highland Road."
+      },
+      "sg-ru-dormition-theotokos": {
+        "state": "verified existing parish",
+        "sources": [
+          "https://exarchate.asia/karta-prihodov/",
+          "https://singapore.cerkov.ru/"
+        ],
+        "note": "Native map explicitly lists parish-role mailbox and landline under the Dormition, at No. 110 Highland Road. This is a separate site from the Ecumenical Patriarchate cathedral."
+      },
+      "my-ru-kuala-lumpur-archangel-michael": {
+        "state": "verified existing parish",
+        "sources": [
+          "https://malaysia.cerkov.ru/",
+          "https://exarchate.asia/karta-prihodov/"
+        ],
+        "note": "Parish site publishes mailbox, phone and worship address; official exarchate roster independently confirms phone and address. Its displayed priest and classification are legacy, so use current official exarchate for administration."
+      },
+      "my-ru-penang-saint-george": {
+        "state": "verified existing parish and municipality",
+        "sources": [
+          "https://exarchate.asia/karta-prihodov/",
+          "https://exarchate.asia/en/2024/04/27/v-lazarevu-subbotu-patriarshij-ekzarh-yugo-vostochnoj-azii-sovershil-bozhestvennuyu-liturgiyu-na-prihode-vmch-georgiya-pobedonoscza-v-g-dzhordzhtaun-malajziya/"
+        ],
+        "note": "Current exarchate roster describes island and 2024 episcopal service confirms George Town. The published evidence in hand gives no exact public visitor street or role contact. Do not conflate with the Anglican St George church."
+      },
+      "my-ru-johor-bahru-annunciation": {
+        "state": "verified existing parish",
+        "sources": [
+          "https://exarchate.asia/karta-prihodov/",
+          "https://exarchate.asia/2022/05/29/pervaya-liturgiya-posle-lokdauna-v-g-dzhohore-baru-malajziya/"
+        ],
+        "note": "Diocesan coverage confirms that worship in the named parish resumed in 2022. Street, church site, and direct contact unverified."
+      },
+      "my-ru-lukut-saint-andrew": {
+        "state": "verified existing parish",
+        "sources": [
+          "https://exarchate.asia/karta-prihodov/",
+          "https://exarchate.asia/en/2022/05/17/mitropolit-sergij-posetil-novoobrazovannuyu-pravoslavnuyu-obshhinu-v-malajzii/"
+        ],
+        "note": "Diocesan coverage describes formed Orthodox community in Lukut outside Port Dickson. Street, church site, and direct contact unverified."
+      },
+      "my-ru-malaysia-deanery": {
+        "state": "verified authority",
+        "sources": [
+          "https://exarchate.asia/2022/10/07/episkop-dzhakartskij-pitirim-posetil-myanmu/",
+          "https://exarchate.asia/category/map/singapurskaya-eparhiya-map/malajziya-singapurskaya-eparhiya-map/",
+          "https://exarchate.asia/en/patriarshij-ekzarhat/eparhii/"
+        ],
+        "note": "Exarchal news expressly names the dean of parishes in Malaysia. Official Diocese of Singapore Malaysian roster contains exactly the four existing Moscow parishes. A separate deanery public phone, mailbox or website was not established. The Kuala Lumpur parish contacts stay on the parish."
+      }
+    },
+    "held": [
+      {
+        "place": "Malaysia (Ecumenical Patriarchate)",
+        "sources": [
+          "https://omhksea.org/metropolis-of-singapore"
+        ],
+        "reason": "Territorial care verified. No distinct, active, publicly identified worship site found through that authority."
+      },
+      {
+        "place": "St Mary the Theotokos, Kuala Lumpur",
+        "sources": [
+          "https://orthodoxchurchmy.com/"
+        ],
+        "reason": "The cathedral identifies with the Malankara Orthodox Syrian Church, outside the Eastern Orthodox directory scope."
+      }
+    ]
+  }
 }

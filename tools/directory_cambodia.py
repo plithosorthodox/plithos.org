@@ -83,9 +83,66 @@ ROWS = [
     },
 ]
 
-EXPECTED = 3
+CONTACT_REVIEW = {'kh-ru-phnom-penh-saint-george': {'parent': 'kh-ru-cambodia-deanery',
+                                   'phones': ['+855185507979'],
+                                   'emails': ['priestromanpostnikov@yandex.ru'],
+                                   'contact_sources': ['https://orthodoxchurchcambodia.org/parishes/',
+                                                       'https://dioceseofthailand.org/%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%81%D1%82%D0%B2%D0%BE-%D0%BA%D0%B0%D0%BC%D0%B1%D0%BE%D0%B4%D0%B6%D0%B0/'],
+                                   'contact_checked': '2026-12-16',
+                                   'sources': ['https://orthodoxchurchcambodia.org/parishes/',
+                                               'https://dioceseofthailand.org/%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%81%D1%82%D0%B2%D0%BE-%D0%BA%D0%B0%D0%BC%D0%B1%D0%BE%D0%B4%D0%B6%D0%B0/',
+                                               'https://exarchate.asia/karta-prihodov/'],
+                                   'address': ['3006 Phlauv Lum, Phum Roung Chakr, Sangkat Kouk '
+                                               'Khleang',
+                                               'Khan Sen Sok, Phnom Penh 12104, Cambodia'],
+                                   'checked': '2026-12-16'},
+ 'kh-ru-sihanoukville-saint-panteleimon': {'parent': 'kh-ru-cambodia-deanery',
+                                           'phones': ['+855185507979'],
+                                           'emails': ['priestromanpostnikov@yandex.ru'],
+                                           'contact_sources': ['https://orthodoxchurchcambodia.org/parishes/',
+                                                               'https://dioceseofthailand.org/%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%81%D1%82%D0%B2%D0%BE-%D0%BA%D0%B0%D0%BC%D0%B1%D0%BE%D0%B4%D0%B6%D0%B0/'],
+                                           'contact_checked': '2026-12-16',
+                                           'sources': ['https://orthodoxchurchcambodia.org/parishes/',
+                                                       'https://dioceseofthailand.org/%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%81%D1%82%D0%B2%D0%BE-%D0%BA%D0%B0%D0%BC%D0%B1%D0%BE%D0%B4%D0%B6%D0%B0/',
+                                                       'https://exarchate.asia/karta-prihodov/'],
+                                           'checked': '2026-12-16'},
+ 'kh-ru-siem-reap-kazan-icon': {'parent': 'kh-ru-cambodia-deanery',
+                                'phones': ['+855185507979'],
+                                'emails': ['priestromanpostnikov@yandex.ru'],
+                                'contact_sources': ['https://orthodoxchurchcambodia.org/parishes/',
+                                                    'https://dioceseofthailand.org/%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%81%D1%82%D0%B2%D0%BE-%D0%BA%D0%B0%D0%BC%D0%B1%D0%BE%D0%B4%D0%B6%D0%B0/'],
+                                'contact_checked': '2026-12-16',
+                                'sources': ['https://orthodoxchurchcambodia.org/parishes/',
+                                            'https://dioceseofthailand.org/%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%81%D1%82%D0%B2%D0%BE-%D0%BA%D0%B0%D0%BC%D0%B1%D0%BE%D0%B4%D0%B6%D0%B0/'],
+                                'languages': ['Church Slavonic'],
+                                'services': ['Services on announced dates. Contact the parish '
+                                             'before visiting.'],
+                                'checked': '2026-12-16'}}
+
+for row in ROWS:
+    row.update(CONTACT_REVIEW.get(row["id"], {}))
+
+
+ROWS = [{'id': 'kh-ru-cambodia-deanery',
+  'parent': 'ru-thailand',
+  'kind': 'diocese',
+  'rank': 'Deanery',
+  'country': 'KH',
+  'name': 'Cambodia Deanery of the Russian Orthodox Church',
+  'local': 'Камбоджийское благочиние',
+  'emails': ['reverendpaisios@gmail.com'],
+  'site': 'https://orthodoxchurchcambodia.org/',
+  'sources': ['https://dioceseofthailand.org/%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%81%D1%82%D0%B2%D0%BE-%D0%BA%D0%B0%D0%BC%D0%B1%D0%BE%D0%B4%D0%B6%D0%B0/',
+              'https://orthodoxchurchcambodia.org/parishes/',
+              'https://orthodoxchurchcambodia.org/'],
+  'contact_sources': ['https://orthodoxchurchcambodia.org/parishes/',
+                      'https://dioceseofthailand.org/%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%81%D1%82%D0%B2%D0%BE-%D0%BA%D0%B0%D0%BC%D0%B1%D0%BE%D0%B4%D0%B6%D0%B0/'],
+  'contact_checked': '2026-12-16',
+  'checked': '2026-12-16'}] + ROWS
+
+EXPECTED = 4
 ENGLISH_NAMES = {row["id"]: row["name"] for row in ROWS}
-ENGLISH_SEATS = {row["seat"]: row["seat"] for row in ROWS}
+ENGLISH_SEATS = {row["seat"]: row["seat"] for row in ROWS if row.get("seat")}
 FORBIDDEN_FIELDS = {
     "contact", "contacts", "email", "phone", "telephone", "clergy",
     "priest", "rector", "abbot", "abbess",
@@ -126,6 +183,7 @@ def clean(source):
 def build():
     rows = []
     seen = set()
+    parents = {PARENT}
     for source in ROWS:
         row = clean(source)
         row_id = row.get("id")
@@ -133,14 +191,16 @@ def build():
             raise ValueError("duplicate or missing id: %s" % row_id)
         if not re.fullmatch(r"[a-z0-9-]+", row_id):
             raise ValueError("%s is not a stable ASCII id" % row_id)
-        if row.get("parent") != PARENT or row.get("country") != "KH":
+        if row.get("parent") not in parents or row.get("country") != "KH":
             raise ValueError("%s is grouped outside Cambodia" % row_id)
-        if row.get("kind") != "parish" or row.get("rank") not in {
-                "Parish", "Parish in Formation"}:
+        if (row.get("kind"), row.get("rank")) not in {
+                ("parish", "Parish"), ("parish", "Parish in Formation"),
+                ("diocese", "Deanery")}:
             raise ValueError("%s has an unsupported kind or rank" % row_id)
         if not row.get("name") or not row.get("local"):
             raise ValueError("%s lacks a usable official identity" % row_id)
         seen.add(row_id)
+        parents.add(row_id)
         rows.append(row)
     if len(rows) != EXPECTED:
         raise ValueError("Cambodia must publish exactly %d rows" % EXPECTED)
@@ -170,7 +230,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("Cambodia: 3 current bodies under 1 canonical branch")
+    print("Cambodia: 4 current bodies under 1 canonical branch")
     return 0
 
 

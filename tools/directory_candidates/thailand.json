@@ -93,5 +93,43 @@
       ],
       "result": "The current official diocesan material was checked and did not name a Thai body. This records the bounded audit result, not a claim that a body could never exist."
     }
-  ]
+  ],
+  "current_parish_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "sources": [
+      "https://dioceseofthailand.org/%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%81%D1%82%D0%B2%D0%BE-%D1%82%D0%B0%D0%B8%D0%BB%D0%B0%D0%BD%D0%B4/",
+      "https://dioceseofthailand.org/%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B8-%D1%81%D0%BE%D0%B1%D0%BE%D1%80/",
+      "https://dioceseofthailand.org/%D0%BA%D0%B0%D0%BD%D1%86%D0%B5%D0%BB%D1%8F%D1%80%D0%B8%D1%8F/",
+      "https://phuket.ortox.ru/contact/",
+      "https://pattaya.church/",
+      "https://orthodox-samui.com/",
+      "https://phangan-church.org/kontakty"
+    ],
+    "scope": 10,
+    "notes": [
+      "Thai diocesan native roster lists ten named bodies, primary contact checked for all ten. No additional current canonical institution verified outside this list. The national Eparchy chancery is reviewed separately from its co-located Bangkok cathedral.",
+      "Bangkok cathedral's old own subdomain does not resolve. The postal number and dedicated cathedral source remain. Use a directly published current cathedral page if independently resolved. All three local public numbers are expressly designated by the cathedral and national roster.",
+      "All eight proposed parish sites returned HTTP 200 with exact parish identity. Pattaya All Saints and Samui replace obsolete domains. Phangan's own site supplies a direct published email and parish phone. Phuket's own contact gives current three exact role phones and mailbox.",
+      "Samui's own current site corrects the postal code to 84310. Phuket's own current directions add the Nanai lane number and diocese includes adjoining plot 121/1.",
+      "The Hua Hin own site prints a legacy priest's phone/mailbox that no longer agrees with the current diocesan temporary pastor. The current diocesan contact is retained alone. The same Diocese expressly assigns the same temporary priest number to Ratchaburi monastery.",
+      "Phangan and Koh Chang current mother diocese numbers take precedence over old exarchal map assignments. Where it has no listed own site, the body uses the Diocese above."
+    ],
+    "higher_chancery": {
+      "id": "ru-thailand",
+      "address": [
+        "26-28 Soi Wachiratham Sathit 36, Sukhumvit Soi 101/1",
+        "Bang Chak, Phra Khanong, Bangkok 10260, Thailand"
+      ],
+      "phones": [
+        "+66817325021",
+        "+66968800977"
+      ],
+      "emails": [
+        "tcherepanine@hotmail.com",
+        "reverendpaisios@gmail.com"
+      ],
+      "source": "https://dioceseofthailand.org/%D0%BA%D0%B0%D0%BD%D1%86%D0%B5%D0%BB%D1%8F%D1%80%D0%B8%D1%8F/"
+    }
+  }
 }

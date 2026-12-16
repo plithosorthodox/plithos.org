@@ -2736,6 +2736,25 @@ ROWS['mk-povardarie'].extend([
     },
 ])
 
+ROWS['mk-skopje'].extend([
+    {
+        'id': 'mk-skopje-centar-constantine-helen',
+        'parent': 'mk-skopje',
+        'kind': 'parish',
+        'rank': 'Church',
+        'name': 'Saints Constantine and Helen Church in central Skopje',
+        'local': 'Храм Свети Константин и Елена, Центар',
+        'country': 'MK',
+        'seat': 'Skopje',
+        'address': ['Улица Македонија', 'Центар, Скопје'],
+        'address_source': 'https://religija.mk/osvetena-tsrkvata-sveti-konstantin-i-elena-vo-tsentarot-na-skopje/',
+        'checked': '2026-12-16',
+        'sources': ['https://mpc-spe.mk/arhiepiskop/aktivnosti/soopshteniepo-do-mediumite-2026/',
+         'https://religija.mk/osvetena-tsrkvata-sveti-konstantin-i-elena-vo-tsentarot-na-skopje/',
+         'https://gjorgeivanov.mk/osvetuvanje-na-noviot-hram-sv-konstantin-i-elena/'],
+    },
+])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_north_macedonia_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -2759,7 +2778,7 @@ EXPECTED = {
     "mk-kumanovo-osogovo": 45,
     "mk-povardarie": 157,
     "mk-prespa-pelagonia": 30,
-    "mk-skopje": 112,
+    "mk-skopje": 113,
     "mk-strumica": 11,
     "mk-tetovo-gostivar": 24,
 }

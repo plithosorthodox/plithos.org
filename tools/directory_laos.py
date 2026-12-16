@@ -58,6 +58,22 @@ ROWS = [
     },
 ]
 
+CONTACT_REVIEW = {'la-ru-vientiane-saint-alexander-nevsky': {'address': ['361 Hom 13, Ta Phalanxai, Sisattanak',
+                                                        'Vientiane 01030, Laos'],
+                                            'phones': ['+8562099823044', '+79313456619'],
+                                            'emails': ['lavrentev.ph@gmail.com'],
+                                            'languages': ['Church Slavonic'],
+                                            'contact_sources': ['https://dioceseofthailand.org/%D0%BB%D0%B0%D0%BE%D1%81/'],
+                                            'contact_checked': '2026-12-16',
+                                            'sources': ['https://dioceseofthailand.org/%D0%BB%D0%B0%D0%BE%D1%81/',
+                                                        'https://exarchate.asia/karta-prihodov/',
+                                                        'https://exarchate.asia/en/2024/12/09/sostoyalas-vstrecha-patriarshego-ekzarha-yugo-vostochnoj-azii-s-predsedatelem-naczionalnoj-assamblei-laosskoj-narodno-demokraticheskoj-respubliki/'],
+                                            'checked': '2026-12-16'}}
+
+for row in ROWS:
+    row.update(CONTACT_REVIEW.get(row["id"], {}))
+
+
 EXPECTED = 1
 ENGLISH_NAMES = {row["id"]: row["name"] for row in ROWS}
 ENGLISH_SEATS = {row["seat"]: row["seat"] for row in ROWS}
