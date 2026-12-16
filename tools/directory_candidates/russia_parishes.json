@@ -1,0 +1,556 @@
+{
+  "v": 1,
+  "country": "RU",
+  "checked": "2026-12-16",
+  "jurisdictions": {
+    "ru-kaliningrad": {
+      "published": 24,
+      "sources": [
+        "https://patriarchia.ru/church/orgs/org-ru/org/253",
+        "https://kdeparh.ru/blagochiniya-i-xramy/xramy/",
+        "https://kdeparh.ru/poisk-po-xramu/"
+      ],
+      "scope": "First verified group of current Kaliningrad diocesan public worship sites.",
+      "raw_roster_cards": 86,
+      "worship_links_in_secondary_index": 53,
+      "notes": [
+        "The 86 raw cards and the 53 links are two overlapping views of the Kaliningrad Diocese only. They are different from Moscow’s 2026 counts for the entire metropolia, which include Chernyakhovsk Diocese.",
+        "The broad roster includes military, hospital, prison, nursing home and administrative chapels as well as churches and monasteries. Verify ordinary visitor access and deduplication before using a public worship row.",
+        "The 24 selected addresses are distinct, no matching IDs existed on the publication baseline, and each site answered HTTP 200 with a corresponding church page title. Some sites are maintained as parish contact profiles. The diocesan roster is the source for the public phone and email."
+      ],
+      "held": [
+        {
+          "names": [
+            "Храм Александра Невского при в/ч 21979",
+            "Храм Александра Невского г. Калининград"
+          ],
+          "sources": [
+            "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33492",
+            "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t28865"
+          ],
+          "note": "Same Alexander Nevsky dedication and Alleya Smelykh 154 address. The military and broader diocesan register entries appear to describe the same facility; keep held until public access and identity are confirmed. First tranche Alexander Nevsky on Alexander Nevsky Street 8 is distinct."
+        },
+        {
+          "names": [
+            "Храм Сорока мучеников Севастийских при в/ч 13068",
+            "Храм Покрова Пресвятой Богородицы г. Калининград"
+          ],
+          "sources": [
+            "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33493",
+            "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t28806"
+          ],
+          "note": "Military Forty Martyrs entry uses the Protection parish’s Klavy Nazarovoy address and identical telephone. Public Protection parish included, military chapel requires independent location/access evidence."
+        },
+        {
+          "names": [
+            "Часовня Смоленской иконы Божией Матери «Одигитрия»",
+            "Храм Преображения Господня г. Зеленоградск"
+          ],
+          "sources": [
+            "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t7940",
+            "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t28646"
+          ],
+          "note": "Zelenogradsk Smolensk Icon chapel and Transfiguration church both use Moskovskaya 40A. Confirm separate neighbouring structures and individual visitor access before adding two cards."
+        },
+        {
+          "names": [
+            "Храм Илии пророка пос. Взморье",
+            "Храм Троицы Живоначальной"
+          ],
+          "sources": [
+            "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8612",
+            "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8613"
+          ],
+          "note": "Vzmorye Prophet Elijah and Holy Trinity share Spasskaya 9 in the directory. Verify separate worship buildings versus dependent altar or older designation first."
+        },
+        {
+          "names": [
+            "Храм Сергия Радонежского Калининградская область, г. Светлогорск (Светлогорск)"
+          ],
+          "sources": [
+            "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33580",
+            "https://kdeparh.ru/xram-prp-sergiya-radonezhskogo-g-svetlogorska/"
+          ],
+          "note": "Individual-page slug says St Sergius while its current search label says Apostle John the Theologian. Establish the actual linked congregation and street address before publication."
+        },
+        {
+          "names": [
+            "Патриаршее подворье св. кн. Александра Невского"
+          ],
+          "sources": [
+            "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8384",
+            "http://anevskogo39.cerkov.ru/"
+          ],
+          "note": "The Baltiysk location is explicitly a Patriarchal metochion. Confirm direct Patriarchal authority and separate status from affiliated churches before assigning its parent."
+        }
+      ],
+      "unreviewed_or_held_roster_cards": [
+        {
+          "card": "t33494",
+          "name": "Храм Александра Невского при в/ч 06017",
+          "address": "Калининградская обл., г.Балтийск, ул.Александра Невского, 26",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33494"
+        },
+        {
+          "card": "t33492",
+          "name": "Храм Александра Невского при в/ч 21979",
+          "address": "г. Калининград, ул. Аллея Смелых 154",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33492"
+        },
+        {
+          "card": "t33500",
+          "name": "Храм Илии Муромца при КПИ ФСБ России",
+          "address": "Калининград, ул. Подполковника Емельянова, 244",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33500"
+        },
+        {
+          "card": "t33499",
+          "name": "Храм Илии пророка при в/ч 42988",
+          "address": "Калининградская обл., Зеленоградский р-н, пос.Дунаевка",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33499"
+        },
+        {
+          "card": "t33498",
+          "name": "Храм Николая Чудотворца при в/ч 20963",
+          "address": "Калининградская обл., г.Балтийск, ул. Нахимова,22",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33498"
+        },
+        {
+          "card": "t33490",
+          "name": "Храм прав. воина Феодора Ушакова при Балтийском военно-морском институте",
+          "address": "Калининград, Советский пр-т 82",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33490"
+        },
+        {
+          "card": "t33495",
+          "name": "Храм прав. воина Феодора Ушакова при в/ч 10617",
+          "address": "Калининградской обл., Парусное",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33495"
+        },
+        {
+          "card": "t33496",
+          "name": "Храм прав. воина Феодора Ушакова при в/ч 20829",
+          "address": "Калининградская обл., г.Балтийск, ул. Нижнее Шоссе, 11",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33496"
+        },
+        {
+          "card": "t33491",
+          "name": "Храм прав. воина Феодора Ушакова при ФГБУ 1409 военно-морской клинический госпиталь МО РФ",
+          "address": "г.Калининград, ул. Герцена, 2",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33491"
+        },
+        {
+          "card": "t33497",
+          "name": "Храм свт. Луки Войно-Ясенецкого при ФГКУ 1409 военно-морской клинический госпиталь",
+          "address": "Калининградская обл., г.Балтийск, пос.Павлово, ул.Боткина,1",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33497"
+        },
+        {
+          "card": "t33493",
+          "name": "Храм Сорока мучеников Севастийских при в/ч 13068",
+          "address": "236004, Россия, г. Калининград, ул. К. Назаровой, 24",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33493"
+        },
+        {
+          "card": "t34887",
+          "name": "Монастырь святой Екатерины пос. Родники",
+          "address": "Россия, Калининградская область, Гурьевский городской округ, посёлок Родники, Церковный переулок, 1",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Покровское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t34887"
+        },
+        {
+          "card": "t8741",
+          "name": "Храм Бориса и Глеба пос. Новосёлово",
+          "address": "Россия, Калининградская обл., Багратионовский р-н, пос. Новоселово, ул. Центральная",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Покровское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8741"
+        },
+        {
+          "card": "t8744",
+          "name": "Храм иконы Божией Матери «Неупиваемая Чаша» п. Нивенское",
+          "address": "Россия, Калининградская обл., Багратионовский р-н, пос. Нивенское, ул. Калининградская, 20",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Покровское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8744"
+        },
+        {
+          "card": "t7939",
+          "name": "Храм прпп. Кирилла и Марии г. Калининград",
+          "address": "Россия, г. Калининград, пл. Калинина",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Покровское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t7939"
+        },
+        {
+          "card": "t8219",
+          "name": "Храм св. кнг. Ольги г. Калининград",
+          "address": "Россия, г. Калининград, пос.Прибрежный, ул. Рабочая, 1",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Покровское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8219"
+        },
+        {
+          "card": "t33529",
+          "name": "Храм Спиридона Тримифунтского Калининград",
+          "address": "Россия, Калининград, Московский район, ул. У. Громовой",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Покровское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33529"
+        },
+        {
+          "card": "t28865",
+          "name": "Храм Александра Невского г. Калининград",
+          "address": "Россия, г. Калининград, ул. Аллея Смелых, 154",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Покровское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t28865"
+        },
+        {
+          "card": "t8742",
+          "name": "Храм Димитрия Донского",
+          "address": "Россия, Калининградская обл., Гурьевский р-н, городское кладбище «Цветково»",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Покровское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8742"
+        },
+        {
+          "card": "t8725",
+          "name": "Храм иконы Божией Матери «Всецарица»",
+          "address": "238460, Россия, Калининградская обл., Багратионовский р-н, г. Ладушкин, ул. Школьная, 8",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Покровское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8725"
+        },
+        {
+          "card": "t8155",
+          "name": "Храм Космы и Дамиана",
+          "address": "236005, Россия, г. Калининград, ул. Летняя 3/5",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Покровское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8155"
+        },
+        {
+          "card": "t35998",
+          "name": "Часовня иконы Божией Матери «Нерушимая Стена»",
+          "address": "236000, г. Калининград, остров Канта, ул. Канта, 1",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Покровское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t35998"
+        },
+        {
+          "card": "t8243",
+          "name": "Часовня иконы Божией Матери «Неупиваемая Чаша»",
+          "address": "236000, Россия, г. Калининграда ул Железнодорожная , 7",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Покровское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8243"
+        },
+        {
+          "card": "t36000",
+          "name": "Часовня Матроны Московской",
+          "address": "236016, Россия, г. Калининград, ул. Фрунзе, 48",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Покровское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t36000"
+        },
+        {
+          "card": "t35999",
+          "name": "Часовня св. Елисаветы Феодоровны (Больничная часовня преподобномученицы Елисаветы)",
+          "address": "236040, Россия, г. Калининград, ул. Клиническая, 74",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Покровское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t35999"
+        },
+        {
+          "card": "t7940",
+          "name": "Часовня Смоленской иконы Божией Матери «Одигитрия»",
+          "address": "Россия, Калининградская область, Зеленоградск, Московская улица, 40А",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Покровское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t7940"
+        },
+        {
+          "card": "t30367",
+          "name": "Храм Вознесения Господня г. Гурьевск",
+          "address": "Россия, Калининградская область, г. Гурьевск, ул Зеленая",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Преображенское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t30367"
+        },
+        {
+          "card": "t32451",
+          "name": "Храм Иоанна Кронштадтского поселок Коврово",
+          "address": "Россия, Калининградская область, Зеленоградский городской округ, поселок Коврово",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Преображенское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t32451"
+        },
+        {
+          "card": "t28646",
+          "name": "Храм Преображения Господня г. Зеленоградск",
+          "address": "Зеленоградск, ул. Московская 40а",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Преображенское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t28646"
+        },
+        {
+          "card": "t8746",
+          "name": "Храм Серафимо-Дивеевской иконы Божией Матери «Умиление» п. Добрино",
+          "address": "Россия, Калининградская обл., Гурьевский р-н, пос. Добрино, ул. Полевая",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Преображенское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8746"
+        },
+        {
+          "card": "t33580",
+          "name": "Храм Сергия Радонежского Калининградская область, г. Светлогорск (Светлогорск)",
+          "address": "Россия, Калининградская область, Светлогорск",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Преображенское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33580"
+        },
+        {
+          "card": "t8619",
+          "name": "Храм иконы Божией Матери «Всех скорбящих Радосте»",
+          "address": "238560, Калининградская обл., г. Светлогорск, ул. Ленина, 7б",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Преображенское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8619"
+        },
+        {
+          "card": "t8751",
+          "name": "Храм Иоанна Воина",
+          "address": "Россия, Калининградская обл., Гурьевский р-он, пос. Медведевка, Военно-мемориальное кладбище \"Курган славы\"",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Преображенское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8751"
+        },
+        {
+          "card": "t8621",
+          "name": "Храм Почаевской иконы Божией Матери",
+          "address": "238560, Россия, Калининградская обл., г. Светлогорск, пос. Отрадное ул. Фрунзе, 6",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Преображенское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8621"
+        },
+        {
+          "card": "t20283",
+          "name": "Храм Сорока мучеников Севастийских",
+          "address": "Калининградская обл., Гурьевский р-н, пос. Рябиновка",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Преображенское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t20283"
+        },
+        {
+          "card": "t36458",
+          "name": "Молельная комната во имя Иоанна Милостивого при Доме пристарелых",
+          "address": "238590, Россия, Калининградская обл., г. Пионерский, ул. Гагарина, 14",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Преображенское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t36458"
+        },
+        {
+          "card": "t21919",
+          "name": "Святителя Николая Чудотворца",
+          "address": "Калининградская обл., Зеленоградский р-н, пос. Грачевка",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Преображенское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t21919"
+        },
+        {
+          "card": "t8384",
+          "name": "Патриаршее подворье св. кн. Александра Невского",
+          "address": "238520, Россия, г. Балтийск, пр-кт. Ленина, 59а",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Приморское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8384"
+        },
+        {
+          "card": "t7892",
+          "name": "Храм Архангела Гавриила г. Калининград",
+          "address": "236000, Россия, г. Калининград, проспект Мира, 152",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Приморское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t7892"
+        },
+        {
+          "card": "t8220",
+          "name": "Храм бессребреников и чудотворцев Космы и Дамиана Асийских г. Калининград",
+          "address": "Россия, г. Калининград, пос. А. Космодемьянского, ул. Карташева, 85",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Приморское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8220"
+        },
+        {
+          "card": "t8615",
+          "name": "Храм Благовещения Пресвятой Богородицы г. Светлый",
+          "address": "Россия, г. Светлый, ул. Харьковская, 1",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Приморское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8615"
+        },
+        {
+          "card": "t8380",
+          "name": "Храм Георгия Победоносца г. Балтийск",
+          "address": "238520, Россия, г. Балтийск, ул. адмирила Кузнецова, 3",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Приморское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8380"
+        },
+        {
+          "card": "t8510",
+          "name": "Храм Донской иконы Божией Матери пoc. Донское",
+          "address": "238570, Россия, Калининградская обл. Светлогорский район, пос. Донское, ул. Степанова 2а.",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Приморское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8510"
+        },
+        {
+          "card": "t8612",
+          "name": "Храм Илии пророка пос. Взморье",
+          "address": "236029, Россия, Светловский городской округ, пос. Взморье, ул. Спасская, 9",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Приморское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8612"
+        },
+        {
+          "card": "t8515",
+          "name": "Храм Казанской иконы Божией Матери п. Янтарный",
+          "address": "238580, Россия, Калининградская обл., пос. Янтарный, ул. Советская, 67а",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Приморское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8515"
+        },
+        {
+          "card": "t8624",
+          "name": "Храм Ксении Петербургской п. Люблино",
+          "address": "Россия, Калининградская обл., Светловский городской округ, пос. Люблино",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Приморское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8624"
+        },
+        {
+          "card": "t34544",
+          "name": "Храм св. Варвары город Светлый (Калининградская область) (Варваринская церковь)",
+          "address": "Россия, Калининградская область, город Светлый, улица Горького, 18А",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Приморское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t34544"
+        },
+        {
+          "card": "t8014",
+          "name": "Храм св. кн. Владимира г. Калининград",
+          "address": "Россия, г. Калининград, пос. Чкаловск, ул. Лукашева, 17",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Приморское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8014"
+        },
+        {
+          "card": "t8237",
+          "name": "Храм иконы Божией Матери «Взыскание погибших»",
+          "address": "236000, Россия, г. Калининград, ул. Магнитогорская, 4",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Приморское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8237"
+        },
+        {
+          "card": "t8381",
+          "name": "Храм иконы Божией Матери «Взыскание погибших»",
+          "address": "238520, Россия, г. Балтийск, ул. Янтарная, 10",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Приморское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8381"
+        },
+        {
+          "card": "t8218",
+          "name": "Храм св. Ирины",
+          "address": "236000, г. Калининград ул. Баженова, 4",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Приморское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8218"
+        },
+        {
+          "card": "t8199",
+          "name": "Храм Серафима Саровского",
+          "address": "236010, г. Калининград, пр-кт Победы, 205, Исправительная колония №8",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Приморское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8199"
+        },
+        {
+          "card": "t8613",
+          "name": "Храм Троицы Живоначальной",
+          "address": "236029, Россия, Светловский городской округ, пос. Взморье, ул. Спасская, 9",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Приморское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8613"
+        },
+        {
+          "card": "t21920",
+          "name": "Прп. Серафима Вырицкого",
+          "address": "Калининградская обл., Зеленоградский р-н, пос. Кострово",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Приморское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t21920"
+        },
+        {
+          "card": "t8238",
+          "name": "Часовня Казанской иконы Божией Матери",
+          "address": "236000, Россия, г. Калининград, ул. А. Невского, 90",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Приморское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8238"
+        },
+        {
+          "card": "t8608",
+          "name": "Часовня Спаса Нерукотворного",
+          "address": "Россия, Калининград, улица Подполковника Иванникова, 18",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Приморское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8608"
+        },
+        {
+          "card": "t35560",
+          "name": "Храм Марии Египетской Калининград",
+          "address": "Калининград, улица Артиллерийская",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Успенское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t35560"
+        },
+        {
+          "card": "t8216",
+          "name": "Храм Пантелеимона Целителя г. Калининград",
+          "address": "236010, Россия, г. Калининград ул. Дмитрия Донского, 23а",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Успенское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8216"
+        },
+        {
+          "card": "t8242",
+          "name": "Храм Анастасии Узорешительницы",
+          "address": "236023, Россия, г. Калининград, Советский проспект, 109",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Успенское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8242"
+        },
+        {
+          "card": "t14808",
+          "name": "Храм Захарии и Елисаветы г. Калининград",
+          "address": "Россия, г. Калининград, ул. Кирпичная, 7",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Успенское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t14808"
+        },
+        {
+          "card": "t7855",
+          "name": "Храм прав. воина Феодора Ушакова",
+          "address": "Россия, г. Калининград, ул. Герцена, 2",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Успенское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t7855"
+        },
+        {
+          "card": "t14809",
+          "name": "Храм Ксении Петербургской",
+          "address": "236000, г. Калининград, Каштановая аллея, 145",
+          "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Успенское благочиние",
+          "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t14809"
+        }
+      ]
+    },
+    "ru-murmansk": {
+      "sources": [
+        "https://mmeparh.cerkov.ru/xramy/",
+        "https://mmeparh.cerkov.ru/2026/09/23/prixodskaya-osen/",
+        "https://mmeparh.cerkov.ru/blagochiniya/"
+      ],
+      "published_overlap": "The production Murmansk branch contains the separately located St Tryphon Parish in Kirkenes, Norway. No existing Russian worship locations overlap these nine entries.",
+      "same_address": "Murmansk St Nicholas Cathedral shares the diocesan seat address, with a distinct official parish and its own contact page. The churches on the St Theodoret monastery grounds and St Tryphon Church on the St Nicholas Cathedral grounds are included in their respective complexes. St Tryphon on Tralovaya Street is geographically distinct.",
+      "website_holds": [
+        "A Kola cathedral subpage returned unrelated gambling content. The homepage still answered with the cathedral details. The own URL is withheld, and the address and phone are independently attested.",
+        "The standalone site named in the synodal monastery registry failed HTTPS certificate verification. The monastery record is published as a source, with its listed public contact.",
+        "The old St Vladimir parish website redirects to a generic church hosting provider. The living diocese report and municipal document identify the parish and address."
+      ],
+      "venue_holds": [
+        "Restricted or institutional worship entries require independent public access and scheduled worship evidence before inclusion."
+      ],
+      "published": 9,
+      "scope": "First verified group in Murmansk, Kola and Monchegorsk."
+    },
+    "ru-petropavlovsk": {
+      "published": 4,
+      "sources": [
+        "https://pravkamchatka.ru/nashi-prixody/petropavlovsk-kamchatskij/",
+        "https://pravkamchatka.ru/nashi-prixody/"
+      ],
+      "scope": "Four verified public locations in Petropavlovsk-Kamchatsky. The city roster and twelve further municipal or district rosters remain to be reconciled.",
+      "reconciliations": [
+        "The diocesan centre's St Nicholas church at 18/4 is a publicly listed worship site distinct from the cathedral at 18. The separately dedicated St Nicholas church in Penal Colony IK-5 is an institutional site and is outside this public group.",
+        "Upper and lower altars of the Holy Trinity Cathedral are counted as one building."
+      ]
+    }
+  }
+}

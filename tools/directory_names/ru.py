@@ -261,3 +261,11 @@ STYLED = {
     "bulgaria": u"Болгарская Православная Церковь - Болгарская Патриархия",
     "ukraine-uoc": u"Украинская Православная Церковь",
 }
+
+
+from directory_russia_parishes import (
+    RUSSIAN_NAMES as _RU_PARISH_NAMES, RUSSIAN_SEATS as _RU_PARISH_SEATS,
+)
+NAMES.update(_RU_PARISH_NAMES)
+SEATS.update(_RU_PARISH_SEATS)
+del _RU_PARISH_NAMES, _RU_PARISH_SEATS

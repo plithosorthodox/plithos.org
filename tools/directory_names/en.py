@@ -3834,3 +3834,11 @@ del _GREAT_BRITAIN_SEATS
 SEATS.update({"Ballymena": "Ballymena", "Belfast": "Belfast"})
 
 SEATS.update({'Drogheda': 'Drogheda', 'Muff': 'Muff', 'Shannonbridge': 'Shannonbridge'})
+
+
+from directory_russia_parishes import (
+    ENGLISH_NAMES as _RU_PARISH_NAMES, ENGLISH_SEATS as _RU_PARISH_SEATS,
+)
+NAMES.update(_RU_PARISH_NAMES)
+SEATS.update(_RU_PARISH_SEATS)
+del _RU_PARISH_NAMES, _RU_PARISH_SEATS

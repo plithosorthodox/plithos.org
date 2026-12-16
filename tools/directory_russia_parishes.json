@@ -1,0 +1,1126 @@
+{
+  "v": 1,
+  "country": "RU",
+  "rows_by_parent": {
+    "ru-kaliningrad": [
+      {
+        "id": "ru-kaliningrad-kaliningrad-christ-saviour-cathedral",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Cathedral of Christ the Saviour",
+        "local": "Кафедральный собор Христа Спасителя",
+        "country": "RU",
+        "seat": "Kaliningrad",
+        "address": [
+          "236022, Россия, г. Калининград, площадь Победы, 2а"
+        ],
+        "sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t13978",
+          "https://soborkld.ru/",
+          "https://kdeparh.ru/kafedralnyj-sobor-xrista-spasitelya-g-kaliningrada/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://soborkld.ru/",
+        "phones": [
+          "+7 401 272-64-70"
+        ],
+        "emails": [
+          "sobor.kld@yandex.ru"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t13978"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Калининград"
+      },
+      {
+        "id": "ru-kaliningrad-kaliningrad-exaltation-cross-cathedral",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Cathedral of the Exaltation of the Holy Cross",
+        "local": "Храм Воздвижения Креста Господня Калининград",
+        "country": "RU",
+        "seat": "Kaliningrad",
+        "address": [
+          "Россия, Калининград, улица Генерала Павлова, 2"
+        ],
+        "sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t35824",
+          "https://kresthram.pravorg.ru/",
+          "https://kdeparh.ru/blagogovet-pered-krestom-gospodnem/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://kresthram.pravorg.ru/",
+        "phones": [
+          "+7 401 258-01-12",
+          "+7 401 258-00-13",
+          "+7 401 237-75-15"
+        ],
+        "emails": [
+          "obraz.ske@gmail.com"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t35824"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Калининград"
+      },
+      {
+        "id": "ru-kaliningrad-kaliningrad-nevskogo-street-saint-alexander-nevsky",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of Saint Alexander Nevsky",
+        "local": "Храм Александра Невского г. Калининград",
+        "country": "RU",
+        "seat": "Kaliningrad",
+        "address": [
+          "Россия, г. Калининград, ул. Александра Невского, 8"
+        ],
+        "sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t7960",
+          "https://anevskogo.cerkov.ru/",
+          "https://kdeparh.ru/xram-aleksandra-nevskogo-g-kaliningrad-ul-a-nevskogo/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://anevskogo.cerkov.ru/",
+        "phones": [
+          "+7 401 252-08-22"
+        ],
+        "emails": [
+          "ubrus@inbox.ru"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t7960"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Калининград"
+      },
+      {
+        "id": "ru-kaliningrad-kaliningrad-saint-andrew",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of Saint Andrew the First-Called",
+        "local": "Храм Андрея Первозванного г. Калининград",
+        "country": "RU",
+        "seat": "Kaliningrad",
+        "address": [
+          "Россия, Калининградская область, г. Калининград, ул. Комсомольская, 64"
+        ],
+        "sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t12672",
+          "https://andreevsky-kd.cerkov.ru/",
+          "https://kdeparh.ru/xram-andreya-pervozvannogo-g-kaliningrad/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://andreevsky-kd.cerkov.ru/",
+        "phones": [
+          "+7 911 467-16-15"
+        ],
+        "emails": [
+          "andreevky.kd@gmail.com"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t12672"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Калининград"
+      },
+      {
+        "id": "ru-kaliningrad-kaliningrad-saint-constantine-saint-helena",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of Saints Constantine and Helena",
+        "local": "Храм Константина и Елены Калининград",
+        "country": "RU",
+        "seat": "Kaliningrad",
+        "address": [
+          "Россия, Калининградская область, г. Калининград, ул. Левитана, 53"
+        ],
+        "sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t28299",
+          "https://hram-kie.cerkov.ru/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://hram-kie.cerkov.ru/",
+        "phones": [
+          "+7 900 351-88-51"
+        ],
+        "emails": [
+          "HramKiE@mail.ru"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t28299"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Калининград"
+      },
+      {
+        "id": "ru-kaliningrad-kaliningrad-protection-theotokos",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Protection of the Mother of God",
+        "local": "Храм Покрова Пресвятой Богородицы г. Калининград",
+        "country": "RU",
+        "seat": "Kaliningrad",
+        "address": [
+          "Россия, Калининград, улица Клавы Назаровой, 24"
+        ],
+        "sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t28806",
+          "https://pokrov-kld.ru/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://pokrov-kld.ru/",
+        "phones": [
+          "+7 401 268-75-29"
+        ],
+        "emails": [
+          "hram_pokrova@inbox.ru"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t28806"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Калининград"
+      },
+      {
+        "id": "ru-kaliningrad-kaliningrad-nativity-theotokos",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Nativity of the Mother of God",
+        "local": "Храм Рождества Пресвятой Богородицы г. Калининград",
+        "country": "RU",
+        "seat": "Kaliningrad",
+        "address": [
+          "236000, Россия, г. Калининград, ул. Киевская, 75"
+        ],
+        "sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t7776",
+          "https://rozhdestva.cerkov.ru/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://rozhdestva.cerkov.ru/",
+        "phones": [
+          "+7 401 265-38-78"
+        ],
+        "emails": [
+          "ponart@bk.ru"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t7776"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Калининград"
+      },
+      {
+        "id": "ru-kaliningrad-kaliningrad-meeting-lord",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Meeting of the Lord",
+        "local": "Храм Сретения Господня Калининград",
+        "country": "RU",
+        "seat": "Kaliningrad",
+        "address": [
+          "Россия, Калининград, Интернациональная улица, 24к1"
+        ],
+        "sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33528",
+          "https://hramsretenia.cerkov.ru/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://hramsretenia.cerkov.ru/",
+        "phones": [
+          "+7 981 450-99-74"
+        ],
+        "emails": [
+          "rozhin.v@inbox.ru"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33528"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Калининград"
+      },
+      {
+        "id": "ru-kaliningrad-kaliningrad-saint-george",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of Saint George the Trophy-Bearer",
+        "local": "Храм Георгия Победоносца г. Калининград",
+        "country": "RU",
+        "seat": "Kaliningrad",
+        "address": [
+          "Россия, г. Калининград, ул. Осенняя, 30с1"
+        ],
+        "sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t7935",
+          "https://george39.cerkov.ru/",
+          "https://kdeparh.ru/xram-georgiya-pobedonosca-g-kaliningrad/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://george39.cerkov.ru/",
+        "phones": [
+          "+7 900 567-33-23"
+        ],
+        "emails": [
+          "st-georgiy@yandex.ru"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t7935"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Калининград"
+      },
+      {
+        "id": "ru-kaliningrad-kaliningrad-saint-nina",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of Saint Nina Equal to the Apostles",
+        "local": "Храм равноап. Нины г. Калининград",
+        "country": "RU",
+        "seat": "Kaliningrad",
+        "address": [
+          "236000, Россия, г. Калининград, ул. Лазаретная, 22"
+        ],
+        "sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8244",
+          "https://nina39.cerkov.ru/",
+          "https://kdeparh.ru/xram-ravnoap-niny-g-kaliningrad/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://nina39.cerkov.ru/",
+        "phones": [
+          "+7 911 459-07-23"
+        ],
+        "emails": [
+          "kcxc_keyman@mail.ru"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8244"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Калининград"
+      },
+      {
+        "id": "ru-kaliningrad-kaliningrad-saint-gerasim",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of Saint Gerasim of Boldino",
+        "local": "Храм св. Герасима Болдинского г. Калининград",
+        "country": "RU",
+        "seat": "Kaliningrad",
+        "address": [
+          "236023, Россия, г. Калининград, ул. Колхозная, 41"
+        ],
+        "sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t7853",
+          "https://gerasima.cerkov.ru/",
+          "https://kdeparh.ru/xram-sv-gerasima-boldinskogo-g-kaliningrad/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://gerasima.cerkov.ru/",
+        "phones": [
+          "+7 401 296-53-63"
+        ],
+        "emails": [
+          "ppgb@mail.ru"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t7853"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Калининград"
+      },
+      {
+        "id": "ru-kaliningrad-kaliningrad-saint-lydia",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of Saint Lydia of Illyria",
+        "local": "Храм св. мученицы Лидии Иллирийской г. Калининград",
+        "country": "RU",
+        "seat": "Kaliningrad",
+        "address": [
+          "Калининград, ул. В. Денисова, 12/1"
+        ],
+        "sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8217",
+          "https://lidia.cerkov.ru/",
+          "https://kdeparh.ru/xram-sv-lidii-g-kaliningrad/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://lidia.cerkov.ru/",
+        "phones": [
+          "+7 981 464-53-44"
+        ],
+        "emails": [
+          "hramlidii2010@gmail.com"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8217"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Калининград"
+      },
+      {
+        "id": "ru-kaliningrad-kaliningrad-dormition-theotokos",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Dormition of the Mother of God",
+        "local": "Храм Успения Пресвятой Богородицы",
+        "country": "RU",
+        "seat": "Kaliningrad",
+        "address": [
+          "Россия, г. Калининград, ул. Петра Панина, 6"
+        ],
+        "sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t30984",
+          "https://uspeniekld.cerkov.ru/",
+          "https://kdeparh.ru/xram-aleksandra-nevskogo-g-kaliningrad-ul-p-panina/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://uspeniekld.cerkov.ru/",
+        "phones": [
+          "+7 900 347-66-53"
+        ],
+        "emails": [
+          "uspeniekld@mail.ru"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t30984"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Калининград"
+      },
+      {
+        "id": "ru-kaliningrad-mamonovo-theophany",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Theophany",
+        "local": "Храм Богоявления г. Мамоново",
+        "country": "RU",
+        "seat": "Mamonovo",
+        "address": [
+          "Россия, Калининградская обл., г. Мамоново, ул. Железнодорожная, 5а"
+        ],
+        "sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8743",
+          "https://bogoyavleniya.cerkov.ru/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://bogoyavleniya.cerkov.ru/",
+        "emails": [
+          "erlen.v@mail.ru"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8743"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Мамоново"
+      },
+      {
+        "id": "ru-kaliningrad-bagrationovsk-faith-hope-love-sophia",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of Saints Faith, Hope, Love and Their Mother Sophia",
+        "local": "Храм Веры, Надежды, Любови и матери их Софии",
+        "country": "RU",
+        "seat": "Bagrationovsk",
+        "address": [
+          "238420, Россия, Калининградская обл., г. Багратионовск, ул. Красноармейская, 52"
+        ],
+        "sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8734",
+          "https://very.cerkov.ru/",
+          "https://kdeparh.ru/tri-velikix-dobrodeteli/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://very.cerkov.ru/",
+        "phones": [
+          "+7 401 563-32-78"
+        ],
+        "emails": [
+          "ekoxim-59@mail.ru"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8734"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Багратионовск"
+      },
+      {
+        "id": "ru-kaliningrad-ladushkin-saint-demetrius",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of Saint Demetrius of Thessalonica",
+        "local": "Храм Димитрия Солунского г. Ладушкин",
+        "country": "RU",
+        "seat": "Ladushkin",
+        "address": [
+          "238460, Россия, Калининградская обл., Багратионовский р-н, г. Ладушкин, ул. Балтийская, 20а"
+        ],
+        "sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8723",
+          "https://solyn.cerkov.ru/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://solyn.cerkov.ru/",
+        "phones": [
+          "+7 906 233-06-01",
+          "+7 911 464-65-18"
+        ],
+        "emails": [
+          "prusak73@mail.ru"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8723"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Ладушкин"
+      },
+      {
+        "id": "ru-kaliningrad-orlovka-transfiguration",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Transfiguration of the Lord",
+        "local": "Храм Преображения Господня пос.Орловка",
+        "country": "RU",
+        "seat": "Orlovka",
+        "address": [
+          "Россия, Калининградская область, Гурьевский район, поселок Орловка, улица Западная 2"
+        ],
+        "sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t30783",
+          "https://preobrazhenskiy.cerkov.ru/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://preobrazhenskiy.cerkov.ru/",
+        "phones": [
+          "+7 401 239-10-08"
+        ],
+        "emails": [
+          "fawor39rus@gmail.com"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t30783"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Орловка"
+      },
+      {
+        "id": "ru-kaliningrad-bolshoye-isakovo-saint-joachim-saint-anna",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Parish Church",
+        "name": "Parish Church of Saints Joachim and Anna",
+        "local": "Приход храма в честь праведных Богоотец Иоакима и Анны",
+        "country": "RU",
+        "seat": "Bolshoye Isakovo",
+        "address": [
+          "Россия, Калининградская область, Гурьевский городской округ, посёлок Большое Исаково, улица Анны Бариновой, 8"
+        ],
+        "sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t34543",
+          "https://ioakimaianny.cerkov.ru/",
+          "https://kdeparh.ru/xram-ioakima-i-anny-p-bolshoe-isakovo/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://ioakimaianny.cerkov.ru/",
+        "phones": [
+          "+7 911 476-70-51"
+        ],
+        "emails": [
+          "var-rus@mail.ru"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t34543"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Большое Исаково"
+      },
+      {
+        "id": "ru-kaliningrad-zelenogradsk-saint-andrew",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of Saint Andrew the First-Called",
+        "local": "Храм в честь святого апостола Андрея Первозванного г. Зеленоградска",
+        "country": "RU",
+        "seat": "Zelenogradsk",
+        "address": [
+          "238530, Россия, г. Зеленоградск, ул.Московская, 13а"
+        ],
+        "sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t19311",
+          "https://ahram.ru/",
+          "https://kdeparh.ru/xram-andreya-pervozvannogo-g-zelenogradsk/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://ahram.ru/",
+        "phones": [
+          "+7 401 503-11-33"
+        ],
+        "emails": [
+          "ahram-info@list.ru"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t19311"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Зеленоградск"
+      },
+      {
+        "id": "ru-kaliningrad-khrabrovo-iveron-icon",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Iveron Icon of the Mother of God",
+        "local": "Храм Иверской иконы Божией Матери пос. Храброво",
+        "country": "RU",
+        "seat": "Khrabrovo",
+        "address": [
+          "Россия, Калининградская обл., Гурьевский р-н, пос. Храброво, ул. Александра Невского, 20"
+        ],
+        "sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8749",
+          "https://hrabrovo.cerkov.ru/",
+          "https://kdeparh.ru/xram-iverskoj-ikony-bozhiej-materi-pos-xrabrovo/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://hrabrovo.cerkov.ru/",
+        "phones": [
+          "+7 911 852-95-07"
+        ],
+        "emails": [
+          "simbat2@yandex.ru"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8749"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Храброво"
+      },
+      {
+        "id": "ru-kaliningrad-lesnoy-saint-panteleimon",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of Saint Panteleimon the Healer",
+        "local": "Храм Пантелеимона Целителя",
+        "country": "RU",
+        "seat": "Lesnoy",
+        "address": [
+          "Россия, Зеленоградский р-н, пос. Лесной, ул. Набережная, 14а"
+        ],
+        "sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8611",
+          "https://panteleymon.cerkov.ru/",
+          "https://kdeparh.ru/xram-celitelya-panteleimona-pos-lesnoj/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://panteleymon.cerkov.ru/",
+        "phones": [
+          "+7 952 799-17-08",
+          "+7 911 485-70-49"
+        ],
+        "emails": [
+          "baltpost@rambler.ru"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8611"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Лесной"
+      },
+      {
+        "id": "ru-kaliningrad-svetlogorsk-saint-seraphim-cathedral",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Cathedral of Saint Seraphim of Sarov",
+        "local": "Храм Серафима Саровского г. Светлогорск",
+        "country": "RU",
+        "seat": "Svetlogorsk",
+        "address": [
+          "Россия, Калининградская обл., г. Светлогорск, ул. Маяковского, 14"
+        ],
+        "sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8618",
+          "https://serafim39.cerkov.ru/",
+          "https://kdeparh.ru/xram-serafima-sarovskogo-g-svetlogorsk/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://serafim39.cerkov.ru/",
+        "phones": [
+          "+7 401 532-14-42"
+        ],
+        "emails": [
+          "hram.svetlogorsk@gmail.com"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8618"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Светлогорск"
+      },
+      {
+        "id": "ru-kaliningrad-rybachiy-saint-sergius",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of Saint Sergius of Radonezh",
+        "local": "Храм Сергия Радонежского",
+        "country": "RU",
+        "seat": "Rybachiy",
+        "address": [
+          "238535, Россия, Калининградская обл., Зеленоградский р-н, пос. Рыбачий, ул. Гагарина, 3"
+        ],
+        "sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t3528",
+          "https://ermon.cerkov.ru/",
+          "https://kdeparh.ru/xram-sergiya-radonezhskogo-pos-rybachij/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://ermon.cerkov.ru/",
+        "phones": [
+          "+7 952 799-17-08",
+          "+7 911 485-70-49"
+        ],
+        "emails": [
+          "baltpost@rambler.ru"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t3528"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Рыбачий"
+      },
+      {
+        "id": "ru-kaliningrad-pionersky-tikhvin-icon",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Tikhvin Icon of the Mother of God",
+        "local": "Храм Тихвинской иконы Божией Матери г. Пионерский",
+        "country": "RU",
+        "seat": "Pionersky",
+        "address": [
+          "238590, Россия, Калининградская обл., г. Пионерский, ул. Калининградское ш, 19"
+        ],
+        "sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8616",
+          "https://tihvin39.cerkov.ru/",
+          "https://kdeparh.ru/xram-tixvinskoj-ikony-bozhiej-materi-g-pionerskij/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://tihvin39.cerkov.ru/",
+        "phones": [
+          "+7 911 471-49-21"
+        ],
+        "emails": [
+          "alexandr-pionersk@rambler.ru"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8616"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Пионерский"
+      }
+    ],
+    "ru-murmansk": [
+      {
+        "id": "ru-murmansk-city-saint-nicholas-cathedral",
+        "parent": "ru-murmansk",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "St Nicholas Cathedral",
+        "local": "Свято-Никольский кафедральный собор",
+        "seat": "Murmansk",
+        "country": "RU",
+        "address": [
+          "ул. Зелёная, 11",
+          "183010, Мурманск"
+        ],
+        "sources": [
+          "https://mmeparh.cerkov.ru/xramy/",
+          "https://murman-mu-1.cerkov.ru/kontakty/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://murman-mu-1.cerkov.ru/",
+        "phones": [
+          "+7 815 225-52-85"
+        ],
+        "emails": [
+          "nikolsky.sobor@mail.ru"
+        ],
+        "contact_sources": [
+          "https://murman-mu-1.cerkov.ru/kontakty/"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Мурманск"
+      },
+      {
+        "id": "ru-murmansk-city-transfiguration-cathedral",
+        "parent": "ru-murmansk",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Transfiguration Cathedral and Church of the Saviour on the Waters",
+        "local": "Спасо-Преображенский морской кафедральный собор с церковью Спаса на водах",
+        "seat": "Murmansk",
+        "country": "RU",
+        "address": [
+          "пр-кт Героев-Североморцев, дом 1",
+          "183031, г. Мурманск"
+        ],
+        "sources": [
+          "https://mmeparh.cerkov.ru/xramy/",
+          "https://spasnavodah.su/contacts/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://spasnavodah.su/",
+        "phones": [
+          "+7 815 243-87-83"
+        ],
+        "emails": [
+          "spasnavodah2@yandex.ru"
+        ],
+        "contact_sources": [
+          "https://spasnavodah.su/contacts/"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Мурманск"
+      },
+      {
+        "id": "ru-murmansk-city-all-saints",
+        "parent": "ru-murmansk",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of All Saints",
+        "local": "Храм Всех Святых",
+        "seat": "Murmansk",
+        "country": "RU",
+        "address": [
+          "ул. Скальная, 7а",
+          "г. Мурманск"
+        ],
+        "sources": [
+          "https://mmeparh.cerkov.ru/2026/09/23/prixodskaya-osen/",
+          "https://murmanmissia.ru/new/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://murmanmissia.ru/new/",
+        "phones": [
+          "+7 911 300-45-62"
+        ],
+        "contact_sources": [
+          "https://murmanmissia.ru/new/"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Мурманск"
+      },
+      {
+        "id": "ru-murmansk-city-saint-tryphon-tralovaya",
+        "parent": "ru-murmansk",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of St Tryphon of Pechenga on Tralovaya Street",
+        "local": "Храм святого преподобного Трифона Печенгского",
+        "seat": "Murmansk",
+        "country": "RU",
+        "address": [
+          "ул. Траловая, 22",
+          "183038, г. Мурманск"
+        ],
+        "sources": [
+          "https://mmeparh.cerkov.ru/xramy/",
+          "https://trifon.cerkov.ru/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://trifon.cerkov.ru/",
+        "phones": [
+          "+7 815 228-75-22"
+        ],
+        "contact_sources": [
+          "https://trifon.cerkov.ru/"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Мурманск"
+      },
+      {
+        "id": "ru-murmansk-city-theodoret-holy-trinity-monastery",
+        "parent": "ru-murmansk",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Holy Trinity St Theodoret of Kola Monastery",
+        "local": "Свято-Троицкий Феодоритов Кольский мужской монастырь",
+        "seat": "Murmansk",
+        "country": "RU",
+        "address": [
+          "ул. Кооперативная, 32",
+          "г. Мурманск, Мурманская область"
+        ],
+        "sources": [
+          "https://mmeparh.cerkov.ru/2026/09/23/prixodskaya-osen/",
+          "https://www.mtrm.ru/monastyri/monastery/svyato-troitskiy-feodoritov-kolskiy-muzhskoy-monastyr/"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+7 815 225-44-04"
+        ],
+        "emails": [
+          "murmanobitel@mail.ru"
+        ],
+        "contact_sources": [
+          "https://www.mtrm.ru/monastyri/monastery/svyato-troitskiy-feodoritov-kolskiy-muzhskoy-monastyr/"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Мурманск"
+      },
+      {
+        "id": "ru-murmansk-monchegorsk-ascension-cathedral",
+        "parent": "ru-murmansk",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Ascension Cathedral",
+        "local": "Свято-Вознесенский кафедральный собор",
+        "seat": "Monchegorsk",
+        "country": "RU",
+        "address": [
+          "ул. Красноармейская, д. 15-а",
+          "184500, г. Мончегорск"
+        ],
+        "sources": [
+          "https://mmeparh.cerkov.ru/xramy/",
+          "https://monch.prihod.ru/kontakty/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://monch.prihod.ru/",
+        "phones": [
+          "+7 815 365-99-79"
+        ],
+        "emails": [
+          "monch.sobor@yandex.ru"
+        ],
+        "contact_sources": [
+          "https://monch.prihod.ru/kontakty/"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Мончегорск"
+      },
+      {
+        "id": "ru-murmansk-kola-annunciation-cathedral",
+        "parent": "ru-murmansk",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Cathedral of the Annunciation of the Theotokos",
+        "local": "Собор Благовещения Пресвятой Богородицы",
+        "seat": "Kola",
+        "country": "RU",
+        "address": [
+          "просп. Защитников Заполярья, 22",
+          "Кола"
+        ],
+        "sources": [
+          "https://mmeparh.cerkov.ru/xramy/",
+          "https://murmansk.travel/places/176",
+          "https://mmeparh.cerkov.ru/blagochiniya/"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+7 815 533-40-50"
+        ],
+        "contact_sources": [
+          "https://mmeparh.cerkov.ru/blagochiniya/"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Кола"
+      },
+      {
+        "id": "ru-murmansk-city-saint-panteleimon",
+        "parent": "ru-murmansk",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of St Panteleimon the Great Martyr and Healer",
+        "local": "Храм святого великомученика и целителя Пантелеимона",
+        "seat": "Murmansk",
+        "country": "RU",
+        "address": [
+          "пер. Терский, 7а",
+          "г. Мурманск"
+        ],
+        "sources": [
+          "https://mmeparh.cerkov.ru/2026/09/23/prixodskaya-osen/",
+          "https://mmeparh.cerkov.ru/blagochiniya/",
+          "https://elitsy.ru/parish/8369/detail/"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+7 815 242-06-19"
+        ],
+        "emails": [
+          "sv-panteleimon@mail.ru"
+        ],
+        "contact_sources": [
+          "https://mmeparh.cerkov.ru/blagochiniya/",
+          "https://yandex.com/maps/org/tserkov_svyatogo_velikomuchennika_i_tselitelya_panteleimona/1134777595/"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Мурманск"
+      },
+      {
+        "id": "ru-murmansk-city-saint-vladimir",
+        "parent": "ru-murmansk",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of St Vladimir, Equal to the Apostles",
+        "local": "Храм святого равноапостольного князя Владимира",
+        "seat": "Murmansk",
+        "country": "RU",
+        "address": [
+          "ул. Адмирала флота Лобова, д. 53",
+          "г. Мурманск"
+        ],
+        "sources": [
+          "https://mmeparh.cerkov.ru/2026/09/23/prixodskaya-osen/",
+          "https://www.citymurmansk.ru/img/all/1858_1384_pril.pdf#page=2",
+          "https://dom.gd/app/church/ru/murmansk"
+        ],
+        "checked": "2026-12-16",
+        "locality": "Мурманск"
+      }
+    ],
+    "ru-petropavlovsk": [
+      {
+        "id": "ru-kamchatka-petropavlovsk-holy-trinity-cathedral",
+        "parent": "ru-petropavlovsk",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Holy Trinity Cathedral",
+        "local": "Кафедральный собор Святой Живоначальной Троицы",
+        "country": "RU",
+        "seat": "Petropavlovsk-Kamchatsky",
+        "locality": "Петропавловск-Камчатский",
+        "address": [
+          "Владивостокская улица, 18",
+          "Петропавловск-Камчатский, Камчатский край"
+        ],
+        "sources": [
+          "https://pravkamchatka.ru/kafedralnyj-sobornyj-kompleks-vo-imya-svyatoj-zhivonachalnoj-troicy-g-petropavlovska-kamchatskogo-2/",
+          "https://sobory.ru/article/?object=03746",
+          "https://www.nbcrs.org/regions/kamchatskiy-kray/religioznye-obekty-obekty-palomnichestva-i-religioznogo-turizma"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+7 415 241-02-89",
+          "+7 415 241-02-97"
+        ],
+        "contact_sources": [
+          "https://www.nbcrs.org/regions/kamchatskiy-kray/religioznye-obekty-obekty-palomnichestva-i-religioznogo-turizma"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "ru-kamchatka-petropavlovsk-saint-nicholas-diocesan-centre",
+        "parent": "ru-petropavlovsk",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of St Nicholas the Wonderworker at the Diocesan Centre",
+        "local": "Храм святителя Николая Чудотворца при епархиальном духовно-просветительском центре",
+        "country": "RU",
+        "seat": "Petropavlovsk-Kamchatsky",
+        "locality": "Петропавловск-Камчатский",
+        "address": [
+          "Владивостокская улица, 18/4",
+          "Петропавловск-Камчатский, Камчатский край"
+        ],
+        "sources": [
+          "https://pravkamchatka.ru/eparxialnyj-duxovno-prosvetitelskij-centr/",
+          "https://www.nbcrs.org/regions/kamchatskiy-kray/religioznye-obekty-obekty-palomnichestva-i-religioznogo-turizma"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+7 415 241-02-89",
+          "+7 415 241-02-97"
+        ],
+        "contact_sources": [
+          "https://www.nbcrs.org/regions/kamchatskiy-kray/religioznye-obekty-obekty-palomnichestva-i-religioznogo-turizma"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "ru-kamchatka-petropavlovsk-saints-peter-and-paul",
+        "parent": "ru-petropavlovsk",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Church of the Holy Apostles Peter and Paul",
+        "local": "Храм святых апостолов Петра и Павла",
+        "country": "RU",
+        "seat": "Petropavlovsk-Kamchatsky",
+        "locality": "Петропавловск-Камчатский",
+        "address": [
+          "улица Панфилова, 30",
+          "Петропавловск-Камчатский, Камчатский край"
+        ],
+        "sources": [
+          "https://pravkamchatka.ru/xram-v-chest-svv-app-petra-i-pavla/",
+          "https://www.nbcrs.org/regions/kamchatskiy-kray/religioznye-obekty-obekty-palomnichestva-i-religioznogo-turizma"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+7 415 226-61-99"
+        ],
+        "contact_sources": [
+          "https://pravkamchatka.ru/xram-v-chest-svv-app-petra-i-pavla/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "ru-kamchatka-petropavlovsk-saint-sergius-radonezh",
+        "parent": "ru-petropavlovsk",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Church of St Sergius of Radonezh",
+        "local": "Храм преподобного Сергия Радонежского",
+        "country": "RU",
+        "seat": "Petropavlovsk-Kamchatsky",
+        "locality": "Петропавловск-Камчатский",
+        "address": [
+          "Дальневосточная улица, 2",
+          "Петропавловск-Камчатский, Камчатский край"
+        ],
+        "sources": [
+          "https://pravkamchatka.ru/xram-v-chest-prp-sergiya-radonezhskogo/",
+          "https://kamsergeyradonejskiy.ru/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://kamsergeyradonejskiy.ru/",
+        "phones": [
+          "+7 924 792-54-25"
+        ],
+        "emails": [
+          "padre_igor@mail.ru"
+        ],
+        "contact_sources": [
+          "https://kamsergeyradonejskiy.ru/"
+        ],
+        "contact_checked": "2026-12-16"
+      }
+    ]
+  }
+}
