@@ -12486,6 +12486,2604 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "me-sr-mcl-church-crkva-presvete-trojice-na-rumiji": {
+    "name": "Holy Trinity Church on Mount Rumija",
+    "seat": "Mount Rumija, Bar",
+    "parent": "me-sr-mcl-parish-sesta-barska-parohija",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p17"
+    ],
+    "checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-filijalni-hram-sv-dimitrija-na-brajicima": {
+    "name": "Saint Demetrius Church",
+    "seat": "Brajići, Budva",
+    "parent": "me-sr-mcl-parish-druga-parohija-mainsko-brajicka",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p21"
+    ],
+    "checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-hram-prepodobne-petke-paraskeve-u-podostrogu": {
+    "name": "Saint Paraskeva Church",
+    "seat": "Podostrog, Budva",
+    "parent": "me-sr-mcl-budva-deanery",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p21"
+    ],
+    "checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-hram-rodjenja-presvete-bogorodice-na-groblju-cepurci": {
+    "name": "Nativity of the Mother of God Church at Čepurci Cemetery",
+    "seat": "Podgorica",
+    "parent": "me-sr-mcl-podgorica-kolasin-deanery",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#PG-KL"
+    ],
+    "checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-hram-rozdestva-bogorodice-zorska-crkva-u-selu-grbe": {
+    "name": "Nativity of the Mother of God Church (Zorska Church)",
+    "seat": "Grbe, Danilovgrad",
+    "parent": "me-sr-mcl-parish-devetnaesta-parohija-podgoricka",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-hram-sv-arhangela-mihaila-u-doljanima": {
+    "name": "Holy Archangel Michael Church",
+    "seat": "Doljani, Podgorica",
+    "parent": "me-sr-mcl-parish-trinaesta-parohija-podgoricka",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p6"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 245 312"
+    ],
+    "emails": [
+      "btapuskovic76@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p6"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-hram-sv-arhangela-mihaila-u-starom-gradu": {
+    "name": "Holy Archangel Michael Church in the Old Town",
+    "seat": "Herceg Novi",
+    "parent": "me-sr-mcl-herceg-novi-deanery",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p33"
+    ],
+    "checked": "2026-12-16",
+    "emails": [
+      "arhangel.novi@gmail.com",
+      "cohnsg@mitropolija.me"
+    ],
+    "phones": [
+      "+382 31 350 680"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p33"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-hram-sv-dimitrija-na-krusevcu": {
+    "name": "Saint Demetrius Church at Kruševac",
+    "seat": "Podgorica",
+    "parent": "me-sr-mcl-parish-prva-parohija-podgoricka",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 022 622"
+    ],
+    "emails": [
+      "borisbbrajovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-hram-sv-djordja-i-42-novomucenika-momisickih-u-momisicima": {
+    "name": "Saint George and the 42 New Martyrs of Momišići Church",
+    "seat": "Momišići, Podgorica",
+    "parent": "me-sr-mcl-parish-osamnaesta-parohija-podgoricka",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p11",
+      "https://mitropolija.com/2026/11/16/svecano-proslavljena-hramovna-slava-svetog-velikomucenika-georgija-na-malom-brdu-u-podgorici/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 338 186"
+    ],
+    "emails": [
+      "pavlebozovic@live.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-hram-sv-djordja-pod-goricom": {
+    "name": "Saint George Church below Gorica",
+    "seat": "Podgorica",
+    "parent": "me-sr-mcl-podgorica-kolasin-deanery",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p6",
+      "https://crkvasvetogdjordja.me/"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://crkvasvetogdjordja.me/",
+    "address": "Ulica 19. decembar, Podgorica",
+    "phones": [
+      "+382 67 816 601"
+    ],
+    "emails": [
+      "crkvasvetogdjordja2020@gmail.com"
+    ],
+    "contact_sources": [
+      "https://crkvasvetogdjordja.me/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-hram-sv-djordja-u-donjoj-gorici": {
+    "name": "Saint George Church at Donja Gorica",
+    "seat": "Donja Gorica, Podgorica",
+    "parent": "me-sr-mcl-podgorica-danilovgrad-deanery",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 084 919"
+    ],
+    "emails": [
+      "djurotomovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-hram-sv-jovana-vladimira-u-baru": {
+    "name": "Saint Jovan Vladimir Cathedral",
+    "seat": "Bar",
+    "parent": "me-sr-mcl-bar-deanery",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p17",
+      "https://www.hrambar.com/",
+      "https://www.hrambar.com/arhijerejski-protoprezviterijat-barski/"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://www.hrambar.com/",
+    "address": "Jovana Tomaševića 38, 85000 Bar",
+    "phones": [
+      "+382 30 308 427"
+    ],
+    "emails": [
+      "hramsvetogjovanavladimira@gmail.com"
+    ],
+    "rank": "Cathedral",
+    "local": "Саборни храм Светог Јована Владимира",
+    "contact_sources": [
+      "https://www.hrambar.com/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-hram-sv-makaveja-u-tolosima": {
+    "name": "Holy Maccabees Church",
+    "seat": "Tološi, Podgorica",
+    "parent": "me-sr-mcl-parish-sesnaesta-parohija-podgoricka",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 225 030"
+    ],
+    "emails": [
+      "otacpredrag@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-hram-sv-nikolaja-na-jelenku": {
+    "name": "Saint Nicholas Church",
+    "seat": "Jelenak, Danilovgrad",
+    "parent": "me-sr-mcl-parish-parohija-jelenacko-podostroska",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p13"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 230 975"
+    ],
+    "emails": [
+      "pedjakatanic03@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p13"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-hram-sv-nikole-na-limanu": {
+    "name": "Saint Nicholas Church at Liman",
+    "seat": "Ulcinj",
+    "parent": "me-sr-mcl-bar-deanery",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p18"
+    ],
+    "checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-hram-sv-nikole-u-starom-baru": {
+    "name": "Saint Nicholas Church",
+    "seat": "Stari Bar",
+    "parent": "me-sr-mcl-bar-deanery",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p17"
+    ],
+    "checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-hram-sv-nikole-u-starom-gradu": {
+    "name": "Saint Nicholas Cathedral in the Old Town",
+    "seat": "Kotor",
+    "parent": "me-sr-mcl-kotor-tivat-deanery",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p25",
+      "https://www.spckotor.com/sr-ME/saborni-hram-svetog-nikole/",
+      "https://lovekotor.com/st-nicholas-church-kotor"
+    ],
+    "checked": "2026-12-16",
+    "site": "https://www.spckotor.com/sr-ME/saborni-hram-svetog-nikole/",
+    "address": "Trg Svetog Luke, Stari grad, Kotor",
+    "rank": "Cathedral",
+    "local": "Саборни храм Светог Николе у Старом граду",
+    "phones": [
+      "+382 32 301 042"
+    ],
+    "emails": [
+      "spckotor@t-com.me"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p25"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-hram-sv-prvomucenice-tekle-u-danilovgradu": {
+    "name": "Saint Thecla the Protomartyr Church",
+    "seat": "Danilovgrad",
+    "parent": "me-sr-mcl-parish-parohija-danilovgradska",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p13"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 234 714"
+    ],
+    "emails": [
+      "otac.zeljkocalic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p13"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-hram-sv-save-u-tivtu": {
+    "name": "Saint Sava Church",
+    "seat": "Tivat",
+    "parent": "me-sr-mcl-kotor-tivat-deanery",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p26"
+    ],
+    "checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-hram-sv-trojice-u-starom-gradu": {
+    "name": "Holy Trinity Church in the Old Town",
+    "seat": "Budva",
+    "parent": "me-sr-mcl-budva-deanery",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p21"
+    ],
+    "checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-hram-sv-vaznesenja-gospodnjeg-na-toploj": {
+    "name": "Ascension of the Lord Church",
+    "seat": "Topla, Herceg Novi",
+    "parent": "me-sr-mcl-herceg-novi-deanery",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p33"
+    ],
+    "checked": "2026-12-16",
+    "emails": [
+      "cohnsvetispas@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p33"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-hram-svetog-pravednog-teodora-usakova-na-gradskom-groblju": {
+    "name": "Saint Theodore Ushakov Church at the City Cemetery",
+    "seat": "Herceg Novi",
+    "parent": "me-sr-mcl-parish-cetvrta-parohija-hercegnovska",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p33"
+    ],
+    "checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-hram-svih-svetih-na-velikom-pijesku": {
+    "name": "All Saints Church",
+    "seat": "Veliki Pijesak, Bar",
+    "parent": "me-sr-mcl-parish-sesta-barska-parohija",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p17"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 083 150"
+    ],
+    "emails": [
+      "jovanpl@t-com.me"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p17"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-pokrova-presvete-bogorodice-na-dragalju": {
+    "name": "Protection of the Mother of God Cathedral",
+    "seat": "Dragalj, Kotor",
+    "parent": "me-sr-mcl-parish-parohija-krivosijska",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p29"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 621 138"
+    ],
+    "emails": [
+      "dusanmih@mail.ru"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p29"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-polaganja-rize-presvete-bogorodice-u-bijeloj": {
+    "name": "Deposition of the Robe of the Mother of God Cathedral",
+    "seat": "Bijela, Herceg Novi",
+    "parent": "me-sr-mcl-herceg-novi-deanery",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p39"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 66 146 805"
+    ],
+    "emails": [
+      "dragan_vid@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p39"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-prepodobne-paraskeve-petke-u-golubovcima": {
+    "name": "Saint Paraskeva Cathedral",
+    "seat": "Golubovci, Zeta",
+    "parent": "me-sr-mcl-zeta-deanery",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p7"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 226 806"
+    ],
+    "emails": [
+      "parohija.zeta@gmail.com",
+      "bigor@mitropolija.me"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p7"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-prepodobne-paraskeve-petke-u-spicanskom-polju": {
+    "name": "Saint Paraskeva Cathedral",
+    "seat": "Spičansko Polje, Bar",
+    "parent": "me-sr-mcl-parish-parohija-spicansko-misicka",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p19"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 429 637"
+    ],
+    "emails": [
+      "petkovskimarjan@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p19"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-presvete-bogorodice-u-perastu": {
+    "name": "Mother of God Cathedral",
+    "seat": "Perast, Kotor",
+    "parent": "me-sr-mcl-parish-parohija-oraovacko-peraska",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p28"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 237 898"
+    ],
+    "emails": [
+      "jovanvasichn@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p28"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-sv-apostola-petra-i-pavla-u-risnu": {
+    "name": "Saints Peter and Paul Cathedral",
+    "seat": "Risan, Kotor",
+    "parent": "me-sr-mcl-parish-parohija-risanska",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p29"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 630 949"
+    ],
+    "emails": [
+      "stefandjerkovic123@mail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p29"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-sv-apostola-tome-u-becicima": {
+    "name": "Saint Thomas the Apostle Cathedral",
+    "seat": "Bečići, Budva",
+    "parent": "me-sr-mcl-parish-parohija-becicka",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p24"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 465 585"
+    ],
+    "emails": [
+      "petarcerovic1981@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p24"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-sv-djordja-u-oraovcu": {
+    "name": "Saint George Cathedral",
+    "seat": "Orahovac, Kotor",
+    "parent": "me-sr-mcl-parish-parohija-oraovacko-peraska",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p28"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 237 898"
+    ],
+    "emails": [
+      "jovanvasichn@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p28"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-sv-ilije-u-petrovcu": {
+    "name": "Holy Prophet Elijah Cathedral",
+    "seat": "Petrovac, Budva",
+    "parent": "me-sr-mcl-parish-parohija-petrovacka",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p22"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 323 948"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p22"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-sv-nedelje-u-josici-kamenarima": {
+    "name": "Saint Kyriaki Cathedral",
+    "seat": "Jošica, Kamenari, Herceg Novi",
+    "parent": "me-sr-mcl-parish-parohija-josicka",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p40"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 504 733"
+    ],
+    "emails": [
+      "nebojsavulovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p40"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-sv-nikolaja-u-baosicima": {
+    "name": "Saint Nicholas Cathedral",
+    "seat": "Baošići, Herceg Novi",
+    "parent": "me-sr-mcl-parish-parohija-baosicka",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p38"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 690 045"
+    ],
+    "emails": [
+      "ilija.motika@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p38"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-sv-nikolaja-u-livade-bandicke": {
+    "name": "Saint Nicholas Cathedral",
+    "seat": "Livade Bandićke, Danilovgrad",
+    "parent": "me-sr-mcl-parish-parohija-komansko-bandicka-zagaracka-i-zagredska",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p15"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 365 465"
+    ],
+    "emails": [
+      "vukovic_zarija@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p15"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-sv-nikolaja-u-radovanicima": {
+    "name": "Saint Nicholas Cathedral",
+    "seat": "Radovanići, Herceg Novi",
+    "parent": "me-sr-mcl-parish-parohija-lusticka",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p32"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 230 255"
+    ],
+    "emails": [
+      "nikolaurdesic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p32"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-sv-nikolaja-u-tudorovicima": {
+    "name": "Saint Nicholas Cathedral",
+    "seat": "Tudorovići, Budva",
+    "parent": "me-sr-mcl-parish-parohija-pastrovsko-tudorovicka",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p23"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 668 278"
+    ],
+    "emails": [
+      "hadzi_dragoslav@ymail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p23"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-sv-petra-cetinjskog-u-spuzu": {
+    "name": "Saint Peter of Cetinje Cathedral",
+    "seat": "Spuž, Danilovgrad",
+    "parent": "me-sr-mcl-parish-parohija-spusko-martinicka",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p14"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 808 042"
+    ],
+    "emails": [
+      "o.stanislav77@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p14"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-sv-save-u-morinju": {
+    "name": "Saint Sava Cathedral",
+    "seat": "Morinj, Kotor",
+    "parent": "me-sr-mcl-parish-parohija-morinjska",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p30"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 674 712"
+    ],
+    "emails": [
+      "arresss@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p30"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-sv-sergija-i-vakha-u-podima": {
+    "name": "Saints Sergius and Bacchus Cathedral",
+    "seat": "Podi, Herceg Novi",
+    "parent": "me-sr-mcl-parish-parohija-podjansko-sasovicka",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p34"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 567 079"
+    ],
+    "emails": [
+      "acopapic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p34"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-sv-spiridona-u-djenovicima": {
+    "name": "Saint Spyridon Cathedral",
+    "seat": "Đenovići, Herceg Novi",
+    "parent": "me-sr-mcl-parish-parohija-djenovicka",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p37"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 322 918"
+    ],
+    "emails": [
+      "radovanjtomovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p37"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-sv-vasilija-ostroskog-u-kumboru": {
+    "name": "Saint Basil of Ostrog Cathedral",
+    "seat": "Kumbor, Herceg Novi",
+    "parent": "me-sr-mcl-parish-parohija-kumborska",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p36"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 205 980"
+    ],
+    "emails": [
+      "obren.saric@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p36"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-sv-velikomucenika-dimitrija-u-kolasinu": {
+    "name": "Saint Demetrius Cathedral",
+    "seat": "Kolašin",
+    "parent": "me-sr-mcl-parish-parohija-kolasinska",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p10"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 283 366"
+    ],
+    "emails": [
+      "dejantomovic86@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p10"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-svete-trojice-u-kutima": {
+    "name": "Holy Trinity Cathedral",
+    "seat": "Kuti, Herceg Novi",
+    "parent": "me-sr-mcl-parish-parohija-kucanska",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p35"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 455 312"
+    ],
+    "emails": [
+      "svetatrojicakuti@gmail.com",
+      "jerejpesikan@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p35"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-svete-trojice-u-pelinovu": {
+    "name": "Holy Trinity Cathedral",
+    "seat": "Pelinovo, Kotor",
+    "parent": "me-sr-mcl-parish-parohija-gornjogrbaljska",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p27"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 510 330"
+    ],
+    "emails": [
+      "krsticlazar82@gmail.com",
+      "parohijagornjigrbalj@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p27"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-svetog-djordja-u-srpskoj": {
+    "name": "Saint George Cathedral",
+    "seat": "Srpska, Zeta",
+    "parent": "me-sr-mcl-parish-prva-parohija-zetska",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p7"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 689 343"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p7"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-svetog-jovana-u-bogeticima": {
+    "name": "Saint John Cathedral",
+    "seat": "Bogetići, Nikšić",
+    "parent": "me-sr-mcl-parish-parohija-pjesivacka",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p16"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 024 926"
+    ],
+    "emails": [
+      "o.radmio@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p16"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-svetog-nikole-u-mataguzima": {
+    "name": "Saint Nicholas Cathedral",
+    "seat": "Mataguži, Zeta",
+    "parent": "me-sr-mcl-parish-cetvrta-parohija-zetska",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p7"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 375 035"
+    ],
+    "emails": [
+      "simeon.adsl@t-com.me"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p7"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-svetog-velikomucenika-dimitrija-u-bijelom-polju": {
+    "name": "Saint Demetrius Cathedral",
+    "seat": "Bijelo Polje, Zeta",
+    "parent": "me-sr-mcl-parish-treca-parohija-zetska",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p7"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 330 036"
+    ],
+    "emails": [
+      "blazopetrovic1985@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p7"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-uspenja-presvete-bogorodice-u-radanovicima": {
+    "name": "Dormition of the Mother of God Cathedral",
+    "seat": "Radanovići, Kotor",
+    "parent": "me-sr-mcl-parish-parohija-donjogrbaljska",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p27"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 878 611"
+    ],
+    "emails": [
+      "jovanrajak44@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p27"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-uspenja-presvete-bogorodice-u-radovicima": {
+    "name": "Dormition of the Mother of God Cathedral",
+    "seat": "Radovići, Tivat",
+    "parent": "me-sr-mcl-parish-parohija-krtoljska",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p31"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 412 036"
+    ],
+    "emails": [
+      "prezv.marko77@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p31"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-uspenja-presvete-bogorodice-u-virpazaru": {
+    "name": "Dormition of the Mother of God Cathedral",
+    "seat": "Virpazar, Bar",
+    "parent": "me-sr-mcl-parish-parohija-crmnicka",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p20"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 280 363"
+    ],
+    "emails": [
+      "krstopl@yahoo.com",
+      "cocrmnica@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p20"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-vaskrsenja-hristovog-u-podgorici": {
+    "name": "Resurrection of Christ Cathedral",
+    "seat": "Podgorica",
+    "parent": "me-sr-mcl-podgorica-danilovgrad-deanery",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p11",
+      "https://starisajt.podgorica.me/en/explore-podgorica/101",
+      "https://www.planplus.rs/crna-gora/crkva-hristovog-vaskrsenja/22962"
+    ],
+    "checked": "2026-12-16",
+    "address": "Bulevar Džordža Vašingtona bb, Podgorica",
+    "phones": [
+      "+382 20 219 310"
+    ],
+    "emails": [
+      "hramshhs@t-com.me"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-saborni-hram-vaznesenja-gospodnjeg-na-ublima-kuci": {
+    "name": "Ascension of the Lord Cathedral",
+    "seat": "Ubli, Kuči, Podgorica",
+    "parent": "me-sr-mcl-parish-parohija-kucko-bratonozicka-i-ljevorecka",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p8"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 982 162"
+    ],
+    "emails": [
+      "miloslucic40@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p8"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-church-vlaska-crkva": {
+    "name": "Vlaška Church of the Nativity of the Mother of God",
+    "seat": "Cetinje",
+    "parent": "me-sr-mcl-cetinje-deanery",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p1",
+      "https://mitropolija.com/2019/09/22/proslavljena-slava-vlaske-crkve-na-cetinju/",
+      "https://visitcetinje.com/vlaska-crkva/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-cetrnaesta-parohija-podgoricka": {
+    "parent": "me-sr-mcl-podgorica-danilovgrad-deanery",
+    "name": "Fourteenth Podgorica (Gornja Gorica) Parish",
+    "seat": "Podgorica",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 084 919"
+    ],
+    "emails": [
+      "djurotomovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-cetvrta-barska-parohija": {
+    "parent": "me-sr-mcl-bar-deanery",
+    "name": "Fourth Bar Parish",
+    "seat": "Stari Bar",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p17"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 864 493"
+    ],
+    "emails": [
+      "nikolajradovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p17"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-cetvrta-parohija-budvanska": {
+    "parent": "me-sr-mcl-budva-deanery",
+    "name": "Fourth Budva Parish",
+    "seat": "Budva",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p21"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 461 732",
+      "+382 67 449 906"
+    ],
+    "emails": [
+      "andjelko.boricic@gmail.com",
+      "mainsko.brajicka@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p21"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-cetvrta-parohija-cetinjska": {
+    "parent": "me-sr-mcl-cetinje-deanery",
+    "name": "Fourth Cetinje Parish",
+    "seat": "Cetinje",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p1"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 594 558"
+    ],
+    "emails": [
+      "bakic.tivat@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p1"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-cetvrta-parohija-hercegnovska": {
+    "parent": "me-sr-mcl-herceg-novi-deanery",
+    "name": "Fourth Herceg Novi Parish",
+    "seat": "Herceg Novi",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p33"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 280 365"
+    ],
+    "emails": [
+      "obren77@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p33"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-cetvrta-parohija-kotorska": {
+    "parent": "me-sr-mcl-kotor-tivat-deanery",
+    "name": "Fourth Kotor Parish",
+    "seat": "Kotor",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p25"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 467 973"
+    ],
+    "emails": [
+      "kalemn@t-com.me"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p25"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-cetvrta-parohija-podgoricka": {
+    "parent": "me-sr-mcl-podgorica-danilovgrad-deanery",
+    "name": "Fourth Podgorica (Kruševac) Parish",
+    "seat": "Podgorica",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 802 803"
+    ],
+    "emails": [
+      "duhovnicentar@t-com.me"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-cetvrta-parohija-zetska": {
+    "parent": "me-sr-mcl-zeta-deanery",
+    "name": "Fourth Zeta Parish",
+    "seat": "Mataguži, Zeta",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p7"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 375 035"
+    ],
+    "emails": [
+      "simeon.adsl@t-com.me"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p7"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-deseta-podgoricka-parohija": {
+    "parent": "me-sr-mcl-podgorica-kolasin-deanery",
+    "name": "Tenth Podgorica (Stari Aerodrom) Parish",
+    "seat": "Podgorica",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p6"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 304 472"
+    ],
+    "emails": [
+      "blazobozovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p6"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-deveta-podgoricka-parohija": {
+    "parent": "me-sr-mcl-podgorica-kolasin-deanery",
+    "name": "Ninth Podgorica (Zagorič) Parish",
+    "seat": "Podgorica",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p6"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 412 016"
+    ],
+    "emails": [
+      "otjovan@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p6"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-devetnaesta-parohija-podgoricka": {
+    "parent": "me-sr-mcl-podgorica-danilovgrad-deanery",
+    "name": "Nineteenth Podgorica (Mareza, Velje Brdo and Vranjske Njive) Parish",
+    "seat": "Podgorica",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 055 111"
+    ],
+    "emails": [
+      "konstantindojic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-druga-parohija-barska": {
+    "parent": "me-sr-mcl-bar-deanery",
+    "name": "Second Bar Parish",
+    "seat": "Bar",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p17"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 750 533"
+    ],
+    "emails": [
+      "slobozekovic78@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p17"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-druga-parohija-bijeljska": {
+    "parent": "me-sr-mcl-herceg-novi-deanery",
+    "name": "Second Bijela Parish",
+    "seat": "Bijela, Herceg Novi",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p39"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 66 146 805"
+    ],
+    "emails": [
+      "dragan_vid@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p39"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-druga-parohija-budvanska": {
+    "parent": "me-sr-mcl-budva-deanery",
+    "name": "Second Budva Parish",
+    "seat": "Budva",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p21"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 235 051"
+    ],
+    "emails": [
+      "sloboluk@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p21"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-druga-parohija-cetinjska": {
+    "parent": "me-sr-mcl-cetinje-deanery",
+    "name": "Second Cetinje Parish",
+    "seat": "Cetinje",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p1"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 555 665"
+    ],
+    "emails": [
+      "ostoja.knezevic@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p1"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-druga-parohija-hercegnovska": {
+    "parent": "me-sr-mcl-herceg-novi-deanery",
+    "name": "Second Herceg Novi Parish",
+    "seat": "Herceg Novi",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p33"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 231 254"
+    ],
+    "emails": [
+      "niksic1961@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p33"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-druga-parohija-kotorska": {
+    "parent": "me-sr-mcl-kotor-tivat-deanery",
+    "name": "Second Kotor Parish",
+    "seat": "Kotor",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p25"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 121 120"
+    ],
+    "emails": [
+      "nemanjakr@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p25"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-druga-parohija-mainsko-brajicka": {
+    "parent": "me-sr-mcl-budva-deanery",
+    "name": "Second Maini and Brajići Parish",
+    "seat": "Budva",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p21"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 449 906"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p21"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-druga-parohija-podgoricka": {
+    "parent": "me-sr-mcl-podgorica-danilovgrad-deanery",
+    "name": "Second Podgorica (Blok 5 and 6) Parish",
+    "seat": "Podgorica",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 299 541"
+    ],
+    "emails": [
+      "bugivele@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-druga-parohija-tivatska": {
+    "parent": "me-sr-mcl-kotor-tivat-deanery",
+    "name": "Second Tivat Parish",
+    "seat": "Tivat",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p26"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 834 500"
+    ],
+    "emails": [
+      "mibackovic@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p26"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-druga-parohija-ulcinjska": {
+    "parent": "me-sr-mcl-bar-deanery",
+    "name": "Second Ulcinj Parish",
+    "seat": "Ulcinj",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p18"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 723 675"
+    ],
+    "emails": [
+      "bakakolasin@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p18"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-druga-parohija-zetska": {
+    "parent": "me-sr-mcl-zeta-deanery",
+    "name": "Second Zeta Parish",
+    "seat": "Golubovci, Zeta",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p7"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 550 708"
+    ],
+    "emails": [
+      "balac.mladen@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p7"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-dvanaesta-parohija-podgoricka": {
+    "parent": "me-sr-mcl-podgorica-kolasin-deanery",
+    "name": "Twelfth Podgorica (Masline and Kakaricka Gora) Parish",
+    "seat": "Podgorica",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p6"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 514 672"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p6"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-jedanaesta-parohija-podgoricka": {
+    "parent": "me-sr-mcl-podgorica-kolasin-deanery",
+    "name": "Eleventh Podgorica (Konik and Vrela Ribnička) Parish",
+    "seat": "Podgorica",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p6"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 229 225"
+    ],
+    "emails": [
+      "mirceta@t-com.me"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p6"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-osamnaesta-parohija-podgoricka": {
+    "parent": "me-sr-mcl-podgorica-danilovgrad-deanery",
+    "name": "Eighteenth Podgorica (Preko Morače) Parish",
+    "seat": "Podgorica",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 338 186"
+    ],
+    "emails": [
+      "pavlebozovic@live.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-osma-parohija-podgoricka": {
+    "parent": "me-sr-mcl-podgorica-danilovgrad-deanery",
+    "name": "Eighth Podgorica (Zabjelo 2 and Zelenika) Parish",
+    "seat": "Podgorica",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 111 593"
+    ],
+    "emails": [
+      "otacdalibor@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-baosicka": {
+    "parent": "me-sr-mcl-herceg-novi-deanery",
+    "name": "Baošići Parish",
+    "seat": "Baošići, Herceg Novi",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p38"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 690 045"
+    ],
+    "emails": [
+      "ilija.motika@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p38"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-becicka": {
+    "parent": "me-sr-mcl-budva-deanery",
+    "name": "Bečići Parish",
+    "seat": "Bečići, Budva",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p24"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 465 585"
+    ],
+    "emails": [
+      "petarcerovic1981@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p24"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-crmnicka": {
+    "parent": "me-sr-mcl-bar-deanery",
+    "name": "Crmnica Parish",
+    "seat": "Virpazar, Bar",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p20"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 280 363"
+    ],
+    "emails": [
+      "krstopl@yahoo.com",
+      "cocrmnica@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p20"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-danilovgradska": {
+    "parent": "me-sr-mcl-podgorica-danilovgrad-deanery",
+    "name": "Danilovgrad Parish",
+    "seat": "Danilovgrad",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p13"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 234 714"
+    ],
+    "emails": [
+      "otac.zeljkocalic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p13"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-djenovicka": {
+    "parent": "me-sr-mcl-herceg-novi-deanery",
+    "name": "Đenovići Parish",
+    "seat": "Đenovići, Herceg Novi",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p37"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 322 918"
+    ],
+    "emails": [
+      "radovanjtomovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p37"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-dobrsko-meteriska": {
+    "parent": "me-sr-mcl-cetinje-deanery",
+    "name": "Dobrsko and Meterizi Parish",
+    "seat": "Dobrsko Selo, Cetinje",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p4"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 343 204"
+    ],
+    "emails": [
+      "dusan.bigovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p4"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-donjogrbaljska": {
+    "parent": "me-sr-mcl-kotor-tivat-deanery",
+    "name": "Lower Grbalj Parish",
+    "seat": "Radanovići, Kotor",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p27"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 878 611"
+    ],
+    "emails": [
+      "jovanrajak44@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p27"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-gornjogrbaljska": {
+    "parent": "me-sr-mcl-kotor-tivat-deanery",
+    "name": "Upper Grbalj Parish",
+    "seat": "Pelinovo, Kotor",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p27"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 510 330"
+    ],
+    "emails": [
+      "krsticlazar82@gmail.com",
+      "parohijagornjigrbalj@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p27"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-jelenacko-podostroska": {
+    "parent": "me-sr-mcl-podgorica-danilovgrad-deanery",
+    "name": "Jelenak and Podostrog Parish",
+    "seat": "Jelenak, Danilovgrad",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p13"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 230 975"
+    ],
+    "emails": [
+      "pedjakatanic03@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p13"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-josicka": {
+    "parent": "me-sr-mcl-herceg-novi-deanery",
+    "name": "Jošica Parish",
+    "seat": "Kamenari, Herceg Novi",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p40"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 504 733"
+    ],
+    "emails": [
+      "nebojsavulovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p40"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-kolasinska": {
+    "parent": "me-sr-mcl-podgorica-kolasin-deanery",
+    "name": "Kolašin Parish",
+    "seat": "Kolašin",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p10"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 283 366"
+    ],
+    "emails": [
+      "dejantomovic86@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p10"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-komansko-bandicka-zagaracka-i-zagredska": {
+    "parent": "me-sr-mcl-podgorica-danilovgrad-deanery",
+    "name": "Komani, Bandići, Zagarač and Zagreda Parish",
+    "seat": "Livade Bandićke, Danilovgrad",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p15"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 365 465"
+    ],
+    "emails": [
+      "vukovic_zarija@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p15"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-krivosijska": {
+    "parent": "me-sr-mcl-kotor-tivat-deanery",
+    "name": "Krivošije Parish",
+    "seat": "Dragalj, Kotor",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p29"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 621 138"
+    ],
+    "emails": [
+      "dusanmih@mail.ru"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p29"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-krtoljska": {
+    "parent": "me-sr-mcl-kotor-tivat-deanery",
+    "name": "Krtoli Parish",
+    "seat": "Radovići, Tivat",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p31"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 412 036"
+    ],
+    "emails": [
+      "prezv.marko77@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p31"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-kucanska": {
+    "parent": "me-sr-mcl-herceg-novi-deanery",
+    "name": "Kuti Parish",
+    "seat": "Kuti, Herceg Novi",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p35"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 455 312"
+    ],
+    "emails": [
+      "svetatrojicakuti@gmail.com",
+      "jerejpesikan@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p35"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-kucko-bratonozicka-i-ljevorecka": {
+    "parent": "me-sr-mcl-podgorica-kolasin-deanery",
+    "name": "Kuči, Bratonožići and Lijeva Rijeka Parish",
+    "seat": "Ubli, Kuči, Podgorica",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p8"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 982 162"
+    ],
+    "emails": [
+      "miloslucic40@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p8"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-kumborska": {
+    "parent": "me-sr-mcl-herceg-novi-deanery",
+    "name": "Kumbor Parish",
+    "seat": "Kumbor, Herceg Novi",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p36"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 205 980"
+    ],
+    "emails": [
+      "obren.saric@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p36"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-lastvanska": {
+    "parent": "me-sr-mcl-kotor-tivat-deanery",
+    "name": "Lastva Parish",
+    "seat": "Podlastva, Budva",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p27"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 710 958"
+    ],
+    "emails": [
+      "branko.srb@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p27"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-ljeskopoljska-i-ljesanske-nahije": {
+    "parent": "me-sr-mcl-zeta-deanery",
+    "name": "Lješkopolje and Lješanska Nahija Parish",
+    "seat": "Lješkopolje, Podgorica",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p12"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 042 424"
+    ],
+    "emails": [
+      "hpetrovic4@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p12"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-lusticka": {
+    "parent": "me-sr-mcl-kotor-tivat-deanery",
+    "name": "Luštica Parish",
+    "seat": "Radovanići, Herceg Novi",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p32"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 230 255"
+    ],
+    "emails": [
+      "nikolaurdesic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p32"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-moracko-rovacka": {
+    "parent": "me-sr-mcl-podgorica-kolasin-deanery",
+    "name": "Morača and Rovca Parish",
+    "seat": "Morača, Kolašin",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p9"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 683 369"
+    ],
+    "emails": [
+      "petarpbf2017@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p9"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-morinjska": {
+    "parent": "me-sr-mcl-kotor-tivat-deanery",
+    "name": "Morinj Parish",
+    "seat": "Morinj, Kotor",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p30"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 674 712"
+    ],
+    "emails": [
+      "arresss@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p30"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-oraovacko-peraska": {
+    "parent": "me-sr-mcl-kotor-tivat-deanery",
+    "name": "Orahovac and Perast Parish",
+    "seat": "Orahovac and Perast, Kotor",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p28"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 237 898"
+    ],
+    "emails": [
+      "jovanvasichn@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p28"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-pastrovsko-tudorovicka": {
+    "parent": "me-sr-mcl-budva-deanery",
+    "name": "Paštrovići and Tudorovići Parish",
+    "seat": "Tudorovići, Budva",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p23"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 668 278"
+    ],
+    "emails": [
+      "hadzi_dragoslav@ymail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p23"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-petrovacka": {
+    "parent": "me-sr-mcl-budva-deanery",
+    "name": "Petrovac Parish",
+    "seat": "Petrovac, Budva",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p22"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 323 948"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p22"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-pjesivacka": {
+    "parent": "me-sr-mcl-podgorica-danilovgrad-deanery",
+    "name": "Pješivci Parish",
+    "seat": "Bogetići, Nikšić",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p16"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 024 926"
+    ],
+    "emails": [
+      "o.radmio@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p16"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-podjansko-sasovicka": {
+    "parent": "me-sr-mcl-herceg-novi-deanery",
+    "name": "Podi and Sasovići Parish",
+    "seat": "Podi, Herceg Novi",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p34"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 567 079"
+    ],
+    "emails": [
+      "acopapic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p34"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-rijecka": {
+    "parent": "me-sr-mcl-zeta-deanery",
+    "name": "Rijeka Crnojevića Parish",
+    "seat": "Rijeka Crnojevića, Cetinje",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p2"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 276 206"
+    ],
+    "emails": [
+      "zorantolosi@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p2"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-risanska": {
+    "parent": "me-sr-mcl-kotor-tivat-deanery",
+    "name": "Risan Parish",
+    "seat": "Risan, Kotor",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p29"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 630 949"
+    ],
+    "emails": [
+      "stefandjerkovic123@mail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p29"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-spicansko-misicka": {
+    "parent": "me-sr-mcl-bar-deanery",
+    "name": "Spič and Mišići Parish",
+    "seat": "Spičansko Polje, Bar",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p19"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 429 637"
+    ],
+    "emails": [
+      "petkovskimarjan@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p19"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-parohija-spusko-martinicka": {
+    "parent": "me-sr-mcl-podgorica-danilovgrad-deanery",
+    "name": "Spuž and Martinići Parish",
+    "seat": "Spuž, Danilovgrad",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p14"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 808 042"
+    ],
+    "emails": [
+      "o.stanislav77@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p14"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-peta-parohija-barska": {
+    "parent": "me-sr-mcl-bar-deanery",
+    "name": "Fifth Bar Parish",
+    "seat": "Šušanj, Bar",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p17"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 515 146"
+    ],
+    "emails": [
+      "oljubomirj@mitropolija.me"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p17"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-peta-parohija-hercegnovska": {
+    "parent": "me-sr-mcl-herceg-novi-deanery",
+    "name": "Fifth Herceg Novi Parish",
+    "seat": "Igalo, Herceg Novi",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p33"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 072 270"
+    ],
+    "emails": [
+      "zoranmiljanic83@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p33"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-peta-parohija-podgoricka": {
+    "parent": "me-sr-mcl-podgorica-kolasin-deanery",
+    "name": "Fifth Podgorica (Nova Varoš) Parish",
+    "seat": "Podgorica",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p6"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 068 275"
+    ],
+    "emails": [
+      "svestenik.dragan@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p6"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-peta-parohija-zetska": {
+    "parent": "me-sr-mcl-zeta-deanery",
+    "name": "Fifth Zeta Parish",
+    "seat": "Zeta",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p7"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 044 006"
+    ],
+    "emails": [
+      "o.bojanr@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p7"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-petnaesta-parohija-podgoricka": {
+    "parent": "me-sr-mcl-podgorica-danilovgrad-deanery",
+    "name": "Fifteenth Podgorica (Donja Gorica) Parish",
+    "seat": "Podgorica",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 530 821"
+    ],
+    "emails": [
+      "narodnakuhinjash@t-com.me"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-prva-barska-parohija": {
+    "parent": "me-sr-mcl-bar-deanery",
+    "name": "First Bar Parish",
+    "seat": "Stari Bar",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p17"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 014 206"
+    ],
+    "emails": [
+      "aleksandar70@t-com.me"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p17"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-prva-parohija-bijeljska": {
+    "parent": "me-sr-mcl-herceg-novi-deanery",
+    "name": "First Bijela Parish",
+    "seat": "Bijela, Herceg Novi",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p39"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 018 078"
+    ],
+    "emails": [
+      "zivanvuk1@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p39"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-prva-parohija-budvanska": {
+    "parent": "me-sr-mcl-budva-deanery",
+    "name": "First Budva Parish",
+    "seat": "Budva",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p21"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 500 499"
+    ],
+    "emails": [
+      "otacborisradovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p21"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-prva-parohija-cetinjska": {
+    "parent": "me-sr-mcl-cetinje-deanery",
+    "name": "First Cetinje Parish",
+    "seat": "Cetinje",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p1"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 622 545"
+    ],
+    "emails": [
+      "pesikan.igor@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p1"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-prva-parohija-hercegnovska": {
+    "parent": "me-sr-mcl-herceg-novi-deanery",
+    "name": "First Herceg Novi Parish",
+    "seat": "Topla, Herceg Novi",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p33"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 543 901",
+      "+382 68 072 270"
+    ],
+    "emails": [
+      "pantelic.mari3@gmail.com",
+      "zoranmiljanic83@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p33"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-prva-parohija-kotorska": {
+    "parent": "me-sr-mcl-kotor-tivat-deanery",
+    "name": "First Kotor Parish",
+    "seat": "Kotor",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p25"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 574 305"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p25"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-prva-parohija-mainsko-brajicka": {
+    "parent": "me-sr-mcl-budva-deanery",
+    "name": "First Maini and Brajići Parish",
+    "seat": "Podostrog, Budva",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p21"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 461 732"
+    ],
+    "emails": [
+      "andjelko.boricic@gmail.com",
+      "mainsko.brajicka@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p21"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-prva-parohija-podgoricka": {
+    "parent": "me-sr-mcl-podgorica-danilovgrad-deanery",
+    "name": "First Podgorica (Novi Grad) Parish",
+    "seat": "Podgorica",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 022 622"
+    ],
+    "emails": [
+      "borisbbrajovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-prva-parohija-tivatska": {
+    "parent": "me-sr-mcl-kotor-tivat-deanery",
+    "name": "First Tivat Parish",
+    "seat": "Tivat",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p26"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 465 789"
+    ],
+    "emails": [
+      "myriobiblos77@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p26"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-prva-parohija-ulcinjska": {
+    "parent": "me-sr-mcl-bar-deanery",
+    "name": "First Ulcinj Parish",
+    "seat": "Ulcinj",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p18"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 585 498"
+    ],
+    "emails": [
+      "ssmiljic@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p18"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-prva-parohija-zetska": {
+    "parent": "me-sr-mcl-zeta-deanery",
+    "name": "First Zeta Parish",
+    "seat": "Srpska, Zeta",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p7"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 689 343"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p7"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-sedamnaesta-parohija-podgoricka": {
+    "parent": "me-sr-mcl-podgorica-kolasin-deanery",
+    "name": "Seventeenth Podgorica (Rogami and Piperi) Parish",
+    "seat": "Rogami, Podgorica",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p6"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 627 089"
+    ],
+    "emails": [
+      "vanjamilunovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p6"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-sedma-parohija-podgoricka": {
+    "parent": "me-sr-mcl-podgorica-danilovgrad-deanery",
+    "name": "Seventh Podgorica (Zabjelo 1) Parish",
+    "seat": "Podgorica",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 056 986"
+    ],
+    "emails": [
+      "micoknezevic91@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-sesnaesta-parohija-podgoricka": {
+    "parent": "me-sr-mcl-podgorica-danilovgrad-deanery",
+    "name": "Sixteenth Podgorica (Tološi, Lužani and Novo Naselje) Parish",
+    "seat": "Podgorica",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 225 030"
+    ],
+    "emails": [
+      "otacpredrag@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-sesta-barska-parohija": {
+    "parent": "me-sr-mcl-bar-deanery",
+    "name": "Sixth Bar Parish",
+    "seat": "Veliki Pijesak, Bar",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p17"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 083 150"
+    ],
+    "emails": [
+      "jovanpl@t-com.me"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p17"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-sesta-parohija-podgoricka": {
+    "parent": "me-sr-mcl-podgorica-kolasin-deanery",
+    "name": "Sixth Podgorica (Stara Varoš) Parish",
+    "seat": "Podgorica",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p6"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 229 223"
+    ],
+    "emails": [
+      "gojko.perovic@bogoslovija.me"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p6"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-treca-parohija-barska": {
+    "parent": "me-sr-mcl-bar-deanery",
+    "name": "Third Bar Parish",
+    "seat": "Bar",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p17"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 608 451"
+    ],
+    "emails": [
+      "mladen_tomovic@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p17"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-treca-parohija-budvanska": {
+    "parent": "me-sr-mcl-budva-deanery",
+    "name": "Third Budva Parish",
+    "seat": "Budva",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p21"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 323 488"
+    ],
+    "emails": [
+      "aleksandarlekic19@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p21"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-treca-parohija-cetinjska": {
+    "parent": "me-sr-mcl-cetinje-deanery",
+    "name": "Third Cetinje Parish",
+    "seat": "Cetinje",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p1"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 343 204"
+    ],
+    "emails": [
+      "dusan.bigovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p1"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-treca-parohija-hercegnovska": {
+    "parent": "me-sr-mcl-herceg-novi-deanery",
+    "name": "Third Herceg Novi Parish",
+    "seat": "Igalo, Herceg Novi",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p33"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 543 901"
+    ],
+    "emails": [
+      "pantelic.mari3@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p33"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-treca-parohija-kotorska": {
+    "parent": "me-sr-mcl-kotor-tivat-deanery",
+    "name": "Third Kotor Parish",
+    "seat": "Kotor",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p25"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 472 288"
+    ],
+    "emails": [
+      "vojislavmijatovic0@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p25"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-treca-parohija-tivatska": {
+    "parent": "me-sr-mcl-kotor-tivat-deanery",
+    "name": "Third Tivat Parish",
+    "seat": "Tivat",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p26"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 337 353"
+    ],
+    "emails": [
+      "petarzavid@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p26"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-treca-parohija-zetska": {
+    "parent": "me-sr-mcl-zeta-deanery",
+    "name": "Third Zeta Parish",
+    "seat": "Bijelo Polje, Zeta",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p7"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 330 036"
+    ],
+    "emails": [
+      "blazopetrovic1985@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p7"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-treca-podgoricka-parohija": {
+    "parent": "me-sr-mcl-podgorica-danilovgrad-deanery",
+    "name": "Third Podgorica (Momišići and Vranići) Parish",
+    "seat": "Podgorica",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 057 051"
+    ],
+    "emails": [
+      "pejovicnikola@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p11"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-mcl-parish-trinaesta-parohija-podgoricka": {
+    "parent": "me-sr-mcl-podgorica-kolasin-deanery",
+    "name": "Thirteenth Podgorica (Zlatica, Doljani and Murtovina) Parish",
+    "seat": "Doljani, Podgorica",
+    "sources": [
+      "https://mitropolija.com/parohije-2/#p6"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 245 312"
+    ],
+    "emails": [
+      "btapuskovic76@gmail.com"
+    ],
+    "contact_sources": [
+      "https://mitropolija.com/parohije-2/#p6"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "me-sr-mil-church-hram-prepodobne-mati-paraskeve-u-pljevljima": {
     "parent": "me-sr-mil-parish-druga-parohija-pljevaljska",
     "name": "Saint Paraskeva Church",

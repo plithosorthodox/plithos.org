@@ -5378,6 +5378,888 @@
           "note": "Two church sources and the older national press name its responsible priest and place it in the Gornje Polje area. The diocese lists Gornje Polje under the same priest."
         }
       ]
+    },
+    "me-montenegro-littoral-contacts": {
+      "v": 1,
+      "country": "ME",
+      "checked": "2026-12-16",
+      "authority": "https://mitropolija.com/parohije-2/",
+      "counts": {
+        "parish_updates": 87,
+        "deaneries": 8,
+        "unique_public_phones": 85,
+        "unique_public_emails": 84,
+        "parishes_with_contact": 87
+      },
+      "scope": "Full current official eight-deanery parish roster, verified against every existing office ID. Office localities use official main churches or named parish coverage.",
+      "proof": [
+        {
+          "id": "me-sr-mcl-parish-prva-parohija-cetinjska",
+          "source": "https://mitropolija.com/parohije-2/#p1",
+          "roster_line": 3,
+          "contact_roster_lines": [
+            3
+          ],
+          "native_roster_name": "Прва парохија цетињска"
+        },
+        {
+          "id": "me-sr-mcl-parish-druga-parohija-cetinjska",
+          "source": "https://mitropolija.com/parohije-2/#p1",
+          "roster_line": 4,
+          "contact_roster_lines": [
+            4
+          ],
+          "native_roster_name": "Друга парохија цетињска"
+        },
+        {
+          "id": "me-sr-mcl-parish-treca-parohija-cetinjska",
+          "source": "https://mitropolija.com/parohije-2/#p1",
+          "roster_line": 5,
+          "contact_roster_lines": [
+            5
+          ],
+          "native_roster_name": "Трећа парохија цетињска"
+        },
+        {
+          "id": "me-sr-mcl-parish-cetvrta-parohija-cetinjska",
+          "source": "https://mitropolija.com/parohije-2/#p1",
+          "roster_line": 6,
+          "contact_roster_lines": [
+            6
+          ],
+          "native_roster_name": "Четврта парохија цетињска (у њеном саставу и некадашња Парохија љуботинско-грађанска)"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-dobrsko-meteriska",
+          "source": "https://mitropolija.com/parohije-2/#p4",
+          "roster_line": 12,
+          "contact_roster_lines": [
+            5
+          ],
+          "native_roster_name": "3 Парохија добрско-метеришка"
+        },
+        {
+          "id": "me-sr-mcl-parish-peta-parohija-podgoricka",
+          "source": "https://mitropolija.com/parohije-2/#p6",
+          "roster_line": 19,
+          "contact_roster_lines": [
+            19
+          ],
+          "native_roster_name": "Пета парохија подгоричка (Нова Варош)"
+        },
+        {
+          "id": "me-sr-mcl-parish-sesta-parohija-podgoricka",
+          "source": "https://mitropolija.com/parohije-2/#p6",
+          "roster_line": 20,
+          "contact_roster_lines": [
+            20
+          ],
+          "native_roster_name": "Шеста парохија подгоричка (Стара Варош)"
+        },
+        {
+          "id": "me-sr-mcl-parish-deveta-podgoricka-parohija",
+          "source": "https://mitropolija.com/parohije-2/#p6",
+          "roster_line": 21,
+          "contact_roster_lines": [
+            21
+          ],
+          "native_roster_name": "Девета подгоричка парохија (Загорич)"
+        },
+        {
+          "id": "me-sr-mcl-parish-deseta-podgoricka-parohija",
+          "source": "https://mitropolija.com/parohije-2/#p6",
+          "roster_line": 22,
+          "contact_roster_lines": [
+            22
+          ],
+          "native_roster_name": "Десета подгоричка парохија (Стари Аеродром)"
+        },
+        {
+          "id": "me-sr-mcl-parish-jedanaesta-parohija-podgoricka",
+          "source": "https://mitropolija.com/parohije-2/#p6",
+          "roster_line": 23,
+          "contact_roster_lines": [
+            23
+          ],
+          "native_roster_name": "Једанаеста парохија подгоричка (Коник и Врела рибничка)"
+        },
+        {
+          "id": "me-sr-mcl-parish-dvanaesta-parohija-podgoricka",
+          "source": "https://mitropolija.com/parohije-2/#p6",
+          "roster_line": 24,
+          "contact_roster_lines": [
+            24
+          ],
+          "native_roster_name": "Дванаеста парохија подгоричка (Маслине и Какарицка гора)"
+        },
+        {
+          "id": "me-sr-mcl-parish-trinaesta-parohija-podgoricka",
+          "source": "https://mitropolija.com/parohije-2/#p6",
+          "roster_line": 28,
+          "contact_roster_lines": [
+            28
+          ],
+          "native_roster_name": "Тринаеста парохија подгоричка (Златица, Дољани и Муртовина)"
+        },
+        {
+          "id": "me-sr-mcl-parish-sedamnaesta-parohija-podgoricka",
+          "source": "https://mitropolija.com/parohije-2/#p6",
+          "roster_line": 29,
+          "contact_roster_lines": [
+            29
+          ],
+          "native_roster_name": "в) Седамнаеста парохија подгоричка (Рогамско-пиперска – обухвата приградска подгоричка насеља Дукљу, Рогаме, Причеље и цијеле Пипере)"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-kucko-bratonozicka-i-ljevorecka",
+          "source": "https://mitropolija.com/parohije-2/#p8",
+          "roster_line": 31,
+          "contact_roster_lines": [
+            31
+          ],
+          "native_roster_name": "Парохија кучко-братоножићка и љеворечка"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-moracko-rovacka",
+          "source": "https://mitropolija.com/parohije-2/#p9",
+          "roster_line": 33,
+          "contact_roster_lines": [
+            33
+          ],
+          "native_roster_name": "Парохија морачко-ровачка"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-kolasinska",
+          "source": "https://mitropolija.com/parohije-2/#p10",
+          "roster_line": 35,
+          "contact_roster_lines": [
+            35
+          ],
+          "native_roster_name": "Парохија колашинска"
+        },
+        {
+          "id": "me-sr-mcl-parish-druga-parohija-podgoricka",
+          "source": "https://mitropolija.com/parohije-2/#p11",
+          "roster_line": 42,
+          "contact_roster_lines": [
+            42
+          ],
+          "native_roster_name": "Друга парохија подгоричка (Блок 5 и 6)"
+        },
+        {
+          "id": "me-sr-mcl-parish-treca-podgoricka-parohija",
+          "source": "https://mitropolija.com/parohije-2/#p11",
+          "roster_line": 43,
+          "contact_roster_lines": [
+            43
+          ],
+          "native_roster_name": "Трећа подгоричка парохија (Момишићи и Вранићи):"
+        },
+        {
+          "id": "me-sr-mcl-parish-cetvrta-parohija-podgoricka",
+          "source": "https://mitropolija.com/parohije-2/#p11",
+          "roster_line": 44,
+          "contact_roster_lines": [
+            44
+          ],
+          "native_roster_name": "Четврта парохија подгоричка (Крушевац)"
+        },
+        {
+          "id": "me-sr-mcl-parish-sedma-parohija-podgoricka",
+          "source": "https://mitropolija.com/parohije-2/#p11",
+          "roster_line": 45,
+          "contact_roster_lines": [
+            45
+          ],
+          "native_roster_name": "Седма парохија подгоричка (Забјело 1)"
+        },
+        {
+          "id": "me-sr-mcl-parish-osma-parohija-podgoricka",
+          "source": "https://mitropolija.com/parohije-2/#p11",
+          "roster_line": 46,
+          "contact_roster_lines": [
+            46
+          ],
+          "native_roster_name": "Осма парохија подгоричка (Забјело 2 и Зеленика)"
+        },
+        {
+          "id": "me-sr-mcl-parish-prva-parohija-podgoricka",
+          "source": "https://mitropolija.com/parohije-2/#p11",
+          "roster_line": 53,
+          "contact_roster_lines": [
+            53
+          ],
+          "native_roster_name": "Прва парохија подгоричка (Нови град)"
+        },
+        {
+          "id": "me-sr-mcl-parish-osamnaesta-parohija-podgoricka",
+          "source": "https://mitropolija.com/parohije-2/#p11",
+          "roster_line": 56,
+          "contact_roster_lines": [
+            56
+          ],
+          "native_roster_name": "Осамнаеста парохија подгоричка (Преко Мораче)"
+        },
+        {
+          "id": "me-sr-mcl-parish-sesnaesta-parohija-podgoricka",
+          "source": "https://mitropolija.com/parohije-2/#p11",
+          "roster_line": 58,
+          "contact_roster_lines": [
+            58
+          ],
+          "native_roster_name": "Шеснаеста парохија подгоричка (Толоши, Лужани и Ново насеље)"
+        },
+        {
+          "id": "me-sr-mcl-parish-devetnaesta-parohija-podgoricka",
+          "source": "https://mitropolija.com/parohije-2/#p11",
+          "roster_line": 59,
+          "contact_roster_lines": [
+            59
+          ],
+          "native_roster_name": "Деветнаеста парохија подгоричка (Мареза, Веље брдо и Врањске њиве – парохији је причислен и храм Рождества Богородице – Зорска црква у селу Грбе)"
+        },
+        {
+          "id": "me-sr-mcl-parish-cetrnaesta-parohija-podgoricka",
+          "source": "https://mitropolija.com/parohije-2/#p11",
+          "roster_line": 61,
+          "contact_roster_lines": [
+            61
+          ],
+          "native_roster_name": "Четрнаеста парохија подгоричка (Горња Горица)"
+        },
+        {
+          "id": "me-sr-mcl-parish-petnaesta-parohija-podgoricka",
+          "source": "https://mitropolija.com/parohije-2/#p11",
+          "roster_line": 62,
+          "contact_roster_lines": [
+            62
+          ],
+          "native_roster_name": "Петнаеста парохија подгоричка (Доња Горица)"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-danilovgradska",
+          "source": "https://mitropolija.com/parohije-2/#p13",
+          "roster_line": 65,
+          "contact_roster_lines": [
+            65
+          ],
+          "native_roster_name": "Парохија даниловградска"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-jelenacko-podostroska",
+          "source": "https://mitropolija.com/parohije-2/#p13",
+          "roster_line": 68,
+          "contact_roster_lines": [
+            68
+          ],
+          "native_roster_name": "Парохија јеленачко-подострошка"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-spusko-martinicka",
+          "source": "https://mitropolija.com/parohije-2/#p14",
+          "roster_line": 70,
+          "contact_roster_lines": [
+            70
+          ],
+          "native_roster_name": "Парохија спушко-мартинићка"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-komansko-bandicka-zagaracka-i-zagredska",
+          "source": "https://mitropolija.com/parohije-2/#p15",
+          "roster_line": 72,
+          "contact_roster_lines": [
+            72
+          ],
+          "native_roster_name": "Парохија команско-бандићка, загарачка и загредска"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-pjesivacka",
+          "source": "https://mitropolija.com/parohije-2/#p16",
+          "roster_line": 74,
+          "contact_roster_lines": [
+            74
+          ],
+          "native_roster_name": "Парохија пјешивачка"
+        },
+        {
+          "id": "me-sr-mcl-parish-prva-parohija-zetska",
+          "source": "https://mitropolija.com/parohije-2/#p7",
+          "roster_line": 79,
+          "contact_roster_lines": [
+            79
+          ],
+          "native_roster_name": "а) Прва парохија зетска (Дахна, Дајбабе, Ботун, Српска, Митровићи, Љајковићи, Махала)"
+        },
+        {
+          "id": "me-sr-mcl-parish-druga-parohija-zetska",
+          "source": "https://mitropolija.com/parohije-2/#p7",
+          "roster_line": 82,
+          "contact_roster_lines": [
+            82
+          ],
+          "native_roster_name": "Друга парохија зетска (Голубовци, Балабани)"
+        },
+        {
+          "id": "me-sr-mcl-parish-treca-parohija-zetska",
+          "source": "https://mitropolija.com/parohije-2/#p7",
+          "roster_line": 83,
+          "contact_roster_lines": [
+            83
+          ],
+          "native_roster_name": "в) Трећа парохија зетска (Мојановићи и Мојански Крст, Горичани, Бијело Поље, Бистрице, Бериславци)"
+        },
+        {
+          "id": "me-sr-mcl-parish-cetvrta-parohija-zetska",
+          "source": "https://mitropolija.com/parohije-2/#p7",
+          "roster_line": 84,
+          "contact_roster_lines": [
+            84
+          ],
+          "native_roster_name": "г) Четврта парохија зетска (Матагужи, Врањ, Тузи, Подхум, Владна, Куће Ракића, Диноша, Сукурућ, Миљеш, Цијевна, Балијаче и дио Врела Рибничких)"
+        },
+        {
+          "id": "me-sr-mcl-parish-peta-parohija-zetska",
+          "source": "https://mitropolija.com/parohije-2/#p7",
+          "roster_line": 85,
+          "contact_roster_lines": [
+            85
+          ],
+          "native_roster_name": "д) Пета парохија зетска (Грбавци, Лекићи, Вуковци, Понари, Жабљак Црнојевића, Шушуња, Гостиљ, Курило, Врањина)"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-rijecka",
+          "source": "https://mitropolija.com/parohije-2/#p2",
+          "roster_line": 87,
+          "contact_roster_lines": [
+            87
+          ],
+          "native_roster_name": "Парохија ријечка"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-ljeskopoljska-i-ljesanske-nahije",
+          "source": "https://mitropolija.com/parohije-2/#p12",
+          "roster_line": 90,
+          "contact_roster_lines": [
+            90
+          ],
+          "native_roster_name": "Парохија љешкопољска и љешанске нахије"
+        },
+        {
+          "id": "me-sr-mcl-parish-druga-parohija-barska",
+          "source": "https://mitropolija.com/parohije-2/#p17",
+          "roster_line": 96,
+          "contact_roster_lines": [
+            96
+          ],
+          "native_roster_name": "Друга парохија барска (центар града испод булевара)"
+        },
+        {
+          "id": "me-sr-mcl-parish-treca-parohija-barska",
+          "source": "https://mitropolija.com/parohije-2/#p17",
+          "roster_line": 97,
+          "contact_roster_lines": [
+            97
+          ],
+          "native_roster_name": "Трећа парохија барска (центар града изнад булевара до пруге)"
+        },
+        {
+          "id": "me-sr-mcl-parish-peta-parohija-barska",
+          "source": "https://mitropolija.com/parohije-2/#p17",
+          "roster_line": 98,
+          "contact_roster_lines": [
+            98
+          ],
+          "native_roster_name": "Пета парохија барска (Шушањ и Илино)"
+        },
+        {
+          "id": "me-sr-mcl-parish-prva-barska-parohija",
+          "source": "https://mitropolija.com/parohije-2/#p17",
+          "roster_line": 101,
+          "contact_roster_lines": [
+            101
+          ],
+          "native_roster_name": "Прва барска парохија (Бјелиши изнад пруге и насеља изнад магистрале Бар-Улцињ)"
+        },
+        {
+          "id": "me-sr-mcl-parish-cetvrta-barska-parohija",
+          "source": "https://mitropolija.com/parohije-2/#p17",
+          "roster_line": 102,
+          "contact_roster_lines": [
+            102
+          ],
+          "native_roster_name": "Четврта барска парохија (Испод магистрале Бар-Улцињ, од пруге до Ћафе)"
+        },
+        {
+          "id": "me-sr-mcl-parish-sesta-barska-parohija",
+          "source": "https://mitropolija.com/parohije-2/#p17",
+          "roster_line": 104,
+          "contact_roster_lines": [
+            104
+          ],
+          "native_roster_name": "Шеста барска парохија (Изнад магистрале од Рикавца до Пречисте Крајинске и испод магистрале од Ћафе до задњег тунела према Улцињу и у граду од Македонске улице до жељезничке и Луке Бар укључујићи Поље) – парохији припада и црква Пресвете Тројице на Румији"
+        },
+        {
+          "id": "me-sr-mcl-parish-prva-parohija-ulcinjska",
+          "source": "https://mitropolija.com/parohije-2/#p18",
+          "roster_line": 107,
+          "contact_roster_lines": [
+            107
+          ],
+          "native_roster_name": "Прва парохија улцињска (западни дио града Улциња са приградским западним мјестима са насељима Пристан, Лиман, Метеризе, Нова Махала и Бијела Гора са Тотошима)"
+        },
+        {
+          "id": "me-sr-mcl-parish-druga-parohija-ulcinjska",
+          "source": "https://mitropolija.com/parohije-2/#p18",
+          "roster_line": 108,
+          "contact_roster_lines": [
+            108
+          ],
+          "native_roster_name": "Друга парохија улцињска (источни дио града са приградским насељима: Пињеш, Мераја, Ђеране, Кодре, Штој и села: Пистула, Зогање, Бриска Гора и Дарза)"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-crmnicka",
+          "source": "https://mitropolija.com/parohije-2/#p20",
+          "roster_line": 110,
+          "contact_roster_lines": [
+            110
+          ],
+          "native_roster_name": "Парохија црмничка"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-spicansko-misicka",
+          "source": "https://mitropolija.com/parohije-2/#p19",
+          "roster_line": 112,
+          "contact_roster_lines": [
+            112
+          ],
+          "native_roster_name": "Парохија спичанско-мишићка"
+        },
+        {
+          "id": "me-sr-mcl-parish-prva-parohija-budvanska",
+          "source": "https://mitropolija.com/parohije-2/#p21",
+          "roster_line": 118,
+          "contact_roster_lines": [
+            118
+          ],
+          "native_roster_name": "Прва парохија будванска"
+        },
+        {
+          "id": "me-sr-mcl-parish-druga-parohija-budvanska",
+          "source": "https://mitropolija.com/parohije-2/#p21",
+          "roster_line": 119,
+          "contact_roster_lines": [
+            119
+          ],
+          "native_roster_name": "Друга парохија будванска"
+        },
+        {
+          "id": "me-sr-mcl-parish-treca-parohija-budvanska",
+          "source": "https://mitropolija.com/parohije-2/#p21",
+          "roster_line": 120,
+          "contact_roster_lines": [
+            120
+          ],
+          "native_roster_name": "Трећа парохија будванска"
+        },
+        {
+          "id": "me-sr-mcl-parish-prva-parohija-mainsko-brajicka",
+          "source": "https://mitropolija.com/parohije-2/#p21",
+          "roster_line": 123,
+          "contact_roster_lines": [
+            123
+          ],
+          "native_roster_name": "Прва парохија маинско-брајићка"
+        },
+        {
+          "id": "me-sr-mcl-parish-druga-parohija-mainsko-brajicka",
+          "source": "https://mitropolija.com/parohije-2/#p21",
+          "roster_line": 124,
+          "contact_roster_lines": [
+            124
+          ],
+          "native_roster_name": "Друга парохија маинско-брајићка (градска насеља Розино, Дубовица, Лазе, дио Маина, Брајићи и Побори)"
+        },
+        {
+          "id": "me-sr-mcl-parish-cetvrta-parohija-budvanska",
+          "source": "https://mitropolija.com/parohije-2/#p21",
+          "roster_line": 125,
+          "contact_roster_lines": [
+            123,
+            124
+          ],
+          "native_roster_name": "Четврта парохија будванска"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-petrovacka",
+          "source": "https://mitropolija.com/parohije-2/#p22",
+          "roster_line": 127,
+          "contact_roster_lines": [
+            127
+          ],
+          "native_roster_name": "Парохија петровачка"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-pastrovsko-tudorovicka",
+          "source": "https://mitropolija.com/parohije-2/#p23",
+          "roster_line": 129,
+          "contact_roster_lines": [
+            129
+          ],
+          "native_roster_name": "Парохија паштровско-тудоровићка"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-becicka",
+          "source": "https://mitropolija.com/parohije-2/#p24",
+          "roster_line": 131,
+          "contact_roster_lines": [
+            131
+          ],
+          "native_roster_name": "Парохија бечићка"
+        },
+        {
+          "id": "me-sr-mcl-parish-prva-parohija-kotorska",
+          "source": "https://mitropolija.com/parohije-2/#p25",
+          "roster_line": 138,
+          "contact_roster_lines": [
+            138
+          ],
+          "native_roster_name": "Прва парохија которска"
+        },
+        {
+          "id": "me-sr-mcl-parish-druga-parohija-kotorska",
+          "source": "https://mitropolija.com/parohije-2/#p25",
+          "roster_line": 139,
+          "contact_roster_lines": [
+            139
+          ],
+          "native_roster_name": "Друга парохија которска"
+        },
+        {
+          "id": "me-sr-mcl-parish-treca-parohija-kotorska",
+          "source": "https://mitropolija.com/parohije-2/#p25",
+          "roster_line": 140,
+          "contact_roster_lines": [
+            140
+          ],
+          "native_roster_name": "Трећа парохија которска"
+        },
+        {
+          "id": "me-sr-mcl-parish-cetvrta-parohija-kotorska",
+          "source": "https://mitropolija.com/parohije-2/#p25",
+          "roster_line": 141,
+          "contact_roster_lines": [
+            141
+          ],
+          "native_roster_name": "Четврта парохија которска"
+        },
+        {
+          "id": "me-sr-mcl-parish-prva-parohija-tivatska",
+          "source": "https://mitropolija.com/parohije-2/#p26",
+          "roster_line": 145,
+          "contact_roster_lines": [
+            145
+          ],
+          "native_roster_name": "Прва парохија тиватска"
+        },
+        {
+          "id": "me-sr-mcl-parish-druga-parohija-tivatska",
+          "source": "https://mitropolija.com/parohije-2/#p26",
+          "roster_line": 146,
+          "contact_roster_lines": [
+            146
+          ],
+          "native_roster_name": "Друга парохија тиватска"
+        },
+        {
+          "id": "me-sr-mcl-parish-treca-parohija-tivatska",
+          "source": "https://mitropolija.com/parohije-2/#p26",
+          "roster_line": 147,
+          "contact_roster_lines": [
+            147
+          ],
+          "native_roster_name": "Трећа парохија тиватска"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-lastvanska",
+          "source": "https://mitropolija.com/parohije-2/#p27",
+          "roster_line": 149,
+          "contact_roster_lines": [
+            149
+          ],
+          "native_roster_name": "Парохија ластванска"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-donjogrbaljska",
+          "source": "https://mitropolija.com/parohije-2/#p27",
+          "roster_line": 150,
+          "contact_roster_lines": [
+            150
+          ],
+          "native_roster_name": "Парохија доњогрбаљска"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-gornjogrbaljska",
+          "source": "https://mitropolija.com/parohije-2/#p27",
+          "roster_line": 151,
+          "contact_roster_lines": [
+            151
+          ],
+          "native_roster_name": "Парохија горњогрбаљска"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-oraovacko-peraska",
+          "source": "https://mitropolija.com/parohije-2/#p28",
+          "roster_line": 153,
+          "contact_roster_lines": [
+            153
+          ],
+          "native_roster_name": "Парохија ораовачко-перашка"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-risanska",
+          "source": "https://mitropolija.com/parohije-2/#p29",
+          "roster_line": 155,
+          "contact_roster_lines": [
+            155
+          ],
+          "native_roster_name": "Парохија рисанска"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-krivosijska",
+          "source": "https://mitropolija.com/parohije-2/#p29",
+          "roster_line": 156,
+          "contact_roster_lines": [
+            156
+          ],
+          "native_roster_name": "Парохија кривошијска"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-morinjska",
+          "source": "https://mitropolija.com/parohije-2/#p30",
+          "roster_line": 158,
+          "contact_roster_lines": [
+            158
+          ],
+          "native_roster_name": "Парохија морињска"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-krtoljska",
+          "source": "https://mitropolija.com/parohije-2/#p31",
+          "roster_line": 161,
+          "contact_roster_lines": [
+            161
+          ],
+          "native_roster_name": "Парохија кртољска"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-lusticka",
+          "source": "https://mitropolija.com/parohije-2/#p32",
+          "roster_line": 163,
+          "contact_roster_lines": [
+            163
+          ],
+          "native_roster_name": "Парохија луштичка"
+        },
+        {
+          "id": "me-sr-mcl-parish-prva-parohija-hercegnovska",
+          "source": "https://mitropolija.com/parohije-2/#p33",
+          "roster_line": 169,
+          "contact_roster_lines": [
+            170,
+            171
+          ],
+          "native_roster_name": "Прва парохија херцегновска"
+        },
+        {
+          "id": "me-sr-mcl-parish-treca-parohija-hercegnovska",
+          "source": "https://mitropolija.com/parohije-2/#p33",
+          "roster_line": 170,
+          "contact_roster_lines": [
+            170
+          ],
+          "native_roster_name": "Трећа парохија херцегновска (обухвата дио Игала и већи дио херцегновског залеђа)"
+        },
+        {
+          "id": "me-sr-mcl-parish-peta-parohija-hercegnovska",
+          "source": "https://mitropolija.com/parohije-2/#p33",
+          "roster_line": 171,
+          "contact_roster_lines": [
+            171
+          ],
+          "native_roster_name": "Пета парохија херцегновска (обухвата дио Игала и села Мокрине и Камено у херцегновском залеђу)"
+        },
+        {
+          "id": "me-sr-mcl-parish-druga-parohija-hercegnovska",
+          "source": "https://mitropolija.com/parohije-2/#p33",
+          "roster_line": 176,
+          "contact_roster_lines": [
+            176
+          ],
+          "native_roster_name": "Друга парохија херцегновска"
+        },
+        {
+          "id": "me-sr-mcl-parish-cetvrta-parohija-hercegnovska",
+          "source": "https://mitropolija.com/parohije-2/#p33",
+          "roster_line": 177,
+          "contact_roster_lines": [
+            177
+          ],
+          "native_roster_name": "Четврта парохија херцегновска (припадају јој и храмови Светог праведног Теодора Ушакова на градском гробљу и манастирски храм Светога Саве на Савини) "
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-podjansko-sasovicka",
+          "source": "https://mitropolija.com/parohije-2/#p34",
+          "roster_line": 179,
+          "contact_roster_lines": [
+            179
+          ],
+          "native_roster_name": "Парохија пођанско-сасовићка"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-kucanska",
+          "source": "https://mitropolija.com/parohije-2/#p35",
+          "roster_line": 181,
+          "contact_roster_lines": [
+            181
+          ],
+          "native_roster_name": "Парохија кућанска"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-kumborska",
+          "source": "https://mitropolija.com/parohije-2/#p36",
+          "roster_line": 183,
+          "contact_roster_lines": [
+            183
+          ],
+          "native_roster_name": "Парохија кумборска"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-djenovicka",
+          "source": "https://mitropolija.com/parohije-2/#p37",
+          "roster_line": 185,
+          "contact_roster_lines": [
+            185
+          ],
+          "native_roster_name": "Парохија ђеновићка"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-baosicka",
+          "source": "https://mitropolija.com/parohije-2/#p38",
+          "roster_line": 187,
+          "contact_roster_lines": [
+            187
+          ],
+          "native_roster_name": "Парохија баошићка"
+        },
+        {
+          "id": "me-sr-mcl-parish-prva-parohija-bijeljska",
+          "source": "https://mitropolija.com/parohije-2/#p39",
+          "roster_line": 190,
+          "contact_roster_lines": [
+            190
+          ],
+          "native_roster_name": "Прва парохија бијељскa"
+        },
+        {
+          "id": "me-sr-mcl-parish-druga-parohija-bijeljska",
+          "source": "https://mitropolija.com/parohije-2/#p39",
+          "roster_line": 191,
+          "contact_roster_lines": [
+            191
+          ],
+          "native_roster_name": "Друга парохија бијељска"
+        },
+        {
+          "id": "me-sr-mcl-parish-parohija-josicka",
+          "source": "https://mitropolija.com/parohije-2/#p40",
+          "roster_line": 193,
+          "contact_roster_lines": [
+            193
+          ],
+          "native_roster_name": "Парохија јошичка"
+        }
+      ],
+      "decisions": [
+        {
+          "subject": "Dobrsko and Meterizi",
+          "reason": "The roster lists the Third Cetinje parish priest as serving Dobrsko and Meterizi, linked by name to his direct contact."
+        },
+        {
+          "subject": "Fourth Budva",
+          "reason": "The roster assigns this parish to the two Maini-Brajići priests. Both lines are kept and the contacts are attributed to the confirmed shared clergy."
+        },
+        {
+          "subject": "First Herceg Novi",
+          "reason": "The roster assigns two named priests who also serve Third and Fifth Herceg Novi. Their public parish lines are shared here."
+        },
+        {
+          "subject": "Katunska Nahija",
+          "reason": "Umbrella roster heading without individual named administrative parish units. No new generic parish is created."
+        },
+        {
+          "subject": "Budva deanery",
+          "reason": "Geographic locality indicates the municipality. The published dean is based at Bečići parish."
+        },
+        {
+          "subject": "Herceg Novi deanery",
+          "reason": "Dean's public parish contact is used. Its jurisdictions exclude Ubli and Luštica, which are explicitly assigned to the Kotor-Tivat deanery."
+        },
+        {
+          "subject": "Archangel Michael Church in Old Herceg Novi",
+          "reason": "Venue work should use valid institutional email printed in the roster body. The first mailto link silently drops its @ character."
+        },
+        {
+          "subject": "Standalone websites",
+          "reason": "Shared roster URLs are contact and authority sources. Parish-managed websites require individual verification and belong in the venue follow-up."
+        }
+      ]
+    },
+    "me-montenegro-littoral-venues": {
+      "v": 1,
+      "country": "ME",
+      "checked": "2026-12-16",
+      "scope": "Fifty-five physical sites named by the current Metropolitanate of Montenegro and the Littoral roster, plus four independently confirmed omissions. Parish office IDs are separate.",
+      "counts": {
+        "venue_updates": 55,
+        "venue_additions": 4,
+        "unique_public_phones": 42,
+        "unique_public_emails": 46,
+        "verified_local_church_sites": 5
+      },
+      "notes": [
+        {
+          "subject": "Local church websites",
+          "note": "Church-specific pages operated by the parish or parish municipality qualify. Shared metropolitan parish roster anchors remain authority and contact sources."
+        },
+        {
+          "subject": "Resurrection Cathedral Podgorica",
+          "note": "Retained the current diocesan public line and email. The cathedral's own website returns an expired certificate on normal HTTPS; its HTTP URL redirects to the same broken HTTPS. Omitted own site pending restoration."
+        },
+        {
+          "subject": "Saint Jovan Vladimir in Bar",
+          "note": "The own cathedral site publishes current telephone, email and address in its homepage footer. These were selected over different older diocesan roster lines. The cathedral site also names it explicitly as the Bar cathedral."
+        },
+        {
+          "subject": "Kotor Saint Nicholas",
+          "note": "The Kotor church municipality site gives the office's numbered address. The church is on Trg Svetog Luke. Their respective addresses are not conflated."
+        },
+        {
+          "subject": "Herceg Novi Holy Archangel Michael",
+          "note": "The roster renders the correct arhangel.novi@gmail.com address in the text, even though its encoded mailto lacks @. Retains the second valid institutional email and phone."
+        },
+        {
+          "subject": "Parish principal church designations",
+          "note": "Inherited Cathedral ranks were retained where the official roster says saborni hram. Bar and Kotor Saint Nicholas additionally use their own published cathedral designations."
+        },
+        {
+          "subject": "Ćipur and the Old Cetinje Cemetery",
+          "note": "The 2026 diocese expressly lists both as distinct from Vlaška Church. Christmas and Easter schedules corroborate Ćipur. A public 2020 liturgy directly demonstrates active use at the cemetery church."
+        },
+        {
+          "subject": "Pastoral boundaries",
+          "note": "Parish affiliation is applied where an exact parish is named. Shared and multiple-parish city venues sit under the correct deanery without duplicating the church."
+        }
+      ]
     }
   }
 }

@@ -223,21 +223,39 @@ RU_ROWS = [
 
 ROWS = {EP_PARENT: EP_ROWS, RU_PARENT: RU_ROWS}
 EXPECTED = {EP_PARENT: 24, RU_PARENT: 2}
-EXPECTED_SUMMARY = {
-    "by_parent": dict(EXPECTED),
-    "by_rank": {"Chapel": 1, "Church": 13, "Community": 10, "Parish": 2},
-    "total": 26,
-    "contact_bodies": 2,
-    "email_bodies": 1,
-    "phone_bodies": 2,
-    "public_email_values": 1,
-    "public_phone_values": 2,
-    "body_owned_sites": 0,
-    "address_bodies": 26,
-    "service_bodies": 1,
-}
+EXPECTED_SUMMARY = {'by_parent': {'ep-singapore': 24, 'russia': 2},
+ 'by_rank': {'Chapel': 1, 'Church': 13, 'Community': 10, 'Parish': 2},
+ 'total': 26,
+ 'contact_bodies': 2,
+ 'email_bodies': 1,
+ 'phone_bodies': 2,
+ 'public_email_values': 1,
+ 'public_phone_values': 2,
+ 'body_owned_sites': 1,
+ 'address_bodies': 26,
+ 'service_bodies': 1}
 ALLOWED_RANKS = {"Church", "Chapel", "Community", "Parish"}
 FORBIDDEN = ("\u2013", "\u2014", "\u2018", "\u2019", "\u201c", "\u201d", "\ufffd")
+
+PARISH_REVIEW = {'in-ep-kolkata-prophet-elias-cemetery-chapel': {'address': ['Greek Cemetery, 105 Maulana Abul '
+                                                             'Kalam Azad Sarani',
+                                                             'Phoolbagan, Kolkata 700054, West '
+                                                             'Bengal, India'],
+                                                 'sources': ['https://ec-patr.org/entities/iera-mitropoli-sigkapoyris/',
+                                                             'https://omsgsa.org/cv-bio-template',
+                                                             'https://www.kmcgov.in/KMCPortal/downloads/Graded_List_04_08_2022.pdf#page=16'],
+                                                 'checked': '2026-12-16'},
+ 'in-ru-chandrapur-holy-trinity': {'site': 'https://orthodoxindia.ru/',
+                                   'sources': ['https://orthodoxindia.ru/',
+                                               'https://orthodoxindia.ru/house_temple',
+                                               'https://mospat.ru/en/news/92559/'],
+                                   'checked': '2026-12-16'}}
+_rows_by_id = {row["id"]: row for rows in ROWS.values() for row in rows}
+if PARISH_REVIEW.keys() - _rows_by_id.keys():
+    raise ValueError("Parish review references unknown locations")
+for _id, _update in PARISH_REVIEW.items():
+    _rows_by_id[_id].update(_update)
+
 
 ALL_ROWS = [row for rows in ROWS.values() for row in rows]
 ENGLISH_NAMES = {row["id"]: row["name"] for row in ALL_ROWS}

@@ -20,6 +20,7 @@ from pathlib import Path
 
 
 CHECKED = "2026-11-28"
+REVIEWED = "2026-12-16"
 ROOT = Path(__file__).resolve().parent.parent
 LEDGER = (
     ROOT / "tools" / "directory_candidates" /
@@ -260,34 +261,157 @@ ROWS = {
     ],
 }
 
+PARISH_REVIEW = {'pk-ru-islamabad-protection-embassy': {'address': ['Embassy of the Russian Federation',
+                                                    'Khayaban-e-Suhrawardy, Ramna-4, Diplomatic '
+                                                    'Enclave',
+                                                    'Islamabad 44000, Pakistan'],
+                                        'sources': ['https://mospat.ru/en/news/94639/',
+                                                    'https://mofa.gov.pk/list-of-foregin-mission',
+                                                    'https://www.kdmid.ru/docs/pakistan/russian-consular-offices/'],
+                                        'checked': '2026-12-16'},
+ 'pk-ru-islamabad-nativity-theotokos': {'parent': 'pk-ru-orthodox-mission',
+                                        'emails': ['notoc@orthodox.pk'],
+                                        'contact_sources': ['https://www.orthodox.pk/en/parishes/nativity-of-the-theotokos-orthodox-church-islamabad',
+                                                            'https://www.orthodox.pk/en/contacts'],
+                                        'contact_checked': '2026-12-16',
+                                        'checked': '2026-12-16',
+                                        'sources': ['https://www.orthodox.pk/en/parishes/nativity-of-the-theotokos-orthodox-church-islamabad',
+                                                    'https://sinmis.ru/38388-2/']},
+ 'pk-ru-lahore-peter-paul': {'parent': 'pk-ru-orthodox-mission',
+                             'emails': ['stsppoc@orthodox.pk'],
+                             'contact_sources': ['https://www.orthodox.pk/en/parishes/saints-peter-and-paul-orthodox-church-lahore',
+                                                 'https://www.orthodox.pk/en/contacts'],
+                             'contact_checked': '2026-12-16',
+                             'checked': '2026-12-16',
+                             'sources': ['https://www.orthodox.pk/en/parishes/saints-peter-and-paul-orthodox-church-lahore',
+                                         'https://mospat.ru/en/news/91603/'],
+                             'phones': ['+923272762767'],
+                             'address': ['House No. E-1460, Street No. 3, Mariam Nishat Colony',
+                                         'Lahore Cantt., Lahore 54810, Pakistan']},
+ 'pk-ru-faisalabad-saint-nicholas': {'rank': 'Parish',
+                                     'name': 'Saint Nicholas the Wonderworker Orthodox Church in '
+                                             'Faisalabad',
+                                     'parent': 'pk-ru-orthodox-mission',
+                                     'emails': ['snwoc@orthodox.pk'],
+                                     'contact_sources': ['https://www.orthodox.pk/en/parishes/saint-nicholas-the-wonderworker-orthodox-church-faisalabad',
+                                                         'https://www.orthodox.pk/en/contacts'],
+                                     'contact_checked': '2026-12-16',
+                                     'checked': '2026-12-16',
+                                     'sources': ['https://www.orthodox.pk/en/parishes/saint-nicholas-the-wonderworker-orthodox-church-faisalabad',
+                                                 'https://mospat.ru/ru/news/93891/'],
+                                     'phones': ['+923272762767'],
+                                     'address': ['Chanchal Singh Wala, Faisalabad 03801, '
+                                                 'Pakistan']},
+ 'pk-ru-hyderabad-community': {'rank': 'Parish',
+                               'name': 'Our Lady of Kazan Orthodox Church in Hyderabad',
+                               'local': 'Our Lady of Kazan Orthodox Church, Hyderabad',
+                               'dedication': 'The Kazan Icon of the Mother of God',
+                               'parent': 'pk-ru-orthodox-mission',
+                               'emails': ['olkoc@orthodox.pk'],
+                               'contact_sources': ['https://www.orthodox.pk/en/parishes/our-lady-of-kazan-orthodox-church-hyderabad',
+                                                   'https://www.orthodox.pk/en/contacts'],
+                               'contact_checked': '2026-12-16',
+                               'checked': '2026-12-16',
+                               'sources': ['https://www.orthodox.pk/en/parishes/our-lady-of-kazan-orthodox-church-hyderabad',
+                                           'https://mospat.ru/ru/news/93135/'],
+                               'address': ['Hyderabad, Sindh, Pakistan']},
+ 'pk-ep-wazirabad-annunciation': {'site': None, 'checked': '2026-12-16'}}
+_rows_by_id = {row["id"]: row for rows in ROWS.values() for row in rows}
+if PARISH_REVIEW.keys() - _rows_by_id.keys():
+    raise ValueError("Parish review references unknown locations")
+for _id, _update in PARISH_REVIEW.items():
+    _rows_by_id[_id].update(_update)
+
+# Put the mission office before its parish rows.
+ROWS["russia"][0:0] = [{'id': 'pk-ru-orthodox-mission',
+  'parent': 'russia',
+  'country': 'PK',
+  'kind': 'parish',
+  'rank': 'Mission',
+  'seat': 'Lahore',
+  'name': 'Russian Orthodox Mission in Pakistan',
+  'local': 'Orthodox Community of the Moscow Patriarchate in Pakistan',
+  'site': 'https://www.orthodox.pk/en',
+  'emails': ['info@orthodox.pk'],
+  'phones': ['+923073366767'],
+  'sources': ['https://www.orthodox.pk/en/about',
+              'https://www.orthodox.pk/en/parishes',
+              'https://www.orthodox.pk/en/leadership'],
+  'contact_sources': ['https://www.orthodox.pk/en/contacts'],
+  'contact_checked': '2026-12-16',
+  'checked': '2026-12-16'},
+ {'id': 'pk-ru-mian-channu-saint-john',
+  'country': 'PK',
+  'kind': 'parish',
+  'rank': 'Parish',
+  'seat': 'Mian Channu',
+  'name': 'Saint John of Shanghai and San Francisco Orthodox Church in Mian Channu',
+  'local': 'Saint John of Shanghai and San Francisco Orthodox Church, Mian Channu',
+  'dedication': 'Saint John of Shanghai and San Francisco',
+  'parent': 'pk-ru-orthodox-mission',
+  'emails': ['sjssfoc@orthodox.pk'],
+  'contact_sources': ['https://www.orthodox.pk/en/parishes/saint-john-of-shanghai-and-san-francisco-orthodox-church-mian-channu',
+                      'https://www.orthodox.pk/en/contacts'],
+  'contact_checked': '2026-12-16',
+  'checked': '2026-12-16',
+  'sources': ['https://www.orthodox.pk/en/parishes/saint-john-of-shanghai-and-san-francisco-orthodox-church-mian-channu',
+              'https://www.tomskeparhia.ru/newses/mitropolia/?id=2194']},
+ {'id': 'np-ru-kathmandu-multiplier-of-wheat',
+  'parent': 'russia',
+  'country': 'NP',
+  'kind': 'parish',
+  'rank': 'Embassy Church',
+  'seat': 'Kathmandu',
+  'name': 'Parish of the Multiplier of Wheat Icon of the Mother of God in Kathmandu',
+  'local': 'Приход иконы Божией Матери «Спорительница хлебов» в Катманду',
+  'dedication': 'The Multiplier of Wheat Icon of the Mother of God',
+  'address': ['Residential compound of the Embassy of the Russian Federation',
+              'Baluwatar, Kathmandu, Nepal'],
+  'sources': ['https://mospat.ru/ru/news/58424/',
+              'https://t.me/rusposnepal/1425',
+              'https://www.pravenc.ru/text/2565038.html'],
+  'checked': '2026-12-16'},
+ {'id': 'bd-ru-dhaka-embassy-prayer-room',
+  'parent': 'russia',
+  'country': 'BD',
+  'kind': 'parish',
+  'rank': 'Chapel',
+  'seat': 'Dhaka',
+  'name': 'Orthodox Prayer Room at the Russian Embassy in Dhaka',
+  'local': 'Православная молельная комната при Посольстве России в Дакке',
+  'address': ['Embassy of the Russian Federation, House NE(J) 9, Road 79',
+              'Gulshan-2, Dhaka 1212, Bangladesh'],
+  'sources': ['https://t.me/rusembbd/11181',
+              'https://t.me/rusembbd/10371',
+              'https://bangladesh.mid.ru/upload/iblock/f92/lun198qpmk1i8v7329nh8oeqp0s10kqx.pdf#page=71'],
+  'checked': '2026-12-16'}]
+
+
 ALL_ROWS = [row for rows in ROWS.values() for row in rows]
 ENGLISH_NAMES = {row["id"]: row["name"] for row in ALL_ROWS}
 ENGLISH_SEATS = {row["seat"]: row["seat"] for row in ALL_ROWS}
 
 EXPECTED = {
     "ep-singapore": 1,
-    "russia": 12,
+    "russia": 16,
     "ru-australia-and-new-zealand-rocor": 4,
 }
-EXPECTED_SUMMARY = {
-    "by_country": {"LK": 7, "PK": 10},
-    "by_parent": {
-        "ep-singapore": 1,
-        "lk-ru-mission": 6,
-        "ru-australia-and-new-zealand-rocor": 4,
-        "russia": 6,
-    },
-    "total": 17,
-    "contact_bodies": 5,
-    "email_bodies": 5,
-    "phone_bodies": 4,
-    "public_email_values": 9,
-    "public_phone_values": 4,
-    "body_owned_sites": 2,
-    "address_bodies": 3,
-}
+EXPECTED_SUMMARY = {'by_country': {'BD': 1, 'LK': 7, 'NP': 1, 'PK': 12},
+ 'by_parent': {'ep-singapore': 1,
+               'lk-ru-mission': 6,
+               'pk-ru-orthodox-mission': 5,
+               'ru-australia-and-new-zealand-rocor': 4,
+               'russia': 5},
+ 'total': 21,
+ 'contact_bodies': 11,
+ 'email_bodies': 11,
+ 'phone_bodies': 7,
+ 'public_email_values': 15,
+ 'public_phone_values': 7,
+ 'body_owned_sites': 2,
+ 'address_bodies': 8}
 ALLOWED_RANKS = {
-    "Church", "Embassy Church", "Mission", "Mission Parish",
+    "Chapel", "Church", "Embassy Church", "Mission", "Mission Parish",
     "Mission Station", "Orthodox Community", "Parish",
     "Worship Community",
 }
@@ -312,7 +436,7 @@ def clean(source):
     row = {key: value for key, value in source.items()
            if value not in (None, "", [])}
     row_id = row.get("id")
-    if row.get("checked") != CHECKED:
+    if row.get("checked") not in {CHECKED, REVIEWED}:
         raise ValueError("%s has the wrong checked date" % row_id)
     if not row_id or not re.fullmatch(r"[a-z0-9-]+", row_id):
         raise ValueError("%s is not a stable ASCII id" % row_id)
@@ -333,7 +457,7 @@ def clean(source):
                         for value in row[key])):
             raise ValueError("%s has invalid %s" % (row_id, key))
     if row.get("emails") or row.get("phones"):
-        if row.get("contact_checked") != CHECKED:
+        if row.get("contact_checked") not in {CHECKED, REVIEWED}:
             raise ValueError("%s lacks a current contact check" % row_id)
         row["contact_sources"] = bounded_https(
             row.get("contact_sources"), "%s contact" % row_id)
@@ -414,8 +538,9 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("South Asia neighbors: 17 current bodies in Pakistan and Sri Lanka; "
-          "4 neighboring countries audited without an exact current body")
+    print("South Asia neighbors: 21 current bodies in Bangladesh, Nepal, "
+          "Pakistan and Sri Lanka; Afghanistan and the Maldives audited "
+          "without an exact current body")
     return 0
 
 

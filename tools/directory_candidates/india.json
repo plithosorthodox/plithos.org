@@ -22,7 +22,7 @@
     "phone_bodies": 2,
     "public_email_values": 1,
     "public_phone_values": 2,
-    "body_owned_sites": 0,
+    "body_owned_sites": 1,
     "address_bodies": 26,
     "service_bodies": 1
   },
@@ -156,5 +156,66 @@
         "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/reprezentante-si-comunitati-externe/"
       ]
     }
-  ]
+  ],
+  "current_india_and_sri_lanka_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "notes": [
+      {
+        "id": "in-ep-kolkata-prophet-elias-cemetery-chapel",
+        "sources": [
+          "https://omsgsa.org/parishes-india",
+          "https://ec-patr.org/entities/iera-mitropoli-sigkapoyris/",
+          "https://omsgsa.org/cv-bio-template",
+          "https://www.kmcgov.in/KMCPortal/downloads/Graded_List_04_08_2022.pdf#page=16"
+        ],
+        "note": "The metropolitan parish page repeats 2A Library Road from the Kalighat church on the cemetery card. The Ecumenical Patriarchate identifies this as the distinct Greek cemetery chapel with clergy service on rotation. The metropolitanate's separate cemetery article expressly locates the chapel within Greek Cemetery at 105 Maulana Abul Kalam Azad Sarani. The Kolkata Municipal Corporation heritage inventory independently lists 105 Moulana Abul Kalam Azad Sarani."
+      },
+      {
+        "id": "in-ru-chandrapur-holy-trinity",
+        "sources": [
+          "https://orthodoxindia.ru/",
+          "https://orthodoxindia.ru/house_temple",
+          "https://gorthodox.com/en/news-item/blagodarya-tulyakam-v-indii-prodolzhaetsya-stroitelstvo-pervogo-russkogo-pravoslavnogo-hrama"
+        ],
+        "note": "Official site is published by the rector and the Holy Trinity Parish. Own pages verify permanent use of the home chapel. Current reporting confirms a new separate church is still in construction as of January 2026. Current permanent visitor street and direct parish phone/email are not publicly established. A separate associated charitable registration address and donation or prayer-request contact are excluded."
+      },
+      {
+        "id": "in-ep-kolkata-transfiguration",
+        "sources": [
+          "https://ec-patr.org/entities/iera-mitropoli-sigkapoyris/",
+          "https://thepsoc.org/"
+        ],
+        "note": "Ecumenical Patriarchate separately verifies current published church landline. The society lists contact numbers under St Ignatius School at Bakeswar, and is a separate charitable/educational organisation. Do not copy school contact into the church directory."
+      }
+    ],
+    "held": [
+      {
+        "place": "Chandrapur parish satellite communities",
+        "sources": [
+          "https://orthodoxindia.ru/history",
+          "https://azbyka.org/life/indijskij-ierej-ya-molyus-chtoby-gospod-vyslal-delatelej-na-zhatvu-svoyu/"
+        ],
+        "note": "The rector's dated 2023 account names Chandrapur, Mul, Chamorshi, Ghargav, Kavphi, Guntur, Nagpur and Mumbai among nine communities, with regular lay-led services occasionally. A later 2024 rector interview says six communities in four states and names no current surviving member roster. Hold historical satellites individually until a current specific service or roster confirms each."
+      },
+      {
+        "place": "Sri Lanka current communities",
+        "sources": [
+          "https://sinmis.ru/sostoyalas-vosmaya-missionerskaya-ekspedicziya-sinodalnogo-missionerskogo-otdela-v-shri-lanku/",
+          "https://sinmis.ru/dvoe-prihozhan-pravoslavnoj-obshhiny-na-shri-lanke-pribyli-na-uchyobu-v-moskovskuyu-duhovnuyu-akademiyu/",
+          "https://sinmis.ru/kontakty/"
+        ],
+        "note": "April and October 2026 first-party mission coverage confirms continued Kurunegala, Kegalle, Kotapola and Unawatuna ministry. No exact local published visitor location or congregation contact was found. Department headquarters mailboxes are Russian institutional contacts, not local numbers or mailboxes. Kurunegala construction plot is not a separate current worship site."
+      },
+      {
+        "place": "Sri Lanka potential additional communities",
+        "sources": [
+          "https://sinmis.ru/missionerskaya-gruppa-smo-sovershila-chetvertuyu-ekspedicziyu-na-shri-lanku/",
+          "https://sinmis.ru/sostoyalas-vosmaya-missionerskaya-ekspedicziya-sinodalnogo-missionerskogo-otdela-v-shri-lanku/",
+          "https://orthodox.news/weeklynews/2026-10-24-weekly-review-of-orthodox-church-news/"
+        ],
+        "note": "Additional Maspota, Galgamuwa, and Dambulla mentions document faithful or past outreach. The mission describes a newly baptized catechist for Dambulla. More recent competent reporting does not identify them as current separately organized worship places. Hold each. Nagollagama and Araula are catechumen locations."
+      }
+    ]
+  }
 }

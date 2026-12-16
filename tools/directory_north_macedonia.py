@@ -2969,6 +2969,101 @@ ROWS['mk-strumica'].extend([
     },
 ])
 
+ROWS['mk-strumica'].extend([
+    {
+        'id': 'mk-ednokukjevo-cyril-methodius',
+        'parent': 'mk-strumica',
+        'country': 'MK',
+        'kind': 'parish',
+        'rank': 'Church',
+        'seat': 'Ednokukjevo',
+        'name': 'Saints Cyril and Methodius Church in Ednokukjevo',
+        'local': 'Црква Свети Кирил и Методиј, Еднокуќево',
+        'sources': ['https://svatanasij.mk/%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B1%D0%B8/',
+         'https://www.povardarska-eparhija.org.mk/pe/index.php?id=44&option=com_content&task=view',
+         'https://commons.wikimedia.org/wiki/File%3ASts._Cyril_and_Methodius_Church_%28Ednokukjevo%29_%284%29.jpg'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'mk-kuklish-athanasius',
+        'parent': 'mk-strumica',
+        'country': 'MK',
+        'kind': 'parish',
+        'rank': 'Church',
+        'seat': 'Kuklish',
+        'name': 'Saint Athanasius Church in Kuklish',
+        'local': 'Црква Свети Атанасиј, Куклиш',
+        'sources': ['https://arhiva.strumica.gov.mk/%D0%B3%D1%80%D0%B0%D0%B4%D0%BE%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%BD%D0%B8%D0%BA%D0%BE%D1%82-%D0%BF%D0%B5%D1%82%D0%B0%D1%80-%D1%98%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2-%D0%BF%D1%80%D0%B8%D1%81%D1%83%D1%81/',
+         'https://ifmc.ukim.mk/wp-content/uploads/2022/03/00._%D0%9C%D0%A4_%D0%B1%D1%80._81.pdf#page=205',
+         'https://jewishcommunitybitola.mk/documents/doc_view/80-verski-almanah-na-republika-makedonija.html#page=19'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'mk-kosturino-demetrius',
+        'parent': 'mk-strumica',
+        'country': 'MK',
+        'kind': 'parish',
+        'rank': 'Church',
+        'seat': 'Kosturino',
+        'name': 'Saint Demetrius Church in Kosturino',
+        'local': 'Црква Свети Димитриј, Костурино',
+        'sources': ['https://abv.mk/biz/sv-dimitrija-strumica',
+         'https://jewishcommunitybitola.mk/documents/doc_view/80-verski-almanah-na-republika-makedonija.html#page=19'],
+        'checked': '2026-12-16',
+        'contact_sources': ['https://abv.mk/biz/sv-dimitrija-strumica'],
+        'contact_checked': '2026-12-16',
+        'phones': ['+389 34 369 706'],
+    },
+    {
+        'id': 'mk-zubovo-saint-george',
+        'parent': 'mk-strumica',
+        'country': 'MK',
+        'kind': 'parish',
+        'rank': 'Church',
+        'seat': 'Zubovo',
+        'name': 'Saint George Church in Zubovo',
+        'local': 'Црква Свети Ѓорѓи, Зубово',
+        'sources': ['https://arhiva.mn.mk/iselenici-region/16711-MITROPOLITOT-KIRIL-I-NEGOVATA-DUHOVNO-NACIONALNA-I-CRKOVNA-MISIJA-VO-TATKOVINATA--30',
+         'https://povrzise.mk/firma/sv-gjorgji-strumica',
+         'https://jewishcommunitybitola.mk/documents/doc_view/80-verski-almanah-na-republika-makedonija.html#page=19'],
+        'checked': '2026-12-16',
+        'contact_sources': ['https://povrzise.mk/firma/sv-gjorgji-strumica'],
+        'contact_checked': '2026-12-16',
+        'phones': ['+389 34 356 232'],
+    },
+    {
+        'id': 'mk-sushica-saint-george',
+        'parent': 'mk-strumica',
+        'country': 'MK',
+        'kind': 'parish',
+        'rank': 'Church',
+        'seat': 'Sushica',
+        'name': 'Saint George Church in Sushica',
+        'local': 'Црква Свети Ѓорѓи, Сушица',
+        'sources': ['https://strumicadenes.mk/opstini/strumica/selo-sushica-sv-gjorgji-crkva-so-golema-istorija-i-duhovno-znachene/',
+         'https://povrzise.mk/firma/sv-gjorgji-strumica-s-sushica',
+         'https://jewishcommunitybitola.mk/documents/doc_view/80-verski-almanah-na-republika-makedonija.html#page=19'],
+        'checked': '2026-12-16',
+        'contact_sources': ['https://povrzise.mk/firma/sv-gjorgji-strumica-s-sushica'],
+        'contact_checked': '2026-12-16',
+        'phones': ['+389 34 361 373'],
+    },
+    {
+        'id': 'mk-hamzali-clement-naum-monastery',
+        'parent': 'mk-strumica',
+        'country': 'MK',
+        'kind': 'monastery',
+        'rank': 'Monastery',
+        'seat': 'Hamzali',
+        'name': 'Saints Clement and Naum of Ohrid Monastery in Hamzali',
+        'local': 'Манастир Свети Климент и Наум Охридски, Хамзали',
+        'sources': ['https://libblagoevgrad.org/sbornici/sbor_2025.pdf#page=36',
+         'https://www.macedonianorthodoxdiocese.org.au/sekavanje-od-posetata-na-avstralija-intervju-naseto-poklonicko-patuvanje-so-igumanija-ilijana/',
+         'https://jewishcommunitybitola.mk/documents/doc_view/80-verski-almanah-na-republika-makedonija.html#page=19'],
+        'checked': '2026-12-16',
+    },
+])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_north_macedonia_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -2978,7 +3073,7 @@ for _id, _update in CONTACT_REVIEW.items():
     _contact_rows[_id].update(_update)
 
 
-# The official monastery roster places the Berovo house in Strumica.
+# The church property register and monastery research identify Strumica.
 _berovo_monastery = _contact_rows["mk-berovo-archangel-michael-monastery"]
 ROWS["mk-bregalnica"].remove(_berovo_monastery)
 _berovo_monastery["parent"] = "mk-strumica"
@@ -3000,7 +3095,7 @@ EXPECTED = {
     "mk-povardarie": 157,
     "mk-prespa-pelagonia": 30,
     "mk-skopje": 113,
-    "mk-strumica": 26,
+    "mk-strumica": 32,
     "mk-tetovo-gostivar": 24,
 }
 

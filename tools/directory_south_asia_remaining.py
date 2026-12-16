@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Current canonical Eastern Orthodox audit for the rest of South Asia.
 
-This module covers Afghanistan, Bangladesh, Bhutan, the Maldives, and Nepal.
+This module covers Afghanistan, Bhutan, and the Maldives.
 It emits no body rows because current competent canonical rosters do not name
 an exact parish, mission, monastery, chapel, or organized recurring worship
-community in those countries. It also verifies the already separate India,
-Pakistan, and Sri Lanka packages so this bounded audit cannot duplicate them.
+community in those countries. It also verifies the separate India and
+neighboring South Asia packages to avoid duplicate records.
 
     python tools/directory_south_asia_remaining.py --check
     python tools/directory_south_asia_remaining.py --dump
@@ -29,7 +29,7 @@ LEDGER = (
 )
 PUBLIC_DIRECTORY = ROOT / "data" / "directory.v1.json"
 PUBLIC_BRANCHES = ROOT / "data" / "directory"
-COUNTRIES = {"AF", "BD", "BT", "MV", "NP"}
+COUNTRIES = {"AF", "BT", "MV"}
 
 ROWS = {}
 ENGLISH_NAMES = {}
@@ -53,8 +53,8 @@ EXPECTED_EXISTING = {
         "audited_zero": [],
     },
     "directory_south_asia_neighbors.py": {
-        "published_by_country": {"LK": 7, "PK": 10},
-        "audited_zero": ["AF", "BD", "MV", "NP"],
+        "published_by_country": {"BD": 1, "LK": 7, "NP": 1, "PK": 12},
+        "audited_zero": ["AF", "MV"],
     },
 }
 FORBIDDEN = (
@@ -114,7 +114,7 @@ def validate_existing_packages():
         "directory_south_asia_neighbors.py"
     ]["published_by_country"]
     if neighbor_counts != expected_neighbors:
-        raise ValueError("Pakistan and Sri Lanka package counts changed")
+        raise ValueError("South Asia neighbor package counts changed")
     if any(row.get("country") in COUNTRIES for row in neighbor_rows):
         raise ValueError("remaining South Asia overlaps a published row")
     return {
@@ -124,7 +124,7 @@ def validate_existing_packages():
         },
         "directory_south_asia_neighbors.py": {
             "published_by_country": neighbor_counts,
-            "audited_zero": ["AF", "BD", "MV", "NP"],
+            "audited_zero": ["AF", "MV"],
         },
     }
 
@@ -212,8 +212,8 @@ def main():
     else:
         print(
             "Remaining South Asia: 0 current publishable bodies in "
-            "Afghanistan, Bangladesh, Bhutan, the Maldives, and Nepal; "
-            "India 26, Pakistan 10, and Sri Lanka 7 verified in existing "
+            "Afghanistan, Bhutan, and the Maldives; Bangladesh 1, India 26, "
+            "Nepal 1, Pakistan 12, and Sri Lanka 7 verified in existing "
             "packages; %d held candidates, %d exclusions, and %d official "
             "jurisdiction audits" % (
                 len(ledger["candidates"]), len(ledger["exclusions"]),

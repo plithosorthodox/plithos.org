@@ -7,7 +7,7 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 503,
+    "total": 526,
     "contacts": 0,
     "ge-zugdidi": 50,
     "ge-poti": 13,
@@ -22,7 +22,8 @@
     "ge-marneuli": 11,
     "ge-bolnisi": 16,
     "ge-dmanisi": 8,
-    "ge-gori": 29
+    "ge-gori": 29,
+    "ge-surami": 23
   },
   "candidates": [
     {
@@ -1375,6 +1376,98 @@
           }
         ]
       }
+    },
+    "ge-surami": {
+      "v": 1,
+      "country": "GE",
+      "country_name": "Georgia",
+      "parent": "ge-surami",
+      "checked": "2026-12-16",
+      "ready": [
+        {
+          "file": "ge-surami-first-ready.json",
+          "new": 13,
+          "updates": 1
+        },
+        {
+          "file": "ge-surami-second-ready.json",
+          "new": 10,
+          "updates": 0
+        }
+      ],
+      "authority": [
+        "https://patriarchate.ge/eparchs/38",
+        "https://patriarchate.ge/sinodi/member/41",
+        "https://patriarchate.ge/news/1407",
+        "https://mzk.ge/ge/tag/--1006",
+        "https://mematiane.ge/eparchy.php?id=160"
+      ],
+      "contact_notes": [
+        "The Patriarchate Synod listings publish the exact church office address Leselidze 7, Surami and two linked numbers. The first source renders the landline (+995 0368) 22 71 19 with an extra domestic zero after the country code. Local subscriber parse is 368 22 71 19 after standard country code +995. Both source and unedited printed form are attached for inspection.",
+        "No venue direct phone, email or claimed official website satisfied public venue attribution in this pass. The general email at the bottom of the Patriarchate pages belongs to the national church office. The earlier monastery directory includes legacy numbers with obsolete digit counts and is geographic support only."
+      ],
+      "notes": [
+        "Surami is a distinct eparchy since 2013. Older lists may show active sites under Ruisi and Urbnisi. The current status and assignment in both packets use Synod, diocesan or church-media evidence where available.",
+        "Surami Saint George Cathedral is the church north of Surami, distinct from the historic fortress chapel and Armenian Saint George church. Saint Marina Convent in packet one is in Khashuri itself, not the separately named church in Surami. Khashuri Shindari is distinct from Shindisi near Gori and Tbilisi.",
+        "The current episcopal report names Gverdisubani as a men's monastery, superseding older visitor copy describing a women's house. Current 2023 ordination notices cite the Kvishkheti Resurrection site as a men's monastery. Historical publications and map still show its earlier convent. Retain the unqualified monastery title.",
+        "Upper Ulumbo is Saint George of the recent diocesan service notices. Lower Ulumbo is the distinct Dormition complex west of Ali. A monastic witness describes restoration of the lower and the upper sites in that sequence. Independent mapping recognizes two different locations. The Khtsisi monastery is the accepted Tsvimoeti/Kh'tsisi beneficiary in Khashuri district, not Kh'tsisi in Kaspi district."
+      ],
+      "withheld": [
+        {
+          "name": "Saint Tamar Monastery attributed to Surami",
+          "sources": [
+            "https://mematiane.ge/subproduct-details.php?id=24094"
+          ],
+          "reason": "A current ecclesiastical appointment separates this dedication from Prophet Elijah, but the visitor site or unambiguous locality could not be independently established."
+        },
+        {
+          "name": "Saint Job Monastery at the Surami episcopal seat",
+          "sources": [
+            "https://www.orthodoxy.ge/tsnobarebi/monastrebi.htm",
+            "https://patriarchate.ge/sinodi/member/41"
+          ],
+          "reason": "Official current office address matches earlier monastery, but current recurring public worship or a distinct operating religious house has not been corroborated."
+        },
+        {
+          "name": "Surami Kviratskhoveli and Holy Trinity churches",
+          "sources": [
+            "https://karibche.ge/skhvadaskhva/chemi-sofeli/1692-surami.html",
+            "https://mapcarta.com/ka/N1199800547"
+          ],
+          "reason": "Older precise worship histories and current mapping, without corroborating current activity retrieved in this pass."
+        },
+        {
+          "name": "Surami Saint Marina",
+          "sources": [
+            "https://madloba.info/ka/surami/kuda-poiti/surami-st-marine-church/",
+            "https://karibche.ge/skhvadaskhva/chemi-sofeli/1692-surami.html"
+          ],
+          "reason": "Different venue from Khashuri Saint Marina. Current parish or monastic operation awaits independent proof."
+        },
+        {
+          "name": "Urtkhva Dormition monastery and Tsagvli worship sites",
+          "sources": [
+            "https://www.orthodoxy.ge/tsnobarebi/monastrebi.htm",
+            "https://locvani.ge/tadzrebi/sia/kh"
+          ],
+          "reason": "Older denominational information and maps were retrieved, but do not independently prove current operation. Urtkhva Saint George mapping could be a separate venue from the Dormition monastery."
+        },
+        {
+          "name": "New Bana monastic and education complex",
+          "sources": [
+            "https://mzk.ge/ge/news/90742-akhali-banas-samonastro-saganmanatleblo-tsentris-mshenebloba-grdzeldeba.html"
+          ],
+          "reason": "Current diocesan reporting establishes construction, not recurring worship at the new site."
+        },
+        {
+          "name": "Historic Saint George sites near Tashiskari and Khtsisi",
+          "sources": [
+            "https://www.mematiane.ge/product-details.php?id=9898",
+            "https://karibche.ge/skhvadaskhva/chemi-sofeli/6022-khcisi.html"
+          ],
+          "reason": "The active Tashiskari church facts warrant a village-level address; available map pins do not securely assign an active nave among various historical sites. A Khtsisi/Korankedi Saint George historical account requires checking against the distinct active monastic dedications."
+        }
+      ]
     }
   }
 }
