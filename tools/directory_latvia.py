@@ -20,6 +20,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "directory"
+CONTACT_REVIEW = json.loads(Path(__file__).with_name(
+    "directory_latvia_contacts.json").read_text(encoding="utf-8"))
 CHECKED = "2026-11-14"
 REGISTER = "https://data.gov.lv/dati/lv/dataset/uz"
 REPORT = "https://www.tm.gov.lv/lv/media/27902/download?attachment="
@@ -1149,6 +1151,21 @@ ROWS["lv-daugavpils"].extend([
 ])
 
 
+_checked_ids = {item["id"] for items in ROWS.values() for item in items}
+if CONTACT_REVIEW["updates"].keys() - _checked_ids:
+    raise ValueError("Latvia contact review references unknown locations")
+for _items in ROWS.values():
+    for _item in _items:
+        _item.update(CONTACT_REVIEW["updates"].get(_item["id"], {}))
+for _parent, _added in CONTACT_REVIEW["rows_by_parent"].items():
+    ROWS[_parent][0:0] = [item for item in _added if item["kind"] == "diocese"]
+    ROWS[_parent].extend(item for item in _added if item["kind"] != "diocese")
+
+ENGLISH_NAMES.update({
+    item["id"]: item["name"] for items in ROWS.values() for item in items
+})
+
+
 def clean(row):
     out = {key: value for key, value in row.items()
            if value not in (None, "", [])}
@@ -1188,7 +1205,7 @@ def build():
             "English name coverage mismatch: missing=%s extra=%s" %
             (sorted(row_ids - english_ids), sorted(english_ids - row_ids)))
     seen = set(ROWS)
-    allowed_kinds = {"parish", "monastery"}
+    allowed_kinds = {"diocese", "parish", "monastery"}
     for parent, source_rows in ROWS.items():
         rows = []
         branch_seen = {parent}
@@ -1220,8 +1237,8 @@ def build():
             "country": "LV",
             "rows": rows,
         }
-    if sum(len(payload["rows"]) for payload in payloads.values()) != 133:
-        raise ValueError("Latvia must publish exactly 133 branch rows")
+    if sum(len(payload["rows"]) for payload in payloads.values()) != 137:
+        raise ValueError("Latvia must publish exactly 137 branch rows")
     return payloads
 
 

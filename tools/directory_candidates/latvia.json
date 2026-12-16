@@ -10,17 +10,50 @@
     "verification": "https://ec-patr.org/entities/iera-mitropoli-soyidias/"
   },
   "candidates": [
-    {"name": "Visu Svēto Latvijas Pareizticīgā (autonomā) draudze", "discovery": "https://data.gov.lv/dati/lv/dataset/uz"},
-    {"name": "Mūžamjaunavas Marijas PATVĒRUMA Latvijas Pareizticīgā (autonomā) draudze", "discovery": "https://data.gov.lv/dati/lv/dataset/uz"},
-    {"name": "Apustuļiem līdzīgās Svētās lielkņazes OLGAS Latvijas Pareizticīgā (autonomā) draudze", "discovery": "https://data.gov.lv/dati/lv/dataset/uz"},
-    {"name": "Visu Sērojošo Prieka Latvijas Pareizticīgā (autonomā) draudze", "discovery": "https://data.gov.lv/dati/lv/dataset/uz"},
-    {"name": "Svētā arhistratēģa erceņģeļa MIHAILA Latvijas Pareizticīgā (autonomā) draudze", "discovery": "https://data.gov.lv/dati/lv/dataset/uz"},
-    {"name": "Svētītāja PLATONA jaunmocekļa Latvijas Pareizticīgā (autonomā) draudze", "discovery": "https://data.gov.lv/dati/lv/dataset/uz"},
-    {"name": "Rīgas Dievmātes Pasludināšanas Latvijas Pareizticīgā (autonomā) draudze", "discovery": "https://data.gov.lv/dati/lv/dataset/uz"},
-    {"name": "Svētītāja NIKOLAJA Latvijas Pareizticīgā (autonomā) draudze", "discovery": "https://data.gov.lv/dati/lv/dataset/uz"},
-    {"name": "Svēto mocekļu Borisa un Gļeba Latvijas Pareizticīgā (autonomā) draudze", "discovery": "https://data.gov.lv/dati/lv/dataset/uz"},
-    {"name": "Svētā Apustuļiem līdzīgā lielkņaza Vladimira Latvijas Pareizticīgā (autonomā) draudze", "discovery": "https://data.gov.lv/dati/lv/dataset/uz"},
-    {"name": "Svētītāja Joanna jaunmocekļa Rīgas Arhibīskapa Latvijas Pareizticīgā (autonomā) draudze", "discovery": "https://data.gov.lv/dati/lv/dataset/uz"}
+    {
+      "name": "Visu Svēto Latvijas Pareizticīgā (autonomā) draudze",
+      "discovery": "https://data.gov.lv/dati/lv/dataset/uz"
+    },
+    {
+      "name": "Mūžamjaunavas Marijas PATVĒRUMA Latvijas Pareizticīgā (autonomā) draudze",
+      "discovery": "https://data.gov.lv/dati/lv/dataset/uz"
+    },
+    {
+      "name": "Apustuļiem līdzīgās Svētās lielkņazes OLGAS Latvijas Pareizticīgā (autonomā) draudze",
+      "discovery": "https://data.gov.lv/dati/lv/dataset/uz"
+    },
+    {
+      "name": "Visu Sērojošo Prieka Latvijas Pareizticīgā (autonomā) draudze",
+      "discovery": "https://data.gov.lv/dati/lv/dataset/uz"
+    },
+    {
+      "name": "Svētā arhistratēģa erceņģeļa MIHAILA Latvijas Pareizticīgā (autonomā) draudze",
+      "discovery": "https://data.gov.lv/dati/lv/dataset/uz"
+    },
+    {
+      "name": "Svētītāja PLATONA jaunmocekļa Latvijas Pareizticīgā (autonomā) draudze",
+      "discovery": "https://data.gov.lv/dati/lv/dataset/uz"
+    },
+    {
+      "name": "Rīgas Dievmātes Pasludināšanas Latvijas Pareizticīgā (autonomā) draudze",
+      "discovery": "https://data.gov.lv/dati/lv/dataset/uz"
+    },
+    {
+      "name": "Svētītāja NIKOLAJA Latvijas Pareizticīgā (autonomā) draudze",
+      "discovery": "https://data.gov.lv/dati/lv/dataset/uz"
+    },
+    {
+      "name": "Svēto mocekļu Borisa un Gļeba Latvijas Pareizticīgā (autonomā) draudze",
+      "discovery": "https://data.gov.lv/dati/lv/dataset/uz"
+    },
+    {
+      "name": "Svētā Apustuļiem līdzīgā lielkņaza Vladimira Latvijas Pareizticīgā (autonomā) draudze",
+      "discovery": "https://data.gov.lv/dati/lv/dataset/uz"
+    },
+    {
+      "name": "Svētītāja Joanna jaunmocekļa Rīgas Arhibīskapa Latvijas Pareizticīgā (autonomā) draudze",
+      "discovery": "https://data.gov.lv/dati/lv/dataset/uz"
+    }
   ],
   "closed": [
     {
@@ -41,5 +74,227 @@
       "status": "official directory says restoration is needed and no services are held",
       "source": "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
     }
-  ]
+  ],
+  "rezekne_review": {
+    "v": 1,
+    "country": "LV",
+    "checked": "2026-12-16",
+    "official_rezekne_cards": 23,
+    "matched_existing_rezekne": 21,
+    "excluded_no_service": 2,
+    "additional_matched_madona": 1,
+    "dispositions": [
+      {
+        "id": "lv-reg-99500000234",
+        "name": "Кафедральный собор Рождества Пресвятой Богородицы г. Резекне",
+        "place": "Rēzekne",
+        "status": "match",
+        "source": "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      },
+      {
+        "id": "lv-reg-40801052640",
+        "name": "Храм Свт. Николая Чудотворца г. Резекне",
+        "place": "Rēzekne",
+        "status": "match",
+        "source": "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      },
+      {
+        "id": "lv-reg-90000465739",
+        "name": "Храм Вмч. Георгия Победоносца г. Виляны",
+        "place": "Viļāni",
+        "status": "match",
+        "source": "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      },
+      {
+        "id": "lv-reg-99500000766",
+        "name": "Храм Всех Святых пос. Малта",
+        "place": "Malta",
+        "status": "match",
+        "source": "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      },
+      {
+        "id": "lv-reg-99500001009",
+        "name": "Храм Святой Троицы пос. Тискады",
+        "place": "Tiskādi",
+        "status": "match",
+        "source": "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      },
+      {
+        "id": "lv-reg-99500000376",
+        "name": "Храм Иконы Божией Матери «Всех скорбящих Радость» пос. Илзескалнс (Кульнево)",
+        "place": "Kuļņeva",
+        "status": "match",
+        "source": "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      },
+      {
+        "id": "lv-lipuski-nicholas-church",
+        "name": "Храм Свт. Николая Чудотворца пос. Липушки",
+        "place": "Lipuški",
+        "status": "match",
+        "source": "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      },
+      {
+        "name": "Храм Успения Пресвятой Богородицы пос. Каунаты",
+        "place": "Kaunata",
+        "status": "hold",
+        "notes": "Diocese explicitly says services are not held.",
+        "source": "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      },
+      {
+        "id": "lv-reg-90000403993",
+        "name": "Храм Успения Пресвятой Богородицы г. Лудза",
+        "place": "Ludza",
+        "status": "match",
+        "source": "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      },
+      {
+        "id": "lv-reg-90000616307",
+        "name": "Храм Воскресения Христова пос. Старая Слобода",
+        "place": "Vecslabada",
+        "status": "match",
+        "source": "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      },
+      {
+        "name": "Храм Преображения Господня пос. Старая Слобода",
+        "place": "Vecslabada",
+        "status": "hold",
+        "notes": "Diocese explicitly says services are not held.",
+        "source": "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      },
+      {
+        "id": "lv-reg-90000787279",
+        "name": "Храм Рождества Пресвятой Богородицы пос. Вертулово",
+        "place": "Vertulova",
+        "status": "match",
+        "source": "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      },
+      {
+        "id": "lv-reg-90000794105",
+        "name": "Храм Усекновения главы Иоанна Предтечи пос. Бродайжа",
+        "place": "Brodaiža",
+        "status": "match",
+        "source": "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      },
+      {
+        "id": "lv-reg-99500000380",
+        "name": "Храм Вмч. Димитрия Солунского пос. Квитайне",
+        "place": "Kvītaine",
+        "status": "match",
+        "source": "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      },
+      {
+        "id": "lv-reg-90000458116",
+        "name": "Храм Воздвижения Креста Господня г. Зилупе",
+        "place": "Zilupe",
+        "status": "match",
+        "source": "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      },
+      {
+        "id": "lv-opoli-nativity-chapel",
+        "name": "Часовня Рождества Пресвятой Богородицы на источнике в пос. Ополи",
+        "place": "Opoļi",
+        "status": "match",
+        "source": "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      },
+      {
+        "id": "lv-reg-90000458099",
+        "name": "Храм Свт. Николая Чудотворца пос. Ляудери",
+        "place": "Lauderi",
+        "status": "match",
+        "source": "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      },
+      {
+        "id": "lv-reg-90000662151",
+        "name": "Храм Прп. Евфросинии Полоцкой г. Карсава",
+        "place": "Kārsava",
+        "status": "match",
+        "source": "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      },
+      {
+        "id": "lv-reg-99500000963",
+        "name": "Храм Покрова Пресвятой Богородицы пос. Пудиново",
+        "place": "Pudinava",
+        "status": "match",
+        "source": "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      },
+      {
+        "id": "lv-reg-90000658442",
+        "name": "Храм Святой Троицы пос. Голышево",
+        "place": "Goliševa",
+        "status": "match",
+        "source": "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      },
+      {
+        "id": "lv-reg-90000662109",
+        "name": "Храм Покрова Пресвятой Богородицы пос. Яунслобода",
+        "place": "Jaunā Slobodka",
+        "status": "match",
+        "source": "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      },
+      {
+        "id": "lv-reg-90000662147",
+        "name": "Храм Архангела Михаила пос. Криванда",
+        "place": "Krivanda",
+        "status": "match",
+        "source": "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      },
+      {
+        "id": "lv-reiki-joy-of-all-who-sorrow-church",
+        "name": "Храм Иконы Божией Матери «Всех скорбящих Радость» пос. Рейки",
+        "place": "Reiki",
+        "status": "match",
+        "source": "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      },
+      {
+        "id": "lv-reg-90000900879",
+        "name": "Храм Покрова Пресвятой Богородицы г. Виляка",
+        "place": "Viļaka",
+        "status": "match",
+        "source": "https://eparhija.lv/hramy-eparhii/hramy-madonskogo-blagochinija/"
+      }
+    ]
+  },
+  "daugavpils_riga_review": {
+    "v": 1,
+    "country": "LV",
+    "checked": "2026-12-16",
+    "counts": {
+      "existing": 21,
+      "new": 3,
+      "phones": 17,
+      "emails": 13,
+      "own_sites": 6
+    },
+    "groups": [
+      {
+        "name": "Augšdaugava municipality",
+        "count": 8,
+        "source": "https://www.augsdaugavasnovads.lv/lv/pareizticigo-baznicas"
+      },
+      {
+        "name": "Daugavpils city",
+        "count": 7
+      },
+      {
+        "name": "Jēkabpils",
+        "count": 1,
+        "new": 2
+      },
+      {
+        "name": "Rīga",
+        "count": 5,
+        "new": 1
+      }
+    ],
+    "decisions": {
+      "Ilūkste historic convent": "Hold as a separate present-day institution. Recent canonical evidence supports the existing active Nativity parish at Raiņa iela 2A.",
+      "Jāņuciems physical worship": "Municipality and legal register differ on postal code. Use the directly verified street and locality, omit disputed postcode.",
+      "Maļinova physical worship": "Current parish now worships at its new church, Rēzeknes iela 25A. The legal address at number 27 is the preceding church. Do not add a second parish.",
+      "Jēkabpils Holy Spirit Monastery additional churches": "St Nicholas is separate and open to visitors; St Seraphim has public access expressly only on 15 January and 1 August according to the monastery. Do not imply weekly public access. Closed Athonite skete and St George gate chapel without independently verified current public worship held.",
+      "Daugavpils central and garrison St Alexander Nevsky": "Different venues and legal entities. The central location is a functioning chapel and the garrison site a separate cemetery church.",
+      "Daugavpils St Nicholas cemetery and Grīva": "Different active physical venues. No current precisely assigned church-office contact could be confirmed. Old emergency restrictions and other churches' reused contacts were not carried across.",
+      "Riga Trinity cathedral crypt": "The cathedral describes and schedules this as a distinct lower church. No separate website or office inferred."
+    },
+    "highest_level_website_decision": "Existing diocesan and parent links are retained. Only public dedicated websites were added as own sites."
+  }
 }

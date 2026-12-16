@@ -1,0 +1,771 @@
+{
+  "v": 1,
+  "updates": {
+    "pl-pol-augustow-wniebowstapienia-panskiego": {
+      "phones": [
+        "+48 607 870 067"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.augustow.pl/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "ksmk@op.pl"
+      ],
+      "site": "https://cerkiew.augustow.pl/",
+      "address": [
+        "16-300 Augustów, ul. Mazurska 16"
+      ],
+      "sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://mapcarta.com/pl/W737421707",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-bialystok-sw-mecz-archimandryty-grzegorza": {
+      "address": [
+        "15-591 Białystok, ul. Milowa 35"
+      ],
+      "sources": [
+        "https://orthodox.bialystok.pl/ruch-sluzbowy-w-diecezji-bialostocko-gdanskiej-13/",
+        "https://cerkiew.pl/polska/powstala-parafia-sw-grzegorza-peradze-w-bialymstoku",
+        "https://cerkiew.pl/ogloszenia/pielgrzymka-z-bialegostoku-do-wilna-8-10-maja"
+      ]
+    },
+    "pl-pol-bialystok-sw-proroka-eliasza": {
+      "address": [
+        "15-568 Białystok, ul. ks. Stanisława Suchowolca 37",
+        "15-568 Białystok, ul. ks. Aleksandra Tomkowida 6 (kancelaria parafialna)"
+      ],
+      "sources": [
+        "https://cerkiew.pl/parafie/parafia-sw-proroka-eliasza-w-bialymstoku",
+        "https://dojlidycerkiew.pl/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "phones": [
+        "+48 85 741 04 81",
+        "+48 508 257 909"
+      ],
+      "emails": [
+        "dojlidy.cerkiew@o2.pl"
+      ],
+      "site": "https://dojlidycerkiew.pl/",
+      "contact_sources": [
+        "https://dojlidycerkiew.pl/",
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "contact_checked": "2026-12-16"
+    },
+    "pl-pol-bialystok-zascianki-sw-wielkiego-mecz-pantelejmona": {
+      "phones": [
+        "+48 85 741 85 77",
+        "+48 604 525 773"
+      ],
+      "emails": [
+        "parafia.zascianki@op.pl"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.pl/parafie/parafia-sw-meczennika-pantelejmona-w-zasciankach"
+      ],
+      "contact_checked": "2026-12-16"
+    },
+    "pl-pol-braniewo-przemienienia-panskiego": {
+      "phones": [
+        "+48 500 461 373",
+        "+48 55 644 26 37"
+      ],
+      "contact_sources": [
+        "https://www.cerkiewbraniewo.pl/",
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "leonczukwitalis@gmail.com"
+      ],
+      "site": "https://www.cerkiewbraniewo.pl/"
+    },
+    "pl-pol-dabrowa-bialostocka-sw-ap-i-ewangelisty-jana-teologa": {
+      "phones": [
+        "+48 85 712 18 95"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "xtetiurka@vp.pl"
+      ]
+    },
+    "pl-pol-elblag-sw-marii-magdaleny": {
+      "phones": [
+        "+48 55 233 50 45"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew-gdansk.pl/dekanat-gdanski/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "parafiaelblag@gmail.com"
+      ]
+    },
+    "pl-pol-elk-sw-sw-apostolow-piotra-i-pawla": {
+      "phones": [
+        "+48 730 040 333"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.elk.pl/kontakt"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "cerkiew.elk@gmail.com"
+      ],
+      "site": "https://cerkiew.elk.pl/"
+    },
+    "pl-pol-gizycko-sw-anny": {
+      "phones": [
+        "+48 723 571 020"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://orthodox.olsztyn.pl/dekanat.html",
+        "https://mapcarta.com/W255640929"
+      ],
+      "contact_checked": "2026-12-16",
+      "address": [
+        "11-500 Giżycko, ul. Warszawska 35"
+      ]
+    },
+    "pl-pol-gorowo-ilaweckie-zasniecia-nmp": {
+      "phones": [
+        "+48 89 526 70 05"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://orthodox.olsztyn.pl/dekanat.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "jarek.jaszczuk@outlook.com"
+      ]
+    },
+    "pl-pol-grodek-narodzenia-nmp": {
+      "phones": [
+        "+48 85 718 00 16",
+        "+48 502 712 653"
+      ],
+      "contact_sources": [
+        "https://grodek.cerkiew.pl/pl/contact",
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "ks.ostapczuk1@interia.pl"
+      ],
+      "site": "https://grodek.cerkiew.pl/"
+    },
+    "pl-pol-jaczno-zmartwychwstania-panskiego": {
+      "phones": [
+        "+48 85 712 81 81"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "parafiajaczno@gmail.com"
+      ]
+    },
+    "pl-pol-jalowka-podwyzszenia-krzyza-swietego": {
+      "phones": [
+        "+48 85 717 50 74"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "ppj@onet.pl"
+      ],
+      "address": [
+        "16-054 Jałówka, Rynek 8",
+        "16-054 Jałówka, ul. Lipowa 2 (kancelaria parafialna)"
+      ],
+      "sources": [
+        "https://zabytek.pl/pl/obiekty/jalowka-zespol-cerkwi-prawoslawnej-pw-podwyzszenia-krzyza-sw",
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-jurowlany-sw-jerzego": {
+      "phones": [
+        "+48 85 722 86 28"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "contact_checked": "2026-12-16"
+    },
+    "pl-pol-juszkowy-grod-narodzenia-nmp": {
+      "phones": [
+        "+48 661 425 696",
+        "+48 85 717 61 77"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "juszkowygrod.cerkiew@gmail.com"
+      ]
+    },
+    "pl-pol-ketrzyn-narodzenia-nmp": {
+      "phones": [
+        "+48 885 385 044",
+        "+48 89 752 22 08"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://orthodox.olsztyn.pl/dekanat.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "siebiesiewiczpawel@vp.pl"
+      ]
+    },
+    "pl-pol-korsze-sw-sw-apostolow-piotra-i-pawla": {
+      "phones": [
+        "+48 89 754 01 24"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://orthodox.olsztyn.pl/dekanat.html"
+      ],
+      "contact_checked": "2026-12-16"
+    },
+    "pl-pol-krolowy-most-sw-anny": {
+      "phones": [
+        "+48 600 998 083"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "contact_checked": "2026-12-16",
+      "address": [
+        "16-040 Królowy Most 22"
+      ],
+      "sources": [
+        "https://edziennik.bialystok.uw.gov.pl/WDU_B/2024/132/oryginal/akt.pdf#page=10",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-kruklanki-sw-dymitra": {
+      "phones": [
+        "+48 723 571 020"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://orthodox.olsztyn.pl/dekanat.html"
+      ],
+      "contact_checked": "2026-12-16"
+    },
+    "pl-pol-kruszyniany-sw-anny": {
+      "phones": [
+        "+48 85 722 86 28",
+        "+48 607 949 602"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "miroslaw_72@tlen.pl"
+      ],
+      "address": [
+        "16-120 Kruszyniany 121"
+      ],
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://mapcarta.com/W471894881",
+        "https://odtur.pl/atrakcje/kruszyniany-cerkiew-sw-anny-cmentarz-7795.html"
+      ]
+    },
+    "pl-pol-krynki-narodzenia-nmp": {
+      "phones": [
+        "+48 85 722 80 55"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "ks_jaroszuk@wp.pl"
+      ]
+    },
+    "pl-pol-kuznica-podwyzszenia-krzyza-panskiego": {
+      "phones": [
+        "+48 85 722 40 45"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "ks.jaroslaw@wp.pl"
+      ]
+    },
+    "pl-pol-lidzbark-warminski-sw-sw-apostolow-piotra-i-pawla": {
+      "phones": [
+        "+48 89 526 70 05"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://orthodox.olsztyn.pl/dekanat.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "jarek.jaszczuk@outlook.com"
+      ]
+    },
+    "pl-pol-michalowo-sw-mikolaja": {
+      "phones": [
+        "+48 85 718 90 20",
+        "+48 509 114 155"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "parafiamichalowo@vp.pl"
+      ]
+    },
+    "pl-pol-mostowlany-sw-ap-i-ewangelisty-jana-teologa": {
+      "phones": [
+        "+48 85 717 53 45"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "parafiamostowlany@wp.pl"
+      ]
+    },
+    "pl-pol-mragowo-przemienienia-panskiego": {
+      "phones": [
+        "+48 89 741 69 80"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://orthodox.olsztyn.pl/dekanat.html",
+        "https://cerkiewmragowo.wixsite.com/parafia/kontakt"
+      ],
+      "contact_checked": "2026-12-16",
+      "site": "https://cerkiewmragowo.wixsite.com/parafia"
+    },
+    "pl-pol-nowa-wola-narodzenia-sw-jana-chrzciciela": {
+      "phones": [
+        "+48 85 718 92 12"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "jszczerbacz@o2.pl"
+      ],
+      "site": "https://parafianowawola.fundacjanowawola.pl/"
+    },
+    "pl-pol-nowy-dwor-sw-mikolaja": {
+      "phones": [
+        "+48 796 867 600"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "dawid.sulima1@wp.pl"
+      ]
+    },
+    "pl-pol-olsztyn-opieki-matki-bozej": {
+      "phones": [
+        "+48 89 526 70 05"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://orthodox.olsztyn.pl/kontakt.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "jarek.jaszczuk@outlook.com"
+      ],
+      "site": "https://orthodox.olsztyn.pl/",
+      "address": [
+        "10-229 Olsztyn, al. Wojska Polskiego 38"
+      ]
+    },
+    "pl-pol-orlowo-narodzenia-sw-jana-chrzciciela": {
+      "phones": [
+        "+48 723 571 020"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://orthodox.olsztyn.pl/dekanat.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "address": [
+        "11-505 Orłowo 41"
+      ]
+    },
+    "pl-pol-orneta-sw-mikolaja": {
+      "phones": [
+        "+48 55 242 12 40",
+        "+48 55 644 26 37"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://www.cerkiewbraniewo.pl/parafia-w-ornecie"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "cerkiew.orneta@gmail.com"
+      ],
+      "site": "https://www.cerkiewbraniewo.pl/parafia-w-ornecie"
+    },
+    "pl-pol-orzysz-sw-jerzego": {
+      "phones": [
+        "+48 608 012 713"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://orthodox.olsztyn.pl/dekanat.html"
+      ],
+      "contact_checked": "2026-12-16"
+    },
+    "pl-pol-ostrow-pln-zasniecia-nmp": {
+      "phones": [
+        "+48 85 722 87 01"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "contact_checked": "2026-12-16",
+      "address": [
+        "16-113 Ostrów Północny 79"
+      ],
+      "sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://panoramafirm.pl/ko%C5%9Bcio%C5%82y_i_zwi%C4%85zki_wyznaniowe/podlaskie%2Csok%C3%B3lski",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-paslek-sw-onufrego": {
+      "phones": [
+        "+48 55 233 50 45"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew-gdansk.pl/dekanat-gdanski/"
+      ],
+      "contact_checked": "2026-12-16"
+    },
+    "pl-pol-samogrod-sw-sw-apostolow-piotra-i-pawla": {
+      "phones": [
+        "+48 531 055 625"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "parafiasamogrod@o2.pl"
+      ]
+    },
+    "pl-pol-sokolka-sw-aleksandra-newskiego": {
+      "phones": [
+        "+48 85 711 25 18",
+        "+48 519 089 939"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://www.cerkiew-sokolka.pl/parafia-w-sokolce.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "kswmisiejuk@gmail.com"
+      ],
+      "address": [
+        "16-100 Sokółka, ul. Piłsudskiego 2",
+        "16-100 Sokółka, ul. Piłsudskiego 4 (kontakt parafialny)"
+      ],
+      "sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://www.cerkiew-sokolka.pl/parafia-w-sokolce.html",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ]
+    },
+    "pl-pol-topolany-przemienienia-panskiego": {
+      "phones": [
+        "+48 698 886 123",
+        "+48 85 718 90 89"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "contact_checked": "2026-12-16"
+    },
+    "pl-pol-wegorzewo-sw-sw-apostolow-piotra-i-pawla": {
+      "phones": [
+        "+48 89 752 22 08"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://orthodox.olsztyn.pl/dekanat.html"
+      ],
+      "contact_checked": "2026-12-16"
+    },
+    "pl-pol-wierzchlesie-sw-wielkiego-mecz-jerzego": {
+      "phones": [
+        "+48 531 055 625"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "contact_checked": "2026-12-16",
+      "address": [
+        "16-113 Wierzchlesie (53.31216, 23.53056)"
+      ],
+      "sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://mapcarta.com/W422823591",
+        "https://old.sokolka-powiat.pl/2019/10/20/stoly-uginaly-sie-od-wypiekow-z-chleba/"
+      ]
+    },
+    "pl-pol-wojnowo-dormition-monastery": {
+      "phones": [
+        "+48 87 425 70 81"
+      ],
+      "contact_sources": [
+        "https://orthodox.olsztyn.pl/dekanat.html",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://orthodox.bialystok.pl/monastery/"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "wojnowo@onet.eu"
+      ],
+      "address": [
+        "Wojnowo 24",
+        "12-220 Ruciane-Nida"
+      ]
+    },
+    "pl-pol-wojnowo-zasniecia-nmp": {
+      "phones": [
+        "+48 89 741 69 80"
+      ],
+      "contact_sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://orthodox.olsztyn.pl/dekanat.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "emails": [
+        "wojnowo@onet.eu"
+      ]
+    }
+  },
+  "rows_by_parent": {
+    "pl-bialystok-gdansk": [
+      {
+        "id": "pl-pol-morag-saint-vladimir",
+        "parent": "pl-pol-orneta-sw-mikolaja",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "name": "Church of Saint Vladimir Equal to the Apostles",
+        "local": "Cerkiew św. Włodzimierza Wielkiego",
+        "country": "PL",
+        "seat": "Morąg",
+        "address": [
+          "14-300 Morąg, ul. Jana Henryka Dąbrowskiego 2"
+        ],
+        "sources": [
+          "https://orthodox.bialystok.pl/spis-parafii/",
+          "https://www.cerkiewbraniewo.pl/parafia-w-ornecie/cerkiew-filialna-w-moragu",
+          "https://orthodox.bialystok.pl/swiateczne-uroczystosci-ku-czci-sw-wlodzimierza-w-moragu/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-grodek-protection-cemetery-chapel",
+        "parent": "pl-pol-grodek-narodzenia-nmp",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Protection of the Mother of God Cemetery Chapel",
+        "local": "Kaplica cmentarna Opieki Matki Bożej",
+        "country": "PL",
+        "seat": "Gródek",
+        "address": [
+          "16-040 Gródek, ul. Michałowska, stary cmentarz prawosławny (53.091972, 23.656361)"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-narodzenia-najswietszej-marii-panny-w-grodku",
+          "https://orthodoxia.pl/poswiecenie-kaplicy-opieki-matki-bozej-w-grodku/",
+          "https://zabytek.pl/pl/obiekty/g-227070"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-jalowka-saints-constantine-and-helen-chapel",
+        "parent": "pl-pol-jalowka-podwyzszenia-krzyza-swietego",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Chapel of Saints Constantine and Helen",
+        "local": "Kaplica Świętych Równych Apostołom Konstantyna i Heleny",
+        "country": "PL",
+        "seat": "Jałówka",
+        "address": [
+          "Jałówka, ul. Lipowa 2, dzwonnica-kaplica"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-podwyzszenia-krzyza-swietego-w-jalowce",
+          "https://cerkiew.pl/polska/pielgrzymka-bractwa-trzech-swietych-hierarchow-do-jalowki",
+          "https://edziennik.bialystok.uw.gov.pl/WDU_B/2025/2892/akt.pdf#page=5"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-bachury-saint-nicholas-chapel",
+        "parent": "pl-pol-jalowka-podwyzszenia-krzyza-swietego",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Saint Nicholas Chapel",
+        "local": "Kaplica św. Mikołaja",
+        "country": "PL",
+        "seat": "Bachury",
+        "address": [
+          "Bachury 22, gmina Michałowo (52.97107, 23.78696)"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-podwyzszenia-krzyza-swietego-w-jalowce",
+          "https://www.cerkiew.com.pl/index.php?Itemid=274&id=93&lang=pl&option=com_content&view=article",
+          "https://mapcarta.com/W477506899"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-nowa-wola-dormition-cemetery-chapel",
+        "parent": "pl-pol-nowa-wola-narodzenia-sw-jana-chrzciciela",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Dormition of the Mother of God Cemetery Chapel",
+        "local": "Kaplica cmentarna Zaśnięcia Matki Bożej",
+        "country": "PL",
+        "seat": "Nowa Wola",
+        "address": [
+          "Nowa Wola, cmentarz prawosławny, gmina Michałowo (52.988583, 23.607028)"
+        ],
+        "sources": [
+          "https://parafianowawola.fundacjanowawola.pl/dzieje-parafii/",
+          "https://fundacjanowawola.pl/nabozenstwo-w-kaplicy-na-cmentarzu-4/",
+          "https://zabytek.pl/pl/obiekty/nowa-wola-cerkiew-unicka-ob-cmentarna-cerkiew-prawoslawna-pw-"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-piatienka-exaltation-holy-cross",
+        "parent": "pl-pol-topolany-przemienienia-panskiego",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "name": "Church of the Exaltation of the Holy Cross in Piatienka",
+        "local": "Cerkiew Podwyższenia Krzyża Pańskiego na uroczysku Piatienka",
+        "country": "PL",
+        "seat": "Folwarki Tylwickie",
+        "address": [
+          "Uroczysko Piatienka koło Folwarków Tylwickich, gmina Michałowo (53.015861, 23.448556)"
+        ],
+        "sources": [
+          "https://orthodox.bialystok.pl/swiateczna-boska-liturgia-w-uroczysku-piatienka-k-folwark-tylwickich/",
+          "https://cerkiew.pl/ogloszenia/xxvi-pielgrzymka-piesza-do-piatienki",
+          "https://pcr.uwb.edu.pl/BKWP/files/BKWP_2000_6_024.pdf#page=2"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-potoka-saint-anna-chapel",
+        "parent": "pl-pol-topolany-przemienienia-panskiego",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Saint Anna Chapel",
+        "local": "Kaplica św. Anny",
+        "country": "PL",
+        "seat": "Potoka",
+        "address": [
+          "Potoka, gmina Michałowo (52.996667, 23.496667)"
+        ],
+        "sources": [
+          "https://www.radio.bialystok.pl/wiadomosci/index/id/174447",
+          "https://orthodoxia.pl/poswiecenie-kamienia-wegielnego-w-potoce/",
+          "https://wspolczesna.pl/nie-tylko-grabarka-przemienienie-panskie-w-topolanach-swieto-parafialne-w-malej-podlaskiej-wsi/ar/c1p2-29280653"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-piatienka-saint-paraskeva-chapel",
+        "parent": "pl-pol-topolany-przemienienia-panskiego",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Saint Paraskeva Chapel in Piatienka",
+        "local": "Kaplica św. Paraskiewy na uroczysku Piatienka",
+        "country": "PL",
+        "seat": "Folwarki Tylwickie",
+        "address": [
+          "Uroczysko Piatienka koło Folwarków Tylwickich, gmina Michałowo (53.016275, 23.445458)"
+        ],
+        "sources": [
+          "https://cerkiew.pl/polska/pielgrzymka-bractwa-trzech-swietych-hierarchow-do-jalowki",
+          "https://pcr.uwb.edu.pl/BKWP/files/BKWP_2000_6_024.pdf#page=2",
+          "https://www.openstreetmap.org/way/885689823"
+        ],
+        "checked": "2026-12-16"
+      }
+    ]
+  }
+}

@@ -1,20 +1,1212 @@
 {
   "v": 1,
   "country": "LT",
-  "checked": "2026-11-14",
-  "status": "not published pending current official parent confirmation as a distinct active body",
+  "checked": "2026-12-16",
   "candidates": [
-    {"name": "All Russian Saints Orthodox Chapel", "place": "Vievis", "claimed_parent": "ru-vilnius", "discovery": "https://orthodox-world.org/en/i/16650/lithuania/vilnius/vievis/chapel/all-russian-saints-orthodox-chapel"},
-    {"name": "Saint Alexander Nevsky Orthodox Church", "place": "Vilnius", "claimed_parent": "ru-vilnius", "discovery": "https://orthodox-world.org/en/i/16660/lithuania/vilnius/vilnius/church/saint-alexander-nevsky-orthodox-church"},
-    {"name": "Saint Tikhon Orthodox Church", "place": "Vilnius", "claimed_parent": "ru-vilnius", "discovery": "https://orthodox-world.org/en/i/16664/lithuania/vilnius/vilnius/church/saint-tikhon-orthodox-church"},
-    {"name": "Saint Barbara Orthodox Church", "place": "Vilnius", "claimed_parent": "ru-vilnius", "discovery": "https://orthodox-world.org/en/i/16665/lithuania/vilnius/vilnius/church/saint-barbara-orthodox-church"},
-    {"name": "Saint George the Conqueror Orthodox Chapel", "place": "Vilnius", "claimed_parent": "ru-vilnius", "discovery": "https://orthodox-world.org/en/i/16666/lithuania/vilnius/vilnius/chapel/saint-george-the-conqueror-orthodox-chapel"},
-    {"name": "Protection of the Virgin Orthodox Church", "place": "Vilnius", "claimed_parent": "ru-vilnius", "discovery": "https://orthodox-world.org/en/i/16667/lithuania/vilnius/vilnius/church/protection-of-the-virgin-orthodox-church"},
-    {"name": "Transfiguration of Our Lord Orthodox Church", "place": "Rudamina", "claimed_parent": "ru-vilnius", "discovery": "https://orthodox-world.org/en/i/16668/lithuania/vilnius/rudamina/church/transfiguration-of-our-lord-orthodox-church"},
-    {"name": "Repnin Orthodox Chapel", "place": "Vilnius", "claimed_parent": "ru-vilnius", "discovery": "https://orthodox-world.org/en/i/16670/lithuania/vilnius/vilnius/chapel/repnin-orthodox-chapel"},
-    {"name": "Saint Pokrovsky Orthodox Church", "place": "Vilnius", "claimed_parent": "ru-vilnius", "discovery": "https://orthodox-world.org/en/i/16671/lithuania/vilnius/vilnius/church/saint-pokrovsky-orthodox-church"},
-    {"name": "Saint John of Kronstadt Orthodox Chapel", "place": "Mikniškės", "claimed_parent": "ru-vilnius", "discovery": "https://orthodox-world.org/en/i/16711/lithuania/vilnius/mikni%C5%A1k%C4%97s/church/saint-john-of-kronstadt-orthodox-chapel", "official_note": "The official diocese identifies this as a burial chapel within the existing Mikniškės community, not a distinct subordinate body."},
-    {"name": "All the Afflicted Mother of God Orthodox Church", "place": "Šalčininkai", "claimed_parent": "ru-vilnius", "discovery": "https://orthodox-world.org/en/i/17626/lithuania/vilnius/%C5%A1al%C4%8Dininkai/church/all-the-afflicted-mother-of-god-orthodox-church"},
-    {"name": "Saint John of Kronstadt Orthodox Chapel", "place": "Šalčininkai", "claimed_parent": "ru-vilnius", "discovery": "https://orthodox-world.org/en/i/17627/lithuania/vilnius/%C5%A1al%C4%8Dininkai/chapel/saint-john-of-kronstadt-orthodox-chapel"}
-  ]
+    {
+      "name": "All Russian Saints Orthodox Chapel",
+      "place": "Vievis",
+      "status": "hold",
+      "reason": "No current primary listing or public worship confirmation for a separate chapel. The active Dormition parish is already published.",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-uspeniia-presviatoi-bogoroditsi"
+      ]
+    },
+    {
+      "name": "Saint Alexander Nevsky Orthodox Church",
+      "place": "Vilnius",
+      "status": "merge",
+      "reason": "The official parish card identifies it as the existing Mary Magdalene convent's principal public church, with shared identity, address and caretaker. Existing convent row enriched.",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-sv-blg-kn-aleksandra-nevskogo",
+        "https://www.orthodoxy.lt/marie-magdalininskii-monastyr"
+      ]
+    },
+    {
+      "name": "Saint Tikhon of Zadonsk Orthodox Church",
+      "place": "Vilnius",
+      "status": "hold",
+      "reason": "Euphrosyne cemetery cave chapel. No current official visitor worship or separately operating community verified. Unrelated patriarch Tikhon commemorations were excluded.",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy"
+      ]
+    },
+    {
+      "name": "Saint Barbara Orthodox Church",
+      "place": "Vilnius",
+      "status": "hold",
+      "reason": "Documented as a historical chapel at Markučiai. No current ecclesiastical operation or attending authority established.",
+      "sources": [
+        "https://obzor.lt/news/n7749.html"
+      ]
+    },
+    {
+      "name": "Saint George the Conqueror Orthodox Chapel",
+      "place": "Vilnius",
+      "status": "hold",
+      "reason": "Historic Orthodox Euphrosyne cemetery chapel. Current canonically affiliated host parish is published. No current evidence of independent visitor worship at the chapel.",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy"
+      ]
+    },
+    {
+      "name": "Protection of the Virgin Orthodox Church",
+      "place": "Vilnius",
+      "status": "exclude",
+      "reason": "Current official evidence associates Vilnius priest's parallel rectorship of the Protection Church with Inturkė. The distinct Vilnius Protection address on the search trail identifies the Vilnius Old Believer congregation, outside current scope.",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-pokrova-bozhiei-materi",
+        "https://www.starover.lt/vilnyusskaya-starovercheskaya-religioznaya-obschina/"
+      ]
+    },
+    {
+      "name": "Transfiguration of Our Lord Orthodox Church",
+      "place": "Rudamina",
+      "status": "exclude",
+      "reason": "Old church in Rudamina is a historical predecessor, not a separate present-day parish. The diocesan page records the active St Nicholas identity now published.",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-sviatitelia-nikolaia-arxiepiskopa-mirlikiiskogo"
+      ]
+    },
+    {
+      "name": "Repnin Orthodox Chapel",
+      "place": "Vilnius",
+      "status": "hold",
+      "reason": "Recognizable historic Vingis burial structure, without current source confirming active public worship and present ecclesiastical operation.",
+      "sources": [
+        "https://obzor.lt/news/n7749.html"
+      ]
+    },
+    {
+      "name": "Saint Pokrovsky Orthodox Church",
+      "place": "Vilnius",
+      "status": "exclude",
+      "reason": "Same Old Believer Protection Church at Naujininkų g. 20 as the other Vilnius Protection candidate.",
+      "sources": [
+        "https://www.starover.lt/vilnyusskaya-starovercheskaya-religioznaya-obschina/"
+      ]
+    },
+    {
+      "name": "Saint John of Kronstadt Orthodox Chapel",
+      "place": "Mikniškės",
+      "status": "hold",
+      "reason": "Burial chapel within the existing Mikniškės community. No current distinct public worship evidence.",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-vo-imia-ikoni-boziei-materi-vsex-skorbiashhix-radost"
+      ]
+    },
+    {
+      "name": "All the Afflicted Mother of God Orthodox Church",
+      "place": "Šalčininkai",
+      "status": "hold",
+      "reason": "Diocesan record lists this dedication only at Mikniškės in the district, with distinct St Tikhon dedication in Šalčininkai town. No separate town venue verified.",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy",
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-sviatitelia-tixona-patriarxa-moskovskogo-i-vseia-rusi"
+      ]
+    },
+    {
+      "name": "Saint John of Kronstadt Orthodox Chapel",
+      "place": "Šalčininkai",
+      "status": "hold",
+      "reason": "Likely district-town duplicate of the Mikniškės burial chapel, though source only names the town broadly. No separately confirmed canonical site in town.",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy"
+      ]
+    },
+    {
+      "name": "Lower Church of the Holy Vilnius Martyrs",
+      "place": "Vilnius",
+      "status": "ready",
+      "reason": "March 2025 official announcement and February 2026 liturgy report confirm a separate same-site lower church with an established Ukrainian congregation under the monastery's reported authority.",
+      "sources": [
+        "https://www.orthodoxy.lt/novosti/nove-misce-molitvi-ukrayinskoyi-pravoslavnoyi-gromadi-m-vilnyusa-nizhnii-khram-svyato-dukhovogo-monastirya",
+        "https://www.orthodoxy.lt/novosti/moleben-mir-ru",
+        "https://www.orthodoxy.lt/sviato-duxov-monastyr"
+      ]
+    },
+    {
+      "name": "Ukrainian All Saints diaspora community",
+      "place": "Lithuania",
+      "status": "hold",
+      "reason": "Government diaspora directory names a 2017 Kyiv Patriarchate registration without current ecclesiastical confirmation, venue or evidence that it became a current OCU parish. OCU priest in recognized Constantinople use is pastoral service of the Lithuanian Exarchate, already included. No new jurisdiction is inferred.",
+      "sources": [
+        "https://i-lug.gov.ua/foreign-ukrainians/lithuania",
+        "https://ua.ortodoksas.lt/2026/04/otec-yeremija.html",
+        "https://vzcz.church.ua/2026/02/09/pro-sluzhinnya-zaxidnojevropejskogo-vikariatstva-ukrajinskoji-pravoslavnoji-cerkvi/"
+      ]
+    }
+  ],
+  "earlier_review": {
+    "v": 1,
+    "country": "LT",
+    "checked": "2026-11-14",
+    "status": "not published pending current official parent confirmation as a distinct active body"
+  },
+  "current_roster": {
+    "v": 1,
+    "country": "LT",
+    "checked": "2026-12-16",
+    "mp_roster": "https://www.orthodoxy.lt/khramy",
+    "ep_roster": "https://obl.lt/lt/parapijos",
+    "deaneries": "https://www.orthodoxy.lt/blagochiniya",
+    "baseline": {
+      "ru-vilnius": 56,
+      "ep-lithuania": 10
+    },
+    "reconciliation": [
+      {
+        "id": "lt-mp-alytus-protection-parish",
+        "locality": "Alytus",
+        "official_page": "https://www.orthodoxy.lt/khramy/alitusskii-pravoslavnyi-prikhod-v-chest-pokrova",
+        "deanery": "Каунасское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": "No worship address published by the archdiocese. Existing canonical parish retained.",
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-vilnius-catherine-parish",
+        "locality": "Vilnius",
+        "official_page": "https://www.orthodoxy.lt/khramy/cerkov-v-chest-sviatoi-velikomuchenici-ekaterini",
+        "deanery": "Виленское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": {
+          "source": "https://ekaterininskaja.lt",
+          "response": "https://ekaterininskaja.lt",
+          "status": 200,
+          "title": "Храм св. вмчц. Екатерины",
+          "mailto": [],
+          "tel": []
+        }
+      },
+      {
+        "id": "lt-mp-jonava-resurrection-parish",
+        "locality": "Jonava",
+        "official_page": "https://www.orthodoxy.lt/khramy/cerkov-v-chest-voskreseniya-khristova-v-ionave",
+        "deanery": "Каунасское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": "Archdiocese gives the same address as the legal apartment register, but the liturgy description identifies a school room without a current exact worship address. Keep public phone and email and omit apartment as a worship location.",
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-ukmerge-resurrection-parish",
+        "locality": "Ukmergė",
+        "official_page": "https://www.orthodoxy.lt/khramy/cerkov-v-chest-voskreseniya-khristova-v-ukmyarge",
+        "deanery": "Каунасское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-vilnius-dormition-cathedral",
+        "locality": "Vilnius",
+        "official_page": "https://www.orthodoxy.lt/khramy/kafedralnii-sobor-v-chest-uspeniia-boziei-materi-prechistenskii-kafedralnii-sobor",
+        "deanery": "Виленское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-tytuvenai-kazan-icon-parish",
+        "locality": "Tytuvėnai",
+        "official_page": "https://www.orthodoxy.lt/khramy/khram-v-chest-ikony-bozhiei-materi-kazanskaya",
+        "deanery": "Каунасское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-vilnius-peter-paul-parish",
+        "locality": "Vilnius",
+        "official_page": "https://www.orthodoxy.lt/khramy/khram-v-chest-pervoverkhovnykh-apostolov-petra-i-pavla",
+        "deanery": "Виленское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": {
+          "source": "https://newvilnia.lt",
+          "response": "https://newvilnia.lt",
+          "status": 200,
+          "title": "",
+          "mailto": [],
+          "tel": []
+        }
+      },
+      {
+        "id": "lt-mp-inturke-protection-parish",
+        "locality": "Inturkė",
+        "official_page": "https://www.orthodoxy.lt/khramy/khram-v-chest-pokrova-bozhiei-materi",
+        "deanery": "Висагинское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-kruonis-protection-parish",
+        "locality": "Kruonis",
+        "official_page": "https://www.orthodoxy.lt/khramy/khram-v-chest-pokrova-presvyatoi-bogorodicy-v-kruonise",
+        "deanery": "Каунасское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": {
+          "source": "https://www.tstparapija.lt",
+          "response": "https://www.tstparapija.lt/ru",
+          "status": 200,
+          "title": "Храм Святой Троицы — Мариямполе",
+          "mailto": [
+            "tstparapija@gmail.com"
+          ],
+          "tel": [
+            "+37065647078"
+          ]
+        }
+      },
+      {
+        "id": "lt-mp-kedainiai-transfiguration-parish",
+        "locality": "Kėdainiai",
+        "official_page": "https://www.orthodoxy.lt/khramy/khram-v-chest-preobrazheniya-gospodnya",
+        "deanery": "Каунасское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-raguva-nativity-theotokos-parish",
+        "locality": "Raguva",
+        "official_page": "https://www.orthodoxy.lt/khramy/khram-v-chest-rozhdestva-bogorodicy",
+        "deanery": "Висагинское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-visaginas-john-baptist-parish",
+        "locality": "Visaginas",
+        "official_page": "https://www.orthodoxy.lt/khramy/khram-v-chest-rozhdestva-proroka-i-predtechi-i-krestitelya-ioanna",
+        "deanery": "Висагинское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-vilnius-mary-magdalene-monastery",
+        "locality": "Vilnius",
+        "official_page": "https://www.orthodoxy.lt/khramy/khram-v-chest-sv-blg-kn-aleksandra-nevskogo",
+        "deanery": "Виленское",
+        "disposition": "Current Vilnius St Alexander Nevsky card is the named main worship site of the already published convent at the same property. Update that row with its active worship and contacts rather than duplicate.",
+        "address_note": null,
+        "own_website_check": {
+          "source": "https://www.magdala.lt",
+          "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.magdala.lt'. (_ssl.c:1032)>"
+        }
+      },
+      {
+        "id": "lt-mp-marijampole-trinity-parish",
+        "locality": "Marijampolė",
+        "official_page": "https://www.orthodoxy.lt/khramy/khram-v-chest-svyatoi-troicy-v-g-mariyampole",
+        "deanery": "Каунасское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": {
+          "source": "https://www.tstparapija.lt/ru",
+          "response": "https://www.tstparapija.lt/ru",
+          "status": 200,
+          "title": "Храм Святой Троицы — Мариямполе",
+          "mailto": [
+            "tstparapija@gmail.com"
+          ],
+          "tel": [
+            "+37065647078"
+          ]
+        }
+      },
+      {
+        "id": "lt-mp-siauliai-peter-paul-parish",
+        "locality": "Šiauliai",
+        "official_page": "https://www.orthodoxy.lt/khramy/khram-v-chest-svyatykh-pervoverkhovnykh-apostolov-petra-i-pavla",
+        "deanery": "Каунасское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-panevezys-resurrection-parish",
+        "locality": "Panevėžys",
+        "official_page": "https://www.orthodoxy.lt/khramy/khram-v-chest-voskreseniya-gospodnya",
+        "deanery": "Висагинское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-kaunas-resurrection-church",
+        "locality": "Kaunas",
+        "official_page": "https://www.orthodoxy.lt/khramy/khram-v-chest-voskreseniya-khristova",
+        "deanery": "Каунасское",
+        "disposition": "Ready. The diocese separately names this reopened active church as attached to the Cathedral Parish, at the same street number in a separate building. It is distinct from the Constantinople parish on Aukštaičių Street.",
+        "address_note": null,
+        "own_website_check": {
+          "source": "https://www.blagovest.lt",
+          "response": "https://www.blagovest.lt",
+          "status": 200,
+          "title": "Blagovest",
+          "mailto": [
+            "blagovest.kaunas@gmail.com"
+          ],
+          "tel": [
+            "+370 37 20-95-63",
+            "+370-655-57357"
+          ]
+        }
+      },
+      {
+        "id": "lt-mp-utena-ascension-parish",
+        "locality": "Utena",
+        "official_page": "https://www.orthodoxy.lt/khramy/khram-v-chest-vozneseniya-gospodnya",
+        "deanery": "Висагинское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-zarasai-all-saints-parish",
+        "locality": "Zarasai",
+        "official_page": "https://www.orthodoxy.lt/khramy/khram-v-chest-vsekh-svyatykh",
+        "deanery": "Висагинское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-visaginas-presentation-panteleimon-parish",
+        "locality": "Visaginas",
+        "official_page": "https://www.orthodoxy.lt/khramy/khram-v-chest-vvedeniya-vo-khram-bozhiei-materi-i-vo-imya-velikomuchenika-panteleimona",
+        "deanery": "Висагинское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": {
+          "source": "https://vvedenie.org/services.php",
+          "response": "https://vvedenie.org/services.php",
+          "status": 200,
+          "title": "���������� ������������ � ����� ��. ���. ������������",
+          "mailto": [],
+          "tel": []
+        }
+      },
+      {
+        "id": "lt-mp-svencionys-trinity-parish",
+        "locality": "Švenčionys",
+        "official_page": "https://www.orthodoxy.lt/khramy/khram-v-chest-zhivotvoryashei-troicy",
+        "deanery": "Висагинское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-silute-archangel-michael-parish",
+        "locality": "Šilutė",
+        "official_page": "https://www.orthodoxy.lt/khramy/khram-vo-imya-arkhistratiga-bozhiya-mikhaila",
+        "deanery": "Клайпедское",
+        "disposition": "Canonical community is confirmed. Orthodox roster names no particular public worship entrance. A secondary source names a school whose site confirms its own address, but published assurance of a current public service at that specific address is missing.",
+        "address_note": "Canonical community is confirmed. Orthodox roster names no particular public worship entrance. A secondary source names a school whose site confirms its own address, but published assurance of a current public service at that specific address is missing.",
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-vilnius-euphrosyne-parish",
+        "locality": "Vilnius",
+        "official_page": "https://www.orthodoxy.lt/khramy/khram-vo-imya-prepodobnoi-evfrosinii-polockoi",
+        "deanery": "Виленское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": {
+          "source": "https://www.cerkvica.lt",
+          "response": "https://www.cerkvica.lt/ru/",
+          "status": 200,
+          "title": "Главная",
+          "mailto": [],
+          "tel": []
+        }
+      },
+      {
+        "id": "lt-mp-lebeniskiai-nicander-parish",
+        "locality": "Lebeniškiai",
+        "official_page": "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyashennomuchenika-nikandra",
+        "deanery": "Висагинское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-gegabrasta-nicholas-parish",
+        "locality": "Gegabrasta",
+        "official_page": "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyatitelya-nikolaya",
+        "deanery": "Висагинское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": "Archdiocese lists the settlement without a street address.",
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-uzusaliai-alexander-nevsky-parish",
+        "locality": "Užusaliai",
+        "official_page": "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyatogo-blagovernogo-knyazya-aleksandra-nevskogo",
+        "deanery": "Каунасское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": "Archdiocese lists the settlement without a street address.",
+        "own_website_check": {
+          "source": "https://www.tstparapija.lt",
+          "response": "https://www.tstparapija.lt/ru",
+          "status": 200,
+          "title": "Храм Святой Троицы — Мариямполе",
+          "mailto": [
+            "tstparapija@gmail.com"
+          ],
+          "tel": [
+            "+37065647078"
+          ]
+        }
+      },
+      {
+        "id": "lt-mp-anyksciai-alexander-nevsky-parish",
+        "locality": "Anykščiai",
+        "official_page": "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyatogo-blagovernogo-knyazya-aleksandra-nevskogo-v-anikshyai",
+        "deanery": "Висагинское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-rokiskis-alexander-nevsky-parish",
+        "locality": "Rokiškis",
+        "official_page": "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyatogo-blagovernogo-knyazya-aleksandra-nevskogo-v-rokishkis",
+        "deanery": "Висагинское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-vilnius-constantine-michael-parish",
+        "locality": "Vilnius",
+        "official_page": "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyatogo-ravnoapostolnogo-carya-konstantina-i-prepodobnogo-mikhaila-maleina",
+        "deanery": "Виленское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": {
+          "source": "https://www.kimp.lt",
+          "response": "https://kimp.lt/",
+          "status": 200,
+          "title": "Храм святых Константина и Михаила",
+          "mailto": [],
+          "tel": []
+        }
+      },
+      {
+        "id": "lt-mp-taurage-vilnius-martyrs-parish",
+        "locality": "Tauragė",
+        "official_page": "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyatykh-vilenskikh-muchenikov-antoniya-ioanna-i-evstafiya",
+        "deanery": "Каунасское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-raseiniai-trinity-parish",
+        "locality": "Raseiniai",
+        "official_page": "https://www.orthodoxy.lt/khramy/khram-vo-imya-zhivotvoryashei-troicy",
+        "deanery": "Каунасское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-kaunas-annunciation-cathedral",
+        "locality": "Kaunas",
+        "official_page": "https://www.orthodoxy.lt/khramy/sobor-v-chest-blagovesheniya-presvyatoi-bogorodicy",
+        "deanery": "Каунасское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": {
+          "source": "https://www.blagovest.lt",
+          "response": "https://www.blagovest.lt",
+          "status": 200,
+          "title": "Blagovest",
+          "mailto": [
+            "blagovest.kaunas@gmail.com"
+          ],
+          "tel": [
+            "+370 37 20-95-63",
+            "+370-655-57357"
+          ]
+        }
+      },
+      {
+        "id": "lt-mp-palanga-iveron-parish",
+        "locality": "Palanga",
+        "official_page": "https://www.orthodoxy.lt/khramy/xram-v-chest-ikoni-boziei-materi-iverskaia",
+        "deanery": "Клайпедское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": {
+          "source": "https://cerkov.lt",
+          "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'cerkov.lt'. (_ssl.c:1032)>"
+        }
+      },
+      {
+        "id": "lt-mp-kolainiai-dormition-parish",
+        "locality": "Kolainiai",
+        "official_page": "https://www.orthodoxy.lt/khramy/xram-v-chest-ikoni-boziei-materi-smolenskaia",
+        "deanery": "Клайпедское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": "Archdiocese lists the settlement without a street address. The diocesan title and parish registration identify a single Smolensk Icon church, not a second Dormition church.",
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-druskininkai-sorrowful-icon-parish",
+        "locality": "Druskininkai",
+        "official_page": "https://www.orthodoxy.lt/khramy/xram-v-chest-ikoni-boziei-materi-vsex-skorbiashhix-radost",
+        "deanery": "Виленское окружное",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": {
+          "source": "https://cerkov-druskininkai.org",
+          "response": "https://cerkov-druskininkai.org",
+          "status": 200,
+          "title": "ХРАМ В ЧЕСТЬ ИКОНЫ БОЖИЕЙ МАТЕРИ «ВСЕХ СКОРБЯЩИХ РАДОСТЬ»",
+          "mailto": [
+            "cerkov.druskininkai@gmail.com"
+          ],
+          "tel": [
+            "+370 (618) 41423"
+          ]
+        }
+      },
+      {
+        "id": "lt-mp-kaunatava-sorrowful-icon-parish",
+        "locality": "Kaunatava",
+        "official_page": "https://www.orthodoxy.lt/khramy/xram-v-chest-ikoni-boziei-materi-vsex-skorbiashhix-radost-2",
+        "deanery": "Клайпедское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": "Archdiocese lists the settlement without a street address.",
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-vilnius-sign-icon-parish",
+        "locality": "Vilnius",
+        "official_page": "https://www.orthodoxy.lt/khramy/xram-v-chest-ikoni-boziei-materi-znamenie",
+        "deanery": "Виленское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": {
+          "source": "https://znamenskajavilnius.lt",
+          "error": "<urlopen error timed out>"
+        }
+      },
+      {
+        "id": "lt-mp-vilnius-nicholas-parish",
+        "locality": "Vilnius",
+        "official_page": "https://www.orthodoxy.lt/khramy/xram-v-chest-pereneseniia-moshhei-sviatitelia-nikolaia-chudotvorca",
+        "deanery": "Виленское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-klaipeda-protection-nicholas-parish",
+        "locality": "Klaipėda",
+        "official_page": "https://www.orthodoxy.lt/khramy/xram-v-chest-pokrova-boziei-materi-i-v-chest-sviatitelia-nikolaia-arxiepiskopa-mirlikiiskogo",
+        "deanery": "Клайпедское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": {
+          "source": "https://www.pokrov.lt",
+          "response": "https://www.pokrov.lt",
+          "status": 200,
+          "title": "Православный Покрово-Никольский храм (г. Клайпеда, Литва) - Официальный сайт православного Покрово-Никольского храма",
+          "mailto": [],
+          "tel": []
+        }
+      },
+      {
+        "id": "lt-mp-trakai-nativity-theotokos-parish",
+        "locality": "Trakai",
+        "official_page": "https://www.orthodoxy.lt/khramy/xram-v-chest-rozdestva-boziei-materi",
+        "deanery": "Виленское окружное",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-bukiskis-nativity-parish",
+        "locality": "Bukiškis",
+        "official_page": "https://www.orthodoxy.lt/khramy/xram-v-chest-rozdestva-xristova",
+        "deanery": "Виленское окружное",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": {
+          "source": "https://bukhram.lt",
+          "response": "https://bukhram.lt",
+          "status": 200,
+          "title": "Kristaus Gimimo stačiatikių bažnyčia Bukiškyje | Pamaldos ir kontaktai",
+          "mailto": [],
+          "tel": []
+        }
+      },
+      {
+        "id": "lt-mp-rudamina-nicholas-parish",
+        "locality": "Rudamina",
+        "official_page": "https://www.orthodoxy.lt/khramy/xram-v-chest-sviatitelia-nikolaia-arxiepiskopa-mirlikiiskogo",
+        "deanery": "Виленское окружное",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-salcininkai-tikhon-parish",
+        "locality": "Šalčininkai",
+        "official_page": "https://www.orthodoxy.lt/khramy/xram-v-chest-sviatitelia-tixona-patriarxa-moskovskogo-i-vseia-rusi",
+        "deanery": "Виленское окружное",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-mazeikiai-dormition-parish",
+        "locality": "Mažeikiai",
+        "official_page": "https://www.orthodoxy.lt/khramy/xram-v-chest-uspeniia-boziei-materi",
+        "deanery": "Клайпедское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-vievis-dormition-parish",
+        "locality": "Vievis",
+        "official_page": "https://www.orthodoxy.lt/khramy/xram-v-chest-uspeniia-presviatoi-bogorodici",
+        "deanery": "Виленское окружное",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": {
+          "source": "https://jewie.lt",
+          "response": "https://www.jewie.lt/",
+          "status": 200,
+          "title": "ПРИХОД УСПЕНИЯ ПРЕСВЯТОЙ БОГОРОДИЦЫ Г.ВЕВИС",
+          "mailto": [
+            "info@jewie.lt"
+          ],
+          "tel": []
+        }
+      },
+      {
+        "id": "lt-mp-geisiskes-george-parish",
+        "locality": "Geisiškės",
+        "official_page": "https://www.orthodoxy.lt/khramy/xram-v-chest-velikomuchenika-georgiia-pobedonosca",
+        "deanery": "Виленское окружное",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-klaipeda-all-russian-saints-parish",
+        "locality": "Klaipėda",
+        "official_page": "https://www.orthodoxy.lt/khramy/xram-v-chest-vsex-russkix-sviatix",
+        "deanery": "Клайпедское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": {
+          "source": "https://vrscerkov.eu",
+          "error": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1032)>"
+        }
+      },
+      {
+        "id": "lt-mp-vilnius-archangel-michael-parish",
+        "locality": "Vilnius",
+        "official_page": "https://www.orthodoxy.lt/khramy/xram-vo-imia-arxistratiga-mixaila",
+        "deanery": "Виленское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": {
+          "source": "https://www.amcerkov.lt",
+          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+        }
+      },
+      {
+        "id": "lt-mp-mikniskes-sorrowful-icon-parish",
+        "locality": "Mikniškės",
+        "official_page": "https://www.orthodoxy.lt/khramy/xram-vo-imia-ikoni-boziei-materi-vsex-skorbiashhix-radost",
+        "deanery": "Виленское окружное",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": "Archdiocese lists the settlement without a street address.",
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-pabrade-sergius-parish",
+        "locality": "Pabradė",
+        "official_page": "https://www.orthodoxy.lt/khramy/xram-vo-imia-prepodobnogo-sergiia-radonezskogo",
+        "deanery": "Виленское окружное",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-vieksniai-sergius-parish",
+        "locality": "Viekšniai",
+        "official_page": "https://www.orthodoxy.lt/khramy/xram-vo-imia-prepodobnogo-sergiia-radonezskogo-2",
+        "deanery": "Клайпедское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-semeliskes-nicholas-parish",
+        "locality": "Semeliškės",
+        "official_page": "https://www.orthodoxy.lt/khramy/xram-vo-imia-sviatitelia-nikolaia-arxiepiskopa-mirlikiiskogo",
+        "deanery": "Виленское окружное",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-telsiai-nicholas-parish",
+        "locality": "Telšiai",
+        "official_page": "https://www.orthodoxy.lt/khramy/xram-vo-imia-sviatitelia-nikolaia-chudotvorca",
+        "deanery": "Клайпедское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-uzpaliai-nicholas-parish",
+        "locality": "Užpaliai",
+        "official_page": "https://www.orthodoxy.lt/khramy/xram-vo-imia-sviatitelia-nikolaia-chudotvorca-uzpaliai",
+        "deanery": "Висагинское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-klaipeda-faith-hope-love-sophia-parish",
+        "locality": "Klaipėda",
+        "official_page": "https://www.orthodoxy.lt/khramy/xram-vo-imia-sviatix-muchenic-veri-nadezdi-liubovi-i-materi-ix-sofii",
+        "deanery": "Клайпедское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-kybartai-alexander-nevsky-parish",
+        "locality": "Kybartai",
+        "official_page": "https://www.orthodoxy.lt/khramy/xram-vo-imia-sviatogo-blagovernogo-kniazia-aleksandra-nevskogo-kibartai",
+        "deanery": "Каунасское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      },
+      {
+        "id": "lt-mp-vilnius-paraskeva-parish",
+        "locality": "Vilnius",
+        "official_page": "https://www.orthodoxy.lt/khramy/xram-vo-imia-velikomuchenici-paraskevi-piatnici",
+        "deanery": "Виленское",
+        "disposition": "Existing body matched by exact local name, dedication and locality.",
+        "address_note": null,
+        "own_website_check": null
+      }
+    ]
+  },
+  "deanery_membership": {
+    "v": 1,
+    "country": "LT",
+    "checked": "2026-12-16",
+    "authority": "https://www.orthodoxy.lt/blagochiniya",
+    "counts": {
+      "Vilnius City Deanery": 17,
+      "Vilnius District Deanery": 12,
+      "Kaunas Deanery": 14,
+      "Klaipėda Deanery": 10,
+      "Visaginas Deanery": 13
+    },
+    "membership": {
+      "lt-mp-alytus-protection-parish": {
+        "deanery": "lt-mp-kaunas-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/alitusskii-pravoslavnyi-prikhod-v-chest-pokrova",
+          "https://www.orthodoxy.lt/blagochiniya/kaunasskoe-blagochinie"
+        ]
+      },
+      "lt-mp-vilnius-catherine-parish": {
+        "deanery": "lt-mp-vilnius-city-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/cerkov-v-chest-sviatoi-velikomuchenici-ekaterini",
+          "https://www.orthodoxy.lt/blagochiniya/vilenskoe"
+        ]
+      },
+      "lt-mp-jonava-resurrection-parish": {
+        "deanery": "lt-mp-kaunas-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/cerkov-v-chest-voskreseniya-khristova-v-ionave",
+          "https://www.orthodoxy.lt/blagochiniya/kaunasskoe-blagochinie"
+        ]
+      },
+      "lt-mp-ukmerge-resurrection-parish": {
+        "deanery": "lt-mp-kaunas-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/cerkov-v-chest-voskreseniya-khristova-v-ukmyarge",
+          "https://www.orthodoxy.lt/blagochiniya/kaunasskoe-blagochinie"
+        ]
+      },
+      "lt-mp-vilnius-dormition-cathedral": {
+        "deanery": "lt-mp-vilnius-city-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/kafedralnii-sobor-v-chest-uspeniia-boziei-materi-prechistenskii-kafedralnii-sobor",
+          "https://www.orthodoxy.lt/blagochiniya/vilenskoe"
+        ]
+      },
+      "lt-mp-tytuvenai-kazan-icon-parish": {
+        "deanery": "lt-mp-kaunas-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/khram-v-chest-ikony-bozhiei-materi-kazanskaya",
+          "https://www.orthodoxy.lt/blagochiniya/kaunasskoe-blagochinie"
+        ]
+      },
+      "lt-mp-vilnius-peter-paul-parish": {
+        "deanery": "lt-mp-vilnius-city-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/khram-v-chest-pervoverkhovnykh-apostolov-petra-i-pavla",
+          "https://www.orthodoxy.lt/blagochiniya/vilenskoe"
+        ]
+      },
+      "lt-mp-inturke-protection-parish": {
+        "deanery": "lt-mp-visaginas-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/khram-v-chest-pokrova-bozhiei-materi",
+          "https://www.orthodoxy.lt/blagochiniya/visaginskoe"
+        ]
+      },
+      "lt-mp-kruonis-protection-parish": {
+        "deanery": "lt-mp-kaunas-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/khram-v-chest-pokrova-presvyatoi-bogorodicy-v-kruonise",
+          "https://www.orthodoxy.lt/blagochiniya/kaunasskoe-blagochinie"
+        ]
+      },
+      "lt-mp-kedainiai-transfiguration-parish": {
+        "deanery": "lt-mp-kaunas-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/khram-v-chest-preobrazheniya-gospodnya",
+          "https://www.orthodoxy.lt/blagochiniya/kaunasskoe-blagochinie"
+        ]
+      },
+      "lt-mp-raguva-nativity-theotokos-parish": {
+        "deanery": "lt-mp-visaginas-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/khram-v-chest-rozhdestva-bogorodicy",
+          "https://www.orthodoxy.lt/blagochiniya/visaginskoe"
+        ]
+      },
+      "lt-mp-visaginas-john-baptist-parish": {
+        "deanery": "lt-mp-visaginas-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/khram-v-chest-rozhdestva-proroka-i-predtechi-i-krestitelya-ioanna",
+          "https://www.orthodoxy.lt/blagochiniya/visaginskoe"
+        ]
+      },
+      "lt-mp-marijampole-trinity-parish": {
+        "deanery": "lt-mp-kaunas-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/khram-v-chest-svyatoi-troicy-v-g-mariyampole",
+          "https://www.orthodoxy.lt/blagochiniya/kaunasskoe-blagochinie"
+        ]
+      },
+      "lt-mp-siauliai-peter-paul-parish": {
+        "deanery": "lt-mp-kaunas-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/khram-v-chest-svyatykh-pervoverkhovnykh-apostolov-petra-i-pavla",
+          "https://www.orthodoxy.lt/blagochiniya/kaunasskoe-blagochinie"
+        ]
+      },
+      "lt-mp-panevezys-resurrection-parish": {
+        "deanery": "lt-mp-visaginas-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/khram-v-chest-voskreseniya-gospodnya",
+          "https://www.orthodoxy.lt/blagochiniya/visaginskoe"
+        ]
+      },
+      "lt-mp-utena-ascension-parish": {
+        "deanery": "lt-mp-visaginas-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/khram-v-chest-vozneseniya-gospodnya",
+          "https://www.orthodoxy.lt/blagochiniya/visaginskoe"
+        ]
+      },
+      "lt-mp-zarasai-all-saints-parish": {
+        "deanery": "lt-mp-visaginas-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/khram-v-chest-vsekh-svyatykh",
+          "https://www.orthodoxy.lt/blagochiniya/visaginskoe"
+        ]
+      },
+      "lt-mp-visaginas-presentation-panteleimon-parish": {
+        "deanery": "lt-mp-visaginas-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/khram-v-chest-vvedeniya-vo-khram-bozhiei-materi-i-vo-imya-velikomuchenika-panteleimona",
+          "https://www.orthodoxy.lt/blagochiniya/visaginskoe"
+        ]
+      },
+      "lt-mp-svencionys-trinity-parish": {
+        "deanery": "lt-mp-visaginas-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/khram-v-chest-zhivotvoryashei-troicy",
+          "https://www.orthodoxy.lt/blagochiniya/visaginskoe"
+        ]
+      },
+      "lt-mp-vilnius-euphrosyne-parish": {
+        "deanery": "lt-mp-vilnius-city-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/khram-vo-imya-prepodobnoi-evfrosinii-polockoi",
+          "https://www.orthodoxy.lt/blagochiniya/vilenskoe"
+        ]
+      },
+      "lt-mp-lebeniskiai-nicander-parish": {
+        "deanery": "lt-mp-visaginas-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyashennomuchenika-nikandra",
+          "https://www.orthodoxy.lt/blagochiniya/visaginskoe"
+        ]
+      },
+      "lt-mp-gegabrasta-nicholas-parish": {
+        "deanery": "lt-mp-visaginas-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyatitelya-nikolaya",
+          "https://www.orthodoxy.lt/blagochiniya/visaginskoe"
+        ]
+      },
+      "lt-mp-uzusaliai-alexander-nevsky-parish": {
+        "deanery": "lt-mp-kaunas-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyatogo-blagovernogo-knyazya-aleksandra-nevskogo",
+          "https://www.orthodoxy.lt/blagochiniya/kaunasskoe-blagochinie"
+        ]
+      },
+      "lt-mp-anyksciai-alexander-nevsky-parish": {
+        "deanery": "lt-mp-visaginas-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyatogo-blagovernogo-knyazya-aleksandra-nevskogo-v-anikshyai",
+          "https://www.orthodoxy.lt/blagochiniya/visaginskoe"
+        ]
+      },
+      "lt-mp-rokiskis-alexander-nevsky-parish": {
+        "deanery": "lt-mp-visaginas-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyatogo-blagovernogo-knyazya-aleksandra-nevskogo-v-rokishkis",
+          "https://www.orthodoxy.lt/blagochiniya/visaginskoe"
+        ]
+      },
+      "lt-mp-vilnius-constantine-michael-parish": {
+        "deanery": "lt-mp-vilnius-city-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyatogo-ravnoapostolnogo-carya-konstantina-i-prepodobnogo-mikhaila-maleina",
+          "https://www.orthodoxy.lt/blagochiniya/vilenskoe"
+        ]
+      },
+      "lt-mp-taurage-vilnius-martyrs-parish": {
+        "deanery": "lt-mp-kaunas-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyatykh-vilenskikh-muchenikov-antoniya-ioanna-i-evstafiya",
+          "https://www.orthodoxy.lt/blagochiniya/kaunasskoe-blagochinie"
+        ]
+      },
+      "lt-mp-raseiniai-trinity-parish": {
+        "deanery": "lt-mp-kaunas-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/khram-vo-imya-zhivotvoryashei-troicy",
+          "https://www.orthodoxy.lt/blagochiniya/kaunasskoe-blagochinie"
+        ]
+      },
+      "lt-mp-kaunas-annunciation-cathedral": {
+        "deanery": "lt-mp-kaunas-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/sobor-v-chest-blagovesheniya-presvyatoi-bogorodicy",
+          "https://www.orthodoxy.lt/blagochiniya/kaunasskoe-blagochinie"
+        ]
+      },
+      "lt-mp-palanga-iveron-parish": {
+        "deanery": "lt-mp-klaipeda-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/xram-v-chest-ikoni-boziei-materi-iverskaia",
+          "https://www.orthodoxy.lt/blagochiniya/klaipedskoe"
+        ]
+      },
+      "lt-mp-kolainiai-dormition-parish": {
+        "deanery": "lt-mp-klaipeda-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/xram-v-chest-ikoni-boziei-materi-smolenskaia",
+          "https://www.orthodoxy.lt/blagochiniya/klaipedskoe"
+        ]
+      },
+      "lt-mp-druskininkai-sorrowful-icon-parish": {
+        "deanery": "lt-mp-vilnius-district-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/xram-v-chest-ikoni-boziei-materi-vsex-skorbiashhix-radost",
+          "https://www.orthodoxy.lt/blagochiniya/vilenskoe-okruzhnoe"
+        ]
+      },
+      "lt-mp-kaunatava-sorrowful-icon-parish": {
+        "deanery": "lt-mp-klaipeda-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/xram-v-chest-ikoni-boziei-materi-vsex-skorbiashhix-radost-2",
+          "https://www.orthodoxy.lt/blagochiniya/klaipedskoe"
+        ]
+      },
+      "lt-mp-vilnius-sign-icon-parish": {
+        "deanery": "lt-mp-vilnius-city-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/xram-v-chest-ikoni-boziei-materi-znamenie",
+          "https://www.orthodoxy.lt/blagochiniya/vilenskoe"
+        ]
+      },
+      "lt-mp-vilnius-nicholas-parish": {
+        "deanery": "lt-mp-vilnius-city-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/xram-v-chest-pereneseniia-moshhei-sviatitelia-nikolaia-chudotvorca",
+          "https://www.orthodoxy.lt/blagochiniya/vilenskoe"
+        ]
+      },
+      "lt-mp-klaipeda-protection-nicholas-parish": {
+        "deanery": "lt-mp-klaipeda-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/xram-v-chest-pokrova-boziei-materi-i-v-chest-sviatitelia-nikolaia-arxiepiskopa-mirlikiiskogo",
+          "https://www.orthodoxy.lt/blagochiniya/klaipedskoe"
+        ]
+      },
+      "lt-mp-trakai-nativity-theotokos-parish": {
+        "deanery": "lt-mp-vilnius-district-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/xram-v-chest-rozdestva-boziei-materi",
+          "https://www.orthodoxy.lt/blagochiniya/vilenskoe-okruzhnoe"
+        ]
+      },
+      "lt-mp-bukiskis-nativity-parish": {
+        "deanery": "lt-mp-vilnius-district-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/xram-v-chest-rozdestva-xristova",
+          "https://www.orthodoxy.lt/blagochiniya/vilenskoe-okruzhnoe"
+        ]
+      },
+      "lt-mp-rudamina-nicholas-parish": {
+        "deanery": "lt-mp-vilnius-district-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/xram-v-chest-sviatitelia-nikolaia-arxiepiskopa-mirlikiiskogo",
+          "https://www.orthodoxy.lt/blagochiniya/vilenskoe-okruzhnoe"
+        ]
+      },
+      "lt-mp-salcininkai-tikhon-parish": {
+        "deanery": "lt-mp-vilnius-district-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/xram-v-chest-sviatitelia-tixona-patriarxa-moskovskogo-i-vseia-rusi",
+          "https://www.orthodoxy.lt/blagochiniya/vilenskoe-okruzhnoe"
+        ]
+      },
+      "lt-mp-mazeikiai-dormition-parish": {
+        "deanery": "lt-mp-klaipeda-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/xram-v-chest-uspeniia-boziei-materi",
+          "https://www.orthodoxy.lt/blagochiniya/klaipedskoe"
+        ]
+      },
+      "lt-mp-vievis-dormition-parish": {
+        "deanery": "lt-mp-vilnius-district-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/xram-v-chest-uspeniia-presviatoi-bogorodici",
+          "https://www.orthodoxy.lt/blagochiniya/vilenskoe-okruzhnoe"
+        ]
+      },
+      "lt-mp-geisiskes-george-parish": {
+        "deanery": "lt-mp-vilnius-district-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/xram-v-chest-velikomuchenika-georgiia-pobedonosca",
+          "https://www.orthodoxy.lt/blagochiniya/vilenskoe-okruzhnoe"
+        ]
+      },
+      "lt-mp-klaipeda-all-russian-saints-parish": {
+        "deanery": "lt-mp-klaipeda-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/xram-v-chest-vsex-russkix-sviatix",
+          "https://www.orthodoxy.lt/blagochiniya/klaipedskoe"
+        ]
+      },
+      "lt-mp-vilnius-archangel-michael-parish": {
+        "deanery": "lt-mp-vilnius-city-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/xram-vo-imia-arxistratiga-mixaila",
+          "https://www.orthodoxy.lt/blagochiniya/vilenskoe"
+        ]
+      },
+      "lt-mp-mikniskes-sorrowful-icon-parish": {
+        "deanery": "lt-mp-vilnius-district-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/xram-vo-imia-ikoni-boziei-materi-vsex-skorbiashhix-radost",
+          "https://www.orthodoxy.lt/blagochiniya/vilenskoe-okruzhnoe"
+        ]
+      },
+      "lt-mp-pabrade-sergius-parish": {
+        "deanery": "lt-mp-vilnius-district-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/xram-vo-imia-prepodobnogo-sergiia-radonezskogo",
+          "https://www.orthodoxy.lt/blagochiniya/vilenskoe-okruzhnoe"
+        ]
+      },
+      "lt-mp-vieksniai-sergius-parish": {
+        "deanery": "lt-mp-klaipeda-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/xram-vo-imia-prepodobnogo-sergiia-radonezskogo-2",
+          "https://www.orthodoxy.lt/blagochiniya/klaipedskoe"
+        ]
+      },
+      "lt-mp-semeliskes-nicholas-parish": {
+        "deanery": "lt-mp-vilnius-district-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/xram-vo-imia-sviatitelia-nikolaia-arxiepiskopa-mirlikiiskogo",
+          "https://www.orthodoxy.lt/blagochiniya/vilenskoe-okruzhnoe"
+        ]
+      },
+      "lt-mp-telsiai-nicholas-parish": {
+        "deanery": "lt-mp-klaipeda-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/xram-vo-imia-sviatitelia-nikolaia-chudotvorca",
+          "https://www.orthodoxy.lt/blagochiniya/klaipedskoe"
+        ]
+      },
+      "lt-mp-uzpaliai-nicholas-parish": {
+        "deanery": "lt-mp-visaginas-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/xram-vo-imia-sviatitelia-nikolaia-chudotvorca-uzpaliai",
+          "https://www.orthodoxy.lt/blagochiniya/visaginskoe"
+        ]
+      },
+      "lt-mp-klaipeda-faith-hope-love-sophia-parish": {
+        "deanery": "lt-mp-klaipeda-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/xram-vo-imia-sviatix-muchenic-veri-nadezdi-liubovi-i-materi-ix-sofii",
+          "https://www.orthodoxy.lt/blagochiniya/klaipedskoe"
+        ]
+      },
+      "lt-mp-kybartai-alexander-nevsky-parish": {
+        "deanery": "lt-mp-kaunas-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/xram-vo-imia-sviatogo-blagovernogo-kniazia-aleksandra-nevskogo-kibartai",
+          "https://www.orthodoxy.lt/blagochiniya/kaunasskoe-blagochinie"
+        ]
+      },
+      "lt-mp-vilnius-paraskeva-parish": {
+        "deanery": "lt-mp-vilnius-city-deanery",
+        "evidence": [
+          "https://www.orthodoxy.lt/khramy/xram-vo-imia-velikomuchenici-paraskevi-piatnici",
+          "https://www.orthodoxy.lt/blagochiniya/vilenskoe"
+        ]
+      }
+    },
+    "notes": [
+      "Both monasteries are detailed on the diocesan monasteries page as monasteries. The Mary Magdalene Convent church is separately listed by the Vilnius City Deanery as a place of worship, but this does not assign government of the monastery as an institution. Keep both monasteries directly attached to the diocese.",
+      "The Kaunas Resurrection and Vilnius Martyrs lower churches retain their immediate parish and monastery parents.",
+      "The Šilutė group is canonical but held pending confirmation that its school-based place of worship remains accessible to visitors. No independent deanery office contact or own website was published on the five official pages."
+    ]
+  }
 }

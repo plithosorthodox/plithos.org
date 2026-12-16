@@ -282,5 +282,760 @@
         "https://mitropolia.md/"
       ]
     }
-  ]
+  ],
+  "contact_review": {
+    "warmian-masurian": {
+      "v": 1,
+      "country": "PL",
+      "checked": "2026-12-16",
+      "live_shards": {
+        "pl-bialystok-gdansk.v1.json": {
+          "rows": 58,
+          "sha256": "c40c89a83282a3d25f77c06ffca05bc910d82a075e4774dfb6104c9125b9d361"
+        },
+        "poland.v1.json": {
+          "rows": 12,
+          "sha256": "24bfcdecba918edc2a2c49798a059fbfd84600aa9fad6dc0dda7cdab648207e7"
+        }
+      },
+      "authority": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://orthodox.olsztyn.pl/dekanat.html",
+        "https://cerkiew-gdansk.pl/dekanat-gdanski/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "rows": [
+        {
+          "id": "pl-pol-elk-sw-sw-apostolow-piotra-i-pawla",
+          "name": "Polish Orthodox Parish in Ełk (Św. św. apostołów Piotra i Pawła)",
+          "status": "verified contact update",
+          "note": "The diocese lists this priest number and the parish Website. The national parish table supplies the institutional mailbox. Older first-party lists offer different numbers; the current diocesan phone is independently confirmed by the local public hospital chaplaincy.",
+          "missing": [],
+          "sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://cerkiew.elk.pl/kontakt"
+          ]
+        },
+        {
+          "id": "pl-pol-braniewo-przemienienia-panskiego",
+          "name": "Polish Orthodox Parish in Braniewo (Przemienienia Pańskiego)",
+          "status": "verified contact update",
+          "note": "Exact live address matches own public footer. The current parish site publishes the mobile and its own order of the rector mailbox. Diocese confirms the landline.",
+          "missing": [],
+          "sources": [
+            "https://www.cerkiewbraniewo.pl/",
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ]
+        },
+        {
+          "id": "pl-pol-elblag-sw-marii-magdaleny",
+          "name": "Polish Orthodox Parish in Elbląg (Św. Marii Magdaleny)",
+          "status": "verified contact update",
+          "note": "Diocesan and deanery listings confirm the parish direct line and national church roster gives the parish mailbox. Heritage registry numbers the property 58-60; retained church-published parish address No. 58.",
+          "missing": [
+            "site"
+          ],
+          "sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://cerkiew-gdansk.pl/dekanat-gdanski/"
+          ]
+        },
+        {
+          "id": "pl-pol-orneta-sw-mikolaja",
+          "name": "Polish Orthodox Parish in Orneta (Św. Mikołaja)",
+          "status": "verified contact update",
+          "note": "Diocese gives Orneta local line and names the acting Braniewo priest. National church roster gives his parish line for this parish and Orneta mailbox. Previous own domain no longer resolves; the current official shared parish site has a dedicated Orneta page.",
+          "missing": [],
+          "sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://www.cerkiewbraniewo.pl/parafia-w-ornecie"
+          ]
+        },
+        {
+          "id": "pl-pol-paslek-sw-onufrego",
+          "name": "Polish Orthodox Parish in Pasłęk (Św. Onufrego)",
+          "status": "verified contact update",
+          "note": "Official sources list the Elblag rector as the public point of contact for this parish and directly publish his office number for it. No separate mailbox or owned site verified.",
+          "missing": [
+            "emails",
+            "site"
+          ],
+          "sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://cerkiew-gdansk.pl/dekanat-gdanski/"
+          ]
+        },
+        {
+          "id": "pl-pol-gizycko-sw-anny",
+          "name": "Polish Orthodox Parish in Giżycko (Św. Anny)",
+          "status": "verified contact update",
+          "note": "The deanery gives the current priest phone and the diocese confirms his posting. The deanery specifies the actual worship building at Warsaw Street 35, independently matched by the building map and in-person regional destination listing. This supersedes the older diocesan directory number 41 and former rectory address.",
+          "missing": [
+            "emails",
+            "site"
+          ],
+          "sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://orthodox.olsztyn.pl/dekanat.html",
+            "https://mapcarta.com/W255640929"
+          ],
+          "address_sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://orthodox.olsztyn.pl/dekanat.html",
+            "https://mapcarta.com/W255640929"
+          ]
+        },
+        {
+          "id": "pl-pol-gorowo-ilaweckie-zasniecia-nmp",
+          "name": "Polish Orthodox Parish in Górowo Iławeckie (Zaśnięcia NMP)",
+          "status": "verified contact update",
+          "note": "The diocese names Jaszczuk as acting priest, reconciling with the deanery listing the full-time post vacant. His office number and public mailbox appear in the official national row; local secondary line in deanery table was not retained.",
+          "missing": [
+            "site"
+          ],
+          "sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://orthodox.olsztyn.pl/dekanat.html"
+          ]
+        },
+        {
+          "id": "pl-pol-ketrzyn-narodzenia-nmp",
+          "name": "Polish Orthodox Parish in Kętrzyn (Narodzenia NMP)",
+          "status": "verified contact update",
+          "note": "Diocese publishes current priest mobile; national/deanery directories agree on fixed line and national directory names the same priest mailbox. The deanery supplies named official parish social page; no standalone own site verified.",
+          "missing": [
+            "site"
+          ],
+          "sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://orthodox.olsztyn.pl/dekanat.html"
+          ],
+          "verified_owned_social_page": "https://www.facebook.com/p/Parafia-Prawos%C5%82awna-pw-NNMP-w-K%C4%99trzynie-100064310336858"
+        },
+        {
+          "id": "pl-pol-korsze-sw-sw-apostolow-piotra-i-pawla",
+          "name": "Polish Orthodox Parish in Korsze (Św. św. apostołów Piotra i Pawła)",
+          "status": "verified contact update",
+          "note": "Same phone in all three Orthodox sources. Diocese places the parish at Mickiewicza 33; deanery reports 31/33. Retained the worship address in diocesan source.",
+          "missing": [
+            "emails",
+            "site"
+          ],
+          "sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://orthodox.olsztyn.pl/dekanat.html"
+          ]
+        },
+        {
+          "id": "pl-pol-kruklanki-sw-dymitra",
+          "name": "Polish Orthodox Parish in Kruklanki (Św. Dymitra)",
+          "status": "verified contact update",
+          "note": "Diocese confirms current priest and deanery publishes his phone for this exact church. Older national line is omitted.",
+          "missing": [
+            "emails",
+            "site"
+          ],
+          "sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://orthodox.olsztyn.pl/dekanat.html"
+          ]
+        },
+        {
+          "id": "pl-pol-lidzbark-warminski-sw-sw-apostolow-piotra-i-pawla",
+          "name": "Polish Orthodox Parish in Lidzbark Warmiński (Św. św. apostołów Piotra i Pawła)",
+          "status": "verified contact update",
+          "note": "Diocese identifies Jaszczuk as acting priest; deanery has full-time vacancy and a different number. Use the office and mailbox directly published for this exact row by the diocese and Orthodox national portal.",
+          "missing": [
+            "site"
+          ],
+          "sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://orthodox.olsztyn.pl/dekanat.html"
+          ]
+        },
+        {
+          "id": "pl-pol-mragowo-przemienienia-panskiego",
+          "name": "Polish Orthodox Parish in Mrągowo (Przemienienia Pańskiego)",
+          "status": "verified contact update",
+          "note": "The diocese lists the parish site. The deanery identifies current Tomasz Rubczewski and fixed line. National portal e-mail explicitly names the former priest; omitted. Parish-own contact form remains available.",
+          "missing": [
+            "emails"
+          ],
+          "sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://orthodox.olsztyn.pl/dekanat.html",
+            "https://cerkiewmragowo.wixsite.com/parafia/kontakt"
+          ],
+          "verified_owned_social_page": "https://www.facebook.com/cerkiewmragowo/"
+        },
+        {
+          "id": "pl-pol-olsztyn-opieki-matki-bozej",
+          "name": "Polish Orthodox Parish in Olsztyn (Opieki Matki Bożej)",
+          "status": "verified contact update",
+          "note": "Own current contact page explicitly gives worship address only and requests a call for mailing arrangements. Its phone and priest identity agree with the official portal mailbox.",
+          "missing": [],
+          "sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://orthodox.olsztyn.pl/kontakt.html"
+          ],
+          "address_sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://orthodox.olsztyn.pl/kontakt.html"
+          ]
+        },
+        {
+          "id": "pl-pol-orlowo-narodzenia-sw-jana-chrzciciela",
+          "name": "Polish Orthodox Parish in Orłowo (Narodzenia św. Jana Chrzciciela)",
+          "status": "verified contact update",
+          "note": "Diocese confirms current serving priest, deanery confirms published contact and house number. Corrected stray space in the postal code.",
+          "missing": [
+            "emails",
+            "site"
+          ],
+          "sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://orthodox.olsztyn.pl/dekanat.html"
+          ],
+          "address_sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://orthodox.olsztyn.pl/dekanat.html"
+          ]
+        },
+        {
+          "id": "pl-pol-orzysz-sw-jerzego",
+          "name": "Polish Orthodox Parish in Orzysz (Św. Jerzego)",
+          "status": "verified contact update",
+          "note": "The diocesan and deanery lists name the same serving priest; the deanery publishes the direct number for this exact parish. Older national e-mail names the former Mragowo rector and the old Wix subsection belongs to that pastoral arrangement.",
+          "missing": [
+            "emails",
+            "site"
+          ],
+          "sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://orthodox.olsztyn.pl/dekanat.html"
+          ],
+          "verified_owned_social_page": "https://www.facebook.com/CerkiewSwietegoJerzegoOrzysz/"
+        },
+        {
+          "id": "pl-pol-wegorzewo-sw-sw-apostolow-piotra-i-pawla",
+          "name": "Polish Orthodox Parish in Węgorzewo (Św. św. apostołów Piotra i Pawła)",
+          "status": "verified contact update",
+          "note": "The diocesan listing and national directory agree on site and that the Ketrzyn parish priest serves it, with a phone listed for Węgorzewo. The deanery page has a conflicting street number and lists the Korsze priest; avoid copying contacts from Korsze.",
+          "missing": [
+            "emails",
+            "site"
+          ],
+          "sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://orthodox.olsztyn.pl/dekanat.html"
+          ]
+        },
+        {
+          "id": "pl-pol-wojnowo-zasniecia-nmp",
+          "name": "Polish Orthodox Parish in Wojnowo (Zaśnięcia NMP)",
+          "status": "verified contact update",
+          "note": "Diocese lists the parish served by the Mragowo rector, and national directory directly gives his parish telephone and the Wojnowo mail address. The separately listed convent has its own office number.",
+          "missing": [
+            "site"
+          ],
+          "sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://orthodox.olsztyn.pl/dekanat.html"
+          ]
+        },
+        {
+          "id": "pl-pol-wojnowo-dormition-monastery",
+          "name": "Dormition of the Mother of God Monastery in Wojnowo",
+          "status": "verified contact update",
+          "note": "The deanery names the convent and directly gives address and telephone. The published 66-120 ZIP indicates a different Wojnowo. The linked convent domain does not resolve; the former Old Believers monastery elsewhere in the village is separate.",
+          "missing": [
+            "site"
+          ],
+          "sources": [
+            "https://orthodox.olsztyn.pl/dekanat.html",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://orthodox.bialystok.pl/monastery/"
+          ],
+          "address_sources": [
+            "https://orthodox.olsztyn.pl/dekanat.html",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://orthodox.bialystok.pl/monastery/"
+          ]
+        }
+      ],
+      "verified_new_rows": [
+        {
+          "id": "pl-pol-morag-saint-vladimir",
+          "status": "verified distinct dependent public church",
+          "sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://www.cerkiewbraniewo.pl/parafia-w-ornecie/cerkiew-filialna-w-moragu",
+            "https://orthodox.bialystok.pl/swiateczne-uroczystosci-ku-czci-sw-wlodzimierza-w-moragu/"
+          ],
+          "note": "The diocesan and parish sources explicitly identify a distinct public filial church attached to Orneta and confirm the exact street number. The worship building is also used by a Lutheran parish; the listed Orthodox community is independent of that congregation."
+        }
+      ],
+      "remaining": "Eight updated rows have no sourced current email. Dedicated parish social pages and stale/disputed references are recorded above. No additional named currently active Eastern Orthodox location was verified within this audit beyond the Morag church."
+    },
+    "podlaskie-grodek": {
+      "v": 1,
+      "country": "PL",
+      "checked": "2026-12-16",
+      "deanery": "Gródek",
+      "sources": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "live_source": "https://plithos.org/data/directory/pl-bialystok-gdansk.v1.json?audit=20261216-grodek",
+      "rows": [
+        {
+          "id": "pl-pol-grodek-narodzenia-nmp",
+          "name": "Polish Orthodox Parish in Gródek (Narodzenia NMP)",
+          "status": "verified contact update",
+          "note": "Own contact page publicly lists both numbers and the same public mailbox as the Polish Church directory. The diocese names a separate vicar mobile; the two expressly published parish contacts take precedence.",
+          "contact_sources": [
+            "https://grodek.cerkiew.pl/pl/contact",
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "address_sources": [],
+          "missing": []
+        },
+        {
+          "id": "pl-pol-jalowka-podwyzszenia-krzyza-swietego",
+          "name": "Polish Orthodox Parish in Jałówka (Podwyższenia Krzyża Świętego)",
+          "status": "verified contact update",
+          "note": "The government heritage register locates the church building at Rynek 8. Diocese places parish contact at Lipowa 2 in Jałówka, superseding the central portal street attached to the wrong settlement, Topolany. Both church authorities agree on the correct telephone.",
+          "contact_sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "address_sources": [
+            "https://zabytek.pl/pl/obiekty/jalowka-zespol-cerkwi-prawoslawnej-pw-podwyzszenia-krzyza-sw",
+            "https://orthodox.bialystok.pl/spis-parafii/"
+          ],
+          "missing": [
+            "site"
+          ]
+        },
+        {
+          "id": "pl-pol-juszkowy-grod-narodzenia-nmp",
+          "name": "Polish Orthodox Parish in Juszkowy Gród (Narodzenia NMP)",
+          "status": "verified contact update",
+          "note": "Diocese and national Church list the current rector mobile and exact church, with an additional landline listed by the diocese. Diocese-linked domain returns 403; it remains in the audit and is excluded from the public site field.",
+          "contact_sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "address_sources": [],
+          "missing": [
+            "site"
+          ]
+        },
+        {
+          "id": "pl-pol-krolowy-most-sw-anny",
+          "name": "Polish Orthodox Parish in Królowy Most (Św. Anny)",
+          "status": "verified contact update",
+          "note": "Municipal heritage listing gives house 22 for the Orthodox church; national Church directory and address mapping confirm 16-040. Both Church directories list the phone. The only email has a provider domain typo. No independent confirmation supports correcting or publishing that address.",
+          "contact_sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "address_sources": [
+            "https://edziennik.bialystok.uw.gov.pl/WDU_B/2024/132/oryginal/akt.pdf#page=10",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "missing": [
+            "emails",
+            "site"
+          ]
+        },
+        {
+          "id": "pl-pol-michalowo-sw-mikolaja",
+          "name": "Polish Orthodox Parish in Michałowo (Św. Mikołaja)",
+          "status": "verified contact update",
+          "note": "Current diocese lists office phone and clergy mobile at Młynowa 10B. National roster publishes the institutional mailbox. Historic own-site addresses do not currently answer.",
+          "contact_sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "address_sources": [],
+          "missing": [
+            "site"
+          ]
+        },
+        {
+          "id": "pl-pol-mostowlany-sw-ap-i-ewangelisty-jana-teologa",
+          "name": "Polish Orthodox Parish in Mostowlany (Św. ap. i ewangelisty Jana Teologa)",
+          "status": "verified contact update",
+          "note": "Diocesan and national Church rosters agree on direct landline and the national roster gives the institutional mailbox. Own site is indexed but its HTTPS certificate is expired in live requests.",
+          "contact_sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "address_sources": [],
+          "missing": [
+            "site"
+          ]
+        },
+        {
+          "id": "pl-pol-nowa-wola-narodzenia-sw-jana-chrzciciela",
+          "name": "Polish Orthodox Parish in Nowa Wola (Narodzenia św. Jana Chrzciciela)",
+          "status": "verified contact update",
+          "note": "Diocese lists the telephone and current rector. National roster names his public mailbox for the parish; reachable own site explicitly identifies the church as the Nowa Wola Orthodox parish.",
+          "contact_sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "address_sources": [],
+          "missing": []
+        },
+        {
+          "id": "pl-pol-topolany-przemienienia-panskiego",
+          "name": "Polish Orthodox Parish in Topolany (Przemienienia Pańskiego)",
+          "status": "verified contact update",
+          "note": "The diocese names the current priest and publishes his mobile. The parish landline is published by the national and regional older directories. The older email belongs to the former priest and is excluded.",
+          "contact_sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "address_sources": [],
+          "missing": [
+            "emails",
+            "site"
+          ]
+        }
+      ]
+    },
+    "podlaskie-grodek-worship-sites": {
+      "v": 1,
+      "country": "PL",
+      "checked": "2026-12-16",
+      "scope": "Subordinate worship sites of eight published Gródek deanery parishes in the Białystok and Gdańsk Diocese",
+      "confirmed": [
+        {
+          "id": "pl-pol-grodek-protection-cemetery-chapel",
+          "note": "Current Orthodox directory lists it under Gródek parish. Diocesan Orthodox broadcaster records bishop's consecration of the restored chapel. National Heritage Institute identifies the building on the old cemetery. Cemetery street and mapped building point checked separately.",
+          "location_sources": [
+            "https://www.ecmentarze.pl/cmentarze/cmentarz-prawoslawny-5133",
+            "https://xn--meb.pisz.pl/Kaplica_Opieki_Matki_Bo%C5%BCej_w_Gr%C3%B3dku"
+          ]
+        },
+        {
+          "id": "pl-pol-jalowka-saints-constantine-and-helen-chapel",
+          "note": "Current church directory lists the chapel under Jałówka. Public parish feast report records blessing of water in this separate bell-tower chapel. County heritage register gives the street address for both buildings. Postal code omitted because diocesan and map directories disagree."
+        },
+        {
+          "id": "pl-pol-bachury-saint-nicholas-chapel",
+          "note": "Current Polish Orthodox directory and deanery listing identify chapel and parent. Map reference locates the specific Orthodox building. A published historical pilgrimage guide documents services on the feast of Saint Nicholas, with no contemporary timetable. The county's public visitor route identifies the chapel.",
+          "additional_sources": [
+            "https://pdf.kamunikat.org/download.php?item=37-1.pdf#page=20",
+            "https://samorzad.gov.pl/web/powiat-bialostocki/gmina-michalowo2"
+          ]
+        },
+        {
+          "id": "pl-pol-nowa-wola-dormition-cemetery-chapel",
+          "note": "Parish history and April 2026 parish-associated foundation report use Dormition. The national heritage register uses Ascension for this same A-423 building. Retain the liturgical title without duplicating the site.",
+          "location_sources": [
+            "https://xn--meb.pisz.pl/Kaplica_Za%C5%9Bni%C4%99cia_Przenaj%C5%9Bwi%C4%99tszej_Bogurodzicy_w_Nowej_Woli"
+          ]
+        },
+        {
+          "id": "pl-pol-piatienka-exaltation-holy-cross",
+          "note": "Diocesan report confirms June 2026 Divine Liturgy. The public pilgrimage announcement identifies the Topolany parish affiliation. Heritage study independently associates the church, cemetery and nearby spring chapel with Topolany. The building and cemetery are in Michałowo municipality near Folwarki Tylwickie in Zabłudów municipality.",
+          "location_sources": [
+            "https://xn--meb.pisz.pl/Cerkiew_Podwy%C5%BCszenia_Krzy%C5%BCa_%C5%9Awi%C4%99tego_w_uroczysku_Piatienka",
+            "https://www.openstreetmap.org/way/477559096"
+          ]
+        },
+        {
+          "id": "pl-pol-potoka-saint-anna-chapel",
+          "note": "Regional public broadcaster documents the bishop's consecration. Diocesan Orthodox broadcaster documents the chapel project. The regional press's August 2026 report attributes its list of functioning worship sites to the parish. This is the new Saint Anna chapel built on the site of the destroyed Saint George church.",
+          "location_sources": [
+            "https://www.xn--meb.pisz.pl/Kaplica_%C5%9Bw._Anny_w_Potoce"
+          ]
+        },
+        {
+          "id": "pl-pol-piatienka-saint-paraskeva-chapel",
+          "note": "Confraternity pilgrimage report names Saint Paraskeva's spring chapel as a separate Orthodox devotional stop in Piatienka and expressly identifies the Topolany parish. Its mapped structure lies about 220 metres west of the cemetery church. The regional press listed it as functioning in August 2026, citing the parish.",
+          "additional_sources": [
+            "https://wspolczesna.pl/nie-tylko-grabarka-przemienienie-panskie-w-topolanach-swieto-parafialne-w-malej-podlaskiej-wsi/ar/c1p2-29280653"
+          ]
+        }
+      ],
+      "held": [
+        {
+          "candidate": "Mostowlany cemetery chapel of Saints Cosmas and Damian",
+          "parent": "pl-pol-mostowlany-sw-ap-i-ewangelisty-jana-teologa",
+          "reason": "The current priest reported it was incomplete and unconsecrated in 2021. Its 2026 application for relocation and major renovation was not selected. The parish history mentions a historic blessing, but current public worship remains unverified.",
+          "sources": [
+            "https://bia24.pl/kategorie/wiadomosci/rozmowa.-opiekun-zabytkow.html",
+            "https://www.gov.pl/attachment/5f9a2d14-ab19-466a-96a0-2b315994648b#page=30",
+            "https://www.parafiamostowlany.pl/2017/historia/mostowlany/mostowlany/"
+          ]
+        },
+        {
+          "candidate": "Michałowo cemetery chapel of the Beheading of Saint John the Baptist",
+          "parent": "pl-pol-michalowo-sw-mikolaja",
+          "reason": "Diocese reports blessing of crosses for the building under construction. The latest dated confirmation located says construction was ongoing in March 2026. A public opening has not been verified.",
+          "sources": [
+            "https://orthodox.bialystok.pl/oswiecenie-krzyzy-na-kaplicy-sciecia-glowy-sw-jana-chrzciciela-w-michalowie/",
+            "https://wspolczesna.pl/nowa-swiatynia-w-regionie-trwaja-prace-budowlane-przy-drewnianej-kaplicy-cmentarnej-w-michalowie/ar/c7p2-28830275"
+          ]
+        }
+      ],
+      "excluded": [
+        {
+          "candidate": "Saint Anne chapel, Królowy Most",
+          "reason": "Same invocation as the existing Orthodox parish church, but the separate chapel is Roman Catholic.",
+          "sources": [
+            "https://www.grodek.pl/images/17.07.2025.pdf#page=27",
+            "https://zabytek.pl/pl/obiekty/krolowy-most-kaplica-rzym-katpw-sw-anny"
+          ]
+        },
+        {
+          "candidate": "New Orthodox cemetery in Gródek",
+          "reason": "A consecrated cemetery is documented. No separate chapel was established by this source. The Protection chapel stands in the old parish cemetery.",
+          "sources": [
+            "https://cerkiew.pl/polska/poswiecenie-nowego-cmentarza-w-grodku",
+            "https://zabytek.pl/pl/obiekty/g-227070"
+          ]
+        }
+      ],
+      "contact_note": "No phone, email or independent site dedicated to these worship locations was verified. Each row points to its exact current parent parish."
+    },
+    "podlaskie-sokolka": {
+      "v": 1,
+      "country": "PL",
+      "checked": "2026-12-16",
+      "deanery": "Sokółka",
+      "authority": [
+        "https://orthodox.bialystok.pl/spis-parafii/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://www.cerkiew-sokolka.pl/"
+      ],
+      "rows": [
+        {
+          "id": "pl-pol-augustow-wniebowstapienia-panskiego",
+          "name": "Polish Orthodox Parish in Augustów (Wniebowstąpienia Pańskiego)",
+          "status": "verified contact update",
+          "note": "The functioning new church is at Mazurska 16 and services moved there in June 2024. The diocesan and own sites confirm this is the current place. The old address was an adapted worship space and is no longer listed as an active second church.",
+          "contact_sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://cerkiew.augustow.pl/"
+          ],
+          "address_sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://mapcarta.com/pl/W737421707"
+          ],
+          "missing": []
+        },
+        {
+          "id": "pl-pol-dabrowa-bialostocka-sw-ap-i-ewangelisty-jana-teologa",
+          "name": "Polish Orthodox Parish in Dąbrowa Białostocka (Św. ap. i ewangelisty Jana Teologa)",
+          "status": "verified contact update",
+          "note": "Both Church rosters give the landline and public address. National Church roster identifies the current rector mailbox for this parish.",
+          "contact_sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "address_sources": [],
+          "missing": [
+            "site"
+          ]
+        },
+        {
+          "id": "pl-pol-jaczno-zmartwychwstania-panskiego",
+          "name": "Polish Orthodox Parish in Jaczno (Zmartwychwstania Pańskiego)",
+          "status": "verified contact update",
+          "note": "Both Church rosters agree on phone and worship site. National roster provides the institutional mailbox.",
+          "contact_sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "address_sources": [],
+          "missing": [
+            "site"
+          ]
+        },
+        {
+          "id": "pl-pol-jurowlany-sw-jerzego",
+          "name": "Polish Orthodox Parish in Jurowlany (Św. Jerzego)",
+          "status": "verified contact update",
+          "note": "Both Church rosters expressly publish the serving Kruszyniany rector number for the Jurowlany location. Addresses for the two parishes are distinct and retained.",
+          "contact_sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "address_sources": [],
+          "missing": [
+            "emails",
+            "site"
+          ]
+        },
+        {
+          "id": "pl-pol-kruszyniany-sw-anny",
+          "name": "Polish Orthodox Parish in Kruszyniany (Św. Anny)",
+          "status": "verified contact update",
+          "note": "Diocese provides the parish landline and identifies the current rector; national Church roster provides his mobile and mailbox. Maps and the visitor guide give the parish building number 121; the diocesan directory uses a different postal code.",
+          "contact_sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "address_sources": [
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://mapcarta.com/W471894881",
+            "https://odtur.pl/atrakcje/kruszyniany-cerkiew-sw-anny-cmentarz-7795.html"
+          ],
+          "missing": [
+            "site"
+          ]
+        },
+        {
+          "id": "pl-pol-krynki-narodzenia-nmp",
+          "name": "Polish Orthodox Parish in Krynki (Narodzenia NMP)",
+          "status": "verified contact update",
+          "note": "The office number and public current priest mailbox agree with the Church sources. The worship building is Cerkiewna 7; the diocesan roster identifies nearby Cerkiewna 5 as office or residence.",
+          "contact_sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "address_sources": [],
+          "missing": [
+            "site"
+          ]
+        },
+        {
+          "id": "pl-pol-kuznica-podwyzszenia-krzyza-panskiego",
+          "name": "Polish Orthodox Parish in Kuźnica (Podwyższenia Krzyża Pańskiego)",
+          "status": "verified contact update",
+          "note": "Both Church directories confirm phone and visitor address; national roster names the current rector mailbox.",
+          "contact_sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "address_sources": [],
+          "missing": [
+            "site"
+          ]
+        },
+        {
+          "id": "pl-pol-nowy-dwor-sw-mikolaja",
+          "name": "Polish Orthodox Parish in Nowy Dwór (Św. Mikołaja)",
+          "status": "verified contact update",
+          "note": "Diocese provides the serving priest mobile. National Church roster names his public parish mailbox; both publish the same church address.",
+          "contact_sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "address_sources": [],
+          "missing": [
+            "site"
+          ]
+        },
+        {
+          "id": "pl-pol-ostrow-pln-zasniecia-nmp",
+          "name": "Polish Orthodox Parish in Ostrów Płn (Zaśnięcia NMP)",
+          "status": "verified contact update",
+          "note": "Both Church sources publish the same verified landline. The full village and house number appear in the parish legal contact listing. The national portal uses a misspelled e-mail domain, with no authoritative correct form.",
+          "contact_sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "address_sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://panoramafirm.pl/ko%C5%9Bcio%C5%82y_i_zwi%C4%85zki_wyznaniowe/podlaskie%2Csok%C3%B3lski"
+          ],
+          "missing": [
+            "emails",
+            "site"
+          ]
+        },
+        {
+          "id": "pl-pol-samogrod-sw-sw-apostolow-piotra-i-pawla",
+          "name": "Polish Orthodox Parish in Samogród (Św. św. apostołów Piotra i Pawła)",
+          "status": "verified contact update",
+          "note": "Same phone in the regional and national Church directories. The national Church listing gives the institutional mail address, and official public works records confirm Suchynicze 80 as Samogród church.",
+          "contact_sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "address_sources": [],
+          "missing": [
+            "site"
+          ]
+        },
+        {
+          "id": "pl-pol-sokolka-sw-aleksandra-newskiego",
+          "name": "Polish Orthodox Parish in Sokółka (Św. Aleksandra Newskiego)",
+          "status": "verified contact update",
+          "note": "Diocesan and national rosters give church No. 2. Parish contact page in the deanery site gives No. 4 and openly publishes rector and vicar lines. The diocesan website link goes to the deanery, and the subordinate parish detail is cited as a source.",
+          "contact_sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://www.cerkiew-sokolka.pl/parafia-w-sokolce.html"
+          ],
+          "address_sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://www.cerkiew-sokolka.pl/parafia-w-sokolce.html"
+          ],
+          "missing": [
+            "site"
+          ]
+        },
+        {
+          "id": "pl-pol-wierzchlesie-sw-wielkiego-mecz-jerzego",
+          "name": "Polish Orthodox Parish in Wierzchlesie (Św. wielkiego męcz. Jerzego)",
+          "status": "verified contact update",
+          "note": "Diocese names the acting rector of Samogród. National Church roster explicitly publishes his phone for this separate parish. The county visitor guide and building map establish a precise worship destination.",
+          "contact_sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ],
+          "address_sources": [
+            "https://orthodox.bialystok.pl/spis-parafii/",
+            "https://mapcarta.com/W422823591",
+            "https://old.sokolka-powiat.pl/2019/10/20/stoly-uginaly-sie-od-wypiekow-z-chleba/"
+          ],
+          "missing": [
+            "emails",
+            "site"
+          ]
+        }
+      ]
+    },
+    "podlaskie-bialystok-dojlidy": {
+      "v": 1,
+      "country": "PL",
+      "checked": "2026-12-16",
+      "rows": [
+        {
+          "id": "pl-pol-bialystok-sw-proroka-eliasza",
+          "note": "Previously only the parish office was listed. Orthodox parish directory identifies the worship building at Suchowolca 37, while the church website confirms the Tomkowida 6 office, public numbers and mailbox."
+        },
+        {
+          "id": "pl-pol-bialystok-sw-mecz-archimandryty-grzegorza",
+          "note": "The archbishop constituted the existing location as a standalone parish effective 8 December 2025. Both the diocesan decree report and Orthodox news service identify it as Milowa 35. No public direct contact independently verified."
+        },
+        {
+          "id": "pl-pol-bialystok-zascianki-sw-wielkiego-mecz-pantelejmona",
+          "note": "The church-published national roster provides the parish landline and mailbox. The diocese names and publishes the current rector's mobile. The public church profile confirms Grecka 2."
+        }
+      ]
+    }
+  }
 }

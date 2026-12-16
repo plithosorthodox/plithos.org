@@ -1,0 +1,984 @@
+{
+  "v": 1,
+  "updates": {
+    "lv-lipuski-nicholas-church": {
+      "phones": [
+        "+371 29230621"
+      ],
+      "emails": [
+        "rezeknesbaznica@gmail.com"
+      ],
+      "seat": "Lipuški",
+      "locality": "Lipuški",
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      ],
+      "sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      ],
+      "parent": "lv-rezekne-deanery"
+    },
+    "lv-opoli-nativity-chapel": {
+      "phones": [
+        "+371 25916791"
+      ],
+      "emails": [
+        "sergejkirichenko@inbox.lv"
+      ],
+      "seat": "Opoļi",
+      "locality": "Opoļi",
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      ],
+      "sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      ],
+      "address": [
+        "Opoļu avots (56.424133, 28.159447)",
+        "Opoļi, Briģu pagasts, Ludzas novads",
+        "LV-5707"
+      ],
+      "local": "Opoļu avota Vissvētās Dievmātes Piedzimšanas pareizticīgo kapela",
+      "parent": "lv-rezekne-deanery"
+    },
+    "lv-reg-40801052640": {
+      "phones": [
+        "+371 25770025"
+      ],
+      "emails": [
+        "nikolajabaznica@gmail.com"
+      ],
+      "seat": "Rēzekne",
+      "locality": "Rēzekne",
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      ],
+      "sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/",
+        "https://data.gov.lv/dati/lv/dataset/uz",
+        "https://www.tm.gov.lv/lv/media/27902/download?attachment="
+      ],
+      "parent": "lv-rezekne-deanery"
+    },
+    "lv-reg-40801052689": {
+      "seat": "Daugavpils",
+      "locality": "Daugavpils",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.visitdaugavpils.lv/turisma-objekts/sv-aleksandra-nevska-pareizticigo-kapela/",
+        "https://www.daugavpils.lv/pilseta/pilsetas-attistiba/uznemumi?reg-numurs=40801052689",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 22313454"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.visitdaugavpils.lv/turisma-objekts/sv-aleksandra-nevska-pareizticigo-kapela/"
+      ],
+      "rank": "Chapel",
+      "name": "Saint Alexander Nevsky Chapel in Daugavpils"
+    },
+    "lv-reg-90000057244": {
+      "seat": "Rīga",
+      "locality": "Rīga",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.spasriga.lv/%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D1%8B",
+        "https://www.spasriga.lv/",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 67622077"
+      ],
+      "emails": [
+        "spasriga@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.spasriga.lv/%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D1%8B"
+      ],
+      "site": "https://www.spasriga.lv/"
+    },
+    "lv-reg-90000081937": {
+      "seat": "Rīga",
+      "locality": "Rīga",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.liveriga.com/lv/apmekle/ko-redzet/apskates-vietas/baznicas/rigas-sveta-aleksandra-nevska-pareizticigo-baznica",
+        "https://lv.xram.lv/",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 67283201"
+      ],
+      "emails": [
+        "lbaznica@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.liveriga.com/lv/apmekle/ko-redzet/apskates-vietas/baznicas/rigas-sveta-aleksandra-nevska-pareizticigo-baznica"
+      ],
+      "site": "https://lv.xram.lv/"
+    },
+    "lv-reg-90000085820": {
+      "seat": "Rīga",
+      "locality": "Rīga",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://sobor.lv/ru/contact",
+        "https://sobor.lv/ru/",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 67212901"
+      ],
+      "emails": [
+        "sobor@pravoslavie.lv"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://sobor.lv/ru/contact"
+      ],
+      "site": "https://sobor.lv/ru/",
+      "rank": "Cathedral",
+      "name": "Cathedral of the Nativity of Christ in Riga"
+    },
+    "lv-reg-90000087658": {
+      "seat": "Rīga",
+      "locality": "Rīga",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://troickijsobor.lv/item.php?item_id=6",
+        "https://troickijsobor.lv/",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 67278763"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://troickijsobor.lv/item.php?item_id=6"
+      ],
+      "site": "https://troickijsobor.lv/",
+      "rank": "Cathedral",
+      "name": "Cathedral of the Holy Trinity in Riga"
+    },
+    "lv-reg-90000158306": {
+      "seat": "Daugavpils",
+      "locality": "Daugavpils",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.visitdaugavpils.lv/turisma-objekts/sveto-moceklu-borisa-un-gleba-pareizticigo-katedrale/",
+        "https://eparhija.lv/o-blagochinijah/",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 65453544"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.visitdaugavpils.lv/turisma-objekts/sveto-moceklu-borisa-un-gleba-pareizticigo-katedrale/"
+      ],
+      "rank": "Cathedral",
+      "name": "Cathedral of the Holy Martyrs Boris and Gleb in Daugavpils"
+    },
+    "lv-reg-90000256556": {
+      "seat": "Ilūkste",
+      "locality": "Ilūkste",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.augsdaugavasnovads.lv/lv/pareizticigo-baznicas",
+        "https://ilukste.lv/baznicas/",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 29991867"
+      ],
+      "emails": [
+        "kirdans@inbox.lv"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.augsdaugavasnovads.lv/lv/pareizticigo-baznicas"
+      ],
+      "address": [
+        "Raiņa iela 2A",
+        "LV-5447 Ilūkste"
+      ],
+      "address_source": "https://www.augsdaugavasnovads.lv/lv/pareizticigo-baznicas"
+    },
+    "lv-reg-90000403993": {
+      "phones": [
+        "+371 25448825"
+      ],
+      "emails": [
+        "sergejkirichenko@inbox.lv"
+      ],
+      "seat": "Ludza",
+      "locality": "Ludza",
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      ],
+      "sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/",
+        "https://data.gov.lv/dati/lv/dataset/uz",
+        "https://www.tm.gov.lv/lv/media/27902/download?attachment="
+      ],
+      "parent": "lv-rezekne-deanery"
+    },
+    "lv-reg-90000410158": {
+      "seat": "Maļinova",
+      "locality": "Maļinova",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.augsdaugavasnovads.lv/lv/pareizticigo-baznicas",
+        "https://www.visitdaugavpils.lv/malinova-sak-darboties-jaunuzceltais-pareizticigo-dievnams/",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 22352973"
+      ],
+      "emails": [
+        "malinovas.draudze@gmail.com"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.augsdaugavasnovads.lv/lv/pareizticigo-baznicas"
+      ],
+      "address": [
+        "Rēzeknes iela 25A",
+        "LV-5451 Maļinova"
+      ],
+      "address_source": "https://www.augsdaugavasnovads.lv/lv/pareizticigo-baznicas"
+    },
+    "lv-reg-90000429742": {
+      "seat": "Jēkabpils",
+      "locality": "Jēkabpils",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://klosteris.lv/kontakti/",
+        "https://visit.jekabpils.lv/lv/objekti/dievnami/apskates-vietas/vieta/sveta-gara-pareizticigo-baznica-un-viriesu-klosteris/",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 20451706",
+        "+371 29504415"
+      ],
+      "emails": [
+        "svetagaraklosteris@inbox.lv"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://klosteris.lv/kontakti/"
+      ],
+      "site": "https://klosteris.lv/"
+    },
+    "lv-reg-90000438092": {
+      "seat": "Daugavpils",
+      "locality": "Daugavpils",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.visitdaugavpils.lv/turisma-objekts/daugavpils-sv-nikolaja-pareizticigo-baznica-2/",
+        "https://data.gov.lv/dati/lv/dataset/uz",
+        "https://www.tm.gov.lv/lv/media/27902/download?attachment="
+      ]
+    },
+    "lv-reg-90000458099": {
+      "phones": [
+        "+371 22021982"
+      ],
+      "emails": [
+        "zilupesbaznica@gmail.com"
+      ],
+      "seat": "Lauderi",
+      "locality": "Lauderi",
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      ],
+      "sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/",
+        "https://data.gov.lv/dati/lv/dataset/uz",
+        "https://www.tm.gov.lv/lv/media/27902/download?attachment="
+      ],
+      "parent": "lv-rezekne-deanery"
+    },
+    "lv-reg-90000458116": {
+      "phones": [
+        "+371 22021982"
+      ],
+      "emails": [
+        "zilupesbaznica@gmail.com"
+      ],
+      "seat": "Zilupe",
+      "locality": "Zilupe",
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      ],
+      "sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/",
+        "https://data.gov.lv/dati/lv/dataset/uz",
+        "https://www.tm.gov.lv/lv/media/27902/download?attachment="
+      ],
+      "parent": "lv-rezekne-deanery"
+    },
+    "lv-reg-90000465739": {
+      "phones": [
+        "+371 29185326"
+      ],
+      "emails": [
+        "rezeknesbaznica@gmail.com"
+      ],
+      "seat": "Viļāni",
+      "locality": "Viļāni",
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      ],
+      "sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/",
+        "https://data.gov.lv/dati/lv/dataset/uz",
+        "https://www.tm.gov.lv/lv/media/27902/download?attachment="
+      ],
+      "parent": "lv-rezekne-deanery"
+    },
+    "lv-reg-90000501955": {
+      "seat": "Daugavpils",
+      "locality": "Daugavpils",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.visitdaugavpils.lv/turisma-objekts/dievmates-aizmigsanas-pareizticigo-baznica/",
+        "https://www.augsdaugavasnovads.lv/lv/pareizticigo-baznicas",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 29897413"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.visitdaugavpils.lv/turisma-objekts/dievmates-aizmigsanas-pareizticigo-baznica/"
+      ],
+      "address": [
+        "Puškina iela 52",
+        "LV-5404 Daugavpils"
+      ],
+      "address_source": "https://www.visitdaugavpils.lv/turisma-objekts/dievmates-aizmigsanas-pareizticigo-baznica/"
+    },
+    "lv-reg-90000504190": {
+      "seat": "Rīga",
+      "locality": "Rīga",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.debesbrauksanas.lv/kontakti",
+        "https://www.debesbrauksanas.lv/",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 29596073"
+      ],
+      "emails": [
+        "draudze@debesbrauksanas.lv"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.debesbrauksanas.lv/kontakti"
+      ],
+      "site": "https://www.debesbrauksanas.lv/"
+    },
+    "lv-reg-90000562254": {
+      "seat": "Skrudaliena",
+      "locality": "Skrudaliena",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.augsdaugavasnovads.lv/lv/pareizticigo-baznicas",
+        "https://www.visitdaugavpils.lv/turisma-objekts/skrudalienas-vissvetas-dievmates-patveruma-pareizticigo-baznica/",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 29991867",
+        "+371 22085443"
+      ],
+      "emails": [
+        "kirdans@inbox.lv",
+        "grivasbaznica@inbox.lv"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.augsdaugavasnovads.lv/lv/pareizticigo-baznicas"
+      ]
+    },
+    "lv-reg-90000616307": {
+      "phones": [
+        "+371 25916791"
+      ],
+      "emails": [
+        "sergejkirichenko@inbox.lv"
+      ],
+      "seat": "Vecslabada",
+      "locality": "Vecslabada",
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      ],
+      "sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/",
+        "https://data.gov.lv/dati/lv/dataset/uz",
+        "https://www.tm.gov.lv/lv/media/27902/download?attachment="
+      ],
+      "parent": "lv-rezekne-deanery"
+    },
+    "lv-reg-90000658442": {
+      "phones": [
+        "+371 25916791"
+      ],
+      "emails": [
+        "sergejkirichenko@inbox.lv"
+      ],
+      "seat": "Goliševa",
+      "locality": "Goliševa",
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      ],
+      "sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/",
+        "https://data.gov.lv/dati/lv/dataset/uz",
+        "https://www.tm.gov.lv/lv/media/27902/download?attachment="
+      ],
+      "parent": "lv-rezekne-deanery"
+    },
+    "lv-reg-90000661211": {
+      "seat": "Maskovskaja",
+      "locality": "Maskovskaja",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.augsdaugavasnovads.lv/lv/pareizticigo-baznicas",
+        "https://data.gov.lv/dati/lv/dataset/uz",
+        "https://www.tm.gov.lv/lv/media/27902/download?attachment="
+      ],
+      "phones": [
+        "+371 29897413"
+      ],
+      "emails": [
+        "dionisgor@inbox.lv"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.augsdaugavasnovads.lv/lv/pareizticigo-baznicas"
+      ]
+    },
+    "lv-reg-90000662109": {
+      "phones": [
+        "+371 22021982"
+      ],
+      "emails": [
+        "zilupesbaznica@gmail.com"
+      ],
+      "seat": "Jaunā Slobodka",
+      "locality": "Jaunā Slobodka",
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      ],
+      "sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/",
+        "https://data.gov.lv/dati/lv/dataset/uz",
+        "https://www.tm.gov.lv/lv/media/27902/download?attachment="
+      ],
+      "parent": "lv-rezekne-deanery"
+    },
+    "lv-reg-90000662147": {
+      "phones": [
+        "+371 22021982"
+      ],
+      "emails": [
+        "zilupesbaznica@gmail.com"
+      ],
+      "seat": "Krivanda",
+      "locality": "Krivanda",
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      ],
+      "sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/",
+        "https://data.gov.lv/dati/lv/dataset/uz",
+        "https://www.tm.gov.lv/lv/media/27902/download?attachment="
+      ],
+      "parent": "lv-rezekne-deanery"
+    },
+    "lv-reg-90000662151": {
+      "phones": [
+        "+371 25916791"
+      ],
+      "emails": [
+        "sergejkirichenko@inbox.lv"
+      ],
+      "seat": "Kārsava",
+      "locality": "Kārsava",
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      ],
+      "sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/",
+        "https://data.gov.lv/dati/lv/dataset/uz",
+        "https://www.tm.gov.lv/lv/media/27902/download?attachment="
+      ],
+      "parent": "lv-rezekne-deanery"
+    },
+    "lv-reg-90000787279": {
+      "phones": [
+        "+371 26203209"
+      ],
+      "emails": [
+        "sergejkirichenko@inbox.lv"
+      ],
+      "seat": "Vertulova",
+      "locality": "Vertulova",
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      ],
+      "sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/",
+        "https://data.gov.lv/dati/lv/dataset/uz",
+        "https://www.tm.gov.lv/lv/media/27902/download?attachment="
+      ],
+      "parent": "lv-rezekne-deanery"
+    },
+    "lv-reg-90000794105": {
+      "phones": [
+        "+371 25916791"
+      ],
+      "emails": [
+        "sergejkirichenko@inbox.lv"
+      ],
+      "seat": "Brodaiža",
+      "locality": "Brodaiža",
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      ],
+      "sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/",
+        "https://data.gov.lv/dati/lv/dataset/uz",
+        "https://www.tm.gov.lv/lv/media/27902/download?attachment="
+      ],
+      "parent": "lv-rezekne-deanery"
+    },
+    "lv-reg-90000817713": {
+      "seat": "Lipiņiški",
+      "locality": "Lipiņiški",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.augsdaugavasnovads.lv/lv/pareizticigo-baznicas",
+        "https://data.gov.lv/dati/lv/dataset/uz",
+        "https://www.tm.gov.lv/lv/media/27902/download?attachment="
+      ],
+      "phones": [
+        "+371 22085443"
+      ],
+      "emails": [
+        "grivasbaznica@inbox.lv"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.augsdaugavasnovads.lv/lv/pareizticigo-baznicas"
+      ]
+    },
+    "lv-reg-90000865215": {
+      "seat": "Daniševka",
+      "locality": "Daniševka",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.augsdaugavasnovads.lv/lv/pareizticigo-baznicas",
+        "https://www.visitdaugavpils.lv/turisma-objekts/danisevkas-sv-petera-un-pavila-pareizticigo-baznica/",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 29897413"
+      ],
+      "emails": [
+        "dionisgor@inbox.lv"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.augsdaugavasnovads.lv/lv/pareizticigo-baznicas"
+      ]
+    },
+    "lv-reg-90000867076": {
+      "seat": "Tartaks",
+      "locality": "Tartaks",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.augsdaugavasnovads.lv/lv/pareizticigo-baznicas",
+        "https://www.visitdaugavpils.lv/turisma-objekts/sv-jana-kristitaja-pareizticigo-baznica-saliena-tartaka/",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "phones": [
+        "+371 22085443"
+      ],
+      "emails": [
+        "grivasbaznica@inbox.lv"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.augsdaugavasnovads.lv/lv/pareizticigo-baznicas"
+      ]
+    },
+    "lv-reg-90000900879": {
+      "phones": [
+        "+371 29779424"
+      ],
+      "emails": [
+        "vilakasbaznica@gmail.com"
+      ],
+      "seat": "Viļaka",
+      "locality": "Viļaka",
+      "sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-madonskogo-blagochinija/",
+        "https://data.gov.lv/dati/lv/dataset/uz",
+        "https://www.tm.gov.lv/lv/media/27902/download?attachment="
+      ],
+      "checked": "2026-12-16",
+      "contact_sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-madonskogo-blagochinija/"
+      ],
+      "contact_checked": "2026-12-16"
+    },
+    "lv-reg-90001046568": {
+      "seat": "Daugavpils",
+      "locality": "Daugavpils",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.visitdaugavpils.lv/turisma-objekts/daugavpils-sveto-petera-un-pavila-pareizticigo-draudzes-baznica/",
+        "https://data.gov.lv/dati/lv/dataset/uz",
+        "https://www.tm.gov.lv/lv/media/27902/download?attachment="
+      ]
+    },
+    "lv-reg-99500000234": {
+      "phones": [
+        "+371 25778825"
+      ],
+      "emails": [
+        "rezeknesbaznica@gmail.com"
+      ],
+      "seat": "Rēzekne",
+      "locality": "Rēzekne",
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      ],
+      "sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/",
+        "https://data.gov.lv/dati/lv/dataset/uz",
+        "https://www.tm.gov.lv/lv/media/27902/download?attachment="
+      ],
+      "rank": "Cathedral",
+      "name": "Cathedral of the Nativity of the Mother of God in Rēzekne",
+      "parent": "lv-rezekne-deanery"
+    },
+    "lv-reg-99500000268": {
+      "seat": "Daugavpils",
+      "locality": "Daugavpils",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.visitdaugavpils.lv/en/turisma-objekts/daugavpils-sv-aleksandra-nevska-pareizticigo-baznica/",
+        "https://www.daugavpils.lv/assets/upload/dokumenti/2025/TPG/Paskaidrojuma_raksts-2.pdf#page=135",
+        "https://data.gov.lv/dati/lv/dataset/uz"
+      ],
+      "address": [
+        "Silu iela 1, Garnizona kapi",
+        "LV-5401 Daugavpils"
+      ],
+      "address_source": "https://www.visitdaugavpils.lv/en/turisma-objekts/daugavpils-sv-aleksandra-nevska-pareizticigo-baznica/"
+    },
+    "lv-reg-99500000323": {
+      "seat": "Jāņuciems",
+      "locality": "Jāņuciems",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.augsdaugavasnovads.lv/lv/pareizticigo-baznicas",
+        "https://data.gov.lv/dati/lv/dataset/uz",
+        "https://www.tm.gov.lv/lv/media/27902/download?attachment="
+      ],
+      "phones": [
+        "+371 29297238"
+      ],
+      "emails": [
+        "sama8@inbox.lv"
+      ],
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://www.augsdaugavasnovads.lv/lv/pareizticigo-baznicas"
+      ],
+      "address": [
+        "Liepu iela 28",
+        "Jāņuciems, Demenes pagasts, Augšdaugavas novads"
+      ],
+      "address_source": "https://www.augsdaugavasnovads.lv/lv/pareizticigo-baznicas"
+    },
+    "lv-reg-99500000376": {
+      "phones": [
+        "+371 25685682"
+      ],
+      "emails": [
+        "rezeknesbaznica@gmail.com"
+      ],
+      "seat": "Kuļņeva",
+      "locality": "Kuļņeva",
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      ],
+      "sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/",
+        "https://data.gov.lv/dati/lv/dataset/uz",
+        "https://www.tm.gov.lv/lv/media/27902/download?attachment="
+      ],
+      "parent": "lv-rezekne-deanery"
+    },
+    "lv-reg-99500000380": {
+      "phones": [
+        "+371 25916791"
+      ],
+      "emails": [
+        "sergejkirichenko@inbox.lv"
+      ],
+      "seat": "Kvītaine",
+      "locality": "Kvītaine",
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      ],
+      "sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/",
+        "https://data.gov.lv/dati/lv/dataset/uz",
+        "https://www.tm.gov.lv/lv/media/27902/download?attachment="
+      ],
+      "parent": "lv-rezekne-deanery"
+    },
+    "lv-reg-99500000766": {
+      "phones": [
+        "+371 28450144"
+      ],
+      "emails": [
+        "rezeknesbaznica@gmail.com"
+      ],
+      "seat": "Malta",
+      "locality": "Malta",
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      ],
+      "sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/",
+        "https://data.gov.lv/dati/lv/dataset/uz",
+        "https://www.tm.gov.lv/lv/media/27902/download?attachment="
+      ],
+      "parent": "lv-rezekne-deanery"
+    },
+    "lv-reg-99500000963": {
+      "phones": [
+        "+371 25916791"
+      ],
+      "emails": [
+        "sergejkirichenko@inbox.lv"
+      ],
+      "seat": "Pudinava",
+      "locality": "Pudinava",
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      ],
+      "sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/",
+        "https://data.gov.lv/dati/lv/dataset/uz",
+        "https://www.tm.gov.lv/lv/media/27902/download?attachment="
+      ],
+      "parent": "lv-rezekne-deanery"
+    },
+    "lv-reg-99500001009": {
+      "phones": [
+        "+371 25685682"
+      ],
+      "emails": [
+        "rezeknesbaznica@gmail.com"
+      ],
+      "seat": "Tiskādi",
+      "locality": "Tiskādi",
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      ],
+      "sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/",
+        "https://data.gov.lv/dati/lv/dataset/uz",
+        "https://www.tm.gov.lv/lv/media/27902/download?attachment="
+      ],
+      "parent": "lv-rezekne-deanery"
+    },
+    "lv-reg-99500001066": {
+      "seat": "Daugavpils",
+      "locality": "Daugavpils",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.visitdaugavpils.lv/turisma-objekts/grivas-sv-nikolaja-pareizticigo-baznica/",
+        "https://data.gov.lv/dati/lv/dataset/uz",
+        "https://www.tm.gov.lv/lv/media/27902/download?attachment="
+      ]
+    },
+    "lv-reiki-joy-of-all-who-sorrow-church": {
+      "phones": [
+        "+371 22021982"
+      ],
+      "emails": [
+        "zilupesbaznica@gmail.com"
+      ],
+      "seat": "Reiki",
+      "locality": "Reiki",
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      ],
+      "sources": [
+        "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+      ],
+      "parent": "lv-rezekne-deanery"
+    }
+  },
+  "rows_by_parent": {
+    "lv-daugavpils": [
+      {
+        "id": "lv-rezekne-deanery",
+        "parent": "lv-daugavpils",
+        "kind": "diocese",
+        "rank": "Deanery",
+        "name": "Rēzekne Deanery",
+        "local": "Rēzeknes prāvestība",
+        "country": "LV",
+        "seat": "Rēzekne",
+        "locality": "Rēzekne",
+        "address": [
+          "Atbrīvošanas aleja 98A",
+          "LV-4601 Rēzekne"
+        ],
+        "phones": [
+          "+371 25685682"
+        ],
+        "emails": [
+          "teplov.viktor@gmail.com"
+        ],
+        "sources": [
+          "https://eparhija.lv/o-blagochinijah/",
+          "https://eparhija.lv/hramy-eparhii/hramy-rezeknenskogo-blagochinija/"
+        ],
+        "contact_sources": [
+          "https://eparhija.lv/o-blagochinijah/"
+        ],
+        "checked": "2026-12-16",
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "lv-jekabpils-monastery-saint-nicholas",
+        "parent": "lv-reg-90000429742",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "name": "Church of Saint Nicholas the Wonderworker at Jēkabpils Holy Spirit Monastery",
+        "local": "Jēkabpils Svētā Gara klostera Svētā Nikolaja Brīnumdarītāja pareizticīgo baznīca",
+        "country": "LV",
+        "seat": "Jēkabpils",
+        "locality": "Jēkabpils",
+        "address": [
+          "Brīvības iela 202, Svētā Gara klosteris",
+          "LV-5201 Jēkabpils"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://klosteris.lv/par-klosteri/",
+          "https://visit.jekabpils.lv/lv/objekti/dievnami/apskates-vietas/vieta/sveta-gara-pareizticigo-baznica-un-viriesu-klosteris/",
+          "https://sobory.ru/article/?object=09114"
+        ],
+        "address_source": "https://visit.jekabpils.lv/lv/objekti/dievnami/apskates-vietas/vieta/sveta-gara-pareizticigo-baznica-un-viriesu-klosteris/"
+      },
+      {
+        "id": "lv-abeli-monastery-saint-seraphim",
+        "parent": "lv-reg-90000429742",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "name": "Church of Saint Seraphim of Sarov at Klostermuiža",
+        "local": "Svētā Sarovas Serafima pareizticīgo baznīca",
+        "country": "LV",
+        "seat": "Ābeļu pagasts",
+        "locality": "Ābeļu pagasts",
+        "address": [
+          "Klostermuiža",
+          "Ābeļu pagasts, Jēkabpils novads",
+          "LV-5212"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://klosteris.lv/par-klosteri/",
+          "https://bis.gov.lv/bisp/lv/planned_constructions/876148",
+          "https://bis.gov.lv/bisp/lv/planned_constructions/40773"
+        ],
+        "address_source": "https://bis.gov.lv/bisp/lv/planned_constructions/876148",
+        "services": [
+          "Dievnams apmeklētājiem atvērts 15. janvārī un 1. augustā. Dievkalpojuma laiku var uzzināt klosterī."
+        ]
+      }
+    ],
+    "lv-riga": [
+      {
+        "id": "lv-riga-trinity-cathedral-dormition-crypt",
+        "parent": "lv-reg-90000087658",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "name": "Lower Church of the Dormition of the Mother of God in Riga",
+        "local": "Vissvētākās Dievmātes Atdusas baznīca (Trijādības katedrāles kripta)",
+        "country": "LV",
+        "seat": "Rīga",
+        "locality": "Rīga",
+        "address": [
+          "Krišjāņa Barona iela 126, katedrāles apakšējais dievnams",
+          "LV-1012 Rīga"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://troickijsobor.lv/item.php?item_id=23&lang=russian",
+          "https://troickijsobor.lv/item.php?item_id=128&lang=russian",
+          "https://jugendstils.riga.lv/JugendstilsRiga/katedrale/"
+        ],
+        "address_source": "https://jugendstils.riga.lv/JugendstilsRiga/katedrale/"
+      }
+    ]
+  }
+}

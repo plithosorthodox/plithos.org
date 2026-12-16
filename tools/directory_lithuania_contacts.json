@@ -1,0 +1,1669 @@
+{
+  "v": 1,
+  "updates": {
+    "lt-ep-alytus-bruno-chapel": {
+      "seat": "Alytus",
+      "locality": "Alytus",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://obl.lt/lt/parapijos",
+        "https://obl.lt/en/pamald-paieska"
+      ],
+      "phones": [
+        "+370 656 57038"
+      ],
+      "emails": [
+        "mockusvitalijus@gmail.com"
+      ],
+      "contact_sources": [
+        "https://obl.lt/lt/parapijos",
+        "https://obl.lt/en/clergy"
+      ],
+      "contact_checked": "2026-12-16"
+    },
+    "lt-ep-anyksciai-mission": {
+      "seat": "Anykščiai",
+      "locality": "Anykščiai",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://obl.lt/lt/parapijos",
+        "https://obl.lt/en/pamald-paieska"
+      ],
+      "name": "Parish of the Surdegis Icon of the Theotokos in Anykščiai",
+      "local": "Anykščių Surdegio Dievo Gimdytojos ikonos parapija",
+      "rank": "Parish",
+      "dedication": "Surdegio Dievo Gimdytojos ikona",
+      "services": [
+        "Pamaldos skelbiamos tvarkaraštyje."
+      ]
+    },
+    "lt-ep-kaunas-resurrection-parish": {
+      "seat": "Kaunas",
+      "locality": "Kaunas",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://obl.lt/lt/parapijos",
+        "https://obl.lt/en/pamald-paieska"
+      ],
+      "phones": [
+        "+370 656 57038"
+      ],
+      "emails": [
+        "mockusvitalijus@gmail.com"
+      ],
+      "services": [
+        "Sekmadieniais 10:00 - Dieviškoji liturgija ukrainiečių kalba.",
+        "Sekmadieniais 12:00 - Dieviškoji liturgija lietuvių kalba."
+      ],
+      "contact_sources": [
+        "https://obl.lt/lt/parapijos",
+        "https://obl.lt/en/clergy"
+      ],
+      "contact_checked": "2026-12-16"
+    },
+    "lt-ep-klaipeda-george-parish": {
+      "seat": "Klaipėda",
+      "locality": "Klaipėda",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://obl.lt/lt/parapijos",
+        "https://obl.lt/en/pamald-paieska"
+      ],
+      "emails": [
+        "georgy.ananiev@ortodoksas.lt"
+      ],
+      "contact_sources": [
+        "https://obl.lt/lt/parapijos",
+        "https://obl.lt/en/clergy"
+      ],
+      "contact_checked": "2026-12-16"
+    },
+    "lt-ep-siauliai-george-parish": {
+      "seat": "Šiauliai",
+      "locality": "Šiauliai",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://obl.lt/lt/parapijos",
+        "https://obl.lt/en/pamald-paieska"
+      ],
+      "phones": [
+        "+370 656 57038"
+      ],
+      "emails": [
+        "mockusvitalijus@gmail.com"
+      ],
+      "contact_sources": [
+        "https://obl.lt/lt/parapijos",
+        "https://obl.lt/en/clergy"
+      ],
+      "contact_checked": "2026-12-16"
+    },
+    "lt-ep-taurage-nativity-parish": {
+      "seat": "Tauragė",
+      "locality": "Tauragė",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://obl.lt/lt/parapijos",
+        "https://obl.lt/en/pamald-paieska"
+      ],
+      "emails": [
+        "georgy.ananiev@ortodoksas.lt"
+      ],
+      "services": [
+        "Paskutinį mėnesio šeštadienį 10:30 - Dieviškoji liturgija bažnytine slavų kalba."
+      ],
+      "contact_sources": [
+        "https://obl.lt/lt/parapijos",
+        "https://obl.lt/en/clergy"
+      ],
+      "contact_checked": "2026-12-16"
+    },
+    "lt-ep-vilnius-andrew-parish": {
+      "seat": "Vilnius",
+      "locality": "Vilnius",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://obl.lt/lt/parapijos",
+        "https://obl.lt/en/pamald-paieska"
+      ],
+      "services": [
+        "Penktadieniais 18:30 - Dieviškoji liturgija graikų kalba.",
+        "Sekmadieniais 9:00 - Dieviškoji liturgija ukrainiečių kalba."
+      ]
+    },
+    "lt-ep-vilnius-annunciation-parish": {
+      "seat": "Vilnius",
+      "locality": "Vilnius",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://obl.lt/lt/parapijos",
+        "https://obl.lt/en/pamald-paieska"
+      ],
+      "emails": [
+        "georgy.roy@ortodoksas.lt",
+        "aliaksandr.kuchta@ortodoksas.lt"
+      ],
+      "services": [
+        "Šeštadieniais 18:00 - Vakarinės pamaldos ir išpažintis baltarusių kalba.",
+        "Sekmadieniais 10:30 - Dieviškoji liturgija baltarusių kalba.",
+        "Sekmadieniais 18:00 - Dieviškoji liturgija bažnytine slavų kalba."
+      ],
+      "contact_sources": [
+        "https://obl.lt/lt/parapijos",
+        "https://obl.lt/en/clergy"
+      ],
+      "contact_checked": "2026-12-16"
+    },
+    "lt-ep-vilnius-nicholas-parish": {
+      "seat": "Vilnius",
+      "locality": "Vilnius",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://obl.lt/lt/parapijos",
+        "https://obl.lt/en/pamald-paieska"
+      ],
+      "phones": [
+        "+370 699 30499"
+      ],
+      "emails": [
+        "vladimiras.seliavko@ortodoksas.lt"
+      ],
+      "contact_sources": [
+        "https://obl.lt/lt/parapijos",
+        "https://obl.lt/en/clergy"
+      ],
+      "contact_checked": "2026-12-16"
+    },
+    "lt-ep-vilnius-trinity-parish": {
+      "seat": "Vilnius",
+      "locality": "Vilnius",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://obl.lt/lt/parapijos",
+        "https://obl.lt/en/pamald-paieska"
+      ],
+      "address": [
+        "Verkių g. 70",
+        "LT-08341 Vilnius"
+      ],
+      "emails": [
+        "vilniustrejybe@gmail.com",
+        "sungaila.gintaras@gmail.com"
+      ],
+      "contact_sources": [
+        "https://obl.lt/lt/parapijos",
+        "https://www.trejybe.lt/2024/06/kontaktai.html"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+370 677 06761"
+      ]
+    },
+    "lt-mp-alytus-protection-parish": {
+      "seat": "Alytus",
+      "locality": "Alytus",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/alitusskii-pravoslavnyi-prikhod-v-chest-pokrova",
+        "https://www.orthodoxy.lt/duxovenstvo"
+      ],
+      "parent": "lt-mp-kaunas-deanery"
+    },
+    "lt-mp-anyksciai-alexander-nevsky-parish": {
+      "seat": "Anykščiai",
+      "locality": "Anykščiai",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyatogo-blagovernogo-knyazya-aleksandra-nevskogo-v-anikshyai",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "J. Biliūno g. 59",
+        "Anykščiai, 29110 Anykščių r. sav."
+      ],
+      "phones": [
+        "+370 600 98688"
+      ],
+      "emails": [
+        "panevezio.cerkve@gmail.com"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyatogo-blagovernogo-knyazya-aleksandra-nevskogo-v-anikshyai"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-visaginas-deanery"
+    },
+    "lt-mp-bukiskis-nativity-parish": {
+      "seat": "Bukiškis",
+      "locality": "Bukiškis",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-rozdestva-xristova",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "Jaunimo g. 2A",
+        "Bukiškio k., Vilniaus r."
+      ],
+      "phones": [
+        "+370 636 93506"
+      ],
+      "emails": [
+        "863693506@inbox.lt"
+      ],
+      "site": "https://bukhram.lt",
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-rozdestva-xristova"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-vilnius-district-deanery"
+    },
+    "lt-mp-druskininkai-sorrowful-icon-parish": {
+      "seat": "Druskininkai",
+      "locality": "Druskininkai",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-ikoni-boziei-materi-vsex-skorbiashhix-radost",
+        "https://www.orthodoxy.lt/duxovenstvo"
+      ],
+      "address": [
+        "Vasario 16-osios 2",
+        "Druskininkai"
+      ],
+      "phones": [
+        "+370 682 25386",
+        "+370 618 41423"
+      ],
+      "emails": [
+        "cerkov.druskininkai@gmail.com"
+      ],
+      "site": "https://cerkov-druskininkai.org",
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-ikoni-boziei-materi-vsex-skorbiashhix-radost"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-vilnius-district-deanery"
+    },
+    "lt-mp-gegabrasta-nicholas-parish": {
+      "seat": "Gegabrasta",
+      "locality": "Gegabrasta",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyatitelya-nikolaya",
+        "https://www.e-tar.lt/rs/actualedition/f9eb2c40f2aa11e692c5977c7316c9b5/yCPWbhFjFl/format/ISO_PDF/#page=3"
+      ],
+      "phones": [
+        "+370 600 98688"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyatitelya-nikolaya"
+      ],
+      "contact_checked": "2026-12-16",
+      "address": [
+        "Gegabrastos g. 12E",
+        "Gegabrasta, Pasvalio r. sav."
+      ],
+      "address_source": "https://www.e-tar.lt/rs/actualedition/f9eb2c40f2aa11e692c5977c7316c9b5/yCPWbhFjFl/format/ISO_PDF/#page=3",
+      "parent": "lt-mp-visaginas-deanery"
+    },
+    "lt-mp-geisiskes-george-parish": {
+      "seat": "Geisiškės",
+      "locality": "Geisiškės",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-velikomuchenika-georgiia-pobedonosca",
+        "https://www.orthodoxy.lt/duxovenstvo"
+      ],
+      "address": [
+        "Mokyklos g. 77",
+        "Geisiškių k., Vilniaus r."
+      ],
+      "phones": [
+        "+370 645 98439"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-velikomuchenika-georgiia-pobedonosca"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-vilnius-district-deanery"
+    },
+    "lt-mp-inturke-protection-parish": {
+      "seat": "Inturkė",
+      "locality": "Inturkė",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-pokrova-bozhiei-materi",
+        "https://e-tar.lt/rs/legalact/5dd38b50ecec11e58deaaf0783ebf65b/"
+      ],
+      "address": [
+        "Galuonų g. 17",
+        "LT-33212 Inturkė, Molėtų r. sav."
+      ],
+      "phones": [
+        "+370 620 26177"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-pokrova-bozhiei-materi"
+      ],
+      "contact_checked": "2026-12-16",
+      "address_source": "https://e-tar.lt/rs/legalact/5dd38b50ecec11e58deaaf0783ebf65b/",
+      "parent": "lt-mp-visaginas-deanery"
+    },
+    "lt-mp-jonava-resurrection-parish": {
+      "seat": "Jonava",
+      "locality": "Jonava",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/cerkov-v-chest-voskreseniya-khristova-v-ionave",
+        "https://www.orthodoxy.lt/duxovenstvo"
+      ],
+      "phones": [
+        "+370 34 761 537"
+      ],
+      "emails": [
+        "orto14@gmail.com"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/cerkov-v-chest-voskreseniya-khristova-v-ionave"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-kaunas-deanery"
+    },
+    "lt-mp-kaunas-annunciation-cathedral": {
+      "seat": "Kaunas",
+      "locality": "Kaunas",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/sobor-v-chest-blagovesheniya-presvyatoi-bogorodicy",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "Vytauto pr. 38",
+        "Kaunas"
+      ],
+      "phones": [
+        "+370 37 209 563",
+        "+370 655 57357"
+      ],
+      "emails": [
+        "blagovest.kaunas@gmail.com"
+      ],
+      "site": "https://www.blagovest.lt",
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/sobor-v-chest-blagovesheniya-presvyatoi-bogorodicy"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-kaunas-deanery"
+    },
+    "lt-mp-kaunatava-sorrowful-icon-parish": {
+      "seat": "Kaunatava",
+      "locality": "Kaunatava",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-ikoni-boziei-materi-vsex-skorbiashhix-radost-2",
+        "https://www.e-tar.lt/rs/legalact/bdf42d50a3d111ea9515f752ff221ec9/"
+      ],
+      "phones": [
+        "+370 685 03212"
+      ],
+      "emails": [
+        "palanga.cerkov@gmail.com"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-ikoni-boziei-materi-vsex-skorbiashhix-radost-2"
+      ],
+      "contact_checked": "2026-12-16",
+      "address": [
+        "Sodų g. 52",
+        "Kaunatava, Telšių r. sav."
+      ],
+      "address_source": "https://www.e-tar.lt/rs/legalact/bdf42d50a3d111ea9515f752ff221ec9/",
+      "parent": "lt-mp-klaipeda-deanery"
+    },
+    "lt-mp-kedainiai-transfiguration-parish": {
+      "seat": "Kėdainiai",
+      "locality": "Kėdainiai",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-preobrazheniya-gospodnya",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "Gedimino g. 2",
+        "Kėdainiai"
+      ],
+      "phones": [
+        "+370 699 19384"
+      ],
+      "emails": [
+        "orto14@gmail.com"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-preobrazheniya-gospodnya"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-kaunas-deanery"
+    },
+    "lt-mp-klaipeda-all-russian-saints-parish": {
+      "seat": "Klaipėda",
+      "locality": "Klaipėda",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-vsex-russkix-sviatix",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "Liepų g. 45A",
+        "Klaipėda"
+      ],
+      "phones": [
+        "+370 651 82706"
+      ],
+      "emails": [
+        "parapijavrs@gmail.com"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-vsex-russkix-sviatix"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-klaipeda-deanery"
+    },
+    "lt-mp-klaipeda-faith-hope-love-sophia-parish": {
+      "seat": "Klaipėda",
+      "locality": "Klaipėda",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-vo-imia-sviatix-muchenic-veri-nadezdi-liubovi-i-materi-ix-sofii",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "Debreceno g. 48 Klaipėda"
+      ],
+      "phones": [
+        "+370 655 33036"
+      ],
+      "emails": [
+        "vnls.parapija@gmail.com"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/xram-vo-imia-sviatix-muchenic-veri-nadezdi-liubovi-i-materi-ix-sofii"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-klaipeda-deanery"
+    },
+    "lt-mp-klaipeda-protection-nicholas-parish": {
+      "seat": "Klaipėda",
+      "locality": "Klaipėda",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-pokrova-boziei-materi-i-v-chest-sviatitelia-nikolaia-arxiepiskopa-mirlikiiskogo",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "Smiltelės g. 14A",
+        "Klaipėda"
+      ],
+      "phones": [
+        "+370 671 24333"
+      ],
+      "emails": [
+        "info@pokrov.lt"
+      ],
+      "site": "https://www.pokrov.lt",
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-pokrova-boziei-materi-i-v-chest-sviatitelia-nikolaia-arxiepiskopa-mirlikiiskogo"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-klaipeda-deanery"
+    },
+    "lt-mp-kolainiai-dormition-parish": {
+      "seat": "Kolainiai",
+      "locality": "Kolainiai",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-ikoni-boziei-materi-smolenskaia",
+        "https://e-tar.lt/rs/legalact/5dd38b50ecec11e58deaaf0783ebf65b/"
+      ],
+      "phones": [
+        "+370 651 82706"
+      ],
+      "emails": [
+        "parapijavrs@gmail.com"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-ikoni-boziei-materi-smolenskaia"
+      ],
+      "contact_checked": "2026-12-16",
+      "name": "Parish of the Smolensk Icon of the Mother of God in Kolainiai",
+      "local": "Kolainių stačiatikių Dievo Motinos ikonos „Smolenskaja“ parapija",
+      "dedication": "Dievo Motinos ikona „Smolenskaja“",
+      "rank": "Parish",
+      "address": [
+        "Ventos g. 11",
+        "Kolainiai, Kelmės r. sav."
+      ],
+      "address_source": "https://e-tar.lt/rs/legalact/5dd38b50ecec11e58deaaf0783ebf65b/",
+      "parent": "lt-mp-klaipeda-deanery"
+    },
+    "lt-mp-kruonis-protection-parish": {
+      "seat": "Kruonis",
+      "locality": "Kruonis",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-pokrova-presvyatoi-bogorodicy-v-kruonise",
+        "https://www.orthodoxy.lt/duxovenstvo"
+      ],
+      "address": [
+        "Slavų g.",
+        "Kruonis, Kaišiadorių r. sav."
+      ],
+      "phones": [
+        "+370 656 47078"
+      ],
+      "emails": [
+        "dliaigoria@gmail.com"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-pokrova-presvyatoi-bogorodicy-v-kruonise"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-kaunas-deanery"
+    },
+    "lt-mp-kybartai-alexander-nevsky-parish": {
+      "seat": "Kybartai",
+      "locality": "Kybartai",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-vo-imia-sviatogo-blagovernogo-kniazia-aleksandra-nevskogo-kibartai",
+        "https://www.orthodoxy.lt/duxovenstvo"
+      ],
+      "address": [
+        "J. Basanavičiaus g. 19",
+        "Kybartai"
+      ],
+      "phones": [
+        "+370 656 47078"
+      ],
+      "emails": [
+        "dliaigoria@gmail.com"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/xram-vo-imia-sviatogo-blagovernogo-kniazia-aleksandra-nevskogo-kibartai"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-kaunas-deanery"
+    },
+    "lt-mp-lebeniskiai-nicander-parish": {
+      "seat": "Lebeniškiai",
+      "locality": "Lebeniškiai",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyashennomuchenika-nikandra",
+        "https://www.orthodoxy.lt/duxovenstvo"
+      ],
+      "address": [
+        "Cerkvės g. 36",
+        "Lebeniškiai, 41304 Biržų r. sav."
+      ],
+      "phones": [
+        "+370 600 98688"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyashennomuchenika-nikandra"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-visaginas-deanery"
+    },
+    "lt-mp-marijampole-trinity-parish": {
+      "seat": "Marijampolė",
+      "locality": "Marijampolė",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-svyatoi-troicy-v-g-mariyampole",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "P. Armino g. 38A",
+        "Marijampolė"
+      ],
+      "phones": [
+        "+370 656 47078"
+      ],
+      "emails": [
+        "tstparapija@gmail.com"
+      ],
+      "site": "https://www.tstparapija.lt/ru",
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-svyatoi-troicy-v-g-mariyampole"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-kaunas-deanery"
+    },
+    "lt-mp-mazeikiai-dormition-parish": {
+      "seat": "Mažeikiai",
+      "locality": "Mažeikiai",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-uspeniia-boziei-materi",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "Respublikos g. 50",
+        "Mažeikiai"
+      ],
+      "phones": [
+        "+370 699 43468",
+        "+370 688 96967"
+      ],
+      "emails": [
+        "oantonijv@gmail.com"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-uspeniia-boziei-materi"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-klaipeda-deanery"
+    },
+    "lt-mp-mikniskes-sorrowful-icon-parish": {
+      "seat": "Mikniškės",
+      "locality": "Mikniškės",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-vo-imia-ikoni-boziei-materi-vsex-skorbiashhix-radost",
+        "https://kvr.kpd.lt/KvrWcf/LabbisServiceKvr.svc/GetDocument/9ECD821E-6C64-4805-9769-80BE5247B9E1#page=10"
+      ],
+      "phones": [
+        "+370 689 28934"
+      ],
+      "emails": [
+        "merech.logos@yandex.ru"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/xram-vo-imia-ikoni-boziei-materi-vsex-skorbiashhix-radost"
+      ],
+      "contact_checked": "2026-12-16",
+      "address": [
+        "Merkio g. 5",
+        "Mikniškės, Šalčininkų r. sav."
+      ],
+      "address_source": "https://kvr.kpd.lt/KvrWcf/LabbisServiceKvr.svc/GetDocument/9ECD821E-6C64-4805-9769-80BE5247B9E1#page=10",
+      "parent": "lt-mp-vilnius-district-deanery"
+    },
+    "lt-mp-pabrade-sergius-parish": {
+      "seat": "Pabradė",
+      "locality": "Pabradė",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-vo-imia-prepodobnogo-sergiia-radonezskogo",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "Bažnyčios g. 22",
+        "Pabradė, Švenčionių r."
+      ],
+      "phones": [
+        "+370 656 57141"
+      ],
+      "emails": [
+        "okamol76@gmail.com"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/xram-vo-imia-prepodobnogo-sergiia-radonezskogo"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-vilnius-district-deanery"
+    },
+    "lt-mp-palanga-iveron-parish": {
+      "seat": "Palanga",
+      "locality": "Palanga",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-ikoni-boziei-materi-iverskaia",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "Sodų g. 52",
+        "Palanga"
+      ],
+      "phones": [
+        "+370 46 043 495"
+      ],
+      "emails": [
+        "palanga.cerkov@gmail.com"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-ikoni-boziei-materi-iverskaia"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-klaipeda-deanery"
+    },
+    "lt-mp-panevezys-resurrection-parish": {
+      "seat": "Panevėžys",
+      "locality": "Panevėžys",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-voskreseniya-gospodnya",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "J. Tilvyčio g. 6",
+        "Panevėžys, 35001 Panevėžio m. sav."
+      ],
+      "phones": [
+        "+370 600 98688"
+      ],
+      "emails": [
+        "panevezio.cerkve@gmail.com"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-voskreseniya-gospodnya"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-visaginas-deanery"
+    },
+    "lt-mp-raguva-nativity-theotokos-parish": {
+      "seat": "Raguva",
+      "locality": "Raguva",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-rozhdestva-bogorodicy",
+        "https://www.orthodoxy.lt/duxovenstvo"
+      ],
+      "address": [
+        "3011 23",
+        "Ferma, 38153 Panevėžio r. sav."
+      ],
+      "phones": [
+        "+370 655 11341"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-rozhdestva-bogorodicy"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-visaginas-deanery"
+    },
+    "lt-mp-raseiniai-trinity-parish": {
+      "seat": "Raseiniai",
+      "locality": "Raseiniai",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/khram-vo-imya-zhivotvoryashei-troicy",
+        "https://www.orthodoxy.lt/duxovenstvo"
+      ],
+      "address": [
+        "Vytauto Didžiojo g. 2",
+        "Raseiniai"
+      ],
+      "phones": [
+        "+370 34 761 537"
+      ],
+      "emails": [
+        "orto14@gmail.com"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/khram-vo-imya-zhivotvoryashei-troicy"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-kaunas-deanery"
+    },
+    "lt-mp-rokiskis-alexander-nevsky-parish": {
+      "seat": "Rokiškis",
+      "locality": "Rokiškis",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyatogo-blagovernogo-knyazya-aleksandra-nevskogo-v-rokishkis",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "Gedimino g. 15",
+        "Rokiškis, 42133 Rokiškio r. sav."
+      ],
+      "phones": [
+        "+370 624 69982"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyatogo-blagovernogo-knyazya-aleksandra-nevskogo-v-rokishkis"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-visaginas-deanery"
+    },
+    "lt-mp-rudamina-nicholas-parish": {
+      "seat": "Rudamina",
+      "locality": "Rudamina",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-sviatitelia-nikolaia-arxiepiskopa-mirlikiiskogo",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "Vilniaus g. 45a",
+        "Rudamina, Vilniaus raj."
+      ],
+      "phones": [
+        "+370 600 25193"
+      ],
+      "emails": [
+        "st.nikola.rudomino@gmail.com"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-sviatitelia-nikolaia-arxiepiskopa-mirlikiiskogo"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-vilnius-district-deanery"
+    },
+    "lt-mp-salcininkai-tikhon-parish": {
+      "seat": "Šalčininkai",
+      "locality": "Šalčininkai",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-sviatitelia-tixona-patriarxa-moskovskogo-i-vseia-rusi",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "Bažnyčios g. 1a",
+        "Šalčininkai"
+      ],
+      "phones": [
+        "+370 679 52716"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-sviatitelia-tixona-patriarxa-moskovskogo-i-vseia-rusi"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-vilnius-district-deanery"
+    },
+    "lt-mp-semeliskes-nicholas-parish": {
+      "seat": "Semeliškės",
+      "locality": "Semeliškės",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-vo-imia-sviatitelia-nikolaia-arxiepiskopa-mirlikiiskogo",
+        "https://www.orthodoxy.lt/duxovenstvo"
+      ],
+      "address": [
+        "Trakų g. 75",
+        "Semeliškės, Elektrėnai"
+      ],
+      "phones": [
+        "+370 655 92245"
+      ],
+      "emails": [
+        "trakuparapija@gmail.com"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/xram-vo-imia-sviatitelia-nikolaia-arxiepiskopa-mirlikiiskogo"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-vilnius-district-deanery"
+    },
+    "lt-mp-siauliai-peter-paul-parish": {
+      "seat": "Šiauliai",
+      "locality": "Šiauliai",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-svyatykh-pervoverkhovnykh-apostolov-petra-i-pavla",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "Rygos g. 2A",
+        "Šiauliai"
+      ],
+      "phones": [
+        "+370 41 432 910",
+        "+370 644 88804"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-svyatykh-pervoverkhovnykh-apostolov-petra-i-pavla"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-kaunas-deanery"
+    },
+    "lt-mp-svencionys-trinity-parish": {
+      "seat": "Švenčionys",
+      "locality": "Švenčionys",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-zhivotvoryashei-troicy",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "Strūnaičio g. 1",
+        "Švenčionys, 18127 Švenčionių r. sav."
+      ],
+      "phones": [
+        "+370 673 31436"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-zhivotvoryashei-troicy"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-visaginas-deanery"
+    },
+    "lt-mp-taurage-vilnius-martyrs-parish": {
+      "seat": "Tauragė",
+      "locality": "Tauragė",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyatykh-vilenskikh-muchenikov-antoniya-ioanna-i-evstafiya",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "Sandėlių g. 1",
+        "Tauragė"
+      ],
+      "phones": [
+        "+370 644 88804"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyatykh-vilenskikh-muchenikov-antoniya-ioanna-i-evstafiya"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-kaunas-deanery"
+    },
+    "lt-mp-telsiai-nicholas-parish": {
+      "seat": "Telšiai",
+      "locality": "Telšiai",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-vo-imia-sviatitelia-nikolaia-chudotvorca",
+        "https://www.orthodoxy.lt/duxovenstvo"
+      ],
+      "address": [
+        "Žalgirio g. 8",
+        "Telšiai"
+      ],
+      "phones": [
+        "+370 651 82706"
+      ],
+      "emails": [
+        "parapijavrs@gmail.com"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/xram-vo-imia-sviatitelia-nikolaia-chudotvorca"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-klaipeda-deanery"
+    },
+    "lt-mp-trakai-nativity-theotokos-parish": {
+      "seat": "Trakai",
+      "locality": "Trakai",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-rozdestva-boziei-materi",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "Maironio g. 2",
+        "Trakai"
+      ],
+      "phones": [
+        "+370 655 92245"
+      ],
+      "emails": [
+        "trakuparapija@gmail.com"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-rozdestva-boziei-materi"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-vilnius-district-deanery"
+    },
+    "lt-mp-tytuvenai-kazan-icon-parish": {
+      "seat": "Tytuvėnai",
+      "locality": "Tytuvėnai",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-ikony-bozhiei-materi-kazanskaya",
+        "https://www.orthodoxy.lt/duxovenstvo"
+      ],
+      "address": [
+        "Šiluvos g. 1A",
+        "Tytuvėnai, LT-86484"
+      ],
+      "phones": [
+        "+370 686 93238",
+        "+370 644 88804"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-ikony-bozhiei-materi-kazanskaya"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-kaunas-deanery"
+    },
+    "lt-mp-ukmerge-resurrection-parish": {
+      "seat": "Ukmergė",
+      "locality": "Ukmergė",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/cerkov-v-chest-voskreseniya-khristova-v-ukmyarge",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "Kareivinių g. 38",
+        "Ukmergė"
+      ],
+      "phones": [
+        "+370 34 761 537"
+      ],
+      "emails": [
+        "orto14@gmail.com"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/cerkov-v-chest-voskreseniya-khristova-v-ukmyarge"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-kaunas-deanery"
+    },
+    "lt-mp-utena-ascension-parish": {
+      "seat": "Utena",
+      "locality": "Utena",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-vozneseniya-gospodnya",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "Maironio g. 6",
+        "Utena, 28142 Utenos r. sav."
+      ],
+      "phones": [
+        "+370 625 41966"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-vozneseniya-gospodnya"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-visaginas-deanery"
+    },
+    "lt-mp-uzpaliai-nicholas-parish": {
+      "seat": "Užpaliai",
+      "locality": "Užpaliai",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-vo-imia-sviatitelia-nikolaia-chudotvorca-uzpaliai",
+        "https://www.orthodoxy.lt/duxovenstvo"
+      ],
+      "address": [
+        "5310 23",
+        "Užpaliai, 28385 Utenos r. sav."
+      ],
+      "phones": [
+        "+370 625 41966"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/xram-vo-imia-sviatitelia-nikolaia-chudotvorca-uzpaliai"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-visaginas-deanery"
+    },
+    "lt-mp-uzusaliai-alexander-nevsky-parish": {
+      "seat": "Užusaliai",
+      "locality": "Užusaliai",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyatogo-blagovernogo-knyazya-aleksandra-nevskogo",
+        "https://www.ltvirtove.lt/baznycios.php?lt=uzusaliu_sv_aleksandro_neviskio_cerkve"
+      ],
+      "phones": [
+        "+370 34 761 537"
+      ],
+      "emails": [
+        "orto14@gmail.com"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyatogo-blagovernogo-knyazya-aleksandra-nevskogo"
+      ],
+      "contact_checked": "2026-12-16",
+      "address": [
+        "Taikos g. 25A",
+        "LT-55334 Užusaliai, Jonavos r. sav."
+      ],
+      "address_source": "https://www.ltvirtove.lt/baznycios.php?lt=uzusaliu_sv_aleksandro_neviskio_cerkve",
+      "parent": "lt-mp-kaunas-deanery"
+    },
+    "lt-mp-vieksniai-sergius-parish": {
+      "seat": "Viekšniai",
+      "locality": "Viekšniai",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-vo-imia-prepodobnogo-sergiia-radonezskogo-2",
+        "https://www.ltvirtove.lt/baznycios.php?lt=vieksniu_sv_sergejaus_radoneziecio_cerkve",
+        "https://www.orthodoxy.lt/duxovenstvo"
+      ],
+      "address": [
+        "Vytauto g.",
+        "Viekšniai, Mažeikių r. sav."
+      ],
+      "phones": [
+        "+370 685 03212"
+      ],
+      "emails": [
+        "palanga.cerkov@gmail.com"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/xram-vo-imia-prepodobnogo-sergiia-radonezskogo-2"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-klaipeda-deanery"
+    },
+    "lt-mp-vievis-dormition-parish": {
+      "seat": "Vievis",
+      "locality": "Vievis",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-uspeniia-presviatoi-bogorodici",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "Kauno g. 37",
+        "Vievis, LT-21371 Elektrėnai"
+      ],
+      "phones": [
+        "+370 5 282 6145"
+      ],
+      "emails": [
+        "info@jewie.lt"
+      ],
+      "site": "https://www.jewie.lt/",
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-uspeniia-presviatoi-bogorodici"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-vilnius-district-deanery"
+    },
+    "lt-mp-vilnius-archangel-michael-parish": {
+      "seat": "Vilnius",
+      "locality": "Vilnius",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-vo-imia-arxistratiga-mixaila",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "Kalvarijų g. 65",
+        "Vilnius"
+      ],
+      "phones": [
+        "+370 5 275 1041"
+      ],
+      "emails": [
+        "skazarinov@hotmail.com"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/xram-vo-imia-arxistratiga-mixaila"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-vilnius-city-deanery"
+    },
+    "lt-mp-vilnius-catherine-parish": {
+      "seat": "Vilnius",
+      "locality": "Vilnius",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/cerkov-v-chest-sviatoi-velikomuchenici-ekaterini",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "S. Moniuškos g. 58",
+        "Vilnius"
+      ],
+      "phones": [
+        "+370 655 11341"
+      ],
+      "emails": [
+        "cerkov.sv.ekateriny@gmail.com"
+      ],
+      "site": "https://ekaterininskaja.lt",
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/cerkov-v-chest-sviatoi-velikomuchenici-ekaterini"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-vilnius-city-deanery"
+    },
+    "lt-mp-vilnius-constantine-michael-parish": {
+      "seat": "Vilnius",
+      "locality": "Vilnius",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyatogo-ravnoapostolnogo-carya-konstantina-i-prepodobnogo-mikhaila-maleina",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "J. Basanavičiaus g. 27",
+        "Vilnius"
+      ],
+      "phones": [
+        "+370 5 212 1790",
+        "+370 650 64599"
+      ],
+      "emails": [
+        "info@kimp.lt"
+      ],
+      "site": "https://kimp.lt/",
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/khram-vo-imya-svyatogo-ravnoapostolnogo-carya-konstantina-i-prepodobnogo-mikhaila-maleina"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-vilnius-city-deanery"
+    },
+    "lt-mp-vilnius-dormition-cathedral": {
+      "seat": "Vilnius",
+      "locality": "Vilnius",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/kafedralnii-sobor-v-chest-uspeniia-boziei-materi-prechistenskii-kafedralnii-sobor",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "Maironio g. 14",
+        "LT-01124 Vilnius"
+      ],
+      "phones": [
+        "+370 673 62963",
+        "+370 689 21087"
+      ],
+      "emails": [
+        "info@vilniaussoboras.lt"
+      ],
+      "site": "https://vilniaussoboras.lt/",
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/kafedralnii-sobor-v-chest-uspeniia-boziei-materi-prechistenskii-kafedralnii-sobor",
+        "https://vilniaussoboras.lt/"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-vilnius-city-deanery"
+    },
+    "lt-mp-vilnius-euphrosyne-parish": {
+      "seat": "Vilnius",
+      "locality": "Vilnius",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/khram-vo-imya-prepodobnoi-evfrosinii-polockoi",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "Liepkalnio g. 19",
+        "Vilnius"
+      ],
+      "phones": [
+        "+370 5 261 3618"
+      ],
+      "site": "https://www.cerkvica.lt/ru/",
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/khram-vo-imya-prepodobnoi-evfrosinii-polockoi"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-vilnius-city-deanery"
+    },
+    "lt-mp-vilnius-holy-spirit-monastery": {
+      "seat": "Vilnius",
+      "locality": "Vilnius",
+      "address": [
+        "Aušros Vartų g. 10",
+        "LT-01303 Vilnius"
+      ],
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/sviato-duxov-monastyr",
+        "https://www.orthodoxy.lt/raspisanie-bogosluzenii-v-sobornom-xrame-muzskogo-sviato-duxova-monastyria"
+      ]
+    },
+    "lt-mp-vilnius-mary-magdalene-monastery": {
+      "seat": "Vilnius",
+      "locality": "Vilnius",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/marie-magdalininskii-monastyr",
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-sv-blg-kn-aleksandra-nevskogo",
+        "https://vilnius.lt/savivaldybe/miesto-pletra/numatomu-statiniu-projektavimo-viesumas/visuomenes-informavimas-apie-numatoma-religines-paskirties-pastato-lenku-g-1a-vilniuje-rekonstravima"
+      ],
+      "address": [
+        "Lenkų g. 1",
+        "LT-02115 Vilnius"
+      ],
+      "phones": [
+        "+370 656 47045"
+      ],
+      "emails": [
+        "magdala@magdala.lt"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-sv-blg-kn-aleksandra-nevskogo",
+        "https://vilnius.lt/savivaldybe/miesto-pletra/numatomu-statiniu-projektavimo-viesumas/visuomenes-informavimas-apie-numatoma-religines-paskirties-pastato-lenku-g-1a-vilniuje-rekonstravima"
+      ],
+      "contact_checked": "2026-12-16"
+    },
+    "lt-mp-vilnius-nicholas-parish": {
+      "seat": "Vilnius",
+      "locality": "Vilnius",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-pereneseniia-moshhei-sviatitelia-nikolaia-chudotvorca",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "Didžioji g. 12",
+        "Vilnius"
+      ],
+      "phones": [
+        "+370 606 59611"
+      ],
+      "emails": [
+        "paveladovskij@gmail.com"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-pereneseniia-moshhei-sviatitelia-nikolaia-chudotvorca"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-vilnius-city-deanery"
+    },
+    "lt-mp-vilnius-paraskeva-parish": {
+      "seat": "Vilnius",
+      "locality": "Vilnius",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-vo-imia-velikomuchenici-paraskevi-piatnici",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "Didžioji g. 2",
+        "Vilnius"
+      ],
+      "phones": [
+        "+370 600 57056"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/xram-vo-imia-velikomuchenici-paraskevi-piatnici"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-vilnius-city-deanery"
+    },
+    "lt-mp-vilnius-peter-paul-parish": {
+      "seat": "Vilnius",
+      "locality": "Vilnius",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-pervoverkhovnykh-apostolov-petra-i-pavla",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "K. Kojelavičiaus g. 148",
+        "Vilnius"
+      ],
+      "phones": [
+        "+370 655 48333",
+        "+370 699 40279"
+      ],
+      "emails": [
+        "petr.pavel.vilnius@gmail.com"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-pervoverkhovnykh-apostolov-petra-i-pavla"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-vilnius-city-deanery"
+    },
+    "lt-mp-vilnius-sign-icon-parish": {
+      "seat": "Vilnius",
+      "locality": "Vilnius",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-ikoni-boziei-materi-znamenie",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "Vytauto g. 21",
+        "Vilnius"
+      ],
+      "phones": [
+        "+370 5 275 1375"
+      ],
+      "emails": [
+        "znamenskaja.cerkov@gmail.com"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/xram-v-chest-ikoni-boziei-materi-znamenie"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-vilnius-city-deanery"
+    },
+    "lt-mp-visaginas-john-baptist-parish": {
+      "seat": "Visaginas",
+      "locality": "Visaginas",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-rozhdestva-proroka-i-predtechi-i-krestitelya-ioanna",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "Sedulinos al. 73A",
+        "Visaginas, 31228 Visagino sav."
+      ],
+      "phones": [
+        "+370 673 31436"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-rozhdestva-proroka-i-predtechi-i-krestitelya-ioanna"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-visaginas-deanery"
+    },
+    "lt-mp-visaginas-presentation-panteleimon-parish": {
+      "seat": "Visaginas",
+      "locality": "Visaginas",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-vvedeniya-vo-khram-bozhiei-materi-i-vo-imya-velikomuchenika-panteleimona",
+        "https://www.orthodoxy.lt/duxovenstvo",
+        "https://www.orthodoxy.lt/novosti/jau-36-lietuvos-staciatikiu-baznycios-bendruomenes-kreipesi-i-seima"
+      ],
+      "address": [
+        "Taikos pr. 4",
+        "Visaginas"
+      ],
+      "phones": [
+        "+370 38 671 854",
+        "+370 699 59940"
+      ],
+      "site": "https://vvedenie.org/services.php",
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-vvedeniya-vo-khram-bozhiei-materi-i-vo-imya-velikomuchenika-panteleimona"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-visaginas-deanery"
+    },
+    "lt-mp-zarasai-all-saints-parish": {
+      "seat": "Zarasai",
+      "locality": "Zarasai",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-vsekh-svyatykh",
+        "https://www.orthodoxy.lt/duxovenstvo"
+      ],
+      "address": [
+        "Valstiečių g. 15",
+        "Zarasai, 32134 Zarasų r. sav."
+      ],
+      "phones": [
+        "+370 624 69982"
+      ],
+      "contact_sources": [
+        "https://www.orthodoxy.lt/khramy/khram-v-chest-vsekh-svyatykh"
+      ],
+      "contact_checked": "2026-12-16",
+      "parent": "lt-mp-visaginas-deanery"
+    }
+  },
+  "rows_by_parent": {
+    "ru-vilnius": [
+      {
+        "id": "lt-mp-kaunas-resurrection-church",
+        "parent": "lt-mp-kaunas-annunciation-cathedral",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "country": "LT",
+        "name": "Church of the Resurrection of Christ in Kaunas",
+        "local": "Kauno Kristaus Prisikėlimo cerkvė",
+        "dedication": "Kristaus Prisikėlimas",
+        "seat": "Kaunas",
+        "locality": "Kaunas",
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.orthodoxy.lt/khramy/khram-v-chest-voskreseniya-khristova",
+          "https://kaunasin.lt/app/uploads/2025/10/Piligrims-guide-to-Kaunas_compressed.pdf"
+        ],
+        "address": [
+          "Vytauto pr. 38",
+          "Kaunas"
+        ],
+        "phones": [
+          "+370 37 209 563",
+          "+370 655 57357"
+        ],
+        "emails": [
+          "blagovest.kaunas@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.orthodoxy.lt/khramy/khram-v-chest-voskreseniya-khristova"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "lt-mp-vilnius-martyrs-lower-church",
+        "parent": "lt-mp-vilnius-holy-spirit-monastery",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "name": "Lower Church of the Holy Vilnius Martyrs",
+        "local": "Храм святых Виленских мучеников Антония, Иоанна и Евстафия",
+        "country": "LT",
+        "seat": "Vilnius",
+        "locality": "Vilnius",
+        "address": [
+          "Aušros Vartų g. 10",
+          "Holy Spirit Monastery, lower church, LT-01303 Vilnius"
+        ],
+        "languages": [
+          "українська"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.orthodoxy.lt/novosti/nove-misce-molitvi-ukrayinskoyi-pravoslavnoyi-gromadi-m-vilnyusa-nizhnii-khram-svyato-dukhovogo-monastirya",
+          "https://www.orthodoxy.lt/novosti/moleben-mir-ru",
+          "https://www.orthodoxy.lt/sviato-duxov-monastyr"
+        ]
+      },
+      {
+        "id": "lt-mp-vilnius-city-deanery",
+        "parent": "ru-vilnius",
+        "kind": "diocese",
+        "rank": "Deanery",
+        "name": "Vilnius City Deanery",
+        "local": "Vilniaus miesto stačiatikių dekanatas",
+        "country": "LT",
+        "seat": "Vilnius",
+        "locality": "Vilnius",
+        "sources": [
+          "https://www.orthodoxy.lt/blagochiniya",
+          "https://www.orthodoxy.lt/blagochiniya/vilenskoe"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "lt-mp-vilnius-district-deanery",
+        "parent": "ru-vilnius",
+        "kind": "diocese",
+        "rank": "Deanery",
+        "name": "Vilnius District Deanery",
+        "local": "Vilniaus apskrities stačiatikių dekanatas",
+        "country": "LT",
+        "seat": "Vilnius",
+        "locality": "Vilnius",
+        "sources": [
+          "https://www.orthodoxy.lt/blagochiniya",
+          "https://www.orthodoxy.lt/blagochiniya/vilenskoe-okruzhnoe"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "lt-mp-kaunas-deanery",
+        "parent": "ru-vilnius",
+        "kind": "diocese",
+        "rank": "Deanery",
+        "name": "Kaunas Deanery",
+        "local": "Kauno stačiatikių dekanatas",
+        "country": "LT",
+        "seat": "Kaunas",
+        "locality": "Kaunas",
+        "sources": [
+          "https://www.orthodoxy.lt/blagochiniya",
+          "https://www.orthodoxy.lt/blagochiniya/kaunasskoe-blagochinie"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "lt-mp-klaipeda-deanery",
+        "parent": "ru-vilnius",
+        "kind": "diocese",
+        "rank": "Deanery",
+        "name": "Klaipėda Deanery",
+        "local": "Klaipėdos stačiatikių dekanatas",
+        "country": "LT",
+        "seat": "Klaipėda",
+        "locality": "Klaipėda",
+        "sources": [
+          "https://www.orthodoxy.lt/blagochiniya",
+          "https://www.orthodoxy.lt/blagochiniya/klaipedskoe"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "lt-mp-visaginas-deanery",
+        "parent": "ru-vilnius",
+        "kind": "diocese",
+        "rank": "Deanery",
+        "name": "Visaginas Deanery",
+        "local": "Visagino stačiatikių dekanatas",
+        "country": "LT",
+        "seat": "Visaginas",
+        "locality": "Visaginas",
+        "sources": [
+          "https://www.orthodoxy.lt/blagochiniya",
+          "https://www.orthodoxy.lt/blagochiniya/visaginskoe"
+        ],
+        "checked": "2026-12-16"
+      }
+    ]
+  }
+}

@@ -21,6 +21,8 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parent.parent
+CONTACT_REVIEW = json.loads(Path(__file__).with_name(
+    "directory_poland_contacts.json").read_text(encoding="utf-8"))
 CHECKED = "2026-11-15"
 
 POLISH_ROSTER = "https://ukraina.cerkiew.pl/pl/parafie-2/"
@@ -557,6 +559,16 @@ ROWS = {
 for _item in build_parish_rows():
     ROWS[_item["parent"]].append(_item)
 
+_checked_ids = {item["id"] for items in ROWS.values() for item in items}
+if CONTACT_REVIEW["updates"].keys() - _checked_ids:
+    raise ValueError("Poland contact review references unknown locations")
+for _items in ROWS.values():
+    for _item in _items:
+        _item.update(CONTACT_REVIEW["updates"].get(_item["id"], {}))
+for _parent, _added in CONTACT_REVIEW["rows_by_parent"].items():
+    ROWS[_parent].extend(_added)
+
+
 ENGLISH_NAMES = {
     item["id"]: item["name"]
     for source_rows in ROWS.values()
@@ -565,7 +577,7 @@ ENGLISH_NAMES = {
 
 EXPECTED = {
     "pl-army-ordinariate": 7,
-    "pl-bialystok-gdansk": 58,
+    "pl-bialystok-gdansk": 66,
     "pl-lodz-poznan": 13,
     "pl-lublin-chelm": 30,
     "pl-przemysl-gorlice": 26,
@@ -636,7 +648,7 @@ def build():
                for item in payload["rows"]]
     if len(row_ids) != len(set(row_ids)):
         raise ValueError("Poland row IDs are not unique")
-    if len(ENGLISH_NAMES) != 263:
+    if len(ENGLISH_NAMES) != 271:
         raise ValueError("Poland English name registry changed")
     return payloads
 
@@ -683,7 +695,7 @@ def main():
         return 0
     ranks = Counter(item["rank"] for payload in payloads.values()
                     for item in payload["rows"])
-    print("Poland: 263 verified bodies under the autocephalous Polish Church")
+    print("Poland: 271 verified bodies under the autocephalous Polish Church")
     print("roster: 251 named bodies; monastic institutions: 12")
     print("branches: 6 dioceses, 1 military ordinariate, 1 national monastic union")
     print("ranks: %s" % ", ".join(

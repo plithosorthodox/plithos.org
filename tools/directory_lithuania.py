@@ -17,6 +17,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "directory"
+CONTACT_REVIEW = json.loads(Path(__file__).with_name(
+    "directory_lithuania_contacts.json").read_text(encoding="utf-8"))
 CHECKED = "2026-11-14"
 EP_SERVICES = "https://www.obl.lt/en-gb/pamaldu-paieska"
 EP_PARISHES = "https://www.obl.lt/en-gb/parapijos"
@@ -422,6 +424,17 @@ ROWS = {
 }
 
 
+_checked_ids = {item["id"] for items in ROWS.values() for item in items}
+if CONTACT_REVIEW["updates"].keys() - _checked_ids:
+    raise ValueError("Lithuania contact review references unknown locations")
+for _items in ROWS.values():
+    for _item in _items:
+        _item.update(CONTACT_REVIEW["updates"].get(_item["id"], {}))
+for _parent, _added in CONTACT_REVIEW["rows_by_parent"].items():
+    ROWS[_parent][0:0] = [item for item in _added if item["kind"] == "diocese"]
+    ROWS[_parent].extend(item for item in _added if item["kind"] != "diocese")
+
+
 def clean(row):
     out = {key: value for key, value in row.items()
            if value not in (None, "", [])}
@@ -455,7 +468,7 @@ def clean(row):
 def build():
     payloads = {}
     seen = set(ROWS)
-    allowed_kinds = {"parish", "monastery"}
+    allowed_kinds = {"diocese", "parish", "monastery"}
     for parent, source_rows in ROWS.items():
         rows = []
         branch_seen = {parent}
@@ -489,8 +502,8 @@ def build():
         }
     if len(payloads["ep-lithuania"]["rows"]) != 10:
         raise ValueError("Lithuanian Exarchate must publish exactly 10 rows")
-    if len(payloads["ru-vilnius"]["rows"]) != 56:
-        raise ValueError("Vilnius Diocese must publish exactly 56 rows")
+    if len(payloads["ru-vilnius"]["rows"]) != 63:
+        raise ValueError("Vilnius Diocese must publish exactly 63 rows")
     return payloads
 
 
