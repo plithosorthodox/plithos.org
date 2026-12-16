@@ -8191,9 +8191,26 @@
       "korsoun@orange.fr"
     ],
     "contact_sources": [
-      "https://www.cerkov-ru.com/ru/contacts"
+      "https://cerkov-ru.com/fr",
+      "https://www.cerkov-ru.com/ru/contacts",
+      "https://patriarchia.ru/org/150"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://cerkov-ru.com/fr",
+      "https://www.cerkov-ru.com/ru/contacts",
+      "https://patriarchia.ru/org/150"
+    ],
+    "site": "https://cerkov-ru.com/fr",
+    "address": [
+      "2 avenue Rapp",
+      "75007 Paris"
+    ],
+    "address_source": "https://cerkov-ru.com/fr",
+    "phones": [
+      "+33 1 48 28 99 90"
+    ]
   },
   "ru-kostanay": {
     "phones": [

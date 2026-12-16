@@ -894,6 +894,16 @@
         "The regional office contacts are publicly supplied by the church. The distinct subordinate canonical arrangements of the regional communities remain under verification.",
         "The Hamburg parish contact page lists its own Am Diebsteich church address and names other jurisdictions’ Hamburg churches as separate listings."
       ]
+    },
+    "de-macedonian-parish-contacts": {
+      "checked": "2026-12-16",
+      "roster": "https://mpee.mk/post/crkovni-opstini-na-mpc-oa-eparxija-za-evropa",
+      "contacts": 15,
+      "notes": [
+        "The national list of the European Eparchy names fifteen communities in Germany. The individual pages give the current dedications and public clergy or parish office contacts.",
+        "The Nürnberg diocesan profile specifically names Saint Peter’s Chapel. Stuttgart specifically labels Föhrstraße 2 as the church address.",
+        "Böblingen-Sindelfingen gives a postal mailbox. Other location leads are retained in their diocesan profiles until a public worship address is confirmed."
+      ]
     }
   }
 }

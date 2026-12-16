@@ -7,6 +7,20 @@
     ],
     "checked": "2026-12-16"
   },
+  "ba-sr-db-monastery-manastir-svete-trojice-vozucica": {
+    "name": "Holy Trinity Monastery (Vozućica)",
+    "seat": "Vozućica",
+    "address": [
+      "Vozućica, Zavidovići",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/vijest3276.html",
+      "https://www.mitropolijadabrobosanska.org/vijest3340.html",
+      "https://www.zavidovici.ba/wp-content/uploads/2017/12/Slu%C5%BEbeni-glasnik-op%C4%87ine-Zavidovi%C4%87i-broj-8-2017.pdf#page=182"
+    ],
+    "checked": "2026-12-16"
+  },
   "ba-sr-db-vojkovici-saint-peter-of-dabar-bosna": {
     "sources": [
       "https://www.mitropolijadabrobosanska.org/vojkovici.html",

@@ -1275,6 +1275,222 @@
         }
       ],
       "decision": "The old diocese page lists a few Sokolac-Pale churches beneath Sarajevo. The modern deanery is attested by the 2026 bishop report and works by the Sokolac parish. The oldest records were cross-checked against 2025 and 2026 worship evidence where available."
+    },
+    "ba-dabar-travnik-zenica": {
+      "checked": "2026-12-16",
+      "scope": "Travnik-Zenica and Kupres in Metropolitanate of Dabar and Bosnia plus the remaining deaneries verified in a 2026 plenary meeting.",
+      "added": [
+        {
+          "id": "ba-sr-db-travnik-zenica-deanery",
+          "parent": "sr-dabar-bosna",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3199.html",
+            "https://www.mitropolijadabrobosanska.org/vijest2503.html",
+            "https://www.mitropolijadabrobosanska.org/vijest2272.html"
+          ]
+        },
+        {
+          "id": "ba-sr-db-visegrad-gorazde-deanery",
+          "parent": "sr-dabar-bosna",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3199.html",
+            "https://www.mitropolijadabrobosanska.org/hramovi.html"
+          ]
+        },
+        {
+          "id": "ba-sr-db-foca-deanery",
+          "parent": "sr-dabar-bosna",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3199.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3272.html",
+            "https://www.mitropolijadabrobosanska.org/hramovi.html"
+          ]
+        },
+        {
+          "id": "ba-sr-db-srebrenica-podrinje-deanery",
+          "parent": "sr-dabar-bosna",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3199.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3360.html"
+          ]
+        },
+        {
+          "id": "ba-sr-db-zenica-nativity-theotokos",
+          "parent": "ba-sr-db-travnik-zenica-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/zenica.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3223.html",
+            "https://fmpu.gov.ba/wp-content/uploads/2022/03/LISTE-ZGRADA-I-DRUGIH-OBJEKATA-glavna_03_2020.pdf#page=33"
+          ]
+        },
+        {
+          "id": "ba-sr-db-travnik-dormition-theotokos",
+          "parent": "ba-sr-db-travnik-zenica-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/travnik.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3372.html",
+            "https://travnik.com/bs/crkva-uspenja-presvete-bogorodice"
+          ]
+        },
+        {
+          "id": "ba-sr-db-turbe-nativity-saint-john-baptist",
+          "parent": "ba-sr-db-travnik-zenica-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/travnik.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3296.html",
+            "https://travnik.com/bs/directory/worship"
+          ]
+        },
+        {
+          "id": "ba-sr-db-vitovlje-prophet-elijah",
+          "parent": "ba-sr-db-travnik-zenica-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/travnik.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3086.html"
+          ]
+        },
+        {
+          "id": "ba-sr-db-kakanj-peter-and-paul",
+          "parent": "ba-sr-db-travnik-zenica-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/kakanj.html",
+            "https://fmpu.gov.ba/wp-content/uploads/2022/03/LISTE-ZGRADA-I-DRUGIH-OBJEKATA-glavna_03_2020.pdf#page=33",
+            "https://katera.news/lat/raspored-bogosluzenja-za-vaskrsnje-praznike-u-hramovima-u-istocnom-sarajevu-i-sarajevu"
+          ]
+        },
+        {
+          "id": "ba-sr-db-biljesevo-nativity-saint-john-baptist",
+          "parent": "ba-sr-db-travnik-zenica-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/biljesevo.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3068.html",
+            "https://fmpu.gov.ba/wp-content/uploads/2022/03/LISTE-ZGRADA-I-DRUGIH-OBJEKATA-glavna_03_2020.pdf#page=33"
+          ]
+        },
+        {
+          "id": "ba-sr-db-busovaca-prophet-elijah",
+          "parent": "ba-sr-db-travnik-zenica-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/busovaca.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3087.html",
+            "https://busovacki.ba/vijesti/vijesti-u-busovaci/crkva-sv-proroka-ilije-u-busovaci/"
+          ]
+        },
+        {
+          "id": "ba-sr-db-zavidovici-saint-sava",
+          "parent": "ba-sr-db-travnik-zenica-deanery",
+          "sources": [
+            "https://zavidovici.ba/mjesne-zajednice/mjesna-zajednica-dubravica/",
+            "https://www.mitropolijadabrobosanska.org/vijest3207.html",
+            "https://fmpu.gov.ba/wp-content/uploads/2022/03/LISTE-ZGRADA-I-DRUGIH-OBJEKATA-glavna_03_2020.pdf#page=33"
+          ]
+        },
+        {
+          "id": "ba-sr-db-cardak-gostovic-saint-nicholas",
+          "parent": "ba-sr-db-travnik-zenica-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/zavidovici.html",
+            "https://fmpu.gov.ba/wp-content/uploads/2022/03/LISTE-ZGRADA-I-DRUGIH-OBJEKATA-glavna_03_2020.pdf#page=33",
+            "https://mojdoboj.info/obiljezeno-90-godina-od-izgradnje-crkve-svetog-velikomucenika-georgija/"
+          ]
+        },
+        {
+          "id": "ba-sr-db-stog-saint-george",
+          "parent": "ba-sr-db-travnik-zenica-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/stog.html",
+            "https://fmpu.gov.ba/wp-content/uploads/2022/03/LISTE-ZGRADA-I-DRUGIH-OBJEKATA-glavna_03_2020.pdf#page=33",
+            "https://www.glassrpske.com/lat/novosti/drustvo/mitropolit-hrizostom-crkva-dom-i-mjesto-okupljanja/413676"
+          ]
+        },
+        {
+          "id": "ba-sr-db-zepce-nativity-theotokos",
+          "parent": "ba-sr-db-travnik-zenica-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3189.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3127.html",
+            "https://fmpu.gov.ba/wp-content/uploads/2022/03/LISTE-ZGRADA-I-DRUGIH-OBJEKATA-glavna_03_2020.pdf#page=33"
+          ]
+        },
+        {
+          "id": "ba-sr-db-cipuljic-bugojno-nativity-theotokos",
+          "parent": "ba-sr-db-travnik-zenica-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/bugojno.html",
+            "https://lat.rtrs.tv/vijesti/vijest.php?id=653667",
+            "https://www.rtvbn.com/4049730/hram-stoji-kao-simbol-nade-u-bolju-buducnost"
+          ]
+        },
+        {
+          "id": "ba-sr-db-blagaj-kupres-holy-trinity",
+          "parent": "ba-sr-db-travnik-zenica-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/blagaj.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3278.html",
+            "https://spc.rs/sabor-svestenomucenika-mitropolije-dabrobosanske/"
+          ]
+        },
+        {
+          "id": "ba-sr-db-ravno-kupres-prophet-elijah",
+          "parent": "ba-sr-db-travnik-zenica-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/ravno.html",
+            "https://malovan.net/Lat/Tekst/262/Osvecena-crkva-u-Ravnom"
+          ]
+        },
+        {
+          "id": "ba-sr-db-donji-malovan-saint-prince-lazar",
+          "parent": "ba-sr-db-travnik-zenica-deanery",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/ravno.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3063.html"
+          ]
+        },
+        {
+          "id": "ba-sr-db-monastery-udrim",
+          "parent": "sr-dabar-bosna",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3314.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3253.html",
+            "https://www.akta.ba/registar/335747/pravoslavna-mitropolija-dabro-bosanska-manastir-udrim-u-gostovicu"
+          ]
+        }
+      ],
+      "holds": [
+        {
+          "place": "Annunciation Church in Donje Vukovsko",
+          "reason": "Eparchy reports extensive rehabilitation and future consecration. The 2026 government award is for restoration. Administrative address in that award is elsewhere at Novo Selo.",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3117.html",
+            "https://www.sluzbenenovine.ba/page/PdfDownload?BrojIzdanja=2&GodinaIzdanja=2026&NivoIzdavanja_FK=1#page=45"
+          ]
+        },
+        {
+          "place": "Holy Child Martyrs Church, Bugojno",
+          "reason": "Recent parish report distinguishes this unfinished church from the operating Čipuljić church.",
+          "sources": [
+            "https://lat.rtrs.tv/vijesti/vijest.php?id=653667"
+          ]
+        },
+        {
+          "place": "Saint John the Baptist, Otinovci",
+          "reason": "Official diocese story describes a Roman Catholic church and archaeological remains, outside scope.",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3064.html"
+          ]
+        },
+        {
+          "place": "Travnik public direct phone or email",
+          "reason": "Institution has address in current official sources. The visible telephone on generic Travnik listings belongs to the listing site, not to the churches.",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest2272.html",
+            "https://travnik.com/bs/directory/worship"
+          ]
+        }
+      ],
+      "location_notes": {
+        "ba-sr-db-zavidovici-saint-sava": "National buildings list maps the church to the street. The municipality confirms present spelling as Matije Gupca; the outreach administration has separately been listed at number 10."
+      }
     }
   }
 }

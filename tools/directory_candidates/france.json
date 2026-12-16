@@ -457,6 +457,26 @@
           "note": "Duplicate chapel record; do not infer independent chapel dedication or public site based on separate map slug."
         }
       ]
+    },
+    "fr-korsun-corsica-contacts-b": {
+      "v": 1,
+      "country": "FR",
+      "checked": "2026-12-16",
+      "ready_updates": 15,
+      "ready_additions": 2,
+      "notes": [
+        "Updated the existing Corsican Romanian Orthodox parish with its main Bastia worship site. The Romanian Orthodox Metropolis lists first and third Sundays in Bastia, second Sunday in Ajaccio and fourth Sunday in Ghisonaccia. Added the second and third locations as dependent worship sites of the same parish. The 2023 Basilica listing and 2024 AEOF guide give an older Ajaccio address (Oratoire Saint-Jean-Baptiste). The current Metropolis roster lists Saint-Érasme and Ajaccio's official inventory confirms the same street address.",
+        "The exact Chavenon skete street address and contact are in a dedicated page on the related Vanves parish's site. It confirms the site belongs to the Marcenat community, while the present public diocesan map places it under the Korsun Diocese. No parent change requested.",
+        "The Vanves new Martyrs and Confessors church is a separate building beside the old Holy Trinity church at the same address. First-party parish site says services in the new building are postponed pending roof/dome repairs, so keep candidate audit-only rather than add it as a current recurring venue. https://eglise-orthodoxe-vanves.fr/eglise-des-nouveaux-saints-martyrs/",
+        "The former Arras source points to a dead contact and gives a street differing from the current map. The existing address is not changed without current parish-specific directions. The active map alone has no current contact for Arras. https://www.egliserusse.eu/Communaute-Notre-Dame-Portaitissa-Arras_a42.html",
+        "The map's Sainte-Hélène Paris number is the irregularly formatted old phone of the priest who died in 2021, as confirmed by current diocesan pilgrimage center and old listed role phone. Only the worship venue has been verified. https://palomnikfr.com/pnicolas/",
+        "The Arras and Paris Saint Helena historic role contacts are excluded. For Montgeron, the active map number is kept and the older parish site's alternate 2022 rector contact withheld, because the current identity of that alternate could not be reconciled. The site itself is still listed as canonical by the current map and responds.",
+        "Official church sources show Corsican Moscow Patriarchate services at two different Catholic sites in 2025. Available sources do not establish recurring services at either. Keep the community without street address and provide the verified assigned priest's public role contacts.",
+        "The Saint John and Saint Barsanuphius church in Chavenon is a distinct consecrated site, not an alternate record for the main Marcenat monastery. The nearby Saint-Mars-de-Locquenay Pokrov chapel has no sufficiently recent first-party service information, and is not the area's Saint Silouan Monastery. Its building is on land connected to a clergy residence. Hold it audit-only.",
+        "The national Chersonèse French deanery is documented in diocesan minutes as the Union des associations cultuelles, and the new public 2026 map labels its group French Deanery. No distinct current office contact or authoritative complete member roster was found. Hold the proposed office row until separate current records or first-party appointment are verified. https://www.egliserusse.eu/Assemblee-generale-de-l-Union-des-associations-cultuelles-de-l-Eglise-orthodoxe-russe-en-France_a368.html",
+        "Lyon www.egliserussealyon.fr responded to an ordinary browser agent but rendered no readable page content in inspection. Leave it out until an actual parish page appears. Publisher-confirmed Chevrier rector contact is not assigned to Lyon without a targeted recent source.",
+        "Nice Romanian parish's direct site gives 26-34 avenue Henri Musso, 06100 Nice. The earlier 22 rue Henri Musso construction address and earlier host chapel at 164 avenue Henry Dunant are superseded for the active parish row."
+      ]
     }
   }
 }

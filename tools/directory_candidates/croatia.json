@@ -963,6 +963,82 @@
         "contacts": "Tovarnik and Banovci share the same assigned priest's Serbian contact numbers as printed by the eparchy in national format. Ilok's Croatia mobile is printed with +385; the additional mobile uses the Serbian domestic prefix. The named role is current on the diocesan roster. No personal details beyond published parish contact fields are included.",
         "anne": "An official Orthodox jurisdiction describes Bishop Jovan's Divine Liturgy and abbess at Saint Anne. The Serbian Patriarchate's August 2020 liturgy report was republished by Orthodox Times. Registry record 41.59 is active in today's government file and independently verifies continued institutional existence. The region's tourism authority confirms the visitor location near Donja Vrijeska. A current regular public worship schedule was not found."
       }
+    },
+    "croatia-slavonia-registry-worship": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "scope": "Slavonia, current worship matched against the Ministry organization register",
+      "confirmed_new_rows": 8,
+      "notes": {
+        "current": "The Patriarchate reproduced current Pakrac Cathedral reports for Saint Peter and Paul in Katinac and Donji Grahovljani, the 2026 liturgy in Kućanci, and Saint Panteleimon observances with liturgies in Gradina and Toranj. The Ministry organization listings complement names and registration status.",
+        "katinac": "The first-party Virovitica-Gaćište parish names Katinac as a constituent church community; the July 2026 Patriarchate report confirms the church title and active worship.",
+        "mlaka": "2024 Church reports name the church a dependency of Jasenovac monastery. The Patriarchate previously describes this worship as annual. The church is a separate physical venue.",
+        "toranj": "The recent 2026 Patriarchate article specifically distinguishes the ruined 1931 church where liturgy was served from the older surviving Saint Panteleimon church at the cemetery. Only the recurring 1931 church site is proposed. The August 2021 worship report supports recurrence.",
+        "vocin": "In addition to the diocesan bishop's parish visit, contemporary accounts report liturgy in Voćin in January 2024 and January 2025, and a traditional parish feast in 2022. The Ministry's Dubrovačka 2 is associated with the legal church organization; it was not presented as a verified worship door.",
+        "pozega": "The first-party 2022 consecration and 2021 visitation explicitly name a separate chapel in the parish. In July 2026 its feast was observed in the Cathedral. A separate street entrance or chapel contact was not verified.",
+        "monasteries": "Three of the four active registered monastery names already have visitor addresses in the published source, and Saint Anne is in the earlier ready packet. Daruvar's current visitor guide gives the nearby settlement and access area, with no visitor house number for Saint Anne, and no additional monastery was confirmed.",
+        "contact": "No new institution-specific telephone, email or own website passed verification. The working Virovitica parish site is already present on its parent row. Street addresses were not attributed from registered seats alone."
+      },
+      "candidate_holds": [
+        {
+          "name": "Holy Trinity Church in Mikleuš",
+          "registry_id": "41.256",
+          "registered_seat": "Mikleuš, Nikole Šubića Zrinskog 109",
+          "sources": [
+            "https://spc.rs/obnovljenje-mucenickog-hrama-u-mikleusu/",
+            "https://data.gov.hr/ckan/dataset/evidencija-vjerskih-zajednica-u-republici-hrvatskoj"
+          ],
+          "reason": "Restored venue and liturgy documented in 2015; no current venue-specific recurring worship or exact worship door confirmed."
+        },
+        {
+          "name": "Saint George Church in Lisičine",
+          "registry_id": "41.374",
+          "registered_seat": "Lisičina Gorica, Lisičina",
+          "sources": [
+            "https://spc-virovitica.com/?p=121",
+            "https://ssr.org.rs/wp-content/uploads/2017/10/SRPSKO-KOLO-22.pdf#page=24",
+            "https://data.gov.hr/ckan/dataset/evidencija-vjerskih-zajednica-u-republici-hrvatskoj"
+          ],
+          "reason": "Competent parish names the current constituent church community, but the only venue-specific public worship notice found is from 2017."
+        },
+        {
+          "name": "Translation of Saint Nicholas Church in Sloboština",
+          "registry_id": "41.247",
+          "registered_seat": "Sloboština, Sloboština",
+          "sources": [
+            "https://spc.rs/sr/news/4412.arhiepiskop-makarije-posetio-parohiju-pozesku.html",
+            "https://data.gov.hr/ckan/dataset/evidencija-vjerskih-zajednica-u-republici-hrvatskoj"
+          ],
+          "reason": "Official parish visitation and historic building are corroborated, but recurring public worship still needs confirmation."
+        },
+        {
+          "name": "Saint Paraskeva Church in Medinci",
+          "registry_id": "41.71",
+          "registered_seat": "Medinci, Kolodvorska 16",
+          "sources": [
+            "https://www.spc.rs/sr/news/iz-zivota-crkve/-/16433.usnuo-u-gospodu-protojerej-stavrofor-zarko-uskokovic.html",
+            "https://data.gov.hr/ckan/dataset/evidencija-vjerskih-zajednica-u-republici-hrvatskoj"
+          ],
+          "reason": "2026 Patriarchate obituary confirms historic parish and the church dedication, but no present worship location or current venue-specific worship notice was identified."
+        },
+        {
+          "name": "Historic Saint Panteleimon Church at Toranj Cemetery",
+          "registry_id": "41.320",
+          "sources": [
+            "https://www.spc.rs/sr/news/iz-zivota-crkve/-/17481.praznik-svetog-pantelejmona-u-eparhiji-slavonskoj.html",
+            "https://glasnik.pakrac.hr/2026/06/odluka-o-grobljima/",
+            "https://mitropolija.com/2021/08/10/sveti-velikomucenik-pantelejmon-molitveno-proslavljen-u-tornju-kod-pakraca/"
+          ],
+          "reason": "Distinct older monument; current church reports place the liturgy at the other destroyed church site. The municipal cemetery name refers to the older church. The 2021 service report describes a blessing of offerings at the cemetery church after the outdoor liturgy, but does not document recurring current worship at that second site."
+        },
+        {
+          "name": "Saint Paraskeva Chapel in Jazavica",
+          "sources": [
+            "https://spc.rs/sr/news/17152.hramovna-slava-manastira-jasenovac.html"
+          ],
+          "reason": "2026 bishop's visit confirms site; the reported liturgy was at Rajić."
+        }
+      ]
     }
   }
 }

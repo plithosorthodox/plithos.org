@@ -2367,6 +2367,368 @@
       "+49 163 1450426"
     ]
   },
+  "de-mk-macedonian-orthodox-church-community-in-aalen": {
+    "name": "Saint Demetrius Macedonian Orthodox Church Community in Aalen",
+    "local": "МПЦО \"Свети Димитрија\" - Аален",
+    "rank": "Church Community",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://mpee.mk/category/a-a-l-e-n-2",
+      "https://mpee.mk/post/crkovni-opstini-na-mpc-oa-eparxija-za-evropa"
+    ],
+    "contact_sources": [
+      "https://mpee.mk/category/a-a-l-e-n-2"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 157 9328819",
+      "+49 176 72117517"
+    ],
+    "emails": [
+      "alen@mpee.mk",
+      "o.gjorgi@mpee.mk"
+    ]
+  },
+  "de-mk-macedonian-orthodox-church-community-in-berlin": {
+    "name": "Saint Clement of Ohrid Macedonian Orthodox Church Community in Berlin",
+    "local": "МПЦО \"Свети Климент Охридски\" - Берлин",
+    "rank": "Church Community",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://mpee.mk/category/b-e-r-l-i-n-2",
+      "https://mpee.mk/post/crkovni-opstini-na-mpc-oa-eparxija-za-evropa"
+    ],
+    "contact_sources": [
+      "https://mpee.mk/category/b-e-r-l-i-n-2"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 176 613 58101",
+      "+49 177 4842921"
+    ],
+    "emails": [
+      "berlin@mpee.mk",
+      "o.oliver@mpee.mk",
+      "berlin.sv.kliment@gmail.com"
+    ]
+  },
+  "de-mk-macedonian-orthodox-church-community-in-cologne": {
+    "name": "Holy Trinity Macedonian Orthodox Church Community in Cologne",
+    "local": "МПЦО \"Света Троица\" - Келн",
+    "rank": "Church Community",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://mpee.mk/category/k-e-l-n-2",
+      "https://mpee.mk/post/crkovni-opstini-na-mpc-oa-eparxija-za-evropa"
+    ],
+    "contact_sources": [
+      "https://mpee.mk/category/k-e-l-n-2"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 155 605 52 081",
+      "+49 173 297 5918"
+    ],
+    "emails": [
+      "Keln@mpee.mk",
+      "info@mpc-keln.de",
+      "o.dimce@mpee.mk"
+    ]
+  },
+  "de-mk-macedonian-orthodox-church-community-in-dortmund": {
+    "name": "Saints Cyril and Methodius Macedonian Orthodox Church Community in Dortmund",
+    "local": "МПЦО \"Свети Кирил и Методиј\" - Дортмунд",
+    "rank": "Church Community",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://mpee.mk/category/d-o-r-t-m-u-n-d",
+      "https://mpc-dortmund.de/impressum/"
+    ],
+    "contact_sources": [
+      "https://mpee.mk/category/d-o-r-t-m-u-n-d",
+      "https://mpc-dortmund.de/impressum/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 231 420257",
+      "+49 176 488 59562"
+    ],
+    "emails": [
+      "dortmund@mpee.mk",
+      "o.dusko@mpee.mk"
+    ],
+    "address": [
+      "Husener Eichwaldstraße 255",
+      "44319 Dortmund"
+    ],
+    "address_source": "https://mpc-dortmund.de/impressum/",
+    "site": "https://mpc-dortmund.de/"
+  },
+  "de-mk-macedonian-orthodox-church-community-in-dusseldorf": {
+    "name": "Saint Paraskeva Macedonian Orthodox Church Community of Düsseldorf in Ratingen",
+    "local": "МПЦО \"Света Петка\" - Диселдорф",
+    "rank": "Church Community",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://mpee.mk/category/d-i-s-e-l-d-o-r-f-2",
+      "https://mpee.mk/post/crkovni-opstini-na-mpc-oa-eparxija-za-evropa"
+    ],
+    "contact_sources": [
+      "https://mpee.mk/category/d-i-s-e-l-d-o-r-f-2"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 176 20477352",
+      "+49 159 01126542"
+    ],
+    "emails": [
+      "diseldorf@mpee.mk",
+      "o.Trajce@mpee.mk"
+    ]
+  },
+  "de-mk-macedonian-orthodox-church-community-in-fulda": {
+    "name": "Holy Three Hierarchs Macedonian Orthodox Church Community in Fulda",
+    "local": "МПЦО \"Свети Три Ерарси\" - Фулда",
+    "rank": "Church Community",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://mpee.mk/category/f-u-l-d-a",
+      "https://mpee.mk/post/crkovni-opstini-na-mpc-oa-eparxija-za-evropa"
+    ],
+    "contact_sources": [
+      "https://mpee.mk/category/f-u-l-d-a"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 175 488 24 86"
+    ],
+    "emails": [
+      "Fulda@mpee.mk",
+      "o.zoran@mpee.mk",
+      "mazedonienhessen@gmail.com"
+    ]
+  },
+  "de-mk-macedonian-orthodox-church-community-in-hamburg": {
+    "name": "Saint George of Kratovo Macedonian Orthodox Church Community in Hamburg",
+    "local": "МПЦО \"Свети Ѓорѓи Кратовски\" - Хамбург",
+    "rank": "Church Community",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://mpee.mk/category/x-a-m-b-u-r-g",
+      "https://mpee.mk/post/crkovni-opstini-na-mpc-oa-eparxija-za-evropa"
+    ],
+    "contact_sources": [
+      "https://mpee.mk/category/x-a-m-b-u-r-g"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 175 504 1987",
+      "+49 175 1252424"
+    ],
+    "emails": [
+      "hamburg@mpee.mk",
+      "info@mpco-hamburg.de"
+    ]
+  },
+  "de-mk-macedonian-orthodox-church-community-in-ingolstadt": {
+    "name": "Saint Nicholas Macedonian Orthodox Church Community in Ingolstadt",
+    "local": "МПЦО \"Свети Никола\" - Инглоштат",
+    "rank": "Church Community",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://mpee.mk/category/i-n-g-l-o-s-t-a-t-2",
+      "https://mpee.mk/post/crkovni-opstini-na-mpc-oa-eparxija-za-evropa"
+    ],
+    "contact_sources": [
+      "https://mpee.mk/category/i-n-g-l-o-s-t-a-t-2"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 176 95676547",
+      "+49 176 6222 3639"
+    ],
+    "emails": [
+      "Inglostadt@mpee.mk",
+      "o.mile@mpee.mk"
+    ],
+    "address": [
+      "Christoph-von-Schmid-Straße 14",
+      "85055 Ingolstadt"
+    ],
+    "address_source": "https://mpee.mk/category/i-n-g-l-o-s-t-a-t-2"
+  },
+  "de-mk-macedonian-orthodox-church-community-in-laatzen-hannover": {
+    "name": "Ascension of the Lord Macedonian Orthodox Church Community in Laatzen",
+    "local": "МПЦО \"Свети Спас\" - Лаацен / Хановер",
+    "rank": "Church Community",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://mpee.mk/category/l-a-t-c-e-n-xanover",
+      "https://mpee.mk/post/crkovni-opstini-na-mpc-oa-eparxija-za-evropa"
+    ],
+    "contact_sources": [
+      "https://mpee.mk/category/l-a-t-c-e-n-xanover"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 159 0670 0904",
+      "+49 157 735 18113"
+    ],
+    "emails": [
+      "hanover@mpee.mk",
+      "o.tose@mpee.mk"
+    ]
+  },
+  "de-mk-macedonian-orthodox-church-community-in-mainz": {
+    "name": "Saint Nicholas Macedonian Orthodox Church Community in Mainz",
+    "local": "МПЦО \"Свети Никола\" - Мајнц",
+    "rank": "Church Community",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://mpee.mk/category/m-a-j-n-c",
+      "https://mpee.mk/post/crkovni-opstini-na-mpc-oa-eparxija-za-evropa"
+    ],
+    "contact_sources": [
+      "https://mpee.mk/category/m-a-j-n-c"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 173 900 0849",
+      "+49 176 614 88210"
+    ],
+    "emails": [
+      "mainz@mpee.mk",
+      "o.konstantin@mpee.mk"
+    ]
+  },
+  "de-mk-macedonian-orthodox-church-community-in-munich": {
+    "name": "Holy Trinity Macedonian Orthodox Church Community in Munich",
+    "local": "МПЦО \"Света Троица\" - Минхен",
+    "rank": "Church Community",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://mpee.mk/category/m-i-n-x-e-n",
+      "https://www.mpcminhen.de/kontakt/"
+    ],
+    "contact_sources": [
+      "https://mpee.mk/category/m-i-n-x-e-n",
+      "https://www.mpcminhen.de/kontakt/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 176 95676547",
+      "+49 89 691 20 58"
+    ],
+    "emails": [
+      "minhen@mpee.mk",
+      "o.mile@mpee.mk"
+    ],
+    "address": [
+      "Alte Sendlinger Kirche, Plinganserstraße 1",
+      "81369 München"
+    ],
+    "address_source": "https://www.mpcminhen.de/kontakt/",
+    "site": "https://www.mpcminhen.de/"
+  },
+  "de-mk-macedonian-orthodox-church-community-in-nuremberg": {
+    "name": "Saint Athanasius Macedonian Orthodox Church Community in Nuremberg",
+    "local": "МПЦО \"Свети Атанасиј\" - Нирнберг",
+    "rank": "Church Community",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://mpee.mk/category/n-i-r-n-b-e-r-g",
+      "https://mpee.mk/post/crkovni-opstini-na-mpc-oa-eparxija-za-evropa"
+    ],
+    "contact_sources": [
+      "https://mpee.mk/category/n-i-r-n-b-e-r-g"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 157 9328819",
+      "+49 151 25777888"
+    ],
+    "emails": [
+      "nimberg@mpee.mk",
+      "o.gjorgi@mpee.mk"
+    ],
+    "address": [
+      "St. Peterskapelle, Kapellenstraße 12",
+      "90478 Nürnberg"
+    ],
+    "address_source": "https://mpee.mk/category/n-i-r-n-b-e-r-g"
+  },
+  "de-mk-macedonian-orthodox-church-community-in-sindelfingen": {
+    "name": "Most Holy Mother of God Macedonian Orthodox Church Community in Böblingen and Sindelfingen",
+    "local": "МПЦО \"Пресвета Богородица\" - Беблинген и Синделфинген",
+    "rank": "Church Community",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://mpee.mk/category/s-i-n-d-e-l-f-i-n-g-e-n",
+      "https://mpee.mk/post/crkovni-opstini-na-mpc-oa-eparxija-za-evropa"
+    ],
+    "contact_sources": [
+      "https://mpee.mk/category/s-i-n-d-e-l-f-i-n-g-e-n"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 163 975 51 23",
+      "+49 176 23829261"
+    ],
+    "emails": [
+      "biblingen@mpee.mk",
+      "o.aleksandar@mpee.mk"
+    ]
+  },
+  "de-mk-macedonian-orthodox-church-community-in-stuttgart": {
+    "name": "Saints Cyril and Methodius Macedonian Orthodox Church Community in Stuttgart",
+    "local": "МПЦО \"Свети Кирил и Методиј\" - Штутгарт",
+    "rank": "Church Community",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://mpee.mk/category/s-t-u-t-g-a-r-t",
+      "https://mpee.mk/post/crkovni-opstini-na-mpc-oa-eparxija-za-evropa"
+    ],
+    "contact_sources": [
+      "https://mpee.mk/category/s-t-u-t-g-a-r-t"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 163 975 51 23",
+      "+49 172 932 00 50"
+    ],
+    "emails": [
+      "Stutgart@mpee.mk",
+      "o.aleksandar@mpee.mk",
+      "info@svkim.de"
+    ],
+    "address": [
+      "Föhrstraße 2",
+      "70199 Stuttgart"
+    ],
+    "address_source": "https://mpee.mk/category/s-t-u-t-g-a-r-t"
+  },
+  "de-mk-macedonian-orthodox-church-community-in-trier": {
+    "name": "Saint Paul the Apostle Macedonian Orthodox Church Community in Trier",
+    "local": "МПЦО \"Свети Апостол Павле\" - Триер",
+    "rank": "Church Community",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://mpee.mk/category/t-r-i-e-r-2",
+      "https://mpee.mk/post/crkovni-opstini-na-mpc-oa-eparxija-za-evropa"
+    ],
+    "contact_sources": [
+      "https://mpee.mk/category/t-r-i-e-r-2"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+49 155 605 52 081",
+      "+49 170 183 1801"
+    ],
+    "emails": [
+      "trier@mpee.mk",
+      "o.dimce@mpee.mk"
+    ]
+  },
   "de-mp-aachen-gemeinde-zur-ehre-hl-tamara-zarin-von-georgien": {
     "contact_checked": "2026-12-16",
     "contact_sources": [
