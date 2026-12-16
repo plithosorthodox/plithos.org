@@ -3826,3 +3826,5 @@ NAMES.update(_GREAT_BRITAIN_NAMES)
 del _GREAT_BRITAIN_NAMES
 SEATS.update(_GREAT_BRITAIN_SEATS)
 del _GREAT_BRITAIN_SEATS
+
+SEATS.update({"Ballymena": "Ballymena", "Belfast": "Belfast"})

@@ -46,7 +46,7 @@ UOC_LETTERKENNY = (
 
 
 def row(row_id, parent, name, local, country, address, sources,
-        rank="Parish", kind="parish", site=None):
+        rank="Parish", kind="parish", site=None, **details):
     value = {
         "id": row_id,
         "parent": parent,
@@ -61,6 +61,7 @@ def row(row_id, parent, name, local, country, address, sources,
         value["address"] = address
     if site:
         value["site"] = site
+    value.update(details)
     return value
 
 
@@ -106,7 +107,13 @@ ROWS = {
             "Saint Ignatius of Antioch Orthodox Church", "GB",
             ["Cullen Memorial Hall", "Donegall Road Methodist Church",
              "381 Donegall Road", "Belfast", "BT12 6GR"],
-            [ANTIOCH], site="https://saintignatiusbelfast.org/",
+            ['https://www.antiochian-orthodox.com/parish-directory', 'https://saintignatiusbelfast.org/contact'], site="https://saintignatiusbelfast.org/",
+            checked='2026-12-16',
+            contact_checked='2026-12-16',
+            emails=['info@saintignatiusbelfast.org', 'priest@saintignatiusbelfast.org'],
+            phones=['07853 308 484', '+44 7479 630 020'],
+            contact_sources=['https://saintignatiusbelfast.org/contact'],
+            seat='Belfast',
         ),
         row(
             "ie-antioch-dublin-three-patrons", "an-british-isles",
@@ -409,14 +416,26 @@ ROWS = {
             "Parish of Saint John the Apostle and Evangelist",
             "Parohia Sfântul Apostol și Evanghelist Ioan", "GB",
             ["All Saints", "4 Broughshane Road", "Ballymena", "BT43 7DX"],
-            [ROMANIAN_NI],
+            ['https://roarch.org.uk/parishes-northern-ireland/', 'https://roarch.org.uk/ro/parohii-in-irlanda-de-nord/'],
+            emails=['ballymena@mitropolia.eu', 'parohiaortodoxa@gmail.com'],
+            phones=['+447775259542'],
+            contact_checked='2026-12-16',
+            contact_sources=['https://roarch.org.uk/parishes-northern-ireland/'],
+            checked='2026-12-16',
+            seat='Ballymena',
         ),
         row(
             "gb-ni-ro-belfast-entry-theotokos", "ro-great-britain",
             "Parish of the Entry of the Mother of God into the Church",
             "Parohia Intrarea în Biserică a Maicii Domnului", "GB",
             ["St Paul's Church", "125 Falls Road", "Belfast", "BT12 6AB"],
-            [ROMANIAN_NI], site="https://www.ocni.org.uk/",
+            ['https://roarch.org.uk/parishes-northern-ireland/', 'https://roarch.org.uk/ro/parohii-in-irlanda-de-nord/'], site='https://ocni.org.uk/',
+            emails=['fr.toma@ocni.org.uk'],
+            phones=['+447598845950'],
+            contact_checked='2026-12-16',
+            contact_sources=['https://roarch.org.uk/parishes-northern-ireland/'],
+            checked='2026-12-16',
+            seat='Belfast',
         ),
     ],
     "ukraine-uoc": [

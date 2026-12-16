@@ -105,25 +105,171 @@
       "published": 16
     },
     "ep-thyateira": {
-      "scope": "First section of the official England community roster.",
+      "scope": "Documented worship locations of Thyateira in England, Scotland and Wales.",
       "sources": [
         "https://www.thyateira.org.uk/communities/"
       ],
       "held": [
         {
           "id": 613,
-          "finding": "Ampleforth is a separately listed worship venue, while the linked site is operated by the York community. Checking contemporary coverage and the appropriate parent."
+          "finding": "The linked current parish site publishes services in York and no longer identifies this Ampleforth Abbey venue. Current Orthodox worship or a distinct community there lacks confirmation.",
+          "sources": [
+            "https://www.thyateira.org.uk/archdiocese/communities/england/ampleforth/"
+          ]
         },
         {
           "id": 596,
-          "finding": "Bournemouth community post contains no worship address. Held for a current venue."
+          "finding": "Bournemouth post identifies a community and university chaplaincy support from Southampton, but no worship address.",
+          "sources": [
+            "https://www.thyateira.org.uk/archdiocese/communities/england/bournemouth/"
+          ]
         },
         {
           "id": 564,
-          "finding": "University of Surrey student Liturgy notice contains no venue or separate parish identity."
+          "finding": "University of Surrey student Liturgy notice contains no venue or separate parish identity.",
+          "sources": [
+            "https://www.thyateira.org.uk/archdiocese/communities/england/guilford/"
+          ]
+        },
+        {
+          "id": 492,
+          "finding": "The Salisbury St John the Forerunner page identifies its priest as Antiochian. Current distinct Thyateira congregation status not confirmed.",
+          "sources": [
+            "https://www.thyateira.org.uk/archdiocese/communities/england/salisbury/"
+          ]
+        },
+        {
+          "id": 6803,
+          "finding": "The North Northumberland entry gives contact details but no physical venue.",
+          "sources": [
+            "https://www.thyateira.org.uk/archdiocese/communities/north-northumberland/"
+          ]
+        },
+        {
+          "id": 668,
+          "finding": "The Guernsey entry gives an officer's contact details. No distinct public worship address confirmed.",
+          "sources": [
+            "https://www.thyateira.org.uk/archdiocese/communities/guernsey/"
+          ]
+        },
+        {
+          "id": 666,
+          "finding": "The Jersey post names St Simon's as the historic venue. A later report describes the Greek community having used it intermittently, and current use remains unconfirmed.",
+          "sources": [
+            "https://www.thyateira.org.uk/archdiocese/communities/jersey/",
+            "https://www.bailiwickexpress.com/news/st-simons/"
+          ]
+        },
+        {
+          "id": 6741,
+          "finding": "Already published as gb-ni-ep-belfast-community. The Archdiocese lists visits as needed and provides the office contact, with no specific worship address.",
+          "sources": [
+            "https://www.thyateira.org.uk/archdiocese/communities/belfast-orthodox-community/"
+          ]
+        },
+        {
+          "id": 259,
+          "finding": "Already published as ep-mon-essex, directly under the Ecumenical Patriarchate. Own domain and address verified for existing row.",
+          "sources": [
+            "https://www.thyateira.org.uk/archdiocese/monasteries/monastery-of-st-john-the-baptist/"
+          ]
+        },
+        {
+          "id": 0,
+          "finding": "Deanery is a directory gateway, not a separately reported worship place.",
+          "sources": [
+            "https://www.thyateira.org.uk/category/archdiocese/communities/deanery/"
+          ]
         }
       ],
-      "published": 26
+      "published": 116,
+      "official_inventory": {
+        "england": 73,
+        "london": 29,
+        "scotland": 11,
+        "wales": 4,
+        "monasteries": 2,
+        "channel_islands": 2,
+        "northern_ireland": 1,
+        "deanery": 1
+      },
+      "reconciliations": {
+        "new_first_tranche": 26,
+        "new_followup_tranche": 87,
+        "deferred_or_existing_or_gateway": 10,
+        "shared_venues": [
+          {
+            "location": "1 Canterbury Road, Oxford OX2 6LU",
+            "reason": "The Holy Trinity Community and Annunciation Parish are separately rostered and operate distinct institutional sites, using the same Orthodox church."
+          },
+          {
+            "location": "London W2 3EN",
+            "reason": "The registered archdiocesan administration and the worship chapel are distinct bodies in the same building. The diocesan office number is not repeated as a chapel number."
+          },
+          {
+            "location": "Anglican Shrine of Our Lady of Walsingham, NR22 6EF",
+            "reason": "Published once under Thyateira based on the two jurisdictional sources. The Transfiguration parish in Great Walsingham has a different worship site."
+          },
+          {
+            "location": "St Nicholas Serbian Orthodox Church, Donnington, TF2 8AN",
+            "reason": "The roster identifies the Telford community and monthly Liturgy at a host in another jurisdiction. The Shrewsbury home site has a different address."
+          }
+        ],
+        "current_site_confirmations": [
+          {
+            "name": "Shrewsbury",
+            "finding": "Dove Close SY2 6FB is the named Orthodox church. The same parish holds regular Sunday worship at St Julian's Church in the town centre, and occasional worship at the separate site in Telford. The body's site gives two different postcodes for the St Julian's entrances.",
+            "sources": [
+              "https://shrewsburyorthodox.com/find-us/",
+              "https://shrewsburyorthodox.com/find-us/st-julians-church/"
+            ]
+          },
+          {
+            "name": "Edinburgh",
+            "finding": "Chapel Street is the parish church for Sunday and feast worship. The parish also holds daily and small services at 2 Meadow Lane, EH8 9NR. Craigmillar Park is the future main church, with no replacement of older venues announced.",
+            "sources": [
+              "https://edinburgh-orthodox.org.uk/",
+              "https://edinburgh-orthodox.org.uk/services/"
+            ]
+          },
+          {
+            "name": "Bedford Greek St Mamas",
+            "finding": "The Ecumenical Patriarchate lists its historical Anglican host, but the current Thyateira directory omits it. The published present-day Orthodox tenant is the independently governed Romanian parish. A distinct current Greek service at the same host remains unconfirmed.",
+            "sources": [
+              "https://ec-patr.org/entities/iera-arxiepiskopi-thyateiron-megalis-vretanias/",
+              "https://parohiabedford.co.uk/",
+              "https://www.transfiguration.org.uk/contact-us"
+            ]
+          }
+        ]
+      },
+      "shared_sites": [
+        {
+          "name": "University Chapel of St Gregory the Theologian, Leeds",
+          "reason": "The current Greek and Romanian rosters list the same named university chapel with separate serving priests. Parish reporting documents the shared chaplaincy. One worship listing carries both published contacts.",
+          "sources": [
+            "https://www.thyateira.org.uk/archdiocese/communities/england/leeds-st-gregory-theologian/",
+            "https://roarch.org.uk/parishes-england/",
+            "https://www.nottinghamorthodox.org.uk/uploads/7/8/0/2/78020940/2023_nov-dec_nl_for_website.pdf#page=5"
+          ]
+        },
+        {
+          "name": "St Mark's Church, Reading",
+          "reason": "The Greek Prophet Elias community and the Oxford Serbian parish's Reading worship community publish their own services at the same host.",
+          "sources": [
+            "https://propheteliasreading.org.uk/",
+            "https://eparhija.uk/en/parohije/parish-and-church-community-in-oxford/"
+          ]
+        },
+        {
+          "name": "St Andrew, Edinburgh",
+          "reason": "The parish identifies 33 Chapel Street as its Sunday and feast-day church. Its Meadow Lane address is a secondary chapel and its Craigmillar Park address is a future church.",
+          "sources": [
+            "https://edinburgh-orthodox.org.uk/",
+            "https://edinburgh-orthodox.org.uk/services/"
+          ]
+        }
+      ]
     },
     "an-british-isles": {
       "scope": "Current Antiochian parish roster and additional documented worship locations in Great Britain.",
@@ -245,6 +391,395 @@
             "https://saintignatiusbelfast.org/contact"
           ],
           "note": "The existing Belfast location is confirmed. The church's general and clergy contacts are published on its own contact page."
+        }
+      ]
+    },
+    "ro-great-britain": {
+      "scope": "Romanian Archdiocese parishes, chaplaincies and monasteries in Great Britain.",
+      "sources": [
+        "https://roarch.org.uk/parishes-england/",
+        "https://roarch.org.uk/parishes-scotland/",
+        "https://roarch.org.uk/parishes-wales/"
+      ],
+      "published": 103,
+      "held": [
+        {
+          "name": "Bridgwater",
+          "reason": "The roster gives the parent parish's Bristol church. A distinct Bridgwater worship address remains unconfirmed.",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        },
+        {
+          "name": "Evesham",
+          "reason": "The roster gives the parent parish's Birmingham church. A distinct Evesham worship address remains unconfirmed.",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        },
+        {
+          "name": "Folkestone",
+          "reason": "The roster marks the worship address TBD.",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        },
+        {
+          "name": "Gloucester",
+          "reason": "The roster marks the parish pending. A current worship venue remains unconfirmed.",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        },
+        {
+          "name": "Kettering",
+          "reason": "The roster gives public clergy contacts. A worship venue remains unconfirmed.",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        },
+        {
+          "name": "Newton Abbot",
+          "reason": "The roster gives the town and postcode. A specific worship venue remains unconfirmed.",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        },
+        {
+          "name": "Stafford",
+          "reason": "The roster marks the parish pending and the worship address TBD.",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        },
+        {
+          "name": "Worcester",
+          "reason": "The roster marks the parish pending and the worship address TBD.",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        }
+      ],
+      "regional_rosters": {
+        "England": {
+          "listed": 96,
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ],
+          "published_before": 2,
+          "added": 86,
+          "held": 8
+        },
+        "Scotland": {
+          "listed": 11,
+          "sources": [
+            "https://roarch.org.uk/parishes-scotland/",
+            "https://roarch.org.uk/ro/parohii-scotia/"
+          ],
+          "published_before": 0,
+          "added": 11,
+          "held": 0
+        },
+        "Wales": {
+          "listed": 2,
+          "sources": [
+            "https://roarch.org.uk/parishes-wales/",
+            "https://roarch.org.uk/ro/parohii-tara-galilor/"
+          ],
+          "published_before": 0,
+          "added": 2,
+          "held": 0
+        },
+        "Northern Ireland": {
+          "listed": 2,
+          "sources": [
+            "https://roarch.org.uk/parishes-northern-ireland/",
+            "https://roarch.org.uk/ro/parohii-in-irlanda-de-nord/"
+          ],
+          "published_before": 2,
+          "added": 0,
+          "held": 0
+        },
+        "Monasteries": {
+          "listed": 4,
+          "sources": [
+            "https://roarch.org.uk/monasteries/",
+            "https://roarch.org.uk/ro/manastiri/"
+          ],
+          "published_before": 0,
+          "added": 4,
+          "held": 0
+        }
+      },
+      "reconciliations": [
+        {
+          "name": "Saint George Archdiocesan Cathedral, Enfield",
+          "reason": "The cathedral is a distinct worship body at the archdiocese's published address.",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        },
+        {
+          "name": "Kirkcaldy",
+          "reason": "The parish worship page and diocesan roster confirm St Pius X Church on Brodick Road.",
+          "sources": [
+            "https://roarch.org.uk/parishes-scotland/",
+            "https://www.roced.org.uk/ro/programul-slujbelor"
+          ]
+        },
+        {
+          "name": "Harlow",
+          "reason": "The parish site identifies the worship site on Parndon Mill Lane and supplies a current inbox.",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://www.bisericaortodoxaromanaharlow.co.uk/"
+          ]
+        }
+      ],
+      "omitted_own_links": [
+        {
+          "name": "Boston",
+          "website": "https://www.orthodoxboston.org.uk",
+          "reason": "HTTP Error 406: Not Acceptable",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        },
+        {
+          "name": "Canterbury",
+          "website": "https://www.schitulortodoxdinkent.com",
+          "reason": "The website belongs to Kent Hermitage.",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        },
+        {
+          "name": "Crawley (Gatwick)",
+          "website": "https://www.bisericaromaneasca.co.uk",
+          "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.bisericaromaneasca.co.uk'. (_ssl.c:1032)>",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        },
+        {
+          "name": "Dagenham",
+          "website": "https://parohiasfantulminalondra.co.uk",
+          "reason": "<urlopen error [Errno 11001] getaddrinfo failed>",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        },
+        {
+          "name": "Exeter",
+          "website": "https://www.ortodoxparishexeter.org.uk",
+          "reason": "HTTP Error 404: Not Found",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        },
+        {
+          "name": "Hatfield",
+          "website": "https://no website",
+          "reason": "The roster links to a placeholder, shared or social media site.",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        },
+        {
+          "name": "Launceston",
+          "website": "https://Nu",
+          "reason": "The website belongs to Plymouth.",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        },
+        {
+          "name": "Ledbury",
+          "website": "https://www.parohialedbury.org.uk",
+          "reason": "<urlopen error [Errno 11001] getaddrinfo failed>",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        },
+        {
+          "name": "Liverpool II",
+          "website": "https://www.google.com/url?sa=t&amp;source=web&amp;rct=j&amp;opi=89978449&amp;url=https://bisericaortodoxaliverpool.org.uk/&amp;ved=2ahUKEwje4-LvhqOYAxWkZ0EAHaKuOrwQFnoFCIABEAE&amp;sqi=2&amp;usg=AOvVaw0-A5Ktc0eZqm06N73_zQ_A",
+          "reason": "The website belongs to Liverpool I.",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        },
+        {
+          "name": "London 4 - Borehamwood",
+          "website": "https://www.roarch.org.uk",
+          "reason": "The website belongs to the archdiocese.",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        },
+        {
+          "name": "London 7 - East Ham",
+          "website": "https://www.bisericaortodoxa.co.uk",
+          "reason": "<urlopen error [Errno 11001] getaddrinfo failed>",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        },
+        {
+          "name": "London 9 - Loughton",
+          "website": "https://www.orthodoxparishloughton.org.uk",
+          "reason": "HTTP Error 404: Not Found",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        },
+        {
+          "name": "Manchester I",
+          "website": "https://www.bisericaortodoxamanchester.co.uk",
+          "reason": "<urlopen error [Errno 11001] getaddrinfo failed>",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        },
+        {
+          "name": "Manchester II",
+          "website": "https://www.facebook.com/share/1NHwBxqs1Q/",
+          "reason": "The roster links to a placeholder, shared or social media site.",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        },
+        {
+          "name": "Preston",
+          "website": "https://www.parohiapreston.org.uk",
+          "reason": "HTTP Error 406: Not Acceptable",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        },
+        {
+          "name": "Rugby",
+          "website": "https://www.facebook.com/parohiarugby",
+          "reason": "The roster links to a placeholder, shared or social media site.",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        },
+        {
+          "name": "Telford",
+          "website": "https://---",
+          "reason": "The roster links to a placeholder, shared or social media site.",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        },
+        {
+          "name": "Wellingborough",
+          "website": "https://parohiawellingborough.org.uk",
+          "reason": "HTTP Error 406: Not Acceptable",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        },
+        {
+          "name": "Winchester",
+          "website": "https://www.orthodoxwinchester.com",
+          "reason": "<urlopen error [Errno 11001] getaddrinfo failed>",
+          "sources": [
+            "https://roarch.org.uk/parishes-england/",
+            "https://roarch.org.uk/ro/parohii-anglia/"
+          ]
+        },
+        {
+          "name": "Dumfries",
+          "website": "https://www.parohia-ortodoxa-carlisle.co.uk/",
+          "reason": "The website belongs to Carlisle.",
+          "sources": [
+            "https://roarch.org.uk/parishes-scotland/",
+            "https://roarch.org.uk/ro/parohii-scotia/"
+          ]
+        },
+        {
+          "name": "Dundee",
+          "website": "https://www.parohiaaberdeen.org.uk",
+          "reason": "The website belongs to Aberdeen.",
+          "sources": [
+            "https://roarch.org.uk/parishes-scotland/",
+            "https://roarch.org.uk/ro/parohii-scotia/"
+          ]
+        },
+        {
+          "name": "Inverness",
+          "website": "https://www.parohiaaberdeen.org.uk",
+          "reason": "The website belongs to Aberdeen.",
+          "sources": [
+            "https://roarch.org.uk/parishes-scotland/",
+            "https://roarch.org.uk/ro/parohii-scotia/"
+          ]
+        },
+        {
+          "name": "Kirkcaldy",
+          "website": "https://www.roced.org.uk",
+          "reason": "The website belongs to Edinburgh.",
+          "sources": [
+            "https://roarch.org.uk/parishes-scotland/",
+            "https://roarch.org.uk/ro/parohii-scotia/"
+          ]
+        },
+        {
+          "name": "Perth",
+          "website": "https://www.parohiaglasgow.co.uk",
+          "reason": "The website belongs to Glasgow.",
+          "sources": [
+            "https://roarch.org.uk/parishes-scotland/",
+            "https://roarch.org.uk/ro/parohii-scotia/"
+          ]
+        },
+        {
+          "name": "Pitlochry",
+          "website": "https://www.parohiaglasgow.co.uk",
+          "reason": "The website belongs to Glasgow.",
+          "sources": [
+            "https://roarch.org.uk/parishes-scotland/",
+            "https://roarch.org.uk/ro/parohii-scotia/"
+          ]
+        },
+        {
+          "name": "Stanbridge Monastery",
+          "website": "https://www.roarch.org.uk",
+          "reason": "The website belongs to the archdiocese.",
+          "sources": [
+            "https://roarch.org.uk/monasteries/",
+            "https://roarch.org.uk/ro/manastiri/"
+          ]
         }
       ]
     }
