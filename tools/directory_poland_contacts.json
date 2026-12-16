@@ -1431,7 +1431,13 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-narew-deanery",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiewnarew.pl/dekanat/"
+      ],
+      "checked": "2026-12-16"
     },
     "pl-pol-losinka-sw-apostola-jakuba": {
       "phones": [
@@ -1440,19 +1446,37 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-narew-deanery",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiewnarew.pl/dekanat/"
+      ],
+      "checked": "2026-12-16"
     },
     "pl-pol-narew-podwyzszenia-krzyza-panskiego": {
       "phones": [
-        "+48 85 681-60-45"
+        "+48 85 681 60 45",
+        "+48 664 192 737",
+        "+48 85 681 60 44"
       ],
       "emails": [
         "parafia@cerkiewnarew.pl"
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
-        "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+        "https://cerkiewnarew.pl/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://www.narew.gmina.pl/parafie/98-parafia-prawoslawna-w-narwi"
+      ],
+      "site": "https://cerkiewnarew.pl/",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiewnarew.pl/",
+        "https://cerkiewnarew.pl/dekanat/"
+      ],
+      "checked": "2026-12-16",
+      "parent": "pl-narew-deanery"
     },
     "pl-pol-puchly-opieki-matki-bozej": {
       "phones": [
@@ -1461,25 +1485,49 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-narew-deanery",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiewnarew.pl/dekanat/"
+      ],
+      "checked": "2026-12-16"
     },
     "pl-pol-trzescianka-sw-michala-archaniola": {
       "phones": [
-        "+48 505 121 467"
+        "+48 505 121 467",
+        "+48 85 681 55 21"
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
-        "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://narew.gmina.pl/kontakty/parafie-w-gminie-narew/72-parafia-prawoslawna-w-trzesciance",
+        "https://cerkiewnarew.pl/dekanat/"
+      ],
+      "parent": "pl-narew-deanery",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiewnarew.pl/dekanat/"
+      ],
+      "checked": "2026-12-16"
     },
     "pl-pol-tyniewicze-duze-sw-ew-i-apostola-lukasza": {
       "phones": [
-        "+48 85 681-65-60"
+        "+48 85 681 65 60",
+        "+48 602 290 170"
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
-        "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://narew.gmina.pl/kontakty/parafie-w-gminie-narew/73-parafia-prawoslawna-w-tyniewiczach-duzych",
+        "https://cerkiewnarew.pl/dekanat/"
+      ],
+      "parent": "pl-narew-deanery",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiewnarew.pl/dekanat/"
+      ],
+      "checked": "2026-12-16"
     },
     "pl-pol-boratyniec-ruski-sw-anny": {
       "phones": [
@@ -1901,19 +1949,36 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-pg-gorlicki-deanery",
+      "seat": "Gorlice",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-gorlicki/"
+      ],
+      "checked": "2026-12-16"
     },
     "pl-pol-bartne-sw-sw-kosmy-i-damiana": {
       "phones": [
-        "+48 18 351-84-54"
+        "+48 18 351 84 54"
       ],
       "emails": [
-        "miroslaw.cidylo@wp.pl"
+        "lukasz.kopcza.98@gmail.com"
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
-        "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+        "https://parafiabartne.pl/",
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-gorlicki/"
+      ],
+      "parent": "pl-pg-gorlicki-deanery",
+      "seat": "Bartne",
+      "sources": [
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-gorlicki/",
+        "https://parafiabartne.pl/",
+        "https://parafiabartne.pl/rok-2026/"
+      ],
+      "checked": "2026-12-16",
+      "site": "https://parafiabartne.pl/"
     },
     "pl-pol-bielanka-opieki-matki-bozej-i-poczajowskiej-ikony-matki-bozej": {
       "phones": [
@@ -1925,7 +1990,18 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-pg-gorlicki-deanery",
+      "seat": "Bielanka",
+      "sources": [
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-gorlicki/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "checked": "2026-12-16",
+      "address": [
+        "38-311 Bielanka"
+      ],
+      "address_source": "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-gorlicki/"
     },
     "pl-pol-kunkowa-sw-ap-i-ewangelisty-lukasza": {
       "phones": [
@@ -1937,7 +2013,19 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-pg-gorlicki-deanery",
+      "seat": "Kunkowa",
+      "sources": [
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-gorlicki/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "checked": "2026-12-16",
+      "address": [
+        "Kunkowa 16",
+        "38-315 Uście Gorlickie"
+      ],
+      "address_source": "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-gorlicki/"
     },
     "pl-pol-leszczyny-sw-ap-i-ewangelisty-lukasza": {
       "phones": [
@@ -1949,19 +2037,42 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-pg-gorlicki-deanery",
+      "seat": "Leszczyny",
+      "sources": [
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-gorlicki/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "checked": "2026-12-16",
+      "address": [
+        "Leszczyny",
+        "38-315 Uście Gorlickie"
+      ],
+      "address_source": "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-gorlicki/"
     },
     "pl-pol-gladyszow-narodzenia-sw-jana-chrzciciela": {
       "phones": [
-        "+48 18 351-00-23"
+        "+48 18 351-00-23",
+        "+48 697 523 701"
       ],
       "emails": [
-        "jarogrycz@gmail.com"
+        "ksjaroslawgrycz@gmail.com"
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-gorlicki/",
+        "https://eleos.gladyszow.org/parafia-gladyszow/",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-pg-gorlicki-deanery",
+      "seat": "Gładyszów",
+      "sources": [
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-gorlicki/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://eleos.gladyszow.org/parafia-gladyszow/"
+      ],
+      "checked": "2026-12-16"
     },
     "pl-pol-rozdziele-narodzenia-najswietszej-marii-panny": {
       "phones": [
@@ -1973,19 +2084,43 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-pg-gorlicki-deanery",
+      "seat": "Rozdziele",
+      "sources": [
+        "https://cerkiew.pl/polska/25-lat-parafii-narodzenia-nmp-w-rozdzielu",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "checked": "2026-12-16",
+      "address": [
+        "Rozdziele"
+      ],
+      "address_source": "https://cerkiew.pl/polska/25-lat-parafii-narodzenia-nmp-w-rozdzielu"
     },
     "pl-pol-zdynia-opieki-matki-bozej": {
       "phones": [
         "+48 697 523 701"
       ],
       "emails": [
-        "jarogrycz@gmail.com"
+        "ksjaroslawgrycz@gmail.com"
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
-        "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-gorlicki/"
+      ],
+      "parent": "pl-pg-gorlicki-deanery",
+      "seat": "Żdynia",
+      "sources": [
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-gorlicki/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://zabytek.pl/pl/obiekty/zdynia-cerkiew-prawoslawna-pw-opieki-najsw-bogurodzicy"
+      ],
+      "checked": "2026-12-16",
+      "address": [
+        "Żdynia",
+        "38-315 Uście Gorlickie"
+      ],
+      "address_source": "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-gorlicki/"
     },
     "pl-pol-hanczowa-opieki-matki-bozej": {
       "phones": [
@@ -1997,19 +2132,42 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-pg-krynicki-deanery",
+      "seat": "Hańczowa",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-krynicki/"
+      ],
+      "checked": "2026-12-16"
     },
     "pl-pol-krynica-zdroj-sw-wlodzimierza-wielkiego": {
       "phones": [
-        "+48 18 471-58-36"
+        "+48 18/471-58-36"
       ],
       "emails": [
         "kspiotr1@op.pl"
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
+        "https://cerkiew-krynica.ns24.net/index.php/kontakt",
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-krynicki/",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-pg-krynicki-deanery",
+      "seat": "Krynica-Zdrój",
+      "sources": [
+        "https://cerkiew-krynica.ns24.net/index.php/kontakt",
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-krynicki/",
+        "https://cerkiew-krynica.ns24.net/"
+      ],
+      "checked": "2026-12-16",
+      "site": "https://cerkiew-krynica.ns24.net/",
+      "address": [
+        "ul. Św. Włodzimierza 3",
+        "33-380 Krynica-Zdrój"
+      ],
+      "address_source": "https://cerkiew-krynica.ns24.net/index.php/kontakt"
     },
     "pl-pol-wysowa-zdroj-sw-michala-archaniola": {
       "phones": [
@@ -2021,7 +2179,14 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-pg-krynicki-deanery",
+      "seat": "Wysowa-Zdrój",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-krynicki/"
+      ],
+      "checked": "2026-12-16"
     },
     "pl-pol-nowy-sacz-prawoslawny-punkt-duszpasterski-sw-sw-cyryla-i-metodego": {
       "phones": [
@@ -2033,7 +2198,20 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-pg-krynicki-deanery",
+      "seat": "Nowy Sącz",
+      "sources": [
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-krynicki/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "checked": "2026-12-16",
+      "address": [
+        "Kościół ewangelicko-augsburski",
+        "ul. Pijarska 21",
+        "33-300 Nowy Sącz"
+      ],
+      "address_source": "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-krynicki/"
     },
     "pl-pol-tarnow-prawoslawny-punkt-duszpasterski-pw-czestochowskiej-ikony-matki-bozej": {
       "phones": [
@@ -2045,7 +2223,20 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-pg-krynicki-deanery",
+      "seat": "Tarnów",
+      "sources": [
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-krynicki/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "checked": "2026-12-16",
+      "address": [
+        "Kaplica kościoła polskokatolickiego",
+        "ul. Bernardyńska 24",
+        "33-100 Tarnów"
+      ],
+      "address_source": "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-krynicki/"
     },
     "pl-pol-kalnikow-zasniecia-nmp": {
       "phones": [
@@ -2057,19 +2248,33 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-pg-przemyski-deanery",
+      "seat": "Kalników",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-przemyski/"
+      ],
+      "checked": "2026-12-16"
     },
     "pl-pol-klokowice-opieki-matki-bozej": {
       "phones": [
         "+48 16 671-96-65"
       ],
       "emails": [
-        "awjaniel@wp.pl"
+        "wiaczesławjaniel@wp.pl"
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-pg-przemyski-deanery",
+      "seat": "Kłokowice",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-przemyski/"
+      ],
+      "checked": "2026-12-16"
     },
     "pl-pol-przemysl-prokatedra-zasniecia-nmp": {
       "phones": [
@@ -2081,7 +2286,19 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-pg-przemyski-deanery",
+      "seat": "Przemyśl",
+      "sources": [
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-przemyski/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "checked": "2026-12-16",
+      "address": [
+        "ul. Wilczańska 21",
+        "37-700 Przemyśl"
+      ],
+      "address_source": "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-przemyski/"
     },
     "pl-pol-rzeszow-przeniesienia-relikwii-sw-mikolaja-z-mir-licejskich-do-bari": {
       "phones": [
@@ -2092,8 +2309,18 @@
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
+        "https://www.cerkiewrzeszow.pl/kontakt-dojazd",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-pg-przemyski-deanery",
+      "seat": "Rzeszów",
+      "sources": [
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-przemyski/",
+        "https://www.cerkiewrzeszow.pl/",
+        "https://www.cerkiewrzeszow.pl/kontakt-dojazd"
+      ],
+      "checked": "2026-12-16",
+      "site": "https://www.cerkiewrzeszow.pl/"
     },
     "pl-pol-zapalow-sw-sw-kosmy-i-damiana": {
       "phones": [
@@ -2105,31 +2332,53 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-pg-przemyski-deanery",
+      "seat": "Zapałów",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-przemyski/"
+      ],
+      "checked": "2026-12-16"
     },
     "pl-pol-komancza-opieki-matki-bozej": {
       "phones": [
-        "+48 13 467-72-24"
+        "+48 501 222 561"
       ],
-      "emails": [
-        "maregock@vp.pl"
-      ],
+      "emails": [],
       "contact_checked": "2026-12-16",
       "contact_sources": [
-        "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/"
+      ],
+      "parent": "pl-pg-sanocki-deanery",
+      "seat": "Komańcza",
+      "sources": [
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/"
+      ],
+      "checked": "2026-12-16"
     },
     "pl-pol-morochow-spotkania-panskiego": {
       "phones": [
-        "+48 13 462-90-61"
+        "+48 13 462-90-61",
+        "+48 501 222 561"
       ],
       "emails": [
         "ksfelenczak@gmail.com"
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-pg-sanocki-deanery",
+      "seat": "Morochów",
+      "sources": [
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/",
+        "https://cerkiew.pl/parafie/parafia-spotkania-panskiego-w-morochowie"
+      ],
+      "checked": "2026-12-16"
     },
     "pl-pol-pielgrzymka-sw-archaniola-michala": {
       "phones": [
@@ -2141,7 +2390,19 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-pg-sanocki-deanery",
+      "seat": "Pielgrzymka",
+      "sources": [
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "checked": "2026-12-16",
+      "address": [
+        "Pielgrzymka",
+        "38-223 Osiek Jasielski"
+      ],
+      "address_source": "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/"
     },
     "pl-pol-sanok-swietej-trojcy": {
       "phones": [
@@ -2153,55 +2414,114 @@
       "contact_checked": "2026-12-16",
       "contact_sources": [
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-pg-sanocki-deanery",
+      "seat": "Sanok",
+      "sources": [
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/",
+        "https://zabytek.pl/pl/obiekty/sanok-cerkiew-greckokatolicka-pw-swietej-trojcy-ob-prawoslawn",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "checked": "2026-12-16",
+      "address": [
+        "ul. Zamkowa 16",
+        "38-500 Sanok"
+      ],
+      "address_source": "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/"
     },
     "pl-pol-szczawne-zasniecia-nmp": {
       "phones": [
-        "+48 13 462-90-61"
+        "+48 501 222 561"
       ],
       "emails": [
         "ksfelenczak@gmail.com"
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-pg-sanocki-deanery",
+      "seat": "Szczawne",
+      "sources": [
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "checked": "2026-12-16",
+      "address": [
+        "Szczawne",
+        "38-541 Szczawne"
+      ],
+      "address_source": "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/"
     },
     "pl-pol-turzansk-sw-archaniola-michala": {
       "phones": [
-        "+48 13 467-72-24"
+        "+48 501 222 561"
       ],
-      "emails": [
-        "maregock@vp.pl"
-      ],
+      "emails": [],
       "contact_checked": "2026-12-16",
       "contact_sources": [
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/"
+      ],
+      "parent": "pl-pg-sanocki-deanery",
+      "seat": "Turzańsk",
+      "sources": [
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "checked": "2026-12-16",
+      "address": [
+        "Turzańsk 24",
+        "38-542 Turzańsk"
+      ],
+      "address_source": "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/"
     },
     "pl-pol-zagorz-sw-archaniola-michala": {
       "phones": [
-        "+48 13 464-10-04"
+        "+48 608 626 631"
       ],
       "emails": [
         "diecezjasanok@poczta.onet.pl"
       ],
       "contact_checked": "2026-12-16",
       "contact_sources": [
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "parent": "pl-pg-sanocki-deanery",
+      "seat": "Zagórz",
+      "sources": [
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/",
+        "https://ukraina.cerkiew.pl/pl/parafie-2/"
+      ],
+      "checked": "2026-12-16",
+      "address": [
+        "ul. Piłsudskiego 51",
+        "38-540 Zagórz"
+      ],
+      "address_source": "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/"
     },
     "pl-pol-zyndranowa-sw-mikolaja": {
       "phones": [
-        "+48 13 467-72-24"
+        "+48 501 222 561"
       ],
-      "emails": [
-        "maregock@vp.pl"
-      ],
+      "emails": [],
       "contact_checked": "2026-12-16",
       "contact_sources": [
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/"
+      ],
+      "parent": "pl-pg-sanocki-deanery",
+      "seat": "Zyndranowa",
+      "sources": [
+        "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/",
         "https://ukraina.cerkiew.pl/pl/parafie-2/"
-      ]
+      ],
+      "checked": "2026-12-16",
+      "address": [
+        "Zyndranowa 2",
+        "38-454 Zyndranowa"
+      ],
+      "address_source": "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/"
     },
     "pl-pol-wroclaw-katedra-narodzenia-przenajswietszej-bogurodzicy": {
       "phones": [
@@ -4482,6 +4802,548 @@
           "https://cerkiew.pl/parafie/parafia-sw-mikolaja-w-bialowiezy",
           "https://nck.pl/upload/attachments/317193/Raport%20o%20muzeach%20etnograficznych%20i%20skansenach.pdf#page=12",
           "https://odtur.pl/atrakcje/bialowieza-skansen-architektury-drewnianej-ludnosci-rosyjskiej-podlasia-39818.html"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-narew-deanery",
+        "name": "Narew Deanery",
+        "local": "Dekanat Narewski",
+        "parent": "pl-warsaw-bielsk",
+        "seat": "Narew",
+        "kind": "diocese",
+        "rank": "Deanery",
+        "country": "PL",
+        "site": "https://cerkiewnarew.pl/dekanat/",
+        "sources": [
+          "https://cerkiewnarew.pl/dekanat/",
+          "https://ukraina.cerkiew.pl/pl/parafie-2/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-klejniki-transfiguration-cemetery-church",
+        "name": "Cemetery Church of the Transfiguration in Klejniki",
+        "local": "Cerkiew cmentarna Przemienienia Pańskiego w Klejnikach",
+        "parent": "pl-pol-klejniki-wniebowstapienia-panskiego",
+        "seat": "Klejniki",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny",
+          "Klejniki, gmina Czyże"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-wniebowstapienia-panskiego-w-klejnikach",
+          "https://www.cms.ugczyze.pl/atrakcje5.htm",
+          "https://edziennik.bialystok.uw.gov.pl/WDU_B/2023/2918/oryginal/akt.pdf#page=4"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-kozliki-saint-nicholas-church",
+        "name": "Church of Saint Nicholas the Wonderworker in Koźliki",
+        "local": "Cerkiew Świętego Mikołaja Cudotwórcy w Koźlikach",
+        "parent": "pl-pol-klejniki-wniebowstapienia-panskiego",
+        "seat": "Koźliki",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny nad Narwią",
+          "Koźliki, gmina Narew"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-wniebowstapienia-panskiego-w-klejnikach",
+          "https://nid.pl/wp-content/uploads/2026/02/PDL-rej_12.02.2026.pdf#page=40",
+          "https://bbc.mbp.org.pl/Content/13903/NBiN_3_2014.pdf#page=9"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-kozyno-saints-boris-and-gleb-chapel",
+        "name": "Chapel of Saints Boris and Gleb in Kożyno",
+        "local": "Kaplica Świętych Borysa i Gleba w Kożynie",
+        "parent": "pl-pol-klejniki-wniebowstapienia-panskiego",
+        "seat": "Kożyno",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "address": [
+          "Prawosławny Dom Opieki Arka",
+          "Kożyno 66",
+          "17-100 Bielsk Podlaski"
+        ],
+        "sources": [
+          "https://cerkiew.pl/parafie/parafia-wniebowstapienia-panskiego-w-klejnikach",
+          "https://dekanat-hajnowski.pl/index.php/2023/08/15/biskup-hajnowski-pawel-przewodniczyl-uroczystosciom-w-kozynie/",
+          "https://bip.brpo.gov.pl/pl/kmpt/wizytacja-kmpt-w-placowce-calodobowej-opieki-domu-pomocy-arka-w-miejscowosci-kozyno"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-losinka-saint-george-cemetery-chapel",
+        "name": "Cemetery Chapel of Saint George in Łosinka",
+        "local": "Kaplica cmentarna Świętego Jerzego w Łosince",
+        "parent": "pl-pol-losinka-sw-apostola-jakuba",
+        "seat": "Łosinka",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny",
+          "Łosinka, gmina Narew"
+        ],
+        "sources": [
+          "https://cerkiewnarew.pl/dekanat/",
+          "https://www.narew.gmina.pl/parafie/100-parafia-prawoslawna-w-losince",
+          "https://nid.pl/wp-content/uploads/2026/02/PDL-rej_12.02.2026.pdf#page=40"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-soce-prophet-elijah-chapel",
+        "name": "Chapel of the Prophet Elijah in Soce",
+        "local": "Kaplica Świętego Proroka Eliasza w Socach",
+        "parent": "pl-pol-puchly-opieki-matki-bozej",
+        "seat": "Soce",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "address": [
+          "Nad Rudnią",
+          "Soce, gmina Narew"
+        ],
+        "sources": [
+          "https://cerkiewnarew.pl/dekanat/",
+          "https://naszregion.narew.gmina.pl/gminne_swiatynie.htm",
+          "https://pdf.kamunikat.org/download.php?item=55209-1.pdf#page=35"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-trzescianka-entry-of-the-theotokos-cemetery-chapel",
+        "name": "Cemetery Chapel of the Entry of the Theotokos in Trześcianka",
+        "local": "Kaplica cmentarna Ofiarowania Przenajświętszej Bogurodzicy w Trześciance",
+        "parent": "pl-pol-trzescianka-sw-michala-archaniola",
+        "seat": "Trześcianka",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny na południe od wsi",
+          "Trześcianka, gmina Narew"
+        ],
+        "sources": [
+          "https://cerkiewnarew.pl/dekanat/",
+          "https://www.narew.gmina.pl/parafie/101-parafia-prawoslawna-w-trzesciance",
+          "https://nid.pl/wp-content/uploads/2026/02/PDL-rej_12.02.2026.pdf#page=40"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-narew-kazan-icon-cemetery-church",
+        "name": "Cemetery Church of the Kazan Icon of the Mother of God in Narew",
+        "local": "Cerkiew cmentarna Kazańskiej Ikony Matki Bożej w Narwi",
+        "parent": "pl-pol-narew-podwyzszenia-krzyza-panskiego",
+        "seat": "Narew",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "country": "PL",
+        "address": [
+          "Nowy cmentarz prawosławny od strony Bielska Podlaskiego",
+          "17-210 Narew"
+        ],
+        "sources": [
+          "https://cerkiewnarew.pl/cerkwie/",
+          "https://cerkiewnarew.pl/historia-parafii/",
+          "https://cerkiewnarew.pl/nabozenstwa/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-odrynki-saint-john-the-theologian-cemetery-church",
+        "name": "Cemetery Church of Saint John the Theologian in Odrynki",
+        "local": "Cerkiew cmentarna Świętego Jana Teologa w Odrynkach",
+        "parent": "pl-pol-narew-podwyzszenia-krzyza-panskiego",
+        "seat": "Odrynki",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "country": "PL",
+        "address": [
+          "Cmentarz prawosławny, uroczysko Krynoczka",
+          "Odrynki, gmina Narew"
+        ],
+        "sources": [
+          "https://cerkiewnarew.pl/cerkwie/",
+          "https://cerkiewnarew.pl/nabozenstwa/",
+          "https://www.narew.gmina.pl/parafie/98-parafia-prawoslawna-w-narwi"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-rybaki-saint-john-chrysostom-church",
+        "name": "Church of Saint John Chrysostom in Rybaki",
+        "local": "Cerkiew Świętego Jana Złotoustego w Rybakach",
+        "parent": "pl-pol-narew-podwyzszenia-krzyza-panskiego",
+        "seat": "Rybaki",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "country": "PL",
+        "address": [
+          "Rybaki, gmina Narew",
+          "województwo podlaskie"
+        ],
+        "sources": [
+          "https://cerkiewnarew.pl/cerkwie/",
+          "https://cerkiewnarew.pl/swieto-w-rybakach-xi-2026/",
+          "https://cerkiewnarew.pl/nabozenstwa/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pol-makowka-prophet-elijah-hospice-chapel",
+        "name": "Chapel at the Prophet Elijah Hospice in Makówka",
+        "local": "Kaplica Hospicjum Proroka Eliasza w Makówce",
+        "parent": "pl-pol-narew-podwyzszenia-krzyza-panskiego",
+        "seat": "Makówka",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "address": [
+          "Hospicjum Proroka Eliasza",
+          "Makówka 81",
+          "17-210 Narew"
+        ],
+        "sources": [
+          "https://cerkiewnarew.pl/nabozenstwa/",
+          "https://cerkiewnarew.pl/jubileusz-w-hospicjum-w-makowce-xi2026/",
+          "https://hospicjumeliasz.pl/opieka/"
+        ],
+        "checked": "2026-12-16"
+      }
+    ],
+    "pl-przemysl-gorlice": [
+      {
+        "id": "pl-pg-gorlicki-deanery",
+        "parent": "pl-przemysl-gorlice",
+        "kind": "diocese",
+        "rank": "Deanery",
+        "country": "PL",
+        "name": "Gorlice Orthodox Deanery",
+        "local": "Dekanat Gorlicki",
+        "seat": "Gorlice",
+        "address": [
+          "ul. św. Maksyma 2",
+          "38-300 Gorlice"
+        ],
+        "phones": [
+          "+48 18 352-69-89"
+        ],
+        "contact_sources": [
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-gorlicki/"
+        ],
+        "contact_checked": "2026-12-16",
+        "sources": [
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/",
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-gorlicki/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pg-krynicki-deanery",
+        "parent": "pl-przemysl-gorlice",
+        "kind": "diocese",
+        "rank": "Deanery",
+        "country": "PL",
+        "name": "Krynica Orthodox Deanery",
+        "local": "Dekanat Krynicki",
+        "seat": "Hańczowa",
+        "address": [
+          "Hańczowa 56",
+          "38-316 Wysowa-Zdrój"
+        ],
+        "phones": [
+          "+48 18 353-21-24"
+        ],
+        "contact_sources": [
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-krynicki/"
+        ],
+        "contact_checked": "2026-12-16",
+        "sources": [
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/",
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-krynicki/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pg-przemyski-deanery",
+        "parent": "pl-przemysl-gorlice",
+        "kind": "diocese",
+        "rank": "Deanery",
+        "country": "PL",
+        "name": "Przemyśl Orthodox Deanery",
+        "local": "Dekanat Przemyski",
+        "seat": "Kalników",
+        "address": [
+          "Kalników 20",
+          "37-724 Kalników"
+        ],
+        "phones": [
+          "+48 16 671-42-05"
+        ],
+        "contact_sources": [
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-przemyski/"
+        ],
+        "contact_checked": "2026-12-16",
+        "sources": [
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/",
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-przemyski/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pg-sanocki-deanery",
+        "parent": "pl-przemysl-gorlice",
+        "kind": "diocese",
+        "rank": "Deanery",
+        "country": "PL",
+        "name": "Sanok Orthodox Deanery",
+        "local": "Dekanat Sanocki",
+        "seat": "Sanok",
+        "address": [
+          "ul. Zamkowa 16",
+          "38-500 Sanok"
+        ],
+        "phones": [
+          "+48 608 626 631"
+        ],
+        "contact_sources": [
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/"
+        ],
+        "contact_checked": "2026-12-16",
+        "sources": [
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/",
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pg-bodaki-demetrius",
+        "parent": "pl-pol-bartne-sw-sw-kosmy-i-damiana",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "PL",
+        "name": "Church of Saint Demetrius in Bodaki",
+        "local": "Cerkiew św. Dymitra",
+        "seat": "Bodaki",
+        "address": [
+          "Bodaki"
+        ],
+        "sources": [
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-gorlicki/",
+          "https://parafiabartne.pl/",
+          "https://parafiabartne.pl/rok-2026/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pg-wolowiec-protection",
+        "parent": "pl-pol-bartne-sw-sw-kosmy-i-damiana",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "PL",
+        "name": "Church of the Protection of the Mother of God in Wołowiec",
+        "local": "Cerkiew Opieki Przenajświętszej Bogurodzicy",
+        "seat": "Wołowiec",
+        "address": [
+          "Wołowiec"
+        ],
+        "sources": [
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-gorlicki/",
+          "https://parafiabartne.pl/cerkiew-pw-opieki-przenajswietszej-bogurodzicy-w-wolowcu/",
+          "https://parafiabartne.pl/rok-2026/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pg-regietow-archangel-michael",
+        "parent": "pl-pol-gladyszow-narodzenia-sw-jana-chrzciciela",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "PL",
+        "name": "Church of Saint Michael the Archangel in Regietów",
+        "local": "Cerkiew św. archanioła Michała",
+        "seat": "Regietów",
+        "address": [
+          "Regietów"
+        ],
+        "sources": [
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-gorlicki/",
+          "https://eleos.gladyszow.org/regietow/",
+          "https://eleos.gladyszow.org/nabozenstwa/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pg-regietow-gorny-nicholas-relics",
+        "parent": "pl-pol-gladyszow-narodzenia-sw-jana-chrzciciela",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "name": "Chapel of the Translation of the Relics of Saint Nicholas in Upper Regietów",
+        "local": "Kaplica Przeniesienia relikwii św. Mikołaja",
+        "seat": "Regietów Górny",
+        "address": [
+          "Regietów Górny"
+        ],
+        "sources": [
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-gorlicki/",
+          "https://eleos.gladyszow.org/regietow/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pg-konieczna-basil",
+        "parent": "pl-pol-zdynia-opieki-matki-bozej",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "PL",
+        "name": "Church of Saint Basil the Great in Konieczna",
+        "local": "Cerkiew św. Bazylego Wielkiego",
+        "seat": "Konieczna",
+        "address": [
+          "Konieczna"
+        ],
+        "sources": [
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-gorlicki/",
+          "https://eleos.gladyszow.org/nabozenstwa/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pg-kwiaton-paraskeva",
+        "parent": "pl-pol-hanczowa-opieki-matki-bozej",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "PL",
+        "name": "Orthodox Church of Saint Paraskeva of Serbia in Kwiatoń",
+        "local": "Cerkiew św. Paraskiewy Serbskiej",
+        "seat": "Kwiatoń",
+        "address": [
+          "Kwiatoń"
+        ],
+        "sources": [
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-krynicki/",
+          "https://cerkiew.pl/parafie/parafia-opieki-matki-bozej-w-hanczowej"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pg-blechnarka-cosmas-damian",
+        "parent": "pl-pol-wysowa-zdroj-sw-michala-archaniola",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "PL",
+        "name": "Church of Saints Cosmas and Damian in Blechnarka",
+        "local": "Cerkiew św. św. Kosmy i Damiana",
+        "seat": "Blechnarka",
+        "address": [
+          "Blechnarka"
+        ],
+        "sources": [
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-krynicki/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pg-gora-jawor-protection-chapel",
+        "parent": "pl-pol-wysowa-zdroj-sw-michala-archaniola",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "name": "Chapel of the Protection of the Mother of God on Holy Mount Jawor",
+        "local": "Kaplica Opieki Matki Bożej na Świętej Górze Jawor",
+        "seat": "Wysowa-Zdrój",
+        "address": [
+          "Święta Góra Jawor",
+          "38-316 Wysowa-Zdrój"
+        ],
+        "sources": [
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-krynicki/",
+          "https://www.gora-jawor.pl/2026/08/pielgrzymka-w-101-rocznice-objawienia.html"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pg-nienowice-presentation-theotokos",
+        "parent": "pl-pol-kalnikow-zasniecia-nmp",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "PL",
+        "name": "Church of the Presentation of the Mother of God in Nienowice",
+        "local": "Cerkiew Ofiarowania Przenajświętszej Bogurodzicy",
+        "seat": "Nienowice",
+        "address": [
+          "Nienowice"
+        ],
+        "sources": [
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-przemyski/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pg-mlodowice-conception-theotokos",
+        "parent": "pl-pol-klokowice-opieki-matki-bozej",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "PL",
+        "name": "Church of the Conception of the Mother of God in Młodowice",
+        "local": "Cerkiew Poczęcia Bogurodzicy",
+        "seat": "Młodowice",
+        "address": [
+          "37-734 Młodowice"
+        ],
+        "sources": [
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-przemyski/",
+          "https://sad.podkarpackie.travel/punkty-szlaku/trasa-v-przemyska/zespol-cerkiewny-cerkiew-greckokatolicka-pw-zmartwychwstania-panskiego-i-niepokalanego-poczecia-bogarodzicy"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pg-dziurdziow-nativity-theotokos",
+        "parent": "pl-pol-morochow-spotkania-panskiego",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "PL",
+        "name": "Church of the Nativity of the Mother of God in Dziurdziów",
+        "local": "Cerkiew Narodzenia Najświętszej Marii Panny",
+        "seat": "Dziurdziów",
+        "address": [
+          "Dziurdziów"
+        ],
+        "sources": [
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/",
+          "https://cerkiew.pl/parafie/parafia-spotkania-panskiego-w-morochowie"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "pl-pg-tylawa-nativity-theotokos-chapel",
+        "parent": "pl-pol-pielgrzymka-sw-archaniola-michala",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "PL",
+        "name": "Orthodox Chapel of the Nativity of the Mother of God in Tylawa",
+        "local": "Kaplica Narodzenia Bogurodzicy",
+        "seat": "Tylawa",
+        "address": [
+          "Tylawa"
+        ],
+        "sources": [
+          "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/",
+          "https://cerkiew.pl/polska/poswiecenie-kaplicy-prawoslawnej-w-tylawie"
         ],
         "checked": "2026-12-16"
       }

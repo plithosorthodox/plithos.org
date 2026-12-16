@@ -2403,6 +2403,296 @@
       "checked": "2026-12-16",
       "source": "https://dekanat-hajnowski.pl/index.php/contact-us/",
       "parish_membership": "https://dekanat-hajnowski.pl/index.php/parafie/"
+    },
+    "poland-przemysl-gorlice": {
+      "v": 1,
+      "country": "PL",
+      "checked": "2026-12-16",
+      "scope": "All 26 existing rows plus the four deaneries and twelve distinct filial churches and chapels of Przemyśl-Gorlice verified in the four official Polish Orthodox deanery rosters.",
+      "central_roster": "https://ukraina.cerkiew.pl/pl/parafie-2/",
+      "official_diocese": "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/",
+      "deaneries": {
+        "gorlicki": "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-gorlicki/",
+        "krynicki": "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-krynicki/",
+        "przemyski": "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-przemyski/",
+        "sanocki": "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/"
+      },
+      "counts": {
+        "existing_rows": 26,
+        "new_deaneries": 4,
+        "new_churches": 9,
+        "new_chapels": 3,
+        "corrected_or_refined_worship_addresses": 15,
+        "new_own_sites": 3
+      },
+      "decisions": [
+        {
+          "place": "Bartne",
+          "finding": "The parish's own 2026 posts document its rector change and recent worship in Bodaki and Wołowiec. Use the newly appointed parish priest's published local contact in place of the old central roster email.",
+          "sources": [
+            "https://parafiabartne.pl/",
+            "https://parafiabartne.pl/rok-2026/",
+            "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-gorlicki/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ]
+        },
+        {
+          "place": "Gładyszów and Żdynia",
+          "finding": "Use the newer named priest email printed by the deanery and Gładyszów community page. Keep both published Gładyszów parish-role phones. The Eleos charity's general office telephone is separate.",
+          "sources": [
+            "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-gorlicki/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://eleos.gladyszow.org/parafia-gladyszow/",
+            "https://eleos.gladyszow.org/nabozenstwa/"
+          ]
+        },
+        {
+          "place": "Komańcza, Turzańsk, Zyndranowa",
+          "finding": "The official deanery still names active parishes but now assigns a different acting rector whose public mobile it prints. Omit the old role email in the national roster because the assignment changed.",
+          "sources": [
+            "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ]
+        },
+        {
+          "place": "Sanok",
+          "finding": "The current official Polish Church deanery gives Zamkowa 16 for the Orthodox church and the dean's office. The Polish National Heritage Institute's current protected church record independently gives Zamkowa 16 for the church. The other official national roster gives 14 and a separate priest's flat, which should not be used.",
+          "sources": [
+            "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/",
+            "https://zabytek.pl/pl/obiekty/sanok-cerkiew-greckokatolicka-pw-swietej-trojcy-ob-prawoslawn",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/"
+          ]
+        },
+        {
+          "place": "Shared mailing locations",
+          "finding": "Bielanka, Leszczyny, Kunkowa, Żdynia, Rozdziele, Szczawne and Zyndranowa have their own worship locality or street from a diocesan or site-specific source. The national roster duplicated a different parish's mailing address on several of these rows.",
+          "sources": [
+            "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-gorlicki/",
+            "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://cerkiew.pl/polska/25-lat-parafii-narodzenia-nmp-w-rozdzielu"
+          ]
+        },
+        {
+          "place": "Official church structures",
+          "finding": "The four deaneries are named on the diocesan page. Their own listings identify the immediate parish parent of each filial church or chapel. Those listings justify all twelve additions even where the church's street number is not printed.",
+          "sources": [
+            "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/",
+            "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-gorlicki/",
+            "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-krynicki/",
+            "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-przemyski/",
+            "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/"
+          ]
+        },
+        {
+          "place": "Tylawa, Kwiatoń and Bodaki",
+          "finding": "Use the Polish Orthodox establishments under identified parish parents. Similar Roman or Greek Catholic records in these villages identify distinct properties. Tylawa's own-vicinity consecration notice describes the chapel on the demolished Orthodox church site.",
+          "sources": [
+            "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-sanocki/",
+            "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-krynicki/",
+            "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-gorlicki/",
+            "https://cerkiew.pl/polska/poswiecenie-kaplicy-prawoslawnej-w-tylawie",
+            "https://cerkiew.pl/parafie/parafia-opieki-matki-bozej-w-hanczowej",
+            "https://parafiabartne.pl/rok-2026/"
+          ]
+        },
+        {
+          "place": "Wysowa-Zdrój and Holy Mount Jawor",
+          "finding": "The religious house already has a separate national monastic row. The deanery names the Orthodox parish, Blechnarka filial church and separate Jawor chapel. The 2026 Jawor event verifies the worship site. Treat the pilgrimage blog as event evidence rather than assume parish ownership.",
+          "sources": [
+            "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/dekanat-krynicki/",
+            "https://www.gora-jawor.pl/2026/08/pielgrzymka-w-101-rocznice-objawienia.html",
+            "https://cerkiew.pl/polska/remont-cerkwi-pw-sw-archaniola-michala-w-wysowej-zdroju-2"
+          ]
+        }
+      ],
+      "holds": [
+        {
+          "place": "Ujkowice",
+          "finding": "Church coverage records the synod closure; no current canonical reopening established.",
+          "sources": [
+            "https://cerkiew.pl/polska/monaster-w-ujkowicach-zamkniety"
+          ]
+        },
+        {
+          "place": "Hłomcza and Polany",
+          "finding": "Historic Orthodox use does not establish a current distinct Orthodox venue. Active Catholic authorities own or publish current parish use.",
+          "sources": [
+            "https://cerkiew.org/parafie/dekanat-rzeszowski/parafia-p-w-soboru-przenajswietszej-bogurodzicy-i-proroka-eliasza-w-hlomcza/",
+            "https://diecezja.rzeszow.pl/parafie/polany/"
+          ]
+        }
+      ],
+      "validation": "Each existing dedication and original address matched the central roster. All existing IDs were preserved. New IDs, nesting, and source caps were checked."
+    },
+    "pl-narew-deanery": {
+      "v": 1,
+      "country": "PL",
+      "checked": "2026-12-16",
+      "scope": "All six Narew deanery parish bodies already exist. The staging contact registry already contains the six national phones and the Narew email. The contacts packet supplies four additional public role/office phones and the Narew independent website.",
+      "parishes": {
+        "pl-pol-narew-podwyzszenia-krzyza-panskiego": {
+          "phones": [
+            "+48 85 681 60 45",
+            "+48 664 192 737",
+            "+48 85 681 60 44"
+          ],
+          "sources": [
+            "https://cerkiewnarew.pl/",
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://www.narew.gmina.pl/parafie/98-parafia-prawoslawna-w-narwi"
+          ]
+        },
+        "pl-pol-trzescianka-sw-michala-archaniola": {
+          "phones": [
+            "+48 505 121 467",
+            "+48 85 681 55 21"
+          ],
+          "sources": [
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://narew.gmina.pl/kontakty/parafie-w-gminie-narew/72-parafia-prawoslawna-w-trzesciance",
+            "https://cerkiewnarew.pl/dekanat/"
+          ]
+        },
+        "pl-pol-tyniewicze-duze-sw-ew-i-apostola-lukasza": {
+          "phones": [
+            "+48 85 681 65 60",
+            "+48 602 290 170"
+          ],
+          "sources": [
+            "https://ukraina.cerkiew.pl/pl/parafie-2/",
+            "https://narew.gmina.pl/kontakty/parafie-w-gminie-narew/73-parafia-prawoslawna-w-tyniewiczach-duzych",
+            "https://cerkiewnarew.pl/dekanat/"
+          ]
+        }
+      },
+      "venues": {
+        "pl-pol-klejniki-transfiguration-cemetery-church": {
+          "result": "Parish identifies this separate church. Municipality documents the annual Transfiguration observance at this cemetery church.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-wniebowstapienia-panskiego-w-klejnikach",
+            "https://www.cms.ugczyze.pl/atrakcje5.htm",
+            "https://edziennik.bialystok.uw.gov.pl/WDU_B/2023/2918/oryginal/akt.pdf#page=4"
+          ]
+        },
+        "pl-pol-kozliki-saint-nicholas-church": {
+          "result": "Current canonical attachment and annual patronal worship. National register fixes gmina Narew, distinct from the village of the same name in gmina Zabłudów.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-wniebowstapienia-panskiego-w-klejnikach",
+            "https://nid.pl/wp-content/uploads/2026/02/PDL-rej_12.02.2026.pdf#page=40",
+            "https://bbc.mbp.org.pl/Content/13903/NBiN_3_2014.pdf#page=9"
+          ]
+        },
+        "pl-pol-kozyno-saints-boris-and-gleb-chapel": {
+          "result": "Named parish chapel inside the diocesan care home. Episcopal service is documented and exact address independently confirmed. Facility commercial contacts omitted.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-wniebowstapienia-panskiego-w-klejnikach",
+            "https://dekanat-hajnowski.pl/index.php/2023/08/15/biskup-hajnowski-pawel-przewodniczyl-uroczystosciom-w-kozynie/",
+            "https://bip.brpo.gov.pl/pl/kmpt/wizytacja-kmpt-w-placowce-calodobowej-opieki-domu-pomocy-arka-w-miejscowosci-kozyno"
+          ]
+        },
+        "pl-pol-losinka-saint-george-cemetery-chapel": {
+          "result": "Current deanery chapel affiliation and consecrated cemetery church. Distinct from the main church and a privately situated outdoor Crucifixion shrine.",
+          "sources": [
+            "https://cerkiewnarew.pl/dekanat/",
+            "https://www.narew.gmina.pl/parafie/100-parafia-prawoslawna-w-losince",
+            "https://nid.pl/wp-content/uploads/2026/02/PDL-rej_12.02.2026.pdf#page=40"
+          ]
+        },
+        "pl-pol-soce-prophet-elijah-chapel": {
+          "result": "Official parent and municipality identify the village chapel. The Orthodox journal documents a liturgy inside it and the annual procession.",
+          "sources": [
+            "https://cerkiewnarew.pl/dekanat/",
+            "https://naszregion.narew.gmina.pl/gminne_swiatynie.htm",
+            "https://pdf.kamunikat.org/download.php?item=55209-1.pdf#page=35"
+          ]
+        },
+        "pl-pol-trzescianka-entry-of-the-theotokos-cemetery-chapel": {
+          "result": "Current church roster lists the cemetery chapel, and the municipality records continuing use by the parish.",
+          "sources": [
+            "https://cerkiewnarew.pl/dekanat/",
+            "https://www.narew.gmina.pl/parafie/101-parafia-prawoslawna-w-trzesciance",
+            "https://nid.pl/wp-content/uploads/2026/02/PDL-rej_12.02.2026.pdf#page=40"
+          ]
+        },
+        "pl-pol-narew-kazan-icon-cemetery-church": {
+          "result": "The parish describes the rebuilt church and recurring feasts. This is at the new Orthodox cemetery, not the altar memorial at the old cemetery.",
+          "sources": [
+            "https://cerkiewnarew.pl/cerkwie/",
+            "https://cerkiewnarew.pl/historia-parafii/",
+            "https://cerkiewnarew.pl/nabozenstwa/"
+          ]
+        },
+        "pl-pol-odrynki-saint-john-the-theologian-cemetery-church": {
+          "result": "Current canonical parent and 2026 schedule both explicitly use Saint John the Theologian. Some heritage/tourism sources say Saint John Chrysostom. Distinct from the existing Kudak skete.",
+          "sources": [
+            "https://cerkiewnarew.pl/cerkwie/",
+            "https://cerkiewnarew.pl/nabozenstwa/",
+            "https://www.narew.gmina.pl/parafie/98-parafia-prawoslawna-w-narwi"
+          ]
+        },
+        "pl-pol-rybaki-saint-john-chrysostom-church": {
+          "result": "Separate 1997 church. Current first-party recurring worship and November 2026 liturgy.",
+          "sources": [
+            "https://cerkiewnarew.pl/cerkwie/",
+            "https://cerkiewnarew.pl/swieto-w-rybakach-xi-2026/",
+            "https://cerkiewnarew.pl/nabozenstwa/"
+          ]
+        },
+        "pl-pol-makowka-prophet-elijah-hospice-chapel": {
+          "result": "Parish schedules Divine Liturgy here and confirms prayer in November 2026. The hospice operator confirms the exact location. A distinct chapel dedication and chapel-specific contacts are not claimed.",
+          "sources": [
+            "https://cerkiewnarew.pl/nabozenstwa/",
+            "https://cerkiewnarew.pl/jubileusz-w-hospicjum-w-makowce-xi2026/",
+            "https://hospicjumeliasz.pl/opieka/"
+          ]
+        }
+      },
+      "held": [
+        {
+          "candidate": "Klejniki Saint Nicholas village wayside shrine",
+          "reason": "Named on church and national heritage lists. No service at this distinct shrine confirmed. Do not conflate with the active Koźliki church.",
+          "sources": [
+            "https://cerkiew.pl/parafie/parafia-wniebowstapienia-panskiego-w-klejnikach",
+            "https://www.gov.pl/attachment/e8f56730-0a58-4101-a20a-e051a3118643#page=125"
+          ]
+        },
+        {
+          "candidate": "Łosinka outdoor Crucifixion shrine",
+          "reason": "Municipality describes public prayer and an Easter blessing, but this is on a private property at an unverified point. Excluded public address.",
+          "sources": [
+            "https://www.narew.gmina.pl/parafie/100-parafia-prawoslawna-w-losince"
+          ]
+        },
+        {
+          "candidate": "Odrynki skete",
+          "reason": "Already in monastery family at pl-pol-odrynki-anthony-theodosius-skete. Legacy website unavailable and older mobile may belong to previous operation. Skete is a separate site from Saint John church.",
+          "sources": [
+            "https://cerkiewnarew.pl/skit/",
+            "https://www.hajnowka.pl/sites/default/files/2021/01/914/katalog_210x210mm_v17--skompresowany.pdf#page=27"
+          ]
+        },
+        {
+          "candidate": "Old Narew cemetery memorial",
+          "reason": "Municipal history describes memorial at former altar spot. Services are at the reconstructed new cemetery church.",
+          "sources": [
+            "https://www.gornanarew.pl/index.php/turystyka?id=57",
+            "https://cerkiewnarew.pl/cerkwie/"
+          ]
+        }
+      ],
+      "deanery": {
+        "id": "pl-narew-deanery",
+        "official_membership": [
+          "pl-pol-klejniki-wniebowstapienia-panskiego",
+          "pl-pol-losinka-sw-apostola-jakuba",
+          "pl-pol-narew-podwyzszenia-krzyza-panskiego",
+          "pl-pol-puchly-opieki-matki-bozej",
+          "pl-pol-trzescianka-sw-michala-archaniola",
+          "pl-pol-tyniewicze-duze-sw-ew-i-apostola-lukasza"
+        ],
+        "source": "https://cerkiewnarew.pl/dekanat/"
+      }
     }
   }
 }

@@ -6013,12 +6013,14 @@
       "diecezja.gorlice@interia.pl"
     ],
     "phones": [
-      "504 109 548"
+      "+48 504 109 548",
+      "+48 607 094 177"
     ],
     "contact_sources": [
-      "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/"
+      "https://www.orthodox.pl/administracja/diecezje/diecezja-przemysko-gorlicka/",
+      "https://cerkiew.pl/parafie/diecezja-przemysko-gorlicka"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16"
   },
   "pl-rio-recife": {
     "phones": [
