@@ -64,9 +64,21 @@
     "seat": "Berovo",
     "sources": [
       "https://www.m-p-c.org/?page_id=121",
-      "https://visitberovo.mk/en/aktivnosti/manastir-sv-arhangel-mihail"
+      "https://visitberovo.mk/aktivnosti/manastir-sv-arhangel-mihail",
+      "https://abv.mk/biz/manastir-sv-arhangel-mihail-berovo"
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "address": [
+      "Кирил и Методиј бб, 2330 Берово"
+    ],
+    "address_source": "https://abv.mk/biz/manastir-sv-arhangel-mihail-berovo",
+    "phones": [
+      "+389 33 471 770"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://abv.mk/biz/manastir-sv-arhangel-mihail-berovo"
+    ]
   },
   "mk-bigorski-john-baptist-monastery": {
     "address": [

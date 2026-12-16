@@ -7,7 +7,7 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 474,
+    "total": 503,
     "contacts": 0,
     "ge-zugdidi": 50,
     "ge-poti": 13,
@@ -21,7 +21,8 @@
     "ge-rustavi": 14,
     "ge-marneuli": 11,
     "ge-bolnisi": 16,
-    "ge-dmanisi": 8
+    "ge-dmanisi": 8,
+    "ge-gori": 29
   },
   "candidates": [
     {
@@ -1189,6 +1190,191 @@
           ]
         }
       ]
+    },
+    "ge-gori": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "parent": "ge-gori",
+      "region": "Gori and Ateni",
+      "ready": {
+        "first": [
+          "ge-gori-gori-nativity-theotokos-cathedral",
+          "ge-gori-gori-transfiguration",
+          "ge-gori-gori-holy-trinity",
+          "ge-gori-didi-ateni-sioni-monastery",
+          "ge-gori-didi-ateni-nativity-theotokos-convent",
+          "ge-gori-gardateni-vere-theotokos-monastery",
+          "ge-gori-didi-mejvriskhevi-usaneti-st-george",
+          "ge-gori-khidistavi-thirteen-assyrian-fathers",
+          "ge-gori-plavi-st-john-baptist"
+        ],
+        "second": [
+          "ge-gori-gori-st-george-mtatsmindeli",
+          "ge-gori-didi-gorijvari-st-george",
+          "ge-gori-arbo-st-george",
+          "ge-gori-gori-st-nicholas",
+          "ge-gori-gori-annunciation",
+          "ge-gori-gori-oqona-dormition-theotokos",
+          "ge-gori-gori-resurrection",
+          "ge-gori-koshka-dormition-theotokos",
+          "ge-gori-gori-st-nino"
+        ]
+      },
+      "sources": {
+        "canonical": "https://patriarchate.ge/eparchs/21",
+        "synod": "https://patriarchate.ge/sinodi/member/22",
+        "diocesan_reporting": "https://mzk.ge/ge/tag/--1199",
+        "diocese_media": "https://www.youtube.com/watch?v=_FchKyJHS8s",
+        "active_venues_2009": "https://www.allgeo.org/index.php/ka/1553-xx-xxi-4",
+        "active_marian_2019": "https://www.qartli.ge/ge/akhali-ambebi/article/12503-ghvthismshoblissakhelobis-38-tadzari-goris-municipalitetshi",
+        "address_locators": "https://locvani.ge/tadzrebi/sia/g"
+      },
+      "notes": [
+        {
+          "item": "Eparchy office",
+          "decision": "The exact official Synod page publishes Gori, Lomouri 7, the main landline, a fax and public role-linked mobile. Publish the landline and role mobile as printed, omit fax and unsupported email. Directly read the document data because this page's text view is empty. A Gori Municipality article independently places the episcopal residence beside the cathedral, whose civic listing also gives Lomouri 7. The Patriarchate contact footer belongs to the national office in Tbilisi. No standalone eparchy site confirmed.",
+          "sources": [
+            "https://patriarchate.ge/sinodi/member/22",
+            "https://gori.gov.ge/index.php?m=325&news_id=191",
+            "https://mematiane.ge/product-details.php?id=2071&lang=ge"
+          ]
+        },
+        {
+          "item": "Ateni monastic communities",
+          "decision": "Ateni Sioni men's monastery and the Nativity of the Theotokos convent in the former Orbeliani Palace are two visitor destinations. The 2019 roster attributed to the eparchy names Sioni as Dormition and a separate Nativity church. A 2026 Orthodox media history applies the Nativity dedication to the convent directly, as does the church school's pilgrimage page. Some historical ordination reports use Dormition for the convent; the modern name is used. Avoid relying on map listings that conflate both addresses.",
+          "sources": [
+            "https://www.mematiane.ge/church.php?id=1753",
+            "https://www.youtube.com/watch?v=mK6W3mxT9as",
+            "https://gmgimnazia.ge/index.php/sakmianobebi/sashobao-festivali-genetlia/2009"
+          ]
+        },
+        {
+          "item": "Gori Transfiguration Church",
+          "decision": "Current bishop-led service and a direct street address in a publication whose author is the parish priest. Unlabelled book-order numbers could be a seller or distributor, so no phone attributed to the parish. Its cross-referenced social profile serves as evidence and is not a separately confirmed website.",
+          "sources": [
+            "https://mzk.ge/ge/news/90519-mitropolitma-andriam-msakhureba-peristsvalebis-tadzarshi-aghasrula.html",
+            "https://mzk.ge/ge/news/88922-gamovida-tsignis-sakvirao-skolis-saubrebi-meore-natsili",
+            "https://orthodoxy.ge/bmulebi.htm"
+          ]
+        },
+        {
+          "item": "Gori Annunciation Church",
+          "decision": "Akaki Tsereteli Street independently confirmed. 08.ge shows 15 and one public map shows 17, so omit a number until a parish source resolves it.",
+          "sources": [
+            "https://kvirispalitra.ge/article/40665-khelyumbara-da-tserili-stiqarosanma-aghmoachina-ra-mokhda-goris-erth-erth-tadzarshi/",
+            "https://yandex.com.ge/maps/10284/gori/category/orthodox_church/53436519791/",
+            "https://www.08.ge/index.php/organizations/view/12207934/%E1%83%92%E1%83%9D%E1%83%A0%E1%83%98%E1%83%A1%20%E1%83%AE%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%98%E1%83%A1%20%E1%83%A2%E1%83%90%E1%83%AB%E1%83%90%E1%83%A0%E1%83%98"
+          ]
+        },
+        {
+          "item": "Gori Okona and Resurrection",
+          "decision": "Both are used publicly for worship, with 2026 services confirmed for each. Neither supersedes the established Nativity cathedral. The Resurrection project is described as under construction in 2026, and there is no verified regular visitor schedule for either, so avoid attributing one. The old Okona church closed and was lost; episcopal public worship evidence identifies the present church.",
+          "sources": [
+            "https://www.youtube.com/watch?v=nM_NKQ-s1gY",
+            "https://imedi.ge/ge/sazogadoeba/437797/ojakhis-sitsmindis-dge-qveknis-kvela-did-qalaqshi-aginishna",
+            "https://www.georoad.ge/?act=news&func=menu&lang=geo&pid=&uid=1765361423"
+          ]
+        },
+        {
+          "item": "Village and jurisdiction limits",
+          "decision": "The 42 active churches in the older book span the pre-2013 Samtavisi and Gori eparchy. The 2019 source attributes 94 active churches in Gori Municipality to the Gori and Ateni Eparchy and names 38 Marian dedications. Those numbers do not establish a 2026 count. Gori and Ateni and Samtavisi and Kaspi remain distinct eparchies. Current joint liturgies and one bishop participating in both areas do not establish a jurisdictional transfer. Older references to former era administrative borders do not determine active canonical venue or access.",
+          "sources": [
+            "https://www.allgeo.org/index.php/ka/1553-xx-xxi-4",
+            "https://www.qartli.ge/ge/akhali-ambebi/article/12503-ghvthismshoblissakhelobis-38-tadzari-goris-municipalitetshi",
+            "https://mzk.ge/ge/news/90045-kristianobis-sakhelmtsipo-religiad-gamotskhadebis-1700-tslis-iubilesadmi-midzghvnili-lotsviti-msvleloba-grdzeldeba.html"
+          ]
+        },
+        {
+          "item": "Tetritskhevi monastery ruins",
+          "decision": "A 2026 feast service is confirmed, along with clearing and preparation in the former monastery precinct. Active monastic community or recurrent local services require separate corroboration, so remains on the research list.",
+          "sources": [
+            "https://mzk.ge/ge/news/90632-tetratkhevis-monastershi-ghirsi-tadeoz-stepantsmindelis-khsenebis-dghe-aghinishna"
+          ]
+        },
+        {
+          "item": "Additional village worship checks",
+          "decision": "Mejvriskhevi Dormition, Shindisi war memorial church, Uplistsikhe name/location matching, churches in Variani, Pkhvenisi, Kordi, Ditsi, Karaleti, Skra, Kvemo Khviti, Meghvrekisi, and Zerti remain under review. Villages, historical registers and disused complexes are not direct evidence of current worship.",
+          "sources": [
+            "https://www.qartli.ge/ge/akhali-ambebi/article/12503-ghvthismshoblissakhelobis-38-tadzari-goris-municipalitetshi",
+            "https://www.allgeo.org/index.php/ka/1553-xx-xxi-4",
+            "https://mzk.ge/ge/tag/--1199"
+          ]
+        }
+      ],
+      "third_pass": {
+        "v": 1,
+        "parent": "ge-gori",
+        "checked": "2026-12-16",
+        "ready": [
+          "ge-gori-shindisi-memorial-st-george",
+          "ge-gori-didi-mejvriskhevi-dormition-theotokos",
+          "ge-gori-variani-dormition-theotokos",
+          "ge-gori-zerti-nativity-theotokos",
+          "ge-gori-kitsnisi-nativity-theotokos",
+          "ge-gori-karbi-nativity-theotokos",
+          "ge-gori-patara-garejvari-nativity-theotokos",
+          "ge-gori-skra-dormition-theotokos",
+          "ge-gori-zemo-boshuri-mariamtsminda",
+          "ge-gori-pkhvenisi-st-george",
+          "ge-gori-pkhvenisi-st-john-baptist"
+        ],
+        "notes": [
+          {
+            "item": "Shindisi village versus memorial",
+            "decision": "Canonical public services at the modern church on/adjacent to the memorial precinct are confirmed by Gori Municipality. 2026 bishop-led prayer confirms continuing religious use at the memorial. The separate medieval Saint George in the village interior is not the memorial church and is not in this packet.",
+            "sources": [
+              "https://gori.gov.ge/?m=325&news_id=331",
+              "https://mzk.ge/ge/news/90450-shindisis-gmirebis-memorialtan-kartveli-jariskatsebis-khsovnas-pativi-miages.html",
+              "https://media.ug.edu.ge/articles/122"
+            ]
+          },
+          {
+            "item": "Marian rural churches",
+            "decision": "The 2019 active list is explicitly attributed to the eparchy, before considering the 2026 map or destination evidence. Every listed church is independently locatable with corresponding village and dedication. Church and monastery are mentioned for Mariamtsminda but a resident monastic community has not been confirmed, so the record is for the church only.",
+            "sources": [
+              "https://www.qartli.ge/ge/akhali-ambebi/article/12503-ghvthismshoblissakhelobis-38-tadzari-goris-municipalitetshi",
+              "https://locvani.ge/tadzrebi/sia/tt",
+              "https://matsne.gov.ge/ka/document/view/2836943/1?publication=1"
+            ]
+          },
+          {
+            "item": "Pkhvenisi churches",
+            "decision": "Both identified as active at the same village in the pre-division eparchy's operating roster. Present-day sources identify two distinct objects and access. No contemporary service times or institutional contact were verified. The exact interpretation of central/off-center location for Saint George differs among locator sources; village only.",
+            "sources": [
+              "https://www.allgeo.org/index.php/ka/1553-xx-xxi-4",
+              "https://travelguide.ge/ka/what-to-do/pkhvenisi-natlis-mchemeli/",
+              "https://georgiantravelguide.com/ka/fkhvenisis-tsminda-giorgis-eklesia"
+            ]
+          },
+          {
+            "item": "Kvemo Khviti Dormition",
+            "decision": "Named in Gori municipal active count. Current exact canonical assignment requires corroboration because the village is in the Nikozi administrative district close to the Nikozi ecclesiastical border. The historical Mematiane record also incorrectly or ambiguously labels the village Kaspi. Keep for follow-up before assignment.",
+            "sources": [
+              "https://www.qartli.ge/ge/akhali-ambebi/article/12503-ghvthismshoblissakhelobis-38-tadzari-goris-municipalitetshi",
+              "https://www.mematiane.ge/church.php?id=962",
+              "https://commons.wikimedia.org/wiki/File:Mother_of_God_Church,_Kvemo_Khviti_1.jpg"
+            ]
+          },
+          {
+            "item": "Sveneti, Karaleti and Tkviavi",
+            "decision": "Several similarly named or same-dedication churches are recorded in each village. The 2019 active rows are not currently matched to distinct identifiable physical worship places. Do not choose a prominent pin based on proximity alone.",
+            "sources": [
+              "https://www.qartli.ge/ge/akhali-ambebi/article/12503-ghvthismshoblissakhelobis-38-tadzari-goris-municipalitetshi",
+              "https://about.ge/ka/poi/3805",
+              "https://locvani.ge/tadzrebi/sia/tt"
+            ]
+          },
+          {
+            "item": "Meghvrekisi, Tetritskhevi and Uplistsikhe",
+            "decision": "Historic Meghvrekisi church and 2009 roster cross-match, but current activity or accessible present-day destination needs stronger confirmation. The other two have current ceremonial services at historical precincts and need exact annual or ongoing status checked.",
+            "sources": [
+              "https://www.allgeo.org/index.php/ka/1553-xx-xxi-4",
+              "https://dspace.nplg.gov.ge/handle/1234/328848",
+              "https://mzk.ge/ge/news/89871-uplistsikheshi-kristianobis-1700-tslistavi-ertoblivi-sadghesastsaulo-msakhurebit-aghinishna.html"
+            ]
+          }
+        ]
+      }
     }
   }
 }

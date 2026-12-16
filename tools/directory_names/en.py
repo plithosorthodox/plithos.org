@@ -5677,3 +5677,59 @@ SEATS.update({place: place for place in (
     "Ljubanci",
     "Matka",
 )})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Bijela, Šavnik",
+    "Bistrica, Bijelo Polje",
+    "Bliškova, Bijelo Polje",
+    "Brezojevica, Plav",
+    "Budimlja, Berane",
+    "Crnča, Bijelo Polje",
+    "Dola, Plužine",
+    "Donja Dobrilovina, Mojkovac",
+    "Gornje Zaostro, Berane",
+    "Hercegove Luke, Nikšić",
+    "Kaludra, Berane",
+    "Krnja Jela, Šavnik",
+    "Malinsko, Šavnik",
+    "Nikoljac, Bijelo Polje",
+    "Orlina, Golija, Nikšić",
+    "Petrovići, Nikšić",
+    "Pošćenje, Šavnik",
+    "Ravna Rijeka, Bijelo Polje",
+    "Samograd, Bijelo Polje",
+    "Vinicka, Berane",
+    "Voljavac, Bijelo Polje",
+    "Šćepan Polje, Plužine",
+)})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Brzava, Bijelo Polje",
+    "Dapsići, Berane",
+    "Glibavac, Nikšić",
+    "Grahovo, Nikšić",
+    "Humci, Nikšić",
+    "Polja, Mojkovac",
+    "Prošćenje, Mojkovac",
+    "Rasovo, Bijelo Polje",
+    "Slatina, Prošćenje, Mojkovac",
+    "Velimlje, Nikšić",
+    "Vidrovan, Gornje Polje, Nikšić",
+    "Vilusi, Nikšić",
+)})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Budinarci",
+    "Dvorishte",
+    "Machevo",
+    "Mitrashinci",
+    "Pehchevo",
+    "Ratevo",
+    "Rusinovo",
+    "Smojmirovo",
+    "Suvi Laki",
+    "Vladimirovo",
+)})

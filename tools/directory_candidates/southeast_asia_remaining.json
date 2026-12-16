@@ -20,9 +20,9 @@
     "total": 2,
     "contact_bodies": 2,
     "email_bodies": 2,
-    "phone_bodies": 2,
+    "phone_bodies": 1,
     "public_email_values": 2,
-    "public_phone_values": 2,
+    "public_phone_values": 1,
     "body_owned_sites": 0,
     "address_bodies": 2
   },
@@ -126,5 +126,50 @@
         ]
       }
     }
+  },
+  "current_timor_leste_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "entries": [
+      {
+        "id": "tl-ep-dili-apostle-andrew",
+        "status": "existing body and public clergy role verified",
+        "sources": [
+          "https://omsgsa.org/parishes-indonesia",
+          "https://www.omsgsa.org/wp-content/uploads/2020/04/Horos-May-2021-English.pdf#page=25",
+          "https://orthodoxchurch.sg/"
+        ],
+        "note": "The official parish list identifies the same priest Fr Savvas Carvalos at the Dili mission and its supervising Kupang parish. The official Horos contact block expressly names St Andrew in Dili as attached and publishes his pastoral email. The existing phone is given under Holy Resurrection Cathedral in Singapore and the current existing email under metropolitan administration, so replace with the specific pastoral email and clear the phone. Exact worship street and owned social presence could not be independently verified."
+      },
+      {
+        "place": "Timor-Leste Moscow Patriarchate",
+        "status": "held for exact current sites",
+        "sources": [
+          "https://mospat.ru/en/news/45668/",
+          "https://new.mospat.ru/en/news/94445/",
+          "https://exarchate.asia/karta-prihodov/"
+        ],
+        "note": "Separate Moscow pastoral activity, reception requests, and ongoing geographic diocesan scope are verified. National diocesan scope wording supplies no exact names, stable active addresses or parish contacts. No authority notice identifies the currently listed EP Dili St Andrew as a transfer."
+      },
+      {
+        "place": "Papua New Guinea",
+        "status": "held for exact current sites",
+        "sources": [
+          "https://mospat.ru/en/news/93394/",
+          "https://new.mospat.ru/en/news/94445/",
+          "https://orthochristian.com/158882.html"
+        ],
+        "note": "2025 first-party account names Port Moresby and Lea Lea and describes prayers and pastoral visit. The earlier officiant describes temporary hotel and outdoors services rather than a single stable place. Latest 2026 national coverage supplies no exact named parish or active street. The Greek diplomatic premises are neither an established parish nor a verified recurring venue."
+      },
+      {
+        "place": "Brunei",
+        "status": "held, territorial coverage only",
+        "sources": [
+          "https://omhksea.org/metropolis-of-singapore",
+          "https://rcvbd.com/home/"
+        ],
+        "note": "Ecumenical Patriarchate territorial coverage identifies Brunei but no exact live body. Current Brunei church directories prominently return Roman Catholic sites, outside directory scope."
+      }
+    ]
   }
 }

@@ -5234,6 +5234,150 @@
         "The Sutivan priest also serves Njegnjevo, Voljavac and Bistrica localities. No separate parish office is inferred from the service territory.",
         "Street lines belonging to a priest's home or diocesan offices are not inferred for other rows. Church contact research follows separately."
       ]
+    },
+    "me-budimlja-niksic-monasteries": {
+      "v": 1,
+      "country": "ME",
+      "checked": "2026-12-16",
+      "parent": "sr-budimlja-niksic",
+      "scope": "Current diocesan monastery directory reconciled against the current individual profiles and the older complete roster.",
+      "rosters": [
+        "https://www.eparhija.me/index.php/manastir",
+        "https://www.eparhija.me/arhiva/manastiri"
+      ],
+      "counts": {
+        "roster_entries": 24,
+        "existing_updated": 21,
+        "new_rows": 2,
+        "unique_phones": 24,
+        "unique_emails": 3,
+        "standalone_sites": 0
+      },
+      "decisions": [
+        {
+          "id": "me-sr-bn-monastery-manastir-kicava-ili-kladnik",
+          "action": "Suppress historical-only listing from the active payload",
+          "source": "https://www.eparhija.me/index.php/manastir/manastir-kicava-ili-kladnik",
+          "reason": "The official article records only surviving church and residential foundations. No current functioning worship site or contact was documented."
+        },
+        {
+          "id": "me-sr-bn-monastery-manastir-urosevica",
+          "action": "Keep active; leave unconfirmed phone blank",
+          "sources": [
+            "https://www.eparhija.me/index.php/manastir/manastir-urosevica",
+            "https://www.spc.rs/sr/news/2504.postavljen-novi-nastojatelj-manastira-urosevice.html",
+            "https://mitropolija.com/2023/03/04/episkop-metodije-na-teodorovu-subotu-sluzio-liturgiju-u-manastiru-urosevica/"
+          ],
+          "reason": "Serbian Orthodox Church confirms the rebuilding and regular feast services, and the metropolitan served in 2023. Current monastery profile has an incomplete published +382 377 700. A shared number must not be inferred."
+        },
+        {
+          "id": "me-sr-bn-monastery-manastir-djurdjevi-stupovi",
+          "action": "Keep Diocese of Budimlja-Nikšić profile as source; no separate site verified",
+          "source": "https://djurdjevistupovi.com/",
+          "reason": "This is the unrelated namesake monastery at Novi Pazar, Serbia."
+        },
+        {
+          "id": "me-sr-bn-monastery-manastir-nikoljac-u-nikoljcu-kod-bijelog-polja",
+          "action": "Keep one site entry",
+          "source": "https://www.eparhija.me/index.php/manastir/manastir-nikolac-u-nikolcu-kod-bijelog-pola",
+          "reason": "Diocese calls this physical site both a church and a monastery. The matching Bijelo Polje parish office can retain its verified published email."
+        },
+        {
+          "id": "me-sr-bn-monastery-manastir-voljavac",
+          "action": "Hold a distinct Holy Myrrhbearers Chapel row",
+          "source": "https://www.eparhija.me/index.php/manastir/manastir-volavac",
+          "reason": "Interior chapel in the konak is named. Separate recurring public worship is unconfirmed."
+        }
+      ]
+    },
+    "me-budimlja-niksic-venues-first": {
+      "v": 1,
+      "country": "ME",
+      "checked": "2026-12-16",
+      "scope": "Initial high-confidence recurring worship venues across the three Budimlja-Nikšić deaneries.",
+      "counts": {
+        "new_rows": 16,
+        "unique_phones": 11,
+        "exact_street_or_named_squares": 5,
+        "standalone_sites": 0
+      },
+      "decisions": [
+        {
+          "id": "me-sr-bn-niksic-saint-basil-ostrog-cathedral",
+          "reason": "Nikšić deanery is the verified common parent. The diocese associates its deacon with the cathedral, and two numbered city parishes share one priest. Parish office number 1 is not assumed to be the cathedral's door number."
+        },
+        {
+          "id": "me-sr-bn-niksic-saints-peter-paul-old-cemetery",
+          "reason": "Current burial prayers and documented patronal services refer to the standing church at the Old City Cemetery. The archaeological article describes adjoining foundations rather than replacing proof of current use."
+        },
+        {
+          "id": "me-sr-bn-berane-saint-simeon-cathedral",
+          "reason": "The diocese names the cathedral rector directly in April 2026. Its official parish roster gives that priest a published line, alongside multiple assignments. Deanery is the proven administrative parent."
+        },
+        {
+          "id": "me-sr-bn-krnja-jela-saint-stephen",
+          "reason": "Village church celebrates Translation of the Relics of Saint Stephen, as confirmed by the August 2025 recorded service. The living parish ships under Šavnik, with the same priest credited in the source for multiple sites."
+        },
+        {
+          "id": "me-sr-bn-bijelo-polje-saints-peter-paul",
+          "reason": "The official roster specifically labels Father Darko Pejić first parish priest and rector of Saint Peter. Worship article gives both Apostles in full. The distinct Nikoljac monastery is not duplicated."
+        },
+        {
+          "candidate": "Saint Macarius Sokolović Cathedral, Plužine",
+          "reason": "Only evidence of foundations of the proposed cathedral was found, with no verified recurring service.",
+          "source": "https://www.eparhija.me/arhiva/avg-2017-osvecenje-temelja-sabornog-hrama-u-pluzinama"
+        }
+      ]
+    },
+    "me-budimlja-niksic-venues-second": {
+      "v": 1,
+      "country": "ME",
+      "checked": "2026-12-16",
+      "scope": "Second set of worship venues. Living services verified directly with the latest Diocese of Budimlja-Nikšić news archive.",
+      "counts": {
+        "new_rows": 14,
+        "unique_direct_phones": 6
+      },
+      "holds": [
+        {
+          "locality": "Goransko, Plužine",
+          "url": "https://www.eparhija.me/index.php/vijesti/episkop/osvecen-kamen-temelac-za-hram-u-selu-goransko",
+          "why": "Foundation cornerstone only."
+        },
+        {
+          "locality": "Bogaје, Rožaje",
+          "url": "https://www.eparhija.me/index.php/vijesti/episkop/osveceni-temeli-za-hram-svetog-arhidakona-stefana-u-selu-bogaje-kod-rozaja",
+          "why": "Foundations only for the new Saint Stephen church."
+        },
+        {
+          "locality": "Crkvine",
+          "url": "https://www.eparhija.me/index.php/vijesti/episkop/mitropolit-metodije-bogosluzio-u-crkvinama-3",
+          "why": "The bishop was a guest at this Šumadija Metropolitanate church in Serbia."
+        },
+        {
+          "locality": "Balosave, Nikšić",
+          "url": "https://www.eparhija.me/index.php/vijesti/episkop/sveta-arhijerejska-liturgija-u-selu-balosave-u-bananima",
+          "why": "Diocesan article confirms liturgy in the settlement but does not give the building. Location and dedication require stronger evidence."
+        }
+      ],
+      "decisions": [
+        {
+          "id": "me-sr-bn-slatina-saint-nicholas",
+          "note": "November 26, 2026, consecration and first liturgy supersede June 2026 foundations."
+        },
+        {
+          "id": "me-sr-bn-vilusi-saint-matthew",
+          "note": "November 2026 report names Father Petar Krgović as priest responsible. The diocesan roster lists him over Grahovo Parish."
+        },
+        {
+          "id": "me-sr-bn-pavino-polje-three-handed-theotokos",
+          "note": "Distinct used chapel, not a generic hall. Parish's published Serbia SIM remains on the office; dedicated chapel number is unconfirmed."
+        },
+        {
+          "id": "me-sr-bn-vidrovan-saints-joachim-anna",
+          "note": "Two church sources and the older national press name its responsible priest and place it in the Gornje Polje area. The diocese lists Gornje Polje under the same priest."
+        }
+      ]
     }
   }
 }

@@ -94,7 +94,15 @@ CONTACT_REVIEW = {'mm-ru-yangon-transfiguration': {'address': ['No. 63/A, Nat Mo
                                   'sources': ['https://dioceseofthailand.org/%D0%BC%D1%8C%D0%B0%D0%BD%D0%BC%D0%B0/',
                                               'https://exarchate.asia/karta-prihodov/',
                                               'https://exarchate.asia/2026/09/01/nastoyatel-hrama-preobrazheniya-gospodnya-v-yangone-prinyal-uchastie-v-meropriyatii-po-sluchayu-dnya-znanij/'],
-                                  'checked': '2026-12-16'}}
+                                  'checked': '2026-12-16'},
+ 'tl-ep-dili-apostle-andrew': {'emails': ['marcelinodcarvalho@gmail.com'],
+                               'phones': [],
+                               'contact_sources': ['https://omsgsa.org/parishes-indonesia',
+                                                   'https://www.omsgsa.org/wp-content/uploads/2020/04/Horos-May-2021-English.pdf#page=25'],
+                               'contact_checked': '2026-12-16',
+                               'checked': '2026-12-16',
+                               'sources': ['https://omsgsa.org/parishes-indonesia',
+                                           'https://www.omsgsa.org/wp-content/uploads/2020/04/Horos-May-2021-English.pdf#page=25']}}
 
 for row in [item for branch in ROWS.values() for item in branch]:
     row.update(CONTACT_REVIEW.get(row["id"], {}))
@@ -109,9 +117,9 @@ EXPECTED_SUMMARY = {'by_country': {'MM': 1, 'TL': 1},
  'total': 2,
  'contact_bodies': 2,
  'email_bodies': 2,
- 'phone_bodies': 2,
+ 'phone_bodies': 1,
  'public_email_values': 2,
- 'public_phone_values': 2,
+ 'public_phone_values': 1,
  'body_owned_sites': 0,
  'address_bodies': 2}
 ALLOWED_RANKS = {"Orthodox Community", "Parish"}

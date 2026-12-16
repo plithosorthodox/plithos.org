@@ -3264,6 +3264,21 @@
       "https://patriarchate.ge/",
       "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
       "https://tabula.ge/ge/news/556903-sakartvelos-sapatriarkom-sinodis-skhdomis-okmi"
+    ],
+    "address": [
+      "ლომოურის ქ. #7",
+      "ქ. გორი",
+      "1400",
+      "Georgia"
+    ],
+    "address_source": "https://patriarchate.ge/sinodi/member/22",
+    "phones": [
+      "+995 370 27 28 10",
+      "+995 593 17 93 55"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://patriarchate.ge/sinodi/member/22"
     ]
   },
   "ge-gurjaani": {
@@ -5173,7 +5188,15 @@
     "address": [
       "Кирил и Методиј 24, 2400 Струмица"
     ],
-    "address_source": "https://portal.mdt.gov.mk/post-body-files/direktorat-za-diplomatski-protokol-file-jx4h.pdf#page=30"
+    "address_source": "https://portal.mdt.gov.mk/post-body-files/direktorat-za-diplomatski-protokol-file-jx4h.pdf#page=30",
+    "phones": [
+      "+389 34 326 552"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://new-mfa-bucket.s3.eu-west-3.amazonaws.com/27_1_2025_Protokolaren_spisok_9301a943a3.pdf#page=31",
+      "https://www.abv.mk/details/sv-kiril-i-metodij-strumica"
+    ]
   },
   "mk-tetovo-gostivar": {
     "address": [

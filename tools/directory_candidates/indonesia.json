@@ -5,8 +5,8 @@
   "method": "Current official metropolitan, exarchal, diocesan, and synodal parish directories were reconciled across every canonical jurisdiction found in Indonesia. Search engines and maps were used only to discover first-party sources. Exact current named bodies supported by a competent canonical Church are published. Cross-roster aliases are assigned once to the most specific current canonical parent. Historical missions, independent Old Calendarist bodies, and bodies without a current official canonical parent remain here.",
   "published_summary": {
     "ep-singapore": 23,
-    "ru-singapore": 7,
-    "ru-australia-and-new-zealand-rocor": 26,
+    "ru-singapore": 13,
+    "ru-australia-and-new-zealand-rocor": 20,
     "parish_bodies": 56,
     "total": 56
   },
@@ -152,5 +152,64 @@
         "https://www.mfa.bg/en/embassies/indonesia"
       ]
     }
+  },
+  "current_indonesia_parish_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "method": "Cross-check of 23 Metropolitanate of Singapore and South Asia bodies, native Moscow map, and the 26 individual ROCOR Synod directory pages 181 through 206. Contacts came from public role listings. For combined overlays prefer jurisdiction sources in the affiliation packet.",
+    "authority_sources": [
+      "https://www.synod.com/synod/eng2019/20191104_enindonesia.html",
+      "https://exarchate.asia/en/patriarshij-ekzarhat/eparhii/",
+      "https://bimaskristen.kemenag.go.id/news-1444-bimas-kristen-kemenag-fasilitasi-legalitas-russian-orthodox-church-di-indonesia.html"
+    ],
+    "authority_notes": {
+      "confirmed": "ROCOR Synod announced the Indonesian Mission joined the Singapore Diocese in November 2019. The receiving diocese confirms the transfer, and its current map or official news independently identifies six exact listed communities. ROCOR legacy pages share a March 28, 2025 maintenance stamp while retaining early histories and outdated contacts. Keep stable row IDs.",
+      "id-rocor-singaraja-saint-nicholas": "Both sources identify Alexander Kobesi. The native receiving diocese map gives site and contacts and the receiving diocese's clergy page confirms he serves in Indonesia. No conflict with separate EP All Saints.",
+      "id-rocor-jakarta-saint-thomas": "Parish's own 2024-present profile identifies Moscow Patriarchate. Native diocesan map and official parish profile corroborate street. Government confirms the Gandaria center. Parish WhatsApp link uses phone=4 and is excluded. Third-party phone is held.",
+      "id-rocor-medan-saint-sergius": "March 2026 diocesan visit names Nikolai Sijabat as rector and Konstantin Gultom as honorary. The current map attaches its phone/email to Gultom and the legacy ROCOR address is described as the former priest's home. Native map gives Jl. Setia Budi Pasar 2, Taman Harapan Indah, Blok A No. 14. Verify worship street and new rector contact before changing.",
+      "id-rocor-gresik-saint-seraphim": "Official Moscow map gives Bugenvil V No. 10, 61175 after a concatenation error. ROCOR has V/7, 61174 and a 2021 study identifies No. 5. Specific street held. Current MP and legacy ROCOR name the same priest and role email. Dead stiona.my.id should not be used.",
+      "id-rocor-tomohon-saint-paraskeva": "Current map exact Mapanget Griya Indah 3 A/15 address lies well outside Tomohon; it may be mailing. A 2015 article listed Kinilow 1, Lingkungan 3, Tomohon Utara. Hold exact street. Native map expressly identifies current contact roles.",
+      "id-rocor-bekasi-prophet-elijah": "Keep explicitly published synodal contact. Exact authority after the transfer is not independently established for this row.",
+      "id-rocor-surakarta-holy-trinity": "Retain listing apart from separate Moscow Meeting of the Lord row, pending exact parent clarification for either.",
+      "id-rocor-boyolali-saint-mark": "Dedicated St Mark listing in Kebonbimo and St Basil in Pelem Simo are different named bodies. No evidence establishes that identical historical clergy mean one venue.",
+      "ep": "Role addresses are published in the 2021 diocesan Horos, corroborated by current named parishes in the Metropolitanate roster. Conflicting legacy streets in Cilacap and Singaraja were held."
+    },
+    "held": [
+      {
+        "id": "id-rocor-jayapura-saint-athanasius",
+        "note": "Moscow lists Priest Gregory Muzendi. ROCOR Jayapura Mission instead names Priest Athanasius Mori Mozendi and Deacon Rolling Gasperz. Moscow confirms Rolling Gasperz as priest at its distinct St Nicholas exact venue. Secure a direct identification of the two historical sites before changing parent.",
+        "sources": [
+          "https://exarchate.asia/karta-prihodov/",
+          "https://directory.synod.com/listing/187/",
+          "https://exarchate.asia/patriarshij-ekzarhat/duhovenstvo/"
+        ]
+      },
+      {
+        "id": "id-rocor-bandung-mission",
+        "note": "Moscow bishop visited a St Paraskeva parish with services by Boris Setyawan. ROCOR Bandung Mission names Alexios Cahyadi and Makarios Mursanto. Generic Moscow map entry supplies neither dedication nor contact. Exact alias or separate current venue is unresolved.",
+        "sources": [
+          "https://exarchate.asia/karta-prihodov/",
+          "https://exarchate.asia/2021/10/26/episkop-dzhakartskij-pitirim-posetil-pravoslavnuyu-obshhinu-v-g-bandunge-indoneziya/",
+          "https://directory.synod.com/listing/192/"
+        ]
+      },
+      {
+        "place": "Tanjung Anom, Deli Serdang; Tanjung Batik, Katingan; Sungai Kakap, Kubu Raya",
+        "note": "Official 2021 Horos names St Catherine, St James, and St Nicholas. Live EP roster omits all three. Hold for current worship evidence.",
+        "sources": [
+          "https://omsgsa.org/parishes-indonesia",
+          "https://www.omsgsa.org/wp-content/uploads/2020/04/Horos-May-2021-English.pdf#page=21",
+          "https://www.omsgsa.org/wp-content/uploads/2020/04/Horos-May-2021-English.pdf#page=22"
+        ]
+      },
+      {
+        "place": "Indonesian Orthodox Church of Daniel Byantoro",
+        "note": "Independent Old Calendarist website does not independently establish recognized Eastern Orthodox affiliation for similar local-sounding parishes. No contact data borrowed.",
+        "sources": [
+          "https://gerejaorthodox.id/",
+          "https://omsgsa.org/"
+        ]
+      }
+    ]
   }
 }

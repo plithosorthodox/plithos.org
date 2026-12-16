@@ -1417,6 +1417,38 @@
           ]
         }
       ]
+    },
+    "mk-strumica-berovo": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "region": "Strumica, Berovo and Pehchevo",
+      "sources": [
+        "https://www.m-p-c.org/?page_id=121",
+        "https://berovo.gov.mk/wp-content/uploads/2024/12/Integriran-lokalen-razvoen-plan-na-Opshtina-Berovo-2024-2027.pdf#page=142",
+        "https://berovo.gov.mk/wp-content/uploads/2024/12/Integriran-lokalen-razvoen-plan-na-Opshtina-Berovo-2024-2027.pdf#page=143",
+        "https://berovo.gov.mk/wp-content/uploads/2024/12/Integriran-lokalen-razvoen-plan-na-Opshtina-Berovo-2024-2027.pdf#page=144",
+        "https://berovo.gov.mk/wp-content/uploads/2020/11/sl.32-20.pdf#page=65",
+        "https://berovo.gov.mk/wp-content/uploads/2020/11/sl.32-20.pdf#page=70",
+        "https://pehcevo.gov.mk/wp-content/uploads/2025/12/%D0%A1%D0%BB%D1%83%D0%B6%D0%B1%D0%B5%D0%BD-%D0%B3%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA-%D0%B1%D1%80.09-2025-%D0%B3%D0%BE%D0%B4%D0%B8%D0%BD%D0%B0.pdf#page=23"
+      ],
+      "notes": [
+        "The Berovo Archangel Michael monastery was previously in the Bregalnica branch. The church monastery roster places this body in Strumica, so retain the stable id and move the branch.",
+        "Berovo's Nativity city church and Dormition monastery are separate sites. The telephone directory lists only the city church number, which was not shared with the monastery.",
+        "The municipality names a village Saint George church and a distinct western chapel at Budinarci. Its road document does not specify a street address, so the chapel placement follows the development plan.",
+        "The 2020 Ratevo cadastral application names Cyril and Methodius. Site reporting identifies that name in Suvi Laki while the municipal route separately identifies the Holy Apostles village church.",
+        "Mitrashinci's old Prophet Elijah village church and the church of Elijah and Elisha consecrated in 2017 are physically distinct. Current service frequency at the older church was not inferred.",
+        "No direct published email or separate own site was confirmed for the new Berovo and Pehchevo records."
+      ],
+      "held": [
+        {
+          "name": "Smojmirovo Saint John Chapel",
+          "reason": "Planning documentation found without corroborating public worship or visitor location."
+        },
+        {
+          "name": "Vodocha second entry under Protection",
+          "reason": "The current services identify a combined Protection and Saint Leontius monastery complex already listed."
+        }
+      ]
     }
   }
 }

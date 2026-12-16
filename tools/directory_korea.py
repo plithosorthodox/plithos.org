@@ -487,8 +487,8 @@ def build():
         raise ValueError("the Ecumenical Patriarchate branch must have 12 rows")
     if len(payloads["ru-korea"]["rows"]) != 8:
         raise ValueError("the Moscow Patriarchate branch must have 8 rows")
-    if len(payloads["ru-australia-and-new-zealand-rocor"]["rows"]) != 75:
-        raise ValueError("the ROCOR branch must have 75 rows")
+    if len(payloads["ru-australia-and-new-zealand-rocor"]["rows"]) != 69:
+        raise ValueError("the ROCOR branch must have 69 rows")
     return payloads
 
 
@@ -564,7 +564,7 @@ def main():
         for error in errors:
             print(error, file=sys.stderr)
         return 1
-    print("Korea and shared ROCOR branches: 90 subordinate bodies")
+    print("Korea and shared ROCOR branches: 89 subordinate bodies")
     return 0
 
 

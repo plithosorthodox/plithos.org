@@ -11274,6 +11274,328 @@
     ],
     "checked": "2026-12-16"
   },
+  "me-sr-bn-monastery-manastir-bijela": {
+    "name": "Bijela Monastery of Saint George",
+    "seat": "Bijela, Šavnik",
+    "sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-bijela"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 302 567",
+      "+382 69 473 009"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-bijela"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-monastery-manastir-bliskova": {
+    "name": "Bliškova Monastery of the Presentation of the Mother of God",
+    "seat": "Bliškova, Bijelo Polje",
+    "sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-bliskova",
+      "https://srpska.pravoslavie.ru/55134.html"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 833 579"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-bliskova"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-monastery-manastir-brezojevica": {
+    "name": "Brezojevica Holy Trinity Monastery",
+    "seat": "Brezojevica, Plav",
+    "sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-brezojevica"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 51 252 568",
+      "+382 69 407 403"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-brezojevica"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-monastery-manastir-crnca-kod-bijelog-polja": {
+    "name": "Crnča Monastery of the Nativity of Saint John the Baptist",
+    "seat": "Crnča, Bijelo Polje",
+    "sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-crnca-kod-bijelog-pola",
+      "https://spc.rs/sr/news/3883.osvecen-manastirski-hram-svetog-jovana-krstitelja-u-crnci.html",
+      "https://mitropolija.com/2024/07/08/ivanjdan-molitveno-proslavljen-u-crnci-bogosluzio-episkop-metodije/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 692 521"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-crnca-kod-bijelog-pola"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-monastery-manastir-djurdjevi-stupovi": {
+    "name": "Đurđevi Stupovi Monastery of Saint George",
+    "seat": "Berane",
+    "sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-durdevi-stupovi",
+      "https://berane.me/o-nama/kulturno-istorijski-spomenici-i-obrazovanje/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 377 700"
+    ],
+    "emails": [
+      "djurdjevistupovi@t-com.me"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-durdevi-stupovi"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-monastery-manastir-dobrilovina": {
+    "name": "Dobrilovina Monastery of Saint George",
+    "seat": "Donja Dobrilovina, Mojkovac",
+    "sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-dobrilovina",
+      "https://srpskaenciklopedija.rs/books/slovo-d/page/dobrilovina"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 023 303"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-dobrilovina"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-monastery-manastir-kaludra": {
+    "name": "Kaludra Monastery of Saint Luke",
+    "seat": "Kaludra, Berane",
+    "sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-kaludra",
+      "https://berane.me/o-nama/kulturno-istorijski-spomenici-i-obrazovanje/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "me-sr-bn-monastery-manastir-kosijerevo": {
+    "name": "Kosijerevo Monastery of the Nativity of the Mother of God",
+    "seat": "Petrovići, Nikšić",
+    "sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-kosijerevo"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 338 138"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-kosijerevo"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-monastery-manastir-nikoljac-u-nikoljcu-kod-bijelog-polja": {
+    "name": "Nikoljac Monastery of Saint Nicholas",
+    "seat": "Nikoljac, Bijelo Polje",
+    "sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-nikolac-u-nikolcu-kod-bijelog-pola"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 67 321 861",
+      "+382 68 770 366"
+    ],
+    "emails": [
+      "parohijanikoljac@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-nikolac-u-nikolcu-kod-bijelog-pola"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-monastery-manastir-piva": {
+    "name": "Piva Monastery of the Dormition of the Mother of God",
+    "seat": "Plužine",
+    "sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-piva",
+      "https://www.eparhija.me/sites/default/files/svevidje/105svevidje.pdf#page=24"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 40 271 918",
+      "+382 67 836 540"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-piva"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-monastery-manastir-pivska-dola": {
+    "name": "Pivska Dola Monastery of the Third Finding of the Head of Saint John the Baptist",
+    "seat": "Dola, Plužine",
+    "sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-pivska-dola"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 144 097"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-pivska-dola"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-monastery-manastir-podvrh": {
+    "name": "Podvrh Monastery",
+    "seat": "Bistrica, Bijelo Polje",
+    "sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-podvrh"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 518 653"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-podvrh"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-monastery-manastir-samograd": {
+    "name": "Samograd Monastery of Saint Panteleimon",
+    "seat": "Samograd, Bijelo Polje",
+    "sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-samograd",
+      "https://eparhija.me/index.php/vijesti/episkop/mitopolit-metodije-bogosluzio-u-samogradu"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 694 076"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-samograd"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-monastery-manastir-somina": {
+    "name": "Somina Monastery",
+    "seat": "Hercegove Luke, Nikšić",
+    "sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-somina"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 338 138"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-somina"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-monastery-manastir-sudikovo": {
+    "name": "Šudikovo Monastery of the Presentation of the Mother of God",
+    "seat": "Budimlja, Berane",
+    "sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-sudikovo",
+      "https://berane.me/o-nama/kulturno-istorijski-spomenici-i-obrazovanje/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 51 701 028",
+      "+382 68 203 079"
+    ],
+    "emails": [
+      "manastir.sudikova@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-sudikovo"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-monastery-manastir-svetog-luke-u-zupi-niksickoj": {
+    "name": "Župa Nikšićka Monastery of Saint Luke",
+    "seat": "Župa Nikšićka, Nikšić",
+    "sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-svetog-luke-u-zupi-niksickoj",
+      "https://www.eparhija.me/index.php/vijesti/episkop/vjecni-svjetionik-iznad-bujica-istorije-lucindansko-svjedocanstvo-manastira-zupa-niksicka"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 40 250 751"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-svetog-luke-u-zupi-niksickoj"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-monastery-manastir-svetog-save": {
+    "name": "Saint Sava Monastery, Golija",
+    "seat": "Orlina, Golija, Nikšić",
+    "sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-svetog-save",
+      "https://www.eparhija.me/arhiva/jan-2020-sveti-sava-u-goliji"
+    ],
+    "checked": "2026-12-16"
+  },
+  "me-sr-bn-monastery-manastir-urosevica": {
+    "name": "Uroševica Monastery of the Holy Archangel Michael",
+    "seat": "Berane",
+    "sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-urosevica",
+      "https://www.spc.rs/sr/news/2504.postavljen-novi-nastojatelj-manastira-urosevice.html",
+      "https://mitropolija.com/2023/03/04/episkop-metodije-na-teodorovu-subotu-sluzio-liturgiju-u-manastiru-urosevica/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "me-sr-bn-monastery-manastir-voljavac": {
+    "name": "Voljavac Monastery of the Nativity of the Mother of God",
+    "seat": "Voljavac, Bijelo Polje",
+    "sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-volavac"
+    ],
+    "checked": "2026-12-16",
+    "address": "Manastir Voljavac, 84000 Bijelo Polje",
+    "phones": [
+      "+382 68 794 381"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-volavac"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-monastery-manastir-zagradje": {
+    "name": "Zagrađe Monastery of Saint John the Baptist",
+    "seat": "Šćepan Polje, Plužine",
+    "sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-zagrade"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 69 041 669"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-zagrade"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-bn-monastery-manastir-zlates": {
+    "name": "Zlateš Monastery of the Holy Prophet Elijah",
+    "seat": "Tomaševo, Bijelo Polje",
+    "sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-zlates"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 68 716 881"
+    ],
+    "contact_sources": [
+      "https://www.eparhija.me/index.php/manastir/manastir-zlates"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "me-sr-bn-parish-andrijevicka-parohija": {
     "parent": "me-sr-bn-berane-andrijevica-deanery",
     "name": "Andrijevica Parish",
