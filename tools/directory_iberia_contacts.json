@@ -535,10 +535,122 @@
     "address": [],
     "seat": "Alicante"
   },
+  "es-ru-hram-archangela-mikhaila-v-altee": {
+    "locality": "Altea",
+    "sources": [
+      "https://orthodoxspain.com/hram-archangela-mikhaila-v-altee",
+      "https://www.orthodox.es/?lang=es"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 622 369 232"
+    ],
+    "emails": [
+      "pirkovskii@yandex.ru"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/hram-archangela-mikhaila-v-altee",
+      "https://www.orthodox.es/?lang=es"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Calle Noray 1",
+      "03590 Altea, Alicante"
+    ],
+    "address_source": "https://www.orthodox.es/?lang=es",
+    "site": "https://www.orthodox.es/"
+  },
+  "es-ru-hram-blagovescheniya-barcelona": {
+    "locality": "Barcelona",
+    "sources": [
+      "https://orthodoxspain.com/hram-blagovescheniya-barcelona"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 687 210 621"
+    ],
+    "emails": [
+      "orthodoxbarcelona@mail.ru"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/hram-blagovescheniya-barcelona"
+    ],
+    "contact_checked": "2026-12-16",
+    "site": "https://www.orthodoxbarcelona.com"
+  },
+  "es-ru-hram-v-calonge": {
+    "locality": "Calonge",
+    "sources": [
+      "https://orthodoxspain.com/hram-v-calonge"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+33 6 50 66 39 00",
+      "+34 642 641 379"
+    ],
+    "emails": [
+      "monjoch@mail.ru"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/hram-v-calonge"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "es-ru-prihod-velikomuchenika-georgiya-valencia": {
+    "locality": "Valencia",
+    "sources": [
+      "https://orthodoxspain.com/prihod-velikomuchenika-georgiya-valencia"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 651 532 990"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/prihod-velikomuchenika-georgiya-valencia"
+    ],
+    "contact_checked": "2026-12-16",
+    "site": "https://www.ortodoxia.es",
+    "address": [
+      "Calle del Norte 6",
+      "46008 Valencia"
+    ],
+    "address_source": "https://orthodoxspain.com/prihod-velikomuchenika-georgiya-valencia"
+  },
+  "es-ru-prixod-iova-pochaevskogo-v-mursii": {
+    "locality": "Murcia",
+    "sources": [
+      "https://orthodoxspain.com/prixod-iova-pochaevskogo-v-mursii"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 665 070 809"
+    ],
+    "emails": [
+      "iereyvalerii@yandex.ru"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/prixod-iova-pochaevskogo-v-mursii"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "es-ru-prixod-v-chest-blagovernogo-knyazya-aleksandra-nevskogo": {
+    "locality": "Zaragoza",
+    "sources": [
+      "https://orthodoxspain.com/prixod-v-chest-blagovernogo-knyazya-aleksandra-nevskogo"
+    ],
+    "checked": "2026-12-16",
+    "emails": [
+      "equipoecumenicosabinnanigo@gmail.com"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/prixod-v-chest-blagovernogo-knyazya-aleksandra-nevskogo"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "es-ru-prixod-v-chest-isidora-i-leandra-sevilskix": {
     "locality": "Guadacorte",
     "checked": "2026-12-16",
-    "site": "https://orthodox-gg.com/",
+    "site": "https://orthodox-gg.com",
     "sources": [
       "https://orthodoxspain.com/prixod-v-chest-isidora-i-leandra-sevilskix",
       "https://orthodox-gg.com/?page_id=33"
@@ -555,9 +667,230 @@
       "hitpalut@gmail.com"
     ],
     "contact_sources": [
+      "https://orthodoxspain.com/prixod-v-chest-isidora-i-leandra-sevilskix",
       "https://orthodox-gg.com/?page_id=33"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "es-ru-prixod-v-chest-iverskoj-ikonyi-bozhiej-materi-v-alikante": {
+    "locality": "Alicante",
+    "sources": [
+      "https://orthodoxspain.com/prixod-v-chest-iverskoj-ikonyi-bozhiej-materi-v-alikante"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 600 818 700"
+    ],
+    "emails": [
+      "viktorspain70@gmail.com"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/prixod-v-chest-iverskoj-ikonyi-bozhiej-materi-v-alikante"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "es-ru-prixod-v-chest-pokrova-bozhiej-materi": {
+    "locality": "Granada",
+    "sources": [
+      "https://orthodoxspain.com/prixod-v-chest-pokrova-bozhiej-materi"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 642 715 186"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/prixod-v-chest-pokrova-bozhiej-materi"
+    ],
+    "contact_checked": "2026-12-16",
+    "site": "https://granadaortodoxa.com/"
+  },
+  "es-ru-prixod-v-chest-prepodobnoj-marii-egipetskoj": {
+    "locality": "Málaga",
+    "sources": [
+      "https://orthodoxspain.com/prixod-v-chest-prepodobnoj-marii-egipetskoj"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 681 999 007"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/prixod-v-chest-prepodobnoj-marii-egipetskoj"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "es-ru-prixod-v-chest-sreteniya-gospodnya": {
+    "locality": "Callao Salvaje",
+    "sources": [
+      "https://orthodoxspain.com/prixod-v-chest-sreteniya-gospodnya",
+      "https://orthodoxspain.com/mitropolit-mark-voznes-molitvyi-v-stroyashhemsya-sretenskom-xrame-na-tenerife"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 618 553 777"
+    ],
+    "emails": [
+      "fed.vasiliy@mail.ru"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/prixod-v-chest-sreteniya-gospodnya"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Avenida del Jable 1",
+      "Callao Salvaje, Tenerife"
+    ],
+    "address_source": "https://orthodoxspain.com/prixod-v-chest-sreteniya-gospodnya"
+  },
+  "es-ru-prixod-v-chest-sv-ap-iakova-i-sv-ravnoap-konstantina-i-elenyi": {
+    "locality": "Vigo",
+    "sources": [
+      "https://orthodoxspain.com/prixod-v-chest-sv.-ap.-iakova-i-sv.-ravnoap.-konstantina-i-elenyi"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 687 300 942"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/prixod-v-chest-sv.-ap.-iakova-i-sv.-ravnoap.-konstantina-i-elenyi"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "es-ru-prixod-v-chest-svt-nektariya-eginskogo": {
+    "locality": "Navata",
+    "sources": [
+      "https://orthodoxspain.com/prixod-v-chest-svt.-nektariya-eginskogo",
+      "https://orthodoxspain.com/pravoslavnyij-prixod-v-navate-voshel-v-sostav-ispano-portugalskoj-eparxii-russkoj-pravoslavnoj-czerkvi"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 600 707 099"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/prixod-v-chest-svt.-nektariya-eginskogo"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Diseminado Afueras 50B",
+      "17744 Navata, Girona"
+    ],
+    "address_source": "https://orthodoxspain.com/prixod-v-chest-svt.-nektariya-eginskogo",
+    "name": "St Nectarios of Aegina and St Seraphim of Sarov Orthodox Parish in Navata",
+    "local": "Приход в честь святителя Нектария Эгинского и преподобного Серафима Саровского"
+  },
+  "es-ru-prixod-v-chest-svyatitelya-luki-kryimskogo": {
+    "locality": "Castelló de la Plana",
+    "sources": [
+      "https://orthodoxspain.com/prixod-v-chest-svyatitelya-luki-kryimskogo"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 663 198 788",
+      "+34 641 391 354"
+    ],
+    "emails": [
+      "pravoslavie@pravoslavie.es"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/prixod-v-chest-svyatitelya-luki-kryimskogo"
+    ],
+    "contact_checked": "2026-12-16",
+    "site": "https://www.pravoslavie.es"
+  },
+  "es-ru-prixod-v-chest-svyatitelya-nikolaya-chudotvorcza-v-sevile": {
+    "locality": "Sevilla",
+    "sources": [
+      "https://orthodoxspain.com/prixod-v-chest-svyatitelya-nikolaya-chudotvorcza-v-sevile"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 624 050 616",
+      "+34 692 835 634"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/prixod-v-chest-svyatitelya-nikolaya-chudotvorcza-v-sevile"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "es-ru-prixod-v-chest-svyatogo-duxa-i-svyatitelya-ioanna-shanxajskogo": {
+    "locality": "Logroño",
+    "sources": [
+      "https://orthodoxspain.com/prixod-v-chest-svyatogo-duxa-i-svyatitelya-ioanna-shanxajskogo",
+      "https://orthodoxspain.com/episkop-kafskij-petr-posetil-prixod-v-logrono"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 659 226 360"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/prixod-v-chest-svyatogo-duxa-i-svyatitelya-ioanna-shanxajskogo"
+    ],
+    "contact_checked": "2026-12-16",
+    "name": "Holy Spirit and St John of Shanghai Orthodox Parish in Logroño"
+  },
+  "es-ru-prixod-v-chest-svyatyix-muchenikov-kirika-i-iulittyi": {
+    "locality": "Lloret de Mar",
+    "sources": [
+      "https://orthodoxspain.com/prixod-v-chest-svyatyix-muchenikov-kirika-i-iulittyi"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 934 223 965",
+      "+34 632 813 483"
+    ],
+    "emails": [
+      "orthodoxlloretdemar@mail.ru"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/prixod-v-chest-svyatyix-muchenikov-kirika-i-iulittyi"
+    ],
+    "contact_checked": "2026-12-16",
+    "site": "https://www.orthodoxlloretdemar.com"
+  },
+  "es-ru-prixod-v-chest-vozneseniya-gospodnya-v-g-marbele": {
+    "locality": "San Pedro de Alcántara",
+    "sources": [
+      "https://orthodoxspain.com/prixod-v-chest-vozneseniya-gospodnya-v-g.marbele"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 618 241 035"
+    ],
+    "emails": [
+      "padredmitry@gmail.com"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/prixod-v-chest-vozneseniya-gospodnya-v-g.marbele"
+    ],
+    "contact_checked": "2026-12-16",
+    "site": "https://www.rpc-marbella.es",
+    "address": [
+      "Calle Hermanos Álvarez Quintero 4",
+      "29670 San Pedro de Alcántara, Málaga"
+    ],
+    "address_source": "https://orthodoxspain.com/prixod-v-chest-vozneseniya-gospodnya-v-g.marbele"
+  },
+  "es-ru-sobor-madrid": {
+    "locality": "Madrid",
+    "sources": [
+      "https://orthodoxspain.com/sobor-madrid"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 615 775 997"
+    ],
+    "emails": [
+      "cathedralmagdalena@gmail.com"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/sobor-madrid"
+    ],
+    "contact_checked": "2026-12-16",
+    "site": "https://orthodoxmadrid.com",
+    "address": [
+      "Gran Vía de Hortaleza 48",
+      "28043 Madrid"
+    ],
+    "address_source": "https://orthodoxspain.com/sobor-madrid"
   },
   "es-ru-xram-preobrazheniya-gospodnya": {
     "locality": "Estepona",
@@ -576,9 +909,68 @@
       "ortodoxestepona@gmail.com"
     ],
     "contact_sources": [
-      "https://ortodoxestepona.es/es"
+      "https://orthodoxspain.com/xram-preobrazheniya-gospodnya"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "es-ru-xram-rozhdestva-presvyatoj-bogorodiczyi": {
+    "locality": "Torrevieja",
+    "sources": [
+      "https://orthodoxspain.com/xram-rozhdestva-presvyatoj-bogorodiczyi"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 646 493 734"
+    ],
+    "emails": [
+      "6493734@gmail.com"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/xram-rozhdestva-presvyatoj-bogorodiczyi"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Calle Bruselas 4",
+      "Urbanización Calas Blancas",
+      "03183 Torrevieja"
+    ],
+    "address_source": "https://orthodoxspain.com/xram-rozhdestva-presvyatoj-bogorodiczyi"
+  },
+  "es-ru-xram-rozhdestva-xristova-na-palma-de-majorke": {
+    "locality": "Palma",
+    "sources": [
+      "https://orthodoxspain.com/xram-rozhdestva-xristova-na-palma-de-majorke"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 601 268 999"
+    ],
+    "emails": [
+      "timofeev.viktor.64@gmail.com"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/xram-rozhdestva-xristova-na-palma-de-majorke"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "es-ru-xram-v-chest-ikonyi-bozhiej-materi-skoroposlushnicza": {
+    "locality": "Vila-seca",
+    "sources": [
+      "https://orthodoxspain.com/xram-v-chest-ikonyi-bozhiej-materi-skoroposlushnicza"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+34 934 223 965",
+      "+34 664 731 187"
+    ],
+    "emails": [
+      "orthodoxtarragona@mail.ru"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/xram-v-chest-ikonyi-bozhiej-materi-skoroposlushnicza"
+    ],
+    "contact_checked": "2026-12-16",
+    "site": "https://orthodoxtarragona.com/"
   },
   "pt-ep-albufeira-thomas": {
     "locality": "Albufeira",
@@ -1013,5 +1405,380 @@
       "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf#page=1"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "pt-ru-centr-pokrov": {
+    "locality": "Albufeira",
+    "sources": [
+      "https://orthodoxspain.com/centr-pokrov"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+351 965 137 813"
+    ],
+    "emails": [
+      "atorik@inbox.ru"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/centr-pokrov"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "pt-ru-chasovnya-v-chest-proroka-bozhiya-ionyi-na-azorskix-ostrovax": {
+    "locality": "Ponta Delgada",
+    "sources": [
+      "https://orthodoxspain.com/chasovnya-v-chest-proroka-bozhiya-ionyi-na-azorskix-ostrovax",
+      "https://www.azoresgeopark.com/media/docs/GEO%20236.pdf#page=1"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "Ermida de São Brás e Santa Luzia",
+      "Rua Machado dos Santos",
+      "Ponta Delgada, São Miguel, Açores"
+    ],
+    "address_source": "https://www.azoresgeopark.com/media/docs/GEO%20236.pdf#page=1",
+    "name": "Holy Archangels Michael and Gabriel Orthodox Parish in Ponta Delgada",
+    "local": "Приход в честь святых Архангелов Михаила и Гавриила",
+    "rank": "Parish"
+  },
+  "pt-ru-hram-vseh-cvyatyh-lissabon": {
+    "locality": "Lisboa",
+    "sources": [
+      "https://orthodoxspain.com/hram-vseh-cvyatyh-lissabon",
+      "https://kafedralnyj-sobor-lissabona.com/kontakti"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+351 960 087 953"
+    ],
+    "emails": [
+      "borskiysergey@gmail.com"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/hram-vseh-cvyatyh-lissabon",
+      "https://kafedralnyj-sobor-lissabona.com/kontakti"
+    ],
+    "contact_checked": "2026-12-16",
+    "site": "https://kafedralnyj-sobor-lissabona.com/",
+    "address": [
+      "Rua Jardim do Tabaco 1",
+      "1100-081 Lisboa"
+    ],
+    "address_source": "https://kafedralnyj-sobor-lissabona.com/kontakti"
+  },
+  "pt-ru-obshhina-v-chest-apostolov-petra-i-pavla": {
+    "locality": "Évora",
+    "sources": [
+      "https://orthodoxspain.com/obshhina-v-chest-apostolov-petra-i-pavla"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+351 968 869 970"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/obshhina-v-chest-apostolov-petra-i-pavla"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Avenida de Lisboa 77",
+      "7000-531 Évora"
+    ],
+    "address_source": "https://orthodoxspain.com/obshhina-v-chest-apostolov-petra-i-pavla"
+  },
+  "pt-ru-obshhina-v-chest-svyatitelya-kipriana-karfagenskogo": {
+    "locality": "Lagos",
+    "sources": [
+      "https://orthodoxspain.com/obshhina-v-chest-svyatitelya-kipriana-karfagenskogo",
+      "https://lusortodoxia.org/paroquias"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "Igreja de Nossa Senhora dos Aflitos",
+      "N125",
+      "8600 Lagos"
+    ],
+    "address_source": "https://lusortodoxia.org/paroquias"
+  },
+  "pt-ru-obshhina-v-chest-svyatitelya-spiridona-trimifuntskogo": {
+    "locality": "Funchal",
+    "sources": [
+      "https://orthodoxspain.com/obshhina-v-chest-svyatitelya-spiridona-trimifuntskogo",
+      "https://orthodoxspain.com/bogosluzhenie-pravoslavnoj-obshhinyi-na-ostrove-madejra/",
+      "https://orthodoxspain.com/patriarshij-ekzarx-sovershil-bozhestvennuyu-liturgiyu-na-madejre/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+375 44 776 76 93"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/obshhina-v-chest-svyatitelya-spiridona-trimifuntskogo",
+      "https://orthodoxspain.com/patriarshij-ekzarx-sovershil-bozhestvennuyu-liturgiyu-na-madejre/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Capela de Santa Catarina",
+      "Parque de Santa Catarina",
+      "9000-015 Funchal"
+    ],
+    "address_source": "https://orthodoxspain.com/bogosluzhenie-pravoslavnoj-obshhinyi-na-ostrove-madejra/"
+  },
+  "pt-ru-obshhina-v-chest-svyatogo-vikentiya": {
+    "locality": "Loulé",
+    "sources": [
+      "https://orthodoxspain.com/obshhina-v-chest-svyatogo-vikentiya"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+351 967 383 330"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/obshhina-v-chest-svyatogo-vikentiya"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Ermida de Nossa Senhora das Portas do Céu",
+      "Rua Eça de Queiroz",
+      "Loulé"
+    ],
+    "address_source": "https://orthodoxspain.com/obshhina-v-chest-svyatogo-vikentiya"
+  },
+  "pt-ru-obshhina-v-chest-svyatoj-velikomucheniczyi-ekaterinyi": {
+    "locality": "Castanheira do Ribatejo",
+    "sources": [
+      "https://orthodoxspain.com/obshhina-v-chest-svyatoj-velikomucheniczyi-ekaterinyi"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+351 969 712 865"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/obshhina-v-chest-svyatoj-velikomucheniczyi-ekaterinyi"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Capela no Centro Paroquial São José",
+      "Castanheira do Ribatejo"
+    ],
+    "address_source": "https://orthodoxspain.com/obshhina-v-chest-svyatoj-velikomucheniczyi-ekaterinyi",
+    "name": "Great Martyr Catherine Orthodox Community in Castanheira do Ribatejo"
+  },
+  "pt-ru-obshhina-v-chest-velikomuchenika-georgiya-v-almade": {
+    "locality": "Almada",
+    "sources": [
+      "https://orthodoxspain.com/obshhina-v-chest-velikomuchenika-georgiya-v-almade"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+351 961 847 322"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/obshhina-v-chest-velikomuchenika-georgiya-v-almade"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Capela São Jorge",
+      "Rua Dom José de Alcarão",
+      "2805-319 Cova da Piedade, Almada"
+    ],
+    "address_source": "https://orthodoxspain.com/obshhina-v-chest-velikomuchenika-georgiya-v-almade"
+  },
+  "pt-ru-prixod-blazhennoj-ksenii-peterburgskoj-faru": {
+    "locality": "Faro",
+    "sources": [
+      "https://orthodoxspain.com/prixod-blazhennoj-ksenii-peterburgskoj,-faru"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+351 964 414 297"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/prixod-blazhennoj-ksenii-peterburgskoj,-faru"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Rua General Teófilo da Trindade 1",
+      "8000-357 Faro"
+    ],
+    "address_source": "https://orthodoxspain.com/prixod-blazhennoj-ksenii-peterburgskoj,-faru"
+  },
+  "pt-ru-prixod-novomuchenikov-i-ispovednikov-rossijskix-v-g-portu": {
+    "locality": "Porto",
+    "sources": [
+      "https://orthodoxspain.com/prixod-novomuchenikov-i-ispovednikov-rossijskix-v-g.portu"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+351 962 267 290"
+    ],
+    "emails": [
+      "apis80@mail.ru"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/prixod-novomuchenikov-i-ispovednikov-rossijskix-v-g.portu"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Igreja de São José",
+      "Rua Alexandre Herculano 123",
+      "Porto"
+    ],
+    "address_source": "https://orthodoxspain.com/prixod-novomuchenikov-i-ispovednikov-rossijskix-v-g.portu"
+  },
+  "pt-ru-prixod-v-chest-rozhdestva-presvyatoj-bogorodiczyi": {
+    "locality": "Mem Martins",
+    "sources": [
+      "https://orthodoxspain.com/prixod-v-chest-rozhdestva-presvyatoj-bogorodiczyi"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "Capela Nossa Senhora de Natividade",
+      "Largo Rossio da Fonte 12",
+      "2725-002 Mem Martins"
+    ],
+    "address_source": "https://orthodoxspain.com/prixod-v-chest-rozhdestva-presvyatoj-bogorodiczyi"
+  },
+  "pt-ru-prixod-v-chest-sreteniya-gospodnya-tavira": {
+    "locality": "Tavira",
+    "sources": [
+      "https://orthodoxspain.com/prixod-v-chest-sreteniya-gospodnya-tavira"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+351 919 370 669"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/prixod-v-chest-sreteniya-gospodnya-tavira"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Ermida de Santa Margarida",
+      "N270 158Z",
+      "8800 Tavira"
+    ],
+    "address_source": "https://orthodoxspain.com/prixod-v-chest-sreteniya-gospodnya-tavira"
+  },
+  "pt-ru-prixod-v-chest-sv-proroka-ioanna-predtechi": {
+    "locality": "Lisboa",
+    "sources": [
+      "https://orthodoxspain.com/prixod-v-chest-sv.-proroka-ioanna-predtechi"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+351 969 712 865"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/prixod-v-chest-sv.-proroka-ioanna-predtechi"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Igreja de São Félix",
+      "Largo de Chelas",
+      "Lisboa"
+    ],
+    "address_source": "https://orthodoxspain.com/prixod-v-chest-sv.-proroka-ioanna-predtechi"
+  },
+  "pt-ru-prixod-v-chest-svyatitelya-ioanna-zlatousta": {
+    "locality": "Cascais",
+    "sources": [
+      "https://orthodoxspain.com/prixod-v-chest-svyatitelya-ioanna-zlatousta"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+351 962 806 000",
+      "+351 967 383 330"
+    ],
+    "emails": [
+      "ortodoxia.pt@gmail.com"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/prixod-v-chest-svyatitelya-ioanna-zlatousta"
+    ],
+    "contact_checked": "2026-12-16",
+    "site": "https://www.ortodoxia.pt",
+    "address": [
+      "Rua Frederico Arouca 105",
+      "Cascais"
+    ],
+    "address_source": "https://orthodoxspain.com/prixod-v-chest-svyatitelya-ioanna-zlatousta"
+  },
+  "pt-ru-prixod-v-chest-svyatitelya-nikolaya": {
+    "locality": "Dois Portos",
+    "sources": [
+      "https://orthodoxspain.com/prixod-v-chest-svyatitelya-nikolaya"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+351 938 148 536"
+    ],
+    "emails": [
+      "padreantonioteixeira@gmail.com"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/prixod-v-chest-svyatitelya-nikolaya"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Capela da Buligueira",
+      "Dois Portos, Torres Vedras"
+    ],
+    "address_source": "https://orthodoxspain.com/prixod-v-chest-svyatitelya-nikolaya"
+  },
+  "pt-ru-prixod-v-chest-vsex-svyatyix-v-zemle-portugalii-prosiyavshix": {
+    "locality": "Leiria",
+    "sources": [
+      "https://orthodoxspain.com/prixod-v-chest-vsex-svyatyix-v-zemle-portugalii-prosiyavshix"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+351 913 831 498"
+    ],
+    "emails": [
+      "franciscomalaquias2008@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/prixod-v-chest-vsex-svyatyix-v-zemle-portugalii-prosiyavshix"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "pt-ru-xram-svyatogo-apostola-andreya-pervozvannogo-v-g-setubal": {
+    "locality": "Setúbal",
+    "sources": [
+      "https://orthodoxspain.com/xram-svyatogo-apostola-andreya-pervozvannogo-v-g.setubal"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+351 968 869 970",
+      "+351 926 130 568"
+    ],
+    "emails": [
+      "pr.olegchiaburu@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/xram-svyatogo-apostola-andreya-pervozvannogo-v-g.setubal"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Avenida Bento de Jesus Caraça 77",
+      "Setúbal"
+    ],
+    "address_source": "https://orthodoxspain.com/xram-svyatogo-apostola-andreya-pervozvannogo-v-g.setubal"
+  },
+  "pt-ru-xram-v-chest-svyatogo-daniila-zhironskogo-v-portimao": {
+    "locality": "Portimão",
+    "sources": [
+      "https://orthodoxspain.com/xram-v-chest-svyatogo-daniila-zhironskogo-v-portimao"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+351 926 062 421"
+    ],
+    "contact_sources": [
+      "https://orthodoxspain.com/xram-v-chest-svyatogo-daniila-zhironskogo-v-portimao"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Rua do Clube da Pedra Mourinha 143",
+      "Portimão"
+    ],
+    "address_source": "https://orthodoxspain.com/xram-v-chest-svyatogo-daniila-zhironskogo-v-portimao"
   }
 }

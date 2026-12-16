@@ -8,14 +8,14 @@
   "published_summary": {
     "macedonia": 109,
     "mk-bregalnica": 32,
-    "mk-debar-kicevo": 38,
+    "mk-debar-kicevo": 47,
     "mk-kumanovo-osogovo": 30,
     "mk-povardarie": 154,
     "mk-prespa-pelagonia": 13,
     "mk-skopje": 112,
     "mk-strumica": 6,
     "mk-tetovo-gostivar": 7,
-    "total": 501
+    "total": 510
   },
   "candidates": [
     {
@@ -731,6 +731,22 @@
       "method": "Use direct monastery contacts where the monastery identifies them. The Kumanovo site lists an eparchy office phone and email, which remain on the eparchy rather than being duplicated on the cathedral.",
       "relationship_source": "https://bigorski.org.mk/metosi-skitovi/rajchica/",
       "regional_visitor_locations": "https://strumica.gov.mk/%D0%B2%D0%B5%D1%80%D1%81%D0%BA%D0%B8-%D0%BE%D0%B1%D1%98%D0%B5%D0%BA%D1%82%D0%B8/"
+    },
+    "mk-dke-clergy": {
+      "checked": "2026-12-16",
+      "source": [
+        "https://dke.org.mk/eparhija/sveshtenstvo/",
+        "https://dke.org.mk/eparhija/sveshtenstvo/?query-15-page=2",
+        "https://dke.org.mk/eparhija/sveshtenstvo/?query-15-page=3",
+        "https://dke.org.mk/eparhija/sveshtenstvo/?query-15-page=4"
+      ],
+      "method": "The eparchy lists current assignments and public pastoral numbers. Names and localities matched against the existing directory before adding any person's public parish contact. Names for previously omitted churches follow the eparchial dedication.",
+      "verified_new": 9,
+      "existing_contact_updates": 10,
+      "notes": {
+        "no_street": "Only a municipality, village or neighborhood is listed for the newly identified churches. No street address is implied.",
+        "velmej_and_slatino": "The eparchy explicitly lists both parishes as served by the same priest."
+      }
     }
   }
 }

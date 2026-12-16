@@ -176,5 +176,16 @@
       "result": "No dependency, body, or recurring worship site in the four microstates appears in the official monastery material.",
       "source": "https://www.sinaimonastery.com/"
     }
-  ]
+  ],
+  "current_parish_review": {
+    "andorra-kazan-contact": {
+      "checked": "2026-12-16",
+      "sources": [
+        "https://eparchia.patriarchia.ru/article/122320",
+        "https://www.orthodoxbarcelona.com/churches/prixod-v-chest-ikony-presvyatoj-bogorodicy-kazanskaya-v-andorre/",
+        "https://visitandorra.com/ca/punts-dinteres/esglesia-de-sant-julia-i-sant-germa/"
+      ],
+      "authority": "Diocese of Spain and Portugal"
+    }
+  }
 }

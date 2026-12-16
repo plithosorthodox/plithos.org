@@ -97,6 +97,19 @@
     ],
     "address_source": "https://abv.mk/biz/manastir-sv-jovan-krstitel-skopje"
   },
+  "mk-kicevo-peter-paul": {
+    "phones": [
+      "+389 78 422 153",
+      "+389 78 330 441",
+      "+389 78 330 446"
+    ],
+    "contact_sources": [
+      "https://dke.org.mk/eparhija/sveshtenstvo/",
+      "https://dke.org.mk/eparhija/sveshtenstvo/?query-15-page=3"
+    ],
+    "contact_checked": "2026-12-16",
+    "checked": "2026-12-16"
+  },
   "mk-kisela-voda-george": {
     "checked": "2026-12-16",
     "sources": [
@@ -143,6 +156,63 @@
     ],
     "address_source": "https://abv.mk/biz/sv-dimitrija-markov-manastir-skopje"
   },
+  "mk-ohrid-george": {
+    "phones": [
+      "+389 75 446 472",
+      "+389 78 330 403",
+      "+389 78 330 415",
+      "+389 71 210 684",
+      "+389 78 331 450"
+    ],
+    "contact_sources": [
+      "https://dke.org.mk/eparhija/sveshtenstvo/",
+      "https://dke.org.mk/eparhija/sveshtenstvo/?query-15-page=2",
+      "https://dke.org.mk/eparhija/sveshtenstvo/?query-15-page=3"
+    ],
+    "contact_checked": "2026-12-16",
+    "checked": "2026-12-16"
+  },
+  "mk-ohrid-kamensko-dormition": {
+    "phones": [
+      "+389 72 233 653",
+      "+389 71 339 229"
+    ],
+    "contact_sources": [
+      "https://dke.org.mk/eparhija/sveshtenstvo/?query-15-page=2"
+    ],
+    "contact_checked": "2026-12-16",
+    "checked": "2026-12-16"
+  },
+  "mk-ohrid-nicholas-dolna-maala": {
+    "phones": [
+      "+389 70 360 500"
+    ],
+    "contact_sources": [
+      "https://dke.org.mk/eparhija/sveshtenstvo/?query-15-page=2"
+    ],
+    "contact_checked": "2026-12-16",
+    "checked": "2026-12-16"
+  },
+  "mk-ohrid-nicholas-gerakomija": {
+    "phones": [
+      "+389 76 711 220"
+    ],
+    "contact_sources": [
+      "https://dke.org.mk/eparhija/sveshtenstvo/"
+    ],
+    "contact_checked": "2026-12-16",
+    "checked": "2026-12-16"
+  },
+  "mk-ohrid-radojca-trinity": {
+    "phones": [
+      "+389 70 307 189"
+    ],
+    "contact_sources": [
+      "https://dke.org.mk/eparhija/sveshtenstvo/?query-15-page=3"
+    ],
+    "contact_checked": "2026-12-16",
+    "checked": "2026-12-16"
+  },
   "mk-osogovo-joachim-monastery": {
     "address": [
       "Манастир Свети Јоаким Осоговски",
@@ -164,6 +234,16 @@
       "https://povrzise.mk/firma/sv-joakim-osogovski-kriva-palanka"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "mk-peshtani-unmercenaries": {
+    "phones": [
+      "+389 70 593 553"
+    ],
+    "contact_sources": [
+      "https://dke.org.mk/eparhija/sveshtenstvo/"
+    ],
+    "contact_checked": "2026-12-16",
+    "checked": "2026-12-16"
   },
   "mk-petrovec-george": {
     "checked": "2026-12-16",
@@ -335,6 +415,19 @@
       "https://abv.mk/biz/sv-kiril-i-metodij-skopje-2"
     ]
   },
+  "mk-struga-george": {
+    "phones": [
+      "+389 71 937 412",
+      "+389 78 330 454",
+      "+389 71 242 915"
+    ],
+    "contact_sources": [
+      "https://dke.org.mk/eparhija/sveshtenstvo/",
+      "https://dke.org.mk/eparhija/sveshtenstvo/?query-15-page=4"
+    ],
+    "contact_checked": "2026-12-16",
+    "checked": "2026-12-16"
+  },
   "mk-trubarevo-george": {
     "checked": "2026-12-16",
     "sources": [
@@ -355,6 +448,16 @@
       "https://abv.mk/biz/sv-gjorgjija-skopje-2"
     ]
   },
+  "mk-velgoshti-panteleimon": {
+    "phones": [
+      "+389 70 471 571"
+    ],
+    "contact_sources": [
+      "https://dke.org.mk/eparhija/sveshtenstvo/?query-15-page=3"
+    ],
+    "contact_checked": "2026-12-16",
+    "checked": "2026-12-16"
+  },
   "mk-veljusa-eleusa-monastery": {
     "address": [
       "Вељуса",
@@ -368,6 +471,16 @@
       "https://www.m-p-c.org/?page_id=121",
       "https://www.tiveriopol.mk/%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B5%D1%81%D0%B2%D0%B5%D1%82%D0%B0-%D0%B1%D0%BE%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B8%D1%86%D0%B0-%D0%B5%D0%BB%D0%B5%D1%83/"
     ]
+  },
+  "mk-vevchani-nicholas": {
+    "phones": [
+      "+389 78 329 019"
+    ],
+    "contact_sources": [
+      "https://dke.org.mk/eparhija/sveshtenstvo/?query-15-page=2"
+    ],
+    "contact_checked": "2026-12-16",
+    "checked": "2026-12-16"
   },
   "mk-vodocha-leontius-monastery": {
     "address": [

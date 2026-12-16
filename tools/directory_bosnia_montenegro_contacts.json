@@ -218,6 +218,36 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "ba-sr-bl-prnjavor-church-municipality": {
+    "phones": [
+      "+387 51 665 122",
+      "+387 65 540 392"
+    ],
+    "emails": [
+      "info@spc-prnjavor.org"
+    ],
+    "contact_sources": [
+      "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+      "https://www.companywall.ba/firma/spc---prnjavor-srpska-pravoslavna-crkvop-u-prnjavoru/MMx9W0ir0",
+      "https://www.scribd.com/document/1070484079/Krstovd"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bl-prnjavor-deanery": {
+    "phones": [
+      "+387 51 665 122",
+      "+387 65 540 392"
+    ],
+    "emails": [
+      "info@spc-prnjavor.org"
+    ],
+    "contact_sources": [
+      "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+      "https://www.companywall.ba/firma/spc---prnjavor-srpska-pravoslavna-crkvop-u-prnjavoru/MMx9W0ir0",
+      "https://www.scribd.com/document/1070484079/Krstovd"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "ba-sr-bl-srbac-church-municipality": {
     "phones": [
       "+387 65 865 727"
@@ -227,6 +257,15 @@
       "https://radiosrbac.com/plivanje-za-bogojavljenski-krst-u-srpcu/"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bl-vucijak-lazar": {
+    "parent": "ba-sr-bl-kremna-vucijak-parish",
+    "sources": [
+      "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+      "https://www.prnjavor.info/drinic-povelja-pripada-svim-svestenicima-namjesnistva/",
+      "https://gradprnjavor.com/wp-content/uploads/2025/05/Izvjestaj-o-realizaciji-Plana-kapitalnih-ulaganja-2024.pdf#page=18"
+    ],
+    "checked": "2026-12-16"
   },
   "ba-sr-bp-current-parish-cadjavicko-orahovljanske": {
     "seat": "Orahovljani, Mrkonjić Grad",

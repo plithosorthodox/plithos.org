@@ -2359,11 +2359,11 @@ EXPECTED = {
     "ro-spain": 169,
     "ru-archdiocese-western-europe": 2,
     "ru-great-britain-and-western-europe-rocor": 2,
-    "ru-spain-and-portugal": 42,
+    "ru-spain-and-portugal": 46,
     "sr-western-europe": 18,
     "ukraine-uoc": 3,
 }
-EXPECTED_COUNTRIES = {"ES": 249, "GI": 1, "PT": 64}
+EXPECTED_COUNTRIES = {"ES": 251, "GI": 1, "PT": 66}
 ROWS['ge-western-europe'].extend([
     {
         'id': 'es-ge-arnedo-saint-george',
@@ -2587,6 +2587,14 @@ ROWS['ep-spain'].extend([
 ])
 
 # The metropolitan roster identifies these parish assignments.
+MOSCOW_IBERIA_PARENTS = {
+    "PT": "pt-ru-portuguese-vicariate",
+    "ES": "es-ru-deanery-spain",
+}
+for _row in ROWS["ru-spain-and-portugal"]:
+    if _row["kind"] != "diocese" and _row["parent"] == "ru-spain-and-portugal":
+        _row["parent"] = MOSCOW_IBERIA_PARENTS[_row["country"]]
+
 EP_VICARIATE_PARENTS = {
     'es-ep-madrid-andrew-demetrios': 'es-ep-central-northern-spain-gibraltar-vicariate',
     'es-ep-madrid-greek-community': 'es-ep-central-northern-spain-gibraltar-vicariate',
@@ -2648,6 +2656,74 @@ for _row in ROWS["ep-spain"]:
         _row["parent"] = EP_VICARIATE_PARENTS[_row["id"]]
 
 
+ROWS['ru-spain-and-portugal'][0:0] = [
+    {
+        'id': 'pt-ru-portuguese-vicariate',
+        'parent': 'ru-spain-and-portugal',
+        'country': 'PT',
+        'kind': 'diocese',
+        'rank': 'Vicariate',
+        'name': 'Portuguese Vicariate of the Diocese of Spain and Portugal',
+        'local': 'Португальское викариатство',
+        'site': 'https://lusortodoxia.org/',
+        'sources': ['https://lusortodoxia.org/',
+         'https://orthodoxspain.com/patriarshij-ekzarx-sovershil-bozhestvennuyu-liturgiyu-na-madejre/',
+         'https://orthodoxspain.com/pravoslavnaya-obshhina-na-madejre-otmetila-20-letie-so-dnya-pervoj-bozhestvennoj-liturgii'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'es-ru-deanery-spain',
+        'parent': 'ru-spain-and-portugal',
+        'country': 'ES',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Deanery of Parishes in Spain',
+        'local': 'Благочиние приходов в Испании',
+        'sources': ['https://orthodoxspain.com/uchastniki/',
+         'https://orthodoxspain.com/patriarshij-ekzarx-zapadnoj-evropyi-vstretilsya-s-katolicheskim-episkopom-tenerife'],
+        'checked': '2026-12-16',
+    },
+]
+
+ROWS['ru-spain-and-portugal'].extend([
+    {
+        'id': 'es-ru-oviedo-prophet-elijah',
+        'parent': 'ru-spain-and-portugal',
+        'country': 'ES',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'seat': 'Oviedo',
+        'locality': 'Santo Medero, Oviedo',
+        'name': 'Holy Prophet Elijah Orthodox Parish in Oviedo',
+        'local': 'Iglesia del Santo Profeta de Dios Elías',
+        'site': 'https://orthodoxoviedo.com/es',
+        'sources': ['https://orthodoxoviedo.com/es',
+         'https://orthodoxoviedo.com/es/contacts',
+         'https://orthodoxspain.com/v-prazdnik-svetlogo-xristova-voskreseniya-v-ovedo-sostoyalas-pervaya-v-istorii-obshhinyi-pasxalnaya-liturgiya'],
+        'checked': '2026-12-16',
+        'address': ['Capilla de Santo Medero', 'Lugar 17', '33193 Santo Medero, Asturias'],
+        'address_source': 'https://orthodoxoviedo.com/es/contacts',
+        'emails': ['oviedoortodoxhram@gmail.com'],
+        'contact_sources': ['https://orthodoxoviedo.com/es/contacts'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'pt-ru-prazeres-madeira-spyridon-chapel',
+        'parent': 'pt-ru-obshhina-v-chest-svyatitelya-spiridona-trimifuntskogo',
+        'country': 'PT',
+        'kind': 'parish',
+        'rank': 'Chapel',
+        'seat': 'Prazeres',
+        'locality': 'Prazeres, Calheta',
+        'name': 'St Spyridon Orthodox Chapel in Prazeres',
+        'local': 'Capela Ortodoxa de São Espiridião em Prazeres',
+        'sources': ['https://orthodoxspain.com/pravoslavnaya-obshhina-na-madejre-otmetila-20-letie-so-dnya-pervoj-bozhestvennoj-liturgii',
+         'https://orthodoxspain.com/episkop-kafskij-petr-sovershil-bozhestvennuyu-liturgiyu-na-ostrove-madejra',
+         'https://orthodoxspain.com/den-svyatoj-troiczyi-na-ostrove-madejra'],
+        'checked': '2026-12-16',
+    },
+])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_iberia_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -2695,8 +2771,9 @@ def build():
                 raise ValueError("%s hangs off unknown branch parent %s" %
                                  (row_id, item.get("parent")))
             if item.get("kind") not in ("parish", "monastery") and not (
-                    parent == "ep-spain" and item.get("kind") == "diocese"
-                    and item.get("rank") == "Vicariate"):
+                    parent in {"ep-spain", "ru-spain-and-portugal"}
+                    and item.get("kind") == "diocese"
+                    and item.get("rank") in {"Vicariate", "Deanery"}):
                 raise ValueError("%s has unsupported kind" % row_id)
             if item.get("country") not in EXPECTED_COUNTRIES:
                 raise ValueError("%s is outside Iberia scope" % row_id)

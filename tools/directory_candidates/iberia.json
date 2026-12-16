@@ -39,9 +39,9 @@
       "total": 2
     },
     "ru-spain-and-portugal": {
-      "ES": 23,
-      "PT": 19,
-      "total": 42
+      "ES": 25,
+      "PT": 21,
+      "total": 46
     },
     "sr-western-europe": {
       "ES": 17,
@@ -55,7 +55,7 @@
     },
     "ES": 237,
     "PT": 62,
-    "total": 314
+    "total": 318
   },
   "candidates": [
     {
@@ -448,6 +448,56 @@
         "Spain direct sites": "Guadacorte and Gibraltar share one official website and public rector contacts by own publication. Spanish diocesan convention parent remains unchanged for Guadacorte. Estepona, the distinct Transfiguration church in a separate town, has its own current website and email, a publicly active dated schedule, and its own visitor street. Do not substitute Fr Alexei's other community's phone into that record solely because he serves at Estepona as well."
       },
       "updated_madrid_source": "https://www.metropoliespo.com/p/comunidades.html"
+    },
+    "iberia-moscow-vicariates": {
+      "checked": "2026-12-16",
+      "sources": {
+        "pt-ru-portuguese-vicariate": [
+          "https://lusortodoxia.org/",
+          "https://orthodoxspain.com/patriarshij-ekzarx-sovershil-bozhestvennuyu-liturgiyu-na-madejre/",
+          "https://orthodoxspain.com/pravoslavnaya-obshhina-na-madejre-otmetila-20-letie-so-dnya-pervoj-bozhestvennoj-liturgii"
+        ],
+        "es-ru-deanery-spain": [
+          "https://orthodoxspain.com/uchastniki/",
+          "https://orthodoxspain.com/patriarshij-ekzarx-zapadnoj-evropyi-vstretilsya-s-katolicheskim-episkopom-tenerife"
+        ]
+      },
+      "placement": "Place the diocese's Portuguese and Spanish parish rosters beneath their respective current vicariate and deanery. Andorra remains directly under the eparchy pending its own deanery assignment."
+    },
+    "iberia-moscow-contacts": {
+      "checked": "2026-12-16",
+      "notes": {
+        "General": "All 43 existing entries were opened. Read individual jurisdiction contact blocks, not the diocesan footer. Local date and exact public role values are preserved with dialable spacing. Independent sites were opened and checked for the same body. No reply by a phone or mailbox was tested.",
+        "Websites": "HTTP 200 alone was not accepted. Website-profiles in scratch give final destination, observed title and error where suitable. Calonge, Palma, legacy Lusortodoxia .com, old Porto, Málaga and Murcia site addresses failed or returned server errors. Existing official parish profiles remain the venue links. Tenerife appears through working HTTP only on its former own domain; keep the existing HTTPS official profile. Its new dedicated church is still under construction according to November diocesan reporting, and must not replace the Callao Salvaje worship address.",
+        "Funchal": "The +375 role number unusual for Portugal is intentionally preserved because current Iberian diocesan parish profile explicitly publishes it. Exact independent prior church reporting assigns the same number to Fr Pavel Sergeev, identified by name as current rector in December-ready church coverage. The selected sources attest current pastoral role and actual location Capela de Santa Catarina. Portuguese Vicariate directory has no phone printed, but the canonical diocesan profile does.",
+        "Prazeres": "Distinct dependent chapel on the church's land, visited for 2022, 2023 and April 2026 services. Its current official affiliation and town are verified. Exact public entrance was not documented, so no street address or direct numbers are attached.",
+        "Ponta Delgada": "The current diocese calls this Holy Archangels parish. Its inherited slug references older Jonah chapel ministry. The geocultural authority verifies São Brás e Santa Luzia on this road, but number variants on map-derived sources were omitted. This parish is distinct from the EP Ukrainian mission and from the historical St Jonah chapel on Graciosa, whose current regular occupation was not confirmed.",
+        "Cascais": "Rua Frederico Arouca number 105 independently corroborated, but site sources conflict on the postcode. Record street and municipality. Penha Longa recent 2026 anniversary and Pentecost meetings are festival services, not enough to infer a permanent open weekly location.",
+        "Lisbon São Félix": "The diocesan profile and historic Catholic books give conflicting postal codes. Named host and square agree, so omit only postcode. Lisbon All Saints Cathedral is a different parish with separate clergy contact and website.",
+        "Porto": "Use exact current diocesan listing; Portuguese Vicariate insert has a duplicated Lisbon contact block incorrectly displayed under Porto. Own historic Cerkov site returned server error. Do not copy Lisbon's phone or parish to Porto.",
+        "Navata": "The current abbreviated parish title and 2025 diocesan formal acceptance refer to the same parish. The decree gives St Nectarios and St Seraphim together and confirms canonical affiliation.",
+        "Logroño": "Current dossier confirms transfer of this named parish in 2022 from Romanian diocese and its calendar approach. Other existing Romanian Logroño bodies should not be merged unless their identity explicitly matches this dedication and street.",
+        "Murcia": "Current diocese page supplies public phone and email, but no address. The parish's former standalone domain returned an error. Keep the existing body and direct contacts while seeking a current visitor address.",
+        "Andorra": "Current hierarchal visit confirms community and serving priest. Own older dedicated monastery-parish section and Andorran tourism give precise shared church address 30, agreeing independently. Use the shared Barcelona parish landline historically published for the Andorra attendance. A 2016 mobile ending 629 was not included because the current Barcelona profile has a different ending and independent activity does not establish it as the current local contact.",
+        "Hierarchy": "The Portuguese vicariate has a directly verified website and explicit 2026 official uses of its name. November diocesan report identifies the current Spanish dean. No invented seats or inferred personal role contacts. The two hierarchy rows have a separate packet so they can follow the builder appropriate to administrative bodies."
+      },
+      "observed_websites": {
+        "http://orthodoxmadrid.com": "Собор Марии Магдалины",
+        "https://ortodoxestepona.es": "Православный храм Преображения Господня в Эстепоне",
+        "http://orthodoxcanarias.ru": "Официальный сайт Русская Православная Церковь на Тенерифе †",
+        "www.ortodoxia.es": "Русская Православная Церковь. Московский Патриархат. Экзархат Западной Европы. Испано-Португальская епархия. — Русская Православная Церковь, Московский Патриархат, Мадридская и Лиссабонская епархия",
+        "https://www.orthodoxbarcelona.com": "Церковь в Барселоне | Русская Православная Церковь Барселона",
+        "http://www.rpc-marbella.es": "Главная",
+        "www.orthodoxlloretdemar.com": "НОВОСТИ - Página web de orthodoxlloretdemar",
+        "www.orthodoxtarragona.com": "Храм в честь иконы Божией Матери «Скоропослушница» в Ла Пинеде (Таррагона)",
+        "http://granadaortodoxa.com/": "Iglesia Ortodoxa en Granada - Granada Ortodoxa",
+        "https://orthodox-gg.com": "Православная Церковь в Кадизе и Гибралтаре",
+        "http://www.pravoslavie.es": "Приход в Кастельоне во имя Святителя Луки, Архиепископа Крымского, Исповедника. Русская Православная Церковь. Московский Патриархат. Экзархат Западной Европы. Испано-Португальская епархия — Русская Православная Церковь, Московский Патриархат, Мадридская и Лиссабонская епархия",
+        "https://kafedralnyj-sobor-lissabona.com/": "Кафедральный собор Лиссабона в честь Всех святых. РПЦ",
+        "www.ortodoxia.pt": "Início - ORTODOXIA EM PORTUGAL",
+        "https://lusortodoxia.org/": "Португальское викариатство",
+        "https://www.ortodoxia.pt/": "Início - ORTODOXIA EM PORTUGAL"
+      }
     }
   }
 }
