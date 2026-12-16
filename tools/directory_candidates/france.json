@@ -547,6 +547,80 @@
     "fr-macedonian-paris-contact": {
       "checked": "2026-12-16",
       "roster": "https://mpee.mk/category/francija"
+    },
+    "fr-romanian-east-central": {
+      "v": 1,
+      "country": "FR",
+      "checked": "2026-12-16",
+      "scope": "Remaining mainland Romanian parish and mission roster after the Paris, Provence-Occitanie and West-North packets.",
+      "cases": [
+        {
+          "key": "chartres-amilly",
+          "status": "needs current parish schedule",
+          "sources": [
+            "https://www.paroisseorthodoxe-chartres28.com/pages/contact.html",
+            "https://diocesechartres.fr/agir-ensemble/unite-des-chretiens/",
+            "https://www.chartres.fr/fileadmin/user_upload/votre-ville/2023/votre-ville-232-magazine-chartres.pdf#page=51"
+          ],
+          "reason": "Roman Catholic diocese names Amilly. The Romanian parish directs visitors to its own Saint-Paul building. Municipal profile calls Amilly a fallback while the church was arranged. Require a new parish calendar that names Amilly before adding a separate site."
+        },
+        {
+          "key": "la-terrasse-holy-trinity",
+          "status": "registration retained; additional premises audit only",
+          "sources": [
+            "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+            "https://orthodoxie.com/annuaire"
+          ],
+          "reason": "The first and third Sunday chapel in the metropolitan schedule is explicitly a family chapel. Record the public Saint-Aupre site for the existing mission and await separate public-site confirmation for the home chapel."
+        },
+        {
+          "key": "abrest-saint-michel",
+          "status": "await current service confirmation",
+          "sources": [
+            "https://clermont.mitropolia.eu/Vichy/Vichy.html",
+            "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+            "https://www.dansnoscoeurs.fr/avis-deces/abrest/5935"
+          ],
+          "reason": "Parish page located the chapel on the now-deceased priest’s residence property and mentioned services every two months. No dated successor schedule or public institutional premises found; leave address unpublished."
+        },
+        {
+          "key": "le-mans-dormition",
+          "status": "no verified visit location or route",
+          "sources": [
+            "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+            "https://www.mitropolia.eu/fr/site/169/"
+          ],
+          "reason": "No current Romanian parish worship site established. Separate Greek and Moscow entries in Le Mans cannot be attached to this Romanian parish."
+        },
+        {
+          "key": "reims-cazin",
+          "status": "number corrected",
+          "sources": [
+            "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+            "https://orthodoxie.com/annuaire/saints-apotres-pierre-et-paul-reims-211",
+            "https://espace-missionnaire-reims-ouest.org/ou-sommes-nous/"
+          ],
+          "reason": "Parent roster gives 21 rue Cazin, but premises owner and Orthodox directory place the Sainte-Geneviève crypt at 10 rue Cazin. No current Châlons worship schedule located."
+        },
+        {
+          "key": "troyes-aylmer",
+          "status": "different premises",
+          "sources": [
+            "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+            "https://orthodoxie.com/annuaire"
+          ],
+          "reason": "Orthodox directory originating from 2024 names the former Providence chapel but current Metropolitan French and Romanian copies name Saint-Bruno. Use current parent address and same named priest’s current public ministry phone."
+        },
+        {
+          "key": "unconfirmed-direct-websites",
+          "status": "withheld",
+          "sources": [
+            "https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm",
+            "https://www.mitropolia.eu/fr/site/169/"
+          ],
+          "reason": "Old direct parish URLs in Besançon, Grenoble and Metz could not be opened reliably in this pass. Nancy uses its working current parish website instead of the older Free.fr host."
+        }
+      ]
     }
   }
 }

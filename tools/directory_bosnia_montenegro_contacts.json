@@ -1,4 +1,54 @@
 {
+  "ba-sr-db-bratunac-church-municipality": {
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/vijest2475.html",
+      "https://www.companywall.ba/firma/srpska-pravoslavna-crkvena-opstina-bratunacka-u-bratuncu/MMx9Utseq",
+      "https://www.companywall.ba/firma/srpska-pravoslavna--crkvena-opstina-bratunacka--u-bratuncu/MMxBcu0A0"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "Svetog Save 151",
+      "75420 Bratunac",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 56 881 051"
+    ],
+    "contact_sources": [
+      "https://www.companywall.ba/firma/srpska-pravoslavna-crkvena-opstina-bratunacka-u-bratuncu/MMx9Utseq",
+      "https://www.mitropolijadabrobosanska.org/vijest3293.html"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-db-bratunac-first-parish": {
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/vijest2475.html",
+      "https://www.mitropolijadabrobosanska.org/vijest3208.html",
+      "https://www.mitropolijadabrobosanska.org/vijest3337.html"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-db-bratunac-second-parish": {
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/vijest2475.html",
+      "https://www.mitropolijadabrobosanska.org/vijest3212.html",
+      "https://www.mitropolijadabrobosanska.org/vijest3105.html"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-db-fakovici-parish": {
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/vijest3362.html",
+      "https://www.mitropolijadabrobosanska.org/vijest3363.html",
+      "https://www.companywall.ba/firma/srpska-pravoslavna-crkvena-opstina-u-fakovicima/MMxCrE16R"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "Fakovići bb",
+      "75420 Bratunac",
+      "Bosnia and Herzegovina"
+    ]
+  },
   "ba-sr-db-foca-deanery": {
     "sources": [
       "https://www.mitropolijadabrobosanska.org/vijest3199.html",
@@ -90,6 +140,40 @@
     ],
     "checked": "2026-12-16"
   },
+  "ba-sr-db-skelani-parish": {
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/vijest3360.html",
+      "https://www.mitropolijadabrobosanska.org/vijest3147.html",
+      "https://www.companywall.ba/firma/srpska-pravoslavna-crkvena-opstina-u-skelanima/MMx9WH5hD"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "Skelani bb",
+      "Skelani, Srebrenica",
+      "Bosnia and Herzegovina"
+    ]
+  },
+  "ba-sr-db-srebrenica-parish": {
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/vijest2475.html",
+      "https://www.mitropolijadabrobosanska.org/vijest3360.html",
+      "https://www.companywall.ba/firma/srpska-pravoslavna-crkvena-opstina--u-srebrenici/MMxIxkuvY"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "Vinogradište 5",
+      "75430 Srebrenica",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 65 796 357"
+    ],
+    "contact_sources": [
+      "https://www.companywall.ba/firma/srpska-pravoslavna-crkvena-opstina--u-srebrenici/MMxIxkuvY",
+      "https://www.mitropolijadabrobosanska.org/vijest3360.html"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "ba-sr-db-srebrenica-podrinje-deanery": {
     "sources": [
       "https://www.mitropolijadabrobosanska.org/vijest1461.html",
@@ -103,6 +187,14 @@
       "https://www.mitropolijadabrobosanska.org/vojkovici.html",
       "https://www.mitropolijadabrobosanska.org/vijest3185.html",
       "https://katera.news/lat/raspored-bozicnih-bogosluzenja-u-hramovima-u-istocnom-sarajevu-i-sarajevu-4"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-db-zlijebac-protection-theotokos": {
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/vijest3355.html",
+      "https://www.mitropolijadabrobosanska.org/vijest2595.html",
+      "https://www.mitropolijadabrobosanska.org/vijest2378.html"
     ],
     "checked": "2026-12-16"
   },

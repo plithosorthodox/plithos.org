@@ -420,6 +420,12 @@
           "current": "Holy Prophets Moses and Elijah Romanian Orthodox Parish in Svendborg"
         }
       }
+    },
+    "dk-macedonian-copenhagen": {
+      "producer": "Macedonian Orthodox Diocese of Europe",
+      "checked": "2026-12-16",
+      "source": "https://mpee.mk/category/k-o-p-e-n-x-a-g-e-n",
+      "site_held": "The domain listed in the public register did not answer."
     }
   }
 }

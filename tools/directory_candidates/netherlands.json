@@ -254,5 +254,13 @@
       "source": "https://sinaimonastery.com/st-catherine/index.php/en/description/shrines-dependencies",
       "result": "The official dependencies directory contains no Netherlands parish or dependency."
     }
-  ]
+  ],
+  "current_parish_review": {
+    "nl-macedonian-rossum": {
+      "producer": "Macedonian Orthodox Diocese of Europe",
+      "checked": "2026-12-16",
+      "source": "https://mpee.mk/category/utrext",
+      "address": "Public venue in Rossum. The church lists a separate postal address in Nieuwegein."
+    }
+  }
 }

@@ -6,14 +6,14 @@
   "checked": "2026-11-15",
   "method": "The Church of Albania's current 2026 organization page and current official diocesan reports control the published union. The organization page names fifteen current cathedrals and churches and seven current monastic houses. Current Fier material names another six active churches. Older construction and restoration galleries and isolated historical mentions were used for discovery but not treated as a complete current parish roster. Other canonical Churches' current structures were checked for separately administered bodies.",
   "published_summary": {
-    "al-apollonia-fier": 6,
-    "al-berat": 3,
-    "al-elbasan": 2,
-    "al-gjirokaster": 3,
-    "al-korce": 2,
-    "al-tirana-durres": 5,
+    "al-apollonia-fier": 7,
+    "al-berat": 14,
+    "al-elbasan": 3,
+    "al-gjirokaster": 12,
+    "al-korce": 12,
+    "al-tirana-durres": 6,
     "albania": 7,
-    "total": 28
+    "total": 61
   },
   "candidates": [
     {
@@ -140,6 +140,414 @@
         "streets": "Tirana Annunciation uses the street name given by the city with no number inferred from the archdiocese's former or current office address. The physical street for Durrës follows the named visitor church's current address without a building number. For those churches with only locality-level evidence, the locality is retained.",
         "skete": "Saint Anna Skete was already listed under the Church of Albania. The December 2026 report confirms continuing worship, but no additional street or direct phone was located."
       }
+    },
+    "albania-berat-korce-fier": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "policy": "Official Church authority and current worship or repeat use at a named, visitable venue. An official registry or heritage inventory can help locate an address without proving active use. General authorities, visitor attraction offices and shared institutions do not supply site-specific parish or monastery contacts.",
+      "scope": "Berat and Vlorë, Korçë including Devoll and Prespa, and Apollonia-Fier. Checks against current Albanian Orthodox authorities, prior packet, government visitor details and current reporting.",
+      "new_rows": [
+        {
+          "id": "al-zvernec-life-giving-spring",
+          "parent": "al-berat",
+          "sources": [
+            "https://orthodoxalbania.org/2026/2026/11/11/vizite-baritore-e-mitropolitit-asti-ne-enorite-e-vlores/",
+            "https://media.ngjallja.org/takim-shpirteror-i-mitropolitit-te-beratit-vlores-dhe-kanines-hiresise-se-tij-z-asti-me-besimtaret-orthodhokse-ne-kishen-burimi-jetedhenes-ne-fshatin-zvernec",
+            "https://citizens.al/wp-content/uploads/2026/06/VSM-Raport-Paraprak-05_09_2021.pdf#page=77"
+          ],
+          "decision": "November 2026 episcopal parish visit and Church radio report place the village worship church in Zvërnec. The planning appendix makes it distinct from the monastery on the island."
+        },
+        {
+          "id": "al-narte-kyriaki",
+          "parent": "al-berat",
+          "sources": [
+            "https://orthodoxalbania.org/2026/2026/11/11/vizite-baritore-e-mitropolitit-asti-ne-enorite-e-vlores/",
+            "https://citizens.al/wp-content/uploads/2026/06/VSM-Raport-Paraprak-05_09_2021.pdf#page=77"
+          ],
+          "decision": "November 2026 episcopal parish visit names Shën e Diela with the parish of Nartë, and the planning appendix places the dedicated building in the village."
+        },
+        {
+          "id": "al-bestrove-five-martyrs",
+          "parent": "al-berat",
+          "sources": [
+            "https://orthodoxalbania.org/2026/2026/11/11/vizite-baritore-e-mitropolitit-asti-ne-enorite-e-vlores/",
+            "https://orthodoxalbania.org/2026/wp-content/uploads/2020/11/GAZETA-Janar-2008.pdf#page=3"
+          ],
+          "decision": "November 2026 episcopal parish visit establishes current parish use. Older Church newspaper identifies the village site as Pesë Martirët."
+        },
+        {
+          "id": "al-poro-nicholas",
+          "parent": "al-berat",
+          "sources": [
+            "https://orthodoxalbania.org/2026/2026/11/11/vizite-baritore-e-mitropolitit-asti-ne-enorite-e-vlores/",
+            "https://citizens.al/wp-content/uploads/2026/06/VSM-Raport-Paraprak-05_09_2021.pdf#page=77",
+            "https://orthodoxalbania.org/2026/wp-content/uploads/2020/11/GAZETA-Janar-2008.pdf#page=3"
+          ],
+          "decision": "The recent parish report covers Poro and Dëllënjë together. Both the planning appendix and the Church newspaper locate its Saint Nicholas building at Poro."
+        },
+        {
+          "id": "al-novosele-resurrection",
+          "parent": "al-berat",
+          "sources": [
+            "https://orthodoxalbania.org/2026/2026/11/11/vizite-baritore-e-mitropolitit-asti-ne-enorite-e-vlores/",
+            "https://citizens.al/wp-content/uploads/2026/06/VSM-Raport-Paraprak-05_09_2021.pdf#page=77",
+            "https://orthodoxalbania.org/2026/wp-content/uploads/2020/11/GAZETA-Janar-2008.pdf#page=3"
+          ],
+          "decision": "The recent parish report groups Novoselë, Mifol and Skrofotinë. The planning appendix and 2008 Church newspaper identify Resurrection Church itself as Novoselë."
+        },
+        {
+          "id": "al-mekat-demetrius",
+          "parent": "al-berat",
+          "sources": [
+            "https://orthodoxalbania.org/2026/2026/11/11/vizite-baritore-e-mitropolitit-asti-ne-enorite-e-vlores/",
+            "https://orthodoxalbania.org/2026/wp-content/uploads/2020/11/GAZETA-Janar-2008.pdf#page=3"
+          ],
+          "decision": "The recent episcopal report identifies Saint Demetrius as one of two churches of the Mëkat and Beshisht parish. The official Church newspaper attributes Saint Demetrius to Mëkat."
+        },
+        {
+          "id": "al-beshisht-saviour",
+          "parent": "al-berat",
+          "sources": [
+            "https://orthodoxalbania.org/2026/2026/11/11/vizite-baritore-e-mitropolitit-asti-ne-enorite-e-vlores/",
+            "https://citizens.al/wp-content/uploads/2026/06/VSM-Raport-Paraprak-05_09_2021.pdf#page=77"
+          ],
+          "decision": "The recent episcopal report identifies Saint Sotiri as one of two churches of the Mëkat and Beshisht parish. The site in Beshisht is confirmed by the planning appendix."
+        },
+        {
+          "id": "al-selenice-athanasius",
+          "parent": "al-berat",
+          "sources": [
+            "https://orthodoxalbania.org/2026/2026/11/11/vizite-baritore-e-mitropolitit-asti-ne-enorite-e-vlores/",
+            "https://kryeministria.al/newsroom/legalizohet-kisha-e-shen-athanasit-ne-selenice/"
+          ],
+          "decision": "November 2026 episcopal parish visit and the accompanying Albanian government report distinguish Selenicë's distinct Church of Saint Athanasius from the Armen parish area it serves."
+        },
+        {
+          "id": "al-hocisht-nicholas",
+          "parent": "al-korce",
+          "sources": [
+            "https://orthodoxalbania.org/2026/2026/10/13/radio-ngjallja-presidenti-bajram-begaj-viziton-kishen-monumentale-te-shen-nikolles-ne-hocisht-te-devollit/",
+            "https://media.ngjallja.org/kremtimi-i-anargjendeve-te-shenjte-kozma-dhe-damian-liturgji-hyjnore-ne-hocisht-dhe-gradimi-i-protopresviterit-at-viktor-konomi"
+          ],
+          "decision": "July 2026 Divine Liturgy at the church, identified also in a separate October 2026 visit."
+        },
+        {
+          "id": "al-satrivac-cosmas-damian",
+          "parent": "al-korce",
+          "sources": [
+            "https://media.ngjallja.org/kremtimi-i-anargjendeve-te-shenjte-kozma-dhe-damian-liturgji-hyjnore-ne-hocisht-dhe-gradimi-i-protopresviterit-at-viktor-konomi"
+          ],
+          "decision": "The bishop's July 2026 blessing of water took place at the separately named Anargyroi Church in Satrivaç. The feast names the Holy Unmercenaries Cosmas and Damian."
+        },
+        {
+          "id": "al-korce-transfiguration",
+          "parent": "al-korce",
+          "sources": [
+            "https://orthodoxalbania.org/2026/2026/08/05/radio-ngjallja-kisha-e-shen-sotirit-korce-5-gusht-2026/",
+            "https://orthodoxalbania.org/2026/2026/08/30/radio-ngjallja-kisha-e-shen-sotirit-10-vjetori-i-fjetjes-se-at-dhimiter-veriga/",
+            "https://mapcarta.com/W896299664"
+          ],
+          "decision": "Two Church service reports confirm the Shën Sotirit venue in Korçë. One explicitly names the Transfiguration. No parish-controlled public site was confirmed."
+        },
+        {
+          "id": "al-shipske-dormition",
+          "parent": "al-korce",
+          "sources": [
+            "https://orthodoxalbania.org/2026/2026/08/13/radio-ngjallja-paraklisi-i-hyjlindeses-se-tereshenjte-mari-ne-kishen-e-fjetjes-se-hyjlindeses-mari-ne-shipske-1282026/",
+            "https://ugo.al/al/news/85654-mitropoliti-i-korces-kreu-paraklisin-e-hyjlindeses-ne-shipske"
+          ],
+          "decision": "August 2026 Church report names the place of the Paraklesis. It is distinct from the historic Saint George Church at Shipskë."
+        },
+        {
+          "id": "al-tudas-trinity",
+          "parent": "al-korce",
+          "sources": [
+            "https://media.ngjallja.org/mitropoliti-i-korces-hiresia-e-tij-z-anastas-drejtoi-liturgjine-hyjnore-ne-festen-e-shpirtit-te-shenjte-ne-kishen-e-shen-triadhes-ne-tudas",
+            "https://bashkiakorce.gov.al/2023/10/26/restaurohet-catia-e-kishes-se-shen-triadhes-ne-fshatin-tudas/"
+          ],
+          "decision": "Diocesan report documents the liturgy on the feast of the Holy Spirit. The Korçë municipality identifies the dedicated building at the north of the village."
+        },
+        {
+          "id": "al-pustec-archangel-michael",
+          "parent": "al-korce",
+          "sources": [
+            "https://religija.mk/makedontsite-vo-pustets-go-proslavija-patronot-na-tsrkvata-sv-arhangel-mihail-na-sluzhba-im-dojde-vladikata-od-korcha/",
+            "https://makedonium.net/?p=10228",
+            "https://kurir.mk/vesti/makedonija/makedoncite-vo-pustec-go-odbelezhaa-praznikot-na-nivniot-zashtitnik-sveti-arhangel-mihail/"
+          ],
+          "decision": "The Albanian Orthodox Metropolitan of Korçë celebrated Matins and Divine Liturgy in November 2026. The locally published address is the Goce Delchev square. Macedonian-language records in the area do not indicate jurisdiction outside the Church of Albania for this venue."
+        },
+        {
+          "id": "al-fier-metropolis-chapel",
+          "parent": "al-apollonia-fier",
+          "sources": [
+            "https://media.ngjallja.org/vepra-katekitike-e-muajit-nentor-2026-mitropolia-e-shenjte-e-apollonise-dhe-fierit"
+          ],
+          "decision": "A November 2026 Paraklesis, in the presence of Metropolitan Nikolla, identifies the chapel distinctly from Saint George Cathedral. The report does not publish a dedication, street address, or walk-in service schedule."
+        }
+      ],
+      "existing_updates": [
+        {
+          "id": "al-berat-demetrius-cathedral",
+          "address": [
+            "Rruga Rilindja",
+            "Berat, Albania"
+          ],
+          "sources": [
+            "https://orthodoxalbania.org/2026/organizimi-kishtar-kisha-orthodhokse-autoqefale-e-shqiperise-2026/",
+            "https://orthodoxalbania.org/2026/organizimi-kishtar-2026/",
+            "https://lovinalbania.com/attractions/berat-county/berat/saint-demetrius-cathedral-berat/"
+          ],
+          "decision": "Preserve current parish contact fields. This update changes visitor address and associated provenance only."
+        },
+        {
+          "id": "al-vlore-holy-theodores",
+          "address": [
+            "Lagjja 28 Nëntori",
+            "Rruga Jeronim De Rada",
+            "Vlorë, Albania"
+          ],
+          "sources": [
+            "https://orthodoxalbania.org/2026/organizimi-kishtar-kisha-orthodhokse-autoqefale-e-shqiperise-2026/",
+            "https://orthodoxalbania.org/2026/organizimi-kishtar-2026/",
+            "https://vlora.gov.al/wp-content/uploads/2025/06/4.c.Projektvendim-Per-dhenie-Titulli-Qytetar-Nderi-i-Vlores-Hiresia-e-tij-Kozma-Qirjo_compressed.pdf#page=4"
+          ],
+          "decision": "Preserve current parish contact fields. This update changes visitor address and associated provenance only."
+        },
+        {
+          "id": "al-lushnje-george",
+          "address": [
+            "Rruga Papa Ilia Zagali",
+            "Lushnjë, Albania"
+          ],
+          "sources": [
+            "https://orthodoxalbania.org/2026/organizimi-kishtar-kisha-orthodhokse-autoqefale-e-shqiperise-2026/",
+            "https://orthodoxalbania.org/2026/organizimi-kishtar-2026/",
+            "https://www.trip.com/travel-guide/attraction/lushnje/kisha-e-shn-gjergjit-dhe-e-premtes-n-lushnj-141389830"
+          ],
+          "decision": "Preserve current parish contact fields. This update changes visitor address and associated provenance only."
+        },
+        {
+          "id": "al-korce-resurrection-cathedral",
+          "address": [
+            "Bulevardi Republika",
+            "Korçë, Albania"
+          ],
+          "sources": [
+            "https://orthodoxalbania.org/2026/organizimi-kishtar-kisha-orthodhokse-autoqefale-e-shqiperise-2026/",
+            "https://orthodoxalbania.org/2026/organizimi-kishtar-2026/",
+            "https://lovinalbania.com/attractions/korce-county/korce/resurrection-of-christ-cathedral-korce/"
+          ],
+          "decision": "Preserve current parish contact fields. This update changes visitor address and associated provenance only."
+        },
+        {
+          "id": "al-pogradec-resurrection",
+          "address": [
+            "Rruga Reshit Çollaku 74",
+            "Pogradec, Albania"
+          ],
+          "sources": [
+            "https://orthodoxalbania.org/2026/organizimi-kishtar-kisha-orthodhokse-autoqefale-e-shqiperise-2026/",
+            "https://orthodoxalbania.org/2026/organizimi-kishtar-2026/",
+            "https://go2pogradec.al/atraksione/"
+          ],
+          "decision": "Preserve current parish contact fields. This update changes visitor address and associated provenance only."
+        }
+      ],
+      "authority_contact_candidates": {
+        "al-apollonia-fier": {
+          "phones": [
+            "+355 68 901 0120"
+          ],
+          "contact_sources": [
+            "https://orthodoxalbania.org/2026/organizimi-kishtar-2026/"
+          ],
+          "contact_checked": "2026-12-16",
+          "note": "Additional mobile listed beside existing landline for the diocesan seat. Add at the diocesan level only."
+        }
+      },
+      "hold": [
+        {
+          "places": [
+            "Mifol, Saint Spyridon",
+            "Dëllënjë, Saint Charalambos",
+            "Skrofotinë, Saint Paraskevi",
+            "Armen"
+          ],
+          "reason": "Current parish reporting groups their localities but identifies different current worship buildings. Own buildings or their current services were not individually reconfirmed.",
+          "sources": [
+            "https://citizens.al/wp-content/uploads/2026/06/VSM-Raport-Paraprak-05_09_2021.pdf#page=77",
+            "https://orthodoxalbania.org/2026/2026/11/11/vizite-baritore-e-mitropolitit-asti-ne-enorite-e-vlores/"
+          ]
+        },
+        {
+          "places": [
+            "Fier youth chapel access"
+          ],
+          "reason": "A current service verifies venue existence. Seek a published exact door and visitor schedule before asserting walk-in access.",
+          "sources": [
+            "https://media.ngjallja.org/vepra-katekitike-e-muajit-nentor-2026-mitropolia-e-shenjte-e-apollonise-dhe-fierit"
+          ]
+        },
+        {
+          "places": [
+            "Kolkondas, Saint Cosmas Monastery"
+          ],
+          "reason": "Current Church report confirms existing monastery activity and Kolkondas in Libofshë, but no monastery-owned public email, phone, website or street number was found.",
+          "sources": [
+            "https://media.ngjallja.org/manastiri-i-shen-kozmait-ne-kolkondas-dhe-historite-e-tij-nga-ilirjan-gjika",
+            "https://orthodoxalbania.org/2026/2026/08/24/radio-ngjallja-e-kremtja-e-shen-kozmait-24-gusht-2026/"
+          ]
+        },
+        {
+          "places": [
+            "Seman",
+            "Patos",
+            "Metaj",
+            "Mujalli",
+            "Verri",
+            "Marinëz",
+            "Roskovec",
+            "Sheqishtë, old Transfiguration Church",
+            "Vajkan, Saint Nicholas",
+            "Strumë, Saint George"
+          ],
+          "reason": "Pastoral reports, older church construction galleries or older feasts provide leads. Current activity evidence did not place worship in each named physical venue. Mujalli annual summer vespers is at the riverside cross in earlier first-party coverage, a separate location from the existing Kolkondas monastery.",
+          "sources": [
+            "https://orthodoxalbania.org/2026/2026/04/02/radio-ngjallja-vepra-katekitike-e-mitropolise-se-apollonise-dhe-fierit-ne-muajin-mars-2026/",
+            "https://orthodoxalbania.org/2026/2013/04/13/fier/",
+            "https://orthodoxalbania.org/2026/2023/08/25/u-kremtua-shen-kozmai-ne-manastirin-e-kolkondasit/"
+          ]
+        }
+      ]
+    },
+    "albania-berat-korce-fier-supplement": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "policy": "Official Church authority and current worship or repeat use at a named, visitable venue. An official registry or heritage inventory can help locate an address without proving active use. General authorities, visitor attraction offices and shared institutions do not supply site-specific parish or monastery contacts.",
+      "scope": "Second increment from August feast reporting, October national camp roster and Prespa festival reporting.",
+      "new_rows": [
+        {
+          "id": "al-zvernec-dormition-monastery",
+          "parent": "al-berat",
+          "sources": [
+            "https://orthodoxalbania.org/2026/2026/10/25/radio-ngjallja-takim-me-stafet-e-kampeve-te-kishes-orthodhokse/",
+            "https://akt.gov.al/kulture/manastiri-i-zvernecit/",
+            "https://akt.gov.al/wp-content/uploads/2019/06/MONUMENTS-AND-PLACES-OF-CULTS-compressed.pdf#page=4"
+          ],
+          "decision": "The Church names the monastery as a 2026 camp venue. The national tourism site documents the public visitor bridge, island site and established annual mid-August pilgrimage."
+        },
+        {
+          "id": "al-kozare-dormition",
+          "parent": "al-berat",
+          "sources": [
+            "https://orthodoxalbania.org/2026/2026/08/14/radio-ngjallja-fjetja-e-hyjlindeses-mari-pashka-e-gushtit-drita-e-shpreses-dhe-e-jetes-se-perjetshme/",
+            "https://ugo.al/al/news/85677-kisha-e-shqiperise-kremton-fjetjen-e-hyjlindeses-mari"
+          ],
+          "decision": "First-party Church schedule and an independent feast recap confirm the 2026 service led by Metropolitan Asti at the specifically named Kozarë church."
+        },
+        {
+          "id": "al-berat-kala-dormition",
+          "parent": "al-berat",
+          "sources": [
+            "https://ugo.al/al/news/85677-kisha-e-shqiperise-kremton-fjetjen-e-hyjlindeses-mari",
+            "https://iktk.gov.al/site/wp-content/uploads/2024/10/10.-Monumentet_-Qarku-Berat-1.pdf"
+          ],
+          "decision": "A named priest conducted Orthodox services here on August 15, 2026. The cultural ministry inventory corroborates location in the castle. The church is within the complex used by the Onufri Iconography Museum. The evidence establishes feast-day worship and does not assert weekly services."
+        },
+        {
+          "id": "al-boboshtice-dormition-monastery",
+          "parent": "al-korce",
+          "sources": [
+            "https://orthodoxalbania.org/2026/2026/08/14/radio-ngjallja-fjetja-e-hyjlindeses-mari-pashka-e-gushtit-drita-e-shpreses-dhe-e-jetes-se-perjetshme/",
+            "https://orthodoxalbania.org/2026/2026/10/25/radio-ngjallja-takim-me-stafet-e-kampeve-te-kishes-orthodhokse/",
+            "https://orthodoxalbania.org/2026/2025/08/15/mbi-te-kremten-e-fjetjes-se-hyjlindeses-mari-nga-kryepiskopi-joan-manastiri-i-fjetjes-se-hyjlindeses-mari-boboshtice-korce-15-08-2025-video/"
+          ],
+          "decision": "2026 diocesan camp and Dormition Liturgy sources, plus the Church's 2025 feast sermon by the archbishop, establish repeated worship."
+        },
+        {
+          "id": "al-voskopoje-john-forerunner-monastery",
+          "parent": "al-korce",
+          "sources": [
+            "https://orthodoxalbania.org/2026/2026/10/25/radio-ngjallja-takim-me-stafet-e-kampeve-te-kishes-orthodhokse/",
+            "https://orthodoxalbania.org/2026/1991/09/13/katekizmi-i-krishtere-orthodhoks/"
+          ],
+          "decision": "The Church documents current 2026 use and established recurring religious camps at the specifically named monastery. No current resident monastic community or visiting hours were established."
+        },
+        {
+          "id": "al-tuminec-marina-monastery",
+          "parent": "al-korce",
+          "sources": [
+            "https://makedonium.net/?p=9746",
+            "https://bashkiapustec.gov.al/mk/vendet-per-tu-vizituar/",
+            "https://mkd.mk/makedonija/mitropolitite-petar-od-mpc-i-jovan-od-korchanskata-mitropolija-zaedno-kje-bogosluzhbat-vo-crkvata-vo-pustec/"
+          ],
+          "decision": "Vespers and Liturgy in July 2026 with the same parish clergy named by the Metropolitan of Korçë in Pustec. The civil authority lists the visitor site as Tuminec/Kallamas. Earlier reporting records the Metropolitan of Korçë blessing work at the monastery."
+        },
+        {
+          "id": "al-pogradec-dormition",
+          "parent": "al-korce",
+          "sources": [
+            "https://orthodoxalbania.org/2026/2023/08/16/u-festua-ne-te-gjithe-vendin-e-kremtja-e-madhe-e-fjetjes-se-hyjlindeses/",
+            "https://go2pogradec.al/atraksione/"
+          ],
+          "decision": "Parish feast liturgy separately documented by the Church in 2023. Current municipal visitor directory identifies the building and precise street number, separate from Resurrection Church."
+        },
+        {
+          "id": "al-krioner-dormition",
+          "parent": "al-gjirokaster",
+          "sources": [
+            "https://orthodoxalbania.org/2026/2026/08/14/radio-ngjallja-fjetja-e-hyjlindeses-mari-pashka-e-gushtit-drita-e-shpreses-dhe-e-jetes-se-perjetshme/",
+            "https://ugo.al/al/news/85677-kisha-e-shqiperise-kremton-fjetjen-e-hyjlindeses-mari"
+          ],
+          "decision": "The 2026 national Church schedule names the church and the Metropolitan of Gjirokastër as celebrant. Independent coverage corroborates the local feast."
+        }
+      ],
+      "existing_updates": [
+        {
+          "id": "al-pojan-dormition",
+          "sources": [
+            "https://orthodoxalbania.org/2026/2026/08/17/radio-ngjallja-e-kremtja-e-fjetjes-se-hyjlindeses-mari-mitropolia-e-shenjte-e-apollonise-dhe-fierit-2495/",
+            "https://orthodoxalbania.org/2026/2013/04/13/fier/",
+            "https://meki.gov.al/wp-content/uploads/2023/08/apollonia_shqip_per_email.pdf#page=2"
+          ],
+          "decision": "Keep existing stable ID for the former church listing. First-party 2026 diocesan recap places the actual service in the Dormition monastery at Pojan. The Church's old gallery equates Apolloni/Pojan and the Albanian government visitor guide confirms the address within the archaeological park. Do not use the park administration's email, phone, or website as monastery contacts."
+        }
+      ],
+      "hold": [
+        {
+          "places": [
+            "Mali Grad Island, Nativity of the Theotokos Church",
+            "Tuminec, Saint Mary cave church"
+          ],
+          "reason": "Distinct documented visitor sites. Current news suggests an annual feast at Mali Grad, but an explicitly named current celebrant and Albanian Church authority for that venue were not established. The Tuminec cave site is distinct from Saint Marina Monastery and lacks corresponding current reports.",
+          "sources": [
+            "https://bashkiapustec.gov.al/mk/vendet-per-tu-vizituar/",
+            "https://macedonianewspaper.com/files/uploads/October%2C%202025.pdf#page=27"
+          ]
+        },
+        {
+          "places": [
+            "Shipskë, Saint George Church",
+            "Dardhë, Saint George Church"
+          ],
+          "reason": "Historic Orthodox buildings are well identified. Current 2026 worship evidence found for Shipskë applies instead to the Dormition church.",
+          "sources": [
+            "https://akt.gov.al/wp-content/uploads/2019/06/MONUMENTS-AND-PLACES-OF-CULTS-compressed.pdf#page=6",
+            "https://orthodoxalbania.org/2026/2026/08/13/radio-ngjallja-paraklisi-i-hyjlindeses-se-tereshenjte-mari-ne-kishen-e-fjetjes-se-hyjlindeses-mari-ne-shipske-1282026/"
+          ]
+        },
+        {
+          "places": [
+            "Kozarë, Annunciation Church"
+          ],
+          "reason": "Historic Annunciation dedication may be a separate building. Current first-party service is specifically called the Dormition. No current equivalency or separate active service verified.",
+          "sources": [
+            "https://www.academia.edu/39529446/ANDREA_LLUKANI_NDIHMESA_E_THEOFAN_POP%C3%8BS_P%C3%8BR_SHP%C3%8BTIMIN_E_MBISHKRIMEVE_DHE_OBJEKTEVE_LITURGJIKE_KISHTARE_Monografi",
+            "https://orthodoxalbania.org/2026/2026/08/14/radio-ngjallja-fjetja-e-hyjlindeses-mari-pashka-e-gushtit-drita-e-shpreses-dhe-e-jetes-se-perjetshme/"
+          ]
+        }
+      ]
     }
   }
 }

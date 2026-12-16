@@ -1,0 +1,29 @@
+{
+  "nl-macedonian-rossum-saint-stephen": {
+    "checked": "2026-12-16",
+    "phones": [
+      "+31 30 294 2182",
+      "+31 6 1533 4644"
+    ],
+    "emails": [
+      "Utrecht@mpee.mk",
+      "o.zaharij@mpee.mk"
+    ],
+    "contact_sources": [
+      "https://mpee.mk/category/utrext"
+    ],
+    "contact_checked": "2026-12-16",
+    "sources": [
+      "https://mpee.mk/category/utrext",
+      "https://www.svetistefan.nl/nl/contact/",
+      "https://mpee.mk/category/zapadno-evropsko-namesnistvo"
+    ],
+    "address": [
+      "H.C. de Jonghweg 2",
+      "5328 JD Rossum"
+    ],
+    "address_source": "https://www.svetistefan.nl/nl/contact/",
+    "locality": "Rossum",
+    "site": "https://www.svetistefan.nl/nl/"
+  }
+}

@@ -17,7 +17,16 @@
     "contact_sources": [
       "https://orthodoxalbania.org/2026/organizimi-kishtar-2026/"
     ],
-    "contact_checked": "2026-12-16"
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Rruga Rilindja",
+      "Berat, Albania"
+    ],
+    "sources": [
+      "https://orthodoxalbania.org/2026/organizimi-kishtar-kisha-orthodhokse-autoqefale-e-shqiperise-2026/",
+      "https://orthodoxalbania.org/2026/organizimi-kishtar-2026/",
+      "https://lovinalbania.com/attractions/berat-county/berat/saint-demetrius-cathedral-berat/"
+    ]
   },
   "al-durres-paul-astius": {
     "checked": "2026-12-16",
@@ -86,7 +95,16 @@
     "contact_sources": [
       "https://orthodoxalbania.org/2026/organizimi-kishtar-2026/"
     ],
-    "contact_checked": "2026-12-16"
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Bulevardi Republika",
+      "Korçë, Albania"
+    ],
+    "sources": [
+      "https://orthodoxalbania.org/2026/organizimi-kishtar-kisha-orthodhokse-autoqefale-e-shqiperise-2026/",
+      "https://orthodoxalbania.org/2026/organizimi-kishtar-2026/",
+      "https://lovinalbania.com/attractions/korce-county/korce/resurrection-of-christ-cathedral-korce/"
+    ]
   },
   "al-lushnje-george": {
     "checked": "2026-12-16",
@@ -96,7 +114,16 @@
     "contact_sources": [
       "https://orthodoxalbania.org/2026/organizimi-kishtar-2026/"
     ],
-    "contact_checked": "2026-12-16"
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Rruga Papa Ilia Zagali",
+      "Lushnjë, Albania"
+    ],
+    "sources": [
+      "https://orthodoxalbania.org/2026/organizimi-kishtar-kisha-orthodhokse-autoqefale-e-shqiperise-2026/",
+      "https://orthodoxalbania.org/2026/organizimi-kishtar-2026/",
+      "https://www.trip.com/travel-guide/attraction/lushnje/kisha-e-shn-gjergjit-dhe-e-premtes-n-lushnj-141389830"
+    ]
   },
   "al-pogradec-resurrection": {
     "checked": "2026-12-16",
@@ -106,7 +133,32 @@
     "contact_sources": [
       "https://orthodoxalbania.org/2026/organizimi-kishtar-2026/"
     ],
-    "contact_checked": "2026-12-16"
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Rruga Reshit Çollaku 74",
+      "Pogradec, Albania"
+    ],
+    "sources": [
+      "https://orthodoxalbania.org/2026/organizimi-kishtar-kisha-orthodhokse-autoqefale-e-shqiperise-2026/",
+      "https://orthodoxalbania.org/2026/organizimi-kishtar-2026/",
+      "https://go2pogradec.al/atraksione/"
+    ]
+  },
+  "al-pojan-dormition": {
+    "checked": "2026-12-16",
+    "kind": "monastery",
+    "rank": "Monastery",
+    "name": "Dormition of the Theotokos Monastery in Apollonia",
+    "local": "Manastiri i Fjetjes së Hyjlindëses Mari, Apolloni/Pojan",
+    "address": [
+      "Parku Arkeologjik i Apolonisë",
+      "Pojan, Fier, Albania"
+    ],
+    "sources": [
+      "https://orthodoxalbania.org/2026/2026/08/17/radio-ngjallja-e-kremtja-e-fjetjes-se-hyjlindeses-mari-mitropolia-e-shenjte-e-apollonise-dhe-fierit-2495/",
+      "https://orthodoxalbania.org/2026/2013/04/13/fier/",
+      "https://meki.gov.al/wp-content/uploads/2023/08/apollonia_shqip_per_email.pdf#page=2"
+    ]
   },
   "al-sarande-charalambos": {
     "checked": "2026-12-16",
@@ -191,6 +243,16 @@
     "contact_sources": [
       "https://orthodoxalbania.org/2026/organizimi-kishtar-2026/"
     ],
-    "contact_checked": "2026-12-16"
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Lagjja 28 Nëntori",
+      "Rruga Jeronim De Rada",
+      "Vlorë, Albania"
+    ],
+    "sources": [
+      "https://orthodoxalbania.org/2026/organizimi-kishtar-kisha-orthodhokse-autoqefale-e-shqiperise-2026/",
+      "https://orthodoxalbania.org/2026/organizimi-kishtar-2026/",
+      "https://vlora.gov.al/wp-content/uploads/2025/06/4.c.Projektvendim-Per-dhenie-Titulli-Qytetar-Nderi-i-Vlores-Hiresia-e-tij-Kozma-Qirjo_compressed.pdf#page=4"
+    ]
   }
 }

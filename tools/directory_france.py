@@ -598,7 +598,7 @@ EXPECTED = {
     "ep-france": 59,
     "ep-ukrainian-western-europe": 1,
     "mk-europe": 1,
-    "ro-western-europe": 120,
+    "ro-western-europe": 121,
     "ru-archdiocese-western-europe": 47,
     "ru-great-britain-and-western-europe-rocor": 13,
     "ru-korsun": 38,
@@ -821,6 +821,29 @@ ROWS['ro-western-europe'][0:0] = [
          'https://www.lafranceorthodoxe.fr/index.php/ro/contact'],
     },
 ]
+
+ROWS['ro-western-europe'].extend([
+    {
+        'id': 'fr-ro-saint-germain-laval-saint-panteleimon-verrieres',
+        'parent': 'fr-ro-montbrison-paroisse-du-saint-et-glorieux-martyr-panteleimon-27',
+        'kind': 'parish',
+        'rank': 'Worship site',
+        'name': 'Saint Panteleimon Parish at the Chapel of Verrières',
+        'local': 'Paroisse Saint-Pantéléimon à la Chapelle de Verrières',
+        'seat': 'Saint-Germain-Laval',
+        'locality': 'Saint-Germain-Laval',
+        'country': 'FR',
+        'site': 'https://paroisseorthodoxemontbrison.weebly.com/',
+        'sources': ['https://paroisseorthodoxemontbrison.weebly.com/',
+         'https://paroisseorthodoxemontbrison.weebly.com/adresse.html',
+         'https://www.mitropolia.eu/fr/site/184/paroisses-de-france-andorre-et-domtom.htm'],
+        'checked': '2026-12-16',
+        'address': ['Chapelle de la Commanderie de Verrières',
+         'Hameau de Verrières',
+         '42260 Saint-Germain-Laval'],
+        'address_source': 'https://paroisseorthodoxemontbrison.weebly.com/adresse.html',
+    },
+])
 
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_france_contacts.json").read_text(encoding="utf-8"))

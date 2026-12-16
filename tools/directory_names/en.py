@@ -4687,3 +4687,18 @@ SEATS.update({place: place for place in (
     "Toplica (Jezero), Srebrenica",
     "Žlijebac, Bratunac",
 )})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Cikote, Vlasenica",
+    "Derventa, Milići",
+    "Džimrije, Han Pijesak",
+    "Han Pijesak",
+    "Jeremići, Milići",
+    "Koprivno, Milići",
+    "Milići",
+    "Olovo",
+    "Saint-Germain-Laval",
+    "Vlasenica",
+    "Vukšić Polje, Milići",
+)})

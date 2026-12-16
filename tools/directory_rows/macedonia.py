@@ -303,6 +303,7 @@ EUROPE_DEANERY_PARENTS = {
     'de-mk-macedonian-orthodox-church-community-in-laatzen-hannover': 'mk-europe-west-deanery',
     'gb-eng-mk-london-archangel-michael': 'mk-europe-west-deanery',
     'fr-mk-paris-cyril-methodius': 'mk-europe-west-deanery',
+    'nl-macedonian-rossum-saint-stephen': 'mk-europe-west-deanery',
     # mk-europe-central-deanery
     'de-mk-macedonian-orthodox-church-community-in-munich': 'mk-europe-central-deanery',
     'de-mk-macedonian-orthodox-church-community-in-stuttgart': 'mk-europe-central-deanery',

@@ -17,6 +17,34 @@
     ],
     "contact_checked": "2026-12-16"
   },
+  "dk-macedonian-copenhagen-saint-clement": {
+    "checked": "2026-12-16",
+    "phones": [
+      "+45 40 31 10 68",
+      "+46 40 19 28 02",
+      "+46 70 460 43 64"
+    ],
+    "emails": [
+      "Kopenhagen@mpee.mk",
+      "kontakt@mpckopenhagen.dk"
+    ],
+    "contact_sources": [
+      "https://mpee.mk/category/k-o-p-e-n-x-a-g-e-n"
+    ],
+    "contact_checked": "2026-12-16",
+    "sources": [
+      "https://mpee.mk/category/k-o-p-e-n-x-a-g-e-n",
+      "https://www.mariendalkirke.dk/",
+      "https://ownr.dk/companies/public-profile/35597344"
+    ],
+    "address": [
+      "Mariendals Kirke",
+      "Nitivej 17",
+      "2000 Frederiksberg"
+    ],
+    "address_source": "https://www.mariendalkirke.dk/",
+    "locality": "Frederiksberg"
+  },
   "dk-ro-aabenraa-nursing-theotokos": {
     "checked": "2026-12-16",
     "contact_checked": "2026-12-16",

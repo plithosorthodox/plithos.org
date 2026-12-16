@@ -270,6 +270,12 @@
           ]
         }
       ]
+    },
+    "be-macedonian-brussels": {
+      "producer": "Macedonian Orthodox Diocese of Europe",
+      "checked": "2026-12-16",
+      "source": "https://mpee.mk/category/b-r-i-s-e-l",
+      "address_held": "The diocesan contact page lists Avenue des Saisons 57 in Ixelles. No worship at that address is documented."
     }
   }
 }

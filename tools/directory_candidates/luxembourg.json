@@ -168,5 +168,13 @@
       "result": "no Luxembourg body among the official dependencies",
       "source": "https://sinaimonastery.com/st-catherine/index.php/en/description/shrines-dependencies"
     }
-  ]
+  ],
+  "current_parish_review": {
+    "lu-macedonian-community": {
+      "producer": "Macedonian Orthodox Diocese of Europe",
+      "checked": "2026-12-16",
+      "source": "https://mpee.mk/category/luxemburg-2",
+      "address_held": "Rue de Cessange is the association registration address. A worship venue needs confirmation."
+    }
+  }
 }
