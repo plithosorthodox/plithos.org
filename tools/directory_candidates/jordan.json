@@ -8,7 +8,7 @@
     "russia": 1,
     "parish_and_shrine_bodies": 36,
     "monastic_bodies": 11,
-    "contact_bearing_bodies": 3,
+    "contact_bearing_bodies": 40,
     "body_owned_websites": 2,
     "total": 47
   },
@@ -115,5 +115,39 @@
         "https://orthodoxjordan.org/%D8%A7%D9%84%D9%83%D9%86%D8%A7%D8%A6%D8%B3/"
       ]
     }
-  ]
+  ],
+  "current_parish_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "country": "JO",
+    "reviewed_existing": 47,
+    "updates": 39,
+    "new_rows": 0,
+    "scope": "Current Jerusalem Patriarchate East Bank roster, with contacts cross-checked against its 2026 Arabic yearbook. Physical street pass only for Madaba within this packet.",
+    "sources": [
+      "https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf",
+      "https://en.jerusalem-patriarchate.info/administrative-structure/churches-in-the-east-bank-jordan/",
+      "https://stgeorge-madaba.church/"
+    ],
+    "shared_role_assignments": {
+      "Fuheis and Mahis": "2026 yearbook page 171 names four venues under the Fuheis heading before publishing their shared presiding priest's phone.",
+      "Salt": "2026 yearbook page 171 names three venues under Salt before publishing their shared presiding priest's phone.",
+      "Ajloun and Listib": "2026 yearbook pages 173-174 names the monastery, Church of the Holy Spirit and Listib shrine before listing the common on-duty priest's phone. Anjara and Wahadneh have separate entries and numbers.",
+      "Jerash and Souf": "2026 yearbook pages 174-175 names both sites within Jerash before listing the common on-duty priest. The separate Dibin venues do not appear under this shared assignment.",
+      "Hanina": "2026 yearbook page 175 lists Hanina and the St George Map Church under Madaba and names the president of the pair. This uses his role number, distinct from the St George direct visitor line.",
+      "Ader and Hamoud": "2026 yearbook page 176 explicitly repeats the same assigned priest and number beneath each Saint George church. This does not establish the contact for Ader's distinct Prophet Elias site.",
+      "Swaifyeh Presentation": "2026 yearbook page 168 assigns Archimandrite Christophoros Haddad to the cathedral. It misprints the country code for that one line. The same named cleric and local number are correctly published for his other assignment on page 171. The secondary phone is listed directly and correctly under the cathedral.",
+      "Madaba Map Church": "The church publishes Peace Square on King Talal Street on its site in the Arabic and Greek footer columns. The old P.O. Box is superseded for visiting. Its own website is the sole listed email. The 2026 yearbook and English jurisdiction roster independently give the same landline."
+    },
+    "held": {
+      "jo-amman-swaifyeh-saint-nectarios": "Named in the local Church roster. The yearbook discusses its organisations but prints no separate contact.",
+      "jo-ader-prophet-elias": "No separate 2026 number. The already listed Saint George contact has a distinct assignment.",
+      "jo-dibin-three-hierarchs": "No separate 2026 number.",
+      "jo-dibin-life-giving-spring-monastery": "No separate 2026 number.",
+      "jo-al-maghtas-theophany-monastery": "No separate 2026 phone in Jordan yearbook. National site operator contact would not be a monastic contact.",
+      "jo-taybeh-saint-george-shrine": "Printed 2026 shrine list without a phone.",
+      "jo-kufran-saint-george-shrine": "Printed 2026 shrine list without a phone.",
+      "jo-ru-baptism-site-metochion": "Russian Orthodox jurisdiction, outside the Greek Orthodox East Bank yearbook. Existing independent data remain."
+    }
+  }
 }

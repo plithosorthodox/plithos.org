@@ -4270,7 +4270,23 @@ SAMTAVISI_ROWS = [{'id': 'ge-samtavisi-samtavisi-ascension-cathedral',
   'address': ['სოფელი ოკამი', 'კასპის მუნიციპალიტეტი', 'Georgia'],
   'address_source': 'https://mapcarta.com/ka/W1445624328'}]
 SAMTAVISI_RANKS = {'Cathedral': 2, 'Church': 10, 'Monastery': 1}
+NIKOZI_ROWS = [{'id': 'ge-nikozi-zemo-nikozi-ascension-cathedral',
+  'parent': 'ge-nikozi',
+  'country': 'GE',
+  'kind': 'parish',
+  'rank': 'Cathedral',
+  'seat': 'Zemo Nikozi',
+  'name': 'Ascension of the Saviour Cathedral in Zemo Nikozi',
+  'local': 'ზემო ნიქოზის მაცხოვრის ამაღლების სახელობის საკათედრო ტაძარი',
+  'checked': '2026-12-16',
+  'sources': ['https://1tv.ge/video/sadghesaswaulo-ghvtismsakhureba/',
+              'https://madloba.info/ka/region-shida-kartli/churches/nikozi-ghvtaeba-cathedral/',
+              'https://georgia.travel/ka/%E1%83%A1%E1%83%9D%E1%83%A4%E1%83%9A%E1%83%94%E1%83%91%E1%83%98/%E1%83%9C%E1%83%98%E1%83%A5%E1%83%9D%E1%83%96%E1%83%98'],
+  'address': ['სოფელ ზემო ნიქოზის ცენტრში', 'გორის მუნიციპალიტეტი', 'Georgia'],
+  'address_source': 'https://georgia.travel/ka/%E1%83%A1%E1%83%9D%E1%83%A4%E1%83%9A%E1%83%94%E1%83%91%E1%83%98/%E1%83%9C%E1%83%98%E1%83%A5%E1%83%9D%E1%83%96%E1%83%98'}]
+NIKOZI_RANKS = {'Cathedral': 1}
 EPARCHY_ROWS = {
+    "ge-nikozi": (NIKOZI_ROWS, NIKOZI_RANKS),
     "ge-samtavisi": (SAMTAVISI_ROWS, SAMTAVISI_RANKS),
     "ge-surami": (SURAMI_ROWS, SURAMI_RANKS),
     "ge-gori": (GORI_ROWS, GORI_RANKS),

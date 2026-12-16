@@ -7,7 +7,7 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 539,
+    "total": 540,
     "contacts": 0,
     "ge-zugdidi": 50,
     "ge-poti": 13,
@@ -24,7 +24,8 @@
     "ge-dmanisi": 8,
     "ge-gori": 29,
     "ge-surami": 23,
-    "ge-samtavisi": 13
+    "ge-samtavisi": 13,
+    "ge-nikozi": 1
   },
   "candidates": [
     {
@@ -1553,6 +1554,76 @@
             "https://georgianencyclopedia.ge/ka/pdf-export/16272#page=1"
           ],
           "reason": "Two historical active churches of the same dedication plus several similarly named ruins. Recent clergy, access or worship patterns require corroboration."
+        }
+      ]
+    },
+    "ge-nikozi": {
+      "v": 1,
+      "country": "GE",
+      "country_name": "Georgia",
+      "checked": "2026-12-16",
+      "parent": "ge-nikozi",
+      "packets": [
+        {
+          "name": "ge-nikozi-first-ready.json",
+          "new_rows": 1,
+          "existing_updates": 1
+        }
+      ],
+      "authority": [
+        "https://patriarchate.ge/eparchs/58",
+        "https://patriarchate.ge/sinodi/members/all",
+        "https://patriarchate.ge/news/3453",
+        "https://orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+        "https://mematiane.ge/product-details.php?id=2082"
+      ],
+      "notes": [
+        "The canonical jurisdiction uses the existing ge-nikozi parent. Main public operating cathedral is in the village of Zemo Nikozi. The published episcopal address Nikozi 1417 at the cathedral matches the 2026 documented presence. There is no supported current independently published role phone or eparchy email found. The patriarchate footer email is national and the separate Nikozi Festival email is event-specific.",
+        "Ghvtaeba is a local name for the Cathedral of the Ascension. The Saint Razhden men's monastery is attached to the same complex, as supported by the church bulletin naming cathedral by Saint Razhden, the National Tourist Authority site plan, and the organizer's diocesan history. One venue row avoids double counting.",
+        "The cathedral is on the Georgian-administered side. No route through controlled areas was assumed and no access implication was added to older churches or monasteries elsewhere in the diocese."
+      ],
+      "withheld": [
+        {
+          "name": "Zemo Nikozi Church of the Archangels",
+          "sources": [
+            "https://madloba.info/en/region-shida-kartli/churches/nikozi-archangels-church/",
+            "https://georgia.travel/ka/%E1%83%A1%E1%83%9D%E1%83%A4%E1%83%9A%E1%83%94%E1%83%91%E1%83%98/%E1%83%9C%E1%83%98%E1%83%A5%E1%83%9D%E1%83%96%E1%83%98"
+          ],
+          "reason": "Distinct historic nave roughly 150 steps from the cathedral, but current separate worship has not been demonstrated."
+        },
+        {
+          "name": "Kvemo Nikozi Saint George and Kviratskhoveli",
+          "sources": [
+            "https://www.qartli.ge/ir/component/content/article/5-news/6992-tsmindagiorgis33tadzarigorisraionshi",
+            "https://georgia.travel/ka/%E1%83%A1%E1%83%9D%E1%83%A4%E1%83%9A%E1%83%94%E1%83%91%E1%83%98/%E1%83%9C%E1%83%98%E1%83%A5%E1%83%9D%E1%83%96%E1%83%98"
+          ],
+          "reason": "Official visitor coverage shows locations, with no current service documentation for either."
+        },
+        {
+          "name": "Kvemo Khviti Dormition",
+          "sources": [
+            "https://www.allgeo.org/index.php/ka/1553-xx-xxi-4"
+          ],
+          "reason": "Sources place the church in the older combined or municipal scope; contemporary status and eparchy placement across the Gori/Nikozi parish border require confirmation."
+        },
+        {
+          "name": "Avlevi Dormition Monastery",
+          "sources": [
+            "https://www.qartli.ge/ge/akhali-ambebi/article/10221-niqozshisashobaoliturgiameufeisaiasgareshechatarda",
+            "https://www.mematiane.ge/product-details.php?id=15120",
+            "https://mematiane.ge/eparchy.php?id=130"
+          ],
+          "reason": "Sources disagree on or describe differing affiliations and dedications around Avlevi. A more recent consecration report for a Dormition church names the Ruisi/Urbnisi bishop. Confirm whether one or two venues and current canonical placement before publication."
+        },
+        {
+          "name": "Saba Monastery in Sabatsminda, Akhalgori Theotokos convent, Ikoti Saint Alexios convent, Kurta Trinity, Largvisi Saint Theodore, Avnevi Nativity and Alevis Sameba",
+          "sources": [
+            "https://www.orthodoxy.ge/tsnobarebi/monastrebi.htm",
+            "https://www.allgeo.org/index.php/ka/1553-xx-xxi-4",
+            "https://1tv.ge/video/sadghesaswaulo-ghvtismsakhureba/",
+            "https://www.mematiane.ge/subproduct-details.php?id=28862"
+          ],
+          "reason": "Historic canonical associations are documented. Current recurring activity and routine lawful public access were not verified, with direct examples of clergy being barred from return. Future research candidate group only."
         }
       ]
     }

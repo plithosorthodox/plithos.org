@@ -711,6 +711,15 @@ def build():
         row_ids.add(row_id)
         countries[parent].add(row["country"])
     pacific_branch[:0] = [dict(row) for row in PACIFIC_ROCOR_ROWS]
+    # Bučje belongs to a Pljevlja parish, although the village is in Serbia.
+    milesevo = payloads["sr-milesevo"]["rows"]
+    indexed_milesevo = {row["id"]: row for row in milesevo}
+    bucje = indexed_milesevo["rs-sr-mil-church-hram-vaznesenja-gospodnjeg-bucje"]
+    bucje["parent"] = indexed_milesevo[
+        "me-sr-mil-parish-prva-parohija-pri-hramu-sv-velikomucenika-georgija"
+    ]["id"]
+    milesevo.remove(bucje)
+    milesevo.append(bucje)
     for parent, payload in payloads.items():
         scope = sorted(countries[parent])
         if len(scope) == 1:
@@ -718,9 +727,9 @@ def build():
         else:
             payload["countries"] = scope
     row_count = sum(len(p["rows"]) for p in payloads.values())
-    if len(payloads) != 504 or row_count != 40705:
+    if len(payloads) != 505 or row_count != 40718:
         raise ValueError(
-            "combined country branches must publish 504 parents and 40705 "
+            "combined country branches must publish 505 parents and 40718 "
             "rows, got %d parents and %d rows" %
             (len(payloads), row_count))
     return dict(sorted(payloads.items()))

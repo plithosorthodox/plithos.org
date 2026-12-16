@@ -16219,6 +16219,58 @@
       "+382 68 760 518"
     ]
   },
+  "me-sr-zah-church-crkva-preobrazenja-gospodnjeg-u-sutorini": {
+    "name": "Transfiguration of the Lord Church",
+    "seat": "Sutorina, Herceg Novi",
+    "parent": "me-sr-zah-parish-srpska-pravoslavna-parohija-sutorinsko-krusevicka-u-sutorini",
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/proba-za-parohije-kategorije/",
+      "https://eparhija-zahumskohercegovacka.org/arhijerejska-liturgija-u-sutorini-3/",
+      "https://www.hercegnovi.me/files/plans/studija%20KD%20OHN_mape%20POTPISANO20192019%20%281%29.pdf#page=149"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+382 31 332 419",
+      "+382 68 395 400"
+    ],
+    "emails": [
+      "stevanduric2@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "me-sr-zah-church-crkva-svetog-nikole-u-krusevicama": {
+    "name": "Saint Nicholas Church",
+    "seat": "Kruševice, Herceg Novi",
+    "parent": "me-sr-zah-parish-srpska-pravoslavna-parohija-sutorinsko-krusevicka-u-sutorini",
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/proba-za-parohije-kategorije/",
+      "https://rthn.me/najava-more-i-zaledje-krusevice-prica-o-crkvi-selu-i-nasljedju-koje-traje/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "me-sr-zah-church-crkva-svetog-proroka-ilije-na-ilijinom-brdu": {
+    "name": "Holy Prophet Elijah Church",
+    "seat": "Ilijino Brdo, Žvinje, Herceg Novi",
+    "parent": "me-sr-zah-parish-srpska-pravoslavna-parohija-sutorinsko-krusevicka-u-sutorini",
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/proba-za-parohije-kategorije/",
+      "https://www.hercegnovi.me/files/plans/studija%20KD%20OHN_mape%20POTPISANO20192019%20%281%29.pdf#page=85"
+    ],
+    "checked": "2026-12-16"
+  },
+  "me-sr-zah-church-crkva-svetog-velikomucenika-georgija-u-zvinju": {
+    "name": "Saint George Church",
+    "seat": "Žvinje, Herceg Novi",
+    "parent": "me-sr-zah-parish-srpska-pravoslavna-parohija-sutorinsko-krusevicka-u-sutorini",
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/proba-za-parohije-kategorije/",
+      "https://www.hercegnovi.me/index.php/en/o-gradu/89-crkava-hercegnovske-opstine"
+    ],
+    "checked": "2026-12-16"
+  },
   "me-sr-zah-parish-srpska-pravoslavna-parohija-sutorinsko-krusevicka-u-sutorini": {
     "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
     "name": "Serbian Orthodox Parish of Sutorina and Kruševice",

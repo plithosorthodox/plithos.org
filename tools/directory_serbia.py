@@ -1319,6 +1319,319 @@ ROWS["sr-srem"].extend([
     },
 ])
 
+CONTACT_REVIEW = {'rs-sr-mil-deanery-arhijerejsko-namesnistvo-pribojsko': {'name': 'Serbian Orthodox Deanery of '
+                                                                  'Priboj',
+                                                          'seat': 'Priboj',
+                                                          'address': 'Radnička bb, 31330 Priboj',
+                                                          'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                                          'checked': '2026-12-16',
+                                                          'phones': ['+381 33 244 87 27',
+                                                                     '+381 64 496 20 54'],
+                                                          'emails': ['markopribojski@gmail.com'],
+                                                          'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                                          'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-prva-parohija-pribojska': {'name': 'First Priboj Parish',
+                                              'seat': 'Stari Priboj',
+                                              'address': 'Četvrte krajiške brigade bb, 31330 '
+                                                         'Priboj',
+                                              'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                              'checked': '2026-12-16',
+                                              'phones': ['+381 64 800 49 09'],
+                                              'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                              'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-druga-parohija-pribojska': {'name': 'Second Priboj Parish',
+                                               'seat': 'Novi Priboj',
+                                               'address': 'Četvrte krajiške brigade 20, 31330 '
+                                                          'Priboj',
+                                               'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                               'checked': '2026-12-16',
+                                               'phones': ['+381 64 496 20 54'],
+                                               'emails': ['markopribojski@gmail.com'],
+                                               'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                               'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-treca-parohija-pribojska': {'name': 'Third Priboj Parish',
+                                               'seat': 'Stari Priboj',
+                                               'address': 'Četvrte krajiške brigade 20, 31330 '
+                                                          'Priboj',
+                                               'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                               'checked': '2026-12-16',
+                                               'phones': ['+381 64 464 55 52'],
+                                               'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                               'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-cetvrta-parohija-pribojska': {'name': 'Fourth Priboj Parish',
+                                                 'seat': 'Novi Priboj',
+                                                 'address': 'Nemanjina 8, 31330 Priboj',
+                                                 'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                                 'checked': '2026-12-16',
+                                                 'phones': ['+381 62 207 557'],
+                                                 'emails': ['djakonneno@gmail.com'],
+                                                 'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                                 'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-peta-parohija-pribojska': {'name': 'Fifth Priboj Parish',
+                                              'seat': 'Stari Priboj',
+                                              'address': 'Četvrte krajiške brigade bb, 31330 '
+                                                         'Priboj',
+                                              'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                              'checked': '2026-12-16',
+                                              'phones': ['+381 64 9577 536'],
+                                              'emails': ['miloradpetrovicc@gmail.com'],
+                                              'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                              'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-sesta-parohija-pribojska': {'name': 'Sixth Priboj Parish',
+                                               'seat': 'Novi Priboj',
+                                               'address': 'Četvrte krajiške brigade 20, 31330 '
+                                                          'Priboj',
+                                               'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                               'checked': '2026-12-16',
+                                               'phones': ['+381 64 384 17 94'],
+                                               'emails': ['spasojav75@gmail.com'],
+                                               'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                               'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-parohija-poblacka': {'name': 'Poblaće Parish',
+                                        'seat': 'Poblaće, Priboj',
+                                        'address': 'Proleterska 74, 31330 Priboj',
+                                        'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                        'checked': '2026-12-16',
+                                        'phones': ['+381 64 930 40 36'],
+                                        'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                        'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-parohija-sastavacka': {'name': 'Sastavci Parish',
+                                          'seat': 'Sastavci, Priboj',
+                                          'address': 'Sastavci bb, 31335 Sastavci',
+                                          'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                          'checked': '2026-12-16',
+                                          'phones': ['+381 69 452 38 97'],
+                                          'emails': ['lazarpajic64@gmail.com'],
+                                          'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                          'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-parohija-banjska': {'name': 'Pribojska Banja Parish',
+                                       'seat': 'Pribojska Banja, Priboj',
+                                       'address': 'Pribojska Banja bb, 31330 Priboj',
+                                       'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                       'checked': '2026-12-16',
+                                       'phones': ['+381 64 9447 665'],
+                                       'emails': ['nenadtesic87@gmail.com'],
+                                       'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                       'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-parish-parohija-kratovska': {'name': 'Kratovo Parish',
+                                         'seat': 'Kratovo, Priboj',
+                                         'address': 'Kratovo bb, 31337 Banja kod Priboja',
+                                         'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                         'checked': '2026-12-16',
+                                         'phones': ['+381 64 1261 687'],
+                                         'emails': ['stojiljkovmilan@yahoo.com'],
+                                         'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                         'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-church-hram-vaskrsenja-hristovog-novi-priboj': {'name': 'Resurrection of Christ '
+                                                                    'Church',
+                                                            'seat': 'Novi Priboj',
+                                                            'address': 'Nemanjina 58, 31330 '
+                                                                       'Priboj',
+                                                            'parent': 'rs-sr-mil-deanery-arhijerejsko-namesnistvo-pribojsko',
+                                                            'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/',
+                                                                        'https://milesevskaeparhija.rs/vaskrsnja-litija-u-priboju-2/'],
+                                                            'checked': '2026-12-16',
+                                                            'phones': ['+381 33 244 87 27',
+                                                                       '+381 64 384 17 94'],
+                                                            'emails': ['spasojav75@gmail.com'],
+                                                            'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                                            'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-church-hram-svetog-velikomucenika-kneza-lazara-stari-priboj': {'name': 'Holy Great '
+                                                                                   'Martyr '
+                                                                                   'Prince '
+                                                                                   'Lazar '
+                                                                                   'Church',
+                                                                           'seat': 'Stari '
+                                                                                   'Priboj',
+                                                                           'address': 'Radnička '
+                                                                                      'bb, '
+                                                                                      '31330 '
+                                                                                      'Priboj',
+                                                                           'parent': 'rs-sr-mil-deanery-arhijerejsko-namesnistvo-pribojsko',
+                                                                           'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/',
+                                                                                       'https://milesevskaeparhija.rs/praznik-usekovanje-glave-svetog-jovana-krstitelja-molitveno-obelezen-u-priboju/'],
+                                                                           'checked': '2026-12-16',
+                                                                           'phones': ['+381 33 '
+                                                                                      '244 87 '
+                                                                                      '27',
+                                                                                      '+381 64 '
+                                                                                      '464 55 '
+                                                                                      '52'],
+                                                                           'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                                                           'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-church-hram-svetog-petra-dabrobosanskog-sastavci-priboj': {'name': 'Saint Peter of '
+                                                                               'Dabar-Bosna '
+                                                                               'Church',
+                                                                       'seat': 'Sastavci, '
+                                                                               'Priboj',
+                                                                       'address': 'Sastavci, '
+                                                                                  '31335 '
+                                                                                  'Sastavci',
+                                                                       'parent': 'rs-sr-mil-parish-parohija-sastavacka',
+                                                                       'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/',
+                                                                                   'https://milesevskaeparhija.rs/proslavljena-slava-hrama-svetog-petra-dabrobosanskog-u-sastavcima-kod-priboja-2/',
+                                                                                   'https://furaj.ba/medjurecje/'],
+                                                                       'checked': '2026-12-16',
+                                                                       'phones': ['+381 69 452 '
+                                                                                  '38 97'],
+                                                                       'emails': ['lazarpajic64@gmail.com'],
+                                                                       'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                                                       'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-church-hram-svetog-cara-konstantina-i-carice-jelene-hercegovacka-golesa-priboj': {'name': 'Saints '
+                                                                                                      'Constantine '
+                                                                                                      'and '
+                                                                                                      'Helen '
+                                                                                                      'Church',
+                                                                                              'seat': 'Hercegovačka '
+                                                                                                      'Goleša, '
+                                                                                                      'Priboj',
+                                                                                              'address': 'Hercegovačka '
+                                                                                                         'Goleša, '
+                                                                                                         '31335 '
+                                                                                                         'Sastavci',
+                                                                                              'parent': 'rs-sr-mil-parish-parohija-sastavacka',
+                                                                                              'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/',
+                                                                                                          'https://milesevskaeparhija.rs/proslava-svetih-careva-konstantina-i-jelene-u-hercegovackim-golesima/'],
+                                                                                              'checked': '2026-12-16'},
+ 'rs-sr-mil-church-hram-pokrova-presvete-bogorodice-pribojska-golesa-priboj': {'name': 'Protection '
+                                                                                       'of the '
+                                                                                       'Mother '
+                                                                                       'of God '
+                                                                                       'Church',
+                                                                               'seat': 'Pribojska '
+                                                                                       'Goleša, '
+                                                                                       'Priboj',
+                                                                               'address': 'Pribojska '
+                                                                                          'Goleša, '
+                                                                                          '31335 '
+                                                                                          'Sastavci',
+                                                                               'parent': 'rs-sr-mil-parish-parohija-sastavacka',
+                                                                               'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                                                               'checked': '2026-12-16'},
+ 'rs-sr-mil-church-hram-svetog-velikomucenika-pantelejmona-pozegrmac-priboj': {'name': 'Saint '
+                                                                                       'Panteleimon '
+                                                                                       'Church',
+                                                                               'seat': 'Požegrmac, '
+                                                                                       'Priboj',
+                                                                               'address': 'Požegrmac, '
+                                                                                          '31335 '
+                                                                                          'Požegrmac',
+                                                                               'parent': 'rs-sr-mil-parish-druga-parohija-pribojska',
+                                                                               'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                                                               'checked': '2026-12-16',
+                                                                               'phones': ['+381 '
+                                                                                          '64 '
+                                                                                          '496 '
+                                                                                          '20 '
+                                                                                          '54'],
+                                                                               'emails': ['markopribojski@gmail.com'],
+                                                                               'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                                                               'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-church-hram-svetog-arhangela-mihaila-poblace-priboj': {'name': 'Holy Archangel '
+                                                                           'Michael Church',
+                                                                   'seat': 'Poblaće, Priboj',
+                                                                   'address': 'Poblaće, '
+                                                                              'Krajčinovići bb, '
+                                                                              '31335 Sastavci',
+                                                                   'parent': 'rs-sr-mil-parish-parohija-poblacka',
+                                                                   'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/',
+                                                                               'https://milesevskaeparhija.rs/slava-hrama-svetog-arhangela-mihaila-u-poblacu/'],
+                                                                   'checked': '2026-12-16',
+                                                                   'phones': ['+381 64 930 40 '
+                                                                              '36'],
+                                                                   'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                                                   'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-church-hram-svetog-velikomucenika-prokopija-kratovo-priboj': {'name': 'Saint '
+                                                                                  'Procopius '
+                                                                                  'Church',
+                                                                          'seat': 'Kratovo, '
+                                                                                  'Priboj',
+                                                                          'address': 'Kratovo '
+                                                                                     'bb, 31337 '
+                                                                                     'Banja kod '
+                                                                                     'Priboja',
+                                                                          'parent': 'rs-sr-mil-parish-parohija-kratovska',
+                                                                          'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                                                          'checked': '2026-12-16',
+                                                                          'phones': ['+381 64 '
+                                                                                     '1261 687'],
+                                                                          'emails': ['stojiljkovmilan@yahoo.com'],
+                                                                          'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                                                          'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-church-hram-svetog-proroka-ilije-manastir-banja-pribojska-banja': {'name': 'Holy '
+                                                                                       'Prophet '
+                                                                                       'Elijah '
+                                                                                       'Church '
+                                                                                       'at '
+                                                                                       'Banja '
+                                                                                       'Monastery',
+                                                                               'seat': 'Pribojska '
+                                                                                       'Banja, '
+                                                                                       'Priboj',
+                                                                               'address': 'Manastir '
+                                                                                          'Banja, '
+                                                                                          'Pribojska '
+                                                                                          'Banja '
+                                                                                          'bb, '
+                                                                                          '31330 '
+                                                                                          'Priboj',
+                                                                               'parent': 'rs-sr-mil-monastery-manastir-svetog-nikolaja-pribojska-banja',
+                                                                               'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                                                               'checked': '2026-12-16'},
+ 'rs-sr-mil-church-hram-svetog-nikolaja-mirlikijskog-manastir-banja-pribojska-banja': {'name': 'Saint '
+                                                                                               'Nicholas '
+                                                                                               'of '
+                                                                                               'Myra '
+                                                                                               'Church '
+                                                                                               'at '
+                                                                                               'Banja '
+                                                                                               'Monastery',
+                                                                                       'seat': 'Pribojska '
+                                                                                               'Banja, '
+                                                                                               'Priboj',
+                                                                                       'address': 'Manastir '
+                                                                                                  'Banja, '
+                                                                                                  'Pribojska '
+                                                                                                  'Banja '
+                                                                                                  'bb, '
+                                                                                                  '31330 '
+                                                                                                  'Priboj',
+                                                                                       'parent': 'rs-sr-mil-parish-parohija-banjska',
+                                                                                       'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                                                                       'checked': '2026-12-16',
+                                                                                       'phones': ['+381 '
+                                                                                                  '64 '
+                                                                                                  '9447 '
+                                                                                                  '665'],
+                                                                                       'emails': ['nenadtesic87@gmail.com'],
+                                                                                       'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%B1%D0%BE%D1%98%D1%81%D0%BA%D0%BE/'],
+                                                                                       'contact_checked': '2026-12-16'},
+ 'rs-sr-mil-church-hram-vaznesenja-gospodnjeg-bucje': {'name': 'Ascension of the Lord Church',
+                                                       'seat': 'Bučje, Priboj',
+                                                       'address': 'Bučje, 31335 Priboj',
+                                                       'sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%99%D0%B5%D0%B2%D0%B0%D1%99%D1%81%D0%BA%D0%BE/',
+                                                                   'https://ppmedia.rs/amp/hram-u-bucju-sabira-narod-za-spasovdan/'],
+                                                       'checked': '2026-12-16',
+                                                       'emails': ['ognjenperkovic78@gmail.com'],
+                                                       'contact_sources': ['https://milesevskaeparhija.rs/eparhija/crkve/%D0%B0%D1%80%D1%85%D0%B8%D1%98%D0%B5%D1%80%D0%B5%D1%98%D1%81%D0%BA%D0%BE-%D0%BD%D0%B0%D0%BC%D0%B5%D1%81%D0%BD%D0%B8%D1%88%D1%82%D0%B2%D0%BE-%D0%BF%D1%99%D0%B5%D0%B2%D0%B0%D1%99%D1%81%D0%BA%D0%BE/'],
+                                                       'contact_checked': '2026-12-16'}}
+_contact_rows = {row['id']: row for row in ROWS["sr-milesevo"]}
+if CONTACT_REVIEW.keys() - _contact_rows.keys():
+    raise ValueError("Priboj contact review references unknown rows")
+for _id, _update in CONTACT_REVIEW.items():
+    _contact_rows[_id].update(_update)
+
+
+# Keep the monastery before its dependent church in the Mileševa branch.
+_milesevo = ROWS["sr-milesevo"]
+_banja = _contact_rows["rs-sr-mil-monastery-manastir-svetog-nikolaja-pribojska-banja"]
+_banja_elijah = _contact_rows[
+    "rs-sr-mil-church-hram-svetog-proroka-ilije-manastir-banja-pribojska-banja"
+]
+_milesevo.remove(_banja)
+_milesevo.insert(_milesevo.index(_banja_elijah), _banja)
+
+
 ENGLISH_NAMES = {
     item["id"]: item["name"]
     for source_rows in list(ROWS.values()) + [DIRECT_RUSSIA_ROWS]

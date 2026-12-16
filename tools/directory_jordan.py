@@ -18,6 +18,7 @@ from pathlib import Path
 
 
 CHECKED = "2026-11-15"
+REVIEWED = "2026-12-16"
 ROOT = Path(__file__).resolve().parent.parent
 CANDIDATE_LEDGER = ROOT / "tools" / "directory_candidates" / "jordan.json"
 LOCAL_ROSTER = (
@@ -267,6 +268,183 @@ DIRECT_RUSSIA_ROWS = [
     },
 ]
 
+CONTACT_REVIEW = {'jo-amman-swaifyeh-presentation-cathedral': {'phones': ['+962799111798', '+962795555549'],
+                                              'contact_checked': '2026-12-16',
+                                              'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=168',
+                                                                  'https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=171'],
+                                              'checked': '2026-12-16'},
+ 'jo-amman-abdali-annunciation-cathedral': {'phones': ['+962798169073', '+962795692080'],
+                                            'contact_checked': '2026-12-16',
+                                            'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=169'],
+                                            'checked': '2026-12-16'},
+ 'jo-amman-downtown-transfiguration': {'phones': ['+96264772928', '+962795612189'],
+                                       'contact_checked': '2026-12-16',
+                                       'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=169'],
+                                       'checked': '2026-12-16'},
+ 'jo-amman-khalda-ascension': {'phones': ['+962795060700', '+962796660354'],
+                               'contact_checked': '2026-12-16',
+                               'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=169'],
+                               'checked': '2026-12-16'},
+ 'jo-amman-abu-nseir-elias-barbara': {'phones': ['+962785594742'],
+                                      'contact_checked': '2026-12-16',
+                                      'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=170'],
+                                      'checked': '2026-12-16'},
+ 'jo-amman-jabal-al-taj-nativity-theotokos': {'phones': ['+962795540699'],
+                                              'contact_checked': '2026-12-16',
+                                              'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=170'],
+                                              'checked': '2026-12-16'},
+ 'jo-amman-jabal-al-hashmi-saint-george': {'phones': ['+962775851861'],
+                                           'contact_checked': '2026-12-16',
+                                           'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=170'],
+                                           'checked': '2026-12-16'},
+ 'jo-amman-marka-saint-nicholas': {'phones': ['+962799117842'],
+                                   'contact_checked': '2026-12-16',
+                                   'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=170'],
+                                   'checked': '2026-12-16'},
+ 'jo-amman-marj-al-hamam-constantine-helen': {'phones': ['+962796969492', '+962799531699'],
+                                              'contact_checked': '2026-12-16',
+                                              'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=170'],
+                                              'checked': '2026-12-16'},
+ 'jo-fuheis-saint-george-monastery': {'phones': ['+962799111798'],
+                                      'contact_checked': '2026-12-16',
+                                      'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=171'],
+                                      'checked': '2026-12-16'},
+ 'jo-fuheis-saint-james': {'phones': ['+962799111798'],
+                           'contact_checked': '2026-12-16',
+                           'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=171'],
+                           'checked': '2026-12-16'},
+ 'jo-mahis-saint-george-shrine': {'phones': ['+962799111798'],
+                                  'contact_checked': '2026-12-16',
+                                  'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=171'],
+                                  'checked': '2026-12-16'},
+ 'jo-fuheis-ancient-saint-george': {'phones': ['+962799111798'],
+                                    'contact_checked': '2026-12-16',
+                                    'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=171'],
+                                    'checked': '2026-12-16'},
+ 'jo-salt-dormition-monastery': {'phones': ['+962799111798'],
+                                 'contact_checked': '2026-12-16',
+                                 'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=171'],
+                                 'checked': '2026-12-16'},
+ 'jo-salt-ancient-saint-george': {'phones': ['+962799111798'],
+                                  'contact_checked': '2026-12-16',
+                                  'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=171'],
+                                  'checked': '2026-12-16'},
+ 'jo-salt-sarah-ancient-transfiguration': {'phones': ['+962799111798'],
+                                           'contact_checked': '2026-12-16',
+                                           'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=171'],
+                                           'checked': '2026-12-16'},
+ 'jo-rmeimin-dormition': {'phones': ['+962798009082'],
+                          'contact_checked': '2026-12-16',
+                          'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=172'],
+                          'checked': '2026-12-16'},
+ 'jo-safout-saint-george': {'phones': ['+962795573647'],
+                            'contact_checked': '2026-12-16',
+                            'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=172'],
+                            'checked': '2026-12-16'},
+ 'jo-zarqa-saint-george-monastery': {'phones': ['+962779686590'],
+                                     'contact_checked': '2026-12-16',
+                                     'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=172'],
+                                     'checked': '2026-12-16'},
+ 'jo-irbid-saint-george-monastery': {'phones': ['+962799799069'],
+                                     'contact_checked': '2026-12-16',
+                                     'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=172',
+                                                         'https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=173'],
+                                     'checked': '2026-12-16'},
+ 'jo-al-husn-saint-george': {'phones': ['+962777280033'],
+                             'contact_checked': '2026-12-16',
+                             'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=173'],
+                             'checked': '2026-12-16'},
+ 'jo-al-sarih-saint-nicholas': {'phones': ['+962788712760'],
+                                'contact_checked': '2026-12-16',
+                                'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=173'],
+                                'checked': '2026-12-16'},
+ 'jo-shatana-saint-george': {'phones': ['+962791807002'],
+                             'contact_checked': '2026-12-16',
+                             'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=173'],
+                             'checked': '2026-12-16'},
+ 'jo-ajloun-saint-george-monastery': {'phones': ['+962796844144'],
+                                      'contact_checked': '2026-12-16',
+                                      'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=173',
+                                                          'https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=174'],
+                                      'checked': '2026-12-16'},
+ 'jo-ajloun-holy-spirit': {'phones': ['+962796844144'],
+                           'contact_checked': '2026-12-16',
+                           'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=173',
+                                               'https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=174'],
+                           'checked': '2026-12-16'},
+ 'jo-listib-prophet-elias-shrine': {'phones': ['+962796844144'],
+                                    'contact_checked': '2026-12-16',
+                                    'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=173',
+                                                        'https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=174'],
+                                    'checked': '2026-12-16'},
+ 'jo-anjara-saint-george': {'phones': ['+962797760376'],
+                            'contact_checked': '2026-12-16',
+                            'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=174'],
+                            'checked': '2026-12-16'},
+ 'jo-wahadneh-prophet-elias': {'phones': ['+962777238959'],
+                               'contact_checked': '2026-12-16',
+                               'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=174'],
+                               'checked': '2026-12-16'},
+ 'jo-mafraq-dormition': {'phones': ['+962795485547'],
+                         'contact_checked': '2026-12-16',
+                         'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=174'],
+                         'checked': '2026-12-16'},
+ 'jo-jerash-saint-george': {'phones': ['+962795562183'],
+                            'contact_checked': '2026-12-16',
+                            'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=174',
+                                                'https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=175'],
+                            'checked': '2026-12-16'},
+ 'jo-souf-saint-george-shrine': {'phones': ['+962795562183'],
+                                 'contact_checked': '2026-12-16',
+                                 'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=174',
+                                                     'https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=175'],
+                                 'checked': '2026-12-16'},
+ 'jo-madaba-map-saint-george-monastery': {'phones': ['+962795302104', '+96253253701'],
+                                          'contact_checked': '2026-12-16',
+                                          'contact_sources': ['https://stgeorge-madaba.church/',
+                                                              'https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=175'],
+                                          'address': ['Peace Square, King Talal Street',
+                                                      'Madaba, Jordan'],
+                                          'emails': ['info@stgeorge-madaba.church'],
+                                          'sources': ['https://stgeorge-madaba.church/',
+                                                      'https://en.jerusalem-patriarchate.info/administrative-structure/churches-in-the-east-bank-jordan/'],
+                                          'checked': '2026-12-16'},
+ 'jo-madaba-hanina-dormition': {'phones': ['+962779330640'],
+                                'contact_checked': '2026-12-16',
+                                'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=175'],
+                                'checked': '2026-12-16'},
+ 'jo-main-saint-john-baptist': {'phones': ['+962795557727', '+962795443878'],
+                                'contact_checked': '2026-12-16',
+                                'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=175'],
+                                'checked': '2026-12-16'},
+ 'jo-karak-saint-george-monastery': {'phones': ['+962795776615'],
+                                     'contact_checked': '2026-12-16',
+                                     'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=175',
+                                                         'https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=176'],
+                                     'checked': '2026-12-16'},
+ 'jo-ader-saint-george': {'phones': ['+962772069215'],
+                          'contact_checked': '2026-12-16',
+                          'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=176'],
+                          'checked': '2026-12-16'},
+ 'jo-hamoud-saint-george': {'phones': ['+962772069215'],
+                            'contact_checked': '2026-12-16',
+                            'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=176'],
+                            'checked': '2026-12-16'},
+ 'jo-rabbah-saint-george': {'phones': ['+962795803906'],
+                            'contact_checked': '2026-12-16',
+                            'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=176'],
+                            'checked': '2026-12-16'},
+ 'jo-aqaba-saint-nicholas-monastery': {'phones': ['+962796572500'],
+                                       'contact_checked': '2026-12-16',
+                                       'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=176'],
+                                       'checked': '2026-12-16'}}
+_contact_rows = {row['id']: row for row in ROWS["je-amman"] + DIRECT_RUSSIA_ROWS}
+if CONTACT_REVIEW.keys() - _contact_rows.keys():
+    raise ValueError("Jordan contact review references unknown rows")
+for _id, _update in CONTACT_REVIEW.items():
+    _contact_rows[_id].update(_update)
+
+
 EXPECTED = {"je-amman": 46}
 EXPECTED_TOTAL = 47
 ALL_SOURCE_ROWS = ROWS["je-amman"] + DIRECT_RUSSIA_ROWS
@@ -290,7 +468,7 @@ def clean(source):
     has_contacts = bool(row.get("emails") or row.get("phones"))
     contact_sources = list(row.get("contact_sources") or [])
     if has_contacts:
-        if row.get("contact_checked") != CHECKED:
+        if row.get("contact_checked") not in {CHECKED, REVIEWED}:
             raise ValueError("%s has undated contact details" % row.get("id"))
         if not 1 <= len(contact_sources) <= 3 or not all(
                 str(url).startswith("https://") for url in contact_sources):
@@ -393,8 +571,11 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
+    rows = payloads["je-amman"]["rows"] + DIRECT_RUSSIA_ROWS
+    contacts = sum(bool(row.get("phones") or row.get("emails")) for row in rows)
+    sites = sum(bool(row.get("site")) for row in rows)
     print("Jordan: 47 current bodies under two canonical parents; "
-          "3 carry institutional contacts and 2 carry body-owned sites")
+          f"{contacts} with public contacts and {sites} with body-owned sites")
     return 0
 
 

@@ -1476,6 +1476,39 @@
           "reason": "A local directory prints Anastasius while current municipality and architectural sources use Athanasius. Hold the phone until the identity of its recipient is corroborated."
         }
       ]
+    },
+    "mk-strumica-dojran": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "region": "Strumica, Dojran, Vasilevo and Novo Selo",
+      "sources": [
+        "https://www.preminportal.com.mk/vesti/26194-bozhestvena-liturgija-vo-star-dojran-02-08-2023",
+        "https://hossgwebdisk.preminportal.com.mk/vesti/15840-crkva-sveti-ilija-star-dojran",
+        "https://dojran.gov.mk/wp-content/uploads/2024/02/Nacrt-SOZS_PSOV-Nov-Dojran_pri.pdf#page=44",
+        "https://gevgelijanet.com/2025/06/03/%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-o%D1%81%D0%B2%D0%B5%D1%82%D0%B5%D0%BD-%D1%81%D0%B2%D0%B5%D1%82%D0%B8%D0%BE%D1%82-%D0%BA%D1%80%D1%81%D1%82-%D0%BA%D0%B0%D1%98-%D1%81%D0%B5%D0%BB%D0%BE-%D0%BD%D0%B8%D0%BA/",
+        "https://www.kovz.gov.mk/content/Stav/Strategija/StrategijaFin.pdf#page=171",
+        "https://jewishcommunitybitola.mk/documents/doc_view/80-verski-almanah-na-republika-makedonija.html#page=19"
+      ],
+      "notes": [
+        "The Strumica archpriest deanery and its Nov Dojran Saint George assignment are named in the clergy account from the Nikolic cross blessing. Other sites keep the direct diocesan parent where no narrower assignment was confirmed.",
+        "The two Nikolic churches have distinct mapped sites and separate reported dedications. The roadside Holy Cross is a separate devotional landmark and has no church record.",
+        "The restored Star Dojran Cathedral is separate from the published Saint Parthenius Monastery. The 2023 bishop-led liturgy establishes its worship use after restoration.",
+        "Orthodox Vasilevo Dormition and the Catholic Dormition in Nova Maala are distinct. The government religious-site list explicitly identifies the latter as Catholic."
+      ],
+      "held": [
+        {
+          "name": "Furka Theotokos church or chapel",
+          "reason": "The old source uses a name also present in the photo upload's former filename for Saint Elijah. Keep the historically corroborated Elijah site while seeking evidence of a distinct active site."
+        },
+        {
+          "name": "Sretenovo Saint Paraskeva",
+          "reason": "Mapped place currently lacks a second source establishing exact identity and present ecclesial use separate from Nikolic."
+        },
+        {
+          "name": "Dojran and Vasilevo parish direct phones and emails",
+          "reason": "Public numbers found for unrelated civic offices. No direct church-published public route was verified."
+        }
+      ]
     }
   }
 }

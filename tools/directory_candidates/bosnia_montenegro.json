@@ -6304,6 +6304,40 @@
         "source": "https://emontenegro.com/en/monuments/manastir-ostrog/",
         "notes": "The diocesan listing has a Nikšić mailbox. The visitor location uses the documented monastery site in Danilovgrad municipality, with contact numbers from the diocese."
       }
+    },
+    "me-zahumlje-sutorina-border": {
+      "v": 1,
+      "country": "ME",
+      "checked": "2026-12-16",
+      "scope": "Confirmed Sutorina and Kruševice physical church sites under Zahumlje-Herzegovina and one independently verified neighbouring Montenegro-Littoral venue.",
+      "counts": {
+        "existing_venues": 4,
+        "new_venues": 3,
+        "public_phones": 3,
+        "public_emails": 2
+      },
+      "notes": [
+        {
+          "subject": "Lazarica at Vidov Vrh",
+          "note": "The parish roster describes its historical ruins and intended rebuilding. 2025 and 2026 independently document worship in the rebuilt building. The parish priest of Sutorina presided in 2025, establishing current applicability of his public parish contact. Other diocesan clergy also take part."
+        },
+        {
+          "subject": "Saint Basil at Svrčuge",
+          "note": "The diocesan Sutorina roster explicitly lists it, and independent 2023 and 2026 reports document the patronal feast. The same municipality has a distinct church dedicated to Saint Basil in Kumbor."
+        },
+        {
+          "subject": "Two Prophet Elijah churches",
+          "note": "The existing border church at Ilijino Brdo belongs to Zahumlje's Sutorina parish. The living Ilinica church on Mount Mokrinska Gora belongs to the Mokrine area of Fifth Herceg Novi Parish in the Montenegro-Littoral Metropolitanate. Official parish boundaries and locally reported liturgy distinguish them."
+        },
+        {
+          "subject": "Kruševice",
+          "note": "The official Sutorina roster and local broadcaster describe the Saint Nicholas church served by that parish. Bijelske Kruševice has a separate Saint Nicholas church, so its address was not copied."
+        },
+        {
+          "subject": "Other candidates",
+          "note": "Lučići Saint Nicholas, Prijevor Dormition, Šćepoševići Saint Stephen, Ćenić Saint George, Lober Nativity of Saint John and Petijevići Saint Paraskeva are retained as additional research leads pending an exact contemporary status check. The Malta Saint Nicholas entry expressly describes a church demolished in 1818."
+        }
+      ]
     }
   }
 }

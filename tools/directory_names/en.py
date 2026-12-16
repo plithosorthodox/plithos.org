@@ -5862,3 +5862,21 @@ NAMES.update({
     "om-ru-muscat-worship-community": "Russian Orthodox Community in Muscat",
 })
 SEATS["Awali"] = "Awali"
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Dabilje",
+    "Furka",
+    "Ilijino Brdo, Žvinje, Herceg Novi",
+    "Ilinica, Mokrine, Herceg Novi",
+    "Kruševice, Herceg Novi",
+    "Nikolic",
+    "Nov Dojran",
+    "Novo Selo",
+    "Star Dojran",
+    "Sutorina, Herceg Novi",
+    "Svrčuge, Mokrine, Herceg Novi",
+    "Vasilevo",
+    "Vidov Vrh, Mokrine, Herceg Novi",
+    "Žvinje, Herceg Novi",
+)})

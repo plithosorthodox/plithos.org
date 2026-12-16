@@ -10397,6 +10397,69 @@ ROWS['sr-montenegro-littoral'].extend([
     },
 ])
 
+ROWS['sr-zahumlje-herzegovina'].extend([
+    {
+        'id': 'me-sr-zah-church-saint-basil-svrcuge',
+        'parent': 'me-sr-zah-parish-srpska-pravoslavna-parohija-sutorinsko-krusevicka-u-sutorini',
+        'kind': 'parish',
+        'rank': 'Church',
+        'name': 'Saint Basil of Ostrog Church',
+        'local': 'Црква Светог Василија Острошког',
+        'seat': 'Svrčuge, Mokrine, Herceg Novi',
+        'country': 'ME',
+        'checked': '2026-12-16',
+        'sources': ['https://eparhija-zahumskohercegovacka.org/proba-za-parohije-kategorije/',
+         'https://rthn.me/sveti-vasilije-saborno-proslavnjen-u-kumboru/?rstr=cyr',
+         'https://rthn.me/sveti-vasilije-ostroski-proslavljen-u-kumboru-2/?rstr=lat'],
+        'phones': ['+382 68 395 400'],
+        'emails': ['stevanduric2@gmail.com'],
+        'contact_sources': ['https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/',
+         'https://rthn.me/sveti-vasilije-saborno-proslavnjen-u-kumboru/?rstr=cyr'],
+        'contact_checked': '2026-12-16',
+    },
+    {
+        'id': 'me-sr-zah-church-holy-prince-lazar-vidov-vrh',
+        'parent': 'me-sr-zah-parish-srpska-pravoslavna-parohija-sutorinsko-krusevicka-u-sutorini',
+        'kind': 'parish',
+        'rank': 'Church',
+        'name': 'Holy Prince Lazar Church (Lazarica)',
+        'local': 'Црква Светог великомученика Лазара Косовског - Лазарица',
+        'seat': 'Vidov Vrh, Mokrine, Herceg Novi',
+        'country': 'ME',
+        'checked': '2026-12-16',
+        'sources': ['https://eparhija-zahumskohercegovacka.org/proba-za-parohije-kategorije/',
+         'https://rthn.me/sluzena-liturgija-u-crkvi-lazarica-na-vidovom-vrhu/?rstr=cyr',
+         'https://www.hercegnovi.me/sr/skupstina-opstine/predsjednik-skupstine/vijesti/2839-u-crkvi-lazarica-na-vidovom-vrhu-obiljezen-praznik-vidovdan'],
+        'phones': ['+382 68 395 400'],
+        'emails': ['stevanduric2@gmail.com'],
+        'contact_sources': ['https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/',
+         'https://rthn.me/sluzena-liturgija-u-crkvi-lazarica-na-vidovom-vrhu/?rstr=cyr'],
+        'contact_checked': '2026-12-16',
+    },
+])
+
+ROWS['sr-montenegro-littoral'].extend([
+    {
+        'id': 'me-sr-mcl-church-holy-prophet-elijah-ilinica-mokrine',
+        'parent': 'me-sr-mcl-parish-peta-parohija-hercegnovska',
+        'kind': 'parish',
+        'rank': 'Church',
+        'name': 'Holy Prophet Elijah Church at Ilinica',
+        'local': 'Црква Светог пророка Илије на Илиници',
+        'seat': 'Ilinica, Mokrine, Herceg Novi',
+        'country': 'ME',
+        'checked': '2026-12-16',
+        'sources': ['https://mitropolija.com/parohije-2/#p33',
+         'https://rthn.me/proslavljen-praznik-svetog-proroka-ilije-na-mokrinama/?rstr=lat',
+         'https://rthn.me/parohija-mokrinjska-proslava-sv-trifuna-na-ilinici/'],
+        'phones': ['+382 68 072 270'],
+        'emails': ['zoranmiljanic83@gmail.com'],
+        'contact_sources': ['https://mitropolija.com/parohije-2/#p33',
+         'https://rthn.me/proslavljen-praznik-svetog-proroka-ilije-na-mokrinama/?rstr=lat'],
+        'contact_checked': '2026-12-16',
+    },
+])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_bosnia_montenegro_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -10457,8 +10520,8 @@ EXPECTED = {
     "sr-budimlja-niksic": 111,
     "sr-dabar-bosna": 153,
     "sr-milesevo": 26,
-    "sr-montenegro-littoral": 201,
-    "sr-zahumlje-herzegovina": 96,
+    "sr-montenegro-littoral": 202,
+    "sr-zahumlje-herzegovina": 98,
     "sr-zvornik-tuzla": 627,
 }
 
