@@ -4,13 +4,13 @@
   "checked": "2026-12-16",
   "jurisdictions": {
     "ru-kaliningrad": {
-      "published": 24,
+      "published": 47,
       "sources": [
         "https://patriarchia.ru/church/orgs/org-ru/org/253",
         "https://kdeparh.ru/blagochiniya-i-xramy/xramy/",
         "https://kdeparh.ru/poisk-po-xramu/"
       ],
-      "scope": "First verified group of current Kaliningrad diocesan public worship sites.",
+      "scope": "Two verified groups of public worship sites under the Kaliningrad Diocese. The Baltiysk Patriarchal metochion is published separately.",
       "raw_roster_cards": 86,
       "worship_links_in_secondary_index": 53,
       "notes": [
@@ -519,6 +519,702 @@
           "authority": "Русская Православная Церковь, Калининградская митрополия, Калининградская епархия, Успенское благочиние",
           "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t14809"
         }
+      ],
+      "follow_up_audit": {
+        "v": 1,
+        "country": "RU",
+        "checked": "2026-12-16",
+        "baseline": "c8207eab",
+        "card_counts": {
+          "held for visitor access": 13,
+          "held to establish public access and duplicate identity": 2,
+          "held to establish public access and distinct address": 1,
+          "included in second packet": 21,
+          "included in first packet": 24,
+          "held to reconcile addresses": 1,
+          "held for public schedule and contact correction": 1,
+          "outstanding ordinary review": 15,
+          "held to verify active worship at the listed place": 1,
+          "held to establish distinct building and public access": 1,
+          "held for current worship and address": 1,
+          "held to resolve names and worship locations": 1,
+          "held for exact public address": 2,
+          "held for access and separate status": 1,
+          "held for current public contact and service": 1
+        },
+        "diocesan_raw_cards": 86,
+        "new_rows": 24,
+        "total_ready_locations": 48,
+        "covered_broad_roster_cards": 45,
+        "remaining_broad_roster_cards": 41,
+        "new_by_parent": {
+          "ru-kaliningrad": 23,
+          "russia": 1
+        },
+        "with_body_site": 19,
+        "with_phone": 17,
+        "with_email": 14,
+        "new_row_ids_outside_broad_roster": [
+          "ru-kaliningrad-kaliningrad-saint-cyril-saint-methodius-cathedral",
+          "ru-kaliningrad-kaliningrad-saint-ludmila",
+          "ru-kaliningrad-kaliningrad-archangel-michael"
+        ],
+        "selected_evidence": [
+          {
+            "id": "ru-kaliningrad-baltiysk-saint-alexander-nevsky-patriarchal-metochion",
+            "sources": [
+              "https://patriarchia.ru/documents/synod/2010/article/96601",
+              "https://foto.patriarchia.ru/church/eparkhii/kaliningradskaya-eparkhiya/patriarshiy-vizit-v-kaliningradskuyu-eparkhiyu-poseshchenie-stroyashchegosya-khrama-v-chest-svyatogo-blagovernogo-knyazya-aleksandra-nevskogo-v-g-baltiyske/",
+              "https://xn--80aac3afgef8ari3a.xn--p1ai/kontakty",
+              "https://kdeparh.ru/prestolnyj-prazdnik-otmetili-na-patriarshem-podvore-2/"
+            ],
+            "why": "Synod Journal 56 granted the Patriarchal metochion status and the Patriarch's press office identifies the Baltiysk church expressly. The own active website confirms the current Patriarchal status, public contact and Lenina 59A location. The local diocese participates in worship and lists the body geographically. Repository precedent registers a direct Patriarchal metochion under the Church of Russia."
+          },
+          {
+            "ids": [
+              "ru-kaliningrad-vzmore-prophet-elijah",
+              "ru-kaliningrad-vzmore-holy-trinity"
+            ],
+            "sources": [
+              "https://kdeparh.ru/svyatyni-na-zapade-oblasti-chast-1/",
+              "https://vesti-kaliningrad.ru/kaliningradskaya-eparhiya-opublikovala-raspisanie-bogosluzhenij-pashi-hristovoj-2026-goda-i-grafik-osvyashheniya-pashalnoj-snedi/"
+            ],
+            "why": "The diocese describes and photographs two distinct public churches with two altars separated by approximately 20 metres inside one compound. The public Easter service appears at Holy Trinity. The Elijah church remains an independently named building with its own roster card and public parish site."
+          },
+          {
+            "id": "ru-kaliningrad-kaliningrad-archangel-gabriel",
+            "sources": [
+              "https://vesti-kaliningrad.ru/kaliningradskaya-eparhiya-opublikovala-raspisanie-bogosluzhenij-pashi-hristovoj-2026-goda-i-grafik-osvyashheniya-pashalnoj-snedi/",
+              "https://www.klgd.ru/docs/norms/texts/p2332_09.php"
+            ],
+            "why": "The 2026 Pascha worship entrance is Prospekt Mira 154. The diocese roster gives 152. The municipality documents the same parish occupying the 152-154 compound."
+          },
+          {
+            "id": "ru-kaliningrad-kaliningrad-saint-cyril-saint-maria-baptismal-church",
+            "sources": [
+              "https://vesti-kaliningrad.ru/kaliningradskaya-eparhiya-opublikovala-raspisanie-bogosluzhenij-pashi-hristovoj-2026-goda-i-grafik-osvyashheniya-pashalnoj-snedi/",
+              "https://kdeparh.ru/prestolnye-prazdniki-v-oktyabre/",
+              "https://kdeparh.ru/prestolnyj-prazdnik-prixoda-prp-sergiya-radonezhskogo-otmetili-v-kaliningrade/"
+            ],
+            "why": "Public service at Kalinina Square 2 is in the separate wooden baptismal church, which belongs to the Sergius parish. Recorded as a worship location rather than a distinct parish."
+          },
+          {
+            "id": "ru-kaliningrad-grachevka-saint-nicholas-japan",
+            "sources": [
+              "https://vesti-kaliningrad.ru/kaliningradskaya-eparhiya-opublikovala-raspisanie-bogosluzhenij-pashi-hristovoj-2026-goda-i-grafik-osvyashheniya-pashalnoj-snedi/",
+              "https://kdeparh.ru/2025/08/"
+            ],
+            "why": "The dated diocesan consecration article identifies the current dedication as Saint Nicholas of Japan, and 2026 services confirm the house number. The general older card listed the broad designation Nicholas the Wonderworker in the same village."
+          }
+        ],
+        "roster_dispositions": [
+          {
+            "card": "t33494",
+            "name": "Храм Александра Невского при в/ч 06017",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33494",
+            "status": "held for visitor access",
+            "why": "The card is for a military, hospital, prison, or care-site chapel. The authority does not state ordinary public access."
+          },
+          {
+            "card": "t33492",
+            "name": "Храм Александра Невского при в/ч 21979",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33492",
+            "status": "held to establish public access and duplicate identity",
+            "why": "Same dedication and Alleya Smelykh 154 address as t28865. The military compound is explicitly named on this card."
+          },
+          {
+            "card": "t33500",
+            "name": "Храм Илии Муромца при КПИ ФСБ России",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33500",
+            "status": "held for visitor access",
+            "why": "The card is for a military, hospital, prison, or care-site chapel. The authority does not state ordinary public access."
+          },
+          {
+            "card": "t33499",
+            "name": "Храм Илии пророка при в/ч 42988",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33499",
+            "status": "held for visitor access",
+            "why": "The card is for a military, hospital, prison, or care-site chapel. The authority does not state ordinary public access."
+          },
+          {
+            "card": "t33498",
+            "name": "Храм Николая Чудотворца при в/ч 20963",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33498",
+            "status": "held for visitor access",
+            "why": "The card is for a military, hospital, prison, or care-site chapel. The authority does not state ordinary public access."
+          },
+          {
+            "card": "t33490",
+            "name": "Храм прав. воина Феодора Ушакова при Балтийском военно-морском институте",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33490",
+            "status": "held for visitor access",
+            "why": "The card is for a military, hospital, prison, or care-site chapel. The authority does not state ordinary public access."
+          },
+          {
+            "card": "t33495",
+            "name": "Храм прав. воина Феодора Ушакова при в/ч 10617",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33495",
+            "status": "held for visitor access",
+            "why": "The card is for a military, hospital, prison, or care-site chapel. The authority does not state ordinary public access."
+          },
+          {
+            "card": "t33496",
+            "name": "Храм прав. воина Феодора Ушакова при в/ч 20829",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33496",
+            "status": "held for visitor access",
+            "why": "The card is for a military, hospital, prison, or care-site chapel. The authority does not state ordinary public access."
+          },
+          {
+            "card": "t33491",
+            "name": "Храм прав. воина Феодора Ушакова при ФГБУ 1409 военно-морской клинический госпиталь МО РФ",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33491",
+            "status": "held for visitor access",
+            "why": "The card is for a military, hospital, prison, or care-site chapel. The authority does not state ordinary public access."
+          },
+          {
+            "card": "t33497",
+            "name": "Храм свт. Луки Войно-Ясенецкого при ФГКУ 1409 военно-морской клинический госпиталь",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33497",
+            "status": "held for visitor access",
+            "why": "The card is for a military, hospital, prison, or care-site chapel. The authority does not state ordinary public access."
+          },
+          {
+            "card": "t33493",
+            "name": "Храм Сорока мучеников Севастийских при в/ч 13068",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33493",
+            "status": "held to establish public access and distinct address",
+            "why": "The military Forty Martyrs listing reuses the first-tranche Protection parish address and clergy phone."
+          },
+          {
+            "card": "t34887",
+            "name": "Монастырь святой Екатерины пос. Родники",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t34887",
+            "status": "included in second packet",
+            "id": "ru-kaliningrad-rodniki-saint-catherine-convent"
+          },
+          {
+            "card": "t8743",
+            "name": "Храм Богоявления г. Мамоново",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8743",
+            "status": "included in first packet",
+            "id": "ru-kaliningrad-mamonovo-theophany"
+          },
+          {
+            "card": "t8741",
+            "name": "Храм Бориса и Глеба пос. Новосёлово",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8741",
+            "status": "included in second packet",
+            "id": "ru-kaliningrad-novosyolovo-saint-boris-saint-gleb"
+          },
+          {
+            "card": "t8734",
+            "name": "Храм Веры, Надежды, Любови и матери их Софии",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8734",
+            "status": "included in first packet",
+            "id": "ru-kaliningrad-bagrationovsk-faith-hope-love-sophia"
+          },
+          {
+            "card": "t35824",
+            "name": "Храм Воздвижения Креста Господня Калининград",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t35824",
+            "status": "included in first packet",
+            "id": "ru-kaliningrad-kaliningrad-exaltation-cross-cathedral"
+          },
+          {
+            "card": "t8723",
+            "name": "Храм Димитрия Солунского г. Ладушкин",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8723",
+            "status": "included in first packet",
+            "id": "ru-kaliningrad-ladushkin-saint-demetrius"
+          },
+          {
+            "card": "t8744",
+            "name": "Храм иконы Божией Матери «Неупиваемая Чаша» п. Нивенское",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8744",
+            "status": "held to reconcile addresses",
+            "why": "Diocesan and parish roster give Kaliningradskaya 20. The diocesan Easter schedule gives Pobedy 8B for the exact same dedication and settlement. Verify whether the active church moved or temporarily assembled elsewhere."
+          },
+          {
+            "card": "t28299",
+            "name": "Храм Константина и Елены Калининград",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t28299",
+            "status": "included in first packet",
+            "id": "ru-kaliningrad-kaliningrad-saint-constantine-saint-helena"
+          },
+          {
+            "card": "t28806",
+            "name": "Храм Покрова Пресвятой Богородицы г. Калининград",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t28806",
+            "status": "included in first packet",
+            "id": "ru-kaliningrad-kaliningrad-protection-theotokos"
+          },
+          {
+            "card": "t30783",
+            "name": "Храм Преображения Господня пос.Орловка",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t30783",
+            "status": "included in first packet",
+            "id": "ru-kaliningrad-orlovka-transfiguration"
+          },
+          {
+            "card": "t7939",
+            "name": "Храм прпп. Кирилла и Марии г. Калининград",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t7939",
+            "status": "included in second packet",
+            "id": "ru-kaliningrad-kaliningrad-saint-cyril-saint-maria-baptismal-church"
+          },
+          {
+            "card": "t7776",
+            "name": "Храм Рождества Пресвятой Богородицы г. Калининград",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t7776",
+            "status": "included in first packet",
+            "id": "ru-kaliningrad-kaliningrad-nativity-theotokos"
+          },
+          {
+            "card": "t8219",
+            "name": "Храм св. кнг. Ольги г. Калининград",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8219",
+            "status": "included in second packet",
+            "id": "ru-kaliningrad-pribrezhny-saint-olga"
+          },
+          {
+            "card": "t33529",
+            "name": "Храм Спиридона Тримифунтского Калининград",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33529",
+            "status": "included in second packet",
+            "id": "ru-kaliningrad-kaliningrad-saint-spyridon"
+          },
+          {
+            "card": "t33528",
+            "name": "Храм Сретения Господня Калининград",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33528",
+            "status": "included in first packet",
+            "id": "ru-kaliningrad-kaliningrad-meeting-lord"
+          },
+          {
+            "card": "t28865",
+            "name": "Храм Александра Невского г. Калининград",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t28865",
+            "status": "held to establish public access and duplicate identity",
+            "why": "Same dedication and Alleya Smelykh 154 address as the military-linked t33492 card."
+          },
+          {
+            "card": "t8742",
+            "name": "Храм Димитрия Донского",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8742",
+            "status": "held for public schedule and contact correction",
+            "why": "Cemetery church is listed by the diocese, but the printed telephone has a duplicated area code and the public worship schedule remains unverified."
+          },
+          {
+            "card": "t8725",
+            "name": "Храм иконы Божией Матери «Всецарица»",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8725",
+            "status": "outstanding ordinary review",
+            "why": "The authoritative card is recorded. Current worship, address, site ownership and contact have yet to be fully reconciled for this tranche."
+          },
+          {
+            "card": "t8155",
+            "name": "Храм Космы и Дамиана",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8155",
+            "status": "outstanding ordinary review",
+            "why": "The authoritative card is recorded. Current worship, address, site ownership and contact have yet to be fully reconciled for this tranche."
+          },
+          {
+            "card": "t35998",
+            "name": "Часовня иконы Божией Матери «Нерушимая Стена»",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t35998",
+            "status": "held to verify active worship at the listed place",
+            "why": "The chapel is in the historic cathedral on Kant Island. Seek an active Orthodox service or verified public prayer space account before treating the monument as a current worship site."
+          },
+          {
+            "card": "t8243",
+            "name": "Часовня иконы Божией Матери «Неупиваемая Чаша»",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8243",
+            "status": "outstanding ordinary review",
+            "why": "The authoritative card is recorded. Current worship, address, site ownership and contact have yet to be fully reconciled for this tranche."
+          },
+          {
+            "card": "t36000",
+            "name": "Часовня Матроны Московской",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t36000",
+            "status": "outstanding ordinary review",
+            "why": "The authoritative card is recorded. Current worship, address, site ownership and contact have yet to be fully reconciled for this tranche."
+          },
+          {
+            "card": "t35999",
+            "name": "Часовня св. Елисаветы Феодоровны (Больничная часовня преподобномученицы Елисаветы)",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t35999",
+            "status": "held for visitor access",
+            "why": "The card is for a military, hospital, prison, or care-site chapel. The authority does not state ordinary public access."
+          },
+          {
+            "card": "t7940",
+            "name": "Часовня Смоленской иконы Божией Матери «Одигитрия»",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t7940",
+            "status": "held to establish distinct building and public access",
+            "why": "It shares Moskovskaya 40A with the separately listed Transfiguration parish. Its displayed site links to the deanery, not the chapel. A different Kaliningrad chapel of the same dedication is known at the South Railway Station."
+          },
+          {
+            "card": "t34543",
+            "name": "Приход храма в честь праведных Богоотец Иоакима и Анны",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t34543",
+            "status": "included in first packet",
+            "id": "ru-kaliningrad-bolshoye-isakovo-saint-joachim-saint-anna"
+          },
+          {
+            "card": "t19311",
+            "name": "Храм в честь святого апостола Андрея Первозванного г. Зеленоградска",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t19311",
+            "status": "included in first packet",
+            "id": "ru-kaliningrad-zelenogradsk-saint-andrew"
+          },
+          {
+            "card": "t30367",
+            "name": "Храм Вознесения Господня г. Гурьевск",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t30367",
+            "status": "included in second packet",
+            "id": "ru-kaliningrad-guryevsk-ascension"
+          },
+          {
+            "card": "t8749",
+            "name": "Храм Иверской иконы Божией Матери пос. Храброво",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8749",
+            "status": "included in first packet",
+            "id": "ru-kaliningrad-khrabrovo-iveron-icon"
+          },
+          {
+            "card": "t32451",
+            "name": "Храм Иоанна Кронштадтского поселок Коврово",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t32451",
+            "status": "included in second packet",
+            "id": "ru-kaliningrad-kovrovo-saint-john-kronstadt"
+          },
+          {
+            "card": "t8611",
+            "name": "Храм Пантелеимона Целителя",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8611",
+            "status": "included in first packet",
+            "id": "ru-kaliningrad-lesnoy-saint-panteleimon"
+          },
+          {
+            "card": "t28646",
+            "name": "Храм Преображения Господня г. Зеленоградск",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t28646",
+            "status": "included in second packet",
+            "id": "ru-kaliningrad-zelenogradsk-transfiguration"
+          },
+          {
+            "card": "t8618",
+            "name": "Храм Серафима Саровского г. Светлогорск",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8618",
+            "status": "included in first packet",
+            "id": "ru-kaliningrad-svetlogorsk-saint-seraphim-cathedral"
+          },
+          {
+            "card": "t8746",
+            "name": "Храм Серафимо-Дивеевской иконы Божией Матери «Умиление» п. Добрино",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8746",
+            "status": "held for current worship and address",
+            "why": "The own parish profile only gives Polevaya Street. The alternate dedicated diocesan page maps the name to Tsentralnaya Street in the same village. Confirm the current public site or the two-address relationship."
+          },
+          {
+            "card": "t3528",
+            "name": "Храм Сергия Радонежского",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t3528",
+            "status": "included in first packet",
+            "id": "ru-kaliningrad-rybachiy-saint-sergius"
+          },
+          {
+            "card": "t33580",
+            "name": "Храм Сергия Радонежского Калининградская область, г. Светлогорск (Светлогорск)",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33580",
+            "status": "held to resolve names and worship locations",
+            "why": "The individual page at the old St Sergius URL currently identifies St John the Theologian at Stepana Razina 3, while the separately owned site under that dedication identifies St Sergius. Determine whether these are two church buildings or the same church and attached parish identity."
+          },
+          {
+            "card": "t8616",
+            "name": "Храм Тихвинской иконы Божией Матери г. Пионерский",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8616",
+            "status": "included in first packet",
+            "id": "ru-kaliningrad-pionersky-tikhvin-icon"
+          },
+          {
+            "card": "t8619",
+            "name": "Храм иконы Божией Матери «Всех скорбящих Радосте»",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8619",
+            "status": "outstanding ordinary review",
+            "why": "The authoritative card is recorded. Current worship, address, site ownership and contact have yet to be fully reconciled for this tranche."
+          },
+          {
+            "card": "t8751",
+            "name": "Храм Иоанна Воина",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8751",
+            "status": "outstanding ordinary review",
+            "why": "The authoritative card is recorded. Current worship, address, site ownership and contact have yet to be fully reconciled for this tranche."
+          },
+          {
+            "card": "t8621",
+            "name": "Храм Почаевской иконы Божией Матери",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8621",
+            "status": "outstanding ordinary review",
+            "why": "The authoritative card is recorded. Current worship, address, site ownership and contact have yet to be fully reconciled for this tranche."
+          },
+          {
+            "card": "t20283",
+            "name": "Храм Сорока мучеников Севастийских",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t20283",
+            "status": "outstanding ordinary review",
+            "why": "The authoritative card is recorded. Current worship, address, site ownership and contact have yet to be fully reconciled for this tranche."
+          },
+          {
+            "card": "t36458",
+            "name": "Молельная комната во имя Иоанна Милостивого при Доме пристарелых",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t36458",
+            "status": "held for visitor access",
+            "why": "The card is for a military, hospital, prison, or care-site chapel. The authority does not state ordinary public access."
+          },
+          {
+            "card": "t21919",
+            "name": "Святителя Николая Чудотворца",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t21919",
+            "status": "included in second packet",
+            "id": "ru-kaliningrad-grachevka-saint-nicholas-japan"
+          },
+          {
+            "card": "t8384",
+            "name": "Патриаршее подворье св. кн. Александра Невского",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8384",
+            "status": "included in second packet",
+            "id": "ru-kaliningrad-baltiysk-saint-alexander-nevsky-patriarchal-metochion"
+          },
+          {
+            "card": "t7892",
+            "name": "Храм Архангела Гавриила г. Калининград",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t7892",
+            "status": "included in second packet",
+            "id": "ru-kaliningrad-kaliningrad-archangel-gabriel"
+          },
+          {
+            "card": "t8220",
+            "name": "Храм бессребреников и чудотворцев Космы и Дамиана Асийских г. Калининград",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8220",
+            "status": "included in second packet",
+            "id": "ru-kaliningrad-kosmodemyanskogo-saint-cosmas-saint-damian"
+          },
+          {
+            "card": "t8615",
+            "name": "Храм Благовещения Пресвятой Богородицы г. Светлый",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8615",
+            "status": "included in second packet",
+            "id": "ru-kaliningrad-svetly-annunciation-theotokos"
+          },
+          {
+            "card": "t8380",
+            "name": "Храм Георгия Победоносца г. Балтийск",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8380",
+            "status": "included in second packet",
+            "id": "ru-kaliningrad-baltiysk-saint-george-cathedral"
+          },
+          {
+            "card": "t8510",
+            "name": "Храм Донской иконы Божией Матери пoc. Донское",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8510",
+            "status": "included in second packet",
+            "id": "ru-kaliningrad-donskoye-don-icon"
+          },
+          {
+            "card": "t8612",
+            "name": "Храм Илии пророка пос. Взморье",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8612",
+            "status": "included in second packet",
+            "id": "ru-kaliningrad-vzmore-prophet-elijah"
+          },
+          {
+            "card": "t8515",
+            "name": "Храм Казанской иконы Божией Матери п. Янтарный",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8515",
+            "status": "included in second packet",
+            "id": "ru-kaliningrad-yantarny-kazan-icon"
+          },
+          {
+            "card": "t8624",
+            "name": "Храм Ксении Петербургской п. Люблино",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8624",
+            "status": "included in second packet",
+            "id": "ru-kaliningrad-lyublino-saint-xenia"
+          },
+          {
+            "card": "t34544",
+            "name": "Храм св. Варвары город Светлый (Калининградская область) (Варваринская церковь)",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t34544",
+            "status": "included in second packet",
+            "id": "ru-kaliningrad-svetly-saint-barbara"
+          },
+          {
+            "card": "t8014",
+            "name": "Храм св. кн. Владимира г. Калининград",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8014",
+            "status": "included in second packet",
+            "id": "ru-kaliningrad-chkalovsk-saint-vladimir"
+          },
+          {
+            "card": "t8237",
+            "name": "Храм иконы Божией Матери «Взыскание погибших»",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8237",
+            "status": "outstanding ordinary review",
+            "why": "The authoritative card is recorded. Current worship, address, site ownership and contact have yet to be fully reconciled for this tranche."
+          },
+          {
+            "card": "t8381",
+            "name": "Храм иконы Божией Матери «Взыскание погибших»",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8381",
+            "status": "outstanding ordinary review",
+            "why": "The authoritative card is recorded. Current worship, address, site ownership and contact have yet to be fully reconciled for this tranche."
+          },
+          {
+            "card": "t8218",
+            "name": "Храм св. Ирины",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8218",
+            "status": "outstanding ordinary review",
+            "why": "The authoritative card is recorded. Current worship, address, site ownership and contact have yet to be fully reconciled for this tranche."
+          },
+          {
+            "card": "t8199",
+            "name": "Храм Серафима Саровского",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8199",
+            "status": "held for visitor access",
+            "why": "The card is for a military, hospital, prison, or care-site chapel. The authority does not state ordinary public access."
+          },
+          {
+            "card": "t8613",
+            "name": "Храм Троицы Живоначальной",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8613",
+            "status": "included in second packet",
+            "id": "ru-kaliningrad-vzmore-holy-trinity"
+          },
+          {
+            "card": "t21920",
+            "name": "Прп. Серафима Вырицкого",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t21920",
+            "status": "held for exact public address",
+            "why": "October 2026 diocesan Liturgy confirms public worship and canonical authority. The current broad roster names only the village. Confirm a visitable street or exact public address before publication."
+          },
+          {
+            "card": "t8238",
+            "name": "Часовня Казанской иконы Божией Матери",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8238",
+            "status": "outstanding ordinary review",
+            "why": "The authoritative card is recorded. Current worship, address, site ownership and contact have yet to be fully reconciled for this tranche."
+          },
+          {
+            "card": "t8608",
+            "name": "Часовня Спаса Нерукотворного",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8608",
+            "status": "outstanding ordinary review",
+            "why": "The authoritative card is recorded. Current worship, address, site ownership and contact have yet to be fully reconciled for this tranche."
+          },
+          {
+            "card": "t13978",
+            "name": "Кафедральный собор Христа Спасителя",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t13978",
+            "status": "included in first packet",
+            "id": "ru-kaliningrad-kaliningrad-christ-saviour-cathedral"
+          },
+          {
+            "card": "t7960",
+            "name": "Храм Александра Невского г. Калининград",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t7960",
+            "status": "included in first packet",
+            "id": "ru-kaliningrad-kaliningrad-nevskogo-street-saint-alexander-nevsky"
+          },
+          {
+            "card": "t12672",
+            "name": "Храм Андрея Первозванного г. Калининград",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t12672",
+            "status": "included in first packet",
+            "id": "ru-kaliningrad-kaliningrad-saint-andrew"
+          },
+          {
+            "card": "t7935",
+            "name": "Храм Георгия Победоносца г. Калининград",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t7935",
+            "status": "included in first packet",
+            "id": "ru-kaliningrad-kaliningrad-saint-george"
+          },
+          {
+            "card": "t35560",
+            "name": "Храм Марии Египетской Калининград",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t35560",
+            "status": "held for exact public address",
+            "why": "The own parish site still lists notices and worship information, but its public location on Artilleriyskaya Street needs an exact building number or stable road landmark. Donation payment details did not establish a general church contact."
+          },
+          {
+            "card": "t8216",
+            "name": "Храм Пантелеимона Целителя г. Калининград",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8216",
+            "status": "outstanding ordinary review",
+            "why": "The authoritative card is recorded. Current worship, address, site ownership and contact have yet to be fully reconciled for this tranche."
+          },
+          {
+            "card": "t8244",
+            "name": "Храм равноап. Нины г. Калининград",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8244",
+            "status": "included in first packet",
+            "id": "ru-kaliningrad-kaliningrad-saint-nina"
+          },
+          {
+            "card": "t7853",
+            "name": "Храм св. Герасима Болдинского г. Калининград",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t7853",
+            "status": "included in first packet",
+            "id": "ru-kaliningrad-kaliningrad-saint-gerasim"
+          },
+          {
+            "card": "t8217",
+            "name": "Храм св. мученицы Лидии Иллирийской г. Калининград",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8217",
+            "status": "included in first packet",
+            "id": "ru-kaliningrad-kaliningrad-saint-lydia"
+          },
+          {
+            "card": "t30984",
+            "name": "Храм Успения Пресвятой Богородицы",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t30984",
+            "status": "included in first packet",
+            "id": "ru-kaliningrad-kaliningrad-dormition-theotokos"
+          },
+          {
+            "card": "t8242",
+            "name": "Храм Анастасии Узорешительницы",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8242",
+            "status": "held for access and separate status",
+            "why": "The diocesan patronal list attaches this site to St George. Seek whether the institution actually publishes public worship access."
+          },
+          {
+            "card": "t14808",
+            "name": "Храм Захарии и Елисаветы г. Калининград",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t14808",
+            "status": "outstanding ordinary review",
+            "why": "The authoritative card is recorded. Current worship, address, site ownership and contact have yet to be fully reconciled for this tranche."
+          },
+          {
+            "card": "t7855",
+            "name": "Храм прав. воина Феодора Ушакова",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t7855",
+            "status": "held for visitor access",
+            "why": "The card is for a military, hospital, prison, or care-site chapel. The authority does not state ordinary public access."
+          },
+          {
+            "card": "t14809",
+            "name": "Храм Ксении Петербургской",
+            "source": "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t14809",
+            "status": "held for current public contact and service",
+            "why": "The phone as displayed contains an unusual duplicated prefix and the card does not link a dedicated parish site. Check independent current public worship and exact location."
+          }
+        ]
+      },
+      "reconciliations": [
+        "The diocesan account describes the Prophet Elijah and Holy Trinity church buildings at the same address in Vzmorye. Holy Trinity is an additional worship site of the parish with its own service schedule.",
+        "The Baltiysk Cathedral of St George and Patriarchal Metochion of St Alexander Nevsky are separate sites at separate addresses."
       ]
     },
     "ru-murmansk": {
@@ -537,8 +1233,20 @@
       "venue_holds": [
         "Restricted or institutional worship entries require independent public access and scheduled worship evidence before inclusion."
       ],
-      "published": 9,
-      "scope": "First verified group in Murmansk, Kola and Monchegorsk."
+      "published": 16,
+      "scope": "First verified group in Murmansk, Kola and Monchegorsk.",
+      "follow_up": {
+        "sources": [
+          "https://mmeparh.cerkov.ru/xramy/",
+          "https://mmeparh.cerkov.ru/2026/09/23/prixodskaya-osen/",
+          "https://mmeparh.cerkov.ru/blagochiniya/"
+        ],
+        "holds": [
+          "The Apatity New Martyrs website fails hostname certificate verification and the older parish domain redirects to a generic site. The listed phone is independently corroborated for the church.",
+          "Three distinct Apatity churches appear on the local visitor route, with addresses corroborated by the church directory or municipality. No separate working site or authorized contact was confirmed for the Dormition and Iveron churches.",
+          "The Kandalaksha denomination and municipal sources agree on the visit address, which differs from the deanery administrative address. The parish-specific deanery roster phone was preferred to an older municipally published phone and email."
+        ]
+      }
     },
     "ru-petropavlovsk": {
       "published": 4,
@@ -661,6 +1369,15 @@
       ],
       "published": 9,
       "scope": "First verified public worship locations across nine communities in the Severomorsk Diocese."
+    },
+    "russia": {
+      "published": 1,
+      "sources": [
+        "https://patriarchia.ru/documents/synod/2010/article/96601",
+        "https://xn--80aac3afgef8ari3a.xn--p1ai/",
+        "https://kdeparh.ru/prestolnyj-prazdnik-otmetili-na-patriarshem-podvore-2/"
+      ],
+      "scope": "The Holy Synod's register places the Baltiysk St Alexander Nevsky metochion directly under the Moscow Patriarchate."
     }
   }
 }

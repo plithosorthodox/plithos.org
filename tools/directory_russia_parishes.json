@@ -741,6 +741,645 @@
         ],
         "contact_checked": "2026-12-16",
         "locality": "Пионерский"
+      },
+      {
+        "id": "ru-kaliningrad-rodniki-saint-catherine-convent",
+        "parent": "ru-kaliningrad",
+        "kind": "monastery",
+        "rank": "Convent",
+        "country": "RU",
+        "name": "Convent of Saint Catherine the Great Martyr",
+        "local": "Монастырь святой Екатерины пос. Родники",
+        "seat": "Rodniki",
+        "address": [
+          "Россия, Калининградская область, Гурьевский городской округ, посёлок Родники, Церковный переулок, 1"
+        ],
+        "sources": [
+          "https://vesti-kaliningrad.ru/kaliningradskaya-eparhiya-opublikovala-raspisanie-bogosluzhenij-pashi-hristovoj-2026-goda-i-grafik-osvyashheniya-pashalnoj-snedi/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t34887",
+          "https://ekateriny.cerkov.ru/kontakty/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://ekateriny.cerkov.ru/",
+        "phones": [
+          "+7 906 230-84-02"
+        ],
+        "contact_sources": [
+          "https://ekateriny.cerkov.ru/kontakty/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t34887"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Родники"
+      },
+      {
+        "id": "ru-kaliningrad-novosyolovo-saint-boris-saint-gleb",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "RU",
+        "name": "Church of Saints Boris and Gleb",
+        "local": "Храм Бориса и Глеба пос. Новосёлово",
+        "seat": "Novosyolovo",
+        "address": [
+          "Калининградская область, Багратионовский район, п. Новосёлово, ул. Центральная, 15"
+        ],
+        "sources": [
+          "https://vesti-kaliningrad.ru/kaliningradskaya-eparhiya-opublikovala-raspisanie-bogosluzhenij-pashi-hristovoj-2026-goda-i-grafik-osvyashheniya-pashalnoj-snedi/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8741",
+          "https://borisa.cerkov.ru/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://borisa.cerkov.ru/",
+        "phones": [
+          "+7 952 111-40-52"
+        ],
+        "emails": [
+          "hramBiG@yandex.ru"
+        ],
+        "contact_sources": [
+          "https://borisa.cerkov.ru/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8741"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Новосёлово"
+      },
+      {
+        "id": "ru-kaliningrad-kaliningrad-saint-cyril-saint-maria-baptismal-church",
+        "parent": "ru-kaliningrad",
+        "kind": "seat",
+        "rank": "Baptistery",
+        "country": "RU",
+        "name": "Baptismal Church of Saints Cyril and Maria of Radonezh",
+        "local": "Храм прпп. Кирилла и Марии г. Калининград",
+        "seat": "Kaliningrad",
+        "address": [
+          "г. Калининград, площадь Калинина, 2"
+        ],
+        "sources": [
+          "https://kdeparh.ru/prestolnye-prazdniki-v-oktyabre/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t7939",
+          "https://vesti-kaliningrad.ru/kaliningradskaya-eparhiya-opublikovala-raspisanie-bogosluzhenij-pashi-hristovoj-2026-goda-i-grafik-osvyashheniya-pashalnoj-snedi/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://radonezh39.cerkov.ru/",
+        "phones": [
+          "+7 401 260-32-03"
+        ],
+        "emails": [
+          "orskbe@mail.ru"
+        ],
+        "contact_sources": [
+          "https://radonezh39.cerkov.ru/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t7939"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Калининград"
+      },
+      {
+        "id": "ru-kaliningrad-pribrezhny-saint-olga",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "RU",
+        "name": "Church of Saint Olga Equal to the Apostles",
+        "local": "Храм св. кнг. Ольги г. Калининград",
+        "seat": "Kaliningrad",
+        "address": [
+          "Россия, г. Калининград, пос.Прибрежный, ул. Рабочая, 1"
+        ],
+        "sources": [
+          "https://vesti-kaliningrad.ru/kaliningradskaya-eparhiya-opublikovala-raspisanie-bogosluzhenij-pashi-hristovoj-2026-goda-i-grafik-osvyashheniya-pashalnoj-snedi/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8219",
+          "https://olga.cerkov.ru/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://olga.cerkov.ru/",
+        "phones": [
+          "+7 952 058-14-74"
+        ],
+        "emails": [
+          "jena1977@mail.ru"
+        ],
+        "contact_sources": [
+          "https://olga.cerkov.ru/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8219"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Калининград"
+      },
+      {
+        "id": "ru-kaliningrad-kaliningrad-saint-spyridon",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "RU",
+        "name": "Church of Saint Spyridon of Trimythous",
+        "local": "Храм Спиридона Тримифунтского Калининград",
+        "seat": "Kaliningrad",
+        "address": [
+          "г. Калининград, ул. Флагманская, 1а"
+        ],
+        "sources": [
+          "https://vesti-kaliningrad.ru/kaliningradskaya-eparhiya-opublikovala-raspisanie-bogosluzhenij-pashi-hristovoj-2026-goda-i-grafik-osvyashheniya-pashalnoj-snedi/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33529",
+          "https://kdspiridon.cerkov.ru/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://kdspiridon.cerkov.ru/",
+        "phones": [
+          "+7 921 005-54-14"
+        ],
+        "emails": [
+          "sv_re@mail.ru"
+        ],
+        "contact_sources": [
+          "https://kdspiridon.cerkov.ru/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t33529"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Калининград"
+      },
+      {
+        "id": "ru-kaliningrad-guryevsk-ascension",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "RU",
+        "name": "Church of the Ascension of the Lord",
+        "local": "Храм Вознесения Господня г. Гурьевск",
+        "seat": "Guryevsk",
+        "address": [
+          "г. Гурьевск, ул. Зелёная, 24"
+        ],
+        "sources": [
+          "https://hram-vozneseniy.cerkov.ru/kontakty/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t30367",
+          "https://vesti-kaliningrad.ru/kaliningradskaya-eparhiya-opublikovala-raspisanie-bogosluzhenij-pashi-hristovoj-2026-goda-i-grafik-osvyashheniya-pashalnoj-snedi/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://hram-vozneseniy.cerkov.ru/",
+        "phones": [
+          "+7 952 055-07-08",
+          "+7 909 775-24-30"
+        ],
+        "emails": [
+          "idenisona9@gmail.com"
+        ],
+        "contact_sources": [
+          "https://hram-vozneseniy.cerkov.ru/kontakty/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t30367"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Гурьевск"
+      },
+      {
+        "id": "ru-kaliningrad-kovrovo-saint-john-kronstadt",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "RU",
+        "name": "Church of Saint John of Kronstadt",
+        "local": "Храм Иоанна Кронштадтского поселок Коврово",
+        "seat": "Kovrovo",
+        "address": [
+          "Калининградская область, Зеленоградский городской округ, пос. Коврово, ул. Школьная"
+        ],
+        "sources": [
+          "https://vesti-kaliningrad.ru/kaliningradskaya-eparhiya-opublikovala-raspisanie-bogosluzhenij-pashi-hristovoj-2026-goda-i-grafik-osvyashheniya-pashalnoj-snedi/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t32451",
+          "https://kovrovo.cerkov.ru/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://kovrovo.cerkov.ru/",
+        "phones": [
+          "+7 931 605-45-13"
+        ],
+        "emails": [
+          "hram_kovrovo@mail.ru"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t32451"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Коврово"
+      },
+      {
+        "id": "ru-kaliningrad-zelenogradsk-transfiguration",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "RU",
+        "name": "Church of the Transfiguration of the Lord",
+        "local": "Храм Преображения Господня г. Зеленоградск",
+        "seat": "Zelenogradsk",
+        "address": [
+          "Зеленоградск, ул. Московская 40а"
+        ],
+        "sources": [
+          "https://fawor.prihod.ru/kontakty/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t28646",
+          "https://kdeparh.ru/xram-preobrazheniya-gospodnya-g-zelenogradsk/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://fawor.prihod.ru/",
+        "phones": [
+          "+7 963 350-72-50"
+        ],
+        "emails": [
+          "ilnitskomu@gmail.com"
+        ],
+        "contact_sources": [
+          "https://fawor.prihod.ru/kontakty/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t28646"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Зеленоградск"
+      },
+      {
+        "id": "ru-kaliningrad-grachevka-saint-nicholas-japan",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "RU",
+        "name": "Church of Saint Nicholas of Japan",
+        "local": "Храм святого равноапостольного Николая, архиепископа Японского",
+        "seat": "Grachyovka",
+        "address": [
+          "Зеленоградский район, пос. Грачевка, пер. Вербный, 1"
+        ],
+        "sources": [
+          "https://vesti-kaliningrad.ru/kaliningradskaya-eparhiya-opublikovala-raspisanie-bogosluzhenij-pashi-hristovoj-2026-goda-i-grafik-osvyashheniya-pashalnoj-snedi/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t21919",
+          "https://kdeparh.ru/2025/08/"
+        ],
+        "checked": "2026-12-16",
+        "locality": "Грачёвка"
+      },
+      {
+        "id": "ru-kaliningrad-kaliningrad-archangel-gabriel",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "RU",
+        "name": "Church of the Archangel Gabriel",
+        "local": "Храм Архангела Гавриила г. Калининград",
+        "seat": "Kaliningrad",
+        "address": [
+          "г. Калининград, проспект Мира, 154"
+        ],
+        "sources": [
+          "https://vesti-kaliningrad.ru/kaliningradskaya-eparhiya-opublikovala-raspisanie-bogosluzhenij-pashi-hristovoj-2026-goda-i-grafik-osvyashheniya-pashalnoj-snedi/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t7892",
+          "https://www.klgd.ru/docs/norms/texts/p2332_09.php"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://gavriil.cerkov.ru/",
+        "phones": [
+          "+7 401 277-19-05"
+        ],
+        "emails": [
+          "irina-kd@mail.ru"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t7892"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Калининград"
+      },
+      {
+        "id": "ru-kaliningrad-kosmodemyanskogo-saint-cosmas-saint-damian",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "RU",
+        "name": "Church of Saints Cosmas and Damian",
+        "local": "Храм бессребреников и чудотворцев Космы и Дамиана Асийских г. Калининград",
+        "seat": "Kaliningrad",
+        "address": [
+          "Россия, г. Калининград, пос. А. Космодемьянского, ул. Карташева, 85"
+        ],
+        "sources": [
+          "https://vesti-kaliningrad.ru/kaliningradskaya-eparhiya-opublikovala-raspisanie-bogosluzhenij-pashi-hristovoj-2026-goda-i-grafik-osvyashheniya-pashalnoj-snedi/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8220",
+          "https://kosma.cerkov.ru/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://kosma.cerkov.ru/",
+        "phones": [
+          "+7 401 293-98-12"
+        ],
+        "contact_sources": [
+          "https://kosma.cerkov.ru/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8220"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Калининград"
+      },
+      {
+        "id": "ru-kaliningrad-svetly-annunciation-theotokos",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "RU",
+        "name": "Church of the Annunciation of the Mother of God",
+        "local": "Храм Благовещения Пресвятой Богородицы г. Светлый",
+        "seat": "Svetly",
+        "address": [
+          "Россия, г. Светлый, ул. Харьковская, 1"
+        ],
+        "sources": [
+          "https://vesti-kaliningrad.ru/kaliningradskaya-eparhiya-opublikovala-raspisanie-bogosluzhenij-pashi-hristovoj-2026-goda-i-grafik-osvyashheniya-pashalnoj-snedi/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8615",
+          "https://blagovest39.cerkov.ru/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://blagovest39.cerkov.ru/",
+        "locality": "Светлый"
+      },
+      {
+        "id": "ru-kaliningrad-baltiysk-saint-george-cathedral",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "country": "RU",
+        "name": "Cathedral of Saint George the Trophy-Bearer",
+        "local": "Храм Георгия Победоносца г. Балтийск",
+        "seat": "Baltiysk",
+        "address": [
+          "238520, Россия, г. Балтийск, ул. Адмирала Кузнецова, 3"
+        ],
+        "sources": [
+          "https://kdeparh.ru/xram-georgiya-pobedonosca-g-baltijsk/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8380",
+          "https://kdeparh.ru/prestolnyj-prazdnik-otmetili-na-patriarshem-podvore-2/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://georg39.cerkov.ru/",
+        "phones": [
+          "+7 906 219-91-36"
+        ],
+        "emails": [
+          "anatol-kolos@yandex.ru"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8380"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Балтийск"
+      },
+      {
+        "id": "ru-kaliningrad-donskoye-don-icon",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "RU",
+        "name": "Church of the Don Icon of the Mother of God",
+        "local": "Храм Донской иконы Божией Матери пoc. Донское",
+        "seat": "Donskoye",
+        "address": [
+          "238570, Россия, Калининградская обл. Светлогорский район, пос. Донское, ул. Степанова 2а"
+        ],
+        "sources": [
+          "https://kdeparh.ru/anons-prestolnyx-prazdnikov-v-sentyabre/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8510",
+          "https://donskoe.cerkov.ru/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://donskoe.cerkov.ru/",
+        "phones": [
+          "+7 921 612-97-83"
+        ],
+        "emails": [
+          "korichenkov@yandex.ru"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8510"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Донское"
+      },
+      {
+        "id": "ru-kaliningrad-vzmore-prophet-elijah",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "RU",
+        "name": "Church of the Prophet Elijah",
+        "local": "Храм Илии пророка пос. Взморье",
+        "seat": "Vzmorye",
+        "address": [
+          "Храм пророка Илии",
+          "Калининградская область, Светловский городской округ, пос. Взморье, ул. Спасская, 9"
+        ],
+        "sources": [
+          "https://kdeparh.ru/svyatyni-na-zapade-oblasti-chast-1/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8612",
+          "https://ilya.cerkov.ru/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://ilya.cerkov.ru/",
+        "phones": [
+          "+7 911 460-88-99"
+        ],
+        "emails": [
+          "iskander2l@yandex.ru"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8612"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Взморье"
+      },
+      {
+        "id": "ru-kaliningrad-yantarny-kazan-icon",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "RU",
+        "name": "Church of the Kazan Icon of the Mother of God",
+        "local": "Храм Казанской иконы Божией Матери п. Янтарный",
+        "seat": "Yantarny",
+        "address": [
+          "238580, Россия, Калининградская обл., пос. Янтарный, ул. Советская, 67а"
+        ],
+        "sources": [
+          "https://kdeparh.ru/2026/07/19/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8515",
+          "https://amber.cerkov.ru/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://amber.cerkov.ru/",
+        "phones": [
+          "+7 906 230-38-57"
+        ],
+        "emails": [
+          "feotoke.prihod@gmail.com"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8515"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Янтарный"
+      },
+      {
+        "id": "ru-kaliningrad-lyublino-saint-xenia",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "RU",
+        "name": "Church of Blessed Xenia of Saint Petersburg",
+        "local": "Храм Ксении Петербургской п. Люблино",
+        "seat": "Lyublino",
+        "address": [
+          "Калининградская область, Светловский городской округ, пос. Люблино, ул. Железнодорожная, 23-1"
+        ],
+        "sources": [
+          "https://vesti-kaliningrad.ru/kaliningradskaya-eparhiya-opublikovala-raspisanie-bogosluzhenij-pashi-hristovoj-2026-goda-i-grafik-osvyashheniya-pashalnoj-snedi/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8624",
+          "https://ksenia.cerkov.ru/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://ksenia.cerkov.ru/",
+        "phones": [
+          "+7 909 775-45-71"
+        ],
+        "contact_sources": [
+          "https://ksenia.cerkov.ru/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8624"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Люблино"
+      },
+      {
+        "id": "ru-kaliningrad-svetly-saint-barbara",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "RU",
+        "name": "Church of Saint Barbara the Great Martyr",
+        "local": "Храм св. Варвары город Светлый (Калининградская область) (Варваринская церковь)",
+        "seat": "Svetly",
+        "address": [
+          "Россия, Калининградская область, город Светлый, улица Горького, 18А"
+        ],
+        "sources": [
+          "https://kdeparh.ru/2026/12/15/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t34544",
+          "https://svvmcvarva.cerkov.ru/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://svvmcvarva.cerkov.ru/",
+        "locality": "Светлый"
+      },
+      {
+        "id": "ru-kaliningrad-chkalovsk-saint-vladimir",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "RU",
+        "name": "Church of Saint Vladimir Equal to the Apostles",
+        "local": "Храм св. кн. Владимира г. Калининград",
+        "seat": "Kaliningrad",
+        "address": [
+          "Россия, г. Калининград, пос. Чкаловск, ул. Лукашева, 17"
+        ],
+        "sources": [
+          "https://vesti-kaliningrad.ru/kaliningradskaya-eparhiya-opublikovala-raspisanie-bogosluzhenij-pashi-hristovoj-2026-goda-i-grafik-osvyashheniya-pashalnoj-snedi/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8014",
+          "https://vladimira39.cerkov.ru/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://vladimira39.cerkov.ru/",
+        "phones": [
+          "+7 401 273-77-37"
+        ],
+        "emails": [
+          "stvl@kanet.ru"
+        ],
+        "contact_sources": [
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8014"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Калининград"
+      },
+      {
+        "id": "ru-kaliningrad-vzmore-holy-trinity",
+        "parent": "ru-kaliningrad-vzmore-prophet-elijah",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "country": "RU",
+        "name": "Church of the Holy Trinity",
+        "local": "Храм Троицы Живоначальной",
+        "seat": "Vzmorye",
+        "address": [
+          "Троицкий храм",
+          "Калининградская область, Светловский городской округ, пос. Взморье, ул. Спасская, 9"
+        ],
+        "sources": [
+          "https://kdeparh.ru/svyatyni-na-zapade-oblasti-chast-1/",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8613",
+          "https://vesti-kaliningrad.ru/kaliningradskaya-eparhiya-opublikovala-raspisanie-bogosluzhenij-pashi-hristovoj-2026-goda-i-grafik-osvyashheniya-pashalnoj-snedi/"
+        ],
+        "checked": "2026-12-16",
+        "locality": "Взморье"
+      },
+      {
+        "id": "ru-kaliningrad-kaliningrad-saint-cyril-saint-methodius-cathedral",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "country": "RU",
+        "name": "Cathedral of Saints Cyril and Methodius",
+        "local": "Собор святых равноапостольных Кирилла и Мефодия",
+        "seat": "Kaliningrad",
+        "address": [
+          "г. Калининград, проспект Мира, 132б"
+        ],
+        "sources": [
+          "https://kdeparh.ru/xram-svv-ravnoap-kirilla-i-mefodiya-g-kaliningrada/",
+          "https://vesti-kaliningrad.ru/kaliningradskaya-eparhiya-opublikovala-raspisanie-bogosluzhenij-pashi-hristovoj-2026-goda-i-grafik-osvyashheniya-pashalnoj-snedi/"
+        ],
+        "checked": "2026-12-16",
+        "locality": "Калининград"
+      },
+      {
+        "id": "ru-kaliningrad-kaliningrad-saint-ludmila",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "RU",
+        "name": "Church of Saint Ludmila of Bohemia",
+        "local": "Храм святой мученицы Людмилы",
+        "seat": "Kaliningrad",
+        "address": [
+          "г. Калининград, ул. Тульская, 57"
+        ],
+        "sources": [
+          "https://kdeparh.ru/xram-sv-mc-lyudmily-g-kaliningrad/",
+          "https://vesti-kaliningrad.ru/kaliningradskaya-eparhiya-opublikovala-raspisanie-bogosluzhenij-pashi-hristovoj-2026-goda-i-grafik-osvyashheniya-pashalnoj-snedi/"
+        ],
+        "checked": "2026-12-16",
+        "locality": "Калининград"
+      },
+      {
+        "id": "ru-kaliningrad-kaliningrad-archangel-michael",
+        "parent": "ru-kaliningrad",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "RU",
+        "name": "Church of the Archangel Michael",
+        "local": "Храм Архангела Михаила",
+        "seat": "Kaliningrad",
+        "address": [
+          "г. Калининград, проспект Победы, 41"
+        ],
+        "sources": [
+          "https://kdeparh.ru/xram-arxangela-mixaila-g-kaliningrad/",
+          "https://kdeparh.ru/pervaya-liturgiya-v-byvshej-kapelle-adalberta/",
+          "https://vesti-kaliningrad.ru/kaliningradskaya-eparhiya-opublikovala-raspisanie-bogosluzhenij-pashi-hristovoj-2026-goda-i-grafik-osvyashheniya-pashalnoj-snedi/"
+        ],
+        "checked": "2026-12-16",
+        "locality": "Калининград"
       }
     ],
     "ru-murmansk": [
@@ -1003,6 +1642,196 @@
         ],
         "checked": "2026-12-16",
         "locality": "Мурманск"
+      },
+      {
+        "id": "ru-murmansk-apatity-new-martyrs",
+        "parent": "ru-murmansk",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the New Martyrs and Confessors of the Russian Church",
+        "local": "Храм Новомучеников и Исповедников Церкви Русской",
+        "seat": "Apatity",
+        "country": "RU",
+        "address": [
+          "ул. Ленина, 40",
+          "г. Апатиты, Мурманская обл."
+        ],
+        "sources": [
+          "https://mmeparh.cerkov.ru/xramy/",
+          "https://elitsy.ru/parish/14227/detail/",
+          "https://mmeparh.cerkov.ru/blagochiniya/"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "+7 815 556-19-90"
+        ],
+        "contact_sources": [
+          "https://mmeparh.cerkov.ru/blagochiniya/",
+          "https://elitsy.ru/parish/14227/detail/"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Апатиты"
+      },
+      {
+        "id": "ru-murmansk-apatity-dormition",
+        "parent": "ru-murmansk",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Dormition of the Theotokos",
+        "local": "Свято-Успенский храм",
+        "seat": "Apatity",
+        "country": "RU",
+        "address": [
+          "ул. Лесная, 38",
+          "г. Апатиты, Мурманская обл."
+        ],
+        "sources": [
+          "https://mmeparh.cerkov.ru/xramy/",
+          "https://elitsy.ru/blagochinie/1946/structure/",
+          "https://apatity.gov-murman.ru/city/social-org/perechen-nekommercheskikh-organizatsiy.php"
+        ],
+        "checked": "2026-12-16",
+        "locality": "Апатиты"
+      },
+      {
+        "id": "ru-murmansk-apatity-iveron-mother-of-god",
+        "parent": "ru-murmansk",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Iveron Icon of the Mother of God",
+        "local": "Храм Иверской иконы Божией Матери",
+        "seat": "Apatity",
+        "country": "RU",
+        "address": [
+          "ул. Кирова, 14-а",
+          "г. Апатиты, Мурманская обл."
+        ],
+        "sources": [
+          "https://mmeparh.cerkov.ru/xramy/",
+          "https://elitsy.ru/blagochinie/1946/structure/",
+          "https://www.laplandiya.org/uploads/pages/7785/files/1711610315-kulturno-poznavatelnyj-marshrut-pravoslavnye-hramy-g-apatity.pdf"
+        ],
+        "checked": "2026-12-16",
+        "locality": "Апатиты"
+      },
+      {
+        "id": "ru-murmansk-kirovsk-saviour-not-made-by-hands",
+        "parent": "ru-murmansk",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Saviour Not Made by Hands",
+        "local": "Церковь Спаса Нерукотворенного Образа Господа Иисуса Христа",
+        "seat": "Kirovsk",
+        "country": "RU",
+        "address": [
+          "ул. Солнечная, 6",
+          "184250, г. Кировск, Мурманская область"
+        ],
+        "sources": [
+          "https://mmeparh.cerkov.ru/xramy/",
+          "https://murman-hi-4.cerkov.ru/",
+          "https://kirovsk.ru/gorod/nko/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://murman-hi-4.cerkov.ru/",
+        "phones": [
+          "+7 815 315-92-60"
+        ],
+        "emails": [
+          "spaskirovsk@mail.ru"
+        ],
+        "contact_sources": [
+          "https://murman-hi-4.cerkov.ru/"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Кировск"
+      },
+      {
+        "id": "ru-murmansk-kirovsk-khibinogorsk-kazan-monastery",
+        "parent": "ru-murmansk",
+        "kind": "monastery",
+        "rank": "Monastery",
+        "name": "Khibinogorsk Convent of the Kazan Icon of the Mother of God",
+        "local": "Хибиногорский женский монастырь в честь Казанской иконы Божией Матери",
+        "seat": "Kirovsk",
+        "country": "RU",
+        "address": [
+          "ул. Железнодорожная, дом 8",
+          "184250, г. Кировск, Мурманская область"
+        ],
+        "sources": [
+          "https://mmeparh.cerkov.ru/xramy/",
+          "https://hibin-mon.cerkov.ru/",
+          "https://kirovsk.ru/gorod/nko/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://hibin-mon.cerkov.ru/",
+        "phones": [
+          "+7 815 315-71-18"
+        ],
+        "contact_sources": [
+          "https://hibin-mon.cerkov.ru/"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Кировск"
+      },
+      {
+        "id": "ru-murmansk-kovdor-dormition",
+        "parent": "ru-murmansk",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Dormition of the Theotokos",
+        "local": "Храм Успения Пресвятой Богородицы",
+        "seat": "Kovdor",
+        "country": "RU",
+        "address": [
+          "пер. Успенский, 1",
+          "г. Ковдор, Мурманская область"
+        ],
+        "sources": [
+          "https://mmeparh.cerkov.ru/2026/09/23/prixodskaya-osen/",
+          "https://kovdor.cerkov.ru/kontakty/",
+          "https://murmansk.travel/places/508"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://kovdor.cerkov.ru/",
+        "phones": [
+          "+7 815 353-18-07"
+        ],
+        "contact_sources": [
+          "https://kovdor.cerkov.ru/kontakty/"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Ковдор"
+      },
+      {
+        "id": "ru-murmansk-kandalaksha-nativity-saint-john-baptist",
+        "parent": "ru-murmansk",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Church of the Nativity of St John the Baptist",
+        "local": "Церковь Рождества Иоанна Предтечи",
+        "seat": "Kandalaksha",
+        "country": "RU",
+        "address": [
+          "ул. Речная, д. 18",
+          "г. Кандалакша, Мурманская область"
+        ],
+        "sources": [
+          "https://mmeparh.cerkov.ru/xramy/",
+          "https://murman-kand.blagochin.ru/xramy/",
+          "https://kandalaksha-admin.ru/index.php?Itemid=1348&item_id=5&option=com_zoo&task=item"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://murman-kand-1.cerkov.ru/",
+        "phones": [
+          "+7 815 335-55-52"
+        ],
+        "contact_sources": [
+          "https://murman-kand.blagochin.ru/xramy/"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Кандалакша"
       }
     ],
     "ru-petropavlovsk": [
@@ -1900,6 +2729,40 @@
         ],
         "contact_checked": "2026-12-16",
         "locality": "Луостари"
+      }
+    ],
+    "russia": [
+      {
+        "id": "ru-kaliningrad-baltiysk-saint-alexander-nevsky-patriarchal-metochion",
+        "parent": "russia",
+        "kind": "parish",
+        "rank": "Patriarchal Metochion",
+        "country": "RU",
+        "name": "Patriarchal Metochion of Saint Alexander Nevsky",
+        "local": "Патриаршее подворье св. кн. Александра Невского",
+        "seat": "Baltiysk",
+        "address": [
+          "238520, Россия, г. Балтийск, пр-кт. Ленина, 59а"
+        ],
+        "sources": [
+          "https://patriarchia.ru/documents/synod/2010/article/96601",
+          "https://xn--80aac3afgef8ari3a.xn--p1ai/",
+          "https://kdeparh.ru/prestolnyj-prazdnik-otmetili-na-patriarshem-podvore-2/"
+        ],
+        "checked": "2026-12-16",
+        "site": "https://xn--80aac3afgef8ari3a.xn--p1ai/",
+        "phones": [
+          "+7 911 469-23-59"
+        ],
+        "emails": [
+          "kiosev@yandex.ru"
+        ],
+        "contact_sources": [
+          "https://xn--80aac3afgef8ari3a.xn--p1ai/kontakty",
+          "https://kdeparh.ru/blagochiniya-i-xramy/xramy/#t8384"
+        ],
+        "contact_checked": "2026-12-16",
+        "locality": "Балтийск"
       }
     ]
   }

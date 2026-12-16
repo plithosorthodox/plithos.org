@@ -9019,7 +9019,7 @@
       {
         "id": "gb-sourozh-st-columb-major-saint-cuthbert",
         "parent": "gb-sourozh-newlyn-saint-cuthbert",
-        "kind": "seat",
+        "kind": "parish",
         "rank": "Worship Site",
         "name": "Community of St Cuthbert at St Columba's Church",
         "local": "Community of St Cuthbert at St Columba's Church",
@@ -9782,7 +9782,7 @@
       {
         "id": "gb-rue-daru-glasgow-archangel-gabriel-sunday-site",
         "parent": "gb-rue-daru-glasgow-archangel-gabriel",
-        "kind": "seat",
+        "kind": "parish",
         "rank": "Worship Site",
         "country": "GB",
         "name": "Parish of the Holy Archangel Gabriel (Sunday worship)",
