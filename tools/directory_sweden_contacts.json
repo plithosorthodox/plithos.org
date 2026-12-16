@@ -1,0 +1,908 @@
+{
+  "se-antioch-gothenburg-resurrection": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://kristiuppstandelse.se/kontakt/"
+    ],
+    "phones": [
+      "0704-745604"
+    ],
+    "emails": [
+      "kristiuppstandelse@gmail.com"
+    ],
+    "address": [
+      "S:t Matteus kapell, Sannaplan 1, Göteborg",
+      "Stefan Dečanskis kyrka, Runstavsgatan 9, Kortedala"
+    ],
+    "checked": "2026-12-16",
+    "sources": [
+      "https://kristiuppstandelse.se/lankar/",
+      "https://kristiuppstandelse.se/kalender/",
+      "https://www.antiochpatriarchate.org/en/page/2580/"
+    ],
+    "services": [
+      "Söndagsliturgier i S:t Matteus kapell. Lördagsliturgier i Stefan Dečanskis kyrka enligt församlingens kalender."
+    ]
+  },
+  "se-antioch-hammaro-saint-olav": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.heligeolav.se/kontakt"
+    ],
+    "emails": [
+      "kontakt@heligeolav.se"
+    ],
+    "address": [
+      "Lövnäskyrkan",
+      "Bärstavägen 1",
+      "663 41 Hammarö"
+    ],
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.heligeolav.se/om-oss",
+      "https://www.heligeolav.se/kalender",
+      "https://kristiuppstandelse.se/lankar/"
+    ]
+  },
+  "se-bg-malmo-theotokos": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://aba.government.bg/organizations/blgarsko-pravoslavno-i-kulturno-druzhestvo-sv-bogoroditsa-malmo/1630"
+    ],
+    "emails": [
+      "bginsweden@gmail.com"
+    ]
+  },
+  "se-bg-stockholm-saint-paisius": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://bg-patriarshia.bg/west-eu-diocese-temples"
+    ],
+    "phones": [
+      "+46-8-86 78 55"
+    ]
+  },
+  "se-ep-boras-entry-theotokos": {
+    "phones": [
+      "+46735614845"
+    ],
+    "emails": [
+      "stafan70@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://gomos.se/en/about-the-metropolis/parishes/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "se-ep-gothenburg-holy-trinity": {
+    "phones": [
+      "+46735614845"
+    ],
+    "emails": [
+      "stafan70@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://gomos.se/en/about-the-metropolis/parishes/"
+    ],
+    "contact_checked": "2026-12-16",
+    "sources": [
+      "https://gomos.se/en/about-the-metropolis/parishes/",
+      "https://gomos.se/en/commencement-of-the-comprehensive-restoration-of-the-holy-trinity-church-in-gothenburg-sweden/",
+      "https://www.orthodoxianewsagency.gr/foreignnews/pastoral-visit-of-the-metropolitan-of-sweden-to-boras-and-gothenburg/"
+    ],
+    "checked": "2026-12-16",
+    "address": [],
+    "services": [
+      "Kyrkan renoveras. Kontakta församlingen för aktuell gudstjänstlokal."
+    ]
+  },
+  "se-ep-jonkoping-constantine-helen": {
+    "phones": [
+      "+46735614845"
+    ],
+    "emails": [
+      "stafan70@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://gomos.se/en/about-the-metropolis/parishes/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "se-ep-kalmar-apostle-cleopas": {
+    "phones": [
+      "+46704349550",
+      "+46729654678"
+    ],
+    "emails": [
+      "christos.letsios1939@gmail.com",
+      "rigas_nikolaos@yahoo.gr"
+    ],
+    "contact_sources": [
+      "https://gomos.se/en/about-the-metropolis/parishes/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "se-ep-lulea-saint-tychon": {
+    "phones": [
+      "+46705569043"
+    ],
+    "emails": [
+      "kristertano@gmail.com"
+    ],
+    "contact_sources": [
+      "https://gomos.se/en/about-the-metropolis/parishes/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "se-ep-malmo-apostle-andrew": {
+    "phones": [
+      "+46735614845"
+    ],
+    "emails": [
+      "stafan70@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://gomos.se/en/about-the-metropolis/parishes/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "S:ta Maria kyrka",
+      "Södervärnsgatan 8",
+      "214 27 Malmö"
+    ],
+    "address_source": "https://greekorthodoxchurchmalmo.com/%CE%B5%CE%BD%CE%BF%CF%81%CE%AF%CE%B1/",
+    "sources": [
+      "https://gomos.se/en/about-the-metropolis/parishes/",
+      "https://greekorthodoxchurchmalmo.com/%CE%B5%CE%BD%CE%BF%CF%81%CE%AF%CE%B1/",
+      "https://greekorthodoxchurchmalmo.com/category/%CE%B8%CE%B5%CE%AF%CE%B1-%CE%BB%CE%B5%CE%B9%CF%84%CE%BF%CF%85%CF%81%CE%B3%CE%AF%CE%B1/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "se-ep-orebro-demetrios-nestor": {
+    "phones": [
+      "+46739155267"
+    ],
+    "emails": [
+      "gearv23@gmail.com"
+    ],
+    "contact_sources": [
+      "https://gomos.se/en/about-the-metropolis/parishes/",
+      "https://grekiskortodoxakyrkan.se/kontakt/"
+    ],
+    "contact_checked": "2026-12-16",
+    "site": "https://grekiskortodoxakyrkan.se/",
+    "sources": [
+      "https://gomos.se/en/about-the-metropolis/parishes/",
+      "https://grekiskortodoxakyrkan.se/om-oss/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "se-ep-overkalix-transfiguration-mission": {
+    "phones": [
+      "+46705677529"
+    ],
+    "emails": [
+      "bengt.pohjanen@sirillus.se"
+    ],
+    "contact_sources": [
+      "https://gomos.se/en/about-the-metropolis/parishes/"
+    ],
+    "contact_checked": "2026-12-16",
+    "site": "https://www.kristiforklaring.se/",
+    "sources": [
+      "https://gomos.se/en/about-the-metropolis/parishes/",
+      "https://www.kristiforklaring.se/start.htm",
+      "https://www.visitoverkalix.se/en/see-och-do/places-to-visit/sirillus-orthodox-church-and-icon-gallery/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "se-ep-rattvik-saint-nicholas-hermitage": {
+    "seat": "Rättvik",
+    "sources": [
+      "https://gomos.se/en/about-the-metropolis/parishes/",
+      "https://gomos.se/en/hierarchical-divine-liturgy-at-the-st-nicholas-hermitage-in-rattvik-2/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "se-ep-stockholm-saint-george-cathedral": {
+    "phones": [
+      "+4686123481"
+    ],
+    "emails": [
+      "frbartholomeos@gmail.com"
+    ],
+    "contact_sources": [
+      "https://gomos.se/en/about-the-metropolis/parishes/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "se-ep-stockholm-saint-nicholas-finnish": {
+    "phones": [
+      "+4686121409"
+    ],
+    "emails": [
+      "info@ortodox-finsk.se"
+    ],
+    "contact_sources": [
+      "https://gomos.se/en/about-the-metropolis/parishes/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "se-ep-uppsala-saint-paul": {
+    "phones": [
+      "+4618532023",
+      "+46735614845"
+    ],
+    "emails": [
+      "stafan70@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://gomos.se/en/about-the-metropolis/parishes/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "se-ge-stockholm-saint-anna-novgorod": {
+    "address": [
+      "Kyrkvägen 27",
+      "182 74 Stocksund"
+    ],
+    "checked": "2026-12-16",
+    "sources": [
+      "https://heligaanna.nu/om-oss/",
+      "https://heligaanna.nu/hitta-till-oss/",
+      "https://heligaanna.nu/gudstjanster/"
+    ],
+    "address_source": "https://heligaanna.nu/hitta-till-oss/"
+  },
+  "se-mk-gothenburg-cyril-methodius": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://mpc-oa.se/kontakt-goteborg/"
+    ],
+    "phones": [
+      "031-48 36 21"
+    ],
+    "emails": [
+      "goteborg@mpc-oa.se"
+    ]
+  },
+  "se-mk-malmo-saint-naum": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://mpc-oa.se/kontakt-malmo/",
+      "https://mpc-oa.se/home/"
+    ],
+    "phones": [
+      "040-19 28 02"
+    ],
+    "emails": [
+      "malmo@mpc-oa.se"
+    ]
+  },
+  "se-ro-boden-lady-of-lapland": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-suediei/"
+    ],
+    "phones": [
+      "+46 722 123 129"
+    ],
+    "emails": [
+      "bacalu_ovidiu@yahoo.com"
+    ]
+  },
+  "se-ro-boras-unfading-flower": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-suediei/"
+    ],
+    "phones": [
+      "+46 720 167 104"
+    ],
+    "emails": [
+      "hoha.andrei@gmail.com"
+    ]
+  },
+  "se-ro-eskilstuna-light-of-world": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-suediei/"
+    ],
+    "phones": [
+      "+46 738 946 093"
+    ],
+    "emails": [
+      "cosmin.dobrila@yahoo.com"
+    ]
+  },
+  "se-ro-forsbacka-prodromita": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-suediei/"
+    ],
+    "phones": [
+      "+46 736 333 896"
+    ],
+    "emails": [
+      "huminiuc3107@yahoo.com"
+    ]
+  },
+  "se-ro-gothenburg-inexhaustible-cup": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-suediei/"
+    ],
+    "phones": [
+      "+46 31 135 984",
+      "+46 736 457 385",
+      "+46 769 157 397"
+    ],
+    "emails": [
+      "culaienache@hotmail.com",
+      "silviualiniosif@yahoo.com",
+      "ionel.dafinoiu@yahoo.se"
+    ]
+  },
+  "se-ro-helsingborg-voice-of-pure-joy": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-suediei/"
+    ],
+    "phones": [
+      "+46 760 144 650",
+      "+46 700 050 294"
+    ],
+    "emails": [
+      "octavianmuresan@yahoo.com",
+      "andreiice86@yahoo.com"
+    ],
+    "site": "https://www.biserica-ortodoxa-helsingborg.se/"
+  },
+  "se-ro-huddinge-dormition": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-suediei/"
+    ],
+    "phones": [
+      "+46 704 321 980"
+    ],
+    "emails": [
+      "preot.borca@gmail.com"
+    ]
+  },
+  "se-ro-jonkoping-protectress-of-orphans": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-suediei/"
+    ],
+    "phones": [
+      "+46 704 902 678"
+    ],
+    "emails": [
+      "ovidiu82bancila@yahoo.com"
+    ],
+    "address": [
+      "Ceciliakyrka",
+      "Ceciliagatan 20",
+      "553 10 Jönköping"
+    ],
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.bisericajonkoping.se/",
+      "https://karta.jonkoping.se/gatunamn/?gata=Ceciliagatan&ort=J%C3%B6nk%C3%B6ping",
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-suediei/"
+    ]
+  },
+  "se-ro-leksand-peter-paul": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-suediei/"
+    ],
+    "phones": [
+      "+46 705 412 518",
+      "+46 793 544 912"
+    ],
+    "emails": [
+      "mikaelliljestrom@gmail.com",
+      "serafim.lundkvist@gmail.com"
+    ],
+    "site": "https://www.dalaortodox.se/"
+  },
+  "se-ro-lund-guide-of-youth": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-suediei/"
+    ],
+    "phones": [
+      "+46 707 344 893"
+    ],
+    "emails": [
+      "justin_gherasim@yahoo.com"
+    ],
+    "address": [
+      "Sandgatan 8",
+      "224 81 Lund"
+    ],
+    "checked": "2026-12-16",
+    "sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-suediei/"
+    ],
+    "address_source": "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-suediei/"
+  },
+  "se-ro-malmo-pentecost": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-suediei/"
+    ],
+    "phones": [
+      "+46 40 134 654"
+    ]
+  },
+  "se-ro-nybro-saved-from-drowning": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-suediei/"
+    ],
+    "phones": [
+      "+46 735 326 229",
+      "+46 724 482 951"
+    ],
+    "emails": [
+      "andrei.vdanila86@gmail.com"
+    ]
+  },
+  "se-ro-solvesborg-nursing-mother": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-suediei/"
+    ],
+    "phones": [
+      "+46 768 845 819",
+      "+46 707 276 715"
+    ],
+    "emails": [
+      "alinioanpopa@gmail.com",
+      "constantinvnicolescu@gmail.com"
+    ]
+  },
+  "se-ro-stockholm-saint-george": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-suediei/"
+    ],
+    "phones": [
+      "+46 736 000 337",
+      "+46 709 617 342"
+    ],
+    "emails": [
+      "bors.td@hotmail.com",
+      "eleisonme@gmail.com"
+    ]
+  },
+  "se-ro-trollhattan-saint-nectarios": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-suediei/"
+    ],
+    "phones": [
+      "+46 736 457 385"
+    ],
+    "emails": [
+      "silviualiniosif@yahoo.com"
+    ]
+  },
+  "se-ro-tungelsta-holy-trinity": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-suediei/"
+    ],
+    "phones": [
+      "+46 701 054 955",
+      "+46 704 070 632"
+    ],
+    "emails": [
+      "faderioan1@gmail.com",
+      "pr_balan@hotmail.com"
+    ]
+  },
+  "se-ro-uppsala-guide-of-children": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-suediei/"
+    ],
+    "phones": [
+      "+46 762 517 997"
+    ],
+    "emails": [
+      "pacurar_dan_virgil@yahoo.com"
+    ],
+    "site": "https://ortodoxuppsala.se/parohia-romaneasca/"
+  },
+  "se-ro-vaxjo-full-of-grace": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-suediei/"
+    ],
+    "phones": [
+      "+46 761 054 109"
+    ],
+    "emails": [
+      "parohia.vaxjo@gmail.com"
+    ],
+    "site": "https://parohiavaxjo.se/"
+  },
+  "se-ru-gavle-dormition": {
+    "site": "https://gavle.cerkov.ru/",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://sweden.cerkov.ru/prixody/",
+      "https://gavle.cerkov.ru/",
+      "https://www.sverigesradio.se/artikel/stiftsledningen-vi-borde-ha-varit-oppna-med-var-ryska-uthyrning"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://gavle.cerkov.ru/kontakty/"
+    ],
+    "phones": [
+      "+46 70 344 96 65",
+      "+46 70 768 76 63"
+    ],
+    "emails": [
+      "ryskortodoxa@telia.com"
+    ]
+  },
+  "se-ru-gothenburg-protection": {
+    "site": "https://goteborg.cerkov.ru/",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://sweden.cerkov.ru/prixody/",
+      "https://goteborg.cerkov.ru/prixod/",
+      "https://spc-geteborg.org/"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://goteborg.cerkov.ru/kontakty/"
+    ],
+    "phones": [
+      "+46 31 14 81 97",
+      "+45 51 64 70 57"
+    ],
+    "emails": [
+      "swedencerkov@gmail.com"
+    ],
+    "address": [
+      "Runstavsgatan 9",
+      "415 31 Göteborg"
+    ]
+  },
+  "se-ru-helsingborg-resurrection": {
+    "site": "https://helsingborg.cerkov.ru/",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://sweden.cerkov.ru/prixody/",
+      "https://helsingborg.cerkov.ru/raspisanie-bogosluzhenij/",
+      "https://media.helsingborg.se/uploads/networks/1/2015/02/Bevprogram_HBG_Stadskarna_AtillJ_2002_sbf.pdf#page=39"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://helsingborg.cerkov.ru/kontakty/"
+    ],
+    "phones": [
+      "+46 70 304 11 82",
+      "+45 51 64 70 57"
+    ],
+    "emails": [
+      "sergiysp@mail.ru"
+    ],
+    "address": [
+      "Nedre Eneborgsvägen 7",
+      "252 68 Helsingborg"
+    ]
+  },
+  "se-ru-jonkoping-archangel-michael": {
+    "site": "https://jonkoping.cerkov.ru/",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://sweden.cerkov.ru/prixody/",
+      "https://jonkoping.cerkov.ru/raspisanie/",
+      "https://katolskakyrkan-app.azurewebsites.net/hitta-din-narmaste-kyrka-eller-forsamling/s-t-franciskus-jonkoping"
+    ],
+    "address": []
+  },
+  "se-ru-karlstad-look-down-with-mercy": {
+    "site": "https://karlstad.cerkov.ru/",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://sweden.cerkov.ru/prixody/",
+      "https://karlstad.cerkov.ru/raspisanie/",
+      "https://www.katolskakyrkankarlstad.se/ws/media-library/a9c08901a49846b596f962eaad4cd1ec/english.pdf#page=12"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://karlstad.cerkov.ru/kontakty/"
+    ],
+    "emails": [
+      "swedencerkov@gmail.com"
+    ],
+    "address": [
+      "Drottninggatan 38",
+      "652 25 Karlstad"
+    ]
+  },
+  "se-ru-lulea-unexpected-joy": {
+    "site": "https://lulea.cerkov.ru/",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://sweden.cerkov.ru/prixody/",
+      "https://lulea.cerkov.ru/raspisanie/",
+      "https://www.svenskakyrkan.se/nederlulea/porsokyrkans-verksamheter-flyttar-tillfalligt"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://lulea.cerkov.ru/kontakty/"
+    ],
+    "phones": [
+      "+46 72 539 07 37"
+    ],
+    "emails": [
+      "swedencerkov@gmail.com"
+    ],
+    "address": [],
+    "services": [
+      "Kontakta församlingen för aktuell gudstjänstlokal."
+    ]
+  },
+  "se-ru-stockholm-saint-sergius": {
+    "site": "https://stockholm.swedencerkov.com/",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://sweden.cerkov.ru/prixody/",
+      "https://stockholm.swedencerkov.com/",
+      "https://stockholm.cerkov.ru/kontakty/"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://stockholm.cerkov.ru/kontakty/"
+    ],
+    "emails": [
+      "swedencerkov@gmail.com"
+    ],
+    "address": [
+      "Solkraftsvägen 16A",
+      "135 70 Stockholm"
+    ]
+  },
+  "se-ru-umea-peter-paul": {
+    "site": "https://www.ortodoxakyrkan.com/",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://sweden.cerkov.ru/prixody/",
+      "https://www.ortodoxakyrkan.com/om",
+      "https://www.ortodoxakyrkan.com/artiklar/helige-aposteln-andreas-vigilia-och-liturgi"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ortodoxakyrkan.com/kontakt"
+    ],
+    "phones": [
+      "+46 70 456 89 43"
+    ],
+    "emails": [
+      "marcus3@protonmail.com"
+    ],
+    "address": [],
+    "services": [
+      "Kontakta församlingen för aktuell gudstjänstlokal."
+    ]
+  },
+  "se-ru-uppsala-saint-nicholas": {
+    "site": "https://uppsala.cerkov.ru/",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://sweden.cerkov.ru/prixody/",
+      "https://uppsala.cerkov.ru/"
+    ]
+  },
+  "se-ru-vasteras-kazan-icon": {
+    "site": "https://vasteras.cerkov.ru/",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://sweden.cerkov.ru/prixody/",
+      "https://vasteras.cerkov.ru/",
+      "https://vasteras.cerkov.ru/raspisanie/"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://vasteras.cerkov.ru/kontakty/"
+    ],
+    "phones": [
+      "+46 70 768 76 63"
+    ],
+    "emails": [
+      "ryskortodoxa@telia.com"
+    ]
+  },
+  "se-sr-bredared-holy-trinity-monastery": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.spc.rs/sr/news/18390.krsna-slava-episkopa-jeroteja.html",
+      "https://www.crkva.se/razno/kloster.htm",
+      "https://www.mucf.se/sites/default/files/2025/11/serbisk-ort.2024.master.pdf"
+    ],
+    "phones": [
+      "+46 33 24 51 88"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.crkva.se/razno/kloster.htm",
+      "https://svenskforetagskatalog.hk-r.se/heliga-treenighetens-kloster---176059"
+    ]
+  },
+  "se-sr-gothenburg-stephen-decani": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://spc-geteborg.org/"
+    ],
+    "phones": [
+      "+46 76 906 05 66"
+    ],
+    "emails": [
+      "info@spc-geteborg.org"
+    ],
+    "site": "https://spc-geteborg.org/",
+    "address": [
+      "Runstavsgatan 9",
+      "415 31 Göteborg"
+    ],
+    "checked": "2026-12-16",
+    "sources": [
+      "https://spc-geteborg.org/",
+      "https://www.mucf.se/sites/default/files/2025/11/serbisk-ort.2024.master.pdf"
+    ]
+  },
+  "se-sr-halmstad-saint-paraskeva": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://svetapetka.se/kontaktiraj-nas/"
+    ],
+    "phones": [
+      "+46 73 507 00 80",
+      "+46 70 497 74 48"
+    ],
+    "emails": [
+      "jezdicslobodan@gmail.com",
+      "milan_vukasin@hotmail.com"
+    ]
+  },
+  "se-sr-helsingborg-saint-basil": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://svetivasilije.se/sv/"
+    ],
+    "phones": [
+      "+46 42 18 17 36"
+    ],
+    "emails": [
+      "info@svetivasilije.se"
+    ],
+    "site": "https://svetivasilije.se/",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://svetivasilije.se/sv/",
+      "https://www.mucf.se/sites/default/files/2025/11/serbisk-ort.2024.master.pdf"
+    ]
+  },
+  "se-sr-jonkoping-nativity-theotokos": {
+    "phones": [
+      "+46 393 223 41"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.crkva.se/razno/kontakta_oss.htm",
+      "https://www.gnosjoregion.se/foretag/serbisk-ortodoxa-forsamling-guds-moder"
+    ]
+  },
+  "se-sr-kristianstad-saint-demetrius": {
+    "site": "https://www.kyrktorget.se/d.hel.demetrios.o.forsamling",
+    "address": [
+      "Allégatan 18",
+      "291 59 Kristianstad"
+    ],
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.kyrktorget.se/d.hel.demetrios.o.forsamling",
+      "https://www.mucf.se/sites/default/files/2025/11/serbisk-ort.2024.master.pdf"
+    ],
+    "phones": [
+      "+46 70 544 93 47"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.kyrktorget.se/d.hel.demetrios.o.forsamling"
+    ]
+  },
+  "se-sr-malmo-cyril-methodius": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://crkva.se/"
+    ],
+    "emails": [
+      "info@crkva.se"
+    ]
+  },
+  "se-sr-olofstrom-saint-george-monastery": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.manastirulofstrom.se/kontakt.php"
+    ],
+    "phones": [
+      "+46 73 982 44 18"
+    ],
+    "emails": [
+      "manastirolofstrom@gmail.com"
+    ],
+    "site": "https://www.manastirulofstrom.se/",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.manastirulofstrom.se/kontakt.php",
+      "https://www.mucf.se/sites/default/files/2025/11/serbisk-ort.2024.master.pdf"
+    ]
+  },
+  "se-sr-stockholm-saint-sava": {
+    "site": "https://www.crkvastokholm.se/",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.crkvastokholm.se/",
+      "https://www.mucf.se/sites/default/files/2025/11/serbisk-ort.2024.master.pdf"
+    ]
+  },
+  "se-sr-vasteras-saint-nicholas": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.vesterossvetinikola.se/%D1%81%D0%B2%D0%B5%D1%88%D1%82%D0%B5%D0%BD%D0%B8%D0%BA/"
+    ],
+    "phones": [
+      "+46 73 934 04 88"
+    ],
+    "emails": [
+      "nebojsaaksic@hotmail.com"
+    ],
+    "site": "https://www.vesterossvetinikola.se/",
+    "address": [
+      "Viksängskyrkan",
+      "Björnövägen 14",
+      "721 31 Västerås"
+    ],
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.vesterossvetinikola.se/%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D0%B5%D0%B4-%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D1%9A%D0%B0/vasteras/",
+      "https://www.svenskakyrkan.se/platser/12991-vasteras-pastorat-viksangskyrkan",
+      "https://www.mucf.se/sites/default/files/2025/11/serbisk-ort.2024.master.pdf"
+    ]
+  },
+  "se-sr-vaxtorp-protection-monastery": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.spc.rs/sr/news/18068.slava-manastira-pokrova-presvete-bogorodice-u-svedskoj.html",
+      "https://www.crkva.se/razno/kontakta_oss.htm",
+      "https://www.mucf.se/sites/default/files/2025/11/serbisk-ort.2024.master.pdf"
+    ],
+    "phones": [
+      "+46 435 800 60"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.crkva.se/razno/kontakta_oss.htm",
+      "https://www.eniro.se/serbisk-ortodoxa+kyrkans+biskopsstift+f%C3%B6r+ska+v%C3%A5xtorp/14360750/firma"
+    ]
+  },
+  "se-uoc-stockholm-pochaiv-icon": {
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ukrortodox.com/kontakty"
+    ],
+    "phones": [
+      "+380 68 143 40 19"
+    ]
+  }
+}

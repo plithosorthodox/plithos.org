@@ -12,8 +12,11 @@ Sweden's contribution without writing shared branch payloads.
 import argparse
 import json
 import sys
+from pathlib import Path
 
 
+CONTACT_REVIEW = json.loads(Path(__file__).with_name(
+    "directory_sweden_contacts.json").read_text(encoding="utf-8"))
 CHECKED = "2026-11-14"
 
 EP_SWEDEN = "https://gomos.se/en/about-the-metropolis/parishes/"
@@ -776,6 +779,72 @@ ROWS = {
 }
 
 
+ROWS["sr-scandinavia"].extend([
+    dict(
+        id='se-sr-lund-saint-demetrius-worship-site',
+        name='Saint Demetrios Parish Worship Site in Lund',
+        local='Den Helige Demetrios Ortodoxa Församling i Lund, Laurentiistiftelsens kyrka',
+        parent='se-sr-kristianstad-saint-demetrius',
+        kind='parish',
+        rank='Worship Site',
+        country='SE',
+        seat='Lund',
+        address=['Laurentiistiftelsens kyrka', 'Kastanjegatan 19', '224 56 Lund'],
+        sources=[
+            'https://www.kyrktorget.se/d.hel.demetrios.o.forsamling/kalender/',
+            'https://www.kyrktorget.se/d.hel.demetrios.o.forsamling',
+            'https://laurentiistiftelsen.squarespace.com/',
+        ],
+        checked='2026-12-16',
+    ),
+    dict(
+        id='se-sr-olofstrom-saint-george-parish',
+        name='Saint George Serbian Orthodox Parish in Olofström',
+        local='Парохија Светог великомученика Георгија у Улофстрому',
+        parent='sr-scandinavia',
+        kind='parish',
+        rank='Parish',
+        country='SE',
+        seat='Olofström',
+        address=['Järnvägsgatan 34', '293 39 Olofström'],
+        sources=[
+            'https://www.manastirulofstrom.se/kontakt.php',
+            'https://www.manastirulofstrom.se/manastir.php',
+            'https://www.mucf.se/sites/default/files/2025/11/serbisk-ort.2024.master.pdf',
+        ],
+        checked='2026-12-16',
+        site='https://www.manastirulofstrom.se/',
+        phones=['+46 73 982 44 18'],
+        contact_checked='2026-12-16',
+        contact_sources=['https://www.manastirulofstrom.se/kontakt.php'],
+        emails=['manastirolofstrom@gmail.com'],
+    ),
+    dict(
+        id='se-sr-uppsala-saint-nicholas-worship-site',
+        name='Saint Nicholas Serbian Orthodox Parish Worship Site in Uppsala',
+        local='S:t Nikolaj serbisk-ortodoxa kyrka, Salabackekyrkan',
+        parent='se-sr-vasteras-saint-nicholas',
+        kind='parish',
+        rank='Worship Site',
+        country='SE',
+        seat='Uppsala',
+        address=['Salabackekyrkan', 'Lästmakargatan 7B', '754 34 Uppsala'],
+        sources=[
+            'https://www.vesterossvetinikola.se/%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D0%B5%D0%B4-%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D1%9A%D0%B0/uppsala/',
+            'https://ortodoxuppsala.se/kontaktuppgifter-till-forsamlingarna/',
+            'https://www.svenskakyrkan.se/uppsala/salabackekyrkan',
+        ],
+        checked='2026-12-16',
+    ),
+])
+
+_contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
+if CONTACT_REVIEW.keys() - _contact_rows.keys():
+    raise ValueError("Sweden contact review references unknown locations")
+for _id, _update in CONTACT_REVIEW.items():
+    _contact_rows[_id].update(_update)
+
+
 ENGLISH_NAMES = {
     item["id"]: item["name"]
     for source_rows in ROWS.values()
@@ -791,7 +860,7 @@ EXPECTED = {
     "mk-europe": 2,
     "ro-northern-europe": 43,
     "russia": 10,
-    "sr-scandinavia": 13,
+    "sr-scandinavia": 16,
     "ukraine-ocu": 1,
     "ukraine-uoc": 2,
 }
@@ -860,7 +929,7 @@ def build():
         raise ValueError("Sweden parent counts changed: %r" % actual)
     row_ids = {item["id"] for source_rows in ROWS.values()
                for item in source_rows}
-    if set(ENGLISH_NAMES) != row_ids or len(ENGLISH_NAMES) != 102:
+    if set(ENGLISH_NAMES) != row_ids or len(ENGLISH_NAMES) != 105:
         raise ValueError("Sweden English name coverage changed")
     return payloads
 
@@ -891,7 +960,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2))
         return 0
-    print("Sweden branches: 102 rows")
+    print("Sweden branches: 105 rows")
     for parent, entry in manifest(payloads).items():
         print("%s: %d" % (parent, entry["count"]))
     return 0

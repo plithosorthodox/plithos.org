@@ -236,5 +236,614 @@
       "source": "https://www.skr.org/en/member-churches/",
       "note": "The Christian Council of Sweden corroborates the canonical church families and parallel Ukrainian chaplain mission represented in Sweden."
     }
-  ]
+  ],
+  "current_parish_review": {
+    "se-moscow-patriarchate-contacts": {
+      "v": 1,
+      "country": "SE",
+      "checked": "2026-12-16",
+      "scope": "Patriarchal Parishes of the Moscow Patriarchate in Sweden and ROCOR Swedish venues",
+      "method": "Compare all 10 existing stable IDs with the official deanery and direct parish sites, consult current worship pages and official hosts, and compare ROCOR Synodal, diocesan and Western Rite directories.",
+      "parish_rosters": [
+        "https://sweden.cerkov.ru/prixody/",
+        "https://sweden.cerkov.ru/prihodi/",
+        "https://sweden.cerkov.ru/duxovenstvo/"
+      ],
+      "counts": {
+        "reviewed": 10,
+        "new_rows": 0,
+        "new_site_fields": 10,
+        "phone_values": 9,
+        "email_values": 8,
+        "nonempty_address_changes": 4,
+        "withheld_old_addresses": 3
+      },
+      "address_evidence": {
+        "se-ru-stockholm-saint-sergius": {
+          "result": "moved",
+          "evidence": "Current parish site specifies Solkraftsvägen 16A, 135 70 Stockholm, second floor. Retain the former site's independently published parish inbox and withhold prior clergy phone.",
+          "sources": [
+            "https://stockholm.swedencerkov.com/",
+            "https://stockholm.cerkov.ru/kontakty/",
+            "https://ortodoxagudstjanster.se/parishes"
+          ]
+        },
+        "se-ru-vasteras-kazan-icon": {
+          "result": "confirmed",
+          "evidence": "The parish's 2026 Lent and Pascha schedule repeats the existing visitor address; no closure or relocation verified.",
+          "sources": [
+            "https://vasteras.cerkov.ru/raspisanie/",
+            "https://vasteras.cerkov.ru/kontakty/"
+          ]
+        },
+        "se-ru-gothenburg-protection": {
+          "result": "postal code added",
+          "evidence": "Own parish identifies Serbian host at Runstavsgatan 9; host's current site verifies 415 31. Host parish is a separate community at this shared site. Omit the suspect gmail.ru address on Moscow parish contact page.",
+          "sources": [
+            "https://goteborg.cerkov.ru/prixod/",
+            "https://goteborg.cerkov.ru/kontakty/",
+            "https://spc-geteborg.org/"
+          ]
+        },
+        "se-ru-karlstad-look-down-with-mercy": {
+          "result": "number corrected",
+          "evidence": "Parish's latest linked service page (2022) directs attendees to a former Catholic room at Drottninggatan 38, courtyard entrance. Catholic publication and independent parish listing verify postal code 652 25. Parent map gives inconsistent number 31. More recent Orthodox service dates unverified.",
+          "sources": [
+            "https://karlstad.cerkov.ru/raspisanie/",
+            "https://www.katolskakyrkankarlstad.se/ws/media-library/a9c08901a49846b596f962eaad4cd1ec/english.pdf#page=12",
+            "https://mimoji.com/se-se/listing/rysk-ortodox-f-rsamling-i-karlstad/941482"
+          ]
+        },
+        "se-ru-lulea-unexpected-joy": {
+          "result": "former venue withheld",
+          "evidence": "Church of Sweden closed Porsökyrkan during autumn term 2026 for renovation. No Orthodox evidence for alternative addresses advertised exclusively for Lutheran programs. Retain parish entity and verified public contacts.",
+          "sources": [
+            "https://lulea.cerkov.ru/raspisanie/",
+            "https://www.svenskakyrkan.se/nederlulea/porsokyrkans-verksamheter-flyttar-tillfalligt"
+          ]
+        },
+        "se-ru-umea-peter-paul": {
+          "result": "former venue withheld",
+          "evidence": "Current official site explicitly reports no permanent meeting place or parish priest, with hired venues and monthly liturgy. Posted liturgy 13 December 2026; only current published role contact retained.",
+          "sources": [
+            "https://www.ortodoxakyrkan.com/om",
+            "https://www.ortodoxakyrkan.com/kontakt",
+            "https://www.ortodoxakyrkan.com/artiklar/helige-aposteln-andreas-vigilia-och-liturgi"
+          ]
+        },
+        "se-ru-uppsala-saint-nicholas": {
+          "result": "no address added",
+          "evidence": "Only 2022 service material identifies Sankta Maria kyrka, Stenhagsvägen 201, 752 60 Uppsala. Secondary information calls venue variable. Listed prior shared rector contact not reused without current evidence.",
+          "sources": [
+            "https://uppsala.cerkov.ru/2018/07/23/raspisanie-bogosluzhenij-na-2018-g/",
+            "https://uppsala.cerkov.ru/kontakty/",
+            "https://www.ortodoxakyrkan.se/uppsala-forsamling"
+          ]
+        },
+        "se-ru-gavle-dormition": {
+          "result": "no address added",
+          "evidence": "Älvkarleby parish's Marma kyrka lease ended after 2023. Local Orthodox contact page confirms variable venues around Gävle and independently verifies pastoral role contact. Older Hemlingby reference did not verify current Orthodox recurrence.",
+          "sources": [
+            "https://gavle.cerkov.ru/raspisanie/",
+            "https://www.sverigesradio.se/artikel/stiftsledningen-vi-borde-ha-varit-oppna-med-var-ryska-uthyrning",
+            "https://ortodoxuppsala.se/kontaktuppgifter-till-forsamlingarna/"
+          ]
+        },
+        "se-ru-jonkoping-archangel-michael": {
+          "result": "former venue withheld",
+          "evidence": "The MP site's 2022 schedule supersedes Catholic S:t Franciskus on Klostergatan 70B and names Romanian-owned Ceciliakyrkan. Latest MP recurrence at that venue is unverified. MP schedule's former house number 10 and Romanian diocese's former 20 are superseded for the Romanian parish by corroborated Ceciliagatan 20; do not transplant the host address to the Moscow parish without contemporary worship confirmation.",
+          "sources": [
+            "https://jonkoping.cerkov.ru/raspisanie/",
+            "https://katolskakyrkan-app.azurewebsites.net/hitta-din-narmaste-kyrka-eller-forsamling/s-t-franciskus-jonkoping",
+            "https://www.bisericajonkoping.se/",
+            "https://www.hitta.se/verksamhet/rumanska-ortodoxa-forsamling-i-jonkoping-fkqqbbzij"
+          ]
+        },
+        "se-ru-helsingborg-resurrection": {
+          "result": "house number added",
+          "evidence": "Own parish's latest linked service page (2024) gives number 7, independently confirmed as the Serbian Orthodox host church by municipal inventory; retain both communities.",
+          "sources": [
+            "https://helsingborg.cerkov.ru/raspisanie-bogosluzhenij/",
+            "https://media.helsingborg.se/uploads/networks/1/2015/02/Bevprogram_HBG_Stadskarna_AtillJ_2002_sbf.pdf#page=39"
+          ]
+        }
+      },
+      "held_leads": [
+        {
+          "place": "Arboga and possible Västerås-area Saint Nicholas events",
+          "reason": "Older deanery catechism material and 2019 clergy interview describe regular Swedish-language services in Arboga but the official ten-place roster and current Västerås schedule yielded no active Arboga address or schedule.",
+          "sources": [
+            "https://sweden.cerkov.ru/o-kreshhenii/o-besedax/",
+            "https://www.pravoslavie.ru/124737.html",
+            "https://vasteras.cerkov.ru/raspisanie/"
+          ]
+        },
+        {
+          "place": "ROCOR Western Rite Stockholm (Holy Protection), Gothenburg (Saints Halvard and Nicholas), Johanneshov (Holy Archangels Skete), plus the Stockholm parish's historic Lidingö/Sigtuna hosts",
+          "reason": "2018 official announcement is historical. Third-party page provides leads and gives the social page's last update as 2024. Current Synodal listing, 2026 Western Europe diocesan PDF and Western Rite listing yielded no Swedish sites. No new active rows.",
+          "sources": [
+            "https://www.rocor-wr.org/news",
+            "https://www.westernorthodox.info/parishes/sweden/",
+            "https://directory.synod.com/listings/",
+            "https://orthodox-europe.org/wp-content/uploads/2025/12/2026-Diocese-of-GB-and-W-Europe-Directory-PDF.pdf",
+            "https://www.rocor-wr.org/parishes"
+          ]
+        },
+        {
+          "place": "Linköping (Saint John the Theologian) and Hållnäs (Holy Cross skete)",
+          "reason": "Historical records, third-party directory, public association registration, and venue address do not establish current canonical affiliation or recurring public worship. Current Archdiocese Western European Scandinavian deanery lists Norwegian sites but no matching Swedish site. These are not Patriarchal Parishes rows in the current ten.",
+          "sources": [
+            "https://archeveche.eu/lieu-type/doyenne-de-scandinavie/",
+            "https://movendilinkoping.se/framsida/om-iogt-nto/lokaler/",
+            "https://foretagskartan.frisko.se/helige-johannes-teologens-kyrka-stolplyckekapellet---106812",
+            "https://www.allabolag.se/foretag/st%C3%B6df%C3%B6reningen-det-heliga-korsets-ortodoxa-skete/h%C3%A5lln%C3%A4s/-/3OPJPDPI0000"
+          ]
+        }
+      ]
+    },
+    "se-serbian-scandinavia": {
+      "v": 1,
+      "country": "SE",
+      "checked": "2026-12-16",
+      "scope": "Serbian Orthodox Diocese of Scandinavia, Sweden. First verified group.",
+      "records": [
+        {
+          "id": "se-sr-stockholm-saint-sava",
+          "decision": "update",
+          "source": "https://www.crkvastokholm.se/",
+          "details": "Current parish site confirms existing worship address. Older national and parish directory phone listings differ, so no phone or named email was transferred."
+        },
+        {
+          "id": "se-sr-malmo-cyril-methodius",
+          "decision": "update",
+          "source": "https://crkva.se/",
+          "details": "The contemporary first-party parish home lists the shared inbox and displays its phone as a placeholder. Earlier parish-hosted listings show a landline and a sector mobile, but the corresponding present status is insufficiently clear."
+        },
+        {
+          "id": "se-sr-gothenburg-stephen-decani",
+          "decision": "update",
+          "source": "https://spc-geteborg.org/",
+          "details": "The parish website gives postcode 415 31 and the contact section presents this number as a current parish clergy contact."
+        },
+        {
+          "id": "se-sr-olofstrom-saint-george-monastery",
+          "decision": "update",
+          "source": "https://www.manastirulofstrom.se/kontakt.php",
+          "details": "The shared parish and monastery administration has one explicit public contact at the existing venue. No duplicate parish identity is inferred from the joint name."
+        },
+        {
+          "id": "se-sr-helsingborg-saint-basil",
+          "decision": "update",
+          "source": "https://svetivasilije.se/sv/",
+          "details": "Institutional phone and email shown together in the first-party public footer."
+        },
+        {
+          "id": "se-sr-halmstad-saint-paraskeva",
+          "decision": "update",
+          "source": "https://svetapetka.se/kontaktiraj-nas/",
+          "details": "Both pairs come from the current public parish clergy contact page. The proposed building is under fundraising and not a separate active venue."
+        },
+        {
+          "id": "se-sr-vasteras-saint-nicholas",
+          "decision": "update",
+          "source": "https://www.vesterossvetinikola.se/%D1%81%D0%B2%D0%B5%D1%88%D1%82%D0%B5%D0%BD%D0%B8%D0%BA/",
+          "details": "The parish's currently published worship schedule provides the host church and actual worship address. The host confirms the street and postcode. The parish publicly lists a dedicated clergy contact in role. Its Rönninge contact address and the host Lutheran church's contacts were not used."
+        }
+      ]
+    },
+    "se-serbian-scandinavia-followup": {
+      "v": 1,
+      "country": "SE",
+      "checked": "2026-12-16",
+      "scope": "Serbian Orthodox Diocese of Scandinavia, Sweden and Finland overlap. Second group.",
+      "records": [
+        {
+          "id": "se-sr-kristianstad-saint-demetrius",
+          "decision": "update",
+          "sources": [
+            "https://www.kyrktorget.se/d.hel.demetrios.o.forsamling",
+            "https://www.kyrktorget.se/d.hel.demetrios.o.forsamling/kalender/"
+          ],
+          "details": "The first-party parish profile is operated through Kyrktorget and identifies itself as the parish website. Its active December 2026 calendar, published telephone, and visit address substantiate the current postal code and spelling. Source publishes no email."
+        },
+        {
+          "id": "se-sr-jonkoping-nativity-theotokos",
+          "decision": "update",
+          "sources": [
+            "https://www.crkva.se/razno/kontakta_oss.htm",
+            "https://www.gnosjoregion.se/foretag/serbisk-ortodoxa-forsamling-guds-moder"
+          ],
+          "details": "The church-published older landline is also listed under the active institution and exact Vaggeryd church address on the regional business portal. Older personal mobile and unrelated tenants were not used."
+        },
+        {
+          "id": "se-sr-bredared-holy-trinity-monastery",
+          "decision": "update",
+          "sources": [
+            "https://www.spc.rs/sr/news/18390.krsna-slava-episkopa-jeroteja.html",
+            "https://www.crkva.se/razno/kloster.htm",
+            "https://svenskforetagskatalog.hk-r.se/heliga-treenighetens-kloster---176059"
+          ],
+          "details": "The central Church's November 2026 coverage confirms the active monastery and its abbot. The monastery-published role landline is corroborated by the current listing for the monastery itself."
+        },
+        {
+          "id": "se-sr-vaxtorp-protection-monastery",
+          "decision": "update",
+          "sources": [
+            "https://www.spc.rs/sr/news/18068.slava-manastira-pokrova-presvete-bogorodice-u-svedskoj.html",
+            "https://www.crkva.se/razno/kontakta_oss.htm",
+            "https://www.eniro.se/serbisk-ortodoxa+kyrkans+biskopsstift+f%C3%B6r+ska+v%C3%A5xtorp/14360750/firma"
+          ],
+          "details": "The central Church covered active worship in October 2026. The monastery phone in the church list matches the current registered Serbian diocese's reception phone at the same monastery address."
+        },
+        {
+          "id": "se-sr-lund-saint-demetrius-worship-site",
+          "decision": "add",
+          "sources": [
+            "https://www.kyrktorget.se/d.hel.demetrios.o.forsamling/kalender/",
+            "https://www.kyrktorget.se/d.hel.demetrios.o.forsamling",
+            "https://laurentiistiftelsen.squarespace.com/"
+          ],
+          "details": "Parish lists Lund as a regular service centre. Its own calendar shows recurring 2026 Divine Liturgies at the same host church in spring and December. Host confirms postcode. Keep under Kristianstad parish and keep host contacts out."
+        },
+        {
+          "id": "se-sr-olofstrom-saint-george-parish",
+          "decision": "add",
+          "sources": [
+            "https://www.manastirulofstrom.se/kontakt.php",
+            "https://www.manastirulofstrom.se/manastir.php",
+            "https://www.mucf.se/sites/default/files/2025/11/serbisk-ort.2024.master.pdf"
+          ],
+          "details": "Subsequent review of the institution's history and the government parish roster clarified the earlier audit. The two bodies are distinct: an established parish serves a defined territory and the church of Saint George Monastery is its central worship venue. One joint contact is explicitly published for both."
+        },
+        {
+          "id": "se-sr-uppsala-saint-nicholas-worship-site",
+          "decision": "add",
+          "sources": [
+            "https://www.vesterossvetinikola.se/%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D0%B5%D0%B4-%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D1%9A%D0%B0/uppsala/",
+            "https://ortodoxuppsala.se/kontaktuppgifter-till-forsamlingarna/",
+            "https://www.svenskakyrkan.se/uppsala/salabackekyrkan"
+          ],
+          "details": "Västerås parish published several 2025 liturgies at Salabackekyrkan and the active local Orthodox community list separately identifies the same canonical congregation and venue. Do not reproduce the dated times. The host address is confirmed, and no host or parent contacts were copied."
+        },
+        {
+          "candidate": "Saint George in Huddinge or Södertälje",
+          "decision": "hold",
+          "sources": [
+            "https://www.crkva.se/razno/kontakta_oss.htm",
+            "https://www.vesterossvetinikola.se/sodertalje/",
+            "https://www.mucf.se/sites/default/files/2025/11/serbisk-ort.2024.master.pdf"
+          ],
+          "details": "Legacy church list gives a Huddinge contact address, while Västerås parish lists recurring 2024 services at Brunnsängs kyrka in Södertälje. The newer national report omits a separate parish, and present worship and exact relationship between the two descriptions are not verified."
+        },
+        {
+          "candidate": "Saint Anna of Novgorod in Linköping",
+          "decision": "exclude Serbian claim",
+          "sources": [
+            "https://www.mucf.se/sites/default/files/2025/11/serbisk-ort.2024.master.pdf#page=47",
+            "https://heligaanna.nu/om-oss/",
+            "https://heligaanna.nu/gudstjanster/"
+          ],
+          "details": "The legacy Serbian mission province left the Serbian Church at the end of 2020, and the parish's contemporary services are published for a different jurisdiction in the Stockholm region. Do not infer a present-day Serbian parish from the government map or early list."
+        },
+        {
+          "candidate": "Serbian Orthodox ministry in Helsinki, Finland",
+          "decision": "hold worship venue, exclude independent parish claim",
+          "sources": [
+            "https://www.mucf.se/sites/default/files/2025/11/serbisk-ort.2024.master.pdf#page=37",
+            "https://www.crkva.se/razno/kontakta_oss.htm",
+            "https://spc.rs/en/dioceses-of-the-serbian-orthodox-church/"
+          ],
+          "details": "Government research published in 2025 reports monthly permitted Serbian services without a Serbian parish. Legacy Malmö church page lists Sweden-based clergy without a Finnish venue. No current exact Finnish worship site confirmed by a first-party Serbian source."
+        },
+        {
+          "id": "se-sr-bredared-mary-magdalene",
+          "decision": "hold additional contacts",
+          "sources": [
+            "https://www.mucf.se/sites/default/files/2025/11/serbisk-ort.2024.master.pdf",
+            "https://ortodoxakyrkan.blogspot.com/2014/10/?m=0",
+            "https://www.crkva.se/razno/kloster.htm"
+          ],
+          "details": "Parish identity established, with evidence of use of two venues historically. Monastery telephone belongs to the monastery and was not copied. No new parish-specific contact or current venue schedule established."
+        },
+        {
+          "id": "se-sr-stenstorp-cosmas-damian-church",
+          "decision": "hold additional contacts",
+          "sources": [
+            "https://ortodoxagudstjanster.se/parishes"
+          ],
+          "details": "Current national Orthodox worship directory independently shows the already listed place. No current institution-published contact was found."
+        }
+      ]
+    },
+    "sweden-ecumenical-metropolis": {
+      "v": 1,
+      "country": "SE",
+      "scope": "All 12 existing Swedish rows under the Ecumenical Patriarchate's Greek Orthodox Metropolis of Sweden and All Scandinavia, checked against its current parishes roster. Denmark, Iceland, Norway and other jurisdictions in Sweden are outside this pass.",
+      "checked": "2026-12-16",
+      "ready": {
+        "existing_rows": 12,
+        "direct_contacts": 11,
+        "phone_values": 13,
+        "email_values": 12,
+        "address_corrections": 1,
+        "new_own_websites": 2,
+        "new_rows": 0
+      },
+      "cases": [
+        {
+          "id": "se-ep-stockholm-saint-george-cathedral",
+          "finding": "Metropolis lists the cathedral office and clergy mail explicitly. The same roster also lists a cell number concurrently used for the metropolitan office. The cathedral office number resolves the overlap with a direct office number.",
+          "sources": [
+            "https://gomos.se/en/about-the-metropolis/parishes/"
+          ]
+        },
+        {
+          "id": "se-ep-stockholm-saint-nicholas-finnish",
+          "finding": "Finnish parish website confirms the Bellmansgatan 13 church and the Finnish parish's Metropolitan jurisdiction. The metropolitan roster prints both church office contacts.",
+          "sources": [
+            "https://gomos.se/en/about-the-metropolis/parishes/",
+            "https://www.ortodox-finsk.se/"
+          ]
+        },
+        {
+          "id": "se-ep-malmo-apostle-andrew",
+          "finding": "The parish's own location page prints the Malmö worship address and posts dated liturgies at that address in February, March, April, and May 2026. Disregard the metropolitan roster's Stockholm c/o for visitor directions.",
+          "sources": [
+            "https://gomos.se/en/about-the-metropolis/parishes/",
+            "https://greekorthodoxchurchmalmo.com/%CE%B5%CE%BD%CE%BF%CF%81%CE%AF%CE%B1/",
+            "https://greekorthodoxchurchmalmo.com/category/%CE%B8%CE%B5%CE%AF%CE%B1-%CE%BB%CE%B5%CE%B9%CF%84%CE%BF%CF%85%CF%81%CE%B3%CE%AF%CE%B1/"
+          ]
+        },
+        {
+          "id": "se-ep-kalmar-apostle-cleopas",
+          "finding": "The metropolitan roster supplies both appointment-holder contacts for this parish. The row already records Skogssalen chapel. A separate address explicitly labelled as the priest's home is omitted.",
+          "sources": [
+            "https://gomos.se/en/about-the-metropolis/parishes/"
+          ]
+        },
+        {
+          "id": "se-ep-overkalix-transfiguration-mission",
+          "finding": "Parish own framed site answered HTTP 200. Its content frame identifies the same canonical parent. The regional tourism authority describes the actual Sirillus church in Tallvik and the visiting arrangement; avoid adding the gallery's details to church contacts.",
+          "sources": [
+            "https://gomos.se/en/about-the-metropolis/parishes/",
+            "https://www.kristiforklaring.se/start.htm",
+            "https://www.visitoverkalix.se/en/see-och-do/places-to-visit/sirillus-orthodox-church-and-icon-gallery/"
+          ]
+        },
+        {
+          "id": "se-ep-orebro-demetrios-nestor",
+          "finding": "Metropolitan roster and parish's own About and Contact pages support Björkrisvägen 18 and the current parish priest's public contact. One special-event announcement used 17. The web reader opened the parish site and subpages and crawled the home page three days before this audit; direct curl from this workstation timed out at the non-www and www host, as also happened for the already-listed Finnish parish site.",
+          "sources": [
+            "https://gomos.se/en/about-the-metropolis/parishes/",
+            "https://grekiskortodoxakyrkan.se/om-oss/",
+            "https://grekiskortodoxakyrkan.se/kontakt/"
+          ]
+        },
+        {
+          "id": "se-ep-rattvik-saint-nicholas-hermitage",
+          "finding": "The Metropolis invites the faithful to attend the 28 November 2026 hierarchical liturgy at the consecrated Saint Nicholas chapel within the hermitage; this reinforces the existing row rather than supporting a second worship row. Roster identifies only Stockholm c/o details and Metropolis contacts; keep the venue-specific address, phone and email empty.",
+          "sources": [
+            "https://gomos.se/en/about-the-metropolis/parishes/",
+            "https://gomos.se/en/hierarchical-divine-liturgy-at-the-st-nicholas-hermitage-in-rattvik-2/",
+            "https://greekorthodoxchurchmalmo.com/2024/12/02/consecration-of-the-chapel-of-the-saint-nicholas-hermitage-in-rattvik-sweden/"
+          ]
+        }
+      ],
+      "holds": [
+        {
+          "id": "se-ep-gothenburg-holy-trinity",
+          "finding": "Metropolis announced in June that the Sehlstedtsgatan 10 church is closed for restoration, a rental nearby carries regular services, and the public may not enter the construction site. The September Metropolis notice reproduced by two Church news sites gives Kärra kyrka, Kärra Kapellväg 4, 425 30 Hisings Kärra for the parish's 11 October liturgy. October metropolitan homily says services are still in a rented church without naming it. The host confirms Kärra's location but supplies no ongoing Orthodox schedule. Hold a separate venue or permanent address change pending explicit confirmation that Kärra is the regular rental. Existing built address is the church building/mail address only while closed.",
+          "candidate_address": [
+            "Kärra kyrka",
+            "Kärra Kapellväg 4",
+            "425 30 Hisings Kärra"
+          ],
+          "sources": [
+            "https://gomos.se/en/commencement-of-the-comprehensive-restoration-of-the-holy-trinity-church-in-gothenburg-sweden/",
+            "https://www.orthodoxianewsagency.gr/foreignnews/pastoral-visit-of-the-metropolitan-of-sweden-to-boras-and-gothenburg/",
+            "https://gomos.se/en/%CE%BF%CE%BC%CE%B9%CE%BB%CE%AF%CE%B1-%CF%83%CE%B5%CE%B2-%CE%BC%CE%B7%CF%84%CF%81%CE%BF%CF%80%CE%BF%CE%BB%CE%AF%CF%84%CE%BF%CF%85-%CF%83%CE%BF%CF%85%CE%B4%CE%AF%CE%B1%CF%82-%CE%BA-%CE%BA%CE%BB-11/",
+            "https://www.svenskakyrkan.se/backapastorat/karra-kyrka"
+          ]
+        },
+        {
+          "id": "se-ep-boras-entry-theotokos",
+          "finding": "Official roster gives St Birgitta Griftegård, Götagatan 14, 50430 Borås as the church postal location. October notice gives a pastoral liturgy at Våglängdsgatan 3, 507 41 Borås, Lutheran Hässleholmens kyrka. The same church also hosts other Orthodox jurisdictions. No subsequent repeated Greek-parish service announcement was found at this alternate venue. Keep as a venue lead pending a regular schedule.",
+          "candidate_address": [
+            "Hässleholmens kyrka",
+            "Våglängdsgatan 3",
+            "507 41 Borås"
+          ],
+          "sources": [
+            "https://gomos.se/en/about-the-metropolis/parishes/",
+            "https://www.orthodoxianewsagency.gr/foreignnews/pastoral-visit-of-the-metropolitan-of-sweden-to-boras-and-gothenburg/",
+            "https://www.svenskakyrkan.se/boras/hassleholmens-kyrka-och-forsamlingshem"
+          ]
+        },
+        {
+          "id": "se-ep-linkoping-ansgarskyrkan",
+          "finding": "A Greek Metropolitan liturgy took place at Ansgarskyrkan, Hjälmgatan 17, 582 17 Linköping on 24 January 2026. The two Metropolis tag entries refer to the announcement and coverage of the same occasion. No recurring site or constituted parish is established. Do not combine with separately verified Antiochian Linköping.",
+          "candidate_address": [
+            "Ansgarskyrkan",
+            "Hjälmgatan 17",
+            "582 17 Linköping"
+          ],
+          "sources": [
+            "https://gomos.se/en/%CE%B8%CE%B5%CE%AF%CE%B1-%CE%BB%CE%B5%CE%B9%CF%84%CE%BF%CF%85%CF%81%CE%B3%CE%AF%CE%B1-%CF%83%CF%84%CE%BF-linkoping-%CF%84%CE%B7%CF%82-%CF%83%CE%BF%CF%85%CE%B7%CE%B4%CE%AF%CE%B1%CF%82/",
+            "https://gomos.se/en/about-the-metropolis/parishes/"
+          ]
+        }
+      ]
+    },
+    "se-multiple-parish-contacts": {
+      "checked": "2026-12-16",
+      "scope": [
+        "Romanian",
+        "Bulgarian",
+        "Macedonian",
+        "Georgian",
+        "Ukrainian Orthodox Church",
+        "Antiochian"
+      ],
+      "updates": [
+        "se-ro-boden-lady-of-lapland",
+        "se-ro-boras-unfading-flower",
+        "se-ro-eskilstuna-light-of-world",
+        "se-ro-gothenburg-inexhaustible-cup",
+        "se-ro-forsbacka-prodromita",
+        "se-ro-helsingborg-voice-of-pure-joy",
+        "se-ro-jonkoping-protectress-of-orphans",
+        "se-ro-nybro-saved-from-drowning",
+        "se-ro-leksand-peter-paul",
+        "se-ro-lund-guide-of-youth",
+        "se-ro-malmo-pentecost",
+        "se-ro-solvesborg-nursing-mother",
+        "se-ro-stockholm-saint-george",
+        "se-ro-huddinge-dormition",
+        "se-ro-tungelsta-holy-trinity",
+        "se-ro-trollhattan-saint-nectarios",
+        "se-ro-uppsala-guide-of-children",
+        "se-ro-vaxjo-full-of-grace",
+        "se-bg-malmo-theotokos",
+        "se-bg-stockholm-saint-paisius",
+        "se-mk-malmo-saint-naum",
+        "se-mk-gothenburg-cyril-methodius",
+        "se-ge-stockholm-saint-anna-novgorod",
+        "se-uoc-stockholm-pochaiv-icon",
+        "se-antioch-gothenburg-resurrection",
+        "se-antioch-hammaro-saint-olav"
+      ],
+      "romanian_coverage": {
+        "roster": "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-suediei/",
+        "local_contacts_used": [
+          "BODEN",
+          "BORÅS",
+          "ESKILSTUNA",
+          "GÖTEBORG",
+          "GÄVLE",
+          "HELSINGBORG",
+          "JÖNKÖPING",
+          "KALMAR",
+          "LEKSAND (DALARNA)",
+          "LUND",
+          "MALMÖ",
+          "SÖLVESBORG",
+          "STOCKHOLM (Vanadisplan)",
+          "STOCKHOLM (Huddinge)",
+          "STOCKHOLM (Tungelsta)",
+          "TROLLHÄTTAN",
+          "UPPSALA",
+          "VÄXJÖ"
+        ],
+        "reachable_parish_sites": [
+          "https://www.biserica-ortodoxa-helsingborg.se/",
+          "https://parohiavaxjo.se/",
+          "https://ortodoxuppsala.se/parohia-romaneasca/",
+          "https://www.dalaortodox.se/"
+        ],
+        "notes": [
+          "Roster references to another parish are parent contacts and were not assigned to dependent missions.",
+          "Dala Orthodox own site confirms its visitor address as Jofsvägen 4, the already published number. The Romanian diocesan list prints 3.",
+          "The Lund roster gives Sandgatan 8 as the church address. Older source information points to Hardeberga; regular Orthodox use there remains unconfirmed.",
+          "The Göteborg Romanian parish uses Matteus Chapel. Its diocesan roster gives Sannaplan 3 and the cemetery provider gives Sannaplan 1 as the public main entrance.",
+          "The official diocesan list still links several domains that did not verify during live checks. No such address was newly published."
+        ]
+      },
+      "held": [
+        {
+          "place": "Sankt Ignatios, Södertälje",
+          "address": "Nygatan 2, 151 72 Södertälje",
+          "reason": "Current worship and exact address are confirmed. Saint Anna states that the college conducts the liturgies under its own auspices, so the venue is not entered as a Georgian parish dependency.",
+          "sources": [
+            "https://heligaanna.nu/hitta-till-oss/",
+            "https://heligaanna.nu/gudstjanster/"
+          ]
+        },
+        {
+          "place": "Ukrainian chaplaincy services in and around Gävle",
+          "reason": "The Swedish Council of Churches confirms service in the area. A named public worship venue and exact parish relationship are still being checked.",
+          "sources": [
+            "https://www.skr.org/medlemskyrkor/ukrainas-ortodoxa-kyrkas-kaplanmission-i-sverige/"
+          ]
+        },
+        {
+          "place": "Transfiguration parish, Stockholm",
+          "address": "Birger Jarlsgatan 98",
+          "reason": "The active parish names the Bulgarian Patriarchate and uses the same address as the existing diocesan Stockholm entry. A separate standing relationship to the Saint Paisius community requires clearer evidence before listing an additional body.",
+          "sources": [
+            "https://bg-patriarshia.bg/west-eu-diocese-temples",
+            "https://www.ryskaortodoxakyrkan.se/about-1",
+            "https://www.ryskaortodoxakyrkan.se/hitta-hit"
+          ]
+        }
+      ]
+    },
+    "se-jonkoping-romanian-host": {
+      "checked": "2026-12-16",
+      "changes": {
+        "se-ro-jonkoping-protectress-of-orphans": {
+          "address": [
+            "Ceciliakyrka",
+            "Ceciliagatan 20",
+            "553 10 Jönköping"
+          ],
+          "checked": "2026-12-16",
+          "sources": [
+            "https://www.bisericajonkoping.se/",
+            "https://karta.jonkoping.se/gatunamn/?gata=Ceciliagatan&ort=J%C3%B6nk%C3%B6ping",
+            "https://www.hitta.se/verksamhet/rumanska-ortodoxa-forsamling-i-jonkoping-fkqqbbzij",
+            "https://episcopiascandinavia.se/parohiile-ortodoxe-romanesti-din-regatul-suediei/"
+          ]
+        }
+      }
+    },
+    "temporarily_unavailable_visitor_addresses": {
+      "checked": "2026-12-16",
+      "records": {
+        "se-ru-lulea-unexpected-joy": {
+          "previous_address": [
+            "Professorsvägen 9",
+            "Luleå"
+          ],
+          "sources": [
+            "https://sweden.cerkov.ru/prixody/",
+            "https://lulea.cerkov.ru/raspisanie/",
+            "https://www.svenskakyrkan.se/nederlulea/porsokyrkans-verksamheter-flyttar-tillfalligt"
+          ]
+        },
+        "se-ru-umea-peter-paul": {
+          "previous_address": [
+            "Olle Fiskares väg 10",
+            "Umeå"
+          ],
+          "sources": [
+            "https://sweden.cerkov.ru/prixody/",
+            "https://www.ortodoxakyrkan.com/om",
+            "https://www.ortodoxakyrkan.com/artiklar/helige-aposteln-andreas-vigilia-och-liturgi"
+          ]
+        },
+        "se-ru-jonkoping-archangel-michael": {
+          "previous_address": [
+            "Klostergatan 70B",
+            "Jönköping"
+          ],
+          "sources": [
+            "https://sweden.cerkov.ru/prixody/",
+            "https://jonkoping.cerkov.ru/raspisanie/",
+            "https://katolskakyrkan-app.azurewebsites.net/hitta-din-narmaste-kyrka-eller-forsamling/s-t-franciskus-jonkoping"
+          ]
+        },
+        "se-ep-gothenburg-holy-trinity": {
+          "previous_address": [
+            "Sehlstedtsgatan 10",
+            "417 20 Göteborg"
+          ],
+          "sources": [
+            "https://gomos.se/en/about-the-metropolis/parishes/",
+            "https://gomos.se/en/commencement-of-the-comprehensive-restoration-of-the-holy-trinity-church-in-gothenburg-sweden/",
+            "https://www.orthodoxianewsagency.gr/foreignnews/pastoral-visit-of-the-metropolitan-of-sweden-to-boras-and-gothenburg/"
+          ]
+        }
+      }
+    }
+  }
 }

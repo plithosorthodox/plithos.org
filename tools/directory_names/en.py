@@ -3974,3 +3974,11 @@ SEATS.update({place: place for place in (
     "Polvijärvi",
     "Ylämylly",
 )})
+
+# Verified Swedish locality spellings.
+SEATS.update({place: place for place in (
+    "Lund",
+    "Olofström",
+    "Rättvik",
+    "Uppsala",
+)})
