@@ -9,6 +9,7 @@
     "by_parent": {
       "bg-western-central-europe": 2,
       "ep-italy": 113,
+      "ge-western-europe": 29,
       "mk-europe": 4,
       "ro-italy": 434,
       "ru-archdiocese-western-europe": 13,
@@ -18,14 +19,14 @@
       "sr-austria-switzerland": 8,
       "ukraine-uoc": 7
     },
-    "total": 651
+    "total": 680
   },
   "candidates": [
     {
       "jurisdiction": "Georgian Orthodox Church, Eparchy of Western Europe",
       "name": "Current Georgian Orthodox parish roster in Italy",
-      "status": "official church roster required before publication",
-      "reason": "The official Italian episcopal assembly confirms the Georgian Patriarchate as a recognized jurisdiction. A 2025 academic study reports 22 Georgian churches in Italy, and official Georgian government material confirms the Saint Andrew parish in Rome. No current parish list from the Georgian Patriarchate or its Western European eparchy was available, so no individual Georgian body is published from secondary evidence.",
+      "status": "29 current bodies verified and published; two exact locations held",
+      "reason": "The diocesan roster published by its Barcelona parish supersedes older counts. Twenty-nine named bodies have verified municipalities. Two roster entries need a municipality or worship venue before publication.",
       "discovery_names": [
         "Saint Andrew the First-Called Parish, Rome",
         "Saint Queen Tamar Church, Milan",
@@ -34,6 +35,7 @@
         "Saint Nino Church, Florence"
       ],
       "sources": [
+        "https://www.qartulieklesiabcn.es/eparquia-europa-occidental",
         "https://ortodossia.it/assemblea-episcopale/aeoim/",
         "https://vatican.mfa.gov.ge/en/news/romis-kartul-samrevlos-san-salvatore-aimontis-eklesia-gadaeca",
         "https://journal.ciu.edu.ge/storage/articles/June2025/C50Imu7ayMcNP2dEcSDW.pdf"
@@ -264,6 +266,395 @@
         "neive": "The municipality places the Orthodox worship church at Piazza Negro. The address on the community profile is different.",
         "piacenza": "Current parish reporting identifies the worship church on Via San Bartolomeo. Via San Sepolcro is associated with another location and is not used as the worship address."
       }
+    },
+    "italy-georgian": {
+      "v": 1,
+      "checked": "2026-12-16",
+      "country": "IT",
+      "parent": "ge-western-europe",
+      "scope": "Georgian Orthodox Church, Eparchy of Western Europe, Italian roster.",
+      "roster": {
+        "source": "https://www.qartulieklesiabcn.es/eparquia-europa-occidental",
+        "eparchy_corroboration": [
+          "https://patriarchate.ge/sinodi/members/all",
+          "https://ortodossia.it/assemblea-episcopale/aeoim/",
+          "https://www.qartulieklesiabcn.es/en/parroquia"
+        ],
+        "total_cards": 31,
+        "map_pins": 29,
+        "recommend_publishing": 29,
+        "with_worship_addresses": 15,
+        "seat_only": 14,
+        "unresolved_locality": 2,
+        "note": "The current sister-parish roster supersedes the estimate of 22. The parish cards include two founded in 2026 with ambiguous locality names and no address. The host page's sole telephone and email belong to Saint Nino Parish of Barcelona."
+      },
+      "canonical_status": {
+        "source": "https://orthodoxtimes.com/metropolitan-gerasime-appointed-locum-tenens-of-georgian-diocese-of-western-europe/",
+        "note": "Patriarchal decree No. 110 assigned Metropolitan Gerasime temporary oversight effective 26 November 2026. The decree as reported on 30 November does not establish a separate Italian diocese. Keep ge-western-europe as the parent and do not alter published attribution or claim editorial standing."
+      },
+      "first_increment": [
+        {
+          "id": "it-ge-rome",
+          "seat": "Roma",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc28",
+            "https://italy.mfa.gov.ge/news/681145-kulturis-ministri-tinatin-rukhadze-italiis-respublikashi-saqartvelos-elchtan-da-romis-tsminda-andria",
+            "https://www.diocesidiroma.it/annuarioweb/Home/Ente/27"
+          ],
+          "has_street": true
+        },
+        {
+          "id": "it-ge-bari",
+          "seat": "Bari",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc29",
+            "https://www.arcidiocesibaribitonto.it/news/pasqua-ortodossa",
+            "https://www.rainews.it/tgr/puglia/video/2026/04/pasqua-ortodossa-georgiani-bari-puglia-santa-chiara-775c7194-1e70-4737-861a-218d80880743.html"
+          ],
+          "has_street": true
+        },
+        {
+          "id": "it-ge-florence",
+          "seat": "Firenze",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc31",
+            "https://ermes.tv/phlorentsiis-toskanas-qarthveli-emigrantebis-saqhuradghebod/",
+            "https://mzk.ge/ge/news/91402-plorentsiashi-mitropolit-abraamis-sulis-mosakhsenebeli-panashvidi-shesrulda.html"
+          ],
+          "has_street": true
+        },
+        {
+          "id": "it-ge-milan",
+          "seat": "Milano",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc32",
+            "https://italy.mfa.gov.ge/it/news/207188-saqartvelos-elchi-q-milanshi-vizitis-pharglebshi-tamar-mephis-sakhelobis-qartul-martlmadideblur-ekle",
+            "https://www.codiciavviamentopostale.it/cap-milano.html"
+          ],
+          "has_street": true
+        },
+        {
+          "id": "it-ge-pisa",
+          "seat": "Pisa",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc33",
+            "https://www.santostefanopisa.it/download/foglio-incontri/incontri_2023_01_15.pdf#page=1"
+          ],
+          "has_street": true
+        },
+        {
+          "id": "it-ge-empoli",
+          "seat": "Empoli",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc34",
+            "https://mzk.ge/ge/news/90743-plorentsiisa-da-empolis-sakvirao-skolebshi-akhali-sastsavlo-protsesi-ganakhlda",
+            "https://exclusivetv.ge/news/italy/natlisghebis-tsirva-florentsiisa-da-empolis-samrevlo-tadzrebshi"
+          ],
+          "has_street": false
+        },
+        {
+          "id": "it-ge-reggio-emilia",
+          "seat": "Reggio Emilia",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc37",
+            "https://www.chiesadibologna.it/i-georgiani-ai-trentatre/",
+            "https://www.comune.reggioemilia.it/amministrazione/documenti-e-dati/documenti-tecnici-di-supporto/piano-protezione-civile/piano-di-protezione-civile-allegato-2-elenco-aree-e-strutture.pdf/%40%40download/file_principale#page=52"
+          ],
+          "has_street": true
+        },
+        {
+          "id": "it-ge-senigallia",
+          "seat": "Senigallia",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc40",
+            "https://parrocchiamondolfo.it/radicati-e-costruiti-in-cristo-assemblea-diocesana-centro-pastorale-diocesano-senigallia-giovedi-18-giugno-2026-ore-18-30/"
+          ],
+          "has_street": true
+        },
+        {
+          "id": "it-ge-salerno",
+          "seat": "Salerno",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc41",
+            "https://www.chiesadibologna.it/i-georgiani-ai-trentatre/",
+            "https://cultura.comune.salerno.it/luoghi/tra-le-chiese-del-centro-storico/"
+          ],
+          "has_street": true
+        },
+        {
+          "id": "it-ge-naples",
+          "seat": "Napoli",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc45",
+            "https://mzk.ge/ge/news/88724-neapolis-samrevlo-tadzarshi-sakvirao-tsirva-aghevlina",
+            "https://www.campaniacrbc.it/portal/generaDettaglio.do?idPagina=20H1135&tipoScheda=LC"
+          ],
+          "has_street": true
+        },
+        {
+          "id": "it-ge-reggio-calabria",
+          "seat": "Reggio Calabria",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc46",
+            "https://ortodossia.it/luoghi-di-culto/chiesa-di-san-paolo-apostolo-dei-greci/",
+            "https://www.chiesadibologna.it/i-georgiani-ai-trentatre/"
+          ],
+          "has_street": true
+        },
+        {
+          "id": "it-ge-bologna",
+          "seat": "Bologna",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc47",
+            "https://www.chiesadibologna.it/i-georgiani-ai-trentatre/",
+            "https://www.chiesadibologna.it/wd-annuario-enti/arcidiocesi-di-bologna-666/vicariato-di-bologna-centro-651/chiesa-dei-33-anni-di-n-s-g-c-38833/"
+          ],
+          "has_street": true
+        },
+        {
+          "id": "it-ge-pontedera",
+          "seat": "Pontedera",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc48",
+            "https://www.comune.pontedera.pi.it/vivere-il-comune/eventi/visite-guidate-alle-chiese-di-pontedera/",
+            "https://trasparenza.cultura.gov.it/archivio96_atti-a-rilevanza-esterna-o-provvedimenti-di-tutela-e-valorizzazione_0_232099_950_1.html"
+          ],
+          "has_street": true
+        },
+        {
+          "id": "it-ge-follonica",
+          "seat": "Follonica",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc53",
+            "https://www.comune.follonica.gr.it/Vivere-il-comune/Luoghi/Chiesa-San-Leopoldo"
+          ],
+          "has_street": true
+        },
+        {
+          "id": "it-ge-trieste",
+          "seat": "Trieste",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc54",
+            "https://catalogo.beniculturali.it/detail/ArchitecturalOrLandscapeHeritage/0600191553"
+          ],
+          "has_street": true
+        },
+        {
+          "id": "it-ge-reggello",
+          "seat": "Reggello",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc56"
+          ],
+          "has_street": true
+        }
+      ],
+      "roster_increment": [
+        {
+          "id": "it-ge-fabrica-di-roma",
+          "seat": "Fabrica di Roma",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc30"
+          ],
+          "has_street": false
+        },
+        {
+          "id": "it-ge-prato",
+          "seat": "Prato",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc35",
+            "https://emigrantebi.org/florentiia-empolis-pratos-venetsisa-da-pojibonis-emigrantebis-sakuradgebod/"
+          ],
+          "has_street": false
+        },
+        {
+          "id": "it-ge-venice",
+          "seat": "Venezia",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc36",
+            "https://emigrantebi.org/florentiia-empolis-pratos-venetsisa-da-pojibonis-emigrantebis-sakuradgebod/"
+          ],
+          "has_street": false
+        },
+        {
+          "id": "it-ge-borgosesia",
+          "seat": "Borgosesia",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc38"
+          ],
+          "has_street": false
+        },
+        {
+          "id": "it-ge-mantua",
+          "seat": "Mantova",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc39"
+          ],
+          "has_street": false
+        },
+        {
+          "id": "it-ge-conversano",
+          "seat": "Conversano",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc42"
+          ],
+          "has_street": false
+        },
+        {
+          "id": "it-ge-udine",
+          "seat": "Udine",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc43"
+          ],
+          "has_street": false
+        },
+        {
+          "id": "it-ge-altamura",
+          "seat": "Altamura",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc44"
+          ],
+          "has_street": false
+        },
+        {
+          "id": "it-ge-poggibonsi",
+          "seat": "Poggibonsi",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc49",
+            "https://emigrantebi.org/florentiia-empolis-pratos-venetsisa-da-pojibonis-emigrantebis-sakuradgebod/"
+          ],
+          "has_street": false
+        },
+        {
+          "id": "it-ge-legnago",
+          "seat": "Legnago",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc50"
+          ],
+          "has_street": false
+        },
+        {
+          "id": "it-ge-livorno",
+          "seat": "Livorno",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc51",
+            "https://exclusivetv.ge/news/emigracia/pizis-samrevlos-tsinamdzghvari-beqa-qutelia-tkhovna-samrevloebis-tsevrebs-rom-gaavrtselon-informatsia-msakhurebebis-shesakheb"
+          ],
+          "has_street": false
+        },
+        {
+          "id": "it-ge-genoa",
+          "seat": "Genova",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc52"
+          ],
+          "has_street": false
+        },
+        {
+          "id": "it-ge-bolzano",
+          "seat": "Bolzano",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc55"
+          ],
+          "has_street": false
+        }
+      ],
+      "corrections": [
+        {
+          "id": "it-ge-bologna",
+          "note": "Host Catholic diocese directly confirms recurring Georgian services and dedication to the Apostle Luke. Its property directory corrects Via Frassino to Via Frassinago 61. The older unaffiliated Madonna di Loreto description should not be used.",
+          "sources": [
+            "https://www.chiesadibologna.it/i-georgiani-ai-trentatre/",
+            "https://www.chiesadibologna.it/wd-annuario-enti/arcidiocesi-di-bologna-666/vicariato-di-bologna-centro-651/chiesa-dei-33-anni-di-n-s-g-c-38833/"
+          ]
+        },
+        {
+          "id": "it-ge-florence",
+          "note": "Current 2026 parish clergy announcement corrects the roster's Via Deseralli to Via dei Serragli 102; national church cooperation material independently uses the corrected spelling.",
+          "sources": [
+            "https://ermes.tv/phlorentsiis-toskanas-qarthveli-emigrantebis-saqhuradghebod/",
+            "https://unedi.chiesacattolica.it/?attachment_id=2863&fd=1&post_type=attachment#page=10"
+          ]
+        },
+        {
+          "id": "it-ge-milan",
+          "note": "Use Via Adolfo Consolini 3, 20151 Milano. The street postal index contradicts the roster's 20156 and reports 20151; the Italian Embassy attests the church, and the address also appears in the worship announcement.",
+          "sources": [
+            "https://www.codiciavviamentopostale.it/cap-milano.html",
+            "https://acigea.blogspot.com/2021/02/santa-messa-ortodossa-georgiana-milano.html?m=0",
+            "https://italy.mfa.gov.ge/it/news/207188-saqartvelos-elchi-q-milanshi-vizitis-pharglebshi-tamar-mephis-sakhelobis-qartul-martlmadideblur-ekle"
+          ]
+        },
+        {
+          "id": "it-ge-bari",
+          "note": "Worship in Chiesa di Santa Chiara is directly documented in 2026. The public building is also patronally associated with the Georgian parish of Saint Nicholas and geographically separate from the Russian Saint Nicholas buildings and the Catholic basilica.",
+          "sources": [
+            "https://mzk.ge/ge/news/91393-arkimandriti-mose-chankotadze-mitropolit-abraams-ikhsenebs.html",
+            "https://www.rainews.it/tgr/puglia/video/2026/04/pasqua-ortodossa-georgiani-bari-puglia-santa-chiara-775c7194-1e70-4737-861a-218d80880743.html"
+          ]
+        },
+        {
+          "id": "it-ge-salerno",
+          "note": "Contemporary first-party parish roster lists Santa Maria and San Domenico as worship location. Several civic and Catholic sources give different street numbers and postcode for the complex, so use the named complex and street only. Separate 2026 reporting on a possible dedicated building grant does not confirm a move.",
+          "sources": [
+            "https://www.occhiodisalerno.it/article/chiesa-comunita-georgiana-salerno-smentita-arcivescovo-belolandi/IZETIKEP-a",
+            "https://cultura.comune.salerno.it/luoghi/tra-le-chiese-del-centro-storico/"
+          ]
+        },
+        {
+          "id": "it-ge-reggio-calabria",
+          "note": "First-party sources distinguish the Georgian parish roll from the existing Ecumenical Patriarchate's host parish. The latter acknowledges Georgian congregants and activity. Preserve both institutional entries, and omit unconfirmed alternate entrance and postcode.",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc46",
+            "https://ortodossia.it/luoghi-di-culto/chiesa-di-san-paolo-apostolo-dei-greci/"
+          ]
+        }
+      ],
+      "hold": [
+        {
+          "id": "it-ge-san-giovanni",
+          "dedication": "Saint John the Baptist",
+          "local": "სან-ჯოვანი, წმინდა იოანე ნათლისმცემელი",
+          "source": "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc58",
+          "reason": "Listed as founded in 2026. The source only gives San Giovanni, with no address or municipality qualifier. Italy has several same-name localities. San Giovanni Valdarno remains an unconfirmed possibility."
+        },
+        {
+          "id": "it-ge-santa-croce",
+          "dedication": "Exaltation of the Holy Cross",
+          "local": "სანტა-კროჩე, ჯვართამაღლება",
+          "source": "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc57",
+          "reason": "Listed as founded in 2026. The source only gives Santa Croce, with no address or municipality qualifier. Santa Croce sull'Arno remains an unconfirmed possibility."
+        },
+        {
+          "id": "it-ge-livorno",
+          "sources": [
+            "https://exclusivetv.ge/news/emigracia/pizis-samrevlos-tsinamdzghvari-beqa-qutelia-tkhovna-samrevloebis-tsevrebs-rom-gaavrtselon-informatsia-msakhurebebis-shesakheb",
+            "https://comune.livorno.it/it/luoghi/416573"
+          ],
+          "reason": "A reprinted 2022 parish clergy announcement gave Via Giuseppe Verdi 15 (Chiesa Valdese). The current Georgian roster omits the address and the current civic listing records Waldensian ownership only. Keep the dated venue in research pending current confirmation."
+        },
+        {
+          "id": "it-ge-empoli",
+          "source": "https://www.qartulieklesiabcn.es/eparquia-europa-occidental#pc34",
+          "reason": "The 2026 school and current parish listing confirm the active community; the historical liturgy announcement prints Florence's street only."
+        },
+        {
+          "place": "Turin",
+          "sources": [
+            "https://www.qartulieklesiabcn.es/historia",
+            "https://www.qartulieklesiabcn.es/eparquia-europa-occidental"
+          ],
+          "reason": "The Barcelona parish describes a pilgrimage visiting sacred sites in the city. Its current parish roster does not list a distinct Georgian parish there."
+        },
+        {
+          "place": "Western Europe Eparchy standalone site",
+          "sources": [
+            "https://patriarchate.ge/pages/page/3",
+            "https://weudiocese.ge",
+            "https://www.facebook.com/weudiocese.georgia"
+          ],
+          "reason": "The Patriarchate's educational list names weudiocese.ge for the educational and cultural center. Working church content on this shared URL was not confirmed."
+        }
+      ]
     }
   }
 }

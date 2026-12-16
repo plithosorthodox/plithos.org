@@ -1840,6 +1840,34 @@
         "Direct cathedral and Lauš contact numbers verified. Other cadastral or parish office addresses shown only on the appropriate administrative row unless a located venue shares the same street. Historical priest mobiles and unconfirmed mailboxes were withheld.",
         "The secondary Epiphany listing repeats the cathedral phone, so the Epiphany row has no published phone. New Serbian-Russian Transfiguration Church has held its first liturgy and was visited in 2026. Regular access is still being checked. Military and police chapels await evidence of public worship access."
       ]
+    },
+    "ba-banja-luka-regional-seats": {
+      "checked": "2026-12-16",
+      "scope": "Seven regional deaneries and urban parish bodies and worship places, Diocese of Banja Luka.",
+      "after_2019": [
+        {
+          "claim": "The Synod moved Jajce-Mrkonjić Deanery to the Diocese of Bihać and Petrovac in July 2019. It is intentionally excluded here.",
+          "sources": [
+            "https://manastiri.rs/eparhije/banjalucka/",
+            "https://www.eparhijabihackopetrovacka.org/krsna-slava-mrkonjic-grada/"
+          ]
+        },
+        {
+          "claim": "The recent independent diocesan profile reports a tenth deanery at Rebrovac. The national church confirms its church remains active. Pending direct confirmation of seat and current parish assignments, no automatic reparenting of the Banja Luka city batch.",
+          "sources": [
+            "https://manastiri.rs/eparhije/banjalucka/",
+            "https://www.spc.rs/sr/news/18119.mitropolit-lukijan-u-poseti-eparhiji-banjaluckoj.html"
+          ]
+        }
+      ],
+      "contact_checks": [
+        "Verified exact public institutional landlines for Prijedor and Prnjavor cross-source. Omitted Prijedor 232-999 because it is also recorded as a parish fax.",
+        "Older deanery numbers lack satisfactory contemporary corroboration. Current institutional email or independent parish website did not surface for the eight parish administrations. No old-directory clerk mobiles copied.",
+        "Laktaši mapped church entrance has 4, then parish office in the schematic has 4a. Street only on the church.",
+        "Čelinac church office address differs across public registers. City and verified governing deanery only. Town Sretenje Church is distinct from its parish hall.",
+        "Kozarska Dubica office number and parish site house number only in older roster. Contemporary municipal sources confirm two distinct worship sites: Saints Peter and Paul and Saint Paraskeva, not two listings with the Prophet Elijah.",
+        "Srbac Protection church was under restoration and October worship at the newer Resurrection Church. Held older physical venue for confirmed reopening."
+      ]
     }
   }
 }

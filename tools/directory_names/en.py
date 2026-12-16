@@ -4719,3 +4719,49 @@ SEATS.update({place: place for place in (
     "Česma, Banja Luka",
     "Šargovac, Banja Luka",
 )})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Gradiška",
+    "Kotor Varoš",
+    "Kozarska Dubica",
+    "Laktaši",
+    "Prijedor",
+    "Prnjavor",
+    "Srbac",
+    "Vučijak, Prnjavor",
+    "Čelinac",
+)})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Altamura",
+    "Bari",
+    "Bologna",
+    "Bolzano",
+    "Borgosesia",
+    "Conversano",
+    "Empoli",
+    "Fabrica di Roma",
+    "Firenze",
+    "Follonica",
+    "Genova",
+    "Legnago",
+    "Livorno",
+    "Mantova",
+    "Milano",
+    "Napoli",
+    "Pisa",
+    "Poggibonsi",
+    "Pontedera",
+    "Prato",
+    "Reggello",
+    "Reggio Calabria",
+    "Reggio Emilia",
+    "Roma",
+    "Salerno",
+    "Senigallia",
+    "Trieste",
+    "Udine",
+    "Venezia",
+)})

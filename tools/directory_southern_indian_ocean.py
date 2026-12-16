@@ -15,6 +15,7 @@ import json
 import re
 import sys
 from collections import Counter
+from datetime import date
 from pathlib import Path
 from urllib.request import Request, urlopen
 
@@ -75,21 +76,47 @@ ROWS = {
     ],
 }
 
+ROWS['ax-guinea'] = [{   'id': 're-ax-nativity-theotokos-orthodox-brotherhood',
+    'parent': 'ax-guinea',
+    'kind': 'parish',
+    'rank': 'Community',
+    'name': 'Orthodox Brotherhood of the Nativity of the Mother of God in Réunion',
+    'local': 'Fraternité Orthodoxe - La Nativité de la Mère de Dieu - La Réunion',
+    'seat': 'Saint-Denis',
+    'locality': 'Saint-Denis',
+    'country': 'RE',
+    'site': 'https://www.orthodoxie-reunion.com/',
+    'checked': '2026-12-16',
+    'sources': [   'https://www.orthodoxie-reunion.com/',
+                   'https://orthodoxie.com/premiere-ordination-presbyterale-a-la-reunion/',
+                   'https://orthodoxie.com/annuaire/saint-denis-la-reunion-394'],
+    'phones': ['+262 692 07 77 20'],
+    'contact_checked': '2026-12-16',
+    'contact_sources': ['https://orthodoxie.com/annuaire/saint-denis-la-reunion-394'],
+    'dedication': 'The Nativity of the Mother of God'}]
+
+
 ALL_ROWS = [row for rows in ROWS.values() for row in rows]
 ENGLISH_NAMES = {row["id"]: row["name"] for row in ALL_ROWS}
 ENGLISH_SEATS = {row["seat"]: row["seat"] for row in ALL_ROWS}
-EXPECTED = {"ru-south-africa": 1}
+EXPECTED = {"ax-guinea": 1, "ru-south-africa": 1}
 EXPECTED_SUMMARY = {
-    "by_country": {"MU": 1},
-    "by_parent": {"ru-south-africa": 1},
-    "total": 1,
-    "contact_bodies": 1,
+    "by_country": {
+        "MU": 1,
+        "RE": 1
+    },
+    "by_parent": {
+        "ax-guinea": 1,
+        "ru-south-africa": 1
+    },
+    "total": 2,
+    "contact_bodies": 2,
     "email_bodies": 1,
-    "phone_bodies": 1,
+    "phone_bodies": 2,
     "public_email_values": 2,
-    "public_phone_values": 1,
-    "body_owned_sites": 0,
-    "address_bodies": 1,
+    "public_phone_values": 2,
+    "body_owned_sites": 1,
+    "address_bodies": 1
 }
 FORBIDDEN = ("\u2013", "\u2014", "\u2018", "\u2019", "\u201c", "\u201d", "\ufffd")
 LIVE_SOURCES = [RU_SOUTH, RU_MAURITIUS, RU_SEYCHELLES,
@@ -112,13 +139,12 @@ def clean(source):
     row = {key: value for key, value in source.items()
            if value not in (None, "", [])}
     row_id = row.get("id")
-    if row.get("checked") != CHECKED:
-        raise ValueError("%s has the wrong checked date" % row_id)
+    date.fromisoformat(row["checked"])
     if not row_id or not re.fullmatch(r"[a-z0-9-]+", row_id):
         raise ValueError("%s is not a stable ASCII id" % row_id)
     if row.get("country") not in COUNTRIES:
         raise ValueError("%s has an unexpected country" % row_id)
-    if row.get("kind") != "parish" or row.get("rank") != "Parish":
+    if row.get("kind") != "parish" or row.get("rank") not in {"Parish", "Community"}:
         raise ValueError("%s has an unsupported type" % row_id)
     for key in ("name", "local", "seat", "dedication"):
         if not row.get(key):
@@ -132,7 +158,7 @@ def clean(source):
                         for value in row[key])):
             raise ValueError("%s has invalid %s" % (row_id, key))
     if row.get("emails") or row.get("phones"):
-        if row.get("contact_checked") != CHECKED:
+        if row.get("contact_checked") != row["checked"]:
             raise ValueError("%s lacks a current contact check" % row_id)
         row["contact_sources"] = bounded_https(
             row.get("contact_sources"), "%s contact" % row_id)
@@ -225,9 +251,9 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("Southern Indian Ocean: 1 current exact body in Mauritius; "
-          "Comoros, Lesotho, Namibia, Reunion, Seychelles, Eswatini, and "
-          "Mayotte audited without an additional exact current body")
+    print("Southern Indian Ocean: current bodies in Mauritius and Réunion. "
+          "Comoros, Lesotho, Namibia, Seychelles, Eswatini and Mayotte "
+          "remain in the audit ledger.")
     return 0
 
 

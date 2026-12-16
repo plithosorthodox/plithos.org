@@ -14,18 +14,20 @@
   "method": "Current official patriarchal and exarchal rosters controlled publication. Search engines were used only to discover competent first-party sources. An exact current organized worship body was retained. Territorial scope, visiting services, associations still being registered, aggregate parish counts, and older bodies without current renewal remain unpublished.",
   "published_summary": {
     "by_country": {
-      "MU": 1
+      "MU": 1,
+      "RE": 1
     },
     "by_parent": {
+      "ax-guinea": 1,
       "ru-south-africa": 1
     },
-    "total": 1,
-    "contact_bodies": 1,
+    "total": 2,
+    "contact_bodies": 2,
     "email_bodies": 1,
-    "phone_bodies": 1,
+    "phone_bodies": 2,
     "public_email_values": 2,
-    "public_phone_values": 1,
-    "body_owned_sites": 0,
+    "public_phone_values": 2,
+    "body_owned_sites": 1,
     "address_bodies": 1
   },
   "candidates": [
@@ -83,11 +85,11 @@
       ]
     },
     {
-      "candidate_id": "km-re-yt-ax-territorial-scope",
+      "candidate_id": "km-yt-ax-territorial-scope",
       "country": "KM",
-      "name": "Comoros, Reunion, and Mayotte within the Madagascar archdiocesan territory",
+      "name": "Comoros and Mayotte within the Madagascar archdiocesan territory",
       "status": "audited - no exact current separately named worship body",
-      "reason": "The current patriarchal profile includes these islands within its territory but names no exact subordinate worship body on any of them. Territorial responsibility alone is not published.",
+      "reason": "The patriarchal profile names no exact subordinate worship body on Comoros or Mayotte. A recent first-party update for Réunion is recorded separately.",
       "sources": [
         "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-antananarivo-and-north-madagascar/?lang=en"
       ]
@@ -131,5 +133,39 @@
         "https://roeanz.com.au/eparhia/noua-zeelanda"
       ]
     }
-  ]
+  ],
+  "current_parish_review": {
+    "reunion": {
+      "v": 1,
+      "country": "RE",
+      "checked": "2026-12-16",
+      "scope": "Living Eastern Orthodox body in Réunion, including relationship to Mauritius and Madagascar",
+      "cases": [
+        {
+          "key": "re-ax-nativity-theotokos-orthodox-brotherhood",
+          "status": "ready for current Alexandrian body without street address",
+          "sources": [
+            "https://www.orthodoxie-reunion.com/",
+            "https://www.orthodoxie-reunion.com/?page_id=2",
+            "https://orthodoxie.com/premiere-ordination-presbyterale-a-la-reunion/",
+            "https://orthodoxie.com/annuaire/saint-denis-la-reunion-394",
+            "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-goyineas/",
+            "https://www.orthodoxie-reunion.com/?page_id=74"
+          ],
+          "reason": "Direct December 16, 2026 HTTPS home page HTML rendered the sidebar Prochaines Liturgies with two anticipated Divine Liturgies during the second half of February 2027 and identifies current placement under Archbishop Georges Vladimourou following a decision of the Alexandrian Patriarchate. It explicitly says the community is no longer in the Madagascar diocese. This confirms the living institution and its authority despite old territorial listings. The recent AEOF-derived national roster gives Saint-Denis and a public lay contact. The sole 2026 ordination was held in Saint-Pierre and does not establish a second church. No home address, association registration address, or old Jesuit chapel is carried as a visitor venue."
+        },
+        {
+          "key": "mu-re-jurisdiction-distinction",
+          "status": "retain existing Port Louis Moscow row, no Mauritius duplicate",
+          "sources": [
+            "https://www.orthodoxie-reunion.com/",
+            "https://orthodoxie.com/premiere-ordination-presbyterale-a-la-reunion/",
+            "https://mospat.ru/en/news/94566/",
+            "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/"
+          ],
+          "reason": "Réunion community currently states its own Alexandrian relation. It names Georges as also exarch in Mauritius, which establishes ecclesiastical scope, not ownership of Port Louis Transfiguration now. The Russian Exarchate names its rector and documents September 2026 service at this exact church including a concelebrating visiting priest ordained on Réunion. That participation does not establish a change of Réunion’s own stated jurisdiction or a second same-site Mauritius community."
+        }
+      ]
+    }
+  }
 }
