@@ -436,4 +436,17 @@ ROWS = [
       checked="2026-09-14",
       sources=[SYNOD, GE]),
 
+ {'id': 'ge-great-britain-and-ireland',
+  'parent': 'georgia',
+  'kind': 'diocese',
+  'rank': 'Eparchy',
+  'name': 'Georgian Orthodox Diocese of Great Britain and Ireland',
+  'local': 'დიდი ბრიტანეთისა და ირლანდიის ეპარქია',
+  'seat': 'London',
+  'country': 'GB',
+  'site': 'https://georgianchurch.org.uk/',
+  'sources': ['https://georgianchurch.org.uk/',
+              'https://www.sourozh.org/maineng/2026/12/4/a-cleric-of-the-sourozh-diocese-participated-in-the-pan-orth.html',
+              'https://patriarchate.ge/news/2029'],
+  'checked': '2026-12-16'},
 ]

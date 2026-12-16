@@ -6,6 +6,9 @@ is not here is a row nobody has been asked to name, and a seat that is not
 here is a city nobody has been asked to place.
 """
 NAMES = {
+    "ep-ukrainian-great-britain": u"Ukrainian Orthodox Eparchy in Great Britain",
+    "uoc-british-deanery": u"British Deanery of the Western European Vicariate of the Ukrainian Orthodox Church",
+    "ge-great-britain-and-ireland": u"Georgian Orthodox Diocese of Great Britain and Ireland",
     "constantinople": u"The Church of Constantinople",
     "alexandria": u"The Church of Alexandria",
     "antioch": u"The Church of Antioch",

@@ -782,6 +782,567 @@
           ]
         }
       ]
+    },
+    "ru-sourozh": {
+      "published": 41,
+      "sources": [
+        "https://www.sourozh.org/parishes-eng/"
+      ],
+      "scope": "United Kingdom section excluding Republic of Ireland and the Isle of Man",
+      "roster_cards": 45,
+      "roster_disposition": {
+        "new": 41,
+        "existing with public contact update": 2,
+        "held": 1,
+        "covered in another branch": 1
+      },
+      "held": [
+        {
+          "place": "Annunciation Parish, St Andrews, Scotland",
+          "parent": "ru-sourozh",
+          "status": "active body verified, current recurring venue unresolved",
+          "sources": [
+            "https://www.sourozh.org/maineng/2026/11/28/bishop-matthew-of-sourozh-celebrated-the-divine-liturgy-at-t.html",
+            "https://www.sourozh.org/maineng/2025/11/30/on-his-name-day-his-grace-bishop-matthew-of-sourozh-celebrat.html",
+            "https://www.sourozh.org/maineng/2020/10/4/on-the-day-of-leaving-the-feast-of-exaltation-of-the-holy-cr.html"
+          ],
+          "venues": [
+            {
+              "date": "2026-11-28",
+              "address": [
+                "St Salvator's Chapel",
+                "North Street",
+                "St Andrews",
+                "KY16 9AL"
+              ],
+              "address_source": "https://events.st-andrews.ac.uk/event-location/st-salvators-chapel/"
+            },
+            {
+              "date": "2025-11-29",
+              "address": [
+                "St Leonard's College Chapel",
+                "South Street",
+                "St Andrews"
+              ],
+              "address_source": "https://www.st-andrews.ac.uk/chaplaincy/local-churches/"
+            }
+          ],
+          "why": "The diocese confirms a distinct active St Andrews body and names its 2026 special service at St Salvator, its 2025 service at St Leonard and St Leonard as the monthly venue in 2020. The diocesan current roster omits the parish. Add with city only if the directory accepts a verified body without a current visitor address. The University page separately confirms the Greek congregation at St Leonard."
+        }
+      ],
+      "separate_location": {
+        "id": "gb-sourozh-st-columb-major-saint-cuthbert",
+        "is_separate_congregation": false,
+        "shared_body_with": "gb-sourozh-newlyn-saint-cuthbert",
+        "source": "https://stcuthbertorthodox.org.uk/",
+        "why": "The parish names both locations as alternating public Divine Liturgy venues in different towns."
+      },
+      "roster_review": [
+        {
+          "card": "London Cathedral",
+          "status": "new",
+          "id": "gb-sourozh-london-dormition-cathedral",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "London City",
+          "status": "new",
+          "id": "gb-sourozh-london-city-saint-nicholas",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "London Southgate",
+          "status": "new",
+          "id": "gb-sourozh-london-southgate-saint-cedd",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Basildon",
+          "status": "new",
+          "id": "gb-sourozh-basildon-three-hierarchs",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Romford",
+          "status": "new",
+          "id": "gb-sourozh-romford-saint-andrew",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Bodiam",
+          "status": "new",
+          "id": "gb-sourozh-bodiam-saint-elizabeth-sisterhood",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Brighton",
+          "status": "new",
+          "id": "gb-sourozh-brighton-jerusalem-icon",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Tunbridge Wells",
+          "status": "new",
+          "id": "gb-sourozh-tunbridge-wells-saint-luke",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Bristol",
+          "status": "new",
+          "id": "gb-sourozh-bristol-holy-trinity",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Portsmouth",
+          "status": "new",
+          "id": "gb-sourozh-portsmouth-saint-peter-saint-paul",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Southampton, at Ampfield",
+          "status": "new",
+          "id": "gb-sourozh-ampfield-saint-silouan",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Totnes",
+          "status": "new",
+          "id": "gb-sourozh-totnes-saint-antony-saint-elias",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Truro, at Newlyn",
+          "status": "new",
+          "id": "gb-sourozh-newlyn-saint-cuthbert",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Wimborne / Poole",
+          "status": "new",
+          "id": "gb-sourozh-poole-saint-edward",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Winchester",
+          "status": "new",
+          "id": "gb-sourozh-winchester-saint-swithun",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Birmingham",
+          "status": "new",
+          "id": "gb-sourozh-birmingham-all-saints",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Derby",
+          "status": "new",
+          "id": "gb-sourozh-derby-saint-david",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Luton",
+          "status": "new",
+          "id": "gb-sourozh-luton-saint-alban",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Nottingham",
+          "status": "new",
+          "id": "gb-sourozh-nottingham-saint-aidan-saint-chad",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Oxford",
+          "status": "new",
+          "id": "gb-sourozh-oxford-saint-nicholas",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Swindon",
+          "status": "new",
+          "id": "gb-sourozh-swindon-saint-peter-saint-paul",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Cambridge",
+          "status": "new",
+          "id": "gb-sourozh-cambridge-saint-ephraim",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Ipswich",
+          "status": "new",
+          "id": "gb-sourozh-ipswich-saint-nicholas",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "King's Lynn",
+          "status": "new",
+          "id": "gb-sourozh-kings-lynn-nativity-theotokos",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Peterborough",
+          "status": "new",
+          "id": "gb-sourozh-peterborough-saint-olga",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Barnsley",
+          "status": "new",
+          "id": "gb-sourozh-barnsley-exaltation-cross",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Bradford",
+          "status": "new",
+          "id": "gb-sourozh-bradford-meeting-lord",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Carlisle",
+          "status": "new",
+          "id": "gb-sourozh-carlisle-saint-ninian",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Durham",
+          "status": "new",
+          "id": "gb-sourozh-durham-saint-cuthbert",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Kingston upon Hull",
+          "status": "new",
+          "id": "gb-sourozh-hull-nativity-lord",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Leeds",
+          "status": "new",
+          "id": "gb-sourozh-leeds-saint-xenia",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Manchester",
+          "status": "new",
+          "id": "gb-sourozh-manchester-pokrov",
+          "parent": "russia"
+        },
+        {
+          "card": "Newcastle upon Tyne",
+          "status": "new",
+          "id": "gb-sourozh-newcastle-saint-george",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "York",
+          "status": "new",
+          "id": "gb-sourozh-york-saint-constantine-saint-helena",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Blaenau Ffestiniog",
+          "status": "new",
+          "id": "gb-sourozh-blaenau-ffestiniog-all-saints-wales",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Bangor",
+          "status": "new",
+          "id": "gb-sourozh-bangor-saint-deiniol",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Wrexham",
+          "status": "new",
+          "id": "gb-sourozh-wrexham-community",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Aberdeen",
+          "status": "new",
+          "id": "gb-sourozh-aberdeen-saint-machar",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Dundee",
+          "status": "new",
+          "id": "gb-sourozh-dundee-annunciation",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Edinburgh",
+          "status": "new",
+          "id": "gb-sourozh-edinburgh-saint-teneu",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Glasgow",
+          "status": "new",
+          "id": "gb-sourozh-glasgow-saint-kentigern",
+          "parent": "ru-sourozh"
+        },
+        {
+          "card": "Belfast",
+          "status": "existing with public contact update",
+          "id": "gb-ni-sourozh-belfast-saint-finnian"
+        },
+        {
+          "card": "Newry",
+          "status": "existing with public contact update",
+          "id": "gb-ni-sourozh-newry-community"
+        },
+        {
+          "card": "Buckfast",
+          "status": "held",
+          "why": "The diocesan roster explicitly marks services currently suspended."
+        },
+        {
+          "card": "Walsingham",
+          "status": "covered in another branch",
+          "why": "The roster names a joint community using the Pan-Orthodox shrine chapel. This directory location is handled in the Ecumenical Patriarchate batch."
+        }
+      ],
+      "reconciliations": [
+        {
+          "id": "gb-sourozh-london-southgate-saint-cedd",
+          "sources": [
+            "https://stcedd.church/",
+            "https://www.sourozh.org/parishes-eng/"
+          ],
+          "observation": "The active congregation page states 47 The Bourne. The diocesan roster gives 45 for the same Methodist church."
+        },
+        {
+          "id": "gb-sourozh-newlyn-saint-cuthbert",
+          "sources": [
+            "https://stcuthbertorthodox.org.uk/",
+            "https://www.achurchnearyou.com/church/2685/"
+          ],
+          "observation": "The parish and host agree on TR18 5HT. The diocesan roster gives TR18 5HR and files the entry under Truro even though its address is Newlyn."
+        },
+        {
+          "id": "gb-sourozh-bradford-meeting-lord",
+          "sources": [
+            "https://www.sourozh.org/parishes-eng/"
+          ],
+          "observation": "The diocesan roster names a separate congregation and its contact at the existing Serbian Holy Trinity church venue."
+        },
+        {
+          "id": "gb-sourozh-poole-saint-edward",
+          "sources": [
+            "https://www.russianorthodoxchurch-dorsetuk.org/aboutus.php",
+            "https://www.russianorthodoxchurch-dorsetuk.org/"
+          ],
+          "observation": "The Sourozh parish identifies its congregation independently and gives the site host St Dunstan as its borrowed church. Its listed Bournemouth Road entrance differs from the Antiochian host listing."
+        },
+        {
+          "id": "gb-sourozh-york-saint-constantine-saint-helena",
+          "sources": [
+            "https://www.sourozh.org/parishes-eng/",
+            "https://pokrovchurch.co.uk/"
+          ],
+          "observation": "Its Bishophill Junior venue and clergy are distinct from the Antiochian congregation at York St John University."
+        },
+        {
+          "id": "gb-sourozh-manchester-pokrov",
+          "sources": [
+            "https://pokrovchurch.co.uk/",
+            "https://www.sourozh.org/maineng/2011/1/9/the-patriarchal-parish-of-the-protection-of-the-mother-of-go.html",
+            "https://www.sourozh.org/maineng/2026/11/2/on-the-22nd-sunday-after-pentecost-bishop-matthew-of-sourozh.html"
+          ],
+          "observation": "The church and diocese identify a direct Patriarchal stavropegic parish. The diocesan bishop participates in its care and the roster includes it."
+        },
+        {
+          "id": "gb-sourozh-ampfield-saint-silouan",
+          "sources": [
+            "https://stsilouan-soton.org/",
+            "https://www.sourozh.org/parishes-eng/"
+          ],
+          "observation": "Diocesan Southampton heading points to Ampfield Village Hall as worship location. The shared congregation site confirms the schedule for Ampfield and Winchester separately."
+        },
+        {
+          "id": "gb-sourozh-totnes-saint-antony-saint-elias",
+          "sources": [
+            "https://stcuthbertorthodox.org.uk/",
+            "https://www.sourozh.org/parishes-eng/"
+          ],
+          "observation": "The Cornwall parish site confirms the distinct Totnes sister congregation and lists its public contact. The common domain belongs to Cornwall. The email domain belongs to a care charity and is not Totnes parish web space."
+        },
+        {
+          "id": "gb-sourozh-romford-saint-andrew",
+          "sources": [
+            "https://romford-orthodox.org.uk/",
+            "https://www.sourozh.org/parishes-eng/"
+          ],
+          "observation": "The official directory prints a malformed 12-digit UK mobile number and the parish site offered no independently verified correction. Published parish email retained."
+        },
+        {
+          "id": "gb-sourozh-glasgow-saint-kentigern",
+          "sources": [
+            "https://www.sourozh.org/parishes-eng/",
+            "https://www.sourozh.org/maineng/2025/12/1/on-the-25th-sunday-after-pentecost-bishop-matthew-of-sourozh.html"
+          ],
+          "observation": "The own legacy Squarespace page answers only via an unencrypted URL carrying a changing session token, so the stable official roster and dated diocesan article supply evidence. Public contact retained from the roster."
+        }
+      ]
+    },
+    "russia": {
+      "published": 1,
+      "sources": [
+        "https://www.sourozh.org/parishes-eng/",
+        "https://www.sourozh.org/maineng/2011/1/9/the-patriarchal-parish-of-the-protection-of-the-mother-of-go.html",
+        "https://pokrovchurch.co.uk/"
+      ],
+      "scope": "Manchester's Protection parish is listed directly under the Moscow Patriarchate as a stavropegic parish."
+    },
+    "ep-ukrainian-great-britain": {
+      "parent": "constantinople",
+      "published": 6,
+      "sources": [
+        "https://www.uocofusa.org/news/2362/archpastoral-visitation-to-the-ukrainian-orthodox/",
+        "https://www.uocofusa.org/news_170526_2",
+        "https://www.augb.co.uk/about-us-and-our-community/uaoc"
+      ],
+      "scope": "Eparchy in Great Britain, five parishes listed by the Association of Ukrainians in Great Britain and one active mission independently confirmed by the host church and district council.",
+      "office_evidence": [
+        "https://uocofusa.org/files/publications/Calendar/Calendar2019web.pdf#page=198",
+        "https://salisburymethodist.org.uk/management/wp-content/uploads/2022/07/Orthodox-Ukraine.pdf#page=1"
+      ],
+      "jurisdiction_evidence": [
+        "https://www.uocofusa.org/news_170526_2",
+        "https://www.ukrainiansintheuk.info/ukr/03/uapts-u.htm"
+      ],
+      "notes": [
+        "The same hierarch also governs the distinct, existing German-based Ukrainian Orthodox Diocese of Western Europe.",
+        "The Acton consistory and cathedral are separate institutions at the same documented address.",
+        "The Oldham street number is 26 on the current contact roster. The 2019 directory prints 25."
+      ],
+      "venue_cross_checks": [
+        "https://www.stgeorgesbloomsbury.org.uk/contact",
+        "https://www.lothian-vjb.gov.uk/wp-content/uploads/Documents/FOI/Elector-Definition-Map-2024-25.pdf#page=128"
+      ]
+    },
+    "uoc-british-deanery": {
+      "parent": "ukraine-uoc",
+      "published": 4,
+      "sources": [
+        "https://vzcz.church.ua/2026/11/26/jepiskop-boyarskij-veniamin-vidvidav-parafiji-britanskogo-blagochinnya-upc/",
+        "https://vzcz.church.ua/2023/01/05/u-velikobritaniji-pochali-diyati-gromadi-upc/",
+        "https://orthodoxua-bristol.org/eparhii/"
+      ],
+      "scope": "British Deanery of the Western European Vicariate, with four worship sites verified to street address.",
+      "notes": [
+        "The official UOC department names the full chain. No separate publishable office address was found for the British Deanery or its Western European Vicariate.",
+        "The bishop's visit confirms the UOC Holy Protection parish in London is active. Its published address differs from the Thyateira Holy Protection parish at the Church of the Holy Sepulchre.",
+        "Edinburgh's official venue list confirms the postcode is EH13 0BB. The church roster printed EH13OBB.",
+        "The phone supplied by the British UOC roster is the contact of the priest entrusted with the communities. The official Farnham report identifies him as dean. Bristol supplies its own current parish contacts."
+      ],
+      "held": [
+        {
+          "name": "Ukrainian Orthodox Church of the Mother of God \"Quick to Hear\"",
+          "seat": "Pontypool",
+          "parent": "uoc-british-deanery",
+          "reason": "Official consecration and town verified. Await the public street address required for this worship-location roster.",
+          "sources": [
+            "https://uoc-news.church/2026/11/26/u-velikij-britaniji-osvyatili-xram-upc-na-chest-ikoni-bozhoji-materi-skoroposlushnicya/",
+            "https://vzcz.church.ua/2026/11/26/jepiskop-boyarskij-veniamin-vidvidav-parafiji-britanskogo-blagochinnya-upc/"
+          ],
+          "verified_town_only_record": {
+            "id": "gb-uoc-pontypool-quick-to-hear",
+            "parent": "uoc-british-deanery",
+            "kind": "parish",
+            "rank": "Parish",
+            "name": "Ukrainian Orthodox Church of the Mother of God \"Quick to Hear\"",
+            "local": "Храм Української Православної Церкви на честь ікони Божої Матері \"Скоропослушниця\"",
+            "country": "GB",
+            "sources": [
+              "https://uoc-news.church/2026/11/26/u-velikij-britaniji-osvyatili-xram-upc-na-chest-ikoni-bozhoji-materi-skoroposlushnicya/",
+              "https://vzcz.church.ua/2026/11/26/jepiskop-boyarskij-veniamin-vidvidav-parafiji-britanskogo-blagochinnya-upc/"
+            ],
+            "checked": "2026-12-16",
+            "seat": "Pontypool"
+          }
+        },
+        {
+          "name": "Holy Protection Parish, Holborn",
+          "parent": "ep-thyateira",
+          "reason": "Thyateira authority and distinct address. Covered by the Greek jurisdiction research.",
+          "sources": [
+            "https://www.thyateira.org.uk/news/events/archbishop-nikitas-celebrates-ukrainian-parish-feast-and-fifth-anniversary/",
+            "https://ec-patr.org/entities/iera-arxiepiskopi-thyateiron-megalis-vretanias/"
+          ]
+        },
+        {
+          "name": "Salisbury UAOC outreach",
+          "parent": "ep-ukrainian-great-britain",
+          "reason": "The 2022 local notice documents one service. No current official roster lists the location.",
+          "sources": [
+            "https://salisburymethodist.org.uk/management/wp-content/uploads/2022/07/Orthodox-Ukraine.pdf#page=1",
+            "https://www.augb.co.uk/about-us-and-our-community/uaoc"
+          ]
+        },
+        {
+          "name": "Other locations in the 2019 UAOC almanac",
+          "parent": "ep-ukrainian-great-britain",
+          "reason": "No current public worship address or service confirmation in the maintained contact roster for Blaenau Ffestiniog, Bolton, Leeds, Nottingham or Preston.",
+          "sources": [
+            "https://uocofusa.org/files/publications/Calendar/Calendar2019web.pdf#page=198",
+            "https://www.augb.co.uk/about-us-and-our-community/uaoc"
+          ]
+        },
+        {
+          "name": "Ukrainian Orthodox community, Bexleyheath",
+          "seat": "Bexleyheath",
+          "reason": "2023 grant information names UAOC. Current council listing confirms recurring Orthodox worship but names only Father Myroslav, while Thyateira has a Ukrainian ministry led by a priest of that given name. Confirm the current Orthodox authority before assigning a parent.",
+          "sources": [
+            "https://www.bexley.gov.uk/services/ukraine/support-charities-and-organisations",
+            "https://faithbeliefforum.org/wp-content/uploads/2018/04/fbf-faith-recognition-awards-brochure-2023-PAGES.pdf#page=21",
+            "https://www.thyateira.org.uk/news/announcements/ukrainian-orthodox-parishes-established/"
+          ]
+        }
+      ]
+    },
+    "bg-western-central-europe": {
+      "published": 2,
+      "sources": [
+        "https://bg-patriarshia.bg/west-eu-diocese-temples"
+      ],
+      "scope": "The Bulgarian Patriarchate places exactly two communities in its United Kingdom roster section. The two communities have a shared published clergy phone and separate primary visit addresses, own sites and emails. The current London parish site supplies 26 Jay Mews in place of the older embassy chapel listing. Bulgarian services formerly held at the Greek church in Harrow are documented pastoral visits, without a separately rostered Bulgarian body.",
+      "held": []
+    },
+    "ge-great-britain-and-ireland": {
+      "published": 1,
+      "sources": [
+        "https://georgianchurch.org.uk/",
+        "https://www.eklesia.us/georgian-orthodox-churches/",
+        "https://www.sourozh.org/maineng/2026/12/4/a-cleric-of-the-sourozh-diocese-participated-in-the-pan-orth.html"
+      ],
+      "scope": "The cathedral and diocese share a first-party web presence. Its current contact page publishes the cathedral email and visit address. Official church and embassy records establish the same physical church and jurisdiction. The peer directory lists one UK cathedral and one Irish parish under this diocese. The Irish parish site corroborates the exact address and current public worship.",
+      "held": [
+        "The historic St George and Church of the Good Shepherd names at Rookwood Road identify the same London building. No second row is required."
+      ],
+      "reconciliations": [
+        "The separately sourced Dublin parish is included under the same eparchy in the Ireland directory source."
+      ]
+    },
+    "mk-europe": {
+      "published": 3,
+      "sources": [
+        "https://mpee.mk/category/anglija-2",
+        "https://mpee.mk/post/crkovni-opstini-na-mpc-oa-eparxija-za-evropa"
+      ],
+      "scope": "Three of four English parishes named in the European diocese roster publish worship addresses.",
+      "held": [
+        {
+          "name": "St Nektarios of Aegina, Reading",
+          "reason": "The diocesan parish page gives contacts but no street address for worship.",
+          "sources": [
+            "https://mpee.mk/category/r-e-d-i-n-g-2"
+          ]
+        }
+      ]
     }
   }
 }

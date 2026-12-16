@@ -817,10 +817,21 @@
         ],
         "sources": [
           "https://www.thyateira.org.uk/archdiocese/communities/england/bath/",
-          "https://www.bath-orthodox-church.co.uk/"
+          "https://www.bath-orthodox-church.co.uk/",
+          "https://www.bath-orthodox-church.co.uk/contact.html"
         ],
         "checked": "2026-12-16",
-        "site": "https://www.bath-orthodox-church.co.uk/"
+        "site": "https://www.bath-orthodox-church.co.uk/",
+        "emails": [
+          "richard.penwell@btinternet.com"
+        ],
+        "phones": [
+          "01225 315028"
+        ],
+        "contact_sources": [
+          "https://www.bath-orthodox-church.co.uk/contact.html"
+        ],
+        "contact_checked": "2026-12-16"
       },
       {
         "id": "gb-eng-thyateira-beaconsfield-saint-gregory",
@@ -852,7 +863,7 @@
         "kind": "parish",
         "rank": "Cathedral",
         "name": "The Greek Orthodox Cathedral of the Dormition of the Mother of God and St. Andrew",
-        "local": "The Greek Orthodox Cathedral of the Dormition of the Mother of God and St. Andrew",
+        "local": "Καθεδρικός Ἱερός Ναός Κοιμήσεως τῆς Θεοτόκου καί Ἀποστόλου Ἀνδρέου",
         "seat": "Birmingham",
         "country": "GB",
         "address": [
@@ -865,11 +876,15 @@
         "checked": "2026-12-16",
         "site": "https://www.gocbirmingham.com/",
         "contact_sources": [
-          "https://www.thyateira.org.uk/archdiocese/communities/england/birmingham-cathedral/"
+          "https://www.thyateira.org.uk/archdiocese/communities/england/birmingham-cathedral/",
+          "https://www.gocbirmingham.com/"
         ],
         "contact_checked": "2026-12-16",
         "phones": [
           "0121 236 3274"
+        ],
+        "emails": [
+          "gocbirmingham@gmail.com"
         ]
       },
       {
@@ -878,7 +893,7 @@
         "kind": "parish",
         "rank": "Community",
         "name": "The Greek Orthodox Community of the Holy Trinity and St. Luke",
-        "local": "The Greek Orthodox Community of the Holy Trinity and St. Luke",
+        "local": "Ἑλληνορθόδοξος Κοινότης Ἁγίας Τριάδος καί Ἀποστόλου Λουκᾶ",
         "seat": "Birmingham",
         "country": "GB",
         "address": [
@@ -886,16 +901,21 @@
         ],
         "sources": [
           "https://www.thyateira.org.uk/archdiocese/communities/england/birmingham-holy-trinity-st-luke/",
-          "https://www.holytrinityandstluke.org.uk/"
+          "https://www.holytrinityandstluke.org.uk/",
+          "https://www.holytrinityandstluke.org.uk/contact-us/"
         ],
         "checked": "2026-12-16",
         "site": "https://www.holytrinityandstluke.org.uk/",
         "contact_sources": [
-          "https://www.thyateira.org.uk/archdiocese/communities/england/birmingham-holy-trinity-st-luke/"
+          "https://www.thyateira.org.uk/archdiocese/communities/england/birmingham-holy-trinity-st-luke/",
+          "https://www.holytrinityandstluke.org.uk/contact-us/"
         ],
         "contact_checked": "2026-12-16",
         "phones": [
           "0121 326 7221"
+        ],
+        "emails": [
+          "stluke.bham@outlook.com"
         ]
       },
       {
@@ -983,7 +1003,7 @@
         "kind": "parish",
         "rank": "Church",
         "name": "The Orthodox Church of the Nativity of the Mother of God",
-        "local": "The Orthodox Church of the Nativity of the Mother of God",
+        "local": "Ἱερός Ναός Γενεσίου τῆς Θεοτόκου",
         "seat": "Bristol",
         "country": "GB",
         "address": [
@@ -991,19 +1011,23 @@
         ],
         "sources": [
           "https://www.thyateira.org.uk/archdiocese/communities/england/bristol-nativity/",
-          "https://www.bristol-orthodox-church.co.uk/"
+          "https://www.bristol-orthodox-church.co.uk/",
+          "https://www.bristol-orthodox-church.co.uk/contact-us/"
         ],
         "checked": "2026-12-16",
         "site": "https://www.bristol-orthodox-church.co.uk/",
         "contact_sources": [
-          "https://www.thyateira.org.uk/archdiocese/communities/england/bristol-nativity/"
+          "https://www.thyateira.org.uk/archdiocese/communities/england/bristol-nativity/",
+          "https://www.bristol-orthodox-church.co.uk/contact-us/",
+          "https://www.bristol-orthodox-church.co.uk/"
         ],
         "contact_checked": "2026-12-16",
         "emails": [
-          "archimandrite.kyril@gmail.com"
+          "info@bristol-orthodox-church.co.uk"
         ],
         "phones": [
-          "0117 970 6302"
+          "0117 970 6302",
+          "07944 860 955"
         ]
       },
       {
@@ -1019,9 +1043,21 @@
           "154 Cherry Hinton Road, Cambridge CB1 7AJ"
         ],
         "sources": [
-          "https://www.thyateira.org.uk/archdiocese/communities/england/cambridge/"
+          "https://www.thyateira.org.uk/archdiocese/communities/england/cambridge/",
+          "https://www.stathanasios.uk/"
         ],
-        "checked": "2026-12-16"
+        "checked": "2026-12-16",
+        "site": "https://www.stathanasios.uk/",
+        "emails": [
+          "gregory.craveiro@gmail.com"
+        ],
+        "phones": [
+          "07877 193073"
+        ],
+        "contact_sources": [
+          "https://www.stathanasios.uk/"
+        ],
+        "contact_checked": "2026-12-16"
       },
       {
         "id": "gb-eng-thyateira-canterbury-saint-theodore",
@@ -1113,7 +1149,8 @@
         "checked": "2026-12-16",
         "site": "https://orthodoxsheffield.com/",
         "contact_sources": [
-          "https://www.thyateira.org.uk/archdiocese/communities/england/chesterfield-parish-of-st-cuthbert/"
+          "https://www.thyateira.org.uk/archdiocese/communities/england/chesterfield-parish-of-st-cuthbert/",
+          "https://orthodoxsheffield.com/"
         ],
         "contact_checked": "2026-12-16",
         "emails": [
@@ -7673,6 +7710,1787 @@
           "glasgow@mitropolia.eu",
           "georgebliortu@gmail.com"
         ]
+      }
+    ],
+    "ru-sourozh": [
+      {
+        "id": "gb-sourozh-london-dormition-cathedral",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Cathedral Parish",
+        "name": "Diocesan Cathedral of the Dormition of the Mother of God and All Saints",
+        "local": "Кафедральный собор Успения Божией Матери и всех Святых",
+        "country": "GB",
+        "seat": "London",
+        "address": [
+          "67 Ennismore Gardens",
+          "London",
+          "SW7 1NH"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://www.sourozh.org/directions-rus/",
+          "https://www.sourozh.org/directions-old/"
+        ],
+        "site": "https://www.sourozh.org/directions-old/",
+        "phones": [
+          "020 7584 0096"
+        ],
+        "emails": [
+          "office@sourozh.org"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-london-city-saint-nicholas",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Parish of St Nicholas the Wonderworker",
+        "local": "Parish of St Nicholas the Wonderworker",
+        "country": "GB",
+        "seat": "London",
+        "address": [
+          "Guild Church of St Mary Aldermary",
+          "69 Watling Street",
+          "London",
+          "EC4N 4SJ"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "phones": [
+          "07552 848474"
+        ],
+        "emails": [
+          "prescuranicolae@yahoo.com"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-london-southgate-saint-cedd",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Diocesan Community",
+        "name": "Orthodox Community of St Cedd",
+        "local": "Orthodox Community of St Cedd",
+        "country": "GB",
+        "seat": "London",
+        "address": [
+          "Southgate Methodist Church",
+          "47 The Bourne",
+          "Southgate, London",
+          "N14 6RS"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://stcedd.church/"
+        ],
+        "site": "https://stcedd.church/",
+        "emails": [
+          "orthodox.st.cedd@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-basildon-three-hierarchs",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Diocesan Community",
+        "name": "Diocesan Community of the Three Hierarchs",
+        "local": "Diocesan Community of the Three Hierarchs",
+        "country": "GB",
+        "seat": "Basildon",
+        "address": [
+          "St Nicholas Church",
+          "Church Hill",
+          "Basildon, Essex",
+          "SS15 5RX"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "phones": [
+          "07552 848474"
+        ],
+        "emails": [
+          "prescuranicolae@yahoo.com"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-romford-saint-andrew",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Orthodox Parish of Saint Andrew the First-Called",
+        "local": "Православный приход святого апостола Андрея первозванного в Ромфорде",
+        "country": "GB",
+        "seat": "Romford",
+        "address": [
+          "St Edward the Confessor Roman Catholic Church",
+          "5 Park End Road",
+          "Romford",
+          "RM1 4AT"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://romford-orthodox.org.uk/"
+        ],
+        "site": "https://romford-orthodox.org.uk/",
+        "emails": [
+          "ludosia81@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-bodiam-saint-elizabeth-sisterhood",
+        "parent": "ru-sourozh",
+        "kind": "monastery",
+        "rank": "Sisterhood",
+        "name": "Sisterhood of the Holy Martyr Grand Duchess Elizabeth",
+        "local": "Sisterhood of the Holy Martyr Grand Duchess Elizabeth",
+        "country": "GB",
+        "seat": "Bodiam",
+        "address": [
+          "Rocks Farm",
+          "Bodiam, East Sussex",
+          "TN32 5RJ"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://www.gdelizabeth.org.uk/"
+        ],
+        "site": "https://www.gdelizabeth.org.uk/",
+        "phones": [
+          "07828 333408",
+          "01580 830303"
+        ],
+        "emails": [
+          "gdelizabeth@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-brighton-jerusalem-icon",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Parish of the Jerusalem Icon of the Mother of God",
+        "local": "Parish of the Jerusalem Icon of the Mother of God",
+        "country": "GB",
+        "seat": "Brighton",
+        "address": [
+          "Holy Cross Church",
+          "2 Downsway",
+          "Woodingdean, Brighton",
+          "BN2 6BD"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "phones": [
+          "07792 537931"
+        ],
+        "emails": [
+          "orthodoxbrighton@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-tunbridge-wells-saint-luke",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Orthodox Parish of St Luke",
+        "local": "Orthodox Parish of St Luke",
+        "country": "GB",
+        "seat": "Tunbridge Wells",
+        "address": [
+          "St Luke's Church",
+          "St Luke's Road",
+          "Tunbridge Wells",
+          "TN4 9JH"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "emails": [
+          "denflower58@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-bristol-holy-trinity",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Orthodox Parish of the Holy Trinity",
+        "local": "Orthodox Parish of the Holy Trinity",
+        "country": "GB",
+        "seat": "Bristol",
+        "address": [
+          "St John Fisher Church",
+          "56 Begbrook Park",
+          "Frenchay, Bristol",
+          "BS16 1NF"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://www.russian-orthodox-bristol.co.uk/"
+        ],
+        "site": "https://www.russian-orthodox-bristol.co.uk/",
+        "phones": [
+          "01225 858792"
+        ],
+        "emails": [
+          "bristol.rus.orthodox.secretary@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://www.russian-orthodox-bristol.co.uk/contact"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-portsmouth-saint-peter-saint-paul",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Russian Orthodox Parish of Saints Peter and Paul",
+        "local": "Православный приход святых апостолов Петра и Павла",
+        "country": "GB",
+        "seat": "Portsmouth",
+        "address": [
+          "St Colman's Church Hall",
+          "St Colman Avenue",
+          "Cosham, Portsmouth",
+          "PO6 2JJ"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://www.portsmouthorthodoxchurch.org.uk/location/",
+          "https://www.portsmouthorthodoxchurch.org.uk/about-us/"
+        ],
+        "site": "https://www.portsmouthorthodoxchurch.org.uk/",
+        "emails": [
+          "orthodox.portsmouth@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-ampfield-saint-silouan",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Orthodox Parish of St Silouan of Mount Athos",
+        "local": "Orthodox Parish of St Silouan of Mount Athos",
+        "country": "GB",
+        "seat": "Ampfield",
+        "address": [
+          "Ampfield Village Hall",
+          "Morleys Lane",
+          "Ampfield, Romsey",
+          "SO51 9BJ"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://stsilouan-soton.org/location-%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/",
+          "https://stsilouan-soton.org/"
+        ],
+        "site": "https://stsilouan-soton.org/",
+        "phones": [
+          "07968 385750"
+        ],
+        "emails": [
+          "stsilouansoton@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://stsilouan-soton.org/contact-us-%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%8B/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-poole-saint-edward",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Russian Orthodox Parish of St Edward, King and Martyr",
+        "local": "Православный приход святого мученика короля Эдуарда",
+        "country": "GB",
+        "seat": "Poole",
+        "address": [
+          "St Dunstan's Orthodox Church",
+          "94A Bournemouth Road",
+          "Poole",
+          "BH14 9HY"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://www.russianorthodoxchurch-dorsetuk.org/aboutus.php",
+          "https://www.russianorthodoxchurch-dorsetuk.org/"
+        ],
+        "site": "https://www.russianorthodoxchurch-dorsetuk.org/",
+        "emails": [
+          "russian.orthodox.dorset.uk@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-winchester-saint-swithun",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Diocesan Community",
+        "name": "Diocesan Community of St Swithun, Bishop of Winchester",
+        "local": "Diocesan Community of St Swithun, Bishop of Winchester",
+        "country": "GB",
+        "seat": "Winchester",
+        "address": [
+          "Holy Trinity Church",
+          "Upper Brook Street",
+          "Winchester",
+          "SO23 8DG"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://stsilouan-soton.org/location-%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5/",
+          "https://stsilouan-soton.org/"
+        ],
+        "phones": [
+          "07968 385750"
+        ],
+        "emails": [
+          "stsilouansoton@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://stsilouan-soton.org/contact-us-%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%8B/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-birmingham-all-saints",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Parish of All Saints of Britain and Ireland",
+        "local": "Приход в честь Всех святых, в земле Британской и Ирландской просиявших",
+        "country": "GB",
+        "seat": "Birmingham",
+        "address": [
+          "St Agatha Church",
+          "233 Stratford Road",
+          "Sparkbrook, Birmingham",
+          "B11 1QT"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://www.sourozh.org/main-rus/2026/5/19/063536413385.html",
+          "https://birmingham-sourozh.org.uk/"
+        ],
+        "site": "https://birmingham-sourozh.org.uk/",
+        "phones": [
+          "01225 858792",
+          "07465 206030"
+        ],
+        "emails": [
+          "birmingham.sourozh@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-derby-saint-david",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Orthodox Parish of St David of Wales",
+        "local": "Orthodox Parish of St David of Wales",
+        "country": "GB",
+        "seat": "Derby",
+        "address": [
+          "St Mary's Chapel-on-the-Bridge",
+          "St Mary's Bridge",
+          "Derby",
+          "DE1 3AT"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "phones": [
+          "01332 344407"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-luton-saint-alban",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Orthodox Parish of St Alban, Protomartyr of Britain",
+        "local": "Orthodox Parish of St Alban, Protomartyr of Britain",
+        "country": "GB",
+        "seat": "Luton",
+        "address": [
+          "Holy Cross Church",
+          "40 Purway Close",
+          "Luton",
+          "LU3 3RT"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://www.orthodox-luton.org/"
+        ],
+        "site": "https://www.orthodox-luton.org/",
+        "phones": [
+          "07938 878977"
+        ],
+        "emails": [
+          "pf2253@aol.com"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-nottingham-saint-aidan-saint-chad",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Orthodox Church of St Aidan and St Chad",
+        "local": "Orthodox Church of St Aidan and St Chad",
+        "country": "GB",
+        "seat": "Nottingham",
+        "address": [
+          "Carlton Hill",
+          "Carlton, Nottingham",
+          "NG4 1EE"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://www.nottsorthodox.org/"
+        ],
+        "site": "https://www.nottsorthodox.org/",
+        "phones": [
+          "07342 643926"
+        ],
+        "emails": [
+          "staidananpriest@btinternet.com"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-oxford-saint-nicholas",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Parish of St Nicholas the Wonderworker",
+        "local": "Parish of St Nicholas the Wonderworker",
+        "country": "GB",
+        "seat": "Oxford",
+        "address": [
+          "Church of St Nicholas",
+          "34 Ferry Road",
+          "Marston, Oxford",
+          "OX3 0EU"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://www.stnicholas-oxford.org/"
+        ],
+        "site": "https://www.stnicholas-oxford.org/",
+        "phones": [
+          "01865 744661"
+        ],
+        "emails": [
+          "marianna.colyer@sky.com"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-swindon-saint-peter-saint-paul",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Orthodox Parish of Saints Peter and Paul",
+        "local": "Orthodox Parish of Saints Peter and Paul",
+        "country": "GB",
+        "seat": "Swindon",
+        "address": [
+          "Chapel of St Aldhelm, The Rainbow Bookshop",
+          "Edgeware Road",
+          "Swindon",
+          "SN1 1QS"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://www.swindonorthodox.org/"
+        ],
+        "site": "https://www.swindonorthodox.org/",
+        "phones": [
+          "07964 343301"
+        ],
+        "emails": [
+          "SwindonOrthodox@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://www.swindonorthodox.org/contact"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-totnes-saint-antony-saint-elias",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Community",
+        "name": "Community of St Antony and St Elias",
+        "local": "Community of St Antony and St Elias",
+        "country": "GB",
+        "seat": "Totnes",
+        "address": [
+          "Priory Chapel",
+          "5 Priory Drive",
+          "Totnes, Devon",
+          "TQ9 5HU"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://stcuthbertorthodox.org.uk/"
+        ],
+        "phones": [
+          "01752 895041"
+        ],
+        "emails": [
+          "smcintyre@comae.org.uk",
+          "tchapman@comae.org.uk"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://stcuthbertorthodox.org.uk/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-newlyn-saint-cuthbert",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Community of St Cuthbert",
+        "local": "Community of St Cuthbert",
+        "country": "GB",
+        "seat": "Newlyn",
+        "address": [
+          "St Peter's Church",
+          "The Coombe",
+          "Newlyn",
+          "TR18 5HT"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://stcuthbertorthodox.org.uk/",
+          "https://www.achurchnearyou.com/church/2685/"
+        ],
+        "site": "https://stcuthbertorthodox.org.uk/",
+        "phones": [
+          "07928 460359"
+        ],
+        "emails": [
+          "secretary@stcuthbertorthodox.org.uk"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-cambridge-saint-ephraim",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Parish of St Ephraim the Syrian",
+        "local": "Parish of St Ephraim the Syrian",
+        "country": "GB",
+        "seat": "Cambridge",
+        "address": [
+          "St Clement's Church",
+          "Bridge Street",
+          "Cambridge",
+          "CB2 1UF"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://www.saintephraim.org.uk/"
+        ],
+        "site": "https://www.saintephraim.org.uk/",
+        "phones": [
+          "07967-792388"
+        ],
+        "emails": [
+          "churchwarden@ephraim.org.uk"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-ipswich-saint-nicholas",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Diocesan Community",
+        "name": "Diocesan Community of St Nicholas the Wonderworker",
+        "local": "Diocesan Community of St Nicholas the Wonderworker",
+        "country": "GB",
+        "seat": "Ipswich",
+        "address": [
+          "St Mary at the Elms Church",
+          "Elm Street",
+          "Ipswich",
+          "IP1 2EF"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "emails": [
+          "gizbun@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-kings-lynn-nativity-theotokos",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Diocesan Community",
+        "name": "Diocesan Community of the Nativity of the Mother of God",
+        "local": "Diocesan Community of the Nativity of the Mother of God",
+        "country": "GB",
+        "seat": "King's Lynn",
+        "address": [
+          "St Margaret's Minster",
+          "St Margaret's Place",
+          "King's Lynn, Norfolk",
+          "PE30 5DL"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "phones": [
+          "07436-935275"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-peterborough-saint-olga",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Parish of St Olga",
+        "local": "Parish of St Olga",
+        "country": "GB",
+        "seat": "Peterborough",
+        "address": [
+          "St Margaret's Church",
+          "25 Church Lane",
+          "Peterborough",
+          "PE2 8DF"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "phones": [
+          "07791955592"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-barnsley-exaltation-cross",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Diocesan Community",
+        "name": "Diocesan Community of the Universal Exaltation of the Precious and Life-Giving Cross",
+        "local": "Diocesan Community of the Universal Exaltation of the Precious and Life-Giving Cross",
+        "country": "GB",
+        "seat": "Barnsley",
+        "address": [
+          "St Mary's Church",
+          "Church Street",
+          "Barnsley",
+          "S70 2AH"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "phones": [
+          "07900 970337"
+        ],
+        "emails": [
+          "vihrov_anatoli@mail.ru"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-bradford-meeting-lord",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Parish of the Meeting of the Lord",
+        "local": "Parish of the Meeting of the Lord",
+        "country": "GB",
+        "seat": "Bradford",
+        "address": [
+          "Serbian Orthodox Church of Holy Trinity",
+          "98 Little Horton Lane",
+          "Bradford",
+          "BD5 0JG"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "phones": [
+          "07900 970337"
+        ],
+        "emails": [
+          "vihrov_anatoli@mail.ru"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-carlisle-saint-ninian",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Parish of St Ninian of Whithorn",
+        "local": "Parish of St Ninian of Whithorn",
+        "country": "GB",
+        "seat": "Carlisle",
+        "address": [
+          "St John the Baptist's Church",
+          "Manor Road",
+          "Upperby, Carlisle",
+          "CA2 4LH"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "phones": [
+          "07741 503266"
+        ],
+        "emails": [
+          "olesjainc@yandex.ru"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-durham-saint-cuthbert",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Diocesan Community",
+        "name": "Diocesan Community of St Cuthbert, Bishop of Lindisfarne",
+        "local": "Diocesan Community of St Cuthbert, Bishop of Lindisfarne",
+        "country": "GB",
+        "seat": "Durham",
+        "address": [
+          "St Mary Magdalene's Church",
+          "Belmont, Durham",
+          "DH1 2QW"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "phones": [
+          "07745422109"
+        ],
+        "emails": [
+          "avictorn@hotmail.com"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-hull-nativity-lord",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Parish of the Nativity of Our Lord",
+        "local": "Parish of the Nativity of Our Lord",
+        "country": "GB",
+        "seat": "Hull",
+        "address": [
+          "St Mary the Virgin Church",
+          "Lowgate",
+          "Hull",
+          "HU1 1EJ"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://www.achurchnearyou.com/church/19194/"
+        ],
+        "phones": [
+          "07794-677720"
+        ],
+        "emails": [
+          "sorokina379@hotmail.com"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-leeds-saint-xenia",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Parish of St Xenia of St Petersburg",
+        "local": "Parish of St Xenia of St Petersburg",
+        "country": "GB",
+        "seat": "Leeds",
+        "address": [
+          "St Matthew's Church",
+          "Wood Lane",
+          "Chapel Allerton, Leeds",
+          "LS7 3QF"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "phones": [
+          "07450865834"
+        ],
+        "emails": [
+          "ger.roz84@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-newcastle-saint-george",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Parish of St George the Trophy-Bearer",
+        "local": "Parish of St George the Trophy-Bearer",
+        "country": "GB",
+        "seat": "Newcastle upon Tyne",
+        "address": [
+          "All Saints Cemetery",
+          "Jesmond Road",
+          "Newcastle upon Tyne",
+          "NE2 1NL"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "phones": [
+          "07745422109"
+        ],
+        "emails": [
+          "avictorn@hotmail.com"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-york-saint-constantine-saint-helena",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Parish of Sts Constantine and Helena Equal-to-the-Apostles",
+        "local": "Parish of Sts Constantine and Helena Equal-to-the-Apostles",
+        "country": "GB",
+        "seat": "York",
+        "address": [
+          "St Mary's Church",
+          "Bishophill Junior",
+          "York",
+          "YO1 6EN"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://pokrovchurch.co.uk/"
+        ],
+        "phones": [
+          "07900 970337"
+        ],
+        "emails": [
+          "vihrov_anatoli@mail.ru"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-blaenau-ffestiniog-all-saints-wales",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Orthodox Church of All Saints of Wales",
+        "local": "Orthodox Church of All Saints of Wales",
+        "country": "GB",
+        "seat": "Blaenau Ffestiniog",
+        "address": [
+          "Church of All Saints of Wales",
+          "Manod Road",
+          "Blaenau Ffestiniog",
+          "LL41 4AF"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "phones": [
+          "01766-831272"
+        ],
+        "emails": [
+          "tad@deiniol.cymru"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-bangor-saint-deiniol",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Diocesan Community",
+        "name": "Diocesan Community of St Deiniol of Bangor",
+        "local": "Diocesan Community of St Deiniol of Bangor",
+        "country": "GB",
+        "seat": "Bangor",
+        "address": [
+          "Capel Emaus",
+          "Love Lane",
+          "Bangor",
+          "LL57 2TE"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "phones": [
+          "01766831272"
+        ],
+        "emails": [
+          "tad@deiniol.cymru"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-wrexham-community",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Diocesan Community",
+        "name": "Wrexham Diocesan Community",
+        "local": "Wrexham Diocesan Community",
+        "country": "GB",
+        "seat": "Wrexham",
+        "address": [
+          "Capel Jerwsalem",
+          "6 Penymaes Avenue",
+          "Wrexham",
+          "LL12 7AP"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "phones": [
+          "01766831272"
+        ],
+        "emails": [
+          "tad@deiniol.cymru"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-aberdeen-saint-machar",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Parish of St Machar of Aberdeen",
+        "local": "Parish of St Machar of Aberdeen",
+        "country": "GB",
+        "seat": "Aberdeen",
+        "address": [
+          "King's College Chapel",
+          "College Bounds",
+          "Old Aberdeen",
+          "AB24 3EE"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "phones": [
+          "07879 250103",
+          "07927 082408"
+        ],
+        "emails": [
+          "o.menshykov@abdn.ac.uk",
+          "siu@op.pl"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-dundee-annunciation",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Parish of the Annunciation of the Mother of God",
+        "local": "Православный приход в честь Благовещения Пресвятой Богородицы г. Данди",
+        "country": "GB",
+        "seat": "Dundee",
+        "address": [
+          "Chaplaincy Centre, University of Dundee",
+          "Cross Row",
+          "Dundee",
+          "DD1 4HN"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://hram-dundee.cerkov.ru/"
+        ],
+        "site": "https://hram-dundee.cerkov.ru/",
+        "phones": [
+          "07879 250103",
+          "07702 063004"
+        ],
+        "emails": [
+          "o.menshykov@abdn.ac.uk",
+          "ginin.s.n@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-edinburgh-saint-teneu",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Parish of St Teneu",
+        "local": "Храм в честь прп. Теневы Шотландской в Эдинбурге",
+        "country": "GB",
+        "seat": "Edinburgh",
+        "address": [
+          "Laudate House",
+          "1 Chalmers Crescent",
+          "Edinburgh",
+          "EH9 1TW"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://edinburgh.cerkov.ru/"
+        ],
+        "site": "https://edinburgh.cerkov.ru/",
+        "phones": [
+          "07480 841954"
+        ],
+        "emails": [
+          "yulia.evans@hotmail.co.uk"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-glasgow-saint-kentigern",
+        "parent": "ru-sourozh",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Parish of St Kentigern of Glasgow",
+        "local": "Parish of St Kentigern of Glasgow",
+        "country": "GB",
+        "seat": "Glasgow",
+        "address": [
+          "Govan Old Church",
+          "866 Govan Road",
+          "Glasgow",
+          "G51 3UU"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://www.sourozh.org/maineng/2025/12/1/on-the-25th-sunday-after-pentecost-bishop-matthew-of-sourozh.html"
+        ],
+        "phones": [
+          "07544 629550"
+        ],
+        "emails": [
+          "macvak4@hotmail.com"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-sourozh-st-columb-major-saint-cuthbert",
+        "parent": "gb-sourozh-newlyn-saint-cuthbert",
+        "kind": "seat",
+        "rank": "Worship Site",
+        "name": "Community of St Cuthbert at St Columba's Church",
+        "local": "Community of St Cuthbert at St Columba's Church",
+        "country": "GB",
+        "seat": "St Columb Major",
+        "address": [
+          "St Columba's Church",
+          "3 Market Pl",
+          "St Columb Major",
+          "TR9 6AN"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://stcuthbertorthodox.org.uk/",
+          "https://stcuthbertorthodox.org.uk/locations-of-worship/"
+        ],
+        "site": "https://stcuthbertorthodox.org.uk/",
+        "phones": [
+          "07928 460359"
+        ],
+        "emails": [
+          "secretary@stcuthbertorthodox.org.uk"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      }
+    ],
+    "russia": [
+      {
+        "id": "gb-sourozh-manchester-pokrov",
+        "parent": "russia",
+        "kind": "parish",
+        "rank": "Stavropegic Parish",
+        "name": "Stavropegic Parish of the Protecting Veil of the Mother of God",
+        "local": "Ставропигиальный приход храма Покрова Пресвятой Богородицы",
+        "country": "GB",
+        "seat": "Manchester",
+        "address": [
+          "64 Clarence Road",
+          "Longsight, Manchester",
+          "M13 0YE"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.sourozh.org/parishes-eng/",
+          "https://www.sourozh.org/maineng/2011/1/9/the-patriarchal-parish-of-the-protection-of-the-mother-of-go.html",
+          "https://pokrovchurch.co.uk/"
+        ],
+        "site": "https://pokrovchurch.co.uk/",
+        "phones": [
+          "0161 256 4241",
+          "07900970337"
+        ],
+        "emails": [
+          "vihrov_anatoli@mail.ru"
+        ],
+        "contact_sources": [
+          "https://www.sourozh.org/parishes-eng/"
+        ],
+        "contact_checked": "2026-12-16"
+      }
+    ],
+    "ep-ukrainian-great-britain": [
+      {
+        "id": "gb-uaoc-acton-transfiguration",
+        "parent": "ep-ukrainian-great-britain",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Cathedral of the Holy Transfiguration of Our Lord",
+        "local": "Cathedral of the Holy Transfiguration of Our Lord",
+        "country": "GB",
+        "sources": [
+          "https://www.augb.co.uk/about-us-and-our-community/uaoc",
+          "https://www.uocofusa.org/news/2362/archpastoral-visitation-to-the-ukrainian-orthodox/"
+        ],
+        "checked": "2026-12-16",
+        "seat": "London",
+        "address": [
+          "1a Newton Avenue",
+          "Acton, London W3 8AJ"
+        ],
+        "phones": [
+          "07510 256246"
+        ],
+        "emails": [
+          "cathedral@uaocingb.org.uk"
+        ],
+        "contact_sources": [
+          "https://www.augb.co.uk/about-us-and-our-community/uaoc"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-uaoc-manchester-dormition",
+        "parent": "ep-ukrainian-great-britain",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Ukrainian Orthodox Church St Mary Dormition",
+        "local": "Ukrainian Orthodox Church St Mary Dormition",
+        "country": "GB",
+        "sources": [
+          "https://www.augb.co.uk/about-us-and-our-community/uaoc",
+          "https://www.uocofusa.org/news/2362/archpastoral-visitation-to-the-ukrainian-orthodox/"
+        ],
+        "checked": "2026-12-16",
+        "seat": "Manchester",
+        "address": [
+          "9-11 Plymouth Grove West",
+          "Manchester M13 0AQ"
+        ],
+        "phones": [
+          "07957 236755"
+        ],
+        "emails": [
+          "protopresbyterbohdan.matwijczuk@uaocingb.org.uk"
+        ],
+        "contact_sources": [
+          "https://www.augb.co.uk/about-us-and-our-community/uaoc"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-uaoc-oldham-saint-volodymyr",
+        "parent": "ep-ukrainian-great-britain",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Church of St. Volodymyr the Great",
+        "local": "Church of St. Volodymyr the Great",
+        "country": "GB",
+        "sources": [
+          "https://www.augb.co.uk/about-us-and-our-community/uaoc",
+          "https://www.uocofusa.org/news/2362/archpastoral-visitation-to-the-ukrainian-orthodox/"
+        ],
+        "checked": "2026-12-16",
+        "seat": "Oldham",
+        "address": [
+          "26 Onchan Avenue",
+          "Oldham OL4 1BJ"
+        ],
+        "phones": [
+          "07957 236755"
+        ],
+        "emails": [
+          "protopresbyterbohdan.matwijczuk@uaocingb.org.uk"
+        ],
+        "contact_sources": [
+          "https://www.augb.co.uk/about-us-and-our-community/uaoc"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-uaoc-bradford-protectress",
+        "parent": "ep-ukrainian-great-britain",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "St Mary Protectress Ukrainian Orthodox Church",
+        "local": "St Mary Protectress Ukrainian Orthodox Church",
+        "country": "GB",
+        "sources": [
+          "https://www.augb.co.uk/about-us-and-our-community/uaoc",
+          "https://www.uocofusa.org/news/2362/archpastoral-visitation-to-the-ukrainian-orthodox/"
+        ],
+        "checked": "2026-12-16",
+        "seat": "Bradford",
+        "address": [
+          "40 Stony Lane",
+          "Bradford BD2 2HN"
+        ],
+        "phones": [
+          "07957 236755"
+        ],
+        "emails": [
+          "protopresbyterbohdan.matwijczuk@uaocingb.org.uk"
+        ],
+        "contact_sources": [
+          "https://www.augb.co.uk/about-us-and-our-community/uaoc"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-uaoc-rochdale-pokrova",
+        "parent": "ep-ukrainian-great-britain",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Ukrainian Autocephalic Orthodox Church of Saint Pokrova",
+        "local": "Ukrainian Autocephalic Orthodox Church of Saint Pokrova",
+        "country": "GB",
+        "sources": [
+          "https://www.augb.co.uk/about-us-and-our-community/uaoc",
+          "https://www.uocofusa.org/news/2362/archpastoral-visitation-to-the-ukrainian-orthodox/"
+        ],
+        "checked": "2026-12-16",
+        "seat": "Rochdale",
+        "address": [
+          "39 Water Street",
+          "Rochdale OL16 1TL"
+        ],
+        "phones": [
+          "07957 236755"
+        ],
+        "emails": [
+          "protopresbyterbohdan.matwijczuk@uaocingb.org.uk"
+        ],
+        "contact_sources": [
+          "https://www.augb.co.uk/about-us-and-our-community/uaoc"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-uaoc-south-nutfield-mission",
+        "parent": "ep-ukrainian-great-britain",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Ukrainian Autocephalous Orthodox Mission in South Nutfield",
+        "local": "Українська Автокефальна Церква у Великій Британії в Саус-Натфілді",
+        "country": "GB",
+        "sources": [
+          "https://cc-nutfield.org.uk/index.html/ukraine-support/",
+          "https://www.tandridge.gov.uk/Parks-play-and-things-to-do/All-events/EventId/2931/e/ukrainian-orthodox-church-service-6-dec-2026",
+          "https://storage.googleapis.com/parish-images/uploads/document/file/1342/All_Saints_and_St_Antonys_in_the_Parish_of_Sanderstead_-_30th_March_2023.pdf#page=8"
+        ],
+        "checked": "2026-12-16",
+        "seat": "South Nutfield",
+        "address": [
+          "Christ Church",
+          "Kings Cross Lane",
+          "South Nutfield RH1 5NG"
+        ],
+        "phones": [
+          "07957 236755"
+        ],
+        "emails": [
+          "protopresbyterbohdan.matwijczuk@uaocingb.org.uk"
+        ],
+        "contact_sources": [
+          "https://www.augb.co.uk/about-us-and-our-community/uaoc",
+          "https://storage.googleapis.com/parish-images/uploads/document/file/1342/All_Saints_and_St_Antonys_in_the_Parish_of_Sanderstead_-_30th_March_2023.pdf#page=8"
+        ],
+        "contact_checked": "2026-12-16"
+      }
+    ],
+    "uoc-british-deanery": [
+      {
+        "id": "gb-uoc-bristol-quick-to-hear",
+        "parent": "uoc-british-deanery",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Ukrainian Orthodox Parish of the Mother of God \"Quick to Hear\"",
+        "local": "Громада Української Православної Церкви в Брістолі на честь ікони Божої Матері \"Скоропослушниця\"",
+        "country": "GB",
+        "sources": [
+          "https://orthodoxua-bristol.org/",
+          "https://vzcz.church.ua/2023/04/30/keruyuchij-parafiyami-upc-zakordonom-vidvidav-parafiji-velikobritaniji/",
+          "https://orthodoxua-bristol.org/eparhii/"
+        ],
+        "checked": "2026-12-16",
+        "seat": "Chipping Sodbury",
+        "address": [
+          "71 Broad St",
+          "Chipping Sodbury, Bristol BS37 6AD"
+        ],
+        "site": "https://orthodoxua-bristol.org/",
+        "phones": [
+          "+44 7886 056143",
+          "+44 7308 588329",
+          "+44 7710 473222"
+        ],
+        "contact_sources": [
+          "https://orthodoxua-bristol.org/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-uoc-london-holy-protection",
+        "parent": "uoc-british-deanery",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Holy Protection Parish of the Ukrainian Orthodox Church",
+        "local": "Свято-Покровська парафія",
+        "country": "GB",
+        "sources": [
+          "https://vzcz.church.ua/2026/11/26/jepiskop-boyarskij-veniamin-vidvidav-parafiji-britanskogo-blagochinnya-upc/",
+          "https://orthodoxua-bristol.org/eparhii/",
+          "https://vzcz.church.ua/2023/01/05/u-velikobritaniji-pochali-diyati-gromadi-upc/"
+        ],
+        "checked": "2026-12-16",
+        "seat": "London",
+        "address": [
+          "6-7 Little Russell St",
+          "Bloomsbury, London WC1A 2HR"
+        ],
+        "phones": [
+          "+447377728661"
+        ],
+        "contact_sources": [
+          "https://orthodoxua-bristol.org/eparhii/",
+          "https://vzcz.church.ua/2023/01/05/u-velikobritaniji-pochali-diyati-gromadi-upc/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-uoc-farnham-dormition",
+        "parent": "uoc-british-deanery",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Ukrainian Orthodox Parish of the Dormition of the Mother of God",
+        "local": "Парафія на честь Успіння Божої Матері",
+        "country": "GB",
+        "sources": [
+          "https://vzcz.church.ua/2024/05/24/parafiya-upc-u-velikobritaniji-provela-koncert-i-blagodijnu-yarmarku/",
+          "https://orthodoxua-bristol.org/eparhii/",
+          "https://vzcz.church.ua/2023/01/05/u-velikobritaniji-pochali-diyati-gromadi-upc/"
+        ],
+        "checked": "2026-12-16",
+        "seat": "Farnham",
+        "address": [
+          "Saint Francis Byworth",
+          "83 Crondall Ln",
+          "Farnham GU9 7BZ"
+        ],
+        "phones": [
+          "+447377728661"
+        ],
+        "contact_sources": [
+          "https://orthodoxua-bristol.org/eparhii/",
+          "https://vzcz.church.ua/2023/01/05/u-velikobritaniji-pochali-diyati-gromadi-upc/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-uoc-edinburgh-dormition",
+        "parent": "uoc-british-deanery",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Ukrainian Orthodox Parish of the Dormition of the Most Holy Theotokos",
+        "local": "Парафія на честь Успіння Пресвятої Богородиці",
+        "country": "GB",
+        "sources": [
+          "https://orthodoxua-bristol.org/eparhii/",
+          "https://vzcz.church.ua/2023/04/30/keruyuchij-parafiyami-upc-zakordonom-vidvidav-parafiji-velikobritaniji/",
+          "https://www.lothian-vjb.gov.uk/wp-content/uploads/Documents/FOI/Elector-Definition-Map-2024-25.pdf#page=128"
+        ],
+        "checked": "2026-12-16",
+        "seat": "Edinburgh",
+        "address": [
+          "6 Westgarth Ave",
+          "Edinburgh EH13 0BB"
+        ],
+        "phones": [
+          "+447377728661"
+        ],
+        "contact_sources": [
+          "https://orthodoxua-bristol.org/eparhii/"
+        ],
+        "contact_checked": "2026-12-16"
+      }
+    ],
+    "bg-western-central-europe": [
+      {
+        "id": "gb-bg-london-saint-john-of-rila",
+        "parent": "bg-western-central-europe",
+        "kind": "parish",
+        "rank": "Church",
+        "name": "Bulgarian Orthodox Church of St John of Rila",
+        "local": "Българска православна църква Св. Йоан Рилски",
+        "seat": "London",
+        "country": "GB",
+        "address": [
+          "26 Jay Mews",
+          "South Kensington",
+          "London SW7 2EP"
+        ],
+        "site": "https://bulgarianchurchlondon.co.uk/",
+        "sources": [
+          "https://bulgarianchurchlondon.co.uk/",
+          "https://bg-patriarshia.bg/news/duhovni-tarzhestva-v-hrama-v-balgarskata-tsarkovna-obshtina",
+          "https://bg-patriarshia.bg/west-eu-diocese-temples"
+        ],
+        "checked": "2026-12-16",
+        "emails": [
+          "contact@bulgarianchurchlondon.co.uk"
+        ],
+        "contact_sources": [
+          "https://bulgarianchurchlondon.co.uk/"
+        ],
+        "contact_checked": "2026-12-16",
+        "phones": [
+          "+44 7593 649270"
+        ]
+      },
+      {
+        "id": "gb-bg-cuxton-saints-constantine-and-helen",
+        "parent": "bg-western-central-europe",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Bulgarian Orthodox Community of St Constantine and St Helen",
+        "local": "Българска православна църковна община Св. св. Константин и Елена",
+        "seat": "Cuxton",
+        "country": "GB",
+        "address": [
+          "St Michael and All Angels Church",
+          "Rochester Road",
+          "Cuxton, Kent ME2 1AF"
+        ],
+        "site": "https://bulgarianchurch.co.uk/",
+        "sources": [
+          "https://bg-patriarshia.bg/west-eu-diocese-temples",
+          "https://bulgarianchurch.co.uk/contact",
+          "https://bulgarianchurch.co.uk/services"
+        ],
+        "checked": "2026-12-16",
+        "emails": [
+          "bgchurchkent@gmail.com"
+        ],
+        "contact_sources": [
+          "https://bulgarianchurch.co.uk/contact"
+        ],
+        "contact_checked": "2026-12-16",
+        "phones": [
+          "+44 7593 649270"
+        ]
+      }
+    ],
+    "ge-great-britain-and-ireland": [
+      {
+        "id": "gb-ge-london-nativity-cathedral",
+        "parent": "ge-great-britain-and-ireland",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "name": "Georgian Orthodox Cathedral of the Nativity of Our Lord",
+        "local": "მაცხოვრის შობის სახელობის საკათედრო ტაძარი",
+        "seat": "London",
+        "country": "GB",
+        "address": [
+          "Rookwood Road",
+          "Upper Clapton",
+          "London N16 6SS"
+        ],
+        "site": "https://georgianchurch.org.uk/",
+        "sources": [
+          "https://georgianchurch.org.uk/",
+          "https://uk.mfa.gov.ge/ka/diaspora",
+          "https://eparhija.uk/en/opste/annoncement-solemn-hierarchical-vespers-and-veneration-of-the-relics-of-saint-gabriel-of-georgia-in-london/"
+        ],
+        "checked": "2026-12-16",
+        "emails": [
+          "georgianorthodoxcathedral@gmail.com"
+        ],
+        "contact_sources": [
+          "https://georgianchurch.org.uk/"
+        ],
+        "contact_checked": "2026-12-16"
+      }
+    ],
+    "mk-europe": [
+      {
+        "id": "gb-eng-mk-london-archangel-michael",
+        "parent": "mk-europe",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Macedonian Orthodox Parish of St Michael and All Angels",
+        "local": "МПЦО \"Свети Архангел Михаил и сите св. Ангели\"",
+        "seat": "London",
+        "country": "GB",
+        "address": [
+          "11 Finborough Road",
+          "London SW10 9DF"
+        ],
+        "sources": [
+          "https://mpee.mk/category/l-o-n-d-o-n"
+        ],
+        "checked": "2026-12-16",
+        "emails": [
+          "london@mpee.mk",
+          "o.Viktor@mpee.mk"
+        ],
+        "phones": [
+          "+44 7402 093726",
+          "+44 7587 919145"
+        ],
+        "contact_sources": [
+          "https://mpee.mk/category/l-o-n-d-o-n"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-eng-mk-littlehampton-saint-george",
+        "parent": "mk-europe",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Macedonian Orthodox Parish of St George the Victory-Bearer",
+        "local": "МПЦО \"Св. Ѓеорѓиј Победоносец\"",
+        "seat": "Littlehampton",
+        "country": "GB",
+        "address": [
+          "44 Beach Road",
+          "Littlehampton BN17 5JH"
+        ],
+        "sources": [
+          "https://mpee.mk/category/l-i-t-l-x-a-m-p-t-o-n-2"
+        ],
+        "checked": "2026-12-16",
+        "emails": [
+          "svetigeorgijlittlehampton@gmail.com",
+          "o.Viktor@mpee.mk"
+        ],
+        "phones": [
+          "+44 7402 093726"
+        ],
+        "contact_sources": [
+          "https://mpee.mk/category/l-i-t-l-x-a-m-p-t-o-n-2"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "gb-eng-mk-oxford-saint-george-of-kratovo",
+        "parent": "mk-europe",
+        "kind": "parish",
+        "rank": "Parish",
+        "name": "Macedonian Orthodox Parish of St George of Kratovo",
+        "local": "МПЦО \"Свети Ѓорѓи Кратовки\"",
+        "seat": "Oxford",
+        "country": "GB",
+        "address": [
+          "St Mary the Virgin",
+          "Church Road",
+          "Great Milton, Oxford OX44 7PN"
+        ],
+        "sources": [
+          "https://mpee.mk/category/o-k-s-f-o-r-d",
+          "https://macedonians.co.uk/2026/02/23/the-growth-of-the-macedonian-orthodox-community-in-the-uk/"
+        ],
+        "checked": "2026-12-16",
+        "emails": [
+          "Oxford@mpee.mk",
+          "o.Viktor@mpee.mk"
+        ],
+        "phones": [
+          "+44 7402 093726"
+        ],
+        "contact_sources": [
+          "https://mpee.mk/category/o-k-s-f-o-r-d"
+        ],
+        "contact_checked": "2026-12-16"
       }
     ]
   }

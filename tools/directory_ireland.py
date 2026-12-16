@@ -66,6 +66,28 @@ def row(row_id, parent, name, local, country, address, sources,
 
 
 ROWS = {
+    "ge-great-britain-and-ireland": [
+        {'id': 'ie-ge-dublin-saint-maximus-the-confessor',
+         'parent': 'ge-great-britain-and-ireland',
+         'kind': 'parish',
+         'rank': 'Parish',
+         'name': 'Georgian Orthodox Parish of St Maximus the Confessor',
+         'local': 'წმ. მაქსიმე აღმსარებლის სამრევლო',
+         'seat': 'Dublin',
+         'country': 'IE',
+         'address': ['Goldenbridge Integrated Service Complex',
+                     'Saint Vincent Street West',
+                     'Dublin 8',
+                     'D08 YWN2'],
+         'site': 'https://georgianorthodoxchurchinireland.com/',
+         'sources': ['https://georgianorthodoxchurchinireland.com/',
+                     'https://www.eklesia.us/georgian-orthodox-churches/',
+                     'https://georgianencyclopedia.ge/en/pdf-export/4187'],
+         'checked': '2026-12-16',
+         'emails': ['info@georgianorthodoxchurchinireland.com'],
+         'contact_sources': ['https://georgianorthodoxchurchinireland.com/'],
+         'contact_checked': '2026-12-16'},
+    ],
     "ep-ireland": [
         row(
             "ie-ep-dublin-annunciation-cathedral", "ep-ireland",
@@ -129,13 +151,18 @@ ROWS = {
             "Parish of Saint Finnian of Clonard",
             "Parish of Saint Finnian of Clonard", "GB",
             ["St George Church", "105 High Street", "Belfast", "BT1 2AG"],
-            [SOUROZH],
+            [SOUROZH], checked="2026-12-16",
+            emails=["orthodox.belfast@gmail.com"],
+            contact_sources=[SOUROZH + "/"], contact_checked="2026-12-16",
         ),
         row(
             "gb-ni-sourozh-newry-community", "ru-sourozh",
             "Newry Diocesan Community", "Newry Diocesan Community", "GB",
             ["Hall for All", "33 Downshire Road", "Newry", "BT34 1EE"],
-            [SOUROZH], rank="Diocesan Community",
+            [SOUROZH], rank="Diocesan Community", checked="2026-12-16",
+            phones=["07842 017891", "+353 (87) 9305216"],
+            emails=["kicjulchik555@gmail.com", "aktumanis@inbox.lv"],
+            contact_sources=[SOUROZH + "/"], contact_checked="2026-12-16",
         ),
         row(
             "ie-sourozh-athlone-holy-theophany", "ru-sourozh",
@@ -492,6 +519,7 @@ ENGLISH_NAMES = {
 
 EXPECTED = {
     "an-british-isles": 2,
+    "ge-great-britain-and-ireland": 1,
     "ep-ireland": 3,
     "ep-thyateira": 1,
     "ro-great-britain": 2,
@@ -562,11 +590,11 @@ def build():
               for parent, payload in payloads.items()}
     if actual != EXPECTED:
         raise ValueError("Ireland parent counts changed: %r" % actual)
-    if country_counts != {"IE": 45, "GB": 7}:
+    if country_counts != {"IE": 46, "GB": 7}:
         raise ValueError("Ireland country counts changed: %r" % country_counts)
     row_ids = {item["id"] for source_rows in ROWS.values()
                for item in source_rows}
-    if set(ENGLISH_NAMES) != row_ids or len(ENGLISH_NAMES) != 52:
+    if set(ENGLISH_NAMES) != row_ids or len(ENGLISH_NAMES) != 53:
         raise ValueError("Ireland English name coverage changed")
     return payloads
 
@@ -598,7 +626,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2))
         return 0
-    print("Ireland branches: 52 rows, 45 in IE, 7 in GB Northern Ireland")
+    print("Ireland branches: 53 rows, 46 in IE, 7 in GB Northern Ireland")
     for parent, entry in manifest(payloads).items():
         print("%s: %d" % (parent, entry["count"]))
     return 0

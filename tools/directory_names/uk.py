@@ -112,6 +112,8 @@ New in Ukrainian, there having been nothing to gather: Сібіу, Клуж-На
 kept. Each is the received Ukrainian form.
 """
 NAMES = {
+    "ep-ukrainian-great-britain": u"Українська Автокефальна Православна Церква у Великій Британії",
+    "uoc-british-deanery": u"Британське благочиння Західноєвропейського вікаріатства Української Православної Церкви",
     "constantinople": u"Константинопольська Православна Церква",
     "alexandria": u"Александрійська Православна Церква",
     "antioch": u"Антіохійська Православна Церква",

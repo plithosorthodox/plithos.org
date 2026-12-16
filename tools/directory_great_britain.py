@@ -50,7 +50,7 @@ def build():
                 raise ValueError(label + " has an invalid or duplicate id")
             if row["parent"] not in in_branch or row["country"] != "GB":
                 raise ValueError(label + " has an invalid parent or country")
-            if row["kind"] not in {"parish", "monastery"} or not all(
+            if row["kind"] not in {"parish", "monastery", "seat"} or not all(
                     row.get(field) for field in ("rank", "name", "local", "seat", "address")):
                 raise ValueError(label + " lacks a worship location or public name")
             if not sources_valid(row["sources"]) or (row.get("site") and not public_link(row["site"])):

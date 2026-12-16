@@ -92,6 +92,7 @@ the title of one see and are all three kept. Georgian keeps no Latin letter
 in a name, so each is written out in Mkhedruli like the rest of the table.
 """
 NAMES = {
+    "ge-great-britain-and-ireland": u"დიდი ბრიტანეთისა და ირლანდიის ეპარქია",
     "constantinople": u"კონსტანტინოპოლის ეკლესია",
     "alexandria": u"ალექსანდრიის ეკლესია",
     "antioch": u"ანტიოქიის ეკლესია",
