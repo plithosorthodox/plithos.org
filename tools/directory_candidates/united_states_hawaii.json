@@ -23,7 +23,7 @@
     "with_phone": 7,
     "with_any_contact": 8,
     "email_values": 20,
-    "phone_values": 16
+    "phone_values": 15
   },
   "held_summary": {
     "held_bodies": 2,
@@ -385,5 +385,13 @@
         "https://www.serborth.org/parishes?id=389&type=details"
       ]
     }
-  ]
+  ],
+  "current_parish_review": {
+    "rocor_pacific_2026_12": {
+      "checked": "2026-12-16",
+      "source": "https://www.wadiocese.org/churches?ds_deanery=Pacific",
+      "review": "The previous review remains dated November 28. The December directory confirms the named missions and current administrative links.",
+      "follow_up": "rocor_pacific.json"
+    }
+  }
 }

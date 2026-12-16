@@ -1,0 +1,127 @@
+{
+  "v": 1,
+  "countries": [
+    "US",
+    "MP",
+    "GU",
+    "PF",
+    "FM",
+    "PW",
+    "NC",
+    "GF",
+    "BL",
+    "MF",
+    "PM",
+    "WF",
+    "AS"
+  ],
+  "checked": "2026-12-16",
+  "previous_ledgers": [
+    "pacific_islands_remaining.json",
+    "us_pacific_territories.json",
+    "united_states_hawaii.json"
+  ],
+  "cases": [
+    {
+      "key": "us-hi-rocor-pacific-islands-deanery",
+      "status": "ready as subordinate administrative body",
+      "sources": [
+        "https://wadiocese.org/news/1126/a-joyful-announcement-the-pacific-islands-deanery/",
+        "https://www.wadiocese.org/churches?ds_deanery=Pacific",
+        "https://www.wadiocese.org/news/1127/archpastoral-visit-of-bishop-james-to-the-pacific/",
+        "https://directory.synod.com/clergy/"
+      ],
+      "reason": "Diocesan announcement names the dean appointed by Archbishop Kyrill and October report places inaugural meeting in Kailua. Dean public ministry contact from the Synod clergy listing; no street or institution-only separate website attributed to the deanery. Link list is in sources."
+    },
+    {
+      "key": "mp-rocor-saipan-holy-virgin-vladimir",
+      "status": "previous affiliation hold resolved",
+      "sources": [
+        "https://www.wadiocese.org/parishes?id=76&type=details",
+        "https://orthodoxsaipan.org/",
+        "https://www.wadiocese.org/churches?ds_deanery=Pacific"
+      ],
+      "reason": "Dec 1 parish detail confirms ROCOR Western American Diocese Pacific, named rector and exact in-country worship address. Hawaii dean contacts and Saipan mailing office are separate from body’s direct email and physical venue."
+    },
+    {
+      "key": "gu-rocor-guam-orthodox-mission",
+      "status": "previous proposed-only affiliation hold resolved",
+      "sources": [
+        "https://www.wadiocese.org/parishes?id=77&type=details",
+        "https://orthodoxguam.net/",
+        "https://wadiocese.org/news/1126/a-joyful-announcement-the-pacific-islands-deanery/"
+      ],
+      "reason": "Dec 1 detail resolves canonical authority and named priest in charge. Own site is still a launch page with institutional contact form only. Do not use that status to assume no organized mission or push local venue until given by a competent source."
+    },
+    {
+      "key": "pf-rocor-tahiti-orthodox-mission",
+      "status": "previous unnamed-body hold resolved",
+      "sources": [
+        "https://www.wadiocese.org/parishes?id=78&type=details",
+        "https://wadiocese.org/news/1126/a-joyful-announcement-the-pacific-islands-deanery/",
+        "https://www.wadiocese.org/churches?ds_deanery=Pacific"
+      ],
+      "reason": "Dec 1 parish detail confirms an exact named and assigned Tahiti mission. Domain orthodoxtahiti.org and www.orthodoxtahiti.org both fail DNS. Published Hawaii PO Box is a shared mailing route. No Tahitian visit location/contact published."
+    },
+    {
+      "key": "fm-rocor-pacific-unnamed-coverage",
+      "status": "identity resolved; country anchoring still open",
+      "sources": [
+        "https://www.wadiocese.org/parishes?id=79&type=details",
+        "https://wadiocese.org/news/1126/a-joyful-announcement-the-pacific-islands-deanery/",
+        "https://www.wadiocese.org/churches?ds_deanery=Pacific"
+      ],
+      "reason": "Dec 1 authority lists Orthodox Christian Mission of Micronesia, priest Nectarios, but gives only a Hawaii administrative PO box and no island, town or country. The deanery separately describes the entire Western Pacific including FSM and Palau. Root domain failed DNS. Do not assign or duplicate a regional mission in an unconfirmed target territory."
+    },
+    {
+      "key": "pw-rocor-pacific-unnamed-coverage",
+      "status": "no separately named body",
+      "sources": [
+        "https://wadiocese.org/news/1126/a-joyful-announcement-the-pacific-islands-deanery/",
+        "https://www.wadiocese.org/churches?ds_deanery=Pacific"
+      ],
+      "reason": "Palau explicitly named in the deanery territory. No separate named body or exact address in its current list."
+    },
+    {
+      "key": "us-hi-rocor-koloa-life-giving-spring",
+      "status": "physical address supersedes PO box",
+      "sources": [
+        "https://www.wadiocese.org/parishes?id=70&type=details",
+        "https://orthodoxkauai.org/",
+        "https://www.wadiocese.org/news/1127/archpastoral-visit-of-bishop-james-to-the-pacific/"
+      ],
+      "reason": "Dec 1 diocesan listing names Kōloa physical site and current rector. Parish site identifies active Sunday services and directs visitors to the priest for current directions."
+    },
+    {
+      "key": "us-hi-rocor-kapaau-surety-of-sinners-hermitage",
+      "status": "same hermitage, corrected current name and direct site",
+      "sources": [
+        "https://www.wadiocese.org/parishes?id=73&type=details",
+        "https://wadiocese.org/napualiihermitage",
+        "https://www.unfading-flower.org/worship.html",
+        "https://directory.synod.com/listing/360/our-lady-of-the-angels-hermitage/"
+      ],
+      "reason": "Same public Synod listing and stable institution. Current parent names the community Our Lady of the Angels, also Na Pua Li’i Hermitage, and its planned katholkion the Unfading Flower. Own worship page explicitly says present monastic sanctuary is not open to public worship, so remove previous mapped street from visitor guidance and do not add a newly built chapel."
+    },
+    {
+      "key": "us-hi-rocor-maui-and-hawaii-missions",
+      "status": "separate exact current named ROCOR bodies",
+      "sources": [
+        "https://www.wadiocese.org/parishes?id=75&type=details",
+        "https://www.wadiocese.org/parishes?id=74&type=details",
+        "https://www.wadiocese.org/churches?ds_deanery=Pacific"
+      ],
+      "reason": "Use exact published mission names and distinct official profiles. No precise premises, direct telephone, email, or working direct sites verified. Separate canonical affiliates of GOARCH on Maui and OCA in Kona remain separate."
+    },
+    {
+      "key": "other-french-overseas",
+      "status": "search leads without current named canonical institution",
+      "sources": [
+        "https://patriarchikoidryma.gr/iera-mitropolis-n-zhlandias/",
+        "https://www.wadiocese.org/churches?ds_deanery=Pacific",
+        "https://iglesiaortodoxa.org.mx/informacion/arquidiocesis/parroquias/el-caribe/"
+      ],
+      "reason": "French Guiana, New Caledonia, Saint Martin, Saint Barthélemy, Saint Pierre and Miquelon, and Wallis and Futuna have no exact current canonical body found in this limited pass. No absence claim."
+    }
+  ]
+}

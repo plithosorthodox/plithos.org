@@ -1868,6 +1868,39 @@
         "Kozarska Dubica office number and parish site house number only in older roster. Contemporary municipal sources confirm two distinct worship sites: Saints Peter and Paul and Saint Paraskeva, not two listings with the Prophet Elijah.",
         "Srbac Protection church was under restoration and October worship at the newer Resurrection Church. Held older physical venue for confirmed reopening."
       ]
+    },
+    "ba-banja-luka-monastery-contacts": {
+      "checked": "2026-12-16",
+      "scope": "All eight already listed Banja Luka monasteries plus two independently documented parish phones.",
+      "base_rows": 8,
+      "locations": 8,
+      "phones": 10,
+      "emails": 2,
+      "sites": 1,
+      "notes": [
+        "Apply this supplement after the Banja Luka regional seats addition, which creates the Čelinac and Kotor Varoš parish administration IDs.",
+        "Moštanica uses direct landline and clergy mobile explicitly published by the local tourism authority. The Osovica monastery's October 2026 article confirms the same abbot remains in post. Generic tourism contacts excluded.",
+        "Krupa na Vrbasu current institutional registration publishes its clergy mobile as the monastery contact. Omitted older landline and historical numbers that do not have a current source.",
+        "Gomionica originally had its own domain, but it did not answer under available HTTP(S) checks. Two postal codes for Bronzani Majdan in public listings. Retained the verified village and locality.",
+        "Liplje physical settlement is Gornje Liplje in Teslić municipality. Historic postal address uses 78222 Liplje, and visitor listing uses 74270 Teslić. Used the verified municipal locality without postal code.",
+        "Stuplje address is at Gornji Vijačani near Čelinac/Prnjavor boundary. The exact registered village is secure. Current municipal contact supports 053 443 222. Published institutional mailbox appears on a monastic author's bibliographic contact and the pilgrim directory.",
+        "Karanovac is both a historical archaeological complex and an active restored monastery at Gornji Kijevci, as established through the national church's August 2025 consecration of its winter chapel and 2026 liturgy and bell consecration. Keep its existing active monastery row. No public contact securely identified."
+      ]
+    },
+    "ba-banja-luka-western-pounje": {
+      "checked": "2026-12-16",
+      "scope": "Pounje Deanery, canonical Serbian Orthodox Diocese of Banja Luka, focusing Kozarska Dubica, Novi Grad and Kostajnica.",
+      "count": 33,
+      "notes": [
+        "The municipality publishes a newer Novi Grad church administration line and Njegoševa 1. The 2019 book has Njegoševa 19 and different numbers. Used the current municipal details for the organization only, and do not infer the church has the same street number.",
+        "Official Novi Grad municipal list corroborates Dobrljin, Poljavnice and Čađavica contacts and names the church representative. This includes clergy numbers as the officially published local contact. The municipality accidentally places the Islamic community as the first row when the search snippets merge several rows. Only the individual Orthodox rows were used.",
+        "Kostajnica office uses Ranka Šipke 14 and landline consistently across the church book and registered entity. Postal zones differ in the two records, so postcode omitted. Temporary pilgrimage cell omitted.",
+        "Čitluk is in the civil municipality of Kozarska Dubica but historically has its own Pounje parish, supported by Kostajnica church administration. Modern consecration confirmed by government and local public reporting. Church parent retains parish identity.",
+        "Saint Lazar and Prophet Amos dedications conflict in available reports for Mrakodol, with the 2019 book reporting Amos and a civic profile reporting Lazar. Held for more direct reconciliation.",
+        "Local live reports identify the recently completed Dormition Church in Poljavnice, distinct from the older Saint Lazar Church in Ravnice. The older plan-listed Saint Procopius issue remains unresolved. Construction-only older entries in Međuvođe and Ravnice were held unless a service was separately verified.",
+        "Donja Slabinja has recorded liturgy during reconstruction and is an active recurring worship site. Dobrljin also has a public April 2026 schedule during repair.",
+        "The Novi Grad civic list spans dioceses. Blatna, Bušević, Matavazi and Velika Rujiška are not Banja Luka sites, and Svodna belongs with Prijedor Deanery. Prepare matching updates separately."
+      ]
     }
   }
 }

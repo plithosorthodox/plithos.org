@@ -103,6 +103,7 @@ import directory_lefkas_country
 import directory_jordan
 import directory_italy
 from directory_rows.macedonia import EUROPE_DEANERIES, EUROPE_DEANERY_PARENTS
+from directory_rows.rocor_pacific import PACIFIC_HAWAII_MEMBERS, PACIFIC_ROCOR_ROWS
 import directory_kazakhstan
 import directory_kenya
 import directory_karpenision_country
@@ -663,6 +664,21 @@ def build():
         indexed[row_id]["parent"] = deanery
     europe[:0] = [dict(row) for row in EUROPE_DEANERIES]
 
+    # The Pacific Islands deanery crosses national boundaries. Its Hawaii
+    # parishes are maintained in the state roster.
+    parent = "ru-western-america-rocor"
+    pacific_branch = payloads[parent]["rows"]
+    indexed = {row["id"]: row for row in pacific_branch}
+    deanery = PACIFIC_ROCOR_ROWS[0]["id"]
+    for member in PACIFIC_HAWAII_MEMBERS:
+        indexed[member]["parent"] = deanery
+    for row in PACIFIC_ROCOR_ROWS:
+        row_id = row["id"]
+        if row_id in row_ids or row["parent"] not in {parent, deanery}:
+            raise ValueError("invalid Pacific contribution: %s" % row_id)
+        row_ids.add(row_id)
+        countries[parent].add(row["country"])
+    pacific_branch[:0] = [dict(row) for row in PACIFIC_ROCOR_ROWS]
     for parent, payload in payloads.items():
         scope = sorted(countries[parent])
         if len(scope) == 1:
@@ -670,9 +686,9 @@ def build():
         else:
             payload["countries"] = scope
     row_count = sum(len(p["rows"]) for p in payloads.values())
-    if len(payloads) != 487 or row_count != 39752:
+    if len(payloads) != 487 or row_count != 39791:
         raise ValueError(
-            "combined country branches must publish 487 parents and 39752 "
+            "combined country branches must publish 487 parents and 39791 "
             "rows, got %d parents and %d rows" %
             (len(payloads), row_count))
     return dict(sorted(payloads.items()))

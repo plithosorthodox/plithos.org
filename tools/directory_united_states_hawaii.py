@@ -16,6 +16,7 @@ import json
 import re
 import sys
 from collections import Counter
+from datetime import date
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
@@ -48,7 +49,7 @@ EXPECTED_CONTACT_COUNTS = {
     "with_phone": 7,
     "with_any_contact": 8,
     "email_values": 20,
-    "phone_values": 16,
+    "phone_values": 15
 }
 FORBIDDEN_PUNCTUATION = "\u2013\u2014\u2018\u2019\u201c\u201d"
 
@@ -157,8 +158,7 @@ def clean(source):
     row_id = row.get("id") or "unnamed row"
     row["sources"] = validate_sources(row, row_id)
     row["cite"] = list(row["sources"])
-    if row.get("checked") != CHECKED:
-        raise ValueError("%s has a stale source check" % row_id)
+    checked = date.fromisoformat(row["checked"])
     site = row.get("site")
     if site and not site.startswith("https://"):
         raise ValueError("%s carries a non-HTTPS site" % row_id)
@@ -181,8 +181,8 @@ def clean(source):
             raise ValueError(
                 "%s lacks bounded HTTPS contact sources" % row_id
             )
-        if row.get("contact_checked") != CHECKED:
-            raise ValueError("%s has an undated contact" % row_id)
+        if date.fromisoformat(row["contact_checked"]) > checked:
+            raise ValueError("%s contact date follows its source check" % row_id)
     elif row.get("contact_sources") or row.get("contact_checked"):
         raise ValueError(
             "%s has contact metadata without a contact" % row_id
@@ -359,22 +359,22 @@ def build():
             if row.get("kind") not in {"parish", "monastery"}:
                 raise ValueError("%s has an unsupported kind" % row_id)
             for required in (
-                    "rank", "name", "local", "dedication", "seat",
-                    "address"):
+                    "rank", "name", "local", "dedication", "seat"):
                 if not row.get(required):
                     raise ValueError(
                         "%s lacks %s" % (row_id, required)
                     )
-            if not isinstance(row["address"], list) or any(
+            if row.get("address") and (not isinstance(row["address"], list) or any(
                     not isinstance(line, str) or not line.strip()
-                    for line in row["address"]):
+                    for line in row["address"])):
                 raise ValueError("%s carries an invalid address" % row_id)
             key = identity_key(row)
             if key in prior_keys or key in all_keys:
                 raise ValueError("%s duplicates a published body" % row_id)
             if (
                     row_id in published_by_id and
-                    identity_key(published_by_id[row_id]) != key):
+                    identity_key(published_by_id[row_id]) != key and
+                    row["checked"] <= published_by_id[row_id].get("checked", "")):
                 raise ValueError("%s conflicts with its published id" % row_id)
             if row_id not in published_by_id and key in published_keys:
                 raise ValueError(

@@ -155,11 +155,11 @@
         "country": "US",
         "site": "https://orthodoxhawaii.org/",
         "sources": [
-          "https://directory.synod.com/listing/359/holy-theotokos-of-iveron-russian-orthodox-church/",
-          "https://wadiocese.org/parishes?id=22&type=details",
+          "https://www.wadiocese.org/parishes?id=22&type=details",
+          "https://www.wadiocese.org/churches?ds_deanery=Pacific",
           "https://orthodoxhawaii.org/"
         ],
-        "checked": "2026-11-28",
+        "checked": "2026-12-16",
         "emails": [
           "contact@orthodoxhawaii.org",
           "rector@orthodoxhawaii.org",
@@ -189,68 +189,66 @@
         "parent": "ru-western-america-rocor",
         "kind": "monastery",
         "rank": "Hermitage",
-        "name": "Hermitage of the Surety of Sinners Icon of the Mother of God",
-        "local": "Hermitage of the Surety of Sinners Icon of the Mother of God",
-        "dedication": "Surety of Sinners Icon of the Mother of God",
+        "name": "Our Lady of the Angels Hermitage",
+        "local": "Na Pua Li'i Hermitage",
+        "dedication": "Unfading Flower Icon of the Mother of God",
         "seat": "Kapaau",
-        "address": [
-          "54-519 Kapaau Rd, Kapaau, HI 96755"
-        ],
         "country": "US",
-        "site": "https://sos-hermitage.org/",
+        "site": "https://www.unfading-flower.org/",
         "sources": [
-          "https://directory.synod.com/listing/360/our-lady-of-the-angels-hermitage/",
+          "https://www.wadiocese.org/parishes?id=73&type=details",
           "https://wadiocese.org/napualiihermitage",
-          "https://ola-hermitage.org/meditations.html"
+          "https://www.unfading-flower.org/worship.html"
         ],
-        "checked": "2026-11-28",
+        "checked": "2026-12-16",
         "emails": [
-          "frcolumba@sosih.org",
+          "frcolumba@pualii.org",
           "NPLH@pualii.org"
         ],
         "phones": [
-          "808-339-1955",
-          "808-339-1020"
+          "+1 808 339 1955",
+          "+1 808 339 1020"
         ],
         "contact_sources": [
-          "https://directory.synod.com/listing/360/our-lady-of-the-angels-hermitage/",
-          "https://ola-hermitage.org/meditations.html",
-          "https://unfading-flower.org/ministry.html"
+          "https://wadiocese.org/napualiihermitage",
+          "https://pualii.org/ministry.html"
         ],
-        "contact_checked": "2026-11-28"
+        "contact_checked": "2026-12-16"
       },
       {
         "id": "us-hi-rocor-koloa-life-giving-spring",
         "parent": "ru-western-america-rocor",
         "kind": "parish",
         "rank": "Mission",
-        "name": "Life-Giving Spring Orthodox Church of Kauai",
-        "local": "Life-Giving Spring Orthodox Church of Kauai",
+        "name": "Life-Giving Spring Orthodox Church of Kauaʻi",
+        "local": "The Life-Giving Spring Icon of the Mother of God Orthodox Church",
         "dedication": "Life-Giving Spring of the Mother of God",
         "seat": "Koloa",
         "address": [
-          "PO Box 482, Koloa, HI 96756-9998"
+          "1941 Poipu Road, Suite 2",
+          "Kōloa, HI 96756"
         ],
         "country": "US",
         "site": "https://orthodoxkauai.org/",
         "sources": [
-          "https://www.wadiocese.org/clergy",
-          "https://orthodoxhawaii.org/",
-          "https://orthodoxkauai.org/"
+          "https://www.wadiocese.org/parishes?id=70&type=details",
+          "https://orthodoxkauai.org/",
+          "https://www.wadiocese.org/churches?ds_deanery=Pacific"
         ],
-        "checked": "2026-11-28",
+        "checked": "2026-12-16",
         "emails": [
           "orthodoxkauai@gmail.com"
         ],
         "phones": [
-          "843-900-0027",
-          "808-639-8803"
+          "+1 843 900 0027"
         ],
         "contact_sources": [
-          "https://www.wadiocese.org/clergy",
-          "https://orthodoxkauai.org/"
+          "https://orthodoxkauai.org/",
+          "https://www.wadiocese.org/parishes?id=70&type=details"
         ],
-        "contact_checked": "2026-11-28"
+        "contact_checked": "2026-12-16",
+        "locality": "Kōloa",
+        "address_source": "https://www.wadiocese.org/parishes?id=70&type=details"
       }
     ],
     "serbian-western": [

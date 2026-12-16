@@ -3717,6 +3717,10 @@ del _UNITED_STATES_DAKOTAS_NAMES
 SEATS.update(_UNITED_STATES_DAKOTAS_SEATS)
 del _UNITED_STATES_DAKOTAS_SEATS
 
+from directory_rows.rocor_pacific import PACIFIC_ROCOR_ROWS
+NAMES.update({row['id']: row['name'] for row in PACIFIC_ROCOR_ROWS})
+SEATS.update({row['seat']: row['seat'] for row in PACIFIC_ROCOR_ROWS if row.get('seat')})
+
 from directory_united_states_hawaii import (
     ENGLISH_NAMES as _UNITED_STATES_HAWAII_NAMES,
     ENGLISH_SEATS as _UNITED_STATES_HAWAII_SEATS,
@@ -4764,4 +4768,41 @@ SEATS.update({place: place for place in (
     "Trieste",
     "Udine",
     "Venezia",
+)})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Gornje Liplje, Teslić",
+    "Gornji Kijevci, Gradiška",
+    "Gornji Vijačani",
+    "Gornjoselci, Kozarska Dubica",
+    "Kmećani, Banja Luka",
+    "Krupa na Vrbasu, Banja Luka",
+    "Seferovci, Srbac",
+    "Čirkin Polje, Prijedor",
+)})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Bačvani, Kozarska Dubica",
+    "Brekinja, Kozarska Dubica",
+    "Demirovac, Kozarska Dubica",
+    "Dobrljin, Novi Grad",
+    "Donja Slabinja, Kozarska Dubica",
+    "Donji Jelovac, Kozarska Dubica",
+    "Draksenić, Kozarska Dubica",
+    "Knežica, Kozarska Dubica",
+    "Kostajnica",
+    "Kršlje, Novi Grad",
+    "Međeđa, Kozarska Dubica",
+    "Međuvođe, Kozarska Dubica",
+    "Novi Grad",
+    "Pobrđani, Kozarska Dubica",
+    "Poljavnice, Novi Grad",
+    "Prusci, Novi Grad",
+    "Ravnice, Novi Grad",
+    "Rudice, Novi Grad",
+    "Vedovica, Novi Grad",
+    "Vlaškovci, Kozarska Dubica",
+    "Čitluk, Kozarska Dubica",
 )})

@@ -251,5 +251,13 @@
       "file": "tools/directory_philippines.py",
       "result": "Reviewed. The text 35 Guam is a street address in Better Living Subdivision, Metro Manila, and is not a Guam territorial body."
     }
-  ]
+  ],
+  "current_parish_review": {
+    "rocor_pacific_2026_12": {
+      "checked": "2026-12-16",
+      "source": "https://www.wadiocese.org/churches?ds_deanery=Pacific",
+      "review": "The previous review remains dated November 28. The December directory confirms the named missions and current administrative links.",
+      "follow_up": "rocor_pacific.json"
+    }
+  }
 }

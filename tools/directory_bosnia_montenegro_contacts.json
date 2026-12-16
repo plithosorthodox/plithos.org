@@ -1,4 +1,205 @@
 {
+  "ba-sr-bl-celinac-church-municipality": {
+    "phones": [
+      "+387 51 551 315"
+    ],
+    "checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.opstina-celinac.com/lat/vazniji-telefoni-lat.html",
+      "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bl-kotor-varos-church-municipality": {
+    "phones": [
+      "+387 51 783 628"
+    ],
+    "checked": "2026-12-16",
+    "contact_sources": [
+      "https://opstinakotorvaros.com/wp-content/uploads/2024/05/novmebar-23_compressed.pdf#page=22",
+      "https://opstinakotorvaros.com/wp-content/uploads/2021/03/novine-januar-21-web_compressed.pdf#page=22"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bl-monastery-manastir-gomionica": {
+    "seat": "Kmećani, Banja Luka",
+    "address": [
+      "Kmećani bb",
+      "Bronzani Majdan, Banja Luka",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 51 271 101"
+    ],
+    "sources": [
+      "https://spc.rs/sr/news/iz-zivota-crkve/12162.slava-manastira-gomionice.html",
+      "https://www.companywall.ba/firma/manastir---gomionica/MM3KAle0",
+      "https://www.banjaluka.rs.ba/kocicevi-dani-grad-obezbijedio-bespl/"
+    ],
+    "checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.scribd.com/document/762380959/III",
+      "https://bih-ru.com/monastir-gomionica/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bl-monastery-manastir-karanovac": {
+    "seat": "Gornji Kijevci, Gradiška",
+    "address": [
+      "Gornji Kijevci",
+      "Gradiška",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://spc.rs/sr/news/iz-zivota-crkve/-/14708.osvecenje-manastirske-kapele-uspenja-presvete-bogorodice-u-manastiru-karanovcu.html",
+      "https://rtv-gradiska.com/intenzivna-izgradnja-manastira-karanovac/?pismo=lat",
+      "https://atvbl.rs/lat/vijesti/gradovi-i-opstine/osvestana-zvona-u-manastiru-kranovac-iz-perioda-stefana-dragutina/2337032"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-bl-monastery-manastir-krupa-na-vrbasu": {
+    "name": "Serbian Orthodox Monastery: Krupa na Vrbasu",
+    "seat": "Krupa na Vrbasu, Banja Luka",
+    "address": [
+      "Krupa na Vrbasu bb",
+      "Krupa na Vrbasu, Banja Luka",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 65 578 266"
+    ],
+    "sources": [
+      "https://spc.rs/sr/news/517.sakralna-arhitektura-banjalucke-eparhije.html",
+      "https://www.akta.ba/registar/303689/srpski-pravoslavni-manastir-krupa-na-vrbasu",
+      "https://www.companywall.ba/firma/manastir-krupa-na-vrbasu/MMxBCsweD"
+    ],
+    "checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.companywall.ba/firma/manastir-krupa-na-vrbasu/MMxBCsweD"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bl-monastery-manastir-liplje": {
+    "seat": "Gornje Liplje, Teslić",
+    "address": [
+      "Gornje Liplje",
+      "Teslić",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 53 442 111"
+    ],
+    "sources": [
+      "https://spc.rs/sr/news/517.sakralna-arhitektura-banjalucke-eparhije.html",
+      "https://turizamrs.org/manastir-liplje/?lng=lat",
+      "https://manastiri.rs/eparhije/banjalucka/manastir-liplje/"
+    ],
+    "checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+      "https://opstinakotorvaros.com/wp-content/uploads/2024/05/novmebar-23_compressed.pdf#page=22",
+      "https://wevotravel.com/manastir/manastir-liplje/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bl-monastery-manastir-milosevac": {
+    "name": "Serbian Orthodox Monastery: Miloševac",
+    "seat": "Čirkin Polje, Prijedor",
+    "address": [
+      "Čirkin Polje bb",
+      "79101 Prijedor",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 65 667 101"
+    ],
+    "sources": [
+      "https://www.spc.rs/sr/news/iz-medija/16756.praznik-u-manastiru-milosevac.html",
+      "https://www.companywall.ba/firma/srpski-pravoslavni-manastir-milosevac-u-prijedoru/MMx9V8wjD",
+      "https://www.akta.ba/registar/333771/srpski-pravoslavni-manastir-milosevac-u-prijedoru"
+    ],
+    "checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.companywall.ba/firma/srpski-pravoslavni-manastir-milosevac-u-prijedoru/MMx9V8wjD",
+      "https://www.prayers1.com/BA/Prijedor/248250782691803/Manastir-Milo%C5%A1evac"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bl-monastery-manastir-mostanica": {
+    "name": "Serbian Orthodox Monastery: Moštanica",
+    "seat": "Gornjoselci, Kozarska Dubica",
+    "address": [
+      "Gornjoselci bb",
+      "79240 Kozarska Dubica",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 52 434 500",
+      "+387 66 269 086"
+    ],
+    "sources": [
+      "https://www.spc.rs/sr/news/aktuelno/16443.patrijarh-porfirije-posetio-manastir-mostanicu-u-eparhiji-banjaluckoj.html",
+      "https://www.turizam-kd.com/manastir-mostanica/",
+      "https://www.companywall.ba/firma/srpski-pravoslavni-manastir-mostanica-u-mostanici/MM3KoFKC"
+    ],
+    "checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.turizam-kd.com/manastir-mostanica/",
+      "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+      "https://manastirosovica.com/vijesti/sveta-arhijerejska-liturgija-i-molitveni-pomen-jeromonahu-mitrofanu/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bl-monastery-manastir-osovica": {
+    "seat": "Seferovci, Srbac",
+    "address": [
+      "Seferovci bb",
+      "Srbac",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 51 750 307"
+    ],
+    "emails": [
+      "spcosovica@gmail.com"
+    ],
+    "site": "https://manastirosovica.com/",
+    "sources": [
+      "https://manastirosovica.com/kontakt/",
+      "https://manastirosovica.com/lokacija/",
+      "https://manastirosovica.com/vijesti/sveta-arhijerejska-liturgija-i-molitveni-pomen-jeromonahu-mitrofanu/"
+    ],
+    "checked": "2026-12-16",
+    "contact_sources": [
+      "https://manastirosovica.com/kontakt/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bl-monastery-manastir-stuplje": {
+    "seat": "Gornji Vijačani",
+    "address": [
+      "Gornji Vijačani bb",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 53 443 222"
+    ],
+    "emails": [
+      "manastirstuplje@gmail.com"
+    ],
+    "sources": [
+      "https://www.rpz-rs.org/sajt/doc/file/web_portal/07/Vjeronauka/Slavoljub%20Lukic/Strucni_radovi/Sematizam%20III%20Eparhije%20banjalucke%20manastiri.pdf#page=24",
+      "https://www.companywall.ba/firma/spm--stuplje/MM3L6vh0",
+      "https://www.opstina-celinac.com/lat/vazniji-telefoni-lat.html"
+    ],
+    "checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.opstina-celinac.com/lat/vazniji-telefoni-lat.html",
+      "https://verzal.nub.rs/assets/files/4-04.pdf#page=1",
+      "https://azbyka.ru/palomnik/%D0%9C%D1%83%D0%B6%D1%81%D0%BA%D0%BE%D0%B9_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8C_%D0%A1%D1%82%D1%83%D0%BF%D0%BB%D0%B5"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "ba-sr-db-bratunac-church-municipality": {
     "sources": [
       "https://www.mitropolijadabrobosanska.org/vijest2475.html",
