@@ -264,5 +264,48 @@
       "result": "no Swiss dependency or body appears in the official monastery material",
       "source": "https://sinaimonastery.com/st-catherine/index.php/en/description/shrines-dependencies"
     }
-  ]
+  ],
+  "current_parish_review": {
+    "ch-uoc-ge-rocor": {
+      "v": 1,
+      "country": "CH",
+      "checked": "2026-12-16",
+      "scope": "Swiss Georgian eparchy parishes, Ukrainian Orthodox Church parishes and separate Russian Church Abroad Lucerne community",
+      "notes": {
+        "uoc_bern": "Current December 2026 parish schedule explicitly says the regular Bern congregation uses Friedenskirche and gives correct street and postal address. Official static route page gives a previous hospital chapel address but still publishes the parish's public priest-role number. The current announcements show occasional Inselspital services, insufficient for a separate routine worship row.",
+        "uoc_regional_sites": "Biel and Fribourg appear in December 2026 source. Same Thun site shown in June and September 2026 and the addresses page. The Bern parish contact applies across all these shared venues, which have no independent public mailbox or number.",
+        "uoc_wallisellen": "Confirmed visitor address and two public lines, explicitly the pastor and parish warden, on the current Wallisellen parish's own page.",
+        "lucerne_two_bodies": "The Protection parish's history includes the 2022 founding decree and the December 2026 schedule confirms continuing public worship. Both it and the existing ROCOR Saint Theodosius community separately report worship at the same Old Catholic church. Their founding histories, affiliations, contacts and schedules are separate. Host Church and local Catholic bell schedule confirm both premises and Ukrainian worship. Preserve both rows.",
+        "georgia": "The Georgian eparchy's canonical Barcelona parish reproduces the complete 2027 eparchial calendar account, including four Swiss parishes. Bern and Zurich already exist. Older Georgian Orthodox Church information independently confirms Saint Catherine and this shared church. Preserve it as separate from the French-speaking Ecumenical Patriarchate community at the same premises. University of Lucerne likewise records Georgian worship there. The current institutional roster verifies the identity and parent for Saint Gregory of Lausanne, but leaves its street and contacts blank."
+      },
+      "held": [
+        {
+          "candidate": "Ukrainian Orthodox Missionary Centre in Neuchâtel",
+          "reason": "The primary 2023 diocesan visit, 2024-25 worship notices and static parish address link prove prior services at the Old Catholic church. The current September and December 2026 parish schedules omit this site and official independent current Neuchâtel Orthodox sources concern the distinct Romanian parish.",
+          "sources": [
+            "https://uoc-news.church/2023/05/03/keruyuchij-parafiyami-upc-zakordonom-vidvidav-ukrajinski-cerkovni-gromadi-u-shvejcariji/",
+            "https://www.ukraine-orthodox.ch/news/general/01032024/",
+            "https://www.ukraine-orthodox.ch/locations/",
+            "https://christkatholisch.ch/neuchatel/"
+          ]
+        },
+        {
+          "candidate": "Joy and Consolation of the Mother of God Ukrainian Orthodox Parish in Laufen",
+          "reason": "Independent Swiss Orthodox directory names parish, exact venue, and cleric. No current direct evidence from UOC parish, diocese, local Old Catholic or Roman Catholic sources confirming this body. The Laufen search does not support a street address on a live directory row yet.",
+          "sources": [
+            "https://orthodoxie.ch/de/deutsch/verzeichnis/laufen-pfarrei-zu-ehren-der-gottesmutter-freude-und-trost/"
+          ]
+        },
+        {
+          "candidate": "Arabic-speaking Resurrection Orthodox Parish in Bellevue, Geneva",
+          "reason": "Independent local Orthodox directory gives a regular schedule and claims Antiochian parent. The named priest has a current, separately verified parish in France, but no direct Antiochian, Bellevue parish or host worship listing ties him and the jurisdiction to this active Swiss site. Keep the existing hold.",
+          "sources": [
+            "https://orthodoxie.ch/p/geneve-arabe/",
+            "https://vicariatorthodoxe.fr/wp-content/uploads/2025/10/LETTRE-N%C2%B036-oct-25.pdf#page=5",
+            "https://antiochpatriarchate.org/en/page/3011/"
+          ]
+        }
+      ]
+    }
+  }
 }

@@ -1,4 +1,259 @@
 {
+  "at-an-hall-saint-george": {
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/innsbruck/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Straubstraße 9",
+      "6060 Hall in Tirol, Austria"
+    ],
+    "address_source": "https://rum-orthodox.de/gemeinden/innsbruck/",
+    "checked": "2026-12-16",
+    "phones": [
+      "+43 678 122 29 28",
+      "+43 664 104 41 18"
+    ],
+    "emails": [
+      "innsbruck@rum-orthodox.at",
+      "yt@rum-orthodox.at"
+    ]
+  },
+  "at-an-vienna-peter-paul": {
+    "contact_sources": [
+      "https://rum-orthodox.de/gemeinden/wien/"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Fünfhausgasse 25",
+      "1150 Wien, Austria"
+    ],
+    "address_source": "https://rum-orthodox.de/gemeinden/wien/",
+    "checked": "2026-12-16",
+    "phones": [
+      "+43 699 192 72 743"
+    ],
+    "emails": [
+      "wien@rum-orthodox.at",
+      "nw@rum-orthodox.at"
+    ]
+  },
+  "at-bg-vienna-cyril-methodius-chapel": {
+    "contact_sources": [
+      "https://www.orthodoxes-kloster.at/"
+    ],
+    "contact_checked": "2026-12-16",
+    "site": "https://www.orthodoxes-kloster.at/",
+    "phones": [
+      "+43 699 133 34 470"
+    ],
+    "emails": [
+      "jnj@gmx.at"
+    ]
+  },
+  "at-bg-vienna-john-rila": {
+    "contact_sources": [
+      "https://www.bok.at/misc/newspaper_de.pdf#page=1"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Dunklergasse 21, Top 1",
+      "1120 Wien, Austria"
+    ],
+    "address_source": "https://www.bok.at/misc/newspaper_de.pdf#page=1",
+    "checked": "2026-12-16",
+    "phones": [
+      "+43 664 22 44 370"
+    ],
+    "emails": [
+      "info@bok.at"
+    ]
+  },
+  "at-ep-graz-andrew": {
+    "contact_sources": [
+      "https://metropolisvonaustria.at/de/metropolis-de/pfarreien-de"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 650 868 65 65"
+    ]
+  },
+  "at-ep-graz-cosmas-damian": {
+    "contact_sources": [
+      "https://metropolisvonaustria.at/de/metropolis-de/pfarreien-de"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 677 628 67 422"
+    ]
+  },
+  "at-ep-innsbruck-john-baptist": {
+    "contact_sources": [
+      "https://metropolisvonaustria.at/de/metropolis-de/pfarreien-de"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 650 919 90 62"
+    ]
+  },
+  "at-ep-jois-saint-nicholas": {
+    "contact_sources": [
+      "https://metropolisvonaustria.at/de/metropolis-de/pfarreien-de"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 677 616 29 769"
+    ]
+  },
+  "at-ep-klagenfurt-all-saints": {
+    "contact_sources": [
+      "https://metropolisvonaustria.at/de/metropolis-de/pfarreien-de"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 677 628 67 422"
+    ]
+  },
+  "at-ep-kufstein-holy-trinity": {
+    "contact_sources": [
+      "https://metropolisvonaustria.at/de/metropolis-de/pfarreien-de"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 660 57 57 427"
+    ]
+  },
+  "at-ep-lauterach-three-hierarchs": {
+    "contact_sources": [
+      "https://metropolisvonaustria.at/de/metropolis-de/pfarreien-de"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 650 919 90 62"
+    ]
+  },
+  "at-ep-leoben-perpetual-help": {
+    "contact_sources": [
+      "https://metropolisvonaustria.at/de/metropolis-de/pfarreien-de"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 677 63 74 66 25",
+      "+43 680 143 40 77"
+    ]
+  },
+  "at-ep-linz-archangels": {
+    "contact_sources": [
+      "https://metropolisvonaustria.at/de/metropolis-de/pfarreien-de"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 677 616 29 769"
+    ]
+  },
+  "at-ep-linz-presentation": {
+    "contact_sources": [
+      "https://metropolisvonaustria.at/de/metropolis-de/pfarreien-de"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 667 770 50 59"
+    ]
+  },
+  "at-ep-salzburg-demetrios": {
+    "contact_sources": [
+      "https://metropolisvonaustria.at/de/metropolis-de/pfarreien-de"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 660 657 62 96"
+    ]
+  },
+  "at-ep-salzburg-resurrection": {
+    "contact_sources": [
+      "https://metropolisvonaustria.at/de/metropolis-de/pfarreien-de"
+    ],
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Kirche der Heiligen Erentrudis, Erentrudisstraße 5",
+      "5020 Salzburg, Austria"
+    ],
+    "address_source": "https://metropolisvonaustria.at/de/metropolis-de/pfarreien-de",
+    "checked": "2026-12-16",
+    "phones": [
+      "+43 690 104 93 535",
+      "+380 66 598 79 16"
+    ]
+  },
+  "at-ep-st-andra-protection-paisios-monastery": {
+    "contact_sources": [
+      "https://www.metropolisvonaustria.at/de/unser-kloster-de"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 660 119 94 49"
+    ]
+  },
+  "at-ep-st-polten-archangels": {
+    "contact_sources": [
+      "https://metropolisvonaustria.at/de/metropolis-de/pfarreien-de"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 677 677 055 30"
+    ]
+  },
+  "at-ep-vienna-holy-trinity": {
+    "contact_sources": [
+      "https://metropolisvonaustria.at/de/metropolis-de/pfarreien-de"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 1 533 38 89"
+    ]
+  },
+  "at-ep-vienna-john-chrysostom": {
+    "contact_sources": [
+      "https://metropolisvonaustria.at/de/metropolis-de/pfarreien-de"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 664 343 72 82"
+    ]
+  },
+  "at-ep-vienna-saint-george": {
+    "contact_sources": [
+      "https://metropolisvonaustria.at/de/metropolis-de/pfarreien-de"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 1 533 38 89"
+    ]
+  },
+  "at-mp-laa-archangel-michael": {
+    "contact_sources": [
+      "https://austria-diocese.com/parish-laa-an-der-taya/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 676 428 93 64"
+    ],
+    "emails": [
+      "priester@laacerkov.com"
+    ]
+  },
+  "at-mp-vienna-nicholas-cathedral": {
+    "contact_sources": [
+      "https://austria-diocese.com/kafedralniy-sobor/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 1 713 82 50"
+    ],
+    "emails": [
+      "office@russischekirche.at"
+    ]
+  },
   "at-ro-amstetten-paisie-agatha": {
     "phones": [
       "+43 660 23 74 691"
@@ -603,5 +858,338 @@
     ],
     "address_source": "https://mitropolia-ro.de/parohii-austria/",
     "checked": "2026-12-16"
+  },
+  "at-rocor-salzburg-protection": {
+    "contact_sources": [
+      "https://directory.synod.com/listing/53/orthodoxe-kirche-maria-schutz/",
+      "https://orthodoxe-kirche.at/site/orthodoxedioezesen/russischorthodoxekirche"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 662 44 10 71",
+      "+43 699 110 01 855"
+    ],
+    "emails": [
+      "hram@pokrovsbg.eu"
+    ]
+  },
+  "at-sr-bischofshofen-filial": {
+    "contact_sources": [
+      "https://www.crkva.at/de/pfarren/sud-west-osterreich/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 676 692 05 858"
+    ],
+    "emails": [
+      "draganbudak@gmail.com"
+    ]
+  },
+  "at-sr-braunau-mark": {
+    "contact_sources": [
+      "https://www.crkva.at/de/pfarren/nord-ost-osterreich/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 667 796 99 77"
+    ],
+    "emails": [
+      "co.braunau20@gmail.com"
+    ]
+  },
+  "at-sr-bregenz-constantine-helen": {
+    "contact_sources": [
+      "https://www.crkva.at/de/pfarren/sud-west-osterreich/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 664 557 54 76"
+    ],
+    "emails": [
+      "spc-bregenc@hotmail.de",
+      "goraneric@hotmail.com"
+    ]
+  },
+  "at-sr-enns-relics-sava": {
+    "contact_sources": [
+      "https://www.crkva.at/de/pfarren/nord-ost-osterreich/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 676 480 91 01"
+    ],
+    "emails": [
+      "ljubomir.bolic@gmx.at"
+    ]
+  },
+  "at-sr-feldkirch-nativity-theotokos": {
+    "contact_sources": [
+      "https://www.crkva.at/de/pfarren/sud-west-osterreich/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 681 811 30 123"
+    ],
+    "emails": [
+      "spcfeldkirch@gmail.com"
+    ]
+  },
+  "at-sr-fugen-filial": {
+    "contact_sources": [
+      "https://www.crkva.at/de/pfarren/sud-west-osterreich/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 664 973 09 55"
+    ],
+    "emails": [
+      "mihail.gavrilovic@gmail.com"
+    ]
+  },
+  "at-sr-gmunden-george": {
+    "contact_sources": [
+      "https://www.crkva.at/de/pfarren/nord-ost-osterreich/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 681 107 06 397"
+    ],
+    "emails": [
+      "spcgmunden@gmail.com"
+    ]
+  },
+  "at-sr-graz-cyril-methodius": {
+    "contact_sources": [
+      "https://www.crkva.at/de/pfarren/nord-ost-osterreich/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 676 754 83 06"
+    ],
+    "emails": [
+      "spc.graz@outlook.at"
+    ]
+  },
+  "at-sr-innsbruck-john-baptist": {
+    "contact_sources": [
+      "https://www.crkva.at/de/pfarren/sud-west-osterreich/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 660 652 76 55"
+    ],
+    "emails": [
+      "spc.innsbruck@gmail.com"
+    ]
+  },
+  "at-sr-klagenfurt-paraskeva": {
+    "contact_sources": [
+      "https://www.crkva.at/de/pfarren/nord-ost-osterreich/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 664 487 84 09"
+    ],
+    "emails": [
+      "protonamesnik@spc-klagenfurt.org"
+    ]
+  },
+  "at-sr-kufstein-visarion": {
+    "contact_sources": [
+      "https://www.crkva.at/de/pfarren/sud-west-osterreich/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 664 973 09 55"
+    ],
+    "emails": [
+      "mihail.gavrilovic@gmail.com"
+    ]
+  },
+  "at-sr-linz-basil-ostrog": {
+    "contact_sources": [
+      "https://www.crkva.at/de/pfarren/nord-ost-osterreich/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 660 811 96 61",
+      "+43 667 774 66 99"
+    ],
+    "emails": [
+      "dragan.micic@liwest.at",
+      "ozoran.vrbaski@gmail.com"
+    ]
+  },
+  "at-sr-reutte-filial": {
+    "contact_sources": [
+      "https://www.crkva.at/de/pfarren/sud-west-osterreich/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 660 652 76 55"
+    ],
+    "emails": [
+      "spc.innsbruck@gmail.com"
+    ]
+  },
+  "at-sr-saalfelden-all-serbian-saints": {
+    "contact_sources": [
+      "https://www.crkva.at/de/pfarren/sud-west-osterreich/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 676 692 05 858"
+    ],
+    "emails": [
+      "draganbudak@gmail.com"
+    ]
+  },
+  "at-sr-salzburg-protection": {
+    "contact_sources": [
+      "https://www.crkva.at/de/pfarren/sud-west-osterreich/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 664 657 12 33",
+      "+43 664 799 53 66"
+    ],
+    "emails": [
+      "spco.salzburg@gmail.com",
+      "draganeric75@gmail.com"
+    ]
+  },
+  "at-sr-spittal-filial": {
+    "contact_sources": [
+      "https://www.crkva.at/de/pfarren/nord-ost-osterreich/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 664 487 84 09"
+    ],
+    "emails": [
+      "protonamesnik@spc-klagenfurt.org"
+    ]
+  },
+  "at-sr-st-polten-thomas": {
+    "contact_sources": [
+      "https://www.crkva.at/de/parohije/bec/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 660 70 44 378"
+    ],
+    "emails": [
+      "spc.stpoelten@outlook.com",
+      "daco_petric@live.de"
+    ]
+  },
+  "at-sr-tulln-nicholas": {
+    "contact_sources": [
+      "https://www.crkva.at/de/parohije/bec/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 667 777 77 50"
+    ],
+    "emails": [
+      "spc-tulln@gmx.at",
+      "jndp68@gmail.com"
+    ]
+  },
+  "at-sr-vienna-akathist-theotokos": {
+    "contact_sources": [
+      "https://www.crkva.at/de/parohije/bec/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 667 760 00 91",
+      "+43 667 335 97 59",
+      "+43 650 560 38 65"
+    ],
+    "emails": [
+      "gajicpredrag10@gmail.com",
+      "nikolabalovic@yahoo.de"
+    ]
+  },
+  "at-sr-vienna-nativity-theotokos": {
+    "contact_sources": [
+      "https://www.crkva.at/de/parohije/bec/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 1 406 82 93",
+      "+43 667 789 00 20",
+      "+43 676 755 37 20"
+    ],
+    "emails": [
+      "hram.rodjenja.bogorodice@gmail.com",
+      "A.Stankovic@gmx.at"
+    ]
+  },
+  "at-sr-vienna-resurrection": {
+    "contact_sources": [
+      "https://www.crkva.at/de/parohije/bec/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 1 219 83 20",
+      "+43 660 650 39 20",
+      "+43 660 200 97 11"
+    ],
+    "emails": [
+      "crkva_10@msn.com",
+      "priester.drago@gmail.com",
+      "priester.slavisa@gmail.com"
+    ]
+  },
+  "at-sr-vienna-saint-sava-cathedral": {
+    "contact_sources": [
+      "https://www.crkva.at/de/parohije/bec/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 1 713 47 65",
+      "+43 676 777 96 06",
+      "+43 660 385 14 62"
+    ],
+    "emails": [
+      "spc.sveti.sava@gmail.com"
+    ]
+  },
+  "at-sr-villach-filial": {
+    "contact_sources": [
+      "https://www.crkva.at/de/pfarren/nord-ost-osterreich/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 664 487 84 09"
+    ],
+    "emails": [
+      "protonamesnik@spc-klagenfurt.org"
+    ]
+  },
+  "at-sr-wels-entry-theotokos": {
+    "contact_sources": [
+      "https://www.crkva.at/de/pfarren/nord-ost-osterreich/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 660 620 28 25"
+    ],
+    "emails": [
+      "nikolaskopljak.teolog@gmail.com"
+    ]
+  },
+  "at-sr-wiener-neustadt-platon": {
+    "contact_sources": [
+      "https://www.crkva.at/de/parohije/bec/"
+    ],
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+43 664 206 94 62"
+    ],
+    "emails": [
+      "spcwr.neustadt@gmail.com"
+    ]
   }
 }

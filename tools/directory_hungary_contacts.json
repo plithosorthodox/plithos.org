@@ -1,0 +1,1463 @@
+{
+  "hu-bg-budapest-cyril-methodius": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://bg-patriarshia.bg/west-eu-diocese-temples"
+    ],
+    "parent": "hu-bg-hungary-church-community",
+    "phones": [
+      "+36 30 496 4997"
+    ],
+    "emails": [
+      "papas1983@abv.bg",
+      "tancho.yanchev@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://bg-patriarshia.bg/west-eu-diocese-temples"
+    ]
+  },
+  "hu-bg-budapest-tryphon": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://bg-patriarshia.bg/west-eu-diocese-temples"
+    ],
+    "parent": "hu-bg-hungary-church-community"
+  },
+  "hu-bg-pecs-john-rila": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://bg-patriarshia.bg/west-eu-diocese-temples",
+      "https://pecs.hu/egyhazak/",
+      "https://sobory.ru/article/?object=42861"
+    ],
+    "parent": "hu-bg-hungary-church-community",
+    "address": [
+      "Petőfi Sándor utca 63",
+      "7623 Pécs"
+    ],
+    "phones": [
+      "+36 72 242 628"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://pecs.hu/egyhazak/"
+    ]
+  },
+  "hu-ep-alfold-parish-group": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://patriarchatus.hu/ap/alfoldi-gorogkeleti-parochia/",
+      "https://wien.metropolisvonaustria.at/de/metropolis-de/pfarreien-de/landkarte-mit-den-pfarreien"
+    ],
+    "parent": "hu-ep-hungary-exarchate",
+    "address": [
+      "Széchenyi tér 9",
+      "6000 Kecskemét"
+    ],
+    "phones": [
+      "+36 30 626 9283"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://patriarchatus.hu/ap/alfoldi-gorogkeleti-parochia/"
+    ]
+  },
+  "hu-ep-beloiannisz-demetrios": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://patriarchatus.hu/szdek/szent-demeter-gorogkeleti-egyhazkozseg/",
+      "https://wien.metropolisvonaustria.at/de/metropolis-de/pfarreien-de/landkarte-mit-den-pfarreien"
+    ],
+    "parent": "hu-ep-hungary-exarchate",
+    "phones": [
+      "+36 30 382 0513"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://patriarchatus.hu/szdek/szent-demeter-gorogkeleti-egyhazkozseg/"
+    ]
+  },
+  "hu-ep-budapest-annunciation-ukrainian": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://patriarchatus.hu/szervezeti-felepitesunk-elerhetosegeink/",
+      "https://wien.metropolisvonaustria.at/de/metropolis-de/pfarreien-de/landkarte-mit-den-pfarreien",
+      "https://kormany.hu/application/documents/db2f53f5-39bd-4d29-9e89-16d3804c7dc7/download#page=37"
+    ],
+    "parent": "hu-ep-hungary-exarchate"
+  },
+  "hu-ep-budapest-dormition": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://patriarchatus.hu/szervezeti-felepitesunk-elerhetosegeink/",
+      "https://wien.metropolisvonaustria.at/de/metropolis-de/pfarreien-de/landkarte-mit-den-pfarreien"
+    ],
+    "parent": "hu-ep-hungary-exarchate"
+  },
+  "hu-ep-budapest-hierotheos-stephen": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://patriarchatus.hu/elerhetosegek/elerhetosegek-pap-nacsinak-gergely/",
+      "https://wien.metropolisvonaustria.at/de/metropolis-de/pfarreien-de/landkarte-mit-den-pfarreien"
+    ],
+    "parent": "hu-ep-hungary-exarchate",
+    "address": [
+      "Váci utca 55, I. em. 1",
+      "1056 Budapest"
+    ],
+    "phones": [
+      "+36 1 208 6960"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://patriarchatus.hu/elerhetosegek/elerhetosegek-pap-nacsinak-gergely/"
+    ]
+  },
+  "hu-ep-budapest-piroska": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://patriarchatus.hu/elerhetosegek/arpad-hazi-szent-piroska-kapolna/",
+      "https://wien.metropolisvonaustria.at/de/metropolis-de/pfarreien-de/landkarte-mit-den-pfarreien"
+    ],
+    "parent": "hu-ep-hungary-exarchate",
+    "address": [
+      "II. János Pál pápa tér 18",
+      "1081 Budapest"
+    ],
+    "phones": [
+      "+36 1 317 9230"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://patriarchatus.hu/elerhetosegek/arpad-hazi-szent-piroska-kapolna/"
+    ]
+  },
+  "hu-ep-budapest-three-hierarchs": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://patriarchatus.hu/elerhetosegek/a-harom-szent-fopap-kapolnaja-budapest/",
+      "https://wien.metropolisvonaustria.at/de/metropolis-de/pfarreien-de/landkarte-mit-den-pfarreien"
+    ],
+    "parent": "hu-ep-hungary-exarchate"
+  },
+  "hu-ep-karcag-george": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://patriarchatus.hu/ap/elerhetosegek-pap-fuzek-borisz-szekhely_94/",
+      "https://wien.metropolisvonaustria.at/de/metropolis-de/pfarreien-de/landkarte-mit-den-pfarreien"
+    ],
+    "parent": "hu-ep-alfold-parish-group",
+    "phones": [
+      "+36 30 626 9283"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://patriarchatus.hu/ap/alfoldi-gorogkeleti-parochia/",
+      "https://patriarchatus.hu/ap/elerhetosegek-pap-fuzek-borisz-szekhely_94/"
+    ]
+  },
+  "hu-ep-kecskemet-trinity": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://patriarchatus.hu/ap/elerhetosegek-pap-fuzek-borisz-szekhely-2/",
+      "https://wien.metropolisvonaustria.at/de/metropolis-de/pfarreien-de/landkarte-mit-den-pfarreien"
+    ],
+    "parent": "hu-ep-alfold-parish-group",
+    "phones": [
+      "+36 30 626 9283"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://patriarchatus.hu/ap/alfoldi-gorogkeleti-parochia/",
+      "https://patriarchatus.hu/ap/elerhetosegek-pap-fuzek-borisz-szekhely-2/"
+    ]
+  },
+  "hu-ep-szentes-nicholas": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://patriarchatus.hu/ap/elerhetosegek-pap-fuzek-borisz-szekhely_7/",
+      "https://wien.metropolisvonaustria.at/de/metropolis-de/pfarreien-de/landkarte-mit-den-pfarreien"
+    ],
+    "parent": "hu-ep-alfold-parish-group"
+  },
+  "hu-ep-szigetszentmiklos-nicholas": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://patriarchatus.hu/elerhetosegek/szent-miklos-gorogkeleti-egyhazkozseg/",
+      "https://wien.metropolisvonaustria.at/de/metropolis-de/pfarreien-de/landkarte-mit-den-pfarreien",
+      "https://szentmikloshaz.hu/"
+    ],
+    "parent": "hu-ep-hungary-exarchate",
+    "phones": [
+      "+36 30 383 4469"
+    ],
+    "emails": [
+      "szentmikloshaz@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://patriarchatus.hu/elerhetosegek/szent-miklos-gorogkeleti-egyhazkozseg/",
+      "https://szentmikloshaz.hu/"
+    ],
+    "site": "https://szentmikloshaz.hu/"
+  },
+  "hu-ro-bekes-nativity": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://arhiva.basilica.ro/hramul-paraclisului-episcopal-din-bichis-ungaria/",
+      "https://bibliotecaromaneasca-hu.ro/biserici-romanesti-in-ungaria/",
+      "https://patriarhia.ro/en/dioceses/romanian-orthodox-diocese-of-hungary/"
+    ],
+    "rank": "Episcopal Chapel",
+    "name": "Nativity of the Theotokos Romanian Orthodox Episcopal Chapel in Békés",
+    "local": "Paraclisul Episcopal Nașterea Maicii Domnului din Bichiș"
+  },
+  "hu-ro-budapest-john-baptist": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://parohia-bp.net/date-utile/",
+      "https://bibliotecaromaneasca-hu.ro/biserici-romanesti-in-ungaria/",
+      "https://kormany.hu/application/documents/db2f53f5-39bd-4d29-9e89-16d3804c7dc7/download#page=38"
+    ],
+    "site": "https://parohia-bp.net/",
+    "parent": "hu-ro-deanery-budapesta",
+    "phones": [
+      "+36 30 955 1983"
+    ],
+    "emails": [
+      "parohia.budapesta@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://parohia-bp.net/date-utile/"
+    ]
+  },
+  "hu-ro-ketegyhaza-archangels": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://basilica.ro/sedinta-de-constituire-a-noii-adunari-eparhiale-a-episcopiei-ortodoxe-romane-din-ungaria-2/",
+      "https://bibliotecaromaneasca-hu.ro/biserici-romanesti-in-ungaria/",
+      "https://patriarhia.ro/en/dioceses/romanian-orthodox-diocese-of-hungary/"
+    ],
+    "parent": "hu-ro-deanery-giula"
+  },
+  "hu-ro-mehkerek-archangels": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://arhiva.basilica.ro/hramul-paraclisului-episcopal-din-bichis-ungaria/",
+      "https://bibliotecaromaneasca-hu.ro/biserici-romanesti-in-ungaria/",
+      "https://patriarhia.ro/en/dioceses/romanian-orthodox-diocese-of-hungary/"
+    ],
+    "name": "Holy Archangels Michael and Gabriel and Nativity of the Theotokos Romanian Orthodox Church in Méhkerék",
+    "local": "Biserica ortodoxă română Sfinții Arhangheli Mihail și Gavriil și Nașterea Maicii Domnului din Micherechi"
+  },
+  "hu-ro-pusztaottlaka-ascension": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://basilica.ro/sedinta-de-constituire-a-noii-adunari-eparhiale-a-episcopiei-ortodoxe-romane-din-ungaria-2/",
+      "https://bibliotecaromaneasca-hu.ro/biserici-romanesti-in-ungaria/",
+      "https://patriarhia.ro/en/dioceses/romanian-orthodox-diocese-of-hungary/"
+    ],
+    "parent": "hu-ro-deanery-giula"
+  },
+  "hu-ru-budapest-dormition": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://magyarortodox.com/templomaink/",
+      "https://budapest.magyarortodox.com/"
+    ],
+    "site": "https://budapest.magyarortodox.com/",
+    "phones": [
+      "+36 1 796 7015"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://magyarortodox.com/templomaink/",
+      "https://budapest.magyarortodox.com/"
+    ]
+  },
+  "hu-ru-budapest-holy-trinity": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://magyarortodox.com/templomaink/",
+      "https://www.troiza.org/"
+    ],
+    "site": "https://www.troiza.org/",
+    "phones": [
+      "+36 20 770 8441"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://magyarortodox.com/templomaink/",
+      "https://www.troiza.org/"
+    ]
+  },
+  "hu-ru-budapest-sergius": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://magyarortodox.com/templomaink/",
+      "https://lendvay.magyarortodox.com/"
+    ],
+    "site": "https://lendvay.magyarortodox.com/",
+    "phones": [
+      "+36 1 312 7064",
+      "+36 30 992 5398"
+    ],
+    "emails": [
+      "lendvay@magyarortodox.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://magyarortodox.com/templomaink/",
+      "https://lendvay.magyarortodox.com/"
+    ]
+  },
+  "hu-ru-debrecen-trinity": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://magyarortodox.com/templomaink/",
+      "https://debrecen.magyarortodox.com/"
+    ],
+    "site": "https://debrecen.magyarortodox.com/",
+    "phones": [
+      "+36 52 745 483"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://magyarortodox.com/templomaink/",
+      "https://debrecen.magyarortodox.com/"
+    ]
+  },
+  "hu-ru-gyongyos-nicholas": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://magyarortodox.com/templomaink/",
+      "https://gyongyos.magyarortodox.com/"
+    ],
+    "site": "https://gyongyos.magyarortodox.com/",
+    "phones": [
+      "+36 1 266 5988"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://magyarortodox.com/templomaink/",
+      "https://gyongyos.magyarortodox.com/"
+    ]
+  },
+  "hu-ru-heviz-life-giving-spring": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://magyarortodox.com/templomaink/",
+      "https://heviz.magyarortodox.com/"
+    ],
+    "site": "https://heviz.magyarortodox.com/",
+    "emails": [
+      "heviz.orthodoxia@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://magyarortodox.com/templomaink/",
+      "https://heviz.magyarortodox.com/"
+    ]
+  },
+  "hu-ru-miskolc-trinity": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://magyarortodox.com/templomaink/",
+      "https://miskolc.magyarortodox.com/"
+    ],
+    "site": "https://miskolc.magyarortodox.com/",
+    "phones": [
+      "+36 20 284 9504"
+    ],
+    "emails": [
+      "miskolc@magyarortodox.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://magyarortodox.com/templomaink/",
+      "https://miskolc.magyarortodox.com/"
+    ]
+  },
+  "hu-ru-nyiregyhaza-george": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://magyarortodox.com/templomaink/",
+      "https://nyiregyhaza.magyarortodox.com/"
+    ],
+    "site": "https://nyiregyhaza.magyarortodox.com/",
+    "phones": [
+      "+36 42 311 911"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://magyarortodox.com/templomaink/",
+      "https://nyiregyhaza.magyarortodox.com/"
+    ]
+  },
+  "hu-ru-szeged-george": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://magyarortodox.com/templomaink/",
+      "https://szeged.magyarortodox.com/"
+    ],
+    "site": "https://szeged.magyarortodox.com/",
+    "phones": [
+      "+36 62 420 397"
+    ],
+    "emails": [
+      "szeged@magyarortodox.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://magyarortodox.com/templomaink/",
+      "https://szeged.magyarortodox.com/"
+    ]
+  },
+  "hu-ru-tokaj-nicholas": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://magyarortodox.com/templomaink/",
+      "https://tokaj.magyarortodox.com/"
+    ],
+    "site": "https://tokaj.magyarortodox.com/",
+    "phones": [
+      "+36 30 933 5345"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://magyarortodox.com/templomaink/",
+      "https://tokaj.magyarortodox.com/"
+    ]
+  },
+  "hu-ru-urom-alexandra": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://magyarortodox.com/templomaink/",
+      "https://irem.magyarortodox.com/"
+    ],
+    "site": "https://irem.magyarortodox.com/",
+    "phones": [
+      "+36 30 536 0074"
+    ],
+    "emails": [
+      "irem@magyarortodox.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://magyarortodox.com/templomaink/",
+      "https://irem.magyarortodox.com/"
+    ]
+  },
+  "hu-sr-alsonana-parish": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 79 454 795",
+      "+36 30 665 1458"
+    ],
+    "emails": [
+      "prota.jovan.bibic@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-baja-nicholas": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 79 454 795",
+      "+36 30 665 1458"
+    ],
+    "emails": [
+      "prota.jovan.bibic@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-bataszek-parish": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 79 454 795",
+      "+36 30 665 1458"
+    ],
+    "emails": [
+      "prota.jovan.bibic@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-battonya-nativity": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-segedinsko/"
+    ],
+    "parent": "hu-sr-szeged-archdeanery",
+    "phones": [
+      "+36 30 539 1910"
+    ],
+    "emails": [
+      "galityilles@freemail.hu"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-segedinsko/"
+    ]
+  },
+  "hu-sr-beremend-ascension": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 30 659 5790"
+    ],
+    "emails": [
+      "milan.eric9@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-borjad-parish": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 30 659 5790"
+    ],
+    "emails": [
+      "milan.eric9@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-budakalasz-gabriel": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/",
+      "https://www.budakalasz.hu/szerb-bucsu-lesz-vasarnap/"
+    ],
+    "parent": "hu-sr-buda-archdeanery",
+    "phones": [
+      "+36 30 656 3855"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ],
+    "address": [
+      "Petőfi tér 7",
+      "2011 Budakalász"
+    ]
+  },
+  "hu-sr-budapest-george": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ],
+    "parent": "hu-sr-buda-archdeanery",
+    "phones": [
+      "+36 30 989 6139"
+    ],
+    "emails": [
+      "otaczoran@hotmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ]
+  },
+  "hu-sr-csobanka-gabriel": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ],
+    "parent": "hu-sr-buda-archdeanery",
+    "phones": [
+      "+36 30 452 1838"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ]
+  },
+  "hu-sr-deszk-transfiguration": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-segedinsko/"
+    ],
+    "parent": "hu-sr-szeged-archdeanery",
+    "phones": [
+      "+36 70 601 9026"
+    ],
+    "emails": [
+      "svetomirmilicici@yahoo.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-segedinsko/"
+    ]
+  },
+  "hu-sr-dunafoldvar-trinity": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ],
+    "parent": "hu-sr-buda-archdeanery",
+    "phones": [
+      "+36 70 451 4848"
+    ],
+    "emails": [
+      "savic.rade@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ]
+  },
+  "hu-sr-dunaszekcso-nicholas": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 79 454 795",
+      "+36 30 665 1458"
+    ],
+    "emails": [
+      "jerej.jovan@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-dunaujvaros-nicholas": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ],
+    "parent": "hu-sr-buda-archdeanery",
+    "phones": [
+      "+36 62 426 091",
+      "+36 30 484 8778"
+    ],
+    "emails": [
+      "pavlekaplan@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ]
+  },
+  "hu-sr-eger-nicholas": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ],
+    "parent": "hu-sr-buda-archdeanery",
+    "phones": [
+      "+36 30 989 6139"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ]
+  },
+  "hu-sr-egyhaskozar-parish": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 30 659 5790"
+    ],
+    "emails": [
+      "milan.eric9@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-erdosmecske-demetrios": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 30 659 5790"
+    ],
+    "emails": [
+      "milan.eric9@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-gorcsonydoboka-parish": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 79 454 795",
+      "+36 30 665 1458"
+    ],
+    "emails": [
+      "prota.jovan.bibic@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-graboc-monastery": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/manastiri/manastir-grabovac/",
+      "https://www.serbdiocese.hu/hu/egyhazmegye/kolostorok/graboc-kolostor/"
+    ],
+    "address": [
+      "Zrínyi u. 4",
+      "7162 Grábóc"
+    ],
+    "phones": [
+      "+36 74 409 223",
+      "+36 30 547 0302"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/hu/egyhazmegye/kolostorok/graboc-kolostor/"
+    ]
+  },
+  "hu-sr-gyor-nicholas": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ],
+    "parent": "hu-sr-buda-archdeanery",
+    "phones": [
+      "+36 30 158 5438"
+    ],
+    "emails": [
+      "jeromonah.varnava@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ]
+  },
+  "hu-sr-hercegszanto-nativity": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 79 454 795",
+      "+36 30 665 1458"
+    ],
+    "emails": [
+      "prota.jovan.bibic@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-hercegtottos-parish": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 30 659 5790"
+    ],
+    "emails": [
+      "milan.eric9@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-hidas-parish": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 30 659 5790"
+    ],
+    "emails": [
+      "milan.eric9@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-hodmezovasarhely-constantine-helena": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-segedinsko/"
+    ],
+    "parent": "hu-sr-hodmezovasarhely-nativity"
+  },
+  "hu-sr-hodmezovasarhely-nativity": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-segedinsko/"
+    ],
+    "parent": "hu-sr-szeged-archdeanery",
+    "phones": [
+      "+36 70 601 9026"
+    ],
+    "emails": [
+      "svetomirmilicici@yahoo.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-segedinsko/"
+    ]
+  },
+  "hu-sr-ilocska-paraskeva": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 30 659 5790"
+    ],
+    "emails": [
+      "milan.eric9@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-ivandarda-parish": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 30 659 5790"
+    ],
+    "emails": [
+      "milan.eric9@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-lanycsok-parish": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 30 659 5790"
+    ],
+    "emails": [
+      "milan.eric9@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-lippo-john-baptist": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 30 659 5790"
+    ],
+    "emails": [
+      "milan.eric9@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-liptod-parish": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 30 659 5790"
+    ],
+    "emails": [
+      "milan.eric9@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-lorev-nicholas": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ],
+    "parent": "hu-sr-buda-archdeanery",
+    "phones": [
+      "+36 70 451 4848"
+    ],
+    "emails": [
+      "savic.rade@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ]
+  },
+  "hu-sr-magyarboly-luke": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 30 659 5790"
+    ],
+    "emails": [
+      "milan.eric9@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-magyarcsanad-george": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-segedinsko/"
+    ],
+    "parent": "hu-sr-szeged-archdeanery",
+    "phones": [
+      "+36 30 539 1910"
+    ],
+    "emails": [
+      "galityilles@freemail.hu"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-segedinsko/"
+    ]
+  },
+  "hu-sr-majs-paraskeva": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 30 659 5790"
+    ],
+    "emails": [
+      "milan.eric9@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-medina-trinity": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 30 989 6139"
+    ],
+    "emails": [
+      "otaczoran@hotmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/",
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ]
+  },
+  "hu-sr-mohacs-constantine-helena": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-trinity"
+  },
+  "hu-sr-mohacs-trinity": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 79 454 795",
+      "+36 30 665 1458"
+    ],
+    "emails": [
+      "prota.jovan.bibic@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-nagybudmer-parish": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 30 659 5790"
+    ],
+    "emails": [
+      "milan.eric9@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-pecs-andronicus-junia": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 30 659 5790"
+    ],
+    "emails": [
+      "milan.eric9@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-pecsvarad-parish": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 30 659 5790"
+    ],
+    "emails": [
+      "milan.eric9@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-pocsa-parish": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 30 659 5790"
+    ],
+    "emails": [
+      "milan.eric9@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-pomaz-george": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ],
+    "parent": "hu-sr-buda-archdeanery",
+    "phones": [
+      "+36 30 452 1838"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ]
+  },
+  "hu-sr-racalmas-ascension": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ],
+    "parent": "hu-sr-buda-archdeanery",
+    "phones": [
+      "+36 62 426 091",
+      "+36 30 484 8778"
+    ],
+    "emails": [
+      "pavlekaplan@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ]
+  },
+  "hu-sr-rackeve-kovin-monastery": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/manastiri/manastir-srpski-kovin/",
+      "https://www.rackeve.hu/ova_dir/szerb-nagyboldogasszony-templom/",
+      "https://www.serbdiocese.hu/2026/03/22/arhijerejska-liturgija-i-rukopolozhene-u-srpskom-kovinu/"
+    ],
+    "address": [
+      "Viola u. 1",
+      "2300 Ráckeve"
+    ],
+    "phones": [
+      "+36 20 340 5374"
+    ],
+    "emails": [
+      "srb.manastir.rackeve@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.rackeve.hu/ova_dir/szerb-nagyboldogasszony-templom/"
+    ]
+  },
+  "hu-sr-sarok-demetrios": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 30 659 5790"
+    ],
+    "emails": [
+      "milan.eric9@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-siklos-demetrios": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 30 659 5790"
+    ],
+    "emails": [
+      "milan.eric9@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-somberek-george": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 79 454 795",
+      "+36 30 665 1458"
+    ],
+    "emails": [
+      "prota.jovan.bibic@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-szalka-parish": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 79 454 795",
+      "+36 30 665 1458"
+    ],
+    "emails": [
+      "prota.jovan.bibic@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-szazhalombatta-nativity": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ],
+    "parent": "hu-sr-buda-archdeanery",
+    "phones": [
+      "+36 62 426 091",
+      "+36 30 484 8778"
+    ],
+    "emails": [
+      "pavlekaplan@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ]
+  },
+  "hu-sr-szeged-nicholas": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-segedinsko/"
+    ],
+    "parent": "hu-sr-szeged-archdeanery",
+    "phones": [
+      "+36 30 528 3030"
+    ],
+    "emails": [
+      "dali_mil@yahoo.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-segedinsko/"
+    ]
+  },
+  "hu-sr-szekesfehervar-john-baptist": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ],
+    "parent": "hu-sr-buda-archdeanery",
+    "phones": [
+      "+36 62 426 091",
+      "+36 30 484 8778"
+    ],
+    "emails": [
+      "pavlekaplan@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ]
+  },
+  "hu-sr-szentendre-annunciation": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ],
+    "parent": "hu-sr-szentendre-dormition-cathedral"
+  },
+  "hu-sr-szentendre-dormition-cathedral": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ],
+    "parent": "hu-sr-buda-archdeanery",
+    "phones": [
+      "+36 26 312 171"
+    ],
+    "emails": [
+      "galicvojislav@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ]
+  },
+  "hu-sr-szentendre-michael": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ],
+    "parent": "hu-sr-szentendre-dormition-cathedral"
+  },
+  "hu-sr-szentendre-transfiguration": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ],
+    "parent": "hu-sr-szentendre-dormition-cathedral"
+  },
+  "hu-sr-szigetcsep-stephen-decani": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ],
+    "parent": "hu-sr-buda-archdeanery",
+    "phones": [
+      "+36 70 451 4848"
+    ],
+    "emails": [
+      "savic.rade@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/"
+    ]
+  },
+  "hu-sr-szigetvar-parish": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 30 659 5790"
+    ],
+    "emails": [
+      "milan.eric9@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-szoreg-nativity": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-segedinsko/"
+    ],
+    "parent": "hu-sr-szeged-archdeanery",
+    "phones": [
+      "+36 30 659 5790"
+    ],
+    "emails": [
+      "milan.eric9@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-segedinsko/"
+    ]
+  },
+  "hu-sr-ujszentivan-dormition": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-segedinsko/"
+    ],
+    "parent": "hu-sr-szeged-archdeanery",
+    "phones": [
+      "+36 70 601 9026"
+    ],
+    "emails": [
+      "svetomirmilicici@yahoo.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-segedinsko/"
+    ]
+  },
+  "hu-sr-vemend-parish": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 79 454 795",
+      "+36 30 665 1458"
+    ],
+    "emails": [
+      "prota.jovan.bibic@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-sr-villany-dormition": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ],
+    "parent": "hu-sr-mohacs-archdeanery",
+    "phones": [
+      "+36 30 659 5790"
+    ],
+    "emails": [
+      "milan.eric9@gmail.com"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/"
+    ]
+  },
+  "hu-uoc-budapest-stephen": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://uoc-news.church/2026/08/21/ijerarxi-upc-vidvidali-ukrajinski-parafiji-u-shveciji-norvegiji-ta-ugorshhini/",
+      "https://t.me/parafia_upc_budapest/1938",
+      "https://vzcz.church.ua/2024/01/05/v-budapeshti-ta-dortmundi-pochali-diyati-novi-parafiji-upc/"
+    ],
+    "address": [
+      "Podmaniczky utca 31",
+      "1067 Budapest",
+      "Вхід з вулиці Eötvös"
+    ],
+    "phones": [
+      "+36 70 308 2289",
+      "+380 63 214 4533"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://vzcz.church.ua/2024/01/05/v-budapeshti-ta-dortmundi-pochali-diyati-novi-parafiji-upc/"
+    ],
+    "services": [
+      "18:00-20:00 - Всенічне бдіння. Сповідь",
+      "9:00 - Часи. Божественна літургія. Причастя"
+    ]
+  }
+}

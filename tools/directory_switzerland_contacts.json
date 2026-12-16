@@ -1,0 +1,118 @@
+{
+  "ch-rocor-lucerne-theodosius": {
+    "site": "https://www.cerkov.ch/",
+    "seat": "Lucerne",
+    "locality": "Lucerne",
+    "address": [
+      "Christuskirche, Museggstrasse 15",
+      "6004 Luzern"
+    ],
+    "address_source": "https://www.cerkov.ch/contact.html",
+    "sources": [
+      "https://www.cerkov.ch/contact.html",
+      "https://www.cerkov.ch/services.html",
+      "https://orthodoxie.ch/de/deutsch/verzeichnis/luzern-russisch-orthodoxe-kirchengemeinde-st-theodosius/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.cerkov.ch/contact.html"
+    ],
+    "phones": [
+      "+41 78 766 96 94"
+    ],
+    "emails": [
+      "svistun@hotmail.com"
+    ]
+  },
+  "ch-uoc-bern-myrrhbearers": {
+    "seat": "Bern",
+    "locality": "Bern",
+    "address": [
+      "Friedenskirche, Friedensstrasse 9",
+      "3007 Bern"
+    ],
+    "address_source": "https://www.ukraine-orthodox.ch/news/general/01032024/",
+    "sources": [
+      "https://uoc-news.church/2023/05/03/keruyuchij-parafiyami-upc-zakordonom-vidvidav-ukrajinski-cerkovni-gromadi-u-shvejcariji/",
+      "https://www.ukraine-orthodox.ch/news/general/01032024/",
+      "https://www.ukraine-orthodox.ch/locations/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ukraine-orthodox.ch/locations/"
+    ],
+    "phones": [
+      "+41 79 836 51 72"
+    ]
+  },
+  "ch-uoc-biel-myrrhbearers": {
+    "seat": "Biel/Bienne",
+    "locality": "Biel/Bienne",
+    "address": [
+      "Epiphanie-Kirche, Quellgasse 27",
+      "2502 Biel/Bienne"
+    ],
+    "address_source": "https://www.ukraine-orthodox.ch/news/general/01032024/",
+    "sources": [
+      "https://www.ukraine-orthodox.ch/en/",
+      "https://www.ukraine-orthodox.ch/news/general/01032024/",
+      "https://www.ukraine-orthodox.ch/locations/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ch-uoc-fribourg-myrrhbearers": {
+    "seat": "Fribourg",
+    "locality": "Fribourg",
+    "address": [
+      "Chapelle Saint-Justin, Rue de Rome 3",
+      "1700 Fribourg"
+    ],
+    "address_source": "https://www.ukraine-orthodox.ch/news/general/01032024/",
+    "sources": [
+      "https://uoc-news.church/2023/05/03/keruyuchij-parafiyami-upc-zakordonom-vidvidav-ukrajinski-cerkovni-gromadi-u-shvejcariji/",
+      "https://www.ukraine-orthodox.ch/news/general/01032024/",
+      "https://www.ukraine-orthodox.ch/locations/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ch-uoc-thun-myrrhbearers": {
+    "seat": "Thun",
+    "locality": "Thun",
+    "address": [
+      "St. Beatus, Bellevuestrasse 20",
+      "3600 Thun"
+    ],
+    "address_source": "https://www.ukraine-orthodox.ch/news/general/01032024/",
+    "sources": [
+      "https://www.ukraine-orthodox.ch/en/",
+      "https://www.ukraine-orthodox.ch/news/general/01032024/",
+      "https://www.ukraine-orthodox.ch/locations/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ch-uoc-wallisellen-andrew": {
+    "seat": "Wallisellen",
+    "locality": "Wallisellen",
+    "address": [
+      "Zentralstrasse 10",
+      "8304 Wallisellen"
+    ],
+    "address_source": "https://www.ukrhram.com/contact/",
+    "sources": [
+      "https://www.ukrhram.com/2022/11/21/about/",
+      "https://www.ukrhram.com/contact/",
+      "https://www.ukraine-orthodox.ch/news/general/01032024/"
+    ],
+    "checked": "2026-12-16",
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.ukrhram.com/contact/"
+    ],
+    "phones": [
+      "+41 79 656 49 52",
+      "+41 76 414 76 39"
+    ]
+  }
+}

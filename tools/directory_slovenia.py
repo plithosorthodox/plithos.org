@@ -216,6 +216,101 @@ ROWS = {
 }
 
 
+ROWS['sr-zagreb-ljubljana'].extend([
+    {
+        'id': 'si-sr-bojanci-beheading-john-baptist',
+        'name': 'Serbian Orthodox Church of the Beheading of Saint John the Baptist in Bojanci',
+        'local': 'Храм Усековања главе Светог Јована Крститеља у Бојанцима',
+        'parent': 'sr-zagreb-ljubljana',
+        'seat': 'Bojanci',
+        'kind': 'parish',
+        'rank': 'Church',
+        'country': 'SI',
+        'sources': ['https://mitropolija-zagrebacka.org/svecano-proslavljena-hramovna-slava-u-bojancima-usekovanje-glave-svetog-jovana-krstitelja/',
+         'https://www.uradni-list.si/_pdf/2003/Ur/u2003081.pdf#page=85',
+         'https://www.uradni-list.si/files/RS_-2025-070-02538-OB~P001-0000.PDF#page=270'],
+        'checked': '2026-12-16',
+        'address': ['Pokopališče Bojanci, občina Črnomelj', 'Slovenia'],
+    },
+])
+
+ROWS['sr-gornji-karlovac'] = []
+ROWS['sr-gornji-karlovac'].extend([
+    {
+        'id': 'si-sr-milici-saints-peter-paul',
+        'name': 'Saints Peter and Paul Serbian Orthodox Church in Miliči',
+        'local': 'Храм Светих апостола Петра и Павла у Милићима',
+        'parent': 'sr-gornji-karlovac',
+        'seat': 'Miliči',
+        'kind': 'parish',
+        'rank': 'Church',
+        'country': 'SI',
+        'sources': ['https://rijeka.mfa.gov.rs/mediji/aktivnosti/obelezena-hramovna-slava-petrovdan-u-hramu-svetih-apostola-petra-i-pavla-u-selu-milici',
+         'https://javnipodatki.si/kulturna-dediscina/enota/milici-cerkev-sv-petra-in-pavla',
+         'https://www.uradni-list.si/files/RS_-2025-070-02538-OB~P001-0000.PDF#page=270'],
+        'checked': '2026-12-16',
+        'address': ['Miliči, občina Črnomelj', '8341 Adlešiči, Slovenia'],
+    },
+])
+
+ROWS['mk-europe'].extend([
+    {
+        'id': 'si-mk-maribor-dormition-mother-of-god',
+        'name': 'Dormition of the Mother of God Macedonian Orthodox Church Community in Maribor',
+        'local': 'МПЦО Успение на Пресвета Богородица, Марибор',
+        'parent': 'mk-europe',
+        'seat': 'Maribor',
+        'kind': 'parish',
+        'rank': 'Church Community',
+        'country': 'SI',
+        'sources': ['https://mpee.mk/post/crkovni-opstini-na-mpc-oa-eparxija-za-evropa',
+         'https://mpcslovenija.si/crkvi/mpco-maribor',
+         'https://pirs.si/dejavnost/30670-dejavnost-verskih-organizacij/68-maribor'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'si-mk-nova-gorica-saints-peter-paul',
+        'name': 'Saints Peter and Paul Macedonian Orthodox Church Community in Nova Gorica',
+        'local': 'МПЦО Свети апостоли Петар и Павле, Нова Горица',
+        'parent': 'mk-europe',
+        'seat': 'Nova Gorica',
+        'kind': 'parish',
+        'rank': 'Church Community',
+        'country': 'SI',
+        'sources': ['https://mpee.mk/post/crkovni-opstini-na-mpc-oa-eparxija-za-evropa',
+         'https://mpcslovenija.si/crkvi/mpco-nova-gorica',
+         'https://www.uradni-list.si/_pdf/2024/Ur/u2024081.pdf#page=442'],
+        'checked': '2026-12-16',
+    },
+])
+
+ROWS['sr-zagreb-ljubljana'].extend([
+    {
+        'id': 'si-sr-rakican-mother-of-god-chapel',
+        'parent': 'si-sr-maribor-cyril-methodius',
+        'kind': 'parish',
+        'rank': 'Recurring Worship Site',
+        'name': 'Serbian Orthodox worship at the Chapel of the Mother of God in Rakičan',
+        'local': 'Капела Мајке Божије у Ракичану',
+        'country': 'SI',
+        'seat': 'Rakičan',
+        'address': ['Kapela Marije, začetek našega veselja, Cvetkova ulica 13', '9000 Rakičan, Slovenia'],
+        'sources': ['https://spc-mb.net/bogosluzenja/murska-sobota/',
+         'https://www.skofija-sobota.si/?id_novice=4696',
+         'https://www.sv-nikolaj.org/obseg/'],
+        'checked': '2026-12-16',
+    },
+])
+
+CONTACT_REVIEW = json.loads(Path(__file__).with_name(
+    "directory_slovenia_contacts.json").read_text(encoding="utf-8"))
+_contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
+if CONTACT_REVIEW.keys() - _contact_rows.keys():
+    raise ValueError("Slovenia contact review references unknown locations")
+for _id, _update in CONTACT_REVIEW.items():
+    _contact_rows[_id].update(_update)
+
+
 ENGLISH_NAMES = {
     item["id"]: item["name"]
     for source_rows in ROWS.values()
@@ -224,9 +319,10 @@ ENGLISH_NAMES = {
 
 
 EXPECTED = {
-    "mk-europe": 3,
+    'sr-gornji-karlovac': 1,
+    "mk-europe": 5,
     "romania": 1,
-    "sr-zagreb-ljubljana": 13,
+    "sr-zagreb-ljubljana": 15,
 }
 
 
@@ -299,7 +395,8 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("Slovenia: 17 verified bodies across 3 canonical parents")
+    total = sum(len(payload["rows"]) for payload in payloads.values())
+    print(f"Slovenia: {total} verified bodies across {len(payloads)} canonical parents")
     return 0
 
 

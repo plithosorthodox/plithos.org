@@ -569,6 +569,73 @@ ROWS = {
 }
 
 
+ROWS['ukraine-uoc'].extend([
+    {
+        'id': 'ch-uoc-lucerne-protection',
+        'parent': 'ukraine-uoc',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'name': 'Protection of the Mother of God Ukrainian Orthodox Parish in Lucerne',
+        'local': 'Парафія на честь Покрову Пресвятої Богородиці в Люцерні',
+        'seat': 'Lucerne',
+        'locality': 'Lucerne',
+        'country': 'CH',
+        'address': ['Christuskirche, Museggstrasse 15', '6004 Luzern'],
+        'address_source': 'https://orthodoxe-luzern.ch/ua/contact',
+        'site': 'https://orthodoxe-luzern.ch/en/',
+        'sources': ['https://orthodoxe-luzern.ch/en/about',
+         'https://orthodoxe-luzern.ch/ua/contact',
+         'https://orthodoxe-luzern.ch/ua/schedule'],
+        'checked': '2026-12-16',
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://orthodoxe-luzern.ch/ua/contact'],
+        'phones': ['+41 79 674 61 57'],
+        'emails': ['info@orthodoxe-luzern.ch'],
+    },
+])
+
+ROWS['ge-western-europe'].extend([
+    {
+        'id': 'ch-ge-chambesy-saint-catherine',
+        'parent': 'ge-western-europe',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'name': 'Saint Catherine Georgian Orthodox Parish in Chambésy',
+        'local': 'ჟენევის წმინდა დიდმოწამე ეკატერინეს სახელობის სამრევლო',
+        'seat': 'Chambésy',
+        'locality': 'Pregny-Chambésy',
+        'country': 'CH',
+        'address': ['Chemin de Chambésy 37', '1292 Chambésy'],
+        'address_source': 'https://www.qartulieklesiabcn.es/eparquia-europa-occidental',
+        'sources': ['https://www.qartulieklesiabcn.es/eparquia-europa-occidental',
+         'https://www.orthodoxy.ge/tsnobarebi/evropis_samrevloebi.htm',
+         'https://www.unilu.ch/fr/fakultaeten/ksf/institute/zentrum-religionsforschung/religionen-schweiz/forschung/coupole-temple-minaret/gebaeude/eglise-grecque-orthodoxe-saint-paul/'],
+        'checked': '2026-12-16',
+    },
+    {
+        'id': 'ch-ge-lausanne-saint-gregory-peradze',
+        'parent': 'ge-western-europe',
+        'kind': 'parish',
+        'rank': 'Parish',
+        'name': 'Saint Gregory Peradze Georgian Orthodox Parish in Lausanne',
+        'local': 'ლოზანის წმინდა გრიგოლ ფერაძის სახელობის სამრევლო',
+        'seat': 'Lausanne',
+        'locality': 'Lausanne',
+        'country': 'CH',
+        'sources': ['https://www.qartulieklesiabcn.es/eparquia-europa-occidental'],
+        'checked': '2026-12-16',
+    },
+])
+
+CONTACT_REVIEW = json.loads(Path(__file__).with_name(
+    "directory_switzerland_contacts.json").read_text(encoding="utf-8"))
+_contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
+if CONTACT_REVIEW.keys() - _contact_rows.keys():
+    raise ValueError("Switzerland contact review references unknown locations")
+for _id, _update in CONTACT_REVIEW.items():
+    _contact_rows[_id].update(_update)
+
+
 ENGLISH_NAMES = {
     item["id"]: item["name"]
     for source_rows in ROWS.values()
@@ -580,14 +647,14 @@ EXPECTED = {
     "cs-olomouc-brno": 1,
     "bg-western-central-europe": 2,
     "ep-switzerland": 14,
-    "ge-western-europe": 2,
+    "ge-western-europe": 4,
     "mk-europe": 3,
     "ro-western-europe": 17,
     "ru-great-britain-and-western-europe-rocor": 11,
     "ru-korsun": 7,
     "russia": 1,
     "sr-switzerland": 13,
-    "ukraine-uoc": 5,
+    "ukraine-uoc": 6,
 }
 
 
@@ -650,7 +717,7 @@ def build():
         raise ValueError("Switzerland parent counts changed: %r" % actual)
     row_ids = {item["id"] for source_rows in ROWS.values()
                for item in source_rows}
-    if set(ENGLISH_NAMES) != row_ids or len(ENGLISH_NAMES) != 76:
+    if set(ENGLISH_NAMES) != row_ids or len(ENGLISH_NAMES) != 79:
         raise ValueError("Switzerland English name coverage changed")
     return payloads
 

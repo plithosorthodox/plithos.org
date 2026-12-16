@@ -232,6 +232,24 @@
         "The Romanian-language roster lists the current venues in St. Ruprecht an der Raab, Mödling, and Spillern. The older German-language roster still carries predecessors.",
         "The Klagenfurt clergy list one shared mobile. The same source specifically assigns the first priest to Villach."
       ]
+    },
+    "additional_jurisdictions": {
+      "checked": "2026-12-16",
+      "contacts_updated": 49,
+      "jurisdictions": [
+        "Serbian Orthodox Church",
+        "Ecumenical Patriarchate",
+        "Patriarchate of Antioch",
+        "Bulgarian Orthodox Church",
+        "Moscow Patriarchate",
+        "Russian Orthodox Church Outside of Russia"
+      ],
+      "notes": [
+        "Serbian official diocesan parish rosters provide separate church and office addresses. The visitor address remains the church when an office is elsewhere. Filial venues use the clergy contact listed for their serving parish.",
+        "The current Metropolis roster gives the Church of Saint Erentrudis in Salzburg as the venue for the Ukrainian-speaking Resurrection parish.",
+        "The Vienna Bulgarian parish bulletin and local church sources give Dunklergasse, with an r, as the visitor address. The chapel in Klagbaumgasse has its own site and contact.",
+        "The official UOC report confirms the Vienna and Maria Ellend bodies. Regular visitor addresses and direct public role contacts were not confirmed."
+      ]
     }
   }
 }

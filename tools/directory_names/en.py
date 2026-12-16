@@ -4296,3 +4296,28 @@ SEATS.update({place: place for place in (
     "Zwierki",
     "Łaźnie",
 )})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Bern",
+    "Biel/Bienne",
+    "Bojanci",
+    "Chambésy",
+    "Debrecen",
+    "Fribourg",
+    "Grábóc",
+    "Lausanne",
+    "Lucerne",
+    "Maribor",
+    "Miliči",
+    "Nova Gorica",
+    "Ráckeve",
+    "Szeged",
+    "Thun",
+    "Wallisellen",
+)})
+
+# Verified Central European locality spellings.
+SEATS.update({place: place for place in (
+    "Rakičan",
+)})

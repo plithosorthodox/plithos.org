@@ -11,6 +11,7 @@ listed bodies at shared addresses. It does not decide property claims.
 import argparse
 import json
 import sys
+from pathlib import Path
 
 
 CHECKED = "2026-11-15"
@@ -295,6 +296,8 @@ EP_SPECS = [
      "A Legszentebb Istenszülő Szűz Mária Örömhírvétele Ukrán Ortodox Közösség", "Community", None),
     ("beloiannisz-demetrios", "St Demetrios and Sts Constantine and Helena Greek Orthodox Church in Beloiannisz",
      "Szent Demeter, Szent Konstantin és Szent Ilona görögkeleti templom", "Church", ["Szent Konstantin park 1", "2455 Beloiannisz, Hungary"]),
+    ("alfold-parish-group", "Great Plain Greek Orthodox Parish Group",
+     "Alföldi Görögkeleti Parochia", "Parish Group", None),
     ("szentes-nicholas", "St Nicholas Greek Orthodox Church in Szentes",
      "Szent Miklós Görögkeleti Egyházközség", "Church", ["Kossuth Lajos utca 4", "6600 Szentes, Hungary"]),
     ("kecskemet-trinity", "Holy Trinity Greek Orthodox Church in Kecskemét",
@@ -303,8 +306,6 @@ EP_SPECS = [
      "Szent György görögkeleti templom", "Church", ["Horváth Ferenc utca 2", "5300 Karcag, Hungary"]),
     ("szigetszentmiklos-nicholas", "St Nicholas Greek Orthodox Parish in Szigetszentmiklós",
      "Szent Miklós Görögkeleti Egyházközség", "Parish", ["Eklézsia utca 6", "2310 Szigetszentmiklós, Hungary"]),
-    ("alfold-parish-group", "Great Plain Greek Orthodox Parish Group",
-     "Alföldi Görögkeleti Parochia", "Parish Group", None),
 ]
 
 EP_ROWS = rows_from_specs("ep-austria", EP_MAP, "ep", EP_SPECS)
@@ -414,13 +415,243 @@ ROWS = {
 }
 
 EXPECTED = {
-    "bg-western-central-europe": 3,
-    "ep-austria": 11,
-    "ro-hungary": 22,
+    "bg-western-central-europe": 4,
+    "ep-austria": 12,
+    "ro-hungary": 28,
     "ru-budapest-and-hungary": 11,
-    "sr-buda": 60,
+    "sr-buda": 65,
     "ukraine-uoc": 2,
 }
+
+ROWS['sr-buda'][0:0] = [
+    {
+        'id': 'hu-sr-buda-archdeanery',
+        'parent': 'sr-buda',
+        'country': 'HU',
+        'kind': 'diocese',
+        'rank': 'Archdeanery',
+        'name': 'Buda Serbian Orthodox Archdeanery',
+        'local': 'Архијерејско намесништво будимско',
+        'checked': '2026-12-16',
+        'sources': ['https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/'],
+        'seat': 'Budapest',
+        'address': ['Váci u. 66', '1056 Budapest'],
+        'phones': ['+36 30 989 6139'],
+        'emails': ['otaczoran@hotmail.com'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/'],
+    },
+    {
+        'id': 'hu-sr-mohacs-archdeanery',
+        'parent': 'sr-buda',
+        'country': 'HU',
+        'kind': 'diocese',
+        'rank': 'Archdeanery',
+        'name': 'Mohács Serbian Orthodox Archdeanery',
+        'local': 'Архијерејско намесништво мохачко',
+        'checked': '2026-12-16',
+        'sources': ['https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/'],
+        'seat': 'Szentendre',
+        'address': ['Pátriárka u. 5', '2000 Szentendre'],
+        'phones': ['+36 30 656 3855'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/'],
+    },
+    {
+        'id': 'hu-sr-szeged-archdeanery',
+        'parent': 'sr-buda',
+        'country': 'HU',
+        'kind': 'diocese',
+        'rank': 'Archdeanery',
+        'name': 'Szeged Serbian Orthodox Archdeanery',
+        'local': 'Архијерејско намесништво сегединско',
+        'checked': '2026-12-16',
+        'sources': ['https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-segedinsko/'],
+        'seat': 'Szeged',
+        'address': ['Somogyi u. 3', '6720 Szeged'],
+        'phones': ['+36 30 528 3030'],
+        'emails': ['dali_mil@yahoo.com'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-segedinsko/'],
+    },
+]
+
+ROWS['sr-buda'].extend([
+    {
+        'id': 'hu-sr-graboc-archangel-michael',
+        'parent': 'hu-sr-graboc-monastery',
+        'country': 'HU',
+        'kind': 'parish',
+        'rank': 'Church',
+        'name': 'Holy Archangel Michael Orthodox Monastery Church in Grábóc',
+        'local': 'Храм Светог Архангела Михаила',
+        'checked': '2026-12-16',
+        'sources': ['https://www.serbdiocese.hu/eparhija/manastiri/manastir-grabovac/',
+         'https://www.serbdiocese.hu/hu/egyhazmegye/kolostorok/graboc-kolostor/'],
+        'seat': 'Grábóc',
+        'address': ['Zrínyi u. 4', '7162 Grábóc'],
+    },
+    {
+        'id': 'hu-sr-rackeve-dormition-monastery-church',
+        'parent': 'hu-sr-rackeve-kovin-monastery',
+        'country': 'HU',
+        'kind': 'parish',
+        'rank': 'Church',
+        'name': 'Dormition of the Theotokos Serbian Orthodox Monastery Church in Ráckeve',
+        'local': 'Храм Успења Пресвете Богородице',
+        'checked': '2026-12-16',
+        'sources': ['https://www.serbdiocese.hu/eparhija/manastiri/manastir-srpski-kovin/',
+         'https://www.rackeve.hu/ova_dir/szerb-nagyboldogasszony-templom/',
+         'https://www.serbdiocese.hu/2026/03/22/arhijerejska-liturgija-i-rukopolozhene-u-srpskom-kovinu/'],
+        'seat': 'Ráckeve',
+        'address': ['Viola u. 1', '2300 Ráckeve'],
+    },
+])
+
+ROWS['ep-austria'][0:0] = [
+    {
+        'id': 'hu-ep-hungary-exarchate',
+        'parent': 'ep-austria',
+        'country': 'HU',
+        'kind': 'diocese',
+        'rank': 'Exarchate',
+        'name': 'Orthodox Exarchate of Hungary',
+        'local': 'Konstantinápolyi Egyetemes Patriarchátus Magyarországi Orthodox Exarchátus',
+        'checked': '2026-12-16',
+        'sources': ['https://patriarchatus.hu/exarchatus/konstantinapolyi-egyetemes-patriarchatus-magyarorszagi-orthodox-exarchatusa/',
+         'https://patriarchatus.hu/szervezeti-felepitesunk-elerhetosegeink/',
+         'https://kormany.hu/application/documents/db2f53f5-39bd-4d29-9e89-16d3804c7dc7/download#page=36'],
+        'seat': 'Budapest',
+        'address': ['Váci utca 55, I. em. 1', '1056 Budapest'],
+        'site': 'https://patriarchatus.hu/',
+        'phones': ['+36 1 317 9230'],
+        'emails': ['exarchatus@patriarchatus.hu'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://patriarchatus.hu/exarchatus/konstantinapolyi-egyetemes-patriarchatus-magyarorszagi-orthodox-exarchatusa/'],
+    },
+]
+
+ROWS['bg-western-central-europe'][0:0] = [
+    {
+        'id': 'hu-bg-hungary-church-community',
+        'parent': 'bg-western-central-europe',
+        'country': 'HU',
+        'kind': 'parish',
+        'rank': 'Church Community',
+        'name': 'Bulgarian Orthodox Church Community in Hungary',
+        'local': 'Българска православна църковна община "Св. св. Кирил и Методий" в Будапеща',
+        'checked': '2026-12-16',
+        'sources': ['https://bg-patriarshia.bg/west-eu-diocese-temples',
+         'https://kormany.hu/application/documents/db2f53f5-39bd-4d29-9e89-16d3804c7dc7/download#page=37'],
+        'seat': 'Budapest',
+        'address': ['Vágóhíd utca 15', '1097 Budapest'],
+        'phones': ['+36 30 496 4997'],
+        'emails': ['papas1983@abv.bg', 'tancho.yanchev@gmail.com'],
+        'contact_checked': '2026-12-16',
+        'contact_sources': ['https://bg-patriarshia.bg/west-eu-diocese-temples'],
+    },
+]
+
+ROWS['ro-hungary'][0:0] = [
+    {
+        'id': 'hu-ro-deanery-giula',
+        'parent': 'ro-hungary',
+        'country': 'HU',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Gyula Romanian Orthodox Deanery',
+        'local': 'Protopopiatul Giula',
+        'checked': '2026-12-16',
+        'sources': ['https://basilica.ro/sedinta-de-constituire-a-noii-adunari-eparhiale-a-episcopiei-ortodoxe-romane-din-ungaria-2/',
+         'https://basilica.ro/factbox-ortodoxia-romaneasca-in-ungaria/',
+         'https://patriarhia.ro/en/dioceses/romanian-orthodox-diocese-of-hungary/'],
+        'seat': 'Gyula',
+    },
+    {
+        'id': 'hu-ro-deanery-seghedin',
+        'parent': 'ro-hungary',
+        'country': 'HU',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Szeged Romanian Orthodox Deanery',
+        'local': 'Protopopiatul Seghedin',
+        'checked': '2026-12-16',
+        'sources': ['https://basilica.ro/sedinta-de-constituire-a-noii-adunari-eparhiale-a-episcopiei-ortodoxe-romane-din-ungaria-2/',
+         'https://basilica.ro/factbox-ortodoxia-romaneasca-in-ungaria/',
+         'https://patriarhia.ro/en/dioceses/romanian-orthodox-diocese-of-hungary/'],
+        'seat': 'Szeged',
+    },
+    {
+        'id': 'hu-ro-deanery-budapesta',
+        'parent': 'ro-hungary',
+        'country': 'HU',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Budapest Romanian Orthodox Deanery',
+        'local': 'Protopopiatul Budapesta',
+        'checked': '2026-12-16',
+        'sources': ['https://basilica.ro/sedinta-de-constituire-a-noii-adunari-eparhiale-a-episcopiei-ortodoxe-romane-din-ungaria-2/',
+         'https://basilica.ro/factbox-ortodoxia-romaneasca-in-ungaria/',
+         'https://patriarhia.ro/en/dioceses/romanian-orthodox-diocese-of-hungary/'],
+        'seat': 'Budapest',
+    },
+    {
+        'id': 'hu-ro-deanery-dobritan',
+        'parent': 'ro-hungary',
+        'country': 'HU',
+        'kind': 'diocese',
+        'rank': 'Deanery',
+        'name': 'Debrecen Romanian Orthodox Deanery',
+        'local': 'Protopopiatul Dobrițân',
+        'checked': '2026-12-16',
+        'sources': ['https://basilica.ro/sedinta-de-constituire-a-noii-adunari-eparhiale-a-episcopiei-ortodoxe-romane-din-ungaria-2/',
+         'https://basilica.ro/factbox-ortodoxia-romaneasca-in-ungaria/',
+         'https://patriarhia.ro/en/dioceses/romanian-orthodox-diocese-of-hungary/'],
+        'seat': 'Debrecen',
+    },
+]
+
+ROWS['ro-hungary'].extend([
+    {
+        'id': 'hu-ro-gyula-episcopal-chapel',
+        'parent': 'ro-hungary',
+        'country': 'HU',
+        'kind': 'parish',
+        'rank': 'Episcopal Chapel',
+        'name': 'Romanian Orthodox Episcopal Chapel in Gyula',
+        'local': 'Paraclisul Episcopal din Giula',
+        'checked': '2026-12-16',
+        'sources': ['https://arhiva.basilica.ro/hramul-paraclisului-episcopal-din-giula/',
+         'https://ziarullumina.ro/2026/1/pagina-26',
+         'https://ziarullumina.ro/actualitate-religioasa/stiri/intalnire-oficiala-la-giula-si-manifestare-culturala-la-seghedin-in-ungaria-196636.html'],
+        'seat': 'Gyula',
+        'address': ['Szent Miklós park 2', '5700 Gyula'],
+    },
+    {
+        'id': 'hu-ro-gyula-eparchial-convent',
+        'parent': 'ro-hungary',
+        'country': 'HU',
+        'kind': 'monastery',
+        'rank': 'Monastery',
+        'name': 'Romanian Orthodox Convent at the Diocesan Centre in Gyula',
+        'local': 'Așezământul monahal de maici de la Centrul Eparhial din Giula',
+        'checked': '2026-12-16',
+        'sources': ['https://basilica.ro/factbox-ortodoxia-romaneasca-in-ungaria/',
+         'https://ziarullumina.ro/2026/1/pagina-26',
+         'https://patriarhia.ro/en/dioceses/romanian-orthodox-diocese-of-hungary/'],
+        'seat': 'Gyula',
+        'address': ['Szent Miklós park 2', '5700 Gyula'],
+    },
+])
+
+CONTACT_REVIEW = json.loads(Path(__file__).with_name(
+    "directory_hungary_contacts.json").read_text(encoding="utf-8"))
+_contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
+if CONTACT_REVIEW.keys() - _contact_rows.keys():
+    raise ValueError("Hungary contact review references unknown locations")
+for _id, _update in CONTACT_REVIEW.items():
+    _contact_rows[_id].update(_update)
+
 
 ENGLISH_NAMES = {
     item["id"]: item["name"]
@@ -452,18 +683,20 @@ def build():
     seen = set(ROWS)
     for parent, source_rows in ROWS.items():
         rows = []
+        branch_seen = {parent}
         for source in source_rows:
             item = clean(source)
             row_id = item.get("id")
             if not row_id or row_id in seen:
                 raise ValueError("duplicate or missing id: %s" % row_id)
-            if item.get("parent") != parent:
+            if item.get("parent") not in branch_seen:
                 raise ValueError("%s has wrong parent" % row_id)
-            if item.get("kind") not in {"parish", "monastery"}:
+            if item.get("kind") not in {"diocese", "parish", "monastery"}:
                 raise ValueError("%s has unsupported kind" % row_id)
             if not item.get("local"):
                 raise ValueError("%s has no local name" % row_id)
             seen.add(row_id)
+            branch_seen.add(row_id)
             rows.append(item)
         payloads[parent] = {
             "v": 1,
@@ -493,7 +726,8 @@ def main():
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
         return 0
-    print("Hungary: 109 verified bodies across 6 canonical parents")
+    total = sum(len(payload["rows"]) for payload in payloads.values())
+    print(f"Hungary: {total} verified bodies across {len(payloads)} canonical parents")
     return 0
 
 

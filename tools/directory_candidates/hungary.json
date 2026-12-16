@@ -185,5 +185,97 @@
         "https://www.oca.org/parishes"
       ]
     }
-  ]
+  ],
+  "current_parish_review": {
+    "hungary-national": {
+      "v": 1,
+      "country": "HU",
+      "checked": "2026-12-16",
+      "baseline_site_rows": 109,
+      "existing_updates": 91,
+      "public_role_contact_updates": 77,
+      "new_rows": 13,
+      "nested_parents": [
+        "hu-sr-buda-archdeanery",
+        "hu-sr-szentendre-dormition-cathedral",
+        "hu-sr-mohacs-archdeanery",
+        "hu-sr-mohacs-trinity",
+        "hu-sr-szeged-archdeanery",
+        "hu-sr-hodmezovasarhely-nativity",
+        "hu-ep-hungary-exarchate",
+        "hu-ep-alfold-parish-group",
+        "hu-bg-hungary-church-community",
+        "hu-ro-deanery-budapesta",
+        "hu-ro-deanery-giula",
+        "sr-buda",
+        "hu-sr-graboc-monastery",
+        "hu-sr-rackeve-kovin-monastery",
+        "ep-austria",
+        "bg-western-central-europe",
+        "ro-hungary"
+      ],
+      "scope": "All six currently published canonical jurisdictions in Hungary. Georgian, OCU, Russian diaspora, Macedonian and other potential additional jurisdictions screened separately.",
+      "primary_sources": [
+        "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-budimsko/",
+        "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnistvo-mohacko/",
+        "https://www.serbdiocese.hu/eparhija/parohije/arhijerejsko-namesnishtvo-segedinsko/",
+        "https://www.serbdiocese.hu/eparhija/manastiri/manastir-srpski-kovin/",
+        "https://www.serbdiocese.hu/eparhija/manastiri/manastir-grabovac/",
+        "https://patriarchatus.hu/szervezeti-felepitesunk-elerhetosegeink/",
+        "https://magyarortodox.com/templomaink/",
+        "https://magyarortodox.com/elhelyezkedes/",
+        "https://bg-patriarshia.bg/west-eu-diocese-temples",
+        "https://basilica.ro/sedinta-de-constituire-a-noii-adunari-eparhiale-a-episcopiei-ortodoxe-romane-din-ungaria-2/",
+        "https://basilica.ro/factbox-ortodoxia-romaneasca-in-ungaria/",
+        "https://patriarhia.ro/en/dioceses/romanian-orthodox-diocese-of-hungary/",
+        "https://kormany.hu/application/documents/db2f53f5-39bd-4d29-9e89-16d3804c7dc7/download#page=37",
+        "https://t.me/parafia_upc_budapest/1938"
+      ],
+      "audit_notes": {
+        "Romania": "Four named deaneries, a diocesan-centre women's convent and its distinct active episcopal chapel. The 2014 named formal changes corroborate Kétegyháza and Pusztaottlaka under Gyula. Lőkösháza, Medgyesegyháza and Újkígyós have an old official link but current worship and separately functioning local body were not independently confirmed. Békés episcopal chapel is the existing Nativity church, so update its rank rather than creating a duplicate. The 2012 chapel report names the Three Hierarchs and a 2016 service report uses Protection of the Theotokos and Saint Silouan. Current references say simply Paraclisul Episcopal, which is used until a current dedication is clearer.",
+        "Serbia": "Three current archdeaneries. Parish role contacts link named clergy to each assigned body. For Lippó, Magyarbóly and Majs the same official district source gives assigned priest and matching contact under other assigned villages. For Medina the current contact is reused through the Buda official district roster. Cemetery chapel contacts and noncathedral Szentendre contacts are not inferred. Budakalász church address is Petőfi tér 7; Kálvária u. 4 is the contact/registered office. Municipal Ráckeve and diocesan Grábóc sources identify separate monastery churches; both add a proper descendant below the monastery.",
+        "Exarchate": "Hungarian Exarchate registered under the Ecumenical Patriarchate in Austria; retaining it as a child of ep-austria. Official 2025 chapel page gives Piroska number 18. Keep the map's Three Hierarchs palace address pending clarification of old renovation/temporary Actor Hotel detail. The Budapest Ukrainian Annunciation community is identifiably Constantinopolitan under the Hungarian legal register. Its worship-site details still need reliable source linkage.",
+        "Russia": "Current diocesan directory gives direct church phones and links to eleven own official homepages. All eleven were rechecked with HTTPS returning 200 and matching title. Property claims at Petőfi tér 2 stay separate.",
+        "Bulgaria": "Hungarian Bulgarian Church community is nationally registered and the Bulgarian patriarchal roster groups its three named venues. Municipality establishes Bulgarian Orthodox Pécs exact address and local phone. Budapest primary contact explicitly serves its cathedral.",
+        "Ukraine": "UOC Saint Stephen current parish channel documents Podmaniczky utca 31, Budapest, from November–December 2026; Budaörs was its original venue. The official UOC assigned role phones remain the best available published parish contact. Rajka is retained with diocese verified city-only venue. Do not confuse these UOC bodies with the Ecumenical Patriarchate community.",
+        "Other": "A Ukrainian directory's OCU wording is contradicted by its own reference to Constantinople and by national registration of the existing parish. No distinct OCU or Georgian body verified. No separate Macedonian, ROCOR, Russian-tradition archdiocese, Antiochian or other national jurisdiction found in the canonical published rosters checked."
+      },
+      "candidate_holds": [
+        {
+          "name": "Lőkösháza Romanian Orthodox filial",
+          "source": "https://basilica.ro/sedinta-de-constituire-a-noii-adunari-eparhiale-a-episcopiei-ortodoxe-romane-din-ungaria-2/",
+          "reason": "Official 2014 filial assignment to Kétegyháza. A 2016 local report concerns a community concert. Current Orthodox worship location or recurring services not verified."
+        },
+        {
+          "name": "Medgyesegyháza and Újkígyós Romanian Orthodox filials",
+          "source": "https://basilica.ro/sedinta-de-constituire-a-noii-adunari-eparhiale-a-episcopiei-ortodoxe-romane-din-ungaria-2/",
+          "reason": "Official 2014 filial relationships under Pusztaottlaka. No current independently verified worship sites."
+        },
+        {
+          "name": "Grábóc St Tryphon monastery chapel",
+          "source": "https://www.serbdiocese.hu/hu/egyhazmegye/kolostorok/graboc-kolostor/",
+          "reason": "Officially named chapel. No distinct current service or access confirmation. Two churches at this site are not assumed."
+        },
+        {
+          "name": "Budaörs Csulits Chapel",
+          "source": "https://vzcz.church.ua/2024/01/05/v-budapeshti-ta-dortmundi-pochali-diyati-novi-parafiji-upc/",
+          "reason": "Original UOC address superseded by current Budapest service location; independent ongoing worship there unconfirmed."
+        },
+        {
+          "name": "Possible Romanian parish in Debrecen",
+          "source": "https://kormany.hu/application/documents/db2f53f5-39bd-4d29-9e89-16d3804c7dc7/download#page=38",
+          "reason": "Debrecen deanery documented. Its registered AGAPIS service on Rákóczi u. 62 is a social-service body; worship at that address unverified."
+        }
+      ],
+      "monastic_bodies_reconciled": {
+        "source": "https://www.noutati-ortodoxe.ro/ps-siluan-prezinta-comunitatea-romaneasca-din-ungaria-la-trecut-prezent-i-viitor-simpozion-international-teologie_l75596_p0.html",
+        "bodies": [
+          "Gyula Eparchial Centre",
+          "Budapest Saint John Monastic Establishment",
+          "Körösszakál Dormition Monastery",
+          "Békés Episcopal Chapel"
+        ]
+      }
+    }
+  }
 }

@@ -143,5 +143,398 @@
         "https://www.oca.org/parishes"
       ]
     }
-  ]
+  ],
+  "current_parish_review": {
+    "si-slovenia-canonical-contacts": {
+      "v": 1,
+      "country": "SI",
+      "checked": "2026-12-16",
+      "region": "Slovenia: Serbian, Romanian and Macedonian parishes and places of worship",
+      "confirmed": [
+        {
+          "id": "si-sr-bojanci-beheading-john-baptist",
+          "name": "Serbian Orthodox Church of the Beheading of Saint John the Baptist in Bojanci",
+          "local": "Храм Усековања главе Светог Јована Крститеља у Бојанцима",
+          "parent": "sr-zagreb-ljubljana",
+          "seat": "Bojanci",
+          "kind": "parish",
+          "rank": "Church",
+          "country": "SI",
+          "sources": [
+            "https://mitropolija-zagrebacka.org/svecano-proslavljena-hramovna-slava-u-bojancima-usekovanje-glave-svetog-jovana-krstitelja/",
+            "https://www.uradni-list.si/_pdf/2003/Ur/u2003081.pdf#page=85",
+            "https://www.uradni-list.si/files/RS_-2025-070-02538-OB~P001-0000.PDF#page=270"
+          ],
+          "checked": "2026-12-16",
+          "address": [
+            "Pokopališče Bojanci, občina Črnomelj",
+            "Slovenia"
+          ]
+        },
+        {
+          "id": "si-sr-milici-saints-peter-paul",
+          "name": "Saints Peter and Paul Serbian Orthodox Church in Miliči",
+          "local": "Храм Светих апостола Петра и Павла у Милићима",
+          "parent": "sr-gornji-karlovac",
+          "seat": "Miliči",
+          "kind": "parish",
+          "rank": "Church",
+          "country": "SI",
+          "sources": [
+            "https://rijeka.mfa.gov.rs/mediji/aktivnosti/obelezena-hramovna-slava-petrovdan-u-hramu-svetih-apostola-petra-i-pavla-u-selu-milici",
+            "https://javnipodatki.si/kulturna-dediscina/enota/milici-cerkev-sv-petra-in-pavla",
+            "https://www.uradni-list.si/files/RS_-2025-070-02538-OB~P001-0000.PDF#page=270"
+          ],
+          "checked": "2026-12-16",
+          "address": [
+            "Miliči, občina Črnomelj",
+            "8341 Adlešiči, Slovenia"
+          ]
+        },
+        {
+          "id": "si-mk-maribor-dormition-mother-of-god",
+          "name": "Dormition of the Mother of God Macedonian Orthodox Church Community in Maribor",
+          "local": "МПЦО Успение на Пресвета Богородица, Марибор",
+          "parent": "mk-europe",
+          "seat": "Maribor",
+          "kind": "parish",
+          "rank": "Church Community",
+          "country": "SI",
+          "sources": [
+            "https://mpee.mk/post/crkovni-opstini-na-mpc-oa-eparxija-za-evropa",
+            "https://mpcslovenija.si/crkvi/mpco-maribor",
+            "https://pirs.si/dejavnost/30670-dejavnost-verskih-organizacij/68-maribor"
+          ],
+          "checked": "2026-12-16"
+        },
+        {
+          "id": "si-mk-nova-gorica-saints-peter-paul",
+          "name": "Saints Peter and Paul Macedonian Orthodox Church Community in Nova Gorica",
+          "local": "МПЦО Свети апостоли Петар и Павле, Нова Горица",
+          "parent": "mk-europe",
+          "seat": "Nova Gorica",
+          "kind": "parish",
+          "rank": "Church Community",
+          "country": "SI",
+          "sources": [
+            "https://mpee.mk/post/crkovni-opstini-na-mpc-oa-eparxija-za-evropa",
+            "https://mpcslovenija.si/crkvi/mpco-nova-gorica",
+            "https://www.uradni-list.si/_pdf/2024/Ur/u2024081.pdf#page=442"
+          ],
+          "checked": "2026-12-16"
+        }
+      ],
+      "updates": {
+        "si-sr-koper-saint-sava": {
+          "phones": [
+            "+386 41 628 190",
+            "+386 30 359 070"
+          ],
+          "emails": [
+            "spcokoper@gmail.com",
+            "dejanmandic88@gmail.com"
+          ],
+          "contact_sources": [
+            "https://mitropolija-zagrebacka.org/kontakti/"
+          ],
+          "contact_checked": "2026-12-16"
+        },
+        "si-sr-kranj-archangel-michael": {
+          "phones": [
+            "+386 30 258 267"
+          ],
+          "emails": [
+            "obranislavtodoric@gmail.com"
+          ],
+          "contact_sources": [
+            "https://mitropolija-zagrebacka.org/kontakti/"
+          ],
+          "contact_checked": "2026-12-16"
+        },
+        "si-sr-ljubljana-cyril-methodius": {
+          "phones": [
+            "+386 70 372 386",
+            "+386 41 904 539"
+          ],
+          "emails": [
+            "ljubljanaspc@gmail.com"
+          ],
+          "contact_sources": [
+            "https://spcoljubljana.si/donacije",
+            "https://mitropolija-zagrebacka.org/kontakti/"
+          ],
+          "contact_checked": "2026-12-16"
+        },
+        "si-sr-maribor-cyril-methodius": {
+          "site": "https://spc-mb.net/",
+          "sources": [
+            "https://mitropolija-zagrebacka.org/kontakti/",
+            "https://mitropolija-zagrebacka.org/raspored-bogosluzenja/",
+            "https://spc-mb.net/"
+          ],
+          "checked": "2026-12-16",
+          "phones": [
+            "+386 31 774 394",
+            "+386 23 314 099",
+            "+386 51 312 951"
+          ],
+          "emails": [
+            "srbska.pravoslavna@siol.net",
+            "milankeba@gmail.com"
+          ],
+          "contact_sources": [
+            "https://mitropolija-zagrebacka.org/kontakti/",
+            "https://spc-mb.net/",
+            "https://spc-mb.net/obavestenje-5/"
+          ],
+          "contact_checked": "2026-12-16"
+        },
+        "si-sr-nova-gorica-holy-trinity": {
+          "phones": [
+            "+386 30 257 040"
+          ],
+          "emails": [
+            "spconova.gorica@gmail.com"
+          ],
+          "contact_sources": [
+            "https://mitropolija-zagrebacka.org/kontakti/"
+          ],
+          "contact_checked": "2026-12-16"
+        },
+        "si-sr-novo-mesto-saint-sava": {
+          "address": [
+            "Na žago 16",
+            "8351 Straža pri Novem mestu, Slovenia"
+          ],
+          "sources": [
+            "https://mitropolija-zagrebacka.org/kontakti/",
+            "https://www.uradni-list.si/files/RS_-2025-070-02538-OB~P001-0000.PDF#page=270",
+            "https://itis.siol.net/dejavnost/Verske-organizacije-in-skupnosti/Me"
+          ],
+          "checked": "2026-12-16",
+          "phones": [
+            "+386 64 252 445"
+          ],
+          "emails": [
+            "dani.nikolic@gmail.com"
+          ],
+          "contact_sources": [
+            "https://mitropolija-zagrebacka.org/kontakti/"
+          ],
+          "contact_checked": "2026-12-16"
+        },
+        "si-sr-celje-burning-relics-sava": {
+          "phones": [
+            "+386 41 778 574"
+          ],
+          "emails": [
+            "spcocelje.goran@gmail.com",
+            "veselinristic022@gmail.com"
+          ],
+          "contact_sources": [
+            "https://mitropolija-zagrebacka.org/kontakti/"
+          ],
+          "contact_checked": "2026-12-16"
+        },
+        "si-sr-postojna-protection-theotokos": {
+          "address": [
+            "Pod kolodvorom 8",
+            "6230 Postojna, Slovenia"
+          ],
+          "sources": [
+            "https://www.uradni-list.si/files/RS_-2025-070-02538-OB~P001-0000.PDF#page=270",
+            "https://pirs.si/en/company/srbska-pravoslavna-cerkvena-obcina-postojna",
+            "https://www.mojastoritev.si/hr/pravoslavna%20crkva/pravoslavna-crkva-postojna-hram-pokrova-presvete-bogorodice-pravoslavna-crkva-postojna/object_159936"
+          ],
+          "checked": "2026-12-16",
+          "phones": [
+            "+386 31 371 028"
+          ],
+          "emails": [
+            "spco.postojna@gmail.com"
+          ],
+          "contact_sources": [
+            "https://mitropolija-zagrebacka.org/kontakti/",
+            "https://yellowpages-sl.cybo.com/SI/ljubljana/pravoslavna-cerkev"
+          ],
+          "contact_checked": "2026-12-16"
+        },
+        "si-sr-kocevje-basil-ostrog": {
+          "rank": "Parish",
+          "parent": "si-sr-novo-mesto-saint-sava",
+          "sources": [
+            "https://mitropolija-zagrebacka.org/slava-parohije-u-kocevju-sveti-vasilije-ostroski/",
+            "https://mitropolija-zagrebacka.org/raspored-bogosluzenja/",
+            "https://vijestiplus.com/srbi-u-kocevju-brizno-cuvaju-svoju-tradiciju-i-obicaje/"
+          ],
+          "checked": "2026-12-16",
+          "phones": [
+            "+386 64 252 445"
+          ],
+          "emails": [
+            "dani.nikolic@gmail.com"
+          ],
+          "contact_sources": [
+            "https://mitropolija-zagrebacka.org/slava-parohije-u-kocevju-sveti-vasilije-ostroski/",
+            "https://mitropolija-zagrebacka.org/kontakti/"
+          ],
+          "contact_checked": "2026-12-16"
+        },
+        "si-sr-smartno-protection-theotokos": {
+          "parent": "si-sr-novo-mesto-saint-sava",
+          "address": [
+            "Kapela Ecce Homo na Pungrtu",
+            "1275 Šmartno pri Litiji, Slovenia"
+          ],
+          "sources": [
+            "https://mitropolija-zagrebacka.org/raspored-bogosluzenja/",
+            "https://zupniji-smartno-primskovo.rkc.si/index.php/content/display/54/predstavitev/20",
+            "https://www.smartno.si/en/meet/the-heart-of-the-municipality-smartno-pri-litiji/"
+          ],
+          "checked": "2026-12-16"
+        },
+        "si-mk-kranj-holy-trinity": {
+          "address": [
+            "Tomšičeva ulica 46",
+            "4000 Kranj, Slovenia"
+          ],
+          "sources": [
+            "https://mpee.mk/category/k-r-a-nj-2",
+            "https://mpee.mk/category/juzno-evropsko-namesnistvo-2",
+            "https://www.kranj.si/zupan-mestne-obcine-kranj-gostil-predstavnike-verskih-skupnosti"
+          ],
+          "checked": "2026-12-16",
+          "phones": [
+            "+386 40 835 663"
+          ],
+          "emails": [
+            "kranj@mpee.mk",
+            "o.mitko@mpee.mk",
+            "mpzslovenija@gmail.com"
+          ],
+          "contact_sources": [
+            "https://mpee.mk/category/k-r-a-nj-2",
+            "https://mpee.mk/category/juzno-evropsko-namesnistvo-2"
+          ],
+          "contact_checked": "2026-12-16"
+        },
+        "si-mk-ljubljana-clement-ohrid": {
+          "address": [
+            "Gornji trg 18",
+            "1000 Ljubljana, Slovenia"
+          ],
+          "sources": [
+            "https://mpee.mk/category/lj-u-b-lj-a-n-a",
+            "https://www.gov.si/teme/verske-skupnosti/register-cerkva-in-drugih-verskih-skupnosti/makedonska-pravoslavna-cerkev-v-republiki-sloveniji/",
+            "https://mpee.mk/post/donesuvanje-na-svetite-mosti-od-svetiot-gavril-velicki-vo-mpco-ljubljana-slovenija"
+          ],
+          "checked": "2026-12-16",
+          "phones": [
+            "+386 40 835 663"
+          ],
+          "emails": [
+            "ljubljana@mpee.mk",
+            "o.mitko@mpee.mk"
+          ],
+          "contact_sources": [
+            "https://mpee.mk/category/lj-u-b-lj-a-n-a",
+            "https://mpee.mk/category/juzno-evropsko-namesnistvo-2"
+          ],
+          "contact_checked": "2026-12-16"
+        },
+        "si-mk-koper-theophany": {
+          "sources": [
+            "https://mpee.mk/category/juzno-evropsko-namesnistvo-2",
+            "https://mpee.mk/post/crkovni-opstini-na-mpc-oa-eparxija-za-evropa",
+            "https://religija.mk/vladikata-pimen-gi-osveti-vodite-na-jadranskoto-more-masovna-proslava-na-voditsi-vo-kopar/"
+          ],
+          "checked": "2026-12-16",
+          "phones": [
+            "+386 64 275 905"
+          ],
+          "emails": [
+            "o.dejan@mpee.mk"
+          ],
+          "contact_sources": [
+            "https://mpee.mk/category/juzno-evropsko-namesnistvo-2"
+          ],
+          "contact_checked": "2026-12-16"
+        },
+        "si-ro-ljubljana-ascension-staniloae": {
+          "phones": [
+            "(+386) 068120572"
+          ],
+          "emails": [
+            "contact@parohiaortodoxa.si"
+          ],
+          "contact_sources": [
+            "https://parohiaortodoxa.si/contact/"
+          ],
+          "contact_checked": "2026-12-16"
+        }
+      },
+      "notes": [
+        "Bojanci and Miliči are separate communities under two different Serbian dioceses. The May 2026 Kočevje official news confirms parish rank and subordination to the Novo mesto church municipality. The official current schedule includes Šmartno in the same municipality.",
+        "The Romanian phone is preserved in the source's published international-with-local-zero format in accordance with DIRECTORY.md. It may be normalized to +386 68 120 572 by a display layer if separately approved.",
+        "The September 2026 Macedonian European diocese count explicitly lists five Slovenian communities. Its local pages name Maribor and Nova Gorica, which are corroborated by Slovenian records. These records include registered administrative addresses with no current street-level public worship proof. Those addresses are omitted from the new rows.",
+        "Postojna's historic metropolitan address was replaced with the published current street address from the state roster, recent business registry and local church map.",
+        "No new social-only links are stored as websites."
+      ],
+      "hold": [
+        {
+          "candidate": "Rakičan Serbian services",
+          "reason": "Parish website service navigation and a dated 2014 event establish an exact historic venue. Need current Orthodox schedule there."
+        },
+        {
+          "candidate": "Ravne na Koroškem host address",
+          "reason": "Current episcopal schedule confirms weekly attendance and saint name. The exact Roman Catholic host has not been independently established."
+        }
+      ]
+    },
+    "si-slovenia-worship-venues": {
+      "v": 1,
+      "country": "SI",
+      "checked": "2026-12-16",
+      "scope": "Serbian Orthodox worship venue follow-up for Kočevje, Ravne na Koroškem and Rakičan.",
+      "accepted": [
+        {
+          "id": "si-sr-kocevje-basil-ostrog",
+          "sources": [
+            "https://mitropolija-zagrebacka.org/slava-parohije-u-kocevju-sveti-vasilije-ostroski/",
+            "https://kocevje.e-obcina.si/Files/eMagazine/66/195555/Kocevska%20st.%2016%20-%20november%202016.pdf#page=21",
+            "https://javnipodatki.si/kulturna-dediscina/enota/kocevje-kapela-sv-franciska-ksaverija"
+          ],
+          "evidence": "The 2026 metropolia report names the active parish and Novo Mesto clergy. The municipal bulletin identifies the renovated chapel, and the Ministry of Culture heritage record locates it. The 2023 municipal report at https://www.kocevje.si/Files/eMagazine/66/862348/Kocevska%20st%2094%20WEB.pdf#page=13 confirms Reška cesta opposite Tuš. No sourced street number."
+        },
+        {
+          "id": "si-sr-ravne-cosmas-damian",
+          "sources": [
+            "https://mitropolija-zagrebacka.org/raspored-bogosluzenja/",
+            "https://spc-mb.net/mitropolit-u-koruskoj/",
+            "https://www.zupnija-cemsenik.si/cerkev/cerkev-sv-antona-puscavnika/"
+          ],
+          "evidence": "Current metropolia schedule lists Sunday worship. The Maribor Orthodox parish describes borrowing the Catholic Church of Saint Anthony, and the location listing supplies Janeče and 2390. The Catholic owner identifies Saint Anthony the Hermit at https://www.tilci.si/o-nas/cerkve/sv-anton.html; its footer contact belongs to the Catholic parish office."
+        },
+        {
+          "id": "si-sr-rakican-mother-of-god-chapel",
+          "sources": [
+            "https://spc-mb.net/bogosluzenja/murska-sobota/",
+            "https://www.skofija-sobota.si/?id_novice=4696",
+            "https://www.sv-nikolaj.org/obseg/"
+          ],
+          "evidence": "Live Serbian parish service navigation points to a dedicated Rakičan liturgy page with Cvetkova 13, corroborated by the Catholic diocese and local Catholic parish building roster. The parish roster separates this Marian chapel from the palace chapel. The posted calendar on the Serbian parish page is dated, so no current cadence was inferred."
+        }
+      ],
+      "held": [
+        {
+          "name": "Ljubljana Serbian deanery",
+          "reason": "Metropolia documents the deanery and its public phone and email. Current Slovenia builder accepts parish and monastery rows only. Package deanery separately once parish parent migration can be validated.",
+          "sources": [
+            "https://mitropolija-zagrebacka.org/kontakti/",
+            "https://m.pravenc.ru/text/2875387.html"
+          ]
+        }
+      ]
+    }
+  }
 }
