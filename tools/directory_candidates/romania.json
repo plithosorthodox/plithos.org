@@ -5,10 +5,10 @@
   "policy": "Only current named bodies supported by competent first-party church sources are published. Count-only remainders, inaccessible rosters, construction projects, stale aggregate conflicts, inferred parentage, and unresolved physical-site duplicates remain here.",
   "name_language_note": "Exact official local source names are preserved where the competent Church does not publish a reliable English form. English rendering of those names is a separate editorial task and was not inferred during discovery.",
   "published_summary": {
-    "module_rows": 8373,
+    "module_rows": 8392,
     "directory_spine_parent_rows": 1,
-    "verified_body_rows": 8373,
-    "romanian_patriarchate_domestic_rows": 8319,
+    "verified_body_rows": 8392,
+    "romanian_patriarchate_domestic_rows": 8338,
     "ukrainian_vicariate_rows": 34,
     "serbian_eparchy_of_timisoara_rows": 20,
     "row_counts_by_parent": {
@@ -29,7 +29,7 @@
       "ro-caransebes": 232,
       "ro-cluj": 35,
       "ro-craiova": 31,
-      "ro-buzau": 33,
+      "ro-buzau": 52,
       "ro-slobozia": 358,
       "ro-roman": 41,
       "ro-husi": 12,
@@ -660,5 +660,10 @@
       "https://arhiepiscopiabzvn.ro/cinci-copii-au-primit-sprijin-prin-implicarea-protoieriei-ramnicu-sarat-si-a-unor-oameni-generosi.html",
       "https://arhiepiscopiabzvn.ro/momentul-istoric-din-1859-sarbatorit-in-orasul-unirii.html"
     ]
+  },
+  "current_buzau_vrancea_venues": {
+    "checked": "2026-12-16",
+    "rows": 19,
+    "method": "Exact current diocesan service records establish these places of worship. Municipal records provide street addresses where available. Several churches stay directly under the archdiocese where a current deanery could not be established. The two Buzău cathedrals and the cathedral and its separate consecrated lower church in Râmnicu Sărat are distinct."
   }
 }

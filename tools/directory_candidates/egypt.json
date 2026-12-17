@@ -6,11 +6,12 @@
   "published_summary": {
     "alexandria": 30,
     "ax-pelusium": 4,
-    "sinai": 6,
+    "sinai": 10,
     "ru-north-africa": 5,
-    "new_subordinate_bodies": 46,
+    "new_subordinate_bodies": 54,
     "canonical_jurisdictions_represented": 3,
-    "ax-leontopolis": 1
+    "ax-leontopolis": 2,
+    "ax-ermoupolis": 3
   },
   "candidates": [
     {
@@ -30,8 +31,8 @@
       "parent": "ax-ermoupolis",
       "country": "EG",
       "name": "Church of the Presentation of the Lord in Tanta",
-      "status": "hold until current body and worship status are confirmed by the competent archdiocese",
-      "reason": "An official 2020 patriarchal report records the opening of the historic church. The current Archdiocese of Ermoupolis page does not publish a current worship-body roster, so the older opening report is not treated as current directory proof by itself.",
+      "status": "Published following documented consecration and current service.",
+      "reason": "The 2026 reconsecration verifies current worship. The 2020 reopening is retained as historical evidence.",
       "sources": [
         "https://www.patriarchateofalexandria.com/o-patriarchis-alechandreias-ston-istoriko-iero-nao-tis-ypapantis-sti-tanta/?print=print",
         "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-ermoypoleos/"
@@ -441,5 +442,178 @@
       "https://www.almasryalyoum.com/news/details/3027761"
     ],
     "decision": "The current jurisdiction page and enthronement record both place Ismailia and its cathedral under Leontopolis. The ceremony by the bishop of Pelusium was a delegated service and does not change the site's parent."
+  },
+  "eg_sinai_central_worship": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "scope": "Church of Sinai, central monastery and Cairo dependency",
+    "notes": [
+      {
+        "id": "eg-sinai-saint-catherine-monastery",
+        "sources": [
+          "https://en.jerusalem-patriarchate.info/announcements/statement-regarding-the-enthronement-of-his-eminence-archbishop-symeon-of-sinai-pharan-and-raitho/",
+          "https://www.sinaimonastery.com/st-catherine/index.php/en/description/the-monastery",
+          "https://egymonuments.gov.eg/archaeological-sites/saint-catherine-s-monastery/",
+          "https://www.sinaimonastery.com/st-catherine/index.php/en/the-pilgrimage/contact-the-monastery",
+          "https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=188"
+        ],
+        "note": "Current governing authority and distinct physical Mother Monastery. Existing Church of Sinai row is autonomous jurisdiction and correspondence address at the Cairo dependency, so physical monastery is represented separately with exact functioning complex and own site. Secretariat from monastery's own page. The Jerusalem Patriarchate yearbook lists three South Sinai monastery voice lines. Monastery own site lists other local numbers as fax, excluded."
+      },
+      {
+        "id": "eg-sinai-transfiguration-basilica",
+        "sources": [
+          "https://www.sinaimonastery.com/st-catherine/index.php/en/description/the-monastery",
+          "https://english.ahram.org.eg/NewsContent/1/1238/585509/Egypt/Tourism/International-pilgrims-travel-to-Egypt%E2%80%99s-South-Sin.aspx",
+          "https://www.orthodoxtimes.gr/episkepsi-tou-mitropoliti-veroias-sto-patriarcheio-alexandreias-kai-to-sina/"
+        ],
+        "note": "Main worship building inside monastery, with exact Transfiguration dedication and December 2026 recurring event. Distinct from nearby Burning Bush Chapel."
+      },
+      {
+        "id": "eg-sinai-burning-bush-chapel",
+        "sources": [
+          "https://www.sinaimonastery.com/index.php/en/description/the-monastery/holy-bush",
+          "https://www.sinaimonastery.com/st-catherine/index.php/en/description/the-monastery",
+          "https://english.ahram.org.eg/NewsContent/1/1238/585509/Egypt/Tourism/International-pilgrims-travel-to-Egypt%E2%80%99s-South-Sin.aspx"
+        ],
+        "note": "First-party exact regular use text identifies Saturday Divine Liturgy in this chapel behind the basilica."
+      },
+      {
+        "id": "eg-sinai-holy-summit-trinity-chapel",
+        "sources": [
+          "https://www.sinaimonastery.com/st-catherine/index.php/en/description/mount-horeb/holy-summit",
+          "https://www.orthodoxtimes.gr/episkepsi-tou-mitropoliti-veroias-sto-patriarcheio-alexandreias-kai-to-sina/",
+          "https://www.hcg.gr/el/epikairothta/episkepsh-sto-oros-sina/"
+        ],
+        "note": "First-party monastery page gives Holy Trinity dedication, current frequent use, and separate building at the summit. October 2026 report corroborates a Divine Liturgy there."
+      },
+      {
+        "ids": [
+          "eg-sinai-cairo-dependency",
+          "eg-sinai-cairo-catherine-chapel"
+        ],
+        "sources": [
+          "https://www.sinaimonastery.com/st-catherine/index.php/en/description/shrines-dependencies/cairo-dependency",
+          "https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=188",
+          "https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/"
+        ],
+        "note": "Monastery explains the Cairo premises and location at Midan el-Daher and the Patriarchate 2026 yearbook identifies street number 18. Alexandria authority lists the Sinai chapel Cairo phone separately from the South Sinai monastery contact."
+      }
+    ],
+    "held": [
+      {
+        "names": [
+          "Holy Forty Martyrs",
+          "Saints Cosmas and Damian",
+          "Holy Apostles at Ramba",
+          "Entry of the Theotokos at Bostani"
+        ],
+        "source": "https://www.sinaimonastery.com/st-catherine/index.php/en/description/shrines-dependencies",
+        "note": "Reliable first-party historical identifications confirmed, but source does not individually distinguish present pastoral use from former dependencies. Current legal/property discussions were not used as worship evidence."
+      },
+      {
+        "names": [
+          "Saints Elisha and Elijah at the Horeb basin",
+          "Saint Mary of Egypt",
+          "Saints Galakteon and Episteme"
+        ],
+        "source": "https://www.sinaimonastery.com/st-catherine/index.php/en/description",
+        "note": "Exact sites described by the Monastery. No clear record located for recurring current use at these additional venues."
+      }
+    ]
+  },
+  "eg_ax_tanta_leontopolis_venues": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "scope": "Two Alexandrian dioceses: Ermoupolis and Leontopolis",
+    "notes": [
+      {
+        "id": "eg-ax-tanta-presentation",
+        "sources": [
+          "https://www.patriarchateofalexandria.com/me-lamprotita-ta-thyranoixia-toy-i-n-tis-ypapantis-stin-tanta/",
+          "https://www.albawabhnews.com/5380623",
+          "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-ermoypoleos/"
+        ],
+        "note": "The July 2026 first-party article confirms the completed renovation and reconsecration under Ermoupolis, resolving the earlier candidate hold. Tanta administrative seat confirmed. The post-office mailing address on the diocese listing is in Cairo and not the venue."
+      },
+      {
+        "id": "eg-ax-tanta-saint-george",
+        "sources": [
+          "https://www.albawabhnews.com/5183454",
+          "https://www.dostor.org/5589812",
+          "https://www.dostor.org/4987376"
+        ],
+        "note": "A second actual Eastern Orthodox church, explicitly separate from Presentation despite one priest assigned. Recurring 2025 services and 2026 description confirm. Do not confuse it with the Coptic Orthodox Cathedral of Saint George."
+      },
+      {
+        "id": "eg-ax-tanta-saint-nicholas-cemetery",
+        "sources": [
+          "https://josephzeitoun.com/%D9%86%D8%A8%D8%B0%D8%A9-%D8%B9%D9%86-%D8%A5%D8%A8%D8%B1%D8%B4%D9%8A%D8%A9-%D8%A5%D8%B1%D9%85%D9%88%D8%A8%D9%88%D9%84%D9%8A%D8%B3-%D9%88%D8%AA%D9%88%D8%A7%D8%A8%D8%B9%D9%87%D8%A7-%D8%A8%D8%B7/",
+          "https://www.wataninet.com/2021/11/%D8%A7%D9%84%D9%85%D8%B7%D8%B1%D8%A7%D9%86-%D9%86%D9%82%D9%88%D9%84%D8%A7-%D9%8A%D8%AA%D8%B1%D8%A3%D8%B3-%D9%82%D8%AF%D8%A7%D8%B3-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3-%D9%86%D9%8A/",
+          "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-ermoypoleos/"
+        ],
+        "note": "An exact list provided by the sitting Metropolitan and republished by church historian Joseph Zeitoun names the currently listed Arabic Orthodox cemetery church. Egyptian reporting quotes the same Metropolitan confirming patronal Divine Liturgy at the exact church."
+      },
+      {
+        "id": "eg-ax-suez-catherine",
+        "sources": [
+          "https://www.patriarchateofalexandria.com/thyranoixia-toy-i-n-agias-aikaterinis-soyez-apo-ton-patriarchi-alexandreias/?lang=en",
+          "https://www.almasryalyoum.com/news/details/2751297",
+          "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-leontopoleos/"
+        ],
+        "note": "Confirmed 2022 inauguration and patriarchal worship after restoration, not merely restoration intent. Suez jurisdiction current and exact local street public. More recent parish service reporting not found."
+      },
+      {
+        "id": "eg-ax-ismailia-saint-menas",
+        "status": "Already assigned to current integration release under ax-leontopolis",
+        "sources": [
+          "https://www.patriarchateofalexandria.com/enthronisi-toy-sev-mitropolitoy-leontopoleos-k-gavriil-apo-tin-athm/",
+          "https://ekkairo.org/2024/11/16/%CF%80%CE%B1%CE%BD%CE%B7%CE%B3%CF%85%CF%81%CE%B9%CE%BA%CF%8C%CF%82-%CE%B5%CE%BF%CF%81%CF%84%CE%B1%CF%83%CE%BC%CF%8C%CF%82-%CF%84%CE%B7%CF%82-%CE%BC%CE%BD%CE%AE%CE%BC%CE%B7%CF%82-%CF%84%CE%BF%CF%85-2/",
+          "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-leontopoleos/"
+        ],
+        "note": "Exact canonical cathedral and current area. Parent integration handles this ID independently, omitted from ready rows to avoid duplication."
+      },
+      {
+        "ids": [
+          "ax-ermoupolis",
+          "ax-leontopolis"
+        ],
+        "sources": [
+          "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-ermoypoleos/",
+          "https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-kentrikes-ypiresies/",
+          "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-leontopoleos/"
+        ],
+        "note": "Two first-party landlines and office emails. Undersized historical mobile forms omitted. Ermoupolis's Cairo landline is independently repeated in updated 2026 Patriarchate central public contacts."
+      }
+    ],
+    "held": [
+      {
+        "names": [
+          "Dormition Church in the Greek Cemetery, Tanta",
+          "Saint George in El-Mahalla El-Kubra",
+          "Saint George in Kafr El-Zayat",
+          "Saint Spyridon in Shibin El-Kom",
+          "Saints Constantine and Helen in Damanhur"
+        ],
+        "sources": [
+          "https://josephzeitoun.com/%D9%86%D8%A8%D8%B0%D8%A9-%D8%B9%D9%86-%D8%A5%D8%A8%D8%B1%D8%B4%D9%8A%D8%A9-%D8%A5%D8%B1%D9%85%D9%88%D8%A8%D9%88%D9%84%D9%8A%D8%B3-%D9%88%D8%AA%D9%88%D8%A7%D8%A8%D8%B9%D9%87%D8%A7-%D8%A8%D8%B7/"
+        ],
+        "note": "Listed in the local historical overview attributed to the current metropolitan. Some have transferred, and a place-by-place authority and worship check is required before publication."
+      },
+      {
+        "name": "Saint Nicholas in Benha",
+        "sources": [
+          "https://josephzeitoun.com/%D9%86%D8%A8%D8%B0%D8%A9-%D8%B9%D9%86-%D8%A5%D8%A8%D8%B1%D8%B4%D9%8A%D8%A9-%D8%A5%D8%B1%D9%85%D9%88%D8%A8%D9%88%D9%84%D9%8A%D8%B3-%D9%88%D8%AA%D9%88%D8%A7%D8%A8%D8%B9%D9%87%D8%A7-%D8%A8%D8%B7/",
+          "https://www.vetogate.com/5083364"
+        ],
+        "note": "Exact Greek-origin building transferred to the Coptic Orthodox Church in 1980, outside requested scope."
+      },
+      {
+        "name": "Holy Family in Tanta",
+        "sources": [
+          "https://www.dostor.org/5589812"
+        ],
+        "note": "Headline says Holy Family while precise body names diocesan offices, Saint George and Presentation. Still lacks exact proof of separate Greek Orthodox Holy Family worship site."
+      }
+    ]
   }
 }

@@ -13,11 +13,11 @@
     "sr-dabar-bosna": 153,
     "sr-milesevo": 26,
     "sr-montenegro-littoral": 202,
-    "sr-zahumlje-herzegovina": 217,
+    "sr-zahumlje-herzegovina": 245,
     "sr-zvornik-tuzla": 627,
-    "BA": 1541,
+    "BA": 1569,
     "ME": 346,
-    "total": 1887,
+    "total": 1915,
     "sr-bosnia-military-chaplaincy": 3
   },
   "candidates": [
@@ -8240,5 +8240,610 @@
       ]
     ]
   },
-  "military_chaplaincy_directory_parent": "sr-bosnia-military-chaplaincy"
+  "military_chaplaincy_directory_parent": "sr-bosnia-military-chaplaincy",
+  "ba_zahumlje_popovo_polje": {
+    "country": "BA",
+    "checked": "2026-12-16",
+    "scope": "Standing church buildings in Popovo Polje and neighboring Ravno villages, independently checked against the current directory",
+    "findings": [
+      "The Ljubinje parish's Orašje Popovo church is distinct from Saint Thecla Church of Third Trebinje Parish in Orašje on Zupci. The nearby inter-entity municipal boundary remains disputed, so the venue uses its exact village and historic valley in the address.",
+      "The 2017 national gazette decree places both Saint Nicholas and Nativity of Saint John churches at the same Orthodox cemetery, parcel 1724, k.o. Poljice Popovo. The separate Andrew church is in Poljice (Dživarsko).",
+      "Current Drijenjani reporting confirms the standing church and its continuity with the specific cemetery heritage entry. The Dabar-Bosnia metropolitanate confirms consecration of Saint Barbara church in Strujići and a March 2026 public funeral notice confirms recent worship there.",
+      "Veličani's church and memorial chapel are separate buildings. Liturgy continued in the chapel in 2023 during renovation of the church and in 2025. Exact local parish assignment remains uncertain, so both have the current deanery as parent.",
+      "The Diocese explicitly names Third Trebinje Parish priest Boris Banduka as the responsible parish priest in Šćenica in 2018 and 2019. The 2023 account names Fifth Parish priest Velimir Kovač as concelebrant without explicitly calling him the responsible local priest. The current local assignment was not independently resolved, so the venue has the deanery as parent. Taleža and Đedići are explicitly assigned to Boris Banduka and carry his current public parish contacts."
+    ],
+    "held": [
+      {
+        "site": "Dračevo (Popovo Polje)",
+        "reason": "Current worship proven in a village church. The heritage inventory gives Nativity of the Theotokos and the current parish community calls Transfiguration the site's patronal feast. Need determine if one building with two feasts or two distinct buildings before choosing title."
+      },
+      {
+        "site": "Ravno Pentecost",
+        "reason": "Historical and modern place references exist, but current building and consecrated worship status need firmer evidence."
+      }
+    ],
+    "rows": [
+      {
+        "id": "ba-sr-zah-church-orasje-popovo-beheading-john",
+        "parent": "ba-sr-zah-parish-ljubinje",
+        "seat": "Orašje Popovo, Popovo Polje",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/usekovanja-glave-sv-jovana-krstitelja-slava-crkve-u-orasju-popovo-polje/",
+          "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-orasju/",
+          "https://trebinjelive.info/2024/09/03/najava-slava-hrama-i-osvecenje-parohijskog-doma-u-orasju-popovo-polje/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-velicani-michael",
+        "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+        "seat": "Veličani, Popovo Polje",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.com/?p=18178",
+          "https://trebinje.rs.ba/wp-content/uploads/2022/09/PPG-Trebinje_PLAN-JUL-2022_text_final-1.pdf#page=51",
+          "https://radiotrebinje.com/vijest/u-sedmici-stradanja-popovopoljskih-srba-sluzen-parastos-u-velicanima/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-chapel-velicani-new-martyrs-memorial",
+        "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+        "seat": "Veličani, Popovo Polje",
+        "sources": [
+          "https://trebinjelive.info/2025/06/21/liturgija-i-pomen-zrtvama-ustaskih-zlocina-u-popovom-polju-84-godine-od-strasnog-pokolja-nad-srbima?lang=cir",
+          "https://radiotrebinje.com/vijest/u-sedmici-stradanja-popovopoljskih-srba-sluzen-parastos-u-velicanima/",
+          "https://www.herceg.tv/index.php/drustvo/27816/sutra-pomeni-i-luturgije-u-velicanima-i-na-klobuku?lang=cir"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-poljice-popovo-john-baptist",
+        "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+        "seat": "Poljice Popovo, Trebinje",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=3886.html",
+          "https://sluzbenilist.ba/page/akt/jeJ5YwGaEqU%3D",
+          "https://trebinje.rs.ba/wp-content/uploads/2022/09/PPG-Trebinje_PLAN-JUL-2022_text_final-1.pdf#page=51"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-poljice-popovo-nicholas",
+        "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+        "seat": "Poljice Popovo, Trebinje",
+        "sources": [
+          "https://sluzbenilist.ba/page/akt/jeJ5YwGaEqU%3D",
+          "https://www.kons.gov.ba/publication/read/nacionalni-spomenici-lista?lang=sr",
+          "https://trebinje.rs.ba/wp-content/uploads/2022/09/PPG-Trebinje_PLAN-JUL-2022_text_final-1.pdf#page=51"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-drijenjani-dormition",
+        "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+        "seat": "Drijenjani, Trebinje",
+        "sources": [
+          "https://www.kons.gov.ba/publication/read/nacionalni-spomenici-lista?lang=sr",
+          "https://seesrpska.com/naslijedje/drijenjani-selo-koje-cuva-stari-duh-hercegovine-3-12-2026",
+          "https://trebinje.rs.ba/wp-content/uploads/2022/09/PPG-Trebinje_PLAN-JUL-2022_text_final-1.pdf#page=51"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-strujici-barbara",
+        "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+        "seat": "Strujići, Trebinje",
+        "sources": [
+          "https://www.mitropolijadabrobosanska.org/vladislavmitrovic6.html",
+          "https://www.esmrtovnica.com/post/40021/trebinje/pero-petar-vasilja-mari",
+          "https://trebinje.rs.ba/wp-content/uploads/2022/09/PPG-Trebinje_PLAN-JUL-2022_text_final-1.pdf#page=51"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-taleza-kyriaki",
+        "parent": "ba-sr-zah-parish-3-trebinjska-parohija",
+        "seat": "Taleža, Trebinje",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/evharistijska-sabranja-u-djedicima-i-talezi/",
+          "https://trebinjelive.info/2022/07/24/crkva-u-selu-taleza-proslavila-praznik-posvecen-svetoj-nedjelji?lang=lat",
+          "https://trebinje.rs.ba/wp-content/uploads/2022/09/PPG-Trebinje_PLAN-JUL-2022_text_final-1.pdf#page=51"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-scenica-bobani-theotokos-nativity",
+        "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+        "seat": "Šćenica Bobani, Ravno",
+        "sources": [
+          "https://trebinjelive.info/2023/09/21/mala-gospojina-proslavljena-na-bobanima-scenica-okupila-veliki-broj-vjernika-foto-video?lang=cir",
+          "https://eparhija-zahumskohercegovacka.org/upokojio-se-nas-otac-isaija/",
+          "https://eparhija-zahumskohercegovacka.com/?p=60768"
+        ]
+      }
+    ],
+    "updates": [
+      "ba-sr-zah-church-djedici-barbara"
+    ]
+  },
+  "ba_zahumlje_trebinje_city_roster": {
+    "country": "BA",
+    "checked": "2026-12-16",
+    "scope": "Trebinje municipality inventory reconciliation, standing venues and two independently documented outdoor worship sites",
+    "findings": [
+      "The City of Trebinje and Diocese independently identify the two separate Mostaći buildings.",
+      "Second Bileća Parish serves Donje Vrbno, Ugarci and Vrpolje in Ljubomir despite their physical location in Trebinje municipality. Donje Vrbno is distinct from the listed Saint Basil's church in Gornje Vrbno.",
+      "Gomiljani has three distinct sites. Saint George is the consecrated standing church already published. Saints Cosmas and Damian at Vračevica and Saints Constantine and Helen at Konstantinovica are documented current worship sites at separate historic church foundations or remains. The current restoration reports do not establish completion.",
+      "Prljača church is the existing Saint George Church in Gorica, corroborated by municipal inventory and Diocese school-visit article with the same current pastor. The existing identifier is retained.",
+      "The 2019 Rapti Bobani feast explicitly identifies Boris Banduka as the responsible parochial priest and another official report identifies him as Bobani parish priest. The current roster confirms his Third Trebinje Parish and current phone and email. The separate existing Ascension church in Rapti Zupci remains under First Trebinje Parish."
+    ],
+    "held": [
+      {
+        "site": "Saint John in Žakovo",
+        "reason": "The official planning records establish a different historic site alongside the restored Saint Stephen church. I did not establish the present condition or current use of the St John venue."
+      },
+      {
+        "site": "Dormition church at Lug",
+        "reason": "Treasured cemetery church in the government inventory, while the Diocese called the nearby or same church Nativity at its 2025 consecration. Need verify physical separation or one dedication change."
+      }
+    ],
+    "rows": [
+      {
+        "id": "ba-sr-zah-church-mostaci-clement",
+        "parent": "ba-sr-zah-parish-2-trebinjska-parohija",
+        "seat": "Mostaći, Trebinje",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-sv-svestenomucenika-klimenta-u-mostacima/",
+          "https://www.kons.gov.ba/publication/read/nacionalni-spomenici-lista?lang=sr",
+          "https://trebinje.rs.ba/wp-content/uploads/2022/09/PPG-Trebinje_PLAN-JUL-2022_text_final-1.pdf#page=51"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-mostaci-petkovica",
+        "parent": "ba-sr-zah-parish-2-trebinjska-parohija",
+        "seat": "Mostaći, Trebinje",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/arhijerejska-sluzba-u-mostacima/",
+          "https://www.kons.gov.ba/publication/read/nacionalni-spomenici-lista?lang=sr",
+          "https://trebinje.rs.ba/wp-content/uploads/2022/09/PPG-Trebinje_PLAN-JUL-2022_text_final-1.pdf#page=51"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-turmenti-dormition",
+        "parent": "ba-sr-zah-parish-3-trebinjska-parohija",
+        "seat": "Turmenti, Zupci, Trebinje",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slavska-radost-u-turmentima/",
+          "https://eparhija-zahumskohercegovacka.org/osvecenje-hrama-u-turmentima/",
+          "https://trebinje.rs.ba/wp-content/uploads/2022/09/PPG-Trebinje_PLAN-JUL-2022_text_final-1.pdf#page=51"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-ugarci-archangel-michael",
+        "parent": "ba-sr-zah-parish-2-bilecka-parohija",
+        "seat": "Ugarci, Ljubomir, Trebinje",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-ugarcima/",
+          "https://eparhija-zahumskohercegovacka.com/?p=23217",
+          "https://trebinje.rs.ba/wp-content/uploads/2022/09/PPG-Trebinje_PLAN-JUL-2022_text_final-1.pdf#page=51"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-donje-vrbno-john-baptist",
+        "parent": "ba-sr-zah-parish-2-bilecka-parohija",
+        "seat": "Donje Vrbno, Trebinje",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.com/?p=43885",
+          "https://arhiva.eparhija-zahumskohercegovacka.com/?q=node%2F510",
+          "https://trebinje.rs.ba/wp-content/uploads/2022/09/PPG-Trebinje_PLAN-JUL-2022_text_final-1.pdf#page=51"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-vrpolje-ljubomir-joachim-anna",
+        "parent": "ba-sr-zah-parish-2-bilecka-parohija",
+        "seat": "Vrpolje, Ljubomir, Trebinje",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-vrpolju/",
+          "https://eparhija-zahumskohercegovacka.com/?p=14654",
+          "https://arhiva.eparhija-zahumskohercegovacka.com/?q=node%2F510"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-zagora-constantine-helen",
+        "parent": "ba-sr-zah-parish-2-trebinjska-parohija",
+        "seat": "Zagora, Trebinje",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.com/?p=57832",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=57832.html",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-site-gomiljani-vracevica",
+        "parent": "ba-sr-zah-parish-3-trebinjska-parohija",
+        "seat": "Vračevica, Gomiljani, Trebinje",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slavsko-sabranje-kod-crkve-vracevice-u-gomiljanima/",
+          "https://eparhija-zahumskohercegovacka.org/liturgijsko-sabranje-u-crkvi-vracevici/",
+          "https://eparhija-zahumskohercegovacka.org/liturgijsko-sabranje-u-gomiljanima-2/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-site-gomiljani-konstantinovica",
+        "parent": "ba-sr-zah-parish-3-trebinjska-parohija",
+        "seat": "Konstantinovica, Gomiljani, Trebinje",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/praznicna-radost-i-slava-crkve-konstantinovice-u-gomiljanima/",
+          "https://trebinjelive.info/2025/06/03/crkva-konstantinovica-u-gomiljanima-proslavila-slavu-foto?lang=cir",
+          "https://eparhija-zahumskohercegovacka.com/?p=73553"
+        ]
+      }
+    ],
+    "updates": [
+      "ba-sr-zah-church-gorica-saint-george",
+      "ba-sr-zah-church-rapti-bobani-exaltation-cross"
+    ]
+  },
+  "ba_zahumlje_trebinje_monastic_worship": {
+    "checked": "2026-12-16",
+    "country": "BA",
+    "scope": "Current and recurring Serbian Orthodox worship places following the Trebinje/Popovo Polje venue review",
+    "before_shard_rows": 221,
+    "added": [
+      {
+        "id": "ba-sr-zah-chapel-klobuk-saint-demetrios",
+        "parent": "ba-sr-zah-parish-7-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/vidovdan-na-klobuku/",
+          "https://trebinje.rs.ba/wp-content/uploads/2022/09/PPG-Trebinje_PLAN-JUL-2022_text_final-1.pdf#page=51",
+          "https://slobodnahercegovina.com/cuvari-vjecnog-plamena-klobuka-oprastaj-od-dragomira-draga-benderaca/"
+        ],
+        "notes": "The Eparchy identifies the chapel dedication, canonical service by the Seventh Trebinje parish's priest, and its occurrence on the Bosnia side. The municipal plan and current annual remembrance corroborate this is a distinct standing chapel.",
+        "parish_contact_evidence": {
+          "phone": [
+            "+387 66 787 198"
+          ],
+          "email": [
+            "otac.miroslav@gmail.com"
+          ],
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+          ]
+        }
+      },
+      {
+        "id": "ba-sr-zah-worship-site-ivanica-cross",
+        "parent": "ba-sr-zah-parish-4-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/ivanica-u-trudu-i-paznji/",
+          "https://eparhija-zahumskohercegovacka.org/badnje-vece-i-bozic-u-gorici-zaplaniku-i-ivanici/",
+          "https://eparhija-zahumskohercegovacka.org/parohija-cetvrta-trebinjska-badnje-vece-u-gorici-zaplaniku-i-ivanici/"
+        ],
+        "notes": "The Fourth Parish's current report explicitly calls the site at the cross the community's present place of worship. Official Christmas services at the same cross are recorded in more than one year. Publication is for the named worship place.",
+        "parish_contact_evidence": {
+          "phone": [
+            "+387 65 547 424"
+          ],
+          "email": [
+            "jer.ailic@gmail.com"
+          ],
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+          ]
+        }
+      },
+      {
+        "id": "ba-sr-zah-worship-site-saint-pauls-cave",
+        "parent": "ba-sr-zah-monastery-manastir-petropavlov",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/sabor-svetih-apostola-u-pavlovoj-pecini-i-pavlovoj-crkvi/",
+          "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-dolima/",
+          "https://trebinje.rs.ba/wp-content/uploads/2026/11/DOKAZI_Navodnjavanje_Trebinjsko-polje.pdf#page=48"
+        ],
+        "notes": "The 2022 and 2025 Eparchy reports explicitly place Vespers at the cave and Liturgy at the separate church. The city plan places the cave in Doli. The Diocese's monastery coverage and the feast's association with the sisterhood support Saints Peter and Paul Monastery as parent."
+      },
+      {
+        "id": "ba-sr-zah-church-doli-saint-paul",
+        "parent": "ba-sr-zah-monastery-manastir-petropavlov",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/mitropolit-dimitrije-bogosluzio-u-dolima/",
+          "https://eparhija-zahumskohercegovacka.org/sabor-dvanaest-apostola-i-apostola-pavla/",
+          "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-dolima/"
+        ],
+        "notes": "The Eparchy reports the Metropolitan's 2026 Liturgy and separately locates the named church in Doli. It describes this as the site of the sisterhood's feast. This church is distinct both from Saint Paul's Cave and the monastery's main churches at Petrovo Polje."
+      },
+      {
+        "id": "ba-sr-zah-chapel-petropavlov-theotokos",
+        "parent": "ba-sr-zah-monastery-manastir-petropavlov",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-bogosluzio-u-manastiru-petropavlovo/",
+          "https://gotrebinje.com/sr/destinations/petro-pavlov-manastir/"
+        ],
+        "notes": "The 2024 Eparchy report names the Theotokos chapel within the monastery and records episcopal Divine Liturgy for the Synaxis. Trebinje's public destination page confirms the monastery and Petrovo Polje locality."
+      }
+    ],
+    "updated": [
+      {
+        "id": "ba-sr-zah-monastery-manastir-duzi",
+        "website": "https://www.manastirduzi.rs.ba/",
+        "note": "Current standalone monastery website contains monastery-authored pages. Existing address remains. No verified public monastery phone or email identified."
+      }
+    ],
+    "held": [
+      {
+        "name": "Saint Danilo of Hum Church in Jazina",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/osveceni-temelji-hrama-svetog-danila-humskog-u-jazini/",
+          "https://eparhija-zahumskohercegovacka.org/arhijerejska-liturgija-u-manastiru-duzi-i-osvecenje-zvona-hrama-svetog-danila-humskog/"
+        ],
+        "note": "Foundation and bell blessings are documented. The November 2026 Liturgy took place at Duži; continuing public worship at Jazina is unconfirmed."
+      }
+    ]
+  },
+  "ba_zahumlje_recurring_outdoor": {
+    "country": "BA",
+    "checked": "2026-12-16",
+    "scope": "Recurring public places of worship at monuments or church foundations",
+    "approval": [
+      "Ljubuski: 2023 and 2026 liturgy at the named church foundations, which are outside the registered parish office entry.",
+      "Gornje Hrasno: Diocese documented annual parish feast worship at the same sanctuary and work on the church foundations; later secondary follow-up does not confirm completion. The memorial chapel and construction site form a small complex and only one worship-site destination is proposed.",
+      "The named Guvno memorial cave matches the national 2021 account and the same Kapavica memorial event in the 2025 diocesan account. Both liturgies publicly conducted by the respective incumbent Ljubinje parish priests.",
+      "Dračevo near Čapljina: Diocese reports cemetery liturgy in 2019 and 2022, and explicitly says the annual All Saints liturgy will continue there. Record is distinct from Dračevo on Popovo Polje and from any standing church.",
+      "Zasad has separate sites for All Saints Church and the foundations of the historic Nativity of Saint John the Baptist church. Current annual reports confirm liturgy at the foundations in 2024, 2025 and 2026. The 2026 article is filed under Third Parish but names the host parish priest Nikola Janković, whom the current roster assigns to Second Parish. The 2024 and 2025 articles explicitly name him as the responsible parish priest and are filed under Second Parish."
+    ],
+    "held": [
+      {
+        "site": "Potkom",
+        "reason": "Longstanding worship documented but did not establish a recent service at the Saint Elijah ruins in this pass."
+      },
+      {
+        "site": "Milavići and Ivanica",
+        "reason": "Only one verified liturgical event each. No recurring use established."
+      }
+    ],
+    "rows": [
+      {
+        "id": "ba-sr-zah-site-kapavica-guvno-memorial",
+        "parent": "ba-sr-zah-parish-ljubinje",
+        "seat": "Guvno, Gornja Kapavica, Ljubinje",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/sveta-liturgija-u-selu-kapavica/",
+          "https://spc.rs/sr/news/2787.zaupokojena-liturgija-na-kapavickoj-jami.html",
+          "https://eparhija-zahumskohercegovacka.com/?p=88716"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-site-gornje-hrasno-john-baptist",
+        "parent": "ba-sr-zah-parish-capljina",
+        "seat": "Gornje Hrasno, Neum",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-u-hrama-u-gornjem-hrasnu/",
+          "https://eparhija-zahumskohercegovacka.org/sveta-liturgija-u-gornjem-hrasnu/",
+          "https://trebinjelive.info/2024/04/16/srbi-obnavljaju-staru-seosku-crkvu-u-gornjem-hrasnom?lang=cir"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-site-ljubuski-michael-foundations",
+        "parent": "ba-sr-zah-parish-ljubuski",
+        "seat": "Ljubuški",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/sveta-liturgija-u-ljubuskom-2/",
+          "https://eparhija-zahumskohercegovacka.org/sveta-liturgija-u-ljubuskom/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-site-dracevo-capljina-memorial",
+        "parent": "ba-sr-zah-parish-capljina",
+        "seat": "Dračevo, Čapljina",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/sveta-liturgija-i-osvecenje-spomenika-mucenicima-u-dracevu/",
+          "https://eparhija-zahumskohercegovacka.com/?p=59203",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-site-zasad-john-baptist-foundations",
+        "parent": "ba-sr-zah-parish-2-trebinjska-parohija",
+        "seat": "Zasad, Trebinje",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/sveta-arhijerejska-liturgija-na-temeljima-srednjovjekovnog-hrama-i-ranohriscanske-grobnice-u-trebinjskom-naselju-zasad/",
+          "https://eparhija-zahumskohercegovacka.org/liturgijsko-sabranje-na-temeljima-srednjovekovnog-hrama-i-ranohriscanske-grobnice-u-trebinjskom-naselju-zasad/",
+          "https://eparhija-zahumskohercegovacka.org/sveta-liturgija-na-temeljima-srednjovekovnog-hrama-i-ranohriscanske-grobnice-u-trebinjskom-naselju-zasad/"
+        ]
+      }
+    ]
+  },
+  "ba_zahumlje_trebinje_contact_backfill": {
+    "checked": "2026-12-16",
+    "country": "BA",
+    "scope": "Contact backfill on 24 existing Serbian Orthodox church venues of the seven numbered Trebinje parishes",
+    "finding": "For every record, the venue's current diocesan worship report independently corroborates the current numbered parish assignment, either by category, the named local incumbent, or both. Contacts are the publicly listed serving parish priest's number and email from the Deanery. Geographic and institution website fields were independently left absent where the parish contacts alone would not prove them.",
+    "rows": [
+      {
+        "id": "ba-sr-zah-church-police-nativity-john-baptist",
+        "parent": "ba-sr-zah-parish-1-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://eparhija-zahumskohercegovacka.org/na-praznik-rodjenja-svetog-jovana-pretece-i-krstitelja-vladika-dimitrije-sluzio-u-policama/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-grmljani-nicholas",
+        "parent": "ba-sr-zah-parish-1-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-bogosluzio-u-grmljanima/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-mrkonjici-nicholas",
+        "parent": "ba-sr-zah-parish-2-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://eparhija-zahumskohercegovacka.org/liturgijsko-sabranje-u-mrkonjicima/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-trebijovi-elijah",
+        "parent": "ba-sr-zah-parish-2-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-trebijovima/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-zasad-all-saints",
+        "parent": "ba-sr-zah-parish-2-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-svih-svetih-u-zasadu/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-lug-nativity-theotokos",
+        "parent": "ba-sr-zah-parish-2-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-lugu/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-drazin-dol-clement",
+        "parent": "ba-sr-zah-parish-3-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://eparhija-zahumskohercegovacka.org/praznik-svetog-klimenta-rimskog-u-drazin-dolu/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-slivnica-clement",
+        "parent": "ba-sr-zah-parish-3-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://eparhija-zahumskohercegovacka.org/praznicno-sabranje-u-slivnici/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-gomiljani-george",
+        "parent": "ba-sr-zah-parish-3-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://eparhija-zahumskohercegovacka.org/liturgijsko-sabranje-u-gomiljanima-2/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-konjsko-ascension",
+        "parent": "ba-sr-zah-parish-3-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-konjskom/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-grab-paraskeva",
+        "parent": "ba-sr-zah-parish-3-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://eparhija-zahumskohercegovacka.org/liturgijska-radost-na-grabu/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-bobovista-george",
+        "parent": "ba-sr-zah-parish-4-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://eparhija-zahumskohercegovacka.org/sluzba-u-bobovistima/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-gola-glavica-elijah",
+        "parent": "ba-sr-zah-parish-4-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://eparhija-zahumskohercegovacka.org/ilindan-u-selu-gola-glavica/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-zaplanik-peter-paul",
+        "parent": "ba-sr-zah-parish-4-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://eparhija-zahumskohercegovacka.org/svecano-proslavljena-hramovna-slava-u-zaplaniku-2/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-hrupjela-holy-archangels",
+        "parent": "ba-sr-zah-parish-5-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://eparhija-zahumskohercegovacka.org/arhijerejska-liturgija-u-hramu-svetih-arhangela-u-hrupjelima/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-poljice-andrew",
+        "parent": "ba-sr-zah-parish-6-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://eparhija-zahumskohercegovacka.org/svecano-proslavljena-slava-hrama-svetog-apostola-andreja-prvozvanog-u-poljicu/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-bihovo-paraskeva",
+        "parent": "ba-sr-zah-parish-6-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://eparhija-zahumskohercegovacka.org/hramovna-slava-u-bihovu-5/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-aleksina-medja-panteleimon",
+        "parent": "ba-sr-zah-parish-6-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-svetog-velikomucenika-pantelejmona-na-aleksinoj-medji-3/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-pridvorci-constantine-helen",
+        "parent": "ba-sr-zah-parish-6-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-pridvorcima-5/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-volujac-trinity",
+        "parent": "ba-sr-zah-parish-6-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://eparhija-zahumskohercegovacka.org/sveta-pedesetnica-u-volujcu-kod-trebinja-5/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-arandjelovo-michael",
+        "parent": "ba-sr-zah-parish-7-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://eparhija-zahumskohercegovacka.org/svecano-proslavljena-hramovna-slava-u-arandjelovu/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-necvijece-dormition",
+        "parent": "ba-sr-zah-parish-7-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://eparhija-zahumskohercegovacka.org/proslavljena-slava-hrama-u-necvjecu/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-orovac-nativity-john-baptist",
+        "parent": "ba-sr-zah-parish-7-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-na-orovcu-3/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-dolovi-george",
+        "parent": "ba-sr-zah-parish-7-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-dolovima/"
+        ]
+      }
+    ]
+  }
 }

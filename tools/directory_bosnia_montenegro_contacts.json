@@ -1995,10 +1995,11 @@
     ],
     "sources": [
       "https://eparhija-zahumskohercegovacka.org/manastir-duzi/",
-      "https://eparhija-zahumskohercegovacka.org/arhijerejska-liturgija-u-manastiru-duzi-i-osvecenje-zvona-hrama-svetog-danila-humskog/",
-      "https://trebinje.rs.ba/mjesne-zajednice/?script=lat"
+      "https://www.manastirduzi.rs.ba/",
+      "https://eparhija-zahumskohercegovacka.org/slava-manastira-duzi-3/"
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "site": "https://www.manastirduzi.rs.ba/"
   },
   "ba-sr-zah-monastery-manastir-hercegovacka-gracanica": {
     "name": "Hercegovačka Gračanica Monastery",
@@ -18088,5 +18089,356 @@
       "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-ljubinju/",
       "https://opstinaljubinje.org/turizam/"
     ]
+  },
+  "ba-sr-zah-church-djedici-barbara": {
+    "phones": [
+      "+387 65 442 516"
+    ],
+    "emails": [
+      "borisbanduka@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://eparhija-zahumskohercegovacka.org/evharistijska-sabranja-u-djedicima-i-talezi/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-gorica-saint-george": {
+    "seat": "Prljača, Gorica, Trebinje",
+    "address": [
+      "Prljača, Gorica, Trebinje, Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/svecano-proslavljena-krsna-slava-hrama-u-gorici/",
+      "https://eparhija-zahumskohercegovacka.org/posjeta-ucenika-ju-os-sveti-vasilije-ostroski-i-tvrdoski-hramu-na-prljaci/",
+      "https://trebinje.rs.ba/wp-content/uploads/2022/09/PPG-Trebinje_PLAN-JUL-2022_text_final-1.pdf#page=51"
+    ]
+  },
+  "ba-sr-zah-church-rapti-bobani-exaltation-cross": {
+    "parent": "ba-sr-zah-parish-3-trebinjska-parohija",
+    "phones": [
+      "+387 65 442 516"
+    ],
+    "emails": [
+      "borisbanduka@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://eparhija-zahumskohercegovacka.com/?p=64569",
+      "https://eparhija-zahumskohercegovacka.com/?p=42491"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-police-nativity-john-baptist": {
+    "phones": [
+      "+387 65 669 647"
+    ],
+    "emails": [
+      "mladenzulovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://eparhija-zahumskohercegovacka.org/na-praznik-rodjenja-svetog-jovana-pretece-i-krstitelja-vladika-dimitrije-sluzio-u-policama/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-grmljani-nicholas": {
+    "phones": [
+      "+387 65 669 647"
+    ],
+    "emails": [
+      "mladenzulovic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-bogosluzio-u-grmljanima/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-mrkonjici-nicholas": {
+    "phones": [
+      "+387 65 366 832"
+    ],
+    "emails": [
+      "jerejnikola@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://eparhija-zahumskohercegovacka.org/liturgijsko-sabranje-u-mrkonjicima/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-trebijovi-elijah": {
+    "phones": [
+      "+387 65 366 832"
+    ],
+    "emails": [
+      "jerejnikola@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-trebijovima/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-zasad-all-saints": {
+    "phones": [
+      "+387 65 366 832"
+    ],
+    "emails": [
+      "jerejnikola@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://eparhija-zahumskohercegovacka.org/slava-hrama-svih-svetih-u-zasadu/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-lug-nativity-theotokos": {
+    "phones": [
+      "+387 65 366 832"
+    ],
+    "emails": [
+      "jerejnikola@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-lugu/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-drazin-dol-clement": {
+    "phones": [
+      "+387 65 442 516"
+    ],
+    "emails": [
+      "borisbanduka@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://eparhija-zahumskohercegovacka.org/praznik-svetog-klimenta-rimskog-u-drazin-dolu/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-slivnica-clement": {
+    "phones": [
+      "+387 65 442 516"
+    ],
+    "emails": [
+      "borisbanduka@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://eparhija-zahumskohercegovacka.org/praznicno-sabranje-u-slivnici/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-gomiljani-george": {
+    "phones": [
+      "+387 65 442 516"
+    ],
+    "emails": [
+      "borisbanduka@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://eparhija-zahumskohercegovacka.org/liturgijsko-sabranje-u-gomiljanima-2/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-konjsko-ascension": {
+    "phones": [
+      "+387 65 442 516"
+    ],
+    "emails": [
+      "borisbanduka@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-konjskom/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-grab-paraskeva": {
+    "phones": [
+      "+387 65 442 516"
+    ],
+    "emails": [
+      "borisbanduka@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://eparhija-zahumskohercegovacka.org/liturgijska-radost-na-grabu/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-bobovista-george": {
+    "phones": [
+      "+387 65 547 424"
+    ],
+    "emails": [
+      "jer.ailic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://eparhija-zahumskohercegovacka.org/sluzba-u-bobovistima/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-gola-glavica-elijah": {
+    "phones": [
+      "+387 65 547 424"
+    ],
+    "emails": [
+      "jer.ailic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://eparhija-zahumskohercegovacka.org/ilindan-u-selu-gola-glavica/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-zaplanik-peter-paul": {
+    "phones": [
+      "+387 65 547 424"
+    ],
+    "emails": [
+      "jer.ailic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://eparhija-zahumskohercegovacka.org/svecano-proslavljena-hramovna-slava-u-zaplaniku-2/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-hrupjela-holy-archangels": {
+    "phones": [
+      "+387 65 577 248"
+    ],
+    "emails": [
+      "veljkovac77@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://eparhija-zahumskohercegovacka.org/arhijerejska-liturgija-u-hramu-svetih-arhangela-u-hrupjelima/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-poljice-andrew": {
+    "phones": [
+      "+387 65 831 432"
+    ],
+    "emails": [
+      "milan_buzanin@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://eparhija-zahumskohercegovacka.org/svecano-proslavljena-slava-hrama-svetog-apostola-andreja-prvozvanog-u-poljicu/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-bihovo-paraskeva": {
+    "phones": [
+      "+387 65 831 432"
+    ],
+    "emails": [
+      "milan_buzanin@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://eparhija-zahumskohercegovacka.org/hramovna-slava-u-bihovu-5/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-aleksina-medja-panteleimon": {
+    "phones": [
+      "+387 65 831 432"
+    ],
+    "emails": [
+      "milan_buzanin@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://eparhija-zahumskohercegovacka.org/slava-hrama-svetog-velikomucenika-pantelejmona-na-aleksinoj-medji-3/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-pridvorci-constantine-helen": {
+    "phones": [
+      "+387 65 831 432"
+    ],
+    "emails": [
+      "milan_buzanin@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-pridvorcima-5/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-volujac-trinity": {
+    "phones": [
+      "+387 65 831 432"
+    ],
+    "emails": [
+      "milan_buzanin@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://eparhija-zahumskohercegovacka.org/sveta-pedesetnica-u-volujcu-kod-trebinja-5/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-arandjelovo-michael": {
+    "phones": [
+      "+387 66 787 198"
+    ],
+    "emails": [
+      "otac.miroslav@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://eparhija-zahumskohercegovacka.org/svecano-proslavljena-hramovna-slava-u-arandjelovu/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-necvijece-dormition": {
+    "phones": [
+      "+387 66 787 198"
+    ],
+    "emails": [
+      "otac.miroslav@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://eparhija-zahumskohercegovacka.org/proslavljena-slava-hrama-u-necvjecu/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-orovac-nativity-john-baptist": {
+    "phones": [
+      "+387 66 787 198"
+    ],
+    "emails": [
+      "otac.miroslav@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://eparhija-zahumskohercegovacka.org/slava-hrama-na-orovcu-3/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-dolovi-george": {
+    "phones": [
+      "+387 66 787 198"
+    ],
+    "emails": [
+      "otac.miroslav@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-dolovima/"
+    ],
+    "contact_checked": "2026-12-16"
   }
 }

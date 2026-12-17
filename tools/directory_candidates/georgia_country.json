@@ -7,8 +7,8 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 749,
-    "contacts": 4,
+    "total": 792,
+    "contacts": 8,
     "ge-zugdidi": 50,
     "ge-poti": 13,
     "ge-nikortsminda": 6,
@@ -38,8 +38,9 @@
     "ge-nekresi": 22,
     "ge-alaverdi": 34,
     "ge-tianeti": 6,
-    "ge-tsilkani": 8,
-    "ge-stepantsminda": 7
+    "ge-tsilkani": 9,
+    "ge-stepantsminda": 12,
+    "ge-mtskheta-tbilisi": 37
   },
   "candidates": [
     {
@@ -3541,5 +3542,250 @@
         "Current public office phone is already in ge-stepantsminda office contacts. No confirmed own-site address, own web link, phone or email among the seven sites."
       ]
     ]
+  },
+  "ge_stepantsminda_tsilkani_second": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "ready": 6,
+    "notes": [
+      [
+        "Sno King Vakhtang",
+        "Patriarch identifies dedication in his 2010 address there. Tourism authority and photo at village entrance off residence grounds. 2026 memorial reporting describes procession from church to childhood home, precisely matching this landmark relationship. Older architecture documentation confused construction dates; no date claims added."
+      ],
+      [
+        "Sno Saint Nino",
+        "Separate from King Vakhtang and the hilltop Saint George church. 2024 named spiritual father documented by the eparchy and kept in current 2026 clergy listing. No residential street address used."
+      ],
+      [
+        "Ketrisi",
+        "The physical sign and 2026 first-person account identify Twelve Apostles Monastery, distinct from the Abano Dormition Convent 840 m away. Current local corroborating sources describe a male house; the church sign and public worship site are geographically within this eparchy; no separate extra subordinate jurisdiction evidenced. Abano is an alternate site name, Ketrisi the actual nearer settlement."
+      ],
+      [
+        "Arsha",
+        "Diocesan monastic roster and church history identify the functioning Saint Nino men's monastery; recent travel listing corroborates Arsha village site. Do not separately publish older adjacent Saint Nino church without independent visitor or worship evidence."
+      ],
+      [
+        "Pkhelshe",
+        "Direct 2009 Patriarchate bulletin names pastor and dedication. Current visible church at village venue, nickname Resurrection refers to same building. Street and service times unavailable."
+      ],
+      [
+        "Bazaleti",
+        "Open visitor church independently described explicitly as functioning; the National Environment Agency gives the exact current registry dedication as Dormition. Historic Nativity alias does not establish another modern church. Separate Saint George site is not confirmed for public worship."
+      ],
+      [
+        "Lomisa",
+        "Official tourism and National Academy separate the lower Kvemo Mleta church from the ridge church. Newer 2026 annual pilgrimage documented. Direct patriarchal bulletin calls a Lomisa Saint George monastery stauropegial, whereas the 2012 Tsilkani clergy roster lists a Lomisa brother. Neither specifies which church it means. Do not assign specific administrative ownership yet. Lower address https://dspace.nplg.gov.ge/handle/1234/567804; ridge address https://georgia.travel/ski-tour-at-lomisa-mountain."
+      ],
+      [
+        "Sno Daryi and Garbani",
+        "Older documented services and recent site references but no specific current services independently confirmed. Keep open. Older designated Saint Andrew Cathedral in Stepantsminda pending completion/actual worship; current episcopal seat is Archangel Michael."
+      ],
+      [
+        "Gudauri",
+        "Old diocesan monastery roster and copy-only tourism listing. No corroborated modern operating venue or distinction from other older Gudauri monasteries. Retain as candidate."
+      ],
+      [
+        "Contacts",
+        "None newly verified through a clergy role publication. Old Kanda tourist directory masks its alleged number, which is excluded. Other tour-business phones likewise excluded."
+      ]
+    ]
+  },
+  "ge_mtskheta_tbilisi_first": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "parent": "ge-mtskheta-tbilisi",
+    "authority": "https://patriarchate.ge/eparchs/bycategories/1/1/4",
+    "ready": 11,
+    "notes": [
+      [
+        "Sameba, Sioni and Svetitskhoveli",
+        "All three separately documented as patriarchal churches with 2026 worship. Sameba's internal chapels are on one cathedral property. Sioni is at 4 Sioni Street, current City Hall statement corroborates the old ecclesial listing. Svetitskhoveli's exact building number varies in visitor sources; only Arsukidze Street carried pending corroboration."
+      ],
+      [
+        "Kashveti",
+        "Georgia's heritage agency confirms exact 9 Shota Rustaveli Avenue. Parish's archived six-digit numbers are not published. The lower Saint Marina chapel operates on the same property."
+      ],
+      [
+        "Metekhi",
+        "Georgian ecclesial source uses Nativity; visiting Serbian eparchy rendered Dormition, but its current visit identifies the same canonical church and does not override Georgian dedication. The third-party phone was not confirmed directly."
+      ],
+      [
+        "Mamadaviti",
+        "Tourism authority gives exact Pantheon location. Adjacent Transfiguration oratories not separate records."
+      ],
+      [
+        "Holy Cross Saburtalo",
+        "Current first-party own site, 14 Zakaria Panaskerteli-Tsitsishvili Street, public fixed line and email listed by the parish. Do not prefer the archived six-digit number or list other affiliate venues separately without an independent address."
+      ],
+      [
+        "Makhata",
+        "First-party 2025 notice and 2026 press confirm worship in consecrated Iverian Icon church. Foundation IVERSIA has an office in Freedom Square and a paid donation number; neither is the church's direct contact. Its 2026 source is retained as provenance, not an own site."
+      ],
+      [
+        "Samtavro",
+        "Official own convent site independently tested; its 2011 journal email and unrelated town property addresses omitted. Whole convent one record; the Saint Nino chapel, Transfiguration church and monastic residence form one visitor property."
+      ],
+      [
+        "Jvari and Shiomghvime",
+        "Both monasteries canonical and active; National Archives and municipality corroborate physical sites. Do not duplicate constituent chapels. Old third-party telephone strings kept out."
+      ],
+      [
+        "Old Kanda",
+        "Canonical Patriarchate-founded monastery and observed active worship. Precise contemporary subordination still unconfirmed; under review separately."
+      ]
+    ]
+  },
+  "ge_mtskheta_tbilisi_second": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "parent": "ge-mtskheta-tbilisi",
+    "ready": 9,
+    "notes": [
+      [
+        "Anchiskhati",
+        "Nativity dedication and 11 Ioane Shavteli from Romanian Orthodox Doxologia, corroborated by Georgian Orthodox media. A claimed old official site `anchiskhati.ge` did not verify, and a directory masks its phone. Omit both."
+      ],
+      [
+        "Alexander Nevsky",
+        "Active 2026 Georgian Patriarchate interview and visiting Moscow Synod confirm Georgian rector Bidzina Gunia. The rector's 2022 interview identifies both Church Slavonic congregations as canonically administered by the local Georgian church. The Russian representative has served there, which does not change the parish parent. Exact heritage address on Javakhishvili Street; a Marjanishvili secondary entrance is the same building."
+      ],
+      [
+        "John the Theologian",
+        "Patriarch personally served here in 2026; 51 Leo Kiacheli from 2026 notice quoting Patriarchate bulletin. Adjacent Blue Monastery has its own dedication and is not a duplicate. Current role phone masked or obsolete."
+      ],
+      [
+        "Jvaris Mama",
+        "National tourism official address 41 Kote Abkhazi retained, Google and OSM disagree about number on the Jerusalem Street side. Current ecclesial sources present it as canonical Georgian Orthodox; historical Jerusalem connections do not supersede current Georgian parent."
+      ],
+      [
+        "Lurji",
+        "Patriarchate broadcast on 2026-05 names current priest as clergy of the Saint Andrew Church at historical Blue Monastery. Published as current church, no current residential monastic community verified."
+      ],
+      [
+        "Avlabari SS Peter and Paul",
+        "2026 Patriarchate announcement gives worship and exact address. Exclude the Latin Catholic parish of the same name on Javakhishvili."
+      ],
+      [
+        "Transfiguration Convent",
+        "National heritage registry and Orthodox convent list corroborate house and street. Phone and email in commercial directory were traced to convent-affiliated Mercy Center hospice, and are not published as worship site contacts."
+      ],
+      [
+        "Upper and Lower Betlemi",
+        "Two physical venues with the same Nativity dedication. 2026 Upper parish vigil and municipal address 18 Betlemi Rise. Lower uses canonical church and address 3 Betlemi Rise. 2025 Patriarchate order and 2026 visitor listing independently corroborate Lower identity. Former priest is not listed as current contact."
+      ],
+      [
+        "Narikala Saint Nicholas",
+        "Canonical church, but competitive reports as late as November 2026 show the fortress under restoration and closed to normal public entry. Hold until church access or a separate public entrance is corroborated."
+      ],
+      [
+        "Saint Abo and Forty Martyrs",
+        "Recognized physical structures, but available sources concerned historic shrine and excavation. Check contemporary recurring worship before adding."
+      ],
+      [
+        "Contacts",
+        "No direct first-party public contact evidence strong enough for these nine rows. No contact guessed from tourist directories or historical phone books."
+      ]
+    ]
+  },
+  "ge_mtskheta_tbilisi_third": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "parent": "ge-mtskheta-tbilisi",
+    "ready": 10,
+    "notes": [
+      [
+        "Karsani Saint George",
+        "New tonsure in 2026 in Karsani and older Mtskheta-Tbilisi monastery leadership list substantiate this house. The distinct historic Karsani Theotokos church by the observatory was not merged into it."
+      ],
+      [
+        "Antiochia",
+        "Saint Stephen the Protomartyr convent and its titular church share one site. The convent is a dependency of Samtavro in this eparchy under historical monastic roster; physically separate and not a present Antiochian Patriarchate parish."
+      ],
+      [
+        "Armazi",
+        "National tourism authority explicitly identifies working male monastery east of the hillside village. It is the monastery within Armazi river valley, not the archaeological Armaztsikhe (Bagineti) site."
+      ],
+      [
+        "Zedazeni",
+        "Current patriarchal service announced for May 2026 at this physical monastery. Geographic ridge from house roster, no public role contact found."
+      ],
+      [
+        "Betania",
+        "Official independent website and contact page list two public role phones and email, and locate the house on the right side of Vere River Valley, Kveseti, Vake. Local tourism directory's 'closed' label represents hour of day rather than a closure announcement. No unconfirmed additional visitor schedule asserted."
+      ],
+      [
+        "Kodmani Saint King David",
+        "Exact recent named site matches Mtskheta municipality roster and is distinct from Saint Demetrius and Saint George nearby. Mtskheta monastery historically appears again in 2025 church death notice; no stale abbot private contact used."
+      ],
+      [
+        "Ghartikari Saint John Tornike",
+        "Municipality states actual locality and convent consecration. Third-party 22 Gmiri Street is not needed for the map unless later independently confirmed to be a public door."
+      ],
+      [
+        "Tskneti Saint George",
+        "Current 2025-26 monastic church roster and historic state property entry agree on site on Merab Kostava Street. Not the separate King David monastery in Tskneti."
+      ],
+      [
+        "Avchala",
+        "2026 named house superior, age of directory address corroborated by modern map. Internal chapels and adjacent structures consolidated to one site. Older six-digit phone not published."
+      ],
+      [
+        "Tabor",
+        "Current monastic community reported in 2025 and member in 2026. Separate from Transfiguration Convent at Darejan's Palace."
+      ],
+      [
+        "Held",
+        "Old Kanda's canonical community is clear but direct governing eparchy unproven. Saint Demetrius's site is known but visitor directory confirms only development, leaving the convent's current services/access open. Ketrisi/Truso male house name has been separately sent as a correction to the Stepantsminda packet."
+      ]
+    ]
+  },
+  "ge_mtskheta_tbilisi_fourth": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "parent": "ge-mtskheta-tbilisi",
+    "ready": 7,
+    "notes": [
+      [
+        "Saburtalo Ascension",
+        "Patriarch presided on 21 May 2026 and names current rector Kakha Gogotishvili. Do not conflate with older cemetery/pantheon Ascension under a different rector. Publish verified neighborhood only until precise entrance is reconciled."
+      ],
+      [
+        "Didi Dighomi Hundred Thousand Martyrs",
+        "Patriarchate television identifies serving rector and site, the church's archived roster confirms canonical jurisdiction. Exact map finds number 1. Listing services attach conflicting suffixes 1ა and 1ვ; street number common and visibly marked, so retain 1 only."
+      ],
+      [
+        "Gldani Lomisi Saint George",
+        "Eparchy directory names site between microdistricts III and IV. Current January 2026 liturgy verified by church post preserved by the archive. Distinct from mountain Lomisa."
+      ],
+      [
+        "Varketili Iverian Icon",
+        "Patriarchate reports consecration anniversary. Identified church's public account and its recent independent mirror confirm full 34ა street address and contemporary worship. The lower Saint Nicholas church belongs to the same structure, with no separate row."
+      ],
+      [
+        "Vake Holy Trinity",
+        "Eparchy church report describes parish and daily worship. Published address 37 corroborated Orthodox map and Tbilisi directory, separate from Sameba Patriarchal Cathedral and nearby Saint Andrew."
+      ],
+      [
+        "Dighomi Dormition",
+        "Priest's current public page confirms 2009 direct patriarchal appointment to this parish and November 2026 public clerical service. Role contact page explicitly publishes phone, mobile and email. Personal site is contact source, not a separately asserted parish website."
+      ],
+      [
+        "Sameba Lavra Iverian Icon Church",
+        "Separately identified regular parish of deaf and hard-of-hearing people with own worship schedule, telephone contact, venue and site. Distinct from cathedral congregation, Makhata and Varketili titles."
+      ],
+      [
+        "Held",
+        "Didi Dighomi Saint Nicholas, Nutsubidze Holy Trinity, Varketili Nativity of Christ, Varketili Saint Ilia the Righteous and Temka Saint Mark need current worship evidence beyond dated rosters/general listings."
+      ]
+    ]
+  },
+  "truso_male_monastery_reconciliation": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.mematiane.ge/eparchy.php?id=152",
+      "https://sazu.ge/posts/post/3035",
+      "https://caucasust.boku.ac.at/wp-content/uploads/2020/07/CaucaSusT_2019_Kazbegi_report.pdf#page=36"
+    ],
+    "decision": "Publish the single male monastery under its eparchial dedication. The Twelve Apostles visitor sign does not prove a second institution. The separate Abano convent remains under its own name."
   }
 }

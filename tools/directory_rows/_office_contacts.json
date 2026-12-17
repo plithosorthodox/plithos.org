@@ -600,9 +600,13 @@
       "ermoupoleos-tanta@hotmail.com"
     ],
     "contact_sources": [
-      "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-ermoypoleos/"
+      "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-ermoypoleos/",
+      "https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-kentrikes-ypiresies/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+20225881795"
+    ]
   },
   "ax-gaborone": {
     "address": [
@@ -730,7 +734,10 @@
     "contact_sources": [
       "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-leontopoleos/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+2034868595"
+    ]
   },
   "ax-libya": {
     "emails": [
@@ -11012,9 +11019,20 @@
       "secretariat@sinaimonastery.com"
     ],
     "contact_sources": [
-      "https://www.sinaimonastery.com/st-catherine/index.php/en/the-pilgrimage/contact-the-monastery"
+      "https://www.sinaimonastery.com/st-catherine/index.php/en/the-pilgrimage/contact-the-monastery",
+      "https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=188"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Monastery of Saint Catherine at Mount Sinai",
+      "c/o 18 Midan El-Daher",
+      "Cairo 11271, Egypt"
+    ],
+    "phones": [
+      "+20693470349",
+      "+20693470345",
+      "+20693470346"
+    ]
   },
   "sr-austria-switzerland": {
     "emails": [

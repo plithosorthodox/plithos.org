@@ -485,9 +485,127 @@ PELUSIUM_ROWS.extend([{'id': 'eg-ax-port-said-saint-nicholas',
   'checked': '2026-12-16'}])
 
 
+SINAI_ROWS.extend([{'id': 'eg-sinai-saint-catherine-monastery',
+  'parent': 'sinai',
+  'country': 'EG',
+  'name': 'Holy Monastery of Saint Catherine at Mount Sinai',
+  'local': 'Ιερά Μονή Αγίας Αικατερίνης Θεοβαδίστου Όρους Σινά',
+  'kind': 'monastery',
+  'rank': 'Monastery',
+  'seat': 'Mount Sinai',
+  'address': ["Saint Catherine's Monastery, at the foot of Mount Sinai",
+              'Saint Catherine, South Sinai Governorate, Egypt'],
+  'sources': ['https://www.sinaimonastery.com/st-catherine/index.php/en/description/the-monastery',
+              'https://en.jerusalem-patriarchate.info/announcements/statement-regarding-the-enthronement-of-his-eminence-archbishop-symeon-of-sinai-pharan-and-raitho/',
+              'https://egymonuments.gov.eg/archaeological-sites/saint-catherine-s-monastery/'],
+  'checked': '2026-12-16',
+  'site': 'https://www.sinaimonastery.com/index.php/en/',
+  'phones': ['+20693470349', '+20693470345', '+20693470346'],
+  'contact_sources': ['https://www.sinaimonastery.com/st-catherine/index.php/en/the-pilgrimage/contact-the-monastery',
+                      'https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=188'],
+  'contact_checked': '2026-12-16',
+  'emails': ['secretariat@sinaimonastery.com']},
+ {'id': 'eg-sinai-transfiguration-basilica',
+  'parent': 'eg-sinai-saint-catherine-monastery',
+  'country': 'EG',
+  'name': "Basilica of the Transfiguration at Saint Catherine's Monastery",
+  'local': 'Καθολικό της Μεταμορφώσεως του Σωτήρος της Μονής Σινά',
+  'kind': 'parish',
+  'rank': 'Basilica',
+  'seat': 'Mount Sinai',
+  'address': ["Saint Catherine's Monastery, at the foot of Mount Sinai",
+              'Saint Catherine, South Sinai Governorate, Egypt'],
+  'sources': ['https://www.sinaimonastery.com/st-catherine/index.php/en/description/the-monastery',
+              'https://www.orthodoxtimes.gr/episkepsi-tou-mitropoliti-veroias-sto-patriarcheio-alexandreias-kai-to-sina/',
+              'https://english.ahram.org.eg/NewsContent/1/1238/585509/Egypt/Tourism/International-pilgrims-travel-to-Egypt%E2%80%99s-South-Sin.aspx'],
+  'checked': '2026-12-16'},
+ {'id': 'eg-sinai-burning-bush-chapel',
+  'parent': 'eg-sinai-saint-catherine-monastery',
+  'country': 'EG',
+  'name': "Chapel of the Burning Bush at Saint Catherine's Monastery",
+  'local': 'Παρεκκλήσιο της Αγίας Βάτου της Μονής Σινά',
+  'kind': 'parish',
+  'rank': 'Chapel',
+  'seat': 'Mount Sinai',
+  'address': ["Saint Catherine's Monastery, at the foot of Mount Sinai",
+              'Saint Catherine, South Sinai Governorate, Egypt'],
+  'sources': ['https://www.sinaimonastery.com/index.php/en/description/the-monastery/holy-bush',
+              'https://www.sinaimonastery.com/st-catherine/index.php/en/description/the-monastery',
+              'https://english.ahram.org.eg/NewsContent/1/1238/585509/Egypt/Tourism/International-pilgrims-travel-to-Egypt%E2%80%99s-South-Sin.aspx'],
+  'checked': '2026-12-16'},
+ {'id': 'eg-sinai-holy-summit-trinity-chapel',
+  'parent': 'eg-sinai-saint-catherine-monastery',
+  'country': 'EG',
+  'name': 'Chapel of the Holy Trinity on the Summit of Mount Sinai',
+  'local': 'Παρεκκλήσιο της Αγίας Τριάδος στην Αγία Κορυφή του Σινά',
+  'kind': 'parish',
+  'rank': 'Chapel',
+  'seat': 'Mount Sinai',
+  'address': ['Holy Summit of Mount Sinai (Jebel Musa)',
+              'Saint Catherine, South Sinai Governorate, Egypt'],
+  'sources': ['https://www.sinaimonastery.com/st-catherine/index.php/en/description/mount-horeb/holy-summit',
+              'https://www.orthodoxtimes.gr/episkepsi-tou-mitropoliti-veroias-sto-patriarcheio-alexandreias-kai-to-sina/',
+              'https://www.hcg.gr/el/epikairothta/episkepsh-sto-oros-sina/'],
+  'checked': '2026-12-16'}])
+
+ERMOUPOLIS_ROWS = [{'id': 'eg-ax-tanta-presentation',
+  'parent': 'ax-ermoupolis',
+  'country': 'EG',
+  'name': 'Church of the Presentation of the Lord in Tanta',
+  'local': 'كنيسة دخول السيد إلى الهيكل للروم الأرثوذكس بطنطا',
+  'rank': 'Church',
+  'kind': 'parish',
+  'seat': 'Tanta',
+  'address': ['Tanta, Gharbia Governorate, Egypt'],
+  'sources': ['https://www.patriarchateofalexandria.com/me-lamprotita-ta-thyranoixia-toy-i-n-tis-ypapantis-stin-tanta/',
+              'https://www.albawabhnews.com/5380623',
+              'https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-ermoypoleos/'],
+  'checked': '2026-12-16'},
+ {'id': 'eg-ax-tanta-saint-george',
+  'parent': 'ax-ermoupolis',
+  'country': 'EG',
+  'name': 'Church of Saint George in Tanta',
+  'local': 'كنيسة القديس جاورجيوس للروم الأرثوذكس بطنطا',
+  'rank': 'Church',
+  'kind': 'parish',
+  'seat': 'Tanta',
+  'address': ['Tanta, Gharbia Governorate, Egypt'],
+  'sources': ['https://www.albawabhnews.com/5183454',
+              'https://www.dostor.org/5589812',
+              'https://www.dostor.org/4987376'],
+  'checked': '2026-12-16'},
+ {'id': 'eg-ax-tanta-saint-nicholas-cemetery',
+  'parent': 'ax-ermoupolis',
+  'country': 'EG',
+  'name': 'Church of Saint Nicholas in the Arabic Orthodox Cemetery in Tanta',
+  'local': 'كنيسة القديس نيقولاوس بمقبرة الروم الأرثوذكس بطنطا',
+  'rank': 'Church',
+  'kind': 'parish',
+  'seat': 'Tanta',
+  'address': ['Arabic Orthodox Community Cemetery', 'Tanta, Gharbia Governorate, Egypt'],
+  'sources': ['https://josephzeitoun.com/%D9%86%D8%A8%D8%B0%D8%A9-%D8%B9%D9%86-%D8%A5%D8%A8%D8%B1%D8%B4%D9%8A%D8%A9-%D8%A5%D8%B1%D9%85%D9%88%D8%A8%D9%88%D9%84%D9%8A%D8%B3-%D9%88%D8%AA%D9%88%D8%A7%D8%A8%D8%B9%D9%87%D8%A7-%D8%A8%D8%B7/',
+              'https://www.wataninet.com/2021/11/%D8%A7%D9%84%D9%85%D8%B7%D8%B1%D8%A7%D9%86-%D9%86%D9%82%D9%88%D9%84%D8%A7-%D9%8A%D8%AA%D8%B1%D8%A3%D8%B3-%D9%82%D8%AF%D8%A7%D8%B3-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3-%D9%86%D9%8A/',
+              'https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-ermoypoleos/'],
+  'checked': '2026-12-16'}]
+
+LEONTOPOLIS_REVIEW_ADDITIONS = [{'id': 'eg-ax-suez-catherine',
+  'parent': 'ax-leontopolis',
+  'country': 'EG',
+  'name': 'Church of Saint Catherine in Suez',
+  'local': 'كنيسة القديسة كاترينا للروم الأرثوذكس بالسويس',
+  'rank': 'Church',
+  'kind': 'parish',
+  'seat': 'Suez',
+  'address': ['Saad Zaghloul Street, Suez District', 'Suez, Suez Governorate, Egypt'],
+  'sources': ['https://www.patriarchateofalexandria.com/thyranoixia-toy-i-n-agias-aikaterinis-soyez-apo-ton-patriarchi-alexandreias/?lang=en',
+              'https://www.almasryalyoum.com/news/details/2751297',
+              'https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-leontopoleos/'],
+  'checked': '2026-12-16'}]
+
 ROWS = {
     "alexandria": AX_ROWS,
     "ax-pelusium": PELUSIUM_ROWS,
+    "ax-ermoupolis": ERMOUPOLIS_ROWS,
     "ax-leontopolis": [{'id': 'eg-ax-ismailia-saint-menas',
   'parent': 'ax-leontopolis',
   'country': 'EG',
@@ -500,7 +618,7 @@ ROWS = {
   'sources': ['https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-leontopoleos/',
               'https://www.patriarchateofalexandria.com/enthronisi-toy-sev-mitropolitoy-leontopoleos-k-gavriil-apo-tin-athm/',
               'https://www.almasryalyoum.com/news/details/3027761'],
-  'checked': '2026-12-16'}],
+  'checked': '2026-12-16'}] + LEONTOPOLIS_REVIEW_ADDITIONS,
     "sinai": SINAI_ROWS,
     "ru-north-africa": RUSSIAN_ROWS,
 }
@@ -601,19 +719,36 @@ for _branch in ROWS.values():
     for _row in _branch:
         _row.update(PUBLISHED_CONTACTS.get(_row["id"], {}))
 
+VENUE_REVIEW = {'eg-sinai-cairo-dependency': {'address': ['18 Midan El-Daher',
+                                           'Cairo 11271, Cairo Governorate, Egypt'],
+                               'sources': ['https://www.sinaimonastery.com/st-catherine/index.php/en/description/shrines-dependencies/cairo-dependency',
+                                           'https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=188']},
+ 'eg-sinai-cairo-catherine-chapel': {'address': ['18 Midan El-Daher',
+                                                 'Cairo 11271, Cairo Governorate, Egypt'],
+                                     'sources': ['https://www.sinaimonastery.com/st-catherine/index.php/en/description/shrines-dependencies/cairo-dependency',
+                                                 'https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=188',
+                                                 'https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                                     'phones': ['+20224828513'],
+                                     'contact_sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                                     'contact_checked': '2026-12-16'}}
+for _branch in ROWS.values():
+    for _row in _branch:
+        _row.update(VENUE_REVIEW.get(_row["id"], {}))
+
 EXPECTED = {
+    "ax-ermoupolis": 3,
     "alexandria": 30,
     "ax-pelusium": 4,
-    "ax-leontopolis": 1,
-    "sinai": 6,
+    "ax-leontopolis": 2,
+    "sinai": 10,
     "ru-north-africa": 5,
 }
-EXPECTED_TOTAL = 46
+EXPECTED_TOTAL = 54
 ALLOWED_KINDS = {"parish", "monastery"}
 ALLOWED_RANKS = {
     "Parish", "Church", "Patriarchal Church", "Cathedral", "Chapel",
     "Patriarchal Monastery", "Dependency", "Hermitage",
-    "Church Under Construction",
+    "Church Under Construction", "Monastery", "Basilica",
 }
 ENGLISH_NAMES = {
     item["id"]: item["name"]
@@ -716,7 +851,8 @@ def validate_candidate_ledger():
             summary.get("alexandria") != 30 or
             summary.get("ax-pelusium") != EXPECTED["ax-pelusium"] or
             summary.get("ax-leontopolis") != EXPECTED["ax-leontopolis"] or
-            summary.get("sinai") != 6 or
+            summary.get("ax-ermoupolis") != EXPECTED["ax-ermoupolis"] or
+            summary.get("sinai") != EXPECTED["sinai"] or
             summary.get("ru-north-africa") != 5):
         raise ValueError("Egypt candidate ledger totals are out of sync")
     required_lists = (
