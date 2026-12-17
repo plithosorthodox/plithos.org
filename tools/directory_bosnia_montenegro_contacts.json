@@ -18524,5 +18524,36 @@
       "https://mail.radionevesinje.com/index.php/vijesti/region/item/6869-u-rastanima-osvestana-novoizgradena-crkva-svetog-velikomucenika-prokopija"
     ],
     "checked": "2026-12-16"
+  },
+  "ba-sr-military-bileca-saint-basil-ostrog": {
+    "address": [
+      "Kasarna Bilećki borci bb, 89230 Bileća",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 59 381 718",
+      "+387 66 119 873"
+    ],
+    "emails": [
+      "aleksssandar@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+    ],
+    "contact_checked": "2026-12-16",
+    "sources": [
+      "https://os.mod.gov.ba/o-oruzanim-snagama-bih/tradicija/3-pjesadijski-puk-os-bih/vijesti/default.aspx?id=67807&langTag=hr-HR",
+      "https://os.mod.gov.ba/operativna-komanda/4-pjesadijska-brigada/vijesti/default.aspx?id=69582&langTag=bs-BA",
+      "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-bileckoj-kasarni/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-donje-vrbno-john-baptist": {
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.com/?p=43885",
+      "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=60608.html",
+      "https://trebinje.rs.ba/wp-content/uploads/2022/09/PPG-Trebinje_PLAN-JUL-2022_text_final-1.pdf#page=51"
+    ],
+    "checked": "2026-12-16"
   }
 }

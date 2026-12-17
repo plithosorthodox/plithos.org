@@ -13,11 +13,11 @@
     "sr-dabar-bosna": 153,
     "sr-milesevo": 26,
     "sr-montenegro-littoral": 202,
-    "sr-zahumlje-herzegovina": 261,
+    "sr-zahumlje-herzegovina": 263,
     "sr-zvornik-tuzla": 627,
-    "BA": 1585,
+    "BA": 1587,
     "ME": 346,
-    "total": 1931,
+    "total": 1933,
     "sr-bosnia-military-chaplaincy": 3
   },
   "candidates": [
@@ -9260,6 +9260,166 @@
           "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-vrapcicima-2/"
         ],
         "note": "Separate cemeteries confirmed, with differing civic descriptions of structures. The 2026 consecration names a Theotokos chapel in Vrapčići without identifying its cemetery. The Life-Giving Spring dedication maps to the existing Podvornica entry. Hold a second venue until the Diocese's distinct 2026 site can be tied to a specific cemetery or address."
+      }
+    ]
+  },
+  "bileca_worship_site_reconciliation": {
+    "checked": "2026-12-16",
+    "sites": [
+      {
+        "retired_record": {
+          "id": "ba-sr-zah-church-bileca-barracks-saint-basil",
+          "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+          "kind": "parish",
+          "rank": "Church",
+          "name": "Saint Basil of Tvrdoš and Ostrog Serbian Orthodox Military Church",
+          "local": "Храм Светог Василија Тврдошког и Острошког у касарни Билећки борци",
+          "seat": "Bileća",
+          "country": "BA",
+          "address": [
+            "Kasarna Bilećki borci bb, 89230 Bileća",
+            "Bosnia and Herzegovina"
+          ],
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-kasarni-bilecki-borci/",
+            "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-bileckoj-kasarni/",
+            "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+          ],
+          "checked": "2026-12-16",
+          "phones": [
+            "+387 59 381 718",
+            "+387 66 119 873"
+          ],
+          "emails": [
+            "aleksssandar@gmail.com"
+          ],
+          "contact_sources": [
+            "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+          ],
+          "contact_checked": "2026-12-16"
+        },
+        "active_id": "ba-sr-military-bileca-saint-basil-ostrog",
+        "proof": "Same dedication, locality and serving body or installation. The earlier listing retains the verified address and public contacts."
+      },
+      {
+        "retired_record": {
+          "id": "ba-sr-zah-church-donje-vrbno-saint-john-baptist",
+          "parent": "ba-sr-zah-parish-2-bilecka-parohija",
+          "kind": "parish",
+          "rank": "Church",
+          "name": "Saint John the Baptist Serbian Orthodox Church in Donje Vrbno",
+          "local": "Храм Светог Јована Крститеља у Доњем Врбну",
+          "seat": "Donje Vrbno, Trebinje",
+          "country": "BA",
+          "address": [
+            "Donje Vrbno, Trebinje",
+            "Bosnia and Herzegovina"
+          ],
+          "sources": [
+            "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=60608.html",
+            "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=22267.html",
+            "https://trebinje.rs.ba/wp-content/uploads/2022/09/PPG-Trebinje_PLAN-JUL-2022_text_final-1.pdf#page=51"
+          ],
+          "checked": "2026-12-16",
+          "phones": [
+            "+387 65 937 410"
+          ],
+          "emails": [
+            "daniloboro@yahoo.com"
+          ],
+          "contact_sources": [
+            "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+          ],
+          "contact_checked": "2026-12-16"
+        },
+        "active_id": "ba-sr-zah-church-donje-vrbno-john-baptist",
+        "proof": "Same dedication, locality and serving body or installation. The earlier listing retains the verified address and public contacts."
+      }
+    ]
+  },
+  "ba_zahumlje_capljina_popovo_followup": {
+    "checked": "2026-12-16",
+    "country": "BA",
+    "scope": "Čapljina and lower Popovo Polje parish facilities and recurring Orthodox worship sites.",
+    "venues": [
+      {
+        "id": "ba-sr-zah-worship-site-oplicici-protection-theotokos",
+        "parent": "ba-sr-zah-parish-3-parohija-mostarska",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/arhijerejska-liturgija-u-oplicicima/",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=60278.html",
+          "https://eparhija-zahumskohercegovacka.org/category/mostar/treca-parohija-mostarska/page/5/"
+        ],
+        "note": "The Diocese records the recurring official Liturgy at the village cemetery near the church site and its 2022 episcopal service while the new church neared completion. The 2022 report is filed under Third Mostar; current role address, phone and email are separately listed for that parish. A completed church or a second distinct worship body has not been established.",
+        "public_role_contact": {
+          "phones": [
+            "+387 36 554 121",
+            "+387 66 871 089"
+          ],
+          "emails": [
+            "radic.neo84@gmail.com"
+          ],
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+          ]
+        }
+      },
+      {
+        "id": "ba-sr-zah-chapel-brestovnik-recice-orthodox-cemetery",
+        "parent": "ba-sr-zah-parish-capljina",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=9549.html",
+          "https://prebilovci.net/index.php/srb/2015-07-17-11-18-06/iz-istorije-capljinske-pravoslavne-parohije",
+          "https://capljina.ba/o-gradu/mjesne-zajednice/"
+        ],
+        "note": "The official Čapljina parish facilities list explicitly includes this cemetery chapel and describes restoration. The contemporary local parish history records the rebuilt chapel and identifies Brestovnik as the exact cemetery. The City locates Rečice within present-day Domanovići in Čapljina. Public contact is separately published for the current serving Čapljina Parish.",
+        "public_role_contact": {
+          "phones": [
+            "+387 66 774 555"
+          ],
+          "emails": [
+            "spcocapljina@gmail.com",
+            "igor.mastilovic@hotmail.com"
+          ],
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+          ]
+        }
+      },
+      {
+        "id": "ba-sr-zah-worship-site-cavas-memorial",
+        "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=31106.html",
+          "https://mitropolija.com/2022/08/11/pomen-za-101-zrtvu-ustaskog-zlocina-u-selu-cavas/",
+          "https://rts.rs/vesti/region/6017363/pomen-srpske-zrtve-popovo-polje.html"
+        ],
+        "note": "The Diocese documents the Divine Liturgy and memorial service organized year after year. The Montenegro-Littoral Metropolis identifies the memorial ossuary and records a 2022 service. The 2026 state broadcaster confirms the renewed memorial, current service, and Ravno municipality. More specific current numbered parish responsibility was not established. The published rank refers to the recurring site."
+      },
+      {
+        "id": "ba-sr-zah-chapel-rzani-do-jagodnjaca-memorial",
+        "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+        "sources": [
+          "https://radiotrebinje.com/vijest/u-velicanima-i-rzanom-dolu-obiljezeno-85-godina-od-ustaskog-zlocina?lang=cir",
+          "https://radiotrebinje.com/vijest/ukraden-bakar-sa-spomen-kapele-kod-jame-jagodnjaca-rzani-do/",
+          "https://trebinje.rs.ba/wp-content/uploads/2022/05/PPG-Trebinje_NACRT_ELABORAT-MAJ-2022_BP-VS-FINAL.pdf#page=108"
+        ],
+        "note": "The city plan places the named site within Trebinje. Local public radio independently documents the specific standing memorial chapel, and the 2026 report identifies the recurring Orthodox parastas at its memorial ossuary. Its location is distinct from the two standing venues in Veličani. A historical episcopal service and a 2019 notice quoting the Orthodox church committee are preserved in the audit."
+      }
+    ],
+    "additional_evidence": {
+      "rzani_episcopal_service": "https://www.glassrpske.com/cir/novosti/drustvo/sjecanje-na-zrtve-jame-jagodnjace/59882",
+      "rzani_church_committee_notice": "https://radiotrebinje.com/vijest/pocela-sedmica-stradanja-popovopoljskih-srba-u-drugom-svjetskom-ratu/",
+      "rzani_2025_observance": "https://trebinjelive.info/2025/06/21/liturgija-i-pomen-zrtvama-ustaskih-zlocina-u-popovom-polju-84-godine-od-strasnog-pokolja-nad-srbima?lang=cir"
+    },
+    "held": [
+      {
+        "place": "Pandurica, Vođeni, Ljubinje",
+        "sources": [
+          "https://opstinaljubinje.org/wp-content/uploads/2025/02/Tekstualni_dio_PPO_Ljubinje_prijedlog_skupstina.pdf#page=192",
+          "https://radiotrebinje.com/vijest/obnovljena-spomen-kapela-pandurica/"
+        ],
+        "note": "Municipal plan confirms the exact locality and radio confirms restored standing memorial structure. Recurring Orthodox worship or specific canonical chapel oversight remain unverified."
       }
     ]
   }

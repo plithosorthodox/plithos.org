@@ -956,7 +956,66 @@ VENUE_REVIEW = {'eg-sinai-cairo-dependency': {'address': ['18 Midan El-Daher',
                                      'sources': ['https://exarchate-africa.ru/pressa-o-nas/egipet-kak-portal-v-afriku/',
                                                  'https://exarchate-africa.ru/novosti/episkop-luhoviczkij-evfimij-sovershil-pervuyu-liturgiyu-v-hrame-vseh-svyatyh-v-zemle-egipetskoj-prosiyavshih-v-g-el-dabaa-egipet/',
                                                  'https://exarchate-africa.ru/en/news/the-chairman-of-the-decr-attended-the-minor-consecration-of-a-church-at-the-construction-site-of-the-el-dabaa-nuclear-power-plant-in-egypt/'],
-                                     'checked': '2026-12-16'}}
+                                     'checked': '2026-12-16'},
+ 'eg-ax-alexandria-annunciation': {'name': 'Cathedral of the Annunciation of the Theotokos in '
+                                           'Alexandria',
+                                   'local': 'Καθεδρικός Ιερός Ναός Ευαγγελισμού της Θεοτόκου',
+                                   'rank': 'Cathedral',
+                                   'address': ['Al Atarin Mosque Street, Al Attarin',
+                                               'Alexandria, Alexandria Governorate, Egypt'],
+                                   'services': ['Temporarily closed for restoration. Reopening is '
+                                                'planned for early 2027.'],
+                                   'sources': ['https://ekalexandria.org/el/2026/10/19/%CE%B1%CF%80%CE%BF%CF%84%CE%B5%CE%BB%CE%B5%CF%83%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%AE-%CE%BA%CE%B9-%CE%B5%CF%80%CE%B9%CF%84%CF%85%CF%87%CE%AE%CF%82-%CE%B7-%CF%84%CE%B1%CE%BA%CF%84%CE%B9%CE%BA%CE%AE/',
+                                               'https://www.patriarchateofalexandria.com/i-kyriaki-tis-orthodoxias-sto-patriarcheio-alexandreias/?lang=en',
+                                               'https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=31.19522&lon=29.89597&zoom=18&addressdetails=1&accept-language=en'],
+                                   'checked': '2026-12-16'},
+ 'eg-ax-alexandria-catherine-consulate': {'name': 'Chapel of Saint Catherine at the Benakeio '
+                                                  'Complex in Alexandria',
+                                          'local': 'Ιερό Παρεκκλήσιο Αγίας Αικατερίνης του '
+                                                   'Ελληνικού Τετραγώνου',
+                                          'rank': 'Chapel',
+                                          'address': ['Benakeio Complex, 63 Alexander the Great '
+                                                      'Street, Shatby',
+                                                      'Alexandria, Alexandria Governorate, Egypt'],
+                                          'sources': ['https://ekalexandria.org/el/2026/11/26/%CF%84%CE%B9%CE%BC%CE%AE%CE%B8%CE%B7%CE%BA%CE%B5-%CE%B7-%CE%B1%CE%B3%CE%AF%CE%B1-%CE%B1%CE%B9%CE%BA%CE%B1%CF%84%CE%B5%CF%81%CE%AF%CE%BD%CE%B7-%CF%83%CF%84%CE%BF-%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9/',
+                                                      'https://ekalexandria.org/el/2026/05/20/%CE%B1%CF%81%CF%87%CE%B9%CE%B5%CF%81%CE%B1%CF%84%CE%B9%CE%BA%CE%AE-%CE%B8%CE%B5%CE%AF%CE%B1-%CE%BB%CE%B5%CE%B9%CF%84%CE%BF%CF%85%CF%81%CE%B3%CE%AF%CE%B1-%CF%83%CF%84%CE%B7%CE%BD-%CE%B1%CE%B3%CE%AF/',
+                                                      'https://www.mfa.gr/egypt/en/consulate-general-alexandria/'],
+                                          'checked': '2026-12-16'},
+ 'eg-ax-alexandria-george-retirement-home': {'name': 'Chapel of Saint George at the Kaniskereio '
+                                                     'Foundation in Alexandria',
+                                             'local': 'Ιερό Παρεκκλήσιο Αγίου Γεωργίου του '
+                                                      'Κανισκερείου Ιδρύματος',
+                                             'rank': 'Chapel',
+                                             'address': ['Kaniskereio Foundation, Abd Al Hamid '
+                                                         'Ahmed Abou Hif Street, Shatby',
+                                                         'Alexandria, Alexandria Governorate, '
+                                                         'Egypt'],
+                                             'sources': ['https://ekalexandria.org/el/%CE%BA%CE%BF%CE%B9%CE%BC%CE%B7%CF%84%CE%AE%CF%81%CE%B9%CE%B1/%CE%B5%CE%BA%CE%BA%CE%BB%CE%B7%CF%83%CE%AF%CE%B5%CF%82/%CE%AC%CE%B3%CE%B9%CE%BF%CF%82-%CE%B3%CE%B5%CF%8E%CF%81%CE%B3%CE%B9%CE%BF%CF%82-%CE%BA%CE%B1%CE%BD%CE%B9%CF%83%CE%BA%CE%AD%CF%81%CE%B5%CE%B9%CE%BF/',
+                                                         'https://ekalexandria.org/el/2025/04/22/%CE%BF-%CE%B5%CF%83%CF%80%CE%B5%CF%81%CE%B9%CE%BD%CF%8C%CF%82-%CF%84%CE%BF%CF%85-%CE%B1%CE%B3-%CE%B3%CE%B5%CF%89%CF%81%CE%B3%CE%AF%CE%BF%CF%85-%CF%83%CF%84%CE%BF-%CE%BA%CE%B1%CE%BD%CE%B9%CF%83%CE%BA/',
+                                                         'https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=31.208713&lon=29.914745&zoom=18&addressdetails=1&accept-language=en'],
+                                             'checked': '2026-12-16'},
+ 'eg-ax-alexandria-archangels': {'address': ['Greek school compound, Ibrahimiya',
+                                             'Alexandria, Alexandria Governorate, Egypt'],
+                                 'services': ['Divine Liturgy on Sundays and major feasts.'],
+                                 'sources': ['https://ekalexandria.org/el/%CE%BA%CE%BF%CE%B9%CE%BC%CE%B7%CF%84%CE%AE%CF%81%CE%B9%CE%B1/%CE%B5%CE%BA%CE%BA%CE%BB%CE%B7%CF%83%CE%AF%CE%B5%CF%82/%CF%80%CE%B1%CE%BC%CE%BC%CE%B5%CE%B3%CE%AF%CF%83%CF%84%CF%89%CE%BD-%CF%84%CE%B1%CE%BE%CE%B9%CE%B1%CF%81%CF%87%CF%8E%CE%BD-%CE%B9%CE%BC%CF%80%CF%81%CE%B1%CE%B7%CE%BC%CE%AF%CE%B1/',
+                                             'https://ekalexandria.org/el/2026/11/09/%CE%B7-%CE%B5%CE%BF%CF%81%CF%84%CE%AE-%CF%84%CE%B7%CF%82-%CF%83%CF%85%CE%BD%CE%AC%CE%BE%CE%B5%CF%89%CF%82-%CF%84%CF%89%CE%BD-%CF%80%CE%B1%CE%BC%CE%BC%CE%AD%CE%B3%CE%B9%CF%83%CF%84%CF%89%CE%BD-%CF%84/'],
+                                 'checked': '2026-12-16'},
+ 'eg-ax-alexandria-dormition-greek-cemetery': {'address': ['Greek Community Cemetery, Shatby',
+                                                           'Alexandria, Alexandria Governorate, '
+                                                           'Egypt'],
+                                               'sources': ['https://ekalexandria.org/el/%CE%BA%CE%BF%CE%B9%CE%BC%CE%B7%CF%84%CE%AE%CF%81%CE%B9%CE%B1/%CE%B5%CE%BA%CE%BA%CE%BB%CE%B7%CF%83%CE%AF%CE%B5%CF%82/%CE%BA%CE%BF%CE%B9%CE%BC%CE%AE%CF%83%CE%B5%CF%89%CF%82-%CF%84%CE%B7%CF%82-%CE%B8%CE%B5%CE%BF%CF%84%CF%8C%CE%BA%CE%BF%CF%85-%CE%BA%CE%BF%CE%B9%CE%BC%CE%B7%CF%84%CE%AE%CF%81%CE%B9%CE%B1-%CE%B5-%CE%BA/',
+                                                           'https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                                               'checked': '2026-12-16'},
+ 'eg-ax-cairo-panteleimon-hospital': {'address': ['Greek Community Hospital, 15 El Sarayat Street, '
+                                                  'Abbassia',
+                                                  'Cairo, Cairo Governorate, Egypt'],
+                                      'sources': ['https://ekkairo.org/2026/04/10/megali_paraskevi_cairo-3/',
+                                                  'https://ekkairo.org/%CE%B5%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%AF%CE%B1/',
+                                                  'https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                                      'checked': '2026-12-16'},
+ 'eg-ax-alexandria-nicholas-womens-monastery': {'sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/',
+                                                            'https://ekalexandria.org/el/2026/12/07/%CE%B7-%CE%B5%CE%BF%CF%81%CF%84%CE%AE-%CF%84%CE%BF%CF%85-%CE%B1%CE%B3%CE%AF%CE%BF%CF%85-%CE%BD%CE%B9%CE%BA%CE%BF%CE%BB%CE%AC%CE%BF%CF%85-%CF%83%CF%84%CE%BF%CE%BD-%CE%B9%CE%B5%CF%81%CF%8C-%CE%BD%CE%B1/'],
+                                                'checked': '2026-12-16'}}
 for _branch in ROWS.values():
     for _row in _branch:
         _row.update(VENUE_REVIEW.get(_row["id"], {}))

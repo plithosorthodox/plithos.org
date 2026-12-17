@@ -7,13 +7,13 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 835,
+    "total": 853,
     "contacts": 9,
     "ge-zugdidi": 50,
     "ge-poti": 13,
     "ge-nikortsminda": 6,
     "ge-khoni": 8,
-    "ge-shemokmedi": 26,
+    "ge-shemokmedi": 36,
     "ge-vani": 14,
     "ge-chiatura": 99,
     "ge-manglisi": 15,
@@ -41,7 +41,8 @@
     "ge-tsilkani": 9,
     "ge-stepantsminda": 12,
     "ge-mtskheta-tbilisi": 51,
-    "ge-batumi": 29
+    "ge-batumi": 29,
+    "ge-skhalta": 8
   },
   "candidates": [
     {
@@ -4259,5 +4260,280 @@
         "reason": "New 2026 evidence confirms a congregation attended ordination Liturgy. The hierarch's contact address matches the independently mapped Saints Joachim and Anna church. Separate public worship space and entrance cannot yet be confirmed."
       }
     ]
+  },
+  "ge_skhalta_first": {
+    "v": 1,
+    "status": "verified_increment",
+    "checked": "2026-12-16",
+    "authority": "https://patriarchate.ge/news/182",
+    "scope": "Skhalta Eparchy, first pass across Keda, Shuakhevi and Khulo municipalities",
+    "released": [
+      {
+        "id": "ge-skhalta-kinchauri-nativity-skhalta",
+        "reason": "Georgia Parliament documents public Divine Liturgy here on July 9, 2026. Historical church directory identifies active male monastery. Current destination guide identifies the exact village of Kinchauri. Publish one row for the cathedral and monastery at the same site.",
+        "sources": [
+          "https://www.parliament.ge/media/news/parlamentis-tsevrebi-zemo-acharashi-skhaltis-qovladtsminda-ghvtismshoblis-shobis-sakhelobis-tadzarshi-lotsvas-daestsrnen",
+          "https://orthodoxy.ge/tsnobarebi/monastrebi.htm",
+          "https://explore-georgia.ge/ka/adgilebi/skhaltis-tadzari"
+        ]
+      },
+      {
+        "id": "ge-skhalta-khulo-andrew-cathedral",
+        "reason": "Adjara public broadcaster reports May 2026 feast-day Liturgy. Church roster independently shows 2026 assignments. Exact street number was not published, only Khulo town location.",
+        "sources": [
+          "https://ajaratv.ge/news/160976-martlmadidebeli-eklesia-andria-pirveltsodebulis-khsenebis-dghes-aghnishnavs",
+          "https://mematiane.ge/church.php?id=1962",
+          "https://madloba.info/ka/khulo/kuda-poiti/sobor-imeni-andreia-pervozvannogo-v-khulo/"
+        ]
+      },
+      {
+        "id": "ge-skhalta-khichauri-iverian-icon",
+        "reason": "Patriarchate announced and reported October 25, 2026 Liturgy and public baptism at the church beside the Saint Tbel Abuseridze University. Regional tourism corroborates visitor location. University admissions lines are not parish contacts.",
+        "sources": [
+          "https://sazu.ge/posts/post/3214",
+          "https://sazu.ge/posts/post/3201",
+          "https://visitajara.com/ka/sights/211"
+        ]
+      },
+      {
+        "id": "ge-skhalta-shuakhevi-holy-trinity",
+        "reason": "Consecrated May 2025. January 2026 public Christmas Liturgy was celebrated by the Archbishop of Skhalta. Local reporting locates it beside municipal hall; use the landmark, since public office records themselves disagree between Tamar Mepe numbers 22 and 30.",
+        "sources": [
+          "https://www.mematiane.ge/church.php?id=2029",
+          "https://gazetiajara.ge/%E1%83%A8%E1%83%9D%E1%83%91%E1%83%90-%E1%83%93%E1%83%90-%E1%83%90%E1%83%9A%E1%83%98%E1%83%9A%E1%83%9D-%E1%83%A1%E1%83%AE%E1%83%90%E1%83%9A%E1%83%97%E1%83%98%E1%83%A1-%E1%83%94%E1%83%9E%E1%83%90/",
+          "https://batumelebi.netgazeti.ge/news/77569/"
+        ]
+      },
+      {
+        "id": "ge-skhalta-gamonatlevi-saint-george",
+        "reason": "2026 Maretoba organizers and regional news document public Liturgy at the named church; current government tourism identifies the site in Mareti Gorge. Include without attributing a current rector based on older press.",
+        "sources": [
+          "https://imtavroba.ge/news/mtavroba/shuakhevis-munitsipalitetshi-sakhalkho-dghesastsauli-maretoba-gaimarta",
+          "https://batumievents.com/Event/2995?lang=ge",
+          "https://visitajara.com/ka/sights/48"
+        ]
+      },
+      {
+        "id": "ge-skhalta-keda-saint-nicholas",
+        "reason": "Keda municipality's venue page publishes Kostava Street. 2026 public Christmas liturgy confirmed. Historical consecration and rector evidence corroborate canonical identity.",
+        "sources": [
+          "https://keda.gov.ge/ru/things-to-see/other/saint-nikoloz-church/130",
+          "https://gazetiajara.ge/%E1%83%A8%E1%83%9D%E1%83%91%E1%83%90-%E1%83%93%E1%83%90-%E1%83%90%E1%83%9A%E1%83%98%E1%83%9A%E1%83%9D-%E1%83%A1%E1%83%AE%E1%83%90%E1%83%9A%E1%83%97%E1%83%98%E1%83%A1-%E1%83%94%E1%83%9E%E1%83%90/",
+          "https://mematiane.ge/product-details.php?id=10393"
+        ]
+      },
+      {
+        "id": "ge-skhalta-zvare-saint-george",
+        "reason": "Diocese record confirms 2024 named priest at same active church consecrated in 2003. Adjara visitor site and 2026 municipal proceedings independently confirm the church and village.",
+        "sources": [
+          "https://www.mematiane.ge/church.php?id=1911",
+          "https://mematiane.ge/eparchy.php?id=153",
+          "https://visitajara.com/ka/sights/24"
+        ]
+      },
+      {
+        "id": "ge-skhalta-zesopeli-seraphim-sarov",
+        "reason": "Diocese record gives 2024 named rector under Skhalta. Municipal documentation lists the Zesopeli church among three active venues. National encyclopedia corroborates village location.",
+        "sources": [
+          "https://mematiane.ge/eparchy.php?id=153",
+          "https://keda.gov.ge/files/media-centre/news-events/2024/01-2024/dgis-wesrigi-da-sakitkhebi.pdf#page=63",
+          "https://georgianencyclopedia.ge/ka/form/10715"
+        ]
+      }
+    ],
+    "held": [
+      {
+        "venue": "Khulo Annunciation Church",
+        "sources": [
+          "https://www.mematiane.ge/church.php?id=1886",
+          "https://mapcarta.com/N5160387421"
+        ],
+        "reason": "Distinct mapped building and 2008-2009 patriarchate archive records exist, but ongoing parish worship has not been independently confirmed."
+      },
+      {
+        "venue": "Oladauri Transfiguration",
+        "sources": [
+          "https://www.visitbatumi.com/public/ka/catalog/162-shuakhevis-turistuli-marshuti",
+          "https://karibche.ge/tsmindanebi/tsminda-mamani/3768-dedis-nugeshis-darad.html"
+        ],
+        "reason": "Official tourism declares an active Transfiguration church in Oladauri, but some archival church reporting calls its village church Saint George and other references locate Gamonatlevi within the Oladauri area. Holding distinct row pending exact identity corroboration."
+      },
+      {
+        "venue": "Saint Eudemoz Diasamidze Church in Keda",
+        "sources": [
+          "https://locvani.ge/tadzrebi/sia/q",
+          "https://madloba.info/ka/keda/kuda-poiti/"
+        ],
+        "reason": "Maps list a distinct dedicated venue. The episcopal assignment and current services require corroboration."
+      }
+    ],
+    "contact": "No exact local published clergy or church desk contact corroborated. Patriarchate general contact and university contact kept out of leaf rows.",
+    "reference_counts": {
+      "source": "https://religion.gov.ge/cults/table/table.php",
+      "vintage": "2017 online inventory, historical cross-check only",
+      "historic_active_orthodox": {
+        "Keda": 4,
+        "Khulo": 5,
+        "Shuakhevi": 4
+      }
+    }
+  },
+  "ge_shemokmedi_guria_first_followup": {
+    "v": 1,
+    "status": "verified_increment",
+    "checked": "2026-12-16",
+    "authority": "https://patriarchate.ge/news/162",
+    "scope": "Guria, Shemokmedi Eparchy: Ozurgeti, Lanchkhuti and Chokhatauri municipalities",
+    "historical_count": {
+      "source": "https://religion.gov.ge/cults/table/table.php",
+      "Orthodox": 89,
+      "Ozurgeti": 42,
+      "Lanchkhuti": 24,
+      "Chokhatauri": 23
+    },
+    "previous_count": 26,
+    "released": [
+      {
+        "id": "ge-shemokmedi-dvabzu-saint-george",
+        "reason": "The national encyclopedia explicitly identifies an active Saint George church. Ozurgeti government locates it at the village center. The separate nameless ruined basilica in Dvabzu is excluded.",
+        "sources": [
+          "https://www.ozurgeti.gov.ge/listing/47",
+          "https://georgianencyclopedia.ge/ka/pdf-export/4033#page=1",
+          "https://guria.gov.ge/geo/static/260"
+        ]
+      },
+      {
+        "id": "ge-shemokmedi-makvaneti-annunciation",
+        "reason": "Ozurgeti government lists the Annunciation at Makvaneti. Clergy history records the re-established congregation in the new church beside the historic church, and the eparchy survey confirms its affiliation. The village group includes two Makvanetis; address retains community name until the exact village is corroborated.",
+        "sources": [
+          "https://www.ozurgeti.gov.ge/listing/52",
+          "https://mematiane.ge/product-details.php?id=15346",
+          "https://www.karibche.ge/eklesia/eparqiebi/811-khelmrudetha-kvali-akhlac-atyvia-shemoqmedis-monastershi-dacul-khatebs.html"
+        ]
+      },
+      {
+        "id": "ge-shemokmedi-tskhemliskhidi-saint-nicholas",
+        "reason": "Ozurgeti government identifies the village church and the church's eparchy survey names it. The record uses the published village and dedication, without assuming the old unverified service schedule.",
+        "sources": [
+          "https://www.ozurgeti.gov.ge/listing/61",
+          "https://www.karibche.ge/eklesia/eparqiebi/811-khelmrudetha-kvali-akhlac-atyvia-shemoqmedis-monastershi-dacul-khatebs.html"
+        ]
+      },
+      {
+        "id": "ge-shemokmedi-goraberezhouli-cyprian-justina",
+        "reason": "The Chokhatauri official plan gives the exact dedication and village. A diocesan clergy record identifies liturgical service at this church in 2025. The visitor guide confirms the village's Saint Justina church.",
+        "sources": [
+          "https://chokhatauri.gov.ge/wp-content/uploads/2023/12/%E1%83%92%E1%83%90%E1%83%9C%E1%83%99%E1%83%90%E1%83%A0%E1%83%92%E1%83%A3%E1%83%9A%E1%83%94%E1%83%91%E1%83%90_62_%E1%83%93%E1%83%90%E1%83%9C%E1%83%90%E1%83%A0%E1%83%97%E1%83%98_1.pdf#page=85",
+          "https://mematiane.ge/subproduct-details.php?id=15383",
+          "https://travelguide.ge/ka/regions/goraberezhouli"
+        ]
+      },
+      {
+        "id": "ge-shemokmedi-chokhatauri-gregory-khandzta",
+        "reason": "Municipal 2024-2027 plan identifies the standing church beside the municipal hall. Official streets ordinance places it on Tsereteli Street. Use a street and landmark, since no confirmed distinct building number was printed.",
+        "sources": [
+          "https://chokhatauri.gov.ge/wp-content/uploads/2023/12/%E1%83%92%E1%83%90%E1%83%9C%E1%83%99%E1%83%90%E1%83%A0%E1%83%92%E1%83%A3%E1%83%9A%E1%83%94%E1%83%91%E1%83%90_62_%E1%83%93%E1%83%90%E1%83%9C%E1%83%90%E1%83%A0%E1%83%97%E1%83%98_1.pdf#page=85",
+          "https://matsne.gov.ge/ka/document/view/2856260"
+        ]
+      },
+      {
+        "id": "ge-shemokmedi-chachieti-saint-shalva",
+        "reason": "Municipal plan explicitly lists this standing church in Chachieti. The eparchy church survey independently lists the same dedication in the same village. Distinct from the cathedral of the same name in Akhaltsikhe in Samtskhe.",
+        "sources": [
+          "https://chokhatauri.gov.ge/wp-content/uploads/2023/12/%E1%83%92%E1%83%90%E1%83%9C%E1%83%99%E1%83%90%E1%83%A0%E1%83%92%E1%83%A3%E1%83%9A%E1%83%94%E1%83%91%E1%83%90_62_%E1%83%93%E1%83%90%E1%83%9C%E1%83%90%E1%83%A0%E1%83%97%E1%83%98_1.pdf#page=85",
+          "https://www.karibche.ge/eklesia/eparqiebi/811-khelmrudetha-kvali-akhlac-atyvia-shemoqmedis-monastershi-dacul-khatebs.html"
+        ]
+      },
+      {
+        "id": "ge-shemokmedi-junetseri-saint-lazarus",
+        "reason": "The Guria state governor's church survey identifies a functioning Saint Lazarus under Archpriest Saba. Village reporting confirms that same pastor, the church and its patronal feast in Junetseri. The municipal naming law confirms Saint Lazarus Street in the village, but it is not used as exact church street without address evidence.",
+        "sources": [
+          "https://guria.gov.ge/geo/static/260",
+          "https://hodaara.ge/sazogadoeba/2086--.html",
+          "https://matsne.gov.ge/ka/document/view/1589081"
+        ]
+      },
+      {
+        "id": "ge-shemokmedi-etseri-saint-christopher",
+        "reason": "2025 local report documents inauguration and episcopal consecration of the village's sole church of this dedication. The older regional agency's account says it was under completion, superseded by later evidence.",
+        "sources": [
+          "https://guriismoambe.com/fr/archives/147442",
+          "https://guria.gov.ge/geo/static/260"
+        ]
+      },
+      {
+        "id": "ge-shemokmedi-ninoshvili-david-builder",
+        "reason": "Current location inventory maps the actual monastery. Eparchy's clerical record names its superior and exact village. Guria government independently distinguishes it from another Dormition church with a historical shared priest.",
+        "sources": [
+          "https://mematiane.ge/product-details.php?id=13350",
+          "https://guria.gov.ge/geo/static/260",
+          "https://locvani.ge/tadzrebi/sia/n"
+        ]
+      },
+      {
+        "id": "ge-shemokmedi-lanchkhuti-john-baptist",
+        "reason": "Eparchy survey independently lists Lanchkhuti's Baptist church. A local cathedral anniversary report identifies it as already serving the community when the Iverian cathedral was founded. Current mapped building beside Agarakis Cemetery is distinct. No current official service timetable or personal contact published.",
+        "sources": [
+          "https://www.karibche.ge/eklesia/eparqiebi/811-khelmrudetha-kvali-akhlac-atyvia-shemoqmedis-monastershi-dacul-khatebs.html",
+          "https://hodaara.ge/sazogadoeba/1981--20-.html",
+          "https://mapcarta.com/ka/W1192074238"
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "id": "ge-shemokmedi-lanchkhuti-iveron-cathedral",
+        "fields": [
+          "address",
+          "address_source"
+        ],
+        "sources": [
+          "https://madloba.info/ka/lanchkhuti/kuda-poiti/tserkov-sviatoi-bogoroditsy-iverskoi-v-lanchkhuti/"
+        ]
+      },
+      {
+        "id": "ge-shemokmedi-chokhatauri-saints-joachim-anna-cathedral",
+        "fields": [
+          "address",
+          "address_source"
+        ],
+        "sources": [
+          "https://matsne.gov.ge/ka/document/view/2856260"
+        ]
+      }
+    ],
+    "held": [
+      {
+        "place": "Saint Barbara in Sachamiaseri",
+        "reason": "September 2026 regional reporting says it still awaits funds to open. No worship venue at that address confirmed.",
+        "sources": [
+          "https://gurianews.com/satchamiaseri-_-sopheli-gzis-tsqhlisa-da-akhali-skolis-molodinshi/"
+        ]
+      },
+      {
+        "place": "Kvemo Kheti",
+        "reason": "2025 priest does serve at a village venue and roads funding identifies it. Current dedication cannot be inferred from past Saviour church alone.",
+        "sources": [
+          "https://mematiane.ge/subproduct-details.php?id=15383",
+          "https://www.matsne.gov.ge/ka/document/view/6359279"
+        ]
+      },
+      {
+        "place": "Lanchkhuti Saint Panteleimon",
+        "reason": "Eparchy roster confirms 1997 consecration, known priests through 2026. That priest's 2026 new Kokati appointment leaves current assignment unclear and there is no distinct public address yet.",
+        "sources": [
+          "https://www.mematiane.ge/church.php?id=2033"
+        ]
+      },
+      {
+        "place": "Lanchkhuti school chapel",
+        "reason": "The church school is identified by the Patriarchate and accreditation confirms a prayer room with separate entrance. Public access and distinct recurring worship require church confirmation. Exclude school office contacts.",
+        "sources": [
+          "https://patriarchate.ge/pages/page/3",
+          "https://eqe.ge/media/22215/32563325.pdf#page=8"
+        ]
+      }
+    ],
+    "contact": "No new public phone, email or active own site yet verified for these exact venues."
   }
 }

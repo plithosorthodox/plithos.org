@@ -5,10 +5,10 @@
   "policy": "Only current named bodies supported by competent first-party church sources are published. Count-only remainders, inaccessible rosters, construction projects, stale aggregate conflicts, inferred parentage, and unresolved physical-site duplicates remain here.",
   "name_language_note": "Exact official local source names are preserved where the competent Church does not publish a reliable English form. English rendering of those names is a separate editorial task and was not inferred during discovery.",
   "published_summary": {
-    "module_rows": 8467,
+    "module_rows": 8494,
     "directory_spine_parent_rows": 1,
-    "verified_body_rows": 8467,
-    "romanian_patriarchate_domestic_rows": 8413,
+    "verified_body_rows": 8494,
+    "romanian_patriarchate_domestic_rows": 8440,
     "ukrainian_vicariate_rows": 34,
     "serbian_eparchy_of_timisoara_rows": 20,
     "row_counts_by_parent": {
@@ -36,7 +36,7 @@
       "ro-covasna": 19,
       "ro-suceava": 5,
       "ro-alba-iulia": 86,
-      "ro-tulcea": 3,
+      "ro-tulcea": 30,
       "ro-salaj": 4,
       "ro-oradea": 18,
       "ro-giurgiu": 203,
@@ -703,6 +703,29 @@
       "List the working Saint Nectarius lower chapel during construction of the nave.",
       "Distinguish the two Alba Iulia Maieri churches. Treat the Pantocrator monastery, its Saint Menas church and the separate upstairs Saint John Jacob chapel as individual venues.",
       "Use the current parish website for the Ampoi III visitor address and public clergy phone. Mailing addresses and old contacts are held where current assignment is uncertain."
+    ]
+  },
+  "tulcea_danube_delta_monasteries_and_parishes": {
+    "checked": "2026-12-16",
+    "monastic_sites": 13,
+    "parish_cathedral_chapel_sites": 14,
+    "sources": [
+      "https://ziarullumina.ro/actualitate-religioasa/stiri/sinaxa-monahala-in-episcopia-tulcii-210477.html",
+      "https://protoieriacalarasi.ro/pelerini-din-independenta-la-manastirile-din-episcopia-tulcii",
+      "https://old.cjtulcea.ro/sites/cjtulcea/PrezentareaJudetului/Obiective%20Turistice/Documents/Ruta%20m%C4%83n%C4%83stirilor%20din%20jude%C8%9Bul%20Tulcea.pdf#page=1",
+      "https://patriarhia.ro/eparhii/episcopia-tulcii/"
+    ],
+    "decisions": [
+      "The November 2026 diocesan synaxis records 13 houses. The county route supplies locality and visitor contacts. Individual church evidence establishes affiliation before publishing.",
+      "Stipoc Saint Athanasius remains a candidate pending first-party jurisdiction confirmation. The county's Vovidenia and Uspenia are under the Lipovan Old Rite church and are excluded from the Romanian Patriarchate branch.",
+      "Cerbu's county phone predates the published change of abbot. The exact ministry and direct role phone could not be matched, so only the venue was listed.",
+      "The Măcin IV venue is on the hospital campus. The hospital switchboard was not used as a church phone.",
+      "Keep the Greek-founded Annunciation and Bulgarian-founded Saint George in the documented present Romanian eparchy. No church or office phone is inferred from a tourism office."
+    ],
+    "further_sources": [
+      "https://www.biblioteca-digitala.ro/reviste/indrumator-pastoral_tulcea/12_indrumator-pastoral_an-XII_nr-12_2020.pdf#page=526",
+      "https://ziarullumina.ro/actualitate-religioasa/stiri/sprijin-pentru-parohiile-defavorizate-din-episcopia-tulcii-205255.html",
+      "https://tulcealibrary.ro/portal/bisericile-din-judetul-tulcea/hramurile-bisericilor-din-judetul-tulcea/"
     ]
   }
 }

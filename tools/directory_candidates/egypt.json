@@ -959,5 +959,17 @@
       "https://copticocc.org/%D8%A7%D9%84%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D8%A7%D9%84%D8%A5%D8%AE%D8%A8%D8%A7%D8%B1%D9%8A-%D8%A7%D9%84%D9%8A%D9%88%D9%85%D9%8A-%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-31-%D8%A3%D9%83/"
     ],
     "finding": "Patriarchal announcement dated January 2021 identifies the very same existing chapel as elevated to a skete or hermitage, independently corroborated by the official Greek bishop biography. October 2026 local Greek Community announces open hierarchical worship there, still using the traditional church name in notices. Retain one stable existing ID. No precise public street or contact was verified. Caretaker affiliation in older articles does not identify a public present-day parish channel."
+  },
+  "eg_ax_alexandria_visitor_corrections": {
+    "checked": "2026-12-16",
+    "notes": {
+      "eg-ax-alexandria-annunciation": "The owner speaks of ongoing works and planned reopening at the start of the new year in its 19 October 2026 general assembly proceedings, lines 72-73. March Patriarchal 2025 Divine Liturgy article explicitly calls it a cathedral; the owner page also has the exact property pin 31.195171,29.896021. OpenStreetMap mapped cathedral way 655944907 and reverse lookup at that same building confirm the street. Owner permanent page describes normal practice before restoration; follow newer owner account for closure. Current first-party contact fields remain unchanged.",
+      "eg-ax-alexandria-catherine-consulate": "The May Greek Community report places the chapel alongside the consulate inside the Benakeio Complex. The November feast report confirms active annual worship. The Greek MFA prints the visitor address of the compound. No diplomatic account or telephone has been copied to the chapel.",
+      "eg-ax-alexandria-george-retirement-home": "The community names the operating worship site as the historic Kaniskereio chapel, and confirms Vespers there. Its own history identifies the retirement home's move to Manna. The community's map pin 31.208713,29.914745 matches the named street in reverse geocoding. Omit the nearest-building number 19 because its assignment to the chapel was not verified.",
+      "eg-ax-alexandria-archangels": "The owner reports both the Greek school compound and Sundays/major feasts on the venue page. November 2026 service also confirms operation. The pin is at the Greek school compound and the two same-block streets include Idfu and Youssef Fahmy Othman; its proper entrance is uncertain, so use the named compound.",
+      "eg-ax-alexandria-dormition-greek-cemetery": "The individual Greek Community chapel page explicitly places the cemetery worship site in Shatby. Preserve distinction from both the separate Arabic-speaking Community Cemetery and the separate Arabic-speaking Dormition church.",
+      "eg-ax-cairo-panteleimon-hospital": "The Greek Community confirms Holy Friday attendance at the on-site Saint Panteleimon church, and its central contact page explicitly gives the hospital's exact street entrance. The medical reception phones are not church contacts.",
+      "eg-ax-alexandria-nicholas-womens-monastery": "The 7 December 2026 report explicitly calls the site monastery and confirms 5 and 6 December worship. Preserve existing name, parent and phone records. Street number withheld while academic and on-site evidence is checked."
+    }
   }
 }
