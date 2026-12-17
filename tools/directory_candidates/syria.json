@@ -381,5 +381,67 @@
       "https://antiochpatriarchate.org/en/patriarchate-news-en/his-beatitude-patriarch-john-x-at-great-compline-in-saint-paisios-the-athonite-church-jaramana/",
       "https://old.antiochpatriarchate.org/ar/page/%D9%82%D8%AF%D8%A7%D8%B3-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-%D9%83%D9%86%D9%8A%D8%B3%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3-%D8%A8%D8%A7%D9%8A%D8%B3%D9%8A%D9%88%D8%B3-%D8%A7%D9%84%D8%A2%D8%AB%D9%88%D8%B3%D9%8A/3037/"
     ]
+  },
+  "damascus_role_contact_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "summary": "Nineteen public contact overlays and one new role-independent Qara venue.",
+    "notes": [
+      "Main sources are Patriarchate's extant public parish roster and clergy telephone roster. Retain institutional landlines; publish role contacts only where the named service is exact, there is no detected replacement, and clear same-role evidence agrees. The roster is undated and telephone service is not dial-tested.",
+      "East Tijara Fr Ignatius Darouj named as exact parish priest in 18 January 2025 TV interview; he was additionally a patriarchal representative May 2025. The roster assigns both him and Archimandrite Elian. Holy Cross, Mariamite, Midan and Qatana clergy roster assignments conflict with parish roster and are omitted; institutional phones retained.",
+      "Barze parish roster uses Sami Sayaf; full clerical name Basilios Sami Sayaf is independently printed as Barze parish priest in a reference footnote. Jaramana Saint Anthony Fr Arsanius Makdessi and Fr Boutros Esper appear in both tables; a third older clergy table listing is omitted because assigned to Holy Cross in the site roster.",
+      "Saint Thecla Daraya and Saint Elias Harasta and Saint George Erbin clergy entries list actual neighborhood roles in parenthetical fields. Harasta and Adra are both explicitly assigned to Fr Gabriel Kaila, and the Church's educational association list separately prints the same number in each. This explains intentional shared contact. Some educational listing phone strings prepend an unnecessary 11 to mobile numbers, so mobile ranges are printed from clergy roster. Do not use purpose-specific confraternity landlines as church switchboards.",
+      "Saint George and Cherubim have the same named superior and clergy roster explicitly publishes his contact for both. Corroborated in February 2026. The overlay omits `emails` so newer Saint George mailbox remains.",
+      "Qara exact Antiochian parish authority comes from the Patriarch's 2018 pastoral visit, which distinguishes Saint Michael Melkite across town. Indexed 2026 city guide confirms church remains and access varies; no confirmed regular public schedule. Priest from 2018 is listed without a parish on undated clergy roster, so no role phone is copied.",
+      "Ma'alula Saint George is Melkite Greek Catholic according to Melkite patriarchate exact named property roster, despite some secular articles leaving denomination unstated. There is also a Melkite Saint Elias in Ma'alula, distinct from the listed Orthodox shrine. Saint Thomas Saydnaya currently remains uncertain because an archaeological Antiochian dependance and a Syriac Catholic worship site have been called the same name."
+    ],
+    "duplicates": [
+      {
+        "ids": [
+          "sy-an-damascus-saint-elias-tabale",
+          "sy-an-dweilaa-saint-elias"
+        ],
+        "keep": "sy-an-damascus-saint-elias-tabale",
+        "name": "Church of Saint Elias in Tabale and Dweilaa",
+        "local": "كنيسة مار إلياس الحي - الطبالة والدويلعة",
+        "address": [
+          "Quss ibn Sa'idah Street, Tabale at the entrance to Dweilaa",
+          "Damascus, Syria"
+        ],
+        "phones": [
+          "+963114728868",
+          "+963966357665"
+        ],
+        "contact_sources": [
+          "https://mail.antiochpatriarchate.org/ar/category/%D9%83%D9%86%D8%A7%D8%A6%D8%B3-%D8%AF%D9%85%D8%B4%D9%82-%D9%88%D8%B1%D9%8A%D9%81%D9%87%D8%A7/105/",
+          "https://old.antiochpatriarchate.org/ar/category/priests-of-damascus-and-rural-damascus/106/",
+          "https://stj-sy.org/ar/%D8%AD%D9%85%D9%84%D8%AA%D9%8F-%D8%A8%D9%82%D8%A7%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D8%AF%D8%AA%D9%8A-%D9%88%D8%A3%D8%B4%D9%84%D8%A7%D8%A4%D9%87%D8%A7-%D9%85%D8%AA%D9%86%D8%A7%D8%AB%D8%B1%D8%A9-%D8%B9/"
+        ],
+        "sources": [
+          "https://www.qenshrin.com/archives/qen/%D9%83%D9%86%D9%8A%D8%B3%D8%A9-%D9%85%D8%A7%D8%B1-%D8%A5%D9%84%D9%8A%D8%A7%D8%B3-%D8%A7%D9%84%D8%AD%D9%8A",
+          "https://shofey.com/directory/%D9%83%D9%86%D9%8A%D8%B3%D8%A9-%D9%85%D8%A7%D8%B1-%D8%A5%D9%84%D9%8A%D8%A7%D8%B3-%D8%AF%D9%88%D9%8A%D9%84%D8%B9%D8%A9/",
+          "https://www.christian-dogma.com/2307015"
+        ],
+        "notes": "Same 1990 church, common naming from two neighborhood perspectives. STJ exact parish priest dated June 2025. December 2026 current activity confirmed. Combine as a single stable record, preserving legacy ID as alias if possible."
+      }
+    ],
+    "previous_neighborhood_record": {
+      "id": "sy-an-dweilaa-saint-elias",
+      "parent": "antioch",
+      "kind": "parish",
+      "rank": "Church",
+      "name": "Saint Elias Church in Dweilaa",
+      "local": "كنيسة مار إلياس، الدويلعة",
+      "seat": "Dweilaa",
+      "country": "SY",
+      "address": [
+        "Dweilaa, Damascus",
+        "Syria"
+      ],
+      "sources": [
+        "https://www.antiochpatriarchate.org/ar/page/2959/"
+      ],
+      "site": null
+    }
   }
 }

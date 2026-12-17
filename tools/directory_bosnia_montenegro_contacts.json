@@ -17796,5 +17796,82 @@
       "https://gacko-rs.info/imenik/parohija-druga-gatacka/"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-konjic-saint-basil-the-great": {
+    "phones": [
+      "+387 66 510 938"
+    ],
+    "emails": [
+      "brabor1984@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-bradina-ascension": {
+    "phones": [
+      "+387 66 510 938"
+    ],
+    "emails": [
+      "brabor1984@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-borci-saints-peter-paul": {
+    "phones": [
+      "+387 66 510 938"
+    ],
+    "emails": [
+      "brabor1984@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-celebici-nativity-of-theotokos": {
+    "phones": [
+      "+387 66 510 938"
+    ],
+    "emails": [
+      "brabor1984@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+    ],
+    "contact_checked": "2026-12-16",
+    "name": "Dormition of the Theotokos Church in Čelebići",
+    "local": "Храм Успења Пресвете Богородице у Челебићима",
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/patrijarh-porfirije-podrzao-nastavak-izgradnje-parohijskog-doma-u-celebicima/",
+      "https://eparhija-zahumskohercegovacka.org/mitropolit-dimitrije-posjetio-crkvenu-opstinu-konjic/",
+      "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=72134.html"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zah-jablanica-saints-zachariah-elizabeth": {
+    "phones": [
+      "+387 66 510 938"
+    ],
+    "emails": [
+      "brabor1984@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/",
+      "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-jablanici/",
+      "https://www.srbiizkonjica.com/%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D0%B5%D0%B4-%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D1%9A%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%80%D0%BE%D1%85%D0%B8%D1%98%D0%B8-%D0%BA%D0%BE%D1%9A/"
+    ],
+    "contact_checked": "2026-12-16",
+    "parent": "ba-sr-zah-parish-konjic",
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-jablanici/",
+      "https://www.srbiizkonjica.com/%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D0%B5%D0%B4-%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D1%9A%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%80%D0%BE%D1%85%D0%B8%D1%98%D0%B8-%D0%BA%D0%BE%D1%9A/",
+      "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=72134.html"
+    ],
+    "checked": "2026-12-16"
   }
 }

@@ -5,9 +5,9 @@
   "policy": "Only current named bodies supported by first-party rosters are published. Count-only rows, unnamed rows, noncurrent bodies, third-party discoveries, and unproven physical merges remain here.",
   "published_summary": {
     "deanery_rows": 74,
-    "diocesan_body_rows": 3120,
+    "diocesan_body_rows": 3124,
     "synod_direct_rows": 6,
-    "bulgaria_rows": 3200,
+    "bulgaria_rows": 3204,
     "direct_russia_rows": 2,
     "direct_romania_rows": 1,
     "body_counts_by_diocese": {
@@ -16,7 +16,7 @@
       "bg-veliko-tarnovo": 337,
       "bg-vidin": 66,
       "bg-vratsa": 14,
-      "bg-dorostol": 50,
+      "bg-dorostol": 54,
       "bg-lovech": 151,
       "bg-nevrokop": 199,
       "bg-pleven": 21,
@@ -32,7 +32,7 @@
       "bg-veliko-tarnovo": 347,
       "bg-vidin": 71,
       "bg-vratsa": 18,
-      "bg-dorostol": 53,
+      "bg-dorostol": 57,
       "bg-lovech": 156,
       "bg-nevrokop": 204,
       "bg-pleven": 23,
@@ -1474,6 +1474,24 @@
       "The earlier Troyan dean died in August 2026. The diocese names Voyden Bozhkov as the current dean; no old personal contact is carried over.",
       "The parish phone for Ribaritsa is published in the diocesan roster. The newer consecrated worship venue is confirmed in 2026.",
       "Use the permanent 2026 Botevgrad municipal phone listing alongside the governing roster."
+    ]
+  },
+  "current_dorostol_contact_venue_review": {
+    "checked": "2026-12-16",
+    "published": 4,
+    "updated": 14,
+    "sources": [
+      "https://bg-patriarshia.bg/dorostol-diocese-temples",
+      "https://www.dorostolskamitropolia.com/copy-of-%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8-6",
+      "https://bg-patriarshia.bg/dorostol-diocese-monasteries",
+      "https://www.tervel.bg/downloads/PIRO_Tervel_2021.10.05_za%20ObS.pdf#page=101"
+    ],
+    "notes": [
+      "The cathedral visit location is on Hristo Smirnenski Street. The Synod roster gives the separate diocesan office street.",
+      "The current diocese named a new Aydemir abbot in 2025 and a new protosyncellus in 2026. Older personal numbers for these roles are not reused.",
+      "The Old Rite Protection church in Tataritsa and the canonical nearby Aydemir monastery are physically distinct. The former remains under jurisdiction review.",
+      "Kochmar has conflicting Dormition and Nativity references; no additional worship place was inferred.",
+      "The current Dulovo parish priest and dean is Ivo Georgiev, confirmed by the parish event and diocesan news. The previous priest mobile remains unpublished."
     ]
   }
 }

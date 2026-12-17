@@ -31,7 +31,8 @@
     "ge-akhaltsikhe": 13,
     "ge-akhalkalaki": 7,
     "ge-tsalka": 4,
-    "ge-sagarejo": 12
+    "ge-sagarejo": 12,
+    "ge-gurjaani": 22
   },
   "candidates": [
     {
@@ -2824,6 +2825,224 @@
       "The large Giorgitsminda Nativity church has a named priest who was listed in 2026. It is distinct from similarly dedicated historic nearby chapels and cemetery fabric.",
       "The Russian architectural style of Gombori Saint Sergius does not determine its jurisdiction. Current clergy are appointed within the Georgian eparchy. A travel site incorrectly places it in Ninotsminda in Javakheti.",
       "No publishable current direct phone, email, or ownership of a separate website established for these six venues."
+    ]
+  },
+  "ge_gurjaani_first": {
+    "v": 1,
+    "scope": "Gurjaani and Velistsikhe eparchy first verified venues and monastery roles",
+    "checked": "2026-12-16",
+    "reviewed": [
+      {
+        "id": "ge-gurjaani-gurjaani-holy-trinity-cathedral",
+        "sources": [
+          "https://sazu.ge/posts/post/3153",
+          "https://georgiantravelguide.com/ka/gurjaanis-samebis-sakatedro-tadzari",
+          "https://gurjaani.gov.ge/sites/default/files/gurjaani_sgsh-s_skriningis_angarishi_20230806.pdf#page=87"
+        ],
+        "address_source": "https://georgiantravelguide.com/ka/gurjaanis-samebis-sakatedro-tadzari"
+      },
+      {
+        "id": "ge-gurjaani-gurjaani-kvelatsminda-dormition-monastery",
+        "sources": [
+          "https://sazu.ge/posts/post/3153",
+          "https://www.mematiane.ge/church.php?id=1288",
+          "https://novators.ge/dzeglebi.php?id=15"
+        ],
+        "address_source": "https://novators.ge/dzeglebi.php?id=15"
+      },
+      {
+        "id": "ge-gurjaani-khevisubani-archangel-michael",
+        "sources": [
+          "https://sazu.ge/posts/post/3153",
+          "https://mtavarangelozi.ge/",
+          "https://mtavarangelozi.ge/contact"
+        ],
+        "address_source": "https://mtavarangelozi.ge/contact"
+      },
+      {
+        "id": "ge-gurjaani-vejini-ascension-lavra",
+        "sources": [
+          "https://sazu.ge/posts/post/3153",
+          "https://knews.ge/?p=111671",
+          "https://legali.ge/law/101968/"
+        ],
+        "address_source": "https://knews.ge/?p=111671"
+      },
+      {
+        "id": "ge-gurjaani-vejini-dormition-convent",
+        "sources": [
+          "https://sazu.ge/posts/post/3153",
+          "https://georgiantravelguide.com/ka/vejinis-ghvtismshoblis-sakhelobis-dedata-monasteri",
+          "https://knews.ge/?p=93130"
+        ],
+        "address_source": "https://georgiantravelguide.com/ka/vejinis-ghvtismshoblis-sakhelobis-dedata-monasteri"
+      },
+      {
+        "id": "ge-gurjaani-zegaani-dormition-monastery",
+        "sources": [
+          "https://sazu.ge/posts/post/3153",
+          "https://www.georgianencyclopedia.ge/en/form_eng/819",
+          "https://orthodoxy.ge/eklesiebi/zegaani/zegaani.htm"
+        ],
+        "address_source": "https://www.georgianencyclopedia.ge/en/form_eng/819"
+      },
+      {
+        "id": "ge-gurjaani-kachreti-nativity-theotokos",
+        "sources": [
+          "https://sazu.ge/posts/post/3104",
+          "https://mzk.ge/ge/news/90781-kachretshi-ghvtismshoblis-shobis-sakhelobis-tadzari-akurtkhes"
+        ],
+        "address_source": "https://sazu.ge/posts/post/3104"
+      },
+      {
+        "id": "ge-gurjaani-velistsikhe-dormition-theotokos",
+        "sources": [
+          "https://mix.metronome.ge/news/348543",
+          "https://www.mematiane.ge/product-details.php?id=16002"
+        ],
+        "address_source": "https://mix.metronome.ge/news/348543"
+      }
+    ],
+    "notes": [
+      "Parish at Khevisubani in Gurjaani village publishes its own website, telephone and email. The Holy Trinity cathedral belongs to Gurjaani city and has no verified separate contact, so the village contacts are not copied there.",
+      "The distinct Kvelatsminda in Gurjaani is a male monastery per its March 2026 tonsure and October Patriarchate abbot record, overcoming an inconsistent old roster label.",
+      "Vejini's Ascension men's community and the Dormition convent have separate leadership on the same broader historic complex. The convent map is the church of Kvelatsminda.",
+      "Velistsikhe's active incumbent and rites were recorded as the Dormition dedication in the 2026 Church notice, whereas a biographical index separately applies an older Nativity label. No second row or building pin asserted.",
+      "Kachreti Nativity was newly consecrated in September 2026. The named rector differs from the priest serving the parish of Saint George. Current claims follow the national Orthodox Church's report."
+    ]
+  },
+  "ge_gurjaani_second": {
+    "v": 1,
+    "scope": "Gurjaani and Velistsikhe current rural parish roster, second packet",
+    "checked": "2026-12-16",
+    "reviewed": [
+      {
+        "id": "ge-gurjaani-vazisubani-dormition-theotokos",
+        "sources": [
+          "https://sazu.ge/posts/post/3153",
+          "https://www.youtube.com/watch?v=xwRXEbyZ21s",
+          "https://georgianencyclopedia.ge/ka/form/8463"
+        ],
+        "address_source": "https://sazu.ge/posts/post/3153"
+      },
+      {
+        "id": "ge-gurjaani-shashiani-dormition-theotokos",
+        "sources": [
+          "https://sazu.ge/posts/post/3153",
+          "https://mematiane.ge/church.php?id=196"
+        ],
+        "address_source": "https://sazu.ge/posts/post/3153"
+      },
+      {
+        "id": "ge-gurjaani-kodalo-entry-theotokos",
+        "sources": [
+          "https://sazu.ge/posts/post/3153",
+          "https://www.mematiane.ge/church.php?id=186"
+        ],
+        "address_source": "https://sazu.ge/posts/post/3153"
+      },
+      {
+        "id": "ge-gurjaani-kachreti-st-george",
+        "sources": [
+          "https://sazu.ge/posts/post/3153",
+          "https://www.karibche.ge/eklesia/modzghvari/14730-khelovani-modzghvris-monologi.html"
+        ],
+        "address_source": "https://sazu.ge/posts/post/3153"
+      },
+      {
+        "id": "ge-gurjaani-bakurtsikhe-st-george",
+        "sources": [
+          "https://sazu.ge/posts/post/3153",
+          "https://mzk.ge/ge/news/90836-28-sektembers-bakurtsikhe-da-kolagi-ikurtkha"
+        ],
+        "address_source": "https://sazu.ge/posts/post/3153"
+      },
+      {
+        "id": "ge-gurjaani-vachnadziani-st-george",
+        "sources": [
+          "https://sazu.ge/posts/post/3153",
+          "https://www.mematiane.ge/church.php?id=72",
+          "https://travelguide.ge/ka/what-to-do/vachnadzianis-tsmgiorgis-eklesia-amidasturi/"
+        ],
+        "address_source": "https://sazu.ge/posts/post/3153"
+      },
+      {
+        "id": "ge-gurjaani-akhasheni-holy-trinity",
+        "sources": [
+          "https://sazu.ge/posts/post/3153",
+          "https://www.mematiane.ge/church.php?id=26",
+          "https://mematiane.ge/surname_group.php?id=65"
+        ],
+        "address_source": "https://sazu.ge/posts/post/3153"
+      },
+      {
+        "id": "ge-gurjaani-kalauri-st-nino",
+        "sources": [
+          "https://sazu.ge/posts/post/3153",
+          "https://mematiane.ge/church.php?id=90",
+          "https://mematiane.ge/docs/1752569334687615f68e11b.pdf#page=19"
+        ],
+        "address_source": "https://sazu.ge/posts/post/3153"
+      },
+      {
+        "id": "ge-gurjaani-kardenakhi-st-george",
+        "sources": [
+          "https://sazu.ge/posts/post/3153",
+          "https://www.mematiane.ge/church.php?id=2068"
+        ],
+        "address_source": "https://sazu.ge/posts/post/3153"
+      },
+      {
+        "id": "ge-gurjaani-kardenakhi-dormition-theotokos",
+        "sources": [
+          "https://sazu.ge/posts/post/3153",
+          "https://mematiane.ge/subproduct-details.php?id=30267",
+          "https://www.youtube.com/watch?v=guCY1iqXADw"
+        ],
+        "address_source": "https://sazu.ge/posts/post/3153"
+      },
+      {
+        "id": "ge-gurjaani-zemo-kachreti-st-nicholas",
+        "sources": [
+          "https://sazu.ge/posts/post/3153",
+          "https://locvani.ge/tadzrebi/sia/z"
+        ],
+        "address_source": "https://sazu.ge/posts/post/3153"
+      },
+      {
+        "id": "ge-gurjaani-mukuzani-holy-apostles",
+        "sources": [
+          "https://sazu.ge/posts/post/3153",
+          "https://mematiane.ge/church.php?id=127",
+          "https://commons.wikimedia.org/wiki/Category%3AMukuzani_%28Gurjaani_Municipality%29"
+        ],
+        "address_source": "https://sazu.ge/posts/post/3153"
+      },
+      {
+        "id": "ge-gurjaani-melaani-holy-trinity",
+        "sources": [
+          "https://sazu.ge/posts/post/3153",
+          "https://www.dzeglebi.ge/dzeglebi.ge/dzeglebi/m/melaani.html",
+          "https://www.youtube.com/watch?v=wyrpoEDppkk"
+        ],
+        "address_source": "https://www.youtube.com/watch?v=wyrpoEDppkk"
+      },
+      {
+        "id": "ge-gurjaani-vejini-st-george",
+        "sources": [
+          "https://sazu.ge/posts/post/3153",
+          "https://www.mematiane.ge/church.php?id=76",
+          "https://imedi.ge/ge/regioni/155536/rogor-tskhovroben-vejinis-samonastro-kompleqsshi-sasuliero-pirebi-da-monazvnebi"
+        ],
+        "address_source": "https://sazu.ge/posts/post/3153"
+      }
+    ],
+    "notes": [
+      "All 14 parishes have named rectors in the Georgian Patriarchate's 2026 report. Distinct Saint George and Dormition rectors in Kardenakhi support separate entries there, as do separate Kachreti Saint George and Kachreti Nativity rectors.",
+      "The separate cadastral churches with the same dedication in Vazisubani and Shashiani were not assigned an unverified map pin. The village-level Church address is retained.",
+      "Mukuzani is titled Holy Apostles (Svetitskhoveli) using the exact current ecclesiastical title. Other historic sites were not automatically declared part of this parish.",
+      "Vejini Saint George has a distinct rector from the Vejini Ascension Lavra and Dormition Convent, whose separate rows were provided in the first packet. The three are associated with the wider historic complex.",
+      "Current authoritative direct role contact details were not located for these 14. Map labels, government tourism contacts, civic phones and commercial details are not repeated as parish contacts."
     ]
   }
 }

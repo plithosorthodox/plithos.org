@@ -1,0 +1,228 @@
+{
+  "v": 1,
+  "checked": "2026-12-16",
+  "updates": {
+    "bg-dorostol-silistra-silistra-apostles-peter-and-paul": {
+      "checked": "2026-12-16",
+      "name": "Holy Apostles Peter and Paul Cathedral in Silistra",
+      "local": "Катедрален храм Свети свети първоапостоли Петър и Павел",
+      "rank": "Cathedral",
+      "sources": [
+        "https://bg-patriarshia.bg/dorostol-diocese-temples",
+        "https://www.bta.bg/bg/news/bulgaria/1157251-silistra-pochete-svetite-apostoli-petar-i-pavel-s-praznichna-liturgiya-v-katedra",
+        "https://svetopravoslavie.org/sveti-mesta/silistra-peter-paul-cathedral/"
+      ],
+      "address": [
+        "ул. Христо Смирненски 16, Силистра"
+      ],
+      "address_source": "https://svetopravoslavie.org/sveti-mesta/silistra-peter-paul-cathedral/"
+    },
+    "bg-dorostol-silistra-aydemir-holy-trinity": {
+      "checked": "2026-12-16",
+      "address": [
+        "ул. Златна Тоня 1, Айдемир"
+      ],
+      "address_source": "https://bg-patriarshia.bg/dorostol-diocese-temples",
+      "phones": [
+        "+359 893 622 820"
+      ],
+      "contact_sources": [
+        "https://bg-patriarshia.bg/dorostol-diocese-temples",
+        "https://dariknews.bg/regioni/silistra/cyrkva-v-silistrensko-selo-otbeliazva-blizo-2-veka-ot-osveshtavaneto-si-2313633"
+      ],
+      "contact_checked": "2026-12-16"
+    },
+    "bg-dorostol-silistra-kalipetrovo-saint-demetrius": {
+      "checked": "2026-12-16",
+      "address": [
+        "ул. Рашко Блъсков, Калипетрово"
+      ],
+      "address_source": "https://bg-patriarshia.bg/dorostol-diocese-temples"
+    },
+    "bg-dorostol-silistra-babuk-prophet-elijah": {
+      "checked": "2026-12-16",
+      "address": [
+        "ул. Хан Аспарух 12, Бабук"
+      ],
+      "address_source": "https://bg-patriarshia.bg/dorostol-diocese-temples"
+    },
+    "bg-dorostol-silistra-kazimir-martyrs-sophia-faith-hope-and-love": {
+      "checked": "2026-12-16",
+      "address": [
+        "ул. 1, № 68, Казимир"
+      ],
+      "address_source": "https://bg-patriarshia.bg/dorostol-diocese-temples"
+    },
+    "bg-dorostol-silistra-sarpovo-saint-john-of-rila": {
+      "checked": "2026-12-16",
+      "rank": "Chapel",
+      "name": "Saint John of Rila Chapel in Sarpovo",
+      "local": "Параклис Свети Йоан Рилски"
+    },
+    "bg-dorostol-silistra-yordanovo-saint-emilian-of-dorostol": {
+      "checked": "2026-12-16",
+      "rank": "Chapel",
+      "name": "Saint Emilian of Dorostol Chapel in Yordanovo",
+      "local": "Параклис Свети Емилиан Доростолски"
+    },
+    "bg-dorostol-silistra-prohlada-nativity-of-the-theotokos": {
+      "checked": "2026-12-16",
+      "rank": "Chapel",
+      "name": "Nativity of the Theotokos Chapel in Prohlada",
+      "local": "Параклис Рождество Богородично"
+    },
+    "bg-dorostol-silistra-aydemir-protection-of-the-theotokos": {
+      "checked": "2026-12-16",
+      "address": [
+        "местност Кълнежа, Айдемир"
+      ],
+      "address_source": "https://svetopravoslavie.org/sveti-mesta/aydemir-protection-monastery/",
+      "sources": [
+        "https://bg-patriarshia.bg/dorostol-diocese-monasteries",
+        "https://www.dorostolskamitropolia.com/copy-of-%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8-6",
+        "https://svetopravoslavie.org/sveti-mesta/aydemir-protection-monastery/"
+      ]
+    },
+    "bg-dorostol-dulovo-kamentsi-ascension-of-the-lord": {
+      "checked": "2026-12-16",
+      "address": [
+        "Край с. Каменци, Силистренска област"
+      ],
+      "address_source": "https://svetopravoslavie.org/sveti-mesta/kamentsi-ascension-monastery/",
+      "sources": [
+        "https://bg-patriarshia.bg/dorostol-diocese-monasteries",
+        "https://www.dorostolskamitropolia.com/copy-of-%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8-6",
+        "https://svetopravoslavie.org/sveti-mesta/kamentsi-ascension-monastery/"
+      ]
+    },
+    "bg-dorostol-silistra-dulovo-great-martyr-george-the-trophy-bearer": {
+      "checked": "2026-12-16",
+      "parent": "bg-dorostol-dulovo",
+      "sources": [
+        "https://bg-patriarshia.bg/dorostol-diocese-temples",
+        "https://www.kvorum-silistra.info/news/45259",
+        "https://www.dorostolskamitropolia.com/copy-of-%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8-6"
+      ]
+    },
+    "bg-dorostol-silistra-tervel-great-martyr-george-the-trophy-bearer": {
+      "checked": "2026-12-16",
+      "parent": "bg-dorostol-tervel",
+      "sources": [
+        "https://bg-patriarshia.bg/dorostol-diocese-temples",
+        "https://bg-patriarshia.bg/news/troen-praznik-za-gr-tervel-dorostolska-eparhia",
+        "https://www.hramove.bg/hramove/temple_1395.html"
+      ],
+      "phones": [
+        "+359 897 291 533"
+      ],
+      "contact_sources": [
+        "https://bg-patriarshia.bg/dorostol-diocese-temples",
+        "https://www.hramove.bg/hramove/temple_1395.html"
+      ],
+      "contact_checked": "2026-12-16"
+    },
+    "bg-dorostol-silistra-tervel-saint-demetrius": {
+      "checked": "2026-12-16",
+      "parent": "bg-dorostol-tervel",
+      "sources": [
+        "https://bg-patriarshia.bg/dorostol-diocese-temples",
+        "https://bg-patriarshia.bg/news/troen-praznik-za-gr-tervel-dorostolska-eparhia",
+        "https://bg-patriarshia.bg/statute"
+      ]
+    },
+    "bg-dorostol-silistra-nova-kamena-nativity-of-the-theotokos": {
+      "checked": "2026-12-16",
+      "parent": "bg-dorostol-tervel",
+      "sources": [
+        "https://bg-patriarshia.bg/dorostol-diocese-temples",
+        "https://www.tervel.bg/downloads/PIRO_Tervel_2021.10.05_za%20ObS.pdf#page=101",
+        "https://bg-patriarshia.bg/news/osveshtavane-na-hram-sv-rozhdestvo-bogorodichno-s-nova-kamen"
+      ]
+    }
+  },
+  "rows_by_parent": {
+    "bg-dorostol": [
+      {
+        "id": "bg-dorostol-aydemir-constantine-helen",
+        "parent": "bg-dorostol-silistra",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "BG",
+        "name": "Saints Constantine and Helen Church in Aydemir",
+        "local": "Храм Свети свети Константин и Елена",
+        "seat": "Айдемир",
+        "checked": "2026-12-16",
+        "address": [
+          "кв. Деленки, Айдемир"
+        ],
+        "address_source": "https://www.bta.bg/bg/news/bulgaria/944207?download=1",
+        "sources": [
+          "https://www.bta.bg/bg/news/bulgaria/944207?download=1",
+          "https://www.bta.bg/bg/videos/29918",
+          "https://www.dorostolskamitropolia.com/copy-of-%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8-6"
+        ]
+      },
+      {
+        "id": "bg-dorostol-kolartsi-saint-zlata",
+        "parent": "bg-dorostol-tervel",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "BG",
+        "name": "Saint Zlata of Meglen Chapel in Kolartsi",
+        "local": "Параклис Света Злата Мъгленска",
+        "seat": "Коларци",
+        "checked": "2026-12-16",
+        "address": [
+          "Коларци, община Тервел"
+        ],
+        "address_source": "https://bg-patriarshia.bg/news/nov-paraklis-v-chest-na-sv-vmchtsa-zlata-maglenska-be-osvete",
+        "sources": [
+          "https://bg-patriarshia.bg/news/nov-paraklis-v-chest-na-sv-vmchtsa-zlata-maglenska-be-osvete",
+          "https://www.tervel.bg/news.php?archive=&id=1365617735&start_from=512&subaction=&ucat="
+        ]
+      },
+      {
+        "id": "bg-dorostol-kableshkovo-saint-nicholas",
+        "parent": "bg-dorostol-tervel",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "BG",
+        "name": "Saint Nicholas Church in Kableshkovo",
+        "local": "Храм Свети Николай",
+        "seat": "Каблешково",
+        "checked": "2026-12-16",
+        "address": [
+          "Каблешково, община Тервел"
+        ],
+        "address_source": "https://www.tervel.bg/downloads/PIRO_Tervel_2021.10.05_za%20ObS.pdf#page=101",
+        "sources": [
+          "https://www.kvorum-silistra.info/news/69312",
+          "https://www.tervel.bg/downloads/PIRO_Tervel_2021.10.05_za%20ObS.pdf#page=101",
+          "https://jordansilistra.blogspot.com/2020/10/blog-post.html"
+        ]
+      },
+      {
+        "id": "bg-dorostol-silistra-hospital-saint-john-of-rila",
+        "parent": "bg-dorostol-silistra",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "BG",
+        "name": "Saint John of Rila Hospital Chapel in Silistra",
+        "local": "Болничен параклис Свети Йоан Рилски",
+        "seat": "Силистра",
+        "checked": "2026-12-16",
+        "address": [
+          "Болницата, Силистра"
+        ],
+        "address_source": "https://bg-patriarshia.bg/dorostol-diocese-temples",
+        "sources": [
+          "https://bg-patriarshia.bg/dorostol-diocese-temples"
+        ]
+      }
+    ]
+  },
+  "seats": {
+    "Коларци": "Kolartsi",
+    "Каблешково": "Kableshkovo"
+  }
+}

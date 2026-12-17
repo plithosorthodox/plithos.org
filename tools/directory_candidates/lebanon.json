@@ -9,7 +9,7 @@
     "an-tripoli": 36,
     "antioch": 3,
     "russia": 2,
-    "total": 206,
+    "total": 213,
     "canonical_jurisdictions_represented": 2,
     "contact_rows": 84,
     "public_email_values": 28,
@@ -17,7 +17,7 @@
     "body_owned_sites": 16,
     "an-byblos": 108,
     "an-akkar": 12,
-    "an-tyre-sidon": 3
+    "an-tyre-sidon": 10
   },
   "candidates": [
     {
@@ -1177,6 +1177,36 @@
       "Saint George University Medical Center short dial 1287 is a hospital switchboard. The exact published chaplain phone and email are the contact for this chapel. The college chapel has no independent public contact.",
       "Six public parish profiles matched their official church names. Login-only groups, scouts and unrelated same-name congregations were excluded. St Dimitri legacy site spelling is stale and the alternate mail spelling from Quartos has working MX.",
       "The hospital, college, archbishopric and cemetery sites are rank Chapel. The exact relation of the cemetery chapel to Mar Elias Btina is explicit in Quartos."
+    ]
+  },
+  "southeast_venue_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "region": "Archdiocese of Tyre, Sidon and Dependencies, southeast Lebanon",
+    "findings": [
+      "2020 University of Balamand Orthodox religious architecture register downloaded and parsed through the cited Wayback capture. It lists 35 sites including shrines/multiple churches, establishes canonical rows, and gives institution sub-page identifiers. Prior directory already had Tyre Saint Thomas, Sidon Saint Nicholas, and Rashaya Al-Wadi Saint Nicholas.",
+      "Seven ready institutions. Hasbaya Saint George has 2026 Pascha and exact cathedral designation in 2023 Christmas coverage. Rashaya Al-Foukhar had Pascha 2026. Al-Mari and Burj Al-Muluk exact liturgies are documented in 2023-24; no later report of church closure was found. Ibl Al-Saqi Saint George services were confirmed including Holy Week 2025 and a June 2026 exact government notice. Kfeir church current use confirmed by September 2026 exact Orthodox Trisagion notice. No own email, own site, or unambiguous institution phone verified in this batch; not copied from eparchy, tourism or funerary sites.",
+      "Saint Mamas monastery remains in review. September 2026 Nidaa Al-Watan explicitly reports considerable material damage in both 2024 and 2026, and the earlier route was prewar. Current reopening was not established. The feast can take place elsewhere. The same news article independently identifies Orthodox ownership. Archangel Michael is a different church and an exact June 2026 funeral was scheduled there. December 2026 Abouna reference to an unspecified Saint George cannot yet establish a third local Orthodox site. Melkite Saint Mamas is separately listed by the Melkite authority and should not be conflated.",
+      "Marjayoun Saint George main church is audit-only at this point. Serious damage to dome and premises May 29, 2026 is reported independently by multiple news outlets; its April 2026 Palm Sunday evidence precedes it. Do not imply the visitor site reopened. Current diocesan office phone +9617830004 remains its own role contact.",
+      "Al-Khraibeh Prophet Elias rebuilding and exact Orthodox oversight verified, and 2026 municipal history still names the church; no post-construction public worship or visitor reopening evidence found. Leave audit-only. Other archival sites need current verification because the region has ongoing disruptions."
+    ],
+    "sources": [
+      "https://web.archive.org/web/20250319190231id_/http://home.balamand.edu.lb/arabic/ARPOA.asp?id=2767",
+      "https://antiochpatriarchate.org/en/archdioces/tyre-sidon-and-dependencies/",
+      "https://www.imlebanon.org/2026/04/05/south-leb45678/",
+      "https://www.mtv.com.lb/amp/details/1700514",
+      "https://alnour1942.org/index.php/issues/2010-2019/2019/741-07-2019/1707-14"
+    ],
+    "held": [
+      {
+        "id": "lb-an-deir-mimas-saint-mamas-monastery",
+        "sources": [
+          "https://web.archive.org/web/20250319190231id_/http://home.balamand.edu.lb/arabic/ARPOA.asp?id=2767",
+          "https://obslb.org/wp-content/uploads/2022/04/alwe7da-part-2-final.pdf#page=277",
+          "https://testastro.nidaalwatan.com/article/395802-%D8%AF%D9%8A%D8%B1-%D9%85%D9%8A%D9%85%D8%A7%D8%B3-%D8%A5%D8%B1%D8%AB-%D8%AF%D9%8A%D9%86%D9%8A-%D8%B9%D8%B1%D9%8A%D9%82-%D9%8A%D8%AC%D9%85%D8%B9-%D8%A3%D8%A8%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D8%A9-%D8%B1%D8%BA%D9%85-%D8%A7%D9%84%D9%85%D8%AD%D9%86"
+        ],
+        "reason": "2026 considerable material damage, current reopening unverified"
+      }
     ]
   }
 }

@@ -7609,5 +7609,137 @@
       "venue": "https://gacko-rs.info/aktivnosti-u-gacku/hramovi-u-parohiji/",
       "transfer": "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-na-praznik-svih-svetih-sluzio-u-gacku/"
     }
+  },
+  "zahumlje_konjic_jablanica": {
+    "checked": "2026-12-16",
+    "canonical_parent": "ba-sr-zah-parish-konjic",
+    "counts": {
+      "new_venues": 14,
+      "updates": 5
+    },
+    "notes": [
+      "The Diocese's archived Konjic parish inventory and its specific service reports identify the places physically. A calendar circulated by the Konjic Serb association confirms 2026 services at twelve of the additional sites. The Bradina cemetery chapel and Zukići chapel are listed separately as restored and liturgically used by the official parish inventory, and the Bradina Ascension church retains its existing row.",
+      "The Musala chapel is dedicated to Saint Basil of Tvrdoš and Ostrog; the Konjic parish church is dedicated to Saint Basil the Great. The sites are distinct.",
+      "Current diocesan coverage of the bishop's visit and a separate Patriarchal gift in October 2026 explicitly call the Čelebići building the Dormition church, as does the official parish inventory. The 2026 calendar lists the Dormition church but schedules the annual service on the Nativity feast. Earlier slava stories conflate the September celebrated feast and church dedication. Retain the stable existing ID when correcting the title.",
+      "The Jablanica 18 September 2026 diocesan account bears a Third Mostar tag but names Branimir Borovčanin as celebrant. The current official deanery roster identifies him as the Konjic priest, his Konjic parish calendar includes the same liturgy at Jablanica, and the Diocesan parish inventory puts the Jablanica church in Konjic parish. The existing stable venue ID is retained and reparented.",
+      "Dobrigošće and Ostrožac are physically inside Jablanica municipality and remain served by the Konjic parish. The village cemetery was named only where the Diocese or official parish inventory describes it.",
+      "The 2026 services on the gravesites in Kula, Čičevo and Gostovići do not establish a standing chapel. They are retained as research leads without public rows."
+    ],
+    "row_sources": [
+      {
+        "id": "ba-sr-zah-church-konjic-musala-basil-ostrog",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=17482.html",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=72134.html",
+          "https://www.srbiizkonjica.com/%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D0%B5%D0%B4-%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D1%9A%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%80%D0%BE%D1%85%D0%B8%D1%98%D0%B8-%D0%BA%D0%BE%D1%9A/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-brdjani-all-apostles",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/malo-osvecenje-hrama-sabora-svetih-apostola-u-selu-brdjani-kod-konjica/",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=72134.html",
+          "https://www.srbiizkonjica.com/%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D0%B5%D0%B4-%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D1%9A%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%80%D0%BE%D1%85%D0%B8%D1%98%D0%B8-%D0%BA%D0%BE%D1%9A/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-donje-selo-saint-angelina",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/sveta-liturgija-na-donjem-selu-kod-konjica/",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=76275.html",
+          "https://www.srbiizkonjica.com/%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D0%B5%D0%B4-%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D1%9A%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%80%D0%BE%D1%85%D0%B8%D1%98%D0%B8-%D0%BA%D0%BE%D1%9A/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-bijela-konjic-saint-kyriaki",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/sveta-liturgija-u-bijeloj-kod-konjica/",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=72134.html",
+          "https://www.srbiizkonjica.com/%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D0%B5%D0%B4-%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D1%9A%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%80%D0%BE%D1%85%D0%B8%D1%98%D0%B8-%D0%BA%D0%BE%D1%9A/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-dzepi-archangel-gabriel",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=43470.html",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=72134.html",
+          "https://www.srbiizkonjica.com/%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D0%B5%D0%B4-%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D1%9A%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%80%D0%BE%D1%85%D0%B8%D1%98%D0%B8-%D0%BA%D0%BE%D1%9A/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-blace-konjic-cemetery-chapel",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=72134.html",
+          "https://www.srbiizkonjica.com/%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D0%B5%D0%B4-%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D1%9A%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%80%D0%BE%D1%85%D0%B8%D1%98%D0%B8-%D0%BA%D0%BE%D1%9A/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-zagorice-cemetery-chapel",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=72134.html",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=73029.html",
+          "https://www.srbiizkonjica.com/%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D0%B5%D0%B4-%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D1%9A%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%80%D0%BE%D1%85%D0%B8%D1%98%D0%B8-%D0%BA%D0%BE%D1%9A/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-zukici-cemetery-chapel",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=72134.html"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-bradina-cemetery-chapel",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=72134.html",
+          "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-bradini/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-sitnik-cemetery-chapel",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=60297.html",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=74661.html",
+          "https://www.srbiizkonjica.com/%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D0%B5%D0%B4-%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D1%9A%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%80%D0%BE%D1%85%D0%B8%D1%98%D0%B8-%D0%BA%D0%BE%D1%9A/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-bjelovcina-saint-procopius",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=74875.html",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=18386.html",
+          "https://www.srbiizkonjica.com/%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D0%B5%D0%B4-%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D1%9A%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%80%D0%BE%D1%85%D0%B8%D1%98%D0%B8-%D0%BA%D0%BE%D1%9A/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-dobrigosce-saint-mark-manigoda",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=61491.html",
+          "https://www.srbiizkonjica.com/%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D0%B5%D0%B4-%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D1%9A%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%80%D0%BE%D1%85%D0%B8%D1%98%D0%B8-%D0%BA%D0%BE%D1%9A/",
+          "https://www.jablanica.ba/ba/o-opcini/ulice-naseljena-mjesta-jablanica.html"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-idbar-orthodox-chapel",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=73495.html",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=17749.html",
+          "https://www.srbiizkonjica.com/%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D0%B5%D0%B4-%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D1%9A%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%80%D0%BE%D1%85%D0%B8%D1%98%D0%B8-%D0%BA%D0%BE%D1%9A/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-ostrozac-cemetery-chapel",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=77500.html",
+          "https://www.srbiizkonjica.com/%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D0%B5%D0%B4-%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D1%9A%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%80%D0%BE%D1%85%D0%B8%D1%98%D0%B8-%D0%BA%D0%BE%D1%9A/",
+          "https://www.jablanica.ba/ba/o-opcini/ulice-naseljena-mjesta-jablanica.html"
+        ]
+      }
+    ],
+    "source_aliases": {
+      "arc": "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=72134.html",
+      "src": "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/",
+      "community": "https://www.srbiizkonjica.com/%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D0%B5%D0%B4-%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D1%9A%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%80%D0%BE%D1%85%D0%B8%D1%98%D0%B8-%D0%BA%D0%BE%D1%9A/",
+      "municipal": "https://www.jablanica.ba/ba/o-opcini/ulice-naseljena-mjesta-jablanica.html"
+    }
   }
 }
