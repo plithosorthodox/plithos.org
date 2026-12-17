@@ -1824,11 +1824,16 @@
   "ba-sr-db-monastery-manastir-sv-oca-nikolaja-dobrunska-rijeka": {
     "seat": "Dobrunska Rijeka, Višegrad",
     "sources": [
-      "https://www.mitropolijadabrobosanska.org/manastiri.html",
+      "https://www.mitropolijadabrobosanska.org/mandobrrijeka.html",
       "https://www.mitropolijadabrobosanska.org/vijest3379.html",
-      "https://manastiri.rs/eparhije/mitropolija-dabrobosanska/manastir-dobrunska-rijeka/"
+      "https://www.sokodobrun.com/wp-content/uploads/Soko18-19.pdf#page=4"
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "address": [
+      "Draževina",
+      "73247 Dobrunska Rijeka, Višegrad",
+      "Bosnia and Herzegovina"
+    ]
   },
   "ba-sr-db-monastery-manastir-svete-trojice-vozucica": {
     "name": "Holy Trinity Monastery (Vozućica)",
@@ -18669,5 +18674,43 @@
       "https://www.rogatica.ba/?p=23140"
     ],
     "checked": "2026-12-16"
+  },
+  "ba-sr-db-blace-visegrad-holy-trinity": {
+    "parent": "ba-sr-db-visegrad-parish-4",
+    "address": [
+      "Blace, Višegrad",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/vijest3051.html",
+      "https://www.mitropolijadabrobosanska.org/vijest3292.html"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-db-veljine-basil-of-ostrog": {
+    "parent": "ba-sr-db-kotorac-dobrinja-church-municipality",
+    "site": "https://www.svetivasilije-is.org/",
+    "address": [
+      "Dabrobosanska 9",
+      "Istočna Ilidža, East Sarajevo",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.svetivasilije-is.org/",
+      "https://www.svetivasilije-is.org/pages/kontakt",
+      "https://www.mitropolijadabrobosanska.org/kotorac.html"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 57 318 570"
+    ],
+    "emails": [
+      "crkvais@gmail.com",
+      "kontakt@svetivasilije-is.org"
+    ],
+    "contact_sources": [
+      "https://www.svetivasilije-is.org/pages/kontakt"
+    ],
+    "contact_checked": "2026-12-16"
   }
 }

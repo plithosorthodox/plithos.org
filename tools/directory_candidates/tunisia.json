@@ -76,5 +76,88 @@
         "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
       ]
     }
-  ]
+  ],
+  "public_contacts_and_libya_followup": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "observations": {
+      "direct_contacts": {
+        "tn_tunis": {
+          "note": "The Moscow church publisher's yearly directory and the documented Orthodox civic project explicitly associate the Tunis Resurrection church's address, phone and email. The current Exarchate names the same serving presbyter and email for Tunisia. The presbyter serves both sites but no Bizerte phone is identified, so the Tunis street phone is only assigned to Tunis.",
+          "sources": [
+            "https://calendar.rop.ru/index.php?inc=12",
+            "https://exstro.ru/tunis/",
+            "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
+          ]
+        },
+        "tn_bizerte": {
+          "note": "The Exarchate lists Saint Alexander Nevsky immediately before the serving presbyter's public email.",
+          "sources": [
+            "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
+          ]
+        }
+      },
+      "tripoli_contacts": {
+        "note": "The Patriarchate labels the two phone numbers and two emails as metropolis contacts. Its office has the same physical address as the church but no separately published church number, role mailbox or parish page was identified.",
+        "sources": [
+          "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-mpotsoyanas/",
+          "https://vema.com.au/the-feast-of-pascha-in-tripoli-libya/"
+        ]
+      }
+    },
+    "candidates": [
+      {
+        "candidate_id": "tn-ax-sfax-three-hierarchs",
+        "parent": "ax-carthage",
+        "country": "TN",
+        "name": "Church of the Three Hierarchs in Sfax",
+        "status": "hold recent recurring worship status",
+        "reason": "Greek MFA and church reporting confirm a liturgical service in 2020 during restoration. A search result appears current but its article actually documents January 2023. The April 2026 Greek-community event is cultural and describes church history. No current clergy schedule was found.",
+        "sources": [
+          "https://www.mfa.gr/missionsabroad/tunisia/news/eortasmos-trion-ierarkhon-sten-pole-sphax.html",
+          "https://tunisie.co/article/19149/actualites/actus/l-eglise-orthodoxe-grecque-de-sfax-refait-peau-neuve-274013",
+          "https://linitiative.ca/International/les-grecs-a-sfax-recit-de-mon-vecu-personnel/"
+        ]
+      },
+      {
+        "candidate_id": "tn-ax-djerba-saint-nicholas",
+        "parent": "ax-carthage",
+        "country": "TN",
+        "name": "Church of Saint Nicholas in Houmt Souk, Djerba",
+        "status": "hold exact current worship",
+        "reason": "The receiving region's tourism site describes the Divine Liturgy as shared heritage and 2026 sources establish the building, but the apparent recent reopening write-up actually illustrates May 2021. Greek Orthodox liturgy by the Metropolitan of Carthage on 23 May 2021 is documented. Current liturgical schedule and public clergy contact remain unverified; separate from the Catholic Saint Joseph.",
+        "sources": [
+          "https://kapitalis.com/tunisie/2021/05/31/djerba-non-leglise-orthodoxe-saint-nicolas-ne-sera-pas-lachee/",
+          "https://destination-djerba.com/une-ile-millenaire/",
+          "https://whc.unesco.org/document/218343#page=51"
+        ]
+      },
+      {
+        "candidate_id": "tn-ro-tunis-paschal-visits",
+        "parent": "ax-carthage",
+        "country": "TN",
+        "name": "Visiting Romanian Orthodox pastoral service in Tunis",
+        "status": "record visiting services under existing cathedral",
+        "reason": "Romanian Patriarchate outlet states the 2026 priest was sent from Otopeni for Pascha. The Serbian Embassy names the Romanian priest and Metropolitan Meletios concelebrating at the existing Greek Orthodox cathedral. Neither citation names a separate Romanian parish or location.",
+        "sources": [
+          "https://basilica.ro/ambasadorul-romaniei-in-tunisia-multumeste-patriarhiei-romane/",
+          "https://tunis.mfa.gov.rs/fr/mediji/aktivnosti/liturgie-de-paques-leglise-orthodoxe-grecque-tunis"
+        ]
+      },
+      {
+        "candidate_id": "ly-ax-benghazi-annunciation",
+        "parent": "ax-libya",
+        "country": "LY",
+        "name": "Annunciation Church in Benghazi",
+        "status": "hold pending exact present site and service evidence",
+        "reason": "Greek MFA's current bilateral pages say Greek Orthodox churches operate in both Tripoli and Benghazi. The exact former governing Metropolitan states the historic Annunciation church was blown up in 2016. The current Greek consular 2026 Annunciation notice refers to a public holiday and does not identify a worship service. Current Benghazi Greek-community participation at Tripoli is explicitly documented. No exact replacement or current restoration/worship address is verified.",
+        "sources": [
+          "https://www.mfa.gr/bilateral-relations/libya/",
+          "https://www.diakonima.gr/pdf.php?id=477960#page=3",
+          "https://www.mfa.gr/missionsabroad/en/libya-en/news2/announcement-public-holiday.html",
+          "https://vema.com.au/the-feast-of-pascha-in-tripoli-libya/"
+        ]
+      }
+    ]
+  }
 }

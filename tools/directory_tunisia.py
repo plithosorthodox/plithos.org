@@ -90,6 +90,18 @@ ROWS = {
     ],
 }
 
+CONTACT_REVIEW = {'tn-ru-tunis-resurrection-christ': {'emails': ['netsvetaev@rambler.ru'],
+                                     'phones': ['+216 71 336 429'],
+                                     'contact_sources': ['https://calendar.rop.ru/index.php?inc=12',
+                                                         'https://exstro.ru/tunis/',
+                                                         'https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/'],
+                                     'contact_checked': '2026-12-16'},
+ 'tn-ru-bizerte-alexander-nevsky': {'emails': ['netsvetaev@rambler.ru'],
+                                    'contact_sources': ['https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/'],
+                                    'contact_checked': '2026-12-16'}}
+for _row in ROWS["ru-north-africa"]:
+    _row.update(CONTACT_REVIEW[_row["id"]])
+
 EXPECTED = {"ax-carthage": 1, "ru-north-africa": 2}
 ENGLISH_NAMES = {
     item["id"]: item["name"]

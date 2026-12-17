@@ -12,7 +12,7 @@
     "ge-zugdidi": 50,
     "ge-poti": 13,
     "ge-nikortsminda": 6,
-    "ge-khoni": 8,
+    "ge-khoni": 32,
     "ge-shemokmedi": 52,
     "ge-vani": 27,
     "ge-chiatura": 99,
@@ -4780,6 +4780,184 @@
         }
       ],
       "contacts": "No newly verified public venue contact or own site."
+    }
+  ],
+  "khoni_samtredia_second_through_fourth": [
+    {
+      "v": 1,
+      "status": "verified-venue-candidates",
+      "checked": "2026-12-16",
+      "authority": "Georgian Orthodox Church, Eparchy of Khoni and Samtredia",
+      "scope": "Second Khoni and Samtredia increment, following the eight published canonical locations. Search current Patriarchate, clergy, municipal, and consecration sources separately.",
+      "released": [
+        "ge-khoni-mitsabogira-saint-panteleimon",
+        "ge-khoni-ianeti-saint-george",
+        "ge-khoni-didi-jikhaishi-saint-andrew",
+        "ge-khoni-tsiaghubani-saints-cyricus-julitta",
+        "ge-khoni-gomi-saint-george",
+        "ge-khoni-dzedzileti-archangels",
+        "ge-khoni-matkhoji-saint-basil",
+        "ge-khoni-ivandidi-saint-john-baptist",
+        "ge-khoni-gocha-jikhaishi-beheading-john",
+        "ge-khoni-samtredia-transfiguration",
+        "ge-khoni-khunjulauri-nativity-christ",
+        "ge-khoni-khiblari-three-holy-hierarchs"
+      ],
+      "notes": [
+        {
+          "places": "Mitsabogira, Didi Jikhaishi, Ianeti, Gomi, Tsiaghubani, Dzedzileti, Matkhoji",
+          "evidence": "Dated 2023, 2024, 2025 and 2026 working clergy or current venue evidence. Tsiaghubani uses the distinct church consecrated in 2019 in the northeast part of the village. Matkhoji Saint Basil is the separate village church, with a separate dedicated community and visible building from existing Saint Nino Convent."
+        },
+        {
+          "places": "Ivandidi and Gocha Jikhaishi",
+          "evidence": "Main diocesan clergy record and dated 2024 independent reporting identify Ivandidi's church in use. The Mega TV consecration report at Gocha Jikhaishi expressly identifies Beheading of Saint John the Baptist and the exact village. The Patriarchate list names a Nativity rather than Beheading there, so the old reference is excluded from the row sources; whether an additional church exists deserves separate confirmation."
+        },
+        {
+          "places": "Samtredia and Khunjulauri",
+          "evidence": "The named rector served both the city Transfiguration church and Khunjulauri Nativity, so keep separate rows. Municipal works provide the public road to the Transfiguration church by way of Khvedelidze Street, and regional government supplies the Khunjulauri form for the village name. Do not reuse that clerk's general phone."
+        },
+        {
+          "place": "Khiblari",
+          "evidence": "The opened and appointed 2017 Three Holy Hierarchs church is identified by three saints in its venue record and in the diocesan clergy roster. It is not the general title of Khoni Cathedral."
+        }
+      ],
+      "held": [
+        {
+          "places": "Samtredia Cathedral street and existing archdiocesan office",
+          "reason": "Third-party addresses point to different streets on or around the site and the signed municipal 2026 service notice supplies no building number. Do not put candidate street or transfer diocesan office phones to cathedral."
+        },
+        {
+          "places": "Chagani churches",
+          "reason": "The 2024 incumbent clergy and state heritage register both identify two distinct wooden churches, Nativity and Archangels. Check present visitor destinations separately and avoid duplicating a cemetery replacement."
+        },
+        {
+          "places": "Kutiri",
+          "reason": "Current rector profile names both Saint George and Saint Panteleimon. Independent 2024 reporting identifies the Saint George building; determine whether Saint Panteleimon is an independent place or alternate dedication before inserting detailed rows."
+        },
+        {
+          "places": "Gormaghala and Didi Jikhaishi Saint George",
+          "reason": "Multiple dedications, historic and current, share localities. No exact match with current recurring worship was carried in this packet."
+        }
+      ],
+      "contacts": "No new publicly substantiated venue role phone, email or own site. The two existing office phones on the eparchy row stay distinct."
+    },
+    {
+      "v": 1,
+      "status": "verified-venue-candidates",
+      "checked": "2026-12-16",
+      "authority": "Georgian Orthodox Church, Eparchy of Khoni and Samtredia",
+      "scope": "Third Khoni and Samtredia increment. Resolve the distinct canonical pair in Kutiri and Chagani using the Patriarchate inventory, current clergy, state heritage photographs and contemporary local records.",
+      "released": [
+        "ge-khoni-kutiri-saint-george",
+        "ge-khoni-kutiri-saint-panteleimon",
+        "ge-khoni-chagani-nativity-theotokos",
+        "ge-khoni-chagani-archangels",
+        "ge-khoni-ghaniri-saint-george",
+        "ge-khoni-nogha-saint-george",
+        "ge-khoni-nakhakhulevi-saint-barbara",
+        "ge-khoni-patara-kukhi-saint-nicholas",
+        "ge-khoni-zemo-gomi-saint-nino"
+      ],
+      "updated": [
+        "ge-khoni-udzlouri-ascension-monastery"
+      ],
+      "notes": [
+        {
+          "place": "Kutiri",
+          "note": "Patriarchate explicitly enumerates Saint George and Saint Panteleimon on separate lines. The 2025 clergy role confirms Saint Panteleimon independently, and a 2024 village visitor report corroborates the Saint George wooden church. No public street was claimed for the second venue."
+        },
+        {
+          "place": "Chagani",
+          "note": "The Ministry of Education and heritage agency's named photo entries show two distinct buildings, with a named rector over both in 2024. The local 2026 account confirms the two separate wooden churches survive."
+        },
+        {
+          "place": "Ghaniri and Nogha",
+          "note": "The diocesan appointment record distinguishes the village of Ghaniri, with a current physical building in 2026 independent coverage, while the 2016 episcopal Liturgy at Nogha and current visuals corroborate the latter. The separately recorded medieval ruin and Gaghma Nogha settlement of Khoni are not combined with this parish in Samtredia."
+        },
+        {
+          "place": "Nakhakhulevi and Patara Kukhi",
+          "note": "A church appointment and 2025 local report independently confirm Nakhakhulevi Saint Barbara. The Patriarchate name and the 2024 visual report identify Patara Kukhi Saint Nicholas among the several distinct villages in the Kukhi unit."
+        },
+        {
+          "place": "Zemo Gomi",
+          "note": "Proper venue from the canonical inventory plus a reported consecration and interim rector. Saint Nino is distinct from the already prepared Gomi Saint George. Exact sub-streets are not published."
+        },
+        {
+          "place": "Tsiaghubani prior packet",
+          "note": "The founder profile dates the new Cyricus and Julitta church's consecration to 2019, while the venue profile dates it to 2022. The public record in the second packet leaves the year out and describes the same northeast village church with a 2026 working cleric."
+        },
+        {
+          "place": "Udzlouri",
+          "note": "Official regional tourism explicitly gives the public address as Udzlouri village, confirmed by the 2025 regional municipal report. This supersedes the imprecise older monastic guide's neighboring Akhalbediseuli attribution."
+        }
+      ],
+      "held": [
+        {
+          "place": "Kvakude Prophet Elijah in Gormaghali administrative entity",
+          "reason": "The church registry confirms establishment and a 2009 diocesan act, but the site has two forms and reports that alternate Kvakude and Gormaghali as the village itself. Seek current physical proof distinct from other similarly named Prophet Elijah dedications."
+        },
+        {
+          "place": "Samtredia Nativity of Christ and Saint Andrew Monastery",
+          "reason": "Existing Patriarchate roster and old appointments support historical open worship. Resolve current public settings and independent current status before publishing, especially interaction with the Samtredia cathedral residence."
+        },
+        {
+          "place": "Satsulukidzeo Archangel",
+          "reason": "A 2025 village feature identifies a temple; obtain independent authority or liturgical use before release."
+        }
+      ],
+      "contacts": "No public role phone, email or independent website is confirmed for these venues."
+    },
+    {
+      "v": 1,
+      "status": "verified-venue-candidates",
+      "checked": "2026-12-16",
+      "authority": "Georgian Orthodox Church, Eparchy of Khoni and Samtredia",
+      "scope": "Fourth increment for Khoni and Samtredia, focused on unique locations on the Patriarchate roster with independently documented public routes.",
+      "released": [
+        "ge-khoni-gamochinebuli-zando-saint-george-monastery",
+        "ge-khoni-patara-jikhaishi-saint-george",
+        "ge-khoni-vazisubani-nativity-theotokos"
+      ],
+      "updated": [
+        "ge-khoni-samtredia-st-david-cathedral"
+      ],
+      "notes": [
+        {
+          "place": "Gamochinebuli Zando",
+          "note": "Several decisive municipal records use the compound name for one living monastery on the summit above Gamochinebuli. The 2020 clergy and civic coverage corroborates its public Feast of Saint George access; a 2023 municipal road project names the monastery and village explicitly. Reject conflicting secondary destination summaries that report a different municipality. The parent and other Caucasus geographies have no matching tracked row."
+        },
+        {
+          "place": "Patara Jikhaishi Saint George",
+          "note": "The Patriarchate lists both a Saint George church and a Saviour church in Patara Jikhaishi. A rector assignment and mapped Saint George point substantiate the former as a separate place. Do not add a separate Saviour church until contemporary evidence supports the historic building as active."
+        },
+        {
+          "place": "Vazisubani",
+          "note": "The Patriarchate uses the older name Koreisubani; the regional administration identifies the name Vazisubani for the same Mother of God church. The venue record confirms the Nativity dedication and both place forms."
+        },
+        {
+          "place": "Samtredia cathedral",
+          "note": "The municipal building report names the cathedral and identifies the public neighboring Health Centre. The address points to this landmark, without using the Health Centre's own building number or copying its telephone."
+        }
+      ],
+      "held": [
+        {
+          "place": "Samtredia Nativity and Saint Andrew",
+          "reason": "Recognized ecclesiastical names but incomplete contemporary evidence on exact worship venues, the latter's present community rank, and separation from the residence."
+        },
+        {
+          "place": "Gormaghali administration, Kvakude Prophet Elijah",
+          "reason": "A 1999 opening, 2009 episcopal presence, and exact village variants are identified. Seek newer evidence of active worship and a precise modern visitor location before release."
+        },
+        {
+          "place": "Didi Jikhaishi Saint George",
+          "reason": "More than one church with that dedication is documented in the village. The independent parish's current identity needs stronger match before mapping a site under that name."
+        },
+        {
+          "place": "Samtredia Saints Sergius and Seraphim",
+          "reason": "Construction was projected to finish in 2026. Missing contemporary consecration or active worship evidence."
+        }
+      ],
+      "contacts": "No public church role number, email or own site verified for these venues."
     }
   ]
 }

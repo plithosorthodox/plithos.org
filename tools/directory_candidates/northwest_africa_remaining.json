@@ -10,23 +10,25 @@
   "method": "Current official patriarchal, exarchal, community, and diocesan records controlled publication. Search engines and maps were used only to discover competent first-party sources. An exact current organized worship body was retained. Territorial scope, visiting services, historical churches, cemetery chapels, and unnamed communities were not converted into rows.",
   "published_summary": {
     "by_country": {
-      "MA": 3
+      "MA": 5
     },
     "by_parent": {
       "ax-carthage": 1,
+      "ma-ru-rabat-resurrection": 2,
       "ru-north-africa": 2
     },
     "by_rank": {
-      "Church": 3
+      "Church": 3,
+      "Recurring Worship Site": 2
     },
-    "total": 3,
+    "total": 5,
     "contact_bodies": 3,
     "email_bodies": 3,
     "phone_bodies": 3,
     "public_email_values": 4,
     "public_phone_values": 3,
     "body_owned_sites": 3,
-    "address_bodies": 3
+    "address_bodies": 5
   },
   "candidates": [
     {
@@ -146,5 +148,71 @@
         "https://www.oca.org/directories/parishes"
       ]
     }
-  ]
+  ],
+  "rabat_outreach_and_algeria_followup": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "observations": {
+      "proposed": "Two recurring hosted Orthodox sites under the Rabat Resurrection parish and one Casablanca own website correction.",
+      "verified_exact_hosts": {
+        "publication": "The official schedule site links the parish Telegram, whose 24 April 2026 announcement names Sainte-Anne and Saints Martyrs. The Patriarchal Exarchate records the services as held. The host diocese supplies both addresses. The 2025 Orthodox parish report names the same two outreach communities, and the Exarchate documents Agadir as a multiyear annual tradition. Venue contacts belong to the Catholic hosts and are not used as Orthodox contacts. Marrakech worship is in a room on the Saints Martyrs grounds, not a claim to the Catholic main church. The Moroccan Orthodox community site remains the Rabat parent's website.",
+        "sources": [
+          "https://t.me/orthodoxma/1562?embed=1",
+          "https://exarchate-africa.ru/novosti/pashalnye-bogosluzheniya-soversheny-v-marrakeshe-i-agadire-korolevstvo-marokko/",
+          "https://dioceserabat.org/les-paroisses/",
+          "https://t.me/orthodoxma/1073?embed=1",
+          "https://exarchate-africa.ru/novosti/v-agadire-i-kasablanke-na-proshedshej-nedele-sostoyalis-pashalnye-bogosluzheniya/",
+          "https://orthodox.ma/raspisanie/"
+        ]
+      },
+      "casablanca_site": {
+        "publication": "The ROCOR directory links the specific Casablanca Dormition page. Direct HTTP read confirmed the public title and correct city. The wider Moroccan community website is retained as a source and contact source; the role contacts are already published.",
+        "sources": [
+          "https://directory.synod.com/listing/224/holy-dormition-church/",
+          "https://www.facebook.com/eglise.russe.casa",
+          "https://orthodox.ma/"
+        ]
+      }
+    },
+    "candidates": [
+      {
+        "candidate_id": "dz-ru-algiers-theodore-ushakov",
+        "country": "DZ",
+        "parent": "ru-north-africa",
+        "name": "Parish of Saint Theodore Ushakov in Algiers",
+        "status": "hold current body and visitor access pending direct exarchate evidence",
+        "reason": "The Moscow-city-supported Orthodox project names the dedication, October 2024 opening, diocesan affiliation and role contact. The official Exarchate confirms 2025 worship at restricted facilities but does not name the dedication there or list Algeria among its current parish countries. Older sources conflate the embassy and a military facility; do not map or claim an embassy or military venue is open to visitors, and do not treat the listings as two congregations.",
+        "sources": [
+          "https://exstro.ru/algeria/",
+          "https://exarchate-africa.ru/novosti/vikarij-patriarshego-ekzarhata-afriki-episkop-luhoviczkij-evfimij-posetil-alzhir/",
+          "https://exarchate-africa.ru/en/dioceses_cat/algeria/",
+          "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
+        ]
+      },
+      {
+        "candidate_id": "ma-ax-rabat-greek-community",
+        "country": "MA",
+        "parent": "ax-carthage",
+        "name": "Greek Orthodox pastoral presence in Rabat",
+        "status": "hold exact current worship body",
+        "reason": "Older first-party Alexandrian accounts list the parish priest of Rabat without a precise worship address or named current organization. The contemporary Moroccan community website shows the Russian Rabat church and Greek Casablanca church; no additional exact current Greek Rabat establishment was confirmed.",
+        "sources": [
+          "https://www.patriarchateofalexandria.com/patriarchal-divine-liturgy-in-casablanca-and-doxology-for-national-regeneration/?lang=en&print=print",
+          "https://orthodox.ma/"
+        ]
+      },
+      {
+        "candidate_id": "ma-rabat-cemetery-chapel",
+        "country": "MA",
+        "parent": "ma-ru-rabat-resurrection",
+        "name": "Russian cemetery chapel in Rabat",
+        "status": "hold separately public recurring worship",
+        "reason": "Recent restoration and funeral-use evidence remains insufficient for a visitor worship site. It is physically distinct from the contracted Sainte-Anne and Saints Martyrs hosts.",
+        "sources": [
+          "https://mospat.ru/fr/news/94563/",
+          "https://orthodox.ma/"
+        ]
+      }
+    ]
+  }
 }

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Current canonical bodies in Morocco and the western Maghreb.
 
-Current competent records establish three exact worship bodies in Morocco.
+Current competent records establish three churches and two hosted worship sites in Morocco.
 Algeria, Mauritania, and Western Sahara remain territorial scope, historical
 presence, or visiting worship without an exact current organized body.
 
@@ -120,23 +120,53 @@ ROWS = {
     ],
 }
 
+OUTREACH_CHECKED = "2026-12-16"
+OUTREACH = [{'id': 'ma-ru-agadir-sainte-anne-worship-site',
+  'parent': 'ma-ru-rabat-resurrection',
+  'country': 'MA',
+  'kind': 'parish',
+  'rank': 'Recurring Worship Site',
+  'name': 'Russian Orthodox Worship Site in Agadir',
+  'local': 'Православные богослужения в Агадире',
+  'seat': 'Agadir',
+  'address': ['Sainte-Anne Church', '115 Rue de Marrakech', 'Agadir, Morocco'],
+  'sources': ['https://t.me/orthodoxma/1562?embed=1',
+              'https://exarchate-africa.ru/novosti/pashalnye-bogosluzheniya-soversheny-v-marrakeshe-i-agadire-korolevstvo-marokko/',
+              'https://dioceserabat.org/les-paroisses/'],
+  'checked': '2026-12-16'},
+ {'id': 'ma-ru-marrakech-saints-martyrs-worship-site',
+  'parent': 'ma-ru-rabat-resurrection',
+  'country': 'MA',
+  'kind': 'parish',
+  'rank': 'Recurring Worship Site',
+  'name': 'Russian Orthodox Worship Site in Marrakech',
+  'local': 'Православные богослужения в Марракеше',
+  'seat': 'Marrakech',
+  'address': ['Saints Martyrs Church premises', 'Rue El Imam Ali, Guéliz', '40020 Marrakech, Morocco'],
+  'sources': ['https://t.me/orthodoxma/1562?embed=1',
+              'https://exarchate-africa.ru/novosti/pashalnye-bogosluzheniya-soversheny-v-marrakeshe-i-agadire-korolevstvo-marokko/',
+              'https://dioceserabat.org/les-paroisses/'],
+  'checked': '2026-12-16'}]
+ROWS["ru-north-africa"].extend(OUTREACH)
+for _item in ROWS["ru-north-africa"]:
+    if _item["id"] == "ma-ru-casablanca-dormition":
+        _item["site"] = "https://www.facebook.com/eglise.russe.casa"
+
 ALL_ROWS = [item for rows in ROWS.values() for item in rows]
 ENGLISH_NAMES = {item["id"]: item["name"] for item in ALL_ROWS}
 ENGLISH_SEATS = {item["seat"]: item["seat"] for item in ALL_ROWS}
-EXPECTED = {"ax-carthage": 1, "ru-north-africa": 2}
-EXPECTED_SUMMARY = {
-    "by_country": {"MA": 3},
-    "by_parent": {"ax-carthage": 1, "ru-north-africa": 2},
-    "by_rank": {"Church": 3},
-    "total": 3,
-    "contact_bodies": 3,
-    "email_bodies": 3,
-    "phone_bodies": 3,
-    "public_email_values": 4,
-    "public_phone_values": 3,
-    "body_owned_sites": 3,
-    "address_bodies": 3,
-}
+EXPECTED = {"ax-carthage": 1, "ru-north-africa": 4}
+EXPECTED_SUMMARY = {'by_country': {'MA': 5},
+ 'by_parent': {'ax-carthage': 1, 'ma-ru-rabat-resurrection': 2, 'ru-north-africa': 2},
+ 'by_rank': {'Church': 3, 'Recurring Worship Site': 2},
+ 'total': 5,
+ 'contact_bodies': 3,
+ 'email_bodies': 3,
+ 'phone_bodies': 3,
+ 'public_email_values': 4,
+ 'public_phone_values': 3,
+ 'body_owned_sites': 3,
+ 'address_bodies': 5}
 FORBIDDEN = ("\u2013", "\u2014", "\u2018", "\u2019", "\u201c", "\u201d", "\ufffd")
 LIVE_SOURCES = [RU_ROSTER, RU_COMMUNITY, ORTHODOX_MA,
                 ROCOR_DORMITION, AX_CARTHAGE, AX_MAURITANIA]
@@ -162,26 +192,31 @@ def clean(source):
         raise ValueError("%s is not a stable ASCII id" % row_id)
     if item.get("country") not in COUNTRIES:
         raise ValueError("%s has an unexpected country" % row_id)
-    if item.get("kind") != "parish" or item.get("rank") != "Church":
+    is_outreach = item.get("parent") == "ma-ru-rabat-resurrection"
+    expected_rank = "Recurring Worship Site" if is_outreach else "Church"
+    expected_check = OUTREACH_CHECKED if is_outreach else CHECKED
+    if item.get("kind") != "parish" or item.get("rank") != expected_rank:
         raise ValueError("%s has an unsupported type" % row_id)
-    if item.get("checked") != CHECKED:
+    if item.get("checked") != expected_check:
         raise ValueError("%s has the wrong checked date" % row_id)
     for key in ("name", "local", "seat"):
         if not item.get(key):
             raise ValueError("%s lacks %s" % (row_id, key))
     item["sources"] = bounded_https(item.get("sources"), row_id)
     item["cite"] = list(item["sources"])
-    for key in ("address", "emails", "phones"):
+    required_fields = ("address",) if is_outreach else ("address", "emails", "phones")
+    for key in required_fields:
         if not isinstance(item.get(key), list) or not item[key] or not all(
                 isinstance(value, str) and value.strip()
                 for value in item[key]):
             raise ValueError("%s has invalid %s" % (row_id, key))
-    if item.get("contact_checked") != CHECKED:
-        raise ValueError("%s lacks a current contact check" % row_id)
-    item["contact_sources"] = bounded_https(
-        item.get("contact_sources"), "%s contact" % row_id)
-    if not str(item.get("site", "")).startswith("https://"):
-        raise ValueError("%s lacks a secure body site" % row_id)
+    if not is_outreach:
+        if item.get("contact_checked") != CHECKED:
+            raise ValueError("%s lacks a current contact check" % row_id)
+        item["contact_sources"] = bounded_https(
+            item.get("contact_sources"), "%s contact" % row_id)
+        if not str(item.get("site", "")).startswith("https://"):
+            raise ValueError("%s lacks a secure body site" % row_id)
     rendered = json.dumps(item, ensure_ascii=False)
     if any(mark in rendered for mark in FORBIDDEN):
         raise ValueError("%s carries forbidden punctuation" % row_id)
@@ -217,7 +252,10 @@ def build():
             row_id = item["id"]
             if row_id in seen:
                 raise ValueError("duplicate row id: %s" % row_id)
-            if item.get("parent") != parent:
+            allowed_parents = {parent}
+            if parent == "ru-north-africa" and "ma-ru-rabat-resurrection" in seen:
+                allowed_parents.add("ma-ru-rabat-resurrection")
+            if item.get("parent") not in allowed_parents:
                 raise ValueError("%s belongs to the wrong parent" % row_id)
             seen.add(row_id)
             countries.add(item["country"])
@@ -272,7 +310,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("Northwest Africa: 3 current exact bodies in Morocco; Algeria, "
+    print("Northwest Africa: 5 current exact bodies in Morocco; Algeria, "
           "Mauritania, and Western Sahara audited without an additional "
           "exact current body")
     return 0

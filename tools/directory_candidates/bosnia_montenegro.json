@@ -9780,5 +9780,185 @@
         }
       ]
     }
-  ]
+  ],
+  "dabar_visegrad_and_kotorac_parishes_venues_and_contacts": [
+    {
+      "v": 1,
+      "checked": "2026-12-16",
+      "branch": "Višegrad-Goražde Deanery and Dobrunska Rijeka Monastery",
+      "parishes": [
+        {
+          "id": "ba-sr-db-visegrad-parish-1",
+          "role_source": [
+            "https://www.mitropolijadabrobosanska.org/vijest3279.html"
+          ],
+          "proof": "Direct 2025 or 2026 Metropolitanate notice names an appointed priest for this exact numbered parish within Višegrad Church Municipality. A named parish proves the institution, not every worship site in its care."
+        },
+        {
+          "id": "ba-sr-db-visegrad-parish-2",
+          "role_source": [
+            "https://www.mitropolijadabrobosanska.org/vijest3332.html"
+          ],
+          "proof": "Direct 2025 or 2026 Metropolitanate notice names an appointed priest for this exact numbered parish within Višegrad Church Municipality. A named parish proves the institution, not every worship site in its care."
+        },
+        {
+          "id": "ba-sr-db-visegrad-parish-3",
+          "role_source": [
+            "https://www.mitropolijadabrobosanska.org/vijest3292.html"
+          ],
+          "proof": "Direct 2025 or 2026 Metropolitanate notice names an appointed priest for this exact numbered parish within Višegrad Church Municipality. A named parish proves the institution, not every worship site in its care."
+        },
+        {
+          "id": "ba-sr-db-visegrad-parish-4",
+          "role_source": [
+            "https://www.mitropolijadabrobosanska.org/vijest3292.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3051.html"
+          ],
+          "proof": "Direct 2025 or 2026 Metropolitanate notice names an appointed priest for this exact numbered parish within Višegrad Church Municipality. A named parish proves the institution, not every worship site in its care.",
+          "venue": "The Metropolitanate also directly identifies Fourth Parish priest as rector of the Holy Trinity Church in Blace."
+        },
+        {
+          "id": "ba-sr-db-visegrad-parish-5",
+          "role_source": [
+            "https://www.mitropolijadabrobosanska.org/vijest3379.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3332.html"
+          ],
+          "proof": "Direct 2025 or 2026 Metropolitanate notice names an appointed priest for this exact numbered parish within Višegrad Church Municipality. A named parish proves the institution, not every worship site in its care."
+        }
+      ],
+      "venues": [
+        {
+          "id": "ba-sr-db-stari-brod-memorial-chapel",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3225.html",
+            "https://mitropolija.com/2014/03/24/u-starom-brodu-na-drini-odsluzen-parastos-za-preko-6-000-srpske-nejaci-koju-su-ubile-ustasa-1942-godine/",
+            "https://www.rogatica.ba/wp-content/uploads/2019/02/Strategija-razvoja-opstine-Rogatica-2018-2027..pdf#page=21"
+          ]
+        },
+        {
+          "id": "ba-sr-db-uvac-saint-basil-ostrog",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest2917.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3263.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3202.html"
+          ]
+        },
+        {
+          "id": "ba-sr-db-dobrunska-rijeka-saint-basil-chapel",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/mandobrrijeka.html",
+            "https://visegradturizam.com/ci/atrakcije/manastir-svetog-nikolaja-u-dobrunskoj-rijeci-visegrad/",
+            "https://www.mitropolijadabrobosanska.org/casopisi/Dabar42.pdf#page=84"
+          ]
+        }
+      ],
+      "notes": [
+        "March 2026 diocesan liturgy and parastas confirm recurrence at Stari Brod. Sister diocese states worship inside the new memorial chapel; Rogatica's own plan fixes civil authority on the contested location. Preserve deanery parent because notices name multiple presbyters without assigning custody.",
+        "Uvac is on the BiH side of the border according to 2024 diocesan consecration and 2026 Liturgy accounts. A registered Bijelo Brdo priest concelebrated in 2026 without being identified as rector, so preserve the nearest verified governing body.",
+        "Dobrunska Rijeka has its own Saint Basil chapel within the monastery grounds, distinct from its Saint Nicholas main monastic church. The diocesan venue profile and municipal counterpart independently identify the physical chapel."
+      ],
+      "held": [
+        {
+          "name": "Protection of the Theotokos Church (planned Dobrunska Rijeka dependency) in Božovići, Rudo",
+          "reason": "August 2025 on-site inspection projected 2026 consecration. No report of consecration or actual services identified as of check.",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3089.html",
+            "https://www.mitropolijadabrobosanska.org/vijest2403.html"
+          ]
+        },
+        {
+          "name": "Soko editorial phones and emails",
+          "reason": "Contact line labels these as the magazine office located in the monastery. Address is legitimate for the campus, phone and email cannot be carried over to the monastery reception.",
+          "sources": [
+            "https://www.sokodobrun.com/wp-content/uploads/Soko18-19.pdf#page=4"
+          ]
+        }
+      ]
+    },
+    {
+      "v": 1,
+      "checked": "2026-12-16",
+      "branch": "Sarajevo Deanery, Kotorac Church Municipality in Dobrinja",
+      "source_protocol": "Parish-owned official website provides the contact and names used here. Site titles, not historical page path names, identify the present parish identities. Role-based clergy phones and mailboxes are public and listed precisely against their parishes.",
+      "verified_contacts": [
+        {
+          "id": "ba-sr-db-kotorac-dobrinja-church-municipality",
+          "contact_sources": [
+            "https://www.svetivasilije-is.org/pages/kontakt"
+          ]
+        },
+        {
+          "id": "ba-sr-db-veljine-basil-of-ostrog",
+          "contact_sources": [
+            "https://www.svetivasilije-is.org/pages/kontakt"
+          ],
+          "reason": "Contact section of the church's own site is its governing municipality's published office."
+        },
+        {
+          "id": "ba-sr-db-kotorac-parish",
+          "contact_sources": [
+            "https://www.svetivasilije-is.org/pages/parohija-prva"
+          ]
+        },
+        {
+          "id": "ba-sr-db-dobrinja-parish",
+          "contact_sources": [
+            "https://www.svetivasilije-is.org/pages/parohija-druga"
+          ]
+        },
+        {
+          "id": "ba-sr-db-lukavica-first-parish",
+          "contact_sources": [
+            "https://www.svetivasilije-is.org/pages/parohija-treca"
+          ]
+        },
+        {
+          "id": "ba-sr-db-lukavica-second-parish",
+          "contact_sources": [
+            "https://www.svetivasilije-is.org/pages/parohija-cetvrta"
+          ]
+        }
+      ],
+      "verified_venues": [
+        {
+          "id": "ba-sr-db-veljine-demetrius-memorial-chapel",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3368.html",
+            "https://www.svetivasilije-is.org/news/view/84"
+          ]
+        },
+        {
+          "id": "ba-sr-db-kula-holy-face-chapel",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3326.html",
+            "https://www.svetivasilije-is.org/pages/parohija-ljetopis",
+            "https://www.rtrs.tv/vijesti/vijest.php?id=658046"
+          ]
+        }
+      ],
+      "notes": [
+        "The numbering in older URLs and biographies reflects pre-2021 Kotorac numbering. Current names in the current parish tables are Kotorac, Dobrinja, First Lukavica and Second Lukavica.",
+        "The official office contact page and two parish pages agree on Dabrobosanska 9, with inconsistent postal codes 71123 and 71124. The street and borough are retained, with postal code omitted.",
+        "The pages separately label an address of each incumbent priest. Only the street address that independently matches the church office appears on the relevant rows.",
+        "No prison telephone or publication office contact was appended. 2026 diocesan announcements invite faithful to services at Istočnik chapel. The chapel belongs to the Kotorac Church Municipality per its church chronicle."
+      ]
+    }
+  ],
+  "lukavica_current_municipality": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "depends_on": "ba-dabar-kotorac-dobrinja-contacts-venues-ready.json",
+    "verified": {
+      "id": "ba-sr-db-lukavica-church-municipality",
+      "sources": [
+        "https://hhs-is.org/parohija/",
+        "https://katera.news/javni-poziv-za-izvodjenje-gradjevinskih-radova-na-izgradnji-sabornog-hrama-hrista-spasitelja",
+        "https://mcp.gov.ba/sr/portal/objava/odluka-o-rasporedu-sredstava-iz-tekuceg-granta-sufinansiranje-projekata-kulture-u-bosni-i-hercegovini-za-2024-godinu-638725349320000000"
+      ],
+      "finding": "First-party Luka­vica parish page documents the Metropolitan's establishment of a separate Church Municipality on 11 January 2021 from former Third and Fourth Kotorac Parishes, currently First and Second Lukavica. This page specifically corroborates both listed role contacts. The parent mailbox is printed in the institutional footer."
+    },
+    "address_policy": "Remove the First Lukavica row's Kotorac office address copied in the preceding packet. `address:null` represents absence; the field can be removed.",
+    "scope": "Kotorac Municipality, Kotorac and Dobrinja parishes, and both chapels retain their existing assignments. No dedicated street address established for Lukavica contact office. The Christ the Saviour Cathedral building remains under construction in the 2026 public tender.",
+    "would_verify": "A 2026 service was announced on cathedral foundations. A worship-site row would require evidence of recurring services at the construction location and should remain distinct from the completed cathedral."
+  }
 }
