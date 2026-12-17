@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Current officially named Eastern Orthodox bodies in South Africa.
 
-Current competent first-party Church records establish fourteen Alexandrian
+Current competent first-party Church records establish seventeen Alexandrian
 worship bodies, one Moscow Exarchate deanery with five roster bodies and one
-subordinate chapel, one Romanian Orthodox community, and one Serbian Orthodox
+subordinate chapel, one Romanian Orthodox parish, and one Serbian Orthodox
 parish. Parallel structures are preserved without deciding their competing
 territorial claims. Older-only, aggregate-only, uncertain, affiliation-unclear,
 and discovery-only identities remain in the companion candidate ledger.
@@ -20,6 +20,7 @@ from pathlib import Path
 
 
 CHECKED = "2026-11-15"
+FOLLOWUP_CHECKED = "2026-12-16"
 ROOT = Path(__file__).resolve().parent.parent
 CANDIDATE_LEDGER = (
     ROOT / "tools" / "directory_candidates" / "south_africa.json"
@@ -439,23 +440,128 @@ ROWS = {
     ],
 }
 
+ROWS['ax-johannesburg'].extend([{'id': 'za-ax-benoni-athanasios',
+  'parent': 'ax-johannesburg',
+  'kind': 'parish',
+  'rank': 'Church',
+  'name': 'Saint Athanasios Orthodox Church in Benoni',
+  'local': 'Greek Orthodox Church of Saint Athanasios',
+  'seat': 'Benoni',
+  'locality': 'Benoni',
+  'country': 'ZA',
+  'dedication': 'Saint Athanasios',
+  'address': ['104 Woburn Avenue', 'Benoni, Gauteng, South Africa'],
+  'emails': ['hcob@vodamail.co.za'],
+  'contact_sources': ['https://www.hellenicfederationsa.com/communities'],
+  'contact_checked': '2026-12-16',
+  'sources': ['https://www.patriarchateofalexandria.com/archdioceses/holy-diocese-of-kisumu-and-western-kenya/?lang=en',
+              'https://www.citizen.co.za/benoni-city-times/news-headlines/local-news/2025/06/29/st-athanasios-honoured-to-host-international-delegates/',
+              'https://www.youtube.com/watch?v=_qbe2eX6ESk'],
+  'checked': '2026-12-16'},
+ {'id': 'za-ax-bedfordview-presentation-saheti-chapel',
+  'parent': 'ax-johannesburg',
+  'kind': 'parish',
+  'rank': 'Chapel',
+  'name': 'Chapel of the Meeting of the Lord in the Temple at SAHETI',
+  'local': 'Ιερός Ναός της Υπαπαντής του Κυρίου',
+  'seat': 'Bedfordview',
+  'locality': 'Senderwood, Bedfordview',
+  'country': 'ZA',
+  'dedication': 'The Meeting of the Lord in the Temple',
+  'address': ['SAHETI School, Civin Drive', 'Senderwood, Bedfordview 2007, South Africa'],
+  'site': 'https://www.saheti.co.za/about-us/our-school-chapel/',
+  'languages': ['en'],
+  'phones': ['011 479 3714'],
+  'emails': ['frpetros@saheti.co.za'],
+  'contact_sources': ['https://www.saheti.co.za/about-us/our-school-chapel/'],
+  'contact_checked': '2026-12-16',
+  'sources': ['https://www.saheti.co.za/about-us/our-school-chapel/',
+              'https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-aksum/?lang=en',
+              'https://www.saheti.co.za/contact/contact-us/'],
+  'checked': '2026-12-16'}])
+ROWS['ax-good-hope'].extend([{'id': 'za-ax-port-elizabeth-dormition',
+  'parent': 'ax-good-hope',
+  'kind': 'parish',
+  'rank': 'Church',
+  'name': 'Dormition of the Mother of God Orthodox Church in Gqeberha',
+  'local': 'Holy Orthodox Church of the Dormition of the Mother of God',
+  'seat': 'Gqeberha',
+  'locality': 'Parsons Hill, Gqeberha (Port Elizabeth)',
+  'country': 'ZA',
+  'dedication': 'Dormition of the Mother of God',
+  'address': ['38 Conyngham Road, Parsons Hill',
+              'Gqeberha 6001, Eastern Cape, South Africa'],
+  'emails': ['pehellenic@gmail.com'],
+  'contact_sources': ['https://www.mfa.gr/missionsabroad/en/south-africa-en/about-us3/hellenic-communities.html',
+                      'https://www.pechurchnet.co.za/church/details.php?id=10054'],
+  'contact_checked': '2026-12-16',
+  'sources': ['https://www.patriarchateofalexandria.com/completion-of-his-beatitude-s-pastoral-visit-to-south-africa/?lang=en&print=print',
+              'https://www.scribd.com/document/1074921386/2026-6-Sept-14ap-14matt-Great-Banquet-Vesmatlit-Tone-5',
+              'https://mynmb.co.za/parsons-hill/greek-orthodox-church/'],
+  'checked': '2026-12-16'}])
+
+FOLLOWUP_UPDATES = {'za-ro-johannesburg-community': {'name': 'Romanian Orthodox Parish of Saint Andrew the '
+                                          'Apostle in Midrand',
+                                  'local': 'Parohia Ortodoxă Română Sfântul Apostol '
+                                           'Andrei',
+                                  'rank': 'Parish',
+                                  'seat': 'Midrand',
+                                  'locality': 'Glen Austin, Midrand',
+                                  'dedication': 'Saint Andrew the Apostle',
+                                  'address': ['48 West Road, Glen Austin',
+                                              'Midrand 1685, Gauteng, South Africa'],
+                                  'sources': ['https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/reprezentante-si-comunitati-externe/',
+                                              'https://arhiva.basilica.ro/biserica-romaneasca-din-africa-de-sud-a-fost-sfintita-ctitorul-distins-cu-crucea-patriarhala/',
+                                              'https://khanya.wordpress.com/2013/01/10/visitors-from-romania/'],
+                                  'contact_sources': ['https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/reprezentante-si-comunitati-externe/'],
+                                  'contact_checked': '2026-12-16',
+                                  'checked': '2026-12-16'},
+ 'za-ax-bloemfontein-annunciation': {'address': ['Andries Pretorius Street at Bree '
+                                                 'Street',
+                                                 'Bloemfontein 9301, Free State, South '
+                                                 'Africa'],
+                                     'emails': ['bloemgreeks@gmail.com'],
+                                     'sources': ['https://www.patriarchateofalexandria.com/the-patriarch-of-alexandria-in-the-remote-greek-communities-of-central-south-africa/?lang=en',
+                                                 'https://www.joinmychurch.com/denominations/orthodox-church/south-africa/',
+                                                 'https://kalostous.com/listing/hellenic-70th-bloemfontein-281126/'],
+                                     'contact_sources': ['https://www.hellenicfederationsa.com/communities'],
+                                     'contact_checked': '2026-12-16',
+                                     'checked': '2026-12-16'},
+ 'za-ax-alberton-dormition': {'address': ['23 Albany Road, New Redruth',
+                                          'Alberton 1449, Gauteng, South Africa'],
+                              'emails': ['albertonhellenic@gmail.com'],
+                              'sources': ['https://www.patriarchateofalexandria.com/his-beatitude-at-the-services-of-the-holy-passion-and-the-epitaphios-in-south-africa/?lang=en&print=print',
+                                          'https://orthodox-world.org/en/i/27441/south-africa/gauteng/alberton/church/alberton-parish'],
+                              'contact_sources': ['https://www.hellenicfederationsa.com/communities'],
+                              'contact_checked': '2026-12-16',
+                              'checked': '2026-12-16'},
+ 'za-ax-welkom-dormition': {'address': ['Tempest Road, CBD',
+                                        'Welkom 9460, Free State, South Africa'],
+                            'sources': ['https://www.patriarchateofalexandria.com/the-patriarch-of-alexandria-in-the-remote-greek-communities-of-central-south-africa/?lang=en',
+                                        'https://www.bibletimes.app/find-a-church/za/free-state/welkom'],
+                            'checked': '2026-12-16'}}
+for branch_rows in ROWS.values():
+    for source_row in branch_rows:
+        source_row.update(FOLLOWUP_UPDATES.get(source_row["id"], {}))
+
+
 EXPECTED = {
-    "ax-johannesburg": 10,
-    "ax-good-hope": 4,
+    "ax-johannesburg": 12,
+    "ax-good-hope": 5,
     "ru-south-africa": 7,
     "romania": 1,
     "serbia": 1,
 }
-EXPECTED_TOTAL = 23
-EXPECTED_ALEXANDRIAN_BODIES = 14
+EXPECTED_TOTAL = 26
+EXPECTED_ALEXANDRIAN_BODIES = 17
 EXPECTED_RUSSIAN_DEANERIES = 1
 EXPECTED_RUSSIAN_ROSTER_BODIES = 5
 EXPECTED_RUSSIAN_SUBORDINATE_CHAPELS = 1
-EXPECTED_CONTACT_ROWS = 14
-EXPECTED_EMAIL_ROWS = 12
-EXPECTED_PHONE_ROWS = 13
-EXPECTED_EMAIL_VALUES = 13
-EXPECTED_PHONE_VALUES = 15
+EXPECTED_CONTACT_ROWS = 19
+EXPECTED_EMAIL_ROWS = 17
+EXPECTED_PHONE_ROWS = 14
+EXPECTED_EMAIL_VALUES = 18
+EXPECTED_PHONE_VALUES = 16
 ALLOWED_RANKS = {
     "Cathedral", "Metropolitan Church", "Church", "Parish", "Community",
     "Deanery", "Chapel", "Missionary Community",
@@ -518,7 +624,7 @@ def validate_row(item, branch_seen):
     phones = item.get("phones") or []
     contact_sources = item.get("contact_sources") or []
     if emails or phones:
-        if item.get("contact_checked") != CHECKED:
+        if item.get("contact_checked") != item["checked"]:
             raise ValueError("%s has an outdated contact check" % row_id)
         if not contact_sources or len(contact_sources) > 3:
             raise ValueError("%s has invalid contact sources" % row_id)
@@ -612,7 +718,7 @@ def validate_candidate_ledger():
     ledger = json.loads(CANDIDATE_LEDGER.read_text(encoding="utf-8"))
     if ledger.get("v") != 1 or ledger.get("country") != "ZA":
         raise ValueError("South Africa candidate ledger has the wrong schema")
-    if ledger.get("checked") != CHECKED:
+    if ledger.get("checked") != FOLLOWUP_CHECKED:
         raise ValueError("South Africa candidate ledger date is out of sync")
     summary = ledger.get("published_summary") or {}
     for parent, count in EXPECTED.items():
@@ -675,7 +781,7 @@ def main():
                          sort_keys=True))
     else:
         print(
-            "South Africa: 23 current named bodies across Alexandrian, "
+            "South Africa: 26 current named bodies across Alexandrian, "
             "Moscow Exarchate, Romanian, and Serbian structures"
         )
     return 0

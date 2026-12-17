@@ -6,14 +6,14 @@
   "checked": "2026-11-15",
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
-    "ge-kutaisi": 187,
-    "total": 871,
+    "ge-kutaisi": 192,
+    "total": 1127,
     "contacts": 9,
     "ge-zugdidi": 50,
     "ge-poti": 13,
     "ge-nikortsminda": 16,
     "ge-khoni": 32,
-    "ge-shemokmedi": 52,
+    "ge-shemokmedi": 53,
     "ge-vani": 27,
     "ge-chiatura": 99,
     "ge-manglisi": 21,
@@ -22,11 +22,11 @@
     "ge-marneuli": 11,
     "ge-bolnisi": 18,
     "ge-dmanisi": 9,
-    "ge-gori": 29,
+    "ge-gori": 30,
     "ge-surami": 23,
     "ge-samtavisi": 13,
     "ge-nikozi": 1,
-    "ge-ruisi": 45,
+    "ge-ruisi": 46,
     "ge-borjomi": 14,
     "ge-akhaltsikhe": 21,
     "ge-akhalkalaki": 7,
@@ -40,7 +40,7 @@
     "ge-tianeti": 7,
     "ge-tsilkani": 10,
     "ge-stepantsminda": 12,
-    "ge-mtskheta-tbilisi": 79,
+    "ge-mtskheta-tbilisi": 80,
     "ge-batumi": 41,
     "ge-skhalta": 8,
     "ge-chqondidi": 26,
@@ -7052,5 +7052,188 @@
         "source": "https://locvani.ge/tadzrebi/sia/tch"
       }
     ]
+  },
+  "official_consecration_followup_20261216": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "eparchy_rows": 1127,
+    "ledger_total_correction": "The total now sums the eparchy counts. The five Patriarchate-direct rows are tracked separately.",
+    "accepted": {
+      "ge-kutaisi": [
+        "ge-kutaisi-maghlaki-okoni-saint-george",
+        "ge-kutaisi-gelati-resurrection-of-lazarus-monastery",
+        "ge-kutaisi-kutaisi-akhalgazrdobis-john-the-theologian-chapel",
+        "ge-kutaisi-gumati-holy-archangels",
+        "ge-kutaisi-geguti-prophet-elijah"
+      ],
+      "ge-shemokmedi": [
+        "ge-shemokmedi-guturi-saint-david-the-builder"
+      ],
+      "ge-gori": [
+        "ge-gori-otarsheni-saint-george"
+      ],
+      "ge-mtskheta-tbilisi": [
+        "ge-mtskheta-tbilisi-tbilisi-vazisubani-saint-nicholas"
+      ],
+      "ge-ruisi": [
+        "ge-ruisi-agara-st-nino"
+      ]
+    },
+    "packets": {
+      "ge-kutaisi-consecrations-20261216": {
+        "v": 1,
+        "checked": "2026-12-16",
+        "scope": "Kutaisi and Gaenati Eparchy: newly consecrated visitor worship sites",
+        "parent": "ge-kutaisi",
+        "covered": [
+          "ge-kutaisi-maghlaki-okoni-saint-george",
+          "ge-kutaisi-gelati-resurrection-of-lazarus-monastery",
+          "ge-kutaisi-kutaisi-akhalgazrdobis-john-the-theologian-chapel"
+        ],
+        "new_distinct_current_worship": 3,
+        "notes": [
+          {
+            "name": "Okoni Saint George Church",
+            "result": "Patriarchate confirms June 27, 2026 consecration and rector in Maghlaki. Current shard has three other Maghlaki churches, with Elijah, Archangel Michael, and Ascension dedications. The present source identifies this as a newly built fourth location. Only a village-level address is verified.",
+            "sources": [
+              "https://sazu.ge/posts/post/2959",
+              "https://mzk.ge/ge/news/90136-tsqaltubos-sopel-maghlakshi-okonis-tsminda-giorgis-sakhelobis-tadzari-akurtkhes"
+            ]
+          },
+          {
+            "name": "Gelati Resurrection of Lazarus Monastery",
+            "result": "The Georgian Patriarchate and diocesan channel documented the reopening of a separate restored medieval men's monastery and installed abbot on September 10, 2026. The independently named medieval Lazarus building is mapped at 42.30119, 42.74967 separately from the main UNESCO Gelati compound. The last map update labels it ruins, superseded for worship status by the 2026 announcements. The published namesake is a convent in Kutaisi, not a duplicate.",
+            "sources": [
+              "https://sazu.ge/posts/post/3079",
+              "https://www.youtube.com/watch?v=WsD_5oyj0sk",
+              "https://locvani.ge/tadzrebi/sia/g"
+            ]
+          },
+          {
+            "name": "Akhalgazrdobis Avenue Saint John the Theologian Chapel",
+            "result": "Patriarchate consecration on December 10 2026 establishes this operative chapel within an unfinished Iveron Icon church; church press explicitly says it will function for divine worship. List one site in its presently operating role. Existing Iveron Icon on Victory Square is separately placed at the corner of Javakhishvili Street and Rustaveli Avenue by local municipal and map records. Exact house number, phone and email were not independently verified.",
+            "sources": [
+              "https://sazu.ge/posts/post/3340",
+              "https://mzk.ge/ge/news/92518-kutaisshi-iveriis-qovladtsminda-ghvtismshoblis-sakhelobis-tadzarshi-akhali-ekvderi-akurtkhes.html",
+              "https://yandex.com.ge/maps/org/15904917711/",
+              "https://www.matsne.gov.ge/ka/document/view/2221307",
+              "https://www.kutaisipost.ge/ka/akhali-ambebi/article/3834-adgilebi-quthaisshi-sadac-saarchevno-plakatebis-ganthavseba-dasashvebia"
+            ]
+          },
+          {
+            "name": "Integration",
+            "result": "Current Kutaisi builder distinguishes only its 187-row approved historic eparchy roster source and currently requires its single exact URL even for physical sites discovered later. During integration add a bounded evidence-backed supplements path while retaining old roster exactness. Keep legacy row IDs, including the Victory Square Iveron church."
+          }
+        ],
+        "hold": [
+          {
+            "candidate": "Three Holy Hierarchs Church newly consecrated February 12, 2026",
+            "reason": "Official eparchy roster already has two Kutaisi churches under this dedication, one at Nikea Street and one listed without street. New consecration and rector do not distinguish which of those locations is referred to. Hold as duplicate candidate until distinct street established.",
+            "sources": [
+              "https://mzk.ge/ge/news/88944-kutaisshi-sami-didi-mghvdelmtavris-sakhelobis-akhalagebuli-tadzari-akurtkhes/",
+              "https://mematiane.ge/subproduct-details.php?id=18372",
+              "https://kutais-gaenati.ge/index.php?page=churches"
+            ]
+          }
+        ]
+      },
+      "ge-consecrations-followup-20261216": {
+        "v": 1,
+        "checked": "2026-12-16",
+        "scope": "Consecrations cross-check for Kutaisi-Gaenati, Shemokmedi, Gori and Ateni, and Mtskheta-Tbilisi",
+        "covered": [
+          "ge-kutaisi-gumati-holy-archangels",
+          "ge-kutaisi-geguti-prophet-elijah",
+          "ge-shemokmedi-guturi-saint-david-the-builder",
+          "ge-gori-otarsheni-saint-george",
+          "ge-mtskheta-tbilisi-tbilisi-vazisubani-saint-nicholas"
+        ],
+        "new_distinct_current_worship": 5,
+        "notes": [
+          {
+            "name": "Gumati Holy Archangels",
+            "result": "Patriarchate and church press confirm May 2026 re-consecration and rector of a nineteenth-century parish, separate from the existing Gumati HPP Nativity Church in Kutaisi. Two nearby identically named church pins and generic visitor directions did not distinguish the restored church, so only Tskaltubo municipality and the village were published.",
+            "sources": [
+              "https://sazu.ge/posts/post/2893",
+              "https://mematiane.ge/church.php?id=337",
+              "https://mapcarta.com/ka/W802841009"
+            ]
+          },
+          {
+            "name": "Geguti Prophet Elijah",
+            "result": "January 2026 consecration and appointment. Historical records of the same rector at living Saint George venues do not merge the church dedications; current directory has six other Geguti rows. No verified site detail under village level.",
+            "sources": [
+              "https://sazu.ge/posts/post/2582",
+              "https://mematiane.ge/church.php?id=1814"
+            ]
+          },
+          {
+            "name": "Guturi Saint David the Builder",
+            "result": "Georgian Patriarchate and Chokhatauri municipality agree on November 27, 2025 consecration and public Liturgy. Eight months later the named worship site remains physically corroborated. No narrow address appears on either primary notice.",
+            "sources": [
+              "https://sazu.ge/posts/post/2460",
+              "https://chokhatauri.gov.ge/?p=10501",
+              "https://www.youtube.com/watch?v=BONDwTKn1P8"
+            ]
+          },
+          {
+            "name": "Otarsheni Saint George",
+            "result": "November 2025 Patriarchate announcement names a newly built rural church; a 2023 local report identifies construction beside the old tower site. The ruin profile describes the old shrine, so it is not used as the current building pin. Otarsheni and Ortasheni are variants for the same village per National Archives.",
+            "sources": [
+              "https://sazu.ge/posts/post/2450",
+              "https://www.qartli.ge/ir/component/content/article/5-news/20233-othar-amilakhvris-rezidencia-rogor-ebrdzoda-rusethis-imperias-shfothis-thavi-",
+              "https://erekle.archive.gov.ge/places/777/orchosheniortasheni"
+            ]
+          },
+          {
+            "name": "Tbilisi Vazisubani Saint Nicholas",
+            "result": "Patriarchate Public Relations and its own television channel attest a distinct consecration on December 19, 2025. Existing Vazisubani rows explicitly name Saint King Vakhtang Gorgasali and the Nine Holy Youths of Kola; neither report was reused as an address for Saint Nicholas. No street, independent same-venue map or public contact confirmed.",
+            "sources": [
+              "https://sazu.ge/posts/post/2509",
+              "https://www.youtube.com/watch?v=C6srk32q8eU"
+            ]
+          }
+        ],
+        "hold": [
+          {
+            "name": "Saint Andrew the First-Called Monastery, Dzama Valley",
+            "reason": "Patriarchate confirms consecration and the appointment in Sep 2025, but Dzama Valley spans many monasteries. The abbot's prior assignment at the already published Kartis Saint Athanasius site raises a same-campus question. Exact settlement, physical site and independent public directions not established.",
+            "sources": [
+              "https://sazu.ge/posts/post/2319",
+              "https://mematiane.ge/subproduct-details.php?id=16273"
+            ]
+          },
+          {
+            "name": "Ministry of Finance Investigation Service Saint George Chapel, Tbilisi",
+            "reason": "Patriarchate confirms consecration on service grounds. No public-worship access confirmation or unambiguous venue-linked public address; agency phone numbers are agency business contacts.",
+            "sources": [
+              "https://sazu.ge/posts/post/2360",
+              "https://www.is.ge/Default.aspx/Contact"
+            ]
+          }
+        ]
+      },
+      "ge-ruisi-agara-20261216": {
+        "v": 1,
+        "checked": "2026-12-16",
+        "scope": "Ruisi and Urbnisi eparchy: January 2025 consecration in the town of Agara, Kareli",
+        "covered": [
+          "ge-ruisi-agara-st-nino"
+        ],
+        "notes": [
+          {
+            "name": "Agara Saint Nino",
+            "reason": "Metropolitan Iob's official consecration report identifies Agara in Kareli and appoints the rector. A separate clerical registry identifies the same assignment. The only St Nino pin labelled Agara in the multi-location locator is in Racha at 42.45429,43.11811, while the Kareli town is near 42.04,43.82. The ecclesiastical assignment and municipal locality are clear; no house number, exact pin or role contact was verified.",
+            "sources": [
+              "https://sazu.ge/posts/post/1989",
+              "https://www.mematiane.ge/subproduct-details.php?id=12632",
+              "https://www.matsne.gov.ge/ka/document/view/7036469",
+              "https://locvani.ge/tadzrebi/sia/a",
+              "https://www.google.com/maps/search/?api=1&query=42.45429%2C43.11811"
+            ]
+          }
+        ]
+      }
+    }
   }
 }

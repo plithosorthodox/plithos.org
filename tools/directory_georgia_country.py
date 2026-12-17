@@ -2071,7 +2071,7 @@ SHEMOKMEDI_LOCATION_REVIEW = {'ge-shemokmedi-buknari-nativity-theotokos': {'addr
                                             'address_source': 'https://hodaara.ge/mtavari-tema/831-upretsedento-shemtkhveva-atsanashi-shobis-games-e.html'}}
 for _row in SHEMOKMEDI_ROWS:
     _row.update(SHEMOKMEDI_LOCATION_REVIEW.get(_row["id"], {}))
-SHEMOKMEDI_RANKS = {'Cathedral': 3, 'Monastery': 7, 'Convent': 5, 'Monastery Church': 1, 'Church': 36}
+SHEMOKMEDI_RANKS = {'Cathedral': 3, 'Monastery': 7, 'Convent': 5, 'Monastery Church': 1, 'Church': 37}
 VANI_ROWS = [{'id': 'ge-vani-vani-all-georgian-saints-cathedral',
   'parent': 'ge-vani',
   'country': 'GE',
@@ -5020,7 +5020,7 @@ GORI_ROWS = [{'id': 'ge-gori-gori-nativity-theotokos-cathedral',
               'https://travelguide.ge/ka/what-to-do/pkhvenisi-natlis-mchemeli/'],
   'address': ['სოფელ ფხვენისის ცენტრში', 'გორის მუნიციპალიტეტი', 'Georgia'],
   'address_source': 'https://travelguide.ge/ka/what-to-do/pkhvenisi-natlis-mchemeli/'}]
-GORI_RANKS = {'Cathedral': 1, 'Church': 25, 'Monastery': 2, 'Convent': 1}
+GORI_RANKS = {'Cathedral': 1, 'Church': 26, 'Monastery': 2, 'Convent': 1}
 SURAMI_ROWS = [{'id': 'ge-surami-khashuri-st-john-baptist-cathedral',
   'parent': 'ge-surami',
   'country': 'GE',
@@ -6190,7 +6190,7 @@ RUISI_ROWS.extend(
               'https://www.mematiane.ge/subproduct-details.php?id=23978',
               'https://new.matsne.gov.ge/ka/document/view/3854427'],
   'checked': '2026-12-16'}])
-RUISI_RANKS = {'Cathedral': 3, 'Monastery': 22, 'Convent': 8, 'Church': 10, 'Skete': 2}
+RUISI_RANKS = {'Cathedral': 3, 'Monastery': 22, 'Convent': 8, 'Church': 11, 'Skete': 2}
 BORJOMI_ROWS = [{'id': 'ge-borjomi-borjomi-st-nicholas-cathedral',
   'parent': 'ge-borjomi',
   'country': 'GE',
@@ -10029,7 +10029,7 @@ MTSKHETA_TBILISI_ROWS = [{'id': 'ge-mtskheta-tbilisi-tbilisi-sameba-cathedral',
               'https://memkvidreoba.gov.ge/objects/immovable/immovableObject?id=23035'],
   'checked': '2026-12-16'}]
 
-MTSKHETA_TBILISI_RANKS = {'Cathedral': 3, 'Church': 56, 'Convent': 7, 'Monastery': 12, 'Chapel': 1}
+MTSKHETA_TBILISI_RANKS = {'Cathedral': 3, 'Church': 57, 'Convent': 7, 'Monastery': 12, 'Chapel': 1}
 
 BATUMI_ROWS = [{'id': 'ge-batumi-batumi-nativity-cathedral',
   'parent': 'ge-batumi',
@@ -12524,6 +12524,150 @@ BICHVINTA_ROWS = [{'id': 'ge-bichvinta-tbilisi-ilori-saint-george-metochion',
   'checked': '2026-12-16'}]
 BICHVINTA_RANKS = {'Church': 1}
 
+GORI_ROWS.extend([{'id': 'ge-gori-otarsheni-saint-george',
+  'parent': 'ge-gori',
+  'country': 'GE',
+  'kind': 'parish',
+  'rank': 'Church',
+  'name': 'Saint George Church in Otarsheni',
+  'local': 'ოთარშენის წმინდა დიდმოწამე გიორგის სახელობის ტაძარი',
+  'seat': 'Otarsheni',
+  'dedication': 'Saint George',
+  'address': ['სოფელი ოთარშენი', 'გორის მუნიციპალიტეტი'],
+  'address_source': 'https://sazu.ge/posts/post/2450',
+  'sources': ['https://sazu.ge/posts/post/2450',
+              'https://www.qartli.ge/ir/component/content/article/5-news/20233-othar-amilakhvris-rezidencia-rogor-ebrdzoda-rusethis-imperias-shfothis-thavi-',
+              'https://erekle.archive.gov.ge/places/777/orchosheniortasheni'],
+  'checked': '2026-12-16'}])
+
+MTSKHETA_TBILISI_ROWS.extend([{'id': 'ge-mtskheta-tbilisi-tbilisi-vazisubani-saint-nicholas',
+  'parent': 'ge-mtskheta-tbilisi',
+  'country': 'GE',
+  'kind': 'parish',
+  'rank': 'Church',
+  'name': 'Saint Nicholas Church in Vazisubani',
+  'local': 'ვაზისუბნის წმინდა ნიკოლოზის სახელობის ტაძარი',
+  'seat': 'Tbilisi',
+  'dedication': 'Saint Nicholas',
+  'address': ['ვაზისუბანი, თბილისი'],
+  'address_source': 'https://sazu.ge/posts/post/2509',
+  'sources': ['https://sazu.ge/posts/post/2509',
+              'https://www.youtube.com/watch?v=C6srk32q8eU',
+              'https://mapcarta.com/ru/14077494'],
+  'checked': '2026-12-16'}])
+
+RUISI_ROWS.extend([{'id': 'ge-ruisi-agara-st-nino',
+  'parent': 'ge-ruisi',
+  'country': 'GE',
+  'kind': 'parish',
+  'rank': 'Church',
+  'name': 'Saint Nino Church in Agara',
+  'local': 'აგარის წმინდა ნინოს სახელობის ტაძარი',
+  'seat': 'Agara',
+  'dedication': 'Saint Nino',
+  'address': ['დაბა აგარა', 'ქარელის მუნიციპალიტეტი'],
+  'address_source': 'https://sazu.ge/posts/post/1989',
+  'sources': ['https://sazu.ge/posts/post/1989',
+              'https://www.mematiane.ge/subproduct-details.php?id=12632',
+              'https://www.matsne.gov.ge/ka/document/view/7036469'],
+  'checked': '2026-12-16'}])
+
+SHEMOKMEDI_ROWS.extend([{'id': 'ge-shemokmedi-guturi-saint-david-the-builder',
+  'parent': 'ge-shemokmedi',
+  'country': 'GE',
+  'kind': 'parish',
+  'rank': 'Church',
+  'name': 'Saint David the Builder Church in Guturi',
+  'local': 'გუთურის წმინდა კეთილმსახური მეფე დავით აღმაშენებლის სახელობის ტაძარი',
+  'seat': 'Guturi',
+  'dedication': 'Saint David the Builder',
+  'address': ['სოფელი გუთური', 'ჩოხატაურის მუნიციპალიტეტი'],
+  'address_source': 'https://sazu.ge/posts/post/2460',
+  'sources': ['https://sazu.ge/posts/post/2460',
+              'https://chokhatauri.gov.ge/?p=10501',
+              'https://mematiane.ge/church.php?id=1751'],
+  'checked': '2026-12-16'}])
+
+# Later consecrations have first-party evidence separate from the original roster.
+
+KUTAISI_SUPPLEMENT_ROWS = [{'id': 'ge-kutaisi-maghlaki-okoni-saint-george',
+  'parent': 'ge-kutaisi',
+  'country': 'GE',
+  'kind': 'parish',
+  'rank': 'Church',
+  'name': 'Okoni Saint George Church in Maghlaki',
+  'local': 'მაღლაკის ოქონის წმინდა გიორგის სახელობის ტაძარი',
+  'seat': 'Maghlaki',
+  'dedication': 'Saint George',
+  'address': ['სოფელი მაღლაკი', 'წყალტუბოს მუნიციპალიტეტი'],
+  'address_source': 'https://sazu.ge/posts/post/2959',
+  'sources': ['https://sazu.ge/posts/post/2959',
+              'https://mzk.ge/ge/news/90136-tsqaltubos-sopel-maghlakshi-okonis-tsminda-giorgis-sakhelobis-tadzari-akurtkhes'],
+  'checked': '2026-12-16'},
+ {'id': 'ge-kutaisi-gelati-resurrection-of-lazarus-monastery',
+  'parent': 'ge-kutaisi',
+  'country': 'GE',
+  'kind': 'monastery',
+  'rank': 'Monastery',
+  'name': 'Resurrection of Lazarus Monastery in Gelati',
+  'local': 'გელათის მართალი ლაზარეს მკვდრეთით აღდგინების სახელობის მამათა მონასტერი',
+  'seat': 'Gelati',
+  'dedication': 'Resurrection of Lazarus',
+  'address': ['სოფელი გელათი', 'ტყიბულის მუნიციპალიტეტი'],
+  'address_source': 'https://sazu.ge/posts/post/3079',
+  'sources': ['https://sazu.ge/posts/post/3079',
+              'https://www.youtube.com/watch?v=WsD_5oyj0sk',
+              'https://locvani.ge/tadzrebi/sia/g'],
+  'checked': '2026-12-16'},
+ {'id': 'ge-kutaisi-kutaisi-akhalgazrdobis-john-the-theologian-chapel',
+  'parent': 'ge-kutaisi',
+  'country': 'GE',
+  'kind': 'parish',
+  'rank': 'Chapel',
+  'name': 'Saint John the Theologian Chapel at the Iveron Icon Church in Kutaisi',
+  'local': 'ქუთაისის ივერიის ყოვლადწმინდა ღვთისმშობლის ხატის სახელობის ტაძრის წმინდა მოციქულ იოანე '
+           'ღვთისმეტყველის ეკვდერი',
+  'seat': 'Kutaisi',
+  'dedication': 'Saint John the Theologian',
+  'address': ['ახალგაზრდობის გამზირი', 'ქუთაისი'],
+  'address_source': 'https://sazu.ge/posts/post/3340',
+  'sources': ['https://sazu.ge/posts/post/3340',
+              'https://mzk.ge/ge/news/92518-kutaisshi-iveriis-qovladtsminda-ghvtismshoblis-sakhelobis-tadzarshi-akhali-ekvderi-akurtkhes.html'],
+  'checked': '2026-12-16'},
+ {'id': 'ge-kutaisi-gumati-holy-archangels',
+  'parent': 'ge-kutaisi',
+  'country': 'GE',
+  'kind': 'parish',
+  'rank': 'Church',
+  'name': 'Church of the Holy Archangels in Gumati',
+  'local': 'გუმათის წმინდა მთავარანგელოზთა სახელობის ტაძარი',
+  'seat': 'Gumati',
+  'dedication': 'Holy Archangels',
+  'address': ['სოფელი გუმათი', 'წყალტუბოს მუნიციპალიტეტი'],
+  'address_source': 'https://sazu.ge/posts/post/2893',
+  'sources': ['https://sazu.ge/posts/post/2893',
+              'https://mzk.ge/ge/news/89831-kutatel-gaenatelma-mitropolitma-ioanem-sopel-gumatshi-akhlad-aghdgenili-tadzari-akurtkha',
+              'https://mematiane.ge/church.php?id=337'],
+  'checked': '2026-12-16'},
+ {'id': 'ge-kutaisi-geguti-prophet-elijah',
+  'parent': 'ge-kutaisi',
+  'country': 'GE',
+  'kind': 'parish',
+  'rank': 'Church',
+  'name': 'Prophet Elijah Church in Geguti',
+  'local': 'გეგუთის წმინდა ელია წინასწარმეტყველის სახელობის ტაძარი',
+  'seat': 'Geguti',
+  'dedication': 'Prophet Elijah',
+  'address': ['სოფელი გეგუთი', 'წყალტუბოს მუნიციპალიტეტი'],
+  'address_source': 'https://sazu.ge/posts/post/2582',
+  'sources': ['https://sazu.ge/posts/post/2582',
+              'https://mzk.ge/ge/news/88861-kutatel-gaenatelma-mitropolitma-ioanem-gegutshi-tsminda-elia-tsinastsarmetqvelis-sakhelobis-tadzari-akurtkha',
+              'https://mematiane.ge/church.php?id=1814'],
+  'checked': '2026-12-16'}]
+
+KUTAISI_SUPPLEMENT_RANKS = {'Church': 3, 'Monastery': 1, 'Chapel': 1}
+
+
 EPARCHY_ROWS = {
     "ge-bichvinta": (BICHVINTA_ROWS, BICHVINTA_RANKS),
     "ge-tqibuli": (TQIBULI_ROWS, TQIBULI_RANKS),
@@ -12638,7 +12782,7 @@ DIRECT_GEORGIA_ROWS = [{'id': 'ge-martqopi-iveron-convent',
   'address': ['გარეჯის მრავალმთა, მრავალწყაროს მიმდებარედ', 'გარდაბნის მუნიციპალიტეტი', 'Georgia'],
   'address_source': 'https://rustaveli.org.ge/res/docs/708ad65f39a1b7192162d444987b938f5043eede.pdf#page=182'}]
 
-ALL_ROWS = ROWS + DIRECT_GEORGIA_ROWS + [
+ALL_ROWS = ROWS + KUTAISI_SUPPLEMENT_ROWS + DIRECT_GEORGIA_ROWS + [
     row for sources, _ in EPARCHY_ROWS.values() for row in sources
 ]
 ENGLISH_NAMES = {row["id"]: row["name"] for row in ALL_ROWS}
@@ -12661,14 +12805,14 @@ def walk_strings(value):
                 yield text
 
 
-def clean(source):
+def clean(source, roster_source=None):
     row = {
         key: value for key, value in source.items()
         if value not in (None, "", [])
     }
     row.setdefault("checked", CHECKED)
     sources = list(row.get("sources") or [])
-    if row.get("parent") == "ge-kutaisi" and sources != [KUTAISI_ROSTER]:
+    if roster_source is not None and sources != [roster_source]:
         raise ValueError("%s carries an unapproved source" % row.get("id"))
     if row.get("parent") == "ge-zugdidi" and (
             not 1 <= len(sources) <= 3
@@ -12685,7 +12829,7 @@ def validate_ledger():
     if ledger.get("v") != 1 or ledger.get("countries") != ["GE"]:
         raise ValueError("Georgia candidate ledger metadata drifted")
     summary = ledger.get("published_summary") or {}
-    expected = {"ge-kutaisi": EXPECTED_COUNT}
+    expected = {"ge-kutaisi": EXPECTED_COUNT + sum(KUTAISI_SUPPLEMENT_RANKS.values())}
     expected.update({parent: sum(ranks.values())
                      for parent, (_, ranks) in EPARCHY_ROWS.items()})
     if any(summary.get(parent) != count for parent, count in expected.items()):
@@ -12709,7 +12853,7 @@ def build():
     kind_counts = {}
     local_seen = set()
     for source in ROWS:
-        row = clean(source)
+        row = clean(source, KUTAISI_ROSTER)
         row_id = row.get("id")
         if not row_id or row_id in seen:
             raise ValueError("duplicate or missing id: %s" % row_id)
@@ -12746,7 +12890,15 @@ def build():
         raise ValueError("Georgia rank counts drifted: %r" % rank_counts)
     if kind_counts != EXPECTED_KINDS:
         raise ValueError("Georgia kind counts drifted: %r" % kind_counts)
-    branches = {"ge-kutaisi": rows}
+    for source in KUTAISI_SUPPLEMENT_ROWS:
+        if (not source.get("sources")
+                or not source["sources"][0].startswith("https://sazu.ge/posts/post/")
+                or source.get("address_source") not in source["sources"]):
+            raise ValueError("%s lacks first-party consecration or locality evidence" % source["id"])
+        if source["local"] in local_seen:
+            raise ValueError("%s repeats a base roster local name" % source["id"])
+    supplemental = build_eparchy("ge-kutaisi", KUTAISI_SUPPLEMENT_ROWS, KUTAISI_SUPPLEMENT_RANKS, seen)
+    branches = {"ge-kutaisi": rows + supplemental}
     for parent, (sources, ranks) in EPARCHY_ROWS.items():
         branches[parent] = build_eparchy(parent, sources, ranks, seen)
     validate_ledger()

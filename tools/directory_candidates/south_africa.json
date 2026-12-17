@@ -1,20 +1,20 @@
 {
   "v": 1,
   "country": "ZA",
-  "checked": "2026-11-15",
+  "checked": "2026-12-16",
   "method": "Current official patriarchal, diocesan, exarchate, national Church, and parish records were reconciled body by body. Search engines, maps, diplomatic community lists, and general directories were used only to discover possible bodies and coverage gaps. The Alexandrian, Moscow Exarchate, Romanian, and Serbian structures are preserved without deciding their overlapping territorial claims. Older-only, unnamed, uncertain, affiliation-unclear, inaccessible, and discovery-only identities remain unpublished.",
   "published_summary": {
-    "ax-johannesburg": 10,
-    "ax-good-hope": 4,
+    "ax-johannesburg": 12,
+    "ax-good-hope": 5,
     "ru-south-africa": 7,
     "romania": 1,
     "serbia": 1,
-    "alexandrian_named_bodies": 14,
+    "alexandrian_named_bodies": 17,
     "russian_deaneries": 1,
     "russian_roster_bodies": 5,
     "russian_subordinate_chapels": 1,
-    "new_subordinate_bodies": 23,
-    "total": 23
+    "new_subordinate_bodies": 26,
+    "total": 26
   },
   "candidates": [
     {
@@ -23,10 +23,11 @@
       "country": "ZA",
       "name": "Bulgarian Orthodox Church of Saint John of Rila in Midrand",
       "status": "hold until a current competent Church source publishes its exact administrative parent",
-      "reason": "The Bulgarian Holy Synod records the Bulgarian Orthodox community in Johannesburg and its priest in 2010, but says that the priest was presented to the Alexandrian Metropolitan of Johannesburg. A 2026 Bulgarian diplomatic report establishes the completed Saint John of Rila church in Midrand. The building is current, but the presently competent Church parent is not stated clearly enough to publish the row under Bulgaria or Alexandria.",
+      "reason": "The current church, rector, and public site are established. The Bulgarian Holy Synod sent the priest, and the 2026 Bulgarian diocesan report names explicit permission from the Alexandrian Metropolitan of Johannesburg and Pretoria. Neither report identifies the present administrative parent. The public visitor location is 30 Kruger Road, President Park, Midrand. Retain the identity as a candidate pending exact parent evidence.",
       "sources": [
         "https://bg-patriarshia.bg/news/reshenie-na-sv-sinod-na-bpts-otnosno-izprashtaneto-na-balgar",
-        "https://www.mfa.bg/en/embassies/southafrica/news/49511"
+        "https://mitropolia-starazagora.bg/%D0%BC%D0%B8%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%82-%D0%BA%D0%B8%D0%BF%D1%80%D0%B8%D0%B0%D0%BD-%D0%BE%D1%82%D1%81%D0%BB%D1%83%D0%B6%D0%B8-%D0%BB%D0%B8%D1%82%D1%83%D1%80%D0%B3%D0%B8%D1%8F-3/",
+        "https://results.cik.bg/ns2023/rezultati/32.html"
       ]
     },
     {
@@ -45,11 +46,12 @@
       "parent": "ax-johannesburg",
       "country": "ZA",
       "name": "Church of Saint Athanasios in Benoni",
-      "status": "hold until a current accessible first-party Church record renews the exact body",
-      "reason": "An older official Patriarchate report names the church. A current parish social page was discovered, but its content was not accessible without authentication and no current body-level Church page could be inspected in this pass.",
+      "status": "published",
+      "reason": "Public 2026 ordination and 2025 Divine Liturgy establish current worship and 104 Woburn Avenue. The Greek federation publishes the serving Hellenic community role email.",
       "sources": [
-        "https://www.patriarchateofalexandria.com/his-beatitude-at-the-services-of-the-holy-passion-and-the-epitaphios-in-south-africa/?lang=en&print=print",
-        "https://www.facebook.com/St-Athanasios-Church-Hellenic-Community-of-Benoni-146545285424998"
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-diocese-of-kisumu-and-western-kenya/?lang=en",
+        "https://www.citizen.co.za/benoni-city-times/news-headlines/local-news/2025/06/29/st-athanasios-honoured-to-host-international-delegates/",
+        "https://www.youtube.com/watch?v=_qbe2eX6ESk"
       ]
     },
     {
@@ -94,11 +96,12 @@
       "parent": "ax-good-hope",
       "country": "ZA",
       "name": "Church of the Dormition of the Theotokos in Port Elizabeth",
-      "status": "hold until a current competent first-party Church source renews the exact body",
-      "reason": "An official Patriarchate report establishes the exact church and its inauguration in 2008. A current Greek diplomatic list establishes that the local Hellenic community still operates, but it does not name the church and cannot replace a current Church record.",
+      "status": "published",
+      "reason": "The parish catechist publishes September 2026 service texts bearing the exact church and canonical archdiocese. Current local records independently confirm its active location. The Greek Consulate identifies the Hellenic community role email.",
       "sources": [
         "https://www.patriarchateofalexandria.com/completion-of-his-beatitude-s-pastoral-visit-to-south-africa/?lang=en&print=print",
-        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-the-cape-of-good-hope/?lang=en"
+        "https://www.scribd.com/document/1074921386/2026-6-Sept-14ap-14matt-Great-Banquet-Vesmatlit-Tone-5",
+        "https://mynmb.co.za/parsons-hill/greek-orthodox-church/"
       ]
     },
     {
@@ -179,12 +182,42 @@
         "https://serbianorthodoxchurch.co.za/announcements/2026-01-06-announcement-in-serbian-and-english-about-st-thomas-serbian-orthodox-church-christmas-new-year-and-january-schedule-of-services-and-celebrations/",
         "https://svetitoma.org.za/o-crkvi/"
       ]
+    },
+    {
+      "reconciliation_id": "za-reconcile-2026-december-venues",
+      "country": "ZA",
+      "result": "Three distinct Alexandrian worship sites are now verified. SAHETI is a chapel with a public ecclesiastical function, current role contact, and English liturgical language. Saint Athanasios in Benoni and the Dormition in Gqeberha have current worship sources. Independent address sources are distinguished from jurisdiction and role contact evidence.",
+      "sources": [
+        "https://www.saheti.co.za/about-us/our-school-chapel/",
+        "https://www.citizen.co.za/benoni-city-times/news-headlines/local-news/2025/06/29/st-athanasios-honoured-to-host-international-delegates/",
+        "https://www.scribd.com/document/1074921386/2026-6-Sept-14ap-14matt-Great-Banquet-Vesmatlit-Tone-5"
+      ]
+    },
+    {
+      "reconciliation_id": "za-reconcile-romanian-midrand-address",
+      "country": "ZA",
+      "result": "The 2019 Romanian Church consecration report and local Orthodox deacon identify the current church of the existing Saint Andrew parish at 48 West Road, Glen Austin, Midrand. The role contacts remain those of the Romanian Patriarchate listing. Alexandrian cooperation with its consecration preserves the separate direct Romanian affiliation.",
+      "sources": [
+        "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/reprezentante-si-comunitati-externe/",
+        "https://arhiva.basilica.ro/biserica-romaneasca-din-africa-de-sud-a-fost-sfintita-ctitorul-distins-cu-crucea-patriarhala/",
+        "https://khanya.wordpress.com/2013/01/10/visitors-from-romania/"
+      ]
+    },
+    {
+      "reconciliation_id": "za-reconcile-2026-december-contacts",
+      "country": "ZA",
+      "result": "The Greek Federation publishes the current Hellenic institutional mailboxes for the communities operating the existing Bloemfontein and Alberton churches. Welkom gains a corroborated street. The Greek Consulate publishes a second role mailbox for the Archdiocese of the Cape of Good Hope.",
+      "sources": [
+        "https://www.hellenicfederationsa.com/communities",
+        "https://www.bibletimes.app/find-a-church/za/free-state/welkom",
+        "https://www.mfa.gr/missionsabroad/en/south-africa-en/about-us3/hellenic-communities.html"
+      ]
     }
   ],
   "official_jurisdiction_audit": [
     {
       "jurisdiction": "Patriarchate of Alexandria",
-      "result": "The current patriarchal register confirms the Holy Archdiocese of Johannesburg and Pretoria and the Holy Archdiocese of the Cape of Good Hope, both already present as parent rows. Fourteen exact subordinate bodies are supported by official Patriarchate records, current first-party community or parish sites, or current service programmes and are published. Older-only, inaccessible, unnamed, and discovery-only identities remain held.",
+      "result": "The current patriarchal register confirms the Holy Archdiocese of Johannesburg and Pretoria and the Holy Archdiocese of the Cape of Good Hope, both already present as parent rows. Seventeen exact subordinate bodies are supported by official Patriarchate records, current first-party community or parish sites, or current service programmes and are published. Older-only, inaccessible, unnamed, and discovery-only identities remain held.",
       "sources": [
         "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-johannesburg-and-pretoria/?lang=en",
         "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-the-cape-of-good-hope/?lang=en",

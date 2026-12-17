@@ -1134,5 +1134,64 @@
         ]
       }
     ]
+  },
+  "banat_vrsac_rural_current_deanery": {
+    "checked": "2026-12-16",
+    "authority": "https://www.eparhijabanatska.rs/parohije/vrsacko-namesnistvo/",
+    "base": 206,
+    "depends_on_city_rows": 0,
+    "adds": 33,
+    "kinds": {
+      "Church Community": 17,
+      "Church": 12,
+      "Chapel": 1,
+      "Worship Site": 1,
+      "Parish": 2
+    },
+    "notes": [
+      {
+        "location": "Gudurica",
+        "detail": "The diocese profile heading still mentions construction. The parish’s own site describes actual services in the church, including the February 2026 patronal liturgy. It publishes a contact form.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/parohije/vrsacko-namesnistvo/gudurica/",
+          "https://crkvasvetogtrifuna.rs/",
+          "https://crkvasvetogtrifuna.rs/contact-us/"
+        ]
+      },
+      {
+        "location": "Vatin, Jablanka, Kupinik",
+        "detail": "Profiles name the worship places in the respective village, while address lines cite another locality. Physical houses are left without a street number pending confirmation.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/parohije/vrsacko-namesnistvo/vatin/",
+          "https://www.eparhijabanatska.rs/parohije/vrsacko-namesnistvo/jablanka/",
+          "https://www.eparhijabanatska.rs/parohije/vrsacko-namesnistvo/kupinik/"
+        ]
+      },
+      {
+        "location": "Mali Žam and Markovićevo",
+        "detail": "The diocese identifies an operating house chapel in Mali Žam and a dedicated worship house in Markovićevo. Retain their distinct sizes and site types.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/parohije/vrsacko-namesnistvo/mali-zam/",
+          "https://www.eparhijabanatska.rs/parohije/vrsacko-namesnistvo/markovicevo/"
+        ]
+      },
+      {
+        "location": "Banatski Sokolac and Miletićevo",
+        "detail": "Canonical bodies are named. The former physical church still carries a construction heading and no reliable current service in the distinct new building. The latter location lacks an active official profile showing a specific worship site.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/parohije/vrsacko-namesnistvo/",
+          "https://www.eparhijabanatska.rs/parohije/vrsacko-namesnistvo/banatski-sokolac/",
+          "https://plandiste-opstina.rs/o-plandistu/naselja/mileticevo/"
+        ]
+      },
+      {
+        "location": "Hajdučica",
+        "detail": "Its Church Community appears in the deanery roster. The identical names, construction and benefactor identify the parish profile’s Holy Archangels church as the same physical site published in the Hajdučica monastery. Avoid a second physical church row.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/parohije/vrsacko-namesnistvo/hajducica/",
+          "https://www.eparhijabanatska.rs/manastiri/hajducica/"
+        ]
+      }
+    ]
   }
 }

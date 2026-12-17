@@ -2373,7 +2373,20 @@
       "ro-roman-bacau-padureni-filial",
       "ro-roman-bacau-galbeni-archangels",
       "ro-roman-bacau-negri-poiana-emperors-dionysius",
-      "ro-roman-bacau-holt-cemetery-chapel"
+      "ro-roman-bacau-holt-cemetery-chapel",
+      "ro-roman-bacau-rural-magura-i",
+      "ro-roman-bacau-rural-magura-ii",
+      "ro-roman-bacau-rural-margineni",
+      "ro-roman-bacau-rural-podis",
+      "ro-roman-bacau-rural-trebes",
+      "ro-roman-bacau-rural-buda-rachitoasa",
+      "ro-roman-bacau-rural-oprisesti",
+      "ro-roman-bacau-rural-schineni",
+      "ro-roman-bacau-rural-prajesti",
+      "ro-roman-bacau-rural-viforeni",
+      "ro-roman-bacau-putini-filial-church",
+      "ro-roman-bacau-podis-dormition-paraclis",
+      "ro-roman-bacau-viforeni-cemetery-chapel"
     ],
     "updated": [
       "ro-roman-deanery-bacau"
@@ -2381,7 +2394,8 @@
     "notes": [
       "The archdiocese reports 28 urban and 99 rural parishes, 12 chapels, and 11 monasteries and sketes. The public deanery roster returns 28 urban, 96 rural, and 10 chapel profiles. These counts describe the rosters, and do not measure deduplicated physical venues.",
       "Current archdiocesan evidence resolves Bacău's Saint George parish and the reassignment of the Holy Trinity cemetery church as its filial church. The 2026 reports confirm Parish Nouă in Buhuși. The older deanery also documents a Transfiguration cemetery church under Saint Nicholas there; a street number for the distinct Parish Nouă venue remains unverified.",
-      "The official pages name Pădureni in Neamț County while assigning its filial church to Poiana Negustorului in the Bacău deanery. Only sourced role contact channels are shown. Older named clergy contacts await independent current confirmation."
+      "The official pages name Pădureni in Neamț County while assigning its filial church to Poiana Negustorului in the Bacău deanery. Only sourced role contact channels are shown. Older named clergy contacts await independent current confirmation.",
+      "A further ten earlier empty official profiles were matched to exact archdiocesan records, together with two chapels and a filial church."
     ],
     "held_roster_profiles": [
       {
@@ -2392,7 +2406,9 @@
       {
         "name": "Parohia BUDA RĂCHITOASA",
         "source": "https://protoieriabacau.ro/parohia-buda-rachitoasa/",
-        "reason": "Empty official profile. Current location or organization needs corroboration."
+        "reason": "Independent archdiocesan reporting confirms the body named in the official profile.",
+        "status": "published",
+        "published_id": "ro-roman-bacau-rural-buda-rachitoasa"
       },
       {
         "name": "Parohia HORGEŞTI",
@@ -2417,17 +2433,23 @@
       {
         "name": "Parohia MĂGURA I",
         "source": "https://protoieriabacau.ro/parohia-magura-i/",
-        "reason": "Empty official profile. Current location or organization needs corroboration."
+        "reason": "Independent archdiocesan reporting confirms the body named in the official profile.",
+        "status": "published",
+        "published_id": "ro-roman-bacau-rural-magura-i"
       },
       {
         "name": "Parohia MĂGURA II",
         "source": "https://protoieriabacau.ro/parohia-magura-ii/",
-        "reason": "Empty official profile. Current location or organization needs corroboration."
+        "reason": "Independent archdiocesan reporting confirms the body named in the official profile.",
+        "status": "published",
+        "published_id": "ro-roman-bacau-rural-magura-ii"
       },
       {
         "name": "Parohia MĂRGINENI",
         "source": "https://protoieriabacau.ro/parohia-margineni/",
-        "reason": "Empty official profile. Current location or organization needs corroboration."
+        "reason": "Independent archdiocesan reporting confirms the body named in the official profile.",
+        "status": "published",
+        "published_id": "ro-roman-bacau-rural-margineni"
       },
       {
         "name": "Parohia MĂRĂŞTI",
@@ -2452,7 +2474,9 @@
       {
         "name": "Parohia OPRIŞEŞTI",
         "source": "https://protoieriabacau.ro/parohia-oprisesti/",
-        "reason": "Empty official profile. Current location or organization needs corroboration."
+        "reason": "Independent archdiocesan reporting confirms the body named in the official profile.",
+        "status": "published",
+        "published_id": "ro-roman-bacau-rural-oprisesti"
       },
       {
         "name": "Parohia OŢELEŞTI",
@@ -2472,7 +2496,9 @@
       {
         "name": "Parohia PODIŞ",
         "source": "https://protoieriabacau.ro/parohia-podis/",
-        "reason": "Empty official profile. Current location or organization needs corroboration."
+        "reason": "Independent archdiocesan reporting confirms the body named in the official profile.",
+        "status": "published",
+        "published_id": "ro-roman-bacau-rural-podis"
       },
       {
         "name": "Parohia POIENI (Parâncea)",
@@ -2487,7 +2513,9 @@
       {
         "name": "Parohia PRĂJEŞTI",
         "source": "https://protoieriabacau.ro/parohia-prajesti/",
-        "reason": "Empty official profile. Current location or organization needs corroboration."
+        "reason": "Independent archdiocesan reporting confirms the body named in the official profile.",
+        "status": "published",
+        "published_id": "ro-roman-bacau-rural-prajesti"
       },
       {
         "name": "Parohia ROŞIORI",
@@ -2512,7 +2540,9 @@
       {
         "name": "Parohia SCHINENI",
         "source": "https://protoieriabacau.ro/parohia-schineni/",
-        "reason": "Empty official profile. Current location or organization needs corroboration."
+        "reason": "Independent archdiocesan reporting confirms the body named in the official profile.",
+        "status": "published",
+        "published_id": "ro-roman-bacau-rural-schineni"
       },
       {
         "name": "Parohia SOHODOL",
@@ -2542,7 +2572,9 @@
       {
         "name": "Parohia TREBEȘ",
         "source": "https://protoieriabacau.ro/parohia-trebes/",
-        "reason": "Empty official profile. Current location or organization needs corroboration."
+        "reason": "Independent archdiocesan reporting confirms the body named in the official profile.",
+        "status": "published",
+        "published_id": "ro-roman-bacau-rural-trebes"
       },
       {
         "name": "Parohia VALEA CASELOR",
@@ -2557,7 +2589,9 @@
       {
         "name": "Parohia VIFORENI",
         "source": "https://protoieriabacau.ro/parohia-viforeni/",
-        "reason": "Empty official profile. Current location or organization needs corroboration."
+        "reason": "Independent archdiocesan reporting confirms the body named in the official profile.",
+        "status": "published",
+        "published_id": "ro-roman-bacau-rural-viforeni"
       },
       {
         "name": "Parohia ZLĂTARI",
