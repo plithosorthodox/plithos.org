@@ -7741,5 +7741,146 @@
       "community": "https://www.srbiizkonjica.com/%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D0%B5%D0%B4-%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D1%9A%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%B0%D1%80%D0%BE%D1%85%D0%B8%D1%98%D0%B8-%D0%BA%D0%BE%D1%9A/",
       "municipal": "https://www.jablanica.ba/ba/o-opcini/ulice-naseljena-mjesta-jablanica.html"
     }
+  },
+  "zahumlje_nevesinje_rural_venues": {
+    "checked": "2026-12-16",
+    "counts": {
+      "new_venues": 15,
+      "verified_contact_sets": 7,
+      "updates": 2
+    },
+    "notes": [
+      "The official Diocese provides numbered Nevesinje parish labels. The archive URL slugs for the first and second parishes are inverted. Classify using the numbered category label, parish registry and celebrant or local pastoral role, not the URL string. The published Čitluk and Bukurići reports name First Parish. The published Biograd and Udrežnje reports name Second Parish.",
+      "The Zalom church remains filed under the Diocese's named combined Kifino Selo and Zalom parish. The celebration reports identify Father Slavko Lalović as celebrant but the official roster does not assign the Zalom parish to him. The direct office match is the named parish, and appointment is not inferred from the celebrant.",
+      "Zovi Do's contact is the same named parish priest that the Diocese and current local press show serving the All Saints patronal liturgy across years. Slato, Odžak and Batkovići also have evidence of services involving him or others, but authority over those particular sites is not shown in the sources. Their canonical Deanery grouping is explicit, and no specific parish contact is inferred.",
+      "The Nevesinje Hospital location and worship were verified separately. The hospital website, phone and email are not church contact information.",
+      "The 2024 diocesan report describes the liturgical foundation as a monastic community. In 2026 the local public broadcaster records the named hegumen and monastery patronal service, plus recurrent worship. There is one monastery row and no separate building row.",
+      "Čitluk is within the Nevesinje area, distinct from the municipality of Čitluk near Mostar. Pridvorci near Nevesinje is distinct from the village of the same name near Trebinje. The Kosovo Martyrs church in Stoča is physically in Zaborani, separate from the Prince Lazar and Kosovo Martyrs church in Batkovići."
+    ],
+    "rows": [
+      {
+        "id": "ba-sr-zah-church-citluk-nevesinje-saint-mark",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/hramovna-slava-u-selu-citluk/",
+          "https://www.radionevesinje.com/index.php/vijesti/nevesinje/item/12430-crkva-u-citluku-proslavila-markovdan",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=3518.html"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-bukurici-mary-magdalene",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-bukuricima/",
+          "https://www.radionevesinje.com/index.php/vijesti/nevesinje/item/12818-crkva-u-bukuricima-proslavila-krsnu-slavu",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=91097.html"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-seljani-nevesinje-saint-panteleimon",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=4530.html",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=30991.html",
+          "https://www.radionevesinje.com/index.php/vijesti/nevesinje/item/12852-zavicajna-ljubav-i-vjera-okupili-vjernike-na-seljanima"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-lakat-prophet-elijah",
+        "sources": [
+          "https://www.radionevesinje.com/index.php/vijesti/nevesinje/item/12804-ilindan-svecano-proslavljen-u-laktu",
+          "https://www.radionevesinje.com/index.php/vijesti/nevesinje/item/8336-crkva-u-laktu-proslavlja-ilindan",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-odzak-nevesinje-cyril-methodius",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-odzaku/",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=18550.html",
+          "https://www.radionevesinje.com/index.php/vijesti/nevesinje/item/12513-proslavljena-slava-hrama-svetih-kirila-i-metodija-u-odzaku"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-batkovici-nevesinje-lazar-kosovo",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-batkovicima/",
+          "https://www.radionevesinje.com/index.php/vijesti/nevesinje/item/12662-vidovdanski-sabor-u-batkovicima-protekao-u-znaku-sabornosti-i-sjecanja-na-poginule-borce",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=4017.html"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-pridvorci-nevesinje-saint-vukasin",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=3664.html",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=57631.html",
+          "https://www.radionevesinje.com/index.php/vijesti/nevesinje/item/12514-sabranje-vjere-i-ljubavi-hram-svetog-vukasina-proslavio-krsnu-slavu"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-slato-constantine-helen",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=28540.html",
+          "https://www.radionevesinje.com/index.php/vijesti/nevesinje/item/12567-svjetionik-vjere-i-tradicije",
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-svetog-cara-konstantina-i-carice-jelene/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-zovi-do-all-saints",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=22761.html",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=17974.html",
+          "https://www.radionevesinje.com/index.php/vijesti/nevesinje/item/12585-u-duhu-pravoslavne-tradicije-crkva-u-zovom-dolu-proslavila-krsnu-slavu"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-kifino-selo-holy-trinity",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=17928.html",
+          "https://www.radionevesinje.com/index.php/vijesti/nevesinje/item/12550-u-kifinom-selu-odrzan-trojcindanski-sabor",
+          "https://turizamrs.org/nevesinje/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-zalom-saints-peter-paul",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=60167.html",
+          "https://www.radionevesinje.com/index.php/vijesti/nevesinje/item/12715-crkva-na-zalomu-proslavila-krsnu-slavu-i-140-godina-postojanja",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-vjencac-nevesinje-saint-george",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=12590.html",
+          "https://www.radionevesinje.com/index.php/vijesti/nevesinje/item/12425-proslavljena-krsna-slava-crkve-na-vjencacu",
+          "https://visitsrpska.org/crkva-svetog-georgija-vjencac-nevesinje/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-nevesinje-hospital-saint-basil-ostrog",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/praznik-svetog-vasilija-u-nevesinju/",
+          "https://www.radionevesinje.com/index.php/vijesti/nevesinje/item/12452-bolnica-nevesinje-i-crkva-svetog-vasilija-proslavile-krsnu-slavu",
+          "https://docs.ejn.gov.ba/Procurement/cf5d00f4-51b9-453e-98fe-bf985d06447e.html"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-stoca-zaborani-kosovo-martyrs",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=18238.html",
+          "https://www.radionevesinje.com/index.php/vijesti/nevesinje/item/12661-molitveno-i-praznicno-sabranje-u-zaboranima",
+          "https://www.radionevesinje.com/index.php/vijesti/nevesinje/item/9682-sabor-u-zaboranima-ozivio-sjecanja-na-stradalnike-i-srpske-junake"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-monastery-luka-nevesinje-dormition",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/osvecenje-u-lukama-kod-nevesinja/",
+          "https://www.radionevesinje.com/index.php/vijesti/nevesinje/item/12983-u-duhu-pravoslavne-tradicije-manastir-u-luci-proslavio-krsnu-slavu",
+          "https://www.radionevesinje.com/index.php/vijesti/nevesinje/item/12931-na-praznik-preobrazenja-gospodnjeg-bogosluzenje-u-manastiru-u-luci"
+        ]
+      }
+    ],
+    "sources": {
+      "roster": "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+    }
   }
 }

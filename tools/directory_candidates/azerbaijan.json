@@ -138,5 +138,70 @@
         "https://multikulturalizm.gov.az/az/post/1130/azerbaycanda-xristianliq.html"
       ]
     }
-  ]
+  ],
+  "current_qax_addresses_review": {
+    "scope": "Azerbaijan, Qax District, Georgian Orthodox sites",
+    "checked": "2026-12-16",
+    "existing_rows_checked": 4,
+    "new_rows": 0,
+    "verified": [
+      {
+        "id": "az-ge-qax-ingiloy-saint-george",
+        "administration": "Khornabuji and Hereti Eparchy",
+        "worship": "November and August 2026 Divine Liturgies. Georgian Embassy names the rector and a second priest; 2025 diocesan service report specifies the eparchy.",
+        "sources": [
+          "https://azerbaijan.mfa.gov.ge/az/news/312230-azerbaijanis-respublikis-kakhis-raionis-sophel-kakh-ingilos-tsminda-giorgis-sakhelobis-tadzarshi-gio",
+          "https://mzk.ge/ge/news/--88343",
+          "https://www.religion.gov.ge/en/religiebi-saqartvelosi/saqartvelos-samociqulo-avtokefaluri-martlmadidebeli-eklesia/xelisuflebis-warmomadgenlebma-da-sasuliero-pirebma-mariamoba-kaxsi-izeimes"
+        ]
+      },
+      {
+        "id": "az-ge-alibayli-saint-nino",
+        "administration": "Khornabuji and Hereti Eparchy",
+        "worship": "January 2025 Divine Liturgy and ordination by the acting eparch. Georgian Consulate explicitly confirms his jurisdiction, rector and participation by the eparchy's clergy.",
+        "sources": [
+          "https://ganja.mfa.gov.ge/ka/news/479074-generaluri-konsuli-daestsro-ninoobis-dghesastsauls",
+          "https://scara.gov.az/az/xeber/dini-abideler/kilse/muqeddes-nino-gurcu-pravoslav-kilsesi"
+        ]
+      },
+      {
+        "id": "az-ge-meshabash-saint-michael",
+        "worship": "Existing Azerbaijani operating roster and April 2026 Azerbaijani State Committee publication confirm named facility and exact village; no independent Church event or change to hierarchy from these sources.",
+        "sources": [
+          "https://scara.gov.az/az/xeber/dini-abideler/kilse/muqeddes-mixeyil-gurcu-pravoslav-kilsesi",
+          "https://rm.coe.int/5th-sr-azerbaijan-az/1680a8c096#page=26"
+        ]
+      },
+      {
+        "id": "az-ge-kotuklu-holy-trinity",
+        "worship": "Azerbaijan reported this operating church to the Council of Europe. The government statistics spelling narrows it to İngiloy Kötüklü (not nearby Ləkit Kötüklü). Georgian services publicly resumed in 2019; no current street, direct contacts, or identical evidence of present eparchy administration.",
+        "sources": [
+          "https://rm.coe.int/5th-sr-azerbaijan-az/1680a8c096#page=26",
+          "https://stat.gov.az/menu/5/classifications/source/Inzibati-5.02.2024.pdf#page=68",
+          "https://www.orthodoxianewsagency.gr/foreignnews/კახის-რაიონის-სოფელ-ქოთო/"
+        ]
+      }
+    ],
+    "held": [
+      {
+        "name": "Saint George Church at Kurmukhi",
+        "finding": "The documented November 2026 liturgy took place in Qax İngiloy, with a separate public access restriction at Kurmukhi. The 2022 prayer service and prior limited feast days do not establish ordinary current public worship.",
+        "sources": [
+          "https://www.radiotavisupleba.ge/a/qurmuxis-tadzari-2026/33904400.html",
+          "https://religion.gov.ge/ge/siaxleebi/giorgoba-qurmuxis-wminda-giorgis-tazarsi",
+          "https://azerbaijan.mfa.gov.ge/az/news/312230-azerbaijanis-respublikis-kakhis-raionis-sophel-kakh-ingilos-tsminda-giorgis-sakhelobis-tadzarshi-gio"
+        ]
+      },
+      {
+        "name": "Saint Nino Church at Qakh Alaverdi",
+        "finding": "Georgian Embassy heritage locality remains distinct from the operating Saint Nino parish at Əlibəyli. Current ordinary public worship not established.",
+        "sources": [
+          "https://azerbaijan.mfa.gov.ge/diaspora",
+          "https://multikulturalizm.gov.az/az/post/1130/azerbaycanda-xristianliq.html"
+        ]
+      }
+    ],
+    "contact_result": "No first-party church-specific public phone, email, or website identified. Embassy, religious-affairs agency and local government website contact details were not transferred.",
+    "integration_note": "The two verified eparchy placements are informative and not encoded in the updates. The four IDs live in tools/directory_azerbaijan.py, currently direct under georgia. The existing Georgian country shard validator accepts only GE there, so a hierarchy migration needs an established cross-border pattern or a separate integration decision. Other two eparchy assignments remain unverified."
+  }
 }

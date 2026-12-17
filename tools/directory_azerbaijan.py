@@ -208,6 +208,37 @@ DIRECT_GEORGIA_ROWS = [
     ),
 ]
 
+QAX_REVIEW = {'az-ge-qax-ingiloy-saint-george': {'checked': '2026-12-16',
+                                    'seat': 'Qax İngiloy',
+                                    'address': ['Qax İngiloy', 'Qax rayonu', 'Azərbaycan'],
+                                    'address_source': 'https://scara.gov.az/az/xeberler/print/muqeddes-georgi-gurcu-pravoslav-kilsesi',
+                                    'sources': ['https://scara.gov.az/az/xeberler/print/muqeddes-georgi-gurcu-pravoslav-kilsesi',
+                                                'https://azerbaijan.mfa.gov.ge/az/news/312230-azerbaijanis-respublikis-kakhis-raionis-sophel-kakh-ingilos-tsminda-giorgis-sakhelobis-tadzarshi-gio',
+                                                'https://mzk.ge/ge/news/--88343']},
+ 'az-ge-alibayli-saint-nino': {'checked': '2026-12-16',
+                               'seat': 'Əlibəyli',
+                               'address': ['Əlibəyli', 'Qax rayonu', 'Azərbaycan'],
+                               'address_source': 'https://scara.gov.az/az/xeber/dini-abideler/kilse/muqeddes-nino-gurcu-pravoslav-kilsesi',
+                               'sources': ['https://scara.gov.az/az/xeber/dini-abideler/kilse/muqeddes-nino-gurcu-pravoslav-kilsesi',
+                                           'https://ganja.mfa.gov.ge/ka/news/479074-generaluri-konsuli-daestsro-ninoobis-dghesastsauls',
+                                           'https://rm.coe.int/5th-sr-azerbaijan-az/1680a8c096#page=26']},
+ 'az-ge-meshabash-saint-michael': {'checked': '2026-12-16',
+                                   'seat': 'Meşəbaş',
+                                   'address': ['Meşəbaş', 'Qax rayonu', 'Azərbaycan'],
+                                   'address_source': 'https://scara.gov.az/az/xeber/dini-abideler/kilse/muqeddes-mixeyil-gurcu-pravoslav-kilsesi',
+                                   'sources': ['https://scara.gov.az/az/xeber/dini-abideler/kilse/muqeddes-mixeyil-gurcu-pravoslav-kilsesi',
+                                               'https://rm.coe.int/5th-sr-azerbaijan-az/1680a8c096#page=26',
+                                               'https://patriarchate.ge/news/3339']},
+ 'az-ge-kotuklu-holy-trinity': {'checked': '2026-12-16',
+                                'seat': 'İngiloy Kötüklü',
+                                'address': ['İngiloy Kötüklü', 'Qax rayonu', 'Azərbaycan'],
+                                'address_source': 'https://rm.coe.int/5th-sr-azerbaijan-az/1680a8c096#page=26',
+                                'sources': ['https://rm.coe.int/5th-sr-azerbaijan-az/1680a8c096#page=26',
+                                            'https://stat.gov.az/menu/5/classifications/source/Inzibati-5.02.2024.pdf#page=68',
+                                            'https://www.orthodoxianewsagency.gr/foreignnews/კახის-რაიონის-სოფელ-ქოთო/']}}
+for _row in DIRECT_GEORGIA_ROWS:
+    _row.update(QAX_REVIEW[_row["id"]])
+
 ENGLISH_NAMES = {
     row["id"]: row["name"] for row in RUSSIAN_ROWS + DIRECT_GEORGIA_ROWS
 }

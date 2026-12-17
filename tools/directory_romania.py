@@ -8084,6 +8084,13 @@ ROWS["ro-giurgiu"] = (
     ])
     + compact_rows("ro-giurgiu", GIURGIU_SOURCE, GIURGIU_ENTRIES)
 )
+GIURGIU_CONTACT_REVIEW = json.loads(Path(__file__).with_name(
+    "directory_romania_giurgiu_contacts.json").read_text(encoding="utf-8"))
+_giurgiu_rows = {row["id"]: row for row in ROWS["ro-giurgiu"]}
+if GIURGIU_CONTACT_REVIEW.keys() - _giurgiu_rows.keys():
+    raise ValueError("Giurgiu review references unknown rows")
+for _row_id, _values in GIURGIU_CONTACT_REVIEW.items():
+    _giurgiu_rows[_row_id].update(_values)
 EXPECTED["ro-giurgiu"] = 203
 
 

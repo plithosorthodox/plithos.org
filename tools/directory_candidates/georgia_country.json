@@ -28,11 +28,13 @@
     "ge-nikozi": 1,
     "ge-ruisi": 44,
     "ge-borjomi": 13,
-    "ge-akhaltsikhe": 13,
+    "ge-akhaltsikhe": 15,
     "ge-akhalkalaki": 7,
     "ge-tsalka": 4,
     "ge-sagarejo": 12,
-    "ge-gurjaani": 22
+    "ge-gurjaani": 24,
+    "ge-bodbe": 6,
+    "ge-khornabuji": 2
   },
   "candidates": [
     {
@@ -3043,6 +3045,115 @@
       "Mukuzani is titled Holy Apostles (Svetitskhoveli) using the exact current ecclesiastical title. Other historic sites were not automatically declared part of this parish.",
       "Vejini Saint George has a distinct rector from the Vejini Ascension Lavra and Dormition Convent, whose separate rows were provided in the first packet. The three are associated with the wider historic complex.",
       "Current authoritative direct role contact details were not located for these 14. Map labels, government tourism contacts, civic phones and commercial details are not repeated as parish contacts."
+    ]
+  },
+  "ge_gurjaani_third": {
+    "scope": "Gurjaani and Velistsikhe Eparchy, Chumlaki and nearby locality follow-up",
+    "checked": "2026-12-16",
+    "ready": 2,
+    "without_direct_contacts": 2,
+    "verified": [
+      {
+        "id": "ge-gurjaani-chumlaki-st-george",
+        "finding": "Village-level church. A named current priest of Saint George officiated in a November 2026 report and a 2025 story independently describes the regular service and the church reader. No street number or church phone is established."
+      },
+      {
+        "id": "ge-gurjaani-chumlaki-ss-nicholas-spyridon",
+        "finding": "A separate Chumlaki worship site. A village notice states that vespers and Divine Liturgy were scheduled for November 13 and 14 at this dedication. The Saint George notice places a second group with the same two patrons in the village."
+      }
+    ],
+    "held": [
+      {
+        "name": "Chumlaki Kvelatsminda, Forty Martyrs and All Saints",
+        "finding": "Historical/visual locality leads; communal use does not establish distinct recurring Divine Liturgy. No merger with either ready dedication.",
+        "source": "https://madloba.info/en/region-kakheti/churches/kvelatsminda-church-chumlaki/"
+      },
+      {
+        "name": "Kolagi",
+        "finding": "September 2026 blessing for both Kolagi and Bakurtsikhe took place in the Saint George Church in Bakurtsikhe. A Kolagi service venue was not proved.",
+        "source": "https://mzk.ge/ge/news/90836-28-sektembers-bakurtsikhe-da-kolagi-ikurtkha"
+      },
+      {
+        "name": "Chandari, Arashenda, Dzirkoki, Naniami and Chalaubani",
+        "finding": "No independently documented current venue in this search. Heritage/map points left internal."
+      },
+      {
+        "name": "Sanagire near Vazisubani",
+        "finding": "The documented 2024 visit is credible. It does not establish a separate recurring entry from the current Vazisubani Dormition parish."
+      }
+    ]
+  },
+  "ge_akhaltsikhe_ude": {
+    "scope": "Ude and Georgian side of the Türkiye border, Akhaltsikhe and Tao-Klarjeti Eparchy",
+    "checked": "2026-12-16",
+    "ready": 2,
+    "without_direct_contacts": 2,
+    "verified": [
+      {
+        "id": "ge-akhaltsikhe-ude-st-antim-of-iberia-monastery",
+        "finding": "State Agency of Religious Affairs identifies the Orthodox monastery and the eparch at the annual feast. The June 2026 municipal report identifies the Dormition church as the service church for the same annual feast. State tourism reports Orthodox services at the Dormition monastery complex. The 2026 visitor account pairs the two names at one complex. No separate church row."
+      },
+      {
+        "id": "ge-akhaltsikhe-ude-st-nino-convent",
+        "finding": "Distinct convent and basilica location at the old cemetery, both named as a separate October 2026 visitor stop. 2013 diocesan material identifies the monastery and the active community. No private contact details retained."
+      }
+    ],
+    "held": [
+      {
+        "name": "Saint Gregory of Khandzta Monastery at Buzmareti",
+        "source": "https://www.mematiane.ge/church.php?id=2021",
+        "access_source": "https://georgiantravelguide.com/ka/buzmaretis-eklesia",
+        "finding": "Operating Georgian Orthodox men's monastery, with public sources locating it on the Georgian side 7-8 km from Ude. Visitor access requires a special border permit and the Dormition church nearby is a separate historically Catholic site with an annually authorized outdoor service. Held while visitor boundary and the way to request access remain unclear."
+      }
+    ]
+  },
+  "ge_bodbe_khornabuji_first": {
+    "scope": "Bodbe Eparchy and Khornabuji-Hereti Eparchy, Kakheti, Georgia",
+    "checked": "2026-12-16",
+    "ready": {
+      "ge-bodbe": 6,
+      "ge-khornabuji": 2
+    },
+    "official_hierarchy": [
+      "https://sazu.ge/posts/post/3303",
+      "https://patriarchate.ge/eparchs/bycategories/36/247/1415"
+    ],
+    "confirmed_contact": "Bodbe convent named telephone and email appear at the convent (official English and Georgian pages) and on its own, distinct Cathedral guide page. Same institution handles both. Neither number nor email was attributed to the eparchy office or the Saint George parish.",
+    "verified": [
+      {
+        "finding": "The new Saint Nino Cathedral and Bodbe convent are distinct public institutions co-located at the latter's Khertvisi Street grounds. The historic Saint George church at the convent is a separate building from both the new Cathedral and the city Saint George parish.",
+        "source": "https://bodbeconvent.ge/en/info/saint-nino"
+      },
+      {
+        "finding": "TV Imedi documents Bodbe Archbishop Jacob's liturgy at the city church on May 6, 2025. Independent public visitor guide identifies the town church and mapping address resolves the city building only."
+      },
+      {
+        "finding": "Khirsa 2026 liturgy, Kvemo Machkhaani 2025 liturgy and Anaga's 2025 abbot confirm three active houses. Current first-party worship report identifies Kvemo Machkhaani as a convent, despite older third-party tourism label 'men's monastery'."
+      },
+      {
+        "finding": "Patriarchal archive places Dedoplistsqaro Cathedral in Khornabuji-Hereti and a November 2025 Church Door episode verifies the church. Mount Elijah has a monastery and recurring annual 2 August liturgy; matching report and monastic source."
+      }
+    ],
+    "held": [
+      {
+        "name": "Bodbe grounds: Saint George, Saint Gabriel, and Saint Tamar",
+        "finding": "Distinct internal places verified in official Bodbe guide. Holding ancillary convent churches as independent directory rows pending distinct congregations or access and worship evidence. Cathedral is separately identified as major worship venue.",
+        "source": "https://bodbeconvent.ge/en/info/saint-nino"
+      },
+      {
+        "name": "Nukriani Saint George",
+        "finding": "August 2025 local report gives unclear municipality and registers different Saint George sites; hold until exact village/building is isolated.",
+        "source": "https://dspace.nplg.gov.ge/bitstream/1234/559087/1/Shiraqi_2025_N27.pdf#page=2"
+      },
+      {
+        "name": "Sighnaghi Saint Stephen, Vakiri Saint George, Tsnori and Ozaani leads",
+        "finding": "Historical or heritage addresses only in this search. Distinct current clergy or worship checks continue."
+      },
+      {
+        "name": "Samreklo Saint Seraphim",
+        "finding": "Canonical convent begun in 2017 and jurisdiction of church confirmed by scholarly article; still checking modern life before publication.",
+        "source": "https://www.mematiane.ge/church.php?id=1820"
+      }
     ]
   }
 }

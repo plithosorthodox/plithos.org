@@ -385,13 +385,37 @@
       "parent": "ro-caransebes",
       "status": "duplicate or subordinate official pages excluded from the main roster",
       "records": [
-        {"source_id": 2373, "label": "Giurgiova"},
-        {"source_id": 2340, "label": "Măureni", "note": "duplicate page"},
-        {"source_id": 2138, "label": "Nicolinț", "note": "duplicate pair with source 2136"},
-        {"source_id": 2136, "label": "Nicolinț", "note": "duplicate pair with source 2138"},
-        {"source_id": 2091, "label": "Socolari"},
-        {"source_id": 2084, "label": "Stinapari"},
-        {"source_id": 1954, "label": "Ticvaniu Mic"}
+        {
+          "source_id": 2373,
+          "label": "Giurgiova"
+        },
+        {
+          "source_id": 2340,
+          "label": "Măureni",
+          "note": "duplicate page"
+        },
+        {
+          "source_id": 2138,
+          "label": "Nicolinț",
+          "note": "duplicate pair with source 2136"
+        },
+        {
+          "source_id": 2136,
+          "label": "Nicolinț",
+          "note": "duplicate pair with source 2138"
+        },
+        {
+          "source_id": 2091,
+          "label": "Socolari"
+        },
+        {
+          "source_id": 2084,
+          "label": "Stinapari"
+        },
+        {
+          "source_id": 1954,
+          "label": "Ticvaniu Mic"
+        }
       ],
       "note": "These pages appear to be filial or subordinate bodies rather than separate current parishes. No separate filial rows were inferred.",
       "source": "https://www.episcopiacaransebesului.ro/protopopiate/"
@@ -488,5 +512,48 @@
         "https://spc.rs/sr/news/16595.x.html"
       ]
     }
-  ]
+  ],
+  "current_giurgiu_contact_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "counts": {
+      "contact_rows": 192,
+      "phone_values": 281,
+      "email_values": 3,
+      "inherited_site_rows": 191
+    },
+    "held": [
+      {
+        "record": "ro-giurgiu-p1766-023",
+        "listed": "Schitul Crucea de Piatra",
+        "reason": "No complete number immediately after a named clergy role."
+      },
+      {
+        "record": "ro-giurgiu-p1766-061",
+        "listed": "Capela Spitalul Județean de Urgență Giurgiu",
+        "reason": "No unique exact parish label in the currently displayed roster."
+      },
+      {
+        "record": "ro-giurgiu-p1766-062",
+        "listed": "Capela Penitenciarul Giurgiu",
+        "reason": "No unique exact parish label in the currently displayed roster."
+      },
+      {
+        "record": "ro-giurgiu-p1782-004",
+        "listed": "Parohia Carapancea",
+        "reason": "No complete number immediately after a named clergy role."
+      }
+    ],
+    "sources": [
+      "https://episcopiagiurgiului.ro/protoierii/protoieria-giurgiu/",
+      "https://episcopiagiurgiului.ro/protoierii/protoieria-bolintin/",
+      "https://episcopiagiurgiului.ro/protoierii/protoieria-hotarele/",
+      "https://episcopiagiurgiului.ro/protoierii/protoieria-mihailesti/"
+    ],
+    "notes": [
+      "The four deanery pages identify public parish role contacts. Every applied parish number is a complete Romanian number printed immediately after a clergy role within one matching named parish card.",
+      "The 2026-12-07 consecration confirms the distinct new Saint George Cathedral. The Vasile Alecsandri 27 address advertised in the schedule belongs to a separate activities center and is withheld from the cathedral.",
+      "The old Dormition cathedral has an individual official contact page. Repeated generic roster URLs are inherited from the deanery."
+    ]
+  }
 }

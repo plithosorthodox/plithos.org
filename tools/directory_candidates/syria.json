@@ -4,8 +4,8 @@
   "checked": "2026-11-15",
   "method": "Current official patriarchal, archdiocesan, monastery, representation, and external-community records were reconciled body by body. Search engines, maps, and general directories were used only for discovery. Exact current bodies are published beneath their competent Church parents. Aggregate-only counts, unnamed bodies, historical identities without current renewal, uncertain current status, and affiliation-unclear discoveries remain unpublished.",
   "published_summary": {
-    "an-akkar": 5,
-    "an-homs": 2,
+    "an-akkar": 16,
+    "an-homs": 11,
     "an-lattakia": 6,
     "antioch": 40,
     "russia": 1,
@@ -13,7 +13,7 @@
     "an-hama": 10,
     "an-aleppo": 2,
     "an-bosra": 4,
-    "total": 71,
+    "total": 91,
     "canonical_jurisdictions_represented": 3
   },
   "candidates": [
@@ -443,5 +443,28 @@
       ],
       "site": null
     }
+  },
+  "sy_homs_hisn_parish_venues": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "notes": [
+      "Ten municipal/current or exact first-party parish venues plus two precisely identified by Orthodox institution records, in canonical Homs and Syrian portion of the Archdiocese of Akkar. Original Balamand roster captures visibly checked as HTML 200 with texts decoded from Windows-1256.",
+      "Four own Facebook pages verified direct HTTP 200 and named page metadata. Hamidiyah church and Qattinah page explicitly identifies itself as official. Mushrifa and Jabriyah are the exact canonical parish's own pages with large active local readership. Third-party directory gives Mushrifa phone 0128546047, which is abnormal for Homs and unconfirmed by the parish; not used. Its published Plus Code may be used as an address independently.",
+      "Mushrifa old building is separate in Balamand archive, but current sources and parish account corroborate one listing, so no duplicate historic structure added. Armenian quarter Mother of Light is the Greek Orthodox church named on the eparchy's own page, not Syriac Orthodox Mother of the Holy Belt or an Armenian parish. Al-Waer Peter and Paul is listed independently by the official Orthodox Youth Movement and current 2025 evidence identifies the same venue.",
+      "Saint Silvanus Fairouzah is the cemetery church with exact named eparchy post. Saint Nicholas parish in the same village is a separate lead; insufficient named current/canonical confirmation for a second row, held.",
+      "Mount Al-Sayeh shrine is attributed Nasirah by the Balamand district list and the Patriarchate identifies its Nasirah parish priest on site. Some other sources describe nearby Marmarita, so broad exact Mount Al-Sayeh visitor address preserves physical accuracy.",
+      "Saint Elian address uses canonical church plus exact visitor guide. Lattakia Archangel Michael existing row is confirmed to be the dual dedication Michael and Gabriel on the city church's own 2023 service notice and 2026 Christmas coverage. Preserve ID."
+    ]
+  },
+  "sy_akkar_hisn_safita_parishes": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "notes": [
+      "Eight venues with Balamand canonical roster or older first-party identifies and recent exact geography. Al-Mizyana also has a current rector named by a visiting ecclesiastical delegation in September 2026. The old basalt Annunciation building and adjacent newer building are represented as a single parish site. Balamand's separate Dormition designation does not establish a third property.",
+      "Marmarita Saint Sabas is the old parish's baptistery chapel at its own square and current physical listing. No independently verified recurring liturgy or visitor hours. Saint Panteleimon own page is the verified redirect from the church's old public Facebook identifier; the numerical contact from Shofey is duplicated between the church and the adjacent eparchy, and Shofey's alternate version transforms the city code. No venue phone published on this evidence.",
+      "Qalatiyah, Al-Muqabirah, Habnamra and Al-Hawash Saint John Chrysostom have exact nominal canonical sources and present mapped buildings. Regular service schedules were not located. Saint John Chrysostom in Al-Hawash is a separate site from Holy Prophet Elias. Multiple Baptist sites in Habnamra remain audit-only because the map listings describe different village approaches.",
+      "Southeastern Tartus Saint Elias Al-Rih monastery is active in current venue field guide and has exact historical jurisdiction in the Patriarchate's own review. Al-Yazdiyah Dormition is a parish under Safita identified in Qenshrin's 2025 article, which reproduces priest-level role history. Current direct contacts for these two institutions were not verified.",
+      "Zuweitina Saint Anthony withheld pending reopening after a 2019 local fire report. The contemporary Shofey placemark establishes the site but gives no service context. Ammar Al-Hisn Saint George is Melkite, and Orthodox Dormition in the same town has no adequately distinct current location or service confirmation. Marmarita Saint Peter Paulist monastery is Melkite, distinct from Orthodox local Saints Peter and Paul shrine."
+    ]
   }
 }

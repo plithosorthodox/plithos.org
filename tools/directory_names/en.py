@@ -5932,3 +5932,8 @@ from directory_bosnia_montenegro import ENGLISH_SEATS as _BOSNIA_MONTENEGRO_SEAT
 for _seat, _name in _BOSNIA_MONTENEGRO_SEATS.items():
     SEATS.setdefault(_seat, _name)
 del _BOSNIA_MONTENEGRO_SEATS, _seat, _name
+
+SEATS.update({'Qax İngiloy': 'Qax İngiloy',
+ 'Əlibəyli': 'Əlibəyli',
+ 'Meşəbaş': 'Meşəbaş',
+ 'İngiloy Kötüklü': 'İngiloy Kötüklü'})
