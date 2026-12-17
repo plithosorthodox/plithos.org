@@ -1,0 +1,371 @@
+{
+  "v": 1,
+  "checked": "2026-12-16",
+  "updates": {
+    "bg-vidin-vidin": {
+      "checked": "2026-12-16",
+      "sources": [
+        "https://bg-patriarshia.bg/statute",
+        "https://vidinskamitropolia.bg/arhierejski-namestnichestva/"
+      ],
+      "contact_sources": [
+        "https://vidinskamitropolia.bg/arhierejski-namestnichestva/"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+359 94 601 880"
+      ],
+      "emails": [
+        "mitropoliavd@abv.bg"
+      ],
+      "address": [
+        "ул. Баба Вида 11, 3700 Видин"
+      ],
+      "address_source": "https://vidinskamitropolia.bg/arhierejski-namestnichestva/"
+    },
+    "bg-vidin-belogradchik": {
+      "checked": "2026-12-16",
+      "sources": [
+        "https://bg-patriarshia.bg/statute",
+        "https://vidinskamitropolia.bg/arhierejski-namestnichestva/"
+      ],
+      "contact_sources": [
+        "https://vidinskamitropolia.bg/arhierejski-namestnichestva/"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+359 885 466 396"
+      ],
+      "emails": [
+        "o.rafail@abv.bg"
+      ],
+      "address": [
+        "ул. Св. св. Кирил и Методий 11, Белоградчик"
+      ],
+      "address_source": "https://vidinskamitropolia.bg/arhierejski-namestnichestva/"
+    },
+    "bg-vidin-kula": {
+      "checked": "2026-12-16",
+      "sources": [
+        "https://bg-patriarshia.bg/statute",
+        "https://vidinskamitropolia.bg/arhierejski-namestnichestva/"
+      ],
+      "contact_sources": [
+        "https://vidinskamitropolia.bg/arhierejski-namestnichestva/"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+359 897 355 811"
+      ]
+    },
+    "bg-vidin-lom": {
+      "checked": "2026-12-16",
+      "sources": [
+        "https://bg-patriarshia.bg/statute",
+        "https://vidinskamitropolia.bg/arhierejski-namestnichestva/"
+      ],
+      "contact_sources": [
+        "https://vidinskamitropolia.bg/arhierejski-namestnichestva/"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+359 886 198 519"
+      ]
+    },
+    "bg-vidin-berkovitsa": {
+      "checked": "2026-12-16",
+      "sources": [
+        "https://bg-patriarshia.bg/statute",
+        "https://vidinskamitropolia.bg/arhierejski-namestnichestva/"
+      ],
+      "contact_sources": [
+        "https://vidinskamitropolia.bg/arhierejski-namestnichestva/"
+      ],
+      "contact_checked": "2026-12-16",
+      "phones": [
+        "+359 883 219 092"
+      ]
+    },
+    "bg-vidin-vidin-vidin-great-martyr-demetrius": {
+      "name": "Great Martyr Demetrius of Thessaloniki Cathedral in Vidin",
+      "local": "Катедрален храм Свети великомъченик Димитър Солунски",
+      "rank": "Cathedral",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://bg-patriarshia.bg/vidin-diocese-temples",
+        "https://vidinskamitropolia.bg/mitropolit/",
+        "https://keep.eu/api/project-attachment/45021/get_file/#page=4"
+      ],
+      "address": [
+        "ул. Екзарх Йосиф I, Видин"
+      ],
+      "address_source": "https://keep.eu/api/project-attachment/45021/get_file/#page=4"
+    },
+    "bg-vidin-vidin-vidin-saint-nicholas": {
+      "name": "Saint Nicholas the Wonderworker Church in Vidin",
+      "local": "Митрополитски храм Свети Николай Чудотворец",
+      "checked": "2026-12-16",
+      "sources": [
+        "https://bg-patriarshia.bg/vidin-diocese-temples",
+        "https://vidinskamitropolia.bg/predstoyasthi-bogosluzheniya/",
+        "https://mail.vidin.bg/pages/%D0%97%D0%B0%D0%B1%D0%B5%D0%BB%D0%B5%D0%B6%D0%B8%D1%82%D0%B5%D0%BB%D0%BD%D0%BE%D1%81%D1%82%D0%B8/page/3"
+      ],
+      "address": [
+        "Митрополитски комплекс, кв. Кале, Видин"
+      ],
+      "address_source": "https://mail.vidin.bg/pages/%D0%97%D0%B0%D0%B1%D0%B5%D0%BB%D0%B5%D0%B6%D0%B8%D1%82%D0%B5%D0%BB%D0%BD%D0%BE%D1%81%D1%82%D0%B8/page/3"
+    },
+    "bg-vidin-vidin-vidin-great-martyr-panteleimon": {
+      "checked": "2026-12-16",
+      "sources": [
+        "https://bg-patriarshia.bg/vidin-diocese-temples",
+        "https://vidinskamitropolia.bg/",
+        "https://keep.eu/api/project-attachment/45021/get_file/#page=4"
+      ],
+      "address": [
+        "ул. Баба Вида 11, 3700 Видин"
+      ],
+      "address_source": "https://keep.eu/api/project-attachment/45021/get_file/#page=4"
+    },
+    "bg-vidin-vidin-vidin-great-martyr-theodore-tyro": {
+      "checked": "2026-12-16",
+      "sources": [
+        "https://bg-patriarshia.bg/vidin-diocese-temples",
+        "https://vidinskamitropolia.bg/predstoyasthi-bogosluzheniya/"
+      ]
+    },
+    "bg-vidin-vidin-vidin-saint-paraskeva": {
+      "checked": "2026-12-16",
+      "sources": [
+        "https://bg-patriarshia.bg/vidin-diocese-temples",
+        "https://bg-patriarshia.bg/news/sv-petka-nebesna-pokrovitelka-na-vidinskata-eparhiyska-tsark"
+      ]
+    },
+    "bg-vidin-vidin-vidin-dormition-of-the-theotokos": {
+      "checked": "2026-12-16",
+      "sources": [
+        "https://bg-patriarshia.bg/vidin-diocese-temples",
+        "https://vidinskamitropolia.bg/bdinski-manastir-uspenie-bogorodichno/"
+      ],
+      "parent": "bg-vidin-vidin-vidin-dormition-of-the-theotokos-2"
+    },
+    "bg-vidin-vidin-vidin-dormition-of-the-theotokos-2": {
+      "checked": "2026-12-16",
+      "sources": [
+        "https://bg-patriarshia.bg/vidin-diocese-monasteries",
+        "https://vidinskamitropolia.bg/bdinski-manastir-uspenie-bogorodichno/"
+      ]
+    },
+    "bg-vidin-berkovitsa-dobri-dol-holy-trinity": {
+      "checked": "2026-12-16",
+      "sources": [
+        "https://bg-patriarshia.bg/vidin-diocese-monasteries",
+        "https://vidinskamitropolia.bg/dobridolski-manastir-sveta-troicza/"
+      ]
+    },
+    "bg-vidin-berkovitsa-georgi-damyanovo-saint-john-the-forerunner": {
+      "checked": "2026-12-16",
+      "sources": [
+        "https://bg-patriarshia.bg/vidin-diocese-monasteries",
+        "https://vidinskamitropolia.bg/lopushanski-manastir-sv-joan-predtecha/"
+      ]
+    },
+    "bg-vidin-berkovitsa-spanchevtsi-saints-cyril-and-methodius": {
+      "checked": "2026-12-16",
+      "sources": [
+        "https://bg-patriarshia.bg/vidin-diocese-monasteries",
+        "https://vidinskamitropolia.bg/klisurski-manastir-sv-sv-kiril-i-metodij/"
+      ]
+    },
+    "bg-vidin-berkovitsa-zhelezna-saint-john-of-rila": {
+      "checked": "2026-12-16",
+      "sources": [
+        "https://bg-patriarshia.bg/vidin-diocese-monasteries",
+        "https://vidinskamitropolia.bg/chiprovski-manastir-sv-joan-rilski-2/"
+      ]
+    },
+    "bg-vidin-belogradchik-borovitsa-holy-trinity": {
+      "checked": "2026-12-16",
+      "sources": [
+        "https://vidinskamitropolia.bg/hramove-i-manastiri/",
+        "https://vidinskamitropolia.bg/borovishki-manastir-sv-troicza/"
+      ]
+    },
+    "bg-vidin-kula-rakovitsa-holy-trinity": {
+      "checked": "2026-12-16",
+      "sources": [
+        "https://bg-patriarshia.bg/vidin-diocese-monasteries",
+        "https://vidinskamitropolia.bg/hramove-i-manastiri/"
+      ]
+    },
+    "bg-vidin-vidin-izvor-dormition-of-the-theotokos": {
+      "checked": "2026-12-16",
+      "sources": [
+        "https://bg-patriarshia.bg/vidin-diocese-monasteries",
+        "https://vidinskamitropolia.bg/hramove-i-manastiri/"
+      ]
+    },
+    "bg-vidin-vidin-brusartsi-archangel-michael": {
+      "checked": "2026-12-16",
+      "sources": [
+        "https://bg-patriarshia.bg/vidin-diocese-monasteries",
+        "https://vidinskamitropolia.bg/hramove-i-manastiri/"
+      ]
+    }
+  },
+  "rows_by_parent": {
+    "bg-vidin": [
+      {
+        "id": "bg-vidin-belogradchik-saint-george",
+        "parent": "bg-vidin-belogradchik",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "BG",
+        "seat": "Белоградчик",
+        "name": "Saint George the Victorious Church in Belogradchik",
+        "local": "Храм Свети великомъченик Георги Победоносец",
+        "checked": "2026-12-16",
+        "sources": [
+          "https://vidinskamitropolia.bg/arhierejski-namestnichestva/",
+          "https://vidinskamitropolia.bg/arhierejska-sv-liturgiya-v-hram-sv-vmchk-georgi-pobedonosecz-gr-belogradchik/"
+        ],
+        "address": [
+          "ул. Св. св. Кирил и Методий 11, Белоградчик"
+        ],
+        "address_source": "https://vidinskamitropolia.bg/arhierejski-namestnichestva/",
+        "contact_sources": [
+          "https://vidinskamitropolia.bg/arhierejski-namestnichestva/",
+          "https://vidinskamitropolia.bg/arhierejska-sv-liturgiya-v-hram-sv-vmchk-georgi-pobedonosecz-gr-belogradchik/"
+        ],
+        "contact_checked": "2026-12-16",
+        "phones": [
+          "+359 885 466 396"
+        ],
+        "emails": [
+          "o.rafail@abv.bg"
+        ]
+      },
+      {
+        "id": "bg-vidin-lom-dormition-cathedral",
+        "parent": "bg-vidin-lom",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "country": "BG",
+        "seat": "Лом",
+        "name": "Dormition of the Theotokos Cathedral in Lom",
+        "local": "Катедрален храм Успение Богородично",
+        "checked": "2026-12-16",
+        "sources": [
+          "https://vidinskamitropolia.bg/soczialna-dejnost/",
+          "https://lom.bg/currentNews-4447-content.html",
+          "https://routes.e-tours.bg/place/katedralen-khram-uspenie-bogorodichno"
+        ],
+        "address": [
+          "ул. Никола Първанов 8, Лом"
+        ],
+        "address_source": "https://routes.e-tours.bg/place/katedralen-khram-uspenie-bogorodichno",
+        "contact_sources": [
+          "https://vidinskamitropolia.bg/soczialna-dejnost/"
+        ],
+        "contact_checked": "2026-12-16",
+        "phones": [
+          "+359 988 361 154"
+        ]
+      },
+      {
+        "id": "bg-vidin-berkovitsa-nativity-theotokos",
+        "parent": "bg-vidin-berkovitsa",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "BG",
+        "seat": "Берковица",
+        "name": "Nativity of the Theotokos Church in Berkovitsa",
+        "local": "Храм Рождество Богородично",
+        "checked": "2026-12-16",
+        "sources": [
+          "https://vidinskamitropolia.bg/rozhdestvo-bogorodichno-v-gr-berkovicza/",
+          "https://www.berkovitsa.bg/wp-content/uploads/2014/12/ZADANIE_OUPO-Berkovica.pdf#page=87",
+          "https://vidinskamitropolia.bg/arhierejski-namestnichestva/"
+        ],
+        "address": [
+          "ул. Здравченица 8, Берковица"
+        ],
+        "address_source": "https://www.berkovitsa.bg/wp-content/uploads/2014/12/ZADANIE_OUPO-Berkovica.pdf#page=87",
+        "contact_sources": [
+          "https://vidinskamitropolia.bg/rozhdestvo-bogorodichno-v-gr-berkovicza/",
+          "https://vidinskamitropolia.bg/arhierejski-namestnichestva/"
+        ],
+        "contact_checked": "2026-12-16",
+        "phones": [
+          "+359 886 198 519"
+        ]
+      },
+      {
+        "id": "bg-vidin-montana-holy-spirit",
+        "parent": "bg-vidin-berkovitsa",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "BG",
+        "seat": "Монтана",
+        "name": "Holy Spirit Church in Montana",
+        "local": "Храм Свети Дух",
+        "checked": "2026-12-16",
+        "sources": [
+          "https://vidinskamitropolia.bg/",
+          "https://bnrnews.bg/vidin/post/539410/vidinskiyat-mitropolit-napravi-promeni-sred-duhovenstvoto-v-montana",
+          "https://www.waze.com/ru/live-map/directions/hram-sveti-duh-ul.-neofit-rilski-montana?to=place.w.15204786.152178934.17551871"
+        ],
+        "address": [
+          "ул. Неофит Рилски, Монтана"
+        ],
+        "address_source": "https://www.waze.com/ru/live-map/directions/hram-sveti-duh-ul.-neofit-rilski-montana?to=place.w.15204786.152178934.17551871",
+        "contact_sources": [
+          "https://bnrnews.bg/vidin/post/539410/vidinskiyat-mitropolit-napravi-promeni-sred-duhovenstvoto-v-montana",
+          "https://vidinskamitropolia.bg/arhierejski-namestnichestva/"
+        ],
+        "contact_checked": "2026-12-16",
+        "phones": [
+          "+359 886 198 519"
+        ]
+      },
+      {
+        "id": "bg-vidin-govezhda-ascension",
+        "parent": "bg-vidin-berkovitsa",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "BG",
+        "seat": "Говежда",
+        "name": "Ascension of the Lord Church in Govezhda",
+        "local": "Храм Възнесение Господне",
+        "checked": "2026-12-16",
+        "sources": [
+          "https://vidinskamitropolia.bg/predstoyasthi-bogosluzheniya/",
+          "https://bg-patriarshia.bg/news/vaznesenie-gospodne-v-s-govezhda"
+        ]
+      },
+      {
+        "id": "bg-vidin-kula-peter-paul",
+        "parent": "bg-vidin-kula",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "BG",
+        "seat": "Кула",
+        "name": "Holy Apostles Peter and Paul Church in Kula",
+        "local": "Храм Свети апостоли Петър и Павел",
+        "checked": "2026-12-16",
+        "sources": [
+          "https://bg-patriarshia.bg/news/pametta-na-svetite-parvovarhovni-apostoli-petar-i-pavel-be-t",
+          "https://niebg.net/dpal/sites/default/files/files/broeve/vestniknie_74.pdf#page=5"
+        ]
+      }
+    ]
+  },
+  "seats": {
+    "Белоградчик": "Belogradchik",
+    "Лом": "Lom",
+    "Берковица": "Berkovitsa",
+    "Монтана": "Montana",
+    "Говежда": "Govezhda",
+    "Кула": "Kula"
+  }
+}

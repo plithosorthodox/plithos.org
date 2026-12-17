@@ -158,12 +158,14 @@
       "secretary@aleppoorthodox.org"
     ],
     "phones": [
-      "00963 21 4660670"
+      "+963214660670",
+      "+963214660680"
     ],
     "contact_sources": [
-      "https://www.antiochpatriarchate.org/images/pages/dalil-2025-final-6762a4777cc942024-12-18-12-31-19.pdf#page=230"
+      "https://antiochpatriarchate.org/en/archdioces/aleppo-and-dependencies/",
+      "https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf#page=230"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16"
   },
   "an-baghdad": {
     "phones": [
@@ -258,12 +260,13 @@
       "nicolasbaalbakee@outlook.com"
     ],
     "phones": [
-      "00963 33 252 5216"
+      "+963332525216"
     ],
     "contact_sources": [
-      "https://www.antiochpatriarchate.org/images/pages/dalil-2025-final-6762a4777cc942024-12-18-12-31-19.pdf#page=231"
+      "https://antiochpatriarchate.org/en/archdioces/hama-and-dependencies/",
+      "https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf#page=231"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16"
   },
   "an-homs": {
     "phones": [
@@ -981,9 +984,16 @@
       "mitropoliavd@abv.bg"
     ],
     "contact_sources": [
-      "https://bg-patriarshia.bg/vidin-diocese-administration"
+      "https://vidinskamitropolia.bg/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16",
+    "address": [
+      "ул. Баба Вида 11, 3700 Видин"
+    ],
+    "address_source": "https://vidinskamitropolia.bg/",
+    "phones": [
+      "+359 94 601 880"
+    ]
   },
   "bg-vratsa": {
     "phones": [
@@ -3748,6 +3758,16 @@
       "https://patriarchate.ge/",
       "https://www.orthodoxy.ge/tsnobarebi/eparqiebi.htm",
       "https://www.orthodoxy.ge/samartali/oqmi_21-12-06.htm"
+    ],
+    "phones": [
+      "+995 32 231 59 69",
+      "+995 599 45 57 37",
+      "+995 599 14 33 30"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://mematiane.ge/product-details.php?id=2078",
+      "https://patriarchate.ge/sinodi/member/46"
     ]
   },
   "ge-tsageri": {
@@ -12565,6 +12585,15 @@
     "contact_checked": "2026-12-16",
     "contact_sources": [
       "https://patriarchate.ge/sinodi/member/31"
+    ]
+  },
+  "ge-germany-austria": {
+    "emails": [
+      "tamaz.lomidze@gmx.net"
+    ],
+    "contact_checked": "2026-12-16",
+    "contact_sources": [
+      "https://www.rat-der-religionen-muenchen.de/religionen-im-rat/christentum-muenchen/orthodoxe-kirchen-muenchen"
     ]
   }
 }

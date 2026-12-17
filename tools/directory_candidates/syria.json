@@ -4,14 +4,16 @@
   "checked": "2026-11-15",
   "method": "Current official patriarchal, archdiocesan, monastery, representation, and external-community records were reconciled body by body. Search engines, maps, and general directories were used only for discovery. Exact current bodies are published beneath their competent Church parents. Aggregate-only counts, unnamed bodies, historical identities without current renewal, uncertain current status, and affiliation-unclear discoveries remain unpublished.",
   "published_summary": {
+    "an-akkar": 5,
+    "an-homs": 2,
+    "an-lattakia": 6,
     "antioch": 37,
     "russia": 1,
     "romania": 1,
-    "total": 47,
-    "canonical_jurisdictions_represented": 3,
-    "an-akkar": 5,
-    "an-homs": 1,
-    "an-lattakia": 2
+    "an-hama": 3,
+    "an-aleppo": 2,
+    "total": 57,
+    "canonical_jurisdictions_represented": 3
   },
   "candidates": [
     {
@@ -243,5 +245,47 @@
       "Marjayoun": "Saint George parish has historic first-party evidence and June 2026 AP damage reporting. Held until worship at that exact venue is confirmed after damage.",
       "Jal El Dib": "No action. Old/new Annunciation split remains held for independent exact location matching."
     }
+  },
+  "western_current_parishes_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "notes": {
+      "sy-an-lattakia-saint-george-cathedral": "Official May 2024 reconsecration after the earthquake appears in Antioch bulletin 2024/03 and exact Patriarchate report /ar/page/2706/. The University ecclesiastical register establishes precise identity independently of the already listed city Archangel Michael parish. Current local visitor guide includes the cathedral.",
+      "sy-an-lattakia-saint-nicholas": "University card names the specific address, and December 2026 guide and SANA Church video confirm the Orthodox site. Exact old city Church of Saint Nicholas, separately from Biada Saint Nicholas.",
+      "sy-an-balamana-our-lady-monastery": "Greek Orthodox monastery in rural Tartus near Baniyas, governed by Lattakia despite the civil province. Antioch reports visits /ar/page/2209/ and /ar/page/2224/ (old paths). Current contemporary fallback identifies resident nuns and visitor locality.",
+      "sy-an-ghassaniya-saint-george": "The Diocese of Lattakia presided at the July 2026 restoration of worship in the church hall. 2025 open-air worship corroborates renewed parish community. No schedule, staffing or access to the upper building inferred.",
+      "sy-an-homs-saint-elian": "Patriarchate describes the Church of Saint Elian and its exact street. SANA calls the sanctum a monastery historically but neither establishes a separate monastic community nor another visitor site. Do not duplicate the Syriac Catholic Saint Elian monastery in Qaryatayn.",
+      "sy-an-hama-saint-george-cathedral": "Current Orthodox cathedral in the Old City. Public reporting confirms the congregation and a separate September 2026 visitor article describes the active cathedral and approach. Do not conflate with the older same-city Presentation church, or Saint George in Mhardeh.",
+      "sy-an-mhardeh-saint-george-cathedral": "Primary patriarchy /ar/page/1034/ describes the exact church and diocesan arrangement. Its cathedral title and Orthodox funeral rites are documented on February 1, 2026. Locality only; no exact street or parish contact verified.",
+      "sy-an-suqaylabiyah-saints-peter-paul-cathedral": "Patriarchal synod records the consecration within Hama. Church council corpus confirms cathedral rank, and 2026 Palm Sunday liturgy establishes current operation. Local directory phone +963336775787 is third-party only and excluded.",
+      "sy-an-aleppo-prophet-elias-cathedral": "Antioch's 2021 enthronement, MECC's June 2025 ministry and the 2026 location distinguish the al-Suryan/Villat riverfront Greek Orthodox cathedral from the separate Maronite Church of Saint Elias in the Old City and the Antiochian Dormition parish.",
+      "sy-an-aleppo-jdeideh-dormition": "Antioch visit report /ar/page/2156/ identifies the old-city parish and old episcopal house. The reopened parish appears in footage after repairs and the 2026 visitor guide names the exact court. Shared courtyard with Armenian Apostolic cathedral does not alter canonical parent."
+    },
+    "held": [
+      {
+        "key": "Hagia Sophia in Al-Suqaylabiyah",
+        "reason": "Post-2024 documented closure contradicts generic visitor guide status. No exact subsequent parish reopening confirmed."
+      },
+      {
+        "key": "Church of Saint Andrew Lattakia",
+        "reason": "Greek Orthodox site and 2024 restoration verified. Await demonstrated reopening after works."
+      },
+      {
+        "key": "Presentation of the Theotokos in Hama",
+        "reason": "Distinct historic site. A current security record conflates its name with Saint George Cathedral. Seek dated exact services or official venue notice."
+      },
+      {
+        "key": "Al-Ghab Monastery near Barshin",
+        "reason": "Greek Orthodox patriarchal visit and a separate 2026 Syriac camp demonstrated. Seek exact identity/custodian evidence before assigning local rank."
+      },
+      {
+        "key": "Saint George in Al-Suqaylabiyah",
+        "reason": "Distinct from Saints Peter and Paul Cathedral. Church council 2024 worship preserved in late-2025 archive; seek current schedule evidence."
+      }
+    ],
+    "decisions": [
+      "Both Aleppo site spellings were visited. The single-o spelling served a hotel search and generated city pages. The two-o variant served an under-construction placeholder, but its institutional mail domain has an explicit MX and takes the two-o role address printed in the patriarchal yearbook. Diocese-owned Facebook as linked by Antioch returned login, so no own website is supplied.",
+      "Current November 2026 Antioch page lists the existing Hama main office and public email. The office contact is corroborated and not copied into parish rows."
+    ]
   }
 }

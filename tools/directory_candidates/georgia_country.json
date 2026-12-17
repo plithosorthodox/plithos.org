@@ -27,7 +27,8 @@
     "ge-samtavisi": 13,
     "ge-nikozi": 1,
     "ge-ruisi": 44,
-    "ge-borjomi": 13
+    "ge-borjomi": 13,
+    "ge-akhaltsikhe": 8
   },
   "candidates": [
     {
@@ -1999,6 +2000,177 @@
       "Tsageri address and contact apply to Tsageri and Lentekhi. The associated Chqondidi authority is separately discussed by current sources, but no distinct Chqondidi address or direct number was found in this same profile.",
       "Nikozi already has cathedral correspondence address and receives only a role mobile. Zagudidi's contact has city and postcode only, which are the measured completeness of the mailing address explicitly shown.",
       "Tsilkani and Tqibuli are both withheld because the profile header for Bishop Zosime of Tsilkani contains a contact paragraph and biography about Metropolitan Giorgi of Tqibuli. Research is continuing from independent church sources."
+    ]
+  },
+  "current_akhaltsikhe_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "country": "GE",
+    "scope": "Akhaltsikhe and Tao-Klarjeti eparchy, major Georgian venues",
+    "authority": "https://patriarchate.ge/sinodi/member/16",
+    "ready": [
+      "ge-akhaltsikhe-akhaltsikhe-rabati-st-marina-cathedral",
+      "ge-akhaltsikhe-akhaltsikhe-dormition-convent",
+      "ge-akhaltsikhe-sapara-dormition-monastery",
+      "ge-akhaltsikhe-chulevi-st-george-monastery",
+      "ge-akhaltsikhe-zarzma-monastery",
+      "ge-akhaltsikhe-vardzia-dormition-cave-monastery",
+      "ge-akhaltsikhe-zemo-vardzia-dormition-convent",
+      "ge-akhaltsikhe-abastumani-st-panteleimon-convent"
+    ],
+    "notes": [
+      "Saint Marina Cathedral and the attached convent are co-located at Rabati, so one public cathedral row. The Dormition convent next to the episcopal residence has a different address and own visitor listing. The old monastery roster's local-dial numbers overlap or predate the currently confirmed eparchy reception, so no separate venue phone is proposed for the latter.",
+      "Sapara's overall monastery is named for the Dormition in official ecclesiastical sources. Its main church dedicated to Saint Sabbas is within the same monastery; one public row.",
+      "Zarzma's geographical namesake and much earlier patronal titles vary across ecclesiastical, art-historical and general reference sources. Use the verified neutral Zarzma Monastery name with no dedication field. Separate from New Zarzma in Abastumani and the church called Zarzma at Shemokmedi in Guria.",
+      "The Vardzia active monastic church is publicly visitable in the present partial opening after the spring 2026 rockfall. It is distinct from the eparchy's separate Zemo Vardzia Convent, which had an episcopal tonsure in March 2026.",
+      "Abastumani Saint Panteleimon was rebuilt after a fire and received an official government visit with the diocesan metropolitan and abbess. The separate Transfiguration church described within its estate is not duplicated."
+    ],
+    "held": [
+      {
+        "site": "Atskuri Dormition Cathedral",
+        "reason": "Official roster includes a pastor in earlier period, but August 2025 evidence places the historic cathedral under major reconstruction. Recent open public recurrent service at the same site not yet corroborated.",
+        "sources": [
+          "https://bm.ge/news/atsyuris-ghvtismshoblis-midzinebis-tadzris-aghdgenaze-fondma-qartum-dghemde-9-mln-ze-meti-gamoyo-mtavroba",
+          "https://patriarchate.ge/sinodi/member/16"
+        ]
+      },
+      {
+        "site": "Abastumani Saint George Monastery",
+        "reason": "Georgian Church sources place an active Georgian monks' community on a medieval church site. Additional Armenian Apostolic history names an Abastumani Saint George; need exact coordinate comparison and current use before any publication.",
+        "sources": [
+          "https://patriarchate.ge/sinodi/member/16",
+          "https://www.karibche.ge/skhvadaskhva/skhvadaskhva/9072-abasthumani.html",
+          "https://merpatmutyuny.am/en/item/1299/"
+        ]
+      }
+    ]
+  },
+  "current_eparchy_contact_followup": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "country": "GE",
+    "scope": "Georgian eparchies office sweep, independent corroboration",
+    "ready": [
+      "ge-tqibuli",
+      "ge-germany-austria"
+    ],
+    "notes": [
+      "Tqibuli and Terjola: in the Patriarchate site, the Zosime of Tsilkani header contains text naming Tqibuli and describing Metropolitan Giorgi. The same three printed numbers occur under Giorgi and his particular eparchy in the independently attributed Mematiane page. The Patriarchate's separate titular page for Giorgi confirms his current role and has no contact field. No number is applied to Tsilkani.",
+      "Germany and Austria: Munich interreligious council explicitly lists public ecumenical office contact role for this Georgian diocese and the email. The Georgian embassy lists a phone and street address under Munich German registered church association, whereas a different source gives its same phone as a Stuttgart parish contact. No publication of that number as the direct whole-eparchy phone."
+    ],
+    "held": [
+      {
+        "id": "ge-bichvinta",
+        "reason": "The Georgian patriarch directly holds the title in addition to other roles. The individual and eparchy secretariat pages have no contact specific to the body. Avoid duplicating the national church office.",
+        "sources": [
+          "https://patriarchate.ge/sinodi/members/all",
+          "https://patriarchate.ge/eparchs/show/secretary/2"
+        ]
+      },
+      {
+        "id": "ge-mtskheta-tbilisi",
+        "reason": "The national patriarch directly holds title. Both eparchy secretary routes have no dedicated contact. The national church address and general phone already apply to the national parent.",
+        "sources": [
+          "https://patriarchate.ge/eparchs/show/secretary/1",
+          "https://patriarchate.ge/eparchs/show/secretary/45"
+        ]
+      },
+      {
+        "id": "ge-borjomi",
+        "reason": "Current administrator Daniel has contact detail for his own Chiatura and Sachkhere eparchy only. The Borjomi secretary route has no contact. The old Bishop Seraphim address and phone are not independently current.",
+        "sources": [
+          "https://patriarchate.ge/eparchs/show/secretary/59",
+          "https://patriarchate.ge/sinodi/member/2",
+          "https://trevo.ge/article/5127"
+        ]
+      },
+      {
+        "id": "ge-chqondidi",
+        "reason": "A church source confirms Metropolitan Stephen's current Chqondidi appointment. His official phone is tied to the Tsageri address and written before the Chqondidi appointment. Own secretary and socials route is empty, so no separate current contact found.",
+        "sources": [
+          "https://sazu.ge/posts/post/3116",
+          "https://patriarchate.ge/eparchs/show/secretary/22",
+          "https://patriarchate.ge/sinodi/member/24"
+        ]
+      },
+      {
+        "id": "ge-khornabuji",
+        "reason": "The previous bishop died in 2022. An acting administrator is reported but the local secretary is empty and no distinct public phone or email could be verified.",
+        "sources": [
+          "https://mzk.ge/ge/news/88808-khornabujisa-da-heretis-episkoposis-gardatsvalebidan-otkhi-tseli-shesrulda",
+          "https://patriarchate.ge/eparchs/show/secretary/36"
+        ]
+      },
+      {
+        "id": "ge-kutaisi",
+        "reason": "Current Metropolitan Ioane's national profile, own eparchy website, and eparchy secretariat page have no publication of a direct telephone/address for the eparchy.",
+        "sources": [
+          "https://kutais-gaenati.ge/",
+          "https://patriarchate.ge/sinodi/member/44",
+          "https://patriarchate.ge/eparchs/show/secretary/46"
+        ]
+      },
+      {
+        "id": "ge-nekresi",
+        "reason": "The former bishop died in 2021. The current secretary field is empty. The Gremi seminary's e-mail relates only to the seminary even though the word Nekresi appears in the mailbox.",
+        "sources": [
+          "https://patriarchate.ge/eparchs/show/secretary/56",
+          "https://mzk.ge/ge/news/90762-nekreseli-mitropolit-sergis-gardatsvalebidan-5-tseli-gavida",
+          "https://patriarchate.ge/pages/page/3"
+        ]
+      },
+      {
+        "id": "ge-rustavi",
+        "reason": "No published contact in current office pages. The 2019 book precedes subsequent episcopal administration and only provides individual venue descriptions.",
+        "sources": [
+          "https://patriarchate.ge/eparchs/show/secretary/26",
+          "https://mematiane.ge/product-details.php?id=14192"
+        ]
+      },
+      {
+        "id": "ge-samtavisi",
+        "reason": "Acting administrator has his own Gori office. The previous bishop died in 2022 and the eparchy secretary is empty. No separately published current contact.",
+        "sources": [
+          "https://patriarchate.ge/eparchs/show/secretary/37",
+          "https://patriarchate.ge/sinodi/member/22"
+        ]
+      },
+      {
+        "id": "ge-senaki",
+        "reason": "No dedicated phone or e-mail in official secretary page. National Patriarchate contacts do not independently establish an eparchy office.",
+        "sources": [
+          "https://patriarchate.ge/eparchs/show/secretary/25",
+          "https://patriarchate.ge/news/3404"
+        ]
+      },
+      {
+        "id": "ge-tsilkani",
+        "reason": "Mismatched Synod biography gives the contact for the Tqibuli bishop. Both local secretariat routes are empty, while the correctly attributed secondary biography lacks contact.",
+        "sources": [
+          "https://patriarchate.ge/sinodi/member/7",
+          "https://patriarchate.ge/eparchs/show/secretary/6",
+          "https://patriarchate.ge/eparchs/show/secretary/52",
+          "https://www.mematiane.ge/product-details.php?id=2079"
+        ]
+      },
+      {
+        "id": "ge-western-europe",
+        "reason": "The former bishop died on 25 November 2026. The current interim bishop is Metropolitan Gerasime, whose published mobile remains attributed to Zugdidi and Tsaishi. No new direct eparchy contact found.",
+        "sources": [
+          "https://sazu.ge/posts/post/3316",
+          "https://mzk.ge/ge/news/91418-mitropoliti-gerasime-dasavlet-evropis-eparkiis-droebit-mmartvelad-dainishna.html",
+          "https://www.qartulieklesiabcn.es/eparquia-europa-occidental"
+        ]
+      },
+      {
+        "id": "ge-great-britain-and-ireland",
+        "reason": "The cathedral domain publishes a dedicated cathedral email. A separate current diocesan contact is not identified beyond the Cathedral site and the acting bishop's ordinary Gori eparchy detail.",
+        "sources": [
+          "https://georgianchurch.org.uk/",
+          "https://www.thyateira.org.uk/news/events/eastern-christian-bishops-and-clergy-meet-at-the-monastery-of-saint-john-the-baptist-essex/",
+          "https://patriarchate.ge/sinodi/member/22"
+        ]
+      }
     ]
   }
 }

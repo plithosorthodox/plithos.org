@@ -661,12 +661,14 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/"
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019"
     ],
     "checked": "2026-12-16",
     "emails": [
       "spco.medna@gmail.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-sipovo-deanery"
   },
   "ba-sr-bp-current-parish-pljevsko-mujdzicke": {
     "seat": "Pljeva, Šipovo",
@@ -683,12 +685,14 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/"
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019"
     ],
     "checked": "2026-12-16",
     "emails": [
       "ljubinkoanicic@gmail.com"
-    ]
+    ],
+    "parent": "ba-sr-bp-sipovo-deanery"
   },
   "ba-sr-bp-current-parish-podbrdsko-gracacke": {
     "seat": "Podbrdo, Mrkonjić Grad",
@@ -800,12 +804,14 @@
     ],
     "contact_checked": "2026-12-16",
     "sources": [
-      "https://www.eparhijabihackopetrovacka.org/adresar/"
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019"
     ],
     "checked": "2026-12-16",
     "emails": [
       "radoslavstankovic@hotmail.rs"
-    ]
+    ],
+    "parent": "ba-sr-bp-sipovo-deanery"
   },
   "ba-sr-bp-current-parish-vrbljanske": {
     "seat": "Donji Vrbljani, Ribnik",
@@ -1579,10 +1585,20 @@
     "seat": "Velika Rujiška, Novi Grad",
     "sources": [
       "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
-      "https://www.eparhijabihackopetrovacka.org/episkop-bihackop-petrovacki-g-atanasije-sluzio-u-velikoj-rujiskoj/",
-      "https://www.opstina-novigrad.com/storage/Dokumentaciona-osnova.pdf#page=152"
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "name": "Nativity of the Theotokos Serbian Orthodox Church in Velika Rujiška",
+    "phones": [
+      "+387 66 471 955"
+    ],
+    "emails": [
+      "o.alenmaric@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
   },
   "ba-sr-bp-parish-sanska": {
     "seat": "Sanski Most",
@@ -16828,5 +16844,841 @@
       "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bp-parish-velikocvjetnicka-site-parohijski-hram-preobrazenja-gospodnjeg-u-velikom-cvjetnicu": {
+    "seat": "Veliki Cvjetnić, Bihać",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/episkop-sergije-posjetio-veliki-i-mali-cvjetnic-i-rmanjske-isposnice/",
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ],
+    "name": "Transfiguration of the Lord Serbian Orthodox Church in Veliki Cvjetnić"
+  },
+  "ba-sr-bp-parish-velikocvjetnicka-site-rodjenja-presvete-bogorodice-u-trubaru": {
+    "seat": "Trubar, Bihać",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-velikocvjetnicka-site-sv-ravnoapostolnih-konstantina-i-jelene-u-boboljuscima": {
+    "seat": "Boboljusci",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-grahovsko-preodacka-site-parohijski-hram-sv-ap-petra-i-pavla-u-bos-grahovu": {
+    "seat": "Bosansko Grahovo",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/spomen-svestenomucenika-milosa-grkovacko-crnoluskog-u-bosanskom-grahovu/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ],
+    "name": "Holy Apostles Peter and Paul Serbian Orthodox Church in Bosansko Grahovo",
+    "parent": "ba-sr-bp-current-parish-grahovsko-marinkovacke",
+    "phones": [
+      "+387 65 860 339"
+    ],
+    "emails": [
+      "dejan888@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.eparhijabihackopetrovacka.org/spomen-svestenomucenika-milosa-grkovacko-crnoluskog-u-bosanskom-grahovu/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bp-parish-grahovsko-preodacka-site-grobljanska-kapela-na-mramorju-u-bos-grahovu": {
+    "seat": "Ugarci, Bosansko Grahovo",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://orthodox-world.org/en/i/16302/bosnia-and-herzegovina/zapadnobosanska/bosansko-grahovo/church/cemetery-orthodox-chapel",
+      "https://fondacijabassania.org/blog/kako-smo-izgubili-najvecu-nekropolu-stecaka-u-bosni-i-hercegovini/"
+    ],
+    "name": "Mramorje Serbian Orthodox Cemetery Chapel"
+  },
+  "ba-sr-bp-parish-grahovsko-preodacka-site-pokrova-presvete-bogorodice-u-marinkovcima": {
+    "seat": "Marinkovci, Bosansko Grahovo",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-grahovsko-preodacka-site-silaska-svetoga-duha-na-apostole-u-preodcu": {
+    "seat": "Preodac, Bosansko Grahovo",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-drvarska-i-site-parohijski-hram-sv-save-srpskog-u-drvaru": {
+    "seat": "Drvar",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/prvo-liturgijsko-proslavljanje-svetog-svestenomucenika-ilije-trubarskog-u-drvaru/",
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://go-bosnia.com/entitet/crkva-sv-save/"
+    ],
+    "name": "Saint Sava Serbian Orthodox Church in Drvar",
+    "address": [
+      "99GM+2PF Drvar",
+      "80260 Drvar",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 65 238 392"
+    ],
+    "emails": [
+      "o.zoranmilovac@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bp-parish-drvarska-i-site-pokrova-presvete-bogorodice-u-sipovljanima": {
+    "seat": "Šipovljani, Drvar",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-drvarska-ii-site-kapela-vaznesenja-gospodnjeg-u-donjem-vrtocu-spasovina": {
+    "seat": "Donje Vrtoče, Drvar",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-drvarska-ii-site-sv-proroka-ilije-u-bastasima": {
+    "seat": "Bastasi, Drvar",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-pecka-site-parohijski-hram-silaska-svetoga-duha-na-apostole-u-pecima": {
+    "seat": "Peći, Bosansko Grahovo",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-prekajska-site-parohijski-hram-uspenija-presvete-bogorodice-u-prekaji": {
+    "seat": "Prekaja, Drvar",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-crnoluska-site-parohijski-hram-sv-proroka-ilije-u-crnom-lugu": {
+    "seat": "Crni Lug, Bosansko Grahovo",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-crnoluska-site-sv-vmc-georgija-u-peuljama": {
+    "seat": "Peulje, Bosansko Grahovo",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-sokolovacko-kozicka-site-sv-kneza-lazara-kosovskog-u-kozici": {
+    "seat": "Kozica, Ključ",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-sokolovacko-kozicka-site-vaznesenja-gospodnjeg-na-pecima": {
+    "seat": "Peći, Ključ",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-veselinska-site-ktitorska-kapela": {
+    "seat": "Vrba, Glamoč",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-veselinska-site-spomen-kapela-mucenicki-postradalih-srba-postradalih-od-ustasa-u-drugom-svjetskom-ratu-od-1941-1944-godine": {
+    "seat": "Vrba, Glamoč",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-glamocka-i-site-parohijski-hram-silaska-svetoga-duha-na-apostole-u-glamocu": {
+    "seat": "Glamoč",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/episkop-sergije-u-posjeti-glamocu/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ],
+    "name": "Descent of the Holy Spirit Serbian Orthodox Church in Glamoč",
+    "parent": "ba-sr-bp-livno-glamoc-deanery",
+    "phones": [
+      "+387 65 466 305"
+    ],
+    "emails": [
+      "sobicmdusko@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bp-parish-glamocka-i-site-sv-proroka-ilije-u-rorama": {
+    "seat": "Rore, Glamoč",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-glamocka-ii-site-sv-ap-petra-i-pavla-u-vaganu": {
+    "seat": "Vagan, Glamoč",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-glamocka-ii-site-sv-careva-konstantina-i-jelene-u-stekerovcima": {
+    "seat": "Stekerovci, Glamoč",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-gubinsko-vrbicka-site-kapela-u-donjim-rujanima": {
+    "seat": "Donji Rujani, Livno",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-gubinsko-vrbicka-site-silaska-svetoga-duha-na-apostole-u-vrbici": {
+    "seat": "Vrbica, Livno",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-lijevljanska-site-parohijski-hram-uspenija-presvete-bogorodice-u-lijevnu-livnu": {
+    "seat": "Livno",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/ognjena-marija-sveti-novomucenici-livanjski-liturgijski-proslavljeni-u-livnu/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://fmroi.gov.ba/v3/wp-content/uploads/2019/12/PRELIMINARNAOdluka-FBiH-infrastruktura2018-11_04_.pdf#page=45"
+    ],
+    "name": "Dormition of the Theotokos Serbian Orthodox Church in Livno",
+    "address": [
+      "Kraljice Katarine",
+      "80101 Livno",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 66 332 048"
+    ],
+    "emails": [
+      "gavricobrad@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.eparhijabihackopetrovacka.org/ognjena-marija-sveti-novomucenici-livanjski-liturgijski-proslavljeni-u-livnu/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bp-parish-lijevljanska-site-grobljanska-kapela-sv-ap-i-jev-marka-na-groblju-u-zastinju": {
+    "seat": "Zastinje, Livno",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-lijevljanska-site-kapela-spomen-kosturnica-u-lijevnu-livnu": {
+    "seat": "Livno",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-bihacka-site-katedralni-hram-eparhije-bihacke-silaska-svetoga-duha-na-apostole-u-bihacu": {
+    "seat": "Jezero, Bihać",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://spc.rs/sr/news/iz-zivota-crkve/-/17366.bihac-spomen-novomucenika-garavickih-i-bihacko-cazinskih-.html",
+      "https://bihac.ba/obilazak/crkva-svete-trojice-bihac",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "name": "Descent of the Holy Spirit Serbian Orthodox Church in Bihać",
+    "local": "Храм Силаска Светог Духа на апостоле у Бихаћу",
+    "rank": "Church",
+    "phones": [
+      "+387 61 177 671",
+      "+387 64 4024 654"
+    ],
+    "emails": [
+      "slavisamilinovic99@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://spc.rs/sr/news/iz-zivota-crkve/-/17366.bihac-spomen-novomucenika-garavickih-i-bihacko-cazinskih-.html"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bp-parish-bihacka-site-kapela-zena-mironosica-u-bihacu": {
+    "seat": "Bihać",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-bihacka-site-sv-pantelejmona-u-grmusi": {
+    "seat": "Grmuša",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-bihacka-site-sv-ap-petra-i-pavla-u-gati": {
+    "seat": "Gata, Bihać",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-bihacka-site-sv-ap-petra-i-pavla-u-pritoci": {
+    "seat": "Pritoka, Bihać",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-bihacka-site-silaska-svetoga-duha-na-apostole-u-doljanima-bosanskim": {
+    "seat": "Bosanski Doljani, Bihać",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-bihacka-site-vaznesenja-gospodnjeg-u-lipi": {
+    "seat": "Lipa, Bihać",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-bjelajska-vrtocka-site-parohijski-hram-sv-vmc-georgija-u-bjelaju": {
+    "seat": "Bjelaj, Bosanski Petrovac",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-bjelajska-vrtocka-site-sv-proroka-ilije-u-vrtocu": {
+    "seat": "Vrtoče, Bosanski Petrovac",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-bjelajska-vrtocka-site-uspenija-presvete-bogorodice-u-prkosima": {
+    "seat": "Prkosi, Bosanski Petrovac",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-bukovacka-site-parohijski-hram-rodjenja-presvete-bogorodice-u-bukovaci": {
+    "seat": "Bukovača, Bosanski Petrovac",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-bukovacka-site-silaska-svetoga-duha-na-apostole-u-drinicu": {
+    "seat": "Drinić, Petrovac",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "name": "Descent of the Holy Spirit Serbian Orthodox Church in Drinić",
+    "phones": [
+      "+387 65 666 021"
+    ],
+    "emails": [
+      "arkulan@hotmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bp-parish-glinicko-kladuska-site-parohijski-hram-preobrazenja-gospodnjeg-u-bos-bojni": {
+    "seat": "Bosanska Bojna, Velika Kladuša",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-glinicko-kladuska-site-pokrova-presvete-bogorodice-u-siljkovaci": {
+    "seat": "Šiljkovača, Velika Kladuša",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-glinicko-kladuska-site-sv-vmc-georgija-u-velikoj-kladusi": {
+    "seat": "Velika Kladuša",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/proslavljena-hramovna-slava-u-velikoj-kladusi/",
+      "https://velikakladusa.gov.ba/wp-content/uploads/2021/11/PREDNACRT-PLANA_V.KLADUSA.pdf#page=251"
+    ],
+    "name": "Saint George Serbian Orthodox Church in Velika Kladuša"
+  },
+  "ba-sr-bp-parish-glinicko-kladuska-site-sv-proroka-ilije-u-zboristu": {
+    "seat": "Zborište, Velika Kladuša",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-krnjeusko-vodjenicka-site-parohijski-hram-uspenija-presvete-bogorodice-u-krnjeusi": {
+    "seat": "Krnjeuša, Bosanski Petrovac",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "name": "Dormition of the Theotokos Serbian Orthodox Church in Krnjeuša",
+    "phones": [
+      "+387 66 408 381"
+    ],
+    "emails": [
+      "nemanjabalaban@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bp-parish-krnjeusko-vodjenicka-site-rodjenja-presvete-bogorodice-u-vodjenici": {
+    "seat": "Vođenica, Bosanski Petrovac",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-petrovacka-i-site-parohijski-hram-sv-ap-petra-i-pavla-u-bos-petrovcu": {
+    "seat": "Bosanski Petrovac",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/sveta-arhijerejska-liturgija-u-bosanskom-petrovcu-4/",
+      "https://spc.rs/en/serbian-patriarch-irinej-solemnly-welcomed-in-bosanski-petrovac/",
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ],
+    "name": "Holy Apostles Peter and Paul Serbian Orthodox Cathedral in Bosanski Petrovac",
+    "local": "Саборни храм Светих апостола Петра и Павла",
+    "rank": "Cathedral",
+    "parent": "ba-sr-bp-petrovac-bihac-deanery",
+    "phones": [
+      "+387 66 929 919",
+      "+387 65 096 153",
+      "+387 65 366 024"
+    ],
+    "emails": [
+      "jerinicmilos86@gmail.com",
+      "jovanbanjac91@gmail.com",
+      "zdravkobogojevic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bp-parish-petrovacka-i-site-pokrova-presvete-bogorodice-u-suvaji": {
+    "seat": "Suvaja, Bosanski Petrovac",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-petrovacka-iii-site-preobrazenja-gospodnjeg-u-kolunicu": {
+    "seat": "Kolunić, Bosanski Petrovac",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-smoljansko-bravska-site-parohijski-hram-sv-proroka-ilije-u-smoljani": {
+    "seat": "Smoljana, Bosanski Petrovac",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-smoljansko-bravska-site-pokrova-presvete-bogorodice-u-janjilama": {
+    "seat": "Janjila, Bosanski Petrovac",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-smoljansko-bravska-site-sv-proroka-ilije-u-bravsku": {
+    "seat": "Bravsko, Bosanski Petrovac",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-dabarska-site-parohijski-hram-sv-ap-i-jevandj-marka-u-dabru": {
+    "seat": "Dabar, Sanski Most",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-jasenicko-suvajska-site-parohijski-hram-sv-arhang-gavrila-u-srpskoj-jasenici": {
+    "seat": "Srpska Jasenica, Bosanska Krupa",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-jasenicko-suvajska-site-sv-kneza-lazara-kosovskog-u-benakovcu": {
+    "seat": "Benakovac",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-jasenicko-suvajska-site-sv-careva-konstantina-i-jelene-u-gornjoj-suvaji": {
+    "seat": "Gornja Suvaja",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-jasenicko-suvajska-site-rodjenja-sv-jovana-krstitelja-u-hasanima": {
+    "seat": "Hašani, Krupa na Uni",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-krupska-site-parohijski-hram-rodjenja-presvete-bogorodice-u-bos-krupi": {
+    "seat": "Bosanska Krupa",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/liturgijski-proslavljena-hramovna-slava-u-bosanskoj-krupi/",
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ],
+    "name": "Nativity of the Theotokos Serbian Orthodox Church in Bosanska Krupa"
+  },
+  "ba-sr-bp-parish-krupska-site-uspenija-presvete-bogorodice-u-ivanjskoj": {
+    "seat": "Ivanjska, Bosanska Krupa",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-krupska-site-sv-vmc-pantelejmona-u-donjim-petrovicima": {
+    "seat": "Donji Petrovići, Bosanska Krupa",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-krupska-site-sv-vmc-marine-u-gornjim-petrovicima": {
+    "seat": "Gornji Petrovići, Bosanska Krupa",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-krupska-site-sv-proroka-ilije-u-vranjskoj": {
+    "seat": "Vranjska, Bosanska Krupa",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/liturgijski-proslavljena-hramovna-slava-u-bosanskoj-krupi/",
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ],
+    "name": "Holy Prophet Elijah Serbian Orthodox Church in Vranjska"
+  },
+  "ba-sr-bp-parish-krupska-site-pokrova-presvete-bogorodice-u-velikom-radicu": {
+    "seat": "Veliki Radić, Bosanska Krupa",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-krupska-site-vaznesenja-gospodnjeg-u-vrelu": {
+    "seat": "Vrelo",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-luscipalanacka-site-parohijski-hram-vaznesenja-gospodnjeg-u-lusci-palanci": {
+    "seat": "Lušci Palanka, Sanski Most",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-luscipalanacka-site-sv-jovana-krstitelja-u-jelasinovcima": {
+    "seat": "Jelašinovci, Sanski Most",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-luscipalanacka-site-preobrazenja-gospodnjeg-u-majkic-japri": {
+    "seat": "Majkić Japra, Sanski Most",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/osvecenje-hrama-preobrazenja-gospodnjeg-u-majkic-japri/",
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "name": "Transfiguration of the Lord Serbian Orthodox Church in Majkić Japra",
+    "phones": [
+      "+387 65 957 354"
+    ],
+    "emails": [
+      "jaksicrs@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.eparhijabihackopetrovacka.org/osvecenje-hrama-preobrazenja-gospodnjeg-u-majkic-japri/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bp-parish-luscipalanacka-site-sv-proroka-ilije-u-lipniku": {
+    "seat": "Lipnik, Sanski Most",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-ostrolucka-site-parohijski-hram-silaska-svetoga-duha-na-apostole-u-ostroj-luci": {
+    "seat": "Oštra Luka",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "name": "Descent of the Holy Spirit Serbian Orthodox Church in Oštra Luka",
+    "phones": [
+      "+387 65 911 300"
+    ],
+    "emails": [
+      "gorantravar1979@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bp-parish-ostrolucka-site-sv-kneza-lazara-kosovskog-u-usorcima": {
+    "seat": "Usorci, Oštra Luka",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-rasavacka-site-parohijski-hram-sv-vmc-pantelejmona-u-rasavcima": {
+    "seat": "Rasavci, Prijedor",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-rasavacka-site-vaznesenja-gospodnjeg-u-rasavcima": {
+    "seat": "Rasavci, Prijedor",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-rujisko-dubovicka-site-sv-jovana-bogoslova-u-donjem-duboviku-na-kamenu": {
+    "seat": "Donji Dubovik, Krupa na Uni",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-rujisko-dubovicka-site-silaska-svetoga-duha-na-apostole-u-srednjem-duboviku-klisina": {
+    "seat": "Srednji Dubovik, Krupa na Uni",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-sanska-site-parohijski-hram-sv-ap-petra-i-pavla-u-sanskom-mostu": {
+    "seat": "Sanski Most",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "name": "Holy Apostles Peter and Paul Serbian Orthodox Church in Sanski Most",
+    "phones": [
+      "+387 66 688 633"
+    ],
+    "emails": [
+      "vladojerinic1232@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bp-parish-staromajdanska-site-parohijski-hram-uspenija-presvete-bogorodice-u-starom-majdanu": {
+    "seat": "Stari Majdan, Sanski Most",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "name": "Dormition of the Theotokos Serbian Orthodox Church in Stari Majdan",
+    "phones": [
+      "+387 65 322 571"
+    ],
+    "emails": [
+      "neven.marinkovic77@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bp-parish-staromajdanska-site-silaska-svetoga-duha-na-apostole-u-podvidaci": {
+    "seat": "Podvidača, Sanski Most",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-staromajdanska-site-sv-despota-stefana-lazarevica-i-prep-majke-evgenije-u-koprivni": {
+    "seat": "Koprivna, Oštra Luka",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-staromajdanska-site-presvete-bogorodice-i-njene-ikone-trojerucice-u-batkovcima": {
+    "seat": "Batkovci, Oštra Luka",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-tominska-site-parohijski-hram-sv-careva-konstantina-i-jelene-u-tomini": {
+    "seat": "Tomina, Sanski Most",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-tominska-site-sv-vmc-nedjelje-u-kijevu": {
+    "seat": "Kijevo, Sanski Most",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-tominska-site-prenosa-mostiju-sv-oca-nikolaja-u-podovima": {
+    "seat": "Podovi",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-tominska-site-vaznesenja-gospodnjeg-u-kljevcima-stari-hram": {
+    "seat": "Kljevci, Sanski Most",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-tominska-site-sv-arhidjakona-stefana-u-kljevcima-novi-hram": {
+    "seat": "Kljevci, Sanski Most",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-babicka-site-parohijski-hram-sv-vmc-prokopija-u-babicima": {
+    "seat": "Babići (Divan), Šipovo",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/",
+      "https://www.eparhijabihackopetrovacka.org/slava-hrama-svetog-velikomucenika-prokopija-na-divanu-kod-sipova/",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "name": "Saint Procopius Serbian Orthodox Church at Divan",
+    "phones": [
+      "+387 65 591 152"
+    ],
+    "emails": [
+      "o.zeljkor@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijabihackopetrovacka.org/adresar/",
+      "https://www.eparhijabihackopetrovacka.org/slava-hrama-svetog-velikomucenika-prokopija-na-divanu-kod-sipova/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-bp-parish-babicka-site-sv-vasilija-ostroskog-u-pribeljcima": {
+    "seat": "Pribeljci, Šipovo",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-babicka-site-sv-oca-nikolaja-u-grbavici": {
+    "seat": "Grbavica, Šipovo",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-gerzovacko-baracka-site-parohijski-hram-svetog-bogojavljenja-u-gerzovu": {
+    "seat": "Gerzovo, Mrkonjić Grad",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-parish-gerzovacko-baracka-site-sv-ap-petra-i-pavla-u-baracima": {
+    "seat": "Baraći, Mrkonjić Grad",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/eparhija/arhijerejska-namjesnistva/"
+    ]
+  },
+  "ba-sr-bp-jasenovi-potoci-pentecost": {
+    "parent": "ba-sr-bp-parish-donja-pecka",
+    "sources": [
+      "https://www.eparhijabihackopetrovacka.org/episkop-atanasije-osvetio-novi-hram-u-jasenovim-potocima/",
+      "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+      "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "checked": "2026-12-16"
   }
 }

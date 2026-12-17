@@ -223,8 +223,9 @@ ZAHLE_ROWS = [
     ),
     zahle_body(
         "nativity-theotokos-qabb-elias",
-        "Church of the Nativity of the Theotokos in Qabb Elias",
-        "ميلاد السيدة - قب الياس", "Qabb Elias",
+        "Cathedral of the Nativity of the Theotokos in Qabb Elias",
+        "كاتدرائية ميلاد السيدة - قب الياس", "Qabb Elias", rank="Cathedral",
+        sources=[ZAHLE_ROSTER, "https://archzahle.com/homilies/"],
     ),
     zahle_body(
         "annunciation-theotokos-chlifa",

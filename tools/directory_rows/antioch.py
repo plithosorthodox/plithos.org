@@ -185,9 +185,8 @@ ROWS = [
       local=u"حلب واسكندرون وتوابعهما",
       seat="Aleppo", country="SY",
       address=["6976 Al-Villat - Patriarch Elias Moawad Street - Aleppo - Syria"],
-      site="https://alepporthodox.org/",
-      sources=["https://alepporthodox.org/",
-               "https://antiochpatriarchate.org/en/category/74/", AN]),
+      sources=["https://antiochpatriarchate.org/en/archdioces/aleppo-and-dependencies/",
+               "https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf#page=230"]),
 
  dict(id="an-france", parent="antioch",
       name="Archdiocese of France, Western and Southern Europe",

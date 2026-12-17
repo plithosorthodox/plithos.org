@@ -6838,5 +6838,97 @@
         }
       ]
     }
+  },
+  "bihac_petrovac_legacy_venues": {
+    "checked": "2026-12-16",
+    "counts": {
+      "existing_worship_sites_updated": 90,
+      "existing_site_localities_added": 89,
+      "new_worship_sites": 2,
+      "existing_site_contacts": 14
+    },
+    "notes": [
+      "The older diocesan territorial roster spells out the venue settlements that were missing from reader-facing results. Retained existing stable IDs and the authoritative historic parish relationship except where shared current administration or direct current church use is documented.",
+      "Saints Peter and Paul in Bosanski Petrovac is the current cathedral. The active site at Jezero in Bihać was consecrated in 2018 as the parish church succeeding the historic downtown Bihać cathedral destroyed in 1941. The Diocese history records removal of the former see and establishment in Bosanski Petrovac, and recent Serbian Orthodox Patriarchate and local records confirm the distinct role and current rector in Bihać.",
+      "Glamoč is one shared church site in the territorial listings for both city parishes. The present staff list calls Duško Šobić the Glamoč parish priest without numbering. His directly published contact was added to the one shared site, with both parish office rows retained and numbered office phone attribution held.",
+      "The 2026 visit to Saints Peter and Paul in Bosansko Grahovo names Dejan Lalović as Grahovo parish priest, while the official staff directory gives his exact Grahovo-Marinkovci title. The church parent was updated accordingly; the remaining Grahovo-Preodac sites retain their current roster link unless more precise evidence is found.",
+      "Nagrađe was consecrated in July 2024. The bishop's account identifies Zoran Milovac as the rector, the live clergy directory lists him in the First Drvar parish, and the Patriarch visited Nagrađe separately from Drvar's Saint Sava church. The other Šipovo church dedicated to Saint Demetrios hosted services in both 2025 and 2026 after being under construction, separate from Nativity of Saint John church.",
+      "The 2019 church schematism describes the Ascension church at Kulen Vakuf as devastated, and no subsequent rebuilding or active worship was found. This existing row was held out of this revision for a publication-status decision. Two old ranks had an explicit current correction. Sources on the remaining old location updates establish location and historical diocesan affiliation, not independent current service schedules."
+    ],
+    "held_active_status": [
+      "ba-sr-bp-parish-martinbrodska-site-vaznesenja-gospodnjeg-u-kulen-vakufu"
+    ]
+  },
+  "bihac_petrovac_sipovo_affiliates": {
+    "checked": "2026-12-16",
+    "counts": {
+      "new_worship_sites": 6,
+      "new_parishes": 1,
+      "deanery_assignments": 3,
+      "existing_worship_site_parent_corrections": 1
+    },
+    "notes": [
+      "The printed Serbian Church 2019 schematism places the Medna, Strojice, and Pljeva-Mujdžići parishes in the Šipovo deanery. Current diocesan office listings confirm named staffing in all three. Medna's civil municipality of Mrkonjić Grad does not determine its ecclesiastical deanery.",
+      "The official publication distinguishes Pecka parish in Donja Pecka from Peći parish near Bosansko Grahovo and lists the Jasenovi Potoci church in Pecka. In its 2015 service account the diocese expressly states its priest also held Medna. The current staff list names him in Medna but neither independently publishes a current Pecka office number nor contradicts the earlier direct venue relationship.",
+      "Popuže and Vodica are filial churches of the Strojice parish in the national schematism. Saint Nicholas in Mujdžići is a separate filial church in the Pljeva-Mujdžići parish. Published current clergy are reachable through the parish the diocesan source identifies.",
+      "The September 2014 reports and the 2019 printed roster establish the Dragnić Podovi church, distinct from the same broader Podovi place name attached to a church in another deanery. The bishop's records distinguish the Kičelovo Brdo church from the Babići Divan church.",
+      "The Catholic and Orthodox structures in the larger Janj area were independently distinguished. Building consecration and exact canonical parent are documented for all six records, with exact recurring service frequency still unknown. Kestenovac and Lički Bušević in Croatia are named in the older Martin Brod parish territory, though no specific active worship venue in either was verified. No row is added for these leads."
+    ],
+    "sources": [
+      {
+        "id": "ba-sr-bp-donja-pecka-prophet-elijah",
+        "parent": "ba-sr-bp-parish-donja-pecka",
+        "sources": [
+          "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+          "https://cms.bitlab.host/api/data/92/documents/2767/%D0%A1%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D1%98%D0%B0%20%D1%80%D0%B0%D0%B7%D0%B2%D0%BE%D1%98%D0%B0%20%D0%BE%D0%BF%D1%88%D1%82%D0%B8%D0%BD%D0%B5%20%D0%9C%D1%80%D0%BA%D0%BE%D1%9A%D0%B8%D1%9B%20%D0%93%D1%80%D0%B0%D0%B4%20%D0%B7%D0%B0%20%D0%BF%D0%B5%D1%80%D0%B8%D0%BE%D0%B4%202024-2030.%D0%B3%D0%BE%D0%B4%D0%B8%D0%BD%D0%B0-%D0%9D%D0%B0%D1%86%D1%80%D1%82.PDF#page=62",
+          "https://mbv.ba/selo/pecka/"
+        ]
+      },
+      {
+        "id": "ba-sr-bp-popuze-theotokos-robe",
+        "parent": "ba-sr-bp-current-parish-strojicke",
+        "sources": [
+          "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+          "https://www.eparhijabihackopetrovacka.org/episkop-atanasije-osvetio-hram-u-popuzama/",
+          "https://www.eparhijabihackopetrovacka.org/adresar/"
+        ]
+      },
+      {
+        "id": "ba-sr-bp-vodica-faith-hope-love-sophia",
+        "parent": "ba-sr-bp-current-parish-strojicke",
+        "sources": [
+          "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+          "https://www.eparhijabihackopetrovacka.org/episkop-atanasije-na-slavi-hrama-u-catama-i-u-selu-popuzama/",
+          "https://www.sipovo.net/duhovna-desavanja-u-avgustu/"
+        ]
+      },
+      {
+        "id": "ba-sr-bp-mujdzici-translation-nicholas",
+        "parent": "ba-sr-bp-current-parish-pljevsko-mujdzicke",
+        "sources": [
+          "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+          "https://www.eparhijabihackopetrovacka.org/badnji-dan-u-mujdzicima/",
+          "https://www.eparhijabihackopetrovacka.org/adresar/"
+        ]
+      },
+      {
+        "id": "ba-sr-bp-kicelovo-brdo-resurrection",
+        "parent": "ba-sr-bp-parish-babicka",
+        "sources": [
+          "https://www.eparhijabihackopetrovacka.org/vaskrsnji-utorak-na-kicelovom-brdu/",
+          "https://www.eparhijabihackopetrovacka.org/episkop-atanasije-na-vaskrsni-utorak-sluzio-u-svom-rodnom-selu/",
+          "https://www.sipovo.net/duhovna-desavanja-u-avgustu/"
+        ]
+      },
+      {
+        "id": "ba-sr-bp-dragnic-podovi-theotokos-dormition",
+        "parent": "ba-sr-bp-parish-gerzovacko-baracka",
+        "sources": [
+          "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
+          "https://www.sipovo.net/duhovna-desavanja-u-avgustu/",
+          "https://pravoslavie.ru/73264.html"
+        ]
+      }
+    ]
   }
 }

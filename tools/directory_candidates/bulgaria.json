@@ -5,16 +5,16 @@
   "policy": "Only current named bodies supported by first-party rosters are published. Count-only rows, unnamed rows, noncurrent bodies, third-party discoveries, and unproven physical merges remain here.",
   "published_summary": {
     "deanery_rows": 74,
-    "diocesan_body_rows": 3102,
+    "diocesan_body_rows": 3108,
     "synod_direct_rows": 6,
-    "bulgaria_rows": 3182,
+    "bulgaria_rows": 3188,
     "direct_russia_rows": 2,
     "direct_romania_rows": 1,
     "body_counts_by_diocese": {
       "bg-sofia": 790,
       "bg-varna": 176,
       "bg-veliko-tarnovo": 336,
-      "bg-vidin": 52,
+      "bg-vidin": 58,
       "bg-vratsa": 14,
       "bg-dorostol": 50,
       "bg-lovech": 148,
@@ -30,7 +30,7 @@
       "bg-sofia": 799,
       "bg-varna": 181,
       "bg-veliko-tarnovo": 346,
-      "bg-vidin": 57,
+      "bg-vidin": 63,
       "bg-vratsa": 18,
       "bg-dorostol": 53,
       "bg-lovech": 153,
@@ -1387,6 +1387,24 @@
         "name": "Miziya Saints Peter and Paul",
         "reason": "A regional directory separately names this site, but direct competent current documentation for the exact site remains to be corroborated."
       }
+    ]
+  },
+  "current_vidin_review": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://vidinskamitropolia.bg/",
+      "https://vidinskamitropolia.bg/arhierejski-namestnichestva/",
+      "https://vidinskamitropolia.bg/predstoyasthi-bogosluzheniya/"
+    ],
+    "existing_updates": 20,
+    "new_worship_sites": 6,
+    "covered": "All five deanery offices and six confirmed venues.",
+    "decisions": [
+      "The diocesan office and its directly administered local deanery share a published office contact.",
+      "The Bdin monastery and its church are associated on the diocese website. The church now appears in the monastery branch.",
+      "Current standalone monastery phones without an exact first-party attribution were left for further verification.",
+      "Do not enter the cultural cave remains of Albotin as a present monastery body based on the historical page alone.",
+      "The Berkovitsa and Montana church phone is the published contact for their documented shared rector."
     ]
   }
 }
