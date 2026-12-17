@@ -4,8 +4,8 @@
   "checked": "2026-11-15",
   "method": "Current official diocesan, patriarchal, shrine, and service records were used to establish Armenian bodies. Search engines and maps were used only to discover first-party sources. Historic buildings under restoration were not treated as current worship bodies, and no body was inferred from population or an unofficial listing.",
   "published_summary": {
-    "ru-yerevan-and-armenia": 10,
-    "total": 10
+    "ru-yerevan-and-armenia": 11,
+    "total": 11
   },
   "candidates": [
     {
@@ -27,11 +27,14 @@
       "country": "AM",
       "name": "Church of St. Nicholas the Wonderworker in Amrakits",
       "local": "Храм святителя Николая Чудотворца в селе Амракиц",
-      "status": "hold until restoration and current worship are established",
-      "reason": "The diocese documents the historic church and a 2026 visit, but its restoration remains the subject of current work and the source does not establish regular worship or inclusion in the active roster.",
+      "status": "published",
+      "reason": "Restoration and resumed worship are documented. The restored church is now listed under its diocese.",
       "sources": [
-        "https://armeparchy.org/2025/07/03/v-armenii-prodolzhaetsja-restavracija-hrama-svjatitelja-nikolaja-chudotvorca/",
-        "https://armeparchy.org/2026/10/20/vizit-pochjotnyh-gostej-v-hram-svjatitelja-nikolaja-v-sele-amrakic/"
+        "https://armeparchy.org/2026/02/26/bogosluzhenie-v-nikolskom-hrame-sela-amrakic/",
+        "https://am.sputniknews.ru/20260814/vpervye-s-1988-goda-v-pravoslavnom-khrame-sela-amrakits-byla-sovershena-bozhestvennaya-liturgiya-105777630.html",
+        "https://armeparchy.org/2026/10/20/vizit-pochjotnyh-gostej-v-hram-svjatitelja-nikolaja-v-sele-amrakic/",
+        "https://armheritage.am/ru/%D0%B2%D0%BE%D0%B7%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8-%D0%B2-%D0%B0%D0%BC%D1%80%D0%B0%D0%BA%D0%B8%D1%86%D0%B5/",
+        "https://inarmenia.am/places/saint-nicholas-church-amrakits"
       ]
     }
   ],
@@ -43,7 +46,7 @@
         "https://armeparchy.org/svjatyni-armenii/",
         "https://patriarchia.ru/en/org/564"
       ],
-      "result": "The current diocesan roster names eight active churches. Later official service records establish two further current worship sites. All ten current bodies are published, while two buildings under restoration remain held."
+      "result": "The diocesan roster names eight current churches. Later official records establish three further current worship sites, including reopened Saint Nicholas in Amrakits. Eleven are published. Gyumri Epiphany remains held."
     },
     {
       "jurisdiction": "Georgian Patriarchate",
@@ -88,5 +91,115 @@
       ],
       "result": "The current official diocesan material was checked and did not name an Armenian body. This records the bounded audit result, not a claim that a body could never exist."
     }
-  ]
+  ],
+  "current_worship_contact_review_20261216": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "scope": "Armenia: current canonical worship, official eparchy office channels, and parish visitor details",
+    "parent": "ru-yerevan-and-armenia",
+    "base_count": 10,
+    "observed_eparchy_roster_count": 8,
+    "new_distinct_current_worship": 1,
+    "resulting_count": 11,
+    "covered": [
+      "am-ru-gyumri-archangel-michael",
+      "am-ru-dimitrov-cyricus-julitta",
+      "am-ru-privolnoye-archangel-michael",
+      "am-ru-vanadzor-nativity-theotokos",
+      "am-ru-yerevan-exaltation-cross",
+      "am-ru-yerevan-protection-cathedral",
+      "am-ru-amrakits-saint-nicholas"
+    ],
+    "authority": [
+      "https://armeparchy.org/eparhiya/",
+      "https://armeparchy.org/kontakty/"
+    ],
+    "evidence": [
+      {
+        "name": "Amrakits Saint Nicholas",
+        "result": "Publish as a worship venue under the Yerevan and Armenia Eparchy. The eparchy explicitly describes resumption at the same church in February 2026, the state heritage centre confirms that restoration is complete, at least two 2026 services were publicly reported, including August reconsecration and Divine Liturgy, and the eparchy's October visit shows ongoing local priest stewardship. Publish no recurring hours or direct contacts.",
+        "sources": [
+          "https://armeparchy.org/2026/02/26/bogosluzhenie-v-nikolskom-hrame-sela-amrakic/",
+          "https://am.sputniknews.ru/20260814/vpervye-s-1988-goda-v-pravoslavnom-khrame-sela-amrakits-byla-sovershena-bozhestvennaya-liturgiya-105777630.html",
+          "https://armeparchy.org/2026/10/20/vizit-pochjotnyh-gostej-v-hram-svjatitelja-nikolaja-v-sele-amrakic/",
+          "https://armheritage.am/ru/%D0%B2%D0%BE%D0%B7%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8-%D0%B2-%D0%B0%D0%BC%D1%80%D0%B0%D0%BA%D0%B8%D1%86%D0%B5/",
+          "https://inarmenia.am/places/saint-nicholas-church-amrakits"
+        ]
+      },
+      {
+        "name": "Dimitrov and Privolnoye",
+        "result": "Identifiable public visitor routes are H8 and H34 respectively. The parish subdomains still answer HTTPS 200 but they publish the same legacy shared phone and email as other legacy parish pages. The email's rnsarm.info domain no longer resolves and Dimitrov has superseded clergy, so use the pages as address evidence without elevating them to recommended current homepages.",
+        "sources": [
+          "https://armeparchy.org/2024/10/16/hram-svjatyh-muchenikov-kirika-i-iulitty-sela-dimitrov/",
+          "https://armeparchy.org/2026/01/19/prazdnovanie-svjatogo-bogojavlenija-i-kreshhenija-gospoda-boga-i-spasa-nashego-iisusa-hrista-v-hramah-erevansko-armjanskoj-eparhii-fotoreportazh/",
+          "https://kirikiylita.cerkov.ru/",
+          "https://mixail.cerkov.ru/",
+          "https://erevanskoe.blagochin.ru/xramy/"
+        ]
+      },
+      {
+        "name": "Vanadzor",
+        "result": "Church location as published already points to the correct square by the railway station. The official legacy deanery prints the adjacent Kayarani street without a street number, while the current eparchy profile describes the railroad location. Keep the current address, and record the identified Church Slavonic worship language. The legacy own homepage links out to the same retired rnsarm.info domain and names an earlier priest, so it remains an internal lead.",
+        "sources": [
+          "https://armeparchy.org/2024/10/16/hram-rozhdestva-presvjatoj-bogorodicy-g-vanadzora/",
+          "https://rozhdestvab.cerkov.ru/",
+          "https://erevanskoe.blagochin.ru/xramy/",
+          "https://armeparchy.org/category/raspisanie/"
+        ]
+      },
+      {
+        "name": "Yerevan Protection Cathedral and shared diocesan office",
+        "result": "The current eparchy contact page specifically names the cathedral as its public contact location and supplies the office phone used there. Both official diocesan inboxes belong on the eparchy row. The eparchy identifies the arm.blag inbox specifically as the district deanery contact at the cathedral. No separately identified cathedral-only mailbox is listed. Keep the current diocesan web domain as the current church source, rather than replacing with the legacy site which names the same body but points to retired links.",
+        "sources": [
+          "https://armeparchy.org/kontakty/",
+          "https://armeparchy.org/blagochinie/",
+          "https://hrampokrovsky.cerkov.ru/"
+        ]
+      },
+      {
+        "name": "Gyumri Archangel Michael",
+        "result": "November 2026 diocesan services name the Hill of Honor memorial complex. Current local tourism source corroborates the named distinct public visitor destination. Do not copy phones from the tourism page: they belong to nearby businesses.",
+        "sources": [
+          "https://armeparchy.org/2026/11/21/prazdnovanie-sobora-arhistratiga-bozhija-mihaila-i-prochih-nebesnyh-sil-besplotnyh-v-hramah-erevansko-armjanskoj-eparhii-2/",
+          "https://armeparchy.org/2026/11/29/hramy-g-gjumri/",
+          "https://gyumri.am/place/chapel-of-archangel-michael/"
+        ]
+      },
+      {
+        "name": "Gyumri Russian military and border chapels",
+        "result": "Use existing facility-level public descriptors and ecclesiastical schedule. No public guest-arrival instructions or venue-specific role contacts were verified.",
+        "sources": [
+          "https://armeparchy.org/2026/11/29/hramy-g-gjumri/",
+          "https://armeparchy.org/category/raspisanie/"
+        ]
+      }
+    ],
+    "hold": [
+      {
+        "name": "Gyumri Epiphany / Saint Arsenius of Serbia Church",
+        "reason": "Two designations refer to the same Cossack Post church. The eparchy's profile says the building still needs restoration, and the current Gyumri schedule lists other venues.",
+        "sources": [
+          "https://armeparchy.org/2024/10/17/hram-bogojavlenija-goroda-gjumri/",
+          "https://armeparchy.org/2026/11/29/hramy-g-gjumri/"
+        ]
+      },
+      {
+        "name": "Saint Mercury of Smolensk, Amre Taza / south of Sadunts",
+        "reason": "A legacy directory profile and map lead lack active liturgy, and the profile uses a pre-eparchy administrative association. Modern roster and schedule omit the venue. Hold pending evidence of current operation.",
+        "sources": [
+          "https://elitsy.ru/parish/30928/",
+          "https://armeparchy.org/eparhiya/",
+          "https://armeparchy.org/category/raspisanie/"
+        ]
+      },
+      {
+        "name": "Akhtala monastery (Lori)",
+        "reason": "Historical Georgian Orthodox associations do not establish current Georgian Orthodox worship. A September 2026 first-party Armenian Apostolic account identifies their clergy leading a pilgrimage and prayers at the monastery; no current Orthodox appointment or services under a canonical Eastern Orthodox jurisdiction were identified.",
+        "sources": [
+          "https://www.armenianchurch.ge/ru/novosti/ocherednoe-palomnichestvo-votserkovlennykh-armyan-tbilisi",
+          "https://religion.gov.ge/ge/siaxleebi/religiis-saagentos-delegaciam-axtalas-monasteri-moinaxula-10689"
+        ]
+      }
+    ]
+  }
 }

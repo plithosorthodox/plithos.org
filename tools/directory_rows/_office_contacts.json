@@ -10923,15 +10923,18 @@
   },
   "ru-yerevan-and-armenia": {
     "emails": [
+      "obraz@podolskeparh.ru",
       "arm.blag@mpatriarchia.ru"
     ],
     "phones": [
       "+374 10 28 1692"
     ],
     "contact_sources": [
+      "https://armeparchy.org/kontakty/",
+      "https://armeparchy.org/blagochinie/",
       "https://patriarchia.ru/org/564"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16"
   },
   "ru-yeysk": {
     "emails": [

@@ -2259,5 +2259,316 @@
       "The former Mănăstirea Cașin is an operating parish church. The second parish has its own Annunciation and Saint Simeon church. Slănic Moldova Healing Spring church was held because the source still labels it under construction and no completed consecration was verified.",
       "The deanery advertises 73 total parishes. Several municipal roster sections are placeholders or broken links; exact municipality pages, dedicated parish records and diocesan reports support this addition, with further roster gaps open."
     ]
+  },
+  "roman_bacau_deanery_and_worship": {
+    "checked": "2026-12-17",
+    "sources": [
+      "https://protoieriabacau.ro/",
+      "https://protoieriabacau.ro/contact/",
+      "https://eprb.ro/administratie/protopopiatul-bacau"
+    ],
+    "added": [
+      "ro-roman-bacau-military-george",
+      "ro-roman-bacau-central-cemetery-holy-trinity",
+      "ro-roman-bacau-ascension-cathedral",
+      "ro-roman-bacau-annunciation",
+      "ro-roman-bacau-gheraiesti-demetrius",
+      "ro-roman-bacau-entry-jerusalem",
+      "ro-roman-bacau-izvoarele",
+      "ro-roman-bacau-izvorul-tamaduirii",
+      "ro-roman-bacau-lazaret",
+      "ro-roman-bacau-theotokos-nativity",
+      "ro-roman-bacau-precista",
+      "ro-roman-bacau-saint-george",
+      "ro-roman-bacau-nicholas",
+      "ro-roman-bacau-holy-emperors",
+      "ro-roman-bacau-peter-paul",
+      "ro-roman-bacau-archangels-cfr",
+      "ro-roman-bacau-paraskeva",
+      "ro-roman-bacau-buhusi-nicholas",
+      "ro-roman-bacau-serbanesti",
+      "ro-roman-bacau-three-hierarchs",
+      "ro-roman-bacau-buhusi-three-hierarchs",
+      "ro-roman-bacau-buhusi-resurrection",
+      "ro-roman-bacau-andrew-crete-protection",
+      "ro-roman-bacau-narcisa-demetrius",
+      "ro-roman-bacau-buhusi-orbic-george",
+      "ro-roman-bacau-saint-john",
+      "ro-roman-bacau-stephen-aviation",
+      "ro-roman-bacau-resurrection",
+      "ro-roman-bacau-cathedral-nativity-chapel",
+      "ro-roman-bacau-buhusi-nicholas-cemetery-transfiguration",
+      "ro-roman-bacau-buhusi-parish-noua",
+      "ro-roman-bacau-ion-ghica-college",
+      "ro-roman-bacau-eminescu-college-protection",
+      "ro-roman-bacau-karpen-college-nicholas",
+      "ro-roman-bacau-coanda-college-demetrius",
+      "ro-roman-bacau-prison-life-giving-spring",
+      "ro-roman-bacau-sarata-cemetery-transfiguration",
+      "ro-roman-bacau-arena-mall-andrew",
+      "ro-roman-bacau-pneumology-hospital-spyridon",
+      "ro-roman-bacau-county-hospital-panteleimon",
+      "ro-roman-bacau-care-home-protection",
+      "ro-roman-bacau-rural-beresti-bistrita-i",
+      "ro-roman-bacau-rural-beresti-bistrita-ii",
+      "ro-roman-bacau-rural-blagesti",
+      "ro-roman-bacau-rural-filipesti",
+      "ro-roman-bacau-rural-sfantul-mare-mucenic-dimitrie-andriesesti",
+      "ro-roman-bacau-rural-berbinceni",
+      "ro-roman-bacau-rural-bibiresti",
+      "ro-roman-bacau-rural-bijghir",
+      "ro-roman-bacau-rural-botesti",
+      "ro-roman-bacau-rural-brad",
+      "ro-roman-bacau-rural-buda-blagesti",
+      "ro-roman-bacau-rural-buhoci",
+      "ro-roman-bacau-rural-burdusaci",
+      "ro-roman-bacau-rural-barboasa",
+      "ro-roman-bacau-rural-chetris",
+      "ro-roman-bacau-rural-ciuturesti",
+      "ro-roman-bacau-rural-climesti",
+      "ro-roman-bacau-rural-coteni",
+      "ro-roman-bacau-rural-crihan",
+      "ro-roman-bacau-rural-carligi",
+      "ro-roman-bacau-rural-dealu-nou",
+      "ro-roman-bacau-rural-dragesti",
+      "ro-roman-bacau-rural-dumbrava",
+      "ro-roman-bacau-rural-damienesti",
+      "ro-roman-bacau-rural-fruntesti",
+      "ro-roman-bacau-rural-fundeni",
+      "ro-roman-bacau-rural-fundu-tutovei",
+      "ro-roman-bacau-rural-fantanele",
+      "ro-roman-bacau-rural-galbeni",
+      "ro-roman-bacau-rural-galeri",
+      "ro-roman-bacau-rural-gloduri-izvoru-berheciului",
+      "ro-roman-bacau-rural-gura-vaii",
+      "ro-roman-bacau-rural-garleni",
+      "ro-roman-bacau-rural-garlenii-de-sus",
+      "ro-roman-bacau-rural-hemeiusi",
+      "ro-roman-bacau-rural-holt",
+      "ro-roman-bacau-rural-harlesti",
+      "ro-roman-bacau-rural-halmacioaia",
+      "ro-roman-bacau-rural-itesti",
+      "ro-roman-bacau-rural-itcani",
+      "ro-roman-bacau-rural-lecca",
+      "ro-roman-bacau-rural-lespezi",
+      "ro-roman-bacau-rural-letea-veche",
+      "ro-roman-bacau-rural-letcana",
+      "ro-roman-bacau-rural-lilieci",
+      "ro-roman-bacau-rural-lipova",
+      "ro-roman-bacau-rural-luncani",
+      "ro-roman-bacau-rural-negri",
+      "ro-roman-bacau-rural-oniscani",
+      "ro-roman-bacau-rural-poiana-negustorului",
+      "ro-roman-bacau-rural-racova",
+      "ro-roman-bacau-rural-racatau",
+      "ro-roman-bacau-rural-secuieni",
+      "ro-roman-bacau-rural-saucesti",
+      "ro-roman-bacau-rural-valea-lui-ion",
+      "ro-roman-bacau-rural-valea-mare",
+      "ro-roman-bacau-rural-valea-seaca",
+      "ro-roman-bacau-rural-tardeni",
+      "ro-roman-bacau-rural-sfintii-arhangheli-mihail-si-gavriil-siretu",
+      "ro-roman-bacau-ciumas-nicholas",
+      "ro-roman-bacau-iliesi-filial",
+      "ro-roman-bacau-padureni-filial",
+      "ro-roman-bacau-galbeni-archangels",
+      "ro-roman-bacau-negri-poiana-emperors-dionysius",
+      "ro-roman-bacau-holt-cemetery-chapel"
+    ],
+    "updated": [
+      "ro-roman-deanery-bacau"
+    ],
+    "notes": [
+      "The archdiocese reports 28 urban and 99 rural parishes, 12 chapels, and 11 monasteries and sketes. The public deanery roster returns 28 urban, 96 rural, and 10 chapel profiles. These counts describe the rosters, and do not measure deduplicated physical venues.",
+      "Current archdiocesan evidence resolves Bacău's Saint George parish and the reassignment of the Holy Trinity cemetery church as its filial church. The 2026 reports confirm Parish Nouă in Buhuși. The older deanery also documents a Transfiguration cemetery church under Saint Nicholas there; a street number for the distinct Parish Nouă venue remains unverified.",
+      "The official pages name Pădureni in Neamț County while assigning its filial church to Poiana Negustorului in the Bacău deanery. Only sourced role contact channels are shown. Older named clergy contacts await independent current confirmation."
+    ],
+    "held_roster_profiles": [
+      {
+        "name": "Parohia BARCANA",
+        "source": "https://protoieriabacau.ro/parohia-barcana/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia BUDA RĂCHITOASA",
+        "source": "https://protoieriabacau.ro/parohia-buda-rachitoasa/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia HORGEŞTI",
+        "source": "https://protoieriabacau.ro/parohia-horgesti/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia LUNCA",
+        "source": "https://protoieriabacau.ro/parohia-lunca/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia MISIHĂNEŞTI",
+        "source": "https://protoieriabacau.ro/parohia-misihanesti/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia MÂLOSU",
+        "source": "https://protoieriabacau.ro/parohia-malosu/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia MĂGURA I",
+        "source": "https://protoieriabacau.ro/parohia-magura-i/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia MĂGURA II",
+        "source": "https://protoieriabacau.ro/parohia-magura-ii/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia MĂRGINENI",
+        "source": "https://protoieriabacau.ro/parohia-margineni/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia MĂRĂŞTI",
+        "source": "https://protoieriabacau.ro/parohia-marasti/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia NĂNEŞTI",
+        "source": "https://protoieriabacau.ro/parohia-nanesti/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia OBÂRŞIA",
+        "source": "https://protoieriabacau.ro/parohia-obarsia/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia ODOBEŞTI",
+        "source": "https://protoieriabacau.ro/parohia-odobesti/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia OPRIŞEŞTI",
+        "source": "https://protoieriabacau.ro/parohia-oprisesti/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia OŢELEŞTI",
+        "source": "https://protoieriabacau.ro/parohia-otelesti/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia PARINCEA",
+        "source": "https://protoieriabacau.ro/parohia-parincea/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia PLOPANA",
+        "source": "https://protoieriabacau.ro/parohia-plopana/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia PODIŞ",
+        "source": "https://protoieriabacau.ro/parohia-podis/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia POIENI (Parâncea)",
+        "source": "https://protoieriabacau.ro/parohia-poieni-parancea/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia POIENI (Roşiori)",
+        "source": "https://protoieriabacau.ro/parohia-poieni-rosiori/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia PRĂJEŞTI",
+        "source": "https://protoieriabacau.ro/parohia-prajesti/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia ROŞIORI",
+        "source": "https://protoieriabacau.ro/parohia-rosiori/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia RUSENI",
+        "source": "https://protoieriabacau.ro/parohia-ruseni/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia RUŞI",
+        "source": "https://protoieriabacau.ro/parohia-rusi/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia RĂCHITOASA",
+        "source": "https://protoieriabacau.ro/parohia-rachitoasa/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia SCHINENI",
+        "source": "https://protoieriabacau.ro/parohia-schineni/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia SOHODOL",
+        "source": "https://protoieriabacau.ro/parohia-sohodol/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia SPRIA",
+        "source": "https://protoieriabacau.ro/parohia-spria/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia TAMAŞI",
+        "source": "https://protoieriabacau.ro/parohia-tamasi/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia TISA SILVESTRI",
+        "source": "https://protoieriabacau.ro/parohia-tisa-silvestri/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia TRAIAN",
+        "source": "https://protoieriabacau.ro/parohia-traian/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia TREBEȘ",
+        "source": "https://protoieriabacau.ro/parohia-trebes/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia VALEA CASELOR",
+        "source": "https://protoieriabacau.ro/parohia-valea-caselor/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia VALEA HOGII",
+        "source": "https://protoieriabacau.ro/parohia-valea-hogii/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia VIFORENI",
+        "source": "https://protoieriabacau.ro/parohia-viforeni/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia ZLĂTARI",
+        "source": "https://protoieriabacau.ro/parohia-zlatari/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      },
+      {
+        "name": "Parohia ŞERBEŞTI",
+        "source": "https://protoieriabacau.ro/parohia-serbesti/",
+        "reason": "Empty official profile. Current location or organization needs corroboration."
+      }
+    ]
   }
 }

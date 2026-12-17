@@ -1285,6 +1285,7 @@ NAMES.update(_QATAR_NAMES)
 del _QATAR_NAMES
 
 from directory_armenia import ENGLISH_NAMES as _ARMENIA_NAMES
+from directory_armenia import ENGLISH_SEATS as _ARMENIA_SEATS
 NAMES.update(_ARMENIA_NAMES)
 del _ARMENIA_NAMES
 
@@ -3146,6 +3147,8 @@ SEATS = {
     "Rio de Janeiro": u"Rio de Janeiro",
     "Toronto": u"Toronto",
 }
+SEATS.update(_ARMENIA_SEATS)
+del _ARMENIA_SEATS
 SEATS.update(_SERBIA_SEATS)
 del _SERBIA_SEATS
 SEATS.update(_GHANA_SEATS)

@@ -4598,7 +4598,23 @@ DMANISI_ROWS = [{'id': 'ge-dmanisi-patara-dmanisi-sioni-cathedral',
               'https://mapcarta.com/13568094'],
   'address': ['სოფელი ვარდისუბანი', 'დმანისის მუნიციპალიტეტი', 'Georgia'],
   'address_source': 'https://karibche.ge/skhvadaskhva/chemi-sofeli/6503-dmanisi.html'}]
-DMANISI_RANKS = {'Cathedral': 1, 'Church': 6, 'Monastery': 1}
+DMANISI_ROWS.extend(
+[{'id': 'ge-dmanisi-gomareti-saint-george-samadaanti',
+  'parent': 'ge-dmanisi',
+  'country': 'GE',
+  'kind': 'parish',
+  'rank': 'Church',
+  'name': 'Saint George Church (Samadaanti) in Gomareti',
+  'local': 'გომარეთის წმინდა გიორგის (სამადაანთ) ეკლესია',
+  'seat': 'Gomareti',
+  'dedication': 'Saint George',
+  'address': ['სოფელ გომარეთის ცენტრი', 'დმანისის მუნიციპალიტეტი'],
+  'address_source': 'https://georgiantravelguide.com/ka/gomaretis-tsm-giorgis-samadaant-eklesia',
+  'sources': ['https://www.karibche.ge/eklesia/mghvdelmthavarni/425-dmanisis-eparqiis-kurthkheuli-momavlis-momastsavebeli-nishania-dmanisis-ghvthismshoblis-sastsaulmoqmedi-khatis-aghmochena.html',
+              'https://dmanisi.gov.ge/ka/news/2673-sofel-gomaretshi-saxalxo-dghesastsauli-gomaretoba-2026-gaimarta/',
+              'https://georgiantravelguide.com/ka/gomaretis-tsm-giorgis-samadaant-eklesia'],
+  'checked': '2026-12-16'}])
+DMANISI_RANKS = {'Cathedral': 1, 'Church': 7, 'Monastery': 1}
 GORI_ROWS = [{'id': 'ge-gori-gori-nativity-theotokos-cathedral',
   'parent': 'ge-gori',
   'country': 'GE',

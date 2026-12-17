@@ -7,7 +7,7 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 869,
+    "total": 870,
     "contacts": 9,
     "ge-zugdidi": 50,
     "ge-poti": 13,
@@ -21,7 +21,7 @@
     "ge-rustavi": 14,
     "ge-marneuli": 11,
     "ge-bolnisi": 18,
-    "ge-dmanisi": 8,
+    "ge-dmanisi": 9,
     "ge-gori": 29,
     "ge-surami": 23,
     "ge-samtavisi": 13,
@@ -1134,7 +1134,7 @@
       "checked": "2026-12-16",
       "parent": "ge-dmanisi",
       "region": "Dmanisi and Agarak-Tashiri",
-      "ready": 8,
+      "ready": 9,
       "contacts": {
         "office_email_source": "https://patriarchate.ge/sinodi/member/27",
         "office_title_sources": [
@@ -1206,7 +1206,8 @@
             "https://www.karibche.ge/eklesia/mghvdelmthavarni/425-dmanisis-eparqiis-kurthkheuli-momavlis-momastsavebeli-nishania-dmanisis-ghvthismshoblis-sastsaulmoqmedi-khatis-aghmochena.html",
             "https://saunje.ge/index.php?id=317",
             "https://dmanisi.gov.ge/proaqtiuli-informacia/siaxleebi1/2498-dmanisis-municipalitetis-merma-koba-muradashvilma-sakrebulos-tavmjdomare-paata-kuliashvilma-da-bolnisis-dmanisis-tetritskarosa-da-tsalkis-delegatma-davit-sherazadashvilma-sofel-gomaretis-mcxovreblebs-saxalxo-zeimi--gomaretobaquot-miuloces.html"
-          ]
+          ],
+          "resolution": "Gomareti published after the municipal 2026 Liturgy report was matched to the named central parish church. Sakire remains held."
         },
         {
           "venue": "Armenian Lori and border historic monuments",
@@ -6976,6 +6977,46 @@
         "name": "Kiketi Orthodox church",
         "source": "https://www.turebi.ge/ka/new-building-of-the-temple",
         "reason": "Venue candidate is distinct, but independent visitor guide uses Saint Ekvtime Takaishvili and first Liturgy report identifies two altars for Saint Kirion and Saint Ekvtime Kereselidze. Confirm canonical local name and ecclesiastical parent before public entry."
+      }
+    ]
+  },
+  "dmanisi_gomareti_20261216": {
+    "checked": "2026-12-16",
+    "scope": "Dmanisi and Agarak-Tashiri Eparchy: municipal rural-worship and public role-contact follow-up",
+    "authority": "https://patriarchate.ge/eparchs/bycategories/29/201/1146",
+    "covered": [
+      "ge-dmanisi-gomareti-saint-george-samadaanti"
+    ],
+    "updated": [],
+    "notes": [
+      "The diocesan archbishop identifies Saint George as the parish restored in Gomareti. The local community profile says it was restored with the Patriarchate and is operating. The municipal July 2026 account records a village Liturgy at Gomaretoba before the festivities; its 2022 and 2025 reports link these celebrations to the named parish priest, later the eparchy's protosyncellus. Georgian Travel Guide distinguishes the central Samadaanti parish from other historical churches and gives the exact village-centre location.",
+      "The present Patriarchate profile shows Tbilisi central-chancery numbers and email in the footer, not a Dmanisi phone or inbox. A third-party archive of the archbishop's profile contains a Gmail address alongside its now-obsolete dual diocese attribution. No first-party current local contact was verified."
+    ],
+    "hold": [
+      {
+        "name": "Prophet Elijah Church, Sakire",
+        "source": "https://locvani.ge/tadzrebi/osm_node8463771575",
+        "reason": "Archbishop's 2005 account confirms a restored church. The national heritage register identifies it in village cemetery, distinct from the separate Red Church by the river, but no later public service or current role contact could be corroborated."
+      },
+      {
+        "name": "Saint Marina Church beside Dmanisi Sioni",
+        "source": "https://about.ge/ka/pois/?poid=894",
+        "reason": "Restored and distinct physical chapel on the cathedral complex, but current worship activity is verified at the cathedral and not independently at this adjoining chapel."
+      },
+      {
+        "name": "Shakhmarlo Church",
+        "source": "https://madloba.info/en/region-kvemo-kartli/churches/shakhmarlo-church/",
+        "reason": "Located, but third-party locator gives neither dedication nor a supported service schedule, and no canonical role was located separately."
+      },
+      {
+        "name": "Gora Saint George",
+        "source": "https://saunje.ge/index.php?id=317",
+        "reason": "Heritage inventory confirms dedication and site only."
+      },
+      {
+        "name": "Historic Vardisubani Monastery",
+        "source": "https://heritagesites.ge/uploads/files/59b65421ad7c8.pdf#page=9",
+        "reason": "Separate historical structure; no evidence of ongoing convent or monastery operations. Existing parish Saint Barbara remains unchanged."
       }
     ]
   }

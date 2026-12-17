@@ -241,7 +241,8 @@ def check_ledger():
     candidates = ledger.get("candidates") or []
     statuses = Counter(entry.get("status") for entry in candidates)
     if len(candidates) != 8 or statuses != Counter({
-            "hold": 5,
+            "hold": 4,
+            "published": 1,
             "exclude-noncanonical": 1,
             "exclude-scope": 2,
             }):

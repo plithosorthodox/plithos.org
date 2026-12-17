@@ -3,9 +3,9 @@
 
 The Yerevan and Armenia Diocese publishes eight active churches in its current
 roster. Later first-party service records establish current worship at the
-Archangel Michael church in Privolnoye and St. George chapel in Gyumri. Two
-other historic buildings remain held because the diocese describes them as
-needing or undergoing restoration.
+Archangel Michael church in Privolnoye, St. George chapel in Gyumri, and the
+restored Saint Nicholas church in Amrakits. Gyumri's historic Epiphany church
+remains held until current worship resumes.
 
     python tools/directory_armenia.py --check
     python tools/directory_armenia.py --write
@@ -216,6 +216,74 @@ ROWS = [
 ]
 
 
+AMRAKITS_AND_VISITOR_REVIEW = {'am-ru-gyumri-archangel-michael': {'seat': 'Gyumri',
+                                    'address': ['Hill of Honor', 'Gyumri, Armenia'],
+                                    'address_source': 'https://gyumri.am/place/chapel-of-archangel-michael/',
+                                    'sources': ['https://armeparchy.org/2026/11/21/prazdnovanie-sobora-arhistratiga-bozhija-mihaila-i-prochih-nebesnyh-sil-besplotnyh-v-hramah-erevansko-armjanskoj-eparhii-2/',
+                                                'https://gyumri.am/place/chapel-of-archangel-michael/',
+                                                'https://armeparchy.org/2026/11/29/hramy-g-gjumri/'],
+                                    'checked': '2026-12-16'},
+ 'am-ru-dimitrov-cyricus-julitta': {'seat': 'Dimitrov',
+                                    'address': ['Dimitrov, H8', 'Армения, Арарат'],
+                                    'address_source': 'https://kirikiylita.cerkov.ru/',
+                                    'languages': ['Church Slavonic'],
+                                    'sources': ['https://armeparchy.org/2024/10/16/hram-svjatyh-muchenikov-kirika-i-iulitty-sela-dimitrov/',
+                                                'https://kirikiylita.cerkov.ru/',
+                                                'https://erevanskoe.blagochin.ru/xramy/'],
+                                    'checked': '2026-12-16'},
+ 'am-ru-privolnoye-archangel-michael': {'seat': 'Privolnoye',
+                                        'address': ['Privolnoye, H34', 'Армения, Лори'],
+                                        'address_source': 'https://mixail.cerkov.ru/',
+                                        'languages': ['Church Slavonic'],
+                                        'sources': ['https://armeparchy.org/2026/01/19/prazdnovanie-svjatogo-bogojavlenija-i-kreshhenija-gospoda-boga-i-spasa-nashego-iisusa-hrista-v-hramah-erevansko-armjanskoj-eparhii-fotoreportazh/',
+                                                    'https://mixail.cerkov.ru/',
+                                                    'https://erevanskoe.blagochin.ru/xramy/'],
+                                        'checked': '2026-12-16'},
+ 'am-ru-vanadzor-nativity-theotokos': {'seat': 'Vanadzor',
+                                       'languages': ['Church Slavonic'],
+                                       'sources': ['https://armeparchy.org/2024/10/16/hram-rozhdestva-presvjatoj-bogorodicy-g-vanadzora/',
+                                                   'https://erevanskoe.blagochin.ru/xramy/',
+                                                   'https://armeparchy.org/category/raspisanie/'],
+                                       'checked': '2026-12-16'},
+ 'am-ru-yerevan-exaltation-cross': {'seat': 'Yerevan',
+                                    'sources': ['https://armeparchy.org/eparhiya/',
+                                                'https://armeparchy.org/2024/10/16/hram-vozdvizhenija-kresta-gospodnja-g-erevana/',
+                                                'https://armeparchy.org/2026/09/27/prestolnyj-prazdnik-v-krestovozdvizhenskom-hrame-erevana-2/'],
+                                    'checked': '2026-12-16'},
+ 'am-ru-yerevan-protection-cathedral': {'seat': 'Yerevan',
+                                        'address': ['ул. Закария Канакерцу (Саркаваги), д. 68',
+                                                    'Республика Армения, 0091, г. Ереван'],
+                                        'address_source': 'https://armeparchy.org/kontakty/',
+                                        'phones': ['+37410281692'],
+                                        'contact_sources': ['https://armeparchy.org/kontakty/'],
+                                        'contact_checked': '2026-12-16',
+                                        'languages': ['Church Slavonic'],
+                                        'sources': ['https://armeparchy.org/kontakty/',
+                                                    'https://armeparchy.org/2026/12/08/pokrovskij-hram-g-erevana/',
+                                                    'https://erevanskoe.blagochin.ru/xramy/'],
+                                        'checked': '2026-12-16'}}
+for _row in ROWS:
+    _row.update(AMRAKITS_AND_VISITOR_REVIEW.get(_row["id"], {}))
+ROWS.extend([{'id': 'am-ru-amrakits-saint-nicholas',
+  'parent': 'ru-yerevan-and-armenia',
+  'kind': 'parish',
+  'rank': 'Church',
+  'name': 'Church of Saint Nicholas the Wonderworker in Amrakits',
+  'local': 'Храм святителя Николая Чудотворца в селе Амракиц',
+  'country': 'AM',
+  'seat': 'Amrakits',
+  'dedication': 'Saint Nicholas the Wonderworker',
+  'address': ['Ամրակից, Լոռի'],
+  'address_source': 'https://armheritage.am/ru/%D0%B2%D0%BE%D0%B7%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8-%D0%B2-%D0%B0%D0%BC%D1%80%D0%B0%D0%BA%D0%B8%D1%86%D0%B5/',
+  'sources': ['https://armeparchy.org/2026/02/26/bogosluzhenie-v-nikolskom-hrame-sela-amrakic/',
+              'https://armeparchy.org/2026/10/20/vizit-pochjotnyh-gostej-v-hram-svjatitelja-nikolaja-v-sele-amrakic/',
+              'https://armheritage.am/ru/%D0%B2%D0%BE%D0%B7%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8-%D0%B2-%D0%B0%D0%BC%D1%80%D0%B0%D0%BA%D0%B8%D1%86%D0%B5/'],
+  'checked': '2026-12-16'}])
+ENGLISH_NAMES['am-ru-amrakits-saint-nicholas'] = 'Church of Saint Nicholas the Wonderworker in Amrakits'
+
+ENGLISH_SEATS = {row["seat"]: row["seat"] for row in ROWS if row.get("seat")}
+
+
 def clean(source):
     row = {key: value for key, value in source.items()
            if value not in (None, "", [])}
@@ -261,8 +329,8 @@ def build():
             raise ValueError("%s lacks its official local identity" % row_id)
         seen.add(row_id)
         rows.append(row)
-    if len(rows) != 10:
-        raise ValueError("Armenia must publish exactly ten current bodies")
+    if len(rows) != 11:
+        raise ValueError("Armenia must publish exactly eleven current bodies")
     if set(ENGLISH_NAMES) != seen - {"ru-yerevan-and-armenia"}:
         raise ValueError("English name coverage differs from Armenia rows")
     return {
@@ -332,7 +400,7 @@ def main():
                 for error in errors:
                     print(error, file=sys.stderr)
                 return 1
-            print("Armenia directory data is current (10 rows)")
+            print("Armenia directory data is current (11 rows)")
         else:
             print(json.dumps(manifest(payloads), ensure_ascii=False,
                              indent=2))

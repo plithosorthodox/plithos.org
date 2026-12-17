@@ -871,5 +871,69 @@
         "decision": "The roster lists an under-construction Holy Archangel Michael church with no actual worship evidence. Kept out of the new physical venue set."
       }
     ]
+  },
+  "banat_pancevo_current_deanery": {
+    "checked": "2026-12-16",
+    "authority": "https://www.eparhijabanatska.rs/parohije/pancevacko-namesnistvo/",
+    "baseline": 94,
+    "additions": 36,
+    "counts": {
+      "Deanery": 1,
+      "Church Community": 10,
+      "Church": 11,
+      "Parish": 14
+    },
+    "notes": [
+      {
+        "location": "Omoljica",
+        "evidence": "The town profile explicitly lists a third parish paired with Ivanovo. The upstream deanery overview says two. Publish the named detailed row, preserving the Ivanovo pairing.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/parohije/pancevacko-namesnistvo/",
+          "https://www.eparhijabanatska.rs/parohije/pancevacko-namesnistvo/omoljica/"
+        ]
+      },
+      {
+        "location": "Glogonj",
+        "evidence": "The profile still has a construction heading. An independent parish feast report from the eparchy confirms liturgy inside this church. Hold the town-owned cemetery chapel pending current canonical services.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/parohije/pancevacko-namesnistvo/glogonj/",
+          "https://www.eparhijabanatska.rs/njegovo-preosvestenstvo-episkop-banatski-nikanor-sluzio-je-svetu-arhijerejsku-liturgiju-u-hramu-svetih-apostola-petra-i-pavla-u-glogonju/",
+          "https://www.dnevnik.rs/vojvodina/izgradena-kapela-u-glogonu-12-08-2019"
+        ]
+      },
+      {
+        "location": "Jabuka",
+        "evidence": "Third-party 2026 completed charity report identifies the active named venue in this Jabuka, supported by the diocesan exact address. The construction subtitle is stale as a guide to active use.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/parohije/pancevacko-namesnistvo/jabuka/",
+          "https://www.srbizasrbe.org/krofne-iz-bloka-na-90-lokacija-u-srbiji-prikupile-100-16979-evra/"
+        ]
+      },
+      {
+        "location": "Pančevo",
+        "evidence": "Named Dormition numbered offices and explicit first Transfiguration parish included. Do not infer remaining numbers from a deanery-wide total. Address 73 Transfiguration comes from the town planning record. Kudeljarski Nasip legal church community and Ohridska access are from city documents; the 2024 diocesan magazine confirms liturgy inside the church.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/parohije/pancevacko-namesnistvo/pancevo/",
+          "https://www.pancevo.rs/sadrzaj/uploads/2022/03/UP-SPCO-Kudeljarski-nasip.pdf#page=29",
+          "https://www.eparhijabanatska.rs/wp-content/uploads/2025/03/BANATSKI-VESNIK-novembar-2024-2.pdf#page=43"
+        ]
+      },
+      {
+        "location": "Dolovo",
+        "evidence": "Hold Prophet Elijah Holy Spring chapel until documented worship is found. The diocese confirms its construction history and location toward Mramorak, but interior completion is unclear. Distinct Romanian jurisdiction elsewhere in the town is outside this packet.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/parohije/pancevacko-namesnistvo/dolovo/"
+        ]
+      },
+      {
+        "location": "Pančevo outlying venues",
+        "evidence": "Scratch follow-up covers St Sava, the Holy Myrrh-Bearing Women community at Strelište, and the Saint George cemetery church; verify place and exact smaller parent before publication. No adding Transfiguration phone from generic directory alone.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/wp-content/uploads/2025/03/BANATSKI-VESNIK-novembar-2024-2.pdf#page=43",
+          "https://www.eparhijabanatska.rs/slava-svetosavskog-hrama-u-pancevu/",
+          "https://www.eparhijabanatska.rs/slava-grobljanskog-svetogeorgijevskog-hrama-u-pancevu/"
+        ]
+      }
+    ]
   }
 }
