@@ -79,5 +79,40 @@
         "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
       ]
     }
-  ]
+  ],
+  "juba_clinic_and_wau_followup": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "observations": {
+      "juba": "The Patriarchate locates the Chapel of Saint Panteleimon in Dr. Linderman's polyclinic. The Italian foreign ministry's current named clinic entry ties Dr. Charles Linderman to MRDC International on Tombura Street and gives Antipas Pharmacy as landmark. Its medical numbers were deliberately not attributed to the chapel. Juba diocese's publicly printed role phone, email and office plot already appear on ax-juba."
+    },
+    "candidates": [
+      {
+        "candidate_id": "ss-ax-wau-prophet-elijah",
+        "parent": "ax-juba",
+        "country": "SS",
+        "name": "Church of the Prophet Elijah in Wau",
+        "status": "hold public worship access; bishop confirms retained named church building",
+        "reason": "The Patriarchate identifies the church by exact dedication and documents the 2015 service. In December 2025 Bishop Konstantinos describes Wau as the diocese's only permanent church, includes a current photo of himself at its entrance, and says its leaking roof needs restoration. This updates the older uncertainty about canonical retention, but does not establish services after 2015 or opening to visitors. The exact street and direct contacts remain unverified.",
+        "sources": [
+          "https://www.patriarchateofalexandria.com/an-orthodox-presence-in-wau-south-sudan-after-32-years/?lang=en",
+          "https://ierapostoles.gr/2025/12/mia-nea-selida-sto-notio-soydan/",
+          "https://www.patriarchateofalexandria.com/istoriki-episkepsi-toy-patriarchi-alexandreias-sto-notio-soydan/"
+        ]
+      },
+      {
+        "candidate_id": "sd-ax-khartoum-annunciation-operational-status",
+        "parent": "ax-nubia",
+        "country": "SD",
+        "name": "Annunciation Cathedral in Khartoum",
+        "status": "retain existing canonical record and operating-status uncertainty",
+        "reason": "The United Nations 2025 report specifically identifies the Greek Orthodox church and moderate damage; recent 2026 December-era reports concern the separate Melkite Annunciation, Anglican buildings or the Coptic Church. No 2026 reopening or service was verified for the Eastern Orthodox cathedral.",
+        "sources": [
+          "https://www.unosat.org/static/unosat_filesystem/4225/CE20231504SDN_UNOSAT_Sudan_CHS_20251210_v1-1.pdf#page=55",
+          "https://www.dabangasudan.org/wp-content/uploads/2026/11/the-church-in-the-militias-line-of-fire-en.pdf#page=21",
+          "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-noyvias/"
+        ]
+      }
+    ]
+  }
 }

@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Current canonical bodies in Morocco and the western Maghreb.
 
-Current competent records establish three churches and two hosted worship sites in Morocco.
-Algeria, Mauritania, and Western Sahara remain territorial scope, historical
-presence, or visiting worship without an exact current organized body.
+Current sources name three churches and two hosted sites in Morocco and an
+embassy chapel in Algeria. Mauritania and Western Sahara are kept in the
+candidate ledger.
 
     python tools/directory_northwest_africa_remaining.py --check
     python tools/directory_northwest_africa_remaining.py --check --check-live
@@ -152,21 +152,35 @@ for _item in ROWS["ru-north-africa"]:
     if _item["id"] == "ma-ru-casablanca-dormition":
         _item["site"] = "https://www.facebook.com/eglise.russe.casa"
 
+ROWS["ax-carthage"].append({'id': 'dz-ax-algiers-holy-trinity-embassy-chapel',
+ 'parent': 'ax-carthage',
+ 'country': 'DZ',
+ 'kind': 'parish',
+ 'rank': 'Chapel',
+ 'name': 'Holy Trinity Chapel at the Greek Embassy in Algiers',
+ 'local': 'Ιερό Παρεκκλήσιο της Αγίας Τριάδος στην Ελληνική Πρεσβεία στο Αλγέρι',
+ 'seat': 'Algiers',
+ 'address': ['Greek Embassy, 60 Boulevard Colonel Bougara', '16030 El Biar, Algiers, Algeria'],
+ 'sources': ['https://www.romfea.gr/patriarxeia-ts/patriarxeio-alexandreias/74371-o-karthagenis-meletios-se-algeria-kai-maroko',
+             'https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-karthagenis/',
+             'https://www.mfa.gr/en/missions/algeria/'],
+ 'checked': '2026-12-16'})
+
 ALL_ROWS = [item for rows in ROWS.values() for item in rows]
 ENGLISH_NAMES = {item["id"]: item["name"] for item in ALL_ROWS}
 ENGLISH_SEATS = {item["seat"]: item["seat"] for item in ALL_ROWS}
-EXPECTED = {"ax-carthage": 1, "ru-north-africa": 4}
-EXPECTED_SUMMARY = {'by_country': {'MA': 5},
- 'by_parent': {'ax-carthage': 1, 'ma-ru-rabat-resurrection': 2, 'ru-north-africa': 2},
- 'by_rank': {'Church': 3, 'Recurring Worship Site': 2},
- 'total': 5,
+EXPECTED = {"ax-carthage": 2, "ru-north-africa": 4}
+EXPECTED_SUMMARY = {'by_country': {'MA': 5, 'DZ': 1},
+ 'by_parent': {'ax-carthage': 2, 'ma-ru-rabat-resurrection': 2, 'ru-north-africa': 2},
+ 'by_rank': {'Church': 3, 'Recurring Worship Site': 2, 'Chapel': 1},
+ 'total': 6,
  'contact_bodies': 3,
  'email_bodies': 3,
  'phone_bodies': 3,
  'public_email_values': 4,
  'public_phone_values': 3,
  'body_owned_sites': 3,
- 'address_bodies': 5}
+ 'address_bodies': 6}
 FORBIDDEN = ("\u2013", "\u2014", "\u2018", "\u2019", "\u201c", "\u201d", "\ufffd")
 LIVE_SOURCES = [RU_ROSTER, RU_COMMUNITY, ORTHODOX_MA,
                 ROCOR_DORMITION, AX_CARTHAGE, AX_MAURITANIA]
@@ -193,8 +207,10 @@ def clean(source):
     if item.get("country") not in COUNTRIES:
         raise ValueError("%s has an unexpected country" % row_id)
     is_outreach = item.get("parent") == "ma-ru-rabat-resurrection"
-    expected_rank = "Recurring Worship Site" if is_outreach else "Church"
-    expected_check = OUTREACH_CHECKED if is_outreach else CHECKED
+    is_embassy_chapel = row_id == "dz-ax-algiers-holy-trinity-embassy-chapel"
+    expected_rank = "Chapel" if is_embassy_chapel else ("Recurring Worship Site" if is_outreach else "Church")
+    listed_contact = not (is_outreach or is_embassy_chapel)
+    expected_check = CHECKED if listed_contact else OUTREACH_CHECKED
     if item.get("kind") != "parish" or item.get("rank") != expected_rank:
         raise ValueError("%s has an unsupported type" % row_id)
     if item.get("checked") != expected_check:
@@ -204,13 +220,13 @@ def clean(source):
             raise ValueError("%s lacks %s" % (row_id, key))
     item["sources"] = bounded_https(item.get("sources"), row_id)
     item["cite"] = list(item["sources"])
-    required_fields = ("address",) if is_outreach else ("address", "emails", "phones")
+    required_fields = ("address", "emails", "phones") if listed_contact else ("address",)
     for key in required_fields:
         if not isinstance(item.get(key), list) or not item[key] or not all(
                 isinstance(value, str) and value.strip()
                 for value in item[key]):
             raise ValueError("%s has invalid %s" % (row_id, key))
-    if not is_outreach:
+    if listed_contact:
         if item.get("contact_checked") != CHECKED:
             raise ValueError("%s lacks a current contact check" % row_id)
         item["contact_sources"] = bounded_https(
@@ -310,9 +326,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("Northwest Africa: 5 current exact bodies in Morocco; Algeria, "
-          "Mauritania, and Western Sahara audited without an additional "
-          "exact current body")
+    print("Northwest Africa: five locations in Morocco and one chapel in Algeria")
     return 0
 
 

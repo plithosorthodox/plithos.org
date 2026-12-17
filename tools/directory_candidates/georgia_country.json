@@ -42,7 +42,8 @@
     "ge-stepantsminda": 12,
     "ge-mtskheta-tbilisi": 51,
     "ge-batumi": 29,
-    "ge-skhalta": 8
+    "ge-skhalta": 8,
+    "ge-chqondidi": 26
   },
   "candidates": [
     {
@@ -4959,5 +4960,145 @@
       ],
       "contacts": "No public church role number, email or own site verified for these venues."
     }
-  ]
+  ],
+  "chqondidi_first_and_second": [
+    {
+      "v": 1,
+      "status": "verified-venue-candidates",
+      "checked": "2026-12-16",
+      "authority": "Georgian Orthodox Church, Eparchy of Chqondidi",
+      "scope": "Initial Martvili and Abasha worship venue coverage. The Eparchy parent is already present on the branch. A September 2026 patriarchal event identifies current clergy assignments, and the June and July diocesan itinerary and completed services identify current worship settings. Reconcile independent municipal and public place sources.",
+      "released": [
+        "ge-chqondidi-martvili-dormition-cathedral",
+        "ge-chqondidi-abasha-nativity-theotokos-cathedral",
+        "ge-chqondidi-sujuna-saint-george",
+        "ge-chqondidi-bandza-dormition",
+        "ge-chqondidi-salkhino-nativity-theotokos-monastery",
+        "ge-chqondidi-lekhaindravo-saint-nino",
+        "ge-chqondidi-najakhavo-archangels",
+        "ge-chqondidi-vedidkari-archangels",
+        "ge-chqondidi-saeliao-entry-theotokos-convent",
+        "ge-chqondidi-tamakoni-raising-lazarus",
+        "ge-chqondidi-tamakoni-ascension",
+        "ge-chqondidi-martvili-saint-andrew-monastery",
+        "ge-chqondidi-didi-chqoni-saint-nicholas",
+        "ge-chqondidi-kvatana-archangels",
+        "ge-chqondidi-onoghia-saint-john-baptist",
+        "ge-chqondidi-tsachkhuru-archangels"
+      ],
+      "notes": [
+        {
+          "place": "Martvili cathedral and nearby Saint Andrew monastery",
+          "note": "The contemporary Patriarchate service identifies the cathedral within the walled complex. A separate officiant is named at Saint Andrew in the primary 2026 roster and both monastery and cathedral have separate buildings documented in the architectural account. Keep the former residence as an address landmark only where verified."
+        },
+        {
+          "place": "Abasha Cathedral",
+          "note": "The municipal sources identify the cathedral by dedication, current episcopal Liturgy, and the public location near the shrine on Tavisupleba Street. No private number or municipal role contact imported."
+        },
+        {
+          "place": "Salkhino and Tsachkhuru",
+          "note": "The 2026 primary record and court siting establish Nativity Monastery at the Dadiani palace grounds. The 2026 episcopal celebration at Tsachkhuru is a distinct Archangels site by Salkhino with separate location, dedication and priest. Avoid inherited ambiguity between historic Dormition references and the current Nativity title."
+        },
+        {
+          "place": "Tamakoni",
+          "note": "The 2026 primary roster assigns the Ascension rector and 2024 visual record identifies its own church. A diocesan Liturgy and newer municipal access-road statements verify the distinct Lazarus church; conflicting neighborhood transliterations in the two government documents were left out."
+        },
+        {
+          "place": "Sujuna",
+          "note": "Contemporary affiliation and working clergy are verified. A historical convent in the grounds may have a distinct community, but this packet records the visitor-facing church only."
+        },
+        {
+          "place": "Najakhavo and Saeliao",
+          "note": "Actual 2026 diocesan Liturgy establishes Najakhavo Archangels. The Saeliao convent hosts a service at Saint Nino Chapel in the 2026 itinerary. Use the older canonical and current venue source for the separate dedication of the convent itself. No extra chapel row yet."
+        }
+      ],
+      "held": [
+        {
+          "place": "Martvili Saint Nino Convent",
+          "reason": "Historic living convent confirmed. Check current officeholder and visitor location with independent recent evidence before adding separately."
+        },
+        {
+          "place": "Najakhavo Saint Barbara",
+          "reason": "Historical named church distinct from Holy Archangels. New itinerary confirms Archangels only. Current independent worship evidence still required for Saint Barbara."
+        },
+        {
+          "place": "Sujuna Saint George Convent",
+          "reason": "Historic report documents a convent established beside the parish church. Verify current resident community and independent visitor place before adding a second row."
+        },
+        {
+          "place": "Mukhurcha Saint Theodore",
+          "reason": "The 2026 diocesan itinerary expressly reports an under-construction church, with a scheduled prayer service but no completed consecration or ongoing public ministry."
+        },
+        {
+          "place": "Contacts and boundaries",
+          "reason": "The current bishop's verified Tsageri office phone applies to the other Eparchy. No Chqondidi office or individual venue phone, email or own site met the independent public role standard."
+        }
+      ],
+      "contacts": "No new public church or office phone, email or own site verified in this packet."
+    },
+    {
+      "checked": "2026-12-16",
+      "scope": "Chqondidi Eparchy (Martvili and Abasha municipalities), second packet",
+      "authority": [
+        "https://sazu.ge/posts/post/3110",
+        "https://patriarchate.ge/news/1315"
+      ],
+      "covered": [
+        "ge-chqondidi-salkhino-saint-george",
+        "ge-chqondidi-taleri-archangels",
+        "ge-chqondidi-matskhovriskari-nativity-christ",
+        "ge-chqondidi-abedati-saints-joachim-anna",
+        "ge-chqondidi-dzveli-abasha-saint-george",
+        "ge-chqondidi-ontofo-saint-barbara",
+        "ge-chqondidi-balda-dormition-monastery",
+        "ge-chqondidi-abedati-dormition-monastery",
+        "ge-chqondidi-alerti-saint-george-monastery",
+        "ge-chqondidi-sefieti-archangels"
+      ],
+      "evidence_notes": [
+        "25 September 2026 Patriarchate citation lists the current rectors for the first seven churches and the superiors of the Abedati and Alerti monasteries. The cited appearances by clergy in the same article from the separately governed Tsageri and Lentekhi Eparchy do not enter this packet.",
+        "The Georgian Gazette names both Taleri administrative unit and Taleri village properly, consistent with the rector's appointment described as Taleri village. Salkhino parish and Salkhino Nativity monastery are distinct services and the municipality lists Saint George and Tsachkhuru independently.",
+        "Abedati's Joachim and Anna parish and Dormition monastery both appear as separately assigned bodies in the current official awards citation, with different rectors and venues in the corroborating sources.",
+        "Balda's present priest assignment and two venue sources support the monastery-church as one listing in Meore Balda. The other map marker with a generic Mother of God name has no corroborated current parish.",
+        "Sefieti combines church press confirming restoration of services with state public television's 2023 report verifying completion of full rehabilitation and the existing building, plus the Patriarchate's eparchy overview.",
+        "Tsachkhuru keeps its stable row from the first packet. Precise municipal corroboration and public visitor source identify Tsachkhuru village of Salkhino community. Older and visitor sources describe a functioning monastery at the same church, so no second row was made. A classification change can be made to this stable row if desired.",
+        "No venue specific own website or public role email or telephone was independently established."
+      ],
+      "hold": [
+        {
+          "label": "Faki Dormition",
+          "reason": "Lentekhi municipality and separate Tsageri and Lentekhi Eparchy despite shared bishop",
+          "url": "https://mematiane.ge/church.php?id=1569"
+        },
+        {
+          "label": "Kvaity Saint Tamar in Martvili",
+          "reason": "Regional authority's 2025 road reference provides exact church landmark. Clergy assignment or worship reconfirmation still needed.",
+          "url": "https://szs.gov.ge/geo/news/show/10/3601"
+        },
+        {
+          "label": "Tkviri Saviour Church",
+          "reason": "Structure and village confirmed. Current service and responsible Orthodox body still to verify.",
+          "url": "https://abasha.gov.ge/?page_id=8447"
+        },
+        {
+          "label": "Jolevi Saint George Church",
+          "reason": "Historical register confirms identity, no evidence of present worship found yet.",
+          "url": "https://mematiane.ge/eparchy.php?id=2"
+        },
+        {
+          "label": "Sujuna Saint George Convent",
+          "reason": "Saint George parish confirmed and present in first packet. No current independent venue yet."
+        }
+      ]
+    }
+  ],
+  "chqondidi_sujuna_convent_identity": {
+    "checked": "2026-12-16",
+    "worship_site_id": "ge-chqondidi-sujuna-saint-george",
+    "notes": "The convent is active on the church grounds. No separately located worship building or entrance was verified.",
+    "sources": [
+      "https://mzk.ge/ge/news/90311-noriodan-sujunis-tsminda-giorgis-dedata-monastramde-msvleloba-gaimarta.html",
+      "https://mematiane.ge/church.php?id=1398"
+    ]
+  }
 }

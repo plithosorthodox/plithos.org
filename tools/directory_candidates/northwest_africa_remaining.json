@@ -10,36 +10,39 @@
   "method": "Current official patriarchal, exarchal, community, and diocesan records controlled publication. Search engines and maps were used only to discover competent first-party sources. An exact current organized worship body was retained. Territorial scope, visiting services, historical churches, cemetery chapels, and unnamed communities were not converted into rows.",
   "published_summary": {
     "by_country": {
-      "MA": 5
+      "MA": 5,
+      "DZ": 1
     },
     "by_parent": {
-      "ax-carthage": 1,
+      "ax-carthage": 2,
       "ma-ru-rabat-resurrection": 2,
       "ru-north-africa": 2
     },
     "by_rank": {
       "Church": 3,
-      "Recurring Worship Site": 2
+      "Recurring Worship Site": 2,
+      "Chapel": 1
     },
-    "total": 5,
+    "total": 6,
     "contact_bodies": 3,
     "email_bodies": 3,
     "phone_bodies": 3,
     "public_email_values": 4,
     "public_phone_values": 3,
     "body_owned_sites": 3,
-    "address_bodies": 5
+    "address_bodies": 6
   },
   "candidates": [
     {
       "candidate_id": "ma-ru-agadir-marrakesh-services",
       "country": "MA",
       "name": "Russian Orthodox services in Agadir and Marrakesh",
-      "status": "hold - current visiting worship without a separately organized body",
-      "reason": "The current community schedule marks occasional services in Agadir and Marrakesh, while the same site describes two churches and one living community. A service location is not assigned an invented parish or mission identity.",
+      "status": "published as two recurring sites of the Rabat parish",
+      "reason": "The parish identifies both host churches. Official 2025 and 2026 records corroborate services, and the host diocese publishes the venues and addresses.",
       "sources": [
-        "https://orthodox.ma/raspisanie/",
-        "https://orthodox.ma/"
+        "https://t.me/orthodoxma/1562?embed=1",
+        "https://exarchate-africa.ru/novosti/pashalnye-bogosluzheniya-soversheny-v-marrakeshe-i-agadire-korolevstvo-marokko/",
+        "https://dioceserabat.org/les-paroisses/"
       ]
     },
     {
@@ -214,5 +217,40 @@
         ]
       }
     ]
+  },
+  "algiers_current_holy_trinity_chapel": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "observations": {
+      "ci_zorofla": {
+        "basis": "The Patriarchate reports the newly opened Patriarchal Dormition Church in the Bouaflé and Sinfra areas of Marahoué and 25 baptisms. Côte d'Ivoire national press agency identifies the named Zorofla site and its separate report confirms the relevant Zorofla settlement on the Bouaflé-Sinfra road. A geographically distinct village with same name in Kanzra/Zuénoula is not this church. This is different from the established Brofodoume Dormition parish and the existing Sinfra Saint John Chrysostom church. The term Patriarchal Church is reported, while diocesan attachment is supplied by the incumbent Metropolis's published remit and the national vicar's involvement. No dedicated public phone, email, site or hours was found.",
+        "sources": [
+          "https://www.patriarchateofalexandria.com/neoi-dromoi-pisteos-stin-akti-elefantostoy/",
+          "https://www.aip.ci/cote-divoire-aip-visite-pastorale-le-patriarche-theodoros-ii-rend-hommage-a-felix-houphouet-boigny/",
+          "https://www.aip.ci/cote-divoire-aip-cent-jeunes-de-la-marahoue-outilles-au-leadership/",
+          "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-akkras/",
+          "https://scoop-afrique.com/articles/theodoros-ii-cote-d-ivoire-yamoussoukro-marahoue",
+          "https://cei.ci/wp-content/uploads/2023/06/Decret_2010-233-du_23_Aout_2010.pdf#page=75"
+        ]
+      },
+      "ci_cathedral": {
+        "basis": "The Patriarchate reports actual December 13 consecration and names Cocody-Angré, matching independent 2026 reporting and the older religious congregation reference. The established row already has the same cathedral title and mapped parent. A historic parish directory has an outdated eight-digit phone and cites a Facebook page now behind login; it also lists a priest role email without current institutional corroboration. None of these direct-contact leads is included.",
+        "sources": [
+          "https://www.patriarchateofalexandria.com/enas-ypoyrgos-diakonos-tis-ekklisias/?print=print",
+          "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-akkras/",
+          "https://elitsy.ru/parish/25972/detail/"
+        ]
+      },
+      "dz_chapel": {
+        "basis": "The governing Metropolitan of Carthage celebrated liturgy for local Orthodox faithful at the Holy Trinity Chapel in the Greek embassy in January 2026. Two earlier reports confirm its exact identity and use by invited residents. The Greek MFA prints the embassy address, which is included as the host. No public access rules, regular weekly schedule, direct church contacts or standalone church website were found. The named chapel and jurisdiction are publishable even if the parent elects to omit the embassy street for visitor-access reasons.",
+        "sources": [
+          "https://www.romfea.gr/patriarxeia-ts/patriarxeio-alexandreias/74371-o-karthagenis-meletios-se-algeria-kai-maroko",
+          "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-karthagenis/",
+          "https://www.mfa.gr/en/missions/algeria/",
+          "https://www.romfea.gr/patriarxeia-ts/patriarxeio-alexandreias/50131-poimantiki-episkepsi-mitropolitou-karthagenis-stin-algeria-foto",
+          "https://www.romfea.gr/patriarxeia-ts/patriarxeio-alexandreias/20042-poimantiki-episkepsi-mitropolitou-karthagenis-stin-algeria-foto"
+        ]
+      }
+    }
   }
 }

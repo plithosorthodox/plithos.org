@@ -96,6 +96,19 @@ ROWS = {
     ],
 }
 
+VENUE_REVIEW = {'er-ax-asmara-annunciation-theotokos': {'address': ['Selam Street', 'Asmara, Eritrea'],
+                                         'sources': ['https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-axomis/',
+                                                     'https://orthodoxtimes.com/the-greek-orthodox-church-of-eritrea-rose-from-the-ashes/',
+                                                     'https://whc.unesco.org/document/155767#page=63'],
+                                         'checked': '2026-12-16'},
+ 'er-ax-keren-john-baptist': {'address': ['Near the large mosque', 'Keren, Eritrea'],
+                              'sources': ['https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-axomis/',
+                                          'https://orthodoxtimes.com/divine-liturgy-after-40-years-in-keren-eritrea/',
+                                          'https://shabait.com/amp/2019/01/22/keren-home-of-art-deco-buildings-part-ii/'],
+                              'checked': '2026-12-16'}}
+for _row in ROWS["ax-aksum"]:
+    _row.update(VENUE_REVIEW[_row["id"]])
+
 ALL_ROWS = [row for rows in ROWS.values() for row in rows]
 ENGLISH_NAMES = {row["id"]: row["name"] for row in ALL_ROWS}
 ENGLISH_SEATS = {row["seat"]: row["seat"] for row in ALL_ROWS}
@@ -134,7 +147,7 @@ def clean(source):
     row = {key: value for key, value in source.items()
            if value not in (None, "", [])}
     row_id = row.get("id")
-    if row.get("checked") != CHECKED:
+    if row.get("checked") != VENUE_REVIEW.get(row_id, {}).get("checked", CHECKED):
         raise ValueError("%s has the wrong checked date" % row_id)
     if not row_id or not re.fullmatch(r"[a-z0-9-]+", row_id):
         raise ValueError("%s is not a stable ASCII id" % row_id)

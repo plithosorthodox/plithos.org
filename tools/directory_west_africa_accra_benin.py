@@ -269,24 +269,43 @@ ROWS = {
     ],
 }
 
+ROWS["ax-accra"].append({'id': 'ci-ax-zorofla-dormition-theotokos',
+ 'parent': 'ax-accra',
+ 'country': 'CI',
+ 'kind': 'parish',
+ 'rank': 'Patriarchal Church',
+ 'name': 'Patriarchal Church of the Dormition of the Theotokos in Zorofla',
+ 'local': 'Église patriarcale de la Dormition de la Mère de Dieu de Zorofla',
+ 'seat': 'Zorofla',
+ 'address': ['Zorofla, on the Bouaflé-Sinfra road', "Marahoué, Côte d'Ivoire"],
+ 'sources': ['https://www.patriarchateofalexandria.com/neoi-dromoi-pisteos-stin-akti-elefantostoy/',
+             'https://www.aip.ci/cote-divoire-aip-visite-pastorale-le-patriarche-theodoros-ii-rend-hommage-a-felix-houphouet-boigny/',
+             'https://www.aip.ci/cote-divoire-aip-cent-jeunes-de-la-marahoue-outilles-au-leadership/'],
+ 'checked': '2026-12-16'})
+for _row in ROWS["ax-accra"]:
+    if _row["id"] == "ci-ax-abidjan-resurrection-cathedral":
+        _row.update({'address': ['Cocody-Angré', "Abidjan, Côte d'Ivoire"],
+         'sources': ['https://www.patriarchateofalexandria.com/enas-ypoyrgos-diakonos-tis-ekklisias/?print=print',
+                     'https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-akkras/',
+                     'https://orthodoxtimes.com/the-patriarch-of-alexandria-consecrated-the-church-of-the-resurrection-of-christ-in-abidjan/'],
+         'checked': '2026-12-16'})
+
 ALL_ROWS = [item for rows in ROWS.values() for item in rows]
 ENGLISH_NAMES = {item["id"]: item["name"] for item in ALL_ROWS}
 ENGLISH_SEATS = {item["seat"]: item["seat"] for item in ALL_ROWS}
-EXPECTED = {"ax-accra": 13, "ax-benin": 4, "ru-north-africa": 3}
-EXPECTED_SUMMARY = {
-    "by_country": {"BF": 1, "CI": 14, "TG": 5},
-    "by_parent": {"ax-accra": 13, "ax-benin": 4, "ru-north-africa": 3},
-    "by_rank": {"Cathedral": 1, "Parish": 8, "Parish or Chapel": 11},
-    "total": 20,
-    "contact_bodies": 20,
-    "email_bodies": 20,
-    "phone_bodies": 17,
-    "public_email_values": 20,
-    "public_phone_values": 30,
-    "body_owned_sites": 0,
-    "address_bodies": 20,
-}
-ALLOWED_RANKS = {"Cathedral", "Parish", "Parish or Chapel"}
+EXPECTED = {"ax-accra": 14, "ax-benin": 4, "ru-north-africa": 3}
+EXPECTED_SUMMARY = {'by_country': {'BF': 1, 'CI': 15, 'TG': 5},
+ 'by_parent': {'ax-accra': 14, 'ax-benin': 4, 'ru-north-africa': 3},
+ 'by_rank': {'Cathedral': 1, 'Parish': 8, 'Parish or Chapel': 11, 'Patriarchal Church': 1},
+ 'total': 21,
+ 'contact_bodies': 20,
+ 'email_bodies': 20,
+ 'phone_bodies': 17,
+ 'public_email_values': 20,
+ 'public_phone_values': 30,
+ 'body_owned_sites': 0,
+ 'address_bodies': 21}
+ALLOWED_RANKS = {"Cathedral", "Parish", "Parish or Chapel", "Patriarchal Church"}
 FORBIDDEN = ("\u2013", "\u2014", "\u2018", "\u2019", "\u201c", "\u201d", "\ufffd")
 
 
@@ -306,7 +325,9 @@ def clean(source):
     item = {key: value for key, value in source.items()
             if value not in (None, "", [])}
     row_id = item.get("id")
-    if item.get("checked") != CHECKED:
+    recent_rows = {"ci-ax-zorofla-dormition-theotokos", "ci-ax-abidjan-resurrection-cathedral"}
+    expected_check = "2026-12-16" if row_id in recent_rows else CHECKED
+    if item.get("checked") != expected_check:
         raise ValueError("%s has the wrong checked date" % row_id)
     if not row_id or not re.fullmatch(r"[a-z0-9-]+", row_id):
         raise ValueError("%s is not a stable ASCII id" % row_id)
@@ -462,7 +483,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("West Africa Accra and Benin: 20 current exact bodies in Togo, "
+    print("West Africa Accra and Benin: 21 current exact bodies in Togo, "
           "Burkina Faso, and Ivory Coast; Mali audited without an exact "
           "current body")
     if args.check_live:

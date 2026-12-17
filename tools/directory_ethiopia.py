@@ -58,8 +58,23 @@ ROWS = {
         },
     ],
 }
-EXPECTED = {"ax-aksum": 1}
-EXPECTED_TOTAL = 1
+ROWS["ru-north-africa"] = [{'id': 'et-ru-addis-ababa-russian-house',
+  'parent': 'ru-north-africa',
+  'country': 'ET',
+  'kind': 'parish',
+  'rank': 'Recurring Worship Site',
+  'name': 'Russian Orthodox Worship Site at the Russian House in Addis Ababa',
+  'local': 'Православные богослужения в Русском доме в Аддис-Абебе',
+  'seat': 'Addis Ababa',
+  'address': ['Russian Centre for Science and Culture (The Pushkin Center)', 'Piassa, Arada, Building 900', 'Addis Ababa, Ethiopia'],
+  'emails': ['ethiopia@rs.gov.ru'],
+  'contact_sources': ['https://exarchate-africa.ru/novosti/v-russkom-dome-v-stolicze-efiopii-budut-regulyarno-sluzhit-obedniczu/'],
+  'contact_checked': '2026-12-16',
+  'sources': ['https://mospat.ru/en/news/94557/', 'https://mospat.ru/ru/news/94359/', 'https://t.me/s/RCSCEthiopia?before=2069'],
+  'checked': '2026-12-16'}]
+
+EXPECTED = {"ax-aksum": 1, "ru-north-africa": 1}
+EXPECTED_TOTAL = 2
 ENGLISH_NAMES = {
     row["id"]: row["name"]
     for rows in ROWS.values()
@@ -126,7 +141,7 @@ def build():
             "rows": rows,
         }
     if total != EXPECTED_TOTAL:
-        raise ValueError("Ethiopia must publish exactly %d row" %
+        raise ValueError("Ethiopia must publish exactly %d rows" %
                          EXPECTED_TOTAL)
     if set(ENGLISH_NAMES) != seen - set(ROWS):
         raise ValueError("Ethiopia English name map is out of sync")
@@ -147,7 +162,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("Ethiopia: 1 current body under the Patriarchate of Alexandria")
+    print("Ethiopia: 2 current worship sites under 2 jurisdictions")
     return 0
 
 

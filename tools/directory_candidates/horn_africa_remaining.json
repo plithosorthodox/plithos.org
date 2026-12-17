@@ -138,5 +138,30 @@
         "https://portal.eotc.et/en/home"
       ]
     }
-  ]
+  ],
+  "eritrea_asmara_and_keren_addresses": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "observations": {
+      "er_asmara": {
+        "basis": "The Eritrean nomination dossier submitted to UNESCO lists the historic Greek Orthodox church at Selam Street, originally Via Piemonte, in the mixed quarter south of the market. The Aksum report gives the current community church's Annunciation dedication and explicitly identifies one Greek church in Asmara and one in Keren. Some sources call the same site Saint George; no separate premises or parish is established. No visit schedule or separate direct church contact was found.",
+        "sources": [
+          "https://whc.unesco.org/document/155767#page=63",
+          "https://orthodoxtimes.com/the-greek-orthodox-church-of-eritrea-rose-from-the-ashes/",
+          "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-axomis/",
+          "https://en.wikipedia.org/wiki/St._George_Greek_Orthodox_Church,_Asmara"
+        ]
+      },
+      "er_keren": {
+        "basis": "Eritrea's Ministry of Information places the Greek Orthodox church near the city's large mosque and associates the site with the commemoration of Saint John. The Aksum report supplies the current exact dedication and confirms 2023 liturgy after a long interruption. Its published address/date remain a landmark and no current schedule is asserted. The Ministry's newer summary uses Saint Michael without documenting a second Eastern Orthodox site; the Aksum dedication continues to control.",
+        "sources": [
+          "https://shabait.com/amp/2019/01/22/keren-home-of-art-deco-buildings-part-ii/",
+          "https://orthodoxtimes.com/divine-liturgy-after-40-years-in-keren-eritrea/",
+          "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-axomis/",
+          "https://shabait.com/2025/01/20/keren-a-testament-to-eritrean-architectural-heritage/"
+        ]
+      },
+      "contacts": "The current Aksum metropolitan office email and phones on existing Eritrean rows belong to the shared metropolitan authority. Separate on-site public parish contacts did not surface; no change to previously published role contact information is proposed."
+    }
+  }
 }

@@ -5,7 +5,8 @@
   "method": "Current official Alexandrian and Russian records were reconciled with search and map discovery. The Ethiopian Orthodox Tewahedo Church is outside the Eastern Orthodox communion and is not part of this directory. Search engines and map services were used only to discover possible bodies and addresses.",
   "published_summary": {
     "ax-aksum": 1,
-    "worship_bodies": 1
+    "ru-north-africa": 1,
+    "worship_bodies": 2
   },
   "candidates": [
     {
@@ -25,12 +26,12 @@
       "parent": "ru-north-africa",
       "country": "ET",
       "name": "Russian Orthodox worship group at the Russian House in Addis Ababa",
-      "status": "hold until the diocese adds a current parish or community to its roster",
-      "reason": "The Exarchate called the gathering a Russian parish in 2024, but its current diocesan roster says its parishes are in ten countries and does not include Ethiopia. A 2026 Moscow record describes regular lay services in a prayer room rather than a current constituted parish.",
+      "status": "published as a recurring worship site",
+      "reason": "Moscow reported services and a baptism at the exact venue in September 2026. The separate institutional question about a diocese roster entry remains open.",
       "sources": [
-        "https://exarchate-africa.ru/en/news/on-the-feast-of-the-exaltation-of-the-cross-a-divine-liturgy-was-held-at-the-russian-parish-in-addis-ababa/",
-        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
-        "https://mospat.ru/ru/news/94359/"
+        "https://mospat.ru/en/news/94557/",
+        "https://mospat.ru/ru/news/94359/",
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
       ]
     }
   ],
@@ -51,5 +52,47 @@
         "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
       ]
     }
-  ]
+  ],
+  "russian_house_current_worship": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "observations": {
+      "basis": "September 22, 2026 DECR reporting calls the gathering a Russian parish and documents clerical worship and a baptism at the Russian Centre for Science and Culture. The June/July 2026 DECR record describes regular worship in the exact hosted prayer room. The North African Diocese's main active-parish roster has not added Ethiopia, so the public row uses the narrower Recurring Worship Site rank. The exarchate explicitly invites public attendance and tells people to use this email for joint prayer. The address is published on the host's public Telegram for a 2026 event; no host commercial number or site is attributed to the worship room.",
+      "sources": [
+        "https://mospat.ru/en/news/94557/",
+        "https://exarchate-africa.ru/novosti/v-russkom-dome-v-stolicze-efiopii-budut-regulyarno-sluzhit-obedniczu/",
+        "https://mospat.ru/ru/news/94359/",
+        "https://t.me/s/RCSCEthiopia?before=2069",
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
+      ]
+    },
+    "candidates": [
+      {
+        "candidate_id": "et-ax-dire-dawa-holy-trinity",
+        "parent": "ax-aksum",
+        "country": "ET",
+        "name": "Holy Trinity Greek Orthodox Church in Dire Dawa",
+        "status": "verified historic recurrence and retained site, hold current public access",
+        "reason": "The contemporary 2026 local city report confirms the old Greek community church building still stands. The Greek State Education office records a 2023 doxology at the exact church and the diocese reports liturgy in 2019 and 2021. The apparently recent PDF is a refreshed archive of the 2019 account. A 2026 Greek/Ethiopian source confirming current schedules or clergy service was not found.",
+        "sources": [
+          "https://www.ethiopiaobserver.com/2026/06/28/dire-dawa-echoes-of-the-railway-age/",
+          "https://www.ekklisiaonline.gr/nea/i-m-axomis-pote-apo-to-chreos-mi-kinountes/",
+          "https://orthodoxtimes.com/bells-rings-in-holy-trinity-church-in-eastern-ethiopia/"
+        ]
+      },
+      {
+        "candidate_id": "dj-ax-djibouti-constantine-helen",
+        "parent": "ax-aksum",
+        "country": "DJ",
+        "name": "Church of Saints Constantine and Helen in Djibouti",
+        "status": "retain hold on current bishop and worship schedule",
+        "reason": "The Aksum Metropolitan's 2021 reopening service and his 2023 official statement identify the exact church. The latest patriarchal profile describes Aksum under Ethiopia and Eritrea and does not name Djibouti. A present parish assignment or evidence of a new bishop was not identified.",
+        "sources": [
+          "https://www.orthodoxianewsagency.gr/patriarxeia/patriarxio_aleksandrias/xtypise-i-kampana-sto-akro-tis-anatolikis-afrikis/?amp=1",
+          "https://orthodoxtimes.com/the-president-of-the-greek-community-of-djibouti-fell-asleep-in-the-lord/",
+          "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-aksum/?lang=en"
+        ]
+      }
+    ]
+  }
 }

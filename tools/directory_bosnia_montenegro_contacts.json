@@ -1819,7 +1819,8 @@
       "https://www.mitropolijadabrobosanska.org/vijest3383.html",
       "https://www.mitropolijadabrobosanska.org/vijest1231.html"
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "parent": "ba-sr-db-mokro-church-municipality"
   },
   "ba-sr-db-monastery-manastir-sv-oca-nikolaja-dobrunska-rijeka": {
     "seat": "Dobrunska Rijeka, Višegrad",
@@ -1959,7 +1960,8 @@
       "https://www.mitropolijadabrobosanska.org/vijest3185.html",
       "https://katera.news/lat/raspored-bozicnih-bogosluzenja-u-hramovima-u-istocnom-sarajevu-i-sarajevu-4"
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "parent": "ba-sr-db-vojkovici-church-municipality"
   },
   "ba-sr-db-zlijebac-protection-theotokos": {
     "sources": [
@@ -18712,5 +18714,82 @@
       "https://www.svetivasilije-is.org/pages/kontakt"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-db-sokolac-prophet-elijah-cathedral": {
+    "parent": "ba-sr-db-sokolac-church-municipality"
+  },
+  "ba-sr-db-sokolovici-sokolac-saint-george": {
+    "parent": "ba-sr-db-sokolac-church-municipality"
+  },
+  "ba-sr-db-han-stjenice-all-saints": {
+    "parent": "ba-sr-db-sokolac-church-municipality"
+  },
+  "ba-sr-db-sokolac-saint-paraskeva": {
+    "parent": "ba-sr-db-sokolac-church-municipality"
+  },
+  "ba-sr-db-pale-archangel-gabriel-cathedral": {
+    "parent": "ba-sr-db-pale-church-municipality"
+  },
+  "ba-sr-db-pale-dormition-theotokos-cathedral": {
+    "parent": "ba-sr-db-pale-church-municipality"
+  },
+  "ba-sr-db-luke-trebevic-prophet-elijah": {
+    "parent": "ba-sr-db-pale-church-municipality"
+  },
+  "ba-sr-db-praca-peter-and-paul": {
+    "parent": "ba-sr-db-praca-church-municipality"
+  },
+  "ba-sr-db-podgrab-ascension": {
+    "parent": "ba-sr-db-praca-church-municipality"
+  },
+  "ba-sr-db-vucija-luka-saint-panteleimon": {
+    "parent": "ba-sr-db-hresa-parish",
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/vijest2552.html",
+      "https://www.mitropolijadabrobosanska.org/vijest2620.html",
+      "https://www.mitropolijadabrobosanska.org/vijest3090.html"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-db-sarajevo-nativity-theotokos-cathedral": {
+    "parent": "ba-sr-db-sarajevo-cathedral-church-municipality"
+  },
+  "ba-sr-db-sarajevo-old-archangels-church": {
+    "parent": "ba-sr-db-sarajevo-old-church-church-municipality"
+  },
+  "ba-sr-db-pofalici-transfiguration": {
+    "parent": "ba-sr-db-dolac-novo-sarajevo-church-municipality",
+    "phones": [
+      "+387 33 664 505",
+      "+387 61 189 744"
+    ],
+    "contact_sources": [
+      "https://preobrazenskacrkva-sarajevo.com/kontaktcir.html"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-db-miljevici-saint-george": {
+    "parent": "ba-sr-db-istocno-novo-sarajevo-church-municipality"
+  },
+  "ba-sr-db-kijevo-prophet-elijah": {
+    "parent": "ba-sr-db-vojkovici-church-municipality"
+  },
+  "ba-sr-db-blazuj-saint-sava": {
+    "parent": "ba-sr-db-blazuj-church-municipality"
+  },
+  "ba-sr-db-pazaric-peter-and-paul": {
+    "parent": "ba-sr-db-pazaric-church-municipality"
+  },
+  "ba-sr-db-hadzici-nativity-theotokos": {
+    "parent": "ba-sr-db-pazaric-church-municipality"
+  },
+  "ba-sr-db-reljevo-saint-nicholas": {
+    "parent": "ba-sr-db-reljevo-church-municipality"
+  },
+  "ba-sr-db-ilijas-prophet-elijah": {
+    "parent": "ba-sr-db-ilijas-church-municipality"
+  },
+  "ba-sr-db-nisici-peter-and-paul": {
+    "parent": "ba-sr-db-nisici-church-municipality"
   }
 }

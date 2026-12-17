@@ -52,6 +52,12 @@ ROWS = {
     ],
 }
 
+ROWS["ax-juba"][0].update({'address': ["Dr. Charles Linderman's polyclinic (MRDC International)", 'Tombura Street, near Antipas Pharmacy', 'Juba, South Sudan'],
+ 'sources': ['https://www.patriarchateofalexandria.com/istoriki-episkepsi-toy-patriarchi-alexandreias-sto-notio-soydan/',
+             'https://www.patriarchateofalexandria.com/proti-patriarchiki-theia-leitoyrgia-sto-notio-soydan/',
+             'https://www.viaggiaresicuri.it/schede_paese/pdf/SSD.pdf#page=3'],
+ 'checked': '2026-12-16'})
+
 EXPECTED = {"ax-juba": 1}
 ENGLISH_NAMES = {
     row["id"]: row["name"]

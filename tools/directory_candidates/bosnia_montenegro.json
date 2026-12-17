@@ -9960,5 +9960,278 @@
     "address_policy": "Remove the First Lukavica row's Kotorac office address copied in the preceding packet. `address:null` represents absence; the field can be removed.",
     "scope": "Kotorac Municipality, Kotorac and Dobrinja parishes, and both chapels retain their existing assignments. No dedicated street address established for Lukavica contact office. The Christ the Saviour Cathedral building remains under construction in the 2026 public tender.",
     "would_verify": "A 2026 service was announced on cathedral foundations. A worship-site row would require evidence of recurring services at the construction location and should remain distinct from the completed cathedral."
-  }
+  },
+  "dabar_sarajevo_sokolac_pale_followup": [
+    {
+      "v": 1,
+      "checked": "2026-12-16",
+      "branch": "Sokolac-Pale Deanery, Metropolitanate of Dabar-Bosna",
+      "authorities": [
+        {
+          "id": "ba-sr-db-sokolac-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/sokolac.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3228.html",
+            "https://www.mitropolijadabrobosanska.org/hramovi.html"
+          ],
+          "children": [
+            "ba-sr-db-sokolac-prophet-elijah-cathedral",
+            "ba-sr-db-sokolovici-sokolac-saint-george",
+            "ba-sr-db-han-stjenice-all-saints",
+            "ba-sr-db-sokolac-saint-paraskeva"
+          ]
+        },
+        {
+          "id": "ba-sr-db-pale-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/pale.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3346.html",
+            "https://www.mitropolijadabrobosanska.org/hramovi.html"
+          ],
+          "children": [
+            "ba-sr-db-pale-archangel-gabriel-cathedral",
+            "ba-sr-db-pale-dormition-theotokos-cathedral",
+            "ba-sr-db-luke-trebevic-prophet-elijah"
+          ]
+        },
+        {
+          "id": "ba-sr-db-mokro-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/mokro.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3383.html",
+            "https://www.mitropolijadabrobosanska.org/hramovi.html"
+          ],
+          "children": [
+            "ba-sr-db-mokro-dormition-theotokos"
+          ]
+        },
+        {
+          "id": "ba-sr-db-praca-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/praca.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3269.html",
+            "https://www.mitropolijadabrobosanska.org/hramovi.html"
+          ],
+          "children": [
+            "ba-sr-db-praca-peter-and-paul",
+            "ba-sr-db-podgrab-ascension"
+          ]
+        }
+      ],
+      "parishes": [
+        {
+          "id": "ba-sr-db-pale-parish-1",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3323.html"
+          ]
+        },
+        {
+          "id": "ba-sr-db-pale-parish-2",
+          "sources": [
+            "https://katera.news/nastavljeni-radovi-na-rekonstrukciji-fasade-paljanske-crkve-foto",
+            "https://www.mitropolijadabrobosanska.org/vijest3269.html"
+          ]
+        },
+        {
+          "id": "ba-sr-db-pale-parish-3",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3312.html"
+          ]
+        },
+        {
+          "id": "ba-sr-db-pale-parish-4",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3323.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3346.html"
+          ]
+        },
+        {
+          "id": "ba-sr-db-pale-parish-5",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3323.html"
+          ]
+        }
+      ],
+      "notes": [
+        "The current 2026 metropolitan record identifies fourth Pale parish priest Nemanja Mandžić as rector of Archangel Gabriel Cathedral. The cathedral remains attached to the Church Municipality as a shared temple. Current 2026 notices prove the first, third, fourth and fifth numbered Pale parishes. The 2022 parish history carried by the local reporter identifies the second, and 2026 diocesan reporting confirms the latter's priest remains a Pale parish priest.",
+        "Hreša is distinct from Mokro in recent diocesan reporting even though the older Mokro profile and local tourism site give the former arrangements for the church in Vučija Luka. Direct 2023 and 2025 metropolitan source assigns an incumbent to that local parish. Vučija Luka is its verified worship seat; no independent office address selected.",
+        "The distinct named Sokolica chapel is described by both local tourism authorities and in the recent Sokolica Monastery anniversary reporting. No separate contact is stated.",
+        "Pale-Prača civil venue is across the entity boundary from Podgrab. The official Church Municipality page names both churches and supports one parent without conflating their locations."
+      ],
+      "held": [
+        {
+          "candidate": "Vučija Luka memorial chapel beside Saint Panteleimon",
+          "reason": "City tourism photographs and text identify a structure, but checked recent accounts do not establish its exact dedication or distinguish services there from those in the adjoining parish church.",
+          "sources": [
+            "https://toopale.com/vjerski-objekti/",
+            "https://www.mitropolijadabrobosanska.org/vijest3090.html"
+          ]
+        },
+        {
+          "candidate": "Second Mokro parish and Ravna Romanija parish",
+          "reason": "Historical formation is attested. No evidence for their exact continuing boundaries, activity, or present relation to Hreša and Sokolica was found in current material.",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/mokro.html",
+            "https://toopale.com/vjerski-objekti/"
+          ]
+        }
+      ],
+      "contact_result": "Tourist offices and public administration contacts were excluded. Current public direct parish contact details beyond those in the preceding Kotorac packet were not verified."
+    },
+    {
+      "v": 1,
+      "checked": "2026-12-16",
+      "branch": "Sarajevo Deanery, Metropolitanate of Dabar-Bosna",
+      "entities": [
+        {
+          "id": "ba-sr-db-sarajevo-cathedral-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/hramovi.html",
+            "https://www.sabornacrkva-sarajevo.org/kontakt.html"
+          ],
+          "children": [
+            "ba-sr-db-sarajevo-nativity-theotokos-cathedral"
+          ]
+        },
+        {
+          "id": "ba-sr-db-sarajevo-old-church-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/saparohija.html",
+            "https://www.sarajevonavigator.ba/en/places/the-old-orthodox-church-77"
+          ],
+          "children": [
+            "ba-sr-db-sarajevo-old-archangels-church"
+          ]
+        },
+        {
+          "id": "ba-sr-db-dolac-novo-sarajevo-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/novosarajevo.html",
+            "https://preobrazenskacrkva-sarajevo.com/kontaktcir.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3153.html"
+          ],
+          "children": [
+            "ba-sr-db-pofalici-transfiguration"
+          ]
+        },
+        {
+          "id": "ba-sr-db-istocno-novo-sarajevo-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/istsarajevo.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3374.html"
+          ],
+          "children": [
+            "ba-sr-db-miljevici-saint-george"
+          ]
+        },
+        {
+          "id": "ba-sr-db-vojkovici-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vojkovici.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3185.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3374.html"
+          ],
+          "children": [
+            "ba-sr-db-vojkovici-saint-peter-of-dabar-bosna",
+            "ba-sr-db-kijevo-prophet-elijah"
+          ]
+        },
+        {
+          "id": "ba-sr-db-blazuj-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/blazuj.html",
+            "https://fmks.gov.ba/sr/akcioni-plan-posjeta-federalnog-ministarstva-kulture-i-sporta-posjeta-srpskoj-pravoslavnoj-crkvenoj-opstini-blazuj/",
+            "https://www.mitropolijadabrobosanska.org/vijest3374.html"
+          ],
+          "children": [
+            "ba-sr-db-blazuj-saint-sava"
+          ]
+        },
+        {
+          "id": "ba-sr-db-pazaric-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/pazaric.html",
+            "https://www.mitropolijadabrobosanska.org/hramovi.html"
+          ],
+          "children": [
+            "ba-sr-db-pazaric-peter-and-paul",
+            "ba-sr-db-hadzici-nativity-theotokos"
+          ]
+        },
+        {
+          "id": "ba-sr-db-reljevo-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/reljevo.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3267.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3374.html"
+          ],
+          "children": [
+            "ba-sr-db-reljevo-saint-nicholas"
+          ]
+        },
+        {
+          "id": "ba-sr-db-ilijas-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/ilijas.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3084.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3374.html"
+          ],
+          "children": [
+            "ba-sr-db-ilijas-prophet-elijah"
+          ]
+        },
+        {
+          "id": "ba-sr-db-nisici-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/nisici.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3072.html"
+          ],
+          "children": [
+            "ba-sr-db-nisici-peter-and-paul"
+          ]
+        }
+      ],
+      "contact_details": [
+        {
+          "id": "ba-sr-db-pofalici-transfiguration",
+          "source": "https://preobrazenskacrkva-sarajevo.com/kontaktcir.html",
+          "verified": "The church's own contact page lists both the office line and public mobile and exact address. The web search renderer could not open it, but normal local HTTPS returned the full page status 200. Fax excluded."
+        },
+        {
+          "id": "ba-sr-db-sarajevo-cathedral-church-municipality",
+          "source": "https://www.sabornacrkva-sarajevo.org/kontakt.html",
+          "verified": "The cathedral contact belongs to the actual very cathedral by which this separate church municipality is listed in the metropolitan roster."
+        },
+        {
+          "id": "ba-sr-db-sarajevo-old-church-church-municipality",
+          "source": "https://www.sarajevonavigator.ba/en/places/the-old-orthodox-church-77",
+          "verified": "City visitor information publishes a site-specific number and email for the physical Old Church that directly serves the verified Church Municipality."
+        }
+      ],
+      "held": [
+        {
+          "id": "ba-sr-db-vranjes-saint-varnava",
+          "reason": "The 2025 and 2026 diocesan articles establish regular worship at Vranješ but list clergy from several parishes and leave its exact administrative church municipality unassigned.",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3250.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3153.html"
+          ]
+        },
+        {
+          "candidate": "Great Martyr Marina Church at the cemetery in Miljevići",
+          "reason": "2025 diocesan news confirms blessed foundations. No verified worship at the new chapel found in the checked notices.",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3024.html"
+          ]
+        },
+        {
+          "id": "ba-sr-db-podlugovi-saint-tryphon",
+          "reason": "The older Ilijaš parish page names just its primary church. Hold assigning newer Podlugovi unless the current administrator or the competent diocesan body confirms it.",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/ilijas.html"
+          ]
+        }
+      ]
+    }
+  ]
 }
