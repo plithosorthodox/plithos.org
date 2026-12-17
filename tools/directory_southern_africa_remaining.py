@@ -2,7 +2,7 @@
 """Current exact bodies in Angola, Gabon, and Mozambique.
 
 Current official diocesan and parish records establish one named body in
-Angola, one in Gabon, and six in Mozambique. Older, aggregate-only, and
+Angola, one in Gabon, and ten in Mozambique. Older, aggregate-only, and
 unnamed bodies remain in the companion evidence ledger.
 
     python tools/directory_southern_africa_remaining.py --check
@@ -38,11 +38,20 @@ ANGOLA_CURRENT = (
 GABON_CURRENT = "https://mospat.ru/fr/news/94294/"
 GABON_ROSTER = "https://exarchate-africa.ru/dioceses_cat/yuzhno-afrikanskaya-eparhiya/"
 GABON_ADMIN_AREAS = "https://interieur.gouv.ga/decoupage-administratif/"
-MZ_MAPUTO = (
+MZ_DEANERY = "mz-ru-mozambique-deanery"
+MZ_CURRENT_DEAN = (
     "https://exarchate-africa.ru/en/news/"
-    "patriarchal-exarch-of-africa-concludes-his-visit-to-the-republic-"
-    "of-malawi/"
+    "the-patriarchal-exarch-of-africa-celebrates-the-divine-liturgy-in-the-capital-of-mozambique/"
 )
+MZ_EXARCH_VISIT = (
+    "https://exarchate-africa.ru/en/news/"
+    "patriarchal-exarch-of-africa-concludes-his-visit-to-mozambique-rwanda-and-burundi/"
+)
+MZ_CURRENT_MAPUTO = (
+    "https://exarchate-africa.ru/novosti/"
+    "soversheny-bogosluzheniya-v-stenah-russkih-domov-czentra-narodnoj-diplomatii-v-mozambike-i-gvinee/"
+)
+MZ_EMAIL = "vascositoe54@gmail.com"
 MZ_CATHERINE = (
     "https://exarchate-africa.ru/novosti/"
     "prazdnik-vozdvizheniya-kresta-gospodnya-otmetili-na-prihode-"
@@ -72,10 +81,11 @@ MZ_MARY = (
 )
 
 
-def row(row_id, rank, name, local, seat, country, sources, email):
+def row(row_id, rank, name, local, seat, country, sources, email,
+        parent="ru-south-africa"):
     return {
         "id": row_id,
-        "parent": "ru-south-africa",
+        "parent": parent,
         "kind": "parish",
         "rank": rank,
         "name": name,
@@ -114,16 +124,32 @@ ROWS = {
             "ebelebeleathanase@gmail.com",
         ), address=["Ntoum, Komo-Mondah, Estuaire, Gabon"], checked=FOLLOWUP_CHECKED,
             contact_sources=[GABON_ROSTER], contact_checked=FOLLOWUP_CHECKED),
-        row(
+        {
+            "id": MZ_DEANERY,
+            "parent": "ru-south-africa",
+            "name": "Deanery of Mozambique",
+            "local": "Благочиние приходов в Мозамбике",
+            "kind": "diocese",
+            "rank": "Deanery",
+            "country": "MZ",
+            "sources": [MZ_CURRENT_DEAN, MZ_EXARCH_VISIT, RU_SOUTH],
+            "checked": FOLLOWUP_CHECKED,
+            "emails": [MZ_EMAIL],
+            "contact_sources": [RU_SOUTH, MZ_CURRENT_DEAN],
+            "contact_checked": FOLLOWUP_CHECKED,
+        },
+        dict(row(
             "mz-ru-maputo-life-giving-trinity",
             "Parish",
             "Parish of the Life-Giving Trinity in Maputo",
             "Приход Живоначальной Троицы в Мапуту",
             "Maputo",
             "MZ",
-            [RU_SOUTH, MZ_MAPUTO],
-            "vascositoe54@gmail.com",
-        ),
+            [MZ_CURRENT_MAPUTO, "https://t.me/russkiydommozambique/139",
+             "https://afrinz.ru/en/2026/12/russian-cultural-centre-in-maputo-hosts-cultural-service/"],
+            MZ_EMAIL, parent=MZ_DEANERY,
+        ), address=["Casa Russa do Centro de Diplomacia Popular, Maputo, Moçambique"],
+            checked=FOLLOWUP_CHECKED, contact_checked=FOLLOWUP_CHECKED),
         row(
             "mz-ru-makolokoto-catherine",
             "Parish",
@@ -132,7 +158,7 @@ ROWS = {
             "Makolokoto, Zambezia Province",
             "MZ",
             [MZ_CATHERINE, MZ_ZAMBEZIA],
-            "vascositoe54@gmail.com",
+            MZ_EMAIL, parent=MZ_DEANERY,
         ),
         row(
             "mz-ru-mulikela-nicholas",
@@ -142,7 +168,7 @@ ROWS = {
             "Mulikela, Zambezia Province",
             "MZ",
             [MZ_NICHOLAS, MZ_ZAMBEZIA],
-            "vascositoe54@gmail.com",
+            MZ_EMAIL, parent=MZ_DEANERY,
         ),
         row(
             "mz-ru-niassa-nativity-john-baptist",
@@ -152,7 +178,7 @@ ROWS = {
             "Niassa Province",
             "MZ",
             [MZ_NIASSA],
-            "vascositoe54@gmail.com",
+            MZ_EMAIL, parent=MZ_DEANERY,
         ),
         row(
             "mz-ru-muluma-thomas",
@@ -162,7 +188,7 @@ ROWS = {
             "Muluma, Niassa Province",
             "MZ",
             [MZ_THOMAS],
-            "vascositoe54@gmail.com",
+            MZ_EMAIL, parent=MZ_DEANERY,
         ),
         row(
             "mz-ru-chilema-mary-egypt",
@@ -172,28 +198,86 @@ ROWS = {
             "Chilema, Niassa Province",
             "MZ",
             [MZ_MARY],
-            "vascositoe54@gmail.com",
+            MZ_EMAIL, parent=MZ_DEANERY,
         ),
+        {
+            "id": "mz-ru-beira-community",
+            "parent": MZ_DEANERY,
+            "name": "Russian Orthodox Community in Beira",
+            "local": "Православная община в Бейре",
+            "seat": "Beira",
+            "kind": "parish",
+            "rank": "Community",
+            "country": "MZ",
+            "sources": [
+                "https://exarchate-africa.ru/en/news/orthodox-community-in-beira-mozambique-was-received-into-russian-orthodox-church/",
+                "https://exarchate-africa.ru/en/news/metropolitan-konstantin-celebrates-divine-liturgy-in-mozambique-for-the-first-time/",
+                "https://t.me/russkiydommozambique/134",
+            ],
+            "checked": FOLLOWUP_CHECKED,
+            "address": ["Beira, Sofala, Moçambique"],
+        },
+    ],
+    "ax-zambia": [
+        {
+            "id": "mz-ax-maputo-holy-archangels",
+            "parent": "ax-zambia",
+            "name": "Cathedral of the Holy Archangels Michael and Gabriel in Maputo",
+            "local": "Catedral Ortodoxa dos Arcanjos Micael e Gabriel",
+            "seat": "Maputo",
+            "kind": "parish",
+            "rank": "Cathedral",
+            "country": "MZ",
+            "sources": [
+                "https://www.patriarchateofalexandria.com/inauguration-of-the-cathedral-of-the-holy-archangels-by-his-beatitude-in-maputo-mozambique/?lang=en",
+                "https://orthodoxtimes.com/metropolitan-of-zambia-performs-memorial-service-for-victims-of-floods-in-mozambique/",
+                "https://orthodox-world.org/en/i/26997/mozambique/maputo-(city)/maputo/cathedral/archangels-michael-and-gabriel-orthodox-cathedral",
+            ],
+            "checked": FOLLOWUP_CHECKED,
+            "address": ["66 Av. Ahmed Sekou Touré, Maputo, Moçambique"],
+            "dedication": "Holy Archangels Michael and Gabriel",
+        },
+        {
+            "id": "mz-ax-beira-holy-trinity",
+            "parent": "ax-zambia",
+            "name": "Holy Trinity Greek Orthodox Church in Beira",
+            "local": "Igreja Ortodoxa Grega da Santíssima Trindade",
+            "seat": "Beira",
+            "kind": "parish",
+            "rank": "Church",
+            "country": "MZ",
+            "sources": [
+                "https://www.patriarchateofalexandria.com/the-patriarch-again-in-his-beloved-beira-in-mozambique/?lang=en",
+                "https://orthodoxtimes.com/historic-orthodox-church-reopens-in-beira-mozambique/",
+                "https://www.fastbase.com/dataset/companies/Mozambique/Churches",
+            ],
+            "checked": FOLLOWUP_CHECKED,
+            "address": ["Rua Correia de Brito, Beira, Sofala, Moçambique"],
+            "dedication": "Holy Trinity",
+        },
     ],
 }
 
 ALL_ROWS = [item for rows in ROWS.values() for item in rows]
 ENGLISH_NAMES = {item["id"]: item["name"] for item in ALL_ROWS}
-ENGLISH_SEATS = {item["seat"]: item["seat"] for item in ALL_ROWS}
-EXPECTED = {"ru-south-africa": 8}
+ENGLISH_SEATS = {item["seat"]: item["seat"] for item in ALL_ROWS if item.get("seat")}
+EXPECTED = {"ru-south-africa": 10, "ax-zambia": 2}
 EXPECTED_SUMMARY = {
-    "by_country": {"AO": 1, "GA": 1, "MZ": 6},
-    "by_parent": {"ru-south-africa": 8},
-    "total": 8,
-    "contact_bodies": 8,
-    "email_bodies": 8,
+    "by_country": {"AO": 1, "GA": 1, "MZ": 10},
+    "by_parent": {"ru-south-africa": 3, "ax-zambia": 2, MZ_DEANERY: 7},
+    "total": 12,
+    "contact_bodies": 9,
+    "email_bodies": 9,
     "phone_bodies": 0,
-    "public_email_values": 8,
+    "public_email_values": 9,
     "public_phone_values": 0,
     "body_owned_sites": 0,
-    "address_bodies": 8,
+    "address_bodies": 11,
 }
-ALLOWED_RANKS = {"Church Under Construction", "Parish"}
+ALLOWED_RANKS = {
+    "diocese": {"Deanery"},
+    "parish": {"Cathedral", "Church", "Church Under Construction", "Community", "Parish"},
+}
 FORBIDDEN = ("\u2013", "\u2014", "\u2018", "\u2019", "\u201c", "\u201d", "\ufffd")
 
 
@@ -219,11 +303,13 @@ def clean(source):
         raise ValueError("%s is not a stable ASCII id" % row_id)
     if item.get("country") not in COUNTRIES:
         raise ValueError("%s has an unexpected country" % row_id)
-    if item.get("kind") != "parish" or item.get("rank") not in ALLOWED_RANKS:
+    if item.get("rank") not in ALLOWED_RANKS.get(item.get("kind"), set()):
         raise ValueError("%s has an unsupported type" % row_id)
-    for key in ("name", "local", "seat"):
+    for key in ("name", "local"):
         if not item.get(key):
             raise ValueError("%s lacks %s" % (row_id, key))
+    if item["kind"] == "parish" and not item.get("seat"):
+        raise ValueError("%s lacks a locality" % row_id)
     item["sources"] = bounded_https(item.get("sources"), row_id)
     item["cite"] = list(item["sources"])
     for key in ("address", "emails", "phones"):
@@ -266,13 +352,18 @@ def build():
     for parent, source_rows in ROWS.items():
         rows = []
         countries = set()
+        local_parents = {parent}
+        if parent == "ru-south-africa":
+            local_parents.add(MZ_DEANERY)
         for source in source_rows:
             item = clean(source)
             row_id = item["id"]
             if row_id in seen:
                 raise ValueError("duplicate row id: %s" % row_id)
-            if item.get("parent") != parent:
-                raise ValueError("%s belongs to the wrong parent" % row_id)
+            if item.get("parent") not in local_parents:
+                raise ValueError("%s belongs to the wrong branch" % row_id)
+            if item.get("parent") == MZ_DEANERY and MZ_DEANERY not in seen:
+                raise ValueError("Mozambique deanery must precede its child rows")
             seen.add(row_id)
             countries.add(item["country"])
             rows.append(item)
@@ -312,7 +403,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("Remaining southern Africa: 8 current bodies in Angola, Gabon, "
+    print("Remaining southern Africa: 12 current bodies in Angola, Gabon, "
           "and Mozambique")
     return 0
 

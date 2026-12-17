@@ -40,7 +40,7 @@
     "ge-tianeti": 7,
     "ge-tsilkani": 10,
     "ge-stepantsminda": 12,
-    "ge-mtskheta-tbilisi": 57,
+    "ge-mtskheta-tbilisi": 62,
     "ge-batumi": 29,
     "ge-skhalta": 8,
     "ge-chqondidi": 26,
@@ -6003,6 +6003,68 @@
       {
         "name": "Nukriani Saint George",
         "reason": "The village visitor guide identifies the east cemetery church. The 2025 festival report does not explicitly match the service to the same building, and multiple Saint George historical sites exist near the village. Hold for a named current parish source."
+      }
+    ]
+  },
+  "tbilisi_batumi_neighborhood_worship_sites": {
+    "checked": "2026-12-16",
+    "scope": "Mtskheta-Tbilisi and Batumi-Lazeti distinct urban and rural worship sites",
+    "authority": [
+      "https://www.orthodoxy.ge/tsnobarebi/monastrebi.htm",
+      "https://www.mematiane.ge/eparchy.php?id=140",
+      "https://mzk.ge/ge/news/89684-batumisa-da-lazetis-eparkiashi-gapartoebuli-krebis-delegatebi-daamtkitses"
+    ],
+    "covered": [
+      "ge-mtskheta-tbilisi-tskneti-saint-nino",
+      "ge-mtskheta-tbilisi-tskneti-dormition-convent",
+      "ge-mtskheta-tbilisi-tbilisi-sanzona-saint-nicholas",
+      "ge-mtskheta-tbilisi-tbilisi-nadzaladevi-theotokos-nativity",
+      "ge-mtskheta-tbilisi-tbilisi-nadzaladevi-iveron-icon"
+    ],
+    "updated": [
+      "ge-batumi-varjanauli-ketevan-convent"
+    ],
+    "notes": [
+      [
+        "ge-mtskheta-tbilisi-tskneti-saint-nino",
+        "A 2022 interview with the incumbent documents weekly Sunday worship and public gates on both named streets. The church archive records 2003 consecration. Distinct from Saint George Monastery, the King David site and the Dormition convent."
+      ],
+      [
+        "ge-mtskheta-tbilisi-tskneti-dormition-convent",
+        "Eparchy monastery guide records a convent in Lower Tskneti. The 2020 rector interview documents regular liturgy and a 2026 recorded address names the temple's minister. A destination pin supplied by TravelGraph resolves to central Tbilisi, so only the corroborated settlement location is published. Archived convent telephone lacks current corroboration."
+      ],
+      [
+        "ge-mtskheta-tbilisi-tbilisi-sanzona-saint-nicholas",
+        "Patriarchate records cover consecration and appointment, with incumbent maintained through 2026. Church directory and venue locator independently place it at Public School 164. Do not substitute addresses of other Tbilisi churches of Saint Nicholas."
+      ],
+      [
+        "ge-mtskheta-tbilisi-tbilisi-nadzaladevi-theotokos-nativity",
+        "Patriarchate's 2006 consecration announcement gives 32 Tsotne Dadiani Street next to the carriage repair factory. The Tbilisi eparchy archive records the named priest at the same church in 2021; July 2025 footage shows same factory-side church. Akaki Tsereteli 44, Temka and Didube Mother of God locations are separate."
+      ],
+      [
+        "ge-mtskheta-tbilisi-tbilisi-nadzaladevi-iveron-icon",
+        "Patriarchate December 2025 death notice identifies venue of the archpriest. Parish archive and two current location directories agree on 1 Manjgaladze. Shared premises include a school and Holy Archangels chapel; a telephone assigned to the school or chapel is not assigned to this church."
+      ],
+      [
+        "ge-batumi-varjanauli-ketevan-convent",
+        "Batumi-Lazeti's 2025 appointments record identifies the convent and Abbess Tekla. May 2026 diocesan delegate decision confirms the same house and its abbess. Visitor guide locates the church above the village in the Kintrishi valley. Distinct from the Saint Nino house in Kobuleti municipality. No public role contact verified. Existing Varjanauli ID retained. Only the village-edge and Kintrishi valley location improves."
+      ]
+    ],
+    "hold": [
+      {
+        "name": "Republican Hospital Saint Panteleimon Church",
+        "sources": [
+          "https://www.yell.ge/companies.php?lan=geo&rub=114",
+          "https://mematiane.ge/subproduct-details.php?id=13659"
+        ],
+        "reason": "The Patriarchate records its historical appointment at 27 Vazha-Pshavela Avenue and a public directory supplies a venue telephone. Continued access and worship after redevelopment remain unconfirmed. The Lilo church and new oncology centre chapel are separate establishments."
+      },
+      {
+        "name": "Tskneti King David the Builder",
+        "sources": [
+          "https://mematiane.ge/docs/17524829566874c48c538d8.pdf#page=10"
+        ],
+        "reason": "The Patriarchate archive distinguishes this site from the churches already included in Tskneti, but a precise current worship venue or schedule was not verified."
       }
     ]
   }

@@ -5049,6 +5049,23 @@
         "https://www.uockp.net/parishes"
       ],
       "contact_checked": "2026-12-13"
+    },
+    "au-sr-australia-new-zealand-nsw-varroville-nativity-of-christ-chapel": {
+      "address": [
+        "381 St Andrews Road, Varroville NSW 2566"
+      ],
+      "address_source": "https://soc.org.au/metropolitanate-institutions/",
+      "phones": [
+        "+61 2 8729 5100"
+      ],
+      "emails": [
+        "office@stsava.nsw.edu.au"
+      ],
+      "contact_sources": [
+        "https://soc.org.au/metropolitanate-institutions/",
+        "https://stsava.nsw.edu.au/wp-content/uploads/2023/12/NESA-Annual-Report-2022.pdf#page=24"
+      ],
+      "contact_checked": "2026-12-16"
     }
   }
 }

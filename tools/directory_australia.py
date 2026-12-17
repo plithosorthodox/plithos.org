@@ -298,6 +298,15 @@ for suffix, name, slug, rank, kind in SERBIAN_SPECS:
         site=site, sources=[site])
 
 
+add("sr-australia-new-zealand", "nsw-varroville-nativity-of-christ-chapel",
+    "Nativity of Christ Chapel at St Sava College, Varroville", rank="Chapel",
+    local="Капела Рођења Христовог при Колеџу Светог Саве",
+    site="https://stsava.nsw.edu.au/",
+    sources=[
+        "https://spc.rs/sr/news/18072.patrijarh-porfirije-sa-arhijerejima-osvetio-kapelu-rodenja-hristovog-u-koledzu-svetog-save.html",
+        "https://orthodoxtimes.com/patriarch-of-serbia-consecrated-chapel-of-the-nativity-of-christ-at-st-sava-college-in-australia/",
+    ])
+
 ROCOR_INDEX = "https://directory.synod.com/listings/"
 ROCOR_SPECS = [
     (15, "saint-john-forerunner-canberra", "Saint John the Forerunner Church in Canberra", "Parish", "parish", "Canberra ACT"),
@@ -355,7 +364,7 @@ ENGLISH_NAMES = {
 EXPECTED_COUNTS = {
     "ep-australia": 150,
     "an-australia": 19,
-    "sr-australia-new-zealand": 46,
+    "sr-australia-new-zealand": 47,
     "ro-australia-nz": 15,
     "mk-australia-nz": 15,
     "mk-australia-sydney": 12,
@@ -457,8 +466,8 @@ def build():
     unknown = set(DATA["verified_details"]) - seen
     if unknown:
         raise ValueError("details for unknown rows: %s" % ", ".join(sorted(unknown)))
-    if sum(len(rows) for rows in contributions.values()) != 304:
-        raise ValueError("Australia must contribute exactly 304 rows")
+    if sum(len(rows) for rows in contributions.values()) != 305:
+        raise ValueError("Australia must contribute exactly 305 rows")
     return contributions
 
 
@@ -475,7 +484,7 @@ def main():
         "%s=%d" % (parent, len(rows))
         for parent, rows in contributions.items()
     )
-    print("Australia directory contributions: 304 rows (%s)" % counts)
+    print("Australia directory contributions: 305 rows (%s)" % counts)
     print("Audited canonical roots without a published Australian body: %d" %
           len(AUDITED_JURISDICTIONS_WITH_NO_PUBLISHED_AUSTRALIAN_BODY))
     return 0

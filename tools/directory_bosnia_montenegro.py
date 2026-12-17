@@ -15508,6 +15508,48 @@ ROWS["sr-bihac-petrovac"].extend([{'id': 'ba-sr-bp-rmanj-saint-basil-of-ostrog-c
               'https://www.rtvbn.com/cirilica/4076516/borenovic-u-donjoj-tramosnji-na-osvecenju-hrama'],
   'checked': '2026-12-16'}])
 
+# Fixed memorial venues with recurring outdoor Orthodox worship.
+ROWS['sr-bihac-petrovac'].extend(
+[{'id': 'ba-sr-bp-janjila-petrovacka-cesta-memorial-worship-site',
+  'parent': 'ba-sr-bp-petrovac-bihac-deanery',
+  'name': 'Petrovačka Cesta Memorial Worship Site',
+  'local': 'Мјесто богослужења код спомен-обиљежја на Петровачкој цести',
+  'seat': 'Janjila, Bosanski Petrovac',
+  'address': ['Spomen-obilježje Petrovačka cesta', 'Janjila, Bosanski Petrovac', 'Bosnia and Herzegovina'],
+  'sources': ['https://www.eparhijabihackopetrovacka.org/odrzan-parastos-nevino-postradalim-na-petrovackoj-cesti/',
+              'https://www.eparhijabihackopetrovacka.org/odrzan-parastos-nevino-postradalim-izbjeglicama-na-petrovackoj-cesti/',
+              'https://drinic.rs.ba/odrzan-parastos-nevino-stradalim-na-p/'],
+  'kind': 'parish',
+  'rank': 'Worship Site',
+  'country': 'BA',
+  'checked': '2026-12-16'},
+ {'id': 'ba-sr-bp-garavice-memorial-park-worship-site',
+  'parent': 'ba-sr-bp-parish-bihacka',
+  'name': 'Garavice Memorial Park Worship Site',
+  'local': 'Мјесто богослужења у Спомен-парку Гаравице',
+  'seat': 'Garavice, Bihać',
+  'address': ['Spomen-park Garavice', 'Bihać, Bosnia and Herzegovina'],
+  'sources': ['https://lat.rtrs.tv/vijesti/vijest.php?id=568874',
+              'https://ssr.org.rs/wp-content/uploads/2025/10/SRPSKO-KOLO-115.pdf#page=20',
+              'https://bihac.ba/obilazak/spomen-park-garavice'],
+  'kind': 'parish',
+  'rank': 'Worship Site',
+  'country': 'BA',
+  'checked': '2026-12-16'},
+ {'id': 'ba-sr-bp-susnjar-memorial-worship-site',
+  'parent': 'ba-sr-bp-sana-krupa-deanery',
+  'name': 'Šušnjar Memorial Worship Site',
+  'local': 'Мјесто богослужења у Меморијалном комплексу Шушњар',
+  'seat': 'Šušnjar, Sanski Most',
+  'address': ['Memorijalni kompleks Šušnjar', 'Sanski Most, Bosnia and Herzegovina'],
+  'sources': ['https://www.eparhijabihackopetrovacka.org/episkop-atanasije-sluzio-parastos-srpskim-zrtvama-na-susnjaru-kod-sanskog-mosta/',
+              'https://glasbanjaluke.net/2026/08/02/obiljezeno-85-godina-od-stradanja-u-susnjaru/',
+              'https://sanskimost.gov.ba/turizam/'],
+  'kind': 'parish',
+  'rank': 'Worship Site',
+  'country': 'BA',
+  'checked': '2026-12-16'}])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_bosnia_montenegro_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -15597,7 +15639,7 @@ ENGLISH_SEATS = {
 EXPECTED = {
     "sr-bosnia-military-chaplaincy": 7,
     "sr-banja-luka": 341,
-    "sr-bihac-petrovac": 212,
+    "sr-bihac-petrovac": 215,
     "sr-budimlja-niksic": 111,
     "sr-dabar-bosna": 258,
     "sr-milesevo": 26,

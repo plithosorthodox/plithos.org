@@ -11,19 +11,21 @@
     "by_country": {
       "AO": 1,
       "GA": 1,
-      "MZ": 6
+      "MZ": 10
     },
     "by_parent": {
-      "ru-south-africa": 8
+      "ax-zambia": 2,
+      "mz-ru-mozambique-deanery": 7,
+      "ru-south-africa": 3
     },
-    "total": 8,
-    "contact_bodies": 8,
-    "email_bodies": 8,
+    "total": 12,
+    "contact_bodies": 9,
+    "email_bodies": 9,
     "phone_bodies": 0,
-    "public_email_values": 8,
+    "public_email_values": 9,
     "public_phone_values": 0,
     "body_owned_sites": 0,
-    "address_bodies": 8
+    "address_bodies": 11
   },
   "candidates": [
     {
@@ -65,31 +67,9 @@
       "country": "MZ",
       "name": "Unnamed new parish in Tomboe, Niassa Province",
       "status": "hold until its dedication is published",
-      "reason": "A current 2026 official report establishes a new parish in Tomboe and current sacramental life, but gives no dedication. It is distinct in the report from the Nativity of Saint John the Baptist parish elsewhere in the same province and remains held rather than receiving an invented name.",
+      "reason": "A current official report names a new parish and June 13, 2026 service in Tomboe, then names the Nativity of Saint John the Baptist parish for the following day in the same province. The report does not establish a separate dedication or whether one body serves both locations.",
       "sources": [
         "https://exarchate-africa.ru/novosti/v-nedelyu-2-yu-po-pyatidesyatnicze-na-severe-mozambika-kreshheny-38-chelovek/"
-      ]
-    },
-    {
-      "candidate_id": "mz-ru-beira-community",
-      "country": "MZ",
-      "name": "Russian Orthodox community in Beira",
-      "status": "hold until a current source publishes its dedication and renews its body identity",
-      "reason": "The community was received in 2023 and placed under pastoral care, but the report gives no dedication. It is not named on the current public diocesan roster, and no later exact first-party source found in this audit establishes whether it is one of the current parishes.",
-      "sources": [
-        "https://exarchate-africa.ru/en/news/orthodox-community-in-beira-mozambique-was-received-into-russian-orthodox-church/",
-        "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/"
-      ]
-    },
-    {
-      "candidate_id": "mz-ax-maputo-holy-archangels",
-      "country": "MZ",
-      "name": "Cathedral of the Holy Archangels Michael and Gabriel in Maputo",
-      "status": "hold until current ordinary worship is renewed by a first-party source",
-      "reason": "The Patriarchate records the cathedral's 2014 inauguration. The current metropolitan parent remains published, but no current exact first-party source found in this audit renews the cathedral as an operating 2026 body. Historical existence is not silently converted into current status.",
-      "sources": [
-        "https://www.patriarchateofalexandria.com/inauguration-of-the-cathedral-of-the-holy-archangels-by-his-beatitude-in-maputo-mozambique/?lang=en",
-        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-zamvia/?lang=en"
       ]
     },
     {
@@ -103,31 +83,77 @@
         "https://exarchate-africa.ru/dioceses_cat/yuzhno-afrikanskaya-eparhiya/",
         "https://interieur.gouv.ga/decoupage-administratif/"
       ]
+    },
+    {
+      "candidate_id": "mz-ax-murakela-saint-dionysius",
+      "country": "MZ",
+      "name": "Saint Dionysius of Zakynthos in Murakela",
+      "status": "hold until current worship and location are confirmed",
+      "reason": "The diocese's 2015 report establishes a local parish and a foundation. The current general directory continues to list the project but describes the territory with contradictory Niassa and Zambézia labels. No recent governing source was found for the church's opening, worship or affiliation. Retain for research.",
+      "sources": [
+        "https://www.romfea.gr/patriarxeia-ts/patriarxeio-alexandreias/3582-idrusi-ierapostolikou-kentrou-stin-boreia-mozambiki-foto",
+        "https://orthodox-world.org/en/i/27004/mozambique/niassa/murakela/mission/st.-dionysius-of-zakynthos-orthodox-mission"
+      ]
     }
   ],
   "reconciliation": [
     {
-      "issue": "Mozambique roster count and current exact reports",
-      "result": "The current diocesan profile reports five Mozambique parishes. Six exact named bodies are independently renewed by official 2026 worship reports, including a Saint Nicholas church under construction. All six exact current bodies are published. The count is treated as a lagging aggregate rather than grounds to discard a named current parish or invent an offsetting closure.",
+      "issue": "Metropolitan parent and Maputo office",
+      "result": "The Alexandria register attaches Mozambique to the Zambia metropolis and currently prints Lusaka as seat. The metropolitan described a rotating seat in June 2026. No new independently governed Mozambican bishopric or move of the postal office is confirmed. An older Maputo directory address at 59 and landline are kept in research rather than assigned to the cathedral at 66. The former stand-alone diocesan domain did not answer. The metro register already publishes the common office email.",
       "sources": [
-        "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
-        "https://exarchate-africa.ru/novosti/v-nedelyu-2-yu-po-pyatidesyatnicze-na-severe-mozambika-kreshheny-38-chelovek/",
-        "https://exarchate-africa.ru/novosti/v-mozambike-krestilis-shest-mestnyh-zhitelej/"
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-zampias/",
+        "https://orthodoxtimes.com/metropolitan-of-zambia-announces-elevation-of-mozambique-diocese/",
+        "https://orthodox-world.org/en/d/622/diocese-of-mozambique"
       ]
     },
     {
-      "issue": "Parallel Alexandrian and Moscow structures",
-      "result": "Both canonical structures were audited independently. Exact current Moscow bodies are published under the South African Diocese. Existing Alexandrian metropolitan parents remain in the directory, while their subordinate leads stay held where no current exact body source was found. The directory does not adjudicate jurisdictional claims.",
+      "issue": "Alexandrian cathedral public contact",
+      "result": "The map and general directory repeat the same phone, but no current institutional publisher establishes its role. Keep only the corroborated address. The map duplicate at the identical address is a single body.",
       "sources": [
-        "https://www.patriarchateofalexandria.com/archdioceses/?lang=en",
+        "https://www.patriarchateofalexandria.com/inauguration-of-the-cathedral-of-the-holy-archangels-by-his-beatitude-in-maputo-mozambique/?lang=en",
+        "https://mapcarta.com/pt/W240308840",
+        "https://orthodox-world.org/en/i/26997/mozambique/maputo-(city)/maputo/cathedral/archangels-michael-and-gabriel-orthodox-cathedral"
+      ]
+    },
+    {
+      "issue": "Parallel Beira worship",
+      "result": "The patriarchal 2020 record and 2024 appointment of a priest and reopening confirm Alexandrian Holy Trinity. The Russian Exarchate's 2023 reception and November 2026 liturgy renew the Russian community, while the Russian House's own report places that liturgy at the city's Casa da Cultura. No recurring schedule for that cultural center was verified, so the Russian community has city-level address. The Holy Trinity address is mapped separately.",
+      "sources": [
+        "https://orthodoxtimes.com/historic-orthodox-church-reopens-in-beira-mozambique/",
+        "https://exarchate-africa.ru/en/news/metropolitan-konstantin-celebrates-divine-liturgy-in-mozambique-for-the-first-time/",
+        "https://t.me/russkiydommozambique/134"
+      ]
+    },
+    {
+      "issue": "Moscow Mozambique hierarchy and its parish count",
+      "result": "The governing Exarchate identifies Father Christos Sitoe as dean of the parishes in Mozambique twice in late 2026. The undated summary still places Mozambique under the old single Malawi deanery and reports five parishes. The formal present ministry is recorded beneath the Diocese of South Africa, and existing Mozambique bodies are placed under it. Figures on the older page are not a current completeness count.",
+      "sources": [
+        "https://exarchate-africa.ru/en/news/the-patriarchal-exarch-of-africa-celebrates-the-divine-liturgy-in-the-capital-of-mozambique/",
+        "https://exarchate-africa.ru/en/news/patriarchal-exarch-of-africa-concludes-his-visit-to-mozambique-rwanda-and-burundi/",
         "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/"
+      ]
+    },
+    {
+      "issue": "Russian Maputo recurring worship venue",
+      "result": "The Exarchate documents an October 25 service at the Russian House. The host confirms November 29 worship at its office and a December 6 report confirms the December service plus announced weekly Sunday liturgies. This is the existing Holy Trinity parish's current host, not a second parish or the Russian Embassy. No street address or parish-owned site was verified.",
+      "sources": [
+        "https://exarchate-africa.ru/novosti/soversheny-bogosluzheniya-v-stenah-russkih-domov-czentra-narodnoj-diplomatii-v-mozambike-i-gvinee/",
+        "https://t.me/russkiydommozambique/139",
+        "https://afrinz.ru/en/2026/12/russian-cultural-centre-in-maputo-hosts-cultural-service/"
+      ]
+    },
+    {
+      "issue": "Tomboe dedication and village",
+      "result": "The Exarchate expressly names a new parish in the village of Tomboe, Niassa Province, on June 13 2026, then names a different day's service at the Nativity of John the Baptist in the same province. It does not identify Tomboe's dedication or whether both locations serve one body. Maintain the existing hold. No dedications are inferred.",
+      "sources": [
+        "https://exarchate-africa.ru/en/news/38-people-were-baptized-in-northern-mozambique-on-the-second-sunday-after-pentecost/"
       ]
     }
   ],
   "official_jurisdiction_audit": [
     {
       "jurisdiction": "Patriarchate of Alexandria",
-      "result": "The existing Zimbabwe and Angola, Zambia and Mozambique, and Brazzaville and Gabon parents remain published. Current exact subordinate evidence in Angola, Gabon, and Mozambique did not meet the publication threshold beyond the held leads recorded here.",
+      "result": "Existing governing authorities remain listed. The Alexandrian cathedral in Maputo and reopened Holy Trinity in Beira are confirmed under the Metropolitan of Zambia and Mozambique.",
       "sources": [
         "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-zimpampoye-kai-agkolas/",
         "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-zamvia/?lang=en",
@@ -136,16 +162,16 @@
     },
     {
       "jurisdiction": "Moscow Patriarchate, Patriarchal Exarchate of Africa",
-      "result": "Current diocesan and 2026 body-level records establish one exact body in Angola, one in Gabon, and six in Mozambique. Current public emails are preserved. Unnamed and unreconciled aggregate bodies remain held.",
+      "result": "The governing Exarchate confirms the Mozambique deanery and the Beira community. Six stable existing parish records are retained within the deanery, which continues under the Diocese of South Africa.",
       "sources": [
         "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
         "https://exarchate-africa.ru/en/news/the-patriarchal-exarch-of-africa-met-with-the-minister-of-culture-of-angola/",
-        "https://exarchate-africa.ru/en/news/on-the-sunday-of-the-blind-man-metropolitan-konstantin-celebrates-the-divine-liturgy-at-the-church-of-the-icon-of-the-mother-of-god-the-sign-in-gabon/"
+        "https://exarchate-africa.ru/en/news/patriarchal-exarch-of-africa-concludes-his-visit-to-mozambique-rwanda-and-burundi/"
       ]
     },
     {
       "jurisdiction": "Other canonical Local Churches and diaspora structures",
-      "result": "Current official jurisdictional and diaspora directories were checked for additional exact bodies in Angola, Gabon, and Mozambique. No additional current named body was established by a competent official source. This is a bounded directory result, not a general absence claim.",
+      "result": "Checks of the official directories cited here did not establish another separately organized local body.",
       "sources": [
         "https://ec-patr.org/en/entities/",
         "https://www.antiochpatriarchate.org/en/category/dioceses/6/",

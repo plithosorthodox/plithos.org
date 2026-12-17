@@ -170,8 +170,8 @@ def build():
             payload["country"] = scope[0]
         else:
             payload["countries"] = scope
-    if len(payloads) != 8 or sum(len(p["rows"]) for p in payloads.values()) != 312:
-        raise ValueError("Oceania must publish 8 parents and 312 rows")
+    if len(payloads) != 8 or sum(len(p["rows"]) for p in payloads.values()) != 313:
+        raise ValueError("Oceania must publish 8 parents and 313 rows")
     return dict(sorted(payloads.items()))
 
 
@@ -238,7 +238,7 @@ def main():
         for error in errors:
             print(error, file=sys.stderr)
         return 1
-    print("Oceania branches: 8 parents, 312 subordinate bodies")
+    print("Oceania branches: 8 parents, 313 subordinate bodies")
     return 0
 
 

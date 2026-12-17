@@ -1285,5 +1285,65 @@
       "Suceava's present archdiocesan cathedral is the identifiable worship building in the Saint John the New monastery. It is separate from the recent cathedral construction elsewhere in the city. No construction-only structures were included.",
       "The autumn 2026 diocesan itinerary calls the Saint Elijah community at Dorna Candrenilor a skete. Its spring building project is held as a separate venue. Other reported names such as Orata and Secrieși remain for further exact venue follow-up."
     ]
+  },
+  "suceava_parish_venues_and_radauti_chapels": {
+    "checked": "2026-12-16",
+    "scope": "Current parish churches, Rădăuți monasteries, and a hospital chapel documented by the Archdiocese of Suceava and Rădăuți",
+    "sources": [
+      "https://www.arhiepiscopiasucevei.ro/wp-content/uploads/2024/10/Lista-participanti-Concursul-eparhial-1.pdf#page=1",
+      "https://www.arhiepiscopiasucevei.ro/liturghia-copiilor-de-ziua-mondiala-a-educatiei-primele-60-de-biserici-inscrise/",
+      "https://www.arhiepiscopiasucevei.ro/category/posturi-vacante/rural/",
+      "https://www.arhiepiscopiasucevei.ro/itinerar-pastoral-28-februarie-2021/"
+    ],
+    "added": [
+      "ro-suceava-maneuti-archangels",
+      "ro-suceava-maritei-dormition",
+      "ro-suceava-danila-cosmas-damian",
+      "ro-suceava-bilca-dormition-stone-church",
+      "ro-suceava-clit-nativity",
+      "ro-suceava-marginea-iii-constantine-helen",
+      "ro-suceava-straja-ii-constantine-helen",
+      "ro-suceava-radauti-pentecost-cathedral",
+      "ro-suceava-calafindesti-nativity",
+      "ro-suceava-padureni-nicholas",
+      "ro-suceava-bivolarie-pentecost",
+      "ro-suceava-putna-nativity-parish",
+      "ro-suceava-putna-entry-parish-church",
+      "ro-suceava-cumparatura-parascheva",
+      "ro-suceava-manastioara-rusii-archangels",
+      "ro-suceava-chiliseni-three-hierarchs",
+      "ro-suceava-ilisesti-protection",
+      "ro-suceava-campulung-healing-spring",
+      "ro-suceava-campulung-nativity",
+      "ro-suceava-campulung-dormition-cathedral",
+      "ro-suceava-campulung-nicholas",
+      "ro-suceava-campulung-bodea-apostles",
+      "ro-suceava-bucsoaia-archangels",
+      "ro-suceava-ciocanesti-dormition",
+      "ro-suceava-brosteni-nicholas",
+      "ro-suceava-mestecanis-demetrius",
+      "ro-suceava-gura-haitii-nativity",
+      "ro-suceava-uncesti-nicholas",
+      "ro-suceava-poienari-nativity",
+      "ro-suceava-falticeni-elias",
+      "ro-suceava-falticeni-soldanesti-nicholas",
+      "ro-suceava-falticeni-dormition",
+      "ro-suceava-suceava-stejari-joachim-anna",
+      "ro-suceava-suceava-obcini-mina",
+      "ro-suceava-suceava-zamca-apostles",
+      "ro-suceava-radauti-hospital-cosmas-damian",
+      "ro-suceava-radauti-bogdana-monastery",
+      "ro-suceava-radauti-bogdana-leontie",
+      "ro-suceava-radauti-entry-monastery",
+      "ro-suceava-sihastria-rascai"
+    ],
+    "updated": [
+      "ro-suceava-itcani-archangels"
+    ],
+    "notes": [
+      "Putna's Nativity parish and its Entry of the Theotokos church are separate from the Putna Dormition monastery. The currently documented 1868 Bilca venue is listed once while the mapping of Bilca I, II and III to worship buildings remains under review.",
+      "The Stejari parish currently worships at its consecrated Saint Mina chapel, distinct from the Saint Mina church in Obcini. The Stejari number is published with the parish priest's signed appeal. Zamca's bilingual Peter and Paul mission is identified by the archdiocese as its own, separate from the Romanian Patriarchate's Ukrainian Vicariate.",
+      "The hospital chapel is listed at its named institution pending exact identification of the building between the hospital's two sites. The Broșteni Saint Nicholas parish is listed once pending a current service schedule for both of its historical buildings."
+    ]
   }
 }

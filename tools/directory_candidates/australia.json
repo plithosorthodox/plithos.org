@@ -32,7 +32,10 @@
     {
       "name": "Saint Savvas of Kalymnos Ukrainian Orthodox Parish",
       "place": "Banksia, New South Wales",
-      "parents": ["ep-australia", "ukraine-ocu"],
+      "parents": [
+        "ep-australia",
+        "ukraine-ocu"
+      ],
       "sources": [
         "https://www.uockp.net/parishes",
         "https://greekorthodox.org.au/churches/3439/"
@@ -42,12 +45,28 @@
     {
       "name": "Saint Basil the Great Ukrainian Orthodox Parish",
       "place": "Islington, New South Wales",
-      "parents": ["ep-australia", "ukraine-ocu"],
+      "parents": [
+        "ep-australia",
+        "ukraine-ocu"
+      ],
       "sources": [
         "https://www.uockp.net/parishes",
         "https://greekorthodox.org.au/churches/sts-basil-and-gregory-ukranian-orthodox-parish/"
       ],
       "result": "Both current official directories are represented under their own parent because the directory records each Church's published structure without adjudicating between them."
     }
-  ]
+  ],
+  "varroville_college_chapel": {
+    "id": "au-sr-australia-new-zealand-nsw-varroville-nativity-of-christ-chapel",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://spc.rs/sr/news/18072.patrijarh-porfirije-sa-arhijerejima-osvetio-kapelu-rodenja-hristovog-u-koledzu-svetog-save.html",
+      "https://soc.org.au/metropolitanate-institutions/",
+      "https://orthodoxtimes.com/patriarch-of-serbia-consecrated-chapel-of-the-nativity-of-christ-at-st-sava-college-in-australia/",
+      "https://stsava.nsw.edu.au/wp-content/uploads/2023/12/NESA-Annual-Report-2022.pdf#page=24"
+    ],
+    "notes": [
+      "The Serbian Patriarch consecrated the chapel on 17 October 2026. The public email, telephone and institutional site lead to campus reception, which serves this college chapel. The address is the place of worship, rather than the college postal address."
+    ]
+  }
 }

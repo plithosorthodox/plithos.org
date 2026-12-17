@@ -11265,5 +11265,38 @@
         "reason": "The 2025 officiant is identified as the church rector in that report. In the current diocesan contact directory the same priest’s mobile is listed under Stari Majdan Parish; no dedicated Tomina or Donja Tramošnja contact appeared."
       }
     ]
+  },
+  "ba_bihac_petrovac_recurring_memorial_sites": {
+    "v": 1,
+    "country": "BA",
+    "checked": "2026-12-16",
+    "scope": "Fixed outdoor locations with recurring Orthodox memorial worship in Bihać-Petrovac",
+    "shard_counts": {
+      "sr-bihac-petrovac": {
+        "before": 212,
+        "after": 215
+      }
+    },
+    "new_rows": [
+      {
+        "id": "ba-sr-bp-janjila-petrovacka-cesta-memorial-worship-site",
+        "reason": "The diocese records public memorial worship at the same roadside monument in 2025 and 2026, apart from the Protection church in Janjila. Diocesan clergy lead the memorial. The Petrovac-Bihać Deanery covers Janjila. A parish assignment for the memorial itself is not documented."
+      },
+      {
+        "id": "ba-sr-bp-garavice-memorial-park-worship-site",
+        "reason": "The Bihać parish priest led public memorial worship at the park in 2024. The 2025 published account places a repeat service at the park and the city identifies the physical site. The July 2026 commemoration report distinguishes the cathedral Liturgy and the outdoor wreath-laying, so it is not counted as worship at the park."
+      },
+      {
+        "id": "ba-sr-bp-susnjar-memorial-worship-site",
+        "reason": "The diocese records the Bishop serving the public memorial at the complex. The 2026 report confirms a repeat public service at the complex itself, apart from the Liturgy at the existing Saints Peter and Paul church. Municipal heritage records identify the complex. No separately published chapel or parish assignment was found."
+      }
+    ],
+    "held": [
+      {
+        "name": "Rmanj village memorial worship site",
+        "reason": "The 2026 blessing identifies the memorial. Recurrence at the memorial itself has not been verified.",
+        "source": "https://www.eparhijabihackopetrovacka.org/ilindan-u-rmnju/"
+      }
+    ]
   }
 }
