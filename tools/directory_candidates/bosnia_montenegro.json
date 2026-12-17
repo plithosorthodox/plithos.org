@@ -7171,5 +7171,443 @@
         ]
       }
     ]
+  },
+  "zahumlje_bileca_gacko_ljubinje": {
+    "checked": "2026-12-16",
+    "counts": {
+      "verified_churches": 26,
+      "distinct_phones": 8,
+      "distinct_emails": 7
+    },
+    "notes": [
+      "Every venue is distinct from the active directory and earlier packets. Current contacts come from the named parish offices in the Diocese's live Trebinje-Dubrovnik directory. Several 2022 event reports name the then-priest. The current priest is assigned by the current parish group instead.",
+      "Trebinje's rural settlements including Bare in Ljubomir, Ždrijelovići, Dubočani, Gornje Vrbno, Jasen and Mosko are served by the Second Bileća Parish. The civic municipality is explicitly recorded separately from the ecclesiastical parent.",
+      "The Ždrijelovići sites have separate dedications and liturgical reports. The Dubočani Ascension site and Saints Peter and Paul above Dubočani at Petrinja are also separately attested. Rogojevina and the main Simijova church are separate sites, with Saint George and Saint Nicholas dedications.",
+      "The 2022 Medanići article is labeled First Gacko but names Aleksandar Gajić as the responsible priest. The civil roster explicitly places the village in Second Gacko, the subsequent Diocesan article identifies its church as a Second Gacko rural site, and the current diocese lists Gajić as its Second Gacko priest. This concordance determines parent and contact.",
+      "Izgori is First Gacko by municipality-published parish coverage, as well as the bishop's specific celebration at the church. Nadanići is the explicitly identified principal church of the Second Gacko parish.",
+      "Dubljani is physically in Trebinje and ecclesiastically in the Ljubinje parish. Kruševica near Ljubinje must not be confused with the Kruševice venue in the Sutorina cross-border parish.",
+      "Unconfirmed or outdoor-only candidates outside the packet include Dlakoše, Kapavica, Budoši and Kokorina. The last two had building work; currently no completed worship space was verified there."
+    ],
+    "sources": [
+      {
+        "id": "ba-sr-zah-church-baljci-archangel-michael",
+        "parent": "ba-sr-zah-parish-1-bilecka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-hramu-svetog-arhandjela-mihaila-na-baljcima/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-zlatista-paraskeve",
+        "parent": "ba-sr-zah-parish-1-bilecka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-na-zlatistu/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://eparhija-zahumskohercegovacka.com/?p=19552"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-mosko-protection",
+        "parent": "ba-sr-zah-parish-2-bilecka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-pokrova-presvete-bogorodice-na-mosku/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://trebinje.rs.ba/mjesne-zajednice/?script=lat"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-bare-ljubomir-peter-and-paul",
+        "parent": "ba-sr-zah-parish-2-bilecka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-svetih-apostola-petra-i-pavla-u-barama-2/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://trebinje.rs.ba/mjesne-zajednice/?script=lat"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-dubocani-ascension",
+        "parent": "ba-sr-zah-parish-2-bilecka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-vaznesenja-gospodnjeg-u-dubocanima/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://trebinje.rs.ba/mjesne-zajednice/?script=lat"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-zdrijelovici-saint-nicholas",
+        "parent": "ba-sr-zah-parish-2-bilecka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-svetog-nikole-u-zdrijelovicima/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://trebinje.rs.ba/mjesne-zajednice/?script=lat"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-gornje-vrbno-saint-basil",
+        "parent": "ba-sr-zah-parish-2-bilecka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-gornjem-vrbnu-2/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://trebinje.rs.ba/mjesne-zajednice/?script=lat"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-jasen-prophet-elijah",
+        "parent": "ba-sr-zah-parish-2-bilecka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-svetog-ilije-na-jasenu/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://trebinje.rs.ba/mjesne-zajednice/?script=lat"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-zdrijelovici-archangel-gabriel",
+        "parent": "ba-sr-zah-parish-2-bilecka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-arhangela-gavrila-u-zdrijelovuicima/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://trebinje.rs.ba/mjesne-zajednice/?script=lat"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-petrinja-dubocani-peter-and-paul",
+        "parent": "ba-sr-zah-parish-2-bilecka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-svetih-apostola-petra-i-pavla-na-petrinji/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://trebinje.rs.ba/mjesne-zajednice/?script=lat"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-rogojevina-saint-george",
+        "parent": "ba-sr-zah-parish-3-bilecka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/u-rogojevini-osveceno-zvono-na-novopodignutom-hramu-i-odrzan-sabor-bratstva-kuljica/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-zvijerina-prophet-elijah",
+        "parent": "ba-sr-zah-parish-3-bilecka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/ilindanski-sabor-u-zvijerini/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://www.herceg.tv/index.php/drustvo/34378/bileca-obiljezena-krsna-slava-hrama-svetog-proroka-ilije?lang=cir"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-todorici-saint-nicholas",
+        "parent": "ba-sr-zah-parish-3-bilecka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-u-todoricima/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-bogdasici-saint-basil",
+        "parent": "ba-sr-zah-parish-3-bilecka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-na-bogdasicima/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-plana-saint-george",
+        "parent": "ba-sr-zah-parish-3-bilecka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-na-planoj/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-podosoje-bileca-saint-george",
+        "parent": "ba-sr-zah-parish-3-bilecka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-podosoju/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-simijova-saint-nicholas",
+        "parent": "ba-sr-zah-parish-3-bilecka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/hramovna-slava-u-selu-simijova/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://eparhija-zahumskohercegovacka.org/liturgijsko-sabranje-i-praznicno-slavske-radosti-u-selu-simijova-kod-bilece/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-medanici-peter-cetinje",
+        "parent": "ba-sr-zah-parish-2-gatacka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-medanicima/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://gacko-rs.info/imenik/parohija-druga-gatacka/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-srdjevici-nicholas-myra",
+        "parent": "ba-sr-zah-parish-2-gatacka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/svete-liturgije-u-medanicima-i-srdjevicima/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://eparhija-zahumskohercegovacka.org/realizovan-projekat-fotografisanja-drevnijih-fresaka-na-podrucju-eparhije-zahumsko-hercegovacke-i-primorske/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-slivlja-nicholas-ohrid-zica",
+        "parent": "ba-sr-zah-parish-2-gatacka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-crkve-svetog-nikolaja-zickog-u-slivljima/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-fojnica-gacko-ascension",
+        "parent": "ba-sr-zah-parish-2-gatacka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/sveta-liturgija-u-fojnickom-hramu-svetog-vaznesenja-gospodnjeg/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://gacko-rs.info/imenik/parohija-druga-gatacka/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-nadanici-prophet-elijah",
+        "parent": "ba-sr-zah-parish-2-gatacka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/sveta-liturgija-na-teodorovu-subotu-u-nadanicima/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://gacko-rs.info/imenik/parohija-druga-gatacka/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-lukovice-saint-procopius",
+        "parent": "ba-sr-zah-parish-2-gatacka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/arhijerejska-liturgija-u-lukovicama/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://gacko-rs.info/osvecenje-hrama-svetog-velikomucenika-prokopija-u-lukovicama-kod-gacka/?sr_pismo=cir"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-izgori-prophet-elijah",
+        "parent": "ba-sr-zah-parish-1-gatacka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-izgorima/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://gacko-rs.info/imenik/parohija-prva-gatacka/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-dubljani-theotokos-nativity",
+        "parent": "ba-sr-zah-parish-ljubinje",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/liturgijsko-sabranje-u-dubljanima-2/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/MTT/Documents/%D0%9F%D1%80%D0%B8%D1%80%D1%83%D1%87%D0%BD%D0%B8%D0%BA%20%D0%B7%D0%B0%20%D0%BF%D0%BE%D0%BB%D0%B0%D0%B3%D0%B0%D1%9A%D0%B5%20%D0%B8%D1%81%D0%BF%D0%B8%D1%82%D0%B0%20%D0%B7%D0%B0%20%D1%82%D1%83%D1%80%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%BA%D0%BE%D0%B3%20%D0%B2%D0%BE%D0%B4%D0%B8%D1%87%D0%B0_044860065.pdf#page=260"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-krusevica-ljubinje-joanikije",
+        "parent": "ba-sr-zah-parish-ljubinje",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/osvecenje-hrama-u-krusevici/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      }
+    ]
+  },
+  "zahumlje_gacko_avtovac": {
+    "checked": "2026-12-16",
+    "counts": {
+      "new_venues": 13,
+      "updates": 6
+    },
+    "notes": [
+      "The official Diocese June 2026 service report announces that Gacko rector Saša Kojović transfers to Bileća. The public municipal First Gacko page confirms the city-level church community office landline 059/271-373, which also appears in the official Diocese roster. The shared number remains an institutional point of contact. The stale cleric mobile and email on First Gacko, and on the newly prepared Izgori row, should be replaced with the shared landline. No new assignment of the Gacko first or second parish to a named priest is inferred.",
+      "The Old Holy Trinity church is distinct from the new Holy Trinity church already on the directory town-square row. The Diocese and municipality confirm services in the old building in 2026. The church's exact street address remains unresolved, so its map pin and street are not inferred from the parish office.",
+      "The Municipality pages are published parish-supplied rosters, not general map listings. Avtovac's roster remains current enough for canonical identity in combination with the same incumbent and office published by the Diocese. The listed houses of worship without a newer individual service report appear in this official parish buildings roster as standing churches.",
+      "The Saint Peter Zimonjić church in Danići is today the monastery church of the existing monastery row. No new parish church row or parish contact is inferred for the monastery.",
+      "The Korićka Jama chapel is a worship site distinct from the existing Saint John of Kronstadt monastery and any village ossuary. The official Diocese archive confirms the responsible Avtovac priest and liturgical use, and the national broadcaster confirms the physical chapel in 2026.",
+      "The Avtovac municipal parish page expressly puts Hodžići and Korita among its villages in Bileća municipality. The Diocese worship article confirms the Protection church in Hodžići. The update corrects an existing Gacko municipality address without changing the canonical parent.",
+      "A municipal parish page labels a Saint Nicholas church in Jugovići. Current Diocesan liturgy, civil reporting and the Diocesan historical report name Holy Trinity or Descent of the Holy Spirit. No second Saint Nicholas venue is published until evidence establishes separate buildings.",
+      "Ulinje, Vrba, Cernica, and Jasenik remain unresolved for publication. The first two are parish territory but no new confirmed standing worship site was identified, and the latter two sites are described as medieval foundations.",
+      "Kazanci in Gacko, Bosnia and Herzegovina, is distinct from Gornji Kazanci in Montenegro. Avtovac does minister across the border, but the Rosters do not identify another site in Montenegro."
+    ],
+    "rows": [
+      {
+        "id": "ba-sr-zah-church-drazljevo-holy-cross",
+        "parent": "ba-sr-zah-parish-1-gatacka-parohija",
+        "sources": [
+          "https://gacko-rs.info/osvecenje-crkve-casnog-krsta-na-drazljevu/",
+          "https://gacko-rs.info/imenik/parohija-prva-gatacka/"
+        ],
+        "contact_sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://gacko-rs.info/imenik/parohija-prva-gatacka/",
+          "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-na-praznik-svih-svetih-sluzio-u-gacku/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-cemerno-saint-paraskeva",
+        "parent": "ba-sr-zah-parish-1-gatacka-parohija",
+        "sources": [
+          "https://gacko-rs.info/osvecenje-crkve-svete-petke-na-cemernu/",
+          "https://gacko-rs.info/imenik/parohija-prva-gatacka/"
+        ],
+        "contact_sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://gacko-rs.info/imenik/parohija-prva-gatacka/",
+          "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-na-praznik-svih-svetih-sluzio-u-gacku/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-old-holy-trinity-gacko",
+        "parent": "ba-sr-zah-parish-1-gatacka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-na-praznik-svih-svetih-sluzio-u-gacku/",
+          "https://gacko-rs.info/za-bogojavljenje-sveta-liturgija-i-vodoosvecenje-u-starom-hramu-svete-trojice-pogruzavanje-u-jezeru-vrba/",
+          "https://gacko-rs.info/aktivnosti-u-gacku/hramovi-u-parohiji/"
+        ],
+        "contact_sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://gacko-rs.info/imenik/parohija-prva-gatacka/",
+          "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-na-praznik-svih-svetih-sluzio-u-gacku/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-samobor-saint-sava-gacko",
+        "parent": "ba-sr-zah-parish-avtovac",
+        "sources": [
+          "https://gacko-rs.info/imenik/parohija-avtovacka/",
+          "https://gacko-rs.info/aktivnosti-u-gacku/hramovi-u-parohiji/"
+        ],
+        "contact_sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://gacko-rs.info/imenik/parohija-avtovacka/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-gareva-holy-trinity",
+        "parent": "ba-sr-zah-parish-avtovac",
+        "sources": [
+          "https://gacko-rs.info/imenik/parohija-avtovacka/",
+          "https://gacko-rs.info/aktivnosti-u-gacku/hramovi-u-parohiji/",
+          "https://www.kons.gov.ba/data/Novi%20dokumenti/Peticije/Privremena_lista_sa_donesenim_odlukama_-_cirilica.pdf#page=4"
+        ],
+        "contact_sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://gacko-rs.info/imenik/parohija-avtovacka/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-berusica-prophet-elijah",
+        "parent": "ba-sr-zah-parish-avtovac",
+        "sources": [
+          "https://gacko-rs.info/imenik/parohija-avtovacka/",
+          "https://gacko-rs.info/aktivnosti-u-gacku/hramovi-u-parohiji/"
+        ],
+        "contact_sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://gacko-rs.info/imenik/parohija-avtovacka/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-dobrelji-saint-nicholas",
+        "parent": "ba-sr-zah-parish-avtovac",
+        "sources": [
+          "https://gacko-rs.info/imenik/parohija-avtovacka/",
+          "https://gacko-rs.info/aktivnosti-u-gacku/hramovi-u-parohiji/"
+        ],
+        "contact_sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://gacko-rs.info/imenik/parohija-avtovacka/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-kazanci-gacko-michael",
+        "parent": "ba-sr-zah-parish-avtovac",
+        "sources": [
+          "https://gacko-rs.info/imenik/parohija-avtovacka/",
+          "https://gacko-rs.info/aktivnosti-u-gacku/hramovi-u-parohiji/"
+        ],
+        "contact_sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://gacko-rs.info/imenik/parohija-avtovacka/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-stepen-holy-archangel-michael",
+        "parent": "ba-sr-zah-parish-avtovac",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=14861.html",
+          "https://gacko-rs.info/imenik/parohija-avtovacka/",
+          "https://gacko-rs.info/aktivnosti-u-gacku/hramovi-u-parohiji/"
+        ],
+        "contact_sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://gacko-rs.info/imenik/parohija-avtovacka/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-miholjace-saint-nicholas",
+        "parent": "ba-sr-zah-parish-avtovac",
+        "sources": [
+          "https://gacko-rs.info/imenik/parohija-avtovacka/",
+          "https://gacko-rs.info/aktivnosti-u-gacku/hramovi-u-parohiji/"
+        ],
+        "contact_sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://gacko-rs.info/imenik/parohija-avtovacka/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-koricka-jama-serbian-new-martyrs",
+        "parent": "ba-sr-zah-parish-avtovac",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=17900.html",
+          "https://gacko-rs.info/imenik/parohija-avtovacka/",
+          "https://www.rts.rs/tv/rts1/6019700/koricka-jama---vapaj-zivota.html"
+        ],
+        "contact_sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://gacko-rs.info/imenik/parohija-avtovacka/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-domrke-demetrius-of-thessaloniki",
+        "parent": "ba-sr-zah-parish-2-gatacka-parohija",
+        "sources": [
+          "https://gacko-rs.info/svete-liturgije-u-domrkama-i-lukovicama-14-i-15-marta/",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=10289.html",
+          "https://gacko-rs.info/imenik/parohija-druga-gatacka/"
+        ],
+        "contact_sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://gacko-rs.info/imenik/parohija-druga-gatacka/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-gracanica-gacko-saint-nicholas",
+        "parent": "ba-sr-zah-parish-2-gatacka-parohija",
+        "sources": [
+          "https://www.radiogacko.com/raspored-bogosluzenja-za-vrijeme-bozicnih-praznika-u-drugoj-gatackoj-parohiji/?script=cir",
+          "https://gacko-rs.info/imenik/parohija-druga-gatacka/",
+          "https://gacko-rs.info/aktivnosti-u-gacku/hramovi-u-parohiji/"
+        ],
+        "contact_sources": [
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+          "https://gacko-rs.info/imenik/parohija-druga-gatacka/"
+        ]
+      }
+    ],
+    "source_aliases": {
+      "src": "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "av": "https://gacko-rs.info/imenik/parohija-avtovacka/",
+      "first": "https://gacko-rs.info/imenik/parohija-prva-gatacka/",
+      "second": "https://gacko-rs.info/imenik/parohija-druga-gatacka/",
+      "venue": "https://gacko-rs.info/aktivnosti-u-gacku/hramovi-u-parohiji/",
+      "transfer": "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-na-praznik-svih-svetih-sluzio-u-gacku/"
+    }
   }
 }

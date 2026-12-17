@@ -5,9 +5,9 @@
   "policy": "Only current named bodies supported by first-party rosters are published. Count-only rows, unnamed rows, noncurrent bodies, third-party discoveries, and unproven physical merges remain here.",
   "published_summary": {
     "deanery_rows": 74,
-    "diocesan_body_rows": 3117,
+    "diocesan_body_rows": 3120,
     "synod_direct_rows": 6,
-    "bulgaria_rows": 3197,
+    "bulgaria_rows": 3200,
     "direct_russia_rows": 2,
     "direct_romania_rows": 1,
     "body_counts_by_diocese": {
@@ -17,7 +17,7 @@
       "bg-vidin": 66,
       "bg-vratsa": 14,
       "bg-dorostol": 50,
-      "bg-lovech": 148,
+      "bg-lovech": 151,
       "bg-nevrokop": 199,
       "bg-pleven": 21,
       "bg-plovdiv": 497,
@@ -33,7 +33,7 @@
       "bg-vidin": 71,
       "bg-vratsa": 18,
       "bg-dorostol": 53,
-      "bg-lovech": 153,
+      "bg-lovech": 156,
       "bg-nevrokop": 204,
       "bg-pleven": 23,
       "bg-plovdiv": 506,
@@ -1457,6 +1457,23 @@
         "id": "bg-veliko-tarnovo-svishtov-svishtov-apostles-peter-and-paul",
         "why": "Uncorroborated old area code and local number format. Published locality retained."
       }
+    ]
+  },
+  "current_lovech_church_contact_review": {
+    "checked": "2026-12-16",
+    "new_worship_sites": 3,
+    "updated_rows": 13,
+    "sources": [
+      "https://bg-patriarshia.bg/lovech-diocese-administration",
+      "https://bg-patriarshia.bg/lovech-diocese-temples",
+      "https://eparhia-lovech.predanie.bg/",
+      "https://bg-patriarshia.bg/news/sv-sinod-opredeli-listata-s-dostoizbiraemite-episkopi-kandid--4"
+    ],
+    "notes": [
+      "The synod records the vacant episcopal seat and January 2027 election. Use the standing office, without treating an older clergy roster as a current office appointment.",
+      "The earlier Troyan dean died in August 2026. The diocese names Voyden Bozhkov as the current dean; no old personal contact is carried over.",
+      "The parish phone for Ribaritsa is published in the diocesan roster. The newer consecrated worship venue is confirmed in 2026.",
+      "Use the permanent 2026 Botevgrad municipal phone listing alongside the governing roster."
     ]
   }
 }

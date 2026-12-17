@@ -134,7 +134,8 @@ ROWS = [
       seat="Lovech", country="BG",
       address=[u"ул. \"Черковна\"№12", u"гр. Ловеч - 5500"],
       rank="Diocese",
-      sources=[BG + "lovech-diocese-administration", BG_LIST, BG_STATUTE]),
+      site="https://eparhia-lovech.predanie.bg/",
+      sources=["https://eparhia-lovech.predanie.bg/", BG + "lovech-diocese-administration", BG_STATUTE]),
 
  dict(id="bg-nevrokop", parent="bulgaria",
       name="Diocese of Nevrokop",

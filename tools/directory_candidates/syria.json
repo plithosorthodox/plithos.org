@@ -7,13 +7,13 @@
     "an-akkar": 5,
     "an-homs": 2,
     "an-lattakia": 6,
-    "antioch": 37,
+    "antioch": 40,
     "russia": 1,
     "romania": 1,
     "an-hama": 10,
     "an-aleppo": 2,
     "an-bosra": 4,
-    "total": 68,
+    "total": 71,
     "canonical_jurisdictions_represented": 3
   },
   "candidates": [
@@ -359,6 +359,27 @@
         "name": "Dormition in Tin al-Sabil",
         "reason": "University of Balamand recognizes Orthodox ownership and visit report said the patriarch visited a parish of the community shared with Barshin, but latest exact site activity unknown."
       }
+    ]
+  },
+  "damascus_current_monastery_venues": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "region": "Antiochian Patriarchate, Damascus and Rural Damascus with one western monastery contact",
+    "findings": [
+      "Saint Paisios is separate from Saint Anthony in Jaramana. Exact official Patriarchal Great Compline and Sunday liturgy of 4 January 2026; street and direct contact not identified.",
+      "Tal Kawkab landline 00963 11 6816496 and mobile 00963 944 294978 verified by visually inspecting official PDF page 212; the third numeric line is fax. Search-engine OCR of the landline is wrong.",
+      "Saint Christopher is the Antiochian patriarchal retreat monastery, distinct from nearby Syriac Orthodox Saint Ephrem and the Melkite monastery of Prophet Elias. A Syriac diocesan group used Saint Christopher in August 2026 as a guest. Its onsite church and newer conference centre belong to the same site; regular public service schedule not identified.",
+      "Cherubim shares Saint George monastery's mailing address but the physical venue is in the Qalamoun Mountains outside Saydnaya. Preserve existing phone. Saint George's post box is not a physical venue address.",
+      "Saint George Saydnaya yearbook site www.msgchp.com redirects to 789club.help through a loop. Omit. Published email listed; operational delivery not tested.",
+      "Saint George Maalula Christmas 2024 and ancient Saint Thomas Saydnaya under review. The candidate list does not establish current visiting or service times."
+    ],
+    "sources": [
+      "https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf#page=211",
+      "https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf#page=212",
+      "https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf#page=218",
+      "https://www.antiochpatriarchate.org/ar/page/%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D9%88%D8%A8%D9%8A%D9%85-%D8%B5%D9%8A%D8%AF%D9%86%D8%A7%D9%8A%D8%A7-%D8%A7%D9%84%D8%A8%D8%B7%D8%B1%D9%8A%D8%B1%D9%83%D9%8A/143/",
+      "https://antiochpatriarchate.org/en/patriarchate-news-en/his-beatitude-patriarch-john-x-at-great-compline-in-saint-paisios-the-athonite-church-jaramana/",
+      "https://old.antiochpatriarchate.org/ar/page/%D9%82%D8%AF%D8%A7%D8%B3-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-%D9%83%D9%86%D9%8A%D8%B3%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3-%D8%A8%D8%A7%D9%8A%D8%B3%D9%8A%D9%88%D8%B3-%D8%A7%D9%84%D8%A2%D8%AB%D9%88%D8%B3%D9%8A/3037/"
     ]
   }
 }

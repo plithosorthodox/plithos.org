@@ -2143,17 +2143,19 @@
       "89240 Gacko, Bosnia and Herzegovina"
     ],
     "sources": [
-      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://gacko-rs.info/imenik/parohija-prva-gatacka/",
+      "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-na-praznik-svih-svetih-sluzio-u-gacku/"
     ],
     "checked": "2026-12-16",
     "phones": [
-      "+387 65 876 701"
+      "+387 59 271 373"
     ],
-    "emails": [
-      "sasakojovic@gmail.com"
-    ],
+    "emails": [],
     "contact_sources": [
-      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://gacko-rs.info/imenik/parohija-prva-gatacka/",
+      "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-na-praznik-svih-svetih-sluzio-u-gacku/"
     ],
     "contact_checked": "2026-12-16"
   },
@@ -17710,5 +17712,89 @@
       "https://gotrebinje.com/sr/destinations/crkva-sv-vasilija-tvrdoskog-i-ostroskog/"
     ],
     "checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-izgori-prophet-elijah": {
+    "phones": [
+      "+387 59 271 373"
+    ],
+    "emails": [],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://gacko-rs.info/imenik/parohija-prva-gatacka/",
+      "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-na-praznik-svih-svetih-sluzio-u-gacku/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-avtovac-basil-of-ostrog": {
+    "phones": [
+      "+387 59 474 160",
+      "+387 65 818 035"
+    ],
+    "emails": [
+      "miodrag33@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://gacko-rs.info/imenik/parohija-avtovacka/"
+    ],
+    "contact_checked": "2026-12-16",
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-avtovcu-3/",
+      "https://eparhija-zahumskohercegovacka.org/preobrazenje-gospodnje-u-avtovcu/?page_number_0=1",
+      "https://gacko-rs.info/imenik/parohija-avtovacka/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zah-hodzici-protection-theotokos": {
+    "phones": [
+      "+387 59 474 160",
+      "+387 65 818 035"
+    ],
+    "emails": [
+      "miodrag33@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://gacko-rs.info/imenik/parohija-avtovacka/"
+    ],
+    "contact_checked": "2026-12-16",
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-hodzicima/",
+      "https://gacko-rs.info/imenik/parohija-avtovacka/",
+      "https://www.granpol.gov.ba/data/akt/oglasi/pdf/Izmjene%20i%20dopune%20sporazuma%20sa%20Crnom%20Gorom%204-22%20%281%29.pdf#page=5"
+    ],
+    "checked": "2026-12-16",
+    "address": [
+      "Hodžići, Bileća",
+      "Bosnia and Herzegovina"
+    ]
+  },
+  "ba-sr-zah-jugovici-holy-trinity": {
+    "phones": [
+      "+387 59 271 373",
+      "+387 66 689 868"
+    ],
+    "emails": [
+      "alexiongajic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://gacko-rs.info/imenik/parohija-druga-gatacka/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-ljeskov-dub-serbian-new-martyrs": {
+    "phones": [
+      "+387 59 271 373",
+      "+387 66 689 868"
+    ],
+    "emails": [
+      "alexiongajic@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://gacko-rs.info/imenik/parohija-druga-gatacka/"
+    ],
+    "contact_checked": "2026-12-16"
   }
 }

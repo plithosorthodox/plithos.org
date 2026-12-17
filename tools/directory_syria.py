@@ -501,6 +501,70 @@ LEVANT_ROWS = {'an-akkar': [{'id': 'sy-an-akkar-tartus-office',
                   'checked': '2026-12-16',
                   'address': ['Saya, Tartus Governorate, Syria']}]}
 
+DAMASCUS_REVIEW = {'sy-an-saint-george-saydnaya-monastery': {'address': ['Saint George Patriarchal Monastery',
+                                                       'Saydnaya, Rural Damascus, Syria'],
+                                           'phones': ['+963115950646', '+963115955882'],
+                                           'emails': ['sgssay@mail.sy'],
+                                           'contact_sources': ['https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf#page=212'],
+                                           'contact_checked': '2026-12-16'},
+ 'sy-an-saint-george-al-homeyra-monastery': {'phones': ['+963317730113', '+963317731101'],
+                                             'emails': ['Saintgeorgesalhomeyra@gmail.com'],
+                                             'contact_sources': ['https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf#page=211'],
+                                             'contact_checked': '2026-12-16'},
+ 'sy-an-cherubim-saydnaya-monastery': {'address': ['Cherubim Patriarchal Monastery, Qalamoun '
+                                                   'Mountains',
+                                                   'Saydnaya, Rural Damascus, Syria'],
+                                       'sources': ['https://www.antiochpatriarchate.org/ar/page/%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D9%88%D8%A8%D9%8A%D9%85-%D8%B5%D9%8A%D8%AF%D9%86%D8%A7%D9%8A%D8%A7-%D8%A7%D9%84%D8%A8%D8%B7%D8%B1%D9%8A%D8%B1%D9%83%D9%8A/143/',
+                                                   'https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf#page=212']}}
+for _row in DIRECT_ANTIOCH_ROWS:
+    _row.update(DAMASCUS_REVIEW.get(_row["id"], {}))
+DIRECT_ANTIOCH_ROWS += ({'id': 'sy-an-jaramana-saint-paisios',
+  'parent': 'antioch',
+  'country': 'SY',
+  'name': 'Church of Saint Paisios the Athonite in Jaramana',
+  'local': 'كنيسة القديس بايسيوس الآثوسي - جرمانا',
+  'kind': 'parish',
+  'rank': 'Church',
+  'seat': 'Jaramana',
+  'address': ['Jaramana, Rural Damascus, Syria'],
+  'sources': ['https://antiochpatriarchate.org/en/patriarchate-news-en/his-beatitude-patriarch-john-x-at-great-compline-in-saint-paisios-the-athonite-church-jaramana/',
+              'https://old.antiochpatriarchate.org/ar/page/%D9%82%D8%AF%D8%A7%D8%B3-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-%D9%83%D9%86%D9%8A%D8%B3%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3-%D8%A8%D8%A7%D9%8A%D8%B3%D9%8A%D9%88%D8%B3-%D8%A7%D9%84%D8%A2%D8%AB%D9%88%D8%B3%D9%8A/3037/'],
+  'checked': '2026-12-16'},
+ {'id': 'sy-an-tal-kawkab-saint-paul-vision-monastery',
+  'parent': 'antioch',
+  'country': 'SY',
+  'name': 'Vision of Saint Paul the Apostle Patriarchal Monastery',
+  'local': 'دير رؤيا القديس بولس الرسول - تل كوكب',
+  'kind': 'monastery',
+  'rank': 'Patriarchal Monastery',
+  'seat': 'Tal Kawkab',
+  'address': ['Tal Kawkab, Damascus-Quneitra Road', 'Qatana District, Rural Damascus, Syria'],
+  'sources': ['https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf#page=212',
+              'https://www.mecc.org/regionalar/2023/6/29/-',
+              'https://comesyria.com/ar/amakin/dayr-al-ruya-kawkab'],
+  'checked': '2026-12-16',
+  'phones': ['+963116816496', '+963944294978'],
+  'emails': ['archmatt.ziad@gmail.com'],
+  'contact_sources': ['https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf#page=212'],
+  'contact_checked': '2026-12-16'},
+ {'id': 'sy-an-maaret-saydnaya-saint-christopher-monastery',
+  'parent': 'antioch',
+  'country': 'SY',
+  'name': 'Saint Christopher Patriarchal Monastery',
+  'local': 'دير القديس خريستوفورس البطريركي',
+  'kind': 'monastery',
+  'rank': 'Patriarchal Monastery',
+  'seat': "Ma'aret Saydnaya",
+  'address': ['Off Damascus-Saydnaya-Maalula Road', "Ma'aret Saydnaya, Rural Damascus, Syria"],
+  'sources': ['https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf#page=218',
+              'https://www.qenshrin.com/archives/qen/%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3-%D8%AE%D8%B1%D9%8A%D8%B3%D8%AA%D9%88%D9%81%D9%88%D8%B1%D8%B3',
+              'https://alepposuryoye.org/bishopric-news-ar/%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D8%A3%D8%AD%D8%AF-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D9%85%D8%AE%D9%8A%D9%85-%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A9-%D9%85%D8%B9-%D8%B3%D9%84%D9%8A%D9%85/'],
+  'checked': '2026-12-16',
+  'phones': ['+963115950774'],
+  'emails': [],
+  'contact_sources': ['https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf#page=218'],
+  'contact_checked': '2026-12-16'})
+
 WESTERN_ROWS = {'an-lattakia': [{'id': 'sy-an-lattakia-saint-george-cathedral',
                   'parent': 'an-lattakia',
                   'country': 'SY',
@@ -783,13 +847,13 @@ ROWS = {
 EXPECTED = {'an-akkar': 5,
  'an-homs': 2,
  'an-lattakia': 6,
- 'antioch': 37,
+ 'antioch': 40,
  'russia': 1,
  'romania': 1,
  'an-hama': 10,
  'an-aleppo': 2,
  'an-bosra': 4}
-EXPECTED_TOTAL = 68
+EXPECTED_TOTAL = 71
 ALLOWED_KINDS = {"parish", "monastery", "seat"}
 ALLOWED_RANKS = {
     "Church", "Cathedral", "Patriarchal Monastery", "Metochion", "Community",
@@ -906,11 +970,11 @@ def build():
                    for value in contact[key]):
             raise ValueError("%s contact map has an empty value" % row_id)
     if sum(bool(value["emails"] or value["phones"])
-           for value in CONTACTS.values()) != 28:
+           for value in CONTACTS.values()) != 30:
         raise ValueError("Syria contact-bearing row total is out of sync")
-    if sum(len(value["emails"]) for value in CONTACTS.values()) != 3:
+    if sum(len(value["emails"]) for value in CONTACTS.values()) != 6:
         raise ValueError("Syria email total is out of sync")
-    if sum(len(value["phones"]) for value in CONTACTS.values()) != 33:
+    if sum(len(value["phones"]) for value in CONTACTS.values()) != 36:
         raise ValueError("Syria phone total is out of sync")
     if sum(EXPECTED.values()) != EXPECTED_TOTAL:
         raise ValueError("Syria branch total must remain %d" % EXPECTED_TOTAL)

@@ -1,0 +1,260 @@
+{
+  "v": 1,
+  "checked": "2026-12-16",
+  "updates": {
+    "bg-lovech-lovech": {
+      "sources": [
+        "https://bg-patriarshia.bg/lovech-diocese-administration",
+        "https://eparhia-lovech.predanie.bg/"
+      ],
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://bg-patriarshia.bg/lovech-diocese-administration",
+        "https://eparhia-lovech.predanie.bg/"
+      ],
+      "phones": [
+        "+359 988 852 742"
+      ],
+      "emails": [
+        "lovchanska_eparhia@abv.bg"
+      ],
+      "address": [
+        "ул. Черковна 12, 5500 Ловеч"
+      ],
+      "address_source": "https://bg-patriarshia.bg/lovech-diocese-administration"
+    },
+    "bg-lovech-botevgrad": {
+      "sources": [
+        "https://bg-patriarshia.bg/lovech-diocese-temples",
+        "https://anafora.bg/66604-2/?mo=9&yr=2026",
+        "https://botevgrad.bg/data/pages/files/1764074132.pdf?a=1764107135#page=10"
+      ],
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://bg-patriarshia.bg/lovech-diocese-temples",
+        "https://anafora.bg/66604-2/?mo=9&yr=2026",
+        "https://botevgrad.bg/data/pages/files/1764074132.pdf?a=1764107135#page=10"
+      ],
+      "phones": [
+        "+359 888 278 797",
+        "+359 723 60041"
+      ]
+    },
+    "bg-lovech-pirdop": {
+      "sources": [
+        "https://bg-patriarshia.bg/news/arhiereyska-sv-liturgia-i-sveshtenicheska-konferentsia-v-gr--1",
+        "https://bg-patriarshia.bg/statute"
+      ],
+      "checked": "2026-12-16"
+    },
+    "bg-lovech-lovech-letnitsa-great-martyr-theodore-tyro": {
+      "sources": [
+        "https://bg-patriarshia.bg/lovech-diocese-temples"
+      ],
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://bg-patriarshia.bg/lovech-diocese-temples"
+      ],
+      "phones": [
+        "+359 899 955 513"
+      ]
+    },
+    "bg-lovech-lovech-lovech-great-martyr-kyriaki": {
+      "sources": [
+        "https://bg-patriarshia.bg/lovech-diocese-temples",
+        "https://www.lovech.bg/bg/zabelezhitelnosti/hram-sveta-velikomachenitsa-nedelya"
+      ],
+      "checked": "2026-12-16",
+      "address": [
+        "кв. Вароша, Ловеч"
+      ],
+      "address_source": "https://www.lovech.bg/bg/zabelezhitelnosti/hram-sveta-velikomachenitsa-nedelya"
+    },
+    "bg-lovech-lovech-lovech-dormition-of-the-theotokos": {
+      "sources": [
+        "https://bg-patriarshia.bg/lovech-diocese-temples",
+        "https://www.lovech.bg/bg/zabelezhitelnosti/hram-uspenie-bogorodichno",
+        "https://www.lovech.bg/bg/novini/lovech-otbelyaza-153-godini-ot-gibelta-na-vasil-levski"
+      ],
+      "checked": "2026-12-16",
+      "address": [
+        "кв. Вароша, до музея Васил Левски, Ловеч"
+      ],
+      "address_source": "https://www.lovech.bg/bg/zabelezhitelnosti/hram-uspenie-bogorodichno"
+    },
+    "bg-lovech-troyan-troyan-venerable-paraskeva": {
+      "sources": [
+        "https://bg-patriarshia.bg/lovech-diocese-temples",
+        "https://visit.troyan.bg/novini/author/171-superuser?start=560"
+      ],
+      "checked": "2026-12-16",
+      "address": [
+        "Център, Троян"
+      ],
+      "address_source": "https://visit.troyan.bg/novini/author/171-superuser?start=560"
+    },
+    "bg-lovech-teteven-teteven-all-saints": {
+      "sources": [
+        "https://bg-patriarshia.bg/lovech-diocese-temples",
+        "https://www.teteven.bg/index.php/2016-07-27-14-47-27/2016-08-04-07-48-36/item/2942-cyrkva-teteven"
+      ],
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://bg-patriarshia.bg/lovech-diocese-temples"
+      ],
+      "phones": [
+        "+359 887 458 908"
+      ],
+      "address": [
+        "Център, Тетевен"
+      ],
+      "address_source": "https://www.teteven.bg/index.php/2016-07-27-14-47-27/2016-08-04-07-48-36/item/2942-cyrkva-teteven"
+    },
+    "bg-lovech-teteven-ribaritsa-great-martyr-panteleimon": {
+      "sources": [
+        "https://bg-patriarshia.bg/lovech-diocese-temples",
+        "https://www.bta.bg/bg/news/bulgaria/regional-news/oblast-lovech/1174218-lovchanskiyat-mitropolit-gavriil-otsluzhi-sveta-liturgiya-na-hramoviya-praznik-n",
+        "https://www.oink.bg/biz/hram_sveti111381"
+      ],
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://bg-patriarshia.bg/lovech-diocese-temples"
+      ],
+      "phones": [
+        "+359 887 516 055"
+      ],
+      "address": [
+        "ул. Георги Бенковски, 5720 Рибарица"
+      ],
+      "address_source": "https://www.oink.bg/biz/hram_sveti111381"
+    },
+    "bg-lovech-teteven-teteven-prophet-elijah": {
+      "sources": [
+        "https://bg-patriarshia.bg/lovech-diocese-temples",
+        "https://bg-patriarshia.bg/news/svetli-vtornik-v-tetevenski-manastir-sv-pror-ilia"
+      ],
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://bg-patriarshia.bg/lovech-diocese-temples",
+        "https://bg-patriarshia.bg/news/svetli-vtornik-v-tetevenski-manastir-sv-pror-ilia"
+      ],
+      "phones": [
+        "+359 887 516 055"
+      ]
+    },
+    "bg-lovech-botevgrad-botevgrad-ascension-of-the-lord": {
+      "sources": [
+        "https://bg-patriarshia.bg/lovech-diocese-temples",
+        "https://anafora.bg/66604-2/?mo=9&yr=2026",
+        "https://botevgrad.bg/data/pages/files/1764074132.pdf?a=1764107135#page=10"
+      ],
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://bg-patriarshia.bg/lovech-diocese-temples",
+        "https://anafora.bg/66604-2/?mo=9&yr=2026",
+        "https://botevgrad.bg/data/pages/files/1764074132.pdf?a=1764107135#page=10"
+      ],
+      "phones": [
+        "+359 723 60041",
+        "+359 888 278 797",
+        "+359 889 222 679"
+      ]
+    },
+    "bg-lovech-botevgrad-botevgrad-dormition-of-the-theotokos": {
+      "sources": [
+        "https://bg-patriarshia.bg/lovech-diocese-temples",
+        "https://botevgrad.bg/data/pages/files/1764074132.pdf?a=1764107135#page=10"
+      ],
+      "checked": "2026-12-16",
+      "contact_checked": "2026-12-16",
+      "contact_sources": [
+        "https://bg-patriarshia.bg/lovech-diocese-temples",
+        "https://botevgrad.bg/data/pages/files/1764074132.pdf?a=1764107135#page=10"
+      ],
+      "phones": [
+        "+359 988 971 017"
+      ]
+    },
+    "bg-lovech-pirdop-pirdop-dormition-of-the-theotokos": {
+      "sources": [
+        "https://bg-patriarshia.bg/lovech-diocese-temples",
+        "https://bg-patriarshia.bg/news/arhiereyska-sv-liturgia-i-sveshtenicheska-konferentsia-v-gr--1",
+        "https://pirdop.bg/images/docs/2024/Stefka/GDPO/100420024/Doklad.pdf#page=12"
+      ],
+      "checked": "2026-12-16",
+      "address": [
+        "ул. Кап. Михаил Баторски 7, Пирдоп"
+      ],
+      "address_source": "https://pirdop.bg/images/docs/2024/Stefka/GDPO/100420024/Doklad.pdf#page=12"
+    }
+  },
+  "rows_by_parent": {
+    "bg-lovech": [
+      {
+        "id": "bg-lovech-lovech-cyril-methodius-cathedral",
+        "parent": "bg-lovech-lovech",
+        "name": "Saints Cyril and Methodius Cathedral in Lovech",
+        "local": "Катедрален храм Свети свети Кирил и Методий",
+        "seat": "Ловеч",
+        "kind": "parish",
+        "rank": "Cathedral",
+        "country": "BG",
+        "sources": [
+          "https://bg-patriarshia.bg/lovech-diocese-temples",
+          "https://www.lovech.bg/bg/zabelezhitelnosti/katedralen-hram-svsv-kiril-i-metodiy/",
+          "https://churchesbg.one/lovech/churches-lovech/"
+        ],
+        "checked": "2026-12-16",
+        "address": [
+          "пл. Свобода 1, Ловеч"
+        ],
+        "address_source": "https://churchesbg.one/lovech/churches-lovech/"
+      },
+      {
+        "id": "bg-lovech-krushuna-transfiguration",
+        "parent": "bg-lovech-lovech",
+        "name": "Transfiguration of the Lord Chapel in Krushuna",
+        "local": "Параклис Свето Преображение Господне",
+        "seat": "Крушуна",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "BG",
+        "sources": [
+          "https://bg-patriarshia.bg/lovech-diocese-temples",
+          "https://eparhia-lovech.predanie.bg/%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8/%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8-%D0%BE%D1%82-%D0%B5%D0%BF%D0%B0%D1%80%D1%85%D0%B8%D1%8F%D1%82%D0%B0/2510-%D0%B0%D1%80%D1%85%D0%B8%D0%B5%D1%80%D0%B5%D0%B9%D1%81%D0%BA%D0%B0-%D1%81%D0%B2-%D0%BB%D0%B8%D1%82%D1%83%D1%80%D0%B3%D0%B8%D1%8F-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B0%D0%B7%D0%BD%D0%B8%D0%BA%D0%B0-%D0%BF%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5"
+        ],
+        "checked": "2026-12-16",
+        "address": [
+          "парк Маарата, Крушуна"
+        ],
+        "address_source": "https://bg-patriarshia.bg/lovech-diocese-temples"
+      },
+      {
+        "id": "bg-lovech-troyan-dlazhkovska-axion-estin",
+        "parent": "bg-lovech-troyan",
+        "name": "It Is Truly Meet Icon of the Theotokos Chapel in Troyan",
+        "local": "Параклис Света Богородица Достойно есть",
+        "seat": "Троян",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "BG",
+        "sources": [
+          "https://bg-patriarshia.bg/lovech-diocese-temples",
+          "https://eparhia-lovech.predanie.bg/%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8?start=675"
+        ],
+        "checked": "2026-12-16",
+        "address": [
+          "махала Длъжковска, Троян"
+        ],
+        "address_source": "https://bg-patriarshia.bg/lovech-diocese-temples"
+      }
+    ]
+  }
+}

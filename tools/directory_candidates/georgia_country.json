@@ -30,7 +30,8 @@
     "ge-borjomi": 13,
     "ge-akhaltsikhe": 13,
     "ge-akhalkalaki": 7,
-    "ge-tsalka": 4
+    "ge-tsalka": 4,
+    "ge-sagarejo": 12
   },
   "candidates": [
     {
@@ -2602,6 +2603,227 @@
       "Tsalka Cathedral is distinct from Gantiadi Transfiguration Church. The Patriarchate's service notice described receiving the relics of Saint George Karslidis at Tsalka Cathedral, while the serving priest identified their current permanent placement and annual liturgy at Gantiadi in a 2026 interview.",
       "Bediani's contemporaneous convent community and formal ecclesiastical title are separate from the historical church fabric variously called Nativity and Dormition. The child rehabilitation programme linked to the separate Saint George Mtatsmindeli convent is not the name of the Bediani worship institution.",
       "No direct church-owned websites, current published institutional contact phones or emails verified in this first pass."
+    ]
+  },
+  "sagarejo_current_venues_review": {
+    "v": 1,
+    "scope": "Georgian Orthodox Sagarejo and Ninotsminda eparchy, current area churches, and operating Davit Gareja monasteries",
+    "checked": "2026-12-16",
+    "reviewed": [
+      {
+        "id": "ge-sagarejo-sagarejo-st-dodo-cathedral",
+        "sources": [
+          "https://tia.ge/269504-cnobilia-sad-dakrdzalaven-mama-teimurazs.html",
+          "https://www.heritagesites.ge/uploads/files/6094395aeb684.pdf#page=290",
+          "https://madloba.info/ka/sagarejo/kuda-poiti/tserkov-sviatogo-dodo-garedzheli/"
+        ],
+        "address_source": "https://tia.ge/269504-cnobilia-sad-dakrdzalaven-mama-teimurazs.html"
+      },
+      {
+        "id": "ge-sagarejo-sagarejo-saints-peter-paul",
+        "sources": [
+          "https://sazu.ge/posts/post/2981",
+          "https://erekle.archive.gov.ge/places/11/sagarejotvalsagarejo",
+          "https://madloba.info/en/sagarejo/kuda-poiti/peter-paul-church-sagarejo/"
+        ],
+        "address_source": "https://locvani.ge/tadzrebi/sia/s"
+      },
+      {
+        "id": "ge-sagarejo-ninotsminda-st-nino-cathedral-convent",
+        "sources": [
+          "https://orthodoxy.ge/tsnobarebi/monastrebi.htm",
+          "https://mematiane.ge/docs/17524829566874c48c538d.pdf#page=11",
+          "https://www.geotour.ge/ka/destinations/sagarejo"
+        ],
+        "address_source": "https://www.geotour.ge/ka/destinations/sagarejo"
+      },
+      {
+        "id": "ge-sagarejo-didi-chailuri-nativity-theotokos",
+        "sources": [
+          "https://tia.ge/269504-cnobilia-sad-dakrdzalaven-mama-teimurazs.html",
+          "https://www.alia.ge/mtsukharebas-gamovthqvamth-mghvdel-theimurazis-gardatsvalebis-gamo-sapatriarqo-samdzimris-tserils-aqveqhnebs/",
+          "https://say.ge/place/didi-chailuri"
+        ],
+        "address_source": "https://tia.ge/269504-cnobilia-sad-dakrdzalaven-mama-teimurazs.html"
+      },
+      {
+        "id": "ge-sagarejo-khashmi-katsareti-holy-trinity-convent",
+        "sources": [
+          "https://www.novators.ge/dzeglebi.php?id=30",
+          "https://madloba.info/ka/region-kakheti/churches/katsareti-trinity-khashmi/",
+          "https://www.legali.ge/law/99220/"
+        ],
+        "address_source": "https://madloba.info/ka/region-kakheti/churches/katsareti-trinity-khashmi/"
+      },
+      {
+        "id": "ge-sagarejo-dodorka-st-dodo-monastery",
+        "sources": [
+          "https://rustaveli.org.ge/res/docs/708ad65f39a1b7192162d444987b938f5043eede.pdf#page=244",
+          "https://www.orthodoxy.ge/tveni/gardamavali/dodo-srulad.htm",
+          "https://georgia.travel/dodos-rka-monastery"
+        ],
+        "address_source": "https://georgia.travel/dodos-rka-monastery"
+      },
+      {
+        "id": "ge-davit-gareja-st-david-lavra",
+        "sources": [
+          "https://orthodoxy.ge/tsnobarebi/monastrebi.htm",
+          "https://rustaveli.org.ge/res/docs/708ad65f39a1b7192162d444987b938f5043eede.pdf#page=244",
+          "https://wander-lush.org/david-gareja-monastery-georgia/"
+        ],
+        "address_source": "https://wander-lush.org/david-gareja-monastery-georgia/"
+      },
+      {
+        "id": "ge-natlismtsemeli-st-john-baptist-monastery",
+        "sources": [
+          "https://orthodoxy.ge/tsnobarebi/monastrebi.htm",
+          "https://rustaveli.org.ge/res/docs/708ad65f39a1b7192162d444987b938f5043eede.pdf#page=182",
+          "https://gtour.ge/sights/natlismtsemeli-monastery-gareji/"
+        ],
+        "address_source": "https://rustaveli.org.ge/res/docs/708ad65f39a1b7192162d444987b938f5043eede.pdf#page=182"
+      }
+    ],
+    "held": [
+      {
+        "id": "ge-sagarejo-davit-gareja-udabno",
+        "reason": "Georgian side lavra is operating. Upper Udabno historic complex and ridge have border restrictions and no separate contemporary resident worship body verified.",
+        "sources": [
+          "https://www.geotour.ge/blog/david-gareja-monastery-guide",
+          "https://wander-lush.org/david-gareja-monastery-georgia/"
+        ]
+      },
+      {
+        "id": "ge-sagarejo-davit-gareja-chichkhituri",
+        "reason": "An undated published Patriarchate notice documented reopening for pilgrims after talks. Current boundary-area access and independent resident worship remain unestablished.",
+        "sources": [
+          "https://patriarchate.ge/news/2443",
+          "https://rustaveli.org.ge/res/docs/708ad65f39a1b7192162d444987b938f5043eede.pdf#page=182",
+          "https://wander-lush.org/david-gareja-monastery-georgia/"
+        ]
+      },
+      {
+        "id": "az-gareja-bertubani",
+        "reason": "Historic monastery now across the de facto Azerbaijan line. No current worship body or public access route from Georgian side verified.",
+        "sources": [
+          "https://rustaveli.org.ge/res/docs/708ad65f39a1b7192162d444987b938f5043eede.pdf#page=182",
+          "https://thegeorgianguide.com/destinations/david-gareja-guide/"
+        ]
+      },
+      {
+        "id": "ge-sagarejo-sagarejo-nativity-theotokos",
+        "reason": "Older diocesan account remembers this as a Sagarejo cathedral, separate from Saint Dodo Church, but exact worship continuity and building identity among multiple Theotokos churches remain uncertain. Contemporary Church report calls Saint Dodo the cathedral.",
+        "sources": [
+          "https://www.karibche.ge/skhvadaskhva/chemi-sofeli/522-roca-modzghvris-nebas-ghvthis-nebas-daemorchilebi-ukve-shen-gareshe-khdeba-yvelaferi.html",
+          "https://tia.ge/269504-cnobilia-sad-dakrdzalaven-mama-teimurazs.html",
+          "https://www.heritagesites.ge/uploads/files/5fca2256e6d01.pdf#page=42"
+        ]
+      },
+      {
+        "id": "ge-sagarejo-patardzeuli-nativity-theotokos-monastery",
+        "reason": "Older Church records and a current mirror attest the foundation. The last named abbot died in 2021. Current independent worship, public access, and exact site still need confirmation.",
+        "sources": [
+          "https://orthodoxy.ge/tsnobarebi/monastrebi.htm",
+          "https://mematiane.ge/product-details.php?id=11098",
+          "https://travelgraph.ge/ka/eklesia-monastrebi"
+        ]
+      },
+      {
+        "id": "ge-sagarejo-patardzeuli-st-shio",
+        "reason": "Older parish priest named in 2010 local account with no clear current attendance or parish source.",
+        "sources": [
+          "https://www.karibche.ge/skhvadaskhva/chemi-sofeli/5467-patardzeuli.html"
+        ]
+      },
+      {
+        "id": "ge-sagarejo-khashmi-st-george",
+        "reason": "Historic basilica and former priest confirmed. A separate current recurring service has not yet been verified, unlike Katsareti Holy Trinity convent.",
+        "sources": [
+          "https://www.mematiane.ge/eparchy.php?id=150",
+          "https://madloba.info/ka/region-kakheti/churches/katsareti-trinity-khashmi/"
+        ]
+      },
+      {
+        "id": "ge-sagarejo-manavi-nativity-theotokos",
+        "reason": "Historic village parish building is located but no recent ongoing worship source verified.",
+        "sources": [
+          "https://georgianencyclopedia.ge/ka/form/29775",
+          "https://locvani.ge/tadzrebi/sia/s"
+        ]
+      }
+    ],
+    "notes": [
+      "Sovereignty, exact boundary and travel restrictions are not inferred from ecclesiastical affiliation.",
+      "The Orthodox roster explicitly lists the David of Gareja Lavra and Natlismtsemeli as stavropegial, so their worship rows are children of the Georgian Orthodox Church. The National Science Foundation reference places Natlismtsemeli physically in Gardabani municipality.",
+      "2026 heritage photography and 2025 scientific volume distinguish the Dodorka monastic community from other ruins. No time or service schedule inferred.",
+      "No monastery-owned working websites, emails or current public institutional phone numbers verified. The current archbishop role phone is already in the office audit."
+    ]
+  },
+  "sagarejo_countryside_review": {
+    "v": 1,
+    "scope": "Sagarejo and Ninotsminda eparchy village churches and clergy, second current source audit",
+    "checked": "2026-12-16",
+    "reviewed": [
+      {
+        "id": "ge-sagarejo-giorgitsminda-nativity-theotokos",
+        "sources": [
+          "https://www.mematiane.ge/church.php?id=51",
+          "https://iverieli.nplg.gov.ge/bitstream/1234/247903/1/Giorgi-Giorgicmindeli.pdf#page=20",
+          "https://locvani.ge/tadzrebi/sia/g"
+        ],
+        "address_source": "https://locvani.ge/tadzrebi/sia/g"
+      },
+      {
+        "id": "ge-sagarejo-gombori-st-sergius-of-radonezh",
+        "sources": [
+          "https://mematiane.ge/church.php?id=2006",
+          "https://mematiane.ge/subproduct-details.php?id=30131",
+          "https://madloba.info/ka/region-kakheti/churches/st-sergius-church-gombori/"
+        ],
+        "address_source": "https://madloba.info/ka/region-kakheti/churches/st-sergius-church-gombori/"
+      },
+      {
+        "id": "ge-sagarejo-kochbaani-kviratskhoveli-convent",
+        "sources": [
+          "https://mematiane.ge/church.php?id=2008",
+          "https://mematiane.ge/subproduct-details.php?id=30131",
+          "https://www.mematiane.ge/subproduct-details.php?id=28155"
+        ],
+        "address_source": "https://mematiane.ge/church.php?id=2008"
+      },
+      {
+        "id": "ge-sagarejo-manavi-st-john-baptist",
+        "sources": [
+          "https://mematiane.ge/church.php?id=2007",
+          "https://mematiane.ge/subproduct-details.php?id=29707",
+          "https://mematiane.ge/eparchy.php?id=150"
+        ],
+        "address_source": "https://mematiane.ge/church.php?id=2007"
+      },
+      {
+        "id": "ge-sagarejo-ujarma-st-george",
+        "sources": [
+          "https://www.mematiane.ge/subproduct-details.php?citizen=1&id=891",
+          "https://www.mematiane.ge/church.php?id=175",
+          "https://locvani.ge/tadzrebi/sia/u"
+        ],
+        "address_source": "https://locvani.ge/tadzrebi/sia/u"
+      },
+      {
+        "id": "ge-sagarejo-ujarma-st-nicholas",
+        "sources": [
+          "https://mes.gov.ge/old/upload/editor/file/Brdzanebebi/2020/marti/02-14%20brZaneba-merged.pdf#page=2",
+          "https://www.mematiane.ge/subproduct-details.php?citizen=1&id=891"
+        ],
+        "address_source": "https://mes.gov.ge/old/upload/editor/file/Brdzanebebi/2020/marti/02-14%20brZaneba-merged.pdf#page=2"
+      }
+    ],
+    "notes": [
+      "Named current priests and a nun confirm the Kochbaani community, which is distinct from the separately mapped ruin. Its location can be given at village precision.",
+      "Ujarma Saint George and Saint Nicholas are two village service sites, both covered by a documented parish reader in 2023. Saint Nicholas is independently placed by a state heritage decree. Ujarma's fortress churches are separate.",
+      "Manavi Saint John the Baptist was consecrated in 2012. The older village Nativity of the Theotokos church has no corroborated recent ongoing worship and is distinct.",
+      "The large Giorgitsminda Nativity church has a named priest who was listed in 2026. It is distinct from similarly dedicated historic nearby chapels and cemetery fabric.",
+      "The Russian architectural style of Gombori Saint Sergius does not determine its jurisdiction. Current clergy are appointed within the Georgian eparchy. A travel site incorrectly places it in Ninotsminda in Javakheti.",
+      "No publishable current direct phone, email, or ownership of a separate website established for these six venues."
     ]
   }
 }
