@@ -34,7 +34,9 @@
     "ge-sagarejo": 12,
     "ge-gurjaani": 24,
     "ge-bodbe": 6,
-    "ge-khornabuji": 2
+    "ge-khornabuji": 2,
+    "ge-nekresi": 22,
+    "ge-alaverdi": 22
   },
   "candidates": [
     {
@@ -3153,6 +3155,177 @@
         "name": "Samreklo Saint Seraphim",
         "finding": "Canonical convent begun in 2017 and jurisdiction of church confirmed by scholarly article; still checking modern life before publication.",
         "source": "https://www.mematiane.ge/church.php?id=1820"
+      }
+    ]
+  },
+  "ge_nekresi_first": {
+    "scope": "Nekresi Eparchy, Kakheti, Georgia. First Kvareli and Lagodekhi coverage.",
+    "checked": "2026-12-16",
+    "ready": 10,
+    "institutional_contacts": 0,
+    "authority": "https://patriarchate.ge/eparchs/bycategories/10/64/364",
+    "contemporary_roster": "https://www.mematiane.ge/product-details.php?id=10764",
+    "verified": [
+      {
+        "name": "Six monastic houses",
+        "finding": "2024 compilation has separate sections for the six named houses, incumbent superiors and assigned monastics. Gremi and Lomistsikhe have additional clerical updates from 2025. The Nativity church at Dubis is within the convent. Saint Abibos identifies the monastery while the ecclesiastical listing names a Theotokos church inside it."
+      },
+      {
+        "name": "Cathedrals and parishes",
+        "finding": "Patriarchate's gymnasium supplies first-party ordination report and Cathedral rank for Kvareli; known priest assignments include Kvareli, Lagodekhi Kazan Icon Cathedral, Lagodekhi Holy Trinity and Vardisubani Dormition. Shape preserved for source references and exact available street text."
+      },
+      {
+        "name": "Dubis address",
+        "finding": "Mapcarta identifies the named convent building and prints 40 Abibos Nekreseli Street. Waze routes toward Giorgi Leonidze Street, a nearby street. No alternative house number proven.",
+        "source": "https://mapcarta.com/W561246001"
+      }
+    ],
+    "held": [
+      {
+        "name": "Baysubani, Karsubani, Tela, Gavazi, Shilda, Chikaani, Gurgeniani, Apeni, Tsodniskari, Almati and Akhalsopeli",
+        "finding": "Current pastor leads from the same roster. Distinct dedications and public locations need corroboration before separate rows."
+      },
+      {
+        "name": "Kvareli Annunciation episcopal residence",
+        "finding": "2024 clergy roster pins the eparchy residence to the Annunciation compound in Kvareli. No separate publicly advertised office access or institutional address recovered."
+      },
+      {
+        "name": "Nekresi ruins, Dolochopi Basilica and the ancient cemeteries",
+        "finding": "Archaeological features outside the active monastery and no evidence of current public liturgy."
+      }
+    ]
+  },
+  "ge_nekresi_second": {
+    "scope": "Nekresi Eparchy, Kvareli and Lagodekhi villages, Georgia",
+    "checked": "2026-12-16",
+    "ready": 12,
+    "contacts": 0,
+    "roster": "https://www.mematiane.ge/product-details.php?id=10764",
+    "findings": [
+      {
+        "subject": "Tela Saint George",
+        "evidence": "2024 parish assignment and photographs from March 2025 show present building atop earlier basilica remnants. A separate map listing refers to a nearby Archangels chapel.",
+        "source": "https://www.mematiane.ge/church.php?id=2003"
+      },
+      {
+        "subject": "Gavazi versus historical Dzveli Gavazi",
+        "evidence": "Regular priest, singer and reader given for Saint Tryphon, later than the 2017-2019 construction reports. The historical locality of Dzveli Gavazi is modern Akhalsopeli and yields two separate churches under another priest or priests.",
+        "source": "https://mematiane.ge/church.php?id=1841"
+      },
+      {
+        "subject": "Apeni Ascension Church",
+        "evidence": "2024 roster and 2025 ministry biography agree on the current Ascension church. Saint George references include occasional previous duty and more than one historic structure.",
+        "source": "https://www.mematiane.ge/subproduct-details.php?id=27379"
+      },
+      {
+        "subject": "Gurgeniani Saint George",
+        "evidence": "A 2024 roster gives the appointed priest, a dedicated list gives Saint George and a visitor map corroborates the village church. The similarly named George parish in Giorgeti is separately situated."
+      },
+      {
+        "subject": "Sabue Nativity",
+        "evidence": "Local archival study explicitly states 2021 reactivation and publishes parish and eparchy context for an established church."
+      }
+    ],
+    "held": [
+      {
+        "subject": "Tsodniskari Saint George",
+        "evidence": "2024 roster gives appointment but the separate monument directory describes a foundation-level ruin. Present worship site unlocated between the old foundations and the village."
+      },
+      {
+        "subject": "Apeni Saint George and Giorgeti Saint George",
+        "evidence": "Apeni priest's earlier service occasional; Giorgeti 2012 parish event, but no recent eparchy source from this pass."
+      },
+      {
+        "subject": "Lagodekhi Saint Nicholas",
+        "evidence": "Historical 1980s cleric and a recent priest bio that ends the appointment by 2025. Current body and location insufficiently confirmed."
+      }
+    ]
+  },
+  "ge_alaverdi_first": {
+    "scope": "Alaverdi Eparchy first Telavi-Akhmeta coverage, Kakheti, Georgia",
+    "checked": "2026-12-16",
+    "ready": 10,
+    "verified_own_sites": 1,
+    "verified_direct_emails": 1,
+    "verified_direct_phones": 0,
+    "authority": "https://patriarchate.ge/eparchs/55",
+    "roster": "https://www.mematiane.ge/product-details.php?id=14935",
+    "decisions": [
+      {
+        "name": "Alaverdi and Telavi Ghvtaeba",
+        "finding": "Each main cathedral and its adjoining same-dedication monastery/convent use one place entry to avoid duplicated visitor results. The separate Dormition church is on Akaki's contemporary, Kakutsa Cholokashvili Street 8."
+      },
+      {
+        "name": "Telavi Transfiguration exact address",
+        "finding": "The current National Agency heritage register and multiple editions use 8 Akaki Tsereteli Street. An older PDF OCR rendering reads Akaki Chrelteli and Yandex points to Vazha-Pshavela, neither was retained over the latest government registry.",
+        "source": "https://www.heritagesites.ge/uploads/files/6989e0438f7c0.pdf#page=6"
+      },
+      {
+        "name": "New Shuamta contacts",
+        "finding": "The convent publishes the same direct address shuamta.convent@gmail.com in both official versions. The adjacent telephone and info@gba.ge point to the Georgian Bar Association in Tbilisi, not the convent. The purpose and site of the convent contact are confirmed by Georgian page."
+      },
+      {
+        "name": "Kvareltskali Saint George",
+        "finding": "The convent's journal records the exact Orthodox foundation and the 2025 eparchy list names two monks currently serving the monastery. Separate from nearby archaeological pillars and ancient shrines."
+      }
+    ],
+    "held": [
+      {
+        "name": "Georgian Patriarchate Alaverdi contact footer",
+        "finding": "The public address and two phones in the foot of this page belong to the national Patriarchate in Tbilisi. No verified eparchy office phone or dedicated contact link was extracted from the official eparchy page."
+      },
+      {
+        "name": "Ikalto complex and Old Shuamta",
+        "finding": "Visits and major rehabilitation are confirmed. Further checking current authority, specific recurring active churches and any construction-related restrictions before recording. New Shuamta is independently active."
+      },
+      {
+        "name": "Sakobiano, Jokolo and village Telavi locations",
+        "finding": "Contemporary assignments identified. Building dedication, active distinct site and visitor accessibility checks continue."
+      }
+    ]
+  },
+  "ge_alaverdi_second": {
+    "scope": "Alaverdi Eparchy, second packet in Telavi and Akhmeta municipal areas",
+    "checked": "2026-12-16",
+    "ready": 12,
+    "verified_own_sites": 0,
+    "verified_direct_phones": 0,
+    "verified_direct_emails": 0,
+    "church_roster": "https://shuamtamonastery.ge/uploads/publications/603894e58cbec.pdf#page=93",
+    "decisions": [
+      {
+        "subject": "Two Dormition churches in Kurdghelauri",
+        "finding": "2025 source explicitly confirms a present priest serving both. The eparchy journal identifies separate lower and upper churches and independently locates the upper one in the cemetery."
+      },
+      {
+        "subject": "Old Shuamta and Ikalto",
+        "finding": "Old Shuamta is distinct from New Shuamta and the official eparchy journal confirms renewed services beginning in 2016 and lists periodic worship after the reopening. In Ikalto, current Georgian state tourism independently confirms resumed and continuing worship. Current rehabilitation affects the historic building only with no evidence that the monastery ceased. Both complex rows aggregate their chapels."
+      },
+      {
+        "subject": "Busheti dedication",
+        "finding": "Roster OCR says Thomas and Anna, but the article text and photos on the same first-party journal say Joachim and Anna, the exact dedication the 2025 clergy biographical roster gives."
+      },
+      {
+        "subject": "Sakobiano and Jokolo",
+        "finding": "2025 current assignments plus the official list identify the Church of the Theotokos (not a distinct nearby Lomisa site) and central Saint George (not the Bałtagori shrine or unfinished structure)."
+      },
+      {
+        "subject": "Omalo",
+        "finding": "2026 report explicitly identifies this venue in Tusheti for a pilgrimage liturgy and Patriarchate text identifies the church. It is distinct from Omalo in Pankisi."
+      }
+    ],
+    "held": [
+      {
+        "name": "Ikalto Saint John the Baptist, Saint Stephen and interior alternate worship places",
+        "finding": "Named 2020 services; confirm distinct public destinations or keep inside the monastery record."
+      },
+      {
+        "name": "Tsinandali Marian parish",
+        "finding": "2020 eparchy journal gives Nativity in main prose and Dormition in roster. Distinct site identity requires reconciliation."
+      },
+      {
+        "name": "Savanardo Resurrection Church",
+        "finding": "Current municipality would be Kvareli. 2020 Alaverdi journal names occasional services but canonical administration and actual building need corroboration."
       }
     ]
   }

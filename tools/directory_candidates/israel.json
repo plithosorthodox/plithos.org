@@ -5,13 +5,13 @@
   "method": "Current first-party administrative rosters of the Jerusalem Patriarchate, the Moscow Patriarchate's Russian Ecclesiastical Mission, the Russian Ecclesiastical Mission of ROCOR, and the Romanian Patriarchate were reconciled body by body. Search and map results were used only to discover leads. A row was published only when a competent Church or the body itself established a current worshiping body.",
   "published_summary": {
     "jerusalem": 54,
-    "je-ptolemais": 17,
-    "je-nazareth": 10,
+    "je-ptolemais": 18,
+    "je-nazareth": 11,
     "je-jaffa": 5,
     "ru-jerusalem-mission-rocor": 4,
     "russia": 7,
     "romania": 1,
-    "total": 98
+    "total": 100
   },
   "candidates": [
     {
@@ -202,5 +202,88 @@
         "https://www.google.com/maps/search/Orthodox+Church+Israel/"
       ]
     }
-  ]
+  ],
+  "galilee_parish_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "scope": "Jerusalem Patriarchate, Nazareth and Ptolemais in Galilee",
+    "yearbook": {
+      "url": "https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.p",
+      "pages": [
+        44,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162
+      ],
+      "method": "Observed exact locations, dedications, new/old distinctions and contact types in rendered Arabic yearbook page images."
+    },
+    "evidence": {
+      "il-je-yafat-nasra-saint-savvas-cathedral": {
+        "sources": [
+          "https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=161",
+          "https://ar.jerusalem-patriarchate.info/%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9-%D8%A7%D9%84%D9%83%D9%86%D8%B3%D9%8A%D8%A9/%D8%AA%D8%AF%D8%B4%D9%8A%D9%86-%D9%83%D9%86%D9%8A%D8%B3%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3-%D8%B3%D8%A7%D8%A8%D8%A7-%D9%81%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D9%8A%D8%A7%D9%81%D8%A9-%D8%A7/",
+          "https://jerusalem-patriarchate.info/arthrografia/ta-%CE%B5%CE%B3%CE%BA%CE%B1%CE%B9%CE%BD%CE%B9%CE%B1-%CF%84%CE%BF%CF%85-%CE%B9%CE%B5%CF%81%CE%BF%CF%85-%CE%BD%CE%B1%CE%BF%CF%85-%CF%84%CE%BF%CF%85-%CE%B1%CE%B3%CE%B9%CE%BF%CF%85-%CF%83%CE%B1%CE%B2/",
+          "https://www.panet.com/story/4320393"
+        ],
+        "note": "Arabic Patriarchate calls this the cathedral. Greek consecration explicitly identifies the new church next to the ancient church. Both are named distinctly in 2026 yearbook and assigned to the same parish priest, whose 0528/769221 is listed beside both. Local funeral report confirms current use. Address of the community funeral hall was not assigned to either church."
+      },
+      "il-je-kafr-yasif-nativity-theotokos": {
+        "sources": [
+          "https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=158",
+          "https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=44",
+          "https://en.jerusalem-patriarchate.info/administrative-structure/holy-bishoprics/"
+        ],
+        "note": "Arabic yearbook 2026 p158 and the Patriarchate English listing explicitly name two worship sites, Saint George and Nativity. The yearbook construction timeline records the Nativity building. The same two clergy serve the sites and are named with public role phone numbers."
+      },
+      "il-je-sakhnin-nativity-theotokos": {
+        "sources": [
+          "https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=159",
+          "https://en.jerusalem-patriarchate.info/liturgic-life/the-feast-of-the-nativity-of-the-theotokos-in-the-city-of-sakhnin/"
+        ],
+        "note": "2026 yearbook identifies the sanctuary as a cathedral consecrated 21 September 2022. Official anniversary liturgy distinguishes it from the old Saint George."
+      },
+      "il-je-nazareth-annunciation": {
+        "sources": [
+          "https://www.orthodox-nazareth.org/?dlink=WedDec0820210631410200",
+          "https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=161",
+          "https://www.orthodoxholyland.com/annunciation-church---nazareth",
+          "https://www.cicts.org/sites/default/files/2023-06/opening_hours_20.06.2023.pdf#page=4"
+        ],
+        "note": "Orthodox Community Council normal contact page specifically labels 04-6576437 as direct church phone, corroborated by Christian Information Centre. 2026 Patriarchate lists existing two landlines. Council's 2025 newsletter adds an extraneous digit to the same direct line, use the exact contact page. Current Anis Kardosh St address is the public worship entrance."
+      },
+      "il-je-nazareth-saint-george": {
+        "sources": [
+          "https://www.orthodox-nazareth.org/?dlink=WedDec0820210631410200",
+          "https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=160",
+          "https://en.jerusalem-patriarchate.info/administrative-structure/holy-bishoprics/"
+        ],
+        "note": "The Council newsletter names this church as the church at the Metropolis and the authority confirms the town and current landline; no diocese email copied."
+      },
+      "il-je-maalul-ascension-prophet-elias": {
+        "sources": [
+          "https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=162",
+          "https://en.jerusalem-patriarchate.info/liturgic-life/the-feast-of-the-prophet-elijah-in-maaloule/",
+          "https://en.jerusalem-patriarchate.info/articles-speeches/the-palestinian-village-of-malul-remains-of-shrines/"
+        ],
+        "note": "Former rector Archimandrite Hilarion was still in the early 2026 yearbook but is explicitly deceased in August 2026 reporting. Drop stale former rector's number and corresponding contact metadata. Annual service confirmed in 2026."
+      }
+    },
+    "held": [
+      {
+        "id": "il-je-beane-saint-barbara",
+        "sources": [
+          "https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=157",
+          "https://en.jerusalem-patriarchate.info/administrative-structure/holy-bishoprics/"
+        ],
+        "note": "Arabic 2026 yearbook has a different priest from the older English listing and labels the remaining number fax. Old personal role phone should be reviewed against a current clergy announcement before replacement; no new number added."
+      },
+      {
+        "note": "The Orthodox Community Council of Nazareth is a distinct lay parish-administration group with officially published contacts, generally outside the church/diocese/service venues packet. Do not copy its general role contact into the shrine record.",
+        "source": "https://www.orthodox-nazareth.org/?dlink=WedDec0820210631410200"
+      }
+    ]
+  }
 }

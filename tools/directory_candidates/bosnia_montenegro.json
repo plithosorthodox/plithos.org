@@ -7882,5 +7882,179 @@
     "sources": {
       "roster": "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
     }
+  },
+  "ba_zahumlje_mostar_duvno": {
+    "checked": "2026-12-16",
+    "counts": {
+      "new_venues": 8,
+      "updates": 4,
+      "verified_contact_sets": 11
+    },
+    "notes": [
+      "The 2026 Lokve report explicitly identifies Aleksandar Grčić as the responsible parish priest. He serves the Second Mostar parish in the current Diocese roster. The older Stolac territorial source corroborates physical location in Čapljina but is historical evidence only, not used for current parish parentage.",
+      "The 2015 consecration describes the Baćevići cemetery chapel, its exact dedication and the then Blagaj priest. The 2026 bishop's liturgy confirms the same building, and published Second Mostar coverage identifies the current supporting priest.",
+      "The Podvornica chapel in Vrapčići is certified by 2016 and 2026 Diocese worship reports plus a local cemetery register. The second September 2026 dedication report is generic, and regional reporting identifies two cemeteries and two religious buildings without reliably mapping the September liturgy to the other building. Hold a second venue until the name and exact cemetery are independently confirmed.",
+      "The 2024 diocesan description explicitly names the Zijemlja church for the Holy Serbian New Martyrs. The 2026 municipal feast falls on Saint Marina without constituting contrary dedication evidence. Zijemlja is seated within Istočni Mostar.",
+      "The local parish priest named at Bogodol in the official 2015 report is the same as the current Third Mostar diocesan listing. The building already hosted Liturgies in 2015 and appears in the city budget for 2025.",
+      "The current diocese roster names Duvno as a separate parish administered by the current Second Mostar priest. The published event category is not the canonical parent. The cadastral location Rašćani comes from the official Diocese report on the foundation at the same Mandina gradina.",
+      "The older Raška Gora report confirms a known standing yet damaged chapel and restoration call, but current services there are not verified. The old Raštani cemetery chapel is also not separately listed without a clear relationship to or distinction from the active Saint Procopius church."
+    ],
+    "sources": [
+      {
+        "id": "ba-sr-zah-church-rastani-mostar-saint-procopius",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-rastanima-2/",
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-rastanima/",
+          "https://mail.radionevesinje.com/index.php/vijesti/region/item/6869-u-rastanima-osvestana-novoizgradena-crkva-svetog-velikomucenika-prokopija"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-bacevici-saints-peter-paul",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-bacevicima/",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=18404.html",
+          "https://eparhija-zahumskohercegovacka.org/category/mostar/druga-parohija-mostarska/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-lokve-capljina-constantine-helen",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/sveta-arhijerejska-liturgija-i-proslava-hramovne-slave-u-selu-lokve-kod-mostara/",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=13888.html",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-vrapcici-lifegiving-spring",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-vrapcicima/",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=21535.html",
+          "https://tragovimapredaka.com/crkve/kapela-podvornica"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-zijemlja-serbian-new-martyrs",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-zijemljima/",
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-zijemljima/",
+          "https://www.radionevesinje.com/index.php/vijesti/region/item/12791-svecano-na-zijemljima-proslavljena-krsna-slava-opstine-istocni-mostar"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-bogodol-saints-peter-paul",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=18345.html",
+          "https://www.mostar.ba/storage/2025/05/Budzet-2025-Sluzbeni-glasnik-Grada-Mostara-broj-7-2025.pdf#page=91",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-tomislavgrad-translation-relics-saint-nicholas",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-crkve-u-tomislavgradu/",
+          "https://eparhija-zahumskohercegovacka.org/proslavljena-slava-hrama-u-tomislavgradu/",
+          "https://mapcarta.com/W168653924"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-mandina-gradina-presentation-theotokos",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/liturgija-u-hramu-vavedenja-presvete-bogorodice-na-mandinoj-gradini/",
+          "https://eparhija-zahumskohercegovacka.com/?m=201909&paged=2",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+        ]
+      }
+    ]
+  },
+  "ba_zahumlje_stolac_capljina_ljubuski": {
+    "checked": "2026-12-16",
+    "counts": {
+      "new_venues": 8,
+      "updates": 4
+    },
+    "notes": [
+      "The current diocesan pages explicitly associate Ošanjići, Donji Poplat, Trijebanj, Dabrica and the Ljubljenica chapel with the Stolac parish or the current Stolac priest. They have distinct dedications and locations.",
+      "Dabrica lies in Berkovići municipality while continuing under the Stolac parish. The exact side of the post-war boundary relevant to the Ljubljenica memorial chapel was not established, so its address shows the settlement and region only.",
+      "Gabela and Klepci are documented Čapljina parish dependencies in the official parish roster and distinct diocesan worship reports. The official roster identifies the same campus for the Čapljina cathedral and parish house, and the current deanery publishes the campus street address.",
+      "The Diocese in October 2026 names the historic Saint Michael sanctuary in Ljubuški, reports liturgy at its foundations, and describes continuing rebuilding. The current parish office remains the entry for it. No standing church is added there.",
+      "Gornje Hrasno is a verified Čapljina parish worship destination in Neum municipality, but the Diocese describes the 2024 liturgy at the foundations of a new church. The 2026 local account still describes restoration. An active standing church is not established.",
+      "Opličići's Bishop liturgy in 2022 took place during reconstruction, reported close to completion. Current operation in a finished building or exact post-restoration parish assignment was not established. Rečice's Brestovnik cemetery chapel is a separate Orthodox structure from the named Muslim cemetery but postwar repair and recurring worship remain unresolved.",
+      "The Dračevo site is a monument and ossuary used for memorial worship. Neither a separately standing chapel nor its dedication was established.",
+      "The military Saint George chapel in the Božan Šimović barracks is positively identified in Ministry of Defence and Diocese sources, with a 2025 patronal liturgy. It is held for a separately correct parent under the Serbian Orthodox military chaplaincy, which has an assigned bishop for Bosnia and Herzegovina, rather than publishing it as a regular Čapljina parish dependency.",
+      "The Saints of Prebilovci Chapel hosted by the Saint Sava parish centre in Gajdobra is across the border in Serbia under the Diocese of Bačka, and should not be counted in Bosnia."
+    ],
+    "edge_sources": {
+      "vojna": [
+        "https://mod.gov.ba/MO_BiH/Struktura/Vjerska_sluzba/Kancelarija_pravoslavnog_dusebriznistva/default.aspx?id=116154&pageIndex=1&template_id=144",
+        "https://os.mod.gov.ba/vjerska-sluzba-os-bih/pravoslavno-svestenstvo/vijesti/default.aspx?id=62048&langTag=bs-BA",
+        "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=65959.html"
+      ],
+      "gajdobra": "https://eparhija-zahumskohercegovacka.org/liturgijsko-sabranje-u-gajdobri/"
+    },
+    "sources": [
+      {
+        "id": "ba-sr-zah-church-osanjici-saints-peter-paul",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/osvecenje-zvona-na-osanicima/",
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-na-osanicima/",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=13888.html"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-donji-poplat-archangel-michael",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/prvi-sabor-na-poplatu/",
+          "https://tragovimapredaka.com/en/groblja/srpsko-pravoslavno-groblje-poplat-stolac-federacija-bih",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=13888.html"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-trijebanj-saint-nicholas",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/sveta-liturgija-u-trijebnju-kod-stoca/",
+          "https://www.glassrpske.com/cir/novosti/drustvo/Crkvena-zvona-vracaju-nadu-u-selo-Trijebanj-kod-Stoca/189540",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=13888.html"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-dabrica-nativity-theotokos",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-dabrici/",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=13888.html",
+          "https://islamskazajednica.ba/index.php/islamska-zajednica/41-vijesti-arhiva/aktuelnosti-arhiva/14703-u-dabrici-otvorena-obnovljena-sefer-begova-dzamija"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-ljubljenica-martyrs-memorial-chapel",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/prva-liturgijska-proslava-mucenika-ljubljenickih/",
+          "https://eparhija-zahumskohercegovacka.org/mucenicima-na-ljubljenici/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-gabela-dormition-theotokos",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-uspenja-presvete-bogorodice-u-gabeli/",
+          "https://eparhija-zahumskohercegovacka.org/sveta-liturgija-i-pomen-za-postradale-u-gabeli/",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=9549.html"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-klepci-transfiguration",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/preobrazenje-u-klepcima/",
+          "https://eparhija-zahumskohercegovacka.org/savindan-u-klepcima/",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=9549.html"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-ljuti-dol-ascension",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/praznik-spasovdan-u-ljutom-dolu/",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=13888.html",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+        ]
+      }
+    ]
   }
 }

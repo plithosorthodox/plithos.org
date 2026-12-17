@@ -519,6 +519,40 @@ ROCOR_ROWS = [
 ]
 
 
+PTOLEMAIS_ROWS.extend([{'id': 'il-je-kafr-yasif-nativity-theotokos',
+  'parent': 'je-ptolemais',
+  'country': 'IL',
+  'name': 'Church of the Nativity of the Theotokos in Kafr Yasif',
+  'local': 'كنيسة ميلاد والدة الإله في كفرياسيف',
+  'kind': 'parish',
+  'rank': 'Church',
+  'seat': 'Kafr Yasif',
+  'address': ['Kafr Yasif, Northern District, Israel'],
+  'sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=158',
+              'https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=44',
+              'https://en.jerusalem-patriarchate.info/administrative-structure/holy-bishoprics/'],
+  'checked': '2026-12-16',
+  'phones': ['+972543109023', '+972544319697'],
+  'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=158'],
+  'contact_checked': '2026-12-16'}])
+NAZARETH_ROWS.extend([{'id': 'il-je-yafat-nasra-saint-savvas-cathedral',
+  'parent': 'je-nazareth',
+  'country': 'IL',
+  'name': 'Cathedral of Saint Savvas the Sanctified in Yafat Nasra',
+  'local': 'كاتدرائية القديس سابا المتقدس في يافة الناصرة',
+  'kind': 'parish',
+  'rank': 'Cathedral',
+  'seat': 'Yafat Nasra',
+  'address': ['Yafat Nasra, Northern District, Israel'],
+  'sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=161',
+              'https://jerusalem-patriarchate.info/arthrografia/ta-%CE%B5%CE%B3%CE%BA%CE%B1%CE%B9%CE%BD%CE%B9%CE%B1-%CF%84%CE%BF%CF%85-%CE%B9%CE%B5%CF%81%CE%BF%CF%85-%CE%BD%CE%B1%CE%BF%CF%85-%CF%84%CE%BF%CF%85-%CE%B1%CE%B3%CE%B9%CE%BF%CF%85-%CF%83%CE%B1%CE%B2/',
+              'https://www.panet.com/story/4320393'],
+  'checked': '2026-12-16',
+  'phones': ['+972528769221'],
+  'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=161'],
+  'contact_checked': '2026-12-16'}])
+
+
 ROWS = {
     "jerusalem": JERUSALEM_ROWS,
     "je-ptolemais": PTOLEMAIS_ROWS,
@@ -587,12 +621,12 @@ DIRECT_ROMANIA_ROWS = [
 
 EXPECTED = {
     "jerusalem": 54,
-    "je-ptolemais": 17,
-    "je-nazareth": 10,
+    "je-ptolemais": 18,
+    "je-nazareth": 11,
     "je-jaffa": 5,
     "ru-jerusalem-mission-rocor": 4,
 }
-EXPECTED_TOTAL = 98
+EXPECTED_TOTAL = 100
 ALL_SOURCE_ROWS = (
     JERUSALEM_ROWS + PTOLEMAIS_ROWS + NAZARETH_ROWS + JAFFA_ROWS +
     ROCOR_ROWS + DIRECT_RUSSIA_ROWS + DIRECT_ROMANIA_ROWS
@@ -675,6 +709,51 @@ for row in ALL_SOURCE_ROWS:
         row["local"] = LOCAL_NAMES[row["id"]]
         if JP_ARABIC_2026 not in row["sources"]:
             row["sources"].append(JP_ARABIC_2026)
+GALILEE_REVIEW = {'il-je-yafat-nasra-saint-george': {'sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=161',
+                                                'https://jerusalem-patriarchate.info/arthrografia/ta-%CE%B5%CE%B3%CE%BA%CE%B1%CE%B9%CE%BD%CE%B9%CE%B1-%CF%84%CE%BF%CF%85-%CE%B9%CE%B5%CF%81%CE%BF%CF%85-%CE%BD%CE%B1%CE%BF%CF%85-%CF%84%CE%BF%CF%85-%CE%B1%CE%B3%CE%B9%CE%BF%CF%85-%CF%83%CE%B1%CE%B2/'],
+                                    'phones': ['+972528769221'],
+                                    'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=161'],
+                                    'contact_checked': '2026-12-16'},
+ 'il-je-sakhnin-nativity-theotokos': {'name': 'Cathedral of the Nativity of the Theotokos in '
+                                              'Sakhnin',
+                                      'local': 'كاتدرائية ميلاد السيدة والدة الإله في سخنين',
+                                      'rank': 'Cathedral',
+                                      'sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=159',
+                                                  'https://en.jerusalem-patriarchate.info/liturgic-life/the-feast-of-the-nativity-of-the-theotokos-in-the-city-of-sakhnin/'],
+                                      'phones': ['+972524701510'],
+                                      'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=159'],
+                                      'contact_checked': '2026-12-16'},
+ 'il-je-nazareth-annunciation': {'address': ['Ha-Knesiya Square, Anis Kardosh Street',
+                                             'Nazareth, Northern District, Israel'],
+                                 'sources': ['https://en.jerusalem-patriarchate.info/administrative-structure/holy-bishoprics/',
+                                             'https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=161',
+                                             'https://www.orthodoxholyland.com/annunciation-church---nazareth'],
+                                 'phones': ['+97246576437', '+97246569349', '+97246456463'],
+                                 'contact_sources': ['https://www.orthodox-nazareth.org/?dlink=WedDec0820210631410200',
+                                                     'https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=161',
+                                                     'https://www.cicts.org/sites/default/files/2023-06/opening_hours_20.06.2023.pdf#page=4'],
+                                 'contact_checked': '2026-12-16'},
+ 'il-je-nazareth-saint-george': {'address': ['Greek Orthodox Metropolis, Old Nazareth',
+                                             'Nazareth, Northern District, Israel'],
+                                 'sources': ['https://en.jerusalem-patriarchate.info/administrative-structure/holy-bishoprics/',
+                                             'https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=160',
+                                             'https://www.orthodox-nazareth.org/?dlink=WedDec0820210631410200'],
+                                 'phones': ['+97246021533'],
+                                 'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=160',
+                                                     'https://www.orthodox-nazareth.org/?dlink=WedDec0820210631410200'],
+                                 'contact_checked': '2026-12-16'},
+ 'il-je-maalul-ascension-prophet-elias': {'address': ["Ma'alul, near Migdal HaEmek",
+                                                      'Northern District, Israel'],
+                                          'sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=162',
+                                                      'https://en.jerusalem-patriarchate.info/liturgic-life/the-feast-of-the-prophet-elijah-in-maaloule/',
+                                                      'https://en.jerusalem-patriarchate.info/articles-speeches/the-palestinian-village-of-malul-remains-of-shrines/'],
+                                          'phones': [],
+                                          'contact_sources': [],
+                                          'contact_checked': None}}
+GALILEE_CHECKED = "2026-12-16"
+for row in ALL_SOURCE_ROWS:
+    row.update(GALILEE_REVIEW.get(row["id"], {}))
+
 ENGLISH_NAMES = {row["id"]: row["name"] for row in ALL_SOURCE_ROWS}
 ENGLISH_SEATS = {row["seat"]: row["seat"] for row in ALL_SOURCE_ROWS}
 CONTACTS = {
@@ -710,7 +789,7 @@ def clean(source):
             len(row["contact_sources"]) > 3 or not all(
                 url.startswith("https://") for url in row["contact_sources"])):
         raise ValueError("%s has invalid contact sources" % row.get("id"))
-    if row.get("contact_sources") and row.get("contact_checked") != CHECKED:
+    if row.get("contact_sources") and row.get("contact_checked") not in {CHECKED, GALILEE_CHECKED}:
         raise ValueError("%s has a stale contact check date" % row.get("id"))
     if row.get("site") and not row["site"].startswith("https://"):
         raise ValueError("%s has a non-HTTPS body site" % row.get("id"))
@@ -773,7 +852,7 @@ def build():
             len(DIRECT_ROMANIA_ROWS) != EXPECTED_TOTAL:
         raise ValueError("Israel branch total is out of sync")
     if sum(bool(item["emails"] or item["phones"])
-           for item in CONTACTS.values()) != 84:
+           for item in CONTACTS.values()) != 85:
         raise ValueError("Israel contact-bearing row total is out of sync")
     return payloads
 
@@ -829,7 +908,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("Israel: 98 current bodies under seven canonical branches")
+    print(f"Israel: {EXPECTED_TOTAL} current bodies under seven canonical branches")
     return 0
 
 
