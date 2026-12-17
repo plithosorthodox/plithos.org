@@ -883,14 +883,16 @@
           "frsimeon@gocslc.org"
         ],
         "phones": [
+          "801-277-2693",
           "801-328-9681",
           "732-232-1036",
           "801-592-4886"
         ],
         "contact_sources": [
-          "https://www.gocgsl.org/"
+          "https://www.gocgsl.org/",
+          "https://parishdirectory.goarch.org/displayparishes-denver.php?city=&clergy=&metropolis=217&parish=&searchType=parish&state=-1"
         ],
-        "contact_checked": "2026-11-28"
+        "contact_checked": "2026-12-16"
       },
       {
         "id": "us-ut-goarch-south-ogden-transfiguration",
@@ -1106,7 +1108,18 @@
           "https://www.denver.goarch.org/contact-us"
         ],
         "checked": "2026-12-16",
-        "dedication": "Metropolis Center Chapel"
+        "dedication": "Metropolis Center Chapel",
+        "phones": [
+          "303-333-7794"
+        ],
+        "emails": [
+          "metropolis@denver.goarch.org"
+        ],
+        "contact_sources": [
+          "https://www.denver.goarch.org/contact-us",
+          "https://www.denver.goarch.org/about/metropolis"
+        ],
+        "contact_checked": "2026-12-16"
       },
       {
         "id": "us-co-goarch-black-hawk-mount-tabor-retreat-center",
@@ -1130,7 +1143,64 @@
         "dedication": "Mount Tabor",
         "services": [
           "Orthodox retreat programs and services by schedule"
-        ]
+        ],
+        "emails": [
+          "frevan@saintspyridon.church"
+        ],
+        "contact_sources": [
+          "https://www.denver.goarch.org/metropolis/council",
+          "https://www.assumptionpocatello.net/_files/ugd/d1a4d7_12388798e7ad496fa9c8488c0df4085c.pdf#page=14"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "us-wy-goarch-worland-saint-george-chapel",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Saint George Chapel",
+        "local": "St. George Greek Orthodox Chapel",
+        "dedication": "Saint George",
+        "seat": "Worland",
+        "address": [
+          "12th Street and Robertson Avenue, Worland, WY 82401"
+        ],
+        "country": "US",
+        "sources": [
+          "https://www.denver.goarch.org/wyoming-parishes",
+          "https://www.assemblyofbishops.org/directories/parishes?jur=goa&searchType=jurisdiction",
+          "https://parishpath.com/parishes/st-george-greek-orthodox-chapel-worland-wy/"
+        ],
+        "checked": "2026-12-16"
+      },
+      {
+        "id": "us-co-goarch-denver-cathedral-saint-basil-chapel",
+        "parent": "us-co-goarch-denver-assumption-cathedral",
+        "name": "Saint Basil Chapel at Assumption Cathedral",
+        "rank": "Chapel",
+        "seat": "Denver",
+        "dedication": "Saint Basil the Great",
+        "address": [
+          "4610 E Alameda Ave, Denver, CO 80246"
+        ],
+        "sources": [
+          "https://www.assumptioncathedral.org/feast-days-and-weekday-services",
+          "https://www.assumptioncathedral.org/orthodoxy-101"
+        ],
+        "phones": [
+          "303-388-9314"
+        ],
+        "emails": [
+          "secretary@assumptioncathedral.org"
+        ],
+        "contact_sources": [
+          "https://www.assumptioncathedral.org/facilities-rental"
+        ],
+        "contact_checked": "2026-12-16",
+        "country": "US",
+        "kind": "parish",
+        "local": "Saint Basil Chapel at Assumption Cathedral",
+        "checked": "2026-12-16"
       }
     ],
     "antiochian-na": [

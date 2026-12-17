@@ -51,7 +51,9 @@
       "current_count": 7,
       "published_count": 7,
       "result": "Seven current Diocese of the Midwest bodies on the current OCA Missouri roster.",
-      "sources": ["https://www.oca.org/parishes/state/MO"]
+      "sources": [
+        "https://www.oca.org/parishes/state/MO"
+      ]
     },
     {
       "parent": "oca-romanian",
@@ -68,14 +70,18 @@
       "current_count": 1,
       "published_count": 1,
       "result": "One current Metropolis of Denver parish in Missouri.",
-      "sources": ["https://www.denver.goarch.org/missouri-parish"]
+      "sources": [
+        "https://www.denver.goarch.org/missouri-parish"
+      ]
     },
     {
       "parent": "ep-chicago",
       "current_count": 3,
       "published_count": 3,
       "result": "Three current Metropolis of Chicago parishes in Missouri.",
-      "sources": ["https://chicago.goarch.org/parish-directory/"]
+      "sources": [
+        "https://chicago.goarch.org/parish-directory/"
+      ]
     },
     {
       "parent": "antiochian-na",
@@ -114,7 +120,9 @@
       "current_count": 0,
       "published_count": 0,
       "result": "No Missouri body assigned to the Diocese of the South on the current OCA state roster.",
-      "sources": ["https://www.oca.org/parishes/state/MO"]
+      "sources": [
+        "https://www.oca.org/parishes/state/MO"
+      ]
     },
     {
       "parent": "ep-atlanta",
@@ -130,49 +138,63 @@
       "current_count": 0,
       "published_count": 0,
       "result": "No Missouri body on the current diocesan roster.",
-      "sources": ["https://www.acrod.org/directories/search/parishes"]
+      "sources": [
+        "https://www.acrod.org/directories/search/parishes"
+      ]
     },
     {
       "parent": "serbian-eastern",
       "current_count": 0,
       "published_count": 0,
       "result": "No Missouri body on the current Eastern American Diocese roster.",
-      "sources": ["https://www.easterndiocese.org/parishlistings"]
+      "sources": [
+        "https://www.easterndiocese.org/parishlistings"
+      ]
     },
     {
       "parent": "serbian-western",
       "current_count": 0,
       "published_count": 0,
       "result": "No Missouri body on the current Western American Diocese roster.",
-      "sources": ["https://serborth.org/parishes?sortby=jurisdiction"]
+      "sources": [
+        "https://serborth.org/parishes?sortby=jurisdiction"
+      ]
     },
     {
       "parent": "ru-eastern-america-rocor",
       "current_count": 0,
       "published_count": 0,
       "result": "No Missouri body assigned to the Eastern American Diocese on its current roster.",
-      "sources": ["https://eadiocese.org/churches?ds_state=MO"]
+      "sources": [
+        "https://eadiocese.org/churches?ds_state=MO"
+      ]
     },
     {
       "parent": "ru-western-america-rocor",
       "current_count": 0,
       "published_count": 0,
       "result": "No Missouri body assigned to the Western American Diocese on its current roster.",
-      "sources": ["https://directory.synod.com/churches"]
+      "sources": [
+        "https://directory.synod.com/churches"
+      ]
     },
     {
       "parent": "uoc-usa",
       "current_count": 0,
       "published_count": 0,
       "result": "No Missouri body on the current UOC of the USA roster.",
-      "sources": ["https://uocofusa.org/directories_parishes"]
+      "sources": [
+        "https://uocofusa.org/directories_parishes"
+      ]
     },
     {
       "parent": "mp-parishes-usa",
       "current_count": 0,
       "published_count": 0,
       "result": "No Missouri body on the current Patriarchal Parishes roster.",
-      "sources": ["https://mospatusa.com/parishdirectory.html"]
+      "sources": [
+        "https://mospatusa.com/parishdirectory.html"
+      ]
     },
     {
       "parent": "romanian-americas",
@@ -189,42 +211,54 @@
       "current_count": 0,
       "published_count": 0,
       "result": "No Missouri body on the current Bulgarian Diocese roster.",
-      "sources": ["https://www.bulgariandiocese.org/parishdirectory"]
+      "sources": [
+        "https://www.bulgariandiocese.org/parishdirectory"
+      ]
     },
     {
       "parent": "mk-america-canada",
       "current_count": 0,
       "published_count": 0,
       "result": "No Missouri body on the current Macedonian Diocese roster.",
-      "sources": ["https://www.m-p-c.org/?page_id=164"]
+      "sources": [
+        "https://www.m-p-c.org/?page_id=164"
+      ]
     },
     {
       "parent": "ge-north-america",
       "current_count": 0,
       "published_count": 0,
       "result": "No Missouri body on the current Georgian Diocese roster.",
-      "sources": ["https://www.eklesia.us/georgian-orthodox-churches/"]
+      "sources": [
+        "https://www.eklesia.us/georgian-orthodox-churches/"
+      ]
     },
     {
       "parent": "ukraine-ocu",
       "current_count": 0,
       "published_count": 0,
       "result": "No Missouri body on the current OCU roster.",
-      "sources": ["https://uockp.net/parishes"]
+      "sources": [
+        "https://uockp.net/parishes"
+      ]
     },
     {
       "parent": "albanian-americas",
       "current_count": 0,
       "published_count": 0,
       "result": "No Missouri body on the current Albanian Archdiocese roster.",
-      "sources": ["https://albanianarchdiocese.org/parishes"]
+      "sources": [
+        "https://albanianarchdiocese.org/parishes"
+      ]
     },
     {
       "parent": "ep-slavic-vicariate",
       "current_count": 0,
       "published_count": 0,
       "result": "No Missouri body on the current Slavic Vicariate roster.",
-      "sources": ["https://www.goarch.org/-/vicariate-slavic-tradition"]
+      "sources": [
+        "https://www.goarch.org/-/vicariate-slavic-tradition"
+      ]
     },
     {
       "parent": "ep-palestinian-jordanian-vicariate",
@@ -402,7 +436,10 @@
     },
     {
       "row_id": "us-mo-oca-romanian-saint-louis-saint-thomas",
-      "values": ["773-736-1153", "cipurs@yahoo.com"],
+      "values": [
+        "773-736-1153",
+        "cipurs@yahoo.com"
+      ],
       "reason": "The telephone belongs to a Chicago parish shown through a clergy relationship, and the encoded Yahoo address is obsolete. Neither is a current Saint Louis body contact; current body, OCA, and Episcopate contacts control.",
       "sources": [
         "https://www.oca.org/parishes/oca-ro-stlsta",
@@ -434,7 +471,22 @@
       "row_id": "us-mo-serbian-weatherby-holy-archangel-michael-skete",
       "value": "http://www.archangelmichael.org",
       "reason": "The current diocesan roster links only an HTTP body site. The directory publishes the competent diocesan source but does not place an insecure URL in the HTTPS-only body-site field.",
-      "sources": ["https://newgracanica.org/monasteries/"]
+      "sources": [
+        "https://newgracanica.org/monasteries/"
+      ]
     }
-  ]
+  ],
+  "denver_metropolis_current_scope": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=217&parish=&searchType=parish&state=-1",
+      "https://www.denver.goarch.org/about/parishes",
+      "https://www.denver.goarch.org/parish-directory",
+      "https://www.goarch.org/-/metropolitan-constantine-of-denver-message-to-the-clergy-laity-assembly-june-16-2025"
+    ],
+    "added": [],
+    "updated": [
+      "us-mo-goarch-kansas-city-annunciation"
+    ]
+  }
 }

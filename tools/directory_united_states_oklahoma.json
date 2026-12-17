@@ -14,7 +14,9 @@
         "local": "Holy Apostles Orthodox Church",
         "dedication": "The Holy Apostles",
         "seat": "Bixby",
-        "address": ["15710 S Peoria Ave, Bixby, OK 74008"],
+        "address": [
+          "15710 S Peoria Ave, Bixby, OK 74008"
+        ],
         "country": "US",
         "site": "https://holyapostlesorthodox.org/",
         "services": [
@@ -34,7 +36,9 @@
           "fr.ignatius@bothlions.com",
           "rbearer@barberbartz.com"
         ],
-        "phones": ["918-638-9854"],
+        "phones": [
+          "918-638-9854"
+        ],
         "contact_sources": [
           "https://www.oca.org/parishes/oca-so-tulham",
           "https://holyapostlesorthodox.org/"
@@ -50,13 +54,24 @@
         "local": "SS. Cyril and Methodius Orthodox Church",
         "dedication": "Saints Cyril and Methodius",
         "seat": "Hartshorne",
-        "address": ["~501 3rd St (end of Modoc Ave), Hartshorne, OK 74547"],
+        "address": [
+          "~501 3rd St (end of Modoc Ave), Hartshorne, OK 74547"
+        ],
         "country": "US",
-        "sources": ["https://www.oca.org/parishes/oca-so-harscm"],
+        "sources": [
+          "https://www.oca.org/parishes/oca-so-harscm"
+        ],
         "checked": "2026-11-28",
-        "emails": ["frdavidw@gmail.com"],
-        "phones": ["918-297-2872", "210-996-6670"],
-        "contact_sources": ["https://www.oca.org/parishes/oca-so-harscm"],
+        "emails": [
+          "frdavidw@gmail.com"
+        ],
+        "phones": [
+          "918-297-2872",
+          "210-996-6670"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-so-harscm"
+        ],
         "contact_checked": "2026-11-28"
       },
       {
@@ -68,7 +83,9 @@
         "local": "Saint Basil the Great Orthodox Church",
         "dedication": "St. Basil the Great",
         "seat": "Weatherford",
-        "address": ["323 N State St, Weatherford, OK 73096"],
+        "address": [
+          "323 N State St, Weatherford, OK 73096"
+        ],
         "country": "US",
         "site": "https://saintbasil.org/",
         "services": [
@@ -81,8 +98,13 @@
           "https://saintbasil.org/"
         ],
         "checked": "2026-11-28",
-        "emails": ["nick@saintbasil.org", "frnicklas@icloud.com"],
-        "phones": ["580-613-0173"],
+        "emails": [
+          "nick@saintbasil.org",
+          "frnicklas@icloud.com"
+        ],
+        "phones": [
+          "580-613-0173"
+        ],
         "contact_sources": [
           "https://www.oca.org/parishes/oca-so-wtfsbg",
           "https://saintbasil.org/"
@@ -100,7 +122,9 @@
         "local": "St. George Greek Orthodox Church",
         "dedication": "Great Martyr St. George",
         "seat": "Oklahoma City",
-        "address": ["2101 NW 145th St, Oklahoma City, OK 73134"],
+        "address": [
+          "2101 NW 145th St, Oklahoma City, OK 73134"
+        ],
         "country": "US",
         "site": "https://www.saintgeorgeokc.org/",
         "services": [
@@ -114,8 +138,12 @@
           "https://www.bulletinbuilder.org/stgeorgeokc/current"
         ],
         "checked": "2026-11-28",
-        "emails": ["stgeorgechurchokc@outlook.com"],
-        "phones": ["405-751-1885"],
+        "emails": [
+          "stgeorgechurchokc@outlook.com"
+        ],
+        "phones": [
+          "405-751-1885"
+        ],
         "contact_sources": [
           "https://www.saintgeorgeokc.org/contact/",
           "https://www.bulletinbuilder.org/stgeorgeokc/current"
@@ -131,21 +159,24 @@
         "local": "Holy Trinity Greek Orthodox Church",
         "dedication": "Holy Trinity",
         "seat": "Tulsa",
-        "address": ["1222 S Guthrie Ave, Tulsa, OK 74119"],
-        "country": "US",
-        "site": "https://www.htgoctulsa.org/",
-        "sources": [
-          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=42",
-          "https://www.htgoctulsa.org/",
-          "https://holytrinity.ok.goarch.org/contact-us"
+        "address": [
+          "1222 S Guthrie Ave, Tulsa, OK 74119"
         ],
-        "checked": "2026-11-28",
+        "country": "US",
+        "site": "https://holytrinity.ok.goarch.org/",
+        "sources": [
+          "https://www.denver.goarch.org/oklahoma-parishes",
+          "https://holytrinity.ok.goarch.org/"
+        ],
+        "checked": "2026-12-16",
         "emails": [
           "frgeo918@gmail.com",
           "frgeo@htgoctulsa.org",
           "dnmichael@htgoctulsa.org"
         ],
-        "phones": ["918-583-2082"],
+        "phones": [
+          "918-583-2082"
+        ],
         "contact_sources": [
           "https://holytrinity.ok.goarch.org/contact-us",
           "https://holytrinity.ok.goarch.org/about-us/clergy"
@@ -163,7 +194,9 @@
         "local": "Holy Ascension Orthodox Christian Church",
         "dedication": "Ascension of the Lord",
         "seat": "Norman",
-        "address": ["3350 12th Ave NE, Norman, OK 73071"],
+        "address": [
+          "3350 12th Ave NE, Norman, OK 73071"
+        ],
         "country": "US",
         "site": "https://www.normanorthodox.church/",
         "sources": [
@@ -172,9 +205,15 @@
           "https://www.normanorthodox.church/contact-us"
         ],
         "checked": "2026-11-28",
-        "emails": ["holyascension405@gmail.com"],
-        "phones": ["405-364-7055"],
-        "contact_sources": ["https://www.normanorthodox.church/contact-us"],
+        "emails": [
+          "holyascension405@gmail.com"
+        ],
+        "phones": [
+          "405-364-7055"
+        ],
+        "contact_sources": [
+          "https://www.normanorthodox.church/contact-us"
+        ],
         "contact_checked": "2026-11-28"
       },
       {
@@ -186,7 +225,9 @@
         "local": "St. Elijah Antiochian Orthodox Christian Church",
         "dedication": "Prophet Elijah",
         "seat": "Oklahoma City",
-        "address": ["15000 N May Ave, Oklahoma City, OK 73134"],
+        "address": [
+          "15000 N May Ave, Oklahoma City, OK 73134"
+        ],
         "country": "US",
         "site": "https://stelijahokc.com/",
         "services": [
@@ -201,7 +242,9 @@
           "https://stelijahokc.com/about-us/clergy-and-staff/"
         ],
         "checked": "2026-11-28",
-        "emails": ["stelijah@stelijahokc.com"],
+        "emails": [
+          "stelijah@stelijahokc.com"
+        ],
         "phones": [
           "405-755-7804",
           "405-410-9399",
@@ -224,7 +267,9 @@
         "local": "St. James Orthodox Christian Church",
         "dedication": "Apostle James, Son of Alphaeus",
         "seat": "Stillwater",
-        "address": ["826 S Hall St, Stillwater, OK 74074"],
+        "address": [
+          "826 S Hall St, Stillwater, OK 74074"
+        ],
         "country": "US",
         "site": "https://www.since33ad.net/",
         "services": [
@@ -237,8 +282,12 @@
           "https://www.since33ad.net/"
         ],
         "checked": "2026-11-28",
-        "emails": ["Info@Since33AD.net"],
-        "phones": ["405-896-7219"],
+        "emails": [
+          "Info@Since33AD.net"
+        ],
+        "phones": [
+          "405-896-7219"
+        ],
         "contact_sources": [
           "https://www.antiochian.us/parishes",
           "https://www.since33ad.net/"
@@ -254,7 +303,9 @@
         "local": "St. Antony Orthodox Christian Church",
         "dedication": "St. Antony the Great",
         "seat": "Tulsa",
-        "address": ["2645 E 6th St, Tulsa, OK 74104"],
+        "address": [
+          "2645 E 6th St, Tulsa, OK 74104"
+        ],
         "country": "US",
         "site": "https://www.stantonytulsa.com/",
         "services": [
@@ -268,7 +319,9 @@
           "https://www.stantonytulsa.com/clergy-and-staff"
         ],
         "checked": "2026-11-28",
-        "phones": ["918-584-7300"],
+        "phones": [
+          "918-584-7300"
+        ],
         "contact_sources": [
           "https://www.antiochian.us/parishes",
           "https://www.stantonytulsa.com/clergy-and-staff"
@@ -286,7 +339,9 @@
         "local": "Saint Benedict Orthodox Church",
         "dedication": "St. Benedict of Nursia",
         "seat": "Oklahoma City",
-        "address": ["3900 Jones Blvd, Oklahoma City, OK 73135-2527"],
+        "address": [
+          "3900 Jones Blvd, Oklahoma City, OK 73135-2527"
+        ],
         "country": "US",
         "site": "https://www.orthodox.org/",
         "services": [
@@ -300,8 +355,13 @@
           "https://www.orthodox.org/schedule-of-services"
         ],
         "checked": "2026-11-28",
-        "emails": ["stbenedictorthodox@gmail.com"],
-        "phones": ["405-215-2698", "405-778-3408"],
+        "emails": [
+          "stbenedictorthodox@gmail.com"
+        ],
+        "phones": [
+          "405-215-2698",
+          "405-778-3408"
+        ],
         "contact_sources": [
           "https://www.orthodox.org/",
           "https://chicagodiocese.org/clergy"
@@ -317,7 +377,9 @@
         "local": "Saint Nina Orthodox Church",
         "dedication": "St. Nino, Equal-to-the-Apostles",
         "seat": "Enid",
-        "address": ["705 S Oakwood Center C-3, Enid, OK 73703"],
+        "address": [
+          "705 S Oakwood Center C-3, Enid, OK 73703"
+        ],
         "country": "US",
         "site": "https://enidorthodox.org/",
         "sources": [
@@ -326,8 +388,13 @@
           "https://enidorthodox.org/contact-us/"
         ],
         "checked": "2026-11-28",
-        "emails": ["EnidOrthodox@gmail.com"],
-        "phones": ["405-215-2698", "405-778-3408"],
+        "emails": [
+          "EnidOrthodox@gmail.com"
+        ],
+        "phones": [
+          "405-215-2698",
+          "405-778-3408"
+        ],
         "contact_sources": [
           "https://enidorthodox.org/contact-us/",
           "https://chicagodiocese.org/clergy"
@@ -345,16 +412,24 @@
         "local": "St. Mary Ukrainian Orthodox Church",
         "dedication": "Dormition of the Theotokos",
         "seat": "Jones",
-        "address": ["409 Boston St, Jones, OK 73049"],
+        "address": [
+          "409 Boston St, Jones, OK 73049"
+        ],
         "country": "US",
-        "services": ["Sunday 10:00 AM: Divine Liturgy."],
+        "services": [
+          "Sunday 10:00 AM: Divine Liturgy."
+        ],
         "sources": [
           "https://www.uocofusa.org/directories_parishes",
           "https://www.uocofusa.org/jones"
         ],
         "checked": "2026-11-28",
-        "emails": ["stmaryuoc@aol.com"],
-        "phones": ["405-399-5425"],
+        "emails": [
+          "stmaryuoc@aol.com"
+        ],
+        "phones": [
+          "405-399-5425"
+        ],
         "contact_sources": [
           "https://www.uocofusa.org/directories_parishes",
           "https://www.uocofusa.org/jones"
@@ -372,9 +447,13 @@
         "local": "Saint Brigit Orthodox Church",
         "dedication": "St. Brigit of Ireland",
         "seat": "Claremore",
-        "address": ["332 E Patti Page Blvd, Claremore, OK 74017"],
+        "address": [
+          "332 E Patti Page Blvd, Claremore, OK 74017"
+        ],
         "country": "US",
-        "sources": ["https://www.ocuusa.com/parishes"],
+        "sources": [
+          "https://www.ocuusa.com/parishes"
+        ],
         "checked": "2026-11-28"
       }
     ]

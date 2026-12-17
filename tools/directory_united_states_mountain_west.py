@@ -26,33 +26,33 @@ CANDIDATE_LEDGER = (
 )
 CHECKED = "2026-11-28"
 GOARCH_REVIEW_DATE = "2026-12-16"
-EXPECTED_TOTAL = 54
+EXPECTED_TOTAL = 56
 EXPECTED_COUNTS = {
     "oca-west": 12,
     "oca-romanian": 3,
-    "ep-denver": 20,
+    "ep-denver": 22,
     "uoc-usa": 1,
     "antiochian-na": 12,
     "ru-western-america-rocor": 3,
     "serbian-western": 2,
     "ep-palestinian-jordanian-vicariate": 1,
 }
-EXPECTED_STATE_COUNTS = {"CO": 37, "UT": 11, "WY": 6}
+EXPECTED_STATE_COUNTS = {"CO": 38, "UT": 11, "WY": 7}
 EXPECTED_RANK_COUNTS = {
     "Church": 33,
     "Mission": 10,
     "Cathedral": 3,
     "Monastery": 2,
     "Parish": 2,
-    "Chapel": 2,
+    "Chapel": 4,
     "Community": 1,
     "Retreat Center": 1,
 }
 EXPECTED_CONTACT_COUNTS = {
     "with_body_site": 44,
-    "with_email": 46,
-    "with_phone": 51,
-    "with_any_contact": 51,
+    "with_email": 49,
+    "with_phone": 53,
+    "with_any_contact": 54,
 }
 EXPECTED_NEW_PARENTS = {"ep-palestinian-jordanian-vicariate"}
 CORRECTED_VISITOR_ADDRESSES = {
@@ -335,6 +335,7 @@ def build():
     contributions = {}
     for parent, source_rows in groups.items():
         rows = []
+        parish_ids = {parent}
         published_by_id = {
             item.get("id"): item for item in branch_rows[parent]
         }
@@ -350,7 +351,7 @@ def build():
             if (
                     not state or row_id in all_ids or row_id in public_ids):
                 raise ValueError("duplicate or invalid id: %s" % row_id)
-            if row.get("parent") != parent or row.get("country") != "US":
+            if row.get("parent") not in parish_ids or row.get("country") != "US":
                 raise ValueError("%s is grouped under wrong parent" % row_id)
             if row.get("kind") not in {"parish", "monastery"}:
                 raise ValueError("%s has an unsupported kind" % row_id)
@@ -376,6 +377,7 @@ def build():
                 raise ValueError("%s duplicates published row %s" %
                                  (row_id, published_keys[key]))
             all_ids.add(row_id)
+            parish_ids.add(row_id)
             all_keys.add(key)
             ranks[row["rank"]] += 1
             states[state] += 1

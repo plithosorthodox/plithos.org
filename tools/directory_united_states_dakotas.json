@@ -1,7 +1,10 @@
 {
   "v": 1,
   "country": "US",
-  "states": ["ND", "SD"],
+  "states": [
+    "ND",
+    "SD"
+  ],
   "checked": "2026-11-28",
   "rows_by_parent": {
     "oca-midwest": [
@@ -14,7 +17,9 @@
         "local": "Holy Resurrection Orthodox Church",
         "dedication": "Holy Resurrection",
         "seat": "Fargo",
-        "address": ["1603 5th St N, Fargo, ND 58102"],
+        "address": [
+          "1603 5th St N, Fargo, ND 58102"
+        ],
         "country": "US",
         "site": "https://www.orthodoxfargo.org/",
         "sources": [
@@ -22,8 +27,12 @@
           "https://www.orthodoxfargo.org/"
         ],
         "checked": "2026-11-28",
-        "emails": ["rector@orthodoxfargo.org"],
-        "phones": ["701-232-4152"],
+        "emails": [
+          "rector@orthodoxfargo.org"
+        ],
+        "phones": [
+          "701-232-4152"
+        ],
         "contact_sources": [
           "https://www.oca.org/parishes/oca-mw-farhrc",
           "https://www.orthodoxfargo.org/"
@@ -50,8 +59,12 @@
           "https://www.stpeterorthodoxminot.org/"
         ],
         "checked": "2026-11-28",
-        "phones": ["701-838-3094"],
-        "contact_sources": ["https://www.oca.org/parishes/oca-mw-minspa"],
+        "phones": [
+          "701-838-3094"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-minspa"
+        ],
         "contact_checked": "2026-11-28"
       },
       {
@@ -74,8 +87,13 @@
           "https://www.orthodoxfargo.org/"
         ],
         "checked": "2026-11-28",
-        "emails": ["admin@stlazarusgf.org", "revherbel@gmail.com"],
-        "contact_sources": ["https://stlazarusgf.org/"],
+        "emails": [
+          "admin@stlazarusgf.org",
+          "revherbel@gmail.com"
+        ],
+        "contact_sources": [
+          "https://stlazarusgf.org/"
+        ],
         "contact_checked": "2026-11-28"
       },
       {
@@ -87,12 +105,20 @@
         "local": "Chapel of the Holy Transfiguration of Our Lord",
         "dedication": "Holy Transfiguration of Our Lord",
         "seat": "Pierre",
-        "address": ["1610 Hilltop Dr, Pierre, SD 57501-2724"],
+        "address": [
+          "1610 Hilltop Dr, Pierre, SD 57501-2724"
+        ],
         "country": "US",
-        "sources": ["https://www.oca.org/parishes/oca-mw-piehtc"],
+        "sources": [
+          "https://www.oca.org/parishes/oca-mw-piehtc"
+        ],
         "checked": "2026-11-28",
-        "phones": ["612-548-1537"],
-        "contact_sources": ["https://www.oca.org/parishes/oca-mw-piehtc"],
+        "phones": [
+          "612-548-1537"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-piehtc"
+        ],
         "contact_checked": "2026-11-28"
       },
       {
@@ -110,8 +136,12 @@
           "https://www.oca.org/parishes/deanery/oca-mw-mnd"
         ],
         "checked": "2026-11-28",
-        "phones": ["612-548-1537"],
-        "contact_sources": ["https://www.oca.org/parishes/oca-mw-rosfhm"],
+        "phones": [
+          "612-548-1537"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-rosfhm"
+        ],
         "contact_checked": "2026-11-28"
       }
     ],
@@ -137,8 +167,14 @@
           "https://www.assemblyofbishops.org/directories/parishes/?radius=500&searchType=proximity&search_address=bismarck&search_coordinates=%2846.81%2C+-100.78%29&search_error=OK"
         ],
         "checked": "2026-11-28",
-        "emails": ["ask@sntbasil.org", "koweis@hotmail.com"],
-        "phones": ["701-595-0502", "701-527-9486"],
+        "emails": [
+          "ask@sntbasil.org",
+          "koweis@hotmail.com"
+        ],
+        "phones": [
+          "701-595-0502",
+          "701-527-9486"
+        ],
         "contact_sources": [
           "https://www.antiochian.us/parishes",
           "https://www.sntbasil.org/connect"
@@ -154,7 +190,9 @@
         "local": "St. John the Theologian Orthodox Church",
         "dedication": "Saint John the Theologian",
         "seat": "Rapid City",
-        "address": ["601 Flormann St, Rapid City, SD 57701-5469"],
+        "address": [
+          "601 Flormann St, Rapid City, SD 57701-5469"
+        ],
         "country": "US",
         "site": "https://stjohnrc.org/",
         "sources": [
@@ -162,8 +200,12 @@
           "https://stjohnrc.org/"
         ],
         "checked": "2026-11-28",
-        "emails": ["stjohnorthodoxrc@gmail.com"],
-        "phones": ["605-716-0519"],
+        "emails": [
+          "stjohnorthodoxrc@gmail.com"
+        ],
+        "phones": [
+          "605-716-0519"
+        ],
         "contact_sources": [
           "https://www.antiochian.us/parishes",
           "https://stjohnrc.org/contact/"
@@ -181,7 +223,9 @@
         "local": "All Saints Orthodox Church and Mission",
         "dedication": "All Saints",
         "seat": "Fargo",
-        "address": ["2415 Broadway N, Fargo, ND 58102"],
+        "address": [
+          "2415 Broadway N, Fargo, ND 58102"
+        ],
         "country": "US",
         "site": "https://all-saints-fargo.org/",
         "sources": [
@@ -190,7 +234,10 @@
           "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=35"
         ],
         "checked": "2026-11-28",
-        "phones": ["701-404-0309", "206-356-2212"],
+        "phones": [
+          "701-404-0309",
+          "206-356-2212"
+        ],
         "contact_sources": [
           "https://chicagodiocese.org/directory.html",
           "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=35"
@@ -206,7 +253,9 @@
         "local": "Saint Olga Orthodox Church",
         "dedication": "Saint Olga",
         "seat": "Sioux Falls",
-        "address": ["524 N Sycamore Ave, Suite 1, Sioux Falls, SD 57110"],
+        "address": [
+          "524 N Sycamore Ave, Suite 1, Sioux Falls, SD 57110"
+        ],
         "country": "US",
         "site": "https://saintolga.church/",
         "sources": [
@@ -215,9 +264,15 @@
           "https://saintolga.church/"
         ],
         "checked": "2026-11-28",
-        "emails": ["info@saintolga.church"],
-        "phones": ["605-250-1087"],
-        "contact_sources": ["https://chicagodiocese.org/clergy"],
+        "emails": [
+          "info@saintolga.church"
+        ],
+        "phones": [
+          "605-250-1087"
+        ],
+        "contact_sources": [
+          "https://chicagodiocese.org/clergy"
+        ],
         "contact_checked": "2026-11-28"
       }
     ],
@@ -231,21 +286,32 @@
         "local": "Holy Transfiguration Greek Orthodox Church",
         "dedication": "Holy Transfiguration",
         "seat": "Sioux Falls",
-        "address": ["1936 S Summit Ave, Sioux Falls, SD 57105"],
+        "address": [
+          "1936 S Summit Ave, Sioux Falls, SD 57105"
+        ],
         "country": "US",
         "site": "https://transfigurationgoc.org/",
         "sources": [
-          "https://www.denver.goarch.org/south-dakota-parishes",
-          "https://transfigurationgoc.org/"
-        ],
-        "checked": "2026-11-28",
-        "emails": ["father.peter.smith@transfigurationgoc.org"],
-        "phones": ["605-334-5301"],
-        "contact_sources": [
-          "https://www.denver.goarch.org/clergy-directory",
+          "https://www.denver.goarch.org/about/parishes",
+          "https://transfigurationgoc.org/",
           "https://transfigurationgoc.org/contact/"
         ],
-        "contact_checked": "2026-11-28"
+        "checked": "2026-12-16",
+        "emails": [
+          "father.peter.smith@transfigurationgoc.org"
+        ],
+        "phones": [
+          "605-334-5301"
+        ],
+        "contact_sources": [
+          "https://transfigurationgoc.org/contact/",
+          "https://transfigurationgoc.org/about-us/"
+        ],
+        "contact_checked": "2026-12-16",
+        "services": [
+          "Sunday 9:00 AM: Orthros.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ]
       }
     ],
     "serbian-midwestern": [
@@ -268,9 +334,16 @@
           "https://www.serborth.org/parishes?id=258&type=details"
         ],
         "checked": "2026-11-28",
-        "emails": ["pop.djordje.veselinovic@gmail.com"],
-        "phones": ["605-372-6052", "430-252-9551"],
-        "contact_sources": ["https://newgracanica.org/parishes/"],
+        "emails": [
+          "pop.djordje.veselinovic@gmail.com"
+        ],
+        "phones": [
+          "605-372-6052",
+          "430-252-9551"
+        ],
+        "contact_sources": [
+          "https://newgracanica.org/parishes/"
+        ],
         "contact_checked": "2026-11-28"
       }
     ]

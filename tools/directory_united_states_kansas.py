@@ -28,6 +28,7 @@ CANDIDATE_LEDGER = (
     ROOT / "tools" / "directory_candidates" / "united_states_kansas.json"
 )
 CHECKED = "2026-11-28"
+GOARCH_REVIEW_DATE = "2026-12-16"
 EXPECTED_TOTAL = 17
 EXPECTED_COUNTS = {
     "oca-midwest": 2,
@@ -129,7 +130,7 @@ def clean(source):
     row_id = row.get("id") or "unnamed row"
     row["sources"] = validate_sources(row, row_id)
     row["cite"] = list(row["sources"])
-    if row.get("checked") != CHECKED:
+    if row.get("checked") not in {CHECKED, GOARCH_REVIEW_DATE}:
         raise ValueError("%s has a stale source check" % row_id)
     site = row.get("site")
     if site and not site.startswith("https://"):
@@ -150,7 +151,7 @@ def clean(source):
                 isinstance(url, str) and url.startswith("https://")
                 for url in contact_sources):
             raise ValueError("%s lacks bounded HTTPS contact sources" % row_id)
-        if row.get("contact_checked") != CHECKED:
+        if row.get("contact_checked") not in {CHECKED, GOARCH_REVIEW_DATE}:
             raise ValueError("%s has an undated contact" % row_id)
     elif row.get("contact_sources") or row.get("contact_checked"):
         raise ValueError("%s has contact metadata without a contact" % row_id)

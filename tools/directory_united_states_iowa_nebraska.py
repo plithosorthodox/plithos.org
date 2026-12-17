@@ -25,6 +25,7 @@ CANDIDATE_LEDGER = (
     "united_states_iowa_nebraska.json"
 )
 CHECKED = "2026-11-28"
+GOARCH_REVIEW_DATE = "2026-12-16"
 EXPECTED_TOTAL = 26
 EXPECTED_COUNTS = {
     "oca-bulgarian": 1,
@@ -39,11 +40,11 @@ EXPECTED_STATE_COUNTS = {"IA": 15, "NE": 11}
 EXPECTED_RANK_COUNTS = {"Church": 22, "Mission": 3, "Chapel": 1}
 EXPECTED_CONTACT_COUNTS = {
     "with_body_site": 23,
-    "with_email": 21,
+    "with_email": 22,
     "with_phone": 26,
     "with_any_contact": 26,
 }
-EXPECTED_CONTACT_VALUES = {"public_emails": 29, "public_phones": 32}
+EXPECTED_CONTACT_VALUES = {"public_emails": 31, "public_phones": 32}
 EXPECTED_ZERO_PARENTS = {
     "acrod", "oca-romanian", "oca-west", "ep-san-francisco",
     "serbian-eastern", "serbian-western",
@@ -54,6 +55,8 @@ EXPECTED_ZERO_PARENTS = {
     "ep-mon-st-irene", "ep-mon-alabama",
     "ep-palestinian-jordanian-vicariate",
 }
+DENVER_VISITOR_ADDR_CORRECTIONS = {'us-ne-goarch-lincoln-annunciation': (['950 N 63rd St, Lincoln, NE 68505'],
+                                       ['950 N. 63rd St., Lincoln, NE 68505-2286'])}
 FORBIDDEN_PUNCTUATION = "\u2013\u2014\u2018\u2019\u201c\u201d"
 
 
@@ -110,7 +113,7 @@ def clean(source):
     row_id = row.get("id") or "unnamed row"
     row["sources"] = validate_sources(row, row_id)
     row["cite"] = list(row["sources"])
-    if row.get("checked") != CHECKED:
+    if row.get("checked") not in {CHECKED, GOARCH_REVIEW_DATE}:
         raise ValueError("%s has a stale source check" % row_id)
     site = row.get("site")
     if site and not site.startswith("https://"):
@@ -133,7 +136,7 @@ def clean(source):
                 isinstance(url, str) and url.startswith("https://")
                 for url in contact_sources):
             raise ValueError("%s lacks bounded HTTPS contact sources" % row_id)
-        if row.get("contact_checked") != CHECKED:
+        if row.get("contact_checked") not in {CHECKED, GOARCH_REVIEW_DATE}:
             raise ValueError("%s has an undated contact" % row_id)
     elif row.get("contact_sources") or row.get("contact_checked"):
         raise ValueError("%s has contact metadata without a contact" % row_id)
@@ -328,7 +331,9 @@ def build():
                 raise ValueError("%s duplicates another contribution" % row_id)
             if row_id in prior_by_id and (
                     prior_by_id[row_id].get("parent") != parent or
-                    identity_key(prior_by_id[row_id]) != key):
+                    (identity_key(prior_by_id[row_id]) != key and
+                     (prior_by_id[row_id].get("address"), row["address"])
+                     != DENVER_VISITOR_ADDR_CORRECTIONS.get(row_id))):
                 raise ValueError("%s conflicts with its published row" % row_id)
             all_ids.add(row_id)
             all_keys.add(key)

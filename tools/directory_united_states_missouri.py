@@ -28,6 +28,7 @@ CANDIDATE_LEDGER = (
     ROOT / "tools" / "directory_candidates" / "united_states_missouri.json"
 )
 CHECKED = "2026-11-28"
+GOARCH_REVIEW_DATE = "2026-12-16"
 EXPECTED_TOTAL = 26
 EXPECTED_COUNTS = {
     "oca-midwest": 7,
@@ -55,6 +56,8 @@ EXPECTED_CONTACT_COUNTS = {
     "with_phone": 24,
     "with_any_contact": 26,
 }
+DENVER_VISITOR_ADDR_CORRECTIONS = {'us-mo-goarch-kansas-city-annunciation': (['12001 Wornall Rd, Kansas City, MO 64145-1100'],
+                                           ['12001 Wornall Rd., Kansas City, MO 64145'])}
 FORBIDDEN_PUNCTUATION = "\u2013\u2014\u2018\u2019\u201c\u201d"
 
 OCA_ROSTER = "https://www.oca.org/parishes/state/MO"
@@ -160,7 +163,7 @@ def clean(source):
     row_id = row.get("id") or "unnamed row"
     row["sources"] = validate_sources(row, row_id)
     row["cite"] = list(row["sources"])
-    if row.get("checked") != CHECKED:
+    if row.get("checked") not in {CHECKED, GOARCH_REVIEW_DATE}:
         raise ValueError("%s has a stale source check" % row_id)
     site = row.get("site")
     if site and not site.startswith("https://"):
@@ -181,7 +184,7 @@ def clean(source):
                 isinstance(url, str) and url.startswith("https://")
                 for url in contact_sources):
             raise ValueError("%s lacks bounded HTTPS contact sources" % row_id)
-        if row.get("contact_checked") != CHECKED:
+        if row.get("contact_checked") not in {CHECKED, GOARCH_REVIEW_DATE}:
             raise ValueError("%s has an undated contact" % row_id)
     elif row.get("contact_sources") or row.get("contact_checked"):
         raise ValueError("%s has contact metadata without a contact" % row_id)
@@ -363,7 +366,10 @@ def build():
             if key in root_keys or key in all_keys:
                 raise ValueError("%s duplicates another body" % row_id)
             prior = branch_by_id.get(row_id)
-            if prior and (prior[0] != parent or identity_key(prior[1]) != key):
+            if prior and (prior[0] != parent or
+                          (identity_key(prior[1]) != key and
+                           (prior[1].get("address"), row["address"])
+                           != DENVER_VISITOR_ADDR_CORRECTIONS.get(row_id))):
                 raise ValueError("%s conflicts with its published row" % row_id)
             prior_key = branch_by_key.get(key)
             if prior_key and prior_key != (parent, row_id):

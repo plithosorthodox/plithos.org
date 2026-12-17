@@ -1,7 +1,10 @@
 {
   "v": 1,
   "country": "US",
-  "states": ["ND", "SD"],
+  "states": [
+    "ND",
+    "SD"
+  ],
   "checked": "2026-11-28",
   "published_summary": {
     "oca-midwest": 5,
@@ -11,15 +14,24 @@
     "serbian-midwestern": 1,
     "worship_bodies": 11
   },
-  "state_summary": {"ND": 5, "SD": 6},
-  "type_summary": {"Church": 5, "Mission": 3, "Chapel": 3},
+  "state_summary": {
+    "ND": 5,
+    "SD": 6
+  },
+  "type_summary": {
+    "Church": 5,
+    "Chapel": 3,
+    "Mission": 3
+  },
   "contact_summary": {
     "with_body_site": 8,
     "with_email": 7,
     "with_phone": 10,
     "with_any_contact": 11
   },
-  "held_summary": {"held_bodies": 4},
+  "held_summary": {
+    "held_bodies": 4
+  },
   "official_jurisdiction_audit": [
     {
       "parent": "oca-midwest",
@@ -35,13 +47,17 @@
       "parent": "antiochian-na",
       "current_count": 2,
       "published_count": 2,
-      "sources": ["https://www.antiochian.us/parishes"]
+      "sources": [
+        "https://www.antiochian.us/parishes"
+      ]
     },
     {
       "parent": "ru-mid-america-rocor",
       "current_count": 2,
       "published_count": 2,
-      "sources": ["https://chicagodiocese.org/directory.html"]
+      "sources": [
+        "https://chicagodiocese.org/directory.html"
+      ]
     },
     {
       "parent": "ep-denver",
@@ -56,13 +72,17 @@
       "parent": "serbian-midwestern",
       "current_count": 1,
       "published_count": 1,
-      "sources": ["https://newgracanica.org/parishes/"]
+      "sources": [
+        "https://newgracanica.org/parishes/"
+      ]
     },
     {
       "parent": "acrod",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://www.acrod.org/directories/search/parishes"]
+      "sources": [
+        "https://www.acrod.org/directories/search/parishes"
+      ]
     },
     {
       "parent": "oca-romanian",
@@ -86,97 +106,129 @@
       "parent": "ep-san-francisco",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://sanfran.goarch.org/parishes"]
+      "sources": [
+        "https://sanfran.goarch.org/parishes"
+      ]
     },
     {
       "parent": "serbian-eastern",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://www.easterndiocese.org/parishlistings"]
+      "sources": [
+        "https://www.easterndiocese.org/parishlistings"
+      ]
     },
     {
       "parent": "serbian-western",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://westsrbdio.org/diocesan-news/"]
+      "sources": [
+        "https://westsrbdio.org/diocesan-news/"
+      ]
     },
     {
       "parent": "ru-eastern-america-rocor",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://eadiocese.org/churches"]
+      "sources": [
+        "https://eadiocese.org/churches"
+      ]
     },
     {
       "parent": "ru-western-america-rocor",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://www.wadiocese.org/churches"]
+      "sources": [
+        "https://www.wadiocese.org/churches"
+      ]
     },
     {
       "parent": "mp-parishes-usa",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://mospatusa.com/parishdirectory.html"]
+      "sources": [
+        "https://mospatusa.com/parishdirectory.html"
+      ]
     },
     {
       "parent": "bulgarian-usa",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://www.bulgariandiocese.org/parishdirectory"]
+      "sources": [
+        "https://www.bulgariandiocese.org/parishdirectory"
+      ]
     },
     {
       "parent": "mk-america-canada",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://www.m-p-c.org/?page_id=164"]
+      "sources": [
+        "https://www.m-p-c.org/?page_id=164"
+      ]
     },
     {
       "parent": "ge-north-america",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://www.eklesia.us/georgian-orthodox-churches/"]
+      "sources": [
+        "https://www.eklesia.us/georgian-orthodox-churches/"
+      ]
     },
     {
       "parent": "uoc-usa",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://www.uocofusa.org/directories_parishes"]
+      "sources": [
+        "https://www.uocofusa.org/directories_parishes"
+      ]
     },
     {
       "parent": "ukraine-ocu",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://www.ocuusa.com/parishes"]
+      "sources": [
+        "https://www.ocuusa.com/parishes"
+      ]
     },
     {
       "parent": "albanian-americas",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://albanianarchdiocese.org/parishes"]
+      "sources": [
+        "https://albanianarchdiocese.org/parishes"
+      ]
     },
     {
       "parent": "ep-slavic-vicariate",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://www.goarch.org/-/vicariate-slavic-tradition"]
+      "sources": [
+        "https://www.goarch.org/-/vicariate-slavic-tradition"
+      ]
     },
     {
       "parent": "ep-mon-st-irene",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://www.stirene.org/dependencies---iotaepsilonrho940-muepsilontau972chiiotaalpha.html"]
+      "sources": [
+        "https://www.stirene.org/dependencies---iotaepsilonrho940-muepsilontau972chiiotaalpha.html"
+      ]
     },
     {
       "parent": "ep-mon-alabama",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://www.goarch.org/parishes"]
+      "sources": [
+        "https://www.goarch.org/parishes"
+      ]
     },
     {
       "parent": "ep-palestinian-jordanian-vicariate",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities"]
+      "sources": [
+        "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities"
+      ]
     }
   ],
   "candidates": [
@@ -185,7 +237,9 @@
       "parent": "oca-midwest",
       "status": "hold-location-unverified",
       "reason": "The current Fargo parish site names Lake Traverse Mission as a daughter church, but no exact worship address or independent current OCA directory entry is published.",
-      "sources": ["https://www.orthodoxfargo.org/"]
+      "sources": [
+        "https://www.orthodoxfargo.org/"
+      ]
     },
     {
       "candidate_id": "us-nd-oca-bismarck-mission",
@@ -280,7 +334,22 @@
       "candidate_id": "us-nd-bismarck-st-ahudemeh",
       "status": "exclude-oriental-orthodox",
       "reason": "The Bismarck Syriac Orthodox body belongs to an Oriental Orthodox Church and is outside this Eastern Orthodox directory scope.",
-      "sources": ["https://www.assemblyofbishops.org/directories/jurisdictions"]
+      "sources": [
+        "https://www.assemblyofbishops.org/directories/jurisdictions"
+      ]
     }
-  ]
+  ],
+  "denver_metropolis_current_scope": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=217&parish=&searchType=parish&state=-1",
+      "https://www.denver.goarch.org/about/parishes",
+      "https://www.denver.goarch.org/parish-directory",
+      "https://www.goarch.org/-/metropolitan-constantine-of-denver-message-to-the-clergy-laity-assembly-june-16-2025"
+    ],
+    "added": [],
+    "updated": [
+      "us-sd-goarch-sioux-falls-holy-transfiguration"
+    ]
+  }
 }

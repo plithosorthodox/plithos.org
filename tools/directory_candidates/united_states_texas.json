@@ -7,26 +7,26 @@
   "published_summary": {
     "oca-south": 19,
     "oca-romanian": 3,
-    "ep-denver": 19,
+    "ep-denver": 21,
     "antiochian-na": 22,
     "ru-mid-america-rocor": 11,
     "serbian-midwestern": 5,
     "romanian-americas": 3,
     "ukraine-ocu": 1,
-    "worship_bodies": 83
+    "worship_bodies": 85
   },
   "type_summary": {
     "Church": 55,
-    "Mission": 22,
-    "Monastery": 3,
+    "Mission": 23,
     "Cathedral": 2,
-    "Chapel": 1
+    "Monastery": 3,
+    "Chapel": 2
   },
   "contact_summary": {
-    "with_body_site": 77,
-    "with_email": 64,
-    "with_phone": 79,
-    "with_any_contact": 81
+    "with_body_site": 78,
+    "with_email": 66,
+    "with_phone": 81,
+    "with_any_contact": 83
   },
   "held_summary": {
     "held_bodies": 2,
@@ -62,8 +62,8 @@
     },
     {
       "parent": "ep-denver",
-      "current_count": 19,
-      "published_count": 19,
+      "current_count": 21,
+      "published_count": 21,
       "result": "Seventeen current Metropolis of Denver parishes or missions and two current monasteries.",
       "sources": [
         "https://www.denver.goarch.org/texas-parishes",
@@ -539,6 +539,23 @@
       "https://www.denver.goarch.org/about/parishes",
       "https://ststephen.tx.goarch.org/schedule-2026",
       "https://ststephen.tx.goarch.org/contact/"
+    ]
+  },
+  "denver_metropolis_current_scope": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=217&parish=&searchType=parish&state=-1",
+      "https://www.denver.goarch.org/about/parishes",
+      "https://www.denver.goarch.org/parish-directory",
+      "https://www.goarch.org/-/metropolitan-constantine-of-denver-message-to-the-clergy-laity-assembly-june-16-2025"
+    ],
+    "added": [
+      "us-tx-goarch-college-station-mission",
+      "us-tx-goarch-dallas-holy-trinity-saint-barbara-chapel"
+    ],
+    "updated": [
+      "us-tx-goarch-fort-worth-demetrios",
+      "us-tx-goarch-waco-nicholas"
     ]
   }
 }

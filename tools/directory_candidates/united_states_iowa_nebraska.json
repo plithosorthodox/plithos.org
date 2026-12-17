@@ -1,7 +1,10 @@
 {
   "v": 1,
   "country": "US",
-  "states": ["IA", "NE"],
+  "states": [
+    "IA",
+    "NE"
+  ],
   "checked": "2026-11-28",
   "published_summary": {
     "oca-bulgarian": 1,
@@ -13,19 +16,28 @@
     "serbian-midwestern": 2,
     "worship_bodies": 26
   },
-  "state_summary": {"IA": 15, "NE": 11},
-  "type_summary": {"Church": 22, "Mission": 3, "Chapel": 1},
+  "state_summary": {
+    "IA": 15,
+    "NE": 11
+  },
+  "type_summary": {
+    "Mission": 3,
+    "Church": 22,
+    "Chapel": 1
+  },
   "contact_summary": {
     "with_body_site": 23,
-    "with_email": 21,
+    "with_email": 22,
     "with_phone": 26,
     "with_any_contact": 26
   },
   "contact_value_summary": {
-    "public_emails": 29,
+    "public_emails": 31,
     "public_phones": 32
   },
-  "held_summary": {"held_bodies": 2},
+  "held_summary": {
+    "held_bodies": 2
+  },
   "assembly_comparison": {
     "dated_listings": 21,
     "current_matches": 20,
@@ -41,7 +53,9 @@
       "parent": "oca-bulgarian",
       "current_count": 1,
       "published_count": 1,
-      "sources": ["https://www.oca.org/parishes/state/IA"]
+      "sources": [
+        "https://www.oca.org/parishes/state/IA"
+      ]
     },
     {
       "parent": "oca-midwest",
@@ -56,43 +70,57 @@
       "parent": "ep-chicago",
       "current_count": 6,
       "published_count": 6,
-      "sources": ["https://chicago.goarch.org/parishes/"]
+      "sources": [
+        "https://chicago.goarch.org/parishes/"
+      ]
     },
     {
       "parent": "ep-denver",
       "current_count": 4,
       "published_count": 4,
-      "sources": ["https://www.denver.goarch.org/about/parishes"]
+      "sources": [
+        "https://www.denver.goarch.org/about/parishes"
+      ]
     },
     {
       "parent": "antiochian-na",
       "current_count": 6,
       "published_count": 6,
-      "sources": ["https://www.antiochian.us/parishes"]
+      "sources": [
+        "https://www.antiochian.us/parishes"
+      ]
     },
     {
       "parent": "ru-mid-america-rocor",
       "current_count": 4,
       "published_count": 4,
-      "sources": ["https://directory.synod.com/listings/"]
+      "sources": [
+        "https://directory.synod.com/listings/"
+      ]
     },
     {
       "parent": "serbian-midwestern",
       "current_count": 2,
       "published_count": 2,
-      "sources": ["https://newgracanica.org/parishes/"]
+      "sources": [
+        "https://newgracanica.org/parishes/"
+      ]
     },
     {
       "parent": "acrod",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://www.acrod.org/directories/search/parishes"]
+      "sources": [
+        "https://www.acrod.org/directories/search/parishes"
+      ]
     },
     {
       "parent": "oca-romanian",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://roea.org/parish-directory/"]
+      "sources": [
+        "https://roea.org/parish-directory/"
+      ]
     },
     {
       "parent": "oca-west",
@@ -107,103 +135,137 @@
       "parent": "ep-san-francisco",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://sanfran.goarch.org/parishes/"]
+      "sources": [
+        "https://sanfran.goarch.org/parishes/"
+      ]
     },
     {
       "parent": "serbian-eastern",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://www.easterndiocese.org/parishlistings"]
+      "sources": [
+        "https://www.easterndiocese.org/parishlistings"
+      ]
     },
     {
       "parent": "serbian-western",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://westsrbdio.org/diocesan-news/"]
+      "sources": [
+        "https://westsrbdio.org/diocesan-news/"
+      ]
     },
     {
       "parent": "ru-eastern-america-rocor",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://eadiocese.org/churches"]
+      "sources": [
+        "https://eadiocese.org/churches"
+      ]
     },
     {
       "parent": "ru-western-america-rocor",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://www.wadiocese.org/churches"]
+      "sources": [
+        "https://www.wadiocese.org/churches"
+      ]
     },
     {
       "parent": "mp-parishes-usa",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://mospatusa.com/parishdirectory.html"]
+      "sources": [
+        "https://mospatusa.com/parishdirectory.html"
+      ]
     },
     {
       "parent": "romanian-americas",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://www.mitropolia.us/index.php/en/structure/parish-directory/399-parish-directory"]
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory/399-parish-directory"
+      ]
     },
     {
       "parent": "bulgarian-usa",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://www.bulgariandiocese.org/parishdirectory"]
+      "sources": [
+        "https://www.bulgariandiocese.org/parishdirectory"
+      ]
     },
     {
       "parent": "mk-america-canada",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://www.m-p-c.org/?page_id=164"]
+      "sources": [
+        "https://www.m-p-c.org/?page_id=164"
+      ]
     },
     {
       "parent": "ge-north-america",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://www.eklesia.us/georgian-orthodox-churches/"]
+      "sources": [
+        "https://www.eklesia.us/georgian-orthodox-churches/"
+      ]
     },
     {
       "parent": "uoc-usa",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://www.uocofusa.org/directories_parishes"]
+      "sources": [
+        "https://www.uocofusa.org/directories_parishes"
+      ]
     },
     {
       "parent": "ukraine-ocu",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://www.ocuusa.com/parishes"]
+      "sources": [
+        "https://www.ocuusa.com/parishes"
+      ]
     },
     {
       "parent": "albanian-americas",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://albanianarchdiocese.org/parishes"]
+      "sources": [
+        "https://albanianarchdiocese.org/parishes"
+      ]
     },
     {
       "parent": "ep-slavic-vicariate",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://www.goarch.org/-/vicariate-slavic-tradition"]
+      "sources": [
+        "https://www.goarch.org/-/vicariate-slavic-tradition"
+      ]
     },
     {
       "parent": "ep-mon-st-irene",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://www.stirene.org/dependencies---iotaepsilonrho940-muepsilontau972chiiotaalpha.html"]
+      "sources": [
+        "https://www.stirene.org/dependencies---iotaepsilonrho940-muepsilontau972chiiotaalpha.html"
+      ]
     },
     {
       "parent": "ep-mon-alabama",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://www.goarch.org/parishes"]
+      "sources": [
+        "https://www.goarch.org/parishes"
+      ]
     },
     {
       "parent": "ep-palestinian-jordanian-vicariate",
       "current_count": 0,
       "published_count": 0,
-      "sources": ["https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities"]
+      "sources": [
+        "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/vicariate-for-the-palestinian-jordanian-orthodox-christian-communities"
+      ]
     }
   ],
   "candidates": [
@@ -274,7 +336,9 @@
     {
       "row_id": "us-ne-rocor-ralston-holy-cross",
       "note": "The current ROCOR listing title remains Holy Cross Western-Rite Orthodox Church while its comments mention a later Ss Peter and Paul name. The published row follows the controlling listing title and does not invent a street address absent from that source.",
-      "sources": ["https://directory.synod.com/listing/428/holy-cross-western-rite-orthodox-church/"]
+      "sources": [
+        "https://directory.synod.com/listing/428/holy-cross-western-rite-orthodox-church/"
+      ]
     }
   ],
   "contact_exclusions": [
@@ -302,19 +366,41 @@
       "row_id": "us-ia-serbian-des-moines-st-demetrius",
       "url": "http://www.orthodoxdsmia.com",
       "reason": "The diocesan roster lists this address, but it did not resolve as a current body site and is not published as the body-owned website.",
-      "sources": ["https://newgracanica.org/parishes/"]
+      "sources": [
+        "https://newgracanica.org/parishes/"
+      ]
     },
     {
       "row_id": "us-ne-serbian-omaha-st-nicholas",
       "url": "mailto:saintnicholaschurch@msn.com",
       "reason": "The central Serbian directory website field is an email address, not a body-owned website.",
-      "sources": ["https://newgracanica.org/parishes/"]
+      "sources": [
+        "https://newgracanica.org/parishes/"
+      ]
     },
     {
       "row_id": "us-ne-rocor-ralston-holy-cross",
       "url": "http://rocor-wr.org",
       "reason": "The listing's website is a generic Western Rite domain rather than a current body-owned page and is not published as the body's site.",
-      "sources": ["https://directory.synod.com/listing/428/holy-cross-western-rite-orthodox-church/"]
+      "sources": [
+        "https://directory.synod.com/listing/428/holy-cross-western-rite-orthodox-church/"
+      ]
     }
-  ]
+  ],
+  "denver_metropolis_current_scope": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=217&parish=&searchType=parish&state=-1",
+      "https://www.denver.goarch.org/about/parishes",
+      "https://www.denver.goarch.org/parish-directory",
+      "https://www.goarch.org/-/metropolitan-constantine-of-denver-message-to-the-clergy-laity-assembly-june-16-2025"
+    ],
+    "added": [],
+    "updated": [
+      "us-ne-goarch-elkhorn-all-holy-spirit",
+      "us-ne-goarch-lincoln-annunciation",
+      "us-ne-goarch-bayard-assumption",
+      "us-ne-goarch-omaha-st-john-baptist"
+    ]
+  }
 }

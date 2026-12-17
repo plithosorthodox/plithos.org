@@ -1,7 +1,10 @@
 {
   "v": 1,
   "country": "US",
-  "states": ["IA", "NE"],
+  "states": [
+    "IA",
+    "NE"
+  ],
   "checked": "2026-11-28",
   "rows_by_parent": {
     "oca-bulgarian": [
@@ -14,7 +17,9 @@
         "local": "Holy Transfiguration Orthodox Church",
         "dedication": "Holy Transfiguration",
         "seat": "Ames",
-        "address": ["621 Kellogg Avenue, Ames, IA 50010-6229"],
+        "address": [
+          "621 Kellogg Avenue, Ames, IA 50010-6229"
+        ],
         "country": "US",
         "site": "https://amesorthodox.org/",
         "sources": [
@@ -22,8 +27,12 @@
           "https://amesorthodox.org/"
         ],
         "checked": "2026-11-28",
-        "phones": ["515-620-2117"],
-        "contact_sources": ["https://amesorthodox.org/contact/"],
+        "phones": [
+          "515-620-2117"
+        ],
+        "contact_sources": [
+          "https://amesorthodox.org/contact/"
+        ],
         "contact_checked": "2026-11-28"
       }
     ],
@@ -37,7 +46,9 @@
         "local": "St. Nicholas Orthodox Church",
         "dedication": "Saint Nicholas",
         "seat": "Pella",
-        "address": ["1203 Peace St, Pella, IA 50219-1910"],
+        "address": [
+          "1203 Peace St, Pella, IA 50219-1910"
+        ],
         "country": "US",
         "site": "https://stnicholaspella.com/",
         "sources": [
@@ -45,8 +56,13 @@
           "https://stnicholaspella.com/"
         ],
         "checked": "2026-11-28",
-        "emails": ["pellapriest@gmail.com"],
-        "phones": ["641-780-6477", "641-620-0202"],
+        "emails": [
+          "pellapriest@gmail.com"
+        ],
+        "phones": [
+          "641-780-6477",
+          "641-620-0202"
+        ],
         "contact_sources": [
           "https://www.oca.org/parishes/oca-mw-pelsnm",
           "https://stnicholaspella.com/"
@@ -62,7 +78,9 @@
         "local": "St. John of Kronstadt Orthodox Church",
         "dedication": "Saint John of Kronstadt",
         "seat": "Lincoln",
-        "address": ["2800 Holdrege Street, Lincoln, NE 68503"],
+        "address": [
+          "2800 Holdrege Street, Lincoln, NE 68503"
+        ],
         "country": "US",
         "site": "https://stjohnkronstadtchurch.org/",
         "sources": [
@@ -70,8 +88,12 @@
           "https://stjohnkronstadtchurch.org/"
         ],
         "checked": "2026-11-28",
-        "phones": ["937-418-9225"],
-        "contact_sources": ["https://www.oca.org/parishes/oca-mw-linsjk"],
+        "phones": [
+          "937-418-9225"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-mw-linsjk"
+        ],
         "contact_checked": "2026-11-28"
       },
       {
@@ -83,7 +105,9 @@
         "local": "St. Tikhon Orthodox Chapel",
         "dedication": "Saint Tikhon",
         "seat": "Omaha",
-        "address": ["5310 182nd Ave, Omaha, NE 68135"],
+        "address": [
+          "5310 182nd Ave, Omaha, NE 68135"
+        ],
         "country": "US",
         "site": "https://sttikhonomaha.com/",
         "sources": [
@@ -91,8 +115,12 @@
           "https://sttikhonomaha.com/"
         ],
         "checked": "2026-11-28",
-        "emails": ["info@sttikhonomaha.com"],
-        "phones": ["937-418-9225"],
+        "emails": [
+          "info@sttikhonomaha.com"
+        ],
+        "phones": [
+          "937-418-9225"
+        ],
         "contact_sources": [
           "https://www.oca.org/parishes/oca-mw-omastx",
           "https://sttikhonomaha.com/"
@@ -110,7 +138,9 @@
         "local": "Greek Orthodox Church of Saint George",
         "dedication": "Saint George",
         "seat": "Des Moines",
-        "address": ["1110 35th Street, Des Moines, IA 50311"],
+        "address": [
+          "1110 35th Street, Des Moines, IA 50311"
+        ],
         "country": "US",
         "site": "https://www.stgeorge.ia.goarch.org/",
         "sources": [
@@ -118,9 +148,16 @@
           "https://www.stgeorge.ia.goarch.org/contact"
         ],
         "checked": "2026-11-28",
-        "emails": ["secretary@dsmorthodox.org", "priest@dsmorthodox.org"],
-        "phones": ["515-277-0780"],
-        "contact_sources": ["https://www.stgeorge.ia.goarch.org/contact"],
+        "emails": [
+          "secretary@dsmorthodox.org",
+          "priest@dsmorthodox.org"
+        ],
+        "phones": [
+          "515-277-0780"
+        ],
+        "contact_sources": [
+          "https://www.stgeorge.ia.goarch.org/contact"
+        ],
         "contact_checked": "2026-11-28"
       },
       {
@@ -132,7 +169,9 @@
         "local": "Holy Transfiguration Greek Orthodox Church",
         "dedication": "Holy Transfiguration",
         "seat": "Mason City",
-        "address": ["1311 2nd St SW, Mason City, IA 50401"],
+        "address": [
+          "1311 2nd St SW, Mason City, IA 50401"
+        ],
         "country": "US",
         "site": "https://www.holytransfiguration.ia.goarch.org/",
         "sources": [
@@ -140,9 +179,17 @@
           "https://holytransfiguration.ia.goarch.org/contact-us"
         ],
         "checked": "2026-11-28",
-        "emails": ["orthodoxchurch.masoncity@gmail.com", "frnichalas@gmail.com"],
-        "phones": ["641-423-6238", "641-530-1253"],
-        "contact_sources": ["https://holytransfiguration.ia.goarch.org/contact-us"],
+        "emails": [
+          "orthodoxchurch.masoncity@gmail.com",
+          "frnichalas@gmail.com"
+        ],
+        "phones": [
+          "641-423-6238",
+          "641-530-1253"
+        ],
+        "contact_sources": [
+          "https://holytransfiguration.ia.goarch.org/contact-us"
+        ],
         "contact_checked": "2026-11-28"
       },
       {
@@ -154,7 +201,9 @@
         "local": "Saint Demetrios Greek Orthodox Church",
         "dedication": "Saint Demetrios",
         "seat": "Waterloo",
-        "address": ["613 W 4th Street, Waterloo, IA 50702"],
+        "address": [
+          "613 W 4th Street, Waterloo, IA 50702"
+        ],
         "country": "US",
         "site": "https://st-demetrios.ia.goarch.org/",
         "sources": [
@@ -162,9 +211,16 @@
           "https://st-demetrios.ia.goarch.org/"
         ],
         "checked": "2026-11-28",
-        "emails": ["stdemetrioswat@mail.goarch.org"],
-        "phones": ["319-232-4773", "319-804-8501"],
-        "contact_sources": ["https://st-demetrios.ia.goarch.org/"],
+        "emails": [
+          "stdemetrioswat@mail.goarch.org"
+        ],
+        "phones": [
+          "319-232-4773",
+          "319-804-8501"
+        ],
+        "contact_sources": [
+          "https://st-demetrios.ia.goarch.org/"
+        ],
         "contact_checked": "2026-11-28"
       },
       {
@@ -176,7 +232,9 @@
         "local": "Holy Trinity Greek Orthodox Church",
         "dedication": "Holy Trinity",
         "seat": "Sioux City",
-        "address": ["900 Sixth Street, Sioux City, IA 51101"],
+        "address": [
+          "900 Sixth Street, Sioux City, IA 51101"
+        ],
         "country": "US",
         "site": "https://www.holytrinity.ia.goarch.org/",
         "sources": [
@@ -184,8 +242,12 @@
           "https://www.holytrinity.ia.goarch.org/"
         ],
         "checked": "2026-11-28",
-        "emails": ["holytrinitysiouxcity@gmail.com"],
-        "phones": ["712-255-5559"],
+        "emails": [
+          "holytrinitysiouxcity@gmail.com"
+        ],
+        "phones": [
+          "712-255-5559"
+        ],
         "contact_sources": [
           "https://chicago.goarch.org/parishes/",
           "https://www.holytrinity.ia.goarch.org/"
@@ -201,7 +263,9 @@
         "local": "St. Elias the Prophet Church",
         "dedication": "Saint Elias the Prophet",
         "seat": "Dubuque",
-        "address": ["419 N Grandview Ave, Suite 100, Dubuque, IA 52001"],
+        "address": [
+          "419 N Grandview Ave, Suite 100, Dubuque, IA 52001"
+        ],
         "country": "US",
         "site": "https://www.stelias.ia.goarch.org/",
         "sources": [
@@ -209,8 +273,12 @@
           "https://www.stelias.ia.goarch.org/"
         ],
         "checked": "2026-11-28",
-        "emails": ["adrianletz@yahoo.com"],
-        "phones": ["563-583-5902"],
+        "emails": [
+          "adrianletz@yahoo.com"
+        ],
+        "phones": [
+          "563-583-5902"
+        ],
         "contact_sources": [
           "https://chicago.goarch.org/parishes/",
           "https://www.stelias.ia.goarch.org/"
@@ -226,7 +294,9 @@
         "local": "Saint John the Baptist Greek Orthodox Church",
         "dedication": "Saint John the Baptist",
         "seat": "Cedar Rapids",
-        "address": ["501 A Avenue NE, Cedar Rapids, IA 52401"],
+        "address": [
+          "501 A Avenue NE, Cedar Rapids, IA 52401"
+        ],
         "country": "US",
         "site": "https://stjohncr.org/",
         "sources": [
@@ -234,8 +304,13 @@
           "https://stjohncr.org/"
         ],
         "checked": "2026-11-28",
-        "emails": ["v.p.andronache@gmail.com"],
-        "phones": ["319-804-8501", "319-364-5460"],
+        "emails": [
+          "v.p.andronache@gmail.com"
+        ],
+        "phones": [
+          "319-804-8501",
+          "319-364-5460"
+        ],
         "contact_sources": [
           "https://chicago.goarch.org/parishes/",
           "https://stjohncr.org/"
@@ -253,7 +328,9 @@
         "local": "All Holy Spirit Greek Orthodox Church",
         "dedication": "All Holy Spirit",
         "seat": "Elkhorn",
-        "address": ["450 S 193rd Street, Elkhorn, NE 68022"],
+        "address": [
+          "450 S 193rd Street, Elkhorn, NE 68022"
+        ],
         "country": "US",
         "site": "https://www.allholyspirit.church/",
         "sources": [
@@ -261,9 +338,15 @@
           "https://www.allholyspirit.church/"
         ],
         "checked": "2026-11-28",
-        "phones": ["402-934-3688"],
-        "contact_sources": ["https://www.denver.goarch.org/about/parishes"],
-        "contact_checked": "2026-11-28"
+        "phones": [
+          "402-934-3688"
+        ],
+        "contact_sources": [
+          "https://www.denver.goarch.org/about/parishes",
+          "https://www.allholyspirit.church/contact-us",
+          "https://www.allholyspirit.church/ourcommunity"
+        ],
+        "contact_checked": "2026-12-16"
       },
       {
         "id": "us-ne-goarch-lincoln-annunciation",
@@ -274,21 +357,33 @@
         "local": "Annunciation Greek Orthodox Church",
         "dedication": "Annunciation",
         "seat": "Lincoln",
-        "address": ["950 N 63rd St, Lincoln, NE 68505"],
+        "address": [
+          "950 N. 63rd St., Lincoln, NE 68505-2286"
+        ],
         "country": "US",
         "site": "https://www.orthodoxlincoln.com/",
         "sources": [
           "https://www.denver.goarch.org/about/parishes",
-          "https://www.orthodoxlincoln.com/"
+          "https://www.orthodoxlincoln.com/",
+          "https://www.orthodoxlincoln.com/contact-us"
         ],
-        "checked": "2026-11-28",
-        "emails": ["greekorthodoxchurchlincoln@gmail.com"],
-        "phones": ["402-464-4427"],
+        "checked": "2026-12-16",
+        "emails": [
+          "greekorthodoxchurchlincoln@gmail.com"
+        ],
+        "phones": [
+          "402-464-4427"
+        ],
         "contact_sources": [
-          "https://www.denver.goarch.org/about/parishes",
-          "https://www.orthodoxlincoln.com/"
+          "https://www.orthodoxlincoln.com/contact-us"
         ],
-        "contact_checked": "2026-11-28"
+        "contact_checked": "2026-12-16",
+        "address_source": "https://www.orthodoxlincoln.com/contact-us",
+        "services": [
+          "Saturday 5:00 PM: Vespers.",
+          "Sunday 9:00 AM: Orthros.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ]
       },
       {
         "id": "us-ne-goarch-bayard-assumption",
@@ -299,21 +394,32 @@
         "local": "Assumption Greek Orthodox Church",
         "dedication": "Assumption",
         "seat": "Bayard",
-        "address": ["810 1st Avenue, Bayard, NE 69334"],
+        "address": [
+          "810 1st Avenue, Bayard, NE 69334"
+        ],
         "country": "US",
         "site": "https://www.assumption.ne.goarch.org/",
         "sources": [
           "https://www.denver.goarch.org/about/parishes",
-          "https://www.assumption.ne.goarch.org/"
+          "https://www.assumption.ne.goarch.org/",
+          "https://www.assumption.ne.goarch.org/contact"
         ],
-        "checked": "2026-11-28",
-        "emails": ["nicole@assumptionorthodox.church"],
-        "phones": ["308-586-1926"],
+        "checked": "2026-12-16",
+        "emails": [
+          "nicole@assumptionorthodox.church"
+        ],
+        "phones": [
+          "308-586-1926"
+        ],
         "contact_sources": [
-          "https://www.denver.goarch.org/about/parishes",
-          "https://www.assumption.ne.goarch.org/"
+          "https://www.assumption.ne.goarch.org/contact"
         ],
-        "contact_checked": "2026-11-28"
+        "contact_checked": "2026-12-16",
+        "address_source": "https://www.assumption.ne.goarch.org/contact",
+        "services": [
+          "Sunday 8:30 AM: Orthros.",
+          "Sunday 9:30 AM: Divine Liturgy."
+        ]
       },
       {
         "id": "us-ne-goarch-omaha-st-john-baptist",
@@ -324,17 +430,33 @@
         "local": "Saint John the Baptist Greek Orthodox Church",
         "dedication": "Saint John the Baptist",
         "seat": "Omaha",
-        "address": ["602 Park Ave, Omaha, NE 68105"],
+        "address": [
+          "602 Park Ave, Omaha, NE 68105"
+        ],
         "country": "US",
         "site": "https://stjohnsgoc.org/",
         "sources": [
           "https://www.denver.goarch.org/about/parishes",
-          "https://stjohnsgoc.org/"
+          "https://stjohnsgoc.org/contact-us/"
         ],
-        "checked": "2026-11-28",
-        "phones": ["402-345-7103"],
-        "contact_sources": ["https://www.denver.goarch.org/about/parishes"],
-        "contact_checked": "2026-11-28"
+        "checked": "2026-12-16",
+        "phones": [
+          "402-345-7103"
+        ],
+        "contact_sources": [
+          "https://stjohnsgoc.org/contact-us/",
+          "https://ec-patr.org/entities/iera-mitropoli-ntenver/",
+          "https://www.denver.goarch.org/clergy-directory"
+        ],
+        "contact_checked": "2026-12-16",
+        "emails": [
+          "office@stjohnsgreekorthodox.org",
+          "frpeter@stjohnsgreekorthodox.org"
+        ],
+        "services": [
+          "Sunday 9:00 AM: Matins.",
+          "Sunday 10:00 AM: Divine Liturgy."
+        ]
       }
     ],
     "antiochian-na": [
@@ -347,7 +469,9 @@
         "local": "St. Nicholas the Wonderworker Orthodox Church",
         "dedication": "Saint Nicholas the Wonderworker",
         "seat": "Davenport",
-        "address": ["4820 N Pine Street, Davenport, IA 52806"],
+        "address": [
+          "4820 N Pine Street, Davenport, IA 52806"
+        ],
         "country": "US",
         "site": "https://www.stnicholasqc.org/",
         "sources": [
@@ -355,8 +479,12 @@
           "https://www.stnicholasqc.org/"
         ],
         "checked": "2026-11-28",
-        "phones": ["563-306-0810"],
-        "contact_sources": ["https://www.stnicholasqc.org/"],
+        "phones": [
+          "563-306-0810"
+        ],
+        "contact_sources": [
+          "https://www.stnicholasqc.org/"
+        ],
         "contact_checked": "2026-11-28"
       },
       {
@@ -368,7 +496,9 @@
         "local": "St. Raphael of Brooklyn Orthodox Christian Church",
         "dedication": "Saint Raphael of Brooklyn",
         "seat": "Iowa City",
-        "address": ["722 E College St, Iowa City, IA 52240-5125"],
+        "address": [
+          "722 E College St, Iowa City, IA 52240-5125"
+        ],
         "country": "US",
         "site": "https://www.raphaelchurch.org/",
         "sources": [
@@ -376,8 +506,14 @@
           "https://www.raphaelchurch.org/"
         ],
         "checked": "2026-11-28",
-        "emails": ["sroc.info@gmail.com", "orthodoxiowacity@gmail.com", "onesymeon@gmail.com"],
-        "phones": ["319-337-6784"],
+        "emails": [
+          "sroc.info@gmail.com",
+          "orthodoxiowacity@gmail.com",
+          "onesymeon@gmail.com"
+        ],
+        "phones": [
+          "319-337-6784"
+        ],
         "contact_sources": [
           "https://www.antiochian.us/parishes",
           "https://www.raphaelchurch.org/"
@@ -393,7 +529,9 @@
         "local": "St. George Orthodox Church",
         "dedication": "Saint George",
         "seat": "Cedar Rapids",
-        "address": ["3650 Cottage Grove Ave SE, Cedar Rapids, IA 52403-1652"],
+        "address": [
+          "3650 Cottage Grove Ave SE, Cedar Rapids, IA 52403-1652"
+        ],
         "country": "US",
         "site": "https://stgeorgecedarrapids.org/",
         "sources": [
@@ -401,8 +539,12 @@
           "https://stgeorgecedarrapids.org/"
         ],
         "checked": "2026-11-28",
-        "emails": ["church@stgeorgecedarrapids.org"],
-        "phones": ["319-363-1559"],
+        "emails": [
+          "church@stgeorgecedarrapids.org"
+        ],
+        "phones": [
+          "319-363-1559"
+        ],
         "contact_sources": [
           "https://www.antiochian.us/parishes",
           "https://stgeorgecedarrapids.org/"
@@ -418,7 +560,9 @@
         "local": "St. Vincent of Lerins Orthodox Church",
         "dedication": "Saint Vincent of Lerins",
         "seat": "Omaha",
-        "address": ["2502 N 51 St, Omaha, NE 68104-4302"],
+        "address": [
+          "2502 N 51 St, Omaha, NE 68104-4302"
+        ],
         "country": "US",
         "site": "https://www.stvincentchurch.org/",
         "sources": [
@@ -426,8 +570,13 @@
           "https://www.stvincentchurch.org/"
         ],
         "checked": "2026-11-28",
-        "emails": ["saintvol@yahoo.com", "tleklund@gmail.com"],
-        "phones": ["402-551-9721"],
+        "emails": [
+          "saintvol@yahoo.com",
+          "tleklund@gmail.com"
+        ],
+        "phones": [
+          "402-551-9721"
+        ],
         "contact_sources": [
           "https://www.antiochian.us/parishes",
           "https://www.stvincentchurch.org/"
@@ -443,14 +592,24 @@
         "local": "St. Mary Antiochian Orthodox Church",
         "dedication": "Saint Mary",
         "seat": "Omaha",
-        "address": ["10303 Boyd St, Omaha, NE 68134-2904"],
+        "address": [
+          "10303 Boyd St, Omaha, NE 68134-2904"
+        ],
         "country": "US",
         "site": "https://www.stmaryomaha.com/",
-        "sources": ["https://www.antiochian.us/parishes"],
+        "sources": [
+          "https://www.antiochian.us/parishes"
+        ],
         "checked": "2026-11-28",
-        "emails": ["frdon@stmaryomaha.com"],
-        "phones": ["402-496-0488"],
-        "contact_sources": ["https://www.antiochian.us/parishes"],
+        "emails": [
+          "frdon@stmaryomaha.com"
+        ],
+        "phones": [
+          "402-496-0488"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
         "contact_checked": "2026-11-28"
       },
       {
@@ -462,7 +621,9 @@
         "local": "St. George Orthodox Church",
         "dedication": "Saint George",
         "seat": "Kearney",
-        "address": ["1505 G Ave, Kearney, NE 68847-6274"],
+        "address": [
+          "1505 G Ave, Kearney, NE 68847-6274"
+        ],
         "country": "US",
         "site": "https://www.saintgeorgekearney.com/",
         "sources": [
@@ -470,9 +631,15 @@
           "https://www.saintgeorgekearney.com/"
         ],
         "checked": "2026-11-28",
-        "emails": ["fr.christophermorris@yahoo.com"],
-        "phones": ["308-234-6969"],
-        "contact_sources": ["https://www.antiochian.us/parishes"],
+        "emails": [
+          "fr.christophermorris@yahoo.com"
+        ],
+        "phones": [
+          "308-234-6969"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.us/parishes"
+        ],
         "contact_checked": "2026-11-28"
       }
     ],
@@ -486,7 +653,9 @@
         "local": "St. John the Wonderworker Western-Rite Orthodox Church",
         "dedication": "Saint John the Wonderworker",
         "seat": "Des Moines",
-        "address": ["5133 Twana Drive, Des Moines, IA 50310"],
+        "address": [
+          "5133 Twana Drive, Des Moines, IA 50310"
+        ],
         "country": "US",
         "site": "https://www.stjohndsm.org/",
         "sources": [
@@ -494,9 +663,15 @@
           "https://www.stjohndsm.org/"
         ],
         "checked": "2026-11-28",
-        "emails": ["frlev@me.com"],
-        "phones": ["515-343-9800"],
-        "contact_sources": ["https://directory.synod.com/clergy"],
+        "emails": [
+          "frlev@me.com"
+        ],
+        "phones": [
+          "515-343-9800"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/clergy"
+        ],
         "contact_checked": "2026-11-28"
       },
       {
@@ -508,7 +683,9 @@
         "local": "St. Athanasius Orthodox Church",
         "dedication": "Saint Athanasius",
         "seat": "Davenport",
-        "address": ["228 West 15th Street, Davenport, IA 52803"],
+        "address": [
+          "228 West 15th Street, Davenport, IA 52803"
+        ],
         "country": "US",
         "site": "https://qcorthodox.wixsite.com/website",
         "sources": [
@@ -516,9 +693,15 @@
           "https://qcorthodox.wixsite.com/website"
         ],
         "checked": "2026-11-28",
-        "emails": ["qcorthodox@gmail.com"],
-        "phones": ["563-505-1016"],
-        "contact_sources": ["https://qcorthodox.wixsite.com/website"],
+        "emails": [
+          "qcorthodox@gmail.com"
+        ],
+        "phones": [
+          "563-505-1016"
+        ],
+        "contact_sources": [
+          "https://qcorthodox.wixsite.com/website"
+        ],
         "contact_checked": "2026-11-28"
       },
       {
@@ -541,8 +724,14 @@
           "https://siouxcityorthodox.com/"
         ],
         "checked": "2026-11-28",
-        "emails": ["fr.kevin@rocorwesternrite.com", "fr.kevin@holyorthodoxy.org"],
-        "phones": ["712-898-2662", "712-253-7114"],
+        "emails": [
+          "fr.kevin@rocorwesternrite.com",
+          "fr.kevin@holyorthodoxy.org"
+        ],
+        "phones": [
+          "712-898-2662",
+          "712-253-7114"
+        ],
         "contact_sources": [
           "https://directory.synod.com/clergy",
           "https://siouxcityorthodox.com/"
@@ -558,13 +747,23 @@
         "local": "Holy Cross Western-Rite Orthodox Church",
         "dedication": "Holy Cross",
         "seat": "Ralston",
-        "address": ["Ralston, NE 68127"],
+        "address": [
+          "Ralston, NE 68127"
+        ],
         "country": "US",
-        "sources": ["https://directory.synod.com/listing/428/holy-cross-western-rite-orthodox-church/"],
+        "sources": [
+          "https://directory.synod.com/listing/428/holy-cross-western-rite-orthodox-church/"
+        ],
         "checked": "2026-11-28",
-        "emails": ["fr.markrowe@gmail.com"],
-        "phones": ["941-914-2890"],
-        "contact_sources": ["https://directory.synod.com/listing/428/holy-cross-western-rite-orthodox-church/"],
+        "emails": [
+          "fr.markrowe@gmail.com"
+        ],
+        "phones": [
+          "941-914-2890"
+        ],
+        "contact_sources": [
+          "https://directory.synod.com/listing/428/holy-cross-western-rite-orthodox-church/"
+        ],
         "contact_checked": "2026-11-28"
       }
     ],
@@ -578,13 +777,24 @@
         "local": "St. Demetrius Serbian Orthodox Church",
         "dedication": "Saint Demetrius",
         "seat": "Des Moines",
-        "address": ["4655 NE 3rd Street, Des Moines, IA 50313"],
+        "address": [
+          "4655 NE 3rd Street, Des Moines, IA 50313"
+        ],
         "country": "US",
-        "sources": ["https://newgracanica.org/parishes/"],
+        "sources": [
+          "https://newgracanica.org/parishes/"
+        ],
         "checked": "2026-11-28",
-        "emails": ["svdimitrijedmi@gmail.com", "pop.djordje.veselinovic@gmail.com"],
-        "phones": ["430-252-9551"],
-        "contact_sources": ["https://newgracanica.org/parishes/"],
+        "emails": [
+          "svdimitrijedmi@gmail.com",
+          "pop.djordje.veselinovic@gmail.com"
+        ],
+        "phones": [
+          "430-252-9551"
+        ],
+        "contact_sources": [
+          "https://newgracanica.org/parishes/"
+        ],
         "contact_checked": "2026-11-28"
       },
       {
@@ -601,11 +811,21 @@
           "Mail: PO Box 27074, Ralston, NE 68157"
         ],
         "country": "US",
-        "sources": ["https://newgracanica.org/parishes/"],
+        "sources": [
+          "https://newgracanica.org/parishes/"
+        ],
         "checked": "2026-11-28",
-        "emails": ["saintnicholaschurch@msn.com", "popvojvoda@hotmail.com"],
-        "phones": ["402-734-4194", "402-731-5583"],
-        "contact_sources": ["https://newgracanica.org/parishes/"],
+        "emails": [
+          "saintnicholaschurch@msn.com",
+          "popvojvoda@hotmail.com"
+        ],
+        "phones": [
+          "402-734-4194",
+          "402-731-5583"
+        ],
+        "contact_sources": [
+          "https://newgracanica.org/parishes/"
+        ],
         "contact_checked": "2026-11-28"
       }
     ]

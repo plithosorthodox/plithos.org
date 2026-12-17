@@ -733,10 +733,13 @@
           "817-626-5578"
         ],
         "contact_sources": [
-          "https://www.denver.goarch.org/texas-parishes",
-          "https://www.stdemetrios.net/"
+          "https://stdemetrios.net/contact-us/"
         ],
-        "contact_checked": "2026-11-28"
+        "contact_checked": "2026-12-16",
+        "emails": [
+          "admin@stdemetrios.net",
+          "frnicholas@stdemetrios.net"
+        ]
       },
       {
         "id": "us-tx-goarch-wichita-falls-holy-cross",
@@ -777,13 +780,13 @@
         "dedication": "St. Nicholas",
         "seat": "Waco",
         "address": [
-          "617 N 17th St, Waco, TX 76707"
+          "3311 Park Lake Drive, Waco, TX 76708"
         ],
         "country": "US",
         "site": "https://www.stnicholaswaco.org/",
         "sources": [
-          "https://www.denver.goarch.org/texas-parishes",
-          "https://www.stnicholaswaco.org/contact/"
+          "https://www.stnicholaswaco.org/about/history",
+          "https://www.stnicholaswaco.org/"
         ],
         "checked": "2026-11-28",
         "emails": [
@@ -794,10 +797,10 @@
           "254-754-6519"
         ],
         "contact_sources": [
-          "https://www.denver.goarch.org/texas-parishes",
-          "https://www.stnicholaswaco.org/contact/"
+          "https://www.stnicholaswaco.org/contact/",
+          "https://www.stnicholaswaco.org/about/history"
         ],
-        "contact_checked": "2026-11-28"
+        "contact_checked": "2026-12-16"
       },
       {
         "id": "us-tx-goarch-san-angelo-assumption",
@@ -1222,6 +1225,64 @@
         ],
         "checked": "2026-12-16",
         "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "us-tx-goarch-college-station-mission",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Greek Orthodox Mission Church of Bryan-College Station",
+        "local": "Greek Orthodox Mission Church Bryan / College Station",
+        "country": "US",
+        "seat": "College Station",
+        "address": [
+          "11914 State Highway 30, College Station, TX 77845"
+        ],
+        "site": "https://www.bcsgreekorthodoxchurch.com/",
+        "phones": [
+          "979-217-1077"
+        ],
+        "sources": [
+          "https://www.bcsgreekorthodoxchurch.com/about-the-church",
+          "https://www.bcsgreekorthodoxchurch.com/calendar",
+          "https://www.bcsgreekorthodoxchurch.com/contact-us"
+        ],
+        "contact_sources": [
+          "https://www.bcsgreekorthodoxchurch.com/contact-us"
+        ],
+        "checked": "2026-12-16",
+        "contact_checked": "2026-12-16",
+        "dedication": "Greek Orthodox Mission Church"
+      },
+      {
+        "id": "us-tx-goarch-dallas-holy-trinity-saint-barbara-chapel",
+        "parent": "us-tx-goarch-dallas-holy-trinity",
+        "name": "Saint Barbara Chapel at Holy Trinity Greek Orthodox Church",
+        "rank": "Chapel",
+        "seat": "Dallas",
+        "dedication": "Saint Barbara the Great Martyr",
+        "address": [
+          "13555 Hillcrest Rd, Dallas, TX 75240"
+        ],
+        "sources": [
+          "https://holytrinitydallas.org/",
+          "https://holytrinitydallas.org/news/sanctuary-beautification-project-news",
+          "https://slavonic.org/en/new-slavic-vicariate-parish-dedicated-to-the-nativity-of-the-mother-of-god-opened-in-dallas-texas/"
+        ],
+        "phones": [
+          "972-991-1166"
+        ],
+        "emails": [
+          "htgoc@holytrinitydallas.org"
+        ],
+        "contact_sources": [
+          "https://holytrinitydallas.org/"
+        ],
+        "contact_checked": "2026-12-16",
+        "country": "US",
+        "kind": "parish",
+        "local": "Saint Barbara Chapel at Holy Trinity Greek Orthodox Church",
+        "checked": "2026-12-16"
       }
     ],
     "antiochian-na": [

@@ -29,11 +29,11 @@ CANDIDATE_LEDGER = (
 )
 CHECKED = "2026-11-28"
 GOARCH_REVIEW_DATE = "2026-12-16"
-EXPECTED_TOTAL = 83
+EXPECTED_TOTAL = 85
 EXPECTED_COUNTS = {
     "oca-south": 19,
     "oca-romanian": 3,
-    "ep-denver": 19,
+    "ep-denver": 21,
     "antiochian-na": 22,
     "ru-mid-america-rocor": 11,
     "serbian-midwestern": 5,
@@ -41,15 +41,19 @@ EXPECTED_COUNTS = {
     "ukraine-ocu": 1,
 }
 EXPECTED_RANK_COUNTS = {
-    "Church": 55, "Mission": 22, "Monastery": 3,
-    "Cathedral": 2, "Chapel": 1,
+    "Church": 55,
+    "Mission": 23,
+    "Monastery": 3,
+    "Cathedral": 2,
+    "Chapel": 2,
 }
 EXPECTED_CONTACT_COUNTS = {
-    "with_body_site": 77,
-    "with_email": 64,
-    "with_phone": 79,
-    "with_any_contact": 81,
+    "with_body_site": 78,
+    "with_email": 66,
+    "with_phone": 81,
+    "with_any_contact": 83,
 }
+DENVER_VISITOR_ADDR_CORRECTIONS = {'us-tx-goarch-waco-nicholas': (['617 N 17th St, Waco, TX 76707'], ['3311 Park Lake Drive, Waco, TX 76708'])}
 FORBIDDEN_PUNCTUATION = "\u2013\u2014\u2018\u2019\u201c\u201d"
 
 OCA_ROSTER = "https://www.oca.org/parishes/state/TX"
@@ -304,6 +308,7 @@ def build():
     contributions = {}
     for parent, source_rows in groups.items():
         rows = []
+        parish_ids = {parent}
         published_by_id = {
             item.get("id"): item for item in branch_rows[parent]
         }
@@ -318,7 +323,7 @@ def build():
             if (not row_id or row_id in all_ids or row_id in public_ids or
                     not re.fullmatch(r"us-tx-[a-z0-9-]+", row_id)):
                 raise ValueError("duplicate or invalid id: %s" % row_id)
-            if row.get("parent") != parent or row.get("country") != "US":
+            if row.get("parent") not in parish_ids or row.get("country") != "US":
                 raise ValueError("%s is grouped under the wrong parent" % row_id)
             if row.get("kind") not in {"parish", "monastery"}:
                 raise ValueError("%s has an unsupported kind" % row_id)
@@ -334,12 +339,15 @@ def build():
             if key in prior_keys or key in all_keys:
                 raise ValueError("%s duplicates a published body" % row_id)
             if (row_id in published_by_id and
-                    identity_key(published_by_id[row_id]) != key):
+                    identity_key(published_by_id[row_id]) != key and
+                    (published_by_id[row_id].get("address"), row["address"])
+                    != DENVER_VISITOR_ADDR_CORRECTIONS.get(row_id)):
                 raise ValueError("%s conflicts with its published id" % row_id)
             if row_id not in published_by_id and key in published_keys:
                 raise ValueError("%s duplicates published row %s" %
                                  (row_id, published_keys[key]))
             all_ids.add(row_id)
+            parish_ids.add(row_id)
             all_keys.add(key)
             ranks[row["rank"]] += 1
             rows.append(row)

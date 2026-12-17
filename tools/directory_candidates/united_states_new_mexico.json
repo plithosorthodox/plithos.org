@@ -14,9 +14,9 @@
   },
   "type_summary": {
     "Church": 7,
-    "Mission": 1,
+    "Monastery": 1,
     "Chapel": 1,
-    "Monastery": 1
+    "Mission": 1
   },
   "contact_summary": {
     "with_body_site": 9,
@@ -43,21 +43,27 @@
       "current_count": 2,
       "published_count": 2,
       "result": "Two active Diocese of the South bodies. The third state-roster entry is explicitly inactive and held below.",
-      "sources": ["https://www.oca.org/parishes/state/NM"]
+      "sources": [
+        "https://www.oca.org/parishes/state/NM"
+      ]
     },
     {
       "parent": "ep-denver",
       "current_count": 2,
       "published_count": 2,
       "result": "Two current Metropolis of Denver bodies.",
-      "sources": ["https://www.denver.goarch.org/new-mexico-parishes"]
+      "sources": [
+        "https://www.denver.goarch.org/new-mexico-parishes"
+      ]
     },
     {
       "parent": "antiochian-na",
       "current_count": 1,
       "published_count": 1,
       "result": "One current Antiochian Archdiocese body.",
-      "sources": ["https://www.antiochian.us/parishes"]
+      "sources": [
+        "https://www.antiochian.us/parishes"
+      ]
     },
     {
       "parent": "ru-western-america-rocor",
@@ -74,63 +80,81 @@
       "current_count": 2,
       "published_count": 2,
       "result": "Two current Ukrainian Orthodox Church of the USA bodies.",
-      "sources": ["https://www.uocofusa.org/directories_parishes"]
+      "sources": [
+        "https://www.uocofusa.org/directories_parishes"
+      ]
     },
     {
       "parent": "oca-romanian",
       "current_count": 0,
       "published_count": 0,
       "result": "No New Mexico Romanian Episcopate body on the current OCA state roster.",
-      "sources": ["https://www.oca.org/parishes/state/NM"]
+      "sources": [
+        "https://www.oca.org/parishes/state/NM"
+      ]
     },
     {
       "parent": "acrod",
       "current_count": 0,
       "published_count": 0,
       "result": "No New Mexico body on the current diocesan roster.",
-      "sources": ["https://www.acrod.org/directories/search/parishes"]
+      "sources": [
+        "https://www.acrod.org/directories/search/parishes"
+      ]
     },
     {
       "parent": "serbian-eastern",
       "current_count": 0,
       "published_count": 0,
       "result": "No New Mexico body in the Eastern American Diocese.",
-      "sources": ["https://www.easterndiocese.org/parishlistings"]
+      "sources": [
+        "https://www.easterndiocese.org/parishlistings"
+      ]
     },
     {
       "parent": "serbian-western",
       "current_count": 0,
       "published_count": 0,
       "result": "No New Mexico body in the Western American Diocese.",
-      "sources": ["https://www.serborth.org/parishes?sortby=jurisdiction"]
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=jurisdiction"
+      ]
     },
     {
       "parent": "serbian-midwestern",
       "current_count": 0,
       "published_count": 0,
       "result": "No New Mexico body in the New Gracanica and Midwestern American Diocese.",
-      "sources": ["https://newgracanica.org/parishes/"]
+      "sources": [
+        "https://newgracanica.org/parishes/"
+      ]
     },
     {
       "parent": "ru-eastern-america-rocor",
       "current_count": 0,
       "published_count": 0,
       "result": "No New Mexico body in the Eastern American Diocese.",
-      "sources": ["https://eadiocese.org/churches?ds_state=NM"]
+      "sources": [
+        "https://eadiocese.org/churches?ds_state=NM"
+      ]
     },
     {
       "parent": "ru-mid-america-rocor",
       "current_count": 0,
       "published_count": 0,
       "result": "No New Mexico body in the Diocese of Chicago and Mid-America.",
-      "sources": ["https://chicagodiocese.org/directory.html"]
+      "sources": [
+        "https://chicagodiocese.org/directory.html"
+      ]
     },
     {
       "parent": "mp-parishes-usa",
       "current_count": 0,
       "published_count": 0,
       "result": "No New Mexico body on the current Patriarchal Parishes roster.",
-      "sources": ["https://mospatusa.com/parishdirectory.html"]
+      "sources": [
+        "https://mospatusa.com/parishdirectory.html"
+      ]
     },
     {
       "parent": "romanian-americas",
@@ -146,42 +170,54 @@
       "current_count": 0,
       "published_count": 0,
       "result": "No New Mexico body on the current Bulgarian Diocese roster.",
-      "sources": ["https://www.bulgariandiocese.org/parishdirectory"]
+      "sources": [
+        "https://www.bulgariandiocese.org/parishdirectory"
+      ]
     },
     {
       "parent": "mk-america-canada",
       "current_count": 0,
       "published_count": 0,
       "result": "No New Mexico body on the current Macedonian Diocese roster.",
-      "sources": ["https://www.m-p-c.org/?page_id=164"]
+      "sources": [
+        "https://www.m-p-c.org/?page_id=164"
+      ]
     },
     {
       "parent": "ge-north-america",
       "current_count": 0,
       "published_count": 0,
       "result": "No New Mexico body on the current Georgian Diocese roster.",
-      "sources": ["https://www.eklesia.us/georgian-orthodox-churches/"]
+      "sources": [
+        "https://www.eklesia.us/georgian-orthodox-churches/"
+      ]
     },
     {
       "parent": "albanian-americas",
       "current_count": 0,
       "published_count": 0,
       "result": "No New Mexico body on the current Albanian Archdiocese roster.",
-      "sources": ["https://albanianarchdiocese.org/parishes"]
+      "sources": [
+        "https://albanianarchdiocese.org/parishes"
+      ]
     },
     {
       "parent": "ukraine-ocu",
       "current_count": 0,
       "published_count": 0,
       "result": "No New Mexico body on the current Orthodox Church of Ukraine Vicariate roster.",
-      "sources": ["https://www.ocuusa.com/parishes"]
+      "sources": [
+        "https://www.ocuusa.com/parishes"
+      ]
     },
     {
       "parent": "ep-slavic-vicariate",
       "current_count": 0,
       "published_count": 0,
       "result": "No New Mexico body on the current Slavic Vicariate roster.",
-      "sources": ["https://www.goarch.org/-/vicariate-slavic-tradition"]
+      "sources": [
+        "https://www.goarch.org/-/vicariate-slavic-tradition"
+      ]
     },
     {
       "parent": "ep-palestinian-jordanian-vicariate",
@@ -287,7 +323,9 @@
       "seat": "Albuquerque",
       "status": "exclude-scope",
       "reason": "This parish belongs to the Byzantine Catholic Eparchy of Phoenix and is outside the Eastern Orthodox directory scope.",
-      "sources": ["https://www.ephx.org/parishes"]
+      "sources": [
+        "https://www.ephx.org/parishes"
+      ]
     }
   ],
   "reconciliations": [
@@ -360,13 +398,17 @@
       "row_id": "us-nm-uoc-los-alamos-job-pochaiv",
       "value": "kdcrider@gmail.com",
       "reason": "This current newsletter address is limited to coffee-hour scheduling rather than general parish contact.",
-      "sources": ["https://stjobla.org/files/oct-2026-v2.pdf"]
+      "sources": [
+        "https://stjobla.org/files/oct-2026-v2.pdf"
+      ]
     },
     {
       "row_id": "us-nm-uoc-los-alamos-job-pochaiv",
       "value": "904-251-5189",
       "reason": "This current newsletter telephone is limited to one youth outing rather than general parish contact.",
-      "sources": ["https://stjobla.org/files/oct-2026-v2.pdf"]
+      "sources": [
+        "https://stjobla.org/files/oct-2026-v2.pdf"
+      ]
     },
     {
       "row_id": "us-nm-uoc-mesilla-park-anthony-desert",
@@ -390,5 +432,18 @@
         "https://www.stjulianalazarevo.org/"
       ]
     }
-  ]
+  ],
+  "denver_metropolis_current_scope": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=217&parish=&searchType=parish&state=-1",
+      "https://www.denver.goarch.org/about/parishes",
+      "https://www.denver.goarch.org/parish-directory",
+      "https://www.goarch.org/-/metropolitan-constantine-of-denver-message-to-the-clergy-laity-assembly-june-16-2025"
+    ],
+    "added": [],
+    "updated": [
+      "us-nm-goarch-albuquerque-george"
+    ]
+  }
 }

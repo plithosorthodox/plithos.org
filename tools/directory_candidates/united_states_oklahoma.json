@@ -42,7 +42,9 @@
       "current_count": 3,
       "published_count": 3,
       "result": "Three current OCA Diocese of the South bodies.",
-      "sources": ["https://www.oca.org/parishes/state/OK"]
+      "sources": [
+        "https://www.oca.org/parishes/state/OK"
+      ]
     },
     {
       "parent": "ep-denver",
@@ -58,84 +60,108 @@
       "current_count": 4,
       "published_count": 4,
       "result": "Four current Antiochian Archdiocese bodies.",
-      "sources": ["https://www.antiochian.us/parishes"]
+      "sources": [
+        "https://www.antiochian.us/parishes"
+      ]
     },
     {
       "parent": "ru-mid-america-rocor",
       "current_count": 2,
       "published_count": 2,
       "result": "Two current Diocese of Chicago and Mid-America bodies.",
-      "sources": ["https://chicagodiocese.org/directory.html"]
+      "sources": [
+        "https://chicagodiocese.org/directory.html"
+      ]
     },
     {
       "parent": "uoc-usa",
       "current_count": 1,
       "published_count": 1,
       "result": "One current Ukrainian Orthodox Church of the USA body.",
-      "sources": ["https://www.uocofusa.org/directories_parishes"]
+      "sources": [
+        "https://www.uocofusa.org/directories_parishes"
+      ]
     },
     {
       "parent": "ukraine-ocu",
       "current_count": 1,
       "published_count": 1,
       "result": "One current Orthodox Church of Ukraine Vicariate body.",
-      "sources": ["https://www.ocuusa.com/parishes"]
+      "sources": [
+        "https://www.ocuusa.com/parishes"
+      ]
     },
     {
       "parent": "oca-romanian",
       "current_count": 0,
       "published_count": 0,
       "result": "No Oklahoma Romanian Episcopate body on the current OCA state roster.",
-      "sources": ["https://www.oca.org/parishes/state/OK"]
+      "sources": [
+        "https://www.oca.org/parishes/state/OK"
+      ]
     },
     {
       "parent": "acrod",
       "current_count": 0,
       "published_count": 0,
       "result": "No Oklahoma body on the current diocesan roster.",
-      "sources": ["https://www.acrod.org/directories/search/parishes"]
+      "sources": [
+        "https://www.acrod.org/directories/search/parishes"
+      ]
     },
     {
       "parent": "serbian-eastern",
       "current_count": 0,
       "published_count": 0,
       "result": "No Oklahoma body in the Eastern American Diocese.",
-      "sources": ["https://www.easterndiocese.org/parishlistings"]
+      "sources": [
+        "https://www.easterndiocese.org/parishlistings"
+      ]
     },
     {
       "parent": "serbian-western",
       "current_count": 0,
       "published_count": 0,
       "result": "No Oklahoma body in the Western American Diocese.",
-      "sources": ["https://www.serborth.org/parishes?sortby=jurisdiction"]
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=jurisdiction"
+      ]
     },
     {
       "parent": "serbian-midwestern",
       "current_count": 0,
       "published_count": 0,
       "result": "No Oklahoma body in the New Gracanica and Midwestern American Diocese.",
-      "sources": ["https://newgracanica.org/parishes/"]
+      "sources": [
+        "https://newgracanica.org/parishes/"
+      ]
     },
     {
       "parent": "ru-eastern-america-rocor",
       "current_count": 0,
       "published_count": 0,
       "result": "No Oklahoma body in the Eastern American Diocese.",
-      "sources": ["https://eadiocese.org/churches?ds_state=OK"]
+      "sources": [
+        "https://eadiocese.org/churches?ds_state=OK"
+      ]
     },
     {
       "parent": "ru-western-america-rocor",
       "current_count": 0,
       "published_count": 0,
       "result": "No Oklahoma body in the Western American Diocese.",
-      "sources": ["https://directory.synod.com/churches"]
+      "sources": [
+        "https://directory.synod.com/churches"
+      ]
     },
     {
       "parent": "mp-parishes-usa",
       "current_count": 0,
       "published_count": 0,
       "result": "No Oklahoma body on the current Patriarchal Parishes roster.",
-      "sources": ["https://mospatusa.com/parishdirectory.html"]
+      "sources": [
+        "https://mospatusa.com/parishdirectory.html"
+      ]
     },
     {
       "parent": "romanian-americas",
@@ -151,35 +177,45 @@
       "current_count": 0,
       "published_count": 0,
       "result": "No Oklahoma body on the current Bulgarian Diocese roster.",
-      "sources": ["https://www.bulgariandiocese.org/parishdirectory"]
+      "sources": [
+        "https://www.bulgariandiocese.org/parishdirectory"
+      ]
     },
     {
       "parent": "mk-america-canada",
       "current_count": 0,
       "published_count": 0,
       "result": "No Oklahoma body on the current Macedonian Diocese roster.",
-      "sources": ["https://www.m-p-c.org/?page_id=164"]
+      "sources": [
+        "https://www.m-p-c.org/?page_id=164"
+      ]
     },
     {
       "parent": "ge-north-america",
       "current_count": 0,
       "published_count": 0,
       "result": "No Oklahoma body on the current Georgian Diocese roster.",
-      "sources": ["https://www.eklesia.us/georgian-orthodox-churches/"]
+      "sources": [
+        "https://www.eklesia.us/georgian-orthodox-churches/"
+      ]
     },
     {
       "parent": "albanian-americas",
       "current_count": 0,
       "published_count": 0,
       "result": "No Oklahoma body on the current Albanian Archdiocese roster.",
-      "sources": ["https://albanianarchdiocese.org/parishes"]
+      "sources": [
+        "https://albanianarchdiocese.org/parishes"
+      ]
     },
     {
       "parent": "ep-slavic-vicariate",
       "current_count": 0,
       "published_count": 0,
       "result": "No Oklahoma body on the current Slavic Vicariate roster.",
-      "sources": ["https://www.goarch.org/-/vicariate-slavic-tradition"]
+      "sources": [
+        "https://www.goarch.org/-/vicariate-slavic-tradition"
+      ]
     },
     {
       "parent": "ep-palestinian-jordanian-vicariate",
@@ -240,7 +276,9 @@
       "seat": "Bixby",
       "status": "exclude-scope",
       "reason": "This Coptic Orthodox body belongs to the Oriental Orthodox communion and is outside the Byzantine Eastern Orthodox directory scope.",
-      "sources": ["https://www.peterpaulcoc.org/"]
+      "sources": [
+        "https://www.peterpaulcoc.org/"
+      ]
     }
   ],
   "reconciliations": [
@@ -383,5 +421,18 @@
         "https://orthodox-world.org/en/i/24261/united-states/oklahoma/claremore/mission/saint-brigit-of-ireland"
       ]
     }
-  ]
+  ],
+  "denver_metropolis_current_scope": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=217&parish=&searchType=parish&state=-1",
+      "https://www.denver.goarch.org/about/parishes",
+      "https://www.denver.goarch.org/parish-directory",
+      "https://www.goarch.org/-/metropolitan-constantine-of-denver-message-to-the-clergy-laity-assembly-june-16-2025"
+    ],
+    "added": [],
+    "updated": [
+      "us-ok-goarch-tulsa-holy-trinity"
+    ]
+  }
 }

@@ -375,7 +375,8 @@
           "https://ec-patr.org/entities/iera-mitropoli-ntenver/",
           "https://www.denver.goarch.org/wyoming-parishes",
           "https://www.denver.goarch.org/about/parishes"
-        ]
+        ],
+        "resolution": "Published following verification against the Metropolis's state page and Assembly of Bishops. Direct contact and service schedule still open."
       },
       {
         "body": "St. George, Port Arthur, Texas",
@@ -405,5 +406,105 @@
       }
     ],
     "contact_delta": "Nine existing rows receive sources and roles in fourth packet. Omaha is cumulative with third packet. Amarillo's shared clergy email is official despite its Lubbock name. Galveston office email and priest mobile last explicitly printed in 2024 parish bulletin while current Metropolis directory still confirms the priest and direct email. Use two current St Basil clergy roles and explicit older institutional office contact; do not infer old clergy handles are active when current role differs."
+  },
+  "denver_metropolis_current_scope": {
+    "checked": "2026-12-16",
+    "scope": "The twelve states and the western portions of Louisiana and Missouri listed by the Metropolis.",
+    "sources": [
+      "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=217&parish=&searchType=parish&state=-1",
+      "https://www.denver.goarch.org/about/parishes",
+      "https://www.denver.goarch.org/parish-directory",
+      "https://www.denver.goarch.org/about/metropolis",
+      "https://www.denver.goarch.org/monastery-directory",
+      "https://www.denver.goarch.org/clergy-directory",
+      "https://www.goarch.org/-/metropolitan-constantine-of-denver-message-to-the-clergy-laity-assembly-june-16-2025",
+      "https://www.assemblyofbishops.org/directories/parishes?jur=goa&searchType=jurisdiction"
+    ],
+    "archdiocese_directory_result_count": 52,
+    "published_subordinate_entities_by_state": {
+      "CO": 12,
+      "ID": 2,
+      "KS": 2,
+      "LA": 2,
+      "MO": 1,
+      "MT": 3,
+      "ND": 0,
+      "NE": 4,
+      "NM": 2,
+      "OK": 2,
+      "SD": 1,
+      "TX": 21,
+      "UT": 5,
+      "WY": 5
+    },
+    "published_subordinate_entities": 62,
+    "published_authority_offices": 1,
+    "added": [
+      "us-wy-goarch-worland-saint-george-chapel",
+      "us-tx-goarch-college-station-mission",
+      "us-co-goarch-denver-cathedral-saint-basil-chapel",
+      "us-tx-goarch-dallas-holy-trinity-saint-barbara-chapel"
+    ],
+    "updated": [
+      "us-ks-goarch-overland-park-saint-dionysios",
+      "us-mo-goarch-kansas-city-annunciation",
+      "us-ne-goarch-elkhorn-all-holy-spirit",
+      "us-ne-goarch-lincoln-annunciation",
+      "us-ne-goarch-bayard-assumption",
+      "us-ne-goarch-omaha-st-john-baptist",
+      "us-sd-goarch-sioux-falls-holy-transfiguration",
+      "us-mt-goarch-billings-community",
+      "us-mt-goarch-great-falls-constantine-helen",
+      "us-id-goarch-boise-constantine-helen",
+      "us-id-goarch-pocatello-assumption",
+      "us-nm-goarch-albuquerque-george",
+      "us-ut-goarch-holladay-prophet-elias",
+      "us-tx-goarch-fort-worth-demetrios",
+      "us-ok-goarch-tulsa-holy-trinity",
+      "us-tx-goarch-waco-nicholas",
+      "us-co-goarch-glendale-metropolis-center-chapel",
+      "us-co-goarch-black-hawk-mount-tabor-retreat-center"
+    ],
+    "open_research": [
+      {
+        "place": "Parker, Colorado",
+        "status": "Exploratory mission named at the 2025 clergy-laity assembly. No distinct GOARCH worship place verified. The active Saint Tikhon mission is OCA.",
+        "sources": [
+          "https://www.goarch.org/-/metropolitan-constantine-of-denver-message-to-the-clergy-laity-assembly-june-16-2025",
+          "https://www.sttikhonparker.org/administration"
+        ]
+      },
+      {
+        "place": "Prosper, Texas",
+        "status": "Exploratory mission named at the 2025 clergy-laity assembly. A current public worship venue was not verified.",
+        "sources": [
+          "https://www.goarch.org/-/metropolitan-constantine-of-denver-message-to-the-clergy-laity-assembly-june-16-2025"
+        ]
+      },
+      {
+        "place": "New Braunfels, Texas",
+        "status": "Exploratory mission named at the 2025 clergy-laity assembly. No current GOARCH service location verified. The Romanian listing is a different parish.",
+        "sources": [
+          "https://www.goarch.org/-/metropolitan-constantine-of-denver-message-to-the-clergy-laity-assembly-june-16-2025",
+          "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=50"
+        ]
+      },
+      {
+        "place": "Worland, Wyoming",
+        "status": "Chapelry and location remain published by the Metropolis and Assembly of Bishops. No public dated service schedule or direct contact was verified.",
+        "sources": [
+          "https://www.denver.goarch.org/wyoming-parishes",
+          "https://www.assemblyofbishops.org/directories/parishes?jur=goa&searchType=jurisdiction"
+        ]
+      },
+      {
+        "place": "Colorado Springs, Colorado",
+        "status": "Archangel Michael's 4925 List Drive is the planned new campus. The parish still publishes 2215 Paseo Road for current visits.",
+        "sources": [
+          "https://www.amgoc.org/",
+          "https://www.amgoc.org/contact/"
+        ]
+      }
+    ]
   }
 }

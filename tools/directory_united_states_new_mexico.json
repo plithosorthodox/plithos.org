@@ -14,7 +14,9 @@
         "local": "All Saints of North America Orthodox Church",
         "dedication": "All Saints of North America",
         "seat": "Albuquerque",
-        "address": ["10440 4th St NW, Albuquerque, NM 87114-2218"],
+        "address": [
+          "10440 4th St NW, Albuquerque, NM 87114-2218"
+        ],
         "country": "US",
         "site": "https://allsaintsofnorthamerica.net/",
         "services": [
@@ -65,7 +67,9 @@
           "https://holyarchangelmichael.org/"
         ],
         "checked": "2026-11-28",
-        "phones": ["575-638-5690"],
+        "phones": [
+          "575-638-5690"
+        ],
         "contact_sources": [
           "https://www.oca.org/parishes/oca-so-cansms",
           "https://holyarchangelmichael.org/guestinformation"
@@ -83,7 +87,9 @@
         "local": "Saint George Greek Orthodox Church of Albuquerque",
         "dedication": "Great Martyr St. George",
         "seat": "Albuquerque",
-        "address": ["308 High St SE, Albuquerque, NM 87102"],
+        "address": [
+          "308 High St SE, Albuquerque, NM 87102"
+        ],
         "country": "US",
         "site": "https://www.stgeorgenm.org/",
         "services": [
@@ -96,13 +102,20 @@
           "https://www.abqgreekfest.com/church-tours"
         ],
         "checked": "2026-11-28",
-        "emails": ["fr.conan@gmail.com"],
-        "phones": ["505-247-9411", "505-750-1054"],
-        "contact_sources": [
-          "https://www.denver.goarch.org/new-mexico-parishes",
-          "https://www.abqgreekfest.com/church-tours"
+        "emails": [
+          "office@stgeorgenm.org",
+          "fr.conan@gmail.com"
         ],
-        "contact_checked": "2026-11-28"
+        "phones": [
+          "505-247-9411",
+          "505-750-1054"
+        ],
+        "contact_sources": [
+          "https://www.denver.goarch.org/clergy-directory",
+          "https://www.abqgreekfest.com/church-tours",
+          "https://goa-yearbook.s3.amazonaws.com/2023-directory.pdf#page=140"
+        ],
+        "contact_checked": "2026-12-16"
       },
       {
         "id": "us-nm-goarch-santa-fe-elias",
@@ -113,7 +126,9 @@
         "local": "St. Elias the Prophet Greek Orthodox Church",
         "dedication": "Prophet Elijah",
         "seat": "Santa Fe",
-        "address": ["46 Calle Electra, Santa Fe, NM 87508-9142"],
+        "address": [
+          "46 Calle Electra, Santa Fe, NM 87508-9142"
+        ],
         "country": "US",
         "site": "https://www.steliasnm.org/",
         "services": [
@@ -124,8 +139,12 @@
           "https://www.steliasnm.org/"
         ],
         "checked": "2026-11-28",
-        "emails": ["info@steliasnm.org"],
-        "phones": ["505-466-0015"],
+        "emails": [
+          "info@steliasnm.org"
+        ],
+        "phones": [
+          "505-466-0015"
+        ],
         "contact_sources": [
           "https://www.steliasnm.org/about/parish-office"
         ],
@@ -142,7 +161,9 @@
         "local": "Holy Trinity Orthodox Church",
         "dedication": "Holy Trinity",
         "seat": "Santa Fe",
-        "address": ["231 E Cordova Rd, Santa Fe, NM 87505-0620"],
+        "address": [
+          "231 E Cordova Rd, Santa Fe, NM 87505-0620"
+        ],
         "country": "US",
         "site": "https://www.holytrinitysantafe.org/",
         "sources": [
@@ -151,8 +172,12 @@
           "https://www.holytrinitysantafe.org/contact"
         ],
         "checked": "2026-11-28",
-        "emails": ["frjesse@holytrinitysantafe.org"],
-        "phones": ["505-983-5826"],
+        "emails": [
+          "frjesse@holytrinitysantafe.org"
+        ],
+        "phones": [
+          "505-983-5826"
+        ],
         "contact_sources": [
           "https://www.antiochian.us/parishes",
           "https://www.holytrinitysantafe.org/contact"
@@ -170,7 +195,9 @@
         "local": "St. Joseph of Arimathea Orthodox Church",
         "dedication": "St. Joseph of Arimathea",
         "seat": "Clovis",
-        "address": ["2137 Country Meadows, Clovis, NM 88101"],
+        "address": [
+          "2137 Country Meadows, Clovis, NM 88101"
+        ],
         "country": "US",
         "site": "https://clovisorthodox.org/",
         "sources": [
@@ -204,7 +231,9 @@
         "local": "St. Juliana of Lazarevo Orthodox Church",
         "dedication": "St. Juliana of Lazarevo",
         "seat": "Santa Fe",
-        "address": ["3877-A West Alameda, Santa Fe, NM 87507-7623"],
+        "address": [
+          "3877-A West Alameda, Santa Fe, NM 87507-7623"
+        ],
         "country": "US",
         "site": "https://www.stjuliana.com/",
         "services": [
@@ -217,7 +246,9 @@
           "https://www.stjuliana.com/"
         ],
         "checked": "2026-11-28",
-        "emails": ["iereidavid@yahoo.com"],
+        "emails": [
+          "iereidavid@yahoo.com"
+        ],
         "phones": [
           "505-310-2805",
           "505-474-3369",
@@ -241,13 +272,17 @@
         "local": "St. Benedict of Nursia Chapel",
         "dedication": "St. Benedict of Nursia",
         "seat": "Hobbs",
-        "address": ["1714 Rose Lane, Hobbs, NM 88240"],
+        "address": [
+          "1714 Rose Lane, Hobbs, NM 88240"
+        ],
         "country": "US",
         "sources": [
           "https://directory.synod.com/listing/443/st-benedict-of-nursia-chapel/"
         ],
         "checked": "2026-11-28",
-        "phones": ["505-393-4630"],
+        "phones": [
+          "505-393-4630"
+        ],
         "contact_sources": [
           "https://directory.synod.com/listing/443/st-benedict-of-nursia-chapel/"
         ],
@@ -264,7 +299,9 @@
         "local": "St. Job of Pochaiv Orthodox Christian Church",
         "dedication": "St. Job of Pochaiv",
         "seat": "Los Alamos",
-        "address": ["1319 Trinity Drive, Los Alamos, NM 87544"],
+        "address": [
+          "1319 Trinity Drive, Los Alamos, NM 87544"
+        ],
         "country": "US",
         "site": "https://stjobla.org/",
         "services": [
@@ -283,7 +320,9 @@
           "fr.theophan.mackey@gmail.com",
           "newsletter@stjobla.org"
         ],
-        "phones": ["575-915-6535"],
+        "phones": [
+          "575-915-6535"
+        ],
         "contact_sources": [
           "https://www.uocofusa.org/directories_parishes",
           "https://stjobla.org/contact",
@@ -300,7 +339,9 @@
         "local": "St. Anthony of the Desert Orthodox Church",
         "dedication": "St. Anthony the Great",
         "seat": "Mesilla Park",
-        "address": ["8923 S Main St, Mesilla Park, NM 88047"],
+        "address": [
+          "8923 S Main St, Mesilla Park, NM 88047"
+        ],
         "country": "US",
         "site": "https://stanthonylc.org/",
         "sources": [
@@ -309,8 +350,13 @@
           "https://stanthonylc.org/contact"
         ],
         "checked": "2026-11-28",
-        "emails": ["rolandoofm@aol.com"],
-        "phones": ["724-388-0648", "815-715-2602"],
+        "emails": [
+          "rolandoofm@aol.com"
+        ],
+        "phones": [
+          "724-388-0648",
+          "815-715-2602"
+        ],
         "contact_sources": [
           "https://www.uocofusa.org/directories_parishes",
           "https://stanthonylc.org/contact"

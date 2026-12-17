@@ -11,34 +11,34 @@
   "published_summary": {
     "oca-west": 12,
     "oca-romanian": 3,
-    "ep-denver": 20,
+    "ep-denver": 22,
     "antiochian-na": 12,
     "ru-western-america-rocor": 3,
     "serbian-western": 2,
     "ep-palestinian-jordanian-vicariate": 1,
-    "worship_bodies": 54,
+    "worship_bodies": 56,
     "uoc-usa": 1
   },
   "state_summary": {
-    "CO": 37,
+    "CO": 38,
     "UT": 11,
-    "WY": 6
+    "WY": 7
   },
   "type_summary": {
     "Church": 33,
-    "Mission": 10,
     "Cathedral": 3,
+    "Mission": 10,
     "Monastery": 2,
-    "Parish": 2,
-    "Chapel": 2,
+    "Chapel": 4,
+    "Retreat Center": 1,
     "Community": 1,
-    "Retreat Center": 1
+    "Parish": 2
   },
   "contact_summary": {
     "with_body_site": 44,
-    "with_email": 46,
-    "with_phone": 51,
-    "with_any_contact": 51
+    "with_email": 49,
+    "with_phone": 53,
+    "with_any_contact": 54
   },
   "held_summary": {
     "held_bodies": 5,
@@ -94,8 +94,8 @@
     },
     {
       "parent": "ep-denver",
-      "current_count": 20,
-      "published_count": 20,
+      "current_count": 22,
+      "published_count": 22,
       "result": "Twenty worship bodies across Colorado, Utah and Wyoming, including the Denver Metropolis Center Chapel and Mount Tabor Camp and Retreat Center.",
       "sources": [
         "https://www.denver.goarch.org/about/parishes"
@@ -293,9 +293,10 @@
       "candidate_id": "wy-worland-goarch-george-chapel",
       "name": "Saint George Chapel",
       "seat": "Worland",
-      "status": "hold",
-      "reason": "A legacy Metropolis page and the secondary Assembly directory retain this chapel, but the current Metropolis directory omits it.",
+      "status": "published",
+      "reason": "The Metropolis's Wyoming page and Assembly of Bishops confirm the chapel and its location. No dated public schedule or direct contact is supplied.",
       "sources": [
+        "https://www.denver.goarch.org/wyoming-parishes",
         "https://www.denver.goarch.org/parish-directory",
         "https://www.denver.goarch.org/about/parishes",
         "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&parish=&searchType=parish&state=58"
@@ -637,6 +638,24 @@
       "us-co-goarch-greenwood-village-catherine",
       "us-co-goarch-loveland-spyridon",
       "us-co-goarch-pueblo-john-baptist"
+    ]
+  },
+  "denver_metropolis_current_scope": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=217&parish=&searchType=parish&state=-1",
+      "https://www.denver.goarch.org/about/parishes",
+      "https://www.denver.goarch.org/parish-directory",
+      "https://www.goarch.org/-/metropolitan-constantine-of-denver-message-to-the-clergy-laity-assembly-june-16-2025"
+    ],
+    "added": [
+      "us-wy-goarch-worland-saint-george-chapel",
+      "us-co-goarch-denver-cathedral-saint-basil-chapel"
+    ],
+    "updated": [
+      "us-ut-goarch-holladay-prophet-elias",
+      "us-co-goarch-glendale-metropolis-center-chapel",
+      "us-co-goarch-black-hawk-mount-tabor-retreat-center"
     ]
   }
 }
