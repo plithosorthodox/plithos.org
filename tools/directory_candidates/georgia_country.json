@@ -34,13 +34,13 @@
     "ge-sagarejo": 12,
     "ge-gurjaani": 24,
     "ge-bodbe": 6,
-    "ge-khornabuji": 2,
+    "ge-khornabuji": 6,
     "ge-nekresi": 22,
     "ge-alaverdi": 34,
     "ge-tianeti": 6,
     "ge-tsilkani": 9,
     "ge-stepantsminda": 12,
-    "ge-mtskheta-tbilisi": 51,
+    "ge-mtskheta-tbilisi": 55,
     "ge-batumi": 29,
     "ge-skhalta": 8,
     "ge-chqondidi": 26,
@@ -5675,6 +5675,140 @@
         "name": "Tskhrakara church of the Mother of God in Nagarevi",
         "reason": "A current travel source claims occasional rural worship but exact church authority and canonical affiliation are not furnished. The site's listed telephone is masked.",
         "url": "https://madloba.info/ka/terjola/kuda-poiti/mother-of-god-church-tskhrakara/"
+      }
+    ]
+  },
+  "additional_tbilisi_and_lisi_worship_sites": {
+    "checked": "2026-12-16",
+    "scope": "Additional current worship in Mtskheta and Tbilisi eparchy",
+    "authority": "ge-mtskheta-tbilisi",
+    "covered": [
+      "ge-mtskheta-tbilisi-tbilisi-vake-transfiguration",
+      "ge-mtskheta-tbilisi-tbilisi-uznadze-archangel-michael",
+      "ge-mtskheta-tbilisi-tbilisi-vera-cemetery-saint-panteleimon",
+      "ge-mtskheta-tbilisi-lisi-dormition-theotokos-monastery"
+    ],
+    "notes": [
+      "Vake Transfiguration is regular worship and a separate parish from Vake Holy Trinity, which is on the same avenue at number 37. The public directory gives number 33, a direct contact number and the parish Facebook page. The parish page names the church, its incumbent rector and worship. The Orthodox Journalists Union identifies the social account as the parish's own page. The map listing corroborates the direct telephone and places the pin on the connecting side street.",
+      "At the Uznadze Street campus, the Patriarchate documents the Patriarch's November 2026 Divine Liturgy with the resident rector and clergy. The church address is printed as 47 in the Patriarchate notice reproduced by Alia and is independently corroborated in a public business directory. The telephone in the notice belongs to a psychology centre on the campus. The separate All Holy Archangels chapel on military grounds at number 117 was excluded.",
+      "At Vera Cemetery, the current report identifies an active congregation and the exact cemetery and street. The 2024 clergy profile names a serving priest; the Patriarchate award report names another member of the parish clergy under Mtskheta and Tbilisi. The Republican Hospital Saint Panteleimon venue is separate.",
+      "Lisi Dormition stands in the village of Lisi, Mtskheta Municipality. The Patriarchate appointment text and current clergy profile identify the abbot and Mtskheta and Tbilisi eparchy. The 2024 church consecration report and 2026 documentary corroborate the location and ongoing monastic community. The Nativity of the Theotokos church is inside the same monastery complex, so it is counted in the monastery listing. A visiting bishop from Tsalka consecrated the newer church."
+    ],
+    "evidence": [
+      [
+        "ge-mtskheta-tbilisi-tbilisi-vake-transfiguration",
+        "https://mzk.ge/ge/news/--88087/"
+      ],
+      [
+        "ge-mtskheta-tbilisi-tbilisi-vake-transfiguration",
+        "https://mzk.ge/ge/news/90517-vakis-matskhovris-peristsvalebis-sakhelobis-tadzrari-gantskhadebas-avrtselebs"
+      ],
+      [
+        "ge-mtskheta-tbilisi-tbilisi-vake-transfiguration",
+        "https://www.08.ge/organizations/view/267947"
+      ],
+      [
+        "ge-mtskheta-tbilisi-tbilisi-vake-transfiguration",
+        "https://www.facebook.com/mamashalvakekelia"
+      ],
+      [
+        "ge-mtskheta-tbilisi-tbilisi-vake-transfiguration",
+        "https://yandex.com.ge/maps/org/244179137224/"
+      ],
+      [
+        "ge-mtskheta-tbilisi-tbilisi-uznadze-archangel-michael",
+        "https://sazu.ge/posts/post/3294"
+      ],
+      [
+        "ge-mtskheta-tbilisi-tbilisi-uznadze-archangel-michael",
+        "https://www.alia.ge/sapatriarqo-inphormatsias-avrtselebs/"
+      ],
+      [
+        "ge-mtskheta-tbilisi-tbilisi-uznadze-archangel-michael",
+        "https://www.yell.ge/company.php?id=80046&lan=geo"
+      ],
+      [
+        "ge-mtskheta-tbilisi-tbilisi-vera-cemetery-saint-panteleimon",
+        "https://primetime.ge/news/sazogadoeb/dghes-tsminda-panteleimonis-khsenebis-dghea-tadzris-istoria-sadats-shvildakarguli-ojakhebi-lotsuloben"
+      ],
+      [
+        "ge-mtskheta-tbilisi-tbilisi-vera-cemetery-saint-panteleimon",
+        "https://www.mematiane.ge/product-details.php?id=12448"
+      ],
+      [
+        "ge-mtskheta-tbilisi-tbilisi-vera-cemetery-saint-panteleimon",
+        "https://mematiane.ge/church.php?id=1827"
+      ],
+      [
+        "ge-mtskheta-tbilisi-lisi-dormition-theotokos-monastery",
+        "https://mematiane.ge/subproduct-details.php?id=17271"
+      ],
+      [
+        "ge-mtskheta-tbilisi-lisi-dormition-theotokos-monastery",
+        "https://1tv.ge/video/lisis-mamata-monastris-winamdzghvari-ighumeni-luka-falavandishvili-ckhovreba-tetri-da-shavi-shesamoselit/"
+      ],
+      [
+        "ge-mtskheta-tbilisi-lisi-dormition-theotokos-monastery",
+        "https://on.ge/story/133793-%E1%83%97%E1%83%91%E1%83%98%E1%83%9A%E1%83%98%E1%83%A1%E1%83%97%E1%83%90%E1%83%9C-%E1%83%90%E1%83%AE%E1%83%9A%E1%83%9D%E1%83%A1-%E1%83%A1%E1%83%9D%E1%83%A1%E1%83%9D-%E1%83%9E%E1%83%90%E1%83%95%E1%83%9A%E1%83%98%E1%83%90%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98%E1%83%A1-%E1%83%93%E1%83%90%E1%83%A4%E1%83%98%E1%83%9C%E1%83%90%E1%83%9C%E1%83%A1%E1%83%94%E1%83%91%E1%83%98%E1%83%97-%E1%83%90%E1%83%A8%E1%83%94%E1%83%9C%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98-%E1%83%A2%E1%83%90%E1%83%AB%E1%83%90%E1%83%A0%E1%83%98-%E1%83%90%E1%83%99%E1%83%A3%E1%83%A0%E1%83%97%E1%83%AE%E1%83%94%E1%83%A1"
+      ],
+      [
+        "ge-mtskheta-tbilisi-lisi-dormition-theotokos-monastery",
+        "https://www.youtube.com/watch?v=BgA3aNs8Bao"
+      ]
+    ],
+    "hold": [
+      {
+        "name": "Saint Sabbas the Sanctified Monastery in Krtsanisi",
+        "reason": "Current clergy evidence exists, but the district and physical public venue do not yet match with sufficient precision."
+      },
+      {
+        "name": "Saint Panteleimon at the Republican Hospital",
+        "reason": "The older ordination and chapel directory need a present-day operating worship confirmation and a distinct public contact source."
+      },
+      {
+        "name": "All Holy Archangels at Dimitri Uznadze Street 117",
+        "reason": "The physical church has military premises. Public access and recurring worship remain unverified."
+      }
+    ]
+  },
+  "khornabuji_municipality_followup": {
+    "checked": "2026-12-16",
+    "scope": "Current Khornabuji and Hereti worship sites and Tsalka evidence correction",
+    "authority": [
+      "ge-khornabuji",
+      "ge-tsalka"
+    ],
+    "covered": [
+      "ge-khornabuji-samreklo-saint-seraphim-sarov-convent",
+      "ge-khornabuji-samtatsqaro-saint-nino-monastery",
+      "ge-khornabuji-ozaani-ascension-monastery",
+      "ge-khornabuji-dedoplistsqaro-nativity-theotokos-chapel"
+    ],
+    "updated": [
+      "ge-tsalka-beshtasheni-st-nicholas"
+    ],
+    "notes": [
+      "The Samreklo convent is the same public compound as the Saint Seraphim of Sarov church. The current church profile records a serving abbess and nun through 2026. Regional news confirms the convent and the village source confirms its location.",
+      "The Samtatsqaro monastery's current profile lists the abbot, hierodeacon and monks through 2026, and names the Patriarch and diocesan bishop at its founding. Independent visitor material confirms the village church.",
+      "The current Ozaani church profile and 2026 eparchy clergy register name the acting abbot. The visitor source identifies the Ascension church within Ozaani in Dedoplistsqaro municipality.",
+      "The Dedoplistsqaro chapel is distinct from the Dormition cathedral. The diocesan register identifies its priest since 2018. The public organizational registry gives 9 April Street and no street number. The city visitor directory lists the telephone against the chapel entity itself.",
+      "The Beshtasheni Saint Nicholas row was using the listing for a separate Saint Theodore chapel as its third source. The district's visitor guide independently names and locates Saint Nicholas in Beshtasheni. The Saint Theodore listing explicitly locates Saint Nicholas about 500 metres away."
+    ],
+    "hold": [
+      {
+        "name": "Bright Resurrection Convent in Mirzaani",
+        "reason": "The 2021 ecclesial video verifies the dedicated convent and its activity at the time. Seek a later operating and public location source.",
+        "sources": [
+          "https://www.youtube.com/watch?v=bSbaCEF2lSw"
+        ]
+      },
+      {
+        "name": "Saint George in Zemo Machkhaani and Saints Cyricus and Julitta in Arboshiqi",
+        "reason": "The Patriarchate names these parishes in 2009 and the rural building locations are known. Later service or named incumbency for the exact buildings remains to be checked.",
+        "sources": [
+          "https://mematiane.ge/subproduct-details.php?id=19821",
+          "https://mapcarta.com/ka/W863857005"
+        ]
       }
     ]
   }

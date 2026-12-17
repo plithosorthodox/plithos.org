@@ -5788,9 +5788,14 @@
     "local": "Храм Рођења Пресвете Богородице у селу Лијешњу",
     "sources": [
       "https://www.eparhijazt.com/eparhija/namjesnistva/drinjacka/filijalni-hram-lijesanj",
-      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/drinjacka"
+      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-zvornicko/drinjacka",
+      "https://www.eparhijazt.com/vijesti/bogosluzena/mitropolit-fotije-osvestao-freskopis-u-lijesnju"
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "address": [
+      "Liješanj, Zvornik",
+      "Bosnia and Herzegovina"
+    ]
   },
   "ba-sr-zt-parish-210-site-filijalni-hram-zelinje": {
     "seat": "Zelinje",
@@ -5869,19 +5874,22 @@
     "checked": "2026-12-16"
   },
   "ba-sr-zt-parish-213-site-filijalni-hram-mladjevac": {
-    "seat": "Zvornik",
+    "seat": "Mlađevac, Zvornik",
     "name": "Little Sinai Monastery of Saint Stephen the Protomartyr",
     "local": "Манастир Светог првомученика и архиђакона Стефана - Мали Синај",
     "sources": [
       "https://www.eparhijazt.com/vijesti/bogosluzena/mitropolit-fotije-sluzio-u-manastiru-mali-sinaj-i-osvestao-temele-novog-konaka",
       "https://www.eparhijazt.com/vijesti/bogosluzena/proslavljena-slava-manastira-mali-sinaj-kod-zvornika",
-      "https://eparhijazt.com/sr/news/vijesti-iz-eparhije/bogosluzenja/8484.osveceno-zemljiste-za-izgradnju-konaka-manastira-mali-sinaj-kod-zvornika.html"
+      "https://www.spc.rs/sr/news/16069.osveceno-zemljiste-za-izgradnju-konaka-manastira-mali-sinaj-kod-zvornika.html"
     ],
     "checked": "2026-12-16",
     "parent": "sr-zvornik-tuzla",
     "rank": "Monastery",
     "kind": "monastery",
-    "address": "Mlađevac, Zvornik"
+    "address": [
+      "Mlađevac, Zvornik",
+      "Bosnia and Herzegovina"
+    ]
   },
   "ba-sr-zt-parish-213-site-hram-rodjenja-presvete-bogorodice-u-zvorniku": {
     "seat": "Zvornik",
@@ -8482,12 +8490,16 @@
     "rank": "Monastery",
     "parent": "ba-sr-zt-tuzla-deanery",
     "sources": [
-      "https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko",
+      "https://www.eparhijazt.com/vijesti/bogosluzena/mitropolit-fotije-sluzio-u-priboju-i-porucio-da-je-stradalnicki-put-srba-plod-odabira-pravoslavne-vere",
       "https://www.eparhijazt.com/eparhija/namjesnistva/mackovac-hram-rodjenja-presvete-bogorodice-2-parohija/filijalni-hram-gornji-mackovac",
-      "https://infobijeljina.com/vijesti/donacija-slavenka-ristica-manastiru-u-gornjem-mackovcu--obezbijedjene-prostorije-za-okupljanje-parohijana"
+      "https://provjereno.info/novosti/drustvo/donacija-slavenka-ristica-manastiru-u-gornjem-mackovcu-obezbijedjene-prostorije-za-okupljanje-parohijana/75038"
     ],
     "checked": "2026-12-16",
-    "notes": "Women's monastery established in 2026."
+    "notes": "Women's monastery established in 2026.",
+    "address": [
+      "Gornji Mačkovac, Lopare",
+      "Bosnia and Herzegovina"
+    ]
   },
   "ba-sr-zt-parish-341-site-filijalni-hram-jablanica": {
     "name": "Church of Saint Procopius",

@@ -15358,6 +15358,47 @@ _dubrave_chapel = next(row for row in ROWS["sr-zvornik-tuzla"]
 ROWS["sr-zvornik-tuzla"].remove(_dubrave_chapel)
 ROWS["sr-bosnia-military-chaplaincy"].append(_dubrave_chapel)
 
+# Rural churches and a confirmed recurring cemetery worship site.
+ROWS["sr-zvornik-tuzla"].extend([{'id': 'ba-sr-zt-hase-saint-kyriake-church',
+  'parent': 'ba-sr-zt-parish-376',
+  'kind': 'parish',
+  'rank': 'Church',
+  'name': 'Great Martyr Kyriake Church in Hase',
+  'local': 'Храм Свете великомученице Недеље у Хасама',
+  'seat': 'Hase, Bijeljina',
+  'country': 'BA',
+  'address': ['Hase, Bijeljina', 'Bosnia and Herzegovina'],
+  'sources': ['https://www.eparhijazt.com/vijesti/bogosluzena/mitropolit-fotije-osvestao-hram-svete-velikomucenice-nedelje-u-hasama',
+              'https://www.eparhijazt.com/sr/news/vijesti-iz-eparhije/bogosluzenja/6901.prva-kanonska-posjeta-parohiji-zagonskoj.html',
+              'https://www.spc.rs/sr/news/iz-zivota-crkve/-/14885.mitropolit-fotije-osvestao-hram-svete-velikomucenice-nedelje-u-hasama.html'],
+  'checked': '2026-12-16'},
+ {'id': 'ba-sr-zt-brezje-theotokos-three-handed-icon-church',
+  'parent': 'ba-sr-zt-parish-351',
+  'kind': 'parish',
+  'rank': 'Church',
+  'name': 'Church of the Three-Handed Icon of the Theotokos in Brezje',
+  'local': 'Храм Иконе Пресвете Богородице Тројеручице у Брезју',
+  'seat': 'Brezje, Čelić',
+  'country': 'BA',
+  'address': ['Brezje, Čelić', 'Bosnia and Herzegovina'],
+  'sources': ['https://www.eparhijazt.com/vijesti/bogosluzena/mitropolit-fotije-osvestao-freskopis-u-brezju',
+              'https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/piperska',
+              'https://opcinacelic.ba/file/glasnik-1-2024/891#page=27'],
+  'checked': '2026-12-16'},
+ {'id': 'ba-sr-zt-drinjaca-saint-slobodan-grave-worship-site',
+  'parent': 'ba-sr-zt-parish-210',
+  'kind': 'parish',
+  'rank': 'Worship Site',
+  'name': 'Saint Slobodan of Donja Kamenica Memorial Worship Site in Drinjača',
+  'local': 'Гроб Светог новомученика Слободана Доњокаменичког у Дрињачи',
+  'seat': 'Drinjača, Zvornik',
+  'country': 'BA',
+  'address': ['Drinjača Cemetery, Drinjača, Zvornik', 'Bosnia and Herzegovina'],
+  'sources': ['https://www.eparhijazt.com/vijesti/bogosluzena/drinjaca-molitveno-obelezen-spomen-na-mucenicko-stradanje-svetog-decaka-slobodana-stojanovica',
+              'https://spc.rs/sr/news/17349.molitveno-secanje-na-stradanje-svetog-novomucenika-decaka-slobodana-stojanovica.html',
+              'https://mitropolija.com/2020/07/29/pomen-decaku-slobodanu/'],
+  'checked': '2026-12-16'}])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_bosnia_montenegro_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -15453,7 +15494,7 @@ EXPECTED = {
     "sr-milesevo": 26,
     "sr-montenegro-littoral": 202,
     "sr-zahumlje-herzegovina": 264,
-    "sr-zvornik-tuzla": 630,
+    "sr-zvornik-tuzla": 633,
 }
 
 

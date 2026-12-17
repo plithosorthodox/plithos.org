@@ -695,26 +695,42 @@
   },
   "ax-kananga": {
     "emails": [
-      "missionkananga@gmail.com",
-      "patrochariton@gmail.com"
+      "patrochariton@gmail.com",
+      "saintarchevecheorthodoxe@gmail.com"
     ],
     "phones": [
-      "+243 810711738"
+      "+243 836 418 405",
+      "+243 984 453 109"
     ],
     "contact_sources": [
-      "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-kanagkas/"
+      "https://www.saintarchevechedekananga.com/contact.html"
     ],
-    "contact_checked": "2026-12-13",
-    "founded": "τῆς νεοσυσταθείσης, το 2018, Μητροπόλεως Κανάνγκας"
+    "contact_checked": "2026-12-16"
+  },
+  "ax-katanga": {
+    "phones": [
+      "+243 814 826 813",
+      "+243 814 040 100"
+    ],
+    "emails": [
+      "ierapkol_athos@yahoo.gr"
+    ],
+    "contact_sources": [
+      "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-katangkas/"
+    ],
+    "contact_checked": "2026-12-16"
   },
   "ax-kinshasa": {
+    "phones": [
+      "+243 817 004 204"
+    ],
     "emails": [
       "tsitsivosthe@gmail.com"
     ],
     "contact_sources": [
       "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-kinsasa/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16"
   },
   "ax-kisangani": {
     "emails": [

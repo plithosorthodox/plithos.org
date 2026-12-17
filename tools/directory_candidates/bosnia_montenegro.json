@@ -11050,5 +11050,55 @@
         "reason": "The diocesan chapel locator names the hospital and floor. An exact street number for that particular hospital building was not proven."
       }
     ]
+  },
+  "ba_zvornik_rural_churches_2026": {
+    "v": 1,
+    "country": "BA",
+    "checked": "2026-12-16",
+    "scope": "Rural sites, parish authority and locality near Bijeljina, Čelić, Lopare and Zvornik",
+    "shard_counts": {
+      "sr-zvornik-tuzla": {
+        "before": 630,
+        "after": 633
+      }
+    },
+    "new_rows": [
+      {
+        "id": "ba-sr-zt-hase-saint-kyriake-church",
+        "reason": "The Metropolitanate and national Church distinguish the congregation and its church in Hase from the principal Saint Procopius church in Zagoni. Both church authorities identify Zagoni Parish as its canonical parent."
+      },
+      {
+        "id": "ba-sr-zt-brezje-theotokos-three-handed-icon-church",
+        "reason": "The Metropolitanate records the July 2023 dedication and July 2025 Liturgy and fresco blessing, and its parish profile includes the village in Piperi Parish. The municipal gazette places the village in Čelić and confirms the absence of named streets."
+      },
+      {
+        "id": "ba-sr-zt-drinjaca-saint-slobodan-grave-worship-site",
+        "reason": "Diocesan and national Church reports describe a separate 2026 service at the grave after Liturgy at the parish church. The Orthodox Metropolitanate of Montenegro and the Littoral independently reports the same grave site being used for the 2020 service led by Drinjača Parish."
+      }
+    ],
+    "updated_ids": [
+      "ba-sr-zt-parish-341-site-filijalni-hram-gornji-mackovac",
+      "ba-sr-zt-parish-213-site-filijalni-hram-mladjevac",
+      "ba-sr-zt-parish-210-site-filijalni-hram-lijesanj"
+    ],
+    "address_note": "Current Church publications confirm the three locality backfills. No dedicated venue contact was found beyond the existing parish office channels.",
+    "held": [
+      {
+        "name": "Liješanj monastery proposal",
+        "reason": "The November 2026 bishop’s visit describes an initiative that would require Holy Synod approval. Keep the verified active church under its existing parish."
+      },
+      {
+        "name": "Donji Brezik Christ the Savior",
+        "reason": "The same consecration account also explicitly names the Ascension of the Lord. The existing single venue already records both names and is retained."
+      },
+      {
+        "name": "Busija Saint Stephen and Novo Naselje Janja Archangel Michael",
+        "reason": "Official sources record construction stages or land blessing but do not yet document use of completed churches."
+      },
+      {
+        "name": "Osinja wooden church",
+        "reason": "The jubilee was celebrated at the current Saint Panteleimon church and did not establish a separately operating historic wooden church."
+      }
+    ]
   }
 }

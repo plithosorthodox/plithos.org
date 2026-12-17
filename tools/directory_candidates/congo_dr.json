@@ -1,21 +1,21 @@
 {
   "v": 1,
   "country": "CD",
-  "checked": "2026-11-15",
+  "checked": "2026-12-16",
   "method": "Current official Patriarchate of Alexandria and Moscow Patriarchate records were reconciled body by body. Current official directories of every other plausible canonical jurisdiction were checked where accessible. Search engines, maps, missionary organizations, and general directories were used only to discover possible bodies and coverage gaps. The overlapping Alexandrian and Moscow structures are recorded without deciding their competing territorial claims. Unnamed, count-only, older, uncertain, affiliation-unclear, noncanonical, and third-party-only identities remain unpublished.",
   "published_summary": {
     "existing_alexandrian_parents": 5,
     "ax-kinshasa": 4,
-    "ax-kananga": 1,
-    "ax-katanga": 0,
-    "ax-goma": 0,
+    "ax-kananga": 46,
+    "ax-katanga": 3,
+    "ax-goma": 14,
     "ax-kisangani": 4,
     "ru-south-africa": 12,
     "russian_named_deaneries": 2,
     "russian_named_parishes": 10,
     "russian_roster_total_parishes": 19,
     "russian_aggregate_only_remainder": 9,
-    "new_subordinate_bodies": 21
+    "new_subordinate_bodies": 83
   },
   "candidates": [
     {
@@ -56,25 +56,26 @@
       "candidate_id": "cd-ax-katanga-current-body-roster-gap",
       "parent": "ax-katanga",
       "country": "CD",
-      "name": "Current subordinate-body roster of the Holy Metropolis of Katanga",
-      "status": "hold every subordinate identity until the Patriarchate publishes exact current body evidence",
-      "reason": "The current patriarchal register establishes the Holy Metropolis of Katanga and its Lubumbashi see but does not enumerate its present churches, chapels, monastery, seminary, missions, or construction sites. A general directory supplies many Katanga identities, including a mixture of Alexandrian and Coptic bodies, but does not renew their current canonical parentage or status.",
+      "name": "Unresolved subordinate bodies of the Holy Metropolis of Katanga",
+      "status": "hold pending current exact worship evidence",
+      "reason": "Kolwezi Saint George has older exact worship but the latest specific active event found was August 2023. Reports also mention a Cité Kamaniola in Kolwezi, hundreds of kilometers from the verified church at Kamanyola, South Kivu. That separate 2022 construction project and the other older candidates have no current confirmation in this pass.",
       "sources": [
-        "https://www.patriarchateofalexandria.com/iera-mitropoli-katangkas/",
-        "https://orthodox-world.org/en/c/237/democratic-republic-of-congo",
-        "https://copticmission.org/about-us"
+        "https://www.romfea.gr/patriarxeia-ts/patriarxeio-alexandreias/58340-i-eorti-tis-koimiseos-tis-theotokou-stin-i-m-katagkas",
+        "https://www.romfea.gr/patriarxeia-ts/patriarxeio-alexandreias/51984-i-poreia-tou-ierapostolikoy-ergou-stin-iera-mitropoli-katagkas-foto",
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-katangkas/"
       ]
     },
     {
       "candidate_id": "cd-ax-goma-current-body-roster-gap",
       "parent": "ax-goma",
       "country": "CD",
-      "name": "Current subordinate-body roster of the Holy Diocese of Goma and Great Kivu",
-      "status": "hold every subordinate identity until the Patriarchate publishes exact current body evidence",
-      "reason": "The current patriarchal register establishes the diocese and its Goma see but does not enumerate current subordinate bodies. A general directory names bodies in Goma, Bukavu, Kamaniola, Uvira, Baraka, Kabare, Walungu, and Fizi, yet it cannot establish current status or distinguish all Alexandrian, Moscow, older, and generic community identities.",
+      "name": "Unresolved subordinate bodies of the Diocese of Goma and Great Kivu",
+      "status": "hold pending exact ecclesiastical confirmation",
+      "reason": "Rutshuru, remaining Masisi, Walikale, Kalehe, Mwenga and Shabunda are listed as preparations. Beni, Lubero and Butembo have catechist coverage but no exact independent parish dedication in this record. Current Goma Saint Demetrius festivities do not state a separate parish. Maison de la Paix adjacent to Kamanyola Annunciation is a diocesan associated building with no separate worship identity reported. Hold these unverified venue candidates.",
       "sources": [
-        "https://www.patriarchateofalexandria.com/iera-episkopi-gkomas/",
-        "https://orthodox-world.org/en/c/237/democratic-republic-of-congo"
+        "https://timotheosntumba.blogspot.com/2026/08/nominations-de-nouveaux-catechistes.html",
+        "https://timotheosntumba.blogspot.com/2026/10/video-de-lexterieur-et-de-linterieur-de.html",
+        "https://timotheosntumba.blogspot.com/2026/10/la-fete-de-saint-dimitrios-goma.html"
       ]
     },
     {
@@ -82,11 +83,11 @@
       "country": "CD",
       "name": "Unmatched Kinshasa and Kananga identities in a general Orthodox directory",
       "status": "hold each unmatched identity until a competent current Church source confirms it",
-      "reason": "The general directory includes the exact current Kinshasa and Kananga bodies published here, but also older or unmatched churches, cathedrals, chapels, schools, a seminary, a convent, and generic institutional labels. Current March 2026 patriarchal reports renew four exact Kinshasa bodies and Saint Andrew in Kananga. Neither territorial responsibility nor a third-party listing renews the other identities.",
+      "reason": "The third-party country directory mixes historical, unmatched, and active bodies. The current official Kananga parish and clergy rosters verify 38 parishes and the cathedral, counted once within the 38, in six designated vicariates, plus two monasteries. The current Alexandrian reports control the published Kinshasa identities. Any unmatched third-party only listing remains a lead.",
       "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
         "https://orthodox-world.org/en/c/237/democratic-republic-of-congo",
-        "https://www.patriarchateofalexandria.com/egkainia-nipiagogeioy-stin-kinsasa/",
-        "https://www.patriarchateofalexandria.com/chara-megali-gia-tin-orthodoxi-ierapostoli/"
+        "https://www.patriarchateofalexandria.com/egkainia-nipiagogeioy-stin-kinsasa/"
       ]
     },
     {
@@ -123,6 +124,752 @@
       "sources": [
         "https://oca-uaoc.org/african-province.html",
         "https://www.oca.org/parishes/search"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-goma-north-kivu-vicariate",
+      "parent": "ax-goma",
+      "country": "CD",
+      "name": "North Kivu Vicariate",
+      "status": "published",
+      "reason": "The controlling diocesan source establishes this exact body and its affiliation. The row preserves the locality and remains under its documented ecclesiastical branch.",
+      "sources": [
+        "https://timotheosntumba.blogspot.com/2026/08/nominations-de-nouveaux-catechistes.html",
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-gkomas/"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-goma-south-kivu-vicariate",
+      "parent": "ax-goma",
+      "country": "CD",
+      "name": "South Kivu Vicariate",
+      "status": "published",
+      "reason": "The controlling diocesan source establishes this exact body and its affiliation. The row preserves the locality and remains under its documented ecclesiastical branch.",
+      "sources": [
+        "https://timotheosntumba.blogspot.com/2026/08/nominations-de-nouveaux-catechistes.html",
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-gkomas/"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-goma-maniema-vicariate",
+      "parent": "ax-goma",
+      "country": "CD",
+      "name": "Maniema Vicariate",
+      "status": "published",
+      "reason": "The controlling diocesan source establishes this exact body and its affiliation. The row preserves the locality and remains under its documented ecclesiastical branch.",
+      "sources": [
+        "https://timotheosntumba.blogspot.com/2026/08/nominations-de-nouveaux-catechistes.html",
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-gkomas/"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-goma-nectarius-cathedral",
+      "parent": "cd-ax-goma-north-kivu-vicariate",
+      "country": "CD",
+      "name": "Saint Nectarius Cathedral in Goma",
+      "status": "published",
+      "reason": "The controlling diocesan source establishes this exact body and its affiliation. The row preserves the locality and remains under its documented ecclesiastical branch.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-gkomas/",
+        "https://timotheosntumba.blogspot.com/2026/01/programme-dactivites-au-sein-de-la.html",
+        "https://www.orthodoxianewsagency.gr/patriarxeia/patriarxio_aleksandrias/i-empolemi-episkopi-gkomas-tou-kogko/"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-goma-paisios",
+      "parent": "cd-ax-goma-north-kivu-vicariate",
+      "country": "CD",
+      "name": "Saint Paisios Parish in Goma",
+      "status": "published",
+      "reason": "The controlling diocesan source establishes this exact body and its affiliation. The row preserves the locality and remains under its documented ecclesiastical branch.",
+      "sources": [
+        "https://timotheosntumba.blogspot.com/2026/08/nominations-de-nouveaux-catechistes.html",
+        "https://timotheosntumba.blogspot.com/2026/12/homelie-la-paroisse-saint-paissios-de.html",
+        "https://www.orthodoxianewsagency.gr/patriarxeia/patriarxio_aleksandrias/i-empolemi-episkopi-gkomas-tou-kogko/"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-sake-peter-paul",
+      "parent": "cd-ax-goma-north-kivu-vicariate",
+      "country": "CD",
+      "name": "Holy Apostles Peter and Paul Parish in Sake",
+      "status": "published",
+      "reason": "The controlling diocesan source establishes this exact body and its affiliation. The row preserves the locality and remains under its documented ecclesiastical branch.",
+      "sources": [
+        "https://timotheosntumba.blogspot.com/2026/08/nominations-de-nouveaux-catechistes.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-goma-john-merciful-convent",
+      "parent": "cd-ax-goma-north-kivu-vicariate",
+      "country": "CD",
+      "name": "Saint John the Merciful Convent in Goma",
+      "status": "published",
+      "reason": "December 2026 signed diocesan reporting names the current convent and its superior. October confirms the same women's convent in Goma. January programme and realised neighborhood-facing liturgy corroborate. One January parish language refers to the same Saint John dedication. A 2024 first-person account uses Saint John the Chozebite, with two nuns and a single named church and monastery. No second independent Saint John venue is proven. One active convent entry with current dedication is appropriate.",
+      "sources": [
+        "https://timotheosntumba.blogspot.com/2026/12/la-reverende-moniale-nectaria.html",
+        "https://timotheosntumba.blogspot.com/2026/10/bouillie-de-soja-et-de-mais-au-couvent.html",
+        "https://www.romfea.gr/patriarxeia-ts/patriarxeio-alexandreias/74584-opseis-ekklisiastiki-zoi-gkomas"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-mboko-john-chrysostom",
+      "parent": "cd-ax-goma-south-kivu-vicariate",
+      "country": "CD",
+      "name": "Saint John Chrysostom Parish in Mboko",
+      "status": "published",
+      "reason": "The controlling diocesan source establishes this exact body and its affiliation. The row preserves the locality and remains under its documented ecclesiastical branch.",
+      "sources": [
+        "https://timotheosntumba.blogspot.com/2026/08/nominations-de-nouveaux-catechistes.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-sanza-constantine-helen",
+      "parent": "cd-ax-goma-south-kivu-vicariate",
+      "country": "CD",
+      "name": "Saints Constantine and Helen Parish in Sanza",
+      "status": "published",
+      "reason": "The controlling diocesan source establishes this exact body and its affiliation. The row preserves the locality and remains under its documented ecclesiastical branch.",
+      "sources": [
+        "https://timotheosntumba.blogspot.com/2026/08/nominations-de-nouveaux-catechistes.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-bukavu-archangel-michael",
+      "parent": "cd-ax-goma-south-kivu-vicariate",
+      "country": "CD",
+      "name": "Archangel Michael Parish in Bukavu",
+      "status": "published",
+      "reason": "The controlling diocesan source establishes this exact body and its affiliation. The row preserves the locality and remains under its documented ecclesiastical branch.",
+      "sources": [
+        "https://www.romfea.gr/patriarxeia-ts/patriarxeio-alexandreias/74584-opseis-ekklisiastiki-zoi-gkomas",
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-gkomas/"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-uvira-basil",
+      "parent": "cd-ax-goma-south-kivu-vicariate",
+      "country": "CD",
+      "name": "Saint Basil Church in Uvira",
+      "status": "published",
+      "reason": "The controlling diocesan source establishes this exact body and its affiliation. The row preserves the locality and remains under its documented ecclesiastical branch.",
+      "sources": [
+        "https://www.romfea.gr/patriarxeia-ts/patriarxeio-alexandreias/74584-opseis-ekklisiastiki-zoi-gkomas",
+        "https://timotheosntumba.blogspot.com/2026/01/programme-dactivites-au-sein-de-la.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kamanyola-annunciation",
+      "parent": "cd-ax-goma-south-kivu-vicariate",
+      "country": "CD",
+      "name": "Annunciation of the Theotokos Parish in Kamanyola",
+      "status": "published",
+      "reason": "The controlling diocesan source establishes this exact body and its affiliation. The row preserves the locality and remains under its documented ecclesiastical branch.",
+      "sources": [
+        "https://timotheosntumba.blogspot.com/2026/10/video-de-lexterieur-et-de-linterieur-de.html",
+        "https://www.romfea.gr/patriarxeia-ts/patriarxeio-alexandreias/74584-opseis-ekklisiastiki-zoi-gkomas"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-baraka-demetrius",
+      "parent": "cd-ax-goma-south-kivu-vicariate",
+      "country": "CD",
+      "name": "Saint Demetrius Parish in Baraka",
+      "status": "published",
+      "reason": "The controlling diocesan source establishes this exact body and its affiliation. The row preserves the locality and remains under its documented ecclesiastical branch.",
+      "sources": [
+        "https://timotheosntumba.blogspot.com/2026/10/les-images-de-la-paroisse-saint.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kindu-saint-nicholas",
+      "parent": "cd-ax-goma-maniema-vicariate",
+      "country": "CD",
+      "name": "Saint Nicholas Parish in Kindu",
+      "status": "published",
+      "reason": "The controlling diocesan source establishes this exact body and its affiliation. The row preserves the locality and remains under its documented ecclesiastical branch.",
+      "sources": [
+        "https://timotheosntumba.blogspot.com/2026/08/nominations-de-nouveaux-catechistes.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-lubumbashi-annunciation-cathedral",
+      "parent": "ax-katanga",
+      "country": "CD",
+      "name": "Annunciation of the Theotokos Cathedral in Lubumbashi",
+      "status": "published",
+      "reason": "The controlling diocesan source establishes this exact body and its affiliation. The row preserves the locality and remains under its documented ecclesiastical branch.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/ierapostoliki-apodimia-toy-mak-patriarchoy-alexandreias-sto-loympoympasi-toy-kongko/?print=print",
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-katangkas/",
+        "https://www.openscience.fr/IMG/pdf/iste_std24v4n1_10.pdf#page=15"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kolwezi-nicholas",
+      "parent": "ax-katanga",
+      "country": "CD",
+      "name": "Saint Nicholas Church in Kolwezi",
+      "status": "published",
+      "reason": "The controlling diocesan source establishes this exact body and its affiliation. The row preserves the locality and remains under its documented ecclesiastical branch.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/proigiasmeni-theia-leitoyrgia-apo-tin-athm-sto-koloyezi/",
+        "https://www.romfea.gr/patriarxeia-ts/patriarxeio-alexandreias/78244-onomastiria-episkopou-konstantianis-kosma",
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-katangkas/"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-luilu-saint-kyriaki",
+      "parent": "ax-katanga",
+      "country": "CD",
+      "name": "Saint Kyriaki Parish in Luilu",
+      "status": "published",
+      "reason": "The controlling diocesan source establishes this exact body and its affiliation. The row preserves the locality and remains under its documented ecclesiastical branch.",
+      "sources": [
+        "https://www.orthodoxianewsagency.gr/patriarxeia/patriarxio_aleksandrias/i-kyriaki-st-matthaiou-stin-i-m-katangkas/",
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-katangkas/"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kananga-vicariate-kananga",
+      "parent": "ax-kananga",
+      "country": "CD",
+      "name": "Kananga Archdiocesan Vicariate",
+      "status": "published",
+      "reason": "The archdiocesan parish and clergy rosters identify this governing vicariate and assign exact bodies to it.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kananga-vicariate-mbuji-mayi",
+      "parent": "ax-kananga",
+      "country": "CD",
+      "name": "Mbuji-Mayi Archdiocesan Vicariate",
+      "status": "published",
+      "reason": "The archdiocesan parish and clergy rosters identify this governing vicariate and assign exact bodies to it.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kananga-vicariate-tshikapa",
+      "parent": "ax-kananga",
+      "country": "CD",
+      "name": "Tshikapa Archdiocesan Vicariate",
+      "status": "published",
+      "reason": "The archdiocesan parish and clergy rosters identify this governing vicariate and assign exact bodies to it.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kananga-vicariate-kazumba",
+      "parent": "ax-kananga",
+      "country": "CD",
+      "name": "Kazumba Archdiocesan Vicariate",
+      "status": "published",
+      "reason": "The archdiocesan parish and clergy rosters identify this governing vicariate and assign exact bodies to it.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kananga-vicariate-mweka",
+      "parent": "ax-kananga",
+      "country": "CD",
+      "name": "Mweka Archdiocesan Vicariate",
+      "status": "published",
+      "reason": "The archdiocesan parish and clergy rosters identify this governing vicariate and assign exact bodies to it.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kananga-vicariate-lomami",
+      "parent": "ax-kananga",
+      "country": "CD",
+      "name": "Lomami Archdiocesan Vicariate",
+      "status": "published",
+      "reason": "The archdiocesan parish and clergy rosters identify this governing vicariate and assign exact bodies to it.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kananga-anthony-monastery",
+      "parent": "ax-kananga",
+      "country": "CD",
+      "name": "Saint Anthony Monastery in Kananga",
+      "status": "published",
+      "reason": "The archdiocesan roster names this existing monastery and its locality.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/contact.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-lukonga-paisios-convent",
+      "parent": "ax-kananga",
+      "country": "CD",
+      "name": "Saint Paisios Convent in Lukonga",
+      "status": "published",
+      "reason": "The archdiocesan roster names this existing monastery and its locality.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/actualites/divine-liturgie-archi%C3%89piscopale-au-monast%C3%88re-f%C3%89minin-saint-pa%C3%8Fssios-de-lukonga"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-kananga-ascension",
+      "parent": "cd-ax-kananga-vicariate-kananga",
+      "country": "CD",
+      "name": "Ascension of the Lord Parish in Kananga",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-lukonga-hagia-sophia",
+      "parent": "cd-ax-kananga-vicariate-kananga",
+      "country": "CD",
+      "name": "Holy Wisdom Parish in Lukonga",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-nganza-paisios",
+      "parent": "cd-ax-kananga-vicariate-kananga",
+      "country": "CD",
+      "name": "Saint Paisios Parish in Nganza",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-kananga-annunciation",
+      "parent": "cd-ax-kananga-vicariate-kananga",
+      "country": "CD",
+      "name": "Annunciation of the Theotokos Parish in Kananga II",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html",
+        "https://www.orthodoxianewsagency.gr/patriarxeia/patriarxio_aleksandrias/ta-egkainia-tou-ierou-naou-tou-eyaggelismou-stin-kanangka-telese-o-patriarxis-aleksandreias/"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-kananga-efo-apostle-philip",
+      "parent": "cd-ax-kananga-vicariate-kananga",
+      "country": "CD",
+      "name": "Holy Apostle Philip Parish in EFO, Kananga",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-tshilumba-life-giving-spring",
+      "parent": "cd-ax-kananga-vicariate-kananga",
+      "country": "CD",
+      "name": "Life-Giving Spring Parish in Tshilumba",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-bena-mande-all-saints-africa",
+      "parent": "cd-ax-kananga-vicariate-kananga",
+      "country": "CD",
+      "name": "All Saints of Africa Parish in Bena Mande",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-mbala-dormition",
+      "parent": "cd-ax-kananga-vicariate-kananga",
+      "country": "CD",
+      "name": "Dormition of the Theotokos Parish in Mbala",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-bena-leka-nicholas",
+      "parent": "cd-ax-kananga-vicariate-kananga",
+      "country": "CD",
+      "name": "Saint Nicholas Parish in Bena Leka",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-dibaya-basil",
+      "parent": "cd-ax-kananga-vicariate-kananga",
+      "country": "CD",
+      "name": "Saint Basil the Great Parish in Dibaya",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-dimbelenge-transfiguration",
+      "parent": "cd-ax-kananga-vicariate-kananga",
+      "country": "CD",
+      "name": "Transfiguration of the Lord Parish in Dimbelenge",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-demba-parish",
+      "parent": "cd-ax-kananga-vicariate-kananga",
+      "country": "CD",
+      "name": "Demba Orthodox Parish",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-mbuji-mayi-athanasius-cyril",
+      "parent": "cd-ax-kananga-vicariate-mbuji-mayi",
+      "country": "CD",
+      "name": "Saints Athanasius and Cyril Parish in Mbuji-Mayi",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-mwene-ditu-james",
+      "parent": "cd-ax-kananga-vicariate-mbuji-mayi",
+      "country": "CD",
+      "name": "Saint James Parish in Mwene-Ditu",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-lukalaba-parish",
+      "parent": "cd-ax-kananga-vicariate-mbuji-mayi",
+      "country": "CD",
+      "name": "Lukalaba Orthodox Parish",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-bipemba-parish",
+      "parent": "cd-ax-kananga-vicariate-mbuji-mayi",
+      "country": "CD",
+      "name": "Bipemba Orthodox Parish",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-luputa-catherine",
+      "parent": "cd-ax-kananga-vicariate-mbuji-mayi",
+      "country": "CD",
+      "name": "Saint Catherine Parish in Luputa",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-tshikapa-kele-peter-paul",
+      "parent": "cd-ax-kananga-vicariate-tshikapa",
+      "country": "CD",
+      "name": "Holy Apostles Peter and Paul Parish in Kele, Tshikapa",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-tshikapa-kanzala-john-chrysostom",
+      "parent": "cd-ax-kananga-vicariate-tshikapa",
+      "country": "CD",
+      "name": "Saint John Chrysostom Parish in Kanzala, Tshikapa",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-diboko-panteleimon",
+      "parent": "cd-ax-kananga-vicariate-tshikapa",
+      "country": "CD",
+      "name": "Saint Panteleimon Parish in Diboko",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-kafuba-nicholas",
+      "parent": "cd-ax-kananga-vicariate-kazumba",
+      "country": "CD",
+      "name": "Saint Nicholas Parish in Kafuba",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-luiza-nectarius",
+      "parent": "cd-ax-kananga-vicariate-kazumba",
+      "country": "CD",
+      "name": "Saint Nectarius Parish in Luiza",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-mikalayi-elijah",
+      "parent": "cd-ax-kananga-vicariate-kazumba",
+      "country": "CD",
+      "name": "Saint Elijah Parish in Mikalayi",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-tshitadi-mark",
+      "parent": "cd-ax-kananga-vicariate-kazumba",
+      "country": "CD",
+      "name": "Saint Mark Parish in Tshitadi",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-matamba-barbara",
+      "parent": "cd-ax-kananga-vicariate-kazumba",
+      "country": "CD",
+      "name": "Saint Barbara Parish in Matamba",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html",
+        "https://www.saintarchevechedekananga.com/actualites/divine-liturgie-archi%C3%89piscopale-%C3%80-matamba-%C3%80-l-occasion-de-la-f%C3%AAte-de-sainte-barbara"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-bilomba-annunciation",
+      "parent": "cd-ax-kananga-vicariate-kazumba",
+      "country": "CD",
+      "name": "Annunciation of the Theotokos Parish in Bilomba",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-ndekesha-constantine-helen",
+      "parent": "cd-ax-kananga-vicariate-kazumba",
+      "country": "CD",
+      "name": "Saints Constantine and Helen Parish in Ndekesha",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-luambo-parish",
+      "parent": "cd-ax-kananga-vicariate-kazumba",
+      "country": "CD",
+      "name": "Luambo Orthodox Parish",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-mweka-george",
+      "parent": "cd-ax-kananga-vicariate-mweka",
+      "country": "CD",
+      "name": "Saint George Parish in Mweka",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-sankuru-euthymius-new",
+      "parent": "cd-ax-kananga-vicariate-mweka",
+      "country": "CD",
+      "name": "Saint Euthymius the New Parish in Sankuru",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-luebo-panteleimon",
+      "parent": "cd-ax-kananga-vicariate-mweka",
+      "country": "CD",
+      "name": "Saint Panteleimon Parish in Luebo",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-ilebo-twelve-apostles",
+      "parent": "cd-ax-kananga-vicariate-mweka",
+      "country": "CD",
+      "name": "Holy Twelve Apostles Parish in Ilebo",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-benedibele-parish",
+      "parent": "cd-ax-kananga-vicariate-mweka",
+      "country": "CD",
+      "name": "Benedibele Orthodox Parish",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-monyu-parish",
+      "parent": "cd-ax-kananga-vicariate-mweka",
+      "country": "CD",
+      "name": "Monyu Orthodox Parish",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-dekese-parish",
+      "parent": "cd-ax-kananga-vicariate-mweka",
+      "country": "CD",
+      "name": "Dekese Orthodox Parish",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-tshitala-parish",
+      "parent": "cd-ax-kananga-vicariate-mweka",
+      "country": "CD",
+      "name": "Tshitala Orthodox Parish",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "candidate_id": "cd-ax-kasai-kabinda-holy-trinity",
+      "parent": "cd-ax-kananga-vicariate-lomami",
+      "country": "CD",
+      "name": "Holy Trinity Parish in Kabinda",
+      "status": "published",
+      "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
       ]
     }
   ],
@@ -184,16 +931,126 @@
         "https://iekisangani.com/%ce%b9%ce%b5%cf%81%ce%bf%ce%af-%ce%bd%ce%b1%ce%bf%ce%af/",
         "https://orthodox-world.org/en/c/237/democratic-republic-of-congo"
       ]
+    },
+    {
+      "scope": "ax-goma",
+      "result": "The Patriarchate lists the current diocesan blog, public office address, two emails, and phone. The blog supplies bishop-authored diocesan assignments into December. A visiting hierarch confirms the office shares the Saint Nectarius Cathedral location. The official profile lists B.P. 214 separately from the visitor address. The published contacts serve the diocese.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-gkomas/",
+        "https://timotheosntumba.blogspot.com/",
+        "https://www.orthodoxianewsagency.gr/patriarxeia/patriarxio_aleksandrias/i-empolemi-episkopi-gkomas-tou-kogko/"
+      ]
+    },
+    {
+      "scope": "goma-three-vicariates",
+      "result": "The August 21 2026 official episcopal appointment decree names three numbered regional vicariates. It documents specific parish assignments under each and projects separately. Place listed local bodies under the service region with demonstrated governance. The decree publishes no separate office seats, addresses, phones, or own sites.",
+      "sources": [
+        "https://timotheosntumba.blogspot.com/2026/08/nominations-de-nouveaux-catechistes.html",
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-gkomas/"
+      ]
+    },
+    {
+      "scope": "goma-current-parishes",
+      "result": "The appointment decree and diocesan service reporting identify the exact named Goma and south/north Kivu bodies. The December 15 homily renews Saint Paisios, the local bishop reports on Kamanyola renovation and Baraka parish in October, and January appointment and service reports establish Uvira Basil and Bukavu Archangel Michael. The Uvira Basil parish is separate in dedication and oversight from the already published Russian Saint Peter and Paul parish in the same city.",
+      "sources": [
+        "https://timotheosntumba.blogspot.com/2026/08/nominations-de-nouveaux-catechistes.html",
+        "https://www.romfea.gr/patriarxeia-ts/patriarxeio-alexandreias/74584-opseis-ekklisiastiki-zoi-gkomas",
+        "https://timotheosntumba.blogspot.com/2026/10/video-de-lexterieur-et-de-linterieur-de.html"
+      ]
+    },
+    {
+      "scope": "ax-katanga",
+      "result": "The Greek Patriarchal registry gives each nine-digit DRC line separated by a slash. Format them as individual contacts while preserving the source and registered email. The listed Kolwezi box is postal, and the metropolis seat is Lubumbashi. Neither of these facts establishes a separate public visitor office from the churches.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-katangkas/"
+      ]
+    },
+    {
+      "scope": "katanga-confirmed-churches",
+      "result": "The Patriarchate names the Lubumbashi cathedral and the Kolwezi mission-complex Saint Nicholas church. A 2024 published urban architectural survey places the cathedral by Kiwele school without an exact street number. The Alexandrian episcopal vicar was publicly reported serving there at Saint Nicholas in August 2026 and in Luilu at Saint Kyriaki in July 2026. Exact direct phone, email and parish website were not found for the three churches.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/ierapostoliki-apodimia-toy-mak-patriarchoy-alexandreias-sto-loympoympasi-toy-kongko/?print=print",
+        "https://www.romfea.gr/patriarxeia-ts/patriarxeio-alexandreias/78244-onomastiria-episkopou-konstantianis-kosma",
+        "https://www.orthodoxianewsagency.gr/patriarxeia/patriarxio_aleksandrias/i-kyriaki-st-matthaiou-stin-i-m-katangkas/"
+      ]
+    },
+    {
+      "scope": "ax-kinshasa",
+      "result": "The official Greek profile publishes the same nine-digit phone twice. Normalize it to one +243 line alongside existing direct email. Older pre-2022 different names and digits are held.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-kinsasa/"
+      ]
+    },
+    {
+      "scope": "cd-ax-kinshasa-nicholas",
+      "result": "The exact parish name and affiliation are established by the Patriarchate. The current church-specific directory gives street number 87 and Boulevard du 30 Juin, which agrees with the governing profile postal street. Leave box number 11097 in postal context.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/o-patriarchis-alexandreias-epsalle-toys-chairetismoys-stin-kinsasa/",
+        "https://orthodox-world.org/en/i/27372/democratic-republic-of-congo/kinshasa/kinshasa/cathedral/st.-nicholas-metropolitan-cathedral",
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-kinsasa/"
+      ]
+    },
+    {
+      "scope": "cd-ax-kinshasa-mark",
+      "result": "The exact venue is affirmed by the Patriarchate. The public ministry page at Saint Mark and mapped Saint Mark worship address match Avenue de l'Université, quartier Mososo, Limete. Nearby school street number and youth ministry telephone and website do not represent the parish. No separate source-supported parish contact channel verified.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/thyranoixia-toy-anakainisthentos-ieroy-naoy-toy-agioy-markoy-kinsasas/",
+        "https://www.findglocal.com/CD/Kinshasa/804115139694195/Cercle-des-Jeunes-Chr%C3%A9tiens-Orthodoxe-du-Congo",
+        "https://dr-congo-streets.openalfa.com/streets/avenue-de-l-universite-kalamu-kinshasa-democratic-republic-of-the-congo"
+      ]
+    },
+    {
+      "scope": "ax-kananga",
+      "result": "The Archbishop's site was confirmed as the current diocesan body publication by its exact governance and December 2026 service reports. It publishes two archdiocesan role inboxes, two phone lines and a visitor address. None of these role contacts are copied to individual parishes.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/",
+        "https://www.saintarchevechedekananga.com/contact.html",
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-kanagkas/"
+      ]
+    },
+    {
+      "scope": "cd-ax-kananga-andrew",
+      "result": "Canonical parish and clergy lists call it the cathedral. The 30 November 2026 patronal feast report calls the same worship place the pro-cathedral. Preserve established stable row and record cathedral category plus centre-ville only. The site does not give a street number for its worship entrance.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html",
+        "https://www.saintarchevechedekananga.com/actualites/f%C3%8Ate-patronale-de-saint-andr%C3%89-le-protocl%C3%88te-divine-liturgie-ordination-diaconale-et-processio"
+      ]
+    },
+    {
+      "scope": "cd-ax-kananga-six-vicariates",
+      "result": "The archdiocese lists six vicariates and 38 exact church or parish identities in both parish and clergy rosters. Keep geographical affiliation as published. Exact nineteenth-century or modern saint identities are not inferred from generic dedication wording. Bodies named simply as Paroisse de place are recorded under their own published stable names and assigned clergy.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/clerge.html"
+      ]
+    },
+    {
+      "scope": "cd-ax-kasai-provisional-hold",
+      "result": "The site describes unnamed provisional chapels in several locations without a distinct stable roster key or position. Saint Nectaire school, other schools, the radio station, the vocational centre, the administrative development office, and the retreat and medical construction plans have no separately evidenced active worship role or supported tier. Keep as research references only.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/actualites.html"
+      ]
+    },
+    {
+      "scope": "cd-ax-kananga-monasteries",
+      "result": "The archdiocese formally names two monasteries, one within its compound and a separate women's convent in Lukonga. December 13 2026 archiepiscopal liturgy confirms the Lukonga monastery. Nganza Saint Paisios belongs to a different parish on the published roster. Lukonga also has a separately named Holy Wisdom parish; the official source does not support merging it with the convent.",
+      "sources": [
+        "https://www.saintarchevechedekananga.com/paroisses.html",
+        "https://www.saintarchevechedekananga.com/actualites/divine-liturgie-archi%C3%89piscopale-au-monast%C3%88re-f%C3%89minin-saint-pa%C3%8Fssios-de-lukonga",
+        "https://www.saintarchevechedekananga.com/contact.html"
+      ]
     }
   ],
   "official_jurisdiction_audit": [
     {
       "jurisdiction": "Patriarchate of Alexandria",
-      "result": "The current patriarchal register establishes five DR Congo parents: Kinshasa, Kananga, Katanga, Goma and Great Kivu, and Bunia, Kisangani and Eastern Congo. March 2026 patriarchal reports renew four exact Kinshasa bodies and Saint Andrew in Kananga. The current Kisangani diocesan church page names four exact churches. These nine subordinate bodies are published; other identities remain held without current body-level evidence.",
+      "result": "The Patriarchate establishes five DR Congo diocesan jurisdictions. Exact records verify 46 entries in Kananga with six vicariates, 14 in Goma with three vicariates, three churches in Katanga, four churches in Kinshasa and four in Kisangani. The archdiocesan offices that publish their own site and role contacts are recorded independently of parish contacts.",
       "sources": [
-        "https://www.patriarchateofalexandria.com/archdioceses/?lang=en",
-        "https://www.patriarchateofalexandria.com/egkainia-nipiagogeioy-stin-kinsasa/",
-        "https://iekisangani.com/%ce%b9%ce%b5%cf%81%ce%bf%ce%af-%ce%bd%ce%b1%ce%bf%ce%af/"
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-gkomas/",
+        "https://timotheosntumba.blogspot.com/2026/08/nominations-de-nouveaux-catechistes.html",
+        "https://www.saintarchevechedekananga.com/paroisses.html"
       ]
     },
     {

@@ -1107,5 +1107,53 @@
       "Two diocesan reports distinguish Floroaia Mare II from the older Floroaia Mare parish. The second parish remains recorded by its official name until the exact dedication and premises can be paired.",
       "The Annunciation church in Sfântu Gheorghe is a single worship site shared by the third and fourth parishes in the catechetical report. The third parish's current separate administrative contact remains open."
     ]
+  },
+  "covasna_harghita_tulghes_toplita_and_deanery_venues": {
+    "checked": "2026-12-16",
+    "scope": "Worship sites in the Călimani, Miercurea-Ciuc, Sfântu Gheorghe and Buzăul Transilvan deaneries",
+    "added": [
+      "ro-covasna-toplita-archangels-cathedral",
+      "ro-covasna-borsec-transfiguration",
+      "ro-covasna-hodosa-archangels",
+      "ro-covasna-tulghes-sangeroasa-parascheva",
+      "ro-covasna-tulghes-poiana-veche-demetrius",
+      "ro-covasna-miercurea-ciuc-ii",
+      "ro-covasna-livezi-nativity-theotokos",
+      "ro-covasna-izvoru-muresului-annunciation",
+      "ro-covasna-dobarlau-dormition",
+      "ro-covasna-haghig-transfiguration",
+      "ro-covasna-varghis-archangels",
+      "ro-covasna-doboseni-peter-paul",
+      "ro-covasna-valcele-theodore-stratelates",
+      "ro-covasna-targu-secuiesc-pentecost",
+      "ro-covasna-martanus-dormition",
+      "ro-covasna-zagon-peter-paul",
+      "ro-covasna-zagon-archangels",
+      "ro-covasna-zabala-elias",
+      "ro-covasna-ojdula-john-baptist",
+      "ro-covasna-intorsura-vartej-nativity-ioan-iacob",
+      "ro-covasna-intorsura-george-old-church"
+    ],
+    "updates": [
+      "ro-covasna-toplita-nicholas-cathedral",
+      "ro-covasna-toplita-ii",
+      "ro-covasna-toplita-vi",
+      "ro-covasna-calimanel-parish",
+      "ro-covasna-vagani-parish",
+      "ro-covasna-gheorgheni-i",
+      "ro-covasna-tulghes-parish",
+      "ro-covasna-sarmas-parish",
+      "ro-covasna-subcetate-parish",
+      "ro-covasna-intorsura-buzaului-trinity",
+      "ro-covasna-belin-dormition-chapel",
+      "ro-covasna-cristuru-secuiesc-parish"
+    ],
+    "notes": [
+      "The city budget separates Toplița I's Archangels cathedral from the Saint Nicholas church of Toplița II, which Toplița VI also uses. The existing stable Nicholas venue ID now identifies the church with the address in the official county inventory. It is distinct from the historic wooden Archangels church.",
+      "The diocesan and parish newspaper sources place the three Tulgheș parishes in separate communities. The old wooden churches in Poiana Veche and Borsec should not be counted again as current worship sites without evidence of present services.",
+      "The Miercurea-Ciuc II row identifies its parish based on direct diocesan activity. Its active building and dedication still need exact confirmation. The cathedral and Peter, Paul and Andrew episcopal chapel remain separate.",
+      "Vârghiș administers the Doboșeni worship site. The same authority specifically reports the loss of the former churches of Tălișoara, Brăduț and Filia, which are not listed as present venues.",
+      "The old Târgu Secuiesc Dormition church and Cernat metoch require current premises or worship verification. The distinct advertised roadside chapel in Vâlcele lacks a verified owner. The bishop directly reports the present Vîrtej parish in 2026, after its earlier description as a metoch."
+    ]
   }
 }
