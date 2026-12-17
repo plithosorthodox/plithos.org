@@ -795,12 +795,17 @@
   },
   "ax-nigeria": {
     "emails": [
+      "archdiocese@orthodoxnigeria.com",
       "archbishop@orthodoxnigeria.com"
     ],
+    "phones": [
+      "+2347073573681"
+    ],
     "contact_sources": [
+      "https://orthodoxchurchnigeria.org/about-the-orthodox-archdiocese-of-nigeria/contact/",
       "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-nigirias/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16"
   },
   "ax-nubia": {
     "emails": [

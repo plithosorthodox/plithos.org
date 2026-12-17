@@ -11,26 +11,27 @@
   "published_summary": {
     "by_country": {
       "MA": 5,
-      "DZ": 1
+      "DZ": 1,
+      "MR": 1
     },
     "by_parent": {
       "ax-carthage": 2,
       "ma-ru-rabat-resurrection": 2,
-      "ru-north-africa": 2
+      "ru-north-africa": 3
     },
     "by_rank": {
       "Church": 3,
       "Recurring Worship Site": 2,
-      "Chapel": 1
+      "Chapel": 2
     },
-    "total": 6,
+    "total": 7,
     "contact_bodies": 3,
     "email_bodies": 3,
     "phone_bodies": 3,
     "public_email_values": 4,
     "public_phone_values": 3,
     "body_owned_sites": 3,
-    "address_bodies": 6
+    "address_bodies": 7
   },
   "candidates": [
     {
@@ -93,13 +94,13 @@
     {
       "candidate_id": "mr-ax-embassy-worship",
       "country": "MR",
-      "name": "Orthodox worship at the Russian Embassy in Nouakchott",
-      "status": "hold - historical visiting worship without an exact organized body",
-      "reason": "A 2017 official report records a pastoral visit and Divine Liturgy in a temporarily adapted embassy space. It discusses a possible future chapel. The current archdiocesan profile and Moscow roster name no exact current Mauritania body.",
+      "name": "Historical Alexandrian pastoral visit to Mauritania",
+      "status": "audited - historical Alexandrian use of adapted embassy space",
+      "reason": "A 2017 Alexandrian report records the Metropolitan of Carthage celebrating the Divine Liturgy in a temporarily adapted embassy space and discussing a possible future chapel. Moscow records describe the consecration of the current embassy chapel in 2023 and a liturgy there in 2026. The current chapel is published once as mr-ru-nouakchott-embassy-chapel.",
       "sources": [
         "https://www.patriarchateofalexandria.com/resurrection-of-orthodoxy-in-the-islamic-republic-of-mauritania/?lang=en",
         "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-carthage/?lang=en",
-        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
+        "https://exarchate-africa.ru/novosti/osvyashhena-chasovnya-na-territorii-posolstva-rossii-v-mavritanii/"
       ]
     },
     {
@@ -118,7 +119,7 @@
   "official_jurisdiction_audit": [
     {
       "jurisdiction": "Patriarchate of Alexandria, Holy Archdiocese of Carthage",
-      "result": "The current profile establishes territorial responsibility for Morocco, Algeria, and Mauritania. The current Morocco community site identifies the Annunciation church in Casablanca with its address and phone, so that exact body is published. Algeria and Mauritania remain territorial scope or visiting worship without a current exact body.",
+      "result": "The current profile establishes territorial responsibility for Morocco, Algeria, and Mauritania. The Casablanca Annunciation church and Algiers Holy Trinity chapel have current worship evidence. In Nouakchott the Alexandrian record covers historical visiting ministry. The current chapel is independently documented by the Moscow Exarchate.",
       "sources": [
         "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-carthage/?lang=en",
         "https://orthodox.ma/",
@@ -127,11 +128,11 @@
     },
     {
       "jurisdiction": "Moscow Patriarchate, Patriarchal Exarchate of Africa",
-      "result": "The current roster and body site establish the Resurrection church in Rabat and Dormition church in Casablanca with current addresses, contacts, and worship. Algeria and Mauritania are within diocesan scope but absent from the current active-country and exact-body roster.",
+      "result": "The current roster and body site establish the Resurrection church in Rabat and Dormition church in Casablanca with current addresses, contacts, and worship. The Exarchate separately records the consecration of the Russian embassy chapel in Nouakchott in 2023 and worship there in 2026. Mauritania is absent from the roster of countries with an active parish.",
       "sources": [
         "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
-        "https://orthodox.ma/",
-        "https://exarchate-africa.ru/en/news/the-rector-and-parishioners-of-russian-orthodox-church-communities-in-morocco-took-part-in-the-20th-national-conference-of-compatriots/"
+        "https://exarchate-africa.ru/novosti/osvyashhena-chasovnya-na-territorii-posolstva-rossii-v-mavritanii/",
+        "https://exarchate-africa.ru/fr/actualite/liturgie-divine-celebree-dans-la-capitale-de-la-mauritanie/"
       ]
     },
     {

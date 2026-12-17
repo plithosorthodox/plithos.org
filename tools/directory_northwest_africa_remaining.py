@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Current canonical bodies in Morocco and the western Maghreb.
 
-Current sources name three churches and two hosted sites in Morocco and an
-embassy chapel in Algeria. Mauritania and Western Sahara are kept in the
+Current sources name three churches and two hosted sites in Morocco and
+embassy chapels in Algeria and Mauritania. Western Sahara remains in the
 candidate ledger.
 
     python tools/directory_northwest_africa_remaining.py --check
@@ -46,6 +46,17 @@ AX_MAURITANIA = (
     "https://www.patriarchateofalexandria.com/"
     "resurrection-of-orthodoxy-in-the-islamic-republic-of-mauritania/"
     "?lang=en"
+)
+RU_MAURITANIA_CHAPEL = (
+    "https://exarchate-africa.ru/novosti/"
+    "osvyashhena-chasovnya-na-territorii-posolstva-rossii-v-mavritanii/"
+)
+RU_MAURITANIA_LITURGY = (
+    "https://exarchate-africa.ru/fr/actualite/"
+    "liturgie-divine-celebree-dans-la-capitale-de-la-mauritanie/"
+)
+RU_MAURITANIA_ADDRESS = (
+    "https://www.kdmid.ru/docs/mauritania/russian-consular-offices/"
 )
 
 
@@ -166,24 +177,40 @@ ROWS["ax-carthage"].append({'id': 'dz-ax-algiers-holy-trinity-embassy-chapel',
              'https://www.mfa.gr/en/missions/algeria/'],
  'checked': '2026-12-16'})
 
+ROWS["ru-north-africa"].append({
+    "id": "mr-ru-nouakchott-embassy-chapel",
+    "parent": "ru-north-africa",
+    "country": "MR",
+    "kind": "parish",
+    "rank": "Chapel",
+    "name": "Russian Orthodox Chapel at the Russian Embassy in Nouakchott",
+    "local": "Часовня при посольстве России в Нуакшоте",
+    "seat": "Nouakchott",
+    "address": ["Russian Embassy, Rue Mamadou Konate", "Nouakchott, Mauritania"],
+    "sources": [RU_MAURITANIA_CHAPEL, RU_MAURITANIA_LITURGY, RU_MAURITANIA_ADDRESS],
+    "checked": OUTREACH_CHECKED,
+})
+
 ALL_ROWS = [item for rows in ROWS.values() for item in rows]
 ENGLISH_NAMES = {item["id"]: item["name"] for item in ALL_ROWS}
 ENGLISH_SEATS = {item["seat"]: item["seat"] for item in ALL_ROWS}
-EXPECTED = {"ax-carthage": 2, "ru-north-africa": 4}
-EXPECTED_SUMMARY = {'by_country': {'MA': 5, 'DZ': 1},
- 'by_parent': {'ax-carthage': 2, 'ma-ru-rabat-resurrection': 2, 'ru-north-africa': 2},
- 'by_rank': {'Church': 3, 'Recurring Worship Site': 2, 'Chapel': 1},
- 'total': 6,
+EXPECTED = {"ax-carthage": 2, "ru-north-africa": 5}
+EXPECTED_SUMMARY = {'by_country': {'MA': 5, 'DZ': 1, 'MR': 1},
+ 'by_parent': {'ax-carthage': 2, 'ma-ru-rabat-resurrection': 2, 'ru-north-africa': 3},
+ 'by_rank': {'Church': 3, 'Recurring Worship Site': 2, 'Chapel': 2},
+ 'total': 7,
  'contact_bodies': 3,
  'email_bodies': 3,
  'phone_bodies': 3,
  'public_email_values': 4,
  'public_phone_values': 3,
  'body_owned_sites': 3,
- 'address_bodies': 6}
+ 'address_bodies': 7}
 FORBIDDEN = ("\u2013", "\u2014", "\u2018", "\u2019", "\u201c", "\u201d", "\ufffd")
 LIVE_SOURCES = [RU_ROSTER, RU_COMMUNITY, ORTHODOX_MA,
-                ROCOR_DORMITION, AX_CARTHAGE, AX_MAURITANIA]
+                ROCOR_DORMITION, AX_CARTHAGE, AX_MAURITANIA,
+                RU_MAURITANIA_CHAPEL, RU_MAURITANIA_LITURGY,
+                RU_MAURITANIA_ADDRESS]
 
 
 def bounded_https(values, label):
@@ -207,7 +234,10 @@ def clean(source):
     if item.get("country") not in COUNTRIES:
         raise ValueError("%s has an unexpected country" % row_id)
     is_outreach = item.get("parent") == "ma-ru-rabat-resurrection"
-    is_embassy_chapel = row_id == "dz-ax-algiers-holy-trinity-embassy-chapel"
+    is_embassy_chapel = row_id in {
+        "dz-ax-algiers-holy-trinity-embassy-chapel",
+        "mr-ru-nouakchott-embassy-chapel",
+    }
     expected_rank = "Chapel" if is_embassy_chapel else ("Recurring Worship Site" if is_outreach else "Church")
     listed_contact = not (is_outreach or is_embassy_chapel)
     expected_check = CHECKED if listed_contact else OUTREACH_CHECKED
@@ -326,7 +356,8 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("Northwest Africa: five locations in Morocco and one chapel in Algeria")
+    print("Northwest Africa: five locations in Morocco and one chapel each "
+          "in Algeria and Mauritania")
     return 0
 
 

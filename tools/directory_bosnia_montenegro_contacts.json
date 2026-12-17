@@ -1896,11 +1896,16 @@
   "ba-sr-db-monastery-manastirski-skit-blagovijesti-presvete-bogorodice-vagan": {
     "seat": "Vagan, Rudo",
     "sources": [
-      "https://www.mitropolijadabrobosanska.org/manastiri.html",
+      "https://www.mitropolijadabrobosanska.org/2022.html",
       "https://opstinarudo.com/religija/",
-      "https://www.glassrpske.com/cir/novosti/drustvo/crkva-brvnara-u-vaganu-pored-rudog-duhovna-oaza-iz-doba-nemanjica/234531"
+      "https://www.mitropolijadabrobosanska.org/manastiri.html"
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "parent": "ba-sr-db-monastery-manastir-sv-oca-nikolaja-dobrunska-rijeka",
+    "address": [
+      "Vagan, Rudo",
+      "Bosnia and Herzegovina"
+    ]
   },
   "ba-sr-db-olovo-church-municipality": {
     "parent": "ba-sr-db-sokolac-pale-deanery",
@@ -18791,5 +18796,123 @@
   },
   "ba-sr-db-nisici-peter-and-paul": {
     "parent": "ba-sr-db-nisici-church-municipality"
+  },
+  "ba-sr-db-zenica-nativity-theotokos": {
+    "parent": "ba-sr-db-zenica-church-municipality"
+  },
+  "ba-sr-db-travnik-dormition-theotokos": {
+    "parent": "ba-sr-db-travnik-church-municipality"
+  },
+  "ba-sr-db-kakanj-peter-and-paul": {
+    "parent": "ba-sr-db-kakanj-church-municipality"
+  },
+  "ba-sr-db-biljesevo-nativity-saint-john-baptist": {
+    "parent": "ba-sr-db-biljesevo-church-municipality"
+  },
+  "ba-sr-db-busovaca-prophet-elijah": {
+    "parent": "ba-sr-db-busovaca-church-municipality"
+  },
+  "ba-sr-db-zavidovici-saint-sava": {
+    "parent": "ba-sr-db-zavidovici-church-municipality"
+  },
+  "ba-sr-db-cardak-gostovic-saint-nicholas": {
+    "parent": "ba-sr-db-zavidovici-church-municipality"
+  },
+  "ba-sr-db-stog-saint-george": {
+    "parent": "ba-sr-db-stog-church-municipality"
+  },
+  "ba-sr-db-zepce-nativity-theotokos": {
+    "parent": "ba-sr-db-zepce-church-municipality"
+  },
+  "ba-sr-db-cipuljic-bugojno-nativity-theotokos": {
+    "parent": "ba-sr-db-bugojno-church-municipality"
+  },
+  "ba-sr-db-blagaj-kupres-holy-trinity": {
+    "parent": "ba-sr-db-blagaj-kupres-church-municipality"
+  },
+  "ba-sr-db-donji-malovan-saint-prince-lazar": {
+    "parent": "ba-sr-db-blagaj-kupres-church-municipality",
+    "sources": [
+      "https://malovan.net/Cir/TekstNovi/1011/Pocinju-radovi-na-obnovi-nase-Lazarice",
+      "https://www.mitropolijadabrobosanska.org/vijest1265.html",
+      "https://www.mitropolijadabrobosanska.org/vijest3063.html"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-db-ravno-kupres-prophet-elijah": {
+    "parent": "ba-sr-db-ravno-kupres-church-municipality"
+  },
+  "ba-sr-db-turbe-nativity-saint-john-baptist": {
+    "parent": "ba-sr-db-turbe-parish",
+    "address": [
+      "Crkvine, Turbe, Travnik",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/vijest3066.html",
+      "https://www.mitropolijadabrobosanska.org/vijest3296.html",
+      "https://www.mitropolijadabrobosanska.org/travnik.html"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-db-vitovlje-prophet-elijah": {
+    "parent": "ba-sr-db-vitovlje-parish",
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/vijest3086.html",
+      "https://www.mitropolijadabrobosanska.org/travnik.html"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-db-visoko-saint-procopius": {
+    "parent": "ba-sr-db-visoko-church-municipality"
+  },
+  "ba-sr-db-kiseljak-prophet-elijah": {
+    "parent": "ba-sr-db-visoko-church-municipality"
+  },
+  "ba-sr-db-breza-saint-procopius": {
+    "parent": "ba-sr-db-breza-church-municipality"
+  },
+  "ba-sr-db-vares-protection-theotokos": {
+    "parent": "ba-sr-db-vares-church-municipality"
+  },
+  "ba-sr-db-zimca-conception-saint-john-baptist": {
+    "parent": "ba-sr-db-golo-brdo-church-municipality"
+  },
+  "ba-sr-db-monastery-manastir-svete-trojice-ozerkovici": {
+    "site": "https://manastirozerkovici.com/",
+    "address": [
+      "Ozerkovići bb",
+      "71350 Sokolac",
+      "Bosnia and Herzegovina"
+    ],
+    "phones": [
+      "+387 57 485 741"
+    ],
+    "emails": [
+      "manozerkovici@gmail.com"
+    ],
+    "contact_sources": [
+      "https://manastirozerkovici.com/kontakt/",
+      "https://manastirozerkovici.com/"
+    ],
+    "contact_checked": "2026-12-16",
+    "sources": [
+      "https://manastirozerkovici.com/o_manastiru/",
+      "https://www.mitropolijadabrobosanska.org/vijest3097.html",
+      "https://manastirozerkovici.com/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-db-monastery-manastir-sv-velikomucenika-georgija-ravna-romanija": {
+    "address": [
+      "Ravna Romanija near Sokolac",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/vijest3317.html",
+      "https://www.opstinasokolac.net/religija/",
+      "https://www.mitropolijadabrobosanska.org/manastiri.html"
+    ],
+    "checked": "2026-12-16"
   }
 }

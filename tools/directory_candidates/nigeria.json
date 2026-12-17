@@ -5,11 +5,11 @@
   "method": "Current official Archdiocese of Nigeria, Patriarchate of Alexandria, and Moscow African Exarchate records were reconciled. Exact named current bodies are published under their own current official structures. Aggregate counts, unnamed communities, an ambiguous school listing, older identities without a current roster match, and groups still awaiting canonical reception remain held.",
   "published_summary": {
     "ax-nigeria": 56,
-    "ru-north-africa": 11,
+    "ru-north-africa": 14,
     "alexandrian_named_communities": 56,
-    "russian_named_parishes": 10,
+    "russian_named_parishes": 13,
     "russian_named_deaneries": 1,
-    "total": 67
+    "total": 70
   },
   "candidates": [
     {
@@ -28,8 +28,8 @@
       "parent": "ru-north-africa",
       "country": "NG",
       "name": "Six current Moscow parishes not reconciled to exact current identities",
-      "status": "hold until exact current first-party identities are published",
-      "reason": "The live North African Diocese roster reports 16 Nigeria parishes. Ten can be tied to exact current 2025 or 2026 official records. The remaining six are preserved as an aggregate rather than inferred from older reports.",
+      "status": "hold the remaining aggregate without named current matches",
+      "reason": "The roster reports 16 parishes. Thirteen names have been verified independently, including Katsina-Ala after that roster count. The count and its synchronization with the roster remain open.",
       "sources": [
         "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
         "https://exarchate-africa.ru/en/news/priest-george-maximov-traveled-to-nigeria/"
@@ -51,8 +51,8 @@
       "parent": "ru-north-africa",
       "country": "NG",
       "name": "Parish of the Protection of the Most Holy Theotokos in Atan",
-      "status": "hold until reconciled to the current 16-parish roster",
-      "reason": "The parish is exactly named in official 2023 records, but no current 2025 or 2026 first-party record reviewed ties it to the live 16-parish total.",
+      "status": "published following verification of worship at the named parish",
+      "reason": "See the December 2026 follow-up for direct exarchate reports and location evidence.",
       "sources": [
         "https://exarchate-africa.ru/en/news/divine-liturgies-at-nigerian-parishes-of-the-protection-of-the-mother-of-god-and-of-st-leonid-celebrated-on-pentecost/",
         "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
@@ -63,8 +63,8 @@
       "parent": "ru-north-africa",
       "country": "NG",
       "name": "Church of the Holy Apostle Andrew the First-Called in Emevor",
-      "status": "hold until reconciled to the current 16-parish roster",
-      "reason": "The official source records the first Liturgy for the local community in 2023. No current first-party roster entry reviewed identifies it among the present 16 parishes.",
+      "status": "published following verification of worship at the named parish",
+      "reason": "See the December 2026 follow-up for direct exarchate reports and location evidence.",
       "sources": [
         "https://exarchate-africa.ru/en/news/first-liturgy-celebrated-in-emevor-nigeria/",
         "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
@@ -138,5 +138,51 @@
         "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
       ]
     }
-  ]
+  ],
+  "december_2026_current_sites_and_contacts": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "review": [
+      {
+        "row_id": "ng-ru-six-aggregate-only-parishes",
+        "reason": "Emevor and Atan now have exact first-party 2025 or 2026 confirmation and can leave the hold ledger. Katsina-Ala first liturgy occurred after the prior November 15 review. The live diocesan count still says sixteen and does not identify individually when it counted Katsina-Ala. Do not state a new exact residual number without a synchronized roster.",
+        "sources": [
+          "https://exarchate-africa.ru/dioceses_cat/severo-afrikanskaya-eparhiya/",
+          "https://exarchate-africa.ru/novosti/v-svetluyu-pyatniczu-mitropolit-konstantin-sovershil-liturgiyu-v-pokrovskom-hrame-v-nigerii/",
+          "https://exarchate-africa.ru/novosti/sovershena-pervaya-liturgiya-na-novom-prihode-v-chest-svyatitelya-nikolaya-v-nigerijskom-okruge-kaczina-ala/"
+        ]
+      },
+      {
+        "row_id": "ng-ru-national-deanery",
+        "reason": "The Russian roster groups public dean email under the Abuja parish and names the same priest as dean. Use email on the Abuja parish row. No evidence of a separately accessible Nigeria deanery office site, direct telephone or separate mailbox; no national deanery street address inferred.",
+        "sources": [
+          "https://exarchate-africa.ru/dioceses_cat/severo-afrikanskaya-eparhiya/"
+        ]
+      },
+      {
+        "row_id": "ng-ru-atan-protection",
+        "reason": "The Exarchate documents the Exarch and named rector celebrating Divine Liturgy in the dedicated Atan church in April 2025. The address source identifies the same dedication and North African Diocese. Its displayed email belongs to a different retired Greek Orthodox priest per the Denver metropolis clergy directory and is intentionally excluded. The Ojo, Lagos community mentioned in DECR in September 2024 is not this church.",
+        "sources": [
+          "https://exarchate-africa.ru/novosti/v-svetluyu-pyatniczu-mitropolit-konstantin-sovershil-liturgiyu-v-pokrovskom-hrame-v-nigerii/",
+          "https://nigeria-streets.openalfa.com/erinle_ado-odo-ota/religion",
+          "https://www.denver.goarch.org/clergy-directory"
+        ]
+      },
+      {
+        "row_id": "ng-ru-noor-agaave-unnamed-communities",
+        "reason": "Official September 2026 wells report calls the two sites communities without dedications, local offices or exact worship places. Noor also has an existing distinct Alexandrian Holy Cross body. Keep research hold.",
+        "sources": [
+          "https://exarchate-africa.ru/novosti/probureny-shest-novyh-skvazhin-na-prihodah-patriarshego-ekzarhata-afriki-v-nigerii/",
+          "https://orthodoxchurchnigeria.org/the-orthodox-archdiocese-of-nigeria-overview/clergy-communities/"
+        ]
+      },
+      {
+        "row_id": "ng-ax-karmem-ikyura-ya-emmanuel-school",
+        "reason": "Official roster identifies a nursery and primary school. No separate chapel or worship schedule identified. Keep hold.",
+        "sources": [
+          "https://orthodoxchurchnigeria.org/the-orthodox-archdiocese-of-nigeria-overview/clergy-communities/"
+        ]
+      }
+    ]
+  }
 }

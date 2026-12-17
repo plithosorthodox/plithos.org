@@ -43,7 +43,8 @@
     "ge-mtskheta-tbilisi": 51,
     "ge-batumi": 29,
     "ge-skhalta": 8,
-    "ge-chqondidi": 26
+    "ge-chqondidi": 26,
+    "ge-tsageri": 21
   },
   "candidates": [
     {
@@ -5100,5 +5101,117 @@
       "https://mzk.ge/ge/news/90311-noriodan-sujunis-tsminda-giorgis-dedata-monastramde-msvleloba-gaimarta.html",
       "https://mematiane.ge/church.php?id=1398"
     ]
+  },
+  "tsageri_lentekhi_first_and_second": {
+    "evidence": [
+      {
+        "checked": "2026-12-16",
+        "scope": "Tsageri and Lentekhi Eparchy, first packet",
+        "authority": [
+          "https://patriarchate.ge/eparchs/23",
+          "https://sazu.ge/posts/post/3110"
+        ],
+        "covered": [
+          "ge-tsageri-tsageri-dormition-cathedral",
+          "ge-tsageri-tsageri-saint-maximus-monastery",
+          "ge-tsageri-lentekhi-david-builder-cathedral",
+          "ge-tsageri-faqi-dormition",
+          "ge-tsageri-saqdari-saint-george",
+          "ge-tsageri-sasashi-nativity-theotokos",
+          "ge-tsageri-lailashi-saint-george",
+          "ge-tsageri-gagulechi-anchiskhati",
+          "ge-tsageri-zeda-lukhvano-shturi-archangels",
+          "ge-tsageri-tskheti-saint-george",
+          "ge-tsageri-opitara-saint-george",
+          "ge-tsageri-chkumi-lomisi-saint-george-monastery",
+          "ge-tsageri-qulbaki-holy-trinity",
+          "ge-tsageri-chalistavi-saint-nicholas",
+          "ge-tsageri-tvibi-theotokos-lamaria",
+          "ge-tsageri-mutsdi-archangels",
+          "ge-tsageri-khopuri-saint-george"
+        ],
+        "notes": [
+          "No child shard for ge-tsageri at comparison. The eparchy's direct office telephone and address were already published. No new independent church role phone, email, or working own website found in this set.",
+          "Tsageri Cathedral is at 2 Tavisuplebis Street in the official register. The eparchy office is separately identified at 63 Rustavelis Street. Its phone and address are not copied to the Cathedral.",
+          "Most village listings have reports of actual summer or autumn 2026 episcopal services. Chalistavi is named with date, rector's bishop and an intended liturgy in the 2026 eparchy schedule rather than a venue directory alone.",
+          "Contemporary reporting identifies the acting rector of Faqi, Saqdari, Sasashi and Lailashi. Official award recognition encompasses the two separately governed eparchies sharing Metropolitan Stephen.",
+          "Archangels Church in Mutsdi has a documented 11 August 2026 prayer service. The report contracts the village name to მწდი. Regional tourism and the state register identify the village and church as მუწდი, distinct from other Choluri village archangels churches.",
+          "For Zeda Lukhvano, the 29 September Divine Liturgy was at the named Shturi Archangels Church. The bishop also visited a separately worded church under construction on 30 September. No second entry was made.",
+          "Khopuri has identified actual 2026 service and a national environmental authority's exact public site in the cemetery at the confluence."
+        ],
+        "hold": [
+          {
+            "name": "Church of Saints David and Constantine in Aghvi",
+            "url": "https://mzk.ge/ge/news/90664-tsagerisa-da-lentekhis-eparkiis-dalotsvis-meekvse-kvira",
+            "reason": "Recent service precise by name, but the municipal name also covers three villages and exact village requires confirmation before address."
+          },
+          {
+            "name": "Holy Archangels in Zaragula",
+            "url": "https://mzk.ge/ge/news/90864-grdzeldeba-tsagerisa-da-lentekhis-eparkiis-dalotsva",
+            "reason": "2026 Divine Liturgy in village confirmed. Full dedication comes from an older registrar naming Zaraguli, so determine whether there is only one active church."
+          },
+          {
+            "name": "Nativity of the Mother of God Monastery in Lasuriashi",
+            "url": "https://karibche.ge/eklesia/tadzrebi-da-monastrebi/2079-ghmerthmac-qnas-rom-es-tadzari-yofiliyos-satsindari-shinagani-tadzris-aghshenebisa-da-gabrtsyinebisa.html",
+            "reason": "Monastery church is documented. Older sources alternate men's and women's communities, so determine current classification and whether one or two active sites."
+          },
+          {
+            "name": "Lower Lukhvano, Lajana and Ghushi",
+            "reason": "Village meeting or former church prayer report without confirmation of an active regular worship building."
+          }
+        ]
+      },
+      {
+        "checked": "2026-12-16",
+        "scope": "Tsageri and Lentekhi second packet",
+        "authority": [
+          "https://patriarchate.ge/eparchs/23"
+        ],
+        "covered": [
+          "ge-tsageri-lentekhi-saint-george",
+          "ge-tsageri-khvamli-saint-george",
+          "ge-tsageri-lasuriashi-nativity-theotokos-monastery",
+          "ge-tsageri-agvhi-saints-david-constantine",
+          "ge-tsageri-kheledi-saint-tamar-convent"
+        ],
+        "notes": [
+          "Lentekhi's separate Saint George worship location at the eparchial residence is named in the nationwide 2024 and 2025 schedules and its 2000 consecration and weekly liturgy are independently documented.",
+          "Khvamli is an established recurring episcopal liturgy associated with an annual observance; 2024 and 2025 reports and Tsageri Municipality attest it. The geographical service location is recorded as Mount Khvamli without a municipality because references differ on the jurisdictional side of the summit. The eparchial parent is confirmed by the actual liturgy.",
+          "Lasuriashi monastery received a 1 October 2026 episcopal Divine Liturgy. The authority names the site as a monastery while the older records vary on the community's sex, so use the published general institutional title and one venue.",
+          "Saints David and Constantine Church is uniquely identified in the September 2026 eparchy itinerary. The source says Aghvi and town records recognize three Aghvi villages. Set the seat to the supported Aghvi only, leave the address unset.",
+          "Kheledi's 2017 canonical foundation and appointment by Bishop Stephen, location and institution were confirmed. The local government archive also indexes a recurring feast day liturgy by the bishop, but the live municipality domain is suspended and the inaccessible URL has been omitted from the public citations.",
+          "No new direct phone, email, or independent institutional website was found."
+        ],
+        "hold": [
+          {
+            "name": "Zaragula church",
+            "reason": "2026 bishop liturgy in the village is verified. Heritage and ecclesial sources list different dedications, and current notice leaves actual venue unnamed.",
+            "url": "https://mzk.ge/ge/news/90864-grdzeldeba-tsagerisa-da-lentekhis-eparkiis-dalotsva"
+          },
+          {
+            "name": "Saint Luke at Latpari Ridge",
+            "reason": "2018 consecration and current location confirmed. Both eparchies publicly say precise jurisdiction depends on an administrative demarcation. Seek updated decision before assigning.",
+            "url": "https://www.radioatinati.ge/regioni/article/80234-eklesia-zemo-da-qvemo-svanethebs-shoris-mitsis-garshemo-davis-mogvarebas-ithkhovs.html"
+          },
+          {
+            "name": "Church of the Thirteen Assyrian Fathers at Zagaro Pass",
+            "reason": "Venue exists and sits on Lower Svaneti side but no adequate direct canonical assignment or current services yet.",
+            "url": "https://locvani.ge/tadzrebi/sia/l"
+          },
+          {
+            "name": "Ascension church in Lentekhi",
+            "reason": "Existing site and visitor access confirmed. No independently corroborated current church service or appointment.",
+            "url": "https://madloba.info/ka/lentekhi/kuda-poiti/tserkov-vozneseniia-spasitelia-v-lentekhi/"
+          },
+          {
+            "name": "Saint David the Builder Cathedral in Lentekhi",
+            "reason": "Two archived municipal reports identify the cathedral and performed liturgies. Current root and www municipal URLs return an account suspended landing page. Hold previous first-packet row if publication requires live clickable proof.",
+            "url": "https://lentekhi.gov.ge/%E1%83%93%E1%83%90%E1%83%95%E1%83%98%E1%83%97%E1%83%9D%E1%83%91%E1%83%90/"
+          }
+        ]
+      }
+    ],
+    "held_id": "ge-tsageri-lentekhi-david-builder-cathedral",
+    "held_reason": "The municipality account was suspended on recheck. The municipal and cadastral records establish the historic church. Fresh worship evidence for this cathedral is still needed."
   }
 }

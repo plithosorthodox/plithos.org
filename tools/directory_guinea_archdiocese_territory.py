@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Current canonical bodies in the Guinea archdiocesan territory.
 
-Current direct mission reporting establishes three exact worship bodies in
-Sierra Leone. The other six countries remain territorial scope or visiting
-services without an exact current named body.
+Current direct church reporting establishes three worship bodies in Sierra
+Leone and a hosted Orthodox worship site in Conakry. Other countries remain
+territorial scope or visiting services.
 
     python tools/directory_guinea_archdiocese_territory.py --check
     python tools/directory_guinea_archdiocese_territory.py --check --check-live
@@ -21,6 +21,7 @@ from pathlib import Path
 
 
 CHECKED = "2026-11-28"
+CONAKRY_CHECKED = "2026-12-16"
 ROOT = Path(__file__).resolve().parent.parent
 LEDGER = (
     ROOT / "tools" / "directory_candidates" /
@@ -38,6 +39,15 @@ SIERRA_CURRENT = (
 P4K_MISSION = "https://www.paradise4kids.org/reverend-themis-orthodox-mission"
 P4K_ABOUT = "https://www.paradise4kids.org/about-us"
 P4K_CONTACT = "https://www.paradise4kids.org/contact"
+CONAKRY_WORSHIP = (
+    "https://exarchate-africa.ru/novosti/soversheny-bogosluzheniya-v-stenah-"
+    "russkih-domov-czentra-narodnoj-diplomatii-v-mozambike-i-gvinee/"
+)
+CONAKRY_VISIT = (
+    "https://exarchate-africa.ru/novosti/v-gvinee-otkrylas-fotovystavka-mir-"
+    "russkogo-pravoslaviya-i-proshla-prezentacziya-pravoslavnogo-izdaniya-"
+    "evangeliya-na-franczuzskom/"
+)
 
 
 def row(row_id, rank, name, local, seat, address, dedication):
@@ -91,23 +101,41 @@ ROWS = {
             "The Annunciation of the Theotokos",
         ),
     ],
+    "ru-north-africa": [
+        {
+            "id": "gn-ru-conakry-russian-house",
+            "parent": "ru-north-africa",
+            "kind": "parish",
+            "rank": "Recurring Worship Site",
+            "name": "Orthodox Worship at the Russian House in Conakry",
+            "local": "Maison russe de Conakry (offices orthodoxes)",
+            "seat": "Conakry",
+            "country": "GN",
+            "address": [
+                "Maison russe du Centre de diplomatie publique",
+                "Conakry, Guinea",
+            ],
+            "checked": CONAKRY_CHECKED,
+            "sources": [CONAKRY_WORSHIP, CONAKRY_VISIT],
+        },
+    ],
 }
 
 ALL_ROWS = [item for rows in ROWS.values() for item in rows]
 ENGLISH_NAMES = {item["id"]: item["name"] for item in ALL_ROWS}
 ENGLISH_SEATS = {item["seat"]: item["seat"] for item in ALL_ROWS}
-EXPECTED = {"ax-guinea": 3}
+EXPECTED = {"ax-guinea": 3, "ru-north-africa": 1}
 EXPECTED_SUMMARY = {
-    "by_country": {"SL": 3},
-    "by_parent": {"ax-guinea": 3},
-    "total": 3,
+    "by_country": {"GN": 1, "SL": 3},
+    "by_parent": {"ax-guinea": 3, "ru-north-africa": 1},
+    "total": 4,
     "contact_bodies": 3,
     "email_bodies": 3,
     "phone_bodies": 3,
     "public_email_values": 6,
     "public_phone_values": 6,
     "body_owned_sites": 0,
-    "address_bodies": 3,
+    "address_bodies": 4,
 }
 ALLOWED_RANKS = {"Cathedral", "Church", "Recurring Worship Site"}
 FORBIDDEN = ("\u2013", "\u2014", "\u2018", "\u2019", "\u201c", "\u201d", "\ufffd")
@@ -129,7 +157,8 @@ def clean(source):
     item = {key: value for key, value in source.items()
             if value not in (None, "", [])}
     row_id = item.get("id")
-    if item.get("checked") != CHECKED:
+    is_conakry_host = row_id == "gn-ru-conakry-russian-house"
+    if item.get("checked") != (CONAKRY_CHECKED if is_conakry_host else CHECKED):
         raise ValueError("%s has the wrong checked date" % row_id)
     if not row_id or not re.fullmatch(r"[a-z0-9-]+", row_id):
         raise ValueError("%s is not a stable ASCII id" % row_id)
@@ -137,21 +166,28 @@ def clean(source):
         raise ValueError("%s has an unexpected country" % row_id)
     if item.get("kind") != "parish" or item.get("rank") not in ALLOWED_RANKS:
         raise ValueError("%s has an unsupported type" % row_id)
-    for key in ("name", "local", "seat", "dedication"):
+    for key in ("name", "local", "seat"):
         if not item.get(key):
             raise ValueError("%s lacks %s" % (row_id, key))
+    if not is_conakry_host and not item.get("dedication"):
+        raise ValueError("%s lacks dedication" % row_id)
     item["sources"] = bounded_https(item.get("sources"), row_id)
     item["cite"] = list(item["sources"])
-    for key in ("address", "emails", "phones"):
+    required_lists = ("address",) if is_conakry_host else ("address", "emails", "phones")
+    for key in required_lists:
         if (not isinstance(item.get(key), list) or
                 not item[key] or
                 not all(isinstance(value, str) and value.strip()
                         for value in item[key])):
             raise ValueError("%s has invalid %s" % (row_id, key))
-    if item.get("contact_checked") != CHECKED:
-        raise ValueError("%s lacks a current contact check" % row_id)
-    item["contact_sources"] = bounded_https(
-        item.get("contact_sources"), "%s contact" % row_id)
+    if is_conakry_host:
+        if any(item.get(field) for field in ("site", "emails", "phones", "contact_sources")):
+            raise ValueError("%s has a hosted venue contact without church evidence" % row_id)
+    else:
+        if item.get("contact_checked") != CHECKED:
+            raise ValueError("%s lacks a current contact check" % row_id)
+        item["contact_sources"] = bounded_https(
+            item.get("contact_sources"), "%s contact" % row_id)
     rendered = json.dumps(item, ensure_ascii=False)
     if any(mark in rendered for mark in FORBIDDEN):
         raise ValueError("%s carries forbidden punctuation" % row_id)
@@ -227,7 +263,7 @@ def build():
     if observed != EXPECTED_SUMMARY:
         raise ValueError("summary mismatch: %s" % observed)
     ledger = json.loads(LEDGER.read_text(encoding="utf-8"))
-    if (ledger.get("v") != 1 or ledger.get("checked") != CHECKED or
+    if (ledger.get("v") != 1 or ledger.get("checked") != CONAKRY_CHECKED or
             set(ledger.get("countries") or []) != COUNTRIES):
         raise ValueError("candidate ledger header is stale")
     if ledger.get("published_summary") != EXPECTED_SUMMARY:
@@ -272,6 +308,7 @@ def check_live():
         "https://exarchate-africa.ru/en/news/on-the-second-sunday-of-easter-"
         "metropolitan-constantine-celebrates-the-divine-liturgy-in-senegal-"
         "for-the-first-time/": "Russian Embassy in Dakar",
+        CONAKRY_WORSHIP: "появилось место для молитвенного общения",
     }
     for url, marker in probes.items():
         try:
@@ -299,8 +336,9 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("Guinea archdiocesan territory: 3 current bodies in Sierra Leone; "
-          "Cape Verde, Gambia, Guinea, Guinea-Bissau, Liberia, and Senegal "
+    print("Guinea archdiocesan territory: 3 current bodies in Sierra Leone "
+          "and 1 hosted worship site in Guinea; "
+          "Cape Verde, Gambia, Guinea-Bissau, Liberia, and Senegal "
           "audited without an exact current named body")
     if args.check_live:
         print("Guinea territory live checks passed: %d current sources" % live)

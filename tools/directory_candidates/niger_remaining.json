@@ -1,29 +1,35 @@
 {
   "v": 1,
   "country": "NE",
-  "checked": "2026-11-28",
+  "checked": "2026-12-16",
   "method": "Current official patriarchal, exarchal, and competent regional sources controlled publication. Search engines and maps were used only to discover competent first-party sources. Territorial responsibility and country names in a scope list were not converted into an invented parish or community.",
   "published_summary": {
-    "by_country": {},
-    "by_parent": {},
-    "total": 0,
+    "by_country": {
+      "NE": 1
+    },
+    "by_parent": {
+      "ru-north-africa": 1
+    },
+    "total": 1,
     "contact_bodies": 0,
     "email_bodies": 0,
     "phone_bodies": 0,
     "public_email_values": 0,
     "public_phone_values": 0,
     "body_owned_sites": 0,
-    "address_bodies": 0
+    "address_bodies": 1
   },
   "candidates": [
     {
       "candidate_id": "ne-ru-territorial-scope",
       "country": "NE",
       "name": "Niger within the Diocese of Northern Africa",
-      "status": "audited - no exact current separately named worship body",
-      "reason": "The current diocesan page includes Niger in territorial responsibility. Its current active-parish summary names ten countries and excludes Niger, and its country-by-country roster gives no Niger parish, chapel, monastery, mission station, or organized community.",
+      "status": "audited - hosted site established separately from territorial scope",
+      "reason": "The current diocesan page includes Niger in territorial responsibility without naming a parish. Separate church reports establish worship at the Russian House in Niamey during visits in January, April, and September 2026. The hosted site is recorded once as ne-ru-niamey-russian-house.",
       "sources": [
-        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
+        "https://patriarchia.ru/article/119271",
+        "https://exarchate-africa.ru/en/news/the-dean-of-the-west-african-ecclesiastical-district-visited-niger/"
       ]
     },
     {
@@ -41,9 +47,11 @@
   "official_jurisdiction_audit": [
     {
       "jurisdiction": "Moscow Patriarchate, Diocese of Northern Africa",
-      "result": "Niger is current territorial scope but not one of the ten countries in which the current roster reports active parishes. No exact Niger body appears in the detailed roster.",
+      "result": "Niger is within the diocesan territory and has no parish listed in the current diocesan roster. First-party April and September reports document worship at the Russian House. The host identifies its location as Koira Kano.",
       "sources": [
-        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
+        "https://exarchate-africa.ru/fotoalbomy/pashalnoe-bogosluzhenie-soversheno-v-stenah-russkogo-doma-v-stolicze-nigera/",
+        "https://exarchate-africa.ru/en/news/the-dean-of-the-west-african-ecclesiastical-district-visited-niger/",
+        "https://rutube.ru/channel/79548305/"
       ]
     },
     {

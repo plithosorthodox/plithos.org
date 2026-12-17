@@ -912,5 +912,34 @@
       "The active Baia II chapel is recorded independently from the new parish church, still listed as construction in the 2024 grants.",
       "The diocesan directory is evidence of canonical assignment. Its old named mobile contacts are omitted unless separately confirmed as current."
     ]
+  },
+  "tulcea_current_contact_and_monastery_chapels": {
+    "checked": "2026-12-16",
+    "verified_contact_ids": [
+      "ro-tulcea-tulcea-nicholas-cathedral",
+      "ro-tulcea-tulcea-greek-annunciation",
+      "ro-tulcea-tulcea-trinity-iachint",
+      "ro-tulcea-tulcea-ascension-eternitatea",
+      "ro-tulcea-niculitel-athanasius",
+      "ro-tulcea-niculitel-i-parascheva",
+      "ro-tulcea-tulcea-three-hierarchs",
+      "ro-tulcea-tulcea-entry-theotokos",
+      "ro-tulcea-tulcea-elijah",
+      "ro-tulcea-peceneaga-archangels",
+      "ro-tulcea-sulina-nicholas-alexander-cathedral",
+      "ro-tulcea-ciucurova-protection",
+      "ro-tulcea-atmagea-nicholas"
+    ],
+    "new_worship_sites": [
+      "ro-tulcea-saon-protection-church",
+      "ro-tulcea-celic-dere-healing-spring-chapel",
+      "ro-tulcea-celic-dere-protection-winter-chapel",
+      "ro-tulcea-halmyris-montanus-maxima-chapel"
+    ],
+    "notes": [
+      "The November 2026 service marks reopening of the Annunciation Church. The municipality lists the established historic street name as Bunavestire, which replaces Gheorghe Doja in the listing.",
+      "A mobile is listed as a church contact where the diocesan guide and a newer named role agree, or when the congregation publishes it directly.",
+      "Physical worship areas at Celic Dere, Saon, and Halmyris have distinct dedications. Their locations within each monastery are recorded by the cited sources."
+    ]
   }
 }

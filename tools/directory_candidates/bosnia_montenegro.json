@@ -10233,5 +10233,324 @@
         }
       ]
     }
+  ],
+  "dabar_central_bosnia_kupres_and_monasteries": [
+    {
+      "v": 1,
+      "checked": "2026-12-16",
+      "branch": "Travnik-Zenica Deanery, Metropolitanate of Dabar-Bosna",
+      "regional_new_rows": 17,
+      "church_municipalities_in_this_packet": 14,
+      "institutional_rows": [
+        {
+          "id": "ba-sr-db-zenica-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/zenica.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3207.html"
+          ],
+          "children": [
+            "ba-sr-db-zenica-nativity-theotokos"
+          ]
+        },
+        {
+          "id": "ba-sr-db-travnik-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/travnik.html",
+            "https://www.sbk-ksb.gov.ba/media/documents/novine%202-26.pdf#page=60"
+          ],
+          "children": [
+            "ba-sr-db-travnik-dormition-theotokos"
+          ]
+        },
+        {
+          "id": "ba-sr-db-kakanj-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/kakanj.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3151.html",
+            "https://www.mitropolijadabrobosanska.org/2021.html"
+          ],
+          "children": [
+            "ba-sr-db-kakanj-peter-and-paul"
+          ]
+        },
+        {
+          "id": "ba-sr-db-biljesevo-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/biljesevo.html",
+            "https://katera.news/godisnjica-paljenja-crkve-svetog-jovana-krstitelja-u-biljesevu"
+          ],
+          "children": [
+            "ba-sr-db-biljesevo-nativity-saint-john-baptist"
+          ]
+        },
+        {
+          "id": "ba-sr-db-busovaca-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/busovaca.html",
+            "https://www.mitropolijadabrobosanska.org/2023.html"
+          ],
+          "children": [
+            "ba-sr-db-busovaca-prophet-elijah"
+          ]
+        },
+        {
+          "id": "ba-sr-db-zavidovici-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/zavidovici.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3112.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3207.html"
+          ],
+          "children": [
+            "ba-sr-db-zavidovici-saint-sava",
+            "ba-sr-db-cardak-gostovic-saint-nicholas"
+          ]
+        },
+        {
+          "id": "ba-sr-db-stog-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/stog.html",
+            "https://www.mitropolijadabrobosanska.org/hramovi.html"
+          ],
+          "children": [
+            "ba-sr-db-stog-saint-george"
+          ]
+        },
+        {
+          "id": "ba-sr-db-zepce-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/zepce.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3189.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3127.html"
+          ],
+          "children": [
+            "ba-sr-db-zepce-nativity-theotokos"
+          ]
+        },
+        {
+          "id": "ba-sr-db-bugojno-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/bugojno.html",
+            "https://www.mitropolijadabrobosanska.org/vijest1227.html",
+            "https://www.srna.rs/novost/1414371/paroh-djuric%3A-u-toku-pokusaj-otimanja-crkvenog-zemljista-u-centru-grada"
+          ],
+          "children": [
+            "ba-sr-db-cipuljic-bugojno-nativity-theotokos"
+          ]
+        },
+        {
+          "id": "ba-sr-db-blagaj-kupres-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/blagaj.html",
+            "https://www.mitropolijadabrobosanska.org/vijest1265.html",
+            "https://malovan.net/Cir/TekstNovi/1011/Pocinju-radovi-na-obnovi-nase-Lazarice"
+          ],
+          "children": [
+            "ba-sr-db-blagaj-kupres-holy-trinity",
+            "ba-sr-db-donji-malovan-saint-prince-lazar"
+          ]
+        },
+        {
+          "id": "ba-sr-db-donje-vukovsko-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/donjevukovsko.html",
+            "https://www.sluzbenenovine.ba/page/PdfDownload?BrojIzdanja=2&GodinaIzdanja=2026&NivoIzdavanja_FK=1#page=45",
+            "https://ssr.org.rs/u-donjem-vukovskom-svecano-proslavljen-tradicionalni-svetopantelindanski-sabor/"
+          ],
+          "children": []
+        },
+        {
+          "id": "ba-sr-db-ravno-kupres-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/ravno.html",
+            "https://www.mitropolijadabrobosanska.org/vijest182.html",
+            "https://www.mitropolijadabrobosanska.org/2020.html"
+          ],
+          "children": [
+            "ba-sr-db-ravno-kupres-prophet-elijah"
+          ]
+        },
+        {
+          "id": "ba-sr-db-turbe-church-municipality",
+          "sources": [
+            "https://osvukloznica.edu.rs/wp-content/uploads/2021/02/%D0%93%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA%20%D0%A1%D0%9F%D0%A6%20%D1%98%D0%B0%D0%BD%D1%83%D0%B0%D1%80%202021.%20%D0%9F%D0%9E%D0%A1%D0%9B%D0%95%D0%94%D0%8A%D0%95.pdf#page=6",
+            "https://www.mitropolijadabrobosanska.org/vijest3066.html"
+          ],
+          "children": [
+            "ba-sr-db-turbe-parish"
+          ],
+          "decision": "The Serbian Orthodox Church Gazette records decision 490/20 establishing this independent Church Municipality in the Travnik-Zenica Deanery."
+        },
+        {
+          "id": "ba-sr-db-vitovlje-church-municipality",
+          "sources": [
+            "https://osvukloznica.edu.rs/wp-content/uploads/2021/02/%D0%93%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA%20%D0%A1%D0%9F%D0%A6%20%D1%98%D0%B0%D0%BD%D1%83%D0%B0%D1%80%202021.%20%D0%9F%D0%9E%D0%A1%D0%9B%D0%95%D0%94%D0%8A%D0%95.pdf#page=6",
+            "https://www.mitropolijadabrobosanska.org/vijest3086.html"
+          ],
+          "children": [
+            "ba-sr-db-vitovlje-parish"
+          ],
+          "decision": "The Serbian Orthodox Church Gazette records decision 489/20 establishing this independent Church Municipality in the Travnik-Zenica Deanery."
+        }
+      ],
+      "venues": [
+        {
+          "id": "ba-sr-db-donje-vukovsko-annunciation",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/donjevukovsko.html",
+            "https://ssr.org.rs/u-donjem-vukovskom-svecano-proslavljen-tradicionalni-svetopantelindanski-sabor/",
+            "https://www.sluzbenenovine.ba/page/PdfDownload?BrojIzdanja=2&GodinaIzdanja=2026&NivoIzdavanja_FK=1#page=45"
+          ],
+          "finding": "The Metropolitanate names the worship building, August 2026 local reporting documents liturgy inside, and January 2026 official state notice independently records the local church body and restoration. The government's Novo Selo postal address for the institutional recipient is separate from the physical site in Donje Vukovsko."
+        }
+      ],
+      "administrative_notes": [
+        "The 2020 decisions published in the January 2021 Serbian Orthodox Church Gazette established the independent Church Municipalities of Vitovlje and Turbe. Both parishes retain their own identity and physical church as confirmed in 2025 and 2026 Metropolitanate notices.",
+        "Kakanj church municipality is named on the roster. The parish also appears in the Metropolitanate's latest news as Dobrinja (Kakanj), unrelated to Dobrinja in East Sarajevo.",
+        "The newest Donji Malovan notice specifically identifies its currently responsible church municipality as Blagaj and its parish priest as Marko Đurić. This is more specific and recent than the historic Ravno roster, which assigned the old pre-rebuilding church to Ravno. Keep the Ravno town church tied to that body.",
+        "The legal and ecclesiastical distinctions between Donje Vukovsko and Blagaj remain even when their priest is shared."
+      ],
+      "held": [
+        {
+          "candidate": "+387 32 554 974 and spcokakanj@gmail.com for Kakanj; crkvabugojno@gmail.com for Bugojno",
+          "reason": "Public third-party listings associate these with the named churches. No Church-authored public listing found for these exact channels, so they were not written as verified contacts.",
+          "sources": [
+            "https://www.poslovni-adresar.ba/srpska-pravoslavna-crkva-kakanj.html",
+            "https://azbyka.org/palomnik/%D0%91%D0%BE%D1%81%D0%BD%D0%B8%D1%8F_%D0%B8_%D0%93%D0%B5%D1%80%D1%86%D0%B5%D0%B3%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0_%28%D1%85%D1%80%D0%B0%D0%BC%D1%8B%29"
+          ]
+        }
+      ]
+    },
+    {
+      "v": 1,
+      "checked": "2026-12-16",
+      "branch": "Sokolac-Pale Deanery candidate parents as represented in current directory",
+      "authority": [
+        {
+          "id": "ba-sr-db-visoko-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/visoko.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3307.html"
+          ],
+          "children": [
+            "ba-sr-db-visoko-saint-procopius",
+            "ba-sr-db-kiseljak-prophet-elijah"
+          ]
+        },
+        {
+          "id": "ba-sr-db-breza-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/breza.html",
+            "https://www.mitropolijadabrobosanska.org/hramovi.html"
+          ],
+          "children": [
+            "ba-sr-db-breza-saint-procopius"
+          ]
+        },
+        {
+          "id": "ba-sr-db-vares-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vares.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3143.html"
+          ],
+          "children": [
+            "ba-sr-db-vares-protection-theotokos"
+          ]
+        },
+        {
+          "id": "ba-sr-db-golo-brdo-church-municipality",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/golobrdo.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3135.html"
+          ],
+          "children": [
+            "ba-sr-db-zimca-conception-saint-john-baptist"
+          ]
+        }
+      ],
+      "venue": {
+        "id": "ba-sr-db-visoko-saint-basil-orthodox-cemetery",
+        "sources": [
+          "https://www.mitropolijadabrobosanska.org/visoko.html",
+          "https://katera.news/lat/obiljezeno-164-godine-i-slava-hrama-svetog-prokopija-u-visokom",
+          "https://arhiva.visoko.ba/2018/09/21/tragom-starih-fotografija-staro-muslimansko-groblje-1927-godine/"
+        ],
+        "proof": "Metropolitanate roster explicitly lists the Orthodox Saint Basil Church at Visoko city cemetery under Visoko Church Municipality. The parish jubilee report independently prints the same venue and the City of Visoko archive locates its Orthodox city cemetery in Varoško Polje. This is distinct from the separate Roman Catholic cemetery chapel in Visoko."
+      },
+      "held": [
+        {
+          "candidate": "Orthodox chapel in Goruša, Visoko",
+          "reason": "Photographed inventory describes a separate small site without naming a dedication, Orthodox local governing body, or recurring services.",
+          "sources": [
+            "https://tragovimapredaka.com/en/crkve/srpska-pravoslavna-kapela-gorusa-visoko"
+          ]
+        },
+        {
+          "candidate": "Založje Orthodox cemetery chapel, Breza",
+          "reason": "Current reporting verifies physical presence and location, but no exact dedication or ecclesiastical custody. Civil property registration alone establishes neither.",
+          "sources": [
+            "https://lat.rtrs.tv/vijesti/vijest.php?id=633148"
+          ]
+        },
+        {
+          "candidate": "Nativity of the Theotokos Church in Čekrčići, Visoko",
+          "reason": "Diocesan archive identifies the damaged Orthodox building in 2018. Additional evidence needed for present use or completed restoration.",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/2018-1-2-3.html",
+            "https://eparhijazt.com/sr/news/vijesti-iz-crkve/-/625.vandali-demolirali-i-oskrnavili-crkvu-u-cekrcicima-video.html"
+          ]
+        }
+      ]
+    },
+    {
+      "v": 1,
+      "checked": "2026-12-16",
+      "bodies": [
+        "ba-sr-db-monastery-manastir-svete-trojice-ozerkovici",
+        "ba-sr-db-monastery-manastirski-skit-blagovijesti-presvete-bogorodice-vagan",
+        "ba-sr-db-monastery-manastir-sv-velikomucenika-georgija-ravna-romanija"
+      ],
+      "contact": [
+        {
+          "id": "ba-sr-db-monastery-manastir-svete-trojice-ozerkovici",
+          "sources": [
+            "https://manastirozerkovici.com/kontakt/",
+            "https://manastirozerkovici.com/"
+          ],
+          "proof": "Own official 2026 homepage publishes ongoing worship announcements and repeats the current dedicated landline and mailbox. The exact address is printed by the monastery."
+        }
+      ],
+      "parent": [
+        {
+          "id": "ba-sr-db-monastery-manastirski-skit-blagovijesti-presvete-bogorodice-vagan",
+          "parent": "ba-sr-db-monastery-manastir-sv-oca-nikolaja-dobrunska-rijeka",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/2022.html",
+            "https://www.mitropolijadabrobosanska.org/manastiri.html"
+          ],
+          "proof": "The June 2022 archaeological report names the nearby physical Annunciation skete as a dependency of the Saint Nicholas monastery at Dobrunska Rijeka. The dig and the existing skete are distinct."
+        }
+      ],
+      "location": [
+        {
+          "id": "ba-sr-db-monastery-manastir-sv-velikomucenika-georgija-ravna-romanija",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3317.html",
+            "https://www.opstinasokolac.net/religija/"
+          ],
+          "proof": "Current diocesan and civic bodies place Sokolica in Ravna Romanija near Sokolac."
+        }
+      ],
+      "held": [
+        {
+          "id": "ba-sr-zt-monastery-manastir-knezina",
+          "number": "+387 66 724 465",
+          "reason": "Remaining online Church source is a former diocese profile. Current metropolitan announcements show a specifically new leadership context and provide no phone. Travel site reproducing this same number places monastery in the wrong municipality. Save older number for confirmation rather than attach.",
+          "sources": [
+            "https://www.eparhijazt.com/en/1574.manastir-knezina.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3230.html"
+          ]
+        }
+      ]
+    }
   ]
 }
