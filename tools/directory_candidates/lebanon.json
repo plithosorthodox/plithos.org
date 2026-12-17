@@ -11,10 +11,10 @@
     "russia": 2,
     "total": 206,
     "canonical_jurisdictions_represented": 2,
-    "contact_rows": 80,
-    "public_email_values": 6,
-    "public_phone_values": 118,
-    "body_owned_sites": 10,
+    "contact_rows": 84,
+    "public_email_values": 28,
+    "public_phone_values": 159,
+    "body_owned_sites": 16,
     "an-byblos": 108,
     "an-akkar": 12,
     "an-tyre-sidon": 3
@@ -802,5 +802,381 @@
       }
     ],
     "contact_policy": "The historical articles do not publish current congregation-facing church phone numbers, email addresses or own websites. Those fields are left empty."
+  },
+  "current_beirut_quartos_contact_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "cards": {
+      "lb-an-beirut-saint-george-cathedral": {
+        "source": "https://quartos.org.lb/Churches/1",
+        "official_dedication": "Saint George Cathedral",
+        "official_map_place": "Saint George Greek Orthodox Cathedral",
+        "direct_fields": [
+          "01 980 920"
+        ],
+        "published_role_contacts": [
+          [
+            "03 568 660",
+            "romanosjoubran@gmail.com"
+          ],
+          [
+            "03 805 265",
+            "rvdnektarios@gmail.com"
+          ],
+          [
+            "70 705 473",
+            "quartos@outlook.com"
+          ]
+        ],
+        "address_evidence": [
+          "https://www.beirut.com/en/directory/saint-george-orthodox-cathedral/"
+        ],
+        "site_response": {
+          "url": "https://www.facebook.com/SaintGeorgeCathedralBeirut",
+          "final": "https://www.facebook.com/SaintGeorgeCathedralBeirut",
+          "status": 200,
+          "title": [
+            "Saint George Orthodox Cathedral of Beirut | Beirut "
+          ]
+        }
+      },
+      "lb-an-beirut-entrance-theotokos-monastery": {
+        "source": "https://quartos.org.lb/Churches/2",
+        "official_dedication": "Church of the Holy Monastery of the Presentation of the Theotokos",
+        "official_map_place": "Saydet al Doukhoul Church",
+        "direct_fields": [
+          "01 324 405",
+          "01 201 406"
+        ],
+        "published_role_contacts": [
+          [
+            "03 211 330",
+            "01 200 652",
+            "revfarah@hotmail.com"
+          ],
+          [
+            "70 995 916",
+            "fr.porphyrios@balamand.edu.lb"
+          ]
+        ],
+        "address_evidence": [],
+        "site_response": {
+          "url": "https://www.facebook.com/pndp.ashrafieh",
+          "final": "https://www.facebook.com/pndp.ashrafieh",
+          "status": 200,
+          "title": [
+            "Paroisse Notre Dame de la Présentation - PNDP- Ashrafieh | Beirut "
+          ]
+        }
+      },
+      "lb-an-beirut-annunciation-theotokos": {
+        "source": "https://quartos.org.lb/Churches/3",
+        "official_dedication": "Church of the Annunciation of the Theotokos",
+        "official_map_place": "N.d. Annunciation Orthodox Church",
+        "direct_fields": [
+          "01 339 426"
+        ],
+        "published_role_contacts": [
+          [
+            "03 345 677",
+            "24 405 939",
+            "dimasgeorge67@gmail.com"
+          ],
+          [
+            "03 521 064"
+          ]
+        ],
+        "address_evidence": [],
+        "site_response": {
+          "url": "https://www.facebook.com/profile.php?id=61556752350109",
+          "final": "https://www.facebook.com/people/The-Orthodox-Annunciation-Parish-Beirut/61556752350109/",
+          "status": 200,
+          "title": [
+            "The Orthodox Annunciation Parish Beirut | Beirut "
+          ]
+        }
+      },
+      "lb-an-beirut-dormition-theotokos": {
+        "source": "https://quartos.org.lb/Churches/4",
+        "official_dedication": "Church of the Dormition of the Theotokos",
+        "official_map_place": "Saint Mary's Orthodox Church",
+        "direct_fields": [
+          "01 340 347",
+          "01 341 881"
+        ],
+        "published_role_contacts": [
+          [
+            "03 634 466",
+            "01 744 996"
+          ],
+          [
+            "03 413 406",
+            "nicolaosmaira@hotmail.com"
+          ]
+        ],
+        "address_evidence": [
+          "https://guide.moovtoo.com/LB/en/sites-religieux/detail/saint-marys-orthodox-church-18644"
+        ]
+      },
+      "lb-an-beirut-archangels-michael-gabriel": {
+        "source": "https://quartos.org.lb/Churches/5",
+        "official_dedication": "Church of the Archangels Michael and Gabriel",
+        "official_map_place": "Archangels Saint Michael & Gabriel Church - Mazraa",
+        "direct_fields": [
+          "01 657 857",
+          "01 657 756"
+        ],
+        "published_role_contacts": [
+          [
+            "03 338 303",
+            "01 862 663",
+            "bwehbe@sgub.edu.lb"
+          ]
+        ],
+        "address_evidence": [
+          "https://journals.usj.edu.lb/travauxetjours/fr/article/download/307/298/546#page=6"
+        ],
+        "site_response": {
+          "url": "https://www.facebook.com/profile.php?id=100070116455994",
+          "final": "https://www.facebook.com/people/%D9%83%D9%86%D9%8A%D8%B3%D8%A9-%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A-%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%A6%D9%83%D8%A9-%D9%85%D9%8A%D8%AE%D8%A7%D8%A6%D9%8A%D9%84-%D9%88%D8%AC%D8%A8%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA/100070116455994/",
+          "status": 200,
+          "title": [
+            "كنيسة رئيسي الملائكة ميخائيل وجبرائيل، المزرعة -بيروت | Beirut "
+          ]
+        }
+      },
+      "lb-an-beirut-prophet-elias-btina-monastery": {
+        "source": "https://quartos.org.lb/Churches/6",
+        "official_dedication": "Church of the Monastery of the Prophet Elias-Btina",
+        "official_map_place": "Saint Elie Church Batina",
+        "direct_fields": [
+          "01 301 680",
+          "01 701 953"
+        ],
+        "published_role_contacts": [
+          [
+            "03 213 901",
+            "01 314 597",
+            "04 390 964",
+            "fatherataya@gmail.com"
+          ]
+        ],
+        "address_evidence": [
+          "https://pcma.uw.edu.pl/wp-content/uploads/pam/PAM_2011_XXIII_1/PAM_23_1_Mar_Elias_Btina_Beirut_Chmielewski_Waliszewski.pdf#page=2"
+        ],
+        "site_response": {
+          "url": "https://www.facebook.com/profile.php?id=100064802223635",
+          "final": "https://www.facebook.com/people/ST-ELIE-Btina-Church/100064802223635/",
+          "status": 200,
+          "title": [
+            "ST ELIE Btina Church"
+          ]
+        }
+      },
+      "lb-an-beirut-prophet-elias-msaytbeh": {
+        "source": "https://quartos.org.lb/Churches/7",
+        "official_dedication": "Church of the Prophet Elias-Msaytbeh",
+        "official_map_place": "Saint Elias Orthodox Mousaytbeh - Church",
+        "direct_fields": [
+          "01 315 662"
+        ],
+        "published_role_contacts": [
+          [
+            "03 840 093",
+            "04 409 568"
+          ],
+          [
+            "03 648 550",
+            "01 705 390",
+            "tito.ihakim@yahoo.com"
+          ]
+        ],
+        "address_evidence": []
+      },
+      "lb-an-beirut-saint-nicholas-ashrafieh": {
+        "source": "https://quartos.org.lb/Churches/8",
+        "official_dedication": "Church of Saint Nicholas-Ashrafieh",
+        "official_map_place": "Saint Nicholas Greek Orthodox Church",
+        "direct_fields": [
+          "01 216 053",
+          "01 203 308",
+          "01 203 309"
+        ],
+        "published_role_contacts": [
+          [
+            "03 681 469",
+            "bassilios28@hotmail.com",
+            "perebassilios@gmail.com"
+          ]
+        ],
+        "address_evidence": []
+      },
+      "lb-an-beirut-saint-george-souk-el-ghareb-monastery": {
+        "source": "https://quartos.org.lb/Churches/9",
+        "official_dedication": "The Church of the Saint George Monastery-Souk El Ghareb",
+        "official_map_place": "St. George Greek Orthodox Church",
+        "direct_fields": [
+          "05 270 135",
+          "05 270 030"
+        ],
+        "published_role_contacts": [
+          [
+            "03 359 443",
+            "01 215 319",
+            "rvfphilip@hotmail.com"
+          ]
+        ],
+        "address_evidence": []
+      },
+      "lb-an-beirut-saint-george-rmeil": {
+        "source": "https://quartos.org.lb/Churches/10",
+        "official_dedication": "Church of Saint George-Rmeil",
+        "official_map_place": "Saint George Greek Orthodox Cathedral",
+        "direct_fields": [
+          "01 584 953"
+        ],
+        "published_role_contacts": [
+          [
+            "03 335 544",
+            "khouriehv@hotmail.com"
+          ],
+          [
+            "03 756 318",
+            "01 885 802",
+            "patteraxarlis8@gmail.com"
+          ]
+        ],
+        "address_evidence": []
+      },
+      "lb-an-beirut-saint-dimitrios-ashrafieh": {
+        "source": "https://quartos.org.lb/Churches/11",
+        "official_dedication": "Church of Saint Dimitrios-Ashrafieh",
+        "official_map_place": "St. Demetrios Greek Orthodox Church",
+        "direct_fields": [
+          "01 216 885",
+          "01 334 086"
+        ],
+        "published_role_contacts": [
+          [
+            "03 664 654",
+            "01 337 694",
+            "peredimi@stdimitry-bey.org"
+          ],
+          [
+            "03 999 213",
+            "rev.youil@hotmail.com"
+          ]
+        ],
+        "address_evidence": [],
+        "site_response": {
+          "url": "https://www.facebook.com/pages/St.%20Dimitrios%20Achrafieh/223661491030137/",
+          "final": "https://www.facebook.com/pages/St.%20Dimitrios%20Achrafieh/223661491030137/",
+          "status": 200,
+          "title": [
+            "St. Dimitrios Achrafieh"
+          ]
+        }
+      },
+      "lb-an-beirut-saint-catherine-monastery": {
+        "source": "https://quartos.org.lb/Churches/12",
+        "official_dedication": "Church of the Saint Catherine Monastery",
+        "official_map_place": "Saint Catherine - Church",
+        "direct_fields": [
+          "01 200 239"
+        ],
+        "published_role_contacts": [
+          [
+            "03 333 558",
+            "01 327 345"
+          ],
+          [
+            "03 814 640",
+            "Elie.daniel@std.balamand.edu.lb"
+          ]
+        ],
+        "address_evidence": [
+          "https://www.zahrat-el-ihsan.edu.lb/ContactUs"
+        ]
+      },
+      "lb-an-beirut-saint-john-baptist": {
+        "source": "https://quartos.org.lb/Churches/14",
+        "official_dedication": "Church of Saint John the Baptist",
+        "official_map_place": "St. John The Baptist - Church",
+        "direct_fields": [],
+        "published_role_contacts": [
+          [
+            "03 213 901",
+            "01 314 597",
+            "04 390 964",
+            "fatherataya@gmail.com"
+          ]
+        ],
+        "address_evidence": [
+          "https://media.al-akhbar.com/PDF_Files/4344/alakhbar20210520.pdf#page=9"
+        ],
+        "affiliation": "Quartos explicitly states that the cemetery chapel is affiliated with Prophet Elijah-Btina and names the same parish priest."
+      },
+      "lb-an-beirut-saint-catherine-annunciation-college": {
+        "source": "https://quartos.org.lb/Churches/15",
+        "official_dedication": "Church of Saint Catherine at the Beirut Annunciation College",
+        "official_map_place": "Beirut Annunciation Orthodox College",
+        "direct_fields": [],
+        "published_role_contacts": [],
+        "address_evidence": [
+          "https://www.educalys.edu.lb/contactus/contactus.php?wsid=bac"
+        ]
+      },
+      "lb-an-beirut-saint-george-university-medical-center": {
+        "source": "https://quartos.org.lb/Churches/16",
+        "official_dedication": "Saint George Church at Saint George University Medical Center",
+        "official_map_place": "Saint George Hospital University Medical Center",
+        "direct_fields": [
+          "ext: 1287"
+        ],
+        "published_role_contacts": [
+          [
+            "70 705 473",
+            "quartos@outlook.com"
+          ]
+        ],
+        "address_evidence": [
+          "https://www.stgeorgehospital.org/contact"
+        ]
+      },
+      "lb-an-beirut-saints-anthony-porphyrios": {
+        "source": "https://quartos.org.lb/Churches/17",
+        "official_dedication": "Church of Saints Anthony the Great and Porphyrios",
+        "official_map_place": "Orthodox Archdiocese of Beirut",
+        "direct_fields": [],
+        "published_role_contacts": [
+          [
+            "03 147 864",
+            "nobeid@quartos.org.lb"
+          ],
+          [
+            "03 826 394",
+            "mkhayat@quartos.org.lb"
+          ]
+        ],
+        "address_evidence": []
+      }
+    },
+    "sources_consulted": [
+      "https://quartos.org.lb/locales/en/churches.json",
+      "https://quartos.org.lb/locales/ar/churches.json",
+      "https://www.ituob.org/issues/1213-en/"
+    ],
+    "held": [
+      {
+        "key": "Unused Chapel 13, Archangel Gabriel",
+        "reason": "English and Arabic localization retain an Archangel Gabriel title and locate it at the New Mar Elias Institution, but the current parish directory excludes card 13. No recent exact worship or accessibility found."
+      }
+    ],
+    "decisions": [
+      "The current Quartos public parish application supplies both direct and assigned clergy contacts by venue. Shared clergy contacts are retained only when the directory assigns the role to both venues. Number +96124405939 fits the published Metn prefix.",
+      "Saint George University Medical Center short dial 1287 is a hospital switchboard. The exact published chaplain phone and email are the contact for this chapel. The college chapel has no independent public contact.",
+      "Six public parish profiles matched their official church names. Login-only groups, scouts and unrelated same-name congregations were excluded. St Dimitri legacy site spelling is stale and the alternate mail spelling from Quartos has working MX.",
+      "The hospital, college, archbishopric and cemetery sites are rank Chapel. The exact relation of the cemetery chapel to Mar Elias Btina is explicit in Quartos."
+    ]
   }
 }

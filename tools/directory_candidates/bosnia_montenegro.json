@@ -7106,5 +7106,70 @@
         ]
       }
     ]
+  },
+  "zahumlje_gacko_kalinovik_monasteries": {
+    "checked": "2026-12-16",
+    "counts": {
+      "new_rows": 5,
+      "existing_updates": 5,
+      "new_direct_phone_sets": 3
+    },
+    "notes": [
+      "Korita has a serving sisterhood and a bishop's recent liturgy at Saint John of Kronstadt monastery. The Bileća municipal tourism authority confirms the site's physical municipality and church affiliation. Its Avtovac pastoral area does not change its diocesan monastic classification; the bishop's notice does not publish a monastery public phone or email.",
+      "Pridvorica is a serving metochion of Zavala. The diocese names the dependency, the state news service confirms it, and the 2025 Radio Foča field report documents its Vidovdan service and exact Gacko area. There is no separate local contact in these sources.",
+      "The Ulog community is still functioning and announced a September 2026 event. Ulog Saint Basil church and Obalj Ascension church are physically distinct. The diocesan Obalj article uses 'Ulog' in the body for the wider Ulog area while the headline, government heritage inventory and state news show the Ascension church is physically in Obalj. Both retain the Ulog community parent. The current celebrant in the 2026 notice is also the priest at Kalinovik under Dabar-Bosna, but their separate canonical owner is established and no current role-specific phone or email was independently verified.",
+      "Tvrdoš public phone was reported as reaching the monks and independently appears on their active cellars site. The diocesan standalone monastery domain tvrdos.info fails DNS. The cellars' own email was not treated as monastery-wide.",
+      "Dobrićevo's phone and exact address are in its named public registration record. The monastery's address and local Bileća affiliation are corroborated by the diocese and tourism organization.",
+      "Hercegovačka Gračanica's diocesan page labels the added mobile explicitly as the contact. Existing published clergy contacts are also retained.",
+      "Mrkonjići's monastery is explicitly named a metochion of Saints Peter and Paul Monastery in the 2026 diocesan article. Its separate public visitor identity and stable ID are retained.",
+      "Žanjice is already listed once under the territorial Montenegro-Littoral jurisdiction. The December 2026 Zahumlje diocesan report confirms it is a metochion of Tvrdoš, while Montenegro-Littoral continues to list the physical island monastery. Retained the one existing row and added the current corroborating relationship source. No duplicate listing or cross-shard hierarchy move."
+    ],
+    "sources": [
+      {
+        "id": "ba-sr-zah-monastery-korita-john-kronstadt",
+        "parent": "sr-zahumlje-herzegovina",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-na-koritima-2/",
+          "https://spc.rs/sr/news/iz-zivota-crkve/10480.slava-manastira-svetog-jovana-kronstatskog-na-koritima.html",
+          "https://www.turistickaorganizacijabileca.com/sr/o-bileci/geografija"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-metochion-pridvorica-prince-lazar",
+        "parent": "ba-sr-zah-monastery-manastir-zavala",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/vidovdan-u-pridvorici/",
+          "https://radiofoca.com/vijest/54110/xodocascem-od-foce-do-pridvorice-odali-cast-svetom-knezu-lazaru-i-pridvorickim-mucenicima",
+          "https://www.srna.rs/novost/1212078/crkvena-zvona-pokrivaju-i-stite-sveti-uloski-kraj"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-parish-ulog",
+        "parent": "sr-zahumlje-herzegovina",
+        "sources": [
+          "https://www.srna.rs/novost/1212078/crkvena-zvona-pokrivaju-i-stite-sveti-uloski-kraj",
+          "https://radiotrebinje.com/vijest/na-oblju-u-nedjelju-osvestavanje-spomenika-poginulim-srbima-sa-podrucja-ulog/",
+          "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-oblju/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-ulog-basil-ostrog",
+        "parent": "ba-sr-zah-parish-ulog",
+        "sources": [
+          "https://www.srna.rs/novost/1212078/crkvena-zvona-pokrivaju-i-stite-sveti-uloski-kraj",
+          "https://ssr.org.rs/obiljezene-142-godine-od-uloskog-ustanka/",
+          "https://visitsrpska.org/kalinovik/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-obalj-ascension",
+        "parent": "ba-sr-zah-parish-ulog",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-oblju/",
+          "https://www.srna.rs/novost/1212078/crkvena-zvona-pokrivaju-i-stite-sveti-uloski-kraj",
+          "https://gsr-rs.org/wp-content/uploads/2024/12/RU004-24_Cyr.pdf#page=48"
+        ]
+      }
+    ]
   }
 }

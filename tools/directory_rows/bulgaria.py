@@ -95,7 +95,8 @@ ROWS = [
       address=[u"УЛ. ИВАН ВАЗОВ № 25", u"ПОЩЕНСКА КУТИЯ 131",
                u"ГР. ВЕЛИКО ТЪРНОВО 5000"],
       rank="Diocese",
-      sources=[BG + "turnovo-diocese-administration", BG_LIST, BG_STATUTE]),
+      site="https://www.mitropolia-vt.com/",
+      sources=["https://www.mitropolia-vt.com/", BG + "turnovo-diocese-administration", BG_STATUTE]),
 
  dict(id="bg-vidin", parent="bulgaria",
       name="Diocese of Vidin",

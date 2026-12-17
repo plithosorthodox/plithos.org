@@ -28,7 +28,9 @@
     "ge-nikozi": 1,
     "ge-ruisi": 44,
     "ge-borjomi": 13,
-    "ge-akhaltsikhe": 13
+    "ge-akhaltsikhe": 13,
+    "ge-akhalkalaki": 7,
+    "ge-tsalka": 4
   },
   "candidates": [
     {
@@ -2342,6 +2344,264 @@
           "https://latinkatolikkilisesiistanbul.com/en/our-churches/istanbul/bomonti-notre-dame-de-lourdes-church/"
         ]
       }
+    ]
+  },
+  "current_ge_akhalkalaki_first_review": {
+    "v": 1,
+    "scope": "Georgian Orthodox Eparchy of Akhalkalaki, Kumurdo and Kars, initial worship venues and unresolved leads",
+    "checked": "2026-12-16",
+    "reviewed": [
+      {
+        "id": "ge-akhalkalaki-akhalkalaki-archangel-michael",
+        "sources": [
+          "https://www.ombudsman.ge/geo/akhali-ambebi/sakhalkho-damtsveli-akhalkalakis-kumurdosa-da-karis-eparkiis-mitropolits-shekhvda",
+          "https://akhalkalaki.org/ka/churches/",
+          "https://mapcarta.com/ka/W1354472273"
+        ],
+        "address_source": "https://mapcarta.com/ka/W1354472273"
+      },
+      {
+        "id": "ge-akhalkalaki-poka-st-nino-convent",
+        "sources": [
+          "https://www.parliament.ge/media/news/shalva-papuashvili-1700-tslis-shemdegats-kristianuli-rtsmena-traditsiebi-da-faseulobebi-chveni-erovnuli-identobis-mnishvnelovani-saqrdenia",
+          "https://georgiantravelguide.com/ka/fokis-tsminda-ninos-sakhelobis-dedata-monasteri",
+          "https://sjuni.edu.ge/wp-content/uploads/2024/04/Research-and-Documentation-of-Onomastic-material-of-Javakheti-Ninotsminda-Municipality-.pdf#page=256"
+        ],
+        "address_source": "https://georgiantravelguide.com/ka/fokis-tsminda-ninos-sakhelobis-dedata-monasteri"
+      },
+      {
+        "id": "ge-akhalkalaki-poka-st-nino-monastery",
+        "sources": [
+          "https://sjuni.edu.ge/wp-content/uploads/2024/04/Research-and-Documentation-of-Onomastic-material-of-Javakheti-Ninotsminda-Municipality-.pdf#page=265",
+          "https://iverieli.nplg.gov.ge/bitstream/1234/354656/1/Disertacia%20Kh.J.%2B.pdf#page=37",
+          "https://www.mematiane.ge/church.php?id=1754"
+        ],
+        "address_source": "https://www.mematiane.ge/church.php?id=1754"
+      },
+      {
+        "id": "ge-akhalkalaki-tavkvetula-beheading-st-john-baptist-monastery",
+        "sources": [
+          "https://mematiane.ge/subproduct-details.php?id=29085",
+          "https://sjuni.edu.ge/wp-content/uploads/2024/04/Research-and-Documentation-of-Onomastic-material-of-Javakheti-Ninotsminda-Municipality-.pdf#page=262",
+          "https://georgia.travel/tavkvetula-cave-church"
+        ],
+        "address_source": "https://georgia.travel/tavkvetula-cave-church"
+      },
+      {
+        "id": "ge-akhalkalaki-saghamo-st-queen-tamar-convent",
+        "sources": [
+          "https://sjuni.edu.ge/wp-content/uploads/2024/04/Research-and-Documentation-of-Onomastic-material-of-Javakheti-Ninotsminda-Municipality-.pdf#page=262",
+          "https://patriarchate.ge/news/166",
+          "https://georgiantravelguide.com/ka/saghamos-iona-tsinastsarmetqvelis-eklesia"
+        ],
+        "address_source": "https://georgiantravelguide.com/ka/saghamos-iona-tsinastsarmetqvelis-eklesia"
+      },
+      {
+        "id": "ge-akhalkalaki-ninotsminda-annunciation-convent",
+        "sources": [
+          "https://sjuni.edu.ge/wp-content/uploads/2024/04/Research-and-Documentation-of-Onomastic-material-of-Javakheti-Ninotsminda-Municipality-.pdf#page=263",
+          "https://patriarchate.ge/news/166",
+          "https://orthodoxy.ge/tsnobarebi/monastrebi.htm"
+        ],
+        "address_source": "https://orthodoxy.ge/tsnobarebi/monastrebi.htm"
+      },
+      {
+        "id": "ge-akhalkalaki-baraleti-st-nino-convent",
+        "sources": [
+          "https://patriarchate.ge/news/166",
+          "https://mapcarta.com/ka/N5229681130",
+          "https://mematiane.ge/eparchy.php?id=137"
+        ],
+        "address_source": "https://mapcarta.com/ka/N5229681130"
+      }
+    ],
+    "held": [
+      {
+        "id": "ge-akhalkalaki-akhalkalaki-holy-trinity-convent",
+        "reason": "The 2005 church roster lists Holy Trinity convent, 13 Darbinyan Street. Its former superior moved to Baraleti, and the current Michael Church/Transfiguration Convent is independently mapped. No current separate Holy Trinity venue was established. The bishop's Darbinyan 23 address is not assigned to the Michael church without building-specific corroboration.",
+        "sources": [
+          "https://orthodoxy.ge/tsnobarebi/monastrebi.htm",
+          "https://patriarchate.ge/news/166",
+          "https://mematiane.ge/eparchy.php?id=137"
+        ]
+      },
+      {
+        "id": "ge-akhalkalaki-poka-convent-contact",
+        "reason": "Two different telephone numbers are repeated in secondary listings. The old phokanunnery.ge domain was not reachable in the source check. An institutional role contact remains to be established.",
+        "sources": [
+          "https://www.tury.ru/sight/georgia/samtskhe-dzhavaheti/monastyr_svyatoy_niny_v_poka_foka",
+          "https://wanderlog.com/place/details/9339047"
+        ]
+      },
+      {
+        "id": "ge-akhalkalaki-ninotsminda-st-gabriel",
+        "reason": "Local priest's fundraising notice and university researcher confirm a Georgian Orthodox building project. The last unambiguous record describes construction, and the priest is independently listed in Tbilisi in 2026. No current worship building or service location verified.",
+        "sources": [
+          "https://www.karibche.ge/eklesia/tadzrebi-da-monastrebi/11289-tsminda-mama-gabrielis-locva-sheetsios-thithoeul-shemomtsirvels.html",
+          "https://sjuni.edu.ge/wp-content/uploads/2024/04/Research-and-Documentation-of-Onomastic-material-of-Javakheti-Ninotsminda-Municipality-.pdf#page=264",
+          "https://mematiane.ge/eparchy.php?id=137"
+        ]
+      },
+      {
+        "id": "ge-akhalkalaki-kumurdo-cathedral",
+        "reason": "Historic, roofless Kumurdo Cathedral with recent restoration references and a disputed contemporary usage history. No trustworthy regular current Georgian Orthodox services found.",
+        "sources": [
+          "https://akhalkalaki.org/ka/churches/",
+          "https://iverieli.nplg.gov.ge/bitstream/1234/354656/1/Disertacia%20Kh.J.%2B.pdf#page=37"
+        ]
+      },
+      {
+        "id": "tr-kars-russian-orthodox-service",
+        "reason": "Moscow Patriarchate confirmed September 2024 Divine Liturgy in the city, but no reliable named public venue, current service schedule, or operating parish verified. Historical St Alexander Nevsky Church is now a mosque and must not be used as the appointment venue.",
+        "sources": [
+          "https://mospat.ru/en/news/92282/",
+          "https://eparchia.patriarchia.ru/article/118233"
+        ]
+      },
+      {
+        "id": "tr-kars-holy-apostles",
+        "reason": "Historic Armenian Holy Apostles church now the functioning Kümbet Mosque. No current Eastern Orthodox worship venue.",
+        "sources": [
+          "https://www.ktb.gov.tr/Eklenti/135170%2Ckars-tanitim-brosurupdf.pdf?0=#page=27",
+          "https://www.tandfonline.com/doi/full/10.1080/2159032X.2021.1968220"
+        ]
+      }
+    ],
+    "notes": [
+      "Do not merge the two operating St Nino communities: the convent sits in Poka village, and the monastery is a distinct site near the lake.",
+      "Saghamo community title and named church differ but are on the same property.",
+      "The State University monastic chapter identifies Tavkvetula as an operating Georgian Orthodox male monastery and identifies the same bishop who blessed the community. Visitor route is given only as a geographic landmark."
+    ]
+  },
+  "current_ge_tsalka_first_review": {
+    "v": 1,
+    "scope": "Eastern Orthodox Tsalka district, Georgia, first current institutions and stavropegial monasteries",
+    "checked": "2026-12-16",
+    "reviewed": [
+      {
+        "id": "ge-tsalka-tsalka-nativity-theotokos-cathedral",
+        "sources": [
+          "https://patriarchate.ge/news/1660",
+          "https://www.galobani.ge/library/hymnography-videos",
+          "https://mematiane.ge/church.php?id=1890"
+        ],
+        "address_source": "https://locvani.ge/tadzrebi/sia/w"
+      },
+      {
+        "id": "ge-tsalka-sameba-cross-monastery",
+        "sources": [
+          "https://patriarchate.ge/files/pdf/96f7e9d8-34cd-431d-8650-5de87343e4c3.pdf#page=2",
+          "https://www.galobani.ge/library/hymnography-videos",
+          "https://www.youtube.com/watch?v=5QF_IVYiHhc"
+        ],
+        "address_source": "https://patriarchate.ge/files/pdf/96f7e9d8-34cd-431d-8650-5de87343e4c3.pdf#page=2"
+      },
+      {
+        "id": "ge-tsalka-gantiadi-transfiguration",
+        "sources": [
+          "https://toktv.ge/%D0%BD%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8/%E1%83%AC%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90-%E1%83%9B%E1%83%90%E1%83%9B%E1%83%90-%E1%83%92%E1%83%98%E1%83%9D%E1%83%A0%E1%83%92%E1%83%98-%E1%83%99%E1%83%90%E1%83%A0%E1%83%A1%E1%83%9A/",
+          "https://www.mematiane.ge/eparchy.php?id=163",
+          "https://patriarchate.ge/news/1660"
+        ],
+        "address_source": "https://toktv.ge/%D0%BD%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8/%E1%83%AC%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90-%E1%83%9B%E1%83%90%E1%83%9B%E1%83%90-%E1%83%92%E1%83%98%E1%83%9D%E1%83%A0%E1%83%92%E1%83%98-%E1%83%99%E1%83%90%E1%83%A0%E1%83%A1%E1%83%9A/"
+      },
+      {
+        "id": "ge-tsalka-beshtasheni-st-nicholas",
+        "sources": [
+          "https://mematiane.ge/church.php?id=1890",
+          "https://www.mematiane.ge/eparchy.php?id=163",
+          "https://madloba.info/ka/region-kvemo-kartli/churches/beshtasheni-st-tevdore-samlotsvelo/"
+        ],
+        "address_source": "https://locvani.ge/tadzrebi/sia/b"
+      },
+      {
+        "id": "ge-berta-three-holy-hierarchs-monastery",
+        "sources": [
+          "https://www.tsalka.gov.ge/meniu-8/13-bertas-mamata-monasteri.html",
+          "https://georgia.travel/berta-village-church",
+          "https://mematiane.ge/church.php?id=1887"
+        ],
+        "address_source": "https://www.tsalka.gov.ge/meniu-8/13-bertas-mamata-monasteri.html"
+      },
+      {
+        "id": "ge-bediani-dormition-convent",
+        "sources": [
+          "https://mematiane.ge/church.php?id=1848",
+          "https://nostal.ge/2024/08/03/bedianis-dedata-monasteri/",
+          "https://orthodoxy.ge/tsnobarebi/monastrebi.htm"
+        ],
+        "address_source": "https://tsalkalag.ge/app/uploads/2020/05/GE_Turistuli_New-6.pdf#page=34"
+      }
+    ],
+    "held": [
+      {
+        "id": "ge-tsalka-tsalka-st-john-baptist",
+        "reason": "A named mapped historic church with a public street and no checkable 2024-2026 recurring worship or clergy record.",
+        "sources": [
+          "https://georgiantravelguide.com/ka/tsalkis-ioane-natlismtsemlis-eklesia",
+          "https://locvani.ge/tadzrebi/sia/w"
+        ]
+      },
+      {
+        "id": "ge-tsalka-tsalka-st-george",
+        "reason": "A distinct church mapped south of city centre, with no reliable recurring worship source.",
+        "sources": [
+          "https://madloba.info/ka/tsalka/kuda-poiti/church-of-st-george/"
+        ]
+      },
+      {
+        "id": "ge-tsalka-tsalka-st-demetrius",
+        "reason": "Recorded active in the old unified Manglisi-Tsalka directory. Current exact worship place and recurring service unverified.",
+        "sources": [
+          "https://swf-maker.ucoz.com/index/0-345",
+          "https://giorgi-makhatadze.blogspot.com/2012/06/?m=0"
+        ]
+      },
+      {
+        "id": "ge-tsalka-tsalka-iveron-convent",
+        "reason": "Old named Church sources give a former operating monastery but no address or recent community record. The 2010-era handbook and recent map do not resolve its relationship to the cathedral complex.",
+        "sources": [
+          "https://karibche.ge/qristianuli-ckhovreba/1906-maradiuli-sicockhlis-zeimi.html",
+          "https://swf-maker.ucoz.com/index/0-345"
+        ]
+      },
+      {
+        "id": "ge-tsalka-avranlo-theotokos",
+        "reason": "Old unified eparchy directory names active church. Present sources identify heritage sites and do not independently establish recurring public worship at the exact building.",
+        "sources": [
+          "https://swf-maker.ucoz.com/index/0-345",
+          "https://tsalkalag.ge/app/uploads/2020/05/GE_Turistuli_New-6.pdf#page=49"
+        ]
+      },
+      {
+        "id": "ge-tsalka-berta-dormition-convent",
+        "reason": "2011 service record documented a separate Olyanka Dormition convent. Current township entry confirms the men's monastery and a distant skete, but does not identify a currently operating convent or accessible public address.",
+        "sources": [
+          "https://mematiane.ge/church.php?id=1887",
+          "https://www.tsalka.gov.ge/meniu-8/13-bertas-mamata-monasteri.html"
+        ]
+      },
+      {
+        "id": "ge-berta-unnamed-skete",
+        "reason": "The municipality confirms a skete around 12 km away from Berta monastery without its name or direct visitor address.",
+        "sources": [
+          "https://www.tsalka.gov.ge/meniu-8/13-bertas-mamata-monasteri.html"
+        ]
+      },
+      {
+        "id": "ge-tsalka-dashbashi-st-george",
+        "reason": "Current cultural owner describes historic restored church. Reliable recent current worship evidence was not found.",
+        "sources": [
+          "https://novators.ge/dzeglebi.php?id=16212",
+          "https://madloba.info/ka/region-kvemo-kartli/churches/tserkov-sviatogo-georgiia-v-dashbashi/"
+        ]
+      }
+    ],
+    "notes": [
+      "The state's November 2026 news uses an old combined Manglisi and Tsalka label once. Current Patriarchate pages and ecclesiastical directories identify distinct Tsalka authority, so no parent merge is proposed.",
+      "Tsalka Cathedral is distinct from Gantiadi Transfiguration Church. The Patriarchate's service notice described receiving the relics of Saint George Karslidis at Tsalka Cathedral, while the serving priest identified their current permanent placement and annual liturgy at Gantiadi in a 2026 interview.",
+      "Bediani's contemporaneous convent community and formal ecclesiastical title are separate from the historical church fabric variously called Nativity and Dormition. The child rehabilitation programme linked to the separate Saint George Mtatsmindeli convent is not the name of the Bediani worship institution.",
+      "No direct church-owned websites, current published institutional contact phones or emails verified in this first pass."
     ]
   }
 }

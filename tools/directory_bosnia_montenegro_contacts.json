@@ -1968,15 +1968,23 @@
     "name": "Dobrićevo Monastery",
     "seat": "Orah",
     "address": [
-      "Orah, Bileća",
+      "Dobrićevo bb, Orah",
+      "89230 Bileća",
       "Bosnia and Herzegovina"
     ],
     "sources": [
       "https://eparhija-zahumskohercegovacka.org/manastir-dobricevo/",
       "https://turistickaorganizacijabileca.com/lat/znamenitosti/manastir-dobricevo",
-      "https://komorars.ba/wp-content/uploads/2026/03/Odluka.pdf#page=8"
+      "https://www.companywall.ba/firma/srpsko-pravoslavni-manastir-u-dobricevu-bileca/MMx5GT7D"
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 59 480 000"
+    ],
+    "contact_sources": [
+      "https://www.companywall.ba/firma/srpsko-pravoslavni-manastir-u-dobricevu-bileca/MMx5GT7D"
+    ],
+    "contact_checked": "2026-12-16"
   },
   "ba-sr-zah-monastery-manastir-duzi": {
     "name": "Duži Monastery",
@@ -2001,11 +2009,12 @@
     ],
     "sources": [
       "https://eparhija-zahumskohercegovacka.org/manastir-hercegovacka-gracanica/",
-      "https://gotrebinje.com/en/destinations/hercegovacka-gracanica/",
-      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "https://gotrebinje.com/en/destinations/hercegovacka-gracanica/"
     ],
     "checked": "2026-12-16",
     "phones": [
+      "+387 66 514 479",
       "+387 65 833 579",
       "+387 66 493 461"
     ],
@@ -2014,6 +2023,7 @@
       "duskosarovic@gmail.com"
     ],
     "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/manastir-hercegovacka-gracanica/",
       "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
     ],
     "contact_checked": "2026-12-16"
@@ -2040,9 +2050,18 @@
     ],
     "sources": [
       "https://eparhija-zahumskohercegovacka.org/manastir-tvrdos/",
-      "https://gotrebinje.com/sr/destinations/tvrdos/"
+      "https://manastiriusrbiji.com/manastir-tvrdos/",
+      "https://tvrdos.com/kontakt/"
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 59 246 810"
+    ],
+    "contact_sources": [
+      "https://manastiriusrbiji.com/manastir-tvrdos/",
+      "https://tvrdos.com/kontakt/"
+    ],
+    "contact_checked": "2026-12-16"
   },
   "ba-sr-zah-monastery-manastir-zavala": {
     "name": "Zavala Monastery",
@@ -14814,7 +14833,8 @@
     "seat": "Žanjice Island, Luštica, Herceg Novi",
     "sources": [
       "https://mitropolija.com/muski-manastiri/#zanjice",
-      "https://mitropolija.com/2025/07/18/sveta-liturgija-u-manastiru-zanjice/"
+      "https://mitropolija.com/2025/07/18/sveta-liturgija-u-manastiru-zanjice/",
+      "https://eparhija-zahumskohercegovacka.org/proslavljena-hramovna-slava-manastira-zanjica-3/"
     ],
     "checked": "2026-12-16"
   },
@@ -17678,6 +17698,16 @@
       "https://www.eparhijabihackopetrovacka.org/episkop-atanasije-osvetio-novi-hram-u-jasenovim-potocima/",
       "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019",
       "https://www.eparhijabihackopetrovacka.org/adresar/"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zah-monastery-mrkonjici": {
+    "parent": "ba-sr-zah-monastery-manastir-petropavlov",
+    "rank": "Metochion",
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/sveta-ana-majka-svetog-vasilija-ostroskog-mr-velibor-sipovac/",
+      "https://eparhija-zahumskohercegovacka.org/obavjestenje-iz-manastira-sv-vasilija-tvrdoskog-i-ostroskog-mrkonjici/",
+      "https://gotrebinje.com/sr/destinations/crkva-sv-vasilija-tvrdoskog-i-ostroskog/"
     ],
     "checked": "2026-12-16"
   }

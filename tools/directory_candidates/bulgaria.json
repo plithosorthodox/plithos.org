@@ -5,15 +5,15 @@
   "policy": "Only current named bodies supported by first-party rosters are published. Count-only rows, unnamed rows, noncurrent bodies, third-party discoveries, and unproven physical merges remain here.",
   "published_summary": {
     "deanery_rows": 74,
-    "diocesan_body_rows": 3116,
+    "diocesan_body_rows": 3117,
     "synod_direct_rows": 6,
-    "bulgaria_rows": 3196,
+    "bulgaria_rows": 3197,
     "direct_russia_rows": 2,
     "direct_romania_rows": 1,
     "body_counts_by_diocese": {
       "bg-sofia": 790,
       "bg-varna": 176,
-      "bg-veliko-tarnovo": 336,
+      "bg-veliko-tarnovo": 337,
       "bg-vidin": 66,
       "bg-vratsa": 14,
       "bg-dorostol": 50,
@@ -29,7 +29,7 @@
       "bulgaria": 6,
       "bg-sofia": 799,
       "bg-varna": 181,
-      "bg-veliko-tarnovo": 346,
+      "bg-veliko-tarnovo": 347,
       "bg-vidin": 71,
       "bg-vratsa": 18,
       "bg-dorostol": 53,
@@ -1425,6 +1425,37 @@
       {
         "name": "Saint Mary Magdalene Church in Chichil",
         "source": "https://www.vidin.tv/?p=17958"
+      }
+    ]
+  },
+  "current_veliko_tarnovo_contact_review": {
+    "checked": "2026-12-16",
+    "scope": "One active cathedral and contact review of exact city and monastery entities.",
+    "contact_updates": 59,
+    "new_worship_sites": 1,
+    "sources": [
+      "https://bg-patriarshia.bg/turnovo-diocese-temples",
+      "https://bg-patriarshia.bg/turnovo-diocese-monasteries",
+      "https://svetopravoslavie.org/sveti-mesta/veliko-tarnovo-nativity-cathedral/",
+      "https://www.bta.bg/bg/galleries/bulgaria/514079"
+    ],
+    "notes": [
+      "Telephone strings are the published public contacts for each institution or its named clergy role. Validation covers the public source and the exact name, without call tests.",
+      "The city roster is matched by exact town plus quoted dedication. Unresolved repeated matches are left unchanged.",
+      "Contacts from the separate Dryanovo hotel and museum were excluded."
+    ],
+    "held": [
+      {
+        "id": "bg-veliko-tarnovo-gabrovo-gabrovo-saint-demetrius",
+        "why": "Multiple exact town and dedication matches in the source roster."
+      },
+      {
+        "id": "bg-veliko-tarnovo-gabrovo-gabrovo-saint-demetrius-2",
+        "why": "Multiple exact town and dedication matches in the source roster."
+      },
+      {
+        "id": "bg-veliko-tarnovo-svishtov-svishtov-apostles-peter-and-paul",
+        "why": "Uncorroborated old area code and local number format. Published locality retained."
       }
     ]
   }
