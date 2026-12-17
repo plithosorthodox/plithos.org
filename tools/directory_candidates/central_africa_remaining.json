@@ -7,29 +7,31 @@
     "ST",
     "TD"
   ],
-  "checked": "2026-11-28",
-  "method": "Current official patriarchal, diocesan, and exact body records controlled publication. Search engines and maps were discovery aids only. Cameroon was reconciled against its already published standalone module and was not duplicated. Territorial scope, aggregate counts, unnamed communities, catechumens, institutional chapels without a stable body identity, old reports without current renewal, and proposed bodies were retained as evidence rather than converted into rows.",
+  "checked": "2026-12-16",
+  "method": "Current official patriarchal, diocesan, and exact body records controlled publication. Search engines and maps were discovery aids only. Current venue reporting was used for visitor location only once the governing affiliation and exact venue were verified. Cameroon was reconciled against its already published standalone module and was not duplicated. Territorial scope, aggregate counts, unnamed communities, catechumens, institutional chapels without an exact stable identity, old reports without current renewal, and proposed bodies were retained as evidence rather than converted into rows.",
   "published_summary": {
     "by_country": {
-      "CF": 1,
-      "GQ": 2
+      "CF": 5,
+      "GQ": 3
     },
     "by_parent": {
-      "ru-north-africa": 1,
-      "ru-south-africa": 2
+      "ru-north-africa": 5,
+      "ru-south-africa": 3
     },
     "by_rank": {
+      "Chapel": 1,
       "Community": 1,
-      "Parish": 2
+      "Deanery": 1,
+      "Parish": 5
     },
-    "total": 3,
-    "contact_bodies": 3,
-    "email_bodies": 3,
+    "total": 8,
+    "contact_bodies": 4,
+    "email_bodies": 4,
     "phone_bodies": 2,
-    "public_email_values": 7,
+    "public_email_values": 8,
     "public_phone_values": 2,
     "body_owned_sites": 0,
-    "address_bodies": 3
+    "address_bodies": 7
   },
   "zero_exact_body_countries": [
     "ST",
@@ -39,12 +41,13 @@
     {
       "candidate_id": "cf-ru-four-parish-remainder",
       "country": "CF",
-      "name": "Four additional Central African Republic parishes in the current aggregate",
-      "status": "hold until the current diocese publishes exact identities",
-      "reason": "The current diocesan roster reports five parishes in the country but names only the Parish of the Apostle Andrew in Bimbo. That exact body is published. The remaining count is not expanded into four guessed rows.",
+      "name": "Remaining unnamed Central African Republic parish in the current aggregate",
+      "status": "hold until an exact current identity is established",
+      "reason": "The current diocese reports five parishes. The Apostle Andrew in Bimbo, Saint Nicholas in Boali, Saint Xenia in Baboua, and Apostle Mark in Béloko are individually verified. The fifth parish cannot be inferred from either the aggregate or the 2021 report of the chapel in Pissa.",
       "sources": [
-        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
-        "https://exarchate-africa.ru/novosti/na-prihode-apostola-andreya-v-czar-sostoyalos-tainstvo-kreshheniya/"
+        "https://exarchate-africa.ru/pressa-o-nas/my-pervye-pravoslavnye-missionery-v-czar-kak-razvivaetsya-russkaya-czerkov-v-afrike/",
+        "https://afrinz.ru/fr/2025/03/nous-sommes-les-premiers-missionnaires-orthodoxes-en-rca-comment-se-developpe-leglise-russe-en-afrique/",
+        "https://ndjonisango.com/2021/06/06/la-mission-russe-a-soutenu-la-paroisse-de-la-chapelle-orthodoxe-du-patriarcat-byzantin-dans-la-localite-de-pissa/"
       ]
     },
     {
@@ -52,10 +55,11 @@
       "country": "TD",
       "name": "Orthodox community in Guen",
       "status": "hold until a dedication or stable official body name is published",
-      "reason": "A July 2026 official report records Baptism and Chrismation among residents of Guen during a visit to communities in Chad, but it gives no dedication or exact organized body name. The current country roster remains empty.",
+      "reason": "2026 Exarchate documents pastoral work and baptisms in Guen and another unnamed community. The 2024 first mission reports a village near Fianga but gives no dedication. Four third-party Alexandrian directory names have no current body evidence and must not be matched to the Moscow outreach. No purpose-specific public contact or exact worship place confirmed.",
       "sources": [
-        "https://exarchate-africa.ru/en/news/180-residents-of-cameroon-and-chad-received-the-sacrament-of-baptism/",
-        "https://exarchate-africa.ru/en/dioceses_cat/chad-en/"
+        "https://exarchate-africa.ru/novosti/180-zhitelej-kameruna-i-chada-prinyali-tainstvo-kreshheniya-2/",
+        "https://exarchate-africa.ru/novosti/nachalas-missiya-russkoj-pravoslavnoj-czerkvi-v-chade/",
+        "https://orthodox-world.org/en/c/42/chad"
       ]
     },
     {
@@ -81,13 +85,15 @@
       ]
     },
     {
-      "candidate_id": "gq-ru-malabo-house-chapel",
+      "candidate_id": "gq-ru-malabo-russian-cultural-centre-chapel",
       "country": "GQ",
-      "name": "House chapel at the Russian Cultural Center in Malabo",
-      "status": "hold until a dedication and stable worship-body identity are published",
-      "reason": "A July 2026 official report establishes that the premises and house chapel were blessed and used for prayer, but gives no dedication and does not establish a separately organized congregation. The chapel is retained without an invented identity.",
+      "name": "Orthodox Chapel at the Russian Cultural Centre in Malabo",
+      "status": "published as a consecrated chapel and visitor venue",
+      "reason": "The Exarchate identifies the consecrated chapel at the Russian Cultural Centre and the Protection parish as separate July 2026 stops. Local reporting describes the chapel as an opening for Orthodox residents and gives the existing centre exact Polaris building address. No saint dedication or service schedule was published. The December opening of the separately identified partner Russian House does not constitute a move of this chapel.",
       "sources": [
-        "https://exarchate-africa.ru/fotoalbomy/ierej-georgij-maksimov-sovershil-poezdku-v-ekvatorialnuyu-gvineyu-2/"
+        "https://exarchate-africa.ru/en/photo/priest-george-maximov-completed-a-trip-to-equatorial-guinea/",
+        "https://ahoraeg.com/sociedad/2026/07/21/centro-cultural-ruso-de-malabo-inaugura-una-casa-de-oracion-ortodoxa-en-sus-instalaciones-un-refugio-espiritual-para-la-comunidad-rusa/",
+        "https://ahoraeg.com/sociedad/2026/11/19/la-universidad-estatal-de-san-petersburgo-abre-una-olimpiada-internacional-para-ecuatoguineanos-interesados-en-estudiar-en-rusia/"
       ]
     },
     {
@@ -120,19 +126,88 @@
       "sources": [
         "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-cameroon/?lang=en"
       ]
+    },
+    {
+      "candidate_id": "cf-ru-national-deanery",
+      "country": "CF",
+      "name": "Deanery of the Central African Republic",
+      "status": "published",
+      "reason": "The North African Diocese lists the exact deanery and names Fr Serge Voyemawa as dean. It publishes his role email under his Bimbo parish. The deanery has no independently sourced premises or site. Its seat is the existing Bimbo locus. Primary parish relationships may be updated separately.",
+      "sources": [
+        "https://exarchate-africa.ru/fr/dioceses_cat/diocese-dafrique-du-nord/",
+        "https://exarchate-africa.ru/pressa-o-nas/my-pervye-pravoslavnye-missionery-v-czar-kak-razvivaetsya-russkaya-czerkov-v-afrike/"
+      ]
+    },
+    {
+      "candidate_id": "cf-ru-boali-saint-nicholas",
+      "country": "CF",
+      "name": "Parish of Saint Nicholas the Wonderworker in Boali",
+      "status": "published",
+      "reason": "The Exarchate reports two 2026 liturgies in the new temporary church. The April report names the place and rector, Fr Savva Boy-Kété. There is no exact public street or direct church email found.",
+      "sources": [
+        "https://exarchate-africa.ru/novosti/v-nedelyu-2-yu-po-pashe-sovershena-liturgiya-v-novom-vremennom-hrame-svyatitelya-nikolaya-chudotvorcza-v-czar/",
+        "https://exarchate-africa.ru/novosti/svyashhenniki-v-czar-vstretilis-s-subprefektom-i-merom-goroda-boali/"
+      ]
+    },
+    {
+      "candidate_id": "cf-ru-baboua-saint-xenia",
+      "country": "CF",
+      "name": "Parish of Saint Xenia in Baboua",
+      "status": "published",
+      "reason": "The sitting dean gives the exact parish, town, and designated deacon in his 2025 interview reproduced by the Exarchate. His French article expressly styles it Sainte-Xénie. No surname addition, church building, service frequency or direct contact is inferred.",
+      "sources": [
+        "https://exarchate-africa.ru/pressa-o-nas/my-pervye-pravoslavnye-missionery-v-czar-kak-razvivaetsya-russkaya-czerkov-v-afrike/",
+        "https://afrinz.ru/fr/2025/03/nous-sommes-les-premiers-missionnaires-orthodoxes-en-rca-comment-se-developpe-leglise-russe-en-afrique/"
+      ]
+    },
+    {
+      "candidate_id": "cf-ru-beloko-apostle-mark",
+      "country": "CF",
+      "name": "Parish of the Apostle Mark in Béloko",
+      "status": "published",
+      "reason": "The sitting dean names Béloko Saint Mark as a parish in the same published interview. The diocese counts five active parishes and four can now be individually named including Bimbo. The remaining identity is held. A 2021 press account of a differently styled chapel in Pissa lacks accepted first-party affiliation or current confirmation.",
+      "sources": [
+        "https://exarchate-africa.ru/pressa-o-nas/my-pervye-pravoslavnye-missionery-v-czar-kak-razvivaetsya-russkaya-czerkov-v-afrike/",
+        "https://afrinz.ru/fr/2025/03/nous-sommes-les-premiers-missionnaires-orthodoxes-en-rca-comment-se-developpe-leglise-russe-en-afrique/",
+        "https://ndjonisango.com/2021/06/06/la-mission-russe-a-soutenu-la-paroisse-de-la-chapelle-orthodoxe-du-patriarcat-byzantin-dans-la-localite-de-pissa/"
+      ]
+    },
+    {
+      "candidate_id": "cf-ru-bimbo-apostle-andrew",
+      "country": "CF",
+      "name": "Parish of the Apostle Andrew in Bimbo",
+      "status": "visitor address verified on existing row",
+      "reason": "Local reporting locates the exact Saint Andrew church on rue Micheline. Government publication verifies the street and commune. The 2026 Exarchate reports worship at the same dedication in metropolitan Bangui, already reconciled to Bimbo in the governing roster. Do not create a duplicate Bangui body or assume the school compound has a separate entrance.",
+      "sources": [
+        "https://ndjonisango.com/2023/08/30/leglise-orthodoxe-de-centrafrique-celebre-la-fete-de-dormition-de-la-sainte-vierge-marie/",
+        "https://www.gouv.cf/realisation/58/lhotel-de-ville-et-le-marche-central-de-bimbo",
+        "https://exarchate-africa.ru/fr/dioceses_cat/diocese-dafrique-du-nord/"
+      ]
+    },
+    {
+      "candidate_id": "lr-ru-unreceived-communities",
+      "country": "LR",
+      "name": "Two communities in Liberia undergoing catechesis",
+      "status": "hold pending verified reception and exact body identity",
+      "reason": "The Exarchate in June 2024 reported two Protestant groups undertaking catechesis and seeking reception. No later canonical reception, name or public worship venue found. Hold. Coptic congregations have a separate communion.",
+      "sources": [
+        "https://exarchate-africa.ru/novosti/nachalas-missiya-russkoj-pravoslavnoj-czerkvi-v-liberii/",
+        "https://stpaul.stpaulcopticservice.org/countries/liberia/"
+      ]
     }
   ],
   "reconciliation": [
     {
       "issue": "Equatorial Guinea current diocesan aggregate and later exact bodies",
-      "result": "The public South African Diocese profile does not yet include Equatorial Guinea among the sixteen countries in its aggregate parish count. A direct July 2026 official report later establishes the Protection parish in Malabo and a second received community in Bata under Saint Sergius of Radonezh. Those two exact current bodies are published from the later evidence without changing the older aggregate.",
+      "result": "The South African Diocese profile does not yet include Equatorial Guinea in its aggregate. The direct July 2026 Exarchate report separately identifies the Protection parish in Malabo, Saint Sergius of Radonezh in Bata, and the consecrated chapel at the Russian Cultural Centre. The chapel is at the Polaris building. The later opening of the separately identified partner Russian House does not demonstrate a move.",
       "sources": [
         "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
-        "https://exarchate-africa.ru/fotoalbomy/ierej-georgij-maksimov-sovershil-poezdku-v-ekvatorialnuyu-gvineyu-2/"
+        "https://exarchate-africa.ru/fotoalbomy/ierej-georgij-maksimov-sovershil-poezdku-v-ekvatorialnuyu-gvineyu-2/",
+        "https://ahoraeg.com/sociedad/2026/07/21/centro-cultural-ruso-de-malabo-inaugura-una-casa-de-oracion-ortodoxa-en-sus-instalaciones-un-refugio-espiritual-para-la-comunidad-rusa/"
       ]
     },
     {
-      "issue": "Cameroon was already complete in its standalone package",
+      "issue": "Cameroon has a separate directory package",
       "result": "The existing Cameroon module publishes 24 exact current Moscow bodies and retains Alexandria and count-only remainders in its own ledger. This audit checked that work and adds no duplicate Cameroon row.",
       "sources": [
         "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
@@ -159,19 +234,20 @@
     },
     {
       "jurisdiction": "Moscow Patriarchate, North African Diocese",
-      "result": "The current roster and 2025-2026 body reports establish one exact current body in the Central African Republic. Chad has active Orthodox communities and current sacramental life, but the roster remains empty and the reports do not publish stable exact body names.",
+      "result": "The roster identifies the Central African Republic deanery and gives its current parish count. The dean and 2025-2026 exact body reports establish four individually identified parishes and one deanery. Current Chad sacramental activity is documented without stable body names.",
       "sources": [
-        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
-        "https://exarchate-africa.ru/novosti/na-prihode-apostola-andreya-v-czar-sostoyalos-tainstvo-kreshheniya/",
-        "https://exarchate-africa.ru/en/news/180-residents-of-cameroon-and-chad-received-the-sacrament-of-baptism/"
+        "https://exarchate-africa.ru/fr/dioceses_cat/diocese-dafrique-du-nord/",
+        "https://exarchate-africa.ru/pressa-o-nas/my-pervye-pravoslavnye-missionery-v-czar-kak-razvivaetsya-russkaya-czerkov-v-afrike/",
+        "https://exarchate-africa.ru/novosti/180-zhitelej-kameruna-i-chada-prinyali-tainstvo-kreshheniya-2/"
       ]
     },
     {
       "jurisdiction": "Moscow Patriarchate, South African Diocese",
-      "result": "The current diocesan scope and a direct July 2026 report establish two exact congregations in Equatorial Guinea. No exact current body is published for Sao Tome and Principe.",
+      "result": "The current diocesan scope and a direct July 2026 report establish two congregations and a consecrated chapel in Equatorial Guinea. No exact current body is published for Sao Tome and Principe.",
       "sources": [
         "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
-        "https://exarchate-africa.ru/fotoalbomy/ierej-georgij-maksimov-sovershil-poezdku-v-ekvatorialnuyu-gvineyu-2/"
+        "https://exarchate-africa.ru/fotoalbomy/ierej-georgij-maksimov-sovershil-poezdku-v-ekvatorialnuyu-gvineyu-2/",
+        "https://ahoraeg.com/sociedad/2026/07/21/centro-cultural-ruso-de-malabo-inaugura-una-casa-de-oracion-ortodoxa-en-sus-instalaciones-un-refugio-espiritual-para-la-comunidad-rusa/"
       ]
     },
     {

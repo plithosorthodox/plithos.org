@@ -1013,5 +1013,51 @@
       "The former and present Orthodox worship sites in Baraolt and Belin have separate identities where the first-party source describes both. The Bodoș and Herculian assignments and present use need reconciliation.",
       "The diocesan monastic roster supplies public phone contacts. It explicitly assigns Gura Izvorului to Toplița Monastery, which carries the shared phone numbers."
     ]
+  },
+  "covasna_harghita_church_reports_and_2025_county_register": {
+    "checked": "2026-12-16",
+    "released": [
+      "ro-covasna-bilbor-peter-paul-ephraim",
+      "ro-covasna-galautas-dormition",
+      "ro-covasna-platonesti-john-baptist",
+      "ro-covasna-capu-corbului-cross",
+      "ro-covasna-corbu-pentecost",
+      "ro-covasna-voslabeni-archangels",
+      "ro-covasna-gheorgheni-ii-nativity-theotokos",
+      "ro-covasna-gheorgheni-i",
+      "ro-covasna-gheorgheni-episcopal-metoch",
+      "ro-covasna-balan-entry-theotokos",
+      "ro-covasna-miercurea-peter-paul-andrew-chapel",
+      "ro-covasna-tulghes-parish",
+      "ro-covasna-sarmas-parish",
+      "ro-covasna-subcetate-parish",
+      "ro-covasna-vagani-parish",
+      "ro-covasna-toplita-ii",
+      "ro-covasna-toplita-vi",
+      "ro-covasna-cristuru-secuiesc-parish",
+      "ro-covasna-sfantu-gheorghe-old-george-church",
+      "ro-covasna-sfantu-gheorghe-parish-ii",
+      "ro-covasna-sfantu-gheorghe-parish-vi",
+      "ro-covasna-valcele-symeon-new-theologian",
+      "ro-covasna-toplita-healing-spring-monastery-chapel",
+      "ro-covasna-ladauti-parish",
+      "ro-covasna-barcani-ii"
+    ],
+    "sources": [
+      "https://episcopiacvhr.ro/sfanta-liturghie-arhiereasca-si-lucrarile-adunarii-eparhiale-din-episcopia-covasnei-si-harghitei/",
+      "https://episcopiacvhr.ro/prevenirea-abandonului-scolar/",
+      "https://hargitamegye.ro/wp-content/uploads/2025/08/Hot-219-2025.pdf#page=3",
+      "https://hargitamegye.ro/wp-content/uploads/2023/08/SF8-CULT-PATJ-HR.pdf#page=198"
+    ],
+    "notes": [
+      "Church dedications follow direct reports when available. A parish listed as active by the diocese without an independently pinned building is published at its locality in the parish category.",
+      "Gheorgheni II parish and the Gheorgheni episcopal dependency are separately named organizations. Their worship spaces are not treated as separate buildings without evidence.",
+      "Toplița Monastery Healing Spring Chapel and the separately named All Saints Skete have different dedications and are distinct records."
+    ],
+    "held": [
+      "Sărmaș Monastery church remains listed in the 2025 report as a foundation project. The parish is a separate, active body.",
+      "Porumbenii Mari received a 2025 planning allocation. Current public worship at the old church remains unverified.",
+      "The Harghita inventory lists several buildings at reused addresses, including the Franciscan complex in Miercurea-Ciuc and the former Greek Catholic church in Odorheiu Secuiesc. These require an exact current occupancy check."
+    ]
   }
 }

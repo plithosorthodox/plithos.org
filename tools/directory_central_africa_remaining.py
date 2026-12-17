@@ -2,8 +2,8 @@
 """Current exact bodies in the remaining Cameroon archdiocesan territory.
 
 Cameroon itself is already published by ``directory_cameroon``. Current
-official records establish one exact body in the Central African Republic
-and two in Equatorial Guinea. Chad and Sao Tome and Principe were audited,
+official records establish five exact bodies in the Central African Republic
+and three in Equatorial Guinea. Chad and Sao Tome and Principe were audited,
 but exact publishable bodies were not established there.
 
     python tools/directory_central_africa_remaining.py --check
@@ -21,6 +21,7 @@ from urllib.request import Request, urlopen
 
 
 CHECKED = "2026-11-28"
+FOLLOWUP_CHECKED = "2026-12-16"
 ROOT = Path(__file__).resolve().parent.parent
 LEDGER = (
     ROOT / "tools" / "directory_candidates" /
@@ -36,6 +37,29 @@ RU_CAR_CURRENT = (
     "https://exarchate-africa.ru/novosti/"
     "na-prihode-apostola-andreya-v-czar-sostoyalos-tainstvo-kreshheniya/"
 )
+RU_NORTH_FR = (
+    "https://exarchate-africa.ru/fr/dioceses_cat/diocese-dafrique-du-nord/"
+)
+RU_CF_DEAN_INTERVIEW = (
+    "https://exarchate-africa.ru/pressa-o-nas/"
+    "my-pervye-pravoslavnye-missionery-v-czar-kak-razvivaetsya-russkaya-czerkov-v-afrike/"
+)
+CF_DEAN_INTERVIEW_FR = (
+    "https://afrinz.ru/fr/2025/03/"
+    "nous-sommes-les-premiers-missionnaires-orthodoxes-en-rca-comment-se-developpe-leglise-russe-en-afrique/"
+)
+CF_BIMBO_ADDRESS = (
+    "https://ndjonisango.com/2023/08/30/"
+    "leglise-orthodoxe-de-centrafrique-celebre-la-fete-de-dormition-de-la-sainte-vierge-marie/"
+)
+RU_CF_BOALI_LITURGY = (
+    "https://exarchate-africa.ru/novosti/"
+    "v-nedelyu-2-yu-po-pashe-sovershena-liturgiya-v-novom-vremennom-hrame-svyatitelya-nikolaya-chudotvorcza-v-czar/"
+)
+RU_CF_BOALI_MEETING = (
+    "https://exarchate-africa.ru/novosti/"
+    "svyashhenniki-v-czar-vstretilis-s-subprefektom-i-merom-goroda-boali/"
+)
 RU_CHAD_CURRENT = (
     "https://exarchate-africa.ru/en/news/"
     "180-residents-of-cameroon-and-chad-received-the-sacrament-of-baptism/"
@@ -47,6 +71,14 @@ RU_SOUTH = (
 RU_GQ_CURRENT = (
     "https://exarchate-africa.ru/fotoalbomy/"
     "ierej-georgij-maksimov-sovershil-poezdku-v-ekvatorialnuyu-gvineyu-2/"
+)
+GQ_MALABO_CHAPEL = (
+    "https://ahoraeg.com/sociedad/2026/07/21/"
+    "centro-cultural-ruso-de-malabo-inaugura-una-casa-de-oracion-ortodoxa-en-sus-instalaciones-un-refugio-espiritual-para-la-comunidad-rusa/"
+)
+GQ_MALABO_CENTRE_ADDRESS = (
+    "https://ahoraeg.com/sociedad/2026/11/19/"
+    "la-universidad-estatal-de-san-petersburgo-abre-una-olimpiada-internacional-para-ecuatoguineanos-interesados-en-estudiar-en-rusia/"
 )
 RU_CONTACT = "https://exarchate-africa.ru/en/our-contacts/"
 RU_CONTACT_PT = "https://exarchate-africa.ru/pt/contatos/"
@@ -62,7 +94,8 @@ AX_CHAD_OLD = (
 
 
 def row(row_id, parent, country, rank, name, local, seat, sources,
-        emails, phones=None, contact_sources=None):
+        emails=None, phones=None, contact_sources=None, address=None,
+        checked=CHECKED):
     return {
         "id": row_id,
         "parent": parent,
@@ -72,13 +105,13 @@ def row(row_id, parent, country, rank, name, local, seat, sources,
         "local": local,
         "seat": seat,
         "country": country,
-        "address": [seat],
-        "emails": emails,
+        "address": [seat] if address is None else address,
+        "emails": emails or [],
         "phones": phones or [],
-        "checked": CHECKED,
-        "contact_checked": CHECKED,
+        "checked": checked,
+        "contact_checked": checked if emails or phones else None,
         "sources": sources,
-        "contact_sources": contact_sources or sources,
+        "contact_sources": (contact_sources or sources) if emails or phones else None,
     }
 
 
@@ -92,9 +125,45 @@ ROWS = {
             "Parish of the Apostle Andrew in Bimbo",
             "Приход апостола Андрея в Бимбо",
             "Bimbo",
-            [RU_NORTH, RU_CAR_CURRENT],
+            [RU_NORTH, RU_CAR_CURRENT, CF_BIMBO_ADDRESS],
             ["voyemawaregissaintclaire@gmail.com"],
             contact_sources=[RU_NORTH],
+            address=["Rue Micheline", "Bimbo, République centrafricaine"],
+            checked=FOLLOWUP_CHECKED,
+        ),
+        {
+            "id": "cf-ru-national-deanery",
+            "parent": "ru-north-africa",
+            "country": "CF",
+            "kind": "diocese",
+            "rank": "Deanery",
+            "name": "Deanery of the Central African Republic",
+            "local": "Doyenné de la République centrafricaine",
+            "seat": "Bimbo",
+            "sources": [RU_NORTH_FR, RU_CF_DEAN_INTERVIEW],
+            "checked": FOLLOWUP_CHECKED,
+            "emails": ["voyemawaregissaintclaire@gmail.com"],
+            "contact_sources": [RU_NORTH_FR],
+            "contact_checked": FOLLOWUP_CHECKED,
+        },
+        row(
+            "cf-ru-boali-saint-nicholas", "ru-north-africa", "CF", "Parish",
+            "Parish of Saint Nicholas the Wonderworker in Boali",
+            "Paroisse Saint-Nicolas le Thaumaturge à Boali", "Boali",
+            [RU_CF_BOALI_LITURGY, RU_CF_BOALI_MEETING, RU_CF_DEAN_INTERVIEW],
+            address=["Boali, République centrafricaine"], checked=FOLLOWUP_CHECKED,
+        ),
+        row(
+            "cf-ru-baboua-saint-xenia", "ru-north-africa", "CF", "Parish",
+            "Parish of Saint Xenia in Baboua", "Paroisse Sainte-Xénie à Baboua", "Baboua",
+            [RU_CF_DEAN_INTERVIEW, CF_DEAN_INTERVIEW_FR, RU_NORTH_FR],
+            address=["Baboua, République centrafricaine"], checked=FOLLOWUP_CHECKED,
+        ),
+        row(
+            "cf-ru-beloko-apostle-mark", "ru-north-africa", "CF", "Parish",
+            "Parish of the Apostle Mark in Béloko", "Paroisse Saint-Marc-Apôtre à Béloko", "Béloko",
+            [RU_CF_DEAN_INTERVIEW, CF_DEAN_INTERVIEW_FR, RU_NORTH_FR],
+            address=["Béloko, République centrafricaine"], checked=FOLLOWUP_CHECKED,
         ),
     ],
     "ru-south-africa": [
@@ -132,27 +201,38 @@ ROWS = {
             ["+7 495 980 54 20"],
             [RU_CONTACT, RU_CONTACT_PT],
         ),
+        row(
+            "gq-ru-malabo-russian-cultural-centre-chapel", "ru-south-africa", "GQ", "Chapel",
+            "Orthodox Chapel at the Russian Cultural Centre in Malabo",
+            "Casa de Oración Ortodoxa del Centro Cultural Ruso de Malabo", "Malabo",
+            [RU_GQ_CURRENT, GQ_MALABO_CHAPEL, GQ_MALABO_CENTRE_ADDRESS],
+            address=[
+                "Centro Cultural Ruso, Edificio Polaris, al lado del antiguo Ayuntamiento",
+                "Malabo, Guinea Ecuatorial",
+            ],
+            checked=FOLLOWUP_CHECKED,
+        ),
     ],
 }
 
 ALL_ROWS = [item for rows in ROWS.values() for item in rows]
 ENGLISH_NAMES = {item["id"]: item["name"] for item in ALL_ROWS}
 ENGLISH_SEATS = {item["seat"]: item["seat"] for item in ALL_ROWS}
-EXPECTED = {"ru-north-africa": 1, "ru-south-africa": 2}
+EXPECTED = {"ru-north-africa": 5, "ru-south-africa": 3}
 EXPECTED_SUMMARY = {
-    "by_country": {"CF": 1, "GQ": 2},
-    "by_parent": {"ru-north-africa": 1, "ru-south-africa": 2},
-    "by_rank": {"Community": 1, "Parish": 2},
-    "total": 3,
-    "contact_bodies": 3,
-    "email_bodies": 3,
+    "by_country": {"CF": 5, "GQ": 3},
+    "by_parent": EXPECTED,
+    "by_rank": {"Chapel": 1, "Community": 1, "Deanery": 1, "Parish": 5},
+    "total": 8,
+    "contact_bodies": 4,
+    "email_bodies": 4,
     "phone_bodies": 2,
-    "public_email_values": 7,
+    "public_email_values": 8,
     "public_phone_values": 2,
     "body_owned_sites": 0,
-    "address_bodies": 3,
+    "address_bodies": 7,
 }
-ALLOWED_RANKS = {"Community", "Parish"}
+ALLOWED_RANKS = {"diocese": {"Deanery"}, "parish": {"Chapel", "Community", "Parish"}}
 FORBIDDEN = ("\u2013", "\u2014", "\u2018", "\u2019", "\u201c", "\u201d", "\ufffd")
 
 
@@ -172,13 +252,13 @@ def clean(source):
     item = {key: value for key, value in source.items()
             if value not in (None, "", [])}
     row_id = item.get("id")
-    if item.get("checked") != CHECKED:
+    if item.get("checked") not in {CHECKED, FOLLOWUP_CHECKED}:
         raise ValueError("%s has the wrong checked date" % row_id)
     if not row_id or not re.fullmatch(r"[a-z0-9-]+", row_id):
         raise ValueError("%s is not a stable ASCII id" % row_id)
     if item.get("country") not in COUNTRIES:
         raise ValueError("%s has an unexpected country" % row_id)
-    if item.get("kind") != "parish" or item.get("rank") not in ALLOWED_RANKS:
+    if item.get("rank") not in ALLOWED_RANKS.get(item.get("kind"), set()):
         raise ValueError("%s has an unsupported type" % row_id)
     for key in ("name", "local", "seat"):
         if not item.get(key):
@@ -201,7 +281,7 @@ def clean(source):
             len(re.sub(r"\D", "", value)) < 8 for value in phones):
         raise ValueError("%s has invalid or duplicate phone" % row_id)
     if emails or phones:
-        if item.get("contact_checked") != CHECKED:
+        if item.get("contact_checked") != item.get("checked"):
             raise ValueError("%s lacks a current contact check" % row_id)
         item["contact_sources"] = bounded_https(
             item.get("contact_sources"), "%s contact" % row_id)
@@ -232,7 +312,7 @@ def summary(rows):
 
 def check_ledger():
     ledger = json.loads(LEDGER.read_text(encoding="utf-8"))
-    if (ledger.get("v") != 1 or ledger.get("checked") != CHECKED or
+    if (ledger.get("v") != 1 or ledger.get("checked") != FOLLOWUP_CHECKED or
             ledger.get("countries") != ["CF", "CM", "GQ", "ST", "TD"]):
         raise ValueError("candidate ledger header is stale")
     if ledger.get("published_summary") != EXPECTED_SUMMARY:
@@ -241,7 +321,7 @@ def check_ledger():
         raise ValueError("zero-body audit is out of sync")
     candidates = ledger.get("candidates") or []
     audits = ledger.get("official_jurisdiction_audit") or []
-    if len(candidates) != 8 or len(audits) != 5:
+    if len(candidates) != 14 or len(audits) != 5:
         raise ValueError("candidate or jurisdiction audit count is stale")
     ids = [entry.get("candidate_id") for entry in candidates]
     if len(ids) != len(set(ids)) or any(not value for value in ids):
@@ -330,7 +410,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("Remaining central Africa: 3 current exact bodies in the Central "
+    print("Remaining central Africa: 8 current exact bodies in the Central "
           "African Republic and Equatorial Guinea; Chad and Sao Tome and "
           "Principe audited without an exact publishable body")
     if args.check_live:

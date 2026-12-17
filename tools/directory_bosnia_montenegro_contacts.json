@@ -18746,7 +18746,17 @@
     "checked": "2026-12-16"
   },
   "ba-sr-db-sokolac-saint-paraskeva": {
-    "parent": "ba-sr-db-sokolac-church-municipality"
+    "parent": "ba-sr-db-sokolac-church-municipality",
+    "address": [
+      "Mali Zejtinlik Memorial Cemetery, Sokolac",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/vijest2806.html",
+      "https://www.mitropolijadabrobosanska.org/vijest3386.html",
+      "https://www.opstinasokolac.net/2019/10/27/obiljezena-slava-hrama-svete-petke-u-malom-zejtinliku/"
+    ],
+    "checked": "2026-12-16"
   },
   "ba-sr-db-pale-archangel-gabriel-cathedral": {
     "parent": "ba-sr-db-pale-church-municipality"
@@ -18968,6 +18978,36 @@
       "https://www.mitropolijadabrobosanska.org/vijest3250.html",
       "https://www.mitropolijadabrobosanska.org/vijest1597.html",
       "https://katera.news/praznik-svetog-varnave-hvostanskog-na-vranjesu-vazno-mjesto-okupljanja-vjernika"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-db-derventa-milici-pentecost": {
+    "parent": "ba-sr-db-jeremici-church-municipality",
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/vijest3280.html",
+      "https://www.mitropolijadabrobosanska.org/vijest1547.html",
+      "https://www.mitropolijadabrobosanska.org/vijest2890.html"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-db-koprivno-milici-peter-and-paul": {
+    "parent": "ba-sr-db-jeremici-church-municipality",
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/vijest2296.html",
+      "https://www.eparhijazt.com/sr/news/vijesti-iz-eparhije/bogosluzenja/669.arhijerejska-liturgija-u-kravici-i-osvecenje-svetosavskog-doma-u-koprivnom.html",
+      "https://opstinamilici.org/fajlovi/nacrt_turisticka_valorizacija_dobara.pdf#page=46"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-db-nova-kasaba-holy-prophet-elijah": {
+    "parent": "ba-sr-db-milici-church-municipality",
+    "address": [
+      "Nova Kasaba, Milići",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/vijest2691.html",
+      "https://www.magic.ba/2023/11/mitropolit-dabrobosanski-hrizostom-osvestao-hram-u-novoj-kasabi/"
     ],
     "checked": "2026-12-16"
   }

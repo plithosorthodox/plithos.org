@@ -46,7 +46,9 @@
     "ge-chqondidi": 26,
     "ge-tsageri": 21,
     "ge-mestia": 30,
-    "ge-senaki": 10
+    "ge-senaki": 14,
+    "ge-margveti": 12,
+    "ge-tqibuli": 16
   },
   "candidates": [
     {
@@ -5370,6 +5372,153 @@
         "name": "Dormition in Dzveli Senaki",
         "reason": "2009 official clergy appointment known, but current mapping identifies Nativity of Christ in Dzveli Senaki. Verify distinct venue or dedication before publishing.",
         "url": "https://mematiane.ge/subproduct-details.php?id=14669"
+      }
+    ]
+  },
+  "senaki_chkhorotsqu_second": {
+    "checked": "2026-12-16",
+    "scope": "Eparchy of Senaki and Chkhorotsqu, second packet",
+    "authority": [
+      "https://patriarchate.ge/eparchs/25",
+      "https://senaki.gov.ge/2025/11/09/%E1%83%A1%E1%83%9D%E1%83%A4%E1%83%94%E1%83%9A-%E1%83%98%E1%83%A1%E1%83%A3%E1%83%9A%E1%83%90%E1%83%A8%E1%83%98-%E1%83%AC%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90-%E1%83%91%E1%83%90%E1%83%A0/",
+      "https://mematiane.ge/subproduct-details.php?id=17615"
+    ],
+    "covered": [
+      "ge-senaki-isula-saint-barbara",
+      "ge-senaki-mukhuri-saint-nicholas",
+      "ge-senaki-kveda-chkhorotsqu-saint-george",
+      "ge-senaki-ochkhomuri-saint-barbara"
+    ],
+    "notes": [
+      "The Senaki municipality identifies the 2025 Metropolitan consecration of Saint Barbara at Isula. The April 2026 report also records a liturgy in the same church.",
+      "The November 2025 clergy profile names the current minister of both Mukhuri Saint Nicholas and Kveda Chkhorotsqu Saint George, as well as the first packet's Chkhorotsqu cathedral. The travel guide confirms current use and the 2006 building in Mukhuri. Its description mentions Saints George and Nicholas together. The name here follows the clergy appointment and the guide's heading. Mukhuri's separate Sachikovani Saint George ruins are not listed.",
+      "The exact Kveda Chkhorotsqu settlement is explicit in the minister's appointment and independent venue listing. The 2009 Saint George appointment without the settlement prefix does not establish another town site.",
+      "Ochkhomuri is in the Lesichine community of Chkhorotsqu municipality. The local history identifies one physical building with its current dedication to Saint Barbara and former dedication to the Resurrection. It records restored canonical liturgy, a parish and a later ordination. The 2008 church press independently names the restoration and bishop's role.",
+      "No current direct public contact or own website verified."
+    ],
+    "hold": [
+      {
+        "name": "Eki Church of Saint John the Baptist",
+        "reason": "The Patriarchate newsletter archive adds the 28 July 2016 rededication, but the 2023 road-access works and May 2026 heritage visitor description add no current recurring worship or monastic presence. Keep separate from the Eki Three Hierarchs church consecrated in 2024.",
+        "url": "https://mematiane.ge/docs/17525725546876228aa5ba4.pdf#page=17"
+      },
+      {
+        "name": "Nakiani Savior Church and Leqarche chapel",
+        "reason": "Exact location and 2026 exterior of the Savior's church are documented. Current public Georgian Orthodox worship is unconfirmed. Building works are reported for Leqarche.",
+        "url": "https://chkhorotsku.ge/nakianimatskhovari/"
+      }
+    ]
+  },
+  "margveti_ubisi_first": {
+    "checked": "2026-12-16",
+    "scope": "Eparchy of Margveti and Ubisi, Zestaponi and Kharagauli municipalities, first packet",
+    "authority": [
+      "https://patriarchate.ge/eparchs/33",
+      "https://orthodoxy.ge/tsnobarebi/eparqiebi.htm",
+      "https://www.georgianencyclopedia.ge/en/form/29860"
+    ],
+    "covered": [
+      "ge-margveti-zestaponi-dormition-cathedral",
+      "ge-margveti-kharagauli-nativity-christ-cathedral",
+      "ge-margveti-zestaponi-kvaliti-holy-new-martyrs",
+      "ge-margveti-zestaponi-mziguli-archangels",
+      "ge-margveti-ubisi-saint-george-monastery",
+      "ge-margveti-tabakini-saint-george-monastery",
+      "ge-margveti-ilemi-saint-george",
+      "ge-margveti-gantiadi-holy-trinity-monastery",
+      "ge-margveti-kveda-kvaliti-saint-george",
+      "ge-margveti-leghvani-saint-george-monastery",
+      "ge-margveti-partskhnali-kakhori-saints-kyriakos-julitta",
+      "ge-margveti-kharagauli-ghomieti-saint-anthony"
+    ],
+    "notes": [
+      "Current eparchy coverage is Zestaponi and Kharagauli municipalities. The pre-2021 historic boundary including Tqibuli and Terjola is not used. No Margveti child shard was present at comparison.",
+      "A 2026 diocesan pilgrimage report identifies both cathedrals, Ubisi Monastery and the new Zestaponi Holy New Martyrs church. The Orthodox Journalists Union gives the latter's first liturgy and later Sunday service, and separately reports 2026 church use in the Mziguli neighborhood and Ilemi.",
+      "The Kharagauli municipality and published clergy identify the fuller cathedral dedication to the Nativity of Christ and Twelve Apostles. Selected locality comes from the matching venue listing. A machine-aggregated point suggests 9 April Street but has not been independently established.",
+      "Zestaponi Dormition's address is the precise independently mapped public site. The directory's temporary closed marker is not relied on for canonical status.",
+      "Tabakini's church directory explicitly lists the abbot's then-formatted monastery visitor telephone. The abbot's newer public contact listing confirms the modern number and a 2025 visit by students confirms his continuing role. The tourism guide records the Twelve Apostles chapel in the same monastery grounds, so this is one row. The third-party directory associates its email with a separate ethnographic center and kennel. Legacy tabakini.ge no longer returned a current own site.",
+      "Holy Trinity and Pentecost names for the Gantiadi monastery refer to one site and abbot, with the former name used in the 2026 diocesan worship report. Sameba is the diocesan description of the locality alongside its civil village name Gantiadi.",
+      "The 2025 clerical publication explicitly confirms the archimandrite's current abbacy at Leghvani. The district press also records public visits and distinguishes the Saint George monastery and another dedication to Saint Andrew at the village. Only the contemporary verified monastery is included.",
+      "The Kakhori mountain church was reconsecrated under its current title. The Georgia National Parliamentary Library preserves the July 2025 report about its continuing feast. Local reporting also retains its former Saint George name. One church row is recorded for the mountain precinct.",
+      "Archimandrite Anton's profile contains the Patriarchate's exact 2018 consecration notice and the same town's worship point is identified independently. The cathedral occupies a different location."
+    ],
+    "hold": [
+      {
+        "name": "Eparchy headquarters and Saint John the Baptist Church in Zestaponi",
+        "reason": "Municipal capital budget establishes the separately named Chinchris Saint John precinct and an eparchy residence on the grounds. Current public office contact, house number and recurring worship still need independent confirmation.",
+        "url": "https://zestafoni.gov.ge/img/file/2023-04-01/file12.pdf#page=24"
+      },
+      {
+        "name": "Quick to Hear Convent at Vakhani",
+        "reason": "Patriarchate bulletin verifies the 2014 consecration, community and former superior. Different recent clergy summaries give inconsistent timelines, and a current convent event or schedule is needed.",
+        "url": "https://mematiane.ge/docs/1752569334687615f68e11b.pdf#page=23"
+      },
+      {
+        "name": "Saint Nicholas Church in Zestaponi's Saqavria neighborhood",
+        "reason": "2011 authoritative consecration is archived. The 2025 clergy record does not establish the priest still serves this church. Independent mapping confirms a city church of this title without neighborhood text, leaving identity and worship to corroborate.",
+        "url": "https://mematiane.ge/subproduct-details.php?id=20186"
+      }
+    ]
+  },
+  "tqibuli_terjola_first": {
+    "checked": "2026-12-16",
+    "scope": "Eparchy of Tqibuli and Terjola, first packet",
+    "authority": [
+      "https://patriarchate.ge/eparchs/53",
+      "https://www.orthodoxy.ge/samartali/oqmi_21-12-06.htm"
+    ],
+    "covered": [
+      "ge-tqibuli-terjola-annunciation-cathedral",
+      "ge-tqibuli-tqibuli-saint-george-cathedral",
+      "ge-tqibuli-akhalterjola-david-the-builder",
+      "ge-tqibuli-ghvankiti-holy-trinity",
+      "ge-tqibuli-bardubani-david-and-constantine-mkheidze",
+      "ge-tqibuli-satsire-holy-trinity",
+      "ge-tqibuli-kursebi-resurrection",
+      "ge-tqibuli-sikhtarva-transfiguration",
+      "ge-tqibuli-naboslevi-saint-george",
+      "ge-tqibuli-kitkhiji-prophet-elijah",
+      "ge-tqibuli-gurna-saint-george",
+      "ge-tqibuli-kveda-chqepi-saint-george",
+      "ge-tqibuli-khresili-holy-archangels",
+      "ge-tqibuli-ojola-dormition-theotokos-monastery",
+      "ge-tqibuli-kveda-simoneti-holy-trinity-monastery",
+      "ge-tqibuli-kveda-simoneti-saint-konstanti-kakhi-convent"
+    ],
+    "notes": [
+      "The official Synod decree created the eparchy in 2006. Parent ID uses established Tqibuli. The current official eparchy page carries the national Patriarchate footer address and phones. Neither is duplicated as local contact.",
+      "Current clergy for the Tqibuli Saint George cathedral are named in 2026. Local news places Saint George by its neighboring park and the visitor listing supplies the street. The future Okriba Holy Trinity Cathedral is a separate construction project on the neighboring square.",
+      "Terjola municipality names the Annunciation cathedral and the 2025 ordination confirms its use. Its visitor address is the central park landmark. The January 2024 local paper also mentions separate Feasts of the Cross and Icons of the Mother of God venues in the procession report; more identification is needed.",
+      "Current episcopal celebrations or active clergy verify Akhalterjola, Ghvankiti, Bardubani, Satsire, Kursebi Resurrection, Sikhtarva, Naboslevi, Kitkhiji and Gurna. The formal appointment of the Kveda Chqepi rector and 2024 consecration of Khresili are documented in his recent profile. Kursebi Resurrection and Saint George Kashveti are separate dedications in source records; only Resurrection's current venue has been confirmed.",
+      "The 2025 diocesan records identify a functioning men's Holy Trinity monastery and women's Saint Konstanti Kakhi convent separately in Kveda Simoneti. The convent account describes a distinct construction and name and the exact village is corroborated. Ojola's current monastic status is corroborated by the 2025 episcopal event and the historic locality by Ilia State University.",
+      "No current own parish phone, email or website was corroborated. Current monks or rectors are used only as attribution evidence where their public role contacts were not sourced.",
+      "Gelati and Motsameta are already published under ge-kutaisi. Their canonical affiliation and all existing stable IDs are maintained even though civil maps place the complexes in Tqibuli municipality."
+    ],
+    "hold": [
+      {
+        "name": "Okriba Holy Trinity Cathedral in Tqibuli",
+        "reason": "Building announced and fundraising established at the site adjacent to Saint George. No opening or recurring worship located.",
+        "url": "https://top-news.ge/main-news/3087-.html"
+      },
+      {
+        "name": "Kursebi Saint Nicholas Church",
+        "reason": "2026 monk profile names this dedication separately but no visitor location or additional recent worship corroboration is found. Retain separately from confirmed Resurrection parish.",
+        "url": "https://mematiane.ge/subproduct-details.php?id=29503"
+      },
+      {
+        "name": "Terjola Saint George and Icons of the Mother of God",
+        "reason": "The municipality newspaper describes the 2024 procession endpoints but leaves ambiguity in precise dedication and independent current location.",
+        "url": "https://terjola.gov.ge/upload/page/file/3d6d58d229da82f2294ac6000ddb26a8.pdf#page=1"
+      },
+      {
+        "name": "Sarbevi Saint Nicholas, Akhaldaba Saint George and Jonia Saint George",
+        "reason": "Consecrations of respective churches are documented in 2020, 2021 and 2016. Hold until direct recent parish service or ongoing appointments corroborate their current worship.",
+        "url": "https://www.mematiane.ge/product-details.php?id=14924"
+      },
+      {
+        "name": "Gogni Saint George Karugdabeli",
+        "reason": "Current record describes a canonical church and monastery project as under construction. Additional local holy-place reporting does not establish an operating separate monastery.",
+        "url": "https://mematiane.ge/churches.php"
       }
     ]
   }

@@ -10879,5 +10879,108 @@
     ],
     "before_shard_rows": 247,
     "after_shard_rows": 255
+  },
+  "ba_dabar_zahumlje_monastic_memorial_venues": {
+    "v": 1,
+    "country": "BA",
+    "checked": "2026-12-16",
+    "scope": "Karno, Bratunac and Tvrdoš subsidiary worship venues with recurrent church use",
+    "ready": [
+      {
+        "id": "ba-sr-db-karno-saint-nikolaj-chapel",
+        "proof": "The Metropolitanate records the celebration of the chapel dedication inside this separately dedicated chapel in May 2025 and May 2026. The monastery itself documents travel directions."
+      },
+      {
+        "id": "ba-sr-db-bratunac-city-cemetery-memorial-worship-site",
+        "proof": "Diocesan reports in 2025 and 2026 both document procession from the Bratunac parish church to the city cemetery for public memorial prayers, distinct from the church site. The municipality locates the memorial cross at the city and military cemetery complex."
+      },
+      {
+        "id": "ba-sr-zah-tvrdos-resurrection-cemetery-chapel",
+        "proof": "The 2021 diocesan announcement names the precise chapel and grave of Bishop Atanasije. The residential diocese and the attending Diocese of Mileševa independently report subsequent prayers at the same grave in 2025 and 2026, respectively."
+      }
+    ],
+    "held": [
+      {
+        "site": "Saint Nikolaj dependency at Kragivode, Srebrenica",
+        "reason": "A separate building outside the Karno Monastery that was under construction in the verified 2026 report. Publication waits for evidence of actual worship at this site.",
+        "source": "https://www.mitropolijadabrobosanska.org/vijest3258.html"
+      },
+      {
+        "site": "Rašića gaj near Vlasenica",
+        "reason": "The 2026 Metropolitanate report explicitly calls this the first memorial prayer ever held there. A second known event or a public recurring schedule is needed for an open-air venue.",
+        "source": "https://www.mitropolijadabrobosanska.org/vijest3308.html"
+      },
+      {
+        "site": "Žanjice Island, Montenegro",
+        "reason": "The standing directory identity is already present and is not duplicated. Historical Zahumlje material describes the site as a Tvrdoš dependency. Current administrative responsibility for the island monastery was not independently established to the standard needed to replace the current parent.",
+        "source": "https://eparhija-zahumskohercegovacka.org/proslavljena-hramovna-slava-manastira-zanjica/"
+      }
+    ],
+    "contact": "No venue-specific public contacts surfaced. The churches or monasteries that administer the sites remain the public points of contact.",
+    "shard_counts": {
+      "sr-dabar-bosna": {
+        "before": 255,
+        "after": 257
+      },
+      "sr-zahumlje-herzegovina": {
+        "before": 263,
+        "after": 264
+      }
+    },
+    "released_ids": [
+      "ba-sr-db-karno-saint-nikolaj-chapel",
+      "ba-sr-db-bratunac-city-cemetery-memorial-worship-site",
+      "ba-sr-zah-tvrdos-resurrection-cemetery-chapel"
+    ],
+    "updated_ids": []
+  },
+  "ba_dabar_milici_sokolac_authority_followup": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "country": "BA",
+    "scope": "Exact parish authority around Milići and the Sokolac cemetery church",
+    "decisions": [
+      {
+        "id": "ba-sr-db-derventa-milici-pentecost",
+        "reason": "The activity is current in 2026. The previous official Derventa report names Father Duško Gligić as the responsible pastor, and the 2024 metropolitan report names him as the Jeremići pastor."
+      },
+      {
+        "id": "ba-sr-db-koprivno-milici-peter-and-paul",
+        "reason": "The historic official eparchial site names Koprivno as part of Jeremići. The current Metropolitanate confirms the Jeremići parish priest hosted the dedication at this specific temple in 2022."
+      },
+      {
+        "id": "ba-sr-db-nova-kasaba-holy-prophet-elijah",
+        "reason": "The Milići parish priest states that the church transferred to Milići Parish in October 2015. His pastoral role and the 2023 reconsecration are independently confirmed by the governing Metropolitanate."
+      },
+      {
+        "id": "ba-sr-db-dukici-saint-procopius-chapel",
+        "reason": "The Dabar-Bosna bishop consecrated the existing chapel in October 2024 and celebrated a Eucharistic service immediately afterward. Two parish priests attended the preceding official inspection; only the higher Srebrenica-Podrinje Deanery is entered as a firm parent."
+      },
+      {
+        "id": "ba-sr-db-sokolac-saint-paraskeva",
+        "reason": "The Metropolitanate and town both identify the existing church as standing at the Mali Zejtinlik Memorial Cemetery. The official December 2026 service notice refers to the same temple."
+      }
+    ],
+    "held": [
+      {
+        "name": "Svetogorska 6, Milići",
+        "reason": "The former Zvornik-Tuzla parish profile identified this as the priest’s address and redirected on current readback. The stand-alone institutional address already in the directory has separate evidence."
+      }
+    ],
+    "shard_counts": {
+      "sr-dabar-bosna": {
+        "before": 257,
+        "after": 258
+      }
+    },
+    "released_ids": [
+      "ba-sr-db-dukici-saint-procopius-chapel"
+    ],
+    "updated_ids": [
+      "ba-sr-db-derventa-milici-pentecost",
+      "ba-sr-db-koprivno-milici-peter-and-paul",
+      "ba-sr-db-nova-kasaba-holy-prophet-elijah",
+      "ba-sr-db-sokolac-saint-paraskeva"
+    ]
   }
 }
