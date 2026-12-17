@@ -15550,6 +15550,35 @@ ROWS['sr-bihac-petrovac'].extend(
   'country': 'BA',
   'checked': '2026-12-16'}])
 
+# Separate working chapels at Sase Mine and Ozerkovići Monastery.
+ROWS['sr-dabar-bosna'].extend(
+[{'id': 'ba-sr-db-sase-mine-saint-barbara-chapel',
+  'parent': 'ba-sr-db-srebrenica-podrinje-deanery',
+  'name': 'Saint Barbara Chapel at Sase Mine',
+  'local': 'Капела Свете великомученице Варваре у руднику Сасе',
+  'seat': 'Sase, Srebrenica',
+  'address': ['Rudnik Sase', 'Sase, Srebrenica', 'Bosnia and Herzegovina'],
+  'sources': ['https://www.mitropolijadabrobosanska.org/vijest3282.html',
+              'https://mitropolijadabrobosanska.org/2020.html',
+              'https://spc.rs/sr/news/iz-zivota-crkve/16864.kapela-svete-mucenice-varvare-u-rudniku-%E2%80%9Esase%E2%80%9C.html'],
+  'kind': 'parish',
+  'rank': 'Chapel',
+  'country': 'BA',
+  'checked': '2026-12-16'},
+ {'id': 'ba-sr-db-ozerkovici-saint-seraphim-of-sarov-chapel',
+  'parent': 'ba-sr-db-monastery-manastir-svete-trojice-ozerkovici',
+  'name': 'Saint Seraphim of Sarov Chapel at Ozerkovići Monastery',
+  'local': 'Капела Светог Серафима Саровског у манастиру Озерковићи',
+  'seat': 'Ozerkovići, Sokolac',
+  'address': ['Ozerkovići bb', '71350 Sokolac', 'Bosnia and Herzegovina'],
+  'sources': ['https://www.mitropolijadabrobosanska.org/vijest3204.html',
+              'https://www.mitropolijadabrobosanska.org/vijest3123.html',
+              'https://manastirozerkovici.com/kontakt/'],
+  'kind': 'parish',
+  'rank': 'Chapel',
+  'country': 'BA',
+  'checked': '2026-12-16'}])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_bosnia_montenegro_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -15641,7 +15670,7 @@ EXPECTED = {
     "sr-banja-luka": 341,
     "sr-bihac-petrovac": 215,
     "sr-budimlja-niksic": 111,
-    "sr-dabar-bosna": 258,
+    "sr-dabar-bosna": 260,
     "sr-milesevo": 26,
     "sr-montenegro-littoral": 202,
     "sr-zahumlje-herzegovina": 264,

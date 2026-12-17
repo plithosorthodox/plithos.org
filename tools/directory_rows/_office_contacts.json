@@ -536,13 +536,21 @@
   },
   "ax-bujumbura": {
     "emails": [
+      "imburudi@gmail.com",
       "isaaktsapogloy@gmail.com",
-      "imburudi@gmail.com"
+      "bonanebasile@yahoo.fr"
+    ],
+    "phones": [
+      "+257 72314333",
+      "+30 6977376085",
+      "+257 75767815",
+      "+243 821494657"
     ],
     "contact_sources": [
+      "https://www.patriarchateofalexandria.com/archdioceses/holy-diocese-of-bujumbura-and-burundi/?lang=en",
       "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-mpoyzoympoyras-kai-mpoyroynti/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16"
   },
   "ax-bukoba": {
     "phones": [

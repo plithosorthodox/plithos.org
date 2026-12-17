@@ -11298,5 +11298,49 @@
         "source": "https://www.eparhijabihackopetrovacka.org/ilindan-u-rmnju/"
       }
     ]
+  },
+  "ba_dabar_ozerkovici_sase_zavait": {
+    "v": 1,
+    "country": "BA",
+    "checked": "2026-12-16",
+    "scope": "Recent Dabar-Bosna archive verification of physical chapels and exact parish authority",
+    "shard_counts": {
+      "sr-dabar-bosna": {
+        "before": 258,
+        "after": 260
+      }
+    },
+    "new_rows": [
+      {
+        "id": "ba-sr-db-sase-mine-saint-barbara-chapel",
+        "reason": "The diocese records the mine chapel being consecrated in 2019 and the bishop celebrating Liturgy in it in 2026, with the Srebrenica-Podrinje dean. A 2019 report distinguishes the mine property from adjacent Sase Monastery. No separate public chapel phone, mail or website was verified."
+      },
+      {
+        "id": "ba-sr-db-ozerkovici-saint-seraphim-of-sarov-chapel",
+        "reason": "The diocese identifies the chapel in the monastery residence and reports repeated Liturgies in it in 2025 and 2026. The monastery publishes the streetless campus address, phone and email under its own row."
+      }
+    ],
+    "corrections": [
+      {
+        "id": "ba-sr-db-zavait-saint-kyriaki",
+        "reason": "The May 2025 diocesan article explicitly locates the church in Tetim Parish. The parish and diocesan announcement and 2026 consecration confirm the dedicated church."
+      },
+      {
+        "id": "ba-sr-db-monastery-manastir-svete-trojice-ozerkovici",
+        "reason": "The monastery supplies its site address and continues to publish the same role phone and email on its dedicated contact page. Record the address locality in the row and cite direct contact provenance."
+      }
+    ],
+    "held": [
+      {
+        "name": "Prophet Elijah Cemetery Church in Nova Slatina",
+        "reason": "The national Church records consecration on August 2, 2026. Exact municipality and parish are unresolved. The pre-existing Srednja Slatina Church under a different bishop and eparchy must not be paired to this article.",
+        "source": "https://spc.rs/sr/news/17499.osvestana-dva-hrama-i-parohijski-dom-u-eparhiji-banjaluckoj.html"
+      },
+      {
+        "name": "Tetim-Čelebići Church Municipality telephone",
+        "reason": "A commercial register prints a telephone for the legal organization and a local address. No first-party church or governmental page corroborates the telephone. Retain as a lead without publishing.",
+        "source": "https://www.companywall.ba/firma/srpska-pravoslavna-crkvena-opstina-tetimska-u-foci/MMxHN84x0"
+      }
+    ]
   }
 }

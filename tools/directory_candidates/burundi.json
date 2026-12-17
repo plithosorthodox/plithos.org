@@ -1,54 +1,70 @@
 {
   "v": 1,
   "country": "BI",
-  "checked": "2026-11-15",
+  "checked": "2026-12-16",
   "method": "Current official patriarchal, diocesan, exarchate, and mission records were used to establish named Eastern Orthodox bodies in Burundi. Search engines and maps were used only to discover competent first-party sources. Overlapping canonical jurisdictions are preserved without adjudication. Unnamed communities, construction-only records, and administrative centres not established as worship bodies remain held.",
   "published_summary": {
-    "ax-bujumbura": 2,
-    "ru-south-africa": 1,
-    "total": 3
+    "ax-bujumbura": 4,
+    "ru-south-africa": 5,
+    "total": 9
   },
   "candidates": [
     {
-      "candidate_id": "bi-ax-gihunge-saints-athanasius-john",
-      "parent": "ax-bujumbura",
+      "candidate_id": "bi-ru-burambi-community",
+      "parent": "bi-ru-burundi-deanery",
       "country": "BI",
-      "name": "Church of Saints Athanasios the Great and John the Theologian in Gihunge",
-      "status": "hold until current completion and ordinary worship are established",
-      "reason": "An official 2023 patriarchal visit records the consecration service for this church while explicitly describing it as under completion. No later competent official source found in this pass establishes completion or current ordinary worship.",
+      "name": "Burambi and Saint Sergius",
+      "status": "hold pending confirmation of a separate body or secondary worship site",
+      "reason": "A January 2024 official report calls a worship site in Burambi Saint Sergius. The 2026 Paschal and September accounts distinguish the Burambi community from Saint Sergius in Rumonge town. No exact evidence resolves whether Burambi is a separately organized parish sharing the dedication, or another worship site used by the existing parish. Keep this location in the review queue until clarified.",
       "sources": [
-        "https://www.patriarchateofalexandria.com/burundi-accepts-orthodoxy/?lang=en"
+        "https://exarchate-africa.ru/fr/actualite/lexarchat-patriarcal-dafrique-aide-les-fideles-orthodoxes-du-burundi/",
+        "https://exarchate-africa.ru/novosti/pravoslavnye-obshhiny-v-burundi-vstretili-prazdnik-voskreseniya-hristova/",
+        "https://exarchate-africa.ru/novosti/v-burundi-postroen-vremennyj-hram-i-okazana-pomoshh-shkolnikam-iz-nuzhdayushhihsya-semej/"
+      ]
+    },
+    {
+      "candidate_id": "bi-ru-three-mission-communities",
+      "parent": "bi-ru-burundi-deanery",
+      "country": "BI",
+      "name": "Vyanda, Gitega and Muyinga",
+      "status": "hold pending current public worship sources",
+      "reason": "The Exarchate identifies these communities for school aid. Its missionary visit records discussions with interested groups in Gitega and Muyinga. No separate recurring worship venue or dedication is verified for these three places.",
+      "sources": [
+        "https://exarchate-africa.ru/novosti/v-burundi-postroen-vremennyj-hram-i-okazana-pomoshh-shkolnikam-iz-nuzhdayushhihsya-semej/",
+        "https://exarchate-africa.ru/fotoalbomy/duhovenstvo-burundi-sovershilo-missionerskuyu-poezdku-v-goroda-gitega-i-mujinge/"
       ]
     },
     {
       "candidate_id": "bi-ax-bujumbura-saint-arsenios-centre",
       "parent": "ax-bujumbura",
       "country": "BI",
-      "name": "Missionary Centre of Saint Arsenios Gagaras in Bujumbura",
-      "status": "hold until the competent diocese identifies it as a distinct worship body",
-      "reason": "The current diocesan profile names the Missionary Centre at the diocesan address but does not establish a separate church, chapel, parish, or recurring worship body. It is not inferred from the administrative reference.",
+      "name": "Bujumbura Saint Arsenios",
+      "status": "hold the distinct Sanik site pending current monastery and church reconciliation",
+      "reason": "The Patriarchate documents Saint Arsenios church in Sanik and its adjacent missionary centre in 2013 and a monastery dedicated to Saint Arsenios the Cappadocian with the patriarch serving Vespers at the end of November 2023. The current diocese lists its own Rohero postal address and names the missionary centre as the see. The evidence establishes a distinct worship site from the Dormition Cathedral, but does not resolve whether the monastery remains there and is the same church or a separate body. Do not create independent centre and church rows or share the Rohero street address.",
       "sources": [
-        "https://www.patriarchateofalexandria.com/archdioceses/holy-diocese-of-bujumbura-and-burundi/?lang=en"
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-diocese-of-bujumbura-and-burundi/?lang=en",
+        "https://www.patriarchateofalexandria.com/the-patriarch-supports-the-young-refugees-of-burundi/?lang=en&print=print",
+        "https://www.patriarchateofalexandria.com/his-beatitude-arrives-in-burundi/?lang=en"
       ]
     },
     {
-      "candidate_id": "bi-ru-unnamed-current-communities",
-      "parent": "ru-south-africa",
+      "candidate_id": "bi-ax-other-mission-sites",
+      "parent": "ax-bujumbura",
       "country": "BI",
-      "name": "Current unnamed Russian Orthodox communities in Bujumbura, Magara, Ngozi, and Burambi",
-      "status": "hold until each body receives or publishes a stable name",
-      "reason": "Current 2026 official news establishes worshipping communities in these four places. The current diocesan roster names only the Saint Sergius parish in Rumonge and reports one parish for Burundi. No dedication or stable official name is inferred for the other communities.",
+      "name": "Other Alexandrian missions",
+      "status": "hold each venue pending site-specific current worship confirmation",
+      "reason": "The diocese reports the April 2025 foundation of the Life-Giving Spring women's monastery in Muzinda and names its abbess. Independent opening or resident community at that construction site still needs confirmation. Saint Demetrios at Tsarama has documented historical construction and religious use, while present status requires local verification. The Holy Fathers' parish in Kanyosha and Saint George Karslides are further candidates for exact public worship records.",
       "sources": [
-        "https://exarchate-africa.ru/novosti/pravoslavnye-obshhiny-v-burundi-vstretili-prazdnik-voskreseniya-hristova/",
-        "https://exarchate-africa.ru/novosti/v-s-ngozi-v-burundi-k-czerkvi-hristovoj-prisoedinilsya-21-chelovek/",
-        "https://exarchate-africa.ru/novosti/v-burundi-eshhe-odna-obshhina-pereshla-v-russkuyu-pravoslavnuyu-czerkov/"
+        "https://www.ierapostoli.gr/periodiko/Ierapostolikos_Taxidromos_170.pdf#page=13",
+        "https://www.patriarchateofalexandria.com/his-beatitude-arrives-in-burundi/?lang=en",
+        "https://orthodoxmission.org.gr/2025/03/the-voice-of-orthodoxy-in-a-distant-land/"
       ]
     }
   ],
   "official_jurisdiction_audit": [
     {
       "jurisdiction": "Patriarchate of Alexandria",
-      "result": "The current diocesan profile and official patriarchal visit records name the Dormition Cathedral in Bujumbura and the Saint Alexios church in Buramata. Both are published. The Gihunge church last described as under completion and the administrative Missionary Centre remain held.",
+      "result": "The Dormition Cathedral and Saint Alexios Church retain their stable rows. Current clerical sources also establish the completed Gihungwe church and the Saint Iakovos Tsalikis parish in Rumonge. The active diocese's public office channels were refreshed.",
       "sources": [
         "https://www.patriarchateofalexandria.com/archdioceses/holy-diocese-of-bujumbura-and-burundi/?lang=en",
         "https://www.patriarchateofalexandria.com/the-patriarch-supports-the-young-refugees-of-burundi/?lang=en&print=print",
@@ -57,10 +73,11 @@
     },
     {
       "jurisdiction": "Moscow Patriarchate, Patriarchal Exarchate of Africa",
-      "result": "The current official South African Diocese roster identifies one named Burundi parish, Saint Sergius of Radonezh in Rumonge. It is published. Current news identifies four additional unnamed communities, which remain held without invented names.",
+      "result": "The Diocese of South Africa lists Burundi's national deanery and its Saint Sergius parish. Separate dated church reports establish the Bujumbura, Magara and Ngozi communities.",
       "sources": [
         "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
-        "https://exarchate-africa.ru/novosti/pravoslavnye-obshhiny-v-burundi-vstretili-prazdnik-voskreseniya-hristova/"
+        "https://exarchate-africa.ru/en/news/patriarchal-exarch-of-africa-celebrates-liturgy-at-the-orthodox-community-in-bujumbura-burundi/",
+        "https://exarchate-africa.ru/fr/actualite/signature-dun-accord-entre-le-gouvernement-de-la-republique-du-burundi-et-leglise-orthodoxe-russe/"
       ]
     },
     {
@@ -78,6 +95,78 @@
       "sources": [
         "https://www.patriarchateofalexandria.com/archdioceses/?lang=en",
         "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/"
+      ]
+    }
+  ],
+  "source_reconciliations": [
+    {
+      "issue": "National deanery and public contact",
+      "result": "The diocese publishes a named deanery and the dean's public role inbox alongside Saint Sergius parish. The December exarch reports renew the dean's appointment and the active community. The December agreement establishes the country's civil status and is not a separate body.",
+      "sources": [
+        "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
+        "https://exarchate-africa.ru/en/news/patriarchal-exarch-of-africa-celebrates-liturgy-at-the-orthodox-community-in-bujumbura-burundi/",
+        "https://exarchate-africa.ru/fr/actualite/signature-dun-accord-entre-le-gouvernement-de-la-republique-du-burundi-et-leglise-orthodoxe-russe/"
+      ]
+    },
+    {
+      "issue": "Gihungwe and Buramata",
+      "result": "The patriarch consecrated Gihungwe in November 2023. The mission partner's first-person September 2026 report records Bishop Isaac serving Liturgy both there and at Saint Alexios in Buramata. The national statistics institute gives the current zone and commune. The stale Gihungwe third-party mobile and parish domain belong to an earlier clergy listing and are held.",
+      "sources": [
+        "https://hristosinafrica.org/tabara-sfanta-cruce-burundi-2026/",
+        "https://www.insbu.bi/populationDataPageBujumburaMpanda",
+        "https://orthodox-world.org/en/i/27522/burundi/bubanza/gihungwe/church/sts.-athanasius-and-john-the-theologian-orthodox-church"
+      ]
+    },
+    {
+      "issue": "Separate Eastern Orthodox bodies in Rumonge",
+      "result": "An official Diocese of Bujumbura report records worship at the Parish of Saint Iakovos Tsalikis at a temporary shelter in 2025 and identifies its pastor. The priest, dedication and jurisdiction differ from Saint Sergius. No completed Alexandrian church, street location or direct public contact was found.",
+      "sources": [
+        "https://www.ierapostoli.gr/periodiko/Ierapostolikos_Taxidromos_170.pdf#page=14",
+        "https://exarchate-africa.ru/fr/actualite/le-metropolite-constantin-se-rend-pour-la-premiere-fois-en-republique-du-burundi/"
+      ]
+    },
+    {
+      "issue": "Individual Russian communities",
+      "result": "Bujumbura has a temporary church fitted for recurring worship in September 2026, renewed by December Liturgy. Magara is individually established by its 2023 reception and Liturgy and subsequent 2025 and 2026 reports. Ngozi is independently located in Gitasi within Mwumba, with Easter 2026 prayer, June 2026 Liturgy, and September confirmation. Street and body-owned contact channels remain unverified.",
+      "sources": [
+        "https://exarchate-africa.ru/en/news/patriarchal-exarch-of-africa-celebrates-liturgy-at-the-orthodox-community-in-bujumbura-burundi/",
+        "https://exarchate-africa.ru/en/news/another-community-in-burundi-entered-the-russian-orthodox-church/",
+        "https://exarchate-africa.ru/novosti/v-s-ngozi-v-burundi-k-czerkvi-hristovoj-prisoedinilsya-21-chelovek/"
+      ]
+    },
+    {
+      "issue": "Burambi and Saint Sergius",
+      "result": "A January 2024 official report calls a worship site in Burambi Saint Sergius. The 2026 Paschal and September accounts distinguish the Burambi community from Saint Sergius in Rumonge town. No exact evidence resolves whether Burambi is a separately organized parish sharing the dedication, or another worship site used by the existing parish. Keep this location in the review queue until clarified.",
+      "sources": [
+        "https://exarchate-africa.ru/fr/actualite/lexarchat-patriarcal-dafrique-aide-les-fideles-orthodoxes-du-burundi/",
+        "https://exarchate-africa.ru/novosti/pravoslavnye-obshhiny-v-burundi-vstretili-prazdnik-voskreseniya-hristova/",
+        "https://exarchate-africa.ru/novosti/v-burundi-postroen-vremennyj-hram-i-okazana-pomoshh-shkolnikam-iz-nuzhdayushhihsya-semej/"
+      ]
+    },
+    {
+      "issue": "Vyanda, Gitega and Muyinga",
+      "result": "The Exarchate identifies these communities for school aid. Its missionary visit records discussions with interested groups in Gitega and Muyinga. No separate recurring worship venue or dedication is verified for these three places.",
+      "sources": [
+        "https://exarchate-africa.ru/novosti/v-burundi-postroen-vremennyj-hram-i-okazana-pomoshh-shkolnikam-iz-nuzhdayushhihsya-semej/",
+        "https://exarchate-africa.ru/fotoalbomy/duhovenstvo-burundi-sovershilo-missionerskuyu-poezdku-v-goroda-gitega-i-mujinge/"
+      ]
+    },
+    {
+      "issue": "Bujumbura Saint Arsenios",
+      "result": "The Patriarchate documents Saint Arsenios church in Sanik and its adjacent missionary centre in 2013 and a monastery dedicated to Saint Arsenios the Cappadocian with the patriarch serving Vespers at the end of November 2023. The current diocese lists its own Rohero postal address and names the missionary centre as the see. The evidence establishes a distinct worship site from the Dormition Cathedral, but does not resolve whether the monastery remains there and is the same church or a separate body. Do not create independent centre and church rows or share the Rohero street address.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-diocese-of-bujumbura-and-burundi/?lang=en",
+        "https://www.patriarchateofalexandria.com/the-patriarch-supports-the-young-refugees-of-burundi/?lang=en&print=print",
+        "https://www.patriarchateofalexandria.com/his-beatitude-arrives-in-burundi/?lang=en"
+      ]
+    },
+    {
+      "issue": "Other Alexandrian missions",
+      "result": "The diocese reports the April 2025 foundation of the Life-Giving Spring women's monastery in Muzinda and names its abbess. Independent opening or resident community at that construction site still needs confirmation. Saint Demetrios at Tsarama has documented historical construction and religious use, while present status requires local verification. The Holy Fathers' parish in Kanyosha and Saint George Karslides are further candidates for exact public worship records.",
+      "sources": [
+        "https://www.ierapostoli.gr/periodiko/Ierapostolikos_Taxidromos_170.pdf#page=13",
+        "https://www.patriarchateofalexandria.com/his-beatitude-arrives-in-burundi/?lang=en",
+        "https://orthodoxmission.org.gr/2025/03/the-voice-of-orthodoxy-in-a-distant-land/"
       ]
     }
   ]

@@ -27,7 +27,7 @@
     "ge-samtavisi": 13,
     "ge-nikozi": 1,
     "ge-ruisi": 44,
-    "ge-borjomi": 13,
+    "ge-borjomi": 14,
     "ge-akhaltsikhe": 15,
     "ge-akhalkalaki": 7,
     "ge-tsalka": 4,
@@ -41,7 +41,7 @@
     "ge-tsilkani": 10,
     "ge-stepantsminda": 12,
     "ge-mtskheta-tbilisi": 62,
-    "ge-batumi": 29,
+    "ge-batumi": 41,
     "ge-skhalta": 8,
     "ge-chqondidi": 26,
     "ge-tsageri": 21,
@@ -6065,6 +6065,169 @@
           "https://mematiane.ge/docs/17524829566874c48c538d8.pdf#page=10"
         ],
         "reason": "The Patriarchate archive distinguishes this site from the churches already included in Tskneti, but a precise current worship venue or schedule was not verified."
+      }
+    ]
+  },
+  "batumi_current_monasteries_parishes_fourth": {
+    "checked": "2026-12-16",
+    "scope": "Batumi and Lazeti historic and current eparchy roster, separate city and Kobuleti worship sites",
+    "authority": [
+      "https://mzk.ge/ge/news/89684-batumisa-da-lazetis-eparkiashi-gapartoebuli-krebis-delegatebi-daamtkitses",
+      "https://www.mematiane.ge/eparchy.php?id=140",
+      "https://patriarchate.ge/sinodi/member/18",
+      "https://kandeli.ge/istoria/cg-332.html"
+    ],
+    "covered": [
+      "ge-batumi-batumi-boni-saint-nicholas",
+      "ge-batumi-peria-resurrection-monastery",
+      "ge-batumi-batumi-jerusalem-icon-monastery",
+      "ge-batumi-chekhedana-saint-george-monastery",
+      "ge-batumi-kobuleti-saint-kyrion-ii",
+      "ge-batumi-chakvi-holy-archangels",
+      "ge-batumi-batumi-ilia-righteous"
+    ],
+    "updated": [
+      "ge-batumi-batumi-nativity-cathedral"
+    ],
+    "notes": [
+      [
+        "ge-batumi-batumi-boni-saint-nicholas",
+        "The episcopal reference lists the Gorodok church separately from the historic one by the Piazza. Regional public broadcaster documents Orthodox worship under Batumi-Lazeti in Boni. Current map and directory both locate the Boni church on Mayakovsky Street. Airport text incorrectly mixes that street with the historic church's building narrative; use it only as a discovery lead."
+      ],
+      [
+        "ge-batumi-peria-resurrection-monastery",
+        "The eparchial 2026 delegates list the Resurrection monastery independently of the Peria Saint George monastery and All Georgian Saints convent. Archimandrite Gregory Tsulaia's profile names his current affiliation and Peria location. No accurate street or public role contact verified."
+      ],
+      [
+        "ge-batumi-batumi-jerusalem-icon-monastery",
+        "February 2026 founding and daily public liturgy at the named episcopal residence are reported from the diocesan page. May participants list it independently of the other Batumi monasteries. The diocesan residence is identified, but street address and church-specific contact were not inferred from the office."
+      ],
+      [
+        "ge-batumi-chekhedana-saint-george-monastery",
+        "A 2024 ecclesial clergy profile names a currently attached hieromonk at Chekhedana Saint George men's monastery. Orthodoxy.ge and national parks use Lebva/Laghva community, while the visitor map and Batumi university identify the settlement Tskhrapona. Both location names correspond to the same historic monastery. Distinct from Tetrosani in Khutsubani and Saint George in Tskhemvani."
+      ],
+      [
+        "ge-batumi-kobuleti-saint-kyrion-ii",
+        "Official Orthodox school resource locates the contemporary church in the school yard at number 251 and describes the predecessor's surviving foundations. Its news identifies the serving rector in his church role. Holding the school-only contacts outside the parish entry."
+      ],
+      [
+        "ge-batumi-chakvi-holy-archangels",
+        "Keda municipal publication confirms 1995 consecration to the Archangels Michael and Gabriel. Adjara tourism locates the present church in Chakvi municipality; January 2023 video confirms the same visitor-facing site. Distinct from Ascension Church at Chakvi."
+      ],
+      [
+        "ge-batumi-batumi-ilia-righteous",
+        "Church archive records October 2025 consecration by Metropolitan Dimitri and names clergy. Independent local Orthodox reporting identifies a 2026 public liturgy for pilgrims. Namesake is Ilia Chavchavadze, not the Holy Prophet Elijah. No street established."
+      ],
+      [
+        "ge-batumi-batumi-nativity-cathedral",
+        "The national Patriarchate's current Synod member profile explicitly labels +995 599 51 31 38 as the Mother of God cathedral mobile. Distinct from the eparchy line which remains associated with the bishop's office."
+      ]
+    ],
+    "hold": [
+      {
+        "name": "Saint Ambrose of Khelaia Convent or Church, Bobokvati",
+        "reason": "Historic roster and present map identify a separate venue from the Three Holy Hierarchs, but the latest reliable incumbent report is 2014. Confirm current status and separate visitor access before listing.",
+        "sources": [
+          "https://karibche.ge/eklesia/tadzrebi-da-monastrebi/1184-saqarthveloshi-mkholod-qobulethshia-tsminda-kirionis-sakhelobis-tadzari.html",
+          "https://kandeli.ge/istoria/cg-332.html"
+        ]
+      },
+      {
+        "name": "Historic Saint Nicholas own social media and street numbering",
+        "reason": "A current archive mirrors parish posts and points to a plausible own page that redirects to login anonymously. The tourism board, heritage registry and page mirror print street numbers 24, 20 and 16 for the same Piazza church; no unambiguous single visit address change was established.",
+        "sources": [
+          "https://www.visitajara.com/public/ka/sights/9",
+          "https://ajaraheritage.ge/en/locations/tsm-nikolozis-eklesia/507",
+          "https://www.facebook.com/101729994845386/"
+        ]
+      },
+      {
+        "name": "Ortabatumi Saint Panteleimon Church",
+        "reason": "University and municipal sources establish a distinct standing church. Current liturgical use or clergy assignment remains unverified.",
+        "sources": [
+          "https://ojs.bsu.edu.ge/index.php/NBCP/article/download/22/8#page=9",
+          "https://www.sec.ge/uploads/83_xelvachauri_2016_shenoba.pdf#page=12"
+        ]
+      },
+      {
+        "name": "Dagva Resurrection Church, Peria Saint Catherine and Batumi-identified Trinity",
+        "reason": "Dagva Resurrection is recorded historically, distinct from the Peria monastery, but no current worship confirmation. Peria Saint Catherine is listed in archival appointments, exact current worship and relation to the diocesan charity need confirmation. Recent coastal Holy Trinity reports identify the established Sameba house or a same-named Protestant church rather than a verified third urban Orthodox venue.",
+        "sources": [
+          "https://kandeli.ge/istoria/cg-332.html",
+          "https://1tv.ge/video/saaghdgomo-liturgia-batumshi/",
+          "https://religion.gov.ge/ge/religiebi-saqartvelosi/saqartvelos-evangelur-protestantuli-eklesia-8382/ardgomas-zeimoben-protestantebi"
+        ]
+      }
+    ]
+  },
+  "batumi_borjomi_rural_fifth": {
+    "checked": "2026-12-16",
+    "scope": "Batumi city and Khelvachauri additional parishes, and the Borjomi and Bakuriani Tsikhisjvari convent",
+    "authority": [
+      "https://www.mematiane.ge/eparchy.php?id=140",
+      "https://mematiane.ge/product-details.php?id=15120",
+      "https://kandeli.ge/istoria/cg-332.html",
+      "https://mzk.ge/ge/istorija-i-kulytrua/90527-tsikhisjvaris-eklesia-"
+    ],
+    "covered": [
+      "ge-batumi-batumi-patriarch-abraham",
+      "ge-batumi-gantiadi-holy-archangels",
+      "ge-batumi-batumi-gabriel-confessor",
+      "ge-batumi-batumi-bartskhana-david-builder",
+      "ge-batumi-batumi-tabidze-david-builder",
+      "ge-borjomi-tsikhisjvari-saint-gabriel-convent"
+    ],
+    "updated": [],
+    "notes": [
+      [
+        "ge-batumi-batumi-patriarch-abraham",
+        "2026 patriarchal announcement names the serving rector, Archpriest Abraham Gordeladze. Directory variants for Abraham Mamatavari and Abraham the Father now redirect to one page. Madloba and Yandex venue pins differ by roughly 2.5 metres, but building numbers 48 and 44 disagree. Retained unambiguous street. Yandex does show a number but does not establish who supplied it or whether it is a published parish role, so kept internal."
+      ],
+      [
+        "ge-batumi-gantiadi-holy-archangels",
+        "September 2025 diocesan report names the consecration, village and new rector. The public school source only corroborates the village municipality. Distinct from the Church of the Holy Archangels in Chakvi and the monastery of the same name in Gantiadi of Guria."
+      ],
+      [
+        "ge-batumi-batumi-gabriel-confessor",
+        "2025 diocesan award and the 2026 register identify the same church and rector, Archpriest Ilia Khinikadze. No reliable linkage to the Peria old site was established. Listed with the city only, without guessing a building number or linking the generic map entry."
+      ],
+      [
+        "ge-batumi-batumi-bartskhana-david-builder",
+        "The eparchy's historic directory lists Bartskhana separately from its other Saint David the Builder church. Current venue listing gives Jemal Katamadze Street and photographs. Avoid attaching the recent clergy listing to this particular physical site without a direct match."
+      ],
+      [
+        "ge-batumi-batumi-tabidze-david-builder",
+        "The eparchy's historic directory lists Batumi Saint David separately from the church in Bartskhana. Recent independent locators show the full dedication around Galaktion Tabidze Street. Sources give conflicting building numbers 19 and 21A. The common street is solid; latest serving priest is named broadly for a Batumi Saint David by the eparchy but is not assigned to a street in the entry."
+      ],
+      [
+        "ge-borjomi-tsikhisjvari-saint-gabriel-convent",
+        "Independent Orthodox reportage shows an active convent and records its historical conversion from a men's house. Reports identify the named spiritual rector and public visitors. Visitor maps supply the village location. Separate from the historic Saint Theodore in Tsikhisjvari."
+      ]
+    ],
+    "hold": [
+      {
+        "name": "Samtavro Saint Nino Convent contact update",
+        "reason": "The monastery's working website names institutional numbers and an email, but these come from an archival news and donation site. Current monastery activity is well evidenced. Independent current confirmation that these continue to serve as general contacts is still missing.",
+        "sources": [
+          "https://samtavro.ge/index.php?m=8&newsid=19",
+          "https://samtavro.ge/index.php?m=8&newsid=21",
+          "https://www.youtube.com/channel/UCOLn7Z7ttffQIFhVHAAb2pQ"
+        ]
+      },
+      {
+        "name": "Khelvachauri Synaxis of the Martyrs of Adjara",
+        "reason": "There are separate consecrations in the region and a 2023 foundation at Tkhilnari. Exact verified identification of the current rector's worship site remains unclear.",
+        "sources": [
+          "https://www.karibche.ge/skhvadaskhva/akhali-ambebi/8075-khelvachaurshi-meufe-dimitri-atcarashi-thurqthagan-tsamebul-mamatha-da-dedatha-sakhelobis-tadzars-akurthkhebs.html",
+          "https://mematiane.ge/product-details.php?id=15120"
+        ]
+      },
+      {
+        "name": "Batumi Saint Vakhtang Gorgasali",
+        "reason": "Current visitor sources use 82 Zurab Gorgiladze and a mismatched map point. Building is still under construction; a current ecclesial appointment or attendance notice and verified map identity are needed.",
+        "sources": [
+          "https://www.madloba.info/ka/batumi/churches/khram-imeni-vakhtanga-gorgasali/"
+        ]
       }
     ]
   }
