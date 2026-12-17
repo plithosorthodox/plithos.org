@@ -119,6 +119,24 @@ ROWS = {
     ],
 }
 
+WEST_AFRICAN_DEANERY_REVIEW = {'bj-ru-cotonou-nativity-christ': {'parent': 'ci-ru-west-african-deanery',
+                                   'sources': ['https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/',
+                                               'https://exarchate-africa.ru/novosti/svyashhenniki-russkoj-pravoslavnoj-czerkvi-v-benine-posetili-gosudarstvennyj-priem-po-sluchayu-dnya-rossii/',
+                                               'https://exarchate-africa.ru/novosti/mitropolit-konstantin-sovershil-liturgiyu-v-stolicze-kot-divuara-v-sosluzhenii-duhovenstva-chetyreh-stran-zapadnoj-afriki/'],
+                                   'checked': '2026-12-16',
+                                   'seat': 'Cotonou',
+                                   'address': ['Cotonou, Bénin'],
+                                   'emails': ['egliseorthodoxrussebenin@gmail.com'],
+                                   'contact_sources': ['https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/'],
+                                   'contact_checked': '2026-12-16'},
+ 'bj-ru-abomey-calavi-theotokos-sign': {'parent': 'ci-ru-west-african-deanery',
+                                        'sources': ['https://exarchate-africa.ru/novosti/svyashhenniki-russkoj-pravoslavnoj-czerkvi-v-benine-posetili-gosudarstvennyj-priem-po-sluchayu-dnya-rossii/',
+                                                    'https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/',
+                                                    'https://exarchate-africa.ru/novosti/mitropolit-konstantin-sovershil-liturgiyu-v-stolicze-kot-divuara-v-sosluzhenii-duhovenstva-chetyreh-stran-zapadnoj-afriki/'],
+                                        'checked': '2026-12-16'}}
+for _row in ROWS["ru-north-africa"]:
+    _row.update(WEST_AFRICAN_DEANERY_REVIEW.get(_row["id"], {}))
+
 EXPECTED = {"ax-benin": 5, "ru-north-africa": 2}
 ENGLISH_NAMES = {
     item["id"]: item["name"]
@@ -160,7 +178,10 @@ def build():
                 raise ValueError("duplicate or missing id: %s" % row_id)
             if not re.fullmatch(r"[a-z0-9-]+", row_id):
                 raise ValueError("%s is not a stable ASCII id" % row_id)
-            if item.get("parent") != parent:
+            permissible = {parent}
+            if parent == "ru-north-africa" and row_id in WEST_AFRICAN_DEANERY_REVIEW:
+                permissible.add("ci-ru-west-african-deanery")
+            if item.get("parent") not in permissible:
                 raise ValueError("%s hangs off the wrong parent" % row_id)
             if item.get("country") != "BJ":
                 raise ValueError("%s is outside Benin" % row_id)

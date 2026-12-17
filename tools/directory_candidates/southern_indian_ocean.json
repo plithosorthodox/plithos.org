@@ -15,13 +15,15 @@
   "published_summary": {
     "by_country": {
       "MU": 1,
-      "RE": 1
+      "RE": 1,
+      "SC": 1
     },
     "by_parent": {
       "ax-guinea": 1,
+      "ax-irinopolis": 1,
       "ru-south-africa": 1
     },
-    "total": 2,
+    "total": 3,
     "contact_bodies": 2,
     "email_bodies": 1,
     "phone_bodies": 2,
@@ -167,5 +169,21 @@
         }
       ]
     }
+  },
+  "seychelles_alexandria_machabee_worship": {
+    "checked": "2026-12-16",
+    "added": [
+      "sc-ax-machabee-saint-dimitrios"
+    ],
+    "sources": [
+      "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-irinopolis/?lang=en",
+      "https://www.nation.sc/articles/30218/christ-is-risen-orthodox-easter-celebrated-in-seychelles",
+      "https://mission.rs/orthodoxy-in-seychelles-an-answered-prayer/"
+    ],
+    "notes": [
+      "The official metropolitan territory and dated liturgical activity confirm Saint Dimitrios Parish in Machabée.",
+      "The chapel is hosted at a private property. Only the locality is given publicly in the directory.",
+      "The separate Russian mission has documented worship and is still establishing a regular venue and organization."
+    ]
   }
 }

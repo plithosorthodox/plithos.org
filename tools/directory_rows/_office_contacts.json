@@ -848,7 +848,10 @@
     "contact_sources": [
       "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-nieri-kai-oroys-kenyas-2/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "+254 707 816 532"
+    ]
   },
   "ax-nigeria": {
     "emails": [
@@ -12712,5 +12715,19 @@
     "contact_sources": [
       "https://www.rat-der-religionen-muenchen.de/religionen-im-rat/christentum-muenchen/orthodoxe-kirchen-muenchen"
     ]
+  },
+  "ax-irinopolis": {
+    "emails": [
+      "orthodoxtanzania@yahoo.com"
+    ],
+    "phones": [
+      "+255 713 466 266",
+      "+255 754 036 370"
+    ],
+    "contact_sources": [
+      "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-eirinoypoleos/",
+      "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-irinopolis/?lang=en"
+    ],
+    "contact_checked": "2026-12-16"
   }
 }

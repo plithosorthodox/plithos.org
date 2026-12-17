@@ -7,13 +7,13 @@
     "existing_alexandrian_parents": 4,
     "ax-nairobi": 2,
     "ax-kisumu": 3,
-    "ax-nieri": 0,
+    "ax-nieri": 9,
     "ax-eldoret": 64,
-    "alexandrian_worship_bodies": 68,
+    "alexandrian_worship_bodies": 77,
     "ru-south-africa": 93,
     "russian_roster_total": 136,
     "russian_aggregate_only_remainder": 53,
-    "new_subordinate_bodies": 162,
+    "new_subordinate_bodies": 171,
     "alexandrian_deaneries": 1,
     "russian_named_deaneries": 10,
     "russian_contact_deaneries": 9,
@@ -39,7 +39,7 @@
       "country": "KE",
       "name": "Nyeri and Mount Kenya parish roster",
       "status": "hold until the diocese or Patriarchate publishes a current body-level roster",
-      "reason": "The current patriarchal register establishes the diocese but supplies no parish list. Official 2023 reporting names the Church of the Apostle Luke and the Church of Saint Anthony. A 2024 missionary report names the Church of Saint Nicodemus of the Holy Mountain in Gachika. These point to real bodies but do not constitute a current complete first-party roster, so they remain candidates rather than a partial list presented as coverage.",
+      "reason": "The current patriarchal register establishes the diocese. Nine separately identified worship bodies are now published from the partial official evidence. The remaining parish names need current confirmation.",
       "sources": [
         "https://www.patriarchateofalexandria.com/archdioceses/holy-diocese-of-nieri-and-mount-kenya-2/?lang=en",
         "https://www.patriarchateofalexandria.com/completion-of-the-alexandrian-patriarch-s-pastoral-tour-to-kenya/?lang=en",
@@ -286,7 +286,7 @@
   "official_jurisdiction_audit": [
     {
       "jurisdiction": "Patriarchate of Alexandria",
-      "result": "Four current Kenyan eparchial parents are already present. Sixty-three current Eldoret roster bodies, the Maraba Deanery, and the Nairobi patriarchal cathedral are published. Kisumu and Nyeri remain documented gaps because no accessible current official body-level roster was found.",
+      "result": "Four current Kenyan eparchial parents are already present. Sixty-three current Eldoret roster bodies, the Maraba Deanery, and the Nairobi patriarchal cathedral are published. Kisumu and Nyeri have partial coverage. The full rosters are still being verified.",
       "sources": [
         "https://www.patriarchateofalexandria.com/archdioceses/?lang=en",
         "https://eldometropolis.org/parishes-clergy/",
@@ -334,5 +334,42 @@
         "https://orthodox-world.org/en/c/110/kenya"
       ]
     }
-  ]
+  ],
+  "nyeri_current_worship": {
+    "checked": "2026-12-16",
+    "added": [
+      "ke-ax-kihuti-apostle-luke",
+      "ke-ax-gachika-saint-nicodemus",
+      "ke-ax-gatuanyaga-saint-mark",
+      "ke-ax-ichamara-saint-anthony",
+      "ke-ax-kahiga-saint-stephen",
+      "ke-ax-makengi-saint-matthew",
+      "ke-ax-thangathi-saint-george",
+      "ke-ax-githongo-prophet-elias",
+      "ke-ax-gwakungu-john-baptist-mission"
+    ],
+    "office_contact_sources": [
+      "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-nieri-kai-oroys-kenyas-2/"
+    ],
+    "notes": [
+      "## Confirmed",
+      "",
+      "- Saint Anthony in Ichamara. The Alexandrian patriarchal report identifies the named church and the bishop's diocesan post, public in a recent preserved mirror, locates it by name in Ichamara and reports Liturgy on June 7, 2026. The independent Orthodox directory names the same village and authority. A separate Saint Neofitos chapel listing is held for current distinct worship proof.",
+      "- Saint Nicodemus of the Holy Mountain in Gachika. The Diocese's April 2024 published report through the Orthodox Missionary Fraternity identifies liturgy at this parish near Makarios Children's Home and the Diocese's June 28, 2026 post names the same dedicated church at Gachika. List the church and locality, with no separate orphanage address or contact.",
+      "- Saint Mark in Gatuanyaga and Saint Stephen in Kahiga. Diocese posts dated June 22 and May 24, 2026 identify recent hierarchical Liturgies at each exact named venue. The independently indexed parish listings corroborate locations and Alexandrian diocesan authority. Gatuanyaga is a locality of the Thika area of Kiambu County. Multiple localities share the name Kahiga, so list only Kahiga, Kenya absent an exact independent county match for the church. No street or church-specific contacts were found.",
+      "- Saint Matthew in Makengi and Saint George in Thangathi. Orthodoxia Post names the Nyeri diocesan bishop's two different 2025 Holy Week services. The independent Orthodox directory identifies both exact churches under the same authority. The official Kenya Gazette specifies Makengi in Embu, and separate Nyeri records establish Thangathi. Current phones, emails and exact visitor street locations were not found.",
+      "- Apostle Luke Orthodox Church, Kihuti, Kiharo. The patriarchal liturgy and enthronement report in February 2023 confirms the exact dedication and diocesan authority. Preceding bishop Neofitos publicly recorded reopening Kihuti's historical Saint Luke for liturgical services in November 2022 and described it as a cathedral in that report. The later first-party patriarchal account uses Church and the public Orthodox directory does likewise, so use Church. The Kiharo and Kihuti forms are both substantiated, including by a government report identifying the Kihuti Orthodox Church independently of the nearby clinic. Do not copy clinic coordinates or contacts to this church. Government landmark source: https://www.kcsap.go.ke/sites/default/files/2023-04/3.%20REUBENS%20BANANA%20VALUE%20ADDITION%20-SPR%202-6-2021.pdf#page=17",
+      "- Prophet Elias, Githongo. The 2024 diocesan Meru Deanery conference account identifies Prophet Elias Church and one of its serving lay officials, and predecessor Bishop Neofitos named the parish in an earlier clergy assignment. Independent venue record locates Ganceke area in Githongo township, Meru County. Do not claim a current clergy assignment or phone based on those older documents.",
+      "- Saint John the Baptist, Gwakungu. The Orthodox directory independently lists St. John the Baptist Orthodox Mission, Ndaragwa, under Nyeri. Its own site distinguishes the broader Saint John the Theologian mission/orphanage from its Saint John the Baptist worship church. The mission's priest publicly reported liturgy at the Gwakungu, Ndaragwa parish, and Ministry of Health confirms that locality is in Nyandarua along the Nyeri-Nyahururu highway. Government verification of locality, not an address for the church: https://kmhfr.health.go.ke/public/facilities/b5d055d5-be46-437c-af11-a846674eb41c . Keep the orphanage's donation channel and its 2019 phone/email out of the church contacts. Its church does not acquire a separate visitor address from those child-care records. The ministry's recent YouTube account publicly documents November 2026 Liturgy activity, with the parish/mission distinction carried from the other two references. https://www.youtube.com/channel/UCh1tIA0L3S6hLulXGoULFzA",
+      "- Nyeri diocesan public contact. The patriarchal entry prints +25-4707816532, which is displayed in standard international form +254 707 816 532. Its existing published bishop's role inbox is retained. The other telephone appears in a third-party social mirror only. The institutional-looking ocdmtkenya.org website supplied by a secondary clergy directory timed out repeatedly, and its email has no current primary proof.",
+      "",
+      "## Held",
+      "",
+      "- The 2026 diocesan posts used here were retrieved as public archival copies. Their page periodically rolls to the latest announcements, so retain the text evidence in the candidate ledger by date, venue, and source. The exact live Facebook source https://www.facebook.com/983473428184575/ currently redirects to the login page from public access. It is an evidence reference, not a confirmed working website. The x.com diocesan profile header is available through an independent mirror and exposes a 2023 role mailbox. Direct access and recent publication could not be confirmed. Use the patriarchal contact for publication.",
+      "- Saint Neofitos Chapel Ichamara, John the Theologian Cathedral Thunguri, Saint Catherine Thunguri, Saint George Nyeri town, and Saint Panteleimon Gachuiro need corroborating current service and exact authority before publication. A diocesan 2023 X profile describes a Presanctified Liturgy at a Saint George without clear town. Do not merge with Saint George Thangathi or use that alone to prove another place. https://www.xitter.gq/Orthodoxnyeri and https://orthodox-world.org/en/dt/623/2/diocese-of-nieri-and-mount-kenya",
+      "- Both the Saint Nina mission near Marimanti and the broader Meru Deanery are documented leads. The 2020-2022 mission story by the previous bishop, and 2024 official-reference deanery conference, warrant fresh operation and venue or office verification.",
+      "- Alexandria founded ground for a church of Saints Constantine and Helen during its 2023 visit to Nyeri. Recent worship or an opening at that proposed location did not emerge. No separate entry pending completion.",
+      "- The 47-site independent Nyeri roster is a discovery aid. Several entries overlap districts or jurisdictions and one at Thogoto is in the Orthodox Metropolis of Nairobi per its 2023 Patriarchal visit. No other names were bulk appended from that list."
+    ]
+  }
 }

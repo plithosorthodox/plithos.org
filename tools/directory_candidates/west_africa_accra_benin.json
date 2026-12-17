@@ -18,14 +18,15 @@
     "by_parent": {
       "ax-accra": 14,
       "ax-benin": 4,
-      "ru-north-africa": 6
+      "ci-ru-west-african-deanery": 5,
+      "ru-north-africa": 1
     },
     "by_rank": {
       "Cathedral": 1,
+      "Deanery": 1,
       "Parish": 10,
       "Parish or Chapel": 11,
-      "Patriarchal Church": 1,
-      "Deanery": 1
+      "Patriarchal Church": 1
     },
     "total": 24,
     "contact_bodies": 21,
@@ -282,6 +283,33 @@
           "https://exarchate-africa.ru/dioceses_cat/severo-afrikanskaya-eparhiya/"
         ]
       }
+    ]
+  },
+  "west_african_deanery_contact_and_parish_review": {
+    "checked": "2026-12-16",
+    "updated": [
+      "bj-ru-cotonou-nativity-christ",
+      "bj-ru-abomey-calavi-theotokos-sign",
+      "bf-ru-ouagadougou-all-saints",
+      "ci-ru-abidjan-seraphim-sarov",
+      "ci-ru-bingerville-resurrection",
+      "ci-ru-bonoua-apostle-thomas",
+      "tg-ru-lome-ephraim-nea-makri"
+    ],
+    "notes": [
+      "The English and Russian North African diocesan register states that Benin, Burkina Faso, Côte d'Ivoire, and Togo are parts of this deanery. April 2026 official Abidjan reporting names Parthenius Dansou as the dean and records clergy from all four countries as his deanery colleagues. Named applicable worship rows are Cotonou Nativity, Abomey-Calavi Theotokos of the Sign, Ouagadougou All Saints, Abidjan Seraphim of Sarov, Bingerville Resurrection, Bonoua Apostle Thomas, and Lomé Ephraim of Nea Makri.",
+      "",
+      "Official specific Cotonou entry supplies the parish's public contact egliseorthodoxrussebenin@gmail.com and Cotonou city. The same record gives no street or independent direct telephone. Published national references do not identify the Cotonou site with the Russian embassy residence, which hosted separate event services. Keep parish website blank.",
+      "",
+      "The November 2026 interview with the acting local Lomé Ephraim rector confirms its established small chapel, with the 2022 church-produced print bulletin for the same dedication and role inbox placing it in Agoè. Preserve only the locality, no exact residential property or unsupported street. The official diocean office address is distinct from the local chapel. The Burkina Faso and Abidjan existing public role inboxes are reaffirmed by the register. Bingerville physical address remains independently sourced as already maintained. The January 2026 exact Bingerville French liturgy is noted as an observed worship language, but its ordinary service language is not asserted from one jubilee event.",
+      "",
+      "The November 2026 Benin report identifies the two existing separate parishes with the same rectors. Côte d'Ivoire published aggregate is five parishes; three specific current sites are named here. Keep the unnamed two under review. No new Ghana, Senegal or Guinea grouping from press references.",
+      "",
+      "Regional ownership currently spans tools/directory_benin.py and tools/directory_west_africa_accra_benin.py. The source validators must accept the established child parent in the same combined shard. If the consumer walks rows in order, emit the deanery before its nested children, including cross-source rows, without changing stable parish identifiers. Metadata evidence:",
+      "- https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
+      "- https://exarchate-africa.ru/novosti/mitropolit-konstantin-sovershil-liturgiyu-v-stolicze-kot-divuara-v-sosluzhenii-duhovenstva-chetyreh-stran-zapadnoj-afriki/",
+      "- https://exarchate-africa.ru/fotoalbomy/svyashhenniki-russkoj-pravoslavnoj-czerkvi-v-benine-posetili-priem-na-bortu-uchebnogo-korablya-baltijskogo-morya-perekop/",
+      "- https://exarchate-africa.ru/novosti/v-rozhdestvenskuyu-noch-sostoyalis-torzhestva-na-prihode-voskreseniya-hristova-v-kot-divuare/"
     ]
   }
 }

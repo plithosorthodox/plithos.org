@@ -340,12 +340,45 @@ for _row in ROWS["ax-accra"]:
                      'https://orthodoxtimes.com/the-patriarch-of-alexandria-consecrated-the-church-of-the-resurrection-of-christ-in-abidjan/'],
          'checked': '2026-12-16'})
 
+WEST_AFRICAN_DEANERY_REVIEW = {'bf-ru-ouagadougou-all-saints': {'parent': 'ci-ru-west-african-deanery',
+                                  'sources': ['https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/',
+                                              'https://afrinz.ru/en/2026/01/orthodox-service-held-in-burkina-faso-to-mark-the-feast-of-the-baptism-of-the-lord/'],
+                                  'checked': '2026-12-16',
+                                  'contact_sources': ['https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/'],
+                                  'contact_checked': '2026-12-16'},
+ 'ci-ru-abidjan-seraphim-sarov': {'parent': 'ci-ru-west-african-deanery',
+                                  'sources': ['https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/',
+                                              'https://exarchate-africa.ru/novosti/mitropolit-konstantin-sovershil-liturgiyu-v-stolicze-kot-divuara-v-sosluzhenii-duhovenstva-chetyreh-stran-zapadnoj-afriki/'],
+                                  'checked': '2026-12-16',
+                                  'contact_sources': ['https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/'],
+                                  'contact_checked': '2026-12-16'},
+ 'ci-ru-bingerville-resurrection': {'parent': 'ci-ru-west-african-deanery',
+                                    'sources': ['https://exarchate-africa.ru/novosti/v-rozhdestvenskuyu-noch-sostoyalis-torzhestva-na-prihode-voskreseniya-hristova-v-kot-divuare/',
+                                                'https://www.aip.ci/cote-divoire-aip-noel-2025-long-jaffa-offre-des-cadeaux-et-un-repas-a-200-enfants-a-bingerville/',
+                                                'https://exarchate-africa.ru/novosti/mitropolit-konstantin-sovershil-liturgiyu-i-chin-zakladki-hrama-apostola-fomy-v-kot-divuare/'],
+                                    'checked': '2026-12-16'},
+ 'ci-ru-bonoua-apostle-thomas': {'parent': 'ci-ru-west-african-deanery',
+                                 'sources': ['https://exarchate-africa.ru/novosti/v-preddverii-rozhdestva-hristova-v-kot-divuare-provedena-blagotvoritelnaya-akcziya/',
+                                             'https://exarchate-africa.ru/novosti/mitropolit-konstantin-sovershil-liturgiyu-i-chin-zakladki-hrama-apostola-fomy-v-kot-divuare/'],
+                                 'checked': '2026-12-16'},
+ 'tg-ru-lome-ephraim-nea-makri': {'parent': 'ci-ru-west-african-deanery',
+                                  'sources': ['https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/',
+                                              'https://exarchate-africa.ru/pressa-o-nas/russkaya-pravoslavnaya-czerkov-stala-dlya-nas-zemlej-obetovannoj-svyashhenniki-iz-benina-i-togo-o-puti-k-czerkvi/',
+                                              'https://orthodoxie.com/wp-content/uploads/2022/12/bulletin_togo.pdf#page=13'],
+                                  'checked': '2026-12-16',
+                                  'address': ['Agoè, Lomé, Togo'],
+                                  'contact_sources': ['https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/',
+                                                      'https://orthodoxie.com/wp-content/uploads/2022/12/bulletin_togo.pdf#page=13'],
+                                  'contact_checked': '2026-12-16'}}
+for _row in ROWS["ru-north-africa"]:
+    _row.update(WEST_AFRICAN_DEANERY_REVIEW.get(_row["id"], {}))
+
 ALL_ROWS = [item for rows in ROWS.values() for item in rows]
 ENGLISH_NAMES = {item["id"]: item["name"] for item in ALL_ROWS}
 ENGLISH_SEATS = {item["seat"]: item["seat"] for item in ALL_ROWS}
 EXPECTED = {"ax-accra": 14, "ax-benin": 4, "ru-north-africa": 6}
 EXPECTED_SUMMARY = {'by_country': {'BF': 1, 'CI': 18, 'TG': 5},
- 'by_parent': {'ax-accra': 14, 'ax-benin': 4, 'ru-north-africa': 6},
+ 'by_parent': {'ax-accra': 14, 'ax-benin': 4, 'ci-ru-west-african-deanery': 5, 'ru-north-africa': 1},
  'by_rank': {'Cathedral': 1, 'Deanery': 1, 'Parish': 10, 'Parish or Chapel': 11, 'Patriarchal Church': 1},
  'total': 24,
  'contact_bodies': 21,
@@ -382,6 +415,7 @@ def clean(source):
         "ci-ru-bingerville-resurrection",
         "ci-ru-bonoua-apostle-thomas",
     }
+    recent_rows.update(WEST_AFRICAN_DEANERY_REVIEW)
     expected_check = FOLLOWUP_CHECKED if row_id in recent_rows else CHECKED
     if item.get("checked") != expected_check:
         raise ValueError("%s has the wrong checked date" % row_id)
@@ -416,7 +450,8 @@ def clean(source):
             len(re.sub(r"\D", "", value)) < 8 for value in phones):
         raise ValueError("%s has invalid or duplicate phone" % row_id)
     if emails or phones:
-        expected_contact_check = FOLLOWUP_CHECKED if row_id == "ci-ru-west-african-deanery" else CHECKED
+        reviewed_contact = WEST_AFRICAN_DEANERY_REVIEW.get(row_id, {}).get("contact_checked")
+        expected_contact_check = FOLLOWUP_CHECKED if row_id == "ci-ru-west-african-deanery" or reviewed_contact else CHECKED
         if item.get("contact_checked") != expected_contact_check:
             raise ValueError("%s lacks a current contact check" % row_id)
         item["contact_sources"] = bounded_https(
@@ -482,7 +517,10 @@ def build():
             row_id = item["id"]
             if row_id in seen:
                 raise ValueError("duplicate row id: %s" % row_id)
-            if item.get("parent") != parent:
+            permissible = {parent}
+            if parent == "ru-north-africa" and row_id in WEST_AFRICAN_DEANERY_REVIEW:
+                permissible.add("ci-ru-west-african-deanery")
+            if item.get("parent") not in permissible:
                 raise ValueError("%s belongs to the wrong parent" % row_id)
             seen.add(row_id)
             countries.add(item["country"])

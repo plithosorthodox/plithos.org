@@ -7,7 +7,7 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 870,
+    "total": 871,
     "contacts": 9,
     "ge-zugdidi": 50,
     "ge-poti": 13,
@@ -26,7 +26,7 @@
     "ge-surami": 23,
     "ge-samtavisi": 13,
     "ge-nikozi": 1,
-    "ge-ruisi": 44,
+    "ge-ruisi": 45,
     "ge-borjomi": 14,
     "ge-akhaltsikhe": 21,
     "ge-akhalkalaki": 7,
@@ -7017,6 +7017,39 @@
         "name": "Historic Vardisubani Monastery",
         "source": "https://heritagesites.ge/uploads/files/59b65421ad7c8.pdf#page=9",
         "reason": "Separate historical structure; no evidence of ongoing convent or monastery operations. Existing parish Saint Barbara remains unchanged."
+      }
+    ]
+  },
+  "ruisi_chandrebi_current_worship": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "scope": "Kareli Municipality, Ruisi and Urbnisi: Chandrebi",
+    "parent": "ge-ruisi",
+    "covered": [
+      "ge-ruisi-chandrebi-dormition-theotokos"
+    ],
+    "notes": [
+      {
+        "candidate": "Chandrebi Dormition Church",
+        "result": "The Georgian Patriarchate’s own office announced that Metropolitan Iob consecrated the restored seventeenth-century Dormition church and appointed a priest as its rector on August 9, 2025. The same clerical account names his separate work at the Chinebuli Saint George premises and then separately records the Dormition rector assignment. The government register establishes Chandrebi as a village in the Zemo Khvedureti administrative community of Kareli. No exact church pin, current schedule or public role phone was established.",
+        "sources": [
+          "https://sazu.ge/posts/post/2279",
+          "https://www.mematiane.ge/subproduct-details.php?id=23978",
+          "https://new.matsne.gov.ge/ka/document/view/3854427",
+          "https://mzk.ge/ge/news/90031-sopel-chandrebis-tsminda-giorgis-sakhelobis-monastershi-monazvnad-aghikvetsa-deda-marta"
+        ]
+      }
+    ],
+    "hold": [
+      {
+        "candidate": "Chinurebi Mother of God Church pin near northern Kareli",
+        "reason": "The third-party venue text conflates this northern suburb with the official village of Chandrebi south of Kareli. Its map is not established as the reopened Dormition church.",
+        "source": "https://madloba.info/ka/region-shida-kartli/churches/virgin-mary-church-chinurebi/"
+      },
+      {
+        "candidate": "Kviratskhovloba church and convent",
+        "reason": "Map names a church and convent in the same village but does not establish whether it is the mapped part of the existing Chinebuli complex or a second active convent. Do not infer active operation or distinct venue based on the directory only.",
+        "source": "https://locvani.ge/tadzrebi/sia/tch"
       }
     ]
   }

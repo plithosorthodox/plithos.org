@@ -96,20 +96,37 @@ ROWS['ax-guinea'] = [{   'id': 're-ax-nativity-theotokos-orthodox-brotherhood',
     'dedication': 'The Nativity of the Mother of God'}]
 
 
+ROWS["ax-irinopolis"] = [{'id': 'sc-ax-machabee-saint-dimitrios',
+  'parent': 'ax-irinopolis',
+  'kind': 'parish',
+  'rank': 'Parish',
+  'name': 'Saint Dimitrios Orthodox Parish in Machabée',
+  'local': 'Saint Dimitrios Church',
+  'seat': 'Machabée',
+  'locality': 'Machabée, Glacis',
+  'country': 'SC',
+  'dedication': 'Saint Dimitrios',
+  'sources': ['https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-irinopolis/?lang=en',
+              'https://www.nation.sc/articles/30218/christ-is-risen-orthodox-easter-celebrated-in-seychelles',
+              'https://mission.rs/orthodoxy-in-seychelles-an-answered-prayer/'],
+  'checked': '2026-12-16'}]
+
 ALL_ROWS = [row for rows in ROWS.values() for row in rows]
 ENGLISH_NAMES = {row["id"]: row["name"] for row in ALL_ROWS}
 ENGLISH_SEATS = {row["seat"]: row["seat"] for row in ALL_ROWS}
-EXPECTED = {"ax-guinea": 1, "ru-south-africa": 1}
+EXPECTED = {"ax-guinea": 1, "ru-south-africa": 1, "ax-irinopolis": 1}
 EXPECTED_SUMMARY = {
     "by_country": {
         "MU": 1,
-        "RE": 1
+        "RE": 1,
+        "SC": 1
     },
     "by_parent": {
         "ax-guinea": 1,
+        "ax-irinopolis": 1,
         "ru-south-africa": 1
     },
-    "total": 2,
+    "total": 3,
     "contact_bodies": 2,
     "email_bodies": 1,
     "phone_bodies": 2,
@@ -251,9 +268,8 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("Southern Indian Ocean: current bodies in Mauritius and Réunion. "
-          "Comoros, Lesotho, Namibia, Seychelles, Eswatini and Mayotte "
-          "remain in the audit ledger.")
+    print("Southern Indian Ocean: current bodies in Mauritius, Réunion and Seychelles. "
+          "Comoros, Lesotho, Namibia, Eswatini and Mayotte remain in the audit ledger.")
     return 0
 
 

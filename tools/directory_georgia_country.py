@@ -6174,7 +6174,23 @@ RUISI_ROWS.extend([{'id': 'ge-ruisi-kheoba-st-john-theologian-convent',
               'ქარელის მუნიციპალიტეტი',
               'Georgia'],
   'address_source': 'https://georgiantravelguide.com/ka/kintsvisis-tsminda-ninos-sakhelobis-dedata-monasteri'}])
-RUISI_RANKS = {'Cathedral': 3, 'Monastery': 22, 'Convent': 8, 'Church': 9, 'Skete': 2}
+RUISI_ROWS.extend(
+[{'id': 'ge-ruisi-chandrebi-dormition-theotokos',
+  'parent': 'ge-ruisi',
+  'country': 'GE',
+  'kind': 'parish',
+  'rank': 'Church',
+  'name': 'Dormition of the Theotokos Church in Chandrebi',
+  'local': 'ჭანდრების ყოვლადწმინდა ღვთისმშობლის მიძინების სახელობის ტაძარი',
+  'seat': 'Chandrebi',
+  'dedication': 'Dormition of the Theotokos',
+  'address': ['სოფელი ჭანდრები', 'ქარელის მუნიციპალიტეტი'],
+  'address_source': 'https://sazu.ge/posts/post/2279',
+  'sources': ['https://sazu.ge/posts/post/2279',
+              'https://www.mematiane.ge/subproduct-details.php?id=23978',
+              'https://new.matsne.gov.ge/ka/document/view/3854427'],
+  'checked': '2026-12-16'}])
+RUISI_RANKS = {'Cathedral': 3, 'Monastery': 22, 'Convent': 8, 'Church': 10, 'Skete': 2}
 BORJOMI_ROWS = [{'id': 'ge-borjomi-borjomi-st-nicholas-cathedral',
   'parent': 'ge-borjomi',
   'country': 'GE',

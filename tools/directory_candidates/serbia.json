@@ -935,5 +935,204 @@
         ]
       }
     ]
+  },
+  "banat_pancevo_city_worship_20261216": {
+    "checked": "2026-12-16",
+    "additions": 4,
+    "counts": {
+      "Church": 2,
+      "Cemetery Church": 1,
+      "Parish": 1
+    },
+    "notes": [
+      {
+        "venue": "Saint Sava",
+        "detail": "Diocese describes worship in the actual church in Mladost, and the 2024 diocesan magazine names the church rector. The city profile says Dormition Fifth Parish was originally organized to serve Mladost, but the current Dormition map assigns that number part of Tesla. Add under deanery until precise current affiliation is published. The municipal name is the conservative address.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/slava-svetosavskog-hrama-u-pancevu/",
+          "https://www.eparhijabanatska.rs/parohije/pancevacko-namesnistvo/pancevo/",
+          "https://www.uspenskihrampancevo.com/raspored-parohija/"
+        ]
+      },
+      {
+        "venue": "Saint George at the Orthodox Cemetery",
+        "detail": "Diocese explicitly states Divine Liturgy is served every Saturday as well as feast days. The Saint Sava rector served the documented feast with the deanery, but administrative responsibility is unstated. Directory and address listing affirm old Orthodox Cemetery on Oslobođenja, not Novo groblje.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/slava-grobljanskog-svetogeorgijevskog-hrama-u-pancevu/",
+          "https://groblja.rs/cemeteries/rs-04/pancevo",
+          "https://www.planplus.rs/pravoslavno-groblje-pancevo/1659"
+        ]
+      },
+      {
+        "venue": "Holy Myrrh-Bearing Women",
+        "detail": "Sources establish a named Strelište parish, its 2026 worship, parish website, and both publicly supplied clergy role phones. One worship site row represents the campus while construction continues. No separate temporary/permanent duplicate or guessed building number.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/izgradnja-hrama-u-pancevu-na-strelistu/",
+          "https://crkvastreliste.banatska.com/",
+          "https://crkvastreliste.banatska.com/2025/02/"
+        ]
+      }
+    ]
+  },
+  "banat_crepaja_current_deanery": {
+    "checked": "2026-12-16",
+    "authority": "https://www.eparhijabanatska.rs/parohije/crepajsko-namesnistvo/",
+    "baseline": 130,
+    "added": 23,
+    "counts": {
+      "Deanery": 1,
+      "Church Community": 9,
+      "Church": 9,
+      "Parish": 4
+    },
+    "decision_notes": [
+      {
+        "location": "Kovačica",
+        "detail": "Older profile label in construction superseded by the diocesan April 2024 account of Presanctified Liturgy inside the completed church. Distinguish it from the Slovak Evangelical parish in town.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/parohije/crepajsko-namesnistvo/kovacica/",
+          "https://www.eparhijabanatska.rs/wp-content/uploads/2024/06/Banatski-vesnik-Vaskrs-2024.pdf#page=41"
+        ]
+      },
+      {
+        "location": "Putnikovo",
+        "detail": "Uzdin is the postal office in the church profile. The civil street register assigns Davidova to Putnikovo, where the eparchy and tourism authority place the church.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/parohije/crepajsko-namesnistvo/putnikovo/",
+          "https://www.osmsrbija.iz.rs/pretrazivaculica/?naselje=802271"
+        ]
+      },
+      {
+        "location": "Banatsko Novo Selo",
+        "detail": "The Serbian Holy Trinity church at Maršala Tita 72 is a separate building and body from the Romanian Holy Spirit church in the Dacia Felix shard. Two explicitly named Serbian parish subdivisions are published.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/parohije/crepajsko-namesnistvo/banatsko-novo-selo/",
+          "https://www.planplus.rs/crkva-svete-trojice/22424"
+        ]
+      },
+      {
+        "location": "Crepaja",
+        "detail": "Two current numbered offices are listed. The third is historical and remains outside. The two consecrated Vodica sites for Sts Cosmas and Damian and the Beheading of St John have stable descriptions. Hold as distinct worship sites until recurring or recent Church services are documented.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/parohije/crepajsko-namesnistvo/crepaja/",
+          "https://slgl.pravno-informacioni-sistem.rs/api/Prins/viewAct/598531#page=14"
+        ]
+      },
+      {
+        "location": "Contact details",
+        "detail": "Profiles show a shared diocesan contact. No independently current direct institutional phones or emails surfaced for these nine sites. Do not reuse 2019 contacts or the diocese footer as local contacts.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/parohije/crepajsko-namesnistvo/"
+        ]
+      }
+    ]
+  },
+  "banat_alibunar_current_deanery": {
+    "checked": "2026-12-16",
+    "authority": "https://www.eparhijabanatska.rs/parohije/alibunarsko-namesnistvo/",
+    "baseline": 130,
+    "added": 31,
+    "counts": {
+      "Deanery": 1,
+      "Church Community": 13,
+      "Church": 13,
+      "Parish": 4
+    },
+    "decision_notes": [
+      {
+        "location": "Devojački Bunar",
+        "detail": "Listed by the eparchy with diocesan feast liturgy, at a confirmed visitor-accessible reserve site. The priest is also listed in Banatski Karlovac Second Parish, but shared clergy alone does not establish the formal parent. The 13 other towns are the 13 listed church communities.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/parohije/alibunarsko-namesnistvo/devojacki-bunar/",
+          "https://www.eparhijabanatska.rs/page/22/",
+          "https://turistickaalibunar.rs/devojackibunar/"
+        ]
+      },
+      {
+        "location": "Banatski Karlovac",
+        "detail": "Although the profile has a construction label, it documents daily services in the church after the 2002-2005 exterior work. Two active parish subdivisions are named.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/parohije/alibunarsko-namesnistvo/banatski-karlovac/"
+        ]
+      },
+      {
+        "location": "Vladimirovac",
+        "detail": "Retain canonical church community. Hold separate building which is still described as under construction and lacked a current affirmative indoor service source. Separate Romanian body is outside this packet and not inferred as the Serbian worship venue.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/parohije/alibunarsko-namesnistvo/vladimirovac/"
+        ]
+      },
+      {
+        "location": "Orešac, Parta, Potporanj",
+        "detail": "Churches are named in their own settlements while published addresses use different towns. Hold house numbers and postal lines until actual worship-site assignment is resolved. Street Vuka Karadžića exists in Parta, but the current evidence does not tie the house number to the church.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/parohije/alibunarsko-namesnistvo/oresac/",
+          "https://www.eparhijabanatska.rs/parohije/alibunarsko-namesnistvo/parta/",
+          "https://www.eparhijabanatska.rs/parohije/alibunarsko-namesnistvo/potporanj/"
+        ]
+      },
+      {
+        "location": "Alibunar and Zagajica",
+        "detail": "Hold Ascension holy-spring chapel and Prince Lazar cemetery chapel pending a public source confirming continuing worship.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/parohije/alibunarsko-namesnistvo/alibunar/",
+          "https://www.eparhijabanatska.rs/parohije/alibunarsko-namesnistvo/zagajica/"
+        ]
+      },
+      {
+        "location": "Alibunar, Dobrica, Izbište, Ilandža, Novi Kozjak",
+        "detail": "Five independent public parish phone lines appear in the first-party profile body separately from the diocesan site footer.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/parohije/alibunarsko-namesnistvo/"
+        ]
+      }
+    ]
+  },
+  "banat_vrsac_city_20261216": {
+    "checked": "2026-12-16",
+    "authority": "https://www.eparhijabanatska.rs/parohije/vrsacko-namesnistvo/",
+    "base": 188,
+    "adds": 18,
+    "kinds": {
+      "Deanery": 1,
+      "Church Community": 1,
+      "Cathedral": 1,
+      "Church": 2,
+      "Parish": 11,
+      "Cemetery Church": 1,
+      "Chapel": 1
+    },
+    "notes": [
+      {
+        "location": "Vršac Church Community",
+        "detail": "Dormition church website identifies the joint Vršac Serbian Orthodox Church Community address at St Nicholas Cathedral. The cathedral phone is printed in the eparchy’s city entry body. The single shared office and the two worship addresses are kept distinct.",
+        "sources": [
+          "https://www.malacrkvavrsac.rs/kontakt/",
+          "https://www.eparhijabanatska.rs/parohije/vrsacko-namesnistvo/vrsac/"
+        ]
+      },
+      {
+        "location": "Vršac numbered parishes",
+        "detail": "City profile explicitly identifies six Cathedral and five Dormition parishes, including vacancy in the fourth Dormition parish. Deanery summary advertises ten. No inferred eighteenth or vacant parish elsewhere.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/parohije/vrsacko-namesnistvo/",
+          "https://www.eparhijabanatska.rs/parohije/vrsacko-namesnistvo/vrsac/"
+        ]
+      },
+      {
+        "location": "Vršac non-parochial worship sites",
+        "detail": "All Saints Cemetery Church has an assigned rector and separate listing. St Marina Holy Spring Chapel has a recurring liturgical date stated in the first-party roster. They are separate worship sites within the deanery. Episcopal Palace chapel deferred for independent scope and exact operating evidence.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/parohije/vrsacko-namesnistvo/vrsac/"
+        ]
+      },
+      {
+        "location": "Vršac city boundaries",
+        "detail": "The Romanian Orthodox Cathedral is a separate entity and is already published in the Dacia Felix branch. No duplicate row.",
+        "sources": [
+          "https://www.eparhijabanatska.rs/parohije/vrsacko-namesnistvo/vrsac/"
+        ]
+      }
+    ]
   }
 }
