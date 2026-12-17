@@ -13,11 +13,11 @@
     "sr-dabar-bosna": 153,
     "sr-milesevo": 26,
     "sr-montenegro-littoral": 202,
-    "sr-zahumlje-herzegovina": 245,
+    "sr-zahumlje-herzegovina": 256,
     "sr-zvornik-tuzla": 627,
-    "BA": 1569,
+    "BA": 1580,
     "ME": 346,
-    "total": 1915,
+    "total": 1926,
     "sr-bosnia-military-chaplaincy": 3
   },
   "candidates": [
@@ -8843,6 +8843,263 @@
           "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
           "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-dolovima/"
         ]
+      }
+    ]
+  },
+  "ba_zahumlje_bileca_roster_followup": {
+    "checked": "2026-12-16",
+    "country": "BA",
+    "scope": "Exact Serbian Orthodox churches omitted in Bileća and in Third and Second Bileća rural coverage, including one venue in Trebinje municipality.",
+    "counts": {
+      "new_venues": 11,
+      "new_venues_with_public_contact": 10,
+      "updates": 2
+    },
+    "venues": [
+      {
+        "id": "ba-sr-zah-church-bileca-prince-lazar-kosovo-martyrs",
+        "parent": "ba-sr-zah-parish-1-bilecka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/vidovdan-u-crkvi-svetog-velikomucenika-lazara-u-bileci/",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=13910.html",
+          "https://turistickaorganizacijabileca.com/sr/dozivi/crkve"
+        ],
+        "note": "The Eparchy's First Bileća parish facilities roster explicitly assigns this central Bileća church. The Diocese reports Danilo Boro as a Vidovdan celebrant. The current First Parish contact is published separately. Located in the Old Town by the municipal tourism organization.",
+        "public_role_contact": {
+          "phones": [
+            "+387 65 921 646"
+          ],
+          "emails": [
+            "nebojsakolovic@yahoo.com"
+          ],
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+          ]
+        }
+      },
+      {
+        "id": "ba-sr-zah-chapel-bileca-town-cemetery-saint-george",
+        "parent": "ba-sr-zah-parish-1-bilecka-parohija",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=13910.html",
+          "https://turistickaorganizacijabileca.com/sr/dozivi/crkve"
+        ],
+        "note": "The Diocese's First Bileća facilities roster describes the separate consecrated chapel in the city cemetery. The current municipal tourism listing also explicitly locates the chapel in the city cemetery. Distinct from the Saint George churches in Podosoje, Rogojevina and Plana.",
+        "public_role_contact": {
+          "phones": [
+            "+387 65 921 646"
+          ],
+          "emails": [
+            "nebojsakolovic@yahoo.com"
+          ],
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+          ]
+        }
+      },
+      {
+        "id": "ba-sr-zah-church-bileca-barracks-saint-basil",
+        "parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-kasarni-bilecki-borci/",
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-bileckoj-kasarni/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ],
+        "note": "The active military chapel has a specific armed forces chaplain entry in the current Diocesan deanery directory that prints the exact place, both phones and the email. The military base is the venue.",
+        "public_role_contact": {
+          "phones": [
+            "+387 59 381 718",
+            "+387 66 119 873"
+          ],
+          "emails": [
+            "aleksssandar@gmail.com"
+          ],
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+          ]
+        }
+      },
+      {
+        "id": "ba-sr-zah-church-trnov-do-meka-gruda-archangel-michael",
+        "parent": "ba-sr-zah-parish-3-bilecka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/malo-osvecenje-hrama-u-trnovom-dolu/",
+          "https://eparhija-zahumskohercegovacka.org/sabor-ucesnika-u-dosadasnjem-dijelu-obnove-crkve-svetog-arhangela-mihaila-na-mekoj-grudi/",
+          "https://eparhija-zahumskohercegovacka.org/cvijeti-u-trnovom-dolu/"
+        ],
+        "note": "The Church is categorized Third Bileća by its 2022 worship report, and the 2024 diocesan restoration and Episcopal Liturgy report credits the current Third Bileća priest in its restoration. Meka Gruda/Trnov Do is distinct from the Baljci Archangel Michael church.",
+        "public_role_contact": {
+          "phones": [
+            "+387 66 691 558"
+          ],
+          "emails": [
+            "kalabic6@gmail.com"
+          ],
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+          ]
+        }
+      },
+      {
+        "id": "ba-sr-zah-church-fatnica-saints-joachim-and-anne",
+        "parent": "ba-sr-zah-parish-3-bilecka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/petrovdan-u-fatnici/",
+          "https://srbiubih.com/hriscanski-pravoslavni-spomenici-travunije-u-istoriografiji-savremenom-drustvu/"
+        ],
+        "note": "The official Third Bileća worship report explicitly situates the church on the rise at Humac in Fatničko Polje and confirms worship at its feast and on Saints Peter and Paul. A second source corroborates the church in Bileća municipality.",
+        "public_role_contact": {
+          "phones": [
+            "+387 66 691 558"
+          ],
+          "emails": [
+            "kalabic6@gmail.com"
+          ],
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+          ]
+        }
+      },
+      {
+        "id": "ba-sr-zah-church-donje-vrbno-saint-john-baptist",
+        "parent": "ba-sr-zah-parish-2-bilecka-parohija",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=60608.html",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=22267.html",
+          "https://trebinje.rs.ba/wp-content/uploads/2022/09/PPG-Trebinje_PLAN-JUL-2022_text_final-1.pdf#page=51"
+        ],
+        "note": "Distinct dedication and settlement from the Gornje Vrbno church. The 2016 Eparchy report explicitly calls Danilo Boro the responsible priest; the current Eparchy roster still lists him in Second Bileća.",
+        "public_role_contact": {
+          "phones": [
+            "+387 65 937 410"
+          ],
+          "emails": [
+            "daniloboro@yahoo.com"
+          ],
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+          ]
+        }
+      },
+      {
+        "id": "ba-sr-zah-church-kuti-holy-trinity",
+        "parent": "ba-sr-zah-parish-3-bilecka-parohija",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=89520.html",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=73932.html",
+          "https://www.opstinabileca.ba/wp-content/uploads/2021/02/%D0%A1%D0%BB%D1%83%D0%B6%D0%B1%D0%B5%D0%BD%D0%B8-%D0%B3%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA-%D0%B1%D1%80.3-2019.pdf#page=24"
+        ],
+        "note": "Diocesan reports place this parish church in Kuti, Bileća, and explicitly call Aleksandar Grčić its then parish priest. The archived deanery roster places him in Third Bileća. The municipal gazette recognizes the Holy Trinity church board. The currently posted Third Bileća role contact is Branko Kalaba.",
+        "public_role_contact": {
+          "phones": [
+            "+387 66 691 558"
+          ],
+          "emails": [
+            "kalabic6@gmail.com"
+          ],
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+          ]
+        }
+      },
+      {
+        "id": "ba-sr-zah-church-bijela-rudina-archangel-gabriel",
+        "parent": "ba-sr-zah-parish-3-bilecka-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/osvecen-hram-svetog-arhangela-gavrila-i-svih-nebeskih-sila-na-bijeloj-rudini/",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=57895.html"
+        ],
+        "note": "The 2019 diocesan report expressly identifies Aleksandar Grčić as its then local priest. The archived deanery roster places him in Third Bileća. The 2024 consecration confirms the standing worship site and the expanded dedication.",
+        "public_role_contact": {
+          "phones": [
+            "+387 66 691 558"
+          ],
+          "emails": [
+            "kalabic6@gmail.com"
+          ],
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+          ]
+        }
+      },
+      {
+        "id": "ba-sr-zah-church-vranjska-saints-cosmas-and-damian",
+        "parent": "ba-sr-zah-parish-3-bilecka-parohija",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=48595.html",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=43819.html",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=18339.html"
+        ],
+        "note": "The Eparchy names the church dedication in multiple annual titular liturgies, explicitly names Aleksandar Grčić as the responsible parish priest in the 2018 Pavlovdan account, and lists him under Third Bileća in the historical deanery roster. The current Third Bileća contact is separately sourced.",
+        "public_role_contact": {
+          "phones": [
+            "+387 66 691 558"
+          ],
+          "emails": [
+            "kalabic6@gmail.com"
+          ],
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+          ]
+        }
+      },
+      {
+        "id": "ba-sr-zah-church-dlakose-saint-george",
+        "parent": "ba-sr-zah-parish-3-bilecka-parohija",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=73176.html",
+          "https://eparhija-zahumskohercegovacka.org/spasovdan-u-dlakosima/",
+          "https://eparhija-zahumskohercegovacka.org/sveta-liturgija-i-tradicionalni-sabor-u-selu-dlakose/"
+        ],
+        "note": "The 2020 Diocese report explicitly names the Saint George church and calls Aleksandar Grčić the responsible priest. The current Church website labels the 2022 village worship Third Bileća. Together these resolve the former outdoor-only or building-unconfirmed hold.",
+        "public_role_contact": {
+          "phones": [
+            "+387 66 691 558"
+          ],
+          "emails": [
+            "kalabic6@gmail.com"
+          ],
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+          ]
+        }
+      },
+      {
+        "id": "ba-sr-zah-church-bileca-lake-prophet-elijah",
+        "parent": "ba-sr-zah-monastery-manastir-dobricevo",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-crkve-na-bileckom-jezeru/",
+          "https://eparhija-zahumskohercegovacka.org/arhijerejska-liturgija-na-bileckom-jezeru/",
+          "https://turistickaorganizacijabileca.com/sr/dozivi/crkve"
+        ],
+        "note": "The Eparchy assigns its island worship reports to Dobrićevo Monastery and explicitly says that the sisterhood looks after the site. It is distinct from the monastery on the mainland. Low water temporarily moved the celebration to the mainland in 2025 and 2026. No direct church contact was published."
+      }
+    ],
+    "additional_parent_evidence": {
+      "historical_third_bileca_roster": "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=13874.html",
+      "current_deanery_roster": "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
+      "late_lake_access_notice": "https://eparhija-zahumskohercegovacka.org/obavjestenje-iz-manastira-dobricevo/"
+    },
+    "updated": [
+      {
+        "id": "ba-sr-zah-bileca-saint-sava-cathedral",
+        "note": "The Church assigns its rector to First Bileća Parish and gives the entire street address for its cathedral office. The current diocesan roster confirms the role phone and email."
+      },
+      {
+        "id": "ba-sr-zah-monastery-manastir-dobricevo",
+        "note": "Existing published institutional phone kept. The Diocese separately identifies Aleksandar Šmanja as the priest serving at this monastery and publishes the added mobile and email. The displayed address remains the monastery's Orah address."
+      }
+    ],
+    "held": [
+      {
+        "place": "Prijevor and Trnovica, Bileća",
+        "source": "https://eparhija-zahumskohercegovacka.org/posjeta-vladike-dimitrija-hramovima-u-izgradnji-i-obnovi/",
+        "note": "Both documented in construction or archaeological restoration. No completed current public worship established in this review."
+      },
+      {
+        "place": "Budoši, Bileća",
+        "source": "https://eparhija-zahumskohercegovacka.org/osveceni-temelji-hrama-svete-velikomucenice-efimije-u-budosima/",
+        "note": "Foundation consecration established. Completion and regular local service remain unverified."
       }
     ]
   }

@@ -6489,12 +6489,15 @@
       "arhiepiscopia.albaiulia@gmail.com"
     ],
     "phones": [
-      "+40-258.811.690"
+      "+40258811690",
+      "+40258818188",
+      "+40786052480"
     ],
     "contact_sources": [
-      "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-ardealului/"
+      "https://reintregirea.ro/contact",
+      "https://reintregirea.ro/cancelaria-eparhiala"
     ],
-    "contact_checked": "2026-12-13",
+    "contact_checked": "2026-12-16",
     "founded": [
       "Reînființarea Episcopiei Alba Iuliei a fost hotărâtă de Sfântul Sinod în 16 octombrie 1975.",
       "În anul 1998, eparhia a fost ridicată la rangul de arhiepiscopie."
@@ -6503,7 +6506,14 @@
       "https://patriarhia.ro/en/organization-of-the-romanian-orthodox-church/metropolises/metropolis-of-transylvania/",
       "https://patriarhia.ro/organizarea-bisericii-ortodoxe-romane/mitropolii/mitropolia-ardealului/",
       "https://next.basilica.ro/arhiepiscopia-alba-iuliei-50-ani-reactivare-eveniment-festiv/"
-    ]
+    ],
+    "address": [
+      "Strada Mihai Viteazul nr. 16",
+      "Alba Iulia, Alba 510010",
+      "România"
+    ],
+    "address_source": "https://reintregirea.ro/contact",
+    "site": "https://reintregirea.ro/"
   },
   "ro-alexandria-teleorman": {
     "emails": [

@@ -7,8 +7,8 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 792,
-    "contacts": 8,
+    "total": 806,
+    "contacts": 9,
     "ge-zugdidi": 50,
     "ge-poti": 13,
     "ge-nikortsminda": 6,
@@ -40,7 +40,7 @@
     "ge-tianeti": 6,
     "ge-tsilkani": 9,
     "ge-stepantsminda": 12,
-    "ge-mtskheta-tbilisi": 37
+    "ge-mtskheta-tbilisi": 51
   },
   "candidates": [
     {
@@ -3787,5 +3787,98 @@
       "https://caucasust.boku.ac.at/wp-content/uploads/2020/07/CaucaSusT_2019_Kazbegi_report.pdf#page=36"
     ],
     "decision": "Publish the single male monastery under its eparchial dedication. The Twelve Apostles visitor sign does not prove a second institution. The separate Abano convent remains under its own name."
+  },
+  "ge_mtskheta_tbilisi_fifth": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "parent": "ge-mtskheta-tbilisi",
+    "ready": 8,
+    "notes": [
+      [
+        "Holy Archangels, Gldani",
+        "Parish publishes 2026 December services, exact Khizanishvili 53 and official email. Distinct from Gldani Lomisi Saint George."
+      ],
+      [
+        "Didube Nativity",
+        "2026 Feast of the Nativity worship confirmed at church within pantheon. Eparchy directory gives 44, broader Pantheon may be listed as 44-46."
+      ],
+      [
+        "Forty Martyrs",
+        "Current consecrated Georgian Orthodox church beside the Old Tbilisi archaeological exhibits, at Heydar Aliyev Square. The ruins of earlier churches are not counted separately."
+      ],
+      [
+        "Kldisubani",
+        "Georgian services confirmed by Kandeli, parish 2025 memorial notices corroborate continued worship, and 2026 reporting confirms exact distinct church. The parish Facebook mirror and contemporary directory use Gomi 9/2, while older map presents nearby Betlemi 7. Current clergy appointment unconfirmed after former rector's death."
+      ],
+      [
+        "Avchala St Ketevan",
+        "2026 public record includes shrine and feast. Patriarchal relic itinerary independently establishes the church as Orthodox. Parish is distinct from Avchala Nativity of the Forerunner Convent."
+      ],
+      [
+        "Temka Nativity",
+        "Clergy assignment through at least 2025. Relevant eparchy geographic identification corroborated by exact microdistrict and quarter."
+      ],
+      [
+        "Saburtalo St George",
+        "Recent named regular prayer service and public exact street number. Do not confuse with Gldani, Kldisubani, Tskneti, Kashveti or Holy Cross."
+      ],
+      [
+        "Saburtalo Cyricus and Julitta",
+        "Patriarchate and diocesan records identify active parish; current maps agree on Pekini 23a. No current public institutional phone or email established."
+      ],
+      [
+        "Next leads",
+        "Varketili and Nutsubidze Saint Spyridon are distinct; verify separate authority first. More Isani Saint Barbara and Sanzona Nicholas church leads have insufficient current confirmation."
+      ]
+    ]
+  },
+  "ge_mtskheta_tbilisi_sixth": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "parent": "ge-mtskheta-tbilisi",
+    "ready": 6,
+    "notes": [
+      [
+        "Mukhiani Saints Mirian and Nana",
+        "Church clergy are confirmed by the historical Patriarchal bulletin and geolocated by municipal bus stop. Active 2026 public church posting supplied its exact Aleko Gobronidze 29. No verified role-contact string found."
+      ],
+      [
+        "Saint Abo of Tbilisi",
+        "January 2026 broadcaster and patriarchal school report confirm this named worship structure and public veneration. A monument only at the historic place should not become a second record. Read the current authority's church designation and distinguish the uphill Metekhi Nativity body."
+      ],
+      [
+        "TSU Saint David the Builder",
+        "University newsletter records liturgy in its own chapel and Ambioni's February 2026 current Saint David list calls it in use. Entrance is first campus building courtyard at Chavchavadze 1, not Vake Holy Trinity at 37."
+      ],
+      [
+        "Old Holy Trinity",
+        "Independent National Parliamentary Library address, Patriarchal instruction to begin daily worship and 2026 roster/chorister substantiate distinct active city church. Not the Sameba Patriarchal Cathedral or Vake parish."
+      ],
+      [
+        "Dighomi Saint Marina",
+        "Distinct Orthodox parish still described operating, with clergy 2023 and explicit map address. Local longform confirms reopened in 1991. The rector's old name is not published as current."
+      ],
+      [
+        "Varketili Saint Spyridon",
+        "2022 reporting identifies named canonically serving priest and definite small chapel actually used. Larger building was planned as of then; current witness confirms site's continuing parish presence but no factual documentation of completion. Use Chapel and exact microdistrict while checking construction separately."
+      ],
+      [
+        "Narikala Saint Nicholas, held",
+        "Church is historically active and physically identified but all reliable 2026 access updates identify fortress ongoing restoration restrictions with no reopening confirmation. Preserve reopening candidate rather than presenting a currently visitable church.",
+        [
+          "https://www.ambioni.ge/nariyalas-wmida-nikolozis-saxelobis-eklesia",
+          "https://wander-lush.org/narikala-fortress-tbilisi-georgia/",
+          "https://mytbilisi.ge/ka/places/narikala"
+        ]
+      ],
+      [
+        "Russian pastoral representation",
+        "Caring for Russian-speaking faithful by bilateral agreement at already published Alexander Nevsky Church. 2025 Moscow primary source identifies its own representative as rector. No observed formal ecclesiastical transfer or separate Worship body.",
+        [
+          "https://mospat.ru/ru/news/93239/",
+          "https://mospat.ru/en/news/94638/"
+        ]
+      ]
+    ]
   }
 }

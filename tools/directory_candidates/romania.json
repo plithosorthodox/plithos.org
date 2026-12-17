@@ -5,10 +5,10 @@
   "policy": "Only current named bodies supported by competent first-party church sources are published. Count-only remainders, inaccessible rosters, construction projects, stale aggregate conflicts, inferred parentage, and unresolved physical-site duplicates remain here.",
   "name_language_note": "Exact official local source names are preserved where the competent Church does not publish a reliable English form. English rendering of those names is a separate editorial task and was not inferred during discovery.",
   "published_summary": {
-    "module_rows": 8392,
+    "module_rows": 8443,
     "directory_spine_parent_rows": 1,
-    "verified_body_rows": 8392,
-    "romanian_patriarchate_domestic_rows": 8338,
+    "verified_body_rows": 8443,
+    "romanian_patriarchate_domestic_rows": 8389,
     "ukrainian_vicariate_rows": 34,
     "serbian_eparchy_of_timisoara_rows": 20,
     "row_counts_by_parent": {
@@ -35,7 +35,7 @@
       "ro-husi": 12,
       "ro-covasna": 19,
       "ro-suceava": 5,
-      "ro-alba-iulia": 11,
+      "ro-alba-iulia": 62,
       "ro-tulcea": 3,
       "ro-salaj": 4,
       "ro-oradea": 18,
@@ -665,5 +665,29 @@
     "checked": "2026-12-16",
     "rows": 19,
     "method": "Exact current diocesan service records establish these places of worship. Municipal records provide street addresses where available. Several churches stay directly under the archdiocese where a current deanery could not be established. The two Buzău cathedrals and the cathedral and its separate consecrated lower church in Râmnicu Sărat are distinct."
+  },
+  "alba_iulia_alba_mures_worship_and_contacts": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://reintregirea.ro/manastirile-arhiepiscopiei",
+      "https://editurareintregirea.ro/sites/default/files/fisier/produs/2024-06/75_albumul_manastirilor.pdf#page=4",
+      "https://reintregirea.ro/articole/12329-protopopiatele-arhiepiscopiei.html",
+      "https://reintregirea.ro/contact",
+      "https://www.apulum.ro/index.php/patrimoniu/detaliu/catedrala-incoronrii"
+    ],
+    "scope": {
+      "deanery_contacts": 10,
+      "cathedral": 1,
+      "alba_monastic_rows": 34,
+      "mures_monastic_rows": 11,
+      "parish_sites": 6
+    },
+    "decisions": [
+      "Each monastic place matches an individual diocesan roster entry. The diocesan album independently enumerates 43; the newer online roster adds Tonea and the Nativity Monastery at Lupșa.",
+      "Găbud is under Oașa, confirmed by the archdiocese. Apply the official album and current diocesan form Saint John the Evangelist.",
+      "Omit the number printed for both Tonea and Jacul Românesc pending a clear assignment. The Râmeț contact is confirmed as Râmeț by Doxologia and the heritage institute, so do not repeat it from the second line under Lupșa.",
+      "Postal-only boxes are replaced with confirmed public visitor addresses where available. No building number is inferred from an adjacent institution.",
+      "Publish the functioning Cetate I below-ground chapel. Main church opening still requires confirmation. Confirm current community and location before creating a new church row for the rest of the parish directory."
+    ]
   }
 }

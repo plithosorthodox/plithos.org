@@ -4,14 +4,15 @@
   "checked": "2026-11-15",
   "method": "Current first-party Church rosters and current official Church reports were used to establish exact Eastern Orthodox bodies in Egypt. Search engines and maps were used only to discover competent first-party sources. Parallel canonical jurisdictions are preserved without adjudication. An older report, a count without exact names, an inaccessible roster, or an isolated service does not establish a current body.",
   "published_summary": {
-    "alexandria": 30,
+    "alexandria": 32,
     "ax-pelusium": 4,
-    "sinai": 10,
+    "sinai": 15,
     "ru-north-africa": 5,
-    "new_subordinate_bodies": 54,
+    "new_subordinate_bodies": 56,
     "canonical_jurisdictions_represented": 3,
     "ax-leontopolis": 2,
-    "ax-ermoupolis": 3
+    "ax-ermoupolis": 3,
+    "sinai_overseas_metochia": 5
   },
   "candidates": [
     {
@@ -614,6 +615,199 @@
         ],
         "note": "Headline says Holy Family while precise body names diocesan offices, Saint George and Presentation. Still lacks exact proof of separate Greek Orthodox Holy Family worship site."
       }
+    ]
+  },
+  "eg_ax_ru_cairo_alexandria_venues_contacts": {
+    "checked": "2026-12-16",
+    "notes": [
+      {
+        "ids": [
+          "eg-ax-alexandria-anthony-arabic-community",
+          "eg-ax-heliopolis-entry-theotokos-orphanage"
+        ],
+        "reason": "Alexandria Saint Anthony has an exact named denominational match in state Gazette beside contemporaneous 2026 worship. Heliopolis owner identifies specific address of the complex and separately names the church in its November 2024 public feast reportage. Existing title says orphanage, but the same historical Spetseropouleion building is now a school and community center. Optional display name modernization with stable ID only."
+      },
+      {
+        "id": "eg-ax-old-cairo-fanourios-catacomb-chapel",
+        "reason": "Monastery's named underground chapel opened in 2020, advertised internal festal service annually and independent patronal and other Liturgy coverage. It is different from the above-ground Dormition inside Holy Family grotto compound and the cemetery Saint Catherine chapel."
+      },
+      {
+        "id": "eg-ax-old-cairo-catherine-cemetery-chapel",
+        "reason": "Exact named chapel is confirmed by Patriarchate's documented opening, reported by owner community as well. Patriarchate credits ongoing restored cemetery use and visitor access in 2024 report. Venue-specific weekly schedule remains unpublished."
+      },
+      {
+        "id": "eg-ax-cairo-nestor-chapel",
+        "reason": "Exact right-nave named chapel in Saints Constantine and Helen. Named venue separately used for recurring memorials in the direct 2019, 2021 owner and Patriarchate accounts. Keep same street as parent and avoid inventing independent contact."
+      },
+      {
+        "id": "eg-ru-hurghada-myrrhbearers",
+        "reason": "Official exarchate roster newly lists separate parish mailbox. Earlier named priest phone is obsolete after 2026 pastoral assignment. The Russian Consulate mentions meeting at Coptic Saint Menas facility, but exact address and concurrent current host arrangement require first-party proof."
+      },
+      {
+        "id": "eg-ru-giza-parish",
+        "reason": "Official exarchate roster says Giza suburb. Parent institution confirms Saint Menas host within Hadayek al-Ahram, not the previous residential embassy chapel in Dokki. Exact current documented arrival address still not confirmed."
+      }
+    ],
+    "holds": [
+      {
+        "venue": "Russian House, Alexandria",
+        "reason": "Earned one specific Orthodox Liturgy in Nov 2025, but October 2026 official bishop report says regular worship will resume after repair. Hold until confirmed.",
+        "sources": [
+          "https://exarchate-africa.ru/novosti/sovershena-bozhestvennaya-liturgiya-v-russkom-dome-v-aleksandrii/",
+          "https://exarchate-africa.ru/novosti/episkop-luhoviczkij-evfimij-sovershil-rabochuyu-poezdku-v-aleksandriyu/"
+        ]
+      },
+      {
+        "venue": "Community Church of Saint George, Suez",
+        "reason": "Greek owner's Oct 2022 assembly affirms main church requires demolition/rebuild and authorizes transfer to a different Christian confession. 2024 maintenance statement does not reverse lack of use; no current Orthodox worship. Suez cemetery chapel of same name is distinct, evidence confirms 2019 cemetery memorial and chapel visit but does not locate service inside or prove current use.",
+        "sources": [
+          "https://ekkairo.org/wp-content/uploads/2022/10/NEO_FOS_10.10.2022.pdf#page=6",
+          "https://www.orthodoxianewsagency.gr/%CE%BF%CE%BC%CE%BF%CE%B3%CE%AD%CE%BD%CE%B5%CE%B9%CE%B1/mnimosyno-sto-elliniko-koimitirio-tou-souez/"
+        ]
+      },
+      {
+        "venue": "Three Hierarchs, Zagazig",
+        "reason": "Greek Community of Cairo explicitly reports 1994 sale to Coptic Orthodox Metropolitan Iakovos. Generic current-looking 58-site Greek list omits change and also lists a still-unfinished New Capital Church as functioning; insufficient publication basis.",
+        "sources": [
+          "https://ekkairo.org/wp-content/uploads/2019/06/KADMOS-2019-IOYNIOS.pdf#page=60",
+          "https://www.orthodoxtimes.gr/peninta-okto-ellinikoi-naoi-pou-kosmoun-me-ti-leitourgia-tous-tin-aigyptiaki-epikrateia/",
+          "https://orthodoxtimes.com/the-patriarch-of-alexandria-is-building-the-future-of-the-patriarchate-in-egypt/"
+        ]
+      }
+    ]
+  },
+  "eg_gazette_2025_cairo_sinai": {
+    "checked": "2026-12-16",
+    "gazette": {
+      "decision": 82,
+      "issue": "51 bis D",
+      "date": "2025-12-23",
+      "printed_page": 7,
+      "row": 9,
+      "arabic_site": "كنيسة القديسين قسطنطين وهيلين",
+      "arabic_address": "٢ ش الترعة البولاقية - بولاق أبو العلا - المنطقة الغربية - القاهرة",
+      "sources": [
+        "https://www.almasdar.com/Upload/libfiles/41/0/888.jpg",
+        "https://www.cairo.gov.eg/ar/culture/cairo-history/cairo-streets/modern-streets/"
+      ],
+      "finding": "The district-specific old street name is officially the same as Al-Galaa Street. Use the modern name with the legal street number."
+    },
+    "closure": {
+      "id": "eg-ax-cairo-constantine-helen",
+      "sources": [
+        "https://ekkairo.org/2026/11/20/%CE%BA%CE%BB%CE%B5%CE%AF%CE%BD%CE%B5%CE%B9-%CE%B3%CE%B9%CE%B1-%CE%AD%CE%BD%CE%B1%CE%BD-%CF%87%CF%81%CF%8C%CE%BD%CE%BF-%CE%BB%CF%8C%CE%B3%CF%89-%CE%B1%CE%BD%CE%B1%CE%BA%CE%B1%CE%AF%CE%BD%CE%B9%CF%83/",
+        "https://ekkairo.org/2026/11/24/%CE%BE%CE%B5%CE%BA%CE%AF%CE%BD%CE%B7%CF%83%CE%B1%CE%BD-%CE%BF%CE%B9-%CE%B5%CF%81%CE%B3%CE%B1%CF%83%CE%AF%CE%B5%CF%82-%CE%B1%CF%80%CE%BF%CE%BA%CE%B1%CF%84%CE%AC%CF%83%CF%84%CE%B1%CF%83%CE%B7%CF%82/"
+      ],
+      "finding": "Restoration began November 23, 2026 after November 22 Liturgy. The owning community forecast the church closed until autumn 2027. During works its services take place at Saint Nicholas in the Cairo Patriarchal Exarchate, Hamzaoui. Preserve the property and exact address in the directory. Record the temporary venue independently if supported by the existing schema."
+    },
+    "hold": {
+      "id": "eg-ax-cairo-nestor-chapel",
+      "sources": [
+        "https://ekkairo.org/2026/11/20/%CE%BA%CE%BB%CE%B5%CE%AF%CE%BD%CE%B5%CE%B9-%CE%B3%CE%B9%CE%B1-%CE%AD%CE%BD%CE%B1%CE%BD-%CF%87%CF%81%CF%8C%CE%BD%CE%BF-%CE%BB%CF%8C%CE%B3%CF%89-%CE%B1%CE%BD%CE%B1%CE%BA%CE%B1%CE%AF%CE%BD%CE%B9%CF%83/",
+        "https://ekkairo.org/2026/11/24/%CE%BE%CE%B5%CE%BA%CE%AF%CE%BD%CE%B7%CF%83%CE%B1%CE%BD-%CE%BF%CE%B9-%CE%B5%CF%81%CE%B3%CE%B1%CF%83%CE%AF%CE%B5%CF%82-%CE%B1%CF%80%CE%BF%CE%BA%CE%B1%CF%84%CE%AC%CF%83%CF%84%CE%B1%CF%83%CE%B7%CF%82/"
+      ],
+      "finding": "Hold the proposed chapel row or flag its shared site access. The mother church complex is now closed and no independent current access or active programme after closure was verified. Earlier documented patriarchal prayer remains valid."
+    },
+    "current_worship": {
+      "cairo_dependency": [
+        "https://ekkairo.org/2026/11/25/%CF%83%CF%84%CE%BF-%CF%83%CE%B9%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C-%CE%BC%CE%B5%CF%84%CF%8C%CF%87%CE%B9-%CF%83%CF%84%CE%BF-%CE%BD%CF%84%CE%AC%CF%87%CE%B5%CF%81-%CE%B5%CE%BF%CF%81%CF%84%CE%AC%CF%83%CE%B8/",
+        "24 and 25 November 2026 Vespers, Matins and Hierarchical Divine Liturgy."
+      ],
+      "sinai": [
+        "https://ekkairo.org/2026/12/09/%CE%BF-%CF%80%CE%B1%CF%84%CF%81%CE%B9%CE%AC%CF%81%CF%87%CE%B7%CF%82-%CE%B9%CE%B5%CF%81%CE%BF%CF%83%CE%BF%CE%BB%CF%8D%CE%BC%CF%89%CE%BD-%CF%83%CF%84%CE%BF%CE%BD-%CE%B5%CE%BF%CF%81%CF%84%CE%B1%CF%83/",
+        "7 and 8 December 2026 Vespers, vigil, Matins and Hierarchical Divine Liturgy with the Patriarch of Jerusalem."
+      ]
+    }
+  },
+  "gr_sinai_overseas_metochia": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "scope": "Church of Sinai, five verified dependencies in Greece",
+    "notes": [
+      {
+        "id": "gr-sinai-athens-saint-catherine-metochion",
+        "sources": [
+          "https://en.jerusalem-patriarchate.info/administrative-structure/holy-monastery-of-the-god-trodden-mount-sinai/",
+          "https://www.romfea.gr/diafora/73284-i-eorti-tis-agias-aikaterinis-sto-sinaitiko-metoxi-ton-athinon-foto"
+        ],
+        "note": "Official Jerusalem current roster and Sinai own contact page confirm venue-specific available lines. Current serving Archbishop led Liturgy and annual patronal feast. Modern Dorileou property is different from former dependency in Plaka, transferred to Athens in 1889."
+      },
+      {
+        "id": "gr-sinai-ioannina-saint-catherine-metochion",
+        "sources": [
+          "https://imioanninon.gr/epikairotita/%CE%BF-%CE%BC%CE%B5%CE%B3%CE%B1%CF%83-%CE%B5%CF%83%CF%80%CE%B5%CF%81%CE%B9%CE%BD%CE%BF%CF%83-%CF%84%CE%B7%CF%83-%CE%B1%CE%B3%CE%B9%CE%B1%CF%83-%CE%B1%CE%B9%CE%BA%CE%B1%CF%84%CE%B5%CF%81%CE%B9%CE%BD/",
+          "https://epirusonline.gr/eidiseis/ipeiros/koryfothikan-oi-ekdiloseis-sto-sina-tiko-metochi-tis-ag-aikaterinis/",
+          "https://proseuxi.gr/lampra-eortase-sinaitiko-metoxi-agias-aikaterinis-ioannina/"
+        ],
+        "note": "Metropolis of Ioannina explicitly confirms Sinai dependency and November 2026 current worship, with published street intersection. No exact public role contact verified."
+      },
+      {
+        "id": "gr-sinai-emporio-saint-catherine-metochion",
+        "sources": [
+          "https://www.imsyrou.gr/index.php/el/eidiseis-ieras-mitropoleos/eidiseis/arxeio-eidiseon-2021/ston-iero-nao-tis-agias-aikaterinis-metoxio-tis-omonymou-ieras-monis-sina-sto-emporeio-tis-thiras-ierourgise-o-sevasmiotatos-k-dorotheos-v",
+          "https://www.ekklisiaonline.gr/nea/i-eorti-tis-agias-aikaterinis-sti-santorini/",
+          "https://emporiosantorini.com/castles/agia-aikaterini/",
+          "https://greek.vema.com.au/2025/11/25/o-megas-panigyrikos-esperinos-sto-sinaitiko-metochio-agias-aikaterinis-santorinis/"
+        ],
+        "note": "Two competent Orthodox bodies explicitly confirm current Sinai dependency. 2026 annual feast and exact village heritage location. Receiving bishop from Thera or elsewhere does not indicate administrative transfer."
+      },
+      {
+        "id": "gr-sinai-heraklion-saint-matthew-metochion",
+        "sources": [
+          "https://www.cretalive.gr/kriti/agios-matthaios-panigyrizei-o-istorikos-naos-sto-irakleio",
+          "https://mapcarta.com/W584130404",
+          "https://www.parakritika.gr/30/05/2025/para-kritika/vinteo-poia-metochia-stin-kriti-anikoyn-stin-i-m-agias-aikaterinis-toy-sina/"
+        ],
+        "note": "Direct current 2026 church program identifies the exact Sinai metochion and worship. Physical placement distinct from St Catherine of the Sinaites museum beside the Cathedral."
+      },
+      {
+        "id": "gr-sinai-perivolia-holy-trinity-metochion",
+        "sources": [
+          "https://imka.gr/d-mones-metochia/",
+          "https://www.ekklisiaonline.gr/nea/i-eorti-tou-agiou-pnevmatos-sto-sinaitiko-metochi-sta-chania/",
+          "https://www.parakritika.gr/30/05/2025/para-kritika/vinteo-poia-metochia-stin-kriti-anikoyn-stin-i-m-agias-aikaterinis-toy-sina/"
+        ],
+        "note": "Current defended Sinai metochion status, official historical roster and specific 2023 Divine Liturgy at the annual Holy Spirit feast. Distinct from major Holy Trinity Tzagarolon monastery by toponym and ecclesiastical authority."
+      }
+    ],
+    "held": [
+      {
+        "name": "Saint Catherine of the Sinaites, Heraklion",
+        "sources": [
+          "https://www.heraklion.gr/ourplace/st-aikaterini-of-sinai/municipality",
+          "https://themakritis.gr/crete/irakleio/giortazei-agia-aikaterini-ton-sinaiton/"
+        ],
+        "note": "Historically Sinai, now municipal account says exhibition of Archdiocese of Crete with current annual Archbishop liturgy. Verify current ecclesiastical parent before adding as the separate worship venue."
+      },
+      {
+        "names": [
+          "Saint Paraskevi in Vasileia",
+          "Saint George Pyrgotis in Ha Potami",
+          "Saint Orestes in Chrysochou",
+          "Panagia Eleousa in Rizokarpaso"
+        ],
+        "sources": [
+          "https://churchofcyprus.org.cy/wp-content/uploads/2025/06/%CE%A3%CE%B9%CE%BD%CE%AC-%CE%9C%CE%B5%CF%84%CF%8C%CF%87%CE%B9%CE%B1.pdf#page=2"
+        ],
+        "note": "Orthodox Cypriot research confirms historical dependency only, not present recurring worship or current Sinai affiliation."
+      }
+    ]
+  },
+  "ekk_cairo_constantine_helen_address_and_closure_sources": [
+    "https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/",
+    "https://www.patriarchateofalexandria.com/historic-consecration-of-the-holy-church-of-ss-constantine-and-helen-in-the-heart-of-cairo/?lang=en",
+    "https://www.almasdar.com/Upload/libfiles/41/0/888.jpg",
+    "https://www.cairo.gov.eg/ar/culture/cairo-history/cairo-streets/modern-streets/",
+    "https://ekkairo.org/2026/11/20/%CE%BA%CE%BB%CE%B5%CE%AF%CE%BD%CE%B5%CE%B9-%CE%B3%CE%B9%CE%B1-%CE%AD%CE%BD%CE%B1%CE%BD-%CF%87%CF%81%CF%8C%CE%BD%CE%BF-%CE%BB%CF%8C%CE%B3%CF%89-%CE%B1%CE%BD%CE%B1%CE%BA%CE%B1%CE%AF%CE%BD%CE%B9%CF%83/",
+    "https://ekkairo.org/2026/11/24/%CE%BE%CE%B5%CE%BA%CE%AF%CE%BD%CE%B7%CF%83%CE%B1%CE%BD-%CE%BF%CE%B9-%CE%B5%CF%81%CE%B3%CE%B1%CF%83%CE%AF%CE%B5%CF%82-%CE%B1%CF%80%CE%BF%CE%BA%CE%B1%CF%84%CE%AC%CF%83%CF%84%CE%B1%CF%83%CE%B7%CF%82/"
+  ],
+  "saint_nestor_candidate": {
+    "checked": "2026-12-16",
+    "status": "Held until separate access is verified or the Bulaq church reopens",
+    "sources": [
+      "https://www.patriarchateofalexandria.com/the-alexandrian-primate-at-the-celebrations-of-the-holy-church-of-ss-constantine-and-helen-in-cairo/?lang=en",
+      "https://ekkairo.org/2019/10/29/to-patriarxeio-alexandreias-kai-i-ekk-timisan-ton-nestora-tsanakli/",
+      "https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/"
     ]
   }
 }

@@ -1979,12 +1979,17 @@
     ],
     "checked": "2026-12-16",
     "phones": [
-      "+387 59 480 000"
+      "+387 59 480 000",
+      "+387 66 119 873"
     ],
     "contact_sources": [
-      "https://www.companywall.ba/firma/srpsko-pravoslavni-manastir-u-dobricevu-bileca/MMx5GT7D"
+      "https://www.companywall.ba/firma/srpsko-pravoslavni-manastir-u-dobricevu-bileca/MMx5GT7D",
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
     ],
-    "contact_checked": "2026-12-16"
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "aleksssandar@gmail.com"
+    ]
   },
   "ba-sr-zah-monastery-manastir-duzi": {
     "name": "Duži Monastery",
@@ -18438,6 +18443,28 @@
     "contact_sources": [
       "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/",
       "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-dolovima/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-bileca-saint-sava-cathedral": {
+    "address": [
+      "Kralja Aleksandra 19",
+      "89230 Bileća, Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-bileci-4/",
+      "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=13910.html",
+      "https://www.turistickaorganizacijabileca.com/en/znamenitosti/saborna-crkva-svetog-save"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 921 646"
+    ],
+    "emails": [
+      "nebojsakolovic@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
     ],
     "contact_checked": "2026-12-16"
   }

@@ -719,6 +719,104 @@ for _branch in ROWS.values():
     for _row in _branch:
         _row.update(PUBLISHED_CONTACTS.get(_row["id"], {}))
 
+ROWS["alexandria"].extend([{'id': 'eg-ax-old-cairo-fanourios-catacomb-chapel',
+  'parent': 'eg-ax-old-cairo-george-monastery',
+  'name': 'Catacomb Chapel of Saint Fanourios at Saint George Monastery',
+  'local': 'Ιερό Παρεκκλήσιο του Αγίου Φανουρίου',
+  'seat': 'Old Cairo',
+  'kind': 'parish',
+  'rank': 'Chapel',
+  'country': 'EG',
+  'address': ['Mar Girgis, Old Cairo', 'Cairo, Cairo Governorate, Egypt'],
+  'sources': ['https://www.patriarchateofalexandria.com/page/26/?m=&print=print-search',
+              'https://www.ekklisiaonline.gr/nea/eorti-tou-agiou-fanouriou-sto-parekklisi-tis-ieras-monis-agiou-georgiou-paleou-kairou/',
+              'https://www.ekklisiaonline.gr/nea/filoxenia-aravorthodoxon-neon-tou-patriarchiou-ierosolymon-sto-kairo-foto/'],
+  'checked': '2026-12-16'},
+ {'id': 'eg-ax-old-cairo-catherine-cemetery-chapel',
+  'parent': 'eg-ax-old-cairo-george-monastery',
+  'name': 'Cemetery Chapel of Saint Catherine at Saint George Monastery',
+  'local': 'Κοιμητηριακό Παρεκκλήσιο της Αγίας Αικατερίνης',
+  'seat': 'Old Cairo',
+  'kind': 'parish',
+  'rank': 'Chapel',
+  'country': 'EG',
+  'address': ['Greek Orthodox Cemetery of the Monastery of Saint George, Mar Girgis',
+              'Old Cairo, Cairo Governorate, Egypt'],
+  'sources': ['https://www.patriarchateofalexandria.com/thyranoixia-parekklisioy-toy-i-n-ag-aikaterinis-apo-ton-patriarchi-alexandreias/',
+              'https://ekkairo.org/2020/04/24/im-agiou-georgiou-thiranoixia-apo-ton-patriarxi-theodoro-ston-nao-tis-agias-aikaterinis-kai-ta-apokaliptiria-tis-protomis-tou-igoumenou-agathagelou-video-photos/',
+              'https://www.patriarchateofalexandria.com/dioikitikes-anakatataxeis-stin-edra-toy-presvygenoys-patriarcheioy-alexandreias/?print=print'],
+  'checked': '2026-12-16'}])
+
+SINAI_OVERSEAS_ROWS = [{'id': 'gr-sinai-athens-saint-catherine-metochion',
+  'parent': 'sinai',
+  'country': 'GR',
+  'name': 'Sinai Metochion of Saint Catherine in Athens',
+  'local': 'Σιναϊτικό Μετόχιο Αγίας Αικατερίνης Αθηνών',
+  'kind': 'monastery',
+  'rank': 'Metochion',
+  'seat': 'Athens',
+  'address': ['26 Dorileou Street', 'Athens 115 21, Attica, Greece'],
+  'sources': ['https://en.jerusalem-patriarchate.info/administrative-structure/holy-monastery-of-the-god-trodden-mount-sinai/',
+              'https://www.romfea.gr/diafora/73284-i-eorti-tis-agias-aikaterinis-sto-sinaitiko-metoxi-ton-athinon-foto'],
+  'checked': '2026-12-16',
+  'phones': ['+302106444766', '+302106461401'],
+  'contact_sources': ['https://en.jerusalem-patriarchate.info/administrative-structure/holy-monastery-of-the-god-trodden-mount-sinai/',
+                      'https://www.sinaimonastery.com/st-catherine/index.php/en/the-pilgrimage/contact-the-monastery'],
+  'contact_checked': '2026-12-16'},
+ {'id': 'gr-sinai-ioannina-saint-catherine-metochion',
+  'parent': 'sinai',
+  'country': 'GR',
+  'name': 'Sinai Metochion of Saint Catherine in Ioannina',
+  'local': 'Σιναϊτικό Μετόχιο Αγίας Αικατερίνης Ιωαννίνων',
+  'kind': 'monastery',
+  'rank': 'Metochion',
+  'seat': 'Ioannina',
+  'address': ['Valaoritou Street at Archimandreiou Street', 'Ioannina, Epirus, Greece'],
+  'sources': ['https://imioanninon.gr/epikairotita/%CE%BF-%CE%BC%CE%B5%CE%B3%CE%B1%CF%83-%CE%B5%CF%83%CF%80%CE%B5%CF%81%CE%B9%CE%BD%CE%BF%CF%83-%CF%84%CE%B7%CF%83-%CE%B1%CE%B3%CE%B9%CE%B1%CF%83-%CE%B1%CE%B9%CE%BA%CE%B1%CF%84%CE%B5%CF%81%CE%B9%CE%BD/',
+              'https://epirusonline.gr/eidiseis/ipeiros/koryfothikan-oi-ekdiloseis-sto-sina-tiko-metochi-tis-ag-aikaterinis/',
+              'https://proseuxi.gr/lampra-eortase-sinaitiko-metoxi-agias-aikaterinis-ioannina/'],
+  'checked': '2026-12-16'},
+ {'id': 'gr-sinai-emporio-saint-catherine-metochion',
+  'parent': 'sinai',
+  'country': 'GR',
+  'name': 'Sinai Metochion of Saint Catherine in Emporio, Santorini',
+  'local': 'Σιναϊτικό Μετόχιο Αγίας Αικατερίνης Εμπορείου Θήρας',
+  'kind': 'monastery',
+  'rank': 'Metochion',
+  'seat': 'Emporio',
+  'address': ['Emporio, Santorini, South Aegean, Greece'],
+  'sources': ['https://www.imsyrou.gr/index.php/el/eidiseis-ieras-mitropoleos/eidiseis/arxeio-eidiseon-2021/ston-iero-nao-tis-agias-aikaterinis-metoxio-tis-omonymou-ieras-monis-sina-sto-emporeio-tis-thiras-ierourgise-o-sevasmiotatos-k-dorotheos-v',
+              'https://www.ekklisiaonline.gr/nea/i-eorti-tis-agias-aikaterinis-sti-santorini/',
+              'https://emporiosantorini.com/castles/agia-aikaterini/'],
+  'checked': '2026-12-16'},
+ {'id': 'gr-sinai-heraklion-saint-matthew-metochion',
+  'parent': 'sinai',
+  'country': 'GR',
+  'name': 'Sinai Metochion of Saint Matthew in Heraklion',
+  'local': 'Σιναϊτικό Μετόχιο Αγίου Ματθαίου Ηρακλείου',
+  'kind': 'monastery',
+  'rank': 'Metochion',
+  'seat': 'Heraklion',
+  'address': ['Taxiarchou Markopoulou Street', 'Heraklion 712 01, Crete, Greece'],
+  'sources': ['https://www.cretalive.gr/kriti/agios-matthaios-panigyrizei-o-istorikos-naos-sto-irakleio',
+              'https://mapcarta.com/W584130404',
+              'https://www.parakritika.gr/30/05/2025/para-kritika/vinteo-poia-metochia-stin-kriti-anikoyn-stin-i-m-agias-aikaterinis-toy-sina/'],
+  'checked': '2026-12-16'},
+ {'id': 'gr-sinai-perivolia-holy-trinity-metochion',
+  'parent': 'sinai',
+  'country': 'GR',
+  'name': 'Sinai Metochion of the Holy Trinity of the Gardens in Perivolia, Chania',
+  'local': 'Σιναϊτικό Μετόχιο Αγίας Τριάδος των Κήπων Περιβολίων Χανίων',
+  'kind': 'monastery',
+  'rank': 'Metochion',
+  'seat': 'Perivolia',
+  'address': ['Between Perivolia and Mournies', 'Chania, Crete, Greece'],
+  'sources': ['https://imka.gr/d-mones-metochia/',
+              'https://www.ekklisiaonline.gr/nea/i-eorti-tou-agiou-pnevmatos-sto-sinaitiko-metochi-sta-chania/',
+              'https://www.parakritika.gr/30/05/2025/para-kritika/vinteo-poia-metochia-stin-kriti-anikoyn-stin-i-m-agias-aikaterinis-toy-sina/'],
+  'checked': '2026-12-16'}]
+ROWS["sinai"].extend(SINAI_OVERSEAS_ROWS)
+
 VENUE_REVIEW = {'eg-sinai-cairo-dependency': {'address': ['18 Midan El-Daher',
                                            'Cairo 11271, Cairo Governorate, Egypt'],
                                'sources': ['https://www.sinaimonastery.com/st-catherine/index.php/en/description/shrines-dependencies/cairo-dependency',
@@ -726,29 +824,79 @@ VENUE_REVIEW = {'eg-sinai-cairo-dependency': {'address': ['18 Midan El-Daher',
  'eg-sinai-cairo-catherine-chapel': {'address': ['18 Midan El-Daher',
                                                  'Cairo 11271, Cairo Governorate, Egypt'],
                                      'sources': ['https://www.sinaimonastery.com/st-catherine/index.php/en/description/shrines-dependencies/cairo-dependency',
-                                                 'https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=188',
-                                                 'https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                                                 'https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/',
+                                                 'https://ekkairo.org/2026/11/25/%CF%83%CF%84%CE%BF-%CF%83%CE%B9%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C-%CE%BC%CE%B5%CF%84%CF%8C%CF%87%CE%B9-%CF%83%CF%84%CE%BF-%CE%BD%CF%84%CE%AC%CF%87%CE%B5%CF%81-%CE%B5%CE%BF%CF%81%CF%84%CE%AC%CF%83%CE%B8/'],
                                      'phones': ['+20224828513'],
                                      'contact_sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
-                                     'contact_checked': '2026-12-16'}}
+                                     'contact_checked': '2026-12-16',
+                                     'checked': '2026-12-16'},
+ 'eg-ax-alexandria-anthony-arabic-community': {'address': ['Aristofan Street off Alexander the '
+                                                           'Great Street, El Shatby',
+                                                           'Alexandria, Alexandria Governorate, '
+                                                           'Egypt'],
+                                               'sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/',
+                                                           'https://www.elwatannews.com/data/iframe/pdf/10869853421582835571.pdf#page=13',
+                                                           'https://orthodoxtimes.com/patriarch-of-alexandria-presides-over-divine-liturgy-at-the-feast-of-saint-anthony-the-great/'],
+                                               'checked': '2026-12-16'},
+ 'eg-ax-heliopolis-entry-theotokos-orphanage': {'address': ['22A Othman Ibn Affan Street, '
+                                                            'Spetseropouleion Mansion, Heliopolis',
+                                                            'Cairo, Cairo Governorate, Egypt'],
+                                                'sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/',
+                                                            'https://ekkairo.org/2023/05/17/ekloges_cairo_2023/',
+                                                            'https://ekkairo.org/wp-content/uploads/2024/12/1202.pdf#page=1'],
+                                                'checked': '2026-12-16'},
+ 'eg-ru-cairo-sergius': {'emails': ['egyptblago@exarchate-africa.ru'],
+                         'contact_sources': ['https://exarchate-africa.ru/dioceses/prihod-v-kaire/'],
+                         'contact_checked': '2026-12-16'},
+ 'eg-ru-giza-parish': {'emails': ['egyptblago@exarchate-africa.ru'],
+                       'contact_sources': ['https://exarchate-africa.ru/dioceses_cat/egipet/'],
+                       'contact_checked': '2026-12-16'},
+ 'eg-ru-hurghada-myrrhbearers': {'emails': ['pravhurgada@exarchate-africa.ru'],
+                                 'contact_sources': ['https://exarchate-africa.ru/dioceses/prihod-v-hurgade/'],
+                                 'contact_checked': '2026-12-16'},
+ 'eg-ru-madina-seraphim': {'emails': ['egyptblago@exarchate-africa.ru'],
+                           'contact_sources': ['https://exarchate-africa.ru/dioceses_cat/egipet/'],
+                           'contact_checked': '2026-12-16'},
+ 'eg-ax-cairo-michael-gabriel': {'address': ['32 El Daher Street, El Waili',
+                                             'Cairo, Cairo Governorate, Egypt'],
+                                 'sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/',
+                                             'https://www.cairo24.com/Upload/libfiles/96/5/840.pdf#page=15',
+                                             'https://gate.ahram.org.eg/daily/NewsPrint/752453.aspx'],
+                                 'checked': '2026-12-16'},
+ 'eg-ax-cairo-constantine-helen': {'address': ['2 Al-Galaa Street, Bulaq Abu al-Ila',
+                                               'Cairo, Cairo Governorate, Egypt'],
+                                   'sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/',
+                                               'https://www.almasdar.com/Upload/libfiles/41/0/888.jpg',
+                                               'https://ekkairo.org/2026/11/20/%CE%BA%CE%BB%CE%B5%CE%AF%CE%BD%CE%B5%CE%B9-%CE%B3%CE%B9%CE%B1-%CE%AD%CE%BD%CE%B1%CE%BD-%CF%87%CF%81%CF%8C%CE%BD%CE%BF-%CE%BB%CF%8C%CE%B3%CF%89-%CE%B1%CE%BD%CE%B1%CE%BA%CE%B1%CE%AF%CE%BD%CE%B9%CF%83/'],
+                                   'services': ['Temporarily closed for restoration. Services are '
+                                                'held at Saint Nicholas Church in Hamzaoui.'],
+                                   'checked': '2026-12-16'},
+ 'eg-ax-cairo-nicholas-patriarchal-church': {'sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/',
+                                                         'https://www.patriarchateofalexandria.com/the-feast-of-st-nicholas-in-hamzawi/?lang=en',
+                                                         'https://ekkairo.org/2026/11/20/%CE%BA%CE%BB%CE%B5%CE%AF%CE%BD%CE%B5%CE%B9-%CE%B3%CE%B9%CE%B1-%CE%AD%CE%BD%CE%B1%CE%BD-%CF%87%CF%81%CF%8C%CE%BD%CE%BF-%CE%BB%CF%8C%CE%B3%CF%89-%CE%B1%CE%BD%CE%B1%CE%BA%CE%B1%CE%AF%CE%BD%CE%B9%CF%83/'],
+                                             'checked': '2026-12-16'},
+ 'eg-sinai-saint-catherine-monastery': {'sources': ['https://www.sinaimonastery.com/st-catherine/index.php/en/description/the-monastery',
+                                                    'https://www.sinaimonastery.com/st-catherine/index.php/en/the-pilgrimage/contact-the-monastery',
+                                                    'https://ekkairo.org/2026/12/09/%CE%BF-%CF%80%CE%B1%CF%84%CF%81%CE%B9%CE%AC%CF%81%CF%87%CE%B7%CF%82-%CE%B9%CE%B5%CF%81%CE%BF%CF%83%CE%BF%CE%BB%CF%8D%CE%BC%CF%89%CE%BD-%CF%83%CF%84%CE%BF%CE%BD-%CE%B5%CE%BF%CF%81%CF%84%CE%B1%CF%83/'],
+                                        'checked': '2026-12-16'}}
 for _branch in ROWS.values():
     for _row in _branch:
         _row.update(VENUE_REVIEW.get(_row["id"], {}))
 
 EXPECTED = {
     "ax-ermoupolis": 3,
-    "alexandria": 30,
+    "alexandria": 32,
     "ax-pelusium": 4,
     "ax-leontopolis": 2,
-    "sinai": 10,
+    "sinai": 15,
     "ru-north-africa": 5,
 }
-EXPECTED_TOTAL = 54
+EXPECTED_TOTAL = 61
 ALLOWED_KINDS = {"parish", "monastery"}
 ALLOWED_RANKS = {
     "Parish", "Church", "Patriarchal Church", "Cathedral", "Chapel",
     "Patriarchal Monastery", "Dependency", "Hermitage",
-    "Church Under Construction", "Monastery", "Basilica",
+    "Church Under Construction", "Monastery", "Basilica", "Metochion",
 }
 ENGLISH_NAMES = {
     item["id"]: item["name"]
@@ -796,8 +944,10 @@ def build():
                 raise ValueError("%s hangs off an unknown branch parent: %s" % (
                     row_id, item.get("parent"),
                 ))
-            if item.get("country") != "EG":
-                raise ValueError("%s is outside Egypt" % row_id)
+            if item.get("country") != "EG" and not (
+                    parent == "sinai" and item.get("country") == "GR"
+                    and item.get("rank") == "Metochion"):
+                raise ValueError("%s is outside the documented branch scope" % row_id)
             if item.get("kind") not in ALLOWED_KINDS:
                 raise ValueError("%s has an unsupported kind" % row_id)
             if item.get("rank") not in ALLOWED_RANKS:
@@ -824,12 +974,8 @@ def build():
             rows.append(item)
         if len(rows) != EXPECTED[parent]:
             raise ValueError("%s count changed: %d" % (parent, len(rows)))
-        payloads[parent] = {
-            "v": 1,
-            "parent": parent,
-            "country": "EG",
-            "rows": rows,
-        }
+        scope = {"countries": ["EG", "GR"]} if parent == "sinai" else {"country": "EG"}
+        payloads[parent] = {"v": 1, "parent": parent, "rows": rows, **scope}
     row_ids = {
         item["id"] for payload in payloads.values() for item in payload["rows"]
     }
@@ -847,8 +993,9 @@ def validate_candidate_ledger():
     if ledger.get("checked") != CHECKED:
         raise ValueError("Egypt candidate ledger check date is out of sync")
     summary = ledger.get("published_summary") or {}
-    if (summary.get("new_subordinate_bodies") != EXPECTED_TOTAL or
-            summary.get("alexandria") != 30 or
+    if (summary.get("new_subordinate_bodies") != EXPECTED_TOTAL - len(SINAI_OVERSEAS_ROWS) or
+            summary.get("sinai_overseas_metochia") != len(SINAI_OVERSEAS_ROWS) or
+            summary.get("alexandria") != EXPECTED["alexandria"] or
             summary.get("ax-pelusium") != EXPECTED["ax-pelusium"] or
             summary.get("ax-leontopolis") != EXPECTED["ax-leontopolis"] or
             summary.get("ax-ermoupolis") != EXPECTED["ax-ermoupolis"] or
@@ -904,7 +1051,8 @@ def main():
                          sort_keys=True))
     else:
         print(
-            f"Egypt: {EXPECTED_TOTAL} current officially named subordinate bodies across "
+            f"Egypt: {EXPECTED_TOTAL - len(SINAI_OVERSEAS_ROWS)} current officially named subordinate bodies and "
+            f"{len(SINAI_OVERSEAS_ROWS)} Sinai dependencies in Greece across "
             f"{len(ROWS)} existing parent branches"
         )
     return 0
