@@ -7,7 +7,7 @@
   "method": "Current official Serbian Church, diocesan, deanery, parish, monastery, foreign-community, and resident metochion rosters establish the published rows. Search engines and maps were used only to discover first-party sources. Only bodies named by a current official source were published. Count-only, inaccessible, dead-link, cross-border, historical, destroyed, duplicate, noncanonical, and insufficiently identified bodies remain here. Overlapping canonical jurisdictions are preserved neutrally.",
   "published_summary": {
     "sr-backa": 325,
-    "sr-banat": 67,
+    "sr-banat": 94,
     "sr-milesevo": 87,
     "sr-nis": 604,
     "sr-raska-prizren": 67,
@@ -16,9 +16,9 @@
     "sr-timok": 63,
     "sr-valjevo": 8,
     "sr-zica": 382,
-    "ro-dacia-felix": 3,
+    "ro-dacia-felix": 16,
     "russia-direct": 3,
-    "total": 1811
+    "total": 1851
   },
   "candidates": [
     {
@@ -700,6 +700,82 @@
           "name": "Current direct church contact routes",
           "reason": "The profiles publish the diocesan headquarters contact in their shared footer. No direct church or parish phone or email was independently verified for this group.",
           "source": "https://www.eparhijabanatska.rs/parohije/kovinsko-namesnistvo/"
+        }
+      ]
+    },
+    "banat_bela_crkva_deanery_current_roster": {
+      "v": 1,
+      "country": "RS",
+      "checked": "2026-12-16",
+      "scope": "Bela Crkva deanery named Serbian Orthodox church communities and worship venues",
+      "shard_counts": {
+        "sr-banat": {
+          "before": 67,
+          "after": 94
+        }
+      },
+      "coverage": {
+        "ranks": {
+          "Deanery": 1,
+          "Church Community": 11,
+          "Church": 12,
+          "Parish": 2,
+          "Cemetery Chapel": 1
+        },
+        "official_phones": 0,
+        "official_emails": 0
+      },
+      "reason": "All eleven communities individually named on the current deanery roster and their parish churches are identified. The two numbered parishes in the town have their own entries. The Russian-built Saint John the Theologian church is now under the Serbian Orthodox Diocese of Banat, as its current church profile expressly states, and a 2025 Liturgy confirms active use. The cemetery chapel passed to the local Orthodox church community and is a distinct fixed venue.",
+      "held": [
+        {
+          "name": "One additional community in the Bela Crkva deanery headline count",
+          "reason": "The top-level text says twelve church communities but its list and linked profiles identify eleven. Two urban parishes are explicitly distinguished, without a separately verified additional church community. Do not infer a twelfth legal body.",
+          "source": "https://www.eparhijabanatska.rs/parohije/belocrkvansko-namesnistvo/"
+        },
+        {
+          "name": "Banatska Palanka Holy Archangels Church exact street",
+          "reason": "The diocesan profile gives a street together with Vračev Gaj as postal town, while the Vračev Gaj church has another address. Pending a second publication connecting the first number to the worship building, retain the verified Banatska Palanka seat alone.",
+          "source": "https://www.eparhijabanatska.rs/parohije/belocrkvansko-namesnistvo/banatska-palanka/"
+        },
+        {
+          "name": "Local institutional telephones and mailboxes",
+          "reason": "Diocesan footer information is common to all profiles and belongs to the eparchial office. None of the direct local routes were independently verified in this batch.",
+          "source": "https://www.eparhijabanatska.rs/parohije/belocrkvansko-namesnistvo/"
+        }
+      ]
+    },
+    "dacia_felix_named_serbian_parishes_and_venues": {
+      "v": 1,
+      "country": "RS",
+      "checked": "2026-12-16",
+      "scope": "Current Romanian Orthodox Diocese of Dacia Felix parishes, separately identified churches and new diocesan chapel",
+      "shard_counts": {
+        "ro-dacia-felix": {
+          "before": 3,
+          "after": 16
+        }
+      },
+      "coverage": {
+        "ranks": {
+          "Parish": 6,
+          "Church": 6,
+          "Chapel": 1
+        },
+        "official_phones": 1,
+        "official_emails": 0,
+        "cathedral_address_updates": 1
+      },
+      "reason": "Six current parish communities and the churches they serve are independently attested in diocesan and Romanian Patriarchate sources. The Romanian worship venues are physically distinct from Serbian Orthodox venues at the same localities. Ovča parish’s church address and public telephone are consistently listed by the municipality and the Serbian public address directory. The new Vršac diocesan chapel was consecrated in November 2026 and is a separate place from the episcopal cathedral. The cathedral receives its certified municipal address.",
+      "held": [
+        {
+          "name": "Current authority for the historic Romanian church in Kovin",
+          "reason": "A heritage listing identifies the physical structure. A current Romanian diocesan parish or worship assignment was not corroborated, so there is no added row for that case.",
+          "source": "https://www.heritage.gov.rs/"
+        },
+        {
+          "name": "New Diocese Centre chapel street address",
+          "reason": "The diocese and Patriarchate confirm consecration and the Vršac city locality, but do not give a street number. Do not interchange with the cathedral’s street address.",
+          "source": "https://episcopiadaciafelix.ro/paraclisul-centrului-eparhial-al-episcopiei-daciei-felix-a-fost-tarnosit-de-doi-ierarhi-ai-bisericii-ortodoxe-romane/"
         }
       ]
     }

@@ -3,10 +3,10 @@
 
 The current Alexandrian register establishes four Kenyan eparchies. The
 official Eldoret diocesan roster supplies sixty-three exact worship-body
-names, and the Nairobi cathedral supplies its own current record. The Russian
-Church's current South African Diocese reports 136 Kenyan parishes across ten
-deaneries; current official activity records identify eighty of those bodies
-exactly. Aggregate-only and conflicting records remain in the companion
+names. Patriarchal and local sources identify additional Nairobi and Kisumu
+worship sites. The Russian Church's current South African Diocese reports 136
+Kenyan parishes across ten named deaneries. Official records identify 83 of
+those parishes exactly. Aggregate-only and conflicting records remain in the companion
 candidate ledger.
 
     python tools/directory_kenya.py --check
@@ -20,6 +20,7 @@ import sys
 
 
 CHECKED = "2026-11-15"
+FOLLOWUP_CHECKED = "2026-12-16"
 
 AX_NAIROBI = (
     "https://www.patriarchateofalexandria.com/archdioceses/"
@@ -33,6 +34,9 @@ AX_ELDORET = (
 )
 RU_DIOCESE = (
     "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/"
+)
+RU_DIOCESE_RU = (
+    "https://exarchate-africa.ru/dioceses_cat/yuzhno-afrikanskaya-eparhiya/"
 )
 RU_VISIT = (
     "https://exarchate-africa.ru/en/news/"
@@ -167,12 +171,42 @@ KISUMU_ROWS = [
         [
             "https://www.patriarchateofalexandria.com/"
             "o-patriarchis-alexandreias-enthronise-ton-neon-eparchioycho-"
-            "episkopo-kisouXou-kai-dytikis-kenyas/",
+            "episkopo-kisoymoy-kai-dytikis-kenyas/",
             "https://orthochristian.com/117751.html",
             "https://www.youtube.com/watch?v=STC-pL2CQ9A",
         ],
         ["Gimengwa", "Vihiga County, Kenya"],
-    ), checked="2026-12-16"),
+    ), checked=FOLLOWUP_CHECKED),
+    dict(body(
+        "ke-ax-igonyi-dormition-cathedral", "ax-kisumu",
+        "Dormition of the Theotokos Orthodox Cathedral",
+        "Dormition of the Theotokos Orthodox Cathedral", "Igonyi", "Cathedral",
+        [
+            "https://www.patriarchateofalexandria.com/"
+            "the-patriarch-of-alexandria-on-a-missionary-journey-through-west-kenya/?lang=en",
+            "https://saltalas.com/salt-issues/1-22a17/",
+            "https://eldometropolis.org/"
+            "patriarch-theodoros-ii-leads-trisagion-service-for-bishop-athanasios/",
+        ],
+        ["Igonyi, Vihiga County, Kenya"],
+    ), checked=FOLLOWUP_CHECKED),
+    dict(body(
+        "ke-ax-panagia-tricherousa-monastery", "ax-kisumu",
+        "Holy Monastery of Panagia Tricherousa",
+        "Ἱερὰ Μονὴ Παναγίας Τριχερούσης", None, "Monastery",
+        [
+            "https://impanagiatriherusa18.blogspot.com/",
+            "https://orthodoxprojects.org/h-m-panagia-triherousa-1",
+            "https://www.orthodoxianewsagency.gr/patriarxeia/"
+            "patriarxio_aleksandrias/o-patriarxis-alenadreias-stin-notioanatoliki-kenya/",
+        ],
+        ["P.O. Box 36-50311", "Wodanga, Kenya"],
+        "https://impanagiatriherusa18.blogspot.com/",
+    ), kind="monastery", checked=FOLLOWUP_CHECKED,
+        emails=["i.m.panagias.triheroysis.kenya@gmail.com"],
+        phones=["+254 716 852124"],
+        contact_sources=["https://impanagiatriherusa18.blogspot.com/p/18.html"],
+        contact_checked=FOLLOWUP_CHECKED),
 ]
 
 
@@ -745,21 +779,213 @@ for ru_row in RU_ROWS:
         ru_row["local"] = RU_LOCAL[ru_row["id"]]
 
 
+# The diocesan roster supplies a current role contact for each named office
+# except Eastern, where the transition is recorded in the candidate ledger.
+RU_DEANERY_INFO = [
+    ('central', 'Central Deanery of Kenya',
+     'Центральное благочиние Республики Кения', 'Nairobi', 'matumbisam99@gmail.com'),
+    ('vihiga', 'Vihiga Deanery of Kenya',
+     'Благочиние Вихига Республики Кения', 'Buyangu', 'cosmasbidali20@gmail.com'),
+    ('eastern', 'Eastern Deanery of Kenya',
+     'Восточное благочиние Республики Кения', 'Mbololo', None),
+    ('kakamega', 'Kakamega Deanery of Kenya',
+     'Благочиние Какамега Республики Кения', 'Gombe', 'ronaldchitwa2020@gmail.com'),
+    ('lugari', 'Lugari Deanery of Kenya',
+     'Благочиние Лугари Республики Кения', 'Kipkaren', 'lutomiad@gmail.com'),
+    ('meru', 'Meru Deanery of Kenya',
+     'Благочиние Меру Республики Кения', 'Mworoga', 'gkmberia@yahoo.com'),
+    ('migori', 'Migori Deanery of Kenya',
+     'Благочиние Мигори Республики Кения', 'Oyani', 'patapiosrev@gmail.com'),
+    ('nandi', 'Nandi Deanery of Kenya',
+     'Благочиние Нанди Республики Кения', 'Tilolwo', 'tituskip25@gmail.com'),
+    ('nyeri', 'Nyeri Deanery of Kenya',
+     'Благочиние Ниери Республики Кения', 'Mukurweini', 'erastuswaicha2@gmail.com'),
+    ('homa-bay', 'Homa Bay Deanery of Kenya',
+     'Благочиние Хомабэй Республики Кения', 'Malunge', 'andoribe70@gmail.com'),
+]
+
+RU_CENTRAL_OFFICE = (
+    "https://exarchate-africa.ru/novosti/"
+    "sovershena-liturgiya-na-novom-prihode-v-chest-prepodobnogo-sergiya-"
+    "radonezhskogo-v-stolicze-kenii/"
+)
+RU_DEANERY_LOCATION_SOURCES = {
+    "central": RU_CENTRAL_OFFICE,
+    "eastern": RU_MBOLOLO,
+}
+RU_DEANERIES = []
+for slug, name, local, seat, email in RU_DEANERY_INFO:
+    deanery = body(
+        "ke-ru-%s-deanery" % slug, "ru-south-africa", name, local, seat,
+        "Deanery", [RU_DIOCESE, RU_DIOCESE_RU],
+    )
+    deanery.update(kind="diocese", checked=FOLLOWUP_CHECKED)
+    if slug in RU_DEANERY_LOCATION_SOURCES:
+        deanery["sources"].append(RU_DEANERY_LOCATION_SOURCES[slug])
+    if email:
+        deanery.update(
+            emails=[email], contact_sources=[RU_DIOCESE],
+            contact_checked=FOLLOWUP_CHECKED,
+        )
+    RU_DEANERIES.append(deanery)
+
+RU_DEANERY_IDS = {row["id"] for row in RU_DEANERIES}
+
+# Existing parishes with an immediate deanery expressly identified in sources.
+RU_PARISH_DEANERIES = {
+    'central': (
+        'naivasha-trinity nyabini-nectarios mutonyora-mary-egypt '
+        'nairobi-panteleimon nairobi-sergius kinangop-joseph ndenderu-gerasimos '
+        'zimmerman-catherine kikuyu-george limuru-lazarus'
+    ),
+    'vihiga': (
+        'buyangu-nectarios mulovol-cosmas-damian kapasianga-elijah '
+        'munzasti-moses-black kaptendje-vladimir siyakuti-james-brother'
+    ),
+    'eastern': (
+        'mbololo-pimen'
+    ),
+    'kakamega': (
+        'gombe-andrew ebuyangu-panteleimon essaba-john-kalita ramula-mary-egypt '
+        'maseno-irene ebaya-stephen indagalasia-vladimir bukura-mark '
+        'siala-gerasimos sio-port-paul bukura-george ugundja-anastasia'
+    ),
+    'lugari': (
+        'kipkaren-james baringo-john-alexander marakusi-paul lugari-dormition'
+    ),
+    'meru': (
+        'mworoga-tikhon ngarendare-gregory gitongo-john-nativity '
+        'kiambogo-nicholas igembe-james-alphaeus antuamvuo-athanasius '
+        'kaluli-entrance-theotokos kirindine-mark kaongo-archangel-michael '
+        'kairune-theotokos giti-macarius michiamikuru-john-theologian '
+        'mikinduri-john-climacus aito-james'
+    ),
+    'migori': (
+        'oyani-alexander-nevsky nyabigege-athanasius manyatta-john-baptist '
+        'bvare-philotheus nyamilu-basil migori-gregory'
+    ),
+    'nandi': (
+        'tilolwo-constantine-helena kamaichkok-irene matara-catherine '
+        'chemobo-stylianos kibora-luke sokosik-seraphim serem-vladimir '
+        'kapsagawat-dormition taunet-andrew kirondio-olga'
+    ),
+    'nyeri': (
+        'gitima-sophia tumaini-john-shanghai kahuho-nicholas kiamuiru-tryphon'
+    ),
+    'homa-bay': (
+        'malunge-macarius-kalyazin sanjweru-mark kibwer-barnabas '
+        'godkeyo-nectarios ochiro-macarius-great'
+    ),
+}
+
+RU_PUBLISHED_CONTACT_PARISHES = {
+    'ke-ru-buyangu-nectarios': 'cosmasbidali20@gmail.com',
+    'ke-ru-gombe-andrew': 'ronaldchitwa2020@gmail.com',
+    'ke-ru-kipkaren-james': 'lutomiad@gmail.com',
+    'ke-ru-mworoga-tikhon': 'gkmberia@yahoo.com',
+    'ke-ru-oyani-alexander-nevsky': 'patapiosrev@gmail.com',
+    'ke-ru-tilolwo-constantine-helena': 'tituskip25@gmail.com',
+    'ke-ru-gitima-sophia': 'erastuswaicha2@gmail.com',
+    'ke-ru-malunge-macarius-kalyazin': 'andoribe70@gmail.com',
+}
+
+RU_OL_KALOU_PHILIP = (
+    "https://exarchate-africa.ru/novosti/"
+    "kreshheny-shest-chelovek-na-prihode-svyatitelya-filippa-v-kenijskom-blagochinii-nieri/"
+)
+RU_KAKAMEGA_PARISHES = (
+    "https://exarchate-africa.ru/novosti/"
+    "skonchalsya-nastoyatel-dvuh-prihodov-v-kenijskom-blagochinii-"
+    "kakamega-ierej-miron-likoti-2/"
+)
+RU_FOLLOWUP_SOURCES = {
+    "ke-ru-limuru-lazarus": [
+        "https://exarchate-africa.ru/novosti/"
+        "sostoyalos-sobranie-klirikov-czentralnogo-blagochiniya-kenii/"
+    ],
+    "ke-ru-ugundja-anastasia": [RU_KAKAMEGA_PARISHES],
+    "ke-ru-michiamikuru-john-theologian": [
+        "https://exarchate-africa.ru/novosti/"
+        "na-prihode-apostola-ioanna-bogoslova-v-s-kajlune-keniya-"
+        "osvyashhen-novopriobretennyj-zemelnyj-uchastok/",
+        "https://exarchate-africa.ru/donations/"
+        "pomozhem-kenijskomu-hramu-v-chest-sv-ioanna-bogoslova-"
+        "kupit-uchastok-dlya-stroitelstva-hrama/",
+    ],
+    "ke-ru-tumaini-john-shanghai": [RU_OL_KALOU_PHILIP],
+}
+
+ru_parishes_by_id = {row["id"]: row for row in RU_ROWS}
+for slug, row_ids in RU_PARISH_DEANERIES.items():
+    for row_id in row_ids.split():
+        parish = ru_parishes_by_id["ke-ru-%s" % row_id]
+        parish["parent"] = "ke-ru-%s-deanery" % slug
+
+for row_id, email in RU_PUBLISHED_CONTACT_PARISHES.items():
+    ru_parishes_by_id[row_id].update(
+        emails=[email], contact_sources=[RU_DIOCESE],
+        contact_checked=FOLLOWUP_CHECKED,
+    )
+
+for row_id, sources in RU_FOLLOWUP_SOURCES.items():
+    parish = ru_parishes_by_id[row_id]
+    parish["sources"] += sources
+    parish["checked"] = FOLLOWUP_CHECKED
+ru_parishes_by_id["ke-ru-mbololo-pimen"].update(
+    address=["Mbololo, Taita-Taveta County, Kenya"], checked=FOLLOWUP_CHECKED,
+)
+
+RU_ROWS.extend([
+    dict(body(
+        "ke-ru-kitiri-saint-nicholas", "ke-ru-central-deanery",
+        "Parish of Saint Nicholas the Wonderworker",
+        "Приход святителя Николая Чудотворца", "Kitiri", "Parish",
+        [
+            "https://exarchate-africa.ru/novosti/"
+            "v-czentralnom-blagochinii-kenii-sostoyalas-konferencziya-dlya-"
+            "pravoslavnyh-materej/",
+            "https://kmhfr.health.go.ke/public/chu/b23af5e3-4ffd-4702-9a21-7c9f832f0e33",
+        ],
+        ["Kitiri, Nyandarua County, Kenya"],
+    ), checked=FOLLOWUP_CHECKED),
+    dict(body(
+        "ke-ru-ol-kalou-saint-philip", "ke-ru-nyeri-deanery",
+        "Parish of Saint Philip, Metropolitan of Moscow",
+        "Приход святителя Филиппа, митрополита Московского", "Ol Kalou", "Parish",
+        [
+            RU_OL_KALOU_PHILIP,
+            "https://exarchate-africa.ru/novosti/"
+            "v-blagochinii-nieri-v-kenii-otkryt-novyj-prihod-v-chest-"
+            "svyatitelya-filippa-mitropolita-moskovskogo-i-vseya-rossii/",
+        ],
+        ["Ol Kalou, Nyandarua County, Kenya"],
+    ), checked=FOLLOWUP_CHECKED),
+    dict(body(
+        "ke-ru-kakamega-saint-nectarios-optina", "ke-ru-kakamega-deanery",
+        "Parish of Saint Nectarios of Optina",
+        "Приход преподобного Нектария Оптинского", None, "Parish",
+        [RU_KAKAMEGA_PARISHES],
+    ), checked=FOLLOWUP_CHECKED),
+])
+
+
 ROWS = {
     "ax-nairobi": NAIROBI_ROWS,
     "ax-kisumu": KISUMU_ROWS,
     "ax-nieri": [],
     "ax-eldoret": eldoret_rows(),
-    "ru-south-africa": RU_ROWS,
+    "ru-south-africa": RU_DEANERIES + RU_ROWS,
 }
 EXPECTED = {
     "ax-nairobi": 2,
-    "ax-kisumu": 1,
+    "ax-kisumu": 3,
     "ax-nieri": 0,
     "ax-eldoret": 64,
-    "ru-south-africa": 80,
+    "ru-south-africa": 93,
 }
-EXPECTED_TOTAL = 147
+EXPECTED_TOTAL = 162
+EXPECTED_RUSSIAN_DEANERIES = 10
+EXPECTED_RUSSIAN_PARISHES = 83
 ENGLISH_NAMES = {
     row["id"]: row["name"]
     for rows in ROWS.values()
@@ -792,8 +1018,20 @@ def clean(source):
                          row.get("id"))
     for forbidden in ("bishop", "priest", "clergy", "phone", "email"):
         if forbidden in row:
-            raise ValueError("%s carries forbidden personnel or contact data" %
+            raise ValueError("%s carries forbidden personnel or singular contact data" %
                              row.get("id"))
+    for field, pattern in (
+            ("emails", r"[^\s@]+@[^\s@]+\.[^\s@]+"),
+            ("phones", r"\+254[ \d]+")):
+        values = row.get(field)
+        if values and not all(re.fullmatch(pattern, value) for value in values):
+            raise ValueError("%s has malformed %s" % (row["id"], field))
+    if row.get("emails") or row.get("phones"):
+        contact_sources = row.get("contact_sources", [])
+        if not contact_sources or not all(
+                url.startswith("https://") for url in contact_sources
+        ) or not row.get("contact_checked"):
+            raise ValueError("%s lacks public contact provenance" % row["id"])
     return row
 
 
@@ -816,9 +1054,15 @@ def build():
             if row.get("country") != "KE":
                 raise ValueError("%s is outside Kenya" % row_id)
             if row.get("kind") == "diocese":
-                if row_id != ELDORET_MARABA_DEANERY["id"] or row.get("rank") != "Deanery":
+                permitted = (RU_DEANERY_IDS if parent == "ru-south-africa"
+                             else {ELDORET_MARABA_DEANERY["id"]})
+                if (row_id not in permitted or row.get("rank") != "Deanery"
+                        or row.get("parent") != parent):
                     raise ValueError("%s has an unsupported deanery" % row_id)
                 branch_seen.add(row_id)
+            elif row.get("kind") == "monastery":
+                if row.get("rank") != "Monastery":
+                    raise ValueError("%s has a malformed monastery rank" % row_id)
             elif row.get("kind") != "parish":
                 raise ValueError("%s has an unsupported kind" % row_id)
             if not row.get("name") or not row.get("local"):
@@ -837,6 +1081,10 @@ def build():
         }
     if total != EXPECTED_TOTAL:
         raise ValueError("Kenya must publish exactly %d rows" % EXPECTED_TOTAL)
+    if len(RU_DEANERY_IDS) != EXPECTED_RUSSIAN_DEANERIES:
+        raise ValueError("the Kenyan Russian roster must contain ten deaneries")
+    if len(RU_ROWS) != EXPECTED_RUSSIAN_PARISHES:
+        raise ValueError("the Kenyan Russian parish total is out of sync")
     if len(ELDORET_LIST) != 63:
         raise ValueError("the current Eldoret roster must contain 63 labels")
     if set(ENGLISH_NAMES) != seen - set(ROWS):

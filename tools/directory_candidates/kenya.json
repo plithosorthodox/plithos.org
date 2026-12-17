@@ -6,15 +6,18 @@
   "published_summary": {
     "existing_alexandrian_parents": 4,
     "ax-nairobi": 2,
-    "ax-kisumu": 1,
+    "ax-kisumu": 3,
     "ax-nieri": 0,
     "ax-eldoret": 64,
-    "alexandrian_worship_bodies": 66,
-    "ru-south-africa": 80,
+    "alexandrian_worship_bodies": 68,
+    "ru-south-africa": 93,
     "russian_roster_total": 136,
-    "russian_aggregate_only_remainder": 56,
-    "new_subordinate_bodies": 147,
-    "alexandrian_deaneries": 1
+    "russian_aggregate_only_remainder": 53,
+    "new_subordinate_bodies": 162,
+    "alexandrian_deaneries": 1,
+    "russian_named_deaneries": 10,
+    "russian_contact_deaneries": 9,
+    "russian_named_parishes": 83
   },
   "candidates": [
     {
@@ -23,7 +26,7 @@
       "country": "KE",
       "name": "Forty-two current Kisumu and Western Kenya parishes",
       "status": "hold until a competent current Church source publishes the body-level roster",
-      "reason": "A March 2026 report based on the current bishop's account gives 42 parishes and 31 priests without naming them. Saint Andrew in Gimengwa is independently documented by patriarchal and episcopal sources and the 2025 enthronement. The Dormition church in Kisumu and Panagia Tricherousa Monastery still need exact current venue review. The old diocesan website no longer resolves.",
+      "reason": "A March 2026 report based on the current bishop's account gives 42 parishes and 31 priests without naming them. Saint Andrew in Gimengwa, Dormition Cathedral in Igonyi and Panagia Tricherousa Monastery are documented as distinct active bodies. A complete current list remains unavailable. The old diocesan website no longer resolves.",
       "sources": [
         "https://www.patriarchateofalexandria.com/archdioceses/holy-diocese-of-kisumu-and-western-kenya/?lang=en",
         "https://orthodoxmission.org.gr/2026/03/i-foni-tis-orthodoxias-from-western-kenya/",
@@ -73,9 +76,9 @@
       "candidate_id": "ke-ru-aggregate-roster-gap",
       "parent": "ru-south-africa",
       "country": "KE",
-      "name": "Fifty-six current Russian Church parishes not individually named by the current roster or recent official activity reports",
+      "name": "Fifty-three current Russian Church parishes awaiting an exact identity",
       "status": "hold until the Exarchate publishes exact body identities",
-      "reason": "The current South African Diocese roster reports 136 parishes across ten Kenyan deaneries: Central 20, Vihiga 15, Eastern 2, Kakamega 18, Lugari 10, Meru 15, Migori 13, Nandi 20, Nieri 14, and Homa Bay 9. Eighty exact bodies can be tied to current official roster entries or direct official activity records. The remaining 56 are not expanded from counts or inferred from older lists.",
+      "reason": "The current South African Diocese roster reports 136 parishes across ten Kenyan deaneries: Central 20, Vihiga 15, Eastern 2, Kakamega 18, Lugari 10, Meru 15, Migori 13, Nandi 20, Nieri 14, and Homa Bay 9. Eighty-three exact parishes can be tied to current official roster entries or direct official activity records. The remaining 53 are not expanded from counts or inferred from older lists.",
       "sources": [
         "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
         "https://exarchate-africa.ru/en/news/kenyan-deans-meet-in-nairobi/"
@@ -207,6 +210,76 @@
         "https://www.patriarchateofalexandria.com/o-patriarchis-alexandreias-enthronise-ton-neon-eparchioycho-episkopo-kisoymoy-kai-dytikis-kenyas/",
         "https://www.youtube.com/watch?v=STC-pL2CQ9A",
         "https://orthodoxmission.org.gr/2026/12/i-orthodoxia-in-western-kenya/"
+      ]
+    },
+    {
+      "name": "Ten Kenyan Russian Orthodox deaneries and parish contacts",
+      "result": "The English and Russian Southern Africa diocesan rosters identify all ten Kenyan deaneries and 136 parish commitments. 72 established parish rows have a diocesan roster or first-party visit report identifying a direct deanery. Eight published parish contact inboxes are also listed under their deaneries. Nairobi's new Saint Sergius shares a centre with the Central deanery office. The office email is published on the deanery row only.",
+      "sources": [
+        "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
+        "https://exarchate-africa.ru/dioceses_cat/yuzhno-afrikanskaya-eparhiya/",
+        "https://exarchate-africa.ru/novosti/sovershena-liturgiya-na-novom-prihode-v-chest-prepodobnogo-sergiya-radonezhskogo-v-stolicze-kenii/"
+      ]
+    },
+    {
+      "name": "Kisumu Cathedral and Panagia Tricherousa Monastery",
+      "result": "The Patriarchate names Dormition at Igonyi and the adjacent diocesan centre. Deacon James Hargrave identifies the church as the burial site of Bishop Athanasios, and Eldoret's Archdiocese reports the Patriarch's May 2026 memorial at his grave. The monastery's own web page gives its public phone, email and Wodanga postal address, and the current mission support page shows community worship. Wodanga is recorded as mail only; the physical monastery street is not established.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/the-patriarch-of-alexandria-on-a-missionary-journey-through-west-kenya/?lang=en",
+        "https://eldometropolis.org/patriarch-theodoros-ii-leads-trisagion-service-for-bishop-athanasios/",
+        "https://impanagiatriherusa18.blogspot.com/"
+      ]
+    },
+    {
+      "name": "Kisumu episcopal contacts",
+      "result": "The 2026 diocesan bishop's own report and the patriarchal consecration show that Bishop Philip succeeded Markos. Retain the office inbox. The patriarchal register carries the predecessor's personal mailbox and lists a mobile number without distinguishing its owner, so those contact fields are held pending independent current office confirmation.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-kisoymoy-kai-dytikis-kenyas/",
+        "https://orthodoxmission.org.gr/2026/12/i-orthodoxia-in-western-kenya/",
+        "https://www.patriarchateofalexandria.com/i-eis-episkopon-cheirotonia-toy-episkopoy-kisoymoy-k-filippo/"
+      ]
+    },
+    {
+      "name": "Mbololo Eastern deanery contact conflict",
+      "result": "The institutional roster lists Fr Barnabas Njaria as dean and gives an email beneath Mbololo's Saint Pimen. A dated September 2026 parish report identifies Fr Jair Atielli as acting dean and rector of the same site. The Mbololo location and authority appear in both sources. Hold the older role inbox until a current handover puts it beyond doubt.",
+      "sources": [
+        "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
+        "https://exarchate-africa.ru/dioceses_cat/yuzhno-afrikanskaya-eparhiya/",
+        "https://exarchate-africa.ru/novosti/v-s-mbololo-keniya-osvyashhen-novyj-uchastok-pod-stroitelstvo-hrama-prepodobnogo-pimena-velikogo/"
+      ]
+    },
+    {
+      "name": "Saint John the Theologian in Michiamikuru and Kailune",
+      "result": "The 2025 construction fundraiser and 2026 land acquisition announcement identify the same rector, dedication, temporary church history and permanent church project. The newly acquired plot is named Kailune. The current worship row keeps its stable identifier and location pending confirmation of a move.",
+      "sources": [
+        "https://exarchate-africa.ru/novosti/na-prihode-apostola-ioanna-bogoslova-v-s-kajlune-keniya-osvyashhen-novopriobretennyj-zemelnyj-uchastok/",
+        "https://exarchate-africa.ru/donations/pomozhem-kenijskomu-hramu-v-chest-sv-ioanna-bogoslova-kupit-uchastok-dlya-stroitelstva-hrama/"
+      ]
+    },
+    {
+      "name": "Kitiri Saint Nicholas and Ol Kalou Saint Philip",
+      "result": "Two December 2026 Exarchate reports establish worship at Saint Nicholas in Kitiri (Central deanery) and Saint Philip in Ol Kalou (Nyeri deanery). The same title and village in a general directory that still attributes Kitiri to Alexandria is recorded as a reconciliation lead, not a second verified body. The established Nyeri deanery Saint Nicholas body in Kahuho has a distinct location, different deanery and the priest associated with the current Saint Philip parish.",
+      "sources": [
+        "https://exarchate-africa.ru/novosti/v-czentralnom-blagochinii-kenii-sostoyalas-konferencziya-dlya-pravoslavnyh-materej/",
+        "https://exarchate-africa.ru/novosti/kreshheny-shest-chelovek-na-prihode-svyatitelya-filippa-v-kenijskom-blagochinii-nieri/",
+        "https://orthodox-world.org/en/i/27288/kenya/central/kitiri/church/st.-nicholas-greek-orthodox-church"
+      ]
+    },
+    {
+      "name": "Saint Mark in Chavogere",
+      "result": "Church of Greece mission magazine records the 2020 enthronement at the exact church and a 2025 historical account repeats it. Current school registration establishes the place, not current local church affiliation or services.",
+      "sources": [
+        "https://apostoliki-diakonia.gr/wp-content/data/mission/issues/153.PDF#page=14",
+        "https://orthodox-world.org/en/i/27238/kenya/western/chavogere/church/st.-mark-orthodox-church"
+      ]
+    },
+    {
+      "name": "Homa Bay Aorachuodho parish name and handoff",
+      "result": "A September 2025 Exarchate report calls the church Saint George and names the village with a Cyrillic spelling. The government gazette confirms Aorachuodho. A general Orthodox directory labels an Alexandrian church in that village Apostle Barnabas. Separate current physical venues or a succession have not been documented.",
+      "sources": [
+        "https://exarchate-africa.ru/novosti/zavershilas-poezdka-patriarshego-ekzarha-afriki-v-keniyu-2/",
+        "https://www.iebc.or.ke/uploads/resources/e7qk2EzbkX.pdf#page=214",
+        "https://orthodox-world.org/en/c/110/kenya"
       ]
     }
   ],

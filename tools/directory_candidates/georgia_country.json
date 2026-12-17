@@ -40,7 +40,7 @@
     "ge-tianeti": 7,
     "ge-tsilkani": 10,
     "ge-stepantsminda": 12,
-    "ge-mtskheta-tbilisi": 70,
+    "ge-mtskheta-tbilisi": 79,
     "ge-batumi": 41,
     "ge-skhalta": 8,
     "ge-chqondidi": 26,
@@ -6916,6 +6916,66 @@
         "subject": "Direct contacts",
         "reason": "No institution website, role phone or role email verified during the individual and locational checks. A similarly named agricultural listing has no evidence it functions as a church contact.",
         "source": "https://1tv.ge/news_tag/dekanozi-giorgi-jinashvili/"
+      }
+    ]
+  },
+  "tbilisi_nutsubidze_vashlijvari": {
+    "checked": "2026-12-16",
+    "scope": "Georgia (country) - Mtskheta and Tbilisi Eparchy, five named Tbilisi venues",
+    "authority": "https://patriarchate.ge/eparchies",
+    "covered": [
+      "ge-mtskheta-tbilisi-tbilisi-nutsubidze-holy-trinity",
+      "ge-mtskheta-tbilisi-tbilisi-vashlijvari-theophany",
+      "ge-mtskheta-tbilisi-tbilisi-svanetis-ubani-saint-demetre",
+      "ge-mtskheta-tbilisi-tbilisi-saburtalo-saint-spyridon"
+    ],
+    "updated": [
+      "ge-mtskheta-tbilisi-tbilisi-vazisubani-vakhtang-gorgasali"
+    ],
+    "notes": [
+      "Vazisubani Saint Vakhtang is an address update to the existing row. The map labels 10 Tsulukidze second cul-de-sac and shows the current parish at that pin. The Patriarchate broadcaster records the parish Sunday school and the archive reproduces its canonical consecration and clergy.",
+      "Nutsubidze II Holy Trinity is a distinct parish from Vake and the Patriarchal Cathedral. The archive reproduces the consecration and identifies the parish rector through 2026; both it and the independent church locator identify the second microdistrict.",
+      "The Vashlijvari Theophany parish is distinct from Exaltation of the Cross by dedication and street. The 2013 bulletin gives canonical consecration, Rustavi2 corroborates local parish operation, and the recently indexed parish marker gives precise Vaso Godziashvili III Cul-de-Sac access. Waze's 551 61 89 63 was not found on a first-party source. Local Facebook path visible in an aggregator did not provide verified public content.",
+      "The Georgian Orthodox Iveron parish reports two recurring weekly prayer services at the Demetre church in its 2024 profile and confirms Saint Vakhtang III Street. Orthodox directory gives number 4. Terenti Graneli 32A is an alternate legacy listing: Iveron identifies the original plot as at the end of Terenti Graneli Street with actual church on Saint Vakhtang III Street. No current directly supported role contact.",
+      "Saburtalo Saint Spyridon is a separate 2013 consecrated, clergy-listed parish at Simon Kandelaki Street 6, distinct from the existing Varketili parish on the far side of the city. The archive names the priestly role of Levan Darsalia at Kandelaki and includes a 2016-2026 priest record in the church file. No directly supported role contact."
+    ],
+    "hold": [
+      {
+        "name": "Saint Spyridon church on Nutsubidze Street, Vake district",
+        "source": "https://iregions.ge/news/regionebi/nutsubidzis-quchaze-arsebuli-tsminda-spiridon-trimifuntelis-sakhelobis-tadzartan-misasvleli-gza-etsyoba",
+        "reason": "December 2026 road improvement confirms named site and landmark, but street number 221 is the road departure, not church entrance/address, and distinct canonical parish identity still to confirm."
+      },
+      {
+        "name": "Saint Tsotne Dadiani Church, Nadzaladevi",
+        "source": "https://sstv.ge/post/18076",
+        "reason": "Foundation blessing on 25 July 2026; operating venue not yet evidenced."
+      }
+    ]
+  },
+  "mtskheta_tbilisi_tkhinvala_natakhtari": {
+    "checked": "2026-12-16",
+    "scope": "Mtskheta and Tbilisi Eparchy: Didube, Lotkini and Vashlijvari parishes, and Mtskheta Municipality monasteries",
+    "authority": "https://patriarchate.ge/eparchies",
+    "covered": [
+      "ge-mtskheta-tbilisi-tbilisi-vashlijvari-exaltation-cross",
+      "ge-mtskheta-tbilisi-tbilisi-didube-samtredia-street-saint-george",
+      "ge-mtskheta-tbilisi-tbilisi-lotkini-sanerge-saint-david-garejeli",
+      "ge-mtskheta-tbilisi-tkhinvala-saint-george-monastery",
+      "ge-mtskheta-tbilisi-natakhtari-quick-to-hear-convent"
+    ],
+    "updated": [],
+    "notes": [
+      "Vashlijvari Exaltation: 2011 canonical consecration, 2022 rector assignment record, and mapped entrance at Valentin Topuridze Street 14. Separate from the Theophany Church on Vaso Godziashvili III Cul-de-Sac. The 08.ge listing has a potential contact but the parish/Church publication of it could not be verified.",
+      "Didube: 2011 consecration and 2015 clerical assignment at Samtredia Street, 2022 archpriest record and current parish locator. The locator gives no street number and masks its phone; neither has been inferred.",
+      "Lotkini: 2011 Church Bulletin identifies the consecration and rector at the nursery-farm settlement; direct national broadcaster utility report names the church in the settlement and the municipality's transit ordinance identifies this former nursery farm as Lotkini. The public entry uses that locality only; no house number was verified.",
+      "Tkhinvala: consecration was 2011; Orthodox Journalists and a separate source relay the Patriarchate's 2026 notice of burial at the monastery and condolences to the ongoing monastic community. The national heritage order puts the exact church complex in the Lisi Lake area of Tkhinvala village in Mtskheta; check similarly named churches elsewhere.",
+      "Natakhtari: 2011 canonical consecration and planned metochion of the Patriarchal Cathedral; converted to a convent in 2020 and the current archive identifies the abbess and community through 2026. Site uses village-level postal location. No separate own site, phone or email was verified."
+    ],
+    "hold": [
+      {
+        "name": "Kiketi Orthodox church",
+        "source": "https://www.turebi.ge/ka/new-building-of-the-temple",
+        "reason": "Venue candidate is distinct, but independent visitor guide uses Saint Ekvtime Takaishvili and first Liturgy report identifies two altars for Saint Kirion and Saint Ekvtime Kereselidze. Confirm canonical local name and ecclesiastical parent before public entry."
       }
     ]
   }
