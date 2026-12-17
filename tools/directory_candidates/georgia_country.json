@@ -16,7 +16,7 @@
     "ge-shemokmedi": 52,
     "ge-vani": 27,
     "ge-chiatura": 99,
-    "ge-manglisi": 15,
+    "ge-manglisi": 21,
     "ge-martqopi": 10,
     "ge-rustavi": 14,
     "ge-marneuli": 11,
@@ -30,7 +30,7 @@
     "ge-borjomi": 14,
     "ge-akhaltsikhe": 15,
     "ge-akhalkalaki": 7,
-    "ge-tsalka": 4,
+    "ge-tsalka": 5,
     "ge-sagarejo": 12,
     "ge-gurjaani": 24,
     "ge-bodbe": 7,
@@ -6370,43 +6370,135 @@
   "pitareti_monastery_duplicate_pending": {
     "v": 1,
     "checked": "2026-12-16",
-    "scope": "Existing Pitareti Monastery entries in the Georgian Orthodox Church",
+    "scope": "Pitareti Monastery double listing and conflicting ecclesiastical reports",
     "duplicate_ids": [
       "ge-bolnisi-pitareti-entry-theotokos-monastery",
       "ge-manglisi-pitareti-entry-theotokos-monastery"
     ],
-    "preferred_existing_id": "ge-manglisi-pitareti-entry-theotokos-monastery",
-    "suggested_update": {
+    "status": "One physical venue. Current canonical parent unresolved.",
+    "evidence": [
+      {
+        "url": "https://karibche.ge/skhvadaskhva/chemi-sofeli/2648-bolnisi.html",
+        "date": "2008-01-24",
+        "note": "Bolnisi parish priest describes an agreement of both bishops to transfer this monastery to Bolnisi."
+      },
+      {
+        "url": "https://karibche.ge/skhvadaskhva/chemi-sofeli/2589-bolnisi.html",
+        "note": "Earlier diocesan interview says that the monastery was in historic Manglisi-Tsalka and the bishops cooperated to reopen it."
+      },
+      {
+        "url": "https://mematiane.ge/subproduct-details.php?id=13938",
+        "date": "2023-01-01",
+        "note": "Pitareti priest listed under Manglisi-Tetritsqaro, ordained by Bolnisi Archbishop Ephrem."
+      },
+      {
+        "url": "https://georgiantravelguide.com/ka/fitaretis-monasteri",
+        "note": "Site page has a May 2026 approach update and names the historic Manglisi and Tsalka Eparchy. The exact paragraph may reuse older information."
+      },
+      {
+        "url": "https://mzk.ge/ge/news/91471-pitaretis-monastershi-qovladtsmida-ghvtismshoblis-tadzrad-miqvanebis-dghesastsauli-aghinishna.html",
+        "date": "2026-12-04",
+        "note": "Recent patronal Liturgy celebrated by both bishops and monastery clergy, with no explicit assignment."
+      }
+    ],
+    "place": {
       "address": [
         "მდინარე ხრამის ხეობა",
         "თეთრიწყაროს მუნიციპალიტეტი",
         "Georgia"
       ],
-      "address_source": "https://georgia.travel/ka/%E1%83%A4%E1%83%98%E1%83%A2%E1%83%90%E1%83%A0%E1%83%94%E1%83%97%E1%83%98",
-      "checked": "2026-12-16"
-    },
-    "sources": [
-      {
-        "url": "https://karibche.ge/skhvadaskhva/chemi-sofeli/2589-bolnisi.html",
-        "note": "Bishop Ephrem directly identifies it as being within the Manglisi and Tsalka Eparchy while describing their joint work reopening it."
-      },
-      {
-        "url": "https://mematiane.ge/subproduct-details.php?id=13938",
-        "note": "The named Pitareti priest is listed under Manglisi and Tetritsqaro. Bishop Ephrem of Bolnisi presided at his 2023 ordination in Bolnisi."
-      },
-      {
-        "url": "https://mzk.ge/ge/news/91471-pitaretis-monastershi-qovladtsmida-ghvtismshoblis-tadzrad-miqvanebis-dghesastsauli-aghinishna.html",
-        "note": "The two bishops served together at the 2026 patronal feast."
-      },
-      {
-        "url": "https://georgia.travel/ka/%E1%83%A4%E1%83%98%E1%83%A2%E1%83%90%E1%83%A0%E1%83%94%E1%83%97%E1%83%98",
-        "note": "The Georgian National Tourism Administration places the complex in the Khrami River gorge in Tetritsqaro Municipality."
-      },
-      {
-        "url": "https://meufeanania.ge/admin/upload/img/1b1e75e5aae11d44215095f72736ec5f.pdf#page=5",
-        "note": "Metropolitan Anania's publication records his oversight of the monastery's abbot and ministry in Tetritsqaro."
-      }
+      "address_source": "https://georgia.travel/ka/%E1%83%A4%E1%83%98%E1%83%A2%E1%83%90%E1%83%A0%E1%83%94%E1%83%97%E1%83%98"
+    }
+  },
+  "manglisi_current_venues_third": {
+    "checked": "2026-12-16",
+    "scope": "Diocese of Manglisi and Tetritskaro active churches and worship venue addresses",
+    "authority": "https://patriarchate.ge/sinodi/member/5",
+    "covered": [
+      "ge-manglisi-didi-toneti-sioni",
+      "ge-manglisi-didi-toneti-saint-george",
+      "ge-manglisi-chkhikvta-sioni",
+      "ge-manglisi-kvemo-tskluleti-iveron-monastery",
+      "ge-manglisi-tsintskaro-saint-nicholas"
     ],
-    "note": "The identical native dedication, monastery identifier and feast source establish one site. Sources support Manglisi and Tetritsqaro oversight and continuing cooperation with Bolnisi. No independent Bolnisi venue is confirmed."
+    "updated": [
+      "ge-manglisi-manglisi-sioni-cathedral",
+      "ge-manglisi-manglisi-saints-peter-paul",
+      "ge-manglisi-kldeisi-dormition",
+      "ge-manglisi-kodistskaro-st-george",
+      "ge-manglisi-partskhisi-st-george",
+      "ge-manglisi-gudarekhi-nativity-theotokos-monastery",
+      "ge-manglisi-tetritskaro-st-nicholas",
+      "ge-manglisi-chivchavi-archangels-michael-gabriel",
+      "ge-manglisi-orbeti-theotokos",
+      "ge-manglisi-asureti-orthodox-church",
+      "ge-manglisi-marabda-st-marina",
+      "ge-manglisi-tsveri-st-george",
+      "ge-manglisi-koda-st-nino"
+    ],
+    "notes": [
+      "The Georgian Agency of Protected Areas lists Didi Toneti Sioni, Didi Toneti Saint George and Chkhikvta Sioni as active. The two Didi Toneti map points are about 2 km apart. The Chkhikvta church is geographically and orthographically distinct from Chivchavi Archangels.",
+      "The visitable Tsintskaro Saint Nicholas is separately documented by the diocese's appointment, a 2023 school visit and the named visitor map. The current Saint George entry is a different building.",
+      "The named Kvemo Tskluleti Iveron monastery was founded with the eparchy bishop's blessing and serves from the existing church. Its active foundation and place match the archival parish roster and present mapped church. Saint Ekvtime was a separate building project with no checked opening evidence.",
+      "The sitting diocesan bishop's profile, 2025 named rector, and Georgian State Audit Office's location evidence independently identify Asureti's active Orthodox church as Holy Trinity. The village's heritage Lutheran building is separate. The existing field IDs remain stable.",
+      "Saint Marina belongs to the village of Dzveli Marabda, which is distinct from Akhali Marabda. Manglisi Sioni's main entrance landmark is documented by the Agency of Protected Areas.",
+      "Gudarekhi's lawful worship location is near its namesake village. The registered legal address of its institution is in Tbilisi and is a different location."
+    ],
+    "hold": [
+      {
+        "name": "Gudarekhi institutional email",
+        "source": "https://www.companyinfo.ge/ka/corporations/649190",
+        "note": "The 2022 mirror publishes a role-looking email. The official registry's public record lookup returns the monastery by registration number 400181165 but fails when combined with the mirrored email. No independent current church confirmation."
+      },
+      {
+        "name": "Saint Ekvtime the Confessor Monastery project in Tskluleti",
+        "source": "https://karibche.ge/eklesia/tadzrebi-da-monastrebi/3427-tsylulethshi-tsminda-eqvthime-aghmsareblis-sakhelobis-mamatha-monastris-mshenebloba-mimdinareobs.html",
+        "note": "Construction and a fundraising short code in 2015. No verified current public worship schedule or separate exact operating venue."
+      },
+      {
+        "name": "Church at Tbisi",
+        "source": "https://apa.gov.ge/En/Home/OpenDocPDF?fileId=124#page=128",
+        "note": "The inventory describes one active and two other churches. Modern map attributes the Theotokos and Saint Marina dedications to two sites. The active physical structure has not been matched with sufficient confidence."
+      },
+      {
+        "name": "Church of the Archangels at Algeti",
+        "source": "https://meufeanania.info/giorgi-malxazishvili/",
+        "note": "Bishop's source documents reopening and priest appointment in 1995. Present use and exact point are not corroborated."
+      },
+      {
+        "name": "Pitareti existing duplicate",
+        "source": "https://karibche.ge/skhvadaskhva/chemi-sofeli/2589-bolnisi.html",
+        "note": "Already recorded in separate internal audit. This packet leaves the duplicate location out of the update set."
+      }
+    ]
+  },
+  "tsalka_manglisi_forty_martyrs": {
+    "checked": "2026-12-16",
+    "scope": "Current evidence for two independently identified Forty Martyrs sites in Tsalka and Manglisi",
+    "authority": [
+      "https://meufeanania.ge/admin/upload/img/1b1e75e5aae11d44215095f72736ec5f.pdf#page=5",
+      "https://www.pravenc.ru/text/2561816.html"
+    ],
+    "covered": [
+      "ge-tsalka-bareti-forty-martyrs",
+      "ge-manglisi-ghoubani-forty-martyrs-monastery"
+    ],
+    "updated": [],
+    "notes": [
+      "In August 2026 the Bishop of Tsalka, Grigol Katsia, celebrated the Divine Liturgy inside Bareti's Forty Martyrs Church. An older diocesan source establishes a regular clerical assignment, and the current visitor listing identifies the building in Bareti. Its former village name Bashkoi appears in the historical source only.",
+      "The Orthodox Encyclopedia names Ghoubani's separate monastery and its abbot. Georgia's diocesan clergy index identifies the abbot's appointment. Tetritskaro Municipality and Georgian Travel Guide agree on the building identity and its access from Ghoubani. This resolves the previously held Ghoubani, Vashlovani and Ertisi variant as one named monastery."
+    ],
+    "hold": [
+      {
+        "name": "Kabeni Dormition Monastery",
+        "source": "https://www.pravenc.ru/text/2561816.html",
+        "note": "The encyclopedia lists its serving superior. The protected-area inventory and recent visitor description refer to historic ruins. A current operating site or visitor approach has not been distinguished."
+      },
+      {
+        "name": "Saint Demetrius of Thessaloniki in Tsalka",
+        "source": "https://teolog.info/nachalo/stranicy-istorii-grekov-maloy-azii-xix-v/",
+        "note": "Historic evidence identifies an Orthodox church separate from Tsalka Nativity Cathedral. Still seeking exact current venue and worship status."
+      }
+    ]
   }
 }

@@ -1763,5 +1763,78 @@
       "Contact details are assigned only to the body identified by the authority. The Vaslui deanery site and phone remain attached to the deanery. The older Moreni record is retained with its actual location, rather than adding it again from the deanery listing.",
       "Chapel and filial IDs attach to the named parish when the profile establishes it. Parish profiles with a construction reference can still identify an active parish at a locality. They are not treated as proof that a new building is open. The former Hârșova monastery church is described as a church, since the current profiles identify parish care without a separate active monastic community."
     ]
+  },
+  "oradea_authority_2026_official_site": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.episcopia-oradiei.ro/",
+      "https://www.episcopia-oradiei.ro/protopopiate/",
+      "https://www.episcopia-oradiei.ro/catedralele-oradiei/",
+      "https://www.episcopia-oradiei.ro/manastiri/",
+      "https://www.episcopia-oradiei.ro/anunturi/concursuri-parohii-vacante/"
+    ],
+    "added": [
+      "ro-oradea-skete-poiana-florilor",
+      "ro-oradea-residence-three-hierarchs-chapel",
+      "ro-oradea-university-theodore-studite-chapel",
+      "ro-oradea-izbuc-winter-healing-spring-chapel",
+      "ro-oradea-izbuc-new-chapel",
+      "ro-oradea-holy-cross-john-xenia-chapel",
+      "ro-oradea-holy-cross-mina-seraphim-chapel",
+      "ro-oradea-annunciation-mina-chapel",
+      "ro-oradea-paleu-theotokos-entry-chapel",
+      "ro-oradea-rontau-dormition-andrew",
+      "ro-oradea-oradea-demetrius",
+      "ro-oradea-oradea-sfanta-vineri",
+      "ro-oradea-oradea-annunciation",
+      "ro-oradea-oradea-vii-nicholas-george",
+      "ro-oradea-oradea-healing-spring",
+      "ro-oradea-oradea-tineretului-ascension",
+      "ro-oradea-oradea-nufarul-john-iacob",
+      "ro-oradea-beius-i-archangels",
+      "ro-oradea-capalna-nicholas-demetrius",
+      "ro-oradea-tileagd-nativity-protection",
+      "ro-oradea-sustiu-parish",
+      "ro-oradea-sustiu-resurrection-chapel",
+      "ro-oradea-nojorid-ii-annunciation",
+      "ro-oradea-sarbesti-parish",
+      "ro-oradea-fanate-parish",
+      "ro-oradea-iteu-parish",
+      "ro-oradea-uileacu-de-cris-parish",
+      "ro-oradea-corbesti-parish",
+      "ro-oradea-sebis-parish",
+      "ro-oradea-sarsig-parish",
+      "ro-oradea-suncuius-parish",
+      "ro-oradea-dicanesti-parish",
+      "ro-oradea-calatea-parish",
+      "ro-oradea-meziad-parish",
+      "ro-oradea-curtuiseni-parish",
+      "ro-oradea-orvisele-parish"
+    ],
+    "updated": [
+      "ro-oradea",
+      "ro-oradea-deanery-oradea",
+      "ro-oradea-deanery-beius",
+      "ro-oradea-deanery-marghita",
+      "ro-oradea-deanery-tinca",
+      "ro-oradea-cathedral-invierea-domnului",
+      "ro-oradea-cathedral-adormirea-maicii-domnului",
+      "ro-oradea-cathedral-velenta",
+      "ro-oradea-monastery-izbuc",
+      "ro-oradea-monastery-sfanta-cruce",
+      "ro-oradea-monastery-buna-vestire",
+      "ro-oradea-monastery-stana-de-vale",
+      "ro-oradea-monastery-voivozi",
+      "ro-oradea-monastery-acoperamantul-maicii-domnului",
+      "ro-oradea-skete-lesu",
+      "ro-oradea-skete-huta",
+      "ro-oradea-skete-vartop",
+      "ro-oradea-skete-valea-lui-mihai"
+    ],
+    "notes": [
+      "The diocese moved to a new official website in 2026. Deanery offices, the current and former cathedral buildings, monastery addresses and several direct contacts were verified there.",
+      "The city parish of the Annunciation is distinct from the Annunciation monastery in Episcopia Bihor. Nufărul is represented once as the active parish. A separate new building was not identified for publication from the bell blessing announcement alone.",
+      "The parish offices for localities named in the diocesan vacancy publications are placed in the named canonical deaneries. The August 2026 Girișu de Criș controversy was checked against the formal diocesan notice and the contested newly established venue is excluded."
+    ]
   }
 }

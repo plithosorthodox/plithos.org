@@ -5,12 +5,12 @@
   "method": "Current official Patriarchate of Alexandria and Moscow Patriarchate records were reconciled body by body. Search engines and maps were used only to discover competent first-party Church sources. Both current canonical structures are recorded without deciding their competing territorial claims. Unnamed, aggregate-only, older-only, construction-only, ambiguous, and merely recurring-service identities remain unpublished.",
   "published_summary": {
     "ax-antananarivo": 2,
-    "ax-toliara": 1,
-    "ru-south-africa": 17,
+    "ax-toliara": 3,
+    "ru-south-africa": 19,
     "russian_roster_total": 30,
     "russian_aggregate_only_remainder": 13,
-    "new_subordinate_bodies": 32,
-    "total": 32,
+    "new_subordinate_bodies": 36,
+    "total": 36,
     "ax-mahajanga": 12
   },
   "candidates": [
@@ -66,10 +66,11 @@
       "country": "MG",
       "name": "First women's monastic community of the Exarchate in Madagascar",
       "status": "hold until a stable dedication, proper name, and exact current parentage are published",
-      "reason": "Official 2025 and 2026 records establish a current women's monastic community associated with Mother Maria and the sisters at Ambatondrazaka. They do not publish a dedication or stable proper name. The community is not silently named after the parish where it was announced.",
+      "reason": "Official 2025 and 2026 records establish a current women's monastic community associated with Mother Maria and the sisters at Ambatondrazaka. They do not publish a dedication or stable proper name. The community is not silently named after the parish where it was announced. On December 10, 2026 the sisters moved from Ambatondrazaka into an Antananarivo building they share with an orphanage. No dedicated public visitor endpoint has been published.",
       "sources": [
         "https://exarchate-africa.ru/novosti/patriarshij-ekzarh-afriki-sovershil-liturgiyu-na-prihode-rozhdestva-presvyatoj-bogorodiczy-na-madagaskare/",
-        "https://exarchate-africa.ru/pressa-o-nas/madagaskar-nevesty-hristovy/"
+        "https://exarchate-africa.ru/pressa-o-nas/madagaskar-nevesty-hristovy/",
+        "https://exarchate-africa.ru/novosti/zhenskaya-monasheskaya-obshhina-na-madagaskare-obustraivaetsya-v-novom-zdanii-v-antananarivu/"
       ]
     },
     {
@@ -142,12 +143,60 @@
         "https://iedmag.com/en/diocese/",
         "https://iedmag.com/en/projects/"
       ]
+    },
+    {
+      "candidate_id": "mg-ax-manakara-holy-trinity",
+      "parent": "ax-toliara",
+      "country": "MG",
+      "name": "Holy Trinity Orthodox Church in Manakara",
+      "status": "hold pending competent current parish confirmation",
+      "reason": "The Patriarchate and then regional Metropolis record the dedicated church in Manakara in 2015 before the territorial split. A church-specific present Orthodox directory gives the Diocese of Toliara, and the current map identifies the same church at Ambodiampaly. This supports the indicated location and strongly supports current parent alignment, though no late first-party roster was found. Optional hold if current first-party parent proof is required.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/to-proto-orthodoxo-panepistimio-stin-madagaskari/?print=print",
+        "https://orthodox-world.org/en/i/27358/madagascar/fianarantsoa/manakara/church/holy-trinity-orthodox-church",
+        "https://mapcarta.com/N2598556306"
+      ]
+    },
+    {
+      "candidate_id": "mg-ax-madaponina-constantine-helen",
+      "parent": "ax-antananarivo",
+      "country": "MG",
+      "name": "Saints Constantine and Helen Parish in Madaponina",
+      "status": "hold pending competent current parish confirmation",
+      "reason": "The Metropolis names the Saints Constantine and Helen parish in Madaponina in April 2025, but that spelling is unlocated and precedes the Northern Diocese split. The government lists Miadapahonina in Analamanga, a plausible yet unverified match. Keep the exact commune and contemporary parent for follow-up rather than assigning a similarly named location.",
+      "sources": [
+        "https://orthodoxmadagascar.org/blog/episkepsi-stin-enoria-agioy-konstantinoy-kai-elenis",
+        "https://www.regionanalamanga.mg/fokontany.php"
+      ]
+    },
+    {
+      "candidate_id": "mg-ru-nosy-be-mission",
+      "parent": "mg-ru-madagascar-north-deanery",
+      "country": "MG",
+      "name": "Russian Orthodox mission activity on Nosy Be",
+      "status": "hold pending competent current parish confirmation",
+      "reason": "The Exarchate confirms repeated pastoral visits and a baptism during November 2026 without naming an organized local church or community with a stable visitor location.",
+      "sources": [
+        "https://exarchate-africa.ru/novosti/na-ostrove-nusi-be-madagaskar-kreshheny-dva-mestnyh-zhitelya/"
+      ]
+    },
+    {
+      "candidate_id": "mg-ax-antalaha-parish-contact",
+      "parent": "ax-mahajanga",
+      "country": "MG",
+      "name": "Public contact and visitor address for Saints Zechariah and Elizabeth in Antalaha",
+      "status": "hold pending competent current parish confirmation",
+      "reason": "A purported parish website supplies a neighborhood, church phone and email, but identifies as rector the priest whom the current diocesan roster assigns to a different community. The footer also retains the superseded Antananarivo title and the embedded map is unverified. Keep its potential contact details in review.",
+      "sources": [
+        "https://orthodox-faith-antalaha.vercel.app/",
+        "https://iedmag.com/en/parishes/"
+      ]
     }
   ],
   "official_jurisdiction_audit": [
     {
       "jurisdiction": "Patriarchate of Alexandria",
-      "result": "The October 2025 patriarchal Synod established Mahajanga and Northern Madagascar by dividing the Antananarivo metropolis. The current diocesan roster establishes 12 named Mahajanga bodies and the current Antananarivo title. February 2026 diocesan reporting confirms the historic Dormition church is active separately from the more recent Entrance of the Theotokos church. Saint Andrew in Toliara remains published. The older Annunciation identity remains in review.",
+      "result": "The October 2025 patriarchal Synod established Mahajanga and Northern Madagascar by dividing the Antananarivo metropolis. The current diocesan roster establishes 12 named Mahajanga bodies and the current Antananarivo title. February 2026 diocesan reporting confirms the historic Dormition church is active separately from the more recent Entrance of the Theotokos church. Saint Andrew in Toliara remains published. The older Annunciation identity remains in review. The Bishop of Toliara confirmed the operating Cathedral of Saint Chrysostom Papasarantopoulos after the first Liturgy in August 2026 and reported the feast of the occupied Saint Joseph the Hesychast Monastery the same month.",
       "sources": [
         "https://www.patriarchateofalexandria.com/1i-imera-tis-ierarchias-toy-patriarcheioy-alexandreias-anakoinothen/",
         "https://iedmag.com/en/parishes/",
@@ -156,7 +205,7 @@
     },
     {
       "jurisdiction": "Moscow Patriarchate, Patriarchal Exarchate of Africa",
-      "result": "The live South African Diocese roster reports 30 Madagascar parishes in two deaneries. Current and recent official body-level records identify 17 parishes or communities by dedication and place, and all 17 are published. The 13-place aggregate remainder, unnamed bodies, the women's monastic community without a proper name, a church under construction, and a military worship event remain held.",
+      "result": "The current South African Diocese roster reports 30 Madagascar parishes in two deaneries. Both named deaneries and 17 named worship bodies are published. Sixteen bodies have directly documented or territorially confirmed deanery parentage. The Archangel Michael parish in Antananarivo stays directly under the South African Diocese because the latest parish report and an older clergy assignment do not settle its immediate deanery. The remaining 13 roster worship bodies are still aggregate-only.",
       "sources": [
         "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
         "https://exarchate-africa.ru/documents/obrazovany-yuzhnyj-i-severnyj-czerkovnye-okruga-v-predelah-yuzhno-afrikanskoj-eparhii-na-madagaskare/",
@@ -256,6 +305,86 @@
       "sources": [
         "https://www.orthodoxdiocesesthmadagascar.org.mg/contact",
         "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-toliaras-kai-notioy-madagaskaris/"
+      ]
+    },
+    {
+      "issue": "Two Moscow Patriarchate deaneries",
+      "result": "December 27, 2024 decree sets both geographic church districts. The current South African Diocese roster names the deaneries, their contacts and two parishes with matching public role inboxes. Both office rows enter the current ru-south-africa branch, before the child rows. No direct deanery websites or separately geocoded office buildings are asserted.",
+      "sources": [
+        "https://exarchate-africa.ru/en/documents-en/southern-and-northern-church-districts-established-within-the-south-african-diocese-in-the-republic-of-madagascar/",
+        "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
+        "https://exarchate-africa.ru/dioceses_cat/yuzhno-afrikanskaya-eparhiya/"
+      ]
+    },
+    {
+      "issue": "Confirmations for 16 existing Moscow worship bodies",
+      "result": "Exact church reports name the deanery at Mahajanga, Morahita, Ambatondrazaka, Tanjombato, Antsirabe, Belambo, Sambava, Toamasina, Ambondromamy, Ankizandava and Tanamilihitse. Other exact matches follow the governing decree and electoral geography. Dedication and stable IDs are unchanged. The number of named parishes remains 17. The 13 body-level roster identities not yet found remain unpublished.",
+      "sources": [
+        "https://exarchate-africa.ru/en/documents-en/southern-and-northern-church-districts-established-within-the-south-african-diocese-in-the-republic-of-madagascar/",
+        "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
+        "https://www.ceni-madagascar.mg/cartographie-electorale/"
+      ]
+    },
+    {
+      "issue": "Antananarivo Archangel Michael deanery conflict",
+      "result": "The Exarchate recorded the capital rector as a cleric of Northern Deanery in the 2025 obituary, although the decree places the capital province in Southern Deanery. Its 2026 Pascha report confirms a new officiant but gives no current deanery assignment. Leave the parish directly under the South African Diocese pending exact current affiliation.",
+      "sources": [
+        "https://exarchate-africa.ru/en/documents-en/southern-and-northern-church-districts-established-within-the-south-african-diocese-in-the-republic-of-madagascar/",
+        "https://exarchate-africa.ru/novosti/otoshel-ko-gospodu-nastoyatel-mihailo-arhangelskogo-prihoda-na-madagaskare-ierej-mihail-zafindralambu/",
+        "https://exarchate-africa.ru/novosti/na-mihailo-arhangelskom-prihode-v-stolicze-madagaskara-otmetili-prazdnik-svetlogo-hristova-voskreseniya/"
+      ]
+    },
+    {
+      "issue": "Toliara Cathedral already opened",
+      "result": "The Diocese names this building its first cathedral. The bishop reports the opening and first Sunday Liturgy in August and October completion in person. The donation appeal retains older construction/improvement language. City is confirmed. The report of the new clinic opposite the cathedral does not give the church a street address and no direct church endpoint is verified.",
+      "sources": [
+        "https://orthodoxmission.org.gr/2026/08/thyranoixia-at-the-first-church-of-st-chrysostom-pagkosmios/",
+        "https://orthodoxmission.org.gr/2026/10/visits-by-the-apostles-to-the-offices-of-sisterhood/",
+        "https://www.orthodoxdiocesesthmadagascar.org.mg/faith-in-action"
+      ]
+    },
+    {
+      "issue": "Current monastery with initial and recent occupancy",
+      "result": "The bishop's 2021 interview identifies the monastery and opening. His own signed 2026 festal report confirms active nuns and public worship. The current independent Orthodox directory corroborates Toliara and parent diocese. Early and current monastic populations differ, so publish the monastery without a gender or founding date field.",
+      "sources": [
+        "https://anastasiosk.blogspot.com/2026/08/blog-post_838.html",
+        "https://www.orthodoxianewsagency.gr/sinenteykseis/o-episkopos-toliaras-kai-notiou-madagaskaris-mila-sto-ope-gr-gia-to-proto-monastiri-tou-iosif-tou-isyxasti-stin-afriki/",
+        "https://orthodox-world.org/en/i/27347/madagascar/toliara/toliara/monastery/st.-joseph-the-hesychast-orthodox-monastery"
+      ]
+    },
+    {
+      "issue": "Holy Trinity of Manakara",
+      "result": "The Patriarchate and then regional Metropolis record the dedicated church in Manakara in 2015 before the territorial split. A church-specific present Orthodox directory gives the Diocese of Toliara, and the current map identifies the same church at Ambodiampaly. This supports the indicated location and strongly supports current parent alignment, though no late first-party roster was found. Optional hold if current first-party parent proof is required.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/to-proto-orthodoxo-panepistimio-stin-madagaskari/?print=print",
+        "https://orthodox-world.org/en/i/27358/madagascar/fianarantsoa/manakara/church/holy-trinity-orthodox-church",
+        "https://mapcarta.com/N2598556306"
+      ]
+    },
+    {
+      "issue": "Potential Central Madagascar parish in Madaponina",
+      "result": "The Metropolis names the Saints Constantine and Helen parish in Madaponina in April 2025, but that spelling is unlocated and precedes the Northern Diocese split. The government lists Miadapahonina in Analamanga, a plausible yet unverified match. Keep the exact commune and contemporary parent for follow-up rather than assigning a similarly named location.",
+      "sources": [
+        "https://orthodoxmadagascar.org/blog/episkepsi-stin-enoria-agioy-konstantinoy-kai-elenis",
+        "https://www.regionanalamanga.mg/fokontany.php"
+      ]
+    },
+    {
+      "issue": "Other completed and historical Toliara rural churches",
+      "result": "Older parish letters and the Bishop identify rural named communities plus completed Saint Athanasius, Saint Catherine and Holy Trinity churches, but lack current links for exact locality and jurisdiction record reconciliation. Distinguish them from Anglican sites, Moscow-listed Andamoti, competing Andranonihaly evidence and unconfirmed projects. Do not invent thirty row identities from aggregate reports.",
+      "sources": [
+        "https://orthodoxmadagascar.org/blog/eyharistia-ton-proedron-apo-tin-toliara",
+        "https://orthodoxmission.org.gr/2023/06/light-and-life-for-toliara/",
+        "https://orthodox-world.org/gr/dt/626/2/diocese-of-toliara-and-southern-madagascar"
+      ]
+    },
+    {
+      "issue": "Current Moscow monastery and other mission evidence",
+      "result": "Women monastics moved December 10 from Ambatondrazaka to an existing Antananarivo building used jointly as an orphanage. No stable proper name, public worship address or independent visitor venue was published. Nosy Be has an ongoing mission with pastoral visits but no formal named faith community or church. The formally named capital Holy Mandylion parish has a rector and a building under construction, with no public recurring worship location found. Keep these leads in research.",
+      "sources": [
+        "https://exarchate-africa.ru/novosti/zhenskaya-monasheskaya-obshhina-na-madagaskare-obustraivaetsya-v-novom-zdanii-v-antananarivu/",
+        "https://exarchate-africa.ru/novosti/na-ostrove-nusi-be-madagaskar-kreshheny-dva-mestnyh-zhitelya/",
+        "https://exarchate-africa.ru/novosti/v-stolicze-madagaskara-nachalos-stroitelstvo-hrama-nerukotvornogo-obraza-spasitelya/"
       ]
     }
   ]

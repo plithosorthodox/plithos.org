@@ -129,7 +129,7 @@ RU_ANNUNCIATION = (
 
 
 def parish(row_id, name, local, seat, sources, rank="Parish"):
-    return {
+    row = {
         "id": row_id,
         "parent": "ru-south-africa",
         "kind": "parish",
@@ -140,6 +140,158 @@ def parish(row_id, name, local, seat, sources, rank="Parish"):
         "country": "MG",
         "sources": sources,
     }
+    row.update(RUSSIAN_PARISH_UPDATES.get(row_id, {}))
+    return row
+
+
+RUSSIAN_PARISH_UPDATES = {
+    "mg-ru-mahajanga-nectarios-aegina": {
+        "parent": "mg-ru-madagascar-north-deanery",
+        "checked": "2026-12-16",
+        "sources": [
+            "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
+            "https://mospat.ru/en/news/92436/"
+        ],
+        "emails": [
+            "vacilios.randrian@gmail.com"
+        ],
+        "contact_sources": [
+            "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/"
+        ],
+        "contact_checked": "2026-12-16"
+    },
+    "mg-ru-morahita-nicholas": {
+        "parent": "mg-ru-madagascar-south-deanery",
+        "checked": "2026-12-16",
+        "sources": [
+            "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
+            "https://exarchate-africa.ru/en/documents-en/southern-and-northern-church-districts-established-within-the-south-african-diocese-in-the-republic-of-madagascar/"
+        ],
+        "emails": [
+            "ramarosonbrunonicolas637@gmail.com"
+        ],
+        "contact_sources": [
+            "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/"
+        ],
+        "contact_checked": "2026-12-16"
+    },
+    "mg-ru-amparaky-transfiguration": {
+        "parent": "mg-ru-madagascar-south-deanery",
+        "checked": "2026-12-16",
+        "sources": [
+            "https://exarchate-africa.ru/novosti/na-preobrazhenskom-prihode-na-madagaskare-soversheno-tainstvo-kreshheniya/",
+            "https://www.ceni-madagascar.mg/cartographie-electorale/",
+            "https://exarchate-africa.ru/en/documents-en/southern-and-northern-church-districts-established-within-the-south-african-diocese-in-the-republic-of-madagascar/"
+        ]
+    },
+    "mg-ru-ambatondrazaka-apostle-mark": {
+        "parent": "mg-ru-madagascar-north-deanery",
+        "checked": "2026-12-16",
+        "sources": [
+            "https://exarchate-africa.ru/novosti/na-prihode-apostola-marka-na-madagaskare-sostoyalos-otkrytie-shvejnoj-shkoly/",
+            "https://exarchate-africa.ru/en/documents-en/southern-and-northern-church-districts-established-within-the-south-african-diocese-in-the-republic-of-madagascar/"
+        ]
+    },
+    "mg-ru-ambatondrazaka-nativity-theotokos": {
+        "parent": "mg-ru-madagascar-north-deanery",
+        "checked": "2026-12-16",
+        "sources": [
+            "https://exarchate-africa.ru/novosti/patriarshij-ekzarh-afriki-sovershil-liturgiyu-na-prihode-rozhdestva-presvyatoj-bogorodiczy-na-madagaskare/",
+            "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/"
+        ]
+    },
+    "mg-ru-tanjombato-matrona-moscow": {
+        "parent": "mg-ru-madagascar-south-deanery",
+        "checked": "2026-12-16",
+        "sources": [
+            "https://exarchate-africa.ru/novosti/v-preddverii-novogo-uchebnogo-goda-okazana-pomoshh-shkolnikam-na-prihode-blazhennoj-matrony-na-yuge-madagaskara/",
+            "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/"
+        ]
+    },
+    "mg-ru-andamoti-leonidas-alexandria": {
+        "parent": "mg-ru-madagascar-south-deanery",
+        "checked": "2026-12-16",
+        "sources": [
+            "https://exarchate-africa.ru/novosti/na-prihode-muchenika-leonid-na-yugo-zapade-madagaskara-postroen-vodonakopitel/",
+            "https://exarchate-africa.ru/en/documents-en/southern-and-northern-church-districts-established-within-the-south-african-diocese-in-the-republic-of-madagascar/"
+        ]
+    },
+    "mg-ru-antsirabe-nicholas": {
+        "parent": "mg-ru-madagascar-south-deanery",
+        "checked": "2026-12-16",
+        "sources": [
+            "https://exarchate-africa.ru/novosti/v-prazdnik-rozhdestva-hristova-sostoyalis-bogosluzheniya-na-madagaskare/",
+            "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/"
+        ]
+    },
+    "mg-ru-belambo-nicholas": {
+        "parent": "mg-ru-madagascar-south-deanery",
+        "checked": "2026-12-16",
+        "sources": [
+            "https://exarchate-africa.ru/novosti/okazana-gumanitarnaya-pomoshh-pravoslavnym-veruyushhim-v-yuzhnom-blagochinii-madagaskara/",
+            "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/"
+        ]
+    },
+    "mg-ru-andapa-peter-paul": {
+        "parent": "mg-ru-madagascar-north-deanery",
+        "checked": "2026-12-16",
+        "sources": [
+            "https://exarchate-africa.ru/novosti/na-prihode-svyatyh-apostolov-petra-i-pavla-na-madagaskare-kreshheny-tri-cheloveka/",
+            "https://www.ceni-madagascar.mg/cartographie-electorale/",
+            "https://exarchate-africa.ru/en/documents-en/southern-and-northern-church-districts-established-within-the-south-african-diocese-in-the-republic-of-madagascar/"
+        ]
+    },
+    "mg-ru-sambava-crescens": {
+        "parent": "mg-ru-madagascar-north-deanery",
+        "checked": "2026-12-16",
+        "sources": [
+            "https://exarchate-africa.ru/novosti/na-prihode-svyatogo-kriskenta-na-madagaskare-kreshheny-shestero-detej/",
+            "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/"
+        ]
+    },
+    "mg-ru-morondava-meeting-lord": {
+        "parent": "mg-ru-madagascar-south-deanery",
+        "checked": "2026-12-16",
+        "sources": [
+            "https://exarchate-africa.ru/novosti/v-vodah-indijskogo-okeana-patriarshij-ekzarh-afriki-krestil-22-zhitelya-madagaskara/",
+            "https://www.ceni-madagascar.mg/cartographie-electorale/",
+            "https://exarchate-africa.ru/en/documents-en/southern-and-northern-church-districts-established-within-the-south-african-diocese-in-the-republic-of-madagascar/"
+        ]
+    },
+    "mg-ru-toamasina-holy-trinity": {
+        "parent": "mg-ru-madagascar-north-deanery",
+        "checked": "2026-12-16",
+        "sources": [
+            "https://exarchate-africa.ru/novosti/russkaya-pravoslavnaya-czerkov-peredala-pomoshh-zhitelyam-madagaskara-postradavshim-v-rezultate-cziklona-gezani/",
+            "https://exarchate-africa.ru/novosti/veruyushhie-v-severnom-blagochinii-madagaskara-vstretili-hristovo-rozhdestvo/",
+            "https://exarchate-africa.ru/en/documents-en/southern-and-northern-church-districts-established-within-the-south-african-diocese-in-the-republic-of-madagascar/"
+        ]
+    },
+    "mg-ru-ambondromamy-nicholas": {
+        "parent": "mg-ru-madagascar-north-deanery",
+        "checked": "2026-12-16",
+        "sources": [
+            "https://exarchate-africa.ru/novosti/veruyushhie-v-severnom-blagochinii-madagaskara-vstretili-hristovo-rozhdestvo/",
+            "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/"
+        ]
+    },
+    "mg-ru-ankizandava-annunciation": {
+        "parent": "mg-ru-madagascar-south-deanery",
+        "checked": "2026-12-16",
+        "sources": [
+            "https://exarchate-africa.ru/novosti/v-yuzhnom-blagochinii-madagaskara-kreshheny-18-mestnyh-zhitelej/",
+            "https://exarchate-africa.ru/novosti/na-yuge-madagaskara-chetyre-cheloveka-prinyali-tainstvo-kreshheniya/"
+        ]
+    },
+    "mg-ru-tanamilihitse-barbara": {
+        "parent": "mg-ru-madagascar-south-deanery",
+        "checked": "2026-12-16",
+        "sources": [
+            "https://exarchate-africa.ru/novosti/okazana-gumanitarnaya-pomoshh-pravoslavnym-veruyushhim-v-yuzhnom-blagochinii-madagaskara/",
+            "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/"
+        ]
+    }
+}
 
 
 ROWS = {
@@ -399,8 +551,86 @@ ROWS = {
             "country": "MG",
             "sources": [AX_SAINT_ANDREW_EN, AX_SAINT_ANDREW_EL, AX_TOLIARA],
         },
+        {
+            "id": "mg-ax-toliara-saint-chrysostom-papasarantopoulos",
+            "parent": "ax-toliara",
+            "kind": "parish",
+            "rank": "Cathedral",
+            "name": "Cathedral of Saint Chrysostom Papasarantopoulos in Toliara",
+            "local": "Ιερός Ναός Αγίου Χρυσοστόμου Παπασαραντοπούλου",
+            "seat": "Toliara",
+            "country": "MG",
+            "checked": "2026-12-16",
+            "dedication": "Saint Chrysostom Papasarantopoulos",
+            "sources": [
+                "https://orthodoxmission.org.gr/2026/08/thyranoixia-at-the-first-church-of-st-chrysostom-pagkosmios/",
+                "https://orthodoxmission.org.gr/2026/10/visits-by-the-apostles-to-the-offices-of-sisterhood/",
+                "https://www.orthodoxdiocesesthmadagascar.org.mg/faith-in-action"
+            ]
+        },
+        {
+            "id": "mg-ax-toliara-joseph-hesychast-monastery",
+            "parent": "ax-toliara",
+            "kind": "monastery",
+            "rank": "Monastery",
+            "name": "Monastery of Saint Joseph the Hesychast in Toliara",
+            "local": "Ιερά Μονή Οσίου Ιωσήφ του Ησυχαστού",
+            "seat": "Toliara",
+            "country": "MG",
+            "checked": "2026-12-16",
+            "dedication": "Saint Joseph the Hesychast",
+            "sources": [
+                "https://anastasiosk.blogspot.com/2026/08/blog-post_838.html",
+                "https://www.orthodoxianewsagency.gr/sinenteykseis/o-episkopos-toliaras-kai-notiou-madagaskaris-mila-sto-ope-gr-gia-to-proto-monastiri-tou-iosif-tou-isyxasti-stin-afriki/",
+                "https://orthodox-world.org/en/i/27347/madagascar/toliara/toliara/monastery/st.-joseph-the-hesychast-orthodox-monastery"
+            ]
+        },
     ],
     "ru-south-africa": [
+        {
+            "id": "mg-ru-madagascar-north-deanery",
+            "parent": "ru-south-africa",
+            "name": "Northern Deanery of Madagascar",
+            "local": "Северное благочиние Республики Мадагаскар",
+            "kind": "diocese",
+            "rank": "Deanery",
+            "country": "MG",
+            "checked": "2026-12-16",
+            "emails": [
+                "vacilios.randrian@gmail.com"
+            ],
+            "contact_checked": "2026-12-16",
+            "contact_sources": [
+                "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/"
+            ],
+            "sources": [
+                "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
+                "https://exarchate-africa.ru/dioceses_cat/yuzhno-afrikanskaya-eparhiya/",
+                "https://exarchate-africa.ru/en/documents-en/southern-and-northern-church-districts-established-within-the-south-african-diocese-in-the-republic-of-madagascar/"
+            ]
+        },
+        {
+            "id": "mg-ru-madagascar-south-deanery",
+            "parent": "ru-south-africa",
+            "name": "Southern Deanery of Madagascar",
+            "local": "Южное благочиние Республики Мадагаскар",
+            "kind": "diocese",
+            "rank": "Deanery",
+            "country": "MG",
+            "checked": "2026-12-16",
+            "emails": [
+                "ramarosonbrunonicolas637@gmail.com"
+            ],
+            "contact_checked": "2026-12-16",
+            "contact_sources": [
+                "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/"
+            ],
+            "sources": [
+                "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
+                "https://exarchate-africa.ru/dioceses_cat/yuzhno-afrikanskaya-eparhiya/",
+                "https://exarchate-africa.ru/en/documents-en/southern-and-northern-church-districts-established-within-the-south-african-diocese-in-the-republic-of-madagascar/"
+            ]
+        },
         parish(
             "mg-ru-mahajanga-nectarios-aegina",
             "Parish of Saint Nectarios of Aegina in Mahajanga",
@@ -527,10 +757,14 @@ ROWS = {
 EXPECTED = {
     "ax-antananarivo": 2,
     "ax-mahajanga": 12,
-    "ax-toliara": 1,
-    "ru-south-africa": 17,
+    "ax-toliara": 3,
+    "ru-south-africa": 19,
 }
-EXPECTED_TOTAL = 32
+EXPECTED_TOTAL = 36
+RUSSIAN_DEANERIES = {
+    "mg-ru-madagascar-north-deanery",
+    "mg-ru-madagascar-south-deanery",
+}
 ENGLISH_NAMES = {
     row["id"]: row["name"]
     for rows in ROWS.values()
@@ -569,6 +803,7 @@ def build():
     seen = set(ROWS)
     for parent, source_rows in ROWS.items():
         rows = []
+        branch_parents = {parent}
         for source in source_rows:
             row = clean(source)
             row_id = row.get("id")
@@ -576,16 +811,25 @@ def build():
                 raise ValueError("duplicate or missing id: %s" % row_id)
             if not re.fullmatch(r"[a-z0-9-]+", row_id):
                 raise ValueError("%s is not a stable ASCII id" % row_id)
-            if row.get("parent") != parent:
+            if row.get("parent") not in branch_parents:
                 raise ValueError("%s hangs off the wrong parent" % row_id)
             if row.get("country") != "MG":
                 raise ValueError("%s is outside Madagascar" % row_id)
-            if row.get("kind") != "parish":
+            if row.get("kind") == "diocese":
+                if (
+                        parent != "ru-south-africa" or row_id not in RUSSIAN_DEANERIES or
+                        row.get("rank") != "Deanery" or row.get("parent") != parent):
+                    raise ValueError("%s is not a Madagascar deanery" % row_id)
+                branch_parents.add(row_id)
+            elif row.get("kind") not in {"parish", "monastery"}:
                 raise ValueError("%s has an unsupported kind" % row_id)
             if not row.get("name") or not row.get("local"):
                 raise ValueError("%s lacks a usable name" % row_id)
             seen.add(row_id)
             rows.append(row)
+        if parent == "ru-south-africa":
+            if branch_parents - {parent} != RUSSIAN_DEANERIES:
+                raise ValueError("Madagascar deanery roster is out of sync")
         if len(rows) != EXPECTED[parent]:
             raise ValueError("%s must publish exactly %d rows" %
                              (parent, EXPECTED[parent]))

@@ -235,7 +235,7 @@ ROWS = [
       seat="Oradea", country="RO",
       address=["Strada Episcop Roman Ciorogariu 3",
                "RO-410017 Oradea, Bihor"],
-      site="https://www.eparhiaortodoxaoradea.ro/", sources=TRANSYLVANIA),
+      site="https://www.episcopia-oradiei.ro/", sources=["https://www.episcopia-oradiei.ro/resedinta-episcopala-din-oradea/", *TRANSYLVANIA[:2]]),
  dict(id="ro-covasna", parent="romania",
       name="Diocese of Covasna and Harghita",
       rank="Diocese",
