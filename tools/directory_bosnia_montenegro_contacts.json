@@ -19075,5 +19075,26 @@
       "https://opstinarudo.com/2026/09/novi-asfalt-prema-manastiru-gradjenik/"
     ],
     "checked": "2026-12-16"
+  },
+  "ba-sr-zt-brcko-hospital-saint-basil-the-great": {
+    "address": [
+      "Opšta bolnica, Banjalučka 3",
+      "76100 Brčko",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/bogosluzbena-mjesta-kasarne-bolnice-i-dr/bolnicki-paraklis-sveti-vasilije-veliki-brcko",
+      "https://www.zou.bdcentral.net/Content/Read/kontakti?lang=hr",
+      "https://docs.ejn.gov.ba/Procurement/15dbcb16-67a4-4dfe-bd11-52bf0232d520.html"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zt-hase-saint-kyriake-church": {
+    "sources": [
+      "https://www.eparhijazt.com/vijesti/bogosluzena/mitropolit-fotije-osvestao-hram-svete-velikomucenice-nedelje-u-hasama",
+      "https://www.eparhijazt.com/eparhija/namjesnistva/zagonska/filijalni-hram-hase",
+      "https://www.spc.rs/sr/news/iz-zivota-crkve/-/14885.mitropolit-fotije-osvestao-hram-svete-velikomucenice-nedelje-u-hasama.html"
+    ],
+    "checked": "2026-12-16"
   }
 }

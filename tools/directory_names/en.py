@@ -113,7 +113,7 @@ NAMES = {
     "ax-juba": u"Holy Diocese of Juba and South Sudan",
     "ax-kigali": u"Holy Diocese of Kigali and Rwanda",
     "ax-kisumu": u"Holy Diocese of Kisumu and Western Kenya",
-    "ax-malawi": u"Holy Diocese of Malawi",
+    "ax-malawi": u"Holy Metropolis of Lilongwe and Malawi",
     "ax-nieri": u"Holy Diocese of Nieri and Mount Kenya",
     "ax-toliara": u"Holy Diocese of Toliara and Southern Madagascar",
     "ax-brazzaville": u"Holy Metropolis of Brazzaville and Gabon",

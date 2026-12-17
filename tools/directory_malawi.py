@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Current officially named Eastern Orthodox bodies in Malawi.
 
-The existing Alexandrian diocesan parent remains in the directory spine.
+The Alexandrian metropolis remains in the directory spine. Current Church
+records identify its parish, church, chapel and missionary center entries.
 Current official Moscow Patriarchate records name two Malawi deaneries and
 fifteen parishes. The live diocesan roster reports thirty-four parishes in
 total, so unnamed, older, conflicting, and aggregate-only identities remain
@@ -19,6 +20,7 @@ from pathlib import Path
 
 
 CHECKED = "2026-11-15"
+FOLLOWUP_CHECKED = "2026-12-16"
 ROOT = Path(__file__).resolve().parent.parent
 CANDIDATE_LEDGER = ROOT / "tools" / "directory_candidates" / "malawi.json"
 
@@ -131,7 +133,7 @@ def deanery(row_id, name, local):
     }
 
 
-ROWS = [
+RUSSIAN_ROWS = [
     deanery(
         "mw-ru-northern-deanery",
         "Northern Deanery of Malawi",
@@ -248,12 +250,222 @@ ROWS = [
     ),
 ]
 
-EXPECTED = 17
+def alexandrian_church(row_id, name, local, seat, address, sources, rank="Church"):
+    return {
+        "id": row_id,
+        "parent": "ax-malawi",
+        "kind": "parish",
+        "rank": rank,
+        "name": name,
+        "local": local,
+        "seat": seat,
+        "address": address,
+        "country": "MW",
+        "sources": sources,
+        "checked": FOLLOWUP_CHECKED,
+    }
+
+
+AX_ROWS = [
+    alexandrian_church(
+        "mw-ax-blantyre-limbe-nectarios",
+        "Saint Nectarios Community Church in Blantyre",
+        "Ιερός Κοινοτικός Ναός Αγίου Νεκταρίου", "Blantyre",
+        ["Limbe, Blantyre, Malawi"],
+        [
+            "https://www.patriarchateofalexandria.com/patriarch-theodoros-st-nektarios-is-the-pride-of-the-alexandrian-throne-and-of-all-orthodox-christians/?lang=en",
+            "https://www.romfea.gr/patriarxeia-ts/patriarxeio-alexandreias/66305-xeirotonies-tessaron-iereon-sto-malaoui",
+            "https://orthodox-world.org/en/i/27474/malawi/blantyre/blantyre/church/st.-nektarios-orthodox-church",
+        ],
+    ),
+    alexandrian_church(
+        "mw-ax-blantyre-mbayani-resurrection",
+        "Church of the Resurrection in Mbayani, Blantyre",
+        "Ιερός Ναός Αναστάσεως του Κυρίου", "Blantyre",
+        ["Mbayani, Blantyre, Malawi"],
+        [
+            "https://www.patriarchateofalexandria.com/patriarch-theodoros-st-nektarios-is-the-pride-of-the-alexandrian-throne-and-of-all-orthodox-christians/?lang=en",
+            "https://orthodoxmission.org.gr/2025/03/appeal-for-our-school-in-blantyre/",
+            "https://orthodox-world.org/en/i/27481/malawi/blantyre/blantyre/church/holy-resurrection-orthodox-church",
+        ],
+    ),
+    alexandrian_church(
+        "mw-ax-blantyre-kampala-holy-trinity",
+        "Holy Trinity Church in Kampala, Blantyre",
+        "Ιερός Ναός Αγίας Τριάδος", "Blantyre",
+        ["Kampala, Blantyre, Malawi"],
+        [
+            "https://www.patriarchateofalexandria.com/patriarch-theodoros-st-nektarios-is-the-pride-of-the-alexandrian-throne-and-of-all-orthodox-christians/?lang=en",
+            "https://ierapostolos.gr/2026/03/30/%CE%B1%CF%80%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CF%83%CE%BC%CF%8C%CF%82-%CE%B9%CE%B5%CF%81%CE%B1%CF%80%CE%BF%CF%83%CF%84%CE%BF%CE%BB%CE%B9%CE%BA%CE%BF%CF%8D-%CE%AD%CF%81%CE%B3%CE%BF%CF%85-2025/",
+            "https://www.romfea.gr/patriarxeia-ts/patriarxeio-alexandreias/59840-nees-xeirotonies-sto-malaoui-foto",
+        ],
+    ),
+    alexandrian_church(
+        "mw-ax-blantyre-ndirande-catherine",
+        "Saint Catherine Church in Ndirande, Blantyre",
+        "Ιερός Ναός Αγίας Αικατερίνης", "Blantyre",
+        ["Ndirande, Blantyre, Malawi"],
+        [
+            "https://www.patriarchateofalexandria.com/category/enimerosi/chronika/page/26/",
+            "https://www.romfea.gr/patriarxeia-ts/patriarxeio-alexandreias/66305-xeirotonies-tessaron-iereon-sto-malaoui",
+            "https://mapcarta.com/N7774226885",
+        ],
+    ),
+    alexandrian_church(
+        "mw-ax-blantyre-nyambadwe-panteleimon",
+        "Saint Panteleimon Chapel in Nyambadwe, Blantyre",
+        "Παρεκκλήσιο Αγίου Παντελεήμονος", "Blantyre",
+        ["Nyambadwe, Blantyre, Malawi"],
+        [
+            "https://orthodoxmission.org.gr/2021/07/%CE%BC%CE%B9%CE%B1-%CE%B5%CE%BA%CE%BA%CE%BB%CE%B7%CF%83%CE%AF%CE%B1-%CF%83%CE%B1%CE%BB%CF%80%CE%AC%CF%81%CE%B5%CE%B9/",
+            "https://orthodoxtimes.com/twenty-baptisms-were-performed-at-the-diocese-of-malawi/",
+            "https://orthodoxmission.org.gr/2025/07/meeting-with-bishop-photios-of-malawi/",
+        ],
+        rank="Chapel",
+    ),
+    alexandrian_church(
+        "mw-ax-blantyre-kambodzi-george",
+        "Saint George Missionary Center in Kambodzi, Blantyre",
+        "Ιεραποστολικό Κέντρο Αγίου Γεωργίου στο Καμπόντζι", "Blantyre",
+        ["Kambodzi, Blantyre, Malawi"],
+        [
+            "https://www.patriarchateofalexandria.com/his-beatitude-inaugurates-the-holy-church-of-st-george-in-kamponje-malawi/?lang=en",
+            "https://orthodoxtimes.com/twenty-baptisms-were-performed-at-the-diocese-of-malawi/",
+        ],
+        rank="Missionary Center",
+    ),
+    alexandrian_church(
+        "mw-ax-zomba-athanasius",
+        "Saint Athanasius Church in Zomba",
+        "Ιερός Ναός Αγίου Αθανασίου", "Zomba",
+        ["Zomba, Malawi"],
+        [
+            "https://orthodoxtimes.com/twenty-baptisms-were-performed-at-the-diocese-of-malawi/",
+            "https://mail.orthodox-world.org/en/i/27478/malawi/zomba/zomba/church/sts.-athanasius-and-cyril-orthodox-church",
+        ],
+    ),
+    alexandrian_church(
+        "mw-ax-phalombe-holy-archangels",
+        "Holy Archangels Church in Phalombe",
+        "Ιερός Ναός Αρχαγγέλων", "Phalombe",
+        ["Phalombe, Malawi"],
+        [
+            "https://www.romfea.gr/patriarxeia-ts/patriarxeio-alexandreias/66305-xeirotonies-tessaron-iereon-sto-malaoui",
+            "https://orthodoxtimes.com/a-week-of-ordinations-in-the-diocese-of-malawi/",
+            "https://orthodox-world.org/en/i/27482/malawi/phalombe/phalombe/church/holy-archangels-orthodox-church",
+        ],
+    ),
+    alexandrian_church(
+        "mw-ax-luchenza-mary-egypt",
+        "Saint Mary of Egypt Church in Luchenza",
+        "Ιερός Ναός Οσίας Μαρίας της Αιγυπτίας", "Luchenza",
+        ["Luchenza, Thyolo District, Malawi"],
+        [
+            "https://orthodoxtimes.com/twenty-baptisms-were-performed-at-the-diocese-of-malawi/",
+            "https://orthodox-world.org/en/i/27484/malawi/thyolo/luchenza/chapel/luchenza-orthodox-community",
+        ],
+    ),
+    alexandrian_church(
+        "mw-ax-mulanje-anne",
+        "Saint Anne Church in Mulanje",
+        "Ιερός Ναός Αγίας Άννας", "Mulanje",
+        ["Mulanje, Malawi"],
+        [
+            "https://orthodoxtimes.com/twenty-baptisms-were-performed-at-the-diocese-of-malawi/",
+            "https://orthodox-world.org/en/i/27486/malawi/mulanje/mulanje/church/st.-anne-orthodox-church",
+        ],
+    ),
+    alexandrian_church(
+        "mw-ax-chikwawa-nativity-of-christ",
+        "Nativity of Christ Parish in Chikwawa District",
+        "Ενορία Γεννήσεως του Σωτήρος Χριστού", "Dyeratu",
+        ["Dyeratu, Chikwawa District, Malawi"],
+        [
+            "https://orthodoxtimes.com/twenty-baptisms-were-performed-at-the-diocese-of-malawi/",
+            "https://ierapostolos.gr/2026/03/30/%CE%B1%CF%80%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CF%83%CE%BC%CF%8C%CF%82-%CE%B9%CE%B5%CF%81%CE%B1%CF%80%CE%BF%CF%83%CF%84%CE%BF%CE%BB%CE%B9%CE%BA%CE%BF%CF%8D-%CE%AD%CF%81%CE%B3%CE%BF%CF%85-2025/",
+            "https://orthodox-world.org/en/i/27477/malawi/chikwawa/dyeratu/church/holy-nativity-orthodox-church",
+        ],
+        rank="Parish",
+    ),
+    alexandrian_church(
+        "mw-ax-migowi-three-hierarchs",
+        "Three Holy Hierarchs Parish in Migowi",
+        "Ενορία των Τριών Ιεραρχών", "Migowi",
+        ["Migowi, Phalombe District, Malawi"],
+        [
+            "https://ierapostoles.gr/2026/03/ena-neo-pigadi-tis-adelfotitas-sto-malaoyi/",
+            "https://orthodox-world.org/en/i/27488/malawi/phalombe/phalombe/chapel/migowi-orthodox-community",
+            "https://www.maneb.edu.mw/images/content/2022_PSLCE_PASS_LIST/2022%20PSLCE%20PHALOMBE%20PASS-LIST.pdf#page=157",
+        ],
+        rank="Parish",
+    ),
+    alexandrian_church(
+        "mw-ax-lilongwe-john-baptist",
+        "Saint John the Baptist Parish in the Lilongwe Area",
+        "Ενορία Τιμίου Προδρόμου", "Lilongwe",
+        ["Lilongwe area, Malawi"],
+        [
+            "https://www.orthodoxianewsagency.gr/patriarxeia/patriarxio_aleksandrias/episkepsi-mitropoliti-lilongkoue-ston-ierapostoliko-syndesmo-agios-kosmas-o-aitolos/",
+            "https://ierapostolos.gr/2026/03/30/%CE%B1%CF%80%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CF%83%CE%BC%CF%8C%CF%82-%CE%B9%CE%B5%CF%81%CE%B1%CF%80%CE%BF%CF%83%CF%84%CE%BF%CE%BB%CE%B9%CE%BA%CE%BF%CF%8D-%CE%AD%CF%81%CE%B3%CE%BF%CF%85-2025/",
+            "https://www.ekklisiaonline.gr/nea/ierapostoliki-ekdilosi-sti-thessaloniki/",
+        ],
+        rank="Parish",
+    ),
+    alexandrian_church(
+        "mw-ax-hermolaos",
+        "Saint Hermolaos Church",
+        "Ιερός Ναός Αγίου Ερμολάου", None,
+        None,
+        [
+            "https://ierapostoles.gr/2026/01/gia-ton-nao-toy-agioy-ermolaoy/",
+        ],
+    ),
+]
+
+VERIFIED_DETAILS = {
+    "mw-ru-southern-deanery": {
+        "emails": ["bakalistanford6@gmail.com"],
+        "contact_sources": [
+            "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
+            "https://exarchate-africa.ru/novosti/mitropolit-konstantin-provel-onlajn-soveshhanie-s-novonaznachennymi-blagochinnymi-severnogo-i-yuzhnogo-czerkovnyh-okrugov-malavi/",
+        ],
+        "contact_checked": "2026-12-16",
+    },
+    "mw-ru-chombe-luke-crimea": {
+        "emails": ["bakalistanford6@gmail.com"],
+        "contact_sources": [
+            "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
+            "https://exarchate-africa.ru/novosti/na-prihode-svyatitelya-luki-krymskogo-v-malavi-desyat-chelovek-prinyali-tainstvo-kreshheniya/",
+        ],
+        "contact_checked": "2026-12-16",
+        "address": ["Chombe, Chiradzulu District, Malawi"],
+    },
+    "mw-ru-likulezi-macarius-great": {
+        "address": ["Likulezi, Phalombe District, Malawi"],
+        "renewal": "https://exarchate-africa.ru/novosti/64-predstavitelya-naroda-lomve-v-malavi-prinyali-tainstvo-kreshheniya/",
+    },
+    "mw-ru-nazombe-theophan-recluse": {
+        "address": ["Nazombe, Phalombe District, Malawi"],
+        "renewal": "https://exarchate-africa.ru/novosti/eshhe-pyatnadczat-chelovek-kreshheny-na-yuge-malavi/",
+    },
+}
+
+ROWS = {
+    "ax-malawi": AX_ROWS,
+    "ru-south-africa": RUSSIAN_ROWS,
+}
+EXPECTED = {
+    "ax-malawi": 14,
+    "ru-south-africa": 17,
+}
 EXPECTED_PARISHES = 15
 EXPECTED_DEANERIES = 2
-ENGLISH_NAMES = {item["id"]: item["name"] for item in ROWS}
+ENGLISH_NAMES = {
+    item["id"]: item["name"] for rows in ROWS.values() for item in rows
+}
 ENGLISH_SEATS = {
-    item["seat"]: item["seat"] for item in ROWS if item.get("seat")
+    item["seat"]: item["seat"] for rows in ROWS.values() for item in rows
+    if item.get("seat")
 }
 
 
@@ -263,6 +475,14 @@ def clean(source):
         if value not in (None, "", [])
     }
     item.setdefault("checked", CHECKED)
+    details = VERIFIED_DETAILS.get(item["id"])
+    if details:
+        item.update(
+            {key: value for key, value in details.items() if key != "renewal"},
+            checked=FOLLOWUP_CHECKED,
+        )
+        if details.get("renewal"):
+            item["sources"] = [details["renewal"], *item["sources"][:2]]
     sources = list(item.get("sources") or [])
     if not sources or len(sources) > 3:
         raise ValueError("%s must cite one to three sources" % item.get("id"))
@@ -278,46 +498,42 @@ def clean(source):
 
 
 def build():
-    rows = []
-    seen = {"ru-south-africa"}
-    for source in ROWS:
-        item = clean(source)
-        row_id = item.get("id")
-        if not row_id or row_id in seen:
-            raise ValueError("duplicate or missing id: %s" % row_id)
-        if not re.fullmatch(r"[a-z0-9-]+", row_id):
-            raise ValueError("%s is not a stable ASCII id" % row_id)
-        if item.get("parent") != "ru-south-africa":
-            raise ValueError("%s hangs off the wrong parent" % row_id)
-        if item.get("country") != "MW":
-            raise ValueError("%s is outside Malawi" % row_id)
-        if item.get("kind") not in ("diocese", "parish"):
-            raise ValueError("%s has an unsupported kind" % row_id)
-        if ((item.get("kind") == "diocese" and
-             item.get("rank") != "Deanery") or
-                (item.get("kind") == "parish" and
-                 item.get("rank") != "Parish")):
-            raise ValueError("%s has an inconsistent kind and rank" % row_id)
-        if not item.get("name") or not item.get("local"):
-            raise ValueError("%s lacks a usable name" % row_id)
-        seen.add(row_id)
-        rows.append(item)
-    if len(rows) != EXPECTED:
-        raise ValueError("Malawi must publish exactly %d rows" % EXPECTED)
-    if sum(item["kind"] == "parish" for item in rows) != EXPECTED_PARISHES:
-        raise ValueError("Malawi parish total is out of sync")
-    if sum(item["rank"] == "Deanery" for item in rows) != EXPECTED_DEANERIES:
-        raise ValueError("Malawi deanery total is out of sync")
-    if set(ENGLISH_NAMES) != seen - {"ru-south-africa"}:
-        raise ValueError("Malawi English name map is out of sync")
-    return {
-        "ru-south-africa": {
-            "v": 1,
-            "parent": "ru-south-africa",
-            "country": "MW",
-            "rows": rows,
-        },
+    kinds = {
+        "Chapel": "parish", "Church": "parish", "Deanery": "diocese",
+        "Missionary Center": "parish", "Parish": "parish",
     }
+    payloads = {}
+    seen = set(ROWS)
+    for parent, source_rows in ROWS.items():
+        rows = []
+        for source in source_rows:
+            item = clean(source)
+            row_id = item.get("id")
+            if not row_id or row_id in seen:
+                raise ValueError("duplicate or missing id: %s" % row_id)
+            if not re.fullmatch(r"[a-z0-9-]+", row_id):
+                raise ValueError("%s is not a stable ASCII id" % row_id)
+            if item.get("parent") != parent:
+                raise ValueError("%s hangs off the wrong parent" % row_id)
+            if item.get("country") != "MW":
+                raise ValueError("%s is outside Malawi" % row_id)
+            if kinds.get(item.get("rank")) != item.get("kind"):
+                raise ValueError("%s has an inconsistent kind and rank" % row_id)
+            if not item.get("name") or not item.get("local"):
+                raise ValueError("%s lacks a usable name" % row_id)
+            seen.add(row_id)
+            rows.append(item)
+        if len(rows) != EXPECTED[parent]:
+            raise ValueError("%s must publish exactly %d Malawi rows" %
+                             (parent, EXPECTED[parent]))
+        payloads[parent] = {"v": 1, "parent": parent, "country": "MW", "rows": rows}
+    if sum(item["kind"] == "parish" for item in RUSSIAN_ROWS) != EXPECTED_PARISHES:
+        raise ValueError("Malawi parish total is out of sync")
+    if sum(item["rank"] == "Deanery" for item in RUSSIAN_ROWS) != EXPECTED_DEANERIES:
+        raise ValueError("Malawi deanery total is out of sync")
+    if set(ENGLISH_NAMES) != seen - set(ROWS):
+        raise ValueError("Malawi English name map is out of sync")
+    return payloads
 
 
 def validate_candidate_ledger():
@@ -327,7 +543,8 @@ def validate_candidate_ledger():
     if ledger.get("checked") != CHECKED:
         raise ValueError("Malawi candidate ledger check date is out of sync")
     summary = ledger.get("published_summary") or {}
-    if (summary.get("ru-south-africa") != EXPECTED or
+    if (any(summary.get(parent) != count for parent, count in EXPECTED.items()) or
+            summary.get("new_subordinate_bodies") != sum(EXPECTED.values()) or
             summary.get("russian_named_parishes") != EXPECTED_PARISHES or
             summary.get("russian_named_deaneries") != EXPECTED_DEANERIES or
             summary.get("russian_roster_total") != 34 or
@@ -381,9 +598,10 @@ def main():
                          sort_keys=True))
     else:
         print(
-            "Malawi: 17 current Russian Church bodies, including 2 "
-            "deaneries and 15 named parishes, "
-            "plus the existing Alexandrian diocesan parent"
+            "Malawi: %d Alexandrian worship bodies and %d Russian Church "
+            "bodies, including %d deaneries and %d Russian parishes" %
+            (EXPECTED["ax-malawi"], EXPECTED["ru-south-africa"],
+             EXPECTED_DEANERIES, EXPECTED_PARISHES)
         )
     return 0
 

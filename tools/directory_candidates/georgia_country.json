@@ -33,14 +33,14 @@
     "ge-tsalka": 4,
     "ge-sagarejo": 12,
     "ge-gurjaani": 24,
-    "ge-bodbe": 6,
+    "ge-bodbe": 7,
     "ge-khornabuji": 6,
     "ge-nekresi": 22,
     "ge-alaverdi": 34,
-    "ge-tianeti": 6,
-    "ge-tsilkani": 9,
+    "ge-tianeti": 7,
+    "ge-tsilkani": 10,
     "ge-stepantsminda": 12,
-    "ge-mtskheta-tbilisi": 55,
+    "ge-mtskheta-tbilisi": 57,
     "ge-batumi": 29,
     "ge-skhalta": 8,
     "ge-chqondidi": 26,
@@ -5919,6 +5919,90 @@
       {
         "name": "Saint Lazarus Church in Sartichala",
         "reason": "Separate historic parish and 2026 venue confirmed. The latest regular service evidence is too old to release without a current ecclesial confirmation."
+      }
+    ]
+  },
+  "tbilisi_bodbe_three_worship_sites": {
+    "checked": "2026-12-16",
+    "scope": "Three verified omitted worship sites in Kakheti and Mtskheta-Tbilisi",
+    "authority": [
+      "ge-mtskheta-tbilisi",
+      "ge-bodbe"
+    ],
+    "covered": [
+      "ge-mtskheta-tbilisi-tbilisi-avchala-theodore-kvelteli",
+      "ge-mtskheta-tbilisi-tsitsamuri-elijah-monastery",
+      "ge-bodbe-anaga-saint-barbara"
+    ],
+    "notes": [
+      "The February 2025 Patriarchate report identifies Saint Theodore in Avchala as a new Mtskheta and Tbilisi church and names its appointed rector Archpriest Serapion Samsonidze. The independently published listing matches the exact patron, neighborhood and street. Tsalka's bishop was the visiting consecrator. The church is distinct from already listed Avchala Saint Ketevan and the John the Baptist convent.",
+      "The original Patriarchate consecration notice places the active Prophet Elijah monastery close to Tsitsamuri. A 2024 clergy profile separately names the house and a serving monk under Mtskheta and Tbilisi. The national visitor guide corroborates the locality within the Mtskheta area. The Tsalka bishop was the consecrator. No exact building number or direct public contact is established.",
+      "The public broadcaster and local reporting independently document Archbishop Jacob of Bodbe consecrating Saint Barbara Church in Anaga in May 2025. The village account documents the gathering place and its approach just uphill from the school. This is a separate church and location from the Holy Archangels monastery already listed under Anaga."
+    ],
+    "hold": [
+      {
+        "name": "Sharakhevi Monastery",
+        "reason": "The Patriarchate records a 2022 abbot under Tianeti and Pshav-Khevsureti. Three same-named settlements or approaches in the broader valley include Zemo and Kvemo in Tianeti and Sharakhevi in Dusheti's Magharoskari area. Independent exact worship location remains unresolved.",
+        "sources": [
+          "https://mematiane.ge/subproduct-details.php?id=14622",
+          "https://matsne.gov.ge/ka/document/view/2462742",
+          "https://explore-georgia.ge/ka/mtskheta-mtianeti/dushetis-municipaliteti/magharoskari"
+        ]
+      },
+      {
+        "name": "Magharoskari Dormition Church",
+        "reason": "Secure village site and past canonical worship. The named 2017 priest is now listed at Chargali and the last independently accessible local appointment reports are older. Continue to seek current service or incumbency.",
+        "sources": [
+          "https://mematiane.ge/subproduct-details.php?id=19920",
+          "https://explore-georgia.ge/ka/mtskheta-mtianeti/dushetis-municipaliteti/magharoskari"
+        ]
+      },
+      {
+        "name": "Constantine and Helen in Tsalka",
+        "reason": "Older official reports place the monastic community at Sameba, also known as Guniakala. Modern recurring worship is verified at Cross Monastery in Sameba, which is already listed. The Garqlupi chapel named for the same saints is a separate historical place and its current recurring use has not been established.",
+        "sources": [
+          "https://mematiane.ge/subproduct-details.php?id=28639",
+          "https://www.galobani.ge/library/hymnography-videos",
+          "https://tsalkalag.ge/app/uploads/2020/05/GE_Turistuli_New-6.pdf#page=21"
+        ]
+      },
+      {
+        "name": "Olianka monastic community in Tsalka District",
+        "reason": "Olianka is the earlier name of Berta, and an ecclesiastical archival obituary identifies the modern Three Holy Hierarchs dedication there. The direct Patriarchal directory row ge-berta-three-holy-hierarchs-monastery already covers it.",
+        "sources": [
+          "https://www.mematiane.ge/subproduct-details.php?id=17637",
+          "https://mematiane.ge/eparchy.php?id=172"
+        ]
+      }
+    ]
+  },
+  "tianeti_tsilkani_rural_followup": {
+    "checked": "2026-12-16",
+    "scope": "Tianeti and Tsilkani rural worship and monastic-site reconciliation",
+    "authority": [
+      "ge-tianeti",
+      "ge-tsilkani"
+    ],
+    "covered": [
+      "ge-tianeti-barisakho-dormition-theotokos",
+      "ge-tsilkani-choporti-nativity-theotokos"
+    ],
+    "updated": [
+      "ge-tianeti-nadokra-st-archil-monastery"
+    ],
+    "notes": [
+      "The local church profile and 2026 church obituary independently carry the named current public ecclesial burial at the Dormition church in Barisakho; the historic parish record establishes the same Georgian Orthodox church with the same dedication. Barisakho is a Khevsureti community center in Dusheti Municipality. The existing church building is distinct from the regional folk shrines.",
+      "The 2024 clergy profile identifies the serving rector and Tsilkani and Dusheti eparchy for the Choporti Nativity parish. The parish archive and mapped exact church agree on identity, separate from Choporti Saint George. The municipal acts list confirms the village lies in Dusheti municipality (https://dusheti.gov.ge/ka/%E1%83%90%E1%83%A5%E1%83%A2%E1%83%94%E1%83%91%E1%83%98?page=60).",
+      "Ertso Sioni is another name for the existing Saint King Archil Monastery near Nadokra. A late monastic member's account uses both names, and independent public route guides give its position on Sioni Hill around two kilometres northwest of Nadokra. Use the existing stable ID and preserve a single monastery row."
+    ],
+    "hold": [
+      {
+        "name": "Saint Theodore the Recruit at Chubiniantkari",
+        "reason": "2025 source confirms consecration and appointment in the Pansionati settlement. Existing ge-tsilkani-chubiniantkari-theodore-tyro already covers it."
+      },
+      {
+        "name": "Nukriani Saint George",
+        "reason": "The village visitor guide identifies the east cemetery church. The 2025 festival report does not explicitly match the service to the same building, and multiple Saint George historical sites exist near the village. Hold for a named current parish source."
       }
     ]
   }

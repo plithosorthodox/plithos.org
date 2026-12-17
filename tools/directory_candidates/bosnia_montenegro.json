@@ -11146,5 +11146,124 @@
         "after": 635
       }
     }
+  },
+  "ba_zvornik_malesevci_brcko_and_rural_source_followup": {
+    "v": 1,
+    "country": "BA",
+    "checked": "2026-12-16",
+    "scope": "Ugljevik rural chapel access, Hase’s current profile and Brčko hospital address",
+    "findings": [
+      {
+        "id": "ba-sr-zt-malesevci-saint-nikolaj-of-zica-and-ohrid",
+        "reason": "Three bishops consecrated this church in May 2023. Both the Metropolitanate and the national Church name its dedication and village. The current parish profile assigns Maleševci to Gornje Zabrđe, with role contacts already on the parish. The place is distinct from Malešić."
+      },
+      {
+        "id": "ba-sr-zt-brcko-hospital-saint-basil-the-great",
+        "reason": "The Brčko District directory separates the hospital address Banjalučka 3 from its primary-care facility and the procurement notice independently identifies Banjalučka 3 as the actual hospital building. The diocesan profile confirms the chapel within that building."
+      },
+      {
+        "id": "ba-sr-zt-hase-saint-kyriake-church",
+        "reason": "The Metropolitanate now has a dedicated active filial church profile inheriting the Zagoni Parish route."
+      }
+    ],
+    "held": [
+      {
+        "name": "Saint Paraskeva Church in Stari Ugljevik",
+        "source": "https://www.eparhijazt.com/eparhija/namjesnistva/ugljevik-sjever-hram-sv-kozme-i-damjana-1-parohija/filijalni-hram-stari-ugljevik",
+        "reason": "The official inherited profile describes expropriation. The responsible priest confirms expropriation occurred in 2014 and that the already-listed Saint Sisoes Church replaced the village worship space. The former site is retained as historic evidence only.",
+        "confirmation": "https://www.rtvbn.com/cirilica/3990555/crkva-brvnara-cuva-od-zaborava-nacin-starinskog-zivota"
+      },
+      {
+        "name": "Holy Cross Church at Spletena Lipa",
+        "id": "ba-sr-zt-parish-265-site-filijalni-hram-gornja-zelinja-spletena-lipa",
+        "source": "https://www.eparhijazt.com/eparhija/namjesnistva/toliska/filijalni-hram-gornja-zelinja-spletena-lipa",
+        "reason": "The newly found authoritative individual profile labels the existing historical catalogue item under construction. No later consecration or service was found. Existing record status flagged for controlled resolution."
+      }
+    ],
+    "additional_latest_pending": [
+      {
+        "name": "Saint Michael Monastery at Stjepkovica",
+        "reason": "October 2026 Church report documents first visits to the future, still-building site. The actual Liturgy on that pilgrimage was at Ozren Monastery.",
+        "source": "https://www.eparhijazt.com/vijesti/vijesti-iz-eparhije/istorijski-dan-za-svetinju-u-stjepkovici-prva-poklonicka-poseta-manastiru-svetog-arhangela-mihaila"
+      }
+    ],
+    "shard_counts": {
+      "sr-zvornik-tuzla": {
+        "before": 635,
+        "after": 636
+      }
+    },
+    "additional_legacy_profile_audit": [
+      {
+        "id": "ba-sr-zt-parish-307-site-filijalni-hram-markovica-groblje",
+        "source": "https://www.eparhijazt.com/eparhija/namjesnistva/mladikovinska/filijalni-hram-markovica-groblje",
+        "finding": "Individual profile names a Saint George chapel and describes it as under construction. No current use was verified."
+      },
+      {
+        "id": "ba-sr-zt-parish-325-site-filijalni-hram-ocaus-groblje",
+        "source": "https://www.eparhijazt.com/eparhija/namjesnistva/ugodnovicko-ocauska/filijalni-hram-ocaus-groblje",
+        "finding": "Individual profile describes a chapel under construction. No current use was verified."
+      },
+      {
+        "id": "ba-sr-zt-parish-325-site-filijalni-hram-gornje-bijelo-bucje",
+        "source": "https://www.eparhijazt.com/eparhija/namjesnistva/ugodnovicko-ocauska/filijalni-hram-gornje-bijelo-bucje",
+        "finding": "Individual profile describes a chapel under construction. No current use was verified."
+      },
+      {
+        "id": "ba-sr-zt-parish-325-site-filijalni-hram-krivaja",
+        "source": "https://www.eparhijazt.com/eparhija/namjesnistva/ugodnovicko-ocauska/filijalni-hram-krivaja",
+        "finding": "Individual profile gives Saint Michael as the dedication in Krivaja, Ugodnović, and records the 2015 foundations. No current use was verified."
+      },
+      {
+        "name": "Saints Constantine and Helen Church in Donja Pilica",
+        "source": "https://www.eparhijazt.com/eparhija/namjesnistva/pilicka/filijalni-hram-donja-pilica",
+        "finding": "The municipal gazette in February 2026 lists financing to roof the cupola. No later consecration or worship was verified."
+      }
+    ]
+  },
+  "ba_bihac_petrovac_rmanj_medna_tramosnja": {
+    "v": 1,
+    "country": "BA",
+    "checked": "2026-12-16",
+    "scope": "Separate monastic chapels at Rmanj and Medna and the consecrated church in Donja Tramošnja",
+    "shard_counts": {
+      "sr-bihac-petrovac": {
+        "before": 207,
+        "after": 212
+      }
+    },
+    "new_rows": [
+      {
+        "id": "ba-sr-bp-rmanj-saint-basil-of-ostrog-chapel",
+        "reason": "A 2021 episcopal consecration names and locates this chapel in the monastery belfry. The Bishop celebrated its dedication with a Liturgy in May 2026."
+      },
+      {
+        "id": "ba-sr-bp-rmanj-saint-john-chrysostom-chapel",
+        "reason": "The monastery’s bishop and clergy served distinct Liturgies in this chapel in March and April 2026. The 2023 archive also records a distinct Liturgy in the Angelina chapel."
+      },
+      {
+        "id": "ba-sr-bp-rmanj-saint-angelina-baptistery-chapel",
+        "reason": "The contemporary Church record names the dedicated 2023 baptistery chapel in the Katarina Kantakuzina Branković tower. The diocese records the patronal Liturgy in the same chapel in August 2025."
+      },
+      {
+        "id": "ba-sr-bp-medna-saint-sergius-of-radonezh-chapel",
+        "reason": "The governing bishop celebrated Vespers and Liturgy in this named monastery chapel on December 3 and 4, 2026. The official directory supplies the campus address."
+      },
+      {
+        "id": "ba-sr-bp-donja-tramosnja-saints-cyril-and-methodius-church",
+        "reason": "The diocese explicitly identifies the new church in Donja Tramošnja as in Tomina Parish and records its 2025 consecration and Liturgy. The separate Ascension church at Budimlić Japra is a different site."
+      }
+    ],
+    "held": [
+      {
+        "name": "Descent of the Holy Spirit Church in Šehovci",
+        "reason": "The 2025 bell blessing identifies the unfinished church. A consecration or regular worship at the completed church has not been verified.",
+        "source": "https://www.eparhijabihackopetrovacka.org/osvecenje-zvona-za-hram-silaska-svetog-duha-na-apostole-u-sehovcima/"
+      },
+      {
+        "name": "Donja Tramošnja direct clergy contact",
+        "reason": "The 2025 officiant is identified as the church rector in that report. In the current diocesan contact directory the same priest’s mobile is listed under Stari Majdan Parish; no dedicated Tomina or Donja Tramošnja contact appeared."
+      }
+    ]
   }
 }

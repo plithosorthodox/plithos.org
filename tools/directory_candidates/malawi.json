@@ -2,17 +2,227 @@
   "v": 1,
   "country": "MW",
   "checked": "2026-11-15",
+  "followup_checked": "2026-12-16",
   "method": "Current official Patriarchate of Alexandria and Moscow Patriarchate records were reconciled body by body. Search engines, maps, missionary organizations, and general directories were used only to discover possible bodies and coverage gaps. Both current canonical structures are recorded without deciding their competing territorial claims. Unnamed, count-only, older-only, conflicting, school-hosted, and third-party-only bodies remain unpublished.",
   "published_summary": {
     "existing_ax-malawi_parent": 1,
+    "ax-malawi": 14,
     "ru-south-africa": 17,
     "russian_named_deaneries": 2,
     "russian_named_parishes": 15,
     "russian_roster_total": 34,
     "russian_aggregate_only_remainder": 19,
-    "new_subordinate_bodies": 17
+    "new_subordinate_bodies": 31
   },
+  "verified_alexandrian_bodies": [
+    {
+      "id": "mw-ax-blantyre-limbe-nectarios",
+      "name": "Saint Nectarios Community Church in Blantyre",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/patriarch-theodoros-st-nektarios-is-the-pride-of-the-alexandrian-throne-and-of-all-orthodox-christians/?lang=en",
+        "https://www.romfea.gr/patriarxeia-ts/patriarxeio-alexandreias/66305-xeirotonies-tessaron-iereon-sto-malaoui",
+        "https://orthodox-world.org/en/i/27474/malawi/blantyre/blantyre/church/st.-nektarios-orthodox-church"
+      ]
+    },
+    {
+      "id": "mw-ax-blantyre-mbayani-resurrection",
+      "name": "Church of the Resurrection in Mbayani, Blantyre",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/patriarch-theodoros-st-nektarios-is-the-pride-of-the-alexandrian-throne-and-of-all-orthodox-christians/?lang=en",
+        "https://orthodoxmission.org.gr/2025/03/appeal-for-our-school-in-blantyre/",
+        "https://orthodox-world.org/en/i/27481/malawi/blantyre/blantyre/church/holy-resurrection-orthodox-church"
+      ]
+    },
+    {
+      "id": "mw-ax-blantyre-kampala-holy-trinity",
+      "name": "Holy Trinity Church in Kampala, Blantyre",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/patriarch-theodoros-st-nektarios-is-the-pride-of-the-alexandrian-throne-and-of-all-orthodox-christians/?lang=en",
+        "https://ierapostolos.gr/2026/03/30/%CE%B1%CF%80%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CF%83%CE%BC%CF%8C%CF%82-%CE%B9%CE%B5%CF%81%CE%B1%CF%80%CE%BF%CF%83%CF%84%CE%BF%CE%BB%CE%B9%CE%BA%CE%BF%CF%8D-%CE%AD%CF%81%CE%B3%CE%BF%CF%85-2025/",
+        "https://www.romfea.gr/patriarxeia-ts/patriarxeio-alexandreias/59840-nees-xeirotonies-sto-malaoui-foto"
+      ]
+    },
+    {
+      "id": "mw-ax-blantyre-ndirande-catherine",
+      "name": "Saint Catherine Church in Ndirande, Blantyre",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/category/enimerosi/chronika/page/26/",
+        "https://www.romfea.gr/patriarxeia-ts/patriarxeio-alexandreias/66305-xeirotonies-tessaron-iereon-sto-malaoui",
+        "https://mapcarta.com/N7774226885"
+      ]
+    },
+    {
+      "id": "mw-ax-blantyre-nyambadwe-panteleimon",
+      "name": "Saint Panteleimon Chapel in Nyambadwe, Blantyre",
+      "sources": [
+        "https://orthodoxmission.org.gr/2021/07/%CE%BC%CE%B9%CE%B1-%CE%B5%CE%BA%CE%BA%CE%BB%CE%B7%CF%83%CE%AF%CE%B1-%CF%83%CE%B1%CE%BB%CF%80%CE%AC%CF%81%CE%B5%CE%B9/",
+        "https://orthodoxtimes.com/twenty-baptisms-were-performed-at-the-diocese-of-malawi/",
+        "https://orthodoxmission.org.gr/2025/07/meeting-with-bishop-photios-of-malawi/"
+      ]
+    },
+    {
+      "id": "mw-ax-blantyre-kambodzi-george",
+      "name": "Saint George Missionary Center in Kambodzi, Blantyre",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/his-beatitude-inaugurates-the-holy-church-of-st-george-in-kamponje-malawi/?lang=en",
+        "https://orthodoxtimes.com/twenty-baptisms-were-performed-at-the-diocese-of-malawi/"
+      ]
+    },
+    {
+      "id": "mw-ax-zomba-athanasius",
+      "name": "Saint Athanasius Church in Zomba",
+      "sources": [
+        "https://orthodoxtimes.com/twenty-baptisms-were-performed-at-the-diocese-of-malawi/",
+        "https://mail.orthodox-world.org/en/i/27478/malawi/zomba/zomba/church/sts.-athanasius-and-cyril-orthodox-church"
+      ]
+    },
+    {
+      "id": "mw-ax-phalombe-holy-archangels",
+      "name": "Holy Archangels Church in Phalombe",
+      "sources": [
+        "https://www.romfea.gr/patriarxeia-ts/patriarxeio-alexandreias/66305-xeirotonies-tessaron-iereon-sto-malaoui",
+        "https://orthodoxtimes.com/a-week-of-ordinations-in-the-diocese-of-malawi/",
+        "https://orthodox-world.org/en/i/27482/malawi/phalombe/phalombe/church/holy-archangels-orthodox-church"
+      ]
+    },
+    {
+      "id": "mw-ax-luchenza-mary-egypt",
+      "name": "Saint Mary of Egypt Church in Luchenza",
+      "sources": [
+        "https://orthodoxtimes.com/twenty-baptisms-were-performed-at-the-diocese-of-malawi/",
+        "https://orthodox-world.org/en/i/27484/malawi/thyolo/luchenza/chapel/luchenza-orthodox-community"
+      ]
+    },
+    {
+      "id": "mw-ax-mulanje-anne",
+      "name": "Saint Anne Church in Mulanje",
+      "sources": [
+        "https://orthodoxtimes.com/twenty-baptisms-were-performed-at-the-diocese-of-malawi/",
+        "https://orthodox-world.org/en/i/27486/malawi/mulanje/mulanje/church/st.-anne-orthodox-church"
+      ]
+    },
+    {
+      "id": "mw-ax-chikwawa-nativity-of-christ",
+      "name": "Nativity of Christ Parish in Chikwawa District",
+      "sources": [
+        "https://orthodoxtimes.com/twenty-baptisms-were-performed-at-the-diocese-of-malawi/",
+        "https://ierapostolos.gr/2026/03/30/%CE%B1%CF%80%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CF%83%CE%BC%CF%8C%CF%82-%CE%B9%CE%B5%CF%81%CE%B1%CF%80%CE%BF%CF%83%CF%84%CE%BF%CE%BB%CE%B9%CE%BA%CE%BF%CF%8D-%CE%AD%CF%81%CE%B3%CE%BF%CF%85-2025/",
+        "https://orthodox-world.org/en/i/27477/malawi/chikwawa/dyeratu/church/holy-nativity-orthodox-church"
+      ]
+    },
+    {
+      "id": "mw-ax-migowi-three-hierarchs",
+      "name": "Three Holy Hierarchs Parish in Migowi",
+      "sources": [
+        "https://ierapostoles.gr/2026/03/ena-neo-pigadi-tis-adelfotitas-sto-malaoyi/",
+        "https://orthodox-world.org/en/i/27488/malawi/phalombe/phalombe/chapel/migowi-orthodox-community",
+        "https://www.maneb.edu.mw/images/content/2022_PSLCE_PASS_LIST/2022%20PSLCE%20PHALOMBE%20PASS-LIST.pdf#page=157"
+      ]
+    },
+    {
+      "id": "mw-ax-lilongwe-john-baptist",
+      "name": "Saint John the Baptist Parish in the Lilongwe Area",
+      "sources": [
+        "https://www.orthodoxianewsagency.gr/patriarxeia/patriarxio_aleksandrias/episkepsi-mitropoliti-lilongkoue-ston-ierapostoliko-syndesmo-agios-kosmas-o-aitolos/",
+        "https://ierapostolos.gr/2026/03/30/%CE%B1%CF%80%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CF%83%CE%BC%CF%8C%CF%82-%CE%B9%CE%B5%CF%81%CE%B1%CF%80%CE%BF%CF%83%CF%84%CE%BF%CE%BB%CE%B9%CE%BA%CE%BF%CF%8D-%CE%AD%CF%81%CE%B3%CE%BF%CF%85-2025/",
+        "https://www.ekklisiaonline.gr/nea/ierapostoliki-ekdilosi-sti-thessaloniki/"
+      ]
+    },
+    {
+      "id": "mw-ax-hermolaos",
+      "name": "Saint Hermolaos Church",
+      "sources": [
+        "https://ierapostoles.gr/2026/01/gia-ton-nao-toy-agioy-ermolaoy/"
+      ]
+    }
+  ],
   "candidates": [
+    {
+      "candidate_id": "mw-ax-lundu-unnamed-mission",
+      "parent": "ax-malawi",
+      "country": "MW",
+      "name": "Lundu mission activity",
+      "status": "hold for further exact evidence",
+      "reason": "Metropolitan Photios writes in July 2026 about a well and early missionary activity, while a general directory names a Lundu Parish. The official author does not identify a stable worship body or dedication.",
+      "sources": [
+        "https://ierapostoles.gr/2026/07/akomi-ena-pigadi-gia-ta-paidia-toy-malaoyi/",
+        "https://orthodox-world.org/en/c/128/malawi"
+      ]
+    },
+    {
+      "candidate_id": "mw-ax-luchenza-other-mary",
+      "parent": "ax-malawi",
+      "country": "MW",
+      "name": "Mary of Egypt in Luchenza and Namisasi",
+      "status": "publish the verified named body and hold unresolved premises or address details",
+      "reason": "The bishop identifies the Mary of Egypt Church at Luchenza. The Namisasi mission carries the same dedication in a map directory, but no governing source found ties or separates the two. No separate Namisasi row. The Moscow Saint Mary of Egypt at Lumbadzi is separately identified.",
+      "sources": [
+        "https://orthodoxtimes.com/twenty-baptisms-were-performed-at-the-diocese-of-malawi/",
+        "https://orthodox-world.org/en/c/128/malawi",
+        "https://exarchate-africa.ru/en/news/the-visit-of-the-patriarchal-exarch-of-africa-metropolitan-konstantin-to-malawi-has-begun/"
+      ]
+    },
+    {
+      "candidate_id": "mw-ax-dyeratu-parallel",
+      "parent": "ax-malawi",
+      "country": "MW",
+      "name": "Nativity of Christ and Saint Anthony in Dyeratu",
+      "status": "publish the verified named body and hold unresolved premises or address details",
+      "reason": "The 2024 bishop identifies the Chikwawa Nativity parish and current 2026 project records renew the same dedication. Its map entry gives Dyeratu, where the Moscow Exarchate separately identifies Saint Anthony. No source establishes shared premises or completion of the Alexandrian building.",
+      "sources": [
+        "https://orthodoxtimes.com/twenty-baptisms-were-performed-at-the-diocese-of-malawi/",
+        "https://ierapostolos.gr/2026/03/30/%CE%B1%CF%80%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CF%83%CE%BC%CF%8C%CF%82-%CE%B9%CE%B5%CF%81%CE%B1%CF%80%CE%BF%CF%83%CF%84%CE%BF%CE%BB%CE%B9%CE%BA%CE%BF%CF%8D-%CE%AD%CF%81%CE%B3%CE%BF%CF%85-2025/",
+        "https://exarchate-africa.ru/novosti/mitropolit-konstantin-peredal-gumanitarnuyu-pomoshh-nuzhdayushhimsya-na-prihode-prepodobnogo-antoniya-velikogo-v-malavi/"
+      ]
+    },
+    {
+      "candidate_id": "mw-ax-migowi-parallel",
+      "parent": "ax-malawi",
+      "country": "MW",
+      "name": "Three Hierarchs and John Climacus in Migowi",
+      "status": "publish the verified named body and hold unresolved premises or address details",
+      "reason": "Metropolitan Photios names Three Holy Hierarchs parish in Migowi. The Russian Exarchate identifies Saint John Climacus in Migovi. Migowi is the official civil spelling, and distinct names and authorities are published without claiming separate physical premises.",
+      "sources": [
+        "https://ierapostoles.gr/2026/03/ena-neo-pigadi-tis-adelfotitas-sto-malaoyi/",
+        "https://exarchate-africa.ru/novosti/patriarshij-ekzarh-afriki-posetil-s-gumanitarnoj-missiej-prihody-apostolov-petra-i-pavla-i-prepodobnogo-makariya-velikogo-v-malavi/",
+        "https://www.maneb.edu.mw/images/content/2022_PSLCE_PASS_LIST/2022%20PSLCE%20PHALOMBE%20PASS-LIST.pdf#page=157"
+      ]
+    },
+    {
+      "candidate_id": "mw-ax-hermolaos-location",
+      "parent": "ax-malawi",
+      "country": "MW",
+      "name": "Saint Hermolaos visitor location",
+      "status": "publish the verified named body and hold unresolved premises or address details",
+      "reason": "A January 2026 letter from the metropolitan identifies active worship, parish baptisms, and a church building requiring finishing. He says only it is near the Mozambique border. Country only is warranted.",
+      "sources": [
+        "https://ierapostoles.gr/2026/01/gia-ton-nao-toy-agioy-ermolaoy/"
+      ]
+    },
+    {
+      "candidate_id": "mw-ax-lilongwe-john-baptist-location",
+      "parent": "ax-malawi",
+      "country": "MW",
+      "name": "Saint John the Baptist local address",
+      "status": "publish the verified named body and hold unresolved premises or address details",
+      "reason": "Sources transmit the local place name in two Greek forms. No verified Latin spelling or exact service address was located, so geometry remains at Lilongwe area level.",
+      "sources": [
+        "https://www.orthodoxianewsagency.gr/patriarxeia/patriarxio_aleksandrias/episkepsi-mitropoliti-lilongkoue-ston-ierapostoliko-syndesmo-agios-kosmas-o-aitolos/",
+        "https://ierapostolos.gr/2026/03/30/%CE%B1%CF%80%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CF%83%CE%BC%CF%8C%CF%82-%CE%B9%CE%B5%CF%81%CE%B1%CF%80%CE%BF%CF%83%CF%84%CE%BF%CE%BB%CE%B9%CE%BA%CE%BF%CF%8D-%CE%AD%CF%81%CE%B3%CE%BF%CF%85-2025/"
+      ]
+    },
+    {
+      "candidate_id": "mw-ru-northern-deanery-contact",
+      "parent": "mw-ru-northern-deanery",
+      "country": "MW",
+      "name": "Northern Deanery role contact",
+      "status": "hold for further exact evidence",
+      "reason": "The current appointment names the northern dean, but the South African roster publishes that email explicitly as a Zimbabwe parish contact. No exact northern deanery contact was found in this review.",
+      "sources": [
+        "https://exarchate-africa.ru/novosti/mitropolit-konstantin-provel-onlajn-soveshhanie-s-novonaznachennymi-blagochinnymi-severnogo-i-yuzhnogo-czerkovnyh-okrugov-malavi/",
+        "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/"
+      ]
+    },
     {
       "candidate_id": "mw-ru-count-only-remainder",
       "parent": "ru-south-africa",
@@ -102,11 +312,12 @@
       "parent": "ax-malawi",
       "country": "MW",
       "name": "Current body-level roster of the Holy Diocese of Malawi",
-      "status": "hold subordinate rows until the Patriarchate or diocese publishes a current body-level roster",
-      "reason": "The current patriarchal register establishes the Holy Diocese of Malawi, its Blantyre see, and its postal address. It does not enumerate current parishes, monasteries, chapels, missions, or construction sites. The existing diocesan parent remains published, but no current subordinate identity is inferred from territorial responsibility or old continuity.",
+      "status": "publish individually verified subordinate bodies and hold unverified remainder",
+      "reason": "The Alexandrian Synod elevated Malawi to a metropolis and gave the hierarch the title of Lilongwe and Exarch of Malawi. The patriarchal register continues to publish the Blantyre postal address. Signed statements of the hierarch and named worship reports confirm the listed subordinate bodies. An exhaustive current body roster remains unavailable.",
       "sources": [
-        "https://www.patriarchateofalexandria.com/archdioceses/holy-diocese-of-malawi/?lang=en",
-        "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-malaoyi/"
+        "https://www.patriarchateofalexandria.com/1i-imera-tis-ierarchias-toy-patriarcheioy-alexandreias-anakoinothen/",
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-malaoyi/",
+        "https://imfth.gr/news_events/trisarhieratikos-esperinos-profitoy-moyseos-stin-tragana-lokridos"
       ]
     },
     {
@@ -126,8 +337,8 @@
       "parent": "ax-malawi",
       "country": "MW",
       "name": "Older Alexandrian church identities in Blantyre and Phalombe",
-      "status": "hold until current first-party body-level confirmation is available",
-      "reason": "An official 2011 report documents Saint George in Kamponje. An official 2020 report names Resurrection of the Lord in Bayani, Holy Trinity, and Saint Nektarios in Blantyre. A third-party 2024 ordination report renews Saint Nektarios and Resurrection and also names Saint Catherine and the Archangels in Phalombe. The current diocesan register supplies no subordinate roster, so these identities remain consolidated historical or third-party leads rather than assumed current rows.",
+      "status": "publish exact identities from the governing Church and signed episcopal reports",
+      "reason": "The patriarchal sources establish Saint George in Kamponje, Resurrection in Bayani, Holy Trinity, and Saint Nectarios in Blantyre. The ordinary's recent public records renew these identities, and diocesan ordination reporting documents Saint Catherine in Ndirande and the Holy Archangels in Phalombe. The verified body list records exact sources for each.",
       "sources": [
         "https://www.patriarchateofalexandria.com/his-beatitude-inaugurates-the-holy-church-of-st-george-in-kamponje-malawi/?lang=en",
         "https://www.patriarchateofalexandria.com/patriarch-theodoros-st-nektarios-is-the-pride-of-the-alexandrian-throne-and-of-all-orthodox-christians/?lang=en",
@@ -139,11 +350,12 @@
       "parent": "ax-malawi",
       "country": "MW",
       "name": "Saint Panteleimon church near the Malawi diocesan offices",
-      "status": "hold until a current first-party Church source publishes the body",
-      "reason": "A July 2025 missionary-fraternity report based on a meeting with the Bishop of Malawi calls Saint Panteleimon an existing church near the diocesan offices. The report is useful discovery evidence but is not the Patriarchate's or diocese's own body roster, so it does not satisfy the publication bar by itself. Its separate multipurpose-center construction project is not a church and is not treated as a worship body under construction.",
+      "status": "publish the chapel and hold the distinct multipurpose center",
+      "reason": "The bishop's signed 2021 report identifies the chapel, his 2024 report places it in Nyambadwe, and a July 2025 report from his mission partner confirms it near the diocesan offices. The adjacent multipurpose center is a separate administrative construction project.",
       "sources": [
         "https://orthodoxmission.org.gr/2025/07/meeting-with-bishop-photios-of-malawi/",
-        "https://www.patriarchateofalexandria.com/archdioceses/holy-diocese-of-malawi/?lang=en"
+        "https://orthodoxtimes.com/twenty-baptisms-were-performed-at-the-diocese-of-malawi/",
+        "https://orthodoxmission.org.gr/2021/07/%CE%BC%CE%B9%CE%B1-%CE%B5%CE%BA%CE%BA%CE%BB%CE%B7%CF%83%CE%AF%CE%B1-%CF%83%CE%B1%CE%BB%CF%80%CE%AC%CF%81%CE%B5%CE%B9/"
       ]
     },
     {
@@ -160,10 +372,11 @@
   "official_jurisdiction_audit": [
     {
       "jurisdiction": "Patriarchate of Alexandria",
-      "result": "The current patriarchal register confirms the Holy Diocese of Malawi, its Blantyre see, and its address. That parent is already published. The accessible current register does not provide a current subordinate-body roster. Older churches and a former cathedral construction project remain held for current first-party confirmation.",
+      "result": "The Holy Synod's decision of 7 October 2025 establishes the elevation to a metropolis and title of Lilongwe. The parent keeps its stable identity and separately sourced Blantyre postal address. Fourteen individually named worship bodies are verified. Identity, worship status and locality are recorded from specific sources.",
       "sources": [
-        "https://www.patriarchateofalexandria.com/archdioceses/holy-diocese-of-malawi/?lang=en",
-        "https://www.patriarchateofalexandria.com/archdioceses/?lang=en"
+        "https://www.patriarchateofalexandria.com/1i-imera-tis-ierarchias-toy-patriarcheioy-alexandreias-anakoinothen/",
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-malaoyi/",
+        "https://orthodoxtimes.com/twenty-baptisms-were-performed-at-the-diocese-of-malawi/"
       ]
     },
     {

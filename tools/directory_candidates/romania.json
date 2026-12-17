@@ -1223,5 +1223,67 @@
       "https://episcopiasalajului.ro/protopopiatul-simleu-silvaniei/",
       "https://episcopiasalajului.ro/protopopiatul-jibou/"
     ]
+  },
+  "suceava_deanery_offices_and_monastic_communities": {
+    "checked": "2026-12-16",
+    "scope": "Five official deanery offices and selected current Orthodox monasteries, worship buildings, and parishes in Suceava and Rădăuți",
+    "added": [
+      "ro-suceava-saint-john-new-monastery",
+      "ro-suceava-saint-george-cathedral",
+      "ro-suceava-putna-dormition-monastery",
+      "ro-suceava-voronet-george-monastery",
+      "ro-suceava-sucevita-resurrection-monastery",
+      "ro-suceava-moldovita-annunciation-monastery",
+      "ro-suceava-humor-monastery",
+      "ro-suceava-dragomirna-monastery",
+      "ro-suceava-probota-monastery",
+      "ro-suceava-slatina-monastery",
+      "ro-suceava-sihastria-putnei-monastery",
+      "ro-suceava-daniil-sihastrul-putna-monastery",
+      "ro-suceava-daniil-sihastrul-voronet-skete",
+      "ro-suceava-doroteia-transfiguration-monastery",
+      "ro-suceava-rarau-monastery",
+      "ro-suceava-sihastria-raraului-monastery",
+      "ro-suceava-sihastria-dragomirnei-monastery",
+      "ro-suceava-balinesti-monastery",
+      "ro-suceava-dorna-dimitrie-monastery",
+      "ro-suceava-dorna-arini-protection-monastery",
+      "ro-suceava-buciumeni-george-monastery",
+      "ro-suceava-milisauti-domneasca-monastery",
+      "ro-suceava-podu-cosnei-peter-paul-monastery",
+      "ro-suceava-siminicea-protection-monastery",
+      "ro-suceava-bogdanesti-elias-monastery",
+      "ro-suceava-catrinari-dormition-monastery",
+      "ro-suceava-marginea-nativity-monastery",
+      "ro-suceava-brosteni-george-monastery",
+      "ro-suceava-camarzani-monastery",
+      "ro-suceava-ciocanesti-ioan-iacob-monastery",
+      "ro-suceava-siret-onufrie-monastery",
+      "ro-suceava-capu-campului-trinity-monastery",
+      "ro-suceava-vadu-negrilesei-paisie-cleopa-monastery",
+      "ro-suceava-vicovu-de-jos-quick-to-hear-monastery",
+      "ro-suceava-poiana-negrii-annunciation-monastery",
+      "ro-suceava-dorna-candrenilor-elias",
+      "ro-suceava-humorului-dormition-parish",
+      "ro-suceava-itcani-archangels"
+    ],
+    "updated": [
+      "ro-suceava-deanery-suceava-i",
+      "ro-suceava-deanery-suceava-ii",
+      "ro-suceava-deanery-radauti",
+      "ro-suceava-deanery-falticeni",
+      "ro-suceava-deanery-campulung-moldovenesc"
+    ],
+    "sources": [
+      "https://www.arhiepiscopiasucevei.ro/manastirile-si-schiturile-din-arhiepiscopia-sucevei-si-radautilor-alaturi-de-copiii-care-vor-vedea-pentru-prima-data-marea/",
+      "https://www.arhiepiscopiasucevei.ro/manastirile-si-schiturile-din-arhiepiscopia-sucevei-si-radautilor-sprijin-esential-in-campania-dar-spre-inviere/",
+      "https://portalsuceava.ro/locuri/manastiri/"
+    ],
+    "notes": [
+      "The archdiocese's own 2026 reports establish current monastic authority and operations. A street number or role contact is included only when it could be matched to the same venue. The five deanery profile pages show current role telephones. Only the Suceava I mailbox was available as independently confirmed text in the archdiocese's signed notice.",
+      "The Orthodox community of Humor village and the separate historical monastery are distinct. The Daniil Sihastrul monastery near Putna and the similarly named skete near Voroneț are separate bodies identified by the archdiocese. The Rarău monastery and Sihăstria Rarăului also remain separate.",
+      "Suceava's present archdiocesan cathedral is the identifiable worship building in the Saint John the New monastery. It is separate from the recent cathedral construction elsewhere in the city. No construction-only structures were included.",
+      "The autumn 2026 diocesan itinerary calls the Saint Elijah community at Dorna Candrenilor a skete. Its spring building project is held as a separate venue. Other reported names such as Orata and Secrieși remain for further exact venue follow-up."
+    ]
   }
 }
