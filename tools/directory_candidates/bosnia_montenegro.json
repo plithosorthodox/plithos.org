@@ -9623,5 +9623,162 @@
         "evidence": "The Diocese identifies the domain in its 2014 official launch notice. It no longer resolves on either hostname."
       }
     ]
-  }
+  },
+  "dabar_foca_venues_and_visegrad_gorazde_municipalities": [
+    {
+      "v": 1,
+      "checked": "2026-12-16",
+      "checkout": "7ddcafc6",
+      "branch": "Foča Deanery and Vardište Monastery",
+      "verified": [
+        {
+          "id": "ba-sr-db-celebici-joachim-anna-skete",
+          "finding": "Diocesan report records metropolitan's consecration of the separate skete structure beside the parish church in 2024. Municipal broadcaster explicitly identifies it as a dependency of Vardište Monastery, and the April 2026 wire report confirms continuing residence and activity.",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest2853.html",
+            "https://radiofoca.com/vijest/53171/celebici-dobili-monasko-ognjiste-gdje-ce-vjernici-grijati-svoje-duse",
+            "https://www.srna.rs/sr/novost/1385874/nevino-stradali-mjestani-celebica-i-zavaita-nakon-osam-decenija-dobili-spomen-plocu"
+          ]
+        },
+        {
+          "id": "ba-sr-db-gornja-josanica-saints-cyril-and-methodius",
+          "finding": "Parish feast liturgies inside the church in 2025 and 2026 in direct diocesan notices, which identify the Foča dean and visiting or concelebrating clergy. The local reporting pins the hamlet to Hodžići. No exact subordinate parish appointment was established. Recurring memorial at neighboring landmark stays with the physical church record for now.",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3270.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3039.html",
+            "https://www.rtvbn.com/cirilica/4085409/bolne-33-godine-od-zlocina-nad-srbima-u-josanici-kod-foce"
+          ]
+        },
+        {
+          "id": "ba-sr-db-kozja-luka-great-martyr-marina",
+          "finding": "Official municipal broadcaster names the Miljevina parish and its parish priest and documents the first full festal liturgy and procession in the church on 30 July 2026. Earlier reporting covers the metropolitan blessing the foundations. Finishing works continued at the date of first liturgy. The parish parent is in the separately dispatched ba-dabar-kalinovik-miljevina-followup-ready.json packet.",
+          "sources": [
+            "https://radiofoca.com/vijest/55377/na-ognjenu-mariju-prva-slavska-radost-u-kozjoj-luci",
+            "https://katera.news/osvestani-temelji-crkve-svete-velikomucenice-marine",
+            "https://www.mitropolijadabrobosanska.org/miljevina.html"
+          ]
+        }
+      ],
+      "held": [
+        {
+          "candidate": "Brod na Drini Church of Saint John the Baptist",
+          "reason": "December 2026 source announces blessing of the land in the local park. No building or recurring worship at the new site established.",
+          "sources": [
+            "https://radiofoca.com/vijest/55760/u-brodu-na-drini-sutra-osvecenje-zemljista-za-gradnju-pravoslavne-crkve"
+          ]
+        }
+      ],
+      "contacts": {
+        "verified": [],
+        "reason": "The proper names of parish and monastic clergy are public, but the checked reports do not independently publish direct contact numbers or emails in those roles."
+      }
+    },
+    {
+      "v": 1,
+      "checked": "2026-12-16",
+      "branch": "Višegrad-Goražde Deanery, Metropolitanate of Dabar-Bosna",
+      "basis": "The official metropolitan roster explicitly names the parish bodies and assigns the indicated church buildings to each. The late-2026 Borike report independently verifies that Church Municipality by its statutory title. Existing local names and all previously established worship sources are retained unless an update supplies a more precise source.",
+      "verified": [
+        {
+          "id": "ba-sr-db-bijelo-brdo-church-municipality",
+          "seat": "Bijelo Brdo",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/bjelobrdo.html",
+            "https://www.mitropolijadabrobosanska.org/2023.html"
+          ],
+          "children": [
+            "ba-sr-db-bijelo-brdo-wooden-church-paraskeva",
+            "ba-sr-db-bijelo-brdo-saint-petka"
+          ]
+        },
+        {
+          "id": "ba-sr-db-strpci-church-municipality",
+          "seat": "Štrpci",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/strbci.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3291.html"
+          ],
+          "children": [
+            "ba-sr-db-strpci-nativity-theotokos",
+            "ba-sr-db-andjici-prophet-elijah"
+          ]
+        },
+        {
+          "id": "ba-sr-db-rudo-church-municipality",
+          "seat": "Rudo",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/rudo.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3298.html"
+          ],
+          "children": [
+            "ba-sr-db-rudo-peter-and-paul",
+            "ba-sr-db-pastan-brdo-saint-makarije",
+            "ba-sr-db-mioce-saint-nicholas-of-zhicha"
+          ]
+        },
+        {
+          "id": "ba-sr-db-gorazde-church-municipality",
+          "seat": "Goražde",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/gorazde.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3277.html"
+          ],
+          "children": [
+            "ba-sr-db-donja-sopotnica-saint-george"
+          ],
+          "comment": "Diocese uses the general name Goražde. The exact existing child church is in Donja Sopotnica, Novo Goražde. Do not infer a parish office address from either the venue or a commercial listing."
+        },
+        {
+          "id": "ba-sr-db-rogatica-church-municipality",
+          "seat": "Rogatica",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/rogatica.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3187.html"
+          ],
+          "children": [
+            "ba-sr-db-rogatica-holy-trinity",
+            "ba-sr-db-zakomo-saint-marina"
+          ]
+        },
+        {
+          "id": "ba-sr-db-borike-church-municipality",
+          "seat": "Borike",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/borike.html",
+            "https://www.mitropolijadabrobosanska.org/vijest3384.html"
+          ],
+          "children": [
+            "ba-sr-db-borike-peter-and-paul",
+            "ba-sr-db-brankovici-synaxis-serbian-saints",
+            "ba-sr-db-crkvine-borike-nativity-baptist"
+          ]
+        }
+      ],
+      "direct_website": {
+        "id": "ba-sr-db-crkvine-borike-nativity-baptist",
+        "url": "https://www.crkvine.com/",
+        "specific_location": "Church-run site identifies the glade between Rađevići and Babljak; it offers directions and a contact form.",
+        "sources": [
+          "https://www.crkvine.com/",
+          "https://www.crkvine.com/mapa.php",
+          "https://www.crkvine.com/kontakt.php"
+        ],
+        "contact_held": "One live site footer mobile number appears separated from the named original building committee chair and has no second published authority tying it to current church inquiries. The live venue website can be safely delivered without that number."
+      },
+      "held": [
+        {
+          "id": "ba-sr-db-sokolovici-rudo-new-martyrs-jasenovac",
+          "reason": "Abbot attendance does not establish the precise parish or monastic owner. The nearby page's metochion reference is for Božovići, not Sokolovići.",
+          "sources": [
+            "https://www.mitropolijadabrobosanska.org/vijest3335.html",
+            "https://www.mitropolijadabrobosanska.org/2022.html"
+          ]
+        },
+        {
+          "id": "ba-sr-db-mokronoge-saint-mary-magdalene",
+          "reason": "Geographic civil municipality is Rudo but the consecration article does not assign church administration to either Rudo or Štrpci. Retained deanery-level."
+        }
+      ]
+    }
+  ]
 }

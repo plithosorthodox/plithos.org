@@ -18618,5 +18618,56 @@
   },
   "ba-sr-db-trnovo-saint-george": {
     "parent": "ba-sr-db-trnovo-church-municipality"
+  },
+  "ba-sr-db-bijelo-brdo-wooden-church-paraskeva": {
+    "parent": "ba-sr-db-bijelo-brdo-church-municipality"
+  },
+  "ba-sr-db-bijelo-brdo-saint-petka": {
+    "parent": "ba-sr-db-bijelo-brdo-church-municipality"
+  },
+  "ba-sr-db-strpci-nativity-theotokos": {
+    "parent": "ba-sr-db-strpci-church-municipality"
+  },
+  "ba-sr-db-andjici-prophet-elijah": {
+    "parent": "ba-sr-db-strpci-church-municipality"
+  },
+  "ba-sr-db-rudo-peter-and-paul": {
+    "parent": "ba-sr-db-rudo-church-municipality"
+  },
+  "ba-sr-db-pastan-brdo-saint-makarije": {
+    "parent": "ba-sr-db-rudo-church-municipality"
+  },
+  "ba-sr-db-mioce-saint-nicholas-of-zhicha": {
+    "parent": "ba-sr-db-rudo-church-municipality"
+  },
+  "ba-sr-db-donja-sopotnica-saint-george": {
+    "parent": "ba-sr-db-gorazde-church-municipality"
+  },
+  "ba-sr-db-rogatica-holy-trinity": {
+    "parent": "ba-sr-db-rogatica-church-municipality"
+  },
+  "ba-sr-db-zakomo-saint-marina": {
+    "parent": "ba-sr-db-rogatica-church-municipality"
+  },
+  "ba-sr-db-borike-peter-and-paul": {
+    "parent": "ba-sr-db-borike-church-municipality"
+  },
+  "ba-sr-db-brankovici-synaxis-serbian-saints": {
+    "parent": "ba-sr-db-borike-church-municipality"
+  },
+  "ba-sr-db-crkvine-borike-nativity-baptist": {
+    "parent": "ba-sr-db-borike-church-municipality",
+    "address": [
+      "Crkvine, between Rađevići and Babljak",
+      "Rogatica",
+      "Bosnia and Herzegovina"
+    ],
+    "site": "https://www.crkvine.com/",
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/vijest3295.html",
+      "https://www.crkvine.com/",
+      "https://www.rogatica.ba/?p=23140"
+    ],
+    "checked": "2026-12-16"
   }
 }

@@ -746,5 +746,99 @@
       "The Patriarchate broadcaster places the Gabriel Chapel in Eternitatea Nou cemetery. The municipal address is Strada Viticulturii nr. 6A, alongside the deanery office at nr. 6.",
       "For the three deanery mobile numbers, the diocesan guide identifies each number as a public role contact and 2026 reporting confirms the same incumbent in the role. Leave rural rector numbers off until their current assignment is verified."
     ]
+  },
+  "tulcea_county_venues_chapels_and_seminary": {
+    "checked": "2026-12-16",
+    "status": "verified",
+    "released_ids": [
+      "ro-tulcea-tulcea-elijah",
+      "ro-tulcea-tulcea-constantine-helen",
+      "ro-tulcea-ceamurlia-de-jos-parascheva-george",
+      "ro-tulcea-tulcea-saint-menas",
+      "ro-tulcea-malcoci-parascheva",
+      "ro-tulcea-bestepe-demetrius",
+      "ro-tulcea-tulcea-entry-theotokos",
+      "ro-tulcea-jijila-trinity-chapel",
+      "ro-tulcea-jijila-demetrius",
+      "ro-tulcea-greci-holy-trinity",
+      "ro-tulcea-baia-protection",
+      "ro-tulcea-enisala-holy-trinity",
+      "ro-tulcea-isaccea-archangels",
+      "ro-tulcea-sabangia-archangels",
+      "ro-tulcea-parches-peter-paul",
+      "ro-tulcea-nicolae-balcescu-dormition",
+      "ro-tulcea-valea-teilor-archangels",
+      "ro-tulcea-traian-parascheva",
+      "ro-tulcea-izvoarele-demetrius",
+      "ro-tulcea-greci-haralambos",
+      "ro-tulcea-agighiol-archangels",
+      "ro-tulcea-telita-nativity-theotokos",
+      "ro-tulcea-topolog-demetrius",
+      "ro-tulcea-dunavatul-de-jos-nativity-theotokos",
+      "ro-tulcea-zebil-demetrius",
+      "ro-tulcea-greci-dormition",
+      "ro-tulcea-bratianu-nicholas",
+      "ro-tulcea-ciucurova-protection",
+      "ro-tulcea-valea-nucarilor-protection",
+      "ro-tulcea-fantana-mare-ascension",
+      "ro-tulcea-cerna-archangels",
+      "ro-tulcea-nifon-dormition",
+      "ro-tulcea-revarsarea-nicholas",
+      "ro-tulcea-niculitel-athanasius",
+      "ro-tulcea-tulcea-three-hierarchs",
+      "ro-tulcea-tulcea-transfiguration",
+      "ro-tulcea-carcaliu-archangels",
+      "ro-tulcea-baltenii-de-sus-john-baptist",
+      "ro-tulcea-isaccea-george",
+      "ro-tulcea-balabancea-peter-paul",
+      "ro-tulcea-periprava-twelve-apostles-skete",
+      "ro-tulcea-tulcea-hospital-luke-chapel",
+      "ro-tulcea-tulcea-nectarie-care-home-chapel",
+      "ro-tulcea-tulcea-garrison-nativity-chapel",
+      "ro-tulcea-tulcea-penitentiary-chapel",
+      "ro-tulcea-tulcea-john-cassian-seminary",
+      "ro-tulcea-tulcea-seminary-visarion-chapel",
+      "ro-tulcea-tulcea-grigorie-luminatorul",
+      "ro-tulcea-sulina-greek-nicholas",
+      "ro-tulcea-tulcea-ascension-eternitatea"
+    ],
+    "sources": [
+      "https://biblioteca-digitala.ro/reviste/indrumator-pastoral_tulcea/14_indrumator-pastoral_an-XIV_nr-14_2022.pdf#page=462",
+      "https://old.cjtulcea.ro/sites/cjtulcea/AnunturiPublice/SiteAssets/Lists/AnunturiDiverse/NewForm/RAPORT%20ANUAL%20culte%202024%20pt%20site%20cjt.pdf#page=1",
+      "https://assets.cjtulcea.ro/Publicari%20Diverse/Calendar%20integrat%20evenimente%20Jude%C8%9Bul%20Tulcea%202025.pdf#page=4",
+      "https://patriarhia.ro/wp-content/uploads/2026/09/2.-Lista-Seminariilor-si-Liceelor-Teologice-Ortodoxe-din-Patriarhia-Romana.pdf#page=2"
+    ],
+    "notes": [
+      "The 2022 diocesan roster establishes canonical attachment and dedication. The 2024 completed grant report and 2025 or 2026 records support continuing activity.",
+      "The 1867 Greek church in Sulina is the Romanian Orthodox Sulina II parish. It is separate from the Sulina I cathedral and the Roman Catholic church with the same dedication.",
+      "The seminary contact reaches the seminary office. The Visarion chapel is in the boarding house, whose exact entrance is not provided by the cited event report.",
+      "The county identifies the hospitals and care homes by public institutional address. The penitentiary and garrison are identified as host institutions, with no claim about public access.",
+      "A 2024 diocesan report documents a new incumbent at Balabancea. The 2022 rector number is therefore omitted, as are other older personal mobile numbers without current evidence.",
+      "Periprava Skete is separately supported by the Romanian Orthodox Diocese and the 2025 county events calendar. The 2026 Old Rite reconsecration in Periprava refers to a different church."
+    ],
+    "held": [
+      {
+        "name": "New Saints Peter and Paul Church, Crișan",
+        "reason": "The 2022 directory distinguishes the 1888 Archangels Church from the unfinished new church. In 2023 the bishop blessed its new dome crosses. An opening or current worship is still unverified.",
+        "sources": [
+          "https://ziarullumina.ro/actualitate-religioasa/stiri/lumina-sfanta-la-parohii-din-delta-dunarii-180000.html"
+        ]
+      },
+      {
+        "name": "Sabangia Saint Nicholas grant record",
+        "reason": "The diocesan inventory places the filial Saint Nicholas Church in Sarichioi. The grant register says Sabangia. Hold a second physical listing until the location is confirmed.",
+        "sources": [
+          "https://biblioteca-digitala.ro/reviste/indrumator-pastoral_tulcea/14_indrumator-pastoral_an-XIV_nr-14_2022.pdf#page=471",
+          "https://old.cjtulcea.ro/sites/cjtulcea/AnunturiPublice/SiteAssets/Lists/AnunturiDiverse/NewForm/RAPORT%20ANUAL%20culte%202024%20pt%20site%20cjt.pdf#page=3"
+        ]
+      },
+      {
+        "name": "Baia II new parish church",
+        "reason": "A construction grant does not establish that the building is in use.",
+        "sources": [
+          "https://old.cjtulcea.ro/sites/cjtulcea/AnunturiPublice/SiteAssets/Lists/AnunturiDiverse/NewForm/RAPORT%20ANUAL%20culte%202024%20pt%20site%20cjt.pdf#page=4"
+        ]
+      }
+    ]
   }
 }

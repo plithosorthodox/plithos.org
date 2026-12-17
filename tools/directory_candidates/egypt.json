@@ -1021,5 +1021,64 @@
       "Row 32 reads كنيسة سان سابا and ٦ - ٧ شارع البطريركية اليونانية - محطة الرمل - قسم العطارين. The indexed OCR transliteration differs slightly. The Bibliotheca Alexandrina street encyclopedia identifies Greek Patriarchate Street as the side street between Fouad Street and Istanbul Street, distinct from the parallel Saint Savvas Street. The current Alexandrian commission lists the patriarchal church and the internal chapel, and the monastery's website confirms same compound."
     ],
     "evidence_image": "tmp/eg-gazette-2019-march11-rows-31-32.png"
+  },
+  "upper_egypt_memphis_and_cyrene_followup": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "review": [
+      {
+        "candidate_id": "eg-ax-mit-ghamr-archangels",
+        "parent": "ax-memphis",
+        "country": "EG",
+        "name": "Historic Greek Orthodox Church of the Archangels in Mit Ghamr",
+        "status": "hold exact site and present authority",
+        "reason": "The 1937 diplomatic schedule and 2017 patriarchal-vicar interview identify historic Greek presence and Memphis territory. A 2025 published historical list calls the church Archangels. An architecture study locates a historic Greek Orthodox Michael church beside Banque Misr. The current Coptic eparchy announces worship at a Michael church in Mit Ghamr, but the records do not establish whether the two present-day venues are physically the same or confirm current Alexandrian worship.",
+        "sources": [
+          "https://mc.dlib.nyu.edu/files/books/aub_aco003764/aub_aco003764_hi.pdf#page=71",
+          "https://www.albawabhnews.com/2697656",
+          "https://www.orthodoxtimes.gr/peninta-okto-ellinikoi-naoi-pou-kosmoun-me-ti-leitourgia-tous-tin-aigyptiaki-epikrateia/",
+          "https://www.scribd.com/document/1018761147/العمارة-المسيحية-الباقية-في-محافظة-الدقهلية",
+          "https://www.youtube.com/channel/UCyq_VleCZqhb4iCkPKgTQbA"
+        ]
+      },
+      {
+        "candidate_id": "eg-ax-minya-al-qamh-saint-george",
+        "parent": "ax-memphis",
+        "country": "EG",
+        "name": "Former Greek Orthodox Church of Saint George in Minya al-Qamh",
+        "status": "exclude transferred venue",
+        "reason": "The receiving church's history documents acquisition from the Greek Orthodox community and rededication to the Virgin Mary and Saint Menas. It is distinct from the current Saint George congregation of the Coptic eparchy.",
+        "sources": [
+          "https://st-takla.org/Coptic-History/places/africa/egypt/zakazeek/saint-mary-and-st-min-church-minya-alqamh-history.html"
+        ]
+      },
+      {
+        "candidate_id": "eg-ax-marsa-matruh-saint-nicholas",
+        "parent": "ax-cyrene",
+        "country": "EG",
+        "name": "Former Greek Orthodox Church of Saint Nicholas in Marsa Matruh",
+        "status": "exclude transferred venue",
+        "reason": "The serving Coptic vicar identifies the exact 1925 former Greek Orthodox church on Zaher Galal Street, reports 1992 transfer, and gives the current joint Coptic dedication. The Archdiocese of Cyrene still officially covers Marsa Matruh Governorate. Its currently printed telephone numbers are shared patriarchal contacts and its published mailing address is already listed.",
+        "sources": [
+          "https://www.wataninet.com/2022/05/القمص-متى-زكريا-يفتح-قلبه-لـوطني-في-حو/",
+          "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-kyrinis/"
+        ]
+      },
+      {
+        "candidate_id": "eg-ax-upper-egypt-ptolemais-historic-sites",
+        "parent": "ax-ptolemais",
+        "country": "EG",
+        "name": "Historic Upper Egyptian Greek Orthodox worship locations",
+        "status": "hold for exact current congregations and access",
+        "reason": "Current patriarchal coverage names Luxor, Aswan, Assiut, Minya, Fayoum and Beni Suef. The 2024 synodal announcement identifies Minya as eparchial seat, already listed, and the online office uses the Alexandria patriarchal postal address. Historical sources identify the Luxor Saint Nicholas oratory, Aswan Saint Eleutherius, Assiut Saint Spyridon, Minya Saint John Baptist, Fayoum Holy Wisdom, Beni Suef Three Hierarchs, and Sohag Annunciation, without establishing current public services, addresses or direct contacts for each. Deirout's Greek mill grounds were transferred to Coptic ownership in 2002, and no extension of this result to the unidentified historic Saint Nicholas is warranted.",
+        "sources": [
+          "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-ptolemaidos/",
+          "https://tinostoday.gr/o-tiniakos-p-panteleimon-arathymos-neos-mitropolitis-ptolemaidos/",
+          "https://www.orthodoxtimes.gr/peninta-okto-ellinikoi-naoi-pou-kosmoun-me-ti-leitourgia-tous-tin-aigyptiaki-epikrateia/",
+          "https://mc.dlib.nyu.edu/files/books/aub_aco003764/aub_aco003764_hi.pdf#page=71",
+          "https://www.cairo24.com/1789698"
+        ]
+      }
+    ]
   }
 }

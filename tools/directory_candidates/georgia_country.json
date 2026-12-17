@@ -14,7 +14,7 @@
     "ge-nikortsminda": 6,
     "ge-khoni": 8,
     "ge-shemokmedi": 52,
-    "ge-vani": 14,
+    "ge-vani": 27,
     "ge-chiatura": 99,
     "ge-manglisi": 15,
     "ge-martqopi": 7,
@@ -4663,5 +4663,123 @@
       }
     ],
     "contacts": "No new independently verified venue-specific public role phone, email or own site in this increment."
-  }
+  },
+  "vani_baghdati_third_and_fourth": [
+    {
+      "v": 1,
+      "status": "verified-venue-candidates",
+      "checked": "2026-12-16",
+      "authority": "Georgian Orthodox Church, Eparchy of Vani and Baghdati",
+      "scope": "Vani and Baghdati follow-up after the initial fourteen published locations. Compared current source, eparchy and municipal records, consecration and celebration reports, and current clergy records.",
+      "released": [
+        "ge-vani-baghdati-saint-tamar-convent",
+        "ge-vani-kakaskhidi-berieti-prophet-elijah-monastery",
+        "ge-vani-mtisdziri-saint-gabriel",
+        "ge-vani-shuamta-theophany",
+        "ge-vani-tobanieri-pentecost",
+        "ge-vani-qumuri-saint-george",
+        "ge-vani-kveda-mukedi-archangels",
+        "ge-vani-shubani-saint-george"
+      ],
+      "notes": [
+        {
+          "place": "Baghdati Saint Tamar",
+          "note": "A March 2026 monastic ceremony independently confirms the working church at the bishop's residence. The municipality identifies the convent within the residence and the state archive names it separately from Saint George Cathedral. A historic street listing and local landline were not independently renewed."
+        },
+        {
+          "place": "Berieti",
+          "note": "Eparchy clergy material reports active monastic appointments in 2025 and 2026. The restored Prophet Elijah Church and monastery are one visitor site near Kakaskhidi. The old ruin label is superseded by the documented restoration."
+        },
+        {
+          "place": "Vani village venues",
+          "note": "Shuamta's 2024 rector and municipal legal document identify the modern Theophany church separate from the historic Saint George. Tobanieri's 2024 rector and the episcopal Pentecost Liturgy match the same church. Mtisdziri's dedicated rector celebrated a diocesan event there in 2025; Qumuri's post-rebuilding priest is recorded in 2023. Kveda Mukedi is identified separately from Zeda Mukedi Saint George by its current village profile and eparchy records."
+        },
+        {
+          "place": "Shubani",
+          "note": "The eparchial roster records a Saint George church in Baghdati Municipality, and the 2025 dated local clergy record describes its restoration. Exclude similarly named churches in Chokhatauri and other municipalities."
+        }
+      ],
+      "held": [
+        {
+          "place": "Tsablaraskhevi Holy Trinity complex",
+          "reason": "Founder, a Georgian archimandrite, names its completed structures and diocesan affiliation in a June 2025 local interview. Obtain dated service or consecration evidence before release; presume one site encompassing the several levels and basilica."
+        },
+        {
+          "place": "Dimi Saint Nino Convent",
+          "reason": "Dimi village and 2013 consecration are now documented. Check whether the municipal active community is the same 2013 site and whether a separate older Kveda Dimi chapel shares the grounds of the Archangels Church."
+        },
+        {
+          "place": "Vani, Eparchial convent",
+          "reason": "Old ecclesiastical catalogue names All Georgian Saints Monastery; a 2019 institution snapshot names a Dormition monastery. Search renewed proof of current community and its exact relationship with the published cathedral before release."
+        },
+        {
+          "place": "Tobanieri Saint John the Baptist chapel",
+          "reason": "A 2008 clerical reference identifies a chapel independent by name from Pentecost; the rector's 2026 obituary does not establish current venue use or location."
+        },
+        {
+          "place": "Vartsikhe military-base chapel",
+          "reason": "Military facility. No public access evidence."
+        }
+      ],
+      "contacts": "No new church-published direct role phone, email or own site confirmed. The already recorded office mobile stays attached to the Eparchy. Municipality school and representative numbers are separate institutional roles."
+    },
+    {
+      "v": 1,
+      "status": "verified-venue-candidates",
+      "checked": "2026-12-16",
+      "authority": "Georgian Orthodox Church, Eparchy of Vani and Baghdati",
+      "scope": "Fourth Vani and Baghdati increment. Current named public sites and a correction to an existing monastery's dedication. Municipality-level uniqueness checked against source, ge-vani previous packets, and the similarly named site in neighboring Chokhatauri.",
+      "released": [
+        "ge-vani-zenobani-saint-nicholas",
+        "ge-vani-rokhi-saint-nicholas",
+        "ge-vani-dzulukhi-saint-vakhtang",
+        "ge-vani-dimi-saint-nino-convent",
+        "ge-vani-dimi-ghotieti-anthim-iberian-monastery"
+      ],
+      "updated": [
+        "ge-vani-sairme-monastery"
+      ],
+      "notes": [
+        {
+          "place": "Zenobani Saint Nicholas",
+          "note": "The metropolitan's August 2024 appointment identifies Vani's Zenobani village explicitly. The National Academy and municipal law agree that this village belongs to the Salkhino administrative unit. It is separate from the church of the Saviour in the historic cemetery, Zenobani Saint George in Chokhatauri, and the named Saint Nicholas church in the separate village Zeindari in the 2006 roster."
+        },
+        {
+          "place": "Rokhi Saint Nicholas",
+          "note": "Appointed parish on episcopal roster and named venue of a 2022 memorial service. The current map is a locality corroboration. The historical Dormition and Archangels rows of the archival indexes are separate and not included."
+        },
+        {
+          "place": "Dzulukhi Holy King Vakhtang",
+          "note": "Distinct community church in the ecclesiastical inventory and independent travel profile. The latter gives the church location directly on the left bank of Dzulukhura. The old Melauri monument and historic Saint George sources are separate."
+        },
+        {
+          "place": "Dimi Saint Nino",
+          "note": "A consecration report identifies the exact village and distinction as monastery. The contemporary ecclesiastical register associates a 2026 priest with the role history. A separately accessible municipal copy read as static text describes the nuns and founder chronology. Its HTML includes suspicious injected script, so the tourism landing page is not linked. No claim is made about access through the founder's original property."
+        },
+        {
+          "place": "Ghotieti",
+          "note": "Named monastery from the ecclesiastical roster, independent pilgrimage in 2019, and later location evidence around Dimi. Avoid a duplicate Iveron church entry from the 2006 list until the relation between the two tracked dedications is established."
+        },
+        {
+          "place": "Sairme",
+          "note": "A 2026 ecclesiastical personnel entry and independent footage identify the existing monastery's dedication. The Dormition monastic church remains its already identified separate building. No new generic row."
+        }
+      ],
+      "held": [
+        {
+          "place": "Persati Saint Dimitri Kipiani",
+          "reason": "The earlier ecclesiastical roster calls it a convent; newer open mapping labels it a men's monastery, and the broadcaster confirms the dedication without an independently corroborated current community type. Do not assume the two divergent rank labels are interchangeable."
+        },
+        {
+          "place": "Zeindari Saint Nicholas",
+          "reason": "No independent current corroboration in distinct Zeindari village. The 2024 appointment in Zenobani does not corroborate Zeindari."
+        },
+        {
+          "place": "Tsablaraskhevi",
+          "reason": "Distinct completed venue and active cleric as founder are established, but current liturgical use or consecration remains unverified. Group the related structures at that site when confirmed."
+        }
+      ],
+      "contacts": "No newly verified public venue contact or own site."
+    }
+  ]
 }
