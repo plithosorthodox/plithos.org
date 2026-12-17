@@ -8,10 +8,10 @@
     "ax-pelusium": 4,
     "sinai": 15,
     "ru-north-africa": 6,
-    "new_subordinate_bodies": 57,
+    "new_subordinate_bodies": 59,
     "canonical_jurisdictions_represented": 3,
     "ax-leontopolis": 2,
-    "ax-ermoupolis": 3,
+    "ax-ermoupolis": 5,
     "sinai_overseas_metochia": 5,
     "ax-memphis": 4
   },
@@ -971,5 +971,55 @@
       "eg-ax-cairo-panteleimon-hospital": "The Greek Community confirms Holy Friday attendance at the on-site Saint Panteleimon church, and its central contact page explicitly gives the hospital's exact street entrance. The medical reception phones are not church contacts.",
       "eg-ax-alexandria-nicholas-womens-monastery": "The 7 December 2026 report explicitly calls the site monastery and confirms 5 and 6 December worship. Preserve existing name, parent and phone records. Street number withheld while academic and on-site evidence is checked."
     }
+  },
+  "eg_ax_alexandria_cairo_addresses_followup": {
+    "checked": "2026-12-16",
+    "notes": {
+      "eg-ax-alexandria-nicholas-womens-monastery": "This replaces the earlier address hold. Egyptian coverage of the 2020 reopening specifically places the Greek Saint Nicholas on its namesake Saint Nicholas Street in Ibrahimiya. The current Greek Community reports the monastery's feast on 5 and 6 December 2026. A historical Patriarchal article describes the former diocesan cathedral seat of Naucratis (2022), but the current October 2026 Patriarchate roster presents it directly under Alexandria, and no current reassignment was confirmed.",
+      "eg-ax-alexandria-john-forerunner-hospital": "The January 2026 article explicitly names the present hospital name and confirms the exact same historic chapel in the hospital courtyard. Egyptian Ministry of Health prints Abu Qir Street opposite the Faculty of Engineering. The old chapel was previously dedicated to the Holy Theodores; its furnishings were moved to the separate Patriarchal Mansion chapel, then the hospital chapel was renovated and reopened under Saint John. The hospital's phones are for medical staff. Keep current row name and role phone.",
+      "eg-ax-alexandria-holy-theodores-chapel": "The Patriarchal mansion gallery identifies the chapel and the community's Christmas schedule explicitly includes services. The precise building number is omitted because nearby cathedral and hotel listings share the same map-rendered number.",
+      "eg-ax-alexandria-mark-nectarios-chapel": "The hosted location shares the existing Saint Savvas Monastery address on Fouad Street. Current exact chapel status in Patriarchal Commissions and actual November liturgy in the monastery chapel are distinct from services at the main church.",
+      "eg-ax-cairo-unmercenaries": "Greek Community November 2026 proves recurring worship in Shubra. Its community historical report situates the church in the historic Greek compound, with the former school and adjacent current Patriarchal Orthodox Spiritual Center. Exact gate street was not verified. The center is already represented here as compound context; do not assume a separate worship site or automatic reparenting simply because Memphis clergy presided.",
+      "eg-ax-cairo-nicholas-arabic-retirement-home": "The current Patriarchal roster confirms the church and its role telephone. Romfea's 2017 report explicitly ties the Heliopolis church, the former Russian retirement home and the Alexandrian patriarch's transfer to the Arabic-speaking community. Egyptian Official Gazette No. 58 on 11 March 2023 p17 confirms the still-registered Greek Orthodox elder-care association at 12 Abu Simbel Street. Independent 2025 historians also identify the historic Saint Nicholas at this exact address: https://africajournal.ru/wp-content/uploads/2025/05/1-2025_Antoshin_The-Russian-Orthodox.pdf#page=13. Keep Alexandria affiliation and do not create a duplicate ROCOR or Moscow row.",
+      "eg-ax-old-cairo-dormition-monastery-cemetery": "The Patriarchate confirms this church within the Greek Orthodox cemetery of Saint George Monastery, and Egyptian press independently reports the exact church hosting memorial worship. This is the same public cemetery entrance named for the separate Saint Catherine chapel.",
+      "eg-ax-sidi-bishr-paraskevi": "The current Patriarchal source confirms Friday Bible study and the distinct Sidi Bishr location, and its feast report confirms worship. The independent Orthodox World aggregate map pin duplicates Saint Alexander Nevsky exactly, so cannot establish a venue entrance.",
+      "eg-ax-aboukir-unmercenaries": "First-party worship sources in the recently published row all place the skete in Aboukir. No narrower street address identified."
+    },
+    "held": {
+      "Archangels address": "Compound level retained because published directional pin targets the school portion and separate doors are present.",
+      "Saint Joseph of Arimathea cemetery": "The official roster establishes the separate Arabic-speaking cemetery but gives no neighborhood. Orthodox World calls it Montaza, without an independent precise public map match. The Greek community's Shatby cemetery information may describe a wholly different property. Keep hold on location.",
+      "Saints George and Nectarios Patriarchal Mansion chapel": "Separate from Holy Theodores and the dual-dedication Saint Savvas chapel. Official gallery and November 2024 memorial substantiate its existence and worship, but no regular public access or recent recurring schedule verified. Review-only. https://www.patriarchateofalexandria.com/media/patriarxiko-megaro/ ; https://www.patriarchateofalexandria.com/epimnimosyni-deisi-toy-mak-patriarchi-alexandreias-gia-ton-aoidimo-vardi-vardinogianni/",
+      "Prophet Elijah Alexandria": "Greek Community transfer to Coptic followed by limited annual Greek feast permission in 2018. No contemporary recurring Greek service verified. https://www.romfea.gr/patriarxeia-ts/patriarxeio-alexandreias/22946-eorti-tou-profitou-iliou-tou-thesbitou-sto-patriarxeio-alejandreias",
+      "Saint Alexander Nevsky Alexandria": "Historical Russian parish at 32 Saad Zaghloul, but current Romanian/Greek/Moscow site affiliation and worship not borne out by first-party source. Independent listing map pin duplicates Saint Paraskevi exactly. 1961 closure applied to a distinct breakaway Russian rental chapel, not automatically to this parish. Preserve as historical research only. https://www.ippo.ru/ipporu/article/russkaya-pravoslavnaya-cerkov-v-egipte-vv-belyakov-201748"
+    }
+  },
+  "eg_alexandria_arabic_community_addresses": {
+    "checked": "2026-12-16",
+    "notes": {
+      "eg-ax-alexandria-dormition-arabic-community": "Official Alexandria source names parish and role contact. MECC independently reports a Patriarchal Divine Liturgy at the Arabic Orthodox church and corroborates the priest's title and name. Marefa quotes the former Patriarchate Arabic site and gives the exact 17 El Qaed Gohar address, priest and construction/dedication dates that agree with modern first-party Alexandria. The other exact house-number local source includes a historical conflation with the separate Melkite cathedral, so cite the correctly matched text instead. A 2025 Al Masry al-Youm account explicitly distinguishes the two congregations in the governor's Christmas visits (https://www.almasryalyoum.com/news/details/4160154). Retain the Alexandria parish's own current church classification rather than reclassifying as the nearby Catholic cathedral. Local Arabic title from MECC is كنيسة سيدة النياح. The exact official Greek article also records this congregation's worship: https://www.patriarchateofalexandria.com/31341/.",
+      "eg-ax-alexandria-joseph-arimathea-cemetery": "Exact Arabic research about the founder identifies the Orthodox Arabic-speaking Shatby cemetery and its Saint Joseph of Arimathea church together, resolving the district-level address. The Orthodox World card's uncorroborated Montaza pin conflicts with the research, and the official Alexandrian roster identifies the exact worship venue. The church is distinct from the Holy Dormition inside the local Greek community cemetery and from the Melkite Catholic Saint Joseph in Fleming."
+    }
+  },
+  "eg_ax_ermoupolis_two_surviving_churches": {
+    "checked": "2026-12-16",
+    "source": "https://josephzeitoun.com/%D9%86%D8%A8%D8%B0%D8%A9-%D8%B9%D9%86-%D8%A5%D8%A8%D8%B1%D8%B4%D9%8A%D8%A9-%D8%A5%D8%B1%D9%85%D9%88%D8%A8%D9%88%D9%84%D9%8A%D8%B3-%D9%88%D8%AA%D9%88%D8%A7%D8%A8%D8%B9%D9%87%D8%A7-%D8%A8%D8%B7/",
+    "status": "Two named extant Eastern Orthodox venues in the sitting metropolitan's 2024 surviving-church roster. Hold any schedule, hours or direct contacts until a congregation or a responsible body makes them public.",
+    "notes": {
+      "eg-ax-tanta-greek-cemetery-dormition": "The sitting bishop specifically lists this among the surviving Orthodox churches in the diocese, distinct from the city parish of the Presentation and the Arabic Orthodox cemetery church of Saint Nicholas. The Greek Community of Cairo separately confirms it continues to maintain the Tanta Greek cemetery. Its past accommodation of Coptic burials in part of the cemetery does not constitute a church transfer. No street number or exact current public schedule was verified.",
+      "eg-ax-kafr-el-zayat-george": "The sitting bishop lists it among only the surviving venues and names the Greek Community of Cairo, independently corroborated by the historic treaty inventory documenting a Greek community church and school in Kafr El Zayat. A recent general Greek church survey also names the dedication but includes transferred and unbuilt venues elsewhere, so the current bishop's published statement is decisive. A similarly named separate Coptic St George stands on Urabi Street and actively has Coptic clergy. Do not copy the Coptic venue's address or contacts. https://st-takla.org/Coptic-History/places/africa/egypt/tanta/saint-george-church-kafr-el-zayat.html"
+    },
+    "excluded": [
+      "El Mahalla El-Kubra Saint George, Shibin El-Kom Saint Spyridon, Damanhur Saints Constantine and Helen and Benha Saint Nicholas belong to the historical overview, whose separate currently surviving list excludes them and says the other Greek properties were sold to other churches.",
+      "Rosetta Dormition is a distinct historical dispute. The 2025 Egyptian high-court record quotes the sale by the Greek Patriarch in 1990 and years of abandonment. No current Eastern Orthodox public worship proved. https://ahmedazimelgamel.blogspot.com/2025/07/31-40-1-6-2025.html"
+    ]
+  },
+  "eg_2019_gazette_alexandria_addresses": {
+    "checked": "2026-12-16",
+    "source": "https://www.elwatannews.com/data/iframe/pdf/20890146281552486563.pdf#page=8",
+    "notes": [
+      "Egyptian Official Gazette No. 10 bis C, 11 March 2019, printed page 8 rows 31 and 32. The visually inspected scan labels both الروم الأرثوذكس. Row 31 reads كنيسة سيدة النياح and ١٧ - ١٩ شارع القائد جوهر - اللبان. OCR misreads the dedication. This expands the exact entrance number 17 to its legal 17-19 compound address and supplants the informal source.",
+      "Row 32 reads كنيسة سان سابا and ٦ - ٧ شارع البطريركية اليونانية - محطة الرمل - قسم العطارين. The indexed OCR transliteration differs slightly. The Bibliotheca Alexandrina street encyclopedia identifies Greek Patriarchate Street as the side street between Fouad Street and Istanbul Street, distinct from the parallel Saint Savvas Street. The current Alexandrian commission lists the patriarchal church and the internal chapel, and the monastery's website confirms same compound."
+    ],
+    "evidence_image": "tmp/eg-gazette-2019-march11-rows-31-32.png"
   }
 }

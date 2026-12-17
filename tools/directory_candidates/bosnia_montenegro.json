@@ -10,14 +10,14 @@
     "sr-banja-luka": 341,
     "sr-bihac-petrovac": 207,
     "sr-budimlja-niksic": 111,
-    "sr-dabar-bosna": 153,
+    "sr-dabar-bosna": 162,
     "sr-milesevo": 26,
     "sr-montenegro-littoral": 202,
     "sr-zahumlje-herzegovina": 263,
     "sr-zvornik-tuzla": 627,
-    "BA": 1587,
+    "BA": 1596,
     "ME": 346,
-    "total": 1933,
+    "total": 1942,
     "sr-bosnia-military-chaplaincy": 3
   },
   "candidates": [
@@ -9420,6 +9420,207 @@
           "https://radiotrebinje.com/vijest/obnovljena-spomen-kapela-pandurica/"
         ],
         "note": "Municipal plan confirms the exact locality and radio confirms restored standing memorial structure. Recurring Orthodox worship or specific canonical chapel oversight remain unverified."
+      }
+    ]
+  },
+  "ba_dabar_kalinovik_miljevina_followup": {
+    "checked": "2026-12-16",
+    "country": "BA",
+    "scope": "Kalinovik and Miljevina church bodies and adjacent confirmed worship venues across the Dabar-Bosna and Zahumlje-Herzegovina boundary.",
+    "findings": [
+      {
+        "id": "ba-sr-db-kalinovik-church-municipality",
+        "note": "The Metropolis titles the governing body Kalinovik Church Community and in 2025 specifically identifies the appointed parish priest. Its principal church belongs under this body."
+      },
+      {
+        "id": "ba-sr-db-miljevina-church-municipality",
+        "note": "The Metropolis gives the formal Miljevina Church Community and lists both its principal church and Osija. This group belongs to the Foča Deanery."
+      },
+      {
+        "id": "ba-sr-db-church-osija-holy-trinity",
+        "note": "The Metropolis parish roster, report of recurring services, and a recent official regional tourism listing corroborate the exact church. Civil municipality is Kalinovik, whereas the ecclesiastical parent is Miljevina Parish in the Metropolitanate of Dabar-Bosna. The name follows the Metropolis's nominative form Osija."
+      },
+      {
+        "id": "ba-sr-db-church-romani-saint-nicholas",
+        "note": "The Metropolitanate of Dabar-Bosna records the exact construction and May 2026 consecration, at which the Foča Deanery's archpriest served. The currently serving numbered or territorial parish is not explicitly specified for this venue, so the Foča Deanery is its parent."
+      },
+      {
+        "id": "ba-sr-db-miljevina-prophet-elijah",
+        "note": "The church sits on Budanj above Miljevina in Foča municipality, as identified by the regional public broadcaster. The Dabar-Bosna parish page identifies its church community; an April 2026 parish worship notice confirms current use."
+      },
+      {
+        "id": "ba-sr-zah-church-obalj-ascension",
+        "note": "The Eparchy and public broadcaster establish Dimitrije's September 2026 liturgy at the previously listed exact Ascension church in Obalj. The Eparchy article sometimes names the Ulog church community in its prose, but the headline and contemporary reports put the service physically in Obalj. This strengthens the existing Ulog parent link."
+      }
+    ],
+    "contact_note": "No independent currently published public phone or email for these additional church bodies was established. Pavel Maksimović is identified as Dabar-Bosna Kalinovik parish priest in 2025 and as a host priest of the 2026 Obalj service, but this cross-diocesan participation does not establish a Ulog pastoral reassignment or contact.",
+    "held": [
+      {
+        "place": "Zelengora",
+        "name": "Prophet Elijah Church",
+        "source": "https://spc.rs/sr/news/16921.nice-crkva-svetog-proroka-ilije-na-zelengori.html",
+        "note": "The Serbian Orthodox Church confirms land consecration and a cross at the future sanctuary. Completed venue or recurring worship is unverified."
+      },
+      {
+        "place": "Gvozno, Kalinovik",
+        "name": "Historic church foundations",
+        "source": "https://www.mitropolijadabrobosanska.org/2020.html",
+        "note": "The Metropolitanate describes archaeological remains. No active church or recurrent service established."
+      },
+      {
+        "place": "Obalj, Kalinovik",
+        "name": "Ulog Church Community memorial",
+        "source": "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-oblju/",
+        "note": "A single consecration of a new memorial adjacent to the existing church followed the church liturgy. No separate recurring worship site established."
+      }
+    ]
+  },
+  "ba_dabar_foca_municipalities": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "checkout": "7ddcafc6",
+    "body": "Foča Deanery, Metropolitanate of Dabar-Bosna",
+    "method": "Direct diocesan roster pages distinguish local church municipalities from their physical places of worship. The intermediate rows reproduce diocesan organization; broad municipal seats do not imply a separate office venue.",
+    "ready": [
+      {
+        "id": "ba-sr-db-foca-church-municipality",
+        "sources": [
+          "https://www.mitropolijadabrobosanska.org/foca.html",
+          "https://www.mitropolijadabrobosanska.org/hramovi.html",
+          "https://www.mitropolijadabrobosanska.org/vijest3243.html"
+        ],
+        "reparented": [
+          "ba-sr-db-foca-saint-sava-cathedral",
+          "ba-sr-db-foca-saint-nicholas"
+        ]
+      },
+      {
+        "id": "ba-sr-db-tetim-celebici-church-municipality",
+        "sources": [
+          "https://www.mitropolijadabrobosanska.org/celebici.html",
+          "https://www.mitropolijadabrobosanska.org/hramovi.html"
+        ],
+        "reparented": [
+          "ba-sr-db-celebici-foca-dormition-theotokos",
+          "ba-sr-db-rijeka-celebicka-saint-nicholas"
+        ]
+      },
+      {
+        "id": "ba-sr-db-tjentiste-church-municipality",
+        "sources": [
+          "https://www.mitropolijadabrobosanska.org/ludje.html",
+          "https://www.mitropolijadabrobosanska.org/hramovi.html"
+        ],
+        "reparented": [
+          "ba-sr-db-luce-dormition-theotokos"
+        ]
+      },
+      {
+        "id": "ba-sr-db-jabuka-ustikolina-church-municipality",
+        "sources": [
+          "https://www.mitropolijadabrobosanska.org/ustikolina.html",
+          "https://www.mitropolijadabrobosanska.org/hramovi.html",
+          "https://www.mitropolijadabrobosanska.org/vijest3281.html"
+        ],
+        "reparented": [
+          "ba-sr-db-ustikolina-descent-holy-spirit",
+          "ba-sr-db-jabuka-foca-transfiguration"
+        ]
+      },
+      {
+        "id": "ba-sr-db-trnovo-church-municipality",
+        "sources": [
+          "https://www.mitropolijadabrobosanska.org/trnovo.html",
+          "https://www.mitropolijadabrobosanska.org/hramovi.html",
+          "https://www.mitropolijadabrobosanska.org/vijest3299.html"
+        ],
+        "reparented": [
+          "ba-sr-db-trnovo-saint-george"
+        ]
+      }
+    ],
+    "contact_result": "The checked diocesan roster and named recent notices did not publish independently assignable public phone or email contacts for these municipalities. No contact changes included.",
+    "held": [
+      {
+        "id": "ba-sr-db-okolista-constantine-and-helen",
+        "reason": "Foča venue roster lists Okolišta church, while Trnovo parish territory also includes an Okolišta. Do not assume these are the same civil locality or that territorial inclusion establishes canonical ownership of the church.",
+        "sources": [
+          "https://www.mitropolijadabrobosanska.org/foca.html",
+          "https://www.mitropolijadabrobosanska.org/trnovo.html",
+          "https://www.mitropolijadabrobosanska.org/2020.html"
+        ]
+      },
+      {
+        "id": "ba-sr-db-velecevo-seminary-church",
+        "reason": "Foča roster lists the church as a seminary church. Retain the existing parent until the institutional ownership relation can be modeled with confidence.",
+        "sources": [
+          "https://www.mitropolijadabrobosanska.org/foca.html"
+        ]
+      }
+    ]
+  },
+  "ba_zahumlje_cross_shard_identity_followup": {
+    "v": 1,
+    "country": "BA",
+    "checked": "2026-12-16",
+    "scope": "Cross-shard directory identity and exact role follow-up in Bosnia and Herzegovina",
+    "records": [
+      {
+        "keep": "ba-sr-military-bileca-saint-basil-ostrog",
+        "duplicate": "ba-sr-zah-church-bileca-barracks-saint-basil",
+        "evidence": "These are the same Saint Basil church at Kasarna Bilećki borci. The existing row sits within the dedicated military chaplaincy. Merge the address and chaplain contact into the retained row.",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-kasarni-bilecki-borci/",
+          "https://os.mod.gov.ba/o-oruzanim-snagama-bih/tradicija/3-pjesadijski-puk-os-bih/vijesti/default.aspx?id=67807&langTag=hr-HR",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      },
+      {
+        "keep": "ba-sr-zah-church-donje-vrbno-john-baptist",
+        "duplicate": "ba-sr-zah-church-donje-vrbno-saint-john-baptist",
+        "evidence": "Identical names, location, denomination, parish parent and public contacts. The stronger exact direct archived sources can replace the unstable church archive link.",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=60608.html",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=22267.html",
+          "https://trebinje.rs.ba/wp-content/uploads/2022/09/PPG-Trebinje_PLAN-JUL-2022_text_final-1.pdf#page=51"
+        ]
+      },
+      {
+        "same_label_distinct_entities": [
+          "ba-sr-zah-celebici-nativity-of-theotokos",
+          "ba-sr-db-celebici-foca-dormition-theotokos"
+        ],
+        "evidence": "Separate physical churches sharing the same dedication and settlement spelling, in Konjic and Foča respectively."
+      },
+      {
+        "id": "ba-sr-zah-konjic-saint-basil-the-great",
+        "evidence": "In its account of the 2018 archiepiscopal consecration, the parish calls its Konjic Saint Basil the Great venue its cathedral, as distinguished from the separate named city cemetery chapel.",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=72134.html",
+          "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-konjicu/",
+          "https://welcometokonjic.ba/crkva-svetog-vasilija/"
+        ]
+      }
+    ],
+    "held": [
+      {
+        "place": "Dračevo, Popovo Polje, Trebinje",
+        "name": "Nativity of the Theotokos Church",
+        "sources": [
+          "https://kons.gov.ba/publication/read/nacionalni-spomenici-lista?lang=sr",
+          "https://trebinje.rs.ba/wp-content/uploads/2022/09/PPG-Trebinje_PLAN-JUL-2022_text_final-1.pdf#page=51",
+          "https://bih-ru.com/cerkov-dracevo/"
+        ],
+        "evidence": "Actual standing and geographically distinct church, unrelated to the Dračevo near Čapljina cemetery worship site. Recent parish use or administrative assignment has not been established from a church source."
+      },
+      {
+        "place": "Mostar",
+        "name": "Past Mostar Church Municipality website",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@m=201406&paged=3.html",
+          "https://www.saborna-crkva-mostar.com/"
+        ],
+        "evidence": "The Diocese identifies the domain in its 2014 official launch notice. It no longer resolves on either hostname."
       }
     ]
   }

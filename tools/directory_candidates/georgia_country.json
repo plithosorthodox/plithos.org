@@ -7,13 +7,13 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 853,
+    "total": 869,
     "contacts": 9,
     "ge-zugdidi": 50,
     "ge-poti": 13,
     "ge-nikortsminda": 6,
     "ge-khoni": 8,
-    "ge-shemokmedi": 36,
+    "ge-shemokmedi": 52,
     "ge-vani": 14,
     "ge-chiatura": 99,
     "ge-manglisi": 15,
@@ -4535,5 +4535,133 @@
       }
     ],
     "contact": "No new public phone, email or active own site yet verified for these exact venues."
+  },
+  "ge_shemokmedi_guria_second_followup": {
+    "v": 1,
+    "status": "verified-venue-candidates",
+    "checked": "2026-12-16",
+    "authority": "Georgian Orthodox Church, Eparchy of Shemokmedi",
+    "scope": "Second Guria increment, comparing Ozurgeti, Lanchkhuti and Chokhatauri published rows and the first research increment with church and municipal records.",
+    "released": [
+      "ge-shemokmedi-askana-ascension",
+      "ge-shemokmedi-nagomari-saint-marina",
+      "ge-shemokmedi-kvemo-natanebi-saint-panteleimon",
+      "ge-shemokmedi-supsa-all-saints",
+      "ge-shemokmedi-zemo-partskhma-annunciation",
+      "ge-shemokmedi-mamulari-transfiguration",
+      "ge-shemokmedi-mziana-saint-george",
+      "ge-shemokmedi-bakhvi-saint-nino",
+      "ge-shemokmedi-lanchkhuti-saint-panteleimon",
+      "ge-shemokmedi-chqonagora-saint-george"
+    ],
+    "method": "Check canonical affiliation against the Patriarchate's named active roster or dated diocesan appointment and consecration records, and corroborate village and dedication independently. Use place names in the source when precise streets and buildings are absent.",
+    "location_notes": [
+      {
+        "id": "ge-shemokmedi-kvemo-natanebi-saint-panteleimon",
+        "note": "The profile body identifies the Panteleimon Church in the village centre. Its general facilities list separately names Saint Marina, which is not evidence for a second canonical listing."
+      },
+      {
+        "id": "ge-shemokmedi-bakhvi-saint-nino",
+        "note": "Municipal profile and 2025 clergy inventory identify Saint Nino. The existing entry is a separate Saint Gabriel the Confessor church in Okroskedi. Profile gives the broader Bakhvi location; precise sub-village is unassigned."
+      },
+      {
+        "id": "ge-shemokmedi-lanchkhuti-saint-panteleimon",
+        "note": "The named active Patriarchate roster plus the church roster with clergy through 2026 support distinct listing alongside the Iveron Cathedral and Saint John the Baptist. A priest was appointed to another church in May 2026. No current public street, service schedule, own site or direct contact are verified. The unrelated medical facilities address stays out."
+      },
+      {
+        "id": "ge-shemokmedi-chqonagora-saint-george",
+        "note": "The 2025 local account explicitly identifies this completed and consecrated church in the village with its own public visitor setting and first Liturgy. It names the Jikheti Monastery as the abbot's other assignment."
+      },
+      {
+        "id": "ge-shemokmedi-mziana-saint-george",
+        "note": "The official active list and university inventory both identify a Saint George church. The municipality places Mziana village in the Askana administrative entity, separately from Mtispiri. The existing Transfiguration Convent remains a separate dedication."
+      },
+      {
+        "id": "ge-shemokmedi-buknari-nativity-theotokos",
+        "note": "Branch comparison matched the existing Buknari church by site and dedication. The municipal locale is an address-only enrichment."
+      },
+      {
+        "id": "ge-shemokmedi-khevi-st-nicholas",
+        "note": "Branch comparison matched the existing Khevi church by site and dedication under the st-nicholas suffix. The municipal locale is an address-only enrichment."
+      }
+    ],
+    "held": [
+      {
+        "venue": "Askana old Saint George",
+        "reason": "Historic or archaeological evidence is insufficient to establish regular worship. The municipality identifies Ascension as the separate current venue."
+      },
+      {
+        "venue": "Jumati Annunciation and Meeting of the Lord churches",
+        "reason": "The evidence locates the additional buildings inside the published Archangels Monastery grounds. No separate public worship venue or address was verified."
+      },
+      {
+        "venue": "Jikheti John the Baptist and Saint George",
+        "reason": "Check whether these are within the existing monastery grounds before publishing any separate record. The consecrated village church in Chqonagora has independent evidence."
+      },
+      {
+        "venue": "Meria Mother of God",
+        "reason": "The old active roster lacks precise dedication and recent worship evidence. The similarly named historical churches in other regions are unrelated."
+      },
+      {
+        "venue": "Melekeduri Saint Nino",
+        "reason": "Appointment in 2014 is confirmed and a 2023 clergy entry survives, but the exact current worship venue and appointment need independent confirmation."
+      },
+      {
+        "venue": "Grigoleti, Old Orthodox Dormition",
+        "reason": "The established Grigoleti Saint Gregory Orthodox Monastery has its own already listed canonical venue. The separately documented Old Orthodox community's source provides no current recognized jurisdictional affiliation for directory purposes."
+      }
+    ],
+    "contacts": "No new venue-specific role phone, email or own website met the source threshold in this set. The two Patriarchate office phone numbers are already recorded against the Eparchy.",
+    "updated": [
+      "ge-shemokmedi-buknari-nativity-theotokos",
+      "ge-shemokmedi-khevi-st-nicholas"
+    ]
+  },
+  "ge_shemokmedi_guria_third_followup": {
+    "v": 1,
+    "status": "verified-venue-candidates",
+    "checked": "2026-12-16",
+    "authority": "Georgian Orthodox Church, Eparchy of Shemokmedi",
+    "scope": "Third Guria increment. New named sites in Atsana and two separate villages of Khidistavi administrative unit, Chokhatauri. Cross-checked against the 26 original rows, previous packets and the current source.",
+    "released": [
+      "ge-shemokmedi-zenobani-saint-george",
+      "ge-shemokmedi-metsieti-saint-george",
+      "ge-shemokmedi-atsana-okona-ascension",
+      "ge-shemokmedi-atsana-sioni-dormition",
+      "ge-shemokmedi-atsana-kvichidze-saint-marina",
+      "ge-shemokmedi-atsana-saint-spyridon"
+    ],
+    "updated": [
+      "ge-shemokmedi-atsana-st-nino-monastery"
+    ],
+    "locations": [
+      {
+        "venue": "Atsana churches",
+        "note": "A 2025/26 Shemokmedi priest roster identifies the abbot of the existing Saint Nino Monastery as rector of four other churches. The Christmas account independently places Ascension and Dormition in separate districts and records Liturgy, and the municipal press identifies Saint Marina's separate consecrated church and district. The current office entry names Saint Spyridon with a village but no independent street or neighborhood. No phone or uncertain schedule is carried."
+      },
+      {
+        "venue": "Zenobani and Metsieti",
+        "note": "The municipal identity plan distinguishes both villages in the Khidistavi administrative unit. Contemporary news reports Zenobani's church opening in 2017 after Metropolitan Ioseb's blessing. Metsieti's rector record separately documents Metropolitan Ioseb's 2025 consecration and current appointment. Do not insert a generic third Khidistavi Saint George row from the municipal development table before resolving its exact venue."
+      }
+    ],
+    "held": [
+      {
+        "venue": "Dablatsikhe, Ianeuli, Tsipnari, and Chometi Saint George churches",
+        "reason": "Municipal 2024 to 2027 document reports each dedication. Secondary sources largely repeat historic inventories. Seek actual contemporary worship, clerical appointments, or clearly active church roster before release."
+      },
+      {
+        "venue": "Saqvavistqe Saint Barbara, Vaziani Crucifixion, Jvartskma Exaltation",
+        "reason": "Municipal plan lists named churches. Active liturgical use and the canonical public sites have no independent current corroboration yet."
+      },
+      {
+        "venue": "Aketi Saint George and Saviour",
+        "reason": "Municipal report and state tourism confirm two separate church landmarks. The Patriarchate list names Aketi without a dedication, so it cannot determine which holds current services. Preserve the lead pending independent worship or appointment evidence."
+      },
+      {
+        "venue": "Shukhuti Saint Thomas",
+        "reason": "The historical Patriarchate bulletin names former clergy, but the evidence reviewed did not unambiguously distinguish a current stand-alone venue from the current Kvemo Shukhuti Saint George row."
+      }
+    ],
+    "contacts": "No new independently verified venue-specific public role phone, email or own site in this increment."
   }
 }

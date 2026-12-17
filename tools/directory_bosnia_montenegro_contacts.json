@@ -17813,7 +17813,16 @@
     "contact_sources": [
       "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
     ],
-    "contact_checked": "2026-12-16"
+    "contact_checked": "2026-12-16",
+    "name": "Saint Basil the Great Serbian Orthodox Cathedral in Konjic",
+    "local": "Саборни храм Светог Василија Великог у Коњицу",
+    "rank": "Cathedral",
+    "sources": [
+      "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=72134.html",
+      "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-konjicu/",
+      "https://welcometokonjic.ba/crkva-svetog-vasilija/"
+    ],
+    "checked": "2026-12-16"
   },
   "ba-sr-zah-bradina-ascension": {
     "phones": [
@@ -18555,5 +18564,59 @@
       "https://trebinje.rs.ba/wp-content/uploads/2022/09/PPG-Trebinje_PLAN-JUL-2022_text_final-1.pdf#page=51"
     ],
     "checked": "2026-12-16"
+  },
+  "ba-sr-db-kalinovik-peter-and-paul": {
+    "parent": "ba-sr-db-kalinovik-church-municipality",
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/kalinovik.html",
+      "https://www.mitropolijadabrobosanska.org/2022.html",
+      "https://www.mitropolijadabrobosanska.org/vijest3211.html"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-db-miljevina-prophet-elijah": {
+    "parent": "ba-sr-db-miljevina-church-municipality",
+    "address": [
+      "Budanj, Miljevina, Foča",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/miljevina.html",
+      "https://www.rtrs.tv/vijesti/vijest.php?id=629482",
+      "https://radiofoca.com/vijest/54998/vaskrsnja-liturgija-u-focanskim-xramovima"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-obalj-ascension": {
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-oblju/",
+      "https://www.srna.rs/sr/novost/1434127/mitropolit-dimitrije-sluzi-svetu-arhijerejsku-liturgiju-u-crkvi-na-oblju",
+      "https://www.glassrpske.com/cir/novosti/drustvo/crkva-na-oblju-posebno-svetiliste/635283"
+    ],
+    "checked": "2026-12-16"
+  },
+  "ba-sr-db-foca-saint-sava-cathedral": {
+    "parent": "ba-sr-db-foca-church-municipality"
+  },
+  "ba-sr-db-foca-saint-nicholas": {
+    "parent": "ba-sr-db-foca-church-municipality"
+  },
+  "ba-sr-db-celebici-foca-dormition-theotokos": {
+    "parent": "ba-sr-db-tetim-celebici-church-municipality"
+  },
+  "ba-sr-db-rijeka-celebicka-saint-nicholas": {
+    "parent": "ba-sr-db-tetim-celebici-church-municipality"
+  },
+  "ba-sr-db-luce-dormition-theotokos": {
+    "parent": "ba-sr-db-tjentiste-church-municipality"
+  },
+  "ba-sr-db-ustikolina-descent-holy-spirit": {
+    "parent": "ba-sr-db-jabuka-ustikolina-church-municipality"
+  },
+  "ba-sr-db-jabuka-foca-transfiguration": {
+    "parent": "ba-sr-db-jabuka-ustikolina-church-municipality"
+  },
+  "ba-sr-db-trnovo-saint-george": {
+    "parent": "ba-sr-db-trnovo-church-municipality"
   }
 }

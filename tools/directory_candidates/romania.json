@@ -5,10 +5,10 @@
   "policy": "Only current named bodies supported by competent first-party church sources are published. Count-only remainders, inaccessible rosters, construction projects, stale aggregate conflicts, inferred parentage, and unresolved physical-site duplicates remain here.",
   "name_language_note": "Exact official local source names are preserved where the competent Church does not publish a reliable English form. English rendering of those names is a separate editorial task and was not inferred during discovery.",
   "published_summary": {
-    "module_rows": 8494,
+    "module_rows": 8519,
     "directory_spine_parent_rows": 1,
-    "verified_body_rows": 8494,
-    "romanian_patriarchate_domestic_rows": 8440,
+    "verified_body_rows": 8519,
+    "romanian_patriarchate_domestic_rows": 8465,
     "ukrainian_vicariate_rows": 34,
     "serbian_eparchy_of_timisoara_rows": 20,
     "row_counts_by_parent": {
@@ -36,7 +36,7 @@
       "ro-covasna": 19,
       "ro-suceava": 5,
       "ro-alba-iulia": 86,
-      "ro-tulcea": 30,
+      "ro-tulcea": 55,
       "ro-salaj": 4,
       "ro-oradea": 18,
       "ro-giurgiu": 203,
@@ -726,6 +726,25 @@
       "https://www.biblioteca-digitala.ro/reviste/indrumator-pastoral_tulcea/12_indrumator-pastoral_an-XII_nr-12_2020.pdf#page=526",
       "https://ziarullumina.ro/actualitate-religioasa/stiri/sprijin-pentru-parohiile-defavorizate-din-episcopia-tulcii-205255.html",
       "https://tulcealibrary.ro/portal/bisericile-din-judetul-tulcea/hramurile-bisericilor-din-judetul-tulcea/"
+    ]
+  },
+  "tulcea_rural_parishes_and_deanery_contacts": {
+    "checked": "2026-12-16",
+    "accepted": 25,
+    "deanery_contacts": 3,
+    "sources": [
+      "https://next.basilica.ro/episcopia-tulcii-sprijina-financiar-parohiile-defavorizate/",
+      "https://biblioteca-digitala.ro/reviste/indrumator-pastoral_tulcea/12_indrumator-pastoral_an-XII_nr-12_2020.pdf#page=519",
+      "https://biblioteca-digitala.ro/reviste/indrumator-pastoral_tulcea/14_indrumator-pastoral_an-XIV_nr-14_2022.pdf#page=472",
+      "https://ziarullumina.ro/actualitate-religioasa/stiri/sinaxa-monahala-in-episcopia-tulcii-210477.html"
+    ],
+    "decisions": [
+      "The 2024 Church report names each of the 21 additional rural communities. Match those communities to the diocesan statistical directory for their worship buildings and dedications.",
+      "Keep Sălcioara as the modern locality name for the parish still called 6 Martie in eparchial reports.",
+      "The diocesan sources differ on Panduru's deanery. Its Tulcea diocesan authority is established.",
+      "Keep Letea's Nativity Monastery and Cardon's Annunciation Skete as distinct sites, as the diocesan directory itself does. The July 2026 visitor record confirms Letea. The diocesan report counts 13 represented houses at the November synaxis, and the difference from 14 listed places requires a newer named roster.",
+      "The Patriarchate broadcaster places the Gabriel Chapel in Eternitatea Nou cemetery. The municipal address is Strada Viticulturii nr. 6A, alongside the deanery office at nr. 6.",
+      "For the three deanery mobile numbers, the diocesan guide identifies each number as a public role contact and 2026 reporting confirms the same incumbent in the role. Leave rural rector numbers off until their current assignment is verified."
     ]
   }
 }

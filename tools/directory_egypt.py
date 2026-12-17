@@ -829,6 +829,32 @@ ROWS["ru-north-africa"].insert(0, {'id': 'eg-ru-egypt-deanery',
              'https://t.me/Egypt_blago'],
  'checked': '2026-12-16'})
 
+ROWS["ax-ermoupolis"].extend([{'id': 'eg-ax-tanta-greek-cemetery-dormition',
+  'parent': 'ax-ermoupolis',
+  'country': 'EG',
+  'kind': 'parish',
+  'rank': 'Church',
+  'name': 'Church of the Dormition of the Theotokos in the Greek Cemetery in Tanta',
+  'local': 'كنيسة رقاد العذراء مريم في مقبرة اليونانيين بطنطا',
+  'seat': 'Tanta',
+  'address': ['Greek Community Cemetery', 'Tanta, Gharbia Governorate, Egypt'],
+  'sources': ['https://josephzeitoun.com/%D9%86%D8%A8%D8%B0%D8%A9-%D8%B9%D9%86-%D8%A5%D8%A8%D8%B1%D8%B4%D9%8A%D8%A9-%D8%A5%D8%B1%D9%85%D9%88%D8%A8%D9%88%D9%84%D9%8A%D8%B3-%D9%88%D8%AA%D9%88%D8%A7%D8%A8%D8%B9%D9%87%D8%A7-%D8%A8%D8%B7/',
+              'https://ekkairo.org/2019/04/09/stelios-chalkias-ergazomaste-adialeipta-gia-ti-diatitirisi-ton-akiniton-tis-ekk/',
+              'https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-ermoypoleos/'],
+  'checked': '2026-12-16'},
+ {'id': 'eg-ax-kafr-el-zayat-george',
+  'parent': 'ax-ermoupolis',
+  'country': 'EG',
+  'kind': 'parish',
+  'rank': 'Church',
+  'name': 'Church of Saint George in Kafr El Zayat',
+  'local': 'كنيسة القديس جيورجيوس في كفر الزيات',
+  'seat': 'Kafr El Zayat',
+  'sources': ['https://josephzeitoun.com/%D9%86%D8%A8%D8%B0%D8%A9-%D8%B9%D9%86-%D8%A5%D8%A8%D8%B1%D8%B4%D9%8A%D8%A9-%D8%A5%D8%B1%D9%85%D9%88%D8%A8%D9%88%D9%84%D9%8A%D8%B3-%D9%88%D8%AA%D9%88%D8%A7%D8%A8%D8%B9%D9%87%D8%A7-%D8%A8%D8%B7/',
+              'https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-ermoypoleos/',
+              'https://mc.dlib.nyu.edu/files/books/aub_aco003764/aub_aco003764_hi.pdf#page=71'],
+  'checked': '2026-12-16'}])
+
 VENUE_REVIEW = {'eg-sinai-cairo-dependency': {'address': ['18 Midan El-Daher',
                                            'Cairo 11271, Cairo Governorate, Egypt'],
                                'sources': ['https://www.sinaimonastery.com/st-catherine/index.php/en/description/shrines-dependencies/cairo-dependency',
@@ -1013,8 +1039,96 @@ VENUE_REVIEW = {'eg-sinai-cairo-dependency': {'address': ['18 Midan El-Daher',
                                                   'https://ekkairo.org/%CE%B5%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%AF%CE%B1/',
                                                   'https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
                                       'checked': '2026-12-16'},
- 'eg-ax-alexandria-nicholas-womens-monastery': {'sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/',
-                                                            'https://ekalexandria.org/el/2026/12/07/%CE%B7-%CE%B5%CE%BF%CF%81%CF%84%CE%AE-%CF%84%CE%BF%CF%85-%CE%B1%CE%B3%CE%AF%CE%BF%CF%85-%CE%BD%CE%B9%CE%BA%CE%BF%CE%BB%CE%AC%CE%BF%CF%85-%CF%83%CF%84%CE%BF%CE%BD-%CE%B9%CE%B5%CF%81%CF%8C-%CE%BD%CE%B1/'],
+ 'eg-ax-alexandria-nicholas-womens-monastery': {'sources': ['https://www.patriarchateofalexandria.com/idrysi-gynaikeias-ieras-patriarchikis-monis-kai-monachiki-koyra-dyo-neon-monazoyson/',
+                                                            'https://ekalexandria.org/el/2026/12/07/%CE%B7-%CE%B5%CE%BF%CF%81%CF%84%CE%AE-%CF%84%CE%BF%CF%85-%CE%B1%CE%B3%CE%AF%CE%BF%CF%85-%CE%BD%CE%B9%CE%BA%CE%BF%CE%BB%CE%AC%CE%BF%CF%85-%CF%83%CF%84%CE%BF%CE%BD-%CE%B9%CE%B5%CF%81%CF%8C-%CE%BD%CE%B1/',
+                                                            'https://copts-united.com/Article.php?A=566941&I=4095'],
+                                                'checked': '2026-12-16',
+                                                'address': ['Saint Nicholas Street, Ibrahimiya',
+                                                            'Alexandria, Alexandria Governorate, '
+                                                            'Egypt']},
+ 'eg-ax-alexandria-john-forerunner-hospital': {'address': ['Gamal Abdel Nasser Hospital, Abu Qir '
+                                                           'Street, opposite the Faculty of '
+                                                           'Engineering, Al Hadara',
+                                                           'Alexandria, Alexandria Governorate, '
+                                                           'Egypt'],
+                                               'sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/',
+                                                           'https://ekalexandria.org/el/2026/01/07/%CE%B5%CE%BF%CF%81%CF%84%CE%AC%CF%83%CE%B8%CE%B7%CE%BA%CE%B5-%CE%BF-%CE%AC%CE%B3%CE%B9%CE%BF%CF%82-%CE%B9%CF%89%CE%AC%CE%BD%CE%BD%CE%B7%CF%82-%CF%83%CF%84%CE%BF-%CE%BA%CE%BF%CF%84%CF%83%CE%AF%CE%BA/',
+                                                           'https://www.mohp.gov.eg/DynamicPages.aspx?page_id=58'],
+                                               'checked': '2026-12-16'},
+ 'eg-ax-alexandria-holy-theodores-chapel': {'address': ['Patriarchal Mansion, Al Attarin',
+                                                        'Alexandria, Alexandria Governorate, '
+                                                        'Egypt'],
+                                            'sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/',
+                                                        'https://www.patriarchateofalexandria.com/media/patriarxiko-megaro/',
+                                                        'https://ekalexandria.org/el/2025/12/21/%CF%80%CF%81%CF%8C%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1-%CE%B1%CE%B3%CE%AF%CE%BF%CF%85-%CE%B4%CF%89%CE%B4%CE%B5%CE%BA%CE%B1%CE%B7%CE%BC%CE%AD%CF%81%CE%BF%CF%85-%CF%84%CE%BF%CF%85-%CE%BC%CE%B1%CE%BA/'],
+                                            'checked': '2026-12-16'},
+ 'eg-ax-alexandria-mark-nectarios-chapel': {'address': ['Saint Savvas Monastery, 6-7 Greek '
+                                                        'Patriarchate Street, Raml Station, Al '
+                                                        'Attarin',
+                                                        'Alexandria, Alexandria Governorate, '
+                                                        'Egypt'],
+                                            'sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/',
+                                                        'https://www.elwatannews.com/data/iframe/pdf/20890146281552486563.pdf#page=8',
+                                                        'https://www.patriarchateofalexandria.com/alexandreias-ton-eforon-nektarion-timisomen-pistoi-os-entheon-theraponta-christoy/'],
+                                            'checked': '2026-12-16'},
+ 'eg-ax-cairo-unmercenaries': {'name': 'Patriarchal Church of the Holy Unmercenaries in Shubra',
+                               'address': ['Greek compound, Shubra',
+                                           'Cairo, Cairo Governorate, Egypt'],
+                               'sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/',
+                                           'https://ekkairo.org/2026/11/01/%CE%B5%CE%BF%CF%81%CF%84%CE%AC%CF%83%CE%B8%CE%B7%CE%BA%CE%B1%CE%BD-%CE%BF%CE%B9-%CE%B1%CE%B3-%CE%B1%CE%BD%CE%AC%CF%81%CE%B3%CF%85%CF%81%CE%BF%CE%B9-%CF%83%CF%84%CE%BF%CE%BD-%CE%BF%CE%BC/',
+                                           'https://ekkairo.org/wp-content/uploads/2017/11/0619.pdf#page=3'],
+                               'checked': '2026-12-16'},
+ 'eg-ax-cairo-nicholas-arabic-retirement-home': {'seat': 'Heliopolis',
+                                                 'address': ['Arabic-speaking Orthodox Community '
+                                                             'Retirement Home, 12 Abu Simbel '
+                                                             'Street, Heliopolis',
+                                                             'Cairo, Cairo Governorate, Egypt'],
+                                                 'sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/',
+                                                             'https://www.romfea.gr/patriarxeia-ts/patriarxeio-alexandreias/12611-sunantiseis-patriarxi-alejandreias-sto-ka',
+                                                             'https://mediadr.sis.gov.eg/xmlui/bitstream/handle/123456789/22305/WQ58_20230311_1106.pdf?isAllowed=y&sequence=1#page=17'],
+                                                 'checked': '2026-12-16'},
+ 'eg-ax-old-cairo-dormition-monastery-cemetery': {'address': ['Greek Orthodox Cemetery of the '
+                                                              'Monastery of Saint George, Mar '
+                                                              'Girgis',
+                                                              'Old Cairo, Cairo Governorate, '
+                                                              'Egypt'],
+                                                  'sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/',
+                                                              'https://www.patriarchateofalexandria.com/the-patriarchate/patriarchiki-moni-agioy-georgioy/?lang=en',
+                                                              'https://m.akhbarelyom.com/news/newdetails/3522616/1/%D8%A3%D8%B3%D8%B3-%D9%81%D9%89-%D8%A7%D9%84%D9%82%D8%B1%D9%88%D9%86-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%84%D9%84%D9%85%D8%B3%D9%8A%D8%AD%D9%8A%D8%A9-%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%AF'],
+                                                  'checked': '2026-12-16'},
+ 'eg-ax-sidi-bishr-paraskevi': {'sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/',
+                                            'https://www.patriarchateofalexandria.com/patriarchis-alexandreias-aytoi-poy-meiname-den-egkataleipoyme-tis-ekklisies-mas/?print=print'],
+                                'services': ['Friday Bible study.'],
+                                'checked': '2026-12-16'},
+ 'eg-ax-alexandria-dormition-arabic-community': {'address': ['17-19 El Qaed Gohar Street, El '
+                                                             'Labban',
+                                                             'Alexandria, Alexandria Governorate, '
+                                                             'Egypt'],
+                                                 'sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/',
+                                                             'https://www.elwatannews.com/data/iframe/pdf/20890146281552486563.pdf#page=8',
+                                                             'https://www.mecc.org/regionalar/2025/8/13/-'],
+                                                 'checked': '2026-12-16'},
+ 'eg-ax-alexandria-joseph-arimathea-cemetery': {'address': ['Arabic-speaking Orthodox Community '
+                                                            'Cemetery, Shatby',
+                                                            'Alexandria, Alexandria Governorate, '
+                                                            'Egypt'],
+                                                'sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/',
+                                                            'https://www.dostor.org/4227262'],
+                                                'checked': '2026-12-16'},
+ 'eg-ax-alexandria-savvas-monastery': {'address': ['6-7 Greek Patriarchate Street, Raml Station, '
+                                                   'Al Attarin',
+                                                   'Alexandria, Alexandria Governorate, Egypt'],
+                                       'sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/',
+                                                   'https://www.patriarchateofalexandria.com/the-patriarchate/patriarchiki-moni-osioy-savva/?lang=en',
+                                                   'https://www.elwatannews.com/data/iframe/pdf/20890146281552486563.pdf#page=8'],
+                                       'checked': '2026-12-16'},
+ 'eg-ax-alexandria-savvas-patriarchal-church': {'address': ['6-7 Greek Patriarchate Street, Raml '
+                                                            'Station, Al Attarin',
+                                                            'Alexandria, Alexandria Governorate, '
+                                                            'Egypt'],
+                                                'sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/',
+                                                            'https://www.patriarchateofalexandria.com/the-patriarchate/patriarchiki-moni-osioy-savva/?lang=en',
+                                                            'https://www.elwatannews.com/data/iframe/pdf/20890146281552486563.pdf#page=8'],
                                                 'checked': '2026-12-16'}}
 for _branch in ROWS.values():
     for _row in _branch:
@@ -1028,14 +1142,14 @@ ROWS["alexandria"] = [row for row in ROWS["alexandria"] if row["parent"] != "ax-
 
 EXPECTED = {
     "ax-memphis": 4,
-    "ax-ermoupolis": 3,
+    "ax-ermoupolis": 5,
     "alexandria": 28,
     "ax-pelusium": 4,
     "ax-leontopolis": 2,
     "sinai": 15,
     "ru-north-africa": 6,
 }
-EXPECTED_TOTAL = 62
+EXPECTED_TOTAL = 64
 ALLOWED_KINDS = {"parish", "monastery", "diocese"}
 ALLOWED_RANKS = {
     "Parish", "Church", "Patriarchal Church", "Cathedral", "Chapel",
