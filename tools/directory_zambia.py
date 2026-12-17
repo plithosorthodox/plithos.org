@@ -20,6 +20,7 @@ from pathlib import Path
 
 
 CHECKED = "2026-11-15"
+FOLLOWUP_CHECKED = "2026-12-16"
 ROOT = Path(__file__).resolve().parent.parent
 CANDIDATE_LEDGER = ROOT / "tools" / "directory_candidates" / "zambia.json"
 
@@ -79,6 +80,14 @@ RU_PETER_PAUL = (
 RU_GEORGE = (
     "https://exarchate-africa.ru/novosti/"
     "v-zambii-kreshheny-14-mestnyh-zhitelej/"
+)
+RU_CONTACTS = (
+    "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/"
+)
+RU_LUSAKA_DECEMBER = (
+    "https://exarchate-africa.ru/novosti/"
+    "na-prihode-arhangela-mihaila-v-stolicze-zambii-proshlo-sobranie-"
+    "aktivnyh-prihozhan/"
 )
 
 
@@ -201,6 +210,48 @@ ROWS = {
     "ax-zambia": AX_ROWS,
     "ru-south-africa": RU_ROWS,
 }
+VERIFIED_DETAILS = {
+    "zm-ax-makeni-saint-alexander": {
+        "address": ["Kafue Rd, Makeni, Lusaka, Zambia"],
+        "sources": [
+            AX_ALEXANDER,
+            "https://orthodox-world.org/en/i/27005/zambia/lusaka/lusaka/"
+            "church/st.-alexander-greek-orthodox-church",
+        ],
+    },
+    "zm-ru-zambia-deanery": {
+        "emails": ["apostoloemusonda18@gmail.com"],
+        "contact_sources": [RU_CONTACTS],
+    },
+    "zm-ru-lusaka-archangel-michael": {
+        "address": ["Lusaka, Zambia"],
+        "sources": [RU_ROSTER_RU, RU_LUSAKA, RU_LUSAKA_DECEMBER],
+        "emails": ["lugovoi@gmail.com"],
+        "contact_sources": [RU_CONTACTS],
+    },
+    "zm-ru-chongwe-constantine-helena": {
+        "address": ["Chongwe, Lusaka Province, Zambia"],
+        "sources": [
+            RU_ROSTER_RU, RU_LUSAKA_VISIT,
+            "https://www.chongwecouncil.gov.zm/",
+        ],
+        "emails": ["apostoloemusonda18@gmail.com"],
+        "contact_sources": [RU_CONTACTS],
+    },
+    "zm-ru-luanshya-demetrius-rostov": {
+        "address": ["Luanshya, Copperbelt Province, Zambia"],
+    },
+    "zm-ru-mongu-peter-paul": {
+        "address": ["Mongu, Western Province, Zambia"],
+    },
+    "zm-ru-mwense-george": {
+        "address": ["Mwense, Luapula Province, Zambia"],
+        "sources": [
+            RU_GEORGE, RU_ROSTER_RU,
+            "https://www.mwensecouncil.gov.zm/?page_id=1291",
+        ],
+    },
+}
 EXPECTED = {
     "ax-zambia": 3,
     "ru-south-africa": 6,
@@ -231,6 +282,11 @@ def clean(source):
         if value not in (None, "", [])
     }
     item.setdefault("checked", CHECKED)
+    details = VERIFIED_DETAILS.get(item["id"])
+    if details:
+        item.update(details, checked=FOLLOWUP_CHECKED)
+        if details.get("contact_sources"):
+            item["contact_checked"] = FOLLOWUP_CHECKED
     sources = list(item.get("sources") or [])
     if not sources or len(sources) > 3:
         raise ValueError("%s must cite one to three sources" % item.get("id"))

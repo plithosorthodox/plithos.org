@@ -11100,5 +11100,51 @@
         "reason": "The jubilee was celebrated at the current Saint Panteleimon church and did not establish a separately operating historic wooden church."
       }
     ]
+  },
+  "ba_zvornik_zutavka_odzak_cemetery_and_addresses": {
+    "v": 1,
+    "country": "BA",
+    "checked": "2026-12-16",
+    "scope": "Two omitted consecrated venues in Žutavka and Trnjak, and exact civil addresses of older Odžak venues",
+    "new_rows": [
+      {
+        "id": "ba-sr-zt-zutavka-prophet-elijah-church",
+        "reason": "In 2024 the official Metropolitanate report identifies the location as the Žutavka hamlet of Milino Selo and assigns it to Mačkovac Second Parish. In June 2025 that same authority consecrated the completed church and celebrated a Liturgy at it."
+      },
+      {
+        "id": "ba-sr-zt-trnjak-saint-paul-cemetery-chapel",
+        "reason": "The Metropolitanate consecrated this separate cemetery chapel in 2024. Church reporting in 2025 and subsequent contemporary reporting in 2026 confirm recurrence. Ministry or canton geography is not used to guess the numbered parish. The smallest confirmed canonical level is the Modriča and Gradačac Deanery whose Šamac clergy serve the site."
+      }
+    ],
+    "updates": [
+      {
+        "id": "ba-sr-zt-parish-268-site-filijalni-hram-donja-dubica",
+        "reason": "The federal grant register gives the Donja Dubica Church Municipality and the Dormition church at Donja Dubica bb. The diocese supplies the same church as a dependency of Šamac First Parish."
+      },
+      {
+        "id": "ba-sr-zt-parish-132-site-filijalni-hram-mala-brusnica",
+        "reason": "The Municipality of Odžak specifically records an Orthodox church in Brusnica Mala. The Church identifies the same rural church by dedication within Višćani Parish coverage. The mapped church at OpenStreetMap way 127051518 is on the Odžak side of the split settlement."
+      },
+      {
+        "id": "ba-sr-zt-parish-132-site-filijalni-hram-mala-brusnica-groblje",
+        "reason": "Both official municipal and cantonal spatial plans identify an Orthodox cemetery in Brusnica Mala, Odžak. The Church separately identifies its Saint George cemetery church. The Vinska-area parish assignment stays intact. The mapped worship building within the cemetery, OpenStreetMap way 1192067112, independently resolves to Odžak."
+      }
+    ],
+    "held": [
+      {
+        "name": "Gornji Svilaj Orthodox cemetery",
+        "reason": "The municipality lists the cemetery, without a chapel or evidence of scheduled Orthodox services. No worship-site row was created."
+      },
+      {
+        "name": "Donja Dubica Church Municipality as a distinct body",
+        "reason": "The federal public record names the legal entity. The Church profile identifies the worship site’s present canonical parish. The legal body was kept in evidence until its independent place in the canonical hierarchy is explicit."
+      }
+    ],
+    "shard_counts": {
+      "sr-zvornik-tuzla": {
+        "before": 633,
+        "after": 635
+      }
+    }
   }
 }

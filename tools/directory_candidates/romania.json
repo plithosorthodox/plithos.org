@@ -1155,5 +1155,73 @@
       "Vârghiș administers the Doboșeni worship site. The same authority specifically reports the loss of the former churches of Tălișoara, Brăduț and Filia, which are not listed as present venues.",
       "The old Târgu Secuiesc Dormition church and Cernat metoch require current premises or worship verification. The distinct advertised roadside chapel in Vâlcele lacks a verified owner. The bishop directly reports the present Vîrtej parish in 2026, after its earlier description as a metoch."
     ]
+  },
+  "salaj_current_offices_monasteries_and_selected_parishes": {
+    "checked": "2026-12-16",
+    "scope": "Sălaj, Romanian Orthodox deanery offices, monastic communities and parish worship sites",
+    "added": [
+      "ro-salaj-balan-dormition-monastery",
+      "ro-salaj-bic-trinity-monastery",
+      "ro-salaj-bic-wooden-dormition-church",
+      "ro-salaj-bobota-john-baptist-monastery",
+      "ro-salaj-rus-saint-mary-monastery",
+      "ro-salaj-stramba-dormition-monastery",
+      "ro-salaj-voivodeni-transfiguration-monastery",
+      "ro-salaj-marca-nativity-monastery",
+      "ro-salaj-starciu-peter-paul-monastery",
+      "ro-salaj-zalau-trinity",
+      "ro-salaj-zalau-porolissum-pentecost",
+      "ro-salaj-zalau-sarmas-andrew",
+      "ro-salaj-zalau-crasnei-nicholas-thomas",
+      "ro-salaj-zalau-nicholas",
+      "ro-salaj-zalau-dumbrava-nativity-theotokos",
+      "ro-salaj-zalau-stephen",
+      "ro-salaj-zalau-john-baptist",
+      "ro-salaj-zalau-ortelec-i-nativity-theotokos",
+      "ro-salaj-zalau-ortelec-ii",
+      "ro-salaj-zalau-ortelec-ii-mortuary-chapel",
+      "ro-salaj-simleu-entry-theotokos",
+      "ro-salaj-simleu-constantine-helen",
+      "ro-salaj-simleu-parascheva",
+      "ro-salaj-simleu-hospital-panteleimon",
+      "ro-salaj-cristelec-archangels",
+      "ro-salaj-porti-parish",
+      "ro-salaj-salajeni-parish",
+      "ro-salaj-jibou-george-daniel",
+      "ro-salaj-somes-guruslau-archangels",
+      "ro-salaj-notig-parish",
+      "ro-salaj-notig-mortuary-chapel",
+      "ro-salaj-capalna-parish",
+      "ro-salaj-buzas-parish",
+      "ro-salaj-cernuc-parish",
+      "ro-salaj-domnin-parish",
+      "ro-salaj-bozna-peter-paul",
+      "ro-salaj-mirsid-archangels",
+      "ro-salaj-racas-parish",
+      "ro-salaj-romanasi-parish",
+      "ro-salaj-cehu-silvaniei-parish"
+    ],
+    "updated": [
+      "ro-salaj-deanery-zalau",
+      "ro-salaj-deanery-simleu-silvaniei",
+      "ro-salaj-deanery-jibou",
+      "ro-salaj-cathedral"
+    ],
+    "notes": [
+      "The diocese's 2026 services and news establish Marca and Stârciu as monasteries, superseding the older skete labels. The old Marca telephone remains unverified against the newly published monastery leadership. Stârciu's official telephone is supported by the current abbot's continuing role.",
+      "The wooden Dormition church at Bic is a distinct worship building with current services, under the monastery. Further churches or summer altars named incidentally are held until they can be distinguished and addressed.",
+      "Ortelec I and the newer Ortelec II are separately recognized parishes. The old 1824 Ortelec building is held while its current recurring use and assignment are verified. Dumbrava Nord is a third parish with the same feast as Ortelec I.",
+      "The planned Saint George building in the Meseș district is held. Neither a construction ceremony nor a parish chaplain's hospital switchboard is published as a current church contact.",
+      "The recent Jibou competition report establishes Jibou I and II as administratively distinct, but does not map the named Saint George and Daniel worship site to a number. Existing data identifies the church by its dual dedication; a second venue is held until matched."
+    ],
+    "sources": [
+      "https://episcopiasalajului.ro/category/organigrama-episcopiei/manastiri/",
+      "https://www.simleusilvaniei.ro/obiective-culturale/",
+      "https://www.zalausj.ro/ro/hotarari/2024/h190-2024.pdf#page=3",
+      "https://episcopiasalajului.ro/concursul-national-catehetic-in-episcopia-salajului/",
+      "https://episcopiasalajului.ro/protopopiatul-zalau/",
+      "https://episcopiasalajului.ro/protopopiatul-simleu-silvaniei/",
+      "https://episcopiasalajului.ro/protopopiatul-jibou/"
+    ]
   }
 }

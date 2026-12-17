@@ -22,6 +22,7 @@ CANDIDATE_LEDGER = (
     ROOT / "tools" / "directory_candidates" / "zimbabwe.json"
 )
 CHECKED = "2026-11-15"
+FOLLOWUP_CHECKED = "2026-12-16"
 
 AX_HISTORY = "https://ierazimpampoue.com/istoriko/"
 AX_PHOTOS = "https://ierazimpampoue.com/photografies/"
@@ -44,6 +45,7 @@ RU_ROSTER = (
 )
 RU_PARISH = "https://www.nativityoftheotokos.com/"
 RU_PARISH_RU = "https://www.nativityoftheotokos.com/ru"
+RU_PARISH_CONTACT = "https://www.nativityoftheotokos.com/about-us"
 RU_TWO_PARISHES = "https://www.nativityoftheotokos.com/news/5"
 RU_VISIT = (
     "https://exarchate-africa.ru/en/news/"
@@ -119,6 +121,40 @@ ROWS = {
     "ax-zimbabwe": AX_ROWS,
     "ru-south-africa": RUSSIAN_ROWS,
 }
+VERIFIED_DETAILS = {
+    "zw-ax-harare-holy-trinity": {
+        "address": ["224 Leopold Takawira St., Avondale, Harare, Zimbabwe"],
+        "sources": [
+            AX_HOLY_TRINITY,
+            "https://orthodoxtimes.com/patriarch-of-alexandria-presides-over-"
+            "divine-liturgy-in-harare-zimbabwe/",
+            "https://orthodox-world.org/en/i/23120/zimbabwe/harare/avondale/"
+            "cathedral/holy-trinity-orthodox-cathedral",
+        ],
+    },
+    "zw-ax-marondera-saint-george": {
+        "address": ["Marondera, Mashonaland East, Zimbabwe"],
+        "sources": [
+            AX_PHOTOS, AX_SAINT_GEORGE,
+            "https://www.maronderacity.co.zw/about.php",
+        ],
+    },
+    "zw-ax-harare-saint-nectarios": {
+        "address": ["Waterfalls, Harare, Zimbabwe"],
+        "sources": [
+            AX_PHOTOS, AX_SAINT_NECTARIOS,
+            "https://orthodoxdeaconess.org/ordination-in-africa/",
+        ],
+    },
+    "zw-ru-harare-nativity-theotokos": {
+        "emails": ["info@nativityoftheotokos.com", "austinmkajawa@gmail.com"],
+        "phones": ["+263 716 063 616"],
+        "contact_sources": [RU_PARISH_CONTACT, RU_ROSTER],
+    },
+    "zw-ru-harare-sergius-radonezh": {
+        "address": ["Waterfalls, Harare, Zimbabwe"],
+    },
+}
 EXPECTED = {
     "ax-zimbabwe": 3,
     "ru-south-africa": 2,
@@ -148,6 +184,11 @@ def clean(source):
         if value not in (None, "", [])
     }
     item.setdefault("checked", CHECKED)
+    details = VERIFIED_DETAILS.get(item["id"])
+    if details:
+        item.update(details, checked=FOLLOWUP_CHECKED)
+        if details.get("contact_sources"):
+            item["contact_checked"] = FOLLOWUP_CHECKED
     sources = list(item.get("sources") or [])
     if not sources or len(sources) > 3:
         raise ValueError("%s must cite one to three sources" % item.get("id"))

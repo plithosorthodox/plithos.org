@@ -442,7 +442,7 @@
       "candidate_id": "cd-ax-kasai-lukonga-hagia-sophia",
       "parent": "cd-ax-kananga-vicariate-kananga",
       "country": "CD",
-      "name": "Holy Wisdom Parish in Lukonga",
+      "name": "Saint Sophia Parish in Lukonga",
       "status": "published",
       "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
       "sources": [
@@ -491,7 +491,7 @@
       "candidate_id": "cd-ax-kasai-tshilumba-life-giving-spring",
       "parent": "cd-ax-kananga-vicariate-kananga",
       "country": "CD",
-      "name": "Life-Giving Spring Parish in Tshilumba",
+      "name": "Source of Life Parish in Tshilumba",
       "status": "published",
       "reason": "The current archdiocesan parish and clergy rosters identify this parish and its locality under the governing vicariate.",
       "sources": [
@@ -1035,7 +1035,7 @@
     },
     {
       "scope": "cd-ax-kananga-monasteries",
-      "result": "The archdiocese formally names two monasteries, one within its compound and a separate women's convent in Lukonga. December 13 2026 archiepiscopal liturgy confirms the Lukonga monastery. Nganza Saint Paisios belongs to a different parish on the published roster. Lukonga also has a separately named Holy Wisdom parish; the official source does not support merging it with the convent.",
+      "result": "The archdiocese formally names two monasteries, one within its compound and a separate women's convent in Lukonga. December 13 2026 archiepiscopal liturgy confirms the Lukonga monastery. Nganza Saint Paisios belongs to a different parish on the published roster. Lukonga also has a separately named Saint Sophia parish, distinct from the convent.",
       "sources": [
         "https://www.saintarchevechedekananga.com/paroisses.html",
         "https://www.saintarchevechedekananga.com/actualites/divine-liturgie-archi%C3%89piscopale-au-monast%C3%88re-f%C3%89minin-saint-pa%C3%8Fssios-de-lukonga",

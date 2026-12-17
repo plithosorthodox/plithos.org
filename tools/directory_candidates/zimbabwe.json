@@ -3,6 +3,15 @@
   "country": "ZW",
   "checked": "2026-11-15",
   "method": "Current official patriarchal, diocesan, and parish records were used to establish named Eastern Orthodox bodies in Zimbabwe. Search engines, maps, independent directories, and unaffiliated sites were used only for discovery. Parallel Alexandrian and Moscow structures are preserved without adjudication. Aggregate-only, historical-only, inaccessible, affiliation-unclear, and non-worship records remain unpublished.",
+  "contact_followup": {
+    "checked": "2026-12-16",
+    "result": "The Alexandrian register supplies two public role mobiles for the metropolis. Its older Harare landline is held pending confirmation of current digits. Nativity Church publishes its parish email and general number, and its diocesan roster gives a second role inbox. The parish's details are not reused for Saint Sergius.",
+    "sources": [
+      "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-zimpampoye-kai-agkolas/",
+      "https://www.nativityoftheotokos.com/about-us",
+      "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/"
+    ]
+  },
   "published_summary": {
     "existing_parent_branches": 2,
     "ax-zimbabwe": 3,
@@ -41,11 +50,12 @@
       "parent": "ax-zimbabwe",
       "country": "ZW",
       "name": "Church of Panagia Chrysomyrrousa Potamitissa at the Hellenic Academy",
-      "status": "hold until current ordinary worship is renewed by a first-party source",
-      "reason": "An official Patriarchate report establishes a completed church and Patriarchal Divine Liturgy in 2015. No current exact Archdiocese roster found in this audit renews the body, so it is not converted into a present row or a construction row.",
+      "status": "hold pending current recurring worship or public access information",
+      "reason": "The Patriarchate records Divine Liturgy here in 2015, and November 2024 coverage names the same campus church during a patriarchal visit. The school publishes its campus address. Ordinary public worship or independent visitor access could not be verified.",
       "sources": [
         "https://www.patriarchateofalexandria.com/o-patriarchis-tis-agapis-kai-ton-orfanon/",
-        "https://ierazimpampoue.com/istoriko/"
+        "https://orthodoxtimes.com/the-patriarch-of-alexandria-visited-the-greek-schools-in-zimbabwe/",
+        "https://hellenicacademy.ac.zw/about"
       ]
     },
     {
@@ -53,11 +63,12 @@
       "parent": "ax-zimbabwe",
       "country": "ZW",
       "name": "Panagia of Kykkos gathering in Harare",
-      "status": "hold until a competent current Church source identifies a worship body",
-      "reason": "A 2023 charitable project page names a feeding center at Panagia of Kykkos, while the Patriarchate's 2024 announcement confirms the Archdiocese's pastoral work without naming this place as a parish, church, chapel, or mission. A feeding center and third-party reports do not establish a publishable worship body.",
+      "status": "hold pending exact first-party identification and service locality",
+      "reason": "A charitable project names a feeding center, and material from the ministry of Archdeaconess Angelic-Phoebe describes a temporary parish on the outskirts of Harare. These accounts do not give the worship community's exact current address or governing roster entry.",
       "sources": [
         "https://www.bethmyriam.org/bulawayo-zimbabwe/",
-        "https://www.patriarchateofalexandria.com/anakoinosi-4/"
+        "https://www.patriarchateofalexandria.com/anakoinosi-4/",
+        "https://orthodoxdeaconess.org/follow-deaconess-angelic/"
       ]
     },
     {

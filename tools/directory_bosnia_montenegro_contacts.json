@@ -3834,22 +3834,34 @@
   "ba-sr-zt-parish-132-site-filijalni-hram-mala-brusnica": {
     "name": "Dormition of the Theotokos Church in Mala Brusnica",
     "local": "Храм Успења Пресвете Богородице у Малој Брусници",
-    "seat": "Mala Brusnica, Brod",
+    "seat": "Brusnica Mala, Odžak",
     "rank": "Church",
     "sources": [
-      "https://www.eparhijazt.com/eparhija/namjesnistva/viscanska/filijalni-hramovi-gornja-vrela-velika-brusnica-mala-brusnica-mala-brusnica-groblje-grk-donji-klakar-sabastan-vinska-groblje-vinska-groblje-nova-kapela-unka-dubokovac"
+      "https://www.eparhijazt.com/eparhija/namjesnistva/viscanska/filijalni-hramovi-gornja-vrela-velika-brusnica-mala-brusnica-mala-brusnica-groblje-grk-donji-klakar-sabastan-vinska-groblje-vinska-groblje-nova-kapela-unka-dubokovac",
+      "https://www.odzak.ba/index.php/dokumenti/strategija-razvoja/218-strategija-razvoja-opcine-odzak-za-period-2022-2027-godina?download=1334%3Anacrt-strategije-razvoja-opcine-odzak-za-period-2022-2027-godina#page=141",
+      "https://www.openstreetmap.org/way/127051518"
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "address": [
+      "Brusnica Mala, Odžak",
+      "Bosnia and Herzegovina"
+    ]
   },
   "ba-sr-zt-parish-132-site-filijalni-hram-mala-brusnica-groblje": {
     "name": "Saint George Cemetery Church in Mala Brusnica",
     "local": "Храм Светог великомученика Георгија на гробљу у Малој Брусници",
-    "seat": "Mala Brusnica, Brod",
+    "seat": "Brusnica Mala, Odžak",
     "rank": "Cemetery Church",
     "sources": [
-      "https://www.eparhijazt.com/eparhija/namjesnistva/viscanska/filijalni-hramovi-gornja-vrela-velika-brusnica-mala-brusnica-mala-brusnica-groblje-grk-donji-klakar-sabastan-vinska-groblje-vinska-groblje-nova-kapela-unka-dubokovac"
+      "https://www.eparhijazt.com/eparhija/namjesnistva/viscanska/filijalni-hramovi-gornja-vrela-velika-brusnica-mala-brusnica-mala-brusnica-groblje-grk-donji-klakar-sabastan-vinska-groblje-vinska-groblje-nova-kapela-unka-dubokovac",
+      "https://www.zupanijaposavska.ba/wp-content/uploads/2024/05/Prostorni-plan-Zupanije-Posavske-za-razdoblje-2019.-2039.-godine.pdf#page=97",
+      "https://www.openstreetmap.org/way/1192067112"
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "address": [
+      "Orthodox cemetery, Brusnica Mala, Odžak",
+      "Bosnia and Herzegovina"
+    ]
   },
   "ba-sr-zt-parish-132-site-filijalni-hram-sabastan": {
     "name": "Ascension of the Lord Chapel in Sabaštan, Vinska",
@@ -7263,9 +7275,15 @@
     "local": "Храм Успења Пресвете Богородице у Доњој Дубици код Шамца",
     "seat": "Donja Dubica, Odžak",
     "sources": [
-      "https://www.eparhijazt.com/eparhija/namjesnistva/samacka-prva/filijalni-hram-donja-dubica"
+      "https://www.eparhijazt.com/eparhija/namjesnistva/samacka-prva/filijalni-hram-donja-dubica",
+      "https://fmroi.gov.ba/v3/wp-content/uploads/2024/04/PRELIMINARNA_Odluka_Javni-Poziv-INFRA-BiH-2024-2025.pdf#page=91",
+      "https://www.odzak.ba/index.php/dokumenti/strategija-razvoja/218-strategija-razvoja-opcine-odzak-za-period-2022-2027-godina?download=1334%3Anacrt-strategije-razvoja-opcine-odzak-za-period-2022-2027-godina#page=141"
     ],
-    "checked": "2026-12-16"
+    "checked": "2026-12-16",
+    "address": [
+      "Donja Dubica bb, Odžak",
+      "Bosnia and Herzegovina"
+    ]
   },
   "ba-sr-zt-parish-268-site-filijalni-hram-groblje-kapela-sv-kneza-lazara": {
     "name": "Saint Prince Lazar and the Serbian New Martyrs Cemetery Chapel in Šamac",

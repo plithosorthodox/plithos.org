@@ -15399,6 +15399,34 @@ ROWS["sr-zvornik-tuzla"].extend([{'id': 'ba-sr-zt-hase-saint-kyriake-church',
               'https://mitropolija.com/2020/07/29/pomen-decaku-slobodanu/'],
   'checked': '2026-12-16'}])
 
+# Consecrated worship sites in Žutavka and Trnjak.
+ROWS["sr-zvornik-tuzla"].extend([{'id': 'ba-sr-zt-zutavka-prophet-elijah-church',
+  'parent': 'ba-sr-zt-parish-341',
+  'kind': 'parish',
+  'rank': 'Church',
+  'name': 'Prophet Elijah Church in Žutavka',
+  'local': 'Храм Светог пророка Илије на Жутавци',
+  'seat': 'Žutavka, Milino Selo, Lopare',
+  'country': 'BA',
+  'address': ['Žutavka, Milino Selo, Lopare', 'Bosnia and Herzegovina'],
+  'sources': ['https://www.eparhijazt.com/vijesti/bogosluzena/mitropolit-fotije-osvestao-hram-svetog-proroka-ilije-na-zutavci',
+              'https://www.eparhijazt.com/vijesti/bogosluzena/osvestani-temelji-hrama-na-zutavci',
+              'https://www.eparhijazt.com/eparhija/namjesnistva/arhijerejsko-namjesnistvo-tuzlansko/mackovac-hram-rodjenja-presvete-bogorodice-2-parohija'],
+  'checked': '2026-12-16'},
+ {'id': 'ba-sr-zt-trnjak-saint-paul-cemetery-chapel',
+  'parent': 'ba-sr-zt-modrica-gradacac-deanery',
+  'kind': 'parish',
+  'rank': 'Cemetery Chapel',
+  'name': 'Saint Apostle Paul Cemetery Chapel in Trnjak',
+  'local': 'Гробљанска спомен-капела Светог апостола Павла у Трњаку',
+  'seat': 'Trnjak, Odžak',
+  'country': 'BA',
+  'address': ['Trnjak Cemetery, Trnjak, Odžak', 'Bosnia and Herzegovina'],
+  'sources': ['https://www.eparhijazt.com/vijesti/bogosluzena/mitropolit-fotije-osvestao-kapelu-svetog-apostola-pavla-u-trnjaku',
+              'https://mitropolija.com/2025/12/07/sluzen-parastos-za-zrtve-ustaskog-terora-u-trnjaku-i-donjoj-dubici/',
+              'https://www.glassrpske.com/lat/novosti/drustvo/ustase-nisu-postedjele-ni-bebe-obiljezene-82-godine-od-stradanja-srba-u-trnjaku-i-donjoj-dubici/665604'],
+  'checked': '2026-12-16'}])
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_bosnia_montenegro_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -15494,7 +15522,7 @@ EXPECTED = {
     "sr-milesevo": 26,
     "sr-montenegro-littoral": 202,
     "sr-zahumlje-herzegovina": 264,
-    "sr-zvornik-tuzla": 633,
+    "sr-zvornik-tuzla": 635,
 }
 
 

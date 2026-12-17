@@ -11,13 +11,13 @@
     "contacts": 9,
     "ge-zugdidi": 50,
     "ge-poti": 13,
-    "ge-nikortsminda": 6,
+    "ge-nikortsminda": 16,
     "ge-khoni": 32,
     "ge-shemokmedi": 52,
     "ge-vani": 27,
     "ge-chiatura": 99,
     "ge-manglisi": 15,
-    "ge-martqopi": 7,
+    "ge-martqopi": 10,
     "ge-rustavi": 14,
     "ge-marneuli": 11,
     "ge-bolnisi": 16,
@@ -5809,6 +5809,116 @@
           "https://mematiane.ge/subproduct-details.php?id=19821",
           "https://mapcarta.com/ka/W863857005"
         ]
+      }
+    ]
+  },
+  "nikortsminda_rural_worship_review": {
+    "checked": "2026-12-16",
+    "scope": "Nikortsminda Eparchy current rural churches, Oni church and six existing worship locations",
+    "authority": "ge-nikortsminda",
+    "covered": [
+      "ge-nikortsminda-oni-archangel-gabriel",
+      "ge-nikortsminda-uravi-saint-george",
+      "ge-nikortsminda-meore-tola-holy-trinity",
+      "ge-nikortsminda-sori-saint-george",
+      "ge-nikortsminda-chelishi-dormition-theotokos-monastery",
+      "ge-nikortsminda-saketsia-nativity-of-christ",
+      "ge-nikortsminda-tskadisi-saint-george",
+      "ge-nikortsminda-khotevi-holy-archangels",
+      "ge-nikortsminda-agara-saint-george",
+      "ge-nikortsminda-cheliaghele-holy-archangels"
+    ],
+    "updated": [
+      "ge-nikortsminda-nikortsminda-st-nicholas-cathedral",
+      "ge-nikortsminda-ambrolauri-iveron-cathedral",
+      "ge-nikortsminda-chrebalo-st-nicholas",
+      "ge-nikortsminda-utsera-st-george-monastery",
+      "ge-nikortsminda-tsesi-barakoni-dormition",
+      "ge-nikortsminda-mravaldzali-st-george"
+    ],
+    "notes": [
+      "The 2026 clergy profile explicitly lists Hieromonk Ioane Khvadagiani as ministering at the four separate churches at Tskadisi, Khotevi, Agara and Cheliaghele. Each church's individual archive profile matches that placement and the local visitor sources or village record locate it. In November 2025 Bishop Vakhtang consecrated the Cheliaghele Archangels church. The four churches have separate worship premises.",
+      "The Oni church has clergy recorded through 2025, the municipality reports the active parish church and its patronal Liturgy, and the 2026 budget records work in the public parish grounds. A street number was not found.",
+      "The bishop ordained Father Giorgi Kemoklidze in December 2025 and appointed him rector at Uravi Saint George. The nearby Uravi St Gabriel attribution in older sources and at a separate pin was not conflated.",
+      "The 2023 eparchy report gives the Holy Trinity church in Meore Tola, describes restoration in 2022 and gives the serving priest, Archpriest Lazare Sokhadze. The 2026 clergy award and eparchy interviews corroborate his continued service while the public worship map identifies the village church.",
+      "The Sori Saint George rector and award are recorded in the 2025 clergy register. Two visitor sources locate the worship church north of Sori proper near the Sontarula, with recent reporting of the priest on site.",
+      "The Chelishi archive roster assigns a brother there in 2026. The official visitor guide identifies the church in the Shareula valley about 4 km from Nikortsminda and confirms the historic ruins around it. The existing community and the ruined structures are not counted as multiple sites.",
+      "The current clergy register names Archpriest Toma Ratiani as the rector of the Nativity of Christ church in Saketsia. The ministry and locality sources agree that Saketsia is a distinct village in Znakva community separate from nearby Sadmeli, where the priest has also lived.",
+      "The canonical Orthodox Journalists Union account links to the official public eparchy Facebook at https://www.facebook.com/Nikortsminda. The known eparchy phone remains attributed to the office. No direct public phone, email or individual venue page was sufficiently verified for these ten new sites."
+    ],
+    "hold": [
+      {
+        "name": "Dormition of the Theotokos in Utsera",
+        "reason": "The archives present a current name under the old Dormition site but the church press identifies the same monk as current abbot of already listed Saint George and the visitor source calls the Sioni/Dormition site a ruin. No second public active site published.",
+        "sources": [
+          "https://mematiane.ge/church.php?id=764",
+          "https://mzk.ge/ge/news/88864-nikortsmindelma-episkoposma-vakhtangma-eparkiis-sasuliero-pirebi-daajildova",
+          "https://explore-georgia.ge/ka/racha-lechkhumi-qvemo-svaneti/onis-municipaliteti/utsera"
+        ]
+      },
+      {
+        "name": "Saint Razhden near Zemo Nikozi",
+        "reason": "The cultural project identifies the church, bell tower and bishop's residence as a single complex anchored at already-listed Ascension Cathedral, with the saint buried in it. Older eparchy listings and clergy mention distinguish the monastic community, but independent evidence for an additional current visitor worship address has not been found.",
+        "sources": [
+          "https://orthodoxy.ge/tsnobarebi/monastrebi.htm",
+          "https://www.gaccgeorgia.org/pr-nikozigeo.html",
+          "https://www.amerikiskhma.com/a/nikozi-priest-is-kidnapped/4772261.html"
+        ]
+      }
+    ]
+  },
+  "gardabani_martqopi_worship_followup": {
+    "checked": "2026-12-16",
+    "scope": "Additional worship and public venue locations, Gardabani and Martqopi Eparchy",
+    "authority": "ge-martqopi",
+    "covered": [
+      "ge-martqopi-kumisi-ascension-of-christ",
+      "ge-martqopi-martqopi-saint-nicholas",
+      "ge-martqopi-satskhenisi-dormition-theotokos-cathedral"
+    ],
+    "updated": [
+      "ge-martqopi-gardabani-nativity-theotokos-cathedral",
+      "ge-martqopi-martqopi-cathedral",
+      "ge-martqopi-martqopi-ghvtaeba-monastery",
+      "ge-martqopi-zemo-teleti-st-george-monastery",
+      "ge-martqopi-kvemo-teleti-annunciation"
+    ],
+    "notes": [
+      "The 2025 clergy profile names Archpriest Andria Bliadze as Kumisi Ascension's rector and confirms completion and worship. The linked public social page returned its matching Georgian church name and current posts, and independent mapping confirms the venue at Kumisi village. No direct church telephone or email is shown.",
+      "The current Martqopi clergy list names the Saint Nicholas rector in 2026. The visitor source identifies a separate named village church. Easter 2026 material names the existing Martqopi Cathedral as the Theotokos cathedral; the Saint Nicholas listing is separate from it and the hilltop Divinity monastery.",
+      "For Satskhenisi the diocesan ordination report expressly names Dormition Cathedral and the bishop assigned a priest to serve there. The religious venue map lists a single church for the village; a travel listing describes the historic basilica with a different Nativity dedication. Retain the current ecclesial dedication and exact village, with no inferred church street number or extra duplicate church.",
+      "The current municipality and national visitor sources permit publicly visitable locality updates for five existing church listings. The two Saint George monasteries in the Teleti area retain separate stable IDs and distinct public places."
+    ],
+    "hold": [
+      {
+        "name": "Iveron Icon convent in Martqopi",
+        "reason": "Confirmed currently active in the Patriarchate's 2024 documentary. The existing Plithos row ge-martqopi-iveron-convent correctly assigns direct Patriarchal authority. No new row."
+      },
+      {
+        "name": "Avtandariani monastery near Martqopi",
+        "reason": "Distinct location and current public source indicate functioning monastery. Need a current ecclesial authority source and exact dedication; older Cosmas and Damian project remains unconfirmed as matching this site.",
+        "sources": [
+          "https://madloba.info/ka/martqopi/kuda-poiti/martqopi-avtandariani-monastery/",
+          "https://karibche.ge/skhvadaskhva/skhvadaskhva/1695-ghmerthma-inebos-rom-gamochndes-mackhovris-khelthuqm"
+        ]
+      },
+      {
+        "name": "Saint Andrew monastery at Vaziani",
+        "reason": "The eparchy records the death and burial of its previous abbot in 2025. Exact public approach and current operating successor remain unverified.",
+        "sources": [
+          "https://mematiane.ge/eparchy.php?id=162"
+        ]
+      },
+      {
+        "name": "Bright Resurrection Church in Norio",
+        "reason": "Recent visitor evidence shows a distinct venue. Current service and ecclesial assignment evidence should be established directly.",
+        "sources": [
+          "https://madloba.info/ka/region-kvemo-kartli/churches/kviratskhoveli-church-norio/"
+        ]
+      },
+      {
+        "name": "Saint Lazarus Church in Sartichala",
+        "reason": "Separate historic parish and 2026 venue confirmed. The latest regular service evidence is too old to release without a current ecclesial confirmation."
       }
     ]
   }

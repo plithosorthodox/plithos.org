@@ -3,6 +3,15 @@
   "country": "ZM",
   "checked": "2026-11-15",
   "method": "Current official Patriarchate of Alexandria and Moscow Patriarchate records were reconciled body by body. Current official directories of other plausible canonical jurisdictions were checked where accessible. Search engines, maps, missionary organizations, and general directories were used only to discover possible bodies and coverage gaps. The overlapping Alexandrian and Moscow structures are recorded without deciding their competing territorial claims. Unnamed, count-only, proposed, historical, affiliation-unclear, and third-party-only identities remain unpublished.",
+  "contact_followup": {
+    "checked": "2026-12-16",
+    "result": "The Alexandrian metropolitan office publishes two telephone numbers. The Russian Church diocesan roster publishes the Zambia dean's email at the Chongwe parish and a separate contact email at Lusaka's Archangel Michael. The December Lusaka parish report discusses permanent construction as a future task. The current house church carries a city only. The Russian House is an earlier venue and is not used as its present address.",
+    "sources": [
+      "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-zampias/",
+      "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
+      "https://exarchate-africa.ru/novosti/na-prihode-arhangela-mihaila-v-stolicze-zambii-proshlo-sobranie-aktivnyh-prihozhan/"
+    ]
+  },
   "published_summary": {
     "existing_ax-zambia_parent": 1,
     "ax-zambia": 3,
@@ -82,6 +91,19 @@
       "sources": [
         "https://orthodox-world.org/en/c/238/zambia",
         "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-zamvia/?lang=en"
+      ]
+    },
+    {
+      "candidate_id": "zm-ax-luanshya-annunciation-and-chingola-affiliation",
+      "parent": "ax-zambia",
+      "country": "ZM",
+      "name": "Historic Annunciation Church in Luanshya and Saint Nectarios Church in Chingola",
+      "status": "hold pending current venue and governing authority evidence",
+      "reason": "Alexandrian reports identify the Annunciation in Luanshya and Saint Nectarios in Chingola, but the recent Moscow report names a separate Saint Demetrius parish and active building project in Luanshya, and the Chingola map entry assigns a different jurisdiction. The sources do not establish which historic premises are currently in use by each body.",
+      "sources": [
+        "https://orthodoxtimes.com/divine-liturgy-at-the-parish-of-st-andrew-in-kitwe-copperbelt/",
+        "https://orthodox-world.org/en/c/238/zambia",
+        "https://exarchate-africa.ru/novosti/proshlo-soveshhanie-po-stroitelstvu-hrama-svyatitelya-dimitriya-rostovskogo-v-g-luanshya-zambiya/"
       ]
     },
     {
