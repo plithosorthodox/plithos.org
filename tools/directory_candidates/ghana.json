@@ -5,8 +5,8 @@
   "method": "Current official patriarchal and archdiocesan records were used to establish named Eastern Orthodox bodies in Ghana. Search engines and maps were used only to discover competent first-party or direct official reporting. Count-only parishes, unnamed communities, ambiguous dedications, and scope-only jurisdictional claims remain unpublished.",
   "published_summary": {
     "existing_ax-accra_parent": 1,
-    "ax-accra": 18,
-    "new_subordinate_bodies": 18
+    "ax-accra": 19,
+    "new_subordinate_bodies": 19
   },
   "candidates": [
     {
@@ -15,7 +15,7 @@
       "country": "GH",
       "name": "Count-only remainder of Ghanaian parishes",
       "status": "hold until a current official body-level roster reconciles the totals",
-      "reason": "Current public reports do not agree on the aggregate. A 2025 Voice of Greece interview reports 35 Ghana parishes and 20 priests, while a 2026 Orthodox Missionary Fraternity report says 29 parishes operate across Ghana and Ivory Coast. Eighteen exact current named Ghana bodies are published. The aggregate remainder is not converted into guessed rows.",
+      "reason": "Current public reports do not agree on the aggregate. A 2025 Voice of Greece interview reports 35 Ghana parishes and 20 priests, while a 2026 Orthodox Missionary Fraternity report says 29 parishes operate across Ghana and Ivory Coast. Nineteen exact current named Ghana bodies are published. The aggregate remainder is not converted into guessed rows.",
       "sources": [
         "https://vog.ert.gr/ondemand/Metropolitan-Daniel-of-Accra-Ghana-on-oOur-Global-Voice-18-Apr-2025/?lang=en",
         "https://orthodoxmission.org.gr/2026/07/i-adelfotita-took-charge-of-the-fundraising-for-the-construction-of-the-churches-of-gkanas/"
@@ -60,17 +60,19 @@
   "official_jurisdiction_audit": [
     {
       "jurisdiction": "Patriarchate of Alexandria",
-      "result": "The current patriarchal register establishes the Holy Archdiocese of Accra and its Ghana, Ivory Coast, and Mali scope. Current official archdiocesan reporting identifies the eighteen Ghanaian bodies published here. Unnamed and count-only bodies remain held.",
+      "result": "The current patriarchal register establishes the Holy Archdiocese of Accra and its Ghana, Ivory Coast, and Mali scope. Current official archdiocesan reporting identifies the nineteen Ghanaian bodies published here. Unnamed and count-only bodies remain held.",
       "sources": [
         "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-accra/?lang=en",
-        "https://orthodoxtimes.com/ordinations-and-appointments-in-the-metropolis-of-accra/"
+        "https://orthodoxtimes.com/ordinations-and-appointments-in-the-metropolis-of-accra/",
+        "https://orthodoxiapost.com/index.php/2025/10/25/pastoral-visits-in-the-orthodox-archdiocese-of-accra-ghana/"
       ]
     },
     {
       "jurisdiction": "Moscow Patriarchate, Patriarchal Exarchate of Africa",
-      "result": "The current North African Diocese roster includes Ghana in territorial scope but does not list Ghana among its countries with active parishes. No row is published from scope alone.",
+      "result": "The current North African Diocese roster includes Ghana in territorial scope without an active parish. Its first liturgy in Ghana at the Russian House was documented in October 2026. A continuing program or named parish was not established by the report.",
       "sources": [
-        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
+        "https://exarchate-africa.ru/en/news/for-the-first-time-in-the-history-of-the-russian-orthodox-church-the-liturgy-was-celebrated-in-ghana/"
       ]
     },
     {
@@ -90,5 +92,60 @@
         "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
       ]
     }
-  ]
+  ],
+  "december_followup": {
+    "checked": "2026-12-16",
+    "observations": [
+      {
+        "row_id": "gh-ax-agona-abodom-john-theologian",
+        "reason": "Bishop Daniel of Accra reported on November 30, 2026 that renovation is under way after the church building became unsafe for worship. He expected completion in approximately two months. No reopening confirmation, alternate service venue or schedule found. The named parish community and location remain valid.",
+        "sources": [
+          "https://orthodoxmission.org.gr/2026/11/two-works-of-love-in-gkana-a-church-and-a-geothris/",
+          "https://orthodoxmission.org.gr/2026/10/renovation-of-the-church-of-st-john-the-theologian-in-gkana/"
+        ]
+      },
+      {
+        "row_id": "gh-ax-accra-transfiguration-cathedral",
+        "reason": "The diocesan partner university identifies the cathedral in Abeka La Paz. Its active public social feed mirrored by FindGlocal identifies the Flower Street worship venue and the same exact direct telephone in the Orthodox Directory. Keep V271 and the separate diocesan office contacts on the diocesan row. A business directory lists a competing older address and malformed landline. Do not publish the social profile as an own website without an accessible anonymous endpoint.",
+        "sources": [
+          "https://envi.ionio.gr/saint-cyril/en/staff/",
+          "https://www.findglocal.com/GH/Accra/107832654401730/Holy-Transfiguration-Orthodox-Cathedral---Accra",
+          "https://orthodox-world.org/en/i/28022/ghana/greater-accra-region/accra/cathedral/holy-transfiguration-orthodox-cathedral"
+        ]
+      },
+      {
+        "row_id": "gh-ax-accra-cyril-lucaris-school",
+        "reason": "The Orthodox Archdiocese of Accra and partner Ionian University officially established the Saint Cyril Lucaris School of Orthodox Theology and Culture in 2025. It operates at V271 Flower Street, Abeka Lapaz, GPS reference GA-463-4818, dedicated institutional email stcyrilschool2025@gmail.com. Hold separate row while this directory lacks a supported educational institution kind. This is not the prospective Pantainos building project.",
+        "sources": [
+          "https://envi.ionio.gr/saint-cyril/en/school/history/",
+          "https://envi.ionio.gr/saint-cyril/en/contact/",
+          "https://orthodoxiapost.com/index.php/2025/11/12/orthodox-theological-school-in-ghana-inaugurated/"
+        ]
+      },
+      {
+        "row_id": "gh-ax-gyaha-nativity-christ",
+        "reason": "The 2026 metropolitan visit to Nativity of Christ in Gyaha names Fr John Arthur. The 2025 visit to Nativity of Christ in Dwaha also names Fr John Arthur. Preserve the existing Gyaha row and keep Dwaha as an alias lead, not a duplicate. The historic Dawa directory entry claims Greater Accra; no comparable current exact authority ties it to a separate active congregation.",
+        "sources": [
+          "https://orthodoxtimes.com/the-first-pastoral-visit-to-the-orthodox-christian-community-of-gyaha/",
+          "https://orthodoxiapost.com/index.php/2025/10/25/pastoral-visits-in-the-orthodox-archdiocese-of-accra-ghana/",
+          "https://orthodox-world.oramaworld.com/en/i/28027/ghana/greater-accra-region/dawa/church/nativity-of-christ-orthodox-church"
+        ]
+      },
+      {
+        "row_id": "gh-ax-abrem-chapel",
+        "reason": "The World Orthodox Directory entry associates the Abrem community with Alexandria and Central Region, but no exact village among Abrem place names or current activity from the authority has been independently confirmed.",
+        "sources": [
+          "https://orthodox-world.org/en/i/28024/ghana/central-region/abrem/chapel/abrem-orthodox-community",
+          "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-akkras/"
+        ]
+      },
+      {
+        "row_id": "gh-ru-accra-russian-house",
+        "reason": "Moscow Exarchate explicitly describes its October 4, 2026 liturgy at the Russian House in Accra as a first, with any permanent parish a possibility. A repeat service or established venue program was not found, so hold.",
+        "sources": [
+          "https://exarchate-africa.ru/en/news/for-the-first-time-in-the-history-of-the-russian-orthodox-church-the-liturgy-was-celebrated-in-ghana/"
+        ]
+      }
+    ]
+  }
 }

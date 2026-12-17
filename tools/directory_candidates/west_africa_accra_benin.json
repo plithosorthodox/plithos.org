@@ -12,28 +12,29 @@
   "published_summary": {
     "by_country": {
       "BF": 1,
-      "CI": 15,
+      "CI": 18,
       "TG": 5
     },
     "by_parent": {
       "ax-accra": 14,
       "ax-benin": 4,
-      "ru-north-africa": 3
+      "ru-north-africa": 6
     },
     "by_rank": {
       "Cathedral": 1,
-      "Parish": 8,
+      "Parish": 10,
       "Parish or Chapel": 11,
-      "Patriarchal Church": 1
+      "Patriarchal Church": 1,
+      "Deanery": 1
     },
-    "total": 21,
-    "contact_bodies": 20,
-    "email_bodies": 20,
+    "total": 24,
+    "contact_bodies": 21,
+    "email_bodies": 21,
     "phone_bodies": 17,
-    "public_email_values": 20,
+    "public_email_values": 21,
     "public_phone_values": 30,
     "body_owned_sites": 0,
-    "address_bodies": 21
+    "address_bodies": 23
   },
   "zero_body_countries": [
     "ML"
@@ -113,12 +114,13 @@
       "candidate_id": "ci-ru-four-unnamed-parishes",
       "country": "CI",
       "parent": "ru-north-africa",
-      "name": "Four unnamed Russian Orthodox parishes in Ivory Coast",
+      "name": "Remaining unnamed Russian Orthodox parishes in Ivory Coast",
       "status": "hold - current aggregate without exact body identity",
-      "reason": "The current North African Diocese roster reports five Ivorian parishes but names only the Saint Seraphim of Sarov parish in Abidjan. The named parish is published and the four count-only remainder bodies remain held.",
+      "reason": "The North African Diocese roster lists five Ivorian parishes and names Saint Seraphim of Sarov in Abidjan. The Exarchate names additional parishes in Bingerville and Bonoua in separate liturgy reports. Publication follows these exact sources. The remainder is held without assigning an identity to an aggregate count.",
       "sources": [
         "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
-        "https://exarchate-africa.ru/en/news/metropolitan-konstantin-celebrated-the-divine-liturgy-in-the-capital-of-cote-divoire-concelebrated-by-clergy-from-four-west-african-countries/"
+        "https://exarchate-africa.ru/en/news/metropolitan-konstantin-celebrated-the-divine-liturgy-in-the-capital-of-cote-divoire-concelebrated-by-clergy-from-four-west-african-countries/",
+        "https://exarchate-africa.ru/novosti/v-preddverii-rozhdestva-hristova-v-kot-divuare-provedena-blagotvoritelnaya-akcziya/"
       ]
     },
     {
@@ -167,11 +169,11 @@
     },
     {
       "jurisdiction": "Moscow Patriarchate, Patriarchal Exarchate of Africa",
-      "result": "The current North African Diocese roster names one parish each in Burkina Faso, Ivory Coast, and Togo; all three are published with their public clergy-linked emails. Four additional count-only Ivorian parishes remain held. Mali has current visiting services but no parish in the competent roster.",
+      "result": "The North African Diocese roster identifies the West African Deanery from Abidjan and publishes a contact for the dean, who serves at Saint Seraphim of Sarov Parish there. Direct Exarchate reporting also establishes the Resurrection of Christ parish in Bingerville and the Apostle Thomas parish in Bonoua. Existing independently reported bodies in Burkina Faso and Togo remain published.",
       "sources": [
-        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
-        "https://exarchate-africa.ru/en/news/metropolitan-konstantin-of-zaraisk-celebrates-at-the-parish-of-st-ephraim-in-togo/",
-        "https://exarchate-africa.ru/en/news/metropolitan-konstantin-celebrated-the-divine-liturgy-in-the-capital-of-cote-divoire-concelebrated-by-clergy-from-four-west-african-countries/"
+        "https://exarchate-africa.ru/dioceses_cat/severo-afrikanskaya-eparhiya/",
+        "https://exarchate-africa.ru/novosti/v-rozhdestvenskuyu-noch-sostoyalis-torzhestva-na-prihode-voskreseniya-hristova-v-kot-divuare/",
+        "https://exarchate-africa.ru/novosti/v-preddverii-rozhdestva-hristova-v-kot-divuare-provedena-blagotvoritelnaya-akcziya/"
       ]
     },
     {
@@ -225,6 +227,61 @@
           "https://www.romfea.gr/patriarxeia-ts/patriarxeio-alexandreias/20042-poimantiki-episkepsi-mitropolitou-karthagenis-stin-algeria-foto"
         ]
       }
-    }
+    },
+    "ru_followup": [
+      {
+        "row_id": "ci-ru-west-african-deanery",
+        "reason": "The official diocesan roster names the intercountry West African Deanery and identifies it in the Côte d'Ivoire section. Its public role contact is listed under the Abidjan parish led by the same priest. Current Exarchate reporting identifies the dean directing clerical activity spanning Côte d'Ivoire, Benin, Burkina Faso and Togo and the West African dean also serves Niamey. Abidjan is supported as seat; no distinct office location or site. Keep child row parent links unchanged until the cross-file reparenting is coordinated. Pastoral activity in Niamey alone does not extend the formal deanery territory.",
+        "sources": [
+          "https://exarchate-africa.ru/dioceses_cat/severo-afrikanskaya-eparhiya/",
+          "https://exarchate-africa.ru/en/news/metropolitan-konstantin-celebrated-the-divine-liturgy-in-the-capital-of-cote-divoire-concelebrated-by-clergy-from-four-west-african-countries/",
+          "https://exarchate-africa.ru/en/news/the-dean-of-the-west-african-ecclesiastical-district-visited-niger/"
+        ]
+      },
+      {
+        "row_id": "ci-ru-bingerville-resurrection",
+        "reason": "The Exarchate and Ivorian news agency name the specific Russian Orthodox parish and the same rector. The parish business listing names Centre ACAFEL and the address, and the rector independently identifies ACAFEL Bingerville as his activity venue. The business listing telephone is not reproduced because the numbers published by the rector are event contacts and verification for a direct parish line is lacking. The website domain does not resolve and the parish social page redirects anonymous visitors to login; do not publish either as a working own site. Do not infer a historical jurisdiction or physical merge from 2022 similarly named entities.",
+        "sources": [
+          "https://exarchate-africa.ru/novosti/v-rozhdestvenskuyu-noch-sostoyalis-torzhestva-na-prihode-voskreseniya-hristova-v-kot-divuare/",
+          "https://www.goafricaonline.com/ci/821734-paroisse-orthodoxe-resurrection-centre-acafel",
+          "https://www.youtube.com/watch?v=-P2nouqnC9o"
+        ]
+      },
+      {
+        "row_id": "ci-ru-bonoua-apostle-thomas",
+        "reason": "Official December 28 2025 liturgy establishes active named parish, even though a 2024 church foundation is the latest exact evidence for the building itself. The current venue street, separate parish website or direct phone and email are not yet verified. Fr Nicolas Ncho participated by name and is also associated with the Abidjan Saint Seraphim parish; do not infer a Bonoua direct contact.",
+        "sources": [
+          "https://exarchate-africa.ru/novosti/v-preddverii-rozhdestva-hristova-v-kot-divuare-provedena-blagotvoritelnaya-akcziya/",
+          "https://exarchate-africa.ru/novosti/mitropolit-konstantin-sovershil-liturgiyu-i-chin-zakladki-hrama-apostola-fomy-v-kot-divuare/",
+          "https://exarchate-africa.ru/en/news/metropolitan-konstantin-celebrated-the-divine-liturgy-in-the-capital-of-cote-divoire-concelebrated-by-clergy-from-four-west-african-countries/"
+        ]
+      },
+      {
+        "row_id": "ci-ax-agboville-saint-nektarios",
+        "reason": "The 2022 Clerics of Saint Viator account identifies Agboville Saint Nektariat parish under the Alexandrian Archdiocese of Accra and Fr Albert Ebrin. Related older mission evidence mentions makeshift worship, with no current exact authority or venue. The April 2025 report mentions Cote d'Ivoire Moscow cleric Albert Essan and the 2024 report mentions Alexander Ebre as Saint Seraphim rector. Names and entity identities are not inferred to be the same. Hold.",
+        "sources": [
+          "https://viateurs.ca/wp-content/uploads/2022/06/fasoviat-avril-mai-2022.pdf#page=10",
+          "https://grforafrica.blogspot.com/2021/10/?m=0",
+          "https://orthodoxmission.org.gr/2025/06/the-miracle-of-the-holy-spirit-in-cote-divoire/"
+        ]
+      },
+      {
+        "row_id": "ci-ax-akoure-parish",
+        "reason": "The 2022 Clerics of Saint Viator account identifies a separately named Akouré locality parish toward Alépé under the Alexandrian authority and Fr Sébastien. No dedication, current first-party church activity, role contacts or visitor details verified. Hold.",
+        "sources": [
+          "https://viateurs.ca/wp-content/uploads/2022/06/fasoviat-avril-mai-2022.pdf#page=10",
+          "https://orthodoxmission.org.gr/2025/06/the-miracle-of-the-holy-spirit-in-cote-divoire/"
+        ]
+      },
+      {
+        "row_id": "tg-ru-lome-ephraim-nea-makri",
+        "reason": "The 2022 vicariate bulletin describes the predecessor community in Agoè. The 2026 rector interview describes using the same place as at the 2014 outset, but no exact street or address wording was verified. Preserve the current direct parish email and Lomé only; Agoè remains a neighborhood lead.",
+        "sources": [
+          "https://orthodoxie.com/wp-content/uploads/2022/12/bulletin_togo.pdf#page=13",
+          "https://exarchate-africa.ru/pressa-o-nas/russkaya-pravoslavnaya-czerkov-stala-dlya-nas-zemlej-obetovannoj-svyashhenniki-iz-benina-i-togo-o-puti-k-czerkvi/",
+          "https://exarchate-africa.ru/dioceses_cat/severo-afrikanskaya-eparhiya/"
+        ]
+      }
+    ]
   }
 }

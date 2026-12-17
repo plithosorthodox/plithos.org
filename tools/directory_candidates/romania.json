@@ -941,5 +941,77 @@
       "A mobile is listed as a church contact where the diocesan guide and a newer named role agree, or when the congregation publishes it directly.",
       "Physical worship areas at Celic Dere, Saon, and Halmyris have distinct dedications. Their locations within each monastery are recorded by the cited sources."
     ]
+  },
+  "covasna_harghita_contacts_and_first_parishes": {
+    "checked": "2026-12-16",
+    "new_ids": [
+      "ro-covasna-sfantu-gheorghe-nicholas-george-cathedral",
+      "ro-covasna-sfantu-gheorghe-parish-i",
+      "ro-covasna-sfantu-gheorghe-parish-v",
+      "ro-covasna-sfantu-gheorghe-parish-vii",
+      "ro-covasna-baraolt-parish",
+      "ro-covasna-baraolt-archangels-church",
+      "ro-covasna-baraolt-three-hierarchs-church",
+      "ro-covasna-capeni-nicholas",
+      "ro-covasna-araci-demetrius",
+      "ro-covasna-ariusd-dormition",
+      "ro-covasna-bacel-nicholas",
+      "ro-covasna-bicfalau-peter-paul",
+      "ro-covasna-chichis-holy-trinity",
+      "ro-covasna-belin-parish",
+      "ro-covasna-belin-dormition-chapel",
+      "ro-covasna-aita-seaca-symeon",
+      "ro-covasna-aita-mare-nicholas",
+      "ro-covasna-aita-medie-george",
+      "ro-covasna-arcus-nicholas",
+      "ro-covasna-batanii-mari-george",
+      "ro-covasna-bixad-demetrius",
+      "ro-covasna-valea-mare-spyridon",
+      "ro-covasna-ciumernic-forty-martyrs",
+      "ro-covasna-ciumernic-nicholas-cemetery-chapel",
+      "ro-covasna-acris-symeon-martha",
+      "ro-covasna-saramas-nicholas",
+      "ro-covasna-sita-buzaului-dormition",
+      "ro-covasna-intorsura-buzaului-trinity",
+      "ro-covasna-sancraieni-constantine-helen",
+      "ro-covasna-toplita-nicholas-cathedral",
+      "ro-covasna-zencani-presentation",
+      "ro-covasna-toplita-vale-ascension",
+      "ro-covasna-calimanel-parish"
+    ],
+    "updated_ids": [
+      "ro-covasna-deanery-sfantu-gheorghe",
+      "ro-covasna-deanery-buzaul-transilvan",
+      "ro-covasna-deanery-miercurea-ciuc",
+      "ro-covasna-deanery-calimani",
+      "ro-covasna-cathedral",
+      "ro-covasna-monastery-doamnei",
+      "ro-covasna-monastery-toplita",
+      "ro-covasna-monastery-fagetel",
+      "ro-covasna-monastery-marcus",
+      "ro-covasna-monastery-eparchial-centre",
+      "ro-covasna-monastery-izvoru-muresului",
+      "ro-covasna-monastery-valea-mare",
+      "ro-covasna-monastery-sita-buzaului",
+      "ro-covasna-monastery-comandau",
+      "ro-covasna-skete-dumbravioara",
+      "ro-covasna-skete-tulghes",
+      "ro-covasna-metoch-santionlunca",
+      "ro-covasna-skete-sfantul-vlasie",
+      "ro-covasna-skete-gura-izvorului"
+    ],
+    "sources": [
+      "https://episcopiacvhr.ro/manastiri-si-schituri/",
+      "https://protopopiatulortodox-sfgheorghe.ro/parohii-urbane/",
+      "https://protopopiatulortodox-sfgheorghe.ro/parohii-rurale/",
+      "https://protopopiatulortodox-sfgheorghe.ro/parohii-misionare/",
+      "https://hargitamegye.ro/wp-content/uploads/2023/08/SF8-CULT-PATJ-HR.pdf#page=198"
+    ],
+    "notes": [
+      "The Diocese reports 124 parishes as of the end of 2025. The deanery site labels its lists as in progress. Unnamed remainders are open.",
+      "The three numbered Sfântu Gheorghe parishes use the same cathedral. The cathedral is an episcopal chapel under the diocese. Each of the three parish entries gives its own published clergy contact.",
+      "The former and present Orthodox worship sites in Baraolt and Belin have separate identities where the first-party source describes both. The Bodoș and Herculian assignments and present use need reconciliation.",
+      "The diocesan monastic roster supplies public phone contacts. It explicitly assigns Gura Izvorului to Toplița Monastery, which carries the shared phone numbers."
+    ]
   }
 }

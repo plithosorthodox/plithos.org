@@ -44,7 +44,9 @@
     "ge-batumi": 29,
     "ge-skhalta": 8,
     "ge-chqondidi": 26,
-    "ge-tsageri": 21
+    "ge-tsageri": 21,
+    "ge-mestia": 30,
+    "ge-senaki": 10
   },
   "candidates": [
     {
@@ -5213,5 +5215,162 @@
     ],
     "held_id": "ge-tsageri-lentekhi-david-builder-cathedral",
     "held_reason": "The municipality account was suspended on recheck. The municipal and cadastral records establish the historic church. Fresh worship evidence for this cathedral is still needed."
+  },
+  "mestia_upper_svaneti_first_and_second": [
+    {
+      "checked": "2026-12-16",
+      "scope": "Mestia and Upper Svaneti first packet",
+      "authority": [
+        "https://patriarchate.ge/eparchs/24",
+        "https://patriarchate.ge/sinodi/member/23",
+        "https://mematiane.ge/product-details.php?id=10756"
+      ],
+      "covered": [
+        "ge-mestia-mestia-resurrection-cathedral",
+        "ge-mestia-mestia-seti-saint-george",
+        "ge-mestia-mestia-elijah-the-tishbite-convent",
+        "ge-mestia-mestia-saint-hilarion-the-georgian-monastery",
+        "ge-mestia-latali-matskhvarishi-ascension",
+        "ge-mestia-latali-ienashi-prophet-jonah",
+        "ge-mestia-latali-tanghili-archangel-michael",
+        "ge-mestia-tskhumari-nativity-christ",
+        "ge-mestia-mulakhi-majvdieri-holy-trinity",
+        "ge-mestia-mulakhi-chvabiani-archangel-michael",
+        "ge-mestia-mulakhi-lakhiri-john-the-theologian",
+        "ge-mestia-mulakhi-cholashi-saint-george",
+        "ge-mestia-ipari-nakipari-saint-george",
+        "ge-mestia-ipari-zegani-theotokos",
+        "ge-mestia-kala-khe-saints-cyricus-julitta"
+      ],
+      "notes": [
+        "No ge-mestia child shard in checkout at 2fd901bd. Diocese has already published its own current telephone. The synod membership marks the Cathedral address at 2 Tetnuldi Street. Its main role telephone is not attributed independently to the Cathedral.",
+        "The cathedral's resident women's community uses that same publicly documented worship site. No separate physical-site row. The Prophet Elijah convent and Hilarion the Georgian monastery are separately documented and mapped from the Cathedral.",
+        "Church records distinguish the older Seti Saint George physical venue from the present cathedral, and the Nakipari Saint George in village Ipari from Mestia's Seti Saint George. 'Jgrag' is a regional Saint George name and does not indicate one church. Some tourism results conflate the Seti and Nakipari names, so they were not used for those locations.",
+        "The four distinct Mulakhi churches are named together in the church roster as places with regular services and sanctuary attendants. Chvabiani Archangel Michael is separate from its historic Saviour Church, a distinction named in the municipal inventory.",
+        "Current national tourism coverage names Khe village and its annual Lagurka observance. The ecclesial dossier names the rector. The historic monastic designation is not applied to this contemporary church.",
+        "Latali Prophet Jonah Church and Tanghili Archangel Michael Church are established worship venues. The source alternates historical monastic descriptions and documented former construction, so one row for each worship site without a separate proposed monastery at the same grounds.",
+        "No independently corroborated role phone, email or own answering website in this group."
+      ],
+      "hold": [
+        {
+          "name": "Lamaria Dormition in Ushguli",
+          "reason": "Active jurisdiction as of July 2026 but monastics departed and services were suspended in August 2026. Search for later first party reopening before publication.",
+          "url": "https://mtisambebi.ge/news/item/1866-"
+        },
+        {
+          "name": "Saint Nicholas chapel at eparchial residence",
+          "reason": "Canonical identity confirmed, but same address possibly as office or cathedral and public independent access not established.",
+          "url": "https://mematiane.ge/product-details.php?id=10756"
+        },
+        {
+          "name": "Saint Barbara in Kala",
+          "reason": "Rector named. Still checking precise village and separate entrance from Lagurka. Do not attach address at Khe without corroboration.",
+          "url": "https://mematiane.ge/product-details.php?id=10756"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-16",
+      "scope": "Mestia and Upper Svaneti second packet",
+      "authority": [
+        "https://patriarchate.ge/eparchs/24",
+        "https://mematiane.ge/product-details.php?id=10756"
+      ],
+      "covered": [
+        "ge-mestia-mestia-lekhtagi-dormition",
+        "ge-mestia-mestia-laghami-transfiguration",
+        "ge-mestia-lenjeri-transfiguration",
+        "ge-mestia-lenjeri-exaltation-cross",
+        "ge-mestia-chuberi-kvemo-marghi-saint-andrew",
+        "ge-mestia-khaishi-saint-george",
+        "ge-mestia-nakra-nativity-theotokos",
+        "ge-mestia-nakra-saint-tamar",
+        "ge-mestia-lakhamula-saint-george",
+        "ge-mestia-tsvirimi-transfiguration",
+        "ge-mestia-ieli-transfiguration",
+        "ge-mestia-khe-saint-barbara",
+        "ge-mestia-becho-chokhuldi-saviour",
+        "ge-mestia-becho-guli-archangel-gabriel",
+        "ge-mestia-becho-ushkhvanari-theotokos"
+      ],
+      "notes": [
+        "Fifteen distinct additional sites. The Metropolitan confirms standing Lekhtagi and Laghami worship alongside the Seti church. Laghami, Lenjeri, Ieli and Tsvirimi each have distinct Transfiguration buildings and clergy accounts or assignments. Lenjeri's Holy Cross site is explicitly separately reopened.",
+        "Saint Andrew in Chuberi is attributed by its current site counterpart to Kvemo Marghi, within the municipality's officially listed Chuberi administrative unit. The separate neighboring Saint Nicholas remains pending because two Church accounts place it in Lakhani and Lakhami. The municipality identifies those as different villages under different administrative units.",
+        "Consecration, current role coverage or reopening for Becho's three sites comes from its Georgian church roster. The modern municipal legal text explicitly lists Ushkhvanari. Both source accounts call Ushkhvanari's venue Mother of God and apply competing Dormition and Nativity titles. Keep one public row under the common title, pending independent evidence of two physical venues.",
+        "Nakra's Nativity service is documented by the worshipping community with exact reopening in 2012. Queen Tamar has a separate named 2019 clerical assignment corroborated by the bishop's recorded promotion of its priest.",
+        "St Barbara's in Khe is physically separate from Lagurka uphill with different dedication, and Kalas roster documents separate altar reconsecration and same rector.",
+        "No standalone source for current telephone, email or institutional website. The unofficial Saunje guide names a role contact for Lekhtagi, Laghami and Tsvirimi, but the age and church ownership/authorization of the details could not be verified against official contact data."
+      ],
+      "hold": [
+        {
+          "name": "Saint Nicholas in Lakhami or Lakhani",
+          "reason": "Canonical regular services documented, but the two source spellings denote separate villages in the public municipality roster.",
+          "url": "https://mematiane.ge/product-details.php?id=10756"
+        },
+        {
+          "name": "Holy Archangels in Luha",
+          "reason": "Consecration documented in 2011. Exact site awaits comparison of the recently consecrated church to multiple nearby mapped/heritage structures.",
+          "url": "https://mematiane.ge/product-details.php?id=10756"
+        },
+        {
+          "name": "Holy Archangels Church at Pkhutreri in Etseri",
+          "reason": "Venue and earlier priest assignment established, but current active church versus planned monastery requires more recent corroboration within Etseri's three worship sites.",
+          "url": "https://mematiane.ge/church.php?id=1544"
+        },
+        {
+          "name": "Ushguli Lamaria",
+          "reason": "No verified reopening since August 2026 suspension.",
+          "url": "https://mtisambebi.ge/news/item/1866-"
+        }
+      ]
+    }
+  ],
+  "senaki_chkhorotsqu_first": {
+    "checked": "2026-12-16",
+    "scope": "Eparchy of Senaki and Chkhorotsqu, first packet",
+    "authority": [
+      "https://patriarchate.ge/eparchs/25",
+      "https://sazu.ge/posts/post/2971",
+      "https://sazu.ge/posts/post/2994"
+    ],
+    "covered": [
+      "ge-senaki-senaki-john-the-baptist-cathedral",
+      "ge-senaki-senaki-saint-alexi-shushania",
+      "ge-senaki-teklati-nativity-theotokos-convent",
+      "ge-senaki-menji-archangels-convent",
+      "ge-senaki-eki-three-holy-hierarchs",
+      "ge-senaki-senaki-sakalandarishvilo-saint-george",
+      "ge-senaki-nokalakevi-forty-martyrs",
+      "ge-senaki-chkhorotsqu-david-builder-cathedral",
+      "ge-senaki-taia-otsindale-saint-george-monastery",
+      "ge-senaki-kirtskhi-saint-george"
+    ],
+    "notes": [
+      "No Senaki child shard at comparison. The July 2026 Patriarchate releases identify flourishing worship at the Senaki Cathedral and Teklati Convent. A robust recent replacement diocesan bishop assignment has not been found and none is carried in venue records.",
+      "The current title of Menji is given by the Patriarchate newsletter's current-order record. The former men's monastery label in the old church roster is not used for current status. The dedicated Saint Alexi burial chapel shares the Menji grounds; Saint Alexi Church at the Senaki Orthodox school is a distinct public worship location.",
+      "The school's own official history explicitly welcomes lay congregation to services. The site's bylaws address matches the school grounds. No school telephone or admission email is assigned to the worship row.",
+      "The Three Holy Hierarchs church was separately built and consecrated in 2024. Eki's older Saint John monastery precinct is distinct and still requires a present worship or community confirmation.",
+      "Nokalakevi has past named ecclesial appointment and a current visitor source explicitly confirms liturgy still occurs. Geographic address is the actual church inside the historic complex. Reserve museum telephone is not a church contact.",
+      "Chkhorotsqu Cathedral is separately named in the church-sponsored nationwide 2024 and 2025 worship gathering schedules and historic diocesan interviews. Kirtskhi's present village source names the November 2026 feast vigil and liturgy, corroborated by the Georgian ecclesial registry.",
+      "Otsindale's restoration and canonical consecration are confirmed directly by Patriarchate television. One venue includes the church and same monastery complex.",
+      "No verified separate current own telephone, email or website in this batch. A 2005-style short local Teklati number was omitted from current contact because it could not be reconfirmed."
+    ],
+    "hold": [
+      {
+        "name": "Eki Saint John the Baptist historic monastery",
+        "reason": "Exact building and recently improved access road confirmed. Current regular worship or functioning monastic community unverified.",
+        "url": "https://1tv.ge/news/senakis-sofel-ekshi-mdebare-ioane-natlismcemlis-sakhelobis-samonastro-kompleqss-kulturuli-memkvidreobis-udzravi-dzeglis-statusi-mienicha/"
+      },
+      {
+        "name": "Saint George in Chkhorotsqu town",
+        "reason": "2009 canonical appointment and environmental plan exist. Contemporary venue map search largely identifies the separate Kveda Chkhorotsqu church, so defer town or village assignment until current primary identification.",
+        "url": "https://mematiane.ge/subproduct-details.php?id=13706"
+      },
+      {
+        "name": "Dormition in Dzveli Senaki",
+        "reason": "2009 official clergy appointment known, but current mapping identifies Nativity of Christ in Dzveli Senaki. Verify distinct venue or dedication before publishing.",
+        "url": "https://mematiane.ge/subproduct-details.php?id=14669"
+      }
+    ]
   }
 }

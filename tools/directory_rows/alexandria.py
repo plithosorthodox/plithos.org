@@ -92,7 +92,8 @@ ROWS = [
       rank="Archdiocese",
       local=u"ΙΕΡΑ ΜΗΤΡΟΠΟΛΗ ΑΚΚΡΑΣ",
       seat="Accra", country="GH",
-      address=["Orthodox Church Ghana, V271 Flower Str, Abeka Lapaz, Accra, Ghana (P.O. Box LG 274. Legon-Accra, Ghana)."],
+      address=["Orthodox Church Ghana, V271 Flower Str, Abeka Lapaz",
+               "Accra, Ghana", "P.O. Box LG 274, Legon-Accra, Ghana"],
       sources=[AX + "iera-mitropoli-akkras/",
                AX + "holy-archdiocese-of-accra/?lang=en"]),
 

@@ -10552,5 +10552,332 @@
         }
       ]
     }
-  ]
+  ],
+  "ba_dabar_gazette_municipalities_corrections": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "authority_source": "https://osvukloznica.edu.rs/wp-content/uploads/2021/02/%D0%93%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA%20%D0%A1%D0%9F%D0%A6%20%D1%98%D0%B0%D0%BD%D1%83%D0%B0%D1%80%202021.%20%D0%9F%D0%9E%D0%A1%D0%9B%D0%95%D0%94%D0%8A%D0%95.pdf#page=6",
+    "decision_rows": [
+      {
+        "id": "ba-sr-db-andricgrad-church-municipality",
+        "decision": "479/20",
+        "child": "ba-sr-db-andricgrad-saint-prince-lazar",
+        "evidence": [
+          "https://osvukloznica.edu.rs/wp-content/uploads/2021/02/%D0%93%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA%20%D0%A1%D0%9F%D0%A6%20%D1%98%D0%B0%D0%BD%D1%83%D0%B0%D1%80%202021.%20%D0%9F%D0%9E%D0%A1%D0%9B%D0%95%D0%94%D0%8A%D0%95.pdf#page=6",
+          "https://www.mitropolijadabrobosanska.org/vijest3292.html"
+        ],
+        "finding": "The official Serbian Orthodox Church Gazette records this distinct church municipality in the municipality and deanery stated. Current worship evidence verifies continuity at the selected venue."
+      },
+      {
+        "id": "ba-sr-db-sokolovici-rudo-church-municipality",
+        "decision": "480/20",
+        "child": "ba-sr-db-sokolovici-rudo-new-martyrs-jasenovac",
+        "evidence": [
+          "https://osvukloznica.edu.rs/wp-content/uploads/2021/02/%D0%93%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA%20%D0%A1%D0%9F%D0%A6%20%D1%98%D0%B0%D0%BD%D1%83%D0%B0%D1%80%202021.%20%D0%9F%D0%9E%D0%A1%D0%9B%D0%95%D0%94%D0%8A%D0%95.pdf#page=6",
+          "https://www.mitropolijadabrobosanska.org/vijest3335.html"
+        ],
+        "finding": "The official Serbian Orthodox Church Gazette records this distinct church municipality in the municipality and deanery stated. Current worship evidence verifies continuity at the selected venue."
+      },
+      {
+        "id": "ba-sr-db-mioce-church-municipality",
+        "decision": "481/20",
+        "child": "ba-sr-db-mioce-saint-nicholas-of-zhicha",
+        "evidence": [
+          "https://osvukloznica.edu.rs/wp-content/uploads/2021/02/%D0%93%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA%20%D0%A1%D0%9F%D0%A6%20%D1%98%D0%B0%D0%BD%D1%83%D0%B0%D1%80%202021.%20%D0%9F%D0%9E%D0%A1%D0%9B%D0%95%D0%94%D0%8A%D0%95.pdf#page=6",
+          "https://www.mitropolijadabrobosanska.org/rudo.html",
+          "https://opstinarudo.com/religija/"
+        ],
+        "finding": "The official Serbian Orthodox Church Gazette records this distinct church municipality in the municipality and deanery stated. Current worship evidence verifies continuity at the selected venue."
+      },
+      {
+        "id": "ba-sr-db-mokronozi-church-municipality",
+        "decision": "482/20",
+        "child": "ba-sr-db-mokronoge-saint-mary-magdalene",
+        "evidence": [
+          "https://osvukloznica.edu.rs/wp-content/uploads/2021/02/%D0%93%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA%20%D0%A1%D0%9F%D0%A6%20%D1%98%D0%B0%D0%BD%D1%83%D0%B0%D1%80%202021.%20%D0%9F%D0%9E%D0%A1%D0%9B%D0%95%D0%94%D0%8A%D0%95.pdf#page=6",
+          "https://www.spc.rs/sr/news/4813.osvecen-hram-svete-marije-magdaline-u-mokronogama.html",
+          "https://lat.rtrs.tv/vijesti/vijest.php?id=609686"
+        ],
+        "finding": "The official Serbian Orthodox Church Gazette records this distinct church municipality in the municipality and deanery stated. Current worship evidence verifies continuity at the selected venue."
+      },
+      {
+        "id": "ba-sr-db-zakomo-church-municipality",
+        "decision": "483/20",
+        "child": "ba-sr-db-zakomo-saint-marina",
+        "evidence": [
+          "https://osvukloznica.edu.rs/wp-content/uploads/2021/02/%D0%93%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA%20%D0%A1%D0%9F%D0%A6%20%D1%98%D0%B0%D0%BD%D1%83%D0%B0%D1%80%202021.%20%D0%9F%D0%9E%D0%A1%D0%9B%D0%95%D0%94%D0%8A%D0%95.pdf#page=6",
+          "https://www.rogatica.ba/?p=25083",
+          "https://www.mitropolijadabrobosanska.org/rogatica.html"
+        ],
+        "finding": "The official Serbian Orthodox Church Gazette records this distinct church municipality in the municipality and deanery stated. Current worship evidence verifies continuity at the selected venue."
+      },
+      {
+        "id": "ba-sr-db-brankovici-church-municipality",
+        "decision": "484/20",
+        "child": "ba-sr-db-brankovici-synaxis-serbian-saints",
+        "evidence": [
+          "https://osvukloznica.edu.rs/wp-content/uploads/2021/02/%D0%93%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA%20%D0%A1%D0%9F%D0%A6%20%D1%98%D0%B0%D0%BD%D1%83%D0%B0%D1%80%202021.%20%D0%9F%D0%9E%D0%A1%D0%9B%D0%95%D0%94%D0%8A%D0%95.pdf#page=6",
+          "https://www.rogatica.ba/?p=27661",
+          "https://www.mitropolijadabrobosanska.org/borike.html"
+        ],
+        "finding": "The official Serbian Orthodox Church Gazette records this distinct church municipality in the municipality and deanery stated. Current worship evidence verifies continuity at the selected venue."
+      },
+      {
+        "id": "ba-sr-db-jasik-church-municipality",
+        "decision": "485/20",
+        "child": "ba-sr-db-jasik-beheading-saint-john-baptist",
+        "evidence": [
+          "https://osvukloznica.edu.rs/wp-content/uploads/2021/02/%D0%93%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA%20%D0%A1%D0%9F%D0%A6%20%D1%98%D0%B0%D0%BD%D1%83%D0%B0%D1%80%202021.%20%D0%9F%D0%9E%D0%A1%D0%9B%D0%95%D0%94%D0%8A%D0%95.pdf#page=6",
+          "https://www.mitropolijadabrobosanska.org/vijest3334.html",
+          "https://www.mitropolijadabrobosanska.org/vijest3120.html"
+        ],
+        "finding": "The official Serbian Orthodox Church Gazette records this distinct church municipality in the municipality and deanery stated. Current worship evidence verifies continuity at the selected venue."
+      },
+      {
+        "id": "ba-sr-db-cavarine-church-municipality",
+        "decision": "486/20",
+        "child": "ba-sr-db-cavarine-first-ecumenical-council",
+        "evidence": [
+          "https://osvukloznica.edu.rs/wp-content/uploads/2021/02/%D0%93%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA%20%D0%A1%D0%9F%D0%A6%20%D1%98%D0%B0%D0%BD%D1%83%D0%B0%D1%80%202021.%20%D0%9F%D0%9E%D0%A1%D0%9B%D0%95%D0%94%D0%8A%D0%95.pdf#page=6",
+          "https://www.mitropolijadabrobosanska.org/vijest3268.html",
+          "https://www.mitropolijadabrobosanska.org/vijest3047.html"
+        ],
+        "finding": "The official Serbian Orthodox Church Gazette records this distinct church municipality in the municipality and deanery stated. Current worship evidence verifies continuity at the selected venue."
+      },
+      {
+        "id": "ba-sr-db-stjenice-church-municipality",
+        "decision": "487/20",
+        "child": "ba-sr-db-han-stjenice-all-saints",
+        "evidence": [
+          "https://osvukloznica.edu.rs/wp-content/uploads/2021/02/%D0%93%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA%20%D0%A1%D0%9F%D0%A6%20%D1%98%D0%B0%D0%BD%D1%83%D0%B0%D1%80%202021.%20%D0%9F%D0%9E%D0%A1%D0%9B%D0%95%D0%94%D0%8A%D0%95.pdf#page=6",
+          "https://www.mitropolijadabrobosanska.org/2012-6.html",
+          "https://www.princip.news/vijesti/sokolac-praznicne-sluzbe-i-nalaganje-badnjaka-u-tri-manastira-i-9-crkava"
+        ],
+        "finding": "The official Serbian Orthodox Church Gazette records this distinct church municipality in the municipality and deanery stated. Current worship evidence verifies continuity at the selected venue."
+      },
+      {
+        "id": "ba-sr-db-podgrab-church-municipality",
+        "decision": "488/20",
+        "child": "ba-sr-db-podgrab-ascension",
+        "evidence": [
+          "https://osvukloznica.edu.rs/wp-content/uploads/2021/02/%D0%93%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA%20%D0%A1%D0%9F%D0%A6%20%D1%98%D0%B0%D0%BD%D1%83%D0%B0%D1%80%202021.%20%D0%9F%D0%9E%D0%A1%D0%9B%D0%95%D0%94%D0%8A%D0%95.pdf#page=6",
+          "https://www.mitropolijadabrobosanska.org/vijest3269.html",
+          "https://katera.news/lat/raspored-bozicnih-bogosluzenja-u-hramovima-u-istocnom-sarajevu-i-sarajevu-4"
+        ],
+        "finding": "The official Serbian Orthodox Church Gazette records this distinct church municipality in the municipality and deanery stated. Current worship evidence verifies continuity at the selected venue."
+      },
+      {
+        "id": "ba-sr-db-hresa-church-municipality",
+        "decision": "2117/20",
+        "child": "ba-sr-db-hresa-parish",
+        "evidence": [
+          "https://osvukloznica.edu.rs/wp-content/uploads/2021/02/%D0%93%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA%20%D0%A1%D0%9F%D0%A6%20%D1%98%D0%B0%D0%BD%D1%83%D0%B0%D1%80%202021.%20%D0%9F%D0%9E%D0%A1%D0%9B%D0%95%D0%94%D0%8A%D0%95.pdf#page=6",
+          "https://www.mitropolijadabrobosanska.org/vijest2552.html",
+          "https://www.mitropolijadabrobosanska.org/vijest3090.html"
+        ],
+        "finding": "The official Serbian Orthodox Church Gazette records this distinct church municipality in the municipality and deanery stated. Current worship evidence verifies continuity at the selected venue."
+      }
+    ],
+    "additional": [
+      {
+        "id": "ba-sr-db-foca-nova-church-municipality",
+        "sources": [
+          "https://www.mitropolijadabrobosanska.org/vijest3243.html",
+          "https://mitropolija.com/2024/05/21/pobratimski-sabor-horova-u-foci/"
+        ]
+      },
+      {
+        "id": "ba-sr-db-foca-fifth-parish",
+        "sources": [
+          "https://osvukloznica.edu.rs/wp-content/uploads/2021/02/%D0%93%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA%20%D0%A1%D0%9F%D0%A6%20%D1%98%D0%B0%D0%BD%D1%83%D0%B0%D1%80%202021.%20%D0%9F%D0%9E%D0%A1%D0%9B%D0%95%D0%94%D0%8A%D0%95.pdf#page=6",
+          "https://www.mitropolijadabrobosanska.org/vijest3243.html"
+        ]
+      },
+      {
+        "id": "ba-sr-db-pale-parish-6",
+        "sources": [
+          "https://www.mitropolijadabrobosanska.org/vijest3334.html",
+          "https://www.mitropolijadabrobosanska.org/vijest3346.html"
+        ]
+      },
+      {
+        "id": "ba-sr-db-sokolac-parish-3",
+        "sources": [
+          "https://www.mitropolijadabrobosanska.org/vijest3334.html",
+          "https://www.mitropolijadabrobosanska.org/vijest3228.html"
+        ]
+      },
+      {
+        "id": "ba-sr-db-cajnice-parish-1",
+        "sources": [
+          "https://www.mitropolijadabrobosanska.org/vijest3330.html",
+          "https://www.mitropolijadabrobosanska.org/cajnice.html"
+        ]
+      },
+      {
+        "id": "ba-sr-db-cajnice-parish-2",
+        "sources": [
+          "https://spc.rs/sr/news/iz-zivota-crkve/9094.restaurirano-cajnicko-jevandelje.html",
+          "https://www.mitropolijadabrobosanska.org/cajnice.html"
+        ]
+      }
+    ],
+    "notes": [
+      "The municipality and parish of Vučija Luka were renamed to Hreša by adjacent decisions 2117/20 and 2118/20. Their canonical seat is Hreša and the active Saint Panteleimon church remains in Vučija Luka.",
+      "Han Stjenice is civil Rogatica, while its canonically established municipality is under Sokolac-Pale Deanery. The consecration notice independently resolves civil locality.",
+      "The Gazette's AEM 2105/20 expressly combines former Fifth and Sixth parishes into a New Fifth Foča parish centered on Saint Sava. Current 2026 diocesan news identifies Foča-Nova Church Municipality directly at Saint Sava. The pre-existing generic Foča Church Municipality is retained for the distinct Saint Nicholas church.",
+      "Both Turbe and Vitovlje Church Municipalities were already corrected in the active publication worktree using decisions 490/20 and 489/20, respectively. They are omitted from this later correction packet to avoid duplicating the rows.",
+      "The 2026 article calls Jasik a filial church while the Gazette establishes Jasik as a Church Municipality. The directory records the church's local entity, not a separate assignment to one of the concelebrating named parish priests."
+    ],
+    "held": [
+      {
+        "candidate": "First and Second Han Pijesak parishes",
+        "reason": "The 2020 decree established the second and redefined the first and second boundaries. Contemporary sources mention active Han Pijesak clergy and shared church ceremonies but do not identify today's separate roles. Preserve the already verified common Church Municipality pending direct current confirmation.",
+        "sources": [
+          "https://osvukloznica.edu.rs/wp-content/uploads/2021/02/%D0%93%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA%20%D0%A1%D0%9F%D0%A6%20%D1%98%D0%B0%D0%BD%D1%83%D0%B0%D1%80%202021.%20%D0%9F%D0%9E%D0%A1%D0%9B%D0%95%D0%94%D0%8A%D0%95.pdf#page=6",
+          "https://www.mitropolijadabrobosanska.org/vijest3309.html"
+        ]
+      },
+      {
+        "candidate": "Older Čajniče phone 058 316 104 and `krasnica.rs.sr`",
+        "reason": "Municipal listing is for the correct public body but is stale on its web address, while the Church Municipality's current first-party domain already lists two separate office lines and an official mailbox. Prefer the current contact door.",
+        "sources": [
+          "https://www.cocajnice.com/",
+          "https://opstinacajnice.rs.ba/%D1%98%D0%B0%D0%B2%D0%BD%D0%B5-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B5/"
+        ]
+      }
+    ],
+    "released_ids": [
+      "ba-sr-db-andricgrad-church-municipality",
+      "ba-sr-db-sokolovici-rudo-church-municipality",
+      "ba-sr-db-mioce-church-municipality",
+      "ba-sr-db-mokronozi-church-municipality",
+      "ba-sr-db-zakomo-church-municipality",
+      "ba-sr-db-brankovici-church-municipality",
+      "ba-sr-db-jasik-church-municipality",
+      "ba-sr-db-cavarine-church-municipality",
+      "ba-sr-db-stjenice-church-municipality",
+      "ba-sr-db-podgrab-church-municipality",
+      "ba-sr-db-hresa-church-municipality",
+      "ba-sr-db-foca-nova-church-municipality",
+      "ba-sr-db-foca-fifth-parish",
+      "ba-sr-db-pale-parish-6",
+      "ba-sr-db-sokolac-parish-3",
+      "ba-sr-db-cajnice-parish-1",
+      "ba-sr-db-cajnice-parish-2"
+    ],
+    "updated_ids": [
+      "ba-sr-db-andricgrad-saint-prince-lazar",
+      "ba-sr-db-sokolovici-rudo-new-martyrs-jasenovac",
+      "ba-sr-db-mioce-saint-nicholas-of-zhicha",
+      "ba-sr-db-mokronoge-saint-mary-magdalene",
+      "ba-sr-db-zakomo-saint-marina",
+      "ba-sr-db-brankovici-synaxis-serbian-saints",
+      "ba-sr-db-jasik-beheading-saint-john-baptist",
+      "ba-sr-db-cavarine-first-ecumenical-council",
+      "ba-sr-db-han-stjenice-all-saints",
+      "ba-sr-db-podgrab-ascension",
+      "ba-sr-db-hresa-parish",
+      "ba-sr-db-foca-saint-sava-cathedral"
+    ],
+    "before_shard_rows": 230,
+    "after_shard_rows": 247
+  },
+  "ba_dabar_kasindo_vojkovici_parish_followup": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "branch": "Sarajevo Deanery, Metropolitanate of Dabar-Bosna",
+    "authority": {
+      "id": "ba-sr-db-kasindo-church-municipality",
+      "sources": [
+        "https://www.svetivasilije-is.org/pages/parohija-ljetopis",
+        "https://www.mitropolijadabrobosanska.org/vijest1597.html",
+        "https://katera.news/praznik-svetog-varnave-hvostanskog-na-vranjesu-vazno-mjesto-okupljanja-vjernika"
+      ],
+      "proof": "The former governing parish provides a direct historical statement that a separate Kasindo Church Municipality was established in 1998. The diocesan records verify that both numbered Kasindo parishes still function in 2026. The local church profile directly identifies Saint Varnava on Vranješ as serving both parishes. The 2026 priest interview names the First Parish priest as rector, but both parishes use the church, so the municipality is the appropriate parent.",
+      "rector_source": "https://www.srna.rs/novost/1420795/pri-kraju-oslikavanje-hrama-svetog-varnave-na-vranjesu"
+    },
+    "additional_parishes": [
+      {
+        "id": "ba-sr-db-kasindo-first-parish",
+        "sources": [
+          "https://www.mitropolijadabrobosanska.org/vijest3368.html",
+          "https://www.mitropolijadabrobosanska.org/vijest1597.html"
+        ]
+      },
+      {
+        "id": "ba-sr-db-kasindo-second-parish",
+        "sources": [
+          "https://www.mitropolijadabrobosanska.org/vijest3226.html",
+          "https://www.mitropolijadabrobosanska.org/vijest1597.html"
+        ]
+      },
+      {
+        "id": "ba-sr-db-vojkovici-first-parish",
+        "sources": [
+          "https://www.mitropolijadabrobosanska.org/vijest3374.html",
+          "https://www.mitropolijadabrobosanska.org/vojkovici.html"
+        ]
+      },
+      {
+        "id": "ba-sr-db-vojkovici-second-parish",
+        "sources": [
+          "https://www.mitropolijadabrobosanska.org/vijest3341.html",
+          "https://www.mitropolijadabrobosanska.org/vojkovici.html"
+        ]
+      },
+      {
+        "id": "ba-sr-db-blazuj-second-parish",
+        "sources": [
+          "https://www.mitropolijadabrobosanska.org/vijest3374.html",
+          "https://www.mitropolijadabrobosanska.org/blazuj.html"
+        ]
+      },
+      {
+        "id": "ba-sr-db-istocno-novo-sarajevo-first-parish",
+        "sources": [
+          "https://www.mitropolijadabrobosanska.org/vijest3374.html",
+          "https://www.mitropolijadabrobosanska.org/vijest3226.html"
+        ]
+      }
+    ],
+    "chapels_and_memorials": {
+      "id": "ba-sr-db-kasindo-memorial-worship-site",
+      "proof": "Named local public site with repeated Orthodox parastas on the same outdoor memorial each year; 2021, 2025 and 2026 confirmations in public reporting. This is a different physical location from Saint Demetrius Chapel in Veljine."
+    },
+    "held": [
+      {
+        "name": "Predecessor Vranješ chapel",
+        "reason": "The Diocese recorded a smaller chapel beside the new church's foundations in 2011, but current reports do not independently establish continued use or access after the new church's 2024 consecration.",
+        "sources": [
+          "https://www.mitropolijadabrobosanska.org/vijest65.html",
+          "https://katera.news/praznik-svetog-varnave-hvostanskog-na-vranjesu-vazno-mjesto-okupljanja-vjernika"
+        ]
+      },
+      {
+        "name": "Saint Basil the Great Church on Jahorina and Saint Procopius Church in Bulozi",
+        "reason": "Both were still in construction stages in recent Metropolitanate reports; no first liturgy or finished public worship evidence identified.",
+        "sources": [
+          "https://www.mitropolijadabrobosanska.org/index.html"
+        ]
+      }
+    ],
+    "contact": "No role-specific published direct clergy contact was found for these parishes.",
+    "released_ids": [
+      "ba-sr-db-kasindo-church-municipality",
+      "ba-sr-db-kasindo-first-parish",
+      "ba-sr-db-kasindo-second-parish",
+      "ba-sr-db-vojkovici-first-parish",
+      "ba-sr-db-vojkovici-second-parish",
+      "ba-sr-db-blazuj-second-parish",
+      "ba-sr-db-istocno-novo-sarajevo-first-parish",
+      "ba-sr-db-kasindo-memorial-worship-site"
+    ],
+    "updated_ids": [
+      "ba-sr-db-vranjes-saint-varnava",
+      "ba-sr-db-miljevici-saint-george"
+    ],
+    "before_shard_rows": 247,
+    "after_shard_rows": 255
+  }
 }

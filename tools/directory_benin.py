@@ -2,9 +2,8 @@
 """Current officially named Eastern Orthodox bodies in Benin.
 
 The Alexandrian Diocese of Benin, Togo and Burkina Faso publishes five Benin
-parishes. The Moscow Patriarchate's North African Diocese separately publishes
-one of its two Benin parishes by name. The unnamed second parish remains in the
-companion candidate ledger.
+parishes. North African Diocese and Exarchate sources establish the two Benin
+parishes of the Moscow Patriarchate.
 
     python tools/directory_benin.py --check
     python tools/directory_benin.py --dump
@@ -31,6 +30,15 @@ RU_PASCHA = (
     "https://exarchate-africa.ru/fr/actualite/"
     "les-celebrations-de-paques-ont-eu-lieu-a-la-paroisse-de-la-nativite-"
     "du-christ-au-benin/"
+)
+RU_ABOMEY_CALAVI = (
+    "https://exarchate-africa.ru/novosti/svyashhenniki-russkoj-pravoslavnoj-"
+    "czerkvi-v-benine-posetili-gosudarstvennyj-priem-po-sluchayu-dnya-rossii/"
+)
+RU_BENIN_CLERGY = (
+    "https://exarchate-africa.ru/fotoalbomy/svyashhenniki-russkoj-pravoslavnoj-"
+    "czerkvi-v-benine-posetili-priem-na-bortu-uchebnogo-korablya-baltijskogo-"
+    "morya-perekop/"
 )
 
 
@@ -99,16 +107,26 @@ ROWS = {
             "Paroisse de la Nativité du Christ à Cotonou",
             [RU_NORTH_AFRICA, RU_PASCHA],
         ),
+        dict(row(
+            "bj-ru-abomey-calavi-theotokos-sign",
+            "ru-north-africa",
+            "Parish",
+            "Parish of the Icon of the Theotokos of the Sign in Abomey-Calavi",
+            "Paroisse de l'Icône de la Mère de Dieu du Signe à Abomey-Calavi",
+            [RU_ABOMEY_CALAVI, RU_BENIN_CLERGY, RU_NORTH_AFRICA],
+        ), seat="Abomey-Calavi", address=["Abomey-Calavi, Bénin"],
+             checked="2026-12-16"),
     ],
 }
 
-EXPECTED = {"ax-benin": 5, "ru-north-africa": 1}
+EXPECTED = {"ax-benin": 5, "ru-north-africa": 2}
 ENGLISH_NAMES = {
     item["id"]: item["name"]
     for rows in ROWS.values()
     for item in rows
 }
 
+ENGLISH_SEATS = {row["seat"]: row["seat"] for rows in ROWS.values() for row in rows if row.get("seat")}
 
 def clean(source):
     item = {
@@ -180,7 +198,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("Benin: 6 current officially named bodies across 2 jurisdictions")
+    print("Benin: 7 current officially named bodies across 2 jurisdictions")
     return 0
 
 

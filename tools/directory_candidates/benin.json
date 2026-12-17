@@ -5,24 +5,10 @@
   "method": "Current official patriarchal, diocesan, and exarchate directories were used to establish named Eastern Orthodox bodies in Benin. Search engines and maps were used only to discover competent first-party sources. Overlapping canonical jurisdictions are preserved without adjudication, and no dedication or parish identity was inferred from clergy assignments alone.",
   "published_summary": {
     "ax-benin": 5,
-    "ru-north-africa": 1,
-    "total": 6
+    "ru-north-africa": 2,
+    "total": 7
   },
-  "candidates": [
-    {
-      "candidate_id": "bj-ru-second-unnamed-parish",
-      "parent": "ru-north-africa",
-      "country": "BJ",
-      "name": "Second unnamed Russian Orthodox parish in Benin",
-      "status": "hold until the competent diocese publishes its name and location",
-      "reason": "The current official North African Diocese roster reports two Benin parishes but names only the Nativity of Christ parish in Cotonou. Current official news identifies a second Beninese priest but does not give the second parish a dedication or location. Nothing is inferred from the count or clergy assignment.",
-      "sources": [
-        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
-        "https://exarchate-africa.ru/fr/actualite/30547/",
-        "https://exarchate-africa.ru/novosti/patriarshij-ekzarh-afriki-rukopolozhil-pyat-novyh-klirikov-iz-stran-afriki/"
-      ]
-    }
-  ],
+  "candidates": [],
   "official_jurisdiction_audit": [
     {
       "jurisdiction": "Patriarchate of Alexandria",
@@ -34,10 +20,10 @@
     },
     {
       "jurisdiction": "Moscow Patriarchate, Patriarchal Exarchate of Africa",
-      "result": "The current official North African Diocese roster reports two Benin parishes and names the Nativity of Christ parish in Cotonou. That named parish is published. The unnamed second parish remains held.",
+      "result": "The North African Diocese roster reports two parishes in Benin and names the Nativity of Christ in Cotonou. The Exarchate names the second parish, the Icon of the Theotokos of the Sign in Abomey-Calavi, and its rector in a June 2026 report.",
       "sources": [
-        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
-        "https://exarchate-africa.ru/fr/actualite/les-celebrations-de-paques-ont-eu-lieu-a-la-paroisse-de-la-nativite-du-christ-au-benin/"
+        "https://exarchate-africa.ru/dioceses_cat/severo-afrikanskaya-eparhiya/",
+        "https://exarchate-africa.ru/novosti/svyashhenniki-russkoj-pravoslavnoj-czerkvi-v-benine-posetili-gosudarstvennyj-priem-po-sluchayu-dnya-rossii/"
       ]
     },
     {
@@ -57,5 +43,19 @@
         "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
       ]
     }
-  ]
+  ],
+  "december_followup": {
+    "checked": "2026-12-16",
+    "observations": [
+      {
+        "row_id": "bj-ru-abomey-calavi-theotokos-sign",
+        "reason": "The June 2026 official report explicitly identifies Fr Eugène Djossou as rector of the canonical Abomey-Calavi parish of the Icon of the Sign. The diocesan roster reports two Benin parishes, only one named on that page. The November source confirms recent role continuity in country. The Alexandrian Holy Trinity church at Abomey-Calavi is separately dedicated and retained. No purpose-specific public contact or exact street verified for the Moscow parish.",
+        "sources": [
+          "https://exarchate-africa.ru/novosti/svyashhenniki-russkoj-pravoslavnoj-czerkvi-v-benine-posetili-gosudarstvennyj-priem-po-sluchayu-dnya-rossii/",
+          "https://exarchate-africa.ru/fotoalbomy/svyashhenniki-russkoj-pravoslavnoj-czerkvi-v-benine-posetili-priem-na-bortu-uchebnogo-korablya-baltijskogo-morya-perekop/",
+          "https://exarchate-africa.ru/dioceses_cat/severo-afrikanskaya-eparhiya/"
+        ]
+      }
+    ]
+  }
 }

@@ -3,7 +3,7 @@
 
 The current Patriarchate of Alexandria register establishes the Holy
 Archdiocese of Accra. Current official archdiocesan reporting names the
-eighteen Ghanaian worship bodies published here. Conflicting aggregate
+nineteen Ghanaian worship bodies published here. Conflicting aggregate
 counts and unnamed communities stay in the companion candidate ledger.
 
     python tools/directory_ghana.py --check
@@ -61,6 +61,21 @@ CENTRAL_GHANA = (
 GOMOA_OGUAA = (
     "https://ampelonas-trygetes.blogspot.com/2024/06/blog-post_25.html"
 )
+TEACHER_MANTEY_VISIT = (
+    "https://orthodoxiapost.com/index.php/2025/10/25/"
+    "pastoral-visits-in-the-orthodox-archdiocese-of-accra-ghana/"
+)
+TEACHER_MANTEY_LOCALITY = (
+    "https://dailydemocratnewsonline.com/teacher-mantey-chief-begs-government-for-development/"
+)
+ACCRA_CATHEDRAL_LISTING = (
+    "https://www.findglocal.com/GH/Accra/107832654401730/"
+    "Holy-Transfiguration-Orthodox-Cathedral---Accra"
+)
+ACCRA_CATHEDRAL_DIRECTORY = (
+    "https://orthodox-world.org/en/i/28022/ghana/greater-accra-region/accra/"
+    "cathedral/holy-transfiguration-orthodox-cathedral"
+)
 
 
 def row(row_id, name, local, locality, sources, kind="parish", rank="Parish"):
@@ -78,14 +93,17 @@ def row(row_id, name, local, locality, sources, kind="parish", rank="Parish"):
 
 
 ROWS = [
-    row(
+    dict(row(
         "gh-ax-accra-transfiguration-cathedral",
         "Holy Transfiguration of Christ Cathedral in Accra",
         "Καθεδρικός Ιερός Ναός Μεταμορφώσεως του Χριστού στην Άκκρα",
         "Accra",
-        [AX_ACCRA, IONIAN_STAFF, APPOINTMENTS],
+        [AX_ACCRA, IONIAN_STAFF, ACCRA_CATHEDRAL_LISTING],
         rank="Cathedral",
-    ),
+    ), address=["Flower Street, Abeka Lapaz", "Accra, Ghana"],
+         phones=["+233 20 015 3861"],
+         contact_sources=[ACCRA_CATHEDRAL_LISTING, ACCRA_CATHEDRAL_DIRECTORY],
+         contact_checked="2026-12-16", checked="2026-12-16"),
     row(
         "gh-ax-larteh-peter-paul-nektarios",
         "Church of Saints Peter and Paul and Saint Nektarios in Larteh",
@@ -206,9 +224,16 @@ ROWS = [
         "Odina Ogua",
         [FOMENA_2026],
     ),
+    dict(row(
+        "gh-ax-teacher-mantey-tryphon",
+        "Parish of Saint Tryphon in Teacher Mantey",
+        "Ενορία Αγίου Τρύφωνος στο Teacher Mantey",
+        "Teacher Mantey",
+        [TEACHER_MANTEY_VISIT, AX_ACCRA, TEACHER_MANTEY_LOCALITY],
+    ), address=["Teacher Mantey, Eastern Region, Ghana"], checked="2026-12-16"),
 ]
 
-EXPECTED = 18
+EXPECTED = 19
 ENGLISH_NAMES = {item["id"]: item["name"] for item in ROWS}
 ENGLISH_SEATS = {item["seat"]: item["seat"] for item in ROWS}
 
@@ -226,6 +251,12 @@ def clean(source):
         raise ValueError("%s carries a non-HTTPS source" % item.get("id"))
     item["sources"] = sources
     item["cite"] = list(sources)
+    if item.get("phones"):
+        links = item.get("contact_sources") or []
+        if (not 1 <= len(links) <= 3 or
+                not all(link.startswith("https://") for link in links) or
+                not re.fullmatch(r"\d{4}-\d{2}-\d{2}", item.get("contact_checked", ""))):
+            raise ValueError("%s lacks dated contact sources" % item.get("id"))
     rendered = json.dumps(item, ensure_ascii=False)
     if any(mark in rendered for mark in ("\u2013", "\u2014", "\ufffd")):
         raise ValueError("%s carries forbidden punctuation or encoding" %
@@ -281,7 +312,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("Ghana: 18 current officially named bodies under the existing "
+    print("Ghana: 19 current officially named bodies under the existing "
           "Alexandrian archdiocesan parent")
     return 0
 

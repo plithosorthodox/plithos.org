@@ -466,12 +466,18 @@
   },
   "ax-accra": {
     "emails": [
-      "archbishop.accra@gmail.com"
+      "archbishop.accra@gmail.com",
+      "archbishop@orthodoxghana.org"
+    ],
+    "phones": [
+      "+233 538400613",
+      "+233 555490232"
     ],
     "contact_sources": [
-      "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-akkras/"
+      "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-akkras/",
+      "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-accra/?lang=en"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16"
   },
   "ax-aksum": {
     "emails": [

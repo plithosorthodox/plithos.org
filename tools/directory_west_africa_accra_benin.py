@@ -21,6 +21,7 @@ from urllib.request import Request, urlopen
 
 
 CHECKED = "2026-11-28"
+FOLLOWUP_CHECKED = "2026-12-16"
 ROOT = Path(__file__).resolve().parent.parent
 LEDGER = (
     ROOT / "tools" / "directory_candidates" /
@@ -59,6 +60,26 @@ RU_CI = (
     "metropolitan-konstantin-celebrated-the-divine-liturgy-in-the-capital-"
     "of-cote-divoire-concelebrated-by-clergy-from-four-west-african-"
     "countries/"
+)
+RU_CI_DIOCESAN_ROSTER = "https://exarchate-africa.ru/dioceses_cat/severo-afrikanskaya-eparhiya/"
+RU_BINGERVILLE_LITURGY = (
+    "https://exarchate-africa.ru/novosti/v-rozhdestvenskuyu-noch-sostoyalis-"
+    "torzhestva-na-prihode-voskreseniya-hristova-v-kot-divuare/"
+)
+BINGERVILLE_AGENCY = (
+    "https://www.aip.ci/cote-divoire-aip-noel-2025-long-jaffa-offre-des-cadeaux-"
+    "et-un-repas-a-200-enfants-a-bingerville/"
+)
+BINGERVILLE_ADDRESS = (
+    "https://www.goafricaonline.com/ci/821734-paroisse-orthodoxe-resurrection-centre-acafel"
+)
+RU_BONOUA_LITURGY = (
+    "https://exarchate-africa.ru/novosti/v-preddverii-rozhdestva-hristova-"
+    "v-kot-divuare-provedena-blagotvoritelnaya-akcziya/"
+)
+RU_BONOUA_FOUNDATION = (
+    "https://exarchate-africa.ru/novosti/mitropolit-konstantin-sovershil-"
+    "liturgiyu-i-chin-zakladki-hrama-apostola-fomy-v-kot-divuare/"
 )
 MALI_2026 = (
     "https://exarchate-africa.ru/en/news/"
@@ -266,6 +287,35 @@ ROWS = {
             emails=["orthodoxe.tg@gmail.com"],
             contact_sources=[RU_NORTH_AFRICA],
         ),
+        {
+            "id": "ci-ru-west-african-deanery",
+            "parent": "ru-north-africa",
+            "country": "CI",
+            "kind": "diocese",
+            "rank": "Deanery",
+            "name": "West African Deanery",
+            "local": "Западноафриканское благочиние",
+            "seat": "Abidjan",
+            "emails": ["partheniosdansou@gmail.com"],
+            "contact_sources": [RU_CI_DIOCESAN_ROSTER],
+            "contact_checked": FOLLOWUP_CHECKED,
+            "sources": [RU_CI_DIOCESAN_ROSTER, RU_CI],
+            "checked": FOLLOWUP_CHECKED,
+        },
+        dict(row(
+            "ci-ru-bingerville-resurrection", "ru-north-africa", "CI",
+            "Parish", "Parish of the Resurrection of Christ in Bingerville",
+            "Bingerville", [RU_BINGERVILLE_LITURGY, BINGERVILLE_AGENCY, BINGERVILLE_ADDRESS],
+            local="Paroisse orthodoxe russe de la Résurrection du Christ de Bingerville",
+            address=["Centre ACAFEL, 549 Rue de Bingerville", "Bingerville, Côte d'Ivoire"],
+        ), checked=FOLLOWUP_CHECKED),
+        dict(row(
+            "ci-ru-bonoua-apostle-thomas", "ru-north-africa", "CI",
+            "Parish", "Parish of the Apostle Thomas in Bonoua", "Bonoua",
+            [RU_BONOUA_LITURGY, RU_BONOUA_FOUNDATION],
+            local="Paroisse du Saint Apôtre Thomas de Bonoua",
+            address=["Bonoua, Côte d'Ivoire"],
+        ), checked=FOLLOWUP_CHECKED),
     ],
 }
 
@@ -293,18 +343,18 @@ for _row in ROWS["ax-accra"]:
 ALL_ROWS = [item for rows in ROWS.values() for item in rows]
 ENGLISH_NAMES = {item["id"]: item["name"] for item in ALL_ROWS}
 ENGLISH_SEATS = {item["seat"]: item["seat"] for item in ALL_ROWS}
-EXPECTED = {"ax-accra": 14, "ax-benin": 4, "ru-north-africa": 3}
-EXPECTED_SUMMARY = {'by_country': {'BF': 1, 'CI': 15, 'TG': 5},
- 'by_parent': {'ax-accra': 14, 'ax-benin': 4, 'ru-north-africa': 3},
- 'by_rank': {'Cathedral': 1, 'Parish': 8, 'Parish or Chapel': 11, 'Patriarchal Church': 1},
- 'total': 21,
- 'contact_bodies': 20,
- 'email_bodies': 20,
+EXPECTED = {"ax-accra": 14, "ax-benin": 4, "ru-north-africa": 6}
+EXPECTED_SUMMARY = {'by_country': {'BF': 1, 'CI': 18, 'TG': 5},
+ 'by_parent': {'ax-accra': 14, 'ax-benin': 4, 'ru-north-africa': 6},
+ 'by_rank': {'Cathedral': 1, 'Deanery': 1, 'Parish': 10, 'Parish or Chapel': 11, 'Patriarchal Church': 1},
+ 'total': 24,
+ 'contact_bodies': 21,
+ 'email_bodies': 21,
  'phone_bodies': 17,
- 'public_email_values': 20,
+ 'public_email_values': 21,
  'public_phone_values': 30,
  'body_owned_sites': 0,
- 'address_bodies': 21}
+ 'address_bodies': 23}
 ALLOWED_RANKS = {"Cathedral", "Parish", "Parish or Chapel", "Patriarchal Church"}
 FORBIDDEN = ("\u2013", "\u2014", "\u2018", "\u2019", "\u201c", "\u201d", "\ufffd")
 
@@ -325,15 +375,25 @@ def clean(source):
     item = {key: value for key, value in source.items()
             if value not in (None, "", [])}
     row_id = item.get("id")
-    recent_rows = {"ci-ax-zorofla-dormition-theotokos", "ci-ax-abidjan-resurrection-cathedral"}
-    expected_check = "2026-12-16" if row_id in recent_rows else CHECKED
+    recent_rows = {
+        "ci-ax-zorofla-dormition-theotokos",
+        "ci-ax-abidjan-resurrection-cathedral",
+        "ci-ru-west-african-deanery",
+        "ci-ru-bingerville-resurrection",
+        "ci-ru-bonoua-apostle-thomas",
+    }
+    expected_check = FOLLOWUP_CHECKED if row_id in recent_rows else CHECKED
     if item.get("checked") != expected_check:
         raise ValueError("%s has the wrong checked date" % row_id)
     if not row_id or not re.fullmatch(r"[a-z0-9-]+", row_id):
         raise ValueError("%s is not a stable ASCII id" % row_id)
     if item.get("country") not in COUNTRIES:
         raise ValueError("%s has an unexpected country" % row_id)
-    if item.get("kind") != "parish" or item.get("rank") not in ALLOWED_RANKS:
+    if row_id == "ci-ru-west-african-deanery":
+        valid_type = item.get("kind") == "diocese" and item.get("rank") == "Deanery"
+    else:
+        valid_type = item.get("kind") == "parish" and item.get("rank") in ALLOWED_RANKS
+    if not valid_type:
         raise ValueError("%s has an unsupported type" % row_id)
     for key in ("name", "local", "seat"):
         if not item.get(key):
@@ -356,7 +416,8 @@ def clean(source):
             len(re.sub(r"\D", "", value)) < 8 for value in phones):
         raise ValueError("%s has invalid or duplicate phone" % row_id)
     if emails or phones:
-        if item.get("contact_checked") != CHECKED:
+        expected_contact_check = FOLLOWUP_CHECKED if row_id == "ci-ru-west-african-deanery" else CHECKED
+        if item.get("contact_checked") != expected_contact_check:
             raise ValueError("%s lacks a current contact check" % row_id)
         item["contact_sources"] = bounded_https(
             item.get("contact_sources"), "%s contact" % row_id)
@@ -483,7 +544,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("West Africa Accra and Benin: 21 current exact bodies in Togo, "
+    print("West Africa Accra and Benin: 24 current exact bodies in Togo, "
           "Burkina Faso, and Ivory Coast; Mali audited without an exact "
           "current body")
     if args.check_live:
