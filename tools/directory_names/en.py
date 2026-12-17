@@ -3619,6 +3619,9 @@ from directory_benin import ENGLISH_SEATS as _BENIN_SEATS
 SEATS.update(_BENIN_SEATS)
 del _BENIN_SEATS
 
+from directory_cameroon import ENGLISH_SEATS as _CAMEROON_SEATS
+SEATS.update(_CAMEROON_SEATS)
+
 from directory_niger_remaining import (
     ENGLISH_NAMES as _NIGER_REMAINING_NAMES,
     ENGLISH_SEATS as _NIGER_REMAINING_SEATS,

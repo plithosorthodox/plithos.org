@@ -5,7 +5,7 @@
     "GA",
     "MZ"
   ],
-  "checked": "2026-11-28",
+  "checked": "2026-12-16",
   "method": "Current official patriarchal, diocesan, and parish records controlled publication. Search engines and maps were discovery aids only. Parallel canonical structures are recorded without adjudication. Territorial scope, aggregate counts, old reports without current renewal, unnamed communities, and proposed bodies were not converted into current rows.",
   "published_summary": {
     "by_country": {
@@ -42,10 +42,10 @@
       "country": "GA",
       "name": "Alexandrian Orthodox community in Libreville",
       "status": "hold until a current exact body-level source renews it",
-      "reason": "The Patriarchate records the community and a proposed Saint Demetrius church in 2010. The current metropolitan parent remains published, but no current first-party body roster found in this audit renews the exact Libreville community or records the proposed church as built.",
+      "reason": "The Patriarchate established a Libreville community in 2007 and the government legally recognized the church in 2016. No current exact body, worship venue or local role contact distinct from the Pointe-Noire metropolitan administration was published.",
       "sources": [
-        "https://www.patriarchateofalexandria.com/his-beatitude-meets-with-the-patriarchal-vicar-of-brazzaville-the-newly-established-diocese-of-brazzaville-and-gabon/?lang=en",
-        "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropolis-mprazavil-kai-gkampon/"
+        "https://interieur.gouv.ga/leglise-orthodoxe-va-simplanter-au-gabon/",
+        "https://www.patriarchateofalexandria.com/synantisi-tis-athm-me-ton-patriarchiko-epitropo-mprazavil-i-neosystati-episkopi-mprazavil-kai-gkampon/?print=print"
       ]
     },
     {
@@ -53,11 +53,11 @@
       "country": "GA",
       "name": "Three Russian Orthodox parishes received in 2023 but not individually renewed",
       "status": "hold until the current diocese publishes exact identities",
-      "reason": "The 2023 reception report counted four parishes. The current diocesan roster now reports one Gabon parish and names only the Church of the Icon of the Theotokos The Sign in Ntoum. That exact current body is published; the earlier count is not expanded into three guessed or stale rows.",
+      "reason": "The mission priest wrote that four communities were received in 2023, including two in Libreville and one in Abing-Assi. Current official diocesan list counts only Ntoum. An embassy promotes a one-off February 2025 event in Libreville with the Ntoum rector, but gives no recurring named body or permanent venue. Keep three candidates in the audit rather than extending the Ntoum role email or deducing closure.",
       "sources": [
-        "https://exarchate-africa.ru/en/news/african-exarchates-community-appears-in-gabon/",
-        "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
-        "https://exarchate-africa.ru/en/news/on-the-sunday-of-the-blind-man-metropolitan-konstantin-celebrates-the-divine-liturgy-at-the-church-of-the-icon-of-the-mother-of-god-the-sign-in-gabon/"
+        "https://africajournal.ru/wp-content/uploads/2025/07/1-2025-Suppl.-Mat_Maximov.pdf#page=8",
+        "https://exarchate-africa.ru/dioceses_cat/yuzhno-afrikanskaya-eparhiya/",
+        "https://telegram.me/s/ambrusga?before=354"
       ]
     },
     {
@@ -90,6 +90,18 @@
       "sources": [
         "https://www.patriarchateofalexandria.com/inauguration-of-the-cathedral-of-the-holy-archangels-by-his-beatitude-in-maputo-mozambique/?lang=en",
         "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-zamvia/?lang=en"
+      ]
+    },
+    {
+      "candidate_id": "ga-ru-ntoum-theotokos-sign",
+      "country": "GA",
+      "name": "Paroisse Notre-Dame-du-Signe à Ntoum",
+      "status": "existing parish location and role contact refreshed",
+      "reason": "The current bishop visit names the role and church. The exact first-party roster supplies the existing rector email and reports one parish in Gabon. Interior Ministry names the department and province. No current street, phone, or parish-operated website established.",
+      "sources": [
+        "https://mospat.ru/fr/news/94294/",
+        "https://exarchate-africa.ru/dioceses_cat/yuzhno-afrikanskaya-eparhiya/",
+        "https://interieur.gouv.ga/decoupage-administratif/"
       ]
     }
   ],

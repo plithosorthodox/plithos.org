@@ -1,12 +1,13 @@
 {
   "v": 1,
   "country": "CM",
-  "checked": "2026-11-15",
+  "checked": "2026-12-16",
   "method": "Current official patriarchal, diocesan, and exarchate records were used to establish named Eastern Orthodox bodies in Cameroon. Search engines and maps were used only to discover competent first-party sources. Overlapping canonical jurisdictions are preserved without adjudication. Count-only parishes, unnamed communities, construction projects, and older bodies without current body-level confirmation remain unpublished.",
   "published_summary": {
     "existing_ax-cameroon_parent": 1,
-    "ru-north-africa": 24,
-    "new_subordinate_bodies": 24
+    "ru-north-africa": 27,
+    "ax-cameroon": 2,
+    "new_subordinate_bodies": 29
   },
   "candidates": [
     {
@@ -18,18 +19,6 @@
       "reason": "A current official report establishes a new parish and celebrated Liturgy in Sangmelima but gives no dedication. Nothing is inferred from the feast day or location.",
       "sources": [
         "https://exarchate-africa.ru/novosti/v-nedelyu-vseh-svyatyh-sovershena-liturgiya-na-novom-prihode-na-yuge-kameruna/"
-      ]
-    },
-    {
-      "candidate_id": "cm-ru-ngoumou-unnamed",
-      "parent": "ru-north-africa",
-      "country": "CM",
-      "name": "Unnamed current community in Ngoumou",
-      "status": "hold until the competent diocese publishes the community's dedication",
-      "reason": "Current official reports establish worship and reception into the Church at a new Ngoumou community. A later foundation stone concerns a future church of the Great Martyr George, so that proposed dedication is not assigned to the current community without explicit confirmation.",
-      "sources": [
-        "https://exarchate-africa.ru/novosti/v-novoj-obshhine-v-g-ngumu-kamerun-k-czerkvi-hristovoj-prisoedinilis-16-chelovek/",
-        "https://exarchate-africa.ru/novosti/v-kamerunskom-gorode-ngumu-osvyashhen-zakladnoj-kamen-v-osnovanie-hrama-velikomuchenika-georgiya-pobedonoscza/"
       ]
     },
     {
@@ -60,10 +49,11 @@
       "country": "CM",
       "name": "Count-only remainder in the two Cameroon deaneries",
       "status": "hold until exact names and locations are published",
-      "reason": "The current official roster reports 18 parishes in the Central deanery and 9 in the Western deanery. The Central deanery also includes a parish in Chad. Twenty-four Cameroon bodies are published from exact current named records, while the remaining count cannot safely be converted into additional Cameroon rows or reconciled to every unnamed community without a full official roster.",
+      "reason": "The English roster reports 18 Central and 9 Western parishes, while the French Western count fields differ. The Exarchate's decree also includes Chad in the Central Deanery. Twenty-five individually verified Cameroon parishes and two Cameroon deaneries are published. No missing names or placements are inferred from count-only material.",
       "sources": [
+        "https://exarchate-africa.ru/documents/kamerunskoe-blagochinie-razdeleno-na-czentralnoe-i-zapadnoe-blagochiniya/",
         "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
-        "https://exarchate-africa.ru/documents/kamerunskoe-blagochinie-razdeleno-na-czentralnoe-i-zapadnoe-blagochiniya/"
+        "https://exarchate-africa.ru/fr/dioceses_cat/diocese-dafrique-du-nord/"
       ]
     },
     {
@@ -81,27 +71,107 @@
       "candidate_id": "cm-ax-body-level-roster",
       "parent": "ax-cameroon",
       "country": "CM",
-      "name": "Named bodies of the Holy Archdiocese of Cameroon",
+      "name": "Other Alexandrian bodies in the Holy Archdiocese of Cameroon",
       "status": "hold until current body-level confirmation is available",
-      "reason": "The current patriarchal register establishes the archdiocese and Yaounde see, which is already published in the directory spine, but does not publish a current parish roster. Older official reports name the Annunciation Cathedral in Yaounde, Saints Constantine and Helen and Saint John the Baptist in Douala, the Transfiguration parish in Eling Esono, the Theotokos Myrtidiotissa retreat in Nsimalen, and northern mission communities. Those older names are retained here rather than treated as a current roster, especially where later jurisdictional changes may affect body identity.",
+      "reason": "The current patriarchal register establishes the archdiocese and Yaoundé see. Exact records and local corroboration identify Annunciation Cathedral in Bastos and Saints Constantine and Helen in Douala. Older official reports name Saint John the Baptist in Douala, the Transfiguration parish in Eling Esono, the Theotokos Myrtidiotissa retreat in Nsimalen, and northern mission communities. These remain candidates pending newer exact confirmations, especially where jurisdiction may have changed.",
       "sources": [
         "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-cameroon/?lang=en",
         "https://www.patriarchateofalexandria.com/the-cameroon-receives-the-blessing-of-the-patriarch/?lang=en&print=print",
         "https://www.patriarchateofalexandria.com/the-future-of-orthodoxy-in-the-cameroon-is-hopeful/?lang=en"
+      ]
+    },
+    {
+      "candidate_id": "cm-ru-central-deanery",
+      "parent": "ru-north-africa",
+      "country": "CM",
+      "name": "Central Deanery of the Republic of Cameroon",
+      "status": "published",
+      "reason": "The governing August 2025 order gives the seat and defines the Central, Adamawa, North and Far North regions with Chad. The current exact roster gives the dean and his published role email at the Resurrection parish. No distinct premises, phone or website published.",
+      "sources": [
+        "https://exarchate-africa.ru/documents/kamerunskoe-blagochinie-razdeleno-na-czentralnoe-i-zapadnoe-blagochiniya/",
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
+        "https://exarchate-africa.ru/fr/dioceses_cat/diocese-dafrique-du-nord/"
+      ]
+    },
+    {
+      "candidate_id": "cm-ru-western-deanery",
+      "parent": "ru-north-africa",
+      "country": "CM",
+      "name": "Western Deanery of the Republic of Cameroon",
+      "status": "published",
+      "reason": "The governing order gives the seat and jurisdiction for East, South, Littoral, West, Southwest and Northwest. The direct March 2026 report explicitly locates the Holy Trinity Parish in this deanery. French and English current administrative counts disagree. Directory counts should derive from verified rows alone.",
+      "sources": [
+        "https://exarchate-africa.ru/documents/kamerunskoe-blagochinie-razdeleno-na-czentralnoe-i-zapadnoe-blagochiniya/",
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
+        "https://mospat.ru/fr/news/94094/"
+      ]
+    },
+    {
+      "candidate_id": "cm-ru-ngoumou-great-martyr-george",
+      "parent": "ru-north-africa",
+      "country": "CM",
+      "name": "Parish of the Great Martyr George in Ngoumou",
+      "status": "published",
+      "reason": "December 2025 directly records local Orthodox baptism, chrismation and Liturgy and places the new body under the Western Deanery. March 2026 French first-party report names the Saint George dedication and expressly describes parishioners and an existing parish, while the new building remains under construction. June 2026 mentions local faithful attending a nearby service. The existing parish alone is included, with no building completion, separate construction site, or direct public contact assumed.",
+      "sources": [
+        "https://exarchate-africa.ru/fr/actualite/dans-la-ville-camerounaise-de-ngoumou-la-premiere-pierre-de-la-future-eglise-dediee-au-grand-martyr-saint-georges-le-victorieux-a-ete-benie/",
+        "https://exarchate-africa.ru/novosti/v-novoj-obshhine-v-g-ngumu-kamerun-k-czerkvi-hristovoj-prisoedinilis-16-chelovek/",
+        "https://exarchate-africa.ru/novosti/v-nedelyu-vseh-svyatyh-sovershena-liturgiya-na-novom-prihode-na-yuge-kameruna/"
+      ]
+    },
+    {
+      "candidate_id": "cm-ax-yaounde-annunciation-cathedral",
+      "parent": "ax-cameroon",
+      "country": "CM",
+      "name": "Cathedral of the Annunciation of the Theotokos in Yaoundé",
+      "status": "published",
+      "reason": "The Patriarchate names the cathedral, the 2021 worship report explicitly assigns it to the Alexandrian governing body and a 2026 municipal procurement notice corroborates Bastos. A research institute monograph traces the same church to its Bastos plot. The public exact map corroborates the neighborhood. No separate parish office contact verified.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/functions-for-the-fiftieth-anniversary-of-the-holy-metropolis-of-the-cameroon-in-the-presence-f-his-beatitude/?lang=en&print=print",
+        "https://orthodoxtimes.com/sunday-of-orthodoxy-restoration-of-holy-icon-solemnly-celebrated-on-african-continent/",
+        "https://new.armp.cm/details?id_publication=15666&type_publication=ADDITIF"
+      ]
+    },
+    {
+      "candidate_id": "cm-ax-douala-constantine-helen",
+      "parent": "ax-cameroon",
+      "country": "CM",
+      "name": "Church of Saints Constantine and Helen in Douala",
+      "status": "published",
+      "reason": "First-party Patriarchate report names the church. A local reference corroborates affiliation with the Greek community and national newspaper independently identifies the exact Akwa landmark. A third-party directory formats the location as 2 Egli Ses Akwa, which represents Deux Églises and is not used as a building number.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/the-cameroon-receives-the-blessing-of-the-patriarch/?lang=en&print=print",
+        "https://www.osidimbea.cm/collectivites/littoral/douala-histoire-religion/",
+        "https://www.cameroon-tribune.cm/article.html/66591/fr.html/obseques-du-chef-bonamikengue-au-bout-du-voyage-royal"
+      ]
+    },
+    {
+      "candidate_id": "cm-ax-nsimalen-myrtidiotissa-hold",
+      "parent": "ax-cameroon",
+      "country": "CM",
+      "name": "Myrtidiotissa Chapel at Nsimalen",
+      "status": "hold pending current venue or service evidence",
+      "reason": "The Patriarchate consecrated the Nsimalen retreat chapel in 2017. The distinct dedication and 2018 feast are documented, but present access and exact current use were not established. Hold pending newer first-party venue or service evidence.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/the-future-of-orthodoxy-in-the-cameroon-is-hopeful/?lang=en",
+        "https://ampelonas-trygetes.blogspot.com/2018/09/blog-post_87.html",
+        "https://mail.orthodox-world.org/en/i/27709/cameroon/centre/yaound%C3%A9/chapel/most-holy-theotokos-of-myrtidiotissa-orthodox-chapel"
       ]
     }
   ],
   "official_jurisdiction_audit": [
     {
       "jurisdiction": "Patriarchate of Alexandria",
-      "result": "The current patriarchal register establishes the Holy Archdiocese of Cameroon, its Yaounde see, and its territorial scope. That parent is already published. The available current register does not provide a current body-level roster, so older named churches and missions remain held for current confirmation.",
+      "result": "The Alexandrian Patriarchate establishes the Archdiocese of Cameroon and independently names the Bastos cathedral and Douala Greek community church. Current location corroboration accompanies those two exact entries. Older locations remain under review.",
       "sources": [
-        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-cameroon/?lang=en"
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-cameroon/?lang=en",
+        "https://www.patriarchateofalexandria.com/functions-for-the-fiftieth-anniversary-of-the-holy-metropolis-of-the-cameroon-in-the-presence-f-his-beatitude/?lang=en&print=print",
+        "https://www.patriarchateofalexandria.com/the-cameroon-receives-the-blessing-of-the-patriarch/?lang=en&print=print"
       ]
     },
     {
       "jurisdiction": "Moscow Patriarchate, Patriarchal Exarchate of Africa",
-      "result": "The current official North African Diocese roster reports two Cameroon deaneries with 27 parishes. Current official reports identify 24 Cameroon parishes by both dedication and place, and all 24 are published. Count-only or unnamed bodies remain held.",
+      "result": "A formal August 2025 order split the Cameroon deanery into Central and Western deaneries. Current official body-level reports and the diocesan contacts confirm 25 distinct parishes. Territorial and aggregate figures alone cannot resolve the remaining identities.",
       "sources": [
         "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/",
         "https://exarchate-africa.ru/documents/kamerunskoe-blagochinie-razdeleno-na-czentralnoe-i-zapadnoe-blagochiniya/"
@@ -122,6 +192,57 @@
       "sources": [
         "https://www.patriarchateofalexandria.com/archdioceses/?lang=en",
         "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
+      ]
+    }
+  ],
+  "reconciliation": [
+    {
+      "issue": "cm-ru-yaounde-resurrection-christ",
+      "result": "The exact parish and rector are verified by the current first-party ministry visit and the diocesan parish role listing. City is confirmed. The Alexandrian Cathedral of the Annunciation in Bastos is a different church.",
+      "sources": [
+        "https://exarchate-africa.ru/en/news/officials-from-cameroons-ministry-of-territorial-administration-visit-holy-resurrection-parish-in-yaounde/",
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
+      ]
+    },
+    {
+      "issue": "cm-ru-douala-life-giving-trinity",
+      "result": "Exact active parish under the Western Deanery and its rector role email are verified. Separate lookalike groups in Douala appear in search and do not establish its street coordinates.",
+      "sources": [
+        "https://mospat.ru/fr/news/94094/",
+        "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
+      ]
+    },
+    {
+      "issue": "cm-ru-mbalmayo-annunciation",
+      "result": "The November 2026 first-party baptism report names the exact parish, city and Nyong-et-Soo department. The 2025 order places Centre Region parishes in Central Deanery. No street or parish-specific contact verified.",
+      "sources": [
+        "https://exarchate-africa.ru/novosti/dvadczat-chelovek-na-blagoveshhenskom-prihode-v-kamerune-prinyali-tainstvo-kreshheniya/",
+        "https://exarchate-africa.ru/documents/kamerunskoe-blagochinie-razdeleno-na-czentralnoe-i-zapadnoe-blagochiniya/"
+      ]
+    },
+    {
+      "issue": "cm-ru-ntui-nicholas",
+      "result": "The French first-party April 2026 baptism report names the new parish, department and its Central Deanery membership. A later first-party report verifies a baptistery was completed. Neither gives a visitor street or direct role contact.",
+      "sources": [
+        "https://exarchate-africa.ru/fr/actualite/37-habitants-de-la-ville-de-ntui-au-cameroun-sont-devenus-membres-de-leglise-du-christ/",
+        "https://exarchate-africa.ru/bez-rubriki/na-nikolskom-prihode-v-kamerunskom-s-ntui-postroen-baptisterij/"
+      ]
+    },
+    {
+      "issue": "ax-cameroon",
+      "result": "The current English Patriarchate profile publishes both emails and two telephone strings. Only +237 661 150 812 has all nine required national digits. The Greek page retains its legacy seven-digit number. No digits inferred. The linked archdiocesan website was not accessible in the web check, and it is held rather than advertised as a visitor website. The postal box stays postal.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-cameroon/?lang=en",
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-kameroyn/",
+        "https://www.itu.int/dms_pub/itu-t/oth/02/02/T02020000240001PDFE.pdf#page=1"
+      ]
+    },
+    {
+      "issue": "cm-independent-lookalike-hold",
+      "result": "The similarly named independent organisation uses terminology overlapping canonical listings. Its unrelated names, street details and email contacts were excluded. Cameroon civil registration confirms the separate Russian Orthodox Church of Cameroon name but does not establish another ecclesiastical tier.",
+      "sources": [
+        "https://egliseorthodoxecameroun.com/",
+        "https://prc.cm/en/news/the-acts/decrees/8143-eight-religious-associations-authorised-in-cameroon"
       ]
     }
   ]

@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
 """Current officially named Eastern Orthodox bodies in Cameroon.
 
-The Moscow Patriarchate's North African Diocese currently reports 27
-parishes across Cameroon's Central and Western deaneries. Current official
-reports identify 24 of those parishes by both dedication and place. The
-count-only remainder and older Alexandrian body-level records stay in the
-companion candidate ledger.
+The Moscow Patriarchate's North African Diocese recognizes two deaneries.
+Current reports establish 25 parishes by name and place. The Alexandrian
+Patriarchate names two established places of worship corroborated by local
+records. Unverified mission locations stay in the candidate ledger.
 
     python tools/directory_cameroon.py --check
     python tools/directory_cameroon.py --dump
@@ -268,8 +267,112 @@ ROWS = [
     ),
 ]
 
-EXPECTED = 24
-ENGLISH_NAMES = {item["id"]: item["name"] for item in ROWS}
+_UPDATES = {'cm-ru-yaounde-resurrection-christ': {'emails': ['paulaime79@gmail.com'],
+                                       'contact_sources': ['https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/',
+                                                           'https://exarchate-africa.ru/fr/dioceses_cat/diocese-dafrique-du-nord/'],
+                                       'contact_checked': '2026-12-16',
+                                       'address': ['Yaoundé, Cameroun'],
+                                       'sources': ['https://exarchate-africa.ru/en/news/officials-from-cameroons-ministry-of-territorial-administration-visit-holy-resurrection-parish-in-yaounde/',
+                                                   'https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/',
+                                                   'https://exarchate-africa.ru/documents/kamerunskoe-blagochinie-razdeleno-na-czentralnoe-i-zapadnoe-blagochiniya/'],
+                                       'checked': '2026-12-16'},
+ 'cm-ru-douala-life-giving-trinity': {'emails': ['germainawana49@gmail.com'],
+                                      'contact_sources': ['https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/',
+                                                          'https://exarchate-africa.ru/fr/dioceses_cat/diocese-dafrique-du-nord/'],
+                                      'contact_checked': '2026-12-16',
+                                      'address': ['Douala, Cameroun'],
+                                      'sources': ['https://mospat.ru/fr/news/94094/',
+                                                  'https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/',
+                                                  'https://exarchate-africa.ru/documents/kamerunskoe-blagochinie-razdeleno-na-czentralnoe-i-zapadnoe-blagochiniya/'],
+                                      'checked': '2026-12-16'},
+ 'cm-ru-mbalmayo-annunciation': {'address': ["Mbalmayo, Nyong-et-So'o, Cameroun"],
+                                 'sources': ['https://exarchate-africa.ru/novosti/dvadczat-chelovek-na-blagoveshhenskom-prihode-v-kamerune-prinyali-tainstvo-kreshheniya/',
+                                             'https://exarchate-africa.ru/documents/kamerunskoe-blagochinie-razdeleno-na-czentralnoe-i-zapadnoe-blagochiniya/'],
+                                 'checked': '2026-12-16'},
+ 'cm-ru-ntui-nicholas': {'address': ['Ntui, Mbam-et-Kim, Cameroun'],
+                         'sources': ['https://exarchate-africa.ru/fr/actualite/37-habitants-de-la-ville-de-ntui-au-cameroun-sont-devenus-membres-de-leglise-du-christ/',
+                                     'https://exarchate-africa.ru/bez-rubriki/na-nikolskom-prihode-v-kamerunskom-s-ntui-postroen-baptisterij/',
+                                     'https://exarchate-africa.ru/documents/kamerunskoe-blagochinie-razdeleno-na-czentralnoe-i-zapadnoe-blagochiniya/'],
+                         'checked': '2026-12-16'}}
+for _row in ROWS:
+    _row.update(_UPDATES.get(_row["id"], {}))
+
+ROWS_BY_PARENT = {'ru-north-africa': [{'id': 'cm-ru-central-deanery',
+                      'parent': 'ru-north-africa',
+                      'country': 'CM',
+                      'kind': 'diocese',
+                      'rank': 'Deanery',
+                      'name': 'Central Deanery of the Republic of Cameroon',
+                      'local': 'Doyenné central de la République du Cameroun',
+                      'seat': 'Yaoundé',
+                      'sources': ['https://exarchate-africa.ru/documents/kamerunskoe-blagochinie-razdeleno-na-czentralnoe-i-zapadnoe-blagochiniya/',
+                                  'https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/',
+                                  'https://exarchate-africa.ru/fr/dioceses_cat/diocese-dafrique-du-nord/'],
+                      'checked': '2026-12-16',
+                      'emails': ['paulaime79@gmail.com'],
+                      'contact_sources': ['https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/',
+                                          'https://exarchate-africa.ru/fr/dioceses_cat/diocese-dafrique-du-nord/'],
+                      'contact_checked': '2026-12-16'},
+                     {'id': 'cm-ru-western-deanery',
+                      'parent': 'ru-north-africa',
+                      'country': 'CM',
+                      'kind': 'diocese',
+                      'rank': 'Deanery',
+                      'name': 'Western Deanery of the Republic of Cameroon',
+                      'local': "Doyenné de l'Ouest de la République du Cameroun",
+                      'seat': 'Douala',
+                      'sources': ['https://exarchate-africa.ru/documents/kamerunskoe-blagochinie-razdeleno-na-czentralnoe-i-zapadnoe-blagochiniya/',
+                                  'https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/',
+                                  'https://exarchate-africa.ru/fr/dioceses_cat/diocese-dafrique-du-nord/'],
+                      'checked': '2026-12-16',
+                      'emails': ['germainawana49@gmail.com'],
+                      'contact_sources': ['https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/',
+                                          'https://exarchate-africa.ru/fr/dioceses_cat/diocese-dafrique-du-nord/'],
+                      'contact_checked': '2026-12-16'},
+                     {'id': 'cm-ru-ngoumou-great-martyr-george',
+                      'parent': 'ru-north-africa',
+                      'country': 'CM',
+                      'kind': 'parish',
+                      'rank': 'Parish',
+                      'name': 'Parish of the Great Martyr George in Ngoumou',
+                      'local': 'Paroisse Saint-Georges-le-Victorieux à Ngoumou',
+                      'seat': 'Ngoumou',
+                      'address': ['Ngoumou, Cameroun'],
+                      'sources': ['https://exarchate-africa.ru/fr/actualite/dans-la-ville-camerounaise-de-ngoumou-la-premiere-pierre-de-la-future-eglise-dediee-au-grand-martyr-saint-georges-le-victorieux-a-ete-benie/',
+                                  'https://exarchate-africa.ru/novosti/v-novoj-obshhine-v-g-ngumu-kamerun-k-czerkvi-hristovoj-prisoedinilis-16-chelovek/',
+                                  'https://exarchate-africa.ru/novosti/v-nedelyu-vseh-svyatyh-sovershena-liturgiya-na-novom-prihode-na-yuge-kameruna/'],
+                      'checked': '2026-12-16'}],
+ 'ax-cameroon': [{'id': 'cm-ax-yaounde-annunciation-cathedral',
+                  'parent': 'ax-cameroon',
+                  'country': 'CM',
+                  'kind': 'parish',
+                  'rank': 'Cathedral',
+                  'name': 'Cathedral of the Annunciation of the Theotokos in Yaoundé',
+                  'local': "Cathédrale orthodoxe de l'Annonciation de la Mère de Dieu",
+                  'seat': 'Yaoundé',
+                  'sources': ['https://www.patriarchateofalexandria.com/functions-for-the-fiftieth-anniversary-of-the-holy-metropolis-of-the-cameroon-in-the-presence-f-his-beatitude/?lang=en&print=print',
+                              'https://orthodoxtimes.com/sunday-of-orthodoxy-restoration-of-holy-icon-solemnly-celebrated-on-african-continent/',
+                              'https://new.armp.cm/details?id_publication=15666&type_publication=ADDITIF'],
+                  'checked': '2026-12-16',
+                  'address': ['Quartier Bastos', 'Yaoundé, Cameroun']},
+                 {'id': 'cm-ax-douala-constantine-helen',
+                  'parent': 'ax-cameroon',
+                  'country': 'CM',
+                  'kind': 'parish',
+                  'rank': 'Parish',
+                  'name': 'Church of Saints Constantine and Helen in Douala',
+                  'local': 'Église orthodoxe des Saints Constantin et Hélène',
+                  'seat': 'Douala',
+                  'sources': ['https://www.patriarchateofalexandria.com/the-cameroon-receives-the-blessing-of-the-patriarch/?lang=en&print=print',
+                              'https://www.cameroon-tribune.cm/article.html/66591/fr.html/obseques-du-chef-bonamikengue-au-bout-du-voyage-royal',
+                              'https://www.osidimbea.cm/collectivites/littoral/douala-histoire-religion/'],
+                  'checked': '2026-12-16',
+                  'address': ['Carrefour des Deux Églises, Akwa', 'Douala, Cameroun']}]}
+ROWS_BY_PARENT["ru-north-africa"] = ROWS + ROWS_BY_PARENT["ru-north-africa"]
+ENGLISH_NAMES = {item["id"]: item["name"] for rows in ROWS_BY_PARENT.values() for item in rows}
+ENGLISH_SEATS = {item["seat"]: item["seat"] for rows in ROWS_BY_PARENT.values() for item in rows if item.get("seat")}
+
+EXPECTED = {"ru-north-africa": 27, "ax-cameroon": 2}
 
 
 def clean(source):
@@ -285,6 +388,13 @@ def clean(source):
         raise ValueError("%s carries a non-HTTPS source" % item.get("id"))
     item["sources"] = sources
     item["cite"] = list(sources)
+    if item.get("emails"):
+        contacts = item.get("contact_sources") or []
+        if not 1 <= len(contacts) <= 3 or not all(
+                url.startswith("https://") for url in contacts):
+            raise ValueError("%s lacks valid contact sources" % item.get("id"))
+        if item.get("contact_checked") != item["checked"]:
+            raise ValueError("%s lacks a matching contact date" % item.get("id"))
     rendered = json.dumps(item, ensure_ascii=False)
     if any(mark in rendered for mark in ("\u2013", "\u2014", "\ufffd")):
         raise ValueError("%s carries forbidden punctuation or encoding" %
@@ -293,37 +403,33 @@ def clean(source):
 
 
 def build():
-    rows = []
-    seen = {"ru-north-africa"}
-    for source in ROWS:
-        item = clean(source)
-        row_id = item.get("id")
-        if not row_id or row_id in seen:
-            raise ValueError("duplicate or missing id: %s" % row_id)
-        if not re.fullmatch(r"[a-z0-9-]+", row_id):
-            raise ValueError("%s is not a stable ASCII id" % row_id)
-        if item.get("parent") != "ru-north-africa":
-            raise ValueError("%s hangs off the wrong parent" % row_id)
-        if item.get("country") != "CM":
-            raise ValueError("%s is outside Cameroon" % row_id)
-        if item.get("kind") != "parish":
-            raise ValueError("%s has an unsupported kind" % row_id)
-        if not item.get("name") or not item.get("local"):
-            raise ValueError("%s lacks a usable name" % row_id)
-        seen.add(row_id)
-        rows.append(item)
-    if len(rows) != EXPECTED:
-        raise ValueError("Cameroon must publish exactly %d rows" % EXPECTED)
-    if set(ENGLISH_NAMES) != seen - {"ru-north-africa"}:
+    payloads = {}
+    seen = set(ROWS_BY_PARENT)
+    for parent, source_rows in ROWS_BY_PARENT.items():
+        rows = []
+        for source in source_rows:
+            item = clean(source)
+            row_id = item.get("id")
+            if not row_id or row_id in seen:
+                raise ValueError("duplicate or missing id: %s" % row_id)
+            if not re.fullmatch(r"[a-z0-9-]+", row_id):
+                raise ValueError("%s is not a stable ASCII id" % row_id)
+            if item.get("parent") != parent:
+                raise ValueError("%s hangs off the wrong parent" % row_id)
+            if item.get("country") != "CM":
+                raise ValueError("%s is outside Cameroon" % row_id)
+            if item.get("kind") != ("diocese" if item["rank"] == "Deanery" else "parish"):
+                raise ValueError("%s has an unsupported kind" % row_id)
+            if not item.get("name") or not item.get("local"):
+                raise ValueError("%s lacks a usable name" % row_id)
+            seen.add(row_id)
+            rows.append(item)
+        if len(rows) != EXPECTED[parent]:
+            raise ValueError("%s must contain exactly %d Cameroon rows" % (parent, EXPECTED[parent]))
+        payloads[parent] = {"v": 1, "parent": parent, "country": "CM", "rows": rows}
+    if set(ENGLISH_NAMES) != seen - set(ROWS_BY_PARENT):
         raise ValueError("Cameroon English name map is out of sync")
-    return {
-        "ru-north-africa": {
-            "v": 1,
-            "parent": "ru-north-africa",
-            "country": "CM",
-            "rows": rows,
-        },
-    }
+    return payloads
 
 
 def main():
@@ -340,8 +446,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("Cameroon: 24 current officially named bodies under the Moscow "
-          "Patriarchate, plus the existing Alexandrian diocesan parent")
+    print("Cameroon: 25 Moscow parishes and 2 deaneries, 2 Alexandrian places of worship")
     return 0
 
 

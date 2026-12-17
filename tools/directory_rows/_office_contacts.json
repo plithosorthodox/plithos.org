@@ -564,12 +564,17 @@
   },
   "ax-cameroon": {
     "emails": [
-      "gregoriosfr@yahoo.gr"
+      "gregoriosfr@yahoo.gr",
+      "camgregorios@gmail.com"
     ],
+    "phones": [
+      "+237 661 150 812"
+    ],
+    "contact_checked": "2026-12-16",
     "contact_sources": [
+      "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-cameroon/?lang=en",
       "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-kameroyn/"
-    ],
-    "contact_checked": "2026-12-13"
+    ]
   },
   "ax-carthage": {
     "emails": [

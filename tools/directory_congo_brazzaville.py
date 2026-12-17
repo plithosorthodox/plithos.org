@@ -4,7 +4,7 @@
 The current Alexandrian metropolis and Russian African Exarchate both publish
 structures in the Republic of the Congo. Body-level Alexandrian records are
 paired with the current metropolis page. The Russian rows come from the
-current diocesan roster and a March 2026 visit to all six named parishes.
+current diocesan roster, its deanery decree, and exact worship reports.
 
     python tools/directory_congo_brazzaville.py --check
     python tools/directory_congo_brazzaville.py --dump
@@ -192,12 +192,86 @@ RU_ROWS = [
 ]
 
 
+_UPDATES = {'cg-ru-pointe-noire-nicholas': {'address': ['Ancien consulat de Russie',
+                                             'Pointe-Noire, République du Congo'],
+                                 'sources': ['https://exarchate-africa.ru/novosti/nachalas-poezdka-patriarshego-ekzarha-afriki-v-respubliku-kongo-2/',
+                                             'https://exarchate-africa.ru/novosti/v-kafedralnom-sobore-prepodobnogo-sergiya-radonezhskogo-v-yuar-proshli-prestolnye-torzhestva-2/',
+                                             'https://afrinz.ru/fr/2025/11/de-la-riviere-a-locean-comment-sest-deroulee-la-vaste-mission-humanitaire-de-leglise-orthodoxe-russe-en-republique-du-congo/'],
+                                 'checked': '2026-12-16',
+                                 'emails': ['revsilouanos@gmail.com'],
+                                 'contact_sources': ['https://exarchate-africa.ru/fr/dioceses_cat/diocese-dafrique-du-sud/',
+                                                     'https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/'],
+                                 'contact_checked': '2026-12-16'},
+ 'cg-ru-nsiene-john-chrysostom': {'local': 'Paroisse Saint-Jean-Chrysostome à Ntsiene',
+                                  'address': ['Ntsiene, République du Congo'],
+                                  'sources': ['https://exarchate-africa.ru/novosti/zavershilas-poezdka-patriarshego-ekzarha-afriki-v-respubliku-kongo/',
+                                              'https://exarchate-africa.ru/fr/actualite/action-humanitaire-de-leglise-orthodoxe-russe-au-congo/',
+                                              'https://afrinz.ru/fr/2025/11/de-la-riviere-a-locean-comment-sest-deroulee-la-vaste-mission-humanitaire-de-leglise-orthodoxe-russe-en-republique-du-congo/'],
+                                  'checked': '2026-12-16'}}
+for _row in RU_ROWS:
+    _row.update(_UPDATES.get(_row["id"], {}))
+
+RU_ROWS.extend([{'id': 'cg-ru-central-deanery',
+  'parent': 'ru-south-africa',
+  'country': 'CG',
+  'kind': 'diocese',
+  'rank': 'Deanery',
+  'name': 'Central Deanery of the Republic of the Congo',
+  'local': 'Doyenné central de la République du Congo',
+  'seat': 'Brazzaville',
+  'sources': ['https://exarchate-africa.ru/en/news/the-deanery-of-the-republic-of-the-congo-has-been-split-into-two-deaneries/',
+              'https://exarchate-africa.ru/fr/actualite/le-doyenne-de-la-republique-du-congo-est-divise-en-deux-doyennes/',
+              'https://exarchate-africa.ru/fr/dioceses_cat/diocese-dafrique-du-sud/'],
+  'checked': '2026-12-16'},
+ {'id': 'cg-ru-western-deanery',
+  'parent': 'ru-south-africa',
+  'country': 'CG',
+  'kind': 'diocese',
+  'rank': 'Deanery',
+  'name': 'Western Deanery of the Republic of the Congo',
+  'local': 'Doyenné occidental de la République du Congo',
+  'seat': 'Pointe-Noire',
+  'sources': ['https://exarchate-africa.ru/en/news/the-deanery-of-the-republic-of-the-congo-has-been-split-into-two-deaneries/',
+              'https://exarchate-africa.ru/novosti/v-kafedralnom-sobore-prepodobnogo-sergiya-radonezhskogo-v-yuar-proshli-prestolnye-torzhestva-2/',
+              'https://exarchate-africa.ru/fr/dioceses_cat/diocese-dafrique-du-sud/'],
+  'checked': '2026-12-16',
+  'emails': ['revsilouanos@gmail.com'],
+  'contact_sources': ['https://exarchate-africa.ru/fr/dioceses_cat/diocese-dafrique-du-sud/',
+                      'https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/'],
+  'contact_checked': '2026-12-16'},
+ {'id': 'cg-ru-louingui-spyridon',
+  'parent': 'ru-south-africa',
+  'country': 'CG',
+  'kind': 'parish',
+  'rank': 'Parish',
+  'name': 'Parish of Saint Spyridon of Trimythous in Louingui',
+  'local': 'Paroisse Saint-Spyridon-de-Trimythonte à Louingui',
+  'seat': 'Louingui',
+  'sources': ['https://exarchate-africa.ru/novosti/mitropolit-konstantin-sovershil-moleben-na-prihode-svyatitelya-spiridona-trimifuntskogo-v-respublike-kongo/',
+              'https://exarchate-africa.ru/fr/actualite/action-humanitaire-de-leglise-orthodoxe-russe-au-congo/',
+              'https://exarchate-africa.ru/pressa-o-nas/my-dolzhny-dumat-o-budushhih-pokoleniyah-kotorye-pridut-nam-na-smenu-intervyu-so-svyashhennikom-v-kongo/'],
+  'checked': '2026-12-16',
+  'address': ['District de Louingui, Pool, République du Congo']},
+ {'id': 'cg-ru-brazzaville-russian-house-worship-site',
+  'parent': 'ru-south-africa',
+  'country': 'CG',
+  'kind': 'parish',
+  'rank': 'Recurring Worship Site',
+  'name': 'Orthodox Worship Site at the Russian House in Brazzaville',
+  'local': 'Lieu de culte orthodoxe à la Maison russe de Brazzaville',
+  'seat': 'Brazzaville',
+  'sources': ['https://exarchate-africa.ru/novosti/v-prazdnik-rozhdestva-hristova-sovershena-liturgiya-v-stenah-russkogo-doma-v-respublike-kongo/',
+              'https://exarchate-africa.ru/novosti/zavershilas-poezdka-patriarshego-ekzarha-afriki-v-respubliku-kongo/',
+              'https://www.govserv.org/CG/Brazzaville/719650901490852/Centre-Culturel-Russe-En-R%C3%A9publique-Du-Congo---Maison-Russe'],
+  'checked': '2026-12-16',
+  'address': ['Maison russe, 26 avenue Amílcar Cabral', 'Brazzaville, République du Congo']}])
+
 ROWS = {
     "ax-brazzaville": AX_ROWS,
     "ru-south-africa": RU_ROWS,
 }
-EXPECTED = {"ax-brazzaville": 8, "ru-south-africa": 6}
-EXPECTED_TOTAL = 14
+EXPECTED = {"ax-brazzaville": 8, "ru-south-africa": 10}
+EXPECTED_TOTAL = 18
 ENGLISH_NAMES = {
     row["id"]: row["name"]
     for rows in ROWS.values()
@@ -223,6 +297,13 @@ def clean(source):
         raise ValueError("%s carries a non-HTTPS source" % row.get("id"))
     row["sources"] = sources
     row["cite"] = list(sources)
+    if row.get("emails"):
+        contacts = row.get("contact_sources") or []
+        if not 1 <= len(contacts) <= 3 or not all(
+                url.startswith("https://") for url in contacts):
+            raise ValueError("%s lacks valid contact sources" % row.get("id"))
+        if row.get("contact_checked") != row["checked"]:
+            raise ValueError("%s lacks a matching contact date" % row.get("id"))
     rendered = json.dumps(row, ensure_ascii=False)
     if any(mark in rendered for mark in ("\u2013", "\u2014", "\ufffd")):
         raise ValueError("%s carries forbidden punctuation or encoding" %
@@ -247,7 +328,8 @@ def build():
                 raise ValueError("%s hangs off the wrong parent" % row_id)
             if row.get("country") != "CG":
                 raise ValueError("%s is outside Congo-Brazzaville" % row_id)
-            if row.get("kind") != "parish":
+            expected_kind = "diocese" if row["rank"] == "Deanery" else "parish"
+            if row.get("kind") != expected_kind:
                 raise ValueError("%s has an unsupported kind" % row_id)
             if not row.get("name") or not row.get("local"):
                 raise ValueError("%s lacks a usable name" % row_id)
@@ -285,7 +367,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("Congo-Brazzaville: 14 current bodies across 2 jurisdictions")
+    print("Congo-Brazzaville: 18 directory entries, including 2 deaneries")
     return 0
 
 

@@ -18,6 +18,7 @@ from pathlib import Path
 
 
 CHECKED = "2026-11-28"
+FOLLOWUP_CHECKED = "2026-12-16"
 ROOT = Path(__file__).resolve().parent.parent
 LEDGER = (
     ROOT / "tools" / "directory_candidates" /
@@ -34,12 +35,9 @@ ANGOLA_CURRENT = (
     "the-patriarchal-exarch-of-africa-met-with-the-minister-of-culture-"
     "of-angola/"
 )
-GABON_CURRENT = (
-    "https://exarchate-africa.ru/en/news/"
-    "on-the-sunday-of-the-blind-man-metropolitan-konstantin-celebrates-"
-    "the-divine-liturgy-at-the-church-of-the-icon-of-the-mother-of-god-"
-    "the-sign-in-gabon/"
-)
+GABON_CURRENT = "https://mospat.ru/fr/news/94294/"
+GABON_ROSTER = "https://exarchate-africa.ru/dioceses_cat/yuzhno-afrikanskaya-eparhiya/"
+GABON_ADMIN_AREAS = "https://interieur.gouv.ga/decoupage-administratif/"
 MZ_MAPUTO = (
     "https://exarchate-africa.ru/en/news/"
     "patriarchal-exarch-of-africa-concludes-his-visit-to-the-republic-"
@@ -105,16 +103,17 @@ ROWS = {
             [RU_SOUTH, ANGOLA_CURRENT],
             "seraphimcristiano6@gmail.com",
         ),
-        row(
+        dict(row(
             "ga-ru-ntoum-theotokos-sign",
             "Parish",
             "Parish of the Icon of the Most Holy Theotokos The Sign in Ntoum",
-            "Приход иконы Пресвятой Богородицы «Знамение» в Нтуме",
+            "Paroisse Notre-Dame-du-Signe à Ntoum",
             "Ntoum",
             "GA",
-            [RU_SOUTH, GABON_CURRENT],
+            [GABON_CURRENT, GABON_ROSTER, GABON_ADMIN_AREAS],
             "ebelebeleathanase@gmail.com",
-        ),
+        ), address=["Ntoum, Komo-Mondah, Estuaire, Gabon"], checked=FOLLOWUP_CHECKED,
+            contact_sources=[GABON_ROSTER], contact_checked=FOLLOWUP_CHECKED),
         row(
             "mz-ru-maputo-life-giving-trinity",
             "Parish",
@@ -214,7 +213,7 @@ def clean(source):
     item = {key: value for key, value in source.items()
             if value not in (None, "", [])}
     row_id = item.get("id")
-    if item.get("checked") != CHECKED:
+    if item.get("checked") not in {CHECKED, FOLLOWUP_CHECKED}:
         raise ValueError("%s has the wrong checked date" % row_id)
     if not row_id or not re.fullmatch(r"[a-z0-9-]+", row_id):
         raise ValueError("%s is not a stable ASCII id" % row_id)
@@ -234,7 +233,7 @@ def clean(source):
                         for value in item[key])):
             raise ValueError("%s has invalid %s" % (row_id, key))
     if item.get("emails") or item.get("phones"):
-        if item.get("contact_checked") != CHECKED:
+        if item.get("contact_checked") != item.get("checked"):
             raise ValueError("%s lacks a current contact check" % row_id)
         item["contact_sources"] = bounded_https(
             item.get("contact_sources"), "%s contact" % row_id)
@@ -291,7 +290,7 @@ def build():
     if observed != EXPECTED_SUMMARY:
         raise ValueError("summary mismatch: %s" % observed)
     ledger = json.loads(LEDGER.read_text(encoding="utf-8"))
-    if ledger.get("checked") != CHECKED:
+    if ledger.get("checked") != FOLLOWUP_CHECKED:
         raise ValueError("candidate ledger has the wrong checked date")
     if ledger.get("published_summary") != EXPECTED_SUMMARY:
         raise ValueError("candidate ledger summary is out of sync")

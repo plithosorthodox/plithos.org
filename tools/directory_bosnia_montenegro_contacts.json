@@ -19010,5 +19010,40 @@
       "https://www.magic.ba/2023/11/mitropolit-dabrobosanski-hrizostom-osvestao-hram-u-novoj-kasabi/"
     ],
     "checked": "2026-12-16"
+  },
+  "ba-sr-zt-gornje-dubrave-saint-procopius-military-chapel": {
+    "parent": "sr-bosnia-military-chaplaincy",
+    "address": [
+      "Kasarna Dubrave",
+      "75273 Gornje Dubrave",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/bogosluzbena-mjesta-kasarne-bolnice-i-dr/kasarna-i-aerodrom-dubrave-tuzla",
+      "https://www.mod.gov.ba/afoto2016/16072025%20Bilten%20broj%2027%20B.pdf#page=47"
+    ],
+    "phones": [
+      "+387 65 750 785"
+    ],
+    "emails": [
+      "davorarnaut@gmail.com"
+    ],
+    "contact_sources": [
+      "https://www.eparhijazt.com/eparhija/namjesnistva/bogosluzbena-mjesta-kasarne-bolnice-i-dr/kasarna-i-aerodrom-dubrave-tuzla"
+    ],
+    "contact_checked": "2026-12-16",
+    "checked": "2026-12-16"
+  },
+  "ba-sr-db-monastery-gradjenik": {
+    "address": [
+      "Građenik, Trnavci, Rudo",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://www.mitropolijadabrobosanska.org/vijest3376.html",
+      "https://www.mitropolijadabrobosanska.org/vijest2840.html",
+      "https://opstinarudo.com/2026/09/novi-asfalt-prema-manastiru-gradjenik/"
+    ],
+    "checked": "2026-12-16"
   }
 }

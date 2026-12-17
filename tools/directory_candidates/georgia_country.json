@@ -47,8 +47,9 @@
     "ge-tsageri": 21,
     "ge-mestia": 30,
     "ge-senaki": 14,
-    "ge-margveti": 12,
-    "ge-tqibuli": 16
+    "ge-margveti": 15,
+    "ge-tqibuli": 27,
+    "ge-bichvinta": 1
   },
   "candidates": [
     {
@@ -5519,6 +5520,161 @@
         "name": "Gogni Saint George Karugdabeli",
         "reason": "Current record describes a canonical church and monastery project as under construction. Additional local holy-place reporting does not establish an operating separate monastery.",
         "url": "https://mematiane.ge/churches.php"
+      }
+    ]
+  },
+  "bichvinta_current_canonical_authority": {
+    "checked": "2026-12-16",
+    "scope": "Eparchy of Bichvinta and Tskhum-Abkhazia, current canonical authorization and relocated worship",
+    "authority": [
+      "https://sazu.ge/posts/post/3166",
+      "https://sazu.ge/posts/post/3136",
+      "https://mospat.ru/en/news/94594/"
+    ],
+    "covered": [
+      "ge-bichvinta-tbilisi-ilori-saint-george-metochion"
+    ],
+    "notes": [
+      "The Ecumenical Patriarch's October 2026 message explicitly recognizes Patriarch Shio III's title of Metropolitan of Bichvinta and Tskhum-Abkhazia. The Georgian Patriarchate statement after the September 30 meeting with Moscow representatives identified practical access to Abkhazia and Tskhinvali as unresolved. Moscow's official statements reaffirm recognition of Georgian canonical territory.",
+      "The separate Tbilisi Saint George of Ilori is identified by the Government of the Autonomous Republic of Abkhazia as the Ilori church's metochion established with the blessing of Patriarch Ilia II. The independent 2025 memorial record and the more recent 2026 clergy profile confirm liturgical use and the minister. The public listing and the founding government notice agree on Didube and the Eliava area. The address uses the public street junction from the listing. The church's contact is shown as temporarily unavailable. The directory's switchboard and unrelated advertisers' numbers are excluded.",
+      "The metochion is an actual worship site in Didube, Tbilisi. Its source allows the relationship to the original Abkhazian church to be represented without publishing the original as a currently confirmed canonical service location.",
+      "The record describes only the Tbilisi venue. Heritage locations inside Abkhazia remain in holdings until a current acting parish with recognized canonical operation is substantiated.",
+      "The Orthodox Journalists Union independently reports Divine Liturgy served by the rector in the Tbilisi metochion on 23 November 2026: https://mzk.ge/ge/news/91354-iloris-tsminda-giorgis-sakhelobis-tadzarshi-sadghesastsaulo-liturgia-aghevlina.html"
+    ],
+    "hold": [
+      {
+        "name": "Saint George Church at Ilori, Ochamchire municipality",
+        "reason": "Historic site and precise location verified. No present service with a recognized jurisdiction could be established for the original site.",
+        "url": "https://explore-georgia.ge/en/places/ilori-church"
+      },
+      {
+        "name": "New Athos Monastery",
+        "reason": "Separate acting authority is described in the reporting on the August 2026 Moscow circular. Current worship under a recognized jurisdiction was not established.",
+        "url": "https://libertasfidei.org/the-russian-orthodox-church-has-banned-its-pilgrims-from-attending-services-at-the-new-athos-monastery-in-abkhazia-document/"
+      },
+      {
+        "name": "Pitsunda, Mokvi, Bedia and Dranda",
+        "reason": "Historic church and cathedral locations documented by the Georgian Patriarchate's archival material. No present regularly operating publication-eligible congregation verified.",
+        "url": "https://patriarchate.ge/files/pdf/370fd64a-96f2-4c93-a1f6-969740fe5862.pdf#page=48"
+      },
+      {
+        "name": "Saint Simon the Zealot at Sameba, Tbilisi",
+        "reason": "The Patriarchate article confirms renewal of the foundation in 2023. The 2025 and 2026 commemorations were noted at the main cathedral. Seek distinct consecration and recurring worship before adding another site.",
+        "url": "https://patriarchate.ge/news/3186"
+      }
+    ]
+  },
+  "mtskheta_tbilisi_landmark_contacts": {
+    "checked": "2026-12-16",
+    "scope": "Mtskheta and Tbilisi eparchy, landmark contact corroboration",
+    "covered": [
+      "ge-mtskheta-tbilisi-tbilisi-sioni-dormition-cathedral",
+      "ge-mtskheta-tbilisi-tbilisi-mamadaviti-david",
+      "ge-mtskheta-tbilisi-tbilisi-vera-john-the-theologian",
+      "ge-mtskheta-tbilisi-tbilisi-metekhi-nativity"
+    ],
+    "notes": [
+      "Sioni and Mamadaviti offices are labeled individually in the early Georgian ecclesial directory and independently listed with contemporary Tbilisi dialing formats. Mamadaviti's number is also printed in the cross-border regional public tourism programme. No map aggregator is treated as an own website.",
+      "The Vera Saint John original parish landline is also published today in the organization listing. Ecclesial and independent publications use several house numbers for the same Saint John church on Leo Kiacheli Street. The existing address came from contextual church journalism and stays unless a stronger new address source emerges.",
+      "Metekhi's current tourist and organization listings agree on the exact venue-marked public phone. The older diocesan telephone does not recur and is not used. The canonical dedication is unaffected by an inconsistent directory variant."
+    ],
+    "hold": [
+      {
+        "name": "Sameba Holy Trinity Patriarchal Cathedral",
+        "reason": "The mobile appears on two recent map-derived listings without an official role designator. A second landline is attributed to the Georgian Patriarchate and its foundation in other records. Samebacathedral.com is an independent visitor guide, not the cathedral's institutional website.",
+        "url": "https://samebacathedral.com/en/"
+      },
+      {
+        "name": "Didube Nativity and Vera Lurji Monastery",
+        "reason": "The older ecclesial directory lists short numbers. Current lookup failed to independently attribute their modern formats to the incumbent churches.",
+        "url": "https://orthodoxy.ge/tsnobarebi/eparqiebi/tbilisi.htm"
+      },
+      {
+        "name": "Makhata Mountain Iverian Icon church",
+        "reason": "The Iveriisa association publishes a paid fundraising line and cultural organization contact, not a clearly separate parish office contact.",
+        "url": "https://www.iveriisa.ge/ka/pages/6"
+      },
+      {
+        "name": "Svetitskhoveli and Saint Alexander Nevsky",
+        "reason": "Svetitskhoveli has a masked map-listed phone and conservation body URL. Saint Alexander's Facebook card and exact address are present in the directory but no own phone, email or current institutional website could be corroborated.",
+        "url": "https://madloba.info/ka/mtskheta/kuda-poiti/sobor-svetitskhoveli/"
+      }
+    ]
+  },
+  "imereti_tqibuli_margveti_rural_followup": {
+    "checked": "2026-12-16",
+    "scope": "Additional worship sites in Tqibuli-Terjola and Margveti-Ubisi",
+    "authority": [
+      "https://patriarchate.ge/eparchs/53",
+      "https://patriarchate.ge/eparchs/33"
+    ],
+    "covered": [
+      "ge-tqibuli-gogni-saint-george-monastery",
+      "ge-tqibuli-gogni-transfiguration",
+      "ge-tqibuli-zeda-sazano-saint-george",
+      "ge-tqibuli-zeda-sazano-archangels",
+      "ge-tqibuli-kveda-simoneti-koji-archangels",
+      "ge-margveti-vardzia-kharagauli-dormition-theotokos",
+      "ge-margveti-kitskhi-saint-george-mtatsmindeli"
+    ],
+    "notes": [
+      "The current clerical source records a serving monk at Gogni Saint George Monastery since 2023 and his separate serving role at the Gogni Transfiguration parish. This resolves the first packet's operating status hold. The Orthodox Journalists Union reports the new church stands alongside the old shrine. Keep one site for the monastery precinct and a separate one for the Transfiguration parish.",
+      "The municipality paper gives a current 2024 description of Presbyter David Chanturia's active ministry at Saint George in Zeda Sazano and the Holy Archangels in Kveda Simoneti. The official heritage inventory places the Koji building at the Kveda Simoneti cemetery, and the Ilia State University clerical source establishes its precise dedication. The Saint George site is distinguished from same-named churches in different settlements by Deltasubani.",
+      "The municipality paper verifies restoration, episcopal consecration and established priestly worship in 2018 at the separate Holy Archangels in Zeda Sazano. The geographically indexed clerical record links that dedication to the same village, and the National Academy confirms the distinct village falls in Terjola. The Saint George row is not a second listing for the Holy Archangels.",
+      "The current 2026 clergy source explicitly confirms continuing ministry at the Kharagauli Vardzia Dormition and rector of Kitskhi Saint George the Hagiorite. The latter's epithet and parish are confirmed by the municipality archive account of its eparchial liturgy. Kharagauli's Vardzia is a distinct village from the two more widely known Aspindza Vardzia monasteries.",
+      "No additional first-party direct phone, email or own website could be verified for these seven."
+    ],
+    "hold": [
+      {
+        "name": "Godogani Transfiguration Monastery",
+        "reason": "The verified assignment ended in 2023. The record's heading describes the older Crucifixion church, so additional current community and location evidence is desirable.",
+        "url": "https://mematiane.ge/church.php?id=328"
+      },
+      {
+        "name": "Zeda Sazano Dormition Church",
+        "reason": "Location and exact dedication are firm. The 2024 account places this in the earliest period of the current priest's ministry, before his transfer. An independently current service or appointment is still needed.",
+        "url": "https://www.terjola.gov.ge/upload/page/file/be65faf62429fec186b953194b023ae9.pdf#page=7"
+      },
+      {
+        "name": "Svetitskhoveli church mentioned in Terjola local profile",
+        "reason": "Current ministry is indicated from 2023, but the source does not clearly attach the site to a village. Retain until the venue is independently localized.",
+        "url": "https://www.terjola.gov.ge/upload/page/file/be65faf62429fec186b953194b023ae9.pdf#page=7"
+      }
+    ]
+  },
+  "imereti_rural_worship_rotation_and_sazano": {
+    "checked": "2026-12-16",
+    "scope": "Tqibuli and Terjola eight-church worship rotation and Lower Sazano patronal church",
+    "authority": [
+      "https://patriarchate.ge/eparchs/53",
+      "https://patriarchate.ge/eparchs/33",
+      "https://mematiane.ge/product-details.php?id=14924"
+    ],
+    "covered": [
+      "ge-tqibuli-sarbevi-saint-nicholas",
+      "ge-tqibuli-zeda-chqepi-ascension",
+      "ge-tqibuli-kveda-chqepi-maghalouri-saint-george",
+      "ge-tqibuli-akhaldaba-saint-george",
+      "ge-tqibuli-jonia-saint-george",
+      "ge-tqibuli-bueti-archangels",
+      "ge-margveti-kveda-sazano-holy-archangels"
+    ],
+    "notes": [
+      "The diocesan protopresbyter's ministry profile explicitly records his rotating services at all eight named churches. This resolves first-packet holds at Sarbevi, Akhaldaba and Jonia, and confirms separate worship in Zeda Chqepi, Maghalouri in Kveda Chqepi and Bueti. The two other sites in his rotation, Kveda Chqepi Saint George and Khresili Holy Archangels, are already listed and retain their stable IDs.",
+      "Maghalouri is a distinct Saint George church in the Kveda Chqepi locality. The clergy source separates its rebuild and episcopal consecration from the main Kveda Chqepi church renovations. Municipality listings and profiles establish Khresili and Orpiri administrative subdivisions.",
+      "The Patriarchate's 2026 liturgical instructions and calendar directly identify the Holy Archangels church patronal feast at Kveda Sazano in Zestaponi. Its settlement is distinct from Terjola's Zeda Sazano Archangels and its Zestaponi municipal location is independently established.",
+      "No complete public direct phone, email or own website verified in this increment."
+    ],
+    "hold": [
+      {
+        "name": "Kursebi Dedaghvtisa Monastery",
+        "reason": "The 2021 article identifies the settlement and complex. A clearly current liturgy and the current eparchial supervision need confirmation because nearby northeast Kutaisi monasteries have different church authority from the civil municipalities.",
+        "url": "https://www.ttimes.ge/archives/117726"
+      },
+      {
+        "name": "Tskhrakara church of the Mother of God in Nagarevi",
+        "reason": "A current travel source claims occasional rural worship but exact church authority and canonical affiliation are not furnished. The site's listed telephone is masked.",
+        "url": "https://madloba.info/ka/terjola/kuda-poiti/mother-of-god-church-tskhrakara/"
       }
     ]
   }

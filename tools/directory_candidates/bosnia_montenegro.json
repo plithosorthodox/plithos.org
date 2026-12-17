@@ -10982,5 +10982,73 @@
       "ba-sr-db-nova-kasaba-holy-prophet-elijah",
       "ba-sr-db-sokolac-saint-paraskeva"
     ]
+  },
+  "ba_zvornik_institutional_and_chapels": {
+    "v": 1,
+    "country": "BA",
+    "checked": "2026-12-16",
+    "scope": "Institutional worship sites and distinct subsidiary chapels in the Diocese of Zvornik and Tuzla",
+    "counts": {
+      "sr-zvornik-tuzla": {
+        "before": 627,
+        "after": 630
+      },
+      "sr-bosnia-military-chaplaincy": {
+        "before": 3,
+        "after": 7
+      }
+    },
+    "ready": [
+      {
+        "id": "ba-sr-zt-bijeljina-hospital-holy-unmercenary-physicians",
+        "reason": "The Metropolitanate’s active institutional roster names the surgical-department chapel, its published service schedule, and the chaplain’s role contacts. The hospital confirms its campus address."
+      },
+      {
+        "id": "ba-sr-zt-brcko-hospital-saint-basil-the-great",
+        "reason": "The Metropolitanate identifies the second-floor hospital chapel, the weekly service, and both designated chaplains with their public contact phones."
+      },
+      {
+        "id": "ba-sr-zt-donja-bisnja-monastery-saint-nicholas-chapel",
+        "reason": "The Metropolitanate records the independent 2022 consecration of the chapel. The national tourism authority confirms that the chapel and the monastery’s main church are separate buildings in the same complex."
+      },
+      {
+        "id": "ba-sr-zt-gornji-teslic-saint-john-the-theologian-chapel",
+        "reason": "The 2023 bishop’s consecration and subsequent parish feast independently identify the separate chapel. The same priest is specified as its pastor and as the current head of the First Teslić Parish of the Holy Trinity."
+      },
+      {
+        "id": "ba-sr-military-bijeljina-prince-lazar-serbian-martyrs",
+        "reason": "The Metropolitanate gives a separate memorial church, schedule, and public role contacts. The Armed Forces record services led by military clergy."
+      },
+      {
+        "id": "ba-sr-military-doboj-saint-demetrius-prayer-room",
+        "reason": "The current Metropolitanate roster labels the dedicated worship venue inside the barracks as a prayer room. The Armed Forces document the military community’s public feast report. The profile prints an incomplete chaplain phone and it remains excluded."
+      },
+      {
+        "id": "ba-sr-military-derventa-saint-theodore-stratelates",
+        "reason": "The national Church records consecration as a military chapel served by the Doboj military priest. Ministry of Defence notices identify the same site and recurring annual services."
+      },
+      {
+        "id": "ba-sr-zt-gornje-dubrave-saint-procopius-military-chapel",
+        "reason": "The official role belongs to the military clergy even though the priest is additionally attached to the Tuzla cathedral. Move the existing stable row to the military jurisdiction and add the current roster’s role contacts and campus address."
+      },
+      {
+        "id": "ba-sr-db-monastery-gradjenik",
+        "reason": "The diocese and Municipality of Rudo both identify the existing monastery at Trnavci. Add the supported locality, without presuming a street number or a more specific postal code."
+      }
+    ],
+    "held": [
+      {
+        "name": "New chapel at Papraća Monastery",
+        "reason": "The published plan describes a chapel in the new residence. A definitive current consecration or service in the new chapel was not verified."
+      },
+      {
+        "name": "Saint Sava Church, Bijeljina",
+        "reason": "The March 2026 Metropolitanate announcement describes blessing the land for a future church and two projected chapels."
+      },
+      {
+        "name": "OPĆA BOLNICA Brčko street address",
+        "reason": "The diocesan chapel locator names the hospital and floor. An exact street number for that particular hospital building was not proven."
+      }
+    ]
   }
 }

@@ -1,12 +1,13 @@
 {
   "v": 1,
   "country": "CG",
-  "checked": "2026-11-15",
+  "checked": "2026-12-16",
   "method": "Current official Alexandrian and Russian diocesan records were reconciled with body-level Church records. Search engines and map services were used only to discover possible bodies and addresses. Both current canonical structures are recorded without adjudicating their competing jurisdictional claims. Unnamed communities, count-only reports, and bodies lacking current competent Church confirmation remain unpublished.",
   "published_summary": {
     "ax-brazzaville": 8,
-    "ru-south-africa": 6,
-    "worship_bodies": 14
+    "ru-south-africa": 10,
+    "worship_bodies": 16,
+    "deaneries": 2
   },
   "candidates": [
     {
@@ -43,6 +44,58 @@
       "sources": [
         "https://www.patriarchateofalexandria.com/i-athm-stis-ftochogeitonies-toy-pointe-noire-sto-kongko-mprazavil/"
       ]
+    },
+    {
+      "candidate_id": "cg-ru-central-deanery",
+      "parent": "ru-south-africa",
+      "country": "CG",
+      "name": "Central Deanery of the Republic of the Congo",
+      "status": "published",
+      "reason": "The March 11 decree splits the country into Central and Western areas and gives both seats. The diocese lists the Nativity of Saint John the Baptist as the central anchor in Brazzaville. No direct central deanery role email, line or distinct office found.",
+      "sources": [
+        "https://exarchate-africa.ru/en/news/the-deanery-of-the-republic-of-the-congo-has-been-split-into-two-deaneries/",
+        "https://exarchate-africa.ru/fr/actualite/le-doyenne-de-la-republique-du-congo-est-divise-en-deux-doyennes/",
+        "https://exarchate-africa.ru/fr/dioceses_cat/diocese-dafrique-du-sud/"
+      ]
+    },
+    {
+      "candidate_id": "cg-ru-western-deanery",
+      "parent": "ru-south-africa",
+      "country": "CG",
+      "name": "Western Deanery of the Republic of the Congo",
+      "status": "published",
+      "reason": "March decree, current French roster and October Saint Nicholas parish report identify the Western deanery and its dean. Some other language versions incorrectly say Eastern above the same Pointe-Noire contact. Use Western. No independent office premises verified.",
+      "sources": [
+        "https://exarchate-africa.ru/en/news/the-deanery-of-the-republic-of-the-congo-has-been-split-into-two-deaneries/",
+        "https://exarchate-africa.ru/novosti/v-kafedralnom-sobore-prepodobnogo-sergiya-radonezhskogo-v-yuar-proshli-prestolnye-torzhestva-2/",
+        "https://exarchate-africa.ru/fr/dioceses_cat/diocese-dafrique-du-sud/"
+      ]
+    },
+    {
+      "candidate_id": "cg-ru-louingui-spyridon",
+      "parent": "ru-south-africa",
+      "country": "CG",
+      "name": "Parish of Saint Spyridon of Trimythous in Louingui",
+      "status": "published",
+      "reason": "Governing Exarchate confirms the exact active orthodoxy parish and March 2026 service. A September founder interview and 2025 named report corroborate. Scripture-school and orphanage proposals are not separate active institutions. District is verified, but precise worship site coordinates and direct contacts were not found.",
+      "sources": [
+        "https://exarchate-africa.ru/novosti/mitropolit-konstantin-sovershil-moleben-na-prihode-svyatitelya-spiridona-trimifuntskogo-v-respublike-kongo/",
+        "https://exarchate-africa.ru/pressa-o-nas/my-dolzhny-dumat-o-budushhih-pokoleniyah-kotorye-pridut-nam-na-smenu-intervyu-so-svyashhennikom-v-kongo/",
+        "https://sgg.cg/JO/2026/congo-jo-2026-10-2.pdf#page=102"
+      ]
+    },
+    {
+      "candidate_id": "cg-ru-brazzaville-russian-house-worship-site",
+      "parent": "ru-south-africa",
+      "country": "CG",
+      "name": "Orthodox Worship Site at the Russian House in Brazzaville",
+      "status": "published",
+      "reason": "The church itself documents at least four distinct liturgies in July 2024, November 2025, January 2026 and March 2026 at the same public cultural centre. Two existing Brazzaville parishes attend and retain their established separate bodies. This is a recurring visitable venue, with no named parish, public standing schedule or worship-specific contact advertised under its name.",
+      "sources": [
+        "https://exarchate-africa.ru/novosti/patriarshij-ekzarh-afriki-sovershil-liturgiyu-v-russkom-dome-v-stolicze-respubliki-kongo/",
+        "https://exarchate-africa.ru/novosti/v-prazdnik-rozhdestva-hristova-sovershena-liturgiya-v-stenah-russkogo-doma-v-respublike-kongo/",
+        "https://exarchate-africa.ru/novosti/zavershilas-poezdka-patriarshego-ekzarha-afriki-v-respubliku-kongo/"
+      ]
     }
   ],
   "reconciliation": [
@@ -53,6 +106,40 @@
         "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropolis-mprazavil-kai-gkampon/",
         "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
         "https://exarchate-africa.ru/fr/actualite/lexarque-patriarcal-dafrique-en-republique-du-congo/"
+      ]
+    },
+    {
+      "scope": "cg-ru-pointe-noire-nicholas",
+      "result": "The March Russian-language first-party report and independent November 2025 venue report name the former Russian consulate, while the French translation loosely calls it the former embassy. The October 2026 report recommits the same parish identity and the diocesan roster publishes its local rector role email. Exact street and access remain unverified. Do not use house or generic consulate contact details.",
+      "sources": [
+        "https://exarchate-africa.ru/novosti/nachalas-poezdka-patriarshego-ekzarha-afriki-v-respubliku-kongo-2/",
+        "https://exarchate-africa.ru/novosti/v-kafedralnom-sobore-prepodobnogo-sergiya-radonezhskogo-v-yuar-proshli-prestolnye-torzhestva-2/",
+        "https://afrinz.ru/fr/2025/11/de-la-riviere-a-locean-comment-sest-deroulee-la-vaste-mission-humanitaire-de-leglise-orthodoxe-russe-en-republique-du-congo/"
+      ]
+    },
+    {
+      "scope": "cg-ru-nsiene-john-chrysostom",
+      "result": "French official reporting uses Ntsiene. Ministry liturgy and current founder interview verify the church. A 2025 onsite report confirms the temporary church serves the village near the national road. No street number, role email or permanent building was established. Preserve ID.",
+      "sources": [
+        "https://exarchate-africa.ru/novosti/zavershilas-poezdka-patriarshego-ekzarha-afriki-v-respubliku-kongo/",
+        "https://exarchate-africa.ru/fr/actualite/action-humanitaire-de-leglise-orthodoxe-russe-au-congo/",
+        "https://afrinz.ru/fr/2025/11/de-la-riviere-a-locean-comment-sest-deroulee-la-vaste-mission-humanitaire-de-leglise-orthodoxe-russe-en-republique-du-congo/"
+      ]
+    },
+    {
+      "scope": "cg-ru-nkayi-nativity-theotokos",
+      "result": "2025 Exarchate outreach describes the city parish as Notre-Dame-de-Kazan. A later March 2026 governing visit describes it by Nativity of the Theotokos, matching the current row. The evidence does not identify two independently operating Moscow parishes in Nkayi. Preserve current name, with the older wording audit only. No private host address added.",
+      "sources": [
+        "https://exarchate-africa.ru/fr/actualite/action-humanitaire-de-leglise-orthodoxe-russe-au-congo/",
+        "https://exarchate-africa.ru/novosti/zavershilas-poezdka-patriarshego-ekzarha-afriki-v-respubliku-kongo/",
+        "https://afrinz.ru/fr/2025/11/de-la-riviere-a-locean-comment-sest-deroulee-la-vaste-mission-humanitaire-de-leglise-orthodoxe-russe-en-republique-du-congo/"
+      ]
+    },
+    {
+      "scope": "ax-brazzaville-website",
+      "result": "The official metropolis profile has both published lines and office email, already listed. The previously official orthodoxchurchcongo.com and its www host do not answer in current browser verification. No body-owned replacement for the metropolis or cathedral verified.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropolis-mprazavil-kai-gkampon/"
       ]
     }
   ],

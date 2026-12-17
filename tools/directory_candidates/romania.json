@@ -1059,5 +1059,53 @@
       "Porumbenii Mari received a 2025 planning allocation. Current public worship at the old church remains unverified.",
       "The Harghita inventory lists several buildings at reused addresses, including the Franciscan complex in Miercurea-Ciuc and the former Greek Catholic church in Odorheiu Secuiesc. These require an exact current occupancy check."
     ]
+  },
+  "covasna_harghita_ozun_buzau_and_odorhei_followup": {
+    "checked": "2026-12-16",
+    "scope": "Romanian Orthodox authority and worship sites in Covasna and Harghita counties",
+    "added": [
+      "ro-covasna-ozun-nativity-theotokos",
+      "ro-covasna-lisnau-dormition",
+      "ro-covasna-lisnau-peter-paul",
+      "ro-covasna-lunca-ozunului-basil",
+      "ro-covasna-covasna-statiune-life-giving-spring",
+      "ro-covasna-covasna-voinesti-ascension",
+      "ro-covasna-covasna-voinesti-nicholas",
+      "ro-covasna-papauti-parascheva",
+      "ro-covasna-imper-archangels",
+      "ro-covasna-imper-peter-paul-chapel",
+      "ro-covasna-bretcu-nicholas",
+      "ro-covasna-crasna-parish",
+      "ro-covasna-zabratau-george",
+      "ro-covasna-bradet-nativity-theotokos",
+      "ro-covasna-iaras-archangels",
+      "ro-covasna-micfalau-nicholas",
+      "ro-covasna-barcani-i",
+      "ro-covasna-odorheiu-constantine-helen",
+      "ro-covasna-odorheiu-transfiguration",
+      "ro-covasna-sfantu-gheorghe-parish-iv",
+      "ro-covasna-sfantu-gheorghe-annunciation-shared-church",
+      "ro-covasna-floroaia-mare-george",
+      "ro-covasna-floroaia-mare-ii"
+    ],
+    "updated": [
+      "ro-covasna-ladauti-parish",
+      "ro-covasna-saramas-nicholas"
+    ],
+    "sources": [
+      "https://episcopiacvhr.ro/protopopiatul-buzaul-transilvan/",
+      "https://episcopiacvhr.ro/activitati-filantropice-2/",
+      "https://episcopiacvhr.ro/prevenirea-abandonului-scolar/",
+      "https://episcopiacvhr.ro/sedinta-adunarii-eparhiale-9/",
+      "https://www.cjcv.ro/fileman/Uploads/monitor/03_hatarozatok/2025/07/ro/163_2025.pdf#page=80",
+      "https://hargitamegye.ro/wp-content/uploads/2023/08/SF8-CULT-PATJ-HR.pdf#page=197"
+    ],
+    "holds": [
+      "The older Buzăul Transilvan deanery overview lists six filii. Crasna is a parish in the later diocesan installation and activity. The five other filii are held until active worship premises are identified. A dismantled or demolished church is not an active venue.",
+      "The two Orthodox sites on Strada Tamási Áron in the heritage records have separate histories. The current Constantin and Elena church is recorded by street only because number variants differ. The former Greek Catholic building is held until current ownership and use can be verified.",
+      "The municipal Ozun telephone listing is from 2009. The Imper town directory and later onsite report name different clergy, so neither supplies current direct contact. The churches remain linked to their authority's public website.",
+      "Two diocesan reports distinguish Floroaia Mare II from the older Floroaia Mare parish. The second parish remains recorded by its official name until the exact dedication and premises can be paired.",
+      "The Annunciation church in Sfântu Gheorghe is a single worship site shared by the third and fourth parishes in the catechetical report. The third parish's current separate administrative contact remains open."
+    ]
   }
 }
