@@ -817,6 +817,18 @@ SINAI_OVERSEAS_ROWS = [{'id': 'gr-sinai-athens-saint-catherine-metochion',
   'checked': '2026-12-16'}]
 ROWS["sinai"].extend(SINAI_OVERSEAS_ROWS)
 
+ROWS["ru-north-africa"].insert(0, {'id': 'eg-ru-egypt-deanery',
+ 'parent': 'ru-north-africa',
+ 'country': 'EG',
+ 'kind': 'diocese',
+ 'rank': 'Deanery',
+ 'name': 'Egyptian Deanery of the Diocese of North Africa',
+ 'local': 'Египетское благочиние Северо-Африканской епархии',
+ 'sources': ['https://exarchate-africa.ru/pressa-o-nas/egipet-kak-portal-v-afriku/',
+             'https://exarchate-africa.ru/dioceses_cat/severo-afrikanskaya-eparhiya/',
+             'https://t.me/Egypt_blago'],
+ 'checked': '2026-12-16'})
+
 VENUE_REVIEW = {'eg-sinai-cairo-dependency': {'address': ['18 Midan El-Daher',
                                            'Cairo 11271, Cairo Governorate, Egypt'],
                                'sources': ['https://www.sinaimonastery.com/st-catherine/index.php/en/description/shrines-dependencies/cairo-dependency',
@@ -847,13 +859,33 @@ VENUE_REVIEW = {'eg-sinai-cairo-dependency': {'address': ['18 Midan El-Daher',
                                                 'checked': '2026-12-16'},
  'eg-ru-cairo-sergius': {'emails': ['egyptblago@exarchate-africa.ru'],
                          'contact_sources': ['https://exarchate-africa.ru/dioceses/prihod-v-kaire/'],
-                         'contact_checked': '2026-12-16'},
+                         'contact_checked': '2026-12-16',
+                         'address': ['35B Mohammed Mazhar Pasha Street, Zamalek',
+                                     'Cairo, Cairo Governorate, Egypt'],
+                         'sources': ['https://t.me/Egypt_blago',
+                                     'https://t.me/Egypt_blago/4035',
+                                     'https://exarchate-africa.ru/dioceses/prihod-v-kaire/'],
+                         'checked': '2026-12-16',
+                         'parent': 'eg-ru-egypt-deanery'},
  'eg-ru-giza-parish': {'emails': ['egyptblago@exarchate-africa.ru'],
-                       'contact_sources': ['https://exarchate-africa.ru/dioceses_cat/egipet/'],
-                       'contact_checked': '2026-12-16'},
+                       'contact_sources': ['https://exarchate-africa.ru/dioceses/hram-sv-vmch-miny/'],
+                       'contact_checked': '2026-12-16',
+                       'address': ['Saint Menas Church, Hadayek al-Ahram (Pyramid Gardens)',
+                                   'Giza, Giza Governorate, Egypt'],
+                       'sources': ['https://exarchate-africa.ru/dioceses/hram-sv-vmch-miny/',
+                                   'https://mospat.ru/ru/news/91328/',
+                                   'https://www.copticfinder.com/c/5376409?lang=ar'],
+                       'checked': '2026-12-16'},
  'eg-ru-hurghada-myrrhbearers': {'emails': ['pravhurgada@exarchate-africa.ru'],
                                  'contact_sources': ['https://exarchate-africa.ru/dioceses/prihod-v-hurgade/'],
-                                 'contact_checked': '2026-12-16'},
+                                 'contact_checked': '2026-12-16',
+                                 'address': ['Saint Menas (Mar Mina) Church Complex, Al-Hijaz Road',
+                                             'Hurghada 2, Red Sea Governorate, Egypt'],
+                                 'sources': ['https://t.me/Egypt_blago/4071',
+                                             'https://t.me/Egypt_blago/3956',
+                                             'https://exarchate-africa.ru/dioceses/prihod-v-hurgade/'],
+                                 'checked': '2026-12-16',
+                                 'parent': 'eg-ru-egypt-deanery'},
  'eg-ru-madina-seraphim': {'emails': ['egyptblago@exarchate-africa.ru'],
                            'contact_sources': ['https://exarchate-africa.ru/dioceses_cat/egipet/'],
                            'contact_checked': '2026-12-16'},
@@ -865,12 +897,15 @@ VENUE_REVIEW = {'eg-sinai-cairo-dependency': {'address': ['18 Midan El-Daher',
                                  'checked': '2026-12-16'},
  'eg-ax-cairo-constantine-helen': {'address': ['2 Al-Galaa Street, Bulaq Abu al-Ila',
                                                'Cairo, Cairo Governorate, Egypt'],
-                                   'sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/',
+                                   'sources': ['https://www.patriarchateofalexandria.com/episkepsi-toy-patriarchi-alexandreias-ston-i-n-konstantinoy-kai-elenis-kairoy/?print=print',
                                                'https://www.almasdar.com/Upload/libfiles/41/0/888.jpg',
                                                'https://ekkairo.org/2026/11/20/%CE%BA%CE%BB%CE%B5%CE%AF%CE%BD%CE%B5%CE%B9-%CE%B3%CE%B9%CE%B1-%CE%AD%CE%BD%CE%B1%CE%BD-%CF%87%CF%81%CF%8C%CE%BD%CE%BF-%CE%BB%CF%8C%CE%B3%CF%89-%CE%B1%CE%BD%CE%B1%CE%BA%CE%B1%CE%AF%CE%BD%CE%B9%CF%83/'],
                                    'services': ['Temporarily closed for restoration. Services are '
                                                 'held at Saint Nicholas Church in Hamzaoui.'],
-                                   'checked': '2026-12-16'},
+                                   'checked': '2026-12-16',
+                                   'name': 'Church of Saints Constantine and Helen in Cairo',
+                                   'local': 'Ιερός Ναός των Αγίων Κωνσταντίνου και Ελένης',
+                                   'parent': 'ax-memphis'},
  'eg-ax-cairo-nicholas-patriarchal-church': {'sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/',
                                                          'https://www.patriarchateofalexandria.com/the-feast-of-st-nicholas-in-hamzawi/?lang=en',
                                                          'https://ekkairo.org/2026/11/20/%CE%BA%CE%BB%CE%B5%CE%AF%CE%BD%CE%B5%CE%B9-%CE%B3%CE%B9%CE%B1-%CE%AD%CE%BD%CE%B1%CE%BD-%CF%87%CF%81%CF%8C%CE%BD%CE%BF-%CE%BB%CF%8C%CE%B3%CF%89-%CE%B1%CE%BD%CE%B1%CE%BA%CE%B1%CE%AF%CE%BD%CE%B9%CF%83/'],
@@ -878,25 +913,75 @@ VENUE_REVIEW = {'eg-sinai-cairo-dependency': {'address': ['18 Midan El-Daher',
  'eg-sinai-saint-catherine-monastery': {'sources': ['https://www.sinaimonastery.com/st-catherine/index.php/en/description/the-monastery',
                                                     'https://www.sinaimonastery.com/st-catherine/index.php/en/the-pilgrimage/contact-the-monastery',
                                                     'https://ekkairo.org/2026/12/09/%CE%BF-%CF%80%CE%B1%CF%84%CF%81%CE%B9%CE%AC%CF%81%CF%87%CE%B7%CF%82-%CE%B9%CE%B5%CF%81%CE%BF%CF%83%CE%BF%CE%BB%CF%8D%CE%BC%CF%89%CE%BD-%CF%83%CF%84%CE%BF%CE%BD-%CE%B5%CE%BF%CF%81%CF%84%CE%B1%CF%83/'],
-                                        'checked': '2026-12-16'}}
+                                        'checked': '2026-12-16'},
+ 'eg-ax-zeitoun-demetrius': {'address': ['45 Al-Maseeri Street, Zeitoun',
+                                         'Cairo, Cairo Governorate, Egypt'],
+                             'sources': ['https://ekkairo.org/2023/10/27/%CE%B1%CF%81%CF%87%CE%B9%CE%B5%CF%81%CE%B1%CF%84%CE%B9%CE%BA%CF%8C%CF%82-%CF%80%CE%B1%CE%BD%CE%B7%CE%B3%CF%85%CF%81%CE%B9%CE%BA%CF%8C%CF%82-%CE%B5%CE%BF%CF%81%CF%84%CE%B1%CF%83%CE%BC%CF%8C%CF%82/',
+                                         'https://ekkairo.org/2026/10/24/%CE%B8%CF%85%CF%81%CE%B1%CE%BD%CE%BF%CE%AF%CE%BE%CE%B9%CE%B1-%CF%84%CE%BF%CF%85-%CE%B9-%CE%BD-%CE%B1%CE%B3%CE%AF%CE%BF%CF%85-%CE%B4%CE%B7%CE%BC%CE%B7%CF%84%CF%81%CE%AF%CE%BF%CF%85-%CF%84%CE%BF%CF%85/',
+                                         'https://book.ivran.ru/f/122koptskaya-cerkov.pdf#page=153'],
+                             'checked': '2026-12-16',
+                             'name': 'Church of Saint Demetrius in Zeitoun',
+                             'local': 'Ιερός Ναός του Αγίου Δημητρίου',
+                             'parent': 'ax-memphis'},
+ 'eg-ax-heliopolis-flight-egypt-cathedral': {'name': 'Cathedral of the Theotokos in Heliopolis, '
+                                                     'the Flight into Egypt',
+                                             'local': 'Ιερός Καθεδρικός Ναός Θεοτόκου εν '
+                                                      'Ηλιουπόλει (Η φυγή εις Αίγυπτον)',
+                                             'address': ['1 Shebin Street, Salah al-Din Square, '
+                                                         'Heliopolis',
+                                                         'Cairo, Cairo Governorate, Egypt'],
+                                             'sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/',
+                                                         'https://www.patriarchateofalexandria.com/page/8/?m=&print=pdf#page=6',
+                                                         'https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-memfidos/'],
+                                             'parent': 'ax-memphis',
+                                             'checked': '2026-12-16'},
+ 'eg-ax-helwan-spyridon': {'name': 'Patriarchal Church of Saint Spyridon in Helwan',
+                           'local': 'Ιερός Πατριαρχικός Ναός του Αγίου Σπυρίδωνος',
+                           'address': ['Sherif Street, Helwan', 'Cairo Governorate, Egypt'],
+                           'sources': ['https://www.dostor.org/3093565',
+                                       'https://www.albawabhnews.com/2639269',
+                                       'https://ekkairo.org/2025/09/24/panagia_mirtidiotisa_hellouan/'],
+                           'parent': 'ax-memphis',
+                           'checked': '2026-12-16'},
+ 'eg-ax-aboukir-unmercenaries': {'kind': 'monastery',
+                                 'rank': 'Skete',
+                                 'name': 'Skete of the Holy Unmercenaries Cyrus and John in '
+                                         'Aboukir',
+                                 'local': 'Ιερά Σκήτη Αγίων Αναργύρων Κύρου και Ιωάννου Αμπουκύρ',
+                                 'sources': ['https://www.patriarchateofalexandria.com/theodoros-patriarch-of-alexandria-the-miracle-of-the-holy-unmercenaries-in-abu-qir-aboukir-will-last-for-centuries/?lang=en',
+                                             'https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-mpoyzoympoyras-kai-mpoyroynti/',
+                                             'https://ekalexandria.org/el/2026/10/29/%CE%B9%CE%B5%CF%81%CE%B1-%CF%80%CE%B1%CE%BD%CE%B7%CE%B3%CF%85%CF%81%CE%B9%CF%83-%CF%84%CF%89%CE%BD-%CE%B1%CE%B3%CE%B9%CF%89%CE%BD-%CE%B1%CE%BD%CE%B1%CF%81%CE%B3%CF%85%CF%81%CF%89%CE%BD-%CF%83%CF%84/'],
+                                 'checked': '2026-12-16'},
+ 'eg-ru-el-dabaa-all-egypt-saints': {'parent': 'eg-ru-egypt-deanery',
+                                     'sources': ['https://exarchate-africa.ru/pressa-o-nas/egipet-kak-portal-v-afriku/',
+                                                 'https://exarchate-africa.ru/novosti/episkop-luhoviczkij-evfimij-sovershil-pervuyu-liturgiyu-v-hrame-vseh-svyatyh-v-zemle-egipetskoj-prosiyavshih-v-g-el-dabaa-egipet/',
+                                                 'https://exarchate-africa.ru/en/news/the-chairman-of-the-decr-attended-the-minor-consecration-of-a-church-at-the-construction-site-of-the-el-dabaa-nuclear-power-plant-in-egypt/'],
+                                     'checked': '2026-12-16'}}
 for _branch in ROWS.values():
     for _row in _branch:
         _row.update(VENUE_REVIEW.get(_row["id"], {}))
 
+# Four sites belong to the Metropolis of Memphis. Keep their listing IDs
+# and public contacts while moving the records into the serving branch.
+_memphis = [row for row in ROWS["alexandria"] if row["parent"] == "ax-memphis"]
+ROWS["ax-memphis"] = _memphis
+ROWS["alexandria"] = [row for row in ROWS["alexandria"] if row["parent"] != "ax-memphis"]
+
 EXPECTED = {
+    "ax-memphis": 4,
     "ax-ermoupolis": 3,
-    "alexandria": 32,
+    "alexandria": 28,
     "ax-pelusium": 4,
     "ax-leontopolis": 2,
     "sinai": 15,
-    "ru-north-africa": 5,
+    "ru-north-africa": 6,
 }
-EXPECTED_TOTAL = 61
-ALLOWED_KINDS = {"parish", "monastery"}
+EXPECTED_TOTAL = 62
+ALLOWED_KINDS = {"parish", "monastery", "diocese"}
 ALLOWED_RANKS = {
     "Parish", "Church", "Patriarchal Church", "Cathedral", "Chapel",
     "Patriarchal Monastery", "Dependency", "Hermitage",
-    "Church Under Construction", "Monastery", "Basilica", "Metochion",
+    "Church Under Construction", "Monastery", "Basilica", "Metochion", "Deanery", "Skete",
 }
 ENGLISH_NAMES = {
     item["id"]: item["name"]
@@ -906,7 +991,7 @@ ENGLISH_NAMES = {
 ENGLISH_SEATS = {
     item["seat"]: item["seat"]
     for rows in ROWS.values()
-    for item in rows
+    for item in rows if item.get("seat")
 }
 
 
@@ -999,8 +1084,9 @@ def validate_candidate_ledger():
             summary.get("ax-pelusium") != EXPECTED["ax-pelusium"] or
             summary.get("ax-leontopolis") != EXPECTED["ax-leontopolis"] or
             summary.get("ax-ermoupolis") != EXPECTED["ax-ermoupolis"] or
+            summary.get("ax-memphis") != EXPECTED["ax-memphis"] or
             summary.get("sinai") != EXPECTED["sinai"] or
-            summary.get("ru-north-africa") != 5):
+            summary.get("ru-north-africa") != EXPECTED["ru-north-africa"]):
         raise ValueError("Egypt candidate ledger totals are out of sync")
     required_lists = (
         "candidates", "reconciliation", "exclusions",

@@ -17929,13 +17929,18 @@
   },
   "ba-sr-zah-mostar-holy-trinity-cathedral": {
     "phones": [
-      "+387 36 554 121"
+      "+387 36 554 121",
+      "+387 66 747 822"
     ],
     "contact_sources": [
       "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/",
-      "https://arhiva.eparhija-zahumskohercegovacka.com/files/u5/donacija_mostar.pdf#page=1"
+      "https://mitropolija.com/2026/09/18/107-santiceve-veceri-poezije-u-mostaru/",
+      "https://sajttest.rtrs.tv/vijesti/vijest.php?id=652347"
     ],
-    "contact_checked": "2026-12-16"
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "duskokojic1988@gmail.com"
+    ]
   },
   "ba-sr-zah-blagaj-basil-of-ostrog": {
     "phones": [
@@ -17963,7 +17968,17 @@
       "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/",
       "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-bijelom-polju-2/"
     ],
-    "contact_checked": "2026-12-16"
+    "contact_checked": "2026-12-16",
+    "address": [
+      "Boljana, Potoci, Mostar",
+      "Bosnia and Herzegovina"
+    ],
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-bijelom-polju-2/",
+      "https://eparhija-zahumskohercegovacka.org/osvecenje-u-bijelom-polju/",
+      "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=21854.html"
+    ],
+    "checked": "2026-12-16"
   },
   "ba-sr-zah-stolac-ascension-cathedral": {
     "phones": [
@@ -18467,5 +18482,47 @@
       "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
     ],
     "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-nevesinje-ascension": {
+    "rank": "Cathedral",
+    "name": "Ascension of the Lord Serbian Orthodox Cathedral in Nevesinje",
+    "local": "Саборни храм Вазнесења Господњег у Невесињу",
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/vaznesenje-slava-u-nevesinju/",
+      "https://eparhija-zahumskohercegovacka.org/bogojavljenje-u-nevesinju/",
+      "https://eparhija-zahumskohercegovacka.org/mitrovdan-u-nevesinju-2/"
+    ],
+    "checked": "2026-12-16",
+    "phones": [
+      "+387 65 678 327"
+    ],
+    "emails": [
+      "mladencalija@yahoo.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
+  "ba-sr-zah-church-rastani-mostar-saint-procopius": {
+    "parent": "ba-sr-zah-parish-3-parohija-mostarska",
+    "phones": [
+      "+387 36 554 121",
+      "+387 66 871 089"
+    ],
+    "emails": [
+      "radic.neo84@gmail.com"
+    ],
+    "contact_sources": [
+      "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/",
+      "https://eparhija-zahumskohercegovacka.org/osvecenje-hrama-u-rastanima/"
+    ],
+    "contact_checked": "2026-12-16",
+    "sources": [
+      "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-rastanima-2/",
+      "https://eparhija-zahumskohercegovacka.org/osvecenje-hrama-u-rastanima/",
+      "https://mail.radionevesinje.com/index.php/vijesti/region/item/6869-u-rastanima-osvestana-novoizgradena-crkva-svetog-velikomucenika-prokopija"
+    ],
+    "checked": "2026-12-16"
   }
 }

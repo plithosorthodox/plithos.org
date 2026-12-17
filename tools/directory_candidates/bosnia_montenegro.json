@@ -13,11 +13,11 @@
     "sr-dabar-bosna": 153,
     "sr-milesevo": 26,
     "sr-montenegro-littoral": 202,
-    "sr-zahumlje-herzegovina": 256,
+    "sr-zahumlje-herzegovina": 261,
     "sr-zvornik-tuzla": 627,
-    "BA": 1580,
+    "BA": 1585,
     "ME": 346,
-    "total": 1926,
+    "total": 1931,
     "sr-bosnia-military-chaplaincy": 3
   },
   "candidates": [
@@ -9100,6 +9100,166 @@
         "place": "Budoši, Bileća",
         "source": "https://eparhija-zahumskohercegovacka.org/osveceni-temelji-hrama-svete-velikomucenice-efimije-u-budosima/",
         "note": "Foundation consecration established. Completion and regular local service remain unverified."
+      }
+    ]
+  },
+  "ba_zahumlje_bileca_nevesinje_archival_followup": {
+    "checked": "2026-12-16",
+    "country": "BA",
+    "scope": "Bileća archival follow-up and verified recurring Nevesinje area worship sites",
+    "counts": {
+      "new_venues": 4,
+      "new_venues_with_public_contact": 3,
+      "updates": 1
+    },
+    "venues": [
+      {
+        "id": "ba-sr-zah-church-trnovica-bileca-holy-archangel",
+        "parent": "ba-sr-zah-parish-3-bilecka-parohija",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=23196.html",
+          "https://eparhija-zahumskohercegovacka.org/posjeta-vladike-dimitrija-hramovima-u-izgradnji-i-obnovi/"
+        ],
+        "note": "The 2016 Diocesan account expressly names the Holy Archangel temple and its serving parish priest. The 2025 labeled Third Bileća report confirms the same village's current building work and church committee within the same parish. The supplied title keeps the diocesan dedication as printed. No particular Archangel is inferred. The 2025 report groups work across three villages, and no permanent suspension of Trnovica worship was reported.",
+        "public_role_contact": {
+          "phones": [
+            "+387 66 691 558"
+          ],
+          "emails": [
+            "kalabic6@gmail.com"
+          ],
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+          ]
+        }
+      },
+      {
+        "id": "ba-sr-zah-church-donji-mirilovici-saint-john-baptist",
+        "parent": "ba-sr-zah-parish-2-bilecka-parohija",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=23181.html",
+          "https://www.slovosrpsko.org/stari-brojevi/slovo34-35.pdf#page=148",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ],
+        "note": "The Eparchy identifies the village church in Donji Mirilovići, its dedication and Liturgy with Danilo Boro. The earlier Second Bileća official territorial roster explicitly assigns Donji and Gornji Mirilovići to that parish. The journal corroborates the exact village dedication. Danilo Boro remains the published Second Bileća contact.",
+        "public_role_contact": {
+          "phones": [
+            "+387 65 937 410"
+          ],
+          "emails": [
+            "daniloboro@yahoo.com"
+          ],
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+          ]
+        }
+      },
+      {
+        "id": "ba-sr-zah-worship-site-nevesinje-jedres-spring",
+        "parent": "ba-sr-zah-nevesinje-ascension",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/bogojavljenje-u-nevesinju/",
+          "https://radionevesinje.com/index.php/vijesti/nevesinje/item/11991-na-bogojavljenje-u-nevesinju-liturgija-osvecenje-vode-i-plivanje-za-casni-krst",
+          "https://www.radionevesinje.com/index.php/vijesti/nevesinje/item/2296-u-nevesinju-osvjestana-bogojavljenska-voda"
+        ],
+        "note": "The Diocese records the Ascension Cathedral clergy and parish walking from the cathedral to the named spring for the Great Blessing of Water. Reports of the same annual observance in 2019 and 2026 corroborate the recurring use. The spring is listed as a worship site under the cathedral, and the Cathedral's rector also holds First Nevesinje Parish.",
+        "public_role_contact": {
+          "phones": [
+            "+387 65 678 327"
+          ],
+          "emails": [
+            "mladencalija@yahoo.com"
+          ],
+          "sources": [
+            "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
+          ]
+        }
+      },
+      {
+        "id": "ba-sr-zah-worship-site-krekovi-nevesinje-memorial",
+        "parent": "ba-sr-zah-mostar-nevesinje-deanery",
+        "sources": [
+          "https://spc.rs/sr/news/patrijarh/-/14363.svecana-proslava-150-godisnjice-nevesinjske-puske.html",
+          "https://www.radionevesinje.com/index.php/vijesti/nevesinje/item/12709-odjek-slavne-proslosti-na-svecanostima-u-krekovima",
+          "https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mpb/media/vijesti/Pages/nevesinje-mmm.aspx"
+        ],
+        "note": "The Serbian Orthodox Patriarchate records the 150th anniversary Orthodox memorial service at the specific memorial park. Regional government and local public radio record actual parastases at the same place in 2024 and 2026. State budget material records Kifino Selo church municipality's role in an access-road project, which alone does not establish a serving parish appointment. The parent is the Mostar-Nevesinje Deanery, without a transferred contact."
+      }
+    ],
+    "additional_evidence": {
+      "mirilovici_archived_parish_boundary": "https://arhiva.eparhija-zahumskohercegovacka.com/?q=node%2F510",
+      "historical_third_bileca_roster": "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=13874.html",
+      "krekovi_road_financing": "https://www.mft.mftgov.mycpanel.ba/srb/images/stories/budzet/izvrsenje/2019/jul/Izvjestaj_o%20izvrsenju_Budzeta_Institucija_BiH_i_medj._obaveza_BiH_za_2018-srpski.pdf#page=96"
+    },
+    "updated": [
+      {
+        "id": "ba-sr-zah-nevesinje-ascension",
+        "note": "The Eparchy explicitly styles the Ascension church a cathedral, names its rector Mladen Čalija, and separately publishes his First Nevesinje role phone and email. Cathedral street address unchanged because the Eparchy prints the parish office location, not necessarily a building entrance."
+      }
+    ],
+    "unverified": [
+      {
+        "place": "Prijevor, Bileća",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/posjeta-vladike-dimitrija-hramovima-u-izgradnji-i-obnovi/",
+          "https://turistickaorganizacijabileca.com/sr/dozivi/crkve"
+        ],
+        "note": "Archaeological remains of Predojević's church and intention to begin restoration. No completed active place of worship identified."
+      },
+      {
+        "place": "Lake Alagovac, Nevesinje",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/bogojavljenje-u-nevesinju/"
+        ],
+        "note": "The Church's account locates public water blessing at Jedreš and swimming for the Cross at the lake. No separate recurring Orthodox rite at the lake established by that account."
+      }
+    ]
+  },
+  "ba_zahumlje_mostar_venues_and_contacts_followup": {
+    "checked": "2026-12-16",
+    "country": "BA",
+    "scope": "Mostar and Bijelo Polje exact venue and contact verification",
+    "additions": [
+      {
+        "id": "ba-sr-zah-worship-site-bjelusine-orthodox-cemetery",
+        "parent": "ba-sr-zah-mostar-nevesinje-deanery",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/sto-godina-od-smrti-velikog-pjesnika-santic-i-dalje-zivi-u-mostaru-i-vjerno-cuva-srpsku-tradiciju-i-kulturu/",
+          "https://ssr.org.rs/wp-content/uploads/2025/03/SRPSKO-KOLO-108.pdf#page=30",
+          "https://mitropolija.com/2026/09/18/107-santiceve-veceri-poezije-u-mostaru/"
+        ],
+        "note": "The Eparchy reports its clergy's actual 2024 public parastas at Bjelušine. The 2025 memorial appears in a contemporary published report, and the 2026 Montenegro-Littoral Metropolis publication documents another scheduled memorial in this cemetery. Several parishes and a monastery participate, so the deanery is the established administrative parent for directory purposes."
+      }
+    ],
+    "updates": [
+      {
+        "id": "ba-sr-zah-church-rastani-mostar-saint-procopius",
+        "note": "At the church consecration Nebojša Radić is explicitly identified as the local parish priest by the Eparchy and by local public radio. The current deanery lists him under Third Mostar and publishes these role contact details. The most recent published event again confirms ongoing worship."
+      },
+      {
+        "id": "ba-sr-zah-mostar-holy-trinity-cathedral",
+        "note": "The 2026 Montenegro-Littoral Metropolis calls Duško Kojić rector of this Cathedral. The deanery roster and broadcaster provide the linked role and contacts. The number at Konak 7 belongs to the bishop's residence/church office. The Cathedral visitor address stays Konak."
+      },
+      {
+        "id": "ba-sr-zah-bijelo-polje-mostar-ascension",
+        "note": "The Diocese's 2016 150th anniversary report names the Ascension Church in Bijelo Polje at Boljana, so the 2013 Boljana worship discovery is a duplicate. A 2024 report discusses consecration after renewal and the newest diocesan news confirms continuity. Official historical Third Mostar documentation and civil locality evidence link Boljana to Potoci."
+      }
+    ],
+    "additional_sources": {
+      "boljana_2013": "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=8865.html",
+      "eparchy_historical_third_mostar": "https://arhiva.eparhija-zahumskohercegovacka.com/taxonomy/term/1/0",
+      "boljana_potoci_location": "https://esmrtovnica.com/post/11671/trebinje/ljubitsa-uddjordje-radovi",
+      "bjelusine_2019_orthodox_service": "https://mitropolija.com/2019/04/18/pocelo-obiljezavanje-100-godina-od-smrti-svetozara-corovica/"
+    },
+    "held": [
+      {
+        "place": "Kraljevina cemetery, Vrapčići",
+        "sources": [
+          "https://www.rtrs.tv/vijesti/vijest.php?id=631192",
+          "https://www.rts.rs/vesti/region/5873952/.html?print=true",
+          "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-vrapcicima-2/"
+        ],
+        "note": "Separate cemeteries confirmed, with differing civic descriptions of structures. The 2026 consecration names a Theotokos chapel in Vrapčići without identifying its cemetery. The Life-Giving Spring dedication maps to the existing Podvornica entry. Hold a second venue until the Diocese's distinct 2026 site can be tied to a specific cemetery or address."
       }
     ]
   }

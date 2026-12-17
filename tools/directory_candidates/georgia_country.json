@@ -7,7 +7,7 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 806,
+    "total": 835,
     "contacts": 9,
     "ge-zugdidi": 50,
     "ge-poti": 13,
@@ -40,7 +40,8 @@
     "ge-tianeti": 6,
     "ge-tsilkani": 9,
     "ge-stepantsminda": 12,
-    "ge-mtskheta-tbilisi": 51
+    "ge-mtskheta-tbilisi": 51,
+    "ge-batumi": 29
   },
   "candidates": [
     {
@@ -3879,6 +3880,384 @@
           "https://mospat.ru/en/news/94638/"
         ]
       ]
+    ]
+  },
+  "ge_batumi_lazeti_first": {
+    "v": 1,
+    "status": "verified_increment",
+    "checked": "2026-12-16",
+    "scope": "Eparchy of Batumi and Lazeti, Adjara and Georgia-side border",
+    "authority": "https://patriarchate.ge/eparchs/18",
+    "released": [
+      {
+        "id": "ge-batumi-batumi-nativity-cathedral",
+        "reason": "Patriarch's office reports Sep 21, 2026 Divine Liturgy. National tourism Orthodox pilgrimage guide and independent street maps agree Ilia Chavchavadze 25. Address alternatives on the Demetre Tavdadebuli frontage conflict. Use the independently corroborated Chavchavadze number.",
+        "sources": [
+          "https://sazu.ge/posts/post/3097",
+          "https://api.gnta.ge/storage/files/doc/mart-lmadidebeli-momloc-velebi-eng.pdf#page=82",
+          "https://www.visitajara.com/public/ka/sights/7"
+        ]
+      },
+      {
+        "id": "ge-batumi-batumi-nicholas",
+        "reason": "Regional official tourism card prints Parnavaz Mepe 24 as the current visitor address and lists current bilingual prayer use. The national Orthodox pilgrimage guide and cultural inventory use 20 on that street. Retain the current visitor-card number.",
+        "sources": [
+          "https://www.visitajara.com/public/ka/sights/9",
+          "https://api.gnta.ge/storage/files/doc/mart-lmadidebeli-momloc-velebi-eng.pdf#page=82"
+        ]
+      },
+      {
+        "id": "ge-batumi-batumi-barbara",
+        "reason": "Batumi municipal bulletin and Adjara Public Broadcaster confirm current rector and active parish. Adjara cultural registry identifies both public street frontages.",
+        "sources": [
+          "https://www.batumi.gov.ge/sapatio-batumelebi",
+          "https://ajaratv.ge/news/167405-dekanozi-shio-paichadze-yoveli-adamiani-khelovania-mtavaria-shevqmnat-adaptirebuli-garemo-sadats-is-sakutar-nichs-gamoavlens",
+          "https://api.ajaraheritage.ge/storage/files/downloads/%E1%83%AB%E1%83%94%E1%83%92%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%20%281%29.pdf#page=2"
+        ]
+      },
+      {
+        "id": "ge-batumi-sameba-holy-trinity-convent",
+        "reason": "Eparchy delegate list confirms active convent. The regional public broadcaster confirms 2026 Easter Liturgy. Visit Batumi identifies the adjacent Holy Trinity church and convent as one destination. One row covers that destination.",
+        "sources": [
+          "https://mzk.ge/ge/news/89684-batumisa-da-lazetis-eparkiashi-gapartoebuli-krebis-delegatebi-daamtkitses",
+          "https://www.ajaratv.ge/news/159671-batumis-yovladtsminda-samebis-sakhelobis-tadzarshi-sazeimo-liturgia-gaimarta",
+          "https://visitbatumi.com/ka/%E1%83%A0%E1%83%94%E1%83%9A%E1%83%98%E1%83%92%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98-%E1%83%A6%E1%83%98%E1%83%A0%E1%83%A1%E1%83%A8%E1%83%94%E1%83%A1%E1%83%90%E1%83%9C%E1%83%98%E1%83%A8%E1%83%9C%E1%83%90%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98/cminda-samebis-tazari-759"
+        ]
+      },
+      {
+        "id": "ge-batumi-peria-all-georgian-saints",
+        "reason": "Eparchy delegate list confirms active convent. Georgia Public Broadcaster reports about the acting convent, charitable school and complex. Route service identifies Peria 9th Street.",
+        "sources": [
+          "https://mzk.ge/ge/news/89684-batumisa-da-lazetis-eparkiashi-gapartoebuli-krebis-delegatebi-daamtkitses",
+          "https://1tv.ge/video/feriis-dedata-monasteri/",
+          "https://www.waze.com/ka/live-map/directions/ge/acharis-avtonomiuri-respublika/batumi/feriis-qovelta-kartvelta-tsmindata-monasteri?to=place.ChIJlY5nLWyJZ0AR1Lrm-g3GvvY"
+        ]
+      },
+      {
+        "id": "ge-batumi-peria-saint-george-monastery",
+        "reason": "Eparchy delegate list confirms current men's monastery on Peria, distinct from All Georgian Saints convent. Georgian church directory identifies Peria cemetery landmark under older community arrangement. Map shows the two institutions about 730 m apart. Avoid importing the historical gender/abbess from old source.",
+        "sources": [
+          "https://mzk.ge/ge/news/89684-batumisa-da-lazetis-eparkiashi-gapartoebuli-krebis-delegatebi-daamtkitses",
+          "https://orthodoxy.ge/tsnobarebi/monastrebi.htm",
+          "https://mapcarta.com/ka/W1302743901"
+        ]
+      },
+      {
+        "id": "ge-batumi-sarpi-john-theologian-convent",
+        "reason": "Eparchy list and Dec 2026 church report confirm active Sarpi convent and recent burial. Public route guide confirms Sarpi hill approach, despite the URL containing neighborhood Kvariati. No normalization to Kvariati seat.",
+        "sources": [
+          "https://mzk.ge/ge/news/89684-batumisa-da-lazetis-eparkiashi-gapartoebuli-krebis-delegatebi-daamtkitses",
+          "https://mzk.ge/ge/news/92529-gardaitsvala-batumis-qovladtsminda-samebis-dedata-monastris-tsevri-monazoni-ekaterine.html",
+          "https://madloba.info/ka/batumi/churches/zhenskii-monastyr-ioanna-bogoslova-v-kvariati/"
+        ]
+      },
+      {
+        "id": "ge-batumi-sarpi-laz-martyrs-monastery",
+        "reason": "Eparchy delegate list and 2025 diocesan awards confirm currently assigned abbot. Municipal published property record confirms Sarpi village site in Georgia. Distinct from Saint John the Theologian convent and Saint Andrew village church.",
+        "sources": [
+          "https://mzk.ge/ge/news/89684-batumisa-da-lazetis-eparkiashi-gapartoebuli-krebis-delegatebi-daamtkitses",
+          "https://mematiane.ge/subproduct-details.php?id=14261",
+          "https://www.sec.ge/uploads/83_xelvachauri_2016_shenoba.pdf#page=11"
+        ]
+      },
+      {
+        "id": "ge-batumi-varjanauli-ketevan-convent",
+        "reason": "Eparchy recorded a pastoral visit on September 26, 2026. Article explicitly identifies village of Varjanauli, district of Kobuleti and daily worship.",
+        "sources": [
+          "https://mzk.ge/ge/news/89684-batumisa-da-lazetis-eparkiashi-gapartoebuli-krebis-delegatebi-daamtkitses",
+          "https://mzk.ge/ge/news/90834-mitropolitma-dimitrim-kobuletshi-dedata-monasteri-moilotsa"
+        ]
+      },
+      {
+        "id": "ge-batumi-tskhemvani-saint-george-monastery",
+        "reason": "Eparchy 2026 delegate list confirms the active men's monastery. Municipal church survey identifies Kintrishi Gorge and its traditional village spelling. The modern diocesan list spells the site ცხემვანი while municipal geography writes ცხმევანი.",
+        "sources": [
+          "https://mzk.ge/ge/news/89684-batumisa-da-lazetis-eparkiashi-gapartoebuli-krebis-delegatebi-daamtkitses",
+          "https://kobuleti.gov.ge/wp-content/uploads/2020/11/Kobuleti-Churches.pdf#page=19"
+        ]
+      },
+      {
+        "id": "ge-batumi-kobuleti-entry-theotokos",
+        "reason": "2025 award confirmed the rector's exact dedication and assignment. Regional official guide supplies 336 Aghmashenebeli and identifies the current community. Municipal book identifies the church. An external guide mislabeled the same address as Dormition Cathedral, so only one row.",
+        "sources": [
+          "https://mematiane.ge/eparchy.php?id=140",
+          "https://visitajara.com/ka/sights/22",
+          "https://kobuleti.gov.ge/wp-content/uploads/2020/11/Kobuleti-Churches.pdf#page=22"
+        ]
+      },
+      {
+        "id": "ge-batumi-kobuleti-gregory-khandzta",
+        "reason": "Consecrated March 2025. Current regional Ambioni report identifies its rector and landmark beside the city cemetery. October 18, 2026 service recorded by church clergy ledger. Older municipal book confirms distinct city church.",
+        "sources": [
+          "https://www.ambioni.ge/qobuletis-grigol-xanztelis-eklesia",
+          "https://mematiane.ge/church.php?id=2072",
+          "https://kobuleti.gov.ge/wp-content/uploads/2020/11/Kobuleti-Churches.pdf#page=27"
+        ]
+      },
+      {
+        "id": "ge-batumi-gvara-iverian-mother-of-god",
+        "reason": "2025 rector appointment award and 2026 Christmas worship establish active parish in Gvara. 2022 report says the attached Myrrhbearers chapel shares the site, so one entry.",
+        "sources": [
+          "https://ajaratv.ge/news/155517-sashobao-tsirva-lotsva",
+          "https://mematiane.ge/church.php?id=1794",
+          "https://georgiantravelguide.com/ka/gvaras-iveriis-ghvtismshoblis-eklesia"
+        ]
+      }
+    ],
+    "held": [
+      {
+        "venue": "Cathedral of the Nativity of the Mother of God",
+        "field": "phones",
+        "candidate": "(+995) 577 95 64 61",
+        "source": "https://www.visitajara.com/public/ka/sights/7",
+        "reason": "Presented as direct venue contact by government tourism, but no parish or ecclesiastical contact source yet."
+      },
+      {
+        "venue": "Saint Nicholas Church",
+        "field": "phones",
+        "candidate": "(+995) 599 26 25 54",
+        "source": "https://www.visitajara.com/public/ka/sights/9",
+        "reason": "Presented as direct venue contact by government tourism, but no parish or ecclesiastical contact source yet."
+      },
+      {
+        "venue": "Saint Andrew the First-Called Church in Sarpi",
+        "sources": [
+          "https://patriarchate.ge/news/649",
+          "https://www.mematiane.ge/church.php?id=1833"
+        ],
+        "reason": "Patriarchate's construction visit and historical gallery confirm identity, not current worship or continued public access. Separate from the two active Sarpi monasteries and separate from Khulo Cathedral."
+      },
+      {
+        "venue": "Saint Matthias's traditional burial place at Gonio Fortress",
+        "sources": [
+          "https://sazu.ge/posts/post/3103"
+        ],
+        "reason": "Patriarchate reports pilgrimage and identifies traditional tomb, without confirming recurring public worship at an independent church at the site."
+      },
+      {
+        "venue": "Lazeti beyond the Georgian border",
+        "reason": "No independently corroborated active public venue in present-day Türkiye under the Batumi eparchy in this round. Seats and monasteries above are in present-day Georgia."
+      }
+    ]
+  },
+  "ge_batumi_lazeti_second": {
+    "v": 1,
+    "status": "verified_increment",
+    "checked": "2026-12-16",
+    "scope": "Eparchy of Batumi and Lazeti, second round",
+    "released": [
+      {
+        "id": "ge-batumi-batumi-theodore-adjara",
+        "reason": "Adjara Public Broadcaster quotes the Eparchy: signed Divine Liturgy each Sunday at 09:30, announced Nov 18, 2026. September 30, 2023 consecration and map corroboration identify the building near Piazza. The historic two-frontage building is at 27 Vakhtang Gorgasali. No contact line found. The unrelated city street named from the same saint is elsewhere.",
+        "sources": [
+          "https://ajaratv.ge/news/170244-batumshi-tsminda-tevdore-acharelis-sakhelobis-tadzarshi-saghvto-liturgia-zhestur-enaze-aghevlineba",
+          "https://mematiane.ge/product-details.php?id=15120",
+          "https://mapcarta.com/W323038048"
+        ]
+      },
+      {
+        "id": "ge-batumi-batumi-cosmas-damian",
+        "reason": "The Metropolitan consecrated this new permanent church on Nov 15, 2026 with local congregation present. The hospital gives 36 Kakhaberi. The published address explicitly says the hospital courtyard. General patient and booking lines cannot be used as church contacts.",
+        "sources": [
+          "https://www.ajaratv.ge/news/169960-batumis-sameditsino-tsentris-ezoshi-tsminda-mkurnalebis-kozmasa-da-damianes-sakhelobis-tadzari-gaikhsna",
+          "https://bmchospital.ge/en/contact"
+        ]
+      },
+      {
+        "id": "ge-batumi-agara-exaltation-cross-monastery",
+        "reason": "The 2026 extended council delegates and the May 27, 2026 tonsure report confirm current monastery, active abbot and village Agara. Public route research independently confirms ascent above the village. Distinct 2023 foundation of martyrs church outside Tkhilnari is not merged.",
+        "sources": [
+          "https://mzk.ge/ge/news/89684-batumisa-da-lazetis-eparkiashi-gapartoebuli-krebis-delegatebi-daamtkitses",
+          "https://mematiane.ge/eparchy.php?id=140",
+          "https://madloba.info/ka/region-adjara/churches/jvartamaghleba-monastery-agara/"
+        ]
+      },
+      {
+        "id": "ge-batumi-khino-john-baptist-monastery",
+        "reason": "The Eparchy called the current men's monastery the Beheading of Saint John the Baptist in May 2026 and identifies current representative. Municipal survey locates historical ruins and the adjoining modern monastery in Khino, and travel guide independently connects current dedication to same location.",
+        "sources": [
+          "https://mzk.ge/ge/news/89684-batumisa-da-lazetis-eparkiashi-gapartoebuli-krebis-delegatebi-daamtkitses",
+          "https://kobuleti.gov.ge/wp-content/uploads/2020/11/Kobuleti-Churches.pdf#page=2",
+          "https://mail.travelgraph.ge/ka/khinos-st-john-the-baptist-monastery"
+        ]
+      },
+      {
+        "id": "ge-batumi-khutsubani-tetrosani-george-monastery",
+        "reason": "2026 eparchy roster records its current superior. University fieldwork independently interviews the same superior by the bridge in Khutsubani. Recent route guide confirms the active access site. No duplicate as separate parish or separately listed historical ruins.",
+        "sources": [
+          "https://mzk.ge/ge/news/89684-batumisa-da-lazetis-eparkiashi-gapartoebuli-krebis-delegatebi-daamtkitses",
+          "https://journals.4science.ge/index.php/mg/article/download/2226/2215/2984#page=8",
+          "https://madloba.info/ka/region-adjara/churches/khutsubani-tetrosani-st-george-church/"
+        ]
+      },
+      {
+        "id": "ge-batumi-dagva-dormition",
+        "reason": "February 2025 award confirms the named village parish's rector. Municipal survey and a route guide confirm the public Dagva site. Distinct from Zeda Dagva Three Holy Hierarchs and city Kobuleti Presentation.",
+        "sources": [
+          "https://mematiane.ge/eparchy.php?id=140",
+          "https://kobuleti.gov.ge/wp-content/uploads/2020/11/Kobuleti-Churches.pdf#page=6",
+          "https://georgiantravelguide.com/ka/dagvis-ghvtismshoblis-midzinebis-eklesia"
+        ]
+      },
+      {
+        "id": "ge-batumi-akhalsheni-transfiguration",
+        "reason": "The 2025 Eparchy letter in 2026 city council paper explicitly names the church and monastery together, while a municipal transport ordinance names the current village stop and religious guide gives the Bartskhana bank. Use one row for one complex.",
+        "sources": [
+          "https://batumicc.ge/uploads/1.sakitxi_1769695575.pdf#page=2",
+          "https://www.ambioni.ge/axalsenis-feriscvalebis-eklesia-xelvacauri",
+          "https://www.matsne.gov.ge/ka/document/view/6481079"
+        ]
+      },
+      {
+        "id": "ge-batumi-bobokvati-three-hierarchs",
+        "reason": "The 2025 Eparchy letter in 2026 city council paper names the church and full dedication. The municipal church survey independently locates it in Bobokvati. Unverified street number omitted. Distinct church of the same dedication in Zeda Dagva and a distinct Bobokvati Saint Ambrose site.",
+        "sources": [
+          "https://batumicc.ge/uploads/1.sakitxi_1769695575.pdf#page=2",
+          "https://kobuleti.gov.ge/wp-content/uploads/2020/11/Kobuleti-Churches.pdf#page=18"
+        ]
+      },
+      {
+        "id": "ge-batumi-kobuleti-village-nino-monastery",
+        "reason": "The Diocese's Metropolitan consecrated the church and monastery in Kobuleti village on May 31, 2024. Prior historical diocesan list independently distinguishes the village church from city churches. Publishing village address only. It is distinct from the namesake in Khutsubani and ruins in Ninotsminda, and monastery gender has not been inferred.",
+        "sources": [
+          "https://mematiane.ge/product-details.php?id=15120",
+          "https://www.allgeo.org/index.php/ka/1553-xx-xxi-4"
+        ]
+      }
+    ],
+    "held": [
+      {
+        "venue": "Monastery of the Jerusalem Icon of the Mother of God",
+        "sources": [
+          "https://mzk.ge/ge/news/89028-batumshi-ierusalimis-ghvtismshoblis-khatis-sakhelobis-mamata-monasteri-daarsda",
+          "https://anagi.ge/ka/project/batumisa-da-lazetis-eparqiis-rezidencia-batumi/83"
+        ],
+        "reason": "Canonical men's monastery founded 2026 and daily liturgy is explicit. It operates in the hierarch's residence. Exact public access, visitor address and service hours remain uncorroborated. Hold as access lead."
+      },
+      {
+        "venue": "Monastery of the Resurrection",
+        "sources": [
+          "https://mzk.ge/ge/news/89684-batumisa-da-lazetis-eparkiashi-gapartoebuli-krebis-delegatebi-daamtkitses"
+        ],
+        "reason": "Eparchy 2026 list names monastery and representative but municipality and visitor route are unclear. Archbishop's episcopal residence and the Shavnabada monastery are distinct sites."
+      },
+      {
+        "venue": "Saint Andrew the First-Called Church in Sarpi",
+        "sources": [
+          "https://ajaratv.ge/news/43126-andria-pirveltsodebulis-khsenebis-dghe-sadghesastsaulo-tsirva",
+          "https://old.khelvachauri.gov.ge/27-agvistos-sarfshi-iveriis-da-atskuris-ghvtism-khatebi-dabrdzandeba"
+        ],
+        "reason": "2017 local official notice and 2019 service confirm active historically. Search current conflates waterfall monument west of the village with the church and returns Khulo cathedral. No recent service or exact public schedule verified in this pass."
+      }
+    ]
+  },
+  "ge_batumi_lazeti_third": {
+    "v": 1,
+    "status": "verified_increment",
+    "checked": "2026-12-16",
+    "scope": "Eparchy of Batumi and Lazeti, third round",
+    "released": [
+      {
+        "id": "ge-batumi-batumi-joachim-anna",
+        "reason": "Eparchy-sourced September 2026 vigil identifies exact current church. Mapping corroborates public address 91 Parnavaz Mepe. Older hierarch address books print the same address for the eparchy, but no separate monastery building or shared current phone was assumed.",
+        "sources": [
+          "https://mzk.ge/ge/news/90800-batumisa-da-lazetis-eparkiashi-ghamistevis-msakhureba-aghevlina",
+          "https://mapcarta.com/W1116478773"
+        ]
+      },
+      {
+        "id": "ge-batumi-batumi-presentation-lord",
+        "reason": "Church ledger corroborates 2025 diocesan award of current rector. Two independent news sources identify exact Besiki and Luka Asatiani intersection, consistent with public mapping.",
+        "sources": [
+          "https://mematiane.ge/church.php?id=1822",
+          "https://batumelebi.netgazeti.ge/news/250029/",
+          "https://mapcarta.com/ka/W940668812"
+        ]
+      },
+      {
+        "id": "ge-batumi-batumi-tbel-abuseridze",
+        "reason": "Church record documents 2016 episcopal consecration and 2026 rector. Several maps confirm Ivane Javakhishvili. Numbering differs between 53-55 and 70-72 for effectively the same site, so omit the house number. Likely self-named Facebook page redirects to a login and was not included as a working site.",
+        "sources": [
+          "https://mematiane.ge/church.php?id=1941",
+          "https://vymaps.com/GE/-10227/",
+          "https://mapcarta.com/W409855993"
+        ]
+      },
+      {
+        "id": "ge-batumi-batumi-eudemoz-catholicos",
+        "reason": "Diocesan report records Oct 16, 2023 consecration and 2026 elevation of the same rector. Local reporting identifies the public street named for the same dedication. Building's number and contacts remain unverified.",
+        "sources": [
+          "https://www.mematiane.ge/product-details.php?id=15120",
+          "https://mematiane.ge/eparchy.php?id=140",
+          "https://zneoba.ge/1813/"
+        ]
+      },
+      {
+        "id": "ge-batumi-batumi-queen-tamar",
+        "reason": "Diocesan directory documents 2001 consecration by Metropolitan Dimitri and personnel actively serving 2019-2025. Current location guides identify Batumi Tamari district. Exact street number withheld. This is not the Queen Tamar school, which attends services at the Saint Tbel church.",
+        "sources": [
+          "https://mematiane.ge/church.php?id=1757",
+          "https://www.cybo.com/GE-biz/saint-queen-tamar-the-great-church",
+          "https://kandeli.ge/istoria/cg-332.html"
+        ]
+      },
+      {
+        "id": "ge-batumi-gvara-saint-george",
+        "reason": "Official regional public broadcaster reports August 2025 public Divine Liturgy and relic veneration. Eparchy spokesman and 2019 consecration belong to the same distinct 2019 village church. Confusable with Tetrosani Monastery in Khutsubani and the already listed 2022 Iverian icon church in Gvara.",
+        "sources": [
+          "https://mail.adjaratv.ge/article/154926",
+          "https://batumelebi.netgazeti.ge/news/280000/"
+        ]
+      },
+      {
+        "id": "ge-batumi-sarpi-andrew-first-called",
+        "reason": "Supersedes earlier audit-only status. Patriarchate visit confirms authority, 2019 diocesan Liturgy witnessed by official regional public broadcaster confirms worship, and current government destination card confirms accessible 2012 church in Sarpi center. No current recurring hours confirmed. Distinct from the associated coastal waterfall and statue, the two monasteries and the Khulo cathedral.",
+        "sources": [
+          "https://patriarchate.ge/news/649",
+          "https://ajaratv.ge/news/43126-andria-pirveltsodebulis-khsenebis-dghe-sadghesastsaulo-tsirva",
+          "https://www.visitajara.com/public/en/sights/139"
+        ]
+      }
+    ],
+    "held": [
+      {
+        "venue": "Church of Saints David and Constantine at Adlia military base",
+        "sources": [
+          "https://mzk.ge/ge/news/90748-adliis-samkhedro-bazaze-tsminda-davit-da-konstantines-sakhelobis-tadzari-ikurtkha"
+        ],
+        "reason": "Canonical 2026 consecration confirmed. Military site, no publicly advertised recurring access."
+      },
+      {
+        "venue": "Holy Trinity Church at Souksu Cemetery",
+        "sources": [
+          "https://batumelebi.netgazeti.ge/news/638045/"
+        ],
+        "reason": "Distinct building in cemetery No. 1 and undergoing facade renovation. No recurring public liturgical service corroborated yet."
+      },
+      {
+        "venue": "Saint Catherine Chapel at Saint Catherine's care home",
+        "sources": [
+          "https://mzk.ge/ge/news/90961-mitropolitma-dimitrim-batumis-sakatedro-tadzarshi-ghvtismsakhureba-aghasrula",
+          "https://kandeli.ge/istoria/cg-332.html",
+          "https://batumelebi.netgazeti.ge/news/457080/?amp=1"
+        ],
+        "reason": "Historic recurring liturgy served residents, and the metropolitan visited the current facility in October 2026, but continuing public chapel access after facility relocation is unclear."
+      },
+      {
+        "venue": "Church of Saint Gabriel the Confessor and Fool-for-Christ in Batumi",
+        "sources": [
+          "https://mematiane.ge/subproduct-details.php?id=25465"
+        ],
+        "reason": "2025 rector award confirms body, but current 2026 named rector is associated with Saint Tbel parish. Venue and independent public access remain unclear."
+      },
+      {
+        "venue": "Jerusalem Icon monastery in Batumi episcopal residence",
+        "sources": [
+          "https://mzk.ge/ge/news/89057-batumshi-monazon-gabriels-diakvnad-daaskhes-kheli",
+          "https://mematiane.ge/product-details.php?id=2084&lang=ge"
+        ],
+        "reason": "New 2026 evidence confirms a congregation attended ordination Liturgy. The hierarch's contact address matches the independently mapped Saints Joachim and Anna church. Separate public worship space and entrance cannot yet be confirmed."
+      }
     ]
   }
 }

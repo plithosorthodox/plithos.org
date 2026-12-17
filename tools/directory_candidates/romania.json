@@ -5,10 +5,10 @@
   "policy": "Only current named bodies supported by competent first-party church sources are published. Count-only remainders, inaccessible rosters, construction projects, stale aggregate conflicts, inferred parentage, and unresolved physical-site duplicates remain here.",
   "name_language_note": "Exact official local source names are preserved where the competent Church does not publish a reliable English form. English rendering of those names is a separate editorial task and was not inferred during discovery.",
   "published_summary": {
-    "module_rows": 8443,
+    "module_rows": 8467,
     "directory_spine_parent_rows": 1,
-    "verified_body_rows": 8443,
-    "romanian_patriarchate_domestic_rows": 8389,
+    "verified_body_rows": 8467,
+    "romanian_patriarchate_domestic_rows": 8413,
     "ukrainian_vicariate_rows": 34,
     "serbian_eparchy_of_timisoara_rows": 20,
     "row_counts_by_parent": {
@@ -35,7 +35,7 @@
       "ro-husi": 12,
       "ro-covasna": 19,
       "ro-suceava": 5,
-      "ro-alba-iulia": 62,
+      "ro-alba-iulia": 86,
       "ro-tulcea": 3,
       "ro-salaj": 4,
       "ro-oradea": 18,
@@ -688,6 +688,21 @@
       "Omit the number printed for both Tonea and Jacul Românesc pending a clear assignment. The Râmeț contact is confirmed as Râmeț by Doxologia and the heritage institute, so do not repeat it from the second line under Lupșa.",
       "Postal-only boxes are replaced with confirmed public visitor addresses where available. No building number is inferred from an adjacent institution.",
       "Publish the functioning Cetate I below-ground chapel. Main church opening still requires confirmation. Confirm current community and location before creating a new church row for the rest of the parish directory."
+    ]
+  },
+  "alba_iulia_parish_sites_followup": {
+    "checked": "2026-12-16",
+    "accepted": 24,
+    "sources": [
+      "https://reintregirea.ro/protopopiate",
+      "https://reintregirea.ro/protopopiatul-alba-iulia",
+      "https://reintregirea.ro/programul-ierarhului"
+    ],
+    "decisions": [
+      "Use consecration and worship records for canonical venues, consulting civic and visitor sources for street addresses.",
+      "List the working Saint Nectarius lower chapel during construction of the nave.",
+      "Distinguish the two Alba Iulia Maieri churches. Treat the Pantocrator monastery, its Saint Menas church and the separate upstairs Saint John Jacob chapel as individual venues.",
+      "Use the current parish website for the Ampoi III visitor address and public clergy phone. Mailing addresses and old contacts are held where current assignment is uncertain."
     ]
   }
 }

@@ -4,15 +4,16 @@
   "checked": "2026-11-15",
   "method": "Current first-party Church rosters and current official Church reports were used to establish exact Eastern Orthodox bodies in Egypt. Search engines and maps were used only to discover competent first-party sources. Parallel canonical jurisdictions are preserved without adjudication. An older report, a count without exact names, an inaccessible roster, or an isolated service does not establish a current body.",
   "published_summary": {
-    "alexandria": 32,
+    "alexandria": 28,
     "ax-pelusium": 4,
     "sinai": 15,
-    "ru-north-africa": 5,
-    "new_subordinate_bodies": 56,
+    "ru-north-africa": 6,
+    "new_subordinate_bodies": 57,
     "canonical_jurisdictions_represented": 3,
     "ax-leontopolis": 2,
     "ax-ermoupolis": 3,
-    "sinai_overseas_metochia": 5
+    "sinai_overseas_metochia": 5,
+    "ax-memphis": 4
   },
   "candidates": [
     {
@@ -809,5 +810,154 @@
       "https://ekkairo.org/2019/10/29/to-patriarxeio-alexandreias-kai-i-ekk-timisan-ton-nestora-tsanakli/",
       "https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/"
     ]
+  },
+  "eg_cairo_giza_hurghada_addresses": {
+    "checked": "2026-12-16",
+    "hurghada": {
+      "sources": [
+        "https://t.me/Egypt_blago/4071",
+        "https://t.me/Egypt_blago/4069",
+        "https://t.me/Egypt_blago/3956",
+        "https://t.me/RusConsulHurghada/3182",
+        "https://t.me/RusConsulHurghada/1047",
+        "https://eg.near-place.com/knyst-alshhyd-alzym-marmyna-balghrdqt-aybarshyt-albhr-alahmr-tryq-alhjaz-qesm-hurghada",
+        "https://exarchate-africa.ru/dioceses/prihod-v-hurgade/"
+      ],
+      "finding": "Russian parish services recur at the Mar Mina Coptic campus, as stated in current deanery announcements. Exact visitor map point 27.2465534,33.804315. Father Sergiy Eremin replaced Father Dimitry Gurov on 9 December 2026 by decree; public parish role email from the diocesan roster retained. Any old priest phone and Facebook links remain under review."
+    },
+    "giza": {
+      "sources": [
+        "https://exarchate-africa.ru/dioceses/hram-sv-vmch-miny/",
+        "https://mospat.ru/ru/news/91328/",
+        "https://www.copticfinder.com/c/5376409?lang=ar",
+        "https://www.dostor.org/4121194",
+        "https://www.google.com/maps/search/?api=1&query=29.9711510%2C31.1013542"
+      ],
+      "finding": "The Russian parish worship site is the established Saint Menas campus in Pyramid Gardens; legal local dedication includes Pope Kyrillos VI. The host directory pin is consistent with the named campus. No street number is verified. A former residential embassy chapel is distinct and excluded."
+    },
+    "cairo": {
+      "sources": [
+        "https://exarchate-africa.ru/dioceses/prihod-v-kaire/",
+        "https://t.me/Egypt_blago",
+        "https://t.me/Egypt_blago/4035",
+        "https://new.mospat.ru/en/news/94628/"
+      ],
+      "finding": "The deanery public address gives the more specific building suffix 35B. The exarchate parish and diocesan site present the main building number 35. The parish roster continues to label the institution a parish; the deanery channel calls its church a cathedral. Keep the current rank until formal clarification."
+    },
+    "zeitoun": {
+      "sources": [
+        "https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/",
+        "https://ekkairo.org/2026/10/24/%CE%B8%CF%85%CF%81%CE%B1%CE%BD%CE%BF%CE%AF%CE%BE%CE%B9%CE%B1-%CF%84%CE%BF%CF%85-%CE%B9-%CE%BD-%CE%B1%CE%B3%CE%AF%CE%BF%CF%85-%CE%B4%CE%B7%CE%BC%CE%B7%CF%84%CF%81%CE%AF%CE%BF%CF%85-%CF%84%CE%BF%CF%85/",
+        "https://book.ivran.ru/f/122koptskaya-cerkov.pdf#page=153"
+      ],
+      "finding": "The Alexandria parish reopened with Patriarchal Vespers and Divine Liturgy on 23 and 24 October 2026. The Russian former-site academic address is independently specific. Treat the online Russian 2025 calendar listing this building as a representation church as stale. Alexandria currently worships here, with its Metropolitan of Memphis as local shepherd."
+    },
+    "missing_administrative_level": {
+      "suggested_id": "eg-ru-egypt-deanery",
+      "parent": "ru-north-africa",
+      "name": "Egyptian Deanery",
+      "local": "Египетское благочиние",
+      "sources": [
+        "https://exarchate-africa.ru/pressa-o-nas/egipet-kak-portal-v-afriku/",
+        "https://exarchate-africa.ru/dioceses_cat/egipet/",
+        "https://t.me/Egypt_blago"
+      ],
+      "finding": "Current distinct administrative level established by the responsible Vicar in January 2026 and December 2026 local publication. The deanery channel reports the Saint Sergius site at 35B. If adding, use existing Deanery category, and do not infer separately scattered locations from geography. Current public map and contact need not be cloned to administrative row unless classified as shared."
+    },
+    "hold_sharm": {
+      "sources": [
+        "https://exarchate-africa.ru/novosti/koptskaya-czerkov-predostavila-pomeshhenie-dlya-regulyarnyh-bogosluzhenij-prihodu-russkoj-czerkvi-v-sharm-esh-shejhe/",
+        "https://mospat.ru/ru/news/90292/",
+        "https://exarchate-africa.ru/dioceses_cat/egipet/",
+        "https://www.sharmchurch.com/114.html"
+      ],
+      "finding": "Historically verified Russian service in 2022 and regular agreement confirmed in 2023, but no corresponding current Russian parish on national roster and no first-party 2025 or 2026 Russian Orthodox service found. Remains candidate. The host is Coptic and separately continues its own services."
+    }
+  },
+  "eg_ax_memphis_reparent": {
+    "checked": "2026-12-16",
+    "old_parent": "alexandria",
+    "new_parent": "ax-memphis",
+    "scope": "Move only the four rows named in the ready packet. Preserve current church phone and contact-source fields. Keep Saint Nicholas Hamzaoui as the separate Patriarchal Exarchate worship venue.",
+    "eg-ax-cairo-constantine-helen": {
+      "parent_evidence": "https://www.patriarchateofalexandria.com/episkepsi-toy-patriarchi-alexandreias-ston-i-n-konstantinoy-kai-elenis-kairoy/?print=print",
+      "finding": "Alexandria explicitly says the temple belongs to the Holy Metropolis of Memphis. Closure began Nov 23 2026, after the last Liturgy Nov 22. Services are transferred to Saint Nicholas at the Cairo Patriarchal Exarchate. The property keeps its legal address, as 2025 Cabinet Decision 82 printed page 7 gives number 2, and Cairo Governorate states that Al-Galaa Street was formerly Teraat al-Bulaqiyya Street. Closure reported through autumn 2027, subject to completion.",
+      "additional_sources": [
+        "https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/",
+        "https://www.cairo.gov.eg/ar/culture/cairo-history/cairo-streets/modern-streets/",
+        "https://ekkairo.org/2026/11/24/%CE%BE%CE%B5%CE%BA%CE%AF%CE%BD%CE%B7%CF%83%CE%B1%CE%BD-%CE%BF%CE%B9-%CE%B5%CF%81%CE%B3%CE%B1%CF%83%CE%AF%CE%B5%CF%82-%CE%B1%CF%80%CE%BF%CE%BA%CE%B1%CF%84%CE%AC%CF%83%CF%84%CE%B1%CF%83%CE%B7%CF%82/"
+      ]
+    },
+    "eg-ax-heliopolis-flight-egypt-cathedral": {
+      "parent_evidence": "https://www.patriarchateofalexandria.com/page/8/?m=&print=pdf#page=6",
+      "finding": "Patriarchate labels the exact Heliopolis church the Metropolitan Church of the Theotokos of Memphis. The Metropolis publishes 1 Shebin Street at Salah al-Din Square, and the church is independently identified as its seat. The Yellow Pages profile for 2 Shebin Street explicitly says it is adjacent to the Greek Church. Preserve the existing Cathedral rank and telephone. Do not confuse this with the nearby school chapel or the distinct, formally active Metropolis of Heliopolis.",
+      "additional_sources": [
+        "https://www.patriarchateofalexandria.com/page/27/?m=&print=print-search",
+        "https://yellowpages.com.eg/ar/profile/Azab/1566"
+      ]
+    },
+    "eg-ax-helwan-spyridon": {
+      "parent_evidence": "https://www.dostor.org/3093565",
+      "finding": "In May 2020 the Alexandrian spokesperson explicitly said that the named church is within the boundaries of Memphis. Local reporting names Sherif Street, independently confirmed during the historic property dispute. September 2025 annual service at the corresponding venue and the current Alexandrian roster establish operation of the church itself. The adjacent Evangelical church and nearby similarly named Coptic sites are not the address.",
+      "additional_sources": [
+        "https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/",
+        "https://www.patriarchateofalexandria.com/patriarch-theodoros-of-alexandria-blessed-the-construction-of-the-multi-storey-building-at-st-spyridon-in-helwan/?lang=en&print=print",
+        "https://www.copts-united.com/Article.php?A=400804&I=3491"
+      ]
+    },
+    "eg-ax-zeitoun-demetrius": {
+      "parent_evidence": "https://ekkairo.org/2023/10/27/%CE%B1%CF%81%CF%87%CE%B9%CE%B5%CF%81%CE%B1%CF%84%CE%B9%CE%BA%CF%8C%CF%82-%CF%80%CE%B1%CE%BD%CE%B7%CE%B3%CF%85%CF%81%CE%B9%CE%BA%CF%8C%CF%82-%CE%B5%CE%BF%CF%81%CF%84%CE%B1%CF%83%CE%BC%CF%8C%CF%82/",
+      "finding": "Greek Community explicitly names it part of the Metropolis of Memphis in 2023. The Oct 2026 reopening report identifies the Metropolitan of Memphis as the local shepherd. Institute of Oriental Studies gives the same building number and street in a historical study. Contemporary Russian and earlier Alexandrian leases are evidence of the address only.",
+      "additional_sources": [
+        "https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/"
+      ]
+    }
+  },
+  "eg_ru_egypt_deanery": {
+    "checked": "2026-12-16",
+    "id": "eg-ru-egypt-deanery",
+    "names": {
+      "local": "Египетское благочиние Северо-Африканской епархии",
+      "fuller_in_official_news": "Египетский церковный округ",
+      "english": "Egyptian Deanery of the Diocese of North Africa"
+    },
+    "sources": [
+      "https://exarchate-africa.ru/pressa-o-nas/egipet-kak-portal-v-afriku/",
+      "https://exarchate-africa.ru/dioceses_cat/severo-afrikanskaya-eparhiya/",
+      "https://t.me/Egypt_blago"
+    ],
+    "status": "An administrative body verified from the national diocesan roster and the incumbent Vicar interview. His December 2026 diocesan publications use the local title. No separate headquarters, phone, email or standalone official website is verified.",
+    "address_boundary": "The deanery channel prints 35B Mohammed Mazhar Pasha Street immediately below the name of the Cathedral Church of Saint Sergius of Radonezh. The diocesan office roster also prints 35 Mohammed Mazhar Pasha Street. Neither identifies a distinct Egyptian Deanery office or labels the parish address as that office. The email egyptblago@exarchate-africa.ru is printed on several parish profiles. The local institutional alias suggests common Egyptian deanery intake, but these pages publish it for the individual parishes and provide no independent deanery contact locator.",
+    "extra_sources": [
+      "https://t.me/Egypt_blago/4093",
+      "https://exarchate-africa.ru/dioceses/prihod-v-kaire/",
+      "https://exarchate-africa.ru/en/dioceses_cat/diocese-of-north-africa/"
+    ],
+    "direct_evidence": {
+      "eg-ru-cairo-sergius": [
+        "https://t.me/Egypt_blago",
+        "https://t.me/Egypt_blago/4035"
+      ],
+      "eg-ru-hurghada-myrrhbearers": [
+        "https://t.me/Egypt_blago/4071",
+        "https://t.me/Egypt_blago/3956"
+      ],
+      "eg-ru-el-dabaa-all-egypt-saints": [
+        "https://exarchate-africa.ru/pressa-o-nas/egipet-kak-portal-v-afriku/",
+        "https://exarchate-africa.ru/novosti/episkop-luhoviczkij-evfimij-sovershil-pervuyu-liturgiyu-v-hrame-vseh-svyatyh-v-zemle-egipetskoj-prosiyavshih-v-g-el-dabaa-egipet/"
+      ],
+      "other_rows": "Madina is a separately named parish in area of El Dabaa with the same diocesan Vicar, and the current Giza card appears separately for a church historically served by Cairo parish. The interviewed January roster does not name either distinct row. Confirm an explicit deanery relationship for these five existing entities individually before changing all parent links automatically."
+    }
+  },
+  "eg_aboukir_skete": {
+    "id": "eg-ax-aboukir-unmercenaries",
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.patriarchateofalexandria.com/theodoros-patriarch-of-alexandria-the-miracle-of-the-holy-unmercenaries-in-abu-qir-aboukir-will-last-for-centuries/?lang=en",
+      "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-mpoyzoympoyras-kai-mpoyroynti/",
+      "https://ekalexandria.org/el/2026/10/29/%CE%B9%CE%B5%CF%81%CE%B1-%CF%80%CE%B1%CE%BD%CE%B7%CE%B3%CF%85%CF%81%CE%B9%CF%83-%CF%84%CF%89%CE%BD-%CE%B1%CE%B3%CE%B9%CF%89%CE%BD-%CE%B1%CE%BD%CE%B1%CF%81%CE%B3%CF%85%CF%81%CF%89%CE%BD-%CF%83%CF%84/",
+      "https://copticocc.org/%D8%A7%D9%84%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D8%A7%D9%84%D8%A5%D8%AE%D8%A8%D8%A7%D8%B1%D9%8A-%D8%A7%D9%84%D9%8A%D9%88%D9%85%D9%8A-%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-31-%D8%A3%D9%83/"
+    ],
+    "finding": "Patriarchal announcement dated January 2021 identifies the very same existing chapel as elevated to a skete or hermitage, independently corroborated by the official Greek bishop biography. October 2026 local Greek Community announces open hierarchical worship there, still using the traditional church name in notices. Retain one stable existing ID. No precise public street or contact was verified. Caretaker affiliation in older articles does not identify a public present-day parish channel."
   }
 }
