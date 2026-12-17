@@ -4,18 +4,20 @@
   "checked": "2026-11-15",
   "method": "Current official patriarchal, diocesan, exarchate, ROCOR, and Uganda Orthodox Church records were reconciled body by body. Search engines, maps, independent church news, missionary organizations, and general directories were used only to discover possible bodies and coverage gaps. The Alexandrian, Moscow Exarchate, and ROCOR structures are preserved without deciding their competing territorial claims. Count-only, unnamed, older-only, conflicting, inaccessible, and affiliation-unclear identities remain unpublished.",
   "published_summary": {
-    "alexandria": 1,
-    "ax-kampala": 1,
+    "alexandria": 2,
+    "ax-kampala": 8,
     "ru-south-africa": 20,
     "ru-great-britain-and-western-europe-rocor": 2,
     "alexandrian_new_administrative_bodies": 1,
-    "alexandrian_named_worship_bodies": 1,
+    "alexandrian_named_worship_bodies": 19,
     "russian_named_deaneries": 3,
     "russian_named_parishes_and_missions": 16,
     "churches_under_construction": 3,
     "russian_roster_parishes": 26,
     "russian_aggregate_only_remainder": 10,
-    "total": 24
+    "total": 42,
+    "ax-gulu": 3,
+    "ax-jinja": 7
   },
   "candidates": [
     {
@@ -156,21 +158,23 @@
     {
       "candidate_id": "ug-ax-holy-transfiguration-luweero",
       "country": "UG",
-      "name": "Holy Transfiguration Parish in Luweero District",
-      "status": "hold until the competent Alexandrian source identifies its diocesan parent",
-      "reason": "The official Uganda Orthodox Church account confirms the parish as current in November 2026. The post does not identify whether it belongs to Kampala, Mbarara, Jinja, or Gulu, and the public patriarchal register does not supply a subordinate roster. The exact body remains held rather than assigning a parent by geography.",
+      "name": "Holy Transfiguration Orthodox Parish in Ddegeya",
+      "status": "published as the active parish in Ddegeya",
+      "reason": "The current Uganda Orthodox Church report, historical Kampala parish roster, and Patriarchate's official reports identify the same Ddegeya body under Kampala. Preserve the existing stable candidate ID.",
       "sources": [
+        "https://www.patriarchateofalexandria.com/his-beatitude-visits-the-parish-community-of-the-transfiguration-of-the-saviour-in-ddegeya-uganda/?lang=en",
         "https://x.com/Orthodox_ug/status/2101676557840658564",
-        "https://www.patriarchateofalexandria.com/archdioceses/?lang=en"
-      ]
+        "https://porefthentes.gr/_w/wp-content/uploads/2015/07/ORTHODOX-CHURCH-UGANDA.pdf#page=106"
+      ],
+      "parent": "ax-kampala"
     },
     {
       "candidate_id": "ug-ax-jinja-current-independent-leads",
       "parent": "ax-jinja",
       "country": "UG",
-      "name": "Holy Resurrection Cathedral, Panagia Paramythia Church, and Saint Jude Thaddeus Church",
+      "name": "Saint Jude Thaddeus Church",
       "status": "hold until the Patriarchate, diocese, or official Uganda Orthodox Church source publishes the exact bodies",
-      "reason": "Current independent Orthodox news reports identify Holy Resurrection Cathedral in Jinja, Panagia Paramythia Church in Mukongoro, and Saint Jude Thaddeus Church in Kagulu. They are strong discovery leads, but the reports are published by an independent news agency and are not a current diocesan roster.",
+      "reason": "First-party diocesan video confirms Panagia Paramythia Church and it is now published. Independent reports identify Saint Jude Thaddeus in Kagulu, Namutumba District. Current competent confirmation remains pending.",
       "sources": [
         "https://orthodoxiapost.com/index.php/2026/08/15/over-forty-baptised-on-dormition-of-the-theotokos-in-jinja-uganda/",
         "https://orthodoxiapost.com/index.php/2025/06/21/holy-diocese-jinja-uganda-mission-team-serbia/",
@@ -194,11 +198,11 @@
       "country": "UG",
       "name": "Older exact Alexandrian church identities awaiting current confirmation",
       "status": "hold until each body is renewed by a current competent first-party source",
-      "reason": "Official patriarchal reports identify Saint Anthony the Great in Monte in 2011, Saint Sophia in Kampala in 2015, and Saint Lawrence Cathedral in Gulu in 2021. The reports establish historical existence but do not provide current body status after the 2022 territorial division and the 2025 creation of Mbarara.",
+      "reason": "Patriarchal sources identify Saint Sophia in Kampala in 2015 and Saint Lawrence Cathedral in Gulu in 2021. The Gulu bishop says the present Saint Lawrence cathedral project remains under construction in 2026. Worship status at the older building and the 2015 Saint Sophia dedication remain under review. Saint Anthony the Great in Monde has since been confirmed independently and is published.",
       "sources": [
-        "https://www.patriarchateofalexandria.com/patriarchal-divine-liturgy-in-uganda-on-the-sunday-of-orthodoxy/?lang=en&print=print",
         "https://www.patriarchateofalexandria.com/inauguration-of-new-church-and-ordination-of-a-deacon-in-kampala-by-the-patriarch-of-alexandria/?lang=en&print=print",
-        "https://www.patriarchateofalexandria.com/the-patriarch-of-alexandria-in-the-diocese-of-gulu/?lang=en"
+        "https://www.patriarchateofalexandria.com/the-patriarch-of-alexandria-in-the-diocese-of-gulu/?lang=en",
+        "https://ierapostoles.gr/2026/05/i-ierapostoli-sti-voreia-oygkanta-2/"
       ]
     },
     {
@@ -327,5 +331,116 @@
         "https://aocc.church/"
       ]
     }
-  ]
+  ],
+  "diocesan_parish_followup": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "notes": [
+      {
+        "issue": "Current Western Uganda parent and parish",
+        "result": "Stable ax-mbarara is already a child of Alexandria in its branch. The Patriarchal Synod formally erected it on October 7, 2025. Current Uganda Orthodox Church footage published November 4, 2026 identifies the caretaker and names Holy Ascension Church and both assigned priests at Ngombe, alongside the school. Keep Holy Ascension in the Alexandria branch with the stable diocese as its parent. The school and clinic are independent institutional purposes without separate worship. No direct parish role contact was found.",
+        "sources": [
+          "https://www.patriarchateofalexandria.com/1i-imera-tis-ierarchias-toy-patriarcheioy-alexandreias-anakoinothen/",
+          "https://www.youtube.com/watch?v=LiR4OBYgGOw",
+          "https://www.annunciationakron.org/about-2"
+        ]
+      },
+      {
+        "issue": "Ngombe vicinity exactness",
+        "result": "The Orthodox church map pin, OCMC partner history, and local Orthodox Church all agree on Ngombe near Fort Portal. School-sourced hierarchy alternates between Busoro and Fort Portal City's Eastern Division. Use the confirmed village and nearest city and leave the school phone, clinic phone and uncertain administrative boundary off.",
+        "sources": [
+          "https://www.youtube.com/watch?v=LiR4OBYgGOw",
+          "https://mapcarta.com/N3824881377",
+          "https://budget.finance.go.ug/sites/default/files/National%20Budget%20docs/Fortportal%20City.pdf#page=31"
+        ]
+      },
+      {
+        "issue": "Gulu active churches and institutional inboxes",
+        "result": "The Bishop of Gulu's signed report confirms the 2025 consecration and continuing mission at Saint Catherine in Omoro. His signed role letter supplies independent diocesan role emails and corroborates the current telephone already published. The local parish priest's nonprofit email is for the nonprofit and was excluded from both worship sites. Their own material confirms the servicing of Archangel Gabriel and the Uganda Orthodox Church report was republished with exact worship identity and authority. Existing older Idure candidate may describe the same Saint Catherine mission; retain the current dedication only.",
+        "sources": [
+          "https://orthodoxmission.org.gr/2025/05/from-terror-to-hope-the-needs-of-the-orthodox-mission-in-northern-uganda/",
+          "https://nussp.org/wp-content/uploads/2024/10/Kindergarten-and-Administrative-Building-Support.pdf#page=9",
+          "https://orthochristian.com/166343.html"
+        ]
+      },
+      {
+        "issue": "Jinja church addresses and current evidence",
+        "result": "Jinja's resident bishop hosted regular cathedral worship, with the Uganda Orthodox Church confirming the exact worship identity in video. Local coverage and the historical ecclesiastical record corroborate Gokhale Road. The Bishop confirms the completed Nativity church in Ndalike during 2024 and government recognizes its locality. A diocesan report carried by Vema records the consecration and rector appointment at Budhebera. No cathedral or parish direct phone or email verified.",
+        "sources": [
+          "https://www.youtube.com/watch?v=yfFX3r98Xss",
+          "https://orthodoxmission.org.gr/2024/06/for-a-new-missionary-center/",
+          "https://vema.com.au/foundation-stone-laid-for-a-new-school-in-mayuge-uganda/"
+        ]
+      },
+      {
+        "issue": "Kampala's retained worship centers and monastic communities",
+        "result": "The prior unresolved Transfiguration Parish is reconciled as Ddegeya by the Patriarchate, current Church obituary, and historic exact parish register. The Kampala Patriarchal record sets Saint Catherine parent; recent visitation confirms it is active. Mary of Egypt moved from Ddegeya to the distinct Saint Anthony parish campus in Monde. The Patriarchate and recurring monastery worship document two separately governed bodies there. Saint Paraskevi in Busaana is current and was explicitly assigned to Kampala in 2024. Its historic sources conflict on county, so use Busaana alone. The Saint Catherine monastery domain now serves a parked Hostinger page, so its archived contact information was not reused.",
+        "sources": [
+          "https://www.patriarchateofalexandria.com/patriarch-of-alexandria-do-you-yourself-now-establish-this-house-o-lord/?lang=en",
+          "https://www.patriarchateofalexandria.com/koyra-oygkantezas-monachis-apo-ton-patriarchi-alexandreias/",
+          "https://orthochristian.com/159784.html"
+        ]
+      },
+      {
+        "issue": "Unresolved Jinja and Gulu candidates",
+        "result": "Leave the new Gulu Saint Lawrence construction and older worship building separate until the current see gives its occupied cathedral address or worship link. Mukongoro Paramythia and Kagulu Saint Jude need competent current confirmation; an Eastern Diocese school of the same name does not establish chapel ownership. The Saint Jude school is in Nakawa-Bugiri, a different administrative name from Bugiri town. The latter documented new 2025 parish still lacks an exact dedication and stable direct public endpoint.",
+        "sources": [
+          "https://orthodoxmission.org.gr/2026/02/etisia-exhibition-2025/",
+          "https://orthodoxiapost.com/index.php/2025/06/21/holy-diocese-jinja-uganda-mission-team-serbia/",
+          "https://www.ugandaorthodoxchurch.co.ug/new-orthodox-community/"
+        ]
+      },
+      {
+        "issue": "Other Western Uganda historical parishes",
+        "result": "Kidubuli Saint Anastasia and the Kyarujuga and Kibaale communities appear on the historical Western Kampala roster. Confirm each through current Mbarara sources before relocating them. The Alexandrian Panagia Mirtidiotissa church in Rubaare is distinct from two already listed Moscow parishes of different dedications. Current exact post-split affiliation is pending.",
+        "sources": [
+          "https://porefthentes.gr/i%CE%B5%CF%81%CE%B1-%CE%BC%CE%B7%CF%84%CF%81%CE%BF%CF%80%CE%BF%CE%BB%CE%B7-%CE%BA%CE%B1%CE%BC%CF%80%CE%B1%CE%BB%CE%B1%CF%82-%CE%BF%CF%85%CE%B3%CE%BA%CE%B1%CE%BD%CF%84%CE%B1%CF%82/",
+          "https://orthodoxmission.org.gr/2025/03/annual-report-2024/",
+          "https://orthochristian.com/174457.html"
+        ]
+      }
+    ]
+  },
+  "current_church_service_followup": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "notes": [
+      {
+        "issue": "Gulu cathedral identity and address",
+        "result": "Official Uganda Orthodox Church footage confirms Saint Nicholas Cathedral in Akonyibedo, Gulu City, consecrated December 28, 2025. Another first-party video confirms the same location and parish worship. The diocesan Saint Lawrence project and former Saint Lawrence venue are distinct. Two neighborhoods named Akonyibedo occur in the electoral register; the exact ward or road remains unconfirmed. Keep Akonyibedo, Gulu City, and record no own endpoint from the name alone.",
+        "sources": [
+          "https://www.youtube.com/watch?v=ZsqSlmIEJKA",
+          "https://www.youtube.com/watch?v=wUgXhsutg28",
+          "https://www.radiopacis.org/pope-theodoros-ii-consecrates-orthodox-church-in-omoro-district/"
+        ]
+      },
+      {
+        "issue": "Jinja parish identities",
+        "result": "Diocese of Jinja's own recent videos verify Nawango and Mukongoro with named parish bodies; the Uganda Orthodox Church confirms Mbale Saint Arsenios and Nakabaale Saint Paul. Published Saint Paul in Nakabaale is distinct in governing authority and dedication from the already published Russian Transfiguration in the same area. Use Nawango, Kitayunjwa and no school office phone. Mukongoro's exact road offset is in the GOARCH and OCMC article. No verified parish-specific contacts for these four yet.",
+        "sources": [
+          "https://www.youtube.com/shorts/aKgmHEeom40",
+          "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/ocmc-palm-sunday-uganda",
+          "https://www.youtube.com/watch?v=hjQ6qhyvSzA"
+        ]
+      },
+      {
+        "issue": "Kampala subgroup and cathedral project",
+        "result": "Official first-party source identifies Butembe as a Kampala community currently worshipping in its school, and Lubya as a Kampala parish with worship under Fr Paul Mutaasa. Lubya has a major cathedral building project distinct from the currently worshipping body. Give the existing body its parish rank and omit unverified project completion, guessed phone and candidate social page. The old Namungoona registry uses Saint Sophia for Saint Nicholas, and Kibuye lists another historic church; neither duplicates the exact Lubya affiliation and location.",
+        "sources": [
+          "https://www.youtube.com/watch?v=JCdSwGIravo",
+          "https://www.youtube.com/watch?v=MnOVAaZcTmI",
+          "https://ursb.go.ug/storage/publications/downloads/places-licenced-for-marriages-in-uganda-according-to-region-1694154780.pdf#page=62"
+        ]
+      },
+      {
+        "issue": "Unresolved candidate identities",
+        "result": "A 2026 parish-linked fundraiser claims Holy Confessors in Budhana and a historic diocesan roster names it. Check exact present assignment through the church itself before publishing. Kamuli's Nakyaka Annunciation parish, Namadhi's Saint Barbara and Damaskinos, and the Saint Stylianos church in Ngondwe still need current first-party affiliation; recent reports with old clergy or reporting on a separately integrated school do not resolve them.",
+        "sources": [
+          "https://www.gofundme.com/f/help-rays-of-grace-children",
+          "https://porefthentes.gr/_w/wp-content/uploads/2015/07/ORTHODOX-CHURCH-UGANDA.pdf#page=8",
+          "https://www.diakonima.gr/pdf.php?id=468787#page=1"
+        ]
+      }
+    ]
+  }
 }

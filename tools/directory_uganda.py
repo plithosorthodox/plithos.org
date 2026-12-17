@@ -1,13 +1,12 @@
 #!/usr/bin/env python3
 """Current officially named Eastern Orthodox bodies in Uganda.
 
-Current competent Church sources establish four Alexandrian administrative
-centres, two current Alexandrian bodies suitable for this country module,
-three Moscow Exarchate deaneries, sixteen individually reconciled Russian
-Church parishes or mission bodies, and three separately documented church
-construction sites. The live Moscow roster reports twenty-six parishes, so
-the aggregate-only remainder and every unresolved identity remain in the
-companion candidate ledger.
+The Alexandrian rows cover the Diocese of Mbarara and nineteen worship bodies
+in four dioceses. The Russian records include three Moscow Exarchate
+deaneries, sixteen individually reconciled parishes or mission bodies, and
+three separately documented church construction sites. The live Moscow
+roster reports twenty-six parishes; the unresolved identities remain in
+the companion candidate ledger.
 
     python tools/directory_uganda.py --check
     python tools/directory_uganda.py --dump
@@ -164,6 +163,151 @@ ROWS = {
             [AX_MBARARA_CURRENT, AX_UGANDA_OFFICIAL],
             "Mbarara",
         ),
+        {'id': 'ug-ax-ngombe-holy-ascension',
+         'parent': 'ax-mbarara',
+         'kind': 'parish',
+         'rank': 'Parish',
+         'name': 'Holy Ascension Orthodox Church in Ngombe',
+         'local': 'Holy Ascension Orthodox Church in Ngombe',
+         'seat': 'Ngombe, Fort Portal',
+         'country': 'UG',
+         'checked': '2026-12-16',
+         'address': ['Ngombe, near Fort Portal, Uganda'],
+         'sources': ['https://www.youtube.com/watch?v=LiR4OBYgGOw',
+                     'https://www.annunciationakron.org/about-2',
+                     'https://mapcarta.com/N3824881377']},
+    ],
+    "ax-gulu": [
+        {'id': 'ug-ax-acholinyek-saint-catherine',
+         'parent': 'ax-gulu',
+         'kind': 'parish',
+         'rank': 'Parish',
+         'name': 'Saint Catherine Orthodox Church in Acholi-Nyek',
+         'local': 'Saint Catherine Orthodox Church in Acholi-Nyek',
+         'seat': 'Acholi-Nyek',
+         'country': 'UG',
+         'checked': '2026-12-16',
+         'address': ['Acholi-Nyek, Idure, Lakwaya, Omoro District, Uganda'],
+         'sources': ['https://orthodoxmission.org.gr/2025/05/from-terror-to-hope-the-needs-of-the-orthodox-mission-in-northern-uganda/',
+                     'https://www.newvision.co.ug/category/news/orthodox-pope-consecrates-church-built-at-lra-NV_205433_092026',
+                     'https://nussp.org/wp-content/uploads/2024/02/FSNUSSPJUNE2023.pdf#page=1']},
+        {'id': 'ug-ax-aloyo-ajong-archangel-gabriel',
+         'parent': 'ax-gulu',
+         'kind': 'parish',
+         'rank': 'Parish',
+         'name': 'Archangel Gabriel Orthodox Church in Aloyo Ajong',
+         'local': 'Archangel Gabriel Orthodox Church in Aloyo Ajong',
+         'seat': 'Aloyo Ajong',
+         'country': 'UG',
+         'checked': '2026-12-16',
+         'address': ['Aloyo Ajong, Uganda'],
+         'sources': ['https://orthochristian.com/166343.html',
+                     'https://nussp.org/wp-content/uploads/2024/10/Kindergarten-and-Administrative-Building-Support.pdf#page=10',
+                     'https://orthodox-world.org/en/z/3455/uganda/gulu']},
+        {'id': 'ug-ax-akonyibedo-saint-nicholas-cathedral',
+         'parent': 'ax-gulu',
+         'kind': 'parish',
+         'rank': 'Cathedral',
+         'name': 'Saint Nicholas Cathedral in Akonyibedo',
+         'local': 'Saint Nicholas Cathedral in Akonyibedo',
+         'seat': 'Akonyibedo, Gulu',
+         'country': 'UG',
+         'address': ['Akonyibedo, Gulu City, Uganda'],
+         'sources': ['https://www.youtube.com/watch?v=ZsqSlmIEJKA',
+                     'https://www.youtube.com/watch?v=wUgXhsutg28',
+                     'https://www.stnicholascenter.org/gazetteer/orthodox-church-of-saint-nicholas'],
+         'checked': '2026-12-16'},
+    ],
+    "ax-jinja": [
+        {'id': 'ug-ax-jinja-holy-resurrection-cathedral',
+         'parent': 'ax-jinja',
+         'kind': 'parish',
+         'rank': 'Cathedral',
+         'name': 'Holy Resurrection Cathedral in Jinja',
+         'local': 'Holy Resurrection Cathedral in Jinja',
+         'seat': 'Jinja',
+         'country': 'UG',
+         'checked': '2026-12-16',
+         'address': ['Gokhale Road, Jinja, Uganda'],
+         'sources': ['https://www.youtube.com/watch?v=yfFX3r98Xss',
+                     'https://orthodoxiapost.com/index.php/2026/08/15/over-forty-baptised-on-dormition-of-the-theotokos-in-jinja-uganda/',
+                     'https://nilepost.co.ug/news/221180/museveni-to-grace-busoga-prayer-week-in-luuka']},
+        {'id': 'ug-ax-ndalike-nativity-theotokos',
+         'parent': 'ax-jinja',
+         'kind': 'parish',
+         'rank': 'Church',
+         'name': 'Church of the Nativity of the Theotokos and Saints Joachim and Anna in Ndalike',
+         'local': 'Church of the Nativity of the Theotokos and Saints Joachim and Anna in Ndalike',
+         'seat': 'Ndalike',
+         'country': 'UG',
+         'checked': '2026-12-16',
+         'address': ['Ndalike, Namwendwa, Kamuli District, Uganda'],
+         'sources': ['https://orthodoxmission.org.gr/2024/06/for-a-new-missionary-center/',
+                     'https://orthodoxmission.org.gr/2025/03/annual-report-2024/',
+                     'https://kamuli.go.ug/dept/water-section']},
+        {'id': 'ug-ax-budhebera-holy-unmercenaries',
+         'parent': 'ax-jinja',
+         'kind': 'parish',
+         'rank': 'Parish',
+         'name': 'Church of the Holy Unmercenaries in Budhebera',
+         'local': 'Church of the Holy Unmercenaries in Budhebera',
+         'seat': 'Budhebera, Mayuge',
+         'country': 'UG',
+         'checked': '2026-12-16',
+         'address': ['Budhebera, Mayuge, Uganda'],
+         'sources': ['https://vema.com.au/foundation-stone-laid-for-a-new-school-in-mayuge-uganda/',
+                     'https://ampelonas-trygetes.blogspot.com/2023/11/bishop-silvestros-paid-visit-to.html?m=0',
+                     'https://ec.or.ug/sites/default/files/statistics/ADMINISTRATIVE%20UNITS%20IN%20UGANDA_JULY%202022.pdf#page=1606']},
+        {'id': 'ug-ax-nawango-saint-james',
+         'parent': 'ax-jinja',
+         'kind': 'parish',
+         'rank': 'Parish',
+         'name': 'Saint James the Brother of the Lord Orthodox Parish in Nawango',
+         'local': 'Saint James the Brother of the Lord Orthodox Parish in Nawango',
+         'seat': 'Nawango',
+         'country': 'UG',
+         'address': ['Nawango, Kitayunjwa, Kamuli District, Uganda'],
+         'sources': ['https://www.youtube.com/shorts/aKgmHEeom40',
+                     'https://www.orthodoxianewsagency.gr/foreignnews/celebration-of-the-feast-of-apostle-james-at-st-jacob-nawango-2/',
+                     'https://visiblepolls.org/ug/2021-general-election/polling-stations/?letter=B&pg=333'],
+         'checked': '2026-12-16'},
+        {'id': 'ug-ax-mukongoro-panagia-paramythia',
+         'parent': 'ax-jinja',
+         'kind': 'parish',
+         'rank': 'Parish',
+         'name': 'Panagia Paramythia Orthodox Church in Mukongoro',
+         'local': 'Panagia Paramythia Orthodox Church in Mukongoro',
+         'seat': 'Omerein, Mukongoro',
+         'country': 'UG',
+         'address': ['Omerein, 2 km off Mukongoro-Kidongole Road, Mukongoro, Kumi District, Uganda'],
+         'sources': ['https://www.youtube.com/watch?v=8YU1VqDRuPg',
+                     'https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/ocmc-palm-sunday-uganda'],
+         'checked': '2026-12-16'},
+        {'id': 'ug-ax-mbale-saint-arsenios',
+         'parent': 'ax-jinja',
+         'kind': 'parish',
+         'rank': 'Parish',
+         'name': 'Saint Arsenios Orthodox Parish in Mbale',
+         'local': 'Saint Arsenios Orthodox Parish in Mbale',
+         'seat': 'Bukasakya, Mbale',
+         'country': 'UG',
+         'address': ['Bukasakya, Bugema A Village, Mbale, Uganda'],
+         'sources': ['https://www.youtube.com/watch?v=K5ZPqUxjcts',
+                     'https://orthochristian.com/164117.html'],
+         'checked': '2026-12-16'},
+        {'id': 'ug-ax-nakabaale-saint-paul',
+         'parent': 'ax-jinja',
+         'kind': 'parish',
+         'rank': 'Parish',
+         'name': 'Saint Paul Orthodox Church in Nakabaale',
+         'local': 'Saint Paul Orthodox Church in Nakabaale',
+         'seat': 'Nakabaale',
+         'country': 'UG',
+         'address': ['Nakabaale, Luuka District, Uganda'],
+         'sources': ['https://www.youtube.com/watch?v=hjQ6qhyvSzA',
+                     'https://porefthentes.gr/_w/wp-content/uploads/2015/07/ORTHODOX-CHURCH-UGANDA.pdf#page=8',
+                     'https://www.education.go.ug/wp-content/uploads/2019/07/P7-GUIDE.pdf#page=39'],
+         'checked': '2026-12-16'},
     ],
     "ax-kampala": [
         row(
@@ -176,6 +320,98 @@ ROWS = {
             [AX_NICHOLAS_CURRENT, AX_KAMPALA, AX_UGANDA_OFFICIAL],
             "Namungoona, Kampala",
         ),
+        {'id': 'ug-ax-holy-transfiguration-luweero',
+         'parent': 'ax-kampala',
+         'kind': 'parish',
+         'rank': 'Parish',
+         'name': 'Holy Transfiguration Orthodox Church in Ddegeya',
+         'local': 'Holy Transfiguration Orthodox Church in Ddegeya',
+         'seat': 'Ddegeya',
+         'country': 'UG',
+         'checked': '2026-12-16',
+         'address': ['Bombo-Kalagala Road, Ddegeya, Luweero District, Uganda'],
+         'sources': ['https://www.patriarchateofalexandria.com/his-beatitude-visits-the-parish-community-of-the-transfiguration-of-the-saviour-in-ddegeya-uganda/?lang=en',
+                     'https://x.com/Orthodox_ug/status/2101676557840658564',
+                     'https://porefthentes.gr/_w/wp-content/uploads/2015/07/ORTHODOX-CHURCH-UGANDA.pdf#page=106']},
+        {'id': 'ug-ax-kiyindi-saint-catherine-monastery',
+         'parent': 'ax-kampala',
+         'kind': 'monastery',
+         'rank': 'Monastery',
+         'name': 'Monastery of Saint Catherine in Kiyindi',
+         'local': 'Monastery of Saint Catherine in Kiyindi',
+         'seat': 'Kiyindi',
+         'country': 'UG',
+         'checked': '2026-12-16',
+         'address': ['Kiyindi, Buikwe District, Uganda'],
+         'sources': ['https://www.patriarchateofalexandria.com/patriarch-of-alexandria-do-you-yourself-now-establish-this-house-o-lord/?lang=en',
+                     'https://www.youtube.com/watch?v=Au2-BerQ4AI',
+                     'https://www.youtube.com/watch?v=WUvd1EIQCb8']},
+        {'id': 'ug-ax-monde-mary-egypt-monastery',
+         'parent': 'ax-kampala',
+         'kind': 'monastery',
+         'rank': 'Monastery',
+         'name': 'Monastery of Saint Mary of Egypt in Monde',
+         'local': 'Monastery of Saint Mary of Egypt in Monde',
+         'seat': 'Monde',
+         'country': 'UG',
+         'checked': '2026-12-16',
+         'address': ['Monde, Luweero District, Uganda'],
+         'sources': ['https://www.patriarchateofalexandria.com/koyra-oygkantezas-monachis-apo-ton-patriarchi-alexandreias/',
+                     'https://orthochristian.com/159784.html',
+                     'https://www.youtube.com/watch?v=0SraZsBLkek']},
+        {'id': 'ug-ax-monde-anthony-great',
+         'parent': 'ax-kampala',
+         'kind': 'parish',
+         'rank': 'Parish',
+         'name': 'Church of Saint Anthony the Great in Monde',
+         'local': 'Church of Saint Anthony the Great in Monde',
+         'seat': 'Monde',
+         'country': 'UG',
+         'checked': '2026-12-16',
+         'address': ['Monde, Luweero District, Uganda'],
+         'sources': ['https://www.patriarchateofalexandria.com/koyra-oygkantezas-monachis-apo-ton-patriarchi-alexandreias/',
+                     'https://www.youtube.com/watch?v=0SraZsBLkek',
+                     'https://porefthentes.gr/i%CE%B5%CF%81%CE%B1-%CE%BC%CE%B7%CF%84%CF%81%CE%BF%CF%80%CE%BF%CE%BB%CE%B7-%CE%BA%CE%B1%CE%BC%CF%80%CE%B1%CE%BB%CE%B1%CF%82-%CE%BF%CF%85%CE%B3%CE%BA%CE%B1%CE%BD%CF%84%CE%B1%CF%82/']},
+        {'id': 'ug-ax-busaana-paraskevi-monastery',
+         'parent': 'ax-kampala',
+         'kind': 'monastery',
+         'rank': 'Monastery',
+         'name': 'Monastery of Saint Paraskevi in Busaana',
+         'local': 'Monastery of Saint Paraskevi in Busaana',
+         'seat': 'Busaana',
+         'country': 'UG',
+         'checked': '2026-12-16',
+         'address': ['Busaana, Uganda'],
+         'sources': ['https://www.patriarchateofalexandria.com/patriarch-of-alexandria-do-you-yourself-now-establish-this-house-o-lord/?lang=en',
+                     'https://www.youtube.com/watch?v=VHiwIWUIY3Q',
+                     'https://orthochristian.com/159784.html']},
+        {'id': 'ug-ax-butembe-prophet-obadiah',
+         'parent': 'ax-kampala',
+         'kind': 'parish',
+         'rank': 'Community',
+         'name': 'Prophet Obadiah Orthodox Community in Butembe',
+         'local': 'Prophet Obadiah Orthodox Community in Butembe',
+         'seat': 'Butembe, Njeru',
+         'country': 'UG',
+         'address': ['Prophet Obadiah Orthodox Nursery and Primary School, Buwangajo Road, Butembe, '
+                     'Njeru Municipality, Uganda'],
+         'sources': ['https://www.youtube.com/watch?v=JCdSwGIravo',
+                     'https://porefthentes.gr/_w/wp-content/uploads/2015/07/ORTHODOX-CHURCH-UGANDA.pdf#page=175',
+                     'https://iocc.org/blog/building-better-futures-in-uganda'],
+         'checked': '2026-12-16'},
+        {'id': 'ug-ax-lubya-hagia-sophia',
+         'parent': 'ax-kampala',
+         'kind': 'parish',
+         'rank': 'Parish',
+         'name': 'Hagia Sophia (Holy Wisdom) Orthodox Parish in Lubya',
+         'local': 'Hagia Sophia (Holy Wisdom) Orthodox Parish in Lubya',
+         'seat': 'Lubya, Kampala',
+         'country': 'UG',
+         'address': ['Lubya Hill, Rubaga Division, Kampala, Uganda'],
+         'sources': ['https://www.youtube.com/watch?v=MnOVAaZcTmI',
+                     'https://cmis.parliament.go.ug/cmis/views/dccb9467-69f8-48b8-8b94-6769f848b8ce%253B1.0#page=12',
+                     'https://globalchurchmaps.com/church/aghia-sophia-orthodox-church-lubya-holy-metropolis-of-kampala-ov30e65c63'],
+         'checked': '2026-12-16'},
     ],
     "ru-south-africa": [
         row(
@@ -398,19 +634,35 @@ ROWS = {
     ],
 }
 
+FOLLOWUP_UPDATES = {'ax-mbarara': {'local': 'ΙΕΡΑ ΕΠΙΣΚΟΠΗ ΜΠΑΡΑΡΑΣ ΚΑΙ ΔΥΤΙΚΗΣ ΟΥΓΚΑΝΤΑΣ',
+                'checked': '2026-12-16',
+                'sources': ['https://www.patriarchateofalexandria.com/1i-imera-tis-ierarchias-toy-patriarcheioy-alexandreias-anakoinothen/',
+                            'https://x.com/Orthodox_ug/status/2093285485439270973',
+                            'https://www.youtube.com/channel/UCM2Sd8Ebb1dr-3Q597aXpDA']},
+ 'ug-ax-kampala-namungoona-nicholas': {'address': ['Namungoona, 6 km along Hoima Road, '
+                                                   'Kampala, Uganda'],
+                                       'checked': '2026-12-16',
+                                       'sources': ['https://x.com/Orthodox_ug/status/2094854455694967099',
+                                                   'https://ocmu.co.ug/ugandan-christian-women-unite-in-ecumenical-prayer/',
+                                                   'https://porefthentes.gr/_w/wp-content/uploads/2015/07/ORTHODOX-CHURCH-UGANDA.pdf#page=59']}}
+for branch in ("alexandria", "ax-kampala"):
+    ROWS[branch][0].update(FOLLOWUP_UPDATES[ROWS[branch][0]["id"]])
+
 EXPECTED = {
-    "alexandria": 1,
-    "ax-kampala": 1,
+    "alexandria": 2,
+    "ax-gulu": 3,
+    "ax-jinja": 7,
+    "ax-kampala": 8,
     "ru-south-africa": 20,
     "ru-great-britain-and-western-europe-rocor": 2,
 }
-EXPECTED_TOTAL = 24
+EXPECTED_TOTAL = 42
 EXPECTED_RUSSIAN_NAMED_BODIES = 16
 EXPECTED_RUSSIAN_DEANERIES = 3
 EXPECTED_CONSTRUCTION_SITES = 3
 ALLOWED_RANKS = {
     "Diocese", "Deanery", "Cathedral", "Parish", "Church",
-    "Missionary Center", "Church Under Construction",
+    "Missionary Center", "Church Under Construction", "Monastery", "Community",
 }
 ENGLISH_NAMES = {
     item["id"]: item["name"]
@@ -453,15 +705,16 @@ def validate_row(item, branch_parent, branch_seen):
         raise ValueError("%s hangs off an unknown parent" % row_id)
     if item.get("country") != "UG":
         raise ValueError("%s is outside Uganda" % row_id)
-    if item.get("kind") not in ("diocese", "parish"):
-        raise ValueError("%s has an unsupported kind" % row_id)
     if item.get("rank") not in ALLOWED_RANKS:
         raise ValueError("%s has an unsupported rank" % row_id)
     if item.get("rank") in ("Diocese", "Deanery"):
         if item.get("kind") != "diocese":
             raise ValueError("%s has malformed administrative rank" % row_id)
+    elif item.get("rank") == "Monastery":
+        if item.get("kind") != "monastery":
+            raise ValueError("%s has malformed monastic rank" % row_id)
     elif item.get("kind") != "parish":
-        raise ValueError("%s uses diocese kind for a worship body" % row_id)
+        raise ValueError("%s uses an unsupported kind for a worship body" % row_id)
     if not item.get("name") or not item.get("local"):
         raise ValueError("%s lacks a usable name" % row_id)
 
@@ -511,6 +764,14 @@ def build():
         for item in source_rows
     ) != EXPECTED_CONSTRUCTION_SITES:
         raise ValueError("Uganda construction-site total is out of sync")
+    alexandrian_worship = sum(
+        item["kind"] in ("parish", "monastery")
+        for branch, rows in ROWS.items()
+        if branch == "alexandria" or branch.startswith("ax-")
+        for item in rows
+    )
+    if alexandrian_worship != 19:
+        raise ValueError("Uganda Alexandrian worship body total is out of sync")
     if set(ENGLISH_NAMES) != all_seen - set(ROWS):
         raise ValueError("Uganda English name map is out of sync")
     return payloads
@@ -523,6 +784,8 @@ def validate_candidate_ledger():
     if ledger.get("checked") != CHECKED:
         raise ValueError("Uganda candidate ledger check date is out of sync")
     summary = ledger.get("published_summary") or {}
+    if summary.get("alexandrian_named_worship_bodies") != 19:
+        raise ValueError("Uganda ledger Alexandrian body total is out of sync")
     if summary.get("total") != EXPECTED_TOTAL:
         raise ValueError("Uganda candidate ledger total is out of sync")
     for parent, count in EXPECTED.items():
@@ -568,7 +831,7 @@ def main():
                          sort_keys=True))
     else:
         print(
-            "Uganda: 24 current named bodies across Alexandrian, "
+            "Uganda: 42 current named bodies across Alexandrian, "
             "Moscow Exarchate, and ROCOR structures"
         )
     return 0

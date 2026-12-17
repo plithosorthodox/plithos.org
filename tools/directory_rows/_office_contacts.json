@@ -656,16 +656,19 @@
   },
   "ax-gulu": {
     "emails": [
-      "kabuyenikolas@gmail.com"
+      "kabuyenikolas@gmail.com",
+      "guluandnortherndiocese@gmail.com",
+      "gulu@ugandaorthodoxchurch.co.ug"
     ],
     "phones": [
       "+256.754885585",
       "+30 6970034374"
     ],
     "contact_sources": [
-      "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-gkoyloy-kai-voreioy-oygkantas/"
+      "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-gkoyloy-kai-voreioy-oygkantas/",
+      "https://nussp.org/wp-content/uploads/2024/10/Kindergarten-and-Administrative-Building-Support.pdf#page=9"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16"
   },
   "ax-heliopolis": {
     "phones": [

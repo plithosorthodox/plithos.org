@@ -28,7 +28,7 @@
     "ge-nikozi": 1,
     "ge-ruisi": 44,
     "ge-borjomi": 14,
-    "ge-akhaltsikhe": 15,
+    "ge-akhaltsikhe": 21,
     "ge-akhalkalaki": 7,
     "ge-tsalka": 5,
     "ge-sagarejo": 12,
@@ -6498,6 +6498,229 @@
         "name": "Saint Demetrius of Thessaloniki in Tsalka",
         "source": "https://teolog.info/nachalo/stranicy-istorii-grekov-maloy-azii-xix-v/",
         "note": "Historic evidence identifies an Orthodox church separate from Tsalka Nativity Cathedral. Still seeking exact current venue and worship status."
+      }
+    ]
+  },
+  "aspindza_poka_current": {
+    "checked": "2026-12-16",
+    "scope": "Akhaltsikhe and Tao-Klarjeti eparchy, Aspindza municipality, and Poka convent in the Akhalkalaki, Kumurdo and Kars eparchy.",
+    "authority": "https://orthodoxy.ge/tsnobarebi/eparqiebi/akhaltsikhe.htm",
+    "covered": [
+      {
+        "id": "ge-akhaltsikhe-aspindza-pentecost-cathedral",
+        "sources": [
+          "https://dspace.nplg.gov.ge/bitstream/1234/556306/1/Aspindzis_Siaxleni_2025_N5.pdf#page=1",
+          "https://dspace.nplg.gov.ge/bitstream/1234/381983/1/Aspindis_Siaxleni_2019_N6.pdf#page=3",
+          "https://locvani.ge/tadzrebi/sia/a"
+        ]
+      },
+      {
+        "id": "ge-akhaltsikhe-saro-archangels-convent",
+        "sources": [
+          "https://madloba.info/ka/region-samtskhe-javakheti/churches/archangel-church-saro/",
+          "https://orthodoxy.ge/tsnobarebi/eparqiebi/akhaltsikhe.htm",
+          "https://locvani.ge/tadzrebi/sia/s"
+        ]
+      },
+      {
+        "id": "ge-akhaltsikhe-khizabavra-saint-george",
+        "sources": [
+          "https://aspindza.ge/historical-architectural",
+          "https://www.nplg.gov.ge/wikidict/index.php/%E1%83%AE%E1%83%98%E1%83%96%E1%83%90%E1%83%91%E1%83%90%E1%83%95%E1%83%A0%E1%83%90",
+          "https://www.scribd.com/document/739819325/Sofeli-Xizabavra-2009"
+        ]
+      },
+      {
+        "id": "ge-akhaltsikhe-toki-saint-george",
+        "sources": [
+          "https://aspindza.ge/historical-architectural",
+          "https://locvani.ge/tadzrebi/sia/t"
+        ]
+      }
+    ],
+    "updated": [
+      {
+        "id": "ge-akhalkalaki-poka-st-nino-convent",
+        "fields": [
+          "site",
+          "phones"
+        ],
+        "source": "http://www.phokanunnery.ge/?lang=ge&page=m6&pages=16"
+      }
+    ],
+    "notes": [
+      {
+        "subject": "Aspindza Pentecost Cathedral",
+        "evidence": "The municipality's newspaper records that Metropolitan Theodore served the first Divine Liturgy under the church's roof in 2025. The 2019 newspaper identifies the project as a cathedral while recording the consecration of a cross at the earlier cathedral construction project. The services in 2025 establish the cathedral as a worship venue within the Pentecost monastic complex. Published address is the town centre named in the 2025 source.",
+        "sources": [
+          "https://dspace.nplg.gov.ge/bitstream/1234/556306/1/Aspindzis_Siaxleni_2025_N5.pdf#page=1",
+          "https://dspace.nplg.gov.ge/bitstream/1234/381983/1/Aspindis_Siaxleni_2019_N6.pdf#page=3",
+          "https://locvani.ge/tadzrebi/sia/a"
+        ]
+      },
+      {
+        "subject": "Saro Holy Archangels",
+        "evidence": "Older canonical roster and recent public venue profile represent one church and convent at the same site. Current local worship map and 2026 visitor profile identify the convent. The latter supplies its numbered public entrance.",
+        "sources": [
+          "https://orthodoxy.ge/tsnobarebi/eparqiebi/akhaltsikhe.htm",
+          "https://madloba.info/ka/region-samtskhe-javakheti/churches/archangel-church-saro/",
+          "https://locvani.ge/tadzrebi/sia/s"
+        ]
+      },
+      {
+        "subject": "Khizabavra",
+        "evidence": "Municipality identifies the active Orthodox Saint George church beside the spring. National Parliamentary Library and the village monograph distinguish the other historic churches and the separate Catholic Sacred Heart parish.",
+        "sources": [
+          "https://aspindza.ge/historical-architectural",
+          "https://www.nplg.gov.ge/wikidict/index.php/%E1%83%AE%E1%83%98%E1%83%96%E1%83%90%E1%83%91%E1%83%90%E1%83%95%E1%83%A0%E1%83%90",
+          "https://www.scribd.com/document/739819325/Sofeli-Xizabavra-2009"
+        ]
+      },
+      {
+        "subject": "Toki",
+        "evidence": "Municipality describes the active hall church in the old cemetery enclosure. Orthodox map identifies its Saint George dedication and distinguishes it from the local ruined church.",
+        "sources": [
+          "https://aspindza.ge/historical-architectural",
+          "https://locvani.ge/tadzrebi/sia/t"
+        ]
+      },
+      {
+        "subject": "Poka Saint Nino Convent",
+        "evidence": "The multilingual convent site and public contact page were fetched from the published HTTP domain, status 200. The Georgian and English contact pages identify the convent and the same public role number. HTTPS does not pass ordinary hostname/certificate verification. This is the convent within the village, distinct from the monks' monastery outside it.",
+        "sources": [
+          "http://www.phokanunnery.ge/",
+          "http://www.phokanunnery.ge/?lang=ge&page=m6&pages=16",
+          "http://www.phokanunnery.ge/?lang=en&page=m6&pages=57"
+        ]
+      }
+    ],
+    "hold": [
+      {
+        "subject": "Poka Convent alternate numbers",
+        "reason": "Third-party location directories show a different number; the convent's own links also include its cheese shop. Keep shop numbers and conflicting visitor contact out pending confirmation.",
+        "source": "https://madloba.info/ka/region-samtskhe-javakheti/churches/foka-monastery/"
+      },
+      {
+        "subject": "Aspindza Saint Nicholas Church",
+        "reason": "Visitor guide labels it functioning and Orthodox map confirms location, but current service or parish corroboration is still needed.",
+        "source": "https://travelguide.ge/ka/what-to-do/aspindzis-tsmnikolozis-eklesia/"
+      },
+      {
+        "subject": "Chobareti Pentecost",
+        "reason": "Municipality identifies the physical church in Mzianeti, and 2006 and 2013 sources independently report assigned clergy. Verify a current appointment or worship before using these older rosters.",
+        "sources": [
+          "https://aspindza.ge/historical-architectural",
+          "https://orthodoxy.ge/tsnobarebi/eparqiebi/akhaltsikhe.htm",
+          "https://www.mematiane.ge/subproduct-details.php?id=24499"
+        ]
+      },
+      {
+        "subject": "Khertvisi Saint George",
+        "reason": "The 2006 source lists an archimandrite as priest. The current municipality profile confirms a fortress chapel of the same dedication, but does not show services or verify that the parish and the fortress chapel are the same venue.",
+        "sources": [
+          "https://orthodoxy.ge/tsnobarebi/eparqiebi/akhaltsikhe.htm",
+          "https://aspindza.ge/vilage-khertvisi"
+        ]
+      },
+      {
+        "subject": "Akhalkalaki urban convent on Darbiniani",
+        "reason": "Church and public records disagree on the dedication at 13 Darbiniani Street. The active combined Archangel Michael Church and Transfiguration Convent listing remains unchanged pending identity verification.",
+        "sources": [
+          "https://www.tendermonitor.ge/ge/tender/527061",
+          "https://orthodoxy.ge/tsnobarebi/monastrebi.htm",
+          "https://akhalkalaki.org/ka/churches/"
+        ]
+      }
+    ]
+  },
+  "adigeni_monasteries_and_ude_locations": {
+    "checked": "2026-12-16",
+    "scope": "Adigeni municipality, Akhaltsikhe and Tao-Klarjeti eparchy",
+    "authority": "https://orthodoxy.ge/tsnobarebi/eparqiebi/akhaltsikhe.htm",
+    "covered": [
+      {
+        "id": "ge-akhaltsikhe-abastumani-saint-george-monastery",
+        "sources": [
+          "https://orthodoxy.ge/tsnobarebi/eparqiebi/akhaltsikhe.htm",
+          "https://www.karibche.ge/skhvadaskhva/skhvadaskhva/9072-abasthumani.html",
+          "https://www.heritagesites.ge/uploads/files/6989e0438f7c0.pdf"
+        ]
+      },
+      {
+        "id": "ge-akhaltsikhe-arali-saint-nino-convent",
+        "sources": [
+          "https://www.archive.gov.ge/ge/news/gamofena-aqcia-istoriuli-tao-klardjeti",
+          "https://karibche.ge/eklesia/tadzrebi-da-monastrebi/2944-man-is-adgili-airchia-sadac-dghes-yvelaze-metad-stcirdeba-qarthvels-ghvthis-sityva.html",
+          "https://happeningnext.com/event/%E1%83%A1%E1%83%90%E1%83%9B%E1%83%AA%E1%83%AE%E1%83%94-%E1%83%AF%E1%83%90%E1%83%95%E1%83%90%E1%83%AE%E1%83%94%E1%83%97%E1%83%98-%E1%83%A3%E1%83%93%E1%83%94-%E1%83%93%E1%83%90-%E1%83%90%E1%83%A0%E1%83%90%E1%83%9A%E1%83%98-%E1%83%9E%E1%83%98%E1%83%A0%E1%83%95%E1%83%94%E1%83%9A%E1%83%90%E1%83%93-%E1%83%98%E1%83%9C%E1%83%A4%E1%83%9D-%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%98-eid3a0e7vq2a1"
+        ]
+      }
+    ],
+    "updated": [
+      {
+        "id": "ge-akhaltsikhe-ude-st-nino-convent",
+        "fields": [
+          "address",
+          "address_source"
+        ],
+        "source": "https://mematiane.ge/church.php?id=2026"
+      },
+      {
+        "id": "ge-akhaltsikhe-ude-st-antim-of-iberia-monastery",
+        "fields": [
+          "address",
+          "address_source"
+        ],
+        "source": "https://about.ge/ka/poi/4253"
+      }
+    ],
+    "notes": [
+      {
+        "subject": "Abastumani Saint George",
+        "evidence": "Canonical roster names the monastery and Karibche describes the occupied monastic compound and operating medieval church. The national cultural heritage registry lists Shota Rustaveli Street for this thirteenth-century church at item 6195. Entries for the Armenian church and the 19th-century Alexander Nevsky Church are separate. No street number was verified for the monastery.",
+        "sources": [
+          "https://orthodoxy.ge/tsnobarebi/eparqiebi/akhaltsikhe.htm",
+          "https://www.karibche.ge/skhvadaskhva/skhvadaskhva/9072-abasthumani.html",
+          "https://www.heritagesites.ge/uploads/files/6989e0438f7c0.pdf"
+        ]
+      },
+      {
+        "subject": "Arali Saint Nino",
+        "evidence": "The National Archives explicitly records the parish and its Akhaltsikhe and Tao-Klarjeti eparchial parent. The Orthodox press interviewed its priest. An October 2026 local visit lists the same Saint Nino destination as an active convent, with the separate Roman Catholic Saint Joseph church as a different stop. No street-level address or own contact was verified.",
+        "sources": [
+          "https://www.archive.gov.ge/ge/news/gamofena-aqcia-istoriuli-tao-klardjeti",
+          "https://karibche.ge/eklesia/tadzrebi-da-monastrebi/2944-man-is-adgili-airchia-sadac-dghes-yvelaze-metad-stcirdeba-qarthvels-ghvthis-sityva.html",
+          "https://happeningnext.com/event/%E1%83%A1%E1%83%90%E1%83%9B%E1%83%AA%E1%83%AE%E1%83%94-%E1%83%AF%E1%83%90%E1%83%95%E1%83%90%E1%83%AE%E1%83%94%E1%83%97%E1%83%98-%E1%83%A3%E1%83%93%E1%83%94-%E1%83%93%E1%83%90-%E1%83%90%E1%83%A0%E1%83%90%E1%83%9A%E1%83%98-%E1%83%9E%E1%83%98%E1%83%A0%E1%83%95%E1%83%94%E1%83%9A%E1%83%90%E1%83%93-%E1%83%98%E1%83%9C%E1%83%A4%E1%83%9D-%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%98-eid3a0e7vq2a1"
+        ]
+      },
+      {
+        "subject": "Ude two existing worship places",
+        "evidence": "The village-centre Dormition church serves the Saint Antim men's monastery, already published as one venue. The diocesan history and contemporary visitor itinerary place Saint Nino Convent at the old cemetery and treat the convent as a distinct stop. The sources identify no usable individual public contact for either.",
+        "sources": [
+          "https://mematiane.ge/church.php?id=2026",
+          "https://georgia.travel/ude-monastery",
+          "https://about.ge/ka/poi/4253",
+          "https://happeningnext.com/event/%E1%83%A1%E1%83%90%E1%83%9B%E1%83%AA%E1%83%AE%E1%83%94-%E1%83%AF%E1%83%90%E1%83%95%E1%83%90%E1%83%AE%E1%83%94%E1%83%97%E1%83%98-%E1%83%A3%E1%83%93%E1%83%94-%E1%83%93%E1%83%90-%E1%83%90%E1%83%A0%E1%83%90%E1%83%9A%E1%83%98-%E1%83%9E%E1%83%98%E1%83%A0%E1%83%95%E1%83%94%E1%83%9A%E1%83%90%E1%83%93-%E1%83%98%E1%83%9C%E1%83%A4%E1%83%9D-%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%98-eid3a0e7vq2a1"
+        ]
+      }
+    ],
+    "hold": [
+      {
+        "subject": "Atskuri Dormition cathedral",
+        "reason": "The June 2026 parliamentary site visit documents ongoing rehabilitation and does not report resumed cathedral worship. Confirm current services before adding.",
+        "source": "https://parliament.ge/en/media/news/shalva-papuashvili-parlamentis-tsevrebtan-ertad-samtskhe-javakhetis-mkhareshi-imqofeba"
+      },
+      {
+        "subject": "Buzmareti border monastery",
+        "reason": "Existing ledger records boundary and access hold. An independent source confirms the monastery's operation from 2008 and the separate former Catholic Ascension church. No basis to update the public worship listing from this source.",
+        "source": "https://tdi.ge/ge/node/1063"
+      },
+      {
+        "subject": "Arali direct contacts",
+        "reason": "The archival and Orthodox press references name the historically assigned priest but no current role number, email or site was verified.",
+        "sources": [
+          "https://www.archive.gov.ge/ge/news/gamofena-aqcia-istoriuli-tao-klardjeti",
+          "https://karibche.ge/eklesia/tadzrebi-da-monastrebi/2944-man-is-adgili-airchia-sadac-dghes-yvelaze-metad-stcirdeba-qarthvels-ghvthis-sityva.html"
+        ]
       }
     ]
   }

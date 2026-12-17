@@ -4,8 +4,8 @@
   "checked": "2026-11-15",
   "method": "Current official Alexandrian diocesan and visit records were used to establish named Eastern Orthodox bodies in South Sudan. Search engines and map directories were used only to discover possible bodies for later verification. Historical churches, unnamed communities, a foundation-only missionary centre, and jurisdictions that declare territorial responsibility without listing a South Sudan body remain unpublished.",
   "published_summary": {
-    "ax-juba": 1,
-    "worship_bodies": 1
+    "ax-juba": 3,
+    "worship_bodies": 3
   },
   "candidates": [
     {
@@ -111,6 +111,42 @@
           "https://www.unosat.org/static/unosat_filesystem/4225/CE20231504SDN_UNOSAT_Sudan_CHS_20251210_v1-1.pdf#page=55",
           "https://www.dabangasudan.org/wp-content/uploads/2026/11/the-church-in-the-militias-line-of-fire-en.pdf#page=21",
           "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-noyvias/"
+        ]
+      }
+    ]
+  },
+  "named_juba_community_followup": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "parent": "ax-juba",
+    "accepted": [
+      "The diocesan bishop's signed May 2026 letter identifies two worship communities by their dedication and locality. The published address precision is the neighborhood only. Review found no public direct church phone, email, website or street. The diocese already has contact fields.",
+      "The July 2026 Fraternity report locates a Saint Nicholas well in Amadi. This does not supersede the Bishop's explicit institutional identification of Saint Nicholas in Gumba of Juba. The locations are different and the shared dedication is insufficient to link the separate water project to the Gumba meeting point or create a second row in Amadi."
+    ],
+    "candidates": [
+      {
+        "candidate_id": "ss-ax-amadi-saint-nicholas",
+        "parent": "ax-juba",
+        "country": "SS",
+        "name": "Reported Saint Nicholas Orthodox community in Amadi",
+        "status": "hold for distinct identity and precise locality",
+        "reason": "The Fraternity's July 2026 well report names the Saint Nicholas community in the Amadi region, while the bishop's May letter and June mission issue name the dedicated community in Gumba of Juba. No diocesan source establishes whether two bodies share the dedication, a different site hosted the water project, or the descriptions identify the same body.",
+        "sources": [
+          "https://orthodoxmission.org.gr/2026/07/a-new-well-for-the-people-of-southern-sudan/",
+          "https://ierapostoles.gr/2026/05/mia-nea-pigi-zois-gia-tin-koinotita-ton-agion-konstantinoy-kai-elenis-sto-notio-soydan/"
+        ]
+      },
+      {
+        "candidate_id": "ss-ax-community-centers-2025",
+        "parent": "ax-juba",
+        "country": "SS",
+        "name": "Orthodox community centers in Malakal, Wau, Yei, Nimule, and Guegwe",
+        "status": "hold remaining exact body and recurring venue identification",
+        "reason": "The bishop identifies five regional Orthodox community centers in addition to the main Juba center. Except Wau, his 2025 account describes rented premises, tents or homes without stable public addresses or dedications for the regional communities. Wau's named permanent temple has a separate record and remains held pending public worship confirmation.",
+        "sources": [
+          "https://ierapostoles.gr/2025/12/mia-nea-selida-sto-notio-soydan/",
+          "https://greek.vema.com.au/2025/12/16/mia-nea-selida-gia-tin-orthodoxia-sto-notio-soudan/",
+          "https://ierapostoles.gr/2025/11/i-ierapostoli-sto-notio-soydan-2/"
         ]
       }
     ]

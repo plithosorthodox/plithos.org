@@ -3,8 +3,9 @@
 
 The current Alexandrian diocesan page establishes the Diocese of Juba and
 South Sudan. Its February 2025 visit record identifies the Saint Panteleimon
-chapel as an active worship body. Historical churches, unnamed communities,
-and a foundation-only missionary centre remain in the candidate ledger.
+chapel as an active worship body. The bishop's May 2026 letter also
+identifies two named worship communities in Juba. Historical churches and
+communities without verified identities remain in the candidate ledger.
 
     python tools/directory_south_sudan.py --check
     python tools/directory_south_sudan.py --dump
@@ -49,6 +50,43 @@ ROWS = {
             ],
             "sources": [AX_DIOCESE, AX_VISIT, AX_LITURGY],
         },
+        {
+            "id": "ss-ax-jebel-timan-constantine-helen",
+            "parent": "ax-juba",
+            "kind": "parish",
+            "rank": "Community",
+            "name": "Saints Constantine and Helen Orthodox Community",
+            "local": "Ορθόδοξη Κοινότητα Αγίων Κωνσταντίνου και Ελένης",
+            "seat": "Juba",
+            "country": "SS",
+            "address": [
+                "Jebel Timan, Juba, South Sudan"
+            ],
+            "sources": [
+                "https://ierapostoles.gr/2026/05/mia-nea-pigi-zois-gia-tin-koinotita-ton-agion-konstantinoy-kai-elenis-sto-notio-soydan/",
+                "https://www.radiotamazuj.org/en/news/article/many-juba-residents-do-not-have-access-to-clean-drinking-water"
+            ],
+            "checked": "2026-12-16"
+        },
+        {
+            "id": "ss-ax-gumba-saint-nicholas",
+            "parent": "ax-juba",
+            "kind": "parish",
+            "rank": "Community",
+            "name": "Saint Nicholas Orthodox Community",
+            "local": "Ορθόδοξη Κοινότητα Αγίου Νικολάου",
+            "seat": "Juba",
+            "country": "SS",
+            "address": [
+                "Gumba (Gumbo), Juba, South Sudan"
+            ],
+            "sources": [
+                "https://ierapostoles.gr/2026/05/mia-nea-pigi-zois-gia-tin-koinotita-ton-agion-konstantinoy-kai-elenis-sto-notio-soydan/",
+                "https://ierapostoles.gr/2026/06/exoteriki-ierapostoli-273/",
+                "https://jubainthemaking.com/gumbo-sherikat/"
+            ],
+            "checked": "2026-12-16"
+        }
     ],
 }
 
@@ -58,7 +96,7 @@ ROWS["ax-juba"][0].update({'address': ["Dr. Charles Linderman's polyclinic (MRDC
              'https://www.viaggiaresicuri.it/schede_paese/pdf/SSD.pdf#page=3'],
  'checked': '2026-12-16'})
 
-EXPECTED = {"ax-juba": 1}
+EXPECTED = {"ax-juba": 3}
 ENGLISH_NAMES = {
     row["id"]: row["name"]
     for rows in ROWS.values()
@@ -141,7 +179,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("South Sudan: 1 current officially identifiable worship body")
+    print("South Sudan: 3 current officially identifiable worship bodies")
     return 0
 
 
