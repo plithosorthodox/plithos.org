@@ -9,20 +9,21 @@
     "oca-washington": 1,
     "goarch": 2,
     "antiochian-na": 1,
-    "ru-eastern-america-rocor": 1,
+    "ru-eastern-america-rocor": 2,
     "ge-north-america": 1,
-    "worship_bodies": 7
+    "worship_bodies": 8
   },
   "type_summary": {
     "Church": 3,
     "Cathedral": 3,
-    "Chapel": 1
+    "Chapel": 1,
+    "Worship Site": 1
   },
   "contact_summary": {
-    "with_body_site": 5,
-    "with_email": 7,
-    "with_phone": 7,
-    "with_any_contact": 7
+    "with_body_site": 6,
+    "with_email": 8,
+    "with_phone": 8,
+    "with_any_contact": 8
   },
   "assembly_comparison": {
     "dated_listings": 4,
@@ -109,7 +110,8 @@
       "result": "The current ROCOR directory names one parish cathedral and one cemetery chapel in the District. The cathedral is published and the cemetery-only body is held separately.",
       "sources": [
         "https://eadiocese.org/churches?ds_state=DC"
-      ]
+      ],
+      "published_count": 2
     },
     {
       "parent": "ge-north-america",
@@ -257,5 +259,21 @@
     "matched_roster_cathedrals": 1,
     "additional_chapel": "us-dc-goa-saint-sophia-cathedral-chapel",
     "note": "Use the Cathedral office phone. The text-to-give number is removed."
+  },
+  "campus_and_archdiocesan_district_review": {
+    "checked": "2026-12-16",
+    "added_site": "us-dc-rocor-georgetown-copley-crypt-orthodox-worship",
+    "authority": "ru-eastern-america-rocor",
+    "authority_sources": [
+      "https://campusministry.georgetown.edu/faith-traditions/orthodox/",
+      "https://campusministry.georgetown.edu/copley_crypt/",
+      "https://www.eadiocese.org/contact/793/archpriest-david-pratt/"
+    ],
+    "district": "goarch-direct-archdiocesan-district",
+    "district_sources": [
+      "https://www.ny.goarch.org/parish/parishes",
+      "https://www.ny.goarch.org/about/contact",
+      "https://www.goarch.org/administration/chancellor"
+    ]
   }
 }

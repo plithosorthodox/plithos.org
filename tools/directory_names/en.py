@@ -5938,3 +5938,9 @@ SEATS.update({'Qax İngiloy': 'Qax İngiloy',
  'Əlibəyli': 'Əlibəyli',
  'Meşəbaş': 'Meşəbaş',
  'İngiloy Kötüklü': 'İngiloy Kötüklü'})
+
+NAMES.update({'goarch-direct-archdiocesan-district': 'Direct Archdiocesan District of the Greek Orthodox '
+                                        'Archdiocese of America',
+ 'us-ma-goarch-brookline-holy-cross-chapel': 'Holy Cross Chapel',
+ 'us-ny-goarch-garrison-saint-basil-chapel': 'Saint Basil Chapel'})
+SEATS.update({'New York': 'New York', 'Brookline': 'Brookline', 'Garrison': 'Garrison'})

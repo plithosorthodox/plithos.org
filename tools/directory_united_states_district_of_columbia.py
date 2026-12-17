@@ -26,16 +26,16 @@ CANDIDATE_LEDGER = (
 )
 CHECKED = "2026-11-28"
 GOARCH_REVIEW_DATE = "2026-12-16"
-EXPECTED_TOTAL = 7
+EXPECTED_TOTAL = 8
 EXPECTED_COUNTS = {
     "oca-bulgarian": 1,
     "oca-washington": 1,
     "goarch": 2,
     "antiochian-na": 1,
-    "ru-eastern-america-rocor": 1,
+    "ru-eastern-america-rocor": 2,
     "ge-north-america": 1,
 }
-EXPECTED_RANK_COUNTS = {"Church": 3, "Cathedral": 3, "Chapel": 1}
+EXPECTED_RANK_COUNTS = {"Church": 3, "Cathedral": 3, "Chapel": 1, "Worship Site": 1}
 FORBIDDEN_PUNCTUATION = "\u2013\u2014\u2018\u2019\u201c\u201d"
 
 
@@ -214,6 +214,28 @@ ROWS.extend([{'id': 'us-dc-goa-saint-sophia-cathedral-chapel',
   'local': 'Chapel at Saint Sophia Greek Orthodox Cathedral',
   'dedication': 'Saint Sophia Cathedral Chapel'}])
 
+
+ROWS.append({'id': 'us-dc-rocor-georgetown-copley-crypt-orthodox-worship',
+ 'parent': 'ru-eastern-america-rocor',
+ 'kind': 'parish',
+ 'rank': 'Worship Site',
+ 'name': "Orthodox Worship at Georgetown University's Copley Crypt Chapel",
+ 'seat': 'Washington',
+ 'country': 'US',
+ 'address': ['Copley Hall, Hilltop Campus, Georgetown University',
+             '3700 O Street NW, Washington, DC 20057'],
+ 'sources': ['https://campusministry.georgetown.edu/faith-traditions/orthodox/',
+             'https://campusministry.georgetown.edu/copley_crypt/',
+             'https://www.eadiocese.org/contact/793/archpriest-david-pratt/'],
+ 'site': 'https://campusministry.georgetown.edu/faith-traditions/orthodox/',
+ 'checked': '2026-12-16',
+ 'phones': ['202-687-4300'],
+ 'emails': ['orthodoxlife@georgetown.edu'],
+ 'contact_sources': ['https://campusministry.georgetown.edu/faith-traditions/orthodox/',
+                     'https://campusministry.georgetown.edu/copley_crypt/'],
+ 'contact_checked': '2026-12-16',
+ 'local': "Orthodox Worship at Georgetown University's Copley Crypt Chapel",
+ 'dedication': 'Georgetown University Copley Crypt Chapel'})
 
 ENGLISH_NAMES = {row["id"]: row["name"] for row in ROWS}
 ENGLISH_SEATS = {"Washington": "Washington"}

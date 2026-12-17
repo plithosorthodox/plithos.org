@@ -528,6 +528,66 @@ JAPAN_OCU_ROW = {'id': 'jp-ocu-tokyo-st-jude',
  'emails': ['mission@stjude.jp'],
  'checked': '2026-12-16'}
 
+GOARCH_INSTITUTION_ROWS = [{'id': 'goarch-direct-archdiocesan-district',
+  'parent': 'goarch',
+  'kind': 'diocese',
+  'rank': 'Archdiocesan District',
+  'name': 'Direct Archdiocesan District of the Greek Orthodox Archdiocese of America',
+  'seat': 'New York',
+  'country': 'US',
+  'address': ['8 East 79th Street, New York, NY 10075'],
+  'site': 'https://www.ny.goarch.org/',
+  'sources': ['https://www.ny.goarch.org/parish/parishes',
+              'https://www.ny.goarch.org/about/contact',
+              'https://www.goarch.org/administration/chancellor'],
+  'checked': '2026-12-16',
+  'phones': ['212-570-3583'],
+  'emails': ['chancellor@goarch.org'],
+  'contact_sources': ['https://www.ny.goarch.org/about/contact',
+                      'https://www.goarch.org/administration/chancellor',
+                      'https://www.ny.goarch.org/about/chancellor/chancellor-office'],
+  'contact_checked': '2026-12-16',
+  'local': 'Direct Archdiocesan District of the Greek Orthodox Archdiocese of America'},
+ {'id': 'us-ma-goarch-brookline-holy-cross-chapel',
+  'parent': 'goarch',
+  'kind': 'parish',
+  'rank': 'Chapel',
+  'name': 'Holy Cross Chapel',
+  'local': 'Holy Cross Chapel',
+  'dedication': 'Holy Cross',
+  'seat': 'Brookline',
+  'country': 'US',
+  'address': ['50 Goddard Avenue', 'Brookline, MA 02445'],
+  'site': 'https://www.hchc.edu/chapel/',
+  'emails': ['chaplain@hchc.edu'],
+  'contact_sources': ['https://www.hchc.edu/commencement/'],
+  'contact_checked': '2026-12-16',
+  'sources': ['https://www.hchc.edu/chapel/',
+              'https://www.hchc.edu/wp-content/uploads/2024/08/Part-1-The-Academic-Guide-2024-2025.pdf#page=15',
+              'https://charter.goarch.org/current'],
+  'checked': '2026-12-16'},
+ {'id': 'us-ny-goarch-garrison-saint-basil-chapel',
+  'parent': 'goarch',
+  'kind': 'parish',
+  'rank': 'Chapel',
+  'name': 'Saint Basil Chapel',
+  'local': 'Saint Basil Chapel',
+  'dedication': 'Saint Basil',
+  'seat': 'Garrison',
+  'country': 'US',
+  'address': ['79 Saint Basil Road', 'Garrison, NY 10524'],
+  'site': 'https://sbagoa.org/chapel-schedule/',
+  'emails': ['ekklesia@sbagoa.org'],
+  'contact_sources': ['https://sbagoa.org/chapel-schedule/'],
+  'contact_checked': '2026-12-16',
+  'sources': ['https://sbagoa.org/chapel-schedule/',
+              'https://sbagoa.org/?page_id=25%2F',
+              'https://www.goarch.org/-/saint-basil-academy-board-of-trustees-installed'],
+  'checked': '2026-12-16'}]
+
+DIRECT_ARCHDIOCESAN_CATHEDRALS = ['us-dc-goa-saint-sophia-cathedral', 'us-ny-goarch-new-york-holy-trinity-cathedral']
+
+
 def build():
     payloads = {}
     countries = {}
@@ -687,6 +747,19 @@ def build():
                 raise ValueError("%s does not match its OCU branch" % row_id)
             row_ids.add(row_id)
             payload["rows"].append(row)
+    # Keep the national institution chapels with the Archdiocese and
+    # attach the two audited cathedrals to their current direct district.
+    goarch_rows = payloads["goarch"]["rows"]
+    goarch_by_id = {row["id"]: row for row in goarch_rows}
+    for row_id in DIRECT_ARCHDIOCESAN_CATHEDRALS:
+        goarch_by_id[row_id]["parent"] = GOARCH_INSTITUTION_ROWS[0]["id"]
+    for source in GOARCH_INSTITUTION_ROWS:
+        row_id = source["id"]
+        if row_id in row_ids or source["parent"] != "goarch" or source["country"] != "US":
+            raise ValueError("invalid GOARCH institution: %s" % row_id)
+        row_ids.add(row_id)
+    goarch_rows[:0] = [dict(row, cite=list(row["sources"])) for row in GOARCH_INSTITUTION_ROWS]
+
     # Apply the European eparchy's cross-border deanery assignments after
     # assembling the national parish lists.
     europe = payloads["mk-europe"]["rows"]
@@ -729,9 +802,9 @@ def build():
         else:
             payload["countries"] = scope
     row_count = sum(len(p["rows"]) for p in payloads.values())
-    if len(payloads) != 529 or row_count != 41713:
+    if len(payloads) != 529 or row_count != 41719:
         raise ValueError(
-            "combined country branches must publish 529 parents and 41713 "
+            "combined country branches must publish 529 parents and 41719 "
             "rows, got %d parents and %d rows" %
             (len(payloads), row_count))
     return dict(sorted(payloads.items()))

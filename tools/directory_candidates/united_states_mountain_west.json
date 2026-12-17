@@ -11,16 +11,16 @@
   "published_summary": {
     "oca-west": 12,
     "oca-romanian": 3,
-    "ep-denver": 19,
+    "ep-denver": 20,
     "antiochian-na": 12,
     "ru-western-america-rocor": 3,
     "serbian-western": 2,
     "ep-palestinian-jordanian-vicariate": 1,
-    "worship_bodies": 53,
+    "worship_bodies": 54,
     "uoc-usa": 1
   },
   "state_summary": {
-    "CO": 36,
+    "CO": 37,
     "UT": 11,
     "WY": 6
   },
@@ -31,11 +31,12 @@
     "Monastery": 2,
     "Parish": 2,
     "Chapel": 2,
-    "Community": 1
+    "Community": 1,
+    "Retreat Center": 1
   },
   "contact_summary": {
     "with_body_site": 44,
-    "with_email": 44,
+    "with_email": 46,
     "with_phone": 51,
     "with_any_contact": 51
   },
@@ -93,9 +94,9 @@
     },
     {
       "parent": "ep-denver",
-      "current_count": 19,
-      "published_count": 19,
-      "result": "Nineteen worship bodies across Colorado, Utah and Wyoming, including the Denver Metropolis Center Chapel.",
+      "current_count": 20,
+      "published_count": 20,
+      "result": "Twenty worship bodies across Colorado, Utah and Wyoming, including the Denver Metropolis Center Chapel and Mount Tabor Camp and Retreat Center.",
       "sources": [
         "https://www.denver.goarch.org/about/parishes"
       ],
@@ -584,6 +585,57 @@
     "colorado_roster_matches": 9,
     "updated": [
       "us-co-goarch-boulder-peter-paul",
+      "us-co-goarch-pueblo-john-baptist"
+    ]
+  },
+  "current_moralis_institutional_review": {
+    "checked": "2026-12-16",
+    "mount_tabor": {
+      "checked": "2026-12-16",
+      "parent": "ep-denver",
+      "verified": {
+        "id": "us-co-goarch-black-hawk-mount-tabor-retreat-center",
+        "name": "Mount Tabor Camp and Retreat Center",
+        "seat": "Black Hawk",
+        "address": [
+          "3840 Highway 46",
+          "Black Hawk, CO 80422"
+        ],
+        "country": "US",
+        "sources": [
+          "https://myemail.constantcontact.com/Weekly-Newsletter-and-Sunday-Bulletin.html?aid=Wn6duYJhVHo&soid=1141960318107",
+          "https://static1.squarespace.com/static/60e1e883b9ecde76908f0e10/t/64b991bcb19f163932092915/1689883069593/Bulletin%2BJuly%2B23.pdf#page=2",
+          "https://www.denver.goarch.org/-/2026-men-s-retreat"
+        ],
+        "checked": "2026-12-16",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Retreat Center",
+        "local": "Mount Tabor Camp and Retreat Center",
+        "dedication": "Mount Tabor",
+        "services": [
+          "Orthodox retreat programs and services by schedule"
+        ]
+      },
+      "authority_sources": [
+        "https://www.denver.goarch.org/-/2026-men-s-retreat",
+        "https://www.denver.goarch.org/metropolis/council",
+        "https://www.denver.goarch.org/met/-/asset_publisher/MlV2gfKYVjIO/content/it-is-official-metropolis-of-denver-camp-retreat-center",
+        "https://gilpinpublicdata.s3.us-west-1.amazonaws.com/BoCC/2022-Meeting-Minutes/08-16-2022_BoCC_Meeting_Minutes.pdf#page=2"
+      ],
+      "links_to_subject": [
+        "Current diocesan institution, incumbent Metropolitan publicly leads fundraising and announced both current name and chapel plans in 2025.",
+        "2026 Men's Retreat announced by his Metropolis at this facility, own event presenter not confirmed."
+      ],
+      "prove": "St Catherine July 23 2023 parish bulletin gives exact site and invites parishioners to Vespers there. 2026 diocesan announcement and Craig parish bulletin match each other on dated use and name. Fourth fully independent government record from Gilpin County grants site to Orthodox Metropolis for camp, retreat and church ministry uses.",
+      "resolution_needed": "Directory has precedent for canonically listed chapels at camps, e.g. OCA Saint Vladimir Ohio, rather than an independent 'Retreat Center' kind. If listing the active institutional venue under user-specific Moralis scope, retain Retreat Center descriptor and avoid presenting it as parish. Chapel Prophet Isaiah named and rehabilitation planned, but current liturgical use of that specific structure unverified.",
+      "contact": "Official Council roster assigns Father Evan Armatas the center. Direct camp facilities general contact and independent site not found. Metropolis public office is an umbrella contact, not specific to the venue."
+    },
+    "corrected_visitor_address": "us-co-goarch-colorado-springs-archangel-michael",
+    "public_contact": "us-co-goarch-grand-junction-nicholas",
+    "additional_public_contacts": [
+      "us-co-goarch-greenwood-village-catherine",
+      "us-co-goarch-loveland-spyridon",
       "us-co-goarch-pueblo-john-baptist"
     ]
   }

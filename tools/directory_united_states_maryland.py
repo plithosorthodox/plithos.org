@@ -32,12 +32,12 @@ PENNSYLVANIA_DATA = (
 WEST_VIRGINIA_MODULE = ROOT / "tools" / "directory_united_states.py"
 CHECKED = "2026-11-28"
 GOARCH_REVIEW_DATE = "2026-12-16"
-EXPECTED_TOTAL = 39
+EXPECTED_TOTAL = 40
 
 EXPECTED_COUNTS = {
     "oca-washington": 6,
     "oca-romanian": 1,
-    "ep-new-jersey": 13,
+    "ep-new-jersey": 14,
     "antiochian-na": 7,
     "serbian-eastern": 1,
     "ru-eastern-america-rocor": 3,
@@ -53,6 +53,7 @@ EXPECTED_RANK_COUNTS = {
     "Mission": 3,
     "Chapel": 3,
     "Cemetery Chapel": 1,
+    "Worship Site": 1,
 }
 
 REQUIRED_AUDIT_PARENTS = {

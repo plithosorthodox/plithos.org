@@ -1,0 +1,409 @@
+{
+  "checked": "2026-12-16",
+  "scope": "Named public ecclesiastical and institutional links to Metropolitan Constantine of Denver. Regional contact and parish coverage audits remain in their state ledgers.",
+  "primary_connections": {
+    "checked": "2026-12-16",
+    "basis": "7170200b",
+    "subject": "Greek Orthodox Metropolitan Constantine of Denver (Moralis)",
+    "sites": [
+      {
+        "id": "us-md-goa-baltimore-annunciation",
+        "venue": "Greek Orthodox Cathedral of the Annunciation",
+        "place": "Baltimore, Maryland",
+        "relation": "Baptized and raised here. Acolyte, then clergy; ordained to priesthood in 1996 at this cathedral, served as assistant priest and its dean. Founded the Cathedral's senior center.",
+        "sources": [
+          "https://annunciationbaltimore.org/our-story",
+          "https://www.denver.goarch.org/his-eminence-metropolitan-constantine",
+          "https://www.stjohngoc-pueblo.org/his-eminence-metropolitan-constantine-of-denver.html"
+        ],
+        "status": "existing"
+      },
+      {
+        "id": "us-co-goarch-denver-assumption-cathedral",
+        "venue": "Assumption Greek Orthodox Cathedral",
+        "place": "Denver, Colorado",
+        "relation": "Enthroned as Metropolitan here June 22, 2024; first Divine Liturgy at the Cathedral.",
+        "sources": [
+          "https://holyarchangels.com/our_metropolitan",
+          "https://ocl.org/constantine-new-metropolitan-of-denver-talks-to-tnh-on-the-start-of-his-ministry/",
+          "https://www.assumptioncathedral.org/"
+        ],
+        "status": "existing"
+      },
+      {
+        "id": "ep-denver",
+        "venue": "Greek Orthodox Metropolis of Denver",
+        "place": "4550 East Alameda Avenue, Denver, Colorado",
+        "relation": "Current metropolitan of this diocesan authority, institutionally distinct from Cathedral at 4610 E Alameda. Chancery and public office role email.",
+        "sources": [
+          "https://www.denver.goarch.org/about/metropolis",
+          "https://www.denver.goarch.org/metropolis-staff",
+          "https://www.denver.goarch.org/clergy-directory"
+        ],
+        "status": "existing; confirmed additional public role email"
+      },
+      {
+        "id": "us-co-goarch-greenwood-village-catherine",
+        "venue": "Saint Catherine Greek Orthodox Church",
+        "place": "Greenwood Village, Colorado",
+        "relation": "Hosted 2025 Clergy-Laity Assembly that he addressed. Parish bulletin announced Alexios Demos diaconal ordination here on November 16, 2024; current archdeacon status confirms subsequent ministry but assembly is clearer direct evidence for site.",
+        "sources": [
+          "https://www.goarch.org/-/metropolitan-constantine-of-denver-message-to-the-clergy-laity-assembly-june-16-2025",
+          "https://static1.squarespace.com/static/60e1e883b9ecde76908f0e10/t/672d3e865d378c70a4231b8d/1731018377604/Bulletin%2BNovember%2B10.pdf#page=3",
+          "https://www.denver.goarch.org/metropolis-staff"
+        ],
+        "status": "existing"
+      },
+      {
+        "id": "us-co-goarch-loveland-spyridon",
+        "venue": "Saint Spyridon Greek Orthodox Church",
+        "place": "Loveland, Colorado",
+        "relation": "Received Fr Benedict Andersen into the Orthodox Church here July 12-13, 2025; Fr Benedict became a presbyter of GOARCH.",
+        "sources": [
+          "https://holyapostles.online/common/post.php?EID=1684",
+          "https://www.denver.goarch.org/about/parishes"
+        ],
+        "status": "existing"
+      },
+      {
+        "id": "us-ny-goarch-new-york-holy-trinity-cathedral",
+        "venue": "Holy Trinity Greek Orthodox Archdiocesan Cathedral",
+        "place": "New York City, New York",
+        "relation": "Episcopal ordination as Bishop of Sassima on October 15, 2022.",
+        "sources": [
+          "https://www.goarch.org/-/10-15-2022-address-archbishop-elpidophoros-ordination-of-his-grace-bishop-elect-constantine-of-sassima",
+          "https://www.denver.goarch.org/his-eminence-metropolitan-constantine"
+        ],
+        "status": "existing"
+      },
+      {
+        "id": "us-ma-goarch-brookline-holy-cross-chapel",
+        "venue": "Holy Cross Chapel",
+        "place": "Brookline, Massachusetts",
+        "relation": "Hellenic College undergraduate, Holy Cross theological graduate (1994) and trustee. Presided over Vespers and served a graveside trisagion behind the chapel on his 2024 return.",
+        "sources": [
+          "https://prod.goarch.org/web/greek-orthodox-archdiocese-of-america/-/hellenic-college-holy-cross-welcomes-metropolitan-constantine-of-denver",
+          "https://www.denver.goarch.org/his-eminence-metropolitan-constantine",
+          "https://www.stjohngoc-pueblo.org/his-eminence-metropolitan-constantine-of-denver.html"
+        ],
+        "status": "ready; campus chapel distinct canonical body from Bulgarian Saint Petka congregation that uses a Greek Orthodox chapel on Goddard Avenue"
+      },
+      {
+        "id": "us-ny-goarch-garrison-saint-basil-chapel",
+        "venue": "Saint Basil Chapel at Saint Basil Academy",
+        "place": "Garrison, New York",
+        "relation": "Former academy trustee. Academy has an independently attested first-party regular chapel schedule, open to neighbors; current board report is not evidence Moralis is still a trustee.",
+        "sources": [
+          "https://www.stjohngoc-pueblo.org/his-eminence-metropolitan-constantine-of-denver.html",
+          "https://sbagoa.org/chapel-schedule/",
+          "https://www.goarch.org/-/saint-basil-academy-board-of-trustees-installed"
+        ],
+        "status": "ready"
+      },
+      {
+        "id": "ep-new-jersey",
+        "venue": "Greek Orthodox Metropolis of New Jersey",
+        "place": "215 East Grove Street, Westfield, New Jersey",
+        "relation": "Former chancellor of the Metropolis. Official biography and appointment are institutions and do not independently establish day-to-day physical office use.",
+        "sources": [
+          "https://www.denver.goarch.org/his-eminence-metropolitan-constantine",
+          "https://www.diakonima.gr/pdf.php?id=517026#page=3",
+          "https://nj.goarch.org/"
+        ],
+        "status": "existing"
+      }
+    ],
+    "ministry_or_candidate": [
+      {
+        "venue": "Camp Good Shepherd Chesapeake",
+        "place": "Camp Wo-Me-To, 1200 Knopp Rd, Jarrettsville, Maryland",
+        "relation": "Directed named Orthodox annual camp program. Source from period of his pastorate identifies the same host and 2026 camp flyer confirms exact site.",
+        "sources": [
+          "https://www.denver.goarch.org/his-eminence-metropolitan-constantine",
+          "https://www.stdemetriosmd.org/assets/files/PDFs/Spirit/Summer%202018.pdf#page=7",
+          "https://dvyouth.org/wp-content/uploads/2026/03/2026_SnS-Ad-Book.pdf#page=40",
+          "https://bcmd.org/boys-girls-camp-generations-of-faith-fun-and-lifelong-memories/"
+        ],
+        "status": "Leased Baptist host; no distinct permanent Orthodox worship site confirmed"
+      },
+      {
+        "venue": "Brotherhood of Saint George",
+        "place": "Denver metropolitan area, Colorado",
+        "relation": "Brotherhood founded or established with blessing by Metropolitan Constantine per first-hand published monastic account. Archimandrite Christodoulos Papadeas appears in official clergy directory.",
+        "sources": [
+          "https://www.denver.goarch.org/clergy-directory",
+          "https://www.youtube.com/watch?v=v70YqlDTyvA"
+        ],
+        "status": "Hold for public institutional location/official monastery roster"
+      },
+      {
+        "venue": "Mount Tabor Camp and Retreat Center",
+        "place": "Colorado",
+        "relation": "Named project and planning publicly led by Metropolitan Constantine. 2025 official address announced existing small hilltop chapel to be rehabilitated and named for Prophet Isaiah. Existing organizational itineraries still give Camp Como to campers.",
+        "sources": [
+          "https://www.goarch.org/-/metropolitan-constantine-of-denver-message-to-the-clergy-laity-assembly-june-16-2025",
+          "https://youth.denver.goarch.org/retreat-center",
+          "https://www.denver.goarch.org/ministries/camp/transportation"
+        ],
+        "status": "Hold until site and recurring worship verified."
+      },
+      {
+        "venue": "Baltimore City Police chaplaincy",
+        "place": "Baltimore, Maryland",
+        "relation": "Past official chaplaincy evidence; not a canonical church or an established Orthodox worship site.",
+        "sources": [],
+        "status": "Audit only"
+      }
+    ],
+    "source_conflicts": [
+      "Official modern biography and Cathedral historical account support 1996 ordinations. A May 2024 communiqué says 1994; avoid this outlier. Biographies give different dean/minister tenures; use date anchors for assistant and Dean rather than combining the periods."
+    ]
+  },
+  "pastoral_connections": {
+    "checked": "2026-12-16",
+    "additions": [
+      {
+        "id": "us-md-goa-baltimore-st-nicholas",
+        "relation": "As Father Dean Moralis, guest speaker at the parish Philoptochos November 5, 2018 opioid response event, documented in the December recap.",
+        "sources": [
+          "https://www.stnicholasmd.org/download/newsletter/KOINONIA/12-KOINONIA_2018.pdf#page=14"
+        ],
+        "status": "existing"
+      },
+      {
+        "id": "us-ny-goarch-garrison-saint-basil-chapel",
+        "relation": "In addition to serving on the board, actually celebrated Divine Liturgy at the Academy December 17, 2016.",
+        "sources": [
+          "https://www.goarch.org/-/saint-basil-academy-receives-two-generous-christmas-gifts",
+          "https://s3.amazonaws.com/orthodoxobserver/2017/2017-01-observer.pdf#page=8"
+        ],
+        "status": "ready packet chapel"
+      },
+      {
+        "id": "us-co-goarch-greenwood-village-catherine",
+        "relation": "Ordained Deacon Dino Bardossas on the feast of Saint Catherine in November 2022, his first diaconal ordination. Confirmed by parish clergy biography. Also addressed 2025 Clergy-Laity Assembly onsite. The official Metropolis religious education page confirms Metropolitan Constantine also ordained Deacon Alexios Demos in November 2024. The contemporaneous parish announcement gives exact November 16 date and venue.",
+        "sources": [
+          "https://www.stcatherinechurch.org/bio-dn-dino",
+          "https://www.goarch.org/-/metropolitan-constantine-of-denver-message-to-the-clergy-laity-assembly-june-16-2025",
+          "https://prod.goarch.org/web/metropolis-of-denver/ministries/religioused",
+          "https://static1.squarespace.com/static/60e1e883b9ecde76908f0e10/t/672d3e865d378c70a4231b8d/1731018377604/Bulletin%2BNovember%2B10.pdf#page=1"
+        ],
+        "status": "existing"
+      },
+      {
+        "id": "us-co-goarch-craig-john-baptist",
+        "relation": "Contemporaneous July 5, 2026 newsletter welcomes Metropolitan Constantine to preside Hierarchical Divine Liturgy. Same published priest role contact and address as existing.",
+        "sources": [
+          "https://myemail.constantcontact.com/Weekly-Newsletter-and-Sunday-Bulletin.html?aid=dyelfBYz_dU&soid=1141960318107"
+        ],
+        "status": "existing"
+      },
+      {
+        "id": "us-co-goarch-colorado-springs-archangel-michael",
+        "relation": "Official schedule announced he would preside Holy Friday Lamentations at parish in 2024 as Bishop Constantine. Announced Hierarchical Divine Liturgy visit Nov 9, 2025 and Holy Friday 2026 as Metropolitan. Parish and eparchy agree on current 2215 Paseo Rd.; 4925 List Dr. is a separate future construction site.",
+        "sources": [
+          "https://www.amgoc.org/assets/files/weekly-bulletins/2024/2024-holy-week-and-pascha-schedule.pdf#page=2",
+          "https://www.amgoc.org/news/weekly/2025/october-5th-2025-weekly-bulletin#page=1",
+          "https://www.amgoc.org/assets/files/weekly-bulletins/2026/2026-01-25.pdf#page=1",
+          "https://www.amgoc.org/",
+          "https://www.denver.goarch.org/colorado-parishes"
+        ],
+        "status": "existing, public address corrected in ready packet; scheduled ties"
+      },
+      {
+        "id": "us-co-goarch-pueblo-john-baptist",
+        "relation": "December 2026 parish newsletter announces Metropolitan's January 3, 2027 pastoral visit and Hierarchical Divine Liturgy for parish feast. Current exact visitor ZIP 81004, unlike PO box ZIP 81005.",
+        "sources": [
+          "https://www.stjohngoc-pueblo.org/contactus.html",
+          "https://www.stjohngoc-pueblo.org/themessenger.html"
+        ],
+        "status": "existing, address ZIP corrected in ready packet; future invitation"
+      },
+      {
+        "id": "us-co-goarch-boulder-peter-paul",
+        "relation": "As Bishop Constantine of Sassima, attended Vespers and Divine Liturgy September 23-24, 2023 during the parish 50th anniversary and elevated Fr Gabriel McHugh to Oikonomos. Fr Gabriel now serves on the current Metropolis council.",
+        "sources": [
+          "https://www.stspeterandpaulboulder.org/",
+          "https://www.stspeterandpaulboulder.org/clergy",
+          "https://www.denver.goarch.org/metropolis/council",
+          "https://www.denver.goarch.org/home/-/asset_publisher/JARBhtlbgkib/content/axios-to-fr.-gabriel-mchugh-and-50-years-anniversary-for-boulder-co"
+        ],
+        "status": "existing, public priest role email ready"
+      },
+      {
+        "id": "us-co-goarch-grand-junction-nicholas",
+        "relation": "Current parish clergy page identifies Metropolitan Constantine as hierarch but no confirmed public event details in this pass.",
+        "sources": [
+          "https://www.saintnicholasgj.org/about/clergy"
+        ],
+        "status": "existing"
+      },
+      {
+        "id": "us-co-goarch-hot-sulphur-springs-prophet-elias",
+        "relation": "Official Metropolis identifies chapel of Denver Assumption Cathedral, served by Cathedral clergy. First-party Cathedral newsletter confirms onsite 2025 patronal celebration. No identified onsite connection beyond role.",
+        "sources": [
+          "https://www.denver.goarch.org/colorado-parishes",
+          "https://www.assumptioncathedral.org/events/prophet-elias-feast-day-panayiri-celebration"
+        ],
+        "status": "existing. Direct chapel communications not listed; Cathedral administration is applicable."
+      },
+      {
+        "id": "us-ok-goarch-tulsa-holy-trinity",
+        "relation": "Attended clergy retreat here in February 2024 as Bishop of Sassima and Chancellor of Denver; parish bulletin publishes dated event and photograph.",
+        "sources": [
+          "https://bulletinbuilder.org/stmarysanangelo/current/20240303"
+        ],
+        "status": "existing"
+      },
+      {
+        "id": "us-tx-goarch-houston-basil",
+        "relation": "Scheduled to co-preside funeral in January 2022 while assigned in Baltimore; also both this parish and the Annunciation Cathedral named by him in 2025 as collaborative camp campaign, without assuming any particular private fundraiser site.",
+        "sources": [
+          "https://www.dignitymemorial.com/obituaries/houston-tx/johnny-fedigan-10523921",
+          "https://www.goarch.org/-/metropolitan-constantine-of-denver-message-to-the-clergy-laity-assembly-june-16-2025"
+        ],
+        "status": "existing; public institutional venues only"
+      },
+      {
+        "id": "ep-new-jersey",
+        "relation": "2021 official Yearbook confirms Chancellor and simultaneous assignment to Annunciation Cathedral; 2001 Yearbook specifically appoints him as Youth Commissioner for Maryland/Chesapeake Valley.",
+        "sources": [
+          "https://goa-yearbook.s3.amazonaws.com/2021-directory.pdf#page=151",
+          "https://s3.amazonaws.com/goa-yearbook/2001-yearbook.pdf#page=78"
+        ],
+        "status": "existing"
+      }
+    ],
+    "held": [
+      {
+        "venue": "Saint Mary Antiochian Orthodox Church, Hunt Valley, Maryland",
+        "note": "2015 Annunciation newsletter promoted ecumenical in-jurisdiction retreat at Saint Mary; talk presenter named elsewhere and adjacent Moralis article cannot independently attest he was onsite.",
+        "source": "https://abcdocz.com/doc/1246982/march-2015-parish-newsletter---greek-orthodox-cathedral-o..."
+      },
+      {
+        "venue": "Camp Emmanuel in Fairplay, Colorado",
+        "note": "2025 Metropolis Beacon names him as participant at Camp Como region Fairplay. Strong pastoral event/program tie, existing outside-host camp use only.",
+        "source": "https://www.assumptionpocatello.net/_files/ugd/d1a4d7_12388798e7ad496fa9c8488c0df4085c.pdf#page=12"
+      }
+    ]
+  },
+  "mount_tabor": {
+    "checked": "2026-12-16",
+    "parent": "ep-denver",
+    "verified": {
+      "id": "us-co-goarch-black-hawk-mount-tabor-retreat-center",
+      "name": "Mount Tabor Camp and Retreat Center",
+      "seat": "Black Hawk",
+      "address": [
+        "3840 Highway 46",
+        "Black Hawk, CO 80422"
+      ],
+      "country": "US",
+      "sources": [
+        "https://myemail.constantcontact.com/Weekly-Newsletter-and-Sunday-Bulletin.html?aid=Wn6duYJhVHo&soid=1141960318107",
+        "https://static1.squarespace.com/static/60e1e883b9ecde76908f0e10/t/64b991bcb19f163932092915/1689883069593/Bulletin%2BJuly%2B23.pdf#page=2",
+        "https://www.denver.goarch.org/-/2026-men-s-retreat"
+      ],
+      "checked": "2026-12-16",
+      "parent": "ep-denver",
+      "kind": "parish",
+      "rank": "Retreat Center",
+      "local": "Mount Tabor Camp and Retreat Center",
+      "dedication": "Mount Tabor",
+      "services": [
+        "Orthodox retreat programs and services by schedule"
+      ]
+    },
+    "authority_sources": [
+      "https://www.denver.goarch.org/-/2026-men-s-retreat",
+      "https://www.denver.goarch.org/metropolis/council",
+      "https://www.denver.goarch.org/met/-/asset_publisher/MlV2gfKYVjIO/content/it-is-official-metropolis-of-denver-camp-retreat-center",
+      "https://gilpinpublicdata.s3.us-west-1.amazonaws.com/BoCC/2022-Meeting-Minutes/08-16-2022_BoCC_Meeting_Minutes.pdf#page=2"
+    ],
+    "links_to_subject": [
+      "Current diocesan institution, incumbent Metropolitan publicly leads fundraising and announced both current name and chapel plans in 2025.",
+      "2026 Men's Retreat announced by his Metropolis at this facility, own event presenter not confirmed."
+    ],
+    "prove": "St Catherine July 23 2023 parish bulletin gives exact site and invites parishioners to Vespers there. 2026 diocesan announcement and Craig parish bulletin match each other on dated use and name. Fourth fully independent government record from Gilpin County grants site to Orthodox Metropolis for camp, retreat and church ministry uses.",
+    "resolution_needed": "Directory has precedent for canonically listed chapels at camps, e.g. OCA Saint Vladimir Ohio, rather than an independent 'Retreat Center' kind. If listing the active institutional venue under user-specific Moralis scope, retain Retreat Center descriptor and avoid presenting it as parish. Chapel Prophet Isaiah named and rehabilitation planned, but current liturgical use of that specific structure unverified.",
+    "contact": "Official Council roster assigns Father Evan Armatas the center. Direct camp facilities general contact and independent site not found. Metropolis public office is an umbrella contact, not specific to the venue."
+  },
+  "direct_archdiocesan_cathedrals": [
+    "us-dc-goa-saint-sophia-cathedral",
+    "us-ny-goarch-new-york-holy-trinity-cathedral"
+  ],
+  "decisions": [
+    "The Denver Cathedral, chancery and worship chapel are separately established sites or offices. The Ukrainian mission shares the chapel with permission and remains a distinct canonical listing.",
+    "Mount Tabor is listed as the operating diocesan retreat institution. The planned or rehabilitated Prophet Isaiah chapel does not have separate current evidence of liturgical use.",
+    "Camp Good Shepherd Chesapeake is a program whose historic host is not an Orthodox building. Its association is recorded without publishing a separate Orthodox church at the host address.",
+    "The former titular see of Sassima is an ecclesiastical title and does not establish a current public parish in Turkey."
+  ],
+  "denver_metropolis_roster": {
+    "reviewed": "2026-12-16",
+    "source_head": "7170200b",
+    "scope": "All Denver Metropolis states in first-party national roster plus contemporary local sources",
+    "coverage": {
+      "prior_metropolis_rows": 55,
+      "archdiocese_national_query_rows": 52,
+      "matched_existing_rows": 51,
+      "listed_but_closed": 1,
+      "published_absent_from_national_query": [
+        "Greek Orthodox Community of Billings",
+        "Holy Trinity Chapel, Ruston",
+        "Holy Archangels Monastery",
+        "Holy Monastery of St. Paraskevi"
+      ],
+      "new_ready_from_first_two_packets": [
+        "St. Stephen Orthodox Mission, Stephenville",
+        "Metropolis Center Chapel, Glendale"
+      ],
+      "separate_non_metro_colorado_mission": "SS. Cosmas and Damian Orthodox Community of Denver, Ukrainian Orthodox Church of the USA",
+      "north_dakota": "Within the archdiocesan boundaries, with no GOARCH body listed by the Metropolis. Existing canonical parishes of other jurisdictions are separate."
+    },
+    "sources": [
+      "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=217&parish=&searchType=parish&state=-1",
+      "https://www.denver.goarch.org/about/parishes",
+      "https://www.denver.goarch.org/parish-directory",
+      "https://ec-patr.org/entities/iera-mitropoli-ntenver/",
+      "https://www.denver.goarch.org/clergy-directory"
+    ],
+    "holds": [
+      {
+        "body": "Saint George Chapel, Worland, Wyoming",
+        "reason": "Patriarchate and legacy Metropolis list 12th and Robertson; Assembly directory agrees. Modern Metropolis directory omits it and no current celebration surfaced. Do not copy the ZIP typo 82041 appearing in old lists. This is the third formal chapel counted by legacy reports.",
+        "sources": [
+          "https://ec-patr.org/entities/iera-mitropoli-ntenver/",
+          "https://www.denver.goarch.org/wyoming-parishes",
+          "https://www.denver.goarch.org/about/parishes"
+        ]
+      },
+      {
+        "body": "St. George, Port Arthur, Texas",
+        "reason": "Official GOARCH national roster still lists it but the local Metropolis explicitly marks it Closed.",
+        "sources": [
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=217&parish=&searchType=parish&state=-1",
+          "https://www.denver.goarch.org/texas-parishes"
+        ]
+      },
+      {
+        "body": "Nativity of Saint John the Baptist Monastery, Denver, Colorado",
+        "reason": "Historically listed at 2805 South Forest Street. Modern Metropolis reports exactly two monasteries, both in Texas. No contemporary congregation or schedule shows continuing worship at former location.",
+        "sources": [
+          "https://s3.amazonaws.com/goa-yearbook/2011-yearbook.pdf#page=209",
+          "https://www.denver.goarch.org/about/metropolis",
+          "https://www.denver.goarch.org/monastery-directory"
+        ]
+      },
+      {
+        "id": "us-ne-goarch-elkhorn-all-holy-spirit",
+        "reason": "Metropolis 2025 confirms Fr. Constantine (Dino) Sinos moved from Greenwood Village to Elkhorn June 1 2025. The former parish site listed frdino@allholyspirit.com; the old page now redirects to 404 after site migration. Current parish site has public form only and no fresh supported direct email. Previous patriarchal listed priest Alexander Lukashonok is stale.",
+        "sources": [
+          "https://www.denver.goarch.org/about/parishes",
+          "https://www.allholyspirit.church/contact-us",
+          "https://www.assumptionpocatello.net/_files/ugd/d1a4d7_12388798e7ad496fa9c8488c0df4085c.pdf#page=9"
+        ]
+      }
+    ],
+    "contact_delta": "Nine existing rows receive sources and roles in fourth packet. Omaha is cumulative with third packet. Amarillo's shared clergy email is official despite its Lubbock name. Galveston office email and priest mobile last explicitly printed in 2024 parish bulletin while current Metropolis directory still confirms the priest and direct email. Use two current St Basil clergy roles and explicit older institutional office contact; do not infer old clergy handles are active when current role differs."
+  }
+}

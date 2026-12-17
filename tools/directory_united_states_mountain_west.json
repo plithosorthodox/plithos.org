@@ -527,16 +527,18 @@
         ],
         "checked": "2026-11-28",
         "emails": [
-          "info@stcatherinechurch.org"
+          "info@stcatherinechurch.org",
+          "frtheodore@stcatherinechurch.org"
         ],
         "phones": [
           "303-773-3411"
         ],
         "contact_sources": [
           "https://www.stcatherinechurch.org/",
-          "https://www.denver.goarch.org/about/parishes"
+          "https://www.stcatherinechurch.org/bio-fr-theodore",
+          "https://www.denver.goarch.org/clergy-directory"
         ],
-        "contact_checked": "2026-11-28"
+        "contact_checked": "2026-12-16"
       },
       {
         "id": "us-co-goarch-denver-assumption-cathedral",
@@ -647,15 +649,18 @@
         "emails": [
           "info@saintspyridon.church",
           "bookstore@saintspyridon.church",
-          "dstieler@saintspyridon.church"
+          "dstieler@saintspyridon.church",
+          "frevan@saintspyridon.church"
         ],
         "phones": [
           "970-667-5778"
         ],
         "contact_sources": [
-          "https://www.saintspyridon.church/"
+          "https://www.saintspyridon.church/",
+          "https://www.saintspyridon.church/clergy-staff",
+          "https://www.denver.goarch.org/clergy-directory"
         ],
-        "contact_checked": "2026-11-28"
+        "contact_checked": "2026-12-16"
       },
       {
         "id": "us-co-goarch-colorado-springs-archangel-michael",
@@ -667,15 +672,17 @@
         "dedication": "Archangel Michael",
         "seat": "Colorado Springs",
         "address": [
-          "2215 Horizon Dr, Colorado Springs, CO 80907"
+          "2215 Paseo Rd.",
+          "Colorado Springs, CO 80907"
         ],
         "country": "US",
         "site": "https://www.amgoc.org/",
         "sources": [
           "https://www.denver.goarch.org/about/parishes",
-          "https://www.amgoc.org/"
+          "https://www.amgoc.org/",
+          "https://www.denver.goarch.org/colorado-parishes"
         ],
-        "checked": "2026-11-28",
+        "checked": "2026-12-16",
         "emails": [
           "info@amgoc.org"
         ],
@@ -711,10 +718,15 @@
           "719-621-4537"
         ],
         "contact_sources": [
-          "https://www.denver.goarch.org/about/parishes",
-          "https://www.stjohngoc-pueblo.org/"
+          "https://www.stjohngoc-pueblo.org/contactus.html",
+          "https://www.denver.goarch.org/clergy-directory",
+          "https://ec-patr.org/entities/iera-mitropoli-ntenver/"
         ],
-        "contact_checked": "2026-11-28"
+        "contact_checked": "2026-12-16",
+        "emails": [
+          "frstephen@stjohngoc-pueblo.org",
+          "info@stjohngoc-pueblo.org"
+        ]
       },
       {
         "id": "us-co-goarch-grand-junction-nicholas",
@@ -739,10 +751,14 @@
           "970-242-9590"
         ],
         "contact_sources": [
-          "https://www.denver.goarch.org/about/parishes",
-          "https://www.saintnicholasgj.org/"
+          "https://bulletinbuilder.org/saintnicholasgj/current/20240707",
+          "https://www.saintnicholasgj.org/about/clergy",
+          "https://www.saintnicholasgj.org/contact/us"
         ],
-        "contact_checked": "2026-11-28"
+        "contact_checked": "2026-12-16",
+        "emails": [
+          "frjeremytroy@gmail.com"
+        ]
       },
       {
         "id": "us-co-goarch-craig-john-baptist",
@@ -1091,6 +1107,30 @@
         ],
         "checked": "2026-12-16",
         "dedication": "Metropolis Center Chapel"
+      },
+      {
+        "id": "us-co-goarch-black-hawk-mount-tabor-retreat-center",
+        "name": "Mount Tabor Camp and Retreat Center",
+        "seat": "Black Hawk",
+        "address": [
+          "3840 Highway 46",
+          "Black Hawk, CO 80422"
+        ],
+        "country": "US",
+        "sources": [
+          "https://myemail.constantcontact.com/Weekly-Newsletter-and-Sunday-Bulletin.html?aid=Wn6duYJhVHo&soid=1141960318107",
+          "https://static1.squarespace.com/static/60e1e883b9ecde76908f0e10/t/64b991bcb19f163932092915/1689883069593/Bulletin%2BJuly%2B23.pdf#page=2",
+          "https://www.denver.goarch.org/-/2026-men-s-retreat"
+        ],
+        "checked": "2026-12-16",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Retreat Center",
+        "local": "Mount Tabor Camp and Retreat Center",
+        "dedication": "Mount Tabor",
+        "services": [
+          "Orthodox retreat programs and services by schedule"
+        ]
       }
     ],
     "antiochian-na": [

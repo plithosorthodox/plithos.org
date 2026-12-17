@@ -26,18 +26,18 @@ CANDIDATE_LEDGER = (
 )
 CHECKED = "2026-11-28"
 GOARCH_REVIEW_DATE = "2026-12-16"
-EXPECTED_TOTAL = 53
+EXPECTED_TOTAL = 54
 EXPECTED_COUNTS = {
     "oca-west": 12,
     "oca-romanian": 3,
-    "ep-denver": 19,
+    "ep-denver": 20,
     "uoc-usa": 1,
     "antiochian-na": 12,
     "ru-western-america-rocor": 3,
     "serbian-western": 2,
     "ep-palestinian-jordanian-vicariate": 1,
 }
-EXPECTED_STATE_COUNTS = {"CO": 36, "UT": 11, "WY": 6}
+EXPECTED_STATE_COUNTS = {"CO": 37, "UT": 11, "WY": 6}
 EXPECTED_RANK_COUNTS = {
     "Church": 33,
     "Mission": 10,
@@ -46,14 +46,21 @@ EXPECTED_RANK_COUNTS = {
     "Parish": 2,
     "Chapel": 2,
     "Community": 1,
+    "Retreat Center": 1,
 }
 EXPECTED_CONTACT_COUNTS = {
     "with_body_site": 44,
-    "with_email": 44,
+    "with_email": 46,
     "with_phone": 51,
     "with_any_contact": 51,
 }
 EXPECTED_NEW_PARENTS = {"ep-palestinian-jordanian-vicariate"}
+CORRECTED_VISITOR_ADDRESSES = {
+    "us-co-goarch-colorado-springs-archangel-michael": (
+        ["2215 Horizon Dr, Colorado Springs, CO 80907"],
+        ["2215 Paseo Rd.", "Colorado Springs, CO 80907"],
+    ),
+}
 FORBIDDEN_PUNCTUATION = "\u2013\u2014\u2018\u2019\u201c\u201d"
 
 
@@ -361,7 +368,9 @@ def build():
                 raise ValueError("%s duplicates a published body" % row_id)
             if (
                     row_id in published_by_id and
-                    identity_key(published_by_id[row_id]) != key):
+                    identity_key(published_by_id[row_id]) != key and
+                    (published_by_id[row_id].get("address"), row["address"])
+                    != CORRECTED_VISITOR_ADDRESSES.get(row_id)):
                 raise ValueError("%s conflicts with its published id" % row_id)
             if row_id not in published_by_id and key in published_keys:
                 raise ValueError("%s duplicates published row %s" %

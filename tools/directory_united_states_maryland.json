@@ -27,16 +27,20 @@
           "262-844-2369"
         ],
         "contact_sources": [
+          "https://orthodoxchesapeake.org/contact",
           "https://www.oca.org/parishes/oca-wa-annham"
         ],
-        "contact_checked": "2026-11-28",
+        "contact_checked": "2026-12-16",
         "services": [
           "6:00 PM Great Vespers / Vigil. | Saturday Evening",
           "9:30 AM Hours; 10:00 AM Divine Liturgy. | Sunday Morning",
           "6:00 PM Bible Study (outside of Lent). | Wednesday Evening"
         ],
         "founded": "Founded 2012",
-        "seat": "Denton"
+        "seat": "Denton",
+        "emails": [
+          "info@orthodoxchesapeake.org"
+        ]
       },
       {
         "id": "us-md-oca-balsac",
@@ -365,27 +369,29 @@
         "local": "Sts. Constantine & Helen of Washington, DC",
         "dedication": "Sts. Constantine and Helen",
         "address": [
-          "701 Norwood Road, Silver Spring, MD 20905-3801"
+          "721 Norwood Road, Silver Spring, MD 20905"
         ],
         "country": "US",
         "sources": [
-          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25",
-          "https://www.schgoc.org/"
+          "https://www.schgoc.org/contact",
+          "https://www.schgoc.org/_files/ugd/141047_c9011ebd21884f5c9d8cd6fc7b8db511.pdf#page=1",
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25"
         ],
         "checked": "2026-11-28",
         "site": "https://www.schgoc.org/",
         "emails": [
           "admin@schgocdc.org",
-          "frd@schgocdc.org"
+          "frd@schgocdc.org",
+          "fk@schgocdc.org"
         ],
         "phones": [
           "(240) 389-1366"
         ],
         "contact_sources": [
-          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25",
-          "https://www.schgoc.org/"
+          "https://www.schgoc.org/contact",
+          "https://www.schgoc.org/_files/ugd/141047_c9011ebd21884f5c9d8cd6fc7b8db511.pdf#page=1"
         ],
-        "contact_checked": "2026-11-28",
+        "contact_checked": "2026-12-16",
         "seat": "Silver Spring"
       },
       {
@@ -703,6 +709,40 @@
         "contact_checked": "2026-12-16",
         "local": "Saint Kyriaki Greek Orthodox Chapel",
         "dedication": "Saint Kyriaki"
+      },
+      {
+        "id": "us-md-goa-college-park-garden-chapel-orthodox-worship",
+        "parent": "us-md-goa-annapolis-constantine-helen",
+        "kind": "parish",
+        "rank": "Worship Site",
+        "name": "Orthodox Worship at the University of Maryland Garden Chapel",
+        "seat": "College Park",
+        "country": "US",
+        "address": [
+          "Garden (West) Chapel, Memorial Chapel",
+          "7744 Regents Drive, College Park, MD 20742"
+        ],
+        "sources": [
+          "https://ocf.net/directory/university-of-maryland-college-park/",
+          "https://stamp.umd.edu/directory/rev_kosmas_karavellas",
+          "https://stamp.umd.edu/visit/memorial_chapel"
+        ],
+        "site": "https://ocf.net/directory/university-of-maryland-college-park/",
+        "checked": "2026-12-16",
+        "phones": [
+          "410-573-2072",
+          "443-994-4218"
+        ],
+        "emails": [
+          "fatherkosmas@schgochurch.org"
+        ],
+        "contact_sources": [
+          "https://stamp.umd.edu/directory/rev_kosmas_karavellas",
+          "https://ocf.net/directory/university-of-maryland-college-park/"
+        ],
+        "contact_checked": "2026-12-16",
+        "local": "Orthodox Worship at the University of Maryland Garden Chapel",
+        "dedication": "University of Maryland Garden Chapel"
       }
     ],
     "antiochian-na": [
@@ -995,10 +1035,14 @@
           "(202) 386-2561"
         ],
         "contact_sources": [
-          "https://eadiocese.org/parishes.html?type=details&id=41"
+          "https://www.eadiocese.org/contact/557/archpriest-ion-barbus/",
+          "https://eadiocese.org/parishes?id=41&type=details"
         ],
-        "contact_checked": "2026-11-28",
-        "seat": "Baltimore"
+        "contact_checked": "2026-12-16",
+        "seat": "Baltimore",
+        "emails": [
+          "revionbarbus@gmail.com"
+        ]
       },
       {
         "id": "us-md-rocor-126",

@@ -6,14 +6,14 @@
   "published_summary": {
     "oca-washington": 6,
     "oca-romanian": 1,
-    "ep-new-jersey": 13,
+    "ep-new-jersey": 14,
     "antiochian-na": 7,
     "serbian-eastern": 1,
     "ru-eastern-america-rocor": 3,
     "uoc-usa": 4,
     "acrod": 2,
     "mp-parishes-usa": 2,
-    "worship_bodies": 39
+    "worship_bodies": 40
   },
   "type_summary": {
     "Church": 28,
@@ -21,7 +21,8 @@
     "Cathedral": 2,
     "Mission": 3,
     "Chapel": 3,
-    "Cemetery Chapel": 1
+    "Cemetery Chapel": 1,
+    "Worship Site": 1
   },
   "assembly_comparison": {
     "dated_listings": 35,
@@ -127,7 +128,7 @@
       "sources": [
         "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25"
       ],
-      "published_count": 13
+      "published_count": 14
     },
     {
       "parent": "antiochian-na",
@@ -369,5 +370,20 @@
       "us-md-goa-annapolis-constantine-helen",
       "us-md-goa-frederick-peter-paul"
     ]
+  },
+  "additional_verified_sites_and_contacts": {
+    "checked": "2026-12-16",
+    "in_scope_site": "us-md-goa-college-park-garden-chapel-orthodox-worship",
+    "source": [
+      "https://ocf.net/directory/university-of-maryland-college-park/",
+      "https://stamp.umd.edu/directory/rev_kosmas_karavellas",
+      "https://stamp.umd.edu/visit/memorial_chapel"
+    ],
+    "updates": [
+      "us-md-goa-silver-spring-constantine-helen",
+      "us-md-rocor-41",
+      "us-md-oca-annham"
+    ],
+    "held": "A chapel at the former Silver Spring worship site is documented historically. A current separate worship schedule there remains unverified. The present parish worships at 721 Norwood Road."
   }
 }
