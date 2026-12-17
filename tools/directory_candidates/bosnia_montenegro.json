@@ -6930,5 +6930,181 @@
         ]
       }
     ]
+  },
+  "zahumlje_trebinje_parish_venues": {
+    "checked": "2026-12-16",
+    "counts": {
+      "verified_churches": 19,
+      "site_contacts": 18,
+      "distinct_phones": 5,
+      "distinct_emails": 5
+    },
+    "notes": [
+      "New candidates were reconciled against the live 102-row Zahumlje-Herzegovina shard. Each verified venue has a liturgical report identifying the exact parish by the official article category or current priest, paired with the present deanery contact directory.",
+      "Rapti Bobani and Rapti Zupci are distinct villages. The 2026 city report establishes the Holy Cross church in Rapti Bobani, and the diocesan article and archive establish the Ascension church in Rapti Zupci. The Bobani parish is named in historic records, while its current numbered parent was unconfirmed. Assigned deanery parent and omitted individual contact for the Bobani entry.",
+      "The three Stephen churches in Žakovo, Turani and Staro Slano, plus the church in Glavska, are distinct consecrated worship locations. Staro Slano's physical address is described by the diocesan source at the local cemetery on the Trebinje-Ljubinje road.",
+      "Orašje on Zupci is distinguished by village and active Saint Thecla feast. Ljekova's patron is the Venerable Martyr Paraskeve and the church is distinct from Saint Paraskeve sites at Bihovo and Grab.",
+      "Ivanica hosts a recurring open-air service on church property next to an earlier ruin. The 2025 independent report describes a church still planned; no building entry is added. The official 2026 report still describes services at the cross. The destroyed Prophet Jeremiah church at Začula remains outside the active building release.",
+      "An exact doorway address or standalone website is omitted when no reliable source has it. Each displayed priest's mobile and email was published for their current associated parish in the official diocesan roster."
+    ],
+    "proof": [
+      {
+        "id": "ba-sr-zah-church-rapti-zupci-ascension",
+        "canonical_parent": "ba-sr-zah-parish-1-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/u-raptima-proslavljena-hramovna-slava/",
+          "https://arhiva.eparhija-zahumskohercegovacka.com/files/u10/tekst.pdf#page=135",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-rapti-bobani-exaltation-cross",
+        "canonical_parent": "ba-sr-zah-trebinje-dubrovnik-deanery",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.com/?p=64569",
+          "https://trebinje.rs.ba/zamjenik-gradonacelnika-trebinja-drazen-boskocic-prisustvovao-svetoj-liturgiji-na-raptima/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-sedlari-prophet-elijah",
+        "canonical_parent": "ba-sr-zah-parish-1-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-sedlarima/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-zakovo-budjeni-saint-stephen",
+        "canonical_parent": "ba-sr-zah-parish-2-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/hramovna-slava-u-zakovu-prenos-mostiju-svetog-prvomucenika-i-arhidjakona-stefana/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-mesari-prophet-elijah",
+        "canonical_parent": "ba-sr-zah-parish-2-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/proslava-hramovne-slave-svetog-proroka-ilije-u-mesarima/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-turani-saint-stephen",
+        "canonical_parent": "ba-sr-zah-parish-2-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-sv-prvomucenika-i-arhidjakona-stefana-u-turanima/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-tulje-ascension",
+        "canonical_parent": "ba-sr-zah-parish-2-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-tulju/",
+          "https://www.poreklo.rs/2024/05/12/poreklo-prezimena-selo-tulje-trebinje/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-mrnjici-conception-john-baptist",
+        "canonical_parent": "ba-sr-zah-parish-3-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-u-mrnjicima/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-orasje-zupci-saint-thecla",
+        "canonical_parent": "ba-sr-zah-parish-3-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-crkve-svete-tekle-u-orasju-na-zubcima/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-hum-theotokos-nativity",
+        "canonical_parent": "ba-sr-zah-parish-3-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-crkve-i-osvecenje-parohijskog-doma-u-humu/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-staro-slano-saint-stephen",
+        "canonical_parent": "ba-sr-zah-parish-3-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-crkve-u-starom-slanom/",
+          "https://ssr.org.rs/wp-content/uploads/2024/09/SRPSKO-KOLO-103.pdf#page=12",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-ljekova-martyr-paraskeve",
+        "canonical_parent": "ba-sr-zah-parish-3-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-crkve-u-selu-ljekova/",
+          "https://spc.rs/sr/news/3801.praznik-prepodobnomucenice-paraskeve-u-ljekovoj-kod-trebinja.html",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-ubla-stephen-eugenia",
+        "canonical_parent": "ba-sr-zah-parish-3-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-crkve-na-zubackim-ublima/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-ljubovo-peter-and-paul",
+        "canonical_parent": "ba-sr-zah-parish-3-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/liturgijsko-sabranje-u-ljubovu-3/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-tina-cyril-and-methodius",
+        "canonical_parent": "ba-sr-zah-parish-3-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/proslavljena-sveta-anastasija-srpska-u-hramu-svetog-kirila-i-metodija-na-tini/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-glavska-saint-stephen",
+        "canonical_parent": "ba-sr-zah-parish-4-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-u-selu-glavska/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-uskoplje-saint-tryphon",
+        "canonical_parent": "ba-sr-zah-parish-4-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/sveta-liturgija-u-uskoplju/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-gorica-saint-george",
+        "canonical_parent": "ba-sr-zah-parish-4-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/svecano-proslavljena-krsna-slava-hrama-u-gorici/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-varina-gruda-saint-barbara",
+        "canonical_parent": "ba-sr-zah-parish-6-trebinjska-parohija",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/slava-hrama-svete-velikomucenice-varvare-na-varinoj-grudi-4/",
+          "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-trebinjsko-dubrovacko/"
+        ]
+      }
+    ]
   }
 }

@@ -355,7 +355,162 @@
         "checked": "2026-12-16",
         "sources": [
           "https://bg-patriarshia.bg/news/pametta-na-svetite-parvovarhovni-apostoli-petar-i-pavel-be-t",
-          "https://niebg.net/dpal/sites/default/files/files/broeve/vestniknie_74.pdf#page=5"
+          "https://www.bta.bg/bg/galleries/bulgaria/504211",
+          "https://old-news.bnr.bg/vidin/post/102178043/vidinskiat-mitropolit-shte-oglavi-praznichnata-liturgia-za-160-godishnina-na-hrama-v-kula"
+        ],
+        "phones": [
+          "+359 897 355 811"
+        ],
+        "contact_sources": [
+          "https://www.bta.bg/bg/galleries/bulgaria/504211",
+          "https://vidinskamitropolia.bg/arhierejski-namestnichestva/"
+        ],
+        "contact_checked": "2026-12-16"
+      },
+      {
+        "id": "bg-vidin-lom-saint-nicholas-old",
+        "parent": "bg-vidin-lom",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "BG",
+        "seat": "Лом",
+        "name": "Saint Nicholas the Old Church in Lom",
+        "local": "Църква Свети Никола Стари",
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.24chasa.bg/bulgaria/article/16418975",
+          "https://lom.bg/currentNews-4730-content.html",
+          "https://routes.e-tours.bg/place/tsrkvata-sveti-nikola-stari"
+        ],
+        "address": [
+          "кв. Боруна, Лом"
+        ],
+        "address_source": "https://routes.e-tours.bg/place/tsrkvata-sveti-nikola-stari"
+      },
+      {
+        "id": "bg-vidin-lom-saint-nicholas-new",
+        "parent": "bg-vidin-lom",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "BG",
+        "seat": "Лом",
+        "name": "Saint Nicholas the New Church in Lom",
+        "local": "Църква Свети Николай Нови",
+        "checked": "2026-12-16",
+        "sources": [
+          "https://lom.bg/currentNews-4732-content.html",
+          "https://gestapo.bg/Search?area_id=11&city_id=0&grants_eufunds=on&grants_logic=or&keywords_org=&kid2008_1=&kid2008_2=&kid2008_3=&kid2008_4=&municipality_id=143&name_org=&org_dds=0&page=3&type=0"
+        ],
+        "address": [
+          "ул. Черковна 16, Лом"
+        ],
+        "address_source": "https://gestapo.bg/Search?area_id=11&city_id=0&grants_eufunds=on&grants_logic=or&keywords_org=&kid2008_1=&kid2008_2=&kid2008_3=&kid2008_4=&municipality_id=143&name_org=&org_dds=0&page=3&type=0"
+      },
+      {
+        "id": "bg-vidin-berkovitsa-saint-nicholas",
+        "parent": "bg-vidin-berkovitsa",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "BG",
+        "seat": "Берковица",
+        "name": "Saint Nicholas the Wonderworker Church in Berkovitsa",
+        "local": "Храм Свети Николай Чудотворец",
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.berkovitsa.bg/%D0%B1%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D0%B8%D1%86%D0%B0-%D0%BE%D1%82%D0%B1%D0%B5%D0%BB%D1%8F%D0%B7%D0%B0-%D0%BD%D0%B8%D0%BA%D1%83%D0%BB%D0%B4%D0%B5%D0%BD-%D1%81-%D0%BF%D1%80%D0%B0%D0%B7%D0%BD%D0%B8/",
+          "https://www.berkovitsa.bg/wp-content/uploads/2016/01/proj_PIRO.pdf#page=36"
+        ],
+        "address": [
+          "ул. Тимок, Берковица"
+        ],
+        "address_source": "https://www.berkovitsa.bg/wp-content/uploads/2016/01/proj_PIRO.pdf#page=36"
+      },
+      {
+        "id": "bg-vidin-montana-cyril-methodius",
+        "parent": "bg-vidin-berkovitsa",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "BG",
+        "seat": "Монтана",
+        "name": "Saints Cyril and Methodius Church in Montana",
+        "local": "Храм Свети свети Кирил и Методий",
+        "checked": "2026-12-16",
+        "sources": [
+          "https://bnrnews.bg/vidin/post/539410/vidinskiyat-mitropolit-napravi-promeni-sred-duhovenstvoto-v-montana",
+          "https://montanahm.eu/"
+        ],
+        "address": [
+          "ул. Черковна, Монтана"
+        ],
+        "address_source": "https://montanahm.eu/"
+      },
+      {
+        "id": "bg-vidin-varshets-saint-george",
+        "parent": "bg-vidin-berkovitsa",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "BG",
+        "seat": "Вършец",
+        "name": "Saint George the Victorious Church in Varshets",
+        "local": "Храм Свети Георги Победоносец",
+        "checked": "2026-12-16",
+        "sources": [
+          "https://www.varshets.bg/Varshets-08.25.pdf#page=2",
+          "https://www.bta.bg/bg/news/bulgaria/regional-news/1181863-vidinskiyat-mitropolit-pahomiy-otsluzhi-kanon-na-sveta-bogoroditsa-vav-varshets-",
+          "https://www.mvr.bg/montana/%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B5%D0%BD-%D1%86%D0%B5%D0%BD%D1%82%D1%8A%D1%80/%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B5%D0%BD-%D0%B1%D1%8E%D0%BB%D0%B5%D1%82%D0%B8%D0%BD/113760"
+        ],
+        "address": [
+          "ул. Република при ул. Хан Аспарух, Вършец"
+        ],
+        "address_source": "https://www.mvr.bg/montana/%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B5%D0%BD-%D1%86%D0%B5%D0%BD%D1%82%D1%8A%D1%80/%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B5%D0%BD-%D0%B1%D1%8E%D0%BB%D0%B5%D1%82%D0%B8%D0%BD/113760"
+      },
+      {
+        "id": "bg-vidin-yakimovo-ascension",
+        "parent": "bg-vidin-lom",
+        "kind": "parish",
+        "rank": "Church",
+        "country": "BG",
+        "seat": "Якимово",
+        "name": "Ascension of the Lord Church in Yakimovo",
+        "local": "Храм Свето Възнесение Господне",
+        "checked": "2026-12-16",
+        "sources": [
+          "https://bg-patriarshia.bg/news/blagodatno-poseshtenie-na-chudotvornata-ikona-sv-bogoroditsa--1",
+          "https://konkurent.bg/news/17922204401108/hramat-v-selo-yakimovo-kani-miryanite-na-praznichna-sluzhba-za-denya-na-sv-ivan-rilski-chudotvorets",
+          "https://bnrnews.bg/vidin/post/539410/vidinskiyat-mitropolit-napravi-promeni-sred-duhovenstvoto-v-montana"
+        ]
+      },
+      {
+        "id": "bg-vidin-kula-saint-lazarus",
+        "parent": "bg-vidin-kula",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "BG",
+        "seat": "Кула",
+        "name": "Saint Lazarus Chapel in Kula",
+        "local": "Параклис Свети Лазар",
+        "checked": "2026-12-16",
+        "sources": [
+          "https://old-news.bnr.bg/vidin/post/101550898/osvetiha-paraklis-v-kula",
+          "https://kmeta.bg/kula-pravi-nov-grobisten-park/"
+        ],
+        "address": [
+          "Нов гробищен парк, Кула"
+        ],
+        "address_source": "https://old-news.bnr.bg/vidin/post/101550898/osvetiha-paraklis-v-kula"
+      },
+      {
+        "id": "bg-vidin-poletkovtsi-ascension",
+        "parent": "bg-vidin-kula",
+        "kind": "parish",
+        "rank": "Chapel",
+        "country": "BG",
+        "seat": "Полетковци",
+        "name": "Ascension of the Lord Chapel in Poletkovtsi",
+        "local": "Параклис Свето Възнесение Господне",
+        "checked": "2026-12-16",
+        "sources": [
+          "https://dobrotoliubie.com/2022/06/07/%D0%BE%D1%82%D0%BA%D1%80%D0%B8%D1%85%D0%B0-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B8%D0%B7%D0%B3%D1%80%D0%B0%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D0%B0%D0%BA%D0%BB%D0%B8%D1%81-%D0%B2-%D1%81%D0%B5/"
         ]
       }
     ]
@@ -366,6 +521,9 @@
     "Берковица": "Berkovitsa",
     "Монтана": "Montana",
     "Говежда": "Govezhda",
-    "Кула": "Kula"
+    "Кула": "Kula",
+    "Вършец": "Varshets",
+    "Якимово": "Yakimovo",
+    "Полетковци": "Poletkovtsi"
   }
 }

@@ -178,12 +178,16 @@
   },
   "an-bosra": {
     "phones": [
-      "00963 16 318459"
+      "+96316318459"
     ],
     "contact_sources": [
-      "https://old.antiochpatriarchate.org/en/category/bosra-hauran-and-jabal-al-arab/69/"
+      "https://antiochpatriarchate.org/en/archdioces/bosra-hauran-and-jabal-al-arab/",
+      "https://antiochpatriarchate.org/wp-content/uploads/2026/10/Dalil-2025.pdf#page=224"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16",
+    "emails": [
+      "arch.antoniossaad@gmail.com"
+    ]
   },
   "an-british-isles": {
     "emails": [

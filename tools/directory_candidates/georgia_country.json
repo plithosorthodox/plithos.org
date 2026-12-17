@@ -28,7 +28,7 @@
     "ge-nikozi": 1,
     "ge-ruisi": 44,
     "ge-borjomi": 13,
-    "ge-akhaltsikhe": 8
+    "ge-akhaltsikhe": 13
   },
   "candidates": [
     {
@@ -2169,6 +2169,177 @@
           "https://georgianchurch.org.uk/",
           "https://www.thyateira.org.uk/news/events/eastern-christian-bishops-and-clergy-meet-at-the-monastery-of-saint-john-the-baptist-essex/",
           "https://patriarchate.ge/sinodi/member/22"
+        ]
+      }
+    ]
+  },
+  "current_akhaltsikhe_parish_followup": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "country": "GE",
+    "scope": "Akhaltsikhe and Tao-Klarjeti eparchy second pass, service venues",
+    "ready": [
+      "ge-akhaltsikhe-akhaltsikhe-st-shalva-cathedral",
+      "ge-akhaltsikhe-akhaltsikhe-ascension",
+      "ge-akhaltsikhe-andriatsminda-elias-mountain-st-ilia",
+      "ge-akhaltsikhe-aspindza-khvilishi-st-george",
+      "ge-akhaltsikhe-abastumani-st-alexander-nevsky"
+    ],
+    "notes": [
+      "Saint Shalva is a separate operating cathedral from Rabati Saint Marina. The 2020 report located this building on 9 April Street; two current map entries give the occupied frontage as 122D Shota Rustaveli Street. Both refer to the same campus. See contemporary Christmas Liturgy and the 2026 municipal feast report.",
+      "Ascension of Christ Church was previously marked under construction in the Synod biography's appended old roster. Local and national reports show established operation at the Queen Tamar monument, separate from both cathedrals. The current marked side is https://www.google.com/maps/search/?api=1&query=41.64072,42.98396.",
+      "The mayor's office expressly reports a recurring annual church prayer service at Saint Ilia the Righteous on Elia Mountain. This is distinct from Andriatsminda village Saint George. No weekly timetable inferred.",
+      "Aspindza local newspaper identifies the officiant explicitly as the priest of Khvilishi Saint George during the April 2026 observance at its own grounds. Avoid duplicating the vague older two historic register labels for this location.",
+      "New Zarzma is the name of the design of Abastumani Saint Alexander Nevsky Church. It is distinct from both Zarzma Monastery village and Saint Panteleimon Convent. The official bishop's roster counts it as a church. Keep possible separate Saint George Monastery under review."
+    ],
+    "held": [
+      {
+        "site": "Saint Gregory of Khandzta church in Akhaltsikhe",
+        "reason": "Modern map locates this church and convent within the episcopal residence complex. Already publish the public Dormition convent destination at that complex. Separate visitor entrance or independently identifiable worship schedule remains unconfirmed.",
+        "sources": [
+          "https://locvani.ge/tadzrebi/sia/a",
+          "https://mail.travelgraph.ge/ka/akhaltsikhi-dormition-monastery",
+          "https://www.madloba.info/ka/blog/sights-of-georgia/gruziya-i-ee-velikolepie-dostoprimechatelnosti-ahalcihe/"
+        ]
+      },
+      {
+        "site": "Vale Georgian Orthodox churches",
+        "reason": "National roster names Nativity of the Theotokos, Saint Eustathius and Saint John the Baptist as distinct appointments. Each is mapped. Current worship, clergy or provider confirmation within current sweep remains incomplete, beyond the older institutional roster.",
+        "sources": [
+          "https://patriarchate.ge/sinodi/member/16",
+          "https://mapcarta.com/ka/W1356900314",
+          "https://mapcarta.com/ka/W1356900301"
+        ]
+      },
+      {
+        "site": "Ivlita and Ude churches",
+        "reason": "Potential shared worship/historic usage between denominations. Keep pending verification of the exact current recurring Eastern Orthodox role and distinct venue mapping.",
+        "sources": [
+          "https://www.radiotavisupleba.ge/a/24270165.html",
+          "https://www.youtube.com/watch?v=OtHDqHGkEOo",
+          "https://patriarchate.ge/sinodi/member/16"
+        ]
+      },
+      {
+        "site": "Shoreti Monastery, Ota",
+        "reason": "2026 visit and restoration confirmation, but no contemporary ongoing church operation.",
+        "sources": [
+          "https://madloba.info/ka/region-samtskhe-javakheti/churches/shoreti-monastery/",
+          "https://archeologia.ge/index.php/arch/article/view/7"
+        ]
+      }
+    ]
+  },
+  "current_tao_klarjeti_turkiye_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "country": "TR",
+    "scope": "Historic Tao-Klarjeti and neighboring recognized Orthodox services in modern Türkiye",
+    "ready": [],
+    "sources": [
+      "https://patriarchate.ge/sinodi/member/16",
+      "https://www.eklesia.us/georgian-orthodox-churches/",
+      "https://www.tandfonline.com/doi/full/10.1080/17567505.2026.2624358",
+      "https://artvin.ktb.gov.tr/TR-55875/kiliseler.html"
+    ],
+    "notes": [
+      "The Georgian Patriarchate describes territory in modern Türkiye as nominal within Akhaltsikhe and Tao-Klarjeti. Its official bishop profile identifies visits to the historic monuments as distinct from the operating parish and monastery roster in Georgia. No recent evidence establishes a regularly operating recognized Georgian Orthodox venue in modern Tao-Klarjeti.",
+      "Read current Turkish government heritage listings, geographic sites, the 2026 Georgian parish international directory, and specific celebration searches in Georgian, English and Turkish. Keep the historical sites and exceptionally permitted services below internal."
+    ],
+    "held": [
+      {
+        "site": "Khandzta / Porta monastery, Pırnallı, Artvin",
+        "decision": "Historic roofless church ruin. Credible Georgian church reportage records a Georgian Orthodox episcopal vigil in the open church in October 2010 and an independent 2012 trip reports prayers. No currently recurring ecclesiastical service, standing permit or local parish found in 2025-2026 searches.",
+        "sources": [
+          "https://www.karibche.ge/skhvadaskhva/chemi-sofeli/6633-tao-klarjethi.html",
+          "https://www.interpressnews.ge/ka/article/218548-xanztashi-gamistevaze/",
+          "https://patriarchate.ge/sinodi/member/16"
+        ]
+      },
+      {
+        "site": "Oshki / Öşkvank monastery, Çamlıyamaç, Uzundere, Erzurum",
+        "decision": "Turkish district heritage classification and contemporary structural risk reporting. Visitor entry inside prohibited as of June 2026. No recurring worship.",
+        "sources": [
+          "https://www.uzundere.gov.tr/osvank-kilisesi",
+          "https://azotede.com/erzurum/uzundere/oskvank-kilisesi",
+          "https://patriarchate.ge/sinodi/member/16"
+        ]
+      },
+      {
+        "site": "Ishkhani / İşhan cathedral, Yusufeli, Artvin",
+        "decision": "Turkish heritage and education destination. Current regional accounts distinguish tourist visits from worship. No recurring recognized worship.",
+        "sources": [
+          "https://okuldisiogrenme.eba.gov.tr/mekan-detay/ishan-kilisesi-6743",
+          "https://azotede.com/rotalar/yusufeli-kackar-barhal-ishan-tekkale",
+          "https://artvin.ktb.gov.tr/TR-55875/kiliseler.html"
+        ]
+      },
+      {
+        "site": "Parhali / Barhal church, Altıparmak, Yusufeli, Artvin",
+        "decision": "Turkish cultural inventory records mosque use for a period. Current regional accounts distinguish tourist access from worship. No recurring recognized Orthodox community verified.",
+        "sources": [
+          "https://www.kulturportali.gov.tr/turkiye/artvin/kulturenvanteri/barhal-kilisesi",
+          "https://azotede.com/rotalar/yusufeli-kackar-barhal-ishan-tekkale",
+          "https://artvin.ktb.gov.tr/TR-55875/kiliseler.html"
+        ]
+      },
+      {
+        "site": "Otkhta Eklesia / Dört Kilise, Tekkale, Yusufeli, Artvin",
+        "decision": "Turkish heritage listing and mapped tourist destination with no named current Orthodox congregation or regular service.",
+        "sources": [
+          "https://artvin.ktb.gov.tr/TR-55878/dort-kilise.html",
+          "https://azotede.com/rotalar/yusufeli-kackar-barhal-ishan-tekkale",
+          "https://artvin.ktb.gov.tr/TR-55875/kiliseler.html"
+        ]
+      },
+      {
+        "site": "Khakhuli / Haho monastery, Bağbaşı, Tortum, Erzurum",
+        "decision": "Turkish provincial tourism authority identifies it as Bağbaşı Taş Cami. No current Eastern Orthodox worship corroborated.",
+        "sources": [
+          "https://erzurum.ktb.gov.tr/TR-56048/tortum.html",
+          "https://erzurum.ktb.gov.tr/Eklenti/137400%2Cturizm-rehberipdf.pdf?0=#page=62"
+        ]
+      },
+      {
+        "site": "Tbeti / Tibeti church, Cevizli, Şavşat, Artvin",
+        "decision": "Registered ruined monument; regional preservation board considered its condition in late 2025. No current Eastern Orthodox worship.",
+        "sources": [
+          "https://artvin.ktb.gov.tr/TR-55881/tibeti-kilisesi.html",
+          "https://okuldisiogrenme-cdn-large.eba.gov.tr/mekan-detay/tibet-kilisesi-11395",
+          "https://korumakurullari.ktb.gov.tr/Eklenti/145235%2C356--nol--toplanti-gundemipdf.pdf?0=#page=1"
+        ]
+      },
+      {
+        "site": "Dolisqana / Dolişhane, Hamamlı, Artvin; Bana / Penek, Erzurum; historic Shatberdi; historical Tskarostavi",
+        "decision": "Cultural landmarks or ancient ruins referenced historically. No specific current ceremonial or independent operating parish confirmed.",
+        "sources": [
+          "https://artvin.ktb.gov.tr/TR-55875/kiliseler.html",
+          "https://patriarchate.ge/sinodi/member/16",
+          "https://kandeli.ge/tadzrebi/en/tao.html"
+        ]
+      },
+      {
+        "site": "Panagia Soumela, Maçka, Trabzon",
+        "decision": "Outside Georgian eparchy scope. The Ecumenical Patriarchate's permission-dependent annual observance was verifiably held on 23 August 2026 with limited invitation access. This proves a recurring recognized celebration, but the visitor museum is not a staffed Orthodox monastery or ordinary public worship venue.",
+        "sources": [
+          "https://orthodoxtimes.com/phanar-turkish-authorities-grant-permission-for-services-at-panagia-faneromeni-and-panagia-soumela/",
+          "https://ortodossia.it/en/news/divine-liturgy-at-panagia-soumela-in-pontus/",
+          "https://www.gunebakis.com.tr/sumelada-80-kisi-ile-sinirli-ayin-yapildi/28570381"
+        ]
+      },
+      {
+        "site": "Panagia Faneromeni, Erdek (Artaki/Cyzicus), Balıkesir",
+        "decision": "Outside Georgian eparchy scope. The Ecumenical Patriarch led a verified authorized liturgy at the ruins on 23 August 2026. Present status is historic ruins with exceptional use.",
+        "sources": [
+          "https://orthodoxtimes.com/phanar-turkish-authorities-grant-permission-for-services-at-panagia-faneromeni-and-panagia-soumela/",
+          "https://orthodoxtimes.com/ecumenical-patriarch-the-theotokos-has-no-need-of-memorial-services-photos/"
+        ]
+      },
+      {
+        "site": "Notre-Dame de Lourdes, Bomonti, Istanbul",
+        "decision": "Georgian-language historical association but the first-party Diocese of Istanbul identifies it as Catholic. No separate Georgian Orthodox congregation or operating site established by this finding.",
+        "sources": [
+          "https://latinkatolikkilisesiistanbul.com/en/our-churches/istanbul/bomonti-notre-dame-de-lourdes-church/"
         ]
       }
     ]

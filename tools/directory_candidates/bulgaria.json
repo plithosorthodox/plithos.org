@@ -5,16 +5,16 @@
   "policy": "Only current named bodies supported by first-party rosters are published. Count-only rows, unnamed rows, noncurrent bodies, third-party discoveries, and unproven physical merges remain here.",
   "published_summary": {
     "deanery_rows": 74,
-    "diocesan_body_rows": 3108,
+    "diocesan_body_rows": 3116,
     "synod_direct_rows": 6,
-    "bulgaria_rows": 3188,
+    "bulgaria_rows": 3196,
     "direct_russia_rows": 2,
     "direct_romania_rows": 1,
     "body_counts_by_diocese": {
       "bg-sofia": 790,
       "bg-varna": 176,
       "bg-veliko-tarnovo": 336,
-      "bg-vidin": 58,
+      "bg-vidin": 66,
       "bg-vratsa": 14,
       "bg-dorostol": 50,
       "bg-lovech": 148,
@@ -30,7 +30,7 @@
       "bg-sofia": 799,
       "bg-varna": 181,
       "bg-veliko-tarnovo": 346,
-      "bg-vidin": 63,
+      "bg-vidin": 71,
       "bg-vratsa": 18,
       "bg-dorostol": 53,
       "bg-lovech": 153,
@@ -1405,6 +1405,27 @@
       "Current standalone monastery phones without an exact first-party attribution were left for further verification.",
       "Do not enter the cultural cave remains of Albotin as a present monastery body based on the historical page alone.",
       "The Berkovitsa and Montana church phone is the published contact for their documented shared rector."
+    ]
+  },
+  "current_vidin_followup": {
+    "checked": "2026-12-16",
+    "new_worship_sites": 8,
+    "decisions": [
+      "The Old and New Saint Nicholas churches in Lom have distinct records, buildings and visitor locations.",
+      "The current Vidin appointment names the Kula deanery contact, independently shown serving its Peter and Paul church.",
+      "Both street numbers reported for Saint Nicholas in Berkovitsa and for Saint George in Varshets differ. The documented street or street corner was retained.",
+      "The Yakimovo Ascension church held worship in October 2026. A separate Dormition building could only be located at its construction announcement and remains held.",
+      "The separate Chichil Mary Magdalene church has only a 2026 first-groundbreaking report and remains held."
+    ],
+    "held": [
+      {
+        "name": "Dormition of the Theotokos Church in Yakimovo",
+        "source": "https://old-news.bnr.bg/vidin/post/101451497/sabirat-sredstva-za-izgrajdaneto-na-hram-v-selo-akimovo"
+      },
+      {
+        "name": "Saint Mary Magdalene Church in Chichil",
+        "source": "https://www.vidin.tv/?p=17958"
+      }
     ]
   }
 }

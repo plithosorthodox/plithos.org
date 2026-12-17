@@ -10,9 +10,10 @@
     "antioch": 37,
     "russia": 1,
     "romania": 1,
-    "an-hama": 3,
+    "an-hama": 10,
     "an-aleppo": 2,
-    "total": 57,
+    "an-bosra": 4,
+    "total": 68,
     "canonical_jurisdictions_represented": 3
   },
   "candidates": [
@@ -286,6 +287,78 @@
     "decisions": [
       "Both Aleppo site spellings were visited. The single-o spelling served a hotel search and generated city pages. The two-o variant served an under-construction placeholder, but its institutional mail domain has an explicit MX and takes the two-o role address printed in the patriarchal yearbook. Diocese-owned Facebook as linked by Antioch returned login, so no own website is supplied.",
       "Current November 2026 Antioch page lists the existing Hama main office and public email. The office contact is corroborated and not copied into parish rows."
+    ]
+  },
+  "hauran_current_worship_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "findings": {
+      "an-bosra": "Patriarchate lists the Kanawat administrative seat and exact phone. Its directory page is institutional evidence and the printed yearbook identifies the public role mailbox. Former own .com returned HTTP 530 and the .net printed in the 2025 yearbook also did not show a functioning own site. The constant official OrthodoxHauran Facebook vanity URL returned a public, named page in a plain HTTPS read; the numeric alias returns login.",
+      "sy-an-bosra-sweida-saint-george-cathedral": "Separate church within the archdiocesan compound. Direct diocesan feed reported ordained services in November 2026 and December 2026 visitor guide gives cathedral rank and address.",
+      "sy-an-bosra-daraa-annunciation": "The Middle East Council of Churches names the exact premises, Orthodox metropolitan and serving Daraa priest. SANA dated December 2026, and UNHCR identifies the exact church neighborhood for access. Adjacent community development office numbers are not parish contacts.",
+      "sy-an-bosra-ara-prophet-elias": "August 2026 Orthodox archdiocese social filing directly names Ara and mar Elias. Archived Zahle metropolitan homily identifies the same specific church; the village also has separate evangelical and Melkite parishes.",
+      "sy-an-bosra-izra-saint-george": "Izra St George is the documented Greek Orthodox site locally known as Khudr Izra. Current authority covers the area and SANA documents active cooperation in 2026. An Orthodox archdiocese statement discussing a service in Izra does not establish Orthodox ownership of the nearby Melkite Saint Elias."
+    },
+    "held": [
+      {
+        "name": "Saint George in Kharaba",
+        "reason": "Exact former ceremony and authority verified in June 2025 with SANA and provincial diocesan scouts. Village suffered changed occupancy and security in July 2025 and late 2026. Seeking an exact church report showing continued worship."
+      },
+      {
+        "name": "Saint George in Tisiyah",
+        "reason": "Modern local page establishes historic site and no exact service after the former war. Third-party business directories currently list the denomination. The church is retained as a discovery lead pending current canonical activity."
+      },
+      {
+        "name": "Philippopolis Orthodox Church in Shahba",
+        "reason": "A July 2025 diocesan visit confirms some Greek Orthodox activity in Shahba but its exact premises are ambiguous. A generic geo page lists Philippopolis and misclassifies it as a public institution. St Philip is confirmed Melkite, and Metropolitan Niphon of Shahba is titular while serving Moscow representation. Seek exact parish site."
+      },
+      {
+        "name": "Archangel Michael in Dhnaybah / Dhnaybe",
+        "reason": "2019 service notice identifies church and priest; no recent specific Hauran service located."
+      },
+      {
+        "name": "Daraa secondary office",
+        "reason": "Older government tenders name Daraa Greek Orthodox archdiocese adjacent to Annunciation church. Current 2026 UNHCR identifies the neighboring building as DERD community service and its contacts as assistance lines. Current diocesan local office role remains unverified."
+      }
+    ]
+  },
+  "hama_current_worship_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "findings": {
+      "sy-an-hama-mhardeh-dormition": "First-party parish account is public and August 2026 events distinguish the parish from the central Saint George Cathedral. Religious organization contact details of the mirror identify Harat al-Salli, confirmed as a separate named local quarter. The mirror prints +963334734343 as phone, but the direct public first-party page and Instagram do not reproduce it, so leave number in audit only: https://www.findglocal.com/XX/Unknown/644246099035016/%D9%83%D9%86%D9%8A%D8%B3%D8%A9-%D8%B1%D9%82%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D8%B9%D8%B0%D8%B1%D8%A7%D8%A1-%D9%85%D8%AD%D8%B1%D8%AF%D8%A9",
+      "sy-an-hama-mhardeh-saint-george-monastery": "MECC restoration team expressly names the Greek Orthodox monastery under Hama, historically separate from Mhardeh cathedral. A 2024 official visit and present local province listing corroborate current site continuity, without asserting the presence of a resident community.",
+      "sy-an-hama-kafr-buhum-saint-george-monastery": "The current public monastery account is explicitly linked on the parish official website. The December 2026 visitor description confirms the separate Kafr Buhum locality and monastery; no precise schedule or street public.",
+      "sy-an-hama-kafr-buhum-prophet-elias-cathedral": "The public site owned by the Greek Orthodox parish documents its current book of liturgy, venue and named cathedral. The continuing web directory distinguishes the cathedral. Primary source does not publish public role emails or phone numbers.",
+      "sy-an-hama-al-suqaylabiyah-saint-george": "Distinct from Saints Peter and Paul Cathedral in the 2026 Palm Sunday reporting and Antioch source list. Independently preserved parish council Christmas documentation is reproduced by Syrian Archive.",
+      "sy-an-hama-al-bayda-saint-george": "Patriarchate reported a pastoral service, preserved by MECC. Separate 2024 government tour confirms exact Al-Bayda site distinct from Al-Biyadiya and from the separately listed village Ascension church.",
+      "sy-an-hama-barshin-our-lady-al-ghab-monastery": "Balamand Antioch inventory includes it under Hama, exact date of Orthodox patriarchal visit confirmed by ecumenical report, and a first-party Syriac Orthodox host report mentions its use for a children's visit in June 2026; visiting body does not imply governance."
+    },
+    "held": [
+      {
+        "name": "Saint George in Al-Biyadiya",
+        "reason": "The governor parish report names the devotion but University identifies two old and new same-dedication Orthodox churches. Which hosted that exact current parish activity is unresolved."
+      },
+      {
+        "name": "Saints Joachim and Anne, Mhardeh",
+        "reason": "Exact canonical congregation documented by sister eparchy in 2021 and exact visitor geolocation in 2026. Seek a current service/event source to disambiguate living operation from current geographic listing alone."
+      },
+      {
+        "name": "Saint George in Barshin and Saint George in Hazour",
+        "reason": "Both canonical Orthodox parishes named and exact service at 2022 patriarchal visit. Independent contemporary recurring worship evidence pending, especially as Barshin village has multiple Saint George institutions."
+      },
+      {
+        "name": "New Saint Mamas Church in Deir Mama",
+        "reason": "MECC states the church would be completed as of the 2022 patriarchal visit. June 2026 history is about the older absentee monastery. Seek actual consecration or use before adding modern named church."
+      },
+      {
+        "name": "Prophet Elias in Ain Halaqim",
+        "reason": "Exact patriarchal visit article names its church as Maronite. Do not add."
+      },
+      {
+        "name": "Dormition in Tin al-Sabil",
+        "reason": "University of Balamand recognizes Orthodox ownership and visit report said the patriarch visited a parish of the community shared with Barshin, but latest exact site activity unknown."
+      }
     ]
   }
 }
