@@ -1442,5 +1442,103 @@
       "Mirăuți is now a monastery. The active Saint John the New chapel and Church of Saint George are distinct premises within the archdiocesan cathedral complex. The same publication identifies both numbered Sadova parishes and both Vama parishes by distinct dedications.",
       "The current church website confirms the Saint Demetrius address and public clergy contact. Where third-party listings disagree on street numbering, the street and parish name are retained pending a direct address."
     ]
+  },
+  "suceava_october_2026_liturgy_venues": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.arhiepiscopiasucevei.ro/mii-de-elevi-si-profesori-suceveni-au-celebrat-ziua-mondiala-a-educatiei-participand-la-sfanta-liturghie/",
+      "https://www.arhiepiscopiasucevei.ro/cercuri-pastorale-desfasurate-protopopiatul-suceava-i/",
+      "https://www.arhiepiscopiasucevei.ro/2026/10/15/"
+    ],
+    "added": [
+      "ro-suceava-adancata-i-demetrius",
+      "ro-suceava-berchisesti-apostles",
+      "ro-suceava-sadau-archangels",
+      "ro-suceava-cajvana-i-archangels",
+      "ro-suceava-cajvana-ii-nativity",
+      "ro-suceava-ciumarna-nicholas",
+      "ro-suceava-cosna-pentecost",
+      "ro-suceava-satu-mare-crucea-archangels",
+      "ro-suceava-deia-demetrius",
+      "ro-suceava-dumbraveni-constantine-helen",
+      "ro-suceava-falticenii-vechi-archangels",
+      "ro-suceava-fetesti-dormition",
+      "ro-suceava-frasin-archangels",
+      "ro-suceava-fratautii-vechi-ii-elias",
+      "ro-suceava-frumosu-nativity",
+      "ro-suceava-gemenea-apostles",
+      "ro-suceava-gramesti-nicholas",
+      "ro-suceava-boureni-humorului-apostles",
+      "ro-suceava-hantesti-ii-demetrius",
+      "ro-suceava-ipotesti-i-archangels",
+      "ro-suceava-lupcina-george",
+      "ro-suceava-malini-apostles",
+      "ro-suceava-panaci-apostles",
+      "ro-suceava-mereni-stephen",
+      "ro-suceava-plopeni-dormition",
+      "ro-suceava-pojorata-john-baptist",
+      "ro-suceava-praxia-constantine-helen",
+      "ro-suceava-preutesti-trinity",
+      "ro-suceava-radauti-elias",
+      "ro-suceava-radauti-parascheva",
+      "ro-suceava-radauti-demetrius",
+      "ro-suceava-burdujeni-constantine-helen",
+      "ro-suceava-burdujeni-protection",
+      "ro-suceava-suceava-spiridon",
+      "ro-suceava-todiresti-constantine-helen",
+      "ro-suceava-parhauti-george",
+      "ro-suceava-costana-george",
+      "ro-suceava-ulma-ascension",
+      "ro-suceava-vatra-dornei-nativity",
+      "ro-suceava-vatra-moldovitei-archangels",
+      "ro-suceava-paltinu-demetrius",
+      "ro-suceava-valea-stanei-apostles",
+      "ro-suceava-vicovu-de-sus-east-entry",
+      "ro-suceava-bivolarie-school-archangels-chapel",
+      "ro-suceava-horodnic-de-sus-healing-spring",
+      "ro-suceava-siret-nativity-john-baptist",
+      "ro-suceava-hantesti-all-saints-church",
+      "ro-suceava-beresti-all-saints-church",
+      "ro-suceava-burdujeni-andrew"
+    ],
+    "notes": [
+      "The archdiocese confirmed October 2026 participation at these named church locations. Some congregations are listed explicitly by numbered parish to distinguish premises that share a dedication. Addresses use the confirmed locality or district where an exact street location could not be corroborated.",
+      "The Saint Andrew church in Burdujeni maintains its own public contact page. It is distinct from the Protection and Saints Constantine and Helen churches. The Holy Trinity references in Suceava are held pending agreement between newer archdiocesan sources about the congregation and the site of regular worship."
+    ]
+  },
+  "suceava_pastoral_circle_worship_venues": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://www.arhiepiscopiasucevei.ro/liturghia-copiilor-de-ziua-mondiala-a-educatiei-74-de-proiecte-inscrise/",
+      "https://www.arhiepiscopiasucevei.ro/cercurile-pastorale-din-protopopiatul-radauti-desfasurate-in-luna-ianuarie-2025/",
+      "https://www.arhiepiscopiasucevei.ro/cercurile-pastorale-din-protopopiatul-radauti-desfasurate-in-luna-februarie-2025/",
+      "https://www.arhiepiscopiasucevei.ro/cercurile-pastorale-din-protopopiatul-campulung-moldovenesc-desfasurate-in-luna-ianuarie-2025/",
+      "https://www.arhiepiscopiasucevei.ro/wp-content/uploads/2024/09/20240905-parohii-urbane.pdf#page=1"
+    ],
+    "added": [
+      "ro-suceava-itcani-ii-apostles",
+      "ro-suceava-radauti-resurrection",
+      "ro-suceava-siret-trinity",
+      "ro-suceava-voitinel-ii-all-saints",
+      "ro-suceava-calinesti-enache-demetrius",
+      "ro-suceava-badeuti-dormition",
+      "ro-suceava-negostina-demetrius",
+      "ro-suceava-milisauti-nativity",
+      "ro-suceava-gropeni-nativity",
+      "ro-suceava-balcauti-protection",
+      "ro-suceava-corni-archangels",
+      "ro-suceava-paraie-holy-voivodes",
+      "ro-suceava-forasti-dormition",
+      "ro-suceava-iacobeni-george",
+      "ro-suceava-vatra-dornei-elias",
+      "ro-suceava-cojoci-nicholas",
+      "ro-suceava-mihaiesti-demetrius",
+      "ro-suceava-saru-bucovinei-parish",
+      "ro-suceava-moroseni-branch-church"
+    ],
+    "notes": [
+      "The schools and neighboring historical structures were checked against the named Orthodox parishes and active branch churches. The Moroșeni chapel is documented in liturgical use under Șaru Bucovinei. The Bădeuți parish is distinct from the nearby monastery.",
+      "The Holy Trinity parish in Siret is documented separately from the Nativity of John the Baptist. The Gropeni Orthodox parish is anchored to the district and priest named in the archdiocesan report."
+    ]
   }
 }

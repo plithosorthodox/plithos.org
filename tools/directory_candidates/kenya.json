@@ -1,19 +1,20 @@
 {
   "v": 1,
   "country": "KE",
-  "checked": "2026-11-15",
+  "checked": "2026-12-16",
   "method": "Current official Alexandrian and Russian Church records were reconciled body by body. Search engines, maps, missionary reports, and general directories were used only to discover possible bodies and coverage gaps. Both current canonical structures are recorded without deciding their competing territorial claims. Unnamed, aggregate-only, historical-only, and third-party-only bodies remain unpublished.",
   "published_summary": {
     "existing_alexandrian_parents": 4,
     "ax-nairobi": 1,
     "ax-kisumu": 0,
     "ax-nieri": 0,
-    "ax-eldoret": 63,
+    "ax-eldoret": 64,
     "alexandrian_worship_bodies": 64,
     "ru-south-africa": 80,
     "russian_roster_total": 136,
     "russian_aggregate_only_remainder": 56,
-    "new_subordinate_bodies": 144
+    "new_subordinate_bodies": 145,
+    "alexandrian_deaneries": 1
   },
   "candidates": [
     {
@@ -171,12 +172,39 @@
         "https://www.patriarchateofalexandria.com/archdioceses/?lang=en",
         "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/"
       ]
+    },
+    {
+      "issue": "Hierarchy and role contact",
+      "result": "The patriarchal account records the synodal elevation on October 7, 2025 and first metropolitan's enthronement in 2026. The area's current own website names the archdiocese and directly publishes its own numbers and current office inbox. Preserve the patriarchal register's earlier role inbox and official Kapsabet postal box. Do not share office phone or website with the individual cathedral.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/enthronisi-toy-protoy-mitropolitoy-elntoret-kai-oloklirosi-tis-patriarchikis-poimantikis-episkepseos-stin-kenya/",
+        "https://eldometropolis.org/about-the-archdiocese/",
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-nieri-kai-oroys-kenyas/"
+      ]
+    },
+    {
+      "issue": "Saint Mark and Saint Makarios",
+      "result": "The official patriarchal and archdiocesan publications both use Saint Mark Orthodox Cathedral in Kapsabet. A directory uses Saints Mark and Makarios at the same locality, without confirming a separate address or service. Keep the existing stable cathedral ID, retain the official caption and town, and hold the extra dedication or potential separate church.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/enthronisi-toy-protoy-mitropolitoy-elntoret-kai-oloklirosi-tis-patriarchikis-poimantikis-episkepseos-stin-kenya/",
+        "https://eldometropolis.org/mr-julius-ordained-to-the-holy-diaconate/",
+        "https://orthodox-world.org/en/i/27233/kenya/rift-valley/kapsabet/church/sts.-mark-and-makarios-orthodox-church"
+      ]
+    },
+    {
+      "issue": "Maraba Deanery and Ratinwet",
+      "result": "The current archdiocese explicitly names Maraba Deanery. A clergy mission notice preserved in the 2023 archive explicitly assigns Virgin Mary Orthodox Church in Ratinwet to it, and Kenya's 2026 official voting site register corroborates the church's precise locality. Keep the 62 other roster bodies with their existing parent until source-by-source assignments are available. The Saint Paisios Maraba directory lead requires exact diocese affiliation and disambiguation against the existing Saint Paisios churches in Iboe and Lebelen.",
+      "sources": [
+        "https://eldometropolis.org/archdiocese-to-host-students-retreat-2026/",
+        "https://ampelonas-trygetes.blogspot.com/2023/09/?m=0",
+        "https://www.iebc.or.ke/uploads/resources/e7qk2EzbkX.pdf#page=134"
+      ]
     }
   ],
   "official_jurisdiction_audit": [
     {
       "jurisdiction": "Patriarchate of Alexandria",
-      "result": "Four current Kenyan eparchial parents are already present. Sixty-three current Eldoret roster bodies and the current Nairobi patriarchal cathedral are publishable. Kisumu and Nyeri remain documented gaps because no accessible current official body-level roster was found.",
+      "result": "Four current Kenyan eparchial parents are already present. Sixty-three current Eldoret roster bodies, the Maraba Deanery, and the Nairobi patriarchal cathedral are published. Kisumu and Nyeri remain documented gaps because no accessible current official body-level roster was found.",
       "sources": [
         "https://www.patriarchateofalexandria.com/archdioceses/?lang=en",
         "https://eldometropolis.org/parishes-clergy/",

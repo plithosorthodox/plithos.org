@@ -6,7 +6,7 @@
   "checked": "2026-11-15",
   "method": "Current official Serbian Church, diocesan, deanery, parish, monastery, foreign-community, and resident metochion rosters establish the published rows. Search engines and maps were used only to discover first-party sources. Only bodies named by a current official source were published. Count-only, inaccessible, dead-link, cross-border, historical, destroyed, duplicate, noncanonical, and insufficiently identified bodies remain here. Overlapping canonical jurisdictions are preserved neutrally.",
   "published_summary": {
-    "sr-backa": 11,
+    "sr-backa": 38,
     "sr-banat": 9,
     "sr-milesevo": 87,
     "sr-nis": 604,
@@ -18,7 +18,7 @@
     "sr-zica": 382,
     "ro-dacia-felix": 3,
     "russia-direct": 3,
-    "total": 1439
+    "total": 1466
   },
   "candidates": [
     {
@@ -339,6 +339,44 @@
         "contacts": "Tovarnik and Banovci share the same assigned priest's Serbian contact numbers as printed by the eparchy in national format. Ilok's Croatia mobile is printed with +385; the additional mobile uses the Serbian domestic prefix. The named role is current on the diocesan roster. No personal details beyond published parish contact fields are included.",
         "anne": "An official Orthodox jurisdiction describes Bishop Jovan's Divine Liturgy and abbess at Saint Anne. The Serbian Patriarchate's August 2020 liturgy report was republished by Orthodox Times. Registry record 41.59 is active in today's government file and independently verifies continued institutional existence. The region's tourism authority confirms the visitor location near Donja Vrijeska. A current regular public worship schedule was not found."
       }
+    },
+    "becej_deanery_current_roster": {
+      "v": 1,
+      "country": "RS",
+      "checked": "2026-12-16",
+      "scope": "All nine named local church communities in the official Bečej deanery roster",
+      "shard_counts": {
+        "sr-backa": {
+          "before": 11,
+          "after": 38
+        }
+      },
+      "coverage": {
+        "communities": 9,
+        "parish_churches": 9,
+        "numbered_parishes": 9,
+        "deanery_contact_updates": 1,
+        "official_phones": 11,
+        "official_emails": 10
+      },
+      "reason": "The current first-party deanery roster links all nine administrative church communities. Their individual diocesan profiles identify church-community office addresses and contacts, published church dedications and named numbered parishes. Vacancy does not remove an identified numbered parish. Street addresses and contact data are not copied from a parish/community office to a worship building unless the first-party profile explicitly identifies the building route.",
+      "held": [
+        {
+          "name": "Nativity of the Theotokos Church in Radičević",
+          "reason": "September 2026 bishop blessed the cross and served at the still-unfinished church site. Consecration of the church itself was not documented.",
+          "source": "https://eparhijabacka.info/2026/09/22/vladika-damaskin-osvetio-krst-za-hram-u-izgradnji-u-radicevicu/"
+        },
+        {
+          "name": "Saint George Church Bečej published email",
+          "reason": "The first-party church address is printed with Cyrillic letters in an otherwise Latin mailbox. Keep the separately published ASCII address for the church community, and the direct worship venue telephone. No corrected spelling is assumed.",
+          "source": "https://eparhijabacka.info/crkvena-opstina-becej/"
+        },
+        {
+          "name": "Listed cemetery chapels and holy spring",
+          "reason": "Seven leads are in the local diocesan profiles. Additional current worship or exact placement verification is in progress. They are not part of this packet.",
+          "source": "https://eparhijabacka.info/arhijerejsko-namesnistvo-becejsko/"
+        }
+      ]
     }
   },
   "current_priboj_deanery_review": {

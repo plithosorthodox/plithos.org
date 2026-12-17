@@ -246,11 +246,56 @@ ELDORET_LIST = [
 ]
 
 
+ELDORET_MARABA_DEANERY = {
+    "id": "ke-ax-eldoret-maraba-deanery",
+    "parent": "ax-eldoret",
+    "kind": "diocese",
+    "rank": "Deanery",
+    "name": "Maraba Deanery",
+    "local": "Maraba Deanery",
+    "seat": "Maraba",
+    "country": "KE",
+    "checked": "2026-12-16",
+    "sources": [
+        "https://eldometropolis.org/archdiocese-to-host-students-retreat-2026/",
+        "https://ampelonas-trygetes.blogspot.com/2023/09/?m=0",
+        "https://www.iebc.or.ke/uploads/resources/e7qk2EzbkX.pdf#page=134"
+    ]
+}
+ELDORET_UPDATES = {
+    "ke-ax-eldoret-st-mark-cathedral-kapsabet": {
+        "name": "Saint Mark Orthodox Cathedral in Kapsabet",
+        "local": "St. Mark Orthodox Cathedral Kapsabet",
+        "dedication": "Saint Mark the Apostle and Evangelist",
+        "checked": "2026-12-16",
+        "address": [
+            "Kapsabet, Nandi County, Kenya"
+        ],
+        "sources": [
+            "https://www.patriarchateofalexandria.com/enthronisi-toy-protoy-mitropolitoy-elntoret-kai-oloklirosi-tis-patriarchikis-poimantikis-episkepseos-stin-kenya/",
+            "https://eldometropolis.org/mr-julius-ordained-to-the-holy-diaconate/"
+        ]
+    },
+    "ke-ax-eldoret-virgin-mary-ratinwet": {
+        "parent": "ke-ax-eldoret-maraba-deanery",
+        "address": [
+            "Ratinwet, Kemeloi-Maraba, Aldai, Nandi County, Kenya"
+        ],
+        "checked": "2026-12-16",
+        "sources": [
+            "https://eldometropolis.org/branch/virgin-mary-ratinwet/",
+            "https://www.iebc.or.ke/uploads/resources/e7qk2EzbkX.pdf#page=134",
+            "https://ampelonas-trygetes.blogspot.com/2023/09/?m=0"
+        ]
+    }
+}
+
+
 def eldoret_rows():
-    rows = []
+    rows = [ELDORET_MARABA_DEANERY]
     for slug, name, seat, rank in ELDORET_LIST:
         detail = "https://eldometropolis.org/branch/%s/" % slug
-        rows.append(body(
+        entry = body(
             "ke-ax-eldoret-%s" % slug,
             "ax-eldoret",
             name,
@@ -258,7 +303,9 @@ def eldoret_rows():
             seat,
             rank,
             [ELDORET_ROSTER, detail, AX_ELDORET],
-        ))
+        )
+        entry.update(ELDORET_UPDATES.get(entry["id"], {}))
+        rows.append(entry)
     return rows
 
 
@@ -677,10 +724,10 @@ EXPECTED = {
     "ax-nairobi": 1,
     "ax-kisumu": 0,
     "ax-nieri": 0,
-    "ax-eldoret": 63,
+    "ax-eldoret": 64,
     "ru-south-africa": 80,
 }
-EXPECTED_TOTAL = 144
+EXPECTED_TOTAL = 145
 ENGLISH_NAMES = {
     row["id"]: row["name"]
     for rows in ROWS.values()
@@ -724,6 +771,7 @@ def build():
     total = 0
     for parent, source_rows in ROWS.items():
         rows = []
+        branch_seen = {parent}
         for source in source_rows:
             row = clean(source)
             row_id = row.get("id")
@@ -731,11 +779,15 @@ def build():
                 raise ValueError("duplicate or missing id: %s" % row_id)
             if not re.fullmatch(r"[a-z0-9-]+", row_id):
                 raise ValueError("%s is not a stable ASCII id" % row_id)
-            if row.get("parent") != parent:
+            if row.get("parent") not in branch_seen:
                 raise ValueError("%s hangs off the wrong parent" % row_id)
             if row.get("country") != "KE":
                 raise ValueError("%s is outside Kenya" % row_id)
-            if row.get("kind") != "parish":
+            if row.get("kind") == "diocese":
+                if row_id != ELDORET_MARABA_DEANERY["id"] or row.get("rank") != "Deanery":
+                    raise ValueError("%s has an unsupported deanery" % row_id)
+                branch_seen.add(row_id)
+            elif row.get("kind") != "parish":
                 raise ValueError("%s has an unsupported kind" % row_id)
             if not row.get("name") or not row.get("local"):
                 raise ValueError("%s lacks a usable name" % row_id)
@@ -774,7 +826,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("Kenya: 144 current officially named bodies under 5 existing "
+    print("Kenya: 145 current officially named bodies under 5 existing "
           "Alexandrian and Russian diocesan parents")
     return 0
 

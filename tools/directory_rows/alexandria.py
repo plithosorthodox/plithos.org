@@ -441,17 +441,19 @@ ROWS = [
 
  # ---------------------------------------------- dioceses of the Throne
  dict(id="ax-arusha", parent="alexandria",
-      name="Holy Diocese of Arusha and Central Tanzania",
-      rank="Diocese",
-      local=u"ΙΕΡΑ ΕΠΙΣΚΟΠΗ ΑΡΟΥΣΑΣ ΚΑΙ ΚΕΝΤΡΙΚΗΣ ΤΑΝΖΑΝΙΑΣ",
+      name="Holy Metropolis of Arusha and Central Tanzania",
+      rank="Metropolis",
+      local=u"ΙΕΡΑ ΜΗΤΡΟΠΟΛΗ ΑΡΟΥΣΑΣ ΚΑΙ ΚΕΝΤΡΙΚΗΣ ΤΑΝΖΑΝΙΑΣ",
       seat="Arusha", country="TZ",
       address=["Bishopric of Arusa and Central Tanzania, P.O. Box 623, Iringa, Tanzania, East Africa."],
       emails=["agathonikosn@gmail.com"],
       phones=["+255744040103"],
       contact_sources=[AX + "holy-diocese-of-arusha-and-central-tanzania/?lang=en"],
       contact_checked="2026-11-15",
-      sources=[AX + "iera-episkopi-aroysas-kai-kentrikis-tanzanias/",
-               AX + "holy-diocese-of-arusha-and-central-tanzania/?lang=en"]),
+      sources=[
+          "https://www.patriarchateofalexandria.com/1i-imera-tis-ierarchias-toy-patriarcheioy-alexandreias-anakoinothen/",
+          "https://orthodoxmission.org.gr/2026/12/cathedral-church-and-monastery-in-central-tanzania/",
+          "https://www.patriarchateofalexandria.com/archdioceses/holy-diocese-of-arusha-and-central-tanzania/?lang=en"]),
 
  dict(id="ax-gaborone", parent="alexandria",
       name="Holy Diocese of Gaborone and Botswana",
@@ -589,13 +591,16 @@ ROWS = [
                AX + "holy-diocese-of-nieri-and-mount-kenya-2/?lang=en"]),
 
  dict(id="ax-eldoret", parent="alexandria",
-      name="Holy Diocese of Eldoret and Northern Kenya",
-      rank="Diocese",
-      local=u"ΙΕΡΑ ΕΠΙΣΚΟΠΗ ΕΛΝΤΟΡΕΤ ΚΑΙ ΒΟΡΕΙΟΥ ΚΕΝΥΑΣ",
+      name="Holy Metropolis of Eldoret and Northern Kenya",
+      rank="Metropolis",
+      local=u"ΙΕΡΑ ΜΗΤΡΟΠΟΛΗ ΕΛΝΤΟΡΕΤ ΚΑΙ ΒΟΡΕΙΟΥ ΚΕΝΥΑΣ",
       seat="Kapsabet", country="KE",
+      site="https://eldometropolis.org/",
       address=["Orthodox Bishopric of Eldoret and Northen Kenya, P.O. Box 447-30300, Kapsabet, Kenya."],
-      sources=[AX + "iera-episkopi-nieri-kai-oroys-kenyas/",
-               AX + "holy-diocese-of-nieri-and-mount-kenya/?lang=en"]),
+      sources=[
+          "https://www.patriarchateofalexandria.com/enthronisi-toy-protoy-mitropolitoy-elntoret-kai-oloklirosi-tis-patriarchikis-poimantikis-episkepseos-stin-kenya/",
+          "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-nieri-kai-oroys-kenyas/",
+          "https://eldometropolis.org/about-the-archdiocese/"]),
 
  dict(id="ax-toliara", parent="alexandria",
       name="Holy Diocese of Toliara and Southern Madagascar",

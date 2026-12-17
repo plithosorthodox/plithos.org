@@ -19,6 +19,7 @@ from pathlib import Path
 
 
 CHECKED = "2026-11-15"
+FOLLOWUP_CHECKED = "2026-12-16"
 ROOT = Path(__file__).resolve().parent.parent
 CANDIDATE_LEDGER = ROOT / "tools/directory_candidates/tanzania.json"
 AX = "https://www.patriarchateofalexandria.com/"
@@ -39,10 +40,6 @@ AX_PARASKEVI = ax(
     "i-kardia-tis-tanzanias-ypodechthike-ton-patriarchi-alexandreias/")
 AX_ARUSHA = ax(
     "archdioceses/holy-diocese-of-arusha-and-central-tanzania/?lang=en")
-AX_ANNUNCIATION = ax(
-    "i-orthodoxia-stin-tanzania-ayxanei-kai-karpoforei/")
-AX_ANNUNCIATION_CATHEDRAL = ax(
-    "afixi-toy-alexandrinoy-prokathimenoy-stin-tanzania/")
 AX_BUKOBA = ax(
     "archdioceses/holy-diocese-of-bukoba-and-west-tanzania/?lang=en")
 AX_BUKOBA_VISIT = ax("anastaseos-imera-stin-episkopi-mpoykompas/")
@@ -83,13 +80,483 @@ ROWS = {
             [AX_PARASKEVI, AX_IRINOPOLIS], "Dar es Salaam"),
     ],
     "ax-arusha": [
-        row(
-            "tz-ax-arusha-annunciation-cathedral",
-            "ax-arusha", "parish", "Cathedral",
-            "Annunciation of the Theotokos Cathedral in Arusha",
-            "Καθεδρικός Ιερός Ναός Ευαγγελισμού της Θεοτόκου Αρούσας",
-            [AX_ANNUNCIATION_CATHEDRAL, AX_ANNUNCIATION, AX_ARUSHA],
-            "Arusha"),
+        {
+            "id": "tz-ax-arusha-annunciation-cathedral",
+            "parent": "ax-arusha",
+            "name": "Annunciation of the Theotokos Cathedral in Arusha",
+            "local": "Καθεδρικός Ιερός Ναός Ευαγγελισμού της Θεοτόκου Αρούσας",
+            "kind": "parish",
+            "rank": "Cathedral",
+            "country": "TZ",
+            "seat": "Arusha",
+            "address": [
+                "Saint Constantine's International School, Dodoma Road, Burka, Arusha, Tanzania"
+            ],
+            "services": [
+                "Services on a Sunday morning for the local community."
+            ],
+            "dedication": "Annunciation of the Theotokos",
+            "checked": "2026-12-16",
+            "sources": [
+                "https://www.patriarchateofalexandria.com/arrival-of-the-alexandrian-primate-in-tanzania/?lang=en&print=print",
+                "https://ierapostolikistegi.gr/en/our-work/orthodox-testimony/mission-center-of-arusha/",
+                "https://scis.sc.tz/faq/faq-swahili-english/"
+            ]
+        },
+        {
+            "id": "tz-ax-dodoma-nala-holy-trinity",
+            "parent": "ax-arusha",
+            "name": "Holy Trinity Orthodox Church in Dodoma",
+            "local": "Ιερός Ναός Αγίας Τριάδος Ντοντόμας",
+            "kind": "parish",
+            "rank": "Parish",
+            "country": "TZ",
+            "seat": "Dodoma",
+            "checked": "2026-12-16",
+            "address": [
+                "Nala, Dodoma, Tanzania"
+            ],
+            "sources": [
+                "https://ierapostolikistegi.gr/en/blessing-of-the-opening-of-the-first-orthodox-church-in-tanzanias-new-capital/",
+                "https://orthodoxmission.org.gr/2026/10/i-mission-in-central-tanzania-4/",
+                "https://www.oag.go.tz/uploads/documents/en-1773033342-6%20March%202026%20%281%29.pdf#page=188"
+            ],
+            "dedication": "Holy Trinity"
+        },
+        {
+            "id": "tz-ax-iringa-episcopal-district",
+            "parent": "ax-arusha",
+            "name": "Episcopal District of Iringa",
+            "local": "Αρχιερατική Περιφέρεια Ιρίγκα",
+            "kind": "diocese",
+            "rank": "Episcopal District",
+            "country": "TZ",
+            "seat": "Iringa",
+            "checked": "2026-12-16",
+            "address": [
+                "Kidamali, Nzihi, Iringa, Tanzania"
+            ],
+            "sources": [
+                "https://ierapostolikistegi.gr/en/the-nativity-of-the-theotokos-in-the-heart-of-africa/",
+                "https://ierapostolikistegi.gr/en/our-work/orthodox-testimony/mission-center-of-iringa/",
+                "https://ierapostolikistegi.gr/en/the-first-feast-of-venerable-chrysostomos-the-missionary-in-tanzania/"
+            ]
+        },
+        {
+            "id": "tz-ax-kidamali-saints-george-our-lady-kykkos",
+            "parent": "ax-arusha",
+            "name": "Church of Saint George and Our Lady of Kykkos in Kidamali",
+            "local": "Ιερός Ναός Αγίου Γεωργίου και Παναγίας του Κύκκου",
+            "kind": "parish",
+            "rank": "Church",
+            "country": "TZ",
+            "seat": "Kidamali",
+            "checked": "2026-12-16",
+            "address": [
+                "Kidamali, Nzihi, Iringa, Tanzania"
+            ],
+            "sources": [
+                "https://ierapostolikistegi.gr/en/our-work/orthodox-testimony/mission-center-of-iringa/",
+                "https://ierapostolikistegi.gr/en/the-first-feast-of-venerable-chrysostomos-the-missionary-in-tanzania/",
+                "https://www.oag.go.tz/uploads/documents/en-1773033342-6%20March%202026%20%281%29.pdf#page=158"
+            ],
+            "dedication": "Saint George and Our Lady of Kykkos"
+        },
+        {
+            "id": "tz-ax-kidamali-andronicus-athanasia",
+            "parent": "ax-arusha",
+            "name": "Church of Saints Andronicus and Athanasia in Kidamali",
+            "local": "Ιερός Ναός Αγίων Ανδρονίκου και Αθανασίας",
+            "kind": "parish",
+            "rank": "Church",
+            "country": "TZ",
+            "seat": "Kidamali",
+            "checked": "2026-12-16",
+            "address": [
+                "Kidamali, Nzihi, Iringa, Tanzania"
+            ],
+            "sources": [
+                "https://ierapostolikistegi.gr/en/our-work/orthodox-testimony/mission-center-of-iringa/",
+                "https://www.patriarchateofalexandria.com/enthronisi-toy-theofil-episkopoy-aroysas-kai-kentrikis-tanzanias/",
+                "https://www.oag.go.tz/uploads/documents/en-1773033342-6%20March%202026%20%281%29.pdf#page=158"
+            ],
+            "dedication": "Saints Andronicus and Athanasia"
+        },
+        {
+            "id": "tz-ax-kidamali-archangel-michael-monastery",
+            "parent": "ax-arusha",
+            "name": "Monastery of the Holy Archangel Michael in Kidamali",
+            "local": "Ιερά Μονή Αρχαγγέλου Μιχαήλ Κινταμάλι",
+            "kind": "monastery",
+            "rank": "Monastery",
+            "country": "TZ",
+            "seat": "Kidamali",
+            "checked": "2026-12-16",
+            "address": [
+                "Kidamali, Nzihi, Iringa, Tanzania"
+            ],
+            "sources": [
+                "https://orthodoxmission.org.gr/2026/12/cathedral-church-and-monastery-in-central-tanzania/",
+                "https://ierapostolikistegi.gr/en/the-feast-of-the-synaxis-of-the-holy-archangels-at-the-holy-monastery-of-archangel-michael-in-central-tanzania/",
+                "https://ierapostolikistegi.gr/en/our-work/orthodox-testimony/mission-center-of-iringa/"
+            ],
+            "dedication": "Holy Archangel Michael"
+        },
+        {
+            "id": "tz-ax-nduli-saint-anthony",
+            "parent": "ax-arusha",
+            "name": "Church of Saint Anthony the Great in Nduli",
+            "local": "Ιερός Ναός Αγίου Αντωνίου στο Ντούλι",
+            "kind": "parish",
+            "rank": "Church",
+            "country": "TZ",
+            "seat": "Nduli",
+            "checked": "2026-12-16",
+            "address": [
+                "Nduli, Iringa, Tanzania"
+            ],
+            "sources": [
+                "https://ierapostolikistegi.gr/en/the-holy-church-of-saint-anthony-in-nduli-restored-to-the-dignity-befitting-the-house-of-god/",
+                "https://ajutorpentrutanzania.ro/cum-este-biserica-ortodoxa-din-tanzania"
+            ],
+            "dedication": "Saint Anthony the Great"
+        },
+        {
+            "id": "tz-ax-singida-saint-nektarios",
+            "parent": "ax-arusha",
+            "name": "Church of Saint Nektarios in Singida",
+            "local": "Ιερός Ναός Αγίου Νεκταρίου στη Σιγκίντα",
+            "kind": "parish",
+            "rank": "Church",
+            "country": "TZ",
+            "seat": "Singida",
+            "checked": "2026-12-16",
+            "address": [
+                "Singida, Tanzania"
+            ],
+            "sources": [
+                "https://ierapostolikistegi.gr/en/missionary-journey-to-singida/",
+                "https://ierapostolikistegi.gr/en/meals-of-love-on-pascha-sunday/",
+                "https://ierapostolikistegi.gr/en/pastoral-visit-of-his-eminence-metropolitan-agathonikos-of-arusha-to-singida-for-the-feast-of-the-transfiguration-of-our-saviour/"
+            ],
+            "dedication": "Saint Nektarios"
+        },
+        {
+            "id": "tz-ax-matalawe-holy-apostles-peter-paul",
+            "parent": "ax-arusha",
+            "name": "Parish of the Holy Apostles Peter and Paul in Matalawe",
+            "local": "Ενορία Αγίων Αποστόλων Πέτρου και Παύλου στο Ματαλάουε",
+            "kind": "parish",
+            "rank": "Parish",
+            "country": "TZ",
+            "seat": "Matalawe",
+            "checked": "2026-12-16",
+            "address": [
+                "Matalawe, Iringa, Tanzania"
+            ],
+            "sources": [
+                "https://ierapostolikistegi.gr/en/the-feast-of-the-holy-apostles-peter-and-paul-celebrated-in-a-thatched-hut-in-central-tanzania-an-appeal-for-the-construction-of-a-new-orthodox-church/",
+                "https://orthodoxmission.org.gr/2026/08/i-the-logic-of-orthodox-witness-in-the-heart-of-africa/",
+                "https://ierapostolikistegi.gr/en/divine-liturgy-in-a-humble-thatched-hut-in-matalawe-central-tanzania/"
+            ],
+            "dedication": "Holy Apostles Peter and Paul"
+        },
+        {
+            "id": "tz-ax-makambako-saint-george-karslides",
+            "parent": "ax-arusha",
+            "name": "Church of Saint George Karslides in Makambako",
+            "local": "Ιερός Ναός Αγίου Γεωργίου Καρσλίδη στο Μακαμπάκο",
+            "kind": "parish",
+            "rank": "Church",
+            "country": "TZ",
+            "seat": "Makambako",
+            "checked": "2026-12-16",
+            "address": [
+                "Makambako, Njombe, Tanzania"
+            ],
+            "sources": [
+                "https://ierapostolikistegi.gr/en/the-feast-of-saint-george-of-karslidis-in-makambako-tanzania/",
+                "https://orthodox-world.org/es/dt/400/2/diocese-of-arusha"
+            ],
+            "dedication": "Saint George Karslides"
+        },
+        {
+            "id": "tz-ax-kipera-constantine-helena",
+            "parent": "ax-arusha",
+            "name": "Church of Saints Constantine and Helen in Kipera",
+            "local": "Ιερός Ναός Αγίων Κωνσταντίνου και Ελένης στην Κιπέρα",
+            "kind": "parish",
+            "rank": "Church",
+            "country": "TZ",
+            "seat": "Kipera",
+            "checked": "2026-12-16",
+            "address": [
+                "Kipera, Nzihi, Iringa, Tanzania"
+            ],
+            "sources": [
+                "https://ierapostolikistegi.gr/en/water-once-again-for-the-thirsty-lips-of-the-children/",
+                "https://vema.com.au/the-feast-of-christmas-celebrated-in-tanzania/",
+                "https://www.oag.go.tz/uploads/documents/en-1773033342-6%20March%202026%20%281%29.pdf#page=158"
+            ],
+            "dedication": "Saints Constantine and Helen"
+        },
+        {
+            "id": "tz-ax-makota-life-giving-spring",
+            "parent": "ax-arusha",
+            "name": "Church of the Life-Giving Spring in Makota",
+            "local": "Ιερός Ναός Ζωοδόχου Πηγής στη Μακότα",
+            "kind": "parish",
+            "rank": "Church",
+            "country": "TZ",
+            "seat": "Makota",
+            "checked": "2026-12-16",
+            "address": [
+                "Makota, Iringa, Tanzania"
+            ],
+            "sources": [
+                "https://ierapostolikistegi.gr/en/the-feast-of-the-life-giving-spring-and-the-beautification-of-a-church-in-the-holy-metropolis-of-arusha/",
+                "https://doxologia.ro/satele-makota-nyamahana-sarbatoare-de-izvorul-tamaduirii",
+                "https://www.dfc.gov/sites/default/files/esia/2014/makota/ESIA_Report_Makota.pdf#page=62"
+            ],
+            "dedication": "Life-Giving Spring"
+        },
+        {
+            "id": "tz-ax-nyamahana-life-giving-spring",
+            "parent": "ax-arusha",
+            "name": "Church of the Life-Giving Spring in Nyamahana",
+            "local": "Ιερός Ναός Ζωοδόχου Πηγής στη Νιαμαχάνα",
+            "kind": "parish",
+            "rank": "Church",
+            "country": "TZ",
+            "seat": "Nyamahana",
+            "checked": "2026-12-16",
+            "address": [
+                "Nyamahana, Mlowa, Iringa, Tanzania"
+            ],
+            "sources": [
+                "https://ierapostolikistegi.gr/en/the-feast-of-the-life-giving-spring-and-the-beautification-of-a-church-in-the-holy-metropolis-of-arusha/",
+                "https://doxologia.ro/satele-makota-nyamahana-sarbatoare-de-izvorul-tamaduirii",
+                "https://documents1.worldbank.org/curated/en/099020124121522488/pdf/P1656601ec8e2503f1b8e8128f396c53d97.pdf#page=173"
+            ],
+            "dedication": "Life-Giving Spring"
+        },
+        {
+            "id": "tz-ax-iringa-ipwasi-annunciation",
+            "parent": "tz-ax-iringa-episcopal-district",
+            "name": "Church of the Annunciation of the Theotokos in Ipwasi",
+            "local": "Ιερός Ναός Ευαγγελισμού της Θεοτόκου στο Ιποάσι",
+            "kind": "parish",
+            "rank": "Church",
+            "country": "TZ",
+            "seat": "Ipwasi",
+            "checked": "2026-12-16",
+            "address": [
+                "Ipwasi, Iringa, Tanzania"
+            ],
+            "sources": [
+                "https://ierapostolikistegi.gr/en/the-nativity-of-the-theotokos-in-the-heart-of-africa/",
+                "https://ajutorpentrutanzania.ro/cum-este-biserica-ortodoxa-din-tanzania",
+                "https://mapcarta.com/N1489195795"
+            ],
+            "dedication": "Annunciation of the Theotokos"
+        },
+        {
+            "id": "tz-ax-kitisi-saint-stylianos",
+            "parent": "ax-arusha",
+            "name": "Church of Saint Stylianos in Kitisi",
+            "local": "Ιερός Ναός Αγίου Στυλιανού στο Κιτίσι",
+            "kind": "parish",
+            "rank": "Church",
+            "country": "TZ",
+            "seat": "Kitisi",
+            "checked": "2026-12-16",
+            "address": [
+                "Kitisi, Idodi, Iringa, Tanzania"
+            ],
+            "sources": [
+                "https://orthodoxmission.org.gr/2026/08/nea-geotrisi-a-poor-village-in-tanzania/",
+                "https://ajutorpentrutanzania.ro/cum-este-biserica-ortodoxa-din-tanzania",
+                "https://www.nbs.go.tz/nbs/takwimu/census2012/Village_Statistics%28ondoa%29.pdf#page=205"
+            ],
+            "dedication": "Saint Stylianos"
+        },
+        {
+            "id": "tz-ax-idodi-saint-paraskevi",
+            "parent": "ax-arusha",
+            "name": "Church of Saint Paraskevi of Epivates in Idodi",
+            "local": "Ιερός Ναός Αγίας Παρασκευής της Επιβατινής στο Ιντόντι",
+            "kind": "parish",
+            "rank": "Church",
+            "country": "TZ",
+            "seat": "Idodi",
+            "checked": "2026-12-16",
+            "address": [
+                "Idodi, Iringa, Tanzania"
+            ],
+            "sources": [
+                "https://ierapostolikistegi.gr/en/new-borehole-constructed-by-the-holy-metropolis-of-arusha-in-idodi-village/",
+                "https://ierapostolikistegi.gr/en/for-i-was-hungry-and-you-gave-me-food-to-eat-matthew-2535/",
+                "https://ajutorpentrutanzania.ro/cum-este-biserica-ortodoxa-din-tanzania"
+            ],
+            "dedication": "Saint Paraskevi of Epivates"
+        },
+        {
+            "id": "tz-ax-tungamalenga-saint-john-baptist",
+            "parent": "ax-arusha",
+            "name": "Church of Saint John the Forerunner in Tungamalenga",
+            "local": "Ιερός Ναός Τιμίου Προδρόμου στην Τουνγκαμαλένγκα",
+            "kind": "parish",
+            "rank": "Church",
+            "country": "TZ",
+            "seat": "Tungamalenga",
+            "checked": "2026-12-16",
+            "address": [
+                "Tungamalenga, Iringa, Tanzania"
+            ],
+            "sources": [
+                "https://ierapostolikistegi.gr/en/inauguration-of-our-new-borehole-in-tanzania/",
+                "https://ajutorpentrutanzania.ro/cum-este-biserica-ortodoxa-din-tanzania"
+            ],
+            "dedication": "Saint John the Forerunner"
+        },
+        {
+            "id": "tz-ax-iringa-igangidungu-transfiguration",
+            "parent": "ax-arusha",
+            "name": "Church of the Transfiguration of the Saviour in Igangidung'u",
+            "local": "Ιερός Ναός Μεταμορφώσεως του Σωτήρος",
+            "kind": "parish",
+            "rank": "Church",
+            "country": "TZ",
+            "seat": "Igangidung'u",
+            "checked": "2026-12-16",
+            "address": [
+                "Igangidung'u, Kihanga, Iringa, Tanzania"
+            ],
+            "sources": [
+                "https://ierapostolikistegi.gr/en/pastoral-visit-of-his-eminence-metropolitan-agathonikos-of-arusha-to-singida-for-the-feast-of-the-transfiguration-of-our-saviour/",
+                "https://ajutorpentrutanzania.ro/cum-este-biserica-ortodoxa-din-tanzania",
+                "https://hfrs.moh.go.tz/web/index.php?facility_code=101529-6&r=portal%2Fpdf-facility-detail#page=1"
+            ],
+            "dedication": "Transfiguration of the Saviour"
+        },
+        {
+            "id": "tz-ax-ilala-simba-saint-panteleimon",
+            "parent": "ax-arusha",
+            "name": "Church of Saint Panteleimon in Ilalasimba",
+            "local": "Ιερός Ναός Αγίου Παντελεήμονος στην Ιλαλασίμπα",
+            "kind": "parish",
+            "rank": "Church",
+            "country": "TZ",
+            "seat": "Ilalasimba",
+            "checked": "2026-12-16",
+            "address": [
+                "Ilalasimba, Iringa, Tanzania"
+            ],
+            "sources": [
+                "https://ierapostolikistegi.gr/en/our-new-borehole-in-ilalasimba/",
+                "https://ierapostolikistegi.gr/en/solemn-feast-of-saint-panteleimon-in-ilalasimba/",
+                "https://www.oag.go.tz/uploads/documents/en-1773033342-6%20March%202026%20%281%29.pdf#page=158"
+            ],
+            "dedication": "Saint Panteleimon"
+        },
+        {
+            "id": "tz-ax-masege-paisios-luke",
+            "parent": "ax-arusha",
+            "name": "Church of Saints Paisios the Athonite and Luke the Physician in Masege",
+            "local": "Ιερός Ναός Αγίων Παϊσίου του Αγιορείτου και Λουκά του Ιατρού στο Μασέγκε",
+            "kind": "parish",
+            "rank": "Church",
+            "country": "TZ",
+            "seat": "Masege",
+            "checked": "2026-12-16",
+            "address": [
+                "Masege, Tanzania"
+            ],
+            "sources": [
+                "https://ierapostolikistegi.gr/en/the-sunday-of-the-samaritan-woman-in-the-holy-metropolis-of-arusha-divine-liturgy-baptisms-and-meals-of-love-charity-meals/",
+                "https://ierapostolikistegi.gr/en/holy-church-of-st-paisios-the-athonite-and-st-luke-the-surgeon-in-mashege/",
+                "https://ierapostolikistegi.gr/en/divine-liturgy-in-honor-of-saint-paisios-at-the-highest-altitude-church-dedicated-to-his-memory-in-the-world/"
+            ],
+            "dedication": "Saints Paisios the Athonite and Luke the Physician"
+        },
+        {
+            "id": "tz-ax-mlowa-holy-archangels",
+            "parent": "ax-arusha",
+            "name": "Church of the Holy Archangels in Mlowa",
+            "local": "Ιερός Ναός Αγίων Αρχαγγέλων",
+            "kind": "parish",
+            "rank": "Church",
+            "country": "TZ",
+            "seat": "Mlowa",
+            "checked": "2026-12-16",
+            "address": [
+                "Mlowa, Iringa, Tanzania"
+            ],
+            "sources": [
+                "https://ierapostolikistegi.gr/en/christmas-in-tanzania-2/",
+                "https://ajutorpentrutanzania.ro/cum-este-biserica-ortodoxa-din-tanzania",
+                "https://orthodoxmission.org.gr/2012/10/%CE%B4%CE%B9%CE%B1%CE%B2%CE%AC%CF%82-%CE%B5%CE%B9%CF%82-%CF%84%CE%B1%CE%BD%CE%B6%CE%B1%CE%BD%CE%AF%CE%B1%CE%BD-%CE%B2%CE%BF%CE%AE%CE%B8%CE%B7%CF%83%CE%BF%CE%BD-%CE%B7%CE%BC%CE%AF%CE%BD/"
+            ],
+            "dedication": "Holy Archangels Michael and Gabriel"
+        },
+        {
+            "id": "tz-ax-kiwele-saints-evlambios-evlambia",
+            "parent": "ax-arusha",
+            "name": "Church of Saints Evlambios and Evlambia in Kiwele",
+            "local": "Ιερός Ναός Αγίων Ευλαμπίου και Ευλαμπίας",
+            "kind": "parish",
+            "rank": "Church",
+            "country": "TZ",
+            "seat": "Kiwele",
+            "checked": "2026-12-16",
+            "address": [
+                "Kiwele, Iringa, Tanzania"
+            ],
+            "sources": [
+                "https://ierapostolikistegi.gr/en/for-i-was-hungry-and-you-gave-me-food-to-eat-matthew-2535/",
+                "https://ajutorpentrutanzania.ro/cum-este-biserica-ortodoxa-din-tanzania"
+            ],
+            "dedication": "Saints Evlambios and Evlambia"
+        },
+        {
+            "id": "tz-ax-msisina-saint-christodoulos",
+            "parent": "ax-arusha",
+            "name": "Church of Saint Christodoulos in Msisina",
+            "local": "Ιερός Ναός Αγίου Χριστοδούλου",
+            "kind": "parish",
+            "rank": "Church",
+            "country": "TZ",
+            "seat": "Msisina",
+            "checked": "2026-12-16",
+            "address": [
+                "Msisina, Iringa, Tanzania"
+            ],
+            "sources": [
+                "https://ierapostolikistegi.gr/en/for-i-was-hungry-and-you-gave-me-food-to-eat-matthew-2535/",
+                "https://ajutorpentrutanzania.ro/cum-este-biserica-ortodoxa-din-tanzania",
+                "https://polis.bunge.go.tz/members/608/contributions"
+            ],
+            "dedication": "Saint Christodoulos"
+        },
+        {
+            "id": "tz-ax-makombe-saint-parthenius",
+            "parent": "ax-arusha",
+            "name": "Parish of Saint Parthenius in Makombe",
+            "local": "Parohia Ortodoxă Sfântul Partenie din Makombe",
+            "kind": "parish",
+            "rank": "Parish",
+            "country": "TZ",
+            "seat": "Makombe",
+            "checked": "2026-12-16",
+            "address": [
+                "Makombe, Iringa, Tanzania"
+            ],
+            "sources": [
+                "https://basilica.ro/en/romanian-orthodox-well-project-makombe-tanzania/",
+                "https://www.nbs.go.tz/nbs/takwimu/census2012/Village_Statistics%28ondoa%29.pdf#page=205"
+            ],
+            "dedication": "Saint Parthenius"
+        },
     ],
     "ax-bukoba": [
         row(
@@ -249,9 +716,9 @@ ROWS = {
     ],
 }
 
-EXPECTED = {"ax-irinopolis": 1, "ax-arusha": 1, "ax-bukoba": 2,
+EXPECTED = {"ax-irinopolis": 1, "ax-arusha": 24, "ax-bukoba": 2,
             "ru-south-africa": 19}
-EXPECTED_TOTAL = 23
+EXPECTED_TOTAL = 46
 EXPECTED_RUSSIAN_DEANERIES = 2
 EXPECTED_RUSSIAN_PARISHES = 17
 EXPECTED_RUSSIAN_ROSTER_PARISHES = 31
@@ -259,6 +726,7 @@ ALLOWED_KINDS = {"diocese", "parish", "monastery"}
 ALLOWED_RANKS = {
     "Deanery", "Parish", "Church", "Cathedral",
     "Metropolitan Cathedral", "Monastery", "Church Under Construction",
+    "Episcopal District",
 }
 ENGLISH_NAMES = {r["id"]: r["name"] for rows in ROWS.values() for r in rows}
 ENGLISH_SEATS = {
@@ -297,7 +765,7 @@ def validate_row(item, branch_parent, branch_seen):
         raise ValueError("%s has an unsupported kind" % row_id)
     if item.get("rank") not in ALLOWED_RANKS:
         raise ValueError("%s has an unsupported rank" % row_id)
-    if item.get("rank") == "Deanery":
+    if item.get("rank") in {"Deanery", "Episcopal District"}:
         if item.get("kind") != "diocese" or item.get("parent") != branch_parent:
             raise ValueError("%s has malformed deanery hierarchy" % row_id)
     elif item.get("kind") == "diocese":
@@ -351,17 +819,17 @@ def validate_candidate_ledger():
     ledger = json.loads(CANDIDATE_LEDGER.read_text(encoding="utf-8"))
     if ledger.get("v") != 1 or ledger.get("country") != "TZ":
         raise ValueError("Tanzania candidate ledger has the wrong schema")
-    if ledger.get("checked") != CHECKED:
+    if ledger.get("checked") != FOLLOWUP_CHECKED:
         raise ValueError("Tanzania candidate ledger check date is out of sync")
     expected = {
         "existing_alexandrian_parents": 3,
-        "alexandrian_subordinate_bodies": 4,
+        "alexandrian_subordinate_bodies": EXPECTED_TOTAL - EXPECTED["ru-south-africa"],
         "ru-south-africa": 19,
         "russian_named_deaneries": 2,
         "russian_named_parishes": 17,
         "russian_roster_total_parishes": 31,
         "russian_aggregate_only_remainder": 14,
-        "new_subordinate_bodies": 23,
+        "new_subordinate_bodies": EXPECTED_TOTAL,
     }
     if ledger.get("published_summary") != expected:
         raise ValueError("Tanzania candidate ledger totals are out of sync")
@@ -411,7 +879,7 @@ def main():
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
     else:
-        print("Tanzania: 23 current officially named subordinate bodies "
+        print("Tanzania: 46 current officially named subordinate bodies "
               "across 4 existing parent branches")
     return 0
 

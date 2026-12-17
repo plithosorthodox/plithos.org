@@ -1,17 +1,17 @@
 {
   "v": 1,
   "country": "TZ",
-  "checked": "2026-11-15",
+  "checked": "2026-12-16",
   "method": "Current official patriarchal, diocesan, and parish records were reconciled body by body. Search engines, maps, missionary organizations, and general directories were used only for discovery. Parallel Alexandrian and Moscow structures are preserved without adjudication. Aggregate-only, unnamed, historical-only, affiliation-unclear, and unreconciled identities remain unpublished.",
   "published_summary": {
     "existing_alexandrian_parents": 3,
-    "alexandrian_subordinate_bodies": 4,
+    "alexandrian_subordinate_bodies": 27,
     "ru-south-africa": 19,
     "russian_named_deaneries": 2,
     "russian_named_parishes": 17,
     "russian_roster_total_parishes": 31,
     "russian_aggregate_only_remainder": 14,
-    "new_subordinate_bodies": 23
+    "new_subordinate_bodies": 46
   },
   "candidates": [
     {
@@ -31,11 +31,12 @@
       "parent": "ax-arusha",
       "country": "TZ",
       "name": "Theotokos church and multipurpose missionary centre project in Arusha",
-      "status": "hold until a current official source renews construction or records completion",
-      "reason": "The Patriarchate laid the foundation stone in May 2022 and described the planned church and missionary centre. The current diocesan page does not record completion or a current construction status, so the older project is not represented as a present construction body.",
+      "status": "hold until construction is completed and worship begins",
+      "reason": "The Metropolitan reports on December 3, 2026 that flooring, furnishings and other work remain before opening. The new cathedral and planned metropolitan offices occupy a separate site from the Annunciation.",
       "sources": [
-        "https://www.patriarchateofalexandria.com/themeliosi-polydynamoy-ierapostolikoy-kentroy-stin-tanzania/",
-        "https://www.patriarchateofalexandria.com/archdioceses/holy-diocese-of-arusha-and-central-tanzania/?lang=en"
+        "https://www.patriarchateofalexandria.com/1i-imera-tis-ierarchias-toy-patriarcheioy-alexandreias-anakoinothen/",
+        "https://orthodoxmission.org.gr/2026/12/cathedral-church-and-monastery-in-central-tanzania/",
+        "https://ierapostolikistegi.gr/en/our-work/orthodox-testimony/mission-center-of-arusha/"
       ]
     },
     {
@@ -48,18 +49,6 @@
       "sources": [
         "https://www.patriarchateofalexandria.com/poimantiki-episkepsis-a-th-m-toy-papa-kai-patriarchoy-alexandreias-kai-pasis-afrikis-k-k-theodoroy-v-eis-moyanza-tanzanias/",
         "https://www.patriarchateofalexandria.com/archdioceses/holy-diocese-of-bukoba-and-west-tanzania/?lang=en"
-      ]
-    },
-    {
-      "candidate_id": "tz-ax-kintamali-andronicus-athanasia-historical",
-      "parent": "ax-arusha",
-      "country": "TZ",
-      "name": "Saints Andronicus and Athanasia Church at the Kintamali Missionary Centre",
-      "status": "hold until current ordinary worship is renewed by a first-party source",
-      "reason": "A 2017 Patriarchate report establishes the church and missionary centre during a diocesan enthronement visit. The current diocesan page does not provide a subordinate roster, so the older exact identity remains a lead rather than a current row.",
-      "sources": [
-        "https://www.patriarchateofalexandria.com/enthronisi-toy-theofil-episkopoy-aroysas-kai-kentrikis-tanzanias/",
-        "https://www.patriarchateofalexandria.com/archdioceses/holy-diocese-of-arusha-and-central-tanzania/?lang=en"
       ]
     },
     {
@@ -108,6 +97,19 @@
       "sources": [
         "https://exarchate-africa.ru/novosti/episkop-konstantin-sovershil-kreshhenie-v-vodah-ozera-viktoriya/"
       ]
+    },
+    {
+      "candidate_id": "tz-ax-iringa-saint-demetrios-location",
+      "parent": "ax-arusha",
+      "country": "TZ",
+      "name": "Saint Demetrios Church in the Iringa region",
+      "status": "hold pending identity and location reconciliation",
+      "reason": "The mission's October 2026 report names a Saint Demetrios parish in Igangilonga and uses Igakagilonga in the same notice. Several same-name hamlets exist, and another Iringa-region Saint Demetrios listing lacks identity evidence. Hold exact address and distinct listing pending reconciliation.",
+      "sources": [
+        "https://ierapostolikistegi.gr/en/the-feast-of-saint-demetrios-at-the-holy-metropolis-of-arusha/",
+        "https://mufindidc.go.tz/storage/app/uploads/public/5c1/899/1c3/5c18991c30e94301048298.pdf#page=32",
+        "https://orthodox-world.org/en/z/3166/Tanzania/Iringa"
+      ]
     }
   ],
   "reconciliation": [
@@ -148,12 +150,92 @@
       "sources": [
         "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-irinopolis/?lang=en"
       ]
+    },
+    {
+      "issue": "Two Arusha churches and metropolitan elevation",
+      "result": "The Patriarchate called the existing Annunciation church a cathedral in 2022. Its host school identifies the precise Burka site and recurring Sunday-morning services. The separate Mother of God cathedral remains under construction as of December 3, 2026, with future offices also awaiting completion. The synod elevated the Arusha and Central Tanzania governing body in 2025, and the Metropolitan confirms that Arusha remains the see. Preserve the Institution's current Iringa postal and role contact until the authority announces office relocation.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/1i-imera-tis-ierarchias-toy-patriarcheioy-alexandreias-anakoinothen/",
+        "https://orthodoxmission.org.gr/2026/12/cathedral-church-and-monastery-in-central-tanzania/",
+        "https://ierapostolikistegi.gr/en/our-work/orthodox-testimony/mission-center-of-arusha/"
+      ]
+    },
+    {
+      "issue": "Public Dodoma site",
+      "result": "The Holy Trinity congregation started at a temporary university venue and moved to the new Nala church which opened in July 2026. A second northern plot is for a planned missionary centre. The same source gives no exact street or role contact for the church.",
+      "sources": [
+        "https://ierapostolikistegi.gr/en/blessing-of-the-opening-of-the-first-orthodox-church-in-tanzanias-new-capital/",
+        "https://ierapostolikistegi.gr/en/the-foundation-of-the-first-holy-church-in-the-new-capital-of-tanzania/",
+        "https://orthodoxmission.org.gr/2026/10/i-mission-in-central-tanzania-4/"
+      ]
+    },
+    {
+      "issue": "Iringa offices, worship sites and monastic campus",
+      "result": "The current mission report establishes two campus churches plus a distinct occupied women's monastery with its church and chapel dedications. Both camp churches have active worship. The known Episcopal District is listed within the Arusha branch, and only Ipwasi explicitly cites Iringa district clergy. Do not duplicate monastic chapels as independent venues or copy the on-site clinic's number to worship or district records. The exact metropolitan office still uses the published Iringa mailing address.",
+      "sources": [
+        "https://ierapostolikistegi.gr/en/our-work/orthodox-testimony/mission-center-of-iringa/",
+        "https://orthodoxmission.org.gr/2026/12/cathedral-church-and-monastery-in-central-tanzania/",
+        "https://ierapostolikistegi.gr/en/the-nativity-of-the-theotokos-in-the-heart-of-africa/"
+      ]
+    },
+    {
+      "issue": "Matalawe, Igagindugu, and Ipoasi spellings",
+      "result": "The bishop calls Matalawe Matalauwe and puts it in Iringa Region, where more than one nearby settlement was reported. Use the locality and region. Igagindugu and Igakigindugu are both printed in the service report, while the mission parish roster and Tanzania government confirm Igangidung'u. Ipoasi in the September worship notice corresponds to Ipwasi in the mission roster and public maps. Omit uncertain ward information for Ipwasi.",
+      "sources": [
+        "https://orthodoxmission.org.gr/2026/08/i-the-logic-of-orthodox-witness-in-the-heart-of-africa/",
+        "https://ierapostolikistegi.gr/en/pastoral-visit-of-his-eminence-metropolitan-agathonikos-of-arusha-to-singida-for-the-feast-of-the-transfiguration-of-our-saviour/",
+        "https://ajutorpentrutanzania.ro/cum-este-biserica-ortodoxa-din-tanzania"
+      ]
+    },
+    {
+      "issue": "Masege geography",
+      "result": "The missionary association confirms both dedications and recurring services using two spellings. The 2025 description's Dambanga and Zambia proximity do not securely match the Iringa Kilolo map candidate. Retain only Masege, Tanzania until the mission confirms the precise geographic point.",
+      "sources": [
+        "https://ierapostolikistegi.gr/en/the-sunday-of-the-samaritan-woman-in-the-holy-metropolis-of-arusha-divine-liturgy-baptisms-and-meals-of-love-charity-meals/",
+        "https://ierapostolikistegi.gr/en/holy-church-of-st-paisios-the-athonite-and-st-luke-the-surgeon-in-mashege/",
+        "https://mapcarta.com/N4557192857"
+      ]
+    },
+    {
+      "issue": "Life-Giving Spring dedications and road works",
+      "result": "The mission accounts distinguish two current church sites with the same dedication at Makota and Nyamahana. The road assessment flagged the latter as a potential relocation site, while the 2026 reporting shows worship under the same village name. No street or relocation date is inferred.",
+      "sources": [
+        "https://ierapostolikistegi.gr/en/the-feast-of-the-life-giving-spring-and-the-beautification-of-a-church-in-the-holy-metropolis-of-arusha/",
+        "https://doxologia.ro/satele-makota-nyamahana-sarbatoare-de-izvorul-tamaduirii",
+        "https://documents1.worldbank.org/curated/en/099020124121522488/pdf/P1656601ec8e2503f1b8e8128f396c53d97.pdf#page=173"
+      ]
+    },
+    {
+      "issue": "Saint Demetrios and similarly spelled hamlets",
+      "result": "The mission's October 2026 report names a Saint Demetrios parish in Igangilonga and uses Igakagilonga in the same notice. Several same-name hamlets exist, and another Iringa-region Saint Demetrios listing lacks identity evidence. Hold exact address and distinct listing pending reconciliation.",
+      "sources": [
+        "https://ierapostolikistegi.gr/en/the-feast-of-saint-demetrios-at-the-holy-metropolis-of-arusha/",
+        "https://mufindidc.go.tz/storage/app/uploads/public/5c1/899/1c3/5c18991c30e94301048298.pdf#page=32",
+        "https://orthodox-world.org/en/z/3166/Tanzania/Iringa"
+      ]
+    },
+    {
+      "issue": "Contact evidence",
+      "result": "The Patriarchate publishes the Metropolitan's town office phone and email. No new parish-level role inbox, phone or owned website was verified in the rural worship notices. The mission publisher uses a Greece office, and the Tanzania registry specifically assigns the Kidamali clinic's telephone to the clinic.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/archdioceses/holy-diocese-of-arusha-and-central-tanzania/?lang=en",
+        "https://ierapostolikistegi.gr/en/our-work/updates/",
+        "https://hfrs.moh.go.tz/web/index.php?facility_code=121878-3&r=portal%2Fpdf-facility-detail#page=1"
+      ]
+    },
+    {
+      "issue": "Historic parish leads",
+      "result": "The resident mission's historic 35-body list remains the evidence baseline for future location checks. A later school activity alone does not supply the Ibogo or Nyamihuu dedicated venue or refresh the rest of the 2020 list. Retain any unsettled present venue, address and direct channels for separate verification.",
+      "sources": [
+        "https://ajutorpentrutanzania.ro/cum-este-biserica-ortodoxa-din-tanzania",
+        "https://ierapostolikistegi.gr/en/the-holy-metropolis-of-arusha-as-official-guest-at-school-graduation-ceremonies-in-tanzania-orthodox-priests-present-diplomas-to-students-in-the-iringa-region/"
+      ]
     }
   ],
   "official_jurisdiction_audit": [
     {
       "jurisdiction": "Patriarchate of Alexandria",
-      "result": "The three existing Tanzanian diocesan parents are retained. Four subordinate bodies meet the current exact-name threshold. Older exact places without a renewed current status remain in the candidate ledger.",
+      "result": "The current Synod and the Metropolitan confirm the elevation of Arusha and Central Tanzania to Metropolis. The roster includes occupied monastic, episcopal district, rural church and Temporary parish premises with separately documented source evidence.",
       "sources": [
         "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-irinopolis/?lang=en",
         "https://www.patriarchateofalexandria.com/archdioceses/holy-diocese-of-arusha-and-central-tanzania/?lang=en",

@@ -11342,5 +11342,53 @@
         "source": "https://www.companywall.ba/firma/srpska-pravoslavna-crkvena-opstina-tetimska-u-foci/MMxHN84x0"
       }
     ]
+  },
+  "ba_banja_luka_central_numbered_parishes": {
+    "v": 1,
+    "country": "BA",
+    "checked": "2026-12-16",
+    "scope": "Banja Luka city centre, four distinct Orthodox parish bodies named by cathedral roster and one venue-specific address",
+    "shard_counts": {
+      "sr-banja-luka": {
+        "before": 341,
+        "after": 345
+      }
+    },
+    "new_rows": [
+      {
+        "id": "ba-sr-bl-banja-luka-central-parish-1",
+        "reason": "The cathedral’s official clergy roster names this parish and prints its published institutional telephone. The 2019 Serbian Orthodox directory identifies the central group and shared cathedral parish office address. No individual parish website is claimed."
+      },
+      {
+        "id": "ba-sr-bl-banja-luka-central-parish-2",
+        "reason": "The cathedral’s official clergy roster names this parish and prints its published institutional telephone. The 2019 Serbian Orthodox directory identifies the central group and shared cathedral parish office address. No individual parish website is claimed."
+      },
+      {
+        "id": "ba-sr-bl-banja-luka-central-parish-3",
+        "reason": "The cathedral’s official clergy roster names this parish and prints its published institutional telephone. The 2019 Serbian Orthodox directory identifies the central group and shared cathedral parish office address. No individual parish website is claimed."
+      },
+      {
+        "id": "ba-sr-bl-banja-luka-central-parish-4",
+        "reason": "The cathedral’s official clergy roster names this parish and prints its published institutional telephone. The 2019 Serbian Orthodox directory identifies the central group and shared cathedral parish office address. No individual parish website is claimed."
+      }
+    ],
+    "corrections": [
+      {
+        "id": "ba-sr-bl-nova-varos-protection-theotokos",
+        "reason": "The cathedral’s own consecration report ties this exact filial church to Nova Varoš and Rosulje. The municipal notice identifies its street segment, and the worship building mapped at that segment specifically lists number 20."
+      }
+    ],
+    "held": [
+      {
+        "name": "Fifth and Sixth Banja Luka Central Parishes",
+        "reason": "Both numbered parishes are identified in the 2019 directory, with pastoral coverage by other numbered parish priests. Neither is named in the live first-party cathedral clergy roster and no later confirmation was located. No new rows added for these two.",
+        "source": "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019"
+      },
+      {
+        "name": "All Saints Cemetery Church in Borik address",
+        "reason": "The 2019 directory confirms the church and Borik neighborhood. Exact physical cemetery address was not established from the civil or church records reviewed.",
+        "source": "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019"
+      }
+    ]
   }
 }

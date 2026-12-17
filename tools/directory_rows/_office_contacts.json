@@ -607,12 +607,18 @@
   },
   "ax-eldoret": {
     "emails": [
+      "info@eldometropolis.org",
       "orthoeldoretdiocese@gmail.com"
     ],
+    "phones": [
+      "+254 725 173 873",
+      "+254 722 295 720"
+    ],
     "contact_sources": [
+      "https://eldometropolis.org/about-the-archdiocese/",
       "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-nieri-kai-oroys-kenyas/"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16"
   },
   "ax-ermoupolis": {
     "emails": [

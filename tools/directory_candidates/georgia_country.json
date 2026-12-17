@@ -40,7 +40,7 @@
     "ge-tianeti": 7,
     "ge-tsilkani": 10,
     "ge-stepantsminda": 12,
-    "ge-mtskheta-tbilisi": 62,
+    "ge-mtskheta-tbilisi": 70,
     "ge-batumi": 41,
     "ge-skhalta": 8,
     "ge-chqondidi": 26,
@@ -6227,6 +6227,90 @@
         "reason": "Current visitor sources use 82 Zurab Gorgiladze and a mismatched map point. Building is still under construction; a current ecclesial appointment or attendance notice and verified map identity are needed.",
         "sources": [
           "https://www.madloba.info/ka/batumi/churches/khram-imeni-vakhtanga-gorgasali/"
+        ]
+      }
+    ]
+  },
+  "tbilisi_neighborhood_churches_sixth": {
+    "checked": "2026-12-16",
+    "scope": "Active Tbilisi parishes, public role numbers and Vera visitor address correction",
+    "authority": [
+      "https://www.orthodoxy.ge/tsnobarebi/eparqiebi/tbilisi.htm",
+      "https://www.orthodoxy.ge/tsnobarebi/tbtadzrebi.htm",
+      "https://sstv.ge/post/18789",
+      "https://sstv.ge/post/18802"
+    ],
+    "covered": [
+      "ge-mtskheta-tbilisi-tbilisi-chugureti-saint-nicholas",
+      "ge-mtskheta-tbilisi-tbilisi-vazisubani-vakhtang-gorgasali",
+      "ge-mtskheta-tbilisi-tbilisi-vazisubani-nine-youths-kola",
+      "ge-mtskheta-tbilisi-tbilisi-mtatsminda-michael-of-tver",
+      "ge-mtskheta-tbilisi-tbilisi-saburtalo-anton-of-martqopi",
+      "ge-mtskheta-tbilisi-tbilisi-vake-andrew-first-called",
+      "ge-mtskheta-tbilisi-tbilisi-varketili-saint-george",
+      "ge-mtskheta-tbilisi-tbilisi-varketili-vakhtang-gorgasali"
+    ],
+    "updated": [
+      "ge-mtskheta-tbilisi-tbilisi-vake-holy-trinity",
+      "ge-mtskheta-tbilisi-tbilisi-vera-john-the-theologian"
+    ],
+    "notes": [
+      [
+        "ge-mtskheta-tbilisi-tbilisi-chugureti-saint-nicholas",
+        "Current ecclesial roster and 2026 Imedi footage identify the historic Saint Nicholas in Chughureti. Ecclesial directory gives 7 Kosta Khetagurovi and printed church landline in historical local format; current Waze confirms the same church telephone in full national format. Distinct from Sanzona and Old Narikala."
+      ],
+      [
+        "ge-mtskheta-tbilisi-tbilisi-vazisubani-vakhtang-gorgasali",
+        "The eparchy archival consecration gives Tsulukidze Street in Vazisubani, local reporting corroborates it and 2026 church profile identifies the serving congregation. The park is near number 26, not evidence of the church's own number. Separate from Varketili Saint King Vakhtang Gorgasali."
+      ],
+      [
+        "ge-mtskheta-tbilisi-tbilisi-vazisubani-nine-youths-kola",
+        "Patriarchate broadcaster names a serving priest in December 2026. Ecclesial and current visitor directories both name the same parish and telephone; they differ on the microdistrict number, so retain the common Vazisubani location. Separate from the King Vakhtang church."
+      ],
+      [
+        "ge-mtskheta-tbilisi-tbilisi-mtatsminda-michael-of-tver",
+        "Orthodox reference and December 2025 report establish the canonical venue. The current City24 and running parish page mirror agree on 36 Zaldastanishvili. Holy Prince Michael of Tver is distinct from Holy Archangel Michael. Current listings name alternative pedestrian approaches; no reliable phone was found."
+      ],
+      [
+        "ge-mtskheta-tbilisi-tbilisi-saburtalo-anton-of-martqopi",
+        "Patriarchate broadcaster documents activity in the church yard and diocesan record names serving priests. Civil location sources agree on Sulkhan Tsintsadze Street but differ on building numbers, so only the street is printed."
+      ],
+      [
+        "ge-mtskheta-tbilisi-tbilisi-vake-andrew-first-called",
+        "Patriarchate broadcaster identifies a minister for Saint Andrew in Vake in December 2026. Independent visitor records place this particular worship building at 33D Chavchavadze with a distinct entrance and record it separately from Vake Transfiguration. The Vake clergy biographies cover both nearby houses. Distinct from Lurji in Vera and Saint Andrew in Isani."
+      ],
+      [
+        "ge-mtskheta-tbilisi-tbilisi-varketili-saint-george",
+        "Ecclesial directory and recent venue business listing retain the same parish number after the trunk prefix update. Current clergy archive records a serving priest in 2026. Full visitor position from venue directory. Listed legacy own domain does not resolve."
+      ],
+      [
+        "ge-mtskheta-tbilisi-tbilisi-varketili-vakhtang-gorgasali",
+        "Current eparchy archive names a 2025 priest and the 2024 church notice gives the full address, independently republished. Keep both King Vakhtang parishes because the other is in Vazisubani on Tsulukidze Street."
+      ],
+      [
+        "ge-mtskheta-tbilisi-tbilisi-vake-holy-trinity",
+        "Church directory's published landline agrees with exact venue listing at 37 Chavchavadze."
+      ],
+      [
+        "ge-mtskheta-tbilisi-tbilisi-vera-john-the-theologian",
+        "The ecclesial eparchy directory and two current independent business directories say 21 Leo Kiacheli. Phone remains corroborated, and source-linked visitor address corrects the previous 51."
+      ]
+    ],
+    "hold": [
+      {
+        "name": "Kashveti, Varketili Saint George and Kvirike-Julitta legacy website addresses",
+        "reason": "Direct connection checks yielded DNS errors for kvashveti.ge, wmindagiorgi.ge and kvirike.ge. No new own-site fields supplied.",
+        "sources": [
+          "https://madloba.info/ka/tbilisi/churches/kashveti-church/",
+          "https://www.yell.ge/company.php?id=71020&lan=geo",
+          "https://georgia.worldplaces.me/view-place/25817652-tsm-motsameta-kvirikesa-da-ivlitas-taari.html"
+        ]
+      },
+      {
+        "name": "Kvirike-Julitta contact",
+        "reason": "Only an aggregator mirrors an undated mobile. Seek currently authorized parish contact.",
+        "sources": [
+          "https://georgia.worldplaces.me/view-place/25817652-tsm-motsameta-kvirikesa-da-ivlitas-taari.html"
         ]
       }
     ]
