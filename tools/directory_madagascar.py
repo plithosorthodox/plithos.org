@@ -19,6 +19,7 @@ from pathlib import Path
 
 
 CHECKED = "2026-11-15"
+FOLLOWUP_CHECKED = "2026-12-16"
 ROOT = Path(__file__).resolve().parent.parent
 CANDIDATE_LEDGER = (
     ROOT / "tools" / "directory_candidates" / "madagascar.json"
@@ -156,6 +157,234 @@ ROWS = {
             "seat": "Antananarivo",
             "country": "MG",
             "sources": [AX_ENTRANCE_EN, AX_ENTRANCE_EL, AX_ANTANANARIVO],
+        },
+        {
+            "id": "mg-ax-antananarivo-dormition-cathedral",
+            "parent": "ax-antananarivo",
+            "name": "Metropolitan Church of the Dormition of the Theotokos in Antananarivo",
+            "local": "Καθεδρικός Ναός Κοιμήσεως της Θεοτόκου Ανταναναρίβου",
+            "kind": "parish",
+            "rank": "Metropolitan Church",
+            "country": "MG",
+            "seat": "Antananarivo",
+            "checked": "2026-12-16",
+            "dedication": "Dormition of the Theotokos",
+            "sources": [
+                "https://sites.google.com/view/holydiocesenorthernmadagascar/",
+                "https://www.patriarchateofalexandria.com/heartfelt-welcome-for-his-beatitude-by-the-hellenic-community-of-madagascar/?lang=en",
+                "https://www.patriarchateofalexandria.com/oloklirothike-i-poimantiki-episkepsi-tis-a-th-m-stin-madagaskari/?lang=en&print=print"
+            ]
+        },
+    ],
+    "ax-mahajanga": [
+        {
+            "id": "mg-ax-mahajanga-saint-nicholas-cathedral",
+            "parent": "ax-mahajanga",
+            "kind": "parish",
+            "rank": "Cathedral",
+            "name": "Cathedral of Saint Nicholas in Mahajanga",
+            "local": "Cathédrale Saint-Nicolas de Majunga",
+            "seat": "Mahajanga",
+            "country": "MG",
+            "checked": "2026-12-16",
+            "address": [
+                "Avenue Philibert Tsiranana, Mahajanga 401, Madagascar"
+            ],
+            "dedication": "Saint Nicholas",
+            "sources": [
+                "https://iedmag.com/panigyris-egkainia-agiou-nikolaou-matzougka/",
+                "https://iedmag.com/en/parishes/",
+                "https://rues-madagascar.openalfa.com/majunga/religion"
+            ]
+        },
+        {
+            "id": "mg-ax-ambovondramanesy-constantine-helen",
+            "parent": "ax-mahajanga",
+            "kind": "parish",
+            "rank": "Parish",
+            "name": "Church of Saints Constantine and Helen in Ambovondramanesy",
+            "local": "Église des Saints Constantin et Hélène à Ambovondramanesy",
+            "seat": "Ambovondramanesy",
+            "country": "MG",
+            "checked": "2026-12-16",
+            "address": [
+                "Samaria College, Ambovondramanesy, Ambalakida, Mahajanga II, Boeny, Madagascar"
+            ],
+            "dedication": "Saints Constantine and Helen",
+            "sources": [
+                "https://iedmag.com/en/parishes/",
+                "https://cnlegis.gov.mg/uploads/LISTE_ET_EMPLACEMENT_BV.pdf#page=380",
+                "https://iedmag.com/en/projects/"
+            ]
+        },
+        {
+            "id": "mg-ax-manonga-saint-alexander",
+            "parent": "ax-mahajanga",
+            "kind": "parish",
+            "rank": "Parish",
+            "name": "Church of Saint Alexander in Manonga",
+            "local": "Église Saint-Alexandre de Manonga",
+            "seat": "Manonga",
+            "country": "MG",
+            "checked": "2026-12-16",
+            "address": [
+                "Manonga, Sarobaratra, Tsaratanana, Betsiboka, Madagascar"
+            ],
+            "dedication": "Saint Alexander",
+            "sources": [
+                "https://iedmag.com/en/parishes/",
+                "https://cnlegis.gov.mg/uploads/Del031-CENI-D-2023-VF1.pdf#page=186"
+            ]
+        },
+        {
+            "id": "mg-ax-masokoamena-saint-demetrios",
+            "parent": "ax-mahajanga",
+            "kind": "parish",
+            "rank": "Parish",
+            "name": "Church of Saint Demetrios in Masokoamena",
+            "local": "Église Saint-Démétrios de Masokoamena",
+            "seat": "Masokoamena",
+            "country": "MG",
+            "checked": "2026-12-16",
+            "address": [
+                "Masokoamena, Sarobaratra, Tsaratanana, Betsiboka, Madagascar"
+            ],
+            "dedication": "Saint Demetrios",
+            "sources": [
+                "https://iedmag.com/en/parishes/",
+                "https://cnlegis.gov.mg/uploads/Del031-CENI-D-2023-VF1.pdf#page=186"
+            ]
+        },
+        {
+            "id": "mg-ax-port-berge-saint-nektarios",
+            "parent": "ax-mahajanga",
+            "kind": "parish",
+            "rank": "Parish",
+            "name": "Church of Saint Nektarios in Port Bergé",
+            "local": "Église Saint-Nectaire de Port Bergé",
+            "seat": "Port Bergé",
+            "country": "MG",
+            "checked": "2026-12-16",
+            "dedication": "Saint Nektarios",
+            "sources": [
+                "https://iedmag.com/en/parishes/",
+                "https://iedmag.com/en/projects/",
+                "https://instat.mg/p/maep-monographie-region-sofia"
+            ]
+        },
+        {
+            "id": "mg-ax-antsohihy-saint-basil-great",
+            "parent": "ax-mahajanga",
+            "kind": "parish",
+            "rank": "Parish",
+            "name": "Church of Saint Basil the Great in Antsohihy",
+            "local": "Église Saint-Basile-le-Grand d'Antsohihy",
+            "seat": "Antsohihy",
+            "country": "MG",
+            "checked": "2026-12-16",
+            "address": [
+                "Ambalabe, Antsohihy, Sofia, Madagascar"
+            ],
+            "dedication": "Saint Basil the Great",
+            "sources": [
+                "https://iedmag.com/en/parishes/",
+                "https://iedmag.com/en/antsohihy-megas-vasileios-en/",
+                "https://iedmag.com/en/projects/"
+            ]
+        },
+        {
+            "id": "mg-ax-ambanja-saint-charalambos",
+            "parent": "ax-mahajanga",
+            "kind": "parish",
+            "rank": "Parish",
+            "name": "Church of Saint Charalambos in Ambanja",
+            "local": "Église Saint-Charalampe d'Ambanja",
+            "seat": "Ambanja",
+            "country": "MG",
+            "checked": "2026-12-16",
+            "dedication": "Saint Charalambos",
+            "sources": [
+                "https://iedmag.com/en/parishes/",
+                "https://iedmag.com/en/ambanja-agios-charalampos-en/",
+                "https://iedmag.com/periodeia-christougenna-deyteri-imera/"
+            ]
+        },
+        {
+            "id": "mg-ax-antsiranana-holy-archangels",
+            "parent": "ax-mahajanga",
+            "kind": "parish",
+            "rank": "Parish",
+            "name": "Church of the Holy Archangels Michael and Gabriel in Antsiranana",
+            "local": "Église des Saints-Archanges Michel et Gabriel à Diego-Suarez",
+            "seat": "Antsiranana",
+            "country": "MG",
+            "checked": "2026-12-16",
+            "dedication": "Holy Archangels Michael and Gabriel",
+            "sources": [
+                "https://iedmag.com/en/parishes/",
+                "https://iedmag.com/fr/episkopikes-egkatastaseis-taxiarches-diego-fr/"
+            ]
+        },
+        {
+            "id": "mg-ax-sambava-ambohimanarina-saint-spyridon",
+            "parent": "ax-mahajanga",
+            "kind": "parish",
+            "rank": "Parish",
+            "name": "Church of Saint Spyridon in Ambohimanarina, Sambava",
+            "local": "Église Saint-Spyridon d'Ambohimanarina, Sambava",
+            "seat": "Ambohimanarina",
+            "country": "MG",
+            "checked": "2026-12-16",
+            "dedication": "Saint Spyridon",
+            "sources": [
+                "https://iedmag.com/en/parishes/",
+                "https://iedmag.com/en/projects/"
+            ]
+        },
+        {
+            "id": "mg-ax-sambava-ambohimanarina-cosmas-damian",
+            "parent": "ax-mahajanga",
+            "kind": "parish",
+            "rank": "Church",
+            "name": "Church of the Holy Unmercenaries Cosmas and Damian in Ambohimanarina, Sambava",
+            "local": "Église des Saints Anargyres Côme et Damien d'Ambohimanarina, Sambava",
+            "seat": "Ambohimanarina",
+            "country": "MG",
+            "checked": "2026-12-16",
+            "dedication": "Holy Unmercenaries Cosmas and Damian",
+            "sources": [
+                "https://iedmag.com/en/parishes/"
+            ]
+        },
+        {
+            "id": "mg-ax-antalaha-zechariah-elizabeth",
+            "parent": "ax-mahajanga",
+            "kind": "parish",
+            "rank": "Parish",
+            "name": "Church of Saints Zechariah and Elizabeth in Antalaha",
+            "local": "Église des Saints Zacharie et Élisabeth d'Antalaha",
+            "seat": "Antalaha",
+            "country": "MG",
+            "checked": "2026-12-16",
+            "dedication": "Saints Zechariah and Elizabeth",
+            "sources": [
+                "https://iedmag.com/en/parishes/"
+            ]
+        },
+        {
+            "id": "mg-ax-ambinany-saint-nektarios",
+            "parent": "ax-mahajanga",
+            "kind": "parish",
+            "rank": "Community",
+            "name": "Community of Saint Nektarios in Ambinany",
+            "local": "Communauté Saint-Nectaire d'Ambinany",
+            "seat": "Ambinany",
+            "country": "MG",
+            "checked": "2026-12-16",
+            "dedication": "Saint Nektarios",
+            "sources": [
+                "https://iedmag.com/en/parishes/"
+            ]
         },
     ],
     "ax-toliara": [
@@ -296,10 +525,12 @@ ROWS = {
 }
 
 EXPECTED = {
-    "ax-antananarivo": 1,
+    "ax-antananarivo": 2,
+    "ax-mahajanga": 12,
     "ax-toliara": 1,
     "ru-south-africa": 17,
 }
+EXPECTED_TOTAL = 32
 ENGLISH_NAMES = {
     row["id"]: row["name"]
     for rows in ROWS.values()
@@ -366,8 +597,8 @@ def build():
         }
     if set(ENGLISH_NAMES) != seen - set(ROWS):
         raise ValueError("Madagascar English name map is out of sync")
-    if sum(len(payload["rows"]) for payload in payloads.values()) != 19:
-        raise ValueError("Madagascar must publish exactly 19 rows")
+    if sum(len(payload["rows"]) for payload in payloads.values()) != EXPECTED_TOTAL:
+        raise ValueError("Madagascar must publish exactly %d rows" % EXPECTED_TOTAL)
     return payloads
 
 
@@ -377,16 +608,17 @@ def validate_candidate_ledger():
         raise ValueError(
             "Madagascar candidate ledger has the wrong schema or country"
         )
-    if ledger.get("checked") != CHECKED:
+    if ledger.get("checked") != FOLLOWUP_CHECKED:
         raise ValueError("Madagascar candidate ledger check date is out of sync")
     summary = ledger.get("published_summary") or {}
-    if (
-            summary.get("ax-antananarivo") != 1 or
-            summary.get("ax-toliara") != 1 or
-            summary.get("ru-south-africa") != 17 or
-            summary.get("russian_roster_total") != 30 or
-            summary.get("russian_aggregate_only_remainder") != 13 or
-            summary.get("total") != 19):
+    expected_summary = {
+        **EXPECTED,
+        "russian_roster_total": 30,
+        "russian_aggregate_only_remainder": 13,
+        "new_subordinate_bodies": EXPECTED_TOTAL,
+        "total": EXPECTED_TOTAL,
+    }
+    if summary != expected_summary:
         raise ValueError("Madagascar candidate ledger totals are out of sync")
     required_lists = ("candidates", "official_jurisdiction_audit")
     for key in required_lists:
@@ -436,8 +668,8 @@ def main():
                          sort_keys=True))
     else:
         print(
-            "Madagascar: 19 current officially named bodies across "
-            "3 jurisdictional parents"
+            "Madagascar: %d current officially named bodies across "
+            "%d jurisdictional parents" % (EXPECTED_TOTAL, len(EXPECTED))
         )
     return 0
 

@@ -493,9 +493,14 @@
       "orthodoxmadagaskar@gmail.com"
     ],
     "contact_sources": [
-      "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-antananarivo-kai-voreioy-madagaskaris/"
+      "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-antananarivo-kai-voreioy-madagaskaris/",
+      "https://orthodoxmadagascar.org/en/contacts"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16",
+    "phones": [
+      "00261 202629864",
+      "00261 340266890"
+    ]
   },
   "ax-arusha": {
     "phones": [
@@ -794,6 +799,18 @@
     ],
     "contact_checked": "2026-12-13"
   },
+  "ax-mahajanga": {
+    "emails": [
+      "bishopnephon@gmail.com"
+    ],
+    "phones": [
+      "+30 697 611 4007"
+    ],
+    "contact_sources": [
+      "https://iedmag.com/en/contact-us/"
+    ],
+    "contact_checked": "2026-12-16"
+  },
   "ax-malawi": {
     "emails": [
       "bishopmalawi@gmail.com"
@@ -872,15 +889,17 @@
   },
   "ax-toliara": {
     "emails": [
-      "pr.toliaras@gmail.com"
+      "pr.toliaras@gmail.com",
+      "mission@orthodoxdiocesesthmadagascar.org.mg"
     ],
     "phones": [
       "+ 306980524257"
     ],
     "contact_sources": [
-      "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-toliaras-kai-notioy-madagaskaris/"
+      "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-toliaras-kai-notioy-madagaskaris/",
+      "https://www.orthodoxdiocesesthmadagascar.org.mg/contact"
     ],
-    "contact_checked": "2026-12-13"
+    "contact_checked": "2026-12-16"
   },
   "ax-zambia": {
     "emails": [

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""The 45 metropolises and dioceses of the Patriarchate of Alexandria.
+"""The metropolises and dioceses of the Patriarchate of Alexandria.
 
 The jurisdiction is the whole of Africa, and these are the hardest rows on
 this directory for a reader to find anywhere else. They are read from the
@@ -14,7 +14,9 @@ publishes of the Hierarchy of the Throne, which is the Church speaking about
 itself rather than a page of links. The roll numbers 29 Metropolitans of
 sees and 16 diocesan Bishops, two of the sixteen standing vacant, and the
 two lists of links carry the same 29 and the same 16. Forty-five, three ways,
-and forty-five rows. Nothing was found missing and nothing here is not a see.
+and forty-five rows in that count. The December 2026 supplement records the Holy
+Diocese of Mahajanga and Northern Madagascar, erected October 7, 2025, and
+the resulting title of the Metropolis of Antananarivo and Central Madagascar.
 
 Four other kinds of hierarch stand on that roll and none of them is a row: a
 titular Metropolitan of Tamiathis, five auxiliary Bishops, four retired, and
@@ -107,20 +109,22 @@ ROWS = [
                AX + "holy-archdiocese-of-aksum/?lang=en"]),
 
  dict(id="ax-antananarivo", parent="alexandria",
-      name="Holy Archdiocese of Antananarivo and North Madagascar",
-      rank="Archdiocese",
-      local=u"ΙΕΡΑ ΜΗΤΡΟΠΟΛΗ ΑΝΤΑΝΑΝΑΡΙΒΟ ΚΑΙ ΒΟΡΕΙΟΥ ΜΑΔΑΓΑΣΚΑΡΗΣ",
+      name="Holy Metropolis of Antananarivo and Central Madagascar",
+      rank="Metropolis",
+      local=u"ΙΕΡΑ ΜΗΤΡΟΠΟΛΗ ΑΝΤΑΝΑΝΑΡΙΒΟΥ ΚΑΙ ΚΕΝΤΡΙΚΗΣ ΜΑΔΑΓΑΣΚΑΡΗΣ",
       seat="Antananarivo", country="MG",
       address=["B.P. 456, Antananarivo 101 - Madagascar."],
-      checked="2026-09-14",
+      checked="2026-12-16",
+      site="https://orthodoxmadagascar.org/",
       founded=[(
         u"Η Ιερά Μητρόπολη Μαδαγασκάρης ιδρύθη διά Πατριαρχικού και "
         u"Συνοδικού Τόμου την 23η Σεπτεμβρίου 1997"),
        (
         u"Την 21 Νοεμβρίου 2012 ανυψώθη δια Πατριαρχικού και Συνοδικού Τόμου "
         u"σε Μητρόπολη")],
-      sources=[AX + "iera-mitropoli-antananarivo-kai-voreioy-madagaskaris/",
-               AX + "holy-archdiocese-of-antananarivo-and-north-madagascar/?lang=en"]),
+      sources=["https://www.patriarchateofalexandria.com/1i-imera-tis-ierarchias-toy-patriarcheioy-alexandreias-anakoinothen/",
+               "https://iedmag.com/panigyris-egkainia-agiou-nikolaou-matzougka/",
+               "https://orthodoxmadagascar.org/"]),
 
  dict(id="ax-libya", parent="alexandria",
       name="Holy Metropolis of Libya",
@@ -602,14 +606,28 @@ ROWS = [
           "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-nieri-kai-oroys-kenyas/",
           "https://eldometropolis.org/about-the-archdiocese/"]),
 
+ dict(id="ax-mahajanga", parent="alexandria",
+      name="Holy Diocese of Mahajanga and Northern Madagascar",
+      rank="Diocese",
+      local=u"ΙΕΡΑ ΕΠΙΣΚΟΠΗ ΜΑΤΖΟΥΓΚΑ ΚΑΙ ΒΟΡΕΙΟΥ ΜΑΔΑΓΑΣΚΑΡΗΣ",
+      seat="Mahajanga", country="MG",
+      site="https://iedmag.com/en/", checked="2026-12-16",
+      address=["Avenue Philibert Tsiranana, Sacred Wood, Mahajanga 401, Madagascar"],
+      founded="7 October 2025",
+      sources=["https://www.patriarchateofalexandria.com/1i-imera-tis-ierarchias-toy-patriarcheioy-alexandreias-anakoinothen/",
+               "https://iedmag.com/en/diocese/",
+               "https://iedmag.com/en/contact-us/"]),
+
  dict(id="ax-toliara", parent="alexandria",
       name="Holy Diocese of Toliara and Southern Madagascar",
       rank="Diocese",
       local=u"ΙΕΡΑ ΕΠΙΣΚΟΠΗ ΤΟΛΙΑΡΑΣ ΚΑΙ ΝΟΤΙΟΥ ΜΑΔΑΓΑΣΚΑΡΗΣ",
       seat="Toliara", country="MG",
+      site="https://www.orthodoxdiocesesthmadagascar.org.mg/", checked="2026-12-16",
       address=["Saint Diocese Orthodoxe de Tulear, Mitsinjo, Betanimena, 601 Toliara Madagascar"],
       sources=[AX + "iera-episkopi-toliaras-kai-notioy-madagaskaris/",
-               AX + "holy-diocese-of-toliara-and-southern-madagascar/?lang=en"]),
+               AX + "holy-diocese-of-toliara-and-southern-madagascar/?lang=en",
+               "https://www.orthodoxdiocesesthmadagascar.org.mg/contact"]),
 
  dict(id="ax-jinja", parent="alexandria",
       name="Holy Diocese of Jinja and Eastern Uganda",

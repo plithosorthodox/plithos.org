@@ -1,16 +1,17 @@
 {
   "v": 1,
   "country": "MG",
-  "checked": "2026-11-15",
+  "checked": "2026-12-16",
   "method": "Current official Patriarchate of Alexandria and Moscow Patriarchate records were reconciled body by body. Search engines and maps were used only to discover competent first-party Church sources. Both current canonical structures are recorded without deciding their competing territorial claims. Unnamed, aggregate-only, older-only, construction-only, ambiguous, and merely recurring-service identities remain unpublished.",
   "published_summary": {
-    "ax-antananarivo": 1,
+    "ax-antananarivo": 2,
     "ax-toliara": 1,
     "ru-south-africa": 17,
     "russian_roster_total": 30,
     "russian_aggregate_only_remainder": 13,
-    "new_subordinate_bodies": 19,
-    "total": 19
+    "new_subordinate_bodies": 32,
+    "total": 32,
+    "ax-mahajanga": 12
   },
   "candidates": [
     {
@@ -95,19 +96,6 @@
       ]
     },
     {
-      "candidate_id": "mg-ax-antananarivo-dormition-cathedral",
-      "parent": "ax-antananarivo",
-      "country": "MG",
-      "name": "Metropolitan Church or Cathedral of the Dormition of the Theotokos in Antananarivo",
-      "status": "hold until the Archdiocese reconciles this older identity with its current metropolitan church",
-      "reason": "Official reports describe the historic Dormition church as the cathedral or metropolitan church in Antananarivo. A separate 2022 official report calls the Entrance of the Theotokos church the metropolitan church at the new see. The Entrance church is published from the later exact record, while the older Dormition identity remains held rather than merged or assumed to retain cathedral rank.",
-      "sources": [
-        "https://www.patriarchateofalexandria.com/afichthi-sto-nisi-tis-magadaskaris-o-patriarchis-alexandreias-theodoros-o-v/?print=print",
-        "https://www.patriarchateofalexandria.com/egkardia-ypodochi-tis-a-th-m-apo-tin-elliniki-koinotita-madagaskaris/?print=print",
-        "https://www.patriarchateofalexandria.com/oloklirothike-i-poimantiki-episkepsi-tis-a-th-m-stin-madagaskari/?lang=en&print=print"
-      ]
-    },
-    {
       "candidate_id": "mg-ax-toliara-annunciation-mission-centre",
       "parent": "ax-toliara",
       "country": "MG",
@@ -119,16 +107,51 @@
         "https://www.patriarchateofalexandria.com/patriarchal-pastoral-visit-to-the-holy-diocese-of-toliara-and-southern-madagascar/?lang=en",
         "https://www.patriarchateofalexandria.com/archdioceses/holy-diocese-of-toliara-and-southern-madagascar/?lang=en"
       ]
+    },
+    {
+      "candidate_id": "mg-ax-antsiranana-episcopal-office",
+      "parent": "ax-mahajanga",
+      "country": "MG",
+      "name": "Episcopal mission offices in Antsiranana",
+      "status": "hold until a separate public office is in use and address published",
+      "reason": "The Archangels church is active. The diocesan report says the new mission offices and residence at the site await furnishing and equipping, so no separate office venue is inferred.",
+      "sources": [
+        "https://iedmag.com/fr/episkopikes-egkatastaseis-taxiarches-diego-fr/"
+      ]
+    },
+    {
+      "candidate_id": "mg-ax-antalaha-saint-menas-construction",
+      "parent": "ax-mahajanga",
+      "country": "MG",
+      "name": "Proposed Saint Menas Church in Antalaha",
+      "status": "hold until completion and current worship are established",
+      "reason": "The diocese documented construction plans on November 25. The current diocesan parish roster identifies the established Saints Zechariah and Elizabeth church.",
+      "sources": [
+        "https://iedmag.com/en/neos-naos-agiou-mina-antalaha-en/",
+        "https://iedmag.com/en/parishes/"
+      ]
+    },
+    {
+      "candidate_id": "mg-ax-mahajanga-seminary",
+      "parent": "ax-mahajanga",
+      "country": "MG",
+      "name": "Saint Nektarios of Pentapolis Theological Seminary",
+      "status": "hold pending exact venue and separately listed worship",
+      "reason": "The diocese lists an operating seminary, but its venue and any independent public worship site are undisclosed in the reports reviewed.",
+      "sources": [
+        "https://iedmag.com/en/diocese/",
+        "https://iedmag.com/en/projects/"
+      ]
     }
   ],
   "official_jurisdiction_audit": [
     {
       "jurisdiction": "Patriarchate of Alexandria",
-      "result": "The current patriarchal register confirms the Holy Archdiocese of Antananarivo and North Madagascar and the Holy Diocese of Toliara and Southern Madagascar, both already present as parent rows. Official pastoral records identify the Metropolitan Church of the Entrance of the Theotokos in Antananarivo and Saint Andrew Church in Toliara, and both are published. Older Dormition and Annunciation identities remain held because the current profiles do not provide a subordinate-body roster or reconcile their rank and continuity.",
+      "result": "The October 2025 patriarchal Synod established Mahajanga and Northern Madagascar by dividing the Antananarivo metropolis. The current diocesan roster establishes 12 named Mahajanga bodies and the current Antananarivo title. February 2026 diocesan reporting confirms the historic Dormition church is active separately from the more recent Entrance of the Theotokos church. Saint Andrew in Toliara remains published. The older Annunciation identity remains in review.",
       "sources": [
-        "https://www.patriarchateofalexandria.com/archdioceses/holy-archdiocese-of-antananarivo-and-north-madagascar/?lang=en",
-        "https://www.patriarchateofalexandria.com/archdioceses/holy-diocese-of-toliara-and-southern-madagascar/?lang=en",
-        "https://www.patriarchateofalexandria.com/oloklirothike-i-poimantiki-episkepsi-tis-a-th-m-stin-madagaskari/?lang=en&print=print"
+        "https://www.patriarchateofalexandria.com/1i-imera-tis-ierarchias-toy-patriarcheioy-alexandreias-anakoinothen/",
+        "https://iedmag.com/en/parishes/",
+        "https://sites.google.com/view/holydiocesenorthernmadagascar/"
       ]
     },
     {
@@ -155,6 +178,84 @@
       "sources": [
         "https://www.patriarchateofalexandria.com/archdioceses/?lang=en",
         "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/"
+      ]
+    }
+  ],
+  "reconciliation": [
+    {
+      "issue": "Northern Madagascar canonical split",
+      "result": "October 7, 2025 Synod erected the Diocese of Mahajanga and Northern Madagascar. The December 6, 2026 diocesan consecration report and the central metropolis's own current masthead establish the changed Antananarivo title. The older patriarchal listing remains useful for its registered postal details and public role email, so keep its link as historic institutional evidence.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/1i-imera-tis-ierarchias-toy-patriarcheioy-alexandreias-anakoinothen/",
+        "https://iedmag.com/en/diocese/",
+        "https://iedmag.com/panigyris-egkainia-agiou-nikolaou-matzougka/",
+        "https://orthodoxmadagascar.org/",
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-antananarivo-kai-voreioy-madagaskaris/"
+      ]
+    },
+    {
+      "issue": "Full first-party northern roster",
+      "result": "Twelve ecclesiastical bodies have a current first-party parish identity and a named assigned cleric. They include the cathedral, two separate Ambohimanarina dedications sharing a cleric, and the Saint Nektarios community of Ambinany with no church building. Preserve each as one row. No first-party direct parish contact endpoint was found. Use the diocese's own site and published role contact on the authority row only.",
+      "sources": [
+        "https://iedmag.com/en/parishes/",
+        "https://iedmag.com/en/diocese/",
+        "https://iedmag.com/en/contact-us/"
+      ]
+    },
+    {
+      "issue": "Mahajanga shared campus and chronology",
+      "result": "The cathedral and diocesan authority have separate IDs and a documented shared seat. The current Cathedral church and offices are identified on Avenue Philibert Tsiranana. Different church publications report 1923, 1929 and a 1953 inscription. Leave the cathedral founding year blank rather than assuming these dates refer to the same event.",
+      "sources": [
+        "https://iedmag.com/en/diocese/",
+        "https://iedmag.com/en/projects/",
+        "https://iedmag.com/panigyris-egkainia-agiou-nikolaou-matzougka/",
+        "https://iedmag.com/en/contact-us/",
+        "https://rues-madagascar.openalfa.com/majunga/religion"
+      ]
+    },
+    {
+      "issue": "Old buildings and public access",
+      "result": "The opened buildings at Ambanja and Antsohihy are replacement worship venues for existing parishes. The proposed renovation at Port Bergé and work at Saint Spyridon create no extra rows. Government papers establish the fokontany for the Manonga and Masokoamena church localities. Keep only confirmed locality for other rural places.",
+      "sources": [
+        "https://iedmag.com/en/parishes/",
+        "https://iedmag.com/en/projects/",
+        "https://cnlegis.gov.mg/uploads/Del031-CENI-D-2023-VF1.pdf#page=186",
+        "https://iedmag.com/periodeia-christougenna-deyteri-imera/"
+      ]
+    },
+    {
+      "issue": "Antsiranana offices, schools and proposed churches",
+      "result": "The existing Archangels church is active. The episcopal offices and residence at the campus have been built, and were still awaiting equipping and furnishing on December 11. Keep the future public administrative endpoint and unlocated Saint Nektarios Seminary in research. Neither planned Antalaha church nor its construction plot is an extra worship site. The Samaria School is a landmark and was not listed as an independent worship body.",
+      "sources": [
+        "https://iedmag.com/fr/episkopikes-egkatastaseis-taxiarches-diego-fr/",
+        "https://iedmag.com/en/parishes/",
+        "https://iedmag.com/en/projects/",
+        "https://iedmag.com/en/neos-naos-agiou-mina-antalaha-en/"
+      ]
+    },
+    {
+      "issue": "Central Madagascar current contact channels",
+      "result": "The current Greek diocesan site supplies a local office telephone and a public role telephone for the metropolitan. The site's listed Greek association emails and phone numbers are fundraising support contacts, with no assignment to the local diocesan office. Preserve the separate direct email on the patriarchal detail page.",
+      "sources": [
+        "https://orthodoxmadagascar.org/en/contacts",
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-antananarivo-kai-voreioy-madagaskaris/"
+      ]
+    },
+    {
+      "issue": "Antananarivo Dormition reviewed candidate",
+      "result": "The Patriarchate identifies the historic Greek community cathedral. The diocesan visit of February 22, 2026 names it the Metropolitan Church of the Dormition and records the Divine Liturgy there. A separate patriarchal report identifies the newer Entrance of the Theotokos church at the metropolitan offices. The modern local rank is used for the Dormition while retaining its original candidate identifier.",
+      "sources": [
+        "https://sites.google.com/view/holydiocesenorthernmadagascar/",
+        "https://www.patriarchateofalexandria.com/heartfelt-welcome-for-his-beatitude-by-the-hellenic-community-of-madagascar/?lang=en",
+        "https://www.patriarchateofalexandria.com/oloklirothike-i-poimantiki-episkepsi-tis-a-th-m-stin-madagaskari/?lang=en&print=print"
+      ]
+    },
+    {
+      "issue": "Toliara institutional contact",
+      "result": "The official diocesan website and general institutional inbox match the Mitsinjo office. Preserve the already verified patriarchal email and phone. The separate Anglican Toliara diocese's similarly titled domain is unrelated.",
+      "sources": [
+        "https://www.orthodoxdiocesesthmadagascar.org.mg/contact",
+        "https://www.patriarchateofalexandria.com/archdioceses/iera-episkopi-toliaras-kai-notioy-madagaskaris/"
       ]
     }
   ]

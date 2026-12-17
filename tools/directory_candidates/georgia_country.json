@@ -20,7 +20,7 @@
     "ge-martqopi": 10,
     "ge-rustavi": 14,
     "ge-marneuli": 11,
-    "ge-bolnisi": 16,
+    "ge-bolnisi": 18,
     "ge-dmanisi": 8,
     "ge-gori": 29,
     "ge-surami": 23,
@@ -6314,5 +6314,99 @@
         ]
       }
     ]
+  },
+  "bolnisi_venues_first": {
+    "checked": "2026-12-16",
+    "scope": "Diocese of Bolnisi active rural churches and exact worship venue locations",
+    "authority": "https://patriarchate.ge/sinodi/member/33",
+    "covered": [
+      "ge-bolnisi-khatisopeli-saint-gabriel",
+      "ge-bolnisi-ratevani-saint-george"
+    ],
+    "updated": [
+      "ge-bolnisi-kvemo-bolnisi-sioni-cathedral",
+      "ge-bolnisi-kazreti-holy-trinity",
+      "ge-bolnisi-akaurta-dormition-theotokos",
+      "ge-bolnisi-rachisubani-nativity-theotokos",
+      "ge-bolnisi-bolnisi-st-george",
+      "ge-bolnisi-tsughrughasheni-st-george-monastery",
+      "ge-bolnisi-kveshi-annunciation-theotokos"
+    ],
+    "notes": [
+      "The regional archive verifies separate churches of Saint George and the Mother of God in Ratevani. The 2024 Bolnisi appointment corresponds to Saint George.",
+      "Archbishop Ephrem consecrated and celebrated Divine Liturgy at Saint Gabriel in Khatisopeli in January 2026. Theodoretsminda Convent is a different mapped site.",
+      "The reported sign and two map points for Bolnisi city Saint George agree on Vakhtang Gorgasali Street. A directory mislabeled its point as Mother of God; the visitor correction and locvani.ge independently place Saint George there. Rachisubani Nativity has its own rector and separate village location.",
+      "Kveshi Annunciation is adjacent to Kveshi Fortress and has a 2026 appointed priest record. The duplicate map spelling Dzveli Kveshi describes a different village. Visitor and map coordinates match within a few meters.",
+      "The government and archive distinguish the village location of Sioni Cathedral from Bolnisi city and from the monastery of Saint George downstream."
+    ],
+    "hold": [
+      {
+        "name": "Saint Gabriel public contact, Khatisopeli",
+        "source": "https://madloba.info/ka/bolnisi/kuda-poiti/st-gabriel-church-khatisopeli/",
+        "note": "A phone is shown in a commercial directory, with no church attribution or independent confirmation."
+      },
+      {
+        "name": "Nativity of the Theotokos, Bolnisi city, street address",
+        "source": "https://ge.geoview.info/bolnisis_qovladtsminda_ghvtismshoblis_shobis_eklesia%2C1179612257n",
+        "note": "Multiple map points and inconsistent labels around Saint George and the cemetery. Keep the existing city location until confirmed."
+      },
+      {
+        "name": "Trinity and Saint George, Balichi",
+        "source": "https://karibche.ge/skhvadaskhva/chemi-sofeli/3893-kazrethis-kheoba.html",
+        "note": "Historic Trinity worship and 2026 third-party Saint George activity descriptions. Check full names and contemporary church confirmations."
+      },
+      {
+        "name": "Site listed as Saint Ephrem the Syrian, Bolnisi city",
+        "source": "https://madloba.info/ka/bolnisi/kuda-poiti/tserkov-sviatogo-efrema-assiriiskogo-v-bolnisi/",
+        "note": "Mapped physical site. Church identity, authority and current activity need direct verification."
+      },
+      {
+        "name": "Pitareti Monastery duplicate",
+        "source": "https://karibche.ge/skhvadaskhva/chemi-sofeli/2589-bolnisi.html",
+        "note": "Separate exact-identity follow-up favors the existing Manglisi/Tetritsqaro entry. The Bolnisi batch omits a location update while duplicate handling is reviewed."
+      }
+    ]
+  },
+  "pitareti_monastery_duplicate_pending": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "scope": "Existing Pitareti Monastery entries in the Georgian Orthodox Church",
+    "duplicate_ids": [
+      "ge-bolnisi-pitareti-entry-theotokos-monastery",
+      "ge-manglisi-pitareti-entry-theotokos-monastery"
+    ],
+    "preferred_existing_id": "ge-manglisi-pitareti-entry-theotokos-monastery",
+    "suggested_update": {
+      "address": [
+        "მდინარე ხრამის ხეობა",
+        "თეთრიწყაროს მუნიციპალიტეტი",
+        "Georgia"
+      ],
+      "address_source": "https://georgia.travel/ka/%E1%83%A4%E1%83%98%E1%83%A2%E1%83%90%E1%83%A0%E1%83%94%E1%83%97%E1%83%98",
+      "checked": "2026-12-16"
+    },
+    "sources": [
+      {
+        "url": "https://karibche.ge/skhvadaskhva/chemi-sofeli/2589-bolnisi.html",
+        "note": "Bishop Ephrem directly identifies it as being within the Manglisi and Tsalka Eparchy while describing their joint work reopening it."
+      },
+      {
+        "url": "https://mematiane.ge/subproduct-details.php?id=13938",
+        "note": "The named Pitareti priest is listed under Manglisi and Tetritsqaro. Bishop Ephrem of Bolnisi presided at his 2023 ordination in Bolnisi."
+      },
+      {
+        "url": "https://mzk.ge/ge/news/91471-pitaretis-monastershi-qovladtsmida-ghvtismshoblis-tadzrad-miqvanebis-dghesastsauli-aghinishna.html",
+        "note": "The two bishops served together at the 2026 patronal feast."
+      },
+      {
+        "url": "https://georgia.travel/ka/%E1%83%A4%E1%83%98%E1%83%A2%E1%83%90%E1%83%A0%E1%83%94%E1%83%97%E1%83%98",
+        "note": "The Georgian National Tourism Administration places the complex in the Khrami River gorge in Tetritsqaro Municipality."
+      },
+      {
+        "url": "https://meufeanania.ge/admin/upload/img/1b1e75e5aae11d44215095f72736ec5f.pdf#page=5",
+        "note": "Metropolitan Anania's publication records his oversight of the monastery's abbot and ministry in Tetritsqaro."
+      }
+    ],
+    "note": "The identical native dedication, monastery identifier and feast source establish one site. Sources support Manglisi and Tetritsqaro oversight and continuing cooperation with Bolnisi. No independent Bolnisi venue is confirmed."
   }
 }

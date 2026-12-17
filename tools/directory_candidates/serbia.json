@@ -6,7 +6,7 @@
   "checked": "2026-11-15",
   "method": "Current official Serbian Church, diocesan, deanery, parish, monastery, foreign-community, and resident metochion rosters establish the published rows. Search engines and maps were used only to discover first-party sources. Only bodies named by a current official source were published. Count-only, inaccessible, dead-link, cross-border, historical, destroyed, duplicate, noncanonical, and insufficiently identified bodies remain here. Overlapping canonical jurisdictions are preserved neutrally.",
   "published_summary": {
-    "sr-backa": 38,
+    "sr-backa": 72,
     "sr-banat": 9,
     "sr-milesevo": 87,
     "sr-nis": 604,
@@ -18,7 +18,7 @@
     "sr-zica": 382,
     "ro-dacia-felix": 3,
     "russia-direct": 3,
-    "total": 1466
+    "total": 1500
   },
   "candidates": [
     {
@@ -375,6 +375,34 @@
           "name": "Listed cemetery chapels and holy spring",
           "reason": "Seven leads are in the local diocesan profiles. Additional current worship or exact placement verification is in progress. They are not part of this packet.",
           "source": "https://eparhijabacka.info/arhijerejsko-namesnistvo-becejsko/"
+        }
+      ]
+    },
+    "zabalj_deanery_current_roster": {
+      "v": 1,
+      "country": "RS",
+      "checked": "2026-12-16",
+      "scope": "All twelve named local church communities in the official Žabalj deanery roster",
+      "shard_counts": {
+        "sr-backa": {
+          "before": 38,
+          "after": 72
+        }
+      },
+      "coverage": {
+        "communities": 12,
+        "parish_churches": 12,
+        "numbered_parishes": 10,
+        "deanery_contact_updates": 1,
+        "official_phones": 13,
+        "official_emails": 13
+      },
+      "reason": "All twelve canonical church-community profiles in the active Diocese of Bačka directory were checked for published office address, role contacts, church dedication and numbered parish divisions. The two Kovilj communities are distinct from one another and from Kovilj Monastery. No church street address is inferred from the office.",
+      "held": [
+        {
+          "name": "Local chapels and holy springs",
+          "reason": "The diocesan pages identify supplemental venues that need exact physical verification and contemporary or recurring worship evidence. They are being reviewed separately.",
+          "source": "https://eparhijabacka.info/arhijerejsko-namesnistvo-zabaljsko/"
         }
       ]
     }
