@@ -779,6 +779,7 @@ NAMES = {
     "sr-valjevo": u"Eparchy of Valjevo",
     "sr-vranje": u"Eparchy of Vranje",
     "sr-western-europe": u"Eparchy of Western Europe",
+    "sr-bosnia-military-chaplaincy": u"Serbian Orthodox Military Chaplaincy of Bosnia and Herzegovina",
     "sr-zahumlje-herzegovina": u"Eparchy of Zahumlje and Herzegovina",
     "sr-zica": u"Eparchy of Zica",
     "sr-zvornik-tuzla": u"Eparchy of Zvornik and Tuzla",

@@ -436,19 +436,179 @@ RUSSIAN_ROWS = [
     ),
 ]
 
+for row in PELUSIUM_ROWS:
+    if row["id"] == "eg-ax-port-said-transfiguration-cathedral":
+        row.update({'address': ['Al-Thalathini Street at Salah Salem Street, Al-Sharq',
+             'Port Said, Port Said Governorate, Egypt'],
+ 'sources': ['https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-piloysioy/',
+             'https://www.aldawlanews.com/print~1276945',
+             'https://ahram.org.eg/daily/NewsPrint/1018392.aspx']})
+PELUSIUM_ROWS.extend([{'id': 'eg-ax-port-said-saint-nicholas',
+  'parent': 'ax-pelusium',
+  'country': 'EG',
+  'name': 'Church of Saint Nicholas in Port Said',
+  'local': 'كنيسة القديس نيقولاوس للروم الأرثوذكس ببورسعيد',
+  'seat': 'Port Said',
+  'rank': 'Church',
+  'kind': 'parish',
+  'address': ['Al-Mashriq Street at Saad Zaghloul Street, Al-Sharq',
+              'Port Said, Port Said Governorate, Egypt'],
+  'sources': ['https://www.patriarchateofalexandria.com/ekato-chronia-ekklisiastikis-zois-kai-martyrias-sto-port-saint-i-ekatontaetirida-toy-ieroy-naoy-agioy-nikolaoy/',
+              'https://www.elbalad.news/7205551',
+              'https://www.coptstoday.com/amp/detail.php?Id=224924'],
+  'checked': '2026-12-16'},
+ {'id': 'eg-ax-damietta-saints-nicholas-george',
+  'parent': 'ax-pelusium',
+  'country': 'EG',
+  'name': 'Metropolitan Church of Saints Nicholas and George in Damietta',
+  'local': 'كنيسة القديسين نيقولاوس وجاورجيوس للروم الأرثوذكس بدمياط',
+  'seat': 'Damietta',
+  'rank': 'Church',
+  'kind': 'parish',
+  'address': ['Greek Orthodox Church Street', 'Damietta, Damietta Governorate, Egypt'],
+  'sources': ['https://www.patriarchateofalexandria.com/episkepsi-kai-theia-leitoyrgia-ypo-toy-patriarchoy-alexandreias-stin-damietti/?print=print',
+              'https://web.aldawlanews.com/1324200',
+              'https://lighthousedirectory.org/damietta-egy/index.html'],
+  'checked': '2026-12-16'},
+ {'id': 'eg-ax-mansoura-saint-nicholas',
+  'parent': 'ax-pelusium',
+  'country': 'EG',
+  'name': 'Church of Saint Nicholas in Mansoura',
+  'local': 'كنيسة القديس نيقولاوس العجائبي للروم الأرثوذكس بالمنصورة',
+  'seat': 'Mansoura',
+  'rank': 'Church',
+  'kind': 'parish',
+  'address': ['Mansoura, Dakahlia Governorate, Egypt'],
+  'sources': ['https://www.copts-united.com/Article.php?A=886769&I=6487',
+              'https://www.elwatannews.com/news/details/7035475',
+              'https://www.stnicholascenter.org/gazetteer/mansoura'],
+  'checked': '2026-12-16'}])
+
+
 ROWS = {
     "alexandria": AX_ROWS,
     "ax-pelusium": PELUSIUM_ROWS,
+    "ax-leontopolis": [{'id': 'eg-ax-ismailia-saint-menas',
+  'parent': 'ax-leontopolis',
+  'country': 'EG',
+  'name': 'Cathedral of Saint Menas in Ismailia',
+  'local': 'كنيسة القديس مار مينا للروم الأرثوذكس بالإسماعيلية',
+  'seat': 'Ismailia',
+  'rank': 'Cathedral',
+  'kind': 'parish',
+  'address': ['Ismailia, Ismailia Governorate, Egypt'],
+  'sources': ['https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-leontopoleos/',
+              'https://www.patriarchateofalexandria.com/enthronisi-toy-sev-mitropolitoy-leontopoleos-k-gavriil-apo-tin-athm/',
+              'https://www.almasryalyoum.com/news/details/3027761'],
+  'checked': '2026-12-16'}],
     "sinai": SINAI_ROWS,
     "ru-north-africa": RUSSIAN_ROWS,
 }
+PUBLISHED_CONTACTS = {'eg-ax-alexandria-savvas-monastery': {'address': ['Fouad Street',
+                                                   'Alexandria, Alexandria Governorate, Egypt'],
+                                       'phones': ['+2034861744'],
+                                       'contact_sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                                       'contact_checked': '2026-12-16'},
+ 'eg-ax-alexandria-savvas-patriarchal-church': {'address': ['Fouad Street',
+                                                            'Alexandria, Alexandria Governorate, '
+                                                            'Egypt'],
+                                                'phones': ['+2034868595', '+201095931648'],
+                                                'contact_sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                                                'contact_checked': '2026-12-16'},
+ 'eg-ax-alexandria-annunciation': {'phones': ['+201104038739'],
+                                   'contact_sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                                   'contact_checked': '2026-12-16'},
+ 'eg-ax-alexandria-nicholas-womens-monastery': {'phones': ['+201276718372', '+201552002431'],
+                                                'contact_sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                                                'contact_checked': '2026-12-16'},
+ 'eg-ax-alexandria-dormition-arabic-community': {'phones': ['+201228137117'],
+                                                 'contact_sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                                                 'contact_checked': '2026-12-16'},
+ 'eg-ax-alexandria-archangels': {'phones': ['+201500667380'],
+                                 'contact_sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                                 'contact_checked': '2026-12-16'},
+ 'eg-ax-sidi-bishr-paraskevi': {'phones': ['+201276718372'],
+                                'contact_sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                                'contact_checked': '2026-12-16'},
+ 'eg-ax-alexandria-anthony-arabic-community': {'phones': ['+201276718372'],
+                                               'contact_sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                                               'contact_checked': '2026-12-16'},
+ 'eg-ax-aboukir-unmercenaries': {'phones': ['+201276718372', '+201552002431'],
+                                 'contact_sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                                 'contact_checked': '2026-12-16'},
+ 'eg-ax-alexandria-george-retirement-home': {'phones': ['+201276718372'],
+                                             'contact_sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                                             'contact_checked': '2026-12-16'},
+ 'eg-ax-alexandria-catherine-consulate': {'phones': ['+201276718372'],
+                                          'contact_sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                                          'contact_checked': '2026-12-16'},
+ 'eg-ax-alexandria-john-forerunner-hospital': {'phones': ['+201276718372'],
+                                               'contact_sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                                               'contact_checked': '2026-12-16'},
+ 'eg-ax-alexandria-dormition-greek-cemetery': {'phones': ['+201276718372'],
+                                               'contact_sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                                               'contact_checked': '2026-12-16'},
+ 'eg-ax-alexandria-joseph-arimathea-cemetery': {'phones': ['+201228137117'],
+                                                'contact_sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                                                'contact_checked': '2026-12-16'},
+ 'eg-ax-cairo-nicholas-monastery': {'address': ['7 Al-Azhar Street, Hamzawi al-Kabir',
+                                                'Cairo, Cairo Governorate, Egypt'],
+                                    'sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/',
+                                                'https://www.patriarchateofalexandria.com/the-feast-of-st-nicholas-in-hamzawi/?lang=en'],
+                                    'phones': ['+20225103516'],
+                                    'contact_sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                                    'contact_checked': '2026-12-16'},
+ 'eg-ax-cairo-nicholas-patriarchal-church': {'address': ['7 Al-Azhar Street, Hamzawi al-Kabir',
+                                                         'Cairo, Cairo Governorate, Egypt'],
+                                             'sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/',
+                                                         'https://www.patriarchateofalexandria.com/the-feast-of-st-nicholas-in-hamzawi/?lang=en'],
+                                             'phones': ['+20225103516'],
+                                             'contact_sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                                             'contact_checked': '2026-12-16'},
+ 'eg-ax-cairo-constantine-helen': {'address': ['Al-Galaa Street, Downtown Cairo',
+                                               'Cairo, Cairo Governorate, Egypt'],
+                                   'sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/',
+                                               'https://www.patriarchateofalexandria.com/historic-consecration-of-the-holy-church-of-ss-constantine-and-helen-in-the-heart-of-cairo/?lang=en',
+                                               'https://www.dostor.org/2820548'],
+                                   'phones': ['+20225933372'],
+                                   'contact_sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                                   'contact_checked': '2026-12-16'},
+ 'eg-ax-cairo-michael-gabriel': {'phones': ['+20225904418', '+20225904263'],
+                                 'contact_sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                                 'contact_checked': '2026-12-16'},
+ 'eg-ax-cairo-unmercenaries': {'phones': ['+20225763255'],
+                               'contact_sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                               'contact_checked': '2026-12-16'},
+ 'eg-ax-heliopolis-flight-egypt-cathedral': {'phones': ['+20222404515'],
+                                             'contact_sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                                             'contact_checked': '2026-12-16'},
+ 'eg-ax-cairo-nicholas-arabic-retirement-home': {'phones': ['+20222433365'],
+                                                 'contact_sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                                                 'contact_checked': '2026-12-16'},
+ 'eg-ax-old-cairo-george-monastery': {'address': ['Mar Girgis, Old Cairo',
+                                                  'Cairo, Cairo Governorate, Egypt'],
+                                      'sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/',
+                                                  'https://www.patriarchateofalexandria.com/the-patriarchate/patriarchiki-moni-agioy-georgioy/?lang=en'],
+                                      'phones': ['+20223631340'],
+                                      'contact_sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                                      'contact_checked': '2026-12-16'},
+ 'eg-sinai-cairo-catherine-chapel': {'sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/',
+                                                 'https://www.sinaimonastery.com/st-catherine/index.php/en/description/shrines-dependencies/cairo-dependency'],
+                                     'phones': ['+20224828513'],
+                                     'contact_sources': ['https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/'],
+                                     'contact_checked': '2026-12-16'}}
+for _branch in ROWS.values():
+    for _row in _branch:
+        _row.update(PUBLISHED_CONTACTS.get(_row["id"], {}))
+
 EXPECTED = {
     "alexandria": 30,
-    "ax-pelusium": 1,
+    "ax-pelusium": 4,
+    "ax-leontopolis": 1,
     "sinai": 6,
     "ru-north-africa": 5,
 }
-EXPECTED_TOTAL = 42
+EXPECTED_TOTAL = 46
 ALLOWED_KINDS = {"parish", "monastery"}
 ALLOWED_RANKS = {
     "Parish", "Church", "Patriarchal Church", "Cathedral", "Chapel",
@@ -554,7 +714,8 @@ def validate_candidate_ledger():
     summary = ledger.get("published_summary") or {}
     if (summary.get("new_subordinate_bodies") != EXPECTED_TOTAL or
             summary.get("alexandria") != 30 or
-            summary.get("ax-pelusium") != 1 or
+            summary.get("ax-pelusium") != EXPECTED["ax-pelusium"] or
+            summary.get("ax-leontopolis") != EXPECTED["ax-leontopolis"] or
             summary.get("sinai") != 6 or
             summary.get("ru-north-africa") != 5):
         raise ValueError("Egypt candidate ledger totals are out of sync")
@@ -607,8 +768,8 @@ def main():
                          sort_keys=True))
     else:
         print(
-            "Egypt: 42 current officially named subordinate bodies across "
-            "4 existing parent branches"
+            f"Egypt: {EXPECTED_TOTAL} current officially named subordinate bodies across "
+            f"{len(ROWS)} existing parent branches"
         )
     return 0
 

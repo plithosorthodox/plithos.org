@@ -5,20 +5,21 @@
   "method": "Current first-party Church rosters and current official Church reports were used to establish exact Eastern Orthodox bodies in Egypt. Search engines and maps were used only to discover competent first-party sources. Parallel canonical jurisdictions are preserved without adjudication. An older report, a count without exact names, an inaccessible roster, or an isolated service does not establish a current body.",
   "published_summary": {
     "alexandria": 30,
-    "ax-pelusium": 1,
+    "ax-pelusium": 4,
     "sinai": 6,
     "ru-north-africa": 5,
-    "new_subordinate_bodies": 42,
-    "canonical_jurisdictions_represented": 3
+    "new_subordinate_bodies": 46,
+    "canonical_jurisdictions_represented": 3,
+    "ax-leontopolis": 1
   },
   "candidates": [
     {
       "candidate_id": "eg-ax-pelusium-count-only-remainder",
       "parent": "ax-pelusium",
       "country": "EG",
-      "name": "Eight additional reported churches and cemetery worship sites in the Metropolis of Pelusium",
+      "name": "Aggregate count of remaining church and cemetery sites in the Metropolis of Pelusium",
       "status": "hold until the competent metropolis publishes exact current names and identities",
-      "reason": "An official patriarchal report states that the metropolis then had nine Greek and Arabic churches and cemeteries across Port Said, Damietta, and Mansoura. Only the Port Said cathedral is named exactly in current official material. The remaining count is not expanded into invented rows.",
+      "reason": "Four exact venues have now been matched. The historical total includes cemetery sites or facilities without an identity or an established current use, and does not justify extrapolating additional listings.",
       "sources": [
         "https://www.patriarchateofalexandria.com/patriarchiki-theia-leitoyrgia-stin-kathedra-tis-i-mitropoleos-piloysioy/",
         "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-piloysioy/"
@@ -233,5 +234,212 @@
         "https://www.sinaimonastery.com/index.php/en/description/shrines-dependencies/cairo-dependency"
       ]
     }
-  ]
+  ],
+  "eg_ax_pelusium_delta_venues": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "scope": "Alexandrian Patriarchate, Metropolis of Pelusium",
+    "notes": {
+      "ax-pelusium": {
+        "sources": [
+          "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-piloysioy/"
+        ],
+        "note": "Current first-party webpage lists the diocesan landline, Metropolitan role mobile and diocesan email. No own diocesan external domain, parish lines distinct."
+      },
+      "eg-ax-port-said-saint-nicholas": {
+        "sources": [
+          "https://www.patriarchateofalexandria.com/ekato-chronia-ekklisiastikis-zois-kai-martyrias-sto-port-saint-i-ekatontaetirida-toy-ieroy-naoy-agioy-nikolaoy/",
+          "https://www.elbalad.news/7205551",
+          "https://www.coptstoday.com/amp/detail.php?Id=224924"
+        ],
+        "note": "Patriarchate documents December 2026 centennial celebration in this church, ministered by Metropolitan of Pelusium. Secondary local records agree on Al-Mashriq and Saad Zaghloul intersection, distinct from Transfiguration cathedral."
+      },
+      "eg-ax-damietta-saints-nicholas-george": {
+        "sources": [
+          "https://www.patriarchateofalexandria.com/episkepsi-kai-theia-leitoyrgia-ypo-toy-patriarchoy-alexandreias-stin-damietti/?print=print",
+          "https://web.aldawlanews.com/1324200",
+          "https://lighthousedirectory.org/damietta-egy/index.html",
+          "https://www.sadaelomma.com/2026/04/blog-post_273.html",
+          "https://gate.ahram.org.eg/News/1897979.aspx"
+        ],
+        "note": "First-party Patriarchate gives joint Saint Nicholas and Saint George title, describes it as metropolitan church of the Arabic-speaking Orthodox community and identifies the Metropolis of Pelusium. Two historical dedicated spaces within a single recurring parish. 2025 Christmas and 2026 Easter confirm present use. Native and street match."
+      },
+      "eg-ax-mansoura-saint-nicholas": {
+        "sources": [
+          "https://www.copts-united.com/Article.php?A=886769&I=6487",
+          "https://www.elwatannews.com/news/details/7035475",
+          "https://www.stnicholascenter.org/gazetteer/mansoura"
+        ],
+        "note": "Current December 2026 visit identifies the exact church and governing Metropolitan and cites place. Broader area and 2023 recurring services exact. Keep locality only until stronger public street or contact source."
+      },
+      "eg-ax-ismailia-saint-menas": {
+        "sources": [
+          "https://www.almasryalyoum.com/news/details/3027761",
+          "https://www.dostor.org/4557124",
+          "https://www.copts-united.com/Article.php?A=886769&I=6487",
+          "https://www.dostor.org/4520589"
+        ],
+        "note": "Local reports corroborate 2023 feast liturgy, ordination and installation of a regular dedicated rector by the current Metropolitan. December 2026 current area coverage explicitly includes Ismailia. No exact current contact or street attached."
+      },
+      "eg-ax-port-said-transfiguration-cathedral": {
+        "sources": [
+          "https://www.aldawlanews.com/print~1276945",
+          "https://ahram.org.eg/daily/NewsPrint/1018392.aspx",
+          "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-piloysioy/"
+        ],
+        "note": "Verified visitor intersection from recent Egyptian daily heritage feature. Separate from Saint Nicholas."
+      }
+    },
+    "held": [
+      {
+        "name": "Saint Spyridon in Qantara East",
+        "sources": [
+          "https://www.patriarchateofalexandria.com/i-athm-etelese-ta-egkainia-toy-anakainisthentos-ieroy-naoy-ag-spyridonos-kantaras/"
+        ],
+        "note": "Patriarchate records exact Pelusium church on east bank and reconstruction/reopening in 2010. No recent exact worship or direct address beyond historical footprint was found. Do not conflate Qantara East site with 2026 diocesan coverage around Qantara West."
+      }
+    ]
+  },
+  "alexandria_and_cairo_contact_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "scope": "Egypt, Alexandria and Cairo official venue contact confirmation",
+    "source": "https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/",
+    "method": "The current Greek-language Patriarchal Commissions roster (HTML inspected directly) is the applicable version. English roster preserves older clergy and contact values.",
+    "notes": [
+      {
+        "ids": [
+          "eg-ax-alexandria-savvas-monastery",
+          "eg-ax-alexandria-savvas-patriarchal-church",
+          "eg-ax-alexandria-annunciation",
+          "eg-ax-alexandria-nicholas-womens-monastery",
+          "eg-ax-alexandria-dormition-arabic-community",
+          "eg-ax-alexandria-archangels",
+          "eg-ax-sidi-bishr-paraskevi",
+          "eg-ax-alexandria-anthony-arabic-community",
+          "eg-ax-aboukir-unmercenaries",
+          "eg-ax-alexandria-george-retirement-home",
+          "eg-ax-alexandria-catherine-consulate",
+          "eg-ax-alexandria-john-forerunner-hospital",
+          "eg-ax-alexandria-dormition-greek-cemetery",
+          "eg-ax-alexandria-joseph-arimathea-cemetery"
+        ],
+        "note": "Several shared Alexandria contacts are published specifically beneath multiple church headings. This is verified shared church access through the assigned cleric or commissioner. Cairo eight-digit landlines and Alexandria seven-digit landlines are rendered in international format. Outdated too-short monastery mobile +2-019 1400113 omitted, but Saint Savvas monastery fixed line explicitly dedicated.",
+        "sources": [
+          "https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/",
+          "https://www.patriarchateofalexandria.com/the-patriarchate/administrative-organization/patriarchikes-epitropeies/?lang=en",
+          "https://www.albawabhnews.com/keyword/16389"
+        ]
+      },
+      {
+        "ids": [
+          "eg-ax-cairo-nicholas-monastery",
+          "eg-ax-cairo-nicholas-patriarchal-church"
+        ],
+        "note": "The Patriarchate locates the cathedral/monastery in Hamzawi and publishes current street and 25103516 as the church number. The exact eight-digit local line expands the shortened old notation used within the same competent roster for the monastery/commission premises.",
+        "sources": [
+          "https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/",
+          "https://www.patriarchateofalexandria.com/the-feast-of-st-nicholas-in-hamzawi/?lang=en"
+        ]
+      },
+      {
+        "ids": [
+          "eg-ax-cairo-constantine-helen",
+          "eg-ax-old-cairo-george-monastery"
+        ],
+        "note": "Exact canonical worship names and landlines from the authority. Al-Galaa Street and exact Old Cairo historic quarter are supported by separate address evidence.",
+        "sources": [
+          "https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/",
+          "https://www.patriarchateofalexandria.com/historic-consecration-of-the-holy-church-of-ss-constantine-and-helen-in-the-heart-of-cairo/?lang=en",
+          "https://www.dostor.org/2820548",
+          "https://www.patriarchateofalexandria.com/the-patriarchate/patriarchiki-moni-agioy-georgioy/?lang=en"
+        ]
+      },
+      {
+        "ids": [
+          "eg-sinai-cairo-catherine-chapel"
+        ],
+        "note": "Alexandria's local patriarchal roster publishes the chapel direct landline and correctly labels it a Sinai dependency. Sinai's official detail corroborates canonical authority, unchanged.",
+        "sources": [
+          "https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/",
+          "https://www.sinaimonastery.com/st-catherine/index.php/en/description/shrines-dependencies/cairo-dependency"
+        ]
+      },
+      {
+        "candidate_offices": [
+          {
+            "id": "eg-ax-alexandria-patriarchal-commission",
+            "parent": "alexandria",
+            "country": "EG",
+            "name": "Patriarchal Commission of Alexandria",
+            "local": "Πατριαρχική Επιτροπεία Αλεξανδρείας",
+            "kind": "seat",
+            "rank": "Patriarchal Commission",
+            "seat": "Alexandria",
+            "address": [
+              "Alexandria, Alexandria Governorate, Egypt"
+            ],
+            "sources": [
+              "https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/"
+            ],
+            "checked": "2026-12-16",
+            "phones": [
+              "+2034868595",
+              "+2034875839",
+              "+2034844876",
+              "+201276718372"
+            ],
+            "contact_sources": [
+              "https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/"
+            ],
+            "contact_checked": "2026-12-16",
+            "emails": [
+              "epitropia.alexandria@gmail.com"
+            ]
+          },
+          {
+            "id": "eg-ax-cairo-patriarchal-commission",
+            "parent": "alexandria",
+            "country": "EG",
+            "name": "Patriarchal Commission of Cairo",
+            "local": "Πατριαρχική Επιτροπεία Καΐρου",
+            "kind": "seat",
+            "rank": "Patriarchal Commission",
+            "seat": "Cairo",
+            "address": [
+              "7 Al-Azhar Street, Hamzawi al-Kabir",
+              "Cairo, Cairo Governorate, Egypt"
+            ],
+            "sources": [
+              "https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/"
+            ],
+            "checked": "2026-12-16",
+            "phones": [
+              "+20225103516",
+              "+201222844794"
+            ],
+            "contact_sources": [
+              "https://www.patriarchateofalexandria.com/to-patriarcheio/dioikitiki-organosi/patriarchikes-epitropeies/"
+            ],
+            "contact_checked": "2026-12-16",
+            "emails": [
+              "epitropia@gmail.com"
+            ]
+          }
+        ],
+        "note": "First-party commission role phones/e-mails are distinct from Patriarchate central and diocesan channels. Available separately if publishing administrative seats, while the ready data is strictly contact overlays for current church bodies."
+      }
+    ]
+  },
+  "leontopolis_cathedral": {
+    "checked": "2026-12-16",
+    "id": "eg-ax-ismailia-saint-menas",
+    "parent": "ax-leontopolis",
+    "sources": [
+      "https://www.patriarchateofalexandria.com/archdioceses/iera-mitropoli-leontopoleos/",
+      "https://www.patriarchateofalexandria.com/enthronisi-toy-sev-mitropolitoy-leontopoleos-k-gavriil-apo-tin-athm/",
+      "https://www.almasryalyoum.com/news/details/3027761"
+    ],
+    "decision": "The current jurisdiction page and enthronement record both place Ismailia and its cathedral under Leontopolis. The ceremony by the bishop of Pelusium was a delegated service and does not change the site's parent."
+  }
 }

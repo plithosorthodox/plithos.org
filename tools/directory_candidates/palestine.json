@@ -6,10 +6,10 @@
   "published_summary": {
     "jerusalem": 34,
     "je-gaza": 1,
-    "ru-jerusalem-mission-rocor": 2,
+    "ru-jerusalem-mission-rocor": 3,
     "russia": 2,
     "romania": 1,
-    "total": 40
+    "total": 41
   },
   "candidates": [
     {
@@ -205,5 +205,110 @@
         "https://www.google.com/maps/search/Orthodox+Church+Palestine/"
       ]
     }
-  ]
+  ],
+  "west_bank_venue_review": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "scope": "Jerusalem Patriarchate West Bank and Gaza",
+    "published_candidate": {
+      "id": "ps-je-aboud-saint-barbara-shrine",
+      "sources": [
+        "https://www.goarch.org/chapel/saints?contentid=321&language=ar",
+        "https://catholicoutlook.org/a-single-grain-of-wheat/",
+        "https://www.travelpalestine.ps/en/Site/416/St-Barbara-Church-in-Aboud",
+        "https://almadarnet.com/%D9%81%D9%8A-%D8%B9%D8%A7%D8%A8%D9%88%D8%AF-9-%D9%83%D9%86%D8%A7%D8%A6%D8%B3-%D9%88%D8%B0%D8%A7%D9%83%D8%B1%D8%A9-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-%D8%AA%D8%AA%D8%AD/"
+      ],
+      "note": "The Orthodox Archdiocese account gives Patriarch Irenaios's order and 2005 re-consecration of the small shrine; December 2026 reporting describes recurring Vespers at the hill site separate from the Orthodox Dormition parish church."
+    },
+    "overlays": {
+      "ps-je-beit-sahour-forefathers": {
+        "sources": [
+          "https://www.beitsahourchurch.ps/en/home-en/contact-us-en",
+          "https://www.beitsahourchurch.ps/en/church-beitsahour-en/church-en/aboutchurch-en",
+          "https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=177",
+          "https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=178"
+        ],
+        "note": "First-party bilingual parish page lists phone and address and renders published role email. Current Patriarchate public roster provides an additional clergy landline. Do not assign front-office contacts to the Mary's Well."
+      },
+      "ps-je-birzeit-saint-george": {
+        "sources": [
+          "https://bztmun.ps/page/almrafq-aldynyt",
+          "https://churchesinthemiddleeast.site/ar/countries/palestine/birzeit-saint-george-orthodox",
+          "https://www.youtube.com/watch?v=fX44RFGaffU",
+          "https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=178",
+          "https://www.ahlan.co.il/full.php?id=99474",
+          "https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=159"
+        ],
+        "note": "Historic church confirmed current by matching church worship stream, municipality and exact old-town map. New cathedral still under construction October 2026 per Orthodox Parish Council. Do not publish the first-party yearbook's purported 0524/701510 Birzeit phone: it also appears for the unrelated Sakhnin rector (who is explicitly named for Sakhnin) and is likely copied in error."
+      },
+      "ps-je-ramallah-transfiguration": {
+        "sources": [
+          "https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=153",
+          "https://visitramallah.ramallah.ps/en/Article/430/Greek-Orthodox-Church",
+          "https://www.hcc.ps/archives/62976?lang=en",
+          "https://en.jerusalem-patriarchate.info/administrative-structure/holy-monasteries-and-hegoumeneia-abbots-quarters-outside-jerusalem/"
+        ],
+        "note": "Yearbook gives precise office landline 02/2965618, correcting 02/29656618. Additional 2026 published priest-in-charge landline and role mobile. Postal P.O. Box 307 remains verified, but visitor-address field now names Old Town."
+      },
+      "ps-je-gaza-saint-porphyrios": {
+        "sources": [
+          "https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=167",
+          "https://en.jerusalem-patriarchate.info/administrative-structure/patriarchal-management-committees/",
+          "https://www.youtube.com/watch?v=k_Ua-n9QvkA"
+        ],
+        "note": "International form +970/591/81080 repeats verbatim across primary pages but is one digit short for Palestinian mobile numbering. Remove this defective channel and preserve the two landlines, independently formatted role phone and email. Associated Press footage confirms worship resumed at this church in 2026. Diocese-listed Facebook exact slug presently yields login; no verified site inserted."
+      }
+    },
+    "held": [
+      {
+        "name": "Greek Orthodox Church of Saint John of Damascus, Beit Sahour",
+        "sources": [
+          "https://www.beitsahourchurch.ps/ar/church-beitsahour/saint-john-of-damascus-ar",
+          "https://www.wafa.ps/pages/details/136736"
+        ],
+        "note": "Construction followed by a facility tour in 2025. Await confirmation of consecration or actual recurring worship."
+      },
+      {
+        "name": "Shrine of the Virgin Mary's Well, Beit Sahour",
+        "sources": [
+          "https://www.beitsahourchurch.ps/ar/church-beitsahour/monasteries/mary-well-ar",
+          "https://beitsahour.ps/ar/historical-and-religious-places",
+          "https://beitsahour.ps/ar/religious-occasions"
+        ],
+        "note": "Recurring Orthodox participation and local Orthodox site profile, but explicit municipality construction for all denominations; no exact Orthodox ecclesiastical governance documented."
+      },
+      {
+        "name": "New Orthodox cathedral in Birzeit",
+        "sources": [
+          "https://bztmun.ps/page/almrafq-aldynyt",
+          "https://www.ahlan.co.il/full.php?id=99474",
+          "https://en.jerusalem-patriarchate.info/projects/laying-the-foundation-stone-of-a-church-in-birzeit/"
+        ],
+        "note": "Distinct future cathedral still under construction."
+      }
+    ]
+  },
+  "pharan_lavra_reconciliation": {
+    "retired": {
+      "id": "ps-je-ain-farah-saint-chariton",
+      "parent": "jerusalem",
+      "kind": "monastery",
+      "rank": "Lavra",
+      "name": "Lavra of Saint Chariton at Ain Farah",
+      "seat": "Ain Farah",
+      "country": "PS",
+      "sources": [
+        "https://en.jerusalem-patriarchate.info/administrative-structure/holy-monasteries-and-hegoumeneia-abbots-quarters-outside-jerusalem/",
+        "https://jerusalem-patriarchate.info/%CE%B4%CE%B9%CE%BF%CE%B9%CE%BA%CE%B7%CF%84%CE%B9%CE%BA%CE%AE-%CE%B4%CE%B9%CE%AC%CF%81%CE%B8%CF%81%CF%89%CF%83%CE%B9%CF%82/%E1%BC%B1%CE%B5%CF%81%CE%B1%CE%AF-%CE%BC%CE%BF%CE%BD%CE%B1%CE%AF-%CE%BA%CE%B1%CE%AF-%E1%BC%A1%CE%B3%CE%BF%CF%85%CE%BC%CE%B5%CE%BD%CE%B5%E1%BF%96%CE%B1-%E1%BC%90%CE%BA%CF%84%CF%8C%CF%82-%E1%BC%B1%CE%B5/"
+      ],
+      "local": "Ἀσκητήριον Ἁγίου Χαρίτωνος ἐν Ἄϊν Φάρᾳ"
+    },
+    "retained_id": "ps-rocor-wadi-faran-saint-chariton",
+    "sources": [
+      "https://missionrocor.ru/contacts",
+      "https://en.jerusalem-patriarchate.info/announcements/jerusalem-patriarchate-condemns-settler-attacks-on-churches-in-taybeh-and-aboud-and-the-church-of-saint-chariton-calls-for-places-of-worship-to-be-protected/",
+      "https://www.wadiocese.org/news_2026"
+    ],
+    "reason": "Both jurisdictional source sets refer to the single Lavra at Ain Farah, at the head of the Wadi Qelt gorge. The resident Russian Ecclesiastical Mission publishes the monastery's current visitor contact and its Western American Diocese attests the mission assignment."
+  }
 }

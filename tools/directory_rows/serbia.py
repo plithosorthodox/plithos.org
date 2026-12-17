@@ -467,3 +467,23 @@ ROWS = [
                "https://www.eparhija-sumadijska.org.rs/index.php/kontakt/eparhija",
                SPC]),
 ]
+
+# Orthodox military pastoral care in Bosnia and Herzegovina.
+ROWS.append({'id': 'sr-bosnia-military-chaplaincy',
+ 'parent': 'serbia',
+ 'kind': 'diocese',
+ 'rank': 'Military Chaplaincy',
+ 'name': 'Serbian Orthodox Military Chaplaincy of Bosnia and Herzegovina',
+ 'local': 'Канцеларија православног душебрижништва',
+ 'seat': 'Sarajevo',
+ 'country': 'BA',
+ 'address': ['Hamdije Kreševljakovića 98', '71000 Sarajevo, Bosnia and Herzegovina'],
+ 'site': 'https://www.mod.gov.ba/MO_BiH/Struktura/Vjerska_sluzba/Kancelarija_pravoslavnog_dusebriznistva/default.aspx?id=21864&pageIndex=1&template_id=144',
+ 'sources': ['https://www.mod.gov.ba/MO_BiH/Struktura/Vjerska_sluzba/Kancelarija_pravoslavnog_dusebriznistva/default.aspx?id=21864&pageIndex=1&template_id=144',
+             'https://www.mod.gov.ba/MO_BiH/Struktura/Vjerska_sluzba/Kancelarija_pravoslavnog_dusebriznistva/default.aspx?id=119193&pageIndex=1&template_id=144',
+             'https://www.spc.rs/sr/news/17775.sveti-novomucenici-jasenovacki---slava-paraklisa-u-kasarni-kozara-u-banja-luci.html'],
+ 'checked': '2026-12-16',
+ 'phones': ['+387 33 285 598'],
+ 'emails': ['pravoslavno.svestenstvo@mod.gov.ba'],
+ 'contact_sources': ['https://www.mod.gov.ba/o_nama/adresar/?id=21735'],
+ 'contact_checked': '2026-12-16'})

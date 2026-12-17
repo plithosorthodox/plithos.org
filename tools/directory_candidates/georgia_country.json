@@ -7,7 +7,7 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 734,
+    "total": 749,
     "contacts": 4,
     "ge-zugdidi": 50,
     "ge-poti": 13,
@@ -37,7 +37,9 @@
     "ge-khornabuji": 2,
     "ge-nekresi": 22,
     "ge-alaverdi": 34,
-    "ge-tianeti": 6
+    "ge-tianeti": 6,
+    "ge-tsilkani": 8,
+    "ge-stepantsminda": 7
   },
   "candidates": [
     {
@@ -3432,6 +3434,112 @@
           "https://www.nplg.gov.ge/wikidict/index.php/ქვეშეთი"
         ]
       }
+    ]
+  },
+  "ge_tsilkani_first": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "parent": "ge-tsilkani",
+    "authority": "https://patriarchate.ge/eparchs/52",
+    "ready": 8,
+    "notes": [
+      [
+        "Tsilkani",
+        "Current 2026 Patriarchate Public Relations film calls it Cathedral of the Theotokos. Sources disagree as to specific feast dedication (Presentation versus Nativity), so generic ecclesiastical title used."
+      ],
+      [
+        "Zotikiantkari",
+        "Metropolitan consecrated on 2025-04-26 and appointed Archimandrite Mose Mgelashvili rector. Source variants Zotikiantkari and Zotikantkari refer to the same village."
+      ],
+      [
+        "Chubiniantkari",
+        "Consecrated 2025-10-02 and rector Hieromonk Abiatar Qirmizashvili appointed. Public landmark is Pansionati settlement."
+      ],
+      [
+        "Ananuri",
+        "Large Dormition Church listed, not the smaller adjacent Saviour church within the same fortress for which contemporary use was not independently established."
+      ],
+      [
+        "Mchadijvari",
+        "The diocesan religious-house roster treats the Holy Archangels convent and church as one institution. No separate duplicates."
+      ],
+      [
+        "Mukhrani",
+        "2009 Patriarchate bulletin establishes the exact Resurrection dedication, while 2015 bulletin calls it cathedral. Local rector confirms physical site where Saint Ketevan married, so no duplicate using the historical Ketevan alias."
+      ],
+      [
+        "Gremiskhevi",
+        "Named 2020 abbot and monastery, exact village independently located at Tsikhisubani in Gremiskhevi, a different site from Gremi in Kakheti."
+      ],
+      [
+        "Pasanauri",
+        "Restored congregation documented independently; old rector took monastic vows and no public contact assigned."
+      ],
+      [
+        "Lomisa",
+        "Two distinct sites at village floor and ridge. The historical bulletin calls a Lomisa Saint George monastery stauropegial under Patriarchal authority; ownership for each site needs individual verification. Documented public 2026 pilgrimage to the ridge. Kept in next pass."
+      ],
+      [
+        "Bitsmendi Ascension",
+        "Old monastic directory calls it convent. Later diocesan history says original nuns moved away, monastery became male. Current function/rank needs independent confirmation."
+      ],
+      [
+        "Natakhtari Saint John",
+        "Late rector died in 2023. Seek current worship or replacement before publication."
+      ],
+      [
+        "Dusheti Cathedral, Dusheti Saint John, Dusheti Saint George",
+        "Priest assigned to unnamed cathedral in 2023, Saint John named as separate or same site in 2022 burial notice. Exact identity to be verified and no guessed merger."
+      ],
+      [
+        "Dzveli Kanda Thirteen Assyrian Fathers",
+        "Current active and exact venue confirmed. Direct Georgian Patriarch appointment shown, but precise current supervisory parent remains under review."
+      ],
+      [
+        "Contacts",
+        "No newly verified church-published public role contact in this part. No directory or office phone promoted as venue-specific."
+      ]
+    ]
+  },
+  "ge_stepantsminda_first": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "parent": "ge-stepantsminda",
+    "authority": "https://patriarchate.ge/eparchs/30",
+    "ready": 7,
+    "notes": [
+      [
+        "Stepantsminda cathedral",
+        "2026 Orthodox news documents this as the eparchy's main church. 2024 ordination publication confirms exact dedication. Town given; street uncorroborated."
+      ],
+      [
+        "Gergeti",
+        "Current monastic community and accessible church verified. Publish one venue, not both church and monastery."
+      ],
+      [
+        "Dariali",
+        "Patriarchate reports observed services in 2026. Roadside site before the Georgian checkpoint, distinct from the nearby historic fortress. Multiple sanctuaries share a monastery property, no evidence of standalone independent access for other sanctuaries."
+      ],
+      [
+        "Elijah",
+        "Bishop's 2009 bulletin identifies clergy and 2025 location evidence shows both church buildings in same living monastery compound."
+      ],
+      [
+        "Sioni",
+        "Official bulletin places later convent beside the old church; 2023 clothing/taking vows and 2024 nuns documented. Hold a separate historic basilica entry unless independent regular public worship is corroborated."
+      ],
+      [
+        "Abano",
+        "2026 Patriarchate reports Archbishop ordaining a deacon during liturgy at the convent; separate medieval Saint George or names treated as one venue unless distinct current service and physical venue confirmed."
+      ],
+      [
+        "Achkhoti",
+        "2024 ordination of resident member and reasonable current public village visitor address verified."
+      ],
+      [
+        "Contacts",
+        "Current public office phone is already in ge-stepantsminda office contacts. No confirmed own-site address, own web link, phone or email among the seven sites."
+      ]
     ]
   }
 }

@@ -191,10 +191,6 @@ JERUSALEM_ROWS = [
          "Ramallah", "Monastery", "monastery", [JP_OUTSIDE, JP_OUTSIDE_EL],
          phones=["0599/805586"],
          local="Ἱερά Μονή Ἁγίου Πρωτομάρτυρος & Ἀρχιδιακόνου Στεφάνου ἐν Ραμμάλᾳ"),
-    body("ps-je-ain-farah-saint-chariton", "jerusalem",
-         "Lavra of Saint Chariton at Ain Farah", "Ain Farah", "Lavra",
-         "monastery", [JP_OUTSIDE, JP_OUTSIDE_EL],
-         local="Ἀσκητήριον Ἁγίου Χαρίτωνος ἐν Ἄϊν Φάρᾳ"),
 
     body("ps-je-beit-sahour-forefathers", "jerusalem",
          "Holy Church of the Forefathers in Beit Sahour", "Beit Sahour",
@@ -288,6 +284,36 @@ ROCOR_ROWS = [
 ]
 
 
+JERUSALEM_ROWS.extend([{'id': 'ps-je-aboud-saint-barbara-shrine',
+  'parent': 'jerusalem',
+  'country': 'PS',
+  'name': 'Shrine of Saint Barbara in Aboud',
+  'local': 'مزار القديسة بربارة في عابود',
+  'kind': 'parish',
+  'rank': 'Shrine',
+  'seat': 'Aboud',
+  'address': ['Saint Barbara Hill, 1 km west of Aboud',
+              'Aboud, Ramallah and Al-Bireh Governorate, Palestine'],
+  'sources': ['https://www.goarch.org/chapel/saints?contentid=321&language=ar',
+              'https://catholicoutlook.org/a-single-grain-of-wheat/',
+              'https://www.travelpalestine.ps/en/Site/416/St-Barbara-Church-in-Aboud'],
+  'checked': '2026-12-16'}])
+ROCOR_ROWS.extend([{'id': 'ps-rocor-bethany-lazarus-martha-mary-church',
+  'parent': 'ps-rocor-bethany-resurrection-sisterhood',
+  'country': 'PS',
+  'seat': 'Al-Eizariya',
+  'address': ['Bethany Orthodox Community and School Compound',
+              'Al-Eizariya, Jerusalem Governorate, Palestine'],
+  'name': 'Church of Saints Lazarus, Martha and Mary at the Bethany Sisterhood',
+  'local': 'Храм святых праведных Лазаря Четверодневного, Марфы и Марии в Вифании',
+  'rank': 'Church',
+  'kind': 'parish',
+  'sources': ['https://missionrocor.ru/tpost/dtfsmzglj1-arhiereiskoe-bogosluzhenie-v-vifanii',
+              'https://missionrocor.ru/tpost/hynepk5dd1-lazareva-subbota-v-vifanii',
+              'https://bethany-community.org/'],
+  'checked': '2026-12-16'}])
+
+
 ROWS = {
     "jerusalem": JERUSALEM_ROWS,
     "je-gaza": GAZA_ROWS,
@@ -324,9 +350,9 @@ DIRECT_ROMANIA_ROWS = [
 EXPECTED = {
     "jerusalem": 34,
     "je-gaza": 1,
-    "ru-jerusalem-mission-rocor": 2,
+    "ru-jerusalem-mission-rocor": 3,
 }
-EXPECTED_TOTAL = 40
+EXPECTED_TOTAL = 41
 ALL_SOURCE_ROWS = (
     JERUSALEM_ROWS + GAZA_ROWS + ROCOR_ROWS + DIRECT_RUSSIA_ROWS +
     DIRECT_ROMANIA_ROWS
@@ -365,6 +391,76 @@ for row in ALL_SOURCE_ROWS:
         row["local"] = LOCAL_NAMES[row["id"]]
         if JP_GAZA_2026 not in row["sources"]:
             row["sources"].append(JP_GAZA_2026)
+WEST_BANK_REVIEW_DATE = "2026-12-16"
+WEST_BANK_REVIEW = {'ps-rocor-bethany-resurrection-sisterhood': {'address': ['Bethany Orthodox Community and School '
+                                                          'Compound',
+                                                          'Al-Eizariya, Jerusalem Governorate, '
+                                                          'Palestine'],
+                                              'site': 'https://bethany-community.org/',
+                                              'sources': ['https://missionrocor.ru/contacts',
+                                                          'https://bethany-community.org/',
+                                                          'https://missionrocor.ru/tpost/hynepk5dd1-lazareva-subbota-v-vifanii'],
+                                              'phones': ['+97222790316'],
+                                              'contact_sources': ['https://missionrocor.ru/contacts'],
+                                              'contact_checked': '2026-12-16',
+                                              'emails': ['bethany.school.girls@gmail.com']},
+ 'ps-rocor-wadi-faran-saint-chariton': {'address': ['Pharan Lavra, Ein Fara, head of Wadi Qelt',
+                                                    'Near Jericho, Palestine'],
+                                        'sources': ['https://missionrocor.ru/contacts',
+                                                    'https://en.jerusalem-patriarchate.info/announcements/jerusalem-patriarchate-condemns-settler-attacks-on-churches-in-taybeh-and-aboud-and-the-church-of-saint-chariton-calls-for-places-of-worship-to-be-protected/',
+                                                    'https://www.wadiocese.org/news_2026'],
+                                        'phones': ['+972525399075'],
+                                        'contact_sources': ['https://missionrocor.ru/contacts'],
+                                        'contact_checked': '2026-12-16',
+                                        'name': 'Lavra of Saint Chariton at Ain Farah (Wadi Faran)',
+                                        'rank': 'Lavra'},
+ 'ps-je-beit-sahour-forefathers': {'site': 'https://www.beitsahourchurch.ps/en/',
+                                   'address': ['Church Street',
+                                               'Beit Sahour, Bethlehem Governorate, Palestine'],
+                                   'sources': ['https://www.beitsahourchurch.ps/en/church-beitsahour-en/church-en/aboutchurch-en',
+                                               'https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=177',
+                                               'https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=178'],
+                                   'phones': ['+97022773081', '+97022773483'],
+                                   'emails': ['info@beitsahourchurch.ps'],
+                                   'contact_sources': ['https://www.beitsahourchurch.ps/en/home-en/contact-us-en',
+                                                       'https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=177',
+                                                       'https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=178'],
+                                   'contact_checked': '2026-12-16'},
+ 'ps-je-birzeit-saint-george': {'address': ['East side of the Old Town',
+                                            'Birzeit, Ramallah and Al-Bireh Governorate, '
+                                            'Palestine'],
+                                'sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=178',
+                                            'https://bztmun.ps/page/almrafq-aldynyt',
+                                            'https://churchesinthemiddleeast.site/ar/countries/palestine/birzeit-saint-george-orthodox']},
+ 'ps-je-ramallah-transfiguration': {'address': ['Old Town',
+                                                'Ramallah, Ramallah and Al-Bireh Governorate, '
+                                                'Palestine'],
+                                    'sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=153',
+                                                'https://visitramallah.ramallah.ps/en/Article/430/Greek-Orthodox-Church',
+                                                'https://www.hcc.ps/archives/62976?lang=en'],
+                                    'phones': ['+97022964684',
+                                               '+97022965618',
+                                               '+97022965417',
+                                               '+970599805586',
+                                               '+970599839881'],
+                                    'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=153'],
+                                    'contact_checked': '2026-12-16'},
+ 'ps-je-tulkarm-saint-george': {'address': ['City centre',
+                                            'Tulkarm, Tulkarm Governorate, Palestine'],
+                                'sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=179',
+                                            'https://en.jerusalem-patriarchate.info/articles-speeches/his-beatitude-the-patriarch-of-jerusalem-officiates-in-tulkarm-samaria/',
+                                            'https://sawtoroba.com/%D9%83%D9%86%D9%8A%D8%B3%D8%A9-%D8%A7%D9%84%D8%B1%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%AB%D9%88%D8%B0%D9%83%D8%B3-%D9%81%D9%8A-%D8%B7%D9%88%D9%84%D9%83%D8%B1%D9%85-%D8%B0%D8%A7%D9%83%D8%B1%D8%A9/']},
+ 'ps-je-gaza-saint-porphyrios': {'sources': ['https://en.jerusalem-patriarchate.info/administrative-structure/patriarchal-management-committees/',
+                                             'https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=167',
+                                             'https://www.youtube.com/watch?v=k_Ua-n9QvkA'],
+                                 'phones': ['+97082818019', '+97082818021', '+972503073223'],
+                                 'emails': ['churchorthodox@yahoo.com'],
+                                 'contact_sources': ['https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=167',
+                                                     'https://en.jerusalem-patriarchate.info/administrative-structure/patriarchal-management-committees/'],
+                                 'contact_checked': '2026-12-16'}}
+for row in ALL_SOURCE_ROWS:
+    row.update(WEST_BANK_REVIEW.get(row["id"], {}))
+
 ENGLISH_NAMES = {row["id"]: row["name"] for row in ALL_SOURCE_ROWS}
 ENGLISH_SEATS = {row["seat"]: row["seat"] for row in ALL_SOURCE_ROWS}
 CONTACTS = {
@@ -400,7 +496,7 @@ def clean(source):
             len(row["contact_sources"]) > 3 or not all(
                 url.startswith("https://") for url in row["contact_sources"])):
         raise ValueError("%s has invalid contact sources" % row.get("id"))
-    if row.get("contact_sources") and row.get("contact_checked") != CHECKED:
+    if row.get("contact_sources") and row.get("contact_checked") not in {CHECKED, WEST_BANK_REVIEW_DATE}:
         raise ValueError("%s has a stale contact check date" % row.get("id"))
     if row.get("site") and not row["site"].startswith("https://"):
         raise ValueError("%s has a non-HTTPS body site" % row.get("id"))
@@ -521,7 +617,7 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("Palestine: 40 current bodies under five canonical branches")
+    print(f"Palestine: {EXPECTED_TOTAL} current bodies under five canonical branches")
     return 0
 
 

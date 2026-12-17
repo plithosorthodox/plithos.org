@@ -647,5 +647,18 @@
         "decision": "Duplicate of marker 3. Identical coordinates, dedication, clergy and Strada Principală 378 address. Both maps links remain in the retained record's provenance."
       }
     ]
+  },
+  "buzau_vrancea_deanery_contacts": {
+    "checked": "2026-12-16",
+    "verified_offices": 7,
+    "decision": "Keep seven institutional phone and email listings and current confirmed dean role numbers. Omit secretary mobiles without current role corroboration.",
+    "sources": [
+      "https://arhiepiscopiabzvn.ro/protoierii.html",
+      "https://arhiepiscopiabzvn.ro/prinos-de-cinstire-adus-sfintei-cuvioase-parascheva-la-buzau-si-focsani.html",
+      "https://arhiepiscopiabzvn.ro/preoti-si-credinciosi-din-protoieria-buzau-ii-au-donat-sange-pentru-salvarea-de-vieti.html",
+      "https://arhiepiscopiabzvn.ro/tarnosirea-bisericii-din-localitatea-sibiciu-de-sus-judetul-buzau.html",
+      "https://arhiepiscopiabzvn.ro/cinci-copii-au-primit-sprijin-prin-implicarea-protoieriei-ramnicu-sarat-si-a-unor-oameni-generosi.html",
+      "https://arhiepiscopiabzvn.ro/momentul-istoric-din-1859-sarbatorit-in-orasul-unirii.html"
+    ]
   }
 }

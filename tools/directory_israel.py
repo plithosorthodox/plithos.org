@@ -553,6 +553,20 @@ NAZARETH_ROWS.extend([{'id': 'il-je-yafat-nasra-saint-savvas-cathedral',
   'contact_checked': '2026-12-16'}])
 
 
+ROCOR_ROWS.extend([{'id': 'il-rocor-eleon-saint-john-forerunner-chapel',
+  'parent': 'il-rocor-mount-olives-ascension',
+  'country': 'IL',
+  'seat': 'Jerusalem',
+  'address': ['Ascension Convent, Mount of Olives', 'Jerusalem, Israel'],
+  'name': 'Chapel of Saint John the Baptist at the Ascension Convent',
+  'local': 'Часовня святого Иоанна Предтечи в Спасо-Вознесенском монастыре',
+  'rank': 'Chapel',
+  'kind': 'parish',
+  'sources': ['https://missionrocor.ru/tpost/xpnz4fnad1-v-spaso-voznesenskom-monastire-na-eleons',
+              'https://eleonmonastery.com/about-the-monastery-rus/'],
+  'checked': '2026-12-16'}])
+
+
 ROWS = {
     "jerusalem": JERUSALEM_ROWS,
     "je-ptolemais": PTOLEMAIS_ROWS,
@@ -619,14 +633,55 @@ DIRECT_ROMANIA_ROWS = [
 ]
 
 
+DIRECT_RUSSIA_ROWS.extend([{'id': 'il-mp-gorny-all-russian-saints-cathedral',
+  'parent': 'il-mp-gorny-convent',
+  'country': 'IL',
+  'seat': 'Ein Karem',
+  'address': ['Gorny Convent, Ein Karem', 'Jerusalem, Israel'],
+  'name': 'Cathedral of All Saints Who Shone Forth in the Russian Land at Gorny Convent',
+  'local': 'Собор Всех святых, в земле Русской просиявших, Горненского монастыря',
+  'rank': 'Cathedral',
+  'kind': 'parish',
+  'sources': ['https://mospat.ru/ru/news/94491/',
+              'https://mospat.ru/ru/news/93353/',
+              'https://new.monasterium.ru/monastyri/monastery/gornenskiy-zhenskiy-monastyr-russkoy-dukhovnoy-missii-v-ierusalime-/'],
+  'checked': '2026-12-16'},
+ {'id': 'il-mp-gorny-kazan-theotokos',
+  'parent': 'il-mp-gorny-convent',
+  'country': 'IL',
+  'seat': 'Ein Karem',
+  'address': ['Gorny Convent, Ein Karem', 'Jerusalem, Israel'],
+  'name': 'Church of the Kazan Icon of the Mother of God at Gorny Convent',
+  'local': 'Храм Казанской иконы Божией Матери Горненского монастыря',
+  'rank': 'Church',
+  'kind': 'parish',
+  'sources': ['https://mospat.ru/ru/news/94491/',
+              'https://monasterium.ru/novosti/obshchetserkovnye-novosti/v-gornenskoy-obiteli-otmetili-prestolnyy-prazdnik-kazanskogo-khrama/',
+              'https://new.monasterium.ru/monastyri/monastery/gornenskiy-zhenskiy-monastyr-russkoy-dukhovnoy-missii-v-ierusalime-/'],
+  'checked': '2026-12-16'},
+ {'id': 'il-mp-gorny-nativity-forerunner-cave-church',
+  'parent': 'il-mp-gorny-convent',
+  'country': 'IL',
+  'seat': 'Ein Karem',
+  'address': ['Gorny Convent, Ein Karem', 'Jerusalem, Israel'],
+  'name': 'Cave Church of the Nativity of Saint John the Baptist at Gorny Convent',
+  'local': 'Пещерный храм Рождества Иоанна Предтечи Горненского монастыря',
+  'rank': 'Cave Church',
+  'kind': 'parish',
+  'sources': ['https://rusdm.ru/%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA-%D0%BC%D0%B8%D1%81%D1%81%D0%B8%D0%B8-%D1%81%D0%BE%D0%B2%D0%B5%D1%80%D1%88%D0%B8%D0%BB-%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%BF%D0%BE%D1%81/',
+              'https://new.monasterium.ru/monastyri/monastery/gornenskiy-zhenskiy-monastyr-russkoy-dukhovnoy-missii-v-ierusalime-/',
+              'https://rusdm.ru/%D0%BF%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D0%BA-%D1%83%D1%81%D0%B5%D0%BA%D0%BD%D0%BE%D0%B2%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B3%D0%BB%D0%B0%D0%B2%D1%8B-%D0%B8%D0%BE%D0%B0%D0%BD%D0%BD%D0%B0-%D0%BA%D1%80/'],
+  'checked': '2026-12-16'}])
+
+
 EXPECTED = {
     "jerusalem": 54,
     "je-ptolemais": 18,
     "je-nazareth": 11,
     "je-jaffa": 5,
-    "ru-jerusalem-mission-rocor": 4,
+    "ru-jerusalem-mission-rocor": 5,
 }
-EXPECTED_TOTAL = 100
+EXPECTED_TOTAL = 104
 ALL_SOURCE_ROWS = (
     JERUSALEM_ROWS + PTOLEMAIS_ROWS + NAZARETH_ROWS + JAFFA_ROWS +
     ROCOR_ROWS + DIRECT_RUSSIA_ROWS + DIRECT_ROMANIA_ROWS
@@ -754,6 +809,51 @@ GALILEE_CHECKED = "2026-12-16"
 for row in ALL_SOURCE_ROWS:
     row.update(GALILEE_REVIEW.get(row["id"], {}))
 
+RUSSIAN_MISSION_REVIEW = {'il-mp-gorny-convent': {'address': ['Gorny Convent, Ein Karem', 'Jerusalem, Israel'],
+                         'sources': ['https://rusdm.ru/chapel/69',
+                                     'https://rusdm.ru/chapel/',
+                                     'https://new.monasterium.ru/monastyri/monastery/gornenskiy-zhenskiy-monastyr-russkoy-dukhovnoy-missii-v-ierusalime-/'],
+                         'phones': ['+97226412887'],
+                         'contact_sources': ['https://rusdm.ru/chapel/',
+                                             'https://monasterium.ru/publikatsii/intervyu/monastyr-prinyal-menya-s-lyubovyu/'],
+                         'contact_checked': '2026-12-16',
+                         'emails': ['gornyconvent@mail.ru']},
+ 'il-mp-saint-alexandra': {'address': ['Russian Ecclesiastical Mission, Russian Compound',
+                                       '6 Heshin Street, Jerusalem, Israel'],
+                           'sources': ['https://mospat.ru/ru/news/91737/',
+                                       'https://rusdm.ru/contact/',
+                                       'https://www.waze.com/live-map/directions/il/jerusalem-district/jerusalem/church-of-st.-martyr-alexandra-inside-the-russian-ecclesiastical-mission?to=place.ChIJUenS-dApAxUR8qWPuBE9sUk']},
+ 'il-rocor-gethsemane-mary-magdalene': {'site': 'https://russgefsimania.com/',
+                                        'address': ['Garden of Gethsemane, Mount of Olives',
+                                                    'Jerusalem, Israel'],
+                                        'sources': ['https://missionrocor.ru/contacts',
+                                                    'https://russgefsimania.com/',
+                                                    'https://www.cicts.org/our-services/'],
+                                        'phones': ['+972546947510'],
+                                        'contact_sources': ['https://missionrocor.ru/contacts'],
+                                        'contact_checked': '2026-12-16',
+                                        'emails': ['mmconventoffice@gmail.com']},
+ 'il-rocor-mount-olives-ascension': {'address': ['Ascension Convent, Mount of Olives',
+                                                 'Jerusalem, Israel'],
+                                     'sources': ['https://missionrocor.ru/contacts',
+                                                 'https://eleonmonastery.com/',
+                                                 'https://www.cicts.org/our-services/'],
+                                     'phones': ['+97226284373'],
+                                     'contact_sources': ['https://missionrocor.ru/contacts',
+                                                         'https://www.cicts.org/our-services/'],
+                                     'contact_checked': '2026-12-16',
+                                     'emails': ['eleon.monastery@outlook.com']},
+ 'il-rocor-tomb-of-prophets': {'address': ['Mount of Olives', 'Jerusalem, Israel'],
+                               'sources': ['https://missionrocor.ru/contacts',
+                                           'https://www.cicts.org/our-services/'],
+                               'phones': ['+972546987688', '+97226283088'],
+                               'contact_sources': ['https://www.cicts.org/our-services/',
+                                                   'https://missionrocor.ru/contacts'],
+                               'contact_checked': '2026-12-16',
+                               'emails': ['rocorrem@gmail.com']}}
+for row in ALL_SOURCE_ROWS:
+    row.update(RUSSIAN_MISSION_REVIEW.get(row["id"], {}))
+
 ENGLISH_NAMES = {row["id"]: row["name"] for row in ALL_SOURCE_ROWS}
 ENGLISH_SEATS = {row["seat"]: row["seat"] for row in ALL_SOURCE_ROWS}
 CONTACTS = {
@@ -864,7 +964,7 @@ def validate_candidate_ledger():
     if ledger.get("checked") != CHECKED:
         raise ValueError("Israel candidate ledger check date is out of sync")
     expected = dict(EXPECTED)
-    expected.update({"russia": 7, "romania": 1, "total": EXPECTED_TOTAL})
+    expected.update({"russia": len(DIRECT_RUSSIA_ROWS), "romania": 1, "total": EXPECTED_TOTAL})
     if ledger.get("published_summary") != expected:
         raise ValueError("Israel candidate ledger totals are out of sync")
     for key in ("candidates", "reconciliation", "official_jurisdiction_audit",

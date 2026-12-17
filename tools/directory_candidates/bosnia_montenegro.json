@@ -15,9 +15,10 @@
     "sr-montenegro-littoral": 202,
     "sr-zahumlje-herzegovina": 217,
     "sr-zvornik-tuzla": 627,
-    "BA": 1538,
+    "BA": 1541,
     "ME": 346,
-    "total": 1884
+    "total": 1887,
+    "sr-bosnia-military-chaplaincy": 3
   },
   "candidates": [
     {
@@ -8193,5 +8194,51 @@
         "reason": "Prepare a separate recurring outdoor worship packet with the named Guvno site, Diocese evidence in 2021 and 2025 and national patriarchate source."
       }
     ]
-  }
+  },
+  "ba_serbian_orthodox_military_chaplaincy": {
+    "checked": "2026-12-16",
+    "counts": {
+      "jurisdictions": 1,
+      "worship_venues": 3,
+      "verified_public_jurisdiction_phones": 1,
+      "verified_public_jurisdiction_emails": 1
+    },
+    "notes": [
+      "The Serbian Orthodox Holy Synod appointed the military bishop for Bosnia and Herzegovina. This national ministry is administered in a dedicated Office of Orthodox Chaplaincy, independently of the bishop's civilian diocesan duties and the local territories of the worship locations.",
+      "The new root is a child of the canonical Church of Serbia. It is described with its institutional title, Military Chaplaincy. The Polish military ordinariate is the directory precedent for a distinct Church parent and worship site shard, while the rank Military Chapel is already present under several jurisdictions.",
+      "The Ministry's address book names its own Office of Orthodox Chaplaincy phone and email. The office was still reported with the same named head in 2026, and the published Ministry mailing address applies to the section. This is the contact for the jurisdiction. Other service branches and event contacts were excluded.",
+      "The two military chapels and the Bileća military church have distinct canonically Orthodox and officially named worship sites. Chaplaincy contact is available from the parent row. No unit telephone, public-access representation, unrestricted facilities, or individual contact was attributed to the venue."
+    ],
+    "root_sources": [
+      "https://www.mod.gov.ba/MO_BiH/Struktura/Vjerska_sluzba/Kancelarija_pravoslavnog_dusebriznistva/default.aspx?id=21864&pageIndex=1&template_id=144",
+      "https://www.mod.gov.ba/MO_BiH/Struktura/Vjerska_sluzba/Kancelarija_pravoslavnog_dusebriznistva/default.aspx?id=119193&pageIndex=1&template_id=144",
+      "https://www.spc.rs/sr/news/17775.sveti-novomucenici-jasenovacki---slava-paraklisa-u-kasarni-kozara-u-banja-luci.html"
+    ],
+    "venue_sources": [
+      [
+        "ba-sr-military-capljina-saint-george",
+        [
+          "https://www.mod.gov.ba/MO_BiH/Struktura/Vjerska_sluzba/Kancelarija_pravoslavnog_dusebriznistva/default.aspx?id=116154&pageIndex=1&template_id=144",
+          "https://os.mod.gov.ba/vjerska-sluzba-os-bih/pravoslavno-svestenstvo/vijesti/default.aspx?id=62048&langTag=bs-BA",
+          "https://os.mod.gov.ba/slike/Interni%20oglas%20za%20prijem%20u%20PVS%20podof.pdf#page=7"
+        ]
+      ],
+      [
+        "ba-sr-military-banja-luka-jasenovac-martyrs",
+        [
+          "https://www.spc.rs/sr/news/17775.sveti-novomucenici-jasenovacki---slava-paraklisa-u-kasarni-kozara-u-banja-luci.html",
+          "https://www.mod.gov.ba/html2pdf.aspx?id=117506#page=1"
+        ]
+      ],
+      [
+        "ba-sr-military-bileca-saint-basil-ostrog",
+        [
+          "https://os.mod.gov.ba/o-oruzanim-snagama-bih/tradicija/3-pjesadijski-puk-os-bih/vijesti/default.aspx?id=67807&langTag=hr-HR",
+          "https://os.mod.gov.ba/operativna-komanda/4-pjesadijska-brigada/vijesti/default.aspx?id=69582&langTag=bs-BA",
+          "https://www.mod.gov.ba/MO_BiH/Struktura/Vjerska_sluzba/Kancelarija_pravoslavnog_dusebriznistva/default.aspx?id=21864&pageIndex=1&template_id=144"
+        ]
+      ]
+    ]
+  },
+  "military_chaplaincy_directory_parent": "sr-bosnia-military-chaplaincy"
 }

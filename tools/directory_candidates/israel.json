@@ -8,10 +8,10 @@
     "je-ptolemais": 18,
     "je-nazareth": 11,
     "je-jaffa": 5,
-    "ru-jerusalem-mission-rocor": 4,
-    "russia": 7,
+    "ru-jerusalem-mission-rocor": 5,
+    "russia": 10,
     "romania": 1,
-    "total": 100
+    "total": 104
   },
   "candidates": [
     {
@@ -283,6 +283,90 @@
       {
         "note": "The Orthodox Community Council of Nazareth is a distinct lay parish-administration group with officially published contacts, generally outside the church/diocese/service venues packet. Do not copy its general role contact into the shrine record.",
         "source": "https://www.orthodox-nazareth.org/?dlink=WedDec0820210631410200"
+      }
+    ]
+  },
+  "russian_mission_worship_sites": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "scope": "Moscow Patriarchate and ROCOR Jerusalem missions, compound worship sites and visitor contact corrections",
+    "notes": [
+      {
+        "ids": [
+          "il-mp-gorny-all-russian-saints-cathedral",
+          "il-mp-gorny-kazan-theotokos",
+          "il-mp-gorny-nativity-forerunner-cave-church"
+        ],
+        "note": "The canonical Moscow Patriarchate 2026 report has a Liturgy in the Cathedral followed by a procession into the separate Kazan Church. The Mission's March 2026 report identifies the active Baptist cave church and distinguishes it from adjacent Franciscan Visitation premises. Common campus and parent contacts, no independent direct lines published for the three churches.",
+        "sources": [
+          "https://mospat.ru/ru/news/94491/",
+          "https://new.monasterium.ru/monastyri/monastery/gornenskiy-zhenskiy-monastyr-russkoy-dukhovnoy-missii-v-ierusalime-/",
+          "https://rusdm.ru/%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA-%D0%BC%D0%B8%D1%81%D1%81%D0%B8%D0%B8-%D1%81%D0%BE%D0%B2%D0%B5%D1%80%D1%88%D0%B8%D0%BB-%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%BF%D0%BE%D1%81/"
+        ]
+      },
+      {
+        "ids": [
+          "il-rocor-eleon-saint-john-forerunner-chapel"
+        ],
+        "note": "The convent's own history identifies the chapel apart from its main Ascension Church. The Mission reports its recurring titular feast in the chapel.",
+        "sources": [
+          "https://missionrocor.ru/tpost/xpnz4fnad1-v-spaso-voznesenskom-monastire-na-eleons",
+          "https://eleonmonastery.com/about-the-monastery-rus/"
+        ]
+      },
+      {
+        "ids": [
+          "ps-rocor-bethany-lazarus-martha-mary-church"
+        ],
+        "note": "The ROCOR church is demonstrably inside the ROCOR school/sisterhood at the place of the meeting with Martha and Mary. It is distinct from the Jerusalem Patriarchate Martha and Maria Monastery and the Latin shrine next to the Tomb of Lazarus.",
+        "sources": [
+          "https://missionrocor.ru/tpost/dtfsmzglj1-arhiereiskoe-bogosluzhenie-v-vifanii",
+          "https://missionrocor.ru/tpost/hynepk5dd1-lazareva-subbota-v-vifanii",
+          "https://bethany-community.org/"
+        ]
+      },
+      {
+        "ids": [
+          "ps-je-ain-farah-saint-chariton",
+          "ps-rocor-wadi-faran-saint-chariton"
+        ],
+        "note": "Existing duplicate at same address. Current ROCOR diocesan statement quotes the mission's chief and explicitly identifies the ROCOR mission as owner. Keep the ROCOR ID, recognize the Pharan Lavra alias, apply ROCOR overlay and retire/alias duplicate Jerusalem ID through normal reconciliation. Jerusalem Patriarchate condemns damage, not present jurisdiction. No closure established.",
+        "sources": [
+          "https://missionrocor.ru/contacts",
+          "https://en.jerusalem-patriarchate.info/announcements/jerusalem-patriarchate-condemns-settler-attacks-on-churches-in-taybeh-and-aboud-and-the-church-of-saint-chariton-calls-for-places-of-worship-to-be-protected/",
+          "https://www.wadiocese.org/news_2026"
+        ]
+      },
+      {
+        "ids": [
+          "il-rocor-tomb-of-prophets"
+        ],
+        "note": "Dabbagah St. 25 is the mission mail/office, also physical address of St Alexander Nevsky in the Old City. The tomb's visitor entrance is on Mount of Olives. Christian Information Centre publishes its own exact visitor telephone; mission's central phone/email remain available in its listed shrine contacts.",
+        "sources": [
+          "https://missionrocor.ru/contacts",
+          "https://www.cicts.org/our-services/"
+        ]
+      },
+      {
+        "ids": [
+          "il-je-jaffa-saint-tabitha",
+          "il-mp-jaffa-peter-tabitha"
+        ],
+        "note": "Distinct same dedication. Jerusalem 2026 yearbook p182 explicitly describes the Church of Saint Tabitha of the Archangels monastery while Moscow describes a separate dedicated Metochion at 157 Herzl St. Retain both.",
+        "sources": [
+          "https://rusdm.ru/chapel/",
+          "https://ar.jerusalem-patriarchate.info/wp-content/uploads/2026/02/arabic_2026.pdf#page=182"
+        ]
+      },
+      {
+        "ids": [
+          "il-mp-gorny-convent"
+        ],
+        "note": "The abbess names the monastery's actual published email on the Synodal monastic site. Exact public-entrance street number not assigned from a map where gates differ.",
+        "sources": [
+          "https://rusdm.ru/chapel/",
+          "https://monasterium.ru/publikatsii/intervyu/monastyr-prinyal-menya-s-lyubovyu/"
+        ]
       }
     ]
   }

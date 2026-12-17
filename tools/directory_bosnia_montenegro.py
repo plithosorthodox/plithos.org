@@ -13172,6 +13172,45 @@ ROWS["sr-zahumlje-herzegovina"].extend([{'id': 'ba-sr-zah-church-hatelji-gorica-
                       'https://arhiva.eparhija-zahumskohercegovacka.com/?q=node%2F513'],
   'contact_checked': '2026-12-16'}])
 
+ROWS["sr-bosnia-military-chaplaincy"] = [{'id': 'ba-sr-military-capljina-saint-george',
+  'parent': 'sr-bosnia-military-chaplaincy',
+  'kind': 'parish',
+  'rank': 'Military Chapel',
+  'name': 'Saint George Serbian Orthodox Military Chapel',
+  'local': 'Војна капела Светог великомученика Георгија у Чапљини',
+  'seat': 'Čapljina',
+  'country': 'BA',
+  'address': ['Božan Šimović barracks, Grabovina bb', '88300 Čapljina, Bosnia and Herzegovina'],
+  'sources': ['https://www.mod.gov.ba/MO_BiH/Struktura/Vjerska_sluzba/Kancelarija_pravoslavnog_dusebriznistva/default.aspx?id=116154&pageIndex=1&template_id=144',
+              'https://os.mod.gov.ba/vjerska-sluzba-os-bih/pravoslavno-svestenstvo/vijesti/default.aspx?id=62048&langTag=bs-BA',
+              'https://os.mod.gov.ba/slike/Interni%20oglas%20za%20prijem%20u%20PVS%20podof.pdf#page=7'],
+  'checked': '2026-12-16'},
+ {'id': 'ba-sr-military-banja-luka-jasenovac-martyrs',
+  'parent': 'sr-bosnia-military-chaplaincy',
+  'kind': 'parish',
+  'rank': 'Military Chapel',
+  'name': 'Holy New Martyrs of Jasenovac Serbian Orthodox Military Chapel',
+  'local': 'Војни параклис Светих новомученика јасеновачких у касарни Козара',
+  'seat': 'Banja Luka',
+  'country': 'BA',
+  'address': ['Kozara barracks, Kraljice Marije bb', 'Banja Luka, Bosnia and Herzegovina'],
+  'sources': ['https://www.spc.rs/sr/news/17775.sveti-novomucenici-jasenovacki---slava-paraklisa-u-kasarni-kozara-u-banja-luci.html',
+              'https://www.mod.gov.ba/html2pdf.aspx?id=117506#page=1'],
+  'checked': '2026-12-16'},
+ {'id': 'ba-sr-military-bileca-saint-basil-ostrog',
+  'parent': 'sr-bosnia-military-chaplaincy',
+  'kind': 'parish',
+  'rank': 'Church',
+  'name': 'Saint Basil of Tvrdoš and Ostrog Serbian Orthodox Military Church',
+  'local': 'Војни храм Светог Василија Тврдошког и Острошког у Билећи',
+  'seat': 'Bileća',
+  'country': 'BA',
+  'address': ['Bilećki borci barracks', 'Bileća, Bosnia and Herzegovina'],
+  'sources': ['https://os.mod.gov.ba/o-oruzanim-snagama-bih/tradicija/3-pjesadijski-puk-os-bih/vijesti/default.aspx?id=67807&langTag=hr-HR',
+              'https://os.mod.gov.ba/operativna-komanda/4-pjesadijska-brigada/vijesti/default.aspx?id=69582&langTag=bs-BA',
+              'https://www.mod.gov.ba/MO_BiH/Struktura/Vjerska_sluzba/Kancelarija_pravoslavnog_dusebriznistva/default.aspx?id=21864&pageIndex=1&template_id=144'],
+  'checked': '2026-12-16'}]
+
 CONTACT_REVIEW = json.loads(Path(__file__).with_name(
     "directory_bosnia_montenegro_contacts.json").read_text(encoding="utf-8"))
 _contact_rows = {row["id"]: row for rows in ROWS.values() for row in rows}
@@ -13239,6 +13278,7 @@ ENGLISH_SEATS = {
 }
 
 EXPECTED = {
+    "sr-bosnia-military-chaplaincy": 3,
     "sr-banja-luka": 341,
     "sr-bihac-petrovac": 207,
     "sr-budimlja-niksic": 111,
